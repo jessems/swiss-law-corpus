@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.5"
 title: "Direktionsverordnung über die Berechtigungen der Bildungs- und Kulturdirektion für die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214866/fr"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/253895/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33875"
 format: "pdf"
 ---
@@ -17,15 +17,14 @@ Ordonnance de Direction
 sur les droits d'accès aux fichiers centralisés de données personnelles
 délivrés par la Direction de l'instruction publique et de la culture
 (FDP OD INC)
-du 25.02.2022 (état au 01.03.2022)
+du 25.02.2022 (état au 01.04.2022)
 
 La Direction de l'instruction publique et de la culture du canton de Berne,
 vu l'article 8 de la loi du 10 mars 2020 sur les fichiers centralisés de données
 personnelles (LFDP)1) et l'article 18, alinéa 1 de l'ordonnance du 20 janvier
-2021 sur la plateforme des systèmes des registres communaux (O GERES) 2),
+2021 sur la plateforme des systèmes des registres communaux (O GERES)2),
 arrête:
-Art. 1
-Objet
+Art. 1 Objet
 1
 La présente ordonnance de Direction règle les demandes de droits d'accès,
 les droits d'accès et l'accès via des systèmes aux fichiers centralisés de données personnelles.
@@ -34,8 +33,7 @@ les droits d'accès et l'accès via des systèmes aux fichiers centralisés de d
 Elle fixe la réglementation de la Direction de l'instruction publique et de la
 culture régissant les droits d'accès à la plateforme des systèmes des registres
 communaux (plateforme GERES).
-Art. 2
-Champ d'application
+Art. 2 Champ d'application
 1
 La présente ordonnance de Direction s'applique aux unités suivantes de la Direction de l'instruction publique et de la culture:
 a
@@ -47,8 +45,7 @@ organisations indépendantes chargées de tâches publiques et placées
 sous sa surveillance;
 organisations qu'elle mandate pour traiter des données personnelles.
 
-Art. 3
-Droits à demander l’accès et droits d’accès
+Art. 3 Droits à demander l’accès et droits d’accès
 1
 Les unités, fonctions et systèmes ayant un droit d'accès, ainsi que les fonctions autorisées à demander la création d'un compte d'utilisateur sont répertoriés dans l'annexe 1.
 1)
@@ -63,15 +60,13 @@ RSB 152.051
 
 2
 
-Art. 4
-Comptes d'utilisateur
+Art. 4 Comptes d'utilisateur
 1
 Les comptes d'utilisateur des unités, fonctions et systèmes ayant un droit
 d'accès sont créés conformément à l'annexe 1.
-Art. 5
-Entrée en vigueur et publication extraordinaire
+Art. 5 Entrée en vigueur et publication extraordinaire
 1
-La présente ordonnance de Direction entre en vigueur le 1 er mars 2022.
+La présente ordonnance de Direction entre en vigueur le 1er mars 2022.
 2
 
 Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
@@ -93,9 +88,11 @@ culture: Häsler
 Tableau des modifications par date de décision
 Décision
 25.02.2022
+22.03.2022
 
 Entrée en vigueur
 01.03.2022
+01.04.2022
 
 Elément
 
@@ -104,10 +101,13 @@ Modification
 Référence ROB
 
 Texte législatif
+Annexe 1
 
 première version
+Contenu modifié
 
 22-020
+22-025
 
 152.053.5
 
@@ -119,26 +119,31 @@ Elément
 Décision
 
 Texte législatif
+Annexe 1
 
 25.02.2022
+22.03.2022
 
 Entrée en vigueur
 01.03.2022
+01.04.2022
 
 Modification
 
 Référence ROB
 
 première version
+Contenu modifié
 
 22-020
+22-025
 
 1
 Annexe 1 aux articles 3 et 4
 
 152.053.5-A1
 
-(état au 01.03.2022)
+(état au 01.04.2022)
 
 Étendue territoriale des données (C = cantonale)
 
@@ -765,11 +770,9 @@ Statut des personnes (active, partie, décédée)
 Relation d'annonce (établissement, séjour, autre
 domicile)
 
-Toutes
+X
 
-Act.
-
-Tous
+X
 
 X
 
@@ -782,10 +785,6 @@ Tous
 3.1.7 Unité Applications informatiques
 Demande de droits : supérieure ou supérieur hiérarchique
 But : identique aux chiffres 3.1.1 à 3.1.4 et 3.1.6
-
-X
-
-X
 
 X
 
@@ -812,8 +811,6 @@ subsides octroyés.
 
 X
 
-X
-
 Avis du Bureau pour la surveillance de la protection des données :
 Date de la version
 24.02.2022
@@ -836,11 +833,11 @@ bloquées
 
 Âge
 
-Toutes
+Tous
 
 Historisation (nombre d'années)
 
-Tous
+Act.
 
 Droit de modification
 
@@ -848,29 +845,39 @@ Droit de modification
 
 Profil standard 12 : saisie des documents d’identité et autres documents officiels
 
-C
+Toutes
 
 Profil standard 11 : ménage
 
-5
+Toutes
 
 Profil standard 10 : confession
+
+Tous
+
+Profil standard 9 : lien parent / enfant
+
+C
+
+Profil standard 8 : mesures de protection de l'enfant
+
+5
+
+Profil standard 7 : mesures de protection de l'adulte
+
+X
+
+Profil standard 6 : numéro SYMIC
+
+X
+
+Profil standard 5 : droit des étrangers
 
 X
 
 Dès
 12
 ans
-
-Profil standard 9 : lien parent / enfant
-
-Profil standard 8 : mesures de protection de l'enfant
-
-Profil standard 7 : mesures de protection de l'adulte
-
-Profil standard 6 : numéro SYMIC
-
-Profil standard 5 : droit des étrangers
 
 Profil standard 4 : mouvement de population
 
