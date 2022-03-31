@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2021-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/131.1/versions/3096/show_as_json"
+version: "2022-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/131.1/versions/3222/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>zum Gesetz über die Organisation und die Geschäftsführung des Landr
 
 (Geschäftsordnung des Landrats)
 
-Vom 21.11.1994 (Stand 01.10.2021)
+Vom 21.11.1994 (Stand 01.04.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -653,13 +653,13 @@ beschliesst:
 
 ###### § 69 Petitionen
 
-<sup>1</sup> Petitionen werden von der Petitionskommission oder von der Geschäftsleitung vorberaten. Beziehen sie sich auf hängige Sachgeschäfte oder auf die Geschäftsführung der kantonalen Verwaltung und der Gerichte, so können sie an die zuständige Kommission oder an den Ombudsman gewiesen werden. \*
+<sup>1</sup> Petitionen werden von der Petitionskommission oder von der Geschäftsleitung vorberaten. Beziehen sie sich auf hängige Sachgeschäfte oder auf die Geschäftsführung der kantonalen Verwaltung bzw. der Gerichte, so können sie an die zuständige Kommission oder an die Ombudsperson gewiesen werden. \*
 
 <sup>2</sup> Der Landrat kann die Petitionen dem Regierungsrat als Motion, Postulat oder zur Kenntnisnahme überweisen.
 
-###### § 69a \* Koordination mit dem Ombudsman
+###### § 69a \* Koordination mit der Ombudsperson \*
 
-<sup>1</sup> Gelangt eine Person mit einem Anliegen, das auch den Zuständigkeitsbereich des Ombudsman berührt, an den Landrat oder eine Kommission des Landrats, ist das Vorgehen im Sinne von § 8a des Gesetzes über den Ombudsman[^2] zu koordinieren.
+<sup>1</sup> Gelangt eine Person mit einem Anliegen an den Landrat oder an eine seiner Kommissionen, das auch den Zuständigkeitsbereich der Ombudsperson berührt, ist das Vorgehen im Sinn von § 8a des Ombudsgesetzes[^2] zu koordinieren. \*
 
 ###### § 70 Berichte
 
@@ -894,7 +894,7 @@ GS 32.77
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10618)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/11815)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1139,6 +1139,10 @@ GS 32.77
 | 20.05.2021 | 23.07.2021 | Anhang 1 | Inhalt geändert | GS 2021.068 |
 | 16.09.2021 | 01.10.2021 | § 64 Abs. 1<sup>bis</sup> | geändert | GS 2021.079 |
 | 16.09.2021 | 01.10.2021 | Anhang 1 | Inhalt geändert | GS 2021.079 |
+| 13.01.2022 | 01.04.2022 | § 69 Abs. 1 | geändert | GS 2022.010 |
+| 13.01.2022 | 01.04.2022 | § 69a | Titel geändert | GS 2022.010 |
+| 13.01.2022 | 01.04.2022 | § 69a Abs. 1 | geändert | GS 2022.010 |
+| 13.01.2022 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.010 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1310,7 +1314,10 @@ GS 32.77
 | § 65 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.100 |
 | § 66 Abs. 1<sup>bis</sup> | 25.01.2001 | 01.03.2001 | eingefügt | GS 34.40 |
 | § 69 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.100 |
+| § 69 Abs. 1 | 13.01.2022 | 01.04.2022 | geändert | GS 2022.010 |
 | § 69a | 29.01.2009 | 01.07.2009 | eingefügt | GS 36.1130 |
+| § 69a | 13.01.2022 | 01.04.2022 | Titel geändert | GS 2022.010 |
+| § 69a Abs. 1 | 13.01.2022 | 01.04.2022 | geändert | GS 2022.010 |
 | § 70 Abs. 1 | 15.06.2017 | 01.07.2017 | geändert | GS 2017.035 |
 | § 70 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.100 |
 | § 70 Abs. 3 | 13.02.2014 | 01.07.2014 | eingefügt | GS 2014.027 |
@@ -1383,6 +1390,7 @@ GS 32.77
 | Anhang 1 | 13.02.2020 | 01.07.2020 | Inhalt geändert | GS 2020.015 |
 | Anhang 1 | 20.05.2021 | 23.07.2021 | Inhalt geändert | GS 2021.068 |
 | Anhang 1 | 16.09.2021 | 01.10.2021 | Inhalt geändert | GS 2021.079 |
+| Anhang 1 | 13.01.2022 | 01.04.2022 | Inhalt geändert | GS 2022.010 |
 
 [^1]: SGS 100
 [^2]: SGS 160
