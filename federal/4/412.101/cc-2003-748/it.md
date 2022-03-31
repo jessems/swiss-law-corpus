@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr)"
 short: "OFPr"
 lang: "it"
-version: "2021-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20210208/it/xml/fedlex-data-admin-ch-eli-cc-2003-748-20210208-it-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2003-748-20220401-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sulla formazione professionale
 
 (OFPr)
 
-del 19 novembre 2003 (Stato 8 febbraio 2021) (Stato 8 febbraio 2021)
+del 19 novembre 2003 (Stato 1° aprile 2022)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 65 capoverso 1 della legge del 13 dicembre 2002[^1]<br>sulla formazione professionale (LFPr),
+visto l’articolo 65 capoverso 1 della legge del 13 dicembre 2002[^1] <br>sulla formazione professionale (LFPr),
 
 ordina:
 
@@ -39,7 +39,7 @@ La Confederazione collabora di regola con organizzazioni del mondo del lavoro d�
 
 ###### Art. 2 Ricerca nel settore della formazione professionale (art. 4 LFPr)
 
-<sup>1</sup> La Segretearia di Stato per la formazione, la ricerca e l’innovazione (SEFRI)[^2] promuove la ricerca svizzera nel settore della formazione professionale fino a quando non è istituita un’infrastruttura stabile dal profilo organizzativo e delle risorse umane e di livello scientifico internazionalmente riconosciuto.
+<sup>1</sup> La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)[^2] promuove la ricerca svizzera nel settore della formazione professionale fino a quando non è istituita un’infrastruttura stabile dal profilo organizzativo e delle risorse umane e di livello scientifico internazionalmente riconosciuto.
 
 <sup>2</sup> Dieci anni dopo l’entrata in vigore della presente ordinanza, la Confederazione verifica se la ricerca nel settore della formazione professionale può essere integrata nelle strutture nazionali esistenti di promozione della ricerca quale settore della ricerca ordinaria in materia di formazione.
 
@@ -682,7 +682,7 @@ I contributi sono calcolati:
 
 <sup>1</sup> I contributi federali per prestazioni particolari di interesse pubblico ai sensi dell’articolo 55 LFPr coprono al massimo il 60 per cento dei costi. In caso di eccezioni motivate possono raggiungere l’80 per cento.
 
-<sup>1bis</sup> Sono considerate prestazioni particolari di interesse pubblico anche i provvedimenti e i progetti della cooperazione internazionale in materia di formazione professionale che contribuiscono al rafforzamento del sistema svizzero della formazione professionale.[^28]
+<sup>1bis</sup> ...[^28]
 
 <sup>2</sup>
 
@@ -1108,7 +1108,7 @@ Le seguenti ordinanze sono modificate come segue:
 [^25]: Abrogato dal n. I 1 dell’O del 7 nov. 2007 (nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
 [^26]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
 [^27]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
-[^28]: Introdotto dal n. I dell’O del 25 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3807).
+[^28]: Introdotto dal n. I dell’O del 25 set. 2015 (RU 2015 3807). Abrogato dall’art. 36 dell’O del 23 feb. 2022 sulla cooperazione e la mobilità internazionali in materia di formazione, con effetto dal 1° apr. 2022 (RU 2022 165).
 [^29]: Introdotto dal n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
 [^30]: Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6473).
 [^31]: Introdotto dal n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6473).

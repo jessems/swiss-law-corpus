@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinaziun dals 19 da november 2003 davart la furmaziun professiunala (OFPr)"
 short: "OFPr"
 lang: "rm"
-version: "2021-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20210208/rm/xml/fedlex-data-admin-ch-eli-cc-2003-748-20210208-rm-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20220401/rm/xml/fedlex-data-admin-ch-eli-cc-2003-748-20220401-rm-xml-8.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinaziun<br>davart la furmaziun professiunala
 
 (OFPr)
 
-dals 19 da november 2003 (versiun dals 8 da favrer 2021)
+dals 19 da november 2003 (versiun dal 1. d’avrigl 2022)
 
 Il Cussegl federal svizzer,
 
@@ -43,7 +43,7 @@ La Confederaziun collavura per regla cun organisaziuns dal mund da lavur naziuna
 
 <sup>1</sup> Il Secretariat da stadi per furmaziun, retschertga ed innovaziun (SEFRI)[^2] promova la perscrutaziun svizra davart la furmaziun professiunala, fin ch’ina infrastructura duraivla areguard il persunal e l’organisaziun ha cuntanschì il nivel scientific che vegn renconuschì sin plaun internaziunal.
 
-<sup>2</sup> 10 onns suenter l’entrada en vigur da questa ordinaziun examinescha la Confederaziun, sche la perscrutaziun davart la furmaziun professiunala po vegnir integrada en las structuras naziunalas existentas da la promoziun da la perscrutaziun sco in sectur da la perscrutaziun ordinaria da la furmaziun.
+<sup>2</sup> Diesch onns suenter l’entrada en vigur da questa ordinaziun examinescha la Confederaziun, sche la perscrutaziun davart la furmaziun professiunala po vegnir integrada en las structuras naziunalas existentas da la promoziun da la perscrutaziun sco in sectur da la perscrutaziun ordinaria da la furmaziun.
 
 <sup>3</sup> La perscrutaziun davart la furmaziun professiunala che vegn promovida da la Confederaziun è accordada cun la perscrutaziun da la furmaziun en general e cun il program da la statistica da furmaziun sco er cun l’economia e cun il mund da lavur.
 
@@ -437,7 +437,7 @@ Tgi che instruescha en la pratica u en scola la furmaziun fundamentala professiu
 
 ###### Art. 41 Persunas d’instrucziun en la furmaziun professiunala superiura (art. 29 al. 3 e 46 al. 2 LFPr)
 
-Il departament fixescha las pretensiuns minimalas per persunas d’instrucziun en scolas spezialisadas superiuras.
+Il DEFR fixescha las pretensiuns minimalas per persunas d’instrucziun en scolas spezialisadas superiuras.
 
 ###### Art. 42 Uras d’emprender
 
@@ -684,7 +684,7 @@ Las contribuziuns vegnan concedidas sco suonda:
 
 <sup>1</sup> Las contribuziuns federalas a favur da prestaziuns spezialas ch’èn d’in interess public tenor l’artitgel 55 LFPr cuvran maximalmain 60 pertschient dals custs. En cas excepziunals motivads pon vegnir concedidas contribuziuns fin ad 80 pertschient dals custs.
 
-<sup>1bis</sup> Sco prestaziuns spezialas ch’èn d’in interess public valan er mesiras e projects da la collavuraziun internaziunala concernent la furmaziun professiunala che gidan a rinforzar il sistem svizzer da la furmaziun professiunala.<sup>[^27]</sup>
+<sup>1bis</sup> …[^27]
 
 <sup>2</sup>
 
@@ -1001,7 +1001,7 @@ Las taxas che vegnan incassadas dal SEFRI per disposiziuns prendidas en emprima 
 
 <sup>1</sup> L’aboliziun e la midada dal dretg vertent vegnan regladas en l’agiunta.
 
-<sup>2</sup> Per l’aboliziun da reglaments da scolaziun ch’èn vegnids decretads dal departament sa basond sin l’artitgel 12 da la Lescha federala dals 19 d’avrigl 1978[^57] davart la furmaziun professiunala, è cumpetent il SEFRI.
+<sup>2</sup> Per l’aboliziun da reglaments da scolaziun ch’èn vegnids decretads dal DEFR sa basond sin l’artitgel 12 da la Lescha federala dals 19 d’avrigl 1978[^57] davart la furmaziun professiunala, è cumpetent il SEFRI.
 
 ## 3. part Disposiziuns transitoricas
 
@@ -1027,7 +1027,7 @@ Las taxas che vegnan incassadas dal SEFRI per disposiziuns prendidas en emprima 
 
 Ils diploms survegnids tenor il dretg vegl – il diplom federal I e II per magisters da gimnastica e da sport, il diplom «magister da sport SAP» ed il diplom da bachelor en sport da la Scola auta federala da sport a Magglingen – valan sco qualificaziuns d’instruir tenor l’alinea 3 da l’artitgel 46.
 
-###### Art. 77 Contribuziuns pauschalas (art. 73 al. 3 e al. 4 LFPr)
+###### Art. 77 Contribuziuns pauschalas (art. 73 al. 3 e 4 LFPr)
 
 <sup>1</sup> Las incumbensas dals chantuns tenor l’artitgel 53 alinea 2 LFPr vegnan cofinanziadas cumplainamain da la Confederaziun sur las contribuziuns pauschalas tenor la LFPr e tenor questa ordinaziun, e quai a partir dal 5. onn dapi l’entrada en vigur da la LFPr.
 
@@ -1099,7 +1099,7 @@ Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 [^14]: SR 837.0
 [^15]: Versiun tenor la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
 [^16]: Versiun tenor la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
-[^17]: La glista po vegnir consultada sut www.bvz.admin.ch.
+[^17]: La glista po vegnir consultada sut www.bvz.admin.ch
 [^18]: Versiun tenor la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
 [^19]: Abolì la frasa tras la cifra 2 da l’agiunta da l’urden da taxas dal UFFT dals 16 da zer. 2006, cun effect dapi il 1. d’avust 2006 (AS 2006 2639).
 [^20]: Versiun tenor la cifra 3 da l’artitgel 82 da l’O davart la promoziun dal sport dals 23 da matg 2012, en vigur dapi il 1. d’oct. 2012 (AS 2012 3967).
@@ -1109,7 +1109,7 @@ Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 [^24]: Abolì tras la cifra I 1 da l’O dals 7 da nov. 2007 davart la gulivaziun da finanzas e la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns, cun effect dapi il 1. da schan. 2008 (AS 2007 5823).
 [^25]: Versiun tenor la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
 [^26]: Versiun tenor la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
-[^27]: Integrà tras la cifra I da l’O dals 25 da sett. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 3807).
+[^27]: Integrà tras la cifra I da l’O dals 25 da sett. 2015 (AS 2015 3807). Abolì tras l’art. 36 da l’O dals 23 da favr. 2022 davart la collavuraziun e la mobilitad internaziunala en il sectur da la furmaziun, cun effect dapi il 1. d’avr. 2022 (AS 2022 165).
 [^28]: Integrà tras la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
 [^29]: Versiun tenor la cifra I da l’O dals 14 da nov. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6473).
 [^30]: Integrà tenor la cifra I da l’O dals 14 da nov. 2012, en vigur dapi il 1. da schan. 2013 (AS 2012 6473).
@@ -1117,9 +1117,9 @@ Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 [^32]: Abolì tras la cifra I da l’O dals 15 da sett. 2017, cun effect dapi il 1. da schan. 2018 (AS 2017 5147).
 [^33]: Integrà tras la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
 [^34]: SR 616.1
-[^35]: La cunvegna po vegnir consultada sin la pagina d’internet da la Conferenza svizra dals directurs chantunals da l’educaziun publica (CDEP) sut www.edk.ch > Arbeiten > Finanzierungs-Vereinbarungen > Höhere Fachschulen.
+[^35]: La cunvegna po vegnir consultada sin la pagina d’internet da la Conferenza svizra dals directurs chantunals da l’educaziun publica (CDEP) sut www.edk.ch > Arbeiten > Finanzierungs-Vereinbarungen > Höhere Fachschulen
 [^36]: SR 170.512
-[^37]: La glista po vegnir consultada sut www.sbfi.admin.ch/hbb-finanzierung.
+[^37]: La glista po vegnir consultada sut www.sbfi.admin.ch/hbb-finanzierung
 [^38]: Versiun tenor la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
 [^39]: Versiun tenor la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
 [^40]: Integrà tras la cifra I da l’O dals 3 da dec. 2010, en vigur dapi il 1. da schan. 2011 (AS 2010 6005).
@@ -1139,14 +1139,14 @@ Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 [^54]: Integrà tras la cifra 2 da l’agiunta da l’urden da taxas dal UFFT dals 16 da zer. 2006, en vigur dapi il 1. d’avust 2006 (AS 2006 2639).
 [^55]: SR 412.109.3
 [^56]: La rectificaziun dals 8 da favr. 2021 concerna mo il text franzos (AS 2021 74).
-[^57]: [AS 1979 1687, 1985 660 cifra I 21, 1987 600 art. 17 cifra 3, 1991 857 agiunta cifra 4, 1992 288 agiunta cifra 17 2521 art. 55 cifra 1, 1996 2588 art. 25 al. 2 ed agiunta cifra 1, 1998 1822 art. 2, 1999 2374 cifra I 2, 2003 187 agiunta cifra II 2. AS 2003 4557 agiunta cifra I 1]
-[^58]: [AS 1979 1687, 1985 660 cifra I 21, 1987 600 art. 17 cifra 3, 1991 857 agiunta cifra 4, 1992 288 agiunta cifra 17 2521 art. 55 cifra 1, 1996 2588 art. 25 al. 2 ed agiunta cifra 1, 1998 1822 art. 2, 1999 2374 cifra I 2, 2003 187 agiunta cifra II 2. AS 2003 4557 agiunta cifra I 1]
+[^57]: [AS 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 cifra 3; 1991 857 agiunta cifra 4; 1992 288 agiunta cifra 17, 2521 art. 55 cifra 1; 1996 2588 art. 25 al. 2 ed agiunta cifra 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 agiunta cifra II 2. AS 2003 4557 agiunta cifra I 1]
+[^58]: [AS 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 cifra 3; 1991 857 agiunta cifra 4; 1992 288 agiunta cifra 17, 2521 art. 55 cifra 1; 1996 2588 art. 25 al. 2 ed agiunta cifra 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 agiunta cifra II 2. AS 2003 4557 agiunta cifra I 1]
 [^59]: Abolì tras la cifra 1 da l’agiunta da l’O dals 14 da dec. 2018, cun effect dapi il 1. da favr. 2019 (AS 2019 155).
 [^60]: Integrà tras la cifra 3 da l’artitgel 82 da l’O per la promoziun dal sport dals 23 da matg 2012, en vigur dapi il 1. d’oct. 2012 (AS 2012 3967).
-[^61]: [AS 1979 1687, 1985 660 cifra I 21, 1987 600 art. 17 cifra 3, 1991 857 agiunta cifra 4, 1992 288 agiunta cifra 17 2521 art. 55 cifra 1, 1996 2588 art. 25 al. 2 ed agiunta cifra 1, 1998 1822 art. 2, 1999 2374 cifra I 2, 2003 187 agiunta cifra II 2. AS 2003 4557 agiunta cifra I 1]
+[^61]: [AS 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 cifra 3; 1991 857 agiunta cifra 4; 1992 288 agiunta cifra 17, 2521 art. 55 cifra 1; 1996 2588 art. 25 al. 2 ed agiunta cifra 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 agiunta cifra II 2. AS 2003 4557 agiunta cifra I 1]
 [^62]: SR 910.1
 [^63]: SR 921.0
 [^64]: [AS 1992 1973. AS 2003 4557 agiunta I 2]
 [^65]: Integrà tras la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
-[^66]: [AS 1979 1712, 1985 670 cifra I 1, 1993 7, 1998 1822 art. 26, 2001 979 cifra II]
+[^66]: [AS 1979 1712; 1985 670 cifra I 1; 1993 7; 1998 1822 art. 26; 2001 979 cifra II]
 [^67]: Las midadas pon vegnir consultadas en la AS 2003 5047.
