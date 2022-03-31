@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Verordnung vom 19. November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV)"
 short: "BBV"
 lang: "de"
-version: "2021-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20210208/de/xml/fedlex-data-admin-ch-eli-cc-2003-748-20210208-de-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2003-748-20220401-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung über die Berufsbildung
 
 (Berufsbildungsverordnung, BBV)
 
-vom 19. November 2003 (Stand am 8. Februar 2021) (Stand am 8. Februar 2021)
+vom 19. November 2003 (Stand am 1. April 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -682,7 +682,7 @@ Die Beiträge bemessen sich:
 
 <sup>1</sup> Die Bundesbeiträge für besondere Leistungen im öffentlichen Interesse nach Artikel 55 BBG decken höchstens 60 Prozent des Aufwandes. In begründeten Ausnahmen können bis zu 80 Prozent gewährt werden.
 
-<sup>1bis</sup> Als besondere Leistungen im öffentlichen Interesse gelten auch Massnahmen und Vorhaben der internationalen Berufsbildungszusammenarbeit, die zur Stärkung des schweizerischen Berufsbildungssystems beitragen.[^27]
+<sup>1bis</sup> …[^27]
 
 <sup>2</sup>
 
@@ -1107,7 +1107,7 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^24]: Aufgehoben durch Ziff. I 1 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
 [^25]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5147).
 [^26]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5147).
-[^27]: Eingefügt durch Ziff. I der V vom 25. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3807).
+[^27]: Eingefügt durch Ziff. I der V vom 25. Sept. 2015 (AS 2015 3807). Aufgehoben durch Art. 36 der V vom 23. Febr. 2022 über die internationale Zusammenarbeit und Mobilität in der Bildung, mit Wirkung seit 1. April 2022 (AS 2022 165).
 [^28]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5147).
 [^29]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6473).
 [^30]: Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6473).
@@ -1137,14 +1137,14 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^54]: Eingefügt durch Anhang Ziff. 2 der Gebührenverordnung SBFI vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2639).
 [^55]: SR 412.109.3
 [^56]: Die Berichtigung vom 8. Febr. 2021 betrifft nur den französischen Text (AS 2021 74).
-[^57]: [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4, 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
-[^58]: [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4, 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
+[^57]: [AS 1979 1687; 1985 660 Ziff. I 21; 1987 600 Art. 17 Ziff. 3; 1991 857 Anhang Ziff. 4; 1992 288 Anhang Ziff. 17, 2521 Art. 55 Ziff. 1; 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1; 1998 1822 Art. 2; 1999 2374 Ziff. I 2; 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
+[^58]: [AS 1979 1687; 1985 660 Ziff. I 21; 1987 600 Art. 17 Ziff. 3; 1991 857 Anhang Ziff. 4; 1992 288 Anhang Ziff. 17, 2521 Art. 55 Ziff. 1; 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1; 1998 1822 Art. 2; 1999 2374 Ziff. I 2; 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
 [^59]: Aufgehoben durch Anhang Ziff. 1 der V vom 14. Dez. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 155).
 [^60]: Eingefügt durch Art. 82 Ziff. 3 der Sportförderungsverordnung vom 23. Mai 2012, in Kraft seit 1. Okt. 2012 (AS 2012 3967).
-[^61]: [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4, 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
+[^61]: [AS 1979 1687; 1985 660 Ziff. I 21; 1987 600 Art. 17 Ziff. 3; 1991 857 Anhang Ziff. 4; 1992 288 Anhang Ziff. 17, 2521 Art. 55 Ziff. 1; 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1; 1998 1822 Art. 2; 1999 2374 Ziff. I 2; 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
 [^62]: SR 910.1
 [^63]: SR 921.0
 [^64]: [AS 1992 1973. AS 2003 4557 Anhang I 2]
 [^65]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5147).
-[^66]: [AS 1979 1712, 1985 670 Ziff. I 1, 1993 7, 1998 1822 Art. 26, 2001 979 Ziff. II]
+[^66]: [AS 1979 1712; 1985 670 Ziff. I 1; 1993 7, 1998 1822 Art. 26; 2001 979 Ziff. II]
 [^67]: Die Änderungen können unter AS 2003 5047 konsultiert werden.

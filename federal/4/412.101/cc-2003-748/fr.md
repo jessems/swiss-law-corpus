@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)"
 short: "OFPr"
 lang: "fr"
-version: "2021-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20210208/fr/xml/fedlex-data-admin-ch-eli-cc-2003-748-20210208-fr-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2003-748-20220401-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la formation professionnelle
 
 (OFPr)
 
-du 19 novembre 2003 (Etat le 8 février 2021)
+du 19 novembre 2003 (État le 1<sup>er</sup> avril 2022)
 
 Le Conseil fédéral suisse,
 
@@ -682,7 +682,7 @@ Elles sont accordées comme suit:
 
 <sup>1</sup> Les subventions fédérales en faveur de prestations particulières d’intérêt public, visées à l’art. 55 LFPr, couvrent au maximum 60 % des coûts. En cas d’exceptions fondées, elles peuvent atteindre jusqu’à 80 % des coûts.
 
-<sup>1bis</sup> Sont également considérés comme prestations particulières d’intérêt public les mesures et les projets du domaine de la coopération internationale en matière de formation professionnelle qui contribuent au renforcement du système suisse de formation professionnelle.[^26]
+<sup>1bis</sup> ...[^26]
 
 <sup>2</sup>
 
@@ -1106,7 +1106,7 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^23]: Abrogé par le ch. I 1 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2007 (RO 2007 5823).
 [^24]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5147).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5147).
-[^26]: Introduit par le ch. I de l’O du 25 sept. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 3807).
+[^26]: Introduit par le ch. I de l’O du 25 sept. 2015 (RO 2015 3807). Abrogé par l’art. 36 de l’O du 23 fév. 2022 sur la coopération et la mobilité internationales en matière de formation, avec effet au 1er avr. 2022 (RO 2022 165).
 [^27]: Introduit par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5147).
 [^28]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6473).
 [^29]: Introduit par le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6473).
@@ -1136,7 +1136,7 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^53]: Introduit par l’annexe ch. 2 de l’O du 16 juin 2006 sur les émoluments du SEFRI, en vigueur depuis le 1er août 2006 (RO 2006 2639).
 [^54]: RS 412.109.3
 [^55]: Erratum du 8 fév. 2021 (RO 2021 74).
-[^56]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
+[^56]: [RO 1979 1687; 1985 660 ch. I 21; 1987 600 art. 17 ch. 3; 1991 857 annexe ch. 4; 1992 288 annexe ch. 17, 2521 art. 55 ch. 1; 1996 2588 art. 25 al. 2 et annexe ch. 1; 1998 1822 art. 2; 1999 2374 ch. I 2; 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
 [^57]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
 [^58]: Abrogés par l’annexe ch. 1 de l’O du 14 déc. 2018, avec effet au 1er fév. 2019 (RO 2019 155).
 [^59]: Introduit par l’art. 82 ch. 3 de l’O du 23 mai 2012 sur l’encouragement du sport, en vigueur depuis le 1er oct. 2012 (RO 2012 3967).
