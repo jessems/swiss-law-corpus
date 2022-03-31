@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "233.211"
 title: "Vollzugsverordnung zum Kantonalen Ordnungsbussengesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/85966/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/219114/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17487"
 format: "pdf-layout"
 ---
@@ -15,53 +15,58 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 2 des Kantonalen Ordnungsbussengesetzes vom 18. Februar 2009,[^2]
+gestützt auf §§ 2 Abs. 2 und 13 Abs. 3 des Kantonalen Ordnungsbussengesetzes vom 18. Februar 2009 (KOBG)[^2] und § 30 des Polizeigesetzes vom 22. März 2000[^3] sowie das Ordnungsbussengesetz vom18. März 2016 (OBG)[^4] und die Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)[^5],
 
-beschliesst:
+beschliesst:[^6]
 
-###### § 1 Ermächtigte Kontrollorgane
+###### § 1[^7] Ermächtigte Kontrollorgane
 
-<sup>1</sup> Zur Erhebung von Ordnungsbussen gemäss Bussenkatalog sind neben den Angehörigen des Polizeikorps folgende kantonalen Funktionäre ermächtigt:
+<sup>1</sup> Die Angehörigen des Polizeikorps erheben sämtliche Ordnungsbussen nach der Ordnungsbussengesetzgebung von Bund und Kanton.
 
-- a) Kantons-, Kreis- und Revierförster bzw. -försterinnen im Bereich des Natur- und Umweltschutzes;
-- b) Fachangestellte mit Aufgaben der Naturschutzaufsicht im Bereich des Natur- und Umweltschutzes sowie der kantonalen Naturschutzgebiete;
-- c) Naturschutzaufseher und -aufseherinnen im Bereich der kantonalen Naturschutzgebiete;
-- d) Jagdverwalter bzw. -verwalterin sowie Wildhüter bzw. -hüterinnen im Bereich der Jagd, der Fischerei, des Natur- und Umweltschutzes sowie der kantonalen Naturschutzgebiete;
-- e) Fischereiverwalter bzw. -verwalterinnen sowie Fischereiaufseher und -aufseherinnen im Bereich der Fischerei.
+<sup>2</sup> Angehörige anderer kantonaler Polizeikorps sind im Rahmen der interkantonalen Polizeizusammenarbeit zur Erhebung von kantonalen und bundesrechtlichen Ordnungsbussen berechtigt, soweit dies gesetzlich oder vertraglich vorgesehen ist.
 
-<sup>2</sup> Die ermächtigten Kontrollorgane sind in ihrem Zuständigkeitsgebiet auch zur Bussenerhebung bei Übertretungen gemäss Ziff. 1.3, 1.8, 1.9 und 1.10 des Bussenkatalogs befugt.
+<sup>3</sup> Weitere Ordnungsbussenkompetenzen werden wie folgt eingeräumt:
+
+|  | zuständiges Kontrollorgan | KOBG | OBV |
+|---|---|---|---|
+| a) | Fachangestellte des Amtes für Migration mit Weisungsbefugnissen |  | Bussenliste 2: Ausländer- und Integrations- sowie Asylgesetzgebung |
+| b) | Fachangestellte des Amtes für Arbeit mit Aufgaben der Gewerbeaufsicht |  | Bussenliste 2: Unlauterer Wettbewerb, Schutz vor Passivrauchen sowie Reisendengewerbe |
+| c) | Kantons-, Kreis- und Revierförster | Bussenkatalog: Ziff. 1.3, 1.8, 1.9, 1.10 sowie Wald-, Natur- und Heimatschutzgesetzgebung | Bussenliste 2: Wald-, Natur- und Heimatschutzgesetzgebung |
+| d) | Fachangestellte mit Aufgaben der Naturschutzaufsicht sowie Naturschutzaufseher | Bussenkatalog: Ziff. 1.3, 1.8, 1.9, 1.10 sowie Wald-, Natur- und Heimatschutzgesetzgebung | Bussenliste 2: Wald-, Natur- und Heimatschutzgesetzgebung |
+| e) | Jagdverwalter und Wildhüter | Bussenkatalog: Ziff. 1.3, 1.8, 1.9, 1.10 sowie Jagd-, Fischerei-, Natur- und Heimatschutzgesetzgebung | Bussenliste 2: Jagd-, Fischerei-, Wald-, Natur- und Heimatschutzgesetzgebung |
+| f) | Fischereiverwalter und Fischereiaufseher | Bussenkatalog: Ziff. 1.3, 1.8, 1.9, 1.10 sowie Fischereigesetzgebung | Bussenliste 2: Fischereigesetzgebung |
 
 <sup>3</sup> Die zuständigen Ämter bezeichnen die einzelnen Funktionäre, welche zur Bussenerhebung befugt sind und statten sie mit amtlichen Ausweisen aus.
 
-###### § 2[^3] Sicherstellung
+###### § 2[^8] Formulare
 
-<sup>1</sup> Kann die fehlbare Person, die über keinen schweizerischen Wohnsitz verfügt, die Ordnungsbusse nicht sofort bezahlen, hat sie für deren Entrichtung eine angemessene Sicherheit zu leisten.
+Die Kantonspolizei stellt den zuständigen Amtsstellen die Quittungs- und Bedenkfristformulare für die Ordnungsbussen nach Bundesrecht und kantonalem Recht zur Verfügung.
 
-<sup>2</sup> Lehnt sie das Ordnungsbussenverfahren ab, stellt das Kontrollorgan nach den Bestimmungen der Schweizerischen Strafprozessordnung[^4] Gegenstände oder Vermögenswerte von ihr oder einer Drittperson für die Durchführung des ordentlichen Verfahrens vorläufig sicher.
+###### § 3[^9]
 
-###### § 3[^5] Ordnungsbusse und ordentliches Verfahren
+###### § 4[^10] Durchführung und Aufsicht
 
-Eine Ordnungsbusse gemäss Bussenkatalog kann auch im ordentlichen Verfahren ausgefällt werden. Die Voraussetzungen und das Verfahren richten sich im Übrigen nach dem kantonalen Ordnungsbussengesetz.
+<sup>1</sup> Die Kantonspolizei kann für die einwandfreie und einheitliche Durchführung des Ordnungsbussenverfahrens und die Kontrolle des Inkassos Weisungen erlassen.
 
-###### § 4 Durchführung und Aufsicht
+<sup>2</sup> Das Sicherheitsdepartement koordiniert und beaufsichtigt den Vollzug des Ordnungsbussenverfahrens nach Bundesrecht und kantonalem Recht.
 
-<sup>1</sup> Die Kantonspolizei vollzieht das Ordnungsbussenverfahren, soweit in dieser Verordnung oder in andern kantonalen Erlassen keine besonderen Zuständigkeiten festgelegt sind. Sie kann für die einwandfreie Durchführung und die Kontrolle des Inkassos Weisungen erlassen.
-
-<sup>2</sup> Das Sicherheitsdepartement koordiniert und beaufsichtigt den Vollzug des Ordnungsbussenverfahrens.
-
-###### § 5 Ordnungsbussenerträge
-
-Die durch die Kontrollorgane erhobenen Ordnungsbussen fallen in die Staatskasse.
+###### § 5[^11]
 
 ###### § 6 Inkraftsetzung
 
-<sup>1</sup> Diese Vollzugsverordnung tritt am 1. September 2009[^6] in Kraft.
+<sup>1</sup> Diese Vollzugsverordnung tritt am 1. September 2009[^12] in Kraft.
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-74 mit Änderungen vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131m) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 22-74 mit Änderungen vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131m), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 22. März 2022 (GS 26-74).
 [^2]: SRSZ 233.210.
-[^3]: Abs. 2 in der Fassung vom 7. Dezember 2010.
-[^4]: SR 312.
-[^5]: Fassung vom 17. Dezember 2013.
-[^6]: Abl 2009 1987; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^3]: SRSZ 520.110.
+[^4]: SR 314.1.
+[^5]: SR 314.11.
+[^6]: Ingress in der Fassung vom 22. März 2022.
+[^7]: Abs. 1 bis 3 in der Fassung vom und Abs. 4 neu eingefügt am 22. März 2022, bisheriger Abs. 3 wird zu Abs. 4.
+[^8]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 22. März 2022.
+[^9]: Aufgehoben am 22. März 2022.
+[^10]: Abs. 1 und 2 in der Fassung vom 22. März 2022.
+[^11]: Aufgehoben am 22. März 2022.
+[^12]: Abl 2009 1987; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 22. März 2022 am 1. April 2022 (Abl 2022 823) in Kraft getreten.
