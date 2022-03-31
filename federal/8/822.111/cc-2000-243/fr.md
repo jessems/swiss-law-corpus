@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordonnance 1 du 10 mai 2000 relative à la loi sur le travail (OLT 1)"
 short: "OLT 1"
 lang: "fr"
-version: "2022-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20220310/fr/xml/fedlex-data-admin-ch-eli-cc-2000-243-20220310-fr-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2000-243-20220401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 1<br>relative à la loi sur le travail
 
 (OLT 1)
 
-du 10 mai 2000 (Etat le 10 mars 2022)
+du 10 mai 2000 (Etat le 1<sup>er</sup> avril 2022)
 
 <sup>Le Conseil fédéral suisse,</sup>
 
@@ -298,49 +298,58 @@ Le travail supplémentaire peut également être effectué de nuit ou le dimanch
 
 ## Section 5 Travail de nuit ou du dimanche et travail continu: Conditions
 
-###### Art. 27 Besoin urgent (art. 17, 19 et 24 LTr)
+###### Art. 27[^13] Besoin urgent (art. 17, 19 et 24 LTr)
 
 <sup>1</sup>
 
-Le besoin urgent est établi lorsque s’imposent:
+Le besoin urgent de faire appel au travail de nuit ou du dimanche au sens des art. 17, al. 3, 19, al. 3, et 24, al. 3, de la loi est établi lorsque:
 
-- a. des travaux supplémentaires imprévus qui ne peuvent être différés et qu’aucune planification ou mesure organisationnelle ne permet d’exécuter de jour, pendant les jours ouvrables, ou
-- b. des travaux que des raisons de sûreté publique ou de sécurité technique exigent d’effectuer de nuit ou le dimanche, ou
-- c. des interventions de durée limitée, de nuit ou le dimanche, dans le cadre d’événements de société ou de manifestations d’ordre culturel ou sportif procédant des spécificités et coutumes locales ou des besoins particuliers de la clientèle.
+- a. aucune planification ou mesure organisationnelle ne permet d’exécuter des travaux le jour ou le soir pendant les jours ouvrables, et
+- b.
+  l’une des conditions suivantes est remplie:
+  - 1. il s’agit de travaux additionnels qui ne peuvent être différés,
+  - 2. l’exécution de ces travaux est nécessaire la nuit ou le dimanche pour des motifs liés à la santé ou à la sécurité des travailleurs ou pour d’autres motifs d’intérêt public.
 
 <sup>2</sup>
 
-Il y a besoin urgent de travail de nuit au sens de l’art. 17, al. 4, de la loi lorsqu’une entreprise dont le système d’organisation du temps de travail comporte deux équipes:
+Le besoin urgent est en outre établi lorsque s’imposent des interventions de durée limitée de nuit ou le dimanche pour:
+
+- a. des événements spéciaux d’entreprises ouverts au public, tels que des anniversaires;
+- b. des manifestations liées à des spécificités locales.
+
+<sup>3</sup>
+
+Le besoin urgent de faire appel au travail de nuit au sens de l’art. 17, al. 4, de la loi est établi lorsqu’une entreprise dont le système d’organisation du temps de travail comporte deux équipes:
 
 - a. est régulièrement tributaire d’une durée d’exploitation de 18 heures en raison de sa charge quotidienne de travail;
 - b. n’exige pas plus d’une heure de travail située au début ou à la fin du travail de nuit, et
 - c. se prémunit ainsi contre la nécessité d’une intervention additionnelle de nuit entre 24 heures et 5 heures.
 
-###### Art. 28 Indispensabilité du travail de nuit et du dimanche (art. 17, 19 et 24 LTr)
+###### Art. 28[^14] Indispensabilité du travail de nuit ou du dimanche (art. 17, 19 et 24 LTr)
 
 <sup>1</sup>
 
-Il y a indispensabilité technique lorsqu’un procédé de travail ou des travaux ne peuvent être interrompus ou reportés, notamment en raison:
+Il y a indispensabilité technique de faire appel au travail de nuit ou du dimanche au sens des art. 17, al. 2, 19, al. 2, et 24, al. 2, de la loi lorsqu’un procédé de travail ou des travaux ne peuvent être interrompus, reportés ou organisés autrement notamment pour l’une des raisons suivantes:
 
-- a. des inconvénients majeurs et inacceptables que leur interruption ou leur report comporterait pour la production et le produit du travail ou les installations de l’entreprise;
-- b. des risques qui en résulteraient pour la santé des travailleurs ou pour le voisinage de l’entreprise.
+- a. des inconvénients majeurs et inacceptables seraient engendrés pour la production et le produit du travail ou les installations de l’entreprise;
+- b. des risques en résulteraient pour la santé ou la sécurité des travailleurs ou pour le voisinage de l’entreprise;
+- c. la chaîne d’approvisionnement ou le flux de marchandises entre des entreprises ou en leur sein serait interrompu ou l’approvisionnement de la population en biens qui lui sont quotidiennement nécessaires ne serait pas garanti.
 
 <sup>2</sup>
 
-Il y a indispensabilité économique lorsque:
+Il y a indispensabilité économique de faire appel au travail de nuit ou du dimanche au sens des art. 17, al. 2, 19, al. 2, et 24, al. 2, de la loi lorsque l’une des conditions suivantes est remplie:
 
-- a. l’interruption et la reprise d’un procédé de travail engendrent des coûts supplémentaires considérables susceptibles de compromettre fortement la compétitivité de l’entreprise par rapport à ses concurrents s’il ne peut être fait appel au travail de nuit ou du dimanche;
-- b. le procédé de travail utilisé requiert inévitablement un investissement considérable, impossible à amortir sans travail de nuit ou du dimanche, ou que
-- c. la compétitivité de l’entreprise est fortement compromise face aux pays à niveau social comparable, où la durée du travail est plus longue et les conditions de travail différentes, et que la délivrance du permis, selon toute vraisemblance, assure le maintien de l’emploi.
+- a. le procédé de travail utilisé requiert inévitablement un investissement élevé, impossible à amortir sans faire appel au travail de nuit ou du dimanche;
+- b. l’interruption et la reprise d’un procédé de travail engendrent des coûts supplémentaires élevés susceptibles de compromettre fortement la compétitivité de l’entreprise par rapport à ses concurrents s’il ne peut être fait appel au travail de nuit ou du dimanche.
 
 <sup>3</sup>
 
-Sont assimilés à l’indispensabilité économique les besoins particuliers des consommateurs que l’intérêt public exige de satisfaire et auxquels il est impossible de répondre sans faire appel au travail de nuit ou du dimanche. Sont réputés besoins particuliers:
+Sont assimilés à l’indispensabilité économique les besoins particuliers des consommateurs:
 
-- a. les biens ou services indispensables quotidiennement et dont une grande partie de la population considérerait le défaut comme une carence majeure, et dont
-- b. la nécessité est permanente ou se manifeste plus particulièrement de nuit ou le dimanche.
+- a. que l’intérêt public exige de satisfaire compte tenu du caractère indispensable de biens ou de services pour les consommateurs concernés, et
+- b. auxquels il est impossible de répondre sans faire appel au travail de nuit ou du dimanche.
 
-<sup>4</sup> Il y a présomption d’indispensabilité pour les procédés de production et de travail énumérés à l’annexe.
+<sup>4</sup> Il y a présomption d’indispensabilité de travail de nuit ou du dimanche pour les procédés de travail énumérés à l’annexe et pour les procédés de travail indissociables de ces derniers, en particulier les travaux préparatoires, les contrôles de qualité et les travaux de logistique.
 
 ## Section 6 Formes particulières du travail de nuit
 
@@ -368,9 +377,9 @@ Une durée de 10 heures de travail comprise dans un intervalle de 12 heures au s
 
 <sup>1</sup>
 
-Le travail de nuit pendant une période de plus de six semaines mais ne dépassant pas douze semaines sans alternance avec un travail de jour au sens de l’art. 25, al. 3, de la loi est admis pour autant:[^13]
+Le travail de nuit pendant une période de plus de six semaines mais ne dépassant pas douze semaines sans alternance avec un travail de jour au sens de l’art. 25, al. 3, de la loi est admis pour autant:[^15]
 
-- a.[^14] qu’il soit indispensable pour des raisons d’exploitation ou que la majorité des travailleurs concernés demandent par écrit que l’on renonce à l’alternance entre travail de jour et travail de nuit parce que l’alternance n’est pour eux pas acceptable, en particulier pour des raisons personnelles ou familiales;
+- a.[^16] qu’il soit indispensable pour des raisons d’exploitation ou que la majorité des travailleurs concernés demandent par écrit que l’on renonce à l’alternance entre travail de jour et travail de nuit parce que l’alternance n’est pour eux pas acceptable, en particulier pour des raisons personnelles ou familiales;
 - b. que le travailleur y ait consenti par écrit, et
 - c. que, sur une durée de 24 semaines, les périodes de travail du jour soient, dans leur totalité, au moins de durée égale aux périodes de travail de nuit.
 
@@ -380,14 +389,14 @@ Le travail de nuit pendant une période de plus de douze semaines sans alternanc
 
 - a. qu’il soit indispensable pour des raisons d’exploitation ou que la majorité des travailleurs concernés demandent par écrit que l’on renonce à l’alternance entre travail de jour et travail de nuit parce que l’alternance n’est pour eux pas acceptable, en particulier pour des raisons personnelles ou familiales;
 - b. que le travailleur y ait consenti par écrit, et
-- c. que les conditions fixées à l’art. 29, al. 1, let. a à d, soient remplies. [^15]
+- c. que les conditions fixées à l’art. 29, al. 1, let. a à d, soient remplies. [^17]
 
 <sup>2bis</sup>
 
 Il y a indispensabilité pour des raisons d’exploitation au sens des al. 1, let. a, et 2, let. a:
 
 - a. lorsqu’il s’agit d’un travail de nuit pour lequel il n’existe pas de travail de jour et du soir correspondant, ou
-- b. lorsqu’il n’est pas possible de recruter sur le marché du travail habituel suffisamment de personnel qualifié pour constituer des équipes travaillant en alternance. [^16]
+- b. lorsqu’il n’est pas possible de recruter sur le marché du travail habituel suffisamment de personnel qualifié pour constituer des équipes travaillant en alternance. [^18]
 
 <sup>3</sup>
 
@@ -429,7 +438,7 @@ Sont réputés équivalents d’autres temps de repos compensatoire prévus par 
 - a. qui accorde aux travailleurs occupés de nuit un supplément spécifique de temps libre en compensation du travail ainsi fourni, et
 - b. qui fixe pour ce supplément de temps libre une durée globale équivalente au temps de repos supplémentaire de 10 %.
 
-###### Art. 32a[^17] Supplément de salaire et repos compensatoire en cas de travail le dimanche ou un jour férié (art. 19, al. 3, LTr)
+###### Art. 32a[^19] Supplément de salaire et repos compensatoire en cas de travail le dimanche ou un jour férié (art. 19, al. 3, LTr)
 
 <sup>1</sup> Est réputé travail du dimanche à caractère temporaire l’activité d’un travailleur occupé pendant au maximum six dimanches, jours fériés légaux inclus, par année civile.
 
@@ -459,10 +468,10 @@ Sont réputés équivalents d’autres temps de repos compensatoire prévus par 
 
 <sup>4</sup>
 
-Les systèmes d’exploitation comportant trois équipes ou plus à la totalité desquelles le travailleur participe successivement sont soumis aux exigences suivantes:[^18]
+Les systèmes d’exploitation comportant trois équipes ou plus à la totalité desquelles le travailleur participe successivement sont soumis aux exigences suivantes:[^20]
 
 - a. la durée d’un poste n’excède pas 10 heures, pauses incluses;
-- b. [^19] la rotation des équipes s’effectue du matin vers le soir, et du soir vers la nuit (rotation vers l’avant); la rotation en sens inverse est admise à titre exceptionnel si la majorité des travailleurs concernés en font la demande par écrit;
+- b. [^21] la rotation des équipes s’effectue du matin vers le soir, et du soir vers la nuit (rotation vers l’avant); la rotation en sens inverse est admise à titre exceptionnel si la majorité des travailleurs concernés en font la demande par écrit;
 - c. le travail supplémentaire au sens de l’art. 25 n’est admis que les jours ouvrables ordinairement chômés, pour autant qu’ils ne coïncident pas avec une période de repos ou de repos compensatoire légale.
 
 ###### Art. 35 Suppression de l’alternance des équipes en cas de travail du matin ou du soir (art. 25, al. 3, LTr)
@@ -515,45 +524,45 @@ Pour autant que le dimanche couvre la période comprise entre le samedi à 23 h 
 L’occupation de travailleurs en équipes de fin de semaine entre le jeudi soir (20 heures) et le lundi matin (de 5 à 7 heures) est admise pour autant:
 
 - a. que le travailleur concerné n’exerce – sauf circonstances exceptionnelles telles qu’intérims en cas de vacances – pas d’autre activité salariée le reste de la semaine;
-- b.[^20] qu’aucun poste n’impose au travailleur plus de 10 heures de travail dans un intervalle de 12 heures; s’il effectue, une nuit, 10 heures de travail dans un intervalle de 12 heures, le travailleur peut être occupé pendant trois nuits au maximum;
+- b.[^22] qu’aucun poste n’impose au travailleur plus de 10 heures de travail dans un intervalle de 12 heures; s’il effectue, une nuit, 10 heures de travail dans un intervalle de 12 heures, le travailleur peut être occupé pendant trois nuits au maximum;
 - c. qu’aucune réduction de la durée de 11 heures de repos quotidien n’ait lieu;
 - d. que le travailleur ne soit pas appelé à fournir de travail supplémentaire selon l’art. 25, et
 - e. que le travailleur dispose, par année civile, d’un minimum de cinq jours de repos tombant un dimanche.
 
 ## Section 10 Permis concernant la durée du travail
 
-###### Art. 40 Compétence en matière de délivrance de permis: critères distinctifs (art. 17, 19 et 24 LTr)
+###### Art. 40[^23] Compétence en matière de délivrance de permis: critères distinctifs (art. 17, 19 et 24 LTr)
+
+<sup>1</sup> Est réputé temporaire au sens des art. 17 et 19 de la loi le travail de nuit ou du dimanche qui porte sur des interventions de durée déterminée n’excédant pas six mois par intervention. Si une intervention se prolonge de manière inattendue au-delà de six mois et si ce retard n’est pas imputable à l’entreprise, l’autorité cantonale peut prolonger le permis de trois mois au maximum.
+
+<sup>2</sup>
+
+Est réputé régulier ou périodique le travail de nuit ou du dimanche:
+
+- a. dont le volume excède la limite fixée à l’al. 1, ou
+- b. qui porte sur des interventions présentant un caractère régulier et se répétant sur plusieurs années civiles pour le même motif; est excepté le travail de nuit ou du dimanche portant sur les interventions visées à l’art. 27, al. 2.
+
+###### Art. 41[^24] Demande de permis (art. 49 LTr)
 
 <sup>1</sup>
 
-Est réputé temporaire, au sens de l’art. 17 de la loi, le travail de nuit:
+La demande de permis concernant la durée du travail est à adresser:
 
-- a. qui n’excède pas trois mois par entreprise et par année civile, en cas d’interventions sporadiques ou répétées à intervalles périodiques, ou
-- b. qui présente un caractère exceptionnel, en cas d’interventions de durée limitée n’excédant pas six mois; une seule prolongation de six mois peut être opérée.
+- a. pour le travail de nuit ou du dimanche temporaire: à l’autorité cantonale, dès que la planification des travaux est connue mais au plus tard une semaine avant la date prévue pour le début du travail; l’art. 49, al. 2, de la loi demeure réservé;
+- b. pour le travail de nuit ou du dimanche régulier ou périodique: au SECO, au plus tard huit semaines avant la date prévue pour le début du travail.
 
-<sup>2</sup> Est réputé régulier ou périodique le travail de nuit dont le volume temporel excède les limites fixées à l’al. 1.
+<sup>2</sup>
 
-<sup>3</sup>
-
-Est réputé temporaire au sens de l’art. 19 de la loi le travail du dimanche:
-
-- a. qui n’excède pas six dimanches, jours fériés légaux inclus, par entreprise et par année civile, en cas d’interventions sporadiques, ou
-- b. qui présente un caractère exceptionnel, en cas d’interventions de durée limitée n’excédant pas trois mois.
-
-<sup>4</sup> Est réputé régulier ou périodique le travail du dimanche dont le volume temporel excède les critères énumérés à l’al. 3.
-
-###### Art. 41 Demande de permis (art. 49 LTr)
-
-La demande de permis concernant la durée du travail doit être formulée par écrit, et indiquer:
+La demande doit être déposée par écrit et être suffisamment motivée. Elle indique:
 
 - a. la désignation de l’entreprise ou de la partie d’entreprise à laquelle se rapporte la demande;
-- b.[^21] le nombre de travailleurs adultes concernés et, en cas de demande de permis concernant des jeunes travailleurs, le nombre de travailleurs âgés de moins de 18 ans;
+- b. le nombre de travailleurs adultes concernés et, en cas de demande de permis concernant des jeunes travailleurs, le nombre de travailleurs âgés de moins de 18 ans;
 - c. l’horaire prévu, avec indication des repos et des pauses, de la rotation des équipes ou des dérogations éventuelles; lorsqu’il s’agit de travail de nuit, de travail en trois équipes ou davantage ou de travail continu, la demande peut renvoyer à des graphiques indiquant les horaires et les plans d’équipes;
-- d. la durée prévue de validité du permis;
+- d. la durée demandée de validité du permis;
 - e. la confirmation du consentement du travailleur;
-- f. le résultat de l’examen médical concernant l’aptitude du travailleur, pour autant qu’il soit prévu par la loi ou par l’ordonnance;
-- g.[^22] la preuve du besoin urgent ou de l’indispensabilité et, en cas de permis concernant des jeunes travailleurs, la preuve que les conditions prévues par les art. 12, al. 1, et 13, al. 1, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs[^23] sont remplies;
-- h. l’accord de tiers, pour autant qu’il soit prévu par la loi ou par l’ordonnance.
+- f. la confirmation qu’un examen médical concernant l’aptitude du travailleur a été ou sera réalisé, si cet examen soit prévu par la loi ou par une ordonnance;
+- g. la preuve du besoin urgent ou de l’indispensabilité et, en cas de demande de permis concernant des jeunes travailleurs, la preuve que les conditions prévues par les art. 12, al. 1, et 13, al. 1, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs[^25] sont remplies;
+- h. l’accord de tiers, pour autant qu’il soit prévu par la loi ou par une ordonnance.
 
 ###### Art. 42 Délivrance de permis (art. 49 LTr)
 
@@ -564,7 +573,7 @@ Le permis concernant la durée du travail indique:
 - a. la base légale;
 - b. l’entreprise, la partie d’entreprise ou l’activité concernée;
 - c. sa justification;
-- d.[^24] le nombre total de travailleurs visés et, s’il s’agit de travail en équipe ou de travail continu, l’effectif de chacune des équipes;
+- d.[^26] le nombre total de travailleurs visés et, s’il s’agit de travail en équipe ou de travail continu, l’effectif de chacune des équipes;
 - e. les horaires (jours, nuits, heures) sur lesquels il porte, les périodes de repos et pauses prescrites, la rotation des équipes, de même que les dérogations éventuelles;
 - f. les charges ou conditions imposées, le cas échéant, pour la protection du travailleur;
 - g. le domaine d’application géographique, lorsque le permis s’applique dans plusieurs cantons.
@@ -597,19 +606,19 @@ Le permis concernant la durée du travail indique:
 
 <sup>2</sup> Le travailleur peut faire valoir son droit à l’examen médical et aux conseils à intervalles réguliers, de deux ans chacun. Cet intervalle est abaissé à un an pour les travailleurs de 45 ans révolus.
 
-###### Art. 45[^25] Examen médical et conseils obligatoires (art. 6, al. 2, et 17c, al. 2 et 3, LTr)
+###### Art. 45[^27] Examen médical et conseils obligatoires (art. 6, al. 2, et 17c, al. 2 et 3, LTr)
 
 <sup>1</sup>
 
 L’examen médical et les conseils sont obligatoires pour les jeunes gens occupés de nuit, de façon régulière ou périodique, et pour les personnes qui effectuent, de façon régulière ou périodique, un travail de nuit largement composé d’activités pénibles ou dangereuses, ou qui se trouvent exposées à des situations pénibles ou dangereuses imputables:
 
 - a. à un bruit portant atteinte à l’ouïe, à des vibrations fortes et à l’exposition à la chaleur ou au froid;
-- b. à des polluants atmosphériques dont la concentration excède 50 % de la concentration maximale admissible au poste de travail pour les substances nuisibles à la santé, fixée dans les directives émises par la Caisse nationale suisse d’assurance en cas d’accidents sur la base de l’art. 50, al. 3, de l’ordonnance du 19 décembre 1983 sur la prévention des accidents[^26];
+- b. à des polluants atmosphériques dont la concentration excède 50 % de la concentration maximale admissible au poste de travail pour les substances nuisibles à la santé, fixée dans les directives émises par la Caisse nationale suisse d’assurance en cas d’accidents sur la base de l’art. 50, al. 3, de l’ordonnance du 19 décembre 1983 sur la prévention des accidents[^28];
 - c. à des contraintes excessives d’ordre physique, psychique ou mental;
 - d. à la situation particulière des travailleurs isolés, se trouvant seuls dans une entreprise ou partie d’entreprise;
 - e. à une prolongation du travail de nuit ainsi qu’à l’absence d’alternance du travail de nuit avec un travail de jour.
 
-<sup>2</sup> Le premier examen médical assorti de ses conseils précède l’affectation à une activité visée à l’al. 1, puis est répété tous les deux ans. Il peut être coordonné avec le contrôle relevant de la médecine du trafic prévu à l’art. 27 de l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière[^27], si celui-ci prend en compte les éléments déterminants pour l’aptitude au travail de nuit. Dans ce cas, l’intervalle entre les examens médicaux peut être prolongé d’un an au maximum.
+<sup>2</sup> Le premier examen médical assorti de ses conseils précède l’affectation à une activité visée à l’al. 1, puis est répété tous les deux ans. Il peut être coordonné avec le contrôle relevant de la médecine du trafic prévu à l’art. 27 de l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière[^29], si celui-ci prend en compte les éléments déterminants pour l’aptitude au travail de nuit. Dans ce cas, l’intervalle entre les examens médicaux peut être prolongé d’un an au maximum.
 
 <sup>3</sup> Le médecin chargé de l’examen transmet ses conclusions quant à l’aptitude ou à la non-aptitude au travailleur et à l’employeur.
 
@@ -630,7 +639,7 @@ En cas de travail de nuit, l’employeur est notamment tenu de procéder, à tit
 
 # Chapitre 4 ...
 
-###### Art. 47 à 59[^28]
+###### Art. 47 à 59[^30]
 
 # Chapitre 5 Protection spéciale des femmes
 
@@ -646,7 +655,7 @@ Les mères qui allaitent peuvent disposer des temps nécessaires pour allaiter o
 
 - a. pour une journée de travail jusqu’à 4 heures: 30 minutes au minimum;
 - b. pour une journée de travail de plus de 4 heures: 60 minutes au minimum;
-- c. pour une journée de travail de plus de 7 heures: 90 minutes au minimum.[^29]
+- c. pour une journée de travail de plus de 7 heures: 90 minutes au minimum.[^31]
 
 ###### Art. 61 Allégement de la tâche (art. 35 LTr)
 
@@ -660,7 +669,7 @@ Les mères qui allaitent peuvent disposer des temps nécessaires pour allaiter o
 
 <sup>1</sup> L’employeur n’est autorisé à affecter des femmes enceintes, des accouchées ou des mères qui allaitent à des travaux dangereux ou pénibles que lorsque l’inexistence de toute menace pour la santé de la mère ou celle de l’enfant est établie sur la base d’une analyse de risques ou que la prise de mesures de protection adéquates permet d’y parer. Sont réservées les interdictions d’affectation énoncées à l’al. 4.
 
-<sup>2</sup> Lorsque seule la prise de mesures de protection adéquates permet d’éliminer les contraintes dangereuses pour la santé de la mère ou celle de l’enfant, l’efficacité de ces mesures est soumise, à intervalles de trois mois au maximum, à un contrôle périodique. En cas d’inaptitude à assurer la protection adéquate, les art. 64, al. 3, et 65 sont applicables.[^30]
+<sup>2</sup> Lorsque seule la prise de mesures de protection adéquates permet d’éliminer les contraintes dangereuses pour la santé de la mère ou celle de l’enfant, l’efficacité de ces mesures est soumise, à intervalles de trois mois au maximum, à un contrôle périodique. En cas d’inaptitude à assurer la protection adéquate, les art. 64, al. 3, et 65 sont applicables.[^32]
 
 <sup>3</sup>
 
@@ -675,11 +684,11 @@ Est réputée travail pénible ou dangereux pour les femmes enceintes et les mè
 - g. des activités soumises aux effets de substances ou micro-organismes nocifs;
 - h. des travaux reposant sur un système d’organisation du temps de travail dont l’expérience a révélé les fortes contraintes.
 
-<sup>4</sup> Le Département fédéral de l’économie, de la formation et de la recherche[^31] définit par voie d’ordonnance les critères d’évaluation des activités dangereuses ou pénibles au sens de l’al. 3. Il détermine en outre les substances, micro-organismes et activités qui, à la lumière de l’expérience et de l’état des connaissances scientifiques, présentent un potentiel de risque particulièrement élevé pour la santé de la mère et de l’enfant, et pour lesquels tout contact au cours de la grossesse et de l’allaitement doit être interdit.
+<sup>4</sup> Le Département fédéral de l’économie, de la formation et de la recherche[^33] définit par voie d’ordonnance les critères d’évaluation des activités dangereuses ou pénibles au sens de l’al. 3. Il détermine en outre les substances, micro-organismes et activités qui, à la lumière de l’expérience et de l’état des connaissances scientifiques, présentent un potentiel de risque particulièrement élevé pour la santé de la mère et de l’enfant, et pour lesquels tout contact au cours de la grossesse et de l’allaitement doit être interdit.
 
 ###### Art. 63 Analyse de risques; information (art. 35 et 48 LTr)
 
-<sup>1</sup> Toute entreprise comportant des activités dangereuses ou pénibles pour la mère ou pour l’enfant au sens de l’art. 62 est, en cas de maternité d’une travailleuse, tenue de confier l’analyse de risques qui s’impose à un spécialiste au sens des art. 11*a* ss de l’ordonnance du 19 décembre 1983 sur la prévention des accidents[^32] et des prescriptions spécifiques sur l’obligation de faire appel à des spécialistes.
+<sup>1</sup> Toute entreprise comportant des activités dangereuses ou pénibles pour la mère ou pour l’enfant au sens de l’art. 62 est, en cas de maternité d’une travailleuse, tenue de confier l’analyse de risques qui s’impose à un spécialiste au sens des art. 11*a* ss de l’ordonnance du 19 décembre 1983 sur la prévention des accidents[^34] et des prescriptions spécifiques sur l’obligation de faire appel à des spécialistes.
 
 <sup>2</sup> L’analyse de risques précède l’entrée en service de femmes dans une entreprise ou partie d’entreprise au sens de l’art. 62, et est répétée lors de toute modification importante des conditions de travail.
 
@@ -688,7 +697,7 @@ Est réputée travail pénible ou dangereux pour les femmes enceintes et les mè
 Le résultat de l’analyse de risques, de même que les mesures de protection préconisées par le spécialiste de la sécurité au travail, sont consignés par écrit. L’analyse de risques s’effectue en considération:
 
 - a. des prescriptions énoncées à l’art. 62, al. 4;
-- b. des prescriptions de l’ordonnance 3 du 18 août 1993 relative à la loi sur le travail[^33];
+- b. des prescriptions de l’ordonnance 3 du 18 août 1993 relative à la loi sur le travail[^35];
 - c. de l’ordonnance du 19 décembre 1983 sur la prévention des accidents.
 
 <sup>4</sup> L’employeur veille à dispenser en temps utile aux femmes exerçant une activité pénible ou dangereuse l’intégralité des informations et instructions appropriées sur les risques que cette affectation comporte pour la grossesse ou pour la maternité, ainsi que sur les mesures prescrites.
@@ -708,13 +717,13 @@ L’employeur transfère toute femme enceinte ou mère qui allaite à un poste �
 - a. l’analyse de risques révèle un danger pour la sécurité ou la santé de la mère ou de l’enfant et qu’il est impossible d’appliquer les mesures de protection appropriées, ou que
 - b. les substances ou micro-organismes au contact desquels se trouve l’intéressée ou les activités qu’elle exerce présentent manifestement un potentiel de risque élevé au sens de l’art. 62, al. 4.
 
-###### Art. 65[^34] Travaux interdits au cours de la maternité (art. 35 LTr)
+###### Art. 65[^36] Travaux interdits au cours de la maternité (art. 35 LTr)
 
 En cas d’impossibilité d’un transfert au sens de l’art. 64, al. 3, toute affectation de l’intéressée dans l’entreprise ou la partie de l’entrepirse comportant le risque en question est interdite.
 
-###### Art. 66 Travaux souterrains dans les mines[^35] (art. 36a LTr)
+###### Art. 66 Travaux souterrains dans les mines[^37] (art. 36a LTr)
 
-Il est interdit d’occuper des femmes aux travaux souterrains dans les mines, hormis pour excercer:[^36]
+Il est interdit d’occuper des femmes aux travaux souterrains dans les mines, hormis pour excercer:[^38]
 
 - a. des activités scientifiques;
 - b. des actes de premiers secours ou des soins médicaux d’urgence;
@@ -727,7 +736,7 @@ Il est interdit d’occuper des femmes aux travaux souterrains dans les mines, h
 
 ###### Art. 67 Règlement établi par convention ou par l’employeur (art. 37 LTr)
 
-<sup>1</sup> La délégation des travailleurs est réputée librement élue lorsque son élection a lieu conformément aux art. 5 à 7 de la loi du 17 décembre 1993 sur la participation[^37].
+<sup>1</sup> La délégation des travailleurs est réputée librement élue lorsque son élection a lieu conformément aux art. 5 à 7 de la loi du 17 décembre 1993 sur la participation[^39].
 
 <sup>2</sup> Lorsque l’employeur établit lui-même le règlement d’entreprise, il en affiche le projet dans l’entreprise, à un endroit bien en vue, ou le distribue aux travailleurs. Il est tenu d’entendre les travailleurs dans les quatre semaines, à moins qu’ils ne lui aient communiqué leur avis par écrit.
 
@@ -735,7 +744,7 @@ Il est interdit d’occuper des femmes aux travaux souterrains dans les mines, h
 
 <sup>1</sup> L’employeur affiche le règlement d’entreprise à un endroit bien en vue ou le distribue aux travailleurs.
 
-<sup>2</sup> Le règlement d’entreprise est remis à l’autorité cantonale.[^38]
+<sup>2</sup> Le règlement d’entreprise est remis à l’autorité cantonale.[^40]
 
 ## Section 2 Autres obligations incombant à l’employeur
 
@@ -786,7 +795,7 @@ Les registres et pièces au sens de l’art. 46 de la loi comportent toutes les 
 
 <sup>3</sup> Les organes d’exécution et de surveillance ont compétence, pour autant que l’accomplissement de leurs tâches l’exige, pour consulter des registres et pièces supplémentaires. L’autorité compétente en la matière peut en disposer si les besoins de l’enquête l’exigent. Pièces et registres sont restitués à l’employeur dès la fin de l’investigation.
 
-###### Art. 73a[^39] Renonciation à l’enregistrement de la durée du travail (art. 46 LTr)
+###### Art. 73a[^41] Renonciation à l’enregistrement de la durée du travail (art. 46 LTr)
 
 <sup>1</sup>
 
@@ -809,7 +818,7 @@ La CCT doit être signée par la majorité des organisations représentatives de
 
 <sup>5</sup> L’employeur tient à la disposition des organes d’exécution et de surveillance la CCT, les documents attestant les accords individuels de renonciation ainsi qu’un registre des travailleurs qui ont renoncé à l’enregistrement de la durée de leur travail en indiquant leur salaire annuel brut.
 
-###### Art. 73b[^40] Enregistrement simplifié de la durée du travail (art. 46 LTr)
+###### Art. 73b[^42] Enregistrement simplifié de la durée du travail (art. 46 LTr)
 
 <sup>1</sup> Les représentants des travailleurs au sein d’une entreprise ou d’une branche ou, à défaut, la majorité des travailleurs d’une entreprise peuvent convenir avec l’employeur que seule la durée quotidienne du travail fourni doit être enregistrée pour les travailleurs qui peuvent déterminer eux-mêmes une part significative de leurs horaires de travail. Le début et la fin des plages de travail de nuit ou du dimanche doivent en outre être consignés.
 
@@ -839,7 +848,7 @@ L’accord doit prévoir:
 
 <sup>1</sup>
 
-Le SECO représente le service de la Confédération auquel ressortit la protection des travailleurs. Il est notamment chargé:[^41]
+Le SECO représente le service de la Confédération auquel ressortit la protection des travailleurs. Il est notamment chargé:[^43]
 
 - a. de contrôler et de coordonner l’application de la loi par les cantons et de veiller à l’uniformité de l’application du droit;
 - b. d’assurer la formation continue et le perfectionnement professionnel des autorités d’exécution;
@@ -850,7 +859,7 @@ Le SECO représente le service de la Confédération auquel ressortit la protect
 - g. de contribuer aux efforts visant à la promotion de la santé au travail ainsi que de lancer et de promouvoir les projets de recherche sur le thème de la santé au travail;
 - h. d’assurer la gestion des relations publiques et des contacts internationaux dans le domaine de la protection des travailleurs;
 - i. d’appliquer la loi et ses ordonnances dans les entreprises et les administrations fédérales;
-- j. d’appliquer la procédure d’approbation des plans selon les art. 7 et 8 de la loi dans le cadre de la procédure fédérale coordonnée fixée à l’art. 62*a* à 62*c* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^42].
+- j. d’appliquer la procédure d’approbation des plans selon les art. 7 et 8 de la loi dans le cadre de la procédure fédérale coordonnée fixée à l’art. 62*a* à 62*c* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^44].
 
 <sup>2</sup> Les entreprises donnent au SECO accès à leurs locaux, pour autant que l’exigent les tâches fixées à l’al. 1.
 
@@ -858,7 +867,7 @@ Le SECO représente le service de la Confédération auquel ressortit la protect
 
 <sup>4</sup> Le SECO peut prescrire l’emploi de formulaires uniformes pour les demandes, permis et approbations.
 
-###### Art. 76[^43]
+###### Art. 76[^45]
 
 ###### Art. 77 Décisions du SECO et mesures compensatoires (art. 42, 50, 51 et 53 LTr)
 
@@ -868,7 +877,7 @@ Le SECO représente le service de la Confédération auquel ressortit la protect
 
 <sup>3</sup> Si l’employeur n’a pas appliqué les décisions ou les mesures prescrites à l’expiration du délai imparti, le SECO ordonne l’exécution aux frais de l’employeur et sous réserve de sanctions pénales.
 
-<sup>4</sup> ...[^44]
+<sup>4</sup> ...[^46]
 
 ###### Art. 78 Mesures concernant la haute surveillance (art. 42 LTr)
 
@@ -912,7 +921,7 @@ Les cantons communiquent au SECO:
 
 <sup>3</sup> Les données que requiert le SECO sont communiquées dans les trois mois qui suivent l’année de référence.
 
-<sup>4</sup> L’autorité cantonale envoie au SECO un exemplaire des permis concernant la durée du travail qu’elle a délivrés et l’informe des décisions et mesures prises en vertu des art. 51, al. 2 et 3, 52 et 53 de la loi.[^45]
+<sup>4</sup> L’autorité cantonale envoie au SECO un exemplaire des permis concernant la durée du travail qu’elle a délivrés et l’informe des décisions et mesures prises en vertu des art. 51, al. 2 et 3, 52 et 53 de la loi.[^47]
 
 ## Section 3 Commission fédérale du travail
 
@@ -925,7 +934,7 @@ La Commission fédérale du travail se compose de 19 membres, dont:
 - a. deux représentent les cantons;
 - b. deux représentent la science;
 - c. sept représentent les associations patronales, et sept les associations de travailleurs;
-- d. un représente les organisations féminines.[^46]
+- d. un représente les organisations féminines.[^48]
 
 <sup>2</sup> Le directeur en charge de la Direction du travail du Secrétariat d’État à l’économie ou son suppléant assume la présidence.
 
@@ -963,7 +972,7 @@ La Commission fédérale du travail se compose de 19 membres, dont:
 
 ## Section 2 Systèmes d’information et de documentation
 
-###### Art. 85[^47] Système d’information et de documentation de la Confédération (art. 44b LTr, art. 96 LAA)
+###### Art. 85[^49] Système d’information et de documentation de la Confédération (art. 44b LTr, art. 96 LAA)
 
 <sup>1</sup>
 
@@ -994,7 +1003,7 @@ Le système peut contenir en outre:
 - c. le motif de l’inscription dans le système;
 - d. des décisions, des analyses de risques, des expertises, des dénonciations et des sanctions pénales.
 
-###### Art. 86[^48] Systèmes d’information et de documentation des cantons (art. 44b LTr)
+###### Art. 86[^50] Systèmes d’information et de documentation des cantons (art. 44b LTr)
 
 <sup>1</sup> L’autorité cantonale exploite, dans le cadre de son activité de surveillance et d’exécution, un système d’information et de documentation sur les entreprises industrielles.
 
@@ -1006,7 +1015,7 @@ Le système contient pour chaque entreprise industrielle:
 - b. l’indication de la lettre de l’art. 5, al. 2, de la loi selon laquelle l’entreprise a été assujettie;
 - c. les plans, les descriptifs de plans, les approbations des plans et les autorisations d’exploiter.
 
-###### Art. 87[^49] Échange de données et sécurité des données (art. 44, al. 2, 44a et 44b LTr)
+###### Art. 87[^51] Échange de données et sécurité des données (art. 44, al. 2, 44a et 44b LTr)
 
 <sup>1</sup> Les autorités de la Confédération et des cantons qui sont compétentes pour l’exécution de la loi ou de la LAA s’accordent mutuellement accès à leurs données, pour autant que l’accomplissement de leurs tâches l’exige. L’autorité cantonale communique sans délai au SECO en particulier les données visées à l’art. 86, al. 2, let. a et b.
 
@@ -1036,7 +1045,7 @@ La poursuite pénale pour violation de la protection des données ou infraction 
 
 ###### Art. 91
 
-L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail[^50] est abrogée.
+L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail[^52] est abrogée.
 
 ## Section 2 Dispositions transitoires
 
@@ -1044,7 +1053,7 @@ L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail[^50] est ab
 
 Les permis concernant la durée de travail délivrés sur la base de l’ancienne loi conserveront leur validité jusqu’à leur expiration, sans excéder toutefois la date du 31 mars 2003.
 
-###### Art. 93[^51]
+###### Art. 93[^53]
 
 ## Section 3 Entrée en vigueur
 
@@ -1052,15 +1061,15 @@ Les permis concernant la durée de travail délivrés sur la base de l’ancienn
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2000, sous réserve de l’al. 2.
 
-<sup>2</sup> Les dispositions du chapitre 8 concernant la protection des données et la gestion des données (art. 83 à 91) entrent en vigueur simultanément avec la loi fédérale du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles[^52].
+<sup>2</sup> Les dispositions du chapitre 8 concernant la protection des données et la gestion des données (art. 83 à 91) entrent en vigueur simultanément avec la loi fédérale du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles[^54].
 
 Annexe
 
 (art. 28, al. 4)
 
-# Établissement de l’indispensabilité technique ou économique <br>du travail de nuit ou du dimanche pour certains procédés <br>de travail
+# Établissement de l’indispensabilité technique ou économique<br>du travail de nuit ou du dimanche pour certains procédés<br>de travail et pour les procédés de travail indissociables<br>de ces derniers
 
-Il y a présomption d’indispensabilité de travail de nuit ou du dimanche à caractère régulier ou périodique pour les activités et dans la mesure indiquées ci-après:
+Le travail de nuit ou du dimanche à caractère régulier ou périodique est présumé indispensable dans la mesure indiquée ci-après pour les procédés de travail énumérés ci-dessous et pour les procédés de travail indissociables de ces derniers; le travail de nuit ou du dimanche reste présumé indispensable même s’il est organisé sous la forme de travail continu ou de travail continu atypique.
 
 ## 1. Industrie laitière
 
@@ -1074,9 +1083,13 @@ Travail de nuit pour le service des installations de mouture.
 
 Travail de nuit dans les installations de production automatisées, installations de séchage incluses.
 
-## 4. Boulangerie et pâtisserie
+## 4. Livraison d’articles de boulangerie, de pâtisserie ou de confiserie
 
-Travail de nuit pour la production.
+Travail de nuit et du dimanche pour la livraison d’articles de boulangerie, de pâtisserie ou de confiserie.
+
+## 4a. Transformation de la viande et du poisson
+
+Travail de nuit et du dimanche pour la production et la livraison de viande ou de poisson.
 
 ## 5. Brasseries
 
@@ -1096,15 +1109,14 @@ Travail de nuit et du dimanche pour l’impression de quotidiens et d’hebdomad
 
 Travail de nuit et du dimanche pour tous les procédés de fabrication directs.
 
-## 9. Procédés de travail chimiques, physiques et biologiques
+## 9. Procédés de travail chimiques, chimico-physiques, pharmaceutiques et biologiques
 
-Travail de nuit et du dimanche pour les procédés de travail que des raisons techniques empêchent d’interrompre;
+Travail de nuit et du dimanche pour:
 
-Travail de nuit et du dimanche pour réaliser des essais techniques ou scientifiques de longue durée;
-
-Travail de nuit et du dimanche en rapport avec les animaux de laboratoire et pour les activités indispensables dans des serres;
-
-Travail du dimanche pour prendre soin des animaux de laboratoire.
+- – les procédés de travail qui ne peuvent, pour des raisons techniques, être interrompus;
+- – les activités indispensables dans le cadre d’essais techniques ou scientifiques de longue durée;
+- – les activités indispensables en rapport avec les animaux de laboratoire;
+- – les activités indispensables dans des serres.
 
 ## 10. Industrie textile
 
@@ -1116,7 +1128,10 @@ Travail de nuit et du dimanche dans les ateliers de broderies, y compris les pro
 
 ## 11. Industrie de la chaux et du ciment
 
-Travail de nuit et du dimanche pour toutes les opérations de mouture et de cuisson, ainsi que pour surveiller les installations d’alimentation en matières premières et d’évacuation des produits finis.
+Travail de nuit et du dimanche pour:
+
+- – toutes les opérations de mouture et de cuisson, ainsi que pour surveiller les installations d’alimentation en matières premières et d’évacuation des produits finis;
+- – la production de matériaux destinés à des projets publics de construction routière ou ferroviaire, tels que l’asphalte, le béton, le gravier et le ciment.
 
 ## 12. Industrie céramique (tuileries, briqueteries, fabrication de céramique et de porcelaine)
 
@@ -1124,18 +1139,19 @@ Travail de nuit et du dimanche pour les procédés de cuisson et de séchage.
 
 ## 13. Industrie métallurgique
 
-Travail de nuit
+Travail de nuit pour:
 
-- – pour le maniement des fours électriques de fusion, des fours de préchauffage, ainsi que des installations s’y rattachant directement:
-- – pour le maniement des laminoirs à chaud et à froid et des installations s’y rattachant directement;
-- – pour la soudure de grosses pièces dont l’exécution ne peut, pour des raisons techniques, être interrompue;
-- – pour le maniement d’installations de coulage sous pression ou de filage;
+- – le maniement des fours électriques de fusion, des fours de préchauffage et des installations s’y rattachant directement;
+- – le maniement des laminoirs à chaud et à froid et des installations s’y rattachant directement;
+- – la soudure de grosses pièces dont l’exécution ne peut, pour des raisons techniques, être interrompue;
+- – le maniement d’installations de coulage sous pression ou de filage;
+- – les procédés de finition de surface que sont le zingage et la galvanoplastie.
 
 Travail de nuit et du dimanche pour le maniement d’installations de traitement thermique.
 
 ## 14. Construction de tunnels et de galeries
 
-Travail de nuit et du dimanche pour effectuer, sur mandat des autorités, les travaux suivants lorsque ceux-ci ne relèvent pas de l’art. 48*a* de l’ordonnance 2 du 10 mai 2000 relative à la loi sur le travail[^53]:
+Travail de nuit et du dimanche pour effectuer, sur mandat des autorités, les travaux suivants lorsque ceux-ci ne relèvent pas de l’art. 48*a* de l’ordonnance 2 du 10 mai 2000 relative à la loi sur le travail[^55]:
 
 - – les travaux d’assainissement et d’aménagement sur des routes fortement fréquentées;
 - – les travaux de creusement, d’aménagement ou de sécurisation effectués sur des tunnels et de galeries préexistantes ou en cours de construction;
@@ -1143,15 +1159,19 @@ Travail de nuit et du dimanche pour effectuer, sur mandat des autorités, les tr
 
 ## 15. Industrie horlogère
 
-Travail une partie du dimanche pour le contrôle des mouvements d’horlogerie mécaniques ou automatiques, leur réglage ultérieur, ainsi que pour la vérification des chronomètres.
+Horaires de travail limités le dimanche pour le contrôle des mouvements d’horlogerie mécaniques ou automatiques, pour leur réglage ultérieur ainsi que pour la vérification des chronomètres.
 
 ## 16. Industrie électronique
 
-Travail de nuit et du dimanche pour la production de circuits intégrés (microélectronique).
+Travail de nuit et du dimanche pour la production de circuits intégrés dans tous les domaines de la microélectronique.
 
 ## 17. Industrie du verre
 
 Travail de nuit et du dimanche pour la transformation de la matière première en verre.
+
+## 18. Bilans financiers
+
+Au maximum douze interventions par année la nuit ou le dimanche pour les bilans financiers mensuels, trimestriels et annuels coordonnés au niveau international.
 
 [^1]: RS 822.11
 [^2]: RS 832.20
@@ -1165,44 +1185,46 @@ Travail de nuit et du dimanche pour la transformation de la matière première e
 [^10]: Abrogé par le ch. I de l’O du 7 avril 2004, avec effet au 1er janv. 2005 (RO 2004 2411).
 [^11]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 4135).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 4135).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3111).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3111).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 100).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 100).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3111).
-[^16]: Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3111).
-[^17]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 4135).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 5181).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 5181).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 4135).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 4135).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3111).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3111).
+[^18]: Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3111).
+[^19]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 4135).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 5181).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 5181).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 4135).
-[^23]: RS 822.115
-[^24]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 4135).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 4135).
-[^26]: RS 832.30
-[^27]: RS 741.51
-[^28]: Abrogés par l’art. 22 de l’O du 28 sept. 2007 sur la protection des jeunes travailleurs, avec effet au 1er janv. 2008 (RO 2007 4959).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014 (RO 2014 999).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014 (RO 2014 999).
-[^31]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^32]: RS 832.30
-[^33]: RS 822.113
-[^34]: Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014 (RO 2014 999).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014 (RO 2014 999).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 100).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 100).
+[^25]: RS 822.115
+[^26]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 4135).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 4135).
+[^28]: RS 832.30
+[^29]: RS 741.51
+[^30]: Abrogés par l’art. 22 de l’O du 28 sept. 2007 sur la protection des jeunes travailleurs, avec effet au 1er janv. 2008 (RO 2007 4959).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014 (RO 2014 999).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014 (RO 2014 999).
+[^33]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^34]: RS 832.30
+[^35]: RS 822.113
 [^36]: Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014 (RO 2014 999).
-[^37]: RS 822.14
-[^38]: Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1347).
-[^39]: Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4809).
-[^40]: Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4809).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1347).
-[^42]: RS 172.010
-[^43]: Abrogé par le ch. I de l’O du 6 juillet 2011, avec effet au 1er août 2011 (RO 2002 1347).
-[^44]: Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1347).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 6 juillet 2011, en vigueur depuis 1er août 2011 (RO 2002 1347).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009 (RO 2009 2399).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009 (RO 2009 2399).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014 (RO 2014 999).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 30 avril 2014, en vigueur depuis le 1er juin 2014 (RO 2014 999).
+[^39]: RS 822.14
+[^40]: Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1347).
+[^41]: Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4809).
+[^42]: Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4809).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1347).
+[^44]: RS 172.010
+[^45]: Abrogé par le ch. I de l’O du 6 juillet 2011, avec effet au 1er août 2011 (RO 2002 1347).
+[^46]: Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1347).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 6 juillet 2011, en vigueur depuis 1er août 2011 (RO 2002 1347).
 [^49]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009 (RO 2009 2399).
-[^50]: [RO 1966 85 1587 ch. II, 1969 81 ch. II let. E ch. 1 376, 1972 880, 1974 1817, 1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 al. 1 ch. 8]
-[^51]: Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^52]: RO 2000 1891. Cette loi est entrée en vigueur le 1er sept. 2000.
-[^53]: RS 822.112
+[^50]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009 (RO 2009 2399).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juin 2009 (RO 2009 2399).
+[^52]: [RO 1966 85 1587 ch. II, 1969 81 ch. II let. E ch. 1 376, 1972 880, 1974 1817, 1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 al. 1 ch. 8]
+[^53]: Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^54]: RO 2000 1891. Cette loi est entrée en vigueur le 1er sept. 2000.
+[^55]: RS 822.112
