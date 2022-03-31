@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.12"
 title: "Dienstordnung der Bau- und Umweltschutzdirektion"
 lang: "de"
-version: "2021-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/144.12/versions/2887/show_as_json"
+version: "2022-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/144.12/versions/3261/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3136"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Bau- und Umweltschutzdirektion
 
-Vom 23.10.2018 (Stand 01.03.2021)
+Vom 23.10.2018 (Stand 01.04.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -83,7 +83,7 @@ beschliesst:
 - b. Verfügungen, Entscheide und Ausgabenbewilligungen, welche nicht an eine Dienststelle delegiert sind;
 - c. Korrespondenz mit grundsätzlichem, politischem oder öffentlichkeitswirksamem Inhalt;
 - d. Entscheide über öffentliche Vergaben im Bauhauptgewerbe, Baunebengewerbe, für Lieferungen und Dienstleistungen ab einem Auftragswert von CHF 100'000.– (exkl. MWST);
-- e. Anstellungsverträge von Dienststellenleiterinnen und Dienststellenleitern sowie von diesen direkt unterstellten Mitarbeiterinnen und Mitarbeitern.
+- e. \* Anstellungsverträge von Dienststellenleiterinnen und Dienststellenleitern sowie deren Stellvertreterinnen oder Stellvertreter.
 
 <sup>2</sup> Die Dienststellen legen der Direktionsvorsteherin oder dem Direktionsvorsteher über ihre Bereichsleitung Funktionsänderungsanträge zur Genehmigung vor. Die Genehmigung kann an die Generalsekretärin oder den Generalsekretär delegiert werden.
 
@@ -391,6 +391,10 @@ beschliesst:
 
 GS 2018.067
 
+# Anhänge
+
+- [Anhang 1: Organigramm Bau- und Umweltschutzdirektion](https://bl.clex.ch/api/annex_document_dictionaries/12267)
+
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
@@ -428,12 +432,15 @@ GS 2018.067
 | 19.01.2021 | 01.03.2021 | § 12 Abs. 3, Bst. c. | geändert | GS 2021.005 |
 | 19.01.2021 | 01.03.2021 | § 12 Abs. 3, Bst. c<sup>bis</sup>. | eingefügt | GS 2021.005 |
 | 19.01.2021 | 01.03.2021 | § 12 Abs. 3, Bst. d. | geändert | GS 2021.005 |
+| 22.02.2022 | 01.04.2022 | § 6 Abs. 1, Bst. e. | geändert | GS 2022.033 |
+| 22.02.2022 | 01.04.2022 | Anhang 1 | eingefügt | GS 2022.033 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 23.10.2018 | 01.01.2019 | Erstfassung | GS 2018.067 |
+| § 6 Abs. 1, Bst. e. | 22.02.2022 | 01.04.2022 | geändert | GS 2022.033 |
 | § 10 Abs. 1 | 19.01.2021 | 01.03.2021 | geändert | GS 2021.005 |
 | § 10 Abs. 1, Bst. a. | 19.01.2021 | 01.03.2021 | eingefügt | GS 2021.005 |
 | § 10 Abs. 1, Bst. b. | 19.01.2021 | 01.03.2021 | eingefügt | GS 2021.005 |
@@ -466,6 +473,7 @@ GS 2018.067
 | § 16 Abs. 1 | 18.02.2020 | 01.04.2020 | geändert | GS 2020.017 |
 | § 16 Abs. 2, Bst. f. | 18.02.2020 | 01.04.2020 | geändert | GS 2020.017 |
 | § 16 Abs. 2, Bst. g. | 18.02.2020 | 01.04.2020 | eingefügt | GS 2020.017 |
+| Anhang 1 | 22.02.2022 | 01.04.2022 | eingefügt | GS 2022.033 |
 
 [^1]: SGS 140
 [^2]: SGS 140.11
