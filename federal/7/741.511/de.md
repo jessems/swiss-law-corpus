@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV)"
 short: "TGV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20220101-de-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20220401/de/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20220401-de-xml-13.xml"
 format: "akn"
 ---
 
 741.511
 
-Verordnung <br>über die Typengenehmigung von <br>Strassenfahrzeugen
+Verordnung <br>über die Typengenehmigung <br>von Strassenfahrzeugen
 
 (TGV)
 
-vom 19. Juni 1995 (Stand am 1. Januar 2022)
+vom 19. Juni 1995 (Stand am 1. April 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -45,7 +45,7 @@ Im Sinne dieser Verordnung gelten als:
 - g. Konformitätsüberprüfung: die aufgrund von Stichproben vorgenommene Überprüfung der Übereinstimmung eines Fahrzeugs, Fahrgestells, Fahrzeugsystems, Fahrzeugteils, Ausrüstungsgegenstandes oder einer Schutzvorrichtung mit dem genehmigten Typ;
 - h. Konformitätszeichen: amtliches Zeichen, das bestätigt, dass ein Fahrzeugteil, Fahrzeugsystem, Ausrüstungsgegenstand oder eine Schutzvorrichtung mit den einschlägigen technischen Vorschriften übereinstimmt;
 - i.[^9] Fahrzeugsysteme: alle Systeme für einen Fahrzeugtyp, welche technische Vorschriften erfüllen müssen, wie die Bremsanlage oder die Einrichtungen zur Abgasreinigung;
-- k.[^10] Hersteller oder Herstellerin: die Person oder Stelle, die gegenüber der <br> Typengenehmigungsbehörde für alle Belange des Typengenehmigungsverfahrens sowie für die Sicherstellung der Übereinstimmung der Produktion verantwortlich ist. Sie muss nicht direkt an allen Herstellungsphasen des Fahrzeugs, Systems oder Fahrzeugteils, das Gegenstand des Typengenehmigungsverfahrens ist, beteiligt sein;
+- k.[^10] Hersteller oder Herstellerin: die Person oder Stelle, die gegenüber der Typengenehmigungsbehörde für alle Belange des Typengenehmigungsverfahrens sowie für die Sicherstellung der Übereinstimmung der Produktion verantwortlich ist. Sie muss nicht direkt an allen Herstellungsphasen des Fahrzeugs, Systems oder Fahrzeugteils, das Gegenstand des Typengenehmigungsverfahrens ist, beteiligt sein;
 - l.[^11] Datenblatt: Bescheinigung an Stelle einer Typengenehmigung für Fahrzeuge mit EU-Gesamtgenehmigung;
 - m.[^12] Konformitätsbewertung: schriftlicher Nachweis anhand eines Prüfberichtes einer in Anhang 2 aufgeführten Prüfstelle, dass ein Gegenstand den schweizerischen Vorschriften entspricht;
 - n.[^13] Konformitätsbeglaubigung: schriftlicher Nachweis anhand eines Prüfberichtes einer ausländischen Prüfstelle, dass ein Gegenstand den schweizerischen Vorschriften entspricht.
@@ -79,7 +79,7 @@ Für Fahrzeuge wird an Stelle einer Typengenehmigung ein Datenblatt erteilt, wen
 
 <sup>4</sup> Fahrzeuge und Fahrgestelle, die von der Typengenehmigung befreit sind, unterstehen der Einzelprüfung[^21] bei der zuständigen kantonalen Zulassungsstelle.
 
-<sup>5</sup> Fahrzeugteile, Ausrüstungsgegenstände und Schutzvorrichtungen, die über ein EU-, UNECE- oder OECD-Konformitätszeichen verfügen, sind von der schweizerischen Typengenehmigung befreit.
+<sup>5</sup> Fahrzeugteile, Ausrüstungsgegenstände und Schutzvorrichtungen, die über ein EU‑, UNECE- oder OECD-Konformitätszeichen verfügen, sind von der schweizerischen Typengenehmigung befreit.
 
 <sup>6</sup> Fahrzeugteile, Ausrüstungsgegenstände und Schutzvorrichtungen mit anderen ausländischen oder internationalen Konformitätszeichen sind von der Typengenehmigung befreit, sofern die Konformitätszeichen aufgrund von Vorschriften erteilt wurden, die vom Bundesamt für Strassen (Bundesamt) als den schweizerischen Vorschriften mindestens gleichwertig anerkannt sind.[^22]
 
@@ -212,7 +212,7 @@ Die Prüfstelle bestimmt den Ort der Prüfung. Sofern geeignete Räume, Einricht
 
 ###### Art. 22[^56]
 
-###### Art. 23 Durchführung der technischen Prüfung von Fahrzeugteilen, <br>Ausrüstungsgegenständen und Schutzvorrichtungen
+###### Art. 23 Durchführung der technischen Prüfung von Fahrzeugteilen, Ausrüstungsgegenständen und Schutzvorrichtungen
 
 <sup>1</sup> Die Prüfstelle kann anlässlich der technischen Prüfungen von Fahrzeugteilen, Ausrüstungsgegenständen und Schutzvorrichtungen ein Baumuster als Beleg- oder Vergleichsstück zurückbehalten.
 
@@ -517,33 +517,33 @@ Anhang 3
 
 # Gebühren
 
-| 1 | Gebühren für die Typengenehmigung von Fahrzeugen und<br>Fahrgestellen |  |
+| 1 | Gebühren für die Typengenehmigung von Fahrzeugen und Fahrgestellen |  |
 |---|---|---|
 |  | Die Gebühr beträgt für: |  |
 |  |  | Franken |
-| 1.1 | die administrative Verarbeitung der Unterlagen | 200.–– |
-| 1.2 | die Erteilung der Typengenehmigung bzw. des Datenblattes | 100.–– |
-| 1.3 | Zusatzkarte, Ergänzungen, Nachträge und Korrekturen | 200.–– |
-| 2 | ... |  |
+| 1.1 | die administrative Verarbeitung der Unterlagen | 200.— |
+| 1.2 | die Erteilung der Typengenehmigung bzw. des Datenblattes | 100.— |
+| 1.3 | Zusatzkarte, Ergänzungen, Nachträge und Korrekturen | 200.— |
+| 2 | … |  |
 | 3 | Zusatzgebühren für die Typengenehmigung von Fahrzeugen und Fahrgestellen |  |
 |  | Die Zusatzgebühr beträgt je immatrikuliertes Fahrzeug: |  |
 | 3.1 | Motorwagen | 5.50 |
-| 3.2 | Anhänger, Motorräder und übrige Motorfahrzeuge | 4.–– |
-| 3.3 | Motorfahrräder sowie Fahrzeuge, die den Motorfahrrädern<br>gleichgestellt sind | 1.50 |
-|  | Als Zahlungsnachweis für die Zusatzgebühr für Motorfahrzeuge und Anhänger dient eine Kontrollmarke, die der Inhaber oder die Inhaberin der Typengenehmigung (nach Anhang 1 Ziff. 1.1) auf den Prüfberichten für Fahrzeuge aufkleben muss. Prüfberichte ohne Kontrollmarken werden zurückgewiesen. Für freiwillig erstellte Typengenehmigungen muss auf dem Prüfbericht keine Kontrollmarke aufgeklebt werden. Die Zusatzgebühr für Motorfahrräder sowie für Fahrzeuge, <br>die den Motorfahrrädern gleichgestellt sind, wird von der <br>Genehmigungsstelle beim Inhaber oder bei der Inhaberin der Typengenehmigung aufgrund von Verzeichnissen erhoben <br>(Art. 92 Abs. 4 VZV[^92]). Das Bundesamt kann in die Zolldeklaration Einsicht nehmen. |  |
-| 4 | Gebühren für die Genehmigungen von Fahrzeugteilen<br>Fahrzeugsystemen, Ausrüstungsgegenständen und<br>Schutzvorrichtungen |  |
+| 3.2 | Anhänger, Motorräder und übrige Motorfahrzeuge | 4.— |
+| 3.3 | Motorfahrräder sowie Fahrzeuge, die den Motorfahrrädern gleichgestellt sind | 1.50 |
+|  | Als Zahlungsnachweis für die Zusatzgebühr für Motorfahrzeuge und Anhänger dient eine Kontrollmarke, die der Inhaber oder die Inhaberin der Typengenehmigung (nach Anhang 1 Ziff. 1.1) auf den Prüfberichten für Fahrzeuge aufkleben muss. Prüfberichte ohne Kontrollmarken werden zurückgewiesen. Für freiwillig erstellte Typengenehmigungen muss auf dem Prüfbericht keine Kontrollmarke aufgeklebt werden. Die Zusatzgebühr für Motorfahrräder sowie für Fahrzeuge, die den Motorfahrrädern gleichgestellt sind, wird von der Genehmigungsstelle beim Inhaber oder bei der Inhaberin der Typengenehmigung aufgrund von Verzeichnissen erhoben (Art. 92 Abs. 4 VZV[^92]). Das Bundesamt kann in die Zolldeklaration Einsicht nehmen. |  |
+| 4 | Gebühren für die Genehmigungen von Fahrzeugteilen, Fahrzeugsystemen, Ausrüstungsgegenständen und Schutzvorrichtungen |  |
 |  | Die Gebühr beträgt für: |  |
 |  |  | Franken |
 | 4.1 | Typengenehmigungen mit nationaler Gültigkeit | 100.— |
 | 4.2 | Typengenehmigungen mit internationaler Gültigkeit | 300.— |
-| 4.3 | Erstellen eines Datensatzes von Austauschschalldämpfern und ‑katalysatoren mit einer Konformitätsbewertung oder <br>‑beglaubigung beziehungsweise mit einer der schweizerischen Gesetzgebung gleichwertigen Genehmigung zum Aufnehmen auf die Typengenehmigung, |  |
-|  | pro bearbeitete Typengenehmigung | 50. — |
+| 4.3 | Erstellen eines Datensatzes von Austauschschalldämpfern und ‑katalysatoren mit einer Konformitätsbewertung oder ‑beglaubigung beziehungsweise mit einer der schweizerischen Gesetzgebung gleichwertigen Genehmigung zum Aufnehmen auf die Typengenehmigung, |  |
+|  | pro bearbeitete Typengenehmigung | 50.— |
 | 5 | Gebühren nach Zeitaufwand |  |
 |  | Die Gebühr für die administrative Prüfung der Unterlagen und Dokumente beträgt je aufgewendete Arbeitsstunde Fr. 70.– bis 120.–. Sie richtet sich nach dem Umfang und der Schwierigkeit und gilt für Aufwendungen, die nicht dem üblichen Prüfungsumfang entsprechen. |  |
 | 6 | Gebühren für die Konformitätsüberprüfung |  |
 |  | Die Gebühr beträgt für: |  |
-| 6.1 | Konformitätsüberprüfungen von bis zu 4 Stunden Zeitaufwand, pauschal | <br> 500. — |
-| 6.2 | jede weitere angebrochene Arbeitsstunde | 100. — |
+| 6.1 | Konformitätsüberprüfungen von bis zu 4 Stunden Zeitaufwand, pauschal | <br>500.— |
+| 6.2 | jede weitere angebrochene Arbeitsstunde | 100.— |
 
 Anhang 4
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT)"
 short: "ORT"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20220101-fr-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20220401-fr-xml-13.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur la réception par type des véhicules routiers
 
 (ORT)
 
-du 19 juin 1995 (Etat le 1<sup>er</sup> janvier 2022)
+du 19 juin 1995 (État le 1<sup>er</sup> avril 2022)
 
 Le Conseil fédéral suisse,
 
-vu les art. 12, 103, 104*d*, al. 5, et 106 de la loi fédérale du 19 décembre 1958 sur la circulation routière (LCR)[^1],[^2]
+vu les art. 12, 103, 104*d*, al. 5, et 106 de la loi fédérale du 19 décembre 1958 <br>sur la circulation routière (LCR)[^1],[^2]
 
 arrête:
 
@@ -99,7 +99,7 @@ La délivrance de la réception par type est du ressort de l’office fédéral.
 
 <sup>4</sup> Avec l’accord de l’office fédéral, le titulaire peut autoriser d’autres importateurs à utiliser sa réception par type ou la céder à un autre importateur.[^26]
 
-###### Art. 7 Titulaire de la réception par type pour des composants <br>et des systèmes de véhicules, des objets d’équipement <br>et des dispositifs de protection
+###### Art. 7 Titulaire de la réception par type pour des composants et des systèmes de véhicules, des objets d’équipement et des dispositifs de protection
 
 <sup>1</sup> Est titulaire de la réception par type celui qui a obtenu la réception.
 
@@ -204,7 +204,7 @@ Les prescriptions et les documents relatifs aux expertises se fondent sur l’or
 
 <sup>2</sup> Il est responsable de l’état de l’objet à expertiser quant à sa conformité à la série de fabrication et à la sécurité de fonctionnement et, si la formule d’inscription le précise, également de l’arrimage sûr du chargement.
 
-<sup>3</sup> Les véhicules, les châssis et les systèmes de véhicules seront présentés par une personne capable de fournir des renseignements sur leurs caractéristiques techniques et sur l’équipement. ...[^54]
+<sup>3</sup> Les véhicules, les châssis et les systèmes de véhicules seront présentés par une personne capable de fournir des renseignements sur leurs caractéristiques techniques et sur l’équipement. …[^54]
 
 ###### Art. 21[^55] Lieu de l’expertise technique
 
@@ -393,7 +393,7 @@ L’émolument est échu:
 
 ###### Art. 43[^82]
 
-###### Art. 44 ...[^83]
+###### Art. 44 …[^83]
 
 Est punie de l’amende, pour autant qu’aucune autre disposition pénale plus sévère ne soit applicable, toute personne qui:[^84]
 
@@ -517,50 +517,33 @@ Annexe 3
 
 # Émoluments
 
-## 1 Émoluments pour la réception par type de véhicules et de châssis
-
-L’émolument est fixé comme il suit:
-
-|  | Francs |
-|---|---|
-| 1.1 Pour les travaux administratifs concernant des documents | 200.– |
-| 1.2 Pour la délivrance de la réception par type ou de la fiche de données | 100.– |
-| 1.3 Pour une fiche supplémentaire, des compléments, adjonctions et corrections | 200.– |
-
-## 2 ...
-
-## 3 Émoluments additionnels pour la réception par type de véhicules et de châssis
-
-Pour chaque véhicule immatriculé, l’émolument additionnel est fixé comme il suit:
-
-| 3.1 Pour les voitures automobiles | 5.50 |
-|---|---|
-| 3.2 Pour les remorques les motocycles et autres véhicules automobiles | 4.– |
-| 3.3 Pour les cyclomoteurs et les véhicules qui leur sont assimilés | 1.50 |
-| Le justificatif du paiement de l’émolument additionnel perçu pour les véhicules automobiles et les remorques est un timbre de contrôle que le titulaire de la réception par type (selon l’annexe 1, ch. 1.1) doit coller sur les rapports d’expertise des véhicules. Les rapports d’expertise qui n’en sont pas munis sont renvoyés. Dans le cas de réceptions par type délivrées volontairement, il n’est pas nécessaire de coller un timbre de contrôle sur le rapport d’expertise.L’émolument additionnel pour les cyclomoteurs et les véhicules qui leur sont assimilés est perçu par l’organe de réception auprès du titulaire de la réception par type, conformément à des listes ad hoc (art. 92, al. 4, OAC[^92]). L’office fédéral peut consulter la déclaration de douane. |  |
-
-## 4 Émoluments pour la réception par type de composants et de systèmes de véhicules, d’objets d’équipement et de dispositifs de protection
-
-L’émolument est fixé comme il suit:
-
-|  | Francs |
-|---|---|
-| 4.1 Pour les réceptions par type ayant une validité nationale | 100.– |
-| 4.2 Pour les réceptions par type ayant une validité internationale | 300.– |
-| 4.3 Élaboration, parallèlement à la réception par type, d’une fiche de données pour les dispositifs silencieux d’échappement de remplacement et les catalyseurs de remplacement avec une évaluation de conformité, une attestation de conformité ou une réception équivalente selon la loi suisse pour la saisie,pour chaque réception par type | 50.– |
-
-## 5 Émoluments en fonction du temps consacré
-
-Pour l’expertise administrative des documents, l’émolument varie entre 70 et 120 francs par heure de travail. Il dépend de l’ampleur et de la difficulté du travail et s’applique aux prestations qui ne correspondent pas à l’étendue ordinaire de l’expertise.
-
-## 6 Émoluments pour la vérification de conformité
-
-L’émolument est fixé comme il suit:
-
-|  | Francs |
-|---|---|
-| 6.1 Forfait pour la vérification de conformité, pour une durée de 4 heures au plus | 500.– |
-| 6.2 pour chaque heure ou fraction d’heure supplémentaire | 100.– |
+| 1 | Émoluments pour la réception par type de véhicules et de châssis |  |
+|---|---|---|
+|  | L’émolument est fixé comme il suit: |  |
+|  |  | Francs |
+| 1.1 | Pour les travaux administratifs concernant des documents | 200.— |
+| 1.2 | Pour la délivrance de la réception par type ou de la fiche de données | 100.— |
+| 1.3 | Pour une fiche supplémentaire, des compléments, adjonctions et corrections | 200.— |
+| 2 | … |  |
+| 3 | Émoluments additionnels pour la réception par type de véhicules et de châssis |  |
+|  | Pour chaque véhicule immatriculé, l’émolument additionnel est fixé comme il suit: |  |
+| 3.1 | Pour les voitures automobiles | 5.50 |
+| 3.2 | Pour les remorques les motocycles et autres véhicules automobiles | 4.— |
+| 3.3 | Pour les cyclomoteurs et les véhicules qui leur sont assimilés | 1.50 |
+|  | Le justificatif du paiement de l’émolument additionnel perçu pour les véhicules automobiles et les remorques est un timbre de contrôle que le titulaire de la réception par type (selon l’annexe 1, ch. 1.1) doit coller sur les rapports d’expertise des véhicules. Les rapports d’expertise qui n’en sont pas munis sont renvoyés. Dans le cas de réceptions par type délivrées volontairement, il n’est pas nécessaire de coller un timbre de contrôle sur le rapport d’expertise. L’émolument additionnel pour les cyclomoteurs et les véhicules qui leur sont assimilés est perçu par l’organe de réception auprès du titulaire de la réception par type, conformément à des listes ad hoc (art. 92, al. 4, OAC[^92]). L’office fédéral peut consulter la déclaration de douane. |  |
+| 4 | Émoluments pour la réception par type de composants et de systèmes de véhicules, d’objets d’équipement et de dispositifs de protection |  |
+|  | L’émolument est fixé comme il suit: |  |
+|  |  | Francs |
+| 4.1 | Pour les réceptions par type ayant une validité nationale | 100.— |
+| 4.2 | Pour les réceptions par type ayant une validité internationale | 300.— |
+| 4.3 | Élaboration, parallèlement à la réception par type, d’une fiche de données pour les dispositifs silencieux d’échappement de remplacement et les catalyseurs de remplacement avec une évaluation de conformité, une attestation de conformité ou une réception équivalente selon la loi suisse pour la saisie, |  |
+|  | pour chaque réception par type | 50.— |
+| 5 | Émoluments en fonction du temps consacré |  |
+|  | Pour l’expertise administrative des documents, l’émolument varie entre 70 et 120 francs par heure de travail. Il dépend de l’ampleur et de la difficulté du travail et s’applique aux prestations qui ne correspondent pas à l’étendue ordinaire de l’expertise. |  |
+| 6 | Émoluments pour la vérification de conformité |  |
+|  | L’émolument est fixé comme il suit: |  |
+| 6.1 | Forfait pour la vérification de conformité, pour une durée de 4 heures au plus | 500.— |
+| 6.2 | pour chaque heure ou fraction d’heure supplémentaire | 100.— |
 
 Annexe 4
 
