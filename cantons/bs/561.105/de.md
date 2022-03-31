@@ -3,284 +3,252 @@ jurisdiction: "BS"
 number: "561.105"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192637/de"
+version: "2022-04-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/561.105/versions/5614/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33132"
-format: "pdf"
+format: "lexwork"
 ---
-
-EG Bundesgesetz über Geldspiele: Verordnung
 
 561.105
 
 Verordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele
+
 (VO EG BGS)
-Vom 8. Dezember 2020 (Stand 1. Januar 2021)
+
+Vom 8. Dezember 2020 (Stand 1. April 2022)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf das Einführungsgesetz zum Bundesgesetz über Geldspiele (EG BGS) vom 24. Juni
-2020 1), unter Verweis auf seine Erläuterungen Nr. P201673,
+
+gestützt auf das Einführungsgesetz zum Bundesgesetz über Geldspiele (EG BGS) vom 24. Juni 2020[^1], unter Verweis auf seine Erläuterungen Nr. P201673,
+
 beschliesst:
 
-I. Zuständigkeiten
-§ 1
+# I. Zuständigkeiten
 
-Kantonspolizei
+###### § 1 Kantonspolizei
 
-Die Kantonspolizei ist die gemäss § 2 EG BGS zuständige kantonale Bewilligungs- und Aufsichtsbehörde.
-1
+<sup>1</sup> Die Kantonspolizei ist die gemäss § 2 EG BGS zuständige kantonale Bewilligungs- und Aufsichtsbehörde.
 
-§ 2
+###### § 2 Gesundheitsdepartement
 
-Gesundheitsdepartement
+<sup>1</sup> Das Gesundheitsdepartement vollzieht die Aufgaben gemäss Art. 85 des Bundesgesetzes über Geldspiele (Geldspielgesetz, BGS) vom 29. September 2017 und gibt zuhanden des Regierungsrates Empfehlungen zur zweckgebundenen Verwendung der dem Kanton zufliessenden Präventionsabgabe gemäss Art. 66 des Gesamtschweizerischen Geldspielkonkordats (GSK) ab.
 
-Das Gesundheitsdepartement vollzieht die Aufgaben gemäss Art. 85 des Bundesgesetzes über Geldspiele (Geldspielgesetz, BGS) vom 29. September 2017 und gibt zuhanden des Regierungsrates Empfehlungen zur zweckgebundenen Verwendung der dem Kanton zufliessenden Präventionsabgabe gemäss Art. 66 des Gesamtschweizerischen Geldspielkonkordats (GSK) ab.
-2
-Es stellt die angemessene Schulung nach § 7 EG BGS durch Vermittlung von Informationen über die
-Risiken von exzessivem Geldspiel, Spielsucht und Spielerschutz sicher und entscheidet über die Anerkennung von Schulungen bei anderen Fachorganisationen sowie über die Gültigkeitsdauer von Schulungsbestätigungen.
-3
-Es stellt Veranstalterinnen von kleinen Pokerturnieren Präventionsmaterial gemäss
-Art. 36 Abs 1 lit. e BGS zur Verfügung und überprüft die Konzepte gemäss Art. 39 Abs. 7 der Verordnung über Geldspiele (Geldspielverordnung, VGS) vom 7. November 2018 auf ihre Wirksamkeit
-hin.
-1
+<sup>2</sup> Es stellt die angemessene Schulung nach § 7 EG BGS durch Vermittlung von Informationen über die Risiken von exzessivem Geldspiel, Spielsucht und Spielerschutz sicher und entscheidet über die Anerkennung von Schulungen bei anderen Fachstellen sowie über die Gültigkeitsdauer von Schulungsbestätigungen. \*
 
-II. Bewilligungs- und Meldeverfahren
-§ 3
+<sup>3</sup> Es stellt Veranstalterinnen von kleinen Pokerturnieren Präventionsmaterial gemäss Art. 36 Abs 1 lit. e BGS zur Verfügung und überprüft die Konzepte gemäss Art. 39 Abs. 7 der Verordnung über Geldspiele (Geldspielverordnung, VGS) vom 7. November 2018 auf ihre Wirksamkeit hin.
 
-Bewilligungsgesuche und Meldungen
+# II. Bewilligungs- und Meldeverfahren
 
-Die Einreichung des Gesuchs um Bewilligung eines Kleinspiels (Kleinlotterie, lokale Sportwette,
-kleines Pokerturnier) oder die Meldung einer Tombola- oder Lottoveranstaltung hat mindestens einen
-Monat vor Durchführung der Veranstaltung durch eine vertretungsberechtigte Person unter Verwen dung des amtlichen Formulars bei der Kantonspolizei zu erfolgen.
-2
-Für die Bewilligung einer Kleinlotterie mit überregionaler Bedeutung nach Art. 34 Abs. 4 BGS ist
-das Gesuch mindestens drei Monate vor deren Durchführung einzureichen.
-3
-Mit dem Gesuch kann die Bewilligung für mehrere lokale Sportwetten oder kleine Pokerturniere beantragt werden, sofern sie am gleichen Ort und innerhalb von sechs Monaten stattfinden.
-1
+###### § 3 Bewilligungsgesuche und Meldungen
 
-§ 4
-1
+<sup>1</sup> Die Einreichung des Gesuchs um Bewilligung eines Kleinspiels (Kleinlotterie, lokale Sportwette, kleines Pokerturnier) oder die Meldung einer Tombola- oder Lottoveranstaltung hat mindestens einen Monat vor Durchführung der Veranstaltung durch eine vertretungsberechtigte Person unter Verwendung des amtlichen Formulars bei der Kantonspolizei zu erfolgen.
 
-1)
+<sup>2</sup> Für die Bewilligung einer Kleinlotterie mit überregionaler Bedeutung nach Art. 34 Abs. 4 BGS ist das Gesuch mindestens drei Monate vor deren Durchführung einzureichen.
 
-Erforderliche Angaben
+<sup>3</sup> Mit dem Gesuch kann die Bewilligung für mehrere lokale Sportwetten oder kleine Pokerturniere beantragt werden, sofern sie am gleichen Ort und innerhalb von sechs Monaten stattfinden.
 
-Alle Gesuche und Meldungen haben folgende Angaben zu enthalten:
-a)
-Name und Sitz der Veranstalterin;
-SG 561.100
+###### § 4 Erforderliche Angaben
 
-1
+<sup>1</sup> Alle Gesuche und Meldungen haben folgende Angaben zu enthalten:
 
-EG Bundesgesetz über Geldspiele: Verordnung
+- a) Name und Sitz der Veranstalterin;
+- a)<sup>bis</sup> \* Name und Adresse der vertretungsberechtigten Person oder der vertretungsberechtigten Personen;
+- b) \* Name und Adresse der für die korrekte Durchführung des Kleinspiels verantwortlichen Person oder verantwortlichen Personen.
 
-b)
+<sup>2</sup> Dem Gesuch oder der Meldung sind die aktuellen Vereinsstatuten, die Stiftungsurkunde oder der aktuelle Handelsregisterauszug sowie auf Verlangen der Bewilligungs- und Aufsichtsbehörde weitere Unterlagen für den Nachweis der gesetzlichen Voraussetzungen beizulegen.
 
-561.105
+###### § 5 Meldepflicht für Tombolas und Lottos
 
-Name und Adresse der für die korrekte Durchführung des Kleinspiels innerhalb der juristischen Person verantwortlichen Person.
+<sup>1</sup> Die Meldung hat zusätzlich folgende Angaben zu enthalten:
 
-Dem Gesuch oder der Meldung sind die aktuellen Vereinsstatuten, die Stiftungsurkunde oder der aktuelle Handelsregisterauszug sowie auf Verlangen der Bewilligungs- und Aufsichtsbehörde weitere
-Unterlagen für den Nachweis der gesetzlichen Voraussetzungen beizulegen.
-2
+- a) den Ort, den Zeitpunkt und die Bezeichnung des Anlasses, an dem die Tombola oder das Lotto durchgeführt werden soll;
+- b) die Plansumme und den Gesamtwert der Gewinne;
+- c) für Tombolas zusätzlich die Anzahl Lose;
+- d) die Höhe der Durchführungskosten;
+- e) den Zweck, für den der Reingewinn verwendet werden soll.
 
-§ 5
-1
+<sup>2</sup> Die Veranstaltung darf nur durchgeführt werden, wenn eine Bestätigung der Kantonspolizei vorliegt, dass dem Vorhaben nichts im Wege steht.
 
-Meldepflicht für Tombolas und Lottos
+###### § 6 Bewilligungsgesuch für Kleinlotterien
 
-Die Meldung hat zusätzlich folgende Angaben zu enthalten:
-a)
-den Ort, den Zeitpunkt und die Bezeichnung des Anlasses, an dem die Tombola oder das
-Lotto durchgeführt werden soll;
-b)
-die Plansumme und den Gesamtwert der Gewinne;
-c)
-für Tombolas zusätzlich die Anzahl Lose;
-d)
-die Höhe der Durchführungskosten;
-e)
-den Zweck, für den der Reingewinn verwendet werden soll.
+<sup>1</sup> Das Gesuch hat zusätzlich folgende Angaben zu enthalten:
 
-Die Veranstaltung darf nur durchgeführt werden, wenn eine Bestätigung der Kantonspolizei vorliegt,
-dass dem Vorhaben nichts im Wege steht.
-2
+- a) den Ort und den Zeitraum des Losverkaufs;
+- b) die Anzahl Lose, den Lospreis, den Gesamtwert der Gewinne sowie die Anzahl Treffer;
+- c) bei nachgezogenen Lotterien den Ort und den Zeitpunkt der Durchführung der Ziehung;
+- d) den Ort und den Zeitraum der Ausgabe der Gewinne;
+- e) die Höhe der Durchführungskosten;
+- f) den Zweck, für den der Reingewinn der Kleinlotterie verwendet werden soll.
 
-§ 6
-1
+<sup>2</sup> Die Ziehung hat unter amtlicher Aufsicht zu erfolgen.
 
-Bewilligungsgesuch für Kleinlotterien
+<sup>3</sup> Das Ergebnis der Ziehung respektive die Gewinnlose sind in geeigneter Form zu veröffentlichen.
 
-Das Gesuch hat zusätzlich folgende Angaben zu enthalten:
-a)
-den Ort und den Zeitraum des Losverkaufs;
-b)
-die Anzahl Lose, den Lospreis, den Gesamtwert der Gewinne sowie die Anzahl Treffer;
-c)
-bei nachgezogenen Lotterien den Ort und den Zeitpunkt der Durchführung der Ziehung;
-d)
-den Ort und den Zeitraum der Ausgabe der Gewinne;
-e)
-die Höhe der Durchführungskosten;
-f)
-den Zweck, für den der Reingewinn der Kleinlotterie verwendet werden soll.
+<sup>4</sup> Für die Einlösung der Gewinne ist eine Verfallzeit von mindestens drei Monaten ab deren Bekanntgabe festzusetzen.
 
-Die Ziehung hat unter amtlicher Aufsicht zu erfolgen.
-Das Ergebnis der Ziehung respektive die Gewinnlose sind in geeigneter Form zu veröffentlichen.
-4
-Für die Einlösung der Gewinne ist eine Verfallzeit von mindestens drei Monaten ab deren Bekannt gabe festzusetzen.
-2
-3
+###### § 7 Verwendung des Kontingents
 
-§ 7
+<sup>1</sup> Das kantonale Kontingent nach Art. 4 Abs. 1 der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020) wird vorrangig für Kleinlotterien verwendet, die im Kanton Basel-Stadt durchgeführt werden.
 
-Verwendung des Kontingents
+###### § 8 Bewilligungsgesuch für lokale Sportwetten
 
-Das kantonale Kontingent nach Art. 4 Abs. 1 der Interkantonalen Vereinbarung betreffend die
-gemeinsame Durchführung von Geldspielen (IKV 2020) wird vorrangig für Kleinlotterien verwendet,
-die im Kanton Basel-Stadt durchgeführt werden.
-1
+<sup>1</sup> Das Gesuch hat zusätzlich folgende Angaben zu enthalten:
 
-§ 8
-1
+- a) den Ort und den Zeitpunkt, an dem die lokalen Sportwetten durchgeführt werden sollen;
+- b) die Arten und die Anzahl der Sportereignisse, auf deren Ausgang gewettet werden kann sowie die dazugehörigen Wetten;
+- c) die Höhe der möglichen Einsätze sowie die Verteilung der Gewinne pro Wette;
+- d) den Ort und den Zeitraum der Wettannahmen sowie der Gewinnauszahlungen;
+- e) die Höhe der Durchführungskosten;
+- f) den Zweck, für den der Reingewinn verwendet werden soll.
 
-Das Gesuch hat zusätzlich folgende Angaben zu enthalten:
-a)
-den Ort und den Zeitpunkt, an dem die lokalen Sportwetten durchgeführt werden sollen;
-b)
-die Arten und die Anzahl der Sportereignisse, auf deren Ausgang gewettet werden kann
-sowie die dazugehörigen Wetten;
-c)
-die Höhe der möglichen Einsätze sowie die Verteilung der Gewinne pro Wette;
-d)
-den Ort und den Zeitraum der Wettannahmen sowie der Gewinnauszahlungen;
-e)
-die Höhe der Durchführungskosten;
-f)
-den Zweck, für den der Reingewinn verwendet werden soll.
+###### § 9 Bewilligungsgesuch für kleine Pokerturniere
 
-§ 9
-1
+<sup>1</sup> Das Gesuch hat zusätzlich folgende Angaben zu enthalten:
 
-Bewilligungsgesuch für lokale Sportwetten
+- a) die während des Turniers anwesende Person, die die Anforderungen nach § 7 EG BGS erfüllt;
+- b) den Ort und den Zeitpunkt, an dem das Turnier oder die Turniere durchgeführt werden sollen;
+- c) die maximale Anzahl der Teilnehmenden pro Turnier;
+- d) \* die Höhe des Startgelds (Buy-In) und der Teilnahmegebühr pro Turnier;
+- e) \* …
+- f) \* die Art der Ausschreibung der Turniere (Webseite, Facebook etc.);
+- g) \* Name und Adresse der Revisionsstelle, sofern mehr als 23 Turniere im gleichen Jahr durchgeführt werden.
 
-Bewilligungsgesuch für kleine Pokerturniere
+<sup>1<sup>bis</sup></sup> Mit dem Gesuch ist das Turnierreglement einzureichen, aus dem die Turnierregeln und die Auszahlungsstruktur hervorgehen. \*
 
-Das Gesuch hat zusätzlich folgende Angaben zu enthalten:
-a)
-die während des Turniers anwesende Person, die die Anforderungen nach § 7 EG BGS erfüllt;
-2
+<sup>2</sup> Dem Gesuch sind zudem die Bestätigung oder Bestätigungen des Gesundheitsdepartements oder der von diesem extern beauftragten Fachstellen über die erfüllten Anforderungen nach § 7 EG BGS und gegebenenfalls nach Art. 39 Abs. 7 VGS beizulegen. \*
 
-EG Bundesgesetz über Geldspiele: Verordnung
+###### § 10 Verweigerung der Bewilligung und Durchführungsverbot
 
-b)
-c)
-d)
-e)
+<sup>1</sup> Die Bewilligung für Kleinspiele kann verweigert oder deren Durchführung untersagt werden, wenn die Veranstalterin oder die verantwortliche Person:
 
-561.105
+- a) in den vergangenen drei Jahren illegale Geldspiele durchgeführt oder geduldet hat;
+- b) in den vergangenen drei Jahren erheblich oder wiederholt gegen die einschlägigen Vorschriften verstossen oder behördliche Anordnungen nicht befolgt hat;
+- c) in den vergangenen drei Jahren wegen anderer Handlungen, die erhebliche Zweifel an einer transparenten und einwandfreien Durchführung der Veranstaltung begründen, strafrechtlich oder verwaltungsrechtlich sanktioniert worden ist;
+- d) Betreibungen oder Verlustscheine verzeichnet.
 
-den Ort und den Zeitpunkt, an dem das Turnier oder die Turniere durchgeführt werden
-sollen;
-die maximale Anzahl der Teilnehmenden pro Turnier;
-die Höhe der Teilnahmegebühr pro Turnier;
-die Höhe der Startgelder (Buy-Ins) und die maximale Summe aller Startgelder pro Turnier.
+<sup>2</sup> Abs. 1 gilt ebenso, wenn die Veranstalterin im Zusammenhang mit Kleinspielen rechtskräftig festgesetzte Gebühren nicht bezahlt hat.
 
-Veranstalterinnen von kleinen Pokerturnieren haben dem Gesuch die Bestätigung des Gesundheitsdepartements über die erfüllten Anforderungen nach § 7 EG BGS und gegebenenfalls
-Art. 39 Abs. 7 VGS beizulegen.
-2
+###### § 11 Berichterstattung und Rechnungslegung
 
-§ 10
+<sup>1</sup> Die Veranstalterinnen stellen der Kantonspolizei innert dreier Monate nach Spielabschluss oder nach Ablauf der Frist für die Gewinneinlösung einen Bericht nach Massgabe von Art. 38 BGS einschliesslich einer Schlussabrechnung zu. Diese enthält:
 
-Verweigerung der Bewilligung und Durchführungsverbot
+- a) bei Tombolas und Lottos: den Gesamterlös aus dem Los- oder Kartenverkauf sowie den Wert der Gewinne nach ihrem Marktpreis;
+- b) bei Kleinlotterien: die Anzahl der verkauften Lose, den Gesamterlös aus dem Losverkauf sowie den Trefferplan, aus dem die Anzahl, die Art, die Höhe und die Verteilung der Gewinne hervorgeht;
+- c) bei lokalen Sportwetten: pro Wettkampftag die Anzahl und Höhe der einzelnen Wetteinsätze pro Wette, die gesamten Wetteinnahmen sowie die einzelnen und gesamten Gewinnauszahlungen pro Wette;
+- d) \* bei maximal 23 kleinen Pokerturnieren pro Jahr: pro Tag und Veranstaltungsort die Anzahl Turniere, die Anzahl der Teilnehmenden pro Turnier, die Dauer der Turniere, die Summe der Startgelder (Buy-Ins) sowie der Teilnahmegebühren pro Turnier, die Höhe der Gewinnauszahlungen pro Turnier, die Höhe der einzelnen und gesamten Startgelder pro Spielerin oder Spieler.
 
-Die Bewilligung für Kleinspiele kann verweigert oder deren Durchführung untersagt werden, wenn
-die Veranstalterin oder die verantwortliche Person:
-a)
-in den vergangenen drei Jahren illegale Geldspiele durchgeführt oder geduldet hat;
-b)
-in den vergangenen drei Jahren erheblich oder wiederholt gegen die einschlägigen Vorschriften verstossen oder behördliche Anordnungen nicht befolgt hat;
-c)
-in den vergangenen drei Jahren wegen anderer Handlungen, die erhebliche Zweifel an einer transparenten und einwandfreien Durchführung der Veranstaltung begründen, strafrechtlich oder verwaltungsrechtlich sanktioniert worden ist;
-d)
-Betreibungen oder Verlustscheine verzeichnet.
-1
+<sup>1<sup>bis</sup></sup> Bei 24 und mehr kleinen Pokerturnieren pro Jahr gelten anstelle der Pflicht zur Berichterstattung nach Abs. 1 gemäss Art. 38 Abs. 2 BGS die strengeren Rechnungslegungs- und Revisionsvorschriften nach Art. 48 und Art. 49 Abs. 3 und 4 BGS. \*
 
-Abs. 1 gilt ebenso, wenn die Veranstalterin im Zusammenhang mit Kleinspielen rechtskräftig festgesetzte Gebühren nicht bezahlt hat.
-2
+<sup>2</sup> Für die Kategorien gemäss Abs. 1 lit. a bis c sind zusätzlich der Reingewinn aus der Veranstaltung sowie der Verwendungszweck anzugeben.
 
-§ 11
+# III. Gebühren
 
-Berichterstattung und Rechnungslegung
+###### § 12 Bewilligungs- und Aufsichtsgebühren
 
-Die Veranstalterinnen stellen der Kantonspolizei innert dreier Monate nach Spielabschluss oder nach
-Ablauf der Frist für die Gewinneinlösung einen Bericht nach Massgabe von Art. 38 BGS einschliesslich einer Schlussabrechnung zu. Diese enthält:
-a)
-bei Tombolas und Lottos: den Gesamterlös aus dem Los- oder Kartenverkauf sowie den
-Wert der Gewinne nach ihrem Marktpreis;
-b)
-bei Kleinlotterien: die Anzahl der verkauften Lose, den Gesamterlös aus dem Losverkauf
-sowie den Trefferplan, aus dem die Anzahl, die Art, die Höhe und die Verteilung der
-Gewinne hervorgeht;
-c)
-bei lokalen Sportwetten: pro Wettkampftag die Anzahl und Höhe der einzelnen Wetteinsätze pro Wette, die gesamten Wetteinnahmen sowie die einzelnen und gesamten Gewinnauszahlungen pro Wette;
-d)
-bei kleinen Pokerturnieren: pro Tag und Veranstaltungsort die Anzahl Turniere, die Anzahl der Teilnehmenden pro Turnier, die Summe der Startgelder (Buy-Ins) pro Turnier,
-die Summe der Teilnahmegebühren pro Turnier, die Höhe der Gewinnauszahlungen pro
-Turnier, die Höhe der einzelnen und gesamten Startgelder pro Spielerin oder Spieler.
-1
+<sup>1</sup> Die Gebühr für die Bewilligungserteilung und Aufsicht wird wie folgt festgelegt: \*
 
-Für die Kategorien gemäss Abs. 1 lit. a bis c sind zusätzlich der Reingewinn aus der Veranstaltung
-sowie der Verwendungszweck anzugeben.
-2
+- a) für Kleinlotterien
+- b) für lokale Sportwetten
+- c) \* für kleine Pokerturniere pro Veranstaltungsort:
+  -  Bewilligungsgebühr
+  -  zusätzlich eine Aufsichtsgebühr pro Monat:
+  -  bis 15 Turniere
+  -  bis 30 Turniere
+  -  bis 60 Turniere
+  -  bis 90 Turniere
+  -  bis 120 Turniere
+- d) \* für den Erlass einer Verfügung
 
-III. Gebühren
-§ 12
-1
+<sup>2</sup> Die jeweilige Gebührenhöhe für die Kategorien gemäss Abs. 1 lit. a und b sowie lit. c Ziff. 1 richtet sich insbesondere nach Umfang, Grösse und Dauer der Veranstaltung, der Anzahl der Teilnehmenden sowie nach dem administrativen Aufwand der Behörden. \*
 
-Bewilligungs- und Aufsichtsgebühren
+<sup>3</sup> Die Gebühren nach Abs. 1 lit. a und b sowie lit. c Ziff. 1 können um maximal 50 % erhöht werden, sofern bei der Bearbeitung der Bewilligungsgesuche ausserordentlicher Aufwand entsteht. \*
 
-Die Gebühr für die Bewilligung und Aufsicht wird wie folgt festgelegt:
-a)
-für Kleinlotterien
-Fr. 150 bis Fr. 300
-b)
-für lokale Sportwetten
-Fr. 150 bis Fr. 500 pro Veranstaltungstag
-c)
-für kleine Pokerturniere
-Fr. 150 bis Fr. 300 pro Turnier
-3
+<sup>4</sup> … \*
 
-EG Bundesgesetz über Geldspiele: Verordnung
+###### § 13 Gebühren des Gesundheitsdepartements \*
 
-561.105
+<sup>1</sup> Vom Gesundheitsdepartement werden folgende Gebühren in Rechnung gestellt: \*
 
-Die jeweilige Gebührenhöhe richtet sich insbesondere nach Umfang, Grösse und Dauer der Veranstaltung, der Anzahl der Teilnehmenden sowie nach dem administrativen Aufwand der Behörden.
-3
-Die Gebühren nach Abs. 1 können um maximal 50% erhöht werden, sofern bei der Bearbeitung der
-Bewilligungsgesuche ausserordentlicher Aufwand entsteht.
-4
-Die Gebühren nach Abs. 1 können im Falle von § 3 Abs. 3 um maximal 50% ermässigt werden, so fern der Aufwand gering ist.
-2
+- a) \* für die Schulung sowie die Anerkennung von Schulungen bei anderen Fachstellen nach § 2 Abs. 2
+- b) für die Überprüfung der Konzepte nach § 2 Abs. 3
+- c) \* …
 
-§ 13
-1
+<sup>2</sup> Sofern das Gesundheitsdepartement die Schulung nach Art. 7 EG BGS sowie die Überprüfung der Konzepte nach Art. 39 Abs. 7 VGS an externe Fachstellen delegiert, können diese die Gebühren nach Abs. 1 direkt in Rechnung stellen. \*
 
-Weitere Gebühren
+*Schlussbestimmung*
 
-Von der Kantonspolizei werden weitere Gebühren in Rechnung gestellt:
-a)
-für die Schulung sowie die Anerkennung von Schulungen bei anderen Fachorganisationen nach § 2 Abs. 2
-bis Fr. 200
-b)
-für die Überprüfung der Konzepte nach § 2 Abs. 3
-bis Fr. 400
-c)
-für den Erlass einer Verfügung
-bis Fr. 750
-
-Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 2021 in Kraft.
 
-4
+KB 12.12.2020
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 08.12.2020 | 01.01.2021 | Erlass | Erstfassung | KB 12.12.2020 |
+| 16.08.2022 | 01.04.2022 | § 2 Abs. 2 | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 4 Abs. 1, lit. a)<sup>bis</sup> | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 4 Abs. 1, lit. b) | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 9 Abs. 1, lit. d) | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 9 Abs. 1, lit. e) | aufgehoben | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 9 Abs. 1, lit. f) | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 9 Abs. 1, lit. g) | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 9 Abs. 1<sup>bis</sup> | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 9 Abs. 2 | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 11 Abs. 1, lit. d) | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 11 Abs. 1<sup>bis</sup> | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1 | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. c) | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. c), 1. | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. c), 2. | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. c), 2.1. | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. c), 2.2. | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. c), 2.3. | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. c), 2.4. | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. c), 2.5 | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. d) | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 2 | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 3 | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 4 | aufgehoben | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 13 | Titel geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 13 Abs. 1 | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 13 Abs. 1, lit. a) | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 13 Abs. 1, lit. c) | aufgehoben | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 13 Abs. 2 | eingefügt | KB 20.08.2022 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.12.2020 | 01.01.2021 | Erstfassung | KB 12.12.2020 |
+| § 2 Abs. 2 | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 4 Abs. 1, lit. a)<sup>bis</sup> | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 4 Abs. 1, lit. b) | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 9 Abs. 1, lit. d) | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 9 Abs. 1, lit. e) | 16.08.2022 | 01.04.2022 | aufgehoben | KB 20.08.2022 |
+| § 9 Abs. 1, lit. f) | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 9 Abs. 1, lit. g) | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 9 Abs. 1<sup>bis</sup> | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 9 Abs. 2 | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 11 Abs. 1, lit. d) | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 11 Abs. 1<sup>bis</sup> | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 1 | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 12 Abs. 1, lit. c) | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 12 Abs. 1, lit. c), 1. | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 1, lit. c), 2. | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 1, lit. c), 2.1. | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 1, lit. c), 2.2. | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 1, lit. c), 2.3. | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 1, lit. c), 2.4. | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 1, lit. c), 2.5 | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 1, lit. d) | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 2 | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 12 Abs. 3 | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 12 Abs. 4 | 16.08.2022 | 01.04.2022 | aufgehoben | KB 20.08.2022 |
+| § 13 | 16.08.2022 | 01.04.2022 | Titel geändert | KB 20.08.2022 |
+| § 13 Abs. 1 | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 13 Abs. 1, lit. a) | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 13 Abs. 1, lit. c) | 16.08.2022 | 01.04.2022 | aufgehoben | KB 20.08.2022 |
+| § 13 Abs. 2 | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+
+[^1]: SG 561.100
