@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.5"
 title: "Direktionsverordnung über die Berechtigungen der Bildungs- und Kulturdirektion für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214866/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/253895/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33875"
 format: "pdf"
 ---
@@ -16,13 +16,12 @@ format: "pdf"
 Direktionsverordnung
 über die Berechtigungen der Bildungs- und Kulturdirektion für die
 zentralen Personendatensammlungen (PDS DV BKD)
-vom 25.02.2022 (Stand 01.03.2022)
+vom 25.02.2022 (Stand 01.04.2022)
 
 Die Bildungs- und Kulturdirektion des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1) und Artikel 18 Absatz 1 der Verordnung vom 20. Januar 2021 über die Gemeinderegistersysteme-Plattform (GERES V)2),
 beschliesst:
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Diese Direktionsverordnung regelt die Antrags- und Zugriffsrechte sowie den
 Zugriff über Systeme auf zentrale Personendatensammlungen.
@@ -30,8 +29,7 @@ Zugriff über Systeme auf zentrale Personendatensammlungen.
 
 Sie beinhaltet die Berechtigungsregeln der Bildungs- und Kulturdirektion für
 die Gemeinderegistersysteme-Plattform (GERES-Plattform).
-Art. 2
-Geltungsbereich
+Art. 2 Geltungsbereich
 1
 Diese Direktionsverordnung gilt für die folgenden Einheiten der Bildungs- und
 Kulturdirektion:
@@ -43,8 +41,7 @@ unterstellte Orgaisationseinheiten,
 beaufsichtigte selbstständige Trägerinnen und Träger öffentlicher Aufgaben,
 Beauftragte, die im Auftrag der Behörde Personendaten bearbeiten.
 
-Art. 3
-Antrags- und Zugriffsrechte
+Art. 3 Antrags- und Zugriffsrechte
 1
 Die zugriffsberechtigten Einheiten, Funktionen und Systeme, sowie die Funktionen, welche einen Antrag zur Errichtung eines Benutzerkontos stellen dürfen, werden in Anhang 1 festgelegt.
 
@@ -60,13 +57,11 @@ BSG 152.051
 
 2
 
-Art. 4
-Benutzerkonten
+Art. 4 Benutzerkonten
 1
 Die Benutzerkonten der berechtigten Einheiten, Funktionen und Systeme
 werden anhand des Anhangs 1 erstellt.
-Art. 5
-Inkrafttreten und ausserordentliche Veröffentlichung
+Art. 5 Inkrafttreten und ausserordentliche Veröffentlichung
 1
 Diese Direktionsverordnung tritt am 1. März 2022 in Kraft.
 2
@@ -89,18 +84,23 @@ Die Bildungs- und Kulturdirektiorin: Häsler
 Änderungstabelle - nach Beschluss
 Beschluss
 25.02.2022
+22.03.2022
 
 Inkrafttreten
 01.03.2022
+01.04.2022
 
 Element
 Erlass
+Anhang 1
 
 Änderung
 Erstfassung
+Inhalt geändert
 
 BAG-Fundstelle
 22-020
+22-025
 
 152.053.5
 
@@ -109,18 +109,23 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Anhang 1
 
 Beschluss
 25.02.2022
+22.03.2022
 
 Inkrafttreten
 01.03.2022
+01.04.2022
 
 Änderung
 Erstfassung
+Inhalt geändert
 
 BAG-Fundstelle
 22-020
+22-025
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2 GERES V
 
@@ -183,7 +188,7 @@ Basisprofil
 Anhang 1 zu den Artikeln 3 und 4
 152.053.5-A1
 
-(Stand 01.03.2022)
+(Stand 01.04.2022)
 
 Berechtigungsregeln der BKD für die GERES-Plattform
 
@@ -243,7 +248,8 @@ Zweck: Hohe Datenqualität für LastenausgleichsBerechnungen und Bildungsstatist
 Erhebung der Lernenden an Berner Schulen), die
  für den Lastenausgleich Lehrkräfte massgebend
 sind und
- dem Bundesamt für Statistik geliefert werden müssen für Zwecke entsprechend dem Bundesrecht.
+ dem Bundesamt für Statistik geliefert werden
+müssen für Zwecke entsprechend dem Bundesrecht.
 
 X
 
@@ -525,7 +531,8 @@ Zweck: Hohe Datenqualität für die Aufsicht, Beratung
 und Administration der Lehrverhältnisse, die Ausstellung von Ausweisen und die Bildungsstatistik.
 Überprüfung der direkt von den Betroffenen oder von
 den Schulbehörden gelieferten Daten, die
- für die Aufsicht, Beratung und Begleitung der Lehrvertragsparteien massgebend sind,
+ für die Aufsicht, Beratung und Begleitung der
+Lehrvertragsparteien massgebend sind,
  für die Administration der Lernenden massgebend
 sind,
  für die Genehmigung der Lehrverträge massgebend
@@ -852,6 +859,10 @@ Datum Stellungnahme
 
 24.02.2022
 24.02.2022
+
+Standardprofil 5: Ausländerrecht
+
+X
 X
 X
 X
@@ -900,8 +911,6 @@ Standardprofil 8: KS-Massnahmen
 Standardprofil 7: ES-Massnahmen
 
 Standardprofil 6: ZEMIS-Nummer
-
-Standardprofil 5: Ausländerrecht
 
 Standardprofil 4: Bevölkerungsbewegung
 
