@@ -4,8 +4,8 @@ sr: "0.632.315.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/25"
 title: "Abkommen vom 19. Juni 2000 zwischen den EFTA-Staaten und der Republik Mazedonien (mit Verständigungsprotokoll, Prot. und Anhängen)"
 lang: "de"
-version: "2010-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/25/20101130/de/xml/fedlex-data-admin-ch-eli-cc-2004-25-20101130-de-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/25/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2004-25-20220401-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -13,15 +13,15 @@ format: "akn"
 
 AS **2004** 365; BBl **2001** 969
 
-Übersetzung*[^1]*
+Übersetzung
 
 Abkommen <br>zwischen den EFTA-Staaten und <br>der Republik Mazedonien
 
-Abgeschlossen in Zürich am 19. Juni 2000 <br>Von der Bundesversammlung genehmigt am 14. März 2001[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 7. Juni 2001 <br>In Kraft getreten für die Schweiz am 1. Mai 2002
+Abgeschlossen in Zürich am 19. Juni 2000 <br>Von der Bundesversammlung genehmigt am 14. März 2001[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 7. Juni 2001 <br>In Kraft getreten für die Schweiz am 1. Mai 2002
 
-(Stand am 30. November 2010)
+(Stand am 1. April 2022)
 
-Präambel
+*Präambel*
 
 Die Republik Island, <br>das Fürstentum Liechtenstein, <br>das Königreich Norwegen, <br>die Schweizerische Eidgenossenschaft,
 
@@ -39,11 +39,11 @@ unter Bekräftigung der Verpflichtungen der EFTA Staaten und Mazedoniens hinsich
 
 eingedenk der Wichtigkeit, allen Bestimmungen und Prinzipien des KSZE/OSZE- Prozesses volle Gültigkeit zu verschaffen, insbesondere der Schlussakte von Helsinki und der Charta von Paris für ein neues Europa sowie dem Schlussdokument der Bonner Konferenz über wirtschaftliche Zusammenarbeit in Europa,
 
-unter Bekräftigung ihres Bekenntnisses zur pluralistischen Demokratie auf der Grundlage der Rechtsstaatlichkeit, der Menschenrechte einschliesslich der Rechte der Angehörigen von Minderheiten und der Grundfreiheiten, sowie eingedenk der Prinzipien der Vereinten Nationen[^3],
+unter Bekräftigung ihres Bekenntnisses zur pluralistischen Demokratie auf der Grundlage der Rechtsstaatlichkeit, der Menschenrechte einschliesslich der Rechte der Angehörigen von Minderheiten und der Grundfreiheiten, sowie eingedenk der Prinzipien der Vereinten Nationen[^2],
 
 in der Absicht, günstige Voraussetzungen zu schaffen, um den gegenseitigen Handel auszuweiten und zu diversifizieren sowie die handels- und wirtschaftspolitische Zusammenarbeit in Bereichen von gemeinsamem Interesse auf der Grundlage der Gleichberechtigung, des beiderseitigen Nutzens, der Nichtdiskriminierung und des Völkerrechts zu vertiefen,
 
-eingedenk der Mitgliedschaft der EFTA-Staaten in der Welthandelsorganisation (im Folgenden WTO genannt) sowie ihrer Verpflichtungen, die Rechte und Pflichten zu befolgen, welche sich aus dem Abkommen von Marrakesch zur Errichtung der WTO[^4] ergeben, einschliesslich der Prinzipien der Meistbegünstigung und der Inländerbehandlung, und eingedenk der Absicht Mazedoniens, der WTO beizutreten,
+eingedenk der Mitgliedschaft der EFTA-Staaten in der Welthandelsorganisation (im Folgenden WTO genannt) sowie ihrer Verpflichtungen, die Rechte und Pflichten zu befolgen, welche sich aus dem Abkommen von Marrakesch zur Errichtung der WTO[^3] ergeben, einschliesslich der Prinzipien der Meistbegünstigung und der Inländerbehandlung, und eingedenk der Absicht Mazedoniens, der WTO beizutreten,
 
 entschlossen, zur Stärkung des multilateralen Handelssystems beizutragen und ihre Beziehungen im Einklang mit den Grundsätzen der WTO in Richtung Freihandel auszubauen,
 
@@ -75,7 +75,7 @@ haben zur Erreichung dieser Ziele folgendes Abkommen (im Folgenden Abkommen gena
 
 Dieses Abkommen gilt:
 
-- a) Für die Erzeugnisse, die unter die Kapitel 25 bis 97 des Harmonisierten Systems (HS) zur Bezeichnung und Codierung der Waren[^5] fallen, mit Ausnahme der im Anhang I[^6] aufgezählten Waren;
+- a) Für die Erzeugnisse, die unter die Kapitel 25 bis 97 des Harmonisierten Systems (HS) zur Bezeichnung und Codierung der Waren[^4] fallen, mit Ausnahme der im Anhang I[^5] aufgezählten Waren;
 - b) für die Erzeugnisse, die im Protokoll A aufgezählt sind, unter gebührender Beachtung der in diesem Protokoll enthaltenen Sonderbestimmungen;
 - c) für Fische und andere Meeresprodukte, die im Anhang II aufgezählt sind,
 
@@ -147,7 +147,7 @@ Dieses Abkommen steht Verboten oder Beschränkungen der Einfuhr, Ausfuhr oder Du
 
 ###### Art. 13 Interne Steuern und Regelungen
 
-<sup>1.</sup> Die Vertragsstaaten verpflichten sich, alle internen Steuern und anderen Gebühren und Regelungen in Übereinstimmung mit Artikel III des Allgemeinen Zoll- und Handelsabkommens 1994[^7] sowie anderen relevanten WTO-Abkommen anzuwenden.
+<sup>1.</sup> Die Vertragsstaaten verpflichten sich, alle internen Steuern und anderen Gebühren und Regelungen in Übereinstimmung mit Artikel III des Allgemeinen Zoll- und Handelsabkommens 1994[^6] sowie anderen relevanten WTO-Abkommen anzuwenden.
 
 <sup>2.</sup> Für Erzeugnisse, die in das Hoheitsgebiet eines der Vertragsstaaten ausgeführt werden, darf keine Erstattung für inländische Abgaben gewährt werden, die höher ist als die auf diesen Erzeugnissen unmittelbar oder mittelbar erhobenen Steuern.
 
@@ -163,7 +163,7 @@ Dieses Abkommen steht Verboten oder Beschränkungen der Einfuhr, Ausfuhr oder Du
 
 <sup>1.</sup> Die Vertragsstaaten betrachten die wirksame Liberalisierung ihres öffentlichen Beschaffungswesens auf der Basis der Nichtdiskriminierung und Reziprozität als ein integrierendes Ziel dieses Abkommens.
 
-<sup>2.</sup> Zu diesem Zweck erarbeiten die Vertragsstaaten im Gemischten Ausschuss Regeln im Hinblick auf die Verwirklichung dieser Liberalisierung. Die Regeln stützen sich insbesondere auf das WTO-Abkommen über das öffentliche Beschaffungswesen[^8].
+<sup>2.</sup> Zu diesem Zweck erarbeiten die Vertragsstaaten im Gemischten Ausschuss Regeln im Hinblick auf die Verwirklichung dieser Liberalisierung. Die Regeln stützen sich insbesondere auf das WTO-Abkommen über das öffentliche Beschaffungswesen[^7].
 
 <sup>3.</sup> Die Vertragsstaaten werden sich bemühen, dem WTO-Abkommen über das öffentliche Beschaffungswesen beizutreten und den Zutritt zu ihrem öffentlichen Beschaffungswesen zu liberalisieren.
 
@@ -171,7 +171,7 @@ Dieses Abkommen steht Verboten oder Beschränkungen der Einfuhr, Ausfuhr oder Du
 
 <sup>1.</sup> Die Vertragsstaaten gewährleisten einen angemessenen, wirksamen und nichtdiskriminierenden Schutz der Rechte des geistigen Eigentums. Sie treffen Massnahmen in Übereinstimmung mit diesem Artikel, Anhang V zu dem vorliegenden Abkommen und den darin erwähnten internationalen Abkommen, um diese Rechte vor Verletzungen, insbesondere vor Fälschung und Nachahmung, zu schützen.
 
-<sup>2.</sup> Die Vertragsstaaten werden den Staatsangehörigen jedes anderen Vertragsstaates keine ungünstigere Behandlung angedeihen lassen als ihren eigenen Staatsangehörigen. Ausnahmen zu dieser Verpflichtung müssen in Übereinstimmung mit den wesentlichen Bestimmungen des Artikels 3 des TRIPS-Abkommens der WTO[^9] stehen.
+<sup>2.</sup> Die Vertragsstaaten werden den Staatsangehörigen jedes anderen Vertragsstaates keine ungünstigere Behandlung angedeihen lassen als ihren eigenen Staatsangehörigen. Ausnahmen zu dieser Verpflichtung müssen in Übereinstimmung mit den wesentlichen Bestimmungen des Artikels 3 des TRIPS-Abkommens der WTO[^8] stehen.
 
 <sup>3.</sup> Die Vertragsstaaten werden den Staatsangehörigen jedes Vertragsstaates keine ungünstigere Behandlung angedeihen lassen als den Angehörigen irgendeines anderen Staates. In Übereinstimmung mit Artikel 4 Absatz d des TRIPS-Abkommens ist von dieser Verpflichtung jegliche Form von Vorteil, Gefallen, Privileg oder Immunität ausgenommen, welche sich aus internationalen Abkommen ergeben, die vor dem Inkrafttreten dieses Abkommens gültig waren und den anderen Vertragsstaaten spätestens sechs Monate nach Inkrafttreten dieses Abkommens notifiziert worden sind, vorausgesetzt, diese Ausnahme stellt keine arbiträre oder unbegründete Diskriminierung von Staatsangehörigen der anderen Vertragsstaaten dar. Die Vertragsstaaten sind von der Notifikation befreit, wenn sie dem TRIPS-Rat bereits eine solche Notifikation haben zukommen lassen. Ausnahmen von dieser Verpflichtung müssen in Übereinstimmung stehen mit den wesentlichen Bestimmungen des TRIPS-Abkommens, insbesondere Artikel 4 und 5.
 
@@ -192,7 +192,7 @@ Mit dem guten Funktionieren dieses Abkommens sind unvereinbar, soweit sie geeign
 
 ###### Art. 18 Subventionen
 
-<sup>1.</sup> Soweit in diesem Artikel nicht anders bestimmt, richten sich die Rechte und Pflichten der Vertragsstaaten in Bezug auf Subventionen und Ausgleichsmassnahmen nach Artikel XVI des GATT 1994 und nach dem WTO-Übereinkommen über Subventionen und Ausgleichsmassnahmen[^10].
+<sup>1.</sup> Soweit in diesem Artikel nicht anders bestimmt, richten sich die Rechte und Pflichten der Vertragsstaaten in Bezug auf Subventionen und Ausgleichsmassnahmen nach Artikel XVI des GATT 1994 und nach dem WTO-Übereinkommen über Subventionen und Ausgleichsmassnahmen[^9].
 
 <sup>2.</sup> Das Ausmass der Verpflichtungen der Vertragsstaaten, die Transparenz von Subventionsmassnahmen sicherzustellen, wird durch die in Artikel XVI Abs. 1 des GATT 1994 und in Artikel 25 des Übereinkommens über Subventionen und Ausgleichsmassnahmen festgelegten Kriterien geregelt. Die EFTA-Staaten werden Mazedonien ihre Notifikationen an die WTO bezüglich Subventionen zugänglich machen. Mazedonien wird seine Subventionen dem EFTA-Sekretariat notifizieren, welches diese Notifikationen an die anderen Vertragsstaaten weiterleiten wird.
 
@@ -200,7 +200,7 @@ Mit dem guten Funktionieren dieses Abkommens sind unvereinbar, soweit sie geeign
 
 ###### Art. 19 Dumping
 
-Stellt ein EFTA-Staat im Warenverkehr mit Mazedonien Dumping-Praktiken im Sinne von Artikel VI des Allgemeinen Zoll- und Handelsabkommens 1994 fest oder stellt Mazedonien im Warenverkehr mit einem EFTA-Staat entsprechende Dumping-Praktiken fest, kann der betroffene Vertragsstaat im Einklang mit dem Abkommen über die Durchführung von Artikel VI des Allgemeinen Zoll- und Handelsabkommens 1994[^11] und mit den in Artikel 24 (Verfahren für die Anwendung von Schutzmassnahmen) festgelegten Verfahren geeignete Massnahmen gegen diese Praktiken treffen.
+Stellt ein EFTA-Staat im Warenverkehr mit Mazedonien Dumping-Praktiken im Sinne von Artikel VI des Allgemeinen Zoll- und Handelsabkommens 1994 fest oder stellt Mazedonien im Warenverkehr mit einem EFTA-Staat entsprechende Dumping-Praktiken fest, kann der betroffene Vertragsstaat im Einklang mit dem Abkommen über die Durchführung von Artikel VI des Allgemeinen Zoll- und Handelsabkommens 1994[^10] und mit den in Artikel 24 (Verfahren für die Anwendung von Schutzmassnahmen) festgelegten Verfahren geeignete Massnahmen gegen diese Praktiken treffen.
 
 ###### Art. 20 Dringlichkeitsmassnahmen für Einfuhren bestimmter Erzeugnisse
 
@@ -217,7 +217,7 @@ kann der betroffene Vertragsstaat gemäss den in Artikel 24 (Verfahren für die 
 
 <sup>2.</sup> Diese Massnahmen dürfen lediglich neu entstehende Industrien oder bestimmte Wirtschaftssektoren betreffen, die Strukturanpassungen unterzogen werden oder ernsthaften Schwierigkeiten begegnen, namentlich wenn diese Schwierigkeiten zu bedeutenden sozialen Problemen führen.
 
-<sup>3.</sup> Die im Zuge dieser Massnahmen von Mazedonien auf Ursprungserzeugnissen aus den EFTA-Staaten erhobenen Einfuhrzölle dürfen den Satz von 25 Prozent *ad val**o**rem* nicht überschreiten und müssen eine Präferenz für Ursprungserzeugnisse aus den EFTA-Staaten aufrechterhalten. Sie dürfen nicht höher sein als die Zölle, welche auf den Import von vergleichbaren Waren nach Mazedonien aus irgendeinem Land erhoben werden. Der Gesamtwert der Wareneinfuhren, welche Gegenstand dieser Massnahmen bilden, darf nicht mehr als 15 Prozent der Gesamteinfuhren der in Artikel 2 (a) genannten Industriegüter aus den EFTA-Staaten während des letzten statistisch erfassten Jahres betragen.
+<sup>3.</sup> Die im Zuge dieser Massnahmen von Mazedonien auf Ursprungserzeugnissen aus den EFTA-Staaten erhobenen Einfuhrzölle dürfen den Satz von 25 Prozent *ad valorem* nicht überschreiten und müssen eine Präferenz für Ursprungserzeugnisse aus den EFTA-Staaten aufrechterhalten. Sie dürfen nicht höher sein als die Zölle, welche auf den Import von vergleichbaren Waren nach Mazedonien aus irgendeinem Land erhoben werden. Der Gesamtwert der Wareneinfuhren, welche Gegenstand dieser Massnahmen bilden, darf nicht mehr als 15 Prozent der Gesamteinfuhren der in Artikel 2 (a) genannten Industriegüter aus den EFTA-Staaten während des letzten statistisch erfassten Jahres betragen.
 
 <sup>4.</sup> Mazedonien unterrichtet den Gemischten Ausschuss von allen Ausnahmemassnahmen, die es zu treffen beabsichtigt. Auf Antrag der EFTA-Staaten werden im Gemischten Ausschuss vor ihrer Einführung Konsultationen über diese Massnahmen und die davon betroffenen Bereiche abgehalten. Mazedonien unterbreitet dem Gemischten Ausschuss einen Zeitplan für die Beseitigung der im Zuge der Massnahmen gemäss diesem Artikel eingeführten Zölle. Dieser Zeitplan muss die schrittweise Beseitigung dieser Zölle in gleichen jährlichen Raten spätestens ab dem zweiten Jahr nach ihrer Einführung vorsehen. Der Gemischte Ausschuss kann einen anderen Zeitplan festlegen.
 
@@ -236,7 +236,7 @@ und wenn dem ausführenden Vertragsstaat in den vorgenannten Situationen ernste 
 
 <sup>1.</sup> Die Vertragsstaaten trachten danach, restriktive Massnahmen aus Zahlungsbilanzgründen zu vermeiden.
 
-<sup>2.</sup> Befindet sich ein Vertragsstaat in ernsthaften Zahlungsbilanzschwierigkeiten bzw. ist er unmittelbar davon bedroht, so kann er im Einklang mit den im Allgemeinen Zoll- und Handelsabkommen 1994 und den in der diesbezüglichen Vereinbarung über Zahlungsbilanzbestimmungen[^12] festgelegten Voraussetzungen Handelsbeschränkungen einführen, die zeitlich begrenzt und nichtdiskriminierend sind und nicht über das für die Sanierung der Zahlungsbilanzsituation Erforderliche hinausgehen. Preisbezogene Massnahmen sollen den Vorzug erhalten; sie werden parallel zur Verbesserung der Zahlungsbilanzbedingungen gelockert und aufgehoben, wenn die Lage ihre Beibehaltung nicht mehr rechtfertigt. Der die restriktiven Massnahmen einführende Vertragsstaat unterrichtet die übrigen Vertragsstaaten und den Gemischten Ausschuss unverzüglich von der Einführung der Massnahmen und unterbreitet ihnen einen Zeitplan für deren Aufhebung. Der Gemischte Ausschuss wird auf Antrag eines anderen Vertragsstaates die Notwendigkeit der Beibehaltung der ergriffenen Massnahmen prüfen.
+<sup>2.</sup> Befindet sich ein Vertragsstaat in ernsthaften Zahlungsbilanzschwierigkeiten bzw. ist er unmittelbar davon bedroht, so kann er im Einklang mit den im Allgemeinen Zoll- und Handelsabkommen 1994 und den in der diesbezüglichen Vereinbarung über Zahlungsbilanzbestimmungen[^11] festgelegten Voraussetzungen Handelsbeschränkungen einführen, die zeitlich begrenzt und nichtdiskriminierend sind und nicht über das für die Sanierung der Zahlungsbilanzsituation Erforderliche hinausgehen. Preisbezogene Massnahmen sollen den Vorzug erhalten; sie werden parallel zur Verbesserung der Zahlungsbilanzbedingungen gelockert und aufgehoben, wenn die Lage ihre Beibehaltung nicht mehr rechtfertigt. Der die restriktiven Massnahmen einführende Vertragsstaat unterrichtet die übrigen Vertragsstaaten und den Gemischten Ausschuss unverzüglich von der Einführung der Massnahmen und unterbreitet ihnen einen Zeitplan für deren Aufhebung. Der Gemischte Ausschuss wird auf Antrag eines anderen Vertragsstaates die Notwendigkeit der Beibehaltung der ergriffenen Massnahmen prüfen.
 
 ###### Art. 24 Verfahren für die Anwendung von Schutzmassnahmen
 
@@ -378,17 +378,29 @@ Geschehen zu Zürich, am 19. Juni 2000, in einer einzigen Ausfertigung in englis
 
 Verständigungsprotokoll
 
-Protokoll B
+# Protokoll B
 
-Art. 3 + 4 Ursprungskumulation1.Die EFTA-Staaten und Mazedonien kommen überein, die Möglichkeiten einer zusätzlichen Erweiterung und Verbesserung der Ursprungsregeln, insbesondere den Einbezug von Mazedonien in das europäische Kumulationsnetz, zu prüfen, mit dem Ziel der Ausweitung und Förderung von Produktion und Handel im europäischen Raum.
+Art. 3 + 4 Ursprungskumulation
 
-Art. 15(6) Drawback2.Mit Bezugnahme auf Artikel 15 Absatz 6 kommen die EFTA-Staaten und Mazedonien überein, dass auf Verlangen eines Vertragsstaates Konsultationen bezüglich negativer Auswirkungen durchgeführt werden, die von der vereinbarten Ausnahme herrühren, um eine befriedigende Lösung zu finden. Die EFTA-Staaten und Mazedonien stimmen auch überein, dass jegliche Überprüfung durch den Gemischten Ausschuss die zwischen Mazedonien und der Europäischen Gemeinschaft geübte Praxis widerspiegeln soll.
+1. Die EFTA-Staaten und Mazedonien kommen überein, die Möglichkeiten einer zusätzlichen Erweiterung und Verbesserung der Ursprungsregeln, insbesondere den Einbezug von Mazedonien in das europäische Kumulationsnetz, zu prüfen, mit dem Ziel der Ausweitung und Förderung von Produktion und Handel im europäischen Raum.
 
-Art. 11 Technische Vorschriften3.Bis zu seinem Beitritt zur WTO wird Mazedonien versuchen, Entwürfe für technische Vorschriften dem EFTA-Sekretariat zu notifizieren, um schrittweise den Bestimmungen von Artikel 11 Absatz 3 (Technische Vorschriften) nachzukommen. Mazedonien wird eine öffentliche Institution mit diesen Notifikationen beauftragen.
+Art. 15(6) Drawback
 
-Art. 16 Schutz des geistigen Eigentums4.Hinsichtlich des EWR-Abkommens[^13] werden die EFTA-Staaten in ihrer Gesetzgebung die wesentlichen Bestimmungen des Europäischen Patentübereinkommens vom 5. Oktober 1973[^14] erfüllen. Island und Norwegen gehen davon aus, dass die Verpflichtungen von Artikel 16 (Schutz des geistigen Eigentums) sich in der Substanz nicht von den EWR-Verpflichtungen unterscheiden.Geschehen zu Zürich, am 19. Juni 2000, in einer einzigen Ausfertigung in englischer Sprache, die bei der Regierung Norwegens hinterlegt wird. Der Depositar wird allen Signatarstaaten und Staaten, die diesem Abkommen beitreten, eine beglaubigte Abschrift übermitteln.(Es folgen die Unterschriften)
+2. Mit Bezugnahme auf Artikel 15 Absatz 6 kommen die EFTA-Staaten und Mazedonien überein, dass auf Verlangen eines Vertragsstaates Konsultationen bezüglich negativer Auswirkungen durchgeführt werden, die von der vereinbarten Ausnahme herrühren, um eine befriedigende Lösung zu finden. Die EFTA-Staaten und Mazedonien stimmen auch überein, dass jegliche Überprüfung durch den Gemischten Ausschuss die zwischen Mazedonien und der Europäischen Gemeinschaft geübte Praxis widerspiegeln soll.
 
-# Liste der Anhänge[^15]
+Art. 11 Technische Vorschriften
+
+3. Bis zu seinem Beitritt zur WTO wird Mazedonien versuchen, Entwürfe für technische Vorschriften dem EFTA-Sekretariat zu notifizieren, um schrittweise den Bestimmungen von Artikel 11 Absatz 3 (Technische Vorschriften) nachzukommen. Mazedonien wird eine öffentliche Institution mit diesen Notifikationen beauftragen.
+
+Art. 16 Schutz des geistigen Eigentums
+
+4. Hinsichtlich des EWR-Abkommens[^12] werden die EFTA-Staaten in ihrer Gesetzgebung die wesentlichen Bestimmungen des Europäischen Patentübereinkommens vom 5. Oktober 1973[^13] erfüllen. Island und Norwegen gehen davon aus, dass die Verpflichtungen von Artikel 16 (Schutz des geistigen Eigentums) sich in der Substanz nicht von den EWR-Verpflichtungen unterscheiden.
+
+Geschehen zu Zürich, am 19. Juni 2000, in einer einzigen Ausfertigung in englischer Sprache, die bei der Regierung Norwegens hinterlegt wird. Der Depositar wird allen Signatarstaaten und Staaten, die diesem Abkommen beitreten, eine beglaubigte Abschrift übermitteln.
+
+(Es folgen die Unterschriften)
+
+# Liste der Anhänge[^14]
 
 |  | ***Record of Understanding – Verständigungsprotokoll*** |
 |---|---|
@@ -401,21 +413,21 @@ Art. 16 Schutz des geistigen Eigentums4.Hinsichtlich des EWR-Abkommens[^13] werd
 | **Annex V** | Referred to in Article 16 – Protection of intellectual property |
 | **Annex VI** | Referred to in Article 31 – Constitution and functioning of the arbitral tribunal |
 | **Protocol A** | Referred to in Sub-paragraph (b) of Article 2 – Processed agricultural products |
-|  | Table I to Protocol A |
-|  | Table II to Protocol A – Iceland |
-|  | Table III to Protocol A – Liechtenstein, Switzerland |
-|  | Table IV to Protocol A – Norway |
-|  | Table V to Protocol A – Macedonia |
+|  | Table I to Protocol A – EFTA |
+|  | Table II to Protocol A – Macedonia |
 | **Protocol B** | Referred to in paragraph 1 of Article 3 – Concerning the definition of the concept of «originating products» and methods of administrative co-operation |
 |  | Annex I – Introductory notes |
 |  | Annex II – List of working or processing required to be carried out on <br>non-originating materials in order that the product manufactured can obtain originating status |
-|  | Annex III – Specimens of movement certificate EUR.1 and application for a movement certificate EUR.1 |
-|  | Annex IV – Text of the invoice declaration |
-|  | Annex V – Continuation of the implementation of the harmonized preferential rules of origin |
+|  | Annex III A – Movement Certificate EUR.1 |
+|  | Annex III B – Movement Certificate EUR-MED |
+|  | Annex IV A – Invoice Declaration |
+|  | Annex IV B – Invoice Declaration EUR-MED |
+|  | Annex V – List of Countries |
 |  | Joint Declaration |
 | **Protocol C** | Referred to in Article 10 – State monopolies |
 | **Protocol D** | Referred to in Article 35 – Territorial application |
 |  | **Joint Committee Decisions** |
+| No 1-21 | Amending Protocol B |
 | No 4-08 | Amendments to Protocol B |
 | No 3-08 | Annex I |
 | No 2-08 | Protocol A – Referred to in Sub-paragraph (b) of Article 2 – Processed agricultural products |
@@ -429,31 +441,28 @@ Art. 16 Schutz des geistigen Eigentums4.Hinsichtlich des EWR-Abkommens[^13] werd
 | No 2-03 | Establishment of a Sub-Committee on customs and origin matters |
 | No 1-03 | Rules of procedure for the Joint Committee |
 
-# Geltungsbereich am 19. August 2003
+Geltungsbereich am 19. August 2003
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Island | 3. Mai | 2002 | 1. August | 2002 |
-| Liechtenstein<sup>a</sup> | 21. August | 2001 | 1. Mai | 2002 |
-| Mazedonien<sup>a</sup> | 14. Februar | 2002 | 1. Mai | 2002 |
-| Norwegen<sup>a</sup> | 15. Juni | 2001 | 1. Mai | 2002 |
-| Schweiz<sup>a</sup> | 7. Juni | 2001 | 1. Mai | 2002 |
-| <sup>a</sup> | In Kraft getreten am 1. Mai 2002 zwischen Liechtenstein, Mazedonien, Norwegen und der Schweiz. |  |  |  |
+| Liechtenstein <sup>a</sup> | 21. August | 2001 | 1. Mai | 2002 |
+| Mazedonien <sup>a</sup> | 14. Februar | 2002 | 1. Mai | 2002 |
+| Norwegen <sup>a</sup> | 15. Juni | 2001 | 1. Mai | 2002 |
+| Schweiz <sup>a</sup> | 7. Juni | 2001 | 1. Mai | 2002 |
+| <sup>a</sup> In Kraft getreten am 1. Mai 2002 zwischen Liechtenstein, Mazedonien, Norwegen und der Schweiz. |  |  |  |  |
 
-- [tab]
-
-[^1]: Übersetzung des englischen Originaltextes.
-[^2]: Art. 1 Abs. l Bst. a des BB vom 14. März 2001 (AS 2004 363)
-[^3]: SR 0.120
-[^4]: SR 0.632.20
-[^5]: SR 0.632.11
-[^6]: Die Anhänge und die Protokolle, ausgenommen das Protokoll B, werden nicht in der AS publiziert. Sie können beim BBL, Vertrieb Publikationen, 3003 Bern, bezogen werden.
-[^7]: SR 0.632.20 Anhang 1 A.1
-[^8]: SR 0.632.231.422
-[^9]: SR 0.632.20 Anhang 1.C
-[^10]: SR 0.632.20 Anhang 1A.13
-[^11]: SR 0.632.20 Anhang 1A.8
-[^12]: SR 0.632.20 Anhang 1A.1c
-[^13]: BBl 1992 IV 1
-[^14]: SR 0.232.142.2
-[^15]: Diese Dokumente (teilweise publiziert in AS 2004 365) werden (mit Ausnahme des Verständigungsprotokolls) weder in der AS noch der SR veröffentlicht (AS 2010 4531 5433). Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse: http://www.efta.int/free-trade/free-trade-agreements/macedonia/
+[^1]: Art. 1 Abs. l Bst. a des BB vom 14. März 2001 (AS 2004 363)
+[^2]: SR 0.120
+[^3]: SR 0.632.20
+[^4]: SR 0.632.11
+[^5]: Die Anhänge und die Protokolle, ausgenommen das Protokoll B, werden nicht in der AS publiziert. Sie können beim BBL, Vertrieb Publikationen, 3003 Bern, bezogen werden.
+[^6]: SR 0.632.20 Anhang 1 A.1
+[^7]: SR 0.632.231.422
+[^8]: SR 0.632.20 Anhang 1C
+[^9]: SR 0.632.20 Anhang 1A.13
+[^10]: SR 0.632.20 Anhang 1A.8
+[^11]: SR 0.632.20 Anhang 1A.1c
+[^12]: BBl 1992 IV 1
+[^13]: SR 0.232.142.2
+[^14]: Diese Dokumente (teilweise publiziert in AS 2004 365) werden (mit Ausnahme des Verständigungsprotokolls) weder in der AS noch der SR veröffentlicht (AS 2010 4531, 5433; 2021 644; 2022 180). Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse: www.efta.int > Global Trade relations > Free Trade Agreements > North Macedonia
