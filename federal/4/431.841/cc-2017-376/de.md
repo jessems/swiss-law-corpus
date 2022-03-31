@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/376"
 title: "Verordnung vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister (VGWR)"
 short: "VGWR"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2017-376-20210401-de-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2017-376-20220401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das eidgenössische Gebäude- und Wohnungsregister
 
 (VGWR)
 
-vom 9. Juni 2017 (Stand am 1. April 2021) (Stand am 1. April 2021)
+vom 9. Juni 2017 (Stand am 1. April 2022) (Stand am 1. April 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -294,18 +294,18 @@ Anhang 1
 | Baudatum oder -periode und Abbruchdatum oder -periode des Gebäudes | A |
 | Gebäudedimensionen (Flächen, Volumen) | A |
 | Gebäudestruktur (Anzahl Stockwerke) | A |
-| Gebäudetechnische Installationen (Heizsystem, Schutzraum) | B |
+| Gebäudetechnische Installationen (Heizsystem, Schutzraum) | A |
 | Zugehörigkeit zu statistischen Zonen, Quartieren und weiteren infrakommunalen Gebietseinheiten | B |
 | Ansprechperson für das Gebäude | C |
 | Wohnungsinformationen |  |
 | Wohnungsidentifikator des BFS (EWID) | A |
 | Wohnungsnummer des Kantons oder der Gemeinde | A |
-| Referenz zu den Grundstücken bei Wohnungen im Stockwerkeigentum | B |
+| Referenz zu den Grundstücken bei Wohnungen im Stockwerkeigentum | A |
 | Lokalisierung der Wohnung im Gebäude | A |
-| Baudatum oder -periode und Abbruchdatum oder -periode der Wohnung | B |
+| Baudatum oder -periode und Abbruchdatum oder -periode der Wohnung | A |
 | Wohnungsstatus (projektiert, erstellt, abgebrochen) | A |
-| Wohnungsdimensionen (Fläche) | B |
-| Wohnungsstruktur (Anzahl Zimmer, Kocheinrichtung, mehrstöckig) | B |
+| Wohnungsdimensionen (Fläche) | A |
+| Wohnungsstruktur (Anzahl Zimmer, Kocheinrichtung, mehrstöckig) | A |
 | Nutzungsart der Wohnung | B |
 | Nutzungseinschränkung der Wohnung (im Sinne von ZWG[^13]) | B |
 | Bauprojektinformationen |  |
@@ -335,7 +335,7 @@ II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^15]
+…[^15]
 
 [^1]: SR 431.01
 [^2]: SR 700
@@ -350,5 +350,5 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^11]: SR 120.73
 [^12]: SR 510.625
 [^13]: SR 702
-[^14]: [AS 2000 1555, 2004 3367, 2005 3381, 2007 3399 6719 Anhang Ziff. 7, 2012 4707]
+[^14]: [AS 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 Anhang Ziff. 7; 2012 4707]
 [^15]: Die Änderungen können unter AS 2017 3459 konsultiert werden.

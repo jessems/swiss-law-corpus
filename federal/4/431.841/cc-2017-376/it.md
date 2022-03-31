@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/376"
 title: "Ordinanza del 9 giugno 2017 sul Registro federale degli edifici e delle abitazioni (OREA)"
 short: "OREA"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2017-376-20210401-it-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2017-376-20220401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul Registro federale degli edifici e delle abitazioni
 
 (OREA)
 
-del 9 giugno 2017 (Stato 1° aprile 2021)
+del 9 giugno 2017 (Stato 1° aprile 2022)
 
 Il Consiglio federale svizzero,
 
@@ -294,20 +294,20 @@ Allegato 1
 | Data o periodo di costruzione e data o periodo di demolizione dell’edificio | A |
 | Dimensioni dell’edificio (superfici, volumi) | A |
 | Struttura dell’edificio (numero di piani) | A |
-| Installazioni tecniche principali dell’edificio (sistema di riscaldamento, rifugio) | B |
+| Installazioni tecniche principali dell’edificio (sistema di riscaldamento, rifugio) | A |
 | Appartenenza a zone statistiche, quartieri e altre unità territoriali infracomunali | B |
 | Persona di riferimento per l’edificio | C |
 | Informazioni concernenti le abitazioni |  |
 | Identificatore dell’abitazione (EWID) attribuito dall’UST | A |
 | Numero dell’abitazione attribuito dal Cantone o dal comune | A |
-| Riferimento ai fondi nel caso di abitazioni in proprietà per piani | B |
+| Riferimento ai fondi nel caso di abitazioni in proprietà per piani | A |
 | Ubicazione dell’abitazione nell’edificio | A |
-| Data o periodo di costruzione e data o periodo di demolizione dell’abitazione | B |
+| Data o periodo di costruzione e data o periodo di demolizione dell’abitazione | A |
 | Stato dell’abitazione (progettato, terminato, demolito) | A |
-| Dimensioni dell’abitazione (superficie) | B |
-| Struttura dell’abitazione (numero di locali, equipaggiata di cucina, su più piani) | B |
-| Destinazione dell’abitazione (secondo la LASec[^13]) | B |
-| Limitazione d’uso dell’abitazione (secondo la LASec) | B |
+| Dimensioni dell’abitazione (superficie) | A |
+| Struttura dell’abitazione (numero di locali, equipaggiata di cucina, su più piani) | A |
+| Destinazione dell’abitazione | B |
+| Limitazione d’uso dell’abitazione (secondo la LASec[^13]) | B |
 | Informazioni concernenti i progetti di costruzione |  |
 | Identificatore del progetto di costruzione (EPROID) attribuito dall’UST | B |
 | Comune politico | B |
@@ -350,5 +350,5 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^11]: RS 120.73
 [^12]: RS 510.625
 [^13]: RS 702
-[^14]: [RU 2000 1555, 2004 3367, 2005 3381, 2007 3399 6719 all. n. 7, 2012 4707]
+[^14]: [RU 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 all. n. 7; 2012 4707]
 [^15]: Le mod. possono essere consultate alla RU 2017 3459.

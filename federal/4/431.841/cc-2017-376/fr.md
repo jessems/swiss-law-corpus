@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/376"
 title: "Ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements (ORegBL)"
 short: "ORegBL"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-376-20210401-fr-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-376-20220401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le Registre fédéral des bâtiments et des logements
 
 (ORegBL)
 
-du 9 juin 2017 (Etat le 1<sup>er</sup> avril 2021)
+du 9 juin 2017 (Etat le 1<sup>er</sup> avril 2022)
 
 Le Conseil fédéral suisse,
 
@@ -294,18 +294,18 @@ Annexe 1
 | Date ou période de construction et de démolition du bâtiment | A |
 | Dimensions du bâtiment (surfaces, volume) | A |
 | Structure du bâtiment (nombre d’étages) | A |
-| Installations techniques principales du bâtiment (système de chauffage, abri PC) | B |
+| Installations techniques principales du bâtiment (système de chauffage, abri PC) | A |
 | Appartenance à des zones statistiques, à des quartiers et à d’autres unités territoriales infracommunales | B |
 | Personne de référence du bâtiment | C |
 | Informations concernant les logements |  |
 | Identificateur de logement attribué par l’OFS (EWID) | A |
 | Numéro de logement attribué par le canton ou la commune | A |
-| Référence aux biens-fonds pour les logements en propriété par étage | B |
+| Référence aux biens-fonds pour les logements en propriété par étage | A |
 | Situation du logement dans le bâtiment | A |
-| Date ou période de construction et de démolition du logement | B |
+| Date ou période de construction et de démolition du logement | A |
 | Statut du logement (projeté, achevé, démoli) | A |
-| Dimensions du logement (surface) | B |
-| Structure du logement (nombre de pièce, installation de cuisine, multiniveau) | B |
+| Dimensions du logement (surface) | A |
+| Structure du logement (nombre de pièces, installation de cuisine, multiniveau) | A |
 | Affectation du logement | B |
 | Restriction d’utilisation du logement (au sens de la LRS[^13]) | B |
 | Informations concernant les projets de construction |  |
