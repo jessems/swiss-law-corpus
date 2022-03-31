@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/150/versions/3065/show_as_json"
+version: "2022-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/150/versions/3297/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3061"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter de
 
 (Personalgesetz)
 
-Vom 25.09.1997 (Stand 01.01.2018)
+Vom 25.09.1997 (Stand 01.04.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -393,9 +393,9 @@ beschliesst:[^2]
 
 ###### § 38a \* Meldung von Missständen
 
-<sup>1</sup> Mitarbeitende sind berechtigt, dem kantonalen Ombudsman Missstände zu melden.
+<sup>1</sup> Mitarbeitende sind berechtigt, der kantonalen Ombudsperson Missstände zu melden. \*
 
-<sup>2</sup> Eine Meldung an die Öffentlichkeit ist nur zulässig, wenn der Ombudsman nach Eingang einer Meldung nicht tätig wird und sie in gutem Glauben sowie im öffentlichen Interesse erfolgt.
+<sup>2</sup> Eine Meldung an die Öffentlichkeit ist nur zulässig, wenn die Ombudsperson nach Eingang einer Meldung nicht tätig wird und sie in gutem Glauben sowie im öffentlichen Interesse erfolgt. \*
 
 <sup>3</sup> Zulässige Meldungen verstossen nicht gegen die Verschwiegenheitspflicht gemäss § 38 und stellen keine Amtsgeheimnisverletzung im Sinne von Art. 320 Strafgesetzbuch dar.
 
@@ -663,7 +663,7 @@ beschliesst:[^2]
 
 - a. beim Regierungsrat gegen Verfügungen der verwaltungsinternen Anstellungsbehörde, unter Vorbehalt von Abs. 2;
 - a.<sup>bis</sup> \* beim Schulrat gegen Verfügungen der Schulleitung als Anstellungsbehörde;
-- b. \* beim Kantonsgericht gegen Verfügungen der gerichtlichen Anstellungsbehörde, der Aufsichtsstelle Datenschutz, der Finanzkontrolle sowie des Ombudsman.
+- b. \* beim Kantonsgericht gegen Verfügungen der gerichtlichen Anstellungsbehörde, der Aufsichtsstelle Datenschutz, der Finanzkontrolle und der Ombudsperson.
 
 <sup>2</sup> Die Anfechtbarkeit von Verfügungen des Regierungsrates als Anstellungsbehörde richtet sich nach der Verwaltungsprozessordnung (VPO)[^5].
 
@@ -726,7 +726,7 @@ GS 32.1008
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10218)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12366)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -799,6 +799,10 @@ GS 32.1008
 | 09.02.2017 | 01.01.2018 | § 71 Abs. 1, Bst. a.<sup>bis</sup> | eingefügt | GS 2017.075 |
 | 09.02.2017 | 01.01.2018 | § 71 Abs. 1, Bst. b. | geändert | GS 2017.075 |
 | 09.02.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.075 |
+| 13.01.2022 | 01.04.2022 | § 38a Abs. 1 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 38a Abs. 2 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 71 Abs. 1, Bst. b. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.043 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -844,6 +848,8 @@ GS 32.1008
 | § 35 | 16.05.2013 | 01.07.2013 | totalrevidiert | GS 38.223 |
 | § 38 Abs. 1 | 10.02.2011 | 01.01.2013 | geändert | wg. GS 37.1165 |
 | § 38a | 09.02.2017 | 01.01.2018 | eingefügt | GS 2017.075 |
+| § 38a Abs. 1 | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
+| § 38a Abs. 2 | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
 | § 45 Abs. 2 | 09.02.2017 | 01.01.2018 | aufgehoben | GS 2017.075 |
 | § 46 | 09.02.2017 | 01.01.2018 | aufgehoben | GS 2017.075 |
 | § 46a | 09.02.2017 | 01.01.2018 | eingefügt | GS 2017.075 |
@@ -863,6 +869,7 @@ GS 32.1008
 | § 71 Abs. 1, Bst. a.<sup>bis</sup> | 09.02.2017 | 01.01.2018 | eingefügt | GS 2017.075 |
 | § 71 Abs. 1, Bst. b. | 16.05.2013 | 01.07.2013 | geändert | GS 38.223 |
 | § 71 Abs. 1, Bst. b. | 09.02.2017 | 01.01.2018 | geändert | GS 2017.075 |
+| § 71 Abs. 1, Bst. b. | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
 | § 71 Abs. 3 | 21.06.2012 | 01.01.2013 | geändert | wg. GS 37.1049 |
 | § 71 Abs. 4 | 14.06.2012 | 01.01.2013 | eingefügt | GS 37.1140 |
 | § 72 | 22.02.2001 | 01.04.2002 | Titel geändert | GS 34.183 |
@@ -871,6 +878,7 @@ GS 32.1008
 | § 76a | 09.02.2012 | 01.07.2012 | aufgehoben | GS 37.887 |
 | Anhang 1 | 16.05.2013 | 01.01.2015 | Name und Inhalt geändert | GS 38.0273 |
 | Anhang 1 | 09.02.2017 | 01.01.2018 | Inhalt geändert | GS 2017.075 |
+| Anhang 1 | 13.01.2022 | 01.04.2022 | Inhalt geändert | GS 2022.043 |
 
 [^1]: SGS 100
 [^2]: In der Volksabstimmung vom 23. November 1997 angenommen.
