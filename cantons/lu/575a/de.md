@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "575a"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/575a/versions/3516/show_as_json"
+version: "2022-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/575a/versions/3899/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9843"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über Ausbildungsbeiträge
 
 (Stipendienverordnung)
 
-vom 20.05.2014 (Stand 01.01.2020)
+vom 20.05.2014 (Stand 01.04.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -161,9 +161,9 @@ beschliesst:
 
 <sup>1</sup> Vom Differenzbetrag zwischen den finanziellen Mitteln und den anerkannten Ausgaben werden zur Berechnung der zumutbaren Elternleistung ein pauschaler und ein prozentualer Freibetrag abgezogen.
 
-<sup>2</sup> Der pauschale Freibetrag besteht aus einem Grundbetrag von 14 500 Franken und einem Zuschlag von 2000 Franken für jedes unterhaltsberechtigte Kind. Werden für die Eltern zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet. \*
+<sup>2</sup> Der pauschale Freibetrag besteht aus einem Grundbetrag von 24 000 Franken und einem Zuschlag von 4000 Franken für jedes unterhaltsberechtigte Kind. Werden für die Eltern zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet. \*
 
-<sup>3</sup> Nach Abzug des pauschalen Freibetrags wird der absolute Betrag des Restbetrags um 35 Prozent reduziert. \*
+<sup>3</sup> Nach Abzug des pauschalen Freibetrags wird der absolute Betrag des Restbetrags um 45 Prozent reduziert. \*
 
 ###### § 18 Zumutbare Elternleistung
 
@@ -320,11 +320,12 @@ beschliesst:
 
 <sup>1</sup>
 
-- a. 1 Person
-- b. 2 Personen
-- c. 3 Personen
-- d. 4 Personen
-- e. jede weitere Person
+- a. \* 1 Person
+- b. \* 2 Personen
+- c. \* 3 Personen
+- d. \* 4 Personen
+- d<sup>bis</sup>. \* 5 Personen
+- e. \* jede weitere Person
 
 ###### § A1-2 Wohnkosten nach Haushaltsgrösse (§ 14)
 
@@ -332,16 +333,16 @@ beschliesst:
 
 - a. 1 Person
 - b. 2 Personen
-- c. 3 Personen
+- c. \* 3 Personen
 - d. jede weitere Person
 
 Zur Region 1 gehören die Luzerner Gemeinden Ebikon, Emmen, Horw, Kriens, Luzern.
 
 <sup>2</sup> Region 2:
 
-- a. 1 Person
+- a. \* 1 Person
 - b. 2 Personen
-- c. 3 Personen
+- c. \* 3 Personen
 - d. jede weitere Person
 
 Zur Region 2 gehören die Luzerner Gemeinden Adligenswil, Buchrain, Dierikon, Eich, Malters, Meggen, Meierskappel, Neuenkirch, Nottwil, Oberkirch, Root, Rothenburg, Ruswil, Schenkon, Sempach, Sursee, Udligenswil, Werthenstein, Wolhusen und alle Gemeinden ausserhalb des Kantons Luzern.
@@ -349,7 +350,7 @@ Zur Region 2 gehören die Luzerner Gemeinden Adligenswil, Buchrain, Dierikon, Ei
 <sup>3</sup> Region 3:
 
 - a. 1 Person
-- b. 2 Personen
+- b. \* 2 Personen
 - c. 3 Personen
 - d. jede weitere Person
 
@@ -387,7 +388,7 @@ Zur Region 3 gehören alle übrigen Luzerner Gemeinden.
 <sup>1</sup>
 
 - a. \* Grundbedarf
-- b. Wohnkosten
+- b. \* Wohnkosten
 
 <sup>2</sup> Gesundheitskosten: Aktuelle Richtprämie des Kantons Luzern nach Altersgruppe und Prämienregion. Bei ausserkantonalem Wohnsitz gelten die Richtprämien der Prämienregion 2 des Kantons Luzern.
 
@@ -417,9 +418,11 @@ G 2014 227
 | § 17 Abs. 2 | 27.06.2017 | 01.07.2017 | geändert | K 2017 1877 \| G 2017-078 |
 | § 17 Abs. 2 | 13.03.2018 | 01.04.2018 | geändert | G 2018-022 |
 | § 17 Abs. 2 | 12.11.2019 | 01.01.2020 | geändert | G 2019-051 |
+| § 17 Abs. 2 | 08.03.2022 | 01.04.2022 | geändert | G 2022-014 |
 | § 17 Abs. 3 | 27.06.2017 | 01.07.2017 | geändert | K 2017 1877 \| G 2017-078 |
 | § 17 Abs. 3 | 13.03.2018 | 01.04.2018 | geändert | G 2018-022 |
 | § 17 Abs. 3 | 12.11.2019 | 01.01.2020 | geändert | G 2019-051 |
+| § 17 Abs. 3 | 08.03.2022 | 01.04.2022 | geändert | G 2022-014 |
 | § 21 Abs. 2<sup>bis</sup> | 12.11.2019 | 01.01.2020 | eingefügt | G 2019-051 |
 | § 21 Abs. 3, a. | 27.06.2017 | 01.07.2017 | geändert | K 2017 1877 \| G 2017-078 |
 | § 21 Abs. 3, b. | 27.06.2017 | 01.07.2017 | geändert | K 2017 1877 \| G 2017-078 |
@@ -438,9 +441,21 @@ G 2014 227
 | § 32a | 20.12.2016 | 01.01.2017 | eingefügt | G 2016-71 |
 | § 32a | 13.03.2018 | 01.04.2018 | aufgehoben | G 2018-022 |
 | § 32b | 27.06.2017 | 01.07.2017 | eingefügt | K 2017 1877 \| G 2017-078 |
+| § A1-1 Abs. 1, a. | 08.03.2022 | 01.04.2022 | geändert | G 2022-014 |
+| § A1-1 Abs. 1, b. | 08.03.2022 | 01.04.2022 | geändert | G 2022-014 |
+| § A1-1 Abs. 1, c. | 08.03.2022 | 01.04.2022 | geändert | G 2022-014 |
+| § A1-1 Abs. 1, d. | 08.03.2022 | 01.04.2022 | geändert | G 2022-014 |
+| § A1-1 Abs. 1, d<sup>bis</sup>. | 08.03.2022 | 01.04.2022 | eingefügt | G 2022-014 |
+| § A1-1 Abs. 1, e. | 08.03.2022 | 01.04.2022 | geändert | G 2022-014 |
+| § A1-2 Abs. 1, c. | 08.03.2022 | 01.04.2022 | geändert | G 2022-014 |
+| § A1-2 Abs. 2, a. | 08.03.2022 | 01.04.2022 | geändert | G 2022-014 |
+| § A1-2 Abs. 2, c. | 08.03.2022 | 01.04.2022 | geändert | G 2022-014 |
+| § A1-2 Abs. 3, b. | 08.03.2022 | 01.04.2022 | geändert | G 2022-014 |
 | § A1-5 Abs. 1, a. | 12.11.2019 | 01.01.2020 | geändert | G 2019-051 |
 | § A1-5 Abs. 1, b. | 12.11.2019 | 01.01.2020 | geändert | G 2019-051 |
 | § A1-6 Abs. 1, a. | 08.03.2016 | 01.04.2016 | geändert | G 2016 18 |
+| § A1-6 Abs. 1, a. | 08.03.2022 | 01.04.2022 | geändert | G 2022-014 |
+| § A1-6 Abs. 1, b. | 08.03.2022 | 01.04.2022 | geändert | G 2022-014 |
 | § A1-7 Abs. 1 | 08.03.2016 | 01.04.2016 | aufgehoben | G 2016 18 |
 | § A1-8 | 08.03.2016 | 01.04.2016 | eingefügt | G 2016 18 |
 
@@ -481,6 +496,20 @@ G 2014 227
 | 12.11.2019 | 01.01.2020 | § 28 Abs. 5 | geändert | G 2019-051 |
 | 12.11.2019 | 01.01.2020 | § A1-5 Abs. 1, a. | geändert | G 2019-051 |
 | 12.11.2019 | 01.01.2020 | § A1-5 Abs. 1, b. | geändert | G 2019-051 |
+| 08.03.2022 | 01.04.2022 | § 17 Abs. 2 | geändert | G 2022-014 |
+| 08.03.2022 | 01.04.2022 | § 17 Abs. 3 | geändert | G 2022-014 |
+| 08.03.2022 | 01.04.2022 | § A1-1 Abs. 1, a. | geändert | G 2022-014 |
+| 08.03.2022 | 01.04.2022 | § A1-1 Abs. 1, b. | geändert | G 2022-014 |
+| 08.03.2022 | 01.04.2022 | § A1-1 Abs. 1, c. | geändert | G 2022-014 |
+| 08.03.2022 | 01.04.2022 | § A1-1 Abs. 1, d. | geändert | G 2022-014 |
+| 08.03.2022 | 01.04.2022 | § A1-1 Abs. 1, d<sup>bis</sup>. | eingefügt | G 2022-014 |
+| 08.03.2022 | 01.04.2022 | § A1-1 Abs. 1, e. | geändert | G 2022-014 |
+| 08.03.2022 | 01.04.2022 | § A1-2 Abs. 1, c. | geändert | G 2022-014 |
+| 08.03.2022 | 01.04.2022 | § A1-2 Abs. 2, a. | geändert | G 2022-014 |
+| 08.03.2022 | 01.04.2022 | § A1-2 Abs. 2, c. | geändert | G 2022-014 |
+| 08.03.2022 | 01.04.2022 | § A1-2 Abs. 3, b. | geändert | G 2022-014 |
+| 08.03.2022 | 01.04.2022 | § A1-6 Abs. 1, a. | geändert | G 2022-014 |
+| 08.03.2022 | 01.04.2022 | § A1-6 Abs. 1, b. | geändert | G 2022-014 |
 
 [^1]: SRL Nr. 575 (G 2014 217)
 [^2]: G 2003 46 (SRL Nr. 575a)
