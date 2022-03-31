@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "141.2"
 title: "Geschäftsordnung des Kantonsrates"
 lang: "de"
-version: "2019-06-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/141.2/versions/1267/show_as_json"
+version: "2022-04-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/141.2/versions/1416/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2338"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsordnung<br>des Kantonsrates
 
 (GO KR)
 
-vom 24.09.2018 (Stand 01.06.2019)
+vom 24.09.2018 (Stand 01.04.2022)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -393,6 +393,8 @@ erlässt:
 
 <sup>2</sup> Personen, welche die Verhandlungen stören, können nach vorheriger Ermahnung weggewiesen oder von der Polizei weggeführt werden.
 
+<sup>3</sup> Zur Wahrung der Sicherheit, zum Schutz der Gesundheit und zur Sicherstellung eines ungestörten Ratsbetriebs kann das Büro den Zutritt zum Ratssaal an Auflagen knüpfen. \*
+
 ## (3.2) 2. Allgemeine Verfahrensbestimmungen
 
 ###### Art. 48 Wortmeldung und Worterteilung a) Allgemeines
@@ -676,12 +678,14 @@ Lf. Nr. / Abl. 1368 / 2018, S. 1357
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 24.09.2018 | 01.06.2019 | Erlass | Erstfassung | 1368 / 2018, S. 1357 |
+| 28.03.2022 | 01.04.2022 | Art. 47 Abs. 3 | eingefügt | 1459 / 01.04.2022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 24.09.2018 | 01.06.2019 | Erstfassung | 1368 / 2018, S. 1357 |
+| Art. 47 Abs. 3 | 28.03.2022 | 01.04.2022 | eingefügt | 1459 / 01.04.2022 |
 
 [^1]: KRG (bGS 141.1)
 [^2]: Art. 8 Personalgesetz (bGS 142.21)
