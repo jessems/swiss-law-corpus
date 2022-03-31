@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.1"
 title: "Dekret zum Personalgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213504/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/222254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3057"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Dekret
 zum Personalgesetz (Personaldekret)
-Vom 8. Juni 2000 (Stand 1. Januar 2022)
-
+Vom 8. Juni 2000 (Stand 1. April 2022)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 67 Abs. 1 Bst. d der Verfassung des Kantons Basel-Landschaft
 vom
@@ -323,7 +322,6 @@ GS 33.1248
 150.1
 
 7
-2
 
 Beginnt ein Arbeitsverhältnis nach dem 1. Juli eines Jahres, erfolgt per 1. Januar des folgenden Kalenderjahres keine individuelle Lohnentwicklung. *
 3
@@ -331,6 +329,8 @@ Längere Absenzen sind für die Gewährung der individuellen Lohnentwicklung
 angemessen zu berücksichtigen. *
 4
 Das Nähere regelt die Verordnung.
+2
+
 § 16 *
 
 …
@@ -474,8 +474,6 @@ GS 33.1248
 
 150.1
 
-4
-
 Die Erziehungszulage wird entsprechend dem vertraglich vereinbarten Pensum gemäss den Ansätzen in Anhang II ausbezahlt.
 5
 Die Erziehungszulage wird einmal pro Haushalt und unabhängig der Anzahl
@@ -486,7 +484,9 @@ Eine Mitarbeiterin oder ein Mitarbeiter kann nicht mehr als eine Zulage entsprec
 Arbeiten beide für ein Kind unterstützungspflichtige Elternteile beim Arbeitgeber Kanton Basel-Landschaft, besteht bei beiden Mitarbeitenden ein Anspruch
 auf eine Erziehungszulage, maximal in der Höhe von zusammen einer Zulage
 für ein 100-%-Pensum. Details der Aufteilung regelt die Verordnung.
-§ 29a * Meldepflicht1)
+4
+
+§ 29a * Meldepflicht3)
 1
 Tatsachen, die einen Anspruch auf Familien- oder Erziehungszulagen begründen, verändern oder erlöschen lassen, sind der Anstellungsbehörde unverzüglich zu melden.
 2.4.4 Weitere Zulagen
@@ -521,7 +521,7 @@ Flugreisen ins Ausland: effektive Kosten der günstigsten Flugverbindung;
 b.
 Bahnreisen ins Ausland: effektive Kosten für Fahrten der 1. Klasse;
 
-1) Ergänzung vom 22. März 2007 (GS 36.68), in Kraft seit 1. April 2007.
+3) Ergänzung vom 22. März 2007 (GS 36.68), in Kraft seit 1. April 2007.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -594,8 +594,6 @@ GS 33.1248
 
 150.1
 
-2bis
-
 Den Leitenden Ärztinnen und Leitenden Ärzten der Kantonsspitäler und
 Kantonalen Psychiatrischen Dienste werden 13 Monatslöhne gemäss Anhang II Ziff. 2 ausgerichtet: *
 a.
@@ -621,6 +619,8 @@ Der Regierungsrat kann die Ansätze gemäss Anhang Ziff. 2 um bis zu 20 %
 reduzieren.
 4
 ... *
+2bis
+
 § 32a *
 
 Weitere vom Landrat gewählte Funktionsträgerinnen und -träger
@@ -633,8 +633,7 @@ b.
 der Vorsteherin bzw. dem Vorsteher der Datenschutzstelle
 gemäss Anhang II Ziff. 2
 Ansatz D2,
-c.
-dem Ombudsman gemäss Anhang II Ziff. 2
+c. * der Ombudsperson gemäss Anhang II Ziff. 2
 Ansatz D2,
 d.
 der Ersten Staatsanwältin bzw. dem Ersten Staatsanwalt
@@ -667,8 +666,6 @@ GS 33.1248
 
 150.1
 
-2
-
 Die erstmalige Lohnfestsetzung erfolgt jeweils nach Konsultation des Personalamtes durch die Behörde, welche den Wahlantrag stellt.
 3
 In der ersten Amtsperiode wird der Lohn mindestens gemäss dem Minimum
@@ -681,6 +678,8 @@ Der Stufenanstieg wird ausschliesslich auf Beginn einer weiteren Amtsperiode gew
 6
 Der Regierungsrat kann die Umwandlung des 13. Teils des Jahresgehaltes in
 Urlaub entsprechend § 22 bewilligen. *
+2
+
 2.6 Inhaberinnen und Inhaber kantonaler Nebenämter
 2.6.1 Richterinnen und Richter
 § 33 *
@@ -730,7 +729,7 @@ C 6 pro halben Tag (entsprechend 4 Stunden) und gemäss Ansatz C 3 für jede
 weitere Stunde.
 1bis
 Die Einzelrichterinnen und Einzelrichter gemäss § 3 Abs. 2 des kantonalen
-Gesetzes vom 20. Mai 19961) über die Zwangsmassnahmen im Ausländerrecht
+Gesetzes vom 20. Mai 19964) über die Zwangsmassnahmen im Ausländerrecht
 erhalten pro Fall eine pauschale Vergütung gemäss Anhang II Ziff. 2 Ansatz
 C 3. *
 2
@@ -759,7 +758,7 @@ Sitzung, besteht ein Anspruch auf einen Zuschlag von 200 % des Sitzungsgeldes. *
 Teilen sich mehrere Mitglieder in den Vorsitz einer Sitzung, ist der Zuschlag
 durch die Präsidentin bzw. den Präsidenten entsprechend der Inanspruchnahme aufzuteilen.
 
-1) GS 32.581, SGS 112
+4) GS 32.581, SGS 112
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -858,7 +857,6 @@ Der Regierungsrat regelt die Gewährung und Anrechnung von Naturalleistungen in 
 1
 Der Regierungsrat regelt die Vergütung der Lehrpersonen für die Ausübung
 einer speziellen Funktion innerhalb des Schulbetriebs.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -867,9 +865,9 @@ GS 33.1248
 
 150.1
 
+Die Vergütung kann in Form einer Barentschädigung oder Reduktion der Unterrichtsverpflichtung erfolgen.
 2
 
-Die Vergütung kann in Form einer Barentschädigung oder Reduktion der Unterrichtsverpflichtung erfolgen.
 2.9 Treueprämie
 § 46
 Grundsatz
@@ -919,7 +917,6 @@ GS 33.1248
 150.1
 
 18
-2
 
 Mitarbeitende erhalten in folgenden Fällen bei Ausscheiden einen pro rata
 temporis Anteil der Treueprämie:
@@ -928,6 +925,8 @@ Mitarbeitende, denen aufgrund von § 19 Abs. 3 Bst. b Personalgesetz gekündigt 
 b.
 Mitarbeitende, deren Arbeitsverhältnis in Folge einer Invalidität aufgelöst
 wird.
+2
+
 2.10 Teuerungsausgleich
 § 49
 Zuständigkeit und Verfahrensregeln
@@ -949,18 +948,18 @@ Bei den Vergütungen für die Inhaberinnen und Inhaber kantonaler Nebenämter fi
 Berufliche Vorsorge für die Mitarbeiterinnen und Mitarbeiter
 1
 Die Sicherung der Mitarbeiterinnen und Mitarbeiter gegen die wirtschaftlichen
-Folgen von Alter, Invalidität und Tod wird im Dekret vom 16. Mai 2013 1) über
+Folgen von Alter, Invalidität und Tod wird im Dekret vom 16. Mai 2013 5) über
 die berufliche Vorsorge durch die Basellandschaftliche Pensionskasse (Pensionskassendekret) und im entsprechenden Vorsorgereglement der Basellandschaftlichen Pensionskasse geregelt. *
 § 50a *
 
 Spezielle Beiträge des Kantons an Sozialversicherungseinrichtungen
 
-1
-
 …*
 2
 …*
-1) GS 38.0281, SGS 834.1
+1
+
+5) GS 38.0281, SGS 834.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -970,12 +969,11 @@ GS 33.1248
 
 150.1
 
-3
-
 …*
 Im Falle einer Kündigung des Arbeitsverhältnisses durch die Anstellungsbehörde aufgrund § 19 Abs. 3 Bst. b Personalgesetz gegenüber Mitarbeitenden,
 die im Zeitpunkt der Kündigung das 60. Altersjahr vollendet haben, können auf
 dem Verordnungsweg weitere Kapitalabfindungen festgelegt werden. *
+3
 4
 
 § 51
@@ -1012,7 +1010,6 @@ einer Abtretungsurkunde verlangen kann, wenn die Durchsetzung seiner
 Rechte dadurch erleichtert wird;
 b.
 Ansprüche der Mitarbeiterin oder des Mitarbeiters auf Taggelder der Unfall- oder Invalidenversicherung oder einer kollektiven Krankentaggeldversicherung des Kantons, solange der vertraglich vereinbarte Lohn weiterbezahlt wird;
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -1201,9 +1198,8 @@ Der Besitzstand bezüglich Lohnklasse und Dienstalterszulage (Erfahrungszulage) 
 Regelung einen tieferen Lohn erhalten, gewahrt.
 2
 Vorbehalten bleibt die richtige Einreihung gemäss den Bestimmungen des
-Dekrets vom 5. Februar 19981) zum Personalgesetz.
-
-1) GS 33.17
+Dekrets vom 5. Februar 19986) zum Personalgesetz.
+6) GS 33.17
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1213,10 +1209,10 @@ GS 33.1248
 
 150.1
 
-3
-
 Diese Regelung gilt für alle Folgejahre ab Inkraftsetzung, bis der Jahreslohn
 nach der neuen Regelung mindestens dem Besitzstand entspricht.
+3
+
 § 72
 Aufholerinnen und Aufholer
 1
@@ -1280,14 +1276,14 @@ das bisherige Lohnsystem. Für ihren Verweis auf das am 14. Februar 2019 geände
 § 78
 Aufhebung bisherigen Rechtes
 1
-Das Dekret vom 5. Februar 1998 1) zum Personalgesetz (Personaldekret) wird
+Das Dekret vom 5. Februar 1998 7) zum Personalgesetz (Personaldekret) wird
 unter Vorbehalt von § 78 Abs. 2 aufgehoben.
 2
 Für Lehrpersonen bleiben die folgenden Paragraphen des Personaldekrets
 bis zum Schuljahresbeginn 2001/2002 in Kraft: § 8 Abs. 2 und 4, § 9, § 10,
 § 11 und § 15.
 3
-§ 32 Abs. 1–3 des Dekrets vom 3. Dezember 19792) zum Schulgesetz werden
+§ 32 Abs. 1–3 des Dekrets vom 3. Dezember 19798) zum Schulgesetz werden
 per Schuljahresbeginn 2001/2002 unter dem Vorbehalt von § 79 Abs 2–4 aufgehoben
 § 79
 Inkrafttreten
@@ -1305,8 +1301,8 @@ Regelung der Erbringung der Jahresarbeitszeit durch die Lehrpersonen ersetzt. *
 5
 Erfolgt keine Neuregelung der in § 5 verankerten Bestimmungen, treten die in
 § 78 Abs. 3 angeführten Bestimmungen wieder in Kraft.
-1) GS 33.17, SGS 150.1
-2) GS 27.245, SGS 640.1
+7) GS 33.17, SGS 150.1
+8) GS 27.245, SGS 640.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1329,8 +1325,8 @@ GS 33.1248
 
 27
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1727,7 +1723,7 @@ GS 33.1248
 150.1
 
 28
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2154,7 +2150,7 @@ GS 33.1248
 150.1
 
 29
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2581,7 +2577,7 @@ GS 33.1248
 150.1
 
 30
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3008,7 +3004,7 @@ GS 33.1248
 150.1
 
 31
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3098,6 +3094,26 @@ Inhalt geändert
 
 GS 2022.011
 
+13.01.2022
+
+01.04.2022
+
+§ 32a Abs. 1, lit. c.
+
+geändert
+
+GS 2022.010
+
+13.01.2022
+
+01.04.2022
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2022.010
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -3109,7 +3125,7 @@ GS 33.1248
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3506,7 +3522,7 @@ GS 33.1248
 33
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3933,7 +3949,7 @@ GS 33.1248
 34
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -4090,6 +4106,16 @@ GS 37.209
 geändert
 
 GS 37.710
+
+§ 32a Abs. 1, lit. c.
+
+13.01.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.010
 
 § 32a Abs. 1, lit. g.
 
@@ -4341,16 +4367,6 @@ totalrevidiert
 
 GS 35.665
 
-§ 48
-
-28.11.2013
-
-01.01.2014
-
-totalrevidiert
-
-GS 38.315
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -4360,13 +4376,23 @@ GS 33.1248
 35
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 48
+
+28.11.2013
+
+01.01.2014
+
+totalrevidiert
+
+GS 38.315
 
 § 49 Abs. 2
 
@@ -4768,16 +4794,6 @@ Inhalt geändert
 
 GS 2016.017
 
-Anhang 3
-
-16.06.2016
-
-01.01.2017
-
-Inhalt geändert
-
-GS 2016.022
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -4787,13 +4803,23 @@ GS 33.1248
 36
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+Anhang 3
+
+16.06.2016
+
+01.01.2017
+
+Inhalt geändert
+
+GS 2016.022
 
 Anhang 3
 
@@ -4874,6 +4900,16 @@ Anhang 3
 Inhalt geändert
 
 GS 2022.011
+
+Anhang 3
+
+13.01.2022
+
+01.04.2022
+
+Inhalt geändert
+
+GS 2022.010
 
 * Änderungstabellen am Schluss des Erlasses
 
