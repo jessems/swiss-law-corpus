@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.61"
 title: "Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts"
 lang: "de"
-version: "2022-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/211.61/versions/1547/show_as_json"
+version: "2022-04-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/211.61/versions/1608/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13883"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung<br>betreffend die Einführung des Kindes- und Erwachsenenschutzrechts
 
-vom 03.05.2012 (Stand 01.01.2022)
+(EV KESR)
+
+vom 03.05.2012 (Stand 01.04.2022)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -82,13 +84,23 @@ beschliesst:
 
 ## 1.2. Mandatsführung
 
-###### Art. 7 Zuständigkeit, Organisation und Kosten
+###### Art. 6a \* Zuständigkeit und Organisation a. Kanton
 
-<sup>1</sup> Zuständig für ein Mandat ist jeweils die Einwohnergemeinde am Wohnsitz der betroffenen Person, soweit die Kindes- und Erwachsenenschutzbehörde nichts anderes bestimmt.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde führt eine Fachstelle für private Beiständinnen und Beistände.
 
-<sup>2</sup> Die Einwohnergemeinden sorgen für eine ausreichende Anzahl an berufsmässigen und privaten Beiständinnen und Beiständen, welche die erforderliche Eignung mitbringen. Sie führen zuhanden der Kindes- und Erwachsenenschutzbehörde ein Verzeichnis.
+<sup>2</sup> Die Fachstelle ist zuständig für die Organisation der privaten Beiständinnen und Beistände, insbesondere für deren Rekrutierung, Schulung, Beratung und Begleitung.
 
-<sup>3</sup> Können die Entschädigung und der Spesenersatz der Beiständin oder des Beistands nicht aus dem Vermögen der betroffenen Person bezahlt werden, gilt Art. 24 dieser Verordnung.
+<sup>3</sup> Die Fachstelle sorgt für eine ausreichende Anzahl an privaten Beiständinnen und Beiständen, welche die erforderliche Eignung mitbringen.
+
+###### Art. 7 b. Einwohnergemeinden \*
+
+<sup>1</sup> Die Einwohnergemeinden führen zum Zwecke der Übernahme von Kindes- und Erwachsenenschutzaufgaben Berufsbeistandschaften. \*
+
+<sup>1a</sup> Zuständig für ein Mandat ist jeweils die Einwohnergemeinde am Wohnsitz der betroffenen Person, soweit die Kindes- und Erwachsenenschutzbehörde nichts anderes bestimmt. \*
+
+<sup>2</sup> Die Einwohnergemeinden sorgen für eine ausreichende Anzahl an berufsmässigen Beiständinnen und Beiständen, welche die erforderliche Eignung mitbringen. \*
+
+<sup>3</sup> … \*
 
 ###### Art. 8 Beiständin oder Beistand a. Allgemein
 
@@ -98,9 +110,13 @@ beschliesst:
 
 ###### Art. 9 b. Berufsbeistandschaft
 
-<sup>1</sup> Die Einwohnergemeinden führen zum Zwecke der Übernahme von Kindes- und Erwachsenenschutzaufgaben Berufsbeistandschaften.
+<sup>1</sup> … \*
 
 <sup>2</sup> Die Berufsbeiständinnen oder Berufsbeistände übernehmen die Aufgaben, insbesondere die Betreuungs- und Verwaltungsmandate, welche die Kindes- und Erwachsenenschutzbehörde nicht einer Privatperson zuweist.
+
+###### Art. 9a \* Kosten
+
+<sup>1</sup> Können die Entschädigung und der Spesenersatz der Beiständin oder des Beistands nicht aus dem Vermögen der betroffenen Person bezahlt werden, gilt Art. 24 dieser Verordnung.
 
 ###### Art. 10 Aufsicht
 
@@ -186,6 +202,8 @@ beschliesst:
 
 <sup>1</sup> Unter Vorbehalt besonderer Bestimmungen des kantonalen Rechts und des Bundesrechts sind auf das Verfahren die Bestimmungen des Verwaltungs- und Verwaltungsgerichtsverfahrens[^4] anwendbar.
 
+<sup>2</sup> Für gesetzliche und behördlich angesetzte Fristen gilt kein Fristenstillstand. Die Verfahrensbeteiligten sind darauf hinzuweisen. \*
+
 ###### Art. 21 Öffentlichkeit
 
 <sup>1</sup> Die Verfahren im Kindes- und Erwachsenenschutzrecht sind nicht öffentlich.
@@ -202,7 +220,7 @@ beschliesst:
 
 ###### Art. 23 Abgeltung der Behördenorganisation
 
-<sup>1</sup> Die Abgeltung der kantonalen Behördenorganisation (Fachbehörde, unterstützende Dienste, Bewährungshilfe) durch die Einwohnergemeinden beträgt 0,050 Steuereinheiten. \*
+<sup>1</sup> Die Abgeltung der kantonalen Behördenorganisation (Fachbehörde, unterstützende Dienste, Fachstelle für private Beiständinnen und Beistände, Bewährungshilfe) durch die Einwohnergemeinden beträgt 0,053 Steuereinheiten. \*
 
 <sup>2</sup> Die Basis für die Berechnung der abzugeltenden Steuereinheiten sind die Steuererträge der Einkommens- und Vermögenssteuern der natürlichen Personen des vorausgehenden Jahres. \*
 
@@ -248,7 +266,7 @@ beschliesst:
 
 ###### Art. 30 Wahrnehmung der Aufsicht
 
-<sup>1</sup> Das Sicherheits- und Justizdepartement nimmt für den Regierungsrat die Aufsicht im Kindes- und Erwachsenenschutz wahr.
+<sup>1</sup> Das Sicherheits- und Sozialdepartement[^10] nimmt für den Regierungsrat die Aufsicht im Kindes- und Erwachsenenschutz wahr.
 
 ###### Art. 31 Evaluation
 
@@ -262,7 +280,7 @@ beschliesst:
 
 ###### Art. 33 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt[^10]. Sie ist dem Bund zur Kenntnis zu bringen.[^11]
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt[^11]. Sie ist dem Bund zur Kenntnis zu bringen.[^12]
 
 **Informationen zum Erlass**
 
@@ -278,7 +296,9 @@ geändert durch:
 - Gesundheitsgesetz vom 3. Dezember 2015 (OGS 2015, 64), in Kraft seit 1. Februar 2016 (OGS 2016, 1); Botschaft und Vorlage des Regierungsrats vom 16. Juni 2015, Sitzungen des Kantonsrats vom 22. Oktober und 3. Dezember 2015 (22.15.03),
 - Nachtrag vom 1. Juli 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 46), Botschaft und Vorlage des Regierungsrats vom 17. Mai 2016, Sitzung des Kantonsrats vom 1. Juli 2016 (23.16.04)
 - Nachtrag vom 28. Mai 2020, in Kraft seit 1. Januar 2021 (OGS 2020, 17), Botschaft und Vorlage des Regierungsrats vom 7. April 2020, Sitzung des Kantonsrats vom 28. Mai 2020 (32.20.01/ 23.20.02),
-- Nachtrag zum Gesundheitsgesetz vom 25. Juni 2021 (OGS 2021, 23), Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar 2022 (OGS 2021, 41)
+- Nachtrag zum Gesundheitsgesetz vom 25. Juni 2021 (OGS 2021, 23), Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar 2022 (OGS 2021, 41),
+
+-das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 27. Januar 2022 (OGS 2022, 1), Botschaft und Vorlage des Regierungsrats vom 7. April 2020, Kantonsratssitzungen vom 1. Juli 2016, 28. Mai 2020, 2. Dezember 2021 und 27. Januar 2022 (22.21.04), in Kraft seit 1. April 2022 (OGS 2022, 5)
 
 OGS 2012, 30
 
@@ -300,6 +320,16 @@ OGS 2012, 30
 | 25.06.2021 | 01.01.2022 | Art. 14 Abs. 2 | aufgehoben | OGS 2021, 23 |
 | 25.06.2021 | 01.01.2022 | Art. 14 Abs. 3 | geändert | OGS 2021, 23 |
 | 25.06.2021 | 01.01.2022 | Art. 16 Abs. 1 | geändert | OGS 2021, 23 |
+| 27.01.2022 | 01.04.2022 | Art. 6a | eingefügt | OGS 2022, 1 |
+| 27.01.2022 | 01.04.2022 | Art. 7 | Titel geändert | OGS 2022, 1 |
+| 27.01.2022 | 01.04.2022 | Art. 7 Abs. 1 | geändert | OGS 2022, 1 |
+| 27.01.2022 | 01.04.2022 | Art. 7 Abs. 1a | eingefügt | OGS 2022, 1 |
+| 27.01.2022 | 01.04.2022 | Art. 7 Abs. 2 | geändert | OGS 2022, 1 |
+| 27.01.2022 | 01.04.2022 | Art. 7 Abs. 3 | aufgehoben | OGS 2022, 1 |
+| 27.01.2022 | 01.04.2022 | Art. 9 Abs. 1 | aufgehoben | OGS 2022, 1 |
+| 27.01.2022 | 01.04.2022 | Art. 9a | eingefügt | OGS 2022, 1 |
+| 27.01.2022 | 01.04.2022 | Art. 20 Abs. 2 | eingefügt | OGS 2022, 1 |
+| 27.01.2022 | 01.04.2022 | Art. 23 Abs. 1 | geändert | OGS 2022, 1 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -307,13 +337,23 @@ OGS 2012, 30
 |---|---|---|---|---|
 | Erlass | 03.05.2012 | 01.01.2013 | Erstfassung | OGS 2012, 30 |
 | Art. 2 Abs. 1 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
+| Art. 6a | 27.01.2022 | 01.04.2022 | eingefügt | OGS 2022, 1 |
+| Art. 7 | 27.01.2022 | 01.04.2022 | Titel geändert | OGS 2022, 1 |
+| Art. 7 Abs. 1 | 27.01.2022 | 01.04.2022 | geändert | OGS 2022, 1 |
+| Art. 7 Abs. 1a | 27.01.2022 | 01.04.2022 | eingefügt | OGS 2022, 1 |
+| Art. 7 Abs. 2 | 27.01.2022 | 01.04.2022 | geändert | OGS 2022, 1 |
+| Art. 7 Abs. 3 | 27.01.2022 | 01.04.2022 | aufgehoben | OGS 2022, 1 |
+| Art. 9 Abs. 1 | 27.01.2022 | 01.04.2022 | aufgehoben | OGS 2022, 1 |
+| Art. 9a | 27.01.2022 | 01.04.2022 | eingefügt | OGS 2022, 1 |
 | Art. 14 Abs. 2 | 25.06.2021 | 01.01.2022 | aufgehoben | OGS 2021, 23 |
 | Art. 14 Abs. 3 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 16 Abs. 1 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
+| Art. 20 Abs. 2 | 27.01.2022 | 01.04.2022 | eingefügt | OGS 2022, 1 |
 | Art. 22 Abs. 1 | 03.12.2015 | 01.02.2016 | aufgehoben | OGS 2015, 64 |
 | Art. 23 Abs. 1 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
 | Art. 23 Abs. 1 | 01.07.2016 | 01.01.2017 | geändert | OGS 2016, 46 |
 | Art. 23 Abs. 1 | 28.05.2020 | 01.01.2021 | geändert | OGS 2020, 17 |
+| Art. 23 Abs. 1 | 27.01.2022 | 01.04.2022 | geändert | OGS 2022, 1 |
 | Art. 23 Abs. 2 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
 | Art. 23 Abs. 2 | 28.05.2020 | 01.01.2021 | geändert | OGS 2020, 17 |
 | Art. 23 Abs. 3 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
@@ -329,5 +369,6 @@ OGS 2012, 30
 [^7]: SR 0.211.230.02
 [^8]: SR 0.211.231.011
 [^9]: SR 0.211.230.01
-[^10]: Art. 1, 2 Abs. 1 und 2, Art. 4 Abs. 2, Art. 5, 6, 29 und 32 Abs. 2 wurden vom Regierungsrat auf den 1. August 2012 in Kraft gesetzt, die übrigen Bestimmungen auf den 1. Januar 2013 (OGS 2012, 44)
-[^11]: Art. 52 Abs. 4 Schlusstitel ZGB
+[^10]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst
+[^11]: Art. 1, 2 Abs. 1 und 2, Art. 4 Abs. 2, Art. 5, 6, 29 und 32 Abs. 2 wurden vom Regierungsrat auf den 1. August 2012 in Kraft gesetzt, die übrigen Bestimmungen auf den 1. Januar 2013 (OGS 2012, 44)
+[^12]: Art. 52 Abs. 4 Schlusstitel ZGB
