@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)"
 short: "LFPr"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220101-fr-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220401-fr-xml-12.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Loi fédérale<br>sur la formation professionnelle
 
 (LFPr)
 
-du 13 décembre 2002 (Etat le 1<sup>er</sup> janvier 2022)
+du 13 décembre 2002 (État le 1<sup>er</sup> avril 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 63 de la Constitution[^1],<br>vu le message du Conseil fédéral du 6 septembre 2000[^2],
+vu l’art. 63 de la Constitution[^1], <br>vu le message du Conseil fédéral du 6 septembre 2000[^2],
 
 arrête:
 
@@ -214,7 +214,7 @@ La formation professionnelle initiale se déroule en règle générale dans les 
 
 ###### Art. 19 Ordonnances sur la formation
 
-<sup>1</sup> Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)[^7] édicte des ordonnances portant sur la formation professionnelle initiale. Il le fait à la demande des organisations du monde du travail ou, au besoin, de son propre chef.
+<sup>1</sup> Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI)[^7] édicte des ordonnances portant sur la formation professionnelle initiale. Il le fait à la demande des organisations du monde du travail ou, au besoin, de son propre chef.
 
 <sup>2</sup>
 
@@ -238,7 +238,7 @@ Les ordonnances sur la formation fixent en particulier:
 
 <sup>2</sup> Ils doivent avoir obtenu l’autorisation du canton pour former des apprentis; l’autorisation du canton ne fait l’objet d’aucun émolument.
 
-###### Art. 21 Ecole professionnelle
+###### Art. 21 École professionnelle
 
 <sup>1</sup> L’école professionnelle dispense la formation scolaire. Celle-ci comprend un enseignement professionnel et un enseignement de culture générale.
 
@@ -353,7 +353,7 @@ La formation professionnelle supérieure s’acquiert:
 
 <sup>4</sup> Les cantons peuvent proposer des cours préparatoires.
 
-###### Art. 29 Ecoles supérieures
+###### Art. 29 Écoles supérieures
 
 <sup>1</sup> La personne qui souhaite être admise à suivre une formation reconnue par la Confédération et dispensée par une école supérieure doit disposer d’une expérience professionnelle dans le domaine concerné, à moins qu’une telle expérience ne soit intégrée dans la filière de formation.
 
@@ -443,7 +443,7 @@ Seuls les titulaires d’un diplôme sanctionnant une formation professionnelle 
 
 <sup>2</sup> Le SEFRI peut charger les organisations du monde du travail qui en font la demande de les effectuer pour certaines régions ou pour l’ensemble du pays.
 
-###### Art. 41 Emoluments
+###### Art. 41 Émoluments
 
 <sup>1</sup> Aucun émolument ne peut être exigé des prestataires de la formation à la pratique professionnelle ni des candidats à l’obtention d’une attestation fédérale de formation professionnelle, d’un certificat fédéral de capacité ou d’un certificat fédéral de maturité professionnelle.
 
@@ -465,7 +465,7 @@ Seuls les titulaires d’un diplôme sanctionnant une formation professionnelle 
 
 <sup>3</sup> Le SEFRI tient un registre public des noms des titulaires d’un brevet ou d’un diplôme.
 
-###### Art. 44 Ecoles supérieures
+###### Art. 44 Écoles supérieures
 
 <sup>1</sup> La personne qui a réussi l’examen ou suivi avec succès une procédure de qualification équivalente dans une école supérieure obtient un diplôme de l’école.
 
@@ -751,11 +751,11 @@ Dans la mesure où elle n’appartient pas à la Confédération, l’exécution
 
 La Confédération et les cantons peuvent confier des tâches d’exécution de la présente loi aux organisations du monde du travail. Celles-ci peuvent prélever des émoluments pour les décisions et services rendus.[^31]
 
-###### Art. 68 Reconnaissance des diplômes et des certificats étrangers; coopération et mobilité internationales
+###### Art. 68 Reconnaissance des diplômes et des certificats étrangers[^32]
 
 <sup>1</sup> Le Conseil fédéral règle la reconnaissance des diplômes et des certificats étrangers de la formation professionnelle couverte par la présente loi.
 
-<sup>2</sup> Il peut conclure de sa propre autorité des accords internationaux encourageant la coopération et la mobilité internationales dans le domaine de la formation professionnelle.
+<sup>2</sup> Il peut conclure de sa propre autorité des accords internationaux dans le domaine de la reconnaissance des diplômes et des certificats étrangers de la formation professionnelle.[^33]
 
 ###### Art. 69 Commission fédérale de la formation professionnelle
 
@@ -763,7 +763,7 @@ La Confédération et les cantons peuvent confier des tâches d’exécution de 
 
 <sup>2</sup> La commission se compose de quinze membres au plus représentant la Confédération, les cantons, les organisations du monde du travail et les milieux scientifiques. Les cantons peuvent proposer trois membres.
 
-<sup>3</sup> La commission est dirigée par le secrétaire d’Etat à la formation, à la recherche et à l’innovation[^32].
+<sup>3</sup> La commission est dirigée par le secrétaire d’État à la formation, à la recherche et à l’innovation[^34].
 
 <sup>4</sup> Le SEFRI assure le secrétariat de la commission.
 
@@ -780,7 +780,7 @@ La Commission fédérale de la formation professionnelle est chargée des tâche
 
 ###### Art. 71 Commission fédérale de la maturité professionnelle
 
-Le Conseil fédéral institue une Commission fédérale de la maturité professionnelle.[^33] Cet organe consultatif est notamment chargé de la reconnaissance des procédures de qualification.
+Le Conseil fédéral institue une Commission fédérale de la maturité professionnelle.[^35] Cet organe consultatif est notamment chargé de la reconnaissance des procédures de qualification.
 
 # Chapitre 10 Dispositions finales
 
@@ -804,7 +804,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2004[^34]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2004[^36]
 
 Annexe
 
@@ -816,14 +816,14 @@ I
 
 Sont abrogées:
 
-- 1. la loi fédérale du 19 avril 1978 sur la formation professionnelle[^35]
-- 2. la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social[^36]
+- 1. la loi fédérale du 19 avril 1978 sur la formation professionnelle[^37]
+- 2. la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social[^38]
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^37]
+…[^39]
 
 [^1]: RS 101
 [^2]: FF 2000 5256
@@ -856,9 +856,11 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^29]: Abrogées par l’annexe ch. 35 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^30]: RS 241
 [^31]: Phrase introduite par le ch II de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005 (RO 2005 4635; FF 2004 117).
-[^32]: Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
-[^33]: Nouvelle teneur selon le ch. I 6.2 de l’O du 9 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-[^34]: ACF du 19 nov. 2003
-[^35]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 app. ch. 4, 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2, annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2]
-[^36]: [RO 1992 1973]
-[^37]: Les mod. peuvent être consultées au RO 2003 4557.
+[^32]: Nouvelle teneur selon l’art. 13 de la LF du 25 sept. 2020 sur la coopération et la mobilité internationales en matière de formation, en vigueur depuis le 1er avr. 2022 (RO 2022 164; FF 2019 7875).
+[^33]: Nouvelle teneur selon l’art. 13 de la LF du 25 sept. 2020 sur la coopération et la mobilité internationales en matière de formation, en vigueur depuis le 1er avr. 2022 (RO 2022 164; FF 2019 7875).
+[^34]: Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
+[^35]: Nouvelle teneur selon le ch. I 6.2 de l’O du 9 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+[^36]: ACF du 19 nov. 2003
+[^37]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 app. ch. 4, 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2, annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2]
+[^38]: [RO 1992 1973]
+[^39]: Les mod. peuvent être consultées au RO 2003 4557.
