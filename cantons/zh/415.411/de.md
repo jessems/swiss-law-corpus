@@ -3,19 +3,19 @@ jurisdiction: "ZH"
 number: "415.411"
 title: "Organisationsreglement der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/190874/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/215039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21911"
 format: "pdf"
 ---
 
-Rechtswissenschaftliche Fakultät, Organisationsreglement
+OrgR RWF
 
 415.411
 
 Organisationsreglement
 der Rechtswissenschaftlichen Fakultät
-der Universität Zürich
+der Universität Zürich (OrgR RWF)13
 (vom 3. Juli 2018)1, 2
 Die Erweiterte Universitätsleitung beschliesst:
 
@@ -52,7 +52,7 @@ Organe
 1.c das Prodekanat Aussenbeziehungen,
 1.d die Rechtsstelle,
 
-1. 10. 20 - 110
+1. 4. 22 - 116
 
 Organisationseinheiten
 
@@ -60,7 +60,7 @@ Organisationseinheiten
 
 415.411
 
-Rechtswissenschaftliche Fakultät, Organisationsreglement
+OrgR RWF
 
 2. das Rechtswissenschaftliche Institut,
 3. die Fachgruppen.
@@ -94,7 +94,7 @@ oder Prodekane,
 im Zuständigkeitsbereich der Fakultätsversammlung,
 2
 
-Rechtswissenschaftliche Fakultät, Organisationsreglement
+OrgR RWF
 
 415.411
 
@@ -128,14 +128,14 @@ gruppen sowie aus je einer oder einem Delegierten der Stände.
 2 Die Vertreterinnen oder Vertreter der Fachgruppen im Fakultätsausschuss und ihre Stellvertreterinnen oder Stellvertreter werden von
 den Fachgruppen auf eine Amtsdauer von zwei Jahren gewählt.
 
-1. 10. 20 - 110
+1. 4. 22 - 116
 
 3
 
 415.411
 Aufgaben
 
-Rechtswissenschaftliche Fakultät, Organisationsreglement
+OrgR RWF
 
 § 9. 1 Der Fakultätsausschuss ist insbesondere zuständig für:
 1. die Stellungnahme zu den Anträgen der Berufungs- und Beförderungskommissionen zuhanden der Universitätsleitung,
@@ -147,9 +147,9 @@ Aufgaben übertragen.
 C. Fakultätsvorstand
 Zusammensetzung und Wahl
 
-§ 10. 1 Der Fakultätsvorstand setzt sich zusammen aus:10
+§ 10. Der Fakultätsvorstand setzt sich zusammen aus:13
 1. der Dekanin oder dem Dekan,
-2. der Studiendekanin oder dem Studiendekan (Prodekanin oder Prodekan Lehre und Weiterbildung),
+2. der Studiendekanin oder dem Studiendekan (Prodekanin oder Prodekan Lehre),
 3. der Prodekanin oder dem Prodekan Forschung und Nachwuchsförderung,
 4. der Prodekanin oder dem Prodekan Aussenbeziehungen,
 5. der Prodekanin oder dem Prodekan Ressourcen.
@@ -173,7 +173,7 @@ ehemaliges Fakultätsmitglied sein.
 
 4
 
-Rechtswissenschaftliche Fakultät, Organisationsreglement
+OrgR RWF
 
 415.411
 
@@ -201,26 +201,26 @@ Studiengestaltung,
 § 12. 1 Der Fakultätsvorstand erfüllt seine Aufgaben in kollegia- Zusammenarbeit
 ler Zusammenarbeit.
 2 Die einzelnen Aufgaben des Fakultätsvorstands werden nach dem
-Konsensprinzip auf der Grundlage der §§ 13–15 unter den Mitgliedern
-verteilt. Kommt kein Konsens zustande, entscheidet die Dekanin oder
-der Dekan nach § 75 Abs. 2 UniO6.
+Konsensprinzip auf der Grundlage von §§ 13–15 unter den Mitgliedern
+verteilt. Der Bereich Weiterbildung wird einem Fakultätsvorstandsmitglied zugeteilt. Kommt kein Konsens zustande, entscheidet die Dekanin oder der Dekan nach § 75 Abs. 2 UniO6.13
 3 Wichtige Geschäfte werden gemeinsam beraten und entschieden.
 4 Der Fakultätsvorstand regelt die Einzelheiten der Zusammenarbeit
 sowie der Aufgabenverteilung in einer Geschäftsordnung.10
 § 13.10 1 Die Dekanin oder der Dekan leitet die Fakultät und ver- Dekanin oder
 Dekan
 tritt sie gegen aussen.
-1bis Sie oder er erfüllt die ihr oder ihm zugewiesenen Aufgaben gemäss
-Universitätsgesetz (UniG)5, Universitätsordnung der Universität Zürich
-(UniO)6 und Personalverordnung der Universität Zürich (PVO-UZH)7.
-1. 10. 20 - 110
+
+1. 4. 22 - 116
 
 5
 
 415.411
 
-Rechtswissenschaftliche Fakultät, Organisationsreglement
+OrgR RWF
 
+1bis Sie oder er erfüllt die ihr oder ihm zugewiesenen Aufgaben gemäss
+Universitätsgesetz (UniG)5, Universitätsordnung der Universität Zürich
+(UniO)6 und Personalverordnung der Universität Zürich (PVO-UZH)7.
 2 Sie oder er leitet die Fakultätsversammlung, den Fakultätsausschuss
 sowie den Fakultätsvorstand.
 3 Sie oder er hat die Aufsicht über die Tätigkeit der Prodekaninnen
@@ -232,17 +232,15 @@ Einsprache- und Rekurswesen.
 Studiendekanin
 oder Studiendekan
 
-§ 14.10 1 Die Studiendekanin oder der Studiendekan ist zuständig
-für Lehre und Studium sowie für die Weiterbildung auf Stufe der Fakultät.
+§ 14.13 1 Die Studiendekanin oder der Studiendekan ist zuständig
+für Lehre auf Stufe der Fakultät.
 1bis Sie oder er ist insbesondere zuständig für:
 1. die Entwicklung und Umsetzung der Strategien in den Bereichen
-Lehre, Studium und Weiterbildung,
+Lehre und Studium,
 2. den reibungslosen Prozessablauf sowie die Qualitätssicherung im
 Bereich Lehre und Studium einschliesslich Prüfungswesen.
-1ter Sie oder er leitet die Kommissionen Lehre und Weiterbildung
-sowie die Bolognakommission.
-1quater Sie oder er vertritt die Fakultät in den Gremien für Lehre und
-Weiterbildung der Universität.
+1ter Sie oder er leitet die Kommission Lehre.
+1quater Sie oder er vertritt die Fakultät in den Gremien der Universität für Lehre.
 1quinquies Sie oder er nimmt auch die Funktion der Studienprogrammdirektorin oder des Studienprogrammdirektors wahr.
 2 Sie oder er hat die Aufsicht über die Tätigkeit der Leiterin oder des
 Leiters des Studiendekanats.
@@ -262,10 +260,9 @@ Rechtswissenschaftlichen Fakultät.
 3 Sie oder er leitet die Kommission Forschung und Nachwuchsförderung.
 4 Sie oder er vertritt die Fakultät in den Gremien der Universität für
 Forschung und Nachwuchsförderung.
-
 6
 
-Rechtswissenschaftliche Fakultät, Organisationsreglement
+OrgR RWF
 
 415.411
 
@@ -286,56 +283,58 @@ Ressourcen
 matik und Bibliothek.
 2 Sie oder er ist die Vorsteherin oder der Vorsteher des Rechtswissenschaftlichen Instituts und hat die Aufsicht über die Tätigkeit der
 Geschäftsleiterin oder des Geschäftsleiters des Instituts.
+§ 15 a.12 1 Das für den Bereich Weiterbildung zuständige Fakultäts- Bereich
+vorstandsmitglied ist verantwortlich für die Weiterbildung auf Stufe Weiterbildung
+der Fakultät.
+2 Sie oder er ist insbesondere zuständig für:
+1. die Entwicklung und Umsetzung der Strategien im Bereich Weiterbildung,
+2. die Qualitätssicherung und die Kontaktpflege im Bereich Weiterbildung.
+3 Sie oder er leitet die Kommission Weiterbildung.
+4 Sie oder er vertritt die Fakultät in den Gremien der Universität
+für Weiterbildung.
 § 16. 1 Ist die Dekanin oder der Dekan an der Amtsausübung ver- Stellvertretung
 hindert, wird sie oder er durch eine Prodekanin oder einen Prodekan
 vertreten.10
 2 Sind auch die Prodekaninnen oder Prodekane verhindert, so erfolgt
 die Vertretung durch die Altdekaninnen oder -dekane in rückwärts gerichteter Reihenfolge.
 § 17.11
-§ 18.10 Der Fakultätsvorstand kann einzelne Aufgaben delegieren Delegation von
+
+1. 4. 22 - 116
+
+7
+
+415.411
+Delegation von
 Einzelaufgaben
+
+OrgR RWF
+
+§ 18.10 Der Fakultätsvorstand kann einzelne Aufgaben delegieren
 an:
 1. andere Fakultätsmitglieder,
 2. die Bereichsleitungen oder Geschäftsstellen der Organisationseinheiten gemäss §§ 19 und 20.
 
 3. Abschnitt: Organisationseinheiten
-§ 19.10 1 Das Dekanat unterstützt die Dekanin oder den Dekan Dekanat
+Dekanat
+
+§ 19.10 1 Das Dekanat unterstützt die Dekanin oder den Dekan
 sowie die übrigen Fakultätsorgane bei der Erfüllung ihrer Aufgaben.
-
-1. 10. 20 - 110
-
-7
-
-415.411
-
-Rechtswissenschaftliche Fakultät, Organisationsreglement
-
-2
-
-1.
-2.
-3.
-4.
-5.
-
-Ihm obliegen insbesondere:
-die Entwicklungs- und Finanzplanung,
-das Budgetwesen auf Stufe der Fakultät und das Controlling,
-das Berufungs- und Beförderungswesen,
-die Habilitationsverfahren,
-die Planung und Vorbereitung von Sitzungen der Fakultätsorgane.
+2 Ihm obliegen insbesondere:
+1. die Entwicklungs- und Finanzplanung,
+2. das Budgetwesen auf Stufe der Fakultät und das Controlling,
+3. das Berufungs- und Beförderungswesen,
+4. die Habilitationsverfahren,
+5. die Planung und Vorbereitung von Sitzungen der Fakultätsorgane.
 
 Studiendekanat
 
-§ 19 a.9 1 Das Studiendekanat ist für die Sicherstellung des Lehrund Studienbetriebs sowie die Koordination des Weiterbildungsangebots
-zuständig.
+§ 19 a.13 1 Das Studiendekanat ist für die Sicherstellung des Lehrund Studienbetriebs zuständig.
 2 Es unterstützt die Studiendekanin oder den Studiendekan bei der
 Erfüllung ihrer oder seiner Aufgaben.
 3 Ihm obliegen insbesondere:
 1. die Planung und Organisation der Lehre,
 2. die Planung und Organisation der Prüfungen,
-3. die Studienberatung,
-4. die Förderung der Weiterbildung in Zusammenarbeit und Koordination mit internen und externen Anbietern von Weiterbildungsveranstaltungen.
+3. die Studienberatung.
 
 Prodekanat
 Forschung und
@@ -348,21 +347,19 @@ ist insbesondere zuständig für:
 2 Es unterstützt die Prodekanin oder den Prodekan Forschung und
 Nachwuchsförderung bei der Erfüllung ihrer oder seiner Aufgaben.
 
-Prodekanat
-Aussenbeziehungen
+8
 
-§ 19 c.9 1 Das Prodekanat Aussenbeziehungen ist insbesondere zuständig für:
+OrgR RWF
+
+415.411
+
+§ 19 c.9 1 Das Prodekanat Aussenbeziehungen ist insbesondere zu- Prodekanat
+Aussenständig für:
+beziehungen
 1. die Entwicklung von Strategien für die Beziehungen zu rechtswissenschaftlichen Einrichtungen für Lehre und Forschung im In- und
 Ausland,
 2. die Pflege der Beziehungen zu wissenschaftlichen Partnerinstitutionen im In- und Ausland.
 2 Es unterstützt die Prodekanin oder den Prodekan Aussenbeziehungen bei der Erfüllung ihrer oder seiner Aufgaben.
-
-8
-
-Rechtswissenschaftliche Fakultät, Organisationsreglement
-
-415.411
-
 § 19 d.9 1 Die Rechtsstelle ist zuständig für die rechtlichen Belange Rechtsstelle
 der Fakultät.
 2 Ihr obliegen insbesondere:
@@ -387,6 +384,15 @@ gehören entsprechend ihrer Spezialisierung einer oder mehreren Fachgruppen an.
 2 Das Stimmrecht der Professorinnen und Professoren besteht nur
 in einer Fachgruppe. In anderen Fachgruppen können sie mit beratender Stimme teilnehmen.
 3 Die Fachgruppen können die Titularprofessorinnen und -professoren sowie die Privatdozentinnen und -dozenten, die ihnen zugewiesen sind, als Gäste mit beratender Stimme zu ihren Sitzungen einladen.10
+
+1. 4. 22 - 116
+
+9
+
+415.411
+
+OrgR RWF
+
 4 Über die Zugehörigkeit der Professorinnen und Professoren zur
 Fachgruppe, die das Stimmrecht einschliesst, sowie der Titularprofessorinnen und -professoren und der Privatdozentinnen und -dozenten zu
 einer Fachgruppe entscheidet die Fakultätsversammlung.
@@ -396,15 +402,6 @@ einer Fachgruppe entscheidet die Fakultätsversammlung.
 3. Handels- und Wirtschaftsrecht,
 4. Strafrecht,
 5. Staats-, Verwaltungs- und Völkerrecht.
-
-1. 10. 20 - 110
-
-9
-
-415.411
-
-Rechtswissenschaftliche Fakultät, Organisationsreglement
-
 6 Die Fachgruppen bestimmen eines oder zwei ihrer Mitglieder als
 Vorsitzende bzw. Vorsitzenden sowie deren bzw. dessen Amtsdauer.
 7 Den Fachgruppen obliegen insbesondere folgende Aufgabenbereiche:
@@ -437,30 +434,24 @@ und Ausstand
 
 § 23. 1 Der Ausstand richtet sich nach der Kantonsverfassung3 und
 dem Verwaltungsrechtspflegegesetz4.
-2 Für besondere Sachbereiche erlässt die Fakultätsversammlung
-ergänzende Richtlinien.
-
-Einberufung
-von Sitzungen
-
-§ 24. 1 Traktandenlisten und Unterlagen für die Fakultätsversammlung sind spätestens sechs Tage vor dem Sitzungsdatum zu versenden.
-2 Für die weiteren Organe und übrigen Gremien richtet sich der Versand nach den von diesen festgelegten Fristen.
-
-Anträge
-
-§ 25. 1 Anträge auf Behandlung eines Traktandums in der Fakultätsversammlung sind der Dekanin oder dem Dekan spätestens vierzehn Tage vor der Sitzung schriftlich einzureichen.
-
 10
 
-Rechtswissenschaftliche Fakultät, Organisationsreglement
+OrgR RWF
 
 415.411
 
+2 Für besondere Sachbereiche erlässt die Fakultätsversammlung
+ergänzende Richtlinien.
+
+§ 24. 1 Traktandenlisten und Unterlagen für die Fakultätsversamm- Einberufung
+lung sind spätestens sechs Tage vor dem Sitzungsdatum zu versenden. von Sitzungen
+2 Für die weiteren Organe und übrigen Gremien richtet sich der Versand nach den von diesen festgelegten Fristen.
+§ 25. 1 Anträge auf Behandlung eines Traktandums in der Fakul- Anträge
+tätsversammlung sind der Dekanin oder dem Dekan spätestens vierzehn Tage vor der Sitzung schriftlich einzureichen.
 2 Die Dekanin oder der Dekan entscheidet nach pflichtgemässem
 Ermessen, an welcher Fakultätsversammlung ein beantragtes Traktandum behandelt wird.
 3 Anträge an die weiteren Organe richten sich nach den von diesen
 Organen festgelegten Fristen.
-
 § 26. 1 Die Teilnahme an der Fakultätsversammlung und an den Anwesenheitspflicht und
 Sitzungen der weiteren Gremien ist für die Mitglieder Amtspflicht.
 Anwesenheits2 Die Fakultätsversammlung und die übrigen Gremien sind bequorum
@@ -481,22 +472,27 @@ enthaltungen fallen ausser Betracht.
 2 Die oder der Vorsitzende stimmt mit. Bei Stimmengleichheit zählt
 ihre oder seine Stimme doppelt.
 3 Abstimmungen erfolgen offen, wenn nicht ein Viertel der anwesenden Stimmberechtigten eine geheime Abstimmung verlangt.
-4 Abstimmungen über Anträge in Berufungs- und Beförderungsgeschäften sowie über Ehrenpromotionen sind geheim.
-§ 29. Zu den Abstimmungsverfahren erlässt der Fakultätsvorstand Abstimmungsverfahren
-einen Leitfaden.
-§ 30. 1 Eine Wahl bedarf des absoluten Mehrs der anwesenden Wahlen
-Stimmberechtigten.
-2 Wird im zweiten Wahlgang das absolute Mehr nicht erreicht, so
-genügt im dritten Wahlgang die relative Mehrheit.
-
-1. 10. 20 - 110
+1. 4. 22 - 116
 
 11
 
 415.411
 
-Rechtswissenschaftliche Fakultät, Organisationsreglement
+OrgR RWF
 
+4 Abstimmungen über Anträge in Berufungs- und Beförderungsgeschäften sowie über Ehrenpromotionen sind geheim.
+
+Abstimmungsverfahren
+
+§ 29. Zu den Abstimmungsverfahren erlässt der Fakultätsvorstand
+einen Leitfaden.
+
+Wahlen
+
+§ 30. 1 Eine Wahl bedarf des absoluten Mehrs der anwesenden
+Stimmberechtigten.
+2 Wird im zweiten Wahlgang das absolute Mehr nicht erreicht, so
+genügt im dritten Wahlgang die relative Mehrheit.
 3 Wahlen erfolgen offen, wenn nicht ein Viertel der anwesenden
 Mitglieder eine geheime Wahl verlangt.
 4 Die Wahl der Mitglieder des Fakultätsvorstands ist geheim.
@@ -520,31 +516,22 @@ obliegt der Dekanin oder dem Dekan.
 2 Sie oder er kann diese Zuständigkeit für einzelne Bereiche delegieren.
 3 In ihren Verantwortungsbereichen sind die Prodekaninnen und Prodekane in Abstimmung mit der Dekanin oder dem Dekan für die Kommunikation zuständig.9
 
-Geheimhaltung
-
-§ 33. 1 Der Geheimhaltungspflicht unterstehen:
-Berufung, Beförderung und Entlassung von Professorinnen und Professoren,
-Erteilung und Entzug der Venia Legendi,
-Verleihung und Entzug der Titularprofessur,
-individuelle Leistungen beim Doktorat und bei Prüfungen,
-Ehrenpromotionen,
-Geschäfte, die von der Dekanin oder vom Dekan bzw. von dem in
-der Sache zuständigen Fakultätsgremium der Geheimhaltungspflicht
-unterstellt werden.
-
-1.
-2.
-3.
-4.
-5.
-6.
-
 12
 
-Rechtswissenschaftliche Fakultät, Organisationsreglement
+OrgR RWF
 
 415.411
 
+§ 33. 1 Der Geheimhaltungspflicht unterstehen:
+Geheimhaltung
+1. Berufung, Beförderung und Entlassung von Professorinnen und Professoren,
+2. Erteilung und Entzug der Venia Legendi,
+3. Verleihung und Entzug der Titularprofessur,
+4. individuelle Leistungen beim Doktorat und bei Prüfungen,
+5. Ehrenpromotionen,
+6. Geschäfte, die von der Dekanin oder vom Dekan bzw. von dem in
+der Sache zuständigen Fakultätsgremium der Geheimhaltungspflicht
+unterstellt werden.
 2 Namen sind auch im Zusammenhang mit anderen Geschäften geheim zu halten, wenn ihre Nennung geeignet wäre, das Ansehen der
 Betroffenen herabzusetzen.
 3 Wer in Fakultätsgremien mitwirkt, darf nicht bekannt geben, wie
@@ -554,7 +541,6 @@ Ausscheiden aus dem Amt.
 5 Die Geheimhaltungspflicht entfällt, wenn dies im Interesse der
 Fakultät oder Universität angezeigt ist oder zur Verfolgung sonstiger
 berechtigter Interessen erforderlich ist.
-
 § 34. 1 Die Dekanin oder der Dekan darf, wo es geboten erscheint, Information
 die Mitglieder der Fakultätsversammlung und Dritte über Geschäfte
 informieren, die der Geheimhaltungspflicht nach § 33 unterliegen.
@@ -566,21 +552,26 @@ Fakultätsgremien an die oberen Instanzen sowie über ihre eigenen, in
 den Sitzungen der Fakultätsgremien gestellten Anträge und geäusserten Meinungen orientieren. Vorbehalten bleiben Beschlüsse der Fakultätsgremien über Beschränkungen der Information mit Rücksicht auf
 Persönlichkeitsrechte der Betroffenen.10
 
-6. Abschnitt: Schluss- und Übergangsbestimmungen9
-§ 35.9 Die Änderungen vom 1. April 2020 treten nach der Geneh- Inkrafttreten
-migung durch die Erweiterte Universitätsleitung am 1. August 2020 in
-Kraft.
-§ 36.9 1 Die nach bisherigem Recht gewählten oder ernannten ÜbergangsFunktionsträgerinnen und Funktionsträger bleiben ohne neue Wahl oder regelung
-Ernennung bis zum Ablauf ihrer Amtszeit oder bis zur Beendigung ihrer
-Anstellung im Amt.
-1. 10. 20 - 110
+1. 4. 22 - 116
 
 13
 
 415.411
 
-Rechtswissenschaftliche Fakultät, Organisationsreglement
+OrgR RWF
 
+6. Abschnitt: Schluss- und Übergangsbestimmungen9
+Inkrafttreten
+
+§ 35.9 Die Änderungen vom 1. April 2020 treten nach der Genehmigung durch die Erweiterte Universitätsleitung am 1. August 2020 in
+Kraft.
+
+Übergangsregelung
+
+§ 36.9 1 Die nach bisherigem Recht gewählten oder ernannten
+Funktionsträgerinnen und Funktionsträger bleiben ohne neue Wahl oder
+Ernennung bis zum Ablauf ihrer Amtszeit oder bis zur Beendigung ihrer
+Anstellung im Amt.
 2 Die bisherigen Delegierten für Forschung, Nachwuchsförderung
 und Aussenbeziehungen bleiben im Amt, bis die Prodekaninnen oder
 Prodekane Forschung und Nachwuchsförderung bzw. Aussenbeziehungen ihr Amt antreten.
@@ -596,12 +587,16 @@ Inkrafttreten: 1. September 2018.
 6 LS 415.111.
 7 LS 415.21.
 8 LS 415.24.
-9 Eingefügt durch B vom 1. April 2020 (OS 75, 360; ABl 2020-06-19). In Kraft seit
-1. August 2020.
-10 Fassung gemäss B vom 1. April 2020 (OS 75, 360; ABl 2020-06-19). In Kraft seit
-1. August 2020.
+9 Eingefügt durch B vom 1. April 2020 (OS 75, 360; ABl 2020-06-19). In Kraft
+seit 1. August 2020.
+10 Fassung gemäss B vom 1. April 2020 (OS 75, 360; ABl 2020-06-19). In Kraft
+seit 1. August 2020.
 11 Aufgehoben durch B vom 1. April 2020 (OS 75, 360; ABl 2020-06-19). In Kraft
 seit 1. August 2020.
+12 Eingefügt durch B vom 27. Oktober 2021 (OS 77, 148; ABl 2022-02-11). In Kraft
+seit 1. April 2022.
+13 Fassung gemäss B vom 27. Oktober 2021 (OS 77, 148; ABl 2022-02-11). In Kraft
+seit 1. April 2022.
 2
 
 14
