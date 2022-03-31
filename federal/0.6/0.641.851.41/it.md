@@ -4,8 +4,8 @@ sr: "0.641.851.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/112"
 title: "Trattato dell' 11 aprile 2000 tra la Confederazione svizzera e il Principato del Liechtenstein concernente la tassa sul traffico pesante commisurata alle prestazioni nel Principato del Liechtenstein (con acc.)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2001-112-20220101-it-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2001-112-20220401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ tra la Confederazione Svizzera e il Principato del Liechtenstein<br>concernente 
 
 Concluso l’11 aprile 2000<br>Approvato dall’Assemblea federale l’11 dicembre 2000[^1]<br>Ratificato con strumenti scambiati il 18 dicembre 2000<br>Entrato in vigore il 1° gennaio 2001
 
-(Stato 1° gennaio 2022)
+(Stato 1° aprile 2022)
 
 Il Consiglio federale svizzero<br>e<br>Sua Altezza Serenissima il Principe del Liechtenstein,
 
@@ -242,7 +242,7 @@ Allegato IV
 
 | Svizzera *(secondo l’Enciclopedia statistica)* | 71 555 |  |
 |---|---|---|
-| Liechtenstein *(secondo l’Ufficio per le infrastrutture e l’edilizia)* | 401 |  |
+| Liechtenstein *(secondo l’Ufficio per l’ingegneria civile e la geoinformazione)* | 401 |  |
 | Totale dei due Paesi | 71 956 |  |
 | Quota Liechtenstein | 401 : 71 956 × 100 | 0,558 % |
 

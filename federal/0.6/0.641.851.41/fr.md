@@ -4,8 +4,8 @@ sr: "0.641.851.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/112"
 title: "Traité du 11 avril 2000 entre la Confédération suisse et la Principauté de Liechtenstein relatif à la redevance sur le trafic des poids lourds liée aux prestations dans la Principauté de Liechtenstein (avec ac.)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-112-20220101-fr-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2001-112-20220401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Traité<br>entre la Confédération suisse et la Principauté de Liechtenstein <
 
 Conclu le 11 avril 2000<br>Approuvé par l’Assemblée fédérale le 11 décembre 2000[^1]<br>Instruments de ratification échangés le 18 décembre 2000<br>Entré en vigueur le 1<sup>er</sup> janvier 2001
 
-(Etat le 1<sup>er</sup> janvier 2022)
+(Etat le 1<sup>er</sup> avril 2022)
 
 Le Conseil fédéral suisse<br>et<br>Son Altesse Sérénissime le Prince régnant de Liechtenstein,
 
@@ -234,7 +234,7 @@ Appendice IV
 
 | Suisse *(d’après l’Encyclopédie statistique)* | 71 555 |  |
 |---|---|---|
-| Liechtenstein *(d’après l’Office de la construction et des infrastructures)* | 401 |  |
+| Liechtenstein *(d’après l’Office des ponts et chaussées et de la géoinformation)* | 401 |  |
 | Total des deux pays | 71 956 |  |
 | Part du Liechtenstein | 401 : 71 956 × 100 | 0,558 % |
 
