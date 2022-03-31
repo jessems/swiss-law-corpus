@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/875"
 title: "Verordnung vom 25. November 2020 über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung 2020, HFMV 20)"
 short: "HFMV 20"
 lang: "de"
-version: "2022-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20220208/de/xml/fedlex-data-admin-ch-eli-cc-2020-875-20220208-de-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2020-875-20220401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Härtefallmassnahmen für Unternehmen <br>im Zusammenhang mi
 
 (Covid-19-Härtefallverordnung 2020, HFMV 20)**[^1]**
 
-vom 25. November 2020 (Stand am 8. Februar 2022)
+vom 25. November 2020 (Stand am 1. April 2022)
 
 Der Schweizerische Bundesrat,
 
