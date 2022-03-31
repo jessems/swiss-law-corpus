@@ -3,23 +3,25 @@ jurisdiction: "GL"
 number: "III B/4/1"
 title: "Stiftungsverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/4/1/versions/662/show_as_json"
+version: "2022-04-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/4/1/versions/2290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7324"
 format: "lexwork"
 ---
 
 III B/4/1
 
-Stiftungsverordnung
+Stiftungsverordnung \*
 
-Vom 03.01.2012 (Stand 01.01.2012)
+(StiftungsV)
+
+Vom 03.01.2012 (Stand 01.04.2022)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 84 Absatz 1 des Schweizerischen Zivilgesetzbuches in Verbindung mit Artikel 15c Absatz 4 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus (EG ZGB),
+gestützt auf Artikel 84 Absatz 1 des Schweizerischen Zivilgesetzbuches[^1], Artikel 15c Absatz 4 des Einführungsgesetzes zum Zivilgesetzbuch[^2] und Artikel 23 Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes[^3], \*
 
-verordnet:
+erlässt:
 
 # 1. Allgemeine Bestimmungen
 
@@ -31,7 +33,7 @@ verordnet:
 
 ###### Art. 2 Zuständigkeiten
 
-<sup>1</sup> Das Departement Volkswirtschaft und Inneres ist kantonale Aufsichts- und zuständige Kantonsbehörde. Diese Aufgaben werden unter Vorbehalt einer anderen Regelung im Sinne von Artikel 15c Absatz 5 EG ZGB im Kanton Glarus in Amtsverbindung vom Departementssekretariat wahrgenommen.
+<sup>1</sup> Die Fachstelle Handelsregister ist kantonale Aufsichts- und zuständige Kantonsbehörde. \*
 
 <sup>2</sup> Der Gemeinderat ist Aufsichtsbehörde über die einer einzelnen Gemeinde zugehörenden Stiftungen.
 
@@ -104,7 +106,7 @@ verordnet:
 
 ###### Art. 11
 
-<sup>1</sup> Der Rechtsschutz gegen Verfügungen der Aufsichtsbehörde sowie der zuständigen Kantonsbehörde (Art. 2 Abs. 1) richtet sich nach dem Verwaltungsrechtspflegegesetz.
+<sup>1</sup> Der Rechtsschutz gegen Verfügungen der Aufsichtsbehörde sowie der zuständigen Kantonsbehörde richtet sich nach dem Verwaltungsrechtspflegegesetz[^4]. \*
 
 # 6. Oberaufsicht
 
@@ -128,7 +130,7 @@ verordnet:
 
 ###### Art. 14 Grundsatz
 
-<sup>1</sup> Gebührenpflichtig sind Stiftungen (Art. 1 Abs. 1) sowie Dritte für die Bekanntgabe von Daten.
+<sup>1</sup> Gebührenpflichtig sind Stiftungen sowie Dritte für die Bekanntgabe von Daten. \*
 
 <sup>2</sup> Es werden jährliche Aufsichtsgebühren und weitere Gebühren erhoben.
 
@@ -170,9 +172,24 @@ SBE XII/4 227
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 03.01.2012 | 01.01.2012 | Erlass | Erstfassung | SBE XII/4 227 |
+| 15.03.2022 | 01.04.2022 | Erlasstitel | geändert | SBE 2022 11 |
+| 15.03.2022 | 01.04.2022 | Ingress | geändert | SBE 2022 11 |
+| 15.03.2022 | 01.04.2022 | Art. 2 Abs. 1 | geändert | SBE 2022 11 |
+| 15.03.2022 | 01.04.2022 | Art. 11 Abs. 1 | geändert | SBE 2022 11 |
+| 15.03.2022 | 01.04.2022 | Art. 14 Abs. 1 | geändert | SBE 2022 11 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.01.2012 | 01.01.2012 | Erstfassung | SBE XII/4 227 |
+| Erlasstitel | 15.03.2022 | 01.04.2022 | geändert | SBE 2022 11 |
+| Ingress | 15.03.2022 | 01.04.2022 | geändert | SBE 2022 11 |
+| Art. 2 Abs. 1 | 15.03.2022 | 01.04.2022 | geändert | SBE 2022 11 |
+| Art. 11 Abs. 1 | 15.03.2022 | 01.04.2022 | geändert | SBE 2022 11 |
+| Art. 14 Abs. 1 | 15.03.2022 | 01.04.2022 | geändert | SBE 2022 11 |
+
+[^1]: SR 210
+[^2]: GS III B/1/1
+[^3]: GS II A/3/2
+[^4]: GS III G/1
