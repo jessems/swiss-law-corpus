@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "490.10"
 title: "Energieförderverordnung"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214418/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/248756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2341"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ format: "pdf"
 490.10
 
 Energieförderverordnung * (EnFV BL)
-Vom 15. Dezember 2009 (Stand 1. März 2022)
-
+Vom 15. Dezember 2009 (Stand 1. April 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und in Anwendung von § 35 des kantonalen Energiegesetzes
@@ -151,12 +150,12 @@ rechtskräftig einem Entscheid zugeführt worden sind, gilt das neue Recht. *
 § 11
 Schlussbestimmungen
 1
-Die Verordnung vom 28. März 19951) über Förderungsbeiträge nach dem
+Die Verordnung vom 28. März 19953) über Förderungsbeiträge nach dem
 Energiegesetz wird aufgehoben.
 2
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
-1) GS 32.161, SGS 490.10
+3) GS 32.161, SGS 490.10
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -241,7 +240,7 @@ GS 2020.036
 
 01.05.2020
 
-§ 1 Abs. 1, lit. c.
+§ 1 Abs. 1, Bst. c.
 
 geändert
 
@@ -251,7 +250,7 @@ GS 2020.036
 
 01.05.2020
 
-§ 1 Abs. 1, lit. g.
+§ 1 Abs. 1, Bst. g.
 
 geändert
 
@@ -367,6 +366,16 @@ Inhalt geändert
 
 GS 2022.019
 
+05.04.2022
+
+01.04.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.045
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1293
@@ -416,7 +425,7 @@ geändert
 
 GS 2020.036
 
-§ 1 Abs. 1, lit. c.
+§ 1 Abs. 1, Bst. c.
 
 21.04.2020
 
@@ -426,7 +435,7 @@ geändert
 
 GS 2020.036
 
-§ 1 Abs. 1, lit. g.
+§ 1 Abs. 1, Bst. g.
 
 21.04.2020
 
@@ -576,6 +585,16 @@ Inhalt geändert
 
 GS 2022.019
 
+Anhang 1
+
+05.04.2022
+
+01.04.2022
+
+Inhalt geändert
+
+GS 2022.045
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1293
@@ -585,7 +604,7 @@ GS 36.1293
 SGS 490.10 – Anhang 1
 
 Anhang 1
-Beitragssätze Fördergegenstände ab 1. Januar 2022
+Beitragssätze Fördergegenstände ab 1. April 2022
 Gebäudehülle
 
 Holzenergie
@@ -690,12 +709,6 @@ GEAK Plus
 pauschal CHF 1‘000
 pauschal CHF 1'500
 fallweise Beurteilung
-
-Impulsberatung erneuerbar heizen
- EFH (bis 6 Wohnungen)
-pauschal CHF 350
- MFH (ab 6 Wohnungen)
-pauschal CHF 1’250
 
 Machbarkeitsstudien und Kommunikationsaktivitäten von Gemeinden
 Machbarkeitsstudien für Wärmenetze
