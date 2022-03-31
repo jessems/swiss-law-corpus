@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.41"
 title: "Regierungsbeschluss über die Spitalliste Akutsomatik"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211789/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/218959/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17284"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Akutsomatik
-vom 20. Juni 2017 (Stand 1. Januar 2022)
+vom 20. Juni 2017 (Stand 1. April 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -62,9 +62,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
 
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -94,6 +96,7 @@ Vollzugsbeginn
 2020-014
 2021-023
 2021-076
+2022-027
 2019-023
 2021-023
 
@@ -102,6 +105,7 @@ Vollzugsbeginn
 31.03.2020
 15.12.2020
 07.09.2021
+22.03.2022
 18.12.2018
 15.12.2020
 
@@ -110,6 +114,7 @@ Vollzugsbeginn
 01.01.2020
 01.01.2021
 01.01.2022
+01.04.2022
 01.01.2019
 01.01.2021
 
@@ -158,12 +163,15 @@ Anhang 2
 
 07.09.2021
 07.09.2021
+22.03.2022
 
 01.01.2022
 01.01.2022
+01.04.2022
 
 Anhang 1
 Anhang 2
+Anhang 1
 
 2
 
@@ -179,6 +187,7 @@ Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2018-008
@@ -192,12 +201,9 @@ nGS-Fundstelle
 2021-023
 2021-076
 2021-076
+2022-027
 
-Dermatologische Onkologie
-
-Schwere Hauterkrankungen
-
-Wundpatienten
+Hals-NasenOhren
 
 Hals-Nasen-Ohren (HNO-Chirurgie)
 
@@ -207,12 +213,6 @@ Komplexe Halseingriffe (Interdisziplinäre
 Tumorchirurgie)
 
 Erweiterte Nasenchirurgie mit Nebenhöhlen
-
-DER1.1
-
-DER1.2
-
-DER2
 
 HNO1
 
@@ -247,6 +247,16 @@ Stapesoperationen)
 Erweiterte Ohrchirurgie mit Innenohr und/
 oder Duraeröffnung
 
+Wundpatienten
+
+DER2
+
+HNO1.2.1
+
+Dermatologische Onkologie
+
+Schwere Hauterkrankungen
+
 Dermatologie (inkl. Geschlechtskrankheiten)
 
 DER1
@@ -255,11 +265,12 @@ u)
 Spitalregion Rheintal
 Werdenberg Sarganserland
 
-HNO1.2.1
+DER1.2
 
-Basispaket für elektive Leistungserbringer
+Akutstationäre Notfallbetten am
+Gesundheits- und Notfallzentrum (GNZ)
 
-BPE
+ANB-GNZ
 
 Spitalregion Fürstenland
 Toggenburg
@@ -270,7 +281,11 @@ u)
 Hirslanden Klinik
 Stephanshorn
 
-Hals-NasenOhren
+DER1.1
+
+Basispaket für elektive Leistungserbringer
+
+BPE
 
 Bezeichnung
 
@@ -312,6 +327,8 @@ Zürich
 Hirslanden Klinik am
 Rosenberg
 
+Berit Klinik Wattwil
+
 Geburtshaus St.Gallen GmbH
 
 Rosenklinik
@@ -326,58 +343,58 @@ Spital Linth
 
 Kantonsspital St.Gallen
 
-Stereotaktische funktionelle Neurochirurgie
-(IVHSM)
-
-Spinale Neurochirurgie
-
-Primäre und sekundäre intramedulläre
-Raumforderungen (IVHSM)
-
-Periphere Neurochirurgie
-
-Neurologie
-
-Sekundäre bösartige Neubildung des
-Nervensystems
-
-Primäre Neubildung des Zentralnervensystems (ohne Palliativpatienten)
-
-Zerebrovaskuläre Störungen
-
-Zerebrovaskuläre Störungen im
-Stroke Center (IVHSM)
-
-Epileptologie: Komplex-Diagnostik
-
 Epileptologie: Komplex-Behandlung
 
 Epileptologie: Komplex-Diagnostik mit
 Intensivmonitoring (IVHSM)
 
-NCH1.1.2
-
-NCH2
-
-NCH2.1
-
-NCH3
-
-NEU1
-
-NEU2
-
-NEU2.1
-
-NEU3
-
-NEU3.1
-
-NEU4
-
 NEU4.1
 
 NEU4.2
+
+Primäre Neubildung des Zentralnervensystems (ohne Palliativpatienten)
+
+NEU2.1
+
+Epileptologie: Komplex-Diagnostik
+
+Sekundäre bösartige Neubildung des
+Nervensystems
+
+NEU2
+
+NEU4
+
+Neurologie
+
+NEU1
+
+NEU3.1
+
+Periphere Neurochirurgie
+
+NCH3
+
+Zerebrovaskuläre Störungen
+
+Primäre und sekundäre intramedulläre
+Raumforderungen (IVHSM)
+
+NCH2.1
+
+Zerebrovaskuläre Störungen im
+Stroke Center (IVHSM)
+
+Spinale Neurochirurgie
+
+NCH2
+
+NEU3
+
+Stereotaktische funktionelle Neurochirurgie
+(IVHSM)
+
+NCH1.1.2
 
 k)
 
@@ -430,6 +447,8 @@ Zürich
 
 Hirslanden Klinik am
 Rosenberg
+
+Berit Klinik Wattwil
 
 Geburtshaus St.Gallen GmbH
 
@@ -639,6 +658,8 @@ Universitätsspital Zürich
 Hirslanden Klinik am
 Rosenberg
 
+Berit Klinik Wattwil
+
 Geburtshaus St.Gallen GmbH
 
 Geriatrische Klinik h)
@@ -764,6 +785,8 @@ Universitätsspital Zürich
 
 Hirslanden Klinik am
 Rosenberg
+
+Berit Klinik Wattwil
 
 Geburtshaus St.Gallen GmbH
 
@@ -900,6 +923,8 @@ Universitätsspital Zürich
 
 Hirslanden Klinik am
 Rosenberg
+
+Berit Klinik Wattwil
 
 Geburtshaus St.Gallen GmbH
 
@@ -1041,6 +1066,8 @@ Universitätsspital Zürich
 Hirslanden Klinik am
 Rosenberg
 
+Berit Klinik Wattwil
+
 Geburtshaus St.Gallen GmbH
 
 Rosenklinik
@@ -1145,6 +1172,8 @@ Universitätsspital Zürich
 Hirslanden Klinik am
 Rosenberg
 
+Berit Klinik Wattwil
+
 Geburtshaus St.Gallen GmbH
 
 Rosenklinik
@@ -1172,9 +1201,6 @@ w)
 w)
 w)
 
-Spezialisierte Neonatologie
-(ab GA 28 0/7 SSW und GG 1000 g)
-
 Hochspezialisierte Neonatologie
 NEO1.1.1.1
 (GA < 28 0/7 SSW und GG < 1000 g)
@@ -1187,23 +1213,28 @@ NEO1.1.1
 
 w)
 
+Spezialisierte Neonatologie
+(ab GA 28 0/7 SSW und GG 1000 g)
+
 w)
 
 w)
+
+Kantonsspital St.Gallen
 
 Neonatologie
 (ab GA 32 0/7 SSW und GG 1250 g)
 
-Kantonsspital St.Gallen
-w)
-
 Spitalregion Rheintal
 Werdenberg Sarganserland
-
-Spezialisierte Geburtshilfe
+w)
 
 Spitalregion Fürstenland
 Toggenburg
+
+Spezialisierte Geburtshilfe
+
+Ostschweizer Kinderspital
 
 Grundversorgung Neugeborene
 Geburtshaus
@@ -1211,29 +1242,29 @@ Geburtshaus
 Grundversorgung Neugeborene
 (ab GA 34 0/7 SSW und GG 2000 g)
 
-Ostschweizer Kinderspital
-
-GEB1.1.1
-
 Geriatrische Klinik h)
 
-Geburtshilfe (ab 32. SSW und >= 1250 g)
+GEB1.1.1
 
 Hirslanden Klinik
 Stephanshorn
 
-GEB1.1
+Geburtshilfe (ab 32. SSW und >= 1250 g)
 
 Thurklinik
+
+GEB1.1
+
+Rosenklinik
 
 Grundversorgung Geburtshilfe
 (ab 34. SSW und >= 2000 g)
 
-Rosenklinik
+Geburtshaus St.Gallen GmbH
 
 Geburtshäuser (ab 37. SSW)
 
-Geburtshaus St.Gallen GmbH
+Berit Klinik Wattwil
 
 GEB1
 
@@ -1404,6 +1435,8 @@ Klinik Hirslanden Zürich p)
 Hirslanden Klinik am
 Rosenberg
 
+Berit Klinik Wattwil
+
 Geburtshaus St.Gallen GmbH
 
 Rosenklinik
@@ -1469,11 +1502,12 @@ w)
 Beschränkt auf Frauen und Neugeborene aus dem Wahlkreis Sarganserland
 
 331.41
-Spitalstandorte der innerkantonalen Leistungserbringer
+Spitalstandorte der innerkantonalen Leistungserbringer 1
 Kantonsspital St.Gallen
 Spitalregion Rheintal Werdenberg Sarganserland
 Spital Linth
 Spitalregion Fürstenland Toggenburg
+Berit Klinik Wattwil
 Ostschweizer Kinderspital
 Geriatrische Klinik
 Klinik Stephanshorn
@@ -1483,10 +1517,11 @@ Rosenklinik
 
 1
 
-St.Gallen1
+St.Gallen
 Altstätten, Grabs und Walenstadt
 Uznach
-Wil und Wattwil
+Wil
+Wattwil
 St.Gallen
 St.Gallen
 St.Gallen
@@ -1494,7 +1529,7 @@ St.Gallen
 Niederuzwil
 Rapperswil
 
-Geändert durch VII. Nachtrag vom 7. September 2021, nGS 2021-076.
+Geändert durch VIII. Nachtrag vom 22. März 2022, nGS 2022-027.
 
 331.41
 Anhang 2
