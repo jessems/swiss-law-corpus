@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Verordnung vom 29. April 2015 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV)"
 short: "EpV"
 lang: "de"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220217/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220217-de-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Bekämpfung übertragbarer Krankheiten<br>des Menschen
 
 (Epidemienverordnung, EpV)
 
-vom 29. April 2015 (Stand am 17. Februar 2022)
+vom 29. April 2015 (Stand am 1. April 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -1103,7 +1103,7 @@ Die Datenerfassung nach Absatz 1 erfolgt nur, wenn die folgenden Voraussetzungen
 Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG notwendig ist, Zugriff auf das System «Meldungen»:
 
 - a. die Mitarbeiterinnen und Mitarbeiter der Abteilung Übertragbare Krankheiten des BAG;
-- a<sup>bis</sup>.[^30] im Abrufverfahren, beschränkt auf Meldungen zum Coronavirus Sars-<br> CoV-2 und nur zum Zweck der Generierung des Freischaltcodes: die Mitarbeiterinnen und Mitarbeiter der Infoline nach Artikel 7 Absatz 1 Buchstabe c der Verordnung vom 24. Juni 2020[^31] über das Proximity-Tracing-System für das Coronavirus Sars-CoV-2;
+- a<sup>bis</sup>.[^30] …
 - b. im Abrufverfahren: die Kantonsärztinnen und Kantonsärzte sowie die Mitarbeiterinnen und Mitarbeiter der kantonsärztlichen Dienste.
 
 <sup>2</sup> Die zugriffsberechtigten Personen können Daten im System «Meldungen» lesen, erfassen, mutieren und löschen.
@@ -1132,7 +1132,7 @@ Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG no
 
 ###### Art. 96 Datensicherheit
 
-Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 der Verordnung vom 14. Juni 1993[^32] zum Bundesgesetz über den Datenschutz.
+Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 der Verordnung vom 14. Juni 1993[^31] zum Bundesgesetz über den Datenschutz.
 
 ###### Art. 97 Protokollierung
 
@@ -1204,7 +1204,7 @@ Die Kantone überwachen die Einhaltung:
 
 <sup>1</sup> Die kantonalen und die eidgenössischen Vollzugsbehörden arbeiten im Rahmen ihrer Zuständigkeiten zusammen, insbesondere in den Bereichen der Vorbereitung, der Information, der Erkennung und Überwachung von Krankheiten, der Massnahmen im internationalen Personenverkehr und der internationalen Zusammenarbeit.
 
-<sup>2</sup> Bund und Kantone sorgen für die notwendigen organisatorischen Vorkehrungen, damit die internationalen Verpflichtungen der Schweiz nach den IGV[^33] erfüllt werden.
+<sup>2</sup> Bund und Kantone sorgen für die notwendigen organisatorischen Vorkehrungen, damit die internationalen Verpflichtungen der Schweiz nach den IGV[^32] erfüllt werden.
 
 ###### Art. 104 Berichterstattung
 
@@ -1243,15 +1243,15 @@ Das BAG arbeitet mit den zuständigen Behörden des Bundes und der Kantone zusam
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 20. November 2002[^34] über die Prävention der Creutzfeldt-Jakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
-- 2. Influenza-Pandemieverordnung vom 27. April 2005[^35];
-- 3. Verordnung vom 17. Juni 1974[^36] über den Grenzsanitätsdienst;
-- 4. Verordnung des EDI vom 9. Dezember 2005[^37] über grenzsanitätsdienstliche Massnahmen;
-- 5. Verordnung des EDI vom 15. Dezember 2003[^38] zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
-- 6. Verordnung vom 22. Dezember 1976[^39] über die kostenlosen Impfungen;
-- 7. Melde-Verordnung vom 13. Januar 1999[^40];
-- 8. Verordnung vom 2. Dezember 1985[^41] über Beiträge an die Bekämpfung von Krankheiten;
-- 9. Verordnung vom 17. Juni 1974[^42] über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
+- 1. Verordnung vom 20. November 2002[^33] über die Prävention der Creutzfeldt-Jakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
+- 2. Influenza-Pandemieverordnung vom 27. April 2005[^34];
+- 3. Verordnung vom 17. Juni 1974[^35] über den Grenzsanitätsdienst;
+- 4. Verordnung des EDI vom 9. Dezember 2005[^36] über grenzsanitätsdienstliche Massnahmen;
+- 5. Verordnung des EDI vom 15. Dezember 2003[^37] zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
+- 6. Verordnung vom 22. Dezember 1976[^38] über die kostenlosen Impfungen;
+- 7. Melde-Verordnung vom 13. Januar 1999[^39];
+- 8. Verordnung vom 2. Dezember 1985[^40] über Beiträge an die Bekämpfung von Krankheiten;
+- 9. Verordnung vom 17. Juni 1974[^41] über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
 
 ###### Art. 108 Übergangsbestimmungen
 
@@ -1283,7 +1283,7 @@ Anhang
     - 1. innerhalb der zugelassenen Indikation, oder
     - 2. vor der Zulassung des Arzneimittels, aber unter Anwendung der Empfehlungen der federführenden Fachgesellschaften und unter Berücksichtigung der epidemiologischen Daten zu den aktuellen besorgniserregenden Sars-CoV-2-Varianten («Variant of Concern», VOC).
 - 3.
-  Er übernimmt die Kosten nur, wenn die Arzneimittel durch folgende Leistungserbringer nach dem KVG[^43]:
+  Er übernimmt die Kosten nur, wenn die Arzneimittel durch folgende Leistungserbringer nach dem KVG[^42]:
   - a.
     verordnet werden:
     - 1. Ärztinnen und Ärzte,
@@ -1323,17 +1323,16 @@ Anhang
 [^27]: SR 0.818.61
 [^28]: SR 811.11
 [^29]: SR 510.911
-[^30]: Eingefügt durch Ziff. III der V vom 18. Nov. 2020, in Kraft vom 19. Nov. 2020 bis zum 30. Juni 2022 (AS 2020 4733).
-[^31]: SR 818.101.25
-[^32]: SR 235.11
-[^33]: SR 0.818.103
-[^34]: [AS 2002 3902]
-[^35]: [AS 2005 2137; 2007 2941; 2011 5227 Ziff. I 2.9]
-[^36]: [AS 1974 1102; 2003 4837]
-[^37]: [AS 2005 6643]
-[^38]: [AS 2003 4839; 2009 2805]
-[^39]: [AS 1976 2820]
-[^40]: [AS 1999 1092; 2001 3294 Ziff. II 12; 2003 4841; 2013 3041 Ziff. I 10]
-[^41]: [AS 1985 1997; 2006 4705 Ziff. II 83]
-[^42]: [AS 1974 1105; 1991 370 Anhang Ziff. 12; 2007 1469 Anhang 4 Ziff. 48]
-[^43]: SR 832.10
+[^30]: Eingefügt durch Ziff. III der V vom 18. Nov. 2020 (AS 2020 4733). Aufgehoben durch Art. 6 der V vom 30. März 2022 über die Einstellung des Proximity-Tracing-Systems für das Coronavirus Sars-CoV-2 und des Systems zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen, mit Wirkung seit 1. April 2022 (AS 2022 207).
+[^31]: SR 235.11
+[^32]: SR 0.818.103
+[^33]: [AS 2002 3902]
+[^34]: [AS 2005 2137; 2007 2941; 2011 5227 Ziff. I 2.9]
+[^35]: [AS 1974 1102; 2003 4837]
+[^36]: [AS 2005 6643]
+[^37]: [AS 2003 4839; 2009 2805]
+[^38]: [AS 1976 2820]
+[^39]: [AS 1999 1092; 2001 3294 Ziff. II 12; 2003 4841; 2013 3041 Ziff. I 10]
+[^40]: [AS 1985 1997; 2006 4705 Ziff. II 83]
+[^41]: [AS 1974 1105; 1991 370 Anhang Ziff. 12; 2007 1469 Anhang 4 Ziff. 48]
+[^42]: SR 832.10
