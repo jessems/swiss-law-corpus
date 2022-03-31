@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "210.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211759/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/254991/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13074"
 format: "pdf"
 ---
@@ -13,25 +13,14 @@ format: "pdf"
 Gesetz
 betreffend die Einführung des Schweizerischen
 Zivilgesetzbuches
-vom 30. April 1911 (Stand 1. Januar 2022)
+(EG ZGB)
+vom 30. April 1911 (Stand 1. April 2022)
 Die Landsgemeinde des Kantons Unterwalden ob dem Wald,
 in Vollziehung von Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches1),
 erlässt folgendes Gesetz:
 1. Allgemeiner Teil
 1.1. Allgemeine Bestimmungen
-Art. 1 *
-
-…
-
-Art. 2 *
-
-…
-
-Art. 3 *
-
-…
-
-Art. 4 *
+Art. 1–4 *
 
 …
 
@@ -43,14 +32,6 @@ Einwohnergemeinderat
 
 Behörde im Sinne dieses Gesetzes und des Zivilgesetzbuches ist der
 Einwohnergemeinderat, soweit nicht etwas anderes bestimmt ist.
-
-1)
-
-SR 210
-
-OGS 1922, 6
-
-210.1
 Art. 6
 
 Weiterzug an den Regierungsrat
@@ -61,42 +42,14 @@ Die Entscheidungen des Einwohnergemeinderates können innert 20 Tagen seit Zuste
 2
 
 Für die Fristberechnung gelten die betreffenden Vorschriften der Zivilprozessordnung.
-Art. 7 *
+Art. 7–15 * …
+1)
 
-…
+SR 210
 
-Art. 8 *
+OGS 1922, 6
 
-…
-
-Art. 9 *
-
-…
-
-Art. 10 *
-
-…
-
-Art. 11 *
-
-…
-
-Art. 12 *
-
-…
-
-Art. 13 *
-
-…
-
-Art. 14 *
-
-…
-
-Art. 15 *
-
-…
-
+210.1
 Art. 16
 
 Veröffentlichungen
@@ -109,9 +62,6 @@ Amtsblatt des Kantons Unterwalden ob dem Wald und im schweizerischen Handelsamts
 
 Die Behörde, welche die Veröffentlichung erlässt, bestimmt zugleich, ob
 dieselbe auch noch in andern Blättern zu erfolgen hat.
-2
-
-210.1
 Art. 17
 
 Gebühren
@@ -139,6 +89,14 @@ Veröffentlichung und Entscheid
 
 Das Kantonsgerichtspräsidium erlässt die notwendigen Veröffentlichungen und fällt den Entscheid. Dem Gesuchsteller ist hievon schriftlich Mitteilung zu machen. Wird die Verschollenheitserklärung oder die Feststellung des Todes ausgesprochen, so wird gleichzeitig der Beginn ihrer
 Wirksamkeit festgesetzt. Es erfolgt alsdann die Veröffentlichung des Entscheides und die Mitteilung an das Zivilstandsamt. *
+
+2)
+
+2
+
+Art. 249 Bst. a Ziff. 2 ZPO (SR 272), ferner Art. 308 ZPO
+
+210.1
 Art. 20
 
 Verschollenheit und Eheauflösung
@@ -157,12 +115,6 @@ Zivilstandswesen
 Das Zivilstandswesen, die Anstellung und Besoldung der Angestellten
 und deren Beaufsichtigung wird durch eine kantonsrätliche Verordnung
 geregelt. *
-2)
-
-Art. 249 Bst. a Ziff. 2 ZPO (SR 272), ferner Art. 308 ZPO
-3
-
-210.1
 Art. 22
 
 Haftbarkeit
@@ -185,7 +137,7 @@ Findelkind
 
 1
 
-Wer ein Kind von unbekannter Abkunft findet (46), hat den Einwohner gemeindepräsidenten des Fundortes sofort zu benachrichtigen.
+Wer ein Kind von unbekannter Abkunft findet (46), hat den Einwohnergemeindepräsidenten des Fundortes sofort zu benachrichtigen.
 2.1.2. Juristische Personen
 Art. 25
 
@@ -196,29 +148,190 @@ Juristische Personen
 Juristische Persönlichkeit erlangen gemäss Art. 59 des Zivilgesetzbuches:
 1.
 die Einwohner-, Bürger- und Kirchgemeinden;
+1a. * die Zweckverbände;
 2.
 die Klöster und die kirchlichen Anstalten;
 3.
 die Korporationen und Teilsamen, soweit sie ein Statutarrecht besitzen;
+
+3
+
+210.1
 4.
+
 die Wuhrgenossenschaften und Genossenschaften gemäss Art. 114
 des vorliegenden Gesetzes. Diese erlangen die Eigenschaft der juristischen Persönlichkeit durch den Erlass eines Reglementes abseite des Kantonsrates, beziehungsweise durch die regierungsrätliche
 Genehmigung eines von der Genossenschaft erlassenen Reglementes.
+
 2
 
 Schon bestehende Genossenschaften letzterer Art können sich den Bestimmungen dieses Gesetzes unterstellen, wenn sie die Genehmigung ihrer Statuten durch den Regierungsrat einholen.
 Art. 26
-1
 
 Vereine
 
+1
+
 Zur Klage auf Auflösung eines Vereines (78) ist der Regierungsrat zuständig.
+Art. 26a *
+
+Zweckverbände
+
+1
+
+Die Gemeinden können zur gemeinsamen Erfüllung einer oder mehrerer
+öffentlicher Aufgaben Zweckverbände gründen.
+2
+
+Zweckverbände sind Körperschaften des kantonalen öffentlichen
+Rechts. Mitglieder sind die beigetretenen Gemeinden.
+3
+
+Die Statuten, die anderen rechtsetzenden Erlasse und die gestützt darauf gefassten Beschlüsse des Zweckverbands gehen dem Recht und den
+Beschlüssen der Verbandsgemeinden vor.
+4
+
+Die rechtsetzenden Erlasse des Zweckverbands unterliegen der Genehmigung durch den Regierungsrat.
+Art. 26b *
+1
+
+Organe
+
+Der Zweckverband verfügt über mindestens folgende Organe:
+1.
+die Stimmberechtigten der Verbandsgemeinden;
+2.
+die Delegiertenversammlung, bestehend aus mindestens einer delegierten Person pro Verbandsgemeinde (Gemeindevertretung); die
+Delegiertenversammlung tagt öffentlich;
+3.
+den Vorstand, bestehend aus mindestens drei Personen; diese dürfen nicht der Delegiertenversammlung angehören;
+4.
+das Rechnungsprüfungsorgan.
+
 4
 
 210.1
+2
+
+Die Stimmberechtigten der Verbandsgemeinden beschliessen mindestens über:
+1.
+den Beitritt, den Austritt und die Auflösung;
+2.
+die Statutenänderungen betreffend den Verbandszweck und die
+übertragenen Aufgaben;
+3.
+die Ermächtigung der Delegiertenversammlung, Rechtssätze zu erlassen;
+4.
+die Befugnis des Vorstands, Entscheide der Verwaltungsrechtspflege zu erlassen.
+Art. 26c *
+
+Statuten
+
+1
+
+Die Statuten enthalten mindestens Bestimmungen über:
+1.
+den Namen und den Sitz;
+2.
+den Zweck und die übertragenen Aufgaben;
+3.
+die Organe (Zusammensetzung und wichtigste Zuständigkeiten);
+4.
+das Stimmrecht der Gemeindevertretungen in der Delegiertenversammlung;
+5.
+die wichtigen Beschlüsse, die Einstimmigkeit erfordern;
+6.
+die Finanzierung, den Finanzhaushalt, den Kostenverteiler;
+7.
+die Änderung der Statuten;
+8.
+den Austritt und die vermögensrechtlichen Folgen;
+9.
+die Auflösung und die Liquidation.
+2
+
+Die Statuten enthalten gegebenenfalls Bestimmungen über:
+1.
+die Ermächtigung der Delegiertenversammlung, Rechtssätze zu erlassen;
+2.
+die Befugnis des Vorstands, Entscheide der Verwaltungsrechtspflege zu erlassen.
+3
+
+Enthalten die Statuten keine Regelung, sind die Artikel 60 ff. des
+Schweizerischen Zivilgesetzbuches über den Verein als kantonales öffentliches Recht subsidiär anwendbar.
+
+5
+
+210.1
+Art. 26d *
+
+Wichtige Beschlüsse
+
+1
+
+Folgende Beschlüsse bedürfen der Einstimmigkeit der Delegiertenversammlung und soweit zuständig der Zustimmung der Stimmberechtigten
+aller Verbandsgemeinden:
+1.
+die Statutenänderungen betreffend den Verbandszweck und die
+übertragenen Aufgaben;
+2.
+die Statutenänderungen betreffend:
+a.
+die Finanzierung, den Finanzhaushalt und den Kostenverteiler;
+b.
+die Auflösung und die Liquidation;
+c.
+den Austritt und die vermögensrechtlichen Folgen;
+d.
+die Haftung.
+Art. 26e *
+
+Gründung
+
+1
+
+Die Statuten treten nach Ablauf eines Monats in Kraft, nachdem die
+Stimmberechtigten der Verbandsgemeinden über den Beitritt entschieden
+haben und die Genehmigung der Statuten durch den Regierungsrat erfolgt ist.
+2
+
+Mit Inkrafttreten der Statuten erhält der Zweckverband Rechtspersönlichkeit.
+3
+
+Mit Erlangen der Rechtspersönlichkeit gewährleisten die Verbandsgemeinden die Liquidität des Zweckverbands, allenfalls durch Vorschusszahlungen nach den mutmasslich zu erwartenden Kosten.
+Art. 26f *
+
+Rechtsmittel
+
+1
+
+Gegen die Entscheide des Vorstands oder des Gemeinderats kann binnen zwanzig Tagen beim Regierungsrat Beschwerde eingereicht werden.
+2
+
+Die Statuten können vorsehen, dass die Entscheide des Vorstands zuerst mit Beschwerde beim zuständigen Gemeinderat anzufechten sind.
+Art. 26g *
+
+Haftung
+
+1
+
+Für die Verbindlichkeiten des Zweckverbands haftet in erster Linie das
+Verbandsvermögen. Bietet dieses keine ausreichende Deckung, haften
+die Verbandsgemeinden solidarisch.
+2
+
+Die Verbandsgemeinden haften unter sich anteilsmässig nach ihrer
+Stimmkraft im Zweckverband, sofern die Statuten nichts anderes bestimmen.
+6
+
+210.1
+3
+
+Im Übrigen gilt das Haftungsgesetz3). Vorbehalten bleiben besondere
+gesetzliche Bestimmungen des eidgenössischen und kantonalen Rechts.
 Art. 27
 
-Stiftungen, Aufsichtsbehörde3)
+Stiftungen, Aufsichtsbehörde4)
 
 1
 
@@ -252,19 +365,22 @@ und des Zwecks. *
 2
 
 Handelt es sich um kirchliche Stiftungen, so ist die Zustimmung der zuständigen kirchlichen Behörde erforderlich.
+
+3)
+4)
+
+GDB 130.3
+Teilweise überholt durch Art. 1 der V über die berufliche Vorsorge vom 28. Juni
+1984 (GDB 856.11)
+7
+
+210.1
 2.2. Familienrecht
 2.2.1. Eherecht und eheliches Güterrecht
 Art. 30 *
 
-3)
-
 …
 
-Teilweise überholt durch Art. 1 der V über die berufliche Vorsorge vom 28. Juni
-1984 (GDB 856.11)
-5
-
-210.1
 Art. 31 *
 
 Ungültigkeitsklage
@@ -273,34 +389,7 @@ Ungültigkeitsklage
 
 Zuständig für die Erhebung der Ungültigkeitsklage (106) ist der
 Einwohnergemeinderat am Wohnsitz der Ehegatten.
-Art. 32 *
-
-…
-
-Art. 33 *
-
-…
-
-Art. 34 *
-
-…
-
-Art. 35 *
-
-…
-
-Art. 36 *
-
-…
-
-Art. 37 *
-
-…
-
-Art. 38 *
-
-…
-
+Art. 32–38 * …
 Art. 39
 
 Güterrechtsregisterführer
@@ -310,29 +399,7 @@ Güterrechtsregisterführer
 Das Güterrechtsregister wird vom Handelsregisterführer oder im Falle
 von Verhinderung oder Ausstand von seinem Stellvertreter verwaltet.
 2.2.2. Verwandtschaft
-Art. 40 *
-
-…
-
-Art. 41 *
-
-…
-
-Art. 42 *
-
-…
-
-Art. 43 *
-
-…
-
-6
-
-210.1
-Art. 44 *
-
-…
-
+Art. 40–44 * …
 Art. 45
 
 Anfechtung der Kindesanerkennung
@@ -342,58 +409,18 @@ Anfechtung der Kindesanerkennung
 Zuständige Behörde, um die Anerkennung eines ausserehelichen Kindes anzufechten (Art. 259 Abs. 2 und 260a), ist der Bürgergemeinderat
 der Heimatgemeinde des Vaters. Demselben ist vom Zivilstandsbeamten
 von der erfolgten Anerkennung Mitteilung zu machen. *
-Art. 46 *
-
-…
-
-Art. 47 *
-
-…
-
-Art. 48 *
-
-…
-
-Art. 49 *
-
-…
-
-Art. 50 *
-
-…
-
-Art. 51 *
-
-…
-
-Art. 52 *
-
-…
-
-Art. 53 *
-
-…
-
-Art. 54 *
-
-…
-
-Art. 55 *
-
-…
-
-7
-
-210.1
+Art. 46–55 * …
 2.2.3. Kindes- und Erwachsenenschutz *
 Art. 56 *
+1
 
 Kindes- und Erwachsenenschutzbehörde
 
-1
-
 Die Kindes- und Erwachsenenschutzbehörde ist die Fachbehörde im
 Sinne des Bundesrechts (440). Sie ist für den ganzen Kanton zuständig. *
+8
+
+210.1
 Art. 57 *
 
 …
@@ -404,7 +431,11 @@ Mandatsführung
 
 1
 
-Die Mandatsführung ist Sache der Einwohnergemeinden.
+Die Mandatsführung durch berufsmässige Beistände ist Sache der
+Einwohnergemeinden. Mehrere Einwohnergemeinden können die Mandatsführung in einer zentralen Organisation zusammenlegen. *
+1a
+
+Die Mandatsführung durch private Beistände ist Sache des Kantons. *
 
 2
 
@@ -434,21 +465,14 @@ Das Verwaltungsgericht ist die gerichtliche Beschwerdeinstanz (450).
 2
 
 Das zuständige Gericht im Bereich der fürsorgerischen Unterbringung
-(439) wird durch das Gerichtsorganisationsgesetz 4) bestimmt.
+(439) wird durch das Gerichtsorganisationsgesetz5) bestimmt.
 Art. 61 *
-1
 
 Ambulante Massnahmen
 
+1
+
 Die Kindes- und Erwachsenenschutzbehörde kann ambulante Massnahmen anordnen (437).
-
-4)
-
-8
-
-GDB 134.1
-
-210.1
 Art. 62 *
 
 Fürsorgerische Unterbringung
@@ -457,6 +481,12 @@ Fürsorgerische Unterbringung
 
 Die Kindes- und Erwachsenenschutzbehörde ist für die Anordnung der
 Unterbringung und die Entlassung zuständig, soweit diese nicht der Einrichtung übertragen wurde (428). Durch Verordnung kann die Zuständigkeit zur Anordnung der Unterbringung auf bestimmte Ärzte erweitert werden (429).
+5)
+
+GDB 134.1
+9
+
+210.1
 Art. 63 *
 
 Nachbetreuung
@@ -487,8 +517,38 @@ Verantwortlichkeit
 
 1
 
-Haftet der Kanton (454) für eine Schadenverursachung durch eine Behörde, eine Kommission oder einen Angestellten eines anderen Gemeinwesens, ersetzt ihm dieses alle hierfür geleisteten Zahlungen. Im Übrigen
-gilt für den Rückgriff des Kantons und des Gemeinwesens das Haftungsgesetz5).
+Der Kanton haftet für den Schaden, der einer Person im Rahmen der
+behördlichen Massnahmen des Kindes- und Erwachsenenschutzes durch
+widerrechtliches Handeln oder Unterlassen entstanden ist (454). *
+2
+
+Ist der Schaden durch ein Behörden- oder Kommissionsmitglied oder
+einen Angestellten des Kantons oder einen privaten Beistand verursacht
+worden, so steht dem Kanton der Rückgriff auf die verantwortliche Person
+nach Art. 14 und 15 des Haftungsgesetzes6) zu. *
+3
+
+Ist der Schaden durch ein Behörden- oder Kommissionsmitglied oder eine angestellte, beauftragte oder sonst wie zugezogene Person der
+Einwohnergemeinde verursacht worden, so kann der Kanton Rückgriff auf
+die betreffende Einwohnergemeinde nehmen. In diesem Fall ersetzt die
+Einwohnergemeinde dem Kanton alle geleisteten Zahlungen. Der
+Einwohnergemeinde steht der Rückgriff auf die verantwortliche Person
+nach Art. 14 und 15 des Haftungsgesetzes zu. *
+4
+
+Hat der Kanton oder die Einwohnergemeinde anstelle eines Privaten,
+der als Hilfsperson beigezogen oder dem die Besorgung eines Geschäfts
+übertragen wurde, für Schaden Ersatz leisten müssen, steht dem Kanton
+oder der Einwohnergemeinde gegen den Privaten in gleichem Umfang ein
+Ersatzanspruch zu. *
+
+6)
+
+10
+
+GDB 130.3
+
+210.1
 Art. 67 *
 
 Verordnung des Kantonsrats
@@ -497,24 +557,7 @@ Verordnung des Kantonsrats
 
 Der Kantonsrat regelt das Nähere durch Verordnung, insbesondere die
 Organisation, die Zuständigkeiten, die ambulanten Massnahmen, die fürsorgerische Unterbringung, die Nachbetreuung, das Verfahren, die Abgeltung der Behördenorganisation sowie die Kosten im Kindes- und Erwachsenenschutz.
-5)
-
-GDB 130.3
-9
-
-210.1
-Art. 68 *
-
-…
-
-Art. 69 *
-
-…
-
-Art. 70 *
-
-…
-
+Art. 68–70 * …
 2.2.4. Jugendschutz
 Art. 71 *
 
@@ -524,14 +567,14 @@ Art. 71 *
 2.3.1. Erben
 Art. 72
 
-Rente6)
+Rente7)
 
 1
 
 Die Rente, welche der überlebende Ehegatte statt der Nutzniessung jederzeit verlangen kann (463), wird vom Kantonsgerichtspräsidenten festgesetzt.
 Art. 73
 
-Sicherung der Miterben7)
+Sicherung der Miterben8)
 
 1
 
@@ -539,8 +582,19 @@ Die Sicherheitsleistung durch den überlebenden Ehegatten gegenüber
 den Miterben (464) wird im Streitfall durch den Kantonsgerichtspräsidenten festgesetzt.
 Art. 74 *
 
+7)
+
+8)
+
 …
 
+Überholt durch Aufhebung von Art. 463 und 464a ZGB im neuen Ehe- und Erbrecht,
+BG vom 5. Oktober 1984 (AS 1986 I, 122)
+Überholt durch Aufhebung von Art. 463 und 464a ZGB im neuen Ehe- und Erbrecht,
+BG vom 5. Oktober 1984 (AS 1986 I, 122)
+11
+
+210.1
 Art. 75
 
 Inventar
@@ -550,18 +604,6 @@ Inventar
 Die Anordnung einer Inventaraufnahme im Falle der Einsetzung eines
 Nacherben, sowie die allfällige Erbschaftsverwaltung (490) wird durch den
 Einwohnergemeinderat am Wohnsitz des Erblassers verfügt.
-6)
-
-7)
-
-10
-
-Überholt durch Aufhebung von Art. 463 und 464a ZGB im neuen Ehe- und Erbrecht,
-BG vom 5. Oktober 1984 (AS 1986 I, 122)
-Überholt durch Aufhebung von Art. 463 und 464a ZGB im neuen Ehe- und Erbrecht,
-BG vom 5. Oktober 1984 (AS 1986 I, 122)
-
-210.1
 Art. 76 *
 
 Letztwillige Verfügungen, Aufbewahrung
@@ -598,13 +640,16 @@ Verschollenheitserklärung bei Erbfällen
 Die zuständige Behörde für das Begehren auf Erlass einer Verschollenheitserklärung (550) ist der Bürgergemeinderat der Heimatgemeinde des
 Verschollenen oder diejenige Behörde, welche die Erbschaft verwaltet.
 Art. 80
+1
 
 Sicherung der Erbschaft
 
-1
-
 Die zur Sicherung der Erbschaft notwendigen Massnahmen (551) werden vom Einwohnergemeinderat oder in dringenden Fällen vom
 Einwohnergemeindepräsidenten getroffen.
+
+12
+
+210.1
 Art. 81
 
 Siegelung
@@ -616,10 +661,6 @@ Die Erbschaft ist ohne Verzug unter Siegel zu legen (552), wenn:
 einer der Erben die Siegelung ausdrücklich verlangt;
 2.
 ein Inventar aufzunehmen ist.
-
-11
-
-210.1
 Art. 82
 
 Beamte für die Siegelung
@@ -658,6 +699,10 @@ dem Einwohnergemeindepräsidenten zuhanden des Gemeinderates einzuhändigen.
 Letzterer entscheidet über die Zuweisung der Erbschaft an die Erben
 oder die Einsetzung einer Erbschaftsverwaltung, nachdem die Urkunden
 (558) von ihm eröffnet worden sind.
+
+13
+
+210.1
 Art. 86
 
 Bescheinigung über Erbberechtigung
@@ -667,15 +712,13 @@ Bescheinigung über Erbberechtigung
 Die Bescheinigung über Erbberechtigung (559) wird vom Gemeindeschreiber oder dem Einwohnergemeindepräsidenten auf Anordnung des
 Gemeinderates ausgestellt.
 Art. 87
-1
 
 Ausschlagung einer Erbschaft
 
+1
+
 Die Ausschlagung (570) einer Erbschaft ist dem Einwohnergemeindepräsidenten am Wohnort des Erblassers zuhanden des Gemeinderates
 zu erklären.
-12
-
-210.1
 Art. 88
 
 Kenntnisgabe
@@ -708,6 +751,10 @@ Ist die Auflagefrist (584) abgelaufen, stellt das Konkursamt das öffentliche In
 5
 
 Über das Begehren um Fristverlängerung entscheidet das Kantonsgerichtspräsidium (587). *
+
+14
+
+210.1
 6
 
 Gegen Entscheide des Kantonsgerichtspräsidiums kann innert zehn Tagen seit Zustellung Beschwerde beim Obergericht erhoben werden. *
@@ -725,10 +772,6 @@ Erbengemeinschaft
 1
 
 Die Bestellung eines Vertreters auf Begehren eines Erben bei einer Erbengemeinschaft (602) erfolgt durch den Einwohnergemeinderat.
-
-13
-
-210.1
 Art. 92
 
 Verschiebung der Teilung, vorsorgliche Massnahmen
@@ -762,6 +805,10 @@ Rekurs begründet erscheint.
 2
 
 Gegen diesen neuen Entscheid ist der Rekurs an den Regierungsrat zulässig.
+
+15
+
+210.1
 Art. 95
 
 Versteigerung
@@ -777,15 +824,7 @@ Grundstücke
 1
 
 Können sich die Erben über den Anrechnungswert eines Grundstückes
-nicht einigen, so wird er durch die kantonale Steuerverwaltung 8) festgestellt (618). *
-
-8)
-
-14
-
-Art. 4 Bst. d Schätzungs- und Grundpfandgesetz (GDB 213.7)
-
-210.1
+nicht einigen, so wird er durch die kantonale Steuerverwaltung 9) festgestellt (618). *
 Art. 97
 
 Gewerbe
@@ -803,7 +842,7 @@ Erbrecht des Gemeinwesens
 1
 
 Erbschaften, welche mangels gesetzlicher Erben oder letztwilliger Verfügung an den Staat fallen würden, werden zur einen Hälfte dem kantonalen Irrenfonds und dem Baufonds der kantonalen Krankenheilanstalt und
-zur andern Hälfte dem Schulfonds der Gemeinde, in welcher die Erb schaft gefallen ist, zugewiesen.
+zur andern Hälfte dem Schulfonds der Gemeinde, in welcher die Erbschaft gefallen ist, zugewiesen.
 Art. 99
 
 Kündigung einer Gemeinderschaft
@@ -814,9 +853,15 @@ Als landesüblicher Termin (338 und 622) bei Kündigung einer Gemeinderschaft gi
 2.4. Sachenrecht
 2.4.1. Eigentum
 Art. 100 *
+9)
+
+16
 
 …
 
+Art. 4 Bst. d Schätzungs- und Grundpfandgesetz (GDB 213.7)
+
+210.1
 Art. 101
 
 Marchbereinigung
@@ -831,10 +876,6 @@ verlängern. Der Kantonsrat erlässt eine bezügliche Vermarchungsinstruktion.
 Verweigert ein Grundeigentümer seine Mitwirkung bei der Bereinigung
 von Grenzzeichen, so werden vom Kantonsgerichtspräsidenten auf Gesuch des oder der Beteiligten die notwendigen Massnahmen getroffen
 (669).
-
-15
-
-210.1
 Art. 102
 
 Bäume in oder an Hägen
@@ -868,6 +909,9 @@ Art. 105 *
 
 …
 
+17
+
+210.1
 Art. 106
 
 Hagpflicht der Anstösser
@@ -880,16 +924,13 @@ hagpflichtig, sofern eine Einfriedung überhaupt notwendig ist und Vertrag
 und Herkommen nicht etwas anderes bestimmen.
 2.4.3. Pflanzungen
 Art. 107
-1
 
 Bäume und Sträucher
 
+1
+
 Das Kappen von Obstbäumen ist dem Eigentümer des anstossenden
 Grundstückes untersagt. Er hat Anspruch auf den Anries (688).
-
-16
-
-210.1
 2
 
 Nussbäume und nicht fruchttragende Hochstämme dürfen nur in einer
@@ -920,6 +961,10 @@ Neupflanzung wieder die Regel ein.
 Überragende Äste und Wurzeln von anstossendem Wald oder Waldbäumen dürfen, wenn sie das Eigentum schädigen und auf Beschwerde hin
 binnen angemessener Frist nicht beseitigt werden, nur unter Aufsicht und
 Leitung des bezüglichen Revierförsters gekappt und das Material beeignet werden.
+
+18
+
+210.1
 4
 
 Ohne Vorwissen des Forstpersonals erfolgte Aufastungen ziehen Bestrafung des anstossenden Grundeigentümers nach sich.
@@ -937,9 +982,6 @@ vom nachbarlichen Grundstück entfernt bleiben.
 
 Von dieser Bestimmung kann der Regierungsrat Ausnahmen gestatten.
 
-17
-
-210.1
 2.4.4. Grunddienstbarkeiten
 Art. 110
 
@@ -960,7 +1002,7 @@ Vieh und Räderfuhrwerke entsprechende Anwendung.
 4
 
 Neue Wege dieser Art sollen übrigens nur dann bewilligt werden, wenn
-der Gesuchsteller auf andere Weise sich nicht oder nur allzuschwierig be helfen kann.
+der Gesuchsteller auf andere Weise sich nicht oder nur allzuschwierig behelfen kann.
 5
 
 Wenn solche früher wegen Nichtgebrauch eingegangene Wege wieder
@@ -977,18 +1019,18 @@ Sicherstellung
 Der Kantonsgerichtspräsident entscheidet über die Gesuche um Sicherstellung durch den Nutzniesser (760, 775), ordnet nötigenfalls die Beistandschaft an (762) und trifft die nötigen Vorkehrungen, wenn sich
 Eigentümer und Nutzniesser über die sofort zu ergreifenden Massnahmen
 nicht einigen können (773).
+19
+
+210.1
 Art. 112 *
-1
 
 Inventar
+
+1
 
 Das Inventar, welches vom Nutzniesser oder Eigentümer verlangt wird
 (763), wird vom Notar aufgenommen, welcher auch die Urkunde hierüber
 ausstellt.
-
-18
-
-210.1
 Art. 113
 
 Feuerversicherung
@@ -1031,6 +1073,9 @@ den vorläufigen Perimeterkreis, die Statuten, den Plan und den Kostenvoranschla
 Der Regierungsrat kann diese Aufgabe auf Ersuchen der beteiligten
 Grundeigentümer gegen entsprechende Entschädigung der kantonalen
 Verwaltung übertragen.
+20
+
+210.1
 Art. 116
 
 Statuten
@@ -1042,13 +1087,8 @@ Die Statuten müssen enthalten:
 Bestimmungen über Leitung und Ausführung des Unternehmens;
 2.
 Bezeichnung und Umschreibung der beteiligten Grundstücke;
-19
-
-210.1
 3.
-
 Bestimmungen über Deckung der Erstellungs- und Unterhaltungskosten.
-
 Art. 117
 
 Plan und Kostenvoranschlag
@@ -1087,9 +1127,8 @@ und gesicherten Ausführung vorliegen und die Kosten des Unternehmens
 mit dessen Nutzen im Einklange stehen.
 4
 
-Der Regierungsrat erledigt die eingelangten Einsprachen. Sofern dieselben zivilrechtlicher Natur sind, verweist er die Einsprecher auf den Zivil rechtsweg.
-
-20
+Der Regierungsrat erledigt die eingelangten Einsprachen. Sofern dieselben zivilrechtlicher Natur sind, verweist er die Einsprecher auf den Zivilrechtsweg.
+21
 
 210.1
 Art. 120 *
@@ -1128,15 +1167,14 @@ durch die Flurkommission rechtzeitig öffentlich bekannt zu machen.
 
 Wenn sich im Verlaufe der Ausführung des Unternehmens Veränderungen oder Ergänzungen als notwendig herausstellen, so wird sie der Regierungsrat nach Anhörung der Beteiligten anordnen.
 Art. 123
+1
 
 Neueinteilung der Grundstücke
-
-1
 
 Bei der neuen Einteilung der Grundstücke soll jeder Eigentümer, soweit
 tunlich, für den Wert der abgetretenen Grundstücke den Ersatz in Grundstücken in möglichst gleicher Lage und von annähernd gleicher Bodengüte und Ertragsfähigkeit erhalten. Auf eine zweckmässige Güterzusammenlegung soll in jedem Falle Rücksicht genommen werden.
 
-21
+22
 
 210.1
 Art. 124
@@ -1180,18 +1218,17 @@ Kanalisation
 
 1
 
-Bei der Durchführung einer Kanalisation durch eine Gruppe von Häusern oder Liegenschaften9) finden Art. 114 bis 126 des vorliegenden Gesetzes entsprechende Anwendung.
+Bei der Durchführung einer Kanalisation durch eine Gruppe von Häusern oder Liegenschaften10) finden Art. 114 bis 126 des vorliegenden Gesetzes entsprechende Anwendung.
 2
 
 Bei der Lastenverteilung ist sowohl auf den Wert des Grundbesitzes, als
 auch auf gewerbliche Einrichtungen, welche aus der Kanalisation in besonderem Masse Vorteil ziehen, Rücksicht zu nehmen und überhaupt
 sind hiebei alle in Betracht fallenden Verhältnisse zu würdigen.
 
-9)
-
-22
+10)
 
 Korrektur eines redaktionellen Fehlers: Es muss Liegenschaften heissen, nicht Liegenschaftsbesitzer
+23
 
 210.1
 2.4.7. Quellen, Bäche, Flüsse, Wasserrechte
@@ -1236,13 +1273,13 @@ Betreten von Wald, Weide- und Wiesland
 
 1
 
-Das Betreten von Wald, Weide- und Wiesland zum Zwecke der Aus übung von Jagd und Fischerei ist gestattet (699). Der verursachte Schaden ist zu ersetzen.
+Das Betreten von Wald, Weide- und Wiesland zum Zwecke der Ausübung von Jagd und Fischerei ist gestattet (699). Der verursachte Schaden ist zu ersetzen.
 2
 
 Wiesland an Privatgewässern darf zur Ausübung der Fischerei nur mit
 Bewilligung des Grundeigentümers betreten werden.
 
-23
+24
 
 210.1
 2.4.9. Heimatschutz
@@ -1287,9 +1324,9 @@ Bei Enteignung von Wasserkräften kann, wo die besondern Umstände
 dies als angezeigt erscheinen lassen, die Entschädigung ganz oder teilweise durch Zuweisung von elektrischer Kraft geleistet werden.
 Art. 135 *
 
-24
-
 …
+
+25
 
 210.1
 Art. 136
@@ -1301,7 +1338,7 @@ Anbringen von Bezeichnungstafeln
 Die Gemeinde- und Ortsgemeindebehörden sind berechtigt, auf Privatgrundstücken oder an Privatbauten Tafeln mit Strassennamen, Höhenbezeichnungen, Vermessungs-Versicherungspunkte, Angaben betreffend
 Wasser- und Lichtleitungen, sowie öffentliche Beleuchtungsvorrichtungen
 und dgl. anzubringen, ohne dass dafür Entschädigung verlangt werden
-kann. Billige Wünsche der betreffenden Eigentümer über die Art und Wei se der Anbringung derartiger Einrichtungen sind tunlichst zu berücksichtigen. In Streitfällen entscheidet der Regierungsrat.
+kann. Billige Wünsche der betreffenden Eigentümer über die Art und Weise der Anbringung derartiger Einrichtungen sind tunlichst zu berücksichtigen. In Streitfällen entscheidet der Regierungsrat.
 Art. 137
 
 Befugnisse der Gemeinden betreffend Bauten, Strassen,
@@ -1334,15 +1371,11 @@ Art. 127 dieses Gesetzes enthaltenen Grundsätze.
 
 Die auf Grundlage dieses Artikels erlassenen Vorschriften unterliegen
 der Genehmigung des Regierungsrates.
-Art. 138 *
+Art. 138–139 *
+
+26
 
 …
-
-Art. 139 *
-
-…
-
-25
 
 210.1
 Art. 140
@@ -1355,97 +1388,14 @@ Wird bei der Wiederherstellung abgetragener oder abgebrannter Gebäude in Dörfe
 Die Entschädigung kann auch durch Überlassung von hinter dem Grundstück gelegenem Land geleistet werden.
 2.5. Grundpfandrecht: Zinsfuss, Schatzung, Belastungsgrenze und
 Kündigung
-Art. 141 *
-
-…
-
-Art. 142 *
-
-…
-
-Art. 143 *
-
-…
-
-Art. 144 *
-
-…
-
-Art. 145 *
-
-…
-
-Art. 146 *
-
-…
-
-Art. 147 *
-
-…
-
-Art. 148 *
-
-…
-
-Art. 149 *
-
-…
-
-Art. 150 *
-
-…
-
-Art. 151 *
-
-…
-
-26
-
-210.1
-Art. 152 *
-
-…
-
-Art. 153 *
-
-…
-
-Art. 154 *
-
-…
-
-Art. 155 *
-
-…
-
-Art. 156 *
-
-…
-
-Art. 157 *
-
-…
-
-Art. 158 *
-
-…
-
-Art. 159 *
-
-…
-
-Art. 160 *
-
-…
-
-Art. 161 *
+Art. 141–161 *
 
 …
 
 2.6. Fahrnispfand
 Art. 162
 
-Viehverpfändung10)
+Viehverpfändung11)
 
 1
 
@@ -1459,42 +1409,22 @@ Abschliessung solcher Geschäfte wird durch den Regierungsrat erteilt.
 
 Wird verpfändetes Vieh aus der Gemeinde, in deren Protokoll es verschrieben ist, in eine andere Gemeinde gebracht, so ist dem Betreibungsbeamten der letzteren Gemeinde durch denjenigen der erstern hievon
 Kenntnis zu geben.
-10)
-
-Vgl. V betreffend die Viehverpfändung vom 24. April 1918 (GDB 213.31)
-27
-
-210.1
 2.7. Grundbuchrecht
 2.7.1. Grundbuch
-Art. 163 *
+Art. 163–168 *
 
 …*
-
-Art. 164 *
-
-…
-
-Art. 165 *
-
-…
-
-Art. 166 *
-
-…
-
-Art. 167 *
-
-…
-
-Art. 168 *
-
-…
 
 Art. 168a * Grundbuchkreis Obwalden
 1
 
 Der Kanton Obwalden bildet einen einzigen Grundbuchkreis. In Engelberg besteht eine Aussenstelle.
+11)
+
+Vgl. V betreffend die Viehverpfändung vom 24. April 1918 (GDB 213.31)
+27
+
+210.1
 2
 
 Die Führung des Grundbuches obliegt dem Grundbuchamt.
@@ -1507,7 +1437,7 @@ Art. 168b * Grundbuchamt
 1
 
 Das Grundbuchamt ist eine kantonale Amtsstelle gemäss Art. 22 Abs. 1
-des Staatsverwaltungsgesetzes11).
+des Staatsverwaltungsgesetzes12).
 2
 
 Es führt das Grundbuch nach den Vorschriften des Bundesrechts und
@@ -1518,35 +1448,25 @@ b.
 Zerstückelung und Anzeige der Schuldübernahme (833 und 834);
 c.
 Änderungen im Pfandrechtsverhältnis (852 Abs. 2);
-11)
-
-28
-
-GDB 130.1
-
-210.1
 d.
-e.
-
-f.
-g.
-h.
-i.
-k.
-l.
-
 Ausstellung von Pfandtiteln (861);
+e.
 Entgegennahme von Zahlungen bei unbekanntem Wohnsitz des
 Gläubigers oder bei dessen Verlegung zum Nachteil des Schuldners
 (851 Abs. 2);
+f.
 Anmerkung von öffentlich-rechtlichen Eigentumsbeschränkungen
 (962);
+g.
 Bereinigung der Einschreibungen bei der Teilung und bei der Vereinigung von Grundstücken (974a und 974b);
+h.
 erleichterte Löschung zweifelsfrei bedeutungsloser Einträge (976);
+i.
 Löschung anderer Einträge (976a und 976b);
+k.
 Einführung des Grundbuches (Art. 38 ff. SchlT ZGB);
+l.
 Durchführung des öffentlichen Bereinigungsverfahrens (976c).
-
 3
 
 Das Grundbuchamt veröffentlicht im Amtsblatt, ausgenommen in der
@@ -1561,6 +1481,14 @@ Art. 168c * Regierungsrat
 
 Der Regierungsrat ist die Aufsichtsbehörde (949d Abs. 2, 953 Abs. 1
 und 956 Abs. 1). *
+
+12)
+
+28
+
+GDB 130.1
+
+210.1
 2
 
 Er veranlasst regelmässige Inspektionen, wobei er die unmittelbare Aufsicht über die Führung des Grundbuches einem Grundbuchinspektor
@@ -1571,17 +1499,8 @@ Art. 168d * Rechtsschutz
 Gegen eine vom Grundbuchamt erlassene Verfügung kann innert 30 Tagen beim Regierungsrat Beschwerde erhoben werden. Bei Rechtsverweigerung oder Rechtsverzögerung kann dagegen jederzeit Beschwerde geführt werden (956a und 956b).
 2
 
-Im Übrigen sind die Bestimmungen des Staatsverwaltungsgesetzes 12)
-und der Verwaltungsverfahrensverordnung13) anwendbar.
-
-12)
-13)
-
-GDB 130.1
-GDB 133.21
-29
-
-210.1
+Im Übrigen sind die Bestimmungen des Staatsverwaltungsgesetzes13)
+und der Verwaltungsverfahrensverordnung14) anwendbar.
 Art. 168e * Kantonsgerichtspräsidium
 1
 
@@ -1605,7 +1524,7 @@ für die Anfechtung der Löschung und die Verfügung auf Berichtigung
 (976b).
 2
 
-Im Übrigen sind die Zivilprozessordnung 14) und das Gerichtsorganisationsgesetz15) anwendbar.
+Im Übrigen sind die Zivilprozessordnung15) und das Gerichtsorganisationsgesetz16) anwendbar.
 Art. 168f *
 
 Aufnahme öffentlicher Grundstücke in das Grundbuch
@@ -1613,6 +1532,19 @@ Aufnahme öffentlicher Grundstücke in das Grundbuch
 1
 
 Die nicht im Privateigentum stehenden und die dem öffentlichen Gebrauche dienenden Grundstücke sind in das Grundbuch aufzunehmen.
+
+13)
+14)
+15)
+16)
+
+GDB 130.1
+GDB 133.21
+SR 272
+GDB 134.1
+29
+
+210.1
 Art. 168g * Elektronischer Geschäftsverkehr und weitere Dienstleistungen
 1
 
@@ -1628,16 +1560,6 @@ d.
 bestimmten Behörden oder Personen ein erweiterter Zugang zu den
 Daten des Hauptbuches, des Tagebuches und der Hilfsregister
 gewährt werden soll.
-
-14)
-15)
-
-30
-
-SR 272
-GDB 134.1
-
-210.1
 2
 
 Der Regierungsrat entscheidet über Art und Umfang des Zugriffs auf Daten des Hauptbuches für Nachführungsgeometer, Amtsstellen des
@@ -1650,7 +1572,7 @@ Art. 168h * Öffentlich-rechtliche Eigentumsbeschränkungen
 1
 
 Die durch Verwaltungsverfügung oder durch einen verwaltungsrechtlichen Vertrag für ein einzelnes, privates Grundstück angeordneten öffentlich-rechtlichen Eigentumsbeschränkungen gemäss Art. 129 Abs. 1 der
-Grundbuchverordnung16) sind im Grundbuch anzumerken. Bei den übrigen öffentlich-rechtlichen Eigentumsbeschränkungen ist die Anmerkung
+Grundbuchverordnung17) sind im Grundbuch anzumerken. Bei den übrigen öffentlich-rechtlichen Eigentumsbeschränkungen ist die Anmerkung
 nicht zwingend.
 2
 
@@ -1660,10 +1582,17 @@ Anmerkung oder Löschung im Grundbuch ist die Behörde des Gemeinwesens oder der
 
 Die Kosten gehen zulasten des Veranlassers des Verwaltungsverfahrens. Wird die öffentlich-rechtliche Eigentumsbeschränkung aufgrund eines verwaltungsrechtlichen Vertrags im Grundbuch angemerkt, so erfolgt
 die Kostentragung nach der spezifischen Interessenlage.
+17)
+
+30
+
+SR 211.432.1
+
+210.1
 4
 
 Der Regierungsrat kann weitere Anmerkungstatbestände gemäss Art.
-129 Abs. 3 der Grundbuchverordnung 17) erlassen. Er erstellt diesfalls eine
+129 Abs. 3 der Grundbuchverordnung18) erlassen. Er erstellt diesfalls eine
 Liste mit sämtlichen Anmerkungstatbeständen und teilt sie dem Bund mit.
 Art. 168i *
 
@@ -1680,14 +1609,6 @@ Kantons.
 3
 
 Die Einzelheiten und das Verfahren werden vom Regierungsrat in Ausführungsbestimmungen geregelt. Er kann die Bereinigung weiter erleichtern oder vom Bundesrecht abweichende Vorschriften erlassen.
-16)
-17)
-
-SR 211.432.1
-SR 211.432.1
-31
-
-210.1
 Art. 168k * Ergänzende Bestimmungen zum Grundbuchwesen
 1
 
@@ -1712,64 +1633,24 @@ des Regierungsrates.
 
 Der Kantonsrat erlässt die für die Bereinigung der dinglichen Rechte und
 die Einführung des Grundbuches erforderlichen Vorschriften durch Verordnung.
-2.7.2. Grundbuchbereinigung18)
-Art. 169 *
-
-…
-
-Art. 170 *
-
-…
-
-Art. 171 *
-
-…
-
-Art. 172 *
-
-…
-
-Art. 173 *
-
-…
-
-Art. 174 *
-
-…
-
-Art. 175 *
-
-…
-
-Art. 176 *
-
-…
+2.7.2. Grundbuchbereinigung19)
+Art. 169–177 *
 
 18)
+19)
 
-32
+…
 
+SR 211.432.1
 Vgl. Bereinigungsverordnung vom 6. September 1985 (GDB 213.51)
+31
 
 210.1
-Art. 177 *
-
-…
-
 3. Ausführungs- und Übergangsbestimmungen
-Art. 178 *
-
-…
-
-Art. 179 *
-
-…
-
-Art. 180 *
-
-…
-
+Art. 178–180 *
 Art. 181
+
+…
 
 Vollziehung einer Auflage
 
@@ -1781,10 +1662,10 @@ Art. 181a * Kantonales Grundbuch
 1
 
 Bis zur Einführung des eidgenössischen Grundbuches kommt die
-Grundbuchwirkung im Sinne von Art. 48 SchlT ZGB 19) in Bezug auf Begründung, Abänderung oder Löschung der dinglichen Rechte an Grundstücken der Eintragung in das altrechtliche Grundbuch zu.
+Grundbuchwirkung im Sinne von Art. 48 SchlT ZGB 20) in Bezug auf Begründung, Abänderung oder Löschung der dinglichen Rechte an Grundstücken der Eintragung in das altrechtliche Grundbuch zu.
 2
 
-Die Bestimmungen der Grundbuchverordnung20), insbesondere die Vorschriften über das Tagebuch, sind sinngemäss anwendbar.
+Die Bestimmungen der Grundbuchverordnung21), insbesondere die Vorschriften über das Tagebuch, sind sinngemäss anwendbar.
 Art. 182 *
 
 …
@@ -1795,21 +1676,29 @@ Art. 182a * Übergangsbestimmung zu Art. 168a
 Solange die notwendigen Massnahmen zur Bildung eines einzigen
 Grundbuchkreises noch nicht abgeschlossen sind, bildet der Kanton Obwalden weiterhin zwei Grundbuchkreise. Zum ersten Kreis gehören die
 Einwohnergemeinden Sarnen, Kerns, Sachseln, Alpnach, Giswil und
-Lungern. Den zweiten Kreis bildet die Einwohnergemeinde Engelberg.
-
-19)
-20)
-
-SR 220
-SR 211.432.1
-33
-
-210.1
+Lungern. Den zweiten Kreis bildet die Einwohnergemeinde Engelberg.22)
 2
 
 Der Regierungsrat ist, unter Vorbehalt der Finanzkompetenzen des
 Kantonsrates, ermächtigt, sämtliche notwendigen Massnahmen für die
 Vereinigung der beiden Grundbuchkreise zu einem einzigen Grundbuchkreis zu ergreifen.
+
+20)
+21)
+22)
+
+32
+
+SR 220
+SR 211.432.1
+Seit dem 1. Januar 2023 bildet der Kanton Obwalden einen einzigen Grundbuchkreis mit Sitz in Sarnen. In Engelberg befindet sich eine Aussenstelle.
+
+210.1
+Art. 182b * Übergangsbestimmung für Zweckverbände
+1
+
+Die Zweckverbände haben ihre Statuten innert fünf Jahren nach Inkrafttreten der Änderung vom 27. Januar 2022 an die Mindestvorgaben in den
+Artikeln 25 und 26a bis 26g dieses Gesetzes anzupassen.
 Art. 183
 1
 
@@ -1830,7 +1719,7 @@ Gesetzes beauftragt.
 Es liegt ihm ob, dafür zu sorgen, dass die schon vor dem Inkrafttreten
 dieses Gesetzes zu treffenden Wahlen und Anordnungen rechtzeitig erfolgen.
 
-34
+33
 
 210.1
 Informationen zum Erlass
@@ -1870,7 +1759,7 @@ Kraft seit 15. Februar 1997 (OGS 1997, 30),
 1999, 103),
 - das Wasserbaugesetz vom 31. Mai 2001, in Kraft seit 1. Januar 2002
 (OGS 2001, 82),
-35
+34
 
 210.1
 - das Gesetz über die amtliche Schätzung der Grundstücke und das
@@ -1900,9 +1789,14 @@ Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft
 seit 1. Juni 2017 (OGS 2017, 26),
 - Nachtrag vom 28. Oktober 2021 (OGS 2021, 37), Botschaft und Vorlage
 des Regierungsrats vom 1. Juli 2021, Kantonsratssitzungen vom 9. September und 28. Oktober 2021 (22.21.03), in Kraft seit 1. Januar 2022
-(OGS 2021, 42)
-
-36
+(OGS 2021, 42),
+- Nachtrag vom 27. Januar 2022 (OGS 2022, 2), Botschaft und Vorlage
+des Regierungsrats vom 7. April 2020, Kantonsratssitzungen vom 2. Dezember 2021 und 27. Januar 2022 (22.21.05), in Kraft seit 1. April 2022
+(OGS 2022, 4),
+- Nachtrag vom 27. Januar 2022 (OGS 2022, 1), Botschaft und Vorlage
+des Regierungsrats vom 7. April 2020, Kantonsratssitzungen vom 2. Dezember 2021 und 27. Januar 2022 (22.21.04), in Kraft seit 1. April 2022
+(OGS 2022, 5)
+35
 
 210.1
 
@@ -2111,7 +2005,8 @@ OGS 1986, 117
 OGS 1986, 117
 OGS 1986, 117
 OGS 1986, 117
-37
+
+36
 
 210.1
 
@@ -2334,8 +2229,7 @@ OGS 2001, 82
 OGS 2006, 69
 OGS 2006, 69
 OGS 2006, 69
-
-38
+37
 
 210.1
 
@@ -2558,7 +2452,8 @@ OGS 2012, 29
 OGS 2012, 29
 OGS 2012, 29
 OGS 2012, 29
-39
+
+38
 
 210.1
 
@@ -2781,8 +2676,7 @@ OGS 2016, 79
 OGS 2016, 79
 OGS 2016, 79
 OGS 2016, 79
-
-40
+39
 
 210.1
 
@@ -2818,18 +2712,6 @@ Fundstelle
 01.06.2017
 01.01.2022
 
-Art. 171
-Art. 172
-Art. 173
-Art. 174
-Art. 175
-Art. 176
-Art. 177
-Art. 181a
-Art. 182a
-Art. 168c Abs.
-1
-
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2852,7 +2734,103 @@ OGS 2016, 79
 OGS 2016, 79
 OGS 2021, 37
 
-41
+27.01.2022
+
+01.04.2022
+
+eingefügt
+
+OGS 2022 4
+
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+
+Art. 171
+Art. 172
+Art. 173
+Art. 174
+Art. 175
+Art. 176
+Art. 177
+Art. 181a
+Art. 182a
+Art. 168c Abs.
+1
+Art. 25 Abs. 1,
+1a.
+Art. 26a
+Art. 26b
+Art. 26c
+Art. 26d
+Art. 26e
+Art. 26f
+Art. 26g
+Art. 182b
+Art. 58 Abs. 1
+Art. 58 Abs. 1a
+Art. 66 Abs. 1
+Art. 66 Abs. 2
+Art. 66 Abs. 3
+Art. 66 Abs. 4
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+OGS 2022 4
+OGS 2022 4
+OGS 2022 4
+OGS 2022 4
+OGS 2022 4
+OGS 2022 4
+OGS 2022 4
+OGS 2022 4
+OGS 2022, 1
+OGS 2022, 1
+OGS 2022, 1
+OGS 2022, 1
+OGS 2022, 1
+OGS 2022, 1
+
+40
 
 210.1
 
@@ -2893,18 +2871,18 @@ Art. 19 Abs. 1
 Art. 19 Abs. 1
 Art. 21 Abs. 1
 Art. 23
+Art. 25 Abs. 1,
+1a.
+Art. 26a
+Art. 26b
+Art. 26c
+Art. 26d
+Art. 26e
+Art. 26f
+Art. 26g
 Art. 27 Abs. 2
 Art. 29 Abs. 1a
 Art. 30
-Art. 31
-Art. 31
-Art. 32
-Art. 33
-Art. 34
-Art. 35
-Art. 36
-Art. 37
-Art. 38
 
 30.04.1911
 22.09.1996
@@ -2932,18 +2910,7 @@ Art. 38
 04.12.2014
 15.03.2007
 15.10.1999
-19.05.2016
-19.05.2016
-15.10.1999
-15.10.1999
-03.05.2012
-15.10.1999
-15.10.1999
-25.08.1987
-25.08.1987
-25.08.1987
-25.08.1987
-25.08.1987
+27.01.2022
 
 01.01.1912
 15.02.1997
@@ -2971,18 +2938,7 @@ Art. 38
 01.03.2015
 01.08.2007
 01.01.2000
-01.01.2017
-01.01.2017
-01.01.2000
-01.01.2000
-01.01.2013
-01.01.2000
-01.01.2000
-01.01.1988
-01.01.1988
-01.01.1988
-01.01.1988
-01.01.1988
+01.04.2022
 
 Erstfassung
 aufgehoben
@@ -3011,17 +2967,6 @@ geändert
 geändert
 totalrevidiert
 eingefügt
-eingefügt
-aufgehoben
-totalrevidiert
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 OGS 1922, 6
 OGS 1997, 30
@@ -3049,20 +2994,52 @@ OGS 2007, 13
 OGS 2014, 52
 OGS 2007, 13
 OGS 1999, 103
-OGS 2016, 35
-OGS 2016, 35
-OGS 1999, 103
-OGS 1999, 103
-OGS 2012, 29
-OGS 1999, 103
-OGS 1999, 103
-OGS 1989, 27
-OGS 1989, 27
-OGS 1989, 27
-OGS 1989, 27
-OGS 1989, 27
+OGS 2022 4
 
-42
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+19.05.2016
+19.05.2016
+15.10.1999
+
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.01.2017
+01.01.2017
+01.01.2000
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+
+OGS 2022 4
+OGS 2022 4
+OGS 2022 4
+OGS 2022 4
+OGS 2022 4
+OGS 2022 4
+OGS 2022 4
+OGS 2016, 35
+OGS 2016, 35
+OGS 1999, 103
+41
 
 210.1
 
@@ -3076,6 +3053,15 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 31
+Art. 31
+Art. 32
+Art. 33
+Art. 34
+Art. 35
+Art. 36
+Art. 37
+Art. 38
 Art. 40
 Art. 41
 Art. 42
@@ -3097,6 +3083,8 @@ Art. 56
 Art. 56 Abs. 1
 Art. 57
 Art. 58
+Art. 58 Abs. 1
+Art. 58 Abs. 1a
 Art. 59
 Art. 60
 Art. 60
@@ -3106,18 +3094,16 @@ Art. 62
 Art. 63
 Art. 64
 Art. 65
-Art. 66
-Art. 67
-Art. 67
-Art. 68
-Art. 69
-Art. 69
-Art. 70
-Art. 71
-Art. 74
-Art. 76
-Art. 77
 
+15.10.1999
+03.05.2012
+15.10.1999
+15.10.1999
+25.08.1987
+25.08.1987
+25.08.1987
+25.08.1987
+25.08.1987
 15.03.2007
 15.03.2007
 15.03.2007
@@ -3139,6 +3125,8 @@ Art. 77
 23.10.1983
 23.10.1983
 03.05.2012
+27.01.2022
+27.01.2022
 03.05.2012
 08.06.1986
 08.06.1997
@@ -3148,18 +3136,16 @@ Art. 77
 03.05.2012
 03.05.2012
 03.05.2012
-03.05.2012
-08.06.1986
-03.05.2012
-03.05.2012
-05.03.1989
-03.05.2012
-03.05.2012
-02.12.1973
-25.08.1987
-03.05.2012
-21.05.2010
 
+01.01.2000
+01.01.2013
+01.01.2000
+01.01.2000
+01.01.1988
+01.01.1988
+01.01.1988
+01.01.1988
+01.01.1988
 01.08.2007
 01.08.2007
 01.08.2007
@@ -3181,6 +3167,8 @@ Art. 77
 01.01.1985
 01.01.1985
 01.01.2013
+01.04.2022
+01.04.2022
 01.01.2013
 01.01.1989
 01.07.1997
@@ -3190,18 +3178,16 @@ Art. 77
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.1989
-01.01.2013
-01.01.2013
-05.03.1989
-01.01.2013
-01.01.2013
-02.12.1973
-01.01.1988
-01.01.2013
-01.01.2011
 
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3223,6 +3209,8 @@ totalrevidiert
 geändert
 aufgehoben
 totalrevidiert
+geändert
+eingefügt
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -3230,20 +3218,18 @@ totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 totalrevidiert
 totalrevidiert
 
+OGS 1999, 103
+OGS 2012, 29
+OGS 1999, 103
+OGS 1999, 103
+OGS 1989, 27
+OGS 1989, 27
+OGS 1989, 27
+OGS 1989, 27
+OGS 1989, 27
 OGS 2007, 13
 OGS 2007, 13
 OGS 2007, 13
@@ -3265,6 +3251,8 @@ OGS 2012, 29
 OGS 1983, 110
 OGS 1983, 110
 OGS 2012, 29
+OGS 2022, 1
+OGS 2022, 1
 OGS 2012, 29
 OGS 1986, 117
 OGS 1997, 83
@@ -3274,18 +3262,8 @@ OGS 2012, 29
 OGS 2012, 29
 OGS 2012, 29
 OGS 2012, 29
-OGS 2012, 29
-OGS 1986, 117
-OGS 2012, 29
-OGS 2012, 29
-OGS 1989, 112
-OGS 2012, 29
-OGS 2012, 29
-OGS 1974, 87
-OGS 1989, 27
-OGS 2012, 29
-OGS 2010, 33
-43
+
+42
 
 210.1
 
@@ -3299,6 +3277,21 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 66
+Art. 66 Abs. 1
+Art. 66 Abs. 2
+Art. 66 Abs. 3
+Art. 66 Abs. 4
+Art. 67
+Art. 67
+Art. 68
+Art. 69
+Art. 69
+Art. 70
+Art. 71
+Art. 74
+Art. 76
+Art. 77
 Art. 89
 Art. 89 Abs. 1
 Art. 89 Abs. 1
@@ -3325,22 +3318,22 @@ Art. 133
 Art. 135
 Art. 137 Abs. 1,
 1.
-Art. 138
-Art. 139
-Art. 141
-Art. 142
-Art. 143
-Art. 144
-Art. 145
-Art. 146
-Art. 147
-Art. 148
-Art. 149
-Art. 150
-Art. 151
-Art. 152
-Art. 153
 
+03.05.2012
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+08.06.1986
+03.05.2012
+03.05.2012
+05.03.1989
+03.05.2012
+03.05.2012
+02.12.1973
+25.08.1987
+03.05.2012
+21.05.2010
 21.05.2010
 08.06.1986
 04.12.2012
@@ -3367,6 +3360,21 @@ Art. 153
 04.06.1972
 04.06.1972
 
+01.01.2013
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.01.1989
+01.01.2013
+01.01.2013
+05.03.1989
+01.01.2013
+01.01.2013
+02.12.1973
+01.01.1988
+01.01.2013
+01.01.2011
 01.01.2011
 01.01.1989
 01.01.2013
@@ -3395,6 +3403,21 @@ Art. 153
 
 totalrevidiert
 geändert
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+totalrevidiert
+aufgehoben
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
 geändert
 geändert
 geändert
@@ -3419,6 +3442,21 @@ aufgehoben
 aufgehoben
 aufgehoben
 
+OGS 2012, 29
+OGS 2022, 1
+OGS 2022, 1
+OGS 2022, 1
+OGS 2022, 1
+OGS 1986, 117
+OGS 2012, 29
+OGS 2012, 29
+OGS 1989, 112
+OGS 2012, 29
+OGS 2012, 29
+OGS 1974, 87
+OGS 1989, 27
+OGS 2012, 29
+OGS 2010, 33
 OGS 2010, 33
 OGS 1986, 117
 OGS 2012, 75
@@ -3445,71 +3483,7 @@ OGS 1973, 14
 OGS 1973, 14
 OGS 1973, 14
 
-04.06.1972
-04.06.1972
-08.06.1986
-08.06.1986
-08.06.1986
-08.06.1986
-08.06.1986
-08.06.1986
-08.06.1986
-08.06.1986
-08.06.1986
-08.06.1986
-08.06.1986
-08.06.1986
-08.06.1986
-
-04.06.1972
-04.06.1972
-01.01.1989
-01.01.1989
-01.01.1989
-01.01.1989
-01.01.1989
-01.01.1989
-01.01.1989
-01.01.1989
-01.01.1989
-01.01.1989
-01.01.1989
-01.01.1989
-01.01.1989
-
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-OGS 1973, 14
-OGS 1973, 14
-OGS 1986, 117
-OGS 1986, 117
-OGS 1986, 117
-OGS 1986, 117
-OGS 1986, 117
-OGS 1986, 117
-OGS 1986, 117
-OGS 1986, 117
-OGS 1986, 117
-OGS 1986, 117
-OGS 1986, 117
-OGS 1986, 117
-OGS 1986, 117
-
-44
+43
 
 210.1
 
@@ -3523,6 +3497,21 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 138
+Art. 139
+Art. 141
+Art. 142
+Art. 143
+Art. 144
+Art. 145
+Art. 146
+Art. 147
+Art. 148
+Art. 149
+Art. 150
+Art. 151
+Art. 152
+Art. 153
 Art. 154
 Art. 155
 Art. 156
@@ -3548,23 +3537,22 @@ Art. 168 Abs. 1
 Art. 168a
 Art. 168b
 Art. 168c
-Art. 168c Abs.
-1
-Art. 168d
-Art. 168e
-Art. 168f
-Art. 168g
-Art. 168h
-Art. 168i
-Art. 168k
-Art. 168l
-Art. 169
-Art. 170
-Art. 171
-Art. 172
-Art. 173
-Art. 174
 
+04.06.1972
+04.06.1972
+08.06.1986
+08.06.1986
+08.06.1986
+08.06.1986
+08.06.1986
+08.06.1986
+08.06.1986
+08.06.1986
+08.06.1986
+08.06.1986
+08.06.1986
+08.06.1986
+08.06.1986
 08.06.1986
 08.06.1986
 08.06.1986
@@ -3590,8 +3578,22 @@ Art. 174
 01.12.2016
 01.12.2016
 01.12.2016
-28.10.2021
 
+04.06.1972
+04.06.1972
+01.01.1989
+01.01.1989
+01.01.1989
+01.01.1989
+01.01.1989
+01.01.1989
+01.01.1989
+01.01.1989
+01.01.1989
+01.01.1989
+01.01.1989
+01.01.1989
+01.01.1989
 01.01.1989
 01.01.1989
 01.01.1989
@@ -3617,8 +3619,22 @@ Art. 174
 01.06.2017
 01.06.2017
 01.06.2017
-01.01.2022
 
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3644,8 +3660,22 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
 
+OGS 1973, 14
+OGS 1973, 14
+OGS 1986, 117
+OGS 1986, 117
+OGS 1986, 117
+OGS 1986, 117
+OGS 1986, 117
+OGS 1986, 117
+OGS 1986, 117
+OGS 1986, 117
+OGS 1986, 117
+OGS 1986, 117
+OGS 1986, 117
+OGS 1986, 117
+OGS 1986, 117
 OGS 1986, 117
 OGS 1986, 117
 OGS 1986, 117
@@ -3671,6 +3701,56 @@ OGS 1973, 5
 OGS 2016, 79
 OGS 2016, 79
 OGS 2016, 79
+
+44
+
+210.1
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 168c Abs.
+1
+Art. 168d
+Art. 168e
+Art. 168f
+Art. 168g
+Art. 168h
+Art. 168i
+Art. 168k
+Art. 168l
+Art. 169
+Art. 170
+Art. 171
+Art. 172
+Art. 173
+Art. 174
+Art. 174
+Art. 175
+Art. 175
+Art. 176
+Art. 177
+Art. 178
+Art. 179
+Art. 180
+Art. 181a
+Art. 182
+Art. 182a
+Art. 182b
+
+28.10.2021
+
+01.01.2022
+
+geändert
+
 OGS 2021, 37
 
 01.12.2016
@@ -3687,6 +3767,18 @@ OGS 2021, 37
 01.12.2016
 01.12.2016
 26.04.1914
+01.12.2016
+21.05.2010
+01.12.2016
+01.12.2016
+01.12.2016
+08.06.1986
+15.03.2007
+15.03.2007
+01.12.2016
+26.10.2006
+01.12.2016
+27.01.2022
 
 01.06.2017
 01.06.2017
@@ -3702,6 +3794,18 @@ OGS 2021, 37
 01.06.2017
 01.06.2017
 26.04.1914
+01.06.2017
+01.01.2011
+01.06.2017
+01.06.2017
+01.06.2017
+01.01.1989
+01.08.2007
+01.08.2007
+01.06.2017
+01.01.2007
+01.06.2017
+01.04.2022
 
 eingefügt
 eingefügt
@@ -3717,6 +3821,18 @@ aufgehoben
 aufgehoben
 aufgehoben
 totalrevidiert
+aufgehoben
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
 
 OGS 2016, 79
 OGS 2016, 79
@@ -3732,68 +3848,6 @@ OGS 2016, 79
 OGS 2016, 79
 OGS 2016, 79
 OGS 1922, 36
-45
-
-210.1
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Art. 174
-Art. 175
-Art. 175
-Art. 176
-Art. 177
-Art. 178
-Art. 179
-Art. 180
-Art. 181a
-Art. 182
-Art. 182a
-
-01.12.2016
-21.05.2010
-01.12.2016
-01.12.2016
-01.12.2016
-08.06.1986
-15.03.2007
-15.03.2007
-01.12.2016
-26.10.2006
-01.12.2016
-
-01.06.2017
-01.01.2011
-01.06.2017
-01.06.2017
-01.06.2017
-01.01.1989
-01.08.2007
-01.08.2007
-01.06.2017
-01.01.2007
-01.06.2017
-
-aufgehoben
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-
 OGS 2016, 79
 OGS 2010, 33
 OGS 2016, 79
@@ -3805,5 +3859,6 @@ OGS 2007, 13
 OGS 2016, 79
 OGS 2006, 69
 OGS 2016, 79
+OGS 2022 4
 
-46
+45
