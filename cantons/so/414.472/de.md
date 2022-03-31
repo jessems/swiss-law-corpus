@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.472"
 title: "Reglement über die gymnasialen Maturitätsprüfungen"
 lang: "de"
-version: "2020-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.472/versions/4947/show_as_json"
+version: "2022-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.472/versions/5181/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16459"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die gymnasialen Maturitätsprüfungen
 
-Vom 01.07.2013 (Stand 01.09.2020)
+Vom 01.07.2013 (Stand 01.04.2022)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 
@@ -181,17 +181,17 @@ erlässt:
 
 <sup>2</sup> In diesem Fall ist das letzte Schuljahr zu wiederholen.
 
-###### § 23 Maturitätsnoten und Nachprüfungen bei Repetition des letzten Schuljahres
+###### § 23 Erfahrungsnoten und Maturitätsarbeit bei Repetition des letzten Schuljahres\*
 
 <sup>1</sup> Die Erfahrungsnoten in den Fächern Deutsch, Französisch oder Italienisch, Italienisch oder Französisch oder Englisch oder Latein, Mathematik, Physik und Geschichte sowie die Erfahrungsnoten im Schwerpunktfach stützen sich ausschliesslich auf das Repetitionsjahr.
 
-<sup>2</sup> Ist die Maturitätsnote im geprüften Fach Geschichte oder Geografie ungenügend, kann der Schüler oder die Schülerin eine Nachprüfung in diesem Fach absolvieren. Die Maturitätsnote ergibt sich aus der Note dieser Nachprüfung und der Erfahrungsnote.
+<sup>2</sup> …\*
 
-<sup>3</sup> Ist die Maturitätsnote im geprüften Fach Biologie oder Chemie oder Physik ungenügend, kann der Schüler oder die Schülerin eine Nachprüfung in diesem Fach absolvieren. Die Maturitätsnote ergibt sich aus der Note dieser Nachprüfung und der Erfahrungsnote.
+<sup>3</sup> …\*
 
 <sup>4</sup> Eine weitere Maturitätsarbeit kann verfasst werden, sofern die erste ungenügend war.
 
-<sup>5</sup> Die Schulleitung bestimmt die Prüfungsmodalitäten der Nachprüfungen.
+<sup>5</sup> …\*
 
 # 4<sup>bis</sup>. …\*
 
@@ -238,6 +238,10 @@ GS 2013, 24
 | 18.05.2020 | 01.09.2020 | § 23<sup>bis</sup> | aufgehoben | GS 2020, 24 |
 | 18.05.2020 | 18.05.2020 | § 23<sup>ter</sup> | eingefügt | GS 2020, 24 |
 | 18.05.2020 | 01.09.2020 | § 23<sup>ter</sup> | aufgehoben | GS 2020, 24 |
+| 15.03.2022 | 01.04.2022 | § 23 | Sachüberschrift geändert | GS 2022, 8 |
+| 15.03.2022 | 01.04.2022 | § 23 Abs. 2 | aufgehoben | GS 2022, 8 |
+| 15.03.2022 | 01.04.2022 | § 23 Abs. 3 | aufgehoben | GS 2022, 8 |
+| 15.03.2022 | 01.04.2022 | § 23 Abs. 5 | aufgehoben | GS 2022, 8 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -254,6 +258,10 @@ GS 2013, 24
 | § 7 Abs. 4 | 27.03.2018 | 01.08.2018 | aufgehoben | GS 2018, 6 |
 | § 9 Abs. 1 | 27.03.2018 | 01.08.2018 | geändert | GS 2018, 6 |
 | § 11 Abs. 2 | 27.03.2018 | 01.08.2018 | geändert | GS 2018, 6 |
+| § 23 | 15.03.2022 | 01.04.2022 | Sachüberschrift geändert | GS 2022, 8 |
+| § 23 Abs. 2 | 15.03.2022 | 01.04.2022 | aufgehoben | GS 2022, 8 |
+| § 23 Abs. 3 | 15.03.2022 | 01.04.2022 | aufgehoben | GS 2022, 8 |
+| § 23 Abs. 5 | 15.03.2022 | 01.04.2022 | aufgehoben | GS 2022, 8 |
 | Titel 4<sup>bis</sup>. | 18.05.2020 | 18.05.2020 | eingefügt | GS 2020, 24 |
 | Titel 4<sup>bis</sup>. | 18.05.2020 | 01.09.2020 | aufgehoben | GS 2020, 24 |
 | § 23<sup>bis</sup> | 18.05.2020 | 18.05.2020 | eingefügt | GS 2020, 24 |
