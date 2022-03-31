@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.25"
 title: "Verordnung über die Zuständigkeit für die Genehmigung von Gemeindenormen"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.25/versions/2092/show_as_json"
+version: "2022-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.25/versions/2982/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3191"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Zuständigkeit für die Genehmigung von Gemeindenormen
 
-Vom 24.10.2017 (Stand 01.01.2018)
+Vom 24.10.2017 (Stand 01.04.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -97,7 +97,8 @@ beschliesst:
 - d. Banntagsschiessen,
 - e. Reklamen,
 - f. Parkieren,
-- g. Einbürgerung.
+- g. \* Einbürgerung,
+- h. \* Stiftungsaufsicht.
 
 ###### § 7 Bildungs-, Kultur- und Sportdirektion
 
@@ -125,6 +126,8 @@ GS 2017.055
 |---|---|---|---|---|
 | 24.10.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2017.055 |
 | 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
+| 13.04.2021 | 01.04.2022 | § 6 Abs. 1, Bst. g. | geändert | GS 2021.039 |
+| 13.04.2021 | 01.04.2022 | § 6 Abs. 1, Bst. h. | eingefügt | GS 2021.039 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -132,5 +135,7 @@ GS 2017.055
 |---|---|---|---|---|
 | Erlass | 24.10.2017 | 01.01.2018 | Erstfassung | GS 2017.055 |
 | Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
+| § 6 Abs. 1, Bst. g. | 13.04.2021 | 01.04.2022 | geändert | GS 2021.039 |
+| § 6 Abs. 1, Bst. h. | 13.04.2021 | 01.04.2022 | eingefügt | GS 2021.039 |
 
 [^1]: GS 24.293, SGS 180
