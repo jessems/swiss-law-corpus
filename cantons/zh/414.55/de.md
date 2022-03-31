@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.55"
 title: "Reglement zur Ausbildung von Berufsbildungsverantwortlichen im Haupt- und Nebenberuf an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183126/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/215038/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23413"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ die Studiengebühren an der Zürcher Fachhochschule4.
 § 4. Soweit dieses Reglement keine besonderen Vorschriften ent- Anwendungshält, kommen die für die Ausbildungsstudiengänge an der PHZH gelten- bereich
 den Rechtserlasse analog zur Anwendung.
 
-1. 4. 20 - 108
+1. 4. 22 - 116
 
 1
 
@@ -124,7 +124,7 @@ die Diplomprüfung aus einer mündlichen Prüfung in Fachdidaktik.
 mit gymnasialer Lehrbefähigung wird das Lehrdiplom aufgrund der bestandenen Leistungsnachweise ohne zusätzliche Diplomprüfung vergeben.
 4 Die Prüfungsanforderungen regeln die Einzelheiten.
 
-1. 4. 20 - 108
+1. 4. 22 - 116
 
 3
 
@@ -155,27 +155,19 @@ gemäss Reglement, Studienplan und Prüfungsanforderungen erfüllt sind.
 a. Lehrdiplom für den allgemeinbildenden Unterricht an Berufsfachschulen,
 b. Lehrdiplom für den berufskundlichen Unterricht an Berufsfachschulen (Hauptberuf),
 c. Lehrdiplom für den berufskundlichen Unterricht an Berufsfachschulen (Nebenberuf),
-d. Lehrdiplom für den Unterricht an Berufsfachschulen in Wirtschaft
-und Gesellschaft,
-e. Lehrdiplom für den berufskundlichen Unterricht an Berufsfachschulen im Fach Information, Kommunikation und Administration
-(Hauptberuf),
-f. Lehrdiplom für den berufskundlichen Unterricht an Berufsfachschulen im Fach Information, Kommunikation und Administration
-(Nebenberuf),
+8
+d. Lehrdiplom für den Unterricht an kaufmännischen Berufsfachschulen – Wirtschaft und Gesellschaft (Hauptberuf),
+e.8 Lehrdiplom für den Unterricht an kaufmännischen Berufsfachschulen – Information, Kommunikation und Administration (Hauptberuf),
+f.8 Lehrdiplom für den Unterricht an kaufmännischen Berufsfachschulen – Information, Kommunikation und Administration (Nebenberuf),
 g. Lehrdiplom für den Unterricht an Berufsfachschulen einschliesslich Berufsmaturität – mit dem entsprechenden Fach,
 h. Diplom für das Unterrichten an höheren Fachschulen (Hauptberuf),
-
+i. Diplom für das Unterrichten an höheren Fachschulen (Nebenberuf),
+j. Diplom Berufsbildner/in in überbetrieblichen Kursen und Lehrwerkstätten (Nebenberuf).
 4
 
 Berufsbildungsverantwortliche im Haupt- und Nebenberuf PHZH
 
-i.
-
 414.55
-
-Diplom für das Unterrichten an höheren Fachschulen (Nebenberuf),
-Diplom Berufsbildner/in in überbetrieblichen Kursen und Lehrwerkstätten (Nebenberuf).
-
-j.
 
 § 19. Die Diplomurkunde enthält:
 Diplomurkunde
@@ -190,6 +182,16 @@ zugehörigen Kreditpunkten aufgeführt.
 Supplement
 deutscher und englischer Sprache ausgestellt.
 
+E. Übergangsbestimmungen7
+§ 22.7 1 Das Lehrdiplom für den Unterricht an Berufsfachschulen Lehrdiplome
+in Wirtschaft und Gesellschaft kann auf Antrag bis 31. Dezember 2024 mit altrechtlicher
+verliehen werden.
+Bezeichnung
+2 Das Lehrdiplom für den berufskundlichen Unterricht an Berufsfachschulen im Fach Information, Kommunikation und Administration
+(Hauptberuf) kann auf Antrag bis 31. Dezember 2023 verliehen werden.
+3 Lehrdiplom für den berufskundlichen Unterricht an Berufsfachschulen im Fach Information, Kommunikation und Administration
+(Nebenberuf) kann auf Antrag bis 31. Dezember 2022 verliehen werden.
+
 1
 
 OS 75, 56; Begründung siehe ABl 2019-11-01.
@@ -198,8 +200,12 @@ Inkrafttreten: 1. März 2020.
 4 LS 414.20.
 5 SR 412.101.
 6 SR 414.101.61.
+7 Eingefügt durch B vom 12. Januar 2022 (OS 77, 146; ABl 2022-01-28). In Kraft
+seit 1. April 2022.
+8 Fassung gemäss B vom 12. Januar 2022 (OS 77, 146; ABl 2022-01-28). In Kraft
+seit 1. April 2022.
 2
 
-1. 4. 20 - 108
+1. 4. 22 - 116
 
 5
