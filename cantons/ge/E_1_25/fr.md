@@ -3,173 +3,150 @@ jurisdiction: "GE"
 number: "E 1 25"
 title: "Loi sur l’avance et le recouvrement des pensions alimentaires"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/201314/fr"
+version: "2022-04-01"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_e1_25.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31705"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE E 1 25: Loi sur l’avance et le recouvrement des pensions alimentaires (LARPA)
+**Dernières modifications au 1<sup>er</sup> avril 2022**
 
-Texte en vigueur
-Dernières modifications au 1er janvier 2013
-
-Loi sur l’avance et le
-recouvrement des pensions
-alimentaires
-(LARPA)
-
-E 1 25
+Loi sur l’avance et le recouvrement des pensions alimentaires<br>(LARPA)
 
 du 22 avril 1977
+
 (Entrée en vigueur : 4 juin 1977)
 
 Le GRAND CONSEIL de la République et canton de Genève
+
 décrète ce qui suit :
-Art. 1(5)
-Organisation
-Il est créé un service cantonal d’avance et de recouvrement des pensions alimentaires (ci-après : service). Le
-service est rattaché au département compétent.
-Art. 2
-Mission
-1 Sur demande, le service aide de manière adéquate et gratuitement tout créancier d’une pension alimentaire
-en vue d’obtenir l’exécution des prestations fondées sur un jugement ou sur une promesse juridiquement
-valable.
-2 Le créancier signe une convention par laquelle il donne mandat au service d’intervenir. (2)
-3 Ladite convention n’a pas d’effets rétroactifs. (2)
-Art. 3
-Démarches amiables
-1 Le service entreprend toutes démarches utiles en vue de trouver une solution amiable. Il concilie, si faire se
-peut, les parties.(2)
-2 A défaut d’entente, le service procède, pour le compte du bénéficiaire, aux opérations requises dans le cadre
-de l’exécution forcée.
-Art. 4
-Représentation
-Le service revêt la qualité de mandataire des bénéficiaires auprès des autorités de poursuites et de faillite. Il a
-qualité pour porter plainte en matière de violation d’obligations d’entretien.
-Art. 5(1)
 
-Avances
-Principes
-1 Le créancier de l’une des contributions d’entretien mentionnées à l’article 6 peut demander au service de faire
-des avances.
-2 Le droit à l’avance naît le 1er du mois suivant celui au cours duquel la convention avec le service est signée.
-Il prend automatiquement fin au plus tard 36 mois après l’entrée en vigueur de la convention et ne peut être
-renouvelé. Cette durée peut toutefois être exceptionnellement portée à 48 mois si l’avance concerne au moins
-1 enfant qui n’a pas atteint l’âge de la scolarité enfantine.(5)
-3 Le service peut exiger toute information nécessaire sur la situation financière du créancier.
-4 Le créancier d’une contribution d’entretien en faveur de son enfant peut bénéficier des avances du service si
-sa fortune ou ses revenus ne dépassent pas les limites que fixe le Conseil d'Etat. (5)
-Art. 6(1)
-En faveur des enfants
+###### Art. 1[^1] Organisation
+
+Il est créé un service cantonal d’avance et de recouvrement des pensions alimentaires (ci-après : service). Le service est rattaché au département compétent.
+
+###### Art. 2[^2] Missions
+
+Le service a pour missions :
+
+- a) d’aider, sur demande, de manière adéquate et gratuitement toute personne créancière d’une pension alimentaire en vue d’obtenir l’exécution des prestations fondées sur un jugement ou sur une promesse juridiquement valable;
+- b) de verser à la personne créancière d’une pension alimentaire, sur demande et pour une durée déterminée, des avances de pensions alimentaires si les conditions légales sont remplies.
+
+###### Art. 2A[^2] Droit applicable
+
+<sup>1</sup> L’aide au recouvrement est régie par l’ordonnance fédérale sur l’aide au recouvrement des créances d’entretien du droit de la famille, du 6 décembre 2019 (ci-après : l’ordonnance fédérale), ainsi que par la présente loi et ses dispositions d’application.
+
+<sup>2</sup> Le droit au versement d’avances de pensions alimentaires est régi par la présente loi et ses dispositions d’application.
+
+###### Art. 3[^2] Arriérés
+
+<sup>1</sup> Sur demande, le service aide toute personne créancière d’une pension alimentaire au recouvrement des créances d’entretien échues avant le dépôt de sa demande, lorsque la situation du dossier le justifie, notamment au regard de la capacité financière de la personne débitrice.
+
+<sup>2</sup> Le service fixe la période sur laquelle s’étend son intervention.
+
+<sup>3</sup> Il n’intervient pas pour le recouvrement des allocations familiales ou lorsque la demande d’aide ne porte que sur des créances d’entretien échues avant le dépôt de la demande.
+
+###### Art. 3A[^2] Soutien à l’obtention des allocations familiales
+
+Le service assiste la personne créancière d’une pension alimentaire dans ses démarches administratives en vue d’obtenir le versement direct des allocations familiales, au sens de l’article 9 de la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales, du 24 mars 2006, si celles-ci sont comprises dans le titre d’entretien.
+
+###### Art. 4[^2] Représentation
+
+<sup>1</sup> La personne créancière d’une pension alimentaire signe une procuration d’encaissement en faveur du service pour le recouvrement de sa pension.
+
+<sup>2</sup> Lorsqu’un droit à l’avance a été ouvert à la personne créancière d’une pension alimentaire, le service peut lui faire signer une cession de créances fiduciaire aux fins d’encaissement.
+
+###### Art. 5[^2] Avances – Principes
+
+<sup>1</sup> La personne créancière de l’une des contributions d’entretien mentionnées aux articles 6 et 7 peut demander au service de faire des avances.
+
+<sup>2</sup> Le droit à l’avance naît le premier jour du mois au cours duquel le service prête son aide au recouvrement au sens de l’article 3, alinéa 1, de l’ordonnance fédérale. Il prend automatiquement fin au plus tard après 36 mois et ne peut être renouvelé. Cette durée peut toutefois être exceptionnellement portée à 48 mois si l’avance concerne au moins 1 enfant qui n’a pas atteint l’âge de la scolarité enfantine.
+
+<sup>3</sup> Avant le versement d’une avance, le service peut exiger de la personne créancière qu’elle lui fournisse toute information et/ou tout document nécessaire à sa détermination, notamment une attestation du caractère exécutoire de son titre d’entretien*.*
+
+<sup>4</sup> La personne créancière d’une contribution d’entretien peut bénéficier des avances du service si sa fortune ou ses revenus ne dépassent pas les limites que fixe le Conseil d’Etat.
+
+###### Art. 6[^3] Avances en faveur des enfants[^2]
+
 Donnent droit à des avances :
-a) les pensions allouées au titre de contribution aux frais d’entretien en cas de divorce ou de séparation de
-corps, dès les mesures provisoires, ou de mesures protectrices de l’union conjugale;
-b) les pensions allouées au titre de contribution aux frais d’entretien des enfants conformément aux
-dispositions sur la filiation;
-c) les contributions d’entretien fixées par convention approuvée par le Tribunal de protection de l’adulte et de
-l’enfant.(7)
-silgeneve, 1
 
-rsGE E 1 25: Loi sur l’avance et le recouvrement des pensions alimentaires (LARPA)
-Art.7(6)
-En faveur du conjoint ou du partenaire enregistré
-Peuvent aussi recevoir des avances, si leur fortune ou leurs revenus ne dépassent pas les limites que fixe le
-Conseil d’Etat :
-a) le conjoint ou l’ex-conjoint au bénéfice de l’une des décisions visées à l’article 6, lettre a;
-b) le partenaire ou l’ex-partenaire enregistré pour les contributions à l’entretien allouées en cas de dissolution
-judiciaire du partenariat enregistré, dès les mesures provisoires ou en cas de décision judiciaire au sens
-de l’article 17, alinéa 2, lettre a, de la loi fédérale sur le partenariat enregistré entre personnes du même
-sexe, du 18 juin 2004.
-Art. 8(1)
-Domicile du créancier
-1 Pour bénéficier des avances, le créancier doit être domicilié dans le canton depuis un an au moins.
-2 Dans l’hypothèse où le créancier recevait des avances dans un autre canton avant de se domicilier à Genève
-et d’y résider, la condition de temps de l’alinéa 1 n’est pas exigée.
-Art. 8A(4)
-Art. 9(6)
-Montant des avances
-Le Conseil d’Etat fixe, par voie réglementaire, le montant maximum des avances pour les enfants, ainsi que le
-droit aux avances pour le conjoint ou l’ex-conjoint, ainsi que pour le partenaire ou l’ex-partenaire enregistré.
-Art. 10(1) Cession et subrogation
-1 L’Etat est subrogé à due concurrence des montants avancés en faveur des enfants, au sens de l’article 289,
-alinéa 2, du code civil.
-2 Les avances effectuées en faveur du conjoint, de l’ex-conjoint, du partenaire ou de l’ex-partenaire enregistré,
-sont subordonnées à la cession à l’Etat, jusqu’à due concurrence, de la créance actuelle et future du bénéficiaire
-avec tous les droits qui lui sont rattachés.(6)
-3 Les versements des débiteurs sont utilisés en priorité pour le remboursement de l’avance consentie par l’Etat.
-Art. 11(4)
-Art. 11A(2) Pensions alimentaires
-1 Le bénéficiaire est tenu de notifier au service toute modification des pensions alimentaires par suite d’un
-jugement ou d’une transaction judiciaire.
-2 Une diminution avec effet rétroactif de pension alimentaire ne peut donner lieu à un remboursement des
-sommes avancées précédemment, sauf si le bénéficiaire ou son représentant légal se trouve dans une situation
-aisée.
-Art. 12(1) Refus des avances
-Les avances peuvent être refusées si le bénéficiaire compromet l’action du service, notamment en fournissant
-volontairement des renseignements inexacts ou incomplets. Il peut être alors contraint à rembourser les
-avances consenties en tout ou en partie.
-Art. 13(3)
-Art. 14(1) Couverture des pertes
-Les pertes enregistrées sur les avances qui n’ont pu être recouvrées sont couvertes par des crédits inscrits au
-budget.
-Art. 15(2) Décompte des montants versés
-Sur demande du bénéficiaire ou du débiteur le service fournit un décompte des montants versés et dus par le
-débiteur et les avances octroyées au bénéficiaire.
-Art. 16(5)
+- a) les pensions allouées au titre de contribution aux frais d’entretien en cas de divorce ou de séparation de corps, dès les mesures provisoires, ou de mesures protectrices de l’union conjugale;
+- b) les pensions allouées au titre de contribution aux frais d’entretien des enfants conformément aux dispositions sur la filiation;
+- c) les contributions d’entretien fixées par convention approuvée par le Tribunal de protection de l’adulte et de l’enfant;[^4]
+- d) les pensions fixées dans une convention écrite conclue entre un enfant majeur et la personne débitrice de la pension, sauf si celle-ci a été conclue dans le seul but d’obtenir une avance ou si elle ne respecte manifestement pas les conditions légales du droit à l’entretien.[^2]
 
-Dispositions transitoires
-Modification du 23 juin 2006
-1 Dès son entrée en vigueur, la modification du 23 juin 2006 déploie ses effets pour toute nouvelle demande
-d'avances présentée au service, ainsi que pour tout versement d'avances intervenant depuis moins de 30 mois,
-respectivement 42 mois en cas de prolongation.
-2 Les avances ayant couru sur une période égale ou supérieure à 30 mois au moment de l'entrée en vigueur
-de la modification du 23 juin 2006 prennent fin 6 mois après l'entrée en vigueur de celle-ci.
-3 Le service est tenu de diffuser à brève échéance l'information adéquate auprès des personnes concernées.
-silgeneve, 2
+###### Art.7[^5] Avances en faveur du conjoint ou du partenaire enregistré[^2]
 
-rsGE E 1 25: Loi sur l’avance et le recouvrement des pensions alimentaires (LARPA)
+Peuvent aussi recevoir des avances, si leur fortune ou leurs revenus ne dépassent pas les limites que fixe le Conseil d’Etat :
 
-RSG
+- a) le conjoint ou l’ex-conjoint au bénéfice de l’une des décisions visées à l’article 6, lettre a;
+- b) le partenaire ou l’ex-partenaire enregistré pour les contributions à l’entretien allouées en cas de dissolution judiciaire du partenariat enregistré, dès les mesures provisoires ou en cas de décision judiciaire au sens de l’article 17, alinéa 2, lettre a, de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004.
 
-Intitulé
+###### Art. 8[^2] Domicile de la personne créancière
 
-L sur l’avance et le recouvrement
-des pensions alimentaires
-Modifications :
-1. n. : 8A, 14; n.t. : 5-6, 8, 10-11, 12
-2. n. : 2/2-3, 11A, 15; n.t. : 3/1, 5/2, 7
-3. a. : 13
-4. a. : 8A, 11
-5. n. : 5/4, 16; n.t. : 1, 5/2
-6. n.t. : 7, 9, 10/2
-7. n.t. : 6/c
-E 1 25
+<sup>1</sup> Pour bénéficier des avances, la personne créancière doit être domiciliée dans le canton depuis un an au moins.
 
-Date
-d'adoption
+<sup>2</sup> Dans l’hypothèse où la personne créancière recevait des avances dans un autre canton avant de se domicilier à Genève et d’y résider, la condition de temps de l’alinéa 1 n’est pas exigée.
 
-Entrée en
-vigueur
+###### Art. 9[^5] Montant des avances
 
-22.04.1977
+Le Conseil d’Etat fixe, par voie réglementaire, le montant maximum des avances pour les enfants, ainsi que le droit aux avances pour le conjoint ou l’ex-conjoint, ainsi que pour le partenaire ou l’ex-partenaire enregistré.
 
-04.06.1977
+###### Art. 10[^2] Subrogation
 
-16.12.1982
-03.10.1985
-11.06.1999
-29.06.2001
-23.06.2006
-24.01.2008
-11.10.2012
+<sup>1</sup> L’Etat est subrogé à due concurrence des montants avancés en faveur des enfants, au sens de l’article 289, alinéa 2, du code civil suisse, du 10 décembre 1907.
 
-05.02.1983
-30.11.1985
-01.01.2000
-01.01.2002
-01.01.2007
-01.07.2008
-01.01.2013
+<sup>2</sup> L’Etat est subrogé à due concurrence des montants avancés en faveur du conjoint, de l’ex-conjoint, du partenaire ou de l’ex-partenaire enregistré, au sens de l’article 131a, alinéa 2, du code civil suisse, du 10 décembre 1907.
 
-silgeneve, 3
+<sup>3</sup> Les versements des personnes débitrices sont utilisés en priorité pour le remboursement de l’avance consentie par l’Etat.
+
+###### Art. 11[^6]
+
+###### Art. 11A[^7] Pensions alimentaires
+
+<sup>1</sup> Le bénéficiaire est tenu de notifier au service toute modification des pensions alimentaires par suite d’un jugement ou d’une transaction judiciaire.
+
+<sup>2</sup> Une diminution avec effet rétroactif de pension alimentaire ne peut donner lieu à un remboursement des sommes avancées précédemment, sauf si le bénéficiaire ou son représentant légal se trouve dans une situation aisée.
+
+###### Art. 12[^3] Refus des avances
+
+Les avances peuvent être refusées si le bénéficiaire compromet l’action du service, notamment en fournissant volontairement des renseignements inexacts ou incomplets. Il peut être alors contraint à rembourser les avances consenties en tout ou en partie.
+
+###### Art. 13[^8]
+
+###### Art. 14[^3] Couverture des pertes
+
+Les pertes enregistrées sur les avances qui n’ont pu être recouvrées sont couvertes par des crédits inscrits au budget.
+
+###### Art. 15[^2] Décompte des montants versés
+
+Sur demande de la personne bénéficiaire ou débitrice, le service fournit un décompte des montants versés et dus par la personne débitrice et les avances octroyées à la personne bénéficiaire.
+
+###### Art. 16[^1] Dispositions transitoires
+
+*Modification du 23 juin 2006*
+
+<sup>1</sup> Dès son entrée en vigueur, la modification du 23 juin 2006 déploie ses effets pour toute nouvelle demande d'avances présentée au service, ainsi que pour tout versement d'avances intervenant depuis moins de 30 mois, respectivement 42 mois en cas de prolongation.
+
+<sup>2</sup> Les avances ayant couru sur une période égale ou supérieure à 30 mois au moment de l'entrée en vigueur de la modification du 23 juin 2006 prennent fin 6 mois après l'entrée en vigueur de celle-ci.
+
+<sup>3</sup> Le service est tenu de diffuser à brève échéance l'information adéquate auprès des personnes concernées.
+
+*Modification du 27 janvier 2022*
+
+<sup>4</sup> Les conventions de cession de créances signées entre la personne créancière d’une pension alimentaire et le service antérieurement à l’entrée en vigueur de l’ordonnance fédérale continuent à déployer leurs effets jusqu’à la clôture définitive du dossier.[^2]
+
+# Tableau des modifications
+
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| E 1 25 L sur l’avance et le recouvrement des pensions alimentaires | 22.04.1977 | 04.06.1977 |
+
+[^1]: *n.* : 5/4, 16; *n.t.* : 1, 5/2 (adopté 23.06.2006, en vigueur 01.01.2007)
+[^2]: *n.* : 2A, 3A, 6 (note), 6/d, 7 (note), 16/4; *n.t.* : 2, 3, 4, 5, 8, 10, 15 (adopté 27.01.2022, en vigueur 01.04.2022)
+[^3]: *n.* : 8A, 14; *n.t.* : 5, 6, 8, 10, 11, 12 (adopté 16.12.1982, en vigueur 05.02.1983)
+[^4]: *n.t.* : 6/c (adopté 11.10.2012, en vigueur 01.01.2013)
+[^5]: *n.t.* : 7, 9, 10/2 (adopté 24.01.2008, en vigueur 01.07.2008)
+[^6]: *a.* : 8A, 11 (adopté 29.06.2001, en vigueur 01.01.2002)
+[^7]: *n.* : 2/2, 2/3, 11A, 15; *n.t.* : 3/1, 5/2, 7 (adopté 03.10.1985, en vigueur 30.11.1985)
+[^8]: *a.* : 13 (adopté 11.06.1999, en vigueur 01.01.2000)
