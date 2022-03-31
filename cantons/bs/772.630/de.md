@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.630"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend Fernwärme"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.630/versions/5274/show_as_json"
+version: "2022-04-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.630/versions/5494/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3063"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührentarif der IWB Industrielle Werke Basel betreffend Fernwärme[^1]
 
-Vom 6. September 2010 (Stand 1. Oktober 2018)
+Vom 6. September 2010 (Stand 1. April 2022)
 
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>2</sup> Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und aus einem Grundpreis, der sich nach der Netzbelastung der angeschlossenen Apparate richtet. Es gilt:
 
-- a) \* Einheitspreis = 8,15 Rp./kWh, inkl. Kosten für die Teilnahme am Emissionshandelssystem gemäss Bundesgesetz über die Reduktion der CO<sub>2</sub>-Emissionen vom 23. Dezember 2011.
+- a) \* Einheitspreis = 9,25 Rp./kWh, inkl. Kosten für die Teilnahme am Emissionshandelssystem gemäss Bundesgesetz über die Reduktion der CO<sub>2</sub>-Emissionen vom 23. Dezember 2011.
 - b) Grundpreis = CHF 15/kW/Jahr, im Minimum CHF 180/Jahr.
 
 <sup>3</sup> Besondere Bestimmungen:
@@ -61,7 +61,7 @@ KB 21.08.2010
 
 # Anhänge
 
-- [Anhang 01: Anhang: Übergangsbestimmungen](https://www.gesetzessammlung.bs.ch/api/annex_document_dictionaries/8555)
+- [Anhang 01: Anhang: Übergangsbestimmungen](https://www.gesetzessammlung.bs.ch/api/annex_document_dictionaries/10135)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -69,15 +69,15 @@ KB 21.08.2010
 |---|---|---|---|---|
 | 06.09.2010 | 01.10.2010 | Erlass | Erstfassung | KB 21.08.2010 |
 | 09.02.2018 | 01.03.2018 | § 3 Abs. 5 | eingefügt | KB 03.03.2018 |
-| 20.06.2018 | 01.10.2018 | § 1 Abs. 2, lit. a) | geändert | KB 01.09.2018. Übergangsbestimmung siehe Anhang |
 | 20.06.2018 | 01.10.2018 | Anhang 01 | Name und Inhalt geändert | KB 01.09.2018. Übergangsbestimmung siehe Anhang |
+| 04.02.2022 | 01.04.2022 | § 1 Abs. 2, lit. a) | geändert | KB 16.03.2022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.09.2010 | 01.10.2010 | Erstfassung | KB 21.08.2010 |
-| § 1 Abs. 2, lit. a) | 20.06.2018 | 01.10.2018 | geändert | KB 01.09.2018. Übergangsbestimmung siehe Anhang |
+| § 1 Abs. 2, lit. a) | 04.02.2022 | 01.04.2022 | geändert | KB 16.03.2022 |
 | § 3 Abs. 5 | 09.02.2018 | 01.03.2018 | eingefügt | KB 03.03.2018 |
 | Anhang 01 | 20.06.2018 | 01.10.2018 | Name und Inhalt geändert | KB 01.09.2018. Übergangsbestimmung siehe Anhang |
 
