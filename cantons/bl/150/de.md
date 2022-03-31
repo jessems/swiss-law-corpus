@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/207704/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/214998/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3061"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Arbeitsverhältnisse der Mitarbeiterinnen und
 Mitarbeiter des Kantons (Personalgesetz)
-Vom 25. September 1997 (Stand 1. Januar 2018)
+Vom 25. September 1997 (Stand 1. April 2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 81 Abs. 1 Bst. b der Verfassung des Kantons Basel-Landschaft
@@ -602,8 +602,8 @@ die Aussage- oder Publikationspflicht vorsieht.
 Die Verordnung kann Ausnahmen im Zusammenhang mit dem Informationsanspruch der Öffentlichkeit vorsehen.
 § 38a * Meldung von Missständen
 1
-Mitarbeitende sind berechtigt, dem kantonalen Ombudsman Missstände zu
-melden.
+Mitarbeitende sind berechtigt, der kantonalen Ombudsperson Missstände zu
+melden. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1008
@@ -614,9 +614,7 @@ GS 32.1008
 
 2
 
-Eine Meldung an die Öffentlichkeit ist nur zulässig, wenn der Ombudsman
-nach Eingang einer Meldung nicht tätig wird und sie in gutem Glauben sowie
-im öffentlichen Interesse erfolgt.
+Eine Meldung an die Öffentlichkeit ist nur zulässig, wenn die Ombudsperson nach Eingang einer Meldung nicht tätig wird und sie in gutem Glauben sowie im öffentlichen Interesse erfolgt. *
 3
 Zulässige Meldungen verstossen nicht gegen die Verschwiegenheitspflicht
 gemäss § 38 und stellen keine Amtsgeheimnisverletzung im Sinne von Art. 320
@@ -1011,8 +1009,7 @@ Innert 10 Tagen kann Beschwerde erhoben werden: *
 a.
 beim Regierungsrat gegen Verfügungen der verwaltungsinternen Anstellungsbehörde, unter Vorbehalt von Abs. 2;
 a.bis * beim Schulrat gegen Verfügungen der Schulleitung als Anstellungsbehörde;
-b. * beim Kantonsgericht gegen Verfügungen der gerichtlichen Anstellungsbehörde, der Aufsichtsstelle Datenschutz, der Finanzkontrolle sowie des
-Ombudsman.
+b. * beim Kantonsgericht gegen Verfügungen der gerichtlichen Anstellungsbehörde, der Aufsichtsstelle Datenschutz, der Finanzkontrolle und der Ombudsperson.
 2
 Die Anfechtbarkeit von Verfügungen des Regierungsrates als Anstellungsbehörde richtet sich nach der Verwaltungsprozessordnung (VPO) 1).
 3
@@ -1864,6 +1861,46 @@ Inhalt geändert
 
 GS 2017.075
 
+13.01.2022
+
+01.04.2022
+
+§ 38a Abs. 1
+
+geändert
+
+GS 2022.043
+
+13.01.2022
+
+01.04.2022
+
+§ 38a Abs. 2
+
+geändert
+
+GS 2022.043
+
+13.01.2022
+
+01.04.2022
+
+§ 71 Abs. 1, lit. b.
+
+geändert
+
+GS 2022.043
+
+13.01.2022
+
+01.04.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.043
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1008
@@ -2300,6 +2337,26 @@ eingefügt
 
 GS 2017.075
 
+§ 38a Abs. 1
+
+13.01.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.043
+
+§ 38a Abs. 2
+
+13.01.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.043
+
 § 45 Abs. 2
 
 09.02.2017
@@ -2490,6 +2547,16 @@ geändert
 
 GS 2017.075
 
+§ 71 Abs. 1, lit. b.
+
+13.01.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.043
+
 § 71 Abs. 3
 
 21.06.2012
@@ -2570,14 +2637,25 @@ Inhalt geändert
 
 GS 2017.075
 
+Anhang 1
+
+13.01.2022
+
+01.04.2022
+
+Inhalt geändert
+
+GS 2022.043
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1008
 
+Vademecum SGS 150
+
 Erlasstitel
 
-Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen
-und Mitarbeiter des Kantons (Personalgesetz)
+Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz)
 
 SGS-Nr.
 
@@ -2587,154 +2665,140 @@ GS-Nr.
 
 32.1008
 
-Erlassdatum 25. September 1997 (LRV 1996/177)
+Erlassdatum 25.09.1997 (1996/177, Totalrevision Beamtengesetz)
 In Kraft seit
 
-1. April 1998
+01.04.1998
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+> Übersicht Gesetzessammlung des Kantons BL
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Bemerkungen
 
-Bemerkungen
+13.01.2022 2022.043 01.04.2022 2018/158, Einführung des Jobsharing-Modells
+Ombudsperson
+10.09.2020
 
-09.02.2017
+$
 
-2017.075
+$
 
-01.01.2018
+2020/178, Erlass E-GovG
 
-LRV 2016-270
+27.06.2019
 
+$
+
+$
+
+2016/138, Motion «Zusammenführen, was zusammengehört»
+
+09.02.2017 2017.075 01.01.2018 2016/270, Beschwerden/Whistleblowing
 16.05.2013
 
 38.0273
 
-01.01.2015
-
-LRV 2012-176
+01.01.2015 2012/176, Reform berufliche Vorsorge Personal BL
 
 16.05.2013
 
 38.223
 
-01.07.2013
-
-wg. Personalpolitik, -strategie
+01.07.2013 2012/312, Personalpolitik, -strategie
 
 21.06.2012
 
 37.1049
 
-01.01.2013
-
-wg. Änderung GOG, LRV 2012-014
+01.01.2013 2012/014, Teilrevision GOG
 
 14.06.2012
 
 37.1140
 
-01.01.2013
-
-wg. Probezeit, Kündigung usw.
+01.01.2013 2012/013, Probezeit, Kündigung, Abgangsentschädigung
 
 09.02.2012
 
 37.887
 
-01.07.2012
-
-LRV 2011/293
+01.07.2012 2011/293, flankierende Massnahmen Entlastungspaket 12/15
 
 10.02.2011
 
 37.1165
 
-01.01.2013
-
-wg. G Informations- und Datenschutz
+01.01.2013 2010/199, Öffentlichkeitsprinzip im IDG
 
 12.03.2009
 
-37.85
+37.96
 
-01.01.2011
-
-mit EG StPO
+01.01.2011 2008/148, EG StPO und Verfassungsänderung
 
 24.09.2009
 
 36.1192
 
-24.09.2009
+24.09.2009 2009/080, Aufhebung Alterslimite Nebenämter
+
+1/2
+
+Vademecum SGS 150
 
 12.12.2007
 
-36.709
+36.737
 
-01.07.2008
-
-LRV 2007/173
+01.07.2008 2007/173, Revision Datenschutzgesetz zur Anpassung an Schengen/Dublin
 
 16.11.2006
 
 36.203
 
-01.08.2007
-
-LRV 2005/052
+01.08.2007 2005/052, Totalrevision EG ZGB
 
 23.06.2005
 
 35.648
 
-01.07.2005
-
-LRV 2005/077
+01.07.2005 2005/077, Flankierende Massnahmen bei Stellenabbau im Rahmen Projekt GAP
 
 10.06.2004
 
 35.302
 
-01.01.2005
-
-LRV 2004/001
+01.01.2005 2004/001, Teilrevision des Verwaltungsverfahrensgesetzes (EFFILEX)
 
 17.10.2002
 
 34.1065
 
-01/04/2002
-
-LRV 2002/107
+01.04.2002 2002/107, soziale Absicherung nebenamtlicher
+Richterinnen und Richter
 
 06.06.2002
 
 34.666
 
-01.08.2003
+01.08.2003 2001/105, Neue Bildungsgesetzgebung
 
-LRV 2001/105
-
-22.03.2001
+22.02.2001
 
 34.183
 
-01.04.2002
-
-LRV 2000/090
+01.04.2002 2000/090, Weiterführung der Gerichtsreform
 
 24.02.2000
 
 33.1280
 
-01.07.2000
+01.07.2000 1999/275, Anpassung an Statuten PK BL
 
-LRV 1999/275
+2/2
