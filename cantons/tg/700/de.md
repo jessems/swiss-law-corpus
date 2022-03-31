@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "700"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/700/versions/2483/show_as_json"
+version: "2022-04-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/700/versions/2484/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17563"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Baugesetz
 
 (PBG)
 
-vom 21.12.2011 (Stand 01.01.2018)
+vom 21.12.2011 (Stand 01.04.2022)
 
 # 1. Teil: Allgemeine Bestimmungen
 
@@ -807,7 +807,7 @@ vom 21.12.2011 (Stand 01.01.2018)
 - 8. Aussenantennen für den Empfang;
 - 9. unbeleuchtete Eigenreklameanlagen mit einer Fläche bis zu 1.00 m²;
 - 10. geringfügige Änderungen an Fassaden und im Innern bestehender Gebäude;
-- 11. Festhütten und Zelte bis zu einer Standdauer von 14 Tagen;
+- 11. \* Fahrnisbauten bis zu einer Standdauer von insgesamt 90 Tagen pro Kalenderjahr und über den Jahreswechsel nicht länger als drei Monate am Stück. Bei einer Standdauer von mehr als 14 Tagen ist das Vorhaben bis spätestens 14 Tage vor Errichtung der Gemeindebehörde anzuzeigen;
 - 12. das Abstellen von einzelnen Wohnwagen und Booten bis zu einer Dauer von sechs Monaten, sofern die Nachbarschaft nicht übermässig beeinträchtigt wird.
 
 <sup>2</sup> Bestehen Anzeichen dafür, dass keine baubewilligungsfreie Baute gemäss Abs. 1 erstellt wird, verlangt die Gemeindebehörde die Einreichung eines Baugesuchs.
@@ -1029,6 +1029,7 @@ ABl. 1/2012
 | § 27a | 28.05.2014 | 01.01.2015 | eingefügt | 23/2014 |
 | § 76 Abs. 1 | 19.04.2017 | 01.01.2018 | geändert | 17/2017 |
 | § 93 Abs. 1 | 19.04.2017 | 01.01.2018 | geändert | 17/2017 |
+| § 99 Abs. 1, 11. | 08.12.2021 | 01.04.2022 | geändert | 50/2021 |
 | § 122a | 17.08.2016 | 01.04.2017 | eingefügt | 38/2016 |
 
 [^1]: SR 700
