@@ -3,26 +3,22 @@ jurisdiction: "SZ"
 number: "771.110"
 title: "Kantonales Fischereigesetz"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/83770/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/219131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16962"
 format: "pdf"
 ---
 
 771.110
-Kantonales Fischereigesetz (KFG)
-
-1
+Kantonales Fischereigesetz (KFG) 1
 
 (Vom 18. März 2009)
 
 Der Kantonsrat des Kantons Schwyz,
 in Ausführung von Art. 22 des Bundesgesetzes über die Fischerei (BGF) vom
-21. Juni 1991 2 sowie § 9 des Gesetzes über die Fischerei (FiG) vom 10. Mai
-1965, 3 nach Einsicht in Bericht und Vorlage des Regierungsrates,
-
+21. Juni 19912 sowie § 9 des Gesetzes über die Fischerei (FiG) vom 10. Mai
+1965,3 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 beschliesst:
-
 I. Allgemeine Bestimmungen
 §14
 
@@ -34,31 +30,25 @@ Ausübung der Fischerei gemäss dem Gesetz über die Fischerei.
 
 Geltungsbereich
 
-Dieses Gesetz gilt für öffentliche und private Gewässer.
-Abweichende Vereinbarungen mit den Nachbarkantonen über die Fischerei in
+1 Dieses Gesetz gilt für öffentliche und private Gewässer.
+2 Abweichende Vereinbarungen mit den Nachbarkantonen über die Fischerei in
+
 den Grenzgewässern bleiben vorbehalten.
-
-1
-2
-
 II. Patentfischerei
 §3
 
 1. Patente
 
-Es werden folgende Patente erteilt:
+1 Es werden folgende Patente erteilt:
+
 a) Seefischerei vom Ufer aus;
 b) Seefischerei vom Boot aus;
 c) Bachfischerei;
 d) Jugendfischerei;
 e) Berufsfischerei.
-2
-Es können Jahres-, Monats-, Wochen- und Tagespatente erteilt werden. Für die
+2 Es können Jahres-, Monats-, Wochen- und Tagespatente erteilt werden. Für die
 Berufsfischerei werden nur Jahres- und Fünf-Jahrespatente vergeben.
-3
-Die Patente sind persönlich und nicht übertragbar.
-1
-
+3 Die Patente sind persönlich und nicht übertragbar.
 §4
 
 2. Voraussetzungen der Patenterteilung
@@ -69,7 +59,7 @@ a) die das 14. Altersjahr vollendet haben;
 b) die nach § 7 über ausreichende Kenntnisse über Fische und Krebse und die
 tierschutzgerechte Ausübung der Fischerei verfügen;
 c) gegen die keine Verweigerungsgründe vorliegen.
-SRSZ 1.2.2019
+SRSZ 1.2.2023
 
 1
 
@@ -78,17 +68,15 @@ SRSZ 1.2.2019
 
 b) Jugendfischereipatente
 
-Jugendfischereipatente für die Patentarten nach § 3 Abs. 1 Bst. a, b oder c
+1 Jugendfischereipatente für die Patentarten nach § 3 Abs. 1 Bst. a, b oder c
 werden an Jugendliche erteilt:
 a) die zwischen dem vollendeten 10. und 14. Altersjahr sind;
 b) die nach § 7 über ausreichende Kenntnisse über Fische und Krebse und die
 tierschutzgerechte Ausübung der Fischerei verfügen;
 c) gegen die keine Verweigerungsgründe vorliegen.
-2
-Das Jugendfischereipatent berechtigt zur Seefischerei vom Ufer aus. Vom Boot
+2 Das Jugendfischereipatent berechtigt zur Seefischerei vom Ufer aus. Vom Boot
 aus oder in Bächen darf die Patentinhaberin oder der Patentinhaber nur unter
 Aufsicht und Verantwortung einer Inhaberin oder eines Inhabers eines ordentlichen Patentes fischen.
-1
 
 §6
 
@@ -96,44 +84,36 @@ c) Berufsfischereipatente
 
 Berufsfischereipatente werden an Berufsfischerinnen und Berufsfischer erteilt:
 a) die das 18. Altersjahr vollendet haben;
-b) die Gewähr für eine fachkundige und ordnungsgemässe Berufsausübung
-bieten;
+b) die Gewähr für eine fachkundige und ordnungsgemässe Berufsausübung bieten;
 c) gegen die keine Verweigerungsgründe vorliegen.
 §7
 
 d) Sachkundenachweis und Berufsausübung
 
-Der Regierungsrat regelt die Anforderungen an den Nachweis der ausreichenden Kenntnisse über Fische und Krebse und die tierschutzgerechte Ausübung
-der Fischerei zur Erlangung der verschiedenen Patentarten.
-2
-Er orientiert sich dabei an den Vollzugshilfen des Bundes.
-1
+1 Der Regierungsrat regelt die Anforderungen an den Nachweis der ausreichenden
 
+Kenntnisse über Fische und Krebse und die tierschutzgerechte Ausübung der Fischerei zur Erlangung der verschiedenen Patentarten.
+2 Er orientiert sich dabei an den Vollzugshilfen des Bundes.
 §8
 
 e) Verweigerungsgründe
 
 Zum Bezug eines Fischereipatentes nicht berechtigt sind Personen:
 a) denen die Fischereiausübung im Rahmen eines Straf- oder Verwaltungsverfahrens untersagt worden ist;
-b) die eine aufgrund ihrer Ausübung der Fischerei geschuldete Busse, eine
-Patentgebühr, eine Entschädigung oder Verfahrenskosten nicht bezahlt haben;
+b) die eine aufgrund ihrer Ausübung der Fischerei geschuldete Busse, eine Patentgebühr, eine Entschädigung oder Verfahrenskosten nicht bezahlt haben;
 c) welche vorsätzlich oder wiederholt fahrlässig gegen die eidgenössischen oder
 kantonalen Fischereivorschriften verstossen haben.
 §9
 
 f) Patenterteilung
 
-Es besteht kein Rechtsanspruch auf Patenterteilung.
-Der Regierungsrat kann die Anzahl der Patente aus fischereiwirtschaftlichen
-oder anderen öffentlichen Interessen beschränken und zusätzliche Vergabekriterien festlegen.
-3
-Das zuständige Amt legt die Höchstzahl der Berufsfischereipatente für die
-einzelnen Gewässer fest. Bei Neuvergabe der Patente ist bei gleicher Eignung
-jenen Bewerberinnen und Bewerbern der Vorzug zu gewähren, die die Fischerei
-hauptberuflich ausüben und über einen Wohnsitz im Kanton Schwyz verfügen.
-1
-2
+1 Es besteht kein Rechtsanspruch auf Patenterteilung.
+2 Der
 
+Regierungsrat kann die Anzahl der Patente aus fischereiwirtschaftlichen
+oder anderen öffentlichen Interessen beschränken und zusätzliche Vergabekriterien festlegen.
+3 Das zuständige Amt legt die Höchstzahl der Berufsfischereipatente für die einzelnen Gewässer fest. Bei Neuvergabe der Patente ist bei gleicher Eignung jenen
+Bewerberinnen und Bewerbern der Vorzug zu gewähren, die die Fischerei hauptberuflich ausüben und über einen Wohnsitz im Kanton Schwyz verfügen.
 2
 
 771.110
@@ -147,140 +127,124 @@ mehr erfüllt sind.
 
 4. Vorweispflicht
 
-Die Inhaberin oder der Inhaber eines Fischereipatentes hat dieses den berechtigten Aufsichts- und Kontrollorganen auf Verlangen vorzuweisen und sich auszuweisen.
-2
-Gleiches gilt gegenüber Eigentümerinnen oder Eigentümern, deren Grundstücke entlang der Wasserlinie zum Zwecke der Ausübung der Fischerei begangen
-werden.
-1
+1 Die Inhaberin oder der Inhaber eines Fischereipatentes hat dieses den berech-
 
+tigten Aufsichts- und Kontrollorganen auf Verlangen vorzuweisen und sich auszuweisen.
+2 Gleiches gilt gegenüber Eigentümerinnen oder Eigentümern, deren Grundstücke
+entlang der Wasserlinie zum Zwecke der Ausübung der Fischerei begangen werden.
 § 12
 
 5. Gäste, Familienangehörige, Gehilfinnen und Gehilfen
 
-Inhaberinnen und Inhabern eines Jahrespatentes für die Seefischerei vom Boot
-aus kann eine Gästekarte erteilt werden. Diese berechtigt sie, unter ihrer Aufsicht einen Gast mitfischen zu lassen. Ausgenommen sind Personen, denen die
-Fischereiausübung untersagt worden ist (§ 8 Bst. a).
-2
-Die Gästekarte erlaubt weder den Einsatz zusätzlicher Fanggeräte noch die
-Erhöhung des Fangkontingentes.
-3
-Die Ehegattin bzw. der Ehegatte, die eingetragene Partnerin bzw. der eingetragene Partner sowie minderjährige Nachkommen der Patentinhaberin oder des
+1 Inhaberinnen und Inhabern eines Jahrespatentes für die Seefischerei vom Boot
+
+aus kann eine Gästekarte erteilt werden. Diese berechtigt sie, unter ihrer Aufsicht
+einen Gast mitfischen zu lassen. Ausgenommen sind Personen, denen die Fischereiausübung untersagt worden ist (§ 8 Bst. a).
+2 Die Gästekarte erlaubt weder den Einsatz zusätzlicher Fanggeräte noch die Erhöhung des Fangkontingentes.
+3 Die Ehegattin bzw. der Ehegatte, die eingetragene Partnerin bzw. der eingetragene Partner sowie minderjährige Nachkommen der Patentinhaberin oder des
 Patentinhabers sind berechtigt, unter deren oder dessen Aufsicht mitzufischen.
 Die Einschränkungen gemäss Abs. 1 und 2 gelten sinngemäss.
-4
-Berufsfischerinnen und Berufsfischer dürfen unter ihrer Aufsicht und Verantwortung eine Gehilfin oder einen Gehilfen beiziehen. Diese oder dieser muss das
-15. Altersjahr vollendet haben und darf die Fischerei nur in Begleitung der
-Patentinhaberin oder des Patentinhabers ausüben. In ausserordentlichen Fällen
-können befristete Ausnahmen bewilligt werden.
-1
-
+4 Berufsfischerinnen und Berufsfischer dürfen unter ihrer Aufsicht und Verantwortung eine Gehilfin oder einen Gehilfen beiziehen. Diese oder dieser muss das
+15. Altersjahr vollendet haben und darf die Fischerei nur in Begleitung der Patentinhaberin oder des Patentinhabers ausüben. In ausserordentlichen Fällen können befristete Ausnahmen bewilligt werden.
 § 13
 
 6. Patentgebühren
 a) Grundsatz
 
-1
-Der Regierungsrat legt die Gebühren für Fischereipatente und Gästekarten
-innerhalb der Bandbreiten nach §§ 14 bis 16 fest.
-2
-Personen bis zum vollendeten 16. Altersjahr entrichten eine reduzierte Gebühr.
-3
-Personen ohne Wohnsitz im Kanton Schwyz entrichten höchstens die dreifache
+1 Der Regierungsrat legt die Gebühren für Fischereipatente und Gästekarten inner-
+
+halb der Bandbreiten nach §§ 14 bis 16 fest.
+2 Personen bis zum vollendeten 16. Altersjahr entrichten eine reduzierte Gebühr.
+3 Personen ohne Wohnsitz im Kanton Schwyz entrichten höchstens die dreifache
 Gebühr. Hält bei Konkordatsseen ihr Wohnsitzkanton Gegenrecht, so entrichten
-sie für die auf den betreffenden Seeteil beschränkten Patente die einfache
-Gebühr.
-4
-Die Gebühreneinnahmen haben die Aufwendungen des Kantons für die Fischereiaufsicht, das Patentwesen sowie die Bewirtschaftung der Patentgewässer zu
+sie für die auf den betreffenden Seeteil beschränkten Patente die einfache Gebühr.
+4 Die Gebühreneinnahmen haben die Aufwendungen des Kantons für die Fischereiaufsicht, das Patentwesen sowie die Bewirtschaftung der Patentgewässer zu
 decken.
-
-SRSZ 1.2.2019
-
-3
-
-771.110
 § 14
 
 b) Seefischerei
 
 Für die Seefischerei werden folgende Gebühren erhoben:
+SRSZ 1.2.2023
+
+3
+
+771.110
 Seefischerei vom Ufer aus:
 Jahrespatent
-Fr. 80.- bis Fr. 120.Monatspatent
-Fr. 30.- bis Fr. 50.Wochenpatent
-Fr. 25.- bis Fr. 40.Tagespatent
-Fr. 15.- bis Fr. 25.Seefischerei vom Boot aus:
+Monatspatent
+Wochenpatent
+Tagespatent
+Seefischerei vom Boot aus:
 Jahrespatent
-Fr. 170.- bis Fr. 260.Monatspatent
-Fr. 75.- bis Fr. 120.Wochenpatent
-Fr. 50.- bis Fr. 90.Tagespatent
-Fr. 20.- bis Fr. 40.Gästekarten für Jahrespatent
-Fr. 40.- bis Fr. 60.§ 15
+Monatspatent
+Wochenpatent
+Tagespatent
+Gästekarten für Jahrespatent
+§ 15
+
+Fr.   80.-- bis Fr. 120.-Fr.   30.-- bis Fr.   50.-Fr.   25.-- bis Fr.   40.-Fr.   15.-- bis Fr.   25.-Fr. 170.-- bis Fr. 260.-Fr.   75.-- bis Fr. 120.-Fr.   50.-- bis Fr.   90.-Fr.   20.-- bis Fr.   40.-Fr.   40.-- bis Fr.   60.--
 
 c) Bachfischerei
 
 Für die Bachfischerei werden folgende Gebühren erhoben:
 Jahrespatent
-Fr. 155.- bis Fr. 230.Monatspatent
-Fr. 75.- bis Fr. 120.Wochenpatent
-Fr. 60.- bis Fr. 100.Tagespatent
-Fr. 30.- bis Fr. 60.§ 16
+Fr. 155.-- bis Fr. 230.-Monatspatent
+Fr.   75.-- bis Fr. 120.-Wochenpatent
+Fr.   60.-- bis Fr. 100.-Tagespatent
+Fr.   30.-- bis Fr.   60.-§ 16
 
 d) Berufsfischerei
 
 Für die Berufsfischerei werden folgende Gebühren pro Jahr erhoben:
 Grundgebühr
-Fr. 170.- bis Fr. 260.1 Satz Grundnetze
-Fr. 120.- bis Fr. 190.1 Satz Schwebnetze
-Fr. 240.- bis Fr. 450.Ankersatz
-Fr. 80.- bis Fr. 130.Landgarn
-Fr. 90.- bis Fr. 150.-
-
-III. Pachtfischerei
+Fr. 170.-- bis Fr. 260.-1 Satz Grundnetze
+Fr. 120.-- bis Fr. 190.-1 Satz Schwebnetze
+Fr. 240.-- bis Fr. 450.-Ankersatz
+Fr.   80.-- bis Fr. 130.-Landgarn
+Fr.   90.-- bis Fr. 150.-III. Pachtfischerei
 § 17
 
 Pachtverträge
 
-Die Verpachtung der Fischereigewässer nach § 4 Abs. 1 Bst. b des Gesetzes
+1 Die
+
+Verpachtung der Fischereigewässer nach § 4 Abs. 1 Bst. b des Gesetzes
 über die Fischerei erfolgt im Rahmen einer öffentlichen Ausschreibung. Vorbehalten bleibt die Verlängerung eines bestehenden Pachtvertrages.
-2
-Zu berücksichtigen sind namentlich die Gewähr für eine ordnungsgemässe und
+2 Zu berücksichtigen sind namentlich die Gewähr für eine ordnungsgemässe und
 fachkundige Bewirtschaftung des Gewässers sowie die Höhe des Pachtzinses.
 Kantonsbewohnerinnen und -bewohner geniessen bei gleicher Eignung und
 gleichwertigem Pachtzinsangebot den Vorzug.
-3
-Die Rechte und Pflichten der Vertragsparteien sind in einer schriftlichen Vereinbarung zu regeln.
-1
-
-4
-
-771.110
+3 Die Rechte und Pflichten der Vertragsparteien sind in einer schriftlichen Vereinbarung zu regeln.
 § 18
 
 Pachtnutzung
 
-Die Pächterin oder der Pächter kann verpflichtet werden, Patente für die Fischerei im Pachtgewässer an Personen abzugeben, welche die Voraussetzungen
-nach §§ 4 oder 5 erfüllen.
-2
-Eine Unterpacht ist nicht zulässig.
-3
-Der Regierungsrat erlässt besondere Vorschriften für die Fischerei in Pachtgewässern.
-1
+1 Die Pächterin oder der Pächter kann verpflichtet werden, Patente für die Fische-
 
+rei im Pachtgewässer an Personen abzugeben, welche die Voraussetzungen nach
+§§ 4 oder 5 erfüllen.
+4
+
+771.110
+2 Eine Unterpacht ist nicht zulässig.
+3 Der Regierungsrat erlässt besondere Vorschriften für die Fischerei in Pachtge-
+
+wässern.
 IV. Ausübung der Fischerei
 § 19
 
 Grundsatz
 
-Die Fischerei darf nur ausüben, wer aufgrund des Freiangelrechtes, eines
-Patentes oder als Gast, Familienmitglied, Gehilfin oder Gehilfe nach § 12 dazu
-berechtigt ist.
-2
-Fische und Krebse dürfen nicht unnötig verletzt werden. Sie sind fachgerecht
-zu behandeln und zu töten.
-3
-Bei der Ausübung der Fischerei dürfen weder Menschen noch Sachwerte geschädigt oder gefährdet werden. Auf die Umwelt ist Rücksicht zu nehmen.
-1
+1 Die Fischerei darf nur ausüben, wer aufgrund des Freiangelrechtes, eines Patentes
 
+oder als Gast, Familienmitglied, Gehilfin oder Gehilfe nach § 12 dazu berechtigt ist.
+2 Fische und Krebse dürfen nicht unnötig verletzt werden. Sie sind fachgerecht zu
+
+behandeln und zu töten.
+3 Bei der Ausübung der Fischerei dürfen weder Menschen noch Sachwerte ge-
+
+schädigt oder gefährdet werden. Auf die Umwelt ist Rücksicht zu nehmen.
 § 20 6
 
 Schutzbestimmungen und Gerätschaften
@@ -297,276 +261,234 @@ Fischarten;
 g) die Einschränkung von sportlichen Betätigungen, wenn dies zum Schutz der
 Fische, Krebse und Fischnährtiere sowie deren Lebensräume erforderlich ist;
 h) die Führung der Fangstatistik.
-
 V. Förderung der Fischerei
 § 21
 
 1. Schutz der Lebensräume
 a) Grundsatz
 
-Der Kanton sorgt dafür, dass die Lebensräume von Fischen, Krebsen und
-Fischnährtieren erhalten und nach Möglichkeit verbessert werden.
-
-SRSZ 1.2.2019
-
-5
-
-771.110
+Der Kanton sorgt dafür, dass die Lebensräume von Fischen, Krebsen und Fischnährtieren erhalten und nach Möglichkeit verbessert werden.
 § 22
 
 b) Kantonsbeiträge
 
-Der Kantonsrat kann im Rahmen des Voranschlages Beiträge an Massnahmen
-zur Verbesserung der Lebensbedingungen der Wassertiere sowie zur lokalen
-Wiederherstellung oder Verbesserung ihrer Lebensräume gewähren.
-2
-Die Beitragsgewährung setzt voraus, dass:
+1 Der Kantonsrat kann im Rahmen des Voranschlages Beiträge an Massnahmen
+
+zur Verbesserung der Lebensbedingungen der Wassertiere sowie zur lokalen Wiederherstellung oder Verbesserung ihrer Lebensräume gewähren.
+2 Die Beitragsgewährung setzt voraus, dass:
 a) ein erheblicher fischereilicher Nutzen resultiert,
-b) Laichgebiete und Lebensräume geschaffen, zugänglich gemacht oder vernetzt werden,
+b) Laichgebiete und Lebensräume geschaffen, zugänglich gemacht oder vernetzt
+werden,
+SRSZ 1.2.2023
+
+5
+
+771.110
 c) die Artenvielfalt erhöht wird oder
 d) bedrohte Arten gefördert werden.
-1
-
 § 23
 
 c) Technische Eingriffe in Gewässer
 
 Technische Eingriffe in Gewässer (Art. 8 ff. BGF) erfordern eine Stellungnahme
-der zuständigen Fischereibehörde. Im Übrigen richtet sich das Baubewilligungsverfahren nach dem Planungs- und Baugesetz. 7
+der zuständigen Fischereibehörde. Im Übrigen richtet sich das Baubewilligungsverfahren nach dem Planungs- und Baugesetz.7
 § 24
 
 2. Bewirtschaftung
 a) Grundsatz
 
-Die Bewirtschaftung der Fischgewässer erfolgt durch das zuständige Amt und
-ist insbesondere darauf auszurichten, dass:
-a) die natürliche Artenvielfalt und der Bestand einheimischer Fische und Krebse erhalten bleiben;
+1 Die Bewirtschaftung der Fischgewässer erfolgt durch das zuständige Amt und ist
+
+insbesondere darauf auszurichten, dass:
+a) die natürliche Artenvielfalt und der Bestand einheimischer Fische und Krebse
+erhalten bleiben;
 b) eine Übernutzung von Fischen und Krebsen verhindert wird;
 c) wo nötig Besatzmassnahmen erfolgen, um die Attraktivität der Fischerei zu
 fördern.
-2
-Mittels Vereinbarung können auch Pächterinnen und Pächter oder andere
-geeignete Personen damit betraut werden.
-1
-
+2 Mittels Vereinbarung können auch Pächterinnen und Pächter oder andere geeignete Personen damit betraut werden.
 § 25
 
 b) Sonderfänge
 
-Das zuständige Amt kann im Interesse der Artenvielfalt und des Bestandes
-einheimischer Fische, Krebse und Fischnährtiere sowie zu wissenschaftlichen
-Zwecken Sonderfänge durchführen.
-2
-Es kann Berufsfischerinnen und Berufsfischer sowie andere geeignete Personen dazu ermächtigen.
-1
+1 Das zuständige Amt kann im Interesse der Artenvielfalt und des Bestandes ein-
 
+heimischer Fische, Krebse und Fischnährtiere sowie zu wissenschaftlichen Zwecken Sonderfänge durchführen.
+2 Es kann Berufsfischerinnen und Berufsfischer sowie andere geeignete Personen
+dazu ermächtigen.
 § 26
 
 c) Fischzucht
 
-Der Kanton kann eine eigene Fischzucht zur Erbrütung und Aufzucht einheimischer Arten und lokaler Rassen von Fischen und Krebsen betreiben.
-2
-Das zuständige Departement kann mittels Vereinbarungen Dritte zum Führen
+1 Der Kanton kann eine eigene Fischzucht zur Erbrütung und Aufzucht einheimi-
+
+scher Arten und lokaler Rassen von Fischen und Krebsen betreiben.
+2 Das zuständige Departement kann mittels Vereinbarungen Dritte zum Führen
 einer eigenen Fischzucht ermächtigen.
-3
-Das zuständige Amt kann Dienstleistungen Dritter beiziehen.
-1
-
-6
-
-771.110
+3 Das zuständige Amt kann Dienstleistungen Dritter beiziehen.
 § 27
 
 3. Information und Beratung
 
 Das zuständige Amt sorgt für die Information und Beratung der Behörden sowie
 für die Information der Bevölkerung über die Pflanzen- und Tierwelt der Gewässer.
-
 VI. Organisation
 § 28
 
 a) Regierungsrat
 
-Der Regierungsrat übt die Oberaufsicht über die Fischereigesetzgebung aus.
-Er ist insbesondere zuständig für:
-a) den Abschluss von interkantonalen Vereinbarungen über die Fischerei in
-interkantonalen Gewässern, unter Vorbehalt der Zuständigkeit des Kantonsrates;
+1 Der Regierungsrat übt die Oberaufsicht über die Fischereigesetzgebung aus.
+
+6
+
+771.110
+2 Er ist insbesondere zuständig für:
+
+a) den Abschluss von interkantonalen Vereinbarungen über die Fischerei in interkantonalen Gewässern, unter Vorbehalt der Zuständigkeit des Kantonsrates;
 b) den Abschluss von Pachtverträgen;
 c) den Abschluss von Vollzugsvereinbarungen;
 d) die Ernennung der Mitglieder der Fischereikommission.
-3
-Er kann insbesondere nähere Bestimmungen über die administrativen Pflichten
+3 Er kann insbesondere nähere Bestimmungen über die administrativen Pflichten
 der Fischerinnen und Fischer erlassen.
-1
-2
-
 § 29
 
 b) Departement und Amt
 
-Das vom Regierungsrat bezeichnete Departement nimmt für den Regierungsrat
+1 Das vom Regierungsrat bezeichnete Departement nimmt für den Regierungsrat
+
 die Aufsicht über die Fischereigesetzgebung wahr und kann insbesondere nähere
 Bestimmungen über die Fischereiaufsicht erlassen.
-2
-Es kann geeigneten Personen einzelne Aufgaben der Fischereiaufsicht übertragen.
-3
-Das zuständige Amt vollzieht die Fischereigesetzgebung und trifft alle notwendigen Massnahmen und Verfügungen, soweit weder Bundesrecht noch kantonales Recht ein anderes Organ für zuständig erklären.
-1
-
+2 Es kann geeigneten Personen einzelne Aufgaben der Fischereiaufsicht übertragen.
+3 Das zuständige Amt vollzieht die Fischereigesetzgebung und trifft alle notwendigen Massnahmen und Verfügungen, soweit weder Bundesrecht noch kantonales
+Recht ein anderes Organ für zuständig erklären.
 § 30
 
 c) Fischereikommission
 
-Die Fischereikommission berät die Vollzugsbehörden.
-Sie besteht aus höchstens neun Mitgliedern, die vom Regierungsrat für eine
+1 Die Fischereikommission berät die Vollzugsbehörden.
+2 Sie besteht aus höchstens neun Mitgliedern, die vom Regierungsrat für eine
+
 Amtsdauer von vier Jahren ernannt werden.
-3
-Von Amtes wegen gehören ihr die Vorsteherin oder der Vorsteher des zuständigen Departementes und mit beratender Stimme die Vorsteherin oder der Vorsteher des zuständigen Amtes an. Die Departementsvorsteherin oder der Departementsvorsteher führt den Vorsitz.
-4
-Der kantonale Fischereiverband hat Anspruch auf eine angemessene Vertretung
+3 Von Amtes wegen gehören ihr die Vorsteherin oder der Vorsteher des zuständigen
+
+Departementes und mit beratender Stimme die Vorsteherin oder der Vorsteher des
+zuständigen Amtes an. Die Departementsvorsteherin oder der Departementsvorsteher führt den Vorsitz.
+4 Der kantonale Fischereiverband hat Anspruch auf eine angemessene Vertretung
 in der Kommission.
-1
-2
-
-SRSZ 1.2.2019
-
-7
-
-771.110
 VII. Verfahren und Rechtsschutz
 § 31
 
 1. Verwaltungsverfahren
 
-Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach dem Verwaltungsrechtspflegegesetz. 8
-2
-Abweichende Bestimmungen dieses Gesetzes und des Bundesrechts bleiben
+1 Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entschei-
+
+den richtet sich nach dem Verwaltungsrechtspflegegesetz.8
+Bestimmungen dieses Gesetzes und des Bundesrechts bleiben
 vorbehalten.
-1
+
+2 Abweichende
 
 § 32
 
 2. Verwaltungsmassnahmen und polizeiliche Befugnisse
 
-Das zuständige Amt kann alle Verwaltungsmassnahmen treffen, die zum Vollzug der Fischereigesetzgebung erforderlich sind.
-2
-Es kann insbesondere:
+1 Das zuständige Amt kann alle Verwaltungsmassnahmen treffen, die zum Vollzug
+
+der Fischereigesetzgebung erforderlich sind.
+2 Es kann insbesondere:
+
+SRSZ 1.2.2023
+
+7
+
+771.110
 a) Verwarnungen aussprechen;
-b) bei schwerer oder wiederholter Widerhandlung gegen die Fischerei- oder
-Tierschutzgesetzgebung oder wenn eine Person nicht in der Lage oder gewillt
-ist, die Fischerei ohne Störung Dritter auszuüben, die Ausübung der Fischerei für ein bis höchstens fünf Jahre untersagen.
-3
-Die mit der Fischereiaufsicht betrauten Mitarbeiterinnen und Mitarbeiter des
+b) bei schwerer oder wiederholter Widerhandlung gegen die Fischerei- oder Tierschutzgesetzgebung oder wenn eine Person nicht in der Lage oder gewillt ist,
+die Fischerei ohne Störung Dritter auszuüben, die Ausübung der Fischerei für
+ein bis höchstens fünf Jahre untersagen.
+3 Die mit der Fischereiaufsicht betrauten Mitarbeiterinnen und Mitarbeiter des
 zuständigen Amtes sind bei begründetem Verdacht der Widerhandlung gegen die
 Fischereigesetzgebung befugt:
 a) Personalien festzustellen;
 b) Anlagen, Boote, Fahrzeuge und Behälter zu durchsuchen;
-c) verbotene Fanggeräte und widerrechtlich gefangene Fische oder Krebse
-sicherzustellen;
-1
-
+c) verbotene Fanggeräte und widerrechtlich gefangene Fische oder Krebse sicherzustellen;
 VIII. Straf-, Übergangs- und Schlussbestimmungen
 § 33 9
 
 1. Strafbestimmungen
 a) Strafbare Widerhandlungen
 
-Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
+1 Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
+
 a) die patentpflichtige Fischerei ohne gültiges Patent ausübt;
 b) trotz eines Verbots der Fischereiausübung vom Freiangelrecht Gebrauch
 macht;
-c) Schonzeiten, Schongebiete oder Schonmasse missachtet;
+c) Schutz- oder Schongebiete missachtet;
 d) Fischereiverbote missachtet;
 e) die Fischerei nicht tierschutzgerecht ausübt;
 f) beim Fischfang unerlaubte Fang- und Hilfsgeräte verwendet oder sich unerlaubter Fangmethoden bedient;
 g) ohne Ermächtigung des zuständigen Amtes Sonderfänge durchführt;
 h) die Fangstatistik nicht oder unzureichend führt;
-i) die Begehung eines Privatgrundstückes entlang der Wasserlinie zur Ausübung der Fischerei verhindert.
+i) die Begehung eines Privatgrundstückes entlang der Wasserlinie zur Ausübung
+der Fischerei verhindert.
 j) die Kontrolle durch die Fischereiaufsichtsorgane behindert;
-
-1
-
-8
-
-771.110
 k) zum Schutz der Fische, Krebse und Fischnährtiere sowie deren Lebensräume
 angeordnete Einschränkungen von sportlichen Aktivitäten missachtet.
-l) bei der Fischereiausübung das Fischereipatent oder die Gästekarte nicht
-mitführt;
+l) bei der Fischereiausübung das Fischereipatent oder die Gästekarte nicht mitführt;
 m) die maximalen Tagesfangzahlen missachtet.
-2
-Versuch und Gehilfenschaft sind strafbar.
-3
-Die mit der Fischereiaufsicht betrauten Mitarbeiterinnen und Mitarbeiter des
-zuständigen Amtes zeigen Widerhandlungen bei der zuständigen Strafverfolgungsbehörde an, sofern nicht das Ordnungsbussenverfahren zur Anwendung
-gelangt.
+2 Versuch und Gehilfenschaft sind strafbar.
+3 Die mit der Fischereiaufsicht betrauten Mitarbeiterinnen und Mitarbeiter des
+zuständigen Amtes zeigen Widerhandlungen bei der zuständigen Strafverfolgungsbehörde an, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt.
+4 Vorbehalten bleiben die Strafbestimmungen des Bundesrechts.
 § 34
 
 b) Mitteilungspflicht
 
-Alle richterlichen Verfügungen und Urteile, die Widerhandlungen gegen die
-Fischereigesetzgebung betreffen, sind dem zuständigen Amt zuzustellen.
+Alle richterlichen Verfügungen und Urteile, die Widerhandlungen gegen die Fischereigesetzgebung betreffen, sind dem zuständigen Amt zuzustellen.
+8
+
+771.110
 § 35
 
 2. Übergangsbestimmung
 
-Personen, die zwischen dem 1. Januar 2004 und dem 31. Dezember 2008
-mindestens ein ordentliches Monats- oder Jahrespatent gelöst haben, sind vom
-Sachkundenachweis nach § 7 befreit.
+Personen, die zwischen dem 1. Januar 2004 und dem 31. Dezember 2008 mindestens ein ordentliches Monats- oder Jahrespatent gelöst haben, sind vom Sachkundenachweis nach § 7 befreit.
 § 36
 
 3. Aufhebung bisherigen Rechts
 
-Die Kantonale Fischereiverordnung vom 9. September 1976 10 wird aufgehoben.
+Die Kantonale Fischereiverordnung vom 9. September 197610 wird aufgehoben.
 § 37 11
 
 4. Referendum, Publikation, Inkrafttreten
 
-Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
-2
-Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
-3
-Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens. 12
-1
+1 Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantons-
 
-1
+verfassung.
+2 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens.12
 
-Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+1 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+
 22-62 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung,
-GS 23-80as), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97)
-und vom 25. Mai 2016 (JWG, GS 24-72c).
-2
-SR 923.0.
-3
-SRSZ 771.100.
-4
-Fassung vom 25. September 2013.
-5
-Abs. 1 in der Fassung vom 25. September 2013.
-6
-Bst. g in der Fassung vom und Bst. h neu eingefügt am 25. Mai 2016.
-7
-SRSZ 400.100.
-8
-SRSZ 234.110.
-9
-Abs. 1 Bst. l und m neu eingefügt am 25. Mai 2016.
-10
-GS 16-789.
+GS 23-80as), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97),
+vom 25. Mai 2016 (JWG, GS 24-72c) und vom 17. November 2021 (KOBG, GS 26-56e).
+2 SR 923.0.
+3 SRSZ 771.100.
+4 Fassung vom 25. September 2013.
+5 Abs. 1 in der Fassung vom 25. September 2013.
+6 Bst. g in der Fassung vom und Bst. h neu eingefügt am 25. Mai 2016.
+7 SRSZ 400.100.
+8 SRSZ 234.110.
+9 Abs. 1 Bst. l und m neu eingefügt am 25. Mai 2016; Abs. 1 Bst. c in der Fassung vom und Abs. 4
+neu eingefügt am 17. November 2021.
+10 GS 16-789.
+11 Abs. 1 und 2 in der Fassung vom 25. September 2013, Überschrift in der Fassung vom 17. Dezember 2013.
+12 1. Januar 2010 (Abl 2009 2821); Änderungen vom 25. September 2013 am 1. Januar 2014
+(Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. Mai
+2016 am 1. Mai 2018 (Abl 2018 689) und vom 17. November 2021 am 1. April 2022 (Abl 2022
+821) in Kraft getreten.
 
-SRSZ 1.2.2019
+SRSZ 1.2.2023
 
 9
-
-771.110
-11
-
-Abs. 1 und 2 in der Fassung vom 25. September 2013, Überschrift in der Fassung vom 17.
-Dezember 2013.
-12
-1. Januar 2010 (Abl 2009 2821); Änderungen vom 25. September 2013 am 1. Januar 2014
-(Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25.
-Mai 2016 am 1. Mai 2018 (Abl 2018 689) in Kraft getreten.
-
-10
