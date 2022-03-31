@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/766"
 title: "Ordinanza del 1° novembre 2017 sulla promozione della produzione di elettricità generata a partire da energie rinnovabili (Ordinanza sulla promozione dell'energia, OPEn)"
 short: "OPEn"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-766-20220101-it-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2017-766-20220401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla promozione della produzione di elettricità generata<br>a par
 
 (Ordinanza sulla promozione dell’energia, OPEn)
 
-del 1° novembre 2017 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 1° novembre 2017 (Stato 1° aprile 2022)
 
 Il Consiglio federale svizzero,
 
@@ -1873,7 +1873,7 @@ Allegato 2.3
 ## 1 Impianti di incenerimento dei rifiuti (IIR)
 
 - 1.1 Requisiti energetici minimi
-- Un contributo d’investimento viene accordato soltanto se l’impianto presenta un’efficienza energetica netta (EEN) equivalente almeno allo 0,65.
+- Un contributo d’investimento viene accordato soltanto se il nuovo impianto o l’ampliamento considerevole presentano un’efficienza energetica netta (EEN) equivalente almeno allo 0,9; nel caso di rinnovamenti considerevoli la EEN deve essere pari almeno allo 0,85.
 - 1.2 Contenuto della domanda
 -
   La domanda deve contenere almeno le indicazioni e i documenti seguenti:
