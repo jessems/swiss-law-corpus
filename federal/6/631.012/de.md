@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2022-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20220315/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20220315-de-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20220401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EFD <br>über Zollerleichterungen für Waren <br>je nach Verwendu
 
 (Zollerleichterungsverordnung, ZEV)
 
-vom 4. April 2007 (Stand am 15. März 2022)
+vom 4. April 2007 (Stand am 1. April 2022)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -374,7 +374,7 @@ Anhang 1
 | 1003. 90 49 | Gerste | zur Herstellung von Malzextrakten für Nahrungsmittel | 1.85 |
 | 1004. 10 00 | *Avena Strigosa* Schreb. | zur Gründüngung | —.10 |
 | 1005. 90 29 | Maiskörner | zur Herstellung von Pop-Corn zur menschlichen Ernährung | —.50 |
-| 1007. 90 29 | Körnersorghum | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 4.–– |
+| 1007. 90 29 | Körnersorghum | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
 | 1008. 10 29 | Buchweizen | zur Herstellung von Nahrungsmitteln ohne Futtermittelanfall | —.60 |
 | 1008. 10 29 | Buchweizen | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 2.–– |
 | 1008. 29 29 | Hirse | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
@@ -410,7 +410,7 @@ Anhang 1
 | 1104. 29 18 | Anders bearbeitete Körner von Weizen, Roggen, Mengkorn oder Triticale, geschält oder gerollt | zu technischen Zwecken | 40.— |
 | 1104. 29 22 | Anders bearbeitete Körner von Hirse | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | ––.85 |
 | 1104. 29 22 | Anders bearbeitete Körner von Hirse | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
-| 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 3.–– |
+| 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 2.40 |
 | 1104. 29 32 | Anders bearbeitete Körner von Gerste | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 29 99 | Anders bearbeitete Körner von anderem Getreide | zur menschlichen Ernährung ohne Futtermittelanfall | 10.— |
 | 1104. 30 89 | Weizenkeime | zur Teilentfettung für die menschliche Ernährung | 28.80 |
