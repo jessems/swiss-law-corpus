@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/209011/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/221824/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "pdf"
 ---
@@ -17,8 +17,7 @@ Dekret
 zum Gesetz über die Organisation und die
 Geschäftsführung des Landrats (Geschäftsordnung des
 Landrats)
-Vom 21. November 1994 (Stand 1. Oktober 2021)
-
+Vom 21. November 1994 (Stand 1. April 2022)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 70 Abs. 2 der Kantonsverfassung1),
 beschliesst:
@@ -96,7 +95,6 @@ Zusammensetzung und Höhe der Entschädigung
 1
 Die Entschädigung setzt sich zusammen aus einem jährlichen Grundbetrag
 von CHF 4'400.–, einem Sitzungsgeld von CHF 50.– pro Stunde und einer Wegentschädigung von CHF 0.70 pro Kilometer. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -104,8 +102,6 @@ GS 32.77
 3
 
 131.1
-
-2
 
 Mit dem jährlichen Grundbetrag werden die Aufwendungen für Aktenstudium,
 Partei- und Öffentlichkeitsarbeit, Verpflegung, Erwerbsausfall, Betreuungsaufgaben, sonstige Inkonvenienzen, Vorsorgeaufwand, Versicherung und dergleichen abgegolten.
@@ -116,6 +112,8 @@ Ausarbeitung von Kommissionsberichten ausgerichtet. Angebrochene Stunden
 werden auf die nächste halbe Stunde aufgerundet. *
 4
 Als Wegentschädigung kann ein Jahresabonnement des regionalen Tarifverbundes bezogen werden.
+2
+
 § 10
 Ausserordentliche Entschädigungen
 1
@@ -208,7 +206,6 @@ c.
 Sie weist die Vorlagen und Eingaben an eine oder mehrere Kommissionen und bestimmt die Federführung.
 d.
 Sie stellt dem Landrat Antrag über die Bildung und Grösse von Spezialkommissionen und die direkte Behandlung von Vorlagen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -237,7 +234,6 @@ g.
 h.
 i.
 j.
-
 k.
 l.
 m.
@@ -375,8 +371,6 @@ GS 32.77
 
 131.1
 
-2
-
 Die Minderheiten haben das Recht, gleichzeitig mit dem Kommissionsbericht
 eigene Berichte zu veröffentlichen.
 3
@@ -385,6 +379,8 @@ Antrag auf Kenntnisnahme stellen.
 4
 Beschliesst eine Kommission, eine Vorlage vorläufig zurückzustellen, so hat
 sie dem Landrat einen entsprechenden Antrag zu unterbreiten.
+2
+
 3.2.2 Ständige Kommissionen
 § 30
 Bestand, Wahl und Amtsdauer
@@ -496,7 +492,6 @@ Motionen und Postulate, die nicht innert der gesetzlichen Frist seit der
 Die Geschäftsprüfungskommission besteht aus 15 Mitgliedern.
 3
 …*
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -700,7 +695,6 @@ Behandlung von Motionen und Postulaten
 Motionen und Postulate sind bis 15 Minuten nach dem Beginn der Landratssitzung schriftlich und unterzeichnet beim Landratspräsidium einzureichen. Sie
 können an der gleichen Sitzung mündlich begründet werden.
 *
-2
 
 Der Landrat berät Motionen und Postulate an einer der folgenden Landratssitzungen im Anschluss an die Stellungnahme des Regierungsrats. Er entscheidet, ob sie an den Regierungsrat überwiesen werden sollen. *
 2bis
@@ -722,6 +716,8 @@ Motion in ein Postulat umwandeln. *
 6
 Ein Antrag auf Verkürzung der Behandlungsfrist einer Motion oder eines Pos tulats muss bei der Einreichung im Wortlaut des Vorstosses enthalten sein.
 Über den Antrag ist unmittelbar nach dem Überweisungsbeschluss abzustimmen. *
+2
+
 § 46
 Erfüllung und Abschreibung von Motionen und Postulaten
 1
@@ -740,11 +736,11 @@ GS 32.77
 
 131.1
 
-2
-
 Über den Stand der Bearbeitung von Motionen und Postulaten, die nicht innert der gesetzlichen Frist seit ihrer Überweisung erfüllt sind, hat der Regierungsrat gleichzeitig mit dem Jahresbericht eine besondere Vorlage zu unterbreiten. Der Landrat entscheidet, ob diese Motionen und Postulate aufrecht erhalten bleiben oder abgeschrieben werden. *
 3
 ... *
+2
+
 § 47
 Verfahrenspostulat
 1
@@ -780,7 +776,6 @@ Fragestunde
 Die Fragestunde findet zu Beginn der Nachmittagssitzung statt. Es können
 höchstens 3 Unterfragen gestellt werden. Diese sind knapp formuliert bis spätestens am Montag, 17.00 Uhr, vor der jeweiligen Sitzung schriftlich bei der
 Landeskanzlei einzureichen. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -789,8 +784,6 @@ GS 32.77
 
 131.1
 
-2
-
 Die schriftlichen Fragen werden von der Landeskanzlei zusammengestellt
 und dem Landrat zusammen mit den Antworten des Regierungsrates ausgeteilt. *
 3
@@ -798,6 +791,8 @@ Der Fragesteller oder die Fragestellerin ist berechtigt, bis zu 2 Zusatzfragen
 zu stellen. Jedes andere Ratsmitglied kann 1 weitere Zusatzfrage stellen. *
 4
 Die Fragestunde dauert in der Regel nicht länger als 30 Minuten. *
+2
+
 § 52
 Schriftliche Anfrage
 1
@@ -1010,17 +1005,15 @@ Regierungsrats oder durch einen Vorstoss aus seiner Mitte aus.
 Petitionen
 1
 Petitionen werden von der Petitionskommission oder von der Geschäftsleitung vorberaten. Beziehen sie sich auf hängige Sachgeschäfte oder auf die
-Geschäftsführung der kantonalen Verwaltung und der Gerichte, so können sie
-an die zuständige Kommission oder an den Ombudsman gewiesen werden. *
+Geschäftsführung der kantonalen Verwaltung bzw. der Gerichte, so können sie
+an die zuständige Kommission oder an die Ombudsperson gewiesen werden. *
 2
 Der Landrat kann die Petitionen dem Regierungsrat als Motion, Postulat oder
 zur Kenntnisnahme überweisen.
-§ 69a * Koordination mit dem Ombudsman
+§ 69a * Koordination mit der Ombudsperson *
 1
-Gelangt eine Person mit einem Anliegen, das auch den Zuständigkeitsbereich
-des Ombudsman berührt, an den Landrat oder eine Kommission des Landrats,
-ist das Vorgehen im Sinne von § 8a des Gesetzes über den Ombudsman1) zu
-koordinieren.
+Gelangt eine Person mit einem Anliegen an den Landrat oder an eine seiner
+Kommissionen, das auch den Zuständigkeitsbereich der Ombudsperson berührt, ist das Vorgehen im Sinn von § 8a des Ombudsgesetzes2) zu koordinieren. *
 § 70
 Berichte
 1
@@ -1039,7 +1032,7 @@ Landrat mündliche Erklärungen abgeben.
 2
 Der Landrat kann darüber eine Debatte durchführen.
 
-1) SGS 160
+2) SGS 160
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1150,7 +1143,6 @@ Anträge zu den darauffolgenden 3 Jahren des Aufgaben- und Finanzplans
 Elementen des Aufgaben- und Finanzplans zum Gegenstand. *
 3
 …*
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -1317,8 +1309,6 @@ GS 32.77
 
 131.1
 
-2
-
 Das absolute Mehr wird errechnet, indem die Zahl der gültigen Stimmen
 durch die doppelte Zahl der zu Wählenden geteilt wird. Die auf den Quotienten
 folgende höhere ganze Zahl ist das absolute Mehr.
@@ -1330,6 +1320,8 @@ vom Landratspräsidium gezogene Los. *
 4
 Erreichen weniger Personen, als zu wählen sind, das absolute Mehr, so findet
 ein 2. Wahlgang statt, bei dem das relative Mehr gilt. Ergibt sich dabei Stimmengleichheit, so entscheidet das vom Landratspräsidium gezogene Los. *
+2
+
 5.5 Medien
 § 90
 Unterstützung der Medien
@@ -1369,9 +1361,9 @@ GS 32.77
 § 93
 Inkrafttreten
 1
-Die Geschäftsordnung tritt zusammen mit dem Landratsgesetz in Kraft1).
+Die Geschäftsordnung tritt zusammen mit dem Landratsgesetz in Kraft3).
 
-1) In Kraft seit 1. Juli 1995.
+3) In Kraft seit 1. Juli 1995.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1381,8 +1373,8 @@ GS 32.77
 
 27
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1779,7 +1771,7 @@ GS 32.77
 131.1
 
 28
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2206,7 +2198,7 @@ GS 32.77
 131.1
 
 29
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2633,7 +2625,7 @@ GS 32.77
 131.1
 
 30
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3060,7 +3052,7 @@ GS 32.77
 131.1
 
 31
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3487,7 +3479,7 @@ GS 32.77
 131.1
 
 32
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3867,6 +3859,46 @@ Inhalt geändert
 
 GS 2021.079
 
+13.01.2022
+
+01.04.2022
+
+§ 69 Abs. 1
+
+geändert
+
+GS 2022.010
+
+13.01.2022
+
+01.04.2022
+
+§ 69a
+
+Titel geändert
+
+GS 2022.010
+
+13.01.2022
+
+01.04.2022
+
+§ 69a Abs. 1
+
+geändert
+
+GS 2022.010
+
+13.01.2022
+
+01.04.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.010
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -3878,7 +3910,7 @@ GS 32.77
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -4275,7 +4307,7 @@ GS 32.77
 34
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -4702,7 +4734,7 @@ GS 32.77
 35
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -5129,7 +5161,7 @@ GS 32.77
 36
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -5556,7 +5588,7 @@ GS 32.77
 37
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -5614,6 +5646,16 @@ geändert
 
 GS 2014.100
 
+§ 69 Abs. 1
+
+13.01.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.010
+
 § 69a
 
 29.01.2009
@@ -5623,6 +5665,26 @@ GS 2014.100
 eingefügt
 
 GS 36.1130
+
+§ 69a
+
+13.01.2022
+
+01.04.2022
+
+Titel geändert
+
+GS 2022.010
+
+§ 69a Abs. 1
+
+13.01.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.010
 
 § 70 Abs. 1
 
@@ -5944,6 +6006,23 @@ geändert
 
 GS 2014.100
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+38
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 83 Abs. 3
 
 15.06.2017
@@ -5973,23 +6052,6 @@ GS 2014.100
 geändert
 
 GS 2014.100
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-38
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 85
 
@@ -6361,7 +6423,25 @@ Inhalt geändert
 
 GS 2021.079
 
+Anhang 1
+
+13.01.2022
+
+01.04.2022
+
+Inhalt geändert
+
+GS 2022.010
+
 * Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+39
+
+* Änderungstabellen am Schluss des Erlasses
+
+131.1
 
 GS 32.77
 
@@ -6387,7 +6467,7 @@ In Kraft seit
 
 01.07.1995
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
+> Übersicht Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
 weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
 den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
@@ -6397,6 +6477,11 @@ Datum
 GS-Nr.
 
 In Kraft seit Bemerkungen
+
+13.01.2022 2022.010
+
+01.04.2022 2018/158, Änderung des Gesetzes über den
+Ombudsman – Einführung des JobsharingModells
 
 16.09.2021 2021.079
 
@@ -6441,6 +6526,9 @@ betr. Familien
 08.09.2016 2016.041
 
 08.09.2016 2016/087, Erhöhung Anzahl stv. Kommissionsmitglieder
+1/3
+
+Vademecum SGS 131.1
 
 16.06.2016 2016.021
 
@@ -6449,17 +6537,12 @@ betr. Familien
 03.12.2015 2015.080
 
 01.07.2016 2015/392, Reduktion Landratsentschädigung
-1/3
-
-Vademecum SGS 131.1
 
 12.02.2015 2015.011
 
 01.07.2015 2015/029,
 Kompetenzen
 dien/Zuständigkeiten VGK
-
-Fraktionspräsi-
 
 10.04.2014 2014.100
 
@@ -6562,15 +6645,17 @@ Parlament und Verwaltung
 
 01.07.2002 2002/058, Einreichefrist für Budgetanträge
 
+Fraktionspräsi-
+
+2/3
+
+Vademecum SGS 131.1
+
 07.02.2002
 
 34.514
 
 01.07.2002 2001/295, Mitwirkungsrechte des Kantons
-
-2/3
-
-Vademecum SGS 131.1
 
 20.09.2001
 
