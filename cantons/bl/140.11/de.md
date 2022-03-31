@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.11"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207893/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/221881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ zum Regierungs- und Verwaltungsorganisationsgesetz
 Basel-Landschaft (Regierungs- und
 Verwaltungsorganisationsverordnung Basel-Landschaft,
 RVOV BL)
-Vom 19. Dezember 2017 (Stand 1. August 2021)
-
+Vom 19. Dezember 2017 (Stand 1. April 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 24 des Gesetzes vom 28. September 20171) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL),
 beschliesst:
@@ -59,9 +58,9 @@ Arbeit, Landwirtschaft, Wald und Wild, Gesundheit, Geoinformation.
 
 GS 2017.086
 
-140.11
-
 2
+
+140.11
 
 § 2
 Organisation der Direktionen
@@ -93,7 +92,7 @@ Dienstordnung für das Staatsarchiv, die vom Regierungsrat zu genehmigen ist.
 § 6
 Andere Träger öffentlicher Aufgaben
 1
-Andere Träger öffentlicher Aufgaben (§ 80 Verfassung des Kantons BaselLandschaft1)) sind jener Direktion administrativ zugeordnet, mit der sie den
+Andere Träger öffentlicher Aufgaben (§ 80 Verfassung des Kantons BaselLandschaft2)) sind jener Direktion administrativ zugeordnet, mit der sie den
 engsten sachlichen Zusammenhang aufweisen.
 2
 In Zweifelsfällen entscheidet der Regierungsrat über die Zuordnung.
@@ -102,14 +101,11 @@ In Zweifelsfällen entscheidet der Regierungsrat über die Zuordnung.
 § 7
 Bau- und Umweltschutzdirektion (BUD)
 1
-Die Bau- und Umweltschutzdirektion umfasst folgende Dienststellen:
-a.
-Generalsekretariat;
-b.
-Amt für Industrielle Betriebe;
-c.
-Amt für Raumplanung;
-1) SGS 100
+Die Bau- und Umweltschutzdirektion gliedert sich in folgende Bereiche und
+Dienststellen: *
+a. * Bereich Generalsekretariat, umfassend das Generalsekretariat;
+
+2) SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -118,31 +114,27 @@ GS 2017.086
 140.11
 
 3
-
-d.
-Amt für Umweltschutz und Energie;
-e.
-Bauinspektorat;
-f.
-Hochbauamt;
-g.
-Lufthygieneamt beider Basel;
-h. * …
-i.
-Tiefbauamt.
+b. *
+c. *
+d. *
+e. *
+f. *
+g. *
+h. *
+i. *
 2
-Die Dienststellen sind folgenden Bereichen zugeordnet:
-a.
-Bereich Generalsekretariat;
-b. * Bereich Umwelt und Energie: umfassend das Amt für Umweltschutz und
-Energie sowie das Lufthygieneamt beider Basel;
-c.
-Bereich Infrastruktur und Mobilität: umfassend das Tiefbauamt und das
-Amt für Industrielle Betriebe;
-d.
-Bereich Immobilien: umfassend das Hochbauamt;
-e. * Bereich Raumentwicklung: umfassend das Amt für Raumplanung;
-f. * Bereich Baubewilligung: umfassend das Bauinspektorat.
+…*
+
+Bereich Umweltschutz und Energie, umfassend das Amt für Umweltschutz und Energie sowie das Lufthygieneamt beider Basel;
+Bereich Tiefbau, umfassend das Tiefbauamt;
+Bereich Immobilien, umfassend das Hochbauamt;
+Bereich Raumplanung, umfassend das Amt für Raumplanung;
+Bereich Bauinspektorat, umfassend das Bauinspektorat;
+Bereich Abwasser und Deponien, umfassend das Amt für Industrielle
+Betriebe.
+…
+…
+
 § 8
 Bildungs-, Kultur- und Sportdirektion (BKSD)
 1
@@ -180,6 +172,12 @@ f.
 Steuerverwaltung;
 g.
 Zentrale Informatik.
+§ 10
+Sicherheitsdirektion (SID)
+1
+Die Sicherheitsdirektion umfasst folgende Dienststellen:
+a.
+Generalsekretariat;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.086
@@ -188,14 +186,7 @@ GS 2017.086
 
 140.11
 
-§ 10
-Sicherheitsdirektion (SID)
-1
-Die Sicherheitsdirektion umfasst folgende Dienststellen:
-a.
-Generalsekretariat;
-bis *
-a . Amt für Justizvollzug;
+abis. * Amt für Justizvollzug;
 b. * Amt für Migration und Bürgerrecht;
 c.
 Amt für Militär und Bevölkerungsschutz;
@@ -213,7 +204,8 @@ Staatsanwaltschaft;
 j.
 Zivilrechtsverwaltung.
 2
-…*
+*
+…
 § 11
 Volkswirtschafts- und Gesundheitsdirektion (VGD)
 1
@@ -235,8 +227,8 @@ GS 2017.086
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -496,6 +488,106 @@ aufgehoben
 
 GS 2021.062
 
+22.02.2022
+
+01.04.2022
+
+§ 7 Abs. 1
+
+geändert
+
+GS 2022.033
+
+22.02.2022
+
+01.04.2022
+
+§ 7 Abs. 1, lit. a.
+
+geändert
+
+GS 2022.033
+
+22.02.2022
+
+01.04.2022
+
+§ 7 Abs. 1, lit. b.
+
+geändert
+
+GS 2022.033
+
+22.02.2022
+
+01.04.2022
+
+§ 7 Abs. 1, lit. c.
+
+geändert
+
+GS 2022.033
+
+22.02.2022
+
+01.04.2022
+
+§ 7 Abs. 1, lit. d.
+
+geändert
+
+GS 2022.033
+
+22.02.2022
+
+01.04.2022
+
+§ 7 Abs. 1, lit. e.
+
+geändert
+
+GS 2022.033
+
+22.02.2022
+
+01.04.2022
+
+§ 7 Abs. 1, lit. f.
+
+geändert
+
+GS 2022.033
+
+22.02.2022
+
+01.04.2022
+
+§ 7 Abs. 1, lit. g.
+
+geändert
+
+GS 2022.033
+
+22.02.2022
+
+01.04.2022
+
+§ 7 Abs. 1, lit. i.
+
+aufgehoben
+
+GS 2022.033
+
+22.02.2022
+
+01.04.2022
+
+§ 7 Abs. 2
+
+aufgehoben
+
+GS 2022.033
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.086
@@ -507,7 +599,7 @@ GS 2017.086
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -535,6 +627,86 @@ geändert
 
 GS 2018.040
 
+§ 7 Abs. 1
+
+22.02.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.033
+
+§ 7 Abs. 1, lit. a.
+
+22.02.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.033
+
+§ 7 Abs. 1, lit. b.
+
+22.02.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.033
+
+§ 7 Abs. 1, lit. c.
+
+22.02.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.033
+
+§ 7 Abs. 1, lit. d.
+
+22.02.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.033
+
+§ 7 Abs. 1, lit. e.
+
+22.02.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.033
+
+§ 7 Abs. 1, lit. f.
+
+22.02.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.033
+
+§ 7 Abs. 1, lit. g.
+
+22.02.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.033
+
 § 7 Abs. 1, lit. h.
 
 10.04.2018
@@ -544,6 +716,26 @@ GS 2018.040
 aufgehoben
 
 GS 2018.027
+
+§ 7 Abs. 1, lit. i.
+
+22.02.2022
+
+01.04.2022
+
+aufgehoben
+
+GS 2022.033
+
+§ 7 Abs. 2
+
+22.02.2022
+
+01.04.2022
+
+aufgehoben
+
+GS 2022.033
 
 § 7 Abs. 2, lit. b.
 
