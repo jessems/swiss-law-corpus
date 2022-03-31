@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/766"
 title: "Verordnung vom 1. November 2017 über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien (Energieförderungsverordnung, EnFV)"
 short: "EnFV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-766-20220101-de-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2017-766-20220401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Förderung der Produktion von Elektrizität<br>aus erneu
 
 (Energieförderungsverordnung, EnFV)
 
-vom 1. November 2017 (Stand am 1. Januar 2022)
+vom 1. November 2017 (Stand am 1. April 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -1873,7 +1873,7 @@ Anhang 2.3
 ## 1 Kehrichtverbrennungsanlagen (KVA)
 
 - 1.1 Energetische Mindestanforderung
-- Ein Investitionsbeitrag wird nur gewährt, wenn die Anlage eine energetische Nettoeffizienz (ENE) von mindestens 0,65 aufweist.
+- Ein Investitionsbeitrag wird nur gewährt, wenn die neue Anlage oder die erhebliche Erweiterung eine energetische Nettoeffizienz (ENE) von mindestens 0,9 und die erhebliche Erneuerung eine ENE von mindestens 0,85 aufweist.
 - 1.2 Inhalt des Gesuchs
 -
   Das Gesuch hat mindestens folgende Angaben und Unterlagen zu enthalten:
