@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.12"
 title: "Dienstordnung der Bau- und Umweltschutzdirektion"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200144/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/221945/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3136"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Bau- und Umweltschutzdirektion
-Vom 23. Oktober 2018 (Stand 1. März 2021)
-
+Vom 23. Oktober 2018 (Stand 1. April 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 20 Abs. 4 und § 24 des Gesetzes vom 28. September 20171)
 über die Organisation des Regierungsrates und der Verwaltung des Kantons
@@ -54,8 +53,6 @@ GS 2018.067
 
 144.12
 
-4
-
 Die Sitzungen der Geschäftsleitung dienen insbesondere der Entwicklung von
 Strategien, der Koordination, dem Austausch von wichtigen Informationen auch
 zu Sachgeschäften aus den Bereichen, der Meinungsbildung, der Abstimmung
@@ -72,7 +69,9 @@ gilt auch für fachliche Routineentscheide der Direktion und für Mitberichte.
 Die in den Fachbereich der Direktion fallenden Beteiligungen werden von den
 jeweils fachlich zuständigen Bereichen verwaltet. Die Abteilung Wirtschaft und
 Finanzen des Generalsekretariats ist für die Umsetzung des Gesetzes vom
-15. Juni 20172) über die Beteiligungen verantwortlich und koordiniert die Aufgaben innerhalb der Direktion.
+15. Juni 20173) über die Beteiligungen verantwortlich und koordiniert die Aufgaben innerhalb der Direktion.
+4
+
 § 3
 Führung der Bereiche
 1
@@ -89,7 +88,7 @@ Haltung der Direktion gegen aussen ein, stimmen diese Haltung mit der Direktions
 Die Direktionsvorsteherin oder der Direktionsvorsteher erlässt die Stellenbeschriebe für die Bereichsleiterinnen und Bereichsleiter und regelt in Absprache
 mit diesen eine Stellvertretung, welche die Bereichsleiterinnen und Bereichsleiter bei Abwesenheiten und in spezifischen Geschäften in deren Funktion vertritt.
 
-2) SGS 314
+3) SGS 314
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -154,9 +153,10 @@ Korrespondenz mit grundsätzlichem, politischem oder öffentlichkeitswirksamem I
 d.
 Entscheide über öffentliche Vergaben im Bauhauptgewerbe, Baunebengewerbe, für Lieferungen und Dienstleistungen ab einem Auftragswert
 von CHF 100'000.– (exkl. MWST);
+*
 e.
 Anstellungsverträge von Dienststellenleiterinnen und Dienststellenleitern
-sowie von diesen direkt unterstellten Mitarbeiterinnen und Mitarbeitern.
+sowie deren Stellvertreterinnen oder Stellvertreter.
 2
 Die Dienststellen legen der Direktionsvorsteherin oder dem Direktionsvorsteher über ihre Bereichsleitung Funktionsänderungsanträge zur Genehmigung
 vor. Die Genehmigung kann an die Generalsekretärin oder den Generalsekretär delegiert werden.
@@ -197,8 +197,6 @@ GS 2018.067
 
 144.12
 
-2
-
 Das Generalsekretariat gliedert sich in folgende funktionale Einheiten:
 a. * Strategie, bestehend aus folgenden Abteilungen:
 1. * Abteilung Recht;
@@ -220,6 +218,8 @@ f. * …
 g. * …
 h. * …
 i. * …
+2
+
 § 11
 Aufgaben
 1
@@ -295,8 +295,6 @@ GS 2018.067
 
 144.12
 
-3
-
 Die Fachführungsaufgabe bedeutet insbesondere auch, dass:
 a.
 Medienmitteilungen und Medienveranstaltungen von Dienststellen sowie
@@ -327,6 +325,7 @@ f.
 die zentrale Beschaffung der notwendigen Infrastruktur und die Festlegung der Schnittstellen und Verantwortlichkeiten in der Zusammenarbeit
 und Umsetzung von Beschaffungsverfahren mit den ausschreibenden
 Stellen und den Beauftragten durch die Zentrale Beschaffungsstelle erfolgt.
+3
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -392,7 +391,7 @@ Die Dienststellenleiterin oder der Dienststellenleiter als Kantonsplanerin oder
 als Kantonsplaner führt das Amt für Raumplanung. Sie oder er bildet zusammen mit der Stellvertreterin oder dem Stellvertreter und der verantwortlichen
 Person für die administrativen Belange der Dienststelle die Amtsleitung.
 2
-Das Amt für Raumplanung, dem gemäss Vereinbarung vom 21. September 19931) über die Organisation und die Führung der Regionalplanung beider
+Das Amt für Raumplanung, dem gemäss Vereinbarung vom 21. September 19934) über die Organisation und die Führung der Regionalplanung beider
 Basel auch die Regionalplanungsstelle beider Basel (RPS) als Stabstelle zugeordnet ist, gliedert sich in folgende funktionale Einheiten:
 a.
 Rauminformation (Stabstelle);
@@ -423,7 +422,7 @@ b.
 kantonsplanerische Aufgaben wie Raumbeobachtung, Prognosen, Richtpläne, kantonale Nutzungspläne. Entwicklungsplanungen, raumplanerische Varianzverfahren bzw. die Koordination der Aufgaben hinsichtlich
 Erstellung und Aktualisierung des Agglomerationsprogramms, Koordination dieser Aufgaben im Kanton und mit den zuständigen Stellen von
 Bund, anderen Kantonen und weiteren Planungsträgern;
-1) SGS 149.5
+4) SGS 149.5
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -602,7 +601,7 @@ k.
 Instruktion der Entscheide der Bau- und Umweltschutzdirektion betreffend
 die Zonenkonformität von Vorhaben ausserhalb Baugebiet und betreffend
 die Erteilung von Ausnahmebewilligungen gemäss Art. 24 ff. des eidg.
-Raumplanungsgesetzes vom 22. Juni 19791) (RPG);
+Raumplanungsgesetzes vom 22. Juni 19795) (RPG);
 l.
 Federführung bei der Vertretung der kantonalen Baubewilligungsbehörde
 vor der Baurekurskommission und bei Entscheidbestätigung vor Kantonsgericht und vor Bundesgericht;
@@ -616,7 +615,7 @@ Umweltschutzdirektion die Zonenkonformität fest und entscheidet über sich auf
 die Frage der Zonenkonformität beziehende Einsprachen.
 4
 Wird die Zonenkonformität eines Vorhabens ausserhalb Baugebiet nicht bejaht, entscheidet die Bau- und Umweltschutzdirektion unter gleichzeitiger Beurteilung der Einsprachen, ob eine Ausnahmebewilligung im Sinne von Art. 24 ff.
-RPG2) erteilt werden kann.
+RPG6) erteilt werden kann.
 5
 Das Bauinspektorat ist für die Instruktion der Bau- und Umweltschutzdirektion
 betreffend Entfernung oder Änderung vorschriftswidriger Gebäude, Gebäudeteile, Anlagen und Zweckänderungen sowie betreffend Schliessung von Betrieben bei Bauten und Anlagen ausserhalb Baugebiet zuständig.
@@ -627,8 +626,8 @@ Leitung und Organisation
 Die Dienststellenleiterin oder der Dienststellenleiter führt das Hochbauamt als
 Kantonsarchitektin oder Kantonsarchitekt. Sie oder er bildet zusammen mit seiner Stellvertreterin oder seinem Stellvertreter die Amtsleitung.
 
-1) SR 700
-2) SR 700
+5) SR 700
+6) SR 700
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -637,8 +636,6 @@ GS 2018.067
 14
 
 144.12
-
-2
 
 Die Dienststellenleiterin oder der Dienststellenleiter, die Stellvertreterin oder
 der Stellvertreter sowie die Leiterinnen und Leiter der Geschäftsbereiche bilden
@@ -682,6 +679,8 @@ Fachbereich Administration;
 Fachbereich Zeichnungsbetrieb;
 3.
 Stabstelle Qualitätssicherung.
+2
+
 § 22
 Aufgaben
 1
@@ -699,8 +698,6 @@ GS 2018.067
 
 144.12
 
-2
-
 Das Portfoliomanagement (PFM) ist verantwortlich für die Immobilienportfoliostrategie, die mittel- und langfristige Finanzplanung und -steuerung der Investitions- und Erfolgsrechnung zur Gewährleistung des Werterhalts des kantonalen Immobilienportfolios. Das Portfoliomanagement ist verantwortlich für Strategie und Umsetzung von Kauf und Verkauf von Grundstücken, für die Projektentwicklung und für das Bedarfsmanagement.
 3
 Das Projekt- und Baumanagement (PBM) ist verantwortlich für die Umsetzung von nachhaltigen Bauprojekten, die koordinierte Projektabwicklung und
@@ -711,6 +708,8 @@ Kantons und ist für die Planung, Durchführung und Überwachung der baulichen, 
 5
 Der Support (SUP) erbringt Dienstleistungen zur optimalen Erledigung der
 Kernaufgaben des Hochbauamts, erbringt administrative Dienstleistungen, bearbeitet und erstellt Planmaterial und bewirtschaftet solches und schafft Rahmenbedingungen für ein geeignetes, angemessenes und wirksames Qualitätsmanagementsystem.
+2
+
 2.7 Lufthygieneamt beider Basel
 § 23
 Leitung und Organisation
@@ -719,9 +718,9 @@ Das Lufthygieneamt beider Basel ist administrativ der Bau- und Umweltschutzdirek
 Soziales und Umwelt des Kantons Basel-Stadt.
 2
 Die Gründung und der Betrieb des Lufthygieneamts beider Basel basieren auf
-der Vereinbarung vom 21. Mai 19851) über das Lufthygieneamt beider Basel,
+der Vereinbarung vom 21. Mai 19857) über das Lufthygieneamt beider Basel,
 welche auch vorsieht, dass die Aufgaben und die Organisation in einer
-gemeinsam zu erlassenden Dienstordnung festgelegt werden. Es wird auf diese Dienstordnung verwiesen.2)
+gemeinsam zu erlassenden Dienstordnung festgelegt werden. Es wird auf diese Dienstordnung verwiesen.8)
 2.8 Tiefbauamt
 § 24
 Leitung und Organisation
@@ -729,8 +728,8 @@ Leitung und Organisation
 Die Dienststellenleiterin oder der Dienststellenleiter als Kantonsingenieurin
 oder Kantonsingenieur ist Vorsitzende oder Vorsitzender der Geschäftsleitung
 des Tiefbauamts. Die Stellvertreterin oder der Stellvertreter sowie die Leiterinnen und Leiter der Geschäftsbereiche sind die Mitglieder der Geschäftsleitung.
-1) SGS 144.6
-2) SGS 144.61
+7) SGS 144.6
+8) SGS 144.61
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -739,8 +738,6 @@ GS 2018.067
 16
 
 144.12
-
-2
 
 Der Geschäftsleitung steht die Assistentin oder der Assistent der Kantonsingenieurin oder des Kantonsingenieurs zur administrativen Unterstützung zur
 Seite.
@@ -754,6 +751,8 @@ c.
 Wasserbau;
 d.
 Fahrzeugwesen.
+2
+
 § 25
 Aufgaben
 1
@@ -800,8 +799,8 @@ GS 2018.067
 
 17
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1140,6 +1139,26 @@ GS 2021.005
 geändert
 
 GS 2021.005
+
+22.02.2022
+
+01.04.2022
+
+§ 6 Abs. 1, lit. e.
+
+geändert
+
+GS 2022.033
+
+22.02.2022
+
+01.04.2022
+
+Anhang 1
+
+eingefügt
+
+GS 2022.033
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1152,7 +1171,7 @@ GS 2018.067
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1169,6 +1188,16 @@ Erlass
 Erstfassung
 
 GS 2018.067
+
+§ 6 Abs. 1, lit. e.
+
+22.02.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.033
 
 § 10 Abs. 1
 
@@ -1490,6 +1519,55 @@ eingefügt
 
 GS 2020.017
 
+Anhang 1
+
+22.02.2022
+
+01.04.2022
+
+eingefügt
+
+GS 2022.033
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.067
+
+Organigramm BUD
+
+Direktionsvorsteher/-in BUD
+
+Generalsekretariat
+
+Tiefbau
+
+Tiefbauamt
+
+Immobilien
+
+Hochbauamt
+
+Abwasser und
+Deponien
+
+Amt für
+Industrielle
+Betriebe
+
+Bauinspektorat
+
+Bauinspektorat
+
+Raumplanung
+
+Amt für
+Raumplanung
+
+Umweltschutz
+und Energie
+
+Amt für
+Umweltschutz
+und Energie
+Lufthygieneamt
+beider Basel
