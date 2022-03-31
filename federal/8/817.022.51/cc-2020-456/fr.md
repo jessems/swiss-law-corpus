@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/456"
 title: "Ordonnance du DFI du 27 mai 2020 sur les denrées alimentaires génétiquement modifiées (ODAlGM)"
 short: "ODAlGM"
 lang: "fr"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20210901/fr/xml/fedlex-data-admin-ch-eli-cc-2020-456-20210901-fr-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-456-20220401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI <br>sur les denrées alimentaires génétiquement modifiées
 
 (ODAlGM)
 
-du 27 mai 2020 (Etat le 1<sup>er</sup> septembre 2021)
+du 27 mai 2020 (Etat le 1<sup>er</sup> avril 2022)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -274,11 +274,28 @@ Annexe 3
 
 Aucune autorisation de l’OSAV n’est requise pour la mise sur le marché en Suisse des produits OGM qui remplissent les conditions figurant dans la deuxième colonne du tableau. L’OSAV établit et publie la liste de ces produits.
 
-| Produits OGM | Prescriptions à respecter |
+| Produit OGM | Prescriptions à respecter |
 |---|---|
-| Endo-1,4-β-xylanase (EC 3.2.1.8[^9])<br>*Enzyme alimentaire utilisée pour le trai**tement de la fécule, pour la production de boissons**alcooliques**à base de céréales, pour le**brassage**de boissons à base de céréales et dans des processus de boulangerie.* | Produite par le micro-organisme <br>génétiquement modifié *Aspergillus orzyae* (souche NZYM-FB). |
-| Phospholipase A2 (EC 3.1.1.43)<br>*Enzyme alimentaire utilisée pour le traitement des œufs et des huiles et graisses végétales crues et dans des processus de boulangerie.* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* (souche PLA-54). |
-| Produits OGM qui correspondent à la définition de l’art. 31, al. 4, ODAlOUs et qui peuvent être mis sur le marché en vertu du règlement (CE) 2015/2283[^10]. | Les prescriptions fixées dans les décisions d’exécution et dans les notifications doivent être respectées. La personne nommée comme destinataire dans la décision d’exécution ou dans la notification est réputée titulaire de l’autorisation. Le produit nommé peut être mis sur le marché uniquement par cette personne ou par des personnes ayant obtenu son accord. |
+| 4-alpha-D-glucane alpha-maltohydrolase <br>(EC 3.2.1.133)<br>*Enzyme alimentaire utilisée dans <br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Saccharomyces cerevisiae* (souche LALL-MA) |
+| 4 alpha-D-glucane glucanohydrolase <br>(EC 3.2.1.1)<br>*Enzyme alimentaire utilisée dans <br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtilis* (souche NBA) |
+| Alpha-acétolactate décarboxylase <br>(EC 4.1.1.5) <br>*Enzyme alimentaire utilisée pour <br>la distillation de boissons alcooliques <br>et le brassage* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis* <br>(souche NZYM‑JB) |
+| Bêta-D-glucose : oxygène 1-oxydoréductase (EC 1.1.3.4)<br>*Enzyme alimentaire utilisée dans <br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus orzyae* <br>(souche NZYM‑KP) |
+| Bêta-D-glucose : oxygène 1-oxydoréductase (EC 1.1.3.4)<br>*Enzyme alimentaire utilisée dans <br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche ZGL) |
+| Endo-1,4-bêta-xylanase (EC 3.2.1.8)<br>*Enzyme alimentaire utilisée dans la transformation de la fécule, dans <br>la production de boissons alcooliques à base de céréales**, dans le brassage de boissons à base de céréales et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus oryzae* <br>(souche NZYM‑FB) |
+| Endo-1,4-bêta-xylanase (EC 3.2.1.8)<br>*Enzyme alimentaire utilisée dans la transformation de la fécule de denrées alimentaires contenant des céréales, dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus licheniformis* <br>(souche NZYM‑CE) |
+| Endo-1,4-bêta-xylanase (EC 3.2.1.8)<br>*Enzyme alimentaire utilisée dans la transformation de la fécule de denrées alimentaires contenant des céréales, dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus oryzae <br>*(souche NZYM‑FA) |
+| Endo-1,4-bêta-xylanase (EC 3.2.1.8)<br>*Enzyme alimentaire utilisée pour le brassage<br>et dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* (souche XEA) |
+| Glucane 1,4‐alpha-maltohydrolase (EC 3.2.1.133)<br>*Enzyme alimentaire utilisée dans <br>la**transformation**de la fécule dans <br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtil**is* (souche NZYM-OC) |
+| Glucane 1,4‐alpha‐maltohydrolase <br>(EC 3.2.1.133)<br>*Enzyme alimentaire utilisée dans <br>la**transformation**de la fécule dans <br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtilis* (souche NZYM-SO) |
+| Glucane 1,4‐alpha‐maltohydrolase (EC 3.2.1.133)<br>*Enzyme alimentaire utilisée dans <br>la**transformation**de la fécule dans <br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Bacillus subtilis* (souche ROM) |
+| Produits OGM qui correspondent à la définition de l’art. 31, al. 4, ODAlOUs <br>et qui peuvent être mis sur le marché en vertu du règlement (CE) 2015/2283[^9] | Les prescriptions découlant des décisions d’exécution et des notifications doivent être respectées. La personne figurant dans la décision d’exécution ou la notification, à qui la décision ou la notification est destinée, est considérée comme le titulaire de l’autorisation. Le produit cité ne peut être mis sur le marché que par cette personne ou, avec son accord, par d’autres personnes. |
+| Phospholipase A2 (EC 3.1.1.43)<br>*Enzyme alimentaire utilisée dans la transformation des œufs et des huiles et graisses végétales crues ainsi que dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche PLA-54). |
+| Phospholipase C (EC 3.1.4.3)<br>*Enzyme alimentaire utilisée dans la transformation d’huiles et de graisses* | Produite par le micro-organisme génétiquement modifié *Komagataella phaffii* <br>(souche PRF) |
+| Protéase à sérine (trypsine) (EC 3.4.21.4)<br>*Enzyme alimentaire utilisée dans la transformation d’aliments d’origine <br>animale et végétale contenant des protéines* | Produite par le micro-organisme génétiquement modifié *Fusarium venenatum* <br>(souche NZYM‑FG) |
+| Triacylglycérol lipase (EC 3.1.1.3)<br>*Enzyme alimentaire utilisée pour l’hydrolyse des graisses dans le brassage de boissons à base de céréales et dans des processus de boulangerie, ainsi que pour la transformation d’huiles et de graisses.* | Produite par le micro-organisme génétiquement modifié *Aspergillus orzyae* <br>(souche NZYM‑AL) |
+| Triacylglycérol lipase (EC 3.1.1.3)<br>*Enzyme alimentaire utilisée pour l’hydrolyse des graisses de denrées alimentaires <br>contenant des céréales dans des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus orzyae* <br>(souche NZYM‑LH) |
+| Triacylglycérol lipase (EC 3.1.1.3)<br>*Enzyme alimentaire utilisée dans la transformation d’œufs, d’huiles et de graisses* | Produite par le micro-organisme génétiquement modifié *Aspergillus orzyae* <br>(souche NZYM‑FL) |
+| Triacylglycérol lipase (EC 3.1.1.3)<br>*Enzyme alimentaire utilisée dans <br>des processus de boulangerie* | Produite par le micro-organisme génétiquement modifié *Aspergillus niger* <br>(souche LFS) |
 
 [^1]: RS 817.02
 [^2]: RS 814.911
@@ -288,5 +305,4 @@ Aucune autorisation de l’OSAV n’est requise pour la mise sur le marché en S
 [^6]: RS 817.022.16
 [^7]: Règlement (CE) no 65/2004 de la Commission du 14 janvier 2004 instaurant un système pour l’élaboration et l’attribution d’identificateurs uniques pour les organismes génétiquement modifiés, version du JO L 10 du 16.1.2004, p. 5.
 [^8]: [RO 2005 6353, 2006 4987, 2007 2935, 2008 1057, 2013 4139 ch. I 1, 2016 3685]
-[^9]: Numéro attribué par l’IUBMB pour la nomenclature des enzymes
-[^10]: Règlement (UE) 2015/2283 du Parlement européen et du Conseil du 25 novembre 2015 relatif aux nouveaux aliments, modifiant le règlement (UE) no 1169/2011 du Parlement européen et du Conseil en abrogeant le règlement (CE) no 258/97 du Parlement européen et du Conseil et le règlement (CE) no 1852/2001 de la Commission, JO L 327 du 11.12.2015, p. 1.
+[^9]: Règlement (UE) 2015/2283 du Parlement européen et du Conseil du 25 novembre 2015 relatif aux nouveaux aliments, modifiant le règlement (UE) no 1169/2011 du Parlement européen et du Conseil et abrogeant le règlement (CE) no 258/97 du Parlement européen et du Conseil et le règlement (CE) no 1852/2001 de la Commission; modifié en dernier lieu par le règlement (EU) 2019/1381, JO L 231 du 6.9.2019, p. 1.
