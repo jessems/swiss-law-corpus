@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "184.150"
 title: "Regolamento sulla gestione finanziaria e sulla contabilità dei comuni"
 lang: "it"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185563/it"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/215032/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19675"
 format: "pdf"
 ---
 
 184.150
-
 Regolamento
 sulla gestione finanziaria e sulla contabilità dei comuni
 (RGFCC)
@@ -66,6 +65,7 @@ dettaglio per una corretta applicazione delle norme riguardanti la gestione fina
 5Il manuale è vincolante per i comuni.
 Piano finanziario
 (art. 152 LOC)
+
 1
 
 184.150
@@ -162,145 +162,20 @@ Ammortamenti pianificati dei beni amministrativi
 1I beni amministrativi sono ammortizzati con il sistema lineare secondo la loro durata di
 Art. 17
 utilizzo.
-2L’ammortamento si effettua la prima volta a partire dall’anno che segue l’inizio del loro utilizzo. Il
-municipio decide il tasso di ammortamento da applicare al valore iniziale netto, nel rispetto delle
-regole seguenti:
-Investimento
-Tasso di
-Tasso di
-Durata di utilizzo
-ammortamento
-ammortamento
-equivalente (anni)
-minimo
-massimo
-a) terreni
-0%
-2%
-50 e oltre
-b) strade e piazze
-2,5%
-3%
-33 - 40
-c) sistemazione corsi d’acqua e
-2%
-2,5%
-40 - 50
-laghi
-d) altre opere del genio civile
-2%
-5%
-20 - 50
-(valutazione caso per caso)1
-e) depurazione acque:
-– canalizzazioni
-2%
-2,5%
-40 - 50
-– IDA, opere del genio
-2%
-3%
-33 - 50
-– IDA, impianti
-5%
-6%
-17 - 20
-elettromeccanici
-– IDA, apparecchi di
-20%
-25%
-4-5
-comando e automazione
-f) opere di protezione dalle
-2%
-50
-valanghe
-g) costruzioni edili
-2,5%
-3%
-33 - 40
-h) boschi e lavori forestali
-2,5%
-40
-i) mobili, veicoli, macchinari,
-10%
-20%
-5 - 10
-attrezzature
-l) veicoli speciali
-6,5%
-20%
-5 - 15
-m) materiale informatico (HW e
-20%
-25%
-4-5
-SW)
-n) spese di pianificazione (PR,
-10%
-10
-PGS, ecc.)
-o) altri investimenti
-secondo la durata di utilizzo
-p) prestiti e partecipazioni
-secondo la perdita effettiva
-1
-
-Lett. modificata dal R 5.2.2020; in vigore dal 1.4.2020 - BU 2020, 32.
-3
-
-184.150
-(art. 165 cpv. 2 L)
-contributi per investimenti di
-secondo la durata di utilizzo del bene finanziato
-terzi
+2L’ammortamento si effettua la prima volta nell’anno seguente a quello dell’inizio del loro utilizzo. Il
+municipio decide il tasso di ammortamento da applicare al valore iniziale netto, nel rispetto dei
+parametri dell’allegato 1; per fondati motivi, la Sezione degli enti locali può autorizzare una deroga
+agli stessi.1
 3Il valore iniziale netto corrisponde al costo di acquisizione o costruzione dedotte le entrate.
 4I tassi del cpv. 2 sono fissati al momento della decisione di investimento e rimangono invariati fino
 ad ammortamento completo. È riservato l’art. 165 cpv. 3 LOC (ammortamenti non pianificati).
 5Il messaggio sul credito di investimento indica la durata di vita e il tasso di ammortamento previsti.
 Se necessario l’opera va suddivisa in singole parti con durata di vita differenziata.
 6Le opere di approvvigionamento idrico sono ammortizzate secondo lo stesso sistema, applicando
-i seguenti tassi percentuali:
-Investimento nel settore dell’approvvigionamento
-Tasso di
-Durata di utilizzo (anni)
-idrico
-ammortamento
-a) manufatti: sorgenti, pozzi di captazione, serbatoi,
-stazioni di pompaggio, camere di rottura e di 2,5%
-40
-distribuzione, condotte
-b) armature idrauliche: serbatoi, stazioni di 5%
-20
-pompaggio, camere di rottura e di distribuzione
-c) istallazioni di trattamento e disinfezione dell’acqua 5%
-20
-d) apparecchiatura di misurazione (inclusi contatori), 6,5%
-15
-di comando e di regolazione
-e) materiale informatico (HW e SW) e di 20%
-5
-telecomunicazione
-f) terreni non edificati
-1%
-100
-g) mobili, veicoli, macchinari, attrezzature
-12,5%
-8
-h) studi e progetti generali (PGA)
-20%
-5
-i) concessioni e diritti
-secondo la loro durata
-l) altre spese attivate
-secondo la loro durata
-m) opere dismesse e diritti giungi a scadenza
-azzeramento immediato del valore residuo
+i parametri dell’allegato 2.2
 7Gli impianti e le infrastrutture per la produzione e la distribuzione dell’elettricità, del gas o di altri
 servizi industriali sono ammortizzati applicando le raccomandazioni in materia di ammortamento
 delle rispettive organizzazioni settoriali.
-q)
-
 Divieto di speculazione
 (art. 168 LOC)
 1I beni comunali non possono essere impiegati in operazioni speculative.
@@ -319,6 +194,15 @@ accompagnato con un messaggio municipale con la giustificazione delle proposte.
 consuntivo all’art. 22, limitatamente alle lettere a - e opportunamente adattate.
 3Spese e ricavi prevedibili, compresi interessi e ammortamenti derivanti da investimenti non ancora
 votati, per i quali al momento della presentazione del preventivo manca ancora la necessaria base
+
+1
+2
+
+Cpv. modificato dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
+Cpv. modificato dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
+3
+
+184.150
 legale, sono da evidenziare nel messaggio e non vanno utilizzati fino al momento in cui la base
 legale entra in vigore.
 Previsione di spesa globale
@@ -326,13 +210,7 @@ Previsione di spesa globale
 1II regolamento comunale stabilisce:
 Art. 20
 a) la facoltà di utilizzo della previsione di spesa globale ai sensi dell’art. 172 LOC;
-
-4
-
-184.150
-b)
-
-in un allegato, parte integrante del regolamento comunale, l’elenco dei servizi riferiti al piano
+b) in un allegato, parte integrante del regolamento comunale, l’elenco dei servizi riferiti al piano
 dei conti comunale per i quali si intende presentare il preventivo secondo il sistema della
 previsione di spesa globale.
 2I servizi secondo la lettera b) del capoverso 1 devono essere di principio identificabili per analogia
@@ -343,11 +221,13 @@ Capitolo quinto
 Consuntivo
 Allestimento
 (art. 173 LOC)
+1Il consuntivo è presentato conformemente al piano dei conti armonizzato ed è
 Art. 21
-Il consuntivo è presentato conformemente al piano dei conti armonizzato ed è
 accompagnato da un messaggio municipale che deve fornire informazioni sulle principali differenze
 rispetto al preventivo; in particolare deve evidenziare e giustificare i sorpassi di credito delle singole
 voci.
+2Il messaggio deve dare indicazioni anche sul bilancio, nonché sul conto degli investimenti con
+particolare riguardo alle opere terminate e liquidate nell’anno in esame.3
 Documentazione da allegare
 (art. 173 cpv. 2 LOC)
 1Al messaggio sul consuntivo va allegata la seguente documentazione:
@@ -371,7 +251,7 @@ i)
 l’elenco degli impegni eventuali;
 j)
 la tabella delle partecipazioni;
-k) consolidato con le aziende comunali: riassunto a 3 cifre di conto economico e bilancio;
+k) …;4
 l)
 il conto dei flussi dei mezzi liquidi per il fondo «liquidità e piazzamenti a breve termine» (no.
 100);
@@ -384,7 +264,18 @@ o) un’analisi finanziaria con il calcolo dei seguenti indicatori finanziari:
 – debito pubblico netto I pro capite
 – quota degli investimenti
 – quota di capitale proprio;
-p) eventuali indicazioni supplementari che permettano una migliore valutazione dello stato del
+3
+4
+
+4
+
+Cpv. introdotto dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
+Lett. abrogata dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
+
+184.150
+p)
+
+eventuali indicazioni supplementari che permettano una migliore valutazione dello stato del
 patrimonio, delle finanze e delle entrate, nonché dei rischi finanziari (contratti leasing finanziario
 non attivati, ecc.).
 2Il regolamento comunale può prevedere altri allegati.
@@ -395,10 +286,6 @@ Messaggi relativi a investimenti rilevanti
 Art. 23
 Sono rilevanti ai sensi dell’art. 174 cpv. 4 LOC gli investimenti che comportano una spesa
 netta superiore al 10% del gettito di imposta cantonale del comune o a 1’000’000 franchi.
-5
-
-184.150
-
 Progetti e preventivi definitivi
 Art. 24
 Sono progetti e preventivi definitivi ai sensi dell’art. 13 cpv. 1 lett. g della legge, progetti
@@ -410,7 +297,7 @@ Il termine dell’art. 13 cpv. 3 LOC è rispettato se entro la sua scadenza iniz
 del credito.
 Credito quadro
 (art. 175 LOC)
-Art. 262 1Il credito quadro può essere utilizzato per opere infrastrutturali previste da un
+Art. 265 1Il credito quadro può essere utilizzato per opere infrastrutturali previste da un
 programma generale la cui realizzazione è attuabile a tappe, quali la costruzione e/o la
 manutenzione straordinaria di strade, di sistemi di evacuazione e smaltimento delle acque, di
 impianti di approvvigionamento idrico, elettrico o del gas o di altre opere strutturali, come pure
@@ -444,6 +331,12 @@ Capitolo settimo
 Moltiplicatore di imposta
 Disavanzo di bilancio
 (art. 159 cpv. 3 e 178 cpv. 2 LOC)
+5
+
+Art. modificato dal R 5.2.2020; in vigore dal 1.4.2020 - BU 2020, 32.
+5
+
+184.150
 1In presenza di un disavanzo di bilancio, in occasione dell’approvazione del prossimo
 Art. 29
 preventivo, il moltiplicatore di imposta deve essere fissato in modo che il preventivo stesso preveda
@@ -453,15 +346,9 @@ l’ammortamento di un quarto del disavanzo di bilancio cumulato.
 dovrà essere pari ad almeno un terzo dello stesso, e così di seguito.
 3Per il calcolo dei precedenti capoversi fa stato l’ultimo gettito di imposta cantonale base accertato;
 il moltiplicatore è arrotondato al punto intero.
+
 Giustificazione delle proposte di modifica
 (art. 177 cpv. 3 LOC)
-2
-
-6
-
-Art. modificato dal R 5.2.2020; in vigore dal 1.4.2020 - BU 2020, 32.
-
-184.150
 Art. 30
 I rapporti con i quali la commissione della gestione propone o si esprime in merito a
 emendamenti al moltiplicatore rispetto alla proposta del messaggio municipale ai sensi dell’art. 177
@@ -511,8 +398,10 @@ Rapporti con il comune - Tasso d’interesse
 Art. 35
 Sui debiti o sui crediti a lungo termine dell’azienda nei confronti del comune è calcolato
 un interesse analogo al tasso mediamente corrisposto dal comune sui suoi debiti onerosi.
-Rapporti con il comune –
-Deroghe al principio di causalità
+6
+
+184.150
+Rapporti con il comune - Deroghe al principio di causalità
 (art. 192e cpv. 3 LOC)
 1Una partecipazione finanziaria del comune alla gestione di un servizio assunto tramite
 Art. 36
@@ -525,9 +414,6 @@ il regolamento dell’azienda lo prevede;
 –
 il capitale proprio ha raggiunto un importo pari ad almeno il valore dei beni amministrativi
 allibrati a bilancio;
-7
-
-184.150
 –
 una riduzione delle tariffe non è economicamente ragionevole.
 Sono riservate disposizioni di legge speciale.
@@ -538,8 +424,7 @@ Le aziende ammortizzano i loro investimenti secondo quanto previsto dall’art. 
 particolare dei capoversi 6 e 7.
 Capitolo decimo
 Vigilanza
-Documentazione da inviare alla
-Sezione degli enti locali
+Documentazione da inviare alla Sezione degli enti locali
 1Dopo la crescita in giudicato, il municipio invia senza indugio alla Sezione degli enti
 Art. 38
 locali i seguenti documenti in forma cartacea, comprensivi del messaggio municipale, del rapporto
@@ -570,11 +455,259 @@ Il regolamento sulla gestione finanziaria e sulla contabilità dei comuni del 30
 Entrata in vigore
 Art. 41
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
-il 1° luglio 20193.
+il 1° luglio 2019.6
 Pubblicato nel BU 2019, 172.
+Allegato 17
+6
+7
 
-3
+Entrata in vigore: 1° luglio 2019 - BU 2019, 172.
+Allegato introdotto dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
+7
+
+184.150
+Tassi di ammortamento su beni amministrativi
+(art. 17 cpv. 2)
+Investimento
+
+a) terreni
+
+Tasso di
+Tasso di
+ammortamento ammortamento
+minimo
+massimo
+0%
+
+2%
+
+Durata di
+utilizzo
+equivalente
+(anni)
+50 e oltre
+
+b) strade e piazze
+- nuove strade o lavori equivalenti
+
+2,5%
+
+3%
+
+33 - 40
+
+- manutenzioni straordinarie
+
+5%
+
+6,5%
+
+15 - 20
+
+- manufatti in beton o pietra
+
+2%
+
+2,5%
+
+40 - 50
+
+- manufatti in legno o altri
+elementi naturali
+
+4%
+
+5%
+
+20 - 25
+
+d) altre opere del genio civile
+(valutazione caso per caso)
+
+2%
+
+5%
+
+20 - 50
+
+- canalizzazioni
+
+2%
+
+2,5%
+
+40 - 50
+
+- IDA, opere del genio
+
+2%
+
+3%
+
+33 - 50
+
+- IDA, impianti elettromeccanici
+
+5%
+
+6%
+
+17 - 20
+
+- IDA, apparecchi di comando e automazione
+
+20%
+
+25%
+
+4-5
+
+c) sistemazione corsi d’acqua e laghi
+
+e) depurazione acque:
+
+f)
+
+opere di protezione dalle
+valanghe
+
+2%
+
+50
+
+2,5%
+
+3%
+
+33 - 40
+
+- nuove piantagioni o manufatti
+
+2%
+
+2,5%
+
+40 - 50
+
+- lavori di selvicoltura
+
+5%
+
+6,5%
+
+15 - 20
+
+g) costruzioni edili
+h) boschi e lavori forestali
+
+i)
+
+mobili, veicoli, macchinari, attrezzature
+
+10%
+
+20%
+
+5 - 10
+
+l)
+
+veicoli speciali
+
+6,5%
+
+20%
+
+5 - 15
+
+m) materiale informatico
+(HW e SW)
+
+20%
+
+25%
+
+4-5
+
+n) spese di pianificazione
+(PR, PGS, ecc.)
+
+10%
+
+10
+
+secondo la durata di utilizzo
+
+o) altri investimenti
+p) prestiti e partecipazioni
+
+secondo la perdita effettiva (art. 165 cpv. 2 L)
+
+q) contributi per investimenti di terzi
+
+secondo la durata di utilizzo del bene finanziato
+
+Allegato 28
+Tassi di ammortamento su investimenti del settore dell’approvvigionamento idrico
+(art. 17 cpv. 6)
+
+a) manufatti: sorgenti, pozzi di captazione, serbatoi,
+stazioni di pompaggio, camere di rottura e di
+distribuzione, condotte
+b) armature idrauliche: serbatoi, stazioni di pompaggio,
+camere di rottura e di distribuzione
+c) istallazioni di trattamento e disinfezione dell’acqua
+d) apparecchiatura di misurazione (inclusi contatori),
+di comando e di regolazione
+e) materiale informatico (HW e SW) e di telecomunicazione
+f) terreni non edificati
+g) mobili, veicoli, macchinari, attrezzature
 
 8
 
-Entrata in vigore: 1° luglio 2019 - BU 2019, 172.
+8
+
+Tasso di
+ammortamento
+
+Durata di
+utilizzo (anni)
+
+2,5%
+
+40
+
+5%
+
+20
+
+5%
+6,5%
+
+20
+15
+
+20%
+1%
+12,5%
+
+5
+100
+8
+
+Allegato introdotto dal R 9.3.2022; in vigore dal 1.4.2022 - BU 2022, 60.
+
+184.150
+h) studi e progetti generali (PGA)
+i) concessioni e diritti
+l) altre spese attivate
+m) opere dismesse e diritti giunti a scadenza
+
+20%
+5
+secondo la loro durata
+secondo la loro durata
+azzeramento immediato
+del valore residuo
+
+9
