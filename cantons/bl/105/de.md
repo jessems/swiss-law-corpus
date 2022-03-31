@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "105"
 title: "Gesetz über die Haftung des Kantons und der Gemeinden"
 lang: "de"
-version: "2017-02-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/105/versions/3010/show_as_json"
+version: "2022-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/105/versions/3295/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3679"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Haftung des Kantons und der Gemeinden
 
 (Haftungsgesetz)
 
-Vom 24.04.2008 (Stand 01.02.2017)
+Vom 24.04.2008 (Stand 01.04.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -36,7 +36,7 @@ beschliesst:[^2]
 - c. Inhaberin oder Inhaber eines anderen Nebenamtes ist;
 - c<sup>bis</sup>. \* Angehörige oder Angehöriger der Feuerwehr ist;
 - d. Mitglied des Regierungsrates oder von exekutiven Organen und Behörden gemäss Gemeindegesetz ist;
-- e. Ombudsman ist.
+- e. \* Ombudsperson ist.
 
 ###### § 2 Anzuwendendes Recht
 
@@ -97,7 +97,7 @@ beschliesst:[^2]
 - a. die sachlich zuständige Direktion für die Kantonsverwaltung;
 - b. \* …
 - c. \* die Geschäftsleitung des Kantonsgerichts für die Gerichte;
-- d. der Ombudsman für die Ombudsstelle;
+- d. \* die Ombudsperson für die Ombudsstelle;
 - e. die jeweilige Gemeindeverwaltung für kommunale Angelegenheiten;
 - f. die jeweilige juristische Person des öffentlichen Rechts für ihre Angelegenheiten.
 
@@ -165,7 +165,7 @@ beschliesst:[^2]
 
 <sup>2</sup> Abweichend von Abs. 1 ist zuständig:
 
-- a. der Landrat bei Forderungen gegen Mitglieder des Regierungsrats oder gegen den Ombudsman;
+- a. \* der Landrat bei Forderungen gegen Mitglieder des Regierungsrats oder gegen die Ombudsperson;
 - b. die Geschäftsleitung des Kantonsgerichts bei Forderungen gegen Mitglieder der Gerichte der unteren Instanzen
 - c. der Gemeinderat bei Forderungen gegen Mitarbeitende der Gemeinden und Mitglieder von Behörden der Gemeinden;
 - d. der Regierungsrat bei Forderungen gegen Mitglieder des Gemeinderats.
@@ -214,7 +214,7 @@ GS 36.0732
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9911)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12362)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -227,6 +227,10 @@ GS 36.0732
 | 22.09.2016 | 01.02.2017 | § 7 Abs. 1<sup>bis</sup> | eingefügt | GS 2016.075 |
 | 22.09.2016 | 01.02.2017 | § 7 Abs. 3, Bst. b. | aufgehoben | GS 2016.075 |
 | 22.09.2016 | 01.02.2017 | Anhang 1 | Name und Inhalt geändert | GS 2016.075 |
+| 13.01.2022 | 01.04.2022 | § 1 Abs. 2, Bst. e. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 7 Abs. 3, Bst. d. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 19 Abs. 2, Bst. a. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.043 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -234,11 +238,15 @@ GS 36.0732
 |---|---|---|---|---|
 | Erlass | 24.04.2008 | 01.09.2008 | Erstfassung | GS 36.0732 |
 | § 1 Abs. 2, Bst. c<sup>bis</sup>. | 07.02.2013 | 01.01.2014 | geändert | GS 38.246 |
+| § 1 Abs. 2, Bst. e. | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
 | § 7 Abs. 1<sup>bis</sup> | 22.09.2016 | 01.02.2017 | eingefügt | GS 2016.075 |
 | § 7 Abs. 3 | 12.03.2009 | 01.01.2011 | geändert | GS 37.94 |
 | § 7 Abs. 3, Bst. b. | 22.09.2016 | 01.02.2017 | aufgehoben | GS 2016.075 |
 | § 7 Abs. 3, Bst. c. | 12.03.2009 | 01.01.2011 | geändert | GS 37.94 |
+| § 7 Abs. 3, Bst. d. | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
+| § 19 Abs. 2, Bst. a. | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
 | Anhang 1 | 22.09.2016 | 01.02.2017 | Name und Inhalt geändert | GS 2016.075 |
+| Anhang 1 | 13.01.2022 | 01.04.2022 | Inhalt geändert | GS 2022.043 |
 
 [^1]: SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 26. Juni 2008.
