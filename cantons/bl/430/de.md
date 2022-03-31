@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "430"
 title: "Strassengesetz"
 lang: "de"
-version: "2020-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/430/versions/2817/show_as_json"
+version: "2022-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/430/versions/4410/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2444"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Strassengesetz
 
-Vom 24.03.1986 (Stand 01.10.2020)
+Vom 24.03.1986 (Stand 01.04.2022)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -43,15 +43,15 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>2</sup> Der Regierungsrat kann mit den zuständigen Bundesstellen Leistungsvereinbarungen über den betrieblichen und den baulichen Unterhalt von Nationalstrassen abschliessen.
 
-<sup>3</sup> Der Regierungsrat kann eine Organisation gründen oder den Beitritt zu einer solchen erklären, die Leistungsvereinbarungen gemäss Absatz 2 mit den zuständigen Bundesstellen abschliesst.
+<sup>3</sup> Der Regierungsrat kann eine Organisation gründen oder den Beitritt zu einer solchen erklären, die Leistungsvereinbarungen gemäss Abs. 2 mit den zuständigen Bundesstellen abschliesst.
 
-<sup>4</sup> Der Regierungsrat kann mit einer Organisation gemäss Absatz 3 für den betrieblichen Unterhalt einzelner Teile des Kantonsstrassennetzes, insbesondere Hochleistungsstrassen und Tunnels, Leistungsvereinbarungen abschliessen, sofern dies fachlich und betriebswirtschaftlich gerechtfertigt ist.
+<sup>4</sup> Der Regierungsrat kann mit einer Organisation gemäss Abs. 3 für den betrieblichen Unterhalt einzelner Teile des Kantonsstrassennetzes, insbesondere Hochleistungsstrassen und Tunnels, Leistungsvereinbarungen abschliessen, sofern dies fachlich und betriebswirtschaftlich gerechtfertigt ist.
 
 ###### § 5 Kantonsstrassen
 
 <sup>1</sup> Die Kantonsstrassen werden in Hochleistungsstrassen, Hauptverkehrsstrassen und übrige Kantonsstrassen unterteilt.
 
-- a. Die Hochleistungsstrassen dienen vorwiegend dem überregionalen Durchgangsverkehr; sie stellen die Verbindung mit Nationalstrassen oder wichtigen Strassen des benachbarten Auslandes und der angrenzenden Kantone her.
+- a. Die Hochleistungsstrassen dienen vorwiegend dem überregionalen Durchgangsverkehr; sie stellen die Verbindung mit Nationalstrassen oder wichtigen Strassen des benachbarten Auslands und der angrenzenden Kantone her.
 - b. Die Hauptverkehrsstrassen nehmen vorwiegend den regionalen Verkehr auf; sie stellen in der Regel die Verbindung zu Nationalstrassen oder zu kantonalen Hochleistungsstrassen her.
 - c. Die übrigen Kantonsstrassen verbinden einzelne Ortschaften untereinander; sie stellen in der Regel die Verbindung zu den kantonalen Hauptverkehrsstrassen her.
 
@@ -115,21 +115,21 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>4</sup> Sie dienen auch als Grundlage für die Ausarbeitung der Bauprojekte.
 
-<sup>5</sup> Sie werden unter gleichzeitiger Erteilung des Enteignungsrechtes vom Landrat beschlossen.
+<sup>5</sup> Sie werden unter gleichzeitiger Erteilung des Enteignungsrechts vom Landrat beschlossen.
 
-<sup>6</sup> Die Beschlüsse des Landrates über Generelle Projekte unterstehen der fakultativen Volksabstimmung.
+<sup>6</sup> Die Beschlüsse des Landrats über generelle Projekte unterstehen der fakultativen Volksabstimmung.
 
 ###### § 15 Bauprojekte
 
-<sup>1</sup> Die Bauprojekte (Kantonale Nutzungspläne) legen die genaue Lage der bestehenden und projektierten Kantonsstrassen einschliesslich der Nebenanlagen sowie der Baulinien fest. Sie enthalten zudem die Kostenberechnung und alle für die Planauflage notwendigen Angaben. \*
+<sup>1</sup> Die Bauprojekte (kantonale Nutzungspläne) legen die genaue Lage der bestehenden und projektierten Kantonsstrassen einschliesslich der Nebenanlagen sowie der Baulinien fest. Sie enthalten zudem die Kostenberechnung und alle für die Planauflage notwendigen Angaben. \*
 
-<sup>2</sup> Die Bauprojekte werden von der Bau- und Umweltschutzdirektion beschlossen. Wo sich diese nicht auf die kantonale Richtplanung oder auf ein Generelles Projekt stützen, sind sie vom Landrat zu beschliessen. \*
+<sup>2</sup> Die Bauprojekte werden von der Bau- und Umweltschutzdirektion beschlossen. Wo sich diese nicht auf die kantonale Richtplanung oder auf ein generelles Projekt stützen, sind sie vom Landrat zu beschliessen. \*
 
 <sup>3</sup> Das Auflage- und Einspracheverfahren richtet sich nach den Bestimmungen des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^6]. \*
 
-<sup>4</sup> Zur vorsorglichen Freihaltung des Strassenraumes oder in anderen speziellen Fällen können auch lediglich Bau- und Strassenlinienpläne erlassen werden. Das Verfahren richtet sich nach den Bestimmungen des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^7] über die kantonale Nutzungsplanung. \*
+<sup>4</sup> Zur vorsorglichen Freihaltung des Strassenraums oder in anderen speziellen Fällen können auch lediglich Bau- und Strassenlinienpläne erlassen werden. Das Verfahren richtet sich nach den Bestimmungen des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^7] über die kantonale Nutzungsplanung. \*
 
-<sup>5</sup> Der Landrat erteilt die notwendigen Baukredite und das Enteignungsrecht, soweit es nicht schon gemäss § 14 Absatz 5 dieses Gesetzes erteilt worden ist.
+<sup>5</sup> Der Landrat erteilt die notwendigen Baukredite und das Enteignungsrecht, soweit es nicht schon gemäss § 14 Abs. 5 dieses Gesetzes erteilt worden ist.
 
 ###### § 16 Ausbaunormen
 
@@ -155,7 +155,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 20 Radrouten
 
-<sup>1</sup> Der Landrat beschliesst nach Anhören der Gemeinden ein zusammenhängendes Netz regionaler Radrouten. Eine regionale Radroute ist vorzusehen, wo Strassen regelmässig von einer grösseren Zahl von Velofahrern benutzt werden, wo es sich um besonders förderungswürdige Verbindungen handelt oder wo es die Sicherheit der Velo- und Mofafahrer sonst erfordert. Neu anzulegende regionale Radrouten werden vom Kanton erstellt. Nach der Fertigstellung sind sie Bestandteil des Gemeindestrassennetzes gemäss § 6 Absatz 2.
+<sup>1</sup> Der Landrat beschliesst nach Anhören der Gemeinden ein zusammenhängendes Netz regionaler Radrouten. Eine regionale Radroute ist vorzusehen, wo Strassen regelmässig von einer grösseren Zahl von Velofahrern benutzt werden, wo es sich um besonders förderungswürdige Verbindungen handelt oder wo es die Sicherheit der Velo- und Mofafahrer sonst erfordert. Neu anzulegende regionale Radrouten werden vom Kanton erstellt. Nach der Fertigstellung sind sie Bestandteil des Gemeindestrassennetzes gemäss § 6 Abs. 2.
 
 ###### § 21 Fuss- und Wanderwege
 
@@ -200,9 +200,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 26 Werkleitungen
 
-<sup>1</sup> In Kantonsstrassen sind Leitungen wenn möglich ausserhalb der Fahrbahn zu verlegen.
+<sup>1</sup> In Kantonsstrassen sind Leitungen, wenn möglich, ausserhalb der Fahrbahn zu verlegen.
 
-<sup>2</sup> Die Eigentümer der Werkleitungen sind verpflichtet, diese auf ihre Kosten den durch die Bauarbeiten von öffentlichen Strassen bedingten neuen Verhältnissen anzupassen und wenn nötig zu erneuern. Mehrkosten beim Bau öffentlicher Strassen, die infolge bestehender oder zu verlegender Werkleitungen entstehen, gehen zulasten der Werkeigentümer.
+<sup>2</sup> Die Eigentümer der Werkleitungen sind verpflichtet, diese auf ihre Kosten den durch die Bauarbeiten von öffentlichen Strassen bedingten, neuen Verhältnissen anzupassen und, wenn nötig, zu erneuern. Mehrkosten beim Bau öffentlicher Strassen, die infolge bestehender oder zu verlegender Werkleitungen entstehen, gehen zulasten der Werkeigentümer.
 
 <sup>3</sup> Die Verlegung von Werkleitungen in öffentlichen Strassen ist gebühren- und bewilligungspflichtig. An die Bewilligung können besondere Auflagen und Bedingungen geknüpft werden. Vorbehalten bleiben die Bestimmungen über Erstellung und Betrieb von Leitungsnetzen für die Energieverteilung.
 
@@ -221,7 +221,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Die öffentlichen Strassen sind nach wirtschaftlichen und ökologischen Gesichtspunkten derart zu unterhalten, dass ein sicherer Verkehr gewährleistet wird.
 
-###### § 28 Der Begriff des Unterhaltes
+###### § 28 Der Begriff des Unterhalts
 
 <sup>1</sup> Der bauliche Unterhalt umfasst alle Arbeiten, die der Erhaltung der Strassenanlagen, der technischen Einrichtungen und Nebenanlagen dienen. Darunter fallen insbesondere alle baulichen Arbeiten am Strassenkörper und an den Kunstbauten.
 
@@ -238,14 +238,14 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 30 Winterdienst
 
-<sup>1</sup> Bei Schneefall und Glatteis werden die öffentlichen Strassen nach Massgabe der vorhandenen technischen und Personellen Möglichkeiten, und soweit es wirtschaftlich und ökologisch zu verantworten ist, von Schnee geräumt, gegen Schneeverwehungen geschützt und durch Glatteisbekämpfung benutzbar erhalten.
+<sup>1</sup> Bei Schneefall und Glatteis werden die öffentlichen Strassen nach Massgabe der vorhandenen technischen und personellen Möglichkeiten, und soweit es wirtschaftlich und ökologisch zu verantworten ist, von Schnee geräumt, gegen Schneeverwehungen geschützt und durch Glatteisbekämpfung benutzbar erhalten.
 
 <sup>2</sup> Der Winterdienst obliegt:
 
-- a. \* dem Kanton für Kantonsstrassen unter Vorbehalt der Absätze 3 und 4,
+- a. \* dem Kanton für Kantonsstrassen unter Vorbehalt der Abs. 3 und 4,
 - b. den Gemeinden für Gemeindestrassen.
 
-<sup>3</sup> Der Winterdienst des Kantons beschränkt sich auf die Freihaltung der Fahrbahnen der Kantonsstrassen. Die Gemeinden sind zur Schneeräumung und zur Glatteisbekämpfung auf den Trottoirs an Kantonsstrassen innerhalb des Baugebietes verpflichtet. Die Abfuhr des Schnees von Fahrbahnen und Trottoirs ist Sache der Gemeinden. Die Gemeinden können die Schneeräumung und Glatteisbekämpfung auf den Trottoirs durch Gemeindereglement den Anstössern überbinden.
+<sup>3</sup> Der Winterdienst des Kantons beschränkt sich auf die Freihaltung der Fahrbahnen der Kantonsstrassen. Die Gemeinden sind zur Schneeräumung und zur Glatteisbekämpfung auf den Trottoirs an Kantonsstrassen innerhalb des Baugebiets verpflichtet. Die Abfuhr des Schnees von Fahrbahnen und Trottoirs ist Sache der Gemeinden. Die Gemeinden können die Schneeräumung und Glatteisbekämpfung auf den Trottoirs durch Gemeindereglement den Anstössern überbinden.
 
 <sup>4</sup> Der Kanton kann die Schneeräumung von Kantonsstrassen durch Vertrag Gemeinden, die über geeignete Fahrzeuge und Einrichtungen verfügen, übertragen.
 
@@ -269,7 +269,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Die Kosten für den Bau, den Ausbau und die Korrektion von Strassenkreuzungen und -anschlüssen, von Strassenüber- und -unterführungen, von Vorsortier- und Verzögerungsspuren sowie von Signalanlagen gehen zulasten des öffentlichen oder privaten Verursachers.
 
-<sup>2</sup> An die Kosten von Personenüber- und -unterführungen sowie Fussgängersignalanlagen bei Kantonsstrassen innerhalb des Baugebietes hat die Gemeinde einen Beitrag nach Massgabe der Interessenlage zu leisten. Kanton und Gemeinden verständigen sich im Einzelfall über die Höhe dieses Beitrages.
+<sup>2</sup> An die Kosten von Personenüber- und -unterführungen sowie Fussgängersignalanlagen bei Kantonsstrassen innerhalb des Baugebiets hat die Gemeinde einen Beitrag nach Massgabe der Interessenlage zu leisten. Kanton und Gemeinden verständigen sich im Einzelfall über die Höhe dieses Beitrags.
 
 <sup>3</sup> Die Kosten von Strassenanpassungen für Zufahrten, Zugänge und Einmündungen gehen zulasten der öffentlichen und privaten Verursacher.
 
@@ -277,7 +277,19 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 34 Bushaltestellen
 
-<sup>1</sup> An die Kosten von Bushaltestellen bei Kantonsstrassen hat die Gemeinde einen Beitrag von in der Regel 50% zu leisten.
+<sup>1</sup> Die Kosten für die Erstellung oder für Umbauten von Bushaltestellen gemäss Generellem Leistungsauftrag inkl. ihrer Möblierung werden wie folgt getragen: \*
+
+- a. \* grundsätzlich vom Strasseneigentümer, an dessen Strasse die Bushaltestelle liegt;
+- b. \* vom Kanton, wenn der Bund die Kosten von Bushaltestellen an Nationalstrassen nicht übernimmt;
+- c. \* in der Regel vom Kanton bei Umsteigehaltestellen von regionaler Bedeutung.
+
+<sup>2</sup> Bei Bushaltestellen an Gemeindestrassen, die vorwiegend der Erschliessung kantonaler oder anderer regional wichtiger öffentlicher Bauten und Anlagen dienen, kann sich der Kanton auf Antrag der Standortgemeinde mit bis zu 100 % der Erstellungskosten beteiligen. \*
+
+<sup>3</sup> Einrichtungen, die in unmittelbarem Zusammenhang mit dem Betrieb einer Buslinie stehen, wie solche zur Fahrgastinformation oder zum Verkauf von Fahrscheinen, werden durch den Besteller des betreffenden Angebots des öffentlichen Verkehrs finanziert. \*
+
+<sup>4</sup> Für den betrieblichen Unterhalt der Möblierung und für die Abfallbeseitigung ist bei allen Bushaltestellen die Standortgemeinde zuständig. \*
+
+<sup>5</sup> Der Regierungsrat regelt in der Verordnung die Voraussetzungen für die Kostentragung gemäss Abs. 1 Bst. c und für die Kostenbeteiligung gemäss Abs. 2. \*
 
 ###### § 35 Festsetzung, Eröffnung und Fälligkeit der dem Kanton geschuldeten Beiträge
 
@@ -293,7 +305,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 37 Unterhalt und Betrieb von Strassenbeleuchtungsanlagen
 
-<sup>1</sup> Die Kosten für Unterhalt und Betrieb von Beleuchtungsanlagen an Kantonsstrassen trägt der Kanton. Innerhalb des Baugebietes tragen die Gemeinden die Energiekosten.
+<sup>1</sup> Die Kosten für Unterhalt und Betrieb von Beleuchtungsanlagen an Kantonsstrassen trägt der Kanton. Innerhalb des Baugebiets tragen die Gemeinden die Energiekosten.
 
 # 6<sup>bis</sup> Gewerbeparkkarte \*
 
@@ -311,7 +323,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 37c \* Fahrzeugeinsatz
 
-<sup>1</sup> Der Gewerbebetrieb muss im Antrag auf Erteilung einer Gewerbeparkkarte glaubhaft darlegen, dass er für den Transport von Material, Maschinen oder Werkzeug ein Fahrzeug benötigt und
+<sup>1</sup> Der Gewerbebetrieb muss im Antrag auf Erteilung einer Gewerbeparkkarte glaubhaft darlegen, dass er für den Transport von Material, Maschinen oder Werkzeug ein Fahrzeug benötigt und:
 
 - a. ihm aufgrund des Gewichts, der Grösse oder der Beschaffenheit der Ladung der Transport in einem öffentlichen Verkehrsmittel nicht zugemutet werden kann oder
 - b. er auf die Mitführung eines Ersatzteil- oder Werkzeugsortiments angewiesen ist.
@@ -330,28 +342,28 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Es gelten folgende Parkierberechtigungen (inklusive Anhänger) auf öffentlichem Grund, ausgenommen mit Schranken abgesperrte Parkflächen oder Parkhäuser:
 
-- a. Zeitlich unbegrenztes Parkieren in der blauen Zone[^8];
+- a. zeitlich unbegrenztes Parkieren in der blauen Zone[^8];
 - b. zeitlich unbegrenztes Parkieren auf Parkierungsflächen, die ein Parkieren von 2 Stunden und länger zulassen;
-- c. Parkieren bis maximal 4 Stunden an Stellen, für die ein Parkverbot gilt, wobei
-  -  Parkierverbote gemäss Artikel 19 Absätze 2-4 der Verkehrsregelnverordnung[^9] zu beachten sind;
+- c. Parkieren bis maximal 4 Stunden an Stellen, für die ein Parkverbot gilt, wobei:
+  -  Parkierverbote gemäss Art. 19 Abs. 2–4 der Verkehrsregelnverordnung[^9] zu beachten sind;
   -  der Beginn der Parkzeit mit der Parkscheibe anzuzeigen ist;
   -  Flächen mit der Aufschrift «Polizei», «Taxi» oder dergleichen ausgenommen sind.
 
-<sup>2</sup> Fahrzeuge, die berechtigterweise mit einer Gewerbeparkkarte parkiert sind, müssen keine weiteren, öffentlichen Parkierungsgebühren (Parkuhren usw.) entrichten.
+<sup>2</sup> Fahrzeuge, die berechtigterweise mit einer Gewerbeparkkarte parkiert sind, müssen keine weiteren öffentlichen Parkierungsgebühren (Parkuhren usw.) entrichten.
 
-<sup>3</sup> Die Parkierberechtigung ist auf den notwendigen Fahrzeugeinsatz (§37c) und auf die Dauer des Arbeitseinsatzes beschränkt.
+<sup>3</sup> Die Parkierberechtigung ist auf den notwendigen Fahrzeugeinsatz (§ 37c) und auf die Dauer des Arbeitseinsatzes beschränkt.
 
 <sup>4</sup> Die Gewerbeparkkarte ist von aussen gut sichtbar hinter der Frontscheibe anzubringen.
 
 ###### § 37f \* Gebühren
 
-<sup>1</sup> Die Gebühr für die Gewerbeparkkarte beträgt CHF 100 pro Jahr.
+<sup>1</sup> Die Gebühr für die Gewerbeparkkarte beträgt CHF 100.– pro Jahr.
 
 ###### § 37g \* Einnahmenverteilung
 
-<sup>1</sup> Der Kanton erhält CHF 30 für jede ausgestellte Gewerbeparkkarte.
+<sup>1</sup> Der Kanton erhält CHF 30.– für jede ausgestellte Gewerbeparkkarte.
 
-<sup>2</sup> CHF 70 werden im Verhältnis der Anzahl Einwohnerinnen und Einwohner unter den Gemeinden aufgeteilt.
+<sup>2</sup> CHF 70.– werden im Verhältnis der Anzahl Einwohnerinnen und Einwohner unter den Gemeinden aufgeteilt.
 
 ###### § 37h \* Gewerbeparkkarten der Gemeinden
 
@@ -365,15 +377,15 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Der Regierungsrat kann mit anderen Kantonen, mit ausserkantonalen Gemeinden oder mit ausländischen Behörden einen Staatsvertrag über die Ausstellung von Gewerbeparkkarten im Paket abschliessen.
 
-<sup>2</sup> Der Regierungsrat schliesst die Staatsverträge im Sinne von § 77 Absatz 1 Buchstabe d der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^10] endgültig ab.
+<sup>2</sup> Der Regierungsrat schliesst die Staatsverträge im Sinne von § 77 Abs. 1 Bst. d der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^10] endgültig ab.
 
 <sup>3</sup> Ein Staatsvertrag darf abgeschlossen werden, sofern folgende Voraussetzungen erfüllt sind:
 
-- a. Der Fahrzeugeinsatz und die Parkierberechtigung sind im Vertragsgebiet mindestens im Umfang gemäss § 37c und § 37e auf allen Parkfeldern gewährleistet; es gibt keine weitergehenden Ausnahmen;
-- b. die Gebühr für das Paket der Gewerbeparkkarten muss tiefer sein als die Summe der einzelnen Gewerbeparkkarten;
-- c. der Gebührenanteil der Gemeinden von mindestens CHF 70 muss gewahrt bleiben;
-- d. Einnahmenverteilung: Nach Abzug von CHF 30 zugunsten der ausstellenden Behörde werden die Einnahmen im Verhältnis der Gebühren der Einzel-Gewerbeparkkarten der Vereinbarungspartner geteilt; die innerkantonale Verteilung richtet sich nach § 37g Absatz 2;
-- e. der Bezug steht basellandschaftlichen, ausserkantonalen und ausländischen Gewerbebetrieben offen.
+- a. Der Fahrzeugeinsatz und die Parkierberechtigung sind im Vertragsgebiet mindestens im Umfang gemäss § 37c und § 37e auf allen Parkfeldern gewährleistet; es gibt keine weitergehenden Ausnahmen.
+- b. Die Gebühr für das Paket der Gewerbeparkkarten muss tiefer sein als die Summe der einzelnen Gewerbeparkkarten.
+- c. Der Gebührenanteil der Gemeinden von mindestens CHF 70.– muss gewahrt bleiben.
+- d. Einnahmenverteilung: Nach Abzug von CHF 30.– zugunsten der ausstellenden Behörde werden die Einnahmen im Verhältnis der Gebühren der Einzel-Gewerbeparkkarten der Vereinbarungspartner geteilt; die innerkantonale Verteilung richtet sich nach § 37g Abs. 2.
+- e. Der Bezug steht basellandschaftlichen, ausserkantonalen und ausländischen Gewerbebetrieben offen.
 
 ###### § 37j \* Strafbestimmungen
 
@@ -393,7 +405,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 39 Gemeingebrauch
 
-<sup>1</sup> Die öffentlichen Strassen dürfen im Umfang ihrer Zweckbestimmung, ihrer Gestaltung und ihres Zustandes sowie der örtlichen Verhältnisse durch jedermann und ohne besondere Erlaubnis im Rahmen der gesetzlichen Bestimmungen benützt werden.
+<sup>1</sup> Die öffentlichen Strassen dürfen im Umfang ihrer Zweckbestimmung, ihrer Gestaltung und ihres Zustands sowie der örtlichen Verhältnisse durch jedermann und ohne besondere Erlaubnis im Rahmen der gesetzlichen Bestimmungen benützt werden.
 
 <sup>2</sup> Der Gemeingebrauch kann im öffentlichen Interesse allgemein verbindlichen Einschränkungen unterstellt werden.
 
@@ -437,7 +449,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>3</sup> Ablagerungen auf öffentlichem Strassenareal sind verboten, sofern sie nicht gemäss den §§ 26, 40 oder 41 bewilligt werden.
 
-<sup>4</sup> Wasser darf nicht von privaten Plätzen und Wegen, von Dachtraufen oder aus offenen Rinnen und Röhren über öffentliche Strassen und Plätze abgeleitet werden. Bestehende Ableitungen dürfen bis auf weiteres belassen werden, sofern der Gemeingebrauch der Strassen und Plätze nicht beeinträchtigt wird.
+<sup>4</sup> Wasser darf nicht von privaten Plätzen und Wegen, von Dachtraufen oder aus offenen Rinnen und Röhren über öffentliche Strassen und Plätze abgeleitet werden. Bestehende Ableitungen dürfen bis auf Weiteres belassen werden, sofern der Gemeingebrauch der Strassen und Plätze nicht beeinträchtigt wird.
 
 ###### § 43 Verkehrsunterbrechung
 
@@ -449,7 +461,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Die kantonalen Behörden leiten unverzüglich die nachfolgenden Massnahmen ein, um im Interesse der betroffenen Anwohner und Verkehrsteilnehmer Verkehrsstaus zu verhindern bzw. solche unverzüglich abzubauen:
 
-- a. Planung und Umsetzung von Verkehrsleit-Massnahmen unter umfassender Berücksichtigung der möglichen Szenarien, insbesondere von vorhersehbaren Szenarien wie Grossveranstaltungen, Ferienverkehr usw.;
+- a. Planung und Umsetzung von Verkehrsleitmassnahmen unter umfassender Berücksichtigung der möglichen Szenarien, insbesondere von vorhersehbaren Szenarien wie Grossveranstaltungen, Ferienverkehr usw.;
 - b. Erarbeiten von vorsorglichen Massnahmen- und Einsatzplänen für unvorhersehbare Verkehrsengpässe und -blockaden bei Unfällen, Elementarereignissen usw.;
 - c. Sicherstellung der Zusammenarbeit der zuständigen kantonalen Behörden sowie der Zusammenarbeit mit zuständigen ausserkantonalen Stellen;
 - d. die Bereitstellung und den Einsatz von ausreichendem Fachpersonal und technischen Mitteln.
@@ -464,10 +476,10 @@ Damit sollen namentlich Schadstoff- und Lärmemissionen, Umweltschäden und Zeit
 
 ###### § 43b \* Tunnelbau[^13]
 
-<sup>1</sup> Zur langfristigen Sicherstellung der Leistungsfähigkeit der Nord-Süd-Autobahnverbindung (A2) durch den Jura leiten die kantonalen Behörden beim Belchentunnel unter der Federführung des Regierungsrates unverzüglich alle rechtlich und sachlich notwendigen Schritte zur Bewilligung und unverzüglichen Umsetzung folgender Massnahmen ein:
+<sup>1</sup> Zur langfristigen Sicherstellung der Leistungsfähigkeit der Nord-Süd-Autobahnverbindung (A2) durch den Jura leiten die kantonalen Behörden beim Belchentunnel unter der Federführung des Regierungsrats unverzüglich alle rechtlich und sachlich notwendigen Schritte zur Bewilligung und unverzüglichen Umsetzung folgender Massnahmen ein:
 
 - a. Für die periodisch notwendigen Unterhalts- und Sanierungsarbeiten an den beiden bestehenden Tunnelröhren ist eine vollwertige 3. Tunnelröhre zu bauen.
-- b. Bei allen 3 Röhren sind die Einrichtungen für Verkehrssicherheit, Brandschutz und Flucht zur Erreichung eines optimalen Wirkungsgrades laufend dem neuesten technologischen Stand anzupassen.
+- b. Bei allen 3 Röhren sind die Einrichtungen für Verkehrssicherheit, Brandschutz und Flucht zur Erreichung eines optimalen Wirkungsgrads laufend dem neuesten technologischen Stand anzupassen.
 
 <sup>2</sup> Der Regierungsrat erstattet der Öffentlichkeit über die eingeleiteten Schritte und über den Sachstand mindestens halbjährlich Bericht.
 
@@ -523,7 +535,7 @@ GS 29.252
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8756)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/25904)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -575,6 +587,15 @@ GS 29.252
 | 16.06.2016 | 01.02.2017 | Anhang 1 | Inhalt geändert | GS 2017.001 |
 | 02.04.2020 | 01.10.2020 | § 43e | eingefügt | GS 2020.104 |
 | 02.04.2020 | 01.10.2020 | Anhang 1 | Inhalt geändert | GS 2020.104 |
+| 11.06.2020 | 01.04.2022 | § 34 Abs. 1 | geändert | GS 2022.037 |
+| 11.06.2020 | 01.04.2022 | § 34 Abs. 1, Bst. a. | eingefügt | GS 2022.037 |
+| 11.06.2020 | 01.04.2022 | § 34 Abs. 1, Bst. b. | eingefügt | GS 2022.037 |
+| 11.06.2020 | 01.04.2022 | § 34 Abs. 1, Bst. c. | eingefügt | GS 2022.037 |
+| 11.06.2020 | 01.04.2022 | § 34 Abs. 2 | eingefügt | GS 2022.037 |
+| 11.06.2020 | 01.04.2022 | § 34 Abs. 3 | eingefügt | GS 2022.037 |
+| 11.06.2020 | 01.04.2022 | § 34 Abs. 4 | eingefügt | GS 2022.037 |
+| 11.06.2020 | 01.04.2022 | § 34 Abs. 5 | eingefügt | GS 2022.037 |
+| 11.06.2020 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.037 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -599,6 +620,14 @@ GS 29.252
 | § 29 Abs. 1, Bst. a. | 21.06.2007 | 01.01.2008 | geändert | GS 36.265 |
 | § 30 Abs. 2, Bst. a. | 21.06.2007 | 01.01.2008 | geändert | GS 36.265 |
 | § 32 Abs. 1 | 21.06.2007 | 01.01.2008 | aufgehoben | GS 36.265 |
+| § 34 Abs. 1 | 11.06.2020 | 01.04.2022 | geändert | GS 2022.037 |
+| § 34 Abs. 1, Bst. a. | 11.06.2020 | 01.04.2022 | eingefügt | GS 2022.037 |
+| § 34 Abs. 1, Bst. b. | 11.06.2020 | 01.04.2022 | eingefügt | GS 2022.037 |
+| § 34 Abs. 1, Bst. c. | 11.06.2020 | 01.04.2022 | eingefügt | GS 2022.037 |
+| § 34 Abs. 2 | 11.06.2020 | 01.04.2022 | eingefügt | GS 2022.037 |
+| § 34 Abs. 3 | 11.06.2020 | 01.04.2022 | eingefügt | GS 2022.037 |
+| § 34 Abs. 4 | 11.06.2020 | 01.04.2022 | eingefügt | GS 2022.037 |
+| § 34 Abs. 5 | 11.06.2020 | 01.04.2022 | eingefügt | GS 2022.037 |
 | § 35 Abs. 1 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | § 35 Abs. 2 | 08.01.1998 | 01.01.1999 | geändert | GS 33.338 |
 | Titel 6<sup>bis</sup> | 13.02.2014 | 01.01.2015 | eingefügt | GS 2014.067 |
@@ -626,19 +655,20 @@ GS 29.252
 | Anhang 1 | 02.10.2014 | 01.06.2016 | Inhalt geändert | GS 2016.014 |
 | Anhang 1 | 16.06.2016 | 01.02.2017 | Inhalt geändert | GS 2017.001 |
 | Anhang 1 | 02.04.2020 | 01.10.2020 | Inhalt geändert | GS 2020.104 |
+| Anhang 1 | 11.06.2020 | 01.04.2022 | Inhalt geändert | GS 2022.037 |
 
 [^1]: In der Volksabstimmung vom 8. Juni 1986 angenommen.
 [^2]: SR 725.11
-[^3]: GS 33.0289, SGS 400
-[^4]: GS 33.0289, SGS 400
-[^5]: GS 33.0289, SGS 400
-[^6]: GS 33.0289, SGS 400
-[^7]: GS 33.0289, SGS 400
-[^8]: Artikel 48 Absatz 2 Buchstabe a Signalisationsverordnung (SR 741.21)
+[^3]: SGS 400
+[^4]: SGS 400
+[^5]: SGS 400
+[^6]: SGS 400
+[^7]: SGS 400
+[^8]: Art. 48a Abs. 2 Bst. a Signalisationsverordnung (SR 741.21)
 [^9]: Verkehrsregelnverordnung vom 13. November 1962 (VRV; SR 741.11)
-[^10]: GS 29.276, SGS 100
-[^11]: SR 741.031
-[^12]: SR 741.03
+[^10]: SGS 100
+[^11]: SR 314.11
+[^12]: SR 314.1
 [^13]: Im Initiativtext § 43a; aus gesetzestechnischen Gründen in § 43b umbenannt (Belchentunnel-Initiative).
 [^14]: GS 16.335
 [^15]: Mit RRB vom 24. Juni 1986 auf den 1. Januar 1987 in Kraft gesetzt.
