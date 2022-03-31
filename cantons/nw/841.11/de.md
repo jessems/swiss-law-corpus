@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "841.11"
 title: "Vollzugsverordnung zum kantonalen Jagdgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/210967/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/229518/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12141"
 format: "pdf"
 ---
@@ -13,14 +13,13 @@ format: "pdf"
 Vollzugsverordnung
 zum kantonalen Jagdgesetz
 (Kantonale Jagdverordnung, kJSV)
-vom 2. Juni 2008 (Stand 1. Januar 2020)
+vom 2. Juni 2008 (Stand 1. April 2022)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 49
 des Einführungsgesetzes vom 17. Januar 2007 zum Bundesgesetz über
 die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonales Jagdgesetz, kJSG)1),
 beschliesst:
-
 1 Allgemeine Bestimmungen
 § 1
 1
@@ -160,29 +159,21 @@ spezielle Ohrenmarken.
 Jagdpatent
 
 Gesuche um Erteilung eines Jagdpatentes sind für alle Jagdarten auf
-amtlichem Formular bis spätestens 31. Juli beim Amt einzureichen.
+amtlichem Formular bis spätestens 31. Juli beim Amt einzureichen. Das
+Jagdpatent wird nicht erteilt, wenn die Frist nicht eingehalten wird. *
 1
 
-Das Gesuch um Erteilung eines Jagdpatentes gilt nur dann als fristgerecht eingereicht, wenn auch die Patentabgaben einbezahlt worden
-sind.
+Die Patentabgaben sind spätestens bis 14. August einzubezahlen.
+Massgebend ist der Zahlungseingang beim Kanton. Das Jagdpatent erlangt nur bei rechtzeitiger Bezahlung der Patentabgaben Gültigkeit. *
 2
 
-Hat die Gesuchstellerin oder der Gesuchsteller die Frist unverschuldet
-versäumt, wird das Patent erteilt, sofern sie oder er:
-1.
-das Gesuch binnen 10 Tagen nach dem Wegfall des Hindernisses, spätestens aber 10 Tage vor dem Beginn der betreffenden
-Jagdart einreicht; und gleichzeitig
-2. * den Nachweis der unverschuldeten Säumnis, der Erfüllung der
-persönlichen Voraussetzungen sowie der Bezahlung der Patentabgabe und der Verwaltungsgebühr erbringt.
-3
-
+Hat die gesuchstellende Person eine Frist unverschuldet versäumt,
+kann sie die versäumte Handlung binnen 10 Tagen nach dem Wegfall
+des Hindernisses, spätestens aber 10 Tage vor dem Beginn der betreffenden Jagdart nachholen und gleichzeitig den Nachweis der unverschuldeten Säumnis sowie der Bezahlung der Verwaltungsgebühr erbringen. *
 4
-
-Wird das Gesuch nicht fristgerecht eingereicht, wird kein Patent erteilt.
-
+…*
 3
 
-841.11
 § 8
 
 Jagdpatent für ausserkantonale Jägerinnen und Jäger
@@ -191,6 +182,9 @@ Für ausserkantonale Bewerberinnen oder Bewerber stehen für die
 Hoch- beziehungsweise Niederjagd höchstens je 15 Patente zur Verfügung.
 1
 
+3
+
+841.11
 Übersteigt die Zahl der Bewerberinnen oder Bewerber das zur Verfügung stehende Kontingent, erfolgt die Zuteilung durch das Los.
 2
 
@@ -243,9 +237,6 @@ und ihre Jagdwaffen ab dem 1. Mai bis zum Beginn der betreffenden
 Jagdart einzuschiessen. Der jährliche Schiessnachweis ist eine Voraussetzung zur Jagdberechtigung.
 2
 
-4
-
-841.11
 Das Einschiessen der Jagdwaffe hat auf bewilligten Schiessanlagen
 zu erfolgen. Die Schiesszeiten sind von der Schiessaufsicht spätestens
 zwei Tage vor dem Einschiessen dem Amt beziehungsweise der Wildhüterin oder dem Wildhüter zu melden. Das Einschiessen kann auch an
@@ -254,6 +245,9 @@ oder an offiziellen Übungsschiessen der Jägerorganisationen erbracht
 werden.
 3
 
+4
+
+841.11
 Für das Einschiessen gelten die folgenden Anforderungen gemäss
 den Jagdbetriebsvorschriften2). *
 4
@@ -313,7 +307,20 @@ a)
 06.00 Uhr bis 20.30 Uhr (1. bis 20. Sept.)
 b)
 06.30 Uhr bis 20.00 Uhr (21. bis 30. Sept.)
+2.
+Niederjagd:
+a)
+07.00 Uhr bis 19.30 Uhr (Sommerzeit)
+b)
+06.00 Uhr bis 18.30 Uhr (Winterzeit)
+3.
+Winterjagd:
+a)
+07.30 Uhr bis 18.00 Uhr
 1
+
+Für die Passjagd auf Haarraubwild während der Nieder- und der Winterjagd ist die Schussabgabe zur Nachtzeit erlaubt.
+2
 
 2)
 3)
@@ -324,22 +331,6 @@ NG 921.1
 5
 
 841.11
-2.
-
-Niederjagd:
-a)
-07.00 Uhr bis 19.30 Uhr (Sommerzeit)
-b)
-06.00 Uhr bis 18.30 Uhr (Winterzeit)
-Winterjagd:
-a)
-07.30 Uhr bis 18.00 Uhr
-
-3.
-
-Für die Passjagd auf Haarraubwild während der Nieder- und der Winterjagd ist die Schussabgabe zur Nachtzeit erlaubt.
-2
-
 § 15
 
 Erlegen von Wildtieren aus Gehegen
@@ -375,6 +366,11 @@ Die Jagd ist mit Einwilligung der Grundeigentümerin oder des Grundeigentümers 
 Für die Nachsuche, die Abgabe des Fangschusses und die Behändigung verendeten Wildes dürfen die entsprechenden zeitlichen und örtlichen Verbote übertreten werden.
 3
 
+Am Tag vor Eröffnung oder nach Ende der betreffenden Jagdart sowie
+an öffentlichen Ruhe- und allfälligen Schontagen ist auf gebahnten Wegen der Aufstieg ins Jagdgebiet beziehungsweise der Abstieg aus dem
+Jagdgebiet mit ungeladener Waffe gestattet.
+4
+
 4)
 
 6
@@ -382,11 +378,6 @@ Für die Nachsuche, die Abgabe des Fangschusses und die Behändigung verendeten 
 NG 841.15
 
 841.11
-Am Tag vor Eröffnung oder nach Ende der betreffenden Jagdart sowie
-an öffentlichen Ruhe- und allfälligen Schontagen ist auf gebahnten Wegen der Aufstieg ins Jagdgebiet beziehungsweise der Abstieg aus dem
-Jagdgebiet mit ungeladener Waffe gestattet.
-4
-
 § 17
 
 Jagdgast
@@ -427,9 +418,6 @@ Jagdfolge
 
 Rechtmässig erlegtes Wild gehört der Erlegerin oder dem Erleger.
 
-7
-
-841.11
 § 20
 
 Selbsthilfe
@@ -443,6 +431,9 @@ kann ausserdem Stare und Amseln erlegen, wenn diese Tiere Schaden
 an den Kulturen verursachen. *
 2
 
+7
+
+841.11
 Für die Selbsthilfe können jagdberechtigte Personen beigezogen werden.
 3
 
@@ -486,9 +477,6 @@ Erlaubt ist die Verwendung von Ködern in Kastenfallen. Die Kastenfallen sind mi
 täglich zu kontrollieren.
 11
 
-8
-
-841.11
 § 21
 
 Schussdistanzen
@@ -508,6 +496,9 @@ Nach dem Schuss sind Verhalten und Fluchtweg des beschossenen
 Wildes genau zu beobachten.
 1
 
+8
+
+841.11
 Bleibt das Wild nicht im Feuer, ist die jagdberechtigte Person verpflichtet, den eigenen Standort und jenen des Wildes bei der Schussabgabe
 sowie die Fluchtrichtung des beschossenen Wildes deutlich zu kennzeichnen, sofern sie vom eigenen Standort aus nicht feststellen kann,
 dass das Wild an anderer Stelle verendet ist.
@@ -542,9 +533,6 @@ die Nachsuche auf amtlichem Formular ein Protokoll zu erstellen. Das
 Protokoll ist unterzeichnet und unverzüglich an das Amt zu überweisen. *
 7
 
-9
-
-841.11
 § 23
 
 Wasserwildjagd
@@ -555,6 +543,9 @@ Bei der Wasserwildjagd hat die jagdberechtigte Person einen Apportierhund oder e
 Für die Jagd von Wasservögeln darf kein Bleischrot verwendet werden. *
 2
 
+9
+
+841.11
 § 24
 
 Unverwertbare oder kranke Tiere
@@ -604,9 +595,6 @@ und Schnallen von Jagdhunden sowie das Begleiten der Jagdausübenden beim Treibe
 
 Bei der Passjagd dürfen keine Treiber oder Hunde eingesetzt werden.
 
-10
-
-841.11
 Das Aufjagen und Treiben des Wildes durch Abrollen von Steinen und
 Gegenständen, das Aufschrecken durch Knallkörper oder mittels anderen akustischen Störungen ist verboten.
 3
@@ -618,6 +606,9 @@ Ausgraben von Wild
 
 Das Ausgraben von Wild ist verboten.
 
+10
+
+841.11
 Angeschossenes Wild und im Bau gebliebene Hunde dürfen nach Benachrichtigung der Wildhüterin oder des Wildhüters ausgegraben werden.
 2
 
@@ -662,9 +653,6 @@ Elektroschockgeräte, künstliche Lichtquellen, Spiegel oder andere blendende Vo
 Fluggeräte.
 1
 
-11
-
-841.11
 § 31
 
 Jagdwaffen
@@ -696,7 +684,9 @@ Murmeltier und übriges jagdbares Wild
 450
 
 100 m
+11
 
+841.11
 Für die Jagd auf Rothirsch, Steinbock, Gämse und Murmeltier ist nur
 die Kugelpatrone gestattet.
 2
@@ -740,13 +730,6 @@ zum Apportieren.
 Stilljagende Hunde dürfen nur als Vorsteh- und Apportierhunde verwendet werden.
 6
 
-5)
-
-SR 455.1
-
-12
-
-841.11
 Längs der Grenzen von Jagdbann- und Wildschutzgebieten dürfen innerhalb eines Geländestreifens von 200 m keine Jagdhunde geschnallt
 werden.
 7
@@ -758,6 +741,13 @@ verfolgen, dürfen von Jagdberechtigten nur mit gebrochener, ungeladener Jagdwaf
 Das Amt kann die Verwendung ungeeigneter Jagdhunde jederzeit verbieten.
 9
 
+5)
+
+SR 455.1
+
+12
+
+841.11
 § 33 *
 
 Einsatz von Schweisshunden
@@ -803,16 +793,6 @@ Die Bewilligung ist persönlich und nicht übertragbar.
 
 Sie gilt jeweils für ein Jahr.
 
-6)
-
-www.ag-jagdhunde.ch
-www.ag-jagdhunde.ch
-
-7)
-
-13
-
-841.11
 Wer seit mindestens fünf Jahren über die Bewilligung für das Führen
 von Schweisshunden verfügt, darf auf der Hochwildjagd einen nicht geprüften Hund mitführen, sofern dieser nicht älter als 15 Monate ist.
 4
@@ -821,6 +801,15 @@ Begeht die Schweisshundeführerin oder der Schweisshundeführer Widerhandlungen 
 das Amt die Bewilligung entziehen.
 5
 
+6)
+7)
+
+www.ag-jagdhunde.ch
+www.ag-jagdhunde.ch
+
+13
+
+841.11
 § 34
 
 Abtransport von erlegtem Schalenwild mit Helikopter
@@ -869,13 +858,13 @@ dürfen Jagdberechtigte, Schweisshundeführerinnen und Schweisshundeführer mit 
 und die Jagd weiterführen.
 7
 
-14
-
-841.11
 Jagdberechtigte haben während der Jagd das benützte Motorfahrzeug
 an der Frontscheibe deutlich sichtbar mit der Fahrbewilligung zu kennzeichnen. *
 8
 
+14
+
+841.11
 § 36
 
 Schussabgabe aus Fahrzeugen und Booten zu
@@ -920,13 +909,13 @@ Erlegtes Schalenwild geht erst endgültig in den Besitz der jagdberechtigten Per
 ist verboten.
 6
 
-15
-
-841.11
 Bei festgestellten Widerhandlungen gegen eidgenössische oder kantonale Jagdrechtsbestimmungen ist unter dem Vorbehalt des Ordnungsbussenverfahrens und des Verfahrens bei einem Irrtumsabschuss sofort
 die Wildhüterin oder der Wildhüter beizuziehen.
 7
 
+15
+
+841.11
 Lehnt die jagdberechtigte Person das Irrtumsabschussverfahren ab,
 oder bezahlt sie den entsprechenden Wertersatz nicht sofort, erfolgt
 eine Anzeige an die Strafbehörde.
@@ -972,9 +961,6 @@ Bei Widerhandlungen gegen § 9 Ziff. 2 werden der betreffenden Person
 für die folgende Jagdperiode keine Jagdpatente ausgestellt.
 3
 
-16
-
-841.11
 4 Wild- und Vogelschutz
 § 40
 
@@ -984,6 +970,9 @@ Der Kanton sorgt in Abwägung aller Interessen für die Erhaltung und
 den Schutz der Lebensräume des Wildes.
 1
 
+16
+
+841.11
 Kanton und Gemeinden haben dafür zu sorgen, dass die Wildwanderungen nicht durch Verkehrswege, Überbauungen, Zäune und dergleichen verhindert werden. Sie sind verantwortlich dafür, dass die Passierbarkeit bereits während der Planungsphase berücksichtigt wird.
 2
 
@@ -1022,9 +1011,6 @@ An Hegeauslagen kann das Amt im Rahmen des Voranschlages Beiträge leisten.
 Beitragsgesuche sind jeweils bis zum 15. Januar beim Amt einzureichen.
 2
 
-17
-
-841.11
 § 43
 
 Wildschutzgebiete
@@ -1040,14 +1026,26 @@ des Trüebenbaches und der Kantonsgrenze folgend über
 Bitzistock (P. 1895), den Laubersgrat (P. 2449.9), Rotstöckli bis zum Jochstock (P. 2563.5) und hinunter zum
 Jochpass (P. 2209.2). In nordwestlicher Richtung der
 Kantonsgrenze folgend bis zu der Storegg (P. 1742).
+1
+
+17
+
+841.11
 2.
+
+3. *
+
+4.
+
+8)
+
 Naturschutzreservat Stansstader-Ried
 a)
 Grenzen: Die Riedparzelle, beginnend an der Südgrenze
 der Parzelle Nr. 371 und von deren südöstlichen Grenzecke zur nordwestlichen Grenzecke des Riedes der Schulgemeinde Stansstad (Parzelle Nr. 131), von da der Grenze
 des Schulriedes entlang bis zum Rotzbach und diesem entlang bis zur Einmündung in den See sowie 200 m hinaus in
 das vorgelagerte Seegelände.
-3. * Wildasyl Schwalmis-Brisen
+Wildasyl Schwalmis-Brisen
 a)
 Grenzen: Von Schwalmisplanggen (P. 2195.3), Schwalmis
 (P. 2246.0), Vorder Jochli (P. 2002), Jochlistock (P.
@@ -1058,14 +1056,10 @@ ordentlichen Fussweg folgend über den Gross Platten-Graben und dem Fussweg entl
 zur Wasserscheide Stafel (P. 1532) und von dort gradlinig
 bergwärts bis zum (P. 1819) dem Fluhrand entlang zum
 Ausgangspunkt Schwalmisplanggen (P. 2195.3).
-4.
 Gnappiried Stans
 a)
 Naturschutzzone, Randzone und Zone für militärische Ausbildung gemäss Plan im Anhang der Verordnung über den
 Schutz des Gnappiriedes in der Gemeinde Stans8).
-1
-
-8)
 
 NG 332.12
 
@@ -1719,7 +1713,6 @@ Fr. 500.–
 Fr. 5'000.–
 
 841.11
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -1951,10 +1944,69 @@ aufgehoben
 
 A 2020, 12
 
+08.02.2022
+
+01.04.2022
+
+§ 7 Abs. 1
+
+geändert
+
+2022-007
+
+08.02.2022
+
+01.04.2022
+
+§ 7 Abs. 2
+
+geändert
+
+2022-007
+
+08.02.2022
+
+01.04.2022
+
+§ 7 Abs. 3
+
+geändert
+
+2022-007
+
+08.02.2022
+
+01.04.2022
+
+§ 7 Abs. 3, 1.
+
+aufgehoben
+
+2022-007
+
+08.02.2022
+
+01.04.2022
+
+§ 7 Abs. 3, 2.
+
+aufgehoben
+
+2022-007
+
+08.02.2022
+
+01.04.2022
+
+§ 7 Abs. 4
+
+aufgehoben
+
+2022-007
+
 29
 
 841.11
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -1976,6 +2028,46 @@ Erstfassung
 
 A 2008, 1141
 
+§ 7 Abs. 1
+
+08.02.2022
+
+01.04.2022
+
+geändert
+
+2022-007
+
+§ 7 Abs. 2
+
+08.02.2022
+
+01.04.2022
+
+geändert
+
+2022-007
+
+§ 7 Abs. 3
+
+08.02.2022
+
+01.04.2022
+
+geändert
+
+2022-007
+
+§ 7 Abs. 3, 1.
+
+08.02.2022
+
+01.04.2022
+
+aufgehoben
+
+2022-007
+
 § 7 Abs. 3, 2.
 
 12.12.2017
@@ -1985,6 +2077,26 @@ A 2008, 1141
 geändert
 
 A 2018, 16
+
+§ 7 Abs. 3, 2.
+
+08.02.2022
+
+01.04.2022
+
+aufgehoben
+
+2022-007
+
+§ 7 Abs. 4
+
+08.02.2022
+
+01.04.2022
+
+aufgehoben
+
+2022-007
 
 § 11 Abs. 4
 
