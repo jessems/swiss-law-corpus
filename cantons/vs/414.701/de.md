@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "414.701"
 title: "Verordnung betreffend das Statut des Personals der Fachhochschule Westschweiz Valais/Wallis"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/100562/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/259135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19612"
 format: "pdf"
 ---
@@ -14,14 +14,14 @@ format: "pdf"
 Verordnung
 betreffend das Statut des Personals der
 Fachhochschule Westschweiz Valais/Wallis
-vom 16.12.2014 (Stand 01.09.2016)
+vom 16.12.2014 (Stand 01.04.2022)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
 eingesehen die Interkantonale Vereinbarung über die Fachhochschule
 Westschweiz vom 26. Mai 2011 (HES-SO);
 eingesehen das Gesetz über die Fachhochschule Westschweiz Valais/Wallis vom 16. November 2012;
-auf Antrag des Departements für Bildung und Sicherheit,
+auf Antrag des für die Bildung zuständigen Departements, *
 verordnet:
 
 1 Allgemeine Bestimmungen
@@ -29,8 +29,10 @@ Art. 1
 
 Gegenstand und Zweck der Verordnung
 
-Die vorliegende Verordnung definiert das Statut des Personals der Fachhochschule Westschweiz Valais/Wallis (nachfolgend: die HES-SO
-Valais/Wallis). Sie bezweckt die Festlegung der personalpolitischen Grundsätze, der Verwaltung, der Arbeitsverhältnisse sowie der Rechte und Pflichten des Personals.
+Die vorliegende Verordnung definiert das Statut des Personals der Fachhochschule Westschweiz Valais/Wallis (nachfolgend: die HES-SO Valais/
+Wallis). Sie bezweckt die Festlegung der personalpolitischen Grundsätze,
+der Verwaltung, der Arbeitsverhältnisse sowie der Rechte und Pflichten des
+Personals.
 1
 
 Art. 2
@@ -38,16 +40,16 @@ Art. 2
 Anwendungsbereich
 
 Die vorliegende Verordnung regelt, unter Vorbehalt der namentlich vom
-Staatsrat erlassenen Sonderbestimmungen, das Statut aller Angestellten
-der HES-SO Valais/Wallis.
+Staatsrat erlassenen Sonderbestimmungen, das Statut aller Angestellten der
+HES-SO Valais/Wallis.
 1
 
 Art. 3
 
 Gleichstellung
 
-Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts
-oder der Funktion in gleicher Weise für Mann oder Frau.
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder
+der Funktion in gleicher Weise für Mann oder Frau.
 1
 
 * Änderungstabellen am Schluss des Erlasses
@@ -100,7 +102,7 @@ HES-SO Valais/Wallis und ermöglicht eine dynamische Personalplanung;
 sie fördert die Chancengleichheitinnerhalb ihres Personals;
 sie sorgt für eine angemessene Vertretung beider Amtssprachen;
 sie fördert die Zweisprachigkeit des Personals und legt auf dieses Kriterium bei den Stellenausschreibungen entsprechend Wert;
-sie unterstützt die Vereinbarkeit von Berufs- und Privatleben und för dert flexible Arbeitsformen und Arbeitszeitmodelle;
+sie unterstützt die Vereinbarkeit von Berufs- und Privatleben und fördert flexible Arbeitsformen und Arbeitszeitmodelle;
 sie schützt die Gesundheit der Mitarbeitenden, unterstützt Toleranz
 und Akzeptanz innerhalb der Teams und verhindert jegliche Form von
 Diskriminierung;
@@ -138,9 +140,8 @@ Art. 6
 
 Sozialpartner
 
-Die anerkannten Personalverbände müssen von der Generaldirektion
-über die Entscheide und gesetzliche Bestimmungen, die wesentliche Auswirkungen auf das Personal haben, vorgängig informiert und miteinbezogen
-werden.
+Die anerkannten Personalverbände müssen von der Generaldirektion über
+die Entscheide und gesetzliche Bestimmungen, die wesentliche Auswirkungen auf das Personal haben, vorgängig informiert und miteinbezogen werden.
 1
 
 Das mit der Aufsicht über die HES-SO Valais/Wallis beauftragte Departement muss über alle Entscheide informiert werden, die wesentliche Auswirkungen auf das Personal haben.
@@ -164,9 +165,8 @@ Die Generaldirektion unterstützt die berufliche Eingliederung und Wiedereinglie
 3
 
 414.701
-Sie stellt im Rahmen der budgetären Möglichkeiten eine beschränkte Anzahl geschützter befristeter und unbefristeter Arbeitsplätze für Personen
-zur Verfügung, die aus gesundheitlichen Gründen besondere Bedürfnisse
-in Bezug auf ihre Fähigkeiten und ihre Arbeitsbedingungen haben.
+Sie stellt im Rahmen der budgetären Möglichkeiten eine beschränkte Anzahl geschützter befristeter und unbefristeter Arbeitsplätze für Personen zur
+Verfügung, die aus gesundheitlichen Gründen besondere Bedürfnisse in Bezug auf ihre Fähigkeiten und ihre Arbeitsbedingungen haben.
 2
 
 Sie unterstützt den Verbleib beziehungsweise die Eingliederung in den
@@ -214,7 +214,8 @@ Die Anstellungsbehörde kann eine Stelle in mehrere Teilzeitstellen aufteilen, s
 der Organisationseinheit nicht beeinträchtigt wird.
 2
 
-Teilzeitangestellte dürfen gegenüber Vollzeitangestellten nicht benachteiligt werden.
+Teilzeitangestellte dürfen gegenüber Vollzeitangestellten nicht benachteiligt
+werden.
 3
 
 4
@@ -252,17 +253,14 @@ d)
 
 Zuteilung einer anderen Stelle für den Angestellten im Rahmen des
 Möglichen und unter der Bedingung, dass der Angestellte volle Zufriedenheit in Bezug auf die Leistungen und das Verhalten gibt;
-Stellensuche ausserhalb der HES-SO Valais/Wallis für Angestellte,
-denen eine Kündigung droht;
+Stellensuche ausserhalb der HES-SO Valais/Wallis für Angestellte, denen eine Kündigung droht;
 Ausbildung und berufliche Weiterbildung;
 Frühpensionierung und Pensionierung.
 
-Die Angestellten unterstützen die Bemühungen des Arbeitgebers. Sie beteiligen sich aktiv an den getroffenen Massnahmen und zeigen Initiative,
-insbesondere bei der Suche nach einer neuen Arbeitsstelle.
+Die Angestellten unterstützen die Bemühungen des Arbeitgebers. Sie beteiligen sich aktiv an den getroffenen Massnahmen und zeigen Initiative, insbesondere bei der Suche nach einer neuen Arbeitsstelle.
 3
 
-Die Generaldirektion entscheidet falls notwendig, für welche Organisationseinheiten ein Sozialplan angewendet werden muss. Zusammen mit den
-anerkannten Personalverbänden ist sie für die Ausarbeitung und die Unterzeichnung des Sozialplans zuständig.
+Die Generaldirektion entscheidet falls notwendig, für welche Organisationseinheiten ein Sozialplan angewendet werden muss. Zusammen mit den anerkannten Personalverbänden ist sie für die Ausarbeitung und die Unterzeichnung des Sozialplans zuständig.
 4
 
 Jede Reorganisation muss dem mit der Aufsicht über die HES-SO
@@ -281,9 +279,9 @@ Vollzeitäquivalenz sowie den Beschäftigungsgrad der Stelleninhaber.
 5
 
 414.701
-Für jede Arbeitsstelle existiert ein vom Angestellten unterschriebenes
-Pflichtenheft, in welchem insbesondere die Funktionsbezeichnung, die
-Hauptaufgaben, die Verantwortungsbereiche und die finanziellen Kompetenzen sowie die hierarchische Unterordnung und die Stellvertretung festgelegt sind.
+Alle Angestellten verfügen über ein unterschriebenes Pflichtenheft, in dem
+insbesondere die Funktionsbezeichnung, die Hauptaufgaben, die Verantwortungsbereiche und die finanziellen Kompetenzen sowie die hierarchische
+Unterordnung und die Stellvertretung festgelegt sind. *
 2
 
 In der Stellenbeschreibung sind grundsätzlich alle Bestandteile eines
@@ -295,10 +293,10 @@ Art. 15
 
 Organisation der Mandate
 
-Bei der Vergabe von Mandaten im Rahmen des verfügbaren Budgets
-muss sich die HES-SO Valais/Wallis vergewissern, dass der Mandatsnehmer für die auszuübende Tätigkeit als Selbstständigerwerbender im Sinne
-des Bundesgesetzes über die Alters- und Hinterlassenenversicherung anerkannt ist und die Bestimmungen über das öffentliche Beschaffungswesen
-angewendet werden.
+Bei der Vergabe von Mandaten im Rahmen des verfügbaren Budgets muss
+sich die HES-SO Valais/Wallis vergewissern, dass der Mandatsnehmer für
+die auszuübende Tätigkeit als Selbstständigerwerbender im Sinne des Bundesgesetzes über die Alters- und Hinterlassenenversicherung anerkannt ist
+und die Bestimmungen über das öffentliche Beschaffungswesen angewendet werden.
 1
 
 Falls der Mandatsnehmer nicht als Selbstständigerwerbender eingestuft
@@ -326,21 +324,21 @@ Sie realisiert periodisch Mitarbeiterzufriedenheitsumfragen, um so die Personalp
 können.
 2
 
-6
-
-414.701
 Die Vorgesetzten führen mit ihren Angestellten Beurteilungsgespräche,
 Wiederaufnahmegespräche nach längerer Abwesenheit infolge Krankheit
 oder Unfall sowie Austrittsgespräche.
 3
 
+6
+
+414.701
 3.1 Personalkategorien
 Art. 18
 
 Statut des Angestellten
 
-Als Angestellter gilt diejenige Person, die von der zuständigen Anstellungsbehörde in einem öffentlich-rechtlichen Arbeitsverhältnis befristet oder
-unbefristet angestellt sowie monatlich, stundenweise oder gar nicht entschädigt wird.
+Als Angestellter gilt diejenige Person, die von der zuständigen Anstellungsbehörde in einem öffentlich-rechtlichen Arbeitsverhältnis befristet oder unbefristet angestellt sowie monatlich, stundenweise oder gar nicht entschädigt
+wird.
 1
 
 Alle Angestellten, welche ein Pauschalgehalt oder einen Stundenlohn erhalten, sind nicht dem Beurteilungsprozess und dem System der leistungsorientierten Lohnerhöhung unterstellt.
@@ -371,13 +369,11 @@ Art. 20
 
 Zusammensetzung
 
-Die Generaldirektion setzt sich aus dem Direktor der HES-SO Valais/Wallis (nachfolgend: der Direktor) und den Bereichsdirektoren (nachfolgend:
-die Direktoren der Hochschulen) zusammen.
+Die Generaldirektion setzt sich aus dem Direktor der HES-SO Valais/Wallis
+(nachfolgend: der Direktor) und den Direktoren der einzelnen Hochschulen
+(nachfolgend: Direktoren der Hochschulen) zusammen. *
 1
 
-7
-
-414.701
 Art. 21
 
 Anstellungsanforderungen
@@ -386,6 +382,9 @@ Die Kompetenzen und das Pflichtenheft der Direktionsmitglieder werden
 vom Staatsrat festgelegt.
 1
 
+7
+
+414.701
 Art. 22
 
 Aufgaben
@@ -398,8 +397,8 @@ Art. 23
 
 Funktionsweise
 
-Die Generaldirektion funktioniert nach dem Kollegialitätsprinzip und respektiert die Organisation, wie sie in der interkantonalen Vereinbarung über
-die HES-SO definiert ist.
+Die Generaldirektion funktioniert nach dem Kollegialitätsprinzip und respektiert die Organisation, wie sie in der interkantonalen Vereinbarung über die
+HES-SO definiert ist.
 1
 
 2
@@ -424,17 +423,13 @@ b)
 der Professorenschaft;
 dem Mittebau.
 
-Die Funktionen des Lehr- und Forschungspersonals werden vom Staatsrat unter Berücksichtigung der für die Fachhochschule Westschweiz diesbezüglich geltenden Grundsätze und gemeinsamen Regeln (Typologie der
-Funktionen der HES-SO) festgelegt.
+Die Funktionen des Lehr- und Forschungspersonals werden vom Staatsrat
+unter Berücksichtigung der für die Fachhochschule Westschweiz diesbezüglich geltenden Grundsätze und gemeinsamen Regeln (Typologie der Funktionen der HES-SO) festgelegt.
 2
 
-Die für das Lehr- und Forschungspersonal der HES-SO für diese Funktionen geltenden Regeln und gemeinsamen Bestimmungen sind integraler
-Bestandteil der vorliegenden Verordnung.
+Die für das Lehr- und Forschungspersonal der HES-SO für diese Funktionen geltenden Regeln und gemeinsamen Bestimmungen sind integraler Bestandteil der vorliegenden Verordnung.
 3
 
-8
-
-414.701
 3.4 Administratives und technisches Personal
 Art. 25
 
@@ -443,6 +438,9 @@ Zusammensetzung
 Zum administrativen und technischen Personal gehören alle Mitarbeitenden, die nicht als Mitglieder der Generaldirektion noch als Lehr- und Forschungspersonal bezeichnet werden.
 1
 
+8
+
+414.701
 Art. 26
 
 Anstellungsanforderungen
@@ -451,13 +449,9 @@ Die Generaldirektion bestimmt die Anstellungsbedingungen der einzelnen
 Funktionen des administrativen und technischen Personals.
 1
 
-Art. 27
+Art. 27 *
 
-Aufgaben
-
-Die Aufgaben werden im Pflichtenheft festgehalten, das vom Angestellten
-unterzeichnet wird.
-1
+…
 
 Art. 28
 
@@ -476,8 +470,8 @@ Gehaltsprogression
 Das administrative und technische Personal ist dem Auswahlverfahren unterstellt und muss sich auf intern oder extern ausgeschriebene Stellen bewerben.
 1
 
-Wenn sich die für die Einstufung einer bestehenden Funktion bestimmenden Elemente in erheblicher Weise geändert haben, wird gemäss den Bestimmungen betreffend die Besoldung des Personals der HES-SO
-Valais/Wallis eine Neubewertung vorgenommen.
+Wenn sich die für die Einstufung einer bestehenden Funktion bestimmenden Elemente in erheblicher Weise geändert haben, wird gemäss den Bestimmungen betreffend die Besoldung des Personals der HES-SO Valais/
+Wallis eine Neubewertung vorgenommen.
 2
 
 Art. 30
@@ -487,20 +481,18 @@ Ausbildung
 Mit dem Ziel, die Kompetenzen ihrer Mitarbeitenden zu erhalten und weiterzuentwickeln, können Vorgesetzte diese beim jährlichen Beurteilungsgespräch dazu motivieren, eine Ausbildung zu absolvieren.
 1
 
-9
-
-414.701
 Art. 31
 
 Lernende, Praktikanten und halbgeschützte Beschäftigte
 
 Die Generaldirektion legt in einem internen Reglement die für Lernende,
-Praktikanten und halbgeschützte Beschäftigte geltenden Bestimmungen
-fest und stützt sich dabei auf die vom Staatsrat diesbezüglich erlassenen
-Bestimmungen (Art. 17 Abs. 2 Verordnung über das Personal des Staates
-Wallis).
+Praktikanten und halbgeschützte Beschäftigte geltenden Bestimmungen fest
+und stützt sich dabei auf die vom Staatsrat diesbezüglich erlassenen Bestimmungen (Art. 17 Abs. 2 Verordnung über das Personal des Staates Wallis).
 1
 
+9
+
+414.701
 4 Schaffung von neuen Stellen und Abänderung der
 Dienstverhältnisse
 Art. 32
@@ -520,28 +512,32 @@ Bevor eine neue oder eine vakante Stelle besetzt wird, müssen die Anstellungsbe
 und die damit verbundenen organisatorischen und persönlichen Massnahmen prüfen.
 1
 
-Die Generaldirektion definiert und garantiert einen methodischen und
-standardisierten Stellenausschreibungsprozess.
+Die Generaldirektion definiert und garantiert einen methodischen und standardisierten Stellenausschreibungsprozess.
 2
 
-Alle neuen oder vakanten unbefristeten Stellen sowie Lehr- und KBMPraktikumsstellen werden öffentlich im Amtsblatt und falls nötig in Zeitungen, Fachzeitschriften, auf Online-Portalen oder andern Kommunikationsmedien ausgeschrieben, wobei die Absätze 4, 5 und 6 vorbehalten sind.
+Alle neuen und vakanten unbefristeten Stellen sowie Lehrstellen und Praktikumsstellen für Berufsmaturanden werden öffentlich im Amtsblatt und falls
+nötig in Zeitungen, Fachzeitschriften, auf Online-Portalen oder in anderen
+Kommunikationsmedien ausgeschrieben, wobei die Absätze 4, 5 und 6 vorbehalten sind. *
 3
 
-Die Stellen von Hilfsdozenten und FH-Assistenten sind von dieser Regel
-ausgenommen.
 4
 
+Für folgende Stellen ist in der Regel keine Ausschreibung erforderlich: *
+
+a) * Assistent FH;
+b) * wissenschaftlicher Mitarbeiter FH;
+c) * Lehrbeauftragter FH.
 Für eine Anstellung von maximal einem Jahr, insbesondere bei Stellvertretungen, dringenden Arbeiten oder der Durchführung von Forschungsprojekten ist keine Ausschreibung notwendig. Die Anstellung von Personen, die
-ohne Stellenausschreibung angestellt werden, kann ohne externe Stellenausschreibung für maximal 12 Monate verlängert werden. Vorbehalten bleiben die Bestimmungen zu den FH-Assistenten.
+ohne Stellenausschreibung angestellt werden, kann ohne externe Stellenausschreibung für maximal 12 Monate verlängert werden. Vorbehalten bleiben die Bestimmungen zu den Assistenten FH, den wissenschaftlichen Mitarbeitern FH sowie jene zu den Lehrbeauftragen FH. *
 5
 
 10
 
 414.701
-Im Rahmen der beruflichen Mobilität können die Stellen des administrativen und technischen Personals der Lohnklassen 11 bis 26 intern auf dem
-Intranet der HES-SO Valais/Wallis (interne Stellenbörse) ausgeschrieben
-werden. Für die internen Stellenausschreibungen können lediglich diejenigen Angestellten berücksichtigt werden, welche bereits aufgrund einer externen Stellenausschreibung durch die zuständige Anstellungsbehörde
-angestellt worden sind.
+Im Rahmen der beruflichen Mobilität können die Stellen des administrativen und technischen Personals der Lohnklassen 11 bis 26 intern auf dem Intranet der HES-SO Valais/Wallis (interne Stellenbörse) ausgeschrieben werden. Für die internen Stellenausschreibungen können lediglich diejenigen
+Angestellten berücksichtigt werden, welche bereits aufgrund einer externen
+Stellenausschreibung durch die zuständige Anstellungsbehörde angestellt
+worden sind.
 6
 
 Die Anstellungsbehörde sorgt dafür, dass für jede ausgeschriebene Stelle
@@ -554,16 +550,35 @@ die Generaldirektion spezialisierte Unternehmen mit der Rekrutierung eines
 Kadermitglieds beauftragen.
 8
 
+Art. 33a * Einstellung von Assistenten FH, wissenschaftlichen Mitarbeitern
+FH und Lehrbeauftragten FH
+FH-Assistenten werden für maximal 12 Monate angestellt, verlängerbar bis
+zu einer Gesamtdauer von 60 Monaten. Sie unterliegen keiner Probezeit.
+Nach Ablauf dieser 5 Jahre kann ein FH-Assistent gemäss den Bestimmungen von Absatz 2 nur als wissenschaftlicher Mitarbeiter FH angestellt werden, um ein laufendes Projekt zu Ende zu führen und dies für maximal 12
+Monate.
+1
+
+Wissenschaftliche Mitarbeiter FH werden für die Dauer des oder der
+Projekte angestellt, jedoch höchstens für 4 Jahre, unter Vorbehalt einer Kündigung durch eine der beiden Parteien unter Wahrung einer Frist von 3 Monaten auf das Ende eines Monats. Sie unterliegen keiner Probezeit.
+2
+
+Lehrbeauftragte FH werden auf 12 Monate befristet angestellt. Die Anstellung erneuert sich stillschweigend jedes akademische Jahr unter Vorbehalt
+einer Kündigung durch eine der beiden Parteien unter Wahrung einer Frist
+von 3 Monaten auf das Ende des akademischen Jahres. Sie unterliegen keiner Probezeit.
+3
+
 Art. 34
 
 Berufliche Mobilität des administrativen und technischen Personals
 
-Die HES-SO Valais/Wallis fördert die berufliche Mobilität ihres
-administrativen und technischen Personals. Dies erlaubt den Angestellten,
-sich beruflich weiterzuentwickeln und gleichzeitig dem Arbeitgeber HES-SO
-Valais/Wallis die Nachfolge durch interne Angestellte zu sichern.
+Die HES-SO Valais/Wallis fördert die berufliche Mobilität ihres administrativen und technischen Personals. Dies erlaubt den Angestellten, sich beruflich
+weiterzuentwickeln und gleichzeitig dem Arbeitgeber HES-SO Valais/Wallis
+die Nachfolge durch interne Angestellte zu sichern.
 1
 
+11
+
+414.701
 Die berufliche Mobilität wird insbesondere im Rahmen einer Personalplanung, anlässlich von Reorganisationen, internen Stellenausschreibungen,
 Einzelgesprächen sowie den jährlichen Beurteilungsgesprächen und Weiterbildungen gefördert.
 2
@@ -589,14 +604,13 @@ Mobilität werden insbesondere die Leistungen, das Verhalten, die Kompetenzen un
 5
 
 Der Transfer erfolgt auf Entscheid der Anstellungsbehörde.
-11
 
-414.701
 Die Personalrekrutierungsprozesse sind anwendbar, insbesondere wenn
 mehrere Bewerbungen zu überprüfen sind.
 6
 
-Die Generaldirektion verabschiedet als Richtlinien Prozesse zur Förderung der beruflichen Mobilität.
+Die Generaldirektion verabschiedet als Richtlinien Prozesse zur Förderung
+der beruflichen Mobilität.
 7
 
 Art. 35
@@ -611,27 +625,32 @@ a)
 b)
 
 den Direktor der HES-SO Valais/Wallis, auf Vorschlag des für tertiäre
-Bildung zuständigen Departements und auf Vormeinung des Rektorats der HES-SO;
+Bildung zuständigen Departements und auf Vormeinung des Rektorats
+der HES-SO;
 die übrigen Mitglieder der Generaldirektion, auf Vorschlag des für die
 tertiäre Bildung zuständigen Departements und auf Vormeinung des
 Direktors der HES-SO Valais/Wallis sowie nach Anhörung des betroffenen Bereichsleiters der HES-SO.
 
 Die Generaldirektion stellt, auf Vorschlag des Direktors der betroffenen
-Hochschule oder Zentralstelle, folgende Personen an:
+Hochschule oder Zentralstelle, folgende Personen an: *
 2
 
 a)
 b)
 
+12
+
 das Lehr- und Forschungspersonal;
 das administrative und technische Personal.
 
+414.701
 Art. 36
 
 Anstellungsverfügung
 
 Das Personal der HES-SO Valais/Wallis wird per Verwaltungsentscheid
-angestellt, die den Betroffenen schriftlich eröffnet wird. Der Entscheid enthält unter anderem:
+angestellt, die den Betroffenen schriftlich eröffnet wird. Der Entscheid enthält
+unter anderem:
 1
 
 a)
@@ -643,8 +662,6 @@ f)
 g)
 h)
 
-12
-
 die Art der Anstellung (provisorisch, befristet, unbefristet);
 die Dauer der Probezeit;
 die zugeteilte Stelle;
@@ -654,28 +671,43 @@ die Besoldungsklasse sowie die anfängliche Erhöhung;
 die Aufnahme in die Pensionskasse;
 der oder die Arbeitsort(e).
 
-414.701
 Art. 37
 
-Anstellung mit Probezeit
+Probezeit für die Generaldirektion und den Lehrkörper *
 
-Die Mitglieder der Generaldirektion und des Lehrkörpers sind einer Probezeit von grundsätzlich zwei Jahren unterworfen.
+Die Mitglieder der Generaldirektion und des Lehrkörpers werden auf unbefristete Zeit angestellt und unterliegen einer Probezeit von grundsätzlich 2
+Jahren. *
 1
 
 Ihre Anstellung auf Probe als solche kann, sofern hinreichende Gründe
 vorhanden sind, für maximal ein Jahr verlängert werden.
 2
 
-Während der Dauer der Probezeit des in Absatz 1 erwähnten Personals
-ist die Kündigung von beiden Seiten auf Ende des akademischen Jahrs unter Einhaltung einer Kündigungsfrist von drei Monaten zulässig.
+Während der Dauer der Probezeit des in Absatz 1 erwähnten Personals ist
+die Kündigung von beiden Seiten auf Ende des akademischen Jahrs unter
+Einhaltung einer Kündigungsfrist von 3 Monaten zulässig.
 3
 
+Art. 37a * Probezeit für den Mittelbau und das administrative und technische Personal
+Die Mitglieder des Mittelbaus und das administrative und technische Personal unterliegen einer Probezeit von 3 Monaten. Nach Ablauf der Probezeit
+wird die Anstellung de facto unbefristet, unter Vorbehalt einer Kündigung.
+1
+
+Bei Zweifeln über die Eignung, die Leistung oder das Verhalten des Angestellten kann die Anstellungsbehörde entscheiden, die Probezeit um maximal 3 Monate zu verlängern.
+2
+
+Im Verlaufe der Probezeit findet mit dem zuständigen Vorgesetzten ein Beurteilungsgespräch statt.
+3
+
+13
+
+414.701
 Art. 38
 
 Anstellung auf unbefristete Zeit
 
-Die zuständige Behörde teilt der betroffenen Person aus der Generaldirektion oder dem Lehrkörper gestützt auf den Bericht ihres Vorgesetzten
-bis spätestens drei Monate vor Ablauf der Probezeit folgendes mit:
+Die zuständige Behörde teilt der betroffenen Person aus der Generaldirektion oder dem Lehrkörper gestützt auf den Bericht ihres Vorgesetzten bis
+spätestens 3 Monate vor Ablauf der Probezeit folgendes mit:
 1
 
 a)
@@ -686,19 +718,9 @@ Entscheid über die Anstellung auf unbefristete Zeit, oder
 Verlängerung der Anstellung auf Probe;
 Entscheid über die Auflösung des Dienstverhältnisses.
 
-Art. 39
+Art. 39 *
 
-Probezeit
-
-Die Mitglieder des Mittelbaus und das administrative und technische Personal sind einer Probezeit von drei Monaten unterworfen.
-1
-
-Bei Zweifeln über die Eignung, die Leistung oder das Verhalten des Angestellten kann die Anstellungsbehörde entscheiden, die Probezeit um maximal drei Monate zu verlängern.
-2
-
-Im Verlaufe der Probezeit findet mit dem zuständigen Vorgesetzten ein
-Beurteilungsgespräch statt.
-3
+…
 
 Art. 40
 
@@ -713,15 +735,11 @@ Falls mehrere Teilzeitangestellte der HES-SO Valais/Wallis das entsprechende Pro
 muss diese Stelle innerhalb der Schule intern ausgeschrieben werden.
 2
 
-13
-
-414.701
 Art. 41
 
 Herabsetzung des Beschäftigungsgrads
 
-Die Anstellungsbehörde kann, sofern die Organisation dies zulässt, auf
-Gesuch des Angestellten oder im gegenseitigen Einvernehmen, den Beschäftigungsgrad desselben herabsetzen.
+Die Anstellungsbehörde kann, sofern die Organisation dies zulässt, auf Gesuch des Angestellten oder im gegenseitigen Einvernehmen, den Beschäftigungsgrad desselben herabsetzen.
 1
 
 5 Ende des Arbeitsverhältnisses
@@ -732,53 +750,47 @@ Beendigung des Arbeitsverhältnisses ohne Kündigung
 
 Das Dienstverhältnis endet ohne Kündigung:
 
-a)
+a) * beim Erreichen des in Artikel 47 der vorliegenden Verordnung festgelegten Alters;
 b)
-c)
-d)
-
-beim Erreichen der vom Staatsrat festgelegten Altersgrenze;
 beim Tod des Angestellten;
-drei Monate nach dem Verschwinden des Angestellten in Todesgefahr
+c)
+3 Monate nach dem Verschwinden des Angestellten in Todesgefahr
 oder bei Nachrichtenlosigkeit;
+d)
 bei Ablauf eines zeitlich befristeten Vertrags unter Vorbehalt einer allfälligen Verlängerung.
+14
 
+414.701
 Art. 43
 
 Kündigung während der Probezeit
 
-Während der Probezeit kann die Anstellung von beiden Seiten nur wie
-folgt gekündigt werden:
+Während der Probezeit kann die Anstellung von beiden Seiten nur wie folgt
+gekündigt werden:
 1
 
 a)
 
 b)
 
-auf Ende des akademischen Jahrs unter Einhaltung einer Kündigungsfrist von drei Monaten für die Mitglieder der Generaldirektion
-und des Lehrkörpers;
-auf Ende eines Monats unter Einhaltung einer Kündigungsfrist von
-zwei Wochen für alle anderen Angestellten.
+auf Ende des akademischen Jahrs unter Einhaltung einer Kündigungsfrist von 3 Monaten für die Mitglieder der Generaldirektion und des
+Lehrkörpers;
+auf Ende eines Monats unter Einhaltung einer Kündigungsfrist von 2
+Wochen für alle anderen Angestellten.
 
 Art. 44
 
-Ordentliche Kündigung einer unbefristeten Anstellung durch
-den Angestellten
+Ordentliche Kündigung einer unbefristeten Anstellung durch den
+Angestellten
 
 Nach der Probezeit kann der Angestellte seine Kündigung wie folgt einreichen:
 1
 
-a)
-
-b)
-
-14
-
-unter Wahrung einer Frist von sechs Monaten auf Ende des akademischen Jahrs, falls er Mitglied der Generaldirektion oder des Lehrkörpers ist;
-unter Wahrung einer Frist von drei Monaten auf Ende eines Monats,
-falls er zum übrigen Personal gehört.
-
-414.701
+a) * unter Wahrung einer Frist von 6 Monaten auf Ende eines Monats, falls
+er Mitglied der Generaldirektion oder des Lehrkörpers ist;
+b) * unter Wahrung einer Frist von 3 Monaten auf Ende eines akademischen Jahres, falls er Lehrbeauftragter ist – andernfalls wird die Verlängerung als stillschweigend erachtet;
+c) * unter Wahrung einer Frist von 3 Monaten auf Ende eines Monats, falls
+er zum übrigen Personal gehört.
 Unter Wahrung derselben Frist hat der Angestellte das Recht auf Rücktritt
 nach Erreichen des vorzeitigen Rücktrittsalters gemäss den Bestimmungen
 der PKWAL.
@@ -802,19 +814,23 @@ Ein solcher Kündigungsgrund besteht insbesondere in folgenden Fällen:
 
 a)
 b)
-c)
 
 wiederholte oder dauerhafte Mängel in der Leistung und/oder im Verhalten;
 mangelnde Eignung oder Fähigkeit, die mit der Funktion verbundenen
 Aufgaben zu erfüllen;
+15
+
+414.701
+c)
+
 Wegfall einer der Anstellungsbedingungen gemäss Verordnung oder
 Anstellungsentscheid.
 
 Im Falle einer Arbeitsunfähigkeit durch Krankheit oder Unfall während der
-Kündigungsfrist, wird die in Artikel 44 Absatz 1 der vorliegenden Verord nung erwähnten Kündigungsfrist um die Dauer der effektiven Anzahl Tage
-der Arbeitsunfähigkeit, höchstens aber um 30 Tage während des ersten
-Dienstjahres, 90 Tage während des zweiten bis fünften Dienstjahres und
-180 Tage ab dem sechsten Dienstjahr verlängert.
+Kündigungsfrist, wird die in Artikel 44 Absatz 1 der vorliegenden Verordnung
+erwähnten Kündigungsfrist um die Dauer der effektiven Anzahl Tage der
+Arbeitsunfähigkeit, höchstens aber um 30 Tage während des 1. Dienstjahres, 90 Tage während des 2. bis 3. Dienstjahres und 180 Tage ab dem 4.
+Dienstjahr verlängert. *
 3
 
 Vorbehalten bleibt die Anwendung von Artikel 46, wenn die Arbeitsunfähigkeit bleibend ist und dies den Grund für die Auflösung darstellt.
@@ -825,17 +841,13 @@ Art. 46
 Kündigung einer unbefristeten Anstellung durch die zuständige
 Anstellungsbehörde infolge Arbeitsunfähigkeit
 
-Bei bleibender Arbeitsunfähigkeit infolge Krankheit oder Unfall kann die
-Anstellungsbehörde das Dienstverhältnis aus diesem Grund auflösen.
+Bei bleibender Arbeitsunfähigkeit infolge Krankheit oder Unfall kann die Anstellungsbehörde das Dienstverhältnis aus diesem Grund auflösen.
 1
 
 Die Auflösung tritt erst nach Ablauf einer Frist in Kraft, welche dem Datum
 des Erlöschens des Gehaltsanspruchs entspricht.
 2
 
-15
-
-414.701
 Vorbehalten bleibt gegebenenfalls die allfällige gänzliche oder teilweise
 Wiederanstellung bei gänzlicher oder teilweiser Wiedererlangung der
 Arbeitsfähigkeit, sofern eine dem Anforderungsprofil des Angestellten entsprechende Stelle frei ist.
@@ -846,28 +858,53 @@ Art. 47
 Auflösung des Dienstverhältnisses aus Altersgründen
 
 Das Dienstverhältnis endet am Ende des Monats, in dem der Angestellte
-die Altersgrenze erreicht.
+das gesetzliche AHV-Alter erreicht. *
 1
 
-Bei Versicherten, die der Kategorie 1 der PKWAL angehören, gilt: Die Altersgrenze liegt bei 64 Jahren für Frauen und 65 Jahren für Männer.
 2
 
-Ausnahmsweise, im Falle eines besonderen Bedürfnisses (angespannter
-Arbeitsmarkt, gesuchtes Profil usw.) und falls der Angestellte volle Zufriedenheit in Bezug auf das Verhalten und die erbrachten Leistungen gibt,
-kann die Anstellungsbehörde das Arbeitsverhältnis über die Altersgrenze
-hinaus, aber im Maximum um zwei Jahre verlängern. In diesem Falle kann
-der Angestellte wählen, ob die Besoldung um den Betrag der von PKWAL
-bezahlten Renten reduziert werden soll oder ob die von PKWAL bezahlte
-Rente bis zum Anstellungsende aufgeschoben werden soll.
+…*
+
+Im Falle eines besonderen Bedürfnisses (angespannter Arbeitsmarkt, gesuchtes Profil usw.) und falls der Angestellte volle Zufriedenheit in Bezug auf
+das Verhalten und die erbrachten Leistungen gibt, kann die Anstellungsbehörde das Arbeitsverhältnis ganz oder teilweise über das gesetzliche AHVAlter hinaus, aber im Maximum bis zur Vollendung des 70. Lebensjahres
+verlängern. In diesem Falle kann der Angestellte wählen, ob die Besoldung
+um den Betrag der von PKWAL bezahlten Renten reduziert werden soll oder
+ob die von PKWAL bezahlte Rente bis zum Anstellungsende aufgeschoben
+werden soll. Der Antrag auf Verlängerung der Anstellung muss 6 Monate vor
+Erreichen des gesetzlichen AHV-Alters gestellt werden. Der Entscheid gilt
+für ein Jahr und kann auf Antrag des Angestellten jährlich erneuert werden. *
 3
 
-Die Anstellungsbehörde kann eine gänzliche oder teilweise Versetzung in
-den Ruhestand vornehmen, wenn der Angestellte das ordentliche Rücktrittsalter im Sinne der Bestimmungen der PKWAL erreicht hat und den Anforderungen an die Funktion bezüglich Leistung, Verhalten oder Eignung
-nicht mehr vollumfänglich genügt.
+16
+
+414.701
 4
 
-Die Versetzung in den Ruhestand bei Erreichen des ordentlichen Rücktrittsalters kann auch bei Aufhebung oder Änderung der Funktion vorgenommen werden.
+…*
+
 5
+
+…*
+
+Art. 47a * Versetzung in den vorzeitigen Ruhestand durch die Anstellungsbehörde
+Die Anstellungsbehörde kann einen Mitarbeitenden, der das 62. Lebensjahr vollendet hat, unter folgenden alternativen Bedingungen, ganz oder teilweise in den vorzeitigen Ruhestand versetzen:
+1
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+Mängel in der Leistung und/oder beim Verhalten, oder
+mangelnde Eignung oder Fähigkeit, die mit der Funktion verbundenen
+Aufgaben zu erfüllen, oder
+fehlende Motivation, oder
+Beeinträchtigung der geistigen und/oder körperlichen Gesundheit, oder
+Weigerung, an obligatorischen Schulungen teilzunehmen, die für die
+Ausübung der Funktion erforderlich sind, oder
+Aufhebung oder Änderung der Stelle.
 
 Art. 48
 
@@ -875,7 +912,8 @@ Aufhebung und Änderung der Funktion
 
 Wird eine Funktion aufgehoben oder erfolgt eine strukturelle Änderung, so
 dass der Angestellte sein Pflichtenheft nicht mehr erfüllen kann, wird er im
-Rahmen verfügbarer Stellen in eine Funktion versetzt, die seiner Ausbildung und seiner Eignung entspricht.
+Rahmen verfügbarer Stellen in eine Funktion versetzt, die seiner Ausbildung
+und seiner Eignung entspricht.
 1
 
 Wenn keine Stelle verfügbar ist, die der Ausbildung und Eignung des
@@ -885,11 +923,8 @@ dem Angestellten.
 
 3
 
-16
+Die Kündigungsfrist beträgt 6 Monate auf Ende eines Monats.
 
-Die Kündigungsfrist beträgt sechs Monate auf Ende eines Monats.
-
-414.701
 Unter Vorbehalt des nachfolgenden Absatzes hat der Angestellte, dessen
 Dienstverhältnis aufgehoben wird, Anspruch auf eine Entschädigung, die
 aufgrund des Alters und der Anzahl Dienstjahre berechnet wird und deren
@@ -898,13 +933,14 @@ Betrag höchstens einem Jahresgehalt entspricht.
 
 Die Entschädigung ist nicht geschuldet, wenn der Angestellte das Angebot
 einer Stelle, deren Entlöhnung jener der aufgehobenen Stelle entspricht,
-ausgeschlagen hat, oder wenn die Anstellungsbehörde dem Angestellten
-eine Stelle mit vergleichbaren Bedingungen wie bisher bei einem anderen
-öffentlichen oder privaten Arbeitgeber verschafft hat.
+ausgeschlagen hat, oder wenn die Anstellungsbehörde dem Angestellten eine Stelle mit vergleichbaren Bedingungen wie bisher bei einem anderen öffentlichen oder privaten Arbeitgeber verschafft hat.
 5
 
-Im Falle der Aufhebung mehrerer Stellen in derselben Organisationseinheit erstellt die Generaldirektion nach Verhandlungen mit den anerkannten
-Personalverbänden einen Sozialplan mit angepassten finanziellen Begleitmassnahmen.
+17
+
+414.701
+Im Falle der Aufhebung mehrerer Stellen in derselben Organisationseinheit
+erstellt die Generaldirektion nach Verhandlungen mit den anerkannten Personalverbänden einen Sozialplan mit angepassten finanziellen Begleitmassnahmen.
 6
 
 Art. 49
@@ -914,8 +950,7 @@ Fristlose Kündigung aus wichtigen Gründen
 Aus wichtigen Gründen kann die zuständige Behörde die Anstellung jederzeit auflösen.
 1
 
-Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vorhandensein dem Arbeitgeber nach Treu und Glauben die Fortsetzung des
-Dienstverhältnisses nicht mehr zugemutet werden kann.
+Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vorhandensein dem Arbeitgeber nach Treu und Glauben die Fortsetzung des Dienstverhältnisses nicht mehr zugemutet werden kann.
 2
 
 Das Verfahren zur Kündigung aus wichtigen Gründen kann anstelle des
@@ -923,8 +958,9 @@ Disziplinarverfahrens angewandt werden.
 3
 
 Das Verfahren, das zur Auflösung des Dienstverhältnisses aus wichtigen
-Gründen führt, muss unmittelbar nach Bekanntwerden der wichtigen Gründe eingeleitet werden. Der Entscheid muss angesichts der Dringlichkeit
-rasch erfolgen, wobei die Erfordernisse der Untersuchung jedoch zu berücksichtigen sind.
+Gründen führt, muss unmittelbar nach Bekanntwerden der wichtigen Gründe
+eingeleitet werden. Der Entscheid muss angesichts der Dringlichkeit rasch
+erfolgen, wobei die Erfordernisse der Untersuchung jedoch zu berücksichtigen sind.
 4
 
 Art. 50
@@ -939,9 +975,6 @@ Im Falle einer Befreiung von der Arbeitspflicht, wird der Feriensaldo und
 eventuelle Überstunden gestrichen.
 2
 
-17
-
-414.701
 Art. 51
 
 Kündigung einer befristeten Anstellung
@@ -954,10 +987,13 @@ werden.
 Art. 52
 1
 
+18
+
 Zuständigkeit
 
 Die Anstellungsbehörde gilt als zuständige Behörde für die Kündigung.
 
+414.701
 Art. 53
 
 Rechtsweg
@@ -966,26 +1002,33 @@ Die von der Generaldirektion der HES-SO Valais/Wallis erlassene Verfügung kann 
 beim Staatsrat angefochten werden.
 1
 
-Der vom Staatsrat getroffene Entscheid kann innert 30 Tagen ab Eröffnung mittels Verwaltungsgerichtsbeschwerde bei der öffentlich-rechtlichen
-Abteilung des Kantonsgerichts angefochten werden.
+Der vom Staatsrat getroffene Entscheid kann innert 30 Tagen ab Eröffnung
+mittels Verwaltungsgerichtsbeschwerde bei der öffentlich-rechtlichen Abteilung des Kantonsgerichts angefochten werden.
 2
 
+2bis
+
+Die Beschwerde hat keine aufschiebende Wirkung. *
+
+Wird die aufschiebende Wirkung von der Beschwerdebehörde wiederhergestellt und falls die Beschwerde abgewiesen wird, sind die mit aufschiebender Wirkung erhaltenen Leistungen stets zurückzuerstatten. *
+2ter
+
 Die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die
-Verwaltungsrechtspflege sind anwendbar.
+Verwaltungsrechtspflege (VVRG) sind im Übrigen anwendbar. *
 3
 
 Art. 54
 
 Folgen einer rechtlich unbegründeten Kündigung
 
-Erweist sich eine Kündigung als rechtlich unbegründet, wird der Angestellte wieder in die Funktion eingegliedert, falls er selbst und die Anstellungsbehörde dieser Wiedereingliederung zustimmen.
+Erweist sich eine Kündigung als rechtlich unbegründet, wird der Angestellte
+wieder in die Funktion eingegliedert, falls er selbst und die Anstellungsbehörde dieser Wiedereingliederung zustimmen.
 1
 
 Verweigert eine der Parteien die Wiedereingliederung, hat der Angestellte
 Anspruch auf eine Entschädigung, die aufgrund des Alters und der Anzahl
 Dienstjahre berechnet wird, und deren Betrag höchstens einem Jahresgehalt entspricht, falls der Arbeitgeber die Wiedereingliederung ablehnt bzw.
-Anspruch auf höchstens sechs Monatsgehälter, falls der Angestellte seine
-Wiedereingliederung ablehnt.
+Anspruch auf höchstens 6 Monatsgehälter, falls der Angestellte seine Wiedereingliederung ablehnt.
 2
 
 Die Höhe der Entschädigung legt die Anstellungsbehörde im Rahmen des
@@ -1001,18 +1044,18 @@ Eine vertragliche Anstellung bleibt eine Ausnahme und ist bei besonderen
 Aufgaben oder Situationen vorbehalten.
 1
 
-18
-
-414.701
 Die Bestimmungen des vorliegenden Kapitels finden auf Dienstverhältnisse, die mittels schriftlichem öffentlich-rechtlichem Vertrag abgeschlossen
 wurden, analoge Anwendung, wobei präzisiert wird, dass die Haltung der
 Anstellungsbehörde in diesem Fall einer Willenserklärung und nicht einer
-Verfügung im Sinne des Gesetzes über das Verwaltungsverfahren und die
-Verwaltungsrechtspflege vom 6. Oktober 1976 gleichkommt.
+Verfügung im Sinne des VVRG gleichkommt.
 2
 
+19
+
+414.701
 Bei Streitigkeiten und wenn keine Einigung erfolgt, erlässt die zuständige
-Behörde eine Verfügung, die gemäss den Bestimmungen des vorerwähnten Gesetzes anfechtbar ist.
+Behörde eine Verfügung, die gemäss den Bestimmungen des vorerwähnten
+Gesetzes anfechtbar ist.
 3
 
 6 Plichten des Angestellten
@@ -1021,8 +1064,8 @@ Art. 56
 Allgemeine Pflichten
 
 Der Angestellte ist verpflichtet, qualitativ hohe Leistungen zu erbringen. Er
-erfüllt seine Aufgaben im Bemühen um Wirksamkeit, berufliches Pflichtbewusstsein, Verschwiegenheit, Loyalität und Treue zu seinem Arbeitgeber.
-Er arbeitet in einer Gesinnung der gegenseitigen Unterstützung und der Zusammenarbeit.
+erfüllt seine Aufgaben im Bemühen um Wirksamkeit, berufliches Pflichtbewusstsein, Verschwiegenheit, Loyalität und Treue zu seinem Arbeitgeber. Er
+arbeitet in einer Gesinnung der gegenseitigen Unterstützung und der Zusammenarbeit.
 1
 
 Der Angestellte muss unter allen Umständen professionell und gemäss
@@ -1051,28 +1094,29 @@ Die Generaldirektion erlässt Weisungen zur Nutzung der Informatikmittel
 und der Telefonie, namentlich Nutzungsbedingungen und Überwachungsmassnahmen.
 3
 
-19
-
-414.701
 Art. 58
 
 Amtsgeheimnis
 
-Der Angestellte unterliegt dem Amtsgeheimnis für alle Informationen, die
-er in Ausübung seiner Funktion zur Kenntnis nimmt, sofern das Gesetz
-über die Information der Öffentlichkeit, den Datenschutz und die Archivierung vom 9. Oktober 2008 ihm nicht erlaubt, diese an Dritte weiterzugeben.
+Der Angestellte unterliegt dem Amtsgeheimnis für alle Informationen, die er
+in Ausübung seiner Funktion zur Kenntnis nimmt, sofern das Gesetz über
+die Information der Öffentlichkeit, den Datenschutz und die Archivierung
+vom 9. Oktober 2008 ihm nicht erlaubt, diese an Dritte weiterzugeben.
 1
 
-Das Amtsgeheimnis findet in denselben Grenzen ebenfalls Anwendung
-auf die Mitteilung von Dienstunterlagen im Original oder in Kopie an Dritte.
-Er muss seinem Vorgesetzten den Zugang zu den beruflichen Dokumenten
-ermöglichen, insbesondere zu den elektronischen Daten.
+20
+
+414.701
+Das Amtsgeheimnis findet in denselben Grenzen ebenfalls Anwendung auf
+die Mitteilung von Dienstunterlagen im Original oder in Kopie an Dritte. Er
+muss seinem Vorgesetzten den Zugang zu den beruflichen Dokumenten ermöglichen, insbesondere zu den elektronischen Daten.
 2
 
 Die Verpflichtung, das Amtsgeheimnis zu wahren, bleibt auch nach Beendigung des Dienstverhältnisses bestehen.
 3
 
-Der Angestellte darf sich vor Gericht über Wahrnehmungen, die er in Ausübung seines Amtes feststellt, nur mit Ermächtigung der Anstellungsbehörde äussern. Diese Ermächtigung ist auch nach Auflösung des Dienstverhältnisses erforderlich.
+Der Angestellte darf sich vor Gericht über Wahrnehmungen, die er in Ausübung seines Amtes feststellt, nur mit Ermächtigung der Anstellungsbehörde
+äussern. Diese Ermächtigung ist auch nach Auflösung des Dienstverhältnisses erforderlich.
 4
 
 Stellt der Angestellte eine möglicherweise strafbare Handlung fest, die von
@@ -1085,8 +1129,7 @@ Art. 59
 Planung der Arbeitszeit
 
 Die für die verschiedenen Tätigkeiten und Aufträge der Professorenschaft
-eingesetzte Zeit wird mindestens einmal pro Jahr mit Hilfe eines dafür geeigneten Tools individuell geplant. Vorbehalten bleiben die Bestimmungen,
-welche die HES-SO diesbezüglich festlegen kann.
+eingesetzte Zeit wird mindestens einmal pro Jahr mit Hilfe eines dafür geeigneten Tools individuell geplant. Vorbehalten bleiben die Bestimmungen, welche die HES-SO diesbezüglich festlegen kann.
 1
 
 Art. 60
@@ -1106,9 +1149,6 @@ geleistet werden, der HES-SO Valais/Wallis zu. Dasselbe gilt für Vergütungen, 
 Gebühren.
 1
 
-20
-
-414.701
 Art. 62
 
 Geschenke oder andere Vorteile
@@ -1117,13 +1157,15 @@ Dem Angestellten ist es untersagt, für sich oder für andere Geschenke
 oder sonstige Vorteile zu beanspruchen, anzunehmen oder sich versprechen zu lassen, wenn dies auf Grund seiner amtlichen Stellung geschieht.
 1
 
+21
+
+414.701
 Es ist ihm überdies untersagt, sich an Warenlieferungen, Submissionen
-oder Werken, die die HES-SO Valais/Wallis, den Staat Wallis oder seine
-Anstalten betreffen, mittelbar oder unmittelbar zu beteiligen.
+oder Werken, die die HES-SO Valais/Wallis, den Staat Wallis oder seine Anstalten betreffen, mittelbar oder unmittelbar zu beteiligen.
 2
 
-Vorbehalten bleiben die Vorteile und die Leistungen im Zusammenhang
-mit der Zugehörigkeit zu einem Personalverband.
+Vorbehalten bleiben die Vorteile und die Leistungen im Zusammenhang mit
+der Zugehörigkeit zu einem Personalverband.
 3
 
 Art. 63
@@ -1142,8 +1184,8 @@ Nebenbeschäftigung
 Nebenbeschäftigungen des gesamten Personals müssen von der Anstellungsbehörde bewilligt werden.
 1
 
-Die Bewilligung wird abgelehnt, falls ein Risiko besteht, dass die Nebenbeschäftigung der einwandfreien Ausübung der beruflichen Aufgaben schadet oder falls diese infolge Bezugs zur Funktion als unvereinbar befunden
-wird.
+Die Bewilligung wird abgelehnt, falls ein Risiko besteht, dass die Nebenbeschäftigung der einwandfreien Ausübung der beruflichen Aufgaben schadet
+oder falls diese infolge Bezugs zur Funktion als unvereinbar befunden wird.
 2
 
 Die Anstellungsbehörde kann falls nötig je nach Art der ausgeübten
@@ -1162,18 +1204,17 @@ Jeder wahlfähige Angestellte kann sich für ein öffentliches Amt zur Wahl
 stellen.
 1
 
-21
-
-414.701
-Der Angestellte, der für ein öffentliches Amt kandidieren will, hat die Anstellungsbehörde schriftlich darüber zu informieren. Diese nimmt davon
-Kenntnis, informiert den Angestellten über eine allfällige Unvereinbarkeit
-und macht ihn auf die daraus folgenden Konsequenzen aufmerksam.
+Der Angestellte, der für ein öffentliches Amt kandidieren will, hat die Anstellungsbehörde schriftlich darüber zu informieren. Diese nimmt davon Kenntnis, informiert den Angestellten über eine allfällige Unvereinbarkeit und
+macht ihn auf die daraus folgenden Konsequenzen aufmerksam.
 2
 
 Der gewählte Angestellte muss die Anstellungsbehörde von seiner Wahl
 und von seiner Annahme der Wahl unterrichten.
 3
 
+22
+
+414.701
 Die Anstellungsbehörde beschliesst für das betroffene Personal die notwendigen Massnahmen aufgrund einer allfälligen tatsächlichen oder rechtlichen Unvereinbarkeit.
 4
 
@@ -1190,11 +1231,15 @@ Vorbehalten bleiben die Bestimmungen über die berufliche Vorsorge.
 
 Die Anstellungsbehörde kann verlangen, dass der Angestellte sich bei der
 Anstellung oder während der Anstellungsdauer einer ärztlichen Untersuchung unterzieht, wenn ein triftiger Grund diese Massnahme rechtfertigt,
-dies unter Vorbehalt der Bestimmungen über den Schutz der Persönlichkeit. Eine solche Massnahme kann namentlich bei wiederholter Abwesenheit, Verdacht auf Missbrauch oder Sucht, bei erheblichem Leistungsabfall
-und unangebrachtem Verhalten getroffen werden.
+dies unter Vorbehalt der Bestimmungen über den Schutz der Persönlichkeit.
+Eine solche Massnahme kann namentlich bei wiederholter Abwesenheit,
+Verdacht auf Missbrauch oder Sucht, bei erheblichem Leistungsabfall und
+unangebrachtem Verhalten getroffen werden.
 2
 
-Die Weigerung des Angestellten, sich bei der Anstellung oder später dieser ärztlichen Untersuchung zu unterziehen, kann ein Grund für eine sofortige Auflösung der Anstellung darstellen.
+Die Weigerung des Angestellten, sich bei der Anstellung oder später dieser
+ärztlichen Untersuchung zu unterziehen, kann ein Grund für eine sofortige
+Auflösung der Anstellung darstellen.
 3
 
 Der arbeitsunfähige Angestellte, dessen Lohnanspruch bald zu Ende geht,
@@ -1215,20 +1260,26 @@ Der Angestellte, der vorsätzlich oder fahrlässig seine Dienstpflicht verletzt,
 unterliegt der disziplinarischen Verantwortlichkeit.
 1
 
-22
-
-414.701
-Das Recht, Disziplinarstrafen auszusprechen, bleibt unabhängig von der
-Eröffnung eines Zivil- oder Strafverfahrens, das in Anbetracht derselben
-Tatsachen eingeleitet wurde, fortbestehen.
+Das Recht, administrative Massnahmen auszusprechen, bleibt unabhängig
+von der Eröffnung eines Zivil- oder Strafverfahrens, das in Anbetracht derselben Tatsachen eingeleitet wurde, fortbestehen. *
 2
 
-Die Bestimmungen betreffend die Disziplinarmassnahmen fürs Personal
-des Staates Wallis gelten Analog für das Personal der HES-SO Valais/Wallis.
+Die Bestimmungen betreffend die administrative Massnahmen für das Personal des Staates Wallis gelten analog für das Personal der HES-SO
+Valais/Wallis. *
 3
 
-Die zuständige Anstellungsbehörde verhängt die Disziplinarmassnahmen. *
+23
+
+414.701
+Die zuständige Anstellungsbehörde verhängt die administrativen Massnahmen. *
 4
+
+Art. 67a * Information bei Strafverfolgung
+Ein Angestellter, der aufgrund eines Verbrechens oder Vergehens, das der
+Tätigkeit oder dem Ansehen der HES-SO Valais-Wallis schaden könnte,
+strafrechtlich verfolgt wird, ist verpflichtet, die Anstellungsbehörde darüber
+zu informieren.
+1
 
 Art. 68
 
@@ -1257,8 +1308,8 @@ Jedem Angestellten wird ein Arbeitsort zugeteilt.
 Falls es die Tätigkeit verlangt, können einem Angestellten mehrere Arbeitsorte zugeteilt werden. Letztere müssen auf dem Anstellungsentscheid aufgeführt sein.
 2
 
-Für die Verantwortlichen der Zentralstellen sowie für die Mitglieder der
-Generaldirektion und des Lehrkörpers bilden sämtliche Standorte der HESSO Valais/Wallis den Arbeitsort.
+Für die Verantwortlichen der Zentralstellen sowie für die Mitglieder der Generaldirektion und des Lehrkörpers bilden sämtliche Standorte der HES-SO
+Valais/Wallis den Arbeitsort.
 3
 
 Der Arbeitsort kann durch eine zusätzliche Verfügung der Anstellungsbehörde abgeändert werden.
@@ -1268,7 +1319,7 @@ Ein Arbeitsort wird dann als üblich bezeichnet, wenn die voraussichtliche
 Dauer der Tätigkeit an diesem Ort einen Monat übersteigt.
 5
 
-23
+24
 
 414.701
 Art. 71
@@ -1294,8 +1345,8 @@ e)
 f)
 
 unternimmt sie alle notwendigen Schritte, um Diskriminierungen zwischen den Mitarbeitern zu verhindern, insbesondere in Bezug auf Geschlecht, Rasse, Kultur, Herkunft, Religion und Lebensstil, insbesondere auf die sexuelle Ausrichtung;
-trifft sie alle erforderlichen Massnahmen zur Verhütung von Berufsunfällen und Berufskrankheiten, für den Gesundheitsschutz sowie für
-den Schutz der Angestellten gegen Bedrohungen oder Angriffe im Zusammenhang mit der Ausübung ihrer Funktion;
+trifft sie alle erforderlichen Massnahmen zur Verhütung von Berufsunfällen und Berufskrankheiten, für den Gesundheitsschutz sowie für den
+Schutz der Angestellten gegen Bedrohungen oder Angriffe im Zusammenhang mit der Ausübung ihrer Funktion;
 unterstützt sie falls nötig Angestellte, welche die Pflicht haben eventuelle Straftaten, welche von Amtes wegen geahndet werden, zur Anzeige zu bringen;
 trifft sie alle Massnahmen, um den Schutz der persönlichen Daten zu
 gewährleisten;
@@ -1317,20 +1368,18 @@ im Zivilrecht, wenn sie diesen aufgrund eines erlittenen Schadens in
 der Ausübung ihrer Funktion beantragt oder sie in einer Klage gegen
 die HES-SO Valais/Wallis als Nebenintervenient auftritt;
 im Strafrecht, wenn sie aufgrund einer erlittenen Rechtsverletzung in
-der Ausübung ihrer Funktion als Kläger auftritt oder wenn sie als
-Angeklagter einer Streitsache im Zusammenhang mit der Ausübung
-ihrer Funktion auftritt.
+der Ausübung ihrer Funktion als Kläger auftritt oder wenn sie als Angeklagter einer Streitsache im Zusammenhang mit der Ausübung ihrer
+Funktion auftritt.
 
 Der Rechtsbeistand kann auch nach Beendigung des Dienstverhältnisses
 gewährt werden.
 5
 
-Durch Entscheid der Anstellungsbehörde gehen die Kosten des Rechtsbeistandes ganz oder teilweise zu Lasten des Angestellten, wenn dieser
-schuldig gesprochen wird und sofern er seine Dienstpflichten vorsätzlich
-oder grobfahrlässig verletzt hat.
+Durch Entscheid der Anstellungsbehörde gehen die Kosten des Rechtsbeistandes ganz oder teilweise zu Lasten des Angestellten, wenn dieser schuldig gesprochen wird und sofern er seine Dienstpflichten vorsätzlich oder
+grobfahrlässig verletzt hat.
 6
 
-24
+25
 
 414.701
 Art. 72
@@ -1345,11 +1394,14 @@ zum Schutz der Gesundheit und zur Vorbeugung beruflicher Gefahren
 
 Diese Massnahmen zielen darauf ab Gefahren zu beseitigen bzw. Risiken
 zu vermindern, arbeitsbedingte Erkrankungen frühzeitig zu diagnostizieren
-und einer Verschlechterung der Symptome vorzubeugen sowie die Betreuung und die Eingliederung der Personen mit arbeitsbedingten Erkrankungen zu gewährleisten.
+und einer Verschlechterung der Symptome vorzubeugen sowie die Betreuung und die Eingliederung der Personen mit arbeitsbedingten Erkrankungen
+zu gewährleisten.
 2
 
-Um diese Massnahmen umzusetzen, stattet sich die HES-SO Valais/Wallis mit den entsprechenden internen und externen Kompetenzen aus (z.B.
-in den Bereichen der Ergonomie, der Gesundheit, der Hygiene, der Sicherheit und der Arbeitsmedizin).
+Um diese Massnahmen umzusetzen, stattet sich die HES-SO Valais/Wallis
+mit den entsprechenden internen und externen Kompetenzen aus (z.B. in
+den Bereichen der Ergonomie, der Gesundheit, der Hygiene, der Sicherheit
+und der Arbeitsmedizin).
 3
 
 4
@@ -1360,8 +1412,8 @@ Art. 73
 
 Sozialberatung
 
-Die Sozialberatung steht den Angestellten zur Verfügung, um sie bei
-beruflichen oder persönlichen Schwierigkeiten zu unterstützen. Die Angestellten werden während der Arbeitszeit beraten.
+Die Sozialberatung steht den Angestellten zur Verfügung, um sie bei beruflichen oder persönlichen Schwierigkeiten zu unterstützen. Die Angestellten
+werden während der Arbeitszeit beraten.
 1
 
 Die Generaldirektion stellt eine entsprechende Struktur bereit und erlässt
@@ -1385,14 +1437,13 @@ beauftragt, den Angestellten alle notwendigen und nützlichen Informationen
 im Rahmen der Ausführung ihrer Tätigkeiten zu übermitteln.
 3
 
-25
+26
 
 414.701
 Die Angestellten sind berechtigt, über Gesetzesvorentwürfe und wichtige
 Informationen im Zusammenhang mit dem Personal befragt und informiert
 zu werden. Die Umfrage und die Informationen können in Zusammenarbeit
-mit den anerkannten Personalverbänden durchgeführt oder durch diese
-realisiert werden.
+mit den anerkannten Personalverbänden durchgeführt oder durch diese realisiert werden.
 4
 
 Art. 75
@@ -1433,19 +1484,18 @@ an der persönlichen Entwicklung des Angestellten teilzuhaben;
 die Zufriedenheit der Angestellten und die Attraktivität der HES-SO
 Valais/Wallis als Arbeitgeber zu fördern.
 
-Die Generaldirektion schafft die Voraussetzungen für eine nachhaltige
-persönliche und berufliche Entwicklung.
+Die Generaldirektion schafft die Voraussetzungen für eine nachhaltige persönliche und berufliche Entwicklung.
 2
 
 Die Anstellungsbehörde legt die Bestimmungen für die individuelle berufliche Fort- und Weiterbildung fest und fördert die persönlichen, fachlichen,
 sozialen und führungsrelevanten Kompetenzen.
 3
 
-Sie stellt gemäss den finanziellen Möglichkeiten die notwendigen Mittel
-zur Verfügung, um eine angemessene Personalentwicklung zu gewährleisten.
+Sie stellt gemäss den finanziellen Möglichkeiten die notwendigen Mittel zur
+Verfügung, um eine angemessene Personalentwicklung zu gewährleisten.
 4
 
-26
+27
 
 414.701
 Art. 77
@@ -1455,7 +1505,8 @@ Erfindungen und geistiges Eigentum
 
 Die Generaldirektion fördert Erfindungen und Vorschläge des Personals.
 
-Es gelten die Bestimmungen der interkantonalen Vereinbarung der Fachhochschule der Westschweiz vom 26. Mai 2011 (HES-SO) über das geistige Eigentum.
+Es gelten die Bestimmungen der interkantonalen Vereinbarung der Fachhochschule der Westschweiz vom 26. Mai 2011 (HES-SO) über das geistige
+Eigentum.
 2
 
 Für das Personal der HES-SO Valais/Wallis wird die unter Artikel 15 Absatz 4 der oben genannten Vereinbarung erwähnte Entschädigung von der
@@ -1463,7 +1514,8 @@ Anstellungsbehörde festgelegt, dies unter Vorbehalt der Bestimmungen der
 HES-SO.
 3
 
-Die Bestimmungen des Obligationenrechts finden ergänzend zum kantonalen öffentlichen Recht Anwendung auf Erfindungen, die Angestellte während ihrer Arbeitsverrichtung machen.
+Die Bestimmungen des Obligationenrechts finden ergänzend zum kantonalen öffentlichen Recht Anwendung auf Erfindungen, die Angestellte während
+ihrer Arbeitsverrichtung machen.
 4
 
 Art. 78
@@ -1475,8 +1527,7 @@ materielle und/oder immaterielle Massnahmen.
 1
 
 Die Anstellungsbehörde legt auf dem Reglementsweg die Kompetenzen
-und Modalitäten zur Gewährung der Anerkennung der Diensttreue fest,
-wozu sie sich an den für das Personal des Staates Wallis geltenden Grundsätzen orientiert.
+und Modalitäten zur Gewährung der Anerkennung der Diensttreue fest, wozu sie sich an den für das Personal des Staates Wallis geltenden Grundsätzen orientiert.
 2
 
 Art. 79
@@ -1502,7 +1553,7 @@ Massnahmen. Sie informiert die Angestellten über die im Rahmen der budgetären 
 legt die Modalitäten auf dem Reglementsweg fest.
 1
 
-27
+28
 
 414.701
 Die Massnahmen sind in den Anwendungs- und Ausführungsbestimmungen definiert und beinhalten insbesondere folgende Aspekte:
@@ -1545,8 +1596,7 @@ mit dem Angestellten ein Austrittsgespräch. Ein Angestellter der HR-Abteilung k
 Das Arbeitszeugnis wird grundsätzlich durch den Vorgesetzten beim Austrittsgespräch übergeben.
 4
 
-Die Generaldirektion erlässt Bestimmungen zu einer standardisierten Erstellung von Arbeitszeugnissen sowie zur standardisierten Führung von
-Austrittsgesprächen.
+Die Generaldirektion erlässt Bestimmungen zu einer standardisierten Erstellung von Arbeitszeugnissen sowie zur standardisierten Führung von Austrittsgesprächen.
 5
 
 Art. 82
@@ -1557,11 +1607,12 @@ Die Angestellten sind grundsätzlich frei ihren Wohnort dort zu wählen, wo
 es ihnen beliebt.
 1
 
-Die Anstellungsbehörde kann von einem Angestellten allerdings verlangen, seinen Wohnsitz an einem bestimmten Ort oder in einer bestimmten
-Region zu haben, wenn die Ausübung seiner Berufstätigkeit dies erfordert.
+Die Anstellungsbehörde kann von einem Angestellten allerdings verlangen,
+seinen Wohnsitz an einem bestimmten Ort oder in einer bestimmten Region
+zu haben, wenn die Ausübung seiner Berufstätigkeit dies erfordert.
 2
 
-28
+29
 
 414.701
 Art. 83
@@ -1580,8 +1631,7 @@ Aufsichtsbehörde
 Die HES-SO Valais/Wallis untersteht der Oberaufsicht des Staatsrats; dieser übt sie über das für tertiäre Bildung zuständige Departement (nachfolgend: das Departement) aus.
 1
 
-Das Departement überträgt der für die tertiäre Bildung zuständigen
-Dienststelle die Aufsicht über die HES-SO Valais/Wallis.
+Das Departement überträgt der für die tertiäre Bildung zuständigen Dienststelle die Aufsicht über die HES-SO Valais/Wallis.
 2
 
 Die Aufsichtsbehörde vergewissert sich, dass die Aktivitäten der HES-SO
@@ -1616,15 +1666,14 @@ geltenden Ausführungsbestimmungen wie Reglemente und Richtlinien offen.
 1
 
 Die Generaldirektion sowie die der Kontrolle unterworfenen Einheiten sind
-dazu verpflichtet, der Behörde jede Unterstützung zukommen zu lassen,
-damit diese ihren Auftrag ausführen kann. Zu diesem Zweck sind sie ausdrücklich vom Amtsgeheimnis befreit.
+dazu verpflichtet, der Behörde jede Unterstützung zukommen zu lassen, damit diese ihren Auftrag ausführen kann. Zu diesem Zweck sind sie ausdrücklich vom Amtsgeheimnis befreit.
 2
 
-29
+30
 
 414.701
-Die Aufsichtsbehörde kann Sachverständige, insbesondere aus den
-kantonalen Dienststellen für Finanzen und Personalmanagement hinzuziehen, wenn ein Kontrollauftrag besonderes Fachwissen erfordert.
+Die Aufsichtsbehörde kann Sachverständige, insbesondere aus den kantonalen Dienststellen für Finanzen und Personalmanagement hinzuziehen,
+wenn ein Kontrollauftrag besonderes Fachwissen erfordert.
 3
 
 10 Übergangs- und Schlussbestimmungen
@@ -1642,8 +1691,7 @@ individuelle Entscheide getroffen werden.
 
 Die Bezeichnungen der Funktionen gemäss altem Recht bleiben bis zum
 Festlegen von neuen Funktionen und der Inkraftsetzung von gemeinsamen
-Regeln für das unter Artikel 24 der vorliegenden Verordnung definierte
-Lehr- und Forschungspersonal der HES-SO durch den Staatsrat in Kraft.
+Regeln für das unter Artikel 24 der vorliegenden Verordnung definierte Lehrund Forschungspersonal der HES-SO durch den Staatsrat in Kraft.
 3
 
 Die Funktion des in Artikel 33 Absatz 4 der vorliegenden Verordnung erwähnten Hilfsdozenten wird beim Inkrafttreten der für das Lehr- und Forschungspersonal der HES-SO geltenden gemeinsamen Regeln durch die
@@ -1654,8 +1702,8 @@ Art. 88
 
 Bestehende Dienstverhältnisse
 
-Vor Inkrafttreten der vorliegenden Verordnung bereits bestehende Dienstverhältnisse werden automatisch gemäss den neuen Gesetzesbestimmungen übernommen, ausser wenn sie aufgrund des alten Gesetzes durch
-eine Auflösung aufgehoben wurden.
+Vor Inkrafttreten der vorliegenden Verordnung bereits bestehende Dienstverhältnisse werden automatisch gemäss den neuen Gesetzesbestimmungen übernommen, ausser wenn sie aufgrund des alten Gesetzes durch eine
+Auflösung aufgehoben wurden.
 1
 
 Art. 89
@@ -1671,11 +1719,11 @@ Art. 90
 Ausführungsbestimmungen
 
 Die Generaldirektion erlässt sämtliche Bestimmungen im Hinblick auf die
-Anwendung und Ausführung der vorliegenden Verordnung und informiert
-die Aufsichtsbehörde darüber.
+Anwendung und Ausführung der vorliegenden Verordnung und informiert die
+Aufsichtsbehörde darüber.
 1
 
-30
+31
 
 414.701
 Art. 91
@@ -1694,6 +1742,11 @@ Die vorliegende Verordnung wird im Amtsblatt publiziert und tritt gleichzeitig m
 vom 16. November 2012 in Kraft.
 1
 
+T1 Übergangsbestimmungen der Änderung vom 30.03.2022 *
+Art. T1-1 * Übergangsbestimmungen
+Die beim Inkrafttreten der Änderung der vorliegenden Verordnung hängigen Verfahren werden nach altem Recht zu Ende geführt.
+1
+
 A1 Anhang 1 zu Artikel 54
 Art. A1-1
 1
@@ -1701,12 +1754,12 @@ Art. A1-1
 Betrag der Entschädigung in Lohnmonaten (vgl. Anhang).
 
 Bedingungen und Berechnungsgrundlage: Die Bezahlung einer Entschädigung, welche bei einer rechtlich unbegründeten Kündigung entrichtet wird,
-erfolgt nur bei einer sich in Kraft befindenden Verfügung einer Verwaltungsbehörde oder eines Gerichtes. Der monatliche Bruttolohn wird unter Berücksichtigung einer allfälligen Leistungsprämie sowie des durchschnittlichen Anstellungsgrades während der fünf letzten Jahre festgelegt. Der 13.
-Monatslohn und die allfälligen Zulagen und Entschädigungen werden bei
-der Berechnung der Entschädigung nicht berücksichtigt. Diese Entschädigung, die in einer einzigen Summe ausbezahlt wird, unterliegt nicht den Abzügen durch die Sozialversicherungen einschliesslich der beruflichen Vorsorge).
+erfolgt nur bei einer sich in Kraft befindenden Verfügung einer Verwaltungsbehörde oder eines Gerichtes. Der monatliche Bruttolohn wird unter Berücksichtigung einer allfälligen Leistungsprämie sowie des durchschnittlichen Anstellungsgrades während der 5 letzten Jahre festgelegt. Der 13. Monatslohn
+und die allfälligen Zulagen und Entschädigungen werden bei der Berechnung der Entschädigung nicht berücksichtigt. Diese Entschädigung, die in einer einzigen Summe ausbezahlt wird, unterliegt nicht den Abzügen durch
+die Sozialversicherungen einschliesslich der beruflichen Vorsorge).
 2
 
-31
+32
 
 414.701
 
@@ -1714,49 +1767,409 @@ der Berechnung der Entschädigung nicht berücksichtigt. Diese Entschädigung, d
 Beschluss
 16.12.2014
 17.08.2016
-
-32
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
 
 Inkrafttreten
 01.01.2015
 01.09.2016
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 
 Element
 Erlass
 Art. 67 Abs. 4
+Ingress
+Art. 14 Abs. 2
+Art. 20 Abs. 1
+Art. 27
+Art. 33 Abs. 3
+Art. 33 Abs. 4
+Art. 33 Abs. 4, a)
+Art. 33 Abs. 4, b)
+Art. 33 Abs. 4, c)
+Art. 33 Abs. 5
+Art. 33a
+Art. 35 Abs. 2
+Art. 37
+Art. 37 Abs. 1
+Art. 37a
+Art. 39
+Art. 42 Abs. 1, a)
+Art. 44 Abs. 1, a)
+Art. 44 Abs. 1, b)
+Art. 44 Abs. 1, c)
+Art. 45 Abs. 3
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 47 Abs. 3
+Art. 47 Abs. 4
+Art. 47 Abs. 5
+Art. 47a
+Art. 53 Abs. 2bis
+Art. 53 Abs. 2ter
+Art. 53 Abs. 3
+Art. 67 Abs. 2
+Art. 67 Abs. 3
+Art. 67 Abs. 4
+Art. 67a
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 52/2014
 BO/Abl. 35/2016
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+
+33
 
 414.701
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
+Art. 14 Abs. 2
+Art. 20 Abs. 1
+Art. 27
+Art. 33 Abs. 3
+Art. 33 Abs. 4
+Art. 33 Abs. 4, a)
+Art. 33 Abs. 4, b)
+Art. 33 Abs. 4, c)
+Art. 33 Abs. 5
+Art. 33a
+Art. 35 Abs. 2
+Art. 37
+Art. 37 Abs. 1
+Art. 37a
+Art. 39
+Art. 42 Abs. 1, a)
+Art. 44 Abs. 1, a)
+Art. 44 Abs. 1, b)
+Art. 44 Abs. 1, c)
+Art. 45 Abs. 3
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 47 Abs. 3
+Art. 47 Abs. 4
+Art. 47 Abs. 5
+Art. 47a
+Art. 53 Abs. 2bis
+Art. 53 Abs. 2ter
+Art. 53 Abs. 3
+Art. 67 Abs. 2
+Art. 67 Abs. 3
 Art. 67 Abs. 4
+Art. 67 Abs. 4
+Art. 67a
+Titel T1
+Art. T1-1
+
+34
 
 Beschluss
 16.12.2014
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
 17.08.2016
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
 
 Inkrafttreten
 01.01.2015
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 01.09.2016
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 52/2014
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
 BO/Abl. 35/2016
-
-33
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
 
 414.701-A1
 
