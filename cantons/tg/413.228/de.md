@@ -1,19 +1,19 @@
 ---
 jurisdiction: "TG"
 number: "413.228"
-title: "Verordnung des Regierungsrates über die Informatikmittelschule der Kantonsschule Frauenfeld"
+title: "Verordnung über die Informatikmittelschule der Kantonsschule Frauenfeld"
 lang: "de"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/214281/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/237301/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18005"
 format: "pdf"
 ---
 
 413.228
 
-Verordnung des Regierungsrates über die
-Informatikmittelschule der Kantonsschule Frauenfeld
-vom 14. Januar 2020 (Stand 1. Februar 2020)
+Verordnung über die Informatikmittelschule der
+Kantonsschule Frauenfeld *
+vom 14. Januar 2020 (Stand 1. April 2022)
 
 1. Allgemeines
 § 1
@@ -69,11 +69,11 @@ Jahre älter als der Jahrgang der Klasse sind.
 Aufnahmeverfahren
 1 Das Aufnahmeverfahren gliedert sich in folgende Teile:
 1.
-Empfehlung der Lehrpersonen der zuletzt besuchten Schule;
+Empfehlung der Lehrpersonen der zuletzt besuchten Schule
 2.
-Standardisierter Eignungstest;
+Standardisierter Eignungstest
 3.
-Eignungsgespräch.
+Eignungsgespräch
 2 Zum Eignungsgespräch werden nur diejenigen Kandidatinnen und Kandidaten zugelassen, die gemäss standardisiertem Eignungstest und der Empfehlung Potenzial
 für die Informatikmittelschule haben.
 3 Die drei Teile des Aufnahmeverfahrens haben bei der Rangierung der Kandidatinnen und Kandidaten dasselbe Gewicht.
@@ -130,7 +130,7 @@ Definitive Promotion
 1 Eine Schülerin oder ein Schüler wird definitiv befördert, wenn
 1.
 der Notendurchschnitt in den Promotionsfächern mindestens 4 beträgt, wobei
-die Promotionsnote im Fachbereich Informatik für die Durchschnittsberechnung doppelt gewichtet wird;
+die Promotionsnote im Fachbereich Informatik für die Durchschnittsberechnung doppelt gewichtet wird,
 2.
 höchstens zwei Promotionsnoten unter 4 erteilt wurden und
 3.
@@ -145,16 +145,13 @@ der IMS nicht mehr als einmal provisorisch promoviert worden ist.
 3
 
 413.228
-§ 13
 
 RRV Informatikmittelschule der Kantonsschule Frauenfeld
 
+§ 13
 Nichtpromotion, Repetition
-
-Wer die Voraussetzungen für eine Promotion nicht erfüllt, kann die letzten beiden
+1 Wer die Voraussetzungen für eine Promotion nicht erfüllt, kann die letzten beiden
 Semester wiederholen. An der IMS kann nur einmal repetiert werden.
-1
-
 § 14
 Ausnahmsweise Promotion
 1 Ausnahmsweise kann die Schulleitung aus wichtigen Gründen zugunsten der Schülerin oder des Schülers von den Promotionsbestimmungen abweichen.
@@ -223,18 +220,15 @@ Prüfungstermin
 5
 
 413.228
-§ 24
 
 RRV Informatikmittelschule der Kantonsschule Frauenfeld
 
+§ 24
 Zulassung
-
-Zur Prüfung zugelassen werden Kandidatinnen und Kandidaten, die drei Jahre den
+1 Zur Prüfung zugelassen werden Kandidatinnen und Kandidaten, die drei Jahre den
 Unterricht an einer vom Staatssekretariat für Bildung, Forschung und Innovation
 (SBFI) anerkannten IMS erfolgreich besucht haben, davon mindestens die letzten
 zwei Semester an der IMS der Kantonsschule Frauenfeld.
-1
-
 § 25
 Prüfungsfächer, Prüfungsdauer und Verrechnung der Prüfungsnoten
 1 Die Prüfungsfächer, Prüfungsdauer sowie die Verrechnung der Prüfungsnoten richten sich nach der BMV und dem Rahmenlehrplan.
@@ -252,7 +246,7 @@ Bestehen der Prüfung
 1 Für das Bestehen der Prüfung sind die BMV und der Rahmenlehrplan massgebend.
 2 Die Prüfung ist bestanden, wenn
 1.
-ein Notendurchschnitt von mindestens 4 erreicht wird;
+ein Notendurchschnitt von mindestens 4 erreicht wird,
 2.
 nicht mehr als zwei Berufsmaturanoten unter 4 erteilt wurden und
 3.
@@ -270,16 +264,12 @@ in den nicht bestandenen Fächern die Prüfung einmal wiederholen.
 
 RRV Informatikmittelschule der Kantonsschule Frauenfeld
 
-§ 30
-
 413.228
 
+§ 30
 Mitteilung und Einsichtsrecht
-
-Die Schülerinnen und Schüler werden über die Prüfungsergebnisse nach Genehmigung durch den Konvent informiert.
+1 Die Schülerinnen und Schüler werden über die Prüfungsergebnisse nach Genehmigung durch den Konvent informiert.
 2 Sie haben das Recht, nach Eröffnung der Prüfungsergebnisse Einsicht in ihre Prüfungsarbeiten zu nehmen.
-1
-
 § 31
 Berufsmaturitätsausweis
 1 Der Berufsmaturitätsausweis wird von der Chefin oder vom Chef des DEK und
@@ -294,28 +284,38 @@ RRV Informatikmittelschule der Kantonsschule Frauenfeld
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
+Anhang 1
 
 8
 
 Beschluss
 14.01.2020
+29.03.2022
+29.03.2022
 
 Inkrafttreten
 01.02.2020
+01.04.2022
+01.04.2022
 
 Änderung
 Erstfassung
+geändert
+Name und Inhalt
+geändert
 
 Amtsblatt
 3/2020
+13/2022
+13/2022
 
 413.228
 
 RRV Ausbildung an der Informatikmittelschule
 
-Anhang
-Stundentafel der Informatikmittelschule
-
+Anhang: Stundentafel der Informatikmittelschule
+(ab Eintritt Schuljahr 2021/2022)
 Klasse
 
 Total
@@ -492,6 +492,389 @@ H
 F
 6
 
+2
+2
+2
+2
+
+2
+2
+4
+
+2
+2
+2
+4
+
+4
+2
+2
+-
+
+4
+2
+
+4
+2
+2
+
+8
+5
+4
+7
+
+-
+
+2
+
+-
+
+2
+
+4
+
+2
+
+5
+
+2 2
+- [2]1)
+-
+
+x
+- [2]1)
+2
+
+x
+-
+
+-
+
+2
+[2]
+1
+
+-
+
+-
+
+-
+
+-
+
+2
+
+-
+
+1
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+9
+
+33 31
+
+101
+
+EFZ-Fächer
+Application Engineering
+Web Engineering
+Data Management
+Network Management
+Business Engineering und
+Projekt Management
+Zusatzleistungen Grundbildung
+Office Werkzeuge
+Überbetriebliche Kurse
+Informatik-Projektwochen
+Visuelles Gestalten
+Semester-Programmierarbeit
+Sport
+Total
+
+34 36
+
+34 34
+
+Nachweise
+IDAF Interdisziplinäres Arbeiten in den BM-Fächern:
+vier IDAF-Elemente, in zwei verschiedenen Semestern,
+die je eine Vornote ergeben.
+Anzahl
+2. Sem.: IDAF 1 (TuU, M) und IDAF 2 (D, WR);
+Lektionen
+4. Sem.: IDAF 3 (WR, Sprachen) und IDAF 4 (GuP, Sprachen) 144+402)
+1) Durchführung in Sonderwochen
+2) Die IDPA wird im Praktikumsjahr erstellt und umfasst 40 Lektionen.
+
+2
+
+413.228
+
+RRV Ausbildung an der Informatikmittelschule
+
+Stundentafel der Informatikmittelschule
+(bis Eintritt Schuljahr 2020/2021)
+Klasse
+
+Total
+Jahreslektionen
+
+1. Klasse
+
+2. Klasse
+
+3. Klasse
+
+H
+1
+
+F
+2
+
+H
+3
+
+F
+4
+
+H
+5
+
+F
+6
+
+4
+2
+3
+3
+
+4
+2
+3
+3
+
+4
+2
+3
+3
+
+4
+2
+3
+3
+
+4
+2
+3
+3
+
+4
+2
+3
+3
+
+12
+6
+9
+9
+
+Schwerpunktbereich
+Finanz- und Rechnungswesen
+Wirtschaft und Recht (WR)
+
+3
+
+3
+
+3
+
+3
+
+2
+
+2
+
+8
+
+2
+
+2
+
+2
+
+2
+
+4
+
+4
+
+8
+
+Ergänzungsbereich
+Geschichte und Politik
+(GuP)
+Technik und Umwelt (TuU)
+
+2
+
+2
+
+2
+
+2
+
+-
+
+-
+
+4
+
+2
+
+2
+
+2
+
+-
+
+-
+
+-
+
+3
+
+Semester (Herbst/Frühling)
+Semesternummer
+BM-Fächer
+Grundlagenbereich
+Deutsch (D)
+Französisch
+Englisch
+Mathematik (M)
+
+3
+
+413.228
+
+RRV Ausbildung an der Informatikmittelschule
+
+Total
+Jahreslektionen
+
+Klasse
+
+1. Klasse
+
+2. Klasse
+
+3. Klasse
+
+Semester (Herbst/Frühling)
+Semesternummer
+
+H
+1
+
+F
+2
+
+H
+3
+
+F
+4
+
+H
+5
+
+F
+6
+
+2
+4
+2
+2
+-
+
+2
+2
+
+3
+
+3
+
+3
+
+2
+2
+2
+2
+2
+3
+
+2
+2
+2
+2
+2
+3
+
+4
+
+4
+2
+
+2
+2
+2
+2
+
+-
+
+[2]1)
+-
+
+x
+- [2]1)
+2
+2
+
+x
+-
+
+-
+
+[2]
+1
+1
+
+-
+
+-
+
+-
+
+2
+
+-
+
+1
+
+33 33
+
+101
+
 EFZ-Fächer
 Office
 Tech 1-6
@@ -500,41 +883,21 @@ Prog 1-6
 Web
 Projektmanagement
 Sport
+Zusatzleistungen Grundbildung
+Überbetriebliche Kurse
+Informatik-Projektwochen
+Visuelles Gestalten
+Programmiermodul
+Semester-Programmierarbeit
+Total
+
+34 34
+
+-
+
+34 34
 
 2
-4
-2
-2
-3
-
-2
-2
-4
-2
-3
-
-2
-2
-2
-2
-3
-
-2
-2
-2
-2
-2
-3
-
-2
-2
-2
-2
-2
-3
-
-4
-6
 2
 3
 
@@ -546,58 +909,6 @@ Sport
 2
 9
 
-Zusatzleistungen Grundbildung
-Überbetriebliche Kurse
-Informatik-Projektwochen
-Visuelles Gestalten
-Programmiermodul
-Semester-Programmierarbeit
-
--
-
-2
--
-
-x
-2
-
-2
-2
--
-
-x
--
-
--
-
-2
-1
-1
-
--
-
--
-
--
-
--
-
-2
-
--
-
-1
-
-Total
-
-34 36
-
-35 33
-
-104
-
-34 36
-
 Nachweise
 IDAF Interdisziplinäres Arbeiten in den BM-Fächern:
 vier IDAF-Elemente, in zwei verschiedenen Semestern,
@@ -605,7 +916,8 @@ die je eine Vornote ergeben.
 Anzahl
 2. Sem.: IDAF 1 (TuU, M) und IDAF 2 (D, WR);
 Lektionen
-4. Sem.: IDAF 3 (WR, Sprachen) und IDAF 4 (GuP, Sprachen) 144+401)
-1) Die IDPA wird im Praktikumsjahr erstellt und umfasst 40 Lektionen.
+4. Sem.: IDAF 3 (WR, Sprachen) und IDAF 4 (GuP, Sprachen) 144+402)
+1) Durchführung in Sonderwochen
+2) Die IDPA wird im Praktikumsjahr erstellt und umfasst 40 Lektionen.
 
-2
+4
