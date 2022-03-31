@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2022-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220321/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220321-it-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 21 marzo 2022) (Stato 21 marzo 2022)
+del 4 giugno 2021 (Stato 1° aprile 2022) (Stato 1° aprile 2022)
 
 Il Consiglio federale svizzero,
 
@@ -608,17 +608,14 @@ Allegato 2
   - a. vaccinazione di richiamo in seguito a un’immunizzazione di base con una dose di vaccino (n. 3.2.1 lett. a): «2/1» (per ulteriori dosi: «[2+X]/1»);
   - b. vaccinazione di richiamo in seguito a un’immunizzazione di base iniziata con un altro vaccino (n. 3.2.1 lett. b): «3/3» (per ulteriori dosi: «[3+X]/[3+X]»).
 - 3.3 Vaccini che prevedono due dosi
-- 3.3.1 L’articolo 3.3 si applica ai seguenti vaccini:
+- 3.3.1 Il numero 3.3 si applica ai seguenti vaccini:
 
 | Nome(i) del prodotto | Fabbricante |
 |---|---|
-| a. Vaccini autorizzati da Swissmedic: |  |
 | Comirnaty (BNT162b2) | Pfizer/BioNTech |
 | Spikevax (mRNA-1273) | Moderna |
-| b. Vaccini autorizzati dall’Agenzia europea per i medicinali (EMA) ma non da Swissmedic: |  |
 | Vaxzevria (ChAdOx1 nCoV-19) | AstraZeneca |
 | Nuvaxovid (NVX-CoV2373) | Novavax |
-| c. Vaccini autorizzati dall’elenco dell’OMS per l’uso d’urgenza, ma non da Swissmedic o dall’EMA: |  |
 | BIBP P-CoV | Sinopharm Wuhan/Sinopharm Beijing |
 | CoronaVac | Sinovac |
 | Bharat Biotech Covaxin | Indian Council for Medical Research |
@@ -651,7 +648,7 @@ Allegato 2
 - 3.4.2 Indicazione di completezza per la supplementazione con un vaccino autorizzato in Svizzera: «1/1».
 - 3.4.3 Indicazione di completezza per una dose ulteriore dopo un supplemento secondo il numero 3.4.2: "2/1" (per ulteriori dosi: "[2+X]/1").
 - 3.5 Combinazioni di vaccini (vaccinazioni eterologhe)
-- 3.5.1 I vaccini di cui ai numeri 3.2 e 3.3 lettere a e b possono essere combinati liberamente tra di loro nel quadro dell’immunizzazione di base.
+- 3.5.1 I vaccini che dispongono di un’omologazione in Svizzera o di un’autorizzazione dell’Agenzia europea per i medicinali per l’UE conformemente al regolamento (CE) n. 726/2004<sup>[^74]</sup> possono essere combinati liberamente tra di loro nel quadro dell’immunizzazione di base.
 - 3.5.2 I vaccini di cui ai numeri 3.2 e 3.3 possono essere combinati, in quanto vaccinazione di richiamo, con ogni immunizzazione. Questo vale anche per le combinazioni con una vaccinazione integrata secondo il numero 3.4.
 - 3.6 Prodotti su licenza riconosciuti
 
@@ -722,7 +719,7 @@ Allegato 5
 
 ## 1 Certificati riconosciuti emessi da uno Stato membro dell’UE o dell’AELS
 
-- 1.1. Sono riconosciuti i certificati di vaccinazione, di guarigione e di test emessi da uno Stato membro dell’UE o dell’AELS secondo il Regolamento (UE) 2021/953[^74] e gli atti giuridici dell’UE adottati sulla base di tale regolamento.
+- 1.1. Sono riconosciuti i certificati di vaccinazione, di guarigione e di test emessi da uno Stato membro dell’UE o dell’AELS secondo il Regolamento (UE) 2021/953[^75] e gli atti giuridici dell’UE adottati sulla base di tale regolamento.
 - 1.2
   I certificati di vaccinazione sono riconosciuti soltanto se sono stati emessi per le vaccinazioni con un vaccino che:
   - a. ha ottenuto l’autorizzazione dell’Agenzia europea per i medicinali per l’UE;
@@ -776,15 +773,15 @@ Allegato 6
 
 # Categorie di accesso
 
-- 1. «3G»: accesso alle persone con un certificato di vaccinazione, di guarigione o di test o con un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^75].
-- 2. «2G»: accesso alle persone con un certificato di vaccinazione o di guarigione o con un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^76].
+- 1. «3G»: accesso alle persone con un certificato di vaccinazione, di guarigione o di test o con un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^76].
+- 2. «2G»: accesso alle persone con un certificato di vaccinazione o di guarigione o con un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^77].
 - 3.
   «2G+»: accesso alle persone che dispongono:
   - a. sia di un certificato di vaccinazione o di guarigione, sia di un certificato di test;
   - b. di un certificato di vaccinazione il cui inizio della durata di validità risale a non più di 120 giorni prima;
-  - c. di un certificato di guarigione il cui inizio della durata di validità risale a non più di 120 giorni prima e che non è stato emesso sulla base di un test per gli anticorpi di cui all’articolo 16 capoverso 3 nella versione del 3 novembre 2021[^77]; oppure
-  - d. di un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^78].
-- 4. «Certificato di test»: accesso alle persone con un certificato di test o con un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^79].
+  - c. di un certificato di guarigione il cui inizio della durata di validità risale a non più di 120 giorni prima e che non è stato emesso sulla base di un test per gli anticorpi di cui all’articolo 16 capoverso 3 nella versione del 3 novembre 2021[^78]; oppure
+  - d. di un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^79].
+- 4. «Certificato di test»: accesso alle persone con un certificato di test o con un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^80].
 
 [^1]: RS 818.102
 [^2]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
@@ -859,9 +856,10 @@ Allegato 6
 [^71]: RU 2021 653
 [^72]: RU 2021 653, 813
 [^73]: RS 818.101.24
-[^74]: Regolamento (UE) 2021/953 del Parlamento europeo e del Consiglio, del 14 giugno 2021, su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19, versione della GU L 211 del 15.6.2021, pag. 1.
-[^75]: RU 2021 653, 813
+[^74]: Regolamento (CE) n. 726/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.4.2004, pag. 1; modificato da ultimo dal Regolamento (UE) n. 2019/5, GU L 4 del 7.1.2019, pag. 24.
+[^75]: Regolamento (UE) 2021/953 del Parlamento europeo e del Consiglio, del 14 giugno 2021, su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19, versione della GU L 211 del 15.6.2021, pag. 1.
 [^76]: RU 2021 653, 813
-[^77]: RU 2021 653
-[^78]: RU 2021 653, 813
+[^77]: RU 2021 653, 813
+[^78]: RU 2021 653
 [^79]: RU 2021 653, 813
+[^80]: RU 2021 653, 813
