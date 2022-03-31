@@ -4,8 +4,8 @@ sr: "0.632.315.731.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/520"
 title: "Landwirtschaftsabkommen vom 14. November 2011 zwischen der Schweizerischen Eidgenossenschaft und Montenegro (mit Anhängen)"
 lang: "de"
-version: "2012-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/520/20120901/de/xml/fedlex-data-admin-ch-eli-cc-2012-520-20120901-de-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/520/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2012-520-20220401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,40 +13,38 @@ format: "akn"
 
 AS **2012** 4417; BBl **2012** 827
 
-Übersetzung*[^1]*
+Übersetzung
 
 Landwirtschaftsabkommen<br>zwischen der Schweizerischen Eidgenossenschaft <br>und Montenegro
 
 Abgeschlossen in Genf am 14. November 2011
 
-Von der Bundesversammlung genehmigt am 7. März 2012[^2]
+Von der Bundesversammlung genehmigt am 7. März 2012[^1]
 
 In Kraft getreten am 1. September 2012
 
-(Stand am 1. September 2012)
+(Stand am 1. April 2022)
 
 ###### Art. 1 Anwendungs- und Geltungsbereich
 
-<sup>1.</sup> Dieses Abkommen über den Handel mit landwirtschaftlichen Erzeugnissen zwischen der Schweizerischen Eidgenossenschaft (nachfolgend als «Schweiz» bezeichnet) und Montenegro wird abgeschlossen im Anschluss an das am 14. November 2011[^3] unterzeichnete Freihandelsabkommen zwischen den EFTA-Staaten und Montenegro (nachfolgend als «das Freihandelsabkommen» bezeichnet), insbesondere nach Artikel 7 Absatz 2 des Freihandelsabkommens.
+<sup>1.</sup> Dieses Abkommen über den Handel mit landwirtschaftlichen Erzeugnissen zwischen der Schweizerischen Eidgenossenschaft (nachfolgend als «Schweiz» bezeichnet) und Montenegro wird abgeschlossen im Anschluss an das am 14. November 2011[^2] unterzeichnete Freihandelsabkommen zwischen den EFTA-Staaten und Montenegro (nachfolgend als «das Freihandelsabkommen» bezeichnet), insbesondere nach Artikel 7 Absatz 2 des Freihandelsabkommens.
 
 <sup>2.</sup>
 
 Dieses Abkommen findet Anwendung auf den Handel zwischen den Vertragsparteien mit landwirtschaftlichen Erzeugnissen, die:
 
-- (a) in die Kapitel 1–24 des Harmonisierten Systems zur Bezeichnung und Codierung der Waren[^4] (nachfolgend als «HS» bezeichnet) fallen und die nicht in den Anhängen II oder III des Freihandelsabkommens aufgeführt sind; und
+- (a) in die Kapitel 1–24 des Harmonisierten Systems zur Bezeichnung und Codierung der Waren[^3] (nachfolgend als «HS» bezeichnet) fallen und die nicht in den Anhängen II oder III des Freihandelsabkommens aufgeführt sind; und
 - (b) von Anhang I des Freihandelsabkommens erfasst werden.
 
-<sup>3.</sup> Dieses Abkommen gilt ebenso für das Fürstentum Liechtenstein, solange der Zollunionsvertrag vom 29. März 1923[^5] zwischen der Schweiz und dem Fürstentum Liechtenstein in Kraft ist.
+<sup>3.</sup> Dieses Abkommen gilt ebenso für das Fürstentum Liechtenstein, solange der Zollunionsvertrag vom 29. März 1923[^4] zwischen der Schweiz und dem Fürstentum Liechtenstein in Kraft ist.
 
 ###### Art. 2 Zollkonzessionen
 
 Die Schweiz gewährt auf landwirtschaftlichen Erzeugnissen montenegrinischen Ursprungs Zollkonzessionen nach Anhang I. Montenegro gewährt auf landwirtschaftlichen Erzeugnissen schweizerischen Ursprungs Zollkonzessionen nach Anhang II.
 
-###### Art. 3 Ursprungsregeln und administrative Zusammenarbeit
+###### Art. 3[^5] Ursprungsregeln und administrative Zusammenarbeit
 
-<sup>1.</sup> Vorbehältlich der Ausnahme nach Absatz 2 gilt Artikel 8 des Freihandelsabkommens *mutatis mutandis* für dieses Abkommen.
-
-<sup>2.</sup> Für den Zweck dieses Abkommens findet Artikel 3 von Appendix I zum Regionalen Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln[^6] *mutatis mutandis* Anwendung, der zwischen den Vertragsparteien ausschliesslich die bilaterale Kumulation zulässt.
+Anhang VIII des Freihandelsabkommens findet auf dieses Abkommen sinngemäss Anwendung.
 
 ###### Art. 4 Dialog
 
@@ -58,7 +56,7 @@ Die Vertragsparteien verpflichten sich, ihre Bemühungen zur Erreichung einer we
 
 ###### Art. 6 WTO-Übereinkommen über die Landwirtschaft
 
-Die Vertragsparteien bekräftigen ihre Rechte und Pflichten gemäss dem WTO-Übereinkommen über die Landwirtschaft[^7].
+Die Vertragsparteien bekräftigen ihre Rechte und Pflichten gemäss dem WTO-Übereinkommen über die Landwirtschaft[^6].
 
 ###### Art. 7 Bestimmungen des Freihandelsabkommens
 
@@ -74,9 +72,8 @@ Die Bestimmungen zum territorialen Anwendungsbereich (Art. 4), zu zentralen, reg
 
 Geschehen zu Genf, am 14. November 2011, in zwei Originalausfertigungen.
 
-| Für die <br>Schweizerische Eidgenossenschaft: | Für <br>Montenegro: |
+| Für die <br>Schweizerische Eidgenossenschaft: Johann N. Schneider-Ammann | Für <br>Montenegro: Martin Perez Monteverde |
 |---|---|
-| Johann N. Schneider-Ammann | Martin Perez Monteverde |
 
 Anhang I
 
@@ -1766,13 +1763,12 @@ Anhang III
 
 # Übergangsregelung
 
-Angesichts des Umstands, dass Artikel 6 dieses Abkommens auf das WTO-Übereinkommen über die Landwirtschaft[^8] verweist, ohne es zum Bestandteil zu machen, vereinbaren die Vertragsparteien, dass das WTO-Übereinkommen über die Landwirtschaft bis zur vollen Mitgliedschaft Montenegros bei der WTO als Bestandteil dieses Abkommens gilt und zwischen den Vertragsparteien *mutatis mutandis*Anwendung findet.
+Angesichts des Umstands, dass Artikel 6 dieses Abkommens auf das WTO-Übereinkommen über die Landwirtschaft[^7] verweist, ohne es zum Bestandteil zu machen, vereinbaren die Vertragsparteien, dass das WTO-Übereinkommen über die Landwirtschaft bis zur vollen Mitgliedschaft Montenegros bei der WTO als Bestandteil dieses Abkommens gilt und zwischen den Vertragsparteien *mutatis mutandis*Anwendung findet.
 
-[^1]: Übersetzung des englischen Originaltextes.
-[^2]: Art. 1 Abs. 1 Bst. b des BB vom 7. März 2012 (AS 2012 4389)
-[^3]: SR 0.632.315.731
-[^4]: SR 0.632.11
-[^5]: SR 0.631.112.514
-[^6]: SR 0.946.31
+[^1]: Art. 1 Abs. 1 Bst. b des BB vom 7. März 2012 (AS 2012 4389)
+[^2]: SR 0.632.315.731
+[^3]: SR 0.632.11
+[^4]: SR 0.631.112.514
+[^5]: Fassung gemäss Anhang der Änd. vom 14. Juli 2021, von der BVers genehmigt am 18. März 2021 und in Kraft seit 1. April 2022 (AS 2022 251; 2021 644 Art. 1 Abs. 2 Bst. e Ziff. 3; BBl 2021 344).
+[^6]: SR 0.632.20, Anhang 1A.3
 [^7]: SR 0.632.20, Anhang 1A.3
-[^8]: SR 0.632.20, Anhang 1A.3

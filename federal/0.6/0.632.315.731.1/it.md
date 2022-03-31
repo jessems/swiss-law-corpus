@@ -4,8 +4,8 @@ sr: "0.632.315.731.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/520"
 title: "Accordo agricolo del 14 novembre 2011 tra la Confederazione Svizzera e il Montenegro (con allegati)"
 lang: "it"
-version: "2012-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/520/20120901/it/xml/fedlex-data-admin-ch-eli-cc-2012-520-20120901-it-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/520/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2012-520-20220401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,36 +13,34 @@ format: "akn"
 
 RU **2012**4417; FF **2012** 623
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo agricolo<br>tra la Confederazione Svizzera e il Montenegro
 
-Concluso a Ginevra il 14 novembre 2011<br>Approvato dall’Assemblea federale il 7 marzo 2012[^2]<br>Entrato in vigore il 1° settembre 2012
+Concluso a Ginevra il 14 novembre 2011<br>Approvato dall’Assemblea federale il 7 marzo 2012[^1]<br>Entrato in vigore il 1° settembre 2012
 
-(Stato 1° settembre 2012)
+(Stato 1° aprile 2022)
 
 ###### Art. 1 Portata e campo di applicazione
 
-<sup>1.</sup> Il presente Accordo concernente lo scambio di prodotti agricoli tra la Confederazione Svizzera (qui di seguito denominata «Svizzera») e il Montenegro è concluso facendo seguito all’Accordo di libero scambio tra gli Stati dell’AELS e il Montenegro (qui di seguito denominato «Accordo di libero scambio»), firmato <br>il 14 novembre 2011[^3], in particolare ai sensi dell’articolo 7 paragrafo 2 di tale <br>Accordo.
+<sup>1.</sup> Il presente Accordo concernente lo scambio di prodotti agricoli tra la Confederazione Svizzera (qui di seguito denominata «Svizzera») e il Montenegro è concluso facendo seguito all’Accordo di libero scambio tra gli Stati dell’AELS e il Montenegro (qui di seguito denominato «Accordo di libero scambio»), firmato <br>il 14 novembre 2011[^2], in particolare ai sensi dell’articolo 7 paragrafo 2 di tale <br>Accordo.
 
 <sup>2.</sup>
 
 Il presente Accordo si applica agli scambi commerciali tra le Parti relativi ai prodotti agricoli:
 
-- (a) classificati nei capitoli da 1 a 24 del Sistema armonizzato di designazione e codificazione delle merci[^4] (di seguito denominato «SA») e non compresi negli allegati II o III dell’Accordo di libero scambio; e
+- (a) classificati nei capitoli da 1 a 24 del Sistema armonizzato di designazione e codificazione delle merci[^3] (di seguito denominato «SA») e non compresi negli allegati II o III dell’Accordo di libero scambio; e
 - (b) contemplati nell’allegato I dell’Accordo di libero scambio.
 
-<sup>3.</sup> Il presente Accordo si applica anche al Principato del Liechtenstein fino a quando il Trattato di unione doganale concluso il 29 marzo 1923[^5] tra la Svizzera e il Principato del Liechtenstein rimane in vigore.
+<sup>3.</sup> Il presente Accordo si applica anche al Principato del Liechtenstein fino a quando il Trattato di unione doganale concluso il 29 marzo 1923[^4] tra la Svizzera e il Principato del Liechtenstein rimane in vigore.
 
 ###### Art. 2 Concessioni tariffarie
 
 La Svizzera accorda concessioni tariffarie per i prodotti agricoli originari del Montenegro specificati nell’allegato I. Il Montenegro accorda concessioni tariffarie per i prodotti agricoli originari della Svizzera specificati nell’allegato II.
 
-###### Art. 3 Norme diorigine e cooperazione amministrativa
+###### Art. 3[^5] Regole di origine e cooperazione amministrativa
 
-<sup>1.</sup> L’articolo 8 dell’Accordo di libero scambio si applica al presente Accordo, *mut**a**tis mutandis*, fatto salvo quanto disposto nel paragrafo 2.
-
-<sup>2.</sup> Ai fini del presente Accordo, l’articolo 3 dell’appendice I della Convenzione regionale unica sulle norme d’origine preferenziali per l’area paneuromediterranea[^6] si applica *mutatis mutandis,* consentendo unicamente il cumulo bilaterale tra le Parti.
+L’allegato VIII dell’Accordo di libero scambio si applica *mutatis mutandis*al presente Accordo.
 
 ###### Art. 4 Dialogo
 
@@ -54,7 +52,7 @@ Le Parti si adoperano per promuovere una progressiva liberalizzazione del commer
 
 ###### Art. 6 Accordo sull’agricoltura dell’OMC
 
-Le Parti riaffermano i loro diritti e i loro obblighi derivanti dall’Accordo sull’agricoltura dell’OMC[^7].
+Le Parti riaffermano i loro diritti e i loro obblighi derivanti dall’Accordo sull’agricoltura dell’OMC[^6].
 
 ###### Art. 7 Disposizioni dell’Accordo di libero scambio
 
@@ -70,13 +68,12 @@ Le disposizioni sull’applicazione territoriale (art. 4), sul governo centrale,
 
 Fatto a Ginevra, il 14 novembre 2011, in due esemplari originali.
 
-| Per la<br>Confederazione Svizzera: | Per il<br>Montenegro: |
+| Per la<br>Confederazione Svizzera: Johann N. Schneider-Ammann | Per il<br>Montenegro: Martin Perez Monteverde |
 |---|---|
-| Johann N. Schneider-Ammann | Martin Perez Monteverde |
 
 Allegato I
 
-# Concessioni tariffarie della Svizzera <br>di cui all’articolo 2
+# Concessioni tariffarie della Svizzera di cui all’articolo 2
 
 | Voce <br>di tariffa | Designazione delle merci | Preferenza per Montenegro |  |  | Disposizioni particolari |
 |---|---|---|---|---|---|
@@ -1762,13 +1759,12 @@ Allegato III
 
 # Disposizione transitoria
 
-Considerando che l’articolo 6 del presente Accordo si riferisce all’Accordo sull’agricoltura dell’OMC[^8], senza tuttavia includerlo, le Parti convengono sul fatto che fino al momento in cui il Montenegro non diventerà Membro a pieno titolo dell’OMC l’Accordo sull’agricoltura dell’OMC si considera in quanto parte del presente<br>Accordo e si applica, *mutatis mutandis*, tra le Parti.
+Considerando che l’articolo 6 del presente Accordo si riferisce all’Accordo sull’agricoltura dell’OMC[^7], senza tuttavia includerlo, le Parti convengono sul fatto che fino al momento in cui il Montenegro non diventerà Membro a pieno titolo dell’OMC l’Accordo sull’agricoltura dell’OMC si considera in quanto parte del presente<br>Accordo e si applica, *mutatis mutandis*, tra le Parti.
 
-[^1]: Traduzione dal testo originale inglese.
-[^2]: Art. 1 cpv. 1 lett. b del DF del 7 mar. 2012 (RU 2012 4389).
-[^3]: RS 0.632.315.731
-[^4]: RS 0.632.11
-[^5]: RS 0.631.112.514
-[^6]: RS 0.946.31
+[^1]: Art. 1 cpv. 1 lett. b del DF del 7 mar. 2012 (RU 2012 4389).
+[^2]: RS 0.632.315.731
+[^3]: RS 0.632.11
+[^4]: RS 0.631.112.514
+[^5]: Nuovo testo giusta la mod. del 14 lug. 2021, approvata dall’AF il 18 mar. 2021, in vigore dal 1° apr. 2022 (RU 2022 251; 2021 644 art. 1 cpv. 2 lett. e n. 3; FF 2021 344).
+[^6]: RS 0.632.20, All. 1A.3
 [^7]: RS 0.632.20, All. 1A.3
-[^8]: RS 0.632.20, All. 1A.3
