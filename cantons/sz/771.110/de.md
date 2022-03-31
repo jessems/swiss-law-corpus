@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "771.110"
 title: "Kantonales Fischereigesetz"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/83770/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/219131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16962"
 format: "pdf-layout"
 ---
@@ -131,37 +131,37 @@ Für die Seefischerei werden folgende Gebühren erhoben:
 
 Seefischerei vom Ufer aus:
 
-| Jahrespatent | Fr. 80.- bis Fr. 120.- |
+| Jahrespatent | Fr. 80.-- bis Fr. 120.-- |
 |---|---|
-| Monatspatent | Fr. 30.- bis Fr. 50.- |
-| Wochenpatent | Fr. 25.- bis Fr. 40.- |
-| Tagespatent | Fr. 15.- bis Fr. 25.- |
-| Seefischerei vom Boot aus: Jahrespatent | Fr. 170.- bis Fr. 260.- |
-| Monatspatent | Fr. 75.- bis Fr. 120.- |
-| Wochenpatent | Fr. 50.- bis Fr. 90.- |
-| Tagespatent | Fr. 20.- bis Fr. 40.- |
-| Gästekarten für Jahrespatent | Fr. 40.- bis Fr. 60.- |
+| Monatspatent | Fr. 30.-- bis Fr. 50.-- |
+| Wochenpatent | Fr. 25.-- bis Fr. 40.-- |
+| Tagespatent | Fr. 15.-- bis Fr. 25.-- |
+| Seefischerei vom Boot aus: Jahrespatent | Fr. 170.-- bis Fr. 260.-- |
+| Monatspatent | Fr. 75.-- bis Fr. 120.-- |
+| Wochenpatent | Fr. 50.-- bis Fr. 90.-- |
+| Tagespatent | Fr. 20.-- bis Fr. 40.-- |
+| Gästekarten für Jahrespatent | Fr. 40.-- bis Fr. 60.-- |
 
 ###### § 15 c) Bachfischerei
 
 Für die Bachfischerei werden folgende Gebühren erhoben:
 
-| Jahrespatent | Fr. 155.- bis Fr. 230.- |
+| Jahrespatent | Fr. 155.-- bis Fr. 230.-- |
 |---|---|
-| Monatspatent | Fr. 75.- bis Fr. 120.- |
-| Wochenpatent | Fr. 60.- bis Fr. 100.- |
-| Tagespatent | Fr. 30.- bis Fr. 60.- |
+| Monatspatent | Fr. 75.-- bis Fr. 120.-- |
+| Wochenpatent | Fr. 60.-- bis Fr. 100.-- |
+| Tagespatent | Fr. 30.-- bis Fr. 60.-- |
 
 ###### § 16 d) Berufsfischerei
 
 Für die Berufsfischerei werden folgende Gebühren pro Jahr erhoben:
 
-| Grundgebühr | Fr. 170.- bis Fr. 260.- |
+| Grundgebühr | Fr. 170.-- bis Fr. 260.-- |
 |---|---|
-| 1 Satz Grundnetze | Fr. 120.- bis Fr. 190.- |
-| 1 Satz Schwebnetze | Fr. 240.- bis Fr. 450.- |
-| Ankersatz | Fr. 80.- bis Fr. 130.- |
-| Landgarn | Fr. 90.- bis Fr. 150.- |
+| 1 Satz Grundnetze | Fr. 120.-- bis Fr. 190.-- |
+| 1 Satz Schwebnetze | Fr. 240.-- bis Fr. 450.-- |
+| Ankersatz | Fr. 80.-- bis Fr. 130.-- |
+| Landgarn | Fr. 90.-- bis Fr. 150.-- |
 
 # III. Pachtfischerei
 
@@ -218,8 +218,8 @@ Der Kanton sorgt dafür, dass die Lebensräume von Fischen, Krebsen und Fischnä
 
 - a) ein erheblicher fischereilicher Nutzen resultiert,
 - b) Laichgebiete und Lebensräume geschaffen, zugänglich gemacht oder vernetzt werden,
-- c) die Artenvielfalt erhöht wird oder
-- d) bedrohte Arten gefördert werden.
+
+### c) die Artenvielfalt erhöht wird oder d) bedrohte Arten gefördert werden.
 
 ###### § 23 c) Technische Eingriffe in Gewässer
 
@@ -317,7 +317,7 @@ Das zuständige Amt sorgt für die Information und Beratung der Behörden sowie 
 
 - a) die patentpflichtige Fischerei ohne gültiges Patent ausübt;
 - b) trotz eines Verbots der Fischereiausübung vom Freiangelrecht Gebrauch macht;
-- c) Schonzeiten, Schongebiete oder Schonmasse missachtet;
+- c) Schutz- oder Schongebiete missachtet;
 - d) Fischereiverbote missachtet;
 - e) die Fischerei nicht tierschutzgerecht ausübt;
 - f) beim Fischfang unerlaubte Fang- und Hilfsgeräte verwendet oder sich unerlaubter Fangmethoden bedient;
@@ -332,6 +332,8 @@ Das zuständige Amt sorgt für die Information und Beratung der Behörden sowie 
 <sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
 
 <sup>3</sup> Die mit der Fischereiaufsicht betrauten Mitarbeiterinnen und Mitarbeiter des zuständigen Amtes zeigen Widerhandlungen bei der zuständigen Strafverfolgungsbehörde an, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt.
+
+<sup>4</sup> Vorbehalten bleiben die Strafbestimmungen des Bundesrechts.
 
 ###### § 34 b) Mitteilungspflicht
 
@@ -353,7 +355,7 @@ Die Kantonale Fischereiverordnung vom 9. September 1976[^10] wird aufgehoben.
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^12]
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-62 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80as), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Mai 2016 (JWG, GS 24-72c).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-62 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80as), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. Mai 2016 (JWG, GS 24-72c) und vom 17. November 2021 (KOBG, GS 26-56e).
 [^2]: SR 923.0.
 [^3]: SRSZ 771.100.
 [^4]: Fassung vom 25. September 2013.
@@ -361,7 +363,7 @@ Die Kantonale Fischereiverordnung vom 9. September 1976[^10] wird aufgehoben.
 [^6]: Bst. g in der Fassung vom und Bst. h neu eingefügt am 25. Mai 2016.
 [^7]: SRSZ 400.100.
 [^8]: SRSZ 234.110.
-[^9]: Abs. 1 Bst. l und m neu eingefügt am 25. Mai 2016.
+[^9]: Abs. 1 Bst. l und m neu eingefügt am 25. Mai 2016; Abs. 1 Bst. c in der Fassung vom und Abs. 4 neu eingefügt am 17. November 2021.
 [^10]: GS 16-789.
 [^11]: Abs. 1 und 2 in der Fassung vom 25. September 2013, Überschrift in der Fassung vom 17. Dezember 2013.
-[^12]: 1. Januar 2010 (Abl 2009 2821); Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Mai 2016 am 1. Mai 2018 (Abl 2018 689) in Kraft getreten.
+[^12]: 1. Januar 2010 (Abl 2009 2821); Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. Mai 2016 am 1. Mai 2018 (Abl 2018 689) und vom 17. November 2021 am 1. April 2022 (Abl 2022 821) in Kraft getreten.
