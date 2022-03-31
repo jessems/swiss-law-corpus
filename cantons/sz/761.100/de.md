@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.100"
 title: "Jagd- und Wildschutzgesetz"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/82698/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/219110/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16762"
 format: "pdf-layout"
 ---
@@ -593,11 +593,11 @@ Der Kanton leistet an Massnahmen zur Verhütung von Wildschäden sowie an Schäd
 
 # VII. Strafbestimmungen
 
-###### § 62 Übertretungen
+###### § 62[^5] Übertretungen
 
 <sup>1</sup> Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
 
-- a) das Jagdpatent oder die Gästekarte bei der Jagdausübung nicht mitführt (§§ 14 Abs. 3 und 21);
+- a) …
 - b) ein Jagdpatent bezieht oder verwendet, ohne dazu berechtigt zu sein (§§ 14 und 23);
 - c) den Abschuss nicht rechtzeitig meldet (§ 19 Bst. a);
 - d) die Abschussmeldung unvollständig oder fehlerhaft ausfüllt (§ 19 Bst. a);
@@ -605,8 +605,8 @@ Der Kanton leistet an Massnahmen zur Verhütung von Wildschäden sowie an Schäd
 - f) die Jagd- und Schussabgabezeiten oder die Schonzeiten missachtet (§ 29);
 - g) unerlaubte Jagdwaffen oder Munition verwendet (§§ 31 und 32);
 - h) während der Jagdausübung nicht vorschriftsgemäss gekennzeichnet ist (§ 31 Abs. 1);
-- i) einen nicht zugelassenen Hund auf der Jagd mitführt (§ 33);
-- j) einen Hund während der Jagdausübung unerlaubt jagen lässt (§ 33);
+- i) einen nicht zugelassenen Hund auf der Jagd mitführt oder jagen lässt (§ 33);
+- j) …
 - k) einen Hund auf der Jagd mitführt, der nicht im Jagdpatent eingetragen oder nicht vorschriftsgemäss gekennzeichnet ist (§§ 31 und 33);
 - l) das Verbot der Beizjagd oder des freien Fliegenlassens von Greifvögeln missachtet (§ 35);
 - m) die Vorschriften des Transportmitteleinsatzes zur Jagdausübung (inklusive Bergung) missachtet (§§ 37 und 38);
@@ -634,18 +634,16 @@ Der Kanton leistet an Massnahmen zur Verhütung von Wildschäden sowie an Schäd
 
 Mit dem Inkrafttreten dieses Erlasses werden folgende Erlasse aufgehoben:
 
-- a) Gesetz über die Jagd vom 23. März 1972;[^5]
-- b) Jagd- und Wildschutzgesetz (JWG) vom 20. Dezember 1989.[^6]
+- a) Gesetz über die Jagd vom 23. März 1972;[^6]
+- b) Jagd- und Wildschutzgesetz (JWG) vom 20. Dezember 1989.[^7]
 
 ###### § 65 Änderung von Erlassen
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Kantonales Fischereigesetz (KFG) vom 18. März 2009[^7]
+- a) Kantonales Fischereigesetz (KFG) vom 18. März 2009[^8]
 
-§ 20 Bst. g und h (neu)
-
-(Der Regierungsrat erlässt Schutzbestimmungen und bezeichnet die zulässigen Gerätschaften. Er regelt namentlich:)
+§ 20 Bst. g und h (neu) (Der Regierungsrat erlässt Schutzbestimmungen und bezeichnet die zulässigen Gerätschaften. Er regelt namentlich:)
 
 - g) die Einschränkung von sportlichen Betätigungen, wenn dies zum Schutz der Fische, Krebse und Fischnährtiere sowie deren Lebensräume erforderlich ist;
 - h) die Führung der Fangstatistik.
@@ -656,15 +654,12 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 - l) bei der Fischereiausübung das Fischereipatent oder die Gästekarte nicht mitführt;
 - m) die maximalen Tagesfangzahlen missachtet.
-- b) Kantonales Ordnungsbussengesetz (KOBG)[^8]
 
-Anhang
+### b) Kantonales Ordnungsbussengesetz (KOBG)[^9]
 
-- 3.1 Verstoss gegen das Lagerungs- oder Campierverbot (§ 3 Abs. 2 Bst. b i.V.m. § 19 Bst. c der Verordnung zum Schutze des Frauenwinkels vom 5. Mai 1980 [VSF][^9]; § 4 Bst. a i.V.m. § 15 Bst. a der Verordnung zum Schutze des Aahorns vom 18. Februar 2009 [VSA][^10]; § 3 Abs. 3 Bst. b i.V.m. § 12 der Verordnung zum Schutze des Nuoler Riedes vom 5. Mai 1980 [VSN][^11]; § 3 Abs. 4 Bst. b i.V.m. § 12 der Verordnung zum Schutze der Bätzimatt vom 11. Oktober 1983 [VSB][^12]; § 3 Abs. 2 Bst. b i.V.m. § 14 Abs. 1 der Verordnung zum Schutze der Gebiete Sägel und Schutt sowie des Lauerzersees vom 16. Dezember 1986 [VSS][^13]; § 4 Abs. 1 Bst. a i.V.m. § 26 Bst. c der Verordnung betreffend die Moorlandschaft Rothenthurm vom 6. September 2007 [VMR][^14]; § 4 Bst. a i.V.m. § 21 der Verordnung zum Schutze der Gebiete Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig vom 29. August 1994 [VSR][^15]; § 4 Abs. 1 Bst. b i.V.m. § 21 Bst. d der Verordnung betreffend Nutzung und Schutz der Ibergeregg
+## Anhang
 
-| vom 18. Dezember 2008 [VSI][^16]) | 150.-- |
-|---|---|
-
+- 3.1 Verstoss gegen das Lagerungs- oder Campierverbot (§ 3 Abs. 2 Bst. b i.V.m. § 19 Bst. c der Verordnung zum Schutze des Frauenwinkels vom 5. Mai 1980 [VSF][^10]; § 4 Bst. a i.V.m. § 15 Bst. a der Verordnung zum Schutze des Aahorns vom 18. Februar 2009 [VSA][^11]; § 3 Abs. 3 Bst. b i.V.m. § 12 der Verordnung zum Schutze des Nuoler Riedes vom 5. Mai 1980 [VSN][^12]; § 3 Abs. 4 Bst. b i.V.m. § 12 der Verordnung zum Schutze der Bätzimatt vom 11. Oktober 1983 [VSB][^13]; § 3 Abs. 2 Bst. b i.V.m. § 14 Abs. 1 der Verordnung zum Schutze der Gebiete Sägel und Schutt sowie des Lauerzersees vom 16. Dezember 1986 [VSS][^14]; § 4 Abs. 1 Bst. a i.V.m. § 26 Bst. c der Verordnung betreffend die Moorlandschaft Rothenthurm vom 6. September 2007 [VMR][^15]; § 4 Bst. a i.V.m. § 21 der Verordnung zum Schutze der Gebiete Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig vom 29. August 1994 [VSR][^16]; § 4 Abs. 1 Bst. b i.V.m. § 21 Bst. d der Verordnung betreffend Nutzung und Schutz der Ibergeregg vom 18. Dezember 2008 [VSI][^17]) 150.--
 - 3.2 Verstoss gegen das Feuerungsverbot (§ 3 Abs. 2 Bst. d i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. b i.V.m. § 26 Bst. c VMR; § 4 Bst. b i.V.m. § 21 VSR; § 4 Bst. b
 
 | i.V.m. § 15 Bst. a VSA) | 250.-- |
@@ -672,23 +667,16 @@ Anhang
 
 - 3.3 Verstoss gegen die Hundeleinenpflicht (§ 3 Abs. 2 Bst. f i.V.m. § 19 Bst. a VSF; § 4 Bst. d i.V.m. § 15 Bst. a VSA; § 3 Abs. 3 Bst. d i.V.m. § 12 VSN; § 3 Abs. 4 Bst. d i.V.m. § 12 VSB; § 3 Abs. 2 Bst. f i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. d i.V.m. § 26 Bst. c VMR; § 4 Bst. e i.V.m. § 21 VSR;
 
-| § 4 Abs. 1 Bst. d i.V.m. § 21 Bst. d VSI) | 100.-- |
-|---|---|
-
-- 3.4 Verstoss gegen das Reitverbot (§ 4 Bst. e i.V.m. § 15 Bst. a VSA; § 4 Abs. 1 Bst. e i.V.m. § 26 Bst. c VMR; § 4 Bst. f i.V.m. § 21 VSR;
-
-| § 4 Abs. 1 Bst. e i.V.m. § 21 Bst. d VSI) | 100.-- |
-|---|---|
+|  | § 4 Abs. 1 Bst. d i.V.m. § 21 Bst. d VSI) | 100.-- |
+|---|---|---|
+| 3.4 | Verstoss gegen das Reitverbot (§ 4 Bst. e i.V.m. § 15 Bst. a VSA; § 4 Abs. 1 Bst. e i.V.m. § 26 Bst. c VMR; § 4 Bst. f i.V.m. § 21 VSR; |  |
+|  | § 4 Abs. 1 Bst. e i.V.m. § 21 Bst. d VSI) | 100.-- |
 
 - 3.5 Verstoss gegen das Betretungsverbot oder das Befahrungsverbot mit einem nicht motorisierten Fahrzeug (§ 3 Abs. 3 i.V.m. § 19 Bst. b und c VSF; § 4 Bst. f und § 7 Abs. 2 und 3 i.V.m. § 15 Bst. a und c VSA; § 6 Abs. 3 i.V.m. § 12 VSN; § 3 Abs. 3 i.V.m. § 12 VSB; § 3 Abs. 2 Bst. k und § 4 Abs. 1 und 2 i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. e und § 13 i.V.m. § 26 Bst. b und c VMR; § 5 Abs. 1, 2 und 3 i.V.m. § 21 VSR;
 
-| § 4 Abs. 1 Bst. e und § 10 i.V.m. § 21 Bst. c und d VSI) | 50.-- |
+|  | § 4 Abs. 1 Bst. e und § 10 i.V.m. § 21 Bst. c und d VSI) 50.-- |
 |---|---|
-
-- 3.6 Verstoss gegen das Befahrungsverbot mit einem Motorfahrzeug (§ 3 Abs. 3 i.V.m. § 19 Bst. b und c VSF; § 7 Abs. 2 i.V.m. § 15 Bst. c VSA; § 6 Abs. 3 i.V.m. § 12 VSN; § 3 Abs. 3 i.V.m. § 12 VSB; § 3 Abs. 2 Bst. k i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 2 i.V.m. § 26 Bst. c VMR; § 5 Abs. 3 i.V.m. § 21 VSR; § 4 Abs. 1 Bst. a und
-
-| § 10 i.V.m. § 21 Bst. c und d VSI) | 100.-- |
-|---|---|
+| 3.6 | Verstoss gegen das Befahrungsverbot mit einem Motorfahrzeug (§ 3 Abs. 3 i.V.m. § 19 Bst. b und c VSF; § 7 Abs. 2 i.V.m. § 15 Bst. c VSA; § 6 Abs. 3 i.V.m. § 12 VSN; § 3 Abs. 3 i.V.m. § 12 VSB; § 3 Abs. 2 Bst. k i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 2 i.V.m. § 26 Bst. c VMR; § 5 Abs. 3 i.V.m. § 21 VSR; § 4 Abs. 1 Bst. a und § 10 i.V.m. § 21 Bst. c und d VSI) 100.-- |
 
 - 3.7 Verstoss gegen das Badeverbot (§ 5 Abs. 2 i.V.m. § 19 Bst. c VSF; § 10 Abs. 2 i.V.m. § 15 Bst. d VSA; § 5 Abs. 3 i.V.m. § 12 VSN; § 5 Abs. 3 i.V.m. § 12 VSB; § 3 Abs. 2 Bst. c i.V.m. § 14 Abs. 1 VSS;
 
@@ -705,42 +693,19 @@ Anhang
 | § 4 Abs. 1 Bst. g i.V.m. § 21 Bst. d VSI) | 50.-- |
 |---|---|
 
-- 4.1 Nichtmitführen des Jagdpatents oder der Gästekarte bei der Jagdausübung (§§ 14 Abs. 3 und 21 i.V.m. § 62 Abs. 1 Bst. a des Jagd- und
-
-| Wildschutzgesetzes vom 25. Mai 2016 [JWG][^17]) | 50.-- |
-|---|---|
+- 4.1 Nichtmitführen des Jagdpatents oder der Gästekarte bei der Jagdausübung (§§ 14 Abs. 3 und 21 i.V.m. § 62 Abs. 1 Bst. a des Jagd- und Wildschutzgesetzes vom 25. Mai 2016 [JWG][^18]) 50.--
 
 | 4.2 | Unterlassung der rechtzeitigen Abschussmeldung (§ 19 Bst. a i.V.m. § 62 Abs. 1 Bst. c JWG) | 50.-- |
 |---|---|---|
-
-- 4.3 Unvollständiges oder fehlerhaftes Ausfüllen der Abschussmeldung (§ 19 Bst. a i.V.m.
-
-|  | § 62 Abs. 1 Bst. d JWG) | 50.-- |
-|---|---|---|
+| 4.3 | Unvollständiges oder fehlerhaftes Ausfüllen der Abschussmeldung (§ 19 Bst. a i.V.m. § 62 Abs. 1 Bst. d JWG) | 50.-- |
 | 4.4 | Nicht vorschriftsgemässe Kennzeichnung der Jagdteilnehmenden (§ 31 i.V.m. § 62 Abs. 1 Bst. hJWG) | 100.-- |
-
-- 4.5 Unerlaubtes Mitführen eines nicht zugelassenen Hundes auf der Jagd (§ 33 i.V.m.
-
-| § 62 Abs. 1 Bst. i JWG) | 150.-- |
-|---|---|
-
-- 4.6 Unerlaubtes Jagenlassen eines Hundes während der Jagdausübung (§ 33 i.V.m.
-
-| § 62 Abs. 1 Bst. j JWG) | 150.-- |
-|---|---|
-
-- 4.7 Mitnehmen eines Hundes auf die Jagd, der im Jagdpatent nicht eingetragen oder nicht vorschriftsgemäss gekennzeichnet ist (§§ 31und
-
-| 33Abs. 2 i.V.m. § 62 Abs. 1 Bst. k JWG) | 150.-- |
-|---|---|
+| 4.5 | Unerlaubtes Mitführen eines nicht zugelassenen Hundes auf der Jagd (§ 33 i.V.m. § 62 Abs. 1 Bst. i JWG) | 150.-- |
+| 4.6 | Unerlaubtes Jagenlassen eines Hundes während der Jagdausübung (§ 33 i.V.m. § 62 Abs. 1 Bst. j JWG) | 150.-- |
+| 4.7 | Mitnehmen eines Hundes auf die Jagd, der im Jagdpatent nicht eingetragen oder nicht vorschriftsgemäss gekennzeichnet ist (§§ 31und 33Abs. 2 i.V.m. § 62 Abs. 1 Bst. k JWG) | 150.-- |
 
 | 4.8 | Missachtung des Verbots der Beizjagd oder des freien Fliegenlassens von Greifvögeln (§ 35 i.V.m. § 62 Abs. 1 Bst. l JWG) | 100.-- |
 |---|---|---|
-
-- 4.9 Nichtkennzeichnen des Motorfahrzeuges bei der Ausübung der Jagd (§ 37 Abs. 1 i.V.m.
-
-| § 62 Abs. 1 Bst. m JWG) | 50.-- |
-|---|---|
+| 4.9 | Nichtkennzeichnen des Motorfahrzeuges bei der Ausübung der Jagd (§ 37 Abs. 1 i.V.m. § 62 Abs. 1 Bst. m JWG) | 50.-- |
 
 - 4.10 Missachtung der Verwendungsvorschriften für Transportmittel hinsichtlich der Verwendung bestimmter Fahrzeuge, des Verwendungszeitpunkts oder des Verwendungsorts
 
@@ -757,7 +722,7 @@ Anhang
 | § 62 Abs. 1 Bst. s JWG) | 50.-- |
 |---|---|
 
-- 5.1 Nichtmitführen des Fischereipatents oder der Gästekarte bei der Fischereiausübung (§ 11 des Kantonalen Fischereigesetzes vom 18. März 2009 [KFG][^18]
+- 5.1 Nichtmitführen des Fischereipatents oder der Gästekarte bei der Fischereiausübung (§ 11 des Kantonalen Fischereigesetzes vom 18. März 2009 [KFG][^19]
 
 | i.V.m. § 33 Abs. 1 Bst. l KFG) | 50.-- |
 |---|---|
@@ -782,24 +747,25 @@ Anhang
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt nach der Genehmigung durch den Bund den Zeitpunkt des Inkrafttretens.[^19]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt nach der Genehmigung durch den Bund den Zeitpunkt des Inkrafttretens.[^20]
 
-[^1]: GS 24-72.
+[^1]: GS 24-72 mit Änderungen vom 17. November 2021 (KOBG, GS 26-56d).
 [^2]: SR 514.54.
 [^3]: SR 922.01.
 [^4]: SRSZ 234.110.
-[^5]: GS 16-132.
-[^6]: GS 18-1.
-[^7]: SRSZ 771.110.
-[^8]: SRSZ 233.210.
-[^9]: SRSZ 722.111.
-[^10]: SRSZ 722.112.
-[^11]: SRSZ 722.113.
-[^12]: SRSZ 722.114.
-[^13]: SRSZ 722.211.
-[^14]: SRSZ 722.311.
-[^15]: SRSZ 722.313.
-[^16]: SRSZ 722.314.
-[^17]: SRSZ 761.100.
-[^18]: SRSZ 771.110.
-[^19]: 1. Mai 2018 (Abl 2018 689).
+[^5]: Abs. 1 Bst. i in der Fassung vom und Bst. a und j aufgehoben am 17. November 2021.
+[^6]: GS 16-132.
+[^7]: GS 18-1.
+[^8]: SRSZ 771.110.
+[^9]: SRSZ 233.210.
+[^10]: SRSZ 722.111.
+[^11]: SRSZ 722.112.
+[^12]: SRSZ 722.113.
+[^13]: SRSZ 722.114.
+[^14]: SRSZ 722.211.
+[^15]: SRSZ 722.311.
+[^16]: SRSZ 722.313.
+[^17]: SRSZ 722.314.
+[^18]: SRSZ 761.100.
+[^19]: SRSZ 771.110.
+[^20]: 1. Mai 2018 (Abl 2018 689); Änderungen vom 17. November 2021 am 1. April 2022 (Abl 2022 821) in Kraft getreten.
