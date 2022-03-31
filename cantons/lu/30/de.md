@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "30"
 title: "Gesetz über die Organisation und Geschäftsführung des Kantonsrates"
 lang: "de"
-version: "2015-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/30/versions/2241/show_as_json"
+version: "2022-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/30/versions/3908/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10317"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und Geschäftsführung des Kantonsrates \*
 
 (Kantonsratsgesetz, KRG)
 
-vom 28.06.1976 (Stand 01.06.2015)
+vom 28.06.1976 (Stand 01.04.2022)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -515,6 +515,14 @@ Er oder sie hat Antragsrecht und beratende Stimme.
 
 <sup>4</sup> Der Zugang zum Ratssaal, insbesondere für Medien, bedarf der Bewilligung des Präsidenten oder der Präsidentin. \*
 
+###### § 40a \* Covid-19-Zertifikatspflicht auf der Tribüne und im Ratssaal
+
+<sup>1</sup> Während einer Session wird der Zutritt zum Ratssaal und zur Tribüne des Ratssaales nur mit einem gültigen Covid-19-Zertifikat gemäss Artikel 6a des Covid-19-Gesetzes vom 25. September 2020[^11] gewährt. Die Geschäftsleitung des Kantonsrates kann die Massnahme aussetzen, wenn es die epidemiologische Lage zulässt.
+
+<sup>2</sup> Den Mitgliedern des Kantonsrates und des Regierungsrates, dem Präsidenten oder der Präsidentin des Kantonsgerichtes und dem Staatsschreiber oder der Staatsschreiberin sowie allen weiteren Personen, die zwingend während einer Session Zutritt zum Ratssaal oder zur Tribüne benötigen, werden die Kosten für notwendige Tests zur Ausstellung des Zertifikats vergütet.
+
+<sup>3</sup> Die Geschäftsleitung regelt die Einzelheiten zum Vollzug der Zertifikatspflicht. Insbesondere regelt sie die Kontrolle der Zertifikate und bestimmt die weiteren Personen, die Anspruch auf Vergütung der Tests haben.
+
 ###### § 41 \* Live-Übertragung und Aufzeichnung der Verhandlungen
 
 <sup>1</sup> Die Beratungen und die Beschlussfassung des Kantonsrates können, soweit sie öffentlich sind, live mit Bild und Ton ins Internet übertragen und aufgezeichnet werden.
@@ -799,7 +807,7 @@ Lassen sich die Fristen nicht einhalten, entscheidet die Geschäftsleitung über
 
 <sup>1</sup> Motionen und Postulate sind kurz abzufassen. Sie sind mit einer separaten Begründung zu versehen.
 
-<sup>2</sup> Die Begründung einer Motion auf Einreichung einer Kantonsinitiative muss die Anforderungen an die Begründung nach Artikel 115 Absatz 2 des Bundesgesetzes über die Bundesversammlung vom 13. Dezember 2002[^11] erfüllen. \*
+<sup>2</sup> Die Begründung einer Motion auf Einreichung einer Kantonsinitiative muss die Anforderungen an die Begründung nach Artikel 115 Absatz 2 des Bundesgesetzes über die Bundesversammlung vom 13. Dezember 2002[^12] erfüllen. \*
 
 ###### § 69 Behandlung der Motionen und Postulate
 
@@ -1130,9 +1138,9 @@ Lassen sich die Fristen nicht einhalten, entscheidet die Geschäftsleitung über
 
 ###### § 89 Aufhebung und Änderung von Gesetzen
 
-<sup>1</sup> Das Gesetz über die Entschädigung der Mitglieder des Grossen Rates vom 30. Januar 1962[^12] wird aufgehoben.
+<sup>1</sup> Das Gesetz über die Entschädigung der Mitglieder des Grossen Rates vom 30. Januar 1962[^13] wird aufgehoben.
 
-<sup>2</sup> Gemäss Anhang[^13], der Bestandteil dieses Gesetzes bildet, werden geltende Gesetze geändert.
+<sup>2</sup> Gemäss Anhang[^14], der Bestandteil dieses Gesetzes bildet, werden geltende Gesetze geändert.
 
 ###### § 89a \* Übergangsbestimmung der Änderung vom 16. März 2015
 
@@ -1146,7 +1154,7 @@ Lassen sich die Fristen nicht einhalten, entscheidet die Geschäftsleitung über
 
 ###### § 93 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt gleichzeitig mit der Verfassungsänderung vom 28. Juni 1976 am 1. Januar 1977 in Kraft. Es unterliegt dem fakultativen Volksreferendum[^14].
+<sup>1</sup> Dieses Gesetz tritt gleichzeitig mit der Verfassungsänderung vom 28. Juni 1976 am 1. Januar 1977 in Kraft. Es unterliegt dem fakultativen Volksreferendum[^15].
 
 G 1976 111
 
@@ -1245,6 +1253,7 @@ G 1976 111
 | § 39b | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
 | § 40 | 16.03.2015 | 01.06.2015 | Titel geändert | G 2015 121 |
 | § 40 Abs. 4 | 16.03.2015 | 01.06.2015 | eingefügt | G 2015 121 |
+| § 40a | 24.01.2022 | 01.04.2022 | eingefügt | G 2022-023 |
 | § 41 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | § 42 | 16.03.2015 | 01.06.2015 | Titel geändert | G 2015 121 |
 | § 42 Abs. 1 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
@@ -1551,6 +1560,7 @@ G 1976 111
 | 16.03.2015 | 01.06.2015 | § 86 Abs. 2 | geändert | G 2015 121 |
 | 16.03.2015 | 01.06.2015 | § 88 | geändert | G 2015 121 |
 | 16.03.2015 | 01.06.2015 | § 89a | eingefügt | G 2015 121 |
+| 24.01.2022 | 01.04.2022 | § 40a | eingefügt | G 2022-023 |
 
 [^1]: GR 1975 323
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 1–6, 8–13, 15, 18, 20–23, 31, 31a, 31c–h, 32, 33–39a, 41, 43–46, 48, 50, 51, 57–59, 64, 66–68, 69, 70, 72, 74, 76, 78, 78a, 79–80b, 82, 82b, 82c, 82e, 82f, 82h, 82k, 84, 86 und 87 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
@@ -1562,7 +1572,8 @@ G 1976 111
 [^8]: SRL Nr. 20. Auf dieses Gesetz wird im Folgenden nicht mehr hingwiesen.
 [^9]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 31a, 65, 67, 68, 71, 82c, und 87 die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
 [^10]: SR 311.0. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-[^11]: SR 171.10
-[^12]: G XVI 217
-[^13]: Die Gesetzesänderungen, die der Grosse Rat am 28. Juni 1976 zusammen mit dem Grossratsgesetz beschlossen hat, bilden gemäss § 89 Absatz 2 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 11. September 1976 in der Gesetzessammlung veröffentlicht wurde (G 1976 135). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
-[^14]: Das Grossratsgesetz wurde am 3. Juli 1976 veröffentlicht (K 1976 713). Die Referendumsfrist lief am 1. September 1976 unbenützt ab (K 1976 1030).
+[^11]: SR 818.102
+[^12]: SR 171.10
+[^13]: G XVI 217
+[^14]: Die Gesetzesänderungen, die der Grosse Rat am 28. Juni 1976 zusammen mit dem Grossratsgesetz beschlossen hat, bilden gemäss § 89 Absatz 2 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 11. September 1976 in der Gesetzessammlung veröffentlicht wurde (G 1976 135). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
+[^15]: Das Grossratsgesetz wurde am 3. Juli 1976 veröffentlicht (K 1976 713). Die Referendumsfrist lief am 1. September 1976 unbenützt ab (K 1976 1030).
