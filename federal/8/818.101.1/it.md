@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordinanza del 29 aprile 2015 concernente la lotta contro le malattie trasmissibili dell'essere umano (Ordinanza sulle epidemie, OEp)"
 short: "OEp"
 lang: "it"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220217/it/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220217-it-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la lotta contro le malattie trasmissibili <br>dell’es
 
 (Ordinanza sulle epidemie, OEp)
 
-del 29 aprile 2015 (Stato 17 febbraio 2022)
+del 29 aprile 2015 (Stato 1° aprile 2022)
 
 Il Consiglio federale svizzero,
 
@@ -1099,7 +1099,7 @@ La registrazione dei dati di cui al capoverso 1 si effettua solo se le seguenti 
 Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguenti persone hanno accesso al sistema «dichiarazioni»:
 
 - a. i collaboratori della divisione Malattie trasmissibili dell’UFSP;
-- a<sup>bis</sup>.[^30] mediante procedura di richiamo, limitatamente alle dichiarazioni concernenti il coronavirus SARS-CoV-2 e al solo scopo di generare il codice di attivazione: i collaboratori della linea telefonica di cui all’articolo 7 capoverso 1 lettera c dell’ordinanza del 24 giugno 2020[^31] sul sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2;
+- a<sup>bis</sup>.[^30] ...
 - b. mediante procedura di richiamo: i medici cantonali e i collaboratori dei servizi medici cantonali.
 
 <sup>2</sup> Le persone con diritto di accesso possono leggere, registrare, modificare e cancellare dati nel sistema «dichiarazioni».
@@ -1128,7 +1128,7 @@ Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguen
 
 ###### Art. 96 Sicurezza dei dati
 
-Per garantire la sicurezza dei dati si applicano gli articoli 20 e 21 dell’ordinanza del 14 giugno 1993[^32] relativa alla legge federale sulla protezione dei dati.
+Per garantire la sicurezza dei dati si applicano gli articoli 20 e 21 dell’ordinanza del 14 giugno 1993[^31] relativa alla legge federale sulla protezione dei dati.
 
 ###### Art. 97 Verbalizzazione
 
@@ -1200,7 +1200,7 @@ I Cantoni sorvegliano l’osservanza:
 
 <sup>1</sup> Le autorità esecutive cantonali e federali collaborano tra loro nell’ambito delle loro competenze, in particolare negli ambiti della preparazione, dell’informazione, dell’individuazione e della sorveglianza di malattie, dei provvedimenti nel trasporto internazionale di viaggiatori e della collaborazione internazionale.
 
-<sup>2</sup> La Confederazione e i Cantoni provvedono all’adozione delle necessarie misure organizzative affinché siano soddisfatti gli obblighi della Svizzera a livello internazionale secondo il RSI[^33].
+<sup>2</sup> La Confederazione e i Cantoni provvedono all’adozione delle necessarie misure organizzative affinché siano soddisfatti gli obblighi della Svizzera a livello internazionale secondo il RSI[^32].
 
 ###### Art. 104 Rapporto
 
@@ -1239,15 +1239,15 @@ L’UFSP collabora con le competenti autorità della Confederazione e dei Canton
 
 Sono abrogate le seguenti ordinanze:
 
-- 1. ordinanza del 20 novembre 2002[^34] concernente la prevenzione della malattia di Creutzfeldt-Jakob negli interventi chirurgici e medici (OMCJ);
-- 2. ordinanza del 27 aprile 2005[^35] sulla pandemia d’influenza;
-- 3. ordinanza del 17 giugno 1974[^36] concernente il Servizio sanitario di confine;
-- 4. ordinanza del DFI del 9 dicembre 2005[^37] concernente i provvedimenti del Servizio sanitario di confine;
-- 5. ordinanza del DFI del 15 dicembre 2003[^38] per impedire l’introduzione di malattie infettive emergenti;
-- 6. ordinanza del 22 dicembre 1976[^39] sulle vaccinazioni gratuite;
-- 7. ordinanza del 13 gennaio 1999[^40] sulla dichiarazione;
-- 8. ordinanza del 2 dicembre 1985[^41] concernente l’assegnazione di sussidi per la lotta contro le malattie;
-- 9. ordinanza del 17 giugno 1974[^42] concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di contagio, come anche il trasporto di cadaveri in provenienza dall’estero e a destinazione di quest’ultimo.
+- 1. ordinanza del 20 novembre 2002[^33] concernente la prevenzione della malattia di Creutzfeldt-Jakob negli interventi chirurgici e medici (OMCJ);
+- 2. ordinanza del 27 aprile 2005[^34] sulla pandemia d’influenza;
+- 3. ordinanza del 17 giugno 1974[^35] concernente il Servizio sanitario di confine;
+- 4. ordinanza del DFI del 9 dicembre 2005[^36] concernente i provvedimenti del Servizio sanitario di confine;
+- 5. ordinanza del DFI del 15 dicembre 2003[^37] per impedire l’introduzione di malattie infettive emergenti;
+- 6. ordinanza del 22 dicembre 1976[^38] sulle vaccinazioni gratuite;
+- 7. ordinanza del 13 gennaio 1999[^39] sulla dichiarazione;
+- 8. ordinanza del 2 dicembre 1985[^40] concernente l’assegnazione di sussidi per la lotta contro le malattie;
+- 9. ordinanza del 17 giugno 1974[^41] concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di contagio, come anche il trasporto di cadaveri in provenienza dall’estero e a destinazione di quest’ultimo.
 
 ###### Art. 108 Disposizioni transitorie
 
@@ -1283,7 +1283,7 @@ Allegato
 - 3.
   Assume i costi soltanto se i medicamenti sono:
   - a.
-    prescritti dai seguenti fornitori di prestazioni secondo la LAMal[^43]:
+    prescritti dai seguenti fornitori di prestazioni secondo la LAMal[^42]:
     - 1. medici,
     - 2. ospedali;
   - b.
@@ -1321,17 +1321,16 @@ Allegato
 [^27]: RS 0.818.61
 [^28]: RS 811.11
 [^29]: RS 510.911
-[^30]: Introdotta dal n. III dell’O del 18 nov. 2020, in vigore dal 19 nov. 2020 al 30 giu. 2022 (RU 2020 4733).
-[^31]: RS 818.101.25
-[^32]: RS 235.11
-[^33]: RS 0.818.103
-[^34]: [RU 2002 3902]
-[^35]: [RU 2005 2137, 2007 2941, 2011 5227 n. I 2.9]
-[^36]: [RU 1974 1103, 2003 4837]
-[^37]: [RU 2005 6643]
-[^38]: [RU 2003 4839, 2009 2805]
-[^39]: [RU 1976 2820]
-[^40]: [RU 1999 1092, 2001 3294 n. II 12, 2003 4841, 2013 3041 n. I 10]
-[^41]: [RU 1985 1997, 1986 326, 2006 4705 n. II 83]
-[^42]: [RU 1974 1106, 1991 370 all. n. 12]
-[^43]: RS 832.10
+[^30]: Introdotta dal n. III dell’O del 18 nov. 2020 (RU 2020 4733). Abrogata dall’art. 6 dell’O del 30 mar. 2022 sulla sospensione del sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2 e del sistema di segnalazione di un possibile contagio da coronavirus SARS CoV-2 durante una manifestazione, con effetto dal 1° apr. 2022 (RU 2022 207).
+[^31]: RS 235.11
+[^32]: RS 0.818.103
+[^33]: [RU 2002 3902]
+[^34]: [RU 2005 2137, 2007 2941, 2011 5227 n. I 2.9]
+[^35]: [RU 1974 1103, 2003 4837]
+[^36]: [RU 2005 6643]
+[^37]: [RU 2003 4839, 2009 2805]
+[^38]: [RU 1976 2820]
+[^39]: [RU 1999 1092, 2001 3294 n. II 12, 2003 4841, 2013 3041 n. I 10]
+[^40]: [RU 1985 1997, 1986 326, 2006 4705 n. II 83]
+[^41]: [RU 1974 1106, 1991 370 all. n. 12]
+[^42]: RS 832.10
