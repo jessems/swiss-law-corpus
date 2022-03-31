@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.630"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend Fernwärme"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/206866/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/215016/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3063"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gebührentarif der IWB Industrielle Werke Basel betreffend Fernwärme
 
 1)
 
-Vom 6. September 2010 (Stand 1. Oktober 2018)
+Vom 6. September 2010 (Stand 1. April 2022)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über die Industriellen Werke Basel
 (IWB-Gesetz) vom 11. Februar 2009 2),
@@ -31,8 +31,7 @@ Für alle Fernwärmeanwendungen gilt ein Tarif nach Massgabe der folgenden Absä
 Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und aus einem
 Grundpreis, der sich nach der Netzbelastung der angeschlossenen Apparate richtet. Es gilt:
 a) 3)
-Einheitspreis = 8,15 Rp./kWh, inkl. Kosten für die Teilnahme am Emissionshandelssystem gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen vom 23. Dezember
-2011.
+Einheitspreis = 9,25 Rp./kWh, inkl. Kosten für die Teilnahme am Emissionshandelssystem gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen vom 23. Dezember 2011.
 b)
 Grundpreis = CHF 15/kW/Jahr, im Minimum CHF 180/Jahr.
 1
@@ -80,7 +79,7 @@ folgt, anzuwenden.
 
 Vom Regierungsrat genehmigt am 26. 10. 2010.
 SG 772.300.
-Fassung vom 20. Juni 2018, in Kraft seit 1. Oktober 2018 (KB 01.09.2018. Übergangsbestimmung siehe Anhang)
+Fassung vom 4. Februar 2022, in Kraft seit 1. April 2022 (KB 16.03.2022)
 Eingefügt am 9. Februar 2018, in Kraft seit 1. März 2018 (KB 03.03.2018. Übergangsbestimmung siehe Anhang)
 
 1
