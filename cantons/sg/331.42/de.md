@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.42"
 title: "Regierungsbeschluss über die Spitalliste Psychiatrie"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188963/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/215030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14433"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Psychiatrie
-vom 18. November 2014 (Stand 1. Juli 2020)
+vom 18. November 2014 (Stand 1. April 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -70,9 +70,11 @@ Bestimmung
 Erlass
 Anhang –
 Anhang –
+Anhang –
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -80,19 +82,23 @@ nGS-Fundstelle
 2015-047
 2015-061
 2020-046
+2022-007
 
 Erlassdatum
 18.11.2014
 28.04.2015
 19.05.2020
+23.11.2021
 
 Vollzugsbeginn
 01.01.2015
 01.04.2015
 01.07.2020
+01.04.2022
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -100,12 +106,14 @@ nGS-Fundstelle
 2015-047
 2015-061
 2020-046
+2022-007
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 18.11.2014
 28.04.2015
 19.05.2020
+23.11.2021
 
 2
 
@@ -113,9 +121,11 @@ Vollzugsbeginn
 01.01.2015
 01.04.2015
 01.07.2020
+01.04.2022
 
 Bestimmung
 Erlass
+Anhang –
 Anhang –
 Anhang –
 
@@ -131,7 +141,7 @@ F10
 Psychische Störungen
 durch Alkohol
 
-Oberwaid AG 2
+Oberwaid AG 3
 
 Spital Thurgau AG,
 Psychiatrische Dienste
@@ -143,10 +153,9 @@ Klinik Beverin
 Clienia Littenheid AG
 
 Spitalverbund Appenzell
-Ausserrhoden1
+Ausserrhoden 2
 
-Spitalregion
-Fürstenland Toggenburg
+Berit Klinik AG1
 
 Psychiatrieverbund Süd
 
@@ -190,31 +199,34 @@ Forensik
 
 Zugeteilter Leistungsauftrag
 
-a) Alkoholkurzzeittherapie am Spital Wattwil
+a) Alkoholkurzzeittherapie am Gesundheits- und Notfallzentrum Wattwil4
 b) beschränkt auf die Behandlung psychosomatischer Krankheitsbilder
 c)	beschränkt auf die Behandlung von Hauptdiagnosen F5 und psychosoma­tischer
 Krankheitsbilder
 
 1
 2
+3
+4
 
+Geändert durch III. Nachtrag vom 23. November 2021, nGS 2022-007.
 Geändert durch Nachtrag vom 28. April 2015, nGS 2015-061.
 Eingefügt durch II. Nachtrag vom 19. Mai 2020, nGS 2020-046.
+Geändert durch III. Nachtrag vom 23. November 2021, nGS 2022-007.
 
 331.42
 Spitalstandorte der Leistungserbringer:
 Psychiatrieverbund Nord
 Psychiatrieverbund Süd
-Spitalregion Fürstenland Toggenburg
+Berit Klinik AG1
 Spitalverbund Appenzell Ausserrhoden
 Clienia Littenheid AG
 Spital Thurgau AG, Psychiatrische Dienste Thurgau
 Psychiatrische Dienste Graubünden, Klinik Beverin
-Klinik Oberwaid AG1
+Klinik Oberwaid AG 2
 
 1
-
-Eingefügt durch II. Nachtrag vom 19. Mai 2020, nGS 2020-046.
+2
 
 Wil und St.Gallen
 Pfäfers
@@ -224,6 +236,9 @@ Littenheid
 Münsterlingen
 Cazis
 St.Gallen
+
+Geändert durch III. Nachtrag vom 23. November 2021, nGS 2022-007.
+Eingefügt durch II. Nachtrag vom 19. Mai 2020, nGS 2020-046.
 
 331.42
 
