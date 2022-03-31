@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "561.105"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/561.105/versions/5130/show_as_json"
+version: "2022-04-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/561.105/versions/5614/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33132"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele
 
 (VO EG BGS)
 
-Vom 8. Dezember 2020 (Stand 1. Januar 2021)
+Vom 8. Dezember 2020 (Stand 1. April 2022)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>1</sup> Das Gesundheitsdepartement vollzieht die Aufgaben gemäss Art. 85 des Bundesgesetzes über Geldspiele (Geldspielgesetz, BGS) vom 29. September 2017 und gibt zuhanden des Regierungsrates Empfehlungen zur zweckgebundenen Verwendung der dem Kanton zufliessenden Präventionsabgabe gemäss Art. 66 des Gesamtschweizerischen Geldspielkonkordats (GSK) ab.
 
-<sup>2</sup> Es stellt die angemessene Schulung nach § 7 EG BGS durch Vermittlung von Informationen über die Risiken von exzessivem Geldspiel, Spielsucht und Spielerschutz sicher und entscheidet über die Anerkennung von Schulungen bei anderen Fachorganisationen sowie über die Gültigkeitsdauer von Schulungsbestätigungen.
+<sup>2</sup> Es stellt die angemessene Schulung nach § 7 EG BGS durch Vermittlung von Informationen über die Risiken von exzessivem Geldspiel, Spielsucht und Spielerschutz sicher und entscheidet über die Anerkennung von Schulungen bei anderen Fachstellen sowie über die Gültigkeitsdauer von Schulungsbestätigungen. \*
 
 <sup>3</sup> Es stellt Veranstalterinnen von kleinen Pokerturnieren Präventionsmaterial gemäss Art. 36 Abs 1 lit. e BGS zur Verfügung und überprüft die Konzepte gemäss Art. 39 Abs. 7 der Verordnung über Geldspiele (Geldspielverordnung, VGS) vom 7. November 2018 auf ihre Wirksamkeit hin.
 
@@ -52,7 +52,8 @@ beschliesst:
 <sup>1</sup> Alle Gesuche und Meldungen haben folgende Angaben zu enthalten:
 
 - a) Name und Sitz der Veranstalterin;
-- b) Name und Adresse der für die korrekte Durchführung des Kleinspiels innerhalb der juristischen Person verantwortlichen Person.
+- a)<sup>bis</sup> \* Name und Adresse der vertretungsberechtigten Person oder der vertretungsberechtigten Personen;
+- b) \* Name und Adresse der für die korrekte Durchführung des Kleinspiels verantwortlichen Person oder verantwortlichen Personen.
 
 <sup>2</sup> Dem Gesuch oder der Meldung sind die aktuellen Vereinsstatuten, die Stiftungsurkunde oder der aktuelle Handelsregisterauszug sowie auf Verlangen der Bewilligungs- und Aufsichtsbehörde weitere Unterlagen für den Nachweis der gesetzlichen Voraussetzungen beizulegen.
 
@@ -107,10 +108,14 @@ beschliesst:
 - a) die während des Turniers anwesende Person, die die Anforderungen nach § 7 EG BGS erfüllt;
 - b) den Ort und den Zeitpunkt, an dem das Turnier oder die Turniere durchgeführt werden sollen;
 - c) die maximale Anzahl der Teilnehmenden pro Turnier;
-- d) die Höhe der Teilnahmegebühr pro Turnier;
-- e) die Höhe der Startgelder (Buy-Ins) und die maximale Summe aller Startgelder pro Turnier.
+- d) \* die Höhe des Startgelds (Buy-In) und der Teilnahmegebühr pro Turnier;
+- e) \* …
+- f) \* die Art der Ausschreibung der Turniere (Webseite, Facebook etc.);
+- g) \* Name und Adresse der Revisionsstelle, sofern mehr als 23 Turniere im gleichen Jahr durchgeführt werden.
 
-<sup>2</sup> Veranstalterinnen von kleinen Pokerturnieren haben dem Gesuch die Bestätigung des Gesundheitsdepartements über die erfüllten Anforderungen nach § 7 EG BGS und gegebenenfalls Art. 39 Abs. 7 VGS beizulegen.
+<sup>1<sup>bis</sup></sup> Mit dem Gesuch ist das Turnierreglement einzureichen, aus dem die Turnierregeln und die Auszahlungsstruktur hervorgehen. \*
+
+<sup>2</sup> Dem Gesuch sind zudem die Bestätigung oder Bestätigungen des Gesundheitsdepartements oder der von diesem extern beauftragten Fachstellen über die erfüllten Anforderungen nach § 7 EG BGS und gegebenenfalls nach Art. 39 Abs. 7 VGS beizulegen. \*
 
 ###### § 10 Verweigerung der Bewilligung und Durchführungsverbot
 
@@ -130,7 +135,9 @@ beschliesst:
 - a) bei Tombolas und Lottos: den Gesamterlös aus dem Los- oder Kartenverkauf sowie den Wert der Gewinne nach ihrem Marktpreis;
 - b) bei Kleinlotterien: die Anzahl der verkauften Lose, den Gesamterlös aus dem Losverkauf sowie den Trefferplan, aus dem die Anzahl, die Art, die Höhe und die Verteilung der Gewinne hervorgeht;
 - c) bei lokalen Sportwetten: pro Wettkampftag die Anzahl und Höhe der einzelnen Wetteinsätze pro Wette, die gesamten Wetteinnahmen sowie die einzelnen und gesamten Gewinnauszahlungen pro Wette;
-- d) bei kleinen Pokerturnieren: pro Tag und Veranstaltungsort die Anzahl Turniere, die Anzahl der Teilnehmenden pro Turnier, die Summe der Startgelder (Buy-Ins) pro Turnier, die Summe der Teilnahmegebühren pro Turnier, die Höhe der Gewinnauszahlungen pro Turnier, die Höhe der einzelnen und gesamten Startgelder pro Spielerin oder Spieler.
+- d) \* bei maximal 23 kleinen Pokerturnieren pro Jahr: pro Tag und Veranstaltungsort die Anzahl Turniere, die Anzahl der Teilnehmenden pro Turnier, die Dauer der Turniere, die Summe der Startgelder (Buy-Ins) sowie der Teilnahmegebühren pro Turnier, die Höhe der Gewinnauszahlungen pro Turnier, die Höhe der einzelnen und gesamten Startgelder pro Spielerin oder Spieler.
+
+<sup>1<sup>bis</sup></sup> Bei 24 und mehr kleinen Pokerturnieren pro Jahr gelten anstelle der Pflicht zur Berichterstattung nach Abs. 1 gemäss Art. 38 Abs. 2 BGS die strengeren Rechnungslegungs- und Revisionsvorschriften nach Art. 48 und Art. 49 Abs. 3 und 4 BGS. \*
 
 <sup>2</sup> Für die Kategorien gemäss Abs. 1 lit. a bis c sind zusätzlich der Reingewinn aus der Veranstaltung sowie der Verwendungszweck anzugeben.
 
@@ -138,25 +145,35 @@ beschliesst:
 
 ###### § 12 Bewilligungs- und Aufsichtsgebühren
 
-<sup>1</sup> Die Gebühr für die Bewilligung und Aufsicht wird wie folgt festgelegt:
+<sup>1</sup> Die Gebühr für die Bewilligungserteilung und Aufsicht wird wie folgt festgelegt: \*
 
 - a) für Kleinlotterien
 - b) für lokale Sportwetten
-- c) für kleine Pokerturniere
+- c) \* für kleine Pokerturniere pro Veranstaltungsort:
+  -  Bewilligungsgebühr
+  -  zusätzlich eine Aufsichtsgebühr pro Monat:
+  -  bis 15 Turniere
+  -  bis 30 Turniere
+  -  bis 60 Turniere
+  -  bis 90 Turniere
+  -  bis 120 Turniere
+- d) \* für den Erlass einer Verfügung
 
-<sup>2</sup> Die jeweilige Gebührenhöhe richtet sich insbesondere nach Umfang, Grösse und Dauer der Veranstaltung, der Anzahl der Teilnehmenden sowie nach dem administrativen Aufwand der Behörden.
+<sup>2</sup> Die jeweilige Gebührenhöhe für die Kategorien gemäss Abs. 1 lit. a und b sowie lit. c Ziff. 1 richtet sich insbesondere nach Umfang, Grösse und Dauer der Veranstaltung, der Anzahl der Teilnehmenden sowie nach dem administrativen Aufwand der Behörden. \*
 
-<sup>3</sup> Die Gebühren nach Abs. 1 können um maximal 50% erhöht werden, sofern bei der Bearbeitung der Bewilligungsgesuche ausserordentlicher Aufwand entsteht.
+<sup>3</sup> Die Gebühren nach Abs. 1 lit. a und b sowie lit. c Ziff. 1 können um maximal 50 % erhöht werden, sofern bei der Bearbeitung der Bewilligungsgesuche ausserordentlicher Aufwand entsteht. \*
 
-<sup>4</sup> Die Gebühren nach Abs. 1 können im Falle von § 3 Abs. 3 um maximal 50% ermässigt werden, sofern der Aufwand gering ist.
+<sup>4</sup> … \*
 
-###### § 13 Weitere Gebühren
+###### § 13 Gebühren des Gesundheitsdepartements \*
 
-<sup>1</sup> Von der Kantonspolizei werden weitere Gebühren in Rechnung gestellt:
+<sup>1</sup> Vom Gesundheitsdepartement werden folgende Gebühren in Rechnung gestellt: \*
 
-- a) für die Schulung sowie die Anerkennung von Schulungen bei anderen Fachorganisationen nach § 2 Abs. 2
+- a) \* für die Schulung sowie die Anerkennung von Schulungen bei anderen Fachstellen nach § 2 Abs. 2
 - b) für die Überprüfung der Konzepte nach § 2 Abs. 3
-- c) für den Erlass einer Verfügung
+- c) \* …
+
+<sup>2</sup> Sofern das Gesundheitsdepartement die Schulung nach Art. 7 EG BGS sowie die Überprüfung der Konzepte nach Art. 39 Abs. 7 VGS an externe Fachstellen delegiert, können diese die Gebühren nach Abs. 1 direkt in Rechnung stellen. \*
 
 *Schlussbestimmung*
 
@@ -169,11 +186,69 @@ KB 12.12.2020
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 08.12.2020 | 01.01.2021 | Erlass | Erstfassung | KB 12.12.2020 |
+| 16.08.2022 | 01.04.2022 | § 2 Abs. 2 | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 4 Abs. 1, lit. a)<sup>bis</sup> | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 4 Abs. 1, lit. b) | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 9 Abs. 1, lit. d) | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 9 Abs. 1, lit. e) | aufgehoben | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 9 Abs. 1, lit. f) | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 9 Abs. 1, lit. g) | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 9 Abs. 1<sup>bis</sup> | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 9 Abs. 2 | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 11 Abs. 1, lit. d) | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 11 Abs. 1<sup>bis</sup> | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1 | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. c) | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. c), 1. | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. c), 2. | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. c), 2.1. | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. c), 2.2. | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. c), 2.3. | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. c), 2.4. | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. c), 2.5 | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 1, lit. d) | eingefügt | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 2 | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 3 | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 12 Abs. 4 | aufgehoben | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 13 | Titel geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 13 Abs. 1 | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 13 Abs. 1, lit. a) | geändert | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 13 Abs. 1, lit. c) | aufgehoben | KB 20.08.2022 |
+| 16.08.2022 | 01.04.2022 | § 13 Abs. 2 | eingefügt | KB 20.08.2022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.12.2020 | 01.01.2021 | Erstfassung | KB 12.12.2020 |
+| § 2 Abs. 2 | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 4 Abs. 1, lit. a)<sup>bis</sup> | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 4 Abs. 1, lit. b) | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 9 Abs. 1, lit. d) | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 9 Abs. 1, lit. e) | 16.08.2022 | 01.04.2022 | aufgehoben | KB 20.08.2022 |
+| § 9 Abs. 1, lit. f) | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 9 Abs. 1, lit. g) | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 9 Abs. 1<sup>bis</sup> | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 9 Abs. 2 | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 11 Abs. 1, lit. d) | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 11 Abs. 1<sup>bis</sup> | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 1 | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 12 Abs. 1, lit. c) | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 12 Abs. 1, lit. c), 1. | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 1, lit. c), 2. | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 1, lit. c), 2.1. | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 1, lit. c), 2.2. | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 1, lit. c), 2.3. | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 1, lit. c), 2.4. | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 1, lit. c), 2.5 | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 1, lit. d) | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
+| § 12 Abs. 2 | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 12 Abs. 3 | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 12 Abs. 4 | 16.08.2022 | 01.04.2022 | aufgehoben | KB 20.08.2022 |
+| § 13 | 16.08.2022 | 01.04.2022 | Titel geändert | KB 20.08.2022 |
+| § 13 Abs. 1 | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 13 Abs. 1, lit. a) | 16.08.2022 | 01.04.2022 | geändert | KB 20.08.2022 |
+| § 13 Abs. 1, lit. c) | 16.08.2022 | 01.04.2022 | aufgehoben | KB 20.08.2022 |
+| § 13 Abs. 2 | 16.08.2022 | 01.04.2022 | eingefügt | KB 20.08.2022 |
 
 [^1]: SG 561.100
