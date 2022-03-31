@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2021-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/3030/show_as_json"
+version: "2022-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/3031/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Sicherheitsdirektion \*
 
-Vom 23.10.1984 (Stand 01.08.2021)
+Vom 23.10.1984 (Stand 01.04.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -33,6 +33,7 @@ beschliesst:
   -  Vorbereitung von Beschwerdeentscheiden des Regierungsrats,
   -  Massnahmen staatsrechtlicher Natur im Verkehr mit anderen Kantonen, dem Bund oder dem Ausland,
   -  Aufsicht über das Erbschafts-, das Grundbuch-, das Betreibungs- und Konkurswesen sowie die Handelsregisterführung;
+  -  Vorbereitung von Entscheiden betreffend Umwandlung, Aufhebung und Löschung von Stiftungen unter kommunaler Aufsicht gemäss Art. 85, 86, 88 und 89 ZGB bzw. § 52 EG ZGB,
   -  Aufsicht über die Kindes- und Erwachsenenschutzbehörden; Aufgaben der kantonalen Zentralbehörde für internationalen Kindes- und Erwachsenenschutz,
   -  die Strafverfolgung,
   -  …
@@ -750,6 +751,7 @@ GS 28.710
 | 09.06.2020 | 01.07.2020 | § 19g Abs. 2, Bst. d. | eingefügt | GS 2020.052 |
 | 15.12.2020 | 01.01.2021 | § 1 Abs. 1, Bst. b., 14. | geändert | GS 2020.119 |
 | 15.12.2020 | 01.01.2021 | § 6b Abs. 1, Bst. b., 4. | geändert | GS 2020.119 |
+| 13.04.2021 | 01.04.2022 | § 1 Abs. 1, Bst. a., 4<sup>bis</sup>. | eingefügt | GS 2021.039 |
 | 22.06.2021 | 01.08.2021 | § 1 Abs. 1, Bst. a., 12. | geändert | GS 2021.054 |
 | 22.06.2021 | 01.08.2021 | § 1 Abs. 1, Bst. a., 13. | eingefügt | GS 2021.054 |
 | 22.06.2021 | 01.08.2021 | § 5b | eingefügt | GS 2021.054 |
@@ -769,6 +771,7 @@ GS 28.710
 | § 1 Abs. 1, Bst. a., 2.<sup>bis</sup> | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
 | § 1 Abs. 1, Bst. a., 4. | 26.01.1999 | 01.02.1999 | geändert | GS 33.584 |
 | § 1 Abs. 1, Bst. a., 4. | 12.12.2017 | 01.01.2018 | geändert | GS 2017.079 |
+| § 1 Abs. 1, Bst. a., 4<sup>bis</sup>. | 13.04.2021 | 01.04.2022 | eingefügt | GS 2021.039 |
 | § 1 Abs. 1, Bst. a., 5. | 04.12.2012 | 01.01.2013 | geändert | wg. GS 37.1145 |
 | § 1 Abs. 1, Bst. a., 5. | 12.12.2017 | 01.01.2018 | geändert | GS 2017.079 |
 | § 1 Abs. 1, Bst. a., 6. | 04.06.2013 | 01.07.2013 | geändert | GS 38.138 |
