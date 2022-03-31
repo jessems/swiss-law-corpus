@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "721.110"
 title: "Gesetz über den Landschafts- und Naturschutz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188181/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/219132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16900"
 format: "pdf"
 ---
@@ -51,8 +51,7 @@ b) prähistorische Stätten;
 c) ursprüngliche oder durch traditionelle Nutzung und Besiedlung entstandene
 Landschaftsbilder und Aussichtspunkte;
 d) Heilquellen.
-
-SRSZ 1.2.2020
+SRSZ 1.2.2023
 
 1
 
@@ -130,8 +129,8 @@ d) Ersatzvornahme
 1 Unterlässt
 
 die Gemeinde trotz Mahnung die Anordnung der erforderlichen
-Schutz- und Unterhaltsmassnahmen, kann der Regierungsrat das zuständige Departement ermächtigen, diese ersatzweise zu erlassen. Das Departement gewährt
-dem zuständigen Gemeinderat das rechtliche Gehör.
+Schutz- und Unterhaltsmassnahmen, kann der Regierungsrat das zuständige
+Departement ermächtigen, diese ersatzweise zu erlassen. Das Departement gewährt dem zuständigen Gemeinderat das rechtliche Gehör.
 2 Die Kosten werden der Standortgemeinde übertragen.
 §9
 
@@ -155,10 +154,11 @@ und schützenswerte Pflanzen- und Pilzarten sowie frei lebende Tierarten zu för
 lebenden Tierarten sind umfassend geschützt. Der Regierungsrat ist ermächtigt,
 dieses Verzeichnis bei Bedarf anzupassen.
 3 In den im Anhang aufgeführten Pflanzenschutzreservaten dürfen mit Ausnahme
-von Neophyten oder Problempflanzen der landwirtschaftlichen Nutzung keine
-Pflanzen und Pilze gepflückt, ausgegraben oder ausgerissen werden. Der Regierungsrat ist ermächtigt, die Pflanzenschutzreservate bei Bedarf anzupassen.
+der Neophyten oder Problempflanzen der landwirtschaftlichen Nutzung keine
+Pflanzen und Pilze gepflückt, ausgegraben oder ausgerissen werden. Das Campieren ist untersagt. Der Regierungsrat ist ermächtigt, die Pflanzenschutzreservate
+bei Bedarf anzupassen.
 
-SRSZ 1.2.2020
+SRSZ 1.2.2023
 
 3
 
@@ -185,7 +185,6 @@ Schutzbestimmungen in den kantonalen Naturschutzgebieten sowie der Artenschutzbe
 Naturschutzgebiete, die Bedeutung der Artenschutzbestimmungen sowie über die
 Verhaltensregeln.
 3 Sie zeigen Übertretungen bei der zuständigen Strafverfolgungsbehörde an, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt.
-
 III. Abgeltungen und Bewirtschaftungsbeiträge
 § 10
 
@@ -211,10 +210,6 @@ Abgeltung ausnahmsweise der Grundeigentümerin oder dem Grundeigentümer
 ausgerichtet werden.
 2 Die Grundsätze über die Entschädigung von Eigentumsbeschränkungen, die
 einer Enteignung gleichkommen, bleiben vorbehalten.
-
-4
-
-721.110
 § 12 19
 
 c) Abschluss von verwaltungsrechtlichen Verträgen
@@ -222,6 +217,9 @@ c) Abschluss von verwaltungsrechtlichen Verträgen
 Die Abgeltung bildet Gegenstand von verwaltungsrechtlichen Verträgen zwischen
 dem zuständigen Departement einerseits sowie der Grundeigentümerin oder dem
 Grundeigentümer und der Bewirtschafterin oder dem Bewirtschafter anderseits.
+4
+
+721.110
 § 13
 
 2. Periodische kantonale Bewirtschaftungsbeiträge
@@ -270,15 +268,14 @@ wird der Beitrag gestrichen oder gekürzt.
 1 Für ausserordentliche Pflege-, Aufwertungs- und Vollzugsmassnahmen in kanto-
 
 nalen Schutzgebieten sowie für Artenschutzmassnahmen können einmalige Beiträge ausgerichtet werden.
-SRSZ 1.2.2020
+2 Umfang der Massnahmen sowie Beitragshöhe bilden Gegenstand von verwaltungsrechtlichen Verträgen zwischen dem zuständigen Departement und den für
+die Durchführung der Massnahmen Verantwortlichen.
+
+SRSZ 1.2.2023
 
 5
 
 721.110
-2 Umfang der Massnahmen sowie Beitragshöhe bilden Gegenstand von verwal-
-
-tungsrechtlichen Verträgen zwischen dem zuständigen Departement und den für
-die Durchführung der Massnahmen Verantwortlichen.
 § 18 24
 
 4. Abgrenzung zu den Landwirtschaftsbeiträgen
@@ -297,9 +294,10 @@ IV. Finanzierung
 
 Kostentragung
 
-1 Der Kanton trägt die Kosten der kantonalen Schutz- und Unterhaltsmassnah-
+1 Der Kanton trägt die Kosten der kantonalen Schutz- und Unterhaltsmassnahmen,
 
-men, des auf seinen eigenen Grundstücken und bei eigenen Bauvorhaben veranlassten ökologischen Ausgleichs sowie der von ihm veranlassten Artenschutzmassnahmen.
+des auf seinen eigenen Grundstücken und bei eigenen Bauvorhaben veranlassten
+ökologischen Ausgleichs sowie der von ihm veranlassten Artenschutzmassnahmen.
 2 Die Gemeinde trägt die Kosten für die kommunalen Schutz- und Unterhaltsmassnahmen sowie der von ihr veranlassten Artenschutzmassnahmen.
 3 Die Gemeinde trägt die Kosten des ökologischen Ausgleichs und kann sie Dritten
 übertragen.
@@ -317,26 +315,23 @@ Beiträge an die Gemeinden wird in der Vollzugsverordnung des Regierungsrates
 festgelegt.
 V. Schluss- und Übergangsbestimmungen
 § 21
-1 Der
 
 1. Kantonale Fachstelle für den Naturschutz
 
+1 Der
+
 Regierungsrat bezeichnet die für den Naturschutz zuständige kantonale
 Fachstelle.
-
-6
-
-721.110
-2 Die Fachstelle sorgt für die Beratung der Gemeinden sowie für den Verkehr zwi-
-
-schen den zuständigen Amtsstellen des Bundes, des Kantons und der Gemeinden.
+2 Die Fachstelle sorgt für die Beratung der Gemeinden sowie für den Verkehr zwischen den zuständigen Amtsstellen des Bundes, des Kantons und der Gemeinden.
 § 22
 
 2. Ausnahmebewilligungen gemäss Art. 22 NHG
 
-Der Regierungsrat bezeichnet die für die Erteilung von Ausnahmebewilligungen
-nach Art. 22 des Bundesgesetzes über den Natur- und Heimatschutz zuständige
-Behörde.
+Der Regierungsrat bezeichnet die für die Erteilung von Ausnahmebewilligungen nach
+Art. 22 des Bundesgesetzes über den Natur- und Heimatschutz zuständige Behörde.
+6
+
+721.110
 § 23
 
 3. Vollzug
@@ -378,11 +373,6 @@ Verordnung betreffend den Natur- und Heimatschutz und die Erhaltung von Altertü
 § 3ter wird aufgehoben
 § 10 wird wie folgt geändert:
 «Widerhandlungen gegen diese Verordnung oder gestützt darauf erlassene Verfügungen werden mit Haft oder Busse bestraft.»
-SRSZ 1.2.2020
-
-7
-
-721.110
 § 28 30
 
 8. Referendum, Publikation, Inkrafttreten
@@ -393,6 +383,11 @@ verfassung.
 2 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
 des Inkrafttretens.31
+SRSZ 1.2.2023
+
+7
+
+721.110
 Anhang 32
 I. Liste der kantonal geschützten Pflanzenarten
 Folgende wild wachsenden Pflanzenarten dürfen nicht gepflückt, ausgegraben,
@@ -441,13 +436,13 @@ Folgende wild wachsenden Pilzarten dürfen nicht gepflückt, ausgegraben, ausger
 Folgende frei lebende Tierart darf nicht gefangen, gesammelt, in Gewahrsam genommen, getötet, mitgeführt oder verkauft werden:
 Weinbergschnecke
 Helix pomatia
-8
-
-721.110
 IV. Liste der kantonalen Pflanzenschutzreservate
 In den folgenden Pflanzenschutzreservaten dürfen mit Ausnahme von Neophyten
 oder Problempflanzen der landwirtschaftlichen Nutzung keine Pflanzen und Pilze
 gepflückt, ausgegraben oder ausgerissen werden:
+8
+
+721.110
 Pflanzenschutzreservat Rossberg (Perimeter gemäss Planbeilage zum Regierungsratsbeschluss Nr. 3014/1965),
 Pflanzenschutzreservate im Rigigebiet (Perimeter gemäss Planbeilagen zu den
 Regierungsratsbeschlüssen Nr. 3014/1965, 273/1966 und 1519/1971),
@@ -460,7 +455,8 @@ Pflanzenschutzreservat Köpfengebiet (Perimeter gemäss Planbeilage zum Regierun
 
 18-257 mit Änderungen vom 17. April 2002 (Verordnung zur Öko-Qualitätsverordnung, GS 20212), vom 28. März 2007 (Umsetzung NFA, GS 21-115i), vom 18. Februar 2009 (GS 22-59), vom
 18. November 2009 (GS 22-81), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80l), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung,
-GS 23-97) und vom 6. Februar 2019 (Denkmalschutzgesetz, GS 25-46b).
+GS 23-97), vom 6. Februar 2019 (Denkmalschutzgesetz, GS 25-46b) und vom 17. November
+2021 (KOBG, GS 26-56c).
 2 Titel in der Fassung vom 6. Februar 2019.
 3 Ingress in der Fassung vom 18. November 2009.
 4 SRSZ 210.100.
@@ -475,7 +471,7 @@ GS 23-97) und vom 6. Februar 2019 (Denkmalschutzgesetz, GS 25-46b).
 12 SR 451.1.
 13 Überschrift in der Fassung vom 18. Februar 2009.
 14 Abs. 1 und 3 in der Fassung vom 6. Februar 2019.
-15 Neu eingefügt am 18. November 2009.
+15 Neu eingefügt am 18. November 2009; Abs. 3 in der Fassung vom 17. November 2021.
 16 Neu eingefügt am 18. November 2009.
 17 Neu eingefügt am 18. November 2009.
 18 Überschrift und Abs. 1 in der Fassung vom 18. Februar 2009.
@@ -490,22 +486,20 @@ GS 23-97) und vom 6. Februar 2019 (Denkmalschutzgesetz, GS 25-46b).
 26 Abs. 1 und 2 in der Fassung vom 18. November 2009.
 27 Neu eingefügt am 28. März 2007.
 28 Fassung vom 18. November 2009.
-SRSZ 1.2.2020
+29 GS 10-372; SRSZ 720.110.
+30 Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung
+vom 17. Dezember 2013.
+31 15. Dezember 1992 (Abl 1992 1527); Änderungen vom 17. April 2002 am 1. Januar 2002 (Abl
+SRSZ 1.2.2023
 
 9
 
 721.110
-29 GS 10-372; SRSZ 720.110.
-30 Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung
-
-vom 17. Dezember 2013.
-31 15. Dezember 1992 (Abl 1992 1527); Änderungen vom 17. April 2002 am 1. Januar 2002 (Abl
-
 2002 956), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 18. Februar 2009 am
 1. Juli 2009 (Abl 2009 1466), vom 18. November 2009 am 1. Januar 2010 (Abl 2010 66), vom
 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar
-2014 (Abl 2013 2974) und vom 6. Februar 2019 am 1. Januar 2020 (Abl 2019 2995) in Kraft
-getreten.
+2014 (Abl 2013 2974), vom 6. Februar 2019 am 1. Januar 2020 (Abl 2019 2995) und vom
+17. November 2021 am 1. April 2022 (Abl 2022 821) in Kraft getreten.
 32 Neu eingefügt am 18. November 2009.
 
 10
