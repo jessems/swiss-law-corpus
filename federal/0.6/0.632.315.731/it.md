@@ -4,8 +4,8 @@ sr: "0.632.315.731"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/519"
 title: "Accordo di libero scambio del 14 novembre 2011 tra gli Stati dell'AELS e il Montenegro (con allegati)"
 lang: "it"
-version: "2012-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/519/20120925/it/xml/fedlex-data-admin-ch-eli-cc-2012-519-20120925-it-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/519/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2012-519-20220401-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 RU **2012** 4391; FF **2012** 623
 
-Traduzione*[^1]*
+Traduzione
 
-Accordo di libero scambio<br>tra gli Stati dell’AELS e il Montenegro**<sup>[^2]</sup>**
+Accordo di libero scambio<br>tra gli Stati dell’AELS e il Montenegro<sup>[^1]</sup>
 
-Concluso a Ginevra il 14 novembre 2011<br>Approvato dall’Assemblea federale il 7 marzo 2012[^3]<br>Strumento di ratifica depositato dalla Svizzera il 22 marzo 2012<br>Entrato in vigore per la Svizzera il 1° settembre 2012
+Concluso a Ginevra il 14 novembre 2011<br>Approvato dall’Assemblea federale il 7 marzo 2012[^2]<br>Strumento di ratifica depositato dalla Svizzera il 22 marzo 2012<br>Entrato in vigore per la Svizzera il 1° settembre 2012
 
-(Stato 25 settembre 2012)
+(Stato 1° aprile 2022)
 
 Preambolo
 
@@ -41,15 +41,15 @@ riconoscendo il desiderio comune di consolidare i legami tra gli Stati dell’AE
 
 richiamando il loro intento di partecipare attivamente al processo euro-mediterraneo di integrazione economica ed esprimendo la loro disponibilità a cooperare per cercare modi e mezzi atti a rafforzare tale processo;
 
-riaffermando il loro impegno per la democrazia, lo Stato di diritto, i diritti dell’uomo e le libertà fondamentali nel rispetto dei loro obblighi di diritto internazionale, inclusi i principi stabiliti dalla Carta delle Nazioni Unite[^4] e dalla Dichiarazione universale dei diritti dell’uomo;
+riaffermando il loro impegno per la democrazia, lo Stato di diritto, i diritti dell’uomo e le libertà fondamentali nel rispetto dei loro obblighi di diritto internazionale, inclusi i principi stabiliti dalla Carta delle Nazioni Unite[^3] e dalla Dichiarazione universale dei diritti dell’uomo;
 
 animati dal desiderio di creare condizioni favorevoli allo sviluppo e alla diversificazione dei loro scambi commerciali nonché alla promozione della cooperazione commerciale ed economica in settori di comune interesse, sulla base dei principi di uguaglianza, reciproco vantaggio e non-discriminazione e sulla base del diritto internazionale;
 
-decisi a promuovere e a rafforzare ulteriormente il sistema di scambi multilaterale basandosi sui rispettivi diritti e obblighi derivanti dall’Accordo di Marrakech che istituisce l’Organizzazione mondiale del commercio[^5] (di seguito denominato l’«Accordo OMC») e dagli altri accordi negoziati in base ad esso, e contribuendo in tal modo allo sviluppo armonioso e all’espansione del commercio mondiale;
+decisi a promuovere e a rafforzare ulteriormente il sistema di scambi multilaterale basandosi sui rispettivi diritti e obblighi derivanti dall’Accordo di Marrakech che istituisce l’Organizzazione mondiale del commercio[^4] (di seguito denominato l’«Accordo OMC») e dagli altri accordi negoziati in base ad esso, e contribuendo in tal modo allo sviluppo armonioso e all’espansione del commercio mondiale;
 
 riaffermando il loro impegno a perseguire l’obiettivo dello sviluppo sostenibile e riconoscendo l’importanza di favorire la coerenza e la complementarietà tra le politiche commerciali, ambientali e del lavoro;
 
-richiamando i loro diritti e obblighi derivanti da accordi multilaterali sull’ambiente di cui sono firmatarie e il rispetto dei principi e dei diritti fondamentali dei lavoratori, inclusi i principi stabiliti nelle relative Convenzioni dell’Organizzazione internazionale del lavoro[^6] (di seguito denominata l’«OIL») di cui sono firmatarie;
+richiamando i loro diritti e obblighi derivanti da accordi multilaterali sull’ambiente di cui sono firmatarie e il rispetto dei principi e dei diritti fondamentali dei lavoratori, inclusi i principi stabiliti nelle relative Convenzioni dell’Organizzazione internazionale del lavoro[^5] (di seguito denominata l’«OIL») di cui sono firmatarie;
 
 con l’obiettivo di creare nuovi impieghi e di migliorare il livello di vita, nonché un alto livello di protezione della salute e della sicurezza e di tutela ambientale;
 
@@ -75,7 +75,7 @@ hanno convenuto, al fine di conseguire gli obiettivi sopraelencati, di concluder
 
 Il presente Accordo, che si fonda su relazioni commerciali tra economie di mercato e sul rispetto dei principi democratici e dei diritti umani, si prefigge di:
 
-- (a) liberalizzare gli scambi di merci, conformemente all’articolo XXIV dell’Accordo generale sulle tariffe doganali e il commercio[^7] (in seguito denominato «GATT 1994»);
+- (a) liberalizzare gli scambi di merci, conformemente all’articolo XXIV dell’Accordo generale sulle tariffe doganali e il commercio[^6] (in seguito denominato «GATT 1994»);
 - (b) aumentare reciprocamente le possibilità d’investimento tra le Parti e sviluppare gradualmente un contesto favorevole all’incremento degli scambi di servizi;
 - (c) prevedere condizioni di concorrenza leale negli scambi tra le Parti e garantire una protezione adeguata ed efficace dei diritti di proprietà intellettuale;
 - (d) ottenere una maggiore liberalizzazione, su base reciproca, dei mercati degli appalti pubblici delle Parti;
@@ -86,7 +86,7 @@ Il presente Accordo, che si fonda su relazioni commerciali tra economie di merca
 
 <sup>1.</sup> Il presente Accordo si applica alle relazioni commerciali tra ciascuno degli Stati dell’AELS, da una parte, e il Montenegro, dall’altra, ma non alle relazioni commerciali tra i singoli Stati dell’AELS, salvo altrimenti disposto dal presente Accordo.
 
-<sup>2.</sup> In virtù dell’unione doganale stabilita dal Trattato del 29 marzo 1923[^8] tra la Confederazione Svizzera e il Principato del Liechtenstein, la Svizzera rappresenta il Principato del Liechtenstein nelle questioni disciplinate dal suddetto Trattato.
+<sup>2.</sup> In virtù dell’unione doganale stabilita dal Trattato del 29 marzo 1923[^7] tra la Confederazione Svizzera e il Principato del Liechtenstein, la Svizzera rappresenta il Principato del Liechtenstein nelle questioni disciplinate dal suddetto Trattato.
 
 ###### Art. 3 Rapporto con altri accordi internazionali
 
@@ -100,10 +100,10 @@ Il presente Accordo, che si fonda su relazioni commerciali tra economie di merca
 
 <sup>1.</sup>
 
-Salvo altrimenti disposto nell’articolo 8, il presente accordo si applica:
+Salvo altrimenti disposto dall’allegato VIII, il presente Accordo si applica:
 
-- (a) al territorio terrestre, alle acque interne e alle acque territoriali di ciascuna Parte nonché allo spazio aereo che sovrasta il suo territorio, conformemente al diritto internazionale; e
-- (b) al di là delle acque territoriali, per quanto riguarda le misure prese da una Parte nell’esercizio della sua sovranità o della sua giurisdizione, conformemente al diritto internazionale.
+- (a) al territorio terrestre, alle acque nazionali e alle acque territoriali di ciascuna Parte nonché allo spazio aereo che sovrasta il suo territorio, conformemente al diritto internazionale; e
+- (b) al di là delle acque territoriali, per quanto riguarda le misure prese da una Parte nell’esercizio della sua sovranità o della sua giurisdizione, conformemente al diritto internazionale.[^8]
 
 <sup>2.</sup> Il presente Accordo non si applica al territorio norvegese delle isole Svalbard, fatta eccezione per gli scambi di merci.
 
@@ -131,13 +131,9 @@ Il presente capitolo si applica ai seguenti prodotti:
 
 <sup>2.</sup> Ciascuno Stato dell’AELS e il Montenegro hanno concluso un accordo bilaterale sul commercio di prodotti agricoli. Tali accordi costituiscono una parte degli strumenti con cui si istituisce una zona di libero scambio tra gli Stati dell’AELS e il Montenegro.
 
-###### Art. 8 Regole diorigine e cooperazione amministrativa
+###### Art. 8[^10] Regole di origine e cooperazione amministrativa
 
-<sup>1.</sup> I diritti e gli obblighi delle Parti in relazione alle regole d’origine e alla cooperazione amministrativa tra le autorità doganali delle Parti sono disciplinati dalla Convenzione regionale unica sulle norme d’origine preferenziali per l’area paneuromediterranea[^10] (di seguito denominata «Convenzione»), salvo altrimenti disposto nel paragrafo 2 e senza pregiudicare l’articolo 15.
-
-<sup>2.</sup> Per i prodotti agricoli trasformati di cui all’allegato II, si applica, *mutatis muta**n**dis*, l’articolo 3 dell’appendice I alla Convenzione, consentendo unicamente il cumulo bilaterale tra le Parti.
-
-<sup>3.</sup> Se una Parte intendesse recedere dalla Convenzione, le Parti avviano immediatamente dei negoziati in merito a nuove regole in materia d’origine applicabili al presente Accordo. Fino all’entrata in vigore di tali regole, si applicano, *mutatis mutandis*, le regole d’origine contenute nella Convenzione, consentendo unicamente il cumulo bilaterale tra le Parti.
+Le disposizioni relative alle regole d’origine e ai metodi di cooperazione amministrativa sono enunciate nell’allegato VIII.
 
 ###### Art. 9 Dazi doganali
 
@@ -610,42 +606,43 @@ Campo d’applicazione il 25 settembre 2012
 | Annex V | Referred to in Article 15 – Mandate of the Sub-Committee on Rules of Origin, Customs Procedures and Trade Facilitation |  |
 | Annex VI | Referred to in Article 23 – Protection of Intellectual Property |  |
 | Annex VII | Transitional Arrangement |  |
+| Annex VIII | Concept of "Originating Products" and Methods of Administrative Cooperation |  |
 
-[^1]: Traduzione dal testo originale inglese.
-[^2]: Gli all. all’Acc. possono essere ottenuti presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni federali, 3003 Berna. Sono inoltre disponibili in Internet sul sito del Segretariato dell’AELS: www.efta.int/free-trade/free-trade-agreements.aspx
-[^3]: Art. 1 cpv. 1 lett. a del DF del 7 mar. 2012 (RU 2012 4389).
-[^4]: RS 0.120
-[^5]: RS 0.632.20
-[^6]: RS 0.82
-[^7]: RS 0.632.20, all. 1A.1
-[^8]: RS 0.631.112.514
+[^1]: Gli all. all’Acc. possono essere ottenuti presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni federali, 3003 Berna. Sono inoltre disponibili in Internet sul sito del Segretariato dell’AELS: www.efta.int/free-trade/free-trade-agreements.aspx
+[^2]: Art. 1 cpv. 1 lett. a del DF del 7 mar. 2012 (RU 2012 4389).
+[^3]: RS 0.120
+[^4]: RS 0.632.20
+[^5]: RS 0.82
+[^6]: RS 0.632.20, Allegato A.1
+[^7]: RS 0.631.112.514
+[^8]: Nuovo testo giusta il Prot. del 14 lug. 2021, approvato dall’AF il 18 mar. 2021, in vigore per la Svizzera dal 1° apr. 2022 (RU 2022 250; 2021 644 art. 1 cpv. 2 lett. b n. 11; FF 2021 344).
 [^9]: RS 0.632.11
-[^10]: RS 0.946.31. L’all. VII del presente Acc. precisa che le Parti si impegnano ad applicare pari le disposizioni della Conv. se quest’ultima non dovesse ancora essere in vigore per una Parte in occasione dell’entrata in vigore dell’Acc. di libero scambio.
-[^11]: RS 0.632.20, All. 1A.1
-[^12]: RS 0.632.20, All. 1A.1
-[^13]: RS 0.632.20, All. 1A.1
-[^14]: RS 0.632.20, All. 1A.4
-[^15]: RS 0.632.20, All. 1A.6
-[^16]: RS 0.632.20, All. 1A.1
-[^17]: RS 0.632.20, All. 1A.1.b
-[^18]: RS 0.632.20, All. 1A.1
-[^19]: RS 0.632.20, All. 1A.13
-[^20]: RS 0.632.20, All. 1A.1
-[^21]: RS 0.632.20, All. 1A.8
-[^22]: RS 0.632.20, All. 1A.1
-[^23]: RS 0.632.20, All. 1A.14
-[^24]: RS 0.632.20, All. 1A.14
+[^10]: Nuovo testo giusta il Prot. del 14 lug. 2021, approvato dall’AF il 18 mar. 2021, in vigore per la Svizzera dal 1° apr. 2022 (RU 2022 250; 2021 644 art. 1 cpv. 2 lett. b n. 11; FF 2021 344).
+[^11]: RS 0.632.20, Allegato 1A.1
+[^12]: RS 0.632.20, Allegato 1A.1
+[^13]: RS 0.632.20, Allegato 1A.1
+[^14]: RS 0.632.20, Allegato 1A.4
+[^15]: RS 0.632.20, Allegato 1A.6
+[^16]: RS 0.632.20, Allegato 1A.1
+[^17]: RS 0.632.20, Allegato 1A.1.B
+[^18]: RS 0.632.20, Allegato 1A.1
+[^19]: RS 0.632.20, Allegato 1A.13
+[^20]: RS 0.632.20, Allegato 1A.1
+[^21]: RS 0.632.20, Allegato 1A.8
+[^22]: RS 0.632.20, Allegato 1A.1
+[^23]: RS 0.632.20, Allegato 1A.14
+[^24]: RS 0.632.20, Allegato 1A.14
 [^25]: Trattamento della nazione più favorita
-[^26]: RS 0.632.20, All. 1A.1
-[^27]: RS 0.632.20, All. 1C
-[^28]: RS 0.632.20, All. 1.B
-[^29]: RS 0.632.20, All. 1A.1
-[^30]: RS 0.632.20, All. 1.B
+[^26]: RS 0.632.20, Allegato 1A.1
+[^27]: RS 0.632.20, Allegato 1C
+[^28]: RS 0.632.20, Allegato 1B
+[^29]: RS 0.632.20, Allegato 1A.1
+[^30]: RS 0.632.20, Allegato 1B
 [^31]: RS 0.979.1
-[^32]: RS 0.632.20, All. 1.B
+[^32]: RS 0.632.20, Allegato 1B
 [^33]: Nel presente capitolo il riferimento al lavoro include le questioni attinenti all’Agenda per il lavoro dignitoso adottata dall’Organizzazione internazionale del lavoro.
 [^34]: RS 0.820.1
 [^35]: Nel presente capitolo, i termini «Parte», «Parte alla controversia», «Parte attrice» e «Parte oggetto del reclamo» possono denotare una o più Parti.
 [^36]: RS 0.193.212
 [^37]: RS 0.632.31
-[^38]: Questi all. solo in inglese e possono essere consultati sul sito Internet dell’AELS, all’indirizzo seguente: www.efta.int/free-trade/free-trade-agreements/Montenegro
+[^38]: Questi all. solo in inglese e possono essere consultati sul sito Internet dell’AELS, all’indirizzo seguente: www.efta.int Global Trade relations > Free Trade Agreements > Montenegro
