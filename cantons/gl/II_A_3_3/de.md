@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2259/show_as_json"
+version: "2022-04-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2291/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.01.2022)
+Vom 21.03.2006 (Stand 01.04.2022)
 
 Der Regierungsrat,
 
@@ -585,14 +585,14 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 
 - a. Departementssekretariat
   -  Beschwerdewesen
-  -  Stiftungsaufsicht
+  -  …
   -  Gemeindefragen
   -  Entschädigungsbehörde Opferhilfegesetz
-  -  Schlichtungsbehörde für Mietverhältnisse (administrativ zugewiesen)
+  -  …
   -  Einigungsstelle (administrativ zugewiesen)
 - b. Hauptabteilung Wirtschaft und Arbeit
   -  Kontaktstelle für Wirtschaft
-  -  Handelsregister
+  -  Handelsregister mit Stiftungsaufsicht
   -  Kantonale Zentralstelle für wirtschaftliche Landesversorgung
   -  Abteilung Arbeit
   -  Kantonale Amtsstelle Arbeit
@@ -762,6 +762,9 @@ SBE IX/6 318
 | 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 2.1. | eingefügt | SBE 2021 33 |
 | 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 2.2. | eingefügt | SBE 2021 33 |
 | 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 3. | eingefügt | SBE 2021 33 |
+| 15.03.2022 | 01.04.2022 | Art. A2-5 Abs. 1, a., 0.2. | aufgehoben | SBE 2022 11 |
+| 15.03.2022 | 01.04.2022 | Art. A2-5 Abs. 1, a., 0.5. | aufgehoben | SBE 2022 11 |
+| 15.03.2022 | 01.04.2022 | Art. A2-5 Abs. 1, b., 0.2. | geändert | SBE 2022 11 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -830,6 +833,9 @@ SBE IX/6 318
 | Art. A2-4 Abs. 1, c., 2.3. | 11.03.2014 | 01.04.2014 | eingefügt | SBE 2014 08 |
 | Art. A2-5 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
 | Art. A2-5 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
+| Art. A2-5 Abs. 1, a., 0.2. | 15.03.2022 | 01.04.2022 | aufgehoben | SBE 2022 11 |
+| Art. A2-5 Abs. 1, a., 0.5. | 15.03.2022 | 01.04.2022 | aufgehoben | SBE 2022 11 |
+| Art. A2-5 Abs. 1, b., 0.2. | 15.03.2022 | 01.04.2022 | geändert | SBE 2022 11 |
 | Art. A2-5 Abs. 1, b., 3.2. | 16.12.2014 | 01.01.2015 | geändert | SBE 2014 69 |
 | Art. A2-5 Abs. 1, b., 3.3. | 16.12.2014 | 01.01.2015 | aufgehoben | SBE 2014 69 |
 | Art. A2-5 Abs. 1, b., 3.4. | 16.12.2014 | 01.01.2015 | aufgehoben | SBE 2014 69 |
