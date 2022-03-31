@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "841.11"
 title: "Vollzugsverordnung zum kantonalen Jagdgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/841.11/versions/805/show_as_json"
+version: "2022-04-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/841.11/versions/998/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12141"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum kantonalen Jagdgesetz
 
 (Kantonale Jagdverordnung, kJSV)
 
-vom 02.06.2008 (Stand 01.01.2020)
+vom 02.06.2008 (Stand 01.04.2022)
 
 Der Regierungsrat von Nidwalden,
 
@@ -88,16 +88,13 @@ beschliesst:
 
 ###### § 7 Jagdpatent
 
-<sup>1</sup> Gesuche um Erteilung eines Jagdpatentes sind für alle Jagdarten auf amtlichem Formular bis spätestens 31. Juli beim Amt einzureichen.
+<sup>1</sup> Gesuche um Erteilung eines Jagdpatentes sind für alle Jagdarten auf amtlichem Formular bis spätestens 31. Juli beim Amt einzureichen. Das Jagdpatent wird nicht erteilt, wenn die Frist nicht eingehalten wird. \*
 
-<sup>2</sup> Das Gesuch um Erteilung eines Jagdpatentes gilt nur dann als fristgerecht eingereicht, wenn auch die Patentabgaben einbezahlt worden sind.
+<sup>2</sup> Die Patentabgaben sind spätestens bis 14. August einzubezahlen. Massgebend ist der Zahlungseingang beim Kanton. Das Jagdpatent erlangt nur bei rechtzeitiger Bezahlung der Patentabgaben Gültigkeit. \*
 
-<sup>3</sup> Hat die Gesuchstellerin oder der Gesuchsteller die Frist unverschuldet versäumt, wird das Patent erteilt, sofern sie oder er:
+<sup>3</sup> Hat die gesuchstellende Person eine Frist unverschuldet versäumt, kann sie die versäumte Handlung binnen 10 Tagen nach dem Wegfall des Hindernisses, spätestens aber 10 Tage vor dem Beginn der betreffenden Jagdart nachholen und gleichzeitig den Nachweis der unverschuldeten Säumnis sowie der Bezahlung der Verwaltungsgebühr erbringen. \*
 
-- 1. das Gesuch binnen 10 Tagen nach dem Wegfall des Hindernisses, spätestens aber 10 Tage vor dem Beginn der betreffenden Jagdart einreicht; und gleichzeitig
-- 2. \* den Nachweis der unverschuldeten Säumnis, der Erfüllung der persönlichen Voraussetzungen sowie der Bezahlung der Patentabgabe und der Verwaltungsgebühr erbringt.
-
-<sup>4</sup> Wird das Gesuch nicht fristgerecht eingereicht, wird kein Patent erteilt.
+<sup>4</sup> … \*
 
 ###### § 8 Jagdpatent für ausserkantonale Jägerinnen und Jäger
 
@@ -761,13 +758,25 @@ A 2008, 1141
 | 20.08.2013 | 01.09.2013 | § 54 Abs. 1, 19. | eingefügt | A 2013, 1380 |
 | 12.12.2017 | 01.03.2018 | § 7 Abs. 3, 2. | geändert | A 2018, 16 |
 | 17.12.2019 | 01.01.2020 | § A1-1 Abs. 1, Tabelle, "1" | aufgehoben | A 2020, 12 |
+| 08.02.2022 | 01.04.2022 | § 7 Abs. 1 | geändert | 2022-007 |
+| 08.02.2022 | 01.04.2022 | § 7 Abs. 2 | geändert | 2022-007 |
+| 08.02.2022 | 01.04.2022 | § 7 Abs. 3 | geändert | 2022-007 |
+| 08.02.2022 | 01.04.2022 | § 7 Abs. 3, 1. | aufgehoben | 2022-007 |
+| 08.02.2022 | 01.04.2022 | § 7 Abs. 3, 2. | aufgehoben | 2022-007 |
+| 08.02.2022 | 01.04.2022 | § 7 Abs. 4 | aufgehoben | 2022-007 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.06.2008 | 15.06.2008 | Erstfassung | A 2008, 1141 |
+| § 7 Abs. 1 | 08.02.2022 | 01.04.2022 | geändert | 2022-007 |
+| § 7 Abs. 2 | 08.02.2022 | 01.04.2022 | geändert | 2022-007 |
+| § 7 Abs. 3 | 08.02.2022 | 01.04.2022 | geändert | 2022-007 |
+| § 7 Abs. 3, 1. | 08.02.2022 | 01.04.2022 | aufgehoben | 2022-007 |
 | § 7 Abs. 3, 2. | 12.12.2017 | 01.03.2018 | geändert | A 2018, 16 |
+| § 7 Abs. 3, 2. | 08.02.2022 | 01.04.2022 | aufgehoben | 2022-007 |
+| § 7 Abs. 4 | 08.02.2022 | 01.04.2022 | aufgehoben | 2022-007 |
 | § 11 Abs. 4 | 20.08.2013 | 01.09.2013 | geändert | A 2013, 1380 |
 | § 14 Abs. 1 | 20.08.2013 | 01.09.2013 | geändert | A 2013, 1380 |
 | § 16 Abs. 1, 5. | 07.07.2009 | 07.07.2009 | geändert | A 2009, 1293, 1330 |
