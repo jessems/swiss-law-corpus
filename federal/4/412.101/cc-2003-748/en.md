@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinance of 19 November 2003 on Vocational and Professional Education and Training (Vocational and Professional Education and Training Ordinance, VPETO)"
 short: "VPETO"
 lang: "en"
-version: "2021-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20210208/en/xml/fedlex-data-admin-ch-eli-cc-2003-748-20210208-en-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20220401/en/xml/fedlex-data-admin-ch-eli-cc-2003-748-20220401-en-xml-8.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Vocational and Professional Education and Training
 
 (Vocational and Professional Education and Training Ordinance, VPETO)
 
-of 19 November 2003 (Status as of 8 February 2021)
+of 19 November 2003 (Status as of 1 April 2022)
 
 The Swiss Federal Council,
 
@@ -680,7 +680,7 @@ Federal subsidies shall be granted as follows:
 
 <sup>1</sup> Federal subsidies for specific activities that serve the public interest in accordance with Article 55 VPETA shall cover no more than 60 per cent of the total corresponding expenditure. In justifiable cases, this threshold may be extended to a maximum of 80 per cent.
 
-<sup>1bis</sup> Specific activities that serve the public interest also include measures and projects related to international VPET cooperation that serve to improve the Swiss VPET system.[^27]
+<sup>1bis</sup> …[^27]
 
 <sup>2</sup>
 
@@ -1077,7 +1077,7 @@ II
 
 The following ordinances are amended as follows:
 
-... [^67]
+...[^67]
 
 [^1]: SR 412.10
 [^2]: The name of this administrative unit was amended in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013. The amendment has been made throughout the text.
@@ -1105,7 +1105,7 @@ The following ordinances are amended as follows:
 [^24]: Repealed by No I 1 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and Division of Tasks between the Confederation and Cantons, with effect from 1 Jan. 2008 (AS 2007 5823).
 [^25]: Amended by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
 [^26]: Amended by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
-[^27]: Inserted by No I of the O of 25 Sept. 2015, in force since 1 Jan. 2016 (AS 2015 3807).
+[^27]: Inserted by No I of the O of 25 Sept. 2015 (AS 2015 3807). Repealed by Art. 36 of the O of 23 Feb. 2022 on International Cooperation and Mobility in Education, with effect from 1 April 2022 (AS 2022 165).
 [^28]: Inserted by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
 [^29]: Amended by No I of the O of 14 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 6473).
 [^30]: Inserted by No I of the O of 14 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 6473).
@@ -1135,11 +1135,11 @@ The following ordinances are amended as follows:
 [^54]: Inserted by Annex No 2 of the SERI Ordinance of 16 June 2006, in force since 1 Aug. 2006 (AS 2006 2639).
 [^55]: SR 412.109.3
 [^56]: The correction of 8 Feb. 2021 relates to the French text only (AS 2021 74).
-[^57]: [AS 1979 1687, 1985 660 No I 21, 1987 600 Art. 17 No 3, 1991 857 Annex No 4, 1992 288 Annex No 17 2521 Art. 55 No 1, 1996 2588 Art. 25 para. 2 and Annex No 1, 1998 1822 Art. 2, 1999 2374 No I 2, 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
-[^58]: [AS 1979 1687, 1985 660 No I 21, 1987 600 Art. 17 No 3, 1991 857 Annex No 4, 1992 288 Annex No 17 2521 Art. 55 No 1, 1996 2588 Art. 25 para. 2 and Annex No 1, 1998 1822 Art. 2, 1999 2374 No I 2, 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
+[^57]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
+[^58]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
 [^59]: Repealed by Annex No 1 of the O of 14 Dec. 2018, with effect from 1 Feb. 2019 (AS 2019 155).
 [^60]: Inserted by Art. 82 No 3 of the Sport Promotion Ordinance of 23 May 2012, in force since 1 Oct. 2012 (AS 2012 3967).
-[^61]: [AS 1979 1687, 1985 660 No I 21, 1987 600 Art. 17 No 3, 1991 857 Annex No 4, 1992 288 Annex No 17 2521 Art. 55 No 1, 1996 2588 Art. 25 para. 2 and Annex No 1, 1998 1822 Art. 2, 1999 2374 No I 2, 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
+[^61]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
 [^62]: SR 910.1
 [^63]: SR 921.0
 [^64]: [AS 1992 1973. AS 2003 4557 Annex I 2]
