@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2021-07-23"
-source: "https://bl.clex.ch/api/de/texts_of_law/131/versions/3067/show_as_json"
+version: "2022-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/131/versions/3296/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3217"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Geschäftsführung des Landrats
 
 (Landratsgesetz)
 
-Vom 21.11.1994 (Stand 23.07.2021)
+Vom 21.11.1994 (Stand 01.04.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -233,7 +233,7 @@ beschliesst[^2]:
 
 <sup>1</sup> Die Kommissionen können ferner:
 
-- a. \* die Mitglieder des Kantonsgerichts, den Ombudsman sowie die oder den Datenschutzbeauftragte/n zu ihren Sitzungen einladen;
+- a. \* die Mitglieder des Kantonsgerichts, die Ombudsperson sowie die oder den Datenschutzbeauftragte/n zu ihren Sitzungen einladen;
 - b. unter Mitteilung an den Direktionsvorsteher oder die Direktionsvorsteherin weitere Mitarbeiter und Mitarbeiterinnen aus der Verwaltung zu ihren Sitzungen einladen;
 - c. \* unter Mitteilung an das Präsidium des Kantonsgerichts weitere Mitarbeiterinnen und Mitarbeiter der Gerichte zu ihren Sitzungen einladen.
 
@@ -444,7 +444,7 @@ beschliesst[^2]:
 
 ###### § 46 Jahresberichte \*
 
-<sup>1</sup> Der Regierungsrat, die Gerichte und der Ombudsman berichten dem Landrat jährlich über ihre Tätigkeit. \*
+<sup>1</sup> Der Regierungsrat, die Gerichte und die Ombudsperson berichten dem Landrat jährlich über ihre Tätigkeit. \*
 
 <sup>2</sup> Der Landrat genehmigt die Jahresberichte. \*
 
@@ -475,7 +475,7 @@ beschliesst[^2]:
 
 <sup>3</sup> Die Kommission oder die Geschäftsleitung kann Petitionen mit offensichtlich abwegigem Inhalt abschliessend beantworten. \*
 
-<sup>4</sup> Die Kommission oder die Geschäftsleitung kann bestimmte Petitionen unter Benachrichtigung des Petenten oder der Petentin unmittelbar dem Ombudsman unterbreiten. \*
+<sup>4</sup> Die Kommission oder die Geschäftsleitung kann bestimmte Petitionen unter Benachrichtigung des Petenten oder der Petentin unmittelbar der Ombudsperson unterbreiten. \*
 
 <sup>5</sup> Die Kommission oder die Geschäftsleitung gibt dem Landrat von Fällen gemäss Abs. 1, 3 und 4 Kenntnis. \*
 
@@ -532,13 +532,15 @@ beschliesst[^2]:
 
 <sup>3</sup> Die Gerichtspräsidien haben beratende Stimme und das Recht, Anträge zu stellen. \*
 
-###### § 54a \* Teilnahme von Ombudsman, Finanzkontrolle und Aufsichtsstelle Datenschutz
+###### § 54a \* Teilnahme der Ombudsperson, Finanzkontrolle und Aufsichtsstelle Datenschutz \*
 
-<sup>1</sup> Der Ombudsman, die Leitung der Finanzkontrolle und die Leitung der Aufsichtsstelle Datenschutz können an den Sitzungen des Landrats zum Aufgaben- und Finanzplan und zur Jahresrechnung teilnehmen. Sie haben beratende Stimme.
+<sup>1</sup> Die Ombudsperson, die Leitung der Finanzkontrolle und die Leitung der Aufsichtsstelle Datenschutz können an den Sitzungen des Landrats zum Aufgaben- und Finanzplan und zur Jahresrechnung teilnehmen. Sie haben beratende Stimme.
 
-<sup>2</sup> Der Ombudsman kann an den Sitzungen des Landrats zum Jahresbericht des Ombudsman teilnehmen.
+\*
 
-<sup>3</sup> Die Geschäftsleitung kann den Ombudsman, die Leitung der Finanzkontrolle und die Leitung der Aufsichtsstelle Datenschutz zur Sitzungsteilnahme verpflichten.
+<sup>2</sup> Die Ombudsperson kann an den Sitzungen des Landrats zu ihrem Jahresbericht teilnehmen. \*
+
+<sup>3</sup> Die Geschäftsleitung des Landrats kann die Ombudsperson, die Leitung der Finanzkontrolle und die Leitung der Aufsichtsstelle Datenschutz zur Sitzungsteilnahme verpflichten. \*
 
 ###### § 55 Öffentlichkeit
 
@@ -635,14 +637,14 @@ beschliesst[^2]:
 
 <sup>1</sup> Der Geschäftsprüfungskommission obliegen folgende Aufgaben:
 
-- a. \* Sie kontrolliert die kantonale Verwaltung, die Gerichte unter Vorbehalt der Rechtsprechung, die selbständigen kantonalen und interkantonalen Verwaltungsbetriebe sowie den Ombudsman und die Aufsichtsstelle Datenschutz im Rahmen der parlamentarischen Oberaufsicht.
-- b. \* Sie prüft die Jahresberichte des Regierungsrats, der Gerichte und des Ombudsman.
+- a. \* Sie kontrolliert die kantonale Verwaltung, die Gerichte unter Vorbehalt der Rechtsprechung, die selbständigen kantonalen und interkantonalen Verwaltungsbetriebe sowie die Ombudsperson und die Aufsichtsstelle Datenschutz im Rahmen der parlamentarischen Oberaufsicht;
+- b. \* sie prüft die Jahresberichte des Regierungsrats, der Gerichte und der Ombudsperson;
 - c. Sie führt Untersuchungen durch und berichtet dem Landrat über ihre Feststellungen.
 - d. Sie übt, in Absprache und Zusammenarbeit mit den ständigen Kommissionen, die Oberaufsicht über die Wirkungskontrolle im Bereich der kantonalen Gesetzgebung aus.
 
 <sup>2</sup> Der Landrat kann der Geschäftsprüfungskommission weitere Aufgaben übertragen.
 
-<sup>3</sup> Die Geschäftsprüfungskommission kann vom Regierungsrat, vom Kantonsgericht, vom Ombudsman und von der Aufsichtsstelle Datenschutz besondere Berichte anfordern. \*
+<sup>3</sup> Die Geschäftsprüfungskommission kann vom Regierungsrat, vom Kantonsgericht, von der Ombudsperson und von der Aufsichtsstelle Datenschutz besondere Berichte anfordern. \*
 
 <sup>4</sup> Die Geschäftsprüfungskommission kann jederzeit von allen Behörden und Amtsstellen Auskünfte und Einsicht in die Akten verlangen.
 
@@ -703,14 +705,14 @@ beschliesst[^2]:
 <sup>2</sup> Die PUK kann:
 
 - a. mündliche oder schriftliche Auskünfte von den Behörden, den Behördemitgliedern, den Mitarbeitern und Mitarbeiterinnen der kantonalen Verwaltung und der Gerichte sowie von Privatpersonen einholen;
-- b. \* vom Regierungsrat, vom Kantonsgericht, vom Ombudsman sowie von der Aufsichtsstelle Datenschutz die Herausgabe sämtlicher Akten verlangen;
+- b. \* vom Regierungsrat, vom Kantonsgericht, von der Ombudsperson und von der Aufsichtsstelle Datenschutz die Herausgabe sämtlicher Akten verlangen;
 - c. Zeugen und Zeuginnen einvernehmen;
 - d. Sachverständige beiziehen;
 - e. Augenscheine durchführen.
 
 <sup>3</sup> Die befragten Personen sind verpflichtet, der PUK über Wahrnehmungen, die sie kraft ihres Amts oder in Ausübung ihres Dienstes gemacht haben, vollständig Auskunft zu erteilen und ihr alle Akten zu nennen, die den Gegenstand der Untersuchung betreffen.
 
-###### § 65 Die Stellung der unmittelbar betroffenen Personen, des Regierungsrats, des Kantonsgerichts, des Ombudsman sowie der oder des Datenschutzbeauftragten \*
+###### § 65 Die Stellung der unmittelbar betroffenen Personen, des Regierungsrats, des Kantonsgerichts, der Ombudsperson und der Aufsichtsstelle Datenschutz \*
 
 <sup>1</sup> Die unmittelbar betroffenen Personen haben das Recht, den Befragungen beizuwohnen, Ergänzungsfragen zu stellen sowie in die Akten der PUK Einsicht zu nehmen und weitere Abklärungen zu verlangen.
 
@@ -718,7 +720,7 @@ beschliesst[^2]:
 
 - a. \* den Mitgliedern des Regierungsrats zu, sofern es um Vorkommnisse innerhalb der kantonalen Verwaltung geht;
 - b. \* den Präsidien des Kantonsgerichts zu, sofern es um Vorkommnisse innerhalb jener Bereiche der Justizverwaltung geht, die ihrer Aufsicht zugeordnet sind;
-- c. \* dem Ombudsman zu, sofern es um Vorkommnisse innerhalb seines Sekretariats geht;
+- c. \* der Ombudsperson zu, sofern es um Vorkommnisse innerhalb der Ombudsstelle geht;
 - d. \* der oder dem Datenschutzbeauftragten zu, sofern es um Vorkommnisse innerhalb der Aufsichtsstelle geht.
 
 <sup>3</sup> Die PUK kann die Anwesenheit bei Befragungen und die Akteneinsicht insoweit verweigern, als es zur Durchführung der Untersuchung sowie zur Wahrung überwiegender öffentlicher oder privater Interessen unerlässlich ist.
@@ -782,7 +784,7 @@ GS 32.58
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9698)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12424)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -937,6 +939,20 @@ GS 32.58
 | 20.05.2021 | 23.07.2021 | § 50 Abs. 2 | eingefügt | GS 2021.067 |
 | 20.05.2021 | 23.07.2021 | § 57a | eingefügt | GS 2021.067 |
 | 20.05.2021 | 23.07.2021 | Anhang 1 | Inhalt geändert | GS 2021.067 |
+| 13.01.2022 | 01.04.2022 | § 20 Abs. 1, Bst. a. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 46 Abs. 1 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 48 Abs. 4 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 54a | Titel geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 54a Abs. 1 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 54a Abs. 2 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 54a Abs. 3 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 61 Abs. 1, Bst. a. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 61 Abs. 1, Bst. b. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 61 Abs. 3 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 64 Abs. 2, Bst. b. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 65 | Titel geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 65 Abs. 2, Bst. c. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.043 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -978,6 +994,7 @@ GS 32.58
 | § 17 Abs. 5, Bst. g. | 28.09.2017 | 01.01.2018 | eingefügt | GS 2017.083 |
 | § 19 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 20 Abs. 1, Bst. a. | 10.02.2011 | 01.01.2013 | geändert | wg. GS 37.1165 |
+| § 20 Abs. 1, Bst. a. | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
 | § 20 Abs. 1, Bst. c. | 22.02.2001 | 01.04.2002 | geändert | GS 34.181 |
 | § 21 Abs. 2 | 22.02.2001 | 01.04.2002 | geändert | GS 34.181 |
 | § 21 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
@@ -1017,6 +1034,7 @@ GS 32.58
 | § 45 | 01.06.2017 | 01.01.2018 | aufgehoben | GS 2017.063 |
 | § 46 | 01.06.2017 | 01.01.2018 | Titel geändert | GS 2017.063 |
 | § 46 Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
+| § 46 Abs. 1 | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
 | § 46 Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
 | § 46 Abs. 3 | 28.10.2010 | 01.07.2011 | eingefügt | GS 37.382 |
 | § 46 Abs. 3 | 01.06.2017 | 01.01.2018 | aufgehoben | GS 2017.063 |
@@ -1032,6 +1050,7 @@ GS 32.58
 | § 48 Abs. 2, Bst. b. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 48 Abs. 3 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 48 Abs. 4 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 48 Abs. 4 | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
 | § 48 Abs. 5 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 49 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 50 Abs. 2 | 20.05.2021 | 23.07.2021 | eingefügt | GS 2021.067 |
@@ -1048,6 +1067,10 @@ GS 32.58
 | § 54 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 54 Abs. 3 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 54a | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.063 |
+| § 54a | 13.01.2022 | 01.04.2022 | Titel geändert | GS 2022.043 |
+| § 54a Abs. 1 | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
+| § 54a Abs. 2 | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
+| § 54a Abs. 3 | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
 | § 55 Abs. 4 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 56 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 57a | 20.05.2021 | 23.07.2021 | eingefügt | GS 2021.067 |
@@ -1059,10 +1082,13 @@ GS 32.58
 | § 60 Abs. 1, Bst. a<sup>bis</sup>. | 10.04.2014 | 01.07.2015 | eingefügt | GS 2014.099 |
 | Titel 7.2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 61 Abs. 1, Bst. a. | 10.02.2011 | 01.01.2013 | geändert | wg. GS 37.1165 |
+| § 61 Abs. 1, Bst. a. | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
 | § 61 Abs. 1, Bst. b. | 28.10.2010 | 01.07.2011 | geändert | GS 37.382 |
 | § 61 Abs. 1, Bst. b. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 61 Abs. 1, Bst. b. | 15.06.2017 | 01.01.2018 | geändert | GS 2017.077 |
+| § 61 Abs. 1, Bst. b. | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
 | § 61 Abs. 3 | 10.02.2011 | 01.01.2013 | geändert | wg. GS 37.1165 |
+| § 61 Abs. 3 | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
 | § 61a | 10.04.2014 | 01.07.2015 | eingefügt | GS 2014.099 |
 | § 62 Abs. 1, Bst. a. | 28.10.2010 | 01.07.2011 | geändert | GS 37.382 |
 | § 62 Abs. 1, Bst. a. | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
@@ -1074,11 +1100,14 @@ GS 32.58
 | § 62 Abs. 2, Bst. c. | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
 | § 64 Abs. 1 | 22.02.2001 | 01.04.2002 | geändert | GS 34.181 |
 | § 64 Abs. 2, Bst. b. | 10.02.2011 | 01.01.2013 | geändert | GS 37.1165 |
+| § 64 Abs. 2, Bst. b. | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
 | § 65 | 10.02.2011 | 01.01.2013 | Titel geändert | wg. GS 37.1165 |
+| § 65 | 13.01.2022 | 01.04.2022 | Titel geändert | GS 2022.043 |
 | § 65 Abs. 2, Bst. a. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 65 Abs. 2, Bst. b. | 22.02.2001 | 01.04.2002 | geändert | GS 34.181 |
 | § 65 Abs. 2, Bst. b. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 65 Abs. 2, Bst. c. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 65 Abs. 2, Bst. c. | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
 | § 65 Abs. 2, Bst. d. | 10.02.2011 | 01.01.2013 | eingefügt | wg. GS 37.1165 |
 | § 66 Abs. 1 | 12.03.2009 | 01.01.2011 | geändert | GS 37.95 |
 | § 67 | 12.03.2009 | 01.01.2011 | totalrevidiert | GS 37.95 |
@@ -1091,6 +1120,7 @@ GS 32.58
 | Anhang 1 | 28.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.083 |
 | Anhang 1 | 22.10.2020 | 01.01.2021 | Inhalt geändert | GS 2021.001 |
 | Anhang 1 | 20.05.2021 | 23.07.2021 | Inhalt geändert | GS 2021.067 |
+| Anhang 1 | 13.01.2022 | 01.04.2022 | Inhalt geändert | GS 2022.043 |
 
 [^1]: SGS 100
 [^2]: In der Volksabstimmung vom 12. März 1995 angenommen.
