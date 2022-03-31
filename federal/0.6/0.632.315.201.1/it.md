@@ -4,8 +4,8 @@ sr: "0.632.315.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/25"
 title: "Accordo del 19 giugno 2000 tra gli Stati dell'AELS e la Repubblica di Macedonia (con prot., prot. d'intesa e allegati)"
 lang: "it"
-version: "2010-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/25/20101130/it/xml/fedlex-data-admin-ch-eli-cc-2004-25-20101130-it-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/25/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2004-25-20220401-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -13,15 +13,15 @@ format: "akn"
 
 RU **2004** 365; FF **2001** 852
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo *<br>*tra gli Stati dell’AELS e la Repubblica di Macedonia
 
-Concluso a Zurigo il 19 giugno 2000 <br>Approvato dall’Assemblea federale il 14 marzo 2001<sup>[^2]</sup> <br>Ratificato con strumenti depositati dalla Svizzera il 7 giugno 2001 <br>Entrato in vigore per la Svizzera il 1° maggio 2002
+Concluso a Zurigo il 19 giugno 2000 <br>Approvato dall’Assemblea federale il 14 marzo 2001<sup>[^1]</sup> <br>Ratificato con strumenti depositati dalla Svizzera il 7 giugno 2001 <br>Entrato in vigore per la Svizzera il 1° maggio 2002
 
-(Stato 30 novembre 2010)
+(Stato 1° aprile 2022)
 
-Preambolo
+*Preambolo*
 
 La Repubblica d’Islanda, <br>il Principato del Liechtenstein, <br>il Regno di Norvegia, <br>la Confederazione Svizzera
 
@@ -39,11 +39,11 @@ ribadito l’impegno e l’intenzione degli Stati dell’AELS e della Macedonia 
 
 pienamente consapevoli di come sia importante applicare a tutti gli effetti le disposizioni e i principi del processo CSCE/OSCE, segnatamente dell’Atto finale di Helsinki e della Carta di Parigi per una nuova Europa, nonché l’Atto finale della Conferenza di Bonn sulla cooperazione economica in Europa,
 
-ribadita la loro adesione alla democrazia pluralista fondata sulla preminenza del diritto, sui diritti dell’uomo, compresi i diritti delle persone appartenenti a minoranze, e sulle libertà fondamentali e richiamati i principi delle Nazioni Unite[^3],
+ribadita la loro adesione alla democrazia pluralista fondata sulla preminenza del diritto, sui diritti dell’uomo, compresi i diritti delle persone appartenenti a minoranze, e sulle libertà fondamentali e richiamati i principi delle Nazioni Unite[^2],
 
 animati dal desiderio di istituire condizioni propizie allo sviluppo e alla diversificazione dei loro scambi commerciali nonché alla promozione della cooperazione commerciale e politico-economica nei settori di comune interesse, sulla base della parità dei diritti, del muto vantaggio, della non discriminazione e del diritto internazionale,
 
-richiamata l’appartenenza degli Stati dell’AELS all’Organizzazione mondiale del commercio (OMC) e gli impegni da essi assunti riguardo all’osservanza dei diritti e degli obblighi che risultano dall’Accordo che istituisce l’OMC firmato a Marrakech[^4], segnatamente i principi della nazione più favorita e del trattamento nazionale, e considerata l’intenzione della Macedonia di aderire all’OMC,
+richiamata l’appartenenza degli Stati dell’AELS all’Organizzazione mondiale del commercio (OMC) e gli impegni da essi assunti riguardo all’osservanza dei diritti e degli obblighi che risultano dall’Accordo che istituisce l’OMC firmato a Marrakech[^3], segnatamente i principi della nazione più favorita e del trattamento nazionale, e considerata l’intenzione della Macedonia di aderire all’OMC,
 
 risoluti a contribuire al consolidamento del sistema commerciale multilaterale e allo sviluppo delle loro relazioni nel settore del commercio, conformemente ai principi dell’OMC,
 
@@ -77,7 +77,7 @@ Il presente Accordo, che si fonda su relazioni commerciali fra economie di merca
 
 Il presente Accordo si applica:
 
-- a) ai prodotti considerati nei capitoli 25–97 del Sistema armonizzato di designazione e di codificazione delle merci[^5] (HS) esclusi i prodotti elencati nell’allegato I[^6];
+- a) ai prodotti considerati nei capitoli 25–97 del Sistema armonizzato di designazione e di codificazione delle merci[^4] (HS) esclusi i prodotti elencati nell’allegato I[^5];
 - b) ai prodotti che figurano nel Protocollo A, considerate le modalità particolari previste in tale protocollo;
 - c) al pesce e agli altri prodotti del mare elencati nell’allegato II;
 
@@ -115,7 +115,7 @@ Le disposizioni dell’articolo 4 (Dazi di importazione e gravami con effetto eq
 
 <sup>2.</sup> Al momento dell’entrata in vigore del presente Accordo, le Parti aboliscono, per i prodotti provenienti dagli Stati dell’AELS e dalla Macedonia, i dazi di esportazione e tutti i gravami con effetto equivalente.
 
-###### Art. 8 Restrizioni quantitative delle importazioni e delle esportazioni <br>e provvedimenti con effetto equivalente
+###### Art. 8 Restrizioni quantitative delle importazioni e delle esportazioni e provvedimenti con effetto equivalente
 
 <sup>1.</sup> Nessuna nuova restrizione quantitativa all’importazione o all’esportazione e nessun provvedimento con effetto equivalente devono ostacolare in futuro gli scambi tra gli Stati dell’AELS e la Macedonia.
 
@@ -149,7 +149,7 @@ Il presente Accordo non si oppone a divieti o restrizioni d’importazione, d’
 
 ###### Art. 13 Dazi e regolamenti interni
 
-<sup>1.</sup> Le Parti si impegnano ad applicare qualsiasi dazio interno, provvedimento o pratica fiscale conformemente all’articolo III dell’Accordo generale sulle tariffe doganali e sul commercio 1994[^7] (qui di seguito: GATT 1994) e agli altri accordi pertinenti dell’OMC.
+<sup>1.</sup> Le Parti si impegnano ad applicare qualsiasi dazio interno, provvedimento o pratica fiscale conformemente all’articolo III dell’Accordo generale sulle tariffe doganali e sul commercio 1994[^6] (qui di seguito: GATT 1994) e agli altri accordi pertinenti dell’OMC.
 
 <sup>2.</sup> Per i prodotti esportati nel territorio di una Parte, gli esportatori non possono beneficiare di alcun rimborso dei dazi interni superiore all’importo del dazio diretto o indiretto che ha gravato tali prodotti.
 
@@ -165,7 +165,7 @@ Il presente Accordo non si oppone a divieti o restrizioni d’importazione, d’
 
 <sup>1.</sup> Le Parti considerano la liberalizzazione effettiva dei loro appalti pubblici rispettivi secondo i principi della non discriminazione e della reciprocità quale obiettivo facente parte integrante del presente Accordo.
 
-<sup>2.</sup> A tale scopo, le Parti elaborano regole in seno al Comitato misto. In particolare, dette regole si fondano sull’Accordo dell’OMC sugli appalti pubblici[^8].
+<sup>2.</sup> A tale scopo, le Parti elaborano regole in seno al Comitato misto. In particolare, dette regole si fondano sull’Accordo dell’OMC sugli appalti pubblici[^7].
 
 <sup>3.</sup> Le Parti interessate si adoperano per aderire all’Accordo dell’OMC sugli appalti pubblici e per liberalizzare ulteriormente l’accesso ai rispettivi appalti pubblici.
 
@@ -173,7 +173,7 @@ Il presente Accordo non si oppone a divieti o restrizioni d’importazione, d’
 
 <sup>1.</sup> Le Parti accordano e assicurano una protezione adeguata, effettiva e non discriminatoria dei diritti relativi alla proprietà intellettuale e adottano provvedimenti atti a tutelare tali diritti da infrazioni, contraffazione e pirateria, conformemente alle disposizioni del presente articolo, dell’allegato V del presente Accordo e degli accordi internazionali da questi menzionati.
 
-<sup>2.</sup> Le Parti accordano ai cittadini delle altre Parti un trattamento non meno favorevole di quello riservato ai propri cittadini. Le deroghe a tale obbligo devono essere conformi alle disposizioni sostanziali dell’articolo 3 dell’Accordo sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio[^9] (qui di seguito: ADPIC).
+<sup>2.</sup> Le Parti accordano ai cittadini delle altre Parti un trattamento non meno favorevole di quello riservato ai propri cittadini. Le deroghe a tale obbligo devono essere conformi alle disposizioni sostanziali dell’articolo 3 dell’Accordo sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio[^8] (qui di seguito: ADPIC).
 
 <sup>3.</sup> Le Parti accordano ai cittadini delle altre Parti un trattamento non meno favorevole di quello riservato ai cittadini di qualsiasi altro Stato. Conformemente all’articolo 4 paragrafo d dell’Accordo sugli ADPIC, tutti i vantaggi, benefici, privilegi o immunità derivanti da accordi internazionali entrati in vigore prima del presente Accordo e notificati alle altre Parti al più tardi sei mesi prima dell’entrata in vigore del presente Accordo sono esenti da tale obbligo, purché non ne risulti una discriminazione arbitraria o ingiustificata contro i cittadini delle altre Parti. Le Parti sono esonerate dall’obbligo di notifica alle altre Parti se hanno già provveduto alla notifica al Consiglio degli ADPIC. Le esenzioni a tale obbligo devono essere conformi alle disposizioni sostanziali dell’Accordo sugli ADPIC, in particolare agli articoli 4 e 5.
 
@@ -194,7 +194,7 @@ Sono incompatibili con il buon funzionamento del presente Accordo in quanto susc
 
 ###### Art. 18 Sovvenzioni
 
-<sup>1.</sup> I diritti e gli obblighi delle Parti relativi alle sovvenzioni e alle misure compensative sono retti dalle disposizioni dell’articolo XVI del GATT 1994[^10] e dall’Accordo dell’OMC sulle sovvenzioni e sulle misure compensative[^11], fatte salve le disposizioni specifiche del presente articolo.
+<sup>1.</sup> I diritti e gli obblighi delle Parti relativi alle sovvenzioni e alle misure compensative sono retti dalle disposizioni dell’articolo XVI del GATT 1994[^9] e dall’Accordo dell’OMC sulle sovvenzioni e sulle misure compensative[^10], fatte salve le disposizioni specifiche del presente articolo.
 
 <sup>2.</sup> L’obbligo della Parti di assicurare la trasparenza per quanto concerne i provvedimenti di sovvenzionamento è retto dai criteri di cui all’articolo XVI:1 del GATT 1994 e all’articolo 25 dell’Accordo dell’OMC sulle sovvenzioni e sulle misure compensative. Gli Stati dell’AELS comunicano alla Macedonia le notifiche di sovvenzioni fatte all’OMC. La Macedonia notifica le sue sovvenzioni al Segretariato dell’AELS, che le comunica alle altre Parti.
 
@@ -202,7 +202,7 @@ Sono incompatibili con il buon funzionamento del presente Accordo in quanto susc
 
 ###### Art. 19 Dumping
 
-Qualora uno Stato dell’AELS constati nelle sue relazioni commerciali con la Macedonia pratiche di dumping ai sensi dell’articolo VI del GATT 1994[^12], o qualora la Macedonia constati tali pratiche nelle sue relazioni commerciali con uno Stato dell’AELS, la Parte in questione può adottare nei confronti di tali pratiche provvedimenti adeguati, conformemente all’Accordo concernente l’applicazione dell’articolo VI del GATT 1994[^13] e secondo le procedure previste nell’articolo 24 (Procedure d’applicazione e provvedimenti di salvaguardia).
+Qualora uno Stato dell’AELS constati nelle sue relazioni commerciali con la Macedonia pratiche di dumping ai sensi dell’articolo VI del GATT 1994[^11], o qualora la Macedonia constati tali pratiche nelle sue relazioni commerciali con uno Stato dell’AELS, la Parte in questione può adottare nei confronti di tali pratiche provvedimenti adeguati, conformemente all’Accordo concernente l’applicazione dell’articolo VI del GATT 1994[^12] e secondo le procedure previste nell’articolo 24 (Procedure d’applicazione e provvedimenti di salvaguardia).
 
 ###### Art. 20 Misure urgenti applicabili all’importazione di taluni prodotti
 
@@ -238,7 +238,7 @@ e qualora le situazioni precitate causino o rischino di causare gravi difficolt�
 
 <sup>1.</sup> Le Parti si astengono dall’adottare provvedimenti restrittivi atti a far fronte alle proprie difficoltà in materia di bilancia dei pagamenti.
 
-<sup>2.</sup> La Parte che incontra o rischia di incontrare entro breve termine gravi difficoltà nella bilancia dei pagamenti può adottare, conformemente alle disposizioni previste dal GATT 1994[^14] e dal relativo Memorando d’Intesa sulle disposizioni relative alla bilancia dei pagamenti[^15], provvedimenti restrittivi per gli scambi, che abbiano una durata limitata, che non siano discriminatori e che non oltrepassino lo stretto necessario per far fronte ai problemi della bilancia dei pagamenti. Si darà la preferenza i provvedimenti basati sui prezzi, che saranno resi progressivamente meno gravosi tenendo conto del miglioramento della bilancia dei pagamenti e saranno revocati non appena la situazione non ne giustifichi più il mantenimento. La Parte che adotta tali provvedimenti ne informa senza indugio le altre Parti e il Comitato misto – se possibile prima della loro introduzione – e comunica loro il più presto possibile il calendario della loro soppressione. Su domanda di una Parte, il Comitato misto esamina la necessità di mantenere i provvedimenti adottati.
+<sup>2.</sup> La Parte che incontra o rischia di incontrare entro breve termine gravi difficoltà nella bilancia dei pagamenti può adottare, conformemente alle disposizioni previste dal GATT 1994[^13] e dal relativo Memorando d’Intesa sulle disposizioni relative alla bilancia dei pagamenti[^14], provvedimenti restrittivi per gli scambi, che abbiano una durata limitata, che non siano discriminatori e che non oltrepassino lo stretto necessario per far fronte ai problemi della bilancia dei pagamenti. Si darà la preferenza i provvedimenti basati sui prezzi, che saranno resi progressivamente meno gravosi tenendo conto del miglioramento della bilancia dei pagamenti e saranno revocati non appena la situazione non ne giustifichi più il mantenimento. La Parte che adotta tali provvedimenti ne informa senza indugio le altre Parti e il Comitato misto – se possibile prima della loro introduzione – e comunica loro il più presto possibile il calendario della loro soppressione. Su domanda di una Parte, il Comitato misto esamina la necessità di mantenere i provvedimenti adottati.
 
 ###### Art. 24 Procedure d’applicazione dei provvedimenti di salvaguardia
 
@@ -340,7 +340,7 @@ Il presente Accordo si applica alle relazioni commerciali tra ogni Stato dell’
 
 Il presente Accordo si applica sul territorio delle Parti, fatte salve le disposizioni del Protocollo D.
 
-###### Art. 36 Unioni doganali, zone di libero scambio, commercio frontaliero<br>e altri accordi preferenziali
+###### Art. 36 Unioni doganali, zone di libero scambio, commercio frontaliero e altri accordi preferenziali
 
 Il presente Accordo non ostacola il mantenimento o l’istituzione di unioni doganali, zone di libero scambio, convenzioni relative al commercio frontaliero e altri accordi preferenziali, sempre che gli stessi non arrechino pregiudizio al regime istituito dal presente Accordo.
 
@@ -380,21 +380,33 @@ Fatto a Zurigo, il 19 giugno 2000, in un solo esemplare in lingua inglese, che s
 
 (Seguono le firme)
 
-Protocollo d'intesa
+Protocollo d’intesa
 
 # Protocollo B
 
-Art. 3 e 4 Cumulazione in materia di regole d’origine1.Gli Stati dell’AELS e la Macedonia convengono di esaminare le possibilità di migliorare ulteriormente l’applicazione delle regole d’origine – in particolare includendo la Macedonia nel sistema cumulativo europeo – con l’obiettivo di espandere e promuovere la produzione e gli scambi nella regione europea.
+Art. 3 e 4 Cumulazione in materia di regole d’origine
 
-Art. 15 (6) Drawback2.In relazione all’articolo 15 paragrafo 6, gli Stati dell’AELS e la Macedonia convengono che, su domanda di una Parte, sono svolte consultazioni relative agli effetti negativi risultanti dalla deroga accordata, al fine di trovare una soluzione soddisfacente. Gli Stati dell’AELS e la Macedonia convengono inoltre che qualsiasi revisione da parte del Comitato misto deve riflettere la prassi applicata fra la Macedonia e la Comunità europea.
+1. Gli Stati dell’AELS e la Macedonia convengono di esaminare le possibilità di migliorare ulteriormente l’applicazione delle regole d’origine – in particolare includendo la Macedonia nel sistema cumulativo europeo – con l’obiettivo di espandere e promuovere la produzione e gli scambi nella regione europea.
 
-Art. 11 Regolamenti tecnici3.Sino al momento in cui aderirà all’OMC, la Macedonia si impegna a notificare al Segretariato dell’AELS i propri progetti riguardo ai regolamenti tecnici al fine di adempiere progressivamente le disposizioni dell’articolo 11 capoverso 3 (Regolamenti tecnici). La Macedonia incaricherà un istituto pubblico di eseguire le notifiche.
+Art. 15 (6) Drawback
 
-Art. 16 Protezione della proprietà intellettuale4.In virtù dell’Accordo sullo SEE[^16], gli Stati dell’AELS applicano nella loro legislazione le disposizioni materiali della Convenzione europea del 5 ottobre 1973[^17] sui brevetti. L’Islanda e la Norvegia ritengono che gli obblighi derivanti dall’articolo 16 (Protezione delle proprietà intellettuale) non differiscono materialmente dagli obblighi derivanti dall’Accordo SEE.Fatto a Zurigo, il 19 giugno 2000, in un solo esemplare in lingua inglese, che sarà depositato presso il Governo di Norvegia. Il Governo depositario trasmette copia certificata conforme a tutti gli Stati firmatari e aderenti.(Seguono le firme)
+2. In relazione all’articolo 15 paragrafo 6, gli Stati dell’AELS e la Macedonia convengono che, su domanda di una Parte, sono svolte consultazioni relative agli effetti negativi risultanti dalla deroga accordata, al fine di trovare una soluzione soddisfacente. Gli Stati dell’AELS e la Macedonia convengono inoltre che qualsiasi revisione da parte del Comitato misto deve riflettere la prassi applicata fra la Macedonia e la Comunità europea.
 
-# Lista degli allegati[^18]
+Art. 11 Regolamenti tecnici
 
-|  | ***Record of Understanding – Protocollo di intesa*** |
+3. Sino al momento in cui aderirà all’OMC, la Macedonia si impegna a notificare al Segretariato dell’AELS i propri progetti riguardo ai regolamenti tecnici al fine di adempiere progressivamente le disposizioni dell’articolo 11 capoverso 3 (Regolamenti tecnici). La Macedonia incaricherà un istituto pubblico di eseguire le notifiche.
+
+Art. 16 Protezione della proprietà intellettuale
+
+4. In virtù dell’Accordo sullo SEE[^15], gli Stati dell’AELS applicano nella loro legislazione le disposizioni materiali della Convenzione europea del 5 ottobre 1973[^16] sui brevetti. L’Islanda e la Norvegia ritengono che gli obblighi derivanti dall’articolo 16 (Protezione delle proprietà intellettuale) non differiscono materialmente dagli obblighi derivanti dall’Accordo SEE.
+
+Fatto a Zurigo, il 19 giugno 2000, in un solo esemplare in lingua inglese, che sarà depositato presso il Governo di Norvegia. Il Governo depositario trasmette copia certificata conforme a tutti gli Stati firmatari e aderenti.
+
+(Seguono le firme)
+
+# Lista degli allegati[^17]
+
+|  | ***Record of Understanding – Protocole d’entente*** |
 |---|---|
 | **Annex I** | Referred to in Sub-paragraph (a) of Article 2 – Products not covered by the Agreement |
 | **Annex II** | Referred to in Sub-paragraph (c) of Article 2 – Fish and other marine products |
@@ -405,21 +417,21 @@ Art. 16 Protezione della proprietà intellettuale4.In virtù dell’Accordo sull
 | **Annex V** | Referred to in Article 16 – Protection of intellectual property |
 | **Annex VI** | Referred to in Article 31 – Constitution and functioning of the arbitral tribunal |
 | **Protocol A** | Referred to in Sub-paragraph (b) of Article 2 – Processed agricultural products |
-|  | Table I to Protocol A |
-|  | Table II to Protocol A – Iceland |
-|  | Table III to Protocol A – Liechtenstein, Switzerland |
-|  | Table IV to Protocol A – Norway |
-|  | Table V to Protocol A – Macedonia |
+|  | Table I to Protocol A– EFTA |
+|  | Table II to Protocol A – Macedonia |
 | **Protocol B** | Referred to in paragraph 1 of Article 3 – Concerning the definition of the concept of «originating products» and methods of administrative co-operation |
 |  | Annex I – Introductory notes |
-|  | Annex II – List of working or processing required to be carried out on <br>non-originating materials in order that the product manufactured can obtain originating status |
-|  | Annex III – Specimens of movement certificate EUR.1 and application for a movement certificate EUR.1 |
-|  | Annex IV – Text of the invoice declaration |
-|  | Annex V – Continuation of the implementation of the harmonized preferential rules of origin |
+|  | Annex II – List Rules |
+|  | Annex III A – Movement Certificate EUR.1 |
+|  | Annex III B – Movement Certificate EUR-MED |
+|  | Annex IV A – Invoice Declaration |
+|  | Annex IV B – Invoice Declaration EUR-MED |
+|  | Annex V – List of Countries |
 |  | Joint Declaration |
 | **Protocol C** | Referred to in Article 10 – State monopolies |
 | **Protocol D** | Referred to in Article 35 – Territorial application |
 |  | **Joint Committee Decisions** |
+| No 1-21 | Amending Protocol B |
 | No 4-08 | Amendments to Protocol B |
 | No 3-08 | Annex I |
 | No 2-08 | Protocol A – Referred to in Sub-paragraph (b) of Article 2 – Processed agricultural products |
@@ -433,32 +445,31 @@ Art. 16 Protezione della proprietà intellettuale4.In virtù dell’Accordo sull
 | No 2-03 | Establishment of a Sub-Committee on customs and origin matters |
 | No 1-03 | Rules of procedure for the Joint Committee |
 
-# Campo d’applicazione il 19 agosto 2003
+Campo d’applicazione il 19 agosto 2003
 
 | Stati Parte | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Islanda | 3 maggio | 2002 | 1° agosto | 2002 |
-| Liechtenstein<sup>a</sup> | 21 agosto | 2001 | 1° maggio | 2002 |
-| Macedonia<sup>a</sup> | 14 febbraio | 2002 | 1° maggio | 2002 |
-| Norvegia<sup>a</sup> | 15 giugno | 2001 | 1° maggio | 2002 |
-| Svizzera<sup>a</sup> | 7 giugno | 2001 | 1° maggio | 2002 |
-| <sup>a</sup> | Il 1° mag. 2002 l’Acc. è entrato in vigore tra il Liechtenstein, la Macedonia, <br>la Norvegia e la Svizzera. |  |  |  |
+| Liechtenstein <sup>a</sup> | 21 agosto | 2001 | 1° maggio | 2002 |
+| Macedonia <sup>a</sup> | 14 febbraio | 2002 | 1° maggio | 2002 |
+| Norvegia <sup>a</sup> | 15 giugno | 2001 | 1° maggio | 2002 |
+| Svizzera <sup>a</sup> | 7 giugno | 2001 | 1° maggio | 2002 |
+| <sup>a</sup> Il 1° mag. 2002 l’Acc. è entrato in vigore tra il Liechtenstein, la Macedonia, la Norvegia e la Svizzera. |  |  |  |  |
 
-[^1]: Traduzione dal testo originale inglese.
-[^2]: Art. 1 cpv. l. lett. a del DF del 14 mar 2001 (RU 2004 363).
-[^3]: RS 0.120
-[^4]: RS 0.632.20
-[^5]: RS 0.632.11
-[^6]: Gli allegati e i protocolli, ad eccezione del Protocollo B, non sono pubblicati nella RU. Possono essere ottenuti presso l’UFCL, Diffusione pubblicazioni, 3003 Berna.
-[^7]: RS 0.632.20, All. 1A.1
-[^8]: RS 0.632.231.422
-[^9]: RS 0.632.20, All. 1.C
-[^10]: RS 0.632.20, All. 1A.1
-[^11]: RS 0.632.20, All.1A.13
-[^12]: RS 0.632.20, All. 1A.1
-[^13]: RS 0.632.20, All.1A.8
-[^14]: RS 0.632.20, All. 1A.1
-[^15]: RS 0.632.20, All.1A.1c
-[^16]: FF 1992 IV 380
-[^17]: RS 0.232.142.2
-[^18]: Questi doc. (in parte pubblicati nella RU 2004 365) (con l’eccezione del Prot. d’intesa) non sono pubblicati né nella RU né nella RS (RU 2010 4531 5433). Possono essere ottenuti, in versione originale inglese, presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni, 3003 Berna. È inoltre disponibile in Internet sul sito del Segretariato dell’AELS: http://www.efta.int/free-trade/free-trade-agreements/macedonia/
+[^1]: Art. 1 cpv. l. lett. a del DF del 14 mar 2001 (RU 2004 363).
+[^2]: RS 0.120
+[^3]: RS 0.632.20
+[^4]: RS 0.632.11
+[^5]: Gli all. e i Prot., ad eccezione del Prot. B, non sono pubblicati nella RU. Possono essere ottenuti presso l’UFCL, Diffusione pubblicazioni, 3003 Berna.
+[^6]: RS 0.632.20, Allegato 1A.1
+[^7]: RS 0.632.231.422
+[^8]: RS 0.632.20, Allegato 1C
+[^9]: RS 0.632.20, Allegato 1A.1
+[^10]: RS 0.632.20, Allegato1A.13
+[^11]: RS 0.632.20, Allegato 1A.1
+[^12]: RS 0.632.20, Allegato1A.8
+[^13]: RS 0.632.20, Allegato 1A.1
+[^14]: RS 0.632.20, Allegato1A.1.C
+[^15]: FF 1992 IV 380
+[^16]: RS 0.232.142.2
+[^17]: Questi doc. (in parte pubblicati nella RU 2004 365) (con l’eccezione del Prot. d’intesa) non sono pubblicati né nella (RU 2010 4531, 5433; 2021 644; 2022 180). Possono essere ottenuti, in versione originale inglese, presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni, 3003 Berna. È inoltre disponibile sul sito Internet del Segretariato dell’AELS: www.efta.int > Global Trade relations > Free Trade Agreements > North Macedonia

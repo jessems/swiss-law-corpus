@@ -2,10 +2,10 @@
 jurisdiction: "CH"
 sr: "0.632.315.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/25"
-title: "Accord du 19 juin 2000 entre les Etats membres de l'AELE et la République de Macédoine (avec prot. d'entente, prot. et annexes)"
+title: "Accord du 19 juin 2000 entre les États membres de l'AELE et la République de Macédoine (avec prot. d'entente, prot. et annexes)"
 lang: "fr"
-version: "2010-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/25/20101130/fr/xml/fedlex-data-admin-ch-eli-cc-2004-25-20101130-fr-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/25/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2004-25-20220401-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -13,31 +13,31 @@ format: "akn"
 
 RO **2004** 365; FF **2001** 918
 
-Traduction*<sup>[^1]</sup>*
+Traduction
 
-Accord <br>entre les Etats membres de l’AELE <br>et la République de Macédoine
+Accord <br>entre les États membres de l’AELE <br>et la République de Macédoine
 
-Conclu à Zurich le 19 juin 2000 <br>Approuvé par l’Assemblée fédérale le 14 mars 2001[^2] <br>Instrument de ratification déposé par la Suisse le 7 juin 2001 <br>Entré en vigueur pour la Suisse le 1<sup>er</sup> mai 2002
+Conclu à Zurich le 19 juin 2000 <br>Approuvé par l’Assemblée fédérale le 14 mars 2001[^1] <br>Instrument de ratification déposé par la Suisse le 7 juin 2001 <br>Entré en vigueur pour la Suisse le 1<sup>er</sup> mai 2002
 
-(Etat le 30 novembre 2010)
+(État le 1<sup>er</sup> avril 2022)
 
-Préambule
+*Préambule*
 
-La République d’Islande, <br>la Principauté de Liechtenstein, <br>le Royaume de Norvège, <br>la Confédération suisse <br>(ci-après les Etats de l’AELE) <br>et <br>la République de Macédoine <br>(ci-après «la Macédoine»),
+La République d’Islande, <br>la Principauté de Liechtenstein, <br>le Royaume de Norvège, <br>la Confédération suisse <br>(ci-après les États de l’AELE) <br>et <br>la République de Macédoine <br>(ci-après «la Macédoine»),
 
 rappelant leur intention de prendre une part active au processus d’intégration économique européenne et se déclarant prêts à collaborer à la recherche des voies et moyens à même de renforcer ce processus,
 
-considérant l’importance des liens qui unissent les Etats de l’AELE et la Macédoine, en particulier la Déclaration de coopération signée à Vaduz en mars 1996, et reconnaissant le vœu des Parties de renforcer ces liens afin d’établir entre elles des relations étroites et durables,
+considérant l’importance des liens qui unissent les États de l’AELE et la Macédoine, en particulier la Déclaration de coopération signée à Vaduz en mars 1996, et reconnaissant le vœu des Parties de renforcer ces liens afin d’établir entre elles des relations étroites et durables,
 
-réaffirmant l’attachement des Etats de l’AELE et de la Macédoine au Pacte de stabilité pour l’Europe du Sud-Est et le soutien qu’ils sont prêts à lui accorder
+réaffirmant l’attachement des États de l’AELE et de la Macédoine au Pacte de stabilité pour l’Europe du Sud-Est et le soutien qu’ils sont prêts à lui accorder
 
 conscients de l’importance de l’application pleine et entière de toutes les dispositions et de tous les principes du processus CSCE/OSCE, notamment de l’Acte final d’Helsinki et de la Charte de Paris pour une nouvelle Europe ainsi que de l’Acte final de la Conférence de Bonn sur la coopération économique en Europe,
 
-réaffirmant leur attachement à la démocratie pluraliste fondée sur la primauté du droit, les droits de l’homme, y compris les droits des personnes appartenant à des minorités, et les libertés fondamentales, et rappelant les principes de la Charte des Nations Unies[^3],
+réaffirmant leur attachement à la démocratie pluraliste fondée sur la primauté du droit, les droits de l’homme, y compris les droits des personnes appartenant à des minorités, et les libertés fondamentales, et rappelant les principes de la Charte des Nations Unies[^2],
 
 désireux de créer des conditions propices au développement et à la diversification de leurs échanges commerciaux ainsi qu’à la promotion de la coopération commerciale et économique dans des domaines d’intérêt commun, coopération fondée sur l’égalité, les avantages réciproques, la non-discrimination et le droit international,
 
-rappelant l’appartenance des Etats de l’AELE à l’Organisation mondiale du commerce (ci-après «l’OMC») ainsi que leur engagement à observer les droits et obligations résultant de l’Accord instituant l’OMC[^4] signé à Marrakech, notamment les principes de la nation la plus favorisée et du traitement national, et connaissant la volonté de la Macédoine de devenir membre de l’OMC,
+rappelant l’appartenance des États de l’AELE à l’Organisation mondiale du commerce (ci-après «l’OMC») ainsi que leur engagement à observer les droits et obligations résultant de l’Accord instituant l’OMC[^3] signé à Marrakech, notamment les principes de la nation la plus favorisée et du traitement national, et connaissant la volonté de la Macédoine de devenir membre de l’OMC,
 
 résolus à contribuer à la consolidation du système commercial multilatéral et au développement de leurs relations dans le domaine du commerce, conformément aux principes de l’OMC,
 
@@ -57,13 +57,13 @@ ont décidé, dans l’intention de poursuivre les objectifs mentionnés ci-dess
 
 ###### Art. 1 Objectifs
 
-<sup>1.</sup> Les Etats de l’AELE et la Macédoine instaurent progressivement, sur une période transitoire de dix ans à compter de la date d’entrée en vigueur du présent Accord, une zone de libre-échange, conformément aux dispositions du présent Accord.
+<sup>1.</sup> Les États de l’AELE et la Macédoine instaurent progressivement, sur une période transitoire de dix ans à compter de la date d’entrée en vigueur du présent Accord, une zone de libre-échange, conformément aux dispositions du présent Accord.
 
 <sup>2.</sup>
 
 Les objectifs du présent Accord, qui se fonde sur des relations commerciales entre économies de marché et sur le respect des principes démocratiques et des droits de l’homme, sont les suivants:
 
-- a) promouvoir, par l’extension des échanges, le développement harmonieux des relations économiques entre les Etats de l’AELE et la Macédoine et favoriser ainsi dans ces pays l’essor de l’activité économique, l’amélioration des conditions de vie et d’emploi, l’accroissement de la productivité et de la stabilité financière;
+- a) promouvoir, par l’extension des échanges, le développement harmonieux des relations économiques entre les États de l’AELE et la Macédoine et favoriser ainsi dans ces pays l’essor de l’activité économique, l’amélioration des conditions de vie et d’emploi, l’accroissement de la productivité et de la stabilité financière;
 - b) assurer aux échanges entre les Parties des conditions de concurrence équitables
 - c) contribuer ainsi, par l’élimination des obstacles aux échanges, à l’intégration économique européenne ainsi qu’au développement harmonieux et à l’extension du commerce mondial.
 
@@ -71,11 +71,11 @@ Les objectifs du présent Accord, qui se fonde sur des relations commerciales en
 
 Le présent Accord s’applique:
 
-- a) aux produits relevant des chap. 25 à 97 du Système harmonisé de désignation et de codification des marchandises[^5] (SH), à l’exclusion des produits énumérés dans l’Annexe I[^6],
+- a) aux produits relevant des chap. 25 à 97 du Système harmonisé de désignation et de codification des marchandises[^4] (SH), à l’exclusion des produits énumérés dans l’Annexe I[^5],
 - b) aux produits figurant dans le Protocole A, sous réserve des modalités parti- culières prévues dans ce dernier,
 - c) au poisson et autres produits de la mer figurant dans l’Annexe II;
 
-originaires d’un Etat de l’AELE ou de la Macédoine.
+originaires d’un État de l’AELE ou de la Macédoine.
 
 ###### Art. 3 Règles d’origine et coopération en matière <br>d’administration douanière
 
@@ -87,9 +87,9 @@ originaires d’un Etat de l’AELE ou de la Macédoine.
 
 ###### Art. 4 Droits de douane à l’importation et taxes d’effet équivalent
 
-<sup>1.</sup> Aucun nouveau droit de douane à l’importation ni aucune nouvelle taxe d’effet équivalent ne sont introduits dans les échanges entre les Etats de l’AELE et la Macédoine.
+<sup>1.</sup> Aucun nouveau droit de douane à l’importation ni aucune nouvelle taxe d’effet équivalent ne sont introduits dans les échanges entre les États de l’AELE et la Macédoine.
 
-<sup>2.</sup> Les Parties éliminent, dès l’entrée en vigueur du présent Accord, tous les droits de douane à l’importation et toutes les taxes d’effet équivalent frappant les produits originaires d’un Etat de l’AELE ou de la Macédoine, sous réserve des dispositions de l’Annexe III.
+<sup>2.</sup> Les Parties éliminent, dès l’entrée en vigueur du présent Accord, tous les droits de douane à l’importation et toutes les taxes d’effet équivalent frappant les produits originaires d’un État de l’AELE ou de la Macédoine, sous réserve des dispositions de l’Annexe III.
 
 ###### Art. 5 Droits de base
 
@@ -105,15 +105,15 @@ Les dispositions de l’art. 4 (Droits de douane à l’importation et taxes d�
 
 ###### Art. 7 Droits de douane à l’exportation et taxes d’effet équivalent
 
-<sup>1.</sup> Aucun nouveau droit de douane à l’exportation ni aucune nouvelle taxe d’effet équivalent ne sont introduits dans les échanges entre les Etats de l’AELE et la Macédoine.
+<sup>1.</sup> Aucun nouveau droit de douane à l’exportation ni aucune nouvelle taxe d’effet équivalent ne sont introduits dans les échanges entre les États de l’AELE et la Macédoine.
 
-<sup>2.</sup> Les Parties éliminent, dès l’entrée en vigueur du présent Accord, tous les droits de douane à l’exportation et toutes les taxes d’effet équivalent sur les produits originaires d’un Etat de l’AELE ou de la Macédoine.
+<sup>2.</sup> Les Parties éliminent, dès l’entrée en vigueur du présent Accord, tous les droits de douane à l’exportation et toutes les taxes d’effet équivalent sur les produits originaires d’un État de l’AELE ou de la Macédoine.
 
 ###### Art. 8 Restrictions quantitatives à l’importation ou à l’exportation <br>et mesures d’effet équivalent
 
-<sup>1.</sup> Aucune nouvelle restriction quantitative à l’importation ou à l’exportation ni aucune mesure d’effet équivalent ne sont introduites dans les échanges entre les Etats de l’AELE et la Macédoine.
+<sup>1.</sup> Aucune nouvelle restriction quantitative à l’importation ou à l’exportation ni aucune mesure d’effet équivalent ne sont introduites dans les échanges entre les États de l’AELE et la Macédoine.
 
-<sup>2.</sup> Les Parties éliminent, dès l’entrée en vigueur du présent Accord, les restrictions quantitatives à l’importation ou à l’exportation et les mesures d’effet équivalent sur les produits originaires d’un Etat de l’AELE ou de la Macédoine, sous réserve des dispositions de l’Annexe IV.
+<sup>2.</sup> Les Parties éliminent, dès l’entrée en vigueur du présent Accord, les restrictions quantitatives à l’importation ou à l’exportation et les mesures d’effet équivalent sur les produits originaires d’un État de l’AELE ou de la Macédoine, sous réserve des dispositions de l’Annexe IV.
 
 ###### Art. 9 Exceptions générales
 
@@ -121,7 +121,7 @@ Le présent Accord ne fait pas obstacle aux interdictions ou restrictions d’im
 
 ###### Art. 10 Monopoles nationaux
 
-<sup>1.</sup> Les Etats de l’AELE et la Macédoine veillent à ce que les monopoles nationaux présentant un caractère commercial soient aménagés, sous réserve des exceptions prévues dans le Protocole C, de telle façon que, lors de l’entrée en vigueur du présent Accord, soit assurée l’exclusion de toute discrimination dans les conditions d’approvisionnement et de débouchés entre les ressortissants des Etats de l’AELE et ceux de la Macédoine. L’approvisionnement et les débouchés satisfont à des considérations commerciales.
+<sup>1.</sup> Les États de l’AELE et la Macédoine veillent à ce que les monopoles nationaux présentant un caractère commercial soient aménagés, sous réserve des exceptions prévues dans le Protocole C, de telle façon que, lors de l’entrée en vigueur du présent Accord, soit assurée l’exclusion de toute discrimination dans les conditions d’approvisionnement et de débouchés entre les ressortissants des États de l’AELE et ceux de la Macédoine. L’approvisionnement et les débouchés satisfont à des considérations commerciales.
 
 <sup>2.</sup> Les dispositions du présent article sont applicables à tout organisme par lequel les autorités compétentes des Parties, en droit ou en fait, contrôlent, dirigent ou influencent sensiblement, directement ou indirectement, les importations ou les exportations entre les Parties. Ces dispositions s’appliquent également aux monopoles nationaux délégués.
 
@@ -131,25 +131,25 @@ Le présent Accord ne fait pas obstacle aux interdictions ou restrictions d’im
 
 <sup>2.</sup> Les Parties conviennent de tenir des consultations immédiates au sein du Comité mixte si l’une des Parties estime qu’une autre Partie a pris des mesures qui pourraient créer, ou qui ont déjà créé, des obstacles techniques au commerce, de façon à trouver une solution appropriée.
 
-<sup>3.</sup> L’étendue de l’obligation des Parties de notifier leurs projets de réglementations techniques est régie par les dispositions de l’Accord de l’OMC sur les obstacles techniques au commerce. Les Etats de l’AELE communiquent à la Macédoine les notifications relatives à leurs projets de réglementations techniques faites à l’OMC. La Macédoine notifie ses projets de réglementations techniques au Secrétariat de l’AELE, qui les communique aux autres Parties.
+<sup>3.</sup> L’étendue de l’obligation des Parties de notifier leurs projets de réglementations techniques est régie par les dispositions de l’Accord de l’OMC sur les obstacles techniques au commerce. Les États de l’AELE communiquent à la Macédoine les notifications relatives à leurs projets de réglementations techniques faites à l’OMC. La Macédoine notifie ses projets de réglementations techniques au Secrétariat de l’AELE, qui les communique aux autres Parties.
 
-###### Art. 12 Echanges de produits agricoles
+###### Art. 12 Échanges de produits agricoles
 
 <sup>1.</sup> Les Parties se déclarent prêtes à favoriser, dans le respect de leurs politiques agricoles, le développement harmonieux des échanges de produits agricoles.
 
-<sup>2.</sup> A cette fin, chacun des Etats de l’AELE a conclu avec la Macédoine un arrangement bilatéral prévoyant des mesures propres à faciliter les échanges de produits agricoles.
+<sup>2.</sup> À cette fin, chacun des États de l’AELE a conclu avec la Macédoine un arrangement bilatéral prévoyant des mesures propres à faciliter les échanges de produits agricoles.
 
 <sup>3.</sup> Les Parties appliquent leurs réglementations en matière sanitaire et phytosanitaire de manière non discriminatoire et s’abstiennent d’introduire de nouvelles mesures ayant pour effet d’entraver indûment les échanges.
 
 ###### Art. 13 Impositions et réglementations intérieures
 
-<sup>1.</sup> Les Parties s’engagent à appliquer toute taxe interne ou autre mesure ou réglementation à caractère fiscal en conformité avec l’art. III de l’Accord général sur les tarifs douaniers et le commerce de 1994[^7] (ci-après «le GATT 1994») et avec les autres accords pertinents de l’OMC.
+<sup>1.</sup> Les Parties s’engagent à appliquer toute taxe interne ou autre mesure ou réglementation à caractère fiscal en conformité avec l’art. III de l’Accord général sur les tarifs douaniers et le commerce de 1994[^6] (ci-après «le GATT 1994») et avec les autres accords pertinents de l’OMC.
 
 <sup>2.</sup> Les exportateurs ne peuvent, pour les produits exportés vers le territoire de l’une des Parties, bénéficier d’une remise d’impositions intérieures dépassant le montant des impositions qui ont frappé directement ou indirectement ces produits.
 
 ###### Art. 14 Paiements et transferts
 
-<sup>1.</sup> Les paiements afférents aux échanges entre un Etat de l’AELE et la Macédoine ainsi que le transfert de ces paiements vers le territoire de la Partie dans laquelle réside le créancier ne sont soumis à aucune restriction.
+<sup>1.</sup> Les paiements afférents aux échanges entre un État de l’AELE et la Macédoine ainsi que le transfert de ces paiements vers le territoire de la Partie dans laquelle réside le créancier ne sont soumis à aucune restriction.
 
 <sup>2.</sup> Les Parties s’abstiennent de toute restriction de change ou restriction administrative concernant l’octroi, le remboursement ou l’acceptation des crédits à court ou à moyen terme couvrant les transactions commerciales auxquelles participe un résident.
 
@@ -159,7 +159,7 @@ Le présent Accord ne fait pas obstacle aux interdictions ou restrictions d’im
 
 <sup>1.</sup> Les Parties considèrent la libéralisation effective de leurs marchés publics respectifs selon les principes de la non-discrimination et de la réciprocité comme un objectif faisant partie intégrante du présent Accord.
 
-<sup>2.</sup> A cet effet, les Parties élaborent des règles au sein du Comité mixte. Ces règles sont basées notamment sur l’Accord de l’OMC sur les marchés publics[^8].
+<sup>2.</sup> À cet effet, les Parties élaborent des règles au sein du Comité mixte. Ces règles sont basées notamment sur l’Accord de l’OMC sur les marchés publics[^7].
 
 <sup>3.</sup> Les Parties concernées s’efforcent d’adhérer à l’Accord de l’OMC sur les marchés publics et de libéraliser davantage l’accès à leurs marchés publics respectifs.
 
@@ -167,9 +167,9 @@ Le présent Accord ne fait pas obstacle aux interdictions ou restrictions d’im
 
 <sup>1.</sup> Les Parties accordent et assurent une protection adéquate, effective et non discriminatoire des droits de propriété intellectuelle et prévoient des mesures pour faire respecter ces droits face aux infractions, à la contrefaçon et à la piraterie, conformément aux dispositions du présent article, de l’Annexe V du présent Accord et des accords internationaux qui y sont mentionnés.
 
-<sup>2.</sup> Les Parties accordent aux ressortissants des autres Parties un traitement non moins favorable que celui qu’ils réservent à leurs propres ressortissants. Les exemptions à cette obligation doivent être conformes aux dispositions substantielles de l’art. 3 de l’Accord de l’OMC sur les aspects des droits de propriété intellectuelle qui touchent au commerce[^9] (ci-après ADPIC).
+<sup>2.</sup> Les Parties accordent aux ressortissants des autres Parties un traitement non moins favorable que celui qu’ils réservent à leurs propres ressortissants. Les exemptions à cette obligation doivent être conformes aux dispositions substantielles de l’art. 3 de l’Accord de l’OMC sur les aspects des droits de propriété intellectuelle qui touchent au commerce[^8] (ci-après ADPIC).
 
-<sup>3.</sup> Les Parties accordent aux ressortissants des autres Parties un traitement non moins favorable que celui qu’ils réservent aux ressortissants de tout autre Etat. Conformément à l’art. 4, par. (d), de l’Accord sur les ADPIC, tout avantage, faveur, privilège ou immunité découlant d’accords internationaux entrés en vigueur avant le présent Accord et notifié aux autres Parties au plus tard six mois après l’entrée en vigueur du présent Accord est exempté de cette obligation, sous réserve que cela ne constitue pas une discrimination arbitraire ou injustifiée envers les ressortissants des autres Parties. Les exemptions à cette obligation doivent être conformes aux dispositions substantielles de l’Accord sur les ADPIC, en particulier à ses art. 4 et 5.
+<sup>3.</sup> Les Parties accordent aux ressortissants des autres Parties un traitement non moins favorable que celui qu’ils réservent aux ressortissants de tout autre État. Conformément à l’art. 4, par. (d), de l’Accord sur les ADPIC, tout avantage, faveur, privilège ou immunité découlant d’accords internationaux entrés en vigueur avant le présent Accord et notifié aux autres Parties au plus tard six mois après l’entrée en vigueur du présent Accord est exempté de cette obligation, sous réserve que cela ne constitue pas une discrimination arbitraire ou injustifiée envers les ressortissants des autres Parties. Les exemptions à cette obligation doivent être conformes aux dispositions substantielles de l’Accord sur les ADPIC, en particulier à ses art. 4 et 5.
 
 <sup>4.</sup> Les Parties conviennent de réviser, à la demande de l’une d’elles, les dispositions relatives à la protection des droits de la propriété intellectuelle contenues dans le présent article et dans l’Annexe V, en vue d’améliorer les niveaux de protection et d’éviter ou de corriger des distorsions commerciales lorsqu’elles résultent du niveau actuel de protection des droits de la propriété intellectuelle.
 
@@ -177,7 +177,7 @@ Le présent Accord ne fait pas obstacle aux interdictions ou restrictions d’im
 
 <sup>1.</sup>
 
-Sont incompatibles avec le bon fonctionnement du présent Accord, dans la mesure où ils sont susceptibles d’affecter les échanges entre un Etat de l’AELE et la Macédoine:
+Sont incompatibles avec le bon fonctionnement du présent Accord, dans la mesure où ils sont susceptibles d’affecter les échanges entre un État de l’AELE et la Macédoine:
 
 - a) tous les accords entre entreprises, toutes les décisions d’associations d’entre-prises et toutes les pratiques concertées entre entreprises qui ont pour objet ou pour effet d’empêcher, de restreindre ou de fausser le jeu de la concurrence;
 - b) l’exploitation abusive, par une ou plusieurs entreprises, d’une position dominante sur l’ensemble du territoire des Parties ou dans une partie substantielle de celui-ci.
@@ -186,17 +186,17 @@ Sont incompatibles avec le bon fonctionnement du présent Accord, dans la mesure
 
 <sup>3.</sup> Si l’une des Parties estime qu’une pratique donnée est incompatible avec les dispositions des par. 1 et 2 du présent article, elle peut prendre des mesures appropriées, dans les conditions et selon les procédures prévues à l’art. 24 (Procédure d’application de mesures de sauvegarde).
 
-###### Art. 18 Aides d’Etat
+###### Art. 18 Aides d’État
 
-<sup>1.</sup> Les droits et obligations des Parties relatifs aux subventions et aux mesures de compensation sont régis par les dispositions de l’art. XVI du GATT 1994[^10] et de l’accord de l’OMC sur les subventions et les mesures de compensation[^11], sauf disposition contraire du présent article.
+<sup>1.</sup> Les droits et obligations des Parties relatifs aux subventions et aux mesures de compensation sont régis par les dispositions de l’art. XVI du GATT 1994[^9] et de l’accord de l’OMC sur les subventions et les mesures de compensation[^10], sauf disposition contraire du présent article.
 
-<sup>2.</sup> L’étendue de l’obligation des Parties d’assurer la transparence quant aux mesures d’aides est régie par les critères établis à l’art. XVI:1 du GATT 1994 et à l’art. 25 de l’Accord de l’OMC sur les subventions et les mesures de compensation. Les Etats de l’AELE communiquent à la Macédoine les notifications de subventions faites à l’OMC. La Macédoine notifie ses subventions au Secrétariat de l’AELE, qui les communique aux autres Parties.
+<sup>2.</sup> L’étendue de l’obligation des Parties d’assurer la transparence quant aux mesures d’aides est régie par les critères établis à l’art. XVI:1 du GATT 1994 et à l’art. 25 de l’Accord de l’OMC sur les subventions et les mesures de compensation. Les États de l’AELE communiquent à la Macédoine les notifications de subventions faites à l’OMC. La Macédoine notifie ses subventions au Secrétariat de l’AELE, qui les communique aux autres Parties.
 
-<sup>3.</sup> Avant qu’un Etat de l’AELE ou la Macédoine, selon le cas, n’engage une procédure d’investigation afin de déterminer l’existence, l’ampleur et l’effet d’une prétendue subvention en Macédoine ou dans un Etat de l’AELE, conformément aux dispositions de l’art. 11 de l’Accord sur les subventions et les mesures de compensation, la Partie ayant l’intention d’engager cette procédure d’investigation le notifie par écrit à la Partie dont les produits sont sujets à investigation et attend un délai de trente jours en vue de trouver une solution mutuellement acceptable. Les consultations ont lieu au sein du Comité mixte si l’une des Parties en fait la demande dans les dix jours qui suivent la date de réception de la notification.
+<sup>3.</sup> Avant qu’un État de l’AELE ou la Macédoine, selon le cas, n’engage une procédure d’investigation afin de déterminer l’existence, l’ampleur et l’effet d’une prétendue subvention en Macédoine ou dans un État de l’AELE, conformément aux dispositions de l’art. 11 de l’Accord sur les subventions et les mesures de compensation, la Partie ayant l’intention d’engager cette procédure d’investigation le notifie par écrit à la Partie dont les produits sont sujets à investigation et attend un délai de trente jours en vue de trouver une solution mutuellement acceptable. Les consultations ont lieu au sein du Comité mixte si l’une des Parties en fait la demande dans les dix jours qui suivent la date de réception de la notification.
 
 ###### Art. 19 Dumping
 
-Si un Etat de l’AELE constate des pratiques de dumping, au sens de l’art. VI du GATT 1994[^12], dans ses relations avec la Macédoine, ou lorsque la Macédoine constate de telles pratiques dans ses relations avec un Etat de l’AELE, la Partie concernée peut prendre des mesures appropriées contre ces pratiques, conformément à l’Accord relatif à la mise en œuvre de l’art. VI du GATT 1994[^13] et selon la procédure prévue à l’art. 24 (Procédure d’application de mesures de sauvegarde).
+Si un État de l’AELE constate des pratiques de dumping, au sens de l’art. VI du GATT 1994[^11], dans ses relations avec la Macédoine, ou lorsque la Macédoine constate de telles pratiques dans ses relations avec un État de l’AELE, la Partie concernée peut prendre des mesures appropriées contre ces pratiques, conformément à l’Accord relatif à la mise en œuvre de l’art. VI du GATT 1994[^12] et selon la procédure prévue à l’art. 24 (Procédure d’application de mesures de sauvegarde).
 
 ###### Art. 20 Mesures d’urgence applicables à l’importation de produits <br>particuliers
 
@@ -213,9 +213,9 @@ la Partie concernée peut prendre des mesures appropriées, dans les conditions 
 
 <sup>2.</sup> Ces mesures ne peuvent s’appliquer qu’en faveur d’industries naissantes ou de certains secteurs en cours de restructuration ou confrontés à de sérieuses difficultés, en particulier lorsque ces difficultés provoquent de graves problèmes sociaux.
 
-<sup>3.</sup> Après l’introduction de telles mesures, les droits de douane à l’importation applicables en Macédoine aux produits originaires des Etats de l’AELE ne peuvent excéder 25 % ad valorem et doivent maintenir un élément préférentiel pour les marchandises originaires des Etats de l’AELE. Ils ne doivent en aucun cas dépasser les droits de douane prélevés par la Macédoine sur des importations de biens similaires venant de tout Etat tiers. La valeur totale des importations de produits assujettis à ces mesures ne peut excéder 15 % des importations totales depuis les Etats de l’AELE en produits industriels, au sens de l’art. 2 (a), réalisées au cours de la dernière année pour laquelle des statistiques sont disponibles.
+<sup>3.</sup> Après l’introduction de telles mesures, les droits de douane à l’importation applicables en Macédoine aux produits originaires des États de l’AELE ne peuvent excéder 25 % ad valorem et doivent maintenir un élément préférentiel pour les marchandises originaires des États de l’AELE. Ils ne doivent en aucun cas dépasser les droits de douane prélevés par la Macédoine sur des importations de biens similaires venant de tout État tiers. La valeur totale des importations de produits assujettis à ces mesures ne peut excéder 15 % des importations totales depuis les États de l’AELE en produits industriels, au sens de l’art. 2 (a), réalisées au cours de la dernière année pour laquelle des statistiques sont disponibles.
 
-<sup>4.</sup> La Macédoine informe le Comité mixte de toute mesure exceptionnelle qu’elle envisage de prendre et, à la demande des Etats de l’AELE, des consultations ont lieu au sein du Comité mixte au sujet de telles mesures et des secteurs auxquels elles doivent s’appliquer, avant que ces mesures ne prennent effet. Lorsqu’elle adopte de telles mesures, la Macédoine communique au Comité mixte le calendrier de la suppression des droits de douane introduits au titre du présent article. Ce calendrier prévoit l’abandon de ces droits, selon un taux dégressif annuel, au plus tard deux ans après leur introduction, sauf décision du Comité mixte sur un calendrier différent.
+<sup>4.</sup> La Macédoine informe le Comité mixte de toute mesure exceptionnelle qu’elle envisage de prendre et, à la demande des États de l’AELE, des consultations ont lieu au sein du Comité mixte au sujet de telles mesures et des secteurs auxquels elles doivent s’appliquer, avant que ces mesures ne prennent effet. Lorsqu’elle adopte de telles mesures, la Macédoine communique au Comité mixte le calendrier de la suppression des droits de douane introduits au titre du présent article. Ce calendrier prévoit l’abandon de ces droits, selon un taux dégressif annuel, au plus tard deux ans après leur introduction, sauf décision du Comité mixte sur un calendrier différent.
 
 <sup>5.</sup> Les mesures exceptionnelles au titre du présent article s’appliquent pendant une période n’excédant pas trois ans. Toutes les mesures exceptionnelles relatives à l’ajustement structurel cessent de s’appliquer au plus tard neuf ans après l’entrée en vigueur du présent Accord. Le Comité mixte peut fixer des délais différents par rapport à ceux fixés dans le présent paragraphe.
 
@@ -223,7 +223,7 @@ la Partie concernée peut prendre des mesures appropriées, dans les conditions 
 
 Si l’application des dispositions des art. 7 (Droits de douane à l’exportation et taxes d’effet équivalent) et 8 (Restrictions quantitatives à l’importation ou à l’exportation et mesures d’effet équivalent) entraîne:
 
-- a) la réexportation vers un pays tiers à l’encontre duquel la Partie exportatrice applique, pour le produit en question, des restrictions quantitatives à l’exportation, des droits de douane à l’exportation ou des mesures ou taxes d’effet équivalent; ou
+- a) la réexportation vers un pays tiers à l’encontre duquel la Partie exportatrice applique, pour le produit en question, des restrictions quantitatives à l’exportation, des droits de douane à l’exportation ou des mesures ou taxes d’effet équivalent, ou
 - b) une pénurie grave d’un produit essentiel, ou un risque dans ce sens, pour la Partie exportatrice;
 
 et si les situations décrites ci-dessus provoquent ou risquent de provoquer de graves difficultés pour la Partie exportatrice, celle-ci peut prendre les mesures appropriées dans les conditions et selon les procédures prévues à l’art. 24 (Procédure d’appli- cation de mesures de sauvegarde). Ces mesures doivent être non discriminatoires et doivent être supprimées dès que les circonstances ne justifient plus leur maintien
@@ -232,7 +232,7 @@ et si les situations décrites ci-dessus provoquent ou risquent de provoquer de 
 
 <sup>1.</sup> Les Parties s’efforcent de s’abstenir de prendre des mesures restrictives pour remédier à leurs difficultés en matière de balance des paiements.
 
-<sup>2.</sup> Si l’une des Parties rencontre ou est menacée de rencontrer dans un très bref délai de graves difficultés en matière de balance des paiements, elle peut, conformément aux dispositions prévues par le GATT 1994[^14] et le Mémorandum d’accord sur les dispositions relatives à la balance des paiements[^15] du GATT 1994, adopter des mesures de restriction des échanges, à condition que celles-ci ne portent que sur une durée limitée, qu’elles ne soient pas discriminatoires et qu’elles n’outrepassent pas ce qui est nécessaire pour remédier aux problèmes de la balance des paiements. La préférence est donnée aux mesures fondées sur les prix, qui sont progressivement allégées en fonction de l’amélioration de la balance des paiements et supprimées dès que la situation n’en justifie plus le maintien. La Partie introduisant ces mesures en informe sans délai les autres Parties et le Comité mixte, si possible avant leur introduction, et leur communique le plus tôt possible le calendrier arrêté pour leur suppression. A la demande de l’une des Parties, le Comité mixte examine la nécessité de maintenir les mesures prises.
+<sup>2.</sup> Si l’une des Parties rencontre ou est menacée de rencontrer dans un très bref délai de graves difficultés en matière de balance des paiements, elle peut, conformément aux dispositions prévues par le GATT 1994[^13] et le Mémorandum d’accord sur les dispositions relatives à la balance des paiements[^14] du GATT 1994, adopter des mesures de restriction des échanges, à condition que celles-ci ne portent que sur une durée limitée, qu’elles ne soient pas discriminatoires et qu’elles n’outrepassent pas ce qui est nécessaire pour remédier aux problèmes de la balance des paiements. La préférence est donnée aux mesures fondées sur les prix, qui sont progressivement allégées en fonction de l’amélioration de la balance des paiements et supprimées dès que la situation n’en justifie plus le maintien. La Partie introduisant ces mesures en informe sans délai les autres Parties et le Comité mixte, si possible avant leur introduction, et leur communique le plus tôt possible le calendrier arrêté pour leur suppression. À la demande de l’une des Parties, le Comité mixte examine la nécessité de maintenir les mesures prises.
 
 ###### Art. 24 Procédure d’application de mesures de sauvegarde
 
@@ -244,7 +244,7 @@ et si les situations décrites ci-dessus provoquent ou risquent de provoquer de 
 - b) En ce qui concerne les art. 19 (Dumping), 20 (Mesures d’urgence applicables à l’importation de certains produits) et 22 (Réexportation et pénurie grave), le Comité mixte étudie le dossier ou la situation et peut prendre toute décision propre à mettre fin aux difficultés notifiées par la Partie concernée. Faute d’une telle décision dans les trente jours qui suivent la notification du cas au Comité mixte, la Partie en question peut prendre les mesures nécessaires pour remédier à la situation.
 - c) En ce qui concerne l’art. 32 (Exécution des obligations), la Partie concernée fournit au Comité mixte toutes les informations pertinentes en vue d’un examen approfondi de la situation, afin de parvenir à une solution mutuellement acceptable. Si le Comité mixte ne parvient pas à une solution ou si trois mois se sont écoulés depuis la date de la notification du cas, la Partie concernée peut prendre les mesures appropriées.
 
-<sup>4.</sup> Les mesures de sauvegarde qui ont été prises sont immédiatement notifiées aux autres Parties et au Comité mixte. La portée et la durée de validité de ces mesures se limitent à ce qui est strictement nécessaire pour remédier à la situation qui en a provoqué l’application, et les effets de ces mesures ne doivent pas outrepasser le préjudice causé par la pratique ou les difficultés en question. La priorité est donnée aux mesures qui perturbent le moins le bon fonctionnement du présent Accord. Les mesures prises par la Macédoine à l’encontre d’un acte ou d’une omission d’un Etat de l’AELE ne peuvent affecter que les échanges avec l’Etat en question. Les mesures à l’encontre d’un acte ou d’une omission de la Macédoine ne peuvent être prises que par l’Etat ou les Etats de l’AELE dont les échanges ont été affectés par ledit acte ou ladite omission.
+<sup>4.</sup> Les mesures de sauvegarde qui ont été prises sont immédiatement notifiées aux autres Parties et au Comité mixte. La portée et la durée de validité de ces mesures se limitent à ce qui est strictement nécessaire pour remédier à la situation qui en a provoqué l’application, et les effets de ces mesures ne doivent pas outrepasser le préjudice causé par la pratique ou les difficultés en question. La priorité est donnée aux mesures qui perturbent le moins le bon fonctionnement du présent Accord. Les mesures prises par la Macédoine à l’encontre d’un acte ou d’une omission d’un État de l’AELE ne peuvent affecter que les échanges avec l’État en question. Les mesures à l’encontre d’un acte ou d’une omission de la Macédoine ne peuvent être prises que par l’État ou les États de l’AELE dont les échanges ont été affectés par ledit acte ou ladite omission.
 
 <sup>5.</sup> Les mesures de sauvegarde font l’objet de consultations périodiques au sein du Comité mixte, en vue de leur allégement, de leur remplacement ou de leur suppression dès que la situation n’en justifie plus le maintien.
 
@@ -256,8 +256,8 @@ Aucune disposition du présent Accord n’empêche une Partie de prendre les mes
 
 - a) pour empêcher la divulgation de renseignements contraire à ses intérêts essentiels en matière de sécurité;
 - b) pour protéger ses intérêts essentiels en matière de sécurité et pour le respect d’obligations internationales ou la mise en œuvre de politiques nationales
-  - i) qui ont trait au commerce d’armes, de munitions ou de matériel de guerre – sous réserve que ces mesures ne portent pas atteinte aux conditions de la concurrence pour les produits qui ne sont pas destinés à des usages spécifiquement militaires – ainsi qu’au commerce d’autres marchandises, matériaux ou services tel qu’il est pratiqué, directement ou indirectement, pour assurer l’approvisionnement d’un établissement militaire; ou
-  - ii) qui ont trait à la non-prolifération des armes biologiques ou chimiques, de l’armement nucléaire ou d’autres engins explosifs atomiques; ou
+  - i) qui ont trait au commerce d’armes, de munitions ou de matériel de guerre – sous réserve que ces mesures ne portent pas atteinte aux conditions de la concurrence pour les produits qui ne sont pas destinés à des usages spécifiquement militaires – ainsi qu’au commerce d’autres marchandises, matériaux ou services tel qu’il est pratiqué, directement ou indirectement, pour assurer l’approvisionnement d’un établissement militaire, ou
+  - ii) qui ont trait à la non-prolifération des armes biologiques ou chimiques, de l’armement nucléaire ou d’autres engins explosifs atomiques, ou
   - iii) qui sont adoptées en temps de guerre ou en cas de graves tensions internationales.
 
 ###### Art. 26 Clause évolutive
@@ -270,19 +270,19 @@ Aucune disposition du présent Accord n’empêche une Partie de prendre les mes
 
 <sup>1.</sup> Les Parties reconnaissent l’importance croissante des services et des investissements. Dans leurs efforts visant à développer et à élargir progressivement leur coopération, notamment dans le contexte de l’intégration européenne, elles coopèrent en vue de promouvoir davantage les investissements et de réaliser une libéralisation graduelle et une ouverture réciproque des marchés dans le domaine des échanges de services; ce faisant, elles tiennent compte des travaux pertinents accomplis sous les auspices de l’OMC.
 
-<sup>2.</sup> Les Etats de l’AELE et la Macédoine examinent les développements dans le secteur des services, en vue d’envisager l’adoption de mesures de libéralisation entre eux.
+<sup>2.</sup> Les États de l’AELE et la Macédoine examinent les développements dans le secteur des services, en vue d’envisager l’adoption de mesures de libéralisation entre eux.
 
-<sup>3.</sup> Les Etats de l’AELE et la Macédoine débattent de cette coopération au sein du Comité mixte, aux fins de développer et d’approfondir leurs relations au sens du présent Accord.
+<sup>3.</sup> Les États de l’AELE et la Macédoine débattent de cette coopération au sein du Comité mixte, aux fins de développer et d’approfondir leurs relations au sens du présent Accord.
 
 ###### Art. 28 Assistance technique
 
-En vue de faciliter l’application du présent Accord, les Parties conviennent des modalités d’une assistance technique et d’une coopération de leurs autorités respectives, particulièrement dans les domaines de la propriété intellectuelle, des douanes et des réglementations techniques. A cet effet, elles coordonnent leurs efforts avec les organisations internationales compétentes.
+En vue de faciliter l’application du présent Accord, les Parties conviennent des modalités d’une assistance technique et d’une coopération de leurs autorités respectives, particulièrement dans les domaines de la propriété intellectuelle, des douanes et des réglementations techniques. À cet effet, elles coordonnent leurs efforts avec les organisations internationales compétentes.
 
 ###### Art. 29 Le Comité mixte
 
 <sup>1.</sup> L’exécution du présent Accord est placée sous la surveillance et l’administration d’un Comité mixte agissant simultanément en vertu de la Déclaration signée à Vaduz en mars 1996. Chacune des parties est représentée au sein du Comité mixte.
 
-<sup>2.</sup> Pour assurer la bonne exécution du présent Accord, les Parties se tiennent mutuellement informées et, à la demande de l’une d’entre elles, procèdent à des consultations au sein du Comité mixte. Celui-ci reste attentif à toute possibilité de lever d’autres obstacles au commerce entre les Etats de l’AELE et la Macédoine.
+<sup>2.</sup> Pour assurer la bonne exécution du présent Accord, les Parties se tiennent mutuellement informées et, à la demande de l’une d’entre elles, procèdent à des consultations au sein du Comité mixte. Celui-ci reste attentif à toute possibilité de lever d’autres obstacles au commerce entre les États de l’AELE et la Macédoine.
 
 <sup>3.</sup> Le Comité mixte est habilité à prendre des décisions dans les cas prévus par le présent Accord. Sur les autres sujets, il peut formuler des recommandations.
 
@@ -318,7 +318,7 @@ En vue de faciliter l’application du présent Accord, les Parties conviennent 
 
 <sup>1.</sup> Les Parties prennent toutes les mesures nécessaires à la réalisation des objectifs de l’Accord et à l’exécution des obligations qui leur incombent en vertu de celui-ci.
 
-<sup>2.</sup> Si un Etat de l’AELE estime que la Macédoine, ou si la Macédoine estime qu’un Etat de l’AELE a manqué à une obligation lui incombant en vertu du présent Accord, la Partie en question peut prendre les mesures appropriées dans les conditions et selon la procédure prévues à l’art. 24 (Procédure d’application de mesures de sauvegarde).
+<sup>2.</sup> Si un État de l’AELE estime que la Macédoine, ou si la Macédoine estime qu’un État de l’AELE a manqué à une obligation lui incombant en vertu du présent Accord, la Partie en question peut prendre les mesures appropriées dans les conditions et selon la procédure prévues à l’art. 24 (Procédure d’application de mesures de sauvegarde).
 
 ###### Art. 33 Annexes et protocoles
 
@@ -326,7 +326,7 @@ Les annexes et les protocoles du présent Accord en sont des parties intégrante
 
 ###### Art. 34 Relations commerciales régies par le présent Accord
 
-Le présent Accord s’applique aux relations commerciales entre, d’une part, chacun des Etats de l’AELE et, d’autre part, la Macédoine, mais non pas aux relations commerciales entre les différents Etats de l’AELE, sauf disposition contraire du présent Accord.
+Le présent Accord s’applique aux relations commerciales entre, d’une part, chacun des États de l’AELE et, d’autre part, la Macédoine, mais non pas aux relations commerciales entre les différents États de l’AELE, sauf disposition contraire du présent Accord.
 
 ###### Art. 35 Application territoriale
 
@@ -342,9 +342,9 @@ Les amendements au présent Accord qui ont été approuvés par le Comité mixte
 
 ###### Art. 38 Adhésion
 
-<sup>1.</sup> Tout Etat membre de l’Association européenne de libre-échange peut adhérer au présent Accord, à condition que le Comité mixte, après négociation entre l’Etat candidat et les Parties intéressées, accepte cette adhésion, dont il fixe en même temps les modalités. L’instrument d’adhésion est déposé auprès du dépositaire.
+<sup>1.</sup> Tout État membre de l’Association européenne de libre-échange peut adhérer au présent Accord, à condition que le Comité mixte, après négociation entre l’État candidat et les Parties intéressées, accepte cette adhésion, dont il fixe en même temps les modalités. L’instrument d’adhésion est déposé auprès du dépositaire.
 
-<sup>2.</sup> A l’égard de l’Etat qui décide d’y adhérer, le présent Accord entre en vigueur le premier jour du troisième mois qui suit le dépôt de l’instrument d’adhésion.
+<sup>2.</sup> À l’égard de l’État qui décide d’y adhérer, le présent Accord entre en vigueur le premier jour du troisième mois qui suit le dépôt de l’instrument d’adhésion.
 
 ###### Art. 39 Retrait et extinction
 
@@ -352,23 +352,23 @@ Les amendements au présent Accord qui ont été approuvés par le Comité mixte
 
 <sup>2.</sup> En cas de retrait de la Macédoine, l’Accord expire à la fin du délai de préavis.
 
-<sup>3.</sup> Tout Etat membre de l’AELE qui se retire de la Convention instituant l’Association européenne de libre-échange cesse ipso facto d’être Partie au présent Accord le jour même où son retrait prend effet.
+<sup>3.</sup> Tout État membre de l’AELE qui se retire de la Convention instituant l’Association européenne de libre-échange cesse ipso facto d’être Partie au présent Accord le jour même où son retrait prend effet.
 
 ###### Art. 40 Entrée en vigueur
 
-<sup>1.</sup> Le présent Accord entrera en vigueur le 1<sup>er</sup> janvier 2001 à l’égard des Etats signataires qui ont déposé leurs instruments de ratification ou d’acceptation auprès du dépositaire à cette date, à condition que la Macédoine ait déposé son instrument de ratification ou d’acceptation.
+<sup>1.</sup> Le présent Accord entrera en vigueur le 1<sup>er</sup> janvier 2001 à l’égard des États signataires qui ont déposé leurs instruments de ratification ou d’acceptation auprès du dépositaire à cette date, à condition que la Macédoine ait déposé son instrument de ratification ou d’acceptation.
 
-<sup>2.</sup> A l’égard d’un Etat signataire qui dépose son instrument de ratification ou d’acceptation après le 1<sup>er</sup> janvier 2001, le présent Accord entrera en vigueur le premier jour du troisième mois qui suit le dépôt dudit instrument, à condition que le présent Accord entre en vigueur à l’égard de la Macédoine au plus tard à cette même date.
+<sup>2.</sup> À l’égard d’un État signataire qui dépose son instrument de ratification ou d’acceptation après le 1<sup>er</sup> janvier 2001, le présent Accord entrera en vigueur le premier jour du troisième mois qui suit le dépôt dudit instrument, à condition que le présent Accord entre en vigueur à l’égard de la Macédoine au plus tard à cette même date.
 
 <sup>3.</sup> Chacune des Parties peut, dans la mesure où ses règles constitutionnelles le lui permettent, appliquer provisoirement le présent Accord pendant une période initiale débutant le 1<sup>er</sup> janvier 2001, à condition que le présent Accord soit en vigueur ou provisoirement appliqué à l’égard de la Macédoine au plus tard à partir de la même date. L’application provisoire du présent Accord est notifiée au dépositaire.
 
 ###### Art. 41 Dépositaire
 
-Le gouvernement de la Norvège, agissant en qualité de dépositaire, notifiera à tous les Etats signataires du présent Accord ou qui y ont adhéré le dépôt de tout instrument de ratification ou d’adhésion ainsi que d’acceptation des amendements faits aux termes de l’art. 37 (Amendements), de même que l’entrée en vigueur du présent Accord et des amendements y relatifs faits selon la procédure mentionnée à l’art. 37 (Amendements), sa date d’expiration ou tout retrait de l’Accord.
+Le gouvernement de la Norvège, agissant en qualité de dépositaire, notifiera à tous les États signataires du présent Accord ou qui y ont adhéré le dépôt de tout instrument de ratification ou d’adhésion ainsi que d’acceptation des amendements faits aux termes de l’art. 37 (Amendements), de même que l’entrée en vigueur du présent Accord et des amendements y relatifs faits selon la procédure mentionnée à l’art. 37 (Amendements), sa date d’expiration ou tout retrait de l’Accord.
 
 *En foi de quoi*, les plénipotentiaires soussignés, dûment autorisés à cet effet, ont signé le présent Accord.
 
-Fait à Zurich, le 19 juin 2000, en un exemplaire unique en anglais, qui sera déposé auprès du gouvernement de la Norvège. Le dépositaire transmet des copies certifiées conformes à tous les Etats signataires et à ceux qui adhéreront au présent Accord.
+Fait à Zurich, le 19 juin 2000, en un exemplaire unique en anglais, qui sera déposé auprès du gouvernement de la Norvège. Le dépositaire transmet des copies certifiées conformes à tous les États signataires et à ceux qui adhéreront au présent Accord.
 
 (Suivent les signatures)
 
@@ -376,15 +376,29 @@ Protocole d’entente
 
 # Protocole B
 
-Art. 3 et 4 Cumul des origines1.Les Etats de l’AELE et la Macédoine conviennent de chercher à améliorer les règles d’origine, notamment en incluant la Macédoine dans le système européen de cumul en matière de règles d’origine, afin de développer et de promouvoir la production et le commerce dans la région européenne.
+Art. 3 et 4 Cumul des origines
 
-Art. 15(6) Drawback2.Se référant au par. 6 de l’art. 15, les Etats de l’AELE et la Macédoine conviennent que, à la demande de l’une des Parties au présent Accord, des consultations auront lieu sur les effets négatifs découlant de la dérogation accordée, afin de trouver une solution satisfaisante. Les Etats de l’AELE et la Macédoine conviennent également que les examens du Comité mixte reflètent la pratique qui est appliquée entre la Macédoine et la Communauté européenne.
+1. Les États de l’AELE et la Macédoine conviennent de chercher à améliorer les règles d’origine, notamment en incluant la Macédoine dans le système européen de cumul en matière de règles d’origine, afin de développer et de promouvoir la production et le commerce dans la région européenne.
 
-Art. 11 Réglementations techniques3.Jusqu’à son adhésion à l’OMC, la Macédoine s’efforce de notifier ses projets de réglementations techniques au Secrétariat de l’AELE, afin de se conformer progressivement aux dispositions du par. 3 de l’art. 11 (Réglementations techniques). La Macédoine désigne une institution publique chargée de procéder à ces notifications.
+Art. 15(6) Drawback
 
-Art. 16 Protection de la propriété intellectuelle4.Aux termes de l’Accord EEE[^16], les Etats de l’AELE appliquent une législation qui soit conforme aux dispositions matérielles de la Convention sur le brevet européen[^17] du 5 octobre 1973. L’Islande et la Norvège estiment que les obligations de l’art. 16 (Protection de la propriété intellectuelle) ne diffèrent pas matériellement des obligations découlant de l’Accord EEE.Fait à Zurich, le 19 juin 2000, en un exemplaire unique en anglais, qui sera déposé auprès du gouvernement de la Norvège. Le dépositaire transmet des copies certifiées conformes à tous les Etats signataires et à ceux qui adhéreront au présent Accord.(Suivent les signatures)
+2. Se référant au par. 6 de l’art. 15, les États de l’AELE et la Macédoine conviennent que, à la demande de l’une des Parties au présent Accord, des consultations auront lieu sur les effets négatifs découlant de la dérogation accordée, afin de trouver une solution satisfaisante. Les États de l’AELE et la Macédoine conviennent également que les examens du Comité mixte reflètent la pratique qui est appliquée entre la Macédoine et la Communauté européenne.
 
-# Liste des annexes[^18]
+Art. 11 Réglementations techniques
+
+3. Jusqu’à son adhésion à l’OMC, la Macédoine s’efforce de notifier ses projets de réglementations techniques au Secrétariat de l’AELE, afin de se conformer progressivement aux dispositions du par. 3 de l’art. 11 (Réglementations techniques). La Macédoine désigne une institution publique chargée de procéder à ces notifications.
+
+Art. 16 Protection de la propriété intellectuelle
+
+4. Aux termes de l’Accord EEE[^15], les États de l’AELE appliquent une législation qui soit conforme aux dispositions matérielles de la Convention sur le brevet européen[^16] du 5 octobre 1973. L’Islande et la Norvège estiment que les obligations de l’art. 16 (Protection de la propriété intellectuelle) ne diffèrent pas matériellement des obligations découlant de l’Accord EEE.
+
+Fait à Zurich, le 19 juin 2000, en un exemplaire unique en anglais, qui sera déposé auprès du gouvernement de la Norvège. Le dépositaire transmet des copies certifiées conformes à tous les États signataires et à ceux qui adhéreront au présent Accord.
+
+(Suivent les signatures)
+
+Table des matières
+
+# Liste des annexes[^17]
 
 |  | ***Record of Understanding – Protocole d’entente*** |
 |---|---|
@@ -397,21 +411,21 @@ Art. 16 Protection de la propriété intellectuelle4.Aux termes de l’Accord EE
 | **Annex V** | Referred to in Article 16 – Protection of intellectual property |
 | **Annex VI** | Referred to in Article 31 – Constitution and functioning of the arbitral tribunal |
 | **Protocol A** | Referred to in Sub-paragraph (b) of Article 2 – Processed agricultural products |
-|  | Table I to Protocol A |
-|  | Table II to Protocol A – Iceland |
-|  | Table III to Protocol A – Liechtenstein, Switzerland |
-|  | Table IV to Protocol A – Norway |
-|  | Table V to Protocol A – Macedonia |
+|  | Table I to Protocol A– EFTA |
+|  | Table II to Protocol A – Macedonia |
 | **Protocol B** | Referred to in paragraph 1 of Article 3 – Concerning the definition of the concept of «originating products» and methods of administrative co-operation |
 |  | Annex I – Introductory notes |
-|  | Annex II – List of working or processing required to be carried out on <br>non-originating materials in order that the product manufactured can obtain originating status |
-|  | Annex III – Specimens of movement certificate EUR.1 and application for a movement certificate EUR.1 |
-|  | Annex IV – Text of the invoice declaration |
-|  | Annex V – Continuation of the implementation of the harmonized preferential rules of origin |
+|  | Annex II – List Rules |
+|  | Annex III A – Movement Certificate EUR.1 |
+|  | Annex III B – Movement Certificate EUR-MED |
+|  | Annex IV A – Invoice Declaration |
+|  | Annex IV B – Invoice Declaration EUR-MED |
+|  | Annex V – List of Countries |
 |  | Joint Declaration |
 | **Protocol C** | Referred to in Article 10 – State monopolies |
 | **Protocol D** | Referred to in Article 35 – Territorial application |
 |  | **Joint Committee Decisions** |
+| No 1-21 | Amending Protocol B |
 | No 4-08 | Amendments to Protocol B |
 | No 3-08 | Annex I |
 | No 2-08 | Protocol A – Referred to in Sub-paragraph (b) of Article 2 – Processed agricultural products |
@@ -425,32 +439,31 @@ Art. 16 Protection de la propriété intellectuelle4.Aux termes de l’Accord EE
 | No 2-03 | Establishment of a Sub-Committee on customs and origin matters |
 | No 1-03 | Rules of procedure for the Joint Committee |
 
-# Champ d’application le 19 août 2003
+Champ d’application le 19 août 2003
 
-| Etats parties | Ratification |  | Entrée en vigueur |  |
+| États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Islande | 3 mai | 2002 | 1<sup>er</sup> août | 2002 |
-| Liechtenstein<sup>a</sup> | 21 août | 2001 | 1<sup>er</sup> mai | 2002 |
-| Macédoine<sup>a</sup> | 14 février | 2002 | 1<sup>er</sup> mai | 2002 |
-| Norvège<sup>a</sup> | 15 juin | 2001 | 1<sup>er</sup> mai | 2002 |
-| Suisse<sup>a</sup> | 7 juin | 2001 | 1<sup>er</sup> mai | 2002 |
-| <sup>a</sup> | Le 1<sup>er</sup> mai 2002 l’Accord est entré en vigueur entre le Liechtenstein, la Macédoine, <br>la Norvège et la Suisse. |  |  |  |
+| Liechtenstein <sup>a</sup> | 21 août | 2001 | 1<sup>er</sup> mai | 2002 |
+| Macédoine <sup>a</sup> | 14 février | 2002 | 1<sup>er</sup> mai | 2002 |
+| Norvège <sup>a</sup> | 15 juin | 2001 | 1<sup>er</sup> mai | 2002 |
+| Suisse <sup>a</sup> | 7 juin | 2001 | 1<sup>er</sup> mai | 2002 |
+| <sup>a</sup> Le 1<sup>er</sup> mai 2002 l’Accord est entré en vigueur entre le Liechtenstein, la Macédoine, <br>la Norvège et la Suisse. |  |  |  |  |
 
-[^1]: Traduction du texte original anglais.
-[^2]: Art. 1 al. 1 let. a de l’AF du 14 mars 2001 (RO 2004 363)
-[^3]: RS 0.120
-[^4]: RS 0.632.20
-[^5]: RS 0.632.11
-[^6]: Les annexes et les protocoles ne sont pas publiés au RO. Ils peuvent être obtenues auprès de l’OFCL, Diffusion des publications, 3003 Berne.
-[^7]: RS 0.632.20, Annexe 1A.1
-[^8]: RS 0.632.231.422
-[^9]: RS 0.632.20,Annexe 1.C
-[^10]: RS 0.632.20, Annexe 1A.1
-[^11]: RS 0.632.20,Annexe 1A.13
-[^12]: RS 0.632.20, Annexe 1A.1
-[^13]: RS 0.632.20,Annexe 1A.8
-[^14]: RS 0.632.20, Annexe 1A.1
-[^15]: RS 0.632.20,Annexe 1A.1c
-[^16]: FF 1992 VI 53
-[^17]: RS 0.232.142.2
-[^18]: Ces documents (publiés en partie au RO 2004 365) (à l’exception du protocole d’entente) ne sont publiés ni au RO ni au RS (voir RO 2010 4531 5433). Ils ne sont disponibles qu’en anglais et peuvent être consultés sur le site Internet de l’AELE, à l’adresse suivante: http://www.efta.int/free-trade/free-trade-agreements/macedonia/
+[^1]: Art. 1 al. 1 let. a de l’AF du 14 mars 2001 (RO 2004 363)
+[^2]: RS 0.120
+[^3]: RS 0.632.20
+[^4]: RS 0.632.11
+[^5]: Les annexes et les protocoles ne sont pas publiés au RO. Ils peuvent être obtenues auprès de l’OFCL, Diffusion des publications, 3003 Berne.
+[^6]: RS 0.632.20, Annexe 1A.1
+[^7]: RS 0.632.231.422
+[^8]: RS 0.632.20,Annexe 1C
+[^9]: RS 0.632.20, Annexe 1A.1
+[^10]: RS 0.632.20,Annexe 1A.13
+[^11]: RS 0.632.20, Annexe 1A.1
+[^12]: RS 0.632.20,Annexe 1A.8
+[^13]: RS 0.632.20, Annexe 1A.1
+[^14]: RS 0.632.20,Annexe 1A.1c
+[^15]: FF 1992 VI 53
+[^16]: RS 0.232.142.2
+[^17]: Ces documents (publiés en partie au RO 2004 365) (à l’exception du protocole d’entente) ne sont publiés ni au RO ni au RS (voir RO 2010 4531, 5433; 2021 644; 2022 180). Ils peuvent être obtenus en version originale anglaise auprès de l’Office fédéral des constructions et de la logistique, Diffusions publications, 3003 Berne, et sont disponibles sur le site Internet de l’AELE, à l’adresse suivante: www.efta.int > Global Trade relations > Free Trade Agreements > North Macedonia
