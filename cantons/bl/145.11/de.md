@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207891/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/221858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Sicherheitsdirektion *
-Vom 23. Oktober 1984 (Stand 1. August 2021)
-
+Vom 23. Oktober 1984 (Stand 1. April 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 20 Abs. 4 und § 24 des Gesetzes vom 28. September 20171)
 über die Organisation des Regierungsrats und der Verwaltung des Kantons
@@ -38,14 +37,16 @@ Begutachtung der vom Regierungsrat zugewiesenen Rechtsfragen,
 3.
 Massnahmen staatsrechtlicher Natur im Verkehr mit anderen Kantonen, dem Bund oder dem Ausland,
 4. * Aufsicht über das Erbschafts-, das Grundbuch-, das Betreibungsund Konkurswesen sowie die Handelsregisterführung;
+4bis. * Vorbereitung von Entscheiden betreffend Umwandlung, Aufhebung
+und Löschung von Stiftungen unter kommunaler Aufsicht gemäss
+Art. 85, 86, 88 und 89 ZGB bzw. § 52 EG ZGB,
 5. * Aufsicht über die Kindes- und Erwachsenenschutzbehörden; Aufgaben der kantonalen Zentralbehörde für internationalen Kindes- und
 Erwachsenenschutz,
-6. * die Strafverfolgung,
+*
+6.
+die Strafverfolgung,
 7. * …
 8. * Bürgerrechtswesen,
-9. * …
-10. * Zivilstandswesen,
-11. * Integrationsfragen,
 1) SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
@@ -60,6 +61,9 @@ b. *
 
 c. *
 
+9. * …
+10. * Zivilstandswesen,
+11. * Integrationsfragen,
 12. * Kindesschutz- und Familienfragen,
 13. * Entbindungen vom Amtsgeheimnis für Dienststellenleitungen und
 Mitarbeitende der Sicherheitsdirektion.
@@ -88,7 +92,8 @@ Identitätskarten),
 12. Bewilligungen, Vollzug und Aufsicht im Bereich des Reisendengewerbes,
 13. Bewilligungen, Vollzug und Aufsicht im Bereich des Gastgewerbes
 und des Alkoholverkaufs,
-14. * Bewilligungen, Vollzug und Aufsicht im Bereich des Sammlungswesens, der Kleinspiele (Kleinlotterien, lokale Sportwetten, kleine Pokerturniere, kleine Geschicklichkeitsspiele), Vollzug und Aufsicht der
+*
+14. Bewilligungen, Vollzug und Aufsicht im Bereich des Sammlungswesens, der Kleinspiele (Kleinlotterien, lokale Sportwetten, kleine Pokerturniere, kleine Geschicklichkeitsspiele), Vollzug und Aufsicht der
 Kleinspiele an Unterhaltungsanlässen (Tombola, Lottospiele), sowie
 Erhebung von Abgaben auf Geschicklichkeitsspielautomaten;
 15. Aufsicht über das Filmwesen,
@@ -102,12 +107,6 @@ Vollzug der Militärgesetzgebung und der Verfügungen des Departements für Vert
 Vollzug des Gesetzes über Beiträge an Schiessanlagen,
 3.
 Vollzug der Vorschriften über den Wehrpflichtersatz,
-4.
-Aufsicht über das Schiesswesen ausser Dienst und Ernennung der
-kantonalen Schiesskommission,
-*
-5.
-Vollzug der Militärgesetzgebung,
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -116,11 +115,15 @@ GS 28.710
 145.11
 
 3
+4.
+5. *
 6. *
-
 7. *
 8.
 
+Aufsicht über das Schiesswesen ausser Dienst und Ernennung der
+kantonalen Schiesskommission,
+Vollzug der Militärgesetzgebung,
 Vollzug der Gesetzgebung über den Bevölkerungsschutz, den Zivilschutz, den Kulturgüterschutz und der wirtschaftlichen Landesversorgung,
 …
 Sicherstellung der Einsatzbereitschaft der Schadenplatzkommandos.
@@ -128,7 +131,7 @@ Sicherstellung der Einsatzbereitschaft der Schadenplatzkommandos.
 § 2
 Dienststellen
 1
-Die Gliederung der Direktion in Dienststellen richtet sich nach § 10 der Verordnung vom 19. Dezember 20171) zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft. *
+Die Gliederung der Direktion in Dienststellen richtet sich nach § 10 der Verordnung vom 19. Dezember 20172) zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft. *
 a. * …
 b. * …
 c. * …
@@ -161,9 +164,7 @@ Geschäftsleitung
 Die Geschäftsleitung setzt sich aus folgenden Mitgliedern zusammen: *
 a. * der Direktionsvorsteherin oder dem Direktionsvorsteher;
 b. * der Generalsekretärin oder dem Generalsekretär;
-c. * 4 Dienststellenleiterinnen oder Dienststellenleitern, die von der Direktionsvorsteherin oder vom Direktionsvorsteher bestimmt werden;
-
-1) SGS 140.11
+2) SGS 140.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -173,6 +174,9 @@ GS 28.710
 
 145.11
 
+c. *
+
+4 Dienststellenleiterinnen oder Dienststellenleitern, die von der Direktionsvorsteherin oder vom Direktionsvorsteher bestimmt werden;
 d. * der Leiterin oder dem Leiter Kommunikation.
 Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen
 zur Teilnahme an den Sitzungen der Geschäftsleitung einladen.
@@ -198,14 +202,14 @@ Befugnisse der Dienststellen
 1
 Die Befugnis der Dienststellen, Verfügungen zu erlassen, richtet sich nach
 der Gesetzgebung und den Vorschriften dieser Verordnung (§ 20 Abs. 4
-RVOG BL1)). *
+RVOG BL3)). *
 2
 Die Befugnis der Abteilungen und Ressorts, Verfügungen zu erlassen, richtet
 sich nach der Gesetzgebung. Soweit ihre Abteilungen und Ressorts von der
 Dienststelle mit der selbständigen Erledigung von Aufgaben beauftragt sind,
 erlassen und unterzeichnen sie die Verfügungen im Namen der Dienststellen.
 3
-Die Dienststelle, welche die Verfügung erlassen hat, stellt die Rechtskraftbescheinigung gemäss § 30 Abs. 3 Bst. a der Verordnung vom 30. November 20042) zum Verwaltungsverfahrensgesetz Basel-Landschaft (Vo VwVG BL)
+Die Dienststelle, welche die Verfügung erlassen hat, stellt die Rechtskraftbescheinigung gemäss § 30 Abs. 3 Bst. a der Verordnung vom 30. November 20044) zum Verwaltungsverfahrensgesetz Basel-Landschaft (Vo VwVG BL)
 aus. *
 § 5*
 Dienststellenleiterinnen und Dienststellenleiter
@@ -216,9 +220,8 @@ Sie oder er kann die Unterschriftsberechtigung an Mitarbeitende delegieren,
 unter Vorbehalt von § 4 Abs. 2 2. Satz.
 3
 Sie oder er erlässt die Stellenbeschriebe für die Abteilungs- und Ressortleiterinnen und -leiter. *
-
-1) SGS 140
-2) SGS 175.11
+3) SGS 140
+4) SGS 175.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -227,9 +230,10 @@ GS 28.710
 145.11
 
 5
-4
 
 Die Delegation der Unterschriftsberechtigung und die Stellenbeschriebe bedürfen der Genehmigung der Direktionsvorsteherin oder des Direktionsvorstehers. *
+4
+
 § 5a *
 Direktionskonferenz
 1
@@ -563,13 +567,13 @@ Verfügung über den allfälligen Beschwerdeverzicht;
 7. * …
 8. * Verfügungen und Entscheide im Bereich des Zivilstandswesens, die gemäss Bundesrecht und kantonalem Recht in die Zuständigkeit der Aufsichtsbehörde fallen;
 9. * Bewilligung betreffend Verlängerung der Deliberationsfrist gemäss
-Art. 576 sowie 587 Abs. 2 ZGB1);
+Art. 576 sowie 587 Abs. 2 ZGB5);
 *
 10. Verfügungen betreffend die Führung des Handelsregisters;
 11. * von Amtes wegen zu erhebende Klagen auf Ungültigkeit der Ehe und der
 eingetragenen Partnerschaft.
 
-1) SR 210
+5) SR 210
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -585,7 +589,7 @@ Amt für Migration und Bürgerrecht *
 Das Amt für Migration und Bürgerrecht hat folgende Aufgaben: *
 a. * Vollzug der Bundesvorschriften über das Ausländer- und Asylwesen;
 b. * Vollzug der strafrechtlichen Landesverweisung gemäss den Art. 66a–66d
-des Schweizerischen Strafgesetzbuchs2);
+des Schweizerischen Strafgesetzbuchs6);
 c. * Vollzug der Bürgerrechtsgesetzgebung.
 2
 Es umfasst folgende Abteilungen:
@@ -623,7 +627,7 @@ Leitung (Polizeikommandantin oder Polizeikommandant),
 b. * …
 c. * Sicherheitspolizei,
 d. * Kriminalpolizei,
-2) SR 311.0
+6) SR 311.0
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -683,7 +687,6 @@ Kantonsgericht in solchen Verfahren, soweit diese Aufgaben nicht von
 der sachlich zuständigen Dienststelle oder Direktion wahrgenommen werden.
 2
 Der Landrat, der Regierungsrat und die Direktionsvorsteherin oder der Direktionsvorsteher können dem Rechtsdienst von Regierungsrat und Landrat weitere Aufgaben rechtlicher Natur übertragen. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -691,10 +694,11 @@ GS 28.710
 145.11
 
 13
-3
 
 Die Sekretariatsarbeiten für den Rechtsdienst von Regierungsrat und Landrat
 besorgt das Sekretariat des Generalsekretariats der Sicherheitsdirektion. *
+3
+
 § 19 *
 
 …
@@ -702,8 +706,8 @@ besorgt das Sekretariat des Generalsekretariats der Sicherheitsdirektion. *
 § 19a * Aufgaben der Staatsanwaltschaft
 1
 Die Aufgaben der Staatsanwaltschaft richten sich nach der Schweizerischen
-Strafprozessordnung1) sowie dem Einführungsgesetz zur Schweizerischen
-Strafprozessordnung2).
+Strafprozessordnung7) sowie dem Einführungsgesetz zur Schweizerischen
+Strafprozessordnung8).
 § 19b * Administrative Zuordnung sowie Leitung
 1
 Die Staatsanwaltschaft ist administrativ und organisatorisch der Sicherheitsdirektion zugeordnet.
@@ -735,11 +739,10 @@ Hauptabteilung Strafbefehle.
 § 19e * Geschäftsleitung
 1
 Die Zusammensetzung und die Aufgaben der Geschäftsleitung richten sich
-nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung 3).
-
-1) SR 312.0
-2) SGS 250
-3) SGS 250
+nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung 9).
+7) SR 312.0
+8) SGS 250
+9) SGS 250
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -748,10 +751,11 @@ GS 28.710
 145.11
 
 14
-2
 
 Die Geschäftsleitung wird von der Ersten Staatsanwältin oder dem Ersten
 Staatsanwalt geleitet.
+2
+
 § 19f
 
 …
@@ -759,13 +763,13 @@ Staatsanwalt geleitet.
 § 19g * Sachliche Zuständigkeit
 1
 Die Allgemeinen Hauptabteilungen sind für alle Delikte des Schweizerischen
-Strafgesetzbuchs1), des Nebenstrafrechts des Bundes sowie gemäss den
+Strafgesetzbuchs10), des Nebenstrafrechts des Bundes sowie gemäss den
 kantonalen Gesetzen zuständig.
 2
 Die Hauptabteilung Betäubungsmitteldelikte und Organisierte Kriminalität ist,
 unter Vorbehalt der Zuständigkeit der Bundesorgane, zuständig für:
 a.
-die Verfolgung von Vergehen und Verbrechen gemäss Betäubungsmittelgesetz2);
+die Verfolgung von Vergehen und Verbrechen gemäss Betäubungsmittelgesetz11);
 b.
 die Verfolgung von Straftaten, die von einer Personenmehrheit ausgehen,
 deren Organisationsgrad jener einer blossen Bande deutlich übersteigt
@@ -796,10 +800,10 @@ Vergehen, sofern:
 1.
 sie mit wenig Untersuchungshandlungen verbunden sind und
 2.
-voraussichtlich keine Zwangsmassnahmen (ausgenommen Vorladungen gemäss Art. 201–205 der Schweizerischen Strafprozessordnung3)) erforderlich sind und
-1) SR 311.0
-2) SR 812.121
-3) SR 312.0
+voraussichtlich keine Zwangsmassnahmen (ausgenommen Vorladungen gemäss Art. 201–205 der Schweizerischen Strafprozessordnung12)) erforderlich sind und
+10) SR 311.0
+11) SR 812.121
+12) SR 312.0
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -829,24 +833,19 @@ Die Erste Staatsanwältin oder der Erste Staatsanwalt kann jederzeit Strafverfah
 Änderungen bisherigen Rechts
 1
 Die Regierungsratsverordnung über die Dienstordnung der Militärverwaltung
-vom 19. September 19782) wird wie folgt geändert: ...3)
+vom 19. September 197813) wird wie folgt geändert: ...14)
 2
 Die Regierungsratsverordnung über die Organisation der Kantonspolizei vom
-10. Dezember 19744) wird wie folgt geändert: ...5)
+10. Dezember 197415) wird wie folgt geändert: ...16)
 § 22
 Inkrafttreten
 1
 Diese Ordnung tritt am 1. November 1984 in Kraft.
 
-2)
-3)
-4)
-5)
-
-GS 26.779
-GS 28.717
-GS 25.671
-GS 28.717
+13) GS 26.779
+14) GS 28.717
+15) GS 25.671
+16) GS 28.717
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -856,8 +855,8 @@ GS 28.710
 
 16
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1254,7 +1253,7 @@ GS 28.710
 145.11
 
 17
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1681,7 +1680,7 @@ GS 28.710
 145.11
 
 18
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2108,7 +2107,7 @@ GS 28.710
 145.11
 
 19
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2535,7 +2534,7 @@ GS 28.710
 145.11
 
 20
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2962,7 +2961,7 @@ GS 28.710
 145.11
 
 21
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3389,7 +3388,7 @@ GS 28.710
 145.11
 
 22
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3438,6 +3437,16 @@ GS 2020.119
 geändert
 
 GS 2020.119
+
+13.04.2021
+
+01.04.2022
+
+§ 1 Abs. 1, lit. a., 4bis.
+
+eingefügt
+
+GS 2021.039
 
 22.06.2021
 
@@ -3500,7 +3509,7 @@ GS 28.710
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3597,6 +3606,16 @@ GS 33.584
 geändert
 
 GS 2017.079
+
+§ 1 Abs. 1, lit. a., 4bis.
+
+13.04.2021
+
+01.04.2022
+
+eingefügt
+
+GS 2021.039
 
 § 1 Abs. 1, lit. a., 5.
 
@@ -3878,16 +3897,6 @@ geändert
 
 GS 2017.079
 
-§ 1 Abs. 1, lit. c., 6.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -3897,13 +3906,23 @@ GS 28.710
 24
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 1 Abs. 1, lit. c., 6.
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.079
 
 § 1 Abs. 1, lit. c., 7.
 
@@ -4305,16 +4324,6 @@ eingefügt
 
 GS 36.663
 
-§5
-
-17.12.2002
-
-01.01.2003
-
-totalrevidiert
-
-GS 34.760
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -4324,13 +4333,23 @@ GS 28.710
 25
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§5
+
+17.12.2002
+
+01.01.2003
+
+totalrevidiert
+
+GS 34.760
 
 § 5 Abs. 3
 
@@ -4732,16 +4751,6 @@ aufgehoben
 
 GS 2020.052
 
-§ 6c Abs. 1, lit. g.
-
-04.02.2020
-
-01.01.2021
-
-eingefügt
-
-GS 2020.014
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -4751,13 +4760,23 @@ GS 28.710
 26
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 6c Abs. 1, lit. g.
+
+04.02.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.014
 
 § 6d
 
@@ -5159,16 +5178,6 @@ aufgehoben
 
 GS 2017.079
 
-§ 12 Abs. 4, lit. a., 3.
-
-04.12.2012
-
-01.01.2013
-
-geändert
-
-GS 37.1145
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -5178,13 +5187,23 @@ GS 28.710
 27
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 12 Abs. 4, lit. a., 3.
+
+04.12.2012
+
+01.01.2013
+
+geändert
+
+GS 37.1145
 
 § 12 Abs. 4, lit. a., 5.
 
@@ -5586,16 +5605,6 @@ aufgehoben
 
 GS 2018.040
 
-§ 12b Abs. 1, lit. 7.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -5605,13 +5614,23 @@ GS 28.710
 28
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 12b Abs. 1, lit. 7.
+
+12.12.2017
+
+01.01.2018
+
+eingefügt
+
+GS 2017.079
 
 § 12b Abs. 1, lit. 7.
 
@@ -6013,16 +6032,6 @@ eingefügt
 
 GS 38.138
 
-§ 19c
-
-04.06.2013
-
-01.07.2013
-
-eingefügt
-
-GS 38.138
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -6032,13 +6041,23 @@ GS 28.710
 29
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 19c
+
+04.06.2013
+
+01.07.2013
+
+eingefügt
+
+GS 38.138
 
 § 19d
 
