@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "311"
 title: "Finanzkontrollgesetz Basel-Landschaft"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/311/versions/1972/show_as_json"
+version: "2022-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/311/versions/3300/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3811"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Finanzkontrollgesetz Basel-Landschaft
 
-Vom 10.12.2008 (Stand 01.01.2018)
+Vom 10.12.2008 (Stand 01.04.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -35,7 +35,7 @@ beschliesst[^2]
 
 <sup>2</sup> Die Finanzkontrolle ist fachlich unabhängig und selbstständig.
 
-<sup>3</sup> Der Landrat, der Regierungsrat, die Landeskanzlei, der Ombudsman, die Datenschutz-Aufsichtsstelle, das Kantonsgericht, die verwaltungsexternen Organisationen und die Finanzkontrolle sorgen dafür, dass alles unterlassen wird, was die Unabhängigkeit der Finanzkontrolle gefährden könnte.
+<sup>3</sup> Der Landrat, der Regierungsrat, die Landeskanzlei, die Ombudsperson, die Datenschutz-Aufsichtsstelle, das Kantonsgericht, die verwaltungsexternen Organisationen und die Finanzkontrolle sorgen dafür, dass alles unterlassen wird, was die Unabhängigkeit der Finanzkontrolle gefährden könnte. \*
 
 <sup>4</sup> Niemand ist befugt, der Finanzkontrolle in ihrem Aufsichtsbereich Revisionen zu untersagen.
 
@@ -152,7 +152,7 @@ beschliesst[^2]
 <sup>1</sup> Der Finanzaufsicht durch die Finanzkontrolle unterliegen vorbehältlich Spezialbestimmungen in anderen Gesetzen:
 
 - a. das Rechnungswesen des Landrates;
-- b. der Ombudsman;
+- b. \* die Ombudsperson;
 - c. die Datenschutz-Aufsichtsstelle;
 - d. die Landeskanzlei;
 - e. die Direktionen und deren Dienststellen;
@@ -249,7 +249,7 @@ beschliesst[^2]
 
 ###### § 25 Dokumentation
 
-<sup>1</sup> Beschlüsse und Verfügungen des Landrates, der Regierung, der Direktionen, der Landeskanzlei, des Ombudsmans und der Datenschutz-Aufsichtsstelle, die den Finanzhaushalt des Kantons betreffen, sind der Finanzkontrolle und der Finanz- und Kirchendirektion unaufgefordert und ohne Verzug zuzustellen. Die Finanzkontrolle kann Ausnahmen zulassen.
+<sup>1</sup> Beschlüsse und Verfügungen des Landrats, des Regierungsrats, der Direktionen, der Landeskanzlei, der Ombudsperson und der Datenschutz-Aufsichtsstelle, die den Finanzhaushalt des Kantons betreffen, sind der Finanzkontrolle und der Finanz- und Kirchendirektion unaufgefordert und ohne Verzug zuzustellen. Die Finanzkontrolle kann Ausnahmen zulassen. \*
 
 <sup>2</sup> Die Landeskanzlei stellt alle Beschlüsse des Regierungsrates und des Landrates, die den Finanzhaushalt betreffen, der Finanzkontrolle und der Finanz- und Kirchendirektion zu.
 
@@ -297,7 +297,7 @@ GS 36.1117
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2715)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12370)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -320,12 +320,17 @@ GS 36.1117
 | 01.06.2017 | 01.01.2018 | § 8 Abs. 2 | geändert | GS 2017.063 |
 | 01.06.2017 | 01.01.2018 | § 8 Abs. 3 | eingefügt | GS 2017.063 |
 | 01.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.063 |
+| 13.01.2022 | 01.04.2022 | § 2 Abs. 3 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 14 Abs. 1, Bst. b. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 25 Abs. 1 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.043 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 10.12.2008 | 01.07.2009 | Erstfassung | GS 36.1117 |
+| § 2 Abs. 3 | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
 | § 5 Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
 | § 7 Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
 | § 7 Abs. 2, Bst. a. | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.063 |
@@ -341,7 +346,10 @@ GS 36.1117
 | § 12 Abs. 4 | 11.12.2013 | 01.04.2014 | eingefügt | GS 2014.024 |
 | § 12 Abs. 5 | 11.12.2013 | 01.04.2014 | eingefügt | GS 2014.024 |
 | § 12a | 11.12.2013 | 01.04.2014 | eingefügt | GS 2014.024 |
+| § 14 Abs. 1, Bst. b. | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
+| § 25 Abs. 1 | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
 | Anhang 1 | 01.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.063 |
+| Anhang 1 | 13.01.2022 | 01.04.2022 | Inhalt geändert | GS 2022.043 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 12. Februar 2009.
