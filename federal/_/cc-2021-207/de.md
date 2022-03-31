@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/207"
 title: "Verordnung des EDI vom 24. März 2021 über die Sachkundenachweise für Behandlungen zu kosmetischen Zwecken mit nichtionisierender Strahlung und Schall"
 lang: "de"
-version: "2021-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/207/20210518/de/xml/fedlex-data-admin-ch-eli-cc-2021-207-20210518-de-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/207/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2021-207-20220401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des EDI <br>über die Sachkundenachweise <br>für Behandlungen zu kosmetischen Zwecken <br>mit nichtionisierender Strahlung und Schall
 
-vom 24. März 2021 (Stand am 18. Mai 2021)
+vom 24. März 2021 (Stand am 1. April 2022)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -62,22 +62,22 @@ Anhang
 
 - 1. Die nachstehenden Sachkundenachweise berechtigen zur Durchführung der Behandlungen nach Anhang 2 Ziffer 1 V-NISSG:
 
-| Bezeichnung Sachkundenachweis (SN) | Zulässige Behandlungen nach Anhang 2 Ziffer 1 V-NISSG | Prüfungsstellen |
+| Bezeichnung Sachkundenachweis (SN) | Zulässige Behandlungen nach Anhang 2 Ziffer 1 <br>V-NISSG | Prüfungsstellen |
 |---|---|---|
-| SN Laser-Akupunktur | Akupunktur mittels Laser |  |
-| SN Haarentfernung mit Laser | Entfernung von Haaren mit Laser |  |
-| SN Haarentfernung mit hochenergetisch gepulstem nichtkohärenten Licht (IPL) | Entfernung von Haaren mit hochenergetisch gepulstem <br>nichtkohärentem Licht (IPL) |  |
-| SN Permanent-Make-up und Tattoo | Entfernung von Permanent-Make-up und Tätowierungen <br>mittels Laser vorbehältlich Anhang 2 Ziffer 2.2 V‑NISSG |  |
-| SN Haut und Pigmentierung | Behandlung von Akne, Falten, Narben, postinflammatorischer Hyperpigmentierung, Striae sowie Couperose, Blutschwämmchen und Spinnennävi, die kleiner als oder gleich 3 mm sind vorbehältlich Anhang 2 Ziffer 2.2 V-NISSG |  |
-| SN Cellulite und Fettpolster | Behandlung von Cellulite und Fettpolster |  |
+| SN Laser-Akupunktur | Akupunktur mittels Laser | [tab] |
+| SN Haarentfernung mit Laser | Entfernung von Haaren mit Laser | – ASEPIB - Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté, Rue des Platanes 53, 1752 Villars-sur-Glâne – Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Schweizerischer Laserschutzverband, Leimgrubenweg 9, 4053 Basel |
+| SN Haarentfernung mit hochenergetisch gepulstem nichtkohärenten Licht (IPL) | Entfernung von Haaren mit hochenergetisch gepulstem nichtkohärentem Licht (IPL) | – ASEPIB – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté, Rue des Platanes 53, 1752 Villars-sur-Glâne– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar |
+| SN Permanent-Make-up und Tattoo | Entfernung von Permanent-Make-up und Tätowierungen mittels Laser vorbehältlich Anhang 2 Ziffer 2.2 V‑NISSG |  |
+| SN Haut und Pigmentierung | Behandlung von Akne, Falten, Narben, postinflammatorischer Hyperpigmentierung, Striae sowie Couperose, Blutschwämmchen und Spinnennävi, die kleiner als oder gleich 3 mm sind vorbehältlich Anhang 2 Ziffer 2.2 V-NISSG | – ASEPIB – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté, Rue des Platanes 53, 1752 Villars-sur-Glâne– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar |
+| SN Cellulite und Fettpolster | Behandlung von Cellulite und Fettpolster | – ASEPIB – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté, Rue des Platanes 53, 1752 Villars-sur-Glâne– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar |
 | SN Nagelpilz | Behandlung von Nagelpilz |  |
 
 - 2. Die SN enthalten die folgenden Angaben:
-- a. Bezeichnung des SN gemäss Anhang Ziffer 1
-- b. Vorname und Name der Person, welche den SN erlangt hat
-- c. Geburtsdatum der Person, welche den SN erlangt hat
-- d. Zulässige Behandlung gemäss Anhang Ziffer 1 dieser Verordnung und Anhang 2 Ziffer 1 V-NISSG
-- e. Name der Prüfungsstelle gemäss Anhang Ziffer 1
-- f. Daten und Orte der Prüfungen
+- a. Bezeichnung des SN gemäss Anhang Ziffer 1;
+- b. Vorname und Name der Person, welche den SN erlangt hat;
+- c. Geburtsdatum der Person, welche den SN erlangt hat;
+- d. Zulässige Behandlung gemäss Anhang Ziffer 1 dieser Verordnung und Anhang 2 Ziffer 1 V-NISSG;
+- e. Name der Prüfungsstelle gemäss Anhang Ziffer 1;
+- f. Daten und Orte der Prüfungen.
 
 [^1]: SR 814.711
