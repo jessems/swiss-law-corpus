@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/207"
 title: "Ordonnance du DFI du 24 mars 2021 sur les attestations de compétences pour les traitements à visées esthétiques à l’aide de rayonnement non ionisant et de son"
 lang: "fr"
-version: "2021-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/207/20210518/fr/xml/fedlex-data-admin-ch-eli-cc-2021-207-20210518-fr-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/207/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2021-207-20220401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du DFI <br>sur les attestations de compétences <br>pour les traitements à visées esthétiques à l’aide <br>de rayonnement non ionisant et de son
 
-du 24 mars 2021 (Etat le 18 mai 2021)
+du 24 mars 2021 (Etat le 1<sup>er</sup> avril 2022)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -62,22 +62,22 @@ Annexe
 
 - 1. Les attestations de compétences indiquées ci-dessous autorisent à réaliser les traitements indiqués dans l’annexe 2, ch. 1, O-LRNIS:
 
-| Désignation de l’attestation de compétences (AC) | Traitements autorisés selon l’annexe 2, ch. 1, O-LRNIS | Organisme responsable de l’examen |
+| Désignation de l’attestation de compétences (AC) | Traitements autorisés selon l’annexe 2, ch. 1, O-LRNIS | Organismes responsables de l’examen |
 |---|---|---|
 | AC Acupuncture au moyen d’un laser | Acupuncture au moyen d’un laser |  |
-| AC Élimination du système pileux <br>au moyen d’un laser | Élimination du système pileux au moyen d’un laser |  |
-| AC Élimination du système pileux au moyen de sources de lumière pulsées <br>et non cohérentes de forte puissance (IPL) | Élimination du système pileux au moyen de sources de <br>lumière pulsées et non cohérentes de forte puissance (IPL) |  |
-| AC Maquillage permanent et tatouage | Élimination du maquillage permanent <br>et des tatouages au moyen d’un laser sous réserve de l’annexe 2, ch. 2.2, O-LRNIS |  |
-| AC Peau et pigmentation | Traitement de l’acnée, de rides, de cicatrices, de l’hyperpigmentation post-inflammatoire, de striæ ainsi que de couperose, de lésions vasculaires bénignes et de nævi non néo-<br>plasiques d’une taille inférieure ou égale à 3 mm, sous <br>réserve de l’annexe 2, ch. 2.2, O-LRNIS |  |
-| AC Cellulite et capitons | Traitement de la cellulite et des capitons |  |
+| AC Élimination du système pileux au moyen d’un laser | Élimination du système pileux au moyen d’un laser | – ASEPIB – Association suisse d’esthéticiennes propriétaires d’instituts de beauté, rue des Platanes 53, 1752 Villars-sur-Glâne – Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Schweizerischer Laserschutzverband, Leimgrubenweg 9, 4053 Bâle |
+| AC Élimination du système pileux au moyen de sources de lumière pulsées et non cohérentes de forte puissance (IPL) | Élimination du système pileux au moyen de sources de lumière pulsées et non cohérentes de forte puissance (IPL) | – ASEPIB – Association suisse d’esthéticiennes propriétaires d’instituts de beauté, rue des Platanes 53, 1752 Villars-sur-Glâne– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar |
+| AC Maquillage permanent et tatouage | Élimination du maquillage permanent et des tatouages au moyen d’un laser sous réserve de l’annexe 2, ch. 2.2, O‑LRNIS | [tab] |
+| AC Peau et pigmentation | Traitement de l’acné, de rides, de cicatrices, de l’hyperpigmentation post-inflammatoire, de striæ ainsi que de couperose, de lésions vasculaires bénignes et de nævi non néo-plasiques d’une taille inférieure ou égale à 3 mm, sous réserve de l’annexe 2, ch. 2.2, <br>O-LRNIS | – ASEPIB – Association suisse d’esthéticiennes propriétaires d’instituts de beauté, rue des Platanes 53, 1752 Villars-sur-Glâne– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar |
+| AC Cellulite et capitons | Traitement de la cellulite et des capitons | – ASEPIB – Association suisse d’esthéticiennes propriétaires d’instituts de beauté, rue des Platanes 53, 1752 Villars-sur-Glâne– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar |
 | AC Onychomycose | Traitement de l’onychomycose |  |
 
 - 2. Les AC comprennent les données suivantes:
-- a. Désignation de l’AC figurant dans l’annexe, ch. 1
-- b. Nom et prénom de la personne qui a obtenu l’AC
-- c. Date de naissance de la personne qui a obtenu l’AC
-- d. Traitement autorisé selon l’annexe, ch. 1, de la présente ordonnance et l’annexe 2, ch. 1, O-LRNIS
-- e. Nom de l’organisme responsable selon l’annexe, ch. 1
-- f. Lieux et dates des examens
+- a. Désignation de l’AC figurant dans l’annexe, ch. 1;
+- b. Nom et prénom de la personne qui a obtenu l’AC;
+- c. Date de naissance de la personne qui a obtenu l’AC;
+- d. Traitement autorisé selon l’annexe, ch. 1, de la présente ordonnance et l’annexe 2, ch. 1, O-LRNIS;
+- e. Nom de l’organisme responsable selon l’annexe, ch. 1;
+- f. Lieux et dates des examens.
 
 [^1]: RS 814.711
