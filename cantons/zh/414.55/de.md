@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.55"
 title: "Reglement zur Ausbildung von Berufsbildungsverantwortlichen im Haupt- und Nebenberuf an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2020-03-01"
-source: "https://zh.odat.ch/cc/414.55-108.html"
+version: "2022-04-01"
+source: "https://zh.odat.ch/cc/414.55-116.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23413"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -133,9 +133,9 @@ Die Diplomprüfung ist in Studiengängen für hauptberufliche Lehrpersonen besta
 - a. Lehrdiplom für den allgemeinbildenden Unterricht an Berufsfachschulen,
 - b. Lehrdiplom für den berufskundlichen Unterricht an Berufsfachschulen (Hauptberuf),
 - c. Lehrdiplom für den berufskundlichen Unterricht an Berufsfachschulen (Nebenberuf),
-- d. Lehrdiplom für den Unterricht an Berufsfachschulen in Wirtschaft und Gesellschaft,
-- e. Lehrdiplom für den berufskundlichen Unterricht an Berufsfachschulen im Fach Information, Kommunikation und Administration (Hauptberuf),
-- f. Lehrdiplom für den berufskundlichen Unterricht an Berufsfachschulen im Fach Information, Kommunikation und Administration (Nebenberuf),
+- d. [^7] Lehrdiplom für den Unterricht an kaufmännischen Berufsfachschulen – Wirtschaft und Gesellschaft (Hauptberuf),
+- e. [^7] Lehrdiplom für den Unterricht an kaufmännischen Berufsfachschulen – Information, Kommunikation und Administration (Hauptberuf),
+- f. [^7] Lehrdiplom für den Unterricht an kaufmännischen Berufsfachschulen – Information, Kommunikation und Administration (Nebenberuf),
 - g. Lehrdiplom für den Unterricht an Berufsfachschulen einschliesslich Berufsmaturität – mit dem entsprechenden Fach,
 - h. Diplom für das Unterrichten an höheren Fachschulen (Hauptberuf),
 - i. Diplom für das Unterrichten an höheren Fachschulen (Nebenberuf),
@@ -158,9 +158,21 @@ Im Transcript of Records werden die Leistungen mit den zugehörigen Kreditpunkte
 
 Zu jedem Lehrdiplom wird ein «Diploma Supplement» in deutscher und englischer Sprache ausgestellt.
 
+## E. Übergangsbestimmungen[^8]
+
+###### § 22[^8] Lehrdiplome mit altrechtlicher Bezeichnung
+
+<sup>1</sup> Das Lehrdiplom für den Unterricht an Berufsfachschulen in Wirtschaft und Gesellschaft kann auf Antrag bis 31. Dezember 2024 verliehen werden.
+
+<sup>2</sup> Das Lehrdiplom für den berufskundlichen Unterricht an Berufsfachschulen im Fach Information, Kommunikation und Administration (Hauptberuf) kann auf Antrag bis 31. Dezember 2023 verliehen werden.
+
+<sup>3</sup> Lehrdiplom für den berufskundlichen Unterricht an Berufsfachschulen im Fach Information, Kommunikation und Administration (Nebenberuf) kann auf Antrag bis 31. Dezember 2022 verliehen werden.
+
 [^1]: OS 75, 56; Begründung siehe ABl 2019-11-01.
 [^2]: Inkrafttreten: 1. März 2020.
 [^3]: LS 414.10.
 [^4]: SR 412.101.
 [^5]: LS 414.20.
 [^6]: SR 414.101.61.
+[^7]: Fassung gemäss B vom 12. Januar 2022 (OS 77, 146; ABl 2022-01-28). In Kraft seit 1. April 2022.
+[^8]: Eingefügt durch B vom 12. Januar 2022 (OS 77, 146; ABl 2022-01-28). In Kraft seit 1. April 2022.
