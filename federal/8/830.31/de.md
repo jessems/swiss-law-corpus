@@ -4,8 +4,8 @@ sr: "830.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/167"
 title: "Verordnung vom 20. März 2020 über Massnahmen bei Erwerbsausfall im Zusammenhang mit dem Coronavirus (Covid-19) (Covid-19-Verordnung Erwerbsausfall)"
 lang: "de"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20220217/de/xml/fedlex-data-admin-ch-eli-cc-2020-167-20220217-de-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2020-167-20220401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Verordnung <br>über Massnahmen bei Erwerbsausfall im Zusammenhang mit dem Coronavirus (Covid-19)
 
-(Covid-19-Verordnung Erwerbsausfall)[^1]
+(Covid-19-Verordnung Erwerbsausfall)**[^1]**
 
-vom 20. März 2020 (Stand am 17. Februar 2022)
+vom 20. März 2020 (Stand am 1. April 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -54,29 +54,25 @@ Selbstständigerwerbende im Sinne von Artikel 12 ATSG und Personen nach Artikel 
 
 <sup>3ter</sup> Die Erwerbstätigkeit gilt als massgeblich eingeschränkt, wenn pro Monat eine Umsatzeinbusse von mindestens 30 Prozent im Vergleich zum durchschnittlichen monatlichen Umsatz der Jahre 2015–2019 vorliegt. Wurde die Tätigkeit nach 2015 und vor 2020 aufgenommen, so ist der Durchschnitt der entsprechenden Erwerbsdauer massgebend. Personen, die ihre Erwerbstätigkeit nach dem Jahr 2019 aufgenommen haben, müssen nachweisen, dass pro Monat eine Umsatzeinbusse von mindestens 30 Prozent im Vergleich zum durchschnittlichen Umsatz von mindestens drei Monaten vorliegt; massgebend ist der Durchschnitt der drei Monate mit den höchsten Umsätzen.[^16]
 
-<sup>3quater</sup> Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer im Sinne von Artikel 27*a* der Covid-19-Verordnung 3 vom 19. Juni 2020[^17] sind anspruchsberechtigt, wenn es nicht möglich ist, sie nach Artikel 27*a* Absätze 1–4 der Covid-19-Verordnung 3 zu beschäftigen, oder wenn diese die zugewiesene Arbeit im Sinne von Artikel 27*a* Absatz 6 der Covid-19-Verordnung 3 ablehnen. Die besondere Gefährdung muss mittels ärztlichem Attest nachgewiesen werden.[^18]
+<sup>3quater</sup> und <sup>3quinquies</sup> …[^17]
 
-<sup>3quinquies</sup> Selbstständigerwerbende im Sinne von Artikel 12 ATSG, die besonders gefährdet sind, sind anspruchsberechtigt, wenn sie ihre Arbeit nicht von zuhause aus verrichten können. Für die Definition von besonders gefährdeten Personen gilt Artikel 27*a* Absätze 10–12 der Covid-19-Verordnung 3 sinngemäss. Die besondere Gefährdung muss mittels ärztlichem Attest nachgewiesen werden.[^19]
+<sup>4</sup> Die Entschädigung ist subsidiär zu sämtlichen Leistungen von Sozialversicherungen und Versicherungen nach dem Versicherungsvertragsgesetz vom 2. April 1908[^18]. Dies gilt nicht für Leistungen nach Artikel 12 des Covid-19-Gesetzes vom 25. September 2020.[^19]
 
-<sup>4</sup> Die Entschädigung ist subsidiär zu sämtlichen Leistungen von Sozialversicherungen und Versicherungen nach dem Versicherungsvertragsgesetz vom 2. April 1908[^20]. Dies gilt nicht für Leistungen nach Artikel 12 des Covid-19-Gesetzes vom 25. September 2020.[^21]
+<sup>5</sup> …[^20]
 
-<sup>5</sup> …[^22]
+<sup>6–8</sup> …[^21]
 
-<sup>6–8</sup> …[^23]
+###### Art. 3[^22] Beginn und Ende des Anspruchs, Höchstmenge an Taggeldern
 
-###### Art. 3[^24] Beginn und Ende des Anspruchs, Höchstmenge an Taggeldern
+<sup>1</sup> …[^23]
 
-<sup>1</sup> …[^25]
+<sup>2</sup> …[^24]
 
-<sup>2</sup> …[^26]
+<sup>3</sup> Für eine anspruchsberechtigte Person nach Artikel 2 Absatz 3<sup>bis</sup> entsteht der Anspruch mit dem Beginn der behördlich angeordneten Massnahme.[^25]
 
-<sup>3</sup> Für eine anspruchsberechtigte Person nach Artikel 2 Absatz 3<sup>bis</sup> entsteht der Anspruch mit dem Beginn der behördlich angeordneten Massnahme.[^27]
+<sup>4</sup> …[^26]
 
-<sup>4</sup> …[^28]
-
-<sup>5</sup> Für eine anspruchsberechtigte Person nach Artikel 2 Absatz 3<sup>quater</sup> entsteht der Anspruch, sobald eine Beschäftigung nach Artikel 27*a* Absätze 1–4 der Covid-19-Verordnung 3 vom 19. Juni 2020[^29] nicht möglich ist oder wenn die zugewiesene Arbeit im Sinne von Artikel 27*a* Absatz 6 der Covid-19-Verordnung 3 abgelehnt wird. Der Anspruch endet mit der Wiederaufnahme der Arbeit oder mit der Aufhebung von Artikel 27*a* der Covid-19-Verordnung 3.[^30]
-
-<sup>6</sup> Für eine anspruchsberechtigte Person nach Artikel 2 Absatz 3<sup>quinquies</sup> entsteht der Anspruch mit dem Unterbruch der Erwerbstätigkeit und endet mit der Wiederaufnahme der Erwerbstätigkeit.[^31]
+<sup>5</sup> und <sup>6</sup> …[^27]
 
 ###### Art. 4 Form und Anzahl der Taggelder
 
@@ -88,27 +84,27 @@ Selbstständigerwerbende im Sinne von Artikel 12 ATSG und Personen nach Artikel 
 
 <sup>1</sup> Das Taggeld beträgt 80 Prozent des durchschnittlichen Erwerbseinkommens, das vor Beginn des Anspruchs auf die Entschädigung erzielt wurde.
 
-<sup>2</sup> Für die Ermittlung des Einkommens ist Artikel 11 Absatz 1 des Erwerbsersatzgesetzes vom 25. September 1952[^32] sinngemäss anwendbar.[^33]
+<sup>2</sup> Für die Ermittlung des Einkommens ist Artikel 11 Absatz 1 des Erwerbsersatzgesetzes vom 25. September 1952[^28] sinngemäss anwendbar.[^29]
 
-<sup>2bis</sup> Für anspruchsberechtigte Selbstständigerwerbende nach Artikel 2 Absatz 3<sup>bis</sup>, die bereits eine Entschädigung gemäss dieser Verordnung in der bis zum 16. September 2020 geltenden Fassung bezogen haben, bleibt die Berechnungsgrundlage die gleiche.[^34]
+<sup>2bis</sup> Für anspruchsberechtigte Selbstständigerwerbende nach Artikel 2 Absatz 3<sup>bis</sup>, die bereits eine Entschädigung gemäss dieser Verordnung in der bis zum 16. September 2020 geltenden Fassung bezogen haben, bleibt die Berechnungsgrundlage die gleiche.[^30]
 
-<sup>2ter</sup> Für die Bemessung der Entschädigung anspruchsberechtigter Selbstständigerwerbender nach Artikel 2 Absatz 3<sup>bis</sup> oder 3<sup>quinquies</sup>, die nicht unter Absatz 2<sup>bis</sup> fallen, ist das AHV-pflichtige Erwerbseinkommen des Jahres 2019 massgebend.[^35]
+<sup>2ter</sup> Für die Bemessung der Entschädigung anspruchsberechtigter Selbstständigerwerbender nach Artikel 2 Absatz 3<sup>bis</sup> oder 3<sup>quinquies</sup>, die nicht unter Absatz 2<sup>bis</sup> fallen, ist das AHV-pflichtige Erwerbseinkommen des Jahres 2019 massgebend.[^31]
 
-<sup>2ter0</sup> Weist für anspruchsberechtigte Selbstständigerwerbende nach Artikel 2 Absatz 3<sup>bis</sup> oder 3<sup>quinquies</sup> die Steuerveranlagung 2019 ein Erwerbseinkommen aus, das höher ist als die Berechnungsgrundlage nach Absatz 2<sup>bis</sup> oder 2<sup>ter</sup>, so werden ab dem 1. Juli 2021 künftige Entschädigungen aufgrund der Steuerveranlagung 2019 bemessen.[^36]
+<sup>2ter0</sup> Weist für anspruchsberechtigte Selbstständigerwerbende nach Artikel 2 Absatz 3<sup>bis</sup> oder 3<sup>quinquies</sup> die Steuerveranlagung 2019 ein Erwerbseinkommen aus, das höher ist als die Berechnungsgrundlage nach Absatz 2<sup>bis</sup> oder 2<sup>ter</sup>, so werden ab dem 1. Juli 2021 künftige Entschädigungen aufgrund der Steuerveranlagung 2019 bemessen.[^32]
 
-<sup>2quater</sup> Für die Bemessung der Entschädigung von Arbeitnehmerinnen und Arbeitnehmern im Sinne von Artikel 10 ATSG[^37] ist der durch die behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie entstandene Lohnausfall massgebend. Das Taggeld entspricht 80 Prozent dieses Lohnausfalls.[^38]
+<sup>2quater</sup> Für die Bemessung der Entschädigung von Arbeitnehmerinnen und Arbeitnehmern im Sinne von Artikel 10 ATSG[^33] ist der durch die behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie entstandene Lohnausfall massgebend. Das Taggeld entspricht 80 Prozent dieses Lohnausfalls.[^34]
 
-<sup>2quinquies</sup> In Abweichung von Absatz 2<sup>quater</sup> ist für die Bemessung der Entschädigung von Anspruchsberechtigten nach Artikel 2 Absatz 3<sup>quater</sup> das AHV-pflichtige Erwerbseinkommen massgebend.[^39]
+<sup>2quinquies</sup> …[^35]
 
 <sup>3</sup> Die Entschädigung beträgt höchstens 196 Franken pro Tag.
 
-<sup>4</sup> …[^40]
+<sup>4</sup> …[^36]
 
-###### Art. 6[^41] Erlöschen des Anspruchs
+###### Art. 6[^37] Erlöschen des Anspruchs
 
 In Abweichung von Artikel 24 Absatz 1 ATSG erlischt der Anspruch auf ausstehende Leistungen am Ende des dritten Monats nach dem Ausserkrafttreten der Bestimmungen, auf die er sich stützt.
 
-###### Art. 7[^42] Geltendmachung
+###### Art. 7[^38] Geltendmachung
 
 <sup>1</sup> Die Entschädigung ist durch die Leistungsberechtigten geltend zu machen.
 
@@ -117,7 +113,7 @@ In Abweichung von Artikel 24 Absatz 1 ATSG erlischt der Anspruch auf ausstehende
 Personen nach Artikel 2 Absatz 3<sup>bis</sup> haben die Entschädigung wie folgt geltend zu machen:
 
 - a. Sie geben für jeden Monat, für den sie die Entschädigung geltend machen, den Umsatz sowie den durchschnittlichen monatlichen Umsatz der Vergleichsperiode nach Artikel 2 Absatz 3<sup>ter</sup> an.
-- b. Sie legen dar, auf welche behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie die Umsatzeinbusse zurückzuführen ist.[^43]
+- b. Sie legen dar, auf welche behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie die Umsatzeinbusse zurückzuführen ist.[^39]
 
 <sup>2</sup> Bei Lohnfortzahlung des Arbeitgebers kann dieser die Entschädigung geltend machen.
 
@@ -129,15 +125,15 @@ Personen nach Artikel 2 Absatz 3<sup>bis</sup> haben die Entschädigung wie folg
 
 <sup>3</sup> Die Festsetzung und Auszahlung erfolgt durch die AHV-Ausgleichskasse, die vor dem Entschädigungsanspruch für den Bezug der AHV-Beiträge zuständig war.
 
-<sup>4</sup> …[^44]
+<sup>4</sup> …[^40]
 
-<sup>5</sup> Die Entschädigung wird im formlosen Verfahren nach Artikel 51 ATSG[^45] festgesetzt. Dies gilt in Abweichung von Artikel 49 Absatz 1 ATSG auch für erhebliche Entschädigungen.
+<sup>5</sup> Die Entschädigung wird im formlosen Verfahren nach Artikel 51 ATSG[^41] festgesetzt. Dies gilt in Abweichung von Artikel 49 Absatz 1 ATSG auch für erhebliche Entschädigungen.
 
-###### Art. 8a[^46] Periodische Überprüfung
+###### Art. 8a[^42] Periodische Überprüfung
 
 <sup>1</sup> Die Anspruchsvoraussetzungen werden in regelmässigen Zeitabständen überprüft.
 
-<sup>2</sup> Die AHV-Ausgleichskassen können zu diesem Zweck Stichproben selbst vornehmen oder durch externe Sachverständige vornehmen lassen.[^47]
+<sup>2</sup> Die AHV-Ausgleichskassen können zu diesem Zweck Stichproben selbst vornehmen oder durch externe Sachverständige vornehmen lassen.[^43]
 
 ###### Art. 9 Beiträge an Sozialversicherungen
 
@@ -156,27 +152,27 @@ Auf der Entschädigung werden Beiträge bezahlt:
 
 <sup>1</sup> Die Durchführung der Entschädigung erfolgt durch die AHV-Ausgleichskassen.
 
-<sup>2</sup> Die Entschädigung, die bei den Ausgleichskassen anfallenden Durchführungskosten sowie die Kosten für die periodische Überprüfung und für Stichproben werden durch den Bund finanziert.[^48]
+<sup>2</sup> Die Entschädigung, die bei den Ausgleichskassen anfallenden Durchführungskosten sowie die Kosten für die periodische Überprüfung und für Stichproben werden durch den Bund finanziert.[^44]
 
-###### Art. 10a[^49] Besonderheiten des Rechtspflegeverfahrens
+###### Art. 10a[^45] Besonderheiten des Rechtspflegeverfahrens
 
-Über Beschwerden gegen Verfügungen und Einspracheentscheide kantonaler Ausgleichskassen entscheidet in Abweichung von Artikel 58 Absatz 1 ATSG[^50] das Versicherungsgericht am Ort der Ausgleichskasse.
+Über Beschwerden gegen Verfügungen und Einspracheentscheide kantonaler Ausgleichskassen entscheidet in Abweichung von Artikel 58 Absatz 1 ATSG[^46] das Versicherungsgericht am Ort der Ausgleichskasse.
 
-###### Art. 10a<sup>bis</sup>[^51] Aufsicht und Kontrolle
+###### Art. 10a<sup>bis</sup>[^47] Aufsicht und Kontrolle
 
 <sup>1</sup> Das Bundesamt für Sozialversicherungen (BSV) überwacht die Durchführung der vorliegenden Verordnung. Die AHV-Ausgleichskassen sowie deren Beauftragte haben dem BSV und weiteren Aufsichtsbehörden die Auskünfte zu erteilen, die diese zur Erfüllung ihrer Aufgabe benötigen.
 
 <sup>2</sup> Die Eidgenössische Finanzkontrolle arbeitet mit dem BSV zusammen, um Risiken zu ermitteln und unrechtmässige Leistungsbezüge zu vermeiden. Sie kann die AHV-Ausgleichskassen gezielt kontrollieren und hat zu diesem Zweck Zugang zu den notwendigen Daten über den Covid-19-Erwerbsersatz.
 
-###### Art. 10b[^52] Statistische Erhebungen
+###### Art. 10b[^48] Statistische Erhebungen
 
 <sup>1</sup> Die AHV-Ausgleichskassen stellen der Zentralen Ausgleichsstelle (ZAS) zum Zweck von statistischen Erhebungen Daten über den Covid-19-Erwerbsersatz zur Verfügung.
 
 <sup>2</sup> Die ZAS übermittelt die Daten zu diesem Zweck dem Bundesamt für Sozialversicherungen.
 
-###### Art. 10c[^53] Übergangsbestimmungen zur Änderung vom 4. November 2020
+###### Art. 10c[^49] Übergangsbestimmungen zur Änderung vom 4. November 2020
 
-<sup>1</sup> In Abweichung von Artikel 24 Absatz 1 ATSG[^54] erlischt der Anspruch auf Entschädigungen, die nach Artikel 2 Absatz 1<sup>bis</sup> Buchstabe a Ziffer 1 oder 2 dieser Verordnung in der bis zum 16. September 2020 geltenden Fassung geschuldet waren, am 30. Juni 2021.
+<sup>1</sup> In Abweichung von Artikel 24 Absatz 1 ATSG[^50] erlischt der Anspruch auf Entschädigungen, die nach Artikel 2 Absatz 1<sup>bis</sup> Buchstabe a Ziffer 1 oder 2 dieser Verordnung in der bis zum 16. September 2020 geltenden Fassung geschuldet waren, am 30. Juni 2021.
 
 <sup>2</sup> In Abweichung von Artikel 24 Absatz 1 ATSG ist der Anspruch auf andere Entschädigungen erloschen, die nach dieser Verordnung in der bis zum 16. September 2020 geltenden Fassung geschuldet waren. Personen, die beim Inkrafttreten der Änderung vom 4. November 2020 Anspruch auf solche Entschädigungen hatten und die nach dieser Verordnung in der ab dem 17. September 2020 geltenden Fassung einen Anspruch auf Entschädigung geltend machen, müssen ein neues Gesuch einreichen.
 
@@ -184,21 +180,21 @@ Auf der Entschädigung werden Beiträge bezahlt:
 
 <sup>1</sup> Diese Verordnung tritt rückwirkend auf den 17. März 2020 in Kraft.
 
-<sup>2</sup> …[^55]
+<sup>2</sup> …[^51]
 
-<sup>3</sup> …[^56]
+<sup>3</sup> …[^52]
 
-<sup>4</sup> …[^57]
+<sup>4</sup> …[^53]
 
-<sup>5</sup> …[^58]
+<sup>5</sup> …[^54]
 
-<sup>6</sup> …[^59]
+<sup>6</sup> …[^55]
 
-<sup>7</sup> Sie gilt unter Vorbehalt der Absätze 8 und 9 bis zum 31. Dezember 2022.[^60]
+<sup>7</sup> Sie gilt unter Vorbehalt der Absätze 8 und 9 bis zum 31. Dezember 2022.[^56]
 
-<sup>8</sup> Die Artikel 2 Absätze 3<sup>quater</sup> und 3<sup>quinquies</sup>, 3 Absätze 5 und 6 sowie 5 Absatz 2<sup>quinquies</sup> gelten bis zum 31. März 2022.[^61]
+<sup>8</sup> Die Artikel 2 Absätze 3<sup>quater</sup> und 3<sup>quinquies</sup>, 3 Absätze 5 und 6 sowie 5 Absatz 2<sup>quinquies</sup> gelten bis zum 31. März 2022.[^57]
 
-<sup>9</sup> Artikel 2 Absatz 3<sup>bis</sup> gilt bis zum 30. Juni 2022.[^62]
+<sup>9</sup> Artikel 2 Absatz 3<sup>bis</sup> gilt bis zum 30. Juni 2022.[^58]
 
 [^1]: Ausdruck gemäss Ziff. I 7 der V vom 7. Okt. 2020 über die Abstützung der Covid-19-Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^2]: SR 818.102
@@ -216,49 +212,45 @@ Auf der Entschädigung werden Beiträge bezahlt:
 [^14]: Eingefügt durch Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 97).
 [^15]: Eingefügt durch Ziff. I der V vom 16. April 2020 (AS 2020 1257). Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft vom 17. Sept. 2020 bis zum 30. Juni 2022 (AS 2020 4571; 2022 97; Art. 11 Abs. 9).
 [^16]: Eingefügt durch Ziff. I der V vom 1. Juli 2020 (AS 2020 2729). Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 183).
-[^17]: SR 818.101.24
-[^18]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
-[^19]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
-[^20]: SR 221.229.1
-[^21]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^22]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 3705).
+[^17]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
+[^18]: SR 221.229.1
+[^19]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^20]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 3705).
+[^21]: Aufgehoben durch Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, mit Wirkung seit 17. Febr. 2022 (AS 2022 97).
+[^22]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 3705).
 [^23]: Aufgehoben durch Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, mit Wirkung seit 17. Febr. 2022 (AS 2022 97).
-[^24]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 3705).
-[^25]: Aufgehoben durch Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, mit Wirkung seit 17. Febr. 2022 (AS 2022 97).
-[^26]: Aufgehoben durch Ziff. III 2 der V vom 2. Febr. 2022 (Aufhebung der Kontaktquarantäne und der Homeofficepflicht), mit Wirkung seit 3. Febr. 2022 (AS 2022 59).
-[^27]: Fassung gemäss Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 97).
-[^28]: Aufgehoben durch Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, mit Wirkung seit 17. Febr. 2022 (AS 2022 97).
-[^29]: SR 818.101.24
-[^30]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
-[^31]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
-[^32]: SR 834.1
-[^33]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 3705).
-[^34]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Fassung gemäss Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 97).
-[^35]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Fassung gemäss Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 97).
-[^36]: Eingefügt durch Ziff. I der V vom 18. Juni 2021 (AS 2021 390). Fassung gemäss Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 97).
-[^37]: SR 830.1
-[^38]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^39]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
-[^40]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 3705).
-[^41]: Fassung gemäss Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 97).
-[^42]: Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020 (AS 2020 1257).
+[^24]: Aufgehoben durch Ziff. III 2 der V vom 2. Febr. 2022 (Aufhebung der Kontaktquarantäne und der Homeofficepflicht), mit Wirkung seit 3. Febr. 2022 (AS 2022 59).
+[^25]: Fassung gemäss Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 97).
+[^26]: Aufgehoben durch Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, mit Wirkung seit 17. Febr. 2022 (AS 2022 97).
+[^27]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
+[^28]: SR 834.1
+[^29]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 3705).
+[^30]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Fassung gemäss Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 97).
+[^31]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Fassung gemäss Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 97).
+[^32]: Eingefügt durch Ziff. I der V vom 18. Juni 2021 (AS 2021 390). Fassung gemäss Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 97).
+[^33]: SR 830.1
+[^34]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^35]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
+[^36]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 3705).
+[^37]: Fassung gemäss Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 97).
+[^38]: Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020 (AS 2020 1257).
+[^39]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^40]: Aufgehoben durch Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, mit Wirkung seit 17. Febr. 2022 (AS 2022 97).
+[^41]: SR 830.1
+[^42]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 3705).
 [^43]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^44]: Aufgehoben durch Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, mit Wirkung seit 17. Febr. 2022 (AS 2022 97).
-[^45]: SR 830.1
-[^46]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 3705).
-[^47]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^48]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^49]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 906).
+[^44]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^45]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 906).
+[^46]: SR 830.1
+[^47]: Ursprünglich: Art. 10a. Eingefügt durch Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020 (AS 2020 1257).
+[^48]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^49]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
 [^50]: SR 830.1
-[^51]: Ursprünglich: Art. 10a. Eingefügt durch Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020 (AS 2020 1257).
-[^52]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^53]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^54]: SR 830.1
-[^55]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 4571).
-[^56]: Eingefügt durch Ziff. I der V vom 16. April 2020 (AS 2020 1257). Aufgehoben durch Ziff. I der vom 22. April 2020, mit Wirkung seit 23. April 2020 (AS 2020 1335).
-[^57]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Aufgehoben durch Ziff. I der V vom 4. Nov. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 4571).
-[^58]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020 (AS 2020 4571). Aufgehoben durch Ziff. I der V vom 18. Juni 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 390).
-[^59]: Eingefügt durch Ziff. I der V vom 18. Juni 2021 (AS 2021 390). Aufgehoben durch Ziff. I der V vom 17. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 906).
-[^60]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021 (AS 2021 906). Fassung gemäss Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 97).
-[^61]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 906).
-[^62]: Eingefügt durch Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 97).
+[^51]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 4571).
+[^52]: Eingefügt durch Ziff. I der V vom 16. April 2020 (AS 2020 1257). Aufgehoben durch Ziff. I der vom 22. April 2020, mit Wirkung seit 23. April 2020 (AS 2020 1335).
+[^53]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Aufgehoben durch Ziff. I der V vom 4. Nov. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 4571).
+[^54]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020 (AS 2020 4571). Aufgehoben durch Ziff. I der V vom 18. Juni 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 390).
+[^55]: Eingefügt durch Ziff. I der V vom 18. Juni 2021 (AS 2021 390). Aufgehoben durch Ziff. I der V vom 17. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 906).
+[^56]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021 (AS 2021 906). Fassung gemäss Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 97).
+[^57]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 906).
+[^58]: Eingefügt durch Anhang Ziff. 3 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 97).
