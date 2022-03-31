@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/766"
 title: "Ordonnance du 1<sup>er</sup> novembre 2017 sur l'encouragement de la production d'électricité issue d'énergies renouvelables (OEneR)"
 short: "OEneR"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-766-20220101-fr-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/766/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-766-20220401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’encouragement de la production d’électricité issue d�
 
 (OEneR)
 
-du 1<sup>er</sup> novembre 2017 (Etat le 1<sup>er</sup> janvier 2022)
+du 1<sup>er</sup> novembre 2017 (Etat le 1<sup>er</sup> avril 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1872,7 +1872,7 @@ Annexe 2.3
 ## 1 Usines d’incinération des ordures ménagères (UIOM)
 
 - 1.1 Exigences énergétiques minimales
-- Une contribution d’investissement n’est accordée que si l’installation présente une efficacité énergétique nette (EEN) d’au moins 0,65.
+- Une contribution d’investissement n’est accordée que si la nouvelle installation ou l’agrandissement notable présente une efficacité énergétique nette (EEN) d’au moins 0,9 ou si la rénovation notable présente une EEN d’au moins 0,85.
 - 1.2 Contenu de la demande
 -
   La demande comporte au moins les données et les documents suivants:
