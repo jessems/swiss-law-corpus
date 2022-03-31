@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "442.110"
 title: "Strassengesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206661/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/219120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16983"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ Geltungsbereich
 die Finanzierung der öffentlichen Strassen.
 2 Die Gesetzgebung des Bundes sowie kantonale Spezialregelungen und das Pla-
 
-nungs- und Baugesetz (PBG)4 bleiben vorbehalten.
+nungs- und Baugesetz (PBG) 4 bleiben vorbehalten.
 §3
 
 Umfang des Strassenraumes
@@ -55,7 +55,7 @@ II. Einteilung, Trägerschaft und Hoheit
 Grundsatz
 
 Das Strassennetz besteht aus Nationalstrassen, Hauptstrassen, Verbindungsstrassen und Nebenstrassen.
-SRSZ 1.2.2021
+SRSZ 1.2.2023
 
 1
 
@@ -116,12 +116,13 @@ Begriff und Zuständigkeit
 
 terhalt und die Verwaltung der Strassen.
 2 Die Strassenhoheit wird durch die Exekutive des Strassenträgers ausgeübt. Der
+Regierungsrat kann seine Zuständigkeit einem Departement oder einer kantonalen
+Amtsstelle übertragen.
 2
 
 442.110
-Regierungsrat kann seine Zuständigkeit einem Departement oder einer kantonalen
-Amtsstelle übertragen.
 3 Für Strassen von Genossenschaften des öffentlichen Rechts und Privaten ist der
+
 Gemeinderat Aufsichts- und Bewilligungsbehörde.
 § 11
 
@@ -134,7 +135,6 @@ erhalten bleiben und zweckentsprechend genutzt werden können.
 
 hung der Ersatzvornahme ihrer Unterhaltspflicht nicht nach, besorgt die Gemeinde
 den Unterhalt auf deren Kosten.
-
 III. Strassenplanung und -projektierung
 1. Nutzungsplanung
 § 12
@@ -168,12 +168,6 @@ Verhältnis zum Baubewilligungsverfahren
 dem PBG und ist das für die Umweltverträglichkeitsprüfung massgebliche Verfahren.
 2 Alle für das Bauprojekt erforderlichen Bewilligungen sind in diesem Verfahren
 einzuholen.
-
-SRSZ 1.2.2021
-
-3
-
-442.110
 § 16
 
 Auflage
@@ -182,6 +176,11 @@ Auflage
 
 bau einer Strassenanlage oder Teilen davon.
 2 Das Verfahren nach den §§ 78 und 79 PBG gilt sinngemäss.
+SRSZ 1.2.2023
+
+3
+
+442.110
 § 17
 
 Einsprachen
@@ -218,7 +217,6 @@ fassung.
 Projektgenehmigung bei Vorhaben von Bezirken und Gemeinden
 
 1 Die §§ 14 bis 18 gelten für die Projektgenehmigung der Bezirke und Gemeinden
-
 sinngemäss.
 2 Die §§ 39 Abs. 2 und 40 Abs. 1 PBG bleiben vorbehalten.
 
@@ -232,10 +230,6 @@ Begriffe
 
 bestehenden Strassenanlage.
 2 Als Neubau gilt die Neuerstellung einer Strasse.
-
-4
-
-442.110
 3 Als bauliche Massnahme gelten der Ausbau oder andere bauliche Änderungen
 
 zur:
@@ -244,6 +238,9 @@ b) Verbesserung der Verkehrssicherheit,
 c) Trennung der Verkehrsteilnehmer,
 d) Schutz der Bevölkerung und der Umwelt vor übermässigen Auswirkungen des
 Strassenverkehrs.
+4
+
+442.110
 § 23
 
 Vorbereitende Handlungen
@@ -271,7 +268,6 @@ Die erforderlichen dinglichen Rechte werden freihändig oder im Enteignungsverfa
 Enteignung
 
 Es gilt das Expropriationsgesetz des Kantons Schwyz.9
-
 V. Strassenbenutzung
 1. Gemeingebrauch
 § 27
@@ -280,15 +276,10 @@ Begriff
 
 1 Gemeingebrauch ist die Benutzung einer öffentlichen Strasse in dem Mass, dass
 
-die Strasse gleichzeitig grundsätzlich allen Benutzungswilligen offen
-steht.
-2 Der Gemeingebrauch der Strassen ist im Rahmen der Widmung und der geltenden Rechtsordnung unbeschränkt zulässig.
+die Strasse gleichzeitig grundsätzlich allen Benutzungswilligen offen steht.
+2 Der Gemeingebrauch der Strassen ist im Rahmen der Widmung und der gelten-
 
-SRSZ 1.2.2021
-
-5
-
-442.110
+den Rechtsordnung unbeschränkt zulässig.
 2. Gesteigerter Gemeingebrauch
 § 28
 
@@ -297,30 +288,37 @@ Begriff
 Gesteigerter Gemeingebrauch ist die Benutzung einer öffentlichen Strasse in dem
 Mass, dass die Benutzung durch andere Nutzungswillige wesentlich eingeschränkt
 wird.
-§ 29
+§ 29 10
 
 Bewilligungspflicht
 
 1 Der gesteigerte Gemeingebrauch bedarf einer Bewilligung des Strassenträgers.
+
+SRSZ 1.2.2023
+
+5
+
+442.110
 2 Für unbedeutende Arbeiten im Strassenbereich, wie Änderungen oder Reparatu-
 
 ren an Strassenteilen, genügt eine vorzeitige Anzeige an den Strassenträger und
 gegebenenfalls an den Eigentümer.
 3 Gesuche für Veranstaltungen, die eine vorübergehende Verkehrsbeschränkung
-oder -umleitung erfordern, übermittelt der Strassenträger dem zuständigen Departement zum Entscheid.
-§ 30 10
+oder -umleitung erfordern, übermittelt der Strassenträger der Kantonspolizei zum
+Entscheid.
+§ 30 11
 
 Bewilligungserteilung
 
-1 Der
+1 Der Strassenträger oder die Kantonspolizei erteilen die Bewilligung, wenn:
 
-Strassenträger oder das zuständige Departement erteilt die Bewilligung,
-wenn:
 a) Der Gemeingebrauch möglich bleibt oder nur kurz verunmöglicht wird;
-b) die nötigen Sicherheitsmassnahmen getroffen werden und die Verkehrssicherheit gewährleistet ist und
-c) die Auswirkungen auf den Verkehr verhältnismässig und für die anderen Verkehrsteilnehmer und die Anwohner zumutbar sind.
+b) die nötigen Sicherheitsmassnahmen getroffen werden und die Verkehrssicherheit gewährleistet ist;
+c) die Auswirkungen auf den Verkehr verhältnismässig und für die anderen Verkehrsteilnehmer und die Anwohner zumutbar sind und
+d) die anwendbaren, weiteren gesetzlichen Vorgaben in ihrem Zuständigkeitsbereich eingehalten werden.
 2 Die Zustimmung des Strasseneigentümers ist erforderlich, wenn bauliche oder
 sonstige Eingriffe in den Strassenkörper beabsichtigt sind.
+
 3. Sondernutzung
 § 31
 
@@ -337,10 +335,6 @@ Konzession
 chen oder privaten Interessen entgegenstehen. Steht die Strasse nicht im Eigentum des Strassenträgers, ist die Zustimmung des Eigentümers notwendig.
 3 Die Konzession ist zu befristen und kann während der Gültigkeitsdauer nur aus
 den in der Konzession genannten Gründen oder durch Enteignung entzogen werden.
-
-6
-
-442.110
 § 33
 
 Pflichten des Berechtigten
@@ -352,6 +346,9 @@ Kosten.
 
 legt oder angepasst werden, wenn dies wegen eines unvorhergesehenen Baus oder
 Unterhalts der Strasse erforderlich ist.
+6
+
+442.110
 4. Nebenbestimmungen
 § 34
 
@@ -359,6 +356,7 @@ Auflagen und Bedingungen
 
 Nebenbestimmungen können Bewilligungen und Konzessionen präzisieren, namentlich zur Gewährleistung der Verkehrssicherheit, der Stras­senerhaltung und
 der Einhaltung der Umweltschutzvorschriften.
+
 5. Beschädigung und Verunreinigung
 § 35
 
@@ -371,6 +369,7 @@ des Verursachers zu.
 2 Wird durch aussergewöhnliche Inanspruchnahme vermehrter Unterhalt oder vermehrte Reinigung notwendig, kann der Unterhaltspflichtige vom Verursacher angemessene Entschädigung fordern.
 3 Verursacher von Grabarbeiten haben bis fünf Jahre nach Fertigstellung der Arbeiten Folgeschäden zu beheben.
 4 Im Streitfall entscheidet das Verwaltungsgericht im Klageverfahren.
+
 6. Verkehrsanordnungen
 § 36
 
@@ -385,11 +384,12 @@ Genehmigung
 1 Verkehrsanordnungen von Gemeinden und Bezirken bedürfen der Genehmigung
 
 des vom Regierungsrat bezeichneten Amtes.
-2 Der Genehmigungsbeschluss wird vom Amt während 20 Tagen öffentlich aufgelegt.
+2 Der Genehmigungsbeschluss wird vom Amt während 20 Tagen öffentlich auf-
 
-Während der Auflagefrist kann beim Regierungsrat Beschwerde erhoben werden.
+gelegt. Während der Auflagefrist kann beim Regierungsrat Beschwerde erhoben
+werden.
 
-SRSZ 1.2.2021
+SRSZ 1.2.2023
 
 7
 
@@ -412,7 +412,9 @@ Duldungspflicht
 
 1 Anstösser
 
-haben Signale, Strassenbeleuchtungen, andere Verkehrseinrichtungen und die notwendigen Massnahmen für den Lärmschutz auf ihrem Grundstück oder ersatzweise an Gebäuden zu dulden, wenn der Standort wegen der Verkehrssicherheit zwingend oder eine andere Lösung für den Strassenträger wirtschaftlich nicht tragbar ist.
+haben Signale, Strassenbeleuchtungen, andere Verkehrseinrichtungen und die notwendigen Massnahmen für den Lärmschutz auf ihrem Grundstück
+oder ersatzweise an Gebäuden zu dulden, wenn der Standort wegen der Verkehrssicherheit zwingend oder eine andere Lösung für den Strassenträger wirtschaftlich
+nicht tragbar ist.
 2 Angrenzende Grundstücke haben das nicht gesammelte Oberflächenwasser und
 den bei Räumung anfallenden Schnee entschädigungslos abzunehmen, soweit
 dadurch kein dauernder Schaden oder grosser Minderertrag entsteht.
@@ -432,17 +434,19 @@ Beim Fehlen von Baulinien
 
 a) Für Gebäude und ähnlich wirkende Anlagen:
 – 6.00 m an Hauptstrassen;
-– 4.00 m an Verbindungsstrassen und an Groberschliessungsstrassen nach
+–	4.00 m an Verbindungsstrassen und an Groberschliessungsstrassen nach
 § 23 PBG;
 – 3.00 m an Nebenstrassen;
 b) Für Bäume: 2.50 m;
 c) Für Sträucher und Lebhäge: 50 Prozent der Höhe, mindestens aber 1.00 m;
 d) Für sonstige Einfriedungen, Abschlussmauern und Böschungen: 50 Prozent
 der Höhe, mindestens aber 0.50 m.
-2 Die Abstände beziehen sich auf die Strecke
+
 8
 
 442.110
+2 Die Abstände beziehen sich auf die Strecke:
+
 a) vom Fahrbahnrand bis zur Gebäudefassade oder bis zum der Strasse nächstgelegenen Teil der Anlage; für die über die Fassade vorspringenden Gebäudeteile gilt § 59 Abs. 2 PBG;
 b) vom äusseren Rand des Strassenraumes bis zur Stockgrenze der Bäume und
 Sträucher (Abs. 1 Bst. b und c) oder bis zum der Strasse nächstgelegenen
@@ -485,7 +489,7 @@ Erhöhungen bedürfen der Bewilligung nach § 42 Abs. 1.
 2 Die zwangsweise Entfernung einer rechtmässigen, aber verkehrsstörenden Baute
 oder Anlage hat gegen volle Entschädigung zu erfolgen.
 3. Reklamen
-§ 46 11
+§ 46 12
 
 Bewilligungspflicht
 
@@ -494,7 +498,7 @@ Bewilligungspflicht
 reich von Strassen bedarf einer Bewilligung. Sie wird erteilt:
 a) bei Hauptstrassen durch das zuständige kantonale Amt;
 b) bei anderen Strassen durch den Gemeinderat.
-SRSZ 1.2.2021
+SRSZ 1.2.2023
 
 9
 
@@ -515,7 +519,8 @@ Bewilligungspflicht
 
 ter Zugänge zu Strassen bedürfen einer Bewilligung des Strassenträgers.
 2 Eine Bewilligung ist auch erforderlich, wenn über eine bestehende Zufahrt ein
-wesentlich grösserer oder andersartiger Verkehr in eine Strasse geleitet werden soll.
+wesentlich grösserer oder andersartiger Verkehr in eine Strasse geleitet werden
+soll.
 § 48
 
 Bewilligungserteilung und -verweigerung
@@ -539,8 +544,7 @@ Kostenbeteiligung Privater aufgrund des PBG bleibt vorbehalten.
 Spezialfinanzierung
 
 Bau und Unterhalt der Strassen des Kantons sowie die Kantonsbeiträge nach
-§§ 59 – 62 werden aus den Steuern und Gebühren der Fahrzeuge, durch die
-zweckgebundenen Beiträge und Anteile des Bundes und Dritter sowie durch Gebühreneinnahmen finanziert.
+§§ 59–62 werden aus den Steuern und Gebühren der Fahrzeuge, durch die zweckgebundenen Beiträge und Anteile des Bundes und Dritter sowie durch Gebühreneinnahmen finanziert.
 § 51
 
 Bauliche Massnahmen
@@ -563,8 +567,8 @@ werden muss.
 
 Lärmsanierung
 
-Die Kosten für die Lärmsanierung der Strassen sind nach Massgabe der eidgenössischen Lärmschutz-Verordnung12 vom Strassenträger zu tragen.
-§ 53a 13
+Die Kosten für die Lärmsanierung der Strassen sind nach Massgabe der eidgenössischen Lärmschutz-Verordnung 13 vom Strassenträger zu tragen.
+§ 53a 14
 
 Programmvereinbarungen mit dem Bund
 
@@ -602,11 +606,10 @@ Entlastungsstrassen
 
 der neuen Strasse und den interessierten Gemeinden und Bezirken zu vereinbaren.
 2 Die Kostenaufteilung trägt den bestehenden Verkehrsarten des zu umfahrenden
-
 Gebietes Rechnung. Dem übergeordneten Strassenträger wird der Durchgangsverkehr zu 100 Prozent, der Ziel- und Quellverkehr zu 33 Prozent angerechnet. Dem
 untergeordneten Strassenträger wird der Ziel- und Quellverkehr zu 67 Prozent und
 der Binnenverkehr zu 100 Prozent angerechnet.
-SRSZ 1.2.2021
+SRSZ 1.2.2023
 
 11
 
@@ -660,6 +663,7 @@ Beitragskredit
 
 Der jährliche Beitragskredit für die Kantonsbeiträge wird mit dem Voranschlag
 bewilligt und beträgt höchstens 8 Prozent des Bruttoertrages der Motorfahrzeugabgaben ohne Sonderzuschlag.
+
 12
 
 442.110
@@ -680,7 +684,6 @@ berechtigten Verbindungsstrassen.
 2 Werden die beitragsberechtigten Verbindungsstrassen trotz Beanstandung nicht
 funktionsgerecht erstellt oder nicht einwandfrei unterhalten, ist der Regierungsrat
 befugt, die Beitragsleistungen bis zur Mängelbeseitigung zu kürzen.
-
 VIII. Straf-, Übergangs- und Schlussbestimmungen
 1. Strafbestimmung
 § 63
@@ -712,12 +715,12 @@ tet, sofern sie vor Inkrafttreten dieses Erlasses rechtskräftig zugesichert wor
 sind und das beitragsberechtigte Objekt innert einer kurzen Frist nach Inkrafttreten dieses Erlasses vollendet und dem Kanton gestützt auf die Abrechnung ein
 Auszahlungsgesuch gestellt wird. Die Frist beträgt ein Jahr für Beiträge an Belagskosten und die Erstellungskosten für Strassenbeleuchtungen sowie zwei Jahre für
 Beiträge an Ausbaukosten.
-SRSZ 1.2.2021
+SRSZ 1.2.2023
 
 13
 
 442.110
-2 Kantonsbeiträge nach §§ 59 – 61 dieser Verordnung werden gekürzt, wenn der
+2 Kantonsbeiträge nach §§ 59–61 dieser Verordnung werden gekürzt, wenn der
 
 Träger von beitragsberechtigten Verbindungsstrassen bereits Kantonsbeiträge an
 den Ausbau oder die Belagserneuerung dieser Verbindungsstrassen nach früherem
@@ -737,12 +740,12 @@ Aufhebung und Änderung bisherigen Rechts
 
 1 Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 
-a) die Verordnung über den Bau und Unterhalt der Strassen vom 2. April 1964;14
+a) die Verordnung über den Bau und Unterhalt der Strassen vom 2. April 1964;15
 b) die Verordnung über Staatsbeiträge an öffentliche Strassen und Wege vom
-17. September 1981;15
+17. September 1981;16
 c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zur
-Aufnahme einer Strassenbauanleihe, vom 30. Oktober 1957.16
-2 Das Planungs- und Baugesetz17 wird wie folgt geändert:
+Aufnahme einer Strassenbauanleihe, vom 30. Oktober 1957.17
+2 Das Planungs- und Baugesetz 18 wird wie folgt geändert:
 § 68 Abs. 3, 2. Satz
 wird aufgehoben
 § 68
@@ -751,7 +754,7 @@ Vollzug
 
 Der Regierungsrat ist mit dem Vollzug beauftragt. Er erlässt die erforderlichen
 Vollzugsvorschriften.
-§ 69 18
+§ 69 19
 
 Referendum, Publikation, Inkrafttreten
 
@@ -760,57 +763,39 @@ Referendum, Publikation, Inkrafttreten
 verfassung.
 2 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens.19
+des Inkrafttretens.20
 
 14
 
 442.110
 Anhang
 Als Hauptstrassen im Sinne von § 5 gelten:
-–
-Luzern-Küssnacht-Arth-Seewen-Ibach-Brunnen-Göschenen (Nr. 2)20
-–
-Küssnacht-Weggis-Vitznau-Gersau-Brunnen (Nr. 2b)
-–
-Zürich-Wädenswil-Pfäffikon-Näfels (Nr. 3)
-–
-Rapperswil-Pfäffikon-Sattel-Schwyz-Ibach-Ingenbohl (Nr. 8)
-–
-Zug-Arth (Nr. 25)
-–
-Risch-Küssnacht am Rigi (Nr. 368)
-–
-Oberarth-Steinerberg-Sattel (Nr. 371)
-–
-Aegeri-Sattel-Hauptstrasse Nr. 8 (Nr. 381)
-–
-Biberbrugg-Rabennest-Birchli-Gross-Steinbachviadukt-Euthal-UnteribergOberiberg (Nr. 386)
-–
-Rabennest-Einsiedeln (Nr. 386.1)
-–
-Schwyz-Muotathal-Hinterthal (Nr. 387)
-–
-Schindellegi-Samstagern (Nr. 388)
-–
-Schindellegi-Wollerau-Richterswil (Nr. 389)
-–
-Grosssteinstrasse Schwyz (Schützenstrasse-Grundkapelle)
-–
-Bahnhofplatz Brunnen-Schifflände Brunnen-Mythenquai (Anschluss N4)
-–
-Birchli-Willerzell-Satteleggstrasse-Siebnen
-–
-Ibergereggstrasse
-–
-Schindellegi-Hütten
-–
-Biberbrugg-Raten (Zugergrenze)
+– Luzern-Küssnacht-Arth-Seewen-Ibach-Brunnen-Göschenen (Nr. 2)21
+– Küssnacht-Weggis-Vitznau-Gersau-Brunnen (Nr. 2b)
+– Zürich-Wädenswil-Pfäffikon-Näfels (Nr. 3)
+– Rapperswil-Pfäffikon-Sattel-Schwyz-Ibach-Ingenbohl (Nr. 8)
+– Zug-Arth (Nr. 25)
+– Risch-Küssnacht am Rigi (Nr. 368)
+– Oberarth-Steinerberg-Sattel (Nr. 371)
+– Aegeri-Sattel-Hauptstrasse Nr. 8 (Nr. 381)
+– Biberbrugg-Rabennest-Birchli-Gross-Steinbachviadukt-Euthal-UnteribergOberiberg (Nr. 386)
+– Rabennest-Einsiedeln (Nr. 386.1)
+– Schwyz-Muotathal-Hinterthal (Nr. 387)
+– Schindellegi-Samstagern (Nr. 388)
+– Schindellegi-Wollerau-Richterswil (Nr. 389)
+– Grosssteinstrasse Schwyz (Schützenstrasse-Grundkapelle)
+– Bahnhofplatz Brunnen-Schifflände Brunnen-Mythenquai (Anschluss N4)
+– Birchli-Willerzell-Satteleggstrasse-Siebnen
+– Ibergereggstrasse
+– Schindellegi-Hütten
+– Biberbrugg-Raten (Zugergrenze)
 
 1 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 
 19-422 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115f), vom 19. September
 2007 (PBG; GS 21-146g), vom 24. Juni 2010 (KVGeoi, GS 22-110b), vom 25. September 2013
-(KRB Anpassung an neue Kantonsverfassung, GS 23-80v) vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 27. Mai 2020 (PolG, GS 26-14c).
+(KRB Anpassung an neue Kantonsverfassung, GS 23-80v) vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 27. Mai 2020 (PolG, GS 26-14c) und vom
+17. November 2021 (KOBG, GS 25-56b).
 2 Fassung vom 25. September 2013.
 3 Abs. 1 in der Fassung vom 25. September 2013.
 4 SRSZ 400.100.
@@ -819,22 +804,28 @@ Biberbrugg-Raten (Zugergrenze)
 7 SRSZ 234.110
 8 Fassung vom 25. September 2013.
 9 SRSZ 470.100.
-10 Abs. 1 in der Fassung vom 27. Mai 2020.
-11 Abs. 1, 2 und 3 in der Fassung vom 27. Mai 2020.
-12 SR 814.41.
-13 Neu eingefügt am 28. März 2007.
-14 GS 14-851.
-15 GS 17-321.
-16 GS 14-48.
-17 SRSZ 400.100.
-18 Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung
+10 Abs. 3 in der Fassung vom 17. November 2021.
+11 Abs. 1 Bst. a bis c in der Fassung vom 27. Mai 2020; Abs. 1 Einleitungssatz in der Fassung vom
+und Bst. d neu eingefügt am 17. November 2021.
+12 Abs. 1, 2 und 3 in der Fassung vom 27. Mai 2020.
+13 SR 814.41.
+14 Neu eingefügt am 28. März 2007.
+15 GS 14-851.
+16 GS 17-321.
+17 GS 14-48.
+18 SRSZ 400.100.
+19 Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung
 vom 17. Dezember 2013.
-19 1. Januar 2000 (Abl 2000 76); Änderungen vom 28. März 2007 am 1. Januar 2008 (Abl 2007
-2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 24. Juni 2010 am 1. Juli
-2011 (Abl 2011 1234), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom
-17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 27. Mai 2020 am 1. Januar
-2021 (Abl 2020 2835) in Kraft getreten.
-20 Nummerierung gemäss Eidgenössischer Durchgangsstrassenverordnung, SR 741.272.
-SRSZ 1.2.2021
+SRSZ 1.2.2023
 
 15
+
+442.110
+20 1. Januar 2000 (Abl 2000 76); Änderungen vom 28. März 2007 am 1. Januar 2008 (Abl 2007
+2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 24. Juni 2010 am 1. Juli
+2011 (Abl 2011 1234), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom
+17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 27. Mai 2020 am 1. Januar 2021
+(Abl 2020 2835) und vom 17. November 2021 am 1. April 2022 (Abl 2022 821) in Kraft getreten.
+21 Nummerierung gemäss Eidgenössischer Durchgangsstrassenverordnung, SR 741.272.
+
+16
