@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione professionale, LFPr)"
 short: "LFPr"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220101-it-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220401-it-xml-12.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge federale<br>sulla formazione professionale
 
 (Legge sulla formazione professionale, LFPr)
 
-del 13 dicembre 2002 (Stato 1° gennaio 2022)
+del 13 dicembre 2002 (Stato 1° aprile 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 63 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 6 settembre 2000[^2],
+visto l’articolo 63 della Costituzione federale[^1]; <br>visto il messaggio del Consiglio federale del 6 settembre 2000[^2],
 
 decreta:
 
@@ -158,8 +158,8 @@ Il Consiglio federale può adottare, nel limite dei mezzi disponibili, provvedim
 Essa comprende in particolare la trasmissione e acquisizione:
 
 - a. delle qualifiche professionali specifiche che consentano di esercitare in modo competente e sicuro un’attività professionale;
-- a. della cultura generale di base che consenta di accedere al mondo del lavoro, di affermarvisi e di integrarsi nella società;
-- b. delle conoscenze e delle competenze economiche, ecologiche, sociali e culturali che consentano di contribuire a uno sviluppo sostenibile;
+- b. della cultura generale di base che consenta di accedere al mondo del lavoro, di affermarvisi e di integrarsi nella società;
+- c. delle conoscenze e delle competenze economiche, ecologiche, sociali e culturali che consentano di contribuire a uno sviluppo sostenibile;
 - d. dell’attitudine e della disponibilità ad apprendere vita natural durante e a valutare e decidere autonomamente.
 
 <sup>3</sup> La formazione professionale di base fa seguito alla scuola dell’obbligo o a una qualifica equivalente. Il Consiglio federale stabilisce i criteri secondo i quali fissare l’età minima per il suo inizio.
@@ -751,11 +751,11 @@ Per quanto non sia assegnata alla Confederazione, l’esecuzione spetta ai Canto
 
 La Confederazione e i Cantoni possono affidare a organizzazioni del mondo del lavoro compiti d’esecuzione. Queste organizzazioni possono riscuotere emolumenti per le loro decisioni e per i servizi da loro prestati.[^32]
 
-###### Art. 68 Riconoscimento di diplomi e certificati esteri; cooperazione e mobilità internazionali
+###### Art. 68 Riconoscimento di diplomi e certificati esteri[^33]
 
 <sup>1</sup> Il Consiglio federale disciplina il riconoscimento dei diplomi e dei certificati esteri di formazione professionale che rientrano nel campo di applicazione della presente legge.
 
-<sup>2</sup> Per promuovere la cooperazione e la mobilità internazionali nella formazione professionale, il Consiglio federale può concludere di moto proprio accordi internazionali.
+<sup>2</sup> Nell’ambito del riconoscimento di diplomi e certificati esteri della formazione professionale il Consiglio federale può concludere autonomamente trattati internazionali.[^34]
 
 ###### Art. 69 Commissione federale della formazione professionale
 
@@ -763,7 +763,7 @@ La Confederazione e i Cantoni possono affidare a organizzazioni del mondo del la
 
 <sup>2</sup> La Commissione è composta di al massimo 15 rappresentanti della Confederazione, dei Cantoni, delle organizzazioni del mondo del lavoro e delle cerchie scientifiche. I Cantoni possono proporre tre membri.
 
-<sup>3</sup> La Commissione è presieduta dal segretario di Stato della SEFRI[^33].
+<sup>3</sup> La Commissione è presieduta dal segretario di Stato della SEFRI[^35].
 
 <sup>4</sup> La SEFRI gestisce la segreteria.
 
@@ -780,7 +780,7 @@ La Commissione federale della formazione professionale svolge i seguenti compiti
 
 ###### Art. 71 Commissione federale di maturità professionale
 
-Il Consiglio federale istituisce una Commissione federale di maturità professionale.[^34] La Commissione è organo consultivo per le questioni inerenti alla maturità professionale, in particolare per quelle relative al riconoscimento delle procedure di qualificazione.
+Il Consiglio federale istituisce una Commissione federale di maturità professionale.[^36] La Commissione è organo consultivo per le questioni inerenti alla maturità professionale, in particolare per quelle relative al riconoscimento delle procedure di qualificazione.
 
 # Capitolo 10: Disposizioni finali
 
@@ -804,7 +804,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2004[^35]
+Data dell’entrata in vigore: 1° gennaio 2004[^37]
 
 Allegato
 
@@ -816,14 +816,14 @@ I
 
 Le seguenti leggi sono abrogate:
 
-- 1. legge federale del 19 aprile 1978[^36] sulla formazione professionale;
-- 2. legge federale del 19 giugno 1992[^37] sugli aiuti finanziari alle scuole superiori di lavoro sociale.
+- 1. legge federale del 19 aprile 1978[^38] sulla formazione professionale;
+- 2. legge federale del 19 giugno 1992[^39] sugli aiuti finanziari alle scuole superiori di lavoro sociale.
 
 II
 
 Gli atti legislativi seguenti sono modificati come segue:
 
-...[^38]
+...[^40]
 
 [^1]: RS 101
 [^2]: FF 2000 4957
@@ -857,9 +857,11 @@ Gli atti legislativi seguenti sono modificati come segue:
 [^30]: Abrogate dall’all. n. 35 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^31]: RS 241
 [^32]: Per. introdotto dal n. II della LF del 17 dic. 2004, in vigore dal 5 ott. 2005 (RU 2005 4635; FF 2004 113).
-[^33]: Nuova espr. giusta il n. I 7 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
-[^34]: Nuovo testo giusta il n. I 6.2 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-[^35]: DCF del 19 nov. 2003.
-[^36]: [RU 1979 1687, 1985 660 I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 all. n. 1, 1998 1822 art. 2, 1999 2374 I 2, 2003 187 n. II 2]
-[^37]: [RU 1992 1973]
-[^38]: Le mod. possono essere consultate alla RU 2003 4557.
+[^33]: Nuovo testo giusta l’art. 13 della LF del 25 set. 2020 sulla cooperazione e la mobilità internazionali in materia di formazione, in vigore dal 1° apr. 2022 (RU 2022 164; FF 2019 6937).
+[^34]: Nuovo testo giusta l’art. 13 della LF del 25 set. 2020 sulla cooperazione e la mobilità internazionali in materia di formazione, in vigore dal 1° apr. 2022 (RU 2022 164; FF 2019 6937).
+[^35]: Nuova espr. giusta il n. I 7 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
+[^36]: Nuovo testo giusta il n. I 6.2 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+[^37]: DCF del 19 nov. 2003.
+[^38]: [RU 1979 1687, 1985 660 I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 all. n. 1, 1998 1822 art. 2, 1999 2374 I 2, 2003 187 n. II 2]
+[^39]: [RU 1992 1973]
+[^40]: Le mod. possono essere consultate alla RU 2003 4557.

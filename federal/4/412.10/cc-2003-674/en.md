@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Federal Act of 13 December 2002 on Vocational and Professional Education and Training (Vocational and Professional Education and Training Act, VPETA)"
 short: "VPETA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220101-en-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220401/en/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220401-en-xml-12.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Federal Act*<br>*on Vocational and Professional Education and Training
 
 (Vocational and Professional Education and Training Act, VPETA)
 
-of 13 December 2002 (Status as of 1 January 2022)
+of 13 December 2002 (Status as of 1 April 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
-based on Art. 63 of the Federal Constitution[^1],<br>having considered the Federal Council Dispatch of 6 September 2000[^2],
+based on Art. 63 of the Federal Constitution[^1], <br>having considered the Federal Council Dispatch of 6 September 2000[^2],
 
 decrees:
 
@@ -301,10 +301,18 @@ Supervisory activities shall also include the following:
 - c. monitoring examinations and other qualification procedures;
 - d. ensuring that apprenticeship contracts are in line with statutory provisions;
 - e. ensuring that contracting parties abide by the terms of their apprenticeship contracts.
-- [tab] <sup>4</sup> If a joint request is made by education and training providers and the learners, the Cantons shall decide on the following matters:
+
+<sup>4</sup>
+
+If a joint request is made by education and training providers and the learners, the Cantons shall decide on the following matters:
+
 - a. validation of non-formal learning under Article 17 paragraph 5;
 - b. cases referred to in Article 18 paragraph 1.
-- [tab] <sup>5</sup> Within the framework of their supervisory activities, the Cantons may:
+
+<sup>5</sup>
+
+Within the framework of their supervisory activities, the Cantons may:
+
 - a. claim back all or part of the federal funding given to the third parties referred to in Article 52 paragraph 2 sentence 2;
 - b. terminate an apprenticeship contract.
 
@@ -749,11 +757,11 @@ The Cantons shall be responsible for implementing all measures that have not bee
 
 The Confederation and the Cantons may delegate implementation to professional organisations. These organisations may charge fees for consultation and services rendered.[^30]
 
-###### Art. 68 Recognition of foreign vocational and professional qualifications; International cooperation and mobility
+###### Art. 68 Recognition of foreign vocational and professional qualifications[^31]
 
 <sup>1</sup> The Federal Council shall establish criteria for the recognition of foreign vocational and professional qualifications that fall within the scope of application of this Act.
 
-<sup>2</sup> Under its own authority, the Federal Council may enter into international agreements intended to encourage international cooperation and mobility within the VET and professional education sectors.
+<sup>2</sup> The Federal Council may independently enter into international agreements on the recognition of foreign vocational and professional qualifications.[^32]
 
 ###### Art. 69 Federal Commission for Vocational and Professional Education and Training
 
@@ -778,7 +786,7 @@ The EBBK shall carry out the following tasks:
 
 ###### Art. 71 Federal Vocational Baccalaureate Commission
 
-The Federal Council shall appoint a Federal Vocational Baccalaureate Commission (FVBC).[^31] The FVBC shall act as an advisory body for all matters relating to the FVB, particularly the recognition of qualification procedures.
+The Federal Council shall appoint a Federal Vocational Baccalaureate Commission (FVBC).[^33] The FVBC shall act as an advisory body for all matters relating to the FVB, particularly the recognition of qualification procedures.
 
 # Chapter 10 Final Provisions
 
@@ -802,7 +810,7 @@ The repeal and amendment of current legislation are regulated in the Annex.
 
 <sup>2</sup> The Federal Council shall determine the date when this Act comes into force.
 
-Commencement Date: 1 January 2004[^32]
+Commencement Date: 1 January 2004[^34]
 
 Annex
 
@@ -814,14 +822,14 @@ I
 
 The following enactments are repealed:
 
-- 1. Federal Act of 19 April 1978[^33] on Vocational Education and Training;
-- 2. Federal Act of 19 June 1992[^34] on Financial Aid to Professional Education Institutions Specialised in Social Care.
+- 1. Federal Act of 19 April 1978[^35] on Vocational Education and Training;
+- 2. Federal Act of 19 June 1992[^36] on Financial Aid to Professional Education Institutions Specialised in Social Care.
 
 II
 
 The following enactments are amended as follows:
 
-…[^35]
+…[^37]
 
 [^1]: SR 101
 [^2]: BBl 2000 5686
@@ -853,8 +861,10 @@ The following enactments are amended as follows:
 [^28]: Repealed by Annex No 35 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^29]: SR 241
 [^30]: Sentence inserted by No II of the FA of 17 Dec. 2004, in force since 5 Oct. 2005 (AS 2005 4635; BBl 2004 145).
-[^31]: Amended by No I 6.2 of the O of 9 Nov. 2011 (Review of Extra-Parliamentary Commissions), in force since 1 Jan. 2012 (AS 2011 5227).
-[^32]: FCD of 19 Nov. 2003.
-[^33]: [AS 1979 1687, 1985 660 No I 21, 1987 600 Art. 17 No 3, 1991 857 Annex No 4, 1992 288 Annex No 17 2521 Art. 55 No 1, 1996 2588 Art. 25 para. 2 and Annex No 1, 1998 1822 Art. 2, 1999 2374 No I 2, 2003 187 Annex No II 2]
-[^34]: [AS 1992 1973]
-[^35]: The amendments may be consulted under AS 2003 4557.
+[^31]: Amended by Art. 13 of the FA of 25 Sept. 2020 on International Cooperation and Mobility in Education, in force since 1 April 2022 (AS 2022 164; BBl 2019 8327).
+[^32]: Amended by Art. 13 of the FA of 25 Sept. 2020 on International Cooperation and Mobility in Education, in force since 1 April 2022 (AS 2022 164; BBl 2019 8327).
+[^33]: Amended by No I 6.2 of the O of 9 Nov. 2011 (Review of Extra-Parliamentary Commissions), in force since 1 Jan. 2012 (AS 2011 5227).
+[^34]: FCD of 19 Nov. 2003.
+[^35]: [AS 1979 1687; 1985 660 No I 21; 1987 600 Art. 17 No 3; 1991 857 Annex No 4; 1992 288 Annex No 17, 2521 Art. 55 No 1; 1996 2588 Art. 25 para. 2 and Annex No 1; 1998 1822 Art. 2; 1999 2374 No I 2; 2003 187 Annex No II 2]
+[^36]: [AS 1992 1973]
+[^37]: The amendments may be consulted under AS 2003 4557.

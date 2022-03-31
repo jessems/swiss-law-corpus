@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Lescha federala dals 13 da december 2002 davart la furmaziun professiunala (LFPr)"
 short: "LFPr"
 lang: "rm"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220101/rm/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220101-rm-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220401/rm/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220401-rm-xml-12.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Lescha federala<br>davart la furmaziun professiunala
 
 (LFPr)
 
-dals 13 da december 2002 (versiun dal 1. da schaner 2022)
+dals 13 da december 2002 (versiun dal 1. d’avrigl 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
-sa basond sin l’artitgel 63 da la Constituziun federala[^1],<br>suenter avair gì invista da la missiva dal Cussegl federal dals <br>6 da settember 2000[^2],
+sa basond sin l’artitgel 63 da la Constituziun federala[^1], <br>suenter avair gì invista da la missiva dal Cussegl federal dals <br>6 da settember 2000[^2],
 
 concluda:
 
@@ -301,10 +301,18 @@ Objects da surveglianza èn ultra da quai en spezial:
 - c. ils examens ed autras proceduras da qualificaziun;
 - d. l’observaziun da las disposiziuns legalas dal contract d’emprendissadi;
 - e. l’observaziun dal contract d’emprendissadi tras las partidas.
-- [tab] <sup>4</sup> Sin ina proposta communabla dals purschiders da la furmaziun professiunala sco er dals emprendists decida il chantun davart:
+
+<sup>4</sup>
+
+Sin ina proposta communabla dals purschiders da la furmaziun professiunala sco er dals emprendists decida il chantun davart:
+
 - a. l’equivalenza da las furmaziuns professiunalas betg formalas tenor l’artitgel 17 alinea 5;
 - b. ils cas tenor l’artitgel 18 alinea 1.
-- [tab] <sup>5</sup> En il rom da lur surveglianza pon ils chantuns en spezial:
+
+<sup>5</sup>
+
+En il rom da lur surveglianza pon ils chantuns en spezial:
+
 - a. pretender la restituziun totala u parziala da contribuziuns ch’els han concedì tenor l’artitgel 52 alinea 2 segunda frasa;
 - b. annullar in contract d’emprendissadi.
 
@@ -745,11 +753,11 @@ Uschenavant che l’execuziun n’è betg attribuida a la Confederaziun, è ella
 
 La Confederaziun ed ils chantuns pon surdar incumbensas executivas ad organisaziuns dal mund da lavur. Questas organisaziuns pon incassar taxas per disposiziuns e per servetschs.[^30]
 
-###### Art. 68 Renconuschientscha da diploms e d’attestats esters; collavuraziun e mobilitad internaziunala
+###### Art. 68 Renconuschientscha da diploms e d’attestats esters[^31]
 
 <sup>1</sup> Il Cussegl federal regla la renconuschientscha da diploms e d’attestats esters da la furmaziun professiunala en il champ d’applicaziun da questa lescha.
 
-<sup>2</sup> Il Cussegl federal po concluder en atgna cumpetenza cunvegnas internaziunalas per promover la collavuraziun e la mobilitad internaziunala en il champ da la furmaziun professiunala.
+<sup>2</sup> En il sectur da la renconuschientscha da diploms e d’attestats esters da la furmaziun professiunala po il Cussegl federal concluder en atgna cumpetenza contracts internaziunals.[^32]
 
 ###### Art. 69 Cumissiun federala per la furmaziun professiunala
 
@@ -774,7 +782,7 @@ La cumissiun per la furmaziun professiunala ha las suandantas incumbensas:
 
 ###### Art. 71 Cumissiun federala per la maturitad professiunala
 
-Il Cussegl federal nominescha ina cumissiun federala per la maturitad professiunala.[^31] La cumissiun è l’organ consultativ per dumondas da la maturitad professiunala, en spezial per dumondas davart la renconuschientscha da proceduras da qualificaziun.
+Il Cussegl federal nominescha ina cumissiun federala per la maturitad professiunala.[^33] La cumissiun è l’organ consultativ per dumondas da la maturitad professiunala, en spezial per dumondas davart la renconuschientscha da proceduras da qualificaziun.
 
 # 10. chapitel Disposiziuns finalas
 
@@ -798,7 +806,7 @@ L’aboliziun e la midada dal dretg vertent vegnan regladas en l’agiunta.
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 2004[^32]
+Data da l’entrada en vigur: 1. da schaner 2004[^34]
 
 Agiunta
 
@@ -810,14 +818,14 @@ I
 
 Ils suandants decrets vegnan abolids:
 
-- 1. Lescha federala dals 19 d’avrigl 1978[^33] davart la furmaziun professiunala;
-- 2. Lescha federala dals 19 da zercladur 1992[^34] davart ils agids finanzials a las scolas spezialisadas superiuras da lavur sociala.
+- 1. Lescha federala dals 19 d’avrigl 1978[^35] davart la furmaziun professiunala;
+- 2. Lescha federala dals 19 da zercladur 1992[^36] davart ils agids finanzials a las scolas spezialisadas superiuras da lavur sociala.
 
 II
 
 Ils decrets qua sutvart vegnan midads sco suonda:
 
-…[^35]
+…[^37]
 
 [^1]: SR 101
 [^2]: BBl 2000 5686
@@ -849,8 +857,10 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 [^28]: Abolì tras la cifra 35 da l’agiunta da la L dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^29]: SR 241
 [^30]: Frasa integrada tras la cifra II da la LF dals 17 da dec. 2004, en vigur dapi ils 5 d’oct. 2005 (AS 2005 4635; BBl 2004 145).
-[^31]: Versiun tenor la cifra I 6.2 da l’O dals 9 da nov. 2011 (examinaziun da las cumissiuns extraparlamentaras), en vigur dapi il 1. da schan. 2012 (AS 2011 5227).
-[^32]: COCF dals 19 da nov. 2003.
-[^33]: [AS 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 cifra 3; 1991 857 agiunta cifra 4; 1992 288 agiunta cifra 17, 2521 art. 55 cifra 1; 1996 2588 art. 25 al. 2 ed agiunta cifra 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 agiunta cifra II 2]
-[^34]: [AS 1992 1973]
-[^35]: Las midadas pon vegnir consultadas en il AS 2003 4557.
+[^31]: Versiun tenor l’art. 13 da la LF dals 25 da sett. 2020 davart la collavuraziun e la mobilitad internaziunala en il sectur da la furmaziun, en vigur dapi il 1. d’avrigl 2022 (AS 2022 164; BBl 2019 8327).
+[^32]: Versiun tenor l’art. 13 da la LF dals 25 da sett. 2020 davart la collavuraziun e la mobilitad internaziunala en il sectur da la furmaziun, en vigur dapi il 1. d’avrigl 2022 (AS 2022 164; BBl 2019 8327).
+[^33]: Versiun tenor la cifra I 6.2 da l’O dals 9 da nov. 2011 (examinaziun da las cumissiuns extraparlamentaras), en vigur dapi il 1. da schan. 2012 (AS 2011 5227).
+[^34]: COCF dals 19 da nov. 2003.
+[^35]: [AS 1979 1687; 1985 660 cifra I 21; 1987 600 art. 17 cifra 3; 1991 857 agiunta cifra 4; 1992 288 agiunta cifra 17, 2521 art. 55 cifra 1; 1996 2588 art. 25 al. 2 ed agiunta cifra 1; 1998 1822 art. 2; 1999 2374 cifra I 2; 2003 187 agiunta cifra II 2]
+[^36]: [AS 1992 1973]
+[^37]: Las midadas pon vegnir consultadas en il AS 2003 4557.

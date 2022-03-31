@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG)"
 short: "BBG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220101-de-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2003-674-20220401-de-xml-12.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz*<br>*über die Berufsbildung
 
 (Berufsbildungsgesetz, BBG)
 
-vom 13. Dezember 2002 (Stand am 1. Januar 2022)
+vom 13. Dezember 2002 (Stand am 1. April 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -228,7 +228,7 @@ Die Bildungsverordnungen regeln insbesondere:
 
 <sup>3</sup> Die Qualifikationsverfahren für die nicht formalisierten Bildungen orientieren sich an den entsprechenden Bildungsverordnungen.
 
-<sup>4</sup> ...[^8]
+<sup>4</sup> …[^8]
 
 ## 3. Abschnitt: Anbieter
 
@@ -299,10 +299,18 @@ Gegenstand der Aufsicht sind darüber hinaus insbesondere:
 - c. die Prüfungen und andere Qualifikationsverfahren;
 - d. die Einhaltung der gesetzlichen Bestimmungen im Lehrvertrag;
 - e. die Einhaltung des Lehrvertrags durch die Vertragsparteien.
-- [tab] <sup>4</sup> Der Kanton entscheidet auf gemeinsamen Antrag der Anbieter der Berufsbildung und der Lernenden über:
+
+<sup>4</sup>
+
+Der Kanton entscheidet auf gemeinsamen Antrag der Anbieter der Berufsbildung und der Lernenden über:
+
 - a. die Gleichwertigkeit nicht formalisierter Bildungen nach Artikel 17 Absatz 5;
 - b. Fälle nach Artikel 18 Absatz 1.
-- [tab] <sup>5</sup> Die Kantone können im Rahmen ihrer Aufsicht insbesondere:
+
+<sup>5</sup>
+
+Die Kantone können im Rahmen ihrer Aufsicht insbesondere:
+
 - a. weitergeleitete Beiträge nach Artikel 52 Absatz 2 zweiter Satz ganz oder teilweise zurückfordern;
 - b. einen Lehrvertrag aufheben.
 
@@ -425,7 +433,7 @@ Nur Inhaberinnen und Inhaber eines Abschlusses der beruflichen Grundbildung und 
 
 <sup>1</sup> Das eidgenössische Berufsmaturitätszeugnis erhält, wer ein eidgenössisches Fähigkeitszeugnis besitzt und die vom Bund anerkannte Berufsmaturitätsprüfung bestanden oder ein gleichwertiges Qualifikationsverfahren erfolgreich durchlaufen hat.
 
-<sup>2</sup> ...[^13]
+<sup>2</sup> …[^13]
 
 <sup>3</sup> Die Kantone sorgen für die Durchführung der Berufsmaturitätsprüfungen und stellen die Zeugnisse aus. Ergänzend kann auch der Bund solche Prüfungen durchführen.
 
@@ -605,7 +613,7 @@ Es bearbeitet im Informationssystem folgende Daten:
 
 - a. Angaben zur Identifikation von Empfängerinnen und Empfängern der Beiträge nach Artikel 56*a*Absätze 1 und 4;
 - b. Angaben zur Identifikation von Absolventinnen und Absolventen von eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen nach Artikel 28;
-- c.[^22] ...
+- c.[^22] …
 - d. Angaben über den empfangenen Beitrag nach Artikel 56*a*Absätze 1 und 4;
 - e. Angaben über die absolvierten vorbereitenden Kurse;
 - f. Angaben über die absolvierten eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen.
@@ -686,7 +694,7 @@ Rechtsmittelbehörden sind:
 
 - a. eine vom Kanton bezeichnete kantonale Behörde für Verfügungen kantonaler Behörden und von Anbietern mit kantonalem Auftrag;
 - b.[^27] das SBFI für andere Verfügungen von Organisationen ausserhalb der Bundesverwaltung;
-- c. und d.[^28] ...
+- c. und d.[^28] …
 
 <sup>2</sup> Im Übrigen richtet sich das Verfahren nach den allgemeinen Bestimmungen über die Bundesverwaltungsrechtspflege.
 
@@ -743,11 +751,11 @@ Soweit der Vollzug nicht dem Bund zugewiesen ist, obliegt er den Kantonen.
 
 Bund und Kantone können Organisationen der Arbeitswelt Vollzugsaufgaben übertragen. Diese können für Verfügungen und Dienstleistungen Gebühren erheben.[^30]
 
-###### Art. 68 Anerkennung ausländischer Diplome und Ausweise; internationale Zusammenarbeit und Mobilität
+###### Art. 68 Anerkennung ausländischer Diplome und Ausweise[^31]
 
 <sup>1</sup> Der Bundesrat regelt die Anerkennung ausländischer Diplome und Ausweise der Berufsbildung im Geltungsbereich dieses Gesetzes.
 
-<sup>2</sup> Zur Förderung der internationalen Zusammenarbeit und Mobilität in der Berufsbildung kann der Bundesrat in eigener Zuständigkeit internationale Vereinbarungen abschliessen.
+<sup>2</sup> Im Bereich der Anerkennung ausländischer Diplome und Ausweise der Berufsbildung kann der Bundesrat selbstständig völkerrechtliche Verträge abschliessen.[^32]
 
 ###### Art. 69 Eidgenössische Berufsbildungskommission
 
@@ -772,7 +780,7 @@ Die Berufsbildungskommission hat folgende Aufgaben:
 
 ###### Art. 71 Eidgenössische Berufsmaturitätskommission
 
-Der Bundesrat setzt eine eidgenössische Berufsmaturitätskommission ein.[^31] Die Kommission ist beratendes Organ in Fragen der Berufsmaturität, insbesondere in Fragen der Anerkennung von Qualifikationsverfahren.
+Der Bundesrat setzt eine eidgenössische Berufsmaturitätskommission ein.[^33] Die Kommission ist beratendes Organ in Fragen der Berufsmaturität, insbesondere in Fragen der Anerkennung von Qualifikationsverfahren.
 
 # 10. Kapitel: Schlussbestimmungen
 
@@ -796,7 +804,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2004[^32]
+Datum des Inkrafttretens: 1. Januar 2004[^34]
 
 Anhang
 
@@ -808,14 +816,14 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Bundesgesetz vom 19. April 1978[^33] über die Berufsbildung;
-- 2. Bundesgesetz vom 19. Juni 1992[^34] über Finanzhilfen an die Höheren Fachschulen im Sozialbereich.
+- 1. Bundesgesetz vom 19. April 1978[^35] über die Berufsbildung;
+- 2. Bundesgesetz vom 19. Juni 1992[^36] über Finanzhilfen an die Höheren Fachschulen im Sozialbereich.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^35]
+…[^37]
 
 [^1]: SR 101
 [^2]: BBl 2000 5686
@@ -847,8 +855,10 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^28]: Aufgehoben durch Anhang Ziff. 35 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^29]: SR 241
 [^30]: Satz eingefügt durch Ziff. II des BG vom 17. Dez. 2004, in Kraft seit 5. Okt. 2005 (AS 2005 4635; BBl 2004 145).
-[^31]: Fassung gemäss Ziff. I 6.2 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-[^32]: BRB vom 19. Nov. 2003
-[^33]: [AS 1979 1687;1985 660 Ziff. I 21; 1987 600 Art. 17 Ziff. 3; 1991 857 Anhang Ziff. 4; 1992 288 Anhang Ziff. 17, 2521 Art. 55 Ziff. 1; 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1; 1998 1822 Art. 2; 1999 2374 Ziff. I 2; 2003 187 Anhang Ziff. II 2]
-[^34]: [AS 1992 1973]
-[^35]: Die Änderungen können unter AS 2003 4557 konsultiert werden.
+[^31]: Fassung gemäss Art. 13 des BG vom 25. Sept. 2020 über die internationale Zusammenarbeit und Mobilität in der Bildung, in Kraft seit 1. April 2022 (AS 2022 164; BBl 2019 8327).
+[^32]: Fassung gemäss Art. 13 des BG vom 25. Sept. 2020 über die internationale Zusammenarbeit und Mobilität in der Bildung, in Kraft seit 1. April 2022 (AS 2022 164; BBl 2019 8327).
+[^33]: Fassung gemäss Ziff. I 6.2 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^34]: BRB vom 19. Nov. 2003
+[^35]: [AS 1979 1687; 1985 660 Ziff. I 21; 1987 600 Art. 17 Ziff. 3; 1991 857 Anhang Ziff. 4; 1992 288 Anhang Ziff. 17, 2521 Art. 55 Ziff. 1; 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1; 1998 1822 Art. 2; 1999 2374 Ziff. I 2; 2003 187 Anhang Ziff. II 2]
+[^36]: [AS 1992 1973]
+[^37]: Die Änderungen können unter AS 2003 4557 konsultiert werden.
