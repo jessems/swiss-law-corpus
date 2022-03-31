@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "310"
 title: "Finanzhaushaltsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/180659/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/252191/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32080"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ format: "pdf"
 310
 
 Finanzhaushaltsgesetz (FHG)
-Vom 1. Juni 2017 (Stand 1. Januar 2020)
-
+Vom 1. Juni 2017 (Stand 1. April 2022)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf die §§ 63 Abs. 1 und 135 der Verfassung des Kantons BaselLandschaft vom 17. Mai 19841),
 beschliesst:
@@ -43,8 +42,7 @@ d.
 Landeskanzlei;
 e.
 Gerichte;
-f.
-Ombudsman;
+f. * Ombudsperson;
 g.
 Finanzkontrolle;
 h.
@@ -97,10 +95,10 @@ der Investitionsvorhaben vor.
 Reform berufliche Vorsorge
 1
 Der Aufwand, der durch die am 1. Januar 2015 in Kraft getretene Reform der
-beruflichen Vorsorge1) entstanden ist, ist von der Berechnung gemäss
+beruflichen Vorsorge2) entstanden ist, ist von der Berechnung gemäss
 § 4 Abs. 1 ausgenommen.
 
-1) Gesetz vom 16. Mai 2013 über die berufliche Vorsorge durch die basellandschaftliche Pensionskasse sowie dessen Änderung vom 20. Februar 2014, SGS 834.
+2) Gesetz vom 16. Mai 2013 über die berufliche Vorsorge durch die basellandschaftliche Pensionskasse sowie dessen Änderung vom 20. Februar 2014, SGS 834.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -109,8 +107,6 @@ GS 2017.063
 3
 
 310
-
-2
 
 Der Bilanzfehlbetrag, der durch die in Abs. 1 erwähnte Reform entstanden ist,
 wird im Eigenkapital gesondert ausgewiesen und ist innerhalb von 20 Jahren
@@ -121,6 +117,8 @@ wenn dadurch der Warnwert gemäss § 5 Abs. 1 nicht unterschritten wird.
 4
 Der Landrat kann ausnahmsweise die Frist gemäss Abs. 2 mit einer Mehrheit
 von 2/3 der anwesenden Mitglieder verlängern.
+2
+
 § 8
 Wirtschaftlichkeit
 1
@@ -169,11 +167,11 @@ GS 2017.063
 
 310
 
-4
-
 Die Linienvorgesetzten nehmen das Controlling im Rahmen ihrer Führungsverantwortung wahr. Sie werden dabei von Controlling-Fachpersonen unterstützt.
 5
 Das Controlling in den Direktionen ist organisatorisch und personell vom Finanz- und Rechnungswesen zu trennen.
+4
+
 § 11
 Generelle Aufgabenüberprüfungen
 1
@@ -201,7 +199,7 @@ die wesentlichen materiellen Grundsätze der Haushaltsführung;
 c.
 die Einhaltung der Kompetenzordnung.
 2
-Das Ergebnis der Prüfung muss in der jeweiligen Vorlage festgehalten wer den.
+Das Ergebnis der Prüfung muss in der jeweiligen Vorlage festgehalten werden.
 § 13
 Risikomanagement
 1
@@ -225,10 +223,10 @@ GS 2017.063
 
 310
 
-2
-
 Er berücksichtigt dabei die Risikolage und das Verhältnis zwischen Kosten
 und Nutzen.
+2
+
 § 15
 Investitionsprogramm
 1
@@ -338,13 +336,14 @@ GS 2017.063
 310
 
 7
-3
 
 Der Regierungsrat kann regeln, dass die Budgetkredite der Direktionen und
 der Landeskanzlei für kleinere Organisationseinheiten, für Fonds oder für
 Spezialfinanzierungen gelten. Vorbehalten bleibt § 22.
 4
 Der Landrat kann regeln, dass die Budgetkredite der übrigen kantonalen Behörden für deren kleinere Organisationseinheiten gelten.
+3
+
 § 22
 Globalbudget
 1
@@ -568,12 +567,12 @@ GS 2017.063
 
 310
 
-3
-
 Er richtet sich nach der Nettoausgabe, falls Beiträge Dritter rechtskräftig feststehen.
 4
 Er umfasst nicht die Folgekosten. Diese sind jedoch dem Bewilligungsorgan
 zur Kenntnisnahme zu unterbreiten.
+3
+
 § 37
 Ausgabenbewilligung
 1
@@ -989,8 +988,8 @@ GS 2017.063
 
 19
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1059,6 +1058,26 @@ Anhang 1
 Inhalt geändert
 
 GS 2019.079
+
+13.01.2022
+
+01.04.2022
+
+§ 2 Abs. 2, Bst. f.
+
+geändert
+
+GS 2022.043
+
+13.01.2022
+
+01.04.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.043
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1068,10 +1087,10 @@ GS 2017.063
 
 20
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1088,6 +1107,16 @@ Erlass
 Erstfassung
 
 GS 2017.063
+
+§ 2 Abs. 2, Bst. f.
+
+13.01.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.043
 
 Titel 5
 
@@ -1139,9 +1168,21 @@ Inhalt geändert
 
 GS 2019.079
 
+Anhang 1
+
+13.01.2022
+
+01.04.2022
+
+Inhalt geändert
+
+GS 2022.043
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.063
+
+Vademecum SGS 310
 
 Erlasstitel
 
@@ -1155,29 +1196,33 @@ GS-Nr.
 
 2017.063
 
-Erlassdatum 01.06.2017 (LRV 2015-435)
+Erlassdatum
+
+01.06.2017 (2015/435, Stärkung der finanziellen Steuerung)
+
 In Kraft seit
 
 01.01.2018
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den
-Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung
-zu finden sind. > Mehr
+> Übersicht Gesetzessammlung des Kantons BL
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Bemerkungen
 
-Bemerkungen
+13.01.2022 2022.043
 
-27.06.2019
+01.04.2022 2018/158, Einführung des Jobsharing-Modells
+Ombudsperson
 
-2019.079
+27.06.2019 2019.079
 
-01.01.2020
+01.01.2020 2019/199, Einführung eines Staatsbeitragsgesetzes als Grundlage eines systematischen
+Staatsbeitragscontrollings
 
-LRV 2019-199
+1/1
