@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "233.210"
 title: "Kantonales Ordnungsbussengesetz"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/85957/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/219135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17485"
 format: "pdf-layout"
 ---
@@ -15,68 +15,62 @@ format: "pdf-layout"
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 31 des Gesetzes über das kantonale Strafrecht vom 13. Januar 1972,[^2]
+in Ausführung des Ordnungsbussengesetzes vom 18. März 2016 (OBG)[^2] und der Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)[^3] sowie gestützt auf § 5 Abs. 4 des Justizgesetzes (JG) und § 31 des Gesetzes über das kantonale Strafrecht vom 13. Januar 1972 (StrafG)[^4],
 
-beschliesst:
+beschliesst:[^5]
 
-###### § 1 Grundsatz
+# I. Allgemeine Bestimmungen[^6]
 
-<sup>1</sup> Für bestimmte Übertretungen des kantonalen Rechts können nach den Vorschriften dieses Gesetzes Ordnungsbussen direkt ausgefällt und einkassiert werden.
+###### § 1[^7] Gegenstand
 
-<sup>2</sup> Ordnungsbussen dürfen nur ausgefällt werden, wenn der Sachverhalt tatsächlich und rechtlich klar ist und die fehlbare Person mit der direkten Bussenerhebung einverstanden ist.
+Dieses Gesetz regelt:
 
-<sup>3</sup> Das zuständige Kontrollorgan ist verpflichtet, der fehlbaren Person mitzuteilen, dass sie das Ordnungsbussenverfahren ablehnen kann.
+- a) den Vollzug der Ordnungsbussengesetzgebung des Bundes;
+- b) die Ahndung von bestimmten Übertretungen des kantonalen Rechts in einem Ordnungsbussenverfahren.
 
-###### § 2 Kontrollorgane
+###### § 2[^8] Kontrollorgane
 
-<sup>1</sup> Ordnungsbussen werden von den Angehörigen des Polizeikorps erhoben.
+<sup>1</sup> Die Erhebung von Ordnungsbussen nach Bundesrecht und nach kantonalem Recht obliegt der Kantonspolizei.
 
-<sup>2</sup> Der Regierungsrat kann weitere Funktionäre des Kantons im Sinne von § 1 Abs. 2 Bst. a – c des Gesetzes über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre vom 20. Februar 1970[^3] in ihrem Zuständigkeitsbereich zur Bussenerhebung ermächtigen.
+<sup>2</sup> Der Regierungsrat kann weitere Funktionäre des Kantons im Sinne von § 1 Abs. 2 Bst. a bis c des Gesetzes über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre vom 20. Februar 1970[^9] in ihrem Zuständigkeitsbereich zur Bussenerhebung ermächtigen.
 
-<sup>3</sup> Das Kontrollorgan hat sich gegenüber der fehlbaren Person mit einem amtlichen Ausweis zu legitimieren.
+<sup>3</sup> Vorbehalten bleibt die Einräumung von Ordnungsbussenkompetenzen an andere Polizeikorps im Rahmen der interkantonalen Polizeizusammenarbeit.
 
-###### § 3 Bussenkatalog
+###### § 3[^10] Legitimation
 
-<sup>1</sup> Die Übertretungen, die mit Ordnungsbussen geahndet werden können, sind mit den Bussenansätzen im Anhang aufgeführt.
+<sup>1</sup> Die Polizei- oder Dienstuniform gilt als Legitimation. Auf Verlangen ist der Polizei- oder Dienstausweis vorzuweisen.
 
-<sup>2</sup> Vorbehalten bleibt das Bundesrecht.
+<sup>2</sup> Wer in ziviler Kleidung handelt, hat sich gegenüber der fehlbaren Person unaufgefordert auszuweisen.
 
-###### § 4 Höhe der Busse
+###### § 4[^11] Ordnungsbussenerträge
 
-Vorleben und persönliche Verhältnisse der fehlbaren Person werden bei der Bussenerhebung nicht berücksichtigt.
+Die durch die Kontrollorgane erhobenen Ordnungsbussen fallen unter Vorbehalt von Art. 14 OBG und § 84 JG in die Staatskasse.
 
-###### § 5 Ausnahmen
+# II. Ordnungsbussenverfahren nach kantonalem Recht[^12]
 
-Die Ausfällung einer Ordnungsbusse ist ausgeschlossen:
+###### § 5[^13] Bussenkatalog
 
-- a) bei Widerhandlungen, durch welche ein Sachschaden verursacht oder Personen verletzt oder gefährdet wurden;
-- b) bei Widerhandlungen von Kindern sowie Jugendlichen, die das 15. Altersjahr noch nicht vollendet haben;
-- c) wenn der fehlbaren Person zusätzlich eine Widerhandlung vorgeworfen wird, die nicht im Bussenkatalog aufgeführt ist;
-- d) wenn eine Beschlagnahme oder Einziehung zu erfolgen hat.
+Die Übertretungen des kantonalen Rechts, die mit Ordnungsbussen geahndet werden können, sind mit den Bussenansätzen im Anhang aufgeführt.
 
-###### § 6 Zusammentreffen mehrerer Übertretungen
+###### § 6[^14] Zusammentreffen mehrerer Übertretungen
 
-<sup>1</sup> Erfüllt die fehlbare Person durch ihr Verhalten mehrere gemäss diesem Gesetz zu ahndende Tatbestände, so werden die Bussen zusammengerechnet und es wird eine Gesamtbusse erhoben.
+<sup>1</sup> Erfüllt die fehlbare Person durch ihr Verhalten gleichzeitig mehrere gemäss diesem Gesetz zu ahndende Tatbestände oder zusätzliche Übertretungstatbestände, die im Ordnungsbussenverfahren nach Bundesrecht geahndet werden, werden die Bussen zusammengerechnet und es wird eine Gesamtbusse erhoben.
 
-<sup>2</sup> Lehnt die fehlbare Person das Ordnungsbussenverfahren für eine oder mehrere der ihr vorgeworfenen Übertretungen ab, oder übersteigt die Gesamtbusse den Betrag von Fr. 500.--, wird für alle Übertretungen das ordentliche Verfahren durchgeführt.
+<sup>2</sup> Übersteigt die Gesamtbusse den Betrag von Fr. 600.--, werden alle Übertretungen im ordentlichen Strafverfahren beurteilt.
 
-###### § 7 Bezahlung
+###### § 7[^15] Anwendbares Verfahren
 
-<sup>1</sup> Die Busse kann unmittelbar vor Ort oder mittels Einzahlungsschein innert 30 Tagen bezahlt werden. Verfügt die fehlbare Person über keinen schweizerischen Wohnsitz, ist die Busse sofort zu erheben oder sicherzustellen.
+<sup>1</sup> Soweit dieses Gesetz oder andere kantonalen Erlasse keine abweichenden Vorschriften enthalten, richten sich die Voraussetzungen und das Verfahren zur Erhebung von kantonalen Ordnungsbussen sinngemäss nach Art. 3 ff. OBG.
 
-<sup>2</sup> Bei direkter Bezahlung der Busse vor Ort wird eine Quittung mit dem Vermerk von Ort, Zeit und Datum und der geahndeten Ordnungswidrigkeit, der Unterschrift des Kontrollorgans sowie mit Hinweis auf die Rechtskraft gemäss § 9 dieses Gesetzes ausgestellt. Der Name der fehlbaren Person wird darin nicht genannt.
+<sup>2</sup> Wird die Ordnungsbusse im ordentlichen Strafverfahren ausgefällt, richten sich die Voraussetzungen und das Verfahren nach diesem Gesetz sowie dem Ordnungsbussenverfahren des Bundes.
 
-<sup>3</sup> Wird die Busse innert Zahlungsfrist nicht bezahlt, wird das ordentliche Verfahren eingeleitet.
+<sup>3</sup> Wird nachträglich im ordentlichen Strafverfahren festgestellt, dass das Ordnungsbussenverfahren trotz Ausnahmegrund durchgeführt wurde, wird die bezahlte Ordnungsbusse angerechnet oder zurückerstattet.
 
-###### § 8 Kosten
+###### § 8[^16]
 
-Im Ordnungsbussenverfahren werden keine Kosten erhoben.
+###### § 9[^17]
 
-###### § 9 Rechtskraft
-
-<sup>1</sup> Die Ordnungsbusse wird mit der Bezahlung rechtskräftig.
-
-<sup>2</sup> Wird nachträglich in einem ordentlichen Verfahren festgestellt, dass das Ordnungsbussenverfahren trotz Ausschlussgrund gemäss § 5 dieses Gesetzes durchgeführt wurde, wird die bezahlte Ordnungsbusse angerechnet oder zurückerstattet.
+# III. Schlussbestimmungen[^18]
 
 ###### § 10 Kompetenzdelegation
 
@@ -90,25 +84,22 @@ Das Ordnungsbussenverfahren ist anwendbar auf Übertretungen, die nach Inkrafttr
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Gesetz über das kantonale Strafrecht vom 13. Januar 1972[^4]
+- a) Gesetz über das kantonale Strafrecht vom 13. Januar 1972[^19]
 
-§ 17 4. Gegen den öffentlichen Frieden
-
-- a) Betteln (neu)
+| § 17 | 4. Gegen den öffentlichen Frieden a) Betteln (neu) |
+|---|---|
 
 Wer bettelt oder Kinder oder Personen, die von ihr oder ihm abhängig sind, zum Betteln schickt, wird mit Busse bestraft.
 
-§ 18 b) Grobe Belästigung
-
-§ 19 c) Beunruhigung der Bevölkerung, falscher Alarm
-
-§ 20 5. Gegen das Eigentum (neu)
-
-- a) Wegwerfen von Kleinabfällen (neu)
+| § 18 | b) Grobe Belästigung |
+|---|---|
+| § 19 | c) Beunruhigung der Bevölkerung, falscher Alarm |
+| § 20 | 5. Gegen das Eigentum (neu) a) Wegwerfen von Kleinabfällen (neu) |
 
 Wer unbefugt Kleinabfälle wie Verpackungsmaterialien, Getränkebehältnisse oder andere Gegenstände und Stoffe wegwirft oder liegen lässt, wird, sofern das Verhalten nicht nach einer anderen Norm strafbar ist, mit Busse bestraft.
 
-§ 21 b) Andere Verunreinigungen (neu)
+| § 21 | b) Andere Verunreinigungen (neu) |
+|---|---|
 
 <sup>1</sup> Wer innerhalb bewohnter Gebiete seine Notdurft ausserhalb sanitärer Einrichtungen verrichtet, wird mit Busse bestraft.
 
@@ -116,36 +107,43 @@ Wer unbefugt Kleinabfälle wie Verpackungsmaterialien, Getränkebehältnisse ode
 
 <sup>3</sup> Wer unbefugt an Gebäuden, Anlagen oder Bäumen Werbe- oder Informationsmaterial anbringt oder anbringen lässt, wird mit Busse bestraft.
 
-- b) Verordnung über den Strafprozess im Kanton Schwyz (Strafprozessordnung) vom 28. August 1974[^5]
+- b) Verordnung über den Strafprozess im Kanton Schwyz (Strafprozessordnung) vom 28. August 1974[^20]
 
 | § 1 | Geltungsbereich |
 |---|---|
 
 <sup>3</sup> Vorbehalten bleiben Bundesrecht und Staatsverträge sowie die Vorschriften der kantonalen Ordnungsbussenverordnung vom 18. Februar 2009
 
-- c) Kantonale Verordnung zum Bundesgesetz über den Wald vom 21. Oktober 1998[^6]
+- c) Kantonale Verordnung zum Bundesgesetz über den Wald vom 21. Oktober 1998[^21]
 
-§ 24 Strafverfahren[^2] Sie zeigen Widerhandlungen gegen die Waldgesetzgebung bei der zuständigen Strafverfolgungsbehörde an, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt.
+| § 24 | Strafverfahren |
+|---|---|
 
-- d) Verordnung über den Schutz wildwachsender Pflanzen vom 29. Juni 1965[^7]
+<sup>2</sup> Sie zeigen Widerhandlungen gegen die Waldgesetzgebung bei der zuständigen Strafverfolgungsbehörde an, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt.
+
+- d) Verordnung über den Schutz wildwachsender Pflanzen vom 29. Juni 1965[^22]
 
 § 6 Polizeiorgane, Wildhüter, Forstbeamte und vom zuständigen Departement ernannte freiwillige Pflanzenschutzaufseher überwachen die Einhaltung der Verordnung und zeigen Übertretungen dem zuständigen Untersuchungsrichter an, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt.
 
-- e) Kantonale Jagd- und Wildschutzverordnung vom 20. Dezember 1989[^8]
+- e) Kantonale Jagd- und Wildschutzverordnung vom 20. Dezember 1989[^23]
 
-§ 50 Pflichten und Rechte
+| § 50 | Pflichten und Rechte |
+|---|---|
 
 <sup>4</sup> Sie zeigen Widerhandlungen gegen die Jagdgesetzgebung bei der zuständigen Strafverfolgungsbehörde an, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt.
 
-§ 52 Irrtumsabschuss[^2] Lässt der Sachverhalt nicht auf einen Irrtum, sondern auf grobe Fahrlässigkeit schliessen, ist der Erleger zu verzeigen, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt. Wird der Tatbestand bestritten, so ist das erlegte Wild zu beschlagnahmen.
+| § 52 | Irrtumsabschuss |
+|---|---|
 
-###### § 13[^9] Referendum, Publikation, Inkrafttreten
+<sup>2</sup> Lässt der Sachverhalt nicht auf einen Irrtum, sondern auf grobe Fahrlässigkeit schliessen, ist der Erleger zu verzeigen, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt. Wird der Tatbestand bestritten, so ist das erlegte Wild zu beschlagnahmen.
+
+###### § 13[^24] Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^10]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^25]
 
 # Anhang
 
@@ -155,218 +153,233 @@ Busse in Fr.
 
 - 1. Ruhe, Ordnung, Sicherheit
 
-| 1.1 | Betteln (§ 17 des Gesetzes über das kantonale Strafrecht vom 13. Januar 1972 [StrG][^11]) | 80.-- |
+| 1.1[^26] | Betteln vor oder in öffentlich zugänglichen Einrichtungen oder Geschäftsbetrieben und im Wartebereich des öffentlichen Verkehrs (§ 17 StrafG) | 80.-- |
 |---|---|---|
-| 1.2 | Verursachen ungebührlichen Lärms (§ 18 StrG) | 100.-- |
-| 1.3 | Wegwerfen von Kleinabfällen (§ 20 StrG) | 80.-- |
+| 1.2 | Verursachen ungebührlichen Lärms (§ 18 StrafG) | 100.-- |
+| 1.3[^27] | Wegwerfen von Kleinabfällen (§ 20 StrafG): |  |
+|  | a) innerhalb bewohnter Gebiete; | 80.-- |
+|  | b) in Natur und Landwirtschaft | 250.-- |
 
-| 1.4 | Verrichten der Notdurft ausserhalb sanitärer Anlagen (§ 21 Abs. 1 StrG) | 50.-- |
+| 1.4 | Verrichten der Notdurft ausserhalb sanitärer Anlagen (§ 21 Abs. 1 StrafG) | 50.-- |
 |---|---|---|
 
-| 1.5 | Verunreinigung und Verunstaltung von Gebäuden und Anlagen (§ 21 Abs. 2 StrG) | 100.-- |
+| 1.5 | Verunreinigung und Verunstaltung von Gebäuden und Anlagen (§ 21 Abs. 2 StrafG) | 100.-- |
 |---|---|---|
-| 1.6 | Unbefugtes Plakatieren (§ 21 Abs. 3 StrG) | 100.-- |
+| 1.6 | Unbefugtes Plakatieren (§ 21 Abs. 3 StrafG) | 100.-- |
+| 1.7[^28] | Missachten einer polizeilichen Wegweisung oder Fernhaltung (§ 19 Abs. 1 des Polizeigesetzes vom |  |
+|  | 22. März 2000 [PolG][^29] i.V.m. § 27 StrafG) | 200.-- |
 
-| 1.7 | Missachten einer polizeilichen Wegweisung oder Fernhaltung (§ 19 Polizeigesetz vom 22. März 2000 [PolG][^12] i.V.m. § 27 StrG) | 200.-- |
+| 1.8 | Verstoss gegen die Hundeleinenpflicht (§ 2 Abs. 1 des Gesetzes über das Halten von Hunden vom 23. Juni 1983 [HuG][^30] i.V.m. § 12 Abs. 1 HuG) | 100.-- |
 |---|---|---|
-| 1.8 | Verstoss gegen die Hundeleinenpflicht (§ 2 Abs. 1 des Gesetzes über das Halten von Hunden vom |  |
-|  | 23. Juni 1983 [HuG][^13] i.V.m. § 12 Abs. 1 HuG) | 100.– |
 
 | 1.9 | Verstoss gegen die Entfernungs- und Beseitigungspflicht für Hundekot (§ 2 Abs. 2 HuG i.V.m. § 12 Abs. 1 HuG) | 50.-- |
 |---|---|---|
 
-- 1.10 Verstoss gegen das Verwendungsverbot (§ 3 i.V.m. § 7 des Gesetzes über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und
-
-| Wege[^14]) | 50.-- |
+| 1.10[^31] Verstoss gegen das Verwendungsverbot (§ 3 i.V.m. § 7 des Gesetzes über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege[^32]) | 100.-- |
 |---|---|
 
-| 1.11 Verstoss gegen die Reklamenbewilligungspflicht (§ 46 Abs. 1 i.V.m. § 63 Bst. f des Strassengesetzes vom 15. September 1999[^15]) | 100.-- |
-|---|---|
+| 1.11 | Verstoss gegen die Reklamenbewilligungspflicht (§ 46 Abs. 1 i.V.m. § 63 Bst. f des Strassengesetzes vom |  |
+|---|---|---|
+|  | 15. September 1999[^33]) | 100.-- |
 
 - 2. Natur- und Umweltschutz
-- 2.1 Geringfügiger Verstoss gegen die Benützungspflicht der öffentlichen Abfall- und Sammeleinrichtungen der Wohn- bzw. Standortgemeinde (§ 11 Abs. 1 i.V.m. § 36 Abs. 1 Bst. a des Einführungsgesetzes
+- 2.1 Geringfügiger Verstoss gegen die Benützungspflicht der öffentlichen Abfall- und Sammeleinrichtungen der Wohn- bzw. Standortgemeinde (§ 11 Abs. 1 i.V.m. § 36 Abs. 1 Bst. a des Einführungsgesetzes zum Umweltschutzgesetz
 
-| zum Umweltschutzgesetz vom 24. Mai 2000 [EGzUSG][^16]) | 150.-- |
+| vom 24. Mai 2000 [EGzUSG][^34]) | 150.-- |
 |---|---|
 
-| 2.2 | Verstoss gegen ein Feuer- oder Feuerwerksverbot im Freien (§ 14a i.V.m. § 23a des Kantonalen Waldgesetzes vom 21. Oktober 1998 [KWaG][^17]) | 250.-- |
+| 2.2 | Verstoss gegen ein Feuer- oder Feuerwerksverbot im Freien (§ 14a i.V.m. § 23a des Kantonalen Waldgesetzes vom |  |
+|---|---|---|
+|  | 21. Oktober 1998 [KWaG][^35]) | 250.-- |
+
+- 2.3 [^36] Verstoss gegen das Artenschutzgebot (§ 9a Abs. 2 und 3 i.V.m. § 26 des Gesetzes über den Landschafts- und Naturschutz vom 24. September 1992 [Landschafts- und
+
+| Naturschutzgesetz, LSG][^37]) | 100.-- |
+|---|---|
+
+| 2.4[^38] | Organisiertes Pilzsammeln und Überschreiten der zulässigen Menge gesammelter Pilze bis um das Dreifache (§ 9b i.V.m.§ 26 BSG) | 100.-- |
 |---|---|---|
 
-- 2.3 [^18] Verstoss gegen das Artenschutzgebot (§ 9a Abs. 1 und 2 i.V.m. § 26 des Gesetzes über den Biotop- und Artenschutz sowie den ökologischen Ausgleich vom
-
-| 24. September 1992 [BSG]) | 50.-- |
-|---|---|
-
-| 2.4[^19] Organisiertes Pilzsammeln und Überschreiten der zulässigen Menge gesammelter Pilze bis um das Dreifache (§ 9b i.V.m.§ 26 BSG) | 100.-- |
-|---|---|
-
 - 3. Kantonale Naturschutzgebiete
+- 3.1 [^39] Verstoss gegen das Lagerungs- oder Campierverbot (§ 3 Abs. 2 Bst. b i.V.m. § 19 Bst. c der Verordnung zum Schutze des Frauenwinkels vom 5. Mai 1980 [VSF][^40]; § 4 Bst. a i.V.m. § 15 Bst. a der Verordnung zum Schutze des Aahorns vom 18. Februar 2009 [VSA][^41]; § 3 Abs. 3 Bst. b i.V.m. § 12 der Verordnung zum Schutze des Nuoler Riedes vom 5. Mai 1980 [VSN][^42]; § 3 Abs. 4 Bst. b i.V.m. § 12 der Verordnung zum Schutze der Bätzimatt vom 11. Oktober 1983 [VSB][^43]; § 3 Abs. 2 Bst. b i.V.m. § 14 Abs. 1 der Verordnung zum Schutze der Gebiete Sägel und Schutt sowie des Lauerzersees vom 16. Dezember 1986 [VSS][^44]; § 4 Abs. 1 Bst. a i.V.m. § 26 Bst. c der Verordnung betreffend die Moorlandschaft Rothenthurm vom 6. Septem- ber 2007 [VMR][^45]; § 4 Bst. a i.V.m. § 21 der Verordnung zum Schutze der Gebiete Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig vom 29. August 1994 [VSR][^46]; § 4 Abs. 1 Bst. b i.V.m. § 21 Bst. d der Ver- ordnung betreffend Nutzung und Schutz der Ibergeregg vom 18. Dezember 2008 [VSI][^47]; § 4 Abs. 1 Bst. c i.V.m. § 16 der Verordnung betreffend Schutz und Nutzung der Hopfräben vom 1. Mai
 
-3.1[^20] Verstoss gegen das Lagerungs- oder Campierverbot (§ 3 Abs. 2 Bst. b i.V.m. § 19 Bst. c der Verordnung zum Schutze des Frauenwinkels vom 5. Mai 1980 [VSF][^21];
-
-§ 4 Bst. a i.V.m. § 15 Bst. a der Verordnung zum Schutze des Aahorns vom 18. Februar 2009 [VSA][^22];
-
-§ 3 Abs. 3 Bst. b i.V.m. § 12 der Verordnung zum Schutze des Nuoler Riedes vom 5. Mai 1980 [VSN][^23];
-
-§ 3 Abs. 4 Bst. b i.V.m. § 12 der Verordnung zum Schutze der Bätzimatt vom 11. Oktober 1983 [VSB][^24];
-
-§ 3 Abs. 2 Bst. b i.V.m. § 14 Abs. 1 der Verordnung zum Schutze der Gebiete Sägel und Schutt sowie des Lauerzersees vom 16. Dezember 1986 [VSS][^25];
-
-§ 4 Abs. 1 Bst. a i.V.m. § 26 Bst. c der Verordnung betreffend die Moorlandschaft Rothenthurm vom 6. September 2007 [VMR][^26];
-
-§ 4 Bst. a i.V.m. § 21 der Verordnung zum Schutze der Gebiete Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig vom 29. August 1994 [VSR][^27];
-
-| § 4 Abs. 1 Bst. b i.V.m. § 21 Bst. d der Verordnung betreffend Nutzung und Schutz der Ibergeregg vom 18. Dezember 2008 [VSI][^28]) | 150.-- |
+| 2016 [VSH][^48]) | 150.-- |
 |---|---|
 
-- 3.2 [^29] Verstoss gegen das Feuerungsverbot (§ 3 Abs. 2 Bst. d i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. b i.V.m. § 26 Bst. c VMR; § 4 Bst. b i.V.m. § 21 VSR; § 4 Bst. b
+- 3.2 [^49] Verstoss gegen das Feuerungsverbot (§ 3 Abs. 2 Bst. d i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. b i.V.m. § 26 Bst. c VMR; § 4 Bst. b i.V.m. § 21 VSR; § 4 Bst. b i.V.m.
 
-| i.V.m. § 15 Bst. a VSA) | 250.-- |
+| § 15 Bst. a VSA; § 4 Abs. 1 Bst. d i.V.m. § 16 VSH) | 250.-- |
 |---|---|
 
-- 3.3 [^30] Verstoss gegen die Hundeleinenpflicht (§ 3 Abs. 2 Bst. f i.V.m. § 19 Bst. a VSF; § 4 Bst. d i.V.m. § 15 Bst. a VSA; § 3 Abs. 3 Bst. d i.V.m. § 12 VSN; § 3 Abs. 4 Bst. d i.V.m. § 12 VSB; § 3 Abs. 2 Bst. f i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. d i.V.m. § 26 Bst. c VMR; § 4 Bst. e i.V.m. § 21 VSR;
+- 3.3 [^50] Verstoss gegen die Hundeleinenpflicht (§ 3 Abs. 2 Bst. f i.V.m. § 19 Bst. a VSF; § 4 Bst. d i.V.m. § 15 Bst. a VSA; § 3 Abs. 3 Bst. d i.V.m. § 12 VSN; § 3 Abs. 4 Bst. d i.V.m. § 12 VSB; § 3 Abs. 2 Bst. f i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. d i.V.m. § 26 Bst. c VMR; § 4 Bst. e i.V.m. § 21 VSR; § 4 Abs. 1 Bst. d i.V.m. § 21 Bst. d VSI); § 4
 
-| § 4 Abs. 1 Bst. d i.V.m. § 21 Bst. d VSI) | 100.-- |
-|---|---|
-| 3.4[^31] Verstoss gegen das Reitverbot (§ 4 Bst. e i.V.m. § 15 Bst. a VSA; § 4 Abs. 1 Bst. e i.V.m. § 26 Bst. c VMR; § 4 Bst. f i.V.m. § 21 VSR; |  |
-| § 4 Abs. 1 Bst. e i.V.m. § 21 Bst. d VSI) | 100.-- |
-
-- 3.5 [^32] Verstoss gegen das Betretungsverbot oder das Befahrungsverbot mit einem nicht motorisierten Fahrzeug (§ 3 Abs. 3 i.V.m. § 19 Bst. b und c VSF; § 4 Bst. f und § 7 Abs. 2 und 3 i.V.m. § 15 Bst. a und c VSA; § 6 Abs. 3 i.V.m. § 12 VSN; § 3 Abs. 3 i.V.m. § 12 VSB; § 3 Abs. 2 Bst. k und § 4 Abs. 1 und 2 i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. e und § 13 i.V.m. § 26 Bst. b und c VMR; § 5 Abs. 1, 2 und 3 i.V.m. § 21 VSR;
-
-| § 4 Abs. 1 Bst. e und § 10 i.V.m. § 21 Bst. c und d VSI) | 50.-- |
+| Abs. 1 Bst. e i.V.m. § 16 VSH) | 100.-- |
 |---|---|
 
-- 3.6 [^33] Verstoss gegen das Befahrungsverbot mit einem Motorfahrzeug (§ 3 Abs. 3 i.V.m. § 19 Bst. b und c VSF; § 7 Abs. 2 i.V.m. § 15 Bst. c VSA; § 6 Abs. 3 i.V.m. § 12 VSN; § 3 Abs. 3 i.V.m. § 12 VSB; § 3 Abs. 2 Bst. k i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 2 i.V.m. § 26 Bst. c VMR; § 5 Abs. 3 i.V.m. § 21 VSR; § 4 Abs. 1 Bst. a und
+- 3.4 [^51] Verstoss gegen das Reitverbot (§ 4 Bst. e i.V.m. § 15 Bst. a VSA; § 4 Abs. 1 Bst. e i.V.m. § 26 Bst. c VMR; § 4 Bst. f i.V.m. § 21 VSR; § 4 Abs. 1 Bst. e i.V.m. § 21 Bst. d VSI;
 
-| § 10 i.V.m. § 21 Bst. c und d VSI) | 100.-- |
+| § 4 Abs. § Bst. f i.V.m. § 16 VSH) | 100.-- |
 |---|---|
 
-- 3.7 [^34] Verstoss gegen das Badeverbot (§ 5 Abs. 2 i.V.m. § 19 Bst. c VSF; § 10 Abs. 2 i.V.m. § 15 Bst. d VSA; § 5 Abs. 3 i.V.m. § 12 VSN; § 5 Abs. 3 i.V.m. § 12 VSB; § 3 Abs. 2 Bst. c i.V.m. § 14 Abs. 1 VSS;
+- 3.5 [^52] Verstoss gegen das Betretungsverbot oder das Befahrungsverbot mit einem nicht motorisierten Fahrzeug (§ 3 Abs. 3 i.V.m. § 19 Bst. b und c VSF; § 4 Bst. f und § 7 Abs. 2 und 3 i.V.m. § 15 Bst. a und c VSA; § 6 Abs. 3 i.V.m. § 12 VSN; § 3 Abs. 3 i.V.m. § 12 VSB; § 3 Abs. 2 Bst. k und § 4 Abs. 1 und 2 i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. e und § 13 i.V.m. § 26 Bst. b und c VMR; § 5 Abs. 1, 2 und 3 i.V.m. § 21 VSR; § 4 Abs. 1 Bst. e und § 10 i.V.m. § 21 Bst. c und d VSI; § 4 Abs. 1 Bst. g und Abs. 2 i.V.m. § 16
 
-| § 4 Bst. c i.V.m. § 21 VSR) | 50.-- |
+| VSH) | 80.-- |
 |---|---|
 
-- 3.8 [^35] Verstoss gegen das Anlegungs-, Stationierungs- und Durchfahrverbot (§ 5 Abs. 2 i.V.m. § 19 Bst. c VSF; § 10 Abs. 2 i.V.m. § 15 Bst. d VSA; § 5 Abs. 2 i.V.m. § 12 VSN; § 5 Abs. 2 i.V.m. § 12 VSB;
+- 3.6 [^53] Verstoss gegen das Befahrungsverbot mit einem Motorfahrzeug (§ 3 Abs. 3 i.V.m. § 19 Bst. b und c VSF; § 7 Abs. 2 i.V.m. § 15 Bst. c VSA; § 6 Abs. 3 i.V.m. § 12 VSN; § 3 Abs. 3 i.V.m. § 12 VSB; § 3 Abs. 2 Bst. k i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 2 i.V.m. § 26 Bst. c VMR; § 5 Abs. 3 i.V.m. § 21 VSR; § 4 Abs. 1 Bst. a und § 10 i.V.m. § 21
 
-| § 6 Abs. 2 i.V.m.§ 14 Abs. 1 VSS) | 100.-- |
+| Bst. c und d VSI; § 4 Abs. 2 i.V.m. § 16 VSH) | 100.-- |
 |---|---|
 
-- 3.9 [^36] Verstoss gegen das Pflückverbot für Pflanzen, Pilze und Beeren (§ 6 Abs. 2 Bst. e i.V.m. § 19 Bst. c VSF; § 6 Abs. 2 Bst. e i.V.m. § 12 VSN; § 6 Abs. 2 Bst. e i.V.m. § 12 VSB; § 7 Abs. 2 Bst. e i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. g und § 11 Abs. 2 Bst. g i.V.m. § 26 Bst. c VMR; § 4 Bst. h i.V.m. § 21 VSR;
+- 3.7 [^54] Verstoss gegen das Badeverbot (§ 5 Abs. 2 i.V.m. § 19 Bst. c VSF; § 10 Abs. 2 i.V.m. § 15 Bst. d VSA; § 5 Abs. 3 i.V.m. § 12 VSN; § 5 Abs. 3 i.V.m. § 12 VSB; § 3 Abs. 2 Bst. c i.V.m. § 14 Abs. 1 VSS; § 4 Bst. c i.V.m. § 21 VSR;
 
-| § 4 Abs. 1 Bst. g i.V.m. § 21 Bst. d VSI) | 50.-- |
+| § 9 Abs. 2 i.V.m. § 16 VSH) | 50.-- |
+|---|---|
+
+- 3.8 [^55] Verstoss gegen das Anlegungs-, Ankerungs-, Stationierungs- und Durchfahrverbot (§ 5 Abs. 2 i.V.m. § 19 Bst. c VSF; § 10 Abs. 2 i.V.m. § 15 Bst. d VSA; § 5 Abs. 2 i.V.m. § 12 VSN; § 5 Abs. 2 i.V.m. § 12 VSB; § 6 Abs. 2 i.V.m. § 14 Abs. 1 VSS; § 9 Abs. 2 und § 10 Abs. 2 i.V.m. § 16
+
+| VSH) | 100.-- |
+|---|---|
+
+- 3.9 [^56] Verstoss gegen das Pflückverbot für Pflanzen, Pilze und Beeren (§ 6 Abs. 2 Bst. e i.V.m. § 19 Bst. c VSF; § 6 Abs. 2 Bst. e i.V.m. § 12 VSN; § 6 Abs. 2 Bst. e i.V.m. § 12 VSB; § 7 Abs. 2 Bst. e i.V.m. § 14 Abs. 1 VSS; § 4 Abs. 1 Bst. g und § 11 Abs. 2 Bst. g i.V.m. § 26 Bst. c VMR; § 4 Bst. h i.V.m. § 21 VSR; § 4 Abs. 1 Bst. g i.V.m.
+
+| § 21 Bst. d VSI; § 4 Abs. 1 Bst. i i.V.m. § 16 VSH ) | 100.-- |
 |---|---|
 
 - 4. Jagd
 
-4.1[^37] Nichtmitführen des Jagdpatents oder der Gästekarte bei der Jagdausübung (§§ 14 Abs. 3 und 21 i.V.m. § 62 Abs. 1 Bst. a des Jagd- und
+4.1[^57]
 
-| Wildschutzgesetzes vom 25. Mai 2016 [JWG][^38]) | 50.-- |
-|---|---|
-| 4.2[^39] Unterlassung der rechtzeitigen Abschussmeldung (§ 19 Bst. a i.V.m. § 62 Abs. 1 Bst. c JWG) | 50.-- |
-| 4.3[^40] Unvollständiges oder fehlerhaftes Ausfüllen der Abschussmeldung (§ 19 Bst. a i.V.m. |  |
-| § 62 Abs. 1 Bst. d JWG) | 50.-- |
-| 4.4[^41] Nicht vorschriftsgemässe Kennzeichnung der Jagdteilnehmenden (§ 31 i.V.m. § 62 Abs. 1 Bst. hJWG) | 100.-- |
-| 4.5[^42] Unerlaubtes Mitführen eines nicht zugelassenen Hundes auf der Jagd (§ 33 i.V.m. |  |
-| § 62 Abs. 1 Bst. i JWG) | 150.-- |
-| 4.6[^43] Unerlaubtes Jagenlassen eines Hundes während der Jagdausübung (§ 33 i.V.m. |  |
-| § 62 Abs. 1 Bst. j JWG) | 150.-- |
-| 4.7[^44] Mitnehmen eines Hundes auf die Jagd, der im Jagdpatent nicht eingetragen oder nicht vorschriftsgemäss gekennzeichnet ist (§§ 31und 33 Abs. 2 i.V.m. § 62 Abs. 1 Bst. k JWG) | 150.-- |
+| 4.2[^58] | Unterlassung der rechtzeitigen Abschussmeldung (§ 19 Bst. a i.V.m. § 62 Abs. 1 Bst. c JWG) | 50.-- |
+|---|---|---|
+| 4.3[^59] | Unvollständiges oder fehlerhaftes Ausfüllen der Abschussmeldung (§ 19 Bst. a i.V.m. § 62 Abs. 1 Bst. d JWG) | 50.-- |
+| 4.4[^60] | Nicht vorschriftsgemässe Kennzeichnung der Jagdteilnehmenden (§ 31 i.V.m. § 62 Abs. 1 Bst. hJWG) | 100.-- |
 
-| 4.8[^45] Missachtung des Verbots der Beizjagd oder des freien Fliegenlassens von Greifvögeln (§ 35 i.V.m. § 62 Abs. 1 Bst. l JWG) | 100.-- |
-|---|---|
-| 4.9[^46] Nichtkennzeichnen des Motorfahrzeuges bei der Ausübung der Jagd (§ 37 Abs. 1 i.V.m. |  |
-| § 62 Abs. 1 Bst. m JWG) | 50.-- |
+| 4.5[^61] | Mitführen oder Jagenlassen eines nicht zugelassenen Hundes auf der Jagd (§ 33 i.V.m. § 62 Abs. 1 Bst. i JWG) | 150.-- |
+|---|---|---|
 
-- 4.10 [^47] Missachtung der Verwendungsvorschriften für Transportmittel hinsichtlich der Verwendung bestimmter Fahrzeuge, des Verwendungszeitpunkts oder des Verwendungsorts
+- 4.6 [^62]
+- 4.7 [^63] Mitnehmen eines Hundes auf die Jagd, der im Jagdpatent nicht eingetragen oder nicht vorschriftsgemäss gekennzeichnet ist (§§ 31und 33 Abs. 2 i.V.m. § 62 Abs. 1
 
-| (§§ 37 und 38i.V.m. § 62 Abs. 1 Bst. m JWG) | 50.-- |
+| Bst. k JWG) | 150.-- |
 |---|---|
 
-- 4.11 [^48] Verwendung von verbotenen Methoden oder Hilfsmitteln bei der Selbsthilfe (§ 44 i.V.m.
+| 4.8[^64] | Missachtung des Verbots der Beizjagd oder des freien Fliegenlassens von Greifvögeln (§ 35 i.V.m. § 62 Abs. 1 Bst. l JWG) | 100.-- |
+|---|---|---|
 
-| § 62 Abs. 1 Bst. r JWG) | 50.-- |
+| 4.9[^65] | Nichtkennzeichnen des Motorfahrzeuges bei der Ausübung der Jagd (§ 37 Abs. 1 i.V.m. § 62 Abs. 1 Bst. m JWG) | 50.-- |
+|---|---|---|
+
+- 4.10 [^66] Missachtung der Verwendungsvorschriften für Transport-Mittel hinsichtlich der Verwendung bestimmter Fahrzeuge, des Verwendungszeitpunkts oder des Verwendungsorts
+
+| (§§ 37 und 38 i.V.m. § 62 Abs. 1 Bst. m JWG) | 100.-- |
 |---|---|
 
-- 4.12 [^49] Mutwillige Störung von Wildtieren (§ 52 Abs. 2 i.V.m.
+| 4.11[^67] Verwendung von verbotenen Methoden oder Hilfsmitteln bei der Selbsthilfe (§ 44 i.V.m. § 62 Abs. 1 Bst. r JWG) | 50.-- |
+|---|---|
 
-| § 62 Abs. 1 Bst. s JWG) | 50.-- |
+| 4.12[^68] Mutwillige Störung von Wildtieren (§ 52 Abs. 2 i.V.m. § 62 Abs. 1 Bst. s JWG) | 150.-- |
 |---|---|
 
 - 5. Fischerei
+- 5.1 [^69] Nichtmitführen des Fischereipatents oder der Gästekarte bei der Fischereiausübung (§ 11 des Kantonalen Fischereigesetzes vom 18. März 2009 [KFG][^70] i.V.m. § 33
 
-5.1[^50] Nichtmitführen des Fischereipatents oder der Gästekarte bei der Fischereiausübung (§ 11 des Kantonalen Fischereigesetzes vom 18. März 2009 [KFG][^51]
-
-| i.V.m. § 33 Abs. 1 Bst. l KFG) | 50.-- |
+| Abs. 1 Bst. l KFG) je fehlender Ausweis | 20.-- |
 |---|---|
 
-- 5.2 [^52] Nicht fachgerechte oder vorschriftsgemässe Handhabung und Verwendung von Köderfischen sowie untermassiger und gefangener Fische (§ 19 Abs. 2, § 20 Bst. b und § 33 Abs. 1 Bst. e KFG und Ausführungsbestimmungen der Konkordate i.V.m.
+| 5.2[^71] | Fischen ohne gültiges Fischereipatent in der See- und Bachfischerei (§ 3 Abs. 1 Bst. a, b und c, § 19 Abs. 1 und § 33 Abs. 1 Bst. a KFG) | 200.-- |
+|---|---|---|
 
-| § 2 Abs. 2 KFG) | 100.-- |
+- 5.3 [^72] Nicht fachgerechte oder vorschriftsgemässe Handhabung und Verwendung von Köderfischen sowie untermassiger und gefangener Fische (§ 19 Abs. 2, § 20 Bst. b und § 33 Abs. 1 Bst. e KFG und Ausführungsbestimmungen der
+
+| Konkordate i.V.m. § 2 Abs. 2 KFG) | 100.-- |
 |---|---|
-| 5.3[^53] Fischen mit unerlaubten Gerätschaften oder mittels unerlaubter Fangmethoden (§ 20 Bst. a i.V.m. § 33 Abs. 1 Bst. f KFG und Ausführungsbestimmungen der Konkordate i.V.m. § 2 Abs. 2 KFG) | 100.-- |
 
-- 5.4 [^54] Fischen während der Schonzeiten, in Schutz- oder Schongebieten oder unter Missachtung der Schonmasse (§ 20 Bst. c i.V.m. § 33 Abs. 1 Bst. c KFG und Ausführungsbestimmungen der Konkordate i.V.m.
+- 5.4 [^73] Fischen mit unerlaubten Gerätschaften oder mittels unerlaubter Fangmethoden (§ 20 Bst. a i.V.m. § 33 Abs. 1 Bst. f KFG und Ausführungsbestimmungen der Konkordate
 
-| § 2 Abs. 2 KFG) | 200.-- |
+| i.V.m. § 2 Abs. 2 KFG) | 100.-- |
 |---|---|
-| 5.5[^55] Nichteinhalten der maximalen Tagesfangzahlen (§ 20 Bst. e i.V.m. § 33 Abs. 1 Bst. m KFG und Ausführungsbestimmungen der Konkordate i.V.m. § 2 Abs. 2 KFG) | 200.-- |
-| 5.6[^56] Aufgehoben |  |
-| 5.7[^57] Nicht oder nicht vorschriftsgemässes Führen der Fangstatistik bei der Ausübung der Fischerei (§ 20 Bst. h i.V.m. § 33 Abs. 1 Bst. h KFG) | 50.-- |
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-60 mit Änderungen vom 18. November 2009 (BiotopschutzV, GS 22-81a), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Mai 2016 (JWG, GS 24-72d).
-[^2]: SRSZ 220.100.
-[^3]: SRSZ 140.100.
-[^4]: SRSZ 220.100; GS 16-120.
-[^5]: SRSZ 233.110; GS 16-509.
-[^6]: SRSZ 313.110; GS 19-329.
-[^7]: SRSZ 722.411; GS 15-107.
-[^8]: SRSZ 761.110; GS 18-1.
-[^9]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
-[^10]: 1. September 2009 (Abl 2009 1986). Änderungen vom 18. November 2009 am 1. Januar 2010 (Abl 2010 66), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Mai 2016 am 1. Mai 2018 (Abl 2018 689) in Kraft getreten.
-[^11]: SRSZ 220.100.
-[^12]: SRSZ 520.110.
-[^13]: SRSZ 546.100.
-[^14]: SRSZ 782.120.
-[^15]: SRSZ 442.110.
-[^16]: SRSZ 711.110.
-[^17]: SRSZ 313.110.
-[^18]: Fassung vom 18. November 2009.
-[^19]: Fassung vom 18. November 2009.
-[^20]: Fassung vom 25. Mai 2016.
-[^21]: SRSZ 722.111.
-[^22]: SRSZ 722.112.
-[^23]: SRSZ 722.113.
-[^24]: SRSZ 722.114.
-[^25]: SRSZ 722.211.
-[^26]: SRSZ 722.311.
-[^27]: SRSZ 722.313.
-[^28]: SRSZ 722.314.
-[^29]: Fassung vom 25. Mai 2016.
-[^30]: Fassung vom 25. Mai 2016.
-[^31]: Fassung vom 25. Mai 2016.
-[^32]: Fassung vom 25. Mai 2016.
-[^33]: Fassung vom 25. Mai 2016.
-[^34]: Fassung vom 25. Mai 2016.
-[^35]: Fassung vom 25. Mai 2016.
-[^36]: Fassung vom 25. Mai 2016.
-[^37]: Fassung vom 25. Mai 2016.
-[^38]: SRSZ 761.100.
-[^39]: Fassung vom 25. Mai 2016.
-[^40]: Fassung vom 25. Mai 2016.
-[^41]: Fassung vom 25. Mai 2016.
-[^42]: Fassung vom 25. Mai 2016.
-[^43]: Fassung vom 25. Mai 2016.
-[^44]: Fassung vom 25. Mai 2016.
-[^45]: Fassung vom 25. Mai 2016.
-[^46]: Fassung vom 25. Mai 2016.
-[^47]: Fassung vom 25. Mai 2016.
-[^48]: Fassung vom 25. Mai 2016.
-[^49]: Fassung vom 25. Mai 2016.
-[^50]: Fassung vom 25. Mai 2016.
-[^51]: SRSZ 771.110.
-[^52]: Fassung vom 25. Mai 2016.
-[^53]: Fassung vom 25. Mai 2016.
-[^54]: Fassung vom 25. Mai 2016.
-[^55]: Fassung vom 25. Mai 2016.
-[^56]: Fassung vom 25. Mai 2016.
-[^57]: Fassung vom 25. Mai 2016.
+| 5.5[^74] | Fischen in Schutz- oder Schongebieten (§ 20 Bst. c i.V.m. § 33 Abs. 1 Bst. c KFG und Ausführungsbestim- mungen der Konkordate i.V.m. § 2 Abs. 2 KFG) | 200.-- |
+|---|---|---|
+
+| 5.6[^75] | Nichteinhalten der maximalen Tagesfangzahlen (§ 20 Bst. e i.V.m. § 33 Abs. 1 Bst. m KFG und Ausführungsbestimmungen der Konkordate i.V.m. § 2 Abs. 2 KFG) | 200.-- |
+|---|---|---|
+| 5.7[^76] | Nicht oder nicht vorschriftsgemässes Führen der Fangstatistik bei der Ausübung der Fischerei (§ 20 Bst. h i.V.m. § 33 Abs. 1 Bst. h KFG) | 50.-- |
+
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-60 mit Änderungen vom 18. November 2009 (BiotopschutzV, GS 22-81a), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. Mai 2016 (JWG, GS 24-72d) und vom 17. November 2021 (GS 26-56).
+[^2]: SR 314.1.
+[^3]: SR 314.11.
+[^4]: SRSZ 220.100.
+[^5]: Ingress in der Fassung vom 17. November 2021.
+[^6]: Haupttitel neu eingefügt am 17. November 2021.
+[^7]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 und 3 aufgehoben am 17. November 2021.
+[^8]: Abs. 1 und 3 in der Fassung vom 17. November 2021.
+[^9]: SRSZ 140.100.
+[^10]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. November 2021.
+[^11]: Überschrift, Abs. 1 in der Fassung vom 17. November 2021.
+[^12]: Haupttitel neu eingefügt am 17. November 2021.
+[^13]: Überschrift und Abs. 1 in der Fassung vom 17. November 2021.
+[^14]: Abs. 1 und 2 in der Fassung vom 17. November 2021.
+[^15]: Überschrift, Abs. 1 bis 3 in der Fassung vom 17. November 2021.
+[^16]: Aufgehoben am 17. November 2021.
+[^17]: Aufgehoben am 17. November 2021.
+[^18]: Haupttitel neu eingefügt am 17. November 2021.
+[^19]: SRSZ 220.100; GS 16-120.
+[^20]: SRSZ 233.110; GS 16-509.
+[^21]: SRSZ 313.110; GS 19-329.
+[^22]: SRSZ 722.411; GS 15-107.
+[^23]: SRSZ 761.110; GS 18-1.
+[^24]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^25]: 1. September 2009 (Abl 2009 1986). Änderungen vom 18. November 2009 am 1. Januar 2010 (Abl 2010 66), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. Mai 2016 am 1. Mai 2018 (Abl 2018 689) und vom 17. November 2021 am 1. April 2022 (Abl 2022 821) in Kraft getreten.
+[^26]: Fassung vom 17. November 2021.
+[^27]: Fassung vom 17. November 2021.
+[^28]: Fassung vom 17. November 2021.
+[^29]: SRSZ 520.110.
+[^30]: SRSZ 546.100.
+[^31]: Fassung vom 17. November 2021.
+[^32]: SRSZ 782.120.
+[^33]: SRSZ 442.110.
+[^34]: SRSZ 711.110.
+[^35]: SRSZ 313.110.
+[^36]: Fassung vom 17. November 2021.
+[^37]: SRSZ 721.110.
+[^38]: Fassung vom 18. November 2009.
+[^39]: Fassung vom 17. November 2021.
+[^40]: SRSZ 722.111.
+[^41]: SRSZ 722.112.
+[^42]: SRSZ 722.113.
+[^43]: SRSZ 722.114.
+[^44]: SRSZ 722.211.
+[^45]: SRSZ 722.311.
+[^46]: SRSZ 722.313.
+[^47]: SRSZ 722.314.
+[^48]: SRSZ 721.110.
+[^49]: Fassung vom 17. November 2021.
+[^50]: Fassung vom 17. November 2021.
+[^51]: Fassung vom 17. November 2021.
+[^52]: Fassung vom 17. November 2021.
+[^53]: Fassung vom 17. November 2021.
+[^54]: Fassung vom 17. November 2021.
+[^55]: Fassung vom 17. November 2021.
+[^56]: Fassung vom 17. November 2021.
+[^57]: Aufgehoben am 17. November 2021.
+[^58]: Fassung vom 25. Mai 2016.
+[^59]: Fassung vom 25. Mai 2016.
+[^60]: Fassung vom 25. Mai 2016.
+[^61]: Fassung vom 17. November 2021.
+[^62]: Aufgehoben am 17. November 2021.
+[^63]: Fassung vom 25. Mai 2016.
+[^64]: Fassung vom 25. Mai 2016.
+[^65]: Fassung vom 25. Mai 2016.
+[^66]: Fassung vom 17. November 2021.
+[^67]: Fassung vom 25. Mai 2016.
+[^68]: Fassung vom 17. November 2021.
+[^69]: Fassung vom 17. November 2021.
+[^70]: SRSZ 771.110.
+[^71]: Fassung vom 17. November 2021.
+[^72]: Fassung vom 17. November 2021.
+[^73]: Fassung vom 17. November 2021.
+[^74]: Fassung vom 17. November 2021.
+[^75]: Fassung vom 17. November 2021.
+[^76]: Fassung vom 25. Mai 2016.
