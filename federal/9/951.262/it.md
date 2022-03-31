@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/875"
 title: "Ordinanza del 25 novembre 2020 sui provvedimenti per i casi di rigore concernenti le imprese in relazione all'epidemia di COVID-19 (Ordinanza COVID-19 casi di rigore 2020, OPCR 20)"
 short: "OPCR 20"
 lang: "it"
-version: "2022-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20220208/it/xml/fedlex-data-admin-ch-eli-cc-2020-875-20220208-it-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2020-875-20220401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sui provvedimenti per i casi di rigore concernenti<br>le imprese i
 
 (Ordinanza COVID-19 casi di rigore 2020, OPCR 20)**[^1]**
 
-del 25 novembre 2020 (Stato 8 febbraio 2022) (Stato 8 febbraio 2022)
+del 25 novembre 2020 (Stato 1° aprile 2022) (Stato 1° aprile 2022)
 
 Il Consiglio federale svizzero,
 
