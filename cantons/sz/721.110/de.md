@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "721.110"
 title: "Gesetz über den Landschafts- und Naturschutz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188181/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/219132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16900"
 format: "pdf-layout"
 ---
@@ -100,7 +100,7 @@ Als Schutzmassnahmen fallen in Betracht:
 
 <sup>2</sup> Die im Anhang aufgeführten wild wachsenden Pflanzen- und Pilzarten sowie frei lebenden Tierarten sind umfassend geschützt. Der Regierungsrat ist ermächtigt, dieses Verzeichnis bei Bedarf anzupassen.
 
-<sup>3</sup> In den im Anhang aufgeführten Pflanzenschutzreservaten dürfen mit Ausnahme von Neophyten oder Problempflanzen der landwirtschaftlichen Nutzung keine Pflanzen und Pilze gepflückt, ausgegraben oder ausgerissen werden. Der Regierungsrat ist ermächtigt, die Pflanzenschutzreservate bei Bedarf anzupassen.
+<sup>3</sup> In den im Anhang aufgeführten Pflanzenschutzreservaten dürfen mit Ausnahme der Neophyten oder Problempflanzen der landwirtschaftlichen Nutzung keine Pflanzen und Pilze gepflückt, ausgegraben oder ausgerissen werden. Das Campieren ist untersagt. Der Regierungsrat ist ermächtigt, die Pflanzenschutzreservate bei Bedarf anzupassen.
 
 ###### § 9b[^16] 5. Pilzsammeln
 
@@ -298,7 +298,7 @@ In den folgenden Pflanzenschutzreservaten dürfen mit Ausnahme von Neophyten ode
 
 Pflanzenschutzreservat Rossberg (Perimeter gemäss Planbeilage zum Regierungsratsbeschluss Nr. 3014/1965), Pflanzenschutzreservate im Rigigebiet (Perimeter gemäss Planbeilagen zu den Regierungsratsbeschlüssen Nr. 3014/1965, 273/1966 und 1519/1971), Pflanzenschutzreservat Zindlenspitz (Perimeter gemäss Planbeilage zum Regierungsratsbeschluss Nr. 3089/1965), Pflanzenschutzreservat Mythengebiet (Perimeter gemäss Planbeilage zum Regierungsratsbeschluss Nr. 521/1970), Pflanzenschutzreservat Hoch-Ybrig (Perimeter gemäss Planbeilage zum Regierungsratsbeschluss Nr. 1303/1971), Pflanzenschutzreservat Köpfengebiet (Perimeter gemäss Planbeilage zum Regierungsratsbeschluss Nr. 408/1972).
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 18-257 mit Änderungen vom 17. April 2002 (Verordnung zur Öko-Qualitätsverordnung, GS 20-212), vom 28. März 2007 (Umsetzung NFA, GS 21-115i), vom 18. Februar 2009 (GS 22-59), vom 18. November 2009 (GS 22-81), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80l), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 6. Februar 2019 (Denkmalschutzgesetz, GS 25-46b).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 18-257 mit Änderungen vom 17. April 2002 (Verordnung zur Öko-Qualitätsverordnung, GS 20-212), vom 28. März 2007 (Umsetzung NFA, GS 21-115i), vom 18. Februar 2009 (GS 22-59), vom 18. November 2009 (GS 22-81), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80l), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 6. Februar 2019 (Denkmalschutzgesetz, GS 25-46b) und vom 17. November 2021 (KOBG, GS 26-56c).
 [^2]: Titel in der Fassung vom 6. Februar 2019.
 [^3]: Ingress in der Fassung vom 18. November 2009.
 [^4]: SRSZ 210.100.
@@ -312,7 +312,7 @@ Pflanzenschutzreservat Rossberg (Perimeter gemäss Planbeilage zum Regierungsrat
 [^12]: SR 451.1.
 [^13]: Überschrift in der Fassung vom 18. Februar 2009.
 [^14]: Abs. 1 und 3 in der Fassung vom 6. Februar 2019.
-[^15]: Neu eingefügt am 18. November 2009.
+[^15]: Neu eingefügt am 18. November 2009; Abs. 3 in der Fassung vom 17. November 2021.
 [^16]: Neu eingefügt am 18. November 2009.
 [^17]: Neu eingefügt am 18. November 2009.
 [^18]: Überschrift und Abs. 1 in der Fassung vom 18. Februar 2009.
@@ -328,5 +328,5 @@ Pflanzenschutzreservat Rossberg (Perimeter gemäss Planbeilage zum Regierungsrat
 [^28]: Fassung vom 18. November 2009.
 [^29]: GS 10-372; SRSZ 720.110.
 [^30]: Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung vom 17. Dezember 2013.
-[^31]: 15. Dezember 1992 (Abl 1992 1527); Änderungen vom 17. April 2002 am 1. Januar 2002 (Abl 2002 956), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 18. Februar 2009 am 1. Juli 2009 (Abl 2009 1466), vom 18. November 2009 am 1. Januar 2010 (Abl 2010 66), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 6. Februar 2019 am 1. Januar 2020 (Abl 2019 2995) in Kraft getreten.
+[^31]: 15. Dezember 1992 (Abl 1992 1527); Änderungen vom 17. April 2002 am 1. Januar 2002 (Abl 2002 956), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 18. Februar 2009 am 1. Juli 2009 (Abl 2009 1466), vom 18. November 2009 am 1. Januar 2010 (Abl 2010 66), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 6. Februar 2019 am 1. Januar 2020 (Abl 2019 2995) und vom 17. November 2021 am 1. April 2022 (Abl 2022 821) in Kraft getreten.
 [^32]: Neu eingefügt am 18. November 2009.
