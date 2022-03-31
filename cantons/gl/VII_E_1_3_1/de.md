@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII E/1/3/1"
 title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213589/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/215022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7592"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VII E/1/3/1
 Verordnung über den Vollzug der Verordnung über den
 Energiefonds
 (Energiefondsvollzugsverordnung, VV Enf)
-Vom 6. März 2018 (Stand 1. Februar 2022)
+Vom 6. März 2018 (Stand 1. April 2022)
 
 Der Regierungsrat,
 gestützt auf die Artikel 7–9 der Verordnung über den Energiefonds 1),
@@ -377,6 +377,16 @@ Inhalt geändert
 
 SBE 2022 02
 
+22.03.2022
+
+01.04.2022
+
+Anhang A2
+
+Inhalt geändert
+
+SBE 2022 14
+
 5
 
 VII E/1/3/1
@@ -481,6 +491,16 @@ Anhang A2
 Inhalt geändert
 
 SBE 2019 40
+
+Anhang A2
+
+22.03.2022
+
+01.04.2022
+
+Inhalt geändert
+
+SBE 2022 14
 
 Anhang A3
 
@@ -770,15 +790,6 @@ Förderung gem.
 Neubau/Erw.
 Wärmenetz
 
-Zusatzbeitrag an
-Rauchgaswäscher,
-Elektro- oder
-Gewebefilter
-
-10 000 Fr.
-
-10 000 Fr.
-
 Maximalbeitrag
 
 150 000 Fr.
@@ -818,9 +829,9 @@ Kombinationsförderung sind 2 kWp.
 Zusatzbestimmungen
 - Förderberechtigt sind Kollektoren mit Prüfung EN 12975-1/-2
 (Solar Keymark).
-
 - Mindestens 2 Kilowatt thermische Kollektor-Nennleistung
 (Neuanlagen resp. Anlagenerweiterung).
+
 - Der Einbau einer Wärmemengenzählung zur
 Effizienzüberwachung von Solaranlagen wird einmalig pauschal
 mit 500 Franken gefördert.
@@ -842,7 +853,7 @@ Beitragssatz
 6000 Fr. + 20 Fr./kW th
 9000 Fr. + 10 Fr./kW th
 1600 Fr. + 40 Fr./kW th
-15 000 Fr.
+100 000 Fr.
 
 * Zusatz (Einbau hydraulisches Wärmeverteilsystem)
 An die Erstinstallation des hydraulischen Wärmeverteilsystems
@@ -869,7 +880,7 @@ Maximalbeitrag
 6000 Fr.
 4000 Fr. + 20 Fr./kW th
 1600 Fr. + 40 Fr./kW th
-30 000 Fr.
+100 000 Fr.
 
 * Zusatz (Einbau hydraulisches Wärmeverteilsystem)
 An die Erstinstallation des hydraulischen Wärmeverteilsystems
@@ -877,10 +888,10 @@ beim Ersatz von Elektro- Einzelspeicherheizungen, wird ein
 Zusatzbeitrag bezahlt.
 Zusatzbestimmungen
 - Diese Beiträge werden auch bei Neubauten ausbezahlt.
-
 - Das Wärmenetz muss im Jahresmittel zu mehr als 75 Prozent mit
 Wärme aus erneuerbaren Energien betrieben werden (Abwärme
 aus KVA mindestens zu 50 Prozent mit erneuerbarer Energie).
+
 - Die Kapazität und die Abgänge der Übergabestation sind beim
 erstmaligen Anschluss für die gesamte Siedlung auszulegen.
 Nachträgliche Anschlüsse werden nicht gefördert.
@@ -901,7 +912,7 @@ Wärmenetz
 Wärmeerzeugungsanlage
 Maximalbeitrag
 
-40 Fr./(MWh/a)
+150 Fr./(MWh/a)
 130 Fr./(MWh/a)
 250 000 Fr.
 
