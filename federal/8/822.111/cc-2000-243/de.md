@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 1)"
 short: "ArGV 1"
 lang: "de"
-version: "2022-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20220310/de/xml/fedlex-data-admin-ch-eli-cc-2000-243-20220310-de-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2000-243-20220401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung 1<br>zum Arbeitsgesetz
 
 (ArGV 1)
 
-vom 10. Mai 2000 (Stand am 10. März 2022)
+vom 10. Mai 2000 (Stand am 1. April 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -83,7 +83,7 @@ Als Betriebe mit überwiegend gärtnerischer Pflanzenproduktion gelten Gartenbau
 - b. Topfpflanzen- und Schnittblumenkultur;
 - c. Baumschulen und Obstbau, einschliesslich Stauden und Kleingehölze.
 
-<sup>2</sup> ...[^6]
+<sup>2</sup> …[^6]
 
 ###### Art. 7 Öffentliche Anstalten und Körperschaften (Art. 2 Abs. 2 und 71 Bst. b ArG)
 
@@ -126,7 +126,7 @@ Eine selbstständige künstlerische Tätigkeit liegt vor, wenn dem künstlerisch
 
 ###### Art. 12 Erzieher und Fürsorger[^9] (Art. 3 Bst. e ArG)
 
-<sup>1</sup> ...[^10]
+<sup>1</sup> …[^10]
 
 <sup>2</sup> Erzieher und Erzieherinnen sind Personen mit einer anerkannten pädagogischen Fachausbildung oder einer gleichwertigen Aus- und Weiterbildung.
 
@@ -298,49 +298,58 @@ Die wöchentliche Höchstarbeitszeit von 45 Stunden kann für Arbeitnehmer und A
 
 ## 5. Abschnitt: Voraussetzungen für Nacht- und Sonntagsarbeit <br>und den ununterbrochenen Betrieb
 
-###### Art. 27 Dringendes Bedürfnis (Art. 17, 19 und 24 ArG)
+###### Art. 27[^14] Dringendes Bedürfnis (Art. 17, 19 und 24 ArG)
 
 <sup>1</sup>
 
-Ein dringendes Bedürfnis liegt vor, wenn:
+Ein dringendes Bedürfnis für Nacht- oder Sonntagsarbeit im Sinne von Artikel 17 Absatz 3, 19 Absatz 3 und 24 Absatz 3 des Gesetzes liegt vor, wenn:
 
-- a. zusätzliche Arbeiten kurzfristig anfallen, deren Erledigung zeitlich nicht aufschiebbar sind und die am Tag und während den Werktagen weder mit planerischen Mitteln noch mit organisatorischen Massnahmen bewältigt werden können;
-- b. Arbeiten aus Gründen der öffentlichen Sicherheit oder aus sicherheitstechnischen Gründen nur in der Nacht oder am Sonntag erledigt werden können; oder
-- c. Ereignisse kultureller, gesellschaftlicher oder sportlicher Art in Abhängigkeit von den örtlichen Verhältnissen und Gebräuchen oder den spezifischen Bedürfnissen von Kunden die Erbringung von zeitlich begrenzten Arbeitseinsätzen in der Nacht oder am Sonntag erfordern.
-
-<sup>2</sup>
-
-Ein dringendes Bedürfnis für Nachtarbeit im Sinn von Artikel 17 Absatz 4 des Gesetzes liegt vor, wenn Betriebe mit einem zweischichtigen Arbeitszeitsystem:
-
-- a. aus Gründen der täglichen Auslastung regelmässig auf eine Betriebszeit von 18 Stunden angewiesen sind;
-- b. dabei nicht mehr als eine Randstunde in Anspruch nehmen; und
-- c. dadurch die Leistung von weiterer Nachtarbeit zwischen 24 Uhr und 5 Uhr vermieden werden kann.
-
-###### Art. 28 Unentbehrlichkeit von Nacht- und Sonntagsarbeit (Art. 17, 19 und 24 ArG)
-
-<sup>1</sup>
-
-Technische Unentbehrlichkeit liegt insbesondere vor, wenn ein Arbeitsverfahren oder Arbeiten nicht unterbrochen oder aufgeschoben werden können, weil:
-
-- a. mit der Unterbrechung oder dem Aufschub erhebliche und unzumutbare Nachteile für die Produktion und das Arbeitsergebnis oder die Betriebseinrichtungen verbunden sind;
-- b. andernfalls die Gesundheit der Arbeitnehmer und Arbeitnehmerinnen oder die Umgebung des Betriebes gefährdet werden.
+- a. es weder mit planerischen Mitteln noch mit organisatorischen Massnahmen möglich ist, die Arbeiten tagsüber oder abends an Werktagen durchzuführen; und
+- b.
+  die Arbeiten:
+  - 1. zusätzlich anfallen und zeitlich nicht aufschiebbar sind, oder
+  - 2. aus Gründen der Gesundheit oder der Sicherheit der Arbeitnehmer und Arbeitnehmerinnen oder aus anderen Gründen des öffentlichen Interesses in der Nacht oder am Sonntag erledigt werden müssen.
 
 <sup>2</sup>
 
-Wirtschaftliche Unentbehrlichkeit liegt vor, wenn:
+Ein dringendes Bedürfnis liegt zudem vor, wenn zeitlich begrenzte Arbeitseinsätze in der Nacht oder am Sonntag erforderlich sind im Rahmen von:
 
-- a. die Unterbrechung eines Arbeitsverfahrens und dessen Wiederingangsetzung hohe Zusatzkosten verursachen, die ohne die Leistung von Nacht- oder Sonntagsarbeit eine merkliche Schwächung der Wettbewerbsfähigkeit des Betriebes gegenüber seinen Konkurrenten zur Folge hat oder haben könnte;
-- b. das angewandte Arbeitsverfahren mit unvermeidlich hohen Investitionskosten verbunden ist, die ohne Nacht- oder Sonntagsarbeit nicht amortisiert werden können; oder
-- c. die Konkurrenzfähigkeit gegenüber Ländern mit vergleichbarem sozialem Standard wegen längerer Arbeitszeiten oder anderer Arbeitsbedingungen im Ausland erheblich beeinträchtigt ist und durch die Bewilligung die Beschäftigung mit grosser Wahrscheinlichkeit gesichert wird.
+- a. besonderen Firmenanlässen, wie Jubiläen, die der Öffentlichkeit zugänglich sind; oder
+- b. Veranstaltungen, die auf lokale Besonderheiten zugeschnitten sind.
 
 <sup>3</sup>
 
-Der wirtschaftlichen Unentbehrlichkeit gleichgestellt sind die besonderen Konsumbedürfnisse, deren Befriedigung im öffentlichen Interesse liegt und nicht ohne Nacht- oder Sonntagsarbeit möglich ist. Solche Konsumbedürfnisse sind:
+Ein dringendes Bedürfnis für Nachtarbeit im Sinne von Artikel 17 Absatz 4 des Gesetzes liegt vor, wenn Betriebe mit einem zweischichtigen Arbeitszeitsystem:
 
-- a. täglich notwendige und unentbehrliche Waren oder Dienstleistungen, deren Fehlen von einem Grossteil der Bevölkerung als wesentlicher Mangel empfunden würde; und
-- b. bei denen das Bedürfnis dauernd oder in der Nacht oder am Sonntag besonders hervortritt.
+- a. aus Gründen der täglichen Auslastung regelmässig auf eine Betriebszeit von 18 Stunden angewiesen sind;
+- b. nicht mehr als eine Randstunde in Anspruch nehmen; und
+- c. dadurch die Leistung von weiterer Nachtarbeit zwischen 24 Uhr und 5 Uhr vermieden werden kann.
 
-<sup>4</sup> Unentbehrlichkeit wird für die im Anhang aufgeführten Produktions- und Arbeitsverfahren vermutet.
+###### Art. 28[^15] Unentbehrlichkeit von Nacht- und Sonntagsarbeit (Art. 17, 19 und 24 ArG)
+
+<sup>1</sup>
+
+Technische Unentbehrlichkeit von Nacht- oder Sonntagsarbeit im Sinne von Artikel 17 Absatz 2, 19 Absatz 2 und 24 Absatz 2 liegt insbesondere vor, wenn ein Arbeitsverfahren oder Arbeiten nicht unterbrochen, aufgeschoben oder anders organisiert werden können, weil damit:
+
+- a. erhebliche und unzumutbare Nachteile für die Produktion und das Arbeitsergebnis oder die Betriebseinrichtungen verbunden wären;
+- b. die Gesundheit oder Sicherheit der Arbeitnehmer und Arbeitnehmerinnen oder die Umgebung des Betriebes gefährdet würde; oder
+- c. die Lieferkette oder der Warenfluss zwischen oder innerhalb von Betrieben unterbrochen würde oder die Versorgung der Bevölkerung mit Gütern des täglichen Bedarfs nicht sichergestellt wäre.
+
+<sup>2</sup>
+
+Wirtschaftliche Unentbehrlichkeit von Nacht- oder Sonntagsarbeit im Sinne von Artikel 17 Absatz 2, 19 Absatz 2 und 24 Absatz 2 des Gesetzes liegt vor, wenn:
+
+- a. das angewandte Arbeitsverfahren mit unvermeidlich hohen Investitionskosten verbunden ist, die ohne die Leistung von Nacht- oder Sonntagsarbeit nicht amortisiert werden können; oder
+- b. die Unterbrechung eines Arbeitsverfahrens und dessen Wiederingangsetzung hohe Zusatzkosten verursachen, die ohne die Leistung von Nacht- oder Sonntagsarbeit eine merkliche Schwächung der Wettbewerbsfähigkeit des Betriebes gegenüber seinen Konkurrenten zur Folge haben könnte.
+
+<sup>3</sup>
+
+Der wirtschaftlichen Unentbehrlichkeit gleichgestellt sind besondere Konsumbedürfnisse, deren Befriedigung:
+
+- a. angesichts der Unentbehrlichkeit der Waren und Dienstleistungen für die betroffenen Konsumentinnen und Konsumenten im öffentlichen Interesse liegt; und
+- b. ohne die Leistung von Nacht- oder Sonntagsarbeit nicht sichergestellt werden kann.
+
+<sup>4</sup> Die Unentbehrlichkeit von Nacht- und Sonntagsarbeit wird für die im Anhang aufgeführten Arbeitsverfahren sowie die untrennbar damit verbundenen Arbeitsverfahren, insbesondere Vorbereitungsarbeiten, Qualitätskontrollen und Logistikarbeiten, vermutet.
 
 ## 6. Abschnitt: Besondere Formen der Nachtarbeit
 
@@ -368,9 +377,9 @@ Bei vorübergehender Nachtarbeit ist eine Arbeitszeit von 10 Stunden im Zeitraum
 
 <sup>1</sup>
 
-Nachtarbeit von mehr als sechs Wochen bis höchstens zwölf Wochen ohne Wechsel mit Tagesarbeit nach Artikel 25 Absatz 3 des Gesetzes ist zulässig, sofern:[^14]
+Nachtarbeit von mehr als sechs Wochen bis höchstens zwölf Wochen ohne Wechsel mit Tagesarbeit nach Artikel 25 Absatz 3 des Gesetzes ist zulässig, sofern:[^16]
 
-- a.[^15] sie aus betrieblichen Gründen unentbehrlich ist oder die Mehrheit der betroffenen Arbeitnehmer und Arbeitnehmerinnen schriftlich um einen Verzicht auf den Wechsel zwischen Tages- und Nachtarbeit ersucht, weil ihnen der Wechsel insbesondere aus persönlichen oder familiären Gründen nicht zumutbar ist;
+- a.[^17] sie aus betrieblichen Gründen unentbehrlich ist oder die Mehrheit der betroffenen Arbeitnehmer und Arbeitnehmerinnen schriftlich um einen Verzicht auf den Wechsel zwischen Tages- und Nachtarbeit ersucht, weil ihnen der Wechsel insbesondere aus persönlichen oder familiären Gründen nicht zumutbar ist;
 - b. der Arbeitnehmer oder die Arbeitnehmerin schriftlich sein bzw. ihr Einverständnis erklärt hat; und
 - c. innert 24 Wochen die Tagesarbeits-Perioden insgesamt mindestens gleich lang sind wie die Nachtarbeits-Perioden.
 
@@ -380,14 +389,14 @@ Nachtarbeit von mehr als zwölf Wochen ohne Wechsel mit Tagesarbeit nach Artikel
 
 - a. sie aus betrieblichen Gründen unentbehrlich ist oder die Mehrheit der betroffenen Arbeitnehmer und Arbeitnehmerinnen schriftlich um einen Verzicht auf den Wechsel zwischen Tages- und Nachtarbeit ersucht, weil ihnen der Wechsel insbesondere aus persönlichen oder familiären Gründen nicht zumutbar ist;
 - b. der Arbeitnehmer oder die Arbeitnehmerin schriftlich sein bzw. ihr Einverständnis erklärt hat; und
-- c. die Voraussetzungen nach Artikel 29 Absatz 1 Buchstaben a–d erfüllt sind.[^16]
+- c. die Voraussetzungen nach Artikel 29 Absatz 1 Buchstaben a–d erfüllt sind.[^18]
 
 <sup>2bis</sup>
 
 Betriebliche Unentbehrlichkeit nach den Absätzen 1 Buchstabe a und 2 Buchstabe a liegt vor, wenn:
 
 - a. es sich um Nachtarbeit handelt, für die es keine entsprechende Arbeit im Tages- und Abendzeitraum gibt; oder
-- b. auf dem üblichen Arbeitsmarkt nicht genügend qualifiziertes Personal für Wechselschichten rekrutiert werden kann.[^17]
+- b. auf dem üblichen Arbeitsmarkt nicht genügend qualifiziertes Personal für Wechselschichten rekrutiert werden kann.[^19]
 
 <sup>3</sup>
 
@@ -429,7 +438,7 @@ Die Gleichwertigkeit anderer Ausgleichsruhezeiten im Rahmen von Gesamtarbeitsver
 - a. die speziell den Nachtarbeit leistenden Arbeitnehmern für die dafür geleistete Arbeit zusätzliche Freizeit einräumen; und
 - b. die in ihrem Umfang insgesamt mit dem Zeitzuschlag von 10 Prozent gleichwertig ist.
 
-###### Art. 32a[^18] Lohnzuschlag und Ersatzruhe bei Sonntags- und Feiertagsarbeit (Art. 19 Abs. 3 ArG)
+###### Art. 32a[^20] Lohnzuschlag und Ersatzruhe bei Sonntags- und Feiertagsarbeit (Art. 19 Abs. 3 ArG)
 
 <sup>1</sup> Vorübergehende Sonntagsarbeit leistet ein Arbeitnehmer oder eine Arbeitnehmerin, der oder die in einem Kalenderjahr an höchstens 6 Sonntagen, gesetzliche Feiertage inbegriffen, zum Einsatz gelangt.
 
@@ -462,7 +471,7 @@ Die Gleichwertigkeit anderer Ausgleichsruhezeiten im Rahmen von Gesamtarbeitsver
 Bei drei- und mehrschichtigen Arbeitszeitsystemen, bei denen der Arbeitnehmer oder die Arbeitnehmerin alle Schichten durchläuft, gilt Folgendes:
 
 - a. die einzelne Schichtdauer darf 10 Stunden, Pausen inbegriffen, nicht überschreiten;
-- b.[^19] der Schichtwechsel hat von der Früh- zur Spät- und von dieser zur Nachtschicht (Vorwärtsrotation) zu erfolgen; eine Rückwärtsrotation ist ausnahmsweise zulässig, wenn die Mehrheit der betroffenen Arbeitnehmer oder Arbeitnehmerinnen schriftlich darum ersucht;
+- b.[^21] der Schichtwechsel hat von der Früh- zur Spät- und von dieser zur Nachtschicht (Vorwärtsrotation) zu erfolgen; eine Rückwärtsrotation ist ausnahmsweise zulässig, wenn die Mehrheit der betroffenen Arbeitnehmer oder Arbeitnehmerinnen schriftlich darum ersucht;
 - c. die Leistung von Überzeitarbeit nach Artikel 25 ist nur an sonst arbeitsfreien Werktagen zulässig und soweit, als an diesen Tagen nicht gesetzliche Ruhe- oder Ausgleichsruhezeiten bezogen werden.
 
 ###### Art. 35 Verzicht auf den Schichtwechsel bei Tages- und Abendarbeit (Art. 25 Abs. 3 ArG)
@@ -515,45 +524,45 @@ Unter der Voraussetzung, dass der Sonntag die Zeit von Samstag 23 Uhr bis Sonnta
 Die Beschäftigung von Arbeitnehmern oder Arbeitnehmerinnen in Wochenendschichten zwischen Donnerstagabend (20 Uhr) und Montagmorgen (5 Uhr bis 7 Uhr) ist zulässig, sofern:
 
 - a. die Arbeitnehmer oder die Arbeitnehmerinnen – abgesehen von Ausnahmefällen wie Ferienablösungen – in der übrigen Zeit der Woche keiner weiteren Erwerbstätigkeit als Arbeitnehmer oder Arbeitnehmerin nachgehen;
-- b.[^20] die Arbeitnehmer oder Arbeitnehmerinnen in keiner Schicht mehr als 10 Stunden Arbeitszeit innerhalb von 12 Stunden leisten müssen; ein Arbeitnehmer oder eine Arbeitnehmerin, der oder die in einer Nacht 10 Stunden Arbeitszeit innerhalb von 12 Stunden leistet, darf maximal 3 Nächte beschäftigt werden;
+- b.[^22] die Arbeitnehmer oder Arbeitnehmerinnen in keiner Schicht mehr als 10 Stunden Arbeitszeit innerhalb von 12 Stunden leisten müssen; ein Arbeitnehmer oder eine Arbeitnehmerin, der oder die in einer Nacht 10 Stunden Arbeitszeit innerhalb von 12 Stunden leistet, darf maximal 3 Nächte beschäftigt werden;
 - c. die tägliche Ruhezeit von 11 Stunden nicht verkürzt wird;
 - d. die Arbeitnehmer oder die Arbeitnehmerinnen nicht zu Überzeitarbeit nach Artikel 25 herangezogen werden; und
 - e. die Arbeitnehmer oder Arbeitnehmerinnen mindestens fünf auf einen Sonntag fallende Ruhetage pro Kalenderjahr haben.
 
 ## 10. Abschnitt: Arbeitszeitbewilligungen
 
-###### Art. 40 Abgrenzungskriterien für die Bewilligungszuständigkeit (Art. 17, 19 und 24 ArG)
+###### Art. 40[^23] Abgrenzungskriterien für die Bewilligungszuständigkeit (Art. 17, 19 und 24 ArG)
+
+<sup>1</sup> Vorübergehend ist Nacht- oder Sonntagsarbeit im Sinne von Artikel 17 beziehungsweise Artikel 19 des Gesetzes, wenn es sich um zeitlich befristete Einsätze von nicht mehr als sechs Monaten pro Einsatz handelt. Dauert ein Einsatz unerwartet länger als sechs Monate und ist die Verzögerung nicht dem Betrieb zuzuschreiben, so kann die kantonale Behörde die Bewilligung um höchstens drei Monate verlängern.
+
+<sup>2</sup>
+
+Dauernd oder regelmässig wiederkehrend ist Nacht- oder Sonntagsarbeit, wenn sie:
+
+- a. den Umfang von Absatz 1 überschreitet; oder
+- b. in regelmässigen Einsätzen geleistet wird, die sich während mehreren Kalenderjahren aus dem gleichen Grund wiederholen; davon ausgenommen ist Nacht- oder Sonntagsarbeit, die für Arbeitseinsätze nach Artikel 27 Absatz 2 geleistet wird.
+
+###### Art. 41[^24] Gesuch (Art. 49 ArG)
 
 <sup>1</sup>
 
-Vorübergehend ist Nachtarbeit im Sinne von Artikel 17 des Gesetzes, wenn sie:
+Gesuche um Arbeitszeitbewilligungen sind einzureichen:
 
-- a. bei sporadisch oder periodisch wiederkehrenden Einsätzen nicht mehr als drei Monate pro Betrieb und Kalenderjahr umfasst; oder
-- b. bei zeitlich befristeten Einsätzen von bis zu sechs Monaten einen einmaligen Charakter aufweist. Eine einmalige Verlängerung um sechs Monate ist möglich.
+- a. für vorübergehende Nacht- oder Sonntagsarbeit: bei der kantonalen Behörde, sobald die Planung der Arbeiten bekannt ist, jedoch spätestens eine Woche vor dem geplanten Arbeitsbeginn; Artikel 49 Absatz 2 des Gesetzes bleibt vorbehalten;
+- b. für dauernde oder regelmässig wiederkehrende Nacht- oder Sonntagsarbeit: beim SECO spätestens acht Wochen vor dem geplanten Arbeitsbeginn.
 
-<sup>2</sup> Dauernd oder regelmässig wiederkehrend ist Nachtarbeit, wenn diese die in Absatz 1 genannten Bedingungen vom zeitlichen Umfang her überschreitet.
+<sup>2</sup>
 
-<sup>3</sup>
-
-Vorübergehend ist Sonntagsarbeit im Sinne von Artikel 19 des Gesetzes, wenn sie:
-
-- a. bei sporadisch vorkommenden Einsätzen nicht mehr als sechs Sonntage, gesetzliche Feiertage inbegriffen, pro Betrieb und Kalenderjahr umfasst; oder
-- b. bei zeitlich befristeten Einsätzen von bis zu drei Monaten einen einmaligen Charakter aufweist.
-
-<sup>4</sup> Dauernd und regelmässig wiederkehrend ist Sonntagsarbeit, wenn diese die in Absatz 3 genannten Bedingungen vom zeitlichen Umfang her überschreitet.
-
-###### Art. 41 Gesuch (Art. 49 ArG)
-
-Das Gesuch um eine Arbeitszeitbewilligung ist schriftlich einzureichen und hat folgende Angaben zu enthalten:
+Die Gesuche sind schriftlich einzureichen und hinreichend zu begründen. Sie müssen folgende Angaben enthalten:
 
 - a. die Bezeichnung des Betriebes oder der Betriebsteile, für welche um die Bewilligung nachgesucht wird;
-- b.[^21] die Zahl der beteiligten erwachsenen Arbeitnehmer und Arbeitnehmerinnen und, im Fall eines Gesuchs um eine Arbeitszeitbewilligung für die Beschäftigung von Jugendlichen, die Zahl der Arbeitnehmer und Arbeitnehmerinnen, die das 18. Altersjahr noch nicht vollendet haben;
-- c. den vorgesehenen Stundenplan, mit Einschluss der Ruhezeit und Pausen sowie den Schichtwechsel oder allfällige Abweichungen; für die Nachtarbeit, für die drei- und mehrschichtige Arbeit sowie für den ununterbrochenen Betrieb kann auf grafische Darstellungen von Stunden- und Schichtenplänen verwiesen werden;
-- d. die vorgesehene Dauer der Bewilligung;
+- b. die Zahl der beteiligten erwachsenen Arbeitnehmer und Arbeitnehmerinnen und, im Fall eines Gesuchs um eine Arbeitszeitbewilligung für die Beschäftigung von Jugendlichen, die Zahl der Arbeitnehmer und Arbeitnehmerinnen, die das 18. Altersjahr noch nicht vollendet haben;
+- c. den vorgesehenen Stundenplan, einschliesslich der Ruhezeit und Pausen sowie der Schichtwechsel und allfälliger Abweichungen; für die Nachtarbeit, für die drei- und mehrschichtige Arbeit sowie für den ununterbrochenen Betrieb kann auf grafische Darstellungen von Stunden- und Schichtenplänen verwiesen werden;
+- d. die beantragte Dauer der Bewilligung;
 - e. die Bestätigung, dass das Einverständnis des Arbeitnehmers oder der Arbeitnehmerin eingeholt worden ist;
-- f. das Ergebnis der medizinischen Untersuchung hinsichtlich der Eignung der betroffenen Arbeitnehmer und Arbeitnehmerinnen, soweit von Gesetz oder Verordnung vorgesehen;
-- g.[^22] den Nachweis des dringenden Bedürfnisses oder der Unentbehrlichkeit und, im Fall eines Gesuchs um eine Arbeitszeitbewilligung für die Beschäftigung von Jugendlichen, den Nachweis, dass die Voraussetzungen nach den Artikeln 12 Absatz 1 und 13 Absatz 1 der Jugendarbeitsschutzverordnung vom 28. September 2007[^23] erfüllt sind;
-- h. die Zustimmung Dritter, soweit von Gesetz oder Verordnung vorgesehen.
+- f. die Bestätigung, dass eine medizinische Untersuchung hinsichtlich der Eignung des betroffenen Arbeitnehmers oder der betroffenen Arbeitnehmerin durchgeführt worden ist oder noch durchgeführt werden wird, wenn die Untersuchung von Gesetz oder Verordnung vorgesehen ist;
+- g. den Nachweis des dringenden Bedürfnisses oder der Unentbehrlichkeit und, im Fall eines Gesuchs um eine Arbeitszeitbewilligung für die Beschäftigung von Jugendlichen, den Nachweis, dass die Voraussetzungen nach den Artikeln 12 Absatz 1 und 13 Absatz 1 der Jugendarbeitsschutzverordnung vom 28. September 2007[^25] erfüllt sind;
+- h. die Zustimmung Dritter, wenn von Gesetz oder Verordnung vorgesehen.
 
 ###### Art. 42 Bewilligungserteilung (Art. 49 ArG)
 
@@ -564,7 +573,7 @@ In den Arbeitszeitbewilligungen sind anzuführen:
 - a. die Rechtsgrundlage;
 - b. der Betrieb oder der Betriebsteil oder die Art der Tätigkeit;
 - c. die Begründung der Bewilligung;
-- d.[^24] die Zahl der im Ganzen und, bei Schichtarbeit und ununterbrochenem Betrieb, der an den einzelnen Schichten beteiligten Arbeitnehmer und Arbeitnehmerinnen;
+- d.[^26] die Zahl der im Ganzen und, bei Schichtarbeit und ununterbrochenem Betrieb, der an den einzelnen Schichten beteiligten Arbeitnehmer und Arbeitnehmerinnen;
 - e. die bewilligten Tage, Nächte oder Stunden, der bewilligte Stundenplan, die einzuhaltenden Ruhezeiten und Pausen, der Schichtwechsel sowie allfällige Abweichungen;
 - f. allfällige Auflagen und Bedingungen zum Schutze der Arbeitnehmer;
 - g. der räumliche Geltungsbereich, wenn mehrere Kantone von der Bewilligung betroffen sind.
@@ -597,19 +606,19 @@ In den Arbeitszeitbewilligungen sind anzuführen:
 
 <sup>2</sup> Der Anspruch auf medizinische Untersuchung und Beratung kann in regelmässigen Abständen von zwei Jahren geltend gemacht werden. Nach Vollendung des 45. Lebensjahres steht den Arbeitnehmern und Arbeitnehmerinnen dieses Recht in Zeitabständen von einem Jahr zu.
 
-###### Art. 45[^25] Obligatorische medizinische Untersuchung und Beratung (Art. 6 Abs. 2 und 17c Abs. 2 und 3 ArG)
+###### Art. 45[^27] Obligatorische medizinische Untersuchung und Beratung (Art. 6 Abs. 2 und 17c Abs. 2 und 3 ArG)
 
 <sup>1</sup>
 
 Die medizinische Untersuchung und Beratung ist obligatorisch für Jugendliche, die dauernd oder regelmässig wiederkehrende Nachtarbeit leisten, und für Arbeitnehmer oder Arbeitnehmerinnen, die dauernd oder regelmässig wiederkehrende Nachtarbeit leisten und dabei in erhöhtem Ausmass belastende oder gefährliche Tätigkeiten verrichten oder belastenden oder gefährlichen Situationen ausgesetzt sind. Belastende und gefährliche Tätigkeiten oder Situationen sind:
 
 - a. gehörschädigender Lärm, starke Erschütterungen und Arbeit in Hitze oder in Kälte;
-- b. Luftschadstoffe, wenn deren Konzentration mehr als 50 Prozent der maximalen Arbeitsplatz-Konzentration gesundheitsgefährdender Stoffe gemäss den Richtlinien beträgt, die die Schweizerische Unfallversicherungsanstalt gestützt auf Artikel 50 Absatz 3 der Verordnung vom 19. Dezember 1983[^26] über die Unfallverhütung erlassen hat;
+- b. Luftschadstoffe, wenn deren Konzentration mehr als 50 Prozent der maximalen Arbeitsplatz-Konzentration gesundheitsgefährdender Stoffe gemäss den Richtlinien beträgt, die die Schweizerische Unfallversicherungsanstalt gestützt auf Artikel 50 Absatz 3 der Verordnung vom 19. Dezember 1983[^28] über die Unfallverhütung erlassen hat;
 - c. ausserordentliche physische, psychische und mentale Belastungen;
 - d. Arbeit als allein arbeitende Person in einem Betrieb oder Betriebsteil;
 - e. verlängerte Dauer der Nachtarbeit und Nachtarbeit ohne Wechsel mit Tagesarbeit.
 
-<sup>2</sup> Die medizinische Untersuchung und Beratung erfolgt erstmals vor Antritt zu einer in Absatz 1 genannten Tätigkeit und danach alle zwei Jahre. Sie kann mit der verkehrsmedizinischen Untersuchung nach Artikel 27 der Verkehrszulassungsverordnung vom 27. Oktober 1976[^27] koordiniert werden, wenn diese die für die Beurteilung der Eignung zur Nachtarbeit massgeblichen Aspekte berücksichtigt. In diesem Fall kann der Abstand zwischen den einzelnen medizinischen Untersuchungen und Beratungen um bis zu einem Jahr verlängert werden.
+<sup>2</sup> Die medizinische Untersuchung und Beratung erfolgt erstmals vor Antritt zu einer in Absatz 1 genannten Tätigkeit und danach alle zwei Jahre. Sie kann mit der verkehrsmedizinischen Untersuchung nach Artikel 27 der Verkehrszulassungsverordnung vom 27. Oktober 1976[^29] koordiniert werden, wenn diese die für die Beurteilung der Eignung zur Nachtarbeit massgeblichen Aspekte berücksichtigt. In diesem Fall kann der Abstand zwischen den einzelnen medizinischen Untersuchungen und Beratungen um bis zu einem Jahr verlängert werden.
 
 <sup>3</sup> Der untersuchende Arzt oder die untersuchende Ärztin teilt dem betroffenen Arbeitnehmer oder der betroffenen Arbeitnehmerin und dem Arbeitgeber die Schlussfolgerungen hinsichtlich der Eignung oder Nichteignung mit.
 
@@ -628,9 +637,9 @@ Der Arbeitgeber hat als weitere Massnahmen bei Nachtarbeit insbesondere:
 - c. Kochgelegenheiten für die Zubereitung warmer Mahlzeiten in einem geeigneten Raum bereitzustellen oder warme Mahlzeiten abzugeben;
 - d. Arbeitnehmer und Arbeitnehmerinnen mit Erziehungs- oder Betreuungspflichten nach Artikel 36 des Gesetzes zu unterstützen, damit sie diese Aufgaben selber oder durch Dritte wahrnehmen können.
 
-# 4. Kapitel: ...
+# 4. Kapitel: …
 
-###### Art. 47-59[^28]
+###### Art. 47–59[^30]
 
 # 5. Kapitel: Sonderschutz von Frauen
 
@@ -646,7 +655,7 @@ Stillenden Müttern sind die für das Stillen oder für das Abpumpen von Milch e
 
 - a. bei einer täglichen Arbeitszeit von bis zu 4 Stunden: mindestens 30 Minuten;
 - b. bei einer täglichen Arbeitszeit von mehr als 4 Stunden: mindestens 60 Minuten;
-- c. bei einer täglichen Arbeitszeit von mehr als 7 Stunden: mindestens 90 Minuten.[^29]
+- c. bei einer täglichen Arbeitszeit von mehr als 7 Stunden: mindestens 90 Minuten.[^31]
 
 ###### Art. 61 Beschäftigungserleichterung (Art. 35 ArG)
 
@@ -660,7 +669,7 @@ Stillenden Müttern sind die für das Stillen oder für das Abpumpen von Milch e
 
 <sup>1</sup> Der Arbeitgeber darf schwangere Frauen und stillende Mütter zu gefährlichen und beschwerlichen Arbeiten nur beschäftigen, wenn auf Grund einer Risikobeurteilung feststeht, dass dabei keine konkrete gesundheitliche Belastung für Mutter und Kind vorliegt, oder wenn eine solche durch geeignete Schutzmassnahmen ausgeschaltet werden kann. Vorbehalten bleiben weitere Ausschlussgründe nach Absatz 4.
 
-<sup>2</sup> Kann eine gefährliche gesundheitliche Belastung für Mutter und Kind nur durch das Ergreifen geeigneter Schutzmassnahmen ausgeschaltet werden, ist deren Wirksamkeit periodisch, mindestens vierteljährlich zu überprüfen. Stellt sich dabei heraus, dass das Schutzziel nicht erreicht wird, ist nach Artikel 64 Absatz 3 beziehungsweise nach Artikel 65 zu verfahren.[^30]
+<sup>2</sup> Kann eine gefährliche gesundheitliche Belastung für Mutter und Kind nur durch das Ergreifen geeigneter Schutzmassnahmen ausgeschaltet werden, ist deren Wirksamkeit periodisch, mindestens vierteljährlich zu überprüfen. Stellt sich dabei heraus, dass das Schutzziel nicht erreicht wird, ist nach Artikel 64 Absatz 3 beziehungsweise nach Artikel 65 zu verfahren.[^32]
 
 <sup>3</sup>
 
@@ -675,11 +684,11 @@ Als gefährliche und beschwerliche Arbeiten für schwangere Frauen und stillende
 - g. Arbeiten unter Einwirkung schädlicher Stoffe oder Mikroorganismen;
 - h. Arbeiten in Arbeitszeitsystemen, die erfahrungsgemäss zu einer starken Belastung führen.
 
-<sup>4</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^31] legt in einer Verordnung fest, wie die in Absatz 3 aufgeführten gefährlichen und beschwerlichen Arbeiten zu beurteilen sind. Überdies definiert es Stoffe, Mikroorganismen und Arbeiten, die auf Grund der Erfahrung und dem Stand der Wissenschaft mit einem besonderen hohen Gefahrenpotenzial für Mutter und Kind verbunden sind und die bei jeder Beschäftigung von schwangeren Frauen und stillenden Müttern verboten sind.
+<sup>4</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^33] legt in einer Verordnung fest, wie die in Absatz 3 aufgeführten gefährlichen und beschwerlichen Arbeiten zu beurteilen sind. Überdies definiert es Stoffe, Mikroorganismen und Arbeiten, die auf Grund der Erfahrung und dem Stand der Wissenschaft mit einem besonderen hohen Gefahrenpotenzial für Mutter und Kind verbunden sind und die bei jeder Beschäftigung von schwangeren Frauen und stillenden Müttern verboten sind.
 
 ###### Art. 63 Risikobeurteilung und Unterrichtung (Art. 35 und 48 ArG)
 
-<sup>1</sup> Ein Betrieb mit gefährlichen und beschwerlichen Arbeiten für Mutter und Kind nach Artikel 62 hat die Risikobeurteilung durch eine fachlich kompetente Person nach den Grundsätzen der Artikel 11*a* ff. der Verordnung vom 19. Dezember 1983[^32] über die Verhütung von Unfällen und Berufskrankheiten und den spezifischen Vorschriften über den Beizug von fachlich kompetenten Personen bei Mutterschaft vorzunehmen.
+<sup>1</sup> Ein Betrieb mit gefährlichen und beschwerlichen Arbeiten für Mutter und Kind nach Artikel 62 hat die Risikobeurteilung durch eine fachlich kompetente Person nach den Grundsätzen der Artikel 11*a* ff. der Verordnung vom 19. Dezember 1983[^34] über die Verhütung von Unfällen und Berufskrankheiten und den spezifischen Vorschriften über den Beizug von fachlich kompetenten Personen bei Mutterschaft vorzunehmen.
 
 <sup>2</sup> Die Risikobeurteilung erfolgt erstmals vor Beginn der Beschäftigung von Frauen in einem Betrieb oder Betriebsteil nach Artikel 62 und bei jeder bedeutenden Änderung der Arbeitsbedingungen.
 
@@ -688,7 +697,7 @@ Als gefährliche und beschwerliche Arbeiten für schwangere Frauen und stillende
 Das Ergebnis der Risikobeurteilung ist schriftlich festzuhalten, ebenso die vom Spezialisten der Arbeitssicherheit vorgeschlagenen Schutzmassnahmen. Bei der Risikobeurteilung sind zu beachten:
 
 - a. die Vorschriften nach Artikel 62 Absatz 4;
-- b. die Vorschriften der Verordnung 3 vom 18. August 1993[^33] zum Arbeitsgesetz; und
+- b. die Vorschriften der Verordnung 3 vom 18. August 1993[^35] zum Arbeitsgesetz; und
 - c. die Verordnung vom 19. Dezember 1983 über die Verhütung von Unfällen und Berufskrankheiten.
 
 <sup>4</sup> Der Arbeitgeber hat dafür zu sorgen, dass Frauen mit beschwerlichen und gefährlichen Arbeiten über die mit der Schwangerschaft und der Mutterschaft in Zusammenhang stehenden Gefahren und Massnahmen rechtzeitig, umfassend und angemessen informiert sowie angeleitet werden.
@@ -708,13 +717,13 @@ Der Arbeitgeber hat eine schwangere Frau oder eine stillende Mutter an einen fü
 - a. die Risikobeurteilung eine Gefahr für die Sicherheit und Gesundheit von Mutter oder Kind ergibt und keine geeignete Schutzmassnahme getroffen werden kann; oder
 - b. feststeht, dass die betroffene Frau Umgang hat mit Stoffen, Mikroorganismen oder Arbeiten ausführt, die mit einem hohen Gefahrenpotenzial nach Artikel 62 Absatz 4 verbunden sind.
 
-###### Art. 65[^34] Verbotene Arbeiten während der Mutterschaft (Art. 35 ArG)
+###### Art. 65[^36] Verbotene Arbeiten während der Mutterschaft (Art. 35 ArG)
 
 Ist eine Versetzung nach Artikel 64 Absatz 3 nicht möglich, darf die betroffene Frau im von der Gefahr betroffenen Betrieb oder Betriebsteil nicht mehr beschäftigt werden.
 
-###### Art. 66 Untertagearbeiten in Bergwerken[^35] (Art. 36a ArG)
+###### Art. 66 Untertagearbeiten in Bergwerken[^37] (Art. 36a ArG)
 
-Frauen dürfen nicht für Untertagearbeiten in Bergwerken beschäftigt werden, ausser für:[^36]
+Frauen dürfen nicht für Untertagearbeiten in Bergwerken beschäftigt werden, ausser für:[^38]
 
 - a. wissenschaftliche Tätigkeiten;
 - b. Dienstleistungen der ersten Hilfe und der medizinischen Erstversorgung;
@@ -727,7 +736,7 @@ Frauen dürfen nicht für Untertagearbeiten in Bergwerken beschäftigt werden, a
 
 ###### Art. 67 Vereinbarte oder erlassene Betriebsordnung (Art. 37 ArG)
 
-<sup>1</sup> Als frei gewählt gilt die Arbeitnehmervertretung, wenn die Wahl nach den Grundsätzen der Artikel 5–7 des Mitwirkungsgesetzes vom 17. Dezember 1993[^37] erfolgt ist.
+<sup>1</sup> Als frei gewählt gilt die Arbeitnehmervertretung, wenn die Wahl nach den Grundsätzen der Artikel 5–7 des Mitwirkungsgesetzes vom 17. Dezember 1993[^39] erfolgt ist.
 
 <sup>2</sup> Wird die Betriebsordnung vom Arbeitgeber erlassen, so ist der Entwurf im Betrieb gut sichtbar anzuschlagen oder den Arbeitnehmern und Arbeitnehmerinnen auszuhändigen. Innert vier Wochen können die Arbeitnehmer oder Arbeitnehmerinnen schriftlich dazu Stellung nehmen oder sie sind vom Arbeitgeber mündlich anzuhören.
 
@@ -735,7 +744,7 @@ Frauen dürfen nicht für Untertagearbeiten in Bergwerken beschäftigt werden, a
 
 <sup>1</sup> Die Betriebsordnung ist im Betrieb gut sichtbar anzuschlagen oder den Arbeitnehmern oder Arbeitnehmerinnen auszuhändigen.
 
-<sup>2</sup> Die Betriebsordnung ist der kantonalen Behörde zuzustellen.[^38]
+<sup>2</sup> Die Betriebsordnung ist der kantonalen Behörde zuzustellen.[^40]
 
 ## 2. Abschnitt: Weitere Pflichten gegenüber Arbeitnehmern und Arbeitnehmerinnen
 
@@ -786,7 +795,7 @@ Die Verzeichnisse und Unterlagen haben alle Angaben zu enthalten, die für den V
 
 <sup>3</sup> Die Vollzugs- und Aufsichtsorgane können Einsicht nehmen in weitere Verzeichnisse und Unterlagen, soweit das für die Erfüllung ihrer Aufgaben notwendig ist. Sofern es für die Ermittlung notwendig ist, kann die zuständige Behörde diese Unterlagen und Verzeichnisse mitnehmen. Nach Abschluss der Ermittlungen sind diese dem Arbeitgeber zurückzugeben.
 
-###### Art. 73a[^39] Verzicht auf die Arbeitszeiterfassung (Art. 46 ArG)
+###### Art. 73a[^41] Verzicht auf die Arbeitszeiterfassung (Art. 46 ArG)
 
 <sup>1</sup>
 
@@ -809,7 +818,7 @@ Der Gesamtarbeitsvertrag muss von der Mehrheit der repräsentativen Arbeitnehmer
 
 <sup>5</sup> Der Arbeitgeber hat den Gesamtarbeitsvertrag und die individuellen Verzichtsvereinbarungen sowie ein Verzeichnis der Arbeitnehmer und Arbeitnehmerinnen, die auf die Arbeitszeiterfassung verzichtet haben, mit der Angabe ihrer Bruttojahreseinkommen den Vollzugs- und Aufsichtsorganen zur Verfügung zu halten.
 
-###### Art. 73b[^40] Vereinfachte Arbeitszeiterfassung (Art. 46 ArG)
+###### Art. 73b[^42] Vereinfachte Arbeitszeiterfassung (Art. 46 ArG)
 
 <sup>1</sup> Die Arbeitnehmervertretung einer Branche oder eines Betriebs oder, wo eine solche nicht besteht, die Mehrheit der Arbeitnehmer und Arbeitnehmerinnen eines Betriebs kann mit dem Arbeitgeber vereinbaren, dass für Arbeitnehmer und Arbeitnehmerinnen, die ihre Arbeitszeiten zu einem namhaften Teil selber festsetzen können, einzig die geleistete tägliche Arbeitszeit erfasst werden muss. Bei Nacht- und Sonntagsarbeit sind zusätzlich Anfang und Ende dieser Arbeitseinsätze zu dokumentieren.
 
@@ -839,7 +848,7 @@ Die Vereinbarung muss Folgendes festlegen:
 
 <sup>1</sup>
 
-Das SECO ist die Fachstelle des Bundes für den Arbeitnehmerschutz. Es hat namentlich folgende Aufgaben:[^41]
+Das SECO ist die Fachstelle des Bundes für den Arbeitnehmerschutz. Es hat namentlich folgende Aufgaben:[^43]
 
 - a. Es beaufsichtigt und koordiniert die Durchführung des Gesetzes durch die Kantone und sorgt für eine einheitliche Rechtsanwendung.
 - b. Es stellt die Weiter- und Fortbildung der Vollzugsbehörden sicher.
@@ -850,7 +859,7 @@ Das SECO ist die Fachstelle des Bundes für den Arbeitnehmerschutz. Es hat namen
 - g. Es unterstützt die Bemühungen zur Förderung des Gesundheitsschutzes am Arbeitsplatz und es initiiert und fördert Forschungsvorhaben zum Thema Arbeit und Gesundheit.
 - h. Es nimmt im Bereich des Arbeitnehmerschutzes die Aufgaben der Öffentlichkeitsarbeit sowie die internationalen Kontakte wahr.
 - i. Es vollzieht das Gesetz und seine Verordnungen in den Betrieben und Verwaltungen des Bundes.
-- j. Es führt das Plangenehmigungsverfahren nach den Artikeln 7 und 8 des Gesetzes im koordinierten Bundesverfahren nach Artikel 62*a*–62*c* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^42] durch.
+- j. Es führt das Plangenehmigungsverfahren nach den Artikeln 7 und 8 des Gesetzes im koordinierten Bundesverfahren nach Artikel 62*a*–62*c* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^44] durch.
 
 <sup>2</sup> Soweit es die Aufgaben nach Absatz 1 erfordern, hat das SECO Zutritt zu allen Betrieben.
 
@@ -858,7 +867,7 @@ Das SECO ist die Fachstelle des Bundes für den Arbeitnehmerschutz. Es hat namen
 
 <sup>4</sup> Für Gesuche, Bewilligungen und Genehmigungen kann das SECO einheitliche Formulare vorschreiben.
 
-###### Art. 76[^43]
+###### Art. 76[^45]
 
 ###### Art. 77 Verfügungen des SECO und Ersatzmassnahmen (Art. 42, 50, 51 und 53 ArG)
 
@@ -868,7 +877,7 @@ Das SECO ist die Fachstelle des Bundes für den Arbeitnehmerschutz. Es hat namen
 
 <sup>3</sup> Kommt der Arbeitgeber nicht innert der gesetzten Frist den Verfügungen und angeordneten Massnahmen nach, so ergreift das SECO die zur Durchsetzung notwendigen Massnahmen unter Kosten- und Straffolge für den Arbeitgeber.
 
-<sup>4</sup> ...[^44]
+<sup>4</sup> …[^46]
 
 ###### Art. 78 Massnahmen der Oberaufsicht (Art. 42 ArG)
 
@@ -912,7 +921,7 @@ Die Kantone haben dem SECO mitzuteilen:
 
 <sup>3</sup> Die vom SECO verlangten Angaben sind diesem innert drei Monaten nach Ablauf des Berichtsjahres einzureichen.
 
-<sup>4</sup> Die kantonale Behörde hat dem SECO eine Ausfertigung der erteilten Arbeitszeitbewilligungen zuzustellen und ihm Kenntnis zu geben von ihren Verfügungen und Massnahmen, die sie nach den Artikeln 51 Absätze 2 und 3 sowie 52 und 53 des Gesetzes getroffen hat.[^45]
+<sup>4</sup> Die kantonale Behörde hat dem SECO eine Ausfertigung der erteilten Arbeitszeitbewilligungen zuzustellen und ihm Kenntnis zu geben von ihren Verfügungen und Massnahmen, die sie nach den Artikeln 51 Absätze 2 und 3 sowie 52 und 53 des Gesetzes getroffen hat.[^47]
 
 ## 3. Abschnitt: Eidgenössische Arbeitskommission
 
@@ -925,7 +934,7 @@ Die Eidgenössische Arbeitskommission besteht aus 19 Mitgliedern. In der Kommiss
 - a. die Kantone mit zwei Mitgliedern;
 - b. die Wissenschaft mit zwei Mitgliedern;
 - c. die Arbeitgeberverbände und die Arbeitnehmerverbände mit je sieben Mitgliedern;
-- d. die Frauenorganisationen mit einem Mitglied.[^46]
+- d. die Frauenorganisationen mit einem Mitglied.[^48]
 
 <sup>2</sup> Den Vorsitz führt der Direktor oder die Direktorin für Arbeit im Staatssekretariat für Wirtschaft oder der Stellvertreter oder die Stellvertreterin.
 
@@ -963,7 +972,7 @@ Die Eidgenössische Arbeitskommission besteht aus 19 Mitgliedern. In der Kommiss
 
 ## 2. Abschnitt: Informations- und Dokumentationssysteme
 
-###### Art. 85[^47] Informations- und Dokumentationssystem des Bundes (Art. 44b ArG, Art. 96 UVG)
+###### Art. 85[^49] Informations- und Dokumentationssystem des Bundes (Art. 44b ArG, Art. 96 UVG)
 
 <sup>1</sup>
 
@@ -994,7 +1003,7 @@ Das System kann außerdem enthalten:
 - c. den Grund des Eintrags;
 - d. Verfügungen, Risikobeurteilungen, Gutachten, Anzeigen und Strafurteile.
 
-###### Art. 86[^48] Informations- und Dokumentationssysteme der Kantone (Art. 44b ArG)
+###### Art. 86[^50] Informations- und Dokumentationssysteme der Kantone (Art. 44b ArG)
 
 <sup>1</sup> Die kantonale Behörde führt im Rahmen ihrer Aufsichts- und Vollzugstätigkeiten ein Informations- und Dokumentationssystem für industrielle Betriebe.
 
@@ -1003,7 +1012,7 @@ Das System kann außerdem enthalten:
 - b. die Angabe, nach welchem Buchstaben von Artikel 5 Absatz 2 des Gesetzes der Betrieb unterstellt wurde;
 - c. Pläne, Planbeschreibungen, Plangenehmigungen und Betriebsbewilligungen.
 
-###### Art. 87[^49] Datenaustausch und -sicherheit (Art. 44 Abs. 2, 44a und 44b ArG)
+###### Art. 87[^51] Datenaustausch und -sicherheit (Art. 44 Abs. 2, 44a und 44b ArG)
 
 <sup>1</sup> Die Behörden des Bundes und der Kantone, die für den Vollzug des Gesetzes oder des UVG zuständig sind, tauschen ihre Daten gegenseitig aus, soweit es für die Erfüllung ihrer Aufgaben nötig ist. Die kantonale Behörde teilt dem SECO insbesondere die Daten nach Artikel 86 Absatz 2 Buchstaben a und b umgehend mit.
 
@@ -1033,7 +1042,7 @@ Die Strafverfolgung für Verletzungen des Datenschutzes und der Auskunftspflicht
 
 ###### Art. 91
 
-Die Verordnung 1 vom 14. Januar 1966[^50] zum Arbeitsgesetz wird aufgehoben.
+Die Verordnung 1 vom 14. Januar 1966[^52] zum Arbeitsgesetz wird aufgehoben.
 
 ## 2. Abschnitt: Übergangsbestimmungen
 
@@ -1041,7 +1050,7 @@ Die Verordnung 1 vom 14. Januar 1966[^50] zum Arbeitsgesetz wird aufgehoben.
 
 Arbeitszeitbewilligungen, die gestützt auf das bisherige Gesetz erlassen worden sind, bleiben bis zu ihrem Ablauf in Kraft, jedoch längstens bis am 31. März 2003.
 
-###### Art. 93[^51]
+###### Art. 93[^53]
 
 ## 3. Abschnitt: Inkrafttreten
 
@@ -1049,15 +1058,15 @@ Arbeitszeitbewilligungen, die gestützt auf das bisherige Gesetz erlassen worden
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. August 2000 in Kraft.
 
-<sup>2</sup> Die Bestimmungen des 8. Kapitels über den Datenschutz und die Datenverwaltung (Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 2000[^52] über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten in Kraft.
+<sup>2</sup> Die Bestimmungen des 8. Kapitels über den Datenschutz und die Datenverwaltung (Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 2000[^54] über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten in Kraft.
 
 Anhang
 
 (Art. 28 Abs. 4)
 
-# Nachweis der technischen oder wirtschaftlichen <br>Unentbehrlichkeit von Nacht- oder Sonntagsarbeit <br>für einzelne Arbeitsverfahren
+# Nachweis der technischen oder wirtschaftlichen<br>Unentbehrlichkeit von Nacht- oder Sonntagsarbeit<br>für einzelne Arbeitsverfahren und untrennbar<br>damit verbundene Arbeitsverfahren
 
-Der Nachweis der Unentbehrlichkeit von dauernder oder regelmässig wiederkehrender Nacht- und Sonntagsarbeit gilt für die nachstehend genannten Arbeitsverfahren im bezeichneten Umfang als vermutet:
+Bei den nachstehend genannten Arbeitsverfahren und den untrennbar damit verbundenen Arbeitsverfahren wird vermutet, dass dauernde oder regelmässig wiederkehrende Nacht- und Sonntagsarbeit im bezeichneten Umfang unentbehrlich ist. Die Unentbehrlichkeit von Nacht- und Sonntagsarbeit wird auch vermutet, wenn die Nacht- und Sonntagsarbeit im ununterbrochenen Betrieb oder im zusammengesetzten ununterbrochenen Betrieb organisiert wird.
 
 ## 1. Milchverarbeitung
 
@@ -1071,9 +1080,13 @@ Nachtarbeit für die Bedienung der Müllereianlagen.
 
 Nachtarbeit für automatisierte Produktionsanlagen inkl. Trocknereien.
 
-## 4. Herstellung von Bäckerei- und Konditoreiwaren
+## 4. Lieferung von Bäckerei-, Konditorei- und Confiseriewaren
 
-Nachtarbeit für die Produktion.
+Nacht- und Sonntagsarbeit für die Lieferung von Bäckerei-, Konditorei- und Confiseriewaren.
+
+## 4a. Fleisch- und Fischverarbeitung
+
+Nacht- und Sonntagsarbeit für die Produktion und die Lieferung von Fleisch- und Fischwaren.
 
 ## 5. Bierbrauereien
 
@@ -1093,15 +1106,14 @@ Nacht- und Sonntagsarbeit für den Druck von Tages- und Wochenzeitungen, soweit 
 
 Nacht- und Sonntagsarbeit für alle direkten Herstellverfahren.
 
-## 9. Chemische, chemisch-physikalische und biologische Arbeitsverfahren
+## 9. Chemische, chemisch-physikalische, pharmazeutische und biologische Arbeitsverfahren
 
-Nacht- und Sonntagsarbeit für Verfahren, die aus technischen Gründen nicht unterbrochen werden können;
+Nacht- und Sonntagsarbeit für:
 
-Nacht- und Sonntagsarbeit für die Durchführung langfristiger technischer oder wissenschaftlicher Versuche;
-
-Nacht- und Sonntagsarbeit für Arbeiten mit Versuchstieren und die unerlässlichen Arbeiten in Gewächshäusern;
-
-Sonntagsarbeit für die Betreuung von Versuchstieren.
+- – Verfahren, die aus technischen Gründen nicht unterbrochen werden können;
+- – unerlässliche Tätigkeiten im Rahmen langfristiger technischer oder wissenschaftlicher Versuche;
+- – unerlässliche Arbeiten im Zusammenhang mit Versuchstieren;
+- – unerlässliche Arbeiten in Gewächshäusern.
 
 ## 10. Textilindustrie
 
@@ -1113,7 +1125,10 @@ Nacht- und Sonntagsarbeit in Stickereien, inkl. damit verbundene Veredelungsverf
 
 ## 11. Kalk- und Zementindustrie
 
-Nacht- und Sonntagsarbeit für alle Mahl- und Brennprozesse sowie für die Überwachung des Materialzu- oder -wegflusses.
+Nacht- und Sonntagsarbeit für:
+
+- – alle Mahl- und Brennprozesse sowie für die Überwachung des Materialzuflusses oder Materialwegflusses;
+- – die Herstellung von Baustoffen für öffentliche Bauprojekte auf Strassen und Schienen, wie Asphalt, Beton, Kies und Zement.
 
 ## 12. Keramische Industrie (Ziegeleien, Keramik- und Porzellanfabrikation)
 
@@ -1121,17 +1136,19 @@ Nacht- und Sonntagsarbeit für Brenn- und Trockenverfahren.
 
 ## 13. Metallindustrie
 
-Nachtarbeit für
+Nachtarbeit für:
 
 - – die Bedienung von Elektroschmelzöfen, Vorwärmeöfen sowie der damit unmittelbar im Zusammenhang stehenden Anlagen;
-- – für die Bedienung von Kalt- und Warmwalzwerken sowie der damit unmittelbar im Zusammenhang stehenden Anlagen;
-- – für das Schweissen von Werkstücken, an denen die Arbeit aus technischen Gründen nicht unterbrochen werden kann;
-- – für das Bedienen von Druckguss- und Strangpressanlagen;
-- [tab] Nacht- und Sonntagsarbeit für die Bedienung von Wärmebehandlungsanlagen.
+- – die Bedienung von Kalt- und Warmwalzwerken sowie der damit unmittelbar im Zusammenhang stehenden Anlagen;
+- – das Schweissen von Werkstücken, an denen die Arbeit aus technischen Gründen nicht unterbrochen werden kann;
+- – die Bedienung von Druckguss- und Stangpressanlagen;
+- – die Oberflächenveredelungsverfahren Zinkerei und Galvanisierung.
+
+Nacht- und Sonntagsarbeit für die Bedienung von Wärmebehandlungsanlagen.
 
 ## 14. Strassenbau, Tunnelbau sowie Tiefenbohrungen
 
-Nacht- und Sonntagsarbeit, um im Auftrag von Behörden folgende Arbeiten, die nicht unter Artikel 48*a* der Verordnung 2 vom 10. Mai 2000[^53] zum Arbeitsgesetz fallen, auszuführen:
+Nacht- und Sonntagsarbeit, um im Auftrag von Behörden folgende Arbeiten, die nicht unter Artikel 48*a* der Verordnung 2 vom 10. Mai 2000[^55] zum Arbeitsgesetz fallen, auszuführen:
 
 - – Sanierungs- und Ausbauarbeiten auf stark befahrenen Strassen;
 - – Vortriebs-, Ausbau- und Sicherungsarbeiten an bestehenden und neuen Tunnels, Galerien und Stollen;
@@ -1139,15 +1156,19 @@ Nacht- und Sonntagsarbeit, um im Auftrag von Behörden folgende Arbeiten, die ni
 
 ## 15. Uhrenindustrie
 
-Teilweise Sonntagsarbeit für die Überprüfung von mechanischen und automatischen Uhrwerken, die anschliessende Reglage sowie für die Chronometer-Prüfung.
+Zeitlich eingeschränkte Sonntagsarbeit für die Überprüfung von mechanischen und automatischen Uhrwerken, die anschliessende Reglage sowie für die Chronometer-Prüfung.
 
 ## 16. Elektronikindustrie
 
-Nacht- und Sonntagsarbeit für die Produktion integrierter Schaltkreise (Mikroelektronik).
+Nacht- und Sonntagsarbeit für die Produktion integrierter Schaltkreise in allen Bereichen der Mikroelektronik.
 
 ## 17. Glasindustrie
 
 Nacht- und Sonntagsarbeit zur Verarbeitung von Rohmaterial zu Glas.
+
+## 18. Finanzabschlüsse
+
+Höchstens zwölf Einsätze in der Nacht oder am Sonntag pro Jahr für international koordinierte Monats-, Quartals- und Jahresabschlüsse.
 
 [^1]: SR 822.11
 [^2]: SR 832.20
@@ -1162,43 +1183,45 @@ Nacht- und Sonntagsarbeit zur Verarbeitung von Rohmaterial zu Glas.
 [^11]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Nov. 2020 (AS 2020 4135).
 [^12]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Nov. 2020 (AS 2020 4135).
 [^13]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Nov. 2020 (AS 2020 4135).
-[^14]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3111).
-[^15]: Fassung gemäss Ziff. I derV vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3111).
+[^14]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 100).
+[^15]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 100).
 [^16]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3111).
-[^17]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3111).
-[^18]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Nov. 2020 (AS 2020 4135).
-[^19]: Fassung gemäss Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Dez. 2008 (AS 2008 5181).
-[^20]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Nov. 2020 (AS 2020 4135).
-[^21]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Nov. 2020 (AS 2020 4135).
+[^17]: Fassung gemäss Ziff. I derV vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3111).
+[^18]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3111).
+[^19]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3111).
+[^20]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Nov. 2020 (AS 2020 4135).
+[^21]: Fassung gemäss Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Dez. 2008 (AS 2008 5181).
 [^22]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Nov. 2020 (AS 2020 4135).
-[^23]: SR 822.115
-[^24]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Nov. 2020 (AS 2020 4135).
-[^25]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Nov. 2020 (AS 2020 4135).
-[^26]: SR 832.30
-[^27]: SR 741.51
-[^28]: Aufgehoben durch Art. 22 der Jugendarbeitsschutzverordnung vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 4959).
-[^29]: Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014 (AS 2014 999).
-[^30]: Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014 (AS 2014 999).
-[^31]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^32]: SR 832.30
-[^33]: SR 822.113
-[^34]: Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014 (AS 2014 999).
-[^35]: Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014 (AS 2014 999).
+[^23]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 100).
+[^24]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. April 2022 (AS 2022 100).
+[^25]: SR 822.115
+[^26]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Nov. 2020 (AS 2020 4135).
+[^27]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Nov. 2020 (AS 2020 4135).
+[^28]: SR 832.30
+[^29]: SR 741.51
+[^30]: Aufgehoben durch Art. 22 der Jugendarbeitsschutzverordnung vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 4959).
+[^31]: Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014 (AS 2014 999).
+[^32]: Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014 (AS 2014 999).
+[^33]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^34]: SR 832.30
+[^35]: SR 822.113
 [^36]: Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014 (AS 2014 999).
-[^37]: SR 822.14
-[^38]: Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002 1347).
-[^39]: Eingefügt durch Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4809).
-[^40]: Eingefügt durch Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4809).
-[^41]: Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002 1347).
-[^42]: SR 172.010
-[^43]: Aufgehoben durch Ziff. I der V vom 6. Juli 2011, mit Wirkung seit 1. Aug. 2011 (AS 2011 3381).
-[^44]: Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^45]: Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002 1347).
-[^46]: Fassung gemäss Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3381).
-[^47]: Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
-[^48]: Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399)
+[^37]: Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014 (AS 2014 999).
+[^38]: Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014 (AS 2014 999).
+[^39]: SR 822.14
+[^40]: Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002 1347).
+[^41]: Eingefügt durch Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4809).
+[^42]: Eingefügt durch Ziff. I der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4809).
+[^43]: Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002 1347).
+[^44]: SR 172.010
+[^45]: Aufgehoben durch Ziff. I der V vom 6. Juli 2011, mit Wirkung seit 1. Aug. 2011 (AS 2011 3381).
+[^46]: Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^47]: Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002 1347).
+[^48]: Fassung gemäss Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3381).
 [^49]: Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
-[^50]: [AS 1966 86; 1969 77 Ziff. II Bst. E Ziff. 1, 368; 1972 868; 1974 1817; 1977 2367; 1978 1707; 1979 643; 1989 2483; 2000 187 Art. 22 Abs. 1 Ziff. 8]
-[^51]: Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^52]: AS 2000 1891. Dieses BG ist am 1. Sept. 2000 in Kraft getreten.
-[^53]: SR 822.112
+[^50]: Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399)
+[^51]: Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009 (AS 2009 2399).
+[^52]: [AS 1966 86; 1969 77 Ziff. II Bst. E Ziff. 1, 368; 1972 868; 1974 1817; 1977 2367; 1978 1707; 1979 643; 1989 2483; 2000 187 Art. 22 Abs. 1 Ziff. 8]
+[^53]: Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^54]: AS 2000 1891. Dieses BG ist am 1. Sept. 2000 in Kraft getreten.
+[^55]: SR 822.112
