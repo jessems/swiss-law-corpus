@@ -1,19 +1,21 @@
 ---
 jurisdiction: "AG"
 number: "495.351"
-title: "Verordnung über die Verwaltung und Benutzung der Klosterkirche Wettingen"
+title: "Verordnung über die Verwaltung und Benutzung der Klosterkirche und das kulturtouristische Angebot auf der Klosterhalbinsel Wettingen"
 lang: "de"
-version: "2005-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/495.351/versions/812/show_as_json"
+version: "2022-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/495.351/versions/3158/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/145"
 format: "lexwork"
 ---
 
 495.351
 
-Verordnung<br>über die Verwaltung und Benutzung der Klosterkirche Wettingen
+Verordnung<br>über die Verwaltung und Benutzung der Klosterkirche und das kulturtouristische Angebot auf der Klosterhalbinsel Wettingen \*
 
-Vom 19.03.1997 (Stand 01.09.2005)
+(V Klosterkirche und Klosterhalbinsel Wettingen)
+
+Vom 19.03.1997 (Stand 01.04.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -25,49 +27,104 @@ beschliesst:
 
 <sup>1</sup> Die Klosterkirche Wettingen umfasst die Mönchskirche und die Laienkirche.
 
-<sup>2</sup> Die Klosterkirche wird der Öffentlichkeit im Rahmen dieser Verordnung und der organisatorischen Anordnungen der Schulleitung der Kantonsschule Wettingen zur Besichtigung zugänglich gemacht.
+<sup>2</sup> Die Klosterkirche wird der Öffentlichkeit im Rahmen dieser Verordnung und der organisatorischen Anordnungen des Museum Aargau zur Besichtigung zugänglich gemacht. \*
 
-<sup>3</sup> Sie wird, soweit es die Anliegen des Denkmalschutzes, die besondere kirchliche, historische und gesellschaftliche Bedeutung der Bauten, der Schulbetrieb und die örtlichen, zeitlichen und personellen Verhältnisse gestatten, der Kantonsschule Wettingen, den Landeskirchen, Vereinen und anderen Organisationen für Veranstaltungen mit religiösem, kulturellem oder der Bildung dienendem Zweck je nach Bedarf ganz oder zu einem Teil zur Verfügung gestellt.
+<sup>3</sup> Sie wird, soweit es die Anliegen des Denkmalschutzes, die besondere kirchliche, historische und gesellschaftliche Bedeutung der Bauten, der Schulbetrieb und die örtlichen, zeitlichen und personellen Verhältnisse gestatten, dem Museum Aargau, der Kantonsschule Wettingen, den Landeskirchen, Vereinen und anderen Organisationen für Veranstaltungen mit religiösem, kulturellem, musealem oder der Bildung dienendem Zweck je nach Bedarf ganz oder zu einem Teil zur Verfügung gestellt. \*
 
-<sup>4</sup> Öffentlichrechtliche Vereinbarungen des Kantons mit einzelnen Kirchgemeinden über die Benutzung der Klosterkirche Wettingen und die damit verbundenen Benutzungsgebühren werden durch diese Verordnung nicht berührt.
+<sup>4</sup> Öffentlich-rechtliche Vereinbarungen des Kantons mit einzelnen Kirchgemeinden über die Benutzung der Klosterkirche Wettingen und die damit verbundenen Benutzungsgebühren werden durch diese Verordnung nicht berührt. \*
 
 ###### § 2 Zuständigkeit
 
-<sup>1</sup> Die Schulleitung der Kantonsschule Wettingen ist zuständig für die Bewilligung von Veranstaltungen in der Klosterkirche, das Inkasso der Gebühren sowie für alle organisatorische Anordnungen bei der Benutzung der Klosterkirche im Rahmen dieser Verordnung.
+<sup>1</sup> Das Museum Aargau ist zuständig für: \*
 
-<sup>2</sup> Die Schulleitung ist im Weiteren zuständig für die Zulassung fachkundiger Personen, die sie für geleitete Besichtigungen an interessierte Besucherinnen und Besucher weitervermitteln kann.
+- a) \* Die Bewilligung von Veranstaltungen in der Klosterkirche, das Inkasso der Gebühren sowie alle organisatorischen Anordnungen bei der Benutzung der Klosterkirche im Rahmen dieser Verordnung und derjenigen über die Gebühren und die Benutzung von kantonalen Gebäuden und Anlagen vom 22. März 2001[^3];
+- b) \* das operative Geschäft, die Vermittlungsarbeit und die Vermarktung des kulturtouristischen Angebots auf der Klosterhalbinsel Wettingen;
+- c) \* die Bewilligung von Veranstaltungen Dritter (in Absprache mit der Kantonsschule Wettingen) in der Westschöpfe, der Aula, im Brudersaal, in der Marienkapelle, auf dem Langbauplatz und dem Dreiröhrenbrunnenplatz, wobei in Bezug auf die Gebühren und die Benutzung der vorerwähnten Räume und Plätze die Verordnung über die Gebühren und die Benutzung von kantonalen Gebäuden und Anlagen anwendbar ist.
 
-###### § 3 Gebühren für Besichtigungen
+<sup>2</sup> … \*
 
-<sup>1</sup> Für die Besichtigung der Mönchskirche wird eine Gebühr erhoben. Sie beträgt für:
+###### § 3 \* …
+
+###### § 3a \* Einzeleintritte
+
+<sup>1</sup> Die Gebühr für einen Einzeleintritt Klosterhalbinsel Wettingen (Besichtigung Mönchskirche, Parlatorium, Auditorium und Rätseltour im Aussenbereich inklusive Audioguide) beträgt pro Person beziehungsweise Familie:
 
 - a) Erwachsene
-- b) Studierende, Personen im AHV-Alter
-- c) Gruppen ab 8 Personen
+- b) Berufslernende und Studierende (bis 26 Jahre)
+- c) Kinder (6 bis 16 Jahre)
+- d) Familienticket A (2 Erwachsene und bis 5 Kinder)
+- e) Familienticket B (1 Erwachsener und bis 5 Kinder)
 
-<sup>2</sup> Kinder und Jugendliche bis zum 18. Altersjahr, Schulklassen sowie Führungspersonen gemäss § 2 Abs. 2 haben für die Besichtigung keine Gebühr zu bezahlen.
+<sup>2</sup> Die Gebühr für einen Einzeleintritt Klosterhalbinsel Wettingen (Besichtigung Mönchskirche, Parlatorium, Auditorium und Rätseltour im Aussenbereich inklusive Audioguide) im Rahmen von gebuchten Führungen unter 10 Personen beträgt pro Person:
 
-<sup>3</sup> Allfällige zusätzliche Entschädigungen derjenigen Personen, die geleitete Besichtigungen durchführen, richten sich nach den Bestimmungen des Privatrechts.
+- a) Erwachsene
+- b) Kinder, Jugendliche, Berufslernende und Studierende (bis 26 Jahre)
+- c) Kinder (6 bis 16 Jahre)
+
+<sup>3</sup> IV-Bezügerinnen und IV-Bezüger bezahlen jeweils den Kollektiveintritt. Wenn die IV-Bezügerin oder der IV-Bezüger in Begleitung einer betreuenden Person unterwegs ist, erhält diese kostenlosen Eintritt.
+
+###### § 3b \* Kollektiveintritte
+
+<sup>1</sup> Die Gebühr für einen Kollektiveintritt Klosterhalbinsel Wettingen (Besichtigung Mönchskirche, Parlatorium, Auditorium und Rätseltour im Aussenbereich inklusive Audioguide) beträgt pro Person:
+
+- a) Erwachsene
+- b) Berufslernende und Studierende (bis 26 Jahre)
+- c) Kinder (6 bis 16 Jahre)
+
+<sup>2</sup> Die Gebühr für einen Kollektiveintritt Klosterhalbinsel Wettingen (Besichtigung Mönchskirche, Parlatorium, Auditorium und Rätseltour im Aussenbereich inklusive Audioguide) im Rahmen von gebuchten Führungen ab 10 Personen beträgt pro Person:
+
+- a) Erwachsene
+- b) Berufslernende und Studierende (bis 26 Jahre)
+- c) Kinder (6 bis 16 Jahre)
+
+<sup>3</sup> Für Gruppen ab zehn zahlenden Personen ist pro Person die Gebühr für den jeweiligen Kollektiveintritt zu entrichten. Personen, die über einen Museumspass verfügen, haben keinen Eintritt zu entrichten und sind für die Personenzahl einer Gruppe anrechenbar; ansonsten sind Personen, die keinen Eintritt zu entrichten haben, nicht anrechenbar.
+
+###### § 3c \* Eintritte; Gemeinsame Bestimmungen
+
+<sup>1</sup> An ausgewählten Tagen können keine, reduzierte oder erhöhte (bis 50 %) Eintrittsgebühren erhoben werden.
+
+<sup>2</sup> Für Schülerinnen und Schüler, Lehrpersonen sowie weitere Mitarbeitende der Kantonsschule Wettingen ist der Eintritt gratis.
+
+###### § 3d \* Gebühren für Führungen, Spezialführungen und Workshops
+
+<sup>1</sup> Die Gebühr für Führungen von Gruppen bis 25 Personen beträgt je nach Dauer des Angebots zwischen Fr. 80.– und Fr. 170.– pro Gruppe.
+
+<sup>2</sup> Die Gebühr für Spezialführungen und Workshops beträgt Fr. 130.– pro Mitarbeitenden und Stunde (minimal Fr. 130.–) zuzüglich der Kosten für die benötigte Infrastruktur und die anfallenden Materialkosten.
+
+<sup>3</sup> Bei allen Führungen, Spezialführungen und Workshops wird zusätzlich zur Gebühr gemäss den Absätzen 1 und 2 pro Person der Eintritt gemäss den §§ 3a Abs. 2 und 3b Abs. 2 erhoben. Bei Schulklassen erhalten zwei Begleitpersonen pro Klasse kostenlosen Eintritt.
+
+<sup>4</sup> Im Falle der Annullierung oder des Fernbleibens von gebuchten Führungen, Spezialführungen und Workshops wird der Bestellerin beziehungsweise dem Besteller folgende Gebühr in Rechnung gestellt:
+
+- a) weniger als 15 Tage vor dem reservierten Termin Fr. 100.–, beziehungsweise die volle Gebühr des gebuchten Angebots unter Fr. 100.– (jeweils ohne Eintrittsgebühren);
+- b) am Tag des reservierten Termins die Gebühr des gebuchten Angebots (ohne Eintrittsgebühren).
+
+<sup>5</sup> Bei Verspätung am Tag des reservierten Termins besteht kein Anspruch auf die volle Dauer der Führung, Spezialführung oder des Workshops.
 
 ###### § 4 Gebühren für Veranstaltungen
 
-<sup>1</sup> Für von der Schule veranstaltete Anlässe werden keine Gebühren erhoben.
+<sup>1</sup> Das Museum Aargau und die Kantonsschule Wettingen müssen für die von ihnen veranstalteten Anlässe keine Gebühren entrichten. \*
 
 <sup>2</sup> Für gottesdienstliche Handlungen in der Klosterkirche wird unter Vorbehalt von § 1 Abs. 4 eine Gebühr von Fr. 100.– erhoben.
 
 <sup>3</sup> Für alle übrigen Veranstaltungen in der Klosterkirche, die im Bereich der in § 1 Abs. 3 formulierten Zweckbestimmung liegen, wird eine Gebühr von Fr. 300.– erhoben.
 
-<sup>4</sup> Bei besonderen personellen oder materiellen Aufwendungen kann eine Gebühr von maximal Fr. 500.– erhoben werden.
+<sup>4</sup> Bei besonderen personellen oder materiellen Aufwendungen kann eine Gebühr bis Fr. 500.– erhoben werden. \*
+
+<sup>5</sup> Bei Annullierung von bewilligten Veranstaltungen wird der Veranstalterin beziehungsweise dem Veranstalter folgendes in Rechnung gestellt: \*
+
+- a) 60 bis 15 Tage vor dem reservierten Termin 30 % der Gebühr gemäss den Absätzen 2, 3 und 4;
+- b) weniger als 15 Tage vor dem reservierten Termin 50 % der Gebühr gemäss den Absätzen 2, 3 und 4;
+- c) bei Absage der Veranstaltung oder Fernbleiben von derselben am reservierten Termin die volle Gebühr gemäss den Absätzen 2, 3 und 4.
 
 ###### § 5 Benutzungsordnung
 
-<sup>1</sup> Veranstalterinnen und Veranstalter bzw. Besucherinnen und Besucher sind verpflichtet, bei der Ausübung des ihnen erteilten Benutzungsrechts sich so zu verhalten, dass sie andere Benutzerinnen und Benutzer nicht stören und die Klosteranlage nicht beeinträchtigen. Zusätzliche Auflagen der Schulleitung sind einzuhalten.
+<sup>1</sup> Veranstalterinnen und Veranstalter sowie Besucherinnen und Besucher sind verpflichtet, sich bei der Ausübung des ihnen erteilten Benutzungsrechts so zu verhalten, dass sie andere Benutzerinnen und Benutzer nicht stören und die Klosteranlage nicht beeinträchtigen. Zusätzliche Auflagen des Museum Aargau sind einzuhalten. \*
 
-<sup>2</sup> Die Schulleitung und die von ihr mit der Aufsicht betrauten Personen sind berechtigt, Verstösse gegen die Benutzungsordnung und die von der Schulleitung zusätzlich gemachten Auflagen mit der unverzüglichen Wegweisung Fehlbarer oder mit dem Abbruch der Veranstaltung zu ahnden. Die Rückerstattung ausgerichteter Gebühren entfällt.
+<sup>2</sup> Das Museum Aargau und die von ihm mit der Aufsicht betrauten Personen sind berechtigt, Verstösse gegen die Benutzungsordnung und die vom Museum Aargau zusätzlich gemachten Auflagen mit der unverzüglichen Wegweisung Fehlbarer oder mit dem Abbruch der Veranstaltung zu ahnden. Die Rückerstattung bezahlter Gebühren entfällt. \*
 
 ###### § 6 Verantwortlichkeiten bei Veranstaltungen
 
-<sup>1</sup> Veranstalterinnen und Veranstalter sind verantwortlich für die Einhaltung der Benutzungsordnung und der Auflagen der Schulleitung.
+<sup>1</sup> Veranstalterinnen und Veranstalter sind verantwortlich für die Einhaltung der Benutzungsordnung und der Auflagen des Museum Aargau. \*
 
 <sup>2</sup> In den Verantwortungsbereich der Veranstalterinnen und Veranstalter fallen:
 
@@ -80,9 +137,9 @@ beschliesst:
 
 ###### § 7 Rechtspflege
 
-<sup>1</sup> Gegen Verfügungen der Schulleitung über die Benutzung der Klosterkirche kann beim Departement Bildung, Kultur und Sport Beschwerde erhoben werden. \*
+<sup>1</sup> Gegen Entscheide über die Benutzung der Klosterkirche kann innert 30 Tagen seit Zustellung beim Departement Bildung, Kultur und Sport Einsprache erhoben werden. \*
 
-<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (VRPG) vom 9. Juli 1968[^3].
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^4]. \*
 
 ###### § 8 Inkrafttreten
 
@@ -110,14 +167,59 @@ Pfirter
 |---|---|---|---|---|
 | 19.03.1997 | 01.05.1997 | Erlass | Erstfassung | 1997 S. 92 |
 | 10.08.2005 | 01.09.2005 | § 7 Abs. 1 | geändert | 2005 S. 415 |
+| 12.01.2022 | 01.04.2022 | Erlasstitel | geändert | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 1 Abs. 2 | geändert | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 1 Abs. 3 | geändert | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 1 Abs. 4 | geändert | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 2 Abs. 1 | geändert | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 2 Abs. 1, lit. a) | eingefügt | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 2 Abs. 1, lit. b) | eingefügt | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 2 Abs. 1, lit. c) | eingefügt | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 2 Abs. 2 | aufgehoben | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 3 | aufgehoben | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 3a | eingefügt | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 3b | eingefügt | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 3c | eingefügt | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 3d | eingefügt | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 4 Abs. 1 | geändert | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 4 Abs. 4 | geändert | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 4 Abs. 5 | eingefügt | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 5 Abs. 1 | geändert | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 5 Abs. 2 | geändert | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 6 Abs. 1 | geändert | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 7 Abs. 1 | geändert | 2022/05-05 |
+| 12.01.2022 | 01.04.2022 | § 7 Abs. 2 | geändert | 2022/05-05 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.03.1997 | 01.05.1997 | Erstfassung | 1997 S. 92 |
+| Erlasstitel | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
+| § 1 Abs. 2 | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
+| § 1 Abs. 3 | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
+| § 1 Abs. 4 | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
+| § 2 Abs. 1 | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
+| § 2 Abs. 1, lit. a) | 12.01.2022 | 01.04.2022 | eingefügt | 2022/05-05 |
+| § 2 Abs. 1, lit. b) | 12.01.2022 | 01.04.2022 | eingefügt | 2022/05-05 |
+| § 2 Abs. 1, lit. c) | 12.01.2022 | 01.04.2022 | eingefügt | 2022/05-05 |
+| § 2 Abs. 2 | 12.01.2022 | 01.04.2022 | aufgehoben | 2022/05-05 |
+| § 3 | 12.01.2022 | 01.04.2022 | aufgehoben | 2022/05-05 |
+| § 3a | 12.01.2022 | 01.04.2022 | eingefügt | 2022/05-05 |
+| § 3b | 12.01.2022 | 01.04.2022 | eingefügt | 2022/05-05 |
+| § 3c | 12.01.2022 | 01.04.2022 | eingefügt | 2022/05-05 |
+| § 3d | 12.01.2022 | 01.04.2022 | eingefügt | 2022/05-05 |
+| § 4 Abs. 1 | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
+| § 4 Abs. 4 | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
+| § 4 Abs. 5 | 12.01.2022 | 01.04.2022 | eingefügt | 2022/05-05 |
+| § 5 Abs. 1 | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
+| § 5 Abs. 2 | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
+| § 6 Abs. 1 | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
 | § 7 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 415 |
+| § 7 Abs. 1 | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
+| § 7 Abs. 2 | 12.01.2022 | 01.04.2022 | geändert | 2022/05-05 |
 
 [^1]: SAR 153.100
 [^2]: SAR 661.110
-[^3]: Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2008, SAR 271.200
+[^3]: SAR 661.153
+[^4]: SAR 271.200
