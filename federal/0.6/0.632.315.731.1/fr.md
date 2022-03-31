@@ -4,8 +4,8 @@ sr: "0.632.315.731.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/520"
 title: "Accord agricole du 14 novembre 2011 entre la Confédération suisse et le Monténégro (avec annexes)"
 lang: "fr"
-version: "2012-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/520/20120901/fr/xml/fedlex-data-admin-ch-eli-cc-2012-520-20120901-fr-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/520/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2012-520-20220401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,36 +13,34 @@ format: "akn"
 
 RO **2012** 4417; FF **2012** 675
 
-Traduction*[^1]*
+Traduction
 
 Accord agricole<br>entre la Confédération suisse et le Monténégro
 
-Conclu à Genève le 14 novembre 2011<br>Approuvé par l’Assemblée fédérale le 7 mars 2012[^2]<br>Entré en vigueur le 1<sup>er</sup>septembre 2012
+Conclu à Genève le 14 novembre 2011<br>Approuvé par l’Assemblée fédérale le 7 mars 2012[^1]<br>Entré en vigueur le 1<sup>er</sup>septembre 2012
 
-(Etat le 1<sup>er</sup> septembre 2012)
+(Etat le 1<sup>er</sup> avril 2022)
 
 ###### Art. 1 Portée et champ d’application
 
-<sup>1.</sup> Le présent Accord concernant le commerce de produits agricoles entre la Confédération suisse (ci-après dénommée «la Suisse») et le Monténégro est conclu en complément à l’Accord de libre-échange entre les Etats de l’AELE et le Monténégro[^3] (ci-après dénommé «accord de libre-échange»), qui a été signé le 14 novembre 2011, en particulier en vertu de l’art. 7, al. 2, dudit accord.
+<sup>1.</sup> Le présent Accord concernant le commerce de produits agricoles entre la Confédération suisse (ci-après dénommée «la Suisse») et le Monténégro est conclu en complément à l’Accord de libre-échange entre les États de l’AELE et le Monténégro[^2] (ci-après dénommé «accord de libre-échange»), qui a été signé le 14 novembre 2011, en particulier en vertu de l’art. 7, al. 2, dudit accord.
 
 <sup>2.</sup>
 
 Le présent Accord s’applique aux produits agricoles suivants faisant l’objet d’un commerce entre les parties:
 
-- (a) les produits relevant des chapitres 1 à 24 du Système harmonisé de désignation et de codification des marchandises[^4] (ci-après dénommé «SH») et qui ne figurent pas dans les annexes II ou III de l’accord de libre-échange; et
+- (a) les produits relevant des chapitres 1 à 24 du Système harmonisé de désignation et de codification des marchandises[^3] (ci-après dénommé «SH») et qui ne figurent pas dans les annexes II ou III de l’accord de libre-échange; et
 - (b) les produits visés par l’annexe I de l’accord de libre-échange.
 
-<sup>3.</sup> Il s’applique par analogie à la Principauté de Liechtenstein tant que le Traité d’union douanière du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein[^5] reste en vigueur.
+<sup>3.</sup> Il s’applique par analogie à la Principauté de Liechtenstein tant que le Traité d’union douanière du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein[^4] reste en vigueur.
 
 ###### Art. 2 Concessions tarifaires
 
 La Suisse accorde des concessions tarifaires aux produits agricoles originaires du Monténégro conformément à l’annexe I. Le Monténégro accorde des concessions tarifaires aux produits agricoles originaires de Suisse conformément à l’annexe II.
 
-###### Art. 3 Règles d’origine et coopération administrative
+###### Art. 3[^5] Règles d’origine et coopération administrative
 
-<sup>1.</sup> L’art. 8 de l’accord de libre-échange s’applique *mutatis mutandis* au présent Accord, sous réserve de l’al. 2.
-
-<sup>2.</sup> Aux fins du présent Accord, l’art. 3 de l’annexe I à la convention régionale sur les règles d’origine préférentielles paneuroméditerranéennes[^6] s’applique *mutatis muta**n**dis*, sous réserve du cumul bilatéral entre les parties.
+L’annexe VIII de l’accord de libre-échange s’applique *mutatis mutandis* au présent accord.
 
 ###### Art. 4 Dialogue
 
@@ -50,11 +48,11 @@ Les parties examinent les difficultés susceptibles d’émaner de leurs échang
 
 ###### Art. 5 Libéralisation accrue des échanges
 
-Les parties s’engagent à poursuivre leurs efforts en vue d’une libéralisation accrue de leurs échanges de produits agricoles, tout en tenant compte de la structure de leurs relations commerciales dans ce domaine, de la sensibilité particulière de ces produits et du développement de leurs politiques agricoles respectives. A la demande de l’une des parties, celles-ci peuvent se consulter sur la façon d’atteindre cet objectif, y compris en améliorant l’accès au marché par la réduction ou la suppression de droits de douane sur les produits agricoles et par l’extension du champ d’application du présent Accord à d’autres produits agricoles.
+Les parties s’engagent à poursuivre leurs efforts en vue d’une libéralisation accrue de leurs échanges de produits agricoles, tout en tenant compte de la structure de leurs relations commerciales dans ce domaine, de la sensibilité particulière de ces produits et du développement de leurs politiques agricoles respectives. À la demande de l’une des parties, celles-ci peuvent se consulter sur la façon d’atteindre cet objectif, y compris en améliorant l’accès au marché par la réduction ou la suppression de droits de douane sur les produits agricoles et par l’extension du champ d’application du présent Accord à d’autres produits agricoles.
 
 ###### Art. 6 Accord de l’OMC sur l’agriculture
 
-Les parties confirment leurs droits et leurs obligations au titre de l’accord de l’OMC sur l’agriculture[^7].
+Les parties confirment leurs droits et leurs obligations au titre de l’accord de l’OMC sur l’agriculture[^6].
 
 ###### Art. 7 Dispositions de l’accord de libre-échange
 
@@ -70,9 +68,8 @@ Les dispositions concernant l’application territoriale (art. 4), les gouvernem
 
 Fait à Genève, le 14 novembre 2011, en deux exemplaires originaux.
 
-| Pour la <br>Confédération suisse: | Pour le <br>Monténégro: |
+| Pour la <br>Confédération suisse: Johann N. Schneider-Ammann | Pour le <br>Monténégro: Martin Perez Monteverde |
 |---|---|
-| Johann N. Schneider-Ammann | Martin Perez Monteverde |
 
 Annexe I
 
@@ -731,7 +728,7 @@ Annexe I
 |  | – – autres: |  |  |  |  |
 |  | – – – fruits à noyau, autres, entiers: |  |  |  |  |
 | 0813.4089 | – – – – autres | 0.00 |  |  |  |
-| 0814 | Ecorces d’agrumes ou de melons<br>(y compris de pastèques), fraîches, congelées, présentées dans l’eau salée, soufrée ou additionnée d’autres substances servant à assurer provisoirement leur conservation ou bien séchées |  |  |  |  |
+| 0814 | Écorces d’agrumes ou de melons<br>(y compris de pastèques), fraîches, congelées, présentées dans l’eau salée, soufrée ou additionnée d’autres substances servant à assurer provisoirement leur conservation ou bien séchées |  |  |  |  |
 | 0814.0000 | Écorces d’agrumes ou de melons<br>(y compris de pastèques), fraîches, congelées, présentées dans l’eau salée, soufrée ou additionnée d’autres substances servant à assurer provisoirement leur conservation ou bien séchées | 0.00 |  |  |  |
 | 09 | Café, thé, maté et épices |  |  |  |  |
 | 0904 | Poivre (du genre Piper); piments du genre Capsicum ou du genre Pimenta, séchés ou broyés ou pulvérisés |  |  |  |  |
@@ -1525,7 +1522,7 @@ Annexe II
 | 0406 90 18 | – – – Fromage friburgeois, Vacherin<br> Mont d’Or and Tête de Moine |  | 30+0,30 €/kg | 10 |
 | 0406 90 19 | – – – Glarus herb cheese (known as <br> Schabziger) made from skimmed milk<br> and mixed with finely ground herbs |  | 30+0,30 €/kg | 10 |
 | 0406 90 21 | – – – Cheddar |  | 30+0,30 €/kg | 50 % MFN |
-| 0406 90 23 | – – – Edam |  | 30+0,30 €/kg | 50 % MFN |
+| 0406 90 23 | – – – Édam |  | 30+0,30 €/kg | 50 % MFN |
 | 0406 90 25 | – – – Tilsit |  | 30+0,30 €/kg | 10 |
 | 0406 90 27 | – – – Butterkäse |  | 30+0,30 €/kg | 10 |
 | 0406 90 29 | – – – Kashkaval |  | 30+0,30 €/kg | 50 % MFN |
@@ -1762,13 +1759,12 @@ Annexe III
 
 # Arrangement transitoire
 
-Attendu que l’art. 6 du présent Accord se réfère à l’accord de l’OMC sur l’agriculture[^8] sans l’intégrer, les parties conviennent, jusqu’à ce que le Monténégro devienne un membre à part entière de l’OMC, que l’accord de l’OMC sur l’agriculture est intégré au présent Accord, et qu’il s’applique *mutatis mutandis* entre les parties.
+Attendu que l’art. 6 du présent Accord se réfère à l’accord de l’OMC sur l’agriculture[^7] sans l’intégrer, les parties conviennent, jusqu’à ce que le Monténégro devienne un membre à part entière de l’OMC, que l’accord de l’OMC sur l’agriculture est intégré au présent Accord, et qu’il s’applique *mutatis mutandis* entre les parties.
 
-[^1]: Traduction du texte original anglais.
-[^2]: Art. 1, al. 1, lett. b, de l’AF du 7 mars 2012 (RO 2012 4389)
-[^3]: RS 0.632.315.731
-[^4]: RS 0.632.11
-[^5]: RS 0.631.112.514
-[^6]: RS 0.946.31
+[^1]: Art. 1, al. 1, let. b, de l’AF du 7 mars 2012 (RO 2012 4389)
+[^2]: RS 0.632.315.731
+[^3]: RS 0.632.11
+[^4]: RS 0.631.112.514
+[^5]: Nouvelle teneur selon l’annexe de l’Am. du 14 juil. 2021, approuvé par l’Ass. féd. le 19 mars 2021, en vigueur depuis le 1er avr. 2022 (RO 2022 251; 2021 644 art. 1, al. 2, let. e, ch. 3; FF 2021 344).
+[^6]: RS 0.632.20, annexe 1A.3
 [^7]: RS 0.632.20, annexe 1A.3
-[^8]: RS 0.632.20, annexe 1A.3
