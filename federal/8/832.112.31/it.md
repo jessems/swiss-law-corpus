@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2022-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20220201/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20220201-it-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20220401/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20220401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulle prestazioni dell’assicurazione obbligatoria<br>dell
 
 (Ordinanza sulle prestazioni, OPre)**[^1]**
 
-del 29 settembre 1995 (Stato 1° febbraio 2022) (Stato 1° febbraio 2022)
+del 29 settembre 1995 (Stato 1° aprile 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -102,8 +102,7 @@ Affinché dopo 40 sedute la cura continui ad essere rimunerata, il medico curant
 
 L’assicurazione assume i costi delle seguenti prestazioni prescritte dai chiropratici autorizzati ai sensi dell’articolo 44 OAMal o dalle organizzazioni di chiropratica autorizzate ai sensi dell’articolo 44*a* OAMal:[^16]
 
-- a.[^17] analisi:
-- le analisi sono designate separatamente nell’elenco delle analisi giusta l’articolo 62 capoverso 1 lettera b OAMal;
+- a.[^17] analisi: <br> le analisi sono designate separatamente nell’elenco delle analisi giusta l’articolo 62 capoverso 1 lettera b OAMal;
 - b.[^18] medicamenti:<br>
   specialità farmaceutiche dei seguenti gruppi terapeutici dell’elenco delle specialità:[^19]
   - 1. 01.01.10 (Analgesici antipiretici), 01.12 (Miotonolitici: somministrati solo per via orale),
@@ -516,11 +515,8 @@ L’assicurazione assume i costi delle seguenti misure di profilassi di malattie
 |---|---|
 | a. Profilassi alla vitamina K | Per i neonati (3 dosi). |
 | b. Profilassi del rachitismo mediante vitamina D | Durante il primo anno. |
-
-| Misura | Condizione |
-|---|---|
 | c.[^109] Profilassi post-esposizione ad HIV | Secondo le raccomandazioni dell’UFSP del 24 novembre 2014 (Bollettino dell’UFSP n. 48, 2014)[^110]. Se effettuato per motivi professionali, i costi non sono assunti dall’assicurazione. |
-| d[^111] Immunizzazione passiva post-esposizione | Secondo le raccomandazioni dell’UFSP e della CFV (direttive e raccomandazioni «immunizzazione passiva post-esposizione» dell’ottobre 2004)[^112]. Se effettuato per motivi professionali, i costi non sono assunti dall’assicurazione. |
+| d.[^111] Immunizzazione passiva post-esposizione | Secondo le raccomandazioni dell’UFSP e della CFV (direttive e raccomandazioni «immunizzazione passiva post-esposizione» dell’ottobre 2004)[^112]. Se effettuato per motivi professionali, i costi non sono assunti dall’assicurazione. |
 | e.[^113] Mastectomia e/o annessectomia profilattica | Per le portatrici di mutazioni o delezioni del gene BRCA1 o BRCA2. |
 | f.[^114] Vaccinazione passiva con Epatite B-Immunglobuline | Per i neonati di madri HBsAg-positive. |
 
@@ -1202,7 +1198,7 @@ Il supplemento per imballaggio per medicamenti soggetti a prescrizione medica am
 
 ###### Art. 39[^247]
 
-## Capitolo 2: …
+## Capitolo 2: ...
 
 ###### Art. 40[^248]
 
@@ -1673,6 +1669,6 @@ Allegato 4
 [^290]: In vigore il 1° lug. 2022 (RU 2021 440).
 [^291]: Non pubblicato nella RU (art. 1). La modifica può essere consultata all ’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Prestazioni mediche > Allegato 1 dell ’OPre
 [^292]: Non pubblicato nella RU (art. 3c). La modifica può essere consultata all ’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Prestazioni mediche > Allegato 1a dell OPre.
-[^293]: Non pubblicato nella RU (art. 20a). La modifica può essere consultata all ’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco dei mezzi e degli apparecchi (EMAp).
+[^293]: Non pubblicato nella RU (art. 20a). La mod. può essere consultata all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco dei mezzi e degli apparecchi (EMAp).
 [^294]: Non pubblicato nella RU (art. 28). La mod. può essere consultata all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco dei mezzi e degli apparecchi (EMAp).
 [^295]: Lʼelenco può essere consultata all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Medicamenti > Elenco dei medicamenti con tariffa (EMT)
