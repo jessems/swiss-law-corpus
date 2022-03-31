@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "455.11"
 title: "Verordnung über die Wasserversorgung sowie die Nutzung und den Schutz des Grundwassers"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/192383/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/252742/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2420"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Verordnung
 über die Wasserversorgung sowie die Nutzung und den
 Schutz des Grundwassers
-Vom 13. Januar 1998 (Stand 1. Januar 2016)
-
+Vom 13. Januar 1998 (Stand 1. April 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Kantonsverfassung vom 17. Mai 19841) und
 § 2 Abs. 4 und 5 des Wasserversorgungsgesetzes vom 3. April 19672),
@@ -94,6 +93,21 @@ nachhaltige Anreize zur rationellen Verwendung von Wasser ergeben.
 3
 Die Gemeinden ermöglichen die Verwendung von Meteorwasser, soweit auf
 Trinkwasserqualität verzichtet werden kann.
+§ 6a *
+Wasserversorgung in Mangellagen
+1
+Die Gemeinden oder die für die Gemeinden zuständigen öffentlichen oder privaten Wasserversorgungen planen die Massnahmen gemäss der Bundesverordnung vom 19. August 2020 über die Sicherstellung der Trinkwasserversorgung in schweren Mangellagen (VTM)3) und treffen die notwendigen baulichen,
+betrieblichen und organisatorischen Massnahmen.
+
+3) SR 531.32
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0002
+
+3
+
+455.11
 
 2 Wasserversorgung
 2.1 Aufgaben des Kantons
@@ -107,26 +121,17 @@ eine Generelle Wasserversorgungsplanung.
 Sie ist Grundlage der regionalen Wasserbeschaffung.
 3
 Kantonale Projekte und Anlagen werden in der Generellen Wasserversorgungsplanung als solche bezeichnet.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0002
-
-3
-
-455.11
-
 § 8
 
 Überbindung der Selbstkosten von kantonalen Wassergewinnungsanlagen
 1
 Die Selbstkosten von kantonalen Anlagen für die regionale Wasserbeschaffung nach § 2 Abs. 2 Bst. c des Wasserversorgungsgesetzes vom
-3. April 19671) sind von den nutzniessenden Gemeinden, Wasserversorgungen
+3. April 19674) sind von den nutzniessenden Gemeinden, Wasserversorgungen
 und Privaten zu tragen.
 2
 Der Regierungsrat legt den Kreis der Nutzniessenden, die von diesen zu tragenden Kosten und die Bezugsrechte (Kontingente) in einem Nutzungsperimeter fest.
 3
-Ausserordentliche Beitragsleistungen gemäss § 34 Abs. 3 des Grundwassergesetzes vom 3. April 19672) werden von den der Selbstkostenberechnung zugrunde liegenden Investitionskosten abgezogen.
+Ausserordentliche Beitragsleistungen gemäss § 34 Abs. 3 des Grundwassergesetzes vom 3. April 19675) werden von den der Selbstkostenberechnung zugrunde liegenden Investitionskosten abgezogen.
 4
 Die Kostenanteile der einzelnen Nutzniessenden werden entsprechend dem
 eingeräumten Vorteil (Grundpreis) und der bezogenen Wassermenge (Arbeitspreis) berechnet.
@@ -140,9 +145,22 @@ Der Regierungsrat legt den Kreis der Nutzniessenden und die von diesen zu
 entrichtenden Kostenanteile in einem Nutzungsperimeter fest.
 3
 Die Kostenanteile der einzelnen Nutzniessenden ermitteln sich aus der geförderten Wassermenge. Dabei wird der für die einzelnen Nutzniessenden unterschiedliche Wirkungsgrad der Grundwasseranreicherung durch einen abgestuften prozentualen Zuschlag zum Fördermengen-Grundpreis berücksichtigt.
+
+4) SGS 455
+5) SGS 454
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0002
+
 4
+
+455.11
+
 Im Nutzungsperimeter werden zusätzlich diejenigen Nutzniessenden bezeichnet, die aus der Grundwasseranreicherung einen besonderen Vorteil ziehen
 und deshalb einen ausserordentlichen Beitrag zu leisten haben.
+4
+
 § 10
 Berechnung der Selbstkosten von kantonalen Anlagen
 1
@@ -159,24 +177,11 @@ gilt die durchschnittliche Verzinsung der Staatsschuld),
 e.
 Amortisation der Anlagen nach betriebswirtschaftlichen Grundsätzen,
 allfällige Rückstellungen,
-1) SGS 455
-2) SGS 454
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0002
-
-4
-
-455.11
-
 f.
-
 Verwaltungskostenanteil.
+2
 Als Grundlage für die Anlastung der Selbstkosten gelten die jährlichen
 Betriebsrechnun-gen der einzelnen Anlagen.
-2
-
 2.2 Aufgaben der Gemeinden
 § 11
 Sicherstellung der Wasserversorgung in den Gemeinden
@@ -187,8 +192,7 @@ Die Gemeinden errichten und betreiben die für die Wasserversorgung erforderlich
 dass die Grundeigentümer und Grundeigentümerinnen ihrerseits dem Stand
 der Technik entsprechende Anlagen, Ausrüstungen und Messeinrichtungen installieren.
 3
-Die Gemeinden planen die Massnahmen gemäss der Verordnung des Bundesrates vom 20. November 1991 über die Sicherstellung der Trinkwasserversorgung in Notlagen und treffen die notwendigen baulichen, betrieblichen und
-organisatorischen Massnahmen.
+…*
 § 12
 Jährliche Wasserbezugsgebühr und Grundgebühr
 1
@@ -196,6 +200,15 @@ Die Gemeinden übertragen die Kosten der öffentlichen Wasserversorgung
 auf die Wasserbezüger und Wasserbezügerinnen in Form einer jährlichen Gebühr. Diese bemisst sich nach der bezogenen Wassermenge.
 2
 Für die Finanzierung von Fixkosten können die Gemeinden zudem eine jährliche Grundgebühr erheben.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0002
+
+5
+
+455.11
+
 § 13
 Vorteilsbeiträge
 1
@@ -206,15 +219,6 @@ Liegenschaften an die öffentliche Wasserversorgung auch in Form von Vorteilsbei
 Grundlage
 1
 Grundlage für die regionale Wasserbeschaffung ist die Generelle Wasserversorgungsplanung des Kantons Basel-Landschaft.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0002
-
-5
-
-455.11
-
 § 15
 Organisation
 1
@@ -250,12 +254,6 @@ nur mit Zustimmung des Regierungsrates aufgelöst werden.
 Koordination und Aufsicht
 1
 Die Bau- und Umweltschutzdirektion ist für die Koordination der Genehmigungsverfahren mit der Volkswirtschafts- und Sanitätsdirektion verantwortlich.
-2
-Für die Aufsicht gelten sinngemäss die §§ 166–171 des Gemeindegesetzes
-vom 28. Mai 19701).
-
-1) SGS 180
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0002
@@ -263,6 +261,10 @@ GS 33.0002
 6
 
 455.11
+
+Für die Aufsicht gelten sinngemäss die §§ 166–171 des Gemeindegesetzes
+vom 28. Mai 19706).
+2
 
 3 Nutzung und Schutz des Grundwassers (inkl. Quellen)
 3.1 Grundlagenbeschaffung
@@ -302,10 +304,8 @@ Gebietsbeschränkung für Erdsondenanlagen zur Wärmegewinnung *
 Erdsondenanlagen zur Wärmegewinnung sind in den Grundwasserschutzzonen nicht gestattet. *
 2
 In den Gewässerschutzbereichen AU und AO können solche Erdsondenanlagen bewilligt werden, wenn dadurch die für die Trinkwasserversorgung nutzbaren Grundwasservorkommen nicht gefährdet werden. *
-3
-Die Bewilligungsbehörde kann von Gesuchstellenden ein hydrogeologisches
-Gutachten verlangen, das die Auswirkungen der zur Bewilligung beantragten
-Erdsondenanlage auf das zu Trinkwasserzwecken nutzbare Grundwasservorkommen aufgezeigt. *
+
+6) SGS 180
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -314,6 +314,11 @@ GS 33.0002
 7
 
 455.11
+
+Die Bewilligungsbehörde kann von Gesuchstellenden ein hydrogeologisches
+Gutachten verlangen, das die Auswirkungen der zur Bewilligung beantragten
+Erdsondenanlage auf das zu Trinkwasserzwecken nutzbare Grundwasservorkommen aufgezeigt. *
+3
 
 § 21
 Unerlaubte Eingriffe
@@ -340,7 +345,7 @@ Der Kanton kann gegen angemessene Vergütung Bohrungen übernehmen,
 falls deren Erhaltung im öffentlichen Interesse liegt. Er vergütet höchstens die
 Differenz zwischen dem Rücknahmewert des Materials und den Demontagekosten der übernommenen Einrichtung.
 3
-Wird später aufgrund der Sondierungen eine Konzession erteilt, kann der Re gierungsrat bestimmen, dass Einrichtungen vorangegangener Sondierungen
+Wird später aufgrund der Sondierungen eine Konzession erteilt, kann der Regierungsrat bestimmen, dass Einrichtungen vorangegangener Sondierungen
 zulasten des Konzessionsinhabers erhalten bleiben.
 3.3 Konzession
 § 24
@@ -352,10 +357,6 @@ oder betreibt, braucht dazu eine Konzession des Regierungsrates.
 Konzessionsgesuche sind der Bau- und Umweltschutzdirektion einzureichen.
 3
 Für Trinkwassernutzungen wird die Konzession nur erteilt, wenn die Schutzzonen rechtsgültig ausgeschieden sind.
-§ 25
-Dokumentation
-1
-Der Inhaber bzw. die Inhaberin muss nach Inbetriebnahme der Nutzungsanlage der Bau- und Umweltschutzdirektion die gesamte Dokumentation unentgeltlich zur Verfügung stellen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -365,6 +366,10 @@ GS 33.0002
 
 455.11
 
+§ 25
+Dokumentation
+1
+Der Inhaber bzw. die Inhaberin muss nach Inbetriebnahme der Nutzungsanlage der Bau- und Umweltschutzdirektion die gesamte Dokumentation unentgeltlich zur Verfügung stellen.
 § 26
 Verweigerung von Konzessionen
 1
@@ -398,12 +403,6 @@ Tiefbauten, fest.
 Abwasseranlagen
 1
 Abwasseranlagen (Kläranlagen, Kanäle) müssen den Dichtigkeitsanforderungen entsprechend dem Stand der Technik genügen und periodisch auf Dichtigkeit geprüft werden.
-§ 31
-Verkehrsflächen
-1
-Verkehrsflächen, die einen häufigen Verkehr von Fahrzeugen zum Transport
-von wassergefährdenden Stoffen aufweisen, sind gemäss den Richtlinien des
-Bundes betreffend Gewässerschutzmassnahmen beim Strassenbau zu sichern.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -413,6 +412,12 @@ GS 33.0002
 
 455.11
 
+§ 31
+Verkehrsflächen
+1
+Verkehrsflächen, die einen häufigen Verkehr von Fahrzeugen zum Transport
+von wassergefährdenden Stoffen aufweisen, sind gemäss den Richtlinien des
+Bundes betreffend Gewässerschutzmassnahmen beim Strassenbau zu sichern.
 3.4.2 Schutz von öffentlichen Grundwasserfassungen und Quellen
 § 32
 
@@ -453,11 +458,6 @@ Die Inhaber und Inhaberinnen von Fassungen müssen dafür sorgen, dass die
 Schutzzonen abgegrenzt und Nutzungsbeschränkungen bzw. Schutzmassnahmen festgelegt werden.
 2
 Sie müssen entweder das Grundeigentum oder ein selbständiges und dauerndes Baurecht oder ein Quellenrecht inne haben.
-3
-Sie haben mit einem hydrogeologischen Gutachten nachzuweisen, dass die
-Schutzzonen das Wasser ausreichend vor Verunreinigungen schützen. Sie tragen die Kosten für diese Abklärungen und leisten die Entschädigungen, die
-sich aus allfälligen Nutzungsbeschränkungen ergeben.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0002
@@ -465,6 +465,11 @@ GS 33.0002
 10
 
 455.11
+
+Sie haben mit einem hydrogeologischen Gutachten nachzuweisen, dass die
+Schutzzonen das Wasser ausreichend vor Verunreinigungen schützen. Sie tragen die Kosten für diese Abklärungen und leisten die Entschädigungen, die
+sich aus allfälligen Nutzungsbeschränkungen ergeben.
+3
 
 3.4.3 Schutz von privaten Trinkwasserfassungen
 § 35
@@ -511,51 +516,45 @@ Zusätzliche Kosten
 1
 Auslagen für Gutachten, Expertisen etc. werden gesondert berechnet, jedoch
 zusammen mit der Gebühr erhoben.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0002
 
+11
+
 455.11
 
-11
 5 Schlussbestimmungen
-
 § 39
 Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-Regierungsratsverordnung vom 17. Februar 1977 1) über die Delegation
+Regierungsratsverordnung vom 17. Februar 19777) über die Delegation
 der regionalen Wasserbeschaffung;
 b.
-Verordnung vom 5. Juli 1977 2) über die Gebühren für die Nutzung der
+Verordnung vom 5. Juli 19778) über die Gebühren für die Nutzung der
 Gewässer;
 c.
-Regierungsratsverordnung vom 28. August 1979 3) über den Schutz von
+Regierungsratsverordnung vom 28. August 1979 9) über den Schutz von
 Grundwasser und Quellen;
 d.
-Regierungsratsverordnung vom 18. November 1980 4) über die Bewilligungsgebühren für die Ausfuhr von Quell- und Grundwasser über die
+Regierungsratsverordnung vom 18. November 198010) über die Bewilligungsgebühren für die Ausfuhr von Quell- und Grundwasser über die
 Kantonsgrenze hinaus;
 e.
-Verordnung vom 9. Juni 19935) über die Bewilligungsgebühren für Grundwasserkonzessionen, Sondierungen und Wärmenutzungen aus Wasser
-und Boden.
+Verordnung vom 9. Juni 199311) über die Bewilligungsgebühren für
+Grund-wasserkonzessionen, Sondierungen und Wärmenutzungen aus
+Wasser und Boden.
 § 40
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Februar 1998 in Kraft.
 
-1)
-2)
-3)
-4)
-5)
-
-GS 26.302, SGS 455.11
-GS 26.478, SGS 451.11
-GS 27.153, SGS 781.21
-GS 27.594, SGS 455.12
-GS 31.280, SGS 454.31
+7) GS 26.302, SGS 455.11
+8) GS 26.478, SGS 451.11
+9) GS 27.153, SGS 781.21
+10) GS 27.594, SGS 455.12
+11) GS 31.280, SGS 454.31
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -565,8 +564,8 @@ GS 33.0002
 
 12
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -626,6 +625,26 @@ geändert
 
 GS 2015.091
 
+15.02.2022
+
+01.04.2022
+
+§ 6a
+
+eingefügt
+
+GS 2022.028
+
+15.02.2022
+
+01.04.2022
+
+§ 11 Abs. 3
+
+aufgehoben
+
+GS 2022.028
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0002
@@ -634,10 +653,10 @@ GS 33.0002
 
 13
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -654,6 +673,26 @@ Erlass
 Erstfassung
 
 GS 33.0002
+
+§ 6a
+
+15.02.2022
+
+01.04.2022
+
+eingefügt
+
+GS 2022.028
+
+§ 11 Abs. 3
+
+15.02.2022
+
+01.04.2022
+
+aufgehoben
+
+GS 2022.028
 
 § 20
 
