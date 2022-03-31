@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.310"
 title: "Personalverordnung"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207295/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/215157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/824"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Personalverordnung *
 (PeV)
-vom 30. November 1998 (Stand 1. Juli 2021)
+vom 30. November 1998 (Stand 1. April 2022)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 29 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
 1872, *
@@ -77,12 +77,26 @@ Departementen, Kommissionen oder anderen Verwaltungseinheiten übertragen.
 
 …*
 
+Unter den Begriff des Departements gemäss dieser Verordnung und den
+darauf beruhenden Ausführungserlassen fällt auch die vom Ratschreiber geleitete Ratskanzlei. *
+4
+
 Art. 4 *
 
 Personalamt
 
-Das Personalamt ist gegenüber der Standeskommission, den Departementen und den Mitarbeitenden die Dienstleistungsstelle in sämtlichen Personalangelegenheiten.
+Das Personalamt ist die Fachstelle für Personalfragen der kantonalen Verwaltung. *
 1
+
+Es unterstützt die Standeskommission in Fragen der Personalpolitik und
+der Personalentwicklung. *
+2
+
+Es unterstützt die Departemente, vorgesetzten Personen und Mitarbeitenden in ihren Personalbelangen. *
+3
+
+Die Standeskommission legt die Aufgaben und Zuständigkeiten des Personalamts fest. *
+4
 
 Art. 5
 
@@ -106,8 +120,13 @@ Leistungsbeurteilung der Mitarbeitenden und gibt ihnen Gelegenheit, ihre
 Anliegen vorzubringen.
 2
 
+2
+
+Kanton Appenzell Innerrhoden
 Art. 7 *
 1
+
+172.310
 
 Aus- und Weiterbildung
 
@@ -117,12 +136,7 @@ Der Arbeitgeber fördert die Aus- und Weiterbildung der Mitarbeitenden.
 Einzelne Massnahmen können als obligatorisch erklärt werden.
 2
 
-2
-
-Kanton Appenzell Innerrhoden
 Art. 7a *
-
-172.310
 
 Datenweitergabe
 
@@ -134,8 +148,9 @@ Art. 7b *
 
 Vertrauensärztliche Untersuchung
 
-Die Mitarbeitenden können in begründeten Fällen verpflichtet werden, sich
-einer vertrauensärztlichen Untersuchung zu unterziehen.
+Die Mitarbeitenden können vom für die Anstellung zuständigen Organ in
+begründeten Fällen verpflichtet werden, sich einer ärztlichen Untersuchung
+zu unterziehen. *
 1
 
 II. Die Anstellung
@@ -143,54 +158,55 @@ Art. 8 *
 
 Ausschreibung
 
-Zu besetzende Stellen sind öffentlich auszuschreiben. In begründeten Ausnahmefällen, insbesondere bei internen Umbesetzungen, kann die Standeskommission davon absehen.
+Zu besetzende Stellen sind öffentlich auszuschreiben. In begründeten Ausnahmefällen, insbesondere bei internen Umbesetzungen, kann das für die
+Anstellung zuständige Organ davon absehen. *
 1
 
 Art. 9
 
 Wohnsitznahme
 
-Die Standeskommission kann, wenn die Tätigkeit es erfordert, die Mitarbeitenden zur Wohnsitznahme im Kanton verpflichten. *
+Das für die Anstellung zuständige Organ kann, wenn die Tätigkeit es erfordert, die Mitarbeitenden zur Wohnsitznahme im Kanton verpflichten. *
 1
 
 2
 
-Sie kann die Wohnsitzpflicht vertraglich vereinbaren.
+Es kann die Wohnsitzpflicht vertraglich vereinbaren. *
 
 Art. 9a *
 
 Gesundheitsprüfung
 
-Die Standeskommission kann, wenn es die Tätigkeit erfordert, vor der Anstellung eine Gesundheitsprüfung durch einen Vertrauensarzt verlangen.
+Das für die Anstellung zuständige Organ kann, wenn es die Tätigkeit erfordert, vor der Anstellung eine Gesundheitsprüfung durch einen Vertrauensarzt verlangen. *
 1
 
+3
+
+172.310
 Art. 10
 1
+
+Anstellungsform
 
 Die Anstellung erfolgt mit einem schriftlichen Vertrag.
 
 Art. 11
 1
 
-Anstellungsform
+Kanton Appenzell Innerrhoden
 
 Probezeit
 
 Die ersten drei Monate einer Anstellung gelten als Probezeit.
-
-3
-
-172.310
-
-Kanton Appenzell Innerrhoden
 
 III. Die Rechte der Mitarbeitenden *
 Art. 12 *
 
 Ferien
 
-Den Mitarbeitenden stehen in jedem Kalenderjahr 25 bezahlte Ferientage,
-jenen ab dem vollendeten 50. Altersjahr 30 Ferientage zur Verfügung.
+Den Mitarbeitenden stehen in jedem Kalenderjahr 25 bezahlte Ferientage
+zur Verfügung und ab dem Jahr, in dem das 50. Altersjahr vollendet wird,
+30 Ferientage. *
 1
 
 Für ein unvollendetes Kalenderjahr sind Ferien entsprechend der Dauer
@@ -228,6 +244,12 @@ Urlaub gewährt.
 Die Standeskommission regelt das Nähere und kann weitere Urlaubsgründe festlegen.
 2
 
+4
+
+Kanton Appenzell Innerrhoden
+
+172.310
+
 Die Nachmittage des 24. und 31. Dezember gelten als bezahlte Halbtage,
 sofern sie auf einen Werktag fallen.
 3
@@ -236,21 +258,15 @@ Art. 15 *
 
 Unbezahlter Urlaub
 
-Zuständig für die Gewährung und Regelung von unbezahltem Urlaub ist
-die Standeskommission.
+Zuständig für die Regelung von unbezahltem Urlaub ist die Standeskommission. *
 1
 
 2
 
-4
-
 Es besteht kein Anspruch auf unbezahlten Urlaub.
 
-Kanton Appenzell Innerrhoden
 Art. 16 *
 1
-
-172.310
 
 Arbeitszeugnis
 
@@ -289,6 +305,12 @@ Verhaltensregeln
 Die Mitarbeitenden sind zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet. Die Schweigepflicht bleibt nach der Auflösung des Anstellungsverhältnisses bestehen.
 1
 
+5
+
+172.310
+
+Kanton Appenzell Innerrhoden
+
 Mitarbeitende dürfen weder für eine amtliche Tätigkeit noch in ihrer amtlichen Tätigkeit für sich oder für andere Geld, geldwerte Leistungen, Geschenke oder sonstige Vorteile fordern oder annehmen.
 2
 
@@ -296,12 +318,8 @@ Die Standeskommission regelt das Nähere, insbesondere den Umgang mit
 Höflichkeitsgeschenken.
 3
 
-5
-
-172.310
 Art. 20 *
 
-Kanton Appenzell Innerrhoden
 Sorgfalt und Interessenwahrung
 
 Die Mitarbeitenden haben die ihnen übertragene Arbeit sorgfältig auszuführen und die Interessen des Arbeitgebers inner- und ausserhalb des Dienstes
@@ -331,9 +349,9 @@ Art. 22 *
 
 Änderung des Aufgabenkreises
 
-Im Bedarfsfall kann den Mitarbeitenden auch eine andere ihrer Ausbildung
-und Eignung entsprechende Tätigkeit zugewiesen werden, welche nicht zum
-Aufgabenbereich der Stelle gehört, für die sie angestellt wurden.
+Im Bedarfsfall kann das für die Anstellung zuständige Organ den Mitarbeitenden eine andere ihrer Ausbildung und Eignung entsprechende Tätigkeit
+zuweisen, welche nicht zum Aufgabenbereich der Stelle gehört, für die sie
+angestellt wurden. *
 1
 
 Art. 23 *
@@ -344,10 +362,16 @@ Die Ausübung von Nebenbeschäftigungen oder die Übernahme öffentlicher
 Ämter ist zulässig, wenn sie die dienstliche Aufgabenerfüllung nicht beeinträchtigt, mit dem Anstellungsverhältnis vereinbar ist und keine Interessenkollisionen zur Folge hat.
 1
 
-Eine Nebenbeschäftigung oder die Ausübung eines öffentlichen Amtes
-kann eingeschränkt oder untersagt werden, wenn die Anstellung beim
-Kanton deswegen beeinträchtigt wird.
+Eine Nebenbeschäftigung oder die Ausübung eines öffentlichen Amts kann
+vom für die Anstellung zuständigen Organ eingeschränkt oder untersagt
+werden, wenn die Anstellung beim Kanton deswegen beeinträchtigt wird. *
 2
+
+6
+
+Kanton Appenzell Innerrhoden
+
+172.310
 
 Bevor ein öffentliches Amt übernommen oder eine Nebenbeschäftigung
 aufgenommen wird, ist der Departementsvorsteher zu informieren.
@@ -355,18 +379,15 @@ aufgenommen wird, ist der Departementsvorsteher zu informieren.
 
 4
 
-6
-
 Vorbehalten bleiben Ämter mit Amtszwang.
 
-Kanton Appenzell Innerrhoden
 Art. 24 *
-
-172.310
 
 Bewilligung
 
-Wird für eine Nebenbeschäftigung oder ein öffentliches Amt Arbeitszeit beansprucht, ist eine Bewilligung der Standeskommission erforderlich. Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden.
+Wird für eine Nebenbeschäftigung oder ein öffentliches Amt Arbeitszeit beansprucht, ist eine Bewilligung des für die Anstellung zuständigen Organs
+erforderlich. Die Bewilligung kann mit Bedingungen und Auflagen verbunden
+werden. *
 1
 
 Ämter mit Amtszwang unterstehen nicht der Bewilligungspflicht. Beeinträchtigt aber die Amtsausübung die Anstellung beim Kanton, kann letztere
@@ -402,14 +423,14 @@ Aufgabe rechtlich belangt werden, bietet das Personalamt eine Erstberatung
 an.
 1
 
-Sofern erforderlich, bietet die Standeskommission Rechtsschutz, in der Regel durch Beizug einer juristischen Fachperson aus der Verwaltung.
-2
-
 7
 
 172.310
 
 Kanton Appenzell Innerrhoden
+
+Sofern erforderlich, bietet die Standeskommission Rechtsschutz, in der Regel durch Beizug einer juristischen Fachperson aus der Verwaltung.
+2
 
 V. Lohn
 Art. 27 *
@@ -465,6 +486,9 @@ ab dem 11. Dienstjahr:
 ab dem 15. Dienstjahr:
 ab dem 20. Dienstjahr:
 
+jeweils innert 12 aufeinanderfolgender Monate.
+8
+
 4 Wochen,
 8 Wochen,
 12 Wochen,
@@ -472,15 +496,12 @@ ab dem 20. Dienstjahr:
 20 Wochen,
 24 Wochen,
 
-jeweils innert 12 aufeinanderfolgender Monate.
-Ist die Krankheit oder der Unfall auf grobes Selbstverschulden zurückzuführen, kann die Standeskommission die Lohnfortzahlung nach freiem Ermessen kürzen oder entziehen.
-3
-
-8
-
 Kanton Appenzell Innerrhoden
 
 172.310
+
+Ist die Krankheit oder der Unfall auf grobes Selbstverschulden zurückzuführen, kann die Standeskommission die Lohnfortzahlung nach freiem Ermessen kürzen oder entziehen.
+3
 
 Die Lohnfortzahlung endet spätestens mit der Beendigung des Arbeitsverhältnisses.
 4
@@ -524,17 +545,18 @@ Art. 31 *
 
 Mutterschaftsurlaub
 
-Mitarbeiterinnen haben einen bezahlten Mutterschaftsurlaub von 14 Wochen.
+Mitarbeiterinnen haben ab dem Tag der Niederkunft einen bezahlten Mutterschaftsurlaub von 14 Wochen. *
 1
-
-Der Urlaub beginnt mit dem Tag der Niederkunft. Bei längerem Spitalaufenthalt des neu geborenen Kindes kann die Mutter beantragen, dass der Urlaub erst mit der Heimkehr des Kindes beginnt.
-2
 
 9
 
 172.310
 
 Kanton Appenzell Innerrhoden
+
+Bei einer Hospitalisierung des Neugeborenen verlängert sich der Mutterschaftsurlaub um die Zeit, während welcher die Mutterschaftsversicherung
+zusätzliche Entschädigungen ausrichtet. *
+2
 
 Nach fünf Dienstjahren hat die Mutter Anspruch auf Verlängerung des Mutterschaftsurlaubes um drei Monate unbezahlten Urlaub, sofern die betrieblichen Verhältnisse dies zulassen und das Anstellungsverhältnis danach fortgesetzt wird.
 3
@@ -555,20 +577,6 @@ schwer beeinträchtigt ist und deshalb Anspruch auf eine Betreuungsentschädigun
 Anspruch auf einen bezahlten Betreuungsurlaub von höchstens 14 Wochen. *
 2
 
-Art. 31b(1) *
-
-Betreuungsurlaub
-
-Mitarbeitende haben für die Zeit, die zur Betreuung eines Familienmitglieds, der Lebenspartnerin oder des Lebenspartners mit gesundheitlicher
-Beeinträchtigung notwendig ist, Anspruch auf einen bezahlten Urlaub,
-höchstens aber drei Tage pro Ereignis und zehn Tage pro Jahr.
-1
-
-Mitarbeitende, deren Kind wegen Krankheit oder Unfall gesundheitlich
-schwer beeinträchtigt ist und die deshalb Anspruch auf eine Betreuungsentschädigung gemäss dem Erwerbsersatzgesetz des Bundes haben, haben
-Anspruch auf einen bezahlten Betreuungsurlaub von höchstens 14 Wochen.
-2
-
 Art. 32
 
 Lohnfortzahlung im Todesfall
@@ -582,17 +590,17 @@ vorhanden, wird für weitere zwei Monate die Rente der Pensionskasse auf
 die Höhe des bisherigen Lohnes ergänzt.
 2
 
-10
-
-Kanton Appenzell Innerrhoden
-
-172.310
-
 Von den Sozialversicherungen ausgerichtete Renten und Leistungen im
 Todesfall werden an die Lohnfortzahlung im Todesfall angerechnet, so dass
 den Angehörigen der Mitarbeitenden höchstens 100% des letzten Lohnes
 ausgerichtet wird. *
 3
+
+10
+
+Kanton Appenzell Innerrhoden
+
+172.310
 
 Art. 32a * Treueprämie
 Mitarbeitende erhalten nach mindestens zehnjähriger Anstellung eine
@@ -630,14 +638,8 @@ Art. 35
 Berufliche Vorsorge
 
 Die berufliche Vorsorge richtet sich nach den Bestimmungen über die
-kantonale Versicherungskasse.
+Kantonale Versicherungskasse. *
 1
-
-11
-
-172.310
-
-Kanton Appenzell Innerrhoden
 
 VII. Die Beendigung
 Art. 36
@@ -649,48 +651,76 @@ Das Anstellungsverhältnis wird beendet durch:
 
 1.
 2.
+
+Kündigung
+Gegenseitige Vereinbarung
+11
+
+172.310
 3.
 4.
 5.
 6.
 
-Kündigung
-Gegenseitige Vereinbarung
+Kanton Appenzell Innerrhoden
+
 Ablauf der vertraglich vereinbarten Frist
 Vorzeitige Pensionierung
 Erreichen des Rücktrittsalters
 Tod
 
-Art. 37 *
-
-Pensionierung *
-
-Das Anstellungsverhältnis gilt mit Ablauf des Monats, in dem das AHVRentenalter erreicht wird, als aufgelöst. In Ausnahmefällen kann die Standeskommission das Anstellungsverhältnis verlängern.
-1
-
-Unter Wahrung der Kündigungsfrist und der Formalien für eine Kündigung
-kann ab dem vollendeten 60. Altersjahr eine vorzeitige Pensionierung vorgenommen werden; die Meldung wirkt wie eine Kündigung. Die Standeskommission kann bei einer vorzeitigen Pensionierung eine Einlage in die Versicherungskasse leisten. *
+Für die Kündigung durch den Arbeitgeber und den Abschluss von Aufhebungsvereinbarungen ist die Standeskommission zuständig. Sie kann im
+Falle von Aushilfen, Praktikanten und ähnlichen Funktionen eine andere Zuständigkeit festlegen. *
 2
 
-Sie kann ab dem vollendeten 60. Altersjahr eine Teilpensionierung mit einem gestaffelt abnehmenden Anstellungsumfang bewilligen. *
+Art. 37 *
+
+Beendigung im Pensionsalter *
+
+Das Anstellungsverhältnis gilt mit Ablauf des Monats, in dem das AHVRentenalter erreicht wird, als beendet. *
+1
+
+Mitarbeiterinnen können bis spätestens ein Jahr vor Erreichen des Rentenalters mit schriftlicher Erklärung gegenüber dem Personalamt eine Verlängerung der Anstellung bis längstens zum Ende des Monats, in welchem sie
+das 65. Altersjahr beenden, bewirken. *
+2
+
+Die Standeskommission kann Mitarbeitenden auf Antrag eine Verlängerung des Anstellungsverhältnisses über das 65. Altersjahr hinaus bewilligen. *
 3
 
-Die Rentenleistungen werden durch die Kantonale Versicherungskasse geregelt.
+Die Rentenleistungen bei einer Pensionierung werden durch die Kantonale
+Versicherungskasse geregelt. *
 4
+
+Art. 37a * Vorzeitige Pensionierung
+Unter Wahrung der Kündigungsfrist und der Formalien für eine Kündigung
+kann ab dem vollendeten 60. Altersjahr eine vorzeitige Pensionierung vorgenommen werden; die Meldung wirkt wie eine Kündigung.
+1
+
+Die Standeskommission kann bei einer vorzeitigen Pensionierung eine Einlage in die Versicherungskasse leisten.
+2
+
+Sie kann ab dem vollendeten 60. Altersjahr eine Teilpensionierung mit einem gestaffelt abnehmenden Anstellungsumfang bewilligen.
+3
 
 Art. 38
 1
-
-Kündigungsfristen
 
 Die Kündigungsfrist beträgt:
 
 a)
 b)
-c)
+12
+
+Kündigungsfristen
 
 während der Probezeit 7 Tage;
 im ersten Dienstjahr einen Monat;
+
+Kanton Appenzell Innerrhoden
+c)
+
+172.310
+
 ab dem 2. Dienstjahr drei Monate.
 
 Die Standeskommission kann für bestimmte Funktionen oder Personen
@@ -699,12 +729,6 @@ längere Kündigungsfristen festlegen. *
 
 Nach Beendigung der Probezeit ist die Kündigung jeweils auf das Ende eines Monats auszusprechen.
 3
-
-12
-
-Kanton Appenzell Innerrhoden
-
-172.310
 
 VIII. Schlussbestimmungen *
 Art. 39 *
@@ -726,19 +750,29 @@ regeln.
 
 IX. … *
 Art. 40 *
+1
+
+…*
+
+2
+
+…*
 
 Übergangsbestimmungen
 
-Für Mitarbeiterinnen, welche zum Zeitpunkt des Inkrafttretens dieser Verordnung den bezahlten Mutterschaftsurlaub beziehen, gilt das neue Recht.
-1
-
-Die Bewilligungen zur Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes behalten grundsätzlich ihre Gültigkeit. Die Standeskommission kann die Voraussetzungen zur Ausübung einer Nebenbeschäftigung
-oder eines öffentlichen Amtes überprüfen. Sie kann die Bewilligung
-einschränken oder widerrufen, wenn die Voraussetzungen nach geltendem
-Recht nicht mehr erfüllt sind.
-2
+Mitarbeiterinnen, die am 1. April 2022 im 64. Altersjahr stehen, können bei
+der Standeskommission ein Gesuch um Verlängerung des Arbeitsverhältnisses bis längstens zum Ende des Monats, in welchem sie das 65. Altersjahr
+beenden, stellen. Dieses wird bewilligt, wenn sich die Verlängerung betrieblich einrichten lässt. *
+3
 
 Art. 41 *
+
+13
+
+172.310
+
+Kanton Appenzell Innerrhoden
+
 Art. 42 *
 
 …
@@ -747,12 +781,8 @@ Art. 43 *
 
 …
 
-13
-
-172.310
 Art. 44
 
-Kanton Appenzell Innerrhoden
 Inkrafttreten
 
 Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 1999 in Kraft.
@@ -1508,16 +1538,6 @@ eingefügt
 
 08.02.2021
 
-01.07.2021
-
-Art. 31b(1)
-
-eingefügt
-
-2021-2
-
-08.02.2021
-
 01.01.2021
 
 Art. 37
@@ -1546,7 +1566,303 @@ geändert
 
 2021-2
 
+07.02.2022
+
+01.04.2022
+
+Art. 3 Abs. 4
+
+eingefügt
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 4 Abs. 1
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 4 Abs. 2
+
+eingefügt
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 4 Abs. 3
+
+eingefügt
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 4 Abs. 4
+
+eingefügt
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 7b Abs. 1
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 8 Abs. 1
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 9 Abs. 1
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 9 Abs. 2
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 9a Abs. 1
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 12 Abs. 1
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 15 Abs. 1
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 22 Abs. 1
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 23 Abs. 2
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 24 Abs. 1
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 31 Abs. 1
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 31 Abs. 2
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 35 Abs. 1
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 36 Abs. 2
+
+eingefügt
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 37
+
+Titel geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 37 Abs. 1
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 37 Abs. 2
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 37 Abs. 3
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 37 Abs. 4
+
+geändert
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 37a
+
+eingefügt
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 40 Abs. 1
+
+aufgehoben
+
+2022-3
+
 17
+
+172.310
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+07.02.2022
+
+01.04.2022
+
+Art. 40 Abs. 2
+
+aufgehoben
+
+2022-3
+
+07.02.2022
+
+01.04.2022
+
+Art. 40 Abs. 3
+
+eingefügt
+
+2022-3
+
+18
 
 172.310
 
@@ -1663,6 +1979,16 @@ aufgehoben
 
 -
 
+Art. 3 Abs. 4
+
+07.02.2022
+
+01.04.2022
+
+eingefügt
+
+2022-3
+
 Art. 4
 
 24.10.2016
@@ -1672,6 +1998,46 @@ Art. 4
 geändert
 
 -
+
+Art. 4 Abs. 1
+
+07.02.2022
+
+01.04.2022
+
+geändert
+
+2022-3
+
+Art. 4 Abs. 2
+
+07.02.2022
+
+01.04.2022
+
+eingefügt
+
+2022-3
+
+Art. 4 Abs. 3
+
+07.02.2022
+
+01.04.2022
+
+eingefügt
+
+2022-3
+
+Art. 4 Abs. 4
+
+07.02.2022
+
+01.04.2022
+
+eingefügt
+
+2022-3
 
 Art. 6
 
@@ -1713,6 +2079,16 @@ eingefügt
 
 -
 
+Art. 7b Abs. 1
+
+07.02.2022
+
+01.04.2022
+
+geändert
+
+2022-3
+
 Art. 8
 
 24.10.2016
@@ -1722,6 +2098,16 @@ Art. 8
 geändert
 
 -
+
+Art. 8 Abs. 1
+
+07.02.2022
+
+01.04.2022
+
+geändert
+
+2022-3
 
 Art. 9 Abs. 1
 
@@ -1733,6 +2119,26 @@ geändert
 
 -
 
+Art. 9 Abs. 1
+
+07.02.2022
+
+01.04.2022
+
+geändert
+
+2022-3
+
+Art. 9 Abs. 2
+
+07.02.2022
+
+01.04.2022
+
+geändert
+
+2022-3
+
 Art. 9a
 
 24.10.2016
@@ -1742,6 +2148,16 @@ Art. 9a
 eingefügt
 
 -
+
+Art. 9a Abs. 1
+
+07.02.2022
+
+01.04.2022
+
+geändert
+
+2022-3
 
 Titel III.
 
@@ -1762,6 +2178,32 @@ Art. 12
 geändert
 
 -
+
+Art. 12 Abs. 1
+
+07.02.2022
+
+01.04.2022
+
+geändert
+
+2022-3
+
+19
+
+172.310
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 14
 
@@ -1792,6 +2234,16 @@ Art. 15
 geändert
 
 -
+
+Art. 15 Abs. 1
+
+07.02.2022
+
+01.04.2022
+
+geändert
+
+2022-3
 
 Art. 16
 
@@ -1873,20 +2325,15 @@ geändert
 
 -
 
-18
+Art. 22 Abs. 1
 
-172.310
+07.02.2022
 
-Kanton Appenzell Innerrhoden
-Element
+01.04.2022
 
-Beschluss
+geändert
 
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
+2022-3
 
 Art. 23
 
@@ -1898,6 +2345,16 @@ geändert
 
 -
 
+Art. 23 Abs. 2
+
+07.02.2022
+
+01.04.2022
+
+geändert
+
+2022-3
+
 Art. 24
 
 24.10.2016
@@ -1907,6 +2364,16 @@ Art. 24
 geändert
 
 -
+
+Art. 24 Abs. 1
+
+07.02.2022
+
+01.04.2022
+
+geändert
+
+2022-3
 
 Art. 25
 
@@ -2038,6 +2505,26 @@ geändert
 
 -
 
+Art. 31 Abs. 1
+
+07.02.2022
+
+01.04.2022
+
+geändert
+
+2022-3
+
+Art. 31 Abs. 2
+
+07.02.2022
+
+01.04.2022
+
+geändert
+
+2022-3
+
 Art. 31a
 
 24.10.2016
@@ -2058,6 +2545,21 @@ geändert
 
 2021-2
 
+20
+
+172.310
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 31b
 
 08.02.2021
@@ -2069,16 +2571,6 @@ eingefügt
 2021-2
 
 Art. 31b Abs. 2
-
-08.02.2021
-
-01.07.2021
-
-eingefügt
-
-2021-2
-
-Art. 31b(1)
 
 08.02.2021
 
@@ -2138,6 +2630,26 @@ geändert
 
 -
 
+Art. 35 Abs. 1
+
+07.02.2022
+
+01.04.2022
+
+geändert
+
+2022-3
+
+Art. 36 Abs. 2
+
+07.02.2022
+
+01.04.2022
+
+eingefügt
+
+2022-3
+
 Art. 37
 
 27.06.2005
@@ -2178,7 +2690,47 @@ Titel geändert
 
 2021-2
 
+Art. 37
+
+07.02.2022
+
+01.04.2022
+
+Titel geändert
+
+2022-3
+
+Art. 37 Abs. 1
+
+07.02.2022
+
+01.04.2022
+
+geändert
+
+2022-3
+
 Art. 37 Abs. 2
+
+08.02.2021
+
+01.01.2021
+
+geändert
+
+2021-2
+
+Art. 37 Abs. 2
+
+07.02.2022
+
+01.04.2022
+
+geändert
+
+2022-3
+
+Art. 37 Abs. 3
 
 08.02.2021
 
@@ -2190,13 +2742,33 @@ geändert
 
 Art. 37 Abs. 3
 
-08.02.2021
+07.02.2022
 
-01.01.2021
+01.04.2022
 
 geändert
 
-2021-2
+2022-3
+
+Art. 37 Abs. 4
+
+07.02.2022
+
+01.04.2022
+
+geändert
+
+2022-3
+
+Art. 37a
+
+07.02.2022
+
+01.04.2022
+
+eingefügt
+
+2022-3
 
 Art. 38 Abs. 2
 
@@ -2227,22 +2799,6 @@ Art. 39
 aufgehoben
 
 -
-
-19
-
-172.310
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 39
 
@@ -2304,6 +2860,36 @@ geändert
 
 -
 
+Art. 40 Abs. 1
+
+07.02.2022
+
+01.04.2022
+
+aufgehoben
+
+2022-3
+
+Art. 40 Abs. 2
+
+07.02.2022
+
+01.04.2022
+
+aufgehoben
+
+2022-3
+
+Art. 40 Abs. 3
+
+07.02.2022
+
+01.04.2022
+
+eingefügt
+
+2022-3
+
 Art. 41
 
 23.06.2003
@@ -2313,6 +2899,22 @@ Art. 41
 aufgehoben
 
 -
+
+21
+
+172.310
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 42
 
@@ -2334,4 +2936,4 @@ aufgehoben
 
 -
 
-20
+22
