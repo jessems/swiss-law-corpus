@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "741.270"
 title: "Decreto esecutivo concernente l'accesso agli incentivi in ambito energetico"
 lang: "it"
-version: "2021-12-24"
-source: "https://www.lexfind.ch/tolv/211223/it"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/215126/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22958"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ promozione della formazione continua, dell’informazione, della sensibilizzazio
 consulenza nel settore dell’energia del 24 febbraio 2021;
 la legge cantonale sull’energia dell’8 febbraio 1994 (Len);
 la legge edilizia cantonale del 13 marzo 1991;
-la legge federale sulla riduzione delle emissioni di CO2 (Legge sul CO2) del 23 dicembre 2011,
+la legge federale sulla riduzione delle emissioni di CO2 del 23 dicembre 2011 (Legge sul CO2),
 decreta:
 Capitolo primo
 Generalità
@@ -136,35 +136,39 @@ da parte del richiedente.
 9Gli edifici soggetti all’esenzione dalla tassa sul CO2 non possono beneficiare degli incentivi di cui
 al presente decreto esecutivo. Fanno eccezione gli incentivi di cui all’articolo 10 capoversi 2 e 4.
 10L’ammontare dell’incentivo per ogni singola richiesta non può superare il 50% dei costi riconosciuti
-al netto di ulteriori incentivi. Fanno eccezione gli incentivi di cui all’articolo 7 capoverso 3 e agli
-articoli 10 e 18, per i quali l’autorità competente si riserva in ogni caso la facoltà di ridurne l’importo
-qualora le spese sostenute dal richiedente risultino inferiori all’incentivo calcolato.
+al netto di ulteriori incentivi. Fanno eccezione gli incentivi di cui all’articolo 7 capoverso 3, agli articoli
+10 e 18 e per allacciamenti a una rete di teleriscaldamento di cui agli articoli 15 e 17. L’autorità
+competente si riserva in ogni caso la facoltà di ridurne l’importo qualora le spese sostenute dal
+richiedente risultino inferiori all’incentivo calcolato.1
 11Gli incentivi possono essere concessi soltanto se gli interventi e le opere da incentivare si trovano
 sul territorio del Canton Ticino.
 Risanamento energetico degli edifici
+
+1
+
+2
+
+Cpv. modificato dal DE 30.3.2022; in vigore dal 1.4.2022 - BU 2022, 84.
+
+741.270
 1Edifici esistenti soggetti ad un miglioramento dell’isolamento termico sono al beneficio
 Art. 6
 degli incentivi di cui all’articolo 7 (Risanamento Base). Ulteriori incentivi sono concessi per il
 raggiungimento di uno standard energetico in accordo all’articolo 8 (Edifici Certificati).
-
-2
-
-741.270
 2Per edifici esistenti si intende costruiti o risanati prima del 2000; fa stato la data di rilascio della
-
 licenza edilizia.
 3Sono al beneficio degli incentivi di cui agli articoli 7 e 8 solo gli edifici già riscaldati.
 4Per l’allestimento della richiesta di incentivo di cui agli articoli 7 e 8 fanno stato le indicazioni
-
 contenute nelle «Linee guida al Risanamento Base ed Edifici Certificati», pubblicate nel sito internet
 www.ti.ch/incentivi.
 5Gli edifici soggetti all’obbligo del rispetto degli articoli 11 e 15 del regolamento sull’utilizzazione
 dell’energia del 16 settembre 2008 (RUEn) possono beneficiare degli incentivi di cui agli articoli 7 e
-8 solo se il risanamento raggiunge e ottiene una certificazione Minergie.1
+8 solo se il risanamento raggiunge e ottiene una certificazione Minergie.2
 6Il diritto all’incentivo di cui agli articoli 7 e 8 decade se entro 24 mesi dalla data della decisione di
 incentivo i lavori non sono stati realizzati e la loro conclusione confermata alla SPAAS tramite
 l’apposito modulo di dichiarazione di fine lavori, debitamente compilato e corredato della
 documentazione richiesta.
+
 Risanamento energetico degli edifici - Risanamento Base
 1Per miglioramenti dell’isolamento termico di edifici esistenti è accordato un incentivo
 Art. 7
@@ -181,7 +185,7 @@ essere corredate da un rapporto di consulenza CECE Plus, allestito e presentato 
 dei lavori. Per le richieste di incentivo relative ad edifici che non possono essere etichettati dal
 sistema CECE dovrà essere redatto un rapporto di analisi sulla base del mansionario dell’Ufficio
 Federale dell’Energia UFE, pubblicato nel sito internet www.ti.ch/incentivi. La dichiarazione di fine
-lavori deve essere corredata dell’etichettatura CECE dell’edificio risanato.2
+lavori deve essere corredata dell’etichettatura CECE dell’edificio risanato.3
 3In linea di principio, tutti i lavori possono essere eseguiti per conto proprio. La prestazione propria
 non può essere rivendicata e vengono pertanto riconosciuti tutti i m2 fino all’importo massimo dei
 costi dei materiali.
@@ -207,21 +211,19 @@ c) un incentivo forfetario di 10’000 franchi per l’ottenimento del complemen
 CECE Plus, allestito e presentato prima dell’inizio dei lavori. Per le richieste di incentivo relative ad
 edifici che non possono essere etichettati dal sistema CECE dovrà essere redatto un rapporto di
 analisi sulla base del mansionario dell’Ufficio Federale dell’Energia UFE, pubblicato nel sito internet
-www.ti.ch/incentivi. La dichiarazione di fine lavori deve essere corredata dell’etichettatura CECE
-dell’edificio risanato.
-
-1
 2
+3
 
 Cpv. modificato dal DE 22.12.2021; in vigore dal 24.12.2021 - BU 2021, 417.
 Cpv. modificato dal DE 22.12.2021; in vigore dal 24.12.2021 - BU 2021, 417.
 3
 
 741.270
+www.ti.ch/incentivi. La dichiarazione di fine lavori deve essere corredata dell’etichettatura CECE
+dell’edificio risanato.
 5Le singole richieste di cui al capoverso 2 devono essere corredate da una certificazione provvisoria
 Minergie, allestita e presentata prima dell’inizio dei lavori. La dichiarazione di fine lavori deve essere
 corredata dalla certificazione definitiva Minergie.
-
 Nuovi edifici con standard Minergie-P o Minergie-A
 1Per la realizzazione di nuovi edifici o di ampliamenti di edifici esistenti certificati
 Art. 9
@@ -277,12 +279,12 @@ falegnamerie, carpenterie, imprese forestali ecc.).
 6Il diritto all’incentivo decade se entro 18 mesi dalla data della decisione di incentivo non vengono
 deliberati i lavori dell’impianto e se entro 36 mesi non sono stati terminati.
 Impianti solari termici
-1Per l’installazione su edifici esistenti di impianti solari termici per il riscaldamento e la
-Art. 12
-produzione di acqua calda sanitaria è accordato un incentivo di fr. 2’500.– + fr. 500.–/kWth. I collettori
 4
 
 741.270
+1Per l’installazione su edifici esistenti di impianti solari termici per il riscaldamento e la
+Art. 12
+produzione di acqua calda sanitaria è accordato un incentivo di fr. 2’500.– + fr. 500.–/kWth. I collettori
 solari devono essere repertoriati sul sito internet www.listacollettori.ch e deve essere fornita la
 Garanzia di prestazione validata (GPV) di Swissolar/SvizzeraEnergia. L’incentivo viene concesso
 unicamente per impianti con potenza termica nominale di almeno 2 kWth.
@@ -292,6 +294,7 @@ sorveglianza attiva secondo le prescrizioni di Swissolar.
 4Il diritto all’incentivo decade se entro 12 mesi dalla data della decisione di incentivo i lavori non
 sono stati realizzati e la loro conclusione confermata alla SPAAS tramite l’apposito modulo di
 dichiarazione di fine lavori, debitamente compilato e corredato della documentazione richiesta.
+
 Impianti per lo sfruttamento della biomassa
 1Per la realizzazione di impianti per lo sfruttamento energetico della biomassa (escluso
 Art. 13
@@ -344,7 +347,7 @@ impianto a pellet automatizzato superiore a 70 kWth di potenza nominale: fr. 2�
 –
 teleriscaldamento, potenza allacciata fino a 500 kWth: fr. 5’000.- + fr. 50.-/kWth;
 –
-teleriscaldamento, potenza allacciata da 500 kWth: fr. 20’000.- + fr. 20.-/kWth.3
+teleriscaldamento, potenza allacciata da 500 kWth: fr. 20’000.- + fr. 20.-/kWth.4
 2Per l’allacciamento dell’edificio a una rete di teleriscaldamento a basse temperature per la quale è
 richiesta l’installazione di una pompa di calore sono accordati i seguenti incentivi, non cumulabili
 con gli incentivi di cui al capoverso 1:
@@ -353,10 +356,7 @@ potenza allacciata fino a 500 kWth: fr. 12’000.– + fr. 50.–/kWth;
 –
 potenza allacciata da 500 kWth: fr. 27’000.– + fr. 20.–/kWth.
 3Per gli incentivi di cui ai capoversi 1 e 2 valgono le seguenti condizioni:
-–
-per impianti di riscaldamento con pompa di calore fino a 15 kWth è richiesta la Certificazione
-dell’impianto secondo Modulo di sistema (www.pdc-modulo-sistema.ch);
-3
+4
 
 Cpv. modificato dal DE 22.12.2021; in vigore dal 24.12.2021 - BU 2021, 417.
 5
@@ -364,6 +364,9 @@ Cpv. modificato dal DE 22.12.2021; in vigore dal 24.12.2021 - BU 2021, 417.
 741.270
 –
 
+per impianti di riscaldamento con pompa di calore fino a 15 kWth è richiesta la Certificazione
+dell’impianto secondo Modulo di sistema (www.pdc-modulo-sistema.ch);
+–
 per impianti di riscaldamento con pompa di calore da 15 kWth fino a 100 kWth è richiesto il
 Marchio di qualità internazionale dell’Associazione professionale svizzera delle pompe di calore
 APP e deve essere fornita la Garanzia di prestazione Pompe termiche di SvizzeraEnergia;
@@ -378,7 +381,7 @@ conforme alle direttive QM-Holzheizwerke (www.qmholzheizwerke.ch);
 –
 per impianti a pellet, a partire dal 1° gennaio 2023 deve essere comprovato l’impiego di pellet
 prodotto con legno di produzione ticinese tramite sottoscrizione di un contratto di fornitura della
-durata di almeno 5 anni.4
+durata di almeno 5 anni.5
 4Qualora la conversione implicasse l’installazione, per la prima volta, di un sistema idraulico per la
 distribuzione del calore all’interno dell’edificio è concesso un ulteriore bonus di fr. 5’000.– + fr. 100.–
 /kWth.
@@ -431,15 +434,15 @@ con gli incentivi di cui al capoverso 3:
 potenza allacciata fino a 500 kWth: fr. 12’000.– + fr. 50.–/ kWth;
 –
 potenza allacciata da 500 kWth: fr. 27’000.– + fr. 20.–/ kWth.
-5Per gli incentivi di cui al capoverso 4 valgono le seguenti condizioni:
-
-4
+5
 
 6
 
 Cpv. modificato dal DE 22.12.2021; in vigore dal 24.12.2021 - BU 2021, 417.
 
 741.270
+5Per gli incentivi di cui al capoverso 4 valgono le seguenti condizioni:
+
 –
 
 per impianti di riscaldamento con pompa di calore fino a 15 kWth è richiesta la Certificazione
@@ -472,10 +475,11 @@ un incentivo forfetario di 500 franchi.
 incentivo forfetario di 500 franchi per consulenza.
 6Per una prima consulenza energetica «Calore Rinnovabile» promossa da SvizzeraEnergia viene
 riconosciuto un incentivo forfetario di 200 franchi per edifici fino a 6 unità abitative o di 700 franchi
-per edifici con più di 6 unità abitative.5
+per edifici con più di 6 unità abitative. L’incentivo è riconosciuto unicamente per consulenze
+effettuate fino al 31 marzo 2022.6
 7Le richieste di incentivo del presente articolo vanno inoltrate alla SPAAS tramite l’apposito modulo
 al più tardi 2 mesi dopo l’emissione della fattura. Ogni tipologia di incentivo è riconosciuta una sola
-volta per oggetto.6
+volta per oggetto.7
 Politica energetica nei Comuni
 1Ai Comuni sono concessi incentivi per le seguenti attività approvate dal competente
 Art. 19
@@ -505,17 +509,17 @@ decreto esecutivo.
 5Il diritto all’incentivo decade se entro 12 mesi dalla data della decisione di incentivo il progetto o le
 attività non sono stati realizzati e la loro conclusione confermata alla SPAAS tramite il formulario di
 dichiarazione di fine lavori, debitamente compilato e corredato della documentazione richiesta.
-Capitolo quarto
-Disposizioni finali
 
-5
+Cpv. modificato dal DE 30.3.2022; in vigore dal 1.4.2022 - BU 2022, 84; precedente modifica: BU 2021,
+417.
+7 Cpv. modificato dal DE 22.12.2021; in vigore dal 24.12.2021 - BU 2021, 417.
 6
 
-Cpv. modificato dal DE 22.12.2021; in vigore dal 24.12.2021 - BU 2021, 417.
-Cpv. modificato dal DE 22.12.2021; in vigore dal 24.12.2021 - BU 2021, 417.
 7
 
 741.270
+Capitolo quarto
+Disposizioni finali
 Norma transitoria
 Art. 20
 Gli incentivi del presente decreto esecutivo sono accordati anche per lavori eseguiti tra
