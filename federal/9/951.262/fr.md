@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/875"
 title: "Ordonnance du 25 novembre 2020 concernant les mesures pour les cas de rigueur destinées aux entreprises en lien avec l'épidémie de COVID-19 (Ordonnance COVID-19 cas de rigueur 2020, OMCR 20)"
 short: "OMCR 20"
 lang: "fr"
-version: "2022-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20220208/fr/xml/fedlex-data-admin-ch-eli-cc-2020-875-20220208-fr-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-875-20220401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant les mesures pour les cas de rigueur <br>destinées aux 
 
 (Ordonnance COVID-19 cas de rigueur 2020, OMCR 20)**<sup>[^1]</sup>**
 
-du 25 novembre 2020 (Etat le 8 février 2022)
+du 25 novembre 2020 (Etat le 1<sup>er</sup> avril 2022)
 
 Le Conseil fédéral suisse,
 
