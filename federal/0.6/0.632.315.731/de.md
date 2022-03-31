@@ -4,8 +4,8 @@ sr: "0.632.315.731"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/519"
 title: "Freihandelsabkommen vom 14. November 2011 zwischen den EFTA-Staaten und Montenegro (mit Anhängen)"
 lang: "de"
-version: "2012-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/519/20120925/de/xml/fedlex-data-admin-ch-eli-cc-2012-519-20120925-de-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/519/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2012-519-20220401-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 AS **2012** 4391; BBl **2012** 827
 
-Übersetzung*[^1]*
+Übersetzung
 
-Freihandelsabkommen <br>zwischen den EFTA-Staaten und Montenegro**<sup>[^2]</sup>**
+Freihandelsabkommen <br>zwischen den EFTA-Staaten und Montenegro<sup>[^1]</sup>
 
 Abgeschlossen in Genf am 14. November 2011
 
-Von der Bundesversammlung genehmigt am 7. März 2012[^3]
+Von der Bundesversammlung genehmigt am 7. März 2012[^2]
 
 Schweizerische Ratifikationsurkunde hinterlegt am 22. März 2012
 
 In Kraft getreten für die Schweiz am. 1. September 2012
 
-(Stand am 25. September 2012)
+(Stand am 1. April 2022)
 
 Präambel
 
@@ -47,15 +47,15 @@ in Anerkennung des gemeinsamen Wunsches, die Bande zwischen den EFTA-Staaten ein
 
 eingedenk ihrer Absicht, sich am Prozess der wirtschaftlichen Integration innerhalb der Region Euro-Mittelmeer aktiv zu beteiligen, und ihre Bereitschaft ausdrückend, bei der Suche nach Mitteln und Wegen zur Festigung dieses Prozesses zusammenzuarbeiten;
 
-in Bekräftigung ihres Bekenntnisses zur Demokratie, zum Rechtsstaat, zu den Menschenrechten und Grundfreiheiten im Einklang mit ihren völkerrechtlichen Verpflichtungen, einschliesslich der Charta der Vereinten Nationen[^4] und der Allgemeinen Erklärung der Menschenrechte;
+in Bekräftigung ihres Bekenntnisses zur Demokratie, zum Rechtsstaat, zu den Menschenrechten und Grundfreiheiten im Einklang mit ihren völkerrechtlichen Verpflichtungen, einschliesslich der Charta der Vereinten Nationen[^3] und der Allgemeinen Erklärung der Menschenrechte;
 
 mit dem Wunsch, günstige Voraussetzungen für die Entwicklung und Diversifizierung des gegenseitigen Handels zu schaffen und die handels- und wirtschaftspolitische Zusammenarbeit in Bereichen von gemeinsamem Interesse auf der Grundlage der Gleichberechtigung, des beiderseitigen Nutzens, der Nichtdiskriminierung und des Völkerrechts zu fördern;
 
-entschlossen, auf ihren jeweiligen Rechten und Pflichten aus dem Abkommen von Marrakesch zur Errichtung der Welthandelsorganisation[^5] (nachfolgend als «WTO-Abkommen» bezeichnet) und den anderen darunter fallenden Abkommen aufbauend das multilaterale Handelssystem zu fördern und zu stärken und damit zur harmonischen Entwicklung und Ausweitung des Welthandels beizutragen;
+entschlossen, auf ihren jeweiligen Rechten und Pflichten aus dem Abkommen von Marrakesch zur Errichtung der Welthandelsorganisation[^4] (nachfolgend als «WTO-Abkommen» bezeichnet) und den anderen darunter fallenden Abkommen aufbauend das multilaterale Handelssystem zu fördern und zu stärken und damit zur harmonischen Entwicklung und Ausweitung des Welthandels beizutragen;
 
 in Bekräftigung ihres Bekenntnisses, das Ziel der nachhaltigen Entwicklung zu verfolgen, und in Anerkennung, dass diesbezüglich die Handels-, Umwelt- und Arbeitspolitiken voneinander abhängig sind und sich gegenseitig unterstützen;
 
-eingedenk ihrer Rechte und Pflichten aus den multilateralen Umweltübereinkommen, denen sie angehören, und der Einhaltung der grundlegenden Prinzipien und Rechte bei der Arbeit, einschliesslich der Grundsätze der massgeblichen Übereinkommen der Internationalen Arbeitsorganisation[^6] (nachfolgend als «IAO» bezeichnet), denen sie angehören;
+eingedenk ihrer Rechte und Pflichten aus den multilateralen Umweltübereinkommen, denen sie angehören, und der Einhaltung der grundlegenden Prinzipien und Rechte bei der Arbeit, einschliesslich der Grundsätze der massgeblichen Übereinkommen der Internationalen Arbeitsorganisation[^5] (nachfolgend als «IAO» bezeichnet), denen sie angehören;
 
 mit dem Ziel, einhergehend mit hohem Gesundheits-, Sicherheits- und Umweltschutz neue Beschäftigungsmöglichkeiten zu schaffen und die Lebensverhältnisse zu verbessern;
 
@@ -81,7 +81,7 @@ haben zur Erreichung dieser Ziele folgendes Freihandelsabkommen <br>(nachfolgend
 
 Die Ziele dieses Abkommens, das auf den Handelsbeziehungen zwischen marktwirtschaftlich orientierten Ländern und dem Respekt der demokratischen Grundsätze und der Menschenrechte beruht, sind:
 
-- (a) den Warenverkehr im Einklang mit Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens 1994[^7] (nachfolgend als «GATT 1994» bezeichnet) zu liberalisieren;
+- (a) den Warenverkehr im Einklang mit Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens 1994[^6] (nachfolgend als «GATT 1994» bezeichnet) zu liberalisieren;
 - (b) die gegenseitige Ausweitung von Investitionsmöglichkeiten zwischen den Vertragsparteien und die schrittweise Schaffung eines für die Zunahme des Dienstleistungshandels förderlichen Rahmens;
 - (c) für gerechte Wettbewerbsbedingungen im Handel zwischen den Vertragsparteien zu sorgen und einen angemessenen und wirksamen Schutz der Rechte an geistigem Eigentum sicherzustellen;
 - (d) die schrittweise Erreichung einer weiteren Liberalisierung der öffentlichen Beschaffungsmärkte der Vertragsparteien auf der Grundlage der Gegenseitigkeit;
@@ -92,7 +92,7 @@ Die Ziele dieses Abkommens, das auf den Handelsbeziehungen zwischen marktwirtsch
 
 <sup>1.</sup> Dieses Abkommen gilt für Handelsbeziehungen zwischen den einzelnen EFTA-Staaten einerseits und Montenegro andererseits, nicht jedoch für die Handelsbeziehungen zwischen einzelnen EFTA-Staaten, sofern in diesem Abkommen nichts anderes vorgesehen ist.
 
-<sup>2.</sup> Gestützt auf die mit dem Zollvertrag vom 29. März 1923[^8] zwischen der Schweiz und Liechtenstein errichtete Zollunion vertritt die Schweiz Liechtenstein in den darunter fallenden Angelegenheiten.
+<sup>2.</sup> Gestützt auf die mit dem Zollvertrag vom 29. März 1923[^7] zwischen der Schweiz und Liechtenstein errichtete Zollunion vertritt die Schweiz Liechtenstein in den darunter fallenden Angelegenheiten.
 
 ###### Art. 3 Verhältnis zu anderen internationalen Abkommen
 
@@ -106,10 +106,10 @@ Die Ziele dieses Abkommens, das auf den Handelsbeziehungen zwischen marktwirtsch
 
 <sup>1.</sup>
 
-Sofern nicht in Artikel 8 abweichend bestimmt, findet dieses Abkommen Anwendung:
+Sofern nicht in Anhang VIII abweichend bestimmt, findet dieses Abkommen Anwendung:
 
 - (a) auf das Festland, Binnengewässer und die Hoheitsgewässer einer Vertragspartei sowie auf den Luftraum über ihrem Hoheitsgebiet in Übereinstimmung mit dem Völkerrecht; und
-- (b) ausserhalb der Hoheitsgewässer in Bezug auf Massnahmen, die von einer Vertragspartei in Ausübung ihrer Souveränitätsrechte oder ihrer Gerichtsbarkeit gemäss Völkerrecht getroffen werden.
+- (b) ausserhalb der Hoheitsgewässer auf Massnahmen, die von einer Vertragspartei in Ausübung ihrer Souveränitätsrechte oder ihrer Gerichtsbarkeit gemäss Völkerrecht getroffen werden.[^8]
 
 <sup>2.</sup> Dieses Abkommen gilt mit Ausnahme des Warenverkehrs nicht für das norwegische Hoheitsgebiet von Svalbard.
 
@@ -137,13 +137,9 @@ Dieses Kapitel gilt für die folgenden Waren:
 
 <sup>2.</sup> Jeder EFTA-Staat und Montenegro haben bilateral ein Abkommen über den Handel mit landwirtschaftlichen Erzeugnissen geschlossen. Diese Abkommen bilden Bestandteil der Instrumente zur Errichtung einer Freihandelszone zwischen den EFTA-Staaten und Montenegro.
 
-###### Art. 8 Ursprungsregeln und administrative Zusammenarbeit
+###### Art. 8[^10] Ursprungsregeln und administrative Zusammenarbeit
 
-<sup>1.</sup> Die Rechte und Pflichten der Vertragsparteien in Bezug auf die Ursprungsregeln und die administrative Zusammenarbeit zwischen den Zollbehörden der Vertragsparteien richten sich nach dem Regionalen Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln[^10] (nachfolgend als das «Übereinkommen» bezeichnet), vorbehältlich des Absatzes 2 und unbeschadet von Artikel 15.
-
-<sup>2.</sup> Für landwirtschaftliche Verarbeitungserzeugnisse nach Anhang II findet Artikel 3 von Appendix I zum Übereinkommen *mutatis mutandis* Anwendung, wobei zwischen den Vertragsparteien ausschliesslich die bilaterale Kumulation zugelassen ist.
-
-<sup>3.</sup> Tritt eine Vertragspartei vom Übereinkommen zurück, nehmen die Vertragsparteien umgehend Verhandlungen über neue Ursprungsregeln für dieses Abkommen auf. Bis diese Regeln in Kraft treten, finden die im Übereinkommen enthaltenen Ursprungsregeln auf dieses Abkommen *mutatis mutandis* Anwendung, wobei ausschliesslich die Kumulation zwischen den Vertragsparteien zugelassen ist.
+Die Bestimmungen zu den Ursprungsregeln und den Methoden der administrativen Zusammenarbeit sind in Anhang VIII aufgeführt
 
 ###### Art. 9 Zölle
 
@@ -181,7 +177,7 @@ Zur Erleichterung des Handels zwischen den EFTA-Staaten und Montenegro und in Ü
 - (b) fördern die Vertragsparteien die Zusammenarbeit untereinander, um ihre Teilnahme an der Entwicklung und Umsetzung von internationalen Konventionen und Empfehlungen zur Handelserleichterung zu verstärken; und
 - (c) arbeiten die Vertragsparteien innerhalb des Gemischten Ausschusses im Bereich der Handelserleichterung zusammen.
 
-###### Art. 15 Unterausschuss über Ursprungsregeln, Zollverfahren<br>und Handelserleichterung
+###### Art. 15 Unterausschuss über Ursprungsregeln, Zollverfahren <br>und Handelserleichterung
 
 <sup>1.</sup> Mit Verweis auf die Artikel 8 und 14 wird hiermit ein Unterausschuss des Gemischten Ausschuss über Ursprungsregeln, Zollverfahren und Handelserleichterung (nachfolgend als der «Unterausschuss» bezeichnet) eingesetzt.
 
@@ -616,17 +612,18 @@ Geltungsbereich am 25. September 2012
 | Annex V | Referred to in Article 15 – Mandate of the Sub-Committee on Rules of Origin, Customs Procedures and Trade Facilitation |  |
 | Annex VI | Referred to in Article 23 – Protection of Intellectual Property |  |
 | Annex VII | Transitional Arrangement |  |
+| Annex VIII | Concept of «Originating Products» and Methods of Administrative Cooperation |  |
 
-[^1]: Übersetzung des englischen Originaltextes.
-[^2]: Die Anhänge zum Abkommen können beim Bundesamt für Bauten und Logistik, Bundespublikationen, 3003 Bern bezogen werden und sind auf der Internet-Seite des EFTA Sekretariates verfügbar: www.efta.int/free-trade/free-trade-agreements.aspx.
-[^3]: Art. 1 Abs. 1 Bst. a des BB vom 7. März 2012 (AS 2012 4389)
-[^4]: SR 0.120
-[^5]: SR 0.632.20
-[^6]: SR 0.82
-[^7]: SR 0.632.20, Anhang 1A.1
-[^8]: SR 0.631.112.514
+[^1]: Die Anhänge zum Abkommen können beim Bundesamt für Bauten und Logistik, Bundespublikationen, 3003 Bern bezogen werden und sind auf der Internet-Seite des EFTA Sekretariates verfügbar: www.efta.int/free-trade/free-trade-agreements.aspx.
+[^2]: Art. 1 Abs. 1 Bst. a des BB vom 7. März 2012 (AS 2012 4389)
+[^3]: SR 0.120
+[^4]: SR 0.632.20
+[^5]: SR 0.82
+[^6]: SR 0.632.20, Anhang 1A.1
+[^7]: SR 0.631.112.514
+[^8]: Fassung gemäss Prot. vom 14. Juli 2021, von der BVers genehmigt am 18. März 2021 und in Kraft für die Schweiz seit 1. April 2022 (AS 2022 250; 2021 644 Art. 1 Abs. 2 Bst. b Ziff. 11; BBl 2021 344).
 [^9]: SR 0.632.11
-[^10]: SR 0.946.31. Anhang VII zu diesem Abkommen präzisiert, dass sich die Parteien dazu verpflichten, die Bestimmungen des Übereinkommens unverändert anzuwenden, auch wenn dieses bei Inkrafttreten des Freihandelsabkommens für eine Partei noch nicht gelten sollte.
+[^10]: Fassung gemäss Prot. vom 14. Juli 2021, von der BVers genehmigt am 18. März 2021 und in Kraft für die Schweiz seit 1. April 2022 (AS 2022 250; 2021 644 Art. 1 Abs. 2 Bst. b Ziff. 11).
 [^11]: SR 0.632.20, Anhang 1A.1
 [^12]: SR 0.632.20, Anhang 1A.1
 [^13]: SR 0.632.20, Anhang 1A.1
@@ -643,14 +640,14 @@ Geltungsbereich am 25. September 2012
 [^24]: SR 0.632.20, Anhang 1A.14
 [^25]: SR 0.632.20, Anhang 1A.1
 [^26]: SR 0.632.20, Anhang 1C
-[^27]: SR 0.632.20, Anhang 1.B
+[^27]: SR 0.632.20, Anhang 1B
 [^28]: SR 0.632.20, Anhang 1A.1
-[^29]: SR 0.632.20, Anhang 1.B
+[^29]: SR 0.632.20, Anhang 1B
 [^30]: SR 0.979.1
-[^31]: SR 0.632.20, Anhang 1.B
+[^31]: SR 0.632.20, Anhang 1B
 [^32]: Wird in diesem Kapitel auf Arbeit Bezug genommen, so schliesst dies die Punkte ein, welche für die in der IAO vereinbarten Agenda für menschenwürdige Arbeit massgebend sind.
 [^33]: SR 0.820.1
 [^34]: Für den Zweck dieses Kapitels können die Begriffe «Vertragspartei», «Streitpartei», «beschwerdeführende Partei» und «Partei, gegen die Beschwerde geführt wird» eine oder mehrere Vertragsparteien bezeichnen.
 [^35]: SR 0.193.212
 [^36]: SR 0.632.31
-[^37]: Die Anhänge, Protokolle und Erklärungen sind nur in englischer Originalsprache verfügbar und können auf der Internetseite der EFTA unter folgender Adresse eingesehen werden: www.efta.int/free-trade/free-trade-agreements/montenegro
+[^37]: Die Anhänge, Protokolle und Erklärungen sind nur in englischer Originalsprache verfügbar und können auf der Internetseite der EFTA unter folgender Adresse eingesehen werden: www.efta.int > Global Trade relations > Free Trade Agreements > Montenegro.
