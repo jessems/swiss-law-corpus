@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "414.702"
 title: "Verordnung betreffend die Besoldung des Personals der Fachhochschule Westschweiz Valais/Wallis"
 lang: "fr"
-version: "2016-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/414.702/versions/1754/show_as_json"
+version: "2022-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.702/versions/3023/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19606"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>concernant le traitement du personnel de la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis
 
-du 16.12.2014 (état 01.09.2016)
+du 16.12.2014 (état 01.04.2022)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -25,7 +25,7 @@ vu la loi sur la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis d
 
 vu l'ordonnance concernant le statut du personnel de la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis du 16 décembre 2014;
 
-sur la proposition du Département de la formation et de la sécurité,
+sur la proposition du département en charge de la formation, \*
 
 ordonne:
 
@@ -92,7 +92,7 @@ ordonne:
 
 <sup>4</sup> Le traitement est servi dans son intégralité pour une durée de 720 jours.
 
-<sup>5</sup> Pour les employés engagés pour une durée déterminée, les prestations sont servies pour la durée du contrat.
+<sup>5</sup> Pour les employés engagés pour une durée déterminée, les prestations sont servies pour la durée du contrat mais au maximum pour une durée de 720 jours. \*
 
 <sup>6</sup> Les prestations d'assurance appartiennent à l'employeur.
 
@@ -102,13 +102,15 @@ ordonne:
 
 <sup>1</sup> La HES-SO Valais/Wallis conclut une assurance pour perte de gain en cas d'accident (APG) pour l'ensemble de son personnel cité à l'article 1 de la présente ordonnance.
 
+<sup>1<sup>bis</sup></sup> Les absences pour cause d’accident doivent être justifiées par une déclaration d’accident (déclaration médicale après 3 jours d’absence). \*
+
 <sup>2</sup> Le traitement est servi dans son intégralité pour une durée de 720 jours.
 
-<sup>3</sup> Pour les employés engagés pour une durée déterminée, les prestations sont servies pour la durée du contrat.
+<sup>3</sup> Pour les employés engagés pour une durée déterminée, les prestations sont servies pour la durée du contrat mais au maximum pour une durée de 720 jours. \*
 
 <sup>4</sup> Les prestations d'assurance appartiennent à l'employeur.
 
-<sup>5</sup> Après la fin des prestations salariales prévues aux alinéas précédents, les dispositions correspondantes de la Caisse de prévoyance sont applicables.
+<sup>5</sup> Après la fin des prestations salariales prévues aux alinéas précédents, les dispositions correspondantes de l’assurance accident et de la Caisse de prévoyance sont applicables. \*
 
 ###### Art. 10 Rapports avec les rentes AI
 
@@ -389,7 +391,27 @@ ordonne:
 
 ###### Art. 37 Congé paternité
 
-<sup>1</sup> Un congé paternité de dix jours ouvrables est accordé sur présentation de la copie de l'extrait de naissance ou de la reconnaissance en paternité, à prendre dans les deux mois qui suivent la date de l'accouchement ou le retour de l'enfant au domicile familial en cas d'hospitalisation prolongée de celui-ci.
+<sup>1</sup> Un congé paternité de 10 jours ouvrables est accordé sur présentation de la copie de l'extrait de naissance ou de la reconnaissance en paternité, à prendre dans les 6 mois qui suivent la date de l'accouchement ou le retour de l'enfant au domicile familial en cas d'hospitalisation prolongée de celui-ci. \*
+
+<sup>2</sup> Ces jours peuvent se prendre sous forme de semaines ou par jour isolés en tenant compte de l’organisation de l’entité. \*
+
+<sup>3</sup> L’indemnité de la caisse de compensation appartient à l’employeur qui poursuit le versement du salaire dans sa totalité. \*
+
+###### Art. 37a \* Congé pour la prise en charge d’un enfant gravement atteint dans sa santé en raison d’une maladie ou d’un accident
+
+<sup>1</sup> Si l’employé a droit à une allocation de prise en charge au sens des articles 16n à 16s de la LAPG parce que son enfant est gravement atteint dans sa santé en raison d’une maladie ou à un accident, il a droit à un congé de prise en charge de 14 semaines au plus.
+
+<sup>2</sup> Le congé de prise en charge doit être pris dans un délai cadre de 18 mois. Le délai cadre commence à courir le jour pour lequel la première indemnité est versée.
+
+<sup>3</sup> Si les deux parents travaillent, chacun a droit à un congé de prise en charge de 7 semaines au plus. Ils peuvent convenir de se partager le congé de manière différente.
+
+<sup>4</sup> Le congé peut être pris en une fois ou sous la forme de jours en tenant compte dans la mesure du possible de l’organisation de l’entité.
+
+<sup>5</sup> L’indemnité de la caisse de compensation appartient à l’employeur qui poursuit le versement du traitement dans sa totalité.
+
+<sup>6</sup> Si la caisse de compensation décide que le collaborateur ne remplit pas les critères d’octroi d’une allocation de prise en charge au sens des articles 16n à 16s LAPG, le congé qu’il aurait pris est considéré comme un congé non payé, voire comme une compensation de ses soldes horaires, la prise de vacances et/ou de congés fidélités.
+
+<sup>7</sup> Les articles 16n à 16s LAPG s’appliquent.
 
 ###### Art. 38 Traitement versé en cas de service militaire et de protection civile
 
@@ -423,7 +445,7 @@ ordonne:
 
 ## 2.8 Autres indemnités
 
-###### Art. 41 Remplacement en cas d'absence, remplacement de durée déterminée et indemnité de remplacement
+###### Art. 41 Remplacement en cas d’absence d'un membre du personnel administratif et technique ou d’un membre du corps intermédiaire, remplacement de durée déterminée et indemnité de remplacement \*
 
 <sup>1</sup> En cas d'absence momentanée d'un membre du personnel administratif et technique ou du corps intermédiaire pour cause de maladie, d'accident, de service militaire, de vacances, de congé payé ou autre cas similaire, l'employé désigné pour le remplacement est tenu d'exécuter les travaux du poste vacant, sans avoir droit pour cela à une rétribution spéciale, excepté l'exécution d'une tâche de conduite.
 
@@ -432,6 +454,14 @@ ordonne:
 <sup>3</sup> En règle générale, le montant de l'indemnité est égal à la différence entre le minimum du traitement prévu pour la fonction de base et le minimum du traitement de la fonction dans laquelle se fait le remplacement.
 
 <sup>4</sup> L'octroi de l'indemnité est décidé par l'autorité d'engagement, sur proposition du Service des ressources humaines de la HES-SO Valais/Wallis.
+
+###### Art. 41a \* Remplacement en cas d’absence d’un membre du corps professoral, remplacement de durée déterminée et indemnité de remplacement
+
+<sup>1</sup> En cas d'absence prolongée momentanée d'un membre du corps professoral pour cause de maladie, d'accident, de service militaire, de congés scientifiques, de congé non payé ou autre cas similaire, l'employé désigné pour le remplacement est tenu d'exécuter les travaux du poste vacant. Le responsable hiérarchique s’assure des compétences de l’employé désigné et intègre les heures de remplacement dans la feuille de charge de l’année académique en cours, éventuellement l’année académique suivante.
+
+<sup>2</sup> De manière extraordinaire, une indemnité peut être versée pour la période de remplacement d’un membre du corps professoral. Celle-ci est calculée sur la base du montant horaire de l’employé désigné.
+
+<sup>3</sup> L'octroi de l'indemnité est décidé par l'autorité d'engagement, sur proposition du Service des ressources humaines de la HES-SO Valais/Wallis.
 
 ###### Art. 42 \* Reconnaissance extraordinaire
 
@@ -485,15 +515,31 @@ ordonne:
 
 <sup>1</sup> Les modalités concernant les indemnités forfaitaires pour le service d'attente, le temps d'intervention, y compris le temps de déplacements, sont arrêtées par la direction générale.
 
+###### Art. 46a \* Age flexible de la retraite
+
+<sup>1</sup> La HES-SO Valais/Wallis donne la possibilité à ses employés d’avoir un âge flexible de retraite entre 58 et 70 ans.
+
 ###### Art. 47 Réduction d'activité avant la retraite
 
-<sup>1</sup> L'employé ayant un taux d'activité moyen de 50 pour cent ou plus durant les cinq dernières années peut, à sa demande, être autorisé, dans les cinq ans précédant l'âge ordinaire de la retraite, à réduire son activité jusqu'à un maximum de 20 pour cent du temps de travail ordinaire.
+<sup>1</sup> L'employé ayant un taux d'activité moyen de 50 pour cent ou plus les 5 années précédant l’atteinte de l’âge flexible de la retraite peut être autorisé à réduire son activité jusqu'à un maximum de 20 pour cent du temps de travail ordinaire durant cinq années consécutives au maximum. \*
 
 <sup>2</sup> Le taux d'activité après réduction doit être au minimum de 50 pour cent.
 
 <sup>3</sup> Cette réduction d'activité entraîne une diminution correspondante du traitement.
 
 <sup>4</sup> La HES-SO Valais/Wallis prend à sa charge le versement de la totalité des cotisations de prévoyance professionnelle, soit les parts employeur et employé, afférentes à la part d'activité réduite et permettant de maintenir le traitement assuré à son niveau antérieur.
+
+###### Art. 47a \* Réduction d'activité après une naissance ou une adoption
+
+<sup>1</sup> Le collaborateur, après la naissance ou l’adoption d’un ou de plusieurs enfants, a droit dans sa fonction à une réduction de 20 pour cent au plus du taux d’occupation, jusqu’à concurrence d’un taux d’occupation résiduel de 60 pour cent.
+
+<sup>2</sup> Le droit à la réduction du taux d’occupation doit être exercé dans les 12 mois qui suivent la naissance ou l’adoption de l’enfant.
+
+<sup>3</sup> Le travail à taux réduit débute au plus tard le premier jour qui suit l’expiration du délai de 12 mois mentionné à l’alinéa 2 du présente article.
+
+<sup>4</sup> L'autorité d'engagement peut définir par voie de directive les catégories de collaborateurs ne bénéficiant pas des dispositions du présent article.
+
+<sup>5</sup> Pour autant que l’organisation le permette, l’autorité d’engagement peut autoriser un taux d’occupation inférieur à 60 pour cent.
 
 # 3 Frais de déplacement
 
@@ -508,8 +554,8 @@ ordonne:
 <sup>1</sup> La commission de classification est constituée par la direction générale, les milieux concernés entendus. Elle est présidée par le responsable des ressources humaines de la HES-SO Valais/Wallis. Elle comprend cinq membres et est constituée comme suit:
 
 - a) le responsable des ressources humaines de la HES-SO Valais/Wallis;
-- b) un représentant d'une association du personnel reconnue;
-- c) un représentant de l'association de l'enseignement professionnel supérieur;
+- b) \* 2 représentants d’une association du personnel reconnue (1x personnel d’enseignement et de recherche, 1x personnel administratif et technique);
+- c) \* …
 - d) deux représentants des cadres de la HES-SO Valais/Wallis, soit le responsable de filière, le responsable d'institut ou le responsable de service.
 
 <sup>2</sup> La commission peut s'adjoindre des compétences externes.
@@ -542,7 +588,7 @@ ordonne:
 
 <sup>2</sup> Le personnel engagé à temps partiel, dont la décision d'engagement fixe le taux d'activité, doit à ses activités le temps pour lequel il a été engagé.
 
-<sup>3</sup> Les directeurs des Hautes Ecoles et les membres du corps professoral bénéficient d'au moins 160 heures de leur charge totale annuelle déterminante, selon les feuilles de charges, pour leur perfectionnement professionnel individuel. Ce droit est proportionnel au taux d'activité et peut évoluer en fonction des dispositions arrêtées par la HES-SO.
+<sup>3</sup> Les directeurs des Hautes Ecoles et les membres du corps professoral, à l’exception des chargés de cours, bénéficient d'au moins 160 heures de leur charge totale annuelle déterminante, selon les feuilles de charges, pour leur perfectionnement professionnel individuel. Ce droit est proportionnel au taux d'activité et peut évoluer en fonction des dispositions arrêtées par la HES-SO. \*
 
 ###### Art. 54 Droit aux vacances
 
@@ -626,7 +672,7 @@ ordonne:
 
 <sup>1</sup> L'employé occupant une charge publique a droit à des congés spéciaux, jusqu'à dix jours par an au maximum, calculés au prorata temporis, dans la mesure où il ne peut s'acquitter de ladite charge en dehors des heures ordinaires de travail.
 
-<sup>2</sup> Est considérée comme charge publique celle faisant l'objet d'une élection, et non d'un engagement.
+<sup>2</sup> Est considérée comme charge publique celle faisant l'objet d'une élection, et non d'une nomination. \*
 
 <sup>3</sup> Le congé est subordonné à l'autorisation de l'autorité d'engagement.
 
@@ -646,11 +692,11 @@ ordonne:
 
 ###### Art. 62 Congés non payés
 
-<sup>1</sup> La HES-SO Valais/Wallis soutient l'octroi de congés non payés.
+<sup>1</sup> Pour favoriser la conciliation entre la vie professionnelle et la vie privée, la HES-SO Valais/Wallis soutient l'octroi de congés non payés pour l’ensemble de son personnel. \*
 
-<sup>2</sup> Pour favoriser la conciliation entre la vie professionnelle et la vie privée, les employés ont le droit de bénéficier d'un congé non payé, calculé au pro rata temporis, après un congé maternité, d'adoption ou de paternité. Pour ces types de congé non payé, l'employeur prend à sa charge les cotisations liées à la prévoyance professionnelle, soit les parts employé et employeur, pour la durée du congé non payé, mais au maximum pendant trois mois. Lors de la demande d'un congé non payé faisant suite à un congé maternité ou d'adoption, le personnel est rendu attentif au fait que le droit au traitement du congé précité sera réduit s'il ne reprend pas son activité dans les six mois suivant l'accouchement ou l'adoption. La durée de ces congés non payés est fixée en accord avec le supérieur.
+<sup>2</sup> Pour les employés bénéficiant d’un congé non payé après un congé maternité, d'adoption ou de paternité, l'employeur prend à sa charge les cotisations liées à la prévoyance professionnelle, soit les parts employé et employeur, pour la durée du congé non payé, mais au maximum pendant 3 mois \*
 
-<sup>3</sup> L'autorité d'engagement est compétente pour accorder à un employé un congé non payé.
+<sup>3</sup> La durée de ces congés non payés est fixée en accord avec le supérieur par décision de l’autorité d’engagement. \*
 
 <sup>4</sup> L'application au requérant des articles 5 et suivants de la présente ordonnance est suspendue pendant la durée du congé non payé. Sont de même suspendues, pendant ce laps de temps, les dispositions légales régissant la responsabilité civile de la HES-SO Valais/Wallis.
 
@@ -720,9 +766,15 @@ ordonne:
 
 <sup>1</sup> La présente ordonnance sera publiée dans le Bulletin officiel pour entrer en vigueur simultanément à la loi sur la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis du 16 novembre 2012.
 
+# T1 Dispositions transitoires de la modification du 30.03.2022 \*
+
+###### Art. T1-1 \* Dispositions transitoires
+
+<sup>1</sup> Les procédures pendantes lors de l’entrée en vigueur de la modification de la présente ordonnance sont poursuivies conformément à l’ancien droit.
+
 # A1 Annexe 1 à l'article 7 alinéa 1
 
-###### Art. A1-1 Echelle des traitements des membres du corps intermédiaire et du personnel administratif et technique de la HES-SO Valais/Wallis
+###### Art. A1-1 Echelle des traitements (13<sup>e</sup> salaire inclus) des membres du corps intermédiaire et du personnel administratif et technique de la HES-SO Valais/Wallis \*
 
 <sup>1</sup> Traitement annuel indice 100 points (état au 01.01.2014)
 
@@ -757,7 +809,7 @@ ordonne:
 
 # A2 Annexe 2 à l'article 7 alinéa 2
 
-###### Art. A2-2 \* Echelle des traitements des membres de la direction générale et du corps professoral de la HES-SO Valais/Wallis
+###### Art. A2-2 \* Echelle des traitements (13<sup>e</sup> salaire inclus) des membres de la direction générale et du corps professoral de la HES-SO Valais/Wallis \*
 
 <sup>1</sup> Traitement annuel indice 100 points (état au 01.01.2014)
 
@@ -786,16 +838,66 @@ RCV BO/Abl. 52/2014, 52/2014
 | 17.08.2016 | 01.09.2016 | Art. 55 al. 4 | modifié | BO/Abl. 35/2016 |
 | 17.08.2016 | 01.09.2016 | Art. 68 al. 6 | introduit | BO/Abl. 35/2016 |
 | 17.08.2016 | 01.09.2016 | Art. A2-2 | révisé totalement | BO/Abl. 35/2016 |
+| 30.03.2022 | 01.04.2022 | Préambule | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 8 al. 5 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 9 al. 1<sup>bis</sup> | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 9 al. 3 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 9 al. 5 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 37 al. 1 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 37 al. 2 | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 37 al. 3 | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 37a | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 41 | titre modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 41a | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 46a | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 47 al. 1 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 47a | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 49 al. 1, b) | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 49 al. 1, c) | abrogé | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 53 al. 3 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 60 al. 2 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 62 al. 1 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 62 al. 2 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 62 al. 3 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Titre T1 | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. T1-1 | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. A1-1 | titre modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. A2-2 | titre modifié | RO/AGS 2022-028 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 16.12.2014 | 01.01.2015 | première version | BO/Abl. 52/2014, 52/2014 |
+| Préambule | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 8 al. 5 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 9 al. 1<sup>bis</sup> | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
+| Art. 9 al. 3 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 9 al. 5 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 37 al. 1 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 37 al. 2 | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
+| Art. 37 al. 3 | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
+| Art. 37a | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
+| Art. 41 | 30.03.2022 | 01.04.2022 | titre modifié | RO/AGS 2022-028 |
+| Art. 41a | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
 | Art. 42 | 17.08.2016 | 01.09.2016 | révisé totalement | BO/Abl. 35/2016 |
 | Art. 43 al. 1 | 17.08.2016 | 01.09.2016 | modifié | BO/Abl. 35/2016 |
 | Art. 43 al. 2 | 17.08.2016 | 01.09.2016 | modifié | BO/Abl. 35/2016 |
 | Art. 43 al. 3 | 17.08.2016 | 01.09.2016 | abrogé | BO/Abl. 35/2016 |
+| Art. 46a | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
+| Art. 47 al. 1 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 47a | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
+| Art. 49 al. 1, b) | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 49 al. 1, c) | 30.03.2022 | 01.04.2022 | abrogé | RO/AGS 2022-028 |
+| Art. 53 al. 3 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
 | Art. 55 al. 4 | 17.08.2016 | 01.09.2016 | modifié | BO/Abl. 35/2016 |
+| Art. 60 al. 2 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 62 al. 1 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 62 al. 2 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 62 al. 3 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
 | Art. 68 al. 6 | 17.08.2016 | 01.09.2016 | introduit | BO/Abl. 35/2016 |
+| Titre T1 | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
+| Art. T1-1 | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
+| Art. A1-1 | 30.03.2022 | 01.04.2022 | titre modifié | RO/AGS 2022-028 |
 | Art. A2-2 | 17.08.2016 | 01.09.2016 | révisé totalement | BO/Abl. 35/2016 |
+| Art. A2-2 | 30.03.2022 | 01.04.2022 | titre modifié | RO/AGS 2022-028 |

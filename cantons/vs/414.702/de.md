@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "414.702"
 title: "Verordnung betreffend die Besoldung des Personals der Fachhochschule Westschweiz Valais/Wallis"
 lang: "de"
-version: "2016-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/414.702/versions/1754/show_as_json"
+version: "2022-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.702/versions/3023/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19606"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>betreffend die Besoldung des Personals der Fachhochschule Westschweiz Valais/Wallis
 
-vom 16.12.2014 (Stand 01.09.2016)
+vom 16.12.2014 (Stand 01.04.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -25,7 +25,7 @@ eingesehen das Gesetz über die Fachhochschule Westschweiz Valais/Wallis vom 16.
 
 eingesehen die Verordnung betreffend das Statut des Personals der Fachhochschule Westschweiz Valais/Wallis vom 16. Dezember 2014;
 
-auf Antrag des Departements für Bildung und Sicherheit,
+auf Antrag des für die Bildung zuständigen Departements, \*
 
 verordnet:
 
@@ -92,7 +92,7 @@ verordnet:
 
 <sup>4</sup> Die Besoldung wird während 720 Tagen voll ausbezahlt.
 
-<sup>5</sup> Angestellte mit einer befristeten Anstellung erhalten die Leistungen für die Dauer ihres Arbeitsvertrags ausbezahlt.
+<sup>5</sup> Angestellte mit einer befristeten Anstellung erhalten die Leistungen für die Dauer ihres Arbeitsvertrags ausbezahlt, höchstens jedoch für die Dauer von 720 Tagen. \*
 
 <sup>6</sup> Die Versicherungsleistungen gehören dem Arbeitgeber.
 
@@ -102,13 +102,15 @@ verordnet:
 
 <sup>1</sup> Die HES-SO Valais/Wallis schliesst für das unter Artikel 1 der vorliegenden Verordnung aufgeführte Personal eine Taggeldversicherung bei Unfall ab.
 
+<sup>1<sup>bis</sup></sup> Jede Abwesenheit infolge Unfall des Angestellten ist durch eine Unfallmeldung (ab dem 3. Tag durch ein ärztliches Zeugnis) zu rechtfertigen. \*
+
 <sup>2</sup> Die Besoldung wird während 720 Tagen voll ausbezahlt.
 
-<sup>3</sup> Angestellte mit einer befristeten Anstellung erhalten die Leistungen für die Dauer ihres Arbeitsvertrags ausbezahlt.
+<sup>3</sup> Angestellte mit einer befristeten Anstellung erhalten die Leistungen für die Dauer ihres Arbeitsvertrags ausbezahlt, höchstens jedoch für die Dauer von 720 Tagen. \*
 
 <sup>4</sup> Die Versicherungsleistungen gehören dem Arbeitgeber.
 
-<sup>5</sup> Nach Ablauf der in den obigen Absätzen erwähnten Lohnleistungen kommen die einschlägigen Bestimmungen der Vorsorgekasse zur Anwendung.
+<sup>5</sup> Nach Ablauf der in den obigen Absätzen erwähnten Lohnleistungen kommen die einschlägigen Bestimmungen der Unfallversicherung und der Vorsorgekasse zur Anwendung. \*
 
 ###### Art. 10 Verhältnis zu IV-Renten
 
@@ -389,7 +391,27 @@ verordnet:
 
 ###### Art. 37 Vaterschaftsurlaub
 
-<sup>1</sup> Ein Vaterschaftsurlaub von zehn Arbeitstagen wird gegen Vorweisung einer Kopie der Geburtsurkunde oder der Vaterschaftsanerkennung gewährt, wobei der Sonderurlaub spätestens in den zwei auf das Datum der Niederkunft folgenden Monaten oder der Rückkehr des Kindes bei verlängertem Spitalaufenthalt desselben an den Familienwohnsitz zu beziehen ist.
+<sup>1</sup> Ein Vaterschaftsurlaub von 10 Arbeitstagen wird gegen Vorweisung einer Kopie der Geburtsurkunde oder der Vaterschaftsanerkennung gewährt, wobei der Sonderurlaub spätestens in den 6 auf das Datum der Niederkunft folgenden Monaten oder der Rückkehr des Kindes bei verlängertem Spitalaufenthalt desselben an den Familienwohnsitz zu beziehen ist. \*
+
+<sup>2</sup> Diese Tage können unter Berücksichtigung der Organisation der Abteilung wochenweise oder einzeln bezogen werden. \*
+
+<sup>3</sup> Die Entschädigung der Ausgleichskasse gehört dem Arbeitgeber, der weiterhin den vollen Lohn auszahlt. \*
+
+###### Art. 37a \* Urlaub für die Betreuung eines Kindes, das durch Krankheit oder Unfall in seiner Gesundheit stark beeinträchtigt ist
+
+<sup>1</sup> Hat der Angestellte Anspruch auf eine Betreuungsentschädigung im Sinne der Artikel 16n bis 16s des EOG, weil sein Kind wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, so hat er Anspruch auf einen Betreuungsurlaub von höchstens 14 Wochen.
+
+<sup>2</sup> Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen. Die Rahmenfrist beginnt mit dem Tag, für den die erste Entschädigung ausbezahlt wird.
+
+<sup>3</sup> Wenn beide Elternteile arbeiten, hat jeder Anspruch auf einen Betreuungsurlaub von bis zu 7 Wochen. Sie können vereinbaren, den Urlaub auf andere Weise zu teilen.
+
+<sup>4</sup> Der Urlaub kann auf einmal oder tageweise bezogen werden, wobei die Organisation der Abteilung so weit wie möglich zu berücksichtigen ist.
+
+<sup>5</sup> Die Entschädigung der Ausgleichskasse gehört dem Arbeitgeber, welcher weiterhin den vollen Lohn auszahlt.
+
+<sup>6</sup> Stellt die Ausgleichskasse fest, dass der Mitarbeiter die Kriterien für die Gewährung einer Betreuungsentschädigung im Sinne der Artikel 16n bis 16s EOG nicht erfüllt, so gilt der Urlaub, den er genommen hätte, als unbezahlter Urlaub beziehungsweise als Kompensation seines Zeitguthabens, seiner Urlaubstage und/oder seines Diensttreueurlaubs.
+
+<sup>7</sup> Die Artikel 16n bis 16s EOG sind anwendbar.
 
 ###### Art. 38 Besoldung bei Militär- oder Zivilschutzdienst
 
@@ -423,7 +445,7 @@ verordnet:
 
 ## 2.8 Andere Entschädigungen
 
-###### Art. 41 Vertretung bei Abwesenheit, befristete Vertretung und Entschädigung für die Stellvertretung
+###### Art. 41 Vertretung bei Abwesenheit eines Mitglieds des administrativen oder technischen Personals oder des Mittelbaus, befristete Vertretung und Entschädigung für die Stellvertretung \*
 
 <sup>1</sup> Im Falle vorübergehender Abwesenheit eines Mitglieds des administrativen oder technischen Personals oder des Mittelbaus infolge Krankheit, Unfall, Militärdienst, Ferien, bezahltem Urlaub oder ähnlichen Gründen hat der für die Vertretung bezeichnete Angestellte die Arbeit des Abwesenden ohne Anspruch auf besonderes Entgelt zu erledigen. Ausgenommen ist die Ausübung einer Führungsaufgabe.
 
@@ -432,6 +454,14 @@ verordnet:
 <sup>3</sup> Im Allgemeinen entspricht der Betrag der Entschädigung der Differenz zwischen dem Minimum der für die Grundfunktion vorgesehenen Entlöhnung und dem Minimum des Lohnes der Funktion, in welcher die Vertretung stattfindet.
 
 <sup>4</sup> Die Gewährung einer Entschädigung wird von der Anstellungsbehörde auf Vorschlag der HR-Abteilung der HES-SO Valais/Wallis entschieden.
+
+###### Art. 41a \* Vertretung bei Abwesenheit eines Mitglieds der Professorenschaft, befristete Vertretung und Entschädigung für die Stellvertretung
+
+<sup>1</sup> Im Falle einer vorübergehenden längeren Abwesenheit eines Mitglieds der Professorenschaft infolge Krankheit, Unfalls, Militärdienstes, Studienurlaubs, unbezahlten Urlaubs oder aus ähnlichen Gründen hat der für die Vertretung bezeichnete Angestellte die Arbeit des Abwesenden zu erledigen. Der Vorgesetzte vergewissert sich der Kompetenzen des für die Vertretung bezeichneten Angestellten und nimmt die Vertretungsstunden in das Pflichtenblatt des laufenden, möglicherweise des folgenden akademischen Jahres auf.
+
+<sup>2</sup> Ausnahmsweise kann für die Dauer der Vertretung eines Mitglieds der Professorenschaft eine Entschädigung gewährt werden. Diese wird auf der Grundlage des Stundenansatzes des bezeichneten Angestellten berechnet.
+
+<sup>3</sup> Die Gewährung einer Entschädigung wird von der Anstellungsbehörde auf Vorschlag der HR-Abteilung der HES-SO Valais/Wallis entschieden.
 
 ###### Art. 42 \* Ausserordentliche Anerkennung
 
@@ -485,15 +515,31 @@ verordnet:
 
 <sup>1</sup> Die Modalitäten zur pauschalen Vergütung von Bereitschaftsdienst und Einsatzzeit einschliesslich Reisezeit werden von der Generaldirektion festgelegt.
 
+###### Art. 46a \* Flexibles Rentenalter
+
+<sup>1</sup> Die HES-SO Valais/Wallis bietet ihren Angestellten die Möglichkeit eines flexiblen Rentenalters zwischen 58 und 70 Jahren.
+
 ###### Art. 47 Herabsetzung des Beschäftigungsgrades vor der Pensionierung
 
-<sup>1</sup> Der Angestellte, der in den letzten fünf Jahren einen Beschäftigungsgrad von über 50 Prozent hatte, kann auf sein Gesuch hin ermächtigt werden, seine Tätigkeit in den letzten fünf Jahren vor Erreichung der ordentlichen Alterslimite um höchstens 20 Prozent im Vergleich zum durchschnittlichen Beschäftigungsgrad herabzusetzen.
+<sup>1</sup> Derm Angestellten, der in den 5 Jahren vor Erreichen des flexiblen Rentenalters einen durchschnittlichen Beschäftigungsgrad von mindestens 50 Prozent hatte, kann erlaubt werden, seine Tätigkeit während höchstens 5 aufeinanderfolgenden Jahren um höchstens 20 Prozent im Vergleich zu seinem ordentlichen Beschäftigungsgrad herabzusetzen. \*
 
 <sup>2</sup> Nach der Herabsetzung muss der Beschäftigungsgrad mindestens 50 Prozent betragen.
 
 <sup>3</sup> Diese Herabsetzung des Beschäftigungsgrades hat eine entsprechende Verminderung der Besoldung zur Folge.
 
 <sup>4</sup> Die HES-SO Valais/Wallis übernimmt für den Teil des herabgesetzten Beschäftigungsgrades die Bezahlung sämtlicher Beiträge an die berufliche Vorsorge, nämlich der Arbeitgeber- und Arbeitnehmerbeiträge, um das versicherte Gehalt auf dem früheren Stand zu halten.
+
+###### Art. 47a \* Herabsetzung des Beschäftigungsgrades nach Geburt oder Adoption
+
+<sup>1</sup> Die Mitarbeitenden haben nach der Geburt oder Adoption eines oder mehrerer Kinder Anspruch auf eine Herabsetzung des Beschäftigungsgrades in ihrer Funktion um bis zu 20 Prozent bis zu einem verbleibenden Beschäftigungsgrad von 60 Prozent.
+
+<sup>2</sup> Der Anspruch auf Herabsetzung des Beschäftigungsgrades muss innerhalb von 12 Monaten nach der Geburt oder der Adoption des Kindes geltend gemacht werden.
+
+<sup>3</sup> Die Arbeit mit herabgesetztem Beschäftigungsgrad beginnt spätestens am ersten Tag nach Ablauf der in Absatz 2 erwähnten Frist von 12 Monaten.
+
+<sup>4</sup> Die Anstellungsbehörde kann mittels Richtlinie Kategorien von Mitarbeitenden festlegen, die von der Anwendung der Bestimmungen dieses Artikels ausgenommen sind.
+
+<sup>5</sup> Falls die Organisation es erlaubt, kann die Anstellungsbehörde einen Beschäftigungsgrad von weniger als 60 Prozent genehmigen.
 
 # 3 Spesenentschädigung
 
@@ -508,8 +554,8 @@ verordnet:
 <sup>1</sup> Die Klassifikationskommission wird von der Generaldirektion nach Anhören der betroffenen Kreise gebildet. Den Vorsitz übernimmt der Verantwortliche der HR-Abteilung der HES-SO Valais/Wallis. Sie besteht aus fünf Mitgliedern und setzt sich wie folgt zusammen:
 
 - a) der Verantwortliche der HR-Abteilung der HES-SO Valais/Wallis;
-- b) ein Vertreter des anerkannten Verbands des Personals;
-- c) ein Vertreter des Verbands für Höheres Berufsschulwesen;
+- b) \* 2 Vertreter eines anerkannten Personalverbands (1x Lehr- und Forschungspersonal, 1x administratives und technisches Personal);
+- c) \* …
 - d) zwei Vertreter aus dem Kader der HES-SO Valais/Wallis, nämlich der Studiengangsleiter, der Institutsleiter oder der Verantwortliche eines zentralen Dienstes.
 
 <sup>2</sup> Die Kommission kann externe Fachkräfte hinzuziehen.
@@ -542,7 +588,7 @@ verordnet:
 
 <sup>2</sup> Teilzeitangestellte, deren Beschäftigungsgrad in einer Anstellungsverfügung festgelegt ist, widmen ihren Aufgaben jene Zeit, für die sie angestellt wurden.
 
-<sup>3</sup> Die Direktoren der Hochschulen und die Mitglieder der Professorenschaft setzen mindestens 160 Stunden ihres massgebenden Jahresaufwands gemäss Pflichtenblatt für ihre individuelle Weiterbildung ein. Dieser Anspruch ist proportional zum Beschäftigungsgrad und kann sich gestützt auf die von der HES-SO erlassenen Bestimmungen ändern.
+<sup>3</sup> Die Direktoren der Hochschulen und die Mitglieder der Professorenschaft, mit Ausnahme der Lehrbeauftragten, setzen mindestens 160 Stunden ihres massgebenden Jahresaufwands gemäss Pflichtenblatt für ihre individuelle Weiterbildung ein. Dieser Anspruch ist proportional zum Beschäftigungsgrad und kann sich gestützt auf die von der HES-SO erlassenen Bestimmungen ändern. \*
 
 ###### Art. 54 Anspruch auf Ferien
 
@@ -626,7 +672,7 @@ verordnet:
 
 <sup>1</sup> Der Angestellte, der ein öffentliches Amt bekleidet, hat Anspruch auf Sonderurlaub von höchstens zehn Tagen pro Jahr, berechnet pro rata temporis, sofern er diese Aufgabe nicht ausserhalb der ordentlichen Arbeitszeit erfüllen kann.
 
-<sup>2</sup> Als öffentliches Amt gilt jenes, das Gegenstand einer Wahl und nicht einer Anstellung bildet.
+<sup>2</sup> Als öffentliches Amt gilt jenes, das Gegenstand einer Wahl und nicht einer Ernennung bildet. \*
 
 <sup>3</sup> Der Urlaub untersteht der Bewilligung der Anstellungsbehörde.
 
@@ -646,11 +692,11 @@ verordnet:
 
 ###### Art. 62 Unbezahlter Urlaub
 
-<sup>1</sup> Die HES-SO Valais/Wallis unterstützt die Gewährung von unbezahlten Urlauben.
+<sup>1</sup> Um die Vereinbarkeit von Berufs- und Privatleben zu fördern, unterstützt die HES-SO Valais/Wallis für ihr gesamtes Personal die Gewährung von unbezahlten Urlauben. \*
 
-<sup>2</sup> Um die Vereinbarkeit von Berufs- und Privatleben zu fördern, werden die Angestellten berechtigt, nach einem Mutterschafts-, Vaterschafts- oder Adoptionsurlaub einen unbezahlten Urlaub, berechnet pro rata temporis zu beziehen. Der Arbeitgeber übernimmt für die Dauer eines solchen unbezahlten Urlaubs die Bezahlung sämtlicher Beiträge an die berufliche Vorsorge, nämlich Arbeitgeber- und Arbeitnehmerbeiträge, aber im Maximum während drei Monaten. Bei einem Antrag für einen unbezahlten Urlaub nach einem Schwangerschaftsurlaub oder einer Adoption wird das Personal darauf aufmerksam gemacht, dass sein Recht auf den Lohnanspruch während dem obenerwähnten Urlaub vermindert wird, sofern es seine Tätigkeit nicht innerhalb von sechs Monaten nach der Geburt oder Adoption wieder aufnimmt. Die Dauer dieser unbezahlten Urlaube wird im Einverständnis mit dem Vorgesetzten festgelegt.
+<sup>2</sup> Für die Angestellten, die nach einem Mutterschafts-, Vaterschafts- oder Adoptionsurlaub einen unbezahlten Urlaub beziehen, übernimmt der Arbeitgeber für die Dauer eines solchen unbezahlten Urlaubs die Bezahlung sämtlicher Beiträge an die berufliche Vorsorge, nämlich Arbeitgeber- und Arbeitnehmerbeiträge, aber im Maximum während 3 Monaten. \*
 
-<sup>3</sup> Die Anstellungsbehörde ist dafür zuständig, einem Angestellten einen unbezahlten Urlaub zu gewähren.
+<sup>3</sup> Die Dauer eines unbezahlten Urlaubs wird im Einvernehmen mit dem Vorgesetzten per Entscheid der Anstellungsbehörde festgelegt. \*
 
 <sup>4</sup> Für den Antragsteller ist Artikel 5 und folgende der vorliegenden Verordnung für die Dauer des unbezahlten Urlaubs nicht anwendbar. Während dieser Zeitspanne ebenfalls aufgehoben sind die gesetzlichen Bestimmungen über die Haftpflicht der HES-SO Valais/Wallis.
 
@@ -720,9 +766,15 @@ verordnet:
 
 <sup>1</sup> Die vorliegende Verordnung wird im Amtsblatt publiziert und tritt gleichzeitig mit dem Gesetz über die Fachhochschule Westschweiz Valais/Wallis vom 16. November 2012 in Kraft.
 
+# T1 Übergangsbestimmungen der Änderung vom 30.03.2022 \*
+
+###### Art. T1-1 \* Übergangsbestimmungen
+
+<sup>1</sup> Die beim Inkrafttreten der Änderung der vorliegenden Verordnung hängigen Verfahren werden nach altem Recht zu Ende geführt.
+
 # A1 Anhang 1 zu Artikel 7 Absatz 1
 
-###### Art. A1-1 Lohntabelle des Mittelbaus und des administrativen und technischen Personals der HES-SO Valais/Wallis
+###### Art. A1-1 Lohntabelle (inklusive 13. Monatslohn) des Mittelbaus und des administrativen und technischen Personals der HES-SO Valais/Wallis \*
 
 <sup>1</sup> Jahreslohn Index 100 Punkte (Stand 01.01.2014)
 
@@ -757,7 +809,7 @@ verordnet:
 
 # A2 Anhang 2 zu Artikel 7 Absatz 2
 
-###### Art. A2-2 \* Lohntabelle der Mitglieder der Generaldirektion und der Professorenschaft der HES-SO Valais/Wallis
+###### Art. A2-2 \* Lohntabelle (inklusive 13. Monatslohn) der Mitglieder der Generaldirektion und der Professorenschaft der HES-SO Valais/Wallis \*
 
 <sup>1</sup> Jahreslohn Index 100 Punkte (Stand 01.01.2014)
 
@@ -786,16 +838,66 @@ CSW BO/Abl. 52/2014, 52/2014
 | 17.08.2016 | 01.09.2016 | Art. 55 Abs. 4 | geändert | BO/Abl. 35/2016 |
 | 17.08.2016 | 01.09.2016 | Art. 68 Abs. 6 | eingefügt | BO/Abl. 35/2016 |
 | 17.08.2016 | 01.09.2016 | Art. A2-2 | totalrevidiert | BO/Abl. 35/2016 |
+| 30.03.2022 | 01.04.2022 | Ingress | geändert | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 8 Abs. 5 | geändert | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 9 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 9 Abs. 3 | geändert | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 9 Abs. 5 | geändert | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 37 Abs. 1 | geändert | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 37 Abs. 2 | eingefügt | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 37 Abs. 3 | eingefügt | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 37a | eingefügt | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 41 | Titel geändert | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 41a | eingefügt | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 46a | eingefügt | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 47 Abs. 1 | geändert | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 47a | eingefügt | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 49 Abs. 1, b) | geändert | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 49 Abs. 1, c) | aufgehoben | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 53 Abs. 3 | geändert | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 60 Abs. 2 | geändert | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 62 Abs. 1 | geändert | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 62 Abs. 2 | geändert | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 62 Abs. 3 | geändert | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Titel T1 | eingefügt | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. T1-1 | eingefügt | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. A1-1 | Titel geändert | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. A2-2 | Titel geändert | RO/AGS 2022-028 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | BO/Abl. 52/2014, 52/2014 |
+| Ingress | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 8 Abs. 5 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 9 Abs. 1<sup>bis</sup> | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
+| Art. 9 Abs. 3 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 9 Abs. 5 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 37 Abs. 1 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 37 Abs. 2 | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
+| Art. 37 Abs. 3 | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
+| Art. 37a | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
+| Art. 41 | 30.03.2022 | 01.04.2022 | Titel geändert | RO/AGS 2022-028 |
+| Art. 41a | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
 | Art. 42 | 17.08.2016 | 01.09.2016 | totalrevidiert | BO/Abl. 35/2016 |
 | Art. 43 Abs. 1 | 17.08.2016 | 01.09.2016 | geändert | BO/Abl. 35/2016 |
 | Art. 43 Abs. 2 | 17.08.2016 | 01.09.2016 | geändert | BO/Abl. 35/2016 |
 | Art. 43 Abs. 3 | 17.08.2016 | 01.09.2016 | aufgehoben | BO/Abl. 35/2016 |
+| Art. 46a | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
+| Art. 47 Abs. 1 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 47a | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
+| Art. 49 Abs. 1, b) | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 49 Abs. 1, c) | 30.03.2022 | 01.04.2022 | aufgehoben | RO/AGS 2022-028 |
+| Art. 53 Abs. 3 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
 | Art. 55 Abs. 4 | 17.08.2016 | 01.09.2016 | geändert | BO/Abl. 35/2016 |
+| Art. 60 Abs. 2 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 62 Abs. 1 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 62 Abs. 2 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
+| Art. 62 Abs. 3 | 30.03.2022 | 01.04.2022 | geändert | RO/AGS 2022-028 |
 | Art. 68 Abs. 6 | 17.08.2016 | 01.09.2016 | eingefügt | BO/Abl. 35/2016 |
+| Titel T1 | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
+| Art. T1-1 | 30.03.2022 | 01.04.2022 | eingefügt | RO/AGS 2022-028 |
+| Art. A1-1 | 30.03.2022 | 01.04.2022 | Titel geändert | RO/AGS 2022-028 |
 | Art. A2-2 | 17.08.2016 | 01.09.2016 | totalrevidiert | BO/Abl. 35/2016 |
+| Art. A2-2 | 30.03.2022 | 01.04.2022 | Titel geändert | RO/AGS 2022-028 |
