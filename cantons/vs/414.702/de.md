@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "414.702"
 title: "Verordnung betreffend die Besoldung des Personals der Fachhochschule Westschweiz Valais/Wallis"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/100509/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/244634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19606"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 betreffend die Besoldung des Personals der
 Fachhochschule Westschweiz Valais/Wallis
-vom 16.12.2014 (Stand 01.09.2016)
+vom 16.12.2014 (Stand 01.04.2022)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
@@ -22,7 +22,7 @@ eingesehen die Interkantonale Vereinbarung über die Fachhochschule
 Westschweiz vom 26. Mai 2011 (HES-SO);
 eingesehen das Gesetz über die Fachhochschule Westschweiz Valais/Wallis vom 16. November 2012;
 eingesehen die Verordnung betreffend das Statut des Personals der Fachhochschule Westschweiz Valais/Wallis vom 16. Dezember 2014;
-auf Antrag des Departements für Bildung und Sicherheit,
+auf Antrag des für die Bildung zuständigen Departements, *
 verordnet:
 
 1 Allgemeine Bestimmungen
@@ -39,8 +39,8 @@ Art. 2
 
 Gleichstellung von Mann und Frau
 
-Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts
-oder der Funktion in gleicher Weise für Mann oder Frau.
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder
+der Funktion in gleicher Weise für Mann oder Frau.
 1
 
 * Änderungstabellen am Schluss des Erlasses
@@ -65,8 +65,8 @@ Personalverbände von der Generaldirektion der HES-SO Valais/Wallis
 (nachfolgend: die Generaldirektion) vorgängig über Entscheide und gesetzliche Bestimmungen mit wesentlichen Auswirkungen auf das Personal, namentlich was Lohnfragen betrifft, informiert und miteinbezogen werden.
 1
 
-Vor der Erhöhung oder Kürzung der Besoldung gemäss Artikel 7 Absätze
-3 und 4 der vorliegenden Verordnung werden sie systematisch konsultiert.
+Vor der Erhöhung oder Kürzung der Besoldung gemäss Artikel 7 Absätze 3
+und 4 der vorliegenden Verordnung werden sie systematisch konsultiert.
 2
 
 2 Besoldung der Angestellten
@@ -74,8 +74,8 @@ Art. 5
 
 Anspruch
 
-Der Angestellte hat Anspruch auf eine Besoldung. Diese wird mit Ausnahme des dreizehnten Monatslohns am Monatsende ausbezahlt und setzt
-sich zusammen aus:
+Der Angestellte hat Anspruch auf eine Besoldung. Diese wird mit Ausnahme des dreizehnten Monatslohns am Monatsende ausbezahlt und setzt sich
+zusammen aus:
 1
 
 a)
@@ -96,10 +96,8 @@ Der teilzeitbeschäftigte Angestellte erhält eine seinem Beschäftigungsgrad
 entsprechende Besoldung.
 2
 
-Die Besoldungskumulation ist untersagt. Der Angestellte, der aus irgendeinem Grunde in mehreren Abteilungen der HES-SO Valais/Wallis arbeitet,
-erhält keine zusätzliche Besoldung. Die Anstellungsbehörde kann jedoch
-eine Entschädigung festlegen, wenn die betreffende Tätigkeit provisorisch
-ist.
+Die Besoldungskumulation ist untersagt. Der Angestellte, der aus irgendeinem Grunde in mehreren Abteilungen der HES-SO Valais/Wallis arbeitet, erhält keine zusätzliche Besoldung. Die Anstellungsbehörde kann jedoch eine
+Entschädigung festlegen, wenn die betreffende Tätigkeit provisorisch ist.
 3
 
 2
@@ -118,19 +116,21 @@ Art. 7
 
 Besoldungstabelle
 
-Die Grundbesoldung des administrativen und technischen Personals sowie des Mittelbaus ist in einer Besoldungstabelle festgelegt, welche integraler Bestandteil der vorliegenden Verordnung ist (Anhang 1).
+Die Grundbesoldung des administrativen und technischen Personals sowie
+des Mittelbaus ist in einer Besoldungstabelle festgelegt, welche integraler
+Bestandteil der vorliegenden Verordnung ist (Anhang 1).
 1
 
 Die Grundbesoldung der Professorenschaft und der Generaldirektion ist in
 einer Besoldungstabelle festgelegt, welche integraler Bestandteil der vorliegenden Verordnung ist (Anhang 2).
 2
 
-Je nach finanzieller und wirtschaftlicher Situation der HES-SO Valais/Wallis kann die Anstellungsbehörde die Grundbesoldung in angepasster Weise
-bis höchstens fünf Prozent erhöhen oder vermindern.
+Je nach finanzieller und wirtschaftlicher Situation der HES-SO Valais/Wallis
+kann die Anstellungsbehörde die Grundbesoldung in angepasster Weise bis
+höchstens fünf Prozent erhöhen oder vermindern.
 3
 
-Die Reduktion der Grundbesoldung gemäss Absatz 3 des vorliegenden
-Artikels kann auf Entscheid der Anstellungsbehörde hin und je nach finanzieller Situation der Institution ohne Kompensation ganz oder teilweise nachgeholt werden.
+Die Reduktion der Grundbesoldung gemäss Absatz 3 des vorliegenden Artikels kann auf Entscheid der Anstellungsbehörde hin und je nach finanzieller Situation der Institution ohne Kompensation ganz oder teilweise nachgeholt werden.
 4
 
 Art. 8
@@ -141,7 +141,8 @@ Jede krankheitsbedingte Abwesenheit des Angestellten ist durch eine
 Krankheitsmeldung (ab dem 3. Tag durch ein ärztliches Zeugnis) zu rechtfertigen.
 1
 
-Die HES-SO Valais/Wallis schliesst für das unter Artikel 1 der vorliegenden Verordnung aufgeführte Personal eine Krankentaggeldversicherung ab.
+Die HES-SO Valais/Wallis schliesst für das unter Artikel 1 der vorliegenden
+Verordnung aufgeführte Personal eine Krankentaggeldversicherung ab.
 2
 
 Die Beiträge werden gleichmässig zwischen dem Arbeitnehmer und dem
@@ -153,7 +154,8 @@ Arbeitgeber aufgeteilt.
 Die Besoldung wird während 720 Tagen voll ausbezahlt.
 
 Angestellte mit einer befristeten Anstellung erhalten die Leistungen für die
-Dauer ihres Arbeitsvertrags ausbezahlt.
+Dauer ihres Arbeitsvertrags ausbezahlt, höchstens jedoch für die Dauer von
+720 Tagen. *
 5
 
 6
@@ -171,23 +173,27 @@ Art. 9
 
 Besoldung bei Unfall
 
-Die HES-SO Valais/Wallis schliesst für das unter Artikel 1 der vorliegenden Verordnung aufgeführte Personal eine Taggeldversicherung bei Unfall
-ab.
+Die HES-SO Valais/Wallis schliesst für das unter Artikel 1 der vorliegenden
+Verordnung aufgeführte Personal eine Taggeldversicherung bei Unfall ab.
 1
+
+Jede Abwesenheit infolge Unfall des Angestellten ist durch eine Unfallmeldung (ab dem 3. Tag durch ein ärztliches Zeugnis) zu rechtfertigen. *
+1bis
 
 2
 
 Die Besoldung wird während 720 Tagen voll ausbezahlt.
 
 Angestellte mit einer befristeten Anstellung erhalten die Leistungen für die
-Dauer ihres Arbeitsvertrags ausbezahlt.
+Dauer ihres Arbeitsvertrags ausbezahlt, höchstens jedoch für die Dauer von
+720 Tagen. *
 3
 
 4
 
 Die Versicherungsleistungen gehören dem Arbeitgeber.
 
-Nach Ablauf der in den obigen Absätzen erwähnten Lohnleistungen kommen die einschlägigen Bestimmungen der Vorsorgekasse zur Anwendung.
+Nach Ablauf der in den obigen Absätzen erwähnten Lohnleistungen kommen die einschlägigen Bestimmungen der Unfallversicherung und der Vorsorgekasse zur Anwendung. *
 5
 
 Art. 10
@@ -216,8 +222,7 @@ Sofern es die Finanzlage der HES-SO Valais/Wallis erfordert, kann die Anstellung
 oder nur teilweise auszubezahlen.
 2
 
-Die nicht vorgenommene Anpassung an die Teuerung kann je nach finanzieller Situation der Institution ohne Kompensation ganz oder teilweise
-nachgeholt werden.
+Die nicht vorgenommene Anpassung an die Teuerung kann je nach finanzieller Situation der Institution ohne Kompensation ganz oder teilweise nachgeholt werden.
 3
 
 4
@@ -231,7 +236,8 @@ Definition und Zweck
 Das Lehr- und Forschungspersonal sowie das administrative und technische Personal werden nach ihrer Leistung und ihrem Verhalten beurteilt.
 1
 
-Das für die Mitglieder der Generaldirektion geltende Beurteilungsverfahren wird vom Departement, das für Bildung zuständig ist, festgelegt.
+Das für die Mitglieder der Generaldirektion geltende Beurteilungsverfahren
+wird vom Departement, das für Bildung zuständig ist, festgelegt.
 2
 
 Die Beurteilung von Leistung und Verhalten ist ein Instrument der Personalführung.
@@ -253,7 +259,8 @@ die Verantwortung auf allen Stufen zu fördern und;
 die Effizienz des Personals durch eine Erhöhung der Kompetenzen
 und eine Förderung der Motivation im Rahmen einer vorausschauenden Kompetenzplanung zu steigern.
 
-Was die Mitglieder des Mittelbaus und des administrativen und technischen Personals betrifft, erlaubt die Beurteilung darüber hinaus die Anwendung eines individuellen Lohnsystems aufgrund der Leistung.
+Was die Mitglieder des Mittelbaus und des administrativen und technischen
+Personals betrifft, erlaubt die Beurteilung darüber hinaus die Anwendung eines individuellen Lohnsystems aufgrund der Leistung.
 5
 
 Art. 13
@@ -261,8 +268,7 @@ Art. 13
 Grundsatz und Verfahren
 
 Der direkte Vorgesetzte nimmt einmal jährlich eine individuelle Beurteilung
-der Leistung und des Verhaltens des Angestellten vor. Die Beurteilenden
-erwerben die dafür nötigen Kompetenzen in entsprechenden Schulungen.
+der Leistung und des Verhaltens des Angestellten vor. Die Beurteilenden erwerben die dafür nötigen Kompetenzen in entsprechenden Schulungen.
 1
 
 Bei Versäumnissen oder ungenügenden Leistungen ist der Beurteilende
@@ -292,16 +298,16 @@ die Festlegung der künftigen Arbeitsziele;
 die Zufriedenheit des Angestellten.
 
 Bei Versetzungen und Beförderungen, die zum Zeitpunkt der Beurteilung
-erfolgen, ist der neue direkte Vorgesetzte für dieselbe zuständig und arbeitet dabei mit dem bisherigen Vorgesetzten zusammen.
+erfolgen, ist der neue direkte Vorgesetzte für dieselbe zuständig und arbeitet
+dabei mit dem bisherigen Vorgesetzten zusammen.
 4
 
 Der Angestellte, der gleichzeitig in mehreren Abteilungen arbeitet, wird in
 jeder Abteilung beurteilt. Die einzelnen Beurteilungen werden je nach Beschäftigungsgrad gewichtet und das Resultat wird auf ein einziges Beurteilungsformular übertragen.
 5
 
-Das Beurteilungsblatt wird von dem/den Beurteilenden und dem Angestellten unterzeichnet. Letzterer bestätigt mit seiner Unterschrift, dass er von
-der Beurteilung Kenntnis genommen und das Beurteilungsgespräch stattgefunden hat. Bevor diese Formalität erfüllt ist, wird über die finanziellen
-Auswirkungen der Beurteilung nicht entschieden.
+Das Beurteilungsblatt wird von dem/den Beurteilenden und dem Angestellten unterzeichnet. Letzterer bestätigt mit seiner Unterschrift, dass er von der
+Beurteilung Kenntnis genommen und das Beurteilungsgespräch stattgefunden hat. Bevor diese Formalität erfüllt ist, wird über die finanziellen Auswirkungen der Beurteilung nicht entschieden.
 6
 
 Art. 14
@@ -309,16 +315,15 @@ Art. 14
 Überprüfungsgesuch
 
 Innert zehn Tagen nach dem Beurteilungsgespräch kann der Angestellte
-ein schriftliches Überprüfungsgesuch an die Anstellungsbehörde richten.
-Unter Vorbehalt der Einhaltung des Globalbudgets entscheidet diese nach
-Anhören des Angestellten letztinstanzlich. Der Angestellte kann sich auf
-sein Gesuch hin begleiten lassen. Die Anstellungsbehörde kann die Überprüfung des Falles an eine von ihr bezeichnete Arbeitsgruppe delegieren.
+ein schriftliches Überprüfungsgesuch an die Anstellungsbehörde richten. Unter Vorbehalt der Einhaltung des Globalbudgets entscheidet diese nach Anhören des Angestellten letztinstanzlich. Der Angestellte kann sich auf sein
+Gesuch hin begleiten lassen. Die Anstellungsbehörde kann die Überprüfung
+des Falles an eine von ihr bezeichnete Arbeitsgruppe delegieren.
 1
 
 Art. 15
 
-Beurteilungsstufen für den Mittelbau und das administrative
-und technische Personal
+Beurteilungsstufen für den Mittelbau und das administrative und
+technische Personal
 
 Die Beurteilungsstufen reichen für jedes Kriterium von A+ bis C und werden wie folgt umschrieben:
 1
@@ -328,14 +333,11 @@ b)
 c)
 d)
 
-6
-
 A+: Anforderungen der Stelle deutlich übertroffen;
 A: Anforderungen der Stelle erfüllt oder teilweise übertroffen;
 B: Anforderungen der Stelle teilweise erfüllt;
 C: Anforderungen der Stelle nicht erfüllt.
 
-414.702
 Art. 16
 
 Einzel- und Gesamtbeurteilung des Mittelbaus und des
@@ -345,6 +347,9 @@ Für jedes Kriterium und jedes Unterkriterium wird eine Einzelbeurteilung in
 ganzen Stufen (A+, A, B, oder C) vorgenommen.
 1
 
+6
+
+414.702
 Die Gesamtbeurteilung entspricht dem Durchschnitt der Einzelbeurteilungen und wird in ganzen Stufen vorgenommen (A+, A, B, oder C).
 2
 
@@ -355,8 +360,7 @@ Zuständigkeit
 Die Anstellungsbehörde genehmigt die Gewährung einer individuellen Erhöhung aufgrund der Leistung.
 1
 
-2.3 Erfahrungsanteile und individuelle Erhöhung aufgrund der
-Leistung
+2.3 Erfahrungsanteile und individuelle Erhöhung aufgrund der Leistung
 Art. 18
 
 Anfängliche Erhöhung
@@ -375,8 +379,9 @@ frühere Tätigkeit ohne Zusammenhang, insbesondere Jahre, die der
 Kindererziehung oder Pflege abhängiger Personen gewidmet waren:
 0.5 Prozent pro Jahr.
 
-Teile eines Jahres, in Monaten ausgedrückt, werden pro rata angerechnet.
 2
+
+Teile eines Jahres, in Monaten ausgedrückt, werden pro rata angerechnet.
 
 3
 
@@ -395,22 +400,20 @@ Globalbudgets für die individuelle Erhöhung aufgrund der Leistung und die
 Leistungsprämie auf die verschiedenen Abteilungen der Institution.
 1
 
-7
-
-414.702
-Die Erfahrungsanteile der Professorenschaft und der Generaldirektion
-werden gemäss Artikel 13 und 14 der vorliegenden Verordnung budgetiert
-und grundsätzlich automatisch gewährt.
+Die Erfahrungsanteile der Professorenschaft und der Generaldirektion werden gemäss Artikel 13 und 14 der vorliegenden Verordnung budgetiert und
+grundsätzlich automatisch gewährt.
 2
 
 Art. 20
 
 Erfahrungsanteile der Professorenschaft
 
-Die individuelle Erhöhung aufgrund der Erfahrungsanteile kann bei der
-Professorenschaft bis zur Maximalbesoldung von 145 Prozent erfolgen.
+Die individuelle Erhöhung aufgrund der Erfahrungsanteile kann bei der Professorenschaft bis zur Maximalbesoldung von 145 Prozent erfolgen.
 1
 
+7
+
+414.702
 Den Mitgliedern der Professorenschaft werden per 1. September gemäss
 Entscheid der Generaldirektion grundsätzlich Erfahrungsanteile gewährt,
 wobei folgender Grundsatz gilt:
@@ -422,16 +425,17 @@ b)
 2.5 Prozent der Grundbesoldung bis zu 135 Prozent;
 anschliessend 1 Prozent bis zu 145 Prozent.
 
-Die Mitglieder der Professorenschaft mit Erfahrungsa nteilen zwischen
-32.5 und 34 Prozent erhalten im folgenden Jahr einen so hohen Erfahrungsanteil, dass sie auf insgesamt 35 Prozent kommen. Die Mitglieder der
-Professorenschaft mit Erfahrungsanteilen zwischen 34 und 35 Prozent erhalten im folgenden Jahr einen Erfahrungsanteil von 1 Prozent. Vorbehalten bleibt die Anwendung eines Koeffizienten gemäss Artikel 17 der vorliegenden Verordnung.
+Die Mitglieder der Professorenschaft mit Erfahrungsa nteilen zwischen 32.5
+und 34 Prozent erhalten im folgenden Jahr einen so hohen Erfahrungsanteil,
+dass sie auf insgesamt 35 Prozent kommen. Die Mitglieder der Professorenschaft mit Erfahrungsanteilen zwischen 34 und 35 Prozent erhalten im folgenden Jahr einen Erfahrungsanteil von 1 Prozent. Vorbehalten bleibt die
+Anwendung eines Koeffizienten gemäss Artikel 17 der vorliegenden Verordnung.
 3
 
 Bei nachweislich ungenügenden Leistungen zum Zeitpunkt des Beurteilungsgesprächs kann die Anstellungsbehörde die Erhöhung der Erfahrungsanteile kürzen oder streichen.
 4
 
-Die Generaldirektion kann das Besoldungssystem anpassen und es an
-die Leistungen knüpfen.
+Die Generaldirektion kann das Besoldungssystem anpassen und es an die
+Leistungen knüpfen.
 5
 
 Die Erhöhung der Erfahrungsanteile beginnt am 1. September des akademischen Jahrs nach Dienstantritt, sofern dieser mindestens sechs Monate
@@ -442,16 +446,12 @@ Art. 21
 
 Erfahrungsanteile der Generaldirektion
 
-Die individuelle Erhöhung aufgrund der Erfahrungsanteile kann beim Direktor der HES-SO Valais/Wallis bis zur Maximalbesoldung von 118 Prozent
-erfolgen.
+Die individuelle Erhöhung aufgrund der Erfahrungsanteile kann beim Direktor der HES-SO Valais/Wallis bis zur Maximalbesoldung von 118 Prozent erfolgen.
 1
 
 Die individuelle Erhöhung aufgrund der Erfahrungsanteile kann bei den Direktoren der Hochschulen bis zur Maximalbesoldung von 115 Prozent erfolgen.
 2
 
-8
-
-414.702
 Den Mitgliedern der Generaldirektion werden per 1. September grundsätzlich Erfahrungsanteile gewährt, wobei folgender Grundsatz gilt:
 3
 
@@ -466,6 +466,9 @@ Vorbehalten bleibt die Anwendung eines Koeffizienten gemäss Artikel 17
 der vorliegenden Verordnung.
 4
 
+8
+
+414.702
 Die Erhöhung der Erfahrungsanteile beginnt am 1. September des akademischen Jahrs nach Dienstantritt, sofern dieser mindestens sechs Monate
 vor Beginn des akademischen Jahres erfolgt ist.
 5
@@ -486,10 +489,7 @@ Globalbudgets eine progressive individuelle Erhöhung aufgrund seiner Leistung, 
 wird:
 2
 
-Gesamtbeurteilung Individuelle
-
-Erhöhung (auf den Zehntel gerundet)
-
+Gesamtbeurteilung Individuelle Erhöhung (auf den Zehntel gerundet)
 A+
 
 2.5 - 3.0%
@@ -511,13 +511,9 @@ seine erworbenen Erhöhungen.
 3
 
 Die individuelle Erhöhung aufgrund der Leistung beginnt am 1. Januar des
-dem Dienstantritt folgenden Jahres, sofern dieser spätestens am 30. Juni
-erfolgte.
+dem Dienstantritt folgenden Jahres, sofern dieser spätestens am 30. Juni erfolgte.
 4
 
-9
-
-414.702
 Art. 23
 
 Koeffizient
@@ -528,6 +524,9 @@ Koeffizienten von 0.6 bis 1.4 anwenden. Ohne gegenteiligen Beschluss ist
 der massgebende Koeffizient 1.
 1
 
+9
+
+414.702
 2.4 Leistungsprämie für den Mittelbau und das administrative und
 technische Personal
 Art. 24
@@ -535,7 +534,8 @@ Art. 24
 Definition und Grundsatz
 
 Der Angestellte, der das Besoldungsmaximum erreicht hat, kann aufgrund
-seiner Leistungen und seines Verhaltens (Qualifikation) in den Genuss einer Leistungsprämie gelangen.
+seiner Leistungen und seines Verhaltens (Qualifikation) in den Genuss einer
+Leistungsprämie gelangen.
 1
 
 Die Leistungsprämie wird jährlich aufgrund der Beurteilung des Vorjahres
@@ -550,7 +550,8 @@ Die Leistungsprämie ist Bestandteil der Besoldung und wird je hälftig in
 den Monaten Januar und Juni ausbezahlt.
 4
 
-Die Bestimmungen der PKWAL zu Beiträgen auf Leistungsprämien bleiben vorbehalten.
+Die Bestimmungen der PKWAL zu Beiträgen auf Leistungsprämien bleiben
+vorbehalten.
 5
 
 Art. 25
@@ -577,12 +578,12 @@ jenem Jahr, in dem das Maximum erreicht wird; dies sofern alle Voraussetzungen e
 der nicht gewährten individuellen Erhöhung.
 2
 
-10
-
-414.702
 Im Falle einer Beanstandung gilt dasselbe Verfahren wie bei der Gewährung der individuellen Erhöhung.
 3
 
+10
+
+414.702
 Art. 26
 
 Berechnungsgrundlage
@@ -593,8 +594,7 @@ individuellen Erhöhung aufgrund der Leistung gemäss Entscheid der Anstellungsb
 
 Gesamtbeurteilung
 
-Leistungsprämie (auf den Zehntel
-gerundet)
+Leistungsprämie (auf den Zehntel gerundet)
 
 A+
 
@@ -634,9 +634,6 @@ Zuständigkeit
 
 Die Anstellungsbehörde genehmigt die Gewährung von Leistungsprämien.
 
-11
-
-414.702
 2.5 Dreizehnter Monatslohn
 Art. 29
 
@@ -650,10 +647,14 @@ Dieser entspricht einem Zwölftel der jährlichen Besoldung, die sich zusammense
 2
 
 a)
+
+Grundbesoldung;
+11
+
+414.702
 b)
 3
 
-Grundbesoldung;
 individuelle Erhöhung oder Erfahrungsanteil.
 
 Er wird im Monat Dezember ausbezahlt.
@@ -680,37 +681,38 @@ Dem Angestellten, der ein noch nicht schulpflichtiges Kind zur Adoption
 aufnimmt, wird Urlaub zur Adoption gewährt.
 4
 
-Falls die Abwesenheit aus medizinischen Gründen, welche durch ein ärztliches Zeugnis belegt werden, länger als sechzehn Wochen dauert, gelten
-die Regelungen bezüglich der Besoldung bei Krankheit ab dem ersten Tag
-der Abwesenheit.
+Falls die Abwesenheit aus medizinischen Gründen, welche durch ein ärztliches Zeugnis belegt werden, länger als sechzehn Wochen dauert, gelten die
+Regelungen bezüglich der Besoldung bei Krankheit ab dem ersten Tag der
+Abwesenheit.
 5
 
 Die Besoldung bei Mutterschaft wird nicht ausgerichtet, wenn das Dienstverhältnis zum Zeitpunkt der Niederkunft nicht mehr besteht oder suspendiert ist.
 6
 
-Falls eine Angestellte für eine befristete Dauer angestellt ist und die Geburt vor dem Ende des Arbeitsverhältnisses stattfindet, wird die Besoldung
-bei Mutterschaft bis Ende des Arbeitsverhältnisses ausgerichtet.
+Falls eine Angestellte für eine befristete Dauer angestellt ist und die Geburt
+vor dem Ende des Arbeitsverhältnisses stattfindet, wird die Besoldung bei
+Mutterschaft bis Ende des Arbeitsverhältnisses ausgerichtet.
 7
 
-12
-
-414.702
-Die Angestellte, die einen Besoldungsanspruch bei Mutterschaft von sechzehn Wochen hat, kann eine Vorleistung der Besoldung bei Mutterschaft
-bis zu höchstens zwei Wochen verlangen.
+Die Angestellte, die einen Besoldungsanspruch bei Mutterschaft von sechzehn Wochen hat, kann eine Vorleistung der Besoldung bei Mutterschaft bis
+zu höchstens zwei Wochen verlangen.
 8
 
 Art. 31
 
 Mutterschaftsentschädigung
 
-Die im Art. 16bis des Bundesgesetzes über den Erwerbersatz für Dienstleistende und bei Mutterschaft vom 25. September 1952 vorgesehene Mutterschaftsentschädigung fällt an die HES-SO Valais/Wallis, solange diese
-die Besoldung ausrichtet.
+Die im Art. 16bis des Bundesgesetzes über den Erwerbersatz für Dienstleistende und bei Mutterschaft vom 25. September 1952 vorgesehene Mutterschaftsentschädigung fällt an die HES-SO Valais/Wallis, solange diese die
+Besoldung ausrichtet.
 1
 
-Wird die Besoldung nicht mehr ausbezahlt, so ist ein eventueller Saldo
-der Mutterschaftsentschädigung direkt durch die Angestellte einzufordern.
+Wird die Besoldung nicht mehr ausbezahlt, so ist ein eventueller Saldo der
+Mutterschaftsentschädigung direkt durch die Angestellte einzufordern.
 2
 
+12
+
+414.702
 Art. 32
 
 Familienzulagen
@@ -736,7 +738,8 @@ Der Betrag dieser Zulage entspricht jener der Kinderzulage gemäss der
 kantonalen Gesetzgebung über die Familienzulagen.
 2
 
-Die Verwaltung und Ausrichtung der Sozialzulage für ein erwerbsunfähiges Kind ist durch die HES-SO Valais/Wallis sichergestellt.
+Die Verwaltung und Ausrichtung der Sozialzulage für ein erwerbsunfähiges
+Kind ist durch die HES-SO Valais/Wallis sichergestellt.
 3
 
 Art. 34
@@ -747,24 +750,21 @@ Spezielle Arbeitsbedingungen können für schwangere Frauen vorgesehen
 werden, um ihre Gesundheit und diejenige des Kindes zu schützen.
 1
 
-13
-
-414.702
 Art. 35
 
 Bedingungen während der Stillzeit
 
 Der gesamte Zeitaufwand für das Stillen gilt als bezahlte Arbeitszeit, wenn
 die Angestellte ihr Kind während dem ersten Lebensjahr an ihrem Arbeitsort
-stillt. Die gleichen Regeln gelten, wenn die Angestellte eine Milchpumpe
-verwendet.
+stillt. Die gleichen Regeln gelten, wenn die Angestellte eine Milchpumpe verwendet.
 1
 
 Wenn sich die Angestellte für das Stillen von ihrem Kind während dem 1.
-Lebensjahr vom Arbeitsort entfernt, so hat sie das Recht auf einen bezahlten Urlaub, welcher 50 Prozent der Abwesenheit zum Stillen entspricht,
-aber maximal 1 Stunde pro Stillperiode. Die Arbeitszeiten der Angestellten
-sind so festzulegen, dass die Abwesenheiten während der Arbeitszeit so
-gering wie möglich gehalten werden können.
+Lebensjahr vom Arbeitsort entfernt, so hat sie das Recht auf einen bezahlten
+Urlaub, welcher 50 Prozent der Abwesenheit zum Stillen entspricht, aber
+maximal 1 Stunde pro Stillperiode. Die Arbeitszeiten der Angestellten sind
+so festzulegen, dass die Abwesenheiten während der Arbeitszeit so gering
+wie möglich gehalten werden können.
 2
 
 Art. 36
@@ -774,6 +774,9 @@ Urlaub bei Adoption
 Der in Artikel 30 Absatz 4 der vorliegenden Verordnung vorgesehene Urlaub zur Adoption gilt gleichermassen für männliches und weibliches Personal.
 1
 
+13
+
+414.702
 2
 
 Seine Dauer beträgt drei Viertel des Mutterschaftsurlaubs.
@@ -782,12 +785,12 @@ Der Adoptionsurlaub wird wirksam, sobald sich das Kind am Wohnsitz in
 der Schweiz befindet.
 3
 
-Der Urlaub kann bis höchstens zwei Wochen vorbezogen werden, um
-Vorkehrungen im Hinblick auf die Adoption zu treffen.
+Der Urlaub kann bis höchstens zwei Wochen vorbezogen werden, um Vorkehrungen im Hinblick auf die Adoption zu treffen.
 4
 
-Abgesehen von den zwei Wochen, welche vorbezogen werden können,
-um Adoptionsvorkehrungen zu treffen, kann der Adoptionsurlaub nicht aufgeteilt werden.
+Abgesehen von den zwei Wochen, welche vorbezogen werden können, um
+Adoptionsvorkehrungen zu treffen, kann der Adoptionsurlaub nicht aufgeteilt
+werden.
 5
 
 Falls beide Adoptiveltern Anspruch auf einen Adoptionsurlaub im Sinne der
@@ -799,14 +802,54 @@ Art. 37
 
 Vaterschaftsurlaub
 
-Ein Vaterschaftsurlaub von zehn Arbeitstagen wird gegen Vorweisung einer Kopie der Geburtsurkunde oder der Vaterschaftsanerkennung gewährt,
-wobei der Sonderurlaub spätestens in den zwei auf das Datum der Niederkunft folgenden Monaten oder der Rückkehr des Kindes bei verlängertem
-Spitalaufenthalt desselben an den Familienwohnsitz zu beziehen ist.
+Ein Vaterschaftsurlaub von 10 Arbeitstagen wird gegen Vorweisung einer
+Kopie der Geburtsurkunde oder der Vaterschaftsanerkennung gewährt, wobei der Sonderurlaub spätestens in den 6 auf das Datum der Niederkunft folgenden Monaten oder der Rückkehr des Kindes bei verlängertem Spitalaufenthalt desselben an den Familienwohnsitz zu beziehen ist. *
 1
+
+Diese Tage können unter Berücksichtigung der Organisation der Abteilung
+wochenweise oder einzeln bezogen werden. *
+2
+
+Die Entschädigung der Ausgleichskasse gehört dem Arbeitgeber, der weiterhin den vollen Lohn auszahlt. *
+3
+
+Art. 37a * Urlaub für die Betreuung eines Kindes, das durch Krankheit
+oder Unfall in seiner Gesundheit stark beeinträchtigt ist
+Hat der Angestellte Anspruch auf eine Betreuungsentschädigung im Sinne
+der Artikel 16n bis 16s des EOG, weil sein Kind wegen Krankheit oder Unfall
+gesundheitlich schwer beeinträchtigt ist, so hat er Anspruch auf einen
+Betreuungsurlaub von höchstens 14 Wochen.
+1
+
+Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu
+beziehen. Die Rahmenfrist beginnt mit dem Tag, für den die erste Entschädigung ausbezahlt wird.
+2
+
+Wenn beide Elternteile arbeiten, hat jeder Anspruch auf einen Betreuungsurlaub von bis zu 7 Wochen. Sie können vereinbaren, den Urlaub auf andere
+Weise zu teilen.
+3
 
 14
 
 414.702
+Der Urlaub kann auf einmal oder tageweise bezogen werden, wobei die
+Organisation der Abteilung so weit wie möglich zu berücksichtigen ist.
+4
+
+Die Entschädigung der Ausgleichskasse gehört dem Arbeitgeber, welcher
+weiterhin den vollen Lohn auszahlt.
+5
+
+Stellt die Ausgleichskasse fest, dass der Mitarbeiter die Kriterien für die
+Gewährung einer Betreuungsentschädigung im Sinne der Artikel 16n bis 16s
+EOG nicht erfüllt, so gilt der Urlaub, den er genommen hätte, als unbezahlter
+Urlaub beziehungsweise als Kompensation seines Zeitguthabens, seiner Urlaubstage und/oder seines Diensttreueurlaubs.
+6
+
+7
+
+Die Artikel 16n bis 16s EOG sind anwendbar.
+
 Art. 38
 
 Besoldung bei Militär- oder Zivilschutzdienst
@@ -830,8 +873,7 @@ Art. 39
 Lohnfortzahlung im Todesfall
 
 Stirbt ein Angestellter im Dienste der HES-SO Valais/Wallis, so wird der
-Familie, sofern der Angestellte ihr gegenüber eine Unterstützungspflicht erfüllt hat, während dreier Monaten weiterhin Lohn ausbezahlt, wobei die
-Leistungen der Vorsorgekasse abgezogen werden.
+Familie, sofern der Angestellte ihr gegenüber eine Unterstützungspflicht erfüllt hat, während dreier Monaten weiterhin Lohn ausbezahlt, wobei die Leistungen der Vorsorgekasse abgezogen werden.
 1
 
 2.7 Ausserordentliche Anerkennung
@@ -841,10 +883,13 @@ Ausserordentliche Anerkennung
 
 Als Zeichen einer ausserordentlichen Anerkennung kann einem Mitglied
 des administrativen und technischen Personals oder des Mittelbaus eine
-Prämie bis maximal 1'000 Franken oder zusätzlicher Urlaub bis maximal
-drei Tage gewährt werden.
+Prämie bis maximal 1'000 Franken oder zusätzlicher Urlaub bis maximal drei
+Tage gewährt werden.
 1
 
+15
+
+414.702
 Die ausserordentliche Anerkennung wird für aussergewöhnliche Leistungen oder aussergewöhnliches Verhalten gewährt.
 2
 
@@ -857,9 +902,6 @@ der Anstellungsbehörde im Rahmen des für die individuelle Erhöhung aufgrund d
 Globalbudgets gewährt.
 4
 
-15
-
-414.702
 Die Anstellungsbehörde kann ebenfalls eine aussergewöhnliche Anerkennung zwischen mehreren Angestellten aufteilen und zwar im Minimum 200
 Franken oder einen Tag zusätzlichen Urlaub pro Angestellten.
 5
@@ -870,30 +912,51 @@ Es besteht kein Anrecht auf eine ausserordentliche Anerkennung und deren Gewähr
 2.8 Andere Entschädigungen
 Art. 41
 
-Vertretung bei Abwesenheit, befristete Vertretung und Entschädigung für die Stellvertretung
+Vertretung bei Abwesenheit eines Mitglieds des administrativen
+oder technischen Personals oder des Mittelbaus, befristete Vertretung und Entschädigung für die Stellvertretung *
 
-Im Falle vorübergehender Abwesenheit eines Mitglieds des administrativen oder technischen Personals oder des Mittelbaus infolge Krankheit, Unfall, Militärdienst, Ferien, bezahltem Urlaub oder ähnlichen Gründen hat der
-für die Vertretung bezeichnete Angestellte die Arbeit des Abwesenden ohne
-Anspruch auf besonderes Entgelt zu erledigen. Ausgenommen ist die Ausübung einer Führungsaufgabe.
+Im Falle vorübergehender Abwesenheit eines Mitglieds des administrativen
+oder technischen Personals oder des Mittelbaus infolge Krankheit, Unfall,
+Militärdienst, Ferien, bezahltem Urlaub oder ähnlichen Gründen hat der für
+die Vertretung bezeichnete Angestellte die Arbeit des Abwesenden ohne Anspruch auf besonderes Entgelt zu erledigen. Ausgenommen ist die Ausübung einer Führungsaufgabe.
 1
 
-Für Vertretungen von mehr als sechs Monaten kann ab dem siebten Monat eine Entschädigung gewährt werden. Zusätzliche Führungsaufgaben
-können ab dem 1. Monat entschädigt werden.
+Für Vertretungen von mehr als sechs Monaten kann ab dem siebten Monat
+eine Entschädigung gewährt werden. Zusätzliche Führungsaufgaben können ab dem 1. Monat entschädigt werden.
 2
 
-Im Allgemeinen entspricht der Betrag der Entschädigung der Differenz
-zwischen dem Minimum der für die Grundfunktion vorgesehenen Entlöhnung und dem Minimum des Lohnes der Funktion, in welcher die Vertretung stattfindet.
+Im Allgemeinen entspricht der Betrag der Entschädigung der Differenz zwischen dem Minimum der für die Grundfunktion vorgesehenen Entlöhnung
+und dem Minimum des Lohnes der Funktion, in welcher die Vertretung stattfindet.
 3
 
 Die Gewährung einer Entschädigung wird von der Anstellungsbehörde auf
 Vorschlag der HR-Abteilung der HES-SO Valais/Wallis entschieden.
 4
 
+16
+
+414.702
+Art. 41a * Vertretung bei Abwesenheit eines Mitglieds der Professorenschaft, befristete Vertretung und Entschädigung für die Stellvertretung
+Im Falle einer vorübergehenden längeren Abwesenheit eines Mitglieds der
+Professorenschaft infolge Krankheit, Unfalls, Militärdienstes, Studienurlaubs,
+unbezahlten Urlaubs oder aus ähnlichen Gründen hat der für die Vertretung
+bezeichnete Angestellte die Arbeit des Abwesenden zu erledigen. Der Vorgesetzte vergewissert sich der Kompetenzen des für die Vertretung bezeichneten Angestellten und nimmt die Vertretungsstunden in das Pflichtenblatt
+des laufenden, möglicherweise des folgenden akademischen Jahres auf.
+1
+
+Ausnahmsweise kann für die Dauer der Vertretung eines Mitglieds der Professorenschaft eine Entschädigung gewährt werden. Diese wird auf der
+Grundlage des Stundenansatzes des bezeichneten Angestellten berechnet.
+2
+
+Die Gewährung einer Entschädigung wird von der Anstellungsbehörde auf
+Vorschlag der HR-Abteilung der HES-SO Valais/Wallis entschieden.
+3
+
 Art. 42 *
 
 Ausserordentliche Anerkennung
 
-Als Zeichen einer ausserordentlichen Anerkennung kann einem Angestellten, der Mitglied des Lehrkörpers ist, eine Prämie bis maximal 5'000 Fran ken gewährt werden.
+Als Zeichen einer ausserordentlichen Anerkennung kann einem Angestellten, der Mitglied des Lehrkörpers ist, eine Prämie bis maximal 5'000 Franken gewährt werden.
 1
 
 Die ausserordentliche Anerkennung wird für aussergewöhnliche Leistungen oder aussergewöhnliches Verhalten gewährt.
@@ -903,29 +966,29 @@ Ein Angestellter oder maximal fünf Prozent der Angestellten, die Mitglieder
 des Lehrkörpers einer Hochschule sind, können pro Jahr in den Genuss einer ausserordentlichen Anerkennung kommen.
 3
 
-16
-
-414.702
 Auf Vorschlag der betreffenden Vorgesetzten wird diese Anerkennung von
 der Anstellungsbehörde im Rahmen des dazu zur Verfügung stehenden
 Budgetbetrags gewährt.
 4
 
 Die Anstellungsbehörde kann eine aussergewöhnliche Anerkennung ebenfalls zwischen mehreren Angestellten aufteilen, wobei pro Angestellter mindestens 1'000 Franken gewährt werden. In diesem Fall kann von der
-Höchstzahl der Begünstigten, wie in Absatz 3 des vorliegenden Artikels definiert, unter Vorbehalt des dazu zur Verfügung stehenden Budgetbetrags
-abgewichen werden.
+Höchstzahl der Begünstigten, wie in Absatz 3 des vorliegenden Artikels definiert, unter Vorbehalt des dazu zur Verfügung stehenden Budgetbetrags abgewichen werden.
 5
 
 Es besteht kein Anrecht auf eine ausserordentliche Anerkennung und deren Gewährung bzw. Nicht-Gewährung kann nicht angefochten werden.
 6
 
+17
+
+414.702
 Art. 43
 
 Entschädigungen für zusätzliche Verantwortlichkeiten
 
-Die FH-Professoren, welche die Verantwortung für einen Studiengang
-oder ein Institut tragen, können für die zusätzliche Verantwortung entschädigt werden, wobei diese Entschädigung höchstens 5 Prozent des Lohnmaximums eines ordentlichen FH-Professors, exkl. 13. Monatslohn, beträgt.
-Sie wird in in zwölf Monatsraten ausbezahlt. *
+Die FH-Professoren, welche die Verantwortung für einen Studiengang oder
+ein Institut tragen, können für die zusätzliche Verantwortung entschädigt
+werden, wobei diese Entschädigung höchstens 5 Prozent des Lohnmaximums eines ordentlichen FH-Professors, exkl. 13. Monatslohn, beträgt. Sie
+wird in in zwölf Monatsraten ausbezahlt. *
 1
 
 Die von der Anstellungsbehörde festgelegte Entschädigung ist kein Lohnbestandteil und daher auch nicht pensionskassenbeitragspflichtig. *
@@ -940,8 +1003,7 @@ Art. 44
 Überzeit
 
 Der Begriff Überzeit findet bei den Mitgliedern der Generaldirektion, der
-Professorenschaft und den Verantwortlichen der zentralen Dienste keine
-Anwendung.
+Professorenschaft und den Verantwortlichen der zentralen Dienste keine Anwendung.
 1
 
 Wenn die Umstände ausnahmsweise das Leisten von Überzeit verlangen,
@@ -959,9 +1021,6 @@ Jährlich am 31. Dezember werden die Überstunden, welche 100 Stunden
 übersteigen, gestrichen.
 4
 
-17
-
-414.702
 Angestellte, die in den Besoldungsklassen 1 bis 6 eingereiht sind, dürfen
 Überzeit nur durch Freizeit kompensieren.
 5
@@ -973,13 +1032,18 @@ Art. 45
 
 Pikettdienst - Definition
 
-Der Pikettdienst verpflichtet das Personal, sich ausserhalb der ordentlichen Arbeitszeit für den Arbeitgeber bereitzuhalten, um nötigenfalls unverzüglich verfügbar zu sein.
+Der Pikettdienst verpflichtet das Personal, sich ausserhalb der ordentlichen
+Arbeitszeit für den Arbeitgeber bereitzuhalten, um nötigenfalls unverzüglich
+verfügbar zu sein.
 1
 
 2
 
+18
+
 Pikettdienst umfasst den Bereitschaftsdienst oder den Präsenzdienst.
 
+414.702
 Bei Bereitschaftsdienst muss sich das Personal am Wohnort oder in dessen Umgebung aufhalten und erreichbar sein.
 3
 
@@ -998,31 +1062,51 @@ Die Modalitäten zur pauschalen Vergütung von Bereitschaftsdienst und
 Einsatzzeit einschliesslich Reisezeit werden von der Generaldirektion festgelegt.
 1
 
+Art. 46a * Flexibles Rentenalter
+Die HES-SO Valais/Wallis bietet ihren Angestellten die Möglichkeit eines
+flexiblen Rentenalters zwischen 58 und 70 Jahren.
+1
+
 Art. 47
 
 Herabsetzung des Beschäftigungsgrades vor der Pensionierung
 
-Der Angestellte, der in den letzten fünf Jahren einen Beschäftigungsgrad
-von über 50 Prozent hatte, kann auf sein Gesuch hin ermächtigt werden,
-seine Tätigkeit in den letzten fünf Jahren vor Erreichung der ordentlichen
-Alterslimite um höchstens 20 Prozent im Vergleich zum durchschnittlichen
-Beschäftigungsgrad herabzusetzen.
+Derm Angestellten, der in den 5 Jahren vor Erreichen des flexiblen Rentenalters einen durchschnittlichen Beschäftigungsgrad von mindestens 50 Prozent hatte, kann erlaubt werden, seine Tätigkeit während höchstens 5 aufeinanderfolgenden Jahren um höchstens 20 Prozent im Vergleich zu seinem
+ordentlichen Beschäftigungsgrad herabzusetzen. *
 1
 
-Nach der Herabsetzung muss der Beschäftigungsgrad mindestens 50
-Prozent betragen.
+Nach der Herabsetzung muss der Beschäftigungsgrad mindestens 50 Prozent betragen.
 2
 
 Diese Herabsetzung des Beschäftigungsgrades hat eine entsprechende
 Verminderung der Besoldung zur Folge.
 3
 
-18
+Die HES-SO Valais/Wallis übernimmt für den Teil des herabgesetzten Beschäftigungsgrades die Bezahlung sämtlicher Beiträge an die berufliche Vorsorge, nämlich der Arbeitgeber- und Arbeitnehmerbeiträge, um das versicherte Gehalt auf dem früheren Stand zu halten.
+4
+
+19
 
 414.702
-Die HES-SO Valais/Wallis übernimmt für den Teil des herabgesetzten Beschäftigungsgrades die Bezahlung sämtlicher Beiträge an die berufliche
-Vorsorge, nämlich der Arbeitgeber- und Arbeitnehmerbeiträge, um das versicherte Gehalt auf dem früheren Stand zu halten.
+Art. 47a * Herabsetzung des Beschäftigungsgrades nach Geburt oder Adoption
+Die Mitarbeitenden haben nach der Geburt oder Adoption eines oder mehrerer Kinder Anspruch auf eine Herabsetzung des Beschäftigungsgrades in
+ihrer Funktion um bis zu 20 Prozent bis zu einem verbleibenden Beschäftigungsgrad von 60 Prozent.
+1
+
+Der Anspruch auf Herabsetzung des Beschäftigungsgrades muss innerhalb von 12 Monaten nach der Geburt oder der Adoption des Kindes geltend
+gemacht werden.
+2
+
+Die Arbeit mit herabgesetztem Beschäftigungsgrad beginnt spätestens am
+ersten Tag nach Ablauf der in Absatz 2 erwähnten Frist von 12 Monaten.
+3
+
+Die Anstellungsbehörde kann mittels Richtlinie Kategorien von Mitarbeitenden festlegen, die von der Anwendung der Bestimmungen dieses Artikels
+ausgenommen sind.
 4
+
+Falls die Organisation es erlaubt, kann die Anstellungsbehörde einen Beschäftigungsgrad von weniger als 60 Prozent genehmigen.
+5
 
 3 Spesenentschädigung
 Art. 48
@@ -1038,19 +1122,22 @@ Art. 49
 
 Klassifikationskommission
 
-Die Klassifikationskommission wird von der Generaldirektion nach Anhören der betroffenen Kreise gebildet. Den Vorsitz übernimmt der Verantwortliche der HR-Abteilung der HES-SO Valais/Wallis. Sie besteht aus fünf Mit gliedern und setzt sich wie folgt zusammen:
+Die Klassifikationskommission wird von der Generaldirektion nach Anhören
+der betroffenen Kreise gebildet. Den Vorsitz übernimmt der Verantwortliche
+der HR-Abteilung der HES-SO Valais/Wallis. Sie besteht aus fünf Mitgliedern und setzt sich wie folgt zusammen:
 1
 
 a)
-b)
-c)
+der Verantwortliche der HR-Abteilung der HES-SO Valais/Wallis;
+b) * 2 Vertreter eines anerkannten Personalverbands (1x Lehr- und Forschungspersonal, 1x administratives und technisches Personal);
+c) * …
+20
+
+414.702
 d)
 
 2
 
-der Verantwortliche der HR-Abteilung der HES-SO Valais/Wallis;
-ein Vertreter des anerkannten Verbands des Personals;
-ein Vertreter des Verbands für Höheres Berufsschulwesen;
 zwei Vertreter aus dem Kader der HES-SO Valais/Wallis, nämlich der
 Studiengangsleiter, der Institutsleiter oder der Verantwortliche eines
 zentralen Dienstes.
@@ -1067,9 +1154,6 @@ Zuordnung und Neubewertung einer bestehenden Funktion
 
 Jede Funktion wird in eine Funktionskette eingereiht.
 
-19
-
-414.702
 Die Einreihung wird bestimmt durch die verlangte Ausbildung und Erfahrung, die geistige Anforderung, die mit der Funktion verbundene Verantwortung, die psychische und körperliche Anforderung und Belastung sowie die
 Umwelteinflüsse, denen der Angestellte ausgesetzt ist.
 2
@@ -1082,45 +1166,44 @@ Art. 51
 Lohnbegehren
 
 Sämtliche Lohnbegehren werden einmal jährlich geprüft. Diese Begehren
-sind bis zum 31. Januar bei der HR-Abteilung der HES-SO Valais/Wallis
-einzureichen. Sie werden durch die Klassifikationskommission zuhanden
-der Anstellungsbehörde behandelt, womit eine allfällige Änderung auf den
-1. Januar des Folgejahres in Kraft treten kann.
+sind bis zum 31. Januar bei der HR-Abteilung der HES-SO Valais/Wallis einzureichen. Sie werden durch die Klassifikationskommission zuhanden der
+Anstellungsbehörde behandelt, womit eine allfällige Änderung auf den 1. Januar des Folgejahres in Kraft treten kann.
 1
 
 Art. 52
 
 Zuständigkeit für die Einreihung einer Funktion
 
-Die Anstellungsbehörde reiht die neuen und die neu zu bewertenden
-Funktionen auf Vormeinung der Klassifikationskommission in die zutreffenden Besoldungsklassen ein.
+Die Anstellungsbehörde reiht die neuen und die neu zu bewertenden Funktionen auf Vormeinung der Klassifikationskommission in die zutreffenden
+Besoldungsklassen ein.
 1
 
-Die Anstellungsbehörde ist dafür zuständig, die Funktionsketten der Institution umzusetzen und anzupassen. Dabei stützt sie sich grundsätzlich
-auf die entsprechenden Funktionsketten des Staates Wallis und holt die
-Vormeinung der Klassifikationskommission ein.
+Die Anstellungsbehörde ist dafür zuständig, die Funktionsketten der Institution umzusetzen und anzupassen. Dabei stützt sie sich grundsätzlich auf die
+entsprechenden Funktionsketten des Staates Wallis und holt die Vormeinung der Klassifikationskommission ein.
 2
 
+21
+
+414.702
 5 Arbeitszeit, Ferien, Sonderurlaube und andere Urlaube
 Art. 53
 
 Arbeitsdauer
 
-Die wöchentliche Arbeitsdauer der Mitglieder der Generaldirektion, der
-Professorenschaft, des Mittelbaus sowie des administrativen und technischen Personals mit einer Vollzeitanstellung beträgt 41 Stunden.
+Die wöchentliche Arbeitsdauer der Mitglieder der Generaldirektion, der Professorenschaft, des Mittelbaus sowie des administrativen und technischen
+Personals mit einer Vollzeitanstellung beträgt 41 Stunden.
 1
 
 Teilzeitangestellte, deren Beschäftigungsgrad in einer Anstellungsverfügung festgelegt ist, widmen ihren Aufgaben jene Zeit, für die sie angestellt
 wurden.
 2
 
-20
-
-414.702
-Die Direktoren der Hochschulen und die Mitglieder der Professorenschaft
-setzen mindestens 160 Stunden ihres massgebenden Jahresaufwands gemäss Pflichtenblatt für ihre individuelle Weiterbildung ein. Dieser Anspruch
-ist proportional zum Beschäftigungsgrad und kann sich gestützt auf die von
-der HES-SO erlassenen Bestimmungen ändern.
+Die Direktoren der Hochschulen und die Mitglieder der Professorenschaft,
+mit Ausnahme der Lehrbeauftragten, setzen mindestens 160 Stunden ihres
+massgebenden Jahresaufwands gemäss Pflichtenblatt für ihre individuelle
+Weiterbildung ein. Dieser Anspruch ist proportional zum Beschäftigungsgrad
+und kann sich gestützt auf die von der HES-SO erlassenen Bestimmungen
+ändern. *
 3
 
 Art. 54
@@ -1163,6 +1246,9 @@ Um die gute Ausführung der Arbeit nicht zu stören, werden Absenzen und
 Ferien im Einverständnis mit der Direktion festgelegt.
 4
 
+22
+
+414.702
 Art. 55
 
 Sonderurlaube
@@ -1175,6 +1261,10 @@ a)
 
 b)
 
+c)
+
+d)
+
 im Todesfall:
 1.
 fünf Arbeitstage: Ehegatte, Konkubinatspartner, eigene Kinder,
@@ -1186,21 +1276,14 @@ im Todesfall, wenn die Beerdigung auf einen Arbeitstag fällt:
 1.
 in Tag: Grosskinder, Grosseltern, Urgrosseltern, Schwager oder
 Schwägerin, Onkel, Tante, Neffe, Nichte,
-
-21
-
-414.702
 2.
-c)
-
-d)
-
 ein halber Tag: Vetter oder Base im 1. Grad, Pate, Patin, Patenkind;
 bei Hochzeit:
 1.
 sechs Arbeitstage: bei der eigenen Heirat (zu beziehen spätestens ein Jahr nach der zivilen Hochzeit),
 2.
-ein Tag: bei Familienangehörigen in aufsteigender und absteigen der Linie (Kinder und Grosskinder, Bruder oder Schwester,
+ein Tag: bei Familienangehörigen in aufsteigender und absteigen
+der Linie (Kinder und Grosskinder, Bruder oder Schwester,
 Schwager oder Schwägerin), unter der Bedingung, dass die Feier an einem Arbeitstag stattfindet;
 Umzug der Hauptwohnung: ein Tag.
 
@@ -1225,6 +1308,9 @@ Ehepaare oder eingetragene Partner. Als Konkubinatspartner gelten Paare,
 welche im gleichen Haushalt leben.
 5
 
+23
+
+414.702
 Art. 56
 1
 
@@ -1237,10 +1323,6 @@ d)
 e)
 f)
 
-22
-
-Reglement über die Arbeitszeit
-
 Arbeitsdauer;
 Arbeitszeitmodellen;
 Kontroll- und Aufsichtspflichten;
@@ -1248,9 +1330,10 @@ Grundsätzen der Arbeitszeitverwaltung;
 Sonderurlauben und Ferien;
 Austritt oder Hinschied.
 
-414.702
 Art. 57
 1
+
+Reglement über die Arbeitszeit
 
 Feiertage
 
@@ -1296,19 +1379,21 @@ Zweck richtet sie einen Reservefonds ein und legt auf dem Reglementsweg
 die geltenden Finanzierungsbestimmungen fest.
 1
 
+24
+
+414.702
 Der Höchstbetrag, der den Berechtigten für einen Studienurlaub von der
 HES-SO Valais/Wallis entrichtet wird, beträgt maximal 70 Prozent ihres Gehalts. Der Prozentsatz hängt von der Anzahl Jahre ab, während denen der
 Berechtigte an der HES-SO Valais/Wallis gearbeitet hat, sowie von der Art
 des Projekts.
 2
 
-Das Gesamteinkommen des Begünstigten eines Studienurlaubs, wozu
-das von der HES-SO Valais/Wallis und das von einem oder mehreren Dritten entrichtete Gehalt gehört, übersteigt während dieser Zeit nicht 100 Prozent der normalen Besoldung.
+Das Gesamteinkommen des Begünstigten eines Studienurlaubs, wozu das
+von der HES-SO Valais/Wallis und das von einem oder mehreren Dritten
+entrichtete Gehalt gehört, übersteigt während dieser Zeit nicht 100 Prozent
+der normalen Besoldung.
 3
 
-23
-
-414.702
 Art. 60
 
 Öffentliches Amt
@@ -1319,7 +1404,7 @@ erfüllen kann.
 1
 
 Als öffentliches Amt gilt jenes, das Gegenstand einer Wahl und nicht einer
-Anstellung bildet.
+Ernennung bildet. *
 2
 
 3
@@ -1336,8 +1421,9 @@ Art. 61
 
 Personalverbände
 
-Sobald ein Angestellter als Vertreter des Personals der HES-SO
-Valais/Wallis in einer Kommission, einem Vorstand oder einer von der HESSO Valais/Wallis oder vom Staat Wallis eingesetzten Arbeitsgruppe Einsitz
+Sobald ein Angestellter als Vertreter des Personals der HES-SO Valais/
+Wallis in einer Kommission, einem Vorstand oder einer von der HES-SO
+Valais/Wallis oder vom Staat Wallis eingesetzten Arbeitsgruppe Einsitz
 nimmt, werden die geleisteten Arbeitsstunden als Arbeitszeit angerechnet.
 1
 
@@ -1351,6 +1437,9 @@ gewerkschaftlichen Versammlungen teilnehmen, werden als Arbeitszeit
 angerechnet.
 3
 
+25
+
+414.702
 Die Generaldirektion ist für die Abrechnung und die Kontrolle der den
 Angestellten gewährten Tage, berechnet pro rata temporis verantwortlich.
 4
@@ -1359,28 +1448,19 @@ Art. 62
 
 Unbezahlter Urlaub
 
-Die HES-SO Valais/Wallis unterstützt die Gewährung von unbezahlten Urlauben.
+Um die Vereinbarkeit von Berufs- und Privatleben zu fördern, unterstützt
+die HES-SO Valais/Wallis für ihr gesamtes Personal die Gewährung von unbezahlten Urlauben. *
 1
 
-24
-
-414.702
-Um die Vereinbarkeit von Berufs- und Privatleben zu fördern, werden die
-Angestellten berechtigt, nach einem Mutterschafts-, Vaterschafts- oder Adoptionsurlaub einen unbezahlten Urlaub, berechnet pro rata temporis zu
-beziehen. Der Arbeitgeber übernimmt für die Dauer eines solchen unbezahlten Urlaubs die Bezahlung sämtlicher Beiträge an die berufliche Vorsorge, nämlich Arbeitgeber- und Arbeitnehmerbeiträge, aber im Maximum
-während drei Monaten. Bei einem Antrag für einen unbezahlten Urlaub
-nach einem Schwangerschaftsurlaub oder einer Adoption wird das Personal
-darauf aufmerksam gemacht, dass sein Recht auf den Lohnanspruch während dem obenerwähnten Urlaub vermindert wird, sofern es seine Tätigkeit
-nicht innerhalb von sechs Monaten nach der Geburt oder Adoption wieder
-aufnimmt. Die Dauer dieser unbezahlten Urlaube wird im Einverständnis
-mit dem Vorgesetzten festgelegt.
+Für die Angestellten, die nach einem Mutterschafts-, Vaterschafts- oder
+Adoptionsurlaub einen unbezahlten Urlaub beziehen, übernimmt der Arbeitgeber für die Dauer eines solchen unbezahlten Urlaubs die Bezahlung sämtlicher Beiträge an die berufliche Vorsorge, nämlich Arbeitgeber- und Arbeitnehmerbeiträge, aber im Maximum während 3 Monaten. *
 2
 
-Die Anstellungsbehörde ist dafür zuständig, einem Angestellten einen unbezahlten Urlaub zu gewähren.
+Die Dauer eines unbezahlten Urlaubs wird im Einvernehmen mit dem Vorgesetzten per Entscheid der Anstellungsbehörde festgelegt. *
 3
 
-Für den Antragsteller ist Artikel 5 und folgende der vorliegenden Verordnung für die Dauer des unbezahlten Urlaubs nicht anwendbar. Während
-dieser Zeitspanne ebenfalls aufgehoben sind die gesetzlichen Bestimmungen über die Haftpflicht der HES-SO Valais/Wallis.
+Für den Antragsteller ist Artikel 5 und folgende der vorliegenden Verordnung für die Dauer des unbezahlten Urlaubs nicht anwendbar. Während dieser Zeitspanne ebenfalls aufgehoben sind die gesetzlichen Bestimmungen
+über die Haftpflicht der HES-SO Valais/Wallis.
 4
 
 Während seines unbezahlten Urlaubs muss der Angestellte alle notwendigen Schritte zur Deckung der Sozialversicherungen unternehmen, namentlichin SachenUnfallversicherung, oder allenfalls Berufsvorsorgeversicherung.
@@ -1412,7 +1492,7 @@ Mitarbeiter, welche in den Ruhestand treten, wird von der Generaldirektion
 in einem Sonderreglement behandelt.
 1
 
-25
+26
 
 414.702
 6 Übergangs- und Schlussbestimmungen
@@ -1421,13 +1501,12 @@ Art. 65
 Wohlerworbene Rechte
 
 Das Inkrafttreten der vorliegenden Verordnung vermindert das Gehalt des
-bereits an der HES-SO Valais/Wallis ehemals FH-Wallis und FHW-GS
-angestellten Personals nicht. Die Gehälter der Inhaber hierarchischer Funktionen wie Direktor und Bereichsdirektoren oder anderer leitender Stellen,
-wie sie in der früheren Regelung des Gesetzesüber die Besoldung des
-Lehrpersonals der Lehranstalten für eine höhere berufliche Ausbildung vom
-17. November 1988 oder des Reglementes über die Besoldung des Personals der Fachhochschule Wallis für Gesundheit und Soziale Arbeit (FHWGS) vom 4. Dezember 2002 festgelegt sind, gelten nicht als durch den
-Stelleninhaber erworben, soweit die genannten Stellen umgewandelt, aufgehoben oder beschränkt werden. Gleiches trifft in Fällen von individuellem
-Funktionswechsel zu.
+bereits an der HES-SO Valais/Wallis ehemals FH-Wallis und FHW-GS angestellten Personals nicht. Die Gehälter der Inhaber hierarchischer Funktionen
+wie Direktor und Bereichsdirektoren oder anderer leitender Stellen, wie sie in
+der früheren Regelung des Gesetzesüber die Besoldung des Lehrpersonals
+der Lehranstalten für eine höhere berufliche Ausbildung vom 17. November
+1988 oder des Reglementes über die Besoldung des Personals der Fachhochschule Wallis für Gesundheit und Soziale Arbeit (FHW-GS) vom 4. Dezember 2002 festgelegt sind, gelten nicht als durch den Stelleninhaber erworben, soweit die genannten Stellen umgewandelt, aufgehoben oder beschränkt werden. Gleiches trifft in Fällen von individuellem Funktionswechsel
+zu.
 1
 
 Art. 66
@@ -1461,7 +1540,7 @@ Das zum Zeitpunkt des Inkrafttretens der vorliegenden Verordnung im
 Dienst stehende Personal behält die aufgrund der Leistung erhaltene individuelle Erhöhung sowie die erworbenen Erfahrungsanteile.
 1
 
-26
+27
 
 414.702
 Die Besoldungsentwicklung nach Inkrafttreten der vorliegenden Verordnung unterliegt grundsätzlich den neuen Bestimmungen.
@@ -1469,14 +1548,16 @@ Die Besoldungsentwicklung nach Inkrafttreten der vorliegenden Verordnung unterli
 
 Die Empfänger einer Leistungsprämie vor Inkrafttreten der vorliegenden
 Verordnung bleiben den alten Bestimmungen über die Erfahrungsanteile
-und die Leistungsprämie unterstellt, bis sie die maximale Besoldung erreichen. Für das Beurteilungsverfahren und die Berechnungsgrundlagen gelten die neuen Bestimmungen. Der Staatsrat hat hingegen die Möglichkeit,
-auf diese Elemente einen Koeffizienten zwischen 0.6 und 1.4 anzuwenden.
+und die Leistungsprämie unterstellt, bis sie die maximale Besoldung erreichen. Für das Beurteilungsverfahren und die Berechnungsgrundlagen gelten
+die neuen Bestimmungen. Der Staatsrat hat hingegen die Möglichkeit, auf
+diese Elemente einen Koeffizienten zwischen 0.6 und 1.4 anzuwenden.
 3
 
 Der Übergang vom alten zum neuen Statut erfolgt ex lege ohne neuen individuellen Entscheid.
 4
 
-Für Sonderfälle, so wie namentlich die Anstellung auf Probe, die Krankheit, die Änderung der Funktionsbezeichnung können individuelle Entscheide getroffen werden.
+Für Sonderfälle, so wie namentlich die Anstellung auf Probe, die Krankheit,
+die Änderung der Funktionsbezeichnung können individuelle Entscheide getroffen werden.
 5
 
 Die mit der Verantwortung für eine Einheit betrauten FH-Professoren, die
@@ -1488,27 +1569,25 @@ Art. 69
 
 Bestehende Dienstverhältnisse
 
-Vor Inkrafttreten der vorliegenden Verordnung bereits bestehende Dienstverhältnisse werden automatisch gemäss den neuen Gesetzesbestimmungen übernommen, ausser wenn sie aufgrund des alten Gesetzes durch
-eine Auflösung oder Nichterneuerung aufgehoben wurden.
+Vor Inkrafttreten der vorliegenden Verordnung bereits bestehende Dienstverhältnisse werden automatisch gemäss den neuen Gesetzesbestimmungen übernommen, ausser wenn sie aufgrund des alten Gesetzes durch eine
+Auflösung oder Nichterneuerung aufgehoben wurden.
 1
 
 Art. 70
 
 Funktionsstufen
 
-Die an der HES-SO Valais/Wallis vor dem Inkrafttreten der Verordnung
-gebräuchlichen Funktionsstufen werden mit Ausnahme der Anstellungsbehörde ohne Änderung übernommen.
+Die an der HES-SO Valais/Wallis vor dem Inkrafttreten der Verordnung gebräuchlichen Funktionsstufen werden mit Ausnahme der Anstellungsbehörde ohne Änderung übernommen.
 1
 
 Art. 71
 
 Hängige Verfahren
 
-Die beim Inkrafttreten der Verordnung hängigen Verfahren werden nach
-altem Recht zu Ende geführt.
+Die beim Inkrafttreten der Verordnung hängigen Verfahren werden nach altem Recht zu Ende geführt.
 1
 
-27
+28
 
 414.702
 Art. 72
@@ -1526,12 +1605,19 @@ Inkrafttreten
 Die vorliegende Verordnung wird im Amtsblatt publiziert und tritt gleichzeitig mit dem Gesetz über die Fachhochschule Westschweiz Valais/Wallis vom 16. November 2012 in Kraft.
 1
 
-A1 Anhang 1 zu Artikel 7 Absatz 1
-Art. A1-1
+T1 Übergangsbestimmungen der Änderung vom 30.03.2022 *
+Art. T1-1 * Übergangsbestimmungen
+Die beim Inkrafttreten der Änderung der vorliegenden Verordnung hängigen Verfahren werden nach altem Recht zu Ende geführt.
 1
 
-Lohntabelle des Mittelbaus und des administrativen und
-technischen Personals der HES-SO Valais/Wallis
+A1 Anhang 1 zu Artikel 7 Absatz 1
+Art. A1-1
+
+1
+
+Lohntabelle (inklusive 13. Monatslohn) des Mittelbaus und des
+administrativen und technischen Personals der HES-SO
+Valais/Wallis *
 
 Jahreslohn Index 100 Punkte (Stand 01.01.2014)
 
@@ -1588,6 +1674,14 @@ Fr. 147'140.65
 Fr. 101'647.00
 
 Fr. 142'305.80
+29
+
+414.702
+Klasse
+
+Minimum
+
+Maximum
 
 9
 
@@ -1624,15 +1718,6 @@ Fr. 113'656.25
 Fr. 77'390.95
 
 Fr. 108'347.35
-
-28
-
-414.702
-Klasse
-
-Minimum
-
-Maximum
 
 15
 
@@ -1707,128 +1792,153 @@ Fr. 43'590.30
 Fr. 61'026.40
 
 A2 Anhang 2 zu Artikel 7 Absatz 2
-Art. A2-2 * Lohntabelle der Mitglieder der Generaldirektion und der Professorenschaft der HES-SO Valais/Wallis
+Art. A2-2 * Lohntabelle (inklusive 13. Monatslohn) der Mitglieder der Generaldirektion und der Professorenschaft der HES-SO Valais/Wallis *
 1
 
 Jahreslohn Index 100 Punkte (Stand 01.01.2014)
 
-Klasse
+Klasse Bezeichnung
 
-Bezeichnung
+Minimum
+
+E92
+
+Direktor(in) der HES-SO Valais/Wallis
+
+Fr. 189'335 Fr. 223'415
+
+E91
+
+Direktor(in) einer Hochschule
+
+Fr. 173'557 Fr. 199'590
+
+30
+
+Maximum
+
+414.702
+Klasse Bezeichnung
 
 Minimum
 
 Maximum
 
-E92
-
-Direktor(in) der
-HES-SO
-Valais/Wallis
-
-Fr. 189'335
-
-Fr. 223'415
-
-E91
-
-Direktor(in) einer Fr. 173'557
-Hochschule
-
-Fr. 199'590
-
 E89
 
-Ordentliche(r)
-Professor(in) FH
+Ordentliche(r) Professor(in) FH
 
-Fr. 117'598
-
-Fr. 170'517
+Fr. 117'598 Fr. 170'517
 
 E88
 
-Assoziierte(r)
-Professor(in) FH
+Assoziierte(r) Professor(in) FH
 
-Fr. 112'533
-
-Fr. 163'174
+Fr. 112'533 Fr. 163'174
 
 E87
 
 Dozent(in) FH
 
-Fr. 107'742
-
-Fr. 156'225
-29
-
-414.702
-Klasse
-
-Bezeichnung
-
-Minimum
-
-Maximum
+Fr. 107'742 Fr. 156'225
 
 E39
 
 Dozent(in) HF
 
-Fr. 105'421
-
-Fr. 152'860
+Fr. 105'421 Fr. 152'860
 
 E86
 
 Assistenzprofessor(in) FH
 
-Fr. 103'531
-
-Fr. 150'120
+Fr. 103'531 Fr. 150'120
 
 E85
 
-Lehrbeauftragte(r Fr. 101'277
-) FH
+Lehrbeauftragte(r) FH
 
-Fr. 146'851
+Fr. 101'277 Fr. 146'851
 
-30
+31
 
 414.702
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 16.12.2014
+17.08.2016
+17.08.2016
+17.08.2016
+17.08.2016
+17.08.2016
+17.08.2016
+17.08.2016
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+
+32
 
 Inkrafttreten
 01.01.2015
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 
 Element
 Erlass
-
-Änderung
-Erstfassung
-
-17.08.2016
-17.08.2016
-17.08.2016
-17.08.2016
-17.08.2016
-17.08.2016
-17.08.2016
-
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-
 Art. 42
 Art. 43 Abs. 1
 Art. 43 Abs. 2
@@ -1836,7 +1946,34 @@ Art. 43 Abs. 3
 Art. 55 Abs. 4
 Art. 68 Abs. 6
 Art. A2-2
+Ingress
+Art. 8 Abs. 5
+Art. 9 Abs. 1bis
+Art. 9 Abs. 3
+Art. 9 Abs. 5
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 37 Abs. 3
+Art. 37a
+Art. 41
+Art. 41a
+Art. 46a
+Art. 47 Abs. 1
+Art. 47a
+Art. 49 Abs. 1, b)
+Art. 49 Abs. 1, c)
+Art. 53 Abs. 3
+Art. 60 Abs. 2
+Art. 62 Abs. 1
+Art. 62 Abs. 2
+Art. 62 Abs. 3
+Titel T1
+Art. T1-1
+Art. A1-1
+Art. A2-2
 
+Änderung
+Erstfassung
 totalrevidiert
 geändert
 geändert
@@ -1844,10 +1981,34 @@ aufgehoben
 geändert
 eingefügt
 totalrevidiert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
 
 Quelle Publikation
-BO/Abl. 52/2014,
-52/2014
+BO/Abl. 52/2014, 52/2014
 BO/Abl. 35/2016
 BO/Abl. 35/2016
 BO/Abl. 35/2016
@@ -1855,65 +2016,208 @@ BO/Abl. 35/2016
 BO/Abl. 35/2016
 BO/Abl. 35/2016
 BO/Abl. 35/2016
-
-31
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
 
 414.702
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-Beschluss
-16.12.2014
-
-Inkrafttreten
-01.01.2015
-
-Änderung
-Erstfassung
-
+Ingress
+Art. 8 Abs. 5
+Art. 9 Abs. 1bis
+Art. 9 Abs. 3
+Art. 9 Abs. 5
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 37 Abs. 3
+Art. 37a
+Art. 41
+Art. 41a
 Art. 42
 Art. 43 Abs. 1
 Art. 43 Abs. 2
 Art. 43 Abs. 3
+Art. 46a
+Art. 47 Abs. 1
+Art. 47a
+Art. 49 Abs. 1, b)
+Art. 49 Abs. 1, c)
+Art. 53 Abs. 3
 Art. 55 Abs. 4
+Art. 60 Abs. 2
+Art. 62 Abs. 1
+Art. 62 Abs. 2
+Art. 62 Abs. 3
 Art. 68 Abs. 6
+Titel T1
+Art. T1-1
+Art. A1-1
+Art. A2-2
 Art. A2-2
 
+Beschluss
+16.12.2014
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
 17.08.2016
 17.08.2016
 17.08.2016
 17.08.2016
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
 17.08.2016
+30.03.2022
+30.03.2022
+30.03.2022
+30.03.2022
 17.08.2016
+30.03.2022
+30.03.2022
+30.03.2022
 17.08.2016
+30.03.2022
 
+Inkrafttreten
+01.01.2015
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 01.09.2016
 01.09.2016
 01.09.2016
 01.09.2016
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 01.09.2016
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 01.09.2016
+01.04.2022
+01.04.2022
+01.04.2022
 01.09.2016
+01.04.2022
 
+Änderung
+Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
 totalrevidiert
 geändert
 geändert
 aufgehoben
+eingefügt
 geändert
 eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
 totalrevidiert
-
-32
+Titel geändert
 
 Quelle Publikation
-BO/Abl. 52/2014,
-52/2014
+BO/Abl. 52/2014, 52/2014
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
 BO/Abl. 35/2016
 BO/Abl. 35/2016
 BO/Abl. 35/2016
 BO/Abl. 35/2016
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
 BO/Abl. 35/2016
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
 BO/Abl. 35/2016
+RO/AGS 2022-028
+RO/AGS 2022-028
+RO/AGS 2022-028
 BO/Abl. 35/2016
+RO/AGS 2022-028
+
+33
