@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "432.211"
 title: "Statuten der Zentralbibliothek Zürich"
 lang: "de"
-version: "2013-07-01"
-source: "https://zh.odat.ch/cc/432.211-082.html"
+version: "2022-04-01"
+source: "https://zh.odat.ch/cc/432.211-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23124"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -51,7 +51,7 @@ Die Stiftung macht durch Publikationen, Ausstellungen und Veranstaltungen ihre S
 
 # B. Stiftungsgut
 
-###### § 5 Im Allgemeinen
+###### § 5[^4] Im Allgemeinen
 
 <sup>1</sup> Das Stiftungsgut besteht aus:
 
@@ -62,7 +62,9 @@ Die Stiftung macht durch Publikationen, Ausstellungen und Veranstaltungen ihre S
 
 <sup>2</sup> Das Stiftungsgut darf grundsätzlich nicht angetastet werden.
 
-<sup>3</sup> Ausnahmsweise dürfen mit Bewilligung der Bibliothekskommission einzelne Teile des Stiftungsgutes in das Eigentum Dritter übergeführt werden, wenn damit der Stiftungszweck besser erreicht werden kann.
+<sup>3</sup> Ausnahmsweise dürfen einzelne Teile des Stiftungsgutes in das Eigentum Dritter übergeführt oder ausgesondert werden, wenn damit der Stiftungszweck besser erreicht werden kann.
+
+<sup>4</sup> Bei der Anwendung von Abs. 3 sind Verpflichtungen aus Schenkungen und Übernahmeverträgen einzuhalten.
 
 ###### § 6 Münzsammlungen im Besonderen
 
@@ -123,3 +125,4 @@ Die Bibliotheksordnung regelt die Organisation der Stiftung.
 [^1]: OS 68, 324; Begründung siehe ABl 2013-07-12.
 [^2]: Inkrafttreten: 1. Juli 2013.
 [^3]: LS 432.21.
+[^4]: Fassung gemäss RRB vom 23. Februar 2022 (OS 77, 310; ABl 2022-03-04) und Beschluss des Stadtrats von Zürich vom 25. Mai 2022. In Kraft seit 1. April 2022.
