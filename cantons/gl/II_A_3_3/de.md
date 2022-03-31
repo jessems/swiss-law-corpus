@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211683/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/215021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. Januar 2022)
+Vom 21. März 2006 (Stand 1. April 2022)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung 1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -1111,23 +1111,22 @@ a.
 Departementssekretariat
 0.1.
 Beschwerdewesen
-0.2.
-Stiftungsaufsicht
+0.2. *
+……
 0.3.
 Gemeindefragen
 0.4.
 Entschädigungsbehörde Opferhilfegesetz
-0.5.
-Schlichtungsbehörde für Mietverhältnisse (administrativ
-zugewiesen)
+0.5. *
+……
 0.6.
 Einigungsstelle (administrativ zugewiesen)
 b.
 Hauptabteilung Wirtschaft und Arbeit
 0.1.
 Kontaktstelle für Wirtschaft
-0.2.
-Handelsregister
+0.2. *
+Handelsregister mit Stiftungsaufsicht
 0.3.
 Kantonale Zentralstelle für wirtschaftliche Landesversorgung
 1.
@@ -1175,6 +1174,8 @@ Sozialhilfe (bildet das Grundangebot und wird in drei
 Stützpunkten Nord, Mitte, Süd angeboten)
 2.2. *
 Alimentenhilfe
+2.3.
+Opferberatungsstelle
 1
 
 18
@@ -1183,8 +1184,6 @@ II A/3/3
 
 d. *
 
-2.3.
-Opferberatungsstelle
 2.4.
 strafrechtliche Mandate
 2.5.
@@ -1251,7 +1250,7 @@ Zivilstands- und Bürgerrechtsdienst
 5.1. *
 Zivilstandsamt
 e.
-Hauptabteilung Staats- und Jugendanwaltschaft
+Hauptabteilung Staats- und Jugendanwaltschaft (gemäss
 Art. 25 Abs. 1 RVOG administrativ zugewiesen)
 1. *
 Abteilung Staats- und Jugendanwaltschaft
@@ -1261,29 +1260,25 @@ Abteilung Staats- und Jugendanwaltschaft
 Kanzlei
 0.2. *
 Fachstelle Administrativmassnahmen
+f.
+Kantonale Sachversicherung (gemäss Art. 25 Abs. 3 RVOG
+administrativ zugewiesen)
+0.1.
+Gebäudeversicherung im Monopol
 1
-
-(gemäss
 
 19
 
 II A/3/3
-f.
+0.2.
+0.3. *
+0.4. *
 
 20
 
-Kantonale Sachversicherung (gemäss Art. 25 Abs. 3
-administrativ zugewiesen)
-0.1.
-Gebäudeversicherung im Monopol
-0.2.
 Kulturschadenfonds
-0.3. *
 Versicherung im Wettbewerb
-0.4. *
 Prävention und Intervention
-
-RVOG
 
 II A/3/3
 
@@ -2234,6 +2229,36 @@ eingefügt
 
 SBE 2021 33
 
+15.03.2022
+
+01.04.2022
+
+Art. A2-5 Abs. 1, a., 0.2.
+
+aufgehoben
+
+SBE 2022 11
+
+15.03.2022
+
+01.04.2022
+
+Art. A2-5 Abs. 1, a., 0.5.
+
+aufgehoben
+
+SBE 2022 11
+
+15.03.2022
+
+01.04.2022
+
+Art. A2-5 Abs. 1, b., 0.2.
+
+geändert
+
+SBE 2022 11
+
 23
 
 II A/3/3
@@ -2882,6 +2907,36 @@ totalrevidiert
 
 SBE 2013 01
 
+Art. A2-5 Abs. 1, a., 0.2.
+
+15.03.2022
+
+01.04.2022
+
+aufgehoben
+
+SBE 2022 11
+
+Art. A2-5 Abs. 1, a., 0.5.
+
+15.03.2022
+
+01.04.2022
+
+aufgehoben
+
+SBE 2022 11
+
+Art. A2-5 Abs. 1, b., 0.2.
+
+15.03.2022
+
+01.04.2022
+
+geändert
+
+SBE 2022 11
+
 Art. A2-5 Abs. 1, b., 3.2.
 
 16.12.2014
@@ -3012,6 +3067,19 @@ totalrevidiert
 
 SBE 2013 01
 
+25
+
+II A/3/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. A2-6 Abs. 1, a., 0.2.
 
 18.12.2018
@@ -3041,19 +3109,6 @@ Art. A2-6 Abs. 1, c., 0.2.
 aufgehoben
 
 SBE 2021 13
-
-25
-
-II A/3/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A2-6 Abs. 1, c., 1.
 
