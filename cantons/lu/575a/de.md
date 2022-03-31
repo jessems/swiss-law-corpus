@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "575a"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/52273/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/215024/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9843"
 format: "pdf"
 ---
@@ -13,10 +13,11 @@ Nr. 575a
 Verordnung
 zum Gesetz über Ausbildungsbeiträge
 (Stipendienverordnung)
-vom 20. Mai 2014 (Stand 1. Januar 2020)
+vom 20. Mai 2014 (Stand 1. April 2022)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 4 Absatz 1, 9 Absatz 1, 10 Absatz 4, 13 Absatz 2, 14 Absatz 5, 17 Absatz 4, 19 Absatz 2, 20 Absatz 5, 21 und 22 Absatz 2 des Gesetzes über Ausbildungsbeiträge vom 4. November 20131,
+gestützt auf die §§ 4 Absatz 1, 9 Absatz 1, 10 Absatz 4, 13 Absatz 2, 14 Absatz 5, 17
+Absatz 4, 19 Absatz 2, 20 Absatz 5, 21 und 22 Absatz 2 des Gesetzes über Ausbildungsbeiträge vom 4. November 20131,
 auf Antrag des Bildungs- und Kulturdepartementes,
 beschliesst:
 
@@ -74,7 +75,8 @@ Der Nachweis der Gleichwertigkeit obliegt der gesuchstellenden Person.
 
 3
 
-Bei Aus- und Weiterbildungen im Ausland wird vorausgesetzt, dass die Person in Ausbildung die Aufnahmebedingungen für eine gleichwertige Ausbildung in der Schweiz erfüllt.
+Bei Aus- und Weiterbildungen im Ausland wird vorausgesetzt, dass die Person in Ausbildung die Aufnahmebedingungen für eine gleichwertige Ausbildung in der Schweiz
+erfüllt.
 
 3 Ausbildungsbeiträge
 3.1 Stipendien und Darlehen
@@ -104,9 +106,8 @@ Die Erstausbildung endet:
 a.
 auf der Tertiärstufe A mit dem Abschluss eines Bachelor- oder eines Masterstudiums,
 b.
-auf der Tertiärstufe B mit der eidgenössischen Berufsprüfung, der eidgenössischen
-höheren Fachprüfung oder mit dem Diplom einer höheren Fachschule oder mit
-dem daran anschliessenden Abschluss gemäss Absatz 2a oder
+auf der Tertiärstufe B mit der eidgenössischen Berufsprüfung, der eidgenössischen höheren Fachprüfung oder mit dem Diplom einer höheren Fachschule oder
+mit dem daran anschliessenden Abschluss gemäss Absatz 2a oder
 
 Nr. 575a
 c.
@@ -235,7 +236,8 @@ Als Vermögensverzehr werden 10 Prozent des Reinvermögens gemäss Steuerveranla
 § 12
 
 Lebenshaltungskosten
-Als Lebenshaltungskosten werden ein Grundbedarf für den Lebensunterhalt, die Wohnkosten, die Kosten der medizinischen Grundversorgung sowie die Steuern und die
+Als Lebenshaltungskosten werden ein Grundbedarf für den Lebensunterhalt, die
+Wohnkosten, die Kosten der medizinischen Grundversorgung sowie die Steuern und die
 Berufsunkosten anerkannt.
 1
 
@@ -275,8 +277,7 @@ Die gemäss Steuerveranlagung ausgewiesene Steuerschuld wird angerechnet.
 § 17
 
 Freibeträge
-Vom Differenzbetrag zwischen den finanziellen Mitteln und den anerkannten Ausgaben
-werden zur Berechnung der zumutbaren Elternleistung ein pauschaler und ein prozentualer Freibetrag abgezogen.
+Vom Differenzbetrag zwischen den finanziellen Mitteln und den anerkannten Ausgaben werden zur Berechnung der zumutbaren Elternleistung ein pauschaler und ein prozentualer Freibetrag abgezogen.
 1
 
 6
@@ -285,12 +286,12 @@ Nr. 575a
 
 2
 
-Der pauschale Freibetrag besteht aus einem Grundbetrag von 14 500 Franken und einem Zuschlag von 2000 Franken für jedes unterhaltsberechtigte Kind. Werden für die
+Der pauschale Freibetrag besteht aus einem Grundbetrag von 24 000 Franken und einem Zuschlag von 4000 Franken für jedes unterhaltsberechtigte Kind. Werden für die
 Eltern zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet. *
 3
 
 Nach Abzug des pauschalen Freibetrags wird der absolute Betrag des Restbetrags um
-35 Prozent reduziert. *
+45 Prozent reduziert. *
 
 § 18
 
@@ -402,8 +403,8 @@ Als Ausbildungskosten für Ausbildungen in der Schweiz gelten insbesondere Schul
 2
 
 Anrechenbar sind für Brückenangebote, die Sekundarstufe II und die Tertiärstufe A die
-Pauschalbeträge gemäss Anhang. Für die Tertiärstufe B und Weiterbildungen werden die
-effektiven Kosten angerechnet.
+Pauschalbeträge gemäss Anhang. Für die Tertiärstufe B und Weiterbildungen werden
+die effektiven Kosten angerechnet.
 3
 
 Als Ausbildungskosten werden ausserdem die Fahrkosten für das günstigste Verkehrsmittel zwischen Wohn- und Ausbildungsort angerechnet.
@@ -545,7 +546,8 @@ Wird das Gesuch verspätet eingereicht, werden für das laufende Ausbildungsjahr
 Ausbildungsbeiträge gewährt.
 3
 
-Wird das Gesuch nach Abschluss der Aus- oder Weiterbildung eingereicht, werden keine Ausbildungsbeiträge gewährt.
+Wird das Gesuch nach Abschluss der Aus- oder Weiterbildung eingereicht, werden
+keine Ausbildungsbeiträge gewährt.
 4
 
 Ausbildungsbeiträge werden in der Regel jährlich und nur in der Schweiz ausbezahlt.
@@ -562,13 +564,11 @@ Die Verordnung zum Stipendiengesetz vom 25. März 20032 wird aufgehoben.
 
 …
 
-§ 32b *
-
-Übergangsbestimmung der Änderung vom 27. Juni 2017
-Für am 1. Juli 2017 hängige Gesuche gelten die Bestimmungen dieser Verordnung in
-der Fassung vom 1. Januar 20173.
+§ 32b * Übergangsbestimmung der Änderung vom 27. Juni 2017
 1
 
+Für am 1. Juli 2017 hängige Gesuche gelten die Bestimmungen dieser Verordnung in
+der Fassung vom 1. Januar 20173.
 2
 3
 
@@ -593,23 +593,19 @@ Grundbedarf nach Haushaltsgrösse (§ 13)
 
 1
 
-a.
-b.
-c.
-d.
-e.
+a. * 1 Person
+b. * 2 Personen
+c. * 3 Personen
+d. * 4 Personen
+dbis. * 5 Personen
+e. * jede weitere Person
 
-1 Person
-2 Personen
-3 Personen
-4 Personen
-jede weitere Person
-
-Fr. 11 832.– pro Jahr
-Fr. 18 108.– pro Jahr
-Fr. 22 008.– pro Jahr
-Fr. 25 320.– pro Jahr
-+ Fr. 3 312.– pro Jahr
+Fr. 12 072.– pro Jahr
+Fr. 18 468.– pro Jahr
+Fr. 22 452.– pro Jahr
+Fr. 25 836.– pro Jahr
+Fr. 29 220.– pro Jahr
++ Fr. 2 448.– pro Jahr
 
 § A1-2
 
@@ -621,9 +617,8 @@ Fr. 15 000.– pro Jahr
 b.
 2 Personen
 Fr. 19 800.– pro Jahr
-c.
-3 Personen
-Fr. 21 000.– pro Jahr
+c. * 3 Personen
+Fr. 20 400.– pro Jahr
 d.
 jede weitere Person
 + Fr. 600.– pro Jahr
@@ -633,15 +628,13 @@ Zur Region 1 gehören die Luzerner Gemeinden Ebikon, Emmen, Horw, Kriens, Luzern
 2
 
 Region 2:
-a.
-1 Person
-Fr. 15 600.– pro Jahr
+a. * 1 Person
+Fr. 15 000.– pro Jahr
 b.
 2 Personen
 Fr. 21 000.– pro Jahr
-c.
-3 Personen
-Fr. 22 200.– pro Jahr
+c. * 3 Personen
+Fr. 22 800.– pro Jahr
 d.
 jede weitere Person
 + Fr. 600.– pro Jahr
@@ -654,29 +647,29 @@ Gemeinden ausserhalb des Kantons Luzern.
 Region 3:
 a.
 1 Person
-b.
-2 Personen
+b. * 2 Personen
 c.
 3 Personen
-d.
-jede weitere Person
-Zur Region 3 gehören alle übrigen Luzerner Gemeinden.
 
 Fr. 13 800.– pro Jahr
-Fr. 19 200.– pro Jahr
+Fr. 18 600.– pro Jahr
 Fr. 20 400.– pro Jahr
-+ Fr. 600.– pro Jahr
 
 12
 
 Nr. 575a
 
+d.
+jede weitere Person
+Zur Region 3 gehören alle übrigen Luzerner Gemeinden.
+
++ Fr. 600.– pro Jahr
+
 § A1-3
 
 Gesundheitskosten (§ 15)
-Es werden die aktuellen, gestützt auf die Verordnung zum Gesetz über die Verbilligung
-von Prämien der Krankenversicherung vom 12. Dezember 19954 erlassenen Richtprämien nach Altersgruppe und Prämienregion angerechnet. Bei ausserkantonalem Wohnsitz
-gelten die Richtprämien der Prämienregion 2 des Kantons Luzern.
+Es werden die aktuellen, gestützt auf die Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung vom 12. Dezember 19954 erlassenen Richtprämien nach Altersgruppe und Prämienregion angerechnet. Bei ausserkantonalem
+Wohnsitz gelten die Richtprämien der Prämienregion 2 des Kantons Luzern.
 1
 
 A1.2 Pauschalen im Budget der Person in Ausbildung
@@ -724,20 +717,18 @@ Mehrkosten für auswärtige Verpflegung Fr. 480.– pro Wochentag im Jahr.
 
 § A1-6
 
-Lebenshaltungskosten bei eigenem Haushalt ohne eigene Familie
-(§ 25 Abs. 1 und 2)
+Lebenshaltungskosten bei eigenem Haushalt ohne eigene Familie (§ 25 Abs.
+1 und 2)
 
 1
 
 a. * Grundbedarf
-Fr. 9060.– pro Jahr
-b.
-Wohnkosten
-Fr. 7800.– pro Jahr
+Fr. 9240.– pro Jahr
+b. * Wohnkosten
+Fr. 8400.– pro Jahr
 2
 Gesundheitskosten: Aktuelle Richtprämie des Kantons Luzern nach Altersgruppe und
 Prämienregion. Bei ausserkantonalem Wohnsitz gelten die Richtprämien der Prämienregion 2 des Kantons Luzern.
-
 4
 
 SRL Nr. 866a
@@ -757,11 +748,8 @@ Lebenshaltungskosten bei eigenem Haushalt mit eigener Familie
 
 Für Grundbedarf, Wohnkosten und Gesundheitskosten gelten die Pauschalen im Familien-/Elternbudget gemäss Abschnitt A1.1.
 
-§ A1-8 *
-
-Alleinerziehende, Betreuung der Kinder bis zum Erreichen
+§ A1-8 * Alleinerziehende, Betreuung der Kinder bis zum Erreichen
 des 15. Altersjahres (§§ 24 Abs. 3 und 25 Abs. 4)
-
 1
 
 a.
@@ -808,20 +796,25 @@ geändert
 
 § 17 Abs. 2
 § 17 Abs. 2
+§ 17 Abs. 2
 § 17 Abs. 3
 
 13.03.2018
 12.11.2019
+08.03.2022
 27.06.2017
 
 01.04.2018
 01.01.2020
+01.04.2022
 01.07.2017
 
 geändert
 geändert
 geändert
+geändert
 
+§ 17 Abs. 3
 § 17 Abs. 3
 § 17 Abs. 3
 § 21 Abs. 2bis
@@ -829,14 +822,17 @@ geändert
 
 13.03.2018
 12.11.2019
+08.03.2022
 12.11.2019
 27.06.2017
 
 01.04.2018
 01.01.2020
+01.04.2022
 01.01.2020
 01.07.2017
 
+geändert
 geändert
 geändert
 eingefügt
@@ -914,24 +910,72 @@ eingefügt
 aufgehoben
 eingefügt
 
+§ A1-1 Abs. 1, a.
+§ A1-1 Abs. 1, b.
+§ A1-1 Abs. 1, c.
+§ A1-1 Abs. 1, d.
+§ A1-1 Abs. 1, dbis.
+§ A1-1 Abs. 1, e.
+§ A1-2 Abs. 1, c.
+§ A1-2 Abs. 2, a.
+§ A1-2 Abs. 2, c.
+§ A1-2 Abs. 3, b.
 § A1-5 Abs. 1, a.
 § A1-5 Abs. 1, b.
 § A1-6 Abs. 1, a.
+§ A1-6 Abs. 1, a.
+§ A1-6 Abs. 1, b.
 § A1-7 Abs. 1
 § A1-8
 
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
 12.11.2019
 12.11.2019
 08.03.2016
+08.03.2022
+08.03.2022
 08.03.2016
 08.03.2016
 
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 01.01.2020
 01.01.2020
 01.04.2016
+01.04.2022
+01.04.2022
 01.04.2016
 01.04.2016
 
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -946,9 +990,11 @@ G 2016-71
 K 2017 1877 | G 2017078
 G 2018-022
 G 2019-051
+G 2022-014
 K 2017 1877 | G 2017078
 G 2018-022
 G 2019-051
+G 2022-014
 G 2019-051
 K 2017 1877 | G 2017078
 K 2017 1877 | G 2017078
@@ -967,9 +1013,21 @@ G 2018-069
 G 2016-71
 G 2018-022
 K 2017 1877 | G 2017078
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
 G 2019-051
 G 2019-051
 G 2016 18
+G 2022-014
+G 2022-014
 G 2016 18
 G 2016 18
 
@@ -1080,6 +1138,20 @@ eingefügt
 12.11.2019
 12.11.2019
 12.11.2019
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
 
 01.04.2018
 01.04.2018
@@ -1099,6 +1171,20 @@ eingefügt
 01.01.2020
 01.01.2020
 01.01.2020
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 
 § 17 Abs. 2
 § 17 Abs. 3
@@ -1118,6 +1204,20 @@ eingefügt
 § 28 Abs. 5
 § A1-5 Abs. 1, a.
 § A1-5 Abs. 1, b.
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ A1-1 Abs. 1, a.
+§ A1-1 Abs. 1, b.
+§ A1-1 Abs. 1, c.
+§ A1-1 Abs. 1, d.
+§ A1-1 Abs. 1, dbis.
+§ A1-1 Abs. 1, e.
+§ A1-2 Abs. 1, c.
+§ A1-2 Abs. 2, a.
+§ A1-2 Abs. 2, c.
+§ A1-2 Abs. 3, b.
+§ A1-6 Abs. 1, a.
+§ A1-6 Abs. 1, b.
 
 geändert
 geändert
@@ -1132,6 +1232,20 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1172,3 +1286,17 @@ G 2019-051
 G 2019-051
 G 2019-051
 G 2019-051
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
+G 2022-014
