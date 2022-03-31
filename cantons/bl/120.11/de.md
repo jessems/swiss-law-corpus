@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "120.11"
 title: "Verordnung zum Gesetz über die politischen Rechte"
 lang: "de"
-version: "2017-06-15"
-source: "https://www.lexfind.ch/tolv/212981/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/222305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3221"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Gesetz über die politischen Rechte
-Vom 17. Dezember 1991 (Stand 15. Juni 2017)
-
+Vom 17. Dezember 1991 (Stand 1. April 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 98 des Gesetzes über die politischen Rechte in der Fassung
 vom 23. Mai 19911) (kurz: Gesetz),
@@ -58,11 +57,11 @@ GS 30.773
 
 120.11
 
-2
-
 Wahlzettel für das Verhältniswahlverfahren dürfen über die Kandidatinnen
 und Kandidaten höchstens folgende Angaben enthalten: Vorname, Name, Geburtsjahr, Beruf oder Tätigkeit, Wohnort und gegebenenfalls den Zusatz «bisher». Die Landeskanzlei bzw. die Gemeindeverwaltung ordnet jeder Kandidatin
 und jedem Kandidaten eine Kennziffer zu.
+2
+
 § 4
 Stimmregister
 1
@@ -72,7 +71,7 @@ Einwohnergemeinde zu führen. Der Gemeinderat bezeichnet einen Stimmregisterfüh
 Das Stimmregister über die stimmberechtigten Auslandschweizerinnen und
 Auslandschweizer ist elektronisch sowie mit den Daten zu folgenden Merkmalen zu führen: *
 a.
-Versichertennummer gemäss Art. 50c des Bundesgesetzes vom 20. Dezember 19462) über die Alters- und Hinterlassenenversicherung (kurz:
+Versichertennummer gemäss Art. 50c des Bundesgesetzes vom 20. Dezember 19463) über die Alters- und Hinterlassenenversicherung (kurz:
 Versichertennummer), sofern vorhanden;
 b.
 amtlicher Name und die anderen in den Zivilstandsregistern beurkundeten Namen einer Person, sofern vorhanden;
@@ -105,7 +104,7 @@ Die Gemeindepräsidentin oder der Gemeindepräsident ist dafür verantwortlich, 
 2
 Wählt eine Gemeinde mehrere Wahlbüros, so ist ein Hauptwahlbüro zu be stimmen, welches für die Ermittlung der Ergebnisse von Abstimmungen und
 Wahlen verantwortlich ist.
-2) SR 831.10
+3) SR 831.10
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -115,9 +114,9 @@ GS 30.773
 
 120.11
 
+Die persönliche Stimmabgabe ist durch mindestens 2 Mitglieder des Wahlbüros zu überwachen.
 3
 
-Die persönliche Stimmabgabe ist durch mindestens 2 Mitglieder des Wahlbüros zu überwachen.
 § 7
 Briefliche Stimmabgabe
 1
@@ -165,8 +164,6 @@ GS 30.773
 
 120.11
 
-2
-
 Unterzeichner und Unterzeichnerinnen müssen am Tag, an dem die Unterschriftenliste zur Bescheinigung übergeben wird, im Stimmregister eingetragen
 sein.
 3
@@ -175,6 +172,8 @@ Zahl der gültigen und ungültigen Unterschriften anzugeben.
 4
 Das Stimmrecht der Unterzeichner und Unterzeichnerinnen kann für mehrere
 Listen gesamthaft bescheinigt werden.
+2
+
 § 11
 Vertretung
 1
@@ -186,10 +185,9 @@ Vernichtung der Unterschriftenlisten
 Die Unterschriftenlisten werden nach rechtskräftiger Feststellung des Zustandekommens der Initiative oder des Referendums vernichtet.
 § 12a *
 
-Massnahmen zur Wahrung der Behandlungsfristen bei formulierten Initiativen
+Massnahmen zur Wahrung der Behandlungsfristen bei Initiativen *
 1
-Nach der Publikation über die Vorprüfung einer formulierten Initiative im
-Amtsblatt bestimmt der Regierungsrat auf Antrag der Landeskanzlei die federführende Direktion für die allfällige Behandlung der Initiative.
+Nach der Publikation über die Vorprüfung einer Initiative im Amtsblatt be stimmt der Regierungsrat auf Antrag der Landeskanzlei die federführende Direktion für die allfällige Behandlung der Initiative. *
 2
 Die federführende Direktion ist für die rechtzeitige Unterbreitung aller Anträge
 zur Behandlung der Initiative zuständig. Sie hat insbesondere folgende Aufgaben:
@@ -203,6 +201,9 @@ c.
 sie erstellt und unterbreitet dem Regierungsrat zuhanden des Landrates
 die Vorlage, worin beantragt wird, der Initiative zuzustimmen oder sie
 abzulehnen;
+bis *
+c . sie erstellt und unterbreitet dem Regierungsrat zuhanden des Landrats
+die Vorlage zur Umsetzung der nichtformulierten Initiative;
 d.
 sie erstellt und unterbreitet dem Regierungsrat zuhanden des Landrates
 gegebenenfalls die Vorlage über die Verlängerung oder Unterbrechung
@@ -210,7 +211,6 @@ der Behandlungsfrist (§ 78a Absatz 3 Gesetz über die politischen Rechte);
 e.
 sie holt die schriftliche Zustimmung des Initiativkomitees ein, bevor sie
 dem Regierungsrat eine Vorlage gemäss Buchstabe d unterbreitet.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 30.773
@@ -219,16 +219,18 @@ GS 30.773
 
 120.11
 
-3
-
-Unmittelbar nach Einreichung einer formulierten Initiative legt der Regierungsrat auf Antrag der Landeskanzlei die Fristen fest für:
+Unmittelbar nach Einreichung einer Initiative legt der Regierungsrat auf Antrag der Landeskanzlei die Fristen fest für: *
 a.
 die Erstellung der Vorlage zur Rechtsgültigkeit sowie
 b.
 die Erstellung der Vorlage, worin beantragt wird, der Initiative zuzustimmen oder sie abzulehnen.
+3bis
+Unmittelbar nach Zustimmung des Volks oder des Landrats zu einer nichtformulierten Initiative legt der Regierungsrat die Frist für die Erstellung der Vorlage zu deren Umsetzung fest. *
 4
 Die Landeskanzlei führt zu Handen des Regierungsrates eine Kontrolle über
 die Einhaltung der beschlossenen Fristen.
+3
+
 § 13
 Erläuterungen zu kantonalen Volksabstimmungen
 1
@@ -257,7 +259,6 @@ von mindestens 14 Tagen für die Ablieferung ihrer Texte bei der Landeskanzlei. 
 1
 Wahlvorschläge müssen am Stichtag bis 17 Uhr für kantonale Wahlen bei der
 Landeskanzlei und für kommunale Wahlen bei der Gemeindeverwaltung eingetroffen sein.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 30.773
@@ -350,13 +351,13 @@ Landeskanzlei abzuliefern oder aufzubewahren.
 § 19
 Aufhebung bisherigen Rechts
 1
-Die Regierungsratsverordnung vom 4. Mai 1982 1) zum Gesetz über die politischen Rechte wird aufgehoben.
+Die Regierungsratsverordnung vom 4. Mai 1982 4) zum Gesetz über die politischen Rechte wird aufgehoben.
 § 20
 In-Kraft-Treten
 1
 Diese Verordnung tritt am 1. Januar 1992 in Kraft.
 
-1) GS 28.84
+4) GS 28.84
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -366,8 +367,8 @@ GS 30.773
 
 8
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -527,6 +528,56 @@ geändert
 
 GS 2017.030
 
+22.03.2022
+
+01.04.2022
+
+§ 12a
+
+Titel geändert
+
+GS 2022.039
+
+22.03.2022
+
+01.04.2022
+
+§ 12a Abs. 1
+
+geändert
+
+GS 2022.039
+
+22.03.2022
+
+01.04.2022
+
+§ 12a Abs. 2, lit. cbis.
+
+eingefügt
+
+GS 2022.039
+
+22.03.2022
+
+01.04.2022
+
+§ 12a Abs. 3
+
+geändert
+
+GS 2022.039
+
+22.03.2022
+
+01.04.2022
+
+§ 12a Abs. 3bis
+
+eingefügt
+
+GS 2022.039
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 30.773
@@ -538,7 +589,7 @@ GS 30.773
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -615,6 +666,56 @@ GS 36.1165
 eingefügt
 
 GS 34.405
+
+§ 12a
+
+22.03.2022
+
+01.04.2022
+
+Titel geändert
+
+GS 2022.039
+
+§ 12a Abs. 1
+
+22.03.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.039
+
+§ 12a Abs. 2, lit. cbis.
+
+22.03.2022
+
+01.04.2022
+
+eingefügt
+
+GS 2022.039
+
+§ 12a Abs. 3
+
+22.03.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.039
+
+§ 12a Abs. 3bis
+
+22.03.2022
+
+01.04.2022
+
+eingefügt
+
+GS 2022.039
 
 § 13 Abs. 1
 
