@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/456"
 title: "Verordnung des EDI vom 27. Mai 2020 über gentechnisch veränderte Lebensmittel (VGVL)"
 short: "VGVL"
 lang: "de"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20210901/de/xml/fedlex-data-admin-ch-eli-cc-2020-456-20210901-de-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2020-456-20220401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über gentechnisch veränderte Lebensmittel
 
 (VGVL)
 
-vom 27. Mai 2020 (Stand am 1. September 2021)
+vom 27. Mai 2020 (Stand am 1. April 2022)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -273,13 +273,28 @@ Anhang 3
 
 # GVO-Erzeugnisse, die ohne Bewilligung des BLV in Verkehr gebracht werden dürfen
 
-GVO-Erzeugnisse bedürfen keiner Bewilligung des BLV für das Inverkehrbringen in der Schweiz, sofern sie die Voraussetzungen erfüllen, die in der zweiten Spalte aufgeführt sind. Das BLV führt eine Liste dieser Erzeugnisse und veröffentlich sie.
-
 | GVO-Erzeugnis | Einzuhaltende Vorschriften |
 |---|---|
-| Endo-1,4-β-xylanase (EC 3.2.1.8[^9])<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, bei der Herstellung von alkoholischen Getränken auf Getreide**basis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch <br>veränderten Mikroorganismus *Aspergillus orzyae* (Stamm NZYM-FB). |
-| GVO-Erzeugnisse, die der Definition nach Artikel 31 Absatz 4 LGV entsprechen und die nach der Verordnung (EG) 2015/2283[^10] <br>in Verkehr gebracht werden dürfen. | Die Vorschriften gemäss den einzelnen Durchführungsbeschlüssen und Meldungen sind einzuhalten. Die im Durchführungsbeschluss oder in der Meldung genannte Person, an die sich der Beschluss oder die Meldung richtet, gilt als Bewilligungsinhaberin oder -inhaber. Das genannte Produkt darf nur durch diese Person oder mit deren Einverständnis durch andere Personen in Verkehr gebracht werden. |
+| 4-alpha-D-Glukan alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Saccharomyces cerevisiae*(Stamm LALL-MA). |
+| 4-alpha-D-Glukan Glukanhydrolase (EC 3.2.1.1)<br>*Lebensmittelenzym zur Verwendung bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis <br>*(Stamm NBA). |
+| Alpha-Acetolactate Decarboxylase (EC 4.1.1.5)<br>*Lebensmittelenzym zur Verwendung bei der Destillation von alkoholischen Getränken und beim Brauen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis*(Stamm NZYM-JB). |
+| Beta-D-Glucose:Sauerstoff 1-Oxidoreductase (EC 1.1.3.4)<br>*Lebensmittelenzym zur Verwendung bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae <br>*(Stamm NZYM-KP). |
+| Beta-D-Glucose:Sauerstoff 1-Oxidoreductase (EC 1.1.3.4)<br>*Lebensmittelenzym zur Verwendung bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger <br>*(Stamm ZGL). |
+| Endo-1,4-beta-Xylanase (EC 3.2.1.8)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung, bei der Herstellung von <br>alkoholischen Getränken auf Getreidebasis, beim Brauen von Getränken auf Getreidebasis und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae* <br>(Stamm NZYM-FB). |
+| Endo-1,4-beta-Xylanase (EC 3.2.1.8)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung von getreidehaltigen Lebensmitteln bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus licheniformis* (Stamm NZYM-CE). |
+| Endo-1,4-beta-Xylanase (EC 3.2.1.8)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung von getreidehaltigen Lebensmitteln bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae <br>*(Stamm NZYM-FA). |
+| Endo-1,4-beta-Xylanase (EC 3.2.1.8)<br>*Lebensmittelenzym zur Verwendung beim Brauen und bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger <br>*(Stamm XEA). |
+| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung bei Backverarbeitungs**‑<br>prozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis <br>*(Stamm NZYM-OC). |
+| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung bei Backverarbeitungs**‑<br>prozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis <br>*(Stamm NZYM-SO). |
+| Glukan-1,4-alpha-Maltohydrolase (EC 3.2.1.133)<br>*Lebensmittelenzym zur Verwendung bei der Stärkeverarbeitung bei Backverarbeitungs**‑<br>prozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Bacillus subtilis <br>*(Stamm ROM). |
+| GVO-Erzeugnisse, die der Definition nach <br>Artikel 31 Absatz 4 LGV entsprechen und die nach der Verordnung (EG) 2015/2283[^9] <br>in Verkehr gebracht werden dürfen. | Die Vorschriften gemäss den einzelnen Durchführungsbeschlüssen und Meldungen sind einzuhalten. Die im Durchführungsbeschluss oder in der Meldung genannte Person, an die sich der Beschluss oder die Meldung richtet, gilt als Bewilligungsinhaberin oder -inhaber. Das genannte Produkt darf nur durch diese Person oder mit deren Einverständnis durch andere Personen in Verkehr gebracht werden. |
 | Phospholipase A2 (EC 3.1.1.43)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Eiern und rohen Pflanzenölen und -fetten sowie bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch <br>veränderten Mikroorganismus *Aspergillus <br>niger* (Stamm PLA-54). |
+| Phospholipase C (EC 3.1.4.3)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Ölen und Fetten.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Komagataella phaffii*(Stamm PRF). |
+| Serinprotease (Trypsin) (EC 3.4.21.4)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von proteinhaltigen Lebens**‑<br>mitteln tierischen und pflanzlichen Ursprungs.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Fusarium venenatum*(Stamm NZYM-FG). |
+| Triaglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei der Fetthydrolyse beim Brauen von Getränken <br>auf Getreidebasis und bei Backverarbeitungsprozessen, sowie bei der Verarbeitung von Ölen und Fetten.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae <br>*(Stamm NZYM-AL). |
+| Triaglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei der Fetthydrolyse von getreidehaltigen Lebens**-<br>mitteln bei Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae <br>*(Stamm NZYM-LH). |
+| Triaglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei der Verarbeitung von Eiern, Ölen und Fetten.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus oryzae <br>*(Stamm NZYM-FL). |
+| Triaglycerol Lipase (EC 3.1.1.3)<br>*Lebensmittelenzym zur Verwendung bei <br>Backverarbeitungsprozessen.* | Hergestellt durch den gentechnisch veränderten Mikroorganismus *Aspergillus niger <br>*(Stamm LFS). |
 
 [^1]: SR 817.02
 [^2]: SR 814.911
@@ -288,6 +303,5 @@ GVO-Erzeugnisse bedürfen keiner Bewilligung des BLV für das Inverkehrbringen i
 [^5]: Verordnung (EG) Nr. 1829/2003 des Europäischen Parlaments und des Rates vom 22. September 2003 über genetisch veränderte Lebensmittel und Futtermittel, ABl. L 268 vom 18.10.2003, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 298/2008 ABl. L 97 vom 9.4.2008, S. 64.
 [^6]: SR 817.022.16
 [^7]: Verordnung (EG) Nr. 65/2004 der Kommission vom 14. Januar 2004 über ein System für die Entwicklung und Zuweisung spezifischer Erkennungsmarker für genetisch veränderte Organismen, Fassung gemäss ABl. L 10 vom 16.1.2004, S. 5.
-[^8]: [AS 2005 6353, 2006 4987, 2007 2935, 2008 1057, 2013 4139 Ziff. I 1, 2016 3685]
-[^9]: IUBMB-Nummer für die Enzym-Nomenklatur
-[^10]: Verordnung (EU) 2015/2283 des Europäischen Parlaments und des Rates vom 25. November 2015 über neuartige Lebensmittel, zur Änderung der Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 258/97 des Europäischen Parlaments und des Rates und der Verordnung (EG) Nr. 1852/2001 der Kommission; Fassung gemäss ABl. L 327 vom 11.12.2015, S. 1.
+[^8]: [AS 2005 6353; 2006 4987; 2007 2935; 2008 1057; 2013 4139 Ziff. I 1; 2016 3685]
+[^9]: Verordnung (EU) 2015/2283 des Europäischen Parlaments und des Rates vom 25. November 2015 über neuartige Lebensmittel, zur Änderung der Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 258/97 des Europäischen Parlaments und des Rates und der Verordnung (EG) Nr. 1852/2001 der Kommission; zuletzt geändert durch Verordnung (EU) 2019/1381, ABl. L 231 vom 6.9.2019, S. 1.

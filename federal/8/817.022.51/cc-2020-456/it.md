@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/456"
 title: "Ordinanza del DFI del 27 maggio 2020 concernente le derrate alimentari geneticamente modificate (ODerrGM)"
 short: "ODerrGM"
 lang: "it"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20210901/it/xml/fedlex-data-admin-ch-eli-cc-2020-456-20210901-it-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/456/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2020-456-20220401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente le derrate alimentari geneticamente modificate
 
 (ODerrGM)
 
-del 27 maggio 2020 (Stato 1° settembre 2021)
+del 27 maggio 2020 (Stato 1° aprile 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -273,13 +273,28 @@ Allegato 3
 
 # Prodotti OGM che possono essere immessi sul mercato senza autorizzazione dell’USAV
 
-I prodotti OGM non necessitano di alcuna autorizzazione dell’USAV per l’immissione sul mercato in Svizzera se soddisfano i requisiti che figurano nella seconda colonna. L’USAV stila e pubblica un elenco di questi prodotti.
-
 | Prodotto OGM | Prescrizioni da rispettare |
 |---|---|
-| Endo-1,4-beta-xinalasi (EC 3.2.1.8[^9])<br>*Enzima alimentare per l’uso nella**trasfor**mazione**dell’amido, nella fabbricazione <br>di**bevande**alcoliche a base di cereali, nella**fabbricazione**di bevande a base di cereali**nonché**nei processi di cottura al forno.* | Fabbricato con il microorganismo <br>geneticamente modificato *Aspergillus orzyae* (ceppo NZYM-FB). |
-| Fosfolipasi A2 (EC 3.1.1.43)<br>*Enzima alimentare per l’uso nella**trasfor**mazione**di uova e oli e grassi vegetali crudi nonché nei processi di cottura al forno.* | Fabbricato con il microorganismo <br>geneticamente modificato *Aspergillus niger* (ceppo PLA-54). |
-| Prodotti OGM che corrispondono alla definizione di cui all’articolo 31 capoverso 4 ODerr e che possono essere immessi sul mercato secondo il regolamento (CE) 2015/2283[^10]. | Devono essere rispettate le prescrizioni di cui alle singole decisioni di esecuzione e alle notifiche. La persona menzionata nella decisione di esecuzione o nella notifica e alla quale si rivolge la decisione o la notifica è considerata titolare dell’autorizzazione. Il prodotto menzionato può essere immesso sul mercato solo da questa persona oppure, con il suo consenso, da altre persone. |
+| 4-alfa-D-glucano alfa-maltoidrolasi (EC 3.2.1.133)<br>*Enzima alimentare per l’uso nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Saccharomyces cerevisiae* (ceppo LALL-MA). |
+| 4-alfa-D-glucano glucanoidrolasi (EC 3.2.1.1)<br>*Enzima alimentare per l’uso nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus subtilis* (ceppo NBA). |
+| Alfa-acetolattato decarbossilasi (EC 4.1.1.5)<br>*Enzima alimentare per l’uso nella distillazione e nella produzione di bevande alcoliche.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* (ceppo NZYM-JB). |
+| Beta-D-glucosio: ossigeno 1-ossidoreduttasi (EC 1.1.3.4)<br>*Enzima alimentare per l’uso nei processi di cottura al forno* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* (ceppo NZYM-KP). |
+| Beta-D-glucosio: ossigeno 1-ossidoreduttasi (EC 1.1.3.4)<br>*Enzima alimentare per l’uso nei processi di cottura al forno* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* (ceppo ZGL). |
+| Endo-1,4-beta-xilanasi (EC 3.2.1.8)<br>*Enzima alimentare per l’uso nella trasformazione dell’amido, nella fabbricazione<br>di bevande alcoliche a base di cereali, nella fabbricazione di bevande a base di**cereali**nonché nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* (ceppo NZYM-FB). |
+| Endo-1,4-beta-xilanasi (EC 3.2.1.8)<br>*Enzima alimentare per l’uso nella trasformazione dell’amido di derrate alimentari a base di cereali nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus licheniformis* (ceppo NZYM-CE). |
+| Endo-1,4-beta-xilanasi (EC 3.2.1.8)<br>*Enzima alimentare per l’uso nella trasformazione dell’amido di derrate alimentari a base di cereali nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* (ceppo NZYM-FA). |
+| Endo-1,4-beta-xilanasi (EC 3.2.1.8)*Enzima alimentare per l’uso nella fabbricazione di bevande e nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* (ceppo XEA). |
+| Fosfolipasi A2 (EC 3.1.1.43)<br>*Enzima alimentare per l’uso nella trasfor**mazione di uova e oli e grassi vegetali crudi**nonché**nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus**niger* (ceppo PLA-54). |
+| Fosfolipasi C (EC 3.1.4.3)<br>*Enzima alimentare per l’uso nella trasformazione di oli e grassi*. | Fabbricato con il microorganismo geneticamente modificato *Komagataella phaffii* (ceppo PRF). |
+| Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133)<br>*Enzima alimentare per l’uso nella trasformazione dell’amido nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus subtilis* (ceppo NZYM-OC). |
+| Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133)<br>*Enzima alimentare per l’uso nella trasformazione dell’amido nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus subtilis* (ceppo NZYM-SO). |
+| Glucano-1,4-alfa-maltoidrolasi (EC 3.2.1.133)<br>*Enzima alimentare per l’uso nella trasformazione dell’amido nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Bacillus subtilis* (ceppo ROM). |
+| Prodotti OGM che corrispondono alla definizione di cui all’articolo 31 capoverso 4 ODerr e che possono essere immessi sul mercato secondo il regolamento (CE) 2015/2283[^9] | Devono essere rispettate le prescrizioni di cui alle singole decisioni di esecuzione e alle notifiche. La persona menzionata nella decisione di esecuzione o nella notifica e alla quale si rivolge la decisione o la notifica è considerata titolare dell’autorizzazione. Il prodotto menzionato può essere immesso sul mercato solo da questa persona oppure, con il suo consenso, da altre persone. |
+| Serin proteasi (tripsina) (EC 3.4.21.4)<br>*Enzima alimentare per l’uso nella trasformazione di derrate alimentari di origine animale e vegetale contenenti proteine.* | Fabbricato con il microorganismo geneticamente modificato *Fusarium venenatum* (ceppo NZYM-FG). |
+| Triacilglicerolo lipasi (EC 3.1.1.3)<br>*Enzima alimentare per l’uso**nell’idrolisi dei grassi per la fabbricazione di bevande a base di cereali, nei processi di cottura al forno**nonché**nella trasformazione di oli e grassi.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* (ceppo NZYM-AL). |
+| Triacilglicerolo lipasi (EC 3.1.1.3)<br>*Enzima alimentare per l’uso nell’idrolisi dei grassi di derrate alimentari a base di cereali nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* (ceppo NZYM-LH). |
+| Triacilglicerolo lipasi (EC 3.1.1.3)<br>*Enzima alimentare per l’uso nella trasformazione di uova, oli e grassi*. | Fabbricato con il microorganismo geneticamente modificato *Aspergillus oryzae* (ceppo NZYM-FL). |
+| Triacilglicerolo lipasi (EC 3.1.1.3)<br>*Enzima alimentare per l’uso nei processi di cottura al forno.* | Fabbricato con il microorganismo geneticamente modificato *Aspergillus niger* (ceppo LFS). |
 
 [^1]: RS 817.02
 [^2]: RS 814.911
@@ -289,5 +304,4 @@ I prodotti OGM non necessitano di alcuna autorizzazione dell’USAV per l’immi
 [^6]: RS 817.022.16
 [^7]: Regolamento (UE) n. 65/2004 della Commissione, del 14 gennaio 2004, che stabilisce un sistema per la determinazione e l'assegnazione di identificatori unici per gli organismi geneticamente modificati, versione della GU L 10 del 16.01.2004, pag. 5.
 [^8]: [RU 2005 6353, 2006 4987, 2007 2935, 2008 1057, 2013 4139 n. I 1, 2016 3685]
-[^9]: Numero IUBMB per la nomenclatura degli enzimi
-[^10]: Regolamento (UE) 2015/2283 del Parlamento europeo e del Consiglio, del 25 novembre 2015, relativo ai nuovi alimenti e che modifica il regolamento (UE) n. 1169/2011 del Parlamento europeo e del Consiglio e abroga il regolamento (CE) n. 258/97 del Parlamento europeo e del Consiglio e il regolamento (CE) n. 1852/2001 della Commissione, versione della GU L 327 dell’11.12.2015, pag. 1.
+[^9]: Regolamento (UE) 2015/2283 del Parlamento europeo e del Consiglio, del 25 novembre 2015, relativo ai nuovi alimenti e che modifica il regolamento (UE) n. 1169/2011 del Parlamento europeo e del Consiglio e abroga il regolamento (CE) n. 258/97 del Parlamento europeo e del Consiglio e il regolamento (CE) n. 1852/2001 della Commissione; modificato da ultimo dal regolamento UE 2019/1381, GU L 231 del 6.9.2019, pag. 1.
