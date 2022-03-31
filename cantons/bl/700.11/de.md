@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "700.11"
 title: "Verordnung zum Polizeigesetz"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185551/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/227295/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3630"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Polizeigesetz
-Vom 9. Februar 1999 (Stand 1. April 2020)
-
+Vom 9. Februar 1999 (Stand 1. April 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841), *
@@ -113,14 +112,14 @@ GS 33.0605
 § 5b *
 Ordnungsbussen
 1
-Die Dienststellenleitung kann alle Mitarbeitenden nach § 9 Polizeigesetz1) für
+Die Dienststellenleitung kann alle Mitarbeitenden nach § 9 Polizeigesetz2) für
 die Ahndung von Übertretungen im Ordnungsbussenverfahren einsetzen.
 2
 Die eingesetzten Mitarbeitenden müssen über Kenntnisse des Ordnungsbussenverfahrens verfügen und anerkannte Kontrollgeräte verwenden.
 § 5c *
 ViCLAS-Konkordat
 1
-Die Dienststellenleiterin oder der Dienststellenleiter bezeichnet die Koordinierenden gemäss Art. 5 Abs. 3 des ViCLAS-Konkordats2).
+Die Dienststellenleiterin oder der Dienststellenleiter bezeichnet die Koordinierenden gemäss Art. 5 Abs. 3 des ViCLAS-Konkordats3).
 § 6*
 
 …
@@ -129,7 +128,7 @@ Die Dienststellenleiterin oder der Dienststellenleiter bezeichnet die Koordinier
 § 6a *
 Kompetenzübertragungen und Ausbildungsnachweise
 1
-Gesuche um Übertragung des Ordnungsbussenwesens (§§ 7 ff. Polizeigesetz3)) oder zur Führung einer Gemeindepolizei (§§ 7f ff. Polizeigesetz4)) sind
+Gesuche um Übertragung des Ordnungsbussenwesens (§§ 7 ff. Polizeigesetz4)) oder zur Führung einer Gemeindepolizei (§§ 7f ff. Polizeigesetz5)) sind
 bei der Sicherheitsdirektion einzureichen.
 2
 Die Verantwortung für das Vorhandensein der gesetzlich geforderten Ausbildungen liegt bei der Gemeinde.
@@ -154,10 +153,10 @@ e.
 andere, gleichwertige Ausbildungsnachweise.
 2
 Die Polizei Basel-Landschaft bietet für Private und Gemeindeangestellte Ordnungsbussenkurse an.
-1)
 2)
 3)
 4)
+5)
 
 SGS 700
 SGS 700.14
@@ -171,10 +170,11 @@ GS 33.0605
 700.11
 
 4
-3
 
 Die Gebühr für die Ordnungsbussenkurse richtet sich nach der Verordnung
-über die Gebühren der Polizei Basel-Landschaft 1).
+über die Gebühren der Polizei Basel-Landschaft 6).
+3
+
 § 6c *
 Gemeinden mit übertragener Kompetenz
 1
@@ -185,407 +185,13 @@ Gemeinden mit übertragener Kompetenz
 3
 …*
 4
-Der Regierungsrat hat folgende Kompetenzen übertragen: *
-Gemeinde
-
-Kontrolle des ruhenden Verkehrs im
-Ordnungsbussenverfahren (§ 7 Bst. a
-2)
-Polizeigesetz )
-
-Aesch
-JA
-Allschwil
-JA
-Anwil
-NEIN
-Arboldswil
-NEIN
-Arisdorf
-JA
-Arlesheim
-JA
-Augst
-JA
-Bennwil
-NEIN
-Biel-Benken
-NEIN
-Binningen
-JA
-Birsfelden
-JA
-Blauen
-NEIN
-Böckten
-NEIN
-Bottmingen
-JA
-Bretzwil
-NEIN
-Brislach
-JA *
-Bubendorf
-NEIN
-Buckten
-NEIN
-Burg im Leimental NEIN
-Buus
-NEIN
-Diegten
-JA *
-Diepflingen
-NEIN
-Dittingen
-NEIN
-Duggingen
-NEIN
-Eptingen
-NEIN
-Ettingen
-JA
-Frenkendorf
-JA
-Füllinsdorf
-JA
-Gelterkinden
-NEIN
-Giebenach
-JA
-Grellingen
-JA
-Häfelfingen
-NEIN
-Hemmiken
-NEIN
-Hersberg
-NEIN
-Hölstein
-JA
-Itingen
-JA
-Känerkinden
-NEIN
-Kilchberg
-NEIN
-Lampenberg
-NEIN
-Langenbruck
-JA *
-Läufelfingen
-NEIN
-Laufen
-JA
-Lausen
-JA
-Lauwil
-NEIN
-1)
-2)
-3)
-4)
-
-Kontrolle des fahrenden Ver- Führung einer Gemeindepokehrs mit technischen Gerä- lizei inklusive Kontrolle des
-ten ohne Anhaltung der
-ruhenden und fahrenden
-Fahrzeuge im Ordnungsbus- Verkehrs (Gemeindepolizeisenverfahren (§ 7 Bst. b Poli- en können Fahrzeuge auch
-3)
-zeigesetz )
-anhalten, §§ 7f ff. Polizeige4)
-setz )
-JA
-JA
-JA
-JA
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-JA
-JA
-JA
-JA
-NEIN
-NEIN
-NEIN
-NEIN
-JA
-JA
-JA
-JA
-NEIN
-NEIN
-NEIN
-NEIN
-JA
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-JA
-JA
-JA
-JA
-JA
-JA
-NEIN
-NEIN
-JA
-JA
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-JA
-JA
-NEIN
-NEIN
-NEIN
-NEIN
-
-SGS 145.35
-SGS 700
-SGS 700
-SGS 700
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
+…*
 5
-Gemeinde
-
-Kontrolle des ruhenden Verkehrs im
-Ordnungsbussenverfahren (§ 7 Bst. a
-)
-Polizeigesetz )
-
-Liedertswil
-Liesberg
-Liestal
-Lupsingen
-Maisprach
-Münchenstein
-Muttenz
-Nenzlingen
-Niederdorf
-Nusshof
-Oberdorf
-Oberwil
-Oltingen
-Ormalingen
-Pfeffingen
-Pratteln
-Ramlinsburg
-Reigoldswil
-Reinach
-Rickenbach
-Roggenburg
-Röschenz
-Rothenfluh
-Rümlingen
-Rünenberg
-Schönenbuch
-Seltisberg
-Sissach
-Tecknau
-Tenniken
-Therwil
-Thürnen
-Titterten
-Wahlen
-Waldenburg
-Wenslingen
-Wintersingen
-Wittinsburg
-Zeglingen
-Ziefen
-Zunzgen
-Zwingen
-
-NEIN
-NEIN
-JA
-NEIN
-NEIN
-JA
-JA
-NEIN
-JA *
-NEIN
-JA
-JA
-NEIN
-NEIN
-NEIN
-JA
-NEIN
-NEIN
-JA
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-JA
-NEIN
-JA
-NEIN
-NEIN
-JA
-NEIN
-NEIN
-NEIN
-JA
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-JA
-JA
-
-Kontrolle des fahrenden Ver- Führung einer Gemeindepokehrs mit technischen Gerä- lizei inklusive Kontrolle des
-ten ohne Anhaltung der
-ruhenden und fahrenden
-Fahrzeuge im Ordnungsbus- Verkehrs (Gemeindepolizeisenverfahren (§ 7 Bst. b Poli- en können Fahrzeuge auch
-)
-zeigesetz )
-anhalten, §§ 7f ff. Polizeige)
-setz )
-NEIN
-NEIN
-NEIN
-NEIN
-JA
-JA
-NEIN
-NEIN
-NEIN
-NEIN
-JA
-JA
-JA
-JA
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-JA
-JA
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-JA
-JA
-NEIN
-NEIN
-NEIN
-NEIN
-JA
-JA
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-JA
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-JA
-JA
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-NEIN
-
+Der Regierungsrat hat die Kompetenzen gemäss Anhang 1 übertragen. *
 § 6d *
 Uniformierung bei der Bussenerhebung auf der Strasse
 1
-Für die Kontrolle des ruhenden Verkehrs können die Gemeinden im Sinne
-von Art. 4 Abs. 2 des Ordnungsbussengesetzes1) während des Dienstes auf
-das Tragen einer Dienstuniform verzichten.
+Für die Kontrolle des ruhenden Verkehrs können die Gemeinden auf das Tragen einer Dienstuniform verzichten. *
 § 7
 Weiterbildung *
 1
@@ -593,16 +199,6 @@ Mitarbeitende der Gemeinden können an Weiterbildungsveranstaltungen der
 Polizei Basel-Landschaft teilnehmen. *
 2
 Die Teilnahme erfolgt gegen eine Aufwandgebühr. *
-1) SR 741.03
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-6
-
 § 8
 Gemeindeverbünde *
 1
@@ -631,6 +227,16 @@ Kompetenzen im ganzen Verbundgebiet ausgeübt werden. *
 
 …
 
+6) SGS 145.35
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+5
+
+700.11
+
 4 Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter
 § 13
 Dienstpflicht
@@ -653,15 +259,6 @@ nützlicher Frist einsatzbereit sein.
 5
 Schriftliche Anzeigen, Rapporte und Berichte sind ohne Verzug zu erstellen
 und an die zuständigen Amtsstellen zu leiten.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-7
-
-700.11
-
 § 14
 Pflichten ausser Dienst
 1
@@ -690,6 +287,14 @@ Wohnsitz
 Mitarbeiter und Mitarbeiterinnen, die Pikettdienst leisten, haben ihren Wohnsitz so zu wählen, dass sie ihren Dienstort innert kurzer Zeit erreichen können.
 2
 Die Leitung der Dienststelle regelt die Einzelheiten in einer Dienstvorschrift.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+6
+
 § 16
 Körperliche Leistungsfähigkeit
 1
@@ -704,20 +309,8 @@ Die uniformierten Mitarbeiter und Mitarbeiterinnen tragen bei Amtshandlungen ein
 …*
 § 17a * Uniformierung bei der Bussenerhebung auf der Strasse
 1
-Im ruhenden Verkehr können Ordnungsbussen im Sinne von Art. 4 Abs. 2
-des Ordnungsbussengesetzes1) während des Dienstes ohne das Tragen einer
-Dienstuniform erhoben werden.
-
-1) SR 741.03
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-8
-
+Im ruhenden Verkehr können Ordnungsbussen ohne das Tragen einer
+Dienstuniform erhoben werden. *
 § 18
 Schusswaffengebrauch
 1
@@ -741,23 +334,27 @@ schriftlich informieren.
 § 22
 Rückerstattung der Grundausbildungskosten *
 1
-Wird das Dienstverhältnis während der Grundausbildung oder innert 3 Jahren
-seit deren Abschluss aufgelöst, entsteht folgende Pflicht zur Rückerstattung
-der Grundausbildungskosten: *
-a. * während der Grundausbildung und im 1. Dienstjahr
-75 %;
+Wird das Arbeitsverhältnis während der Grundausbildung oder innert 2 Jahren seit deren Abschluss aufgelöst, entstehen folgende Rückzahlungsverpflichtungen: *
+a. * während der 2-jährigen Grundausbildung werden pro absolviertem Monat
+CHF 1'000.– in Rechnung gestellt;
+*
 b.
-im 2. Dienstjahr
-66 %;
+im 1. und 2. Dienstjahr nach Berufsabschluss reduziert sich der Rückforderungsbetrag um monatlich CHF 1'000.–.
+*
 c.
-im 3. Dienstjahr
-33 %.
+…
 2
-Die Grundausbildungskosten setzen sich zusammen aus einem Teil der während der Grundausbildung ausgerichteten Besoldung sowie den Aufwendungen für Lehrkräfte und Ausbildungsmaterial. Die Leitung der Dienststelle setzt
-den massgeblichen Betrag jährlich fest. *
+Die Anstellungsbehörde kann bei speziellen Umständen der Arbeitsvertragsauflösung, insbesondere bei gesundheitlichen Gründen, den Rückzahlungsbetrag reduzieren oder darauf verzichten. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+7
 3
-In Härtefällen kann die Anstellungsbehörde auf eine Rückforderung ganz
-oder teilweise verzichten. *
+
+…*
 
 5 Diensthundewesen
 § 23
@@ -769,14 +366,6 @@ Die Polizei Basel-Landschaft erstellt das Arbeitsprogramm für die Ausbildung
 der Diensthunde, die in der Regel nach den Richtlinien des Schweizerischen
 Polizeihundeführer-Verbandes (SPV) und der Schweizerischen Kynologischen
 Gesellschaft (SKG) erfolgt. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-9
 § 24
 
 Entschädigung an Diensthundeführer und Diensthundeführerinnen
@@ -816,6 +405,14 @@ nicht mehr eingesetzt werden können.
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+8
+
+700.11
+
 6 Polizeivereine
 § 27
 Unterstützung
@@ -825,15 +422,7 @@ Leistungsfähigkeit und zur Kameradschaft innerhalb der Polizei Basel-Landschaft
 2
 Die Leitung der Dienststelle regelt die Einzelheiten in einer Dienstvorschrift.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-10
 7 Datenschutz
-
 § 28
 Aufbewahrungsdauer von Personendaten
 1
@@ -851,7 +440,7 @@ Aufbewahrungsdauer von Personendaten in elektronischen Datenbearbeitungssystemen
 1
 Unabhängig von der Form des Datenträgers bleiben Personendaten, die mit
 einem Delikt in Beziehung stehen, bis zum Ablauf der Verfolgungsverjährung
-gemäss Art. 97 und 109 des Schweizerischen Strafgesetzbuchs 1) in den elektronischen Datenbearbeitungssystemen gespeichert. *
+gemäss Art. 97 und 109 des Schweizerischen Strafgesetzbuchs 7) in den elektronischen Datenbearbeitungssystemen gespeichert. *
 2
 Ist eine Person mit mehreren Delikten erfasst, bleiben die Einträge zu allen
 Delikten so lange in den elektronischen Datenbearbeitungssystemen gespeichert, bis die Laufzeiten für alle Einträge, gerechnet ab dem jeweiligen Begehungsdatum, abgelaufen sind. *
@@ -863,6 +452,16 @@ d. * …
 …*
 4
 …*
+
+7) SR 311.0
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+9
 § 30 *
 
 …
@@ -874,17 +473,6 @@ Die Aufbewahrungsdauer der gemäss den Bestimmungen über Waffen und
 Munition erhobenen Personendaten läuft bis zum Tod der eingetragenen Person. *
 2
 Personendaten im Zusammenhang mit Erwerbsbewilligungen für Sprengstoffe und pyrotechnische Gegenstände werden 10 Jahre aufbewahrt. *
-
-1) SR 311.0
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-11
-
 § 32
 Personendaten Aspirantinnen und Aspiranten *
 1
@@ -922,40 +510,20 @@ Das gleiche gilt sinngemäss für die konventionell aufbewahrten Personendaten.
 
 …
 
-8 Private Sicherheitsdienstleistungen *
-§ 36
-Internes Sicherheitspersonal *
-1
-Das interne Sicherheitspersonal (§ 51b Abs. 3 Polizeigesetz1)) ist von der Bewilligungspflicht ausgenommen. *
-
-1) SGS 700
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
 
 700.11
 
-12
-2
+10
+8…*
+§ 36 *
 
-Die Befreiung gilt für internes Sicherheitspersonal im Sinne eines Werkschutzes bei Gebäuden und Arealen von Produktions-, Lager-, Umschlags- sowie
-Verkaufs- und Dienstleistungsbetrieben mit erhöhten Sicherheitsbedürfnissen,
-wie namentlich Banken, Museen, Archiven, Informatikdienstleistern, Warenhäusern oder Juwelieren. Sie gilt nur dann, wenn das entsprechende Personal
-ausschliesslich bei diesem einen Betrieb im Einsatz ist. *
-3
-Unerheblich ist die Organisationsstruktur wie beispielsweise die Anstellung
-des Sicherheitspersonals direkt beim Einsatzunternehmen oder bei Tochteroder Drittunternehmen. *
-4
-Die Befreiung gilt nicht für internes Sicherheitspersonal von Betrieben der Gastronomie, des Unterhaltungs-, Freizeit- und Sportbereichs, bei temporären
-Veranstaltungen und anderen Betrieben und Anlässen mit grösserem Publikumsverkehr und erhöhtem Konfliktpotenzial. *
-§ 37
-Bewilligung für Diensthundeeinsatz *
-1
-Die Polizei Basel-Landschaft erteilt eine Bewilligung für den Einsatz von
-Diensthunden bei der Ausübung von Sicherheitsdienstleistungen (§ 51e Polizeigesetz1)), wenn die erfolgreiche Absolvierung einer anerkannten Ausbildung
-nachgewiesen wird. *
-2
+…*
+
+§ 37 *
+
 …*
 
 9 Schlussbestimmungen
@@ -968,49 +536,30 @@ Aufhebung bisherigen Rechts
 1
 Folgende Bestimmungen werden aufgehoben:
 a.
-Dienstordnung der Polizei Basel-Landschaft vom 18. Januar 1994 2),
+Dienstordnung der Polizei Basel-Landschaft vom 18. Januar 1994 8),
 b.
-Dienstreglement der Polizei Basel-Landschaft vom 1. November 1994 3),
+Dienstreglement der Polizei Basel-Landschaft vom 1. November 1994 9),
 c.
-Verordnung über Zuständigkeitsbereiche der Kantons- und der Ortspolizei vom 13. November 19784),
+Verordnung über Zuständigkeitsbereiche der Kantons- und der Ortspolizei vom 13. November 197810),
 d.
 Regierungsratsverordnung über die Übertragung von Aufgaben der
-Kantonspolizei an die Gemeinden vom 19. Dezember 1978 5),
+Kantonspolizei an die Gemeinden vom 19. Dezember 1978 11),
 e.
-Regierungsratsverordnung über die Entschädigung der Polizeihundeführer vom 20. Oktober 19816),
-1)
-2)
-3)
-4)
-5)
-6)
-
-SGS 700
-GS 31.556, SGS 145.31
-GS 31.779, SGS 145.32
-GS 26.848, SGS 711.1
-GS 26.890, SGS 711.11
-GS 27.774, SGS 158.51
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-13
-
-700.11
-
+Regierungsratsverordnung über die Entschädigung der Polizeihundeführer vom 20. Oktober 198112),
 f.
-
-§ 7 Absatz 2 der Verordnung zum Bundesgesetz über den Strassenverkehr vom 4. April 19684).
-
+§ 7 Absatz 2 der Verordnung zum Bundesgesetz über den Strassenverkehr vom 4. April 196813).
 § 40
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. März 1999 in Kraft.
 10 Anhänge I und II *
 
-4) GS 23.665, SGS 481.1
+8) GS 31.556, SGS 145.31
+9) GS 31.779, SGS 145.32
+10) GS 26.848, SGS 711.1
+11) GS 26.890, SGS 711.11
+12) GS 27.774, SGS 158.51
+13) GS 23.665, SGS 481.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1018,7 +567,7 @@ GS 33.0605
 
 700.11
 
-14
+11
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1049,7 +598,7 @@ GS 33.0605
 
 geändert
 
-GS 33.1453, Berichtigung
+GS 33.1453, Berichti-
 
 19.12.2006
 
@@ -1401,15 +950,7 @@ aufgehoben
 
 GS 2014.107
 
-28.10.2014
-
-01.01.2015
-
-§ 5 Abs. 4
-
-aufgehoben
-
-GS 2014.107
+gung
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1417,7 +958,7 @@ GS 33.0605
 
 700.11
 
-15
+12
 Beschluss
 
 Inkraft seit
@@ -1427,6 +968,16 @@ Element
 Wirkung
 
 Publiziert mit
+
+28.10.2014
+
+01.01.2015
+
+§ 5 Abs. 4
+
+aufgehoben
+
+GS 2014.107
 
 28.10.2014
 
@@ -1828,23 +1379,13 @@ aufgehoben
 
 GS 2014.107
 
-28.10.2014
-
-01.01.2015
-
-§ 17 Abs. 2
-
-aufgehoben
-
-GS 2014.107
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
 
 700.11
 
-16
+13
 Beschluss
 
 Inkraft seit
@@ -1854,6 +1395,16 @@ Element
 Wirkung
 
 Publiziert mit
+
+28.10.2014
+
+01.01.2015
+
+§ 17 Abs. 2
+
+aufgehoben
+
+GS 2014.107
 
 28.10.2014
 
@@ -2255,23 +1806,13 @@ Titel geändert
 
 GS 2014.107
 
-28.10.2014
-
-01.01.2015
-
-§ 36 Abs. 1
-
-geändert
-
-GS 2014.107
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
 
 700.11
 
-17
+14
 Beschluss
 
 Inkraft seit
@@ -2281,6 +1822,16 @@ Element
 Wirkung
 
 Publiziert mit
+
+28.10.2014
+
+01.01.2015
+
+§ 36 Abs. 1
+
+geändert
+
+GS 2014.107
 
 28.10.2014
 
@@ -2436,14 +1987,154 @@ Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
 
 01.09.2019
 
-§ 6c Abs. 4, Tabelle, "Langenbruck" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+§ 6c Abs. 4, Tabelle, "Langenbruck" / "Kontrolle des ruhenden
+Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
 
 10.03.2020
 
 01.04.2020
 
-§ 6c Abs. 4, Tabelle, "Brislach" / "Kontrolle des ruhenden
-Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+§ 6c Abs. 4, Tabelle, "Brislach" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+
+15.03.2022
+
+01.04.2022
+
+§ 6c Abs. 4
+
+aufgehoben
+
+GS 2022.036
+
+15.03.2022
+
+01.04.2022
+
+§ 6c Abs. 5
+
+eingefügt
+
+GS 2022.036
+
+15.03.2022
+
+01.04.2022
+
+§ 6d Abs. 1
+
+geändert
+
+GS 2022.036
+
+15.03.2022
+
+01.04.2022
+
+§ 17a Abs. 1
+
+geändert
+
+GS 2022.036
+
+15.03.2022
+
+01.04.2022
+
+§ 22 Abs. 1
+
+geändert
+
+GS 2022.036
+
+15.03.2022
+
+01.04.2022
+
+§ 22 Abs. 1, lit. a.
+
+geändert
+
+GS 2022.036
+
+15.03.2022
+
+01.04.2022
+
+§ 22 Abs. 1, lit. b.
+
+geändert
+
+GS 2022.036
+
+15.03.2022
+
+01.04.2022
+
+§ 22 Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2022.036
+
+15.03.2022
+
+01.04.2022
+
+§ 22 Abs. 2
+
+geändert
+
+GS 2022.036
+
+15.03.2022
+
+01.04.2022
+
+§ 22 Abs. 3
+
+aufgehoben
+
+GS 2022.036
+
+15.03.2022
+
+01.04.2022
+
+Titel 8
+
+aufgehoben
+
+GS 2022.036
+
+15.03.2022
+
+01.04.2022
+
+§ 36
+
+aufgehoben
+
+GS 2022.036
+
+15.03.2022
+
+01.04.2022
+
+§ 37
+
+aufgehoben
+
+GS 2022.036
+
+15.03.2022
+
+01.04.2022
+
+Anhang 1
+
+eingefügt
+
+GS 2022.036
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2451,7 +2142,7 @@ GS 33.0605
 
 700.11
 
-18
+15
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2850,7 +2541,7 @@ GS 33.0605
 
 700.11
 
-19
+16
 Element
 
 Beschluss
@@ -3101,7 +2792,17 @@ eingefügt
 
 GS 2016.029
 
-§ 6c Abs. 4, Tabelle, "Brislach" / "Kontrolle des ruhenden
+§ 6c Abs. 4
+
+15.03.2022
+
+01.04.2022
+
+aufgehoben
+
+GS 2022.036
+
+§ 6c Abs. 4, Tabelle, "Brislach" / "Kontrolle des ruhenden Ver-
 
 10.03.2020
 
@@ -3135,6 +2836,16 @@ geändert
 
 GS 2018.011
 
+§ 6c Abs. 5
+
+15.03.2022
+
+01.04.2022
+
+eingefügt
+
+GS 2022.036
+
 § 6d
 
 28.10.2014
@@ -3144,6 +2855,16 @@ GS 2018.011
 eingefügt
 
 GS 2014.107
+
+§ 6d Abs. 1
+
+15.03.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.036
 
 §7
 
@@ -3185,19 +2906,10 @@ Titel geändert
 
 GS 2014.107
 
-§ 8 Abs. 1
-
-28.10.2014
-
-01.01.2015
-
-geändert
-
-GS 2014.107
-
-Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+kehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
 § 6c Abs. 4, Tabelle, "Diegten" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
-§ 6c Abs. 4, Tabelle, "Langenbruck" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+§ 6c Abs. 4, Tabelle, "Langenbruck" / "Kontrolle des ruhenden
+Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
 § 6c Abs. 4, Tabelle, "Niederdorf" / "Kontrolle des ruhenden
 Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
 
@@ -3207,7 +2919,7 @@ GS 33.0605
 
 700.11
 
-20
+17
 Element
 
 Beschluss
@@ -3217,6 +2929,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 8 Abs. 1
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
 
 § 8 Abs. 2
 
@@ -3338,6 +3060,16 @@ eingefügt
 
 GS 2014.107
 
+§ 17a Abs. 1
+
+15.03.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.036
+
 § 18 Abs. 2
 
 28.10.2014
@@ -3408,6 +3140,16 @@ geändert
 
 GS 2014.107
 
+§ 22 Abs. 1
+
+15.03.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.036
+
 § 22 Abs. 1, lit. a.
 
 28.10.2014
@@ -3417,6 +3159,36 @@ GS 2014.107
 geändert
 
 GS 2014.107
+
+§ 22 Abs. 1, lit. a.
+
+15.03.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.036
+
+§ 22 Abs. 1, lit. b.
+
+15.03.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.036
+
+§ 22 Abs. 1, lit. c.
+
+15.03.2022
+
+01.04.2022
+
+aufgehoben
+
+GS 2022.036
 
 § 22 Abs. 2
 
@@ -3428,6 +3200,16 @@ geändert
 
 GS 2014.107
 
+§ 22 Abs. 2
+
+15.03.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.036
+
 § 22 Abs. 3
 
 28.10.2014
@@ -3437,6 +3219,16 @@ GS 2014.107
 eingefügt
 
 GS 2014.107
+
+§ 22 Abs. 3
+
+15.03.2022
+
+01.04.2022
+
+aufgehoben
+
+GS 2022.036
 
 § 23 Abs. 1
 
@@ -3476,7 +3268,7 @@ GS 2014.107
 
 geändert
 
-GS 33.1453, Berichtigung
+GS 33.1453, Berichti-
 
 § 26
 
@@ -3537,6 +3329,25 @@ GS 2014.107
 geändert
 
 GS 35.1119
+
+gung
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+18
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 29 Abs. 2
 
@@ -3627,23 +3438,6 @@ GS 2014.107
 geändert
 
 GS 2014.107
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-21
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 31 Abs. 2
 
@@ -3765,6 +3559,16 @@ geändert
 
 GS 2014.107
 
+Titel 8
+
+15.03.2022
+
+01.04.2022
+
+aufgehoben
+
+GS 2022.036
+
 § 36
 
 28.10.2014
@@ -3774,6 +3578,16 @@ GS 2014.107
 Titel geändert
 
 GS 2014.107
+
+§ 36
+
+15.03.2022
+
+01.04.2022
+
+aufgehoben
+
+GS 2022.036
 
 § 36 Abs. 1
 
@@ -3825,6 +3639,16 @@ Titel geändert
 
 GS 2014.107
 
+§ 37
+
+15.03.2022
+
+01.04.2022
+
+aufgehoben
+
+GS 2022.036
+
 § 37 Abs. 1
 
 28.10.2014
@@ -3875,6 +3699,418 @@ aufgehoben
 
 GS 38.138
 
+Anhang 1
+
+15.03.2022
+
+01.04.2022
+
+eingefügt
+
+GS 2022.036
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
+
+SGS 700.11
+Anhang 1: Zuständigkeiten der Gemeinden gemäss § 6c
+§ 7 Abs. 1 Bst. a Polizeigesetz
+§ 7 Abs. 1 Bst. b Polizeigesetz
+
+Liestal
+
+Laufen
+
+Arlesheim
+
+Bezirk
+
+§ 7f ff. Polizeigesetz
+
+Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren
+Kontrolle des fahrenden Verkehrs mit technischen Geräten ohne
+Anhaltung der Fahrzeuge im Ordnungsbussenverfahren
+Führung einer Gemeindepolizei inklusive Kontrolle des ruhenden
+und fahrenden Verkehrs (Gemeindepolizeien können Fahrzeuge
+auch anhalten) sowie Ausstellen von Cannabis-Ordnungsbussen
+
+Kompetenz
+Gemeinde
+Aesch
+Allschwil
+Arlesheim
+Biel-Benken
+Binningen
+Birsfelden
+Bottmingen
+Ettingen
+Münchenstein
+Muttenz
+Oberwil
+Pfeffingen
+Reinach
+Schönenbuch
+Therwil
+Blauen
+Brislach
+Burg i. L.
+Dittingen
+Duggingen
+Grellingen
+Laufen
+Liesberg
+Nenzlingen
+Roggenburg
+Röschenz
+Wahlen
+Zwingen
+Arisdorf
+Augst
+Bubendorf
+Frenkendorf
+Füllinsdorf
+Giebenach
+Hersberg
+Lausen
+Liestal
+Lupsingen
+Pratteln
+Ramlinsburg
+Seltisberg
+Ziefen
+
+§ 7 Abs. 1 Bst. a Polizeigesetz § 7 Abs. 1 Bst. b Polizeigesetz
+JA
+JA
+JA
+NEIN
+JA
+JA
+JA
+JA
+JA
+JA
+JA
+NEIN
+JA
+JA
+JA
+NEIN
+JA *
+NEIN
+NEIN
+NEIN
+JA
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+JA
+JA
+NEIN
+JA
+JA
+JA
+NEIN
+JA
+JA
+NEIN
+JA
+NEIN
+NEIN
+NEIN
+
+JA
+JA
+JA
+NEIN
+JA
+JA
+JA
+JA
+JA
+JA
+JA
+NEIN
+JA
+JA
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+NEIN
+JA
+JA
+JA
+NEIN
+NEIN
+JA
+NEIN
+JA
+NEIN
+NEIN
+NEIN
+
+§ 7f ff. Polizeigesetz
+JA
+JA
+JA
+NEIN
+JA
+JA
+NEIN
+JA
+JA
+JA
+JA
+NEIN
+JA
+NEIN
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+NEIN
+JA
+JA
+JA
+NEIN
+NEIN
+JA
+NEIN
+JA
+NEIN
+NEIN
+NEIN
+
+SGS 700.11
+Anhang 1: Zuständigkeiten der Gemeinden gemäss § 6c
+§ 7 Abs. 1 Bst. a Polizeigesetz
+§ 7 Abs. 1 Bst. b Polizeigesetz
+
+Waldenburg
+
+Sissach
+
+Bezirk
+
+§ 7f ff. Polizeigesetz
+
+Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren
+Kontrolle des fahrenden Verkehrs mit technischen Geräten ohne
+Anhaltung der Fahrzeuge im Ordnungsbussenverfahren
+Führung einer Gemeindepolizei inklusive Kontrolle des ruhenden
+und fahrenden Verkehrs (Gemeindepolizeien können Fahrzeuge
+auch anhalten) sowie Ausstellen von Cannabis-Ordnungsbussen
+
+Kompetenz
+Gemeinde
+Anwil
+Böckten
+Buckten
+Buus
+Diepflingen
+Gelterkinden
+Häfelfingen
+Hemmiken
+Itingen
+Känerkinden
+Kilchberg
+Läufelfingen
+Maisprach
+Nusshof
+Oltingen
+Ormalingen
+Rickenbach
+Rothenfluh
+Rümlingen
+Rünenberg
+Sissach
+Tecknau
+Tenniken
+Thürnen
+Wenslingen
+Wintersingen
+Wittinsburg
+Zeglingen
+Zunzgen
+Arboldswil
+Bennwil
+Bretzwil
+Diegten
+Eptingen
+Hölstein
+Lampenberg
+Langenbruck
+Lauwil
+Liedertswil
+Niederdorf
+Oberdorf
+Reigoldswil
+Titterten
+Waldenburg
+
+§ 7 Abs. 1 Bst. a Polizeigesetz § 7 Abs. 1 Bst. b Polizeigesetz
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+JA
+NEIN
+NEIN
+NEIN
+JA *
+NEIN
+JA
+NEIN
+JA *
+NEIN
+NEIN
+JA *
+JA
+NEIN
+NEIN
+JA
+
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+
+§ 7f ff. Polizeigesetz
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
+NEIN
