@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "310"
 title: "Finanzhaushaltsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/310/versions/2525/show_as_json"
+version: "2022-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/310/versions/3299/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32080"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzhaushaltsgesetz
 
 (FHG)
 
-Vom 01.06.2017 (Stand 01.01.2020)
+Vom 01.06.2017 (Stand 01.04.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -40,7 +40,7 @@ beschliesst:
 - c. Direktionen;
 - d. Landeskanzlei;
 - e. Gerichte;
-- f. Ombudsman;
+- f. \* Ombudsperson;
 - g. Finanzkontrolle;
 - h. Aufsichtsstelle Datenschutz.
 
@@ -642,7 +642,7 @@ GS 2017.063
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5636)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12369)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -654,17 +654,21 @@ GS 2017.063
 | 27.06.2019 | 01.01.2020 | § 61 | aufgehoben | GS 2019.079 |
 | 27.06.2019 | 01.01.2020 | § 62 | aufgehoben | GS 2019.079 |
 | 27.06.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | GS 2019.079 |
+| 13.01.2022 | 01.04.2022 | § 2 Abs. 2, Bst. f. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.043 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 01.06.2017 | 01.01.2018 | Erstfassung | GS 2017.063 |
+| § 2 Abs. 2, Bst. f. | 13.01.2022 | 01.04.2022 | geändert | GS 2022.043 |
 | Titel 5 | 27.06.2019 | 01.01.2020 | geändert | GS 2019.079 |
 | § 60 | 27.06.2019 | 01.01.2020 | aufgehoben | GS 2019.079 |
 | § 61 | 27.06.2019 | 01.01.2020 | aufgehoben | GS 2019.079 |
 | § 62 | 27.06.2019 | 01.01.2020 | aufgehoben | GS 2019.079 |
 | Anhang 1 | 27.06.2019 | 01.01.2020 | Inhalt geändert | GS 2019.079 |
+| Anhang 1 | 13.01.2022 | 01.04.2022 | Inhalt geändert | GS 2022.043 |
 
 [^1]: SGS 100
 [^2]: Gesetz vom 16. Mai 2013 über die berufliche Vorsorge durch die basellandschaftliche Pensionskasse sowie dessen Änderung vom 20. Februar 2014, SGS 834.
