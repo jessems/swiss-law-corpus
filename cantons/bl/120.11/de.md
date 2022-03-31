@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "120.11"
 title: "Verordnung zum Gesetz über die politischen Rechte"
 lang: "de"
-version: "2017-06-15"
-source: "https://bl.clex.ch/api/de/texts_of_law/120.11/versions/1836/show_as_json"
+version: "2022-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/120.11/versions/3287/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3221"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die politischen Rechte
 
-Vom 17.12.1991 (Stand 15.06.2017)
+Vom 17.12.1991 (Stand 01.04.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -115,22 +115,25 @@ beschliesst:
 
 <sup>1</sup> Die Unterschriftenlisten werden nach rechtskräftiger Feststellung des Zustandekommens der Initiative oder des Referendums vernichtet.
 
-###### § 12a \* Massnahmen zur Wahrung der Behandlungsfristen bei formulierten Initiativen
+###### § 12a \* Massnahmen zur Wahrung der Behandlungsfristen bei Initiativen \*
 
-<sup>1</sup> Nach der Publikation über die Vorprüfung einer formulierten Initiative im Amtsblatt bestimmt der Regierungsrat auf Antrag der Landeskanzlei die federführende Direktion für die allfällige Behandlung der Initiative.
+<sup>1</sup> Nach der Publikation über die Vorprüfung einer Initiative im Amtsblatt bestimmt der Regierungsrat auf Antrag der Landeskanzlei die federführende Direktion für die allfällige Behandlung der Initiative. \*
 
 <sup>2</sup> Die federführende Direktion ist für die rechtzeitige Unterbreitung aller Anträge zur Behandlung der Initiative zuständig. Sie hat insbesondere folgende Aufgaben:
 
 - a. Sie beauftragt den Rechtsdienst des Regierungsrates mit der Abklärung der Rechtsgültigkeit der Initiative oder stellt dem Regierungsrat nach Anhören des Rechtsdienstes des Regierungsrates Antrag über die Einholung eines externen Gutachtens zu dieser Frage;
 - b. sie erstellt und unterbreitet dem Regierungsrat zuhanden des Landrates die Vorlage zur Rechtsgültigkeit der Initiative;
 - c. sie erstellt und unterbreitet dem Regierungsrat zuhanden des Landrates die Vorlage, worin beantragt wird, der Initiative zuzustimmen oder sie abzulehnen;
+- c<sup>bis</sup>. \* sie erstellt und unterbreitet dem Regierungsrat zuhanden des Landrats die Vorlage zur Umsetzung der nichtformulierten Initiative;
 - d. sie erstellt und unterbreitet dem Regierungsrat zuhanden des Landrates gegebenenfalls die Vorlage über die Verlängerung oder Unterbrechung der Behandlungsfrist (§ 78a Absatz 3 Gesetz über die politischen Rechte);
 - e. sie holt die schriftliche Zustimmung des Initiativkomitees ein, bevor sie dem Regierungsrat eine Vorlage gemäss Buchstabe d unterbreitet.
 
-<sup>3</sup> Unmittelbar nach Einreichung einer formulierten Initiative legt der Regierungsrat auf Antrag der Landeskanzlei die Fristen fest für:
+<sup>3</sup> Unmittelbar nach Einreichung einer Initiative legt der Regierungsrat auf Antrag der Landeskanzlei die Fristen fest für: \*
 
 - a. die Erstellung der Vorlage zur Rechtsgültigkeit sowie
 - b. die Erstellung der Vorlage, worin beantragt wird, der Initiative zuzustimmen oder sie abzulehnen.
+
+<sup>3<sup>bis</sup></sup> Unmittelbar nach Zustimmung des Volks oder des Landrats zu einer nichtformulierten Initiative legt der Regierungsrat die Frist für die Erstellung der Vorlage zu deren Umsetzung fest. \*
 
 <sup>4</sup> Die Landeskanzlei führt zu Handen des Regierungsrates eine Kontrolle über die Einhaltung der beschlossenen Fristen.
 
@@ -230,6 +233,11 @@ GS 30.773
 | 30.05.2017 | 15.06.2017 | § 13 Abs. 1, Bst. b. | eingefügt | GS 2017.030 |
 | 30.05.2017 | 15.06.2017 | § 13 Abs. 1, Bst. c. | eingefügt | GS 2017.030 |
 | 30.05.2017 | 15.06.2017 | § 13 Abs. 2 | geändert | GS 2017.030 |
+| 22.03.2022 | 01.04.2022 | § 12a | Titel geändert | GS 2022.039 |
+| 22.03.2022 | 01.04.2022 | § 12a Abs. 1 | geändert | GS 2022.039 |
+| 22.03.2022 | 01.04.2022 | § 12a Abs. 2, Bst. c<sup>bis</sup>. | eingefügt | GS 2022.039 |
+| 22.03.2022 | 01.04.2022 | § 12a Abs. 3 | geändert | GS 2022.039 |
+| 22.03.2022 | 01.04.2022 | § 12a Abs. 3<sup>bis</sup> | eingefügt | GS 2022.039 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -242,6 +250,11 @@ GS 30.773
 | § 7 Abs. 2 | 08.04.1997 | 08.04.1997 | geändert | GS 32.804 |
 | § 8 | 11.08.2009 | 01.09.2009 | totalrevidiert | GS 36.1165 |
 | § 12a | 22.01.2002 | 01.02.2002 | eingefügt | GS 34.405 |
+| § 12a | 22.03.2022 | 01.04.2022 | Titel geändert | GS 2022.039 |
+| § 12a Abs. 1 | 22.03.2022 | 01.04.2022 | geändert | GS 2022.039 |
+| § 12a Abs. 2, Bst. c<sup>bis</sup>. | 22.03.2022 | 01.04.2022 | eingefügt | GS 2022.039 |
+| § 12a Abs. 3 | 22.03.2022 | 01.04.2022 | geändert | GS 2022.039 |
+| § 12a Abs. 3<sup>bis</sup> | 22.03.2022 | 01.04.2022 | eingefügt | GS 2022.039 |
 | § 13 Abs. 1 | 30.05.2017 | 15.06.2017 | geändert | GS 2017.030 |
 | § 13 Abs. 1, Bst. a. | 30.05.2017 | 15.06.2017 | eingefügt | GS 2017.030 |
 | § 13 Abs. 1, Bst. b. | 30.05.2017 | 15.06.2017 | eingefügt | GS 2017.030 |
