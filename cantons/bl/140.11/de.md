@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.11"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft"
 lang: "de"
-version: "2021-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/3048/show_as_json"
+version: "2022-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/3260/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaf
 
 (Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft, RVOV BL)
 
-Vom 19.12.2017 (Stand 01.08.2021)
+Vom 19.12.2017 (Stand 01.04.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -78,26 +78,19 @@ beschliesst:
 
 ###### § 7 Bau- und Umweltschutzdirektion (BUD)
 
-<sup>1</sup> Die Bau- und Umweltschutzdirektion umfasst folgende Dienststellen:
+<sup>1</sup> Die Bau- und Umweltschutzdirektion gliedert sich in folgende Bereiche und Dienststellen: \*
 
-- a. Generalsekretariat;
-- b. Amt für Industrielle Betriebe;
-- c. Amt für Raumplanung;
-- d. Amt für Umweltschutz und Energie;
-- e. Bauinspektorat;
-- f. Hochbauamt;
-- g. Lufthygieneamt beider Basel;
+- a. \* Bereich Generalsekretariat, umfassend das Generalsekretariat;
+- b. \* Bereich Umweltschutz und Energie, umfassend das Amt für Umweltschutz und Energie sowie das Lufthygieneamt beider Basel;
+- c. \* Bereich Tiefbau, umfassend das Tiefbauamt;
+- d. \* Bereich Immobilien, umfassend das Hochbauamt;
+- e. \* Bereich Raumplanung, umfassend das Amt für Raumplanung;
+- f. \* Bereich Bauinspektorat, umfassend das Bauinspektorat;
+- g. \* Bereich Abwasser und Deponien, umfassend das Amt für Industrielle Betriebe.
 - h. \* …
-- i. Tiefbauamt.
+- i. \* …
 
-<sup>2</sup> Die Dienststellen sind folgenden Bereichen zugeordnet:
-
-- a. Bereich Generalsekretariat;
-- b. \* Bereich Umwelt und Energie: umfassend das Amt für Umweltschutz und Energie sowie das Lufthygieneamt beider Basel;
-- c. Bereich Infrastruktur und Mobilität: umfassend das Tiefbauamt und das Amt für Industrielle Betriebe;
-- d. Bereich Immobilien: umfassend das Hochbauamt;
-- e. \* Bereich Raumentwicklung: umfassend das Amt für Raumplanung;
-- f. \* Bereich Baubewilligung: umfassend das Bauinspektorat.
+<sup>2</sup> … \*
 
 ###### § 8 Bildungs-, Kultur- und Sportdirektion (BKSD)
 
@@ -188,6 +181,16 @@ GS 2017.086
 | 17.11.2020 | 01.01.2021 | § 8 Abs. 1, Bst. i. | aufgehoben | GS 2020.092 |
 | 29.06.2021 | 01.08.2021 | § 8 Abs. 1, Bst. g. | aufgehoben | GS 2021.062 |
 | 29.06.2021 | 01.08.2021 | § 8 Abs. 1, Bst. h. | aufgehoben | GS 2021.062 |
+| 22.02.2022 | 01.04.2022 | § 7 Abs. 1 | geändert | GS 2022.033 |
+| 22.02.2022 | 01.04.2022 | § 7 Abs. 1, Bst. a. | geändert | GS 2022.033 |
+| 22.02.2022 | 01.04.2022 | § 7 Abs. 1, Bst. b. | geändert | GS 2022.033 |
+| 22.02.2022 | 01.04.2022 | § 7 Abs. 1, Bst. c. | geändert | GS 2022.033 |
+| 22.02.2022 | 01.04.2022 | § 7 Abs. 1, Bst. d. | geändert | GS 2022.033 |
+| 22.02.2022 | 01.04.2022 | § 7 Abs. 1, Bst. e. | geändert | GS 2022.033 |
+| 22.02.2022 | 01.04.2022 | § 7 Abs. 1, Bst. f. | geändert | GS 2022.033 |
+| 22.02.2022 | 01.04.2022 | § 7 Abs. 1, Bst. g. | geändert | GS 2022.033 |
+| 22.02.2022 | 01.04.2022 | § 7 Abs. 1, Bst. i. | aufgehoben | GS 2022.033 |
+| 22.02.2022 | 01.04.2022 | § 7 Abs. 2 | aufgehoben | GS 2022.033 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -195,7 +198,17 @@ GS 2017.086
 |---|---|---|---|---|
 | Erlass | 19.12.2017 | 01.01.2018 | Erstfassung | GS 2017.086 |
 | § 1 Abs. 2, Bst. d. | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
+| § 7 Abs. 1 | 22.02.2022 | 01.04.2022 | geändert | GS 2022.033 |
+| § 7 Abs. 1, Bst. a. | 22.02.2022 | 01.04.2022 | geändert | GS 2022.033 |
+| § 7 Abs. 1, Bst. b. | 22.02.2022 | 01.04.2022 | geändert | GS 2022.033 |
+| § 7 Abs. 1, Bst. c. | 22.02.2022 | 01.04.2022 | geändert | GS 2022.033 |
+| § 7 Abs. 1, Bst. d. | 22.02.2022 | 01.04.2022 | geändert | GS 2022.033 |
+| § 7 Abs. 1, Bst. e. | 22.02.2022 | 01.04.2022 | geändert | GS 2022.033 |
+| § 7 Abs. 1, Bst. f. | 22.02.2022 | 01.04.2022 | geändert | GS 2022.033 |
+| § 7 Abs. 1, Bst. g. | 22.02.2022 | 01.04.2022 | geändert | GS 2022.033 |
 | § 7 Abs. 1, Bst. h. | 10.04.2018 | 01.01.2019 | aufgehoben | GS 2018.027 |
+| § 7 Abs. 1, Bst. i. | 22.02.2022 | 01.04.2022 | aufgehoben | GS 2022.033 |
+| § 7 Abs. 2 | 22.02.2022 | 01.04.2022 | aufgehoben | GS 2022.033 |
 | § 7 Abs. 2, Bst. b. | 10.04.2018 | 01.01.2019 | geändert | GS 2018.027 |
 | § 7 Abs. 2, Bst. e. | 18.02.2020 | 01.04.2020 | geändert | GS 2020.017 |
 | § 7 Abs. 2, Bst. f. | 18.02.2020 | 01.04.2020 | eingefügt | GS 2020.017 |
