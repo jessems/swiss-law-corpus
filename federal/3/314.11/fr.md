@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220217/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220217-fr-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220401-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les amendes d’ordre
 
 (OAO)
 
-du 16 janvier 2019 (Etat le 17 février 2022)
+du 16 janvier 2019 (Etat le 1<sup>er</sup> avril 2022)
 
 Le Conseil fédéral suisse,
 
@@ -440,10 +440,11 @@ Annexe 1
 | 601. Conducteurs de cyclomoteurs ne portant pas le casque (art. 3*b*, al. 1, OCR) | 30 |
 | 602. S’arrêter sur un passage pour piétons lorsque la circulation est arrêtée (art. 12, al. 3, OCR) | 20 |
 | 603. Faire tourner inutilement le moteur d’un cyclomoteur à l’arrêt (art. 22, al. 1, et art. 33, let. a, OCR) | 20 |
-| 604. Circuler sans feu (art. 41, al. 1, LCR et art. 30, al. 1, et 39, al. 2, OCR) |  |
+| 604. Circuler sans feu (art. 41, al. 1, LCR, art. 30, al. 1 et 2, et 39,<br>al. 2, OCR) |  |
 | 1. sur une route éclairée, de nuit | 40 |
 | 2. sur une route non éclairée, de nuit | 60 |
 | 3. dans un tunnel éclairé | 20 |
+| 4. de jour | 20 |
 | 605. 1. Rouler sur le trottoir malgré l’interdiction (art. 43, al. 2, LCR et art. 41, al. 2, OCR) | 40 |
 | 2. Gêner la circulation des piétons en empruntant une bande longitudinale pour piétons (art. 41, al. 3, OCR) | 40 |
 | 606. 1. Transporter des objets empêchant de faire des signes de la main (art. 42, al. 2, OCR) | 20 |
@@ -505,6 +506,7 @@ Annexe 1
 | 3. des marquages (art. 18, al. 3, 19, al. 2, let. a et d, et 41, al. 3, OCR; art. 34, al. 1, 78, 79, al. 3 à 5, et 79*a* OSR) | 20 |
 | 623. Ne pas accorder la priorité à un passage pour piétons (art. 33 LCR, art. 6, al. 1 et 2, OCR) | 40 |
 | 624. Utiliser un téléphone sans dispositif «mains libres» pendant la course (art. 3, al. 1, OCR) | 40 |
+| 625. Dépasser la vitesse maximale autorisée ou la vitesse maximale signalée sur un cyclomoteur après déduction de la marge d’erreur inhérente aux appareils et aux mesures fixée par l’OFROU (art. 27, al. 1, LCR, art. 4*a,* al. 1, et 42, al. 4, OCR, art. 22, al. 1, 22*a*, 22*b,* al. 2, et 22*c,*al. 1, OSR) | 30 |
 | 7. Cyclistes, cyclomotoristes et conducteurs de vélos-taxis électriques; prescriptions sur la construction et l’équipement et dispositions administratives |  |
 | 700. 1. … |  |
 | 2. Utiliser un cyclomoteur ou un vélo-taxi électrique dépourvu de la plaque de contrôle ou d’une vignette valable, lorsqu’une assurance a été conclue (art. 90 et 94, al. 6, OAC; art. 176, al. 4, OETV) | 60 |
@@ -564,7 +566,7 @@ Annexe 2
 |---|---|
 | I**.****Loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)**[^15] |  |
 | 1001. Ne pas collaborer à l’obtention de documents de voyage (art. 120, al. 1, let. e, LEI) | 100 |
-| **II.****Loi du 26 juin 1998 sur l’asile (LAsi)**[^16] |  |
+| **II.****Loi du****26 juin 1998 sur l’asile (LAsi)**[^16] |  |
 | 2001. Violer l’obligation d’informer en refusant de donner un renseignement (art. 116, let. a, LAsi) | 200 |
 | **III.****Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)**[^17] |  |
 | 3001. Violer l’obligation d’indiquer les prix ou le prix unitaire (art. 24, al. 1, let. a, et al. 2, LCD) | 200 |
@@ -685,10 +687,8 @@ Annexe 2
 | 14002. Offrir des marchandises ou des services en violation des interdictions ou restrictions prévues (art. 14, al. 1, let. e, et al. 2 de la loi fédérale sur le commerce itinérant) | 200 |
 | 14003. Ne pas porter sur soi l’autorisation de pratiquer le commerce itinérant dans l’exercice de cette activité (art. 14, al. 1, let. f, et al. 2 de la loi fédérale sur le commerce itinérant) | 20 |
 | **XV.****…** |  |
-| **XVI.**Ordonnance COVID-19 du 16 février 2022 situation <br>**particulière**[^39] | [tab] |
-| 16001. … | [tab] |
-| 16002.[^40] Infractions à l’obligation de porter un masque facial dans les espaces clos des véhicules de transports publics ou dans les espaces intérieurs accessibles au public des hôpitaux, cliniques et établissements médico-sociaux (art. 9 en relation avec l’art. 3, al. 1, ou 4, al. 1, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
-| **XVII.****Loi du 28 septembre 2012 sur les épidémies (LEp) , en relation avec l’ordonnance COVID-19 du 23 juin 2021 transport international de voyageurs** | [tab] |
+| **XVI.****…** | [tab] |
+| [tab]**XVII.**[^39]**Loi du 28 septembre 2012 sur les épidémies (LEp) , en relation avec l’ordonnance COVID-19 du 23 juin****2021 transport international de voyageurs** | [tab] |
 | 17001. Ne pas fournir la preuve d’un résultat négatif à une analyse de biologie moléculaire pour le SARS-CoV-2 ou à un test rapide SARS-CoV-2 avec application par un professionnel lors de l’entrée en Suisse (art. 83, al. 1, let. k, LEp, en relation avec l’art. 8, al. 1, de l’ordonnance COVID-19 transport international de voyageurs) | 200 |
 | 17002. Fournir des coordonnées incomplètes ou erronées lors de l’entrée en Suisse (art. 83, al. 1, let. k, LEp et 3, al. 1, de l’ordonnance COVID-19 transport international de voyageurs) | 100 |
 
@@ -700,11 +700,11 @@ Annexe 3
 
 Les actes suivants sont modifiés comme suit:
 
-…[^41]
+…[^40]
 
 [^1]: RS 314.1
 [^2]: RS 741.01
-[^3]: [RO 1996 1078, 1997 2404 ch. II 1, 1998 1440 ch. III 1796 art. 1 ch. 2, 2000 2880, 2001 1372, 2002 19283210 4212 art. 29 al. 2 ch. 1, 2004 3517, 2005 4481, 2006 1669, 2009 5699, 2011 4931, 2012 1819, 2013 4681, 2015 1311 2449, 2017 2647]
+[^3]: [RO 1996 1078; 1997 2404 ch. II 1; 1998 1440 ch. III, 1796 art. 1 ch. 2; 2000 2880; 2001 1372; 2002 1928,3210, 4212 art. 29 al. 2 ch. 1; 2004 3517; 2005 4481; 2006 1669; 2009 5699; 2011 4931; 2012 1819; 2013 4681; 2015 1311, 2449; 2017 2647]
 [^4]: RS 741.01
 [^5]: O du 13 novembre 1962 sur les règles de la circulation routière (RS 741.11)
 [^6]: O du 5 septembre 1979 sur la signalisation routière (RS 741.21)
@@ -740,6 +740,5 @@ Les actes suivants sont modifiés comme suit:
 [^36]: RS 923.0
 [^37]: O du 24 novembre 1993 relative à la loi fédérale sur la pêche (RS 923.01)
 [^38]: RS 943.1
-[^39]: RS 818.101.26
-[^40]: En vigueur jusqu’au 31 mars 2022 (RO 2022 97).
-[^41]: Les mod. peuvent être consultées au RO 2019 529.
+[^39]: Les deux entrées ne disposent plus de base légale depuis le 1er janv. 2023. Voir art. 1, al. 1, let. a, ch. 12a, de la loi du 18 mars 2016 sur les amendes d’ordre (RS 314.1; RO 2020 5821; 2021 878 ch. III 2).
+[^40]: Les mod. peuvent être consultées au RO 2019 529.
