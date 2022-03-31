@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Ordinanza dell' 11 febbraio 2004 sulla circolazione stradale militare (OCSM)"
 short: "OCSM"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2004-108-20220101-it-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2004-108-20220401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla circolazione stradale militare
 
 (OCSM)
 
-dell’11 febbraio 2004 (Stato 1° gennaio 2022)
+dell’11 febbraio 2004 (Stato 1° aprile 2022)
 
 Il Consiglio federale svizzero,
 
@@ -217,10 +217,9 @@ Il personale civile dell’Aggruppamento Difesa che, durante un impiego militare
 |  | Codice |
 |---|---|
 | a. motociclette; | 910 |
-| b. autoveicoli leggeri con un peso totale massimo di 3500 kg; | 920 |
+| b.[^47] autoveicoli leggeri con peso totale massimo di 3500 kg e auto-veicoli di cui all’articolo 4 capoverso 5 lettera f numero 2 OAC ; | 920 |
 | c. autoveicoli pesanti con un peso totale superiore a 3500 kg; | 930 |
 | d. autoveicoli la cui velocità massima non supera 45 km/h; | 940 |
-| [tab] | Codice |
 | e. veicoli blindati cingolati; | 950 |
 | f. veicoli blindati ruotati; | 960 |
 | g. veicoli speciali; | 970 |
@@ -245,15 +244,15 @@ La categoria di autorizzazione a condurre 930, corredata del corrispondente codi
 
 - a. assolvano il servizio militare;
 - b. svolgano la propria attività professionale in qualità di personale militare o di insegnanti specialisti;
-- c.[^47] partecipino in quanto membri di una società militare o di un’associazione militare mantello ai sensi dell’articolo 6 OASAM[^48] a un’attività fuori del servizio autorizzata dal TAFS;
-- d.[^49] partecipino in quanto ospiti a un’attività fuori del servizio autorizzata dal TAFS e siano trasportati conformemente all’articolo 47 capoverso 2 lettere a o b; o
-- e.[^50] siano civili che, conformemente all’articolo 47 capoverso 2 lettera e, devono essere trasportati in caso d’urgenza o per prestare soccorso.[^51]
+- c.[^48] partecipino in quanto membri di una società militare o di un’associazione militare mantello ai sensi dell’articolo 6 OASAM[^49] a un’attività fuori del servizio autorizzata dal TAFS;
+- d.[^50] partecipino in quanto ospiti a un’attività fuori del servizio autorizzata dal TAFS e siano trasportati conformemente all’articolo 47 capoverso 2 lettere a o b; o
+- e.[^51] siano civili che, conformemente all’articolo 47 capoverso 2 lettera e, devono essere trasportati in caso d’urgenza o per prestare soccorso.[^52]
 
-<sup>1bis</sup> Altre persone possono essere trasportate in autobus soltanto se il conducente soddisfa le condizioni di cui all’articolo 18 capoverso 3 lettere a o b.[^52]
+<sup>1bis</sup> Altre persone possono essere trasportate in autobus soltanto se il conducente soddisfa le condizioni di cui all’articolo 18 capoverso 3 lettere a o b.[^53]
 
-<sup>2</sup> I conducenti di autogrù immatricolate militarmente non necessitano di una patente di gruista della categoria A ai sensi dell’ordinanza del 27 settembre 1999[^53] sulle gru.
+<sup>2</sup> I conducenti di autogrù immatricolate militarmente non necessitano di una patente di gruista della categoria A ai sensi dell’ordinanza del 27 settembre 1999[^54] sulle gru.
 
-###### Art. 22[^54]
+###### Art. 22[^55]
 
 ## Sezione 2: Istruzione
 
@@ -266,16 +265,16 @@ I militari sono ammessi all’istruzione per conducenti di veicoli militari se:
 - a. esiste la necessità militare;
 - b. soddisfano le esigenze mediche minime;
 - c. hanno superato l’esame d’idoneità per conducenti;
-- d. sono titolari della licenza di condurre civile[^55] richiesta;
-- e.[^56]
+- d. sono titolari della licenza di condurre civile[^56] richiesta;
+- e.[^57]
   negli ultimi due anni la licenza di condurre civile della categoria A, A1, B, B1, C, C1, D o D1 non è stata loro ritirata:
   - 1. per più di tre mesi, o
   - 2. per guida in stato di ebrietà o sotto l’influsso di stupefacenti;
-- f.[^57] la loro licenza di condurre in prova non è stata annullata.
+- f.[^58] la loro licenza di condurre in prova non è stata annullata.
 
-<sup>2</sup> I militari che, conformemente all’allegato 1 numero 4 OAMM[^58], sono abili al servizio militare unicamente per funzioni particolari nonché i membri delle società militari e delle associazioni militari mantello, durante le loro attività fuori del servizio, sono ammessi all’istruzione per conducenti di veicoli militari se soddisfano le condizioni di cui al capoverso 1 lettere b–f.[^59]
+<sup>2</sup> I militari che, conformemente all’allegato 1 numero 4 OAMM[^59], sono abili al servizio militare unicamente per funzioni particolari nonché i membri delle società militari e delle associazioni militari mantello, durante le loro attività fuori del servizio, sono ammessi all’istruzione per conducenti di veicoli militari se soddisfano le condizioni di cui al capoverso 1 lettere b–f.[^60]
 
-###### Art. 24[^60] Esame d’idoneità
+###### Art. 24[^61] Esame d’idoneità
 
 <sup>1</sup> Per ottenere un’autorizzazione a condurre militare è necessario superare un esame d’idoneità.
 
@@ -285,7 +284,7 @@ I militari sono ammessi all’istruzione per conducenti di veicoli militari se:
 
 ###### Art. 25 licenza di condurre civile
 
-<sup>1</sup> Chi intende essere istruito come conducente deve di massima essere titolare di una licenza di condurre civile della categoria B.[^61]
+<sup>1</sup> Chi intende essere istruito come conducente deve di massima essere titolare di una licenza di condurre civile della categoria B.[^62]
 
 <sup>2</sup> Per l’istruzione su motociclette è sufficiente una licenza di condurre civile della categoria A o della sottocategoria A1.
 
@@ -293,28 +292,28 @@ I militari sono ammessi all’istruzione per conducenti di veicoli militari se:
 
 <sup>4</sup>
 
-I militari che, conformemente all’allegato 1 numero 4 OAMM[^62], sono abili al servizio militare unicamente per funzioni particolari nonché i membri delle società militari e delle associazioni militari mantello, durante le loro attività fuori del servizio, possono essere istruiti unicamente alla guida di autoveicoli leggeri non fuoristrada e di carrelli elevatori a forca. Essi devono:[^63]
+I militari che, conformemente all’allegato 1 numero 4 OAMM[^63], sono abili al servizio militare unicamente per funzioni particolari nonché i membri delle società militari e delle associazioni militari mantello, durante le loro attività fuori del servizio, possono essere istruiti unicamente alla guida di autoveicoli leggeri non fuoristrada e di carrelli elevatori a forca. Essi devono:[^64]
 
 - a. essere titolari di una licenza di condurre civile della pertinente categoria di licenza;
-- b. per condurre carrelli elevatori a forca, presentare in via supplementare un corrispondente attestato di formazione secondo la direttiva 6518 della CFSL[^64].[^65]
+- b. per condurre carrelli elevatori a forca, presentare in via supplementare un corrispondente attestato di formazione secondo la direttiva 6518 della CFSL[^65].[^66]
 
-###### Art. 26[^66] Responsabilità dell’istruzione
+###### Art. 26[^67] Responsabilità dell’istruzione
 
 La FOA log è responsabile dell’istruzione e del perfezionamento del personale insegnante impiegato nel settore della circolazione e dei trasporti.
 
 ###### Art. 27 Istruttori
 
-<sup>1</sup> Chi istruisce individualmente allievi conducenti delle categorie di autorizzazione a condurre militare 910, 930 o 930E deve essere titolare dell’abilitazione a maestro conducente della pertinente categoria.[^67]
+<sup>1</sup> Chi istruisce individualmente allievi conducenti delle categorie di autorizzazione a condurre militare 910, 930 o 930E deve essere titolare dell’abilitazione a maestro conducente della pertinente categoria.[^68]
 
-<sup>1bis</sup> L’UCNEs è l’autorità di vigilanza per i maestri conducenti impiegati esclusivamente nell’esercito e nell’Aggruppamento Difesa. Esso disciplina l’esercizio della professione e il perfezionamento professionale.[^68]
+<sup>1bis</sup> L’UCNEs è l’autorità di vigilanza per i maestri conducenti impiegati esclusivamente nell’esercito e nell’Aggruppamento Difesa. Esso disciplina l’esercizio della professione e il perfezionamento professionale.[^69]
 
-<sup>1ter</sup> I servizi dell’Aggruppamento Difesa competenti per l’assunzione dei maestri conducenti notificano all’UCNEs i dati di quest’ultimi necessari per l’adempimento dei suoi compiti di controllo, segnatamente il cognome, il nome, l’indirizzo, il numero AVS[^69], il tasso di occupazione e il luogo di lavoro.[^70]
+<sup>1ter</sup> I servizi dell’Aggruppamento Difesa competenti per l’assunzione dei maestri conducenti notificano all’UCNEs i dati di quest’ultimi necessari per l’adempimento dei suoi compiti di controllo, segnatamente il cognome, il nome, l’indirizzo, il numero AVS[^70], il tasso di occupazione e il luogo di lavoro.[^71]
 
 <sup>2</sup> Gli accompagnatori impiegati per l’istruzione alla guida devono essere titolari dell’autorizzazione a condurre militare o della licenza di condurre civile della pertinente categoria e aver assolto un’istruzione adeguata.
 
 ###### Art. 28 Scuola guida e istruzione alla guida
 
-<sup>1</sup> Per scuola guida si intende ogni corsa durante la quale i conducenti non ancora titolari della licenza di condurre civile richiesta sono accompagnati e istruiti individualmente da un titolare dell’abilitazione a maestro conducente della pertinente categoria. Per tali corse deve essere applicata al veicolo la targa blu con una «L» bianca.[^71]
+<sup>1</sup> Per scuola guida si intende ogni corsa durante la quale i conducenti non ancora titolari della licenza di condurre civile richiesta sono accompagnati e istruiti individualmente da un titolare dell’abilitazione a maestro conducente della pertinente categoria. Per tali corse deve essere applicata al veicolo la targa blu con una «L» bianca.[^72]
 
 <sup>2</sup> Per istruzione alla guida si intendono le rimanenti corse con o senza accompagnatore ordinate militarmente per scopi di istruzione e di esercitazione. Per tali corse non è autorizzata l’applicazione al veicolo della targa blu con una «L» bianca.
 
@@ -336,21 +335,21 @@ L’UCNEs stabilisce, d’intesa con l’USTRA, i veicoli per l’istruzione e i
 
 ###### Art. 31
 
-<sup>1</sup> Sulla base dell’OAC[^72], l’UCNEs stabilisce, d’intesa con l’USTRA, le esigenze dell’esame teorico e pratico.
+<sup>1</sup> Sulla base dell’OAC[^73], l’UCNEs stabilisce, d’intesa con l’USTRA, le esigenze dell’esame teorico e pratico.
 
-<sup>2</sup> Gli esami di conducente sono svolti da periti della circolazione militare. Quest’ultimi sono nominati dall’UCNEs d’intesa con la FOA log.[^73]
+<sup>2</sup> Gli esami di conducente sono svolti da periti della circolazione militare. Quest’ultimi sono nominati dall’UCNEs d’intesa con la FOA log.[^74]
 
-<sup>3</sup> Se sono titolari di una licenza di condurre civile della categoria B, sono autorizzati a svolgere l’esame di conducente per autoveicoli leggeri non fuoristrada durante il servizio militare anche i responsabili della circolazione e dei trasporti.[^74]
+<sup>3</sup> Se sono titolari di una licenza di condurre civile della categoria B, sono autorizzati a svolgere l’esame di conducente per autoveicoli leggeri non fuoristrada durante il servizio militare anche i responsabili della circolazione e dei trasporti.[^75]
 
-<sup>4</sup> Se sono titolari di una licenza di condurre civile della categoria B, i periti designati dal TAFS sono autorizzati a svolgere l’esame di conducente per autoveicoli leggeri non fuoristrada durante l’attività militare fuori del servizio. Il TAFS notifica all’UCNEs le persone autorizzate.[^75]
+<sup>4</sup> Se sono titolari di una licenza di condurre civile della categoria B, i periti designati dal TAFS sono autorizzati a svolgere l’esame di conducente per autoveicoli leggeri non fuoristrada durante l’attività militare fuori del servizio. Il TAFS notifica all’UCNEs le persone autorizzate.[^76]
 
 ## Sezione 4: Rilascio dell’autorizzazione a condurre militare e controlli successivi
 
-###### Art. 32[^76] Competenza
+###### Art. 32[^77] Competenza
 
 <sup>1</sup> L’UCNEs rilascia l’autorizzazione a condurre militare e decide eventuali condizioni e restrizioni militari.
 
-<sup>2</sup> Provvede a trasmettere al sottosistema SIAC-persone i dati di cui all’articolo 6 lettera a dell’ordinanza del 30 novembre 2018[^77] concernente il sistema d’informazione sull’ammissione alla circolazione.
+<sup>2</sup> Provvede a trasmettere al sottosistema SIAC-persone i dati di cui all’articolo 6 lettera a dell’ordinanza del 30 novembre 2018[^78] concernente il sistema d’informazione sull’ammissione alla circolazione.
 
 ###### Art. 33 Validità e iscrizione
 
@@ -366,19 +365,19 @@ L’autorizzazione a condurre militare ha validità illimitata ed è iscritta ne
 
 ###### Art. 35 Visita di controllo da parte di un medico di fiducia
 
-<sup>1</sup> I titolari di un’autorizzazione a condurre militare della categoria principale 930 sono convocati dall’autorità civile competente, conformemente alle prescrizioni civili, a una visita di controllo da parte di un medico di fiducia. Se non sottostanno o non sottostanno più all’obbligo d’ordine civile di sottoporsi a una visita di controllo, sono convocati dall’UCNEs secondo le disposizioni dell’articolo 27 capoverso 1 OAC<sup>[^78]</sup> sino al proscioglimento dall’obbligo di prestare servizio militare a una visita di controllo da parte del medico di truppa.[^79]
+<sup>1</sup> I titolari di un’autorizzazione a condurre militare della categoria principale 930 sono convocati dall’autorità civile competente, conformemente alle prescrizioni civili, a una visita di controllo da parte di un medico di fiducia. Se non sottostanno o non sottostanno più all’obbligo d’ordine civile di sottoporsi a una visita di controllo, sono convocati dall’UCNEs secondo le disposizioni dell’articolo 27 capoverso 1 OAC<sup>[^79]</sup> sino al proscioglimento dall’obbligo di prestare servizio militare a una visita di controllo da parte del medico di truppa.[^80]
 
-<sup>2</sup> I titolari di un’autorizzazione a condurre militare delle categorie principali 950 e 960 sono convocati dall’UCNEs secondo le disposizioni dell’articolo 27 capoverso 1 OAC sino al proscioglimento dall’obbligo di prestare servizio militare a una visita di controllo da parte del medico di truppa.[^80]
+<sup>2</sup> I titolari di un’autorizzazione a condurre militare delle categorie principali 950 e 960 sono convocati dall’UCNEs secondo le disposizioni dell’articolo 27 capoverso 1 OAC sino al proscioglimento dall’obbligo di prestare servizio militare a una visita di controllo da parte del medico di truppa.[^81]
 
-<sup>3</sup> Per i titolari di un’autorizzazione a condurre militare non soggetti all’obbligo di prestare servizio militare che conducono autoveicoli pesanti nell’ambito dell’attività professionale o nel quadro di attività militari fuori del servizio la visita di controllo di idoneità alla guida è retta dall’articolo 27 capoverso 1 OAC.[^81]
+<sup>3</sup> Per i titolari di un’autorizzazione a condurre militare non soggetti all’obbligo di prestare servizio militare che conducono autoveicoli pesanti nell’ambito dell’attività professionale o nel quadro di attività militari fuori del servizio la visita di controllo di idoneità alla guida è retta dall’articolo 27 capoverso 1 OAC.[^82]
 
-<sup>4</sup> D’intesa con la FOA log, l’UCNEs emana istruzioni concernenti la visita di controllo secondo il capoverso 3, segnatamente per quanto concerne la competenza medica.[^82]
+<sup>4</sup> D’intesa con la FOA log, l’UCNEs emana istruzioni concernenti la visita di controllo secondo il capoverso 3, segnatamente per quanto concerne la competenza medica.[^83]
 
 ###### Art. 36 Corsi di istruzione continua
 
-<sup>1</sup> All’inizio del servizio i conducenti di tutte le categorie assolvono un’istruzione di ripetizione conforme alla funzione.[^83]
+<sup>1</sup> All’inizio del servizio i conducenti di tutte le categorie assolvono un’istruzione di ripetizione conforme alla funzione.[^84]
 
-<sup>2</sup> La FOA log emana le direttive e stabilisce le esigenze necessarie a tal fine e definisce la durata di validità dei corsi di istruzione continua.[^84]
+<sup>2</sup> La FOA log emana le direttive e stabilisce le esigenze necessarie a tal fine e definisce la durata di validità dei corsi di istruzione continua.[^85]
 
 <sup>3</sup> I comandanti di truppa sono responsabili dell’esecuzione.
 
@@ -400,11 +399,11 @@ L’UCNEs revoca ai militari l’autorizzazione a condurre militare quando:
 
 - a. la loro licenza di condurre civile è stata ripetutamente o definitivamente revocata;
 - b. non soddisfano più le esigenze poste ai conducenti militari;
-- c.[^85] non osservano le prescrizioni militari in materia di consumo di alcol o di stupefacenti;
+- c.[^86] non osservano le prescrizioni militari in materia di consumo di alcol o di stupefacenti;
 - d. non soddisfano più le esigenze e le condizioni per il rilascio della licenza di condurre civile o dell’autorizzazione a condurre militare;
-- e.[^86] non soddisfano più le esigenze mediche.
+- e.[^87] non soddisfano più le esigenze mediche.
 
-<sup>2</sup> L’autorizzazione a condurre militare è revocata per tutte le categorie. Ai militari che, conformemente all’allegato 1 numero 4 OAMM[^87], sono dichiarati abili al servizio militare unicamente per funzioni particolari, l’autorizzazione a condurre militare è revocata per tutte le categorie, fatta eccezione per quelle menzionate all’articolo 25 capoverso 4.[^88]
+<sup>2</sup> L’autorizzazione a condurre militare è revocata per tutte le categorie. Ai militari che, conformemente all’allegato 1 numero 4 OAMM[^88], sono dichiarati abili al servizio militare unicamente per funzioni particolari, l’autorizzazione a condurre militare è revocata per tutte le categorie, fatta eccezione per quelle menzionate all’articolo 25 capoverso 4.[^89]
 
 <sup>3</sup> Contro la decisione di revoca dell’autorizzazione a condurre militare può essere inoltrato reclamo.
 
@@ -412,13 +411,13 @@ L’UCNEs revoca ai militari l’autorizzazione a condurre militare quando:
 
 ## Sezione 1: Eccezioni alle esigenze tecniche civili per i veicoli stradali
 
-###### Art. 39[^89] Principio
+###### Art. 39[^90] Principio
 
-L’UCNEs può, in singoli casi motivati, ordinare per i veicoli militari deroghe all’OETV[^90] nonché alle prescrizioni concernenti le dimensioni e il peso dei veicoli e del loro carico.
+L’UCNEs può, in singoli casi motivati, ordinare per i veicoli militari deroghe all’OETV[^91] nonché alle prescrizioni concernenti le dimensioni e il peso dei veicoli e del loro carico.
 
 ###### Art. 40 Veicoli cingolati
 
-<sup>1</sup> I veicoli cingolati non necessitano di apparecchio per la registrazione dei dati né di odocronografo. [^91]
+<sup>1</sup> I veicoli cingolati non necessitano di apparecchio per la registrazione dei dati né di odocronografo. [^92]
 
 <sup>2</sup> L’obbligo dell’esame periodico dei veicoli cingolati è abolito; in sostituzione, si effettuano controlli tecnici regolari nell’ambito della manutenzione.
 
@@ -426,13 +425,13 @@ L’UCNEs può, in singoli casi motivati, ordinare per i veicoli militari derogh
 
 <sup>1</sup> Le prescrizioni concernenti le esigenze tecniche per i veicoli stradali nonché la costruzione, l’equipaggiamento, le dimensioni e il peso dei veicoli (potenza del motore, valori limite di fumo, gas di scarico o rumore ecc.) valevoli all’atto del rilascio dell’approvazione del tipo del pertinente veicolo sono pure applicabili ai veicoli militari dello stesso tipo messi in circolazione per la prima volta ulteriormente.
 
-<sup>1bis</sup> In autoveicoli pesanti, segnatamente in autocarri, possono essere autorizzati sedili supplementari nello spazio di carico.[^92]
+<sup>1bis</sup> In autoveicoli pesanti, segnatamente in autocarri, possono essere autorizzati sedili supplementari nello spazio di carico.[^93]
 
-<sup>2</sup> Le prescrizioni dell’ADR[^93] e della SDR[^94] riguardanti la costruzione e l’equipaggiamento di veicoli non sono applicabili ai veicoli militari per il traffico di collettame che sono stati messi in circolazione prima del 1° gennaio 2000 e il cui uso rientra nel campo d’applicazione degli allegati 1 e 2 della presente ordinanza. Esse sono tuttavia applicabili ai veicoli provvisti di cisterne fisse (veicoli cisterna), cisterne smontabili, container-cisterna, casse mobili cisterna o cisterne mobili nonché ai veicoli batteria e ai veicoli provvisti di container per gas a elementi multipli (CGEM). Le eccezioni sono indicate nell’allegato 1.[^95]
+<sup>2</sup> Le prescrizioni dell’ADR[^94] e della SDR[^95] riguardanti la costruzione e l’equipaggiamento di veicoli non sono applicabili ai veicoli militari per il traffico di collettame che sono stati messi in circolazione prima del 1° gennaio 2000 e il cui uso rientra nel campo d’applicazione degli allegati 1 e 2 della presente ordinanza. Esse sono tuttavia applicabili ai veicoli provvisti di cisterne fisse (veicoli cisterna), cisterne smontabili, container-cisterna, casse mobili cisterna o cisterne mobili nonché ai veicoli batteria e ai veicoli provvisti di container per gas a elementi multipli (CGEM). Le eccezioni sono indicate nell’allegato 1.[^96]
 
-<sup>3</sup> I veicoli blindati ruotati o cingolati muniti di un impianto antincendio di bordo o di un estintore di almeno 2 chilogrammi sono esentati dall’obbligo di essere equipaggiati con estintori secondo l’articolo 114 capoverso 2 OETV[^96].[^97]
+<sup>3</sup> I veicoli blindati ruotati o cingolati muniti di un impianto antincendio di bordo o di un estintore di almeno 2 chilogrammi sono esentati dall’obbligo di essere equipaggiati con estintori secondo l’articolo 114 capoverso 2 OETV[^97].[^98]
 
-<sup>3bis</sup> I veicoli blindati ruotati sono equiparati ai veicoli cingolati per quanto concerne la misurazione del fumo, dei gas di scarico e dell’evaporazione. Altri veicoli militari devono adempiere le prescrizioni in materia di misurazione del fumo, dei gas di scarico e dell’evaporazione nei limiti consentiti dal loro impiego.[^98]
+<sup>3bis</sup> I veicoli blindati ruotati sono equiparati ai veicoli cingolati per quanto concerne la misurazione del fumo, dei gas di scarico e dell’evaporazione. Altri veicoli militari devono adempiere le prescrizioni in materia di misurazione del fumo, dei gas di scarico e dell’evaporazione nei limiti consentiti dal loro impiego.[^99]
 
 <sup>4</sup> Gli intervalli degli esami periodici dei veicoli militari sono stabiliti dall’UCNEs.
 
@@ -446,9 +445,9 @@ L’UCNEs è competente per l’approvazione del tipo, sempre che il veicolo non
 
 <sup>1</sup> Di regola, i veicoli militari circolano con targhe di controllo militari. In caso di utilizzazione da parte della truppa essi devono essere contrassegnati con l’indicazione della formazione.
 
-<sup>2</sup> La consegna di veicoli militari a terzi è retta dall’articolo 8 OVCC[^99].[^100]
+<sup>2</sup> La consegna di veicoli militari a terzi è retta dall’articolo 8 OVCC[^100].[^101]
 
-###### Art. 43a[^101] Requisiti formali per le targhe di controllo militari
+###### Art. 43a[^102] Requisiti formali per le targhe di controllo militari
 
 <sup>1</sup> Le targhe di controllo militari devono essere rettangolari.
 
@@ -480,7 +479,7 @@ I veicoli noleggiati circolano con targhe di controllo cantonali. Il detentore c
 
 ## Sezione 3: Uso dei veicoli
 
-###### Art. 46a[^102] Uso dei veicoli militari
+###### Art. 46a[^103] Uso dei veicoli militari
 
 I conducenti possono guidare veicoli militari soltanto quando ne sono stati espressamente autorizzati o le circostanze lo giustificano.
 
@@ -494,19 +493,19 @@ I civili non sono autorizzati a viaggiare su veicoli militari, salvo se:
 
 - a. partecipano a un’esercitazione militare, a un’attività di servizio della truppa o a manifestazioni militari fuori del servizio;
 - b. devono essere trasportati come visitatori in occasione di esercitazioni militari, giornate delle porte aperte, consegne della bandiera o dello stendardo, cerimonie di promozione oppure durante manifestazioni militari fuori del servizio;
-- c.[^103] partecipano a visite militari organizzate o devono essere trasportati nel quadro di impieghi della truppa autorizzati conformemente all’ordinanza del 21 agosto 2013[^104] concernente l’appoggio a favore di attività civili e di attività fuori del servizio mediante mezzi militari;
+- c.[^104] partecipano a visite militari organizzate o devono essere trasportati nel quadro di impieghi della truppa autorizzati conformemente all’ordinanza del 21 agosto 2013[^105] concernente l’appoggio a favore di attività civili e di attività fuori del servizio mediante mezzi militari;
 - d. devono essere trasportati per altre ragioni di servizio o d’ordine militare;
-- e. devono essere trasportati in caso d’urgenza o per prestare soccorso.[^105]
+- e. devono essere trasportati in caso d’urgenza o per prestare soccorso.[^106]
 
-<sup>3</sup> ...[^106]
+<sup>3</sup> ...[^107]
 
-###### Art. 48[^107] Uso privato di veicoli civili
+###### Art. 48[^108] Uso privato di veicoli civili
 
 L’uso privato di veicoli civili in servizio militare è permesso soltanto per l’entrata in servizio, durante i congedi e dopo il licenziamento. Il comandante può autorizzare deroghe in casi motivati.
 
 ###### Art. 49 Uso di veicoli civili per ragioni di servizio
 
-<sup>1</sup> In casi particolari può essere autorizzata l’utilizzazione temporanea, in servizio militare, di veicoli civili. A tali veicoli civili si applicano per il rimanente gli articoli 105–109 OAE[^108].[^109]
+<sup>1</sup> In casi particolari può essere autorizzata l’utilizzazione temporanea, in servizio militare, di veicoli civili. A tali veicoli civili si applicano per il rimanente gli articoli 105–109 OAE[^109].[^110]
 
 <sup>2</sup> Le limitazioni prescritte per l’uso di veicoli da lavoro civili e di veicoli agricoli civili non sono valevoli quando tali veicoli sono impiegati dalla truppa.
 
@@ -514,19 +513,19 @@ L’uso privato di veicoli civili in servizio militare è permesso soltanto per 
 
 <sup>1</sup> È permesso trasportare persone sul piano di carico di veicoli militari soltanto se i passeggeri sono protetti da fiancate sufficientemente alte. È vietato sporgersi e stare in piedi nonché sedersi sulle fiancate o sulla sponda posteriore. Deve essere assicurata un’aerazione sufficiente.
 
-<sup>2</sup> Sono vietati i trasporti di persone sul piano di carico di veicoli militari muniti di piattaforme elevatrici o di soprastrutture scarrabili. [^110]
+<sup>2</sup> Sono vietati i trasporti di persone sul piano di carico di veicoli militari muniti di piattaforme elevatrici o di soprastrutture scarrabili. [^111]
 
 <sup>3</sup> Gli oggetti o le materie trasportati non devono costituire un pericolo per i passeggeri.
 
-<sup>4</sup> ...[^111]
+<sup>4</sup> ...[^112]
 
 <sup>5</sup> È vietato il trasporto di persone sulla soprastruttura di veicoli blindati ruotati o cingolati. Se necessario, i passeggeri dei rimanenti veicoli speciali e da lavoro possono prendere posto, durante la corsa, fuori della cabina di guida. Essi devono potersi tenere saldamente.
 
-<sup>6</sup> ...[^112]
+<sup>6</sup> ...[^113]
 
 <sup>7</sup> I militari possono viaggiare in piedi sul veicolo per srotolare e arrotolare le manichette antincendio, sempre che possano tenersi saldamente e il veicolo non viaggi a più di 30 km/h.
 
-<sup>8</sup> Su veicoli i cui conducenti portano la maschera di protezione e circolano con sportelli chiusi, visori notturni e intensificatori della luce residua, possono essere trasportati militari soltanto se sono state adottate le misure di sicurezza di cui all’articolo 69.[^113]
+<sup>8</sup> Su veicoli i cui conducenti portano la maschera di protezione e circolano con sportelli chiusi, visori notturni e intensificatori della luce residua, possono essere trasportati militari soltanto se sono state adottate le misure di sicurezza di cui all’articolo 69.[^114]
 
 ###### Art. 51 Posa di linee della truppa
 
@@ -561,15 +560,15 @@ Se durante la posa di linee la velocità non supera i 30 km/h:
 
 <sup>1</sup>
 
-Le corse con veicoli blindati ruotati e con veicoli militari speciali nonché i trasporti speciali fuori dei perimetri delle caserme, delle piazze d’esercitazione e simili possono essere effettuati senza autorizzazione se non sono superati le dimensioni e i limiti di peso seguenti:[^114]
+Le corse con veicoli blindati ruotati e con veicoli militari speciali nonché i trasporti speciali fuori dei perimetri delle caserme, delle piazze d’esercitazione e simili possono essere effettuati senza autorizzazione se non sono superati le dimensioni e i limiti di peso seguenti:[^115]
 
 - a. una lunghezza di 30 m;
 - b. una sporgenza del carico di 3 m anteriormente, misurata dal centro dello sterzo, o di 5 m posteriormente, misurata dal centro dell’asse posteriore o dal punto di rotazione dell’asse posteriore;
 - c. una larghezza di 3 m;
-- d.[^115] ...
+- d.[^116] ...
 - e. un’altezza di 4 m;
-- f.[^116] f. un peso effettivo di 44 t;
-- g.[^117] un carico di 12 t per asse semplice, di 20 t per doppio asse e di 30 t per triplo asse.
+- f.[^117] f. un peso effettivo di 44 t;
+- g.[^118] un carico di 12 t per asse semplice, di 20 t per doppio asse e di 30 t per triplo asse.
 
 <sup>2</sup> Se sono oltrepassati i pesi e le misure di cui al capoverso 1, è necessaria un’autorizzazione dell’UCNEs. Esso consulta le autorità civili competenti e decide le condizioni e le misure di sicurezza necessarie. Le autorizzazioni di lunga durata devono essere limitate a 36 mesi.
 
@@ -584,7 +583,7 @@ I veicoli da lavoro possono essere usati dalla truppa per il trasporto di merci 
 
 ###### Art. 56 Corse con veicoli cingolati
 
-<sup>1</sup> Per le corse con veicoli cingolati della categoria principale 950 fuori dei perimetri delle caserme, dei perimetri degli esercizi logistici dell’esercito e delle piazze d’esercitazione, è necessaria di massima un’autorizzazione della polizia militare. Quest’ultima consulta le autorità civili competenti e decide le condizioni e le misure di sicurezza necessarie.[^118]
+<sup>1</sup> Per le corse con veicoli cingolati della categoria principale 950 fuori dei perimetri delle caserme, dei perimetri degli esercizi logistici dell’esercito e delle piazze d’esercitazione, è necessaria di massima un’autorizzazione della polizia militare. Quest’ultima consulta le autorità civili competenti e decide le condizioni e le misure di sicurezza necessarie.[^119]
 
 <sup>2</sup>
 
@@ -595,26 +594,26 @@ Tranne che sulle semiautostrade e autostrade, possono circolare senza autorizzaz
 - c. i veicoli cingolati da trasporto M 548;
 - d. tutti i veicoli cingolati sulle strade della categoria P1 menzionate nelle carte stradali per carri armati.
 
-###### Art. 57 Misure di sicurezza in caso di corse con veicoli blindati ruotati o cingolati[^119]
+###### Art. 57 Misure di sicurezza in caso di corse con veicoli blindati ruotati o cingolati[^120]
 
 <sup>1</sup> Per tutte le corse con veicoli cingolati fuori dei perimetri delle caserme, dei perimetri degli esercizi logistici dell’esercito e delle piazze d’esercitazione, il percorso deve essere riconosciuto immediatamente prima della corsa.
 
-<sup>2</sup> Durante la corsa la distanza tra i veicoli blindati ruotati o cingolati deve essere di almeno 50 metri, tranne durante le corse all’interno dei perimetri delle caserme, dei perimetri della Base logistica dell’esercito, delle piazze di tiro, delle piazze d’esercitazione e dei villaggi d’esercitazione.[^120]
+<sup>2</sup> Durante la corsa la distanza tra i veicoli blindati ruotati o cingolati deve essere di almeno 50 metri, tranne durante le corse all’interno dei perimetri delle caserme, dei perimetri della Base logistica dell’esercito, delle piazze di tiro, delle piazze d’esercitazione e dei villaggi d’esercitazione.[^121]
 
-<sup>2bis</sup> In occasione di corse al di fuori dei perimetri delle caserme, dei perimetri della Base logistica dell’esercito, delle piazze di tiro, delle piazze d’esercitazione e dei villaggi d’esercitazione, i veicoli blindati ruotati o cingolati eccessivamente larghi devono essere contrassegnati con i mezzi previsti a tal fine.[^121]
+<sup>2bis</sup> In occasione di corse al di fuori dei perimetri delle caserme, dei perimetri della Base logistica dell’esercito, delle piazze di tiro, delle piazze d’esercitazione e dei villaggi d’esercitazione, i veicoli blindati ruotati o cingolati eccessivamente larghi devono essere contrassegnati con i mezzi previsti a tal fine.[^122]
 
 <sup>3</sup> Gli equipaggi dei veicoli cingolati possono concedere agli altri utenti della strada il permesso di sorpassare soltanto nei casi in cui tale manovra è consentita dalle norme generali. Sempre che possa essere escluso qualsiasi pericolo, il segno d’invito al sorpasso può essere dato eccezionalmente anche nei punti in cui i segnali o le demarcazioni vietano tale manovra.
 
 <sup>4</sup> Agli altri utenti della strada deve essere facilitato il sorpasso, se necessario mediante soste.
 
-<sup>5</sup> In occasione di corse al di fuori dei perimetri delle caserme, dei perimetri della Base logistica dell’esercito, delle piazze di tiro, delle piazze d’esercitazione e dei villaggi d’esercitazione la colonna o il singolo veicolo cingolato devono essere preceduti da un veicolo d’accompagnamento con la luce gialla di pericolo accesa. Su semiautostrade e su autostrade, il veicolo d’accompagnamento segue la colonna o il singolo veicolo cingolato.[^122]
+<sup>5</sup> In occasione di corse al di fuori dei perimetri delle caserme, dei perimetri della Base logistica dell’esercito, delle piazze di tiro, delle piazze d’esercitazione e dei villaggi d’esercitazione la colonna o il singolo veicolo cingolato devono essere preceduti da un veicolo d’accompagnamento con la luce gialla di pericolo accesa. Su semiautostrade e su autostrade, il veicolo d’accompagnamento segue la colonna o il singolo veicolo cingolato.[^123]
 
 <sup>6</sup>
 
 Tranne che sulle semiautostrade e autostrade, possono circolare senza veicoli d’accompagnamento:
 
 - a. i carri armati granatieri della serie M 113;
-- b. i veicoli cingolati da trasporto M 548.[^123]
+- b. i veicoli cingolati da trasporto M 548.[^124]
 
 # Capitolo 5: Trasporto di merci pericolose
 
@@ -624,13 +623,13 @@ Tranne che sulle semiautostrade e autostrade, possono circolare senza veicoli d�
 
 <sup>2</sup> Il DDPS può modificare gli allegati 1 e 2 della presente ordinanza con il consenso del DATEC.
 
-###### Art. 59[^124] Istruzione[^125]
+###### Art. 59[^125] Istruzione[^126]
 
 <sup>1</sup> Chi trasporta merci pericolose deve aver assolto la pertinente istruzione.
 
-<sup>2</sup> L’UCNEs definisce le direttive in materia d’istruzione ed esami in base alle prescrizioni dell’ADR[^126].
+<sup>2</sup> L’UCNEs definisce le direttive in materia d’istruzione ed esami in base alle prescrizioni dell’ADR[^127].
 
-<sup>3</sup> Può delegare tale compito a terzi.[^127]
+<sup>3</sup> Può delegare tale compito a terzi.[^128]
 
 # Capitolo 6: Norme per la circolazione dei veicoli
 
@@ -638,15 +637,15 @@ Tranne che sulle semiautostrade e autostrade, possono circolare senza veicoli d�
 
 ###### Art. 60 Idoneità del conducente alla guida
 
-<sup>1</sup> La persona che conduce un veicolo durante il servizio militare, per un’attività militare fuori del servizio o in qualità di personale civile dell’Aggruppamento Difesa durante un impiego militare secondo l’articolo 65*c* LM risponde della propria idoneità alla guida. La persona interessata è tenuta a comunicare al proprio superiore le ragioni che la rendono parzialmente o totalmente inabile alla guida. L’inabilità alla guida è considerata in ogni caso provata se il conducente contravviene alle prescrizioni degli articoli 60-63.[^128]
+<sup>1</sup> La persona che conduce un veicolo durante il servizio militare, per un’attività militare fuori del servizio o in qualità di personale civile dell’Aggruppamento Difesa durante un impiego militare secondo l’articolo 65*c* LM risponde della propria idoneità alla guida. La persona interessata è tenuta a comunicare al proprio superiore le ragioni che la rendono parzialmente o totalmente inabile alla guida. L’inabilità alla guida è considerata in ogni caso provata se il conducente contravviene alle prescrizioni degli articoli 60-63.[^129]
 
 <sup>2</sup> I superiori sorvegliano di massima l’idoneità dei conducenti alla guida.
 
-<sup>3</sup> Per quanto concerne l’idoneità alla guida, il personale militare e gli insegnanti specialisti che conducono veicoli militari durante la loro attività professionale sottostanno alla legislazione civile sulla circolazione stradale. Non si applicano gli articoli 61–63.[^129]
+<sup>3</sup> Per quanto concerne l’idoneità alla guida, il personale militare e gli insegnanti specialisti che conducono veicoli militari durante la loro attività professionale sottostanno alla legislazione civile sulla circolazione stradale. Non si applicano gli articoli 61–63.[^130]
 
-###### Art. 61[^130] Tempo di riposo e di guida
+###### Art. 61[^131] Tempo di riposo e di guida
 
-<sup>1</sup> La persona che conduce un autoveicolo durante il servizio militare deve aver osservato in ogni momento di tale attività un tempo di riposo di sei ore consecutive nelle 24 ore che precedono.[^131]
+<sup>1</sup> La persona che conduce un autoveicolo durante il servizio militare deve aver osservato in ogni momento di tale attività un tempo di riposo di sei ore consecutive nelle 24 ore che precedono.[^132]
 
 <sup>2</sup> Durante le esercitazioni il tempo di riposo può essere frazionato. In tal caso deve ammontare ad almeno otto ore. È possibile una suddivisione in blocchi di una volta quattro ore più due volte due ore, di una volta cinque ore più una volta tre ore oppure di due volte quattro ore.
 
@@ -661,27 +660,27 @@ Tranne che sulle semiautostrade e autostrade, possono circolare senza veicoli d�
 
 <sup>5</sup> Su 24 ore, il tempo effettivo di guida non può superare dieci ore.
 
-###### Art. 62[^132] Controllo delle ore d’impiego
+###### Art. 62[^133] Controllo delle ore d’impiego
 
 La persona che conduce un autoveicolo durante il servizio militare tiene un controllo delle ore d’impiego relativo alle 24 ore precedenti alla corsa, che porta sempre con sé.
 
-###### Art. 63[^133] Consumo di alcol e stupefacenti
+###### Art. 63[^134] Consumo di alcol e stupefacenti
 
-<sup>1</sup> La persona che sa o, secondo le circostanze, deve presumere di dover guidare un autoveicolo durante il servizio militare o per un’attività militare fuori del servizio, deve astenersi dal consumo di bevande alcoliche nelle sei ore che precedono la corsa.[^134]
+<sup>1</sup> La persona che sa o, secondo le circostanze, deve presumere di dover guidare un autoveicolo durante il servizio militare o per un’attività militare fuori del servizio, deve astenersi dal consumo di bevande alcoliche nelle sei ore che precedono la corsa.[^135]
 
-<sup>2</sup> Il conducente non può guidare un autoveicolo se presenta una concentrazione di alcol nell’aria espirata pari o superiore a 0,05 mg/l o un tasso alcolemico pari o superiore allo 0,10 per mille, oppure se ha nell’organismo una quantità di alcol tale da determinare una simile concentrazione nel sangue.[^135]
+<sup>2</sup> Il conducente non può guidare un autoveicolo se presenta una concentrazione di alcol nell’aria espirata pari o superiore a 0,05 mg/l o un tasso alcolemico pari o superiore allo 0,10 per mille, oppure se ha nell’organismo una quantità di alcol tale da determinare una simile concentrazione nel sangue.[^136]
 
 <sup>3</sup> L’inidoneità alla guida è considerata in ogni caso provata se il conducente ha consumato stupefacenti.
 
 <sup>4</sup> Il conducente annuncia immediatamente al medico di truppa il consumo di medicamenti e di altre sostanze che possono pregiudicare l’idoneità alla guida e informa il superiore riguardo alla restrizione all’idoneità alla guida. In tal caso il conducente non è autorizzato a mettersi alla guida di un veicolo.
 
-###### Art. 63a[^136] Procedura
+###### Art. 63a[^137] Procedura
 
 <sup>1</sup> Per stabilire l’inosservanza del divieto di consumare bevande alcoliche si applicano alle autorità militari competenti le disposizioni della legislazione civile sulla circolazione stradale.
 
-<sup>2</sup> Nel caso in cui l’accertamento etilometrico venga effettuato con un etilometro precursore di cui all’articolo 11 dell’ordinanza del 28 marzo 2007[^137] sul controllo della circolazione stradale, l’inosservanza del divieto di consumare bevande alcoliche è accertata se il valore più basso delle due misurazioni etilometriche corrisponde a una concentrazione di alcol nell’aria espirata pari o superiore a 0,05 ma inferiore a 0,40 mg/l e il conducente interessato riconosce questo valore con la propria firma.
+<sup>2</sup> Nel caso in cui l’accertamento etilometrico venga effettuato con un etilometro precursore di cui all’articolo 11 dell’ordinanza del 28 marzo 2007[^138] sul controllo della circolazione stradale, l’inosservanza del divieto di consumare bevande alcoliche è accertata se il valore più basso delle due misurazioni etilometriche corrisponde a una concentrazione di alcol nell’aria espirata pari o superiore a 0,05 ma inferiore a 0,40 mg/l e il conducente interessato riconosce questo valore con la propria firma.
 
-###### Art. 63be 63c[^138]
+###### Art. 63be 63c[^139]
 
 ## Sezione 2: Norme della circolazione
 
@@ -691,11 +690,11 @@ La persona che conduce un autoveicolo durante il servizio militare tiene un cont
 
 <sup>2</sup> Le deroghe alle norme della circolazione civile possono essere ammesse soltanto quando le necessità militari lo esigono e sono stati presi le misure di sicurezza necessarie nonché provvedimenti nell’interesse della circolazione in generale. Dette deroghe sono tuttavia escluse su semiautostrade e autostrade.
 
-###### Art. 65[^139] Velocità massime
+###### Art. 65[^140] Velocità massime
 
 <sup>1</sup> L’UCNEs può limitare la velocità consentita per singoli tipi di veicoli e per singole combinazioni di veicoli. Esso iscrive le restrizioni nella licenza di circolazione.
 
-<sup>2</sup> ...[^140]
+<sup>2</sup> ...[^141]
 
 <sup>3</sup> Su semiautostrade e autostrade, i veicoli cingolati possono essere guidati alla velocità massima d’esercizio, tenendo in debita considerazione le condizioni della strada, della circolazione e di visibilità.
 
@@ -706,7 +705,7 @@ La persona che conduce un autoveicolo durante il servizio militare tiene un cont
 Possono circolare su semiautostrade e autostrade soltanto con l’autorizzazione dell’UCNEs:
 
 - a. le formazioni di oltre 30 autoveicoli nonché parti di formazioni che si susseguono nello spazio di un’ora e che comprendono complessivamente più di 30 autoveicoli;
-- b. i veicoli blindati ruotati, i veicoli speciali e i trasporti speciali che oltrepassano le dimensioni e i limiti di peso di cui all’articolo 54.[^141]
+- b. i veicoli blindati ruotati, i veicoli speciali e i trasporti speciali che oltrepassano le dimensioni e i limiti di peso di cui all’articolo 54.[^142]
 
 <sup>2</sup> Le esercitazioni di combattimento, le sfilate e la posa di segnali e di linee sono vietate sulle autostrade e semiautostrade.
 
@@ -722,25 +721,25 @@ Possono circolare su semiautostrade e autostrade soltanto con l’autorizzazione
 
 ###### Art. 68 Illuminazione
 
-<sup>1</sup> Di giorno gli autoveicoli militari circolano con i fari a luce anabbagliante o le luci di circolazione diurna.[^142]
+<sup>1</sup> Di giorno gli autoveicoli militari circolano con i fari a luce anabbagliante o le luci di circolazione diurna.[^143]
 
-<sup>2</sup> I veicoli militari possono circolare senza luci soltanto dove non è ammessa la circolazione civile e se sono state adottate le necessarie misure di sicurezza.[^143]
+<sup>2</sup> I veicoli militari possono circolare senza luci soltanto dove non è ammessa la circolazione civile e se sono state adottate le necessarie misure di sicurezza.[^144]
 
-###### Art. 69[^144] Corse con la maschera di protezione, con sportelli chiusi, con visori notturni o con occhiali ad intensificazione della luce residua
+###### Art. 69[^145] Corse con la maschera di protezione, con sportelli chiusi, con visori notturni o con occhiali ad intensificazione della luce residua
 
 <sup>1</sup> La guida di veicoli da parte di conducenti che portano la maschera di protezione, con sportelli chiusi, con visori notturni o con occhiali ad intensificazione della luce residua è ammessa unicamente su terreni d’esercitazione adibiti a tal fine e sbarrati. La truppa assicura, mediante mezzi adeguati quali un’apposita segnaletica, piantoni e osservatori, che i veicoli civili e le persone di condizione civile non abbiano accesso al terreno.
 
 <sup>2</sup> In caso di oscurità pertinenti zone vietate sono stabilite per le truppe appiedate impiegate nell’esercitazione, se dette truppe non dispongono di occhiali a intensificazione della luce residua o di altri apparecchi per la visione notturna adeguati.
 
-###### Art. 70[^145] Cinture di sicurezza
+###### Art. 70[^146] Cinture di sicurezza
 
 <sup>1</sup> Le cinture di sicurezza, se disponibili, devono essere allacciate in tutti gli autoveicoli.
 
-<sup>2</sup> Sono esonerati dal suddetto obbligo il comandante e l’osservatore dell’area retrostante di veicoli delle categorie di autorizzazioni a condurre 950 e 960.[^146]
+<sup>2</sup> Sono esonerati dal suddetto obbligo il comandante e l’osservatore dell’area retrostante di veicoli delle categorie di autorizzazioni a condurre 950 e 960.[^147]
 
-<sup>3</sup> Se il comandante ordina di preparare un’uscita rapida, sono esonerati dal suddetto obbligo anche i rimanenti passeggeri.[^147]
+<sup>3</sup> Se il comandante ordina di preparare un’uscita rapida, sono esonerati dal suddetto obbligo anche i rimanenti passeggeri.[^148]
 
-###### Art. 70a[^148] Casco e equipaggiamento di protezione
+###### Art. 70a[^149] Casco e equipaggiamento di protezione
 
 I militari portano:
 
@@ -763,9 +762,9 @@ Di notte o se le condizioni meteorologiche lo richiedono, gli animali da sella, 
 
 <sup>1</sup> In situazioni pericolose, quali lavori sul lato sinistro della strada, su strade a traffico veloce, di notte o in caso di scarsa visibilità dovuta alle condizioni meteorologiche ecc., deve essere accesa la luce gialla di pericolo; se necessario la circolazione deve essere disciplinata conformemente all’articolo 9.
 
-<sup>2</sup> Ogni membro della truppa che esegue lavori sulla strada è equipaggiato almeno di un giubbotto di segnalazione riflettente e due gambali alti riflettenti.[^149]
+<sup>2</sup> Ogni membro della truppa che esegue lavori sulla strada è equipaggiato almeno di un giubbotto di segnalazione riflettente e due gambali alti riflettenti.[^150]
 
-<sup>3</sup> Gli organi della truppa addetti al disciplinamento della circolazione sono inoltre equipaggiati di guanti bianchi con maniche o di soprammaniche e, di notte, con torce elettriche.[^150]
+<sup>3</sup> Gli organi della truppa addetti al disciplinamento della circolazione sono inoltre equipaggiati di guanti bianchi con maniche o di soprammaniche e, di notte, con torce elettriche.[^151]
 
 ###### Art. 74 Posa di linee telefoniche e di condotte dell’acqua
 
@@ -803,7 +802,7 @@ La polizia militare provvede in generale alla sicurezza della circolazione strad
 
 Gli organi di polizia annunciano le infrazioni alle prescrizioni in materia di circolazione stradale commesse da utenti militari della strada al comandante della persona colpevole.
 
-###### Art. 78[^151] Constatazione dell’inidoneità alla guida, prelievi di sangue e delle urine e altri test preliminari
+###### Art. 78[^152] Constatazione dell’inidoneità alla guida, prelievi di sangue e delle urine e altri test preliminari
 
 <sup>1</sup> La polizia militare, gli organi della giustizia militare o il comandante di truppa possono ordinare un prelievo di sangue o di urina oppure ogni altro test preliminare che si riveli necessario.
 
@@ -815,15 +814,15 @@ Gli organi di polizia annunciano le infrazioni alle prescrizioni in materia di c
 
 ## Sezione 1: Preservazione dei mezzi di prova, ricorso alla polizia e alla giustizia militare
 
-###### Art. 79 Odocronografo[^152]
+###### Art. 79 Odocronografo[^153]
 
-<sup>1</sup> In caso di incidente che deve essere notificato conformemente all’articolo 83, se il veicolo è provvisto di un odocronografo il supporto di dati o il foglio dell’odocronografo devono essere messi al sicuro sul luogo dell’incidente prima del recupero o dello spostamento del veicolo.[^153]
+<sup>1</sup> In caso di incidente che deve essere notificato conformemente all’articolo 83, se il veicolo è provvisto di un odocronografo il supporto di dati o il foglio dell’odocronografo devono essere messi al sicuro sul luogo dell’incidente prima del recupero o dello spostamento del veicolo.[^154]
 
-<sup>2</sup> Essi sono inviati senza indugio alla polizia militare per la valutazione.[^154]
+<sup>2</sup> Essi sono inviati senza indugio alla polizia militare per la valutazione.[^155]
 
 <sup>3</sup> Prima della riutilizzazione dei veicolo, ma al più tardi dopo 48 ore, la truppa è responsabile del montaggio di un nuovo supporto di dati.
 
-###### Art. 80[^155] Ricorso al giudice istruttore militare e alla polizia
+###### Art. 80[^156] Ricorso al giudice istruttore militare e alla polizia
 
 <sup>1</sup>
 
@@ -836,7 +835,7 @@ In caso di incidente della circolazione o di sinistro in cui sono coinvolti veic
 
 <sup>2</sup> Il ricorso alla polizia militare o civile è imperativamente necessario anche quando il danno ammonta complessivamente ad almeno 5000 franchi.
 
-## Sezione 2:[^156] Liquidazione dei sinistri
+## Sezione 2:[^157] Liquidazione dei sinistri
 
 ###### Art. 81 Responsabilità della Confederazione e partecipazione alle spese
 
@@ -852,33 +851,33 @@ Abrogato
 
 ## Sezione 3: Annunci e riparazione
 
-###### Art. 83[^157] Notifica d’incidente e avviso di sinistro
+###### Art. 83[^158] Notifica d’incidente e avviso di sinistro
 
 <sup>1</sup> Gli incidenti della circolazione e i sinistri devono sempre essere notificati al superiore.
 
-<sup>2</sup> Il superiore inoltra entro cinque giorni al Centro danni DDPS, mediante il modulo «Notifica d’incidente/notifica di danno per autoveicoli della Confederazione», le notifiche concernenti gli incidenti della circolazione e i sinistri.[^158]
+<sup>2</sup> Il superiore inoltra entro cinque giorni al Centro danni DDPS, mediante il modulo «Notifica d’incidente/notifica di danno per autoveicoli della Confederazione», le notifiche concernenti gli incidenti della circolazione e i sinistri.[^159]
 
-<sup>3</sup> Se vi sono stati militari feriti o morti, il superiore inoltra senza indugio la notifica anche all’assicurazione militare.[^159]
+<sup>3</sup> Se vi sono stati militari feriti o morti, il superiore inoltra senza indugio la notifica anche all’assicurazione militare.[^160]
 
 <sup>4</sup> In caso di uso di veicoli privati per ragioni di servizio, il conducente del veicolo informa inoltre la propria assicurazione dei veicoli a motore.
 
-###### Art. 84[^160]
+###### Art. 84[^161]
 
 ###### Art. 85 Incidenti gravi e informazione dei parenti
 
-<sup>1</sup> In caso di incidenti gravi con veicoli militari, in via aggiuntiva al ricorso alle persone e agli organi secondo l’articolo 80 e alle notifiche di cui all’articolo 83, la prima notifica deve essere fatta subito per telefono al servizio di picchetto del DDPS e confermata senza indugio mediante l’apposito modulo.[^161]
+<sup>1</sup> In caso di incidenti gravi con veicoli militari, in via aggiuntiva al ricorso alle persone e agli organi secondo l’articolo 80 e alle notifiche di cui all’articolo 83, la prima notifica deve essere fatta subito per telefono al servizio di picchetto del DDPS e confermata senza indugio mediante l’apposito modulo.[^162]
 
 <sup>2</sup> Il comandante competente è responsabile per un’informazione immediata dei parenti di militari feriti o deceduti.
 
-###### Art. 86[^162]
+###### Art. 86[^163]
 
-###### Art. 87[^163] Riparazione
+###### Art. 87[^164] Riparazione
 
 I veicoli militari danneggiati possono essere riparati al più presto al termine di un periodo d’attesa di 14 giorni. Sono riservate le istruzioni di altro tenore degli organi incaricati dell’inchiesta, dell’UCNEs o del Centro danni DDPS.
 
 # Capitolo 9: Disposizioni finali
 
-###### Art. 88[^164] Esecuzione
+###### Art. 88[^165] Esecuzione
 
 <sup>1</sup> La BLEs emana le istruzioni necessarie per l’esecuzione della presente ordinanza.
 
@@ -886,19 +885,19 @@ I veicoli militari danneggiati possono essere riparati al più presto al termine
 
 ###### Art. 89 Diritto previgente: abrogazione
 
-L’ordinanza del 17 agosto 1994[^165] sulla circolazione stradale militare (OCSM) è abrogata.
+L’ordinanza del 17 agosto 1994[^166] sulla circolazione stradale militare (OCSM) è abrogata.
 
 ###### Art. 90 Modifica del diritto vigente
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^166]
+...[^167]
 
 ###### Art. 91 Disposizioni transitorie
 
 <sup>1</sup> La licenza di condurre militare di colore rosso mantiene la sua validità.
 
-<sup>2–4</sup> ...[^167]
+<sup>2–4</sup> ...[^168]
 
 <sup>5</sup> I rimorchi militari messi in circolazione prima del 1° gennaio 1995 non vengono equipaggiati con un cuneo.
 
@@ -906,27 +905,27 @@ Le ordinanze qui appresso sono modificate come segue:
 
 <sup>7</sup> Per i rimorchi militari già in circolazione non va portata con sé la licenza di circolazione, sempre che i veicoli trattori ammessi e la velocità massima consentita siano indicati su un pannello applicato al rimorchio. La licenza è depositata presso il fornitore del rimorchio.
 
-###### Art. 91a[^168] Disposizioni transitorie relative alla modifica del 12 novembre 2008
+###### Art. 91a[^169] Disposizioni transitorie relative alla modifica del 12 novembre 2008
 
 <sup>1</sup> Tutti i veicoli blindati ruotati dell’esercito messi in circolazione per la prima volta a partire dal 1° gennaio 2004 sono equipaggiati con un apparecchio per la registrazione dei dati o un odocronografo entro il 31 dicembre 2010.
 
-<sup>2</sup> I veicoli militari messi in circolazione prima del 1° gennaio 2000 non necessitano di alcun certificato d’ammissione conformemente all’ADR[^169] per il trasporto in colli di merci pericolose.
+<sup>2</sup> I veicoli militari messi in circolazione prima del 1° gennaio 2000 non necessitano di alcun certificato d’ammissione conformemente all’ADR[^170] per il trasporto in colli di merci pericolose.
 
-<sup>3</sup> ...[^170]
+<sup>3</sup> ...[^171]
 
 <sup>4</sup> Le automobili PUCH/MBG a otto posti e i veicoli militari della classe N2, messi in circolazione prima del 1º marzo 2006 e provvisti di panche disposte trasversalmente rispetto alla direzione di marcia, non devono essere dotati di cinture addominali.
 
-###### Art. 91b[^171] Disposizione transitoria della modifica del 27 maggio 2015
+###### Art. 91b[^172] Disposizione transitoria della modifica del 27 maggio 2015
 
-Salvo specificazione contraria nella licenza di circolazione, i veicoli militari telonati con accensione per compressione e un peso totale superiore a 3,5 tonnellate, i rimorchi per soprastrutture intercambiabili da 9,6 tonnellate a due assi Lanz+Marti con soprastruttura C625 telonata e i rimorchi per il trasporto di cose dei tipi 85 e 87 telonati possono essere utilizzati come unità di trasporto EX/II conformemente all’ADR[^172] fino al 31 dicembre 2022.
+Salvo specificazione contraria nella licenza di circolazione, i veicoli militari telonati con accensione per compressione e un peso totale superiore a 3,5 tonnellate, i rimorchi per soprastrutture intercambiabili da 9,6 tonnellate a due assi Lanz+Marti con soprastruttura C625 telonata e i rimorchi per il trasporto di cose dei tipi 85 e 87 telonati possono essere utilizzati come unità di trasporto EX/II conformemente all’ADR[^173] fino al 31 dicembre 2022.
 
-###### Art. 91c[^173] Disposizioni transitorie della modifica del 16 novembre 2016
+###### Art. 91c[^174] Disposizioni transitorie della modifica del 16 novembre 2016
 
 <sup>1</sup> Le autorizzazioni a condurre per le quali è stata rilasciata una licenza di condurre militare di colore giallo possono essere sostituite con autorizzazioni a condurre militari secondo il nuovo diritto fino al più tardi al 31 dicembre 2017.
 
 <sup>2</sup> Dopo detta data perdono la loro validità.
 
-###### Art. 91d[^174] Disposizione transitoria della modifica del 13 febbraio 2019
+###### Art. 91d[^175] Disposizione transitoria della modifica del 13 febbraio 2019
 
 Le targhe militari che non soddisfano i requisiti di cui all’articolo 43*a* possono essere utilizzate fino al 30 giugno 2019.
 
@@ -944,10 +943,10 @@ Allegato 1
 
 ### 1100 Campo d’applicazione e applicabilità
 
-- 1101 La classificazione e il trasporto di merci pericolose si fondano in linea di principio sull’ordinanza del 29 novembre 2002[^175] concernente il trasporto di merci pericolose su strada (SDR).
+- 1101 La classificazione e il trasporto di merci pericolose si fondano in linea di principio sull’ordinanza del 29 novembre 2002[^176] concernente il trasporto di merci pericolose su strada (SDR).
 - 1102
   Gli allegati 1 e 2 della presente ordinanza sono applicabili:
-  - a. alla truppa in servizio militare, se essa interviene ai sensi del capitolo 1.4 ADR[^176] in qualità di mittente, trasportatore, destinatario, caricatore, imballatore o scaricatore di merci pericolose;
+  - a. alla truppa in servizio militare, se essa interviene ai sensi del capitolo 1.4 ADR[^177] in qualità di mittente, trasportatore, destinatario, caricatore, imballatore o scaricatore di merci pericolose;
   - b. al personale militare e agli insegnanti specialisti che durante la loro attività professionale trasportano merci pericolose con veicoli militari;
   - c. al personale civile dell’Aggruppamento Difesa che nell’adempimento dei suoi compiti trasporta merci pericolose con veicoli della Confederazione.
 - 1103
@@ -956,7 +955,7 @@ Allegato 1
   - b. ai trasporti eseguiti da fornitori civili di prestazioni;
   - c. nel quadro di attività fuori del servizio;
   - d. se sono trasportate merci pericolose non menzionate nell’allegato 2, fatta eccezione per le munizioni di nuovo acquisto;
-  - e. ai trasporti di rifiuti, segnatamente di rifiuti speciali e di altri rifiuti soggetti a controllo, a destinazione di imprese civili di smaltimento ai sensi dell’ordinanza del 22 giugno 2005[^177] sul traffico di rifiuti.
+  - e. ai trasporti di rifiuti, segnatamente di rifiuti speciali e di altri rifiuti soggetti a controllo, a destinazione di imprese civili di smaltimento ai sensi dell’ordinanza del 22 giugno 2005[^178] sul traffico di rifiuti.
 - 1104 Di regola, i trasporti di merci pericolose che non rientrano nel campo d’applicazione degli allegati 1 e 2 sottostanno alle prescrizioni civili in materia di trasporto. Tali prescrizioni possono essere eventualmente completate con disposizioni nazionali o internazionali, per esempio con memorandum d’intesa (MOU), regole di impiego e di comportamento (ROE/ROB), accordi multilaterali o decisioni e autorizzazioni eccezionali di durata limitata rilasciate dalle autorità nazionali competenti.
 - 1105 I veicoli militari con cisterne fisse (veicoli cisterna), cisterne smontabili, container-cisterna, casse mobili cisterna, cisterne mobili nonché veicoli batteria e container per gas a elementi multipli (CGEM) nonché i loro conducenti sono soggetti alla SDR/ADR.
 - 1106 L’UCNEs può, con il consenso dell’USTRA, autorizzare deroghe, segnatamente alle prescrizioni concernenti le modalità di trasporto della merce, i veicoli da utilizzare e la marcatura dei colli, dei container, dei veicoli e dei gruppi elettrogeni.
@@ -1010,13 +1009,13 @@ Allegato 1
 
 ### 1700 Restrizioni al trasporto emanate dalle autorità competenti
 
-- 1701 Nelle gallerie contrassegnate con il segnale «Galleria» (art. 45 cpv. 3 e all. 2 n. 4.07 dell’O del 5 set. 1979[^178] sulla segnaletica stradale, OSStr), i veicoli che trasportano merci pericolose oltre il limite libero possono circolare soltanto sulla corsia di destra.
+- 1701 Nelle gallerie contrassegnate con il segnale «Galleria» (art. 45 cpv. 3 e all. 2 n. 4.07 dell’O del 5 set. 1979[^179] sulla segnaletica stradale, OSStr), i veicoli che trasportano merci pericolose oltre il limite libero possono circolare soltanto sulla corsia di destra.
 - 1702 Ai veicoli che trasportano merci pericolose è vietato, o autorizzato con restrizioni, circolare sui tratti stradali indicati con gli appositi segnali (all. 2 n. 2.10.1 – segnale «Divieto di circolazione per i veicoli che trasportano merci pericolose» –, 2.11 – segnale «Divieto di circolazione per i veicoli il cui carico può inquinare le acque» – e art. 19 cpv. 1 OSStr). Tali tratti e le relative restrizioni figurano nella parte 10, tabelle 10A e 10B, nonché nell’allegato 2 della presente ordinanza.
 - 1703 In particolari casi di rigore e d’intesa con le autorità civili competenti, l’UCNEs può rilasciare un’autorizzazione unica per il passaggio nelle gallerie indicate nella parte 10, tabella 10B, con merci pericolose che eccedono i limiti prescritti. Al riguardo possono essere ordinate misure d’esercizio specifiche (tra l’altro, passaggio in determinate ore del giorno, passaggio in convogli scortati da veicoli di accompagnamento o impiego di particolari dispositivi di avvertimento).
 
 ### 1800 Trasporti di materiale radioattivo
 
-- 1801 Il materiale dell’esercito con materiale radioattivo che conformemente alla SDR/ADR può essere trasportato come collo esente e gli oggetti ammessi dall’Ufficio federale della sanità pubblica (UFSP) in virtù dell’articolo 15 dell’ordinanza del 26 aprile 2017[^179] sulla radioprotezione non sottostanno alle prescrizioni in materia di trasporti della SDR/ADR concernenti la classe 7.
+- 1801 Il materiale dell’esercito con materiale radioattivo che conformemente alla SDR/ADR può essere trasportato come collo esente e gli oggetti ammessi dall’Ufficio federale della sanità pubblica (UFSP) in virtù dell’articolo 15 dell’ordinanza del 26 aprile 2017[^180] sulla radioprotezione non sottostanno alle prescrizioni in materia di trasporti della SDR/ADR concernenti la classe 7.
 - 1802 In tutti gli altri casi, segnatamente se il materiale è menzionato con la specificazione dei nuclidi in una licenza per l’impiego di radiazioni ionizzanti dell’UFSP, devono imperativamente essere osservate le disposizioni della SDR/ADR concernenti la classe 7. I trasporti di tale natura devono essere annunciati all’UCNEs con almeno dieci giorni di anticipo.
 
 ### 1900 Regolamentazione delle autorizzazioni per trasporti secondo i numeri1703–1802 e controlli
@@ -1084,7 +1083,7 @@ Al di fuori delle ore d’ufficio Fax +41 (0)58 463 37 88 oppure cellulare +41 (
 
 ## Parte 6 Prescrizioni relative alla costruzione e alle prove di imballaggi e di cisterne
 
-- 6100 Le prescrizioni relative alla costruzione e alle prove della SDR e dell’ADR per imballaggi, grandi recipienti (IBC), grandi imballaggi e cisterne si applicano per analogia. L’Aggruppamento armasuisse è autorizzato a verificare gli imballaggi. Esso può, con il consenso di un organismo di valutazione della conformità designato secondo l’articolo 15 dell’ordinanza del 31 ottobre 2012[^180] sui mezzi di contenimento per merci pericolose, autorizzare deroghe alla SDR e all’ADR.
+- 6100 Le prescrizioni relative alla costruzione e alle prove della SDR e dell’ADR per imballaggi, grandi recipienti (IBC), grandi imballaggi e cisterne si applicano per analogia. L’Aggruppamento armasuisse è autorizzato a verificare gli imballaggi. Esso può, con il consenso di un organismo di valutazione della conformità designato secondo l’articolo 15 dell’ordinanza del 31 ottobre 2012[^181] sui mezzi di contenimento per merci pericolose, autorizzare deroghe alla SDR e all’ADR.
 
 ## Parte 7 Disposizioni concernenti le condizioni di trasporto, carico, scarico e movimentazione
 
@@ -2168,137 +2167,138 @@ Legenda:
 [^44]: Introdotto dal n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
 [^45]: Introdotto dal n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
 [^46]: Nuova espr. giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801). Di detta mod. è tenuto conto in tutto il presente testo.
-[^47]: Introdotta dal n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^48]: RS 512.30
-[^49]: Introdotta dal n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^47]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021, in vigore dal 1° apr. 2022 (RU 2022 12).
+[^48]: Introdotta dal n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^49]: RS 512.30
 [^50]: Introdotta dal n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^51]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^52]: Introdotto dal n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^53]: RS 832.312.15
-[^54]: Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1801).
-[^55]: Nuova espr. giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801). Di detta mod. è tenuto conto in tutto il presente testo.
-[^56]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
-[^57]: Introdotta dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4423).
-[^58]: RS 511.12
-[^59]: Introdotto dal n. I dell’O del 13 feb. 2019 (RU 2019 771). Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
-[^60]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^51]: Introdotta dal n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^52]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^53]: Introdotto dal n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^54]: RS 832.312.15
+[^55]: Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1801).
+[^56]: Nuova espr. giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801). Di detta mod. è tenuto conto in tutto il presente testo.
+[^57]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
+[^58]: Introdotta dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4423).
+[^59]: RS 511.12
+[^60]: Introdotto dal n. I dell’O del 13 feb. 2019 (RU 2019 771). Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
 [^61]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^62]: RS 511.12
-[^63]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
-[^64]: Può essere consultata sul sito www.ekas.admin.ch
-[^65]: Introdotto dal n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^66]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
+[^62]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^63]: RS 511.12
+[^64]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
+[^65]: Può essere consultata sul sito www.ekas.admin.ch
+[^66]: Introdotto dal n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
 [^67]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
-[^68]: Introdotto dal n. I dell’O del 12 nov. 2008 (RU 2008 5653). Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
-[^69]: Nuova espr. giusta l’all. n. II 17 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^70]: Introdotto dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
-[^71]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
-[^72]: RS 741.51
-[^73]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
-[^74]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
+[^68]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
+[^69]: Introdotto dal n. I dell’O del 12 nov. 2008 (RU 2008 5653). Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
+[^70]: Nuova espr. giusta l’all. n. II 17 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^71]: Introdotto dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
+[^72]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
+[^73]: RS 741.51
+[^74]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
 [^75]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
-[^76]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^77]: RS 741.58
-[^78]: RS 741.51
-[^79]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^76]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
+[^77]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^78]: RS 741.58
+[^79]: RS 741.51
 [^80]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
 [^81]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^82]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^83]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^82]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^83]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
 [^84]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^85]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
-[^86]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^87]: RS 511.12
-[^88]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^85]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^86]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
+[^87]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^88]: RS 511.12
 [^89]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^90]: RS 741.41
-[^91]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
-[^92]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^93]: RS 0.741.621
-[^94]: RS 741.621
-[^95]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^96]: RS 741.41
-[^97]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4423).
-[^98]: Introdotto dal n. I dell’O del 12 nov. 2008 (RU 2008 5653). Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^99]: RS 514.31
-[^100]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^101]: Introdotto n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^102]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^103]: Nuovo testo giusta il n. II dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
-[^104]: RS 513.74
-[^105]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^106]: Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1801).
-[^107]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^108]: RS 510.301
-[^109]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^110]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
-[^111]: Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1801).
+[^90]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^91]: RS 741.41
+[^92]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
+[^93]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^94]: RS 0.741.621
+[^95]: RS 741.621
+[^96]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^97]: RS 741.41
+[^98]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4423).
+[^99]: Introdotto dal n. I dell’O del 12 nov. 2008 (RU 2008 5653). Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^100]: RS 514.31
+[^101]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^102]: Introdotto n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^103]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^104]: Nuovo testo giusta il n. II dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
+[^105]: RS 513.74
+[^106]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^107]: Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1801).
+[^108]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^109]: RS 510.301
+[^110]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^111]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
 [^112]: Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1801).
-[^113]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^113]: Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1801).
 [^114]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^115]: Abrogata dal n. I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6015).
-[^116]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^115]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^116]: Abrogata dal n. I dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6015).
 [^117]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
 [^118]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^119]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^119]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
 [^120]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^121]: Introdotto dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
-[^122]: Introdotto dal n. I dell’O del 14 giu. 2013 (RU 2013 1801). Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^123]: Introdotto dal n. I dell’O del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 467).
-[^124]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
-[^125]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^126]: RS 0.741.621
-[^127]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^121]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^122]: Introdotto dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
+[^123]: Introdotto dal n. I dell’O del 14 giu. 2013 (RU 2013 1801). Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^124]: Introdotto dal n. I dell’O del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 467).
+[^125]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
+[^126]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^127]: RS 0.741.621
 [^128]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^129]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^130]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
-[^131]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4423).
+[^129]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^130]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^131]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
 [^132]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4423).
-[^133]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
-[^134]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^135]: Nuovo testo giusta il n. II dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^136]: Introdotto dal n. I dell’O del 12 nov. 2008 (RU 2008 5653). Nuovo testo giusta il n. II dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^137]: RS 741.013
-[^138]: Introdotti dal n. I dell’O del 12 nov. 2008 (RU 2008 5653). Abrogati dal n. II dell’O del 1° lug. 2015, con effetto dal 1° ott. 2016 (RU 2015 2585).
-[^139]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^140]: Abrogato dal n. I dell’O del 13 feb. 2019, con effetto dal 15 mar. 2019 (RU 2019 771).
-[^141]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^133]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4423).
+[^134]: Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
+[^135]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^136]: Nuovo testo giusta il n. II dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^137]: Introdotto dal n. I dell’O del 12 nov. 2008 (RU 2008 5653). Nuovo testo giusta il n. II dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^138]: RS 741.013
+[^139]: Introdotti dal n. I dell’O del 12 nov. 2008 (RU 2008 5653). Abrogati dal n. II dell’O del 1° lug. 2015, con effetto dal 1° ott. 2016 (RU 2015 2585).
+[^140]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^141]: Abrogato dal n. I dell’O del 13 feb. 2019, con effetto dal 15 mar. 2019 (RU 2019 771).
 [^142]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^143]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4423).
-[^144]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
-[^145]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^146]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4423).
-[^147]: Introdotto dal n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^148]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^149]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^150]: Introdotto dal n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^151]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4423).
-[^152]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^143]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^144]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4423).
+[^145]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
+[^146]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^147]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4423).
+[^148]: Introdotto dal n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^149]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^150]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^151]: Introdotto dal n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^152]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4423).
 [^153]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^154]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4423).
-[^155]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^156]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^154]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^155]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4423).
+[^156]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
 [^157]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^158]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
+[^158]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
 [^159]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
-[^160]: Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1801).
-[^161]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^162]: Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1801).
-[^163]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-[^164]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
-[^165]: [RU 1994 2211, 1996 158, 1997 2779 II 29, 1998 1796 art. 1 n. 1]
-[^166]: Le mod. possono essere consultate alla RU 2004 945.
-[^167]: Abrogati dal n. I dell’O del 12 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 5653).
-[^168]: Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
-[^169]: RS 0.741.621
-[^170]: Abrogato dal n. I dell’O del 27 mag. 2015, con effetto dal 1° lug. 2015 (RU 2015 1695).
-[^171]: Introdotto dal n. I dell’O del 27 mag. 2015, in vigore dal 1° lug. 2015 (RU 2015 1695).
-[^172]: RS 0.741.621
-[^173]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4423).
-[^174]: Introdotto dal n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
-[^175]: RS 741.621
-[^176]: RS 0.741.621
-[^177]: RS 814.610
-[^178]: RS 741.21
-[^179]: RS814.501
-[^180]: RS 930.111.4
+[^160]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
+[^161]: Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1801).
+[^162]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^163]: Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1801).
+[^164]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+[^165]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6015).
+[^166]: [RU 1994 2211, 1996 158, 1997 2779 II 29, 1998 1796 art. 1 n. 1]
+[^167]: Le mod. possono essere consultate alla RU 2004 945.
+[^168]: Abrogati dal n. I dell’O del 12 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 5653).
+[^169]: Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
+[^170]: RS 0.741.621
+[^171]: Abrogato dal n. I dell’O del 27 mag. 2015, con effetto dal 1° lug. 2015 (RU 2015 1695).
+[^172]: Introdotto dal n. I dell’O del 27 mag. 2015, in vigore dal 1° lug. 2015 (RU 2015 1695).
+[^173]: RS 0.741.621
+[^174]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4423).
+[^175]: Introdotto dal n. I dell’O del 13 feb. 2019, in vigore dal 15 mar. 2019 (RU 2019 771).
+[^176]: RS 741.621
+[^177]: RS 0.741.621
+[^178]: RS 814.610
+[^179]: RS 741.21
+[^180]: RS814.501
+[^181]: RS 930.111.4
