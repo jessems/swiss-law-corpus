@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2022-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20220315/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20220315-fr-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20220401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur les marchandises bénéficiant d’allégements douanie
 
 (Ordonnance sur les allégements douaniers, OADou)
 
-du 4 avril 2007 (Etat le 15 mars 2022)
+du 4 avril 2007 (Etat le 1<sup>er</sup> avril 2022)
 
 Le Département fédéral des finances (DFF),
 
@@ -374,7 +374,7 @@ Annexe 1
 | 1003. 90 49 | Orge | pour la fabrication d’extraits de malt pour denrées alimentaires | 1.85 |
 | 1004. 10 00 | *Avena Strigosa* Schreb. | pour l’enrichissement par engrais verts | —.10 |
 | 1005. 90 29 | Grains de maïs | pour la fabrication de pop-corn pour l’alimentation humaine | —.50 |
-| 1007. 90 29 | Sorgho à grains | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 4.–– |
+| 1007. 90 29 | Sorgho à grains | pour la fabrication de denrées alimentaires avec résidus pour <br>l’affouragement | exempt |
 | 1008. 10 29 | Sarrasin | pour la fabrication de denrées alimentaires sans résidus pour l’affouragement | —.60 |
 | 1008. 10 29 | Sarrasin | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 2.–– |
 | 1008. 29 29 | Millet | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
@@ -410,7 +410,7 @@ Annexe 1
 | 1104. 29 18 | Autres grains travaillés de froment (blé), de seigle, de méteil ou de triticale, mondés ou perlés | pour usages techniques | 40.— |
 | 1104. 29 22 | Autres grains travaillés de millet | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | ––.85 |
 | 1104. 29 22 | Autres grains travaillés de millet | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
-| 1104. 29 32 | Autres grains travaillés d’orge | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 3.–– |
+| 1104. 29 32 | Autres grains travaillés d’orge | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 2.40 |
 | 1104. 29 32 | Autres grains travaillés d’orge | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 29 99 | Autres grains travaillés d’autres céréales | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 30 89 | Germes de froment (blé) | pour dégraissage partiel pour l’alimentation humaine | 28.80 |
