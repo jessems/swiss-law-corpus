@@ -1,19 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "746.1"
-title: "Verordnung des Regierungsrates zur eidgenössischen Rohrleitungsgesetzgebung"
+title: "Verordnung zur eidgenössischen Rohrleitungsgesetzgebung"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/746.1/versions/2230/show_as_json"
+version: "2022-04-02"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/746.1/versions/2517/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18354"
 format: "lexwork"
 ---
 
 746.1
 
-Verordnung des Regierungsrates zur eidgenössischen Rohrleitungsgesetzgebung
+Verordnung zur eidgenössischen Rohrleitungsgesetzgebung \*
 
-vom 08.03.2011 (Stand 01.04.2011)
+(RLV)
+
+vom 08.03.2011 (Stand 02.04.2022)
 
 # 1. Allgemeine Bestimmungen
 
@@ -21,9 +23,9 @@ vom 08.03.2011 (Stand 01.04.2011)
 
 <sup>1</sup> Der Regierungsrat ist zuständig für besondere Regelungen nach § 10 dieser Verordnung.
 
-<sup>2</sup> Das Departement für Bau und Umwelt vertritt bei Rohrleitungsanlagen, die dem Bundesrecht unterstehen, die kantonalen Interessen gegenüber den Bundesbehörden. Es ist zuständig für die Erteilung der Bewilligung für Bau und Betrieb von Rohrleitungsanlagen gemäss Art. 42 Abs. 1 des Bundesgesetzes über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe[^1].
+<sup>2</sup> Das Departement für Bau und Umwelt vertritt bei Rohrleitungsanlagen, die dem Bundesrecht unterstehen, die kantonalen Interessen gegenüber den Bundesbehörden. Es ist zuständig für die Erteilung der Bewilligung für Bau und Betrieb von Rohrleitungsanlagen gemäss Art. 42 Abs. 1 des Bundesgesetzes über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe[^1]. \*
 
-<sup>3</sup> Im Übrigen wird der Vollzug dem Amt für Umwelt übertragen.
+<sup>3</sup> Im Übrigen wird der Vollzug dem Amt für Umwelt übertragen. Es bezeichnet die gemäss Art. 4 Abs. 3 der Rohrleitungssicherheitsverordnung (RLSV)[^2] zuständige Behörde. \*
 
 ###### § 2 Beizug Dritter
 
@@ -37,9 +39,9 @@ vom 08.03.2011 (Stand 01.04.2011)
 
 ###### § 4 Gesuch
 
-<sup>1</sup> Das Gesuch um Bewilligung für Bau und Betrieb hat sinngemäss die Angaben nach Art. 6 der Rohrleitungsverordnung[^2] zu enthalten.
+<sup>1</sup> Das Gesuch um Bewilligung für Bau und Betrieb hat sinngemäss die Angaben nach Art. 8 der Rohrleitungsverordnung (RLV)[^3] zu enthalten. \*
 
-<sup>2</sup> Dem Gesuch sind die in Art. 8 der Rohrleitungsverordnung aufgeführten Unterlagen beizulegen. Das Amt setzt deren Anzahl fest.
+<sup>2</sup> Dem Gesuch sind insbesondere die in Art. 9 bis Art. 11 RLV aufgeführten Unterlagen beizulegen. Das Amt setzt deren Anzahl fest. \*
 
 ###### § 5 Vernehmlassung
 
@@ -57,18 +59,18 @@ vom 08.03.2011 (Stand 01.04.2011)
 
 <sup>2</sup> Das Amt kann vom Vernehmlassungsverfahren nach § 5 und von der öffentlichen Auflage und Bekanntmachung nach § 6 absehen:
 
-- 1. bei örtlich begrenzten Vorhaben mit wenigen, eindeutig bestimmbaren Betroffenen;
-- 2. bei Ersatz, Änderung oder Umnutzung von Rohrleitungsanlagen, sofern sich das äussere Erscheinungsbild nicht wesentlich verändert, keine schutzwürdigen Interessen Dritter berührt sind und nur unerhebliche Auswirkungen auf Raum und Umwelt entstehen.
+- 1. bei örtlich begrenzten Vorhaben mit wenigen, eindeutig bestimmbaren Betroffenen
+- 2. bei Ersatz, Änderung oder Umnutzung von Rohrleitungsanlagen, sofern sich das äussere Erscheinungsbild nicht wesentlich verändert, keine schutzwürdigen Interessen Dritter berührt sind und nur unerhebliche Auswirkungen auf Raum und Umwelt entstehen
 
 <sup>3</sup> Das Amt unterbreitet das Gesuch den Betroffenen, soweit sie nicht vorher schriftlich ihre Einwilligung gegeben haben. Wer ein schutzwürdiges Interesse hat, kann innert 20 Tagen ab der Eröffnung des Gesuches schriftlich und begründet Einsprache beim Amt erheben.
 
-###### § 8 Bewilligungsdauer
+###### § 8 Bewilligung \*
 
-<sup>1</sup> Bei der Festsetzung der Bewilligungsdauer sind die Investitionskosten angemessen zu berücksichtigen. Die Bewilligung kann erneuert werden.
+<sup>1</sup> Die Bewilligung ist unbefristet gültig. \*
 
 <sup>2</sup> Die Übertragung der Bewilligung für Bau und Betrieb auf Dritte bedarf zu ihrer Gültigkeit der Zustimmung der Bewilligungsbehörde.
 
-<sup>3</sup> Art. 32a und Art. 32b des Bundesgesetzes[^3] finden sinngemäss Anwendung.
+<sup>3</sup> … \*
 
 ###### § 9 Koordination
 
@@ -92,17 +94,19 @@ vom 08.03.2011 (Stand 01.04.2011)
 
 ###### § 12 Betriebsaufsicht
 
-<sup>1</sup> Die Betriebsaufsicht richtet sich sinngemäss nach Art. 24 und Art. 25 der Rohrleitungsverordnung[^4].
+<sup>1</sup> Die Betriebsaufsicht richtet sich sinngemäss nach Art. 28 und Art. 29 RLV. \*
 
-# 4. Übergangs- und Schlussbestimmungen
+###### § 12a \* Betriebssicherheit
 
-###### § 13 Aufhebung bisherigen Rechtes
+<sup>1</sup> Die Rohrleitungsanlagen sind in betriebsbereitem und betriebssicherem Zustand zu erhalten.
 
-<sup>1</sup> Die Verordnung des Regierungsrates zum eidgenössischen Rohrleitungsgesetz vom 28. April 1981 wird aufgehoben.
+<sup>2</sup> Wird eine Rohrleitungsanlage undicht, so hat die Unternehmung unverzüglich alle geeigneten Massnahmen zu treffen, um das Entstehen oder die Ausbreitung eines Schadens zu verhindern und entstandene Schäden oder Gefahren unverzüglich zu beheben.
 
-###### § 14 Inkrafttreten
+<sup>3</sup> Für Gasleitungen, die für einen maximalen Betriebsdruck bis 5 bar erstellt werden, gelten nur Art. 2 und Art. 3 Abs. 1 und Abs. 2 sowie Anhang 1 RLSV.
 
-<sup>1</sup> Diese Verordnung tritt auf den 1. April 2011 in Kraft.
+# 4. … \*
+
+###### § 13–14 \* …
 
 10/2011
 
@@ -111,8 +115,20 @@ vom 08.03.2011 (Stand 01.04.2011)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 08.03.2011 | 01.04.2011 | Erstfassung | 10/2011 |
+| Erlasstitel | 29.03.2022 | 02.04.2022 | geändert | 13/2022 |
+| § 1 Abs. 2 | 29.03.2022 | 02.04.2022 | geändert | 13/2022 |
+| § 1 Abs. 3 | 29.03.2022 | 02.04.2022 | geändert | 13/2022 |
+| § 4 Abs. 1 | 29.03.2022 | 02.04.2022 | geändert | 13/2022 |
+| § 4 Abs. 2 | 29.03.2022 | 02.04.2022 | geändert | 13/2022 |
+| § 8 | 29.03.2022 | 02.04.2022 | Titel geändert | 13/2022 |
+| § 8 Abs. 1 | 29.03.2022 | 02.04.2022 | geändert | 13/2022 |
+| § 8 Abs. 3 | 29.03.2022 | 02.04.2022 | aufgehoben | 13/2022 |
+| § 12 Abs. 1 | 29.03.2022 | 02.04.2022 | geändert | 13/2022 |
+| § 12a | 29.03.2022 | 02.04.2022 | eingefügt | 13/2022 |
+| Titel 4. | 29.03.2022 | 02.04.2022 | aufgehoben | 13/2022 |
+| § 13 | 29.03.2022 | 02.04.2022 | aufgehoben | 13/2022 |
+| § 14 | 29.03.2022 | 02.04.2022 | aufgehoben | 13/2022 |
 
 [^1]: SR 746.1
-[^2]: SR 746.11
-[^3]: SR 746.1
-[^4]: SR 746.11
+[^2]: SR 746.12
+[^3]: SR 746.11
