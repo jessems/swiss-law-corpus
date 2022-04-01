@@ -1,29 +1,31 @@
 ---
 jurisdiction: "ZG"
 number: "153.741"
-title: "Verfügung über die Delegation von Zuständigkeiten der Baudirektion in den nachfolgend definierten Bereichen: Natur und Heimatschutz an das Amt für Raum und Verkehr; Baurecht an das Amt für Raum und Verkehr bzw. an alle Ämter der Baudirektion; Wasserrecht, Gewässerschutz, Kehrichtbeseitigung, Schutz des ökologischen Gleichgewichts an das Amt für Umwelt; Bewilligungen zur Personenbeförderung und zur Abgabe von Stellungnahmen zu Konzessionsgesuchen des Bundesamts für Verkehr an das Amt für Raum und Verkehr"
+title: "Verfügung über die Delegation von Zuständigkeiten der Baudirektion in den nachfolgend definierten Bereichen: Natur- und Heimatschutz an das Amt für Raum und Verkehr; Baurecht an das Amt für Raum und Verkehr bzw. an alle Ämter der Baudirektion; Wasserrecht, Gewässerschutz, Kehrichtbeseitigung, Schutz des ökologischen Gleichgewichts, Energiebeiträge an das Amt für Umwelt; Bewilligungen zur Personenbeförderung und zur Abgabe von Stellungnahmen zu Konzessionsgesuchen des Bundesamts für Verkehr an das Amt für Raum und Verkehr"
 lang: "de"
-version: "2019-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.741/versions/1852/show_as_json"
+version: "2022-04-02"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.741/versions/2326/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20099"
 format: "lexwork"
 ---
 
 153.741
 
-Verfügung über die Delegation von Zuständigkeiten der Baudirektion in den nachfolgend definierten Bereichen: Natur- und Heimatschutz an das Amt für Raum und Verkehr; Baurecht an das Amt für Raum und Verkehr bzw. an alle Ämter der Baudirektion; Wasserrecht, Gewässerschutz, Kehrichtbeseitigung, Schutz des ökologischen Gleichgewichts an das Amt für Umwelt; Bewilligungen zur Personenbeförderung und zur Abgabe von Stellungnahmen zu Konzessionsgesuchen des Bundesamts für Verkehr an das Amt für Raum und Verkehr \*
+Verfügung über die Delegation von Zuständigkeiten der Baudirektion in den nachfolgend definierten Bereichen: Natur- und Heimatschutz an das Amt für Raum und Verkehr; Baurecht an das Amt für Raum und Verkehr bzw. an alle Ämter der Baudirektion; Wasserrecht, Gewässerschutz, Kehrichtbeseitigung, Schutz des ökologischen Gleichgewichts, Energiebeiträge an das Amt für Umwelt; Bewilligungen zur Personenbeförderung und zur Abgabe von Stellungnahmen zu Konzessionsgesuchen des Bundesamts für Verkehr an das Amt für Raum und Verkehr \*
 
-Vom 12. Mai 2003 (Stand 1. Januar 2019)
+(Delegationsverfügung der Baudirektion)
+
+Vom 12. Mai 2003 (Stand 2. April 2022)
 
 Die Baudirektion des Kantons Zug,
 
-gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 1998 (Organisationsgesetz, OG)[^1];
+gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 1998 (Organisationsgesetz, OG)[^1], \*
 
 verfügt:
 
 ###### Ziff. 1
 
-<sup>1</sup> Folgende der Baudirektion (§ 3 Abs. 1 Ziff. 4 OG; §§ 5 Abs. 2 Bst. d und 14 des Planungs- und Baugesetzes vom 26. November 1998, PBG[^2]; §§ 3 Abs. 3 Bst. a, 14 und 16 des Gesetzes über den Natur- und Landschaftsschutz vom 1. Juli 1993, GNL[^3]; Verordnung zur Erhaltung und Förderung der Hecken und Feldgehölze vom 24. März 1992[^4]) zustehenden Befugnisse werden dem Amt für Raum und Verkehr übertragen: \*
+<sup>1</sup> Folgende der Baudirektion (§§ 5 Abs. 2 Bst. d und 14 des Planungs- und Baugesetzes vom 26. November 1998, PBG[^2]; §§ 3 Abs. 3 Bst. a, 14 und 16 des Gesetzes über den Natur- und Landschaftsschutz vom 1. Juli 1993, GNL[^3]; Verordnung zur Erhaltung und Förderung der Hecken und Feldgehölze vom 24. März 1992[^4]) zustehenden Befugnisse werden dem Amt für Raum und Verkehr übertragen: \*
 
 - a) Abschluss von Verträgen und Erlass von Verfügungen gemäss § 14 GNL;
 - b) Entscheide über Gesuche zur ausnahmsweisen Entfernung von Ufervegetation, Hecken, Feldgehölzen, markanten Bäumen und Baumgruppen in Seeuferschutzzonen;
@@ -31,7 +33,7 @@ verfügt:
 
 ###### Ziff. 2
 
-<sup>1</sup> Folgende der Baudirektion (§ 3 Abs. 1 Ziff. 4 OG; § 5 Abs. 2 Bst. a und d PBG) zustehenden Befugnisse werden dem Amt für Raum und Verkehr übertragen: \*
+<sup>1</sup> Folgende der Baudirektion (§ 5 Abs. 2 Bst. a und d PBG) zustehenden Befugnisse werden dem Amt für Raum und Verkehr übertragen: \*
 
 - a) \* Fortschreibung (Nachführung) des kantonalen Richtplanes gemäss Art. 11 Abs. 3 der Raumplanungsverordnung vom 28. Juni 2000 (RPV)[^5];
 - b) \* Entscheide des Kantons gemäss § 10 PBG;
@@ -50,11 +52,11 @@ verfügt:
 
 ###### Ziff. 4
 
-<sup>1</sup> Die der Baudirektion (§ 3 Abs. 1 Ziff. 4 OG) gemäss § 3 Abs. 2 der Verordnung zum Gesetz über Strassen und Wege vom 18. Februar 1997 (V GSW)[^7] übertragene Kompetenz zur Erteilung von Konzessionen für Sondernutzungen an kantonalen Strassen und Wegen wird dem Tiefbauamt übertragen. \*
+<sup>1</sup> Die der Baudirektion gemäss § 3 Abs. 2 der Verordnung zum Gesetz über Strassen und Wege vom 18. Februar 1997 (V GSW)[^7] übertragene Kompetenz zur Erteilung von Konzessionen für Sondernutzungen an kantonalen Strassen und Wegen wird dem Tiefbauamt übertragen. \*
 
 ###### Ziff. 5
 
-<sup>1</sup> Folgende der Baudirektion (§ 3 Abs. 1 Ziff. 4 OG; § 3 Abs. 1 des Gesetzes über die Gewässer vom 25. November 1999, GewG[^8]) zustehenden Befugnisse werden dem Amt für Raum und Verkehr übertragen: \*
+<sup>1</sup> Folgende der Baudirektion (§ 3 Abs. 1 des Gesetzes über die Gewässer vom 25. November 1999, GewG[^8]) zustehenden Befugnisse werden dem Amt für Raum und Verkehr übertragen: \*
 
 - a) \* Ausnahmen zur Eindeckung und Eindolung von Fliessgewässern gemäss Art. 38 Abs. 2 Bundesgesetz über den Schutz der Gewässer vom 24. Januar 1991 (Gewässerschutzgesetz, GSchG)[^9].
 - b) \* …
@@ -63,15 +65,19 @@ verfügt:
 
 ###### Ziff. 6a \*
 
-<sup>1</sup> Folgende der Baudirektion (§ 3 Abs. 1 Ziff. 4 OG; § 2 Abs. 1 Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 29. Januar 1998, EG USG[^10]) zustehenden Befugnisse werden dem Amt für Umwelt übertragen: \*
+<sup>1</sup> Folgende der Baudirektion (§ 2 Abs. 1 Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 29. Januar 1998, EG USG[^10]; § 7 Abs. 1 Ziff. 6 Delegationsverordnung vom 28. November 2017, DelV[^11]) zustehenden Befugnisse werden dem Amt für Umwelt übertragen: \*
 
-- a) Bewilligung zur Veräusserung oder Teilung eines im Kataster der belasteten Standorte (KbS) eingetragenen Grundstücks gemäss Art. 32d<sup>bis</sup> Abs. 3 Bundesgesetz über den Umweltschutz vom 7. Oktober 1983 (USG)[^11].
+- a) \* Verfügung betreffend Untersuchung, Überwachung und Sanierung belasteter Standorte gemäss Art. 32c Abs. 3 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 (USG)[^12];
+- b) \* Verfügung betreffend Rückerstattung von Kosten für die notwendigen Untersuchungsmassnahmen gemäss Art. 32d Abs. 5 USG;
+- c) \* Verfügung betreffend Sicherstellung der Kostendeckung nach Art. 32d<sup>bis</sup> Abs. 1 und 2 USG;
+- d) \* Bewilligung zur Veräusserung oder Teilung eines im Kataster der belasteten Standorte (KbS) eingetragenen Grundstücks gemäss Art. 32d<sup>bis</sup> Abs. 3 USG;
+- e) \* Verfügung betreffend Auszahlung von Förderbeiträgen im Rahmen des Gebäudeprogramms bis zu 1500 Franken.
 
 ###### Ziff. 6b \*
 
-<sup>1</sup> Folgende der Baudirektion (§ 3 Abs. 1 Ziff. 4 OG; § 4 Abs. 3 Bst. h und i des Gesetzes über den öffentlichen Verkehr vom 22. Februar 2007[^12]; § 1 der Einführungsverordnung zur Verordnung des Bundes über die Personenbeförderung vom 17. August 1999[^13]) zustehenden Befugnisse werden dem Amt für Raum und Verkehr übertragen:
+<sup>1</sup> Folgende der Baudirektion (§ 4 Abs. 3 Bst. h und i des Gesetzes über den öffentlichen Verkehr vom 22. Februar 2007[^13]; § 1 der Einführungsverordnung zur Verordnung des Bundes über die Personenbeförderung vom 17. August 1999[^14]) zustehenden Befugnisse werden dem Amt für Raum und Verkehr übertragen: \*
 
-- a) Erteilung und Führung der Verzeichnisse der kantonalen Bewilligungen für Personentransporte gemäss Art. 7, Art. 30 ff. und Art. 80 der Verordnung des Bundes über die Personenbeförderung vom 4. November 2009 (VPB)[^14];
+- a) Erteilung und Führung der Verzeichnisse der kantonalen Bewilligungen für Personentransporte gemäss Art. 7, Art. 30 ff. und Art. 80 der Verordnung des Bundes über die Personenbeförderung vom 4. November 2009 (VPB)[^15];
 - b) Abgabe der kantonalen Stellungnahme zu den vom Bundesamt für Verkehr den Kantonen unterbreiteten Konzessionsgesuchen.
 
 ###### Ziff. 7
@@ -122,6 +128,19 @@ GS 27, 751
 | 22.11.2018 | 01.01.2019 | Ziff. 5 Abs. 1, a) | geändert | GS 2018/041 |
 | 22.11.2018 | 01.01.2019 | Ziff. 6a Abs. 1 | geändert | GS 2018/041 |
 | 22.11.2018 | 01.01.2019 | Ziff. 6b | eingefügt | GS 2018/041 |
+| 29.03.2022 | 02.04.2022 | Erlasstitel | geändert | GS 2022/017 |
+| 29.03.2022 | 02.04.2022 | Ingress | geändert | GS 2022/017 |
+| 29.03.2022 | 02.04.2022 | Ziff. 1 Abs. 1 | geändert | GS 2022/017 |
+| 29.03.2022 | 02.04.2022 | Ziff. 2 Abs. 1 | geändert | GS 2022/017 |
+| 29.03.2022 | 02.04.2022 | Ziff. 4 Abs. 1 | geändert | GS 2022/017 |
+| 29.03.2022 | 02.04.2022 | Ziff. 5 Abs. 1 | geändert | GS 2022/017 |
+| 29.03.2022 | 02.04.2022 | Ziff. 6a Abs. 1 | geändert | GS 2022/017 |
+| 29.03.2022 | 02.04.2022 | Ziff. 6a Abs. 1, a) | geändert | GS 2022/017 |
+| 29.03.2022 | 02.04.2022 | Ziff. 6a Abs. 1, b) | eingefügt | GS 2022/017 |
+| 29.03.2022 | 02.04.2022 | Ziff. 6a Abs. 1, c) | eingefügt | GS 2022/017 |
+| 29.03.2022 | 02.04.2022 | Ziff. 6a Abs. 1, d) | eingefügt | GS 2022/017 |
+| 29.03.2022 | 02.04.2022 | Ziff. 6a Abs. 1, e) | eingefügt | GS 2022/017 |
+| 29.03.2022 | 02.04.2022 | Ziff. 6b Abs. 1 | geändert | GS 2022/017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -130,10 +149,14 @@ GS 27, 751
 | Erlass | 12.05.2003 | 01.06.2003 | Erstfassung | GS 27, 751 |
 | Erlasstitel | 03.03.2017 | 01.03.2017 | geändert | GS 2017/012 |
 | Erlasstitel | 22.11.2018 | 01.01.2019 | geändert | GS 2018/041 |
+| Erlasstitel | 29.03.2022 | 02.04.2022 | geändert | GS 2022/017 |
+| Ingress | 29.03.2022 | 02.04.2022 | geändert | GS 2022/017 |
 | Ziff. 1 Abs. 1 | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
 | Ziff. 1 Abs. 1 | 22.11.2018 | 01.01.2019 | geändert | GS 2018/041 |
+| Ziff. 1 Abs. 1 | 29.03.2022 | 02.04.2022 | geändert | GS 2022/017 |
 | Ziff. 2 Abs. 1 | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
 | Ziff. 2 Abs. 1 | 22.11.2018 | 01.01.2019 | geändert | GS 2018/041 |
+| Ziff. 2 Abs. 1 | 29.03.2022 | 02.04.2022 | geändert | GS 2022/017 |
 | Ziff. 2 Abs. 1, a) | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
 | Ziff. 2 Abs. 1, b) | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
 | Ziff. 2 Abs. 1, c) | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
@@ -149,8 +172,10 @@ GS 27, 751
 | Ziff. 3 Abs. 2 | 03.03.2017 | 01.03.2017 | geändert | GS 2017/012 |
 | Ziff. 4 Abs. 1 | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
 | Ziff. 4 Abs. 1 | 22.11.2018 | 01.01.2019 | geändert | GS 2018/041 |
+| Ziff. 4 Abs. 1 | 29.03.2022 | 02.04.2022 | geändert | GS 2022/017 |
 | Ziff. 5 Abs. 1 | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
 | Ziff. 5 Abs. 1 | 22.11.2018 | 01.01.2019 | geändert | GS 2018/041 |
+| Ziff. 5 Abs. 1 | 29.03.2022 | 02.04.2022 | geändert | GS 2022/017 |
 | Ziff. 5 Abs. 1, a) | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
 | Ziff. 5 Abs. 1, a) | 17.12.2014 | 01.01.2015 | geändert | GS 2014/071 |
 | Ziff. 5 Abs. 1, a) | 22.11.2018 | 01.01.2019 | geändert | GS 2018/041 |
@@ -160,7 +185,14 @@ GS 27, 751
 | Ziff. 6 Abs. 1, c) | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
 | Ziff. 6a | 17.12.2014 | 01.01.2015 | eingefügt | GS 2014/071 |
 | Ziff. 6a Abs. 1 | 22.11.2018 | 01.01.2019 | geändert | GS 2018/041 |
+| Ziff. 6a Abs. 1 | 29.03.2022 | 02.04.2022 | geändert | GS 2022/017 |
+| Ziff. 6a Abs. 1, a) | 29.03.2022 | 02.04.2022 | geändert | GS 2022/017 |
+| Ziff. 6a Abs. 1, b) | 29.03.2022 | 02.04.2022 | eingefügt | GS 2022/017 |
+| Ziff. 6a Abs. 1, c) | 29.03.2022 | 02.04.2022 | eingefügt | GS 2022/017 |
+| Ziff. 6a Abs. 1, d) | 29.03.2022 | 02.04.2022 | eingefügt | GS 2022/017 |
+| Ziff. 6a Abs. 1, e) | 29.03.2022 | 02.04.2022 | eingefügt | GS 2022/017 |
 | Ziff. 6b | 22.11.2018 | 01.01.2019 | eingefügt | GS 2018/041 |
+| Ziff. 6b Abs. 1 | 29.03.2022 | 02.04.2022 | geändert | GS 2022/017 |
 
 [^1]: BGS 153.1
 [^2]: BGS 721.11
@@ -172,7 +204,8 @@ GS 27, 751
 [^8]: BGS 731.1
 [^9]: SR 814.20
 [^10]: BGS 811.1
-[^11]: SR 814.01
-[^12]: BGS 751.31
-[^13]: BGS 751.312
-[^14]: SR 745.11
+[^11]: BGS 153.3
+[^12]: SR 814.01
+[^13]: BGS 751.31
+[^14]: BGS 751.312
+[^15]: SR 745.11
