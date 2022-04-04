@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "911.2"
 title: "Vorläufige Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2022-01-25"
-source: "https://ar.clex.ch/api/de/texts_of_law/911.2/versions/1434/show_as_json"
+version: "2022-04-05"
+source: "https://ar.clex.ch/api/de/texts_of_law/911.2/versions/1435/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33312"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vorläufige Verordnung<br>über Härtefallmassnahmen für Unternehmen im Zusamme
 
 (kantonale Covid-19-Härtefallverordnung)
 
-vom 19.01.2021 (Stand 25.01.2022)
+vom 19.01.2021 (Stand 05.04.2022)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -97,7 +97,7 @@ verordnet:
 
 ###### Art. 10 Gesuchsverfahren
 
-<sup>1</sup> Härtefallmassnahmen werden auf Gesuch hin gewährt. Gesuche können ab 1. Februar 2021 bis zum 31. März 2022 ausschliesslich elektronisch mittels des bereitgestellten Formulars beim Kanton eingereicht werden. \*
+<sup>1</sup> Härtefallmassnahmen werden auf Gesuch hin gewährt. Gesuche können ab 1. Februar 2021 bis zum 30. Juni 2022 ausschliesslich elektronisch mittels des bereitgestellten Formulars beim Kanton eingereicht werden. \*
 
 <sup>2</sup> Das Unternehmen hat in geeigneter Form zu bestätigen, dass alle Angaben im eingereichten Formular vollständig und wahr sind.
 
@@ -182,6 +182,7 @@ Lf. Nr. / Abl. 1420 / 22.01.2021
 | 06.07.2021 | 06.07.2021 | Art. 16 Abs. 1 | geändert | 1434 / 09.07.2021 |
 | 25.01.2022 | 25.01.2022 | Art. 10 Abs. 1 | geändert | 1452 / 28.01.2022 |
 | 25.01.2022 | 25.01.2022 | Art. 17 | eingefügt | 1452 / 28.01.2022 |
+| 05.04.2022 | 05.04.2022 | Art. 10 Abs. 1 | geändert | 1463 / 08.04.2022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -202,6 +203,7 @@ Lf. Nr. / Abl. 1420 / 22.01.2021
 | Art. 10 Abs. 1 | 16.03.2021 | 16.03.2021 | geändert | 1426 / 19.03.2021 |
 | Art. 10 Abs. 1 | 06.07.2021 | 06.07.2021 | geändert | 1434 / 09.07.2021 |
 | Art. 10 Abs. 1 | 25.01.2022 | 25.01.2022 | geändert | 1452 / 28.01.2022 |
+| Art. 10 Abs. 1 | 05.04.2022 | 05.04.2022 | geändert | 1463 / 08.04.2022 |
 | Art. 16 | 16.03.2021 | 16.03.2021 | eingefügt | 1426 / 19.03.2021 |
 | Art. 16 | 06.07.2021 | 06.07.2021 | Titel geändert | 1434 / 09.07.2021 |
 | Art. 16 Abs. 1 | 06.07.2021 | 06.07.2021 | geändert | 1434 / 09.07.2021 |
