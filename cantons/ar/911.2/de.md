@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "911.2"
 title: "Vorläufige Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2022-01-25"
-source: "https://www.lexfind.ch/tolv/213519/de"
+version: "2022-04-05"
+source: "https://www.lexfind.ch/tolv/215193/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33312"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Vorläufige Verordnung
 über Härtefallmassnahmen für Unternehmen
 im Zusammenhang mit der Covid-19Epidemie
 (kantonale Covid-19-Härtefallverordnung)
-vom 19. Januar 2021 (Stand 25. Januar 2022)
+vom 19. Januar 2021 (Stand 5. April 2022)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 87 Abs. 4 und Art. 43 Abs. 3 der Verfassung des Kantons
@@ -206,7 +206,7 @@ Gesuchsverfahren
 1
 
 Härtefallmassnahmen werden auf Gesuch hin gewährt. Gesuche können
-ab 1. Februar 2021 bis zum 31. März 2022 ausschliesslich elektronisch mittels des bereitgestellten Formulars beim Kanton eingereicht werden. *
+ab 1. Februar 2021 bis zum 30. Juni 2022 ausschliesslich elektronisch mittels des bereitgestellten Formulars beim Kanton eingereicht werden. *
 2
 
 Das Unternehmen hat in geeigneter Form zu bestätigen, dass alle Angaben im eingereichten Formular vollständig und wahr sind.
@@ -367,6 +367,7 @@ Beschluss
 06.07.2021
 25.01.2022
 25.01.2022
+05.04.2022
 
 Inkrafttreten
 16.03.2021
@@ -387,6 +388,7 @@ Inkrafttreten
 06.07.2021
 25.01.2022
 25.01.2022
+05.04.2022
 
 Element
 Art. 6 Abs. 2
@@ -407,6 +409,7 @@ Art. 16
 Art. 16 Abs. 1
 Art. 10 Abs. 1
 Art. 17
+Art. 10 Abs. 1
 
 Änderung
 geändert
@@ -427,6 +430,7 @@ Titel geändert
 geändert
 geändert
 eingefügt
+geändert
 
 Lf. Nr. / Abl.
 1426 / 19.03.2021
@@ -447,6 +451,7 @@ Lf. Nr. / Abl.
 1434 / 09.07.2021
 1452 / 28.01.2022
 1452 / 28.01.2022
+1463 / 08.04.2022
 
 7
 
@@ -467,6 +472,7 @@ Art. 5 Abs. 1
 Art. 6
 Art. 6 Abs. 2
 Art. 9 Abs. 1
+Art. 10 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 1
@@ -492,6 +498,7 @@ Beschluss
 16.03.2021
 06.07.2021
 25.01.2022
+05.04.2022
 16.03.2021
 06.07.2021
 06.07.2021
@@ -512,6 +519,7 @@ Inkrafttreten
 16.03.2021
 06.07.2021
 25.01.2022
+05.04.2022
 16.03.2021
 06.07.2021
 06.07.2021
@@ -529,6 +537,7 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -552,6 +561,7 @@ Lf. Nr. / Abl.
 1426 / 19.03.2021
 1434 / 09.07.2021
 1452 / 28.01.2022
+1463 / 08.04.2022
 1426 / 19.03.2021
 1434 / 09.07.2021
 1434 / 09.07.2021
