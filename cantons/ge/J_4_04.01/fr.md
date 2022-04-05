@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213666/fr"
+version: "2022-04-06"
+source: "https://www.lexfind.ch/tolv/218714/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide soci
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2022
+Dernières modifications au 6 avril 2022
 
 Règlement d'exécution de la loi
 sur l'insertion et l'aide sociale
@@ -105,8 +105,6 @@ loyer pris en compte sera ramené aux montants maximaux admis.
 4 L’allocation de logement est déduite du loyer réel, et non des montants maximaux admis.
 5 Le paiement du loyer fait l'objet d'un contrôle mensuel systématique. Sans preuve du paiement, les loyers
 suivants ne sont plus pris en compte.(28)
-Art. 4(22)
-
 Prime d’assurance-maladie obligatoire des soins
 Prime cantonale de référence
 1 Le calcul de la prime cantonale de référence au sens de l'article 21A, alinéa 1, de la loi se fonde sur les critères
@@ -141,6 +139,8 @@ LAMal à titre d'avance. Ce montant est remboursé par le bénéficiaire au serv
 L'Hospice général est chargé de son encaissement, pour le compte du service de l'assurance-maladie. Lorsque
 le bénéficiaire refuse de rembourser le montant de cette avance, le complément d'aide sociale n'est pas octroyé
 et il est mis fin à l'avance.
+Art. 4(22)
+
 Source SILGENEVE PUBLIC, 2
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
@@ -148,8 +148,8 @@ Art. 4A(7) Pensions alimentaires et contributions d'entretien
 1 En application de l'article 22, alinéa 3, de la loi, les pensions alimentaires ainsi que les contributions d'entretien
 fixées par le juge ou une autorité compétente sont prises en compte contre remise des justificatifs de versement
 et à concurrence des montants fixés par la loi sur l'avance et le recouvrement des pensions alimentaires, du 22
-avril 1977, et son règlement d'application, du 2 juin 1986, pour autant qu'elles aient été régulièrement versées
-par le débiteur avant l'ouverture de son droit à l'aide sociale.
+avril 1977, et son règlement d'application, du 30 mars 2022, pour autant qu'elles aient été régulièrement versées
+par le débiteur avant l'ouverture de son droit à l'aide sociale.(32)
 2 Ne sont pas pris en compte les montants versés en remboursement d'arriérés de pensions alimentaires et de
 contributions d'entretien, que celles-ci fassent ou non l'objet de poursuites.
 3 Le paiement des pensions alimentaires et des contributions d'entretien fait l'objet d'un contrôle systématique.
@@ -186,7 +186,7 @@ c) régimes sans gluten;
 d) régimes riches en fibres.(28)
 3 Les régimes tels que ceux liés au diabète, aux maladies cardiovasculaires et à l'obésité, qui nécessitent une
 alimentation particulière basée sur des aliments courants, n'entraînent pas de surcoût alimentaire et ne sont
-pas pris en compte pour l'octroi d'une allocation pour frais de régime.(28)
+pas pris en compte pour l'octroi d'une allocation pour frais de régime. (28)
 Aide ménagère et familiale
 4 Une participation aux frais d'aide ménagère et familiale pour 4 heures par semaine au maximum, à
 concurrence de 4 800 francs par année civile, est accordée en cas de besoin attesté par certificat médical et
@@ -349,7 +349,7 @@ l’organisme chargé du parascolaire, si les deux parents sont dans l’incapac
 professionnelles ou sociales, de s’occuper de l’enfant;(28)
 f) les frais effectifs de répétitoires, subventionnés par l'association de répétitoires AJETA, à raison de 2
 heures par semaine au maximum;(1)
-g) 250 francs au maximum pour des activités en lien avec le développement et la socialisation de l'enfant.(1)
+g) 250 francs au maximum pour des activités en lien avec le développement et la socialisation de l'enfant. (1)
 Frais exceptionnels liés à une activité
 13 Les frais ponctuels, liés à une activité rémunérée, dont le montant constitue une entrave au maintien de
 l'emploi, peuvent être pris en charge, à titre exceptionnel, à concurrence du montant effectif, sur présentation
@@ -402,7 +402,7 @@ b) le loyer correspond au montant du loyer réel, à concurrence du montant maxi
 présent règlement pour le nombre de personnes de la communauté, multiplié par le nombre de personnes
 assistées et divisé par le nombre de personnes de la communauté.
 3 La présente disposition s'applique au concubin exclu du groupe familial en application de l'article 14 du
-règlement relatif aux prestations complémentaires familiales, du 27 juin 2012. (11)
+règlement relatif aux prestations complémentaires familiales, du 27 juin 2012.(11)
 Art. 11
 
 Cohabitation
@@ -494,7 +494,7 @@ Personnes étrangères sans autorisation de séjour
 1 Peut être mise au bénéfice d’une aide financière exceptionnelle, dont les modalités sont définies à l’article 19
 du présent règlement, la personne étrangère non titulaire d’une autorisation de séjour qui remplit les conditions
 cumulatives suivantes :
-a) s’annoncer à l’office cantonal de la population et des migrations(17) (ci-après : l’office);
+a) s’annoncer à l’office cantonal de la population et des migrations (17) (ci-après : l’office);
 b) obtenir de l’office une attestation l’autorisant à séjourner pendant le temps nécessaire à l’examen de sa
 demande.
 2 Lorsqu'une personne interjette recours contre une décision négative de l'office auprès du Tribunal administratif
@@ -772,14 +772,14 @@ cibles professionnelles;
 b) dispose d'une expérience professionnelle récente;
 c) a suivi récemment un projet d'activité indépendante évalué comme réaliste et réalisable;
 d) a fait l'objet d'une évaluation dans le cadre de la collaboration interinstitutionnelle dont il résulte qu'elle se
-trouve proche du marché du travail et qu'un plan de réinsertion professionnelle est établi.(21)
+trouve proche du marché du travail et qu'un plan de réinsertion professionnelle est établi. (21)
 3 Le stage n'est pas assimilé à une activité non rémunérée au sens de l'article 5, alinéa 5. Néanmoins, un
 supplément d'intégration de 225 francs est automatiquement octroyé à l'issue du stage, sans qu'il soit possible
 pour la même personne de le cumuler avec un autre supplément d'intégration.(21)
 Art. 23E(7) Déroulement du stage d'évaluation à l'emploi
 1 Le stage d'évaluation à l'emploi est d'une durée maximale de 4 semaines. Il doit en principe être suivi à plein
 temps. De manière exceptionnelle, les personnes ayant une disponibilité comprise entre 50% et 100% peuvent
-le suivre à temps partiel. Les personnes ayant une disponibilité inférieure à 50% ne suivent pas le stage. (21)
+le suivre à temps partiel. Les personnes ayant une disponibilité inférieure à 50% ne suivent pas le stage.(21)
 2 Il consiste à observer la personne dans l'exercice d'une activité professionnelle à raison de 4 journées et
 demie par semaine. La demi-journée restante est consacrée à un entretien entre la personne et son référent.
 3 Une grille d'évaluation des compétences est complétée chaque semaine par le prestataire. A l'issue du stage,
@@ -909,7 +909,7 @@ a) 17,50 francs pour 2 personnes;
 b) 23,00 francs pour 3 personnes;
 c) 27,00 francs pour 4 personnes;
 d) 30,00 francs pour 5 personnes.
-Au-delà de 5 personnes, les prestations sont fixées sur la base de l'ensemble des éléments de la situation. (1)
+Au-delà de 5 personnes, les prestations sont fixées sur la base de l'ensemble des éléments de la situation.(1)
 Art. 26(1) Prestations en fonction de la durée
 Les personnes au bénéfice de l'aide d'urgence depuis plus de 12 mois peuvent recevoir, en dérogation à l'article
 24, lettre b, des prestations financières de 10 francs par jour destinées à couvrir les frais de nourriture, sous
@@ -1004,7 +1004,7 @@ donnant droit à l'aide d'urgence.(28)
 Source SILGENEVE PUBLIC, 15
 
 rsGE J 4 04.01: Règlement d'exécution de la loi sur l'insertion et l'aide sociale ...
-4 La durée de l'aide correspond à la durée de la validité du document de contrôle établi par l'office. (28)
+4 La durée de l'aide correspond à la durée de la validité du document de contrôle établi par l'office.(28)
 
 Art. 32
 Information
@@ -1020,7 +1020,7 @@ est versée au moment du départ effectif.
 Art. 34
 Evaluation
 L'évaluation mise en place par le Secrétariat d'Etat aux migrations (25) (monitoring) est placée sous la
-responsabilité conjointe de l'Hospice général et de l'office cantonal de la population et des migrations (17). Elle
+responsabilité conjointe de l'Hospice général et de l'office cantonal de la population et des migrations(17). Elle
 porte notamment sur les données statistiques des personnes ayant demandé des prestations d'aide d'urgence
 au sens des articles 43 et suivants de la loi.
 
@@ -1298,6 +1298,7 @@ n.t. : 2/1 phr. 1, 3/5, 4A/3, 5/2, 5/7, 9/4,
 30. n.t. : rectification selon 7C/1, B 2 05
 (23C/3)
 31. n.t. : 16/2, 16/3
+32. n.t. : 4A/1
 
 12.03.2014
 15.05.2014
@@ -1346,7 +1347,9 @@ n.t. : 2/1 phr. 1, 3/5, 4A/3, 5/2, 5/7, 9/4,
 31.08.2021
 
 26.01.2022
+30.03.2022
 
 01.01.2022
+06.04.2022
 
 Source SILGENEVE PUBLIC, 19
