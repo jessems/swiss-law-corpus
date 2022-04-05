@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "101.7"
 title: "Verordnung 2 über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19"
 lang: "de"
-version: "2022-02-23"
-source: "https://www.lexfind.ch/tolv/213963/de"
+version: "2022-04-06"
+source: "https://www.lexfind.ch/tolv/215138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33849"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung 2 über
 Härtefallmassnahmen für Unternehmen
 im Zusammenhang mit Covid-19 (HFV
 2020)
-Vom 22. Februar 2022 (Stand 23. Februar 2022)
+Vom 22. Februar 2022 (Stand 6. April 2022)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 12 f. des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19Epidemie (Covid-19-Gesetz) vom 25. September 20201), die Verordnung
@@ -204,8 +204,11 @@ a)
 an deren Kapital Bund, Kantone oder Gemeinden mit mehr als
 12'000 Einwohnerinnen und Einwohnern insgesamt zu mehr als 10
 Prozent beteiligt sind;
-b)
-die in der Schweiz weder eine Geschäftstätigkeit ausüben noch eigenes Personal beschäftigen.
+b)*
+die in der Schweiz weder eine Geschäftstätigkeit ausüben noch eigenes Personal beschäftigen;
+c)*
+welche ihren Sitz gemäss Handelsregistereintrag oder UID-Register
+per 1. Oktober 2020 in einem anderen Kanton hatten.
 
 4. Bemessungskriterien
 § 11
@@ -225,7 +228,6 @@ beantragen:
 a)
 Unternehmen mit einem Jahresumsatz über 5 Millionen Franken:
 Umsatzrückgang vom 1. Juli 2021 bis 31. Dezember 2021;
-
 1)
 
 4
@@ -248,11 +250,10 @@ auf eine Spartenrechnung erhalten, wird auch ein zusätzlicher Härtefallbeitrag
 3
 Hat ein Unternehmen mit einem Jahresumsatz bis 5 Millionen Franken
 noch keinen Härtefallbeitrag erhalten, im Zeitraum vom 1. Januar 2020 bis
-30. Juni 2021 einen Umsatzrückgang von über 40 Prozent gegenüber dem
-durchschnittlichen Umsatz der Jahre 2018 und 2019 erlitten und erfüllt die
-übrigen Zulassungskriterien, kann es ein Gesuch für einen Umsatzrückgang
-für das Jahr 2020 oder einer späteren Periode von 12 Monaten sowie für
-einen Umsatzrückgang vom 1. Juli 2021 bis 31. Dezember 2021 einreichen.
+30. Juni 2021 während 12 aufeinanderfolgenden Monaten einen Umsatzrückgang von über 40 Prozent gegenüber dem durchschnittlichen Umsatz
+der Jahre 2018 und 2019 erlitten und erfüllt die übrigen Zulassungskriterien, kann es ein Gesuch für einen Umsatzrückgang für das Jahr 2020 oder
+einer späteren Periode von 12 Monaten sowie für einen Umsatzrückgang
+vom 1. Juli 2021 bis 31. Dezember 2021 einreichen.*
 § 13
 
 Höchstgrenzen für Härtefallbeiträge für Unternehmen mit einem
@@ -332,9 +333,17 @@ Für die Berechnung der bedingten Gewinnbeteiligung nach Artikel 12
 Absatz 1septies des Bundesgesetzes über die gesetzlichen Grundlagen für
 Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie
 (Covid-19-Gesetz) vom 25. September 20201) massgeblich ist der steuerbare
-Jahresgewinn 2021 vor Verlustverrechnung nach den Artikeln 58 – 67 des
-Bundesgesetzes vom 14. Dezember 19902) über die direkte Bundessteuer.
-Vom steuerbaren Jahresgewinn abziehbar ist ausschliesslich ein im Geschäftsjahr 2020 entstandener steuerlich massgeblicher Verlust.
+Jahresgewinn 2021 vor Verlustverrechnung, der sinngemäss nach den Artikeln 58 – 67 des Bundesgesetzes vom 14. Dezember 19902) über die direkte
+Bundessteuer ermittelt wird. Vom steuerbaren Jahresgewinn abziehbar ist
+ausschliesslich ein im Geschäftsjahr 2020 entstandener steuerlich massgeblicher Verlust.*
+2
+Aussergewöhnliche Positionen in den Jahresrechnungen 2020 und 2021
+können bei der Berechnung der bedingten Gewinnbeteiligung korrigiert
+werden, soweit sie sich im Rahmen der Vorjahre 2018 und 2019 bewegen
+oder den steuerbaren Gewinn unzulässig mindern. Als aussergewöhnliche
+Positionen fallen insbesondere der Eigenlohn von Selbständigerwerbenden
+sowie Arbeitgeber-Beitragsreserven in Betracht. Eine Korrektur ist auch
+zugunsten des Unternehmens möglich.*
 
 1)
 2)
@@ -372,8 +381,8 @@ dieser Verordnung nötig ist.
 2
 Das Steueramt kann dem Volkswirtschaftsdepartement die für die Erfüllung seiner Aufgaben erforderlichen Auskünfte aus Steuerakten erteilen.
 3
-Das Volkswirtschaftsdepartement ist berechtigt, dem Steueramt systematisch alle Unternehmen, welche Härtefallbeitrag erhalten haben, sowie
-den jeweils zugesprochenen Beitrag zu melden.
+Das Volkswirtschaftsdepartement ist berechtigt, dem Steueramt systematisch alle Unternehmen, welche einen Härtefallbeitrag erhalten haben,
+sowie den jeweils zugesprochenen Beitrag zu melden.*
 1
 
 6. Gewährung von Härtefallbeiträgen
@@ -383,6 +392,18 @@ Grundsatz
 Sofern die Voraussetzungen gemäss dieser Verordnung erfüllt sind, kann
 das Volkswirtschaftsdepartement Härtefallbeiträge, den Bundes- und den
 Kantonsbeitrag umfassend, gewähren.
+1bis
+Hat ein Unternehmen gestützt auf die Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19 (Härtefallverordnung-SO) vom 7. Dezember 20201) bereits einen Härtefallbeitrag oder
+eine kantonale Unterstützungsmassnahme erhalten, wird dieser Betrag
+vom zugesicherten Härtefallbeitrag abgezogen.*
+
+1)
+
+BGS 101.6.
+
+7
+
+101.7
 2
 Gegen Verfügungen des Volkswirtschaftsdepartements steht die Beschwerde an das Verwaltungsgericht offen. Das Verfahren richtet sich nach
 dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 19701).
@@ -390,13 +411,6 @@ dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegeg
 Auf die Gewährung von Härtefallbeiträgen gemäss dieser Verordnung
 besteht kein Rechtsanspruch.
 
-1)
-
-BGS 124.11.
-
-7
-
-101.7
 § 22
 Mindestbetrag
 Härtefallbeiträge werden ab einem Mindestbetrag von 500 Franken ausbezahlt.
@@ -449,7 +463,18 @@ falls nachträglich Tatsachen bekannt werden, die das Unternehmen
 im Zusammenhang mit der Beantragung eines Härtefallbeitrages
 gemäss dieser Verordnung nicht, nicht vollständig oder falsch deklariert hat und aufgrund derer der gewährte Härtefallbeitrag hätte
 verweigert werden müssen; oder
+
+1
+
+1)
+
+8
+
+BGS 124.11.
+
+101.7
 c)
+
 falls die Einschränkung der Verwendung von Härtefallbeiträgen
 gemäss § 9 nicht eingehalten wird.
 2
@@ -458,61 +483,174 @@ Der Verzugszins für Rückforderungen richtet sich nach § 9 des Gebührentarifs
 Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in
 Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November
 19702).
-1
-
-1)
-2)
-
-8
-
-BGS 615.11.
-BGS 124.11.
-
-101.7
 § 27
 Verzicht auf die Rückforderung von Härtefallbeiträgen
-1
 Das Volkswirtschaftsdepartement kann auf Gesuch hin auf die Rückforderung von Härtefallbeiträgen ganz oder teilweise verzichten, wenn ein Unternehmen aufgrund der vom Bund angeordneten Massnahmen zur Bekämpfung von Covid-19 in seiner Zahlungsfähigkeit weiterhin stark beeinträchtigt ist und die Rückzahlung der Leistungen zu einer grossen Härte
 führen würde.
+
+1
 
 8. Zusatzbeiträge des Bundes
 § 28
 Bundesratsreserven
 1
 Das Volkswirtschaftsdepartement kann die dem Kanton Solothurn zustehenden Bundesratsreserven gemäss Artikel 15 der Verordnung über
-Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid19-Epidemie (Covid-19-Härtefallverordnung) vom 25. November 20201) wie
+Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid19-Epidemie (Covid-19-Härtefallverordnung) vom 25. November 20203) wie
 folgt einsetzen:
 a)
 hat ein Unternehmen bereits eine branchenspezifische Covid-19Finanzhilfe in den Bereichen Kultur oder Sport erhalten, und ist diese geringer ausgefallen als ein Härtefallbeitrag gemäss dieser Verordnung, wird der Differenzbetrag ausbezahlt;
-b)
+b)*
 hat ein Unternehmen mit einem Jahresumsatz über 5 Millionen
-Franken aufgrund des Umsatzrückgangs in den Monaten Juli 2021
-bis Dezember 2021 einen höheren Anspruch auf Härtefallbeiträge
-als aufgrund der Obergrenzen gemäss den §§ 14 und 16 ausbezahlt
-werden könnte, wird ein anteilsmässiger Betrag ausbezahlt. Der
-ausbezahlte Anteil richtet sich nach den verfügbaren Mitteln der
-Bundesratsreserve und ist für alle Unternehmen im Verhältnis gleich
-hoch;
-c)
+Franken aufgrund eines Umsatzrückgangs in den Monaten Juli 2021
+bis Dezember 2021 einen Anspruch auf einen zusätzlichen Härtefallbeitrag, wird diesem ein anteilsmässiger Betrag ausbezahlt. Der ausbezahlte Anteil richtet sich nach den verfügbaren Mitteln der Bundesratsreserve und ist für alle Unternehmen im Verhältnis gleich
+hoch. Die Höchstgrenzen gemäss § 14 gelten nicht;
+c)*
 hat ein Unternehmen mit einem Jahresumsatz bis 5 Millionen Franken aufgrund des Umsatzrückgangs in den Monaten Juli 2021 bis
 Dezember 2021 einen höheren Anspruch auf Härtefallbeiträge als
-aufgrund der Obergrenzen gemäss den §§ 13 und 16 ausbezahlt
+aufgrund der Höchstgrenzen gemäss den §§ 13 und 16 ausbezahlt
 werden könnte, wird ein anteilsmässiger Betrag ausbezahlt. Der
 ausbezahlte Anteil richtet sich nach den verfügbaren Mitteln der
 Bundesratsreserve und ist für alle Unternehmen im Verhältnis gleich
 hoch.
+
+1)
+2)
+3)
+
+BGS 615.11.
+BGS 124.11.
+SR 951.262.
+
+9
+
+101.7
 2
 Die Höchstgrenze des nominellen Härtefallbeitrages kann bis auf maximal 30 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und
 2019 auf 1,5 Millionen Franken bei Unternehmen bis zu 5 Millionen Franken Umsatz und 7,5 Millionen Franken bei Unternehmen über 5 Millionen
 Franken Umsatz angehoben werden.
+
 RRB Nr. 2022/203 vom 22. Februar 2022.
 Inkrafttreten am 23. Februar 2022.
 Die Notverordnung gilt längstens bis zum 22. Februar 2023.
 Publiziert im Amtsblatt vom 25. Februar 2022.
-Vom Kantonsrat genehmigt am ... (KRB Nr. ...).
+Vom Kantonsrat genehmigt am 30. März 2022 (KRB Nr. RG 0029/2022).
 
-1)
+10
 
-SR 951.262.
+101.7
+* Änderungstabelle - Nach Beschluss
+Beschluss
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
 
-9
+Inkrafttreten
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+
+Element
+§ 10 Abs. 1, b)
+§ 10 Abs. 1, c)
+§ 12 Abs. 3
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 20 Abs. 3
+§ 21 Abs. 1bis
+§ 28 Abs. 1, b)
+§ 28 Abs. 1, c)
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+
+GS Fundstelle
+GS 2022, 10
+GS 2022, 10
+GS 2022, 10
+GS 2022, 10
+GS 2022, 10
+GS 2022, 10
+GS 2022, 10
+GS 2022, 10
+GS 2022, 10
+
+11
+
+101.7
+* Änderungstabelle - Nach Artikel
+Element
+§ 10 Abs. 1, b)
+§ 10 Abs. 1, c)
+§ 12 Abs. 3
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 20 Abs. 3
+§ 21 Abs. 1bis
+§ 28 Abs. 1, b)
+§ 28 Abs. 1, c)
+
+12
+
+Beschluss
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+05.04.2022
+
+Inkrafttreten
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+
+GS Fundstelle
+GS 2022, 10
+GS 2022, 10
+GS 2022, 10
+GS 2022, 10
+GS 2022, 10
+GS 2022, 10
+GS 2022, 10
+GS 2022, 10
+GS 2022, 10
