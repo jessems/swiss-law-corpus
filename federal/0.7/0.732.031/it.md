@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convenzione del 3 marzo 1980 sulla protezione fisica delle materie nucleari e degli impianti nucleari (con All.)"
 lang: "it"
-version: "2020-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20200520/it/xml/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20200520-it-xml-1.xml"
+version: "2022-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20220407/it/xml/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20220407-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione <br>sulla protezione fisica delle materie nucleari e degli <br>impianti nucleari**[^1]** **[^2]**
 
-Conclusa a Vienna il 3 marzo 1980
+Conclusa a Vienna il 3 marzo 1980<br>Approvata dall’Assemblea federale il 30 settembre 1986[^3]<br>Istrumento di ratificazione depositato dalla Svizzera il 9 gennaio 1987<br>Entrata in vigore per la Svizzera l’8 febbraio 1987
 
-Approvata dall’Assemblea federale il 30 settembre 1986[^3]
-
-Istrumento di ratificazione depositato dalla Svizzera il 9 gennaio 1987
-
-Entrata in vigore per la Svizzera l’8 febbraio 1987
-
-(Stato 20 maggio 2020)
+(Stato 7 aprile 2022)
 
 Gli Stati partecipanti alla presente Convenzione,
 
@@ -418,7 +412,7 @@ Allegato II
 | <sup>d)</sup>Si raccomanda questo livello di protezione, nondimeno gli Stati sono liberi d’assegnare una categoria diversa dopo aver valutato circostanze particolari. |  |  |  |  |
 | <sup>e)</sup>Gli altri combustibili che, dato il loro tenore originario in materie fissili, sono classificati in categoria I o II prima dell’irradiazione possono passare nella categoria immediatamente inferiore qualora il livello d’irraggiamento del combustibile non superi 1 gray/ora (100 rads/ora) a 1 metro di distanza e senza schermo. |  |  |  |  |
 
-Campo d’applicazione il 20 maggio 2020
+Campo d’applicazione il 7 aprile 2022
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -426,6 +420,7 @@ Campo d’applicazione il 20 maggio 2020
 | Albania | 5 marzo | 2002 A | 4 aprile | 2002 |
 | Algeria<sup>*</sup> | 30 aprile | 2003 A | 30 maggio | 2003 |
 | Andorra<sup>*</sup> | 27 giugno | 2006 A | 27 luglio | 2006 |
+| Angola | 21 settembre | 2020 A | 21 ottobre | 2020 |
 | Antigua e Barbuda | 4 agosto | 1993 A | 3 settembre | 1993 |
 | Arabia Saudita<sup>*</sup> | 7 gennaio | 2009 A | 6 febbraio | 2009 |
 | Argentina<sup>*</sup> | 6 aprile | 1989 | 6 maggio | 1989 |
@@ -457,6 +452,7 @@ Campo d’applicazione il 20 maggio 2020
 | Colombia | 28 marzo | 2003 A | 27 aprile | 2003 |
 | Comore | 18 maggio | 2007 A | 17 giugno | 2007 |
 | Comunità Europea dell’Energia Atomica (CEEA/EURATOM)<sup>* **</sup> | 6 settembre | 1991 | 6 ottobre | 1991 |
+| Congo (Brazzaville) | 3 settembre | 2021 | 3 ottobre | 2021 |
 | Congo (Kinshasa) | 21 settembre | 2004 A | 21 ottobre | 2004 |
 | Corea (Sud)<sup>*</sup> | 7 aprile | 1982 | 8 febbraio | 1987 |
 | Costa d’Avorio | 17 ottobre | 2012 A | 16 novembre | 2012 |
@@ -525,7 +521,7 @@ Campo d’applicazione il 20 maggio 2020
 | Mongolia | 28 maggio | 1986 | 8 febbraio | 1987 |
 | Montenegro | 21 marzo | 2007 S | 3 giugno | 2006 |
 | Mozambico<sup>*</sup> | 3 marzo | 2003 A | 2 marzo | 2003 |
-| Myanmar | 6 dicembre | 2016 A | 5 gennaio | 2017 |
+| Myanmar<sup>*</sup> | 6 dicembre | 2016 A | 5 gennaio | 2017 |
 | Namibia | 2 ottobre | 2002 A | 1° novembre | 2002 |
 | Nauru | 12 agosto | 2005 A | 11 settembre | 2005 |
 | Nicaragua | 10 dicembre | 2004 A | 9 gennaio | 2005 |
@@ -556,7 +552,7 @@ Campo d’applicazione il 20 maggio 2020
 | Russia | 25 maggio | 1983 | 8 febbraio | 1987 |
 | Saint Kitts e Nevis | 29 agosto | 2008 A | 28 settembre | 2008 |
 | San Marino | 19 gennaio | 2015 A | 18 febbraio | 2015 |
-| Santa Lucia | 14 settembre | 2012 A | 14 ottobre | 2012 |
+| Santa Lucia <sup>*</sup> | 14 settembre | 2012 A | 14 ottobre | 2012 |
 | Senegal | 3 novembre | 2003 A | 3 dicembre | 2003 |
 | Serbia | 5 febbraio | 2002 S | 27 aprile | 1992 |
 | Seychelles | 13 agosto | 2003 A | 12 settembre | 2003 |
@@ -587,7 +583,8 @@ Campo d’applicazione il 20 maggio 2020
 | Vietnam<sup>*</sup> | 4 ottobre | 2012 A | 3 novembre | 2012 |
 | Yemen | 31 maggio | 2007 A | 30 giugno | 2007 |
 | Zambia | 7 novembre | 2016 A | 7 dicembre | 2016 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, ad eccezione delle riserve e dichiarazioni della Svizzera. I testi in inglese possono essere consultati sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA): www.iaea.org/ > Français > Ressources > Traités > Traités adoptés sous les auspices de l’AIEA, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| Zimbabwe | 20 settembre | 2021 A | 20 ottobre | 2021 |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito internet dell’Agenzia internazionale per l’energia atomica (AIEA) www.iaea.org/resources/treaties/treaties-under-IAEA-auspices oppure ottenuto presso Direzione del diritto internazionale pubblico (DDIP), Sezione dei Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: Nuovo testo giusta il n. 1 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
 [^2]: La mod. dell’8 lug. 2005 (RS 0.732.031.1; RU 2016 1487) é inserita nel presente testo ma é applicabile unicamente agli Stati che l’hanno ratificata, vedi dunque il relativo campo d’applicazione.

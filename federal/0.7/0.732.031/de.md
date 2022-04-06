@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Übereinkommen vom 3. März 1980 über den physischen Schutz von Kernmaterial und Kernanlagen (mit Anhängen)"
 lang: "de"
-version: "2020-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20200520/de/xml/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20200520-de-xml-1.xml"
+version: "2022-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20220407/de/xml/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20220407-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1987** 505; BBl **1985** II 361
 
 Abgeschlossen in Wien am 3. März 1980 <br>Von der Bundesversammlung genehmigt am 30. September 1986[^3] <br>Schweizerische Ratifikationsurkunde hinterlegt am 9. Januar 1987 <br>In Kraft getreten für die Schweiz am 8. Februar 1987
 
-(Stand am 20. Mai 2020)
+(Stand am 7. April 2022)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -413,7 +413,7 @@ Anhang II
 | <sup>d)</sup>Ungeachtet dieser Empfehlung zum Umfang des Schutzes steht es den Staaten frei, unter Berücksichtigung der jeweiligen Umstände eine andere Kategorie des physischen Schutzes anzuwenden. |  |  |  |  |
 | <sup>e)</sup>Sonstiger Brennstoff, der aufgrund seines ursprünglichen Gehalts an spaltbarem Material unbestrahlt in Kategorie I oder II eingestuft wurde, kann um eine Kategorie heruntergestuft werden, wenn die Strahlung des Brennstoffs unabgeschirmt in einem Meter Abstand mehr als 1 Gray/Stunde (100 rad/h) beträgt. |  |  |  |  |
 
-Geltungsbereich am 20. Mai 2020
+Geltungsbereich am 7. April 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -421,6 +421,7 @@ Geltungsbereich am 20. Mai 2020
 | Albanien | 5. März | 2002 B | 4. April | 2002 |
 | Algerien* | 30. April | 2003 B | 30. Mai | 2003 |
 | Andorra* | 27. Juni | 2006 B | 27. Juli | 2006 |
+| Angola | 21. September | 2020 B | 21. Oktober | 2020 |
 | Antigua und Barbuda | 4. August | 1993 B | 3. September | 1993 |
 | Äquatorialguinea | 24. November | 2003 B | 24. Dezember | 2003 |
 | Argentinien* | 6. April | 1989 | 6. Mai | 1989 |
@@ -450,8 +451,9 @@ Geltungsbereich am 20. Mai 2020
 | Dschibuti | 22. Juni | 2004 B | 22. Juli | 2004 |
 | Ecuador | 17. Januar | 1996 | 16. Februar | 1996 |
 | El Salvador* | 15. Dezember | 2006 B | 14. Januar | 2007 |
-| Eritrea<sup>*</sup> | 13. März | 2020 B | 12. April | 2020 |
+| Eritrea* | 13. März | 2020 B | 12. April | 2020 |
 | Estland | 9. Mai | 1994 B | 8. Juni | 1994 |
+| [tab] |  |  |  |  |
 | [tab]Europäische Atomgemeinschaft (EURATOM)* ** | 6. September | 1991 | 6. Oktober | 1991 |
 | Eswatini | 17. April | 2003 B | 17. Mai | 2003 |
 | Fidschi | 23. Mai | 2008 B | 22. Juni | 2008 |
@@ -488,6 +490,7 @@ Geltungsbereich am 20. Mai 2020
 | Kirgisistan | 15. September | 2015 B | 15. Oktober | 2015 |
 | Kolumbien | 28. März | 2003 B | 27. April | 2003 |
 | Komoren | 18. Mai | 2007 B | 17. Juni | 2007 |
+| Kongo (Brazzaville) | 3. September | 2021 | 3. Oktober | 2021 |
 | Kongo (Kinshasa) | 21. September | 2004 B | 21. Oktober | 2004 |
 | Korea (Süd-)* | 7. April | 1982 | 8. Februar | 1987 |
 | Kroatien | 29. September | 1992 N | 8. Oktober | 1991 |
@@ -514,7 +517,7 @@ Geltungsbereich am 20. Mai 2020
 | Mongolei | 28. Mai | 1986 | 8. Februar | 1987 |
 | Montenegro | 21. März | 2007 N | 3. Juni | 2006 |
 | Mosambik* | 3. März | 2003 B | 2. März | 2003 |
-| Myanmar | 6. Dezember | 2016 B | 5. Januar | 2017 |
+| Myanmar* | 6. Dezember | 2016 B | 5. Januar | 2017 |
 | Namibia | 2. Oktober | 2002 B | 1. November | 2002 |
 | Nauru | 12. August | 2005 B | 11. September | 2005 |
 | Neuseeland | 19. Dezember | 2003 B | 18. Januar | 2004 |
@@ -548,11 +551,12 @@ Geltungsbereich am 20. Mai 2020
 | Senegal | 3. November | 2003 B | 3. Dezember | 2003 |
 | Serbien | 5. Februar | 2002 N | 27. April | 1992 |
 | Seychellen | 13. August | 2003 B | 12. September | 2003 |
+| Simbabwe | 20. September | 2021 B | 20. Oktober | 2021 |
 | Singapur* | 22. September | 2014 B | 22. Oktober | 2014 |
 | Slowakei | 10. Februar | 1993 N | 1. Januar | 1993 |
 | Slowenien | 7. Juli | 1992 N | 25. Juni | 1991 |
 | Spanien* ** | 6. September | 1991 | 6. Oktober | 1991 |
-| St. Lucia | 14. September | 2012 B | 14. Oktober | 2012 |
+| St. Lucia* | 14. September | 2012 B | 14. Oktober | 2012 |
 | St. Kitts und Nevis | 29. August | 2008 B | 28. September | 2008 |
 | Südafrika* | 17. September | 2007 | 17. Oktober | 2007 |
 | Sudan | 18. Mai | 2000 B | 17. Juni | 2000 |
@@ -582,17 +586,7 @@ Geltungsbereich am 20. Mai 2020
 | Vietnam* | 4. Oktober | 2012 B | 3. November | 2012 |
 | Zentralafrikanische Republik | 20. Februar | 2008 B | 21. März | 2008 |
 | Zypern* | 23. Juli | 1998 B | 22. August | 1998 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA): www.iaea.org/ > Resources > Treaties eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-
-Einwendung der Schweiz
-
-Die schweizerische Regierung hat die Erklärung aufmerksam geprüft, welche die Islamische Republik Pakistan bei ihrem Beitritt zum Übereinkommen über den physischen Schutz von Kernmaterial zu dessen Artikel 2 Absatz 2 abgab.
-
-Die Bezeichnung einer Stellungnahme, durch die die Rechtswirkung gewisser Vertragsbestimmungen ausgeschlossen oder geändert wird, berührt ihre Eigenschaft als Vorbehalt zum Übereinkommen nicht. Die schweizerische Regierung ist der Auffassung, dass die Erklärung der Regierung der Islamischen Republik Pakistan ihrem Inhalt nach einen Vorbehalt darstellt.
-
-Gemäss Völkerrecht sind Vorbehalte, die nicht mit Ziel und Zweck des Vertrags vereinbar sind, unzulässig. Nach Ansicht der schweizerischen Regierung lässt dieser Vorbehalt Zweifel an der Verpflichtung der Islamischen Republik Pakistan in Bezug auf Ziel und Zweck des Übereinkommens aufkommen. Die schweizerische Regierung erhebt deshalb Einspruch gegen diesen Vorbehalt.
-
-Der Einspruch steht dem Inkrafttreten des Übereinkommens zwischen der Schweiz und der Islamischen Republik Pakistan nicht entgegen. Das Übereinkommen tritt somit zwischen den beiden Staaten in seiner Gesamtheit in Kraft, ohne dass die Islamische Republik Pakistan aus ihrem Vorbehalt Nutzen ziehen kann.
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA): www.iaea.org/ > Resources > Treaties eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: Fassung gemäss Ziff. 1 der Änd. vom 8. Juli 2005, von der BVers genehmigt am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487; BBl 2008 1153).
 [^2]: Die Änd. vom 8. Juli 2005 (SR 0.732.031.1; AS 2016 1487) ist im vorliegenden Text eingebaut, gilt aber nur im Verhältnis zu jenen Staaten, die ihr beigetreten sind. Siehe deshalb ihren eigenen Geltungsbereich.
