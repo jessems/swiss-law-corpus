@@ -4,8 +4,8 @@ sr: "0.732.031.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/286"
 title: "Modifica dell' 8 luglio 2005 della Convenzione del 26 ottobre 1979 sulla protezione fisica delle materie nucleari"
 lang: "it"
-version: "2020-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20200520/it/xml/fedlex-data-admin-ch-eli-cc-2016-286-20200520-it-xml-1.xml"
+version: "2022-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20220407/it/xml/fedlex-data-admin-ch-eli-cc-2016-286-20220407-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -17,19 +17,13 @@ RU **2016** 1487; FF **2008** 985
 
 Modifica della Convenzione del 26 ottobre 1979<br>sulla protezione fisica delle materie nucleari
 
-Conclusa a Vienna l’8 luglio 2005
+Conclusa a Vienna l’8 luglio 2005<br>Approvata dall’Assemblea federale il 13 giugno 2008[^1]<br>Strumento di ratifica depositato dalla Svizzera il 15 ottobre 2008<br>Entrata in vigore per la Svizzera l’8 maggio 2016
 
-Approvata dall’Assemblea federale il 13 giugno 2008[^1]
+(Stato 7 aprile 2022)
 
-Strumento di ratifica depositato dalla Svizzera il 15 ottobre 2008
+1. Il titolo della Convenzione sulla protezione fisica delle materie nucleari, adottata il 26 ottobre 1979[^2](qui di seguito denominata «la Convenzione») è sostituito dal titolo seguente:
 
-Entrata in vigore per la Svizzera l’8 maggio 2016
-
-(Stato 20 maggio 2020)
-
-1. Il titolo della Convenzione sulla protezione fisica delle materie nucleari, adottata il 26 ottobre 1979*[^2]*(qui di seguito denominata «la Convenzione») è sostituito dal titolo seguente:
-
-**Convenzione <br>sulla protezione fisica delle materie nucleari e degli impianti n****u****cleari**
+**Convenzione****<br>sulla protezione fisica delle materie nucleari e degli impianti nucleari**
 
 2. Il preambolo della Convenzione è sostituito dal testo seguente:
 
@@ -252,140 +246,6 @@ Nulla, nella presente Convenzione, pregiudica il trasferimento di tecnologia nuc
 15. La nota e/ dell’allegato II alla Convenzione è sostituita dal seguente testo:
 
 <sup>e/</sup> Gli altri combustibili che, dato il loro tenore originario in materie fissili, sono classificati in categoria I o II prima dell’irradiazione possono passare nella categoria immediatamente inferiore qualora il livello d’irraggiamento del combustibile non superi 1 gray/ora (100 rads/ora) a 1 metro di distanza e senza schermo.
-
-Campo d’applicazione il 20 maggio 2020
-
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
-|---|---|---|---|---|
-| Albania | 26 aprile | 2013 | 8 maggio | 2016 |
-| Algeria | 25 aprile | 2007 | 8 maggio | 2016 |
-| Antigua e Barbuda | 17 dicembre | 2009 | 8 maggio | 2016 |
-| Arabia Saudita | 21 gennaio | 2011 | 8 maggio | 2016 |
-| Argentina | 15 novembre | 2011 | 8 maggio | 2016 |
-| Armenia | 22 maggio | 2013 | 8 maggio | 2016 |
-| Australia | 17 luglio | 2008 | 8 maggio | 2016 |
-| Austria | 18 settembre | 2006 | 8 maggio | 2016 |
-| Azerbaigian | 31 marzo | 2016 | 8 maggio | 2016 |
-| Bahrein | 9 giugno | 2010 | 8 maggio | 2016 |
-| Bangladesh | 4 luglio | 2017 | 4 luglio | 2017 |
-| Belgio* | 22 gennaio | 2013 | 8 maggio | 2016 |
-| Benin | 18 settembre | 2019 | 18 ottobre | 2019 |
-| Bolivia | 18 settembre | 2017 | 18 settembre | 2017 |
-| Bosnia ed Erzegovina | 21 giugno | 2010 | 8 maggio | 2016 |
-| Botswana | 15 settembre | 2015 | 8 maggio | 2016 |
-| Bulgaria | 17 marzo | 2006 | 8 maggio | 2016 |
-| Burkina Faso | 7 agosto | 2014 | 8 maggio | 2016 |
-| Camerun | 1° aprile | 2016 | 8 maggio | 2016 |
-| Canada | 3 dicembre | 2013 | 8 maggio | 2016 |
-| Ceca, Repubblica | 30 dicembre | 2010 | 8 maggio | 2016 |
-| Ciad | 16 settembre | 2019 | 16 ottobre | 2019 |
-| Cile | 12 marzo | 2009 | 8 maggio | 2016 |
-| Cina | 14 settembre | 2009 | 8 maggio | 2016 |
-| Cipro | 27 febbraio | 2013 | 8 maggio | 2016 |
-| Colombia | 18 febbraio | 2014 | 8 maggio | 2016 |
-| Comore | 18 novembre | 2019 | 18 novembre | 2019 |
-| [tab]Comunità europea dell’energia atomica (CEEA/EURATOM) | 16 dicembre | 2015 A | 8 maggio | 2016 |
-| Corea (Sud) | 29 maggio | 2014 | 8 maggio | 2016 |
-| Costa d’Avorio | 10 febbraio | 2016 | 8 maggio | 2016 |
-| Costa Rica | 4 maggio | 2017 | 4 maggio | 2017 |
-| Croazia | 11 settembre | 2006 | 8 maggio | 2016 |
-| Cuba | 16 settembre | 2013 | 8 maggio | 2016 |
-| Danimarca* | 19 maggio | 2010 | 8 maggio | 2016 |
-| Faeröer, Isole | 24 ottobre | 2017 | 24 ottobre | 2017 |
-| Groenlandia | 24 ottobre | 2017 | 24 ottobre | 2017 |
-| Dominicana, Repubblica | 22 settembre | 2014 | 8 maggio | 2016 |
-| Ecuador | 27 settembre | 2017 | 27 settembre | 2017 |
-| El Salvador | 20 dicembre | 2016 | 20 dicembre | 2016 |
-| Emirati Arabi Uniti | 31 luglio | 2009 | 8 maggio | 2016 |
-| Eritrea | 13 marzo | 2020 | 12 aprile | 2020 |
-| Estonia | 24 febbraio | 2009 | 8 maggio | 2016 |
-| Eswatini | 28 settembre | 2016 | 28 ottobre | 2016 |
-| Figi | 22 giugno | 2008 | 8 maggio | 2016 |
-| Finlandia | 17 giugno | 2011 | 8 maggio | 2016 |
-| Francia | 1° febbraio | 2013 | 8 maggio | 2016 |
-| Gabon | 20 marzo | 2008 | 8 maggio | 2016 |
-| Georgia | 5 aprile | 2012 | 8 maggio | 2016 |
-| Germania | 21 ottobre | 2010 | 8 maggio | 2016 |
-| Ghana | 12 dicembre | 2012 | 8 maggio | 2016 |
-| Giamaica | 10 gennaio | 2014 | 8 maggio | 2016 |
-| Giappone | 27 giugno | 2014 | 8 maggio | 2016 |
-| Gibuti | 22 aprile | 2014 | 8 maggio | 2016 |
-| Giordania | 7 ottobre | 2009 | 8 maggio | 2016 |
-| Grecia | 13 dicembre | 2011 | 8 maggio | 2016 |
-| India | 19 settembre | 2007 | 8 maggio | 2016 |
-| Indonesia | 27 maggio | 2010 | 8 maggio | 2016 |
-| Irlanda | 22 settembre | 2014 | 8 maggio | 2016 |
-| Islanda | 27 ottobre | 2015 | 8 maggio | 2016 |
-| Israele* | 16 marzo | 2012 | 8 maggio | 2016 |
-| Italia | 8 luglio | 2015 | 8 maggio | 2016 |
-| Kazakistan | 26 aprile | 2011 | 8 maggio | 2016 |
-| Kenya | 1° agosto | 2007 | 8 maggio | 2016 |
-| Kirghizistan | 26 settembre | 2016 | 26 settembre | 2016 |
-| Kuwait | 1° aprile | 2016 | 8 maggio | 2016 |
-| Lesotho | 19 settembre | 2012 | 8 maggio | 2016 |
-| Lettonia | 23 novembre | 2010 | 8 maggio | 2016 |
-| Libia | 19 luglio | 2006 | 8 maggio | 2016 |
-| Liechtenstein | 13 ottobre | 2009 | 8 maggio | 2016 |
-| Lituania | 19 maggio | 2009 | 8 maggio | 2016 |
-| Lussemburgo | 24 febbraio | 2012 | 8 maggio | 2016 |
-| Macedonia del Nord | 25 novembre | 2011 | 8 maggio | 2016 |
-| Madagascar | 3 marzo | 2017 | 3 marzo | 2017 |
-| Mali | 27 gennaio | 2010 | 8 maggio | 2016 |
-| Malta | 16 settembre | 2013 | 8 maggio | 2016 |
-| Marocco | 10 dicembre | 2015 | 8 maggio | 2016 |
-| Marshall, Isole | 30 marzo | 2016 | 8 maggio | 2016 |
-| Mauritania | 28 febbraio | 2008 | 8 maggio | 2016 |
-| Messico | 1° agosto | 2012 | 8 maggio | 2016 |
-| Moldova | 22 dicembre | 2008 | 8 maggio | 2016 |
-| Monaco | 18 settembre | 2017 | 18 settembre | 2017 |
-| Montenegro | 1° aprile | 2016 | 8 maggio | 2016 |
-| Myanmar | 6 dicembre | 2016 | 5 gennaio | 2017 |
-| Namibia | 16 agosto | 2017 | 16 agosto | 2017 |
-| Nauru | 14 giugno | 2010 | 8 maggio | 2016 |
-| Nicaragua | 8 aprile | 2016 | 8 maggio | 2016 |
-| Niger | 28 maggio | 2009 | 8 maggio | 2016 |
-| Nigeria | 4 maggio | 2007 | 8 maggio | 2016 |
-| Norvegia | 20 agosto | 2009 | 8 maggio | 2016 |
-| Nuova Zelanda* | 18 marzo | 2016 | 8 maggio | 2016 |
-| Paesi Bassi <sup>a</sup> | 17 aprile | 2011 | 8 maggio | 2016 |
-| Pakistan | 24 marzo | 2016 | 8 maggio | 2016 |
-| Palestina | 11 gennaio | 2018 | 10 febbraio | 2018 |
-| Panama | 25 luglio | 2018 | 25 luglio | 2018 |
-| Paraguay | 11 marzo | 2016 | 8 maggio | 2016 |
-| Perù | 27 marzo | 2014 | 8 maggio | 2016 |
-| Polonia | 1° giugno | 2007 | 8 maggio | 2016 |
-| Portogallo | 26 novembre | 2010 | 8 maggio | 2016 |
-| Qatar | 11 novembre | 2014 | 8 maggio | 2016 |
-| Regno Unito | 8 aprile | 2010 | 8 maggio | 2016 |
-| Isola di Man | 8 aprile | 2010 | 8 maggio | 2016 |
-| Romania | 6 febbraio | 2007 | 8 maggio | 2016 |
-| Russia | 19 settembre | 2008 | 8 maggio | 2016 |
-| Saint Kitts e Nevis | 11 novembre | 2019 | 11 novembre | 2019 |
-| San Marino | 18 febbraio | 2015 | 8 maggio | 2016 |
-| Santa Lucia | 8 novembre | 2012 | 8 maggio | 2016 |
-| Seicelle | 9 gennaio | 2006 | 8 maggio | 2016 |
-| Senegal | 18 luglio | 2017 | 18 luglio | 2017 |
-| Serbia | 30 marzo | 2016 | 8 maggio | 2016 |
-| Singapore | 22 ottobre | 2014 | 8 maggio | 2016 |
-| Siria<sup>*</sup> | 5 dicembre | 2019 | 4 gennaio | 2020 |
-| Slovacchia | 7 marzo | 2013 | 8 maggio | 2016 |
-| Slovenia | 1° settembre | 2009 | 8 maggio | 2016 |
-| Spagna | 9 novembre | 2007 | 8 maggio | 2016 |
-| Stati Uniti | 31 luglio | 2015 | 8 maggio | 2016 |
-| Svezia | 23 marzo | 2012 | 8 maggio | 2016 |
-| Svizzera | 15 ottobre | 2008 | 8 maggio | 2016 |
-| Tagikistan | 10 luglio | 2014 | 8 maggio | 2016 |
-| Thailandia | 19 giugno | 2018 | 19 luglio | 2018 |
-| Tunisia | 7 giugno | 2010 | 8 maggio | 2016 |
-| Turchia* | 8 luglio | 2015 | 8 maggio | 2016 |
-| Turkmenistan | 22 settembre | 2005 | 8 maggio | 2016 |
-| Ucraina | 24 dicembre | 2008 | 8 maggio | 2016 |
-| Ungheria | 4 dicembre | 2008 | 8 maggio | 2016 |
-| Uruguay | 8 aprile | 2016 | 8 maggio | 2016 |
-| Uzbekistan | 7 febbraio | 2013 | 8 maggio | 2016 |
-| Vietnam | 3 novembre | 2012 | 8 maggio | 2016 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Per il territorio europeo dei Paesi Bassi. |  |  |  |  |
 
 [^1]: RU 2016 1485
 [^2]: RS 0.732.031
