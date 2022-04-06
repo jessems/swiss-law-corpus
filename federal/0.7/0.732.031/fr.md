@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convention du 3 mars 1980 sur la protection physique des matières nucléaires et des installations nucléaires (avec annexes)"
 lang: "fr"
-version: "2020-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20200520/fr/xml/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20200520-fr-xml-1.xml"
+version: "2022-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20220407/fr/xml/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20220407-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 9 janvier 1987
 
 Entrée en vigueur pour la Suisse le 8 février 1987
 
-(Etat le 20 mai 2020)
+(Etat le 7 avril 2022)
 
 Les États parties à la présente Convention,
 
@@ -418,18 +418,19 @@ Annexe II
 | <sup>d)</sup>Ce niveau de protection est recommandé, mais il est loisible aux États d’attribuer une catégorie de protection physique différente après évaluation des circonstances particulières. |  |  |  |  |
 | <sup>e)</sup>Les autres combustibles qui en vertu de leur teneur originelle en matières fissiles sont classés dans la catégorie I ou dans la catégorie II avant irradiation peuvent entrer dans la catégorie directement inférieure si le niveau de rayonnement du combustible dépasse 1 gray/heure (100 rads/heure) à 1 mètre de distance sans écran. |  |  |  |  |
 
-Champ d’application le 20 mai 2020
+Champ d’application le 7 avril 2022
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 12 septembre | 2003 A | 12 octobre | 2003 |
-| Afrique du Sud* | 17 septembre | 2007 | 17 octobre | 2007 |
+| Afrique du Sud<sup>*</sup> | 17 septembre | 2007 | 17 octobre | 2007 |
 | Albanie | 5 mars | 2002 A | 4 avril | 2002 |
 | Algérie<sup>*</sup> | 30 avril | 2003 A | 30 mai | 2003 |
 | Allemagne<sup>**</sup> | 6 septembre | 1991 | 6 octobre | 1991 |
 | Andorre<sup>*</sup> | 27 juin | 2006 A | 27 juillet | 2006 |
+| Angola | 21 septembre | 2020 A | 21 octobre | 2020 |
 | Antigua-et-Barbuda | 4 août | 1993 A | 3 septembre | 1993 |
-| Arabie Saoudite | 7 janvier | 2009 A | 6 février | 2009 |
+| Arabie Saoudite<sup>*</sup> | 7 janvier | 2009 A | 6 février | 2009 |
 | Argentine<sup>*</sup> | 6 avril | 1989 | 6 mai | 1989 |
 | Arménie | 24 août | 1993 A | 23 septembre | 1993 |
 | Australie | 22 septembre | 1987 | 22 octobre | 1987 |
@@ -457,6 +458,7 @@ Champ d’application le 20 mai 2020
 | Colombie | 28 mars | 2003 A | 27 avril | 2003 |
 | Communauté européenne de l’énergie atomique (CEEA/EURATOM)<sup>* **</sup> | 6 septembre | 1991 | 6 octobre | 1991 |
 | Comores | 18 mai | 2007 A | 17 juin | 2007 |
+| Congo (Brazzaville) | 3 septembre | 2021 | 3 octobre | 2021 |
 | Congo (Kinshasa) | 21 septembre | 2004 A | 21 octobre | 2004 |
 | Corée (Sud)<sup>*</sup> | 7 avril | 1982 | 8 février | 1987 |
 | Costa Rica | 2 mai | 2003 A | 1<sup>er</sup> juin | 2003 |
@@ -525,7 +527,7 @@ Champ d’application le 20 mai 2020
 | Mongolie | 28 mai | 1986 | 8 février | 1987 |
 | Monténégro | 21 mars | 2007 S | 3 juin | 2006 |
 | Mozambique<sup>*</sup> | 3 mars | 2003 A | 2 mars | 2003 |
-| Myanmar | 6 décembre | 2016 A | 5 janvier | 2017 |
+| Myanmar<sup>*</sup> | 6 décembre | 2016 A | 5 janvier | 2017 |
 | Namibie | 2 octobre | 2002 A | 1<sup>er</sup> novembre | 2002 |
 | Nauru | 12 août | 2005 A | 11 septembre | 2005 |
 | Nicaragua | 10 décembre | 2004 A | 9 janvier | 2005 |
@@ -560,7 +562,7 @@ Champ d’application le 20 mai 2020
 | Russie | 25 mai | 1983 | 8 février | 1987 |
 | Rwanda | 28 juin | 2002 A | 28 juillet | 2002 |
 | Saint-Kitts-et-Nevis | 29 août | 2008 A | 28 septembre | 2008 |
-| Sainte-Lucie | 14 septembre | 2012 A | 14 octobre | 2012 |
+| Sainte-Lucie<sup>*</sup> | 14 septembre | 2012 A | 14 octobre | 2012 |
 | Saint-Marin | 19 janvier | 2015 A | 18 février | 2015 |
 | Sénégal | 3 novembre | 2003 A | 3 décembre | 2003 |
 | Serbie | 5 février | 2002 S | 27 avril | 1992 |
@@ -587,7 +589,8 @@ Champ d’application le 20 mai 2020
 | Vietnam<sup>*</sup> | 4 octobre | 2012 A | 3 novembre | 2012 |
 | Yémen | 31 mai | 2007 A | 30 juin | 2007 |
 | Zambie | 7 novembre | 2016 A | 7 décembre | 2016 |
-| * Réserves et déclarations.** ObjectionsLes réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org/ > Français > Ressources > Traités > Traités adoptés sous les auspices de l’AIEA, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| Zimbabwe | 20 septembre | 2021 A | 20 octobre | 2021 |
+| * Réserves et déclarations.** ObjectionsLes réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org/ > Français > Ressources > Traités > Traités adoptés sous les auspices de l’AIEA, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: Nouvelle teneur selon le ch. 1 de l’Am. du 8 juil. 2005, approuvé par l’Ass. féd. le 13 juin 2008, en vigueur pour la Suisse depuis le 8 mai 2016 (RO 2016 1487; FF 2008 1041).
 [^2]: L’Am. du 8 juil. 2005 (RS 0.732.031.1; RO 2016 1487) est inséré dans ce texte mais n’est applicable que pour les Etats l’ayant ratifié. Voir en conséquence son propre champ d’application.
