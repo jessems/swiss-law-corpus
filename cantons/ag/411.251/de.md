@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.251"
 title: "Verordnung über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/1580/de"
+version: "2022-04-08"
+source: "https://www.lexfind.ch/tolv/215283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/609"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Beteiligung der Gemeinden am Personalaufwand
 der Volksschulen und Kindergärten *
 (Gemeindebeteiligungsverordnung, GbV)
-Vom 16. November 2005 (Stand 1. Januar 2020)
+Vom 16. November 2005 (Stand 8. April 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 Abs. 2 des Dekrets über die Beteiligung am Personalaufwand der
@@ -29,32 +29,41 @@ beschliesst:
 
 Ausschluss der Kostenbeteiligung der Gemeinden
 a) Generell *
-1 Der Kanton übernimmt den vollen Personalaufwand für die Erteilung des lehrplanmässigen Instrumentalunterrichts, die regionalen Integrations- und Berufsfindungsklassen, die regionalen Integrationskurse, die Einschulungsvorbereitungskurse sowie in Bezug auf diejenigen Ressourcen, die im Rahmen der Zusatzkomponente 1 gemäss Verordnung über die Ressourcierung der Volksschule (Ressourcenverordnung) vom 20. März 2019 anfallen. *
+1
+Der Kanton übernimmt den vollen Personalaufwand für die Erteilung des lehrplanmässigen Instrumentalunterrichts, die regionalen Integrations- und Berufsfindungsklassen, die regionalen Integrationskurse, die Einschulungsvorbereitungskurse sowie
+in Bezug auf diejenigen Ressourcen, die im Rahmen der Zusatzkomponente 1 gemäss Verordnung über die Ressourcierung der Volksschule (Ressourcenverordnung)
+vom 20. März 2019 anfallen. *
 a) * …
 b) * …
 c) * …
 d) * …
-
-1)
-
-SAR 411.250
-
-* Änderungstabellen am Schluss des Erlasses
-AGS 2005 S. 700
-
-1
-
-411.251
 e) * …
 f) * …
 g) * …
 h) * …
 i) * …
-2…*
+1)
+
+SAR 411.250
+
+* Änderungstabellen am Schluss des Erlasses
+2005 S. 700
+
+1
+
+411.251
+1bis
+
+Der Kanton übernimmt ab dem 24. Februar 2022 bis Ende Schuljahr 2022/2023
+den vollen Personalaufwand für die Erteilung des Regelschulunterrichts durch Lehrund Assistenzpersonen an schutzbedürftige Schülerinnen und Schüler aus der Ukraine. *
+2
+…*
 § 3
 b) Individuell *
-1…*
-2 Der Kanton übernimmt den Anteil an den Kosten für den Personalaufwand gemäss
+1
+…*
+2
+Der Kanton übernimmt den Anteil an den Kosten für den Personalaufwand gemäss
 § 5a der Verordnung über das Schulgeld vom 16. Dezember 1985 1)
 a)
 für Schülerinnen und Schüler, die in Deutschland wohnen und die aargauische
@@ -64,7 +73,8 @@ für Schülerinnen und Schüler aus anderen Kantonen oder Ländern, die im
 Austausch mit anderen Schülerinnen und Schülern die aargauische Volksschule besuchen, nach aargauischem Recht aber nicht mehr schulpflichtig sind.
 § 4
 Inkrafttreten
-1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2006 in Kraft.
+1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2006 in Kraft.
 
 Aarau, 16. November 2005
 
@@ -104,6 +114,7 @@ Beschluss
 20.03.2019
 20.03.2019
 20.03.2019
+06.04.2022
 
 Inkrafttreten
 01.01.2010
@@ -126,6 +137,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+08.04.2022
 
 Element
 Erlasstitel
@@ -148,6 +160,7 @@ Erlasstitel
 § 2 Abs. 1, lit. i)
 § 2 Abs. 2
 §3
+§ 2 Abs. 1bis
 
 Änderung
 geändert
@@ -170,28 +183,30 @@ aufgehoben
 aufgehoben
 aufgehoben
 Titel geändert
+eingefügt
 
 AGS Fundstelle
-AGS2010 S.28
-AGS2010 S. 28
-AGS2010 S. 28
-AGS2010 S. 28
-AGS 2011/3-30
-AGS 2012/7-13
-AGS 2012/7-13
-AGS 2014/3-14
-AGS 2015/2-3
-AGS 2016/3-8
-AGS 2016/3-9
-AGS 2019/6-01
-AGS 2019/6-01
-AGS 2019/6-01
-AGS 2019/6-01
-AGS 2019/6-01
-AGS 2019/6-01
-AGS 2019/6-01
-AGS 2019/6-01
-AGS 2019/6-01
+2010 S.28
+2010 S. 28
+2010 S. 28
+2010 S. 28
+2011/3-30
+2012/7-13
+2012/7-13
+2014/3-14
+2015/2-03
+2016/3-08
+2016/3-09
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2019/6-01
+2022/09-01
 
 3
 
@@ -215,6 +230,7 @@ Erlasstitel
 § 2 Abs. 1, lit. h)
 § 2 Abs. 1, lit. i)
 § 2 Abs. 1, lit. i)
+§ 2 Abs. 1bis
 § 2 Abs. 2
 § 2 Abs. 2
 §3
@@ -239,6 +255,7 @@ Beschluss
 20.03.2019
 27.06.2012
 20.03.2019
+06.04.2022
 26.03.2014
 20.03.2019
 20.03.2019
@@ -261,6 +278,7 @@ Inkrafttreten
 01.01.2020
 01.08.2013
 01.01.2020
+08.04.2022
 01.08.2014
 01.01.2020
 01.01.2020
@@ -284,28 +302,30 @@ aufgehoben
 eingefügt
 aufgehoben
 eingefügt
+eingefügt
 aufgehoben
 Titel geändert
 aufgehoben
 
 AGS Fundstelle
-AGS2010 S.28
-AGS 2019/6-01
-AGS 2011/3-30
-AGS 2019/6-01
-AGS 2019/6-01
-AGS 2016/3-8
-AGS 2019/6-01
-AGS 2019/6-01
-AGS2010 S. 28
-AGS 2015/2-3
-AGS 2016/3-9
-AGS2010 S. 28
-AGS 2012/7-13
-AGS 2019/6-01
-AGS 2012/7-13
-AGS 2019/6-01
-AGS 2014/3-14
-AGS 2019/6-01
-AGS 2019/6-01
-AGS2010 S. 28
+2010 S.28
+2019/6-01
+2011/3-30
+2019/6-01
+2019/6-01
+2016/3-08
+2019/6-01
+2019/6-01
+2010 S. 28
+2015/2-03
+2016/3-09
+2010 S. 28
+2012/7-13
+2019/6-01
+2012/7-13
+2019/6-01
+2022/09-01
+2014/3-14
+2019/6-01
+2019/6-01
+2010 S. 28
