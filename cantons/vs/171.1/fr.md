@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "fr"
-version: "2021-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2898/show_as_json"
+version: "2022-04-08"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/3021/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'organisation des Conseils et les rapports entre les pouvoirs
 
 (LOCRP)
 
-du 28.03.1996 (état 01.06.2021)
+du 28.03.1996 (état 08.04.2022)
 
 Le Grand Conseil du canton du Valais
 
@@ -574,6 +574,14 @@ ordonne:
 <sup>2</sup> Le huis-clos peut être décrété lorsque les circonstances l'exigent.
 
 <sup>3</sup> Les organes du Grand Conseil aident les médias à rendre compte des débats parlementaires.
+
+###### Art. 65a \* Obligation de présenter un certificat COVID-19 pour accéder à la salle et à la tribune du Grand Conseil
+
+<sup>1</sup> L’accès à la salle et à la tribune du Grand Conseil est réservé lors des sessions parlementaires aux personnes âgées de 16 ans ou plus sur présentation d’un certificat COVID-19 valide conformément à l’article 6a de la loi fédérale sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l’épidémie de COVID-19 (Loi COVID-19). Le bureau du Grand Conseil peut suspendre cette mesure si la situation épidémiologique le permet.
+
+<sup>2</sup> Pour les personnes qui doivent avoir accès aux séances du Grand Conseil, les coûts des tests éventuellement nécessaires à l’établissement du certificat sont remboursés. Le bureau du Grand Conseil détermine les catégories de personnes ayant droit au remboursement.
+
+<sup>3</sup> Le service parlementaire règle les modalités du contrôle des certificats.
 
 ###### Art. 66 Quorum
 
@@ -1429,6 +1437,7 @@ RCV RO/AGS 1997 f 7, 266 | d 8, 275
 | 09.09.2020 | 01.06.2021 | Art. 94 al. 1<sup>ter</sup> | introduit | RO/AGS 2021-063, 2021-064 |
 | 09.09.2020 | 01.06.2021 | Art. 94 al. 2 | modifié | RO/AGS 2021-063, 2021-064 |
 | 09.09.2020 | 01.06.2021 | Art. 100 al. 3 | modifié | RO/AGS 2021-063, 2021-064 |
+| 10.03.2022 | 08.04.2022 | Art. 65a | introduit | RO/AGS 2022-027 |
 
 # Tableau des modifications par disposition
 
@@ -1496,6 +1505,7 @@ RCV RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 63 al. 4 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 45/2008, 8/2009 |
 | Art. 64 al. 1 | 28.06.2001 | 01.05.2002 | modifié | BO/Abl. 33/2001 |
 | Art. 64 al. 4 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 45/2008, 8/2009 |
+| Art. 65a | 10.03.2022 | 08.04.2022 | introduit | RO/AGS 2022-027 |
 | Art. 66 al. 3 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 45/2008, 8/2009 |
 | Art. 69 al. 3 | 28.06.2001 | 01.05.2002 | introduit | BO/Abl. 33/2001 |
 | Art. 70a | 28.06.2001 | 01.05.2002 | introduit | BO/Abl. 33/2001 |

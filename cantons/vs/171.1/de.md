@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "de"
-version: "2021-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2898/show_as_json"
+version: "2022-04-08"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/3021/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Räte und die Beziehungen zwischen den Gewa
 
 (GORBG)
 
-vom 28.03.1996 (Stand 01.06.2021)
+vom 28.03.1996 (Stand 08.04.2022)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -574,6 +574,14 @@ verordnet:
 <sup>2</sup> Wenn die Umstände es erfordern, kann die geheime Beratung beschlossen werden.
 
 <sup>3</sup> Die Organe des Grossen Rates sind den Medien bei der Berichterstattung über die parlamentarischen Beratungen behilflich.
+
+###### Art. 65a \* Covid-19-Zertifikatspflicht im Saal und auf der Tribüne des Grossen Rates
+
+<sup>1</sup> Der Zutritt zum Saal und zur Tribüne des Grossen Rates ist während der Sessionen des Parlaments Personen ab 16 Jahren vorbehalten, die ein gültiges Covid-19-Zertifikat gemäss Artikel 6a des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) vorweisen können. Das Büro des Grossen Rates kann diese Massnahme aussetzen, wenn die epidemiologische Lage dies zulässt.
+
+<sup>2</sup> Für Personen, die Zutritt zu den Sitzungen des Grossen Rates haben müssen, werden die Kosten für Tests, die für die Ausstellung der Zertifikate unter Umständen erforderlich sind, erstattet. Das Büro des Grossen Rates bestimmt die Personengruppen, die Anspruch auf Erstattung haben.
+
+<sup>3</sup> Der Parlamentsdienst regelt die Modalitäten der Zertifikatskontrolle.
 
 ###### Art. 66 Quorum
 
@@ -1429,6 +1437,7 @@ CSW RO/AGS 1997 f 7, 266 | d 8, 275
 | 09.09.2020 | 01.06.2021 | Art. 94 Abs. 1<sup>ter</sup> | eingefügt | RO/AGS 2021-063, 2021-064 |
 | 09.09.2020 | 01.06.2021 | Art. 94 Abs. 2 | geändert | RO/AGS 2021-063, 2021-064 |
 | 09.09.2020 | 01.06.2021 | Art. 100 Abs. 3 | geändert | RO/AGS 2021-063, 2021-064 |
+| 10.03.2022 | 08.04.2022 | Art. 65a | eingefügt | RO/AGS 2022-027 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1496,6 +1505,7 @@ CSW RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 63 Abs. 4 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 45/2008, 8/2009 |
 | Art. 64 Abs. 1 | 28.06.2001 | 01.05.2002 | geändert | BO/Abl. 33/2001 |
 | Art. 64 Abs. 4 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 45/2008, 8/2009 |
+| Art. 65a | 10.03.2022 | 08.04.2022 | eingefügt | RO/AGS 2022-027 |
 | Art. 66 Abs. 3 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 45/2008, 8/2009 |
 | Art. 69 Abs. 3 | 28.06.2001 | 01.05.2002 | eingefügt | BO/Abl. 33/2001 |
 | Art. 70a | 28.06.2001 | 01.05.2002 | eingefügt | BO/Abl. 33/2001 |
