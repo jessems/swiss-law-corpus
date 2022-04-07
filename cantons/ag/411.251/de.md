@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.251"
 title: "Verordnung über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.251/versions/2754/show_as_json"
+version: "2022-04-08"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.251/versions/3174/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/609"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Beteiligung der Gemeinden am Personalaufwand der Volkssc
 
 (Gemeindebeteiligungsverordnung, GbV)
 
-Vom 16.11.2005 (Stand 01.01.2020)
+Vom 16.11.2005 (Stand 08.04.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -38,6 +38,8 @@ beschliesst:
 - g) \* …
 - h) \* …
 - i) \* …
+
+<sup>1<sup>bis</sup></sup> Der Kanton übernimmt ab dem 24. Februar 2022 bis Ende Schuljahr 2022/2023 den vollen Personalaufwand für die Erteilung des Regelschulunterrichts durch Lehr- und Assistenzpersonen an schutzbedürftige Schülerinnen und Schüler aus der Ukraine. \*
 
 <sup>2</sup> … \*
 
@@ -93,6 +95,7 @@ Dr. Grünenfelder
 | 20.03.2019 | 01.01.2020 | § 2 Abs. 1, lit. i) | aufgehoben | 2019/6-01 |
 | 20.03.2019 | 01.01.2020 | § 2 Abs. 2 | aufgehoben | 2019/6-01 |
 | 20.03.2019 | 01.01.2020 | § 3 | Titel geändert | 2019/6-01 |
+| 06.04.2022 | 08.04.2022 | § 2 Abs. 1<sup>bis</sup> | eingefügt | 2022/09-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -115,6 +118,7 @@ Dr. Grünenfelder
 | § 2 Abs. 1, lit. h) | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 2 Abs. 1, lit. i) | 27.06.2012 | 01.08.2013 | eingefügt | 2012/7-13 |
 | § 2 Abs. 1, lit. i) | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
+| § 2 Abs. 1<sup>bis</sup> | 06.04.2022 | 08.04.2022 | eingefügt | 2022/09-01 |
 | § 2 Abs. 2 | 26.03.2014 | 01.08.2014 | eingefügt | 2014/3-14 |
 | § 2 Abs. 2 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 3 | 20.03.2019 | 01.01.2020 | Titel geändert | 2019/6-01 |
