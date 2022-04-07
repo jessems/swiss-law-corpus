@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.100"
 title: "Legge sull’ordinamento degli impiegati dello Stato e dei docenti"
 lang: "it"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/215124/it"
+version: "2022-04-08"
+source: "https://www.lexfind.ch/tolv/215204/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21864"
 format: "pdf"
 ---
@@ -712,7 +712,7 @@ al massimo 10 giorni lavorativi all’anno, con presentazione di un certificato 
 g) per decesso del coniuge, del partner registrato, del convivente o di figli 5 giorni lavorativi;72
 h) per decesso dei genitori, di fratelli o sorelle 3 giorni lavorativi;
 i)
-…73
+…;73
 bis
 i ) per gravi problemi di salute di un figlio dovuti a malattia o infortunio a un’indennità di assistenza
 ai sensi degli art. 16n-16s LIPG, al massimo di 14 settimane. Il congedo può essere esercitato
@@ -757,7 +757,7 @@ Lett. modificata dalla L 1.6.2021; in vigore dal 6.8.2021 - BU 2021, 241.
 73 Lett. abrogata dalla L 26.1.2022; in vigore dal 1.7.2021 - BU 2022, 74; precedente modifica: BU 2018,
 69.
 74 Lett. introdotta dalla L 26.1.2022; in vigore dal 1.7.2021 - BU 2022, 74.
-75 Lett. modificata dalla L 26.1.2022; in vigore dal 1.7.2021 - BU 2022, 74; precendente modifica: BU 2018,
+75 Lett. modificata dalla L 26.1.2022; in vigore dal 1.7.2021 - BU 2022, 74; precedente modifica: BU 2018,
 69.
 76 Lett. modificata dalla L 1.6.2021; in vigore dal 6.8.2021 - BU 2021, 241; precedente modifica: BU 2012,
 418.
@@ -1286,8 +1286,13 @@ secondo il cpv. 2.
 prevenire gli abusi.
 5I sistemi di sorveglianza o di controllo, se sono necessari per altre ragioni, devono essere concepiti
 e disposti in modo da non pregiudicare la salute e la libertà di movimento dei dipendenti.
+Gestione della documentazione del dipendente pubblico deceduto o scomparso
+Art. 84g141 1L’accesso all’ufficio e alla postazione di lavoro elettronica in caso di decesso o
+scomparsa di un dipendente pubblico è disciplinato mediante regolamento.
+2Contro le decisioni sulle richieste di accesso ai documenti personali o privati da parte di terzi è dato
+ricorso alla Commissione cantonale per la protezione dei dati e la trasparenza.
 Conservazione dei dati
-Art. 84g141 1I dati dei candidati non assunti sono eliminati dopo tre mesi dal termine della procedura
+Art. 84h142 1I dati dei candidati non assunti sono eliminati dopo tre mesi dal termine della procedura
 di assunzione, ad eccezione della lettera di candidatura e dei dati anagrafici ivi contenuti che, in
 quanto corrispondenza indirizzata al datore di lavoro, sono conservati per un anno.
 2I dati personali dei dipendenti possono essere conservati dieci anni dalla fine del rapporto
@@ -1298,10 +1303,10 @@ l’allocazione organizzativa, la funzione ricoperta, l’entrata in servizio e 
 dipendente.
 4I dati del personale possono essere conservati in forma anonimizzata a scopo statistico.
 Diritto suppletivo
-Art. 84h142 Rimangono riservate le disposizioni della legge sulla protezione dei dati personali del 9
+Art. 84i143 Rimangono riservate le disposizioni della legge sulla protezione dei dati personali del 9
 marzo 1987.
 Disposizioni esecutive
-Art. 84i143 Il Consiglio di Stato disciplina i particolari, segnatamente i diritti e le modalità di accesso
+Art. 84j144 Il Consiglio di Stato disciplina i particolari, segnatamente i diritti e le modalità di accesso
 ai sistemi d’informazione tramite procedura di richiamo, la digitalizzazione dei documenti cartacei,
 le modalità di conservazione, le misure di sicurezza dei dati e la procedura di analisi dei dati
 sull’utilizzo dell’infrastruttura elettronica secondo l’art. 84f.
@@ -1321,6 +1326,19 @@ Art. 86
 La presente legge abroga la legge sull’ordinamento degli impiegati dello Stato e dei
 docenti del 24 novembre 1987. Sono inoltre abrogati gli art. 32, 80bis, 81, 84, 123 e 157 della legge
 della scuola del 29 maggio 1958, l’art. 7 della legge sugli onorari dei magistrati del 14 maggio 1973,
+
+Art. modificato dalla L 26.1.2022; in vigore dal 8.4.2022 - BU 2022, 86; precedente modifica: BU 2018,
+337.
+142 Art. modificato dalla L 26.1.2022; in vigore dal 8.4.2022 - BU 2022, 86; precedente modifica: BU 2018,
+337.
+143 Art. modificato dalla L 26.1.2022; in vigore dal 8.4.2022 - BU 2022, 86; precedente modifica: BU 2018,
+337.
+144 Art. introdotto dalla L 26.1.2022; in vigore dal 8.4.2022 - BU 2022, 86.
+141
+
+21
+
+173.100
 l’art. 8 della legge generale sul registro fondiario del 2 febbraio 1933 e gli art. 8 e 9 della legge
 cantonale di attuazione della legge federale sull’esecuzione e sul fallimento dell’8 marzo 1911.
 C. Diritto suppletorio
@@ -1329,16 +1347,6 @@ Per quanto non previsto dalla presente legge, si applicano le disposizioni del C
 delle obbligazioni quale diritto pubblico suppletorio.
 IL CONSIGLIO DI STATO
 ordina
-
-Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
-Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
-143 Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
-141
-142
-
-21
-
-173.100
 La legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 e le modifiche
 del 15 marzo 1995 della legge sugli stipendi degli impiegati dello Stato e dei docenti del 5 novembre
 1954 sono pubblicate nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entrano in vigore:
