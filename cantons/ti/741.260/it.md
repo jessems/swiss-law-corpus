@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "741.260"
 title: "Regolamento del Fondo per le energie rinnovabili"
 lang: "it"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208346/it"
+version: "2022-04-08"
+source: "https://www.lexfind.ch/tolv/215203/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22741"
 format: "pdf"
 ---
 
 741.260
-
 Regolamento
 del Fondo per le energie rinnovabili
 (RFER)
@@ -64,14 +63,17 @@ sono così suddivisi:3
 
 Contributi unici per la costruzione di impianti (CU)
 Contributi unici per la costruzione di impianti fotovoltaici (CU-FV)
-Incentivi per progetti di ricerca in campo energetico e per la consulenza in ambito di
-efficienza e risparmio energetico, fino ad un massimo di fr. 650’000.– annui
+Incentivi per progetti di ricerca in campo energetico e per la consulenza in ambito di efficienza
+e risparmio energetico, fino ad un massimo di fr. 650’000.– annui
 Oneri dell’amministrazione cantonale, fino ad un massimo di fr. 350’000.– annui
 
 4%
 2Il Consiglio di Stato si riserva di modificare la ripartizione di cui al cpv. 1, in funzione dell’evoluzione
 
 della situazione e delle effettive esigenze.
+3Parte del contributo straordinario a favore del FER, approvato col decreto legislativo concernente
+
+lo stanziamento di un contributo straordinario di 5 milioni di franchi a favore del fondo cantonale per
 
 Ingresso modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417.
 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2016,
@@ -84,9 +86,6 @@ Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precede
 1
 
 741.260
-3Parte del contributo straordinario a favore del FER, approvato col decreto legislativo concernente
-
-lo stanziamento di un contributo straordinario di 5 milioni di franchi a favore del fondo cantonale per
 le energie rinnovabili del 4 maggio 2021, è destinato ad evadere le richieste in lista di attesa al
 momento della sua entrata in vigore.4
 Finanziamento ai Comuni
@@ -131,7 +130,7 @@ della Divisione delle risorse (DR) sino a
 fr. 100’000.–
 –
 del Consiglio di Stato per gli importi superiori ai
-fr. 100’000.–
+fr. 100’000.–.
 2La competenza per la concessione dei finanziamenti per progetti di ricerca e per la consulenza in
 ambito di efficienza e risparmio energetico è:
 –
@@ -157,6 +156,7 @@ di consumo globale di cui all’art. 2.
 4L’anno successivo al riversamento dell’acconto dei contributi, il Dipartimento del territorio stabilisce
 gli importi dovuti sulla base dei dati aggiornati relativi al consumo globale effettivo, li notifica ai
 Comuni entro il 31 ottobre e allestisce i relativi conguagli.8
+
 Cpv. introdotto dal R 25.8.2021; in vigore dal 1.9.2021 - BU 2021, 267.
 Cpv. modificato dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
 6 Cpv. modificato dal R 23.12.2020; in vigore dal 1.1.2021 - BU 2020, 407.
@@ -169,7 +169,6 @@ Cpv. modificato dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
 2
 
 741.260
-
 Valutazione delle richieste degli incentivi cantonali
 1La Commissione consultiva (CC-FER) valuta:
 Art. 7
@@ -223,6 +222,7 @@ prima dell’inizio dei lavori in forma cartacea oppure elettronica. La priorit�
 l’evasione delle richieste d’incentivo cantonale è determinata dalla data di inoltro delle stesse: per i
 formulari cartacei fa stato il timbro postale, mentre per la procedura elettronica fa stato la data di
 invio.15
+
 Lett. modificata dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
 Cpv. modificato dal R 23.12.2020; in vigore dal 1.1.2021 - BU 2020, 407; precedenti modifiche: BU
 2017, 417; BU 2019, 388.
@@ -272,7 +272,7 @@ installata non superiore a 50 kW.
 o altri contributi, l’importo concesso per la RIC-TI sarà ridotto ad effettiva copertura dei costi
 d’investimento riconosciuti secondo i criteri stabiliti a livello federale.
 6bisGli impianti fotovoltaici per i quali è stato richiesto il contributo unico cantonale secondo le
-disposizioni dell’art 21 cpv. 1bis e 1ter sono esclusi dalla RIC-TI. La scelta del sistema di
+disposizioni dell’art. 21 cpv. 1bis e 1ter sono esclusi dalla RIC-TI. La scelta del sistema di
 incentivazione deve essere comunicata al momento dell’inoltro della richiesta preliminare.
 7È possibile annunciarsi contemporaneamente sia al programma federale (RIC) che a quello
 cantonale (RIC-TI), ma all’ottenimento della decisione cantonale il proprietario deve provvedere,
@@ -402,8 +402,10 @@ che necessitano di più tempo per la realizzazione dell’impianto di produzione
 verranno valutati di caso in caso dall’autorità competente, dopo una richiesta formale da parte del
 proprietario, da inviare al più tardi 1 mese prima della scadenza.
 3…29
-…30
 Art. 23
+
+…30
+
 Allacciamento alla rete
 Art. 2431 1La notifica di messa in esercizio deve essere inoltrata al più tardi 3 mesi dopo l’effettivo
 allacciamento alla rete. Notifiche di messa in esercizio presentate tardivamente possono
@@ -414,8 +416,7 @@ Sono esclusi gli impianti fotovoltaici.
 Ammontare del contributo unico
 Art. 2532 1Per gli impianti realizzati ai sensi dell’art. 20 cpv. 1, il contributo unico CU ammonta al
 20% dell’importo calcolato sulla base delle tariffe definite dal sistema di rimunerazione per
-l’immissione di elettricità (SRI) a livello federale, fino ad un massimo di
-
+l’immissione di elettricità (SRI) a livello federale, fino ad un massimo di fr. 500’000. –, mentre per il
 Art. modificato dal R 25.8.2021; in vigore dal 1.9.2021 - BU 2021, 267; precedenti modifiche: BU 2014,
 401; BU 2016, 175; BU 2017, 417; BU 2018, 178.
 27 Art. abrogato dal R 25.8.2021; in vigore dal 1.9.2021 - BU 2021, 267; precedenti modifiche: BU 2014,
@@ -425,15 +426,22 @@ Art. modificato dal R 25.8.2021; in vigore dal 1.9.2021 - BU 2021, 267; preceden
 30 Art. abrogato dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
 31 Art. modificato dal R 25.8.2021; in vigore dal 1.9.2021 - BU 2021, 267; precedenti modifiche: BU 2014,
 401; BU 2016, 175; BU 2017, 417.
-32 Art. modificato dal R 25.8.2021; in vigore dal 1.9.2021 - BU 2021, 267; precedenti modifiche: BU 2016,
-175; BU 2017, 417.
+32 Art. modificato dal R 6.4.2022; in vigore dal 8.4.2022 - BU 2022, 91; precedenti modifiche: BU 2016,
+175; BU 2017, 417; BU 2021, 267.
 26
 
 6
 
 741.260
-fr. 500’000.–, mentre il contributo unico CU-FV ammonta a 1/3 dell’importo calcolato sulla base delle
-tariffe definite a livello federale fino ad un massimo di fr. 250’000.–.
+contributo unico CU-FV valgono i seguenti importi definiti in base alla data di messa in esercizio e
+calcolati sulla base delle tariffe definite a livello federale (RU-CH) fino ad un massimo di fr. 250’000.
+–:
+a) CU-FV per impianti messi in esercizio fino al 31 marzo 2022:
+– 1/3 della RU-CH;
+b) CU-FV per impianti messi in esercizio a partire dal 1° aprile 2022:
+– impianti di potenza nominale fino a 30 kW: 50% della RU-CH;
+– impianti di potenza nominale superiore a 30 kW: 50% della RU-CH fino a 30 kW di potenza
+nominale a cui si somma 1/3 della RU-CH per la restante potenza nominale dell’impianto.
 2Per gli impianti realizzati ai sensi dell’art. 20 cpv. 2, il contributo unico ammonta al 30% dell’importo
 calcolato sulla base delle tariffe definite dal sistema di rimunerazione per l’immissione di elettricità (SRI)
 a livello federale, fino ad un massimo di fr. 250’000.– per gli impianti fotovoltaici e di fr. 500’000.– per
@@ -477,9 +485,6 @@ Incentivi per la consulenza
 Art. 29
 L’incentivo ottenibile può raggiungere al massimo il 50% dei costi riconosciuti, ritenuto
 un massimo di fr. 50’000.–.
-Capitolo settimo
-Finanziamento ai Comuni
-Sostegno alle attività comunali nell’ambito dell’efficienza e del risparmio energetico
 
 Cpv. modificato dal R 25.8.2021; in vigore dal 1.9.2021 - BU 2021, 267; precedenti modifiche: BU 2016,
 175; BU 2017, 417.
@@ -492,6 +497,9 @@ Cpv. modificato dal R 25.8.2021; in vigore dal 1.9.2021 - BU 2021, 267; preceden
 7
 
 741.260
+Capitolo settimo
+Finanziamento ai Comuni
+Sostegno alle attività comunali nell’ambito dell’efficienza e del risparmio energetico
 Art. 3038 1Ai Comuni, per l’ottenimento dei contributi calcolati in base alla chiave di riparto ai sensi
 dell’art. 4 cpv. 1, vengono riconosciuti attività ed investimenti nei seguenti ambiti:
 a) risanamento del proprio parco immobiliare e di quello in comproprietà;
@@ -537,10 +545,7 @@ Art. 3243 1I progetti in lista di attesa secondo l’art. 12 cpv. 10 passeranno 
 contributo unico secondo le disposizioni presenti nel capitolo quinto.
 2I progetti in lista di attesa secondo l’art. 12 cpv. 11 passeranno automaticamente al contributo unico
 secondo le disposizioni presenti nell’art. 25 cpv. 2 al netto di eventuali contributi già versati.
-3Gli impianti che hanno ricevuto una decisione preliminare positiva prima del 31 dicembre 2020 ma
-che non sono ancora stati accettati definitivamente nel programma cantonale, potranno ricevere la
-RIC-TI unicamente se la potenza del generatore elettrico è inferiore o uguale a 100 kVA.
-Entrata in vigore
+
 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2014,
 401.
 39 Cpv. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417.
@@ -554,6 +559,11 @@ Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precede
 8
 
 741.260
+3Gli impianti che hanno ricevuto una decisione preliminare positiva prima del 31 dicembre 2020 ma
+
+che non sono ancora stati accettati definitivamente nel programma cantonale, potranno ricevere la
+RIC-TI unicamente se la potenza del generatore elettrico è inferiore o uguale a 100 kVA.
+Entrata in vigore
 Art. 33
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
 ed entra in vigore il 1° aprile 2014.
