@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.322"
 title: "Verordnung über die Ressourcierung der Volksschule"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211345/de"
+version: "2022-04-08"
+source: "https://www.lexfind.ch/tolv/215285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1831"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Ressourcierung der Volksschule
 (Ressourcenverordnung)
-Vom 20. März 2019 (Stand 1. Januar 2022)
+Vom 20. März 2019 (Stand 8. April 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 14, 14a Abs. 3, 15 Abs. 6 sowie 91 Abs. 1 des Schulgesetzes vom
@@ -150,19 +150,18 @@ Härtefall
 1 Das BKS kann auf begründetes Gesuch des Schulträgers im Härtefall ausnahmsweise für eine beschränkte Zeit situationsadäquat zusätzliche Ressourcen zu den Ressourcenkontingenten zuteilen.
 2 Die Zuteilung bedarf einer vorgängigen detaillierten Überprüfung der Situation
 durch das BKS und einer Klärung, ob alle Handlungsmöglichkeiten der Schule ausgeschöpft wurden.
+3 Das BKS teilt den Schulträgern ab dem 24. Februar 2022 bis Ende Schuljahr
+2022/2023 für schutzbedürftige Schülerinnen und Schüler aus der Ukraine zusätzliche
+Ressourcen zu. Absatz 2 kommt dabei nicht zur Anwendung. *
+
+4
+
+421.322
 § 11
 Instrumentalunterricht
 1 Die Ressourcierung des Instrumentalunterrichts erfolgt gemäss der Verordnung über
 den Instrumentalunterricht vom 27. Juni 2001 1).
 2 Das BKS kann im Rahmen der Begabtenförderung zusätzliche Ressourcen zuteilen.
-
-1)
-
-4
-
-SAR 421.391
-
-421.322
 § 12
 Schulleitungen
 1 Die Ressourcierung für die Schulleitungen basiert auf den Vollzeitäquivalenten der
@@ -190,20 +189,22 @@ Schulträgern oder bei öffentlichen, im schulischen Bereich tätigen Verbänden
 auf die betreffenden Schulträger beziehungsweise Verbände transferieren.
 2 Die Menge der zu transferierenden Ressourcen ist zwischen den beteiligten Schulträgern beziehungsweise zwischen dem beteiligten Schulträger und dem beteiligten
 Verband zu vereinbaren. Das BKS gibt dazu entsprechende Empfehlungen ab.
+
+1)
+
+SAR 421.391
+
+5
+
+421.322
 3 Vorbehalten bleiben die in der Verordnung über das Schulgeld vom 16. Dezember
+
 1985 1) geregelten Schulgelder, mit denen im Wesentlichen die Anlage- und Betriebskosten der Schulinfrastruktur abgegolten werden.
 § 15
 Uneinigkeit
 1 Können sich die Schulträger über die zu transferierenden Ressourcen nicht einigen,
 entscheidet das BKS in erster Instanz.
 
-1)
-
-SAR 403.151
-
-5
-
-421.322
 6. Ressourcenkontrolle
 § 16
 Ressourceneinsatz
@@ -235,6 +236,13 @@ Datenschutz
 1 Der Kanton darf bei den Gemeinden zur Ressourcenkontrolle Namenslisten der
 Schülerinnen und Schüler anfordern.
 
+1)
+
+6
+
+SAR 403.151
+
+421.322
 7. Überführung
 § 19
 Ressourcen pro Schülerin und Schüler
@@ -244,12 +252,7 @@ entsprechender Beschlüsse des Grossen Rats.
 § 20
 Verschiebungen in einzelnen Schulen
 1 Die Überführung erfolgt gestaffelt in zwei Schritten.
-
-6
-
-421.322
 2 Beim ersten Schritt der Überführung vom Schuljahr 2019/20 ins Schuljahr 2020/21
-
 werden Ressourcenreduktionen aufgrund der Systemüberführung von der bisherigen
 zur neuen Ressourcensteuerung auf 6 % der Ressourcenkontingente begrenzt. Ressourcenerhöhungen werden im Verhältnis zu sämtlichen Ressourcenreduktionen begrenzt.
 3 Der zweite Schritt zur vollständigen Überführung erfolgt im Übergang vom Schuljahr 2021/22 ins Schuljahr 2022/23.
@@ -266,6 +269,10 @@ Kenntnis gebracht.
 Übergangsbestimmung Französischunterricht
 1 Im Schuljahr 2020/21 erhöht sich der Wert pro Abteilung gesprochener Wochenlektionen an der Primarschule um einen Sechstel für den Französischunterricht an der
 6. Klasse.
+
+7
+
+421.322
 § 24
 Inkrafttreten
 1 Diese Verordnung tritt am 1. Januar 2020 in Kraft.
@@ -279,13 +286,10 @@ HOFMANN
 Staatsschreiberin
 TRIVIGNO
 
-7
+8
 
 421.322
 Änderungstabelle - Nach Beschluss
-
-8
-
 Beschluss
 15.01.2020
 22.04.2020
@@ -317,10 +321,13 @@ Anhang 1
 Anhang 4
 
 07.04.2021
+06.04.2022
 
 01.01.2022
+08.04.2022
 
 § 16 Abs. 2, lit. d)
+§ 10 Abs. 3
 
 Änderung
 Inhalt geändert
@@ -332,6 +339,7 @@ aufgehoben
 aufgehoben
 Name und Inhalt geändert
 aufgehoben
+eingefügt
 
 AGS Fundstelle
 2020/5-05
@@ -343,10 +351,14 @@ AGS Fundstelle
 2021/04-03
 2021/04-03
 2021/12-18
+2022/09-01
+
+9
 
 421.322
 Änderungstabelle - Nach Paragraph
 Element
+§ 10 Abs. 3
 § 12 Abs. 1
 § 12 Abs. 3
 § 12 Abs. 3, lit. a)
@@ -357,7 +369,10 @@ Element
 Anhang 1
 Anhang 4
 
+10
+
 Beschluss
+06.04.2022
 22.04.2020
 22.04.2020
 22.04.2020
@@ -369,6 +384,7 @@ Beschluss
 22.04.2020
 
 Inkrafttreten
+08.04.2022
 01.08.2021
 01.08.2021
 01.08.2021
@@ -380,6 +396,7 @@ Inkrafttreten
 01.08.2021
 
 Änderung
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -391,6 +408,7 @@ Inhalt geändert
 Name und Inhalt geändert
 
 AGS Fundstelle
+2022/09-01
 2021/04-03
 2021/04-03
 2021/04-03
@@ -400,8 +418,6 @@ AGS Fundstelle
 2021/12-18
 2020/5-05
 2021/04-03
-
-9
 
 421.322
 Anhang 1 1 (Stand 1. August 2020)
