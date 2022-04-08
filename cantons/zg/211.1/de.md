@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/106887/de"
+version: "2022-04-09"
+source: "https://www.lexfind.ch/tolv/243703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20280"
 format: "pdf"
 ---
@@ -17,10 +17,10 @@ Gesetz
 betreffend die Einführung des Schweizerischen
 Zivilgesetzbuches für den Kanton Zug *
 (EG ZGB)
-Vom 17. August 1911 (Stand 1. September 2019)
+Vom 17. August 1911 (Stand 9. April 2022)
 
 Der Kantonsrat des Kantons Zug,
-in Vollziehung des Art. 52 der Übergangsbestimmungen zum Schweizerischen Zivilgesetzbuch1),
+in Vollziehung von Art. 52 der Übergangsbestimmungen zum Schweizerischen Zivilgesetzbuch (ZGB)1), *
 beschliesst:
 
 1. Zuständige Behörden und Verfahren *
@@ -112,7 +112,7 @@ leiblichen Eltern, deren direkter Nachkommen sowie des Kindes).
 Art. 269c ZGB (Bewilligung und Aufsicht der Adoptivkindervermittlung);
 7.
 Art. 317 ZGB (Koordination auf dem Gebiet des zivilrechtlichen Kindesschutzes, des Jugendstrafrechts und der übrigen Jugendhilfe);
-8. * Art. 441 Abs. 1 ZGB (Aufsichtsbehörde über die Kindes- und Erwachsenenschutzbehörde).1)
+8. * Art. 441 Abs. 1 ZGB (Aufsichtsbehörde über die Kindes- und Erwachsenenschutzbehörde).4)
 § 5a *
 Kindes- und Erwachsenenschutzbehörde
 1
@@ -136,7 +136,7 @@ c) * Art. 852 Abs. 2 ZGB (Änderung im Pfandrechtsverhältnis),
 d) * Art. 861 ZGB (Ausstellung von Pfandtiteln),
 e) * Art. 962 ZGB (Anmerkung und Löschung von öffentlich-rechtlichen
 Eigentumsbeschränkungen),
-1)
+4)
 
 Delegation an die Direktion des Innern für die Tätigkeit als zentrale Behörde für das Haager
 Kindesschutzübereinkommen und als Vollzugsbehörde für Rückführungen bei Kindesentführungen gemäss Art. 2 und 12 des Bundesgesetzes über internationale Kindesentführung
@@ -149,8 +149,7 @@ und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen, SR
 211.1
 f) * Art. 974a ZGB (Bereinigung der Einschreibungen bei der Teilung des
 Grundstücks),
-g) * Art. 974b ZGB (Bereinigung der Einschreibungen bei der Vereinigung
-von Grundstücken),
+g) * Art. 974b ZGB (Bereinigung der Einschreibungen bei der Vereinigung von Grundstücken),
 h) * Art. 976 ZGB (Erleichterte Löschung zweifelsfrei bedeutungsloser
 Einträge),
 i) * Art. 976a und 976b ZGB (Löschung anderer Einträge),
@@ -164,7 +163,7 @@ Der Gemeinderat ist unter Vorbehalt von § 12 Abs. 1 Ziff. 1 bis 3 zuständig f�
 2. * Art. 259 Abs. 2 Ziff. 3 und Art. 260a Abs. 1 ZGB (Anfechtung der
 Anerkennung);
 3. * Art. 261 Abs. 2 ZGB (Stellung als beklagte Partei im Vaterschaftsprozess);
-4. * Art. 316 ZGB (Tagesbetreuung gemäss Kinderbetreuungsgesetz 1), Bewilligung und Aufsicht);
+4. * Art. 316 ZGB (Tagesbetreuung gemäss Kinderbetreuungsgesetz5), Bewilligung und Aufsicht);
 5. * Art. 518, 554 und 595 Abs. 3 ZGB (Aufsicht über die Willensvollstreckung und die Erbschaftsverwaltung).
 2
 …*
@@ -177,8 +176,8 @@ Das Gemeindepräsidium ist zuständig für folgende Fälle: *
 Art. 720 und Art. 721 ZGB (Entgegennahme von Fundanzeigen und
 Anordnung der Versteigerung).
 2
-Der Gemeinderat kann ein anderes Behördenmitglied, eine Amtsstelle oder
-eine Amtsperson mit diesen Aufgaben betrauen.
+Der Gemeinderat kann ein anderes Behördenmitglied, eine Amtsstelle
+oder eine Amtsperson mit diesen Aufgaben betrauen.
 § 10 *
 Erbschaftsbehörde
 1
@@ -186,7 +185,7 @@ Der Gemeinderat bezeichnet die zuständige Behörde für folgende Aufgaben im Er
 1.
 Art. 490 ZGB (Anordnung der Aufnahme eines Inventars bei der
 Nacherbeneinsetzung);
-1)
+5)
 
 4
 
@@ -282,8 +281,7 @@ Personalfürsorgestiftungen (Art. 89a ZGB).
 § 21a *
 Übergangsbestimmung
 1
-Die Übergabe der Aufsicht über die Stiftungen, die nach ihrer Bestimmung
-der Einwohnergemeinde, der Bürgergemeinde oder der Korporationsgemeinde angehören, an die Zentralschweizer BVG- und Stiftungsaufsicht
+Die Übergabe der Aufsicht über die Stiftungen, die nach ihrer Bestimmung der Einwohnergemeinde, der Bürgergemeinde oder der Korporationsgemeinde angehören, an die Zentralschweizer BVG- und Stiftungsaufsicht
 (ZBSA) erfolgt per 1. Januar 2020.
 2
 Sofern der Gemeinderat, Bürgerrat oder Korporationsrat die von ihm ausgeübte gesamte Aufsicht über dannzumal bereits bestehende Stiftungen gemäss Art. 84 ZGB per 1. Januar 2020 nicht auf die ZBSA übertragen will,
@@ -295,7 +293,8 @@ schriftlich zu erklären.
 211.1
 3
 
-Ist die Übertragung gemäss Abs. 2 nicht erfolgt, kann die gesamte Stiftungsaufsicht jeweils auf Anfang eines Kalenderjahres an die ZBSA übertragen werden. Eine entsprechende Erklärung gegenüber der Direktion des Innern hat spätestens drei Monate vor der geplanten Übertragung der gesamten Stiftungsaufsicht zu erfolgen.
+Ist die Übertragung gemäss Abs. 2 nicht erfolgt, kann die gesamte Stiftungsaufsicht jeweils auf Anfang eines Kalenderjahres an die ZBSA übertragen werden. Eine entsprechende Erklärung gegenüber der Direktion des
+Innern hat spätestens drei Monate vor der geplanten Übertragung der gesamten Stiftungsaufsicht zu erfolgen.
 
 2. Kantonales Zivilrecht
 2.1. Allgemeines
@@ -311,6 +310,40 @@ Vorbehalten bleibt die Veröffentlichung im schweizerischen Handelsamtsblatt in 
 wenn es zweckmässig erscheint, weitere Bekanntmachungen anzuordnen.
 
 2.2. Personenrecht
+§ 22bis * Elektronische Überwachung
+1
+Das Amt für Justizvollzug ist für den Vollzug einer gerichtlich angeordneten elektronischen Überwachung zum Schutz gewaltbetroffener Personen
+zuständig (Art. 28c Abs. 1 ZGB6); Art. 343 Abs. 1bis ZPO7)).
+2
+Vor Anordnung der elektronischen Überwachung klärt das zuständige Gericht deren Vollziehbarkeit ab. Den als vollstreckbar erklärten Anordnungsentscheid stellt es dem Amt für Justizvollzug umgehend zu.
+3
+Das Amt für Justizvollzug kann für den Vollzug der elektronischen Überwachung die Polizei beiziehen.
+4
+Das Amt für Justizvollzug teilt der klagenden Partei Verstösse gegen die
+angeordneten Verbote gemäss Art. 28b ZGB beziehungsweise gegen die
+angeordnete Überwachungsmassnahme unverzüglich mit.
+6)
+7)
+
+SR 210
+SR 272
+
+7
+
+211.1
+5
+
+Die aufgezeichneten Daten über die beteiligten Personen dürfen nur zur
+Durchsetzung der angeordneten Verbote gemäss Art. 28b ZGB verwendet
+werden. Das Amt für Justizvollzug stellt sicher, dass die Daten spätestens
+zwölf Monate nach Abschluss der angeordneten Überwachungsmassnahme
+gelöscht werden.
+6
+Das Amt für Justizvollzug stellt dem Gericht, das die elektronische Überwachung anordnet, die Kosten des Vollzugs in Rechnung.
+7
+Das Gericht, das die elektronische Überwachung anordnet, auferlegt die
+Kosten des Vollzugs der zu überwachenden Person unter Berücksichtigung
+ihrer finanziellen Verhältnisse.
 § 23 *
 
 …
@@ -339,9 +372,6 @@ wenn es zweckmässig erscheint, weitere Bekanntmachungen anzuordnen.
 
 …
 
-7
-
-211.1
 § 30 *
 Verordnung
 1
@@ -357,14 +387,22 @@ Als Sitz der Kindes- und Erwachsenenschutzbehörde im Sinne von Art. 25
 und 26 ZGB bei bevormundeten Kindern und bei unter umfassender Beistandschaft stehenden Volljährigen gilt die Gemeinde
 a) in welcher die betroffene Person bei Errichtung der Vormundschaft
 oder der umfassenden Beistandschaft ihren Wohnsitz hatte oder
-b) in welche sie mit Zustimmung der Kindes- und Erwachsenenschutzbehörde innerhalb deren Zuständigkeitsbereich ihren gewöhnlichen Aufenthalt verlegt oder
-c) in welcher sie bei Übertragung der Massnahme von einer anderen
+
+8
+
+211.1
+b)
+c)
+
+in welche sie mit Zustimmung der Kindes- und Erwachsenenschutzbehörde innerhalb deren Zuständigkeitsbereich ihren gewöhnlichen Aufenthalt verlegt oder
+in welcher sie bei Übertragung der Massnahme von einer anderen
 Kindes- und Erwachsenenschutzbehörde ihren gewöhnlichen Aufenthalt hat.
+
 § 31
 Körperschaften des kantonalen Rechtes
 1
 Betreffend die öffentlich-rechtlichen und kirchlichen Körperschaften und
-Anstalten im Kanton Zug kommen die bezüglichen Bestimmungen der zugerischen Kantonsverfassung1) und des Gesetzes über das Gemeindewesen 2)
+Anstalten im Kanton Zug kommen die bezüglichen Bestimmungen der zugerischen Kantonsverfassung8) und des Gesetzes über das Gemeindewesen 9)
 zur Anwendung.
 2
 Personenverbindungen, die einen wirtschaftlichen Zweck verfolgen, stehen unter den Bestimmungen des ZGB über die Gesellschaften und Genossenschaften (Art. 59).
@@ -376,15 +414,7 @@ Zwecke verfolgen, kann im Kanton Zug die juristische Persönlichkeit zuerkannt w
 hat. Gesuche sind unter Einsendung der Statuten oder Reglemente dem Regierungsrate einzureichen. Derselbe entscheidet endschaftlich über die Zuerkennung der juristischen Persönlichkeit. Bei Verweigerung kann an den
 Kantonsrat rekurriert werden. Die Zuerkennung der juristischen Persönlichkeit wird im Amtsblatt veröffentlicht und hierüber auf der Staatskanzlei ein
 besonderes Register geführt.
-1)
-2)
 
-8
-
-BGS 111.1
-BGS 171.1
-
-211.1
 2.3. Kindes- und Erwachsenenschutz *
 2.3.1. Organisation *
 § 32 *
@@ -392,7 +422,17 @@ Amt für Kindes- und Erwachsenenschutz
 1
 Die Kindes- und Erwachsenenschutzbehörde und die ihr unterstellten
 Dienste sind ein Amt der kantonalen Verwaltung.
+8)
+9)
+
+BGS 111.1
+BGS 171.1
+
+9
+
+211.1
 2
+
 Dem Präsidium der Kindes- und Erwachsenenschutzbehörde obliegt die
 Leitung des Amtes für Kindes- und Erwachsenenschutz.
 § 32bis *
@@ -422,19 +462,23 @@ Unvereinbarkeit
 1
 Dem Präsidium und den Mitgliedern der Kindes- und Erwachsenenschutzbehörde sind Tätigkeiten untersagt, die zu Interessenkollisionen führen oder
 die unabhängige Ausübung des Amtes beeinträchtigen können.
-
-9
-
-211.1
 § 36 *
 Ausstands- und Ablehnungsgründe
 1
-Ein Behördenmitglied tritt zusätzlich zu den im Verwaltungsrechtspflegegesetz geregelten Ausstandsgründen1) in den Ausstand,
+Ein Behördenmitglied tritt zusätzlich zu den im Verwaltungsrechtspflegegesetz geregelten Ausstandsgründen10) in den Ausstand,
 a) wenn es mit einer am Verfahren beteiligten Partei verheiratet ist oder
 war oder in eingetragener Partnerschaft oder dauernder Familiengemeinschaft lebt oder lebte, in gerader Linie oder in der Seitenlinie bis
 und mit dem dritten Grad verwandt oder verschwägert ist,
 b) oder wenn es aus einem anderen sachlich vertretbaren Grund als befangen erscheint.
+10)
+
+10
+
+§ 8 VRG, GS 20, 693 (BGS 162.1)
+
+211.1
 2
+
 Ein Behördenmitglied kann von den Parteien abgelehnt werden oder selbst
 in den Ausstand treten, wenn zwischen ihm und einer am Verfahren beteiligten Person ein besonderes Abhängigkeitsverhältnis oder eine besondere
 Freundschaft oder Feindschaft besteht.
@@ -456,37 +500,30 @@ Entscheid
 § 39 *
 Sachliche Zuständigkeit
 1
-Die Kindes- und Erwachsenenschutzbehörde ist für die ihr vom Schweizerischen Zivilgesetzbuch zugewiesenen Aufgaben zuständig. Insbesondere ist
-sie für folgende Aufgaben zuständig:
+Die Kindes- und Erwachsenenschutzbehörde ist für die ihr vom Schweizerischen Zivilgesetzbuch zugewiesenen Aufgaben zuständig. Insbesondere
+ist sie für folgende Aufgaben zuständig:
 a) die Regelung des persönlichen Verkehrs zwischen Eltern und Kindern
 (Art. 273 – 275a ZGB) sowie die Anordnung von Massnahmen zum
 Schutze des Kindes (Art. 307 – 327c ZGB);
 b) die Förderung der eigenen Vorsorge (Art. 360 – 373 ZGB);
 c) die Anordnung von Massnahmen von Gesetzes wegen für urteilsunfähige Personen (Art. 374 – 387 ZGB);
-1)
-
-10
-
-§ 8 VRG, GS 20, 693 (BGS 162.1)
-
-211.1
-d)
-e)
-
-die Errichtung und Aufhebung von Beistandschaften (Art. 393 – 399
+d) die Errichtung und Aufhebung von Beistandschaften (Art. 393 – 399
 ZGB);
-die fürsorgerische Unterbringung (Art. 426 ZGB).
-
+e) die fürsorgerische Unterbringung (Art. 426 ZGB).
 § 40 *
 Weitere Aufgaben
 1
 Die Kindes- und Erwachsenenschutzbehörde ist im Bereich der Pflegekinderaufsicht (Art. 316 ZGB) für die Bewilligung und Aufsicht der Familienpflege zuständig.
+
+11
+
+211.1
 2
+
 Der Regierungsrat erlässt die für den Vollzug der Verordnung über die
-Aufnahme von Kindern zur Pflege und zur Adoption 1) notwendigen Ausführungsbestimmungen.
+Aufnahme von Kindern zur Pflege und zur Adoption 11) notwendigen Ausführungsbestimmungen.
 3
-Er kann der Kindes- und Erwachsenenschutzbehörde zusätzliche Aufgaben
-übertragen.
+Er kann der Kindes- und Erwachsenenschutzbehörde zusätzliche Aufgaben übertragen.
 § 41 *
 Besetzung
 1
@@ -508,13 +545,6 @@ Massnahmen (Art. 445 Abs. 1 und 2 ZGB) ermächtigt.
 Ein Mitglied der Kindes- und Erwachsenenschutzbehörde entscheidet über
 die Bewilligung der unentgeltlichen Rechtspflege und der unentgeltlichen
 Rechtsbeiständin oder des unentgeltlichen Rechtsbeistands. *
-1)
-
-SR 211.222.338
-
-11
-
-211.1
 § 43 *
 Einzelzuständigkeiten
 1
@@ -522,7 +552,16 @@ In die Einzelzuständigkeit jedes Mitgliedes fallen folgende Geschäfte des
 Kindesschutzes:
 a) Antragstellung auf Neuregelung der elterlichen Sorge beim Scheidungs- oder Trennungsgericht (Art. 134 Abs. 1 ZGB);
 b) Genehmigung von Unterhaltsverträgen sowie Neuregelung der elterlichen Sorge bei Einigkeit der Eltern (Art. 134 Abs. 3 und 287 ZGB);
-c) Antragstellung zur Anordnung einer Kindesvertretung im Scheidungsoder Trennungsprozess (Art. 146 Abs. 2 Ziff. 2 ZGB);
+11)
+
+12
+
+SR 211.222.338
+
+211.1
+c)
+
+Antragstellung zur Anordnung einer Kindesvertretung im Scheidungsoder Trennungsprozess (Art. 146 Abs. 2 Ziff. 2 ZGB);
 d) Zustimmung
 zur
 Adoption
@@ -559,29 +598,28 @@ Einweisung der beauftragten Person in ihre Pflichten (Art. 363 und
 364 ZGB);
 b) Zustimmung zu Rechtshandlungen des Ehegatten im Rahmen der ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3 ZGB);
 c) Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (Art. 381 und 382 Abs. 3 ZGB);
-12
-
-211.1
-d)
-
-Aufnahme eines Inventars und Anordnung zur Aufnahme eines öffentlichen Inventars (Art. 405 Abs. 2 und 3 ZGB);
+d) Aufnahme eines Inventars und Anordnung zur Aufnahme eines öffentlichen Inventars (Art. 405 Abs. 2 und 3 ZGB);
 e) Rechnungsprüfung (Art. 415 Abs. 1 und 425 Abs. 2 ZGB);
 f)
 Entbindung von der Pflicht zur Ablage des Schlussberichtes und der
 Schlussrechnung gemäss Art. 425 Abs. 1 Satz 2 ZGB;
 g) Antrag auf Anordnung eines Erbschaftsinventars (Art. 553 Abs. 1
 ZGB);
-h) Einleitung der Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 und 444 ZGB);
+13
+
+211.1
+h)
+
+Einleitung der Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 und 444 ZGB);
 i)
-Erhebung des Strafantrages gemäss Art. 30 Abs. 2 StGB1).
+Erhebung des Strafantrages gemäss Art. 30 Abs. 2 StGB12).
 3
 Wenn die Art der Entscheidung es erfordert, kann das zuständige Mitglied
 eine Entscheidung in Dreierbesetzung verlangen.
 § 44 *
 Melderecht und Meldepflicht
 1
-Jede Person ist berechtigt, der Kindes- und Erwachsenenschutzbehörde
-eine hilfsbedürftige Person zu melden.
+Jede Person ist berechtigt, der Kindes- und Erwachsenenschutzbehörde eine hilfsbedürftige Person zu melden.
 2
 Jede Person, die eine Gefährdung des Kindeswohls wahrnimmt, insbesondere Amtspersonen und diejenigen Personen, die beruflich mit der Ausbildung, Betreuung oder der medizinischen oder psychologischen Behandlung
 von Kindern zu tun haben und im Rahmen ihrer Tätigkeit eine Gefährdung
@@ -601,16 +639,7 @@ Allgemein
 Als Beiständin oder Beistand kann jede natürliche Person ernannt werden,
 welche die für die vorgesehenen Aufgaben notwendigen persönlichen und
 fachlichen Voraussetzungen vorweisen kann (Art. 400 ZGB).
-
-1)
-
-SR 311.0
-
-13
-
-211.1
 2
-
 Das Amt für Kindes- und Erwachsenenschutz führt ein Mandatszentrum.
 Mandate, welche die Kindes- und Erwachsenenschutzbehörde nicht einer
 geeigneten Privatperson übertragen kann, werden durch das Mandatszentrum oder eine Fachstelle geführt.
@@ -619,7 +648,15 @@ Entschädigung und Spesen
 1
 Die Beiständin oder der Beistand hat Anspruch auf eine Entschädigung
 und den Ersatz der notwendigen Spesen, die aus dem Vermögen der betroffenen Person ausgerichtet werden.
+12)
+
+14
+
+SR 311.0
+
+211.1
 2
+
 Ist kein Vermögen vorhanden, ist die von der Kindes- und Erwachsenenschutzbehörde festgesetzte Entschädigung vom Kanton zu tragen.
 3
 Der Regierungsrat erlässt eine Gebührenordnung über die Entschädigung
@@ -648,9 +685,6 @@ Besteht Rückfallgefahr, so kann die Kindes- und Erwachsenenschutzbehörde mit d
 Sie holt vorgängig einen Bericht der Einrichtung oder der behandelnden
 Arztperson ein.
 
-14
-
-211.1
 2.3.3.2. Ärztliche Unterbringung *
 § 51 *
 Einweisung
@@ -658,7 +692,12 @@ Einweisung
 Jede Facharztperson der Psychiatrie, die eine Bewilligung zur Berufsausübung im Kanton Zug besitzt, kann die Unterbringung (Art. 429 ZGB) anordnen.
 2
 Bei Gefahr in Verzug kann jede Arztperson, die eine Bewilligung zur Berufsausübung im Kanton Zug besitzt, die Unterbringung anordnen.
+
+15
+
+211.1
 3
+
 Die Gültigkeit der ärztlichen Unterbringung ist auf sechs Wochen beschränkt.
 4
 Die anordnende Arztperson stellt den Unterbringungsentscheid unverzüglich der Kindes- und Erwachsenenschutzbehörde zu.
@@ -690,32 +729,22 @@ Die Kindes- und Erwachsenenschutzbehörde kann ambulante Massnahmen anordnen.
 Zulässig sind jene Massnahmen, die geeignet erscheinen, eine Einweisung
 in eine Einrichtung zu verhindern oder einen Rückfall zu vermeiden. Insbesondere kann sie
 a) der betroffenen Person Weisungen erteilen;
-
-15
-
-211.1
-b)
-
-die betroffene Person, die mutmasslich an einer psychischen Störung
+b) die betroffene Person, die mutmasslich an einer psychischen Störung
 leidet oder schwer verwahrlost ist, anweisen, sich einer ambulanten
 ärztlichen Untersuchung oder therapeutischen Behandlung zu unterziehen.
 3
 Ambulante Massnahmen können Teil der Nachbetreuung sein.
 
+16
+
+211.1
 2.3.4. Verantwortlichkeit *
 § 55 *
 Rückgriff bei Haftungsfällen
 1
 Der Rückgriff im Haftungsfall gemäss Art. 454 ZGB auf die Person, die
-den Schaden verursacht hat, richtet sich nach dem Verantwortlichkeitsgesetz1).
+den Schaden verursacht hat, richtet sich nach dem Verantwortlichkeitsgesetz13).
 
-1)
-
-16
-
-GS 21, 451 (BGS 154.11)
-
-211.1
 2.3.5. Verfahren *
 § 56 *
 Anwendbares Recht
@@ -723,12 +752,12 @@ Anwendbares Recht
 Auf das Verfahren vor der Kindes- und Erwachsenenschutzbehörde und
 vor Verwaltungsgericht ist, unter Vorbehalt abweichender Bestimmungen
 dieses Gesetzes und des Bundesrechtes, das Verwaltungsrechtspflegegesetz
-(VRG)1) anwendbar.
+(VRG)14) anwendbar.
 § 57 *
 Kosten
 1
 Die Gebühren für Amtshandlungen im Kindes- und Erwachsenenschutz
-richten sich unter Vorbehalt von Absatz 2 und 3 nach dem Verwaltungsgebührentarif2) und dem Verwaltungsrechtspflegegesetz3).
+richten sich unter Vorbehalt von Absatz 2 und 3 nach dem Verwaltungsgebührentarif15) und dem Verwaltungsrechtspflegegesetz16).
 2
 Keine Kosten sind zu erheben in Kindesschutzfällen und im Bereich der
 fürsorgerischen Unterbringung.
@@ -742,7 +771,22 @@ a) Beschwerden gegen Entscheide der Kindes- und Erwachsenenschutzbehörde (Art. 
 b) Beschwerden in den Fällen von Art. 439 ZGB;
 c) Beschwerden gegen die Anordnung einer Nachbetreuung oder einer
 ambulanten Massnahme.
+
+13)
+
+GS 21, 451 (BGS 154.11)
+GS 20, 693 (BGS 162.1)
+15)
+GS 20, 403 (BGS 641.1)
+16)
+GS 20, 693 (BGS 162.1)
+14)
+
+17
+
+211.1
 2
+
 Es ist für die Beurteilung örtlich zuständig, wenn die betroffene Person
 Wohnsitz im Kanton Zug hat oder wenn die Massnahme von einer Arztperson oder Einrichtung im Kanton Zug angeordnet wurde und die betroffene
 Person sich im Kanton Zug aufhält.
@@ -751,19 +795,9 @@ Person sich im Kanton Zug aufhält.
 1
 Der Regierungsrat ist befugt, Bestimmungen über die Übertragung der Geschäfte von den kommunalen Vormundschaftsbehörden zur Kindes- und Erwachsenenschutzbehörde zu erlassen.
 § 60 *
-1)
-2)
-3)
 
 …
 
-GS 20, 693 (BGS 162.1)
-GS 20, 403 (BGS 641.1)
-GS 20, 693 (BGS 162.1)
-
-17
-
-211.1
 § 61 *
 
 …
@@ -794,13 +828,16 @@ Der zuständige Gemeinde- oder Bürgerrat weist die Erbschaft einem
 gemeinnützigen, sozialen oder kulturellen Zweck zu.
 § 67 *
 
+18
+
 …
 
+211.1
 § 68 *
 Aufbewahrung der Verfügungen von Todes wegen
 1
 Öffentliche letztwillige Verfügungen sind von den Urkundspersonen gemäss den Bestimmungen des Gesetzes über die öffentliche Beurkundung
-und die Beglaubigung in Zivilsachen vom 3. Juni 19461) aufzubewahren.
+und die Beglaubigung in Zivilsachen vom 3. Juni 194617) aufzubewahren.
 2
 Verfügungen von Todes wegen können der Erbschaftsbehörde im Original
 zur Aufbewahrung übergeben werden. Über Eingänge und Ausgänge der
@@ -809,15 +846,8 @@ Verfügungen ist ein Register zu führen.
 Die Erbschaftsbehörde darf die hinterlegten letztwilligen Verfügungen gegen Empfangsbescheinigung nur an den Testator, eine bevollmächtigte Person oder gestützt auf eine richterliche Verfügung aushändigen oder zur Einsichtnahme überlassen.
 § 69 *
 
-1)
-
-18
-
-BGS 223.1
-
 …
 
-211.1
 § 70 *
 
 …
@@ -844,9 +874,15 @@ Eröffnung letztwilliger Verfügungen
 Über die Eröffnung der letztwilligen Verfügungen führt die Erbschaftsbehörde ein Protokoll. Die Erklärungen der Erben sowie Dritter zu Handen
 des Protokolls sind von diesen zu unterzeichnen.
 § 74 *
+17)
 
 …
 
+BGS 223.1
+
+19
+
+211.1
 § 75 *
 Aufnahme des öffentlichen Inventars
 1
@@ -859,12 +895,7 @@ Nach Ablauf der Auskündungsfrist orientiert die Erbschaftsbehörde die am
 öffentlichen Inventar Beteiligten durch öffentliche Bekanntgabe oder amtliche Mitteilung über die Auflage des Inventars. Sie fordert die Erben auf, innert Monatsfrist dem Kantonsgerichtspräsidium eine Erklärung über den Erwerb der Erbschaft abzugeben. Gibt ein Erbe keine Erklärung ab, so hat er
 die Erbschaft unter öffentlichem Inventar angenommen (Art. 584, 587, 588
 und 593 ZGB).
-
-19
-
-211.1
 2
-
 Auf begründetes Begehren der Erben oder, falls ein Erbe bevormundet ist,
 auf Begehren der vormundschaftlichen Behörden kann das Kantonsgerichtspräsidium unter Mitteilung an die Erbschaftsbehörde eine weitere Frist einräumen.
 § 77 *
@@ -887,11 +918,15 @@ rechtfertigen, freihändig zu verkaufen. *
 Für die Fortsetzung des Gewerbebetriebes des Erblassers sind – wenn
 möglich unter Berücksichtigung der Wünsche der Erben – die nötigen Anordnungen zu treffen, falls eine Unterbrechung des Gewerbebetriebes der
 Erbschaft nachteilig sein würde.
+
+20
+
+211.1
 § 79 *
 Kosten der Sicherungsmassregeln und anderer Amtshandlungen
 1
 Die für Sicherungsmassregeln, die Aufnahme des öffentlichen Inventars
-und andere Amtshandlungen der Erbschaftsbehörde zu erhebenden Gebühren richten sich nach dem Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen1).
+und andere Amtshandlungen der Erbschaftsbehörde zu erhebenden Gebühren richten sich nach dem Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen18).
 § 80 *
 
 …
@@ -904,13 +939,6 @@ und andere Amtshandlungen der Erbschaftsbehörde zu erhebenden Gebühren richten
 
 …
 
-1)
-
-20
-
-BGS 641.1
-
-211.1
 § 83 *
 
 …
@@ -922,8 +950,7 @@ Können sich die Erben über den Anrechnungswert für Grundstücke nicht
 einigen, so wird dieser von Mitgliedern der Schätzungskommission (§ 3)
 bestimmt.
 2
-Bei landwirtschaftlichen Gewerben und Grundstücken kann der Ertragswert auch von einem Experten geschätzt werden (Art. 87 Abs. 2 BGBB);
-eine solche Schätzung ist verbindlich, wenn die kantonale Schätzungskommission sie genehmigt hat. *
+Bei landwirtschaftlichen Gewerben und Grundstücken kann der Ertragswert auch von einem Experten geschätzt werden (Art. 87 Abs. 2 BGBB); eine solche Schätzung ist verbindlich, wenn die kantonale Schätzungskommission sie genehmigt hat. *
 § 85 *
 Beschwerderecht
 1
@@ -934,27 +961,26 @@ Die Direktion des Innern kann Richtlinien erlassen, insbesondere für die
 inhaltliche Ausgestaltung der Eröffnungsverfügung (§ 73), die Ausweise für
 Willensvollstrecker, für Erbschaftsverwalter sowie für die Form der Erbbescheinigung.
 
+18)
+
+BGS 641.1
+
+21
+
+211.1
 2.5. Sachenrecht
 2.5.1. Öffentliche Sachen
 § 86
 Gemeingebrauch – Art. 664
 1
-Der Zuger- und Ägerisee, die Reuss, Sihl, Lorze, Biber1) und diejenigen
+Der Zuger- und Ägerisee, die Reuss, Sihl, Lorze, Biber 19) und diejenigen
 Bäche, welche nicht nachweislich dem Privateigentum anheimgefallen sind,
 ferner Strassen, Brücken, Plätze und dergleichen sind öffentliche Sachen
 und als solche – vorbehältlich polizeilicher Verordnungen – dem Gemeingebrauch unterstellt.
 2
 Besondere Privatberechtigungen an den öffentlichen Sachen bedürfen der
 ausdrücklichen staatlichen oder gemeindlichen Konzession.
-1)
-
-vgl. Anhang zu BGS 731.1
-
-21
-
-211.1
 3
-
 Bei den öffentlichen Gewässern und den kantonalen Strassen, Brücken,
 Plätzen und dergleichen wird die Konzession vom Regierungsrat, bei den
 gemeindlichen Strassen, Brücken, Plätzen und dergleichen vom Gemeinderat erteilt.
@@ -981,9 +1007,17 @@ Konzessionsgesetz
 1
 Der Regierungsrat kann auf dem Verordnungsweg die Erteilung staatlicher
 Konzessionen an öffentlichen Sachen näher regeln.
+19)
+
+22
+
+vgl. Anhang zu BGS 731.1
+
+211.1
 2
-Die Gesetzgebung über die Wasserbaupolizei und die Nutzbarmachung der
-Wasserkräfte wird vorbehalten.
+
+Die Gesetzgebung über die Wasserbaupolizei und die Nutzbarmachung
+der Wasserkräfte wird vorbehalten.
 
 2.5.2. Bestandteile und Zugehör
 § 91
@@ -992,12 +1026,7 @@ Bestandteile – Art. 642
 Als Bestandteile einer Liegenschaft gelten alle mit ihr dauernd verbundenen Gebäude und Wasserwerke, Brunnen- und Wasserleitungen, Gas- und
 elektrische Leitungen, sowie die noch mit dem Grundstück natürlich verbundenen Pflanzen bis zu deren Einheimsung. Bezüglich Leitungen wird
 Art. 676 ZGB vorbehalten.
-
-22
-
-211.1
 2
-
 Zum Bestand eines Gebäudes wird gerechnet alles, was mit demselben
 niet- und nagelfest verbunden ist und ohne Beschädigung oder Verwüstung
 der Sache nicht weggenommen werden kann, wie z. B. eingezimmerte Kasten und Schränke, in der Wand befestigte Bilder und Stubenuhren, eingemauerte Kessel; ferner alle lediglich für das Gebäude bestimmten und demselben zudienenden Sachen und Vorrichtungen, wie Türen, Fenster, Vorfenster, Ventilatoren, Fensterladen, Vorhangstangen, Kellerlager, Trott- und
@@ -1017,20 +1046,24 @@ dem Grundstück eingesammelten oder ihrer Natur nach zur Bewirtschaftung einer L
 Als Zugehör eines Gebäudes sind diejenigen beweglichen Sachen anzusehen, welche dauernd für dasselbe bestimmt sind, nämlich:
 a) die zu einem Gebäude oder einer Einfriedung gehörenden Schlüssel;
 b) Löschgerätschaften;
-c) bewegliche Öfen und Herde, soweit nicht in den Boden eingebaute
-oder mit der Feuermauer in feste Verbindung gebrachte Öfen, Herde
-und Heizeinrichtungen vorhanden sind, Bade- und Wascheinrichtungen, sowie Trott- und Pressvorrichtungen, welche nicht niet- und nagelfest sind.
 
 23
 
 211.1
+c)
+
+bewegliche Öfen und Herde, soweit nicht in den Boden eingebaute
+oder mit der Feuermauer in feste Verbindung gebrachte Öfen, Herde
+und Heizeinrichtungen vorhanden sind, Bade- und Wascheinrichtungen, sowie Trott- und Pressvorrichtungen, welche nicht niet- und nagelfest sind.
+
 § 93
-Zugehör in Gewerbebetrieben1)
+Zugehör in Gewerbebetrieben20)
 1
 Ebenfalls als Zugehör gelten:
 a) die mit einer Fabrik oder einem gewerblichen Etablissement verbundenen und diesen dienenden Wasserwerke, Triebwerke, Maschinen,
-sowie die darin befindlichen, ihrer Konstruktion nach für das Werk berechneten wenn auch nicht damit verbundenen Vorrichtungen, wie z.
-B. Kühlschiffe in Brauereien, bewegliche Kessel und Standen, die
+sowie die darin befindlichen, ihrer Konstruktion nach für das Werk
+berechneten wenn auch nicht damit verbundenen Vorrichtungen, wie
+z. B. Kühlschiffe in Brauereien, bewegliche Kessel und Standen, die
 eigens für das betreffende gewerbliche Etablissement konstruiert sind;
 b) die zu den unter § 91 erwähnten Trott- und Presswerken, Brennereiund Käsereieinrichtungen notwendig gehörenden Gebrauchsgegenstände.
 2
@@ -1060,6 +1093,14 @@ geschehen.
 
 …
 
+20)
+
+24
+
+Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21)
+fehlt (SH III, 13).
+
+211.1
 § 99 *
 
 …
@@ -1068,22 +1109,12 @@ geschehen.
 
 …
 
-1)
-
-24
-
-Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21)
-fehlt (SH III, 13).
-
-211.1
 § 101
 Abgrabungen – Art. 685/686
 1
 …*
 2
-Sofern Erdreich nicht durch Mauerwerk, Felsen oder andere Vorrichtungen
-gesichert ist, ist bei Terrainveränderungen und Bauten ein Mindestabstand
-von 0,5 Meter zur Grenze einzuhalten. *
+Sofern Erdreich nicht durch Mauerwerk, Felsen oder andere Vorrichtungen gesichert ist, ist bei Terrainveränderungen und Bauten ein Mindestabstand von 0,5 Meter zur Grenze einzuhalten. *
 3
 …*
 § 102
@@ -1098,9 +1129,9 @@ Meter. *
 1aa
 Bis zu einem Grenzabstand von 0,9 Meter gilt für lebendige Einfriedungen eine maximale Höhe von 1,8 Meter, danach gilt die Höhenbeschränkung gemäss Abs. 1. *
 2
-Bei Anlage neuer Waldungen auf nicht bereits bestehendem Waldboden ist,
-sofern das nachbarliche Grundstück unbewaldet ist, ein Mindestabstand von
-12,0 Meter einzuhalten. *
+Bei Anlage neuer Waldungen auf nicht bereits bestehendem Waldboden
+ist, sofern das nachbarliche Grundstück unbewaldet ist, ein Mindestabstand
+von 12,0 Meter einzuhalten. *
 3
 Der Grenzabstand bemisst sich ab Stockmitte. *
 § 102a * Tote Einfriedungen
@@ -1113,13 +1144,13 @@ Meter.
 1
 Bei Pflanzungen, die den Abstandsvorschriften widersprechen, kann die
 Eigentümerschaft des betroffenen Nachbargrundstücks die Wiederherstellung des rechtmässigen Zustands verlangen, wobei auf die Vegetationsperiode Rücksicht zu nehmen ist.
-2
-Das Recht auf Wiederherstellung des rechtmässigen Zustands besteht auch
-bei toten Einfriedungen, die keinen baurechtlichen Vorschriften unterliegen.
-
 25
 
 211.1
+2
+
+Das Recht auf Wiederherstellung des rechtmässigen Zustands besteht auch
+bei toten Einfriedungen, die keinen baurechtlichen Vorschriften unterliegen.
 § 102c * Abweichende Vereinbarungen
 1
 Sind Abweichungen von Abstandsvorschriften vereinbart worden, kann lediglich die Herstellung des vereinbarungsgemässen Zustands verlangt werden.
@@ -1159,11 +1190,15 @@ den Durchlass des Holzes mittels Reistens oder Rückens gegen volle Entschädigu
 Das gleiche Recht steht denjenigen zu, die über das geschlagene
 Holz verfügen dürfen. *
 2
-Die Ausübung dieser Rechte hat während der Vegetationspause unter möglichster Schonung der betroffenen Grundstücke zu erfolgen. *
+Die Ausübung dieser Rechte hat während der Vegetationspause unter
+möglichster Schonung der betroffenen Grundstücke zu erfolgen. *
 § 110 *
+
+26
 
 …
 
+211.1
 § 111
 Betretungsrecht – Art. 695
 1
@@ -1172,11 +1207,7 @@ Unterhalt von Einfriedungen, Bauten und Anlagen ist der nachbarlichen
 Grundeigentümerschaft oder einer von ihr beauftragten Person gestattet. Die
 Grundeigentümerschaft ist zum Ersatz des dadurch verursachten Schadens
 verpflichtet. *
-26
-
-211.1
 2
-
 In dringenden Fällen kann die nachbarliche Grundeigentümerin oder der
 nachbarliche Grundeigentümer auf eine vorgängige Benachrichtigung der
 betroffenen Grundeigentümerschaft verzichten. *
@@ -1192,14 +1223,17 @@ Heimatschutz – Art. 702
 1
 Zur Verhütung baulicher Verunstaltung, sowie Erhaltung von Altertümern,
 Naturdenkmälern, seltener Pflanzen, zur Sicherung der landschaftlichen
-Schönheit, Ortschaftsbilder und Aussichtspunkte vor Verunstaltung und zum
-Schutze von Heilquellen ist bis zum Erlass eines Spezialgesetzes der Regierungsrat ermächtigt, die nötigen Verfügungen zu treffen und Strafbestimmungen aufzustellen.
+Schönheit, Ortschaftsbilder und Aussichtspunkte vor Verunstaltung und
+zum Schutze von Heilquellen ist bis zum Erlass eines Spezialgesetzes der
+Regierungsrat ermächtigt, die nötigen Verfügungen zu treffen und Strafbestimmungen aufzustellen.
 § 113
-Ordnung der Wohnungsverhältnisse1)
+Ordnung der Wohnungsverhältnisse21)
 1
-Die Einwohnergemeinden sind bis zum Erlass eines Spezialgesetzes ermächtigt, über die Wohnungsverhältnisse im Gebiet ihrer Gemeinde mit Genehmigung des Regierungsrates Reglemente und Strafbestimmungen aufzustellen.
+Die Einwohnergemeinden sind bis zum Erlass eines Spezialgesetzes ermächtigt, über die Wohnungsverhältnisse im Gebiet ihrer Gemeinde mit
+Genehmigung des Regierungsrates Reglemente und Strafbestimmungen
+aufzustellen.
 
-1)
+21)
 
 Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21)
 fehlt (SH III, 13).
@@ -1210,12 +1244,10 @@ fehlt (SH III, 13).
 § 114
 Art. 702
 1
-Alle in Spezialgesetzen, wie z.B. im Gesetz über das Strassenwesen 1),
-Baugesetz der Stadt Zug2), Gesetz über das Forstwesen 3), Jagd- und Fischereigesetz4), Gesetz betreffend Stacheldrahtzäune 5), Wasserbaupolizeigesetz6)
-und dergleichen, im allgemeinen Interesse niedergelegten Beschränkungen
-des Grundeigentums bleiben vorbehalten.
+Alle in Spezialgesetzen, wie z.B. im Gesetz über das Strassenwesen 22),
+Baugesetz der Stadt Zug23), Gesetz über das Forstwesen24), Jagd- und Fischereigesetz25), Gesetz betreffend Stacheldrahtzäune26), Wasserbaupolizeigesetz27) und dergleichen, im allgemeinen Interesse niedergelegten Beschränkungen des Grundeigentums bleiben vorbehalten.
 § 115
-Dahinfallen der Beschränkungen7)
+Dahinfallen der Beschränkungen28)
 1
 Die Beschränkungen in der freien Verfügung über das Grundeigentum
 durch Eintragung von projektierten Strassenzügen und Plätzen in den Bebauungsplänen fallen dahin, wenn die Projekte nicht innert zehn Jahren ausgeführt werden.
@@ -1230,42 +1262,41 @@ ist, zunächst auf denjenigen Liegenschaften, welche unmittelbar an jenes
 Gewässer anstossen.
 2
 Vorbehalten bleiben die speziellen Bestimmungen über die Wuhrpflicht an
-der Reuss.8)
+der Reuss.29)
 3
-An öffentlichen Gewässern ist die Wuhrpflicht zu Handen des Staats abzulösen. Das Nähere bestimmt ein Spezialgesetz.9)
+An öffentlichen Gewässern ist die Wuhrpflicht zu Handen des Staats abzulösen. Das Nähere bestimmt ein Spezialgesetz.30)
 4
 Bis zum Erlass eines Spezialgesetzes ist bei Flüssen und Bächen, die an
 ihren Ufern die Liegenschaften verschiedener Eigentümer bespülen, jeder
 Ufereigentümer, vorbehältlich § 86 Abs. 2, berechtigt, für gewerbliche
 Zwecke die vorhandene Wasserkraft zur Hälfte zu benützen, sofern nicht
 wohlerworbene Rechte eine andere Verteilung bedingen.
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-8)
-9)
-
-28
+22)
 
 BGS 751.14
 obsolet
+24)
 BGS 931.1
+25)
 BGS 932.1
+26)
 obsolet
+27)
 SR 721.10
+28)
 Materiell aufgehoben durch die §§ 25 ff. des Baugesetzes für den Kanton Zug vom 18. Mai
 1967 (GS 19, 349); der Randtitel ist ergänzt worden, da er im amtlichen Text (GS 10, 21)
 fehlt.
+29)
 BGS 731.1
+30)
 BGS 731.1
+23)
+
+28
 
 211.1
-2.5.4. Grunddienstbarkeiten1)
+2.5.4. Grunddienstbarkeiten31)
 2.5.4.1. Wegrechte
 § 118
 Fusswegrecht – Art. 740
@@ -1273,9 +1304,9 @@ Fusswegrecht – Art. 740
 Im Fusswegrecht liegt die Befugnis, über den Weg zu gehen und Lasten zu
 tragen, nicht aber auch das Recht, zu reiten, zu fahren oder Vieh zu treiben.
 2
-Wo nicht vertragliche Bestimmungen, feste Vorrichtungen oder langjährige
-Übung entgegenstehen, beträgt die Breite des Fussweges 90 Zentimeter und
-muss der Luftraum in dieser Breite auf eine Höhe von 2,5 Meter frei sein.
+Wo nicht vertragliche Bestimmungen, feste Vorrichtungen oder langjährige Übung entgegenstehen, beträgt die Breite des Fussweges 90 Zentimeter
+und muss der Luftraum in dieser Breite auf eine Höhe von 2,5 Meter frei
+sein.
 § 119
 Gebahnter Weg
 1
@@ -1300,12 +1331,10 @@ Schlitten über den Weg zu fahren, darüber zu reiten und gefangenes Vieh zu
 führen. Aus dem Fahrwegrecht folgt, soweit andere Übungen nicht entgegenstehen, nicht das Recht, schwere Lasten zu schleifen oder ungefangenes
 Vieh darüber zu treiben.
 2
-Wo nicht vertragliche Bestimmungen, feste Vorrichtungen oder langjährige
-Übung entgegenstehen, beträgt die Breite des Fahrweges 2,6 Meter. Der
+Wo nicht vertragliche Bestimmungen, feste Vorrichtungen oder langjährige Übung entgegenstehen, beträgt die Breite des Fahrweges 2,6 Meter. Der
 Luftraum soll in der angegebenen Breite auf 3,5 Meter Höhe freigehalten
 werden.
-
-1)
+31)
 
 Vgl. Art. 21 SchlT ZGB.
 
@@ -1357,8 +1386,8 @@ festzustellen und ins Grundbuch eintragen zu lassen.
 Ableitung von Quellen – Art. 705
 1
 In Bezug auf die Fortleitung von Quellen aus dem Kanton gilt das Gesetz
-vom 27. Oktober 19041).
-1)
+vom 27. Oktober 190432).
+32)
 
 30
 
@@ -1371,9 +1400,7 @@ Benützung der Bäche
 Die im Privateigentum stehenden Bäche sind Bestandteile aller von ihnen
 berührten Grundstücke.
 2
-Es dürfen daher von einzelnen Mitberechtigten an ihnen keine Veränderungen des natürlichen Laufes (durch Ableitung, Stauung usw.) vorgenommen
-werden, durch welche andere Mitberechtigte in ihrer Benutzung gehindert
-oder benachteiligt werden.
+Es dürfen daher von einzelnen Mitberechtigten an ihnen keine Veränderungen des natürlichen Laufes (durch Ableitung, Stauung usw.) vorgenommen werden, durch welche andere Mitberechtigte in ihrer Benutzung gehindert oder benachteiligt werden.
 3
 Ebenso sind Erstellungen von Anlagen oder eine derartige Benutzung des
 Baches, durch welche das Wasser in ausserordentlichem Masse verunreinigt
@@ -1381,7 +1408,9 @@ wird, nicht zulässig.
 § 132
 Einsprachen
 1
-Besitzer älterer Wasserwerke an privaten Bächen können gegen die Errichtung eines neuen Wasserwerks an dem nämlichen Gewässer Einsprache erheben, wenn sie durch jenes an der bisherigen Benutzung des Wassers verhindert oder in erheblichem Masse benachteiligt würden.
+Besitzer älterer Wasserwerke an privaten Bächen können gegen die Errichtung eines neuen Wasserwerks an dem nämlichen Gewässer Einsprache
+erheben, wenn sie durch jenes an der bisherigen Benutzung des Wassers
+verhindert oder in erheblichem Masse benachteiligt würden.
 2
 Zum Schaden vorhandener Etablissemente darf das Wasser oberhalb nicht
 abgeleitet oder zurückgehalten und unterhalb nicht durch neue Vorrichtungen gestaut werden; auch sind ältere Wasserwerke bei ihren hergebrachten
@@ -1389,10 +1418,9 @@ Befugnissen zu schützen, ohne Rücksicht darauf, ob letztere für das betrieben
 § 133
 Rationelle Ausnützung der Bäche
 1
-Im Interesse möglichster Ausnützung des Wassers sind, abgesehen von den
-Verpflichtungen gemäss Art. 711 ZGB, die berechtigten Eigentümer verpflichtet, an dem Überfluss auch andere nachbarliche Grundstücke, welche
-das Wasser zu Trinkzwecken benützen müssen, gegen volle Entschädigung
-teilnehmen zu lassen.
+Im Interesse möglichster Ausnützung des Wassers sind, abgesehen von
+den Verpflichtungen gemäss Art. 711 ZGB, die berechtigten Eigentümer
+verpflichtet, an dem Überfluss auch andere nachbarliche Grundstücke, welche das Wasser zu Trinkzwecken benützen müssen, gegen volle Entschädigung teilnehmen zu lassen.
 2
 Ebenso sind Einsprachen gegen künstliche Veränderungen des Bachlaufes
 (Stauungen, Ableitungen und Erstellung von Anlagen usw.) nicht zu schützen, wenn und soweit durch diese Veränderungen eine rationellere Ausnützung der Gewässer oder eine Entwässerung von Grundstücken möglich
@@ -1486,9 +1514,9 @@ Zahlungen des Schuldners im Sinne von Art. 851 Abs. 2 ZGB sind bei der
 Zuger Kantonalbank oder beim Betreibungsamt am Wohnsitz des Schuldners oder am früheren Wohnsitz des Gläubigers zu hinterlegen. *
 § 144bis * Entkräftete Pfandtitel
 1
-Entkräftete altrechtliche Pfandtitel werden vom Staatsarchiv nach den Bestimmungen des Archivgesetzes1) archiviert. *
+Entkräftete altrechtliche Pfandtitel werden vom Staatsarchiv nach den Bestimmungen des Archivgesetzes33) archiviert. *
 
-1)
+33)
 
 BGS 152.4
 
@@ -1507,7 +1535,7 @@ noch ein Zahlungsnachweis beigebracht werden kann, wird vom Kantonsgerichtspräs
 
 2.5.7. Fahrnispfandrecht
 § 145
-Viehverschreibung – Art. 8851)
+Viehverschreibung – Art. 88534)
 1
 Die Geldinstitute und Genossenschaften, welche das Recht zum Abschluss
 von Viehverschreibungen erhalten, werden vom Regierungsrat bezeichnet.
@@ -1536,7 +1564,7 @@ Gebühren wird eine regierungsrätliche Verordnung die erforderlichen Bestimmung
 Grundbuchführung *
 1
 Der Kanton bildet einen einheitlichen Grundbuchkreis. *
-1)
+34)
 
 34
 
@@ -1548,7 +1576,7 @@ Siehe V vom 3. Jan. 1912 betr. die Viehverpfändung (BGS 215.23).
 Die Führung des Grundbuches obliegt dem Amt für Grundbuch und Geoinformation (AGG). *
 § 149a * Veröffentlichung und Sperrung von Personendaten
 1
-Die nach Art. 970 Abs. 2 ZGB1) und Art. 26 Abs. 1 Bst. a GBV2) ohne Interessennachweis einsehbaren Daten des Hauptbuches werden im Internet
+Die nach Art. 970 Abs. 2 ZGB35) und Art. 26 Abs. 1 Bst. a GBV36) ohne Interessennachweis einsehbaren Daten des Hauptbuches werden im Internet
 veröffentlicht (Art. 27 Abs. 1 GBV).
 2
 Die
@@ -1559,7 +1587,7 @@ im
 Sinne
 von
 Art. 26 Abs. 1 Bst. a GBV im Internet ist auf Antrag der betroffenen Person
-zu sperren.3) *
+zu sperren.37) *
 § 150
 Grundbuchbereinigung *
 1
@@ -1583,25 +1611,23 @@ Der Regierungsrat regelt die Einzelheiten in einer Verordnung. *
 Der Regierungsrat kann durch Verordnung den elektronischen Geschäftsverkehr mit dem Amt für Grundbuch und Geoinformation (AGG) einführen. *
 2
 Er erlässt die erforderlichen Ausführungsbestimmungen.
-§ 152
 
-1)
-2)
-3)
-
-Rechtsschutz – Art. 956a *
+35)
 
 SR 210
 SR 211.432.1
+37)
 Delegation an die Direktion des Innern für den Entscheid über den Antrag zur Sperrung der
 Veröffentlichung von Personenangaben im Internet und Vollzug der Sperrung (§ 4 Abs. 1
 Ziff. 14 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+36)
 
 35
 
 211.1
+§ 152
+Rechtsschutz – Art. 956a *
 1
-
 Gegen eine vom Amt für Grundbuch und Geoinformation (AGG) erlassene Verfügung oder das unrechtmässige Verweigern oder Verzögern einer
 Amtshandlung kann beim Regierungsrat Beschwerde geführt werden. *
 § 153 *
@@ -1624,12 +1650,19 @@ Die Kosten der Bereinigung zur Einführung des Grundbuches sowie des
 2
 Erbringt das Amt für Grundbuch und Geoinformation (AGG) im Rahmen
 einer Bereinigung auf Wunsch der Auftraggeberin oder des Auftraggebers
-zusätzliche Dienstleistungen, erhebt es Gebühren gemäss Grundbuchgebührentarif1). *
+zusätzliche Dienstleistungen, erhebt es Gebühren gemäss Grundbuchgebührentarif38). *
 3
 Dasselbe gilt, wenn durch das Verhalten mitwirkungspflichtiger Personen
 Mehrkosten entstehen. Diese sind der Verursacherin oder dem Verursacher
 aufzuerlegen.
 
+38)
+
+36
+
+BGS 215.35
+
+211.1
 2.5.8a. Öffentliches Bereinigungsverfahren *
 § 153c * Zuständigkeit
 1
@@ -1637,15 +1670,7 @@ Die Bereinigung von Dienstbarkeiten, Vor- oder Anmerkungen in einem
 bestimmten Gebiet, die ganz oder weitgehend hinfällig geworden sind oder
 deren Lage nicht mehr bestimmbar ist, wird vom Amt für Grundbuch und
 Geoinformation (AGG) angeordnet und durchgeführt. *
-1)
-
-36
-
-BGS 215.35
-
-211.1
 2
-
 Erstreckt sich die Bereinigung auf eine grössere Zahl von Dienstbarkeiten
 oder Grundstücken, teilt das Amt für Grundbuch und Geoinformation
 (AGG) der zuständigen Direktion den örtlichen und sachlichen Umfang der
@@ -1672,6 +1697,10 @@ Der Bereinigungsvorschlag ist den Berechtigten, soweit er von diesen
 nicht schriftlich genehmigt worden ist, durch Verfügung zu eröffnen.
 2
 Ist eine schriftliche Eröffnung nicht möglich, ist die Verfügung im Amtsblatt zu publizieren.
+
+37
+
+211.1
 § 153g * Rechtsschutz
 1
 Gegen die Verfügung kann Einsprache beim Amt für Grundbuch und Geoinformation (AGG) erhoben werden. *
@@ -1680,11 +1709,7 @@ Gegen den Einspracheentscheid des Amts für Grundbuch und Geoinformation (AGG) k
 § 153h * Vollzug des Bereinigungsergebnisses
 1
 Rechtskräftige Änderungen sind vom Amt für Grundbuch und Geoinformation (AGG) von Amtes wegen im Grundbuch zu vollziehen. *
-37
-
-211.1
 2
-
 Nach dem grundbuchlichen Vollzug der Änderungen ist die Anmerkung
 des öffentlichen Bereinigungsverfahrens auf den betroffenen Grundstücken
 zu löschen.
@@ -1736,6 +1761,7 @@ im Amtsblatt zu publizieren.
 
 …
 
+211.1
 § 164 *
 
 …
@@ -1752,7 +1778,6 @@ im Amtsblatt zu publizieren.
 
 …
 
-211.1
 § 168 *
 
 …
@@ -1783,6 +1808,9 @@ nehmen, bleibt gewahrt.
 
 …
 
+39
+
+211.1
 3.4. Sachenrecht
 3.4.1. Grundpfandrecht
 § 173 *
@@ -1796,20 +1824,18 @@ nehmen, bleibt gewahrt.
 § 175 *
 
 …
-39
 
-211.1
 § 176
 
-1)
+39)
 
 § 177
 
-2)
+40)
 
 § 178
 
-Gebühren3)
+Gebühren41)
 
 § 179 *
 
@@ -1840,6 +1866,18 @@ Gebühren3)
 
 …
 
+39)
+
+Gegenstandslose UeB.
+Gegenstandslose UeB.
+41)
+Gegenstandslose UeB; siehe § 18 ff. des KRB vom 6. Nov. 1941 über den Gebührentarif im
+Grundbuchwesen (BGS 215.35).
+40)
+
+40
+
+211.1
 § 186 *
 
 …
@@ -1860,18 +1898,6 @@ Gebühren3)
 
 …
 
-1)
-2)
-3)
-
-40
-
-Gegenstandslose UeB.
-Gegenstandslose UeB.
-Gegenstandslose UeB; siehe § 18 ff. des KRB vom 6. Nov. 1941 über den Gebührentarif im
-Grundbuchwesen (BGS 215.35).
-
-211.1
 3.4.3. Amtliche Vermessung *
 § 190bis
 1
@@ -1899,12 +1925,17 @@ Ausnahme gegenüber gutgläubigen Dritten (Art. 48 SchlT ZGB). *
 a) * …
 b) * …
 c) * …
+41
+
+211.1
 2
+
 …*
-3
 …*
 4
 …*
+3
+
 § 192 *
 
 …
@@ -1913,16 +1944,13 @@ c) * …
 
 …
 
-41
-
-211.1
 § 194
-Schlussbestimmung1)
+Schlussbestimmung42)
 1
 Dieses Gesetz tritt vorbehältlich § 34 der Kantonsverfassung mit dem
 1. Januar 1912 in Kraft. Der Regierungsrat ist mit der Vollziehung beauftragt.
 
-1)
+42)
 
 42
 
@@ -4011,6 +4039,8 @@ Beschluss
 11.04.2019
 11.04.2019
 11.04.2019
+27.01.2022
+27.01.2022
 
 Inkrafttreten
 01.01.2019
@@ -4027,6 +4057,8 @@ Inkrafttreten
 01.09.2019
 01.09.2019
 01.09.2019
+09.04.2022
+09.04.2022
 
 Element
 § 153c Abs. 1
@@ -4043,6 +4075,8 @@ Element
 § 12 Abs. 1, 1.
 § 12a
 § 21a
+Ingress
+§ 22bis
 
 Änderung
 geändert
@@ -4058,6 +4092,8 @@ eingefügt
 aufgehoben
 aufgehoben
 eingefügt
+eingefügt
+geändert
 eingefügt
 
 GS Fundstelle
@@ -4075,6 +4111,8 @@ GS 2019/046
 GS 2019/046
 GS 2019/046
 GS 2019/046
+GS 2022/020
+GS 2022/020
 
 53
 
@@ -4084,6 +4122,7 @@ GS 2019/046
 Element
 Erlass
 Erlasstitel
+Ingress
 Titel 1.
 Titel 1.1.
 §1
@@ -4117,13 +4156,13 @@ Titel 1.1.
 § 7 Abs. 1, c)
 § 7 Abs. 1, d)
 § 7 Abs. 1, e)
-§ 7 Abs. 1, f)
 
 54
 
 Beschluss
 17.08.1911
 28.11.2017
+27.01.2022
 30.08.2001
 30.08.2001
 26.08.2010
@@ -4157,11 +4196,11 @@ Beschluss
 27.10.2011
 27.10.2011
 27.10.2011
-27.10.2011
 
 Inkrafttreten
 01.01.1912
 01.01.2018
+09.04.2022
 17.11.2001
 17.11.2001
 01.01.2011
@@ -4195,13 +4234,13 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
+geändert
 totalrevidiert
 aufgehoben
 totalrevidiert
@@ -4228,7 +4267,6 @@ Titel geändert
 geändert
 geändert
 geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4238,6 +4276,7 @@ eingefügt
 GS Fundstelle
 GS 10, 21 (SH III, 13)
 GS 2017/075
+GS 2022/020
 GS 27, 203
 GS 27, 203
 GS 30, 619
@@ -4271,10 +4310,10 @@ GS 31, 377
 GS 31, 377
 GS 31, 377
 GS 31, 377
-GS 31, 377
 
 211.1
 Element
+§ 7 Abs. 1, f)
 § 7 Abs. 1, g)
 § 7 Abs. 1, h)
 § 7 Abs. 1, i)
@@ -4313,7 +4352,6 @@ Element
 § 17bis
 § 18
 § 19
-§ 20
 
 Beschluss
 27.10.2011
@@ -4321,6 +4359,7 @@ Beschluss
 27.10.2011
 27.10.2011
 27.10.2011
+27.10.2011
 30.08.2001
 26.01.2012
 26.01.2012
@@ -4354,7 +4393,6 @@ Beschluss
 30.08.2001
 30.08.2001
 11.05.1978
-03.06.1946
 
 Inkrafttreten
 01.01.2012
@@ -4362,6 +4400,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2012
 17.11.2001
 01.01.2013
 01.01.2013
@@ -4395,7 +4434,6 @@ Inkrafttreten
 17.11.2001
 17.11.2001
 01.08.1978
-01.01.1947
 
 Änderung
 eingefügt
@@ -4403,6 +4441,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 totalrevidiert
 geändert
 eingefügt
@@ -4433,7 +4472,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -4444,6 +4482,7 @@ GS 31, 377
 GS 31, 377
 GS 31, 377
 GS 31, 377
+GS 31, 377
 GS 27, 203
 GS 31, 441
 GS 31, 441
@@ -4477,15 +4516,16 @@ GS 21, 131
 GS 27, 203
 GS 27, 203
 GS 21, 131
-GS 15, 387
 
 55
 
 211.1
 Element
+§ 20
 § 21
 § 21a
 § 22 Abs. 2
+§ 22bis
 § 23
 § 24
 § 25
@@ -4520,15 +4560,15 @@ Titel 2.3.1.
 § 37bis
 § 38
 § 38
-§ 39
-§ 39
 
 56
 
 Beschluss
 03.06.1946
+03.06.1946
 11.04.2019
 30.08.2001
+27.01.2022
 30.08.2001
 30.08.2001
 30.08.2001
@@ -4562,14 +4602,14 @@ Beschluss
 11.05.1978
 26.01.2012
 11.05.1978
-26.01.2012
-30.08.2001
 26.01.2012
 
 Inkrafttreten
 01.01.1947
+01.01.1947
 01.09.2019
 17.11.2001
+09.04.2022
 17.11.2001
 17.11.2001
 17.11.2001
@@ -4603,26 +4643,26 @@ Inkrafttreten
 01.08.1978
 01.01.2013
 01.08.1978
-01.01.2013
-17.11.2001
 01.01.2013
 
 Änderung
 aufgehoben
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-eingefügt
 aufgehoben
 eingefügt
 geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+eingefügt
+aufgehoben
+eingefügt
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -4643,15 +4683,15 @@ totalrevidiert
 totalrevidiert
 eingefügt
 aufgehoben
-aufgehoben
-eingefügt
 aufgehoben
 eingefügt
 
 GS Fundstelle
 GS 15, 387
+GS 15, 387
 GS 2019/046
 GS 27, 203
+GS 2022/020
 GS 27, 203
 GS 27, 203
 GS 27, 203
@@ -4685,12 +4725,12 @@ GS 31, 441
 GS 21, 131
 GS 31, 441
 GS 21, 131
-GS 31, 441
-GS 27, 203
 GS 31, 441
 
 211.1
 Element
+§ 39
+§ 39
 § 40
 § 40
 § 41
@@ -4728,10 +4768,10 @@ Titel 2.3.3.2.
 Titel 2.3.3.3.
 § 54
 § 54
-Titel 2.3.4.
-§ 55
 
 Beschluss
+30.08.2001
+26.01.2012
 11.05.1978
 26.01.2012
 11.05.1978
@@ -4769,10 +4809,10 @@ Beschluss
 26.01.2012
 30.08.2001
 26.01.2012
-26.01.2012
-11.05.1978
 
 Inkrafttreten
+17.11.2001
+01.01.2013
 01.08.1978
 01.01.2013
 01.08.1978
@@ -4810,10 +4850,10 @@ Inkrafttreten
 01.01.2013
 17.11.2001
 01.01.2013
-01.01.2013
-01.08.1978
 
 Änderung
+aufgehoben
+eingefügt
 aufgehoben
 eingefügt
 aufgehoben
@@ -4851,10 +4891,10 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
-eingefügt
-aufgehoben
 
 GS Fundstelle
+GS 27, 203
+GS 31, 441
 GS 21, 131
 GS 31, 441
 GS 21, 131
@@ -4892,13 +4932,13 @@ GS 31, 441
 GS 31, 441
 GS 27, 203
 GS 31, 441
-GS 31, 441
-GS 21, 131
 
 57
 
 211.1
 Element
+Titel 2.3.4.
+§ 55
 § 55
 Titel 2.3.5.
 § 56
@@ -4936,12 +4976,12 @@ Titel 2.3.5.
 § 82
 § 83
 § 84
-§ 84 Abs. 2
-§ 85
 
 58
 
 Beschluss
+26.01.2012
+11.05.1978
 26.01.2012
 26.01.2012
 11.05.1978
@@ -4979,10 +5019,10 @@ Beschluss
 30.08.2001
 28.10.1993
 30.08.2001
-28.10.1993
-30.08.2001
 
 Inkrafttreten
+01.01.2013
+01.08.1978
 01.01.2013
 01.01.2013
 01.08.1978
@@ -5020,11 +5060,11 @@ Inkrafttreten
 17.11.2001
 01.01.1994
 17.11.2001
-01.01.1994
-17.11.2001
 
 Änderung
 eingefügt
+aufgehoben
+eingefügt
 eingefügt
 aufgehoben
 eingefügt
@@ -5060,11 +5100,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-totalrevidiert
-eingefügt
 totalrevidiert
 
 GS Fundstelle
+GS 31, 441
+GS 21, 131
 GS 31, 441
 GS 31, 441
 GS 21, 131
@@ -5102,11 +5142,11 @@ GS 27, 203
 GS 27, 203
 GS 24, 329
 GS 27, 203
-GS 24, 329
-GS 27, 203
 
 211.1
 Element
+§ 84 Abs. 2
+§ 85
 § 85bis
 § 87
 § 89
@@ -5144,10 +5184,10 @@ Element
 § 109 Abs. 2
 § 110
 § 111 Abs. 1
-§ 111 Abs. 1
-§ 111 Abs. 2
 
 Beschluss
+28.10.1993
+30.08.2001
 30.08.2001
 22.12.1969
 08.10.1942
@@ -5185,10 +5225,10 @@ Beschluss
 31.03.2016
 31.03.2016
 27.10.2011
-31.03.2016
-31.03.2016
 
 Inkrafttreten
+01.01.1994
+17.11.2001
 17.11.2001
 01.01.1970
 08.10.1942
@@ -5226,10 +5266,10 @@ Inkrafttreten
 11.06.2016
 11.06.2016
 01.01.2012
-11.06.2016
-11.06.2016
 
 Änderung
+eingefügt
+totalrevidiert
 totalrevidiert
 aufgehoben
 totalrevidiert
@@ -5267,10 +5307,10 @@ eingefügt
 geändert
 aufgehoben
 geändert
-geändert
-eingefügt
 
 GS Fundstelle
+GS 24, 329
+GS 27, 203
 GS 27, 203
 GS 19, 637
 GS 14, 555
@@ -5308,13 +5348,13 @@ GS 2016/018
 GS 2016/018
 GS 2016/018
 GS 31, 377
-GS 2016/018
-GS 2016/018
 
 59
 
 211.1
 Element
+§ 111 Abs. 1
+§ 111 Abs. 2
 Titel 2.5.3.1a
 § 111a
 § 116
@@ -5352,12 +5392,12 @@ Titel 2.5.4.2.
 § 139 Abs. 3
 § 140
 § 141
-§ 141
-§ 142
 
 60
 
 Beschluss
+31.03.2016
+31.03.2016
 31.03.2016
 31.03.2016
 26.08.1993
@@ -5395,10 +5435,10 @@ Beschluss
 27.10.2011
 30.08.2001
 26.08.1993
-27.10.2011
-27.10.2011
 
 Inkrafttreten
+11.06.2016
+11.06.2016
 11.06.2016
 11.06.2016
 01.01.1994
@@ -5436,10 +5476,10 @@ Inkrafttreten
 01.01.2012
 17.11.2001
 01.01.1994
-01.01.2012
-01.01.2012
 
 Änderung
+geändert
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -5477,10 +5517,10 @@ geändert
 aufgehoben
 totalrevidiert
 totalrevidiert
-aufgehoben
-aufgehoben
 
 GS Fundstelle
+GS 2016/018
+GS 2016/018
 GS 2016/018
 GS 2016/018
 GS 24, 301
@@ -5518,11 +5558,11 @@ GS 24, 329
 GS 31, 377
 GS 27, 203
 GS 24, 301
-GS 31, 377
-GS 31, 377
 
 211.1
 Element
+§ 141
+§ 142
 § 143
 § 144
 § 144 Abs. 1
@@ -5560,10 +5600,10 @@ Element
 § 152 Abs. 1
 § 153
 § 153
-§ 153
-§ 153 Abs. 1
 
 Beschluss
+27.10.2011
+27.10.2011
 26.08.1993
 27.10.2011
 27.10.2011
@@ -5601,10 +5641,10 @@ Beschluss
 02.10.2018
 03.06.1946
 16.12.2004
-27.10.2011
-27.10.2011
 
 Inkrafttreten
+01.01.2012
+01.01.2012
 01.01.1994
 01.01.2012
 01.01.2012
@@ -5642,11 +5682,11 @@ Inkrafttreten
 01.01.2019
 01.01.1947
 26.02.2005
-01.01.2012
-01.01.2012
 
 Änderung
 aufgehoben
+aufgehoben
+aufgehoben
 Titel geändert
 geändert
 eingefügt
@@ -5683,10 +5723,10 @@ geändert
 geändert
 aufgehoben
 totalrevidiert
-Titel geändert
-geändert
 
 GS Fundstelle
+GS 31, 377
+GS 31, 377
 GS 24, 301
 GS 31, 377
 GS 31, 377
@@ -5724,13 +5764,13 @@ GS 31, 377
 GS 2018/060
 GS 15, 387
 GS 28, 303
-GS 31, 377
-GS 31, 377
 
 61
 
 211.1
 Element
+§ 153
+§ 153 Abs. 1
 § 153a
 § 153b
 § 153b Abs. 2
@@ -5768,12 +5808,12 @@ Titel 2.5.8a.
 § 160
 § 161
 § 161
-§ 162
-§ 162
 
 62
 
 Beschluss
+27.10.2011
+27.10.2011
 27.10.2011
 27.10.2011
 02.10.2018
@@ -5811,10 +5851,10 @@ Beschluss
 29.03.2012
 16.12.2004
 29.03.2012
-16.12.2004
-29.03.2012
 
 Inkrafttreten
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2019
@@ -5852,10 +5892,10 @@ Inkrafttreten
 01.01.2013
 26.02.2005
 01.01.2013
-26.02.2005
-01.01.2013
 
 Änderung
+Titel geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -5883,8 +5923,6 @@ aufgehoben
 totalrevidiert
 aufgehoben
 geändert
-totalrevidiert
-aufgehoben
 totalrevidiert
 aufgehoben
 totalrevidiert
@@ -5897,6 +5935,8 @@ totalrevidiert
 aufgehoben
 
 GS Fundstelle
+GS 31, 377
+GS 31, 377
 GS 31, 377
 GS 31, 377
 GS 2018/060
@@ -5934,11 +5974,11 @@ GS 28, 303
 GS 31, 507
 GS 28, 303
 GS 31, 507
-GS 28, 303
-GS 31, 507
 
 211.1
 Element
+§ 162
+§ 162
 § 163
 § 163
 § 163 Abs. 3
@@ -5976,10 +6016,10 @@ Titel 3.4.3.
 § 190ter
 § 190ter
 § 190ter Abs. 2
-§ 190quater
-§ 190quater
 
 Beschluss
+16.12.2004
+29.03.2012
 16.12.2004
 29.03.2012
 29.08.2006
@@ -6017,10 +6057,10 @@ Beschluss
 07.03.1940
 27.10.2011
 03.06.1946
-07.03.1940
-27.10.2011
 
 Inkrafttreten
+26.02.2005
+01.01.2013
 26.02.2005
 01.01.2013
 01.01.2007
@@ -6058,12 +6098,12 @@ Inkrafttreten
 07.03.1940
 01.01.2012
 01.01.1947
-07.03.1940
-01.01.2012
 
 Änderung
 totalrevidiert
 aufgehoben
+totalrevidiert
+aufgehoben
 geändert
 totalrevidiert
 aufgehoben
@@ -6099,10 +6139,10 @@ geändert
 eingefügt
 aufgehoben
 geändert
-eingefügt
-aufgehoben
 
 GS Fundstelle
+GS 28, 303
+GS 31, 507
 GS 28, 303
 GS 31, 507
 GS 28, 779
@@ -6140,13 +6180,13 @@ GS 28, 303
 GS 14, 145
 GS 31, 377
 GS 15, 387
-GS 14, 145
-GS 31, 377
 
 63
 
 211.1
 Element
+§ 190quater
+§ 190quater
 § 190quinquies
 § 190quinquies
 § 190a
@@ -6167,6 +6207,8 @@ Element
 Beschluss
 07.03.1940
 27.10.2011
+07.03.1940
+27.10.2011
 27.10.2011
 27.10.2011
 27.10.2011
@@ -6181,6 +6223,8 @@ Beschluss
 16.12.2004
 
 Inkrafttreten
+07.03.1940
+01.01.2012
 07.03.1940
 01.01.2012
 01.01.2012
@@ -6200,6 +6244,8 @@ Inkrafttreten
 eingefügt
 aufgehoben
 eingefügt
+aufgehoben
+eingefügt
 Titel geändert
 geändert
 aufgehoben
@@ -6213,6 +6259,8 @@ aufgehoben
 aufgehoben
 
 GS Fundstelle
+GS 14, 145
+GS 31, 377
 GS 14, 145
 GS 31, 377
 GS 31, 377
