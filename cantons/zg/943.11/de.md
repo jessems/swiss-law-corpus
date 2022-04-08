@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "943.11"
 title: "Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/102678/de"
+version: "2022-04-09"
+source: "https://www.lexfind.ch/tolv/243140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19868"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ Kanton Zug
 
 Gesetz
 über das Gastgewerbe und den Kleinhandel mit
-gebrannten Wassern
-(Gastgewerbegesetz)
-Vom 25. Januar 1996 (Stand 1. Oktober 2013)
+gebrannten Wassern *
+(Gastgewerbegesetz, GGG)
+Vom 25. Januar 1996 (Stand 9. April 2022)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf Art. 31 und 32quater der Bundesverfassung1), auf das Bundesgesetz über gebrannte Wasser vom 21. Juni 19322) sowie auf § 41 Bst. b der
-Kantonsverfassung3),
+gestützt auf Art. 31 und 32quater der Bundesverfassung1), auf das Bundesgesetz über gebrannte Wasser vom 21. Juni 1932 2) sowie auf
+§ 41 Abs. 1 Bst. b der Kantonsverfassung3), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -68,8 +68,7 @@ Die Einwohnergemeinden vollziehen dieses Gesetz.
 § 5
 Aufsicht
 1
-Die Sicherheitsdirektion übt die Aufsicht über den Vollzug dieses Gesetzes
-aus. *
+Die Sicherheitsdirektion übt die Aufsicht über den Vollzug dieses Gesetzes aus. *
 
 2. Bewilligungspflichtige gastgewerbliche Tätigkeiten
 2.1. Bewilligungswesen
@@ -102,13 +101,16 @@ und auf eine bestimmte mündige und gut beleumdete Person, die für die
 Betriebsführung oder den Anlass verantwortlich ist.
 2
 Als nicht gut beleumdet gilt in der Regel eine Person,
-a) deren Strafregister mehrere Verurteilungen in den letzten fünf Jahren
-aufweist, die im Zusammenhang mit der Ausübung des Gastgewerbes
-oder des Kleinhandels mit gebrannten Wassern stehen;
-b) die vor weniger als fünf Jahren eine Freiheitsstrafe von mehr als achtzehn Monaten verbüsst hat.
+a) * die in den letzten fünf Jahren wiederholt wegen der Verletzung der
+Vorschriften dieses Gesetzes verurteilt wurde;
+b) * die vor weniger als fünf Jahren eine Freiheitsstrafe von mehr als achtzehn Monaten verbüsst hat;
+c) * deren Strafregister in den letzten fünf Jahren eine Verurteilung wegen
+der Verletzung von Vorschriften der Geldspiel-, Ausländer- oder Betäubungsmittelgesetzgebung oder der Bestimmungen zum Jugendschutz der Alkohol- und Lebensmittelgesetzgebung aufweist.
 3
 Wer ein Bewilligungsgesuch stellt, bestätigt darin unterschriftlich, von den
 einschlägigen Bestimmungen Kenntnis genommen zu haben.
+4
+Für jährlich wiederkehrende Anlässe von kurzer Dauer kann die Bewilligungsbehörde auf die Prüfung der Voraussetzungen gemäss Abs. 2 verzichten. *
 § 9
 Bewilligungsdauer
 1
@@ -121,6 +123,19 @@ Nebenbestimmungen
 1
 Die Bewilligung kann zum Schutze der Jugend oder zur Aufrechterhaltung
 von Ruhe, Ordnung und Sicherheit mit Auflagen und Bedingungen verbunden oder ergänzt werden.
+§ 10a *
+Verantwortlichkeit
+1
+Die Bewilligungsinhaberin oder der Bewilligungsinhaber führt den Betrieb
+oder Anlass selbst. Im Falle der Abwesenheit setzt sie oder er eine geeignete Stellvertretung ein.
+
+3
+
+943.11
+2
+
+Sie oder er ist für die Einhaltung der massgebenden Bestimmungen durch
+Personen, die im Betrieb oder am Anlass mitwirken, verantwortlich.
 § 11
 Erlöschen der Bewilligung
 1
@@ -129,9 +144,6 @@ a) dem Tode oder Verzicht der Bewilligungsinhaberin oder des Bewilligungsinhaber
 b) der Aufgabe des Betriebs,
 c) dem Entzug der Bewilligung.
 
-3
-
-943.11
 2.2. Öffnungszeiten
 § 12
 Grundsatz
@@ -159,6 +171,10 @@ Polizeiamt delegieren.
 Kürzere Öffnungszeiten
 1
 Der Gemeinderat verfügt für einen einzelnen Betrieb kürzere Öffnungszeiten, wenn der Schutz der Jugend, die öffentliche Ruhe, Ordnung und Sicherheit dies erfordern.
+
+4
+
+943.11
 § 15
 Freinächte
 1
@@ -170,10 +186,10 @@ gelten.
 Meldepflicht
 1
 Wer gegen Entgelt Gäste beherbergt, hat aus kriminalpolizeilichen Gründen von jedem Gast bei dessen Ankunft einen Meldeschein ausfüllen zu lassen.
+2
+Die Meldescheine sind bis zum 31. Dezember des darauffolgenden Jahres
+aufzubewahren und anschliessend zu vernichten. *
 
-4
-
-943.11
 4. Kleinhandel mit gebrannten Wassern
 § 17
 Bewilligungspflicht
@@ -198,7 +214,12 @@ Erlöschen der Bewilligung
 Die Bewilligung erlischt mit
 a) dem Tode oder Verzicht der Bewilligungsinhaberin oder des Bewilligungsinhabers,
 b) der Aufgabe des Betriebs,
-c) dem Entzug der Bewilligung.
+5
+
+943.11
+c)
+
+dem Entzug der Bewilligung.
 
 5. Öffentliche Bekanntgabe
 § 22
@@ -213,9 +234,6 @@ c) generell geänderte Öffnungszeiten.
 Diese Angaben werden anderen Behörden oder Dritten auf Anfrage hin
 weitergegeben.
 
-5
-
-943.11
 6. Finanzielles
 § 23
 Gebühren
@@ -226,7 +244,7 @@ Die Gebühren trägt, wer die Amtshandlung in eigenem Interesse beantragt
 oder durch sein Verhalten veranlasst hat.
 3
 Die Gebühren richten sich nach dem Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom
-11. März 19741).
+11. März 19744).
 § 24
 Abgabe für den Kleinhandel mit gebrannten Wassern
 1
@@ -237,46 +255,59 @@ Betriebes oder Anlasses fest und bezieht sie.
 3
 Bei Betrieben wird die Abgabe jährlich bezogen, bei Anlässen mit der Bewilligungserteilung.
 
-7. Verwaltungsmassnahmen
-§ 25
-Massnahmen
-1
-Bei Verstössen gegen dieses Gesetz verwarnt die Bewilligungsbehörde
-oder verfügt geeignete Massnahmen, wie den Entzug der Bewilligung, die
-Beschlagnahme der im Betrieb befindlichen alkoholhaltigen Getränke, die
-Betriebsschliessung oder den Widerruf der längeren Öffnungszeit.
-2
-Unter den gleichen Voraussetzungen kann auch die Polizei geeignete Sofortmassnahmen ergreifen. Sie benachrichtigt unverzüglich die Bewilligungsbehörde. Diese entscheidet, ob die Sofortmassnahmen aufrechterhalten bleiben.
-3
-Wurde einer Person die Bewilligung wiederholt entzogen, kann der zuständige Gemeinderat während höchstens zwei Jahren eine Bewilligung verweigern.
-
-1)
+4)
 
 6
 
 BGS 641.1
 
 943.11
+7. Verwaltungsmassnahmen
+§ 25
+Massnahmen
+1
+Die Bewilligungsbehörde entzieht die Bewilligung: *
+a) * bei einem Verstoss gegen die Vorschriften der Geldspiel-, Ausländeroder Betäubungsmittelgesetzgebung oder der Bestimmungen zum Jugendschutz der Alkohol- und Lebensmittelgesetzgebung oder bei wiederholten Verstössen gegen dieses Gesetz; oder
+b) * wenn die Voraussetzungen für deren Erteilung nicht mehr erfüllt sind.
+1a
+In leichten Fällen kann die Bewilligungsbehörde anstelle des Entzugs der
+Bewilligung eine Verwarnung aussprechen. *
+1b
+Die Bewilligungsbehörde kann bei einem Verstoss zudem andere geeignete Massnahmen verfügen, wie die Beschlagnahme der im Betrieb befindlichen alkoholhaltigen Getränke, die Betriebsschliessung oder den Widerruf
+der Bewilligung für längere Öffnungszeit. *
+2
+Unter den gleichen Voraussetzungen kann auch die Polizei geeignete Sofortmassnahmen ergreifen. Sie benachrichtigt unverzüglich die Bewilligungsbehörde. Diese entscheidet, ob die Sofortmassnahmen aufrechterhalten bleiben.
+3
+…*
+
 8. Rechtspflege
 § 26
 Grundsatz
 1
 Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in
-Verwaltungssachen (Verwaltungsrechtspflegegesetz1)). *
+Verwaltungssachen (Verwaltungsrechtspflegegesetz5)). *
 § 27
 Einsprache
 1
-Gegen Entscheide des Polizeiamtes und des Gemeinderates kann Einsprache erhoben werden mit Ausnahme von Verfahren gemäss § 13 Abs. 1 bis 3.
+Gegen Entscheide des Polizeiamtes und des Gemeinderates kann Einsprache erhoben werden mit Ausnahme von Verfahren gemäss § 13 Abs. 1
+bis 3.
 § 28 *
+
+5)
 
 …
 
+BGS 162.1
+
+7
+
+943.11
 9. Straf-, Übergangs- und Schlussbestimmungen
 § 29
 Strafandrohung
 1
 Widerhandlungen gegen Vorschriften dieses Gesetzes werden gemäss
-Übertretungsstrafgesetz2) geahndet, soweit nicht Strafbestimmungen des
+Übertretungsstrafgesetz6) geahndet, soweit nicht Strafbestimmungen des
 Bundesrechts Anwendung finden. *
 2
 Geeignete Verwaltungsmassnahmen können unabhängig vom Ausgang eines allfälligen Strafverfahrens angeordnet werden.
@@ -285,31 +316,13 @@ Aufhebung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, namentlich das Gesetz über das Gastgewerbe und
 den Handel mit alkoholhaltigen Getränken (Gastgewerbegesetz) vom 5. Juli
-19843), das Gesetz über Tanzveranstaltungen und Tanzbetriebe (Tanzgesetz)
-vom 21. Oktober 19764), § 4 des Gesetzes über die Förderung des Fremdenverkehrs vom 17. April 19755), Ziff. 44 und 45 des Kantonsratsbeschlusses
-über die Gebühren in Verwaltungs- und Zivilsachen vom 11. März 19746).
-
-1)
-2)
-3)
-4)
-5)
-6)
-
-BGS 162.1
-BGS 312.1
-GS 22, 519
-GS 20, 747
-GS 20, 565
-GS 20, 403
-
-7
-
-943.11
+19847), das Gesetz über Tanzveranstaltungen und Tanzbetriebe (Tanzgesetz)
+vom 21. Oktober 19768), § 4 des Gesetzes über die Förderung des Fremdenverkehrs vom 17. April 1975 9), Ziff. 44 und 45 des Kantonsratsbeschlusses
+über die Gebühren in Verwaltungs- und Zivilsachen vom 11. März 197410).
 § 31
 Änderung bisherigen Rechts
 1
-Folgende Erlasse werden geändert:7)
+Folgende Erlasse werden geändert:11)
 § 32
 
 Bisherige gastgewerbliche Bewilligungen mit dem Recht des
@@ -323,21 +336,34 @@ Gesetz ersetzt.
 1
 Bei Inkrafttreten dieses Gesetzes hängige Verfahren sind nach neuem
 Recht zu behandeln.
+6)
+
+BGS 312.1
+GS 22, 519
+8)
+GS 20, 747
+9)
+GS 20, 565
+10)
+GS 20, 403
+11)
+Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht abgedruckt.
+7)
+
+8
+
+943.11
 2
-Hängige Verfahren bei einer nach neuem Recht unzuständigen Instanz sind
-von Amtes wegen und unter Mitteilung an die Betroffenen der zuständigen
-Behörde weiterzuleiten.
+
+Hängige Verfahren bei einer nach neuem Recht unzuständigen Instanz
+sind von Amtes wegen und unter Mitteilung an die Betroffenen der zuständigen Behörde weiterzuleiten.
 § 34
 Inkrafttreten
 1
 Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der
 Kantonsverfassung am 1. Juli 1996 in Kraft.
 
-7)
-
-8
-
-Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht abgedruckt.
+9
 
 943.11
 
@@ -348,6 +374,22 @@ Beschluss
 28.08.2008
 28.08.2008
 23.05.2013
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+
+10
 
 Inkrafttreten
 01.07.1996
@@ -355,6 +397,20 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.10.2013
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
 
 Element
 Erlass
@@ -362,6 +418,20 @@ Erlass
 § 26 Abs. 1
 § 28
 § 29 Abs. 1
+Erlasstitel
+Ingress
+§ 8 Abs. 2, a)
+§ 8 Abs. 2, b)
+§ 8 Abs. 2, c)
+§ 8 Abs. 4
+§ 10a
+§ 16 Abs. 2
+§ 25 Abs. 1
+§ 25 Abs. 1, a)
+§ 25 Abs. 1, b)
+§ 25 Abs. 1a
+§ 25 Abs. 1b
+§ 25 Abs. 3
 
 Änderung
 Erstfassung
@@ -369,6 +439,20 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 25, 229
@@ -376,31 +460,83 @@ GS 26, 191
 GS 29, 933
 GS 29, 933
 GS 2013/052
-
-9
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
 
 943.11
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
+Ingress
 § 5 Abs. 1
+§ 8 Abs. 2, a)
+§ 8 Abs. 2, b)
+§ 8 Abs. 2, c)
+§ 8 Abs. 4
+§ 10a
+§ 16 Abs. 2
+§ 25 Abs. 1
+§ 25 Abs. 1, a)
+§ 25 Abs. 1, b)
+§ 25 Abs. 1a
+§ 25 Abs. 1b
+§ 25 Abs. 3
 § 26 Abs. 1
 § 28
 § 29 Abs. 1
 
-10
-
 Beschluss
 25.01.1996
+27.01.2022
+27.01.2022
 22.12.1998
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
 28.08.2008
 28.08.2008
 23.05.2013
 
 Inkrafttreten
 01.07.1996
+09.04.2022
+09.04.2022
 01.01.1999
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
+09.04.2022
 01.01.2009
 01.01.2009
 01.10.2013
@@ -409,12 +545,42 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
 aufgehoben
 geändert
 
 GS Fundstelle
 GS 25, 229
+GS 2022/021
+GS 2022/021
 GS 26, 191
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
+GS 2022/021
 GS 29, 933
 GS 29, 933
 GS 2013/052
+
+11
