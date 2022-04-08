@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.1"
 title: "Gesetz über die Organisation der Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/190106/de"
+version: "2022-04-09"
+source: "https://www.lexfind.ch/tolv/215200/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20357"
 format: "pdf"
 ---
@@ -16,16 +16,17 @@ Kanton Zug
 Gesetz
 über die Organisation der Zivil- und Strafrechtspflege
 (Gerichtsorganisationsgesetz, GOG)
-Vom 26. August 2010 (Stand 1. September 2020)
+Vom 26. August 2010 (Stand 9. April 2022)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf Art. 14 und 445 der Schweizerischen Strafprozessordnung
-(Strafprozessordnung, StPO) vom 5. Oktober 2007 1), Art. 4, 5, 54 Abs. 2,
+(Strafprozessordnung, StPO) vom 5. Oktober 20071), Art. 4, 5, 54 Abs. 2,
 68 Abs. 2 lit. d, 129, 142 Abs. 3 und 356 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 20082),
 Art. 6 Abs. 2, 7 Abs. 3 und 8 der Schweizerischen Jugendstrafprozessordnung (Jugendstrafprozessordnung, JStPO) vom 20. März 2009 3),
-Art. 91 Abs. 3 des Schweizerischen Strafgesetzbuchs (StGB) vom 21. Dezember 19374), Art. 13 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs (SchKG) 5) sowie gestützt auf § 41 Abs. 1 Bst. b
-und l, § 54 Abs. 3, § 56, § 58 und § 63 Abs. 1 der Kantonsverfassung
-(KV)6), *
+Art. 91 Abs. 3 des Schweizerischen Strafgesetzbuchs (StGB) vom 21. Dezember 19374), Art. 13 des Bundesgesetzes vom 11. April 1889 über
+Schuldbetreibung und Konkurs (SchKG)5) sowie gestützt auf
+§ 41 Abs. 1 Bst. b und l, § 54 Abs. 3, § 56, § 58 und § 63 Abs. 1 der
+Kantonsverfassung (KV)6), *
 beschliesst:
 
 1)
@@ -139,14 +140,16 @@ Kantonale Feiertage
 1
 Vom Kanton anerkannte Feiertage sind: Neujahr (1. Januar), Berchtoldstag
 (2. Januar), Karfreitag, Ostern, Ostermontag, Auffahrt, Pfingsten, Pfingstmontag, Fronleichnam, Bundesfeiertag (1. August), Mariä Himmelfahrt
-(15.August), Bettag, Allerheiligen (1. November),Maria Empfängnis (8. Dezember), Weihnachten (25. Dezember) und Stephanstag (26. Dezember).
+(15.August), Bettag, Allerheiligen (1. November),Maria Empfängnis (8.
+Dezember), Weihnachten (25. Dezember) und Stephanstag (26. Dezember).
 § 11
 Sitz, Ort der Verfahrenshandlungen
 1
 Der Sitz der Justizbehörden ist Zug. Die Friedensrichterämter haben ihren
 Sitz in ihrer oder der gemäss § 37 festgelegten Gemeinde.
 2
-Die Justizbehörden nehmen die Verfahrenshandlungen grundsätzlich an ihrem Sitz vor und halten Sitzungen in den ihnen zugewiesenen Räumlichkeiten ab.
+Die Justizbehörden nehmen die Verfahrenshandlungen grundsätzlich an
+ihrem Sitz vor und halten Sitzungen in den ihnen zugewiesenen Räumlichkeiten ab.
 3
 Die Verfahrens- oder Prozessleitung kann aus sachlichen Gründen einen
 andern Verhandlungsort festlegen.
@@ -328,9 +331,10 @@ d) zur Beurteilung von Verwaltungsbeschwerden nach § 79;
 e) zur Beurteilung subsidiärer Aufsichtsbeschwerden nach §§ 74 ff.;
 f)
 für die in Anwendung des Bundesgesetzes über die Freizügigkeit der
-Anwältinnen und Anwälte (BGFA) vom 23. Juni 2000 3) sowie des Einführungsgesetzes zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (EG BGFA)4) ergangenen Entscheide;
-g) für die im Rahmen der Aufsicht über die Urkundspersonen ergangenen
-Entscheide.
+Anwältinnen und Anwälte (BGFA) vom 23. Juni 2000 3) sowie des
+Einführungsgesetzes zum Bundesgesetz über die Freizügigkeit der
+Anwältinnen und Anwälte (EG BGFA)4) ergangenen Entscheide;
+g) für die im Rahmen der Aufsicht über die Urkundspersonen ergangenen Entscheide.
 2
 Sie ist die Aufsichtsbehörde über Schuldbetreibung und Konkurs.
 
@@ -445,7 +449,8 @@ Es ist Vollstreckungsgericht
 a) im Sinne von Art. 339 ZPO;
 b) im Sinne von Art. 39 Abs. 1 des Übereinkommens über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen vom 30. Oktober 2007 (Lugano-Übereinkommen).
 4
-Es ist zuständig für die interkantonale Rechtshilfe in Zivilsachen und, soweit das Gesetz keine Abweichungen vorsieht, für die internationale Rechtshilfe in Zivilsachen.
+Es ist zuständig für die interkantonale Rechtshilfe in Zivilsachen und, soweit das Gesetz keine Abweichungen vorsieht, für die internationale
+Rechtshilfe in Zivilsachen.
 § 28
 Einzelrichterinnen und Einzelrichter
 1
@@ -590,7 +595,8 @@ Wählbar sind alle in der Gemeinde wohnhaften und in kantonalen Angelegenheiten 
 Zwei oder mehrere Gemeinden können durch einen Vertrag, der vom
 Obergericht genehmigt werden muss, ein gemeinsames Friedensrichteramt
 mit Sitz in einer der Gemeinden einsetzen. In diesem Fall besteht für die
-Wahl nach Absatz 1 ein Wahlkreis über das Gebiet aller beteiligten Gemeinden.
+Wahl nach Absatz 1 ein Wahlkreis über das Gebiet aller beteiligten
+Gemeinden.
 3
 Die Gemeinde trägt die Kosten für das Friedensrichteramt und ist für die
 Ausstattung zuständig. Die Einnahmen des Friedensrichteramts fallen in die
@@ -758,8 +764,7 @@ Mitarbeitenden zur Bearbeitung zuweisen.
 4
 Die Leitende Oberstaatsanwältin oder der Leitende Oberstaatsanwalt vertritt die Anklage vor den eidgenössischen Rechtsmittelinstanzen sowie den
 Kanton in Gerichtsstandsstreitigkeiten vor dem Bundesstrafgericht. Sie oder
-er kann mit dieser Vertretung Oberstaatsanwältinnen und Oberstaatsanwälte,
-Leitende Staatsanwältinnen und Leitende Staatsanwälte sowie Staatsanwältinnen und Staatsanwälte beauftragen.
+er kann mit dieser Vertretung Oberstaatsanwältinnen und Oberstaatsanwälte, Leitende Staatsanwältinnen und Leitende Staatsanwälte sowie Staatsanwältinnen und Staatsanwälte beauftragen.
 5
 Sie oder er übt die Funktion der Oberjugendstaatsanwältin bzw. des Oberjugendstaatsanwalts aus.
 6
@@ -769,8 +774,7 @@ Regelungen enthalten.
 Sie oder er genehmigt Nichtanhandnahme- und Einstellungsverfügungen
 und kann gegen alle Strafbefehle Einsprache erheben.
 8
-Sie oder er bestellt im Vorverfahren die Person der amtlichen Verteidigung
-bzw. genehmigt in dringenden Fällen deren Bestellung durch die verfahrensleitenden Staatsanwältinnen und Staatsanwälte. *
+Sie oder er bestellt im Vorverfahren die Person der amtlichen Verteidigung bzw. genehmigt in dringenden Fällen deren Bestellung durch die verfahrensleitenden Staatsanwältinnen und Staatsanwälte. *
 
 18
 
@@ -992,8 +996,7 @@ BGS 611.1
 161.1
 2
 
-Das Obergericht regelt die Bemessung und die Höhe der Gebühren in einer
-Verordnung.
+Das Obergericht regelt die Bemessung und die Höhe der Gebühren in einer Verordnung.
 
 3.3. Richterinnen und Richter sowie Personal
 § 64
@@ -1016,7 +1019,8 @@ Die Mitglieder und Ersatzmitglieder der Gerichte leisten den Amtseid oder
 das Amtsgelöbnis vor ihrem Präsidium, das Präsidium gleichzeitig mit seinem Gericht.
 3
 Die Friedensrichterinnen und Friedensrichter sowie die Stellvertreterinnen
-und Stellvertreter leisten den Amtseid oder das Amtsgelöbnis vor dem Obergericht.
+und Stellvertreter leisten den Amtseid oder das Amtsgelöbnis vor dem
+Obergericht.
 § 66
 Unvereinbarkeit
 1
@@ -1061,7 +1065,8 @@ Ausstand.
 § 67
 Wählbarkeitsvoraussetzung
 1
-Für die Wahl bzw. Anstellung sind folgende fachliche Voraussetzungen erforderlich:
+Für die Wahl bzw. Anstellung sind folgende fachliche Voraussetzungen
+erforderlich:
 a) Voll- oder teilamtliche Mitglieder der Gerichte: abgeschlossenes juristisches Universitätsstudium (Lizenziat oder Master) und Anwaltspatent oder gleichwertige Fachausbildung sowie mindestens fünf Jahre
 Berufserfahrung in der Rechtsprechung, Advokatur, Verwaltung oder
 im Rechtsdienst einer Unternehmung;
@@ -1158,7 +1163,6 @@ Das Obergericht erlässt Weisungen für Dienstreisen ins Ausland.
 Zustellung
 1
 Die Polizei stellt im Auftrag von Justizbehörden Vorladungen, Verfügungen und Entscheide zu.
-
 27
 
 161.1
@@ -1225,8 +1229,7 @@ Zuständigkeit und Verfahren
 1
 Die Beschwerdeabteilung des Obergerichts entscheidet über Beschwerden
 gegen Justizverwaltungsakte, insbesondere betreffend
-a) Verfügungen im Zusammenhang mit der Durchsetzung des Hausrechts
-(§§ 83 ff.);
+a) Verfügungen im Zusammenhang mit der Durchsetzung des Hausrechts (§§ 83 ff.);
 b) Verfügungen betreffend die Akteneinsicht bei abgeschlossenen Verfahren;
 c) Vollzugsverfügungen der Jugendanwältinnen und Jugendanwälte sowie der Gerichtskasse;
 d) Verfügungen betreffend Kostenerlassgesuche.
@@ -1251,18 +1254,14 @@ Die Eröffnung einer Administrativuntersuchung gegen eine Abteilung des
 Obergerichts bedarf der Zustimmung des Plenums.
 3
 Eine Administrativuntersuchung ist nicht zulässig, wenn
-a) der Verdacht auf eine strafbare Handlung besteht; in diesem Fall reicht
-die Justizverwaltungsabteilung bei der Staatsanwaltschaft Strafanzeige
-ein oder beauftragt eine für diesen Fall als besondere Staatsanwältin
-oder besonderer Staatsanwalt ernannte Person mit der Durchführung
-einer Voruntersuchung;
-b) in der gleichen Sache eine Beschwerde, eine subsidiäre Aufsichtsbeschwerde oder ein Verfahren nach dem Verantwortlichkeitsgesetz 1)
+a) der Verdacht auf eine strafbare Handlung besteht; in diesem Fall
+reicht die Justizverwaltungsabteilung bei der Staatsanwaltschaft Strafanzeige ein oder beauftragt eine für diesen Fall als besondere Staatsanwältin oder besonderer Staatsanwalt ernannte Person mit der Durchführung einer Voruntersuchung;
+b) in der gleichen Sache eine Beschwerde, eine subsidiäre Aufsichtsbeschwerde oder ein Verfahren nach dem Verantwortlichkeitsgesetz 2)
 hängig ist.
 § 81
 Eröffnung, Durchführung
 1
-Die Justizverwaltungsabteilung hört vor Eröffnung der Administrativuntersuchung das Präsidium des Gerichts bzw. die Leitende Oberstaatsanwältin
-oder den Leitenden Oberstaatsanwalt an.
+Die Justizverwaltungsabteilung hört vor Eröffnung der Administrativuntersuchung das Präsidium des Gerichts bzw. die Leitende Oberstaatsanwältin oder den Leitenden Oberstaatsanwalt an.
 2
 Sie eröffnet die Administrativuntersuchung mittels Beschluss, welcher
 mindestens Folgendes festhält:
@@ -1276,7 +1275,7 @@ Der Beschluss wird den Betroffenen, dem Präsidium des Gerichts bzw. der
 Leitenden Oberstaatsanwältin oder dem Leitenden Oberstaatsanwalt sowie
 der beauftragten Person eröffnet.
 
-1)
+2)
 
 30
 
@@ -1360,9 +1359,8 @@ b) die Person eine erfolgte Wegweisung missachtet hat.
 Die Anordnung des Rayonverbots kann mit der Strafandrohung gemäss
 Art. 292 StGB verbunden werden.
 3
-Das Rayonverbot ist unmittelbar ab Eröffnung der Verfügung wirksam und
-vollsteckbar. Der Verwaltungsbeschwerde ist die aufschiebende Wirkung
-entzogen.
+Das Rayonverbot ist unmittelbar ab Eröffnung der Verfügung wirksam
+und vollsteckbar. Der Verwaltungsbeschwerde ist die aufschiebende Wirkung entzogen.
 § 86
 Schutzmassnahmen
 1
@@ -1435,8 +1433,10 @@ nicht übermässig beansprucht wird.
 § 90
 Akteneinsicht im abgeschlossenen Verfahren
 1
-Nach Abschluss des Verfahrens richten sich die Auskunftserteilung und die
-Einsicht in die Akten nach der Datenschutzgesetzgebung. Die Einsicht in archivierte Akten richtet sich nach dem Archivgesetz vom 29. Januar 20041).
+Nach Abschluss des Verfahrens richten sich die Auskunftserteilung und
+die Einsicht in die Akten nach der Datenschutzgesetzgebung. Die Einsicht
+in archivierte Akten richtet sich nach dem Archivgesetz vom 29. Januar
+20041).
 
 5.2. Informationsaustausch unter Zuger Behörden
 § 91
@@ -1447,7 +1447,6 @@ erteilen Auskünfte, wenn
 a) die ersuchende Behörde ein schutzwürdiges rechtliches Interesse
 glaubhaft macht, das sich aus ihrer amtlichen Funktion ergibt, und
 b) keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
-
 1)
 
 34
@@ -1458,8 +1457,8 @@ BGS 152.4
 2
 
 Die Behörden der Zivil- und Strafrechtspflege haben unter den gleichen
-Voraussetzungen Anspruch auf die Herausgabe von Akten und die Erteilung
-von Auskünften seitens der übrigen Behörden des Kantons und der Gemeinden.
+Voraussetzungen Anspruch auf die Herausgabe von Akten und die Erteilung von Auskünften seitens der übrigen Behörden des Kantons und der
+Gemeinden.
 3
 In Zweifelsfällen wird die Ermächtigung zur Aktenedition und zur Auskunftserteilung gemäss § 29 Abs. 3 des Personalgesetzes1) bzw. gemäss § 13
 des Gemeindegesetzes2) erteilt.
@@ -1517,14 +1516,27 @@ c) der für die Anstellung zuständigen Behörde bei Mitarbeiterinnen und
 Mitarbeitern des Kantons und der Gemeinden, wenn die Tathandlung
 voraussichtlich während der Arbeitszeit begangen wurde oder wenn
 auf Grund der Strafverfolgung die pflichtgemässe Ausübung der staatlichen Funktion nicht mehr möglich oder wegen Gefährdung von Dritten nicht mehr zumutbar ist.
+1a
+Zudem teilt die Staatsanwaltschaft die Eröffnung der Strafverfolgung der
+zuständigen Einwohnergemeinde mit, wenn die strafbare Handlung folgende Erlasse betrifft: *
+a) Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten
+Wassern (Gastgewerbegesetz, GGG) vom 25. Januar 19961);
+b) Geldspiel-, Ausländer- oder Betäubungsmittelgesetzgebung oder die
+Bestimmungen zum Jugendschutz der Alkohol- und Lebensmittelgesetzgebung, soweit ein Bezug zur Ausübung des Gastgewerbes oder
+des Kleinhandels mit gebrannten Wassern besteht.
+1)
+
+36
+
+BGS 943.11
+
+161.1
 2
+
 Wurde die Verfahrenseröffnung mitgeteilt, ist derselben Behörde auch der
 verfahrensabschliessende Entscheid zuzustellen, soweit es das Informationsbedürfnis erfordert und diesem keine höherrangigen Interessen des
 Betroffenen entgegenstehen.
 
-36
-
-161.1
 5.5. Information der Öffentlichkeit
 § 95
 Allgemeine Informationspflicht
@@ -1618,7 +1630,8 @@ Zur berufsmässigen Vertretung der Parteien im Zivilprozess sind ausser
 den Anwältinnen und Anwälten befugt:
 a) in arbeitsrechtlichen Streitigkeiten Vertreterinnen und Vertreter von
 Arbeitgeber- und Arbeitnehmerverbänden;
-b) in mietrechtlichen Streitigkeiten Vertreterinnen und Vertreter von Mieterverbänden und des Hauseigentümerverbands.
+b) in mietrechtlichen Streitigkeiten Vertreterinnen und Vertreter von
+Mieterverbänden und des Hauseigentümerverbands.
 § 101
 Vollstreckung (Art. 343 ZPO)
 1
@@ -1678,8 +1691,7 @@ Staatsanwaltschaft erhoben. *
 Erhebung von Ordnungsbussen gemäss Ordnungsbussengesetz
 (OBG) *
 1
-Die Polizeiorgane, zu denen auch die Sicherheitsassistentinnen und
--assistenten sowie die Mitarbeitenden des Verkehrskontrolldienstes gehören,
+Die Polizeiorgane, zu denen auch die Sicherheitsassistentinnen und assistenten sowie die Mitarbeitenden des Verkehrskontrolldienstes gehören,
 sind zum Erheben von Ordnungsbussen nur befugt, wenn sie Dienstuniform
 tragen.
 1)
@@ -1706,7 +1718,7 @@ Verfahren
 Das Verfahren für den Vollzug des Bundes-Ordnungsbussenrechts richtet
 sich nach den Bestimmungen des jeweiligen Bundesgesetzes, dasjenige für
 den Vollzug des kantonalen Ordnungsbussenrechts nach den Bestimmungen
-des Übertretungsstrafgesetzes6). *
+des Übertretungsstrafgesetzes1). *
 2
 Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab oder bezahlt die Busse nicht innert der Bedenkfrist, so übermitteln die Polizeiorgane die Akten gemäss Art. 307 Abs. 3 StPO an die Staatsanwaltschaft, in den
 Fällen, in welchen die Übertretungsstrafbehörde der Gemeinde zuständig ist
@@ -1732,7 +1744,7 @@ Das Begnadigungsgesuch ist schriftlich begründet unter Beilage oder Nennung der
 2
 Der Regierungsrat prüft das Begnadigungsgesuch und leitet es mit Bericht
 und Antrag an den Kantonsrat weiter.
-6)
+1)
 
 BGS 312.1
 
@@ -1789,8 +1801,9 @@ BGS 141.1
 161.1
 2
 
-Die Zuständigkeit schliesst alle für den Vollzug in Art. 74 bis 96 StGB vorgesehenen Entscheide ein, für die nach dem StGB und diesem Gesetz nicht
-ein Gericht zuständig ist.
+Die Zuständigkeit schliesst alle für den Vollzug in Art. 74 bis 96 StGB
+vorgesehenen Entscheide ein, für die nach dem StGB und diesem Gesetz
+nicht ein Gericht zuständig ist.
 3
 Der Regierungsrat regelt das Nähere durch Verordnung. Er erlässt im Rahmen des Bundesrechts insbesondere Vorschriften über
 a) die Vollzugsanstalten einschliesslich der Anstaltsordnung sowie des
@@ -1851,7 +1864,8 @@ Medizinischer und psychiatrischer Dienst
 1
 Für das Untersuchungsgefängnis und die Vollzugsanstalt werden Ärztinnen oder Ärzte mit entsprechender Berufsausübungsbewilligung je mit dem
 medizinischen und dem psychiatrischen Dienst beauftragt. Sie erstatten der
-Staatsanwaltschaft bzw. den Vollzugsbehörden über den Zustand der Gefangenen periodisch Bericht und beantragen notwendige Versetzungen in stationäre oder psychiatrische Einrichtungen.
+Staatsanwaltschaft bzw. den Vollzugsbehörden über den Zustand der Gefangenen periodisch Bericht und beantragen notwendige Versetzungen in
+stationäre oder psychiatrische Einrichtungen.
 § 119
 Vorzeitiger Massnahmenvollzug
 1
@@ -1860,8 +1874,8 @@ Die Bewilligung des vorzeitigen Massnahmenvollzugs setzt die Zustimmung der Voll
 1
 Die Polizei meldet der Leitung der vom Regierungsrat bezeichneten Stelle
 jene Personen, die im ViCLAS verzeichnet sind und bei welchen eine Freiheitsstrafe oder stationäre Massnahme bevorsteht. Die Leitung meldet den
-ViCLAS-Koordinierenden der Polizei den Beginn und das Ende von Freiheitsstrafen oder stationären Massnahmen (Art. 13 Abs. 3 in Verbindung mit
-Art. 13 Abs. 1 Bst. d ViCLAS-Konkordat1)).
+ViCLAS-Koordinierenden der Polizei den Beginn und das Ende von Freiheitsstrafen oder stationären Massnahmen (Art. 13 Abs. 3 in Verbindung
+mit Art. 13 Abs. 1 Bst. d ViCLAS-Konkordat1)).
 
 7.7. Straf- und Massnahmenvollzug bei Jugendlichen
 § 120
@@ -1881,7 +1895,8 @@ BGS 511.2
 161.1
 3
 
-Es erlässt die für den Vollzug erforderliche Verordnung. Es erlässt im Rahmen des Bundesrechts insbesondere Vorschriften über die Kostenbeteiligung der Verurteilten im Straf- und Massnahmenvollzug.
+Es erlässt die für den Vollzug erforderliche Verordnung. Es erlässt im
+Rahmen des Bundesrechts insbesondere Vorschriften über die Kostenbeteiligung der Verurteilten im Straf- und Massnahmenvollzug.
 § 121
 Kostenteilung
 1
@@ -2012,9 +2027,6 @@ In-Kraft-Treten am 1. Jan. 2011
 161.1
 
 Änderungstabelle - Nach Beschluss
-
-48
-
 Beschluss
 26.08.2010
 24.02.2011
@@ -2025,22 +2037,7 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
-
-Inkrafttreten
-01.01.2011
-01.06.2011
-01.06.2011
-01.06.2011
-10.12.2011
-01.10.2013
-01.10.2013
-01.10.2013
-01.10.2013
-
 23.05.2013
-
-01.10.2013
-
 23.05.2013
 23.05.2013
 23.05.2013
@@ -2053,7 +2050,21 @@ Inkrafttreten
 31.01.2019
 31.01.2019
 30.04.2020
+27.01.2022
 
+48
+
+Inkrafttreten
+01.01.2011
+01.06.2011
+01.06.2011
+01.06.2011
+10.12.2011
+01.10.2013
+01.10.2013
+01.10.2013
+01.10.2013
+01.10.2013
 01.10.2013
 01.10.2013
 01.10.2013
@@ -2066,6 +2077,7 @@ Inkrafttreten
 13.04.2019
 13.04.2019
 01.09.2020
+09.04.2022
 
 Element
 Erlass
@@ -2076,10 +2088,8 @@ Erlass
 § 53 Abs. 5
 § 102 Abs. 1
 § 104 Abs. 1
-§ 104 Abs. 1,
-a)
-§ 104 Abs. 1,
-b)
+§ 104 Abs. 1, a)
+§ 104 Abs. 1, b)
 § 104 Abs. 2
 § 105
 § 106 Abs. 1
@@ -2092,6 +2102,7 @@ Ingress
 § 46 Abs. 8
 § 67a
 § 69 Abs. 2
+§ 94 Abs. 1a
 
 Änderung
 Erstfassung
@@ -2103,22 +2114,7 @@ eingefügt
 geändert
 geändert
 aufgehoben
-
-GS Fundstelle
-GS 30, 619
-GS 31, 131
-GS 31, 131
-GS 31, 131
-GS 31, 334
-GS 2013/052
-GS 2013/052
-GS 2013/052
-GS 2013/052
-
 aufgehoben
-
-GS 2013/052
-
 geändert
 Titel geändert
 geändert
@@ -2131,7 +2127,19 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
 
+GS Fundstelle
+GS 30, 619
+GS 31, 131
+GS 31, 131
+GS 31, 131
+GS 31, 334
+GS 2013/052
+GS 2013/052
+GS 2013/052
+GS 2013/052
+GS 2013/052
 GS 2013/052
 GS 2013/052
 GS 2013/052
@@ -2144,6 +2152,7 @@ GS 2019/022
 GS 2019/021
 GS 2019/022
 GS 2020/046
+GS 2022/021
 
 161.1
 
@@ -2159,6 +2168,7 @@ Ingress
 § 62a
 § 67a
 § 69 Abs. 2
+§ 94 Abs. 1a
 § 102 Abs. 1
 § 102 Abs. 1
 § 104 Abs. 1
@@ -2183,6 +2193,7 @@ Beschluss
 31.08.2017
 31.01.2019
 30.04.2020
+27.01.2022
 23.09.2011
 23.05.2013
 23.05.2013
@@ -2207,6 +2218,7 @@ Inkrafttreten
 01.01.2018
 13.04.2019
 01.09.2020
+09.04.2022
 10.12.2011
 01.10.2013
 01.10.2013
@@ -2231,6 +2243,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -2255,6 +2268,7 @@ GS 2013/052
 GS 2017/052
 GS 2019/022
 GS 2020/046
+GS 2022/021
 GS 31, 334
 GS 2013/052
 GS 2013/052
