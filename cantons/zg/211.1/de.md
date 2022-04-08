@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug"
 lang: "de"
-version: "2019-09-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/211.1/versions/2001/show_as_json"
+version: "2022-04-09"
+source: "https://bgs.zg.ch/api/de/texts_of_law/211.1/versions/2329/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20280"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>betreffend die Einführung des Schweizerischen Zivilgesetzbuches für 
 
 (EG ZGB)
 
-Vom 17. August 1911 (Stand 1. September 2019)
+Vom 17. August 1911 (Stand 9. April 2022)
 
 Der Kantonsrat des Kantons Zug,
 
-in Vollziehung des Art. 52 der Übergangsbestimmungen zum Schweizerischen Zivilgesetzbuch[^1],
+in Vollziehung von Art. 52 der Übergangsbestimmungen zum Schweizerischen Zivilgesetzbuch (ZGB)[^1], \*
 
 beschliesst:
 
@@ -207,6 +207,22 @@ beschliesst:
 
 ## 2.2. Personenrecht
 
+###### § 22<sup>bis</sup> \* Elektronische Überwachung
+
+<sup>1</sup> Das Amt für Justizvollzug ist für den Vollzug einer gerichtlich angeordneten elektronischen Überwachung zum Schutz gewaltbetroffener Personen zuständig (Art. 28c Abs. 1 ZGB[^6]; Art. 343 Abs. 1<sup>bis</sup> ZPO[^7]).
+
+<sup>2</sup> Vor Anordnung der elektronischen Überwachung klärt das zuständige Gericht deren Vollziehbarkeit ab. Den als vollstreckbar erklärten Anordnungsentscheid stellt es dem Amt für Justizvollzug umgehend zu.
+
+<sup>3</sup> Das Amt für Justizvollzug kann für den Vollzug der elektronischen Überwachung die Polizei beiziehen.
+
+<sup>4</sup> Das Amt für Justizvollzug teilt der klagenden Partei Verstösse gegen die angeordneten Verbote gemäss Art. 28b ZGB beziehungsweise gegen die angeordnete Überwachungsmassnahme unverzüglich mit.
+
+<sup>5</sup> Die aufgezeichneten Daten über die beteiligten Personen dürfen nur zur Durchsetzung der angeordneten Verbote gemäss Art. 28b ZGB verwendet werden. Das Amt für Justizvollzug stellt sicher, dass die Daten spätestens zwölf Monate nach Abschluss der angeordneten Überwachungsmassnahme gelöscht werden.
+
+<sup>6</sup> Das Amt für Justizvollzug stellt dem Gericht, das die elektronische Überwachung anordnet, die Kosten des Vollzugs in Rechnung.
+
+<sup>7</sup> Das Gericht, das die elektronische Überwachung anordnet, auferlegt die Kosten des Vollzugs der zu überwachenden Person unter Berücksichtigung ihrer finanziellen Verhältnisse.
+
 ###### § 23 \* …
 
 ###### § 24 \* …
@@ -235,7 +251,7 @@ beschliesst:
 
 ###### § 31 Körperschaften des kantonalen Rechtes
 
-<sup>1</sup> Betreffend die öffentlich-rechtlichen und kirchlichen Körperschaften und Anstalten im Kanton Zug kommen die bezüglichen Bestimmungen der zugerischen Kantonsverfassung[^6] und des Gesetzes über das Gemeindewesen[^7] zur Anwendung.
+<sup>1</sup> Betreffend die öffentlich-rechtlichen und kirchlichen Körperschaften und Anstalten im Kanton Zug kommen die bezüglichen Bestimmungen der zugerischen Kantonsverfassung[^8] und des Gesetzes über das Gemeindewesen[^9] zur Anwendung.
 
 <sup>2</sup> Personenverbindungen, die einen wirtschaftlichen Zweck verfolgen, stehen unter den Bestimmungen des ZGB über die Gesellschaften und Genossenschaften (Art. 59).
 
@@ -275,7 +291,7 @@ beschliesst:
 
 ###### § 36 \* Ausstands- und Ablehnungsgründe
 
-<sup>1</sup> Ein Behördenmitglied tritt zusätzlich zu den im Verwaltungsrechtspflegegesetz geregelten Ausstandsgründen[^8] in den Ausstand,
+<sup>1</sup> Ein Behördenmitglied tritt zusätzlich zu den im Verwaltungsrechtspflegegesetz geregelten Ausstandsgründen[^10] in den Ausstand,
 
 - a) wenn es mit einer am Verfahren beteiligten Partei verheiratet ist oder war oder in eingetragener Partnerschaft oder dauernder Familiengemeinschaft lebt oder lebte, in gerader Linie oder in der Seitenlinie bis und mit dem dritten Grad verwandt oder verschwägert ist,
 - b) oder wenn es aus einem anderen sachlich vertretbaren Grund als befangen erscheint.
@@ -308,7 +324,7 @@ beschliesst:
 
 <sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ist im Bereich der Pflegekinderaufsicht (Art. 316 ZGB) für die Bewilligung und Aufsicht der Familienpflege zuständig.
 
-<sup>2</sup> Der Regierungsrat erlässt die für den Vollzug der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption[^9] notwendigen Ausführungsbestimmungen.
+<sup>2</sup> Der Regierungsrat erlässt die für den Vollzug der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption[^11] notwendigen Ausführungsbestimmungen.
 
 <sup>3</sup> Er kann der Kindes- und Erwachsenenschutzbehörde zusätzliche Aufgaben übertragen.
 
@@ -357,7 +373,7 @@ beschliesst:
 - f) Entbindung von der Pflicht zur Ablage des Schlussberichtes und der Schlussrechnung gemäss Art. 425 Abs. 1 Satz 2 ZGB;
 - g) Antrag auf Anordnung eines Erbschaftsinventars (Art. 553 Abs. 1 ZGB);
 - h) Einleitung der Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 und 444 ZGB);
-- i) Erhebung des Strafantrages gemäss Art. 30 Abs. 2 StGB[^10].
+- i) Erhebung des Strafantrages gemäss Art. 30 Abs. 2 StGB[^12].
 
 <sup>3</sup> Wenn die Art der Entscheidung es erfordert, kann das zuständige Mitglied eine Entscheidung in Dreierbesetzung verlangen.
 
@@ -452,17 +468,17 @@ beschliesst:
 
 ###### § 55 \* Rückgriff bei Haftungsfällen
 
-<sup>1</sup> Der Rückgriff im Haftungsfall gemäss Art. 454 ZGB auf die Person, die den Schaden verursacht hat, richtet sich nach dem Verantwortlichkeitsgesetz[^11].
+<sup>1</sup> Der Rückgriff im Haftungsfall gemäss Art. 454 ZGB auf die Person, die den Schaden verursacht hat, richtet sich nach dem Verantwortlichkeitsgesetz[^13].
 
 ### 2.3.5. Verfahren \*
 
 ###### § 56 \* Anwendbares Recht
 
-<sup>1</sup> Auf das Verfahren vor der Kindes- und Erwachsenenschutzbehörde und vor Verwaltungsgericht ist, unter Vorbehalt abweichender Bestimmungen dieses Gesetzes und des Bundesrechtes, das Verwaltungsrechtspflegegesetz (VRG)[^12] anwendbar.
+<sup>1</sup> Auf das Verfahren vor der Kindes- und Erwachsenenschutzbehörde und vor Verwaltungsgericht ist, unter Vorbehalt abweichender Bestimmungen dieses Gesetzes und des Bundesrechtes, das Verwaltungsrechtspflegegesetz (VRG)[^14] anwendbar.
 
 ###### § 57 \* Kosten
 
-<sup>1</sup> Die Gebühren für Amtshandlungen im Kindes- und Erwachsenenschutz richten sich unter Vorbehalt von Absatz 2 und 3 nach dem Verwaltungsgebührentarif[^13] und dem Verwaltungsrechtspflegegesetz[^14].
+<sup>1</sup> Die Gebühren für Amtshandlungen im Kindes- und Erwachsenenschutz richten sich unter Vorbehalt von Absatz 2 und 3 nach dem Verwaltungsgebührentarif[^15] und dem Verwaltungsrechtspflegegesetz[^16].
 
 <sup>2</sup> Keine Kosten sind zu erheben in Kindesschutzfällen und im Bereich der fürsorgerischen Unterbringung.
 
@@ -506,7 +522,7 @@ beschliesst:
 
 ###### § 68 \* Aufbewahrung der Verfügungen von Todes wegen
 
-<sup>1</sup> Öffentliche letztwillige Verfügungen sind von den Urkundspersonen gemäss den Bestimmungen des Gesetzes über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen vom 3. Juni 1946[^15] aufzubewahren.
+<sup>1</sup> Öffentliche letztwillige Verfügungen sind von den Urkundspersonen gemäss den Bestimmungen des Gesetzes über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen vom 3. Juni 1946[^17] aufzubewahren.
 
 <sup>2</sup> Verfügungen von Todes wegen können der Erbschaftsbehörde im Original zur Aufbewahrung übergeben werden. Über Eingänge und Ausgänge der Verfügungen ist ein Register zu führen.
 
@@ -557,7 +573,7 @@ beschliesst:
 
 ###### § 79 \* Kosten der Sicherungsmassregeln und anderer Amtshandlungen
 
-<sup>1</sup> Die für Sicherungsmassregeln, die Aufnahme des öffentlichen Inventars und andere Amtshandlungen der Erbschaftsbehörde zu erhebenden Gebühren richten sich nach dem Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen[^16].
+<sup>1</sup> Die für Sicherungsmassregeln, die Aufnahme des öffentlichen Inventars und andere Amtshandlungen der Erbschaftsbehörde zu erhebenden Gebühren richten sich nach dem Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen[^18].
 
 ###### § 80 \* …
 
@@ -587,7 +603,7 @@ beschliesst:
 
 ###### § 86 Gemeingebrauch – Art. 664
 
-<sup>1</sup> Der Zuger- und Ägerisee, die Reuss, Sihl, Lorze, Biber[^17] und diejenigen Bäche, welche nicht nachweislich dem Privateigentum anheimgefallen sind, ferner Strassen, Brücken, Plätze und dergleichen sind öffentliche Sachen und als solche – vorbehältlich polizeilicher Verordnungen – dem Gemeingebrauch unterstellt.
+<sup>1</sup> Der Zuger- und Ägerisee, die Reuss, Sihl, Lorze, Biber[^19] und diejenigen Bäche, welche nicht nachweislich dem Privateigentum anheimgefallen sind, ferner Strassen, Brücken, Plätze und dergleichen sind öffentliche Sachen und als solche – vorbehältlich polizeilicher Verordnungen – dem Gemeingebrauch unterstellt.
 
 <sup>2</sup> Besondere Privatberechtigungen an den öffentlichen Sachen bedürfen der ausdrücklichen staatlichen oder gemeindlichen Konzession.
 
@@ -634,7 +650,7 @@ beschliesst:
 - b) Löschgerätschaften;
 - c) bewegliche Öfen und Herde, soweit nicht in den Boden eingebaute oder mit der Feuermauer in feste Verbindung gebrachte Öfen, Herde und Heizeinrichtungen vorhanden sind, Bade- und Wascheinrichtungen, sowie Trott- und Pressvorrichtungen, welche nicht niet- und nagelfest sind.
 
-###### § 93 Zugehör in Gewerbebetrieben[^18]
+###### § 93 Zugehör in Gewerbebetrieben[^20]
 
 <sup>1</sup> Ebenfalls als Zugehör gelten:
 
@@ -739,15 +755,15 @@ beschliesst:
 
 <sup>1</sup> Zur Verhütung baulicher Verunstaltung, sowie Erhaltung von Altertümern, Naturdenkmälern, seltener Pflanzen, zur Sicherung der landschaftlichen Schönheit, Ortschaftsbilder und Aussichtspunkte vor Verunstaltung und zum Schutze von Heilquellen ist bis zum Erlass eines Spezialgesetzes der Regierungsrat ermächtigt, die nötigen Verfügungen zu treffen und Strafbestimmungen aufzustellen.
 
-###### § 113 Ordnung der Wohnungsverhältnisse[^19]
+###### § 113 Ordnung der Wohnungsverhältnisse[^21]
 
 <sup>1</sup> Die Einwohnergemeinden sind bis zum Erlass eines Spezialgesetzes ermächtigt, über die Wohnungsverhältnisse im Gebiet ihrer Gemeinde mit Genehmigung des Regierungsrates Reglemente und Strafbestimmungen aufzustellen.
 
 ###### § 114 Art. 702
 
-<sup>1</sup> Alle in Spezialgesetzen, wie z.B. im Gesetz über das Strassenwesen[^20], Baugesetz der Stadt Zug[^21], Gesetz über das Forstwesen[^22], Jagd- und Fischereigesetz[^23], Gesetz betreffend Stacheldrahtzäune[^24], Wasserbaupolizeigesetz[^25] und dergleichen, im allgemeinen Interesse niedergelegten Beschränkungen des Grundeigentums bleiben vorbehalten.
+<sup>1</sup> Alle in Spezialgesetzen, wie z.B. im Gesetz über das Strassenwesen[^22], Baugesetz der Stadt Zug[^23], Gesetz über das Forstwesen[^24], Jagd- und Fischereigesetz[^25], Gesetz betreffend Stacheldrahtzäune[^26], Wasserbaupolizeigesetz[^27] und dergleichen, im allgemeinen Interesse niedergelegten Beschränkungen des Grundeigentums bleiben vorbehalten.
 
-###### § 115 Dahinfallen der Beschränkungen[^26]
+###### § 115 Dahinfallen der Beschränkungen[^28]
 
 <sup>1</sup> Die Beschränkungen in der freien Verfügung über das Grundeigentum durch Eintragung von projektierten Strassenzügen und Plätzen in den Bebauungsplänen fallen dahin, wenn die Projekte nicht innert zehn Jahren ausgeführt werden.
 
@@ -757,13 +773,13 @@ beschliesst:
 
 <sup>1</sup> Die Wuhrpflicht an Flüssen, Bächen und Runsen liegt auf dem Grundeigentum und zwar, wenn nicht durch Urteil oder Vertrag anders festgestellt ist, zunächst auf denjenigen Liegenschaften, welche unmittelbar an jenes Gewässer anstossen.
 
-<sup>2</sup> Vorbehalten bleiben die speziellen Bestimmungen über die Wuhrpflicht an der Reuss.[^27]
+<sup>2</sup> Vorbehalten bleiben die speziellen Bestimmungen über die Wuhrpflicht an der Reuss.[^29]
 
-<sup>3</sup> An öffentlichen Gewässern ist die Wuhrpflicht zu Handen des Staats abzulösen. Das Nähere bestimmt ein Spezialgesetz.[^28]
+<sup>3</sup> An öffentlichen Gewässern ist die Wuhrpflicht zu Handen des Staats abzulösen. Das Nähere bestimmt ein Spezialgesetz.[^30]
 
 <sup>4</sup> Bis zum Erlass eines Spezialgesetzes ist bei Flüssen und Bächen, die an ihren Ufern die Liegenschaften verschiedener Eigentümer bespülen, jeder Ufereigentümer, vorbehältlich § 86 Abs. 2, berechtigt, für gewerbliche Zwecke die vorhandene Wasserkraft zur Hälfte zu benützen, sofern nicht wohlerworbene Rechte eine andere Verteilung bedingen.
 
-### 2.5.4. Grunddienstbarkeiten[^29]
+### 2.5.4. Grunddienstbarkeiten[^31]
 
 #### 2.5.4.1. Wegrechte
 
@@ -819,7 +835,7 @@ beschliesst:
 
 ###### § 130 Ableitung von Quellen – Art. 705
 
-<sup>1</sup> In Bezug auf die Fortleitung von Quellen aus dem Kanton gilt das Gesetz vom 27. Oktober 1904[^30].
+<sup>1</sup> In Bezug auf die Fortleitung von Quellen aus dem Kanton gilt das Gesetz vom 27. Oktober 1904[^32].
 
 ###### § 131 Benützung der Bäche
 
@@ -905,7 +921,7 @@ beschliesst:
 
 ###### § 144<sup>bis</sup> \* Entkräftete Pfandtitel
 
-<sup>1</sup> Entkräftete altrechtliche Pfandtitel werden vom Staatsarchiv nach den Bestimmungen des Archivgesetzes[^31] archiviert. \*
+<sup>1</sup> Entkräftete altrechtliche Pfandtitel werden vom Staatsarchiv nach den Bestimmungen des Archivgesetzes[^33] archiviert. \*
 
 <sup>2</sup> Entkräftete neurechtliche Pfandtitel werden vom Amt für Grundbuch und Geoinformation (AGG) vernichtet, sofern eine Aufbewahrung mit den Grundbuchbelegen rechtlich nicht erforderlich ist. \*
 
@@ -915,7 +931,7 @@ beschliesst:
 
 ### 2.5.7. Fahrnispfandrecht
 
-###### § 145 Viehverschreibung – Art. 885[^32]
+###### § 145 Viehverschreibung – Art. 885[^34]
 
 <sup>1</sup> Die Geldinstitute und Genossenschaften, welche das Recht zum Abschluss von Viehverschreibungen erhalten, werden vom Regierungsrat bezeichnet.
 
@@ -943,9 +959,9 @@ beschliesst:
 
 ###### § 149a \* Veröffentlichung und Sperrung von Personendaten
 
-<sup>1</sup> Die nach Art. 970 Abs. 2 ZGB[^33] und Art. 26 Abs. 1 Bst. a GBV[^34] ohne Interessennachweis einsehbaren Daten des Hauptbuches werden im Internet veröffentlicht (Art. 27 Abs. 1 GBV).
+<sup>1</sup> Die nach Art. 970 Abs. 2 ZGB[^35] und Art. 26 Abs. 1 Bst. a GBV[^36] ohne Interessennachweis einsehbaren Daten des Hauptbuches werden im Internet veröffentlicht (Art. 27 Abs. 1 GBV).
 
-<sup>2</sup> Die Veröffentlichung von Personendaten im Sinne von Art. 26 Abs. 1 Bst. a GBV im Internet ist auf Antrag der betroffenen Person zu sperren.[^35] \*
+<sup>2</sup> Die Veröffentlichung von Personendaten im Sinne von Art. 26 Abs. 1 Bst. a GBV im Internet ist auf Antrag der betroffenen Person zu sperren.[^37] \*
 
 ###### § 150 Grundbuchbereinigung \*
 
@@ -985,7 +1001,7 @@ beschliesst:
 
 <sup>1</sup> Die Kosten der Bereinigung zur Einführung des Grundbuches sowie des öffentlichen Bereinigungsverfahrens (§ 153c ff.) trägt der Kanton.
 
-<sup>2</sup> Erbringt das Amt für Grundbuch und Geoinformation (AGG) im Rahmen einer Bereinigung auf Wunsch der Auftraggeberin oder des Auftraggebers zusätzliche Dienstleistungen, erhebt es Gebühren gemäss Grundbuchgebührentarif[^36]. \*
+<sup>2</sup> Erbringt das Amt für Grundbuch und Geoinformation (AGG) im Rahmen einer Bereinigung auf Wunsch der Auftraggeberin oder des Auftraggebers zusätzliche Dienstleistungen, erhebt es Gebühren gemäss Grundbuchgebührentarif[^38]. \*
 
 <sup>3</sup> Dasselbe gilt, wenn durch das Verhalten mitwirkungspflichtiger Personen Mehrkosten entstehen. Diese sind der Verursacherin oder dem Verursacher aufzuerlegen.
 
@@ -1093,11 +1109,11 @@ beschliesst:
 
 ###### § 175 \* …
 
-###### § 176 [^37]
+###### § 176 [^39]
 
-###### § 177 [^38]
+###### § 177 [^40]
 
-###### § 178 Gebühren[^39]
+###### § 178 Gebühren[^41]
 
 ###### § 179 \* …
 
@@ -1161,7 +1177,7 @@ beschliesst:
 
 ###### § 193 \* …
 
-###### § 194 Schlussbestimmung[^40]
+###### § 194 Schlussbestimmung[^42]
 
 <sup>1</sup> Dieses Gesetz tritt vorbehältlich § 34 der Kantonsverfassung mit dem 1. Januar 1912 in Kraft. Der Regierungsrat ist mit der Vollziehung beauftragt.
 
@@ -1572,6 +1588,8 @@ GS 10, 21 (SH III, 13)
 | 11.04.2019 | 01.09.2019 | § 12 Abs. 1, 1. | aufgehoben | GS 2019/046 |
 | 11.04.2019 | 01.09.2019 | § 12a | eingefügt | GS 2019/046 |
 | 11.04.2019 | 01.09.2019 | § 21a | eingefügt | GS 2019/046 |
+| 27.01.2022 | 09.04.2022 | Ingress | geändert | GS 2022/020 |
+| 27.01.2022 | 09.04.2022 | § 22<sup>bis</sup> | eingefügt | GS 2022/020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1579,6 +1597,7 @@ GS 10, 21 (SH III, 13)
 |---|---|---|---|---|
 | Erlass | 17.08.1911 | 01.01.1912 | Erstfassung | GS 10, 21 (SH III, 13) |
 | Erlasstitel | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| Ingress | 27.01.2022 | 09.04.2022 | geändert | GS 2022/020 |
 | Titel 1. | 30.08.2001 | 17.11.2001 | geändert | GS 27, 203 |
 | Titel 1.1. | 30.08.2001 | 17.11.2001 | geändert | GS 27, 203 |
 | § 1 | 26.08.2010 | 01.01.2011 | totalrevidiert | GS 30, 619 |
@@ -1655,6 +1674,7 @@ GS 10, 21 (SH III, 13)
 | § 21 | 03.06.1946 | 01.01.1947 | aufgehoben | GS 15, 387 |
 | § 21a | 11.04.2019 | 01.09.2019 | eingefügt | GS 2019/046 |
 | § 22 Abs. 2 | 30.08.2001 | 17.11.2001 | geändert | GS 27, 203 |
+| § 22<sup>bis</sup> | 27.01.2022 | 09.04.2022 | eingefügt | GS 2022/020 |
 | § 23 | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
 | § 24 | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
 | § 25 | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
@@ -1984,38 +2004,40 @@ GS 10, 21 (SH III, 13)
 [^3]: BGS 161.1
 [^4]: Delegation an die Direktion des Innern für die Tätigkeit als zentrale Behörde für das Haager Kindesschutzübereinkommen und als Vollzugsbehörde für Rückführungen bei Kindesentführungen gemäss Art. 2 und 12 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen, SR 211.222.32 (§ 4 Abs. 1 Ziff. 11 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
 [^5]: GS 28, 565 (BGS 213.4)
-[^6]: BGS 111.1
-[^7]: BGS 171.1
-[^8]: § 8 VRG, GS 20, 693 (BGS 162.1)
-[^9]: SR 211.222.338
-[^10]: SR 311.0
-[^11]: GS 21, 451 (BGS 154.11)
-[^12]: GS 20, 693 (BGS 162.1)
-[^13]: GS 20, 403 (BGS 641.1)
+[^6]: SR 210
+[^7]: SR 272
+[^8]: BGS 111.1
+[^9]: BGS 171.1
+[^10]: § 8 VRG, GS 20, 693 (BGS 162.1)
+[^11]: SR 211.222.338
+[^12]: SR 311.0
+[^13]: GS 21, 451 (BGS 154.11)
 [^14]: GS 20, 693 (BGS 162.1)
-[^15]: BGS 223.1
-[^16]: BGS 641.1
-[^17]: vgl. Anhang zu BGS 731.1
-[^18]: Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt (SH III, 13).
-[^19]: Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt (SH III, 13).
-[^20]: BGS 751.14
-[^21]: obsolet
-[^22]: BGS 931.1
-[^23]: BGS 932.1
-[^24]: obsolet
-[^25]: SR 721.10
-[^26]: Materiell aufgehoben durch die §§ 25 ff. des Baugesetzes für den Kanton Zug vom 18. Mai 1967 (GS 19, 349); der Randtitel ist ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt.
-[^27]: BGS 731.1
-[^28]: BGS 731.1
-[^29]: Vgl. Art. 21 SchlT ZGB.
-[^30]: G vom 27. Okt. 1904 betr. Ableitung von Wasser ausser den Kanton (GS 9, 216); aufgehoben durch § 144 Abs. 1 Ziff. 16 des G vom 22. Dez. 1969 über die Gewässer (GS 19, 637).
-[^31]: BGS 152.4
-[^32]: Siehe V vom 3. Jan. 1912 betr. die Viehverpfändung (BGS 215.23).
-[^33]: SR 210
-[^34]: SR 211.432.1
-[^35]: Delegation an die Direktion des Innern für den Entscheid über den Antrag zur Sperrung der Veröffentlichung von Personenangaben im Internet und Vollzug der Sperrung (§ 4 Abs. 1 Ziff. 14 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
-[^36]: BGS 215.35
-[^37]: Gegenstandslose UeB.
-[^38]: Gegenstandslose UeB.
-[^39]: Gegenstandslose UeB; siehe § 18 ff. des KRB vom 6. Nov. 1941 über den Gebührentarif im Grundbuchwesen (BGS 215.35).
-[^40]: Diese Sachüberschrift ist ergänzt worden, da sie im amtlichen Text (GS 10, 21) fehlt.
+[^15]: GS 20, 403 (BGS 641.1)
+[^16]: GS 20, 693 (BGS 162.1)
+[^17]: BGS 223.1
+[^18]: BGS 641.1
+[^19]: vgl. Anhang zu BGS 731.1
+[^20]: Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt (SH III, 13).
+[^21]: Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt (SH III, 13).
+[^22]: BGS 751.14
+[^23]: obsolet
+[^24]: BGS 931.1
+[^25]: BGS 932.1
+[^26]: obsolet
+[^27]: SR 721.10
+[^28]: Materiell aufgehoben durch die §§ 25 ff. des Baugesetzes für den Kanton Zug vom 18. Mai 1967 (GS 19, 349); der Randtitel ist ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt.
+[^29]: BGS 731.1
+[^30]: BGS 731.1
+[^31]: Vgl. Art. 21 SchlT ZGB.
+[^32]: G vom 27. Okt. 1904 betr. Ableitung von Wasser ausser den Kanton (GS 9, 216); aufgehoben durch § 144 Abs. 1 Ziff. 16 des G vom 22. Dez. 1969 über die Gewässer (GS 19, 637).
+[^33]: BGS 152.4
+[^34]: Siehe V vom 3. Jan. 1912 betr. die Viehverpfändung (BGS 215.23).
+[^35]: SR 210
+[^36]: SR 211.432.1
+[^37]: Delegation an die Direktion des Innern für den Entscheid über den Antrag zur Sperrung der Veröffentlichung von Personenangaben im Internet und Vollzug der Sperrung (§ 4 Abs. 1 Ziff. 14 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^38]: BGS 215.35
+[^39]: Gegenstandslose UeB.
+[^40]: Gegenstandslose UeB.
+[^41]: Gegenstandslose UeB; siehe § 18 ff. des KRB vom 6. Nov. 1941 über den Gebührentarif im Grundbuchwesen (BGS 215.35).
+[^42]: Diese Sachüberschrift ist ergänzt worden, da sie im amtlichen Text (GS 10, 21) fehlt.
