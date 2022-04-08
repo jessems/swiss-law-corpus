@@ -3,23 +3,23 @@ jurisdiction: "ZG"
 number: "943.11"
 title: "Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern"
 lang: "de"
-version: "2013-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/943.11/versions/1246/show_as_json"
+version: "2022-04-09"
+source: "https://bgs.zg.ch/api/de/texts_of_law/943.11/versions/2330/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19868"
 format: "lexwork"
 ---
 
 943.11
 
-Gesetz<br>über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern
+Gesetz<br>über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern \*
 
-(Gastgewerbegesetz)
+(Gastgewerbegesetz, GGG)
 
-Vom 25. Januar 1996 (Stand 1. Oktober 2013)
+Vom 25. Januar 1996 (Stand 9. April 2022)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf Art. 31 und 32<sup>quater</sup> der Bundesverfassung[^1], auf das Bundesgesetz über gebrannte Wasser vom 21. Juni 1932[^2] sowie auf § 41 Bst. b der Kantonsverfassung[^3],
+gestützt auf Art. 31 und 32<sup>quater</sup> der Bundesverfassung[^1], auf das Bundesgesetz über gebrannte Wasser vom 21. Juni 1932[^2] sowie auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^3], \*
 
 beschliesst:
 
@@ -77,10 +77,13 @@ beschliesst:
 
 <sup>2</sup> Als nicht gut beleumdet gilt in der Regel eine Person,
 
-- a) deren Strafregister mehrere Verurteilungen in den letzten fünf Jahren aufweist, die im Zusammenhang mit der Ausübung des Gastgewerbes oder des Kleinhandels mit gebrannten Wassern stehen;
-- b) die vor weniger als fünf Jahren eine Freiheitsstrafe von mehr als achtzehn Monaten verbüsst hat.
+- a) \* die in den letzten fünf Jahren wiederholt wegen der Verletzung der Vorschriften dieses Gesetzes verurteilt wurde;
+- b) \* die vor weniger als fünf Jahren eine Freiheitsstrafe von mehr als achtzehn Monaten verbüsst hat;
+- c) \* deren Strafregister in den letzten fünf Jahren eine Verurteilung wegen der Verletzung von Vorschriften der Geldspiel-, Ausländer- oder Betäubungsmittelgesetzgebung oder der Bestimmungen zum Jugendschutz der Alkohol- und Lebensmittelgesetzgebung aufweist.
 
 <sup>3</sup> Wer ein Bewilligungsgesuch stellt, bestätigt darin unterschriftlich, von den einschlägigen Bestimmungen Kenntnis genommen zu haben.
+
+<sup>4</sup> Für jährlich wiederkehrende Anlässe von kurzer Dauer kann die Bewilligungsbehörde auf die Prüfung der Voraussetzungen gemäss Abs. 2 verzichten. \*
 
 ###### § 9 Bewilligungsdauer
 
@@ -91,6 +94,12 @@ beschliesst:
 ###### § 10 Nebenbestimmungen
 
 <sup>1</sup> Die Bewilligung kann zum Schutze der Jugend oder zur Aufrechterhaltung von Ruhe, Ordnung und Sicherheit mit Auflagen und Bedingungen verbunden oder ergänzt werden.
+
+###### § 10a \* Verantwortlichkeit
+
+<sup>1</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber führt den Betrieb oder Anlass selbst. Im Falle der Abwesenheit setzt sie oder er eine geeignete Stellvertretung ein.
+
+<sup>2</sup> Sie oder er ist für die Einhaltung der massgebenden Bestimmungen durch Personen, die im Betrieb oder am Anlass mitwirken, verantwortlich.
 
 ###### § 11 Erlöschen der Bewilligung
 
@@ -133,6 +142,8 @@ beschliesst:
 ###### § 16 Meldepflicht
 
 <sup>1</sup> Wer gegen Entgelt Gäste beherbergt, hat aus kriminalpolizeilichen Gründen von jedem Gast bei dessen Ankunft einen Meldeschein ausfüllen zu lassen.
+
+<sup>2</sup> Die Meldescheine sind bis zum 31. Dezember des darauffolgenden Jahres aufzubewahren und anschliessend zu vernichten. \*
 
 # 4. Kleinhandel mit gebrannten Wassern
 
@@ -194,11 +205,18 @@ beschliesst:
 
 ###### § 25 Massnahmen
 
-<sup>1</sup> Bei Verstössen gegen dieses Gesetz verwarnt die Bewilligungsbehörde oder verfügt geeignete Massnahmen, wie den Entzug der Bewilligung, die Beschlagnahme der im Betrieb befindlichen alkoholhaltigen Getränke, die Betriebsschliessung oder den Widerruf der längeren Öffnungszeit.
+<sup>1</sup> Die Bewilligungsbehörde entzieht die Bewilligung: \*
+
+- a) \* bei einem Verstoss gegen die Vorschriften der Geldspiel-, Ausländer- oder Betäubungsmittelgesetzgebung oder der Bestimmungen zum Jugendschutz der Alkohol- und Lebensmittelgesetzgebung oder bei wiederholten Verstössen gegen dieses Gesetz; oder
+- b) \* wenn die Voraussetzungen für deren Erteilung nicht mehr erfüllt sind.
+
+<sup>1a</sup> In leichten Fällen kann die Bewilligungsbehörde anstelle des Entzugs der Bewilligung eine Verwarnung aussprechen. \*
+
+<sup>1b</sup> Die Bewilligungsbehörde kann bei einem Verstoss zudem andere geeignete Massnahmen verfügen, wie die Beschlagnahme der im Betrieb befindlichen alkoholhaltigen Getränke, die Betriebsschliessung oder den Widerruf der Bewilligung für längere Öffnungszeit. \*
 
 <sup>2</sup> Unter den gleichen Voraussetzungen kann auch die Polizei geeignete Sofortmassnahmen ergreifen. Sie benachrichtigt unverzüglich die Bewilligungsbehörde. Diese entscheidet, ob die Sofortmassnahmen aufrechterhalten bleiben.
 
-<sup>3</sup> Wurde einer Person die Bewilligung wiederholt entzogen, kann der zuständige Gemeinderat während höchstens zwei Jahren eine Bewilligung verweigern.
+<sup>3</sup> … \*
 
 # 8. Rechtspflege
 
@@ -253,13 +271,41 @@ GS 25, 229
 | 28.08.2008 | 01.01.2009 | § 26 Abs. 1 | geändert | GS 29, 933 |
 | 28.08.2008 | 01.01.2009 | § 28 | aufgehoben | GS 29, 933 |
 | 23.05.2013 | 01.10.2013 | § 29 Abs. 1 | geändert | GS 2013/052 |
+| 27.01.2022 | 09.04.2022 | Erlasstitel | geändert | GS 2022/021 |
+| 27.01.2022 | 09.04.2022 | Ingress | geändert | GS 2022/021 |
+| 27.01.2022 | 09.04.2022 | § 8 Abs. 2, a) | geändert | GS 2022/021 |
+| 27.01.2022 | 09.04.2022 | § 8 Abs. 2, b) | geändert | GS 2022/021 |
+| 27.01.2022 | 09.04.2022 | § 8 Abs. 2, c) | eingefügt | GS 2022/021 |
+| 27.01.2022 | 09.04.2022 | § 8 Abs. 4 | eingefügt | GS 2022/021 |
+| 27.01.2022 | 09.04.2022 | § 10a | eingefügt | GS 2022/021 |
+| 27.01.2022 | 09.04.2022 | § 16 Abs. 2 | eingefügt | GS 2022/021 |
+| 27.01.2022 | 09.04.2022 | § 25 Abs. 1 | geändert | GS 2022/021 |
+| 27.01.2022 | 09.04.2022 | § 25 Abs. 1, a) | eingefügt | GS 2022/021 |
+| 27.01.2022 | 09.04.2022 | § 25 Abs. 1, b) | eingefügt | GS 2022/021 |
+| 27.01.2022 | 09.04.2022 | § 25 Abs. 1a | eingefügt | GS 2022/021 |
+| 27.01.2022 | 09.04.2022 | § 25 Abs. 1b | eingefügt | GS 2022/021 |
+| 27.01.2022 | 09.04.2022 | § 25 Abs. 3 | aufgehoben | GS 2022/021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.01.1996 | 01.07.1996 | Erstfassung | GS 25, 229 |
+| Erlasstitel | 27.01.2022 | 09.04.2022 | geändert | GS 2022/021 |
+| Ingress | 27.01.2022 | 09.04.2022 | geändert | GS 2022/021 |
 | § 5 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 8 Abs. 2, a) | 27.01.2022 | 09.04.2022 | geändert | GS 2022/021 |
+| § 8 Abs. 2, b) | 27.01.2022 | 09.04.2022 | geändert | GS 2022/021 |
+| § 8 Abs. 2, c) | 27.01.2022 | 09.04.2022 | eingefügt | GS 2022/021 |
+| § 8 Abs. 4 | 27.01.2022 | 09.04.2022 | eingefügt | GS 2022/021 |
+| § 10a | 27.01.2022 | 09.04.2022 | eingefügt | GS 2022/021 |
+| § 16 Abs. 2 | 27.01.2022 | 09.04.2022 | eingefügt | GS 2022/021 |
+| § 25 Abs. 1 | 27.01.2022 | 09.04.2022 | geändert | GS 2022/021 |
+| § 25 Abs. 1, a) | 27.01.2022 | 09.04.2022 | eingefügt | GS 2022/021 |
+| § 25 Abs. 1, b) | 27.01.2022 | 09.04.2022 | eingefügt | GS 2022/021 |
+| § 25 Abs. 1a | 27.01.2022 | 09.04.2022 | eingefügt | GS 2022/021 |
+| § 25 Abs. 1b | 27.01.2022 | 09.04.2022 | eingefügt | GS 2022/021 |
+| § 25 Abs. 3 | 27.01.2022 | 09.04.2022 | aufgehoben | GS 2022/021 |
 | § 26 Abs. 1 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 933 |
 | § 28 | 28.08.2008 | 01.01.2009 | aufgehoben | GS 29, 933 |
 | § 29 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
