@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/172"
 title: "Ordinanza del 16 marzo 2022 che istituisce provvedimenti nei confronti della Bielorussia"
 lang: "it"
-version: "2022-03-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20220327/it/xml/fedlex-data-admin-ch-eli-cc-2022-172-20220327-it-xml-1.xml"
+version: "2022-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20220412/it/xml/fedlex-data-admin-ch-eli-cc-2022-172-20220412-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti della Bielorussia
 
-del 16 marzo 2022 (Stato 27 marzo 2022))
+del 16 marzo 2022 (Stato 12 aprile 2022)
 
 Il Consiglio federale svizzero,
 
@@ -252,7 +252,7 @@ Sono vietate l’emissione di strumenti finanziari con scadenza superiore a 90 g
 
 <sup>2</sup> È vietato il commercio di strumenti finanziari con scadenza superiore a 90 giorni emessi da banche, imprese o organizzazioni di cui al capoverso 1 lettere a–d dopo il 29 giugno 2021.
 
-<sup>3</sup> ...[^5]
+<sup>3</sup> Nelle sedi di negoziazione è vietato quotare e fornire servizi per i valori mobiliari di qualsiasi banca, impresa o organizzazione stabilita in Bielorussia di proprietà pubblica per oltre il 50 per cento.[^5]
 
 ###### Art. 17 Concessione di mutui
 

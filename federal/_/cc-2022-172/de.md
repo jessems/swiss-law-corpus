@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/172"
 title: "Verordnung vom 16. März 2022 über Massnahmen gegenüber Belarus"
 lang: "de"
-version: "2022-03-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20220327/de/xml/fedlex-data-admin-ch-eli-cc-2022-172-20220327-de-xml-1.xml"
+version: "2022-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20220412/de/xml/fedlex-data-admin-ch-eli-cc-2022-172-20220412-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Belarus
 
-vom 16. März 2022 (Stand am 27. März 2022)
+vom 16. März 2022 (Stand am 12. April 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -252,7 +252,7 @@ Die Ausgabe von Finanzinstrumenten mit einer Laufzeit von mehr als 90 Tagen sowi
 
 <sup>2</sup> Der Handel mit Finanzinstrumenten mit einer Laufzeit von mehr als 90 Tagen, die von Banken, Unternehmen oder Organisationen nach Absatz 1 Buchstaben a–d nach dem 29. Juni 2021 ausgegeben wurden, ist verboten.
 
-<sup>3</sup> …[^5]
+<sup>3</sup> Es ist verboten, an Handelsplätzen Effekten von in Belarus niedergelassenen Banken, Unternehmen oder Organisationen, die sich zu über 50 Prozent in öffentlicher Inhaberschaft befinden, zu notieren und Dienstleistungen dafür zu erbringen.[^5]
 
 ###### Art. 17 Gewährung von Darlehen
 
@@ -695,10 +695,10 @@ Anhang 15
 [^2]: SR 946.202.1
 [^3]: SR 946.202.1
 [^4]: SR 946.202.1
-[^5]: Tritt am 12. April 2022 in Kraft (Art. 33 Abs. 2 Bst. a)
+[^5]: In Kraft seit 12. April 2022 (Art. 33 Abs. 2 Bst. a).
 [^6]: SR 952.0
 [^7]: SR 952.0
-[^8]: In Kraft seit 27. März 2022 (Art. 33 Abs. 2 Bst. b)
+[^8]: In Kraft seit 27. März 2022 (Art. 33 Abs. 2 Bst. b).
 [^9]: [AS 2021 481, 585, 888]
 [^10]: Veröffentlichung durch Verweis im Sinne von Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512).
 [^11]: SR 514.511
