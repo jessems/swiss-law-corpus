@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 2 10.01"
 title: "Règlement d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2019-09-03"
-source: "https://www.lexfind.ch/tolv/201426/fr"
+version: "2022-04-13"
+source: "https://www.lexfind.ch/tolv/218533/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31816"
 format: "pdf"
 ---
 
 rsGE F 2 10.01: Règlement d'application de la loi fédérale sur les étrangers (RaLEtr)
 
-Texte en vigueur
-Dernières modifications au 3 septembre 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 13 avril 2022
 
 Règlement d'application de la loi
 fédérale sur les étrangers
@@ -73,8 +74,7 @@ a) le directeur du service de la main-d'œuvre étrangère de l'office cantonal 
 travail, ou son suppléant;
 b) 3 représentants des départements cantonaux intéressés;
 c) 4 représentants des employeurs et 4 représentants des travailleurs.
-
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 2 10.01: Règlement d'application de la loi fédérale sur les étrangers (RaLEtr)
 3 Assistent aux séances de la commission au titre d'experts, un représentant de l'office cantonal de l'emploi et,
@@ -137,13 +137,13 @@ de la demande.
 Art. 10
 Logement
 1 Lorsque l'existence d'un logement approprié est une condition à l'admission des ressortissants étrangers,
-l'office cantonal de la population et des migrations peut demander au département chargé du logement (8) de
+l'office cantonal de la population et des migrations peut demander au département chargé du logement(8) de
 vérifier si les logements respectent toutes les exigences légales et réglementaires en matière de salubrité et de
 sécurité.(5)
 2 Pour ce faire, le département chargé du logement (8) ainsi que l'office cantonal de la population et des migrations
 ont accès en tout temps auxdits logements.(5)
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE F 2 10.01: Règlement d'application de la loi fédérale sur les étrangers (RaLEtr)
 3 Par logement approprié, on entend un logement dont les caractéristiques permettent de loger convenablement
@@ -168,13 +168,14 @@ Office cantonal de l'inspection et des relations du travail
 cantonal de l'inspection et des relations du travail en vertu de l'article 83 de l'ordonnance fédérale.
 2 Le montant de l'émolument est fixé selon la nature de l'autorisation de travail sollicitée.
 3 Le barème suivant est applicable :
-a) demandes de courte durée (art. 19, al. 4, lettre b, de
-l'ordonnance fédérale)
+a) demandes de courte durée (art. 19, al. 4, lettre b,
+de l'ordonnance fédérale)
 75 fr.(7)
 b) demandes d'autorisation pour l'exercice d'une
-première activité des requérants d'asile et des
-personnes admises à titre provisoire
-50 fr.
+première activité et demandes de changement
+d’emploi des requérants d'asile et des personnes à
+protéger
+50 fr.(9)
 c) demandes d'autorisation pour frontalier, demandes
 d'autorisation de courte durée et exercice d'une
 première activité dans le cadre du regroupement
@@ -191,8 +192,8 @@ et les frontaliers
 75 fr.(6)
 g) demande de prolongation et de renouvellement de
 l'autorisation ne nécessitant pas un examen
-75 fr.(6)
 approfondi
+75 fr.(6)
 h) demande de prolongation et de renouvellement de
 200 fr.(6)
 l’autorisation nécessitant un examen approfondi
@@ -216,16 +217,14 @@ Les taxes pour étrangers sont pour le surplus soumises aux dispositions génér
 sur les émoluments perçus en application de la loi sur les étrangers, du 24 octobre 2007.
 
 Chapitre VI
-Art. 14
 
 Recours
-
-Recours contre les décisions de l'office cantonal de l'inspection et des relations du travail
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE F 2 10.01: Règlement d'application de la loi fédérale sur les étrangers (RaLEtr)
+Art. 14
+Recours contre les décisions de l'office cantonal de l'inspection et des relations du travail
 1 Les décisions de l'office cantonal de l'inspection et des relations du travail en matière de marché du travail
-
 peuvent faire l'objet d'un recours dans un délai de 30 jours dès la notification de la décision, conformément à la
 loi d'application de la loi fédérale sur les étrangers, du 16 juin 1988.
 2 Durant la procédure de recours, l'office cantonal de la population et des migrations ne peut délivrer
@@ -286,6 +285,7 @@ n.t. : 12/3a, 12/3c, 12/3d, 12/3e, 12/3f,
 7. n.t. : 12/3a, 12/3c; a. : 12/3k
 8. n.t. : rectification selon 7C/1, B 2 05 (2/1,
 10/1, 10/2)
+9. n.t. : 12/3b
 
 Date
 d'adoption
@@ -321,4 +321,8 @@ vigueur
 06.07.2016
 03.09.2019
 
-silgeneve, 4
+06.04.2022
+
+13.04.2022
+
+Source SILGENEVE PUBLIC, 4
