@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "431.01.1"
 title: "RÈGLEMENT d'application de la loi du 15 septembre 1999 sur la statistique cantonale"
 lang: "fr"
-version: "2012-10-01"
-source: "https://www.lexfind.ch/tolv/209298/fr"
+version: "2022-04-13"
+source: "https://www.lexfind.ch/tolv/219238/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21895"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.10.2012 (Actuelle)
-Document généré le : 05.10.2021
+Entrée en vigueur dès le 13.04.2022 jusqu'au 31.07.2022 (Actuelle)
+Document généré le : 21.06.2022
 
 RÈGLEMENT
 431.01.1
@@ -401,7 +401,7 @@ Entrée en vigueur
 
 immédiatement en vigueur.
 
-Annexes 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12
+Annexes 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14
 1. Enquêtes
 
 Modifié par le règlement du 05.05.2000 entré en vigueur le 05.05.2000
@@ -418,11 +418,11 @@ Modifié par le règlement du 28.04.2004 entré en vigueur le 01.05.2004
 Modifié par le règlement du 25.08.2004 entré en vigueur le 01.09.2004
 8
 Modifié par le règlement du 16.08.2006 entré en vigueur le 16.08.2006
-9
-Modifié par le règlement du 12.08.2009 entré en vigueur le 01.09.2009
-10 Modifié par le arrêté du 03.03.2010 entré en vigueur le 01.04.2010
-11 Modifié par le arrêté du 07.09.2011 entré en vigueur le 01.09.2011
-12 Modifié par le arrêté du 19.09.2012 entré en vigueur le 01.10.2012
+10 Modifié par le règlement du 12.08.2009 entré en vigueur le 01.09.2009
+11 Modifié par le arrêté du 03.03.2010 entré en vigueur le 01.04.2010
+12 Modifié par le arrêté du 07.09.2011 entré en vigueur le 01.09.2011
+13 Modifié par le arrêté du 19.09.2012 entré en vigueur le 01.10.2012
+14 Modifié par le arrêté du 13.04.2022 entré en vigueur le 13.04.2022
 1
 2
 
@@ -494,14 +494,14 @@ Fiche no 1
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-1/29
+1/31
 
 Fiche no 2
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 et abrogée par arrêté du 07.09.2011
 
-2/29
+2/31
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -567,7 +567,7 @@ Fiche no 3
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-3/29
+3/31
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -631,14 +631,14 @@ Fiche no 4
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-4/29
+4/31
 
 Fiche no 5
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 et abrogée par règlement du 12.08.2009
 
-5/29
+5/31
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -708,7 +708,7 @@ Fiche no 6
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-6/29
+6/31
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -774,7 +774,7 @@ Fiche no 7
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-7/29
+7/31
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -843,7 +843,7 @@ Fiche no 8
 Adoptée par le Conseil d’Etat le 07.02.2000
 et modifiée par règlement du 18.12.2003
 
-8/29
+8/31
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -907,7 +907,7 @@ Coût de l’enquête pour le canton
 
 15 jours équivalent plein-temps
 
-9/29
+9/31
 
 But de l’enquête
 
@@ -922,7 +922,7 @@ Fiche no 9
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-10/29
+10/31
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -989,7 +989,7 @@ Fiche no 10
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-11/29
+11/31
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1051,7 +1051,7 @@ Coût de l’enquête pour le canton
 
 25 jours équivalent plein-temps
 
-12/29
+12/31
 
 But de l’enquête
 
@@ -1063,7 +1063,7 @@ Fiche no 11
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-13/29
+13/31
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1126,7 +1126,7 @@ Coût de l’enquête pour le canton
 
 80 jours équivalent plein-temps
 
-14/29
+14/31
 
 But de l’enquête
 
@@ -1141,7 +1141,7 @@ Fiche no 12
 Adoptée par le Conseil d’Etat le 07.02.2000
 et modifiée par règlement du 18.12.2003
 
-15/29
+15/31
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1203,7 +1203,7 @@ Coût de l’enquête pour le canton
 
 100 jours équivalent plein-temps
 
-16/29
+16/31
 
 But de l’enquête
 
@@ -1221,7 +1221,7 @@ Fiche no 13
 Adoptée par le Conseil d’Etat le 07.02.2000
 et modifiée par règlement du 18.12.2003
 
-17/29
+17/31
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1285,7 +1285,7 @@ complète la statistique administrative des
 hôpitaux, volet de la statistique fédérale des
 établissements de santé
 
-18/29
+18/31
 
 Coût de l’enquête pour le canton
 
@@ -1302,7 +1302,7 @@ Fiche no 14
 
 Adopté par le Conseil d’Etat le 5 mai 2000
 
-19/29
+19/31
 
 Fiche no 15
 
@@ -1334,7 +1334,7 @@ Fiche no 20
 Adoptée par le Conseil d’Etat le 16.08.2006
 et abrogée par règlement du 12.08.2009
 
-20/29
+20/31
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1390,7 +1390,7 @@ enfants, institutions d’accueil collectif de
 jour des enfants, structures de coordination
 de l’accueil familial de jour
 
-21/29
+21/31
 
 Dispositions particulières
 
@@ -1421,7 +1421,7 @@ Fiche no 21
 
 Adoptée par le Conseil d’Etat le 12.08.2009
 
-22/29
+22/31
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1482,7 +1482,7 @@ Milieu participant à l’enquête
 Destinations touristiques du Canton de
 Vaud, prestataires touristiques
 
-23/29
+23/31
 
 Dispositions particulières
 
@@ -1504,7 +1504,7 @@ Fiche no 22
 
 Adoptée par le Conseil d’Etat le 03.03.2010
 
-24/29
+24/31
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1574,7 +1574,7 @@ Fiche no 23
 
 Adoptée par le Conseil d’Etat le 07.09.2011
 
-25/29
+25/31
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1636,7 +1636,7 @@ Coût de l’enquête pour le canton
 
 10 jours équivalents plein-temps par an
 
-26/29
+26/31
 
 But de l’enquête
 
@@ -1653,7 +1653,7 @@ Fiche no 24
 
 Adoptée par le Conseil d’Etat le 07.09.2011
 
-27/29
+27/31
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1717,7 +1717,7 @@ Coût de l’enquête pour le canton
 
 4 mois équivalents plein-temps
 
-28/29
+28/31
 
 But de l’enquête
 
@@ -1732,4 +1732,84 @@ Fiche no 25
 
 Adoptée par le Conseil d’Etat le 19.09.2012
 
-29/29
+29/31
+
+Enquête réalisée en application des articles 8 et 9
+de la loi sur la statistique cantonale
+
+Organe responsable de l’enquête
+
+Statistique Vaud (StatVD)
+
+Définition de l’enquête
+
+Enquête statistique auprès des parents
+vaudois concernant leurs
+représentations sur l’accueil de jour
+des enfants
+
+Objet de l’enquête
+
+Perception des ménages concernant
+l’accueil de jour des enfants
+
+Type et méthode de l’enquête
+
+Enquête directe par sondage stratifié auprès
+des ménages
+
+Milieux interrogés
+
+Ménages avec enfant(s), âgés de 0 à 12 ans
+résidant dans le canton de Vaud
+
+Renseignement
+
+Facultatif
+
+Date de l’enquête
+
+Courant 2022
+
+Périodicité
+
+Ponctuelle
+
+Milieu participant à l’enquête
+
+Fondation pour l’accueil de jour des enfants
+(FAJE)
+
+Dispositions particulières
+
+Afin d’augmenter la précision, de permettre la
+stratification de l’échantillon et de diminuer
+le coût de l’enquête, l’Administration
+cantonale des impôts (ACI) transmet à
+Statistique Vaud un extrait du registre
+cantonal des personnes (RCPers) sans en
+retrancher les noms et prénoms. Cet extrait,
+qui servira de fichier maitre pour la
+détermination de l’échantillon, sera détruit
+dès la fin de l’enquête.
+
+Coût de l’enquête pour le canton
+
+Néant
+
+30/31
+
+But de l’enquête
+
+L’enquête vise à estimer la perception du
+dispositif d’accueil de jour (accueil collectif
+et familial) par les ménages avec enfants,
+afin d’évaluer les effets de la mise en œuvre
+de la politique cantonale d’accueil de jour et
+d’orienter le développement de l’offre.
+
+Fiche no 26
+
+Adoptée par le Conseil d’Etat le 13.04.2022
+
+31/31
