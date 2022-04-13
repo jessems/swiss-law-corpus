@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinance of 4 June 2021 on Certificates to Prove COVID-19 Vaccination, COVID-19 Recovery or a COVID-19 Test Result (COVID-19 Certificates Ordinance)"
 lang: "en"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220401/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220401-en-xml-1.xml"
+version: "2022-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220414/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220414-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Certificates to Prove COVID-19 Vaccination, <br>COVID-19 Recove
 
 (COVID-19 Certificates Ordinance)
 
-of 4 June 2021 (Status as of 1 April 2022)
+of 4 June 2021 (Status as of 14 April 2022)
 
 The Swiss Federal Council,
 
@@ -518,9 +518,9 @@ The FDHA shall be responsible for concluding international treaties for the adop
 The following certificates retain their current validity:
 
 - a. COVID-19 vaccination certificates under Article 15 paragraph 3 in its version of 3 November 2021[^66];
-- b. COVID-19 recovery certificates under Article 16 paragraph 1 letter b in its version of 1 February 2022[^67];
-- c. COVID-19 recovery certificates under Article 16 paragraph 3 in its version of 3 November 2021[^68];
-- d. COVID-19 exemption certificates under Article 21*a* in its version of <br> 3 November 2021[^69].
+- b.[^67] COVID-19 recovery certificates under Article 16 paragraph 1 letter b in its version of 19 January 2022[^68];
+- c. COVID-19 recovery certificates under Article 16 paragraph 3 in its version of 3 November 2021[^69];
+- d. COVID-19 exemption certificates under Article 21*a* in its version of <br> 3 November 2021[^70].
 
 <sup>2</sup> No electronically signed certificates shall be delivered to foreign systems under Article 25 letter a for COVID-19-certificates in accordance with paragraph 1; they shall contain a reference to their related limited validity.
 
@@ -593,7 +593,7 @@ Annex 2
   - a.
     Proof of infection must be based on one of the following tests:
     - 1. the positive result of a molecular-biological analysis for Sars-CoV‑2;
-    - 2. the positive result of a Sars-CoV-2 rapid test for specialist use pursuant to Article 24*a* paragraph 1 of the COVID-19 Ordinance 3 of 19 June 2020[^70];
+    - 2. the positive result of a Sars-CoV-2 rapid test for specialist use pursuant to Article 24*a* paragraph 1 of the COVID-19 Ordinance 3 of 19 June 2020[^71];
     - 3. a positive analysis for Sars-CoV-2 antibodies.
   - b. In the cases specified in letter a numbers 1 and 2, at least 28 days must have elapsed between taking the sample and administering the vaccine.
 - 3.1.3 Vaccine doses also count as booster vaccinations if they are administered to immunosuppressed persons outside the vaccination programmes in accordance with this Ordinance in order to achieve effective basic immunisation.
@@ -653,7 +653,7 @@ Annex 2
 - 3.4.2 Indication of level of vaccination if supplemented with a vaccine authorised in Switzerland: “1/1”.
 - 3.4.3 Indication of level of vaccination if a further dose is administered following a supplement in accordance with Number 3.4.2: “2/1” (for further doses: “[2+X]/1”).
 - 3.5 Combinations of vaccines (heterologous vaccinations)
-- 3.5.1 Vaccines that are authorised in Switzerland or are authorised by the European Medicines Agency for the EU in accordance with Regulation (EC) No 726/2004[^71] may be combined freely with each other for the purpose of basic immunisation.
+- 3.5.1 Vaccines that are authorised in Switzerland or are authorised by the European Medicines Agency for the EU in accordance with Regulation (EC) No 726/2004[^72] may be combined freely with each other for the purpose of basic immunisation.
 - 3.5.2 The vaccines in accordance with numbers 3.2 and 3.3 may be combined with any basic immunisation as a booster vaccination. This also applies to combinations with vaccination supplemented in accordance with Number 3.4.
 - 3.6 Recognised licensed products
 
@@ -720,7 +720,7 @@ Annex 5
 
 ## 1 Recognised certificates issued by an EU member state or an EFTA state
 
-- 1.1 Vaccination, recovery and test certificates issued by an EU member state or EFTA state in accordance with Regulation (EU) 2021/953[^72] and the EU legislative acts adopted on the basis thereof are recognised.
+- 1.1 Vaccination, recovery and test certificates issued by an EU member state or EFTA state in accordance with Regulation (EU) 2021/953[^73] and the EU legislative acts adopted on the basis thereof are recognised.
 - 1.2
   Vaccination certificates are recognised only if they have been issued for vaccinations with a vaccine that:
   - a. has authorisation for the EU from the European Medicines Agency;
@@ -775,15 +775,15 @@ Annex 6
 
 # Access categories
 
-- 1. “3G”: Access for persons with a vaccination, recovery or test certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^73].
-- 2. “2G”: Access for persons with a vaccination or recovery certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^74].
+- 1. “3G”: Access for persons with a vaccination, recovery or test certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^74].
+- 2. “2G”: Access for persons with a vaccination or recovery certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^75].
 - 3.
   “2G+”: Access for persons with:
   - a. both a vaccination or recovery certificate and a test certificate;
   - b. a vaccination certificate, the period of validity of which did not begin more than 120 days previously;
-  - c. a recovery certificate, the period of validity of which did not begin more than 120 days previously and which was not issued on the basis of an antibody test under Article 16 paragraph 3 in its version of 3 November 2021[^75]; or
-  - d. an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^76].
-- 4. “Test certificate”: Access for persons with a test certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^77].
+  - c. a recovery certificate, the period of validity of which did not begin more than 120 days previously and which was not issued on the basis of an antibody test under Article 16 paragraph 3 in its version of 3 November 2021[^76]; or
+  - d. an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^77].
+- 4. “Test certificate”: Access for persons with a test certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^78].
 
 [^1]: SR 818.102
 [^2]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Repealed by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), with effect from 17 Feb. 2022 (AS 2022 99).
@@ -851,14 +851,15 @@ Annex 6
 [^64]: Amended by No I of the O of 19 Jan. 2022 (COVID Recovery Certificates for Rapid Antigen Tests), in force since 24 Jan. 2022 (AS 2022 20).
 [^65]: Inserted by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
 [^66]: AS 2021 653
-[^67]: AS 2022 20, 21, 60
-[^68]: AS 2021 653
-[^69]: AS 2021 653, 813
-[^70]: SR 818.101.24
-[^71]: Regulation (EC) No 726/2004 of the European Parliament and of the Council of 31 March laying down Community procedures for the authorisation and supervision of medicinal products for human and veterinary use and establishing a European Medicines Agency, OJ L 136, 30.4.2004, p. 1; last amended by Regulation (EU) No 2019/5, OJ L 4, 7.1.2019, p. 24.
-[^72]: Regulation (EU) 2021/953 of the European Parliament and of the Council of 14 June 2021 on a framework for the issuance, verification and acceptance of interoperable COVID-19 vaccination, test and recovery certificates (EU Digital COVID Certificate) to facilitate free movement during the COVID-19 pandemic, as amended by OJ L 211, 15.6.2021, p. 1.
-[^73]: AS 2021 653, 813
+[^67]: Correction of 14 Apr. 2022 (AS 2022 239).
+[^68]: AS 2022 20
+[^69]: AS 2021 653
+[^70]: AS 2021 653, 813
+[^71]: SR 818.101.24
+[^72]: Regulation (EC) No 726/2004 of the European Parliament and of the Council of 31 March laying down Community procedures for the authorisation and supervision of medicinal products for human and veterinary use and establishing a European Medicines Agency, OJ L 136, 30.4.2004, p. 1; last amended by Regulation (EU) No 2019/5, OJ L 4, 7.1.2019, p. 24.
+[^73]: Regulation (EU) 2021/953 of the European Parliament and of the Council of 14 June 2021 on a framework for the issuance, verification and acceptance of interoperable COVID-19 vaccination, test and recovery certificates (EU Digital COVID Certificate) to facilitate free movement during the COVID-19 pandemic, as amended by OJ L 211, 15.6.2021, p. 1.
 [^74]: AS 2021 653, 813
-[^75]: AS 2021 653
-[^76]: AS 2021 653, 813
+[^75]: AS 2021 653, 813
+[^76]: AS 2021 653
 [^77]: AS 2021 653, 813
+[^78]: AS 2021 653, 813
