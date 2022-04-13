@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220401-it-xml-1.xml"
+version: "2022-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220414/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220414-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 1° aprile 2022) (Stato 1° aprile 2022)
+del 4 giugno 2021 (Stato 14 aprile 2022) (Stato 14 aprile 2022)
 
 Il Consiglio federale svizzero,
 
@@ -513,9 +513,9 @@ Il DFI ha la competenza di concludere trattati internazionali in vista del recep
 I seguenti certificati mantengono la loro precedente durata di validità:
 
 - a. certificati di vaccinazione COVID-19 di cui all’articolo 15 capoverso 3 nella versione del 3 novembre 2021[^69];
-- b. certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1 lettera b nella versione del 1° febbraio 2022[^70];
-- c. certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 3 nella versione del 3 novembre 2021[^71];
-- d. certificati di deroga COVID-19 di cui all’articolo 21*a* nella versione del <br> 3 novembre 2021[^72].
+- b.[^70] certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1 lettera b nella versione del 19 gennaio 2022[^71];
+- c. certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 3 nella versione del 3 novembre 2021[^72];
+- d. certificati di deroga COVID-19 di cui all’articolo 21*a* nella versione del <br> 3 novembre 2021[^73].
 
 <sup>2</sup> Per i certificati COVID-19 di cui al capoverso 1, non sono forniti certificati di firma a sistemi esteri secondo l’articolo 25 lettera a; essi contengono l’indicazione relativa alla corrispondente validità limitata.
 
@@ -588,7 +588,7 @@ Allegato 2
   - a.
     l’attestazione del contagio deve basarsi su uno dei seguenti esami:
     - 1. risultato positivo di un’analisi di biologia molecolare per il rilevamento del SARS-CoV‑2,
-    - 2. risultato positivo di un test rapido per il SARS-CoV-2 per uso professionale secondo l’articolo 24*a* capoverso 1 dell’ordinanza 3 COVID-19 del 19 giugno 2020<sup>[^73]</sup>,
+    - 2. risultato positivo di un test rapido per il SARS-CoV-2 per uso professionale secondo l’articolo 24*a* capoverso 1 dell’ordinanza 3 COVID-19 del 19 giugno 2020<sup>[^74]</sup>,
     - 3. risultato positivo di un’analisi per gli anticorpi contro il <br> SARS-CoV-2;
   - b. Nei casi indicati nella lettera a numeri 1 e 2, tra il prelievo del campione e la vaccinazione devono essere trascorsi almeno 28 giorni.
 - 3.1.3 Le dosi di vaccino sono parimenti equiparate a una vaccinazione di richiamo se sono state somministrate a persone immunosoppresse al di fuori degli schemi di vaccinazione secondo la presente ordinanza al fine di ottenere un’immunizzazione di base efficace.
@@ -648,7 +648,7 @@ Allegato 2
 - 3.4.2 Indicazione di completezza per la supplementazione con un vaccino autorizzato in Svizzera: «1/1».
 - 3.4.3 Indicazione di completezza per una dose ulteriore dopo un supplemento secondo il numero 3.4.2: "2/1" (per ulteriori dosi: "[2+X]/1").
 - 3.5 Combinazioni di vaccini (vaccinazioni eterologhe)
-- 3.5.1 I vaccini che dispongono di un’omologazione in Svizzera o di un’autorizzazione dell’Agenzia europea per i medicinali per l’UE conformemente al regolamento (CE) n. 726/2004<sup>[^74]</sup> possono essere combinati liberamente tra di loro nel quadro dell’immunizzazione di base.
+- 3.5.1 I vaccini che dispongono di un’omologazione in Svizzera o di un’autorizzazione dell’Agenzia europea per i medicinali per l’UE conformemente al regolamento (CE) n. 726/2004<sup>[^75]</sup> possono essere combinati liberamente tra di loro nel quadro dell’immunizzazione di base.
 - 3.5.2 I vaccini di cui ai numeri 3.2 e 3.3 possono essere combinati, in quanto vaccinazione di richiamo, con ogni immunizzazione. Questo vale anche per le combinazioni con una vaccinazione integrata secondo il numero 3.4.
 - 3.6 Prodotti su licenza riconosciuti
 
@@ -660,8 +660,6 @@ La prova ai sensi dell’articolo 13 capoverso 1 lettera d è considerata fornit
 | Covid-19 vaccine <br>recombinant | Fundação Instituto Oswaldo Cruz (FIOCRUZ) |  |
 | R-Covi | R-Pharma CJSC |  |
 | Covovax (NXV-CoV2373) | Serum Institute of India | Nuvaxovid (NVX-CoV2373) |
-
-- [tab]
 
 Allegato 3
 
@@ -709,8 +707,6 @@ Allegato 4
 
 Allegato 4a
 
-- [tab]
-
 Allegato 5
 
 (art. 22 e 23 cpv. 1 e 2)
@@ -719,7 +715,7 @@ Allegato 5
 
 ## 1 Certificati riconosciuti emessi da uno Stato membro dell’UE o dell’AELS
 
-- 1.1. Sono riconosciuti i certificati di vaccinazione, di guarigione e di test emessi da uno Stato membro dell’UE o dell’AELS secondo il Regolamento (UE) 2021/953[^75] e gli atti giuridici dell’UE adottati sulla base di tale regolamento.
+- 1.1. Sono riconosciuti i certificati di vaccinazione, di guarigione e di test emessi da uno Stato membro dell’UE o dell’AELS secondo il Regolamento (UE) 2021/953[^76] e gli atti giuridici dell’UE adottati sulla base di tale regolamento.
 - 1.2
   I certificati di vaccinazione sono riconosciuti soltanto se sono stati emessi per le vaccinazioni con un vaccino che:
   - a. ha ottenuto l’autorizzazione dell’Agenzia europea per i medicinali per l’UE;
@@ -773,15 +769,15 @@ Allegato 6
 
 # Categorie di accesso
 
-- 1. «3G»: accesso alle persone con un certificato di vaccinazione, di guarigione o di test o con un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^76].
-- 2. «2G»: accesso alle persone con un certificato di vaccinazione o di guarigione o con un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^77].
+- 1. «3G»: accesso alle persone con un certificato di vaccinazione, di guarigione o di test o con un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^77].
+- 2. «2G»: accesso alle persone con un certificato di vaccinazione o di guarigione o con un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^78].
 - 3.
   «2G+»: accesso alle persone che dispongono:
   - a. sia di un certificato di vaccinazione o di guarigione, sia di un certificato di test;
   - b. di un certificato di vaccinazione il cui inizio della durata di validità risale a non più di 120 giorni prima;
-  - c. di un certificato di guarigione il cui inizio della durata di validità risale a non più di 120 giorni prima e che non è stato emesso sulla base di un test per gli anticorpi di cui all’articolo 16 capoverso 3 nella versione del 3 novembre 2021[^78]; oppure
-  - d. di un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^79].
-- 4. «Certificato di test»: accesso alle persone con un certificato di test o con un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^80].
+  - c. di un certificato di guarigione il cui inizio della durata di validità risale a non più di 120 giorni prima e che non è stato emesso sulla base di un test per gli anticorpi di cui all’articolo 16 capoverso 3 nella versione del 3 novembre 2021[^79]; oppure
+  - d. di un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^80].
+- 4. «Certificato di test»: accesso alle persone con un certificato di test o con un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^81].
 
 [^1]: RS 818.102
 [^2]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
@@ -852,14 +848,15 @@ Allegato 6
 [^67]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Certificati di guarigione dalla COVID-19 per i test antigenici rapidi), in vigore dal 24 gen. 2022 (RU 2022 20).
 [^68]: Introdotto dal n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
 [^69]: RU 2021 653
-[^70]: RU 2022 20, 21, 60
-[^71]: RU 2021 653
-[^72]: RU 2021 653, 813
-[^73]: RS 818.101.24
-[^74]: Regolamento (CE) n. 726/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.4.2004, pag. 1; modificato da ultimo dal Regolamento (UE) n. 2019/5, GU L 4 del 7.1.2019, pag. 24.
-[^75]: Regolamento (UE) 2021/953 del Parlamento europeo e del Consiglio, del 14 giugno 2021, su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19, versione della GU L 211 del 15.6.2021, pag. 1.
-[^76]: RU 2021 653, 813
+[^70]: Correzione del 14 apr. 2022 (RU 2022 239).
+[^71]: RU 2022 20
+[^72]: RU 2021 653
+[^73]: RU 2021 653, 813
+[^74]: RS 818.101.24
+[^75]: Regolamento (CE) n. 726/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.4.2004, pag. 1; modificato da ultimo dal Regolamento (UE) n. 2019/5, GU L 4 del 7.1.2019, pag. 24.
+[^76]: Regolamento (UE) 2021/953 del Parlamento europeo e del Consiglio, del 14 giugno 2021, su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19, versione della GU L 211 del 15.6.2021, pag. 1.
 [^77]: RU 2021 653, 813
-[^78]: RU 2021 653
-[^79]: RU 2021 653, 813
+[^78]: RU 2021 653, 813
+[^79]: RU 2021 653
 [^80]: RU 2021 653, 813
+[^81]: RU 2021 653, 813
