@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/786"
 title: "Federal Act of 14 December 2012 on the Promotion of Research and Innovation (RIPA)"
 short: "RIPA"
 lang: "en"
-version: "2021-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20210415/en/xml/fedlex-data-admin-ch-eli-cc-2013-786-20210415-en-xml-1.xml"
+version: "2022-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20220415/en/xml/fedlex-data-admin-ch-eli-cc-2013-786-20220415-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Promotion of Research and Innovation
 
 (RIPA)
 
-of 14 December 2012 (Status as of 15 April 2021)
+of 14 December 2012 (Status as of 15 April 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -362,9 +362,13 @@ Contributions shall only be granted if the following requirements are fulfilled:
 
 <sup>3</sup> Innosuisse may fund feasibility studies, prototypes and testing facilities even without implementation partners if they are carried out by higher education research centres or non-commercial research institutes outside the higher education sector and the project has significant potential for innovation.[^21]
 
-<sup>4</sup> It may in addition provide for instruments to subsidise the costs of studies carried out by companies to determine the effectiveness and feasibility of projects.[^22]
+<sup>3bis</sup> …[^22]
 
-<sup>5</sup> In particular, it shall promote projects under paragraphs 1 and 3 which make a contribution to the sustainable use of resources.[^23]
+<sup>3ter</sup> Where Swiss companies are denied access to European Commission funding opportunities for individual projects, Innosuisse may support projects with significant innovation potential from start-ups and small and medium-sized enterprises that target rapid and efficient commercialisation and corresponding growth. Innosuisse's contribution may be used to partially or fully cover both the company’s own direct project costs and the costs for third-party services. Innosuisse shall specify the eligibility criteria and the criteria for determining the amount of the companies' own contributions in its Contribution Ordinance.[^23]
+
+<sup>4</sup> It may in addition provide for instruments to subsidise the costs of studies carried out by companies to determine the effectiveness and feasibility of projects.[^24]
+
+<sup>5</sup> In particular, it shall promote projects under paragraphs 1 3, 3<sup>bis</sup>, 3<sup>ter</sup> and 4 which make a contribution to the sustainable use of resources.[^25]
 
 <sup>6</sup> The projects promoted must follow the principles of scientific integrity and good scientific practice. If this is not the case, the sanctions and the duty to provide information under Article 12 paragraphs 2–4 apply.
 
@@ -372,22 +376,22 @@ Contributions shall only be granted if the following requirements are fulfilled:
 
 <sup>1</sup>
 
-Innosuisse may support science-based entrepreneurial initiatives by:[^24]
+Innosuisse may support science-based entrepreneurial initiatives by:[^26]
 
-- a.[^25] informing and training people who wish to start a business, have recently started a business or wish become part of an existing business;
+- a.[^27] informing and training people who wish to start a business, have recently started a business or wish become part of an existing business;
 - b. providing information and counselling.
 
 <sup>2</sup>
 
-It may support the setting up and development of science-based businesses by:[^26]
+It may support the setting up and development of science-based businesses by:[^28]
 
 - a. providing guidance, consulting and coaching to new entrepreneurs;
 - b. helping business people to find funding;
 - c. providing information and advisory services.
 
-<sup>3</sup> It may support the use of knowledge as well as knowledge and technology transfer by encouraging an exchange of information between higher education institutions and the private sector.[^27]
+<sup>3</sup> It may support the use of knowledge as well as knowledge and technology transfer by encouraging an exchange of information between higher education institutions and the private sector.[^29]
 
-###### Art. 21[^28] Vouchers for guidance, consulting, coaching and mentoring
+###### Art. 21[^30] Vouchers for guidance, consulting, coaching and mentoring
 
 <sup>1</sup> In the case of guidance, consulting and coaching under Article 20 paragraph 2 letter a, and support in the exchange of information between higher education institutions and the private sector under Article 20 paragraph 3 through innovation mentoring, only services rendered by qualified providers selected by Innosuisse are eligible.
 
@@ -397,12 +401,12 @@ It may support the setting up and development of science-based businesses by:[^2
 
 Vouchers may be used in support of:
 
-- a. new entrepreneurs for guidance, consulting and coaching (Art. 20 para. 2 let. a);
+- a. new entrepreneurs or their start-ups for guidance, consulting and coaching (Art. 20 para. 2 let. a);
 - b. companies for innovation mentoring (Art. 20 para. 3).
 
 <sup>4</sup> Innosuisse-funded services and corresponding maximum thresholds shall be formalised in a contract with the voucher recipient under paragraph 3. In simple cases, funding commitments shall be made by an official decision.
 
-###### Art. 22[^29] Next-generation innovators
+###### Art. 22[^31] Next-generation innovators
 
 <sup>1</sup> Innosuisse may support highly qualified next-generation innovators by providing them with scholarships or interest-free loans.
 
@@ -419,19 +423,19 @@ The financial aid referred to in paragraph 1 shall be provided within the framew
 
 <sup>5</sup> The amount of scholarships, financial participation in companies and the terms of repayment of interest-free loans are set forth in the Innosuisse Funding Ordinance.
 
-###### Art. 23[^30] Compensation of indirect research costs
+###### Art. 23[^32] Compensation of indirect research costs
 
 <sup>1</sup> As part of its support activities, Innosuisse shall make contributions to compensate for indirect research costs (*overheads*) incurred by higher education research centres and by non-commercial research centres outside the higher education sector.
 
 <sup>2</sup> The Federal Council regulates the principles for calculating the contributions.
 
-###### Art. 24[^31] Applicability of the Subsidies Act
+###### Art. 24[^33] Applicability of the Subsidies Act
 
-The provisions of the Federal Act of 5 October 1990[^32] on Financial Assistance and Subsidies apply to Innosuisse innovation support activities.
+The provisions of the Federal Act of 5 October 1990[^34] on Financial Assistance and Subsidies apply to Innosuisse innovation support activities.
 
 ###### Art. 25 Prosecution
 
-Offences referred to in Article 37 or 38 of the Subsidies Act of 5 October 1990[^33] in relation to innovation support shall be prosecuted by the EAER under the provisions of the Federal Act of 22 March 1974[^34] on Administrative Criminal Law.
+Offences referred to in Article 37 or 38 of the Subsidies Act of 5 October 1990[^35] in relation to innovation support shall be prosecuted by the EAER under the provisions of the Federal Act of 22 March 1974[^36] on Administrative Criminal Law.
 
 ## Section 5 Responsibility of the Federal Council for additional Eligibility Conditions
 
@@ -491,13 +495,13 @@ Within the limits of the credits authorised, the Federal Council may make the fo
 - a. contributions to research and technology programmes and projects which enable or facilitate Swiss participation in international organisations and programmes’ experiments and schemes or Swiss use of international research facilities;
 - b. contributions to higher education research centres and non-commercial research centres outside the higher education sector, to enable or facilitate Swiss participation in the experiments and schemes of international organisations and programmes;
 - c. contributions to higher education research centres for bilateral or multilateral cooperation in research outside international programmes and organisations; in this context it may make its contribution contingent on the beneficiary making its own suitable contributions in the interests of Switzerland’s international research and innovation policy;
-- d.[^35] contributions to Swiss companies for devising project proposals for participation in the European Union’s framework research programmes;
-- e.[^36] contributions to Swiss companies for the promotion of their participation in the European Union’s framework research programmes and the initiatives and programmes co-financed by these framework programmes, provided provision is made for the company to receive government contributions for such participation;
-- f. [^37]
+- d.[^37] contributions to Swiss companies for devising project proposals for participation in the European Union’s framework research programmes;
+- e.[^38] contributions to Swiss companies for the promotion of their participation in the European Union’s framework research programmes and the initiatives and programmes co-financed by these framework programmes, provided provision is made for the company to receive government contributions for such participation;
+- f. [^39]
   contributions to non-commercial institutions and organisations for the following activities, provided they are not carried out by the Confederation itself:
   - 1. provision of information to interested groups in Switzerland on activities and programmes for international cooperation in research and innovation,
   - 2. counselling and support for interested groups in Switzerland in relation to the drafting and filing of applications regarding international research and innovation programmes and projects.
-- g.[^38] ...
+- g.[^40] ...
 
 <sup>2</sup> The Federal Council shall regulate the assessment of the contributions and the procedure.
 
@@ -554,7 +558,7 @@ The Confederation’s support for the Swiss Innovation Park can be implemented b
 - c. the provision of suitable real estate owned by the Confederation subject to a fixed-term waiver of claims to land lease interests;
 - d. the acquisition of real estate owned by third parties;
 - e. a combination of the measures under letters a–d;
-- f.[^39] further measures necessary to the success of the innovation parks which cannot be achieved through standard promotion methods under Article 7 paragraph 1, particularly fixed-term interest-free loans or other appropriate financing instruments or contributions to the operating costs of the institution responsible in accordance with paragraph 2 letter b.
+- f.[^41] further measures necessary to the success of the innovation parks which cannot be achieved through standard promotion methods under Article 7 paragraph 1, particularly fixed-term interest-free loans or other appropriate financing instruments or contributions to the operating costs of the institution responsible in accordance with paragraph 2 letter b.
 
 <sup>2</sup>
 
@@ -602,9 +606,9 @@ The Federal Assembly shall authorise the following for a multi-year period by si
 
 - a. the payment structure for research funding institutions;
 - b. the payment structure for contributions to research facilities of national significance;
-- c.[^40] the payment structure for Innosuisse innovation support activities;
+- c.[^42] the payment structure for Innosuisse innovation support activities;
 - d. the guarantee credits for contributions in the context of international cooperation in the field of research and innovation;
-- e.[^41] the payment structure for the operating costs of the institution responsible for the Swiss Innovation Park under Article 33 paragraph 2 letter b.
+- e.[^43] the payment structure for the operating costs of the institution responsible for the Swiss Innovation Park under Article 33 paragraph 2 letter b.
 
 ###### Art. 37 Approval and payment of funds
 
@@ -612,7 +616,7 @@ The Federal Assembly shall authorise the following for a multi-year period by si
 
 <sup>2</sup> Federal contributions to research facilities of national importance (Art. 15) are approved on the basis of rulings on contributions and on service level agreements.
 
-<sup>3</sup> The payment of approved federal contributions is made in accordance with Article 23 of the Subsidies Act of 5 October 1990[^42].
+<sup>3</sup> The payment of approved federal contributions is made in accordance with Article 23 of the Subsidies Act of 5 October 1990[^44].
 
 <sup>4</sup>
 
@@ -627,9 +631,9 @@ The approval and payment of federal contributions in the context of internationa
 
 <sup>1</sup> Research funding institutions shall demand the repayment of the funds which they have granted if these have been wrongfully paid out or if the recipient has not fulfilled his obligations despite having been reminded to do so.
 
-<sup>2</sup> The right to demand repayment shall prescribe three years from the time that the donor becomes aware of it, and in any case ten years from the time that the right is created.[^43]
+<sup>2</sup> The right to demand repayment shall prescribe three years from the time that the donor becomes aware of it, and in any case ten years from the time that the right is created.[^45]
 
-<sup>2bis</sup> If the recipient has committed a criminal offence through his or her conduct, the right to demand repayment prescribes at the earliest when the right to prosecute the offence prescribes. If the right to prosecute is no longer liable to prescription because a first instance criminal judgment has been issued, the right to demand repayment prescribes at the earliest three years after notice of the judgment is given.[^44]
+<sup>2bis</sup> If the recipient has committed a criminal offence through his or her conduct, the right to demand repayment prescribes at the earliest when the right to prosecute the offence prescribes. If the right to prosecute is no longer liable to prescription because a first instance criminal judgment has been issued, the right to demand repayment prescribes at the earliest three years after notice of the judgment is given.[^46]
 
 <sup>3</sup> Research funding institutions shall use repaid funds for tasks assigned to them by the Confederation. They shall provide information on this in their annual reports.
 
@@ -654,7 +658,7 @@ If the results of fully or partially federally-funded research are used commerci
 
 <sup>2</sup> Research bodies shall coordinate their activities between themselves by providing each other with information in good time.
 
-<sup>3</sup> The research funding institutions, Innosuisse and the Federal Administration, insofar as they promote research and innovation, shall coordinate their activities by adjusting their promotion measures and collaboration within the scope of their promotion activities. They shall in their coordination efforts take account of teaching needs, research carried out without government funding, research abroad and coordination under the HEdA[^45].
+<sup>3</sup> The research funding institutions, Innosuisse and the Federal Administration, insofar as they promote research and innovation, shall coordinate their activities by adjusting their promotion measures and collaboration within the scope of their promotion activities. They shall in their coordination efforts take account of teaching needs, research carried out without government funding, research abroad and coordination under the HEdA[^47].
 
 ## Section 2 Coordination by the Federal Council
 
@@ -711,7 +715,7 @@ The resources used for research and innovation policy planning are:
 
 <sup>1</sup> The EAER shall instruct national or international expert commissions to conduct the periodic review of Swiss research and innovation promotion policy or parts thereof.
 
-<sup>2</sup> It shall obtain an overarching statement from the Swiss Science Council[^46] concerning the results.
+<sup>2</sup> It shall obtain an overarching statement from the Swiss Science Council[^48] concerning the results.
 
 <sup>3</sup> In certain cases it may instruct the Swiss Science and Innovation Council to conduct reviews under paragraph 1 or the coordination thereof.
 
@@ -740,9 +744,9 @@ Responsibility for development of the multi-year programme lies with:
 - c. the research facilities of national importance that are supported under this Act;
 - d. offices of the Federal Administration designated by the Federal Council.
 
-<sup>2</sup> Higher education institutions that receive contributions under Chapter 8 of the HEdA[^47] shall provide the necessary information on their research in accordance with the procedures specified in the HEdA.
+<sup>2</sup> Higher education institutions that receive contributions under Chapter 8 of the HEdA[^49] shall provide the necessary information on their research in accordance with the procedures specified in the HEdA.
 
-<sup>3</sup> The two federal institutes of technology and the research institutes within the Federal Institutes of Technology Domain shall provide the necessary information on their research in accordance with the procedures specified in the Federal Act of 4 October 1991[^48] on the Federal Institutes of Technology.
+<sup>3</sup> The two federal institutes of technology and the research institutes within the Federal Institutes of Technology Domain shall provide the necessary information on their research in accordance with the procedures specified in the Federal Act of 4 October 1991[^50] on the Federal Institutes of Technology.
 
 ###### Art. 47 Procedures
 
@@ -802,7 +806,7 @@ The research funding institutions, Innosuisse and the Federal Administration sha
 
 <sup>1</sup> The Federal Council shall order the statistical survey required for the application of this Act.
 
-<sup>2</sup> It shall first consult the research bodies concerned and, if the statistical survey concerns recipients of funding under the HEdA[^49] or the Federal Act of 4 October 1991[^50] on the Federal Institutes of Technology, the Swiss University Conference or the ETH Board.
+<sup>2</sup> It shall first consult the research bodies concerned and, if the statistical survey concerns recipients of funding under the HEdA[^51] or the Federal Act of 4 October 1991[^52] on the Federal Institutes of Technology, the Swiss University Conference or the ETH Board.
 
 <sup>3</sup> It shall guarantee the provision of information on the research and innovation activities of the Federal Administration and the Federal Institutes of Technology Domain whenever possible according to Article 50.
 
@@ -812,7 +816,7 @@ The research funding institutions, Innosuisse and the Federal Administration sha
 
 ###### Art. 54 Tasks
 
-<sup>1</sup> The Swiss Science Council (SSC[^51]) is an extra-parliamentary commission under Article 57*a* paragraph 1 of the Government and Administration Organisation Act of 21 March 1997[^52]. It advises the Federal Council on all questions relating to research and innovation policy on its own initiative or when asked to do so by the Federal Council or the EAER.
+<sup>1</sup> The Swiss Science Council (SSC[^53]) is an extra-parliamentary commission under Article 57*a* paragraph 1 of the Government and Administration Organisation Act of 21 March 1997[^54]. It advises the Federal Council on all questions relating to research and innovation policy on its own initiative or when asked to do so by the Federal Council or the EAER.
 
 <sup>2</sup>
 
@@ -844,15 +848,15 @@ The Federal Council shall issue the implementing provisions.
 
 ###### Art. 57 Repeal and amendment of existing legislation
 
-<sup>1</sup> The Research and Innovation Promotion Act of 7 October 1983[^53] is repealed, subject to paragraph 2 below.
+<sup>1</sup> The Research and Innovation Promotion Act of 7 October 1983[^55] is repealed, subject to paragraph 2 below.
 
-<sup>2</sup> Until the entry into force of the HEdA[^54], Article 5 letter b numbers 2 and 3, 6 paragraph 1 letters b and c and 24 paragraph 2 of the Federal Act on Research and Innovation of 7 October 1983 continue to apply.
+<sup>2</sup> Until the entry into force of the HEdA[^56], Article 5 letter b numbers 2 and 3, 6 paragraph 1 letters b and c and 24 paragraph 2 of the Federal Act on Research and Innovation of 7 October 1983 continue to apply.
 
 <sup>3</sup> The HEdA is amended as follows:
 
-...[^55]
+...[^57]
 
-###### Art. 57a[^56] Transitional provision to the Amendment of 17 June 2016
+###### Art. 57a[^58] Transitional provision to the Amendment of 17 June 2016
 
 Advisors who carried out an activity within the framework of Article 20 paragraph 2 letter a and paragraph 3 when the Amendment of 17 June 2016 came into effect, shall be considered as qualified within the meaning of Article 21 in the current contract.
 
@@ -864,14 +868,14 @@ Advisors who carried out an activity within the framework of Article 20 paragrap
 
 <sup>3</sup>
 
-It shall bring the following provisions into force at the same time as the HEdA[^57]:
+It shall bring the following provisions into force at the same time as the HEdA[^59]:
 
 - a. Article 4 letter c number 2;
 - b. Article 7 paragraph 1 letter b;
 - c. Article 46 paragraph 2.
-- [tab] <sup>4</sup> Articles 5 letter b numbers 2 and 3, 6 paragraph 1 letters b and c and 24 paragraph 2 of the Research and Innovation Promotion Act of 7 October 1983[^58] shall be repealed at the same time as the HEdA comes into force.
+- [tab] <sup>4</sup> Articles 5 letter b numbers 2 and 3, 6 paragraph 1 letters b and c and 24 paragraph 2 of the Research and Innovation Promotion Act of 7 October 1983[^60] shall be repealed at the same time as the HEdA comes into force.
 
-Commencement date: 1 January 2014[^59]<br>Article 4 letter c number 2, 7 paragraph 1 letter b and 46 paragraph 2 come into force at the same time as the HEdA[^60] (Art. 58 par. 3).
+Commencement date: 1 January 2014[^61]<br>Article 4 letter c number 2, 7 paragraph 1 letter b and 46 paragraph 2 come into force at the same time as the HEdA[^62] (Art. 58 par. 3).
 
 [^1]: SR 101
 [^2]: BBl 2011 8827
@@ -894,42 +898,44 @@ Commencement date: 1 January 2014[^59]<br>Article 4 letter c number 2, 7 paragra
 [^19]: SR 420.2
 [^20]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
 [^21]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^22]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^23]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^22]: Comes into force on 1 Jan. 2023 (AS 2022 221; BBl 2021 480).
+[^23]: Inserted by No I of the FA of 17 Dec. 2021 (Changes to Innovation Promotion), in force since 15 April 2022 (AS 2022 221; BBl 2021 480).
 [^24]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^25]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^25]: Amended by No I of the FA of 17 Dec. 2021 (Changes to Innovation Promotion), in force since 15 April 2022 (AS 2022 221; BBl 2021 480).
 [^26]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
 [^27]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
 [^28]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^29]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018, Abs. 5 in force since 1 Jan. 2017 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^29]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
 [^30]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^31]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^32]: SR 616.1
-[^33]: SR 616.1
-[^34]: SR 313.0
-[^35]: Inserted by No I of the FA of 27 Sept. 2013, in force since 1 March 2014 (AS 2014 463; BBl 2013 1987).
-[^36]: Inserted by No I of the FA of 27 Sept. 2013, in force since 1 March 2014 (AS 2014 463; BBl 2013 1987).
-[^37]: Originally: let. d. Amended by No I of the FA of 30 Sept. 2016, in force since 1 March 2017 (AS 2017 163; BBl 2016 3089).
-[^38]: Originally: let. e. Repealed by No I of the FA of 30 Sept. 2016, with effect from 1 March 2017 (AS 2017 163; BBl 2016 3089).
-[^39]: Amended by No I of the FA of 25 Sept. 2020, in force since 15 April 2021 (AS 2021 186; BBl 2020 3681).
-[^40]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^41]: Inserted by No I of the FA of 25 Sept. 2020, in force since 15 April 2021 (AS 2021 186; BBl 2020 3681).
-[^42]: SR 616.1
-[^43]: Amended by No 5 of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^44]: Inserted by No 5 of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^45]: SR 414.20
-[^46]: Term in accordance with Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487). This amendment has been made throughout the text.
+[^31]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018, Abs. 5 in force since 1 Jan. 2017 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^32]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^33]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^34]: SR 616.1
+[^35]: SR 616.1
+[^36]: SR 313.0
+[^37]: Inserted by No I of the FA of 27 Sept. 2013, in force since 1 March 2014 (AS 2014 463; BBl 2013 1987).
+[^38]: Inserted by No I of the FA of 27 Sept. 2013, in force since 1 March 2014 (AS 2014 463; BBl 2013 1987).
+[^39]: Originally: let. d. Amended by No I of the FA of 30 Sept. 2016, in force since 1 March 2017 (AS 2017 163; BBl 2016 3089).
+[^40]: Originally: let. e. Repealed by No I of the FA of 30 Sept. 2016, with effect from 1 March 2017 (AS 2017 163; BBl 2016 3089).
+[^41]: Amended by No I of the FA of 25 Sept. 2020, in force since 15 April 2021 (AS 2021 186; BBl 2020 3681).
+[^42]: Amended by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^43]: Inserted by No I of the FA of 25 Sept. 2020, in force since 15 April 2021 (AS 2021 186; BBl 2020 3681).
+[^44]: SR 616.1
+[^45]: Amended by No 5 of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^46]: Inserted by No 5 of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
 [^47]: SR 414.20
-[^48]: SR 414.110
+[^48]: Term in accordance with Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487). This amendment has been made throughout the text.
 [^49]: SR 414.20
 [^50]: SR 414.110
-[^51]: Term in accordance with Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487). This amendment has been made throughout the text.
-[^52]: SR 172.010
-[^53]: [AS 1984 28, 1992 1027 Art. 19, 1993 901 Annex No 4 2080 Annex No 9, 1996 99, 2000 1858, 2003 4265, 2004 4261, 2006 2197 Annex No 39, 2008 433, 2010 651, 2011 4497 No I 1, 2012 3655 No I 13, 2013 2639]
-[^54]: SR 414.20
-[^55]: The amendments may be consulted under AS 2013 4425.
-[^56]: Inserted by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^57]: SR 414.20
-[^58]: [AS 1984 28, 2008 433, 2010 651]
-[^59]: FCD of 29 Nov. 2013.
-[^60]: SR 414.20, in force since 1 Jan. 2015 (AS 2014 4103).
+[^51]: SR 414.20
+[^52]: SR 414.110
+[^53]: Term in accordance with Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487). This amendment has been made throughout the text.
+[^54]: SR 172.010
+[^55]: [AS 1984 28, 1992 1027 Art. 19, 1993 901 Annex No 4 2080 Annex No 9, 1996 99, 2000 1858, 2003 4265, 2004 4261, 2006 2197 Annex No 39, 2008 433, 2010 651, 2011 4497 No I 1, 2012 3655 No I 13, 2013 2639]
+[^56]: SR 414.20
+[^57]: The amendments may be consulted under AS 2013 4425.
+[^58]: Inserted by Annex No 2 of the FA of 17 June 2016 on the Swiss Innovation Agency, in force since 1 Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^59]: SR 414.20
+[^60]: [AS 1984 28, 2008 433, 2010 651]
+[^61]: FCD of 29 Nov. 2013.
+[^62]: SR 414.20, in force since 1 Jan. 2015 (AS 2014 4103).

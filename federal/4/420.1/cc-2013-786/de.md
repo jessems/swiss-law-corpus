@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/786"
 title: "Bundesgesetz vom 14. Dezember 2012 über die Förderung der Forschung und der Innovation (FIFG)"
 short: "FIFG"
 lang: "de"
-version: "2021-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20210415/de/xml/fedlex-data-admin-ch-eli-cc-2013-786-20210415-de-xml-1.xml"
+version: "2022-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20220415/de/xml/fedlex-data-admin-ch-eli-cc-2013-786-20220415-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Förderung der Forschung und <br>der Innovation
 
 (FIFG)
 
-vom 14. Dezember 2012 (Stand am 15. April 2021)
+vom 14. Dezember 2012 (Stand am 15. April 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -360,9 +360,13 @@ Beiträge werden nur gewährt, wenn die folgenden Voraussetzungen erfüllt sind:
 
 <sup>3</sup> Die Innosuisse kann Machbarkeitsstudien, Prototypen und Versuchsanlagen auch ohne Umsetzungspartner fördern, wenn sie von Hochschulforschungsstätten oder nichtkommerziellen Forschungsstätten ausserhalb des Hochschulbereichs realisiert werden und es sich um Vorhaben mit bedeutendem Innovationspotenzial handelt.[^21]
 
-<sup>4</sup> Sie kann zudem Instrumente zur Beteiligung an den Kosten für Abklärungen der wirkungsvollen Umsetzbarkeit von Projekten der Unternehmen vorsehen.[^22]
+<sup>3bis</sup> …[^22]
 
-<sup>5</sup> Sie fördert insbesondere Vorhaben nach den Absätzen 1 und 3, die einen Beitrag zur nachhaltigen Ressourcennutzung leisten.[^23]
+<sup>3ter</sup> Soweit Schweizer Unternehmen der Zugang zu Förderangeboten für Einzelprojekte der Europäischen Kommission verwehrt ist, kann die Innosuisse Innovationsprojekte mit bedeutendem Innovationspotenzial von Jungunternehmen und kleinen und mittleren Unternehmen mit dem Ziel einer raschen und effizienten Vermarktung und einem entsprechenden Wachstum fördern. Der Beitrag der Innosuisse dient zur teilweisen oder vollständigen Deckung sowohl der dem Unternehmen selbst entstehenden direkten Projektkosten als auch der Kosten für Drittleistungen. Die Innosuisse legt die Förderkriterien und die Kriterien für die Bestimmung der Höhe der Eigenleistungen der Unternehmen in ihrer Beitragsverordnung fest.[^23]
+
+<sup>4</sup> Sie kann zudem Instrumente zur Beteiligung an den Kosten für Abklärungen der wirkungsvollen Umsetzbarkeit von Projekten der Unternehmen vorsehen.[^24]
+
+<sup>5</sup> Sie fördert insbesondere Vorhaben nach den Absätzen 1, 3, 3<sup>bis</sup>, 3<sup>ter</sup> und 4, die einen Beitrag zur nachhaltigen Ressourcennutzung leisten.[^25]
 
 <sup>6</sup> Die geförderten Vorhaben müssen die Grundsätze der wissenschaftlichen Integrität und der guten wissenschaftlichen Praxis beachten. Bei Verstössen gelten die Sanktionen und die Informationspflicht nach Artikel 12 Absätze 2–4.
 
@@ -370,22 +374,22 @@ Beiträge werden nur gewährt, wenn die folgenden Voraussetzungen erfüllt sind:
 
 <sup>1</sup>
 
-Die Innosuisse kann das wissenschaftsbasierte Unternehmertum unterstützen durch:[^24]
+Die Innosuisse kann das wissenschaftsbasierte Unternehmertum unterstützen durch:[^26]
 
-- a.[^25] die Sensibilisierung und Schulung von Personen, welche ein Unternehmen gründen wollen oder neu gegründet haben oder die Nachfolge in einem Unternehmen antreten wollen;
+- a.[^27] die Sensibilisierung und Schulung von Personen, welche ein Unternehmen gründen wollen oder neu gegründet haben oder die Nachfolge in einem Unternehmen antreten wollen;
 - b. Informations- und Beratungsangebote.
 
 <sup>2</sup>
 
-Sie kann die Gründung und den Aufbau wissenschaftsbasierter Unternehmen unterstützen durch:[^26]
+Sie kann die Gründung und den Aufbau wissenschaftsbasierter Unternehmen unterstützen durch:[^28]
 
 - a. Begleitung, Beratung und Coaching von Jungunternehmerinnen und Jungunternehmern;
 - b. Hilfe bei der Suche nach Finanzierungsmöglichkeiten;
 - c. Informations- und Beratungsangebote.
 
-<sup>3</sup> Sie kann die Verwertung des Wissens und den Wissens- und Technologietransfer namentlich durch die Förderung des Informationsaustauschs zwischen den Hochschulen und der Wirtschaft unterstützen.[^27]
+<sup>3</sup> Sie kann die Verwertung des Wissens und den Wissens- und Technologietransfer namentlich durch die Förderung des Informationsaustauschs zwischen den Hochschulen und der Wirtschaft unterstützen.[^29]
 
-###### Art. 21[^28] Vergütung für Begleitung, Beratung, Coaching und Mentoring
+###### Art. 21[^30] Vergütung für Begleitung, Beratung, Coaching und Mentoring
 
 <sup>1</sup> Für die Begleitung, die Beratung und das Coaching nach Artikel 20 Absatz 2 Buchstabe a sowie für die Förderung des Informationsaustauschs zwischen den Hochschulen und der Wirtschaft nach Artikel 20 Absatz 3 in Form des Innovationsmentorings werden nur Leistungen von Leistungserbringerinnen und -erbringern vergütet, die sich in einem Auswahlverfahren der Innosuisse dafür qualifiziert haben.
 
@@ -400,7 +404,7 @@ Die Vergütung wird gewährt zur Unterstützung von:
 
 <sup>4</sup> Die von der Innosuisse unterstützte Leistung und der hierfür zur Verfügung stehende Höchstbetrag werden mit den Unterstützungsempfängerinnen und ‑empfängern nach Absatz 3 vertraglich festgelegt. In einfachen Fällen erfolgt die Vergütungszusicherung mit Verfügung.
 
-###### Art. 22[^29] Nachwuchsförderung
+###### Art. 22[^31] Nachwuchsförderung
 
 <sup>1</sup> Die Innosuisse kann hochqualifizierten Nachwuchs im Bereich der Innovation in Form von Stipendien oder zinslosen Darlehen fördern.
 
@@ -417,19 +421,19 @@ Die Beiträge nach Absatz 1 werden gewährt im Rahmen eines von der Innosuisse i
 
 <sup>5</sup> Die Höhe der Stipendien, die finanzielle Beteiligung der Unternehmen sowie die Rückzahlungsmodalitäten für die zinslosen Darlehen werden in der Beitragsverordnung der Innosuisse geregelt.
 
-###### Art. 23[^30] Abgeltung der indirekten Forschungskosten
+###### Art. 23[^32] Abgeltung der indirekten Forschungskosten
 
 <sup>1</sup> Die Innosuisse entrichtet im Rahmen ihrer Förderung den Hochschulforschungsstätten und den nichtkommerziellen Forschungsstätten ausserhalb des Hochschulbereichs Beiträge zur Abgeltung der indirekten Forschungskosten (Overhead).
 
 <sup>2</sup> Der Bundesrat regelt die Grundsätze der Beitragsbemessung.
 
-###### Art. 24[^31] Anwendbarkeit des Subventionsgesetzes
+###### Art. 24[^33] Anwendbarkeit des Subventionsgesetzes
 
-Für die Förderung der Innovation durch die Innosuisse gelten die Vorgaben des Subventionsgesetzes vom 5. Oktober 1990[^32].
+Für die Förderung der Innovation durch die Innosuisse gelten die Vorgaben des Subventionsgesetzes vom 5. Oktober 1990[^34].
 
 ###### Art. 25 Strafverfolgung
 
-Straftaten nach Artikel 37 oder 38 des Subventionsgesetzes vom 5. Oktober 1990[^33] im Bereich der Innovationsförderung werden nach den Bestimmungen des Bundesgesetzes vom 22. März 1974[^34] über das Verwaltungsstrafrecht durch das WBF geahndet.
+Straftaten nach Artikel 37 oder 38 des Subventionsgesetzes vom 5. Oktober 1990[^35] im Bereich der Innovationsförderung werden nach den Bestimmungen des Bundesgesetzes vom 22. März 1974[^36] über das Verwaltungsstrafrecht durch das WBF geahndet.
 
 ## 5. Abschnitt: Kompetenz des Bundesrates zum Erlass zusätzlicher <br>Fördervoraussetzungen
 
@@ -489,13 +493,13 @@ Der Bundesrat kann im Rahmen der bewilligten Kredite folgende Beiträge ausricht
 - a. Beiträge an Forschungs- und Technologieprogramme und -projekte, welche die schweizerische Mitarbeit an Experimenten und Vorhaben internationaler Organisationen und Programme mit Schweizer Beteiligung sowie die schweizerische Nutzung internationaler Forschungseinrichtungen ermöglichen oder erleichtern;
 - b. Beiträge an Hochschulforschungsstätten und an nichtkommerzielle Forschungsstätten ausserhalb des Hochschulbereichs, um die schweizerische Mitarbeit an Experimenten und Vorhaben internationaler Organisationen und Programme zu ermöglichen oder zu erleichtern;
 - c. Beiträge an Hochschulforschungsstätten für die bilaterale oder multilaterale Zusammenarbeit im Forschungsbereich ausserhalb internationaler Programme und Organisationen; dabei kann er seine Leistungen von der Voraussetzung abhängig machen, dass die begünstigten Institutionen im Interesse der internationalen Forschungs- und Innovationspolitik der Schweiz angemessene Eigenleistungen erbringen;
-- d.[^35] Beiträge an Schweizer Unternehmen für die Ausarbeitung von Projektvorschlägen für die Teilnahme an den Forschungsrahmenprogrammen der Europäischen Union;
-- e.[^36] Beiträge an Schweizer Unternehmen zur Förderung von deren Beteiligung an den Forschungsrahmenprogrammen der Europäischen Union und an Initiativen und Programmen, die von diesen Rahmenprogrammen mitfinanziert werden, sofern für solche Beteiligungen vorausgesetzt wird, dass die Unternehmen staatliche Beiträge erhalten;
-- f.[^37]
+- d.[^37] Beiträge an Schweizer Unternehmen für die Ausarbeitung von Projektvorschlägen für die Teilnahme an den Forschungsrahmenprogrammen der Europäischen Union;
+- e.[^38] Beiträge an Schweizer Unternehmen zur Förderung von deren Beteiligung an den Forschungsrahmenprogrammen der Europäischen Union und an Initiativen und Programmen, die von diesen Rahmenprogrammen mitfinanziert werden, sofern für solche Beteiligungen vorausgesetzt wird, dass die Unternehmen staatliche Beiträge erhalten;
+- f.[^39]
   Beiträge an nichtkommerzielle Institutionen und Organisationen für die folgenden Tätigkeiten, soweit diese nicht vom Bund selbst ausgeübt werden:
   - 1. Information interessierter Kreise in der Schweiz über Aktivitäten und Programme der internationalen wissenschaftlichen Zusammenarbeit im Bereich von Forschung und Innovation,
   - 2. Beratung und Unterstützung interessierter Kreise in der Schweiz bei der Erarbeitung und Einreichung von Gesuchen bezüglich internationaler Programme und Projekte im Bereich von Forschung und Innovation.
-- g.[^38] ...
+- g.[^40] …
 
 <sup>2</sup> Der Bundesrat regelt die Bemessung der Beiträge und das Verfahren.
 
@@ -552,7 +556,7 @@ Die Unterstützung des Bundes für den schweizerischen Innovationspark kann erfo
 - c. die Abgabe geeigneter Grundstücke des Bundes im Baurecht unter zeitlich befristetem Verzicht auf Baurechtszinsen;
 - d. den Erwerb von Grundstücken im Besitz von Dritten;
 - e. eine Kombination der unter den Buchstaben a–d genannten Massnahmen;
-- f.[^39] weitere für den Erfolg der Innovationspärke notwendige Massnahmen, die nicht über die ordentliche Förderung nach Artikel 7 Absatz 1 verwirklicht werden können, insbesondere durch zeitlich befristete zinslose Darlehen, andere geeignete Finanzierungsinstrumente oder Beiträge an den Betriebsaufwand der verantwortlichen Institution nach Absatz 2 Buchstabe b.
+- f.[^41] weitere für den Erfolg der Innovationspärke notwendige Massnahmen, die nicht über die ordentliche Förderung nach Artikel 7 Absatz 1 verwirklicht werden können, insbesondere durch zeitlich befristete zinslose Darlehen, andere geeignete Finanzierungsinstrumente oder Beiträge an den Betriebsaufwand der verantwortlichen Institution nach Absatz 2 Buchstabe b.
 
 <sup>2</sup>
 
@@ -600,9 +604,9 @@ Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss jeweils für eine 
 
 - a. den Zahlungsrahmen für die Forschungsförderungsinstitutionen;
 - b. den Zahlungsrahmen für die Beiträge an Forschungseinrichtungen von nationaler Bedeutung;
-- c.[^40] den Zahlungsrahmen für die Innovationsförderung der Innosuisse;
+- c.[^42] den Zahlungsrahmen für die Innovationsförderung der Innosuisse;
 - d. die Verpflichtungskredite für die Beiträge im Rahmen der internationalen Zusammenarbeit im Bereich von Forschung und Innovation;
-- e.[^41] den Zahlungsrahmen für den Betriebsaufwand der für den schweizerischen Innovationspark verantwortlichen Institution nach Artikel 33 Absatz 2 Buchstabe b.
+- e.[^43] den Zahlungsrahmen für den Betriebsaufwand der für den schweizerischen Innovationspark verantwortlichen Institution nach Artikel 33 Absatz 2 Buchstabe b.
 
 ###### Art. 37 Freigabe und Auszahlung der Mittel
 
@@ -610,7 +614,7 @@ Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss jeweils für eine 
 
 <sup>2</sup> Die Bundesbeiträge an die Forschungseinrichtungen von nationaler Bedeutung (Art. 15) werden gemäss den Bestimmungen der Beitragsverfügungen und den Leistungsvereinbarungen freigegeben.
 
-<sup>3</sup> Die Auszahlung der freigegebenen Bundesbeiträge erfolgt nach Artikel 23 des Subventionsgesetzes vom 5. Oktober 1990[^42].
+<sup>3</sup> Die Auszahlung der freigegebenen Bundesbeiträge erfolgt nach Artikel 23 des Subventionsgesetzes vom 5. Oktober 1990[^44].
 
 <sup>4</sup>
 
@@ -625,9 +629,9 @@ Die Freigabe und die Auszahlung der Bundesbeiträge im Rahmen der internationale
 
 <sup>1</sup> Die Forschungsförderungsinstitutionen fordern die von ihnen gewährten Mittel zurück, wenn sie zu Unrecht ausbezahlt worden sind oder wenn die Empfängerin oder der Empfänger die auferlegten Pflichten trotz Mahnung nicht erfüllt hat.
 
-<sup>2</sup> Der Rückforderungsanspruch verjährt mit Ablauf von drei Jahren, nachdem der Geldgeber davon Kenntnis erhalten hat, in jedem Fall aber zehn Jahre nach Entstehung des Anspruchs.[^43]
+<sup>2</sup> Der Rückforderungsanspruch verjährt mit Ablauf von drei Jahren, nachdem der Geldgeber davon Kenntnis erhalten hat, in jedem Fall aber zehn Jahre nach Entstehung des Anspruchs.[^45]
 
-<sup>2bis</sup> Hat die Empfängerin oder der Empfänger durch ihr oder sein Verhalten eine strafbare Handlung begangen, so verjährt der Rückforderungsanspruch frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils.[^44]
+<sup>2bis</sup> Hat die Empfängerin oder der Empfänger durch ihr oder sein Verhalten eine strafbare Handlung begangen, so verjährt der Rückforderungsanspruch frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils.[^46]
 
 <sup>3</sup> Die Forschungsförderungsinstitutionen verwenden die rückerstatteten Mittel für die ihnen vom Bund übertragenen Aufgaben. Sie informieren darüber in ihren Jahresberichten.
 
@@ -652,7 +656,7 @@ Werden die Resultate der ganz oder teilweise mit Bundesmitteln finanzierten Fors
 
 <sup>2</sup> Die Forschungsorgane koordinieren ihre Tätigkeiten untereinander durch rechtzeitige gegenseitige Information.
 
-<sup>3</sup> Die Forschungsförderungsinstitutionen, die Innosuisse sowie die Bundesverwaltung, soweit sie Aufgaben der Forschungs- oder Innovationsförderung wahrnimmt, koordinieren ihre Tätigkeiten durch Abstimmung ihrer Fördermassnahmen und Zusammenarbeit im Rahmen ihrer Förderaktivitäten. Sie berücksichtigen bei ihren Koordinationsanstrengungen die Bedürfnisse der Lehre, die ohne Bundeshilfe durchgeführte Forschung, die Forschung im Ausland und die Koordination nach dem HFKG[^45].
+<sup>3</sup> Die Forschungsförderungsinstitutionen, die Innosuisse sowie die Bundesverwaltung, soweit sie Aufgaben der Forschungs- oder Innovationsförderung wahrnimmt, koordinieren ihre Tätigkeiten durch Abstimmung ihrer Fördermassnahmen und Zusammenarbeit im Rahmen ihrer Förderaktivitäten. Sie berücksichtigen bei ihren Koordinationsanstrengungen die Bedürfnisse der Lehre, die ohne Bundeshilfe durchgeführte Forschung, die Forschung im Ausland und die Koordination nach dem HFKG[^47].
 
 ## 2. Abschnitt: Koordination durch den Bundesrat
 
@@ -709,7 +713,7 @@ Die Mittel der forschungs- und innovationspolitischen Planung sind:
 
 <sup>1</sup> Das WBF beauftragt national oder international zusammengesetzte Expertenkommissionen mit der periodischen Überprüfung der schweizerischen Forschungs- und Innovationsförderpolitik oder von Teilen davon.
 
-<sup>2</sup> Es holt beim Schweizerischen Wissenschaftsrat[^46] eine übergeordnete Stellungnahme zu den Ergebnissen ein.
+<sup>2</sup> Es holt beim Schweizerischen Wissenschaftsrat[^48] eine übergeordnete Stellungnahme zu den Ergebnissen ein.
 
 <sup>3</sup> Es kann fallweise den Schweizerischen Wissenschaftsrat mit Überprüfungen nach Absatz 1 oder mit deren Koordination beauftragen.
 
@@ -738,9 +742,9 @@ Zur Ausarbeitung von Mehrjahresprogrammen sind verpflichtet:
 - c. die nach diesem Gesetz unterstützten Forschungseinrichtungen von nationaler Bedeutung;
 - d. die vom Bundesrat bezeichneten Stellen der Bundesverwaltung.
 
-<sup>2</sup> Die Hochschulen, die Beiträge nach dem 8. Kapitel des HFKG[^47] erhalten, liefern die erforderlichen Informationen über ihre Forschung im Rahmen der Verfahren nach dem HFKG.
+<sup>2</sup> Die Hochschulen, die Beiträge nach dem 8. Kapitel des HFKG[^49] erhalten, liefern die erforderlichen Informationen über ihre Forschung im Rahmen der Verfahren nach dem HFKG.
 
-<sup>3</sup> Die beiden ETH und die Forschungsanstalten des ETH-Bereichs liefern die erforderlichen Informationen über ihre Forschung im Rahmen der Verfahren nach dem ETH-Gesetz vom 4. Oktober 1991[^48].
+<sup>3</sup> Die beiden ETH und die Forschungsanstalten des ETH-Bereichs liefern die erforderlichen Informationen über ihre Forschung im Rahmen der Verfahren nach dem ETH-Gesetz vom 4. Oktober 1991[^50].
 
 ###### Art. 47 Verfahren
 
@@ -800,7 +804,7 @@ Die Forschungsförderungsinstitutionen, die Innosuisse und die Bundesverwaltung 
 
 <sup>1</sup> Der Bundesrat ordnet die zur Anwendung dieses Gesetzes notwendigen statistischen Erhebungen an.
 
-<sup>2</sup> Er hört vorher die betroffenen Forschungsorgane und, soweit die Erhebungen Empfängerinnen und Empfänger von Beiträgen nach dem HFKG[^49] oder dem ETH-Gesetz vom 4. Oktober 1991[^50] betreffen, die Schweizerische Hochschulkonferenz beziehungsweise den ETH-Rat an.
+<sup>2</sup> Er hört vorher die betroffenen Forschungsorgane und, soweit die Erhebungen Empfängerinnen und Empfänger von Beiträgen nach dem HFKG[^51] oder dem ETH-Gesetz vom 4. Oktober 1991[^52] betreffen, die Schweizerische Hochschulkonferenz beziehungsweise den ETH-Rat an.
 
 <sup>3</sup> Er stellt die Information über die Forschungs- und Innovationsprojekte der Bundesverwaltung und des ETH-Bereichs sicher, soweit dies im Sinne von Artikel 50 möglich ist.
 
@@ -810,7 +814,7 @@ Die Forschungsförderungsinstitutionen, die Innosuisse und die Bundesverwaltung 
 
 ###### Art. 54 Aufgaben
 
-<sup>1</sup> Der Schweizerische Wissenschaftsrat (SWR[^51]) ist eine ausserparlamentarische Kommission im Sinne von Artikel 57*a* Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^52]. Er berät aus eigener Initiative oder im Auftrag des Bundesrates oder des WBF den Bundesrat in allen Fragen der Forschungs- und Innovationspolitik.
+<sup>1</sup> Der Schweizerische Wissenschaftsrat (SWR[^53]) ist eine ausserparlamentarische Kommission im Sinne von Artikel 57*a* Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^54]. Er berät aus eigener Initiative oder im Auftrag des Bundesrates oder des WBF den Bundesrat in allen Fragen der Forschungs- und Innovationspolitik.
 
 <sup>2</sup>
 
@@ -842,15 +846,15 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 ###### Art. 57 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Das Forschungs- und Innovationsförderungsgesetz vom 7. Oktober 1983[^53] wird, unter Vorbehalt von Absatz 2, aufgehoben.
+<sup>1</sup> Das Forschungs- und Innovationsförderungsgesetz vom 7. Oktober 1983[^55] wird, unter Vorbehalt von Absatz 2, aufgehoben.
 
-<sup>2</sup> Bis zum Inkrafttreten des HFKG[^54] bleiben die Artikel 5 Buchstabe b Ziffern 2 und 3, 6 Absatz 1 Buchstaben b und c sowie 24 Absatz 2 des Forschungs- und Innovationsförderungsgesetzes vom 7. Oktober 1983 anwendbar.
+<sup>2</sup> Bis zum Inkrafttreten des HFKG[^56] bleiben die Artikel 5 Buchstabe b Ziffern 2 und 3, 6 Absatz 1 Buchstaben b und c sowie 24 Absatz 2 des Forschungs- und Innovationsförderungsgesetzes vom 7. Oktober 1983 anwendbar.
 
 <sup>3</sup> Das HFKG wird wie folgt geändert:
 
-...[^55]
+…[^57]
 
-###### Art. 57a[^56] Übergangsbestimmung zur Änderung vom 17. Juni 2016
+###### Art. 57a[^58] Übergangsbestimmung zur Änderung vom 17. Juni 2016
 
 Beraterinnen und Berater, die zum Zeitpunkt des Inkrafttretens der Änderung vom 17. Juni 2016 eine Tätigkeit im Rahmen von Artikel 20 Absätze 2 Buchstabe a sowie 3 ausüben, gelten im Rahmen des laufenden Vertrags als qualifiziert im Sinne von Artikel 21.
 
@@ -862,14 +866,14 @@ Beraterinnen und Berater, die zum Zeitpunkt des Inkrafttretens der Änderung vom
 
 <sup>3</sup>
 
-Er setzt die folgenden Bestimmungen gleichzeitig mit dem HFKG[^57] in Kraft:
+Er setzt die folgenden Bestimmungen gleichzeitig mit dem HFKG[^59] in Kraft:
 
 - a. Artikel 4 Buchstabe c Ziffer 2;
 - b. Artikel 7 Absatz 1 Buchstabe b;
 - c. Artikel 46 Absatz 2.
-- [tab] <sup>4</sup> Die Artikel 5 Buchstabe b Ziffern 2 und 3, 6 Absatz 1 Buchstaben b und c sowie 24 Absatz 2 des Forschungs- und Innovationsförderungsgesetzes vom 7. Oktober 1983[^58] werden gleichzeitig mit dem Inkrafttreten des HFKG aufgehoben.
+- [tab] <sup>4</sup> Die Artikel 5 Buchstabe b Ziffern 2 und 3, 6 Absatz 1 Buchstaben b und c sowie 24 Absatz 2 des Forschungs- und Innovationsförderungsgesetzes vom 7. Oktober 1983[^60] werden gleichzeitig mit dem Inkrafttreten des HFKG aufgehoben.
 
-Datum des Inkrafttretens: 1. Januar 2014[^59] <br>Artikel 4 Buchstabe c Ziffer 2, 7 Absatz 1 Buchstabe b und 46 Absatz 2 werden gleichzeitig mit dem HFKG[^60] in Kraft gesetzt (Art. 58 Abs. 3).
+Datum des Inkrafttretens: 1. Januar 2014[^61] <br>Artikel 4 Buchstabe c Ziffer 2, 7 Absatz 1 Buchstabe b und 46 Absatz 2 werden gleichzeitig mit dem HFKG[^62] in Kraft gesetzt (Art. 58 Abs. 3).
 
 [^1]: SR 101
 [^2]: BBl 2011 8827
@@ -892,42 +896,44 @@ Datum des Inkrafttretens: 1. Januar 2014[^59] <br>Artikel 4 Buchstabe c Ziffer 2
 [^19]: SR 420.2
 [^20]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
 [^21]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^22]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^23]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^22]: Tritt am 1. Jan. 2023 in Kraft (AS 2022 221; BBl 2021 480).
+[^23]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 15. April 2022 (AS 2022 221; BBl 2021 480).
 [^24]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^25]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^25]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 15. April 2022 (AS 2022 221; BBl 2021 480).
 [^26]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
 [^27]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
 [^28]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^29]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018, Abs. 5 in Kraft seit 1. Jan. 2017 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^29]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
 [^30]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^31]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^32]: SR 616.1
-[^33]: SR 616.1
-[^34]: SR 313.0
-[^35]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2013, in Kraft seit 1. März 2014 (AS 2014 463; BBl 2013 1987).
-[^36]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2013, in Kraft seit 1. März 2014 (AS 2014 463; BBl 2013 1987).
-[^37]: Ursprünglich: Bst. d. Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. März 2017 (AS 2017 163; BBl 2016 3089).
-[^38]: Ursprünglich: Bst. e. Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. März 2017 (AS 2017 163; BBl 2016 3089).
-[^39]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 15. April 2021 (AS 2021 186; BBl 2020 3681).
-[^40]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^41]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 15. April 2021 (AS 2021 186; BBl 2020 3681).
-[^42]: SR 616.1
-[^43]: Fassung gemäss Anhang Ziff. 5 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^44]: Eingefügt durch Anhang Ziff. 5 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^45]: SR 414.20
-[^46]: Ausdruck gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^31]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018, Abs. 5 in Kraft seit 1. Jan. 2017 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^32]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^33]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^34]: SR 616.1
+[^35]: SR 616.1
+[^36]: SR 313.0
+[^37]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2013, in Kraft seit 1. März 2014 (AS 2014 463; BBl 2013 1987).
+[^38]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2013, in Kraft seit 1. März 2014 (AS 2014 463; BBl 2013 1987).
+[^39]: Ursprünglich: Bst. d. Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. März 2017 (AS 2017 163; BBl 2016 3089).
+[^40]: Ursprünglich: Bst. e. Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung seit 1. März 2017 (AS 2017 163; BBl 2016 3089).
+[^41]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 15. April 2021 (AS 2021 186; BBl 2020 3681).
+[^42]: Fassung gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^43]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 15. April 2021 (AS 2021 186; BBl 2020 3681).
+[^44]: SR 616.1
+[^45]: Fassung gemäss Anhang Ziff. 5 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^46]: Eingefügt durch Anhang Ziff. 5 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
 [^47]: SR 414.20
-[^48]: SR 414.110
+[^48]: Ausdruck gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^49]: SR 414.20
 [^50]: SR 414.110
-[^51]: Ausdruck gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487). Diese Änd. wurde im ganzen Erlass berücksichtig.
-[^52]: SR 172.010
-[^53]: [AS 1984 28, 1992 1027 Art. 19, 1993 901 Anhang Ziff. 4 2080 Anhang Ziff. 9, 1996 99, 2000 1858, 2003 4265, 2004 4261, 2006 2197 Anhang Ziff. 39, 2008 433, 2010 651, 2011 4497 Ziff. I 1, 2012 3655 Ziff. I 13, 2013 2639]
-[^54]: SR 414.20
-[^55]: Die Änderung kann unter AS 2013 4425 konsultiert werden.
-[^56]: Eingefügt durch Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^57]: SR 414.20
-[^58]: [AS 1984 28, 2008 433, 2010 651]
-[^59]: BRB vom 29. Nov. 2013
-[^60]: SR 414.20, in Kraft seit 1. Jan. 2015 (AS 2014 4103)
+[^51]: SR 414.20
+[^52]: SR 414.110
+[^53]: Ausdruck gemäss Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487). Diese Änd. wurde im ganzen Erlass berücksichtig.
+[^54]: SR 172.010
+[^55]: [AS 1984 28; 1992 1027 Art. 19; 1993 901 Anhang Ziff. 4 2080 Anhang Ziff. 9; 1996 99; 2000 1858; 2003 4265; 2004 4261; 2006 2197 Anhang Ziff. 39; 2008 433; 2010 651; 2011 4497 Ziff. I 1; 2012 3655 Ziff. I 13; 2013 2639]
+[^56]: SR 414.20
+[^57]: Die Änderung kann unter AS 2013 4425 konsultiert werden.
+[^58]: Eingefügt durch Anhang Ziff. 2 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^59]: SR 414.20
+[^60]: [AS 1984 28, 2008 433, 2010 651]
+[^61]: BRB vom 29. Nov. 2013
+[^62]: SR 414.20, in Kraft seit 1. Jan. 2015 (AS 2014 4103)
