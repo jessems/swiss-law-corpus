@@ -4,8 +4,8 @@ sr: "420.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/734"
 title: "Ordinanza del 20 settembre 2017 dell'Agenzia svizzera per la promozione dell'innovazione concernente i suoi sussidi e altri provvedimenti di sostegno (Ordinanza sui sussidi di Innosuisse)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/734/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2017-734-20180101-it-xml-1.xml"
+version: "2022-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/734/20220415/it/xml/fedlex-data-admin-ch-eli-cc-2017-734-20220415-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,13 +15,13 @@ Ordinanza<br>dell’Agenzia svizzera per la promozione dell’innovazione concer
 
 (Ordinanza sui sussidi di Innosuisse)
 
-del 20 settembre 2017 (Stato 1° gennaio 2018)
+del 20 settembre 2017 (Stato 15 aprile 2022)
 
-approvata dal Consiglio federale il 15 novembre 2017
+Approvata dal Consiglio federale il 15 novembre 2017
 
 Il consiglio d’amministrazione dell’Agenzia svizzera per la promozione dell’innovazione (Innosuisse),
 
-visti gli articoli 7 capoverso 1 lettera e e 23 della legge del 17 giugno 2016[^1] <br>su Innosuisse (LASPI);<br>visto l’articolo 12 capoverso 3 delle legge federale del 14 dicembre 2012[^2] <br>sulla promozione della ricerca e dell’innovazione (LPRI);<br>visto l’articolo 38 dell’ordinanza del 29 novembre 2013[^3] sulla promozione <br>della ricerca e dell’innovazione (O-LPRI),
+visti gli articoli 7 capoverso 1 lettera e nonché 23 della legge <br>del 17 giugno 2016[^1] su Innosuisse (LASPI);<br>visti gli articoli 12 capoverso 3 e 19 capoverso 3<sup>ter</sup> della legge federale <br>del 14 dicembre 2012[^2] sulla promozione della ricerca e dell’innovazione (LPRI);<br>visto l’articolo 38 dell’ordinanza del 29 novembre 2013[^3] sulla promozione <br>della ricerca e dell’innovazione (O-LPRI),[^4]
 
 ordina:
 
@@ -116,7 +116,7 @@ Per il calcolo dei sussidi di Innosuisse per il progetto sono computabili i segu
 
 <sup>1</sup> I sussidi per costi indiretti di ricerca (overhead) sono calcolati in percentuale dei costi per il personale secondo l’articolo 6.
 
-<sup>2</sup> La percentuale applicabile è stabilita ogni volta per l’anno civile successivo e pubblicata sulla pagina web di Innouisse[^4].
+<sup>2</sup> La percentuale applicabile è stabilita ogni volta per l’anno civile successivo e pubblicata sulla pagina web di Innouisse[^5].
 
 <sup>3</sup> La percentuale applicabile è quella in vigore all’atto della presentazione della domanda.
 
@@ -173,6 +173,44 @@ I criteri determinanti per la concessione di sussidi sono:
 <sup>3</sup> Innosuisse può sostenere progetti senza partner attuatori per 18 mesi al massimo.
 
 <sup>4</sup> Le disposizioni d’esecuzione relative a progetti concernenti incarichi del Consiglio federale per la realizzazione di programmi di promozione tematici possono prevedere deroghe.
+
+# Sezione 3a:[^6] Sussidi per progetti d’innovazione di piccole e medie imprese (art. 19 cpv. 3<sup>ter</sup> LPRI)
+
+###### Art. 13a Presentazione della domanda e condizioni per i richiedenti
+
+Possono presentare domanda di sussidio per un progetto d’innovazione di un’impresa secondo l’articolo 19 capoverso 3<sup>ter</sup> LPRI le piccole e medie imprese che:
+
+- a. hanno sede in Svizzera;
+- b. dispongono della capacità finanziaria per fornire le prestazioni proprie previste; e
+- c. puntano a una commercializzazione rapida ed efficace dei risultati del progetto e a una crescita corrispondente.
+
+###### Art. 13b Tipi di progetto e criteri di valutazione
+
+<sup>1</sup>
+
+Il progetto d’innovazione deve avere le seguenti caratteristiche:
+
+- a. presenta un potenziale innovativo superiore alla media;
+- b. il modello di business associato ha un potenziale di scalabilità;
+- c. il prodotto associato o la prestazione di servizio associata sono prossimi al lancio sul mercato o all’applicazione.
+
+<sup>2</sup> Per il rimanente la valutazione della domanda è disciplinata dall’articolo 4.
+
+###### Art. 13c Calcolo dei sussidi e durata massima
+
+<sup>1</sup>
+
+Il sussidio è calcolato sulla base dei seguenti costi diretti del progetto preventivati:
+
+- a. costi per il personale di cui all’articolo 6 capoversi 1–4;
+- b. costi materiali per la realizzazione del progetto.
+- [tab] <sup>2</sup> Sono presi in considerazione solo i costi necessari per un’attuazione appropriata del progetto.
+- [tab] <sup>3</sup> La quota dei costi di cui al capoverso 1 che è coperta dal sussidio è determinata secondo i seguenti criteri:
+- a. rischi di realizzazione;
+- b. potenziale di creazione di valore aggiunto e dimensione del gruppo di utenti che beneficia di un’attuazione efficace del progetto;
+- c. capacità economiche dell’azienda.
+
+<sup>4</sup> Il Consiglio dell’innovazione può prevedere un importo massimo, un’aliquota massima e una durata massima per i sussidi a progetti delle piccole e medie imprese.
 
 ## Sezione 4: Accrediti per studi preliminari (assegni per l’innovazione) (art. 19 cpv. 4 LPRI)
 
@@ -589,7 +627,7 @@ La selezione dei mentori avviene secondo i criteri seguenti:
 - e. buoni rapporti ed esperienze con i servizi cantonali e regionali preposti alla promozione economica nonché con le associazioni di settore e le associazioni industriali;
 - f. ottime conoscenze a livello nazionale e internazionale nel campo del trasferimento di sapere e tecnologie.
 
-# Capitolo 9: Integrità scientifica e buona prassi scientifica<br>(art. 12 cpv. 3 LPRI)
+# Capitolo 9: Integrità scientifica e buona prassi scientifica (art. 12 cpv. 3 LPRI)
 
 ###### Art. 54 Principio e obbligo di informare
 
@@ -619,7 +657,7 @@ In caso di violazione dell’integrità scientifica o della buona prassi scienti
 
 ###### Art. 56 Abrogazione di un altro atto normativo
 
-Il regolamento del 13 novembre 2013[^5] sui sussidi della Commissione per la tecnologia e l’innovazione è abrogato.
+Il regolamento del 13 novembre 2013[^7] sui sussidi della Commissione per la tecnologia e l’innovazione è abrogato.
 
 ###### Art. 57 Entrata in vigore
 
@@ -628,5 +666,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2018.
 [^1]: RS 420.2
 [^2]: RS 420.1
 [^3]: RS 420.11
-[^4]: www.innosuisse.ch
-[^5]: [RU 2013 4627, 2016 4255]
+[^4]: Nuovo testo giusta il n. I dell’O di Innosuisse del 24 gen. 2022, approvata dal CF il 4 mar. 2022, in vigore dal 15 apr. 2022 (RU 2022 222).
+[^5]: www.innosuisse.ch
+[^6]: Introdotta dal n. I dell’O di Innosuisse del 24 gen. 2022, approvata dal CF il 4 mar. 2022, in vigore dal 15 apr. 2022 (RU 2022 222).
+[^7]: [RU 2013 4627, 2016 4255]

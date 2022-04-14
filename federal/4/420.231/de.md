@@ -4,8 +4,8 @@ sr: "420.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/734"
 title: "Verordnung vom 20. September 2017 der Schweizerischen Agentur für Innovationsförderung über ihre Förderbeiträge und anderen Unterstützungsmassnahmen (Beitragsverordnung Innosuisse)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/734/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2017-734-20180101-de-xml-1.xml"
+version: "2022-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/734/20220415/de/xml/fedlex-data-admin-ch-eli-cc-2017-734-20220415-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,13 +15,13 @@ Verordnung<br>der Schweizerischen Agentur<br>für Innovationsförderung über ih
 
 (Beitragsverordnung Innosuisse)
 
-vom 20. September 2017 (Stand am 1. Januar 2018)
+vom 20. September 2017 (Stand am 15. April 2022)
 
 vom Bundesrat genehmigt am 15. November 2017
 
 Der Verwaltungsrat der Schweizerischen Agentur für Innovationsförderung (Innosuisse),
 
-gestützt auf die Artikel 7 Absatz 1 Buchstabe e und 23 des Innosuisse-Gesetzes <br>vom 17. Juni 2016[^1] (SAFIG), <br>auf Artikel 12 Absatz 3 des Bundesgesetzes vom 14. Dezember 2012[^2] <br>über die Förderung der Forschung und der Innovation (FIFG) <br>und auf Artikel 38 der Forschungs- und Innovationsförderungsverordnung <br>vom 29. November 2013[^3] (V-FIFG),
+gestützt auf die Artikel 7 Absatz 1 Buchstabe e und 23 des Innosuisse-Gesetzes<br>vom 17. Juni 2016[^1] (SAFIG),<br>auf die Artikel 12 Absatz 3 und Artikel 19 Absatz 3<sup>ter</sup> des Bundesgesetzes vom 14. Dezember 2012[^2] über die Förderung der Forschung und der Innovation (FIFG)<br>und auf Artikel 38 der Forschungs- und Innovationsförderungsverordnung<br>vom 29. November 2013[^3] (V-FIFG),[^4]
 
 verordnet:
 
@@ -116,7 +116,7 @@ Für die Bemessung der Projektbeiträge der Innosuisse sind von den budgetierten
 
 <sup>1</sup> Der Overheadbeitrag bemisst sich in Prozenten der Personalkosten nach Artikel 6.
 
-<sup>2</sup> Der anwendbare Prozentsatz wird jeweils für das folgende Kalenderjahr festgelegt und auf der Website der Innosuisse[^4] veröffentlicht.
+<sup>2</sup> Der anwendbare Prozentsatz wird jeweils für das folgende Kalenderjahr festgelegt und auf der Website der Innosuisse[^5] veröffentlicht.
 
 <sup>3</sup> Anwendbar ist der im Zeitpunkt der Gesuchseinreichung geltende Prozentsatz.
 
@@ -173,6 +173,49 @@ Massgebende Kriterien für die Zusprache von Förderbeiträgen sind:
 <sup>3</sup> Die Innosuisse kann Projekte ohne Umsetzungspartner höchstens 18 Monate lang unterstützen.
 
 <sup>4</sup> Die Vollzugsbestimmungen für Projekte im Rahmen der Aufträge des Bundesrates zur Durchführung themenorientierter Förderprogramme können abweichende Bestimmungen enthalten.
+
+# 3a. Abschnitt:[^6] Beiträge an Innovationsprojekte von kleinen und mittleren Unternehmen (Art. 19 Abs. 3<sup>ter</sup> FIFG)
+
+###### Art. 13a Gesuchseinreichung und Voraussetzungen <br>für die Gesuchstellenden
+
+Zur Einreichung eines Gesuchs um einen Beitrag für ein Innovationsprojekt eines Unternehmens gemäss Artikel 19 Absatz 3<sup>ter</sup> FIFG berechtigt sind kleine und mittlere Unternehmen, die:
+
+- a. ihren Sitz in der Schweiz haben;
+- b. über die finanzielle Kapazität zur Erbringung der vorgesehenen Eigenleistungen verfügen; und
+- c. eine rasche und effiziente Vermarktung der Ergebnisse des Projekts und ein entsprechendes Wachstum anstreben.
+
+###### Art. 13b Art der Projekte und Beurteilungskriterien
+
+<sup>1</sup>
+
+Das Innovationsprojekt muss die folgenden Eigenschaften erfüllen:
+
+- a. Es weist ein überdurchschnittlich hohes Innovationspotenzial auf.
+- b. Das mit ihm verbundene Geschäftsmodell weist Skalierungspotenzial auf.
+- c. Das mit ihm verbundene Produkt oder die mit ihm verbundene Dienstleistung steht bereits nahe an der Markteinführung oder Anwendung.
+
+<sup>2</sup> Im Übrigen richtet sich die Beurteilung des Gesuchs nach Artikel 4.
+
+###### Art. 13c Bemessung der Beiträge und Höchstdauer
+
+<sup>1</sup>
+
+Der Beitrag wird aufgrund der folgenden budgetierten direkten Projektkosten bemessen:
+
+- a. Personalkosten nach Artikel 6 Absätze 1–4;
+- b. Sachkosten für die Realisierung des Projekts.
+
+<sup>2</sup> Es werden nur diejenigen Kosten berücksichtigt, die für die zweckmässige Durchführung des Projekts erforderlich sind.
+
+<sup>3</sup>
+
+Der Anteil an den Kosten nach Absatz 1, der mit dem Beitrag gedeckt wird, wird nach den folgenden Kriterien festgelegt:
+
+- a. Realisierungsrisiken;
+- b. Wertschöpfungspotenzial und Grösse des Nutzerkreises, der von einer erfolgreichen Umsetzung profitiert;
+- c. wirtschaftliche Leistungsfähigkeit des Unternehmens.
+
+<sup>4</sup> Der Innovationsrat kann für Beiträge an Projekte von kleinen und mittleren Unternehmen einen Höchstbetrag, einen Höchstsatz und eine Höchstdauer vorsehen.
 
 ## 4. Abschnitt: Gutschriften für Vorstudien (Innovationsschecks) (Art. 19 Abs. 4 FIFG)
 
@@ -621,7 +664,7 @@ Die Innosuisse ahndet Verstösse gegen die wissenschaftliche Integrität und die
 
 ###### Art. 56 Aufhebung eines anderen Erlasses
 
-Das Beitragsreglement der Kommission für Technologie und Innovation vom 13. November 2013[^5] wird aufgehoben.
+Das Beitragsreglement der Kommission für Technologie und Innovation vom 13. November 2013[^7] wird aufgehoben.
 
 ###### Art. 57 Inkrafttreten
 
@@ -630,5 +673,7 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^1]: SR 420.2
 [^2]: SR 420.1
 [^3]: SR 420.11
-[^4]: www.innosuisse.ch
-[^5]: [AS 2013 4627, 2016 4255]
+[^4]: Fassung gemäss Ziff. I des Verwaltungsrats von Innosuisse vom 24. Jan. 2022, vom BR genehmigt am 4. März 2022 und in Kraft seit 15. April 2022 (AS 2022 222).
+[^5]: www.innosuisse.ch
+[^6]: Eingefügt durch Ziff. I des Verwaltungsrats von Innosuisse vom 24. Jan. 2022, vom BR genehmigt am 4. März 2022 und in Kraft seit 15. April 2022 (AS 2022 222).
+[^7]: [AS 2013 4627; 2016 4255]
