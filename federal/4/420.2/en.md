@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/712"
 title: "Federal Act of 17 June 2016 on the Swiss Innovation Agency (Innosuisse Act, SIAA)"
 short: "SIAA"
 lang: "en"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/712/20180101/en/xml/fedlex-data-admin-ch-eli-cc-2016-712-20180101-en-xml-1.xml"
+version: "2022-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/712/20220415/en/xml/fedlex-data-admin-ch-eli-cc-2016-712-20220415-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Swiss Innovation<br>Agency
 
 (Innosuisse Act, SIAA)
 
-of 17 June 2016 (Status as of 1 January 2018)
+of 17 June 2016 (Status as of 15 April 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -304,7 +304,9 @@ The Board of Directors shall establish the following in the Funding Ordinance:
 
 - a. the funding instruments of Innosuisse;
 - b. the conditions for promotion and support;
-- c. the selection procedure for service providers under Article 21 paragraph 1 RIPA[^11];
+- b<sup>bis</sup>.[^11] …
+- b<sup>ter</sup>.[^12] the criteria for determining the amount of the contributions to be made by start-ups and small and medium-sized enterprises themselves under Article 19 paragraphs 3<sup>bis</sup>[^13] and 3<sup>ter</sup> RIPA;
+- c. the selection procedure for service providers under Article 21 paragraph 1 RIPA[^14];
 - d. the conditions and terms for granting subsidies to foreign research partners for cross-border innovation projects;
 - e. calculation of funding amounts and terms of payment.
 
@@ -354,7 +356,7 @@ The amendment of current legislation is regulated in the Annex.
 
 <sup>5</sup> The transfer of rights, obligations and assets as well as entries in the trade register and other public registers in connection with the establishment of Innosuisse are tax-free and not subject to any fees.
 
-<sup>6</sup> The creation of Innosuisse is not subject to the Federal Act of 3 October 2003[^12] on Mergers, Demergers, Transformations and Transfers of Assets and Liabilities.
+<sup>6</sup> The creation of Innosuisse is not subject to the Federal Act of 3 October 2003[^15] on Mergers, Demergers, Transformations and Transfers of Assets and Liabilities.
 
 ###### Art. 28 Transfer of employment contracts
 
@@ -387,7 +389,7 @@ The EAER may decide to update register entries under Article 27 paragraph 5, tax
 
 <sup>2</sup> The Federal Council shall determine the date when this Act comes into force.
 
-Commencement date:[^13] 1 January 2018 <br>Art. 1 para. 5, 5–13, 18, 20 para. 3, 22–26, 27 para. 2–6 und 28: 1 Jan. 2017
+Commencement date:[^16] 1 January 2018 <br>Art. 1 para. 5, 5–13, 18, 20 para. 3, 22–26, 27 para. 2–6 und 28: 1 Jan. 2017
 
 Annex
 
@@ -397,7 +399,7 @@ Annex
 
 The enactments below are amended as follows:
 
-…[^14]
+…[^17]
 
 [^1]: SR 101
 [^2]: BBl 2015 9487
@@ -409,7 +411,10 @@ The enactments below are amended as follows:
 [^8]: SR 172.220.1
 [^9]: SR 172.220.1
 [^10]: SR 616.1
-[^11]: SR 420.1
-[^12]: SR 221.301
-[^13]: FCD of 16 Nov. 2016.
-[^14]: The amendments may be consulted under AS 2016 4259.
+[^11]: Comes into force on 1 Jan 2023 (AS 2022 221; BBl 2021 480).
+[^12]: Inserted by the annexe of the FA of 17 Dec. 2021 (Changes to Innovation Promotion), in force since 15 April 2022 (AS 2022 221; BBl 2021 480).
+[^13]: Comes into force on 1 Jan 2023 (AS 2022 221; BBl 2021 480).
+[^14]: SR 420.1
+[^15]: SR 221.301
+[^16]: FCD of 16 Nov. 2016.
+[^17]: The amendments may be consulted under AS 2016 4259.
