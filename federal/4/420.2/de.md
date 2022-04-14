@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/712"
 title: "Bundesgesetz vom 17. Juni 2016 über die Schweizerische Agentur für Innovationsförderung (Innosuisse-Gesetz, SAFIG)"
 short: "SAFIG"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/712/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2016-712-20180101-de-xml-1.xml"
+version: "2022-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/712/20220415/de/xml/fedlex-data-admin-ch-eli-cc-2016-712-20220415-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Schweizerische Agentur <br>für Innovationsförderung
 
 (Innosuisse-Gesetz, SAFIG)
 
-vom 17. Juni 2016 (Stand am 1. Januar 2018)
+vom 17. Juni 2016 (Stand am 15. April 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -302,7 +302,9 @@ Der Verwaltungsrat legt in der Beitragsverordnung namentlich fest:
 
 - a. die Förderinstrumente der Innosuisse;
 - b. die Voraussetzungen der Förderung und Unterstützung;
-- c. das Auswahlverfahren für Leistungserbringerinnen und -erbringer nach Artikel 21 Absatz 1 FIFG[^11];
+- b<sup>bis</sup>.[^11] …
+- b<sup>ter</sup>.[^12] die Kriterien für die Bestimmung der Höhe der Eigenleistungen der Jungunternehmen und kleinen und mittleren Unternehmen nach Artikel 19 Absätze 3<sup>bis</sup>[^13] und 3<sup>ter</sup> FIFG;
+- c. das Auswahlverfahren für Leistungserbringerinnen und -erbringer nach Artikel 21 Absatz 1 FIFG[^14];
 - d. die Voraussetzungen und die Modalitäten der Gewährung von Beiträgen an ausländische Forschungspartner bei grenzüberschreitenden Innovationsprojekten;
 - e. die Beitragsberechnung und die Auszahlungsmodalitäten.
 
@@ -352,7 +354,7 @@ Die Änderung anderer Erlasse wird im Anhang geregelt.
 
 <sup>5</sup> Der Übergang der Rechte, Pflichten und Werte sowie die Eintragungen in das Handelsregister und in andere öffentliche Register im Zusammenhang mit der Errichtung der Innosuisse erfolgen steuer- und gebührenfrei.
 
-<sup>6</sup> Auf die Gründung der Innosuisse ist das Fusionsgesetz vom 3. Oktober 2003[^12] nicht anwendbar.
+<sup>6</sup> Auf die Gründung der Innosuisse ist das Fusionsgesetz vom 3. Oktober 2003[^15] nicht anwendbar.
 
 ###### Art. 28 Übergang der Arbeitsverhältnisse
 
@@ -385,7 +387,7 @@ Das WBF kann Registereintragungen, die gestützt auf Artikel 27 Absatz 5 erfolge
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten:[^13] 1. Januar 2018 <br>Art. 1 Abs. 5, 5–13, 18, 20 Abs. 3, 22–26, 27 Abs. 2–6 und 28: 1. Jan. 2017
+Inkrafttreten:[^16] 1. Januar 2018 <br>Art. 1 Abs. 5, 5–13, 18, 20 Abs. 3, 22–26, 27 Abs. 2–6 und 28: 1. Jan. 2017
 
 Anhang
 
@@ -395,7 +397,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^14]
+…[^17]
 
 [^1]: SR 101
 [^2]: BBl 2015 9487
@@ -407,7 +409,10 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^8]: SR 172.220.1
 [^9]: SR 172.220.1
 [^10]: SR 616.1
-[^11]: SR 420.1
-[^12]: SR 221.301
-[^13]: BRB vom 16. Nov. 2016
-[^14]: Die Änd. können unter AS 2016 4259 konsultiert werden.
+[^11]: Tritt am 1. Jan. 2023 in Kraft (AS 2022 221; BBl 2021 480).
+[^12]: Eingefügt durch Anhang des BG vom 17. Dez. 2021 (Änderungen bei der Innovationsförderung), in Kraft seit 15. April 2022 (AS 2022 221; BBl 2021 480).
+[^13]: Tritt am 1. Jan. 2023 in Kraft (AS 2022 221; BBl 2021 480).
+[^14]: SR 420.1
+[^15]: SR 221.301
+[^16]: BRB vom 16. Nov. 2016
+[^17]: Die Änd. können unter AS 2016 4259 konsultiert werden.
