@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/786"
 title: "Loi fédérale du 14 décembre 2012 sur l'encouragement de la recherche et de l'innovation (LERI)"
 short: "LERI"
 lang: "fr"
-version: "2021-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20210415/fr/xml/fedlex-data-admin-ch-eli-cc-2013-786-20210415-fr-xml-1.xml"
+version: "2022-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20220415/fr/xml/fedlex-data-admin-ch-eli-cc-2013-786-20220415-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’encouragement de la recherche et de l’innovation
 
 (LERI)
 
-du 14 décembre 2012 (Etat le 15 avril 2021)
+du 14 décembre 2012 (Etat le 15 avril 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -360,9 +360,13 @@ Les contributions sont uniquement accordées si les conditions suivantes sont re
 
 <sup>3</sup> Innosuisse peut encourager des études de faisabilité ainsi que la réalisation de prototypes et de dispositifs pilotes sans qu’il y ait de partenaire chargé de la mise en valeur s’ils sont réalisés par des établissements de recherche du domaine des hautes écoles ou des établissements de recherche sans but lucratif situés en dehors du domaine des hautes écoles et que leur potentiel d’innovation est important.[^21]
 
-<sup>4</sup> Innosuisse peut en outre prévoir des instruments permettant de participer aux coûts d’études destinées à évaluer si les projets des entreprises peuvent être mis en œuvre de manière efficace.[^22]
+<sup>3bis</sup> …[^22]
 
-<sup>5</sup> Elle encourage tout particulièrement les projets visés aux al. 1 et 3 qui contribuent à l’utilisation durable des ressources.[^23]
+<sup>3ter</sup> Dans la mesure où les entreprises suisses se voient refuser l’accès aux offres d’encouragement de la Commission européenne destinées aux projets individuels, Innosuisse peut encourager les projets d’innovation de jeunes entreprises et de petites et moyennes entreprises, lorsqu’ils présentent un potentiel d’innovation important, afin d’assurer une commercialisation rapide et efficace et une croissance correspondante. La contribution d’Innosuisse sert à couvrir partiellement ou entièrement aussi bien les coûts directs du projet à la charge de l’entreprise elle-même que les coûts des prestations fournies par des tiers. Innosuisse fixe les critères d’encouragement et les critères déterminant le montant des prestations propres des entreprises dans son ordonnance sur les contributions.[^23]
+
+<sup>4</sup> Innosuisse peut en outre prévoir des instruments permettant de participer aux coûts d’études destinées à évaluer si les projets des entreprises peuvent être mis en œuvre de manière efficace.[^24]
+
+<sup>5</sup> Elle encourage tout particulièrement des projets au sens des al. 1, 3, 3<sup>bis</sup>, 3<sup>ter</sup> et 4 qui apportent une contribution à l’utilisation durable des ressources.[^25]
 
 <sup>6</sup> Les projets encouragés doivent respecter les principes de l’intégrité scientifique et des bonnes pratiques scientifiques. Les sanctions et l’obligation d’informer au sens de l’art. 12, al. 2 à 4, s’appliquent aux infractions.
 
@@ -370,22 +374,22 @@ Les contributions sont uniquement accordées si les conditions suivantes sont re
 
 <sup>1</sup>
 
-Innosuisse peut soutenir l’entrepreneuriat fondé sur la science en prenant les mesures suivantes:[^24]
+Innosuisse peut soutenir l’entrepreneuriat fondé sur la science en prenant les mesures suivantes:[^26]
 
-- a.[^25] sensibilisation et formation des personnes qui souhaitent créer une entreprise ou qui viennent d’en créer une ou qui veulent en reprendre une;
+- a.[^27] sensibilisation et formation des personnes qui souhaitent créer une entreprise ou qui viennent d’en créer une ou qui veulent en reprendre une;
 - b. mise en place d’offres d’information et de conseil.
 
 <sup>2</sup>
 
-Elle peut soutenir la création et le développement d’entreprises dont les activités sont fondées sur la science en prenant les mesures suivantes:[^26]
+Elle peut soutenir la création et le développement d’entreprises dont les activités sont fondées sur la science en prenant les mesures suivantes:[^28]
 
 - a. encadrement, conseil et suivi des jeunes entrepreneurs;
 - b. assistance dans la recherche de sources de financement;
 - c. mise en place d’offres d’information et de conseil.
 
-<sup>3</sup> Elle peut soutenir la mise en valeur du savoir et le transfert de savoir et de technologie, notamment en encourageant l’échange d’informations entre les hautes écoles et les entreprises.[^27]
+<sup>3</sup> Elle peut soutenir la mise en valeur du savoir et le transfert de savoir et de technologie, notamment en encourageant l’échange d’informations entre les hautes écoles et les entreprises.[^29]
 
-###### Art. 21[^28] Contributions pour l’encadrement, le conseil, le suivi et le conseil en innovation
+###### Art. 21[^30] Contributions pour l’encadrement, le conseil, le suivi et le conseil en innovation
 
 <sup>1</sup> En ce qui concerne l’encadrement, le conseil et le suivi au sens de l’art. 20, al. 2, let. a, ainsi que l’encouragement de l’échange d’informations entre les hautes écoles et les entreprises sous la forme du conseil en innovation au sens de l’art. 20, al. 3, seules sont indemnisées les prestations de fournisseurs de prestation qui se sont qualifiés dans une procédure de sélection d’Innosuisse.
 
@@ -400,7 +404,7 @@ Les contributions sont versées:
 
 <sup>4</sup> Les prestations soutenues par Innosuisse ainsi que le montant maximal disponible à cet effet sont déterminés dans un contrat passé avec les bénéficiaires des contributions visés à l’al. 3. Dans les cas simples, la contribution est accordée par voie de décision.
 
-###### Art. 22[^29] Encouragement de la relève
+###### Art. 22[^31] Encouragement de la relève
 
 <sup>1</sup> Innosuisse peut encourager la relève hautement qualifiée dans le domaine de l’innovation sous la forme de bourses ou de prêts sans intérêt.
 
@@ -417,19 +421,19 @@ Les contributions visées à l’al. 1 sont allouées dans le cadre d’un progr
 
 <sup>5</sup> Le montant des bourses, la participation financière des entreprises ainsi que les modalités de remboursement des prêts sans intérêt sont fixés dans l’ordonnance sur les contributions d’Innosuisse.
 
-###### Art. 23[^30] Compensation des coûts de recherche indirects
+###### Art. 23[^32] Compensation des coûts de recherche indirects
 
 <sup>1</sup> Dans le cadre de ses activités d’encouragement, Innosuisse alloue des contributions aux établissements de recherche du domaine des hautes écoles et aux établissements de recherche à but non lucratif situés en-dehors du domaine des hautes écoles afin de compenser les coûts de recherche indirects (*overhead*).
 
 <sup>2</sup> Le Conseil fédéral arrête les principes du calcul des contributions.
 
-###### Art. 24[^31] Applicabilité de la loi sur les subventions
+###### Art. 24[^33] Applicabilité de la loi sur les subventions
 
-La loi du 5 octobre 1990 sur les subventions[^32] est applicable à l’encouragement de l’innovation par Innosuisse.
+La loi du 5 octobre 1990 sur les subventions[^34] est applicable à l’encouragement de l’innovation par Innosuisse.
 
 ###### Art. 25 Poursuite pénale
 
-Les infractions au sens de l’art. 37 ou 38 de la loi du 5 octobre 1990 sur les subventions[^33] commises dans le domaine de l’encouragement de l’innovation sont sanctionnées par le DEFR conformément aux dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^34].
+Les infractions au sens de l’art. 37 ou 38 de la loi du 5 octobre 1990 sur les subventions[^35] commises dans le domaine de l’encouragement de l’innovation sont sanctionnées par le DEFR conformément aux dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^36].
 
 ## Section 5 Compétence du Conseil fédéral d’édicter des conditions d’encouragement supplémentaires
 
@@ -489,13 +493,13 @@ Dans la limite des crédits ouverts, le Conseil fédéral peut allouer les contr
 - a. contributions à des programmes et des projets de recherche et de technologie qui permettent ou facilitent la participation de la Suisse à des expériences et des projets d’organisations et de programmes internationaux ou l’utilisation par la Suisse d’installations de recherche internationales;
 - b. contributions à des établissements de recherche du domaine des hautes écoles et à des établissements de recherche sans but lucratif situés en dehors du domaine des hautes écoles afin de permettre ou de faciliter la participation de la Suisse à des expériences ou des projets d’organisations et de programmes internationaux;
 - c. contributions à des établissements de recherche du domaine des hautes écoles au titre de la coopération bilatérale ou multilatérale dans le domaine de la recherche, en dehors de programmes et d’organisations internationaux; le Conseil fédéral peut exiger en contrepartie que les bénéficiaires fournissent des prestations appropriées qui répondent aux intérêts de la politique internationale de la Suisse en matière de recherche et d’innovation;
-- d.[^35] contributions à des entreprises suisses pour l’élaboration de propositions de projets en vue de la participation aux programmes-cadres de recherche de l’Union européenne;
-- e.[^36] contributions à des entreprises suisses pour encourager leur participation aux programmes-cadres de recherche de l’Union européenne et à des initiatives et programmes cofinancés par ces programmes-cadres, dans la mesure où la participation suppose que les entreprises reçoivent des contributions de l’État;
-- f.[^37]
+- d.[^37] contributions à des entreprises suisses pour l’élaboration de propositions de projets en vue de la participation aux programmes-cadres de recherche de l’Union européenne;
+- e.[^38] contributions à des entreprises suisses pour encourager leur participation aux programmes-cadres de recherche de l’Union européenne et à des initiatives et programmes cofinancés par ces programmes-cadres, dans la mesure où la participation suppose que les entreprises reçoivent des contributions de l’État;
+- f.[^39]
   contributions à des institutions et organisations sans but lucratif pour les activités suivantes, dans la mesure où celles-ci ne sont pas exercées par la Confédération elle-même:
   - 1. diffusion d’informations relatives aux activités et aux programmes de coopération scientifique internationale en matière de recherche et d’innovation dans les milieux intéressés en Suisse,
   - 2. conseil et soutien aux milieux intéressés en Suisse pour l’élaboration et le dépôt des requêtes dans le cadre de programmes et de projets internationaux en matière de recherche et d’innovation;
-- g.[^38] …
+- g.[^40] …
 
 <sup>2</sup> Le Conseil fédéral règle le calcul des contributions et la procédure.
 
@@ -552,7 +556,7 @@ Le soutien de la Confédération au parc suisse d’innovation peut prendre les 
 - c. la cession de bien-fonds appropriés de la Confédération en droit de superficie avec renonciation temporaire aux rentes des droits de superficie;
 - d. l’acquisition de bien-fonds appartenant à des tiers;
 - e. une combinaison des mesures prévues aux let. a à d;
-- f.[^39] d’autres mesures nécessaires au succès des parcs d’innovation qui ne peuvent pas être réalisées dans le cadre de l’encouragement ordinaire au sens de l’art. 7, al. 1, notamment des prêts sans intérêts de durée limitée, d’autres instruments de financement appropriés et des contributions aux charges de fonctionnement de l’institution responsable visée à l’al. 2, let. b.
+- f.[^41] d’autres mesures nécessaires au succès des parcs d’innovation qui ne peuvent pas être réalisées dans le cadre de l’encouragement ordinaire au sens de l’art. 7, al. 1, notamment des prêts sans intérêts de durée limitée, d’autres instruments de financement appropriés et des contributions aux charges de fonctionnement de l’institution responsable visée à l’al. 2, let. b.
 - [tab] <sup>2</sup> Le soutien peut être accordé aux conditions suivantes:
 - a. à l’adoption de l’arrêté fédéral visé à l’art. 32, al. 2, l’affectation des biens-fonds est entièrement compatible avec les exigences en matière de gestion territoriale et de planification des zones relatives à l’affectation des biens-fonds;
 - b. la mise en place du parc d’innovation est confiée à une institution de droit privé ou public portée par un large partenariat national et comprenant la participation de plusieurs cantons et d’entreprises privées; sa création prend effet au plus tard à l’adoption de l’arrêté fédéral;
@@ -596,9 +600,9 @@ L’Assemblée fédérale adopte les arrêtés fédéraux simples ouvrant les pl
 
 - a. le plafond de dépenses des contributions destinées aux institutions chargées d’encourager la recherche;
 - b. le plafond de dépenses des contributions destinées aux établissements de recherche d’importance nationale;
-- c.[^40] le plafond de dépenses pour l’encouragement de l’innovation par Innosuisse;
+- c.[^42] le plafond de dépenses pour l’encouragement de l’innovation par Innosuisse;
 - d. les crédits d’engagements des contributions destinées à la coopération internationale en matière de recherche et d’innovation;
-- e[^41]. le plafond de dépenses pour les contributions aux charges de fonctionnement de l’institution responsable du parc suisse d’innovation visée à l’art. 33, al. 2, let. b.
+- e[^43]. le plafond de dépenses pour les contributions aux charges de fonctionnement de l’institution responsable du parc suisse d’innovation visée à l’art. 33, al. 2, let. b.
 
 ###### Art. 37 Libération et versement des contributions
 
@@ -606,7 +610,7 @@ L’Assemblée fédérale adopte les arrêtés fédéraux simples ouvrant les pl
 
 <sup>2</sup> Les contributions allouées aux établissements de recherche d’importance nationale (art. 15) sont libérées conformément aux décisions et conventions de prestations concernées.
 
-<sup>3</sup> Les contributions fédérales libérées sont versées conformément à l’art. 23 de la loi du 5 octobre 1990 sur les subventions[^42].
+<sup>3</sup> Les contributions fédérales libérées sont versées conformément à l’art. 23 de la loi du 5 octobre 1990 sur les subventions[^44].
 
 <sup>4</sup>
 
@@ -621,9 +625,9 @@ Les contributions fédérales allouées dans le cadre de la coopération interna
 
 <sup>1</sup> Les institutions chargées d’encourager la recherche exigent la restitution des moyens alloués s’ils ont été versés à tort ou si le bénéficiaire n’a pas rempli ses obligations malgré une sommation.
 
-<sup>2</sup> Le droit à la restitution se prescrit par trois ans à compter du jour où le bailleur de fonds a eu connaissance de ce droit et, dans tous les cas, par dix ans à compter du jour où il a pris naissance.[^43]
+<sup>2</sup> Le droit à la restitution se prescrit par trois ans à compter du jour où le bailleur de fonds a eu connaissance de ce droit et, dans tous les cas, par dix ans à compter du jour où il a pris naissance.[^45]
 
-<sup>2bis</sup> Si le fait qui donne lieu à la prétention résulte d’un acte punissable du bénéficiaire, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement.[^44]
+<sup>2bis</sup> Si le fait qui donne lieu à la prétention résulte d’un acte punissable du bénéficiaire, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement.[^46]
 
 <sup>3</sup> Les institutions chargées d’encourager la recherche affectent les moyens restitués aux tâches que la Confédération leur a confiées. Elles rendent compte de cette affectation dans leurs rapports annuels.
 
@@ -648,7 +652,7 @@ Lorsque les résultats de recherches financées en tout ou partie par la Conféd
 
 <sup>2</sup> Les organes de recherche coordonnent leurs activités en échangeant des informations à un stade précoce.
 
-<sup>3</sup> Les institutions chargées d’encourager la recherche, Innosuisse et l’administration fédérale, dans la mesure où elle assume des tâches d’encouragement de la recherche ou de l’innovation, coordonnent leurs activités en concertant leurs mesures d’encouragement et en coopérant dans le cadre de leurs activités d’encouragement. Elles tiennent compte dans leurs efforts de coordination des exigences de l’enseignement, de la recherche exécutée sans l’aide de la Confédération, de la recherche exécutée à l’étranger et de la coordination au sens de la LEHE[^45].
+<sup>3</sup> Les institutions chargées d’encourager la recherche, Innosuisse et l’administration fédérale, dans la mesure où elle assume des tâches d’encouragement de la recherche ou de l’innovation, coordonnent leurs activités en concertant leurs mesures d’encouragement et en coopérant dans le cadre de leurs activités d’encouragement. Elles tiennent compte dans leurs efforts de coordination des exigences de l’enseignement, de la recherche exécutée sans l’aide de la Confédération, de la recherche exécutée à l’étranger et de la coordination au sens de la LEHE[^47].
 
 ## Section 2 Coordination par le Conseil fédéral
 
@@ -705,7 +709,7 @@ Les éléments de la planification de la politique de la recherche et de l’inn
 
 <sup>1</sup> Le DEFR mandate des commissions nationales ou internationales d’experts pour examiner périodiquement la politique suisse d’encouragement de la recherche et de l’innovation ou des éléments de celle-ci.
 
-<sup>2</sup> Il demande au Conseil suisse de la science[^46] une mise en perspective des résultats de l’expertise.
+<sup>2</sup> Il demande au Conseil suisse de la science[^48] une mise en perspective des résultats de l’expertise.
 
 <sup>3</sup> Il peut charger au cas par cas le Conseil suisse de la science de procéder à des examens au sens de l’al. 1 ou d’assurer leur coordination.
 
@@ -734,9 +738,9 @@ Les organismes suivants sont tenus d’établir des programmes pluriannuels:
 - c. les établissements de recherche d’importance nationale soutenus en vertu de la présente loi;
 - d. les unités de l’administration fédérale désignées par le Conseil fédéral.
 
-<sup>2</sup> Les hautes écoles qui reçoivent des contributions en vertu du chapitre 8 de la LEHE[^47] fournissent les informations nécessaires sur leurs recherches dans le cadre de la procédure prévue par la LEHE.
+<sup>2</sup> Les hautes écoles qui reçoivent des contributions en vertu du chapitre 8 de la LEHE[^49] fournissent les informations nécessaires sur leurs recherches dans le cadre de la procédure prévue par la LEHE.
 
-<sup>3</sup> Les deux EPF et les établissements de recherche du domaine des EPF fournissent les informations nécessaires sur leurs recherches dans le cadre de la procédure prévue par la loi du 4 octobre 1991 sur les EPF[^48].
+<sup>3</sup> Les deux EPF et les établissements de recherche du domaine des EPF fournissent les informations nécessaires sur leurs recherches dans le cadre de la procédure prévue par la loi du 4 octobre 1991 sur les EPF[^50].
 
 ###### Art. 47 Procédure
 
@@ -796,7 +800,7 @@ Les institutions chargées d’encourager la recherche, Innosuisse et l’admini
 
 <sup>1</sup> Le Conseil fédéral ordonne les relevés statistiques que requiert l’exécution de la présente loi.
 
-<sup>2</sup> Il consulte auparavant les organes de recherche concernés, ainsi que la Conférence suisse des hautes écoles lorsque ces relevés concernent des bénéficiaires de contributions au sens de la LEHE[^49] ou le Conseil des EPF lorsqu’ils concernent des bénéficiaires de contributions au sens de la loi du 4 octobre 1991 sur les EPF[^50].
+<sup>2</sup> Il consulte auparavant les organes de recherche concernés, ainsi que la Conférence suisse des hautes écoles lorsque ces relevés concernent des bénéficiaires de contributions au sens de la LEHE[^51] ou le Conseil des EPF lorsqu’ils concernent des bénéficiaires de contributions au sens de la loi du 4 octobre 1991 sur les EPF[^52].
 
 <sup>3</sup> Le Conseil fédéral assure l’information sur les projets de recherche et d’innovation de l’administration fédérale et du domaine des EPF, dans la mesure où cette activité entre dans le cadre de l’art. 50.
 
@@ -806,7 +810,7 @@ Les institutions chargées d’encourager la recherche, Innosuisse et l’admini
 
 ###### Art. 54 Tâches
 
-<sup>1</sup> Le Conseil suisse de la science (CSS[^51]) est une commission extraparlementaire au sens de l’art. 57*a*, al. 1, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^52]. Il conseille le Conseil fédéral de sa propre initiative ou sur mandat du gouvernement ou du DEFR sur toutes les questions relevant de la politique de la recherche et de l’innovation.
+<sup>1</sup> Le Conseil suisse de la science (CSS[^53]) est une commission extraparlementaire au sens de l’art. 57*a*, al. 1, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^54]. Il conseille le Conseil fédéral de sa propre initiative ou sur mandat du gouvernement ou du DEFR sur toutes les questions relevant de la politique de la recherche et de l’innovation.
 
 <sup>2</sup>
 
@@ -838,15 +842,15 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 ###### Art. 57 Abrogation et modification du droit en vigueur
 
-<sup>1</sup> La loi du 7 octobre 1983 sur l’encouragement de la recherche et de l’innovation[^53] est abrogée, sous réserve de l’al. 2.
+<sup>1</sup> La loi du 7 octobre 1983 sur l’encouragement de la recherche et de l’innovation[^55] est abrogée, sous réserve de l’al. 2.
 
-<sup>2</sup> Les art. 5, let. b, ch. 2 et 3, 6, al. 1, let. b et c, et 24, al. 2, de la loi du 7 octobre 1983 sur la recherche et l’innovation ont effet jusqu’à l’entrée en vigueur de la LEHE[^54].
+<sup>2</sup> Les art. 5, let. b, ch. 2 et 3, 6, al. 1, let. b et c, et 24, al. 2, de la loi du 7 octobre 1983 sur la recherche et l’innovation ont effet jusqu’à l’entrée en vigueur de la LEHE[^56].
 
 <sup>3</sup> La LEHE est modifiée comme suit:
 
-…[^55]
+…[^57]
 
-###### Art. 57a[^56] Disposition transitoire relative à la modification du 17 juin 2016
+###### Art. 57a[^58] Disposition transitoire relative à la modification du 17 juin 2016
 
 Les conseillers qui exercent l’une des activités visées à l’art. 20, al. 2, let. a, et 3, au moment de l’entrée en vigueur de la modification du 17 juin 2016, sont réputés qualifiés au sens de l’art. 21 dans le cadre du contrat en cours.
 
@@ -858,14 +862,14 @@ Les conseillers qui exercent l’une des activités visées à l’art. 20, al. 
 
 <sup>3</sup>
 
-Il met en vigueur les dispositions ci-après en même temps que la LEHE[^57]:
+Il met en vigueur les dispositions ci-après en même temps que la LEHE[^59]:
 
 - a. art. 4, let. c, ch. 2;
 - b. art. 7, al. 1, let. b;
 - c. art. 46, al. 2.
-- [tab] <sup>4</sup> Les art. 5, let. b, ch. 2 et 3, 6, al. 1, let. b et c, et 24, al. 2, de la loi du 7 octobre 1983 sur la recherche et l’innovation[^58] sont abrogés à l’entrée en vigueur de la LEHE.
+- [tab] <sup>4</sup> Les art. 5, let. b, ch. 2 et 3, 6, al. 1, let. b et c, et 24, al. 2, de la loi du 7 octobre 1983 sur la recherche et l’innovation[^60] sont abrogés à l’entrée en vigueur de la LEHE.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2014[^59]. <br>Les art. 4, let. c, ch. 2, art. 7, al. 1, let. b, et art. 46, al. 2 entrent en vigueur en même temps que la LEHE (art. 58, al. 3). RS **414.20**; en vigueur depuis le 1<sup>er</sup> janv. 2015 (RO **2014** 4103).
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2014[^61]. <br>Les art. 4, let. c, ch. 2, art. 7, al. 1, let. b, et art. 46, al. 2 entrent en vigueur en même temps que la LEHE (art. 58, al. 3). RS **414.20**; en vigueur depuis le 1<sup>er</sup> janv. 2015 (RO **2014** 4103).
 
 [^1]: RS 101
 [^2]: FF 2011 8089
@@ -888,41 +892,43 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2014[^59]. <br>Les art. 4
 [^19]: RS 420.2
 [^20]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
 [^21]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
-[^22]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
-[^23]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
+[^22]: Entre en vigueur le 1er janv. 2023 (RO 2022 221; FF 2021 480).
+[^23]: Introduit par le ch. I de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 15 avr. 2022 (RO 2022 221; FF 2021 480).
 [^24]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
-[^25]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
+[^25]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 15 avr. 2022 (RO 2022 221; FF 2021 480).
 [^26]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
 [^27]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
 [^28]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
-[^29]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018, al. 5 depuis le 1er janv. 2017 (RO 2016 4259, 2017 131; FF 2015 8661).
+[^29]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
 [^30]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
-[^31]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
-[^32]: RS 616.1
-[^33]: RS 616.1
-[^34]: RS 313.0
-[^35]: Introduite par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er mars 2014 (RO 2014 463; FF 2013 1759).
-[^36]: Introduite par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er mars 2014 (RO 2014 463; FF 2013 1759).
-[^37]: Anciennement let. d. Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 163; FF 2016 2917).
-[^38]: Anciennement let. e. Abrogée par le ch. I de la LF du 30 sept. 2016, avec effet au 1er mars 2017 (RO 2017 163; FF 2016 2917).
-[^39]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 15 avr. 2021 (RO 2021 186; FF 2020 3577).
-[^40]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
-[^41]: Introduite par le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 15 avr. 2021 (RO 2021 186; FF 2020 3577).
-[^42]: RS 616.1
-[^43]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^44]: Introduit par l’annexe ch. 5 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^45]: RS 414.20
-[^46]: Nouvelle expression selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661). Il a été tenu compte de cette mod. dans tout le texte.
+[^31]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018, al. 5 depuis le 1er janv. 2017 (RO 2016 4259, 2017 131; FF 2015 8661).
+[^32]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
+[^33]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
+[^34]: RS 616.1
+[^35]: RS 616.1
+[^36]: RS 313.0
+[^37]: Introduite par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er mars 2014 (RO 2014 463; FF 2013 1759).
+[^38]: Introduite par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er mars 2014 (RO 2014 463; FF 2013 1759).
+[^39]: Anciennement let. d. Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 163; FF 2016 2917).
+[^40]: Anciennement let. e. Abrogée par le ch. I de la LF du 30 sept. 2016, avec effet au 1er mars 2017 (RO 2017 163; FF 2016 2917).
+[^41]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 15 avr. 2021 (RO 2021 186; FF 2020 3577).
+[^42]: Nouvelle teneur selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
+[^43]: Introduite par le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 15 avr. 2021 (RO 2021 186; FF 2020 3577).
+[^44]: RS 616.1
+[^45]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^46]: Introduit par l’annexe ch. 5 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 [^47]: RS 414.20
-[^48]: RS 414.110
+[^48]: Nouvelle expression selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661). Il a été tenu compte de cette mod. dans tout le texte.
 [^49]: RS 414.20
 [^50]: RS 414.110
-[^51]: Nouvelle expression selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661). Il a été tenu compte de cette mod. dans tout le texte.
-[^52]: RS 172.010
-[^53]: [RO 1984 28, 1992 1027 art. 19, 1993 901 annexe ch. 4 2080 annexe ch. 9, 1996 99, 2000 1858, 2003 4265, 2004 4261, 2006 2197 annexe ch. 39, 2008 433, 2010 651, 2011 4497 ch. I 1, 2012 3655 ch. I 13, 2013 2639]
-[^54]: RS 414.20; en vigueur depuis le 1er janv. 2015
-[^55]: La mod. peut être consultée au RO 2013 4425.
-[^56]: Introduit par l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
-[^57]: RS 414.20
-[^58]: [RO 1984 28, 2008 433]
-[^59]: ACF du 29 nov. 2013
+[^51]: RS 414.20
+[^52]: RS 414.110
+[^53]: Nouvelle expression selon l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661). Il a été tenu compte de cette mod. dans tout le texte.
+[^54]: RS 172.010
+[^55]: [RO 1984 28, 1992 1027 art. 19, 1993 901 annexe ch. 4 2080 annexe ch. 9, 1996 99, 2000 1858, 2003 4265, 2004 4261, 2006 2197 annexe ch. 39, 2008 433, 2010 651, 2011 4497 ch. I 1, 2012 3655 ch. I 13, 2013 2639]
+[^56]: RS 414.20; en vigueur depuis le 1er janv. 2015
+[^57]: La mod. peut être consultée au RO 2013 4425.
+[^58]: Introduit par l’annexe ch. 2 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259, 2017 131; FF 2015 8661).
+[^59]: RS 414.20
+[^60]: [RO 1984 28, 2008 433]
+[^61]: ACF du 29 nov. 2013
