@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.116"
 title: "Verordnung über die Erhebung von Gebühren im Amt für Berufsberatung"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.116/versions/2184/show_as_json"
+version: "2022-04-15"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.116/versions/2333/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21648"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Erhebung von Gebühren im Amt für Berufsberatung
 
-Vom 27. März 2018 (Stand 1. Januar 2021)
+Vom 27. März 2018 (Stand 15. April 2022)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -42,8 +42,8 @@ beschliesst:
 - a) über keinen Berufs- oder Mittelschulabschluss verfügen;
 - b) beim Regionalen Arbeitsvermittlungszentrum (RAV) gemeldet sind und die Kosten durch das RAV übernommen werden;
 - c) IV Ergänzungsleistungen oder Sozialhilfe beziehen;
-- d) \* asylsuchend, vorläufig aufgenommen oder anerkannte Flüchtlinge sind und über einen Aufenthaltsstatus N, F oder B verfügen;
-- e) \* eine Beratung in Anspruch nehmen, welche im Rahmen des Projekts "Durchführung eines Pilotprogramms zur Bundesratsmassnahme 'Kostenlose Standortbestimmung, Potenzialabklärung und Laufbahnberatung für Erwachsene über 40 Jahre' (STAPAL)" durchgeführt wird.
+- d) \* asylsuchend, vorläufig aufgenommen oder anerkannte Flüchtlinge sind und über einen Aufenthaltsstatus S, N, F oder B verfügen;
+- e) \* eine Beratung in Anspruch nehmen, welche im Rahmen des Projekts «Kostenlose Standortbestimmung, Potenzialabklärung und Laufbahnberatung für Erwachsene über 40 Jahre» viamia des Bundesrats durchgeführt wird.
 
 <sup>2</sup> Schülerinnen und Schüler, welche im Kanton Zug eine gemeindliche oder kantonale Vollzeitschule besuchen (ausgenommen Tertiärstufe), sind von der Beitragspflicht befreit, auch wenn ihr Wohnsitz sich ausserhalb des Kantons Zug befindet.
 
@@ -74,6 +74,8 @@ GS 2018/014
 | 27.03.2018 | 01.01.2018 | Erlass | Erstfassung | GS 2018/014 |
 | 15.12.2020 | 01.01.2021 | § 3 Abs. 1, d) | geändert | GS 2020/090 |
 | 15.12.2020 | 01.01.2021 | § 3 Abs. 1, e) | eingefügt | GS 2020/090 |
+| 12.04.2022 | 15.04.2022 | § 3 Abs. 1, d) | geändert | GS 2022/022 |
+| 12.04.2022 | 15.04.2022 | § 3 Abs. 1, e) | geändert | GS 2022/022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -81,7 +83,9 @@ GS 2018/014
 |---|---|---|---|---|
 | Erlass | 27.03.2018 | 01.01.2018 | Erstfassung | GS 2018/014 |
 | § 3 Abs. 1, d) | 15.12.2020 | 01.01.2021 | geändert | GS 2020/090 |
+| § 3 Abs. 1, d) | 12.04.2022 | 15.04.2022 | geändert | GS 2022/022 |
 | § 3 Abs. 1, e) | 15.12.2020 | 01.01.2021 | eingefügt | GS 2020/090 |
+| § 3 Abs. 1, e) | 12.04.2022 | 15.04.2022 | geändert | GS 2022/022 |
 
 [^1]: BGS 413.11
 [^2]: BGS 413.116-A1
