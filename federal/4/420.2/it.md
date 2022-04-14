@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/712"
 title: "Legge federale del 17 giugno 2016 sull'Agenzia svizzera per la promozione dell'innovazione (Legge su Innosuisse, LASPI)"
 short: "LASPI"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/712/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2016-712-20180101-it-xml-1.xml"
+version: "2022-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/712/20220415/it/xml/fedlex-data-admin-ch-eli-cc-2016-712-20220415-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’Agenzia svizzera per la promozione dell’innovazione
 
 (Legge su Innosuisse, LASPI)
 
-del 17 giugno 2016 (Stato 1° gennaio 2018)
+del 17 giugno 2016 (Stato 15 aprile 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -302,7 +302,9 @@ Il consiglio d’amministrazione stabilisce nell’ordinanza sui sussidi in part
 
 - a. gli strumenti di promozione di Innosuisse;
 - b. le condizioni della promozione e del sostegno;
-- c. la procedura di selezione dei fornitori di prestazioni di cui all’articolo 21 capoverso 1 LPRI[^11];
+- b<sup>bis</sup>.[^11] ...
+- b<sup>ter</sup>.[^12] i criteri per determinare l’importo delle prestazioni proprie delle giovani imprese e delle piccole e medie imprese di cui all’articolo 19 capoversi 3<sup>bis</sup>[^13] e 3<sup>ter</sup>LPRI;
+- c. la procedura di selezione dei fornitori di prestazioni di cui all’articolo 21 capoverso 1 LPRI[^14];
 - d. le condizioni e le modalità di concessione dei sussidi a partner di ricerca esteri nell’ambito di progetti d’innovazione transfrontalieri;
 - e. le modalità di calcolo dei sussidi e del loro versamento.
 
@@ -352,7 +354,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato.
 
 <sup>5</sup> Il trasferimento di diritti, obblighi e valori e le iscrizioni nel registro di commercio e in altri registri pubblici in relazione all’istituzione di Innosuisse sono esenti da tasse e imposte.
 
-<sup>6</sup> La legge del 3 ottobre 2003[^12] sulle fusioni non è applicabile all’istituzione di Innosuisse.
+<sup>6</sup> La legge del 3 ottobre 2003[^15] sulle fusioni non è applicabile all’istituzione di Innosuisse.
 
 ###### Art. 28 Trasferimento dei rapporti di lavoro
 
@@ -385,7 +387,7 @@ Nei cinque anni successivi all’acquisizione della personalità giuridica da pa
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^13] 1° gennaio 2018 <br>Art. 1 cpv. 5, 5 a 13, 18, 20 cpv. 3, 22 a 26, 27 cpv. 2 a 6, e 28: 1° gennaio 2017.
+Data dell’entrata in vigore:[^16] 1° gennaio 2018 <br>Art. 1 cpv. 5, 5 a 13, 18, 20 cpv. 3, 22 a 26, 27 cpv. 2 a 6, e 28: 1° gennaio 2017.
 
 Allegato
 
@@ -395,7 +397,7 @@ Allegato
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^14]
+...[^17]
 
 [^1]: RS 101
 [^2]: FF 2015 7833
@@ -407,7 +409,10 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^8]: RS 172.220.1
 [^9]: RS 172.220.1
 [^10]: RS 616.1
-[^11]: RS 420.1
-[^12]: RS 221.301
-[^13]: DCF del 16 nov. 2016
-[^14]: Le mod. possono essere consultate alla RU 2016 4259.
+[^11]: In vigore dal 1° gen. 2022 (RU 2022 221; FF 2021 480).
+[^12]: Introdotta dall’all. della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 15 apr. 2022 (RU 2022 221; FF 2021 480).
+[^13]: In vigore il 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^14]: RS 420.1
+[^15]: RS 221.301
+[^16]: DCF del 16 nov. 2016.
+[^17]: Le mod. possono essere consultate alla RU 2016 4259.

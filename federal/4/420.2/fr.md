@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/712"
 title: "Loi fédérale du 17 juin 2016 sur l'Agence suisse pour l'encouragement de l'innovation (Loi sur Innosuisse, LASEI)"
 short: "LASEI"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/712/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-712-20180101-fr-xml-1.xml"
+version: "2022-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/712/20220415/fr/xml/fedlex-data-admin-ch-eli-cc-2016-712-20220415-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’Agence suisse pour l’encouragement de l’innovation
 
 (Loi sur Innosuisse, LASEI)
 
-du 17 juin 2016 (Etat le 1<sup>er</sup> janvier 2018)
+du 17 juin 2016 (Etat le 15 avril 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -54,7 +54,7 @@ arrête:
 
 <sup>2</sup> Elle accomplit les tâches prévues aux art. 18, al. 1 et 2, et 19 à 24, LERI.
 
-<sup>3</sup> Dans la mesure où le Conseil fédéral, le Département fédéral de l’économie, de la formation et de la recherche (DEFR) ou le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI) l’y habilitent, elle représente la Confédération dans les organisations ou organes internationaux d’encouragement de l’innovation au sens de l’art. 28, al. 2, let. c, LERI et prend des mesures et des décisions dans le cadre de la participation de la Confédération à ces organisations ou organes internationaux.
+<sup>3</sup> Dans la mesure où le Conseil fédéral, le Département fédéral de l’économie, de la formation et de la recherche (DEFR) ou le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI) l’y habilitent, elle représente la Confédération dans les organisations ou organes internationaux d’encouragement de l’innovation au sens de l’art. 28, al. 2, let. c, LERI et prend des mesures et des décisions dans le cadre de la participation de la Confédération à ces organisations ou organes internationaux.
 
 <sup>4</sup> Elle encourage, dans son domaine de compétence, l’information sur les programmes nationaux et internationaux ainsi que sur le dépôt des demandes.
 
@@ -244,7 +244,7 @@ La Confédération octroie chaque année à Innosuisse des indemnités pour fina
 
 <sup>4</sup> Les comptes annuels et le rapport annuel doivent être contrôlés par l’organe de révision.
 
-###### Art. 18 Etablissement des comptes
+###### Art. 18 Établissement des comptes
 
 <sup>1</sup> Les comptes d’Innosuisse sont établis de manière à présenter l’état réel de la fortune, des finances et des revenus.
 
@@ -302,7 +302,9 @@ Le conseil d’administration détermine dans l’ordonnance sur les contributio
 
 - a. les instruments d’encouragement d’Innosuisse;
 - b. les conditions de l’encouragement et du soutien;
-- c. la procédure de sélection des fournisseurs de prestations au sens de l’art. 21, al. 1, LERI[^12];
+- b<sup>bis</sup>.[^12] …
+- b<sup>ter</sup>.[^13] les critères déterminant le montant des prestations propres à fournir par les jeunes entreprises et les petites et moyennes entreprises visées à l’art. 19, al. 3<sup>bis</sup>[^14] et 3<sup>ter</sup>, LERI;
+- c. la procédure de sélection des fournisseurs de prestations au sens de l’art. 21, al. 1, LERI[^15];
 - d. les conditions et les modalités de l’octroi de contributions à des partenaires de recherche étrangers associés à des projets d’innovation transfrontières;
 - e. le calcul des contributions et les modalités de paiement.
 
@@ -352,7 +354,7 @@ La modification d’autres actes est réglée en annexe.
 
 <sup>5</sup> Le transfert des droits, des obligations et des valeurs et les inscriptions au registre foncier, au registre du commerce et dans d’autres registres publics suite à l’institution d’Innosuisse sont exonérés de taxes et d’émoluments.
 
-<sup>6</sup> La loi du 3 octobre 2003 sur la fusion[^13] ne s’applique pas à la création d’Innosuisse.
+<sup>6</sup> La loi du 3 octobre 2003 sur la fusion[^16] ne s’applique pas à la création d’Innosuisse.
 
 ###### Art. 28 Transfert des rapports de travail
 
@@ -385,7 +387,7 @@ Le DEFR peut mettre à jour par voie de décision, sans taxe ni émolument, les 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur[^14]: 1<sup>er</sup> janvier 2018
+Date de l’entrée en vigueur[^17]: 1<sup>er</sup> janvier 2018
 
 Art. 1 al. 5, 5 à 13, 18, 20 al. 3, 22 à 26, 27 al. 2 à 6, et 28: 1<sup>er</sup> janvier 2017
 
@@ -397,7 +399,7 @@ Annexe
 
 Les actes suivants sont modifiés comme suit:
 
-…[^15]
+…[^18]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -410,7 +412,10 @@ Les actes suivants sont modifiés comme suit:
 [^9]: RS 172.220.1
 [^10]: RS 172.220.1
 [^11]: RS 616.1
-[^12]: RS 420.1
-[^13]: RS 221.301
-[^14]: ACF 16 nov. 2016
-[^15]: Les mod. peuvent être consultées au RO 2016 4259.
+[^12]: Entre en vigueur le 1er janvier 2023 (RO 2022 221; FF 2021 480).
+[^13]: Introduite par l’annexe de la LF du 17 déc. 2021 (Adaptations concernant l’encouragement de l’innovation), en vigueur depuis le 15 avr. 2022 (RO 2022 221; FF 2021 480).
+[^14]: En vigueur le 1er janvier 2023.
+[^15]: RS 420.1
+[^16]: RS 221.301
+[^17]: ACF 16 nov. 2016
+[^18]: Les mod. peuvent être consultées au RO 2016 4259.
