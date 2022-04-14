@@ -4,8 +4,8 @@ sr: "420.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/734"
 title: "Ordonnance du 20 septembre 2017 de l'Agence suisse pour l'encouragement de l'innovation relative aux contributions et autres mesures de soutien (Ordonnance sur les contributions d'Innosuisse)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/734/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-734-20180101-fr-xml-1.xml"
+version: "2022-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/734/20220415/fr/xml/fedlex-data-admin-ch-eli-cc-2017-734-20220415-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,13 +15,13 @@ Ordonnance<br>de l’Agence suisse pour l’encouragement de l’innovation rela
 
 (Ordonnance sur les contributions d’Innosuisse)
 
-du 20 septembre 2017 (Etat le 1<sup>er</sup> janvier 2018)
+du 20 septembre 2017 (Etat le 15 avril 2022)
 
 approuvée par le Conseil fédéral le 15 novembre 2017
 
 Le conseil d’administration de l’Agence suisse pour l’encouragement de l’innovation (Innosuisse),
 
-vu les art. 7, al. 1, let. e, et 23 de la loi du 17 juin 2016 sur Innosuisse (LASEI)[^1],<br>vu l’art. 12, al. 3, de la loi fédérale du 14 décembre 2012 sur l’encouragement de la recherche et de l’innovation (LERI)[^2], <br>vu l’art. 38 de l’ordonnance du 29 novembre 2013 sur l’encouragement de la recherche et de l’innovation (O-LERI)[^3],
+vu les art. 7, al. 1, let. e, et 23 de la loi du 17 juin 2016 sur Innosuisse (LASEI)[^1],<br>vu les art. 12, al. 3 et 19, al. 3<sup>ter</sup>, de la loi fédérale du 14 décembre 2012<br>sur l’encouragement de la recherche et de l’innovation (LERI)[^2],<br>vu l’art. 38 de l’ordonnance du 29 novembre 2013 sur l’encouragement<br>de la recherche et de l’innovation (O-LERI)[^3],[^4]
 
 arrête:
 
@@ -118,7 +118,7 @@ Pour la détermination de la contribution d’Innosuisse au projet, les élémen
 
 <sup>1</sup> La contribution aux coûts de recherche indirects est calculée en pourcentage des coûts de personnel selon l’art. 6.
 
-<sup>2</sup> Le pourcentage applicable est fixé pour l’année civile suivante; il est publié sur le site internet d’Innosuisse[^4].
+<sup>2</sup> Le pourcentage applicable est fixé pour l’année civile suivante; il est publié sur le site internet d’Innosuisse[^5].
 
 <sup>3</sup> Le pourcentage applicable est celui valable au moment du dépôt de la demande.
 
@@ -175,6 +175,49 @@ Les critères déterminants pour l’allocation d’une contribution sont:
 <sup>3</sup> Innosuisse peut soutenir des projets réalisés sans partenaire chargé de la mise en valeur pour une durée maximale de 18 mois.
 
 <sup>4</sup> Les dispositions d’exécution relatives aux projets réalisés dans le cadre des mandats du Conseil fédéral pour l’exécution de programmes d’encouragement thématiques peuvent en disposer autrement.
+
+# Section 3a[^6] Contributions à des projets d’innovation de petites et moyennes entreprises (art. 19, al. 3<sup>ter</sup>, LERI)
+
+###### Art. 13a Dépôt de la demande et conditions applicables aux requérants
+
+Peuvent déposer une demande de contribution à un projet d’innovation de petite ou moyenne entreprise en vertu de l’art. 19, al. 3<sup>ter</sup>, LERI les petites et moyennes entreprises qui:
+
+- a. ont leur siège en Suisse;
+- b. ont la capacité financière de verser les prestations propres prévues, et
+- c. visent une commercialisation rapide et efficace des résultats du projet et une croissance correspondante.
+
+###### Art. 13b Nature des projets et critères d’évaluation
+
+<sup>1</sup>
+
+Le projet d’innovation doit répondre aux critères suivants:
+
+- a. son potentiel d’innovation est supérieur à la moyenne;
+- b. le modèle d’affaires y lié a un potentiel de scalabilité;
+- c. le produit ou le service y lié est déjà proche de son entrée sur le marché ou de sa mise en œuvre.
+
+<sup>2</sup> Pour le reste, les demandes sont évaluées conformément à l’art. 4.
+
+###### Art. 13c Calcul et durée maximale des contributions
+
+<sup>1</sup>
+
+La contribution est calculée sur la base des coûts de projet directs budgétés suivants:
+
+- a. frais de personnel en vertu de l’art. 6, al. 1 à 4;
+- b. frais matériels pour la réalisation du projet.
+
+<sup>2</sup> Seuls sont pris en compte les coûts nécessaires à la réalisation appropriée du projet.
+
+<sup>3</sup>
+
+La part des coûts visés à l’al. 1 qui est couverte par la contribution est fixée selon les critères suivants:
+
+- a. les risques de réalisation;
+- b. le potentiel de création de valeur et la grandeur du cercle des utilisateurs susceptibles de bénéficier d’une mise en œuvre réussie;
+- c. la capacité économique de l’entreprise.
+
+<sup>4</sup> Le conseil de l’innovation peut prévoir un montant maximal, un taux maximal et une durée maximale pour les contributions à des projets de petites et moyennes entreprises.
 
 ## Section 4 Bons pour des études préliminaires (chèques d’innovation) (art. 19, al. 4, LERI)
 
@@ -623,7 +666,7 @@ Innosuisse peut prononcer les sanctions suivantes en cas d’infraction à l’i
 
 ###### Art. 56 Abrogation d’un acte
 
-Le règlement des contributions du 13 novembre 2013 de la Commission pour la technologie et l’innovation[^5] est abrogé.
+Le règlement des contributions du 13 novembre 2013 de la Commission pour la technologie et l’innovation[^7] est abrogé.
 
 ###### Art. 57 Entrée en vigueur
 
@@ -632,5 +675,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 [^1]: RS 420.2
 [^2]: RS 420.1
 [^3]: RS 420.11
-[^4]: www.innosuisse.ch
-[^5]: [RO 2013 4627, 2016 4255]
+[^4]: Nouvelle teneur selon le ch. I de l’O d’Innosuisse du 24 janv. 2022, approuvée par le CF le 4 mars 2022, en vigueur depuis le 15 avr. 2022 (RO 2022 222).
+[^5]: www.innosuisse.ch
+[^6]: Introduite par le ch. I de l’O d’Innosuisse du 24 janv. 2022, approuvée par le CF le 4 mars 2022, en vigueur depuis le 15 avr. 2022 (RO 2022 222).
+[^7]: [RO 2013 4627, 2016 4255]
