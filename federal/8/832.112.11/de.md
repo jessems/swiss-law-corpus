@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/618"
 title: "Verordnung des EDI vom 14. Oktober 2019 über die Umsetzung des Risikoausgleichs in der Krankenversicherung (VORA-EDI)"
 short: "VORA-EDI"
 lang: "de"
-version: "2021-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/618/20210515/de/xml/fedlex-data-admin-ch-eli-cc-2019-618-20210515-de-xml-1.xml"
+version: "2022-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/618/20220415/de/xml/fedlex-data-admin-ch-eli-cc-2019-618-20220415-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Umsetzung des Risikoausgleichs<br>in der Kranken
 
 (VORA-EDI)
 
-vom 14. Oktober 2019 (Stand am 15. Mai 2021)
+vom 14. Oktober 2019 (Stand am 15. April 2022)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -75,8 +75,8 @@ Anhang
 
 (Art. 1)
 
-# PCG-Liste[^3]
+# PCG-Liste<sup>[^3]</sup>
 
 [^1]: SR 832.112.1
 [^2]: Fassung gemäss Ziff. I der V des EDI vom 22. Jan. 2021, in Kraft seit 15. März 2021 (AS 2021 62).
-[^3]: Die PCG-Liste wird in der AS nicht veröffentlicht. Sie kann eingesehen werden unter www.bag.admin.ch > Versicherungen > Krankenversicherung > Versicherer und Aufsicht > Risikoausgleich. Es gilt die Fassung vom 15. April 2021.
+[^3]: Die PCG-Liste wird in der AS nicht veröffentlicht. Sie kann eingesehen werden unter www.bag.admin.ch > Versicherungen > Krankenversicherung > Versicherer und Aufsicht > Risikoausgleich. Es gilt die Fassung vom 25. Februar 2022.

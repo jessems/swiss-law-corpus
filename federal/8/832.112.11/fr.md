@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/618"
 title: "Ordonnance du DFI du 14 octobre 2019 sur la mise en œuvre de la compensation des risques dans l'assurance-maladie (OCoR-DFI)"
 short: "OCoR-DFI"
 lang: "fr"
-version: "2021-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/618/20210515/fr/xml/fedlex-data-admin-ch-eli-cc-2019-618-20210515-fr-xml-1.xml"
+version: "2022-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/618/20220415/fr/xml/fedlex-data-admin-ch-eli-cc-2019-618-20220415-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur la mise en œuvre de la compensation des risques <br>da
 
 (OCoR-DFI)
 
-du 14 octobre 2019 (Etat le 15 mai 2021)
+du 14 octobre 2019 (Etat le 15 avril 2022)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -75,8 +75,8 @@ Annexe
 
 (art. 1)
 
-# Liste des PCG[^3]
+# Liste des PCG<sup>[^3]</sup>
 
 [^1]: RS 832.112.1
 [^2]: Nouvelle teneur selon le ch. I de l’O du DFI du 22 janv. 2021, en vigueur depuis le 15 mars 2021 (RO 2021 62).
-[^3]: La liste des PCG n’est pas publiée au RO. Elle peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie > Assureurs et surveillance > Compensation des risques. La version en vigueur est celle du 15 avril 2021.
+[^3]: La liste des PCG n’est pas publiée au RO. Elle peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie > Assureurs et surveillance > Compensation des risques. La version applicable est celle du 25 février 2022.
