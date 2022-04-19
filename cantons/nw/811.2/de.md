@@ -1,51 +1,57 @@
 ---
 jurisdiction: "NW"
 number: "811.2"
-title: "Landratsbeschluss über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen"
+title: "Gesetz zur Finanzierung von Härtefallmassnahmen für Unternehmen"
 lang: "de"
-version: "2021-02-23"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/811.2/versions/537/show_as_json"
+version: "2022-04-20"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/811.2/versions/1022/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33151"
 format: "lexwork"
 ---
 
 811.2
 
-Landratsbeschluss<br>über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen
+Gesetz<br>zur Finanzierung von Härtefallmassnahmen für Unternehmen
 
-vom 16.12.2020 (Stand 23.02.2021)
+(Kantonales Covid-19-Härtefallgesetz)
+
+vom 09.02.2022 (Stand 20.04.2022)
 
 Der Landrat von Nidwalden,
 
-gestützt auf Art. 61 Ziff. 4 der Kantonsverfassung, in Ausführung von Art. 12 des Bundesgesetzes vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)[^1] und von Art. 9 Ziff. 1 des Gesetzes vom 21. Oktober 2009 über den Finanzhaushalt des Kantons (Finanzhaushaltsgesetz, kFHG)[^2],
+gestützt auf Art. 60 Abs. 1 der Kantonsverfassung, in Ausführung von Art. 12 des Bundesgesetzes vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)[^1],
 
 beschliesst:
 
-###### Ziff. 1
+###### Art. 1 Zweck, Gegenstand
 
-<sup>1</sup> Zur Finanzierung von Härtefallmassnahmen für Unternehmen gemäss Art. 12 des Covid-19-Gesetzes[^3] wird für das Jahr 2021 ein Rahmenkredit von insgesamt 5.0 Mio. Franken (Nettobetrag) bewilligt.
+<sup>1</sup> Dieses Gesetz soll das Überleben der Unternehmen sichern, die von den Massnahmen des Bundes und des Kantons zur Bekämpfung der Verbreitung von Covid-19 betroffen sind.
 
-###### Ziff. 2
+<sup>2</sup> Es regelt die Finanzierung von Härtefallmassnahmen für Unternehmen gemäss Art. 12 des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)[^2].
 
-<sup>1</sup> Der Kanton leistet Härtefallmassnahmen in Form von nicht rückzahlbaren Beiträgen (à-fonds-perdu) und Bürgschaften.
+###### Art. 2 Leistungen des Kantons
 
-###### Ziff. 3
+<sup>1</sup> Der Kanton leistet Härtefallmassnahmen, sofern sich der Bund zu mindestens 50 Prozent daran beteiligt und genügend finanzielle Mittel gemäss Art. 4 zur Verfügung stehen.
 
-<sup>1</sup> Die kantonalen Mittel für nicht rückzahlbare Beiträge sind auf 1.47 Million Franken beschränkt.
+<sup>2</sup> Der kantonale Anteil an den Härtefallmassnahmen entspricht dem Mindestanteil gemäss Bundesrecht.
 
-###### Ziff. 4
+<sup>3</sup> Der Regierungsrat regelt in einer Verordnung insbesondere die Form der Härtefallmassnahmen und allfällige Rückzahlungsverpflichtungen.
 
-<sup>1</sup> Der Kanton gewährt Bürgschaften, soweit nach Auszahlung der nicht rückzahlbaren Beiträge noch kantonale Mittel des Rahmenkredits vorhanden sind.
+###### Art. 3 Voraussetzungen für Härtefallmassnahmen
 
-<sup>2</sup> Er trägt die Bürgschaften alleine, sofern die bundesrechtlichen Mittel für die Beteiligung an Härtefallmassnahmen ausgeschöpft sind.
+<sup>1</sup> Der Regierungsrat ist ermächtigt, in einer Verordnung:
 
-###### Ziff. 5
+- 1. die bundesrechtlichen Voraussetzungen für Härtefallmassnahmen zu verschärfen oder zu präzisieren;
+- 2. zusätzliche kantonale Voraussetzungen zu regeln;
+- 3. die Berechnung des Anspruchs auf Härtefallmassnahmen festzulegen oder die Instanz, welche über die Gesuche entscheidet, mit der Festlegung zu beauftragen.
 
-<sup>1</sup> Der Regierungsrat ist ermächtigt, die bundesrechtlichen Mindestvoraussetzungen für die Anspruchsberechtigung auf Härtefallmassnahmen in einer Verordnung zu verschärfen.
+###### Art. 4 Bereitstellung der finanziellen Mittel
 
-<sup>2</sup> Er erlässt die erforderlichen Bestimmungen zum Vollzug dieses Beschlusses in einer Verordnung, insbesondere die konkrete Ausgestaltung der Härtefallmassnahmen, die Priorisierung der Gesuche sowie das Verfahren.
+<sup>1</sup> Der Landrat beschliesst über die Kredite, die für die Härtefallmassnahmen nach diesem Gesetz zur Verfügung gestellt werden. Er ist nicht an die verfassungsmässigen Finanzkompetenzen gebunden.
 
-###### Ziff. 6
+<sup>2</sup> Der Regierungsrat regelt in einer Verordnung, wie die zur Verfügung gestellten finanziellen Mittel priorisiert werden. Er kann insbesondere Höchstbeträge für die einzelnen Unternehmen, Fristen zur Einreichung von Gesuchen und Auszahlungsphasen vorsehen.
+
+###### Art. 5 Rechtsmittel
 
 <sup>1</sup> Gegen Entscheide über Gesuche auf Härtefallmassnahmen kann binnen 10 Tagen Einsprache erhoben werden.
 
@@ -53,43 +59,52 @@ beschliesst:
 
 <sup>3</sup> Einsprachen und Beschwerden haben keine aufschiebende Wirkung.
 
-###### Ziff. 7
+###### Art. 6 Vollzug
 
-<sup>1</sup> Der gesamte Nettobetrag des Kantons gemäss Ziffer 3 wird in der Bilanz des Jahres 2020 als Rückstellung bilanziert.
+<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Bestimmungen zum Vollzug dieses Gesetzes in einer Verordnung, insbesondere die konkrete Ausgestaltung der Härtefallmassnahmen, die Priorisierung der Gesuche sowie das Verfahren.
 
-###### Ziff. 8
+###### Art. 7 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Der Rahmenkredit ist bis am 31. Dezember 2021 befristet.
+<sup>1</sup> Der Landratsbeschluss vom 16. Dezember 2020 über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen[^3] wird aufgehoben.
 
-###### Ziff. 9
+###### Art. 8 Härtefallmassnahmen für die Jahre 2020 und 2021
 
-<sup>1</sup> Dieser Beschluss unterliegt dem fakultativen Referendum.
+<sup>1</sup> Die Härtefallmassnahmen für die Jahre 2020 und 2021 richten sich nach dem Landratsbeschluss vom 16. Dezember 2020 über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen[^4] und der Notverordnung vom 1. April 2021 zur Zusatzfinanzierung von Härtefallmassnahmen für Unternehmen (Covid-19-Zusatzfinanzierungsverordnung)[^5].
 
-<sup>2</sup> Der Regierungsrat reicht diesen Beschluss und die kantonale Verordnung vor der Gewährung von Härtefallmassnahmen dem Staatssekretariat für Wirtschaft (SECO) zur Prüfung ein.
+<sup>2</sup> Es werden nur Härtefallmassnahmen gewährt, wenn die Gesuche bis am 31. Dezember 2021 eingereicht wurden
 
-###### Ziff. 10
+###### Art. 9 Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt gemäss Art. 24 Abs. 1 des Gesetzes über die politischen Rechte im Kanton (Wahl- und Abstimmungsgesetz, WAG)[^4] in Kraft.
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Regierungsrat ist ermächtigt, das Anmelde- und Prüfverfahren für nicht rückzahlbare Beiträge und Bürgschaften vor Inkrafttreten dieses Beschlusses zu eröffnen.
+<sup>2</sup> Es tritt gemäss Art. 24 des Gesetzes über die politischen Rechte im Kanton (Wahl- und Abstimmungsgesetz, WAG)[^6] in Kraft[^7].
 
-<sup>3</sup> Dieser Beschluss ist am 1. Januar 2021 in der Nidwaldner Gesetzessammlung zu veröffentlichen.
+<sup>3</sup> Der Regierungsrat ist ermächtigt, das Anmelde- und Prüfverfahren für Härtefallmassnahmen vor Inkrafttreten dieses Gesetzes zu eröffnen.
 
-A 2020, 2506; A 2021, 489
+###### Art. 10 Befristung
+
+<sup>1</sup> Dieses Gesetz ist bis am 31. Dezember 2022 befristet.
+
+<sup>2</sup> Der Regierungsrat ist ermächtigt, die Befristung um höchstens ein Jahr zu verlängern.
+
+2022-017
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 16.12.2020 | 23.02.2021 | Erlass | Erstfassung | A 2020, 2506; A 2021, 489 |
+| 09.02.2022 | 20.04.2022 | Erlass | Erstfassung | 2022-017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 16.12.2020 | 23.02.2021 | Erstfassung | A 2020, 2506; A 2021, 489 |
+| Erlass | 09.02.2022 | 20.04.2022 | Erstfassung | 2022-017 |
 
 [^1]: SR 818.102
-[^2]: NG 511.1
-[^3]: SR 818.102
-[^4]: NG 132.2
+[^2]: SR 818.102
+[^3]: A 2020, 2506; A 2021, 489
+[^4]: A 2020, 2506; A 2021, 489
+[^5]: A 2021, 613
+[^6]: NG 132.2
+[^7]: Inkrafttreten mit RRB vom 3. Mai 2022 am 20. April 2022
