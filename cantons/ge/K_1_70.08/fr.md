@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "K 1 70.08"
 title: "Règlement sur la protection de l'air"
 lang: "fr"
-version: "2021-03-20"
-source: "https://www.lexfind.ch/tolv/201698/fr"
+version: "2022-04-20"
+source: "https://www.lexfind.ch/tolv/218787/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31202"
 format: "pdf"
 ---
 
 rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
 
-Texte en vigueur
-Dernières modifications au 20 mars 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 20 avril 2022
 
 Règlement sur la protection de
 l'air
@@ -72,18 +73,18 @@ les valeurs limites d'immission sont dépassées ou qu'il est prévu qu'elles le
 publiques qui ont un impact important sur la qualité de l'air, soit principalement celles relatives à l'aménagement
 du territoire, à la mobilité et à l'énergie.
 4 Elle participe à l'atteinte des objectifs de protection de la santé, du climat et du développement durable.
+Source SILGENEVE PUBLIC, 1
+
+rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
 Art. 3
 Moyens
 Les outils à disposition pour mettre en œuvre la politique de protection de l'air sont principalement :
-silgeneve, 1
-
-rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
 a) l'élaboration de préavis, notamment dans le cadre d'études de l'impact sur l'environnement, d'études
 environnementales stratégiques, d'autorisations de construire, d'autorisations d'exploiter et d'autorisations
 énergétiques;(5)
-b) la prise de décisions administratives en matière de limitation des émissions des installations stationnaires;(5)
+b) la prise de décisions administratives en matière de limitation des émissions des installations stationnaires; (5)
 c) l'ensemble des mesures et des démarches préventives mises en œuvre dans le cadre de différentes
-politiques sectorielles pour limiter les émissions de polluants de l'air;(5)
+politiques sectorielles pour limiter les émissions de polluants de l'air; (5)
 d) le contrôle préventif du respect des valeurs limites des émissions fixées dans l'ordonnance fédérale, en
 particulier le contrôle des émissions des installations stationnaires; (5)
 e) les mesures d'assainissement de l'air, visant la réduction des immissions excessives et décidées dans le
@@ -128,7 +129,7 @@ protection de l'air.
 Art. 6
 Comité de pilotage de la politique de protection de l'air
 1 Le comité de pilotage de la politique de protection de l'air (ci-après : comité de pilotage) est composé des
-directeurs généraux ou directrices générales de l’office cantonal de l'environnement(10), de l’office cantonal de
+directeurs généraux ou directrices générales de l’office cantonal de l'environnement (10), de l’office cantonal de
 l'énergie, de l’office cantonal des transports (10), de l'office de l'urbanisme, de la direction générale de la santé et
 de la direction générale du développement économique, de la recherche et de l’innovation (10). Il est présidé par
 le directeur général de l’office cantonal de l'environnement (10). Le service de l’air, du bruit et des rayonnements
@@ -138,13 +139,14 @@ avec le soutien du service de l’air, du bruit et des rayonnements non ionisant
 pilotage sollicite les préavis nécessaires des départements et des services de l'administration cantonale, des
 établissements de droit public chargés par la suite d'exécuter les mesures ainsi que des communes ou des
 associations concernées.
-3 Il peut créer des groupes de travail ou s'adjoindre, en fonction de ses besoins, des experts externes ou des
-représentants des offices, services et communes concernés.
-silgeneve, 2
+
+Source SILGENEVE PUBLIC, 2
 
 rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
-4 Il coordonne les mesures préventives prises dans le cadre des politiques sectorielles qui ont un impact sur la
+3 Il peut créer des groupes de travail ou s'adjoindre, en fonction de ses besoins, des experts externes ou des
 
+représentants des offices, services et communes concernés.
+4 Il coordonne les mesures préventives prises dans le cadre des politiques sectorielles qui ont un impact sur la
 qualité de l'air. Pour ce faire, il est consulté notamment dans le cadre de l'élaboration du plan directeur cantonal
 de l'aménagement du territoire et des plans directeurs de la mobilité ainsi que dans le cadre de la conception
 cantonale de l'énergie et de son plan directeur.
@@ -163,7 +165,7 @@ ionisants
 (3)
 
 Art. 7
-Missions du service de l’air, du bruit et des rayonnements non ionisants(3)
+Missions du service de l’air, du bruit et des rayonnements non ionisants (3)
 1 Le service de l’air, du bruit et des rayonnements non ionisants (3) du département chargé de l'environnement
 est le service spécialisé en matière de protection de l'air, les compétences en la matière attribuées à d'autres
 services étant réservées.
@@ -212,28 +214,27 @@ des émissions dues au trafic que la technique et l'exploitation permettent et q
 supportables.
 
 Section 2
-Art. 10
 
 Installations stationnaires
-
-Limitation préventive des émissions (autorisation)
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
-1 Conformément à l’article 13F du règlement d’application de la loi sur l’énergie, du 31 août 1988, la mise en
 
+Art. 10
+Limitation préventive des émissions (autorisation)
+1 Conformément à l’article 13F du règlement d’application de la loi sur l’énergie, du 31 août 1988, la mise en
 place, le renouvellement ou la transformation d’installations productrices d’électricité alimentées en
 combustibles sont soumis à autorisation délivrée par l’office cantonal de l’énergie, sur préavis du service de
 l’air, du bruit et des rayonnements non ionisants :(4)
 a) dès une puissance électrique de 300 kW;
 b) dès une puissance électrique de 30 kW pour les combustibles d'origine renouvelable visés par le plan de
 mesures OPair.
-2 Conformément à l’article 13J du règlement d’application de la loi sur l’énergie, du 31 août 1988, la mise en
+2 Conformément à l’article 13O du règlement d’application de la loi sur l’énergie, du 31 août 1988, la mise en
 place, le renouvellement ou la transformation d’installations stationnaires productrices de chaleur alimentées
 en combustibles d’origine renouvelable sont soumis à autorisation délivrée par l’office cantonal de l’énergie, sur
-préavis du service de l’air, du bruit et des rayonnements non ionisants :(4)
+préavis du service de l’air, du bruit et des rayonnements non ionisants :
 a) dès une puissance thermique de 1 MW;
-b) dès une puissance thermique de 70 kW pour les combustibles visés par le plan de mesures OPair.
+b) dès une puissance thermique de 70 kW pour les combustibles visés par le plan de mesures OPair.(14)
 3 Pour formuler son préavis dans le cadre des alinéas 1, lettre b, et 2, lettre b, le service de l’air, du bruit et des
 rayonnements non ionisants(3) tient compte notamment de la qualité de l'air du lieu de situation de l'installation,
 de sa puissance, de son niveau d'évolution technologique et des sources d'énergie alternatives moins
@@ -254,25 +255,56 @@ b) le lieu du rejet, la hauteur à partir du sol à laquelle il apparaît et ses
 c) toute autre caractéristique du rejet, nécessaire pour évaluer les émissions.
 2 La déclaration des émissions peut être établie sur la base de mesures ou du bilan quantitatif des substances
 utilisées.
+Art. 11A(13) Auto-évaluation des installations d'entreprise
+1 Quiconque détient ou exploite une entreprise est tenu, en cas de projet de construction d'une installation
+soumise à autorisation de construire au sens de la loi sur les constructions et les installations diverses, du 14
+avril 1988, de remplir un formulaire d'auto-évaluation lui permettant d'établir si son projet a des répercussions
+sur la qualité de l'air.
+2 La liste des secteurs d'activités et des installations concernés par des répercussions potentielles sur la qualité
+de l'air est établie par le service de l'air, du bruit et des rayonnements non ionisants.
+3 Le formulaire d'auto-évaluation est joint par la personne requérante à sa demande d'autorisation de construire
+définitive ou accélérée. Le formulaire d'auto-évaluation n'est pas requis dans le cadre d'une demande
+d'autorisation de construire préalable.
+4 Le département chargé des constructions requiert un préavis du service de l'air, du bruit et des rayonnements
+non ionisants au sens de l'article 3, alinéa 3, de la loi sur les constructions et les installations diverses, du 14
+avril 1988, avant de statuer sur la demande d'autorisation de construire.
 Art. 12
-Mesures et contrôle des émissions
+Mesures et contrôle des émissions – Dispositions communes(13)
 1 L'autorité compétente s'assure que la limitation des émissions fixée par l'ordonnance fédérale soit respectée.
 Elle procède elle-même à des mesures ou à des contrôles des émissions ou les fait exécuter par des tiers
-agréés. L'autorité compétente peut demander un préavis au service de l’air, du bruit et des rayonnements non
-ionisants(3).
+agréés.(13)
 2 La première mesure ou le premier contrôle devra être effectué si possible dans les 3 mois, au plus tard
 toutefois dans les 12 mois, qui suivent la mise en service de l'installation nouvelle ou assainie.
-3 En règle générale, pour les installations de combustion au sens du chiffre 1 de l'annexe 3 de l'ordonnance
-fédérale, la mesure ou le contrôle est renouvelé au moins tous les 2 ans, pour les autres installations tous les
-3 ans. Les dispositions divergentes des annexes 2 et 3 de l'ordonnance fédérale sont réservées.
+3 La mesure ou le contrôle des installations stationnaires sont renouvelés comme suit :
+a) tous les 4 ans pour les installations stationnaires de combustion, au sens du chiffre 1 de l'annexe 3 de
+l'ordonnance fédérale, alimentées au gaz d'une puissance inférieure ou égale à 1 MW et dont la date de
+construction est postérieure à 1999;
+Source SILGENEVE PUBLIC, 4
+
+rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
+b) tous les 2 ans pour les autres installations stationnaires de combustion au sens du chiffre 1 de l'annexe 3
+de l'ordonnance fédérale;
+c) tous les 3 ans pour les autres installations stationnaires.(13)
 4 Pour les installations dont les émissions peuvent être importantes, l'autorité compétente ordonne que ces
 émissions, ou un autre paramètre d'exploitation permettant de contrôler les émissions, soient mesurées et
 enregistrées en permanence.
 5 L'exécution des mesures se fait en conformité avec l'article 14 de l'ordonnance fédérale (exécution des
 mesures). En particulier, le détenteur de l'installation soumise au contrôle aménage et rend accessibles les
 emplacements pour les mesures, conformément aux instructions de l'autorité compétente.
-6 Les entreprises chargées de mesurer les émissions doivent être préalablement agréées par l'autorité
-compétente.
+6 Les entreprises chargées du réglage et de la mesure des émissions après réglage doivent être préalablement
+agréées par le service de l'air, du bruit et des rayonnements non ionisants. (13)
+Art. 12A(13) Mesures et contrôle des émissions – Installations de combustion alimentées au bois
+1 La mesure de la concentration des particules solides des installations stationnaires de combustion alimentées
+au bois d'une puissance inférieure ou égale à 70 kW est renouvelée lors du contrôle au sens de l'article 12,
+alinéa 3, lettre b, du présent règlement.
+2 Dans le cas où une installation nouvelle ou assainie alimentée au bois d’une puissance supérieure à 70 kW
+est susceptible d'entraîner des immissions locales excessives, le service de l'air, du bruit et des rayonnements
+non ionisants peut imposer des valeurs limites d'émission plus restrictives que celles prévues par l'annexe 3 de
+l'ordonnance fédérale.
+3 Quiconque détient une installation de combustion, alimentée au bois d'une puissance supérieure à 70 kW,
+doit faire effectuer un service de maintenance par une entreprise spécialisée au moins tous les 12 mois.
+4 Le rapport de maintenance visé à l'alinéa 3 doit être conservé au moins une année et être présenté sur
+demande au service de l'air, du bruit et des rayonnements non ionisants.
 Art. 13
 Assainissement
 1 L'autorité compétente ordonne que les installations stationnaires existantes qui ne correspondent pas aux
@@ -280,33 +312,44 @@ exigences de l'ordonnance fédérale soient assainies.
 2 Pour le surplus, les articles 8 à 10 de l'ordonnance fédérale sont directement applicables. En particulier,
 l'autorité compétente peut au besoin imposer une réduction de l'activité ou l'arrêt de l'installation pour la durée
 de l'assainissement.
-silgeneve, 4
-
-rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
 3 Les installations stationnaires destinées au chauffage sises dans la zone où les valeurs limites d'immission
-
 fixées à l'annexe 7 de l'ordonnance fédérale sont dépassées pour le dioxyde d'azote et les particules fines sont
 assainies dans un délai de 3 ans.
 
-Section 3
+Section 3(13)
 
-Autorités compétentes
+Compétences
 
-Art. 14(8) Installations stationnaires destinées au chauffage
-1 Les installateurs ont l'obligation d'annoncer toute nouvelle installation destinée au chauffage au service de
-l’air, du bruit et des rayonnements non ionisants.
-2 Le contrôle de la limitation préventive des émissions des installations stationnaires existantes ou nouvelles
-destinées au chauffage des locaux d'une puissance calorifique :
-a) inférieure ou égale à 1 MW est du ressort des maîtres ramoneurs officiels, conformément aux articles 30
-et suivants du règlement d'application de la loi sur le ramonage et les contrôles spécifiques des émanations
-de fumée, du 24 mars 1982;
-b) supérieure à 1 MW est du ressort du service de l’air, du bruit et des rayonnements non ionisants.
-3 L'assainissement des installations stationnaires existantes ou nouvelles destinées au chauffage des locaux
-est du ressort du service de l’air, du bruit et des rayonnements non ionisants.
-Art. 15(5) Installations stationnaires des entreprises
+Art. 14(13) Installations stationnaires de combustion
+1 Les installations stationnaires de combustion sont celles définies au chiffre 1 de l’annexe 3 de l’ordonnance
+fédérale.
+2 Toute entreprise qui installe une nouvelle installation stationnaire de combustion doit annoncer celle-ci au
+service de l'air, du bruit et des rayonnements non ionisants.
+3 Le service de l'air, du bruit et des rayonnements non ionisants contrôle la limitation préventive des installations
+stationnaires de combustion :
+a) alimentées à l’huile extra-légère et au gaz d'une puissance supérieure à 1 MW;
+b) alimentées au bois, au sens du chiffre 31 de l'annexe 5 de l'ordonnance fédérale, d'une puissance
+supérieure à 70 kW;
+c) alimentées avec d'autres combustibles.
+4 Conformément aux articles 30 et suivants du règlement d'application de la loi sur le ramonage et les contrôles
+spécifiques des émanations de fumée, du 24 mars 1982, toute ou tout maître ramoneur officiel ou toute ouvrière
+ou tout ouvrier ramoneur contrôle la limitation préventive des installations stationnaires de combustion :
+a) alimentées à l'huile extra-légère et au gaz d'une puissance inférieure ou égale à 1 MW;
+b) alimentées au bois, au sens du chiffre 31 de l'annexe 5 de l'ordonnance fédérale, d'une puissance
+inférieure ou égale à 70 kW.
+5 L'assainissement des installations stationnaires de combustion est du ressort du service de l'air, du bruit et
+des rayonnements non ionisants.
+Art. 15(5)
+
+Autres installations stationnaires(13)
+
+Source SILGENEVE PUBLIC, 5
+
+rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
 1 Le service de l'air, du bruit et des rayonnements non ionisants est compétent pour l'exécution de l'ordonnance
-fédérale en ce qui concerne les installations stationnaires des entreprises, comprenant les installations de
-chauffage et les installations de production de chaleur industrielle, nouvelles et existantes.
+
+fédérale en ce qui concerne les autres installations stationnaires nouvelles et existantes qui ne relèvent pas de
+l'article 14 du présent règlement.(13)
 Formulaire d'auto-évaluation
 2 Quiconque détient ou exploite une entreprise est tenu, en cas de projet de construction d'une installation
 soumis à autorisation de construire au sens de la loi sur les constructions et les installations diverses, du 14
@@ -346,17 +389,12 @@ c) de statuer sur l'établissement des bilans de composés organiques volatils (
 d) de statuer sur les procédures d'engagement formel (art. 21 OCOV).
 
 Chapitre VI
-Art. 18
 
 Immissions
 
+Art. 18
 Détermination et appréciation des immissions
-silgeneve, 5
-
-rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
-1 Le
-
-service de l’air, du bruit et des rayonnements non ionisants (3) détermine notamment l'intensité des
+1 Le service de l’air, du bruit et des rayonnements non ionisants (3) détermine notamment l'intensité des
 immissions. Pour ce faire, il effectue les relevés, les mesures et les calculs de dispersion nécessaires et
 apprécie si les immissions mesurées sont excessives en regard des valeurs limites fixées par l'article 2, alinéa
 5, et l'annexe 7 de l'ordonnance fédérale.
@@ -376,7 +414,11 @@ Art. 20
 Surveillance de certaines installations
 1 Le service de l'air, du bruit et des rayonnements non ionisants peut exiger du détenteur de l'installation dont
 les émissions sont importantes qu'il surveille à l'aide de mesures les immissions dans le territoire touché. (5)
+Source SILGENEVE PUBLIC, 6
+
+rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
 2 Le service de l’air, du bruit et des rayonnements non ionisants (3) peut être mandaté moyennant rémunération
+
 pour effectuer la surveillance des immissions des installations visées par l'alinéa 1 lorsque l'autorité compétente
 n'est pas le canton.
 Art. 21
@@ -421,11 +463,7 @@ Les travaux qui ne sont pas exécutés conformément aux mesures prescrites et d
 Art. 25(11) Sanctions
 1 Les autorités compétentes dénoncent les infractions qu'elles constatent et infligent les amendes qui relèvent
 de leur compétence.
-silgeneve, 6
-
-rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
 2 Les services du département chargé de l'environnement appliquent les articles 18 et 19 de la loi d’application
-
 de la loi fédérale sur la protection de l’environnement, du 2 octobre 1997.
 
 Section 2
@@ -443,7 +481,11 @@ bordereau par les départements respectifs des autorités compétentes.
 3 La créance des départements est productive d'intérêts au taux de 5% l'an à partir de la notification du
 bordereau.
 Art. 28(11) Poursuites
+Source SILGENEVE PUBLIC, 7
+
+rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
 1 Conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985,
+
 les décisions définitives infligeant une amende, ainsi que les bordereaux définitifs relatifs aux frais des travaux
 d'office, aux émoluments administratifs, sont assimilés à des jugements exécutoires au sens de l'article 80 de
 la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
@@ -491,6 +533,23 @@ rayonnements non ionisants » : 1/b, 6/1,
 14/5, 15/1, 15/2, 15/3, 16, 17/3, 18/1,
 20/1, 20/2, 22/2, 23/3
 4. n.t. : 6/1, 8, 10/1 phr. 1, 10/2 phr. 1
+5. n. : (d. : 4°cons. >> 5°cons.) 4°cons.,
+(d. : 3/b-e >> 3/c-f) 3/b, 7/2i, 7/2j, 7/2k;
+n.t. : 3/a, 6/1, 7/2a, 7/2b, 15, 17/1, 17/2
+phr. 1, 20/1;
+a. : 17/3
+6. n.t. : 8
+7. n.t. : rectification selon 7C/1, B 2 05 (6/1)
+8. n.t. : 14
+9. n.t. : 8
+10. n.t. : rectification selon 7C/1, B 2 05 (6/1)
+11. a. : chap. VII (d. : chap. VIII-IX >>
+chap. VII-VIII), 22, 23 (d. : 24-33 >>
+22-31)
+12. n.t. : 8
+13. n. : 11A, 12A;
+n.t. : 12 (note), 12/1, 12/3, 12/6, section 3
+du chap. V, 14, 15 (note), 15/1
 
 Date
 d'adoption
@@ -511,28 +570,9 @@ vigueur
 14.11.2012
 
 19.12.2012
-
-01.01.2013
-silgeneve, 7
-
-rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
-5. n. : (d. : 4°cons. >> 5°cons.) 4°cons.,
-(d. : 3/b-e >> 3/c-f) 3/b, 7/2i, 7/2j, 7/2k;
-n.t. : 3/a, 6/1, 7/2a, 7/2b, 15, 17/1, 17/2
-phr. 1, 20/1;
-a. : 17/3
-6. n.t. : 8
-7. n.t. : rectification selon 7C/1, B 2 05 (6/1)
-8. n.t. : 14
-9. n.t. : 8
-10. n.t. : rectification selon 7C/1, B 2 05 (6/1)
-11. a. : chap. VII (d. : chap. VIII-IX >>
-chap. VII-VIII), 22, 23 (d. : 24-33 >>
-22-31)
-12. n.t. : 8
-
 04.12.2013
 
+01.01.2013
 01.06.2014
 
 16.04.2014
@@ -550,7 +590,18 @@ chap. VII-VIII), 22, 23 (d. : 24-33 >>
 15.01.2020
 
 17.03.2021
+12.01.2022
 
 20.03.2021
+19.01.2022
 
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
+
+rsGE K 1 70.08: Règlement sur la protection de l'air (RPAir)
+14. n.t. : 10/2
+
+13.04.2022
+
+20.04.2022
+
+Source SILGENEVE PUBLIC, 9
