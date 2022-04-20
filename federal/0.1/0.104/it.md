@@ -4,28 +4,22 @@ sr: "0.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164"
 title: "Convenzione internazionale del 21 dicembre 1965 sull'eliminazione di ogni forma di discriminazione razziale"
 lang: "it"
-version: "2019-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20191104/it/xml/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20191104-it-xml-1.xml"
+version: "2022-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20220421/it/xml/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20220421-it-xml-11.xml"
 format: "akn"
 ---
 
 0.104
 
-RU **1995** 1164; FF **1992** III 217
+<sup></sup>RU **1995** 1164; FF **1992** III 217
 
 Traduzione
 
 Convenzione internazionale <br>sull’eliminazione di ogni forma di discriminazione <br>razziale
 
-Conclusa a New York il 21 dicembre 1965
+Conclusa a New York il 21 dicembre 1965<br>Approvata dall’Assemblea federale il 9 marzo 1993[^1]<br>Istrumento di adesione depositato dalla Svizzera il 29 novembre 1994<br>Entrata in vigore per la Svizzera il 29 dicembre 1994
 
-Approvata dall’Assemblea federale il 9 marzo 1993[^1]
-
-Istrumento di adesione depositato dalla Svizzera il 29 novembre 1994
-
-Entrata in vigore per la Svizzera il 29 dicembre 1994
-
-(Stato 4 novembre 2019)
+(Stato 21 aprile 2022)
 
 Gli Stati Parti della presente Convenzione,
 
@@ -53,7 +47,7 @@ Ricordando la Convenzione sulla discriminazione in materia di impiego e di profe
 
 Desiderosi di dare esecuzione ai principi enunciati nella Dichiarazione delle Nazioni Unite e relativi all’eliminazione di ogni forma di discriminazione razziale nonché di assicurare il più rapidamente possibile l’adozione di misure pratiche a tale scopo,
 
-Hanno convenuto quanto segue:
+hanno convenuto quanto segue:
 
 # Parte prima
 
@@ -74,7 +68,7 @@ Hanno convenuto quanto segue:
 Gli Stati contraenti condannano la discriminazione razziale e si impegnano a continuare, con tutti i mezzi adeguati e senza indugio, una politica tendente ad eliminare ogni forma di discriminazione razziale ed a favorire l’intesa tra tutte le razze, e, a tale scopo:
 
 - a) ogni Stato contraente si impegna a non porre in opera atti o pratiche di discriminazione razziale verso individui, gruppi di individui od istituzioni ed a fare in modo che tutte le pubbliche attività e le pubbliche istituzioni, nazionali e locali, si uniformino a tale obbligo;
-- h) ogni Stato contraente si impegna a non incoraggiare, difendere ed appoggiare la discriminazione razziale praticata da qualsiasi individuo od organizzazione;
+- b) ogni Stato contraente si impegna a non incoraggiare, difendere ed appoggiare la discriminazione razziale praticata da qualsiasi individuo od organizzazione;
 - c) ogni Stato contraente deve adottare delle efficaci misure per rivedere le politiche governative nazionali e locali e per modificare, abrogare o annullare ogni legge ed ogni disposizione regolamentare che abbia il risultato di creare la discriminazione o perpetuarla ove esista;
 - d) ogni Stato contraente deve, se le circostanze lo richiedono, vietare e por fine con tutti i mezzi più opportuni, provvedimenti legislativi compresi, alla discriminazione razziale praticata da singoli individui, gruppi od organizzazioni;
 - e) ogni Stato contraente s’impegna, ove occorra, a favorire le organizzazioni ed i movimenti integrazionisti multirazziali e gli altri mezzi ad eliminare le barriere che esistono tra le razze, nonché a scoraggiare quanto tende a rafforzare la separazione razziale.
@@ -305,9 +299,9 @@ Fatto a New York, il ventun dicembre millenovecentosessantacinque.
 
 (Seguono le firme)
 
-Campo di applicazione il 4 novembre 2019
+Campo d’applicazione il 21 aprile 2022
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan<sup>*</sup> | 6 luglio | 1983 A | 5 agosto | 1983 |
 | Albania | 11 maggio | 1994 A | 10 giugno | 1994 |
@@ -356,7 +350,7 @@ Campo di applicazione il 4 novembre 2019
 | Côte d’Ivoire | 4 gennaio | 1973 A | 3 febbraio | 1973 |
 | Croazia | 12 ottobre | 1992 S | 8 ottobre | 1991 |
 | Cuba<sup>*</sup> | 15 febbraio | 1972 | 16 marzo | 1972 |
-| Danimarca<sup>* **</sup> | 9 dicembre | 1971 | 8 gennaio | 1972 |
+| Danimarca<sup>**</sup> | 9 dicembre | 1971 | 8 gennaio | 1972 |
 | Dominica | 13 maggio | 2019 A | 12 giugno | 2019 |
 | Dominicana, Repubblica | 25 maggio | 1983 A | 24 giugno | 1983 |
 | Ecuador | 22 settembre | 1966 A | 4 gennaio | 1969 |
@@ -487,18 +481,16 @@ Campo di applicazione il 4 novembre 2019
 | Ungheria<sup>*</sup> | 4 maggio | 1967 | 4 gennaio | 1969 |
 | Uruguay | 30 agosto | 1968 | 4 gennaio | 1969 |
 | Uzbekistan | 28 settembre | 1995 A | 28 ottobre | 1995 |
-| Singapore* | 27 novembre | 2017 | 27 dicembre | 2017 |
+| Singapore<sup>*</sup> | 27 novembre | 2017 | 27 dicembre | 2017 |
 | São Tomé e Príncipe | 10 gennaio | 2017 | 9 febbraio | 2017 |
 | Venezuela | 10 ottobre | 1967 | 4 gennaio | 1969 |
 | Vietnam<sup>*</sup> | 9 giugno | 1982 A | 9 luglio | 1982 |
 | Yemen<sup>*</sup> | 18 ottobre | 1972 A | 17 novembre | 1972 |
 | Zambia | 4 febbraio | 1972 | 5 marzo | 1972 |
 | Zimbabwe | 13 maggio | 1991 A | 12 giugno | 1991 |
+| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve e dichiarazioni ed obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
-| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve e dichiarazioni ed obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |
-|---|
-
-# Riserve e dichiarazioni
+Riserve e dichiarazioni
 
 **Svizzera**[^5]
 
@@ -514,19 +506,19 @@ Dichiarazione in virtù dell’art. 14.
 
 La Svizzera riconosce, in applicazione dell’articolo 14 paragrafo 1 della Convenzione, la competenza del Comitato per l’eliminazione della discriminazione razziale (CERD) a ricevere ed esaminare le comunicazioni ai sensi della disposizione summenzionata, sempreché il Comitato esamini le comunicazioni che promanano da una persona o da un gruppo di persone unicamente qualora si sia assicurato che il medesimo oggetto non è esaminato o non è stato esaminato nel quadro di un’altra procedura d’inchiesta o di conciliazione internazionale.
 
-# Stati che hanno riconosciuto la competenza del Comitato per l’eliminazione della discriminazione razziale in virtù dell’articolo 14 della Convenzione<sup>[^6]</sup>
+Stati che hanno riconosciuto la competenza del Comitato per l’eliminazione della discriminazione razziale in virtù dell’articolo 14 della Convenzione
 
-Algeria Marocco
+Algeria Moldova
 
-Andorra Messico
+Andorra Monaco
 
-Argentina Monaco
+Argentina Montenegro
 
-Australia Montenegro
+Australia Norvegia
 
-Austria Norvegia
+Austria Palestina
 
-Azerbaigian Palestina
+Azerbaigian Panama
 
 Belgio Paesi Bassi
 
@@ -574,9 +566,12 @@ Macedonia del Nord Venezuela
 
 Malta
 
+Marocco
+
+Messico
+
 [^1]: RU 1995 1163
 [^2]: RS 0.120
 [^3]: RS 0.822.721.1
 [^4]: RS 0.193.501
 [^5]: Art. 1 cpv. 1 let. a e b del DF del 9 mar. 1993 (RU 1995 1163; FF 1992 II 217) e DCF del 6 mar. 2003 (RU 2005 87; FF 2001 5307).
-[^6]: RU 2007 1323, 2010 711, 2013 695, 2016 2215 e 2019 3515.

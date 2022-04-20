@@ -4,8 +4,8 @@ sr: "0.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164"
 title: "Convention internationale du 21 décembre 1965 sur l'élimination de toutes les formes de discrimination raciale"
 lang: "fr"
-version: "2019-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20191104/fr/xml/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20191104-fr-xml-1.xml"
+version: "2022-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20220421/fr/xml/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20220421-fr-xml-11.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Texte original
 
 Convention internationale <br>sur l’élimination de toutes les formes <br>de discrimination raciale
 
-Conclue à New York le 21 décembre 1965
+Conclue à New York le 21 décembre 1965<br>Approuvée par l’Assemblée fédérale le 9 mars 1993[^1]<br>Instrument d’adhésion déposé par la Suisse le 29 novembre 1994<br>Entrée en vigueur pour la Suisse le 29 décembre 1994
 
-Approuvée par l’Assemblée fédérale le 9 mars 1993[^1]
-
-Instrument d’adhésion déposé par la Suisse le 29 novembre 1994
-
-Entrée en vigueur pour la Suisse le 29 décembre 1994
-
-(Etat le 4 novembre 2019)
+(État le 21 avril 2022)
 
 Les États parties à la présente Convention,
 
@@ -305,9 +299,9 @@ Fait à New York, le vingt et un décembre mil neuf cent soixante-cinq.
 
 (Suivent les signatures)
 
-Champ d’application le 4 novembre 2019
+Champ d’application le 21 avril 2022
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan* | 6 juillet | 1983 A | 5 août | 1983 |
 | Afrique du Sud | 10 décembre | 1998 | 9 janvier | 1999 |
@@ -344,8 +338,8 @@ Champ d’application le 4 novembre 2019
 | Cap-Vert | 3 octobre | 1979 A | 2 novembre | 1979 |
 | Chili | 20 octobre | 1971 | 19 novembre | 1971 |
 | Chine* | 29 décembre | 1981 A | 28 janvier | 1982 |
-| [tab]Hong Kong* | 10 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
-| [tab]Macao | 19 octobre | 1999 | 20 décembre | 1999 |
+| Hong Kong* | 10 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Macao | 19 octobre | 1999 | 20 décembre | 1999 |
 | Chypre** | 21 avril | 1967 | 4 janvier | 1969 |
 | Colombie | 2 septembre | 1981 | 2 octobre | 1981 |
 | Comores | 27 septembre | 2004 | 27 octobre | 2004 |
@@ -356,7 +350,8 @@ Champ d’application le 4 novembre 2019
 | Côte d’Ivoire | 4 janvier | 1973 A | 3 février | 1973 |
 | Croatie | 12 octobre | 1992 S | 8 octobre | 1991 |
 | Cuba* | 15 février | 1972 | 16 mars | 1972 |
-| Danemark* ** | 9 décembre | 1971 | 8 janvier | 1972 |
+| Danemark** | 9 décembre | 1971 | 8 janvier | 1972 |
+| Îles Féroé | 1<sup>er</sup> novembre | 1972 | 1<sup>er</sup> novembre | 1972 |
 | Djibouti | 30 septembre | 2011 | 30 octobre | 2011 |
 | Dominique | 13 mai | 2019 A | 12 juin | 2019 |
 | Égypte* | 1<sup>er</sup> mai | 1967 | 4 janvier | 1969 |
@@ -387,6 +382,7 @@ Champ d’application le 4 novembre 2019
 | Honduras | 10 octobre | 2002 A | 9 novembre | 2002 |
 | Hongrie* | 4 mai | 1967 | 4 janvier | 1969 |
 | Îles Marshall | 11 avril | 2019 A | 11 mai | 2019 |
+| Îles Salomon | 17 mars | 1982 S | 7 juillet | 1978 |
 | Inde* | 3 décembre | 1968 | 4 janvier | 1969 |
 | Indonésie* | 25 juin | 1999 A | 25 juillet | 1999 |
 | Iran | 29 août | 1968 | 4 janvier | 1969 |
@@ -452,7 +448,7 @@ Champ d’application le 4 novembre 2019
 | République tchèque | 22 février | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie* ** | 15 septembre | 1970 A | 15 octobre | 1970 |
 | Royaume-Uni* ** | 7 mars | 1969 | 6 avril | 1969 |
-| [tab]Anguilla | 7 mars | 1969 | 6 avril | 1969 |
+| Anguilla | 7 mars | 1969 | 6 avril | 1969 |
 | Russie* | 4 février | 1969 | 6 mars | 1969 |
 | Rwanda | 16 avril | 1975 A | 16 mai | 1975 |
 | Sainte-Lucie | 14 février | 1990 S | 22 février | 1979 |
@@ -460,10 +456,9 @@ Champ d’application le 4 novembre 2019
 | Saint-Marin | 12 mars | 2002 | 11 avril | 2002 |
 | Saint-Siège | 1<sup>er</sup> mai | 1969 | 31 mai | 1969 |
 | Saint-Vincent-et-les Grenadines | 9 novembre | 1981 A | 9 décembre | 1981 |
-| Salomon, Îles | 17 mars | 1982 S | 7 juillet | 1978 |
 | Sao Tomé-et-Principe | 10 janvier | 2017 | 9 février | 2017 |
 | Sénégal | 19 avril | 1972 | 19 mai | 1972 |
-| Serbie* | 12 mars | 2001 S | 27 avril | 1992 |
+| Serbie | 12 mars | 2001 S | 27 avril | 1992 |
 | Seychelles | 7 mars | 1978 A | 6 avril | 1978 |
 | Sierra Leone | 2 août | 1967 | 4 janvier | 1969 |
 | Singapour* | 27 novembre | 2017 | 27 décembre | 2017 |
@@ -486,7 +481,7 @@ Champ d’application le 4 novembre 2019
 | Trinité-et-Tobago | 4 octobre | 1973 | 3 novembre | 1973 |
 | Tunisie | 13 janvier | 1967 | 4 janvier | 1969 |
 | Turkménistan | 29 septembre | 1994 A | 29 octobre | 1994 |
-| Turquie* | 16 septembre | 2002 A | 16 octobre | 2002 |
+| Turquie* | 16 septembre | 2002 | 16 octobre | 2002 |
 | Ukraine* | 7 mars | 1969 | 6 avril | 1969 |
 | Uruguay | 30 août | 1968 | 4 janvier | 1969 |
 | Venezuela | 10 octobre | 1967 | 4 janvier | 1969 |
@@ -494,11 +489,11 @@ Champ d’application le 4 novembre 2019
 | Yémen* | 18 octobre | 1972 A | 17 novembre | 1972 |
 | Zambie | 4 février | 1972 | 5 mars | 1972 |
 | Zimbabwe | 13 mai | 1991 A | 12 juin | 1991 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et déclarations
 
-Suisse**[^5]**
+Suisse[^5]
 
 a) Réserve portant sur l’art. 4:
 
@@ -514,36 +509,37 @@ La Suisse reconnaît, en application de l’art. 14, par. 1, de la convention la
 
 États ayant reconnu la compétence du Comité pour l’élimination de la discrimination raciale en vertu de l’art. 14 de la convention
 
-| Afrique du Sud | Liechtenstein |
+| Afrique du Sud | Luxembourg |
 |---|---|
-| Algérie | Luxembourg |
-| Allemagne | Macédoine du Nord |
-| Andorre | Malte |
-| Argentine | Maroc |
-| Australie | Mexique |
+| Algérie | Macédoine du Nord |
+| Allemagne | Malte |
+| Andorre | Maroc |
+| Argentine | Mexique |
+| Australie | Moldova |
 | Autriche | Monaco |
 | Azerbaïdjan | Monténégro |
 | Belgique | Norvège |
 | Bolivie | Palestine |
-| Brésil | Pays-Bas |
-| Bulgarie | Pérou |
-| Chili | Pologne |
-| Chypre | Portugal |
-| Corée (Sud) | République tchèque |
-| Costa Rica | Roumanie |
-| Danemark | Russie |
-| El Salvador | Saint-Marin |
-| Espagne | Sénégal |
-| Estonie | Serbie |
-| Équateur | Slovaquie |
-| Finlande | Slovénie |
-| France | Suède |
-| Géorgie | Suisse |
-| Hongrie | Togo |
-| Irlande | Ukraine |
-| Islande | Uruguay |
-| Italie | Venezuela |
-| Kazakhstan |  |
+| Brésil | Panama |
+| Bulgarie | Pays-Bas |
+| Chili | Pérou |
+| Chypre | Pologne |
+| Corée (Sud) | Portugal |
+| Costa Rica | République tchèque |
+| Danemark | Roumanie |
+| El Salvador | Russie |
+| Espagne | Saint-Marin |
+| Estonie | Sénégal |
+| Équateur | Serbie |
+| Finlande | Slovaquie |
+| France | Slovénie |
+| Géorgie | Suède |
+| Hongrie | Suisse |
+| Irlande | Togo |
+| Islande | Ukraine |
+| Italie | Uruguay |
+| Kazakhstan | Venezuela |
+| Liechtenstein |  |
 
 [^1]: RO 1995 1163
 [^2]: RS 0.120
