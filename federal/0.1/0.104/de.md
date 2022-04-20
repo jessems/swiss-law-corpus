@@ -4,14 +4,14 @@ sr: "0.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164"
 title: "Internationales Übereinkommen vom 21. Dezember 1965 zur Beseitigung jeder Form von Rassendiskriminierung"
 lang: "de"
-version: "2019-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20191104/de/xml/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20191104-de-xml-1.xml"
+version: "2022-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20220421/de/xml/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20220421-de-xml-11.xml"
 format: "akn"
 ---
 
 0.104
 
-AS **1995**1164; BBl **1992** III 269
+<sup></sup>AS **1995** 1164; BBl **1992** III 269
 
 Übersetzung
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen zur Beseitigung <br>jeder Form von Rassendiskrimi
 
 Abgeschlossen in New York am 21. Dezember 1965 <br>Von der Bundesversammlung genehmigt am 9. März 1993[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 29. November 1994 <br>In Kraft getreten für die Schweiz am 29. Dezember 1994
 
-(Stand am 4. November 2019)
+(Stand am 21. April 2022)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -63,7 +63,9 @@ sind wie folgt übereingekommen:
 
 ###### Art. 2
 
-<sup>1.</sup> Die Vertragsstaaten verurteilen die Rassendiskriminierung und verpflichten sich, mit allen geeigneten Mitteln unverzüglich eine Politik der Beseitigung der Rassendiskriminierung in jeder Form und der Förderung des Verständnisses unter allen Rassen zu verfolgen; zu diesem Zweck
+<sup>1.</sup>
+
+Die Vertragsstaaten verurteilen die Rassendiskriminierung und verpflichten sich, mit allen geeigneten Mitteln unverzüglich eine Politik der Beseitigung der Rassendiskriminierung in jeder Form und der Förderung des Verständnisses unter allen Rassen zu verfolgen; zu diesem Zweck:
 
 - a) verpflichtet sich jeder Vertragsstaat, Handlungen oder Praktiken der Rassendiskriminierung gegenüber Personen, Personengruppen oder Einrichtungen zu unterlassen und dafür zu sorgen, dass alle staatlichen und örtlichen Behörden und öffentlichen Einrichtungen im Einklang mit dieser Verpflichtung handeln,
 - b) verpflichtet sich jeder Vertragsstaat, eine Rassendiskriminierung durch Personen oder Organisationen weder zu fördern noch zu schützen noch zu unterstützen,
@@ -89,9 +91,9 @@ Die Vertragsstaaten verurteilen jede Propaganda und alle Organisationen, die auf
 
 Im Einklang mit den in Artikel 2 niedergelegten grundsätzlichen Verpflichtungen werden die Vertragsstaaten die Rassendiskriminierung in jeder Form verbieten und beseitigen und das Recht jedes einzelnen, ohne Unterschied der Rasse, der Hautfarbe, des nationalen Ursprungs oder des Volkstums, auf Gleichheit vor dem Gesetz gewährleisten; dies gilt insbesondere für folgende Rechte:
 
-- a) das Recht auf Gleichbehandlung vor den Gerichten und allen sonstigen Organen der Rechtspflege,
-- b) das Recht auf Sicherheit der Person und auf staatlichen Schutz gegen Gewalttätigkeit oder Körperverletzung, gleichviel ob sie von Staatsbediensteten oder von irgendeiner Person, Gruppe oder Einrichtung verübt werden,
-- c) die politischen Rechte, insbesondere das aktive und passive Wahlrecht auf der Grundlage allgemeiner und gleicher Wahlen, das Recht auf Beteiligung an der Regierung und an der Führung der öffentlichen Angelegenheiten auf jeder Ebene sowie das Recht auf gleichberechtigten Zugang zum öffentlichen Dienst,
+- a) das Recht auf Gleichbehandlung vor den Gerichten und allen sonstigen Organen der Rechtspflege;
+- b) das Recht auf Sicherheit der Person und auf staatlichen Schutz gegen Gewalttätigkeit oder Körperverletzung, gleichviel ob sie von Staatsbediensteten oder von irgendeiner Person, Gruppe oder Einrichtung verübt werden;
+- c) die politischen Rechte, insbesondere das aktive und passive Wahlrecht auf der Grundlage allgemeiner und gleicher Wahlen, das Recht auf Beteiligung an der Regierung und an der Führung der öffentlichen Angelegenheiten auf jeder Ebene sowie das Recht auf gleichberechtigten Zugang zum öffentlichen Dienst;
 - d) sonstige Bürgerrechte, insbesondere
   - i) das Recht auf Bewegungsfreiheit und freie Wahl des Aufenthaltsortes innerhalb der Staatsgrenzen,
   - ii) das Recht, jedes Land einschliesslich des eigenen zu verlassen und in das eigene Land zurückzukehren,
@@ -101,14 +103,14 @@ Im Einklang mit den in Artikel 2 niedergelegten grundsätzlichen Verpflichtungen
   - vi) das Recht zu erben,
   - vii) das Recht auf Gedanken‑, Gewissens‑ und Religionsfreiheit,
   - [tab] viii) das Recht auf Meinungsfreiheit und freie Meinungsäusserung,
-  - ix) das Recht, sich friedlich zu versammeln und friedliche Vereinigungen zu bilden,
+  - ix) das Recht, sich friedlich zu versammeln und friedliche Vereinigungen zu bilden;
 - e) wirtschaftliche, soziale und kulturelle Rechte, insbesondere
   - i) das Recht auf Arbeit, auf die freie Wahl des Arbeitsplatzes, auf gerechte und befriedigende Arbeitsbedingungen, auf Schutz gegen Arbeitslosigkeit, auf gleiches Entgelt für gleiche Arbeit, auf gerechte und befriedigende Entlöhnung,
   - ii) das Recht, Gewerkschaften zu bilden und ihnen beizutreten,
   - iii) das Recht auf Wohnung,
   - iv) das Recht auf öffentliche Gesundheitsfürsorge, ärztliche Betreuung, soziale Sicherheit und soziale Dienstleistungen,
   - v) das Recht auf Erziehung und Ausbildung,
-  - vi) das Recht auf eine gleichberechtigte Teilnahme an kulturellen Tätigkeiten,
+  - vi) das Recht auf eine gleichberechtigte Teilnahme an kulturellen Tätigkeiten;
 - f) das Recht auf Zugang zu jedem Ort oder Dienst, der für die Benutzung durch die Öffentlichkeit vorgesehen ist, wie Verkehrsmittel, Hotels, Gaststätten, Cafés, Theater und Parks.
 
 ###### Art. 6
@@ -138,9 +140,11 @@ Die Vertragsstaaten verpflichten sich, unmittelbare und wirksame Massnahmen, ins
 
 ###### Art. 9
 
-<sup>1.</sup> Die Vertragsstaaten verpflichten sich, dem Generalsekretär der Vereinten Nationen zur Beratung durch den Ausschuss einen Bericht über die zur Durchführung dieses Übereinkommens getroffenen Gesetzgebungs‑, Gerichts‑, Verwaltungs‑ und sonstigen Massnahmen vorzulegen, und zwar
+<sup>1.</sup>
 
-- a) binnen einem Jahr nach Inkrafttreten des Übereinkommens für den betreffenden Staat und
+Die Vertragsstaaten verpflichten sich, dem Generalsekretär der Vereinten Nationen zur Beratung durch den Ausschuss einen Bericht über die zur Durchführung dieses Übereinkommens getroffenen Gesetzgebungs‑, Gerichts‑, Verwaltungs‑ und sonstigen Massnahmen vorzulegen, und zwar:
+
+- a) binnen einem Jahr nach Inkrafttreten des Übereinkommens für den betreffenden Staat, und
 - b) danach alle zwei Jahre und sooft es der Ausschuss verlangt. Der Ausschuss kann von den Vertragsstaaten weitere Auskünfte verlangen.
 
 <sup>2.</sup> Der Ausschuss berichtet der Generalversammlung der Vereinten Nationen jährlich durch den Generalsekretär über seine Tätigkeit und kann auf Grund der Prüfung der von den Vertragsstaaten eingegangenen Berichte und Auskünfte Vorschläge machen und allgemeine Empfehlungen abgeben. Diese werden der Generalversammlung zusammen mit etwaigen Stellungnahmen der Vertragsstaaten zugeleitet.
@@ -274,7 +278,7 @@ Entsteht zwischen zwei oder mehr Vertragsstaaten über die Auslegung oder Anwend
 
 ###### Art. 24
 
-Der Generalsekretär der Vereinten Nationen unterrichtet alle in Artikel 17 Absatz 1 bezeichneten Staaten von
+Der Generalsekretär der Vereinten Nationen unterrichtet alle in Artikel 17 Absatz 1 bezeichneten Staaten von:
 
 - a) den Unterzeichnungen, Ratifikationen und Beitritten nach den Artikeln 17 und 18,
 - b) dem Datum des Inkrafttretens dieses Übereinkommens nach Artikel 19,
@@ -293,9 +297,9 @@ Geschehen in New York, am 21. Dezember 1965.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 4. November 2019
+Geltungsbereich am 21. April 2022
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan* | 6. Juli | 1983 B | 5. August | 1983 |
 | Ägypten* | 1. Mai | 1967 | 4. Januar | 1969 |
@@ -331,7 +335,8 @@ Geltungsbereich am 4. November 2019
 | [tab]Macau | 19. Oktober | 1999 | 20. Dezember | 1999 |
 | Costa Rica | 16. Januar | 1967 | 4. Januar | 1969 |
 | Côte d’Ivoire | 4. Januar | 1973 B | 3. Februar | 1973 |
-| Dänemark* ** | 9. Dezember | 1971 | 8. Januar | 1972 |
+| Dänemark** | 9. Dezember | 1971 | 8. Januar | 1972 |
+| Färöer | 1. November | 1972 | 1. November | 1972 |
 | Deutschland** | 16. Mai | 1969 | 15. Juni | 1969 |
 | Dominica | 13. Mai | 2019 B | 12. Juni | 2019 |
 | Dominikanische Republik | 25. Mai | 1983 B | 24. Juni | 1983 |
@@ -467,7 +472,7 @@ Geltungsbereich am 4. November 2019
 | Tschad | 17. August | 1977 B | 16. September | 1977 |
 | Tschechische Republik | 22. Februar | 1993 N | 1. Januar | 1993 |
 | Tunesien | 13. Januar | 1967 | 4. Januar | 1969 |
-| Türkei* | 16. September | 2002 B | 16. Oktober | 2002 |
+| Türkei* | 16. September | 2002 | 16. Oktober | 2002 |
 | Turkmenistan | 29. September | 1994 B | 29. Oktober | 1994 |
 | Uganda | 21. November | 1980 B | 21. Dezember | 1980 |
 | Ukraine* | 7. März | 1969 | 6. April | 1969 |
@@ -482,7 +487,7 @@ Geltungsbereich am 4. November 2019
 | Vietnam* | 9. Juni | 1982 B | 9. Juli | 1982 |
 | Zentralafrikanische Republik | 16. März | 1971 | 15. April | 1971 |
 | Zypern** | 21. April | 1967 | 4. Januar | 1969 |
-| * Vorbehalte und Erklärungen** EinwendungenDie Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen** EinwendungenDie Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
@@ -514,27 +519,28 @@ der Rassendiskriminierung anzuerkennen
 | Australien | Norwegen |
 | Belgien | Österreich |
 | Bolivien | Palästina |
-| Brasilien | Peru |
-| Bulgarien | Polen |
-| Chile | Portugal |
-| Costa Rica | Rumänien |
-| Dänemark | Russland |
-| Deutschland | San Marino |
-| Ecuador | Schweden |
-| El Salvador | Schweiz |
-| Estland | Senegal |
-| Finnland | Serbien |
-| Frankreich | Slowakei |
-| Georgien | Slowenien |
-| Irland | Spanien |
-| Island | Südafrika |
-| Italien | Togo |
-| Kasachstan | Tschechische Republik |
-| Korea (Süd-) | Ukraine |
-| Liechtenstein | Ungarn |
-| Luxemburg | Uruguay |
-| Malta | Venezuela |
-| Mexiko | Zypern |
+| Brasilien | Panama |
+| Bulgarien | Peru |
+| Chile | Polen |
+| Costa Rica | Portugal |
+| Dänemark | Rumänien |
+| Deutschland | Russland |
+| Ecuador | San Marino |
+| El Salvador | Schweden |
+| Estland | Schweiz |
+| Finnland | Senegal |
+| Frankreich | Serbien |
+| Georgien | Slowakei |
+| Irland | Slowenien |
+| Island | Spanien |
+| Italien | Südafrika |
+| Kasachstan | Togo |
+| Korea (Süd-) | Tschechische Republik |
+| Liechtenstein | Ukraine |
+| Luxemburg | Ungarn |
+| Malta | Uruguay |
+| Mexiko | Venezuela |
+| Moldau | Zypern |
 | Monaco |  |
 
 [^1]: AS 1995 1163
