@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "412.510"
 title: "Reglement zum kantonalen Weiterbildungsfonds"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/412.510/versions/2752/show_as_json"
+version: "2022-04-22"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.510/versions/3069/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33120"
 format: "lexwork"
 ---
 
 412.510
 
-Reglement<br>zum kantonalen Weiterbildungsfonds
+Reglement<br>zum kantonalen Weiterbildungsfonds \*
 
-vom 18.11.2020 (Stand 01.01.2021)
+(RKWBF)
+
+vom 18.11.2020 (Stand 22.04.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -43,7 +45,7 @@ verordnet[^1]:
 
 <sup>1</sup> Dieses Reglement bestimmt:
 
-- a) die Einzelheiten der Erhebung der Jahresbeiträge von Staat, Gemeinden, Arbeitgeber und Arbeitnehmer, die in den kantonalen Weiterbildungsfonds (nachfolgend: der Fonds) fliessen;
+- a) \* die Einzelheiten der Erhebung der Jahresbeiträge von Staat, Gemeinden, Arbeitgeber, Selbstständigen und Arbeitnehmer, die in den kantonalen Weiterbildungsfonds (nachfolgend: der Fonds) fliessen;
 - b) die Bedingungen für eine Übernahme der Leistungen des Fonds;
 - c) die Organisation der Verwaltungskommission und deren Kompetenzen;
 - d) die Verwaltung des Fonds.
@@ -56,7 +58,7 @@ verordnet[^1]:
 
 <sup>2</sup> Der Anteil des Beitrages darf folgende Werte nicht überschreiten:
 
-- a) 0,04 Promille der Lohnmasse für den Arbeitgeberanteil;
+- a) \* 0,04 Promille der Lohnmasse für den Anteil Arbeitgeber/Selbstständige;
 - b) 0,02 Promille der Lohnmasse für den Arbeitnehmeranteil.
 
 <sup>3</sup> Der Staatsrat setzt jährlich gemäss Artikel 29 Absatz 1 Buchstabe a des Weiterbildungsgesetzes (WBG) den Beitrag des Kantons für die Weiterbildung fest.
@@ -65,7 +67,7 @@ verordnet[^1]:
 
 <sup>5</sup> Die Erhebung der Jahresbeiträge wird im Prinzip durch den kantonalen Berufsbildungsfonds durchgeführt, welcher die Beiträge an den Weiterbildungsfonds überweist.
 
-<sup>6</sup> Der Arbeitgeberanteil ist bereits im Beitrag für den kantonalen Berufsbildungsfonds enthalten.
+<sup>6</sup> Der Anteil Arbeitgeber/Selbständige ist bereits im Beitrag für den kantonalen Berufsbildungsfonds enthalten. \*
 
 <sup>7</sup> Verfügt eine Berufsbranche über ihren eigenen Fonds und erhebt dieser einen Jahresbeitrag, werden die Einzelheiten der Erhebung durch ein eigenes Reglement geregelt.
 
@@ -75,7 +77,7 @@ verordnet[^1]:
 
 <sup>1</sup> Die Entschädigungen für die Verwaltungskosten bezüglich des Arbeitnehmeranteils werden auf ein Prozent der als Fondbeitrag einkassierten Beträge festgelegt.
 
-<sup>2</sup> Die Entschädigungen für die Verwaltungskosten bezüglich des Arbeitgeberanteils sind in Artikel 2 Absatz 1 des Ausführungsreglements zum Gesetz über den kantonalen Berufsbildungsfonds geregelt.Die Entschädigungen für die Verwaltungskosten bezüglich des Arbeitnehmeranteils werden auf 1,5 Prozent der als Fondbeitrag einkassierten Beträge festgelegt.
+<sup>2</sup> Die Entschädigungen für die Verwaltungskosten bezüglich des Anteils Arbeitgeber/Selbstständige sind in Artikel 2 Absatz 1 des Ausführungsreglements zum Gesetz über den kantonalen Berufsbildungsfonds geregelt. Die Entschädigungen für die Verwaltungskosten bezüglich des Arbeitnehmeranteils werden auf 1,5 Prozent der als Fondbeitrag einkassierten Beträge festgelegt. \*
 
 <sup>3</sup> Die bewilligten Unternehmen, der Staat sowie die bewilligten öffentlich-rechtlichen Institutionen haben keinen Anspruch auf eine Entschädigung der Verwaltungskosten.
 
@@ -129,7 +131,7 @@ verordnet[^1]:
 
 - a) zwei Mitgliedern der Arbeitergewerkschaften;
 - b) vier Vertretern der Arbeitgeber, darunter einer des Walliser Baumeisterverbands (WBV) und einer des kantonalen Berufsbildungsfonds (KBBF);
-- c) zwei Vertretern des Staates Wallis, darunter der Chef der für die Berufsbildung zuständigen Dienststelle;
+- c) \* zwei Vertretern des Staates Wallis, darunter der Chef der für die Weiterbildung zuständigen Dienststelle;
 - d) einem Vertreter der Walliser Gemeinden.
 
 <sup>3</sup> Der Staatsrat holt vor Ernennung ihrer Kommissionsmitglieder die Meinung der Berufsverbände und des Verbands der Walliser Gemeinden ein.
@@ -197,7 +199,7 @@ verordnet[^1]:
 - e) die Buchhaltung des Fonds führen;
 - f) den Jahresbericht der Verwaltung des Fonds erstellen;
 - g) das Jahresbudget vorbereiten und der Verwaltungskommission unterbreiten;
-- h) jedes Jahr im Mai dem Staatsrat den Beitragssatz der Arbeitgeber/Arbeitnehmer sowie den Betrag des Anteils des Staates und der Gemeinden übermitteln;
+- h) \* jedes Jahr im Mai dem Staatsrat den Beitragssatz der Arbeitgeber/Selbstständigen und derjenige der Arbeitnehmer sowie den Betrag des Anteils des Staates und der Gemeinden übermitteln;
 - i) der Verwaltungskommission spezielle Gesuche unterbreiten;
 
 <sup>2</sup> Der Verwalter ist mit der Förderung des Fonds gegenüber den Begünstigten betraut. Er hat namentlich folgende Zusatzaufgaben zu erfüllen:
@@ -231,7 +233,7 @@ verordnet[^1]:
 
 <sup>4</sup> Der Beitrag für den kantonalen Weiterbildungsfonds wird ab dem 1. Januar 2021 zu folgenden Sätzen erhoben:
 
-- a) 0,02 Promille der Lohnmasse für den Arbeitgeberanteil;
+- a) \* 0,02 Promille der Lohnmasse für den Anteil Arbeitgeber/Selbstständige;
 - b) 0,01 Promille der Lohnmasse für den Arbeitnehmeranteil.
 
 <sup>5</sup> Die zum Zeitpunkt des Inkrafttretens des vorliegenden Reglements von der kantonalen Weiterbildungskommission (KWK) zugebilligten Leistungen bleiben garantiert.
@@ -245,11 +247,27 @@ CSW RO/AGS 2020-100
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 18.11.2020 | 01.01.2021 | Erlass | Erstfassung | RO/AGS 2020-100 |
+| 14.09.2022 | 22.04.2022 | Erlasstitel | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 1 Abs. 1, a) | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 2 Abs. 2, a) | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 2 Abs. 6 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 3 Abs. 2 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 10 Abs. 2, c) | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 18 Abs. 1, h) | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. T1-1 Abs. 4, a) | geändert | RO/AGS 2022-066 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 18.11.2020 | 01.01.2021 | Erstfassung | RO/AGS 2020-100 |
+| Erlasstitel | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 1 Abs. 1, a) | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 2 Abs. 2, a) | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 2 Abs. 6 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 3 Abs. 2 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 10 Abs. 2, c) | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 18 Abs. 1, h) | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. T1-1 Abs. 4, a) | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
 
 [^1]: Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
