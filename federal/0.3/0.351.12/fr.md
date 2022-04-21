@@ -4,8 +4,8 @@ sr: "0.351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/46"
 title: "Deuxième Protocole additionnel du 8 novembre 2001 à la Convention européenne d'entraide judiciaire en matière pénale"
 lang: "fr"
-version: "2020-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20201029/fr/xml/fedlex-data-admin-ch-eli-cc-2005-46-20201029-fr-xml-1.xml"
+version: "2022-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20220422/fr/xml/fedlex-data-admin-ch-eli-cc-2005-46-20220422-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 4 octobre 2004
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> février 2005
 
-(Etat le 29 octobre 2020)
+(Etat le 22 avril 2022)
 
 Les États membres du Conseil de l’Europe,<br>signataires du présent Protocole,
 
@@ -495,7 +495,7 @@ Fait à Strasbourg, le 8 novembre 2001, en français et en anglais, les deux tex
 
 (Suivent les signatures)
 
-Champ d’application le 29 octobre 2020
+Champ d’application le 22 avril 2022
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -607,6 +607,8 @@ Art. 27 (Autorités administratives)*[^7]*
 
 La Suisse déclare que sont considérées comme autorités administratives suisses au sens de l’art. 1, par. 3, de la Convention les services administratifs de la Confédération et des cantons qui, en vertu du droit fédéral ou cantonal, peuvent poursuivre des infractions et qui sont habilités, lorsque l’enquête est terminée, à demander l’ouverture d’une procédure judiciaire pouvant déboucher sur une condamnation pénale.
 
+Déclaration suisse du 1.2.2022 en réaction aux déclarations des États participants au Parquet européen relatives à la désignation de ce dernier comme autorité judiciaire*[^8]*<br>Les textes en français et en anglais de la déclaration suisse peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+
 [^1]: RO 2005 331
 [^2]: RS 0.192.030
 [^3]: RS 0.351.1
@@ -614,3 +616,4 @@ La Suisse déclare que sont considérées comme autorités administratives suiss
 [^5]: RS 0.101
 [^6]: RS 0.235.1
 [^7]: RO 2005 1821
+[^8]: RO 2022 269

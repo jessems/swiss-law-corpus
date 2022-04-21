@@ -4,8 +4,8 @@ sr: "0.351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/46"
 title: "Zweites Zusatzprotokoll vom 8. November 2001 zum Europäischen Übereinkommen über die Rechtshilfe in Strafsachen"
 lang: "de"
-version: "2020-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20201029/de/xml/fedlex-data-admin-ch-eli-cc-2005-46-20201029-de-xml-1.xml"
+version: "2022-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20220422/de/xml/fedlex-data-admin-ch-eli-cc-2005-46-20220422-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 4. Oktober 2004
 
 Inkrafttreten für die Schweiz am 1. Februar 2005
 
-(Stand am 29. Oktober 2020)
+(Stand am 22. April 2022)
 
 Die Mitgliedstaaten des Europarats,
 
@@ -495,7 +495,7 @@ Geschehen zu Strassburg, am 8. November 2001, in englischer und französischer S
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 29. Oktober 2020
+Geltungsbereich am 22. April 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -607,6 +607,10 @@ Art. 27 (Verwaltungsbehörden)
 
 Die Schweiz erklärt, dass als schweizerische Verwaltungsbehörden nach Artikel 1 Absatz 3 des Übereinkommens die Amtsstellen des Bundes und der Kantone gelten, die nach kantonalem oder eidgenössischem Recht strafbare Handlungen verfolgen und nach Abschluss der Untersuchung die Eröffnung eines Gerichtsverfahrens beantragen können, das zu einer strafrechtlichen Verurteilung führen kann.
 
+Erklärung der Schweiz vom 1.2.2022 als Reaktion auf die Erklärungen der Teilnehmerstaaten der Europäischen Staatsanwaltschaft zur Benennung der Europäischen Staatsanwaltschaft als Justizbehörde*[^11]*
+
+Der englische und französische Text der Schweizer Erklärung ist auf der Website des Europarates unter http://conventions.coe.int abrufbar oder bei der Direktion für Völkerrecht (DV), Sektion Staatsverträge, 3003 Bern, erhältlich.
+
 [^1]: AS 2005 331
 [^2]: SR 0.192.030
 [^3]: SR 0.351.1
@@ -617,3 +621,4 @@ Die Schweiz erklärt, dass als schweizerische Verwaltungsbehörden nach Artikel 
 [^8]: Deutschland: Anstelle von «Einvernahme» bzw. «einvernehmen» wird «Vernehmung» bzw. «vernehmen» verwendet (gilt für den ganzen Text).
 [^9]: Deutschland: vorheriges (gilt für den ganzen Text)
 [^10]: Deutschland: Schleusung von Ausländern
+[^11]: AS 2022 269
