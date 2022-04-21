@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "412.100"
 title: "Verordnung zum Einführungsgesetz des Bundesgesetzes über die Berufsbildung"
 lang: "de"
-version: "2012-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/412.100/versions/1331/show_as_json"
+version: "2022-04-22"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.100/versions/3067/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19230"
 format: "lexwork"
 ---
@@ -15,19 +15,19 @@ Verordnung<br>zum Einführungsgesetz des Bundesgesetzes über die Berufsbildung
 
 (VOEGBBG)
 
-vom 09.02.2011 (Stand 01.09.2012)
+vom 09.02.2011 (Stand 22.04.2022)
 
 Der Staatsrat des Kantons Wallis
 
 eingesehen Artikel 57 Absatz 2 der Kantonsverfassung;
 
-eingesehen Artikel 89 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten;
+eingesehen Artikel 89 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
 
-eingesehen das Einführungsgesetz zum Bundesgesetz über die Berufsbildung (EGBBG);
+eingesehen das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008 (EGBBG);
 
-auf Antrag des Departements für Erziehung, Kultur und Sport,
+auf Antrag des für die Bildung zuständigen Departements, \*
 
-beschliesst:
+verordnet:
 
 # 1 Allgemeine Bestimmungen
 
@@ -82,22 +82,22 @@ beschliesst:
 
 ###### Art. 6 Übertritt
 
-<sup>1</sup> Das Departement, insbesondere durch die kompetenten Dienststellen und die Berufs-, Studien- und Laufbahnberatung (nachstehend: BSL), bestimmt die notwendigen Massnahmen, in Zusammenarbeit mit anderen zuständigen Dienststellen, den Berufsverbänden, der Wirtschaft und der Industrie, um den Übertritt am Ende der Sekundarstufe I in die Berufliche Grundbildung sicherzustellen und die Duale Ausbildung aufzuwerten.
+<sup>1</sup> Das Departement, insbesondere durch die zuständigen Dienststellen und das Amt für Berufs-, Studien- und Laufbahnberatung (nachstehend: das Amt), bestimmt die notwendigen Massnahmen, in Zusammenarbeit mit anderen zuständigen Dienststellen, den Berufsverbänden, der Wirtschaft und der Industrie, um den Übertritt am Ende der Sekundarstufe I in die Berufliche Grundbildung sicherzustellen und die Duale Ausbildung aufzuwerten. \*
 
-<sup>2</sup> Im Rahmen des Gesetzes über die Orientierungsschule, trifft die BSL alle nötigen Massnahmen, damit jeder Schüler, sofern möglich, am Ende der obligatorischen Schulzeit ein realistisches und realisierbares Berufsziel vor Augen hat.
+<sup>2</sup> Im Rahmen des Gesetzes über die Orientierungsschule, trifft das Amt alle nötigen Massnahmen, damit jeder Schüler, sofern möglich, am Ende der obligatorischen Schulzeit ein realistisches und realisierbares Berufsziel vor Augen hat. \*
 
 <sup>3</sup> Jugendliche, die am Ende ihrer obligatorischen Schulzeit keine Lehre in Angriff nehmen können, haben Anrecht auf die Massnahmen, die in Artikel 40 BBG vorgesehen sind.
 
 ###### Art. 7 Durchlässigkeit des Systems
 
-<sup>1</sup> Unter Berücksichtigung der interkantonalen Empfehlungen (EDK, SBBK, BBT) und der eidgenössischen Bildungsverordnungen erlässt das Departement die Richtlinien betreffend den Transfer und den Übertritt von einer Bildung zur andern.
+<sup>1</sup> Unter Berücksichtigung der interkantonalen Empfehlungen (EDK, SBBK, SBFI) und der eidgenössischen Bildungsverordnungen erlässt das Departement die Richtlinien betreffend den Transfer und den Übertritt von einer Bildung zur andern. \*
 
 ###### Art. 8 Lernkanton
 
 <sup>1</sup> Wenn keine Möglichkeit besteht, eine Ausbildung im Kanton zu erlangen, ist die DB befugt, die Bewilligung zur Absolvierung einer Ausbildung ausserhalb des Kantons zu erteilen. Sie berücksichtigt insbesondere folgende Punkte:
 
 - a) erfolglose schriftliche Suche nach einem Ausbildungsplatz innerhalb des Kantons sowohl in dualer als auch vollzeitlicher Ausbildung;
-- b) von der Berufs-, Studien- und Laufbahnberatung bestätigte Berufseignung und Berufswahl;
+- b) \* vom Amt bestätigte Berufseignung und Berufswahl;
 - c) Noten und Resultate der obligatorischen Schule;
 - d) diesbezügliche interkantonale Praktiken.
 
@@ -110,7 +110,7 @@ beschliesst:
 <sup>3</sup> Der Auftrag betrifft folgende Leistungen:
 
 - a) die Vorbereitungs- und Eingliederungsmassnahmen;
-- b) die berufliche Grundbildung, die berufsorientierte Weiterbildung und die höhere Berufsbildung;
+- b) \* die berufliche Grundbildung und die höhere Berufsbildung;
 - c) die weiteren im BBG und im EGBBG vorgesehenen Massnahmen.
 
 <sup>4</sup> Er bestimmt insbesondere:
@@ -579,10 +579,22 @@ CSW BO/Abl. 12/2011
 |---|---|---|---|---|
 | 09.02.2011 | 01.09.2010 | Erlass | Erstfassung | BO/Abl. 12/2011 |
 | 06.06.2012 | 01.09.2012 | Art. 30 | aufgehoben | BO/Abl. 24/2012 |
+| 14.09.2022 | 22.04.2022 | Ingress | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 6 Abs. 1 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 6 Abs. 2 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 7 Abs. 1 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 8 Abs. 1, b) | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 9 Abs. 3, b) | geändert | RO/AGS 2022-066 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 09.02.2011 | 01.09.2010 | Erstfassung | BO/Abl. 12/2011 |
+| Ingress | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 6 Abs. 1 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 6 Abs. 2 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 7 Abs. 1 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 8 Abs. 1, b) | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 9 Abs. 3, b) | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
 | Art. 30 | 06.06.2012 | 01.09.2012 | aufgehoben | BO/Abl. 24/2012 |
