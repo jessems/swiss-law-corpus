@@ -3,505 +3,271 @@ jurisdiction: "VS"
 number: "412.510"
 title: "Reglement zum kantonalen Weiterbildungsfonds"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193037/fr"
+version: "2022-04-22"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.510/versions/3069/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33120"
-format: "pdf"
+format: "lexwork"
 ---
 
 412.510
 
-Règlement
-concernant le fonds cantonal de la formation
-continue des adultes
-du 18.11.2020 (état 01.01.2021)
+Règlement<br>concernant le fonds cantonal de la formation continue des adultes \*
+
+(RFCFCA)
+
+du 18.11.2020 (état 22.04.2022)
 
 Le Conseil d'Etat du canton du Valais
+
 vu la loi fédérale sur la formation continue du 20 juin 2014 (LFCo);
-vu la loi fédérale sur la formation professionnelle du 13 décembre 2002
-(LFPr);
+
+vu la loi fédérale sur la formation professionnelle du 13 décembre 2002 (LFPr);
+
 vu la loi sur la formation continue des adultes du 13 mars 2020 (LFCA);
+
 vu l'article 88 de la loi d'application de la loi fédérale sur la formation professionnelle du 13 juin 2008 (LALFPR);
-vu la loi sur le fonds cantonal en faveur de la formation professionnelle du
-17 juin 2005 (LFFP);
-vu la loi d'application de la loi fédérale sur les allocations familiales du 11
-septembre 2008 (LALAFam);
-vu le règlement d’exécution de la loi sur le fonds cantonal en faveur de la
-formation professionnelle du 3 mai 2006;
+
+vu la loi sur le fonds cantonal en faveur de la formation professionnelle du 17 juin 2005 (LFFP);
+
+vu la loi d'application de la loi fédérale sur les allocations familiales du 11 septembre 2008 (LALAFam);
+
+vu le règlement d’exécution de la loi sur le fonds cantonal en faveur de la formation professionnelle du 3 mai 2006;
+
 vu l'article 57 alinéa 1 de la Constitution cantonale;
+
 sur la proposition du département en charge de la formation,
-ordonne1):
 
-1 Dispositions générales
-Art. 1
-1
+ordonne[^1]:
 
-Objet
+# 1 Dispositions générales
 
-Le présent règlement détermine:
+###### Art. 1 Objet
 
-a)
+<sup>1</sup> Le présent règlement détermine:
 
-les modalités de perception des contributions annuelles versées par
-l’Etat, les communes, les employeurs et les employés, au fonds cantonal de la formation continue des adultes (ci-après: fonds);
+- a) \* les modalités de perception des contributions annuelles versées par l’Etat, les communes, les employeurs, les indépendants et les employés, au fonds cantonal de la formation continue des adultes (ci-après: fonds);
+- b) les conditions de prise en charge des prestations du fonds;
+- c) l’organisation de la commission de gestion et ses compétences;
+- d) l’administration du fonds.
 
-1)
+# 2 Modalités de perception des contributions annuelles au fonds
 
-Dans le présent règlement, toute désignation de personne, de statut ou de fonction,
-vise indifféremment l’homme ou la femme.
-* Tableaux des modifications à la fin du document
+###### Art. 2 Perception des contributions et transfert au fonds
 
-1
+<sup>1</sup> La contribution est validée chaque année par le Conseil d’Etat sur proposition de la commission de gestion du fonds en pour mille de la masse salariale déclarée à l’AVS.
 
-412.510
-b)
-c)
-d)
+<sup>2</sup> Le taux de la contribution ne peut dépasser:
 
-les conditions de prise en charge des prestations du fonds;
-l’organisation de la commission de gestion et ses compétences;
-l’administration du fonds.
+- a) \* 0,04 pour mille de la masse salariale pour la part employeurs/indépendants;
+- b) 0,02 pour mille de la masse salariale pour la part employés.
 
-2 Modalités de perception des contributions annuelles au
-fonds
-Art. 2
+<sup>3</sup> Le Conseil d’Etat fixe annuellement la contribution du Canton à la formation continue des adultes conformément à l’article 29 alinéa 1 lettre a de la loi sur la formation continue des adultes (LFCA).
 
-Perception des contributions et transfert au fonds
+<sup>4</sup> Les communes participent au financement de la formation continue des adultes pour 1/5 du montant défini à l’alinéa 3 du présent article. Les contributions communales sont réparties en fonction du nombre de résidents sur leur terrritoire au 31 décembre de l'année précédente.
 
-La contribution est validée chaque année par le Conseil d’Etat sur proposition de la commission de gestion du fonds en pour mille de la masse salariale déclarée à l’AVS.
-1
+<sup>5</sup> La perception des contributions annuelles est en principe effectuée par le fonds cantonal en faveur de la formation professionnelle qui reverse les montants dévolus au fonds de la formation continue.
 
-2
+<sup>6</sup> La part employeurs/indépendants est déjà comprise dans la contribution au fonds cantonal en faveur de la formation professionnelle. \*
 
-Le taux de la contribution ne peut dépasser:
+<sup>7</sup> Lorsqu’une branche professionnelle dispose de son propre fonds et que celui-ci perçoit la contribution annuelle, les modalités de perception sont régies par son propre règlement.
 
-a)
-b)
+<sup>8</sup> Pour les indépendants, en ce qui concerne la part du revenu maximum qui doit être pris en compte, elle se base également, comme pour les allocations familiales, sur l’article 16 alinéa 4 de la loi fédérale sur les allocations familiales (loi sur les allocations familiales, LAFam).
 
-0,04 pour mille de la masse salariale pour la part employeurs;
-0,02 pour mille de la masse salariale pour la part employés.
+###### Art. 3 Indemnités pour les frais administratifs des organes chargés de la perception de la contribution au fonds
 
-Le Conseil d’Etat fixe annuellement la contribution du Canton à la formation continue des adultes conformément à l’article 29 alinéa 1 lettre a de la
-loi sur la formation continue des adultes (LFCA).
-3
+<sup>1</sup> Les indemnités pour les frais administratifs relatifs à la part employés sont fixées à un pour cent des montants encaissés au titre de la contribution au fonds.
 
-Les communes participent au financement de la formation continue des
-adultes pour 1/5 du montant défini à l’alinéa 3 du présent article. Les contributions communales sont réparties en fonction du nombre de résidents sur
-leur terrritoire au 31 décembre de l'année précédente.
-4
+<sup>2</sup> Les indemnités pour les frais administratifs relatifs à la part employeurs/indépendants sont réglées conformément à l'article 2 alinéa 1 du règlement d’exécution de la loi sur le fonds cantonal en faveur de la formation professionnelle. Les indemnités pour les frais administratifs relatifs à la part employé sont fixées hauteur de 1,5 pour cent des montants encaissés au titre de la contribution au fonds. \*
 
-La perception des contributions annuelles est en principe effectuée par le
-fonds cantonal en faveur de la formation professionnelle qui reverse les
-montants dévolus au fonds de la formation continue.
-5
+<sup>3</sup> Les entreprises autorisées, l’Etat et les institutions de droit public autorisées n’ont pas droit à des indemnités pour les frais administratifs.
 
-La part employeur est déjà comprise dans la contribution au fonds cantonal en faveur de la formation professionnelle.
-6
+###### Art. 4 Exercice comptable
 
-Lorsqu’une branche professionnelle dispose de son propre fonds et que
-celui-ci perçoit la contribution annuelle, les modalités de perception sont régies par son propre règlement.
-7
+<sup>1</sup> L’exercice comptable porte sur l’année civile.
 
-Pour les indépendants, en ce qui concerne la part du revenu maximum
-qui doit être pris en compte, elle se base également, comme pour les allocations familiales, sur l’article 16 alinéa 4 de la loi fédérale sur les alloca tions familiales (loi sur les allocations familiales, LAFam).
-8
+###### Art. 5 Collaboration entre les organes chargés de la perception et l’administration du fonds
 
-2
+<sup>1</sup> Les organes chargés de la perception et l’administration du fonds collaborent dans l'application des dispositions légales et réglementaires.
 
-412.510
-Art. 3
+# 3 Conditions de prise en charge des prestations du fonds
 
-Indemnités pour les frais administratifs des organes chargés
-de la perception de la contribution au fonds
+###### Art. 6 Principes
 
-Les indemnités pour les frais administratifs relatifs à la part employés sont
-fixées à un pour cent des montants encaissés au titre de la contribution au
-fonds.
-1
+<sup>1</sup> L’article 28 de la LFCA définit les prestations financées par le fonds et la commission de gestion fixe l’ordre de priorité de ces prestations.
 
-Les indemnités pour les frais administratifs relatifs à la part employeur
-sont réglées conformément à l'article 2 alinéa 1 du règlement d’exécution
-de la loi sur le fonds cantonal en faveur de la formation professionnelle. Les
-indemnités pour les frais administratifs relatifs à la part employé sont fixées
-hauteur de 1,5 pour cent des montants encaissés au titre de la contribution
-au fonds.
-2
+<sup>2</sup> La commission de gestion du fonds peut fixer des plafonds et/ou des franchises par type de prestations.
 
-Les entreprises autorisées, l’Etat et les institutions de droit public autorisées n’ont pas droit à des indemnités pour les frais administratifs.
-3
+<sup>3</sup> Les prestations sont modulables en fonction de l’apport contributif des bénéficiaires au sens de l’article 6 alinéa 2 de la LFCA.
 
-Art. 4
-1
+###### Art. 7 Conditions d’octroi
 
-Exercice comptable
+<sup>1</sup> La commission de gestion du fonds établit les directives concernant les conditions de prise en charge des prestations ainsi que les procédures y relatives, notamment:
 
-L’exercice comptable porte sur l’année civile.
+- a) tout document attestant de la qualité de la formation;
+- b) l’établissement d’un lien de la prestation financée avec le marché du travail;
+- c) les pièces justificatives détaillées pour bénéficier des prestations;
+- d) les délais à respecter pour présenter les dossiers;
+- e) les types de frais pris en charge ainsi que les bénéficiaires potentiels;
+- f) la présentation et la formulation des requêtes.
 
-Art. 5
+###### Art. 8 Prestations
 
-Collaboration entre les organes chargés de la perception et
-l’administration du fonds
+<sup>1</sup> Les prestations sollicitées sont accordées au requérant conformément aux directives établies par la commission de gestion.
 
-Les organes chargés de la perception et l’administration du fonds collaborent dans l'application des dispositions légales et réglementaires.
-1
+###### Art. 9 Restitution des prestations
 
-3 Conditions de prise en charge des prestations du fonds
-Art. 6
+<sup>1</sup> Les prestations financières sont annulées ou font l'objet d'une restitution notamment lorsque:
 
-Principes
+- a) son bénéficiaire en modifie l’affectation;
+- b) son bénéficiaire l'a obtenue en fournissant de fausses indications ou en omettant de signaler certains faits.
 
-L’article 28 de la LFCA définit les prestations financées par le fonds et la
-commission de gestion fixe l’ordre de priorité de ces prestations.
-1
+# 4 Commission de gestion du fonds
 
-La commission de gestion du fonds peut fixer des plafonds et/ou des franchises par type de prestations.
-2
+###### Art. 10 Nomination et composition
 
-Les prestations sont modulables en fonction de l’apport contributif des bénéficiaires au sens de l’article 6 alinéa 2 de la LFCA.
-3
+<sup>1</sup> La commission de gestion du fonds (ci-après: commission) est composée de neuf membres nommés par le Conseil d’Etat pour une période administrative de quatre ans. Le mandat de chaque membre est renouvelable deux fois au maximum, à l’exception des personnes membres de la commission en raison de leur fonction.
 
-3
+<sup>2</sup> Elle se compose de:
 
-412.510
-Art. 7
+- a) deux membres des syndicats ouvriers;
+- b) quatre représentants des employeurs, dont un de l’association valaisanne des entrepreneurs (AVE) et un du fonds cantonal en faveur de la formation professionnelle (FCFP);
+- c) \* deux représentants de l’Etat du Valais, dont le chef de service en charge de la formation continue des adultes;
+- d) un représentant des communes valaisannes.
 
-Conditions d’octroi
+<sup>3</sup> Le Conseil d’Etat consulte les associations professionnelles et la Fédération des Communes valaisannes avant de nommer leurs représentants.
 
-La commission de gestion du fonds établit les directives concernant les
-conditions de prise en charge des prestations ainsi que les procédures y
-relatives, notamment:
-1
+###### Art. 11 Compétences
 
-a)
-b)
-c)
-d)
-e)
-f)
+<sup>1</sup> La commission est responsable de la gestion du fonds. A cet effet, elle doit, en particulier:
 
-tout document attestant de la qualité de la formation;
-l’établissement d’un lien de la prestation financée avec le marché du
-travail;
-les pièces justificatives détaillées pour bénéficier des prestations;
-les délais à respecter pour présenter les dossiers;
-les types de frais pris en charge ainsi que les bénéficiaires potentiels;
-la présentation et la formulation des requêtes.
+- a) définir le cahier des charges de l'administrateur;
+- b) ratifier le budget du fonds;
+- c) proposer au Conseil d'Etat le taux de la contribution au fonds négocié entre les partenaires;
+- d) traiter les affaires en relation avec les fonds existants;
+- e) établir des directives internes d’application;
+- f) s'assurer de l’application des directives émises;
+- g) statuer sur les demandes d’aides financières dans des cas particuliers ou qui ne sont pas prévus ans les directives émises;
+- h) approuver les comptes du fonds;
+- i) remettre, à la fin de chaque exercice, son rapport de gestion et les comptes approuvés par l’organe de contrôle au Conseil d'Etat.
 
-Art. 8
+<sup>2</sup> Elle accomplit sa tâche dans l’intérêt global de la formation continue des adultes.
 
-Prestations
+###### Art. 12 Séances
 
-Les prestations sollicitées sont accordées au requérant conformément
-aux directives établies par la commission de gestion.
-1
+<sup>1</sup> La commission se réunit aussi souvent que nécessaire, mais au moins une fois par semestre.
 
-Art. 9
+<sup>2</sup> Trois de ses membres peuvent en demander la convocation.
 
-Restitution des prestations
+<sup>3</sup> La commission siège valablement quand au moins cinq membres sont présents.
 
-Les prestations financières sont annulées ou font l'objet d'une restitution
-notamment lorsque:
-1
+###### Art. 13 Procédure de vote
 
-a)
-b)
+<sup>1</sup> Tous les membres ont un droit de vote égal. En cas d’égalité, la voix du président est prépondérante.
 
-son bénéficiaire en modifie l’affectation;
-son bénéficiaire l'a obtenue en fournissant de fausses indications ou
-en omettant de signaler certains faits.
+<sup>2</sup> La commission prend ses décisions à la majorité des membres présents.
 
-4 Commission de gestion du fonds
-Art. 10
+###### Art. 14 Présidence et vice-présidence
 
-Nomination et composition
+<sup>1</sup> La commission se constitue elle-même.
 
-La commission de gestion du fonds (ci-après: commission) est composée
-de neuf membres nommés par le Conseil d’Etat pour une période administrative de quatre ans. Le mandat de chaque membre est renouvelable deux
-fois au maximum, à l’exception des personnes membres de la commission
-en raison de leur fonction.
-1
+<sup>2</sup> Elle désigne son président et son vice-président.
 
-2
+###### Art. 15 Groupes de travail et experts
 
-Elle se compose de:
+<sup>1</sup> La commission peut constituer des groupes de travail pour traiter de sujets particuliers.
 
-a)
+<sup>2</sup> La commission peut faire appel à des experts.
 
-4
+###### Art. 16 Indemnités
 
-deux membres des syndicats ouvriers;
+<sup>1</sup> Les membres de la commission ainsi que les membres des groupes de travail reçoivent une indemnité fixée par l’arrêté du Conseil d’Etat sur les indemnités de commissions du 18 juin 2008 et qui est prise en charge par le fonds.
 
-412.510
-b)
+###### Art. 17 Organe de contrôle
 
-c)
-d)
+<sup>1</sup> L’organe de contrôle est désigné par le Conseil d’Etat.
 
-quatre représentants des employeurs, dont un de l’association valaisanne des entrepreneurs (AVE) et un du fonds cantonal en faveur de
-la formation professionnelle (FCFP);
-deux représentants de l’Etat du Valais, dont le chef de service en
-charge de la formation professionnelle;
-un représentant des communes valaisannes.
+# 5 Administration du fonds
 
-Le Conseil d’Etat consulte les associations professionnelles et la Fédération des Communes valaisannes avant de nommer leurs représentants.
-3
+###### Art. 18 Compétences de l’administrateur
 
-Art. 11
+<sup>1</sup> L'administrateur est chargé de la gestion du fonds. Il a pour tâches, notamment, de:
 
-Compétences
+- a) établir les factures et encaisser les montants;
+- b) traiter les demandes ordinaires conformément aux directives établies;
+- c) exécuter les ordres de paiements;
+- d) assurer le suivi des dossiers des bénéficiaires des prestations;
+- e) tenir la comptabilité du fonds;
+- f) élaborer le rapport annuel de gestion du fonds;
+- g) préparer le budget annuel et le soumettre à la commission de gestion;
+- h) \* transmettre au Conseil d'Etat le taux de la contribution annuelle employeurs/indépendants, celui des employés ainsi que le montant de la part de l’Etat et des communes, chaque année au mois de mai;
+- i) soumettre à la commission de gestion les demandes particulières.
 
-La commission est responsable de la gestion du fonds. A cet effet, elle
-doit, en particulier:
-1
+<sup>2</sup> L'administrateur est chargé de la promotion du fonds auprès des bénéficiaires. Il a notamment pour attributions de:
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
+- a) représenter et promouvoir le fonds;
+- b) informer les organisations du monde du travail, l’Etat et les Communes.
 
-définir le cahier des charges de l'administrateur;
-ratifier le budget du fonds;
-proposer au Conseil d'Etat le taux de la contribution au fonds négocié
-entre les partenaires;
-traiter les affaires en relation avec les fonds existants;
-établir des directives internes d’application;
-s'assurer de l’application des directives émises;
-statuer sur les demandes d’aides financières dans des cas particuliers ou qui ne sont pas prévus ans les directives émises;
-approuver les comptes du fonds;
-remettre, à la fin de chaque exercice, son rapport de gestion et les
-comptes approuvés par l’organe de contrôle au Conseil d'Etat.
+<sup>3</sup> L’administrateur convoque la commission de gestion, participe aux séances avec voix consultative et tient le procès-verbal.
 
-Elle accomplit sa tâche dans l’intérêt global de la formation continue des
-adultes.
-2
+###### Art. 19 Relations avec les bénéficiaires
 
-Art. 12
+<sup>1</sup> L'administrateur assure le lien avec les bénéficiaires.
 
-Séances
+# 6 Voies de recours
 
-La commission se réunit aussi souvent que nécessaire, mais au moins
-une fois par semestre.
-1
+###### Art. 20 Recours
 
-2
+<sup>1</sup> Les décisions de l’administrateur peuvent faire l’objet d’un recours à la commission de gestion dans les 30 jours dès la notification de la décision.
 
-Trois de ses membres peuvent en demander la convocation.
+<sup>2</sup> Les décisions de la commission de gestion peuvent faire l'objet d'un recours au Conseil d'Etat, dans les 30 jours dès la notification de la décision, conformément à la loi sur la procédure et la juridiction administratives (LPJA).
 
-La commission siège valablement quand au moins cinq membres sont
-présents.
-3
+# T1 Dispositions transitoires
 
-5
+###### Art. T1-1
 
-412.510
-Art. 13
+<sup>1</sup> L’éventuel solde à disposition de la Commission cantonale de formation continue des adultes (COFCA) au 31 décembre 2020 sera reversé au Fonds cantonal pour la formation continue des adultes dès qu’il sera opérationnel. Dans l’intervalle, ce solde reste au canton.
 
-Procédure de vote
+<sup>2</sup> En 2021, la contribution cantonale au Fonds cantonal en faveur de la formation continue des adultes est fixée à 500'000 francs.
 
-Tous les membres ont un droit de vote égal. En cas d’égalité, la voix du
-président est prépondérante.
-1
+<sup>3</sup> En 2021, les communes contribuent au Fonds cantonal en faveur de la formation continue des adultes pour 100'000 francs. Les contributions communales sont réparties en fonction du nombre de résidents sur leur territoire au 31 décembre 2019.
 
-2
+<sup>4</sup> La contribution au Fonds cantonal en faveur de la formation continue des adultes est perçue dès le 1<sup>er</sup> janvier 2021 aux taux suivants:
 
-La commission prend ses décisions à la majorité des membres présents.
+- a) \* 0,02 pour mille de la masse salariale pour la part employeurs/indépendants;
+- b) 0,01 pour mille de la masse salariale pour la part employés.
 
-Art. 14
+<sup>5</sup> Les prestations accordées par la Commission cantonale de formation continue des adultes (COFCA) au moment de l’entrée en vigueur du présent règlement demeurent valables.
 
-Présidence et vice-présidence
+<sup>6</sup> Les frais de mise en œuvre du fonds sont à charge de ce dernier.
 
-1
+RCV RO/AGS 2020-100
 
-La commission se constitue elle-même.
+# Tableau des modifications par date de décision
 
-2
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 18.11.2020 | 01.01.2021 | Acte législatif | première version | RO/AGS 2020-100 |
+| 14.09.2022 | 22.04.2022 | Titre de l'acte législatif | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 1 al. 1, a) | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 2 al. 2, a) | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 2 al. 6 | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 3 al. 2 | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 10 al. 2, c) | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 18 al. 1, h) | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. T1-1 al. 4, a) | modifié | RO/AGS 2022-066 |
 
-Elle désigne son président et son vice-président.
+# Tableau des modifications par disposition
 
-Art. 15
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 18.11.2020 | 01.01.2021 | première version | RO/AGS 2020-100 |
+| Titre de l'acte législatif | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. 1 al. 1, a) | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. 2 al. 2, a) | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. 2 al. 6 | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. 3 al. 2 | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. 10 al. 2, c) | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. 18 al. 1, h) | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. T1-1 al. 4, a) | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
 
-Groupes de travail et experts
-
-La commission peut constituer des groupes de travail pour traiter de sujets particuliers.
-1
-
-2
-
-La commission peut faire appel à des experts.
-
-Art. 16
-
-Indemnités
-
-Les membres de la commission ainsi que les membres des groupes de
-travail reçoivent une indemnité fixée par l’arrêté du Conseil d’Etat sur les indemnités de commissions du 18 juin 2008 et qui est prise en charge par le
-fonds.
-1
-
-Art. 17
-1
-
-Organe de contrôle
-
-L’organe de contrôle est désigné par le Conseil d’Etat.
-
-5 Administration du fonds
-Art. 18
-
-Compétences de l’administrateur
-
-L'administrateur est chargé de la gestion du fonds. Il a pour tâches, notamment, de:
-1
-
-a)
-b)
-c)
-d)
-6
-
-établir les factures et encaisser les montants;
-traiter les demandes ordinaires conformément aux directives établies;
-exécuter les ordres de paiements;
-assurer le suivi des dossiers des bénéficiaires des prestations;
-
-412.510
-e)
-f)
-g)
-h)
-
-i)
-
-tenir la comptabilité du fonds;
-élaborer le rapport annuel de gestion du fonds;
-préparer le budget annuel et le soumettre à la commission de gestion;
-transmettre au Conseil d'Etat le taux de la contribution annuelle em ployeurs / employés ainsi que le montant de la part de l’Etat et des
-communes, chaque année au mois de mai;
-soumettre à la commission de gestion les demandes particulières.
-
-L'administrateur est chargé de la promotion du fonds auprès des bénéficiaires. Il a notamment pour attributions de:
-2
-
-a)
-b)
-
-représenter et promouvoir le fonds;
-informer les organisations du monde du travail, l’Etat et les Communes.
-
-L’administrateur convoque la commission de gestion, participe aux
-séances avec voix consultative et tient le procès-verbal.
-3
-
-Art. 19
-1
-
-Relations avec les bénéficiaires
-
-L'administrateur assure le lien avec les bénéficiaires.
-
-6 Voies de recours
-Art. 20
-
-Recours
-
-Les décisions de l’administrateur peuvent faire l’objet d’un recours à la
-commission de gestion dans les 30 jours dès la notification de la décision.
-1
-
-Les décisions de la commission de gestion peuvent faire l'objet d'un recours au Conseil d'Etat, dans les 30 jours dès la notification de la décision,
-conformément à la loi sur la procédure et la juridiction administratives
-(LPJA).
-2
-
-7
-
-412.510
-T1 Dispositions transitoires
-Art. T1-1
-L’éventuel solde à disposition de la Commission cantonale de formation
-continue des adultes (COFCA) au 31 décembre 2020 sera reversé au
-Fonds cantonal pour la formation continue des adultes dès qu’il sera opérationnel. Dans l’intervalle, ce solde reste au canton.
-1
-
-En 2021, la contribution cantonale au Fonds cantonal en faveur de la formation continue des adultes est fixée à 500'000 francs.
-2
-
-En 2021, les communes contribuent au Fonds cantonal en faveur de la
-formation continue des adultes pour 100'000 francs. Les contributions communales sont réparties en fonction du nombre de résidents sur leur territoire au 31 décembre 2019.
-3
-
-La contribution au Fonds cantonal en faveur de la formation continue des
-adultes est perçue dès le 1er janvier 2021 aux taux suivants:
-4
-
-a)
-b)
-
-0,02 pour mille de la masse salariale pour la part employeurs;
-0,01 pour mille de la masse salariale pour la part employés.
-
-Les prestations accordées par la Commission cantonale de formation
-continue des adultes (COFCA) au moment de l’entrée en vigueur du présent règlement demeurent valables.
-5
-
-6
-
-8
-
-Les frais de mise en œuvre du fonds sont à charge de ce dernier.
-
-412.510
-
-Tableau des modifications par date de décision
-Décision
-18.11.2020
-
-Entrée en
-vigueur
-01.01.2021
-
-Elément
-
-Modification
-
-Source publication
-
-Acte législatif
-
-première
-version
-
-RO/AGS 2020-100
-
-9
-
-412.510
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-18.11.2020
-
-10
-
-Entrée en
-vigueur
-01.01.2021
-
-Modification
-
-Source publication
-
-première
-version
-
-RO/AGS 2020-100
+[^1]: Dans le présent règlement, toute désignation de personne, de statut ou de fonction, vise indifféremment l’homme ou la femme.
