@@ -4,8 +4,8 @@ sr: "0.351.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/831_871_866"
 title: "Europäisches Übereinkommen vom 20. April 1959 über die Rechtshilfe in Strafsachen"
 lang: "de"
-version: "2013-01-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20130116/de/xml/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20130116-de-xml-1.xml"
+version: "2022-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20220422/de/xml/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20220422-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Europäisches Übereinkommen <br>über die Rechtshilfe in Strafsachen
 
 Abgeschlossen in Strassburg am 20. April 1959 <br>Von der Bundesversammlung genehmigt am 27. September 1966[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 1966 <br>In Kraft getreten für die Schweiz am 20. März 1967
 
-(Stand am 16. Januar 2013)
+(Stand am 22. April 2022)
 
 *Präambel*
 
@@ -287,7 +287,7 @@ Geschehen zu Strassburg, am 20. April 1959, in französischer und englischer Spr
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 1. April 2010
+Geltungsbereich am 22. April 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -317,15 +317,15 @@ Geltungsbereich am 1. April 2010
 | Litauen* | 17. April | 1997 | 16. Juli | 1997 |
 | Luxemburg* | 18. November | 1976 | 16. Februar | 1977 |
 | Malta* | 3. März | 1994 | 1. Juni | 1994 |
-| Mazedonien | 28. Juli | 1999 | 26. Oktober | 1999 |
 | Moldau* | 4. Februar | 1998 | 5. Mai | 1998 |
 | Monaco* | 19. März | 2007 | 17. Juni | 2007 |
 | Montenegro* | 6. Juni | 2006 N | 6. Juni | 2006 |
 | Niederlande* | 14. Februar | 1969 | 15. Mai | 1969 |
 | [tab]Aruba* | 21. Juli | 1993 | 21. Juli | 1993 |
 | Curaçao* | 21. Juli | 1993 | 21. Juli | 1993 |
-| Karibische Gebiete (Bonaire,<br> Sint Eustatius und Saba)* | 21. Juli | 1993 | 21. Juli | 1993 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba)* | 21. Juli | 1993 | 21. Juli | 1993 |
 | Sint Maarten* | 21. Juli | 1993 | 21. Juli | 1993 |
+| Nordmazedonien | 28. Juli | 1999 | 26. Oktober | 1999 |
 | Norwegen* | 14. März | 1962 | 12. Juni | 1962 |
 | Österreich* | 2. Oktober | 1968 | 31. Dezember | 1968 |
 | Polen* | 19. März | 1996 | 17. Juni | 1996 |
@@ -348,7 +348,7 @@ Geltungsbereich am 1. April 2010
 | [tab]Insel Man | 27. Juni | 2003 | 8. Oktober | 2003 |
 | [tab]Jersey* | 27. Juni | 2008 | 2. Oktober | 2008 |
 | Zypern* | 24. Februar | 2000 | 24. Mai | 2000 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 # Vorbehalte und Erklärungen
 
@@ -388,6 +388,10 @@ Artikel 2
 
 *Artikel 16 Absatz 2.* Die Schweiz verlangt, dass an die schweizerischen Behörden gerichtete Rechtshilfeersuchen und deren Anlagen, mit Ausnahme der Ersuchen um Zustellung einer Vorladung, soweit sie nicht in deutscher, französischer oder italienischer Sprache abgefasst sind, mit einer Übersetzung in eine dieser Sprachen zu versehen sind.
 
+*Erklärung der Schweiz vom 1.2.2022 als Reaktion auf die Erklärungen der Teilnehmerstaaten der Europäischen Staatsanwaltschaft zur Benennung der Europäischen Staatsanwaltschaft als Justizbehörde*[^14]
+
+Der englische und französische Text der Schweizer Erklärung ist auf der Website des Europarates unter http://conventions.coe.int abrufbar oder bei der Direktion für Völkerrecht (DV), Sektion Staatsverträge, 3003 Bern, erhältlich.
+
 [^1]: AS 1967 805
 [^2]: SR 0.353.1
 [^3]: Siehe jedoch Art. 1 des Zweiten Zusatzprotokolls vom 8. Nov. 2001 (SR 0.351.12).
@@ -401,3 +405,4 @@ Artikel 2
 [^11]: Art. 3 des BB vom 27. Sept. 1966 (AS 1967 805), des BB vom 4. Juni 1984 (AS 1986 322) und Art. 1 des BB vom 21. März 1996 (AS 1999 1351).
 [^12]: Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [^13]: SR 0.353.1
+[^14]: AS 2022 269
