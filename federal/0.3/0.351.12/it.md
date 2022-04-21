@@ -4,8 +4,8 @@ sr: "0.351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/46"
 title: "Secondo Protocollo addizionale dell' 8 novembre 2001 alla Convenzione europea di assistenza giudiziaria in materia penale"
 lang: "it"
-version: "2020-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20201029/it/xml/fedlex-data-admin-ch-eli-cc-2005-46-20201029-it-xml-1.xml"
+version: "2022-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20220422/it/xml/fedlex-data-admin-ch-eli-cc-2005-46-20220422-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Secondo Protocollo addizionale<br>alla Convenzione europea di assistenza giudiziaria<br>in materia penale
 
-Concluso a Strasburgo l’8 novembre 2001
+Concluso a Strasburgo l’8 novembre 2001<br>Approvato dall’Assemblea federale il 19 marzo 2004[^1]<br>Strumento di ratifica depositato dalla Svizzera il 4 ottobre 2004<br>Entrato in vigore per la Svizzera il 1° febbraio 2005
 
-Approvato dall’Assemblea federale il 19 marzo 2004[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 4 ottobre 2004
-
-Entrato in vigore per la Svizzera il 1° febbraio 2005
-
-(Stato 29 ottobre 2020)
+(Stato 22 aprile 2022)
 
 Gli Stati membri del Consiglio d’Europa,
 
@@ -501,7 +495,7 @@ Fatto a Strasburgo, l’8 novembre 2001, nelle lingue francese e inglese, i cui 
 
 (Seguono le firme)
 
-Campo d’applicazione il 29 ottobre 2020
+Campo d’applicazione il 22 aprile 2022
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -547,7 +541,7 @@ Campo d’applicazione il 29 ottobre 2020
 | Turchia<sup>*</sup> | 11 luglio | 2016 | 1° novembre | 2016 |
 | Ucraina<sup>*</sup> | 14 settembre | 2011 | 1° gennaio | 2012 |
 | Ungheria | 9 gennaio | 2018 | 1° maggio | 2018 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.. |  |  |  |  |
 
 Dichiarazioni
 
@@ -613,9 +607,14 @@ Art. 27 (Autorità amministrative)
 
 La Svizzera dichiara che sono considerate autorità amministrative svizzere ai sensi dell’articolo 1 paragrafo 3 della Convenzione i servizi amministrativi della Confederazione e dei Cantoni i quali, in virtù del diritto federale o cantonale, possono perseguire reati e, conclusa l’inchiesta, chiedere l’apertura di una procedura giudiziaria che può sfociare in una condanna penale.
 
+Dichiarazione svizzera dell’1.2.2022 in reazione alle dichiarazioni degli Stati partecipanti alla Procura europea sulla designazione di quest’ultima come autorità giudiziaria[^7]
+
+Il testo, in francese e inglese, della Dichiarazione svizzera può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+
 [^1]: RU 2005 331
 [^2]: RS 0.192.030
 [^3]: RS 0.351.1
 [^4]: Non pubblicato nella RU.
 [^5]: RS 0.101
 [^6]: RS 0.235.1
+[^7]: RU 2022 269
