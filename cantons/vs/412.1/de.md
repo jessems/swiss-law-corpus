@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "412.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "de"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/412.1/versions/1731/show_as_json"
+version: "2022-04-22"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.1/versions/3047/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19266"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Berufsbildung
 
 (EGBBG)
 
-vom 13.06.2008 (Stand 01.01.2012)
+vom 13.06.2008 (Stand 22.04.2022)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -75,7 +75,7 @@ verordnet:
 
 ###### Art. 6 Qualitätsentwicklung
 
-<sup>1</sup> Die Anbieter von Berufsbildung stellen die Qualitätsentwicklung gemäss der Liste mit den Methoden des Bundesamtes für Berufsbildung und Technologie (nachstehend: BBT) für jeden der betreffenden Ausbildungssektoren sicher. Sie beachten die Qualitätsnormen, die vom BBT und allenfalls vom Departement herausgegeben werden.
+<sup>1</sup> Die Anbieter von Berufsbildung stellen die Qualitätsentwicklung gemäss den Methoden auf der Liste des Staatssekretariats für Bildung, Forschung und Innovation (nachstehend: SBFI) für jeden der betreffenden Ausbildungssektoren sicher. Sie beachten die Qualitätsnormen, die vom SBFI und allenfalls vom Departement herausgegeben werden. \*
 
 ###### Art. 7 Übergang - Berufsprojekt
 
@@ -118,7 +118,7 @@ verordnet:
 
 ###### Art. 14 Staatsrat
 
-<sup>1</sup> Die Berufsbildung untersteht der Leitung und der Oberaufsicht des Staatsrates, welcher diese über das Departement für Erziehung, Kultur und Sport (nachstehend: das Departement) ausübt.
+<sup>1</sup> Die Berufsbildung untersteht der Leitung und der Oberaufsicht des Staatsrates, der diese über das für die Bildung zuständige Departement (nachstehend: das Departement) ausübt. \*
 
 <sup>2</sup> Der Staatsrat sorgt für den Vollzug des Bundesrechts, der interkantonalen Vereinbarungen und des kantonalen Rechts. Er erlässt die nötigen Ausführungsbestimmungen.
 
@@ -142,7 +142,7 @@ verordnet:
 
 <sup>1</sup> Das Departement ist die zuständige Behörde in allen Fällen, in denen nicht ausdrücklich ein anderes Organ bezeichnet wird.
 
-<sup>2</sup> Der Departementsvorsteher kann mit einem veröffentlichten Entscheid gewisse Zuständigkeiten dem Chef der Dienststelle für Berufsbildung delegieren.
+<sup>2</sup> Der Departementsvorsteher kann mit einem veröffentlichten Entscheid gewisse Zuständigkeiten an die für die Anwendung des vorliegenden Gesetzes zuständigen Dienstchefs delegieren. \*
 
 ###### Art. 17 Dienststelle für Berufsbildung
 
@@ -162,21 +162,30 @@ verordnet:
 - j) den Lernenden von den Fächern des obligatorischen Unterrichts und von der entsprechenden Prüfung zu befreien;
 - k) die Aufnahmekapazität in den Schulen für die Vollzeitausbildung festzusetzen;
 - l) die Grundsätze bei der Zulassung von Personen in Ausbildung, die nicht im Kanton wohnhaft sind, festzulegen;
-- m) das Angebot im Bereich der berufsorientierten Weiterbildung zu koordinieren und dafür zu sorgen, dass es den Bedürfnissen entspricht;
-- n) dafür zu sorgen, dass die Beratung mit den arbeitsmarktlichen Massnahmen koordiniert wird;
-- o) die privaten Institutionen, die vom Staatsrat zugelassen sind, zu beaufsichtigen und deren Qualität der schulischen und praktischen Ausbildungen sicherzustellen.
+- m) \* …
+- n) \* …
+- o) \* das Eingangsportal Berufsabschluss für Erwachsene zu verwalten, das auf eine nicht-formale Zertifizierung oder Anrechnung bereits erbrachter Bildungsleistungen abzielt, die in Zusammenarbeit mit Berufsverbänden durchgeführt werden;
 - p) Lehrstellen in Zusammenarbeit mit anderen Anbietern von Berufsbildung zu fördern;
 - q) die kommunalen- oder interkommunalen Lehrlingskommissionen des Wohnorts der Lernenden im Falle einer Vertragsauflösung zu informieren.
 
+###### Art. 17a \* Die für Beratung und Weiterbildung von Erwachsenen zuständige Dienststelle
+
+<sup>1</sup> Die für Beratung und Weiterbildung von Erwachsenen zuständige Dienststelle hat folgende Kompetenzen:
+
+- a) das Angebot im Bereich der berufsorientierten Weiterbildung zu koordinieren und dafür zu sorgen, dass es den Bedürfnissen entspricht;
+- b) dafür zu sorgen, dass die Beratung mit den arbeitsmarktlichen Massnahmen koordiniert wird.
+
 ###### Art. 18 Verschiedene Zusammenarbeit
 
-<sup>1</sup> Im Rahmen der Durchlässigkeit des kantonalen Bildungssystems arbeitet die DB mit den anderen Dienststellen des Departements, namentlich mit der Dienststelle für Unterrichtswesen bei Vorbereitungsmassnahmen und mit der Dienststelle für tertiäre Bildung, zusammen.
+<sup>1</sup> Im Rahmen der Durchlässigkeit des kantonalen Bildungssystems arbeitet die DB bei Vorbereitungsmassnahmen mit den anderen Dienststellen des Departements, namentlich mit der Dienststelle für Unterrichtswesen, zusammen. \*
 
-<sup>2</sup> Die DB arbeitet mit den Dienststellen der anderen Departemente zusammen, namentlich mit denjenigen, die für die Beschäftigung, die Integration, die Wirtschaft, die Gesundheit und die berufliche Wiedereingliederung zuständig sind.
+<sup>2</sup> Die DB arbeitet insbesondere mit den kantonalen Dienststellen zusammen, die für Beschäftigung, Integration, Wirtschaft, Gesundheit und berufliche Wiedereingliederung zuständig sind. \*
+
+<sup>3</sup> Die für Beratung und Weiterbildung von Erwachsenen zuständige Dienststelle arbeitet mit der DB, der Dienststelle für Unterrichtswesen und den anderen kantonalen Dienststellen zusammen. \*
 
 ###### Art. 19 Beschwerde
 
-<sup>1</sup> Gegen Verfügungen der DB im Zusammenhang mit Artikel 17 kann innert 30 Tagen nach Eröffnung beim Vorsteher des Departements Beschwerde geführt werden; sein Entscheid ist endgültig.
+<sup>1</sup> Gegen Verfügungen im Zusammenhang mit den Artikeln 17 und 17a kann innert 30 Tagen nach deren Eröffnung beim Departementsvorsteher Beschwerde eingereicht werden; sein Entscheid ist endgültig. \*
 
 <sup>2</sup> Gegen Verfügungen des Departements kann innert 30 Tagen nach Eröffnung beim Staatsrat Beschwerde geführt werden.
 
@@ -204,7 +213,7 @@ verordnet:
 
 <sup>3</sup> Die Beratung bietet ständige Leistungen in den diversen öffentlichen Schulen der Sekundarstufe I und II an und betreibt in jeder sozioökonomischen Region ein Berufsinformationszentrum (BIZ) für Erwachsene. Der Staatsrat kann die Tätigkeit eines BIZ jedoch auf mehrere Regionen ausdehnen.
 
-<sup>4</sup> Das BIZ kann die Beratung und die Neuorientierung von Erwachsenen, insbesondere von Arbeitssuchenden, auf Anordnung der regionalen Arbeitsvermittlungszentren (RAV) anbieten. Es nimmt eine berufliche Standortbestimmung vor und stellt mit den Berufsverbänden die erworbenen Kenntnisse fest.
+<sup>4</sup> Die BIZ können die Beratung und die Neuorientierung von Erwachsenen, insbesondere von Arbeitssuchenden, auf Anordnung der regionalen Arbeitsvermittlungszentren (RAV) anbieten. Sie nehmen insbesondere eine berufliche Standortbestimmung vor. \*
 
 <sup>5</sup> Diese Leistungen werden einzeln oder gruppenweise erbracht.
 
@@ -222,11 +231,11 @@ verordnet:
 
 ###### Art. 22 Kantonale Berufsbildungskommission
 
-<sup>1</sup> Die kantonale Kommission besteht aus 13 bis 17 vom Staatsrat ernannten Mitgliedern. Der Vorsteher des Departements für Erziehung, Kultur und Sport und der Chef der DB sind von Amtes wegen Mitglieder der Kommission.
+<sup>1</sup> Die kantonale Kommission besteht aus 13 bis 17 vom Staatsrat ernannten Mitgliedern. Der Departementsvorsteher, der Chef der DB und der Chef der für Beratung und Weiterbildung von Erwachsenen zuständigen Dienststelle sind von Amtes wegen Mitglieder der Kommission. \*
 
 <sup>2</sup> Die wichtigsten Wirtschaftszweige des Kantons Wallis sind vertreten. Ein Vertreter des beruflichen Unterrichtes, ein Vertreter der Beratung und ein Vertreter der Sonderschulen sind ebenfalls Mitglied der Kommission. Die Verordnung umschreibt die Aufteilung nach regionalen und sprachlichen Eigenheiten.
 
-<sup>3</sup> Den Vorsitz führt der Vorsteher des Departements für Erziehung, Kultur und Sport und, in seiner Abwesenheit, der Chef der DB, der Sekretär der Kommission ist.
+<sup>3</sup> Den Vorsitz führt der Departementsvorsteher und, in seiner Abwesenheit, der Chef der DB, der Sekretär der Kommission ist. \*
 
 <sup>4</sup> Die Kommission kann aus ihrer Mitte Unterkommissionen bestellen.
 
@@ -313,7 +322,7 @@ verordnet:
 <sup>1</sup> Die berufliche Grundbildung besteht aus:
 
 - a) Bildung in beruflicher Praxis;
-- b) allgemeiner und berufskundlicher schulischer Bildung gemäss den Vorschriften des BBT;
+- b) \* allgemeiner und berufskundlicher schulischer Bildung gemäss den Vorschriften des SBFI;
 - c) Ergänzung der Bildung in beruflicher Praxis und schulischer Bildung, wo die zu erlernende Berufstätigkeit dies erfordert.
 
 ###### Art. 32 Lernorte
@@ -354,7 +363,7 @@ verordnet:
 
 ###### Art. 37 Bildungsverordnungen
 
-<sup>1</sup> Das BBT erlässt Bildungsverordnungen für den Bereich der beruflichen Grundbildung.
+<sup>1</sup> Das SBFI erlässt pro Beruf Bildungsverordnungen für den Bereich der beruflichen Grundbildung. \*
 
 ###### Art. 38 Gesundheit
 
@@ -560,7 +569,7 @@ verordnet:
 
 ###### Art. 64 Prüfungen
 
-<sup>1</sup> Die beruflichen Qualifikationen, die in der beruflichen Grundbildung erworben wurden, werden nachgewiesen durch eine Gesamtprüfung, eine Verbindung von Teilprüfungen oder durch andere vom BBT anerkannte Qualifikationsverfahren. Das BBT regelt ausserdem die Zulassungsvoraussetzungen für die Qualifikationsverfahren.
+<sup>1</sup> Die beruflichen Qualifikationen, die in der beruflichen Grundbildung erworben wurden, werden nachgewiesen durch eine Gesamtprüfung, eine Verbindung von Teilprüfungen oder durch andere vom SBFI anerkannte Qualifikationsverfahren. Das SBFI regelt ausserdem die Zulassungsvoraussetzungen für die Qualifikationsverfahren. \*
 
 ###### Art. 65 Wiederholungen
 
@@ -588,7 +597,7 @@ verordnet:
 
 <sup>1</sup> Das Departement sorgt dafür, dass die Qualifikationsverfahren durchgeführt werden.
 
-<sup>2</sup> Die Lehrabschlussprüfungen werden organisiert von der DB oder von der Organisation der Arbeitswelt, die vom BBT dazu ermächtigt wurde (Art. 40 Abs. 2 BBG).
+<sup>2</sup> Die Lehrabschlussprüfungen werden von der DB oder von der Organisation der Arbeitswelt, die vom SBFI dazu ermächtigt wurde (Art. 40 Abs. 2 BBG), organisiert. \*
 
 ###### Art. 69 Prüfungssessionen
 
@@ -622,13 +631,13 @@ verordnet:
 
 <sup>1</sup> Im Rahmen der Qualifikationsverfahren werden die formalisiert oder nicht formalisiert erworbenen Erfahrungen, namentlich durch Berufstätigkeit, nicht berufliche Tätigkeit oder den Besuch eines Bildungsgangs, berücksichtigt.
 
-<sup>2</sup> Die Berufsberatung hilft den Personen, gemäss den Verfahren, die in der Verordnung festgelegt werden, die Bilanz ihrer Kompetenzen und Qualifikationen zu erstellen. Die DB kann diese Aufgabe privaten Beratungsorganen übertragen.
+<sup>2</sup> Das Eingangsportal Berufsabschluss für Erwachsene hilft den Personen, gemäss den Verfahren, die in der Verordnung festgelegt werden, eine Bilanz ihrer Kompetenzen und Qualifikationen zu erstellen. Die DB kann diese Aufgabe privaten Beratungsorganen übertragen. \*
 
 <sup>3</sup> Die Anrechnung bereits erbrachter Bildungsleistungen verläuft gemäss der Verordnung. Die interkantonalen Vereinbarungen bleiben vorbehalten.
 
 ###### Art. 74 Beschwerde
 
-<sup>1</sup> Im Falle von Übertretung gesetzlicher Vorschriften kann beim Vorsteher des Departements innert 30 Tagen nach Eingang der Ergebnisse der Qualifikationsverfahren nach den Formvorschriften des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege Beschwerde eingereicht werden. Sein Entscheid ist endgültig.
+<sup>1</sup> Bei einer Übertretung gesetzlicher Vorschriften kann beim Vorsteher des Departements innert 30 Tagen nach Eingang der Ergebnisse der Qualifikationsverfahren nach den Formvorschriften des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege Beschwerde eingereicht werden. \*
 
 <sup>2</sup> Gegen die Noten der Berufsfachschule oder andere Qualifikationen, die in die Lehrabschlussprüfung einbezogen werden, darf innert 30 Tagen ab Zustellung des fraglichen Ergebnisses nach den Formvorschriften des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege bei der DB Beschwerde geführt werden. Deren Entscheid ist endgültig.
 
@@ -731,7 +740,7 @@ verordnet:
 
 ###### Art. 84 Organisation
 
-<sup>1</sup> Im Einvernehmen mit den Organisationen der Arbeitswelt kann der Kanton über die Berufsfachschulen Vorbereitungskurse auf die Prüfungen nach dem vorhergehenden Artikel anbieten.
+<sup>1</sup> Im Einvernehmen mit den Organisationen der Arbeitswelt kann der Kanton über die zuständige Dienststelle Vorbereitungskurse auf die Prüfungen gemäss vorhergehendem Artikel anbieten. \*
 
 ###### Art. 85 Höhere Fachschulen
 
@@ -745,9 +754,9 @@ verordnet:
 
 <sup>1</sup> Wer die eidgenössische Berufsprüfung bestanden hat, erhält einen Fachausweis. Wer die eidgenössische höhere Fachprüfung bestanden hat, erhält ein Diplom.
 
-<sup>2</sup> Der Fachausweis und das Diplom werden vom BBT ausgestellt.
+<sup>2</sup> Der Fachausweis und das Diplom werden vom SBFI ausgestellt. \*
 
-<sup>3</sup> Das BBT führt ein öffentliches Register mit den Namen der Inhaber der Fachausweise und der Diplome.
+<sup>3</sup> Das SBFI führt ein öffentliches Register mit den Namen der Inhaber der Fachausweise und der Diplome. \*
 
 # 8 Kapitel Berufsorientierte Weiterbildung
 
@@ -789,9 +798,9 @@ verordnet:
 
 <sup>6</sup> Für die Fälle, die in diesem Gesetz nicht ausdrücklich erwähnt wurden, kann der Staatsrat Gebühren und Abgaben festlegen; diese werden im Amtsblatt veröffentlicht.
 
-###### Art. 92 Zusammenarbeit mit dem BBT
+###### Art. 92 Zusammenarbeit mit dem SBFI \*
 
-<sup>1</sup> Die DB ist die Vollzugsinstanz, welche die Verantwortung für eine Zusammenarbeit mit dem BBT trägt, insbesondere bezüglich der Ausführung des Bundesgesetzes, der Hinterlegung der Projekte und der Subventionierungsgesuche. Sie verwaltet, in den Grenzen ihres Zuständigkeitsbereiches liegenden Kompetenzen, die Bundesbeiträge betreffend die Berufsbildung.
+<sup>1</sup> Die DB ist für die Zusammenarbeit mit dem SBFI verantwortlich, insbesondere für die Ausführung des Bundesgesetzes, die Hinterlegung der Projekte und die Subventionierungsgesuche. Sie verwaltet, im Rahmen der ihr zugeteilten Kompetenzen, die Bundesbeiträge betreffend die Berufsbildung. \*
 
 ###### Art. 93 \* …
 
@@ -855,13 +864,63 @@ CSW BO/Abl. 29/2008, 51/2008
 | 15.09.2011 | 01.01.2012 | Art. 93 | aufgehoben | BO/Abl. 38/2011, 52/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 96 Abs. 2 | geändert | BO/Abl. 38/2011, 52/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 96 Abs. 3 | geändert | BO/Abl. 38/2011, 52/2011 |
+| 16.12.2021 | 22.04.2022 | Art. 6 Abs. 1 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 14 Abs. 1 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 16 Abs. 2 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 17 Abs. 2, m) | aufgehoben | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 17 Abs. 2, n) | aufgehoben | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 17 Abs. 2, o) | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 17a | eingefügt | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 18 Abs. 1 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 18 Abs. 2 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 18 Abs. 3 | eingefügt | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 19 Abs. 1 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 21 Abs. 4 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 22 Abs. 1 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 22 Abs. 3 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 31 Abs. 1, b) | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 37 Abs. 1 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 64 Abs. 1 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 68 Abs. 2 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 73 Abs. 2 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 74 Abs. 1 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 84 Abs. 1 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 87 Abs. 2 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 87 Abs. 3 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 92 | Titel geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 92 Abs. 1 | geändert | RO/AGS 2022-057, 2022-058 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 13.06.2008 | 01.09.2008 | Erstfassung | BO/Abl. 29/2008, 51/2008 |
+| Art. 6 Abs. 1 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 14 Abs. 1 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 16 Abs. 2 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 17 Abs. 2, m) | 16.12.2021 | 22.04.2022 | aufgehoben | RO/AGS 2022-057, 2022-058 |
+| Art. 17 Abs. 2, n) | 16.12.2021 | 22.04.2022 | aufgehoben | RO/AGS 2022-057, 2022-058 |
+| Art. 17 Abs. 2, o) | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 17a | 16.12.2021 | 22.04.2022 | eingefügt | RO/AGS 2022-057, 2022-058 |
+| Art. 18 Abs. 1 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 18 Abs. 2 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 18 Abs. 3 | 16.12.2021 | 22.04.2022 | eingefügt | RO/AGS 2022-057, 2022-058 |
+| Art. 19 Abs. 1 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 21 Abs. 4 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 22 Abs. 1 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 22 Abs. 3 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 31 Abs. 1, b) | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 37 Abs. 1 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
 | Art. 58 | 15.09.2011 | 01.01.2012 | aufgehoben | BO/Abl. 38/2011, 52/2011 |
+| Art. 64 Abs. 1 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 68 Abs. 2 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 73 Abs. 2 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 74 Abs. 1 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 84 Abs. 1 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 87 Abs. 2 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 87 Abs. 3 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 92 | 16.12.2021 | 22.04.2022 | Titel geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 92 Abs. 1 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
 | Art. 93 | 15.09.2011 | 01.01.2012 | aufgehoben | BO/Abl. 38/2011, 52/2011 |
 | Art. 96 Abs. 2 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
 | Art. 96 Abs. 3 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |

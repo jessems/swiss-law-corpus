@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "412.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/412.1/versions/1731/show_as_json"
+version: "2022-04-22"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.1/versions/3047/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19266"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application de la loi fédérale sur la formation professionnelle
 
 (LALFPr)
 
-du 13.06.2008 (état 01.01.2012)
+du 13.06.2008 (état 22.04.2022)
 
 Le Grand Conseil du canton du Valais
 
@@ -75,7 +75,7 @@ ordonne:
 
 ###### Art. 6 Développement de la qualité
 
-<sup>1</sup> Les prestataires de la formation professionnelle assurent le développement de la qualité conformément aux méthodes listées par l'Office fédéral de la formation professionnelle et de la technologie (ci-après: OFFT) pour chacun des secteurs concernés de la formation. Ils se conforment aux normes de qualité édictées par l'OFFT et, le cas échéant, par le département.
+<sup>1</sup> Les prestataires de la formation professionnelle assurent le développement de la qualité conformément aux méthodes listées par le Secrétariat d'Etat à la formation, à la recherche et à l'innovation (ci-après: SEFRI) pour chacun des secteurs concernés de la formation. Ils se conforment aux normes de qualité édictées par le SEFRI et, le cas échéant, par le département. \*
 
 ###### Art. 7 Transition - Projet professionnel
 
@@ -118,7 +118,7 @@ ordonne:
 
 ###### Art. 14 Conseil d'Etat
 
-<sup>1</sup> La formation professionnelle est placée sous la direction et la haute surveillance du Conseil d'Etat qui l'exerce par le Département en charge de l'éducation, de la culture et du sport (ci-après: le département).
+<sup>1</sup> La formation professionnelle est placée sous la direction et la haute surveillance du Conseil d'Etat qui l'exerce par le département en charge de la formation (ci-après: le département). \*
 
 <sup>2</sup> Le Conseil d'Etat pourvoit à l'exécution du droit fédéral, des conventions intercantonales et du droit cantonal. Il arrête les dispositions d'application nécessaires.
 
@@ -142,7 +142,7 @@ ordonne:
 
 <sup>1</sup> Le département est l'autorité compétente dans tous les cas où un autre organe n'est pas expressément désigné.
 
-<sup>2</sup> Le chef du département peut déléguer certaines de ses compétences au chef du Service de la formation professionnelle par une décision rendue publique.
+<sup>2</sup> Le chef du département peut déléguer certaines de ses compétences aux chefs de service en charge de l'application de la présente loi par une décision rendue publique. \*
 
 ###### Art. 17 Service de la formation professionnelle
 
@@ -162,21 +162,30 @@ ordonne:
 - j) de dispenser l'apprenti des branches de l'enseignement obligatoire et de le libérer de l'examen y relatif;
 - k) de fixer la capacité d'accueil dans les établissements scolaires pour les filières à plein temps;
 - l) de définir les principes en matière d'admission de personnes en formation non domiciliées dans le canton;
-- m) de coordonner l'offre de formation continue à des fins professionnelles et de veiller à ce qu'elle réponde aux besoins;
-- n) de veiller à coordonner l'orientation avec les mesures relatives au marché du travail;
-- o) de surveiller les institutions privées agréées par le Conseil d'Etat et de s'assurer de la qualité des formations scolaire et pratique qui y sont dispensées.
+- m) \* …
+- n) \* …
+- o) \* de gérer le portail de certification professionnelle pour adultes visant la certification non formelle ou la validation d'acquis qui sont effectuées en collaboration avec les associations professionnelles;
 - p) de promouvoir en collaboration avec les autres prestataires de la formation professionnelle l'offre de places d'apprentissage;
 - q) d'informer les commissions communales ou intercommunales d'apprentissage de domicile des apprentis en cas de rupture de contrat.
 
+###### Art. 17a \* Service en charge de l'orientation et de la formation continue des adultes
+
+<sup>1</sup> Le service en charge de l'orientation et de la formation continue des adultes a pour compétences:
+
+- a) de coordonner l'offre de formation continue à des fins professionnelles et de veiller à ce qu'elle réponde aux besoins;
+- b) de veiller à coordonner l'orientation avec les mesures relatives au marché du travail.
+
 ###### Art. 18 Collaborations diverses
 
-<sup>1</sup> Dans le cadre de la perméabilité du système éducatif cantonal, le SFOP collabore avec les autres services du département, notamment avec celui de l'enseignement en matière de mesures préparatoires, et avec celui de la formation tertiaire.
+<sup>1</sup> Dans le cadre de la perméabilité du système éducatif cantonal, le SFOP collabore avec les autres services du département, notamment avec celui de l'enseignement en matière de mesures préparatoires. \*
 
-<sup>2</sup> Le SFOP collabore avec les services des autres départements singulièrement avec ceux en charge de l'emploi, de l'intégration, de l'économie, de la santé et de la réinsertion professionnelle.
+<sup>2</sup> Le SFOP collabore notamment avec les services cantonaux en charge de l'emploi, de l'intégration, de l'économie, de la santé et de la réinsertion professionnelle. \*
+
+<sup>3</sup> Le service en charge de l'orientation et de la formation continue des adultes collabore avec le SFOP, le Service de l'enseignement ainsi que les autres services cantonaux. \*
 
 ###### Art. 19 Recours
 
-<sup>1</sup> Les décisions du SFOP, en relation avec l'article 17, sont susceptibles de recours dans les trente jours dès leur notification au chef du département qui statue définitivement.
+<sup>1</sup> Les décisions, en relation avec les articles 17 et 17a, sont susceptibles de recours dans les 30 jours dès leur notification au chef du département qui statue définitivement. \*
 
 <sup>2</sup> Les décisions du département sont susceptibles de recours au Conseil d'Etat dans les trente jours dès leur notification.
 
@@ -204,7 +213,7 @@ ordonne:
 
 <sup>3</sup> L'orientation gère des permanences dans les divers établissements scolaires publics du secondaire I et II et exploitent un centre d'information et d'orientation pour adultes (CIO) par région socio-économique. Le Conseil d'Etat peut cependant étendre l'activité d'un CIO à plusieurs régions.
 
-<sup>4</sup> Les CIO peuvent assurer l'orientation et la réorientation des adultes, notamment des personnes en recherche d'emploi, sur mandat des offices régionaux de placements (ORP). Ils établissent en particulier des bilans professionnels et élaborent avec les associations professionnelles concernées les validations d'acquis.
+<sup>4</sup> Les CIO peuvent assurer l'orientation et la réorientation des adultes, notamment des personnes en recherche d'emploi, sur mandat des offices régionaux de placements (ORP). Ils établissent en particulier des bilans professionnels. \*
 
 <sup>5</sup> Ces prestations s'effectuent de manière individualisée ou en groupes.
 
@@ -222,11 +231,11 @@ ordonne:
 
 ###### Art. 22 Commission cantonale de la formation professionnelle
 
-<sup>1</sup> La commission cantonale se compose de 13 à 17 membres nommés par le Conseil d'Etat. Le chef du Département de l'éducation, de la culture et du sport et le chef du SFOP en font partie de droit.
+<sup>1</sup> La commission cantonale se compose de 13 à 17 membres nommés par le Conseil d'Etat. Le chef du département, le chef du SFOP et le chef du service en charge de l'orientation et de la formation continue des adultes en font partie de droit. \*
 
 <sup>2</sup> Les secteurs principaux de l'économie valaisanne y sont représentés. Un représentant de l'enseignement professionnel, un représentant de l'orientation scolaire et professionnelle et un représentant des institutions spécialisées font également partie de cette commission. L'ordonnance précise la répartition compte tenu du facteur régional et linguistique.
 
-<sup>3</sup> La commission est présidée par le chef du Département de l'éducation, de la culture et du sport ou, en son absence, par le chef du SFOP qui en est le secrétaire.
+<sup>3</sup> La commission est présidée par le chef du département ou, en son absence, par le chef du SFOP qui en est le secrétaire. \*
 
 <sup>4</sup> Elle peut créer en son sein des sous-commissions.
 
@@ -313,7 +322,7 @@ ordonne:
 <sup>1</sup> La formation professionnelle initiale comprend:
 
 - a) une formation à la pratique professionnelle;
-- b) une formation scolaire, composée d'une partie spécifique à la profession et d'une partie de culture générale dispensée selon les prescriptions de l'OFFT;
+- b) \* une formation scolaire, composée d'une partie spécifique à la profession et d'une partie de culture générale dispensée selon les prescriptions du SEFRI;
 - c) des compléments aux formations à la pratique et à la formation scolaire, là où l'exige l'apprentissage de la profession.
 
 ###### Art. 32 Lieux de formation
@@ -354,7 +363,7 @@ ordonne:
 
 ###### Art. 37 Ordonnances sur la formation
 
-<sup>1</sup> L'OFFT édicte, par profession, les ordonnances sur la formation professionnelle initiale.
+<sup>1</sup> Le SEFRI édicte, par profession, les ordonnances portant sur la formation professionnelle initiale. \*
 
 ###### Art. 38 Santé
 
@@ -560,7 +569,7 @@ ordonne:
 
 ###### Art. 64 Examens
 
-<sup>1</sup> Les qualifications professionnelles acquises au cours de la formation professionnelle initiale sont soumises à un examen global, à une combinaison d'examens partiels, ou à d'autres procédures de qualification reconnues par l'OFFT, lequel règle par ailleurs les conditions d'admission aux procédures de qualification.
+<sup>1</sup> Les qualifications professionnelles acquises au cours de la formation professionnelle initiale sont soumises à un examen global, à une combinaison d'examens partiels, ou à d'autres procédures de qualification reconnues par le SEFRI, lequel règle par ailleurs les conditions d'admission aux procédures de qualification. \*
 
 ###### Art. 65 Répétitions
 
@@ -588,7 +597,7 @@ ordonne:
 
 <sup>1</sup> Le département veille à ce que les procédures de qualification aient lieu.
 
-<sup>2</sup> Les examens de fin d'apprentissage sont organisés par le SFOP ou par l'organisation du monde du travail autorisée par l'OFFT (art. 40 al. 2 LFPr).
+<sup>2</sup> Les examens de fin d'apprentissage sont organisés par le SFOP ou par l'organisation du monde du travail autorisée par le SEFRI (art. 40 al. 2 LFPr). \*
 
 ###### Art. 69 Session d'examens
 
@@ -622,13 +631,13 @@ ordonne:
 
 <sup>1</sup> Dans le cadre des procédures de qualification, il est tenu compte des expériences acquises de manière formelle ou non formelle notamment à travers l'activité professionnelle, non professionnelle ou la fréquentation d'une filière de formation.
 
-<sup>2</sup> L'office d'orientation aide les personnes à dresser le bilan de leurs compétences et qualifications selon les procédures établies par l'ordonnance. Le SFOP peut mandater des organes de consultations privés pour cette tâche.
+<sup>2</sup> Le portail de certification professionnelle pour adultes aide les personnes à dresser le bilan de leurs compétences et qualifications selon les procédures établies par l'ordonnance. Le SFOP peut mandater des organes de consultations privés pour cette tâche. \*
 
 <sup>3</sup> La validation des acquis se fait conformément à l'ordonnance. Les accords intercantonaux sont réservés.
 
 ###### Art. 74 Recours
 
-<sup>1</sup> En cas de violation des dispositions légales, un recours peut être intenté auprès du chef du département dans les 30 jours dès l'avis communiquant les résultats de la procédure de qualification et dans les formes prévues par la loi sur la procédure et la juridiction administratives. Sa décision est définitive.
+<sup>1</sup> En cas de violation des dispositions légales, un recours peut être intenté auprès du chef du département dans les 30 jours dès l'avis communiquant les résultats de la procédure de qualification et dans les formes prévues par la loi sur la procédure et la juridiction administratives. \*
 
 <sup>2</sup> Les notes de l'école professionnelle ou toute autre qualification prises en compte pour établir le résultat de l'examen de fin d'apprentissage sont susceptibles de recours auprès du SFOP dans les 30 jours dès la notification du résultat en question, dans les formes prévues par la loi sur la procédure et la juridiction administratives. Sa décision est définitive.
 
@@ -731,7 +740,7 @@ ordonne:
 
 ###### Art. 84 Organisation
 
-<sup>1</sup> D'entente avec les organisations du monde du travail, le canton, par les écoles professionnelles, peut proposer les cours préparatoires aux examens prévus à l'article précédent.
+<sup>1</sup> D'entente avec les organisations du monde du travail, le canton, par le service compétent, peut proposer les cours préparatoires aux examens prévus à l'article précédent. \*
 
 ###### Art. 85 Ecoles supérieures
 
@@ -745,9 +754,9 @@ ordonne:
 
 <sup>1</sup> Le brevet est décerné à la personne qui a réussi l'examen professionnel fédéral. Le diplôme est décerné à la personne qui a réussi l'examen professionnel fédéral supérieur.
 
-<sup>2</sup> Le brevet et le diplôme sont délivrés par l'OFFT.
+<sup>2</sup> Le brevet et le diplôme sont délivrés par le SEFRI. \*
 
-<sup>3</sup> L'OFFT tient un registre public des noms des titulaires d'un brevet ou d'un diplôme.
+<sup>3</sup> Le SEFRI tient un registre public des noms des titulaires d'un brevet ou d'un diplôme. \*
 
 # 8 Formation continue à des fins professionnelles
 
@@ -789,9 +798,9 @@ ordonne:
 
 <sup>6</sup> Pour les cas non expressément mentionnés dans la loi, le Conseil d'Etat peut fixer des émoluments et taxes. Ces derniers sont publiés dans le Bulletin Officiel.
 
-###### Art. 92 Relations avec l'OFFT
+###### Art. 92 Relations avec le SEFRI \*
 
-<sup>1</sup> Le SFOP est l'instance responsable pour les relations avec l'OFFT, notamment en ce qui concerne l'exécution de la loi fédérale, les dépôts de projets et les demandes de subventionnement. Il gère, dans les limites des compétences attribuées, la participation de la Confédération à la formation professionnelle.
+<sup>1</sup> Le SFOP est l'instance responsable pour les relations avec le SEFRI, notamment en ce qui concerne l'exécution de la loi fédérale, les dépôts de projets et les demandes de subventionnement. Il gère, dans les limites des compétences attribuées, la participation de la Confédération à la formation professionnelle. \*
 
 ###### Art. 93 \* …
 
@@ -855,13 +864,63 @@ RCV BO/Abl. 29/2008, 51/2008
 | 15.09.2011 | 01.01.2012 | Art. 93 | abrogé | BO/Abl. 38/2011, 52/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 96 al. 2 | modifié | BO/Abl. 38/2011, 52/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 96 al. 3 | modifié | BO/Abl. 38/2011, 52/2011 |
+| 16.12.2021 | 22.04.2022 | Art. 6 al. 1 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 14 al. 1 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 16 al. 2 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 17 al. 2, m) | abrogé | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 17 al. 2, n) | abrogé | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 17 al. 2, o) | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 17a | introduit | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 18 al. 1 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 18 al. 2 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 18 al. 3 | introduit | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 19 al. 1 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 21 al. 4 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 22 al. 1 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 22 al. 3 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 31 al. 1, b) | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 37 al. 1 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 64 al. 1 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 68 al. 2 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 73 al. 2 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 74 al. 1 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 84 al. 1 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 87 al. 2 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 87 al. 3 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 92 | titre modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 92 al. 1 | modifié | RO/AGS 2022-057, 2022-058 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 13.06.2008 | 01.09.2008 | première version | BO/Abl. 29/2008, 51/2008 |
+| Art. 6 al. 1 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 14 al. 1 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 16 al. 2 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 17 al. 2, m) | 16.12.2021 | 22.04.2022 | abrogé | RO/AGS 2022-057, 2022-058 |
+| Art. 17 al. 2, n) | 16.12.2021 | 22.04.2022 | abrogé | RO/AGS 2022-057, 2022-058 |
+| Art. 17 al. 2, o) | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 17a | 16.12.2021 | 22.04.2022 | introduit | RO/AGS 2022-057, 2022-058 |
+| Art. 18 al. 1 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 18 al. 2 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 18 al. 3 | 16.12.2021 | 22.04.2022 | introduit | RO/AGS 2022-057, 2022-058 |
+| Art. 19 al. 1 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 21 al. 4 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 22 al. 1 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 22 al. 3 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 31 al. 1, b) | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 37 al. 1 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
 | Art. 58 | 15.09.2011 | 01.01.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 64 al. 1 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 68 al. 2 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 73 al. 2 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 74 al. 1 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 84 al. 1 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 87 al. 2 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 87 al. 3 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 92 | 16.12.2021 | 22.04.2022 | titre modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 92 al. 1 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
 | Art. 93 | 15.09.2011 | 01.01.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
 | Art. 96 al. 2 | 15.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011, 52/2011 |
 | Art. 96 al. 3 | 15.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011, 52/2011 |
