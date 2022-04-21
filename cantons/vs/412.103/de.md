@@ -3,987 +3,481 @@ jurisdiction: "VS"
 number: "412.103"
 title: "Verordnung über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/184221/de"
+version: "2022-04-22"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.103/versions/3068/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19552"
-format: "pdf"
+format: "lexwork"
 ---
 
 412.103
 
-Verordnung
-über die Berufs-, Studien- und
-Laufbahnberatung
-vom 19.12.2012 (Stand 01.03.2020)
+Verordnung<br>über die Berufs-, Studien- und Laufbahnberatung \*
+
+(VBSLB)
+
+vom 19.12.2012 (Stand 22.04.2022)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
+
 eingesehen die Artikel 49 bis 51 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002 (BBG);
+
 eingesehen den Artikel 55 der Verordnung des Bundes über die Berufsbildung vom 19. November 2003 (BBV);
-eingesehen die Artikel 14, 17 und 21 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008 (EGBBG);
+
+eingesehen die Artikel 14, 17a und 21 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008 (EGBBG);
+
 eingesehen die Artikel 52, 53 und 55 des Gesetzes über die Orientierungsschule vom 10. September 2009 (GOS);
-eingesehen den Artikel 5 Absatz 3 Buchstabe a Ziffer 7 der Verordnung
-über die Direktionen der obligatorischen Schulen einschliesslich des Kindergartens vom 20. Juni 2012;
-auf Antrag des für die Bildung zuständigen Departements, *
+
+eingesehen den Artikel 5 Absatz 3 Buchstabe a Ziffer 7 der Verordnung über die Direktionen der obligatorischen Schulen vom 20. Juni 2012;
+
+auf Antrag des für die Bildung zuständigen Departements, \*
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Diese Verordnung definiert die Berufsberatung für die Lernenden in den
-Orientierungsschulen (nachfolgend: OS).
-1
+<sup>1</sup> Diese Verordnung definiert die Berufsberatung für die Lernenden in den Orientierungsschulen (nachfolgend: OS).
 
-In dieser Verordnung werden gleichzeitig der allgemeine Auftrag, die
-Dienstleistungen und die Organisation der Berufs-, Studien- und Laufbahnberatung (nachfolgend: Berufsberatung) für Jugendliche und Erwachsene
-festgehalten.
-2
+<sup>2</sup> In dieser Verordnung werden gleichzeitig der allgemeine Auftrag, die Dienstleistungen und die Organisation der Berufs-, Studien- und Laufbahnberatung (nachfolgend: Berufsberatung) für Jugendliche und Erwachsene festgehalten.
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 2 Grundsätze und Ziele der Berufsberatung
 
-1
+<sup>1</sup> Die Berufsberatung steht Jugendlichen und Erwachsenen zur Verfügung und unterstützt diese, sich in die Bildungs- und Arbeitswelt zu integrieren.
 
-412.103
-Art. 2
+<sup>2</sup> Die Berufsberatung verfolgt das Ziel, dass Ratsuchende mit Hilfe eines Informationsdienstes und Gruppen- oder Einzelberatungen eine berufliche Lösung konkretisieren können.
 
-Grundsätze und Ziele der Berufsberatung
+<sup>3</sup> Die Objektivität der Berufsberatung beruht auf dem Sammeln und Weitergeben von zuverlässigen, aktuellen, vollständigen und neutralen Informationen in Verbindung mit dem Arbeitsmarkt sowie auf der Transparenz der Quellenangaben.
 
-Die Berufsberatung steht Jugendlichen und Erwachsenen zur Verfügung
-und unterstützt diese, sich in die Bildungs- und Arbeitswelt zu integrieren.
-1
+###### Art. 3 Allgemeiner Auftrag der Berufsberatung
 
-Die Berufsberatung verfolgt das Ziel, dass Ratsuchende mit Hilfe eines Informationsdienstes und Gruppen- oder Einzelberatungen eine berufliche
-Lösung konkretisieren können.
-2
+<sup>1</sup> Die Berufsberatung bietet Dienstleistungen an, mit denen die berufliche Laufbahn vorbereitet, gewählt und gestaltet werden kann.
 
-Die Objektivität der Berufsberatung beruht auf dem Sammeln und Weitergeben von zuverlässigen, aktuellen, vollständigen und neutralen Informationen in Verbindung mit dem Arbeitsmarkt sowie auf der Transparenz der
-Quellenangaben.
-3
+<sup>2</sup> Sie hat namentlich folgende Aufträge:
 
-Art. 3
+- a) sie gewährleistet in Zusammenarbeit mit den Eltern/gesetzlichen Vertretern (nachfolgend: Eltern) und den Berufsverbänden die Beratungsdienstleistungen für die Jugendlichen der öffentlichen Schulen;
+- b) sie löst mit den verschiedenen beteiligten Partnern die Probleme an den Übergängen und bei Schul- oder Lehrabbruch;
+- c) sie leistet ihren Beitrag bei der Lehrstellensuche;
+- d) sie gewährleistet das Sammeln und Verbreiten von Informationen über Berufe, Studiengänge, Weiterbildungsmöglichkeiten, freien Lehrstellen und Ausbildungsbetriebe;
+- e) sie stärkt den Einbezug der Jugendlichen und ihrer Familien in den Berufswahlprozess;
+- f) sie sensibilisiert die Ratsuchenden für das sozioökonomische Umfeld und die Anforderungen des Arbeitsmarkts;
+- g) sie berät Ratsuchende und Organisationen bei Fragen zur Berufs- und Studienwahl, bei Neuorientierungen und bei der Gestaltung der beruflichen Laufbahn;
+- h) sie arbeitet mit den Partnern zusammen, die mit der beruflichen Wiedereingliederung beauftragt sind;
+- i) sie trägt zu einer Erhöhung der Arbeitsmarktfähigkeit bei weniger gut Qualifizierten bei, indem sie namentlich Verfahren zur Zertifizierung von Erwachsenen organisiert;
+- j) sie nimmt teil an der Förderung der Weiterbildung für Erwachsene;
+- k) sie integriert und fördert die interinstitutionelle Zusammenarbeit in ihren Tätigkeitsbereichen.
 
-Allgemeiner Auftrag der Berufsberatung
+###### Art. 4 Allgemeiner Auftrag der Schule
 
-Die Berufsberatung bietet Dienstleistungen an, mit denen die berufliche
-Laufbahn vorbereitet, gewählt und gestaltet werden kann.
-1
+<sup>1</sup> In der OS hat die Schule namentlich den Auftrag, die Jugendlichen schrittweise auf den Berufsweg zu führen, der ihren Fähigkeiten und Interessen am ehesten entspricht, mit dem Ziel die Umsetzung seines Berufswahl zu sichern.
 
-2
+<sup>2</sup> Die Schuldirektion hat die allgemeine Verantwortung für diesen Berufswahlprozess.
 
-Sie hat namentlich folgende Aufträge:
+# 2 Berufsberatung in der Orientierungsschule
 
-a)
+## 2.1 Allgemeines
 
-b)
-c)
-d)
+###### Art. 5 Grundsätze und Ziele
 
-e)
-f)
-g)
+<sup>1</sup> Die Eltern sind in erster Linie für die Berufswahl verantwortlich.
 
-h)
-i)
+<sup>2</sup> Eine enge Zusammenarbeit zwischen Eltern, Lehrpersonen und Berufsberatungspersonen (nachfolgend: Beratungspersonen) ist obligatorisch, um die Jugendlichen zu unterstützen, eine berufliche Lösung zu erarbeiten.
 
-j)
-2
+###### Art. 6 Berufswahlprozess
 
-sie gewährleistet in Zusammenarbeit mit den Eltern/gesetzlichen Vertretern (nachfolgend: Eltern) und den Berufsverbänden die Beratungsdienstleistungen für die Jugendlichen der öffentlichen Schulen;
-sie löst mit den verschiedenen beteiligten Partnern die Probleme an
-den Übergängen und bei Schul- oder Lehrabbruch;
-sie leistet ihren Beitrag bei der Lehrstellensuche;
-sie gewährleistet das Sammeln und Verbreiten von Informationen
-über Berufe, Studiengänge, Weiterbildungsmöglichkeiten, freien Lehrstellen und Ausbildungsbetriebe;
-sie stärkt den Einbezug der Jugendlichen und ihrer Familien in den
-Berufswahlprozess;
-sie sensibilisiert die Ratsuchenden für das sozioökonomische Umfeld
-und die Anforderungen des Arbeitsmarkts;
-sie berät Ratsuchende und Organisationen bei Fragen zur Berufsund Studienwahl, bei Neuorientierungen und bei der Gestaltung der
-beruflichen Laufbahn;
-sie arbeitet mit den Partnern zusammen, die mit der beruflichen Wiedereingliederung beauftragt sind;
-sie trägt zu einer Erhöhung der Arbeitsmarktfähigkeit bei weniger gut
-Qualifizierten bei, indem sie namentlich Verfahren zur Zertifizierung
-von Erwachsenen organisiert;
-sie nimmt teil an der Förderung der Weiterbildung für Erwachsene;
+<sup>1</sup> Die Struktur der OS und der dort vermittelte Unterricht soll es den Jugendlichen erlauben, schrittweise einen Ausbildungsgang zu wählen und das Berufswahlprojekt umzusetzen, welches ihren Fähigkeiten und Interessen am ehesten entspricht, unter Berücksichtigung der Bedürfnisse der Arbeitswelt.
 
-412.103
-k)
+<sup>2</sup> Den Jugendlichen wird - in der Regel von der Klassenlehrperson - Berufswahlunterricht erteilt. Im Unterricht lernen sie die verschiedenen Berufsprofile kennen, wie sie die Arbeitswelt fordert, und entdecken die verschiedenen Ausbildungsgänge und Laufbahnmöglichkeiten.
 
-sie integriert und fördert die interinstitutionelle Zusammenarbeit in ihren Tätigkeitsbereichen.
+<sup>3</sup> Die Jugendlichen haben eine Bezugslehrperson, grundsätzlich die Klassenlehrperson, die sie in der Berufswahl unterstützt, um ihre Berufsideen mit der Realität zu vergleichen oder wenn sie nachweislich auf Hilfe angewiesen sind.
 
-Art. 4
+<sup>4</sup> Die Jugendlichen erstellen in Zusammenarbeit mit der Klassenlehrperson, den Eltern und falls nötig mit der Beratungsperson in der Mitte des zweiten OS-Jahres eine Bilanz ihrer Berufswahl.
 
-Allgemeiner Auftrag der Schule
+<sup>5</sup> Das für die Bildung zuständige Departement (nachfolgend: das Departement) erlässt Weisungen zu den Massnahmen betreffend der Berufswahl in der OS. \*
 
-In der OS hat die Schule namentlich den Auftrag, die Jugendlichen schritt weise auf den Berufsweg zu führen, der ihren Fähigkeiten und Interessen
-am ehesten entspricht, mit dem Ziel die Umsetzung seines Berufswahl zu
-sichern.
-1
+## 2.2 Schule
 
-Die Schuldirektion hat die allgemeine Verantwortung für diesen Berufswahlprozess.
-2
+###### Art. 7 Direktion
 
-2 Berufsberatung in der Orientierungsschule
-2.1 Allgemeines
-Art. 5
-1
+<sup>1</sup> Die Schuldirektion ist verantwortlich und koordiniert die Massnahmen zur Berufswahl an der Schule, namentlich den Berufswahlunterricht, den Einsatz des Berufswahlportfolios, die Beurteilung der allgemeinen Kompetenzen und die Bilanz der Berufswahl.
 
-Grundsätze und Ziele
+<sup>2</sup> Um diesen Berufswahl-Auftrag sicherzustellen, stützt sich die Schuldirektion auf die Klassenlehrperson sowie auf die Beratungsperson.
 
-Die Eltern sind in erster Linie für die Berufswahl verantwortlich.
+###### Art. 8 Klassenlehrperson
 
-Eine enge Zusammenarbeit zwischen Eltern, Lehrpersonen und Berufsberatungspersonen (nachfolgend: Beratungspersonen) ist obligatorisch, um
-die Jugendlichen zu unterstützen, eine berufliche Lösung zu erarbeiten.
-2
+<sup>1</sup> Die Klassenlehrperson ist die Bezugsperson für die Berufswahl der Jugendlichen im Sinne des Gesetzes über die Orientierungsschule.
 
-Art. 6
+<sup>2</sup> Sie hat namentlich folgende Aufgaben:
 
-Berufswahlprozess
+- a) sie erteilt grundsätzlich den Berufswahlunterricht und achtet darauf, dass alle Jugendlichen ihr Berufswahlportfolio ausfüllen und es während den drei Schuljahren aufbewahren;
+- b) sie koordiniert mit dem Einverständnis der Eltern und unter deren Verantwortung Berufswahlpraktika (Schnupperlehren), die im Berufswahlunterricht vorbereitet werden;
+- c) \* sie erstellt in der 10OS das Attest für die Beurteilung der allgemeinen Kompetenzen aller Jugendlichen auf Vormeinung des Klassenrates und gemäss den Weisungen des Departementes;
+- d) \* sie führt in der 10OS die Bilanz der Berufswahl gemäss Weisungen des Departements durch;
+- e) sie kann eine Beratungsperson für die Aufgabe unter Buchstabe d beiziehen, wenn ein Jugendlicher oder eine Jugendliche besondere Schwierigkeiten bei der Berufswahl hat oder wenn die Eltern darum ersuchen.
 
-Die Struktur der OS und der dort vermittelte Unterricht soll es den Jugendlichen erlauben, schrittweise einen Ausbildungsgang zu wählen und
-das Berufswahlprojekt umzusetzen, welches ihren Fähigkeiten und Interessen am ehesten entspricht, unter Berücksichtigung der Bedürfnisse der
-Arbeitswelt.
-1
+<sup>3</sup> Die Klassenlehrperson untersteht einem Pflichtenheft, welches vom Departement erlassen wird.
 
-Den Jugendlichen wird - in der Regel von der Klassenlehrperson - Berufswahlunterricht erteilt. Im Unterricht lernen sie die verschiedenen Berufsprofile kennen, wie sie die Arbeitswelt fordert, und entdecken die verschiedenen Ausbildungsgänge und Laufbahnmöglichkeiten.
-2
+## 2.3 Beratungsperson
 
-Die Jugendlichen haben eine Bezugslehrperson, grundsätzlich die Klassenlehrperson, die sie in der Berufswahl unterstützt, um ihre Berufsideen
-mit der Realität zu vergleichen oder wenn sie nachweislich auf Hilfe angewiesen sind.
-3
+###### Art. 9 Aufgaben
 
-3
+<sup>1</sup> Das Amt für Berufs-, Studien- und Laufbahnberatung (nachfolgend: das Amt) stellt den Schuldirektionen der Sekundarstufe I Beratungspersonen zur Verfügung. \*
 
-412.103
-Die Jugendlichen erstellen in Zusammenarbeit mit der Klassenlehrperson,
-den Eltern und falls nötig mit der Beratungsperson in der Mitte des zweiten
-OS-Jahres eine Bilanz ihrer Berufswahl.
-4
+<sup>2</sup> Die Beratungspersonen bilden die Lehrpersonen in der Methodik und Didaktik des pädagogischen Materials für den Berufswahlunterricht aus, welches vom Departement validiert wird.
 
-Das für die Bildung zuständige Departement (nachfolgend: das Departement) erlässt Weisungen zu den Massnahmen betreffend der Berufswahl in
-der OS. *
-5
+<sup>3</sup> Sie stehen den Schuldirektionen für die Massnahmen der Berufswahl, gemäss den Bestimmungen des Gesetzes über die Orientierungsschule, zur Verfügung.
 
-2.2 Schule
-Art. 7
+<sup>4</sup> Die Beratungspersonen haben folgende Aufgaben:
 
-Direktion
+- a) sie sind einer OS zugewiesen und werden für alle Fragen der Berufs- und Studienwahl sowie für die Koordination der damit zusammenhängenden Aufgaben beigezogen;
+- b) sie planen, im Einvernehmen mit der Amtsdirektion, die Berufswahl-Aktivitäten in der Schule, der sie zugeteilt sind;
+- c) sie stehen der Schuldirektion für alle Fragen der Berufs- und Studienwahl der Jugendlichen zur Verfügung;
+- d) sie wirken bei der Ausarbeitung des Berufswahlportfolios für Jugendliche, die sie in der persönlichen Beratung gesehen haben, mit;
+- e) sie leiten den verschiedenen Partnern nützliche Elemente des Berufswahlprozesses weiter;
+- f) sie überprüfen und unterstützen den ordnungsgemässen Verlauf der verschiedenen Phasen im Berufswahlprozess jener Jugendlichen, die eine persönliche Beratung in Anspruch nehmen;
+- g) sie begünstigen, in Zusammenarbeit mit der Schuldirektion, die aktive Teilnahme der Lehrpersonen und Jugendlichen an Angeboten zur Förderung von Berufen und Ausbildungen;
+- h) sie helfen und ermuntern Jugendliche, die sie in der persönlichen Beratungen gesehen haben, Praktikumsplätze zu finden, die es ihnen erlauben, ihre Fähigkeiten zu entdecken, sich zu orientieren und sich in das aktive Leben integrieren zu können;
+- i) sie arbeiten eng mit den Berufsverbänden und den Schulen der allgemeinbildenden und berufsbildenden Sekundarstufe II sowie mit den Schulen der Tertiärstufe zusammen.
 
-Die Schuldirektion ist verantwortlich und koordiniert die Massnahmen zur
-Berufswahl an der Schule, namentlich den Berufswahlunterricht, den Einsatz des Berufswahlportfolios, die Beurteilung der allgemeinen Kompetenzen und die Bilanz der Berufswahl.
-1
+###### Art. 10 Aufgaben in den Schulen der Sekundarstufe I und in den Schulen für Berufsvorbereitung
 
-Um diesen Berufswahl-Auftrag sicherzustellen, stützt sich die Schuldirektion auf die Klassenlehrperson sowie auf die Beratungsperson.
-2
+<sup>1</sup> Die Aufgaben der Beratungspersonen in den Schulen der Sekundarstufe I und in den Schulen für Berufsvorbereitung (SfB) betreffen in erster Linie folgende Bereiche:
 
-Art. 8
+- a) was die Jugendlichen und ihre Eltern betrifft:
+  -  in Zusammenarbeit mit den Lehrpersonen Jugendliche identifizieren, die prioritäre Hilfe im Berufswahlprozess benötigen,
+  -  persönliche Informations- oder Beratungsgespräche mit Jugendlichen, die dies benötigen,
+  -  Information der Eltern und Zusammenarbeit mit ihnen,
+  -  Realisierung von beruflichen Lösungen und Hilfe bei der Lehrstellensuche in Zusammenarbeit mit den beteiligten Partnern;
+- b) was die Schule (Direktion und Lehrpersonen) betrifft:
+  -  Teilnahme an den Sitzungen des Direktionsrats und des Klassenrats bei den Themen, die mit der Berufswahl zu tun haben,
+  -  in Zusammenarbeit mit den Klassenlehrpersonen Kontrolle der beruflichen Lösungen der Jugendlichen, die die OS verlassen, und Aufgabenteilung mit den Lehrpersonen für die Unterstützung jener Jugendlichen, deren Lösung nicht zustande gekommen ist; dies bis sechs Monate nach Ende der OS,
+  -  Zurverfügungstellen von Dokumentationen über die Berufe und Ausbildungen,
+  -  Organisation von kollektiven Informationsveranstaltungen über Berufe und Ausbildungen (Infopass) und Teilnahme an den Informationsveranstaltungen, die von den Schulen und vom Departement organisiert werden,
+  -  Teilnahme an der Weiterbildung der Lehrpersonen über Themen im Zusammenhang mit der Berufswahl, welche vom Amt organisiert wird,
+  -  Verwaltung der Beratungsstelle;
+- c) was die Region betrifft:
+  -  Mitarbeit an kollektiven Informationsveranstaltungen, die mit den Berufsverbänden organisiert werden (Berufsmessen, Berufstage usw.),
+  -  Koordination und Schaffung von Zusammenarbeitsnetzwerken mit den lokalen Partnern (Schulkommission, Lehrlingskommission, Berufsverbände, Fachdienste),
+  -  regelmässige Kontakte zu den Unternehmen der Region.
 
-Klassenlehrperson
+###### Art. 11 Grundangebot
 
-Die Klassenlehrperson ist die Bezugsperson für die Berufswahl der Jugendlichen im Sinne des Gesetzes über die Orientierungsschule.
-1
+<sup>1</sup> Das Grundangebot der Beratungspersonen besteht im Wesentlichen in der Weitergabe von Informationen über Ausbildungen und in persönlichen Beratungen.
 
-2
+###### Art. 12 Information über Berufe und Ausbildungsgänge
 
-Sie hat namentlich folgende Aufgaben:
+<sup>1</sup> Die Informationen können in folgenden Formen weitergegeben werden:
 
-a)
+- a) zur Verfügung stellen von gedruckten oder digitalen Dokumenten (zur Ausleihe oder zur Einsichtnahme vor Ort);
+- b) Gruppen- oder Einzelsitzungen;
+- c) Präsentationen an Veranstaltungen (Berufsmessen, Berufstage usw.), die vom Departement unterstützt werden;
+- d) Präsentationen für Gruppen oder für Bezugspersonen.
 
-b)
+<sup>2</sup> Die Auskünfte werden aufgrund einer engen Zusammenarbeit mit den Berufsverbänden sowie mit den Schulen der Sekundarstufe II und der Tertiärstufe erteilt.
 
-c)
+<sup>3</sup> Die Berufsberatung stellt der Öffentlichkeit in Zusammenarbeit mit den Dienststellen und den betroffenen Kreisen ebenfalls Angaben zu den Beschäftigungsaussichten in den verschiedenen Branchen zur Verfügung.
 
-d)
-e)
+<sup>4</sup> Sie arbeitet an Angeboten zur Förderung von Berufen oder Ausbildungsgängen mit, die vom Departement unterstützt werden.
 
-4
+###### Art. 13 Persönliche Beratung
 
-sie erteilt grundsätzlich den Berufswahlunterricht und achtet darauf,
-dass alle Jugendlichen ihr Berufswahlportfolio ausfüllen und es während den drei Schuljahren aufbewahren;
-sie koordiniert mit dem Einverständnis der Eltern und unter deren Verantwortung Berufswahlpraktika (Schnupperlehren), die im Berufswahlunterricht vorbereitet werden;
-sie erstellt im 2. Jahr das Attest für die Beurteilung der allgemeinen
-Kompetenzen aller Jugendlichen auf Vormeinung des Klassenrates
-und gemäss den Weisungen des Departementes;
-sie führt im 2. Jahr die Bilanz der Berufswahl gemäss Weisungen des
-Departements durch;
-sie kann eine Beratungsperson für die Aufgabe unter Buchstabe d
-beiziehen, wenn ein Jugendlicher oder eine Jugendliche besondere
-Schwierigkeiten bei der Berufswahl hat oder wenn die Eltern darum
-ersuchen.
+<sup>1</sup> Die persönliche Beratung findet in Einzel- oder Gruppengesprächen statt.
 
-412.103
-Die Klassenlehrperson untersteht einem Pflichtenheft, welches vom Departement erlassen wird.
-3
+<sup>2</sup> Die Beratungsgespräche haben zum Ziel, den Ratsuchenden zu helfen, realistische und realisierbare berufliche Lösungen zu erarbeiten, die ihren Fähigkeiten und Interessen entsprechen und die die Anforderungen der Arbeitswelt berücksichtigen.
 
-2.3 Beratungsperson
-Art. 9
+<sup>3</sup> Die Informationen, die während der Beratung aufgenommen werden, sind vertraulich.
 
-Aufgaben
+<sup>4</sup> Die Beratungsergebnisse können an den Auftraggeber oder an beteiligte Partner weitergegeben werden.
 
-Die Ämter für Berufs-, Studien- und Laufbahnberatung (nachfolgend: Ämter) stellen den Schuldirektionen der Sekundarstufe I Beratungspersonen
-zur Verfügung.
-1
+<sup>5</sup> Für Minderjährige bleiben die Bestimmungen des Jugendgesetzes sowie der Gesetzgebungen über die Berufsbildung und die Orientierungsschule vorbehalten.
 
-Die Beratungspersonen bilden die Lehrpersonen in der Methodik und Didaktik des pädagogischen Materials für den Berufswahlunterricht aus, welches vom Departement validiert wird.
-2
+# 3 Berufs-, Studien- und Laufbahnberatung für Jugendliche und Erwachsene
 
-Sie stehen den Schuldirektionen für die Massnahmen der Berufswahl, gemäss den Bestimmungen des Gesetzes über die Orientierungsschule, zur
-Verfügung.
-3
+## 3.1 Begünstigte der Dienstleistungen und Aufgaben der Beratungspersonen
 
-4
+###### Art. 14 Grundangebot
 
-Die Beratungspersonen haben folgende Aufgaben:
+<sup>1</sup> Das Amt organisiert seine Tätigkeiten im Bereich des Grundangebots in erster Linie, um den Bedürfnissen der Jugendlichen zu entsprechen, die die öffentlichen Schulen der Sekundarstufe I und die Schulen zur Berufsvorbereitung besuchen. \*
 
-a)
+<sup>2</sup> Das Grundangebot des Amts richtet sich ebenfalls an: \*
 
-b)
-c)
-d)
-e)
-f)
+- a) Jugendliche der allgemeinbildenden und berufsbildenden Schulen der Sekundarstufe II;
+- b) Personen, die keine Schule besuchen und kein Diplom der Sekundarstufe II haben.
 
-g)
+<sup>3</sup> Das Grundangebot des Amts richtet sich ausserdem an Jugendliche und Erwachsene, die ein Diplom der Sekundarstufe II haben. \*
 
-h)
+###### Art. 15 Erweiterte Dienstleistungen
 
-sie sind einer OS zugewiesen und werden für alle Fragen der Berufsund Studienwahl sowie für die Koordination der damit zusammenhängenden Aufgaben beigezogen;
-sie planen, im Einvernehmen mit der Amtsdirektion, die BerufswahlAktivitäten in der Schule, der sie zugeteilt sind;
-sie stehen der Schuldirektion für alle Fragen der Berufs- und Studienwahl der Jugendlichen zur Verfügung;
-sie wirken bei der Ausarbeitung des Berufswahlportfolios für Jugendliche, die sie in der persönlichen Beratung gesehen haben, mit;
-sie leiten den verschiedenen Partnern nützliche Elemente des Berufswahlprozesses weiter;
-sie überprüfen und unterstützen den ordnungsgemässen Verlauf der
-verschiedenen Phasen im Berufswahlprozess jener Jugendlichen, die
-eine persönliche Beratung in Anspruch nehmen;
-sie begünstigen, in Zusammenarbeit mit der Schuldirektion, die aktive
-Teilnahme der Lehrpersonen und Jugendlichen an Angeboten zur Förderung von Berufen und Ausbildungen;
-sie helfen und ermuntern Jugendliche, die sie in der persönlichen Beratungen gesehen haben, Praktikumsplätze zu finden, die es ihnen
-erlauben, ihre Fähigkeiten zu entdecken, sich zu orientieren und sich
-in das aktive Leben integrieren zu können;
-5
+<sup>1</sup> Die erweiterten Dienstleistungen des Amts für spezifische Benutzergruppen richten sich an die Partner der interinstitutionellen Zusammenarbeit und der damit verbundenen Institutionen, an die Unternehmen, an die Privatschulen und an jede Organisation, die nicht zu den Kategorien nach Artikel 14 gehören. \*
 
-412.103
-i)
+<sup>2</sup> Das Amt berücksichtigt die Anfragen dieses Zielpublikums in der Organisation der erweiterten Dienstleistungen, um der Nachfrage entsprechen zu können. \*
 
-sie arbeiten eng mit den Berufsverbänden und den Schulen der allgemeinbildenden und berufsbildenden Sekundarstufe II sowie mit den
-Schulen der Tertiärstufe zusammen.
+###### Art. 16 Aufgaben in den Schulen der Sekundarstufe II
 
-Art. 10
+<sup>1</sup> Die Aufgaben der Beratungspersonen in den Schulen der Sekundarstufe II bestehen namentlich aus:
 
-Aufgaben in den Schulen der Sekundarstufe I und in den Schulen für Berufsvorbereitung
+- a) der Neuorientierung der Jugendlichen, die vor einem Misserfolg stehen, oder den Ausbildungsgang wechseln möchten; und
+- b) der Beratung der Jugendlichen am Ende der Ausbildung in Richtung der anschliessenden Studiengänge oder der beruflichen Eingliederung.
 
-Die Aufgaben der Beratungspersonen in den Schulen der Sekundarstufe I
-und in den Schulen für Berufsvorbereitung (SfB) betreffen in erster Linie folgende Bereiche:
-1
+## 3.2 Berufsinformationszentren (BIZ)
 
-a)
+###### Art. 17 Aufgaben der BIZ
 
-b)
+<sup>1</sup> Die Aufgaben der Beratungspersonen in den BIZ betreffen namentlich und in erster Linie folgende Bereiche:
 
-6
+- a) Information der Öffentlichkeit über Berufe und Ausbildungsgänge. Jedes BIZ stellt der Öffentlichkeit einen Lesesaal zur Verfügung, in dem Informationen in gedruckter oder digitaler Form eigenständig eingesehen werden können;
+- b) Informations- oder Beratungsgespräche für Jugendliche von öffentlichen Schulen im Kanton, die nicht über eine Beratungsstelle in der Schule verfügen oder von Privaten Schulen;
+- c) Informations- oder Beratungsgespräche sowie Eingliederungshilfe für Jugendliche oder Erwachsene ohne Diplom der Sekundarstufe II, die nicht eine öffentliche Schule im Kanton besuchen;
+- d) Laufbahnberatung für Erwachsene, die ihre Laufbahn gestalten und der Arbeitslosigkeit vorbeugen;
+- e) Interinstitutionelle Zusammenarbeit mit den Instanzen, die mit der beruflichen Eingliederung beauftragt sind, namentlich die Invalidenversicherung (IV), die sozialmedizinischen Zentren (SMZ) und die regionalen Arbeitsvermittlungszentren (RAV);
+- f) Institutionelle Anerkennung von Kompetenzen (IA) für Erwachsene ohne Diplom in Zusammenarbeit mit den Berufsverbänden;
+- g) Mitarbeit an der Förderung der Weiterbildung für Erwachsene, namentlich mit einer Information über die verschiedenen Kursmöglichkeiten für Erwachsene;
+- h) \* Mitarbeit bei den Zertifizierungsverfahren für Erwachsene, namentlich die Validierung erworbener Fähigkeiten;
+- i) Koordination und Schaffung von Zusammenarbeitsnetzwerken mit den regionalen Partnern (Weiterbildungszentren, Gemeinden, Unternehmen und regionale Berufsverbände, Fachstellen, Schulen der Tertiärstufe).
 
-was die Jugendlichen und ihre Eltern betrifft:
-1.
-in Zusammenarbeit mit den Lehrpersonen Jugendliche identifizieren, die prioritäre Hilfe im Berufswahlprozess benötigen,
-2.
-persönliche Informations- oder Beratungsgespräche mit Jugendlichen, die dies benötigen,
-3.
-Information der Eltern und Zusammenarbeit mit ihnen,
-4.
-Realisierung von beruflichen Lösungen und Hilfe bei der Lehrstellensuche in Zusammenarbeit mit den beteiligten Partnern;
-was die Schule (Direktion und Lehrpersonen) betrifft:
-1.
-Teilnahme an den Sitzungen des Direktionsrats und des Klassenrats bei den Themen, die mit der Berufswahl zu tun haben,
-2.
-in Zusammenarbeit mit den Klassenlehrpersonen Kontrolle der
-beruflichen Lösungen der Jugendlichen, die die OS verlassen,
-und Aufgabenteilung mit den Lehrpersonen für die Unterstützung jener Jugendlichen, deren Lösung nicht zustande gekommen ist; dies bis sechs Monate nach Ende der OS,
-3.
-Zurverfügungstellen von Dokumentationen über die Berufe und
-Ausbildungen,
-4.
-Organisation von kollektiven Informationsveranstaltungen über
-Berufe und Ausbildungen (Infopass) und Teilnahme an den Informationsveranstaltungen, die von den Schulen und vom Departement organisiert werden,
-5.
-Teilnahme an der Weiterbildung der Lehrpersonen über Themen
-im Zusammenhang mit der Berufswahl, welche von den Ämtern
-organisiert wird,
-6.
-Verwaltung der Beratungsstelle;
+###### Art. 18 Aufteilung der Mittel für das Grundangebot in den BIZ
 
-412.103
-c)
+<sup>1</sup> Das Amt teilt die Personal-Ressourcen, die jedem BIZ zugeteilt werden, aufgrund eines Modells auf, welches die bediente Bevölkerung und deren Beratungsbedürfnisse sowie das regionale sozioökonomische Umfeld berücksichtigt.
 
-was die Region betrifft:
-1.
-Mitarbeit an kollektiven Informationsveranstaltungen, die mit den
-Berufsverbänden organisiert werden (Berufsmessen, Berufstage
-usw.),
-2.
-Koordination und Schaffung von Zusammenarbeitsnetzwerken
-mit den lokalen Partnern (Schulkommission, Lehrlingskommission, Berufsverbände, Fachdienste),
-3.
-regelmässige Kontakte zu den Unternehmen der Region.
+<sup>2</sup> Das notwendige administrative Personal und Begleitpersonal wird je nach Anzahl der Beratungspersonen des BIZ bestimmt.
 
-Art. 11
+## 3.3 Erweiterte Dienstleistungen
 
-Grundangebot
+###### Art. 19 Erweiterte Dienstleistungen
 
-Das Grundangebot der Beratungspersonen besteht im Wesentlichen in
-der Weitergabe von Informationen über Ausbildungen und in persönlichen
-Beratungen.
-1
+<sup>1</sup> Die erweiterten Dienstleistungen unterscheiden sich dadurch vom Grundangebot, dass:
 
-Art. 12
-1
+- a) sie einer besonderen Nachfrage entsprechen, für die angepasste Dienstleistungen zugunsten einer bestimmten Gruppe geschaffen werden müssen, oder
+- b) sie von der Beratungsperson eine zusätzliche Mehrarbeit erfordern (namentlich Erstellen von Portfolios, detaillierte Kompetenzbilanzen, schriftliche Dokumente wie Berichte und Gutachten).
 
-Information über Berufe und Ausbildungsgänge
+<sup>2</sup> Das erweiterte Angebot kann sowohl subventionierte Angebote im öffentlichen Interesse als auch nicht subventionierte Angebote für spezifische Benutzergruppen, unter Berücksichtigung der Möglichkeiten des Marktes, einschliessen. \*
 
-Die Informationen können in folgenden Formen weitergegeben werden:
+###### Art. 20 Subventionierte Angebote im öffentlichen Interesse
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Die erweiterten Dienstleistungen im öffentlichen Interesse bilden Gegenstand eines Leistungsauftrags oder einer Vereinbarung mit einem öffentlichen Organ oder einer anerkannten nicht gewinnorientierten Organisation.
 
-zur Verfügung stellen von gedruckten oder digitalen Dokumenten (zur
-Ausleihe oder zur Einsichtnahme vor Ort);
-Gruppen- oder Einzelsitzungen;
-Präsentationen an Veranstaltungen (Berufsmessen, Berufstage usw.),
-die vom Departement unterstützt werden;
-Präsentationen für Gruppen oder für Bezugspersonen.
+<sup>2</sup> Der Auftrag oder die Vereinbarung wird vom Staatsrat gemäss den Bestimmungen über die finanziellen Kompetenzen genehmigt.
 
-Die Auskünfte werden aufgrund einer engen Zusammenarbeit mit den
-Berufsverbänden sowie mit den Schulen der Sekundarstufe II und der Tertiärstufe erteilt.
-2
+<sup>3</sup> Die Partner der kantonalen interinstitutionellen Zusammenarbeit gehören zu den in erster Linie betroffenen Organen. \*
 
-Die Berufsberatung stellt der Öffentlichkeit in Zusammenarbeit mit den
-Dienststellen und den betroffenen Kreisen ebenfalls Angaben zu den Beschäftigungsaussichten in den verschiedenen Branchen zur Verfügung.
-3
+<sup>4</sup> Die übrigen gemeinnützigen Organe und Einrichtungen, die in den Genuss von subventionierten erweiterten Dienstleistungen im öffentlichen Interesse kommen möchten, richten ein Gesuch an das Departement. Die erweiterten Dienstleitungen im öffentlichen Interesse umfassen namentlich:
 
-Sie arbeitet an Angeboten zur Förderung von Berufen oder Ausbildungsgängen mit, die vom Departement unterstützt werden.
-4
+- a) Kurse und Beratungen für Stellensuchende und Arbeitslose, die von den RAV begleitet werden;
+- b) Begleitung bei der Stellensuche;
+- c) Evaluation der Kompetenzen;
+- d) Kurse für Lehrpersonen und Berufsbildner im Betrieb;
+- e) Beratungsdienstleistungen für subventionierte private Schulen und Institutionen.
 
-Art. 13
-1
+###### Art. 21 Kostenpflichtige Angebote für spezifische Benutzergruppen \*
 
-Persönliche Beratung
+<sup>1</sup> Die kostenpflichtigen erweiterten Dienstleistungen für spezifische Benutzergruppen bilden Gegenstand eines Leistungsauftrags mit einem Unternehmen oder einer Organisation. \*
 
-Die persönliche Beratung findet in Einzel- oder Gruppengesprächen statt.
+<sup>2</sup> Sie umfassen namentlich:
 
-7
+- a) detaillierte Kompetenzbilanzen;
+- b) Kurse zu Themen im Zusammenhang mit der beruflichen Eingliederung oder dem Verbleib am Arbeitsplatz (zum Beispiel Laufbahnfragen, Motivation, Stressbewältigung, Konfliktbewältigung);
+- c) Beratungsaufträge für Institutionen und Unternehmen;
+- d) Beratungsdienstleistungen für nicht subventionierte private Schulen und Institutionen.
 
-412.103
-Die Beratungsgespräche haben zum Ziel, den Ratsuchenden zu helfen,
-realistische und realisierbare berufliche Lösungen zu erarbeiten, die ihren
-Fähigkeiten und Interessen entsprechen und die die Anforderungen der
-Arbeitswelt berücksichtigen.
-2
+<sup>3</sup> Betriebe, die Lernende ausbilden, können je nach den budgetären Möglichkeiten des Amts in den Genuss von Vorzugstarifen kommen. \*
 
-Die Informationen, die während der Beratung aufgenommen werden, sind
-vertraulich.
-3
+###### Art. 22 \* …
 
-Die Beratungsergebnisse können an den Auftraggeber oder an beteiligte
-Partner weitergegeben werden.
-4
+###### Art. 23 Personal für die kostenpflichtigen erweiterten Leistungen
 
-Für Minderjährige bleiben die Bestimmungen des Jugendgesetzes sowie
-der Gesetzgebungen über die Berufsbildung und die Orientierungsschule
-vorbehalten.
-5
+<sup>1</sup> Die notwendigen Personal-Ressourcen für die erweiterten, kostenpflichtigen Dienstleistungen werden in Abhängigkeit der zugeteilten Aufträge pro BIZ bestimmt.
 
-3 Berufs-, Studien- und Laufbahnberatung für Jugendliche und
-Erwachsene
-3.1 Begünstigte der Dienstleistungen und Aufgaben der
-Beratungspersonen
-Art. 14
+# 4 Organisation, Personal, Koordination und Finanzierung der Berufsberatung
 
-Grundangebot
+## 4.1 Organisation und Zuständigkeiten
 
-Die Ämter organisieren ihre Tätigkeiten im Bereich des Grundangebots in
-erster Linie, um den Bedürfnissen der Jugendlichen zu entsprechen, die die
-öffentlichen Schulen der Sekundarstufe I und die Schulen zur Berufsvorbereitung besuchen. *
-1
+###### Art. 24 Organisation
 
-2
+<sup>1</sup> Die Berufsberatung ist der kantonalen Dienststelle für Hochschulwesen (nachfolgend: die Dienststelle) angegliedert. \*
 
-Das Grundangebot der Ämter richtet sich ebenfalls an:
+<sup>2</sup> Das Amt ist in beiden Sprachregionen des Kantons präsent. \*
 
-a)
-b)
+###### Art. 25 Zuständigkeiten des Amts \*
 
-Jugendliche der allgemeinbildenden und berufsbildenden Schulen der
-Sekundarstufe II;
-Personen, die keine Schule besuchen und kein Diplom der Sekundarstufe II haben.
+<sup>1</sup> Das Amt verwaltet: \*
 
-Das Grundangebot der Ämter richtet sich ausserdem an Jugendliche und
-Erwachsene, die ein Diplom der Sekundarstufe II haben.
-3
+- a) die Beratungsstellen für die öffentlichen Schulen der Sekundarstufen I und II;
+- b) die BIZ in den sozioökonomischen Regionen Monthey, Martigny, Sitten, Siders und Brig, die der gesamte Bevölkerung offenstehen.
 
-8
+<sup>2</sup> Das Amt sorgt namentlich für: \*
 
-412.103
-Art. 15
+- a) die Erfüllung der gesetzlichen Aufgaben der Berufsberatung;
+- b) die Aufteilung der Mittel und das Personalmanagement;
+- c) das Erstellen des Budgets und die Finanzverwaltung innerhalb der Kompetenzen, die vom Staatsrat gewährt werden;
+- d) die nötigen Synergien zwischen den Beratungsdiensten in den Schulen und den BIZ;
+- e) die Koordination innerhalb des Kantons und über die Kantonsgrenzen hinweg.
 
-Erweiterte Dienstleistungen
+## 4.2 Personal der Berufsberatung und dezentrale Beratungsstellen
 
-Die erweiterten Dienstleistungen der Ämter für spezifische Benutzergruppen richten sich an die Partner der interinstitutionellen Zusammenarbeit
-und der damit verbundenen Institutionen, an die Unternehmen, an die Privatschulen und an jede Organisation, die nicht zu den Kategorien nach Artikel 14 gehören. *
-1
+###### Art. 26 Personal des Amts \*
 
-Die Ämter berücksichtigen die Anfragen dieses Zielpublikums in der Organisation der erweiterten Dienstleistungen, um der Nachfrage entsprechen
-können.
-2
+<sup>1</sup> Das Personal des Amts, das insbesondere die Berufs-, Studien- und Laufbahnberater (nachfolgend: die Berater) umfasst, untersteht dem Gesetz über das Personal des Staates Wallis (kGPers). \*
 
-Art. 16
+<sup>2</sup> Die Beratungspersonen müssen über die Ausbildung und Berufserfahrung verfügen, die im Gesetz und in der Verordnung des Bundes über die Berufsbildung festgelegt oder vom Staatsrat als gleichwertig anerkannt wird.
 
-Aufgaben in den Schulen der Sekundarstufe II
+<sup>3</sup> Die Beratungspersonen sorgen für ihre Weiterbildung, namentlich:
 
-Die Aufgaben der Beratungspersonen in den Schulen der Sekundarstufe II
-bestehen namentlich aus:
-1
+- a) über eine sehr gute Kenntnis der Arbeitswelt, der verschiedenen dahin führenden schulischen und beruflichen Ausbildungsgänge und deren Entwicklung;
+- b) indem sie in Arbeitsgruppen und Koordinationssitzungen mit der Direktion des Amtes mitwirken und regelmässig ausserhalb der Zeit, in der die Jugendlichen in den bedienten Schulen anwesend sind, Praktika oder Betriebsbesuche machen;
+- c) indem sie Weiterbildungskurse, die mit diesen Zielen organisiert werden, besuchen.
 
-a)
-b)
+###### Art. 27 Aufteilung der Mittel für die dezentralen Beratungsstellen
 
-der Neuorientierung der Jugendlichen, die vor einem Misserfolg stehen, oder den Ausbildungsgang wechseln möchten; und
-der Beratung der Jugendlichen am Ende der Ausbildung in Richtung
-der anschliessenden Studiengänge oder der beruflichen Eingliederung.
+<sup>1</sup> Das Personal des Amts gewährleistet den Betrieb von Beratungsstellen vor Ort für die Schulen der Sekundarstufen I und II. \*
 
-3.2 Berufsinformationszentren (BIZ)
-Art. 17
+<sup>2</sup> Das Amt verteilt die Mittel, die jeder dezentralen Beratungsstelle zugeteilt werden, namentlich die Präsenz der Beratungsperson; dabei berücksichtigt es folgende Punkte:
 
-Aufgaben der BIZ
+- a) die Anzahl der in jeder OS eingeschriebenen Jugendlichen;
+- b) die Anzahl Jugendlicher, die die öffentlichen Schule der allgemeinbildenden und der berufsbildenden Sekundarstufe II besuchen;
+- c) die Zahl und die geografische Situierung der Schulen;
+- d) das sozioökonomische Umfeld in der Region.
 
-Die Aufgaben der Beratungspersonen in den BIZ betreffen namentlich und
-in erster Linie folgende Bereiche:
-1
+###### Art. 28 Einrichtung der dezentralen Beratungsstellen
 
-a)
+<sup>1</sup> Die Schulen stellen die notwendigen Räumlichkeiten für die Beratungsgespräche und folgende Einrichtung bereit:
 
-b)
+- a) Büro-, Empfangs- und Ablagemobiliar;
+- b) Telefon, Breitband-Internetverbindung.
 
-c)
+<sup>2</sup> Der Unterhalt des Mobiliars und die Kosten für Telefongespräche und Internet gehen zulasten der Schule, beziehungsweise der Gemeinden für die Sekundarstufe I.
 
-d)
+<sup>3</sup> Das technische Material (Tests, Dokumentation), das Büromaterial (Papier, Toner, Ordner) und die Informatikausrüstung gehen zu Lasten des Amts. \*
 
-Information der Öffentlichkeit über Berufe und Ausbildungsgänge. Jedes BIZ stellt der Öffentlichkeit einen Lesesaal zur Verfügung, in dem
-Informationen in gedruckter oder digitaler Form eigenständig eingesehen werden können;
-Informations- oder Beratungsgespräche für Jugendliche von öffentlichen Schulen im Kanton, die nicht über eine Beratungsstelle in der
-Schule verfügen oder von Privaten Schulen;
-Informations- oder Beratungsgespräche sowie Eingliederungshilfe für
-Jugendliche oder Erwachsene ohne Diplom der Sekundarstufe II, die
-nicht eine öffentliche Schule im Kanton besuchen;
-Laufbahnberatung für Erwachsene, die ihre Laufbahn gestalten und
-der Arbeitslosigkeit vorbeugen;
+<sup>4</sup> Die audiovisuelle Ausrüstung, das Informatikzimmer und die übrigen Einrichtungen der Schule werden dem Personal der Berufsberatung je nach Bedarf und Verfügbarkeit zur Verfügung gestellt.
 
-9
+<sup>5</sup> Die Materialen für den Berufswahlunterricht werden von der Kantonalen Lehrmittelausgabestelle (KLAS) abgegeben.
 
-412.103
-e)
+## 4.3 Koordination
 
-f)
-g)
+###### Art. 29 Koordination
 
-h)
-i)
+<sup>1</sup> Das Amt sorgt für die interkantonale Koordination. \*
 
-Interinstitutionelle Zusammenarbeit mit den Instanzen, die mit der
-beruflichen Eingliederung beauftragt sind, namentlich die Invalidenversicherung (IV), die sozialmedizinischen Zentren (SMZ) und die regionalen Arbeitsvermittlungszentren (RAV);
-Institutionelle Anerkennung von Kompetenzen (IA) für Erwachsene
-ohne Diplom in Zusammenarbeit mit den Berufsverbänden;
-Mitarbeit an der Förderung der Weiterbildung für Erwachsene, namentlich mit einer Information über die verschiedenen Kursmöglichkeiten für Erwachsene;
-Unterstützung der Zertifizierungsverfahren für Erwachsene, namentlich die Validierung erworbener Fähigkeiten;
-Koordination und Schaffung von Zusammenarbeitsnetzwerken mit
-den regionalen Partnern (Weiterbildungszentren, Gemeinden, Unternehmen und regionale Berufsverbände, Fachstellen, Schulen der Tertiärstufe).
+<sup>2</sup> Das Amt arbeitet mit den übrigen Dienststellen des Staates, die von seinen Tätigkeiten betroffen sind, der öffentlichen Hand und den Partnern zusammen, die von der Berufs- und Laufbahnwahl betroffen sind. \*
 
-Art. 18
+<sup>3</sup> Das Amt engagiert sich in der interinstitutionellen Zusammenarbeit, um den Jugendlichen und Erwachsenen in Schwierigkeiten die besten Chancen zu bieten, damit sie den Übergang zwischen obligatorischer Schule und der allgemeinbildenden und berufsbildenden Sekundarstufe II sowie den Übergang in die Arbeitswelt schaffen. \*
 
-Aufteilung der Mittel für das Grundangebot in den BIZ
+## 4.4 Finanzierung
 
-Das Amt teilt die Personal-Ressourcen, die jedem BIZ zugeteilt werden,
-aufgrund eines Modells auf, welches die bediente Bevölkerung und deren
-Beratungsbedürfnisse sowie das regionale sozioökonomische Umfeld berücksichtigt.
-1
+###### Art. 30 Finanzierung
 
-Das notwendige administrative Personal und Begleitpersonal wird je nach
-Anzahl der Beratungspersonen des BIZ bestimmt.
-2
+<sup>1</sup> Das Amt bietet Personen, die im Kanton Wallis wohnhaft sind, in den Bereichen nach Artikeln 12 und 13 dieser Verordnung ein kostenloses Grundangebot an. Es kann auch kostenpflichtige erweiterte Dienstleistungen für spezifische Benutzergruppen anbieten. \*
 
-3.3 Erweiterte Dienstleistungen
-Art. 19
+<sup>2</sup> … \*
 
-Erweiterte Dienstleistungen
+<sup>3</sup> … \*
 
-Die erweiterten Dienstleistungen unterscheiden sich dadurch vom Grundangebot, dass:
-1
+<sup>4</sup> … \*
 
-a)
+<sup>5</sup> Die übrigen Dienstleistungen, die zu den kostenpflichtigen erweiterten Angeboten gehören, werden in den Artikeln 19 bis 22 umschrieben.
 
-b)
+###### Art. 31 Finanzielle Beteiligung an den BIZ
 
-10
+<sup>1</sup> Die sozioökonomischen Regionen nach Artikel 25 Absatz 1 Buchstabe b übernehmen die Kosten für die Räumlichkeiten und die Einrichtung der BIZ auf ihrem Gebiet.
 
-sie einer besonderen Nachfrage entsprechen, für die angepasste
-Dienstleistungen zugunsten einer bestimmten Gruppe geschaffen
-werden müssen, oder
-sie von der Beratungsperson eine zusätzliche Mehrarbeit erfordern
-(namentlich Erstellen von Portfolios, detaillierte Kompetenzbilanzen,
-schriftliche Dokumente wie Berichte und Gutachten).
+# 5 Schlussbestimmungen
 
-412.103
-Das erweiterte Angebot kann sowohl subventionierte Angebote im öffentlichen Interesse als auch nicht subventionierte Angebote für spezifische Benutzergruppen, unter Berücksichtigung der Möglichkeiten des Marktes,
-einschliessen. *
-2
+###### Art. 32 Aufhebung bisherigen Rechts und Inkrafttreten
 
-Art. 20
+<sup>1</sup> Das Reglement für die Studien- und Berufsberatung vom 20. Februar 1985 wird aufgehoben.
 
-Subventionierte Angebote im öffentlichen Interesse
+<sup>2</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und tritt auf den Beginn des Schuljahres 2012-2013 in Kraft.
 
-Die erweiterten Dienstleistungen im öffentlichen Interesse bilden Gegenstand eines Leistungsauftrags oder einer Vereinbarung mit einem öffentlichen Organ oder einer anerkannten nicht gewinnorientierten Organisation.
-1
+CSW BO/Abl. 2/2013
 
-Der Auftrag oder die Vereinbarung wird vom Staatsrat gemäss den Bestimmungen über die finanziellen Kompetenzen genehmigt.
-2
+# Änderungstabelle - Nach Beschluss
 
-Die Partner der kantonalen interinstitutionellen Zusammenarbeit gehören
-zu den in erster Linie betroffenen Organen. *
-3
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 19.12.2012 | 01.09.2012 | Erlass | Erstfassung | BO/Abl. 2/2013 |
+| 18.03.2020 | 01.03.2020 | Ingress | geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 6 Abs. 5 | geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 14 Abs. 1 | geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 15 Abs. 1 | geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 19 Abs. 2 | geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 20 Abs. 3 | geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 21 | Titel geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 21 Abs. 1 | geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 22 | aufgehoben | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 30 Abs. 1 | geändert | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 30 Abs. 2 | aufgehoben | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 30 Abs. 3 | aufgehoben | RO/AGS 2020-033 |
+| 18.03.2020 | 01.03.2020 | Art. 30 Abs. 4 | aufgehoben | RO/AGS 2020-033 |
+| 14.09.2022 | 22.04.2022 | Erlasstitel | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Ingress | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 8 Abs. 2, c) | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 8 Abs. 2, d) | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 9 Abs. 1 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 10 Abs. 1, b), 5. | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 14 Abs. 1 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 14 Abs. 2 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 14 Abs. 3 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 15 Abs. 1 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 15 Abs. 2 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 17 Abs. 1, h) | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 21 Abs. 3 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 24 Abs. 1 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 24 Abs. 2 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 25 | Titel geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 25 Abs. 1 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 25 Abs. 2 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 26 | Titel geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 26 Abs. 1 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 27 Abs. 1 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 28 Abs. 3 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 29 Abs. 1 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 29 Abs. 2 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 29 Abs. 3 | geändert | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 30 Abs. 1 | geändert | RO/AGS 2022-066 |
 
-Die übrigen gemeinnützigen Organe und Einrichtungen, die in den Genuss von subventionierten erweiterten Dienstleistungen im öffentlichen Interesse kommen möchten, richten ein Gesuch an das Departement. Die erweiterten Dienstleitungen im öffentlichen Interesse umfassen namentlich:
-4
+# Änderungstabelle - Nach Artikel
 
-a)
-b)
-c)
-d)
-e)
-
-Kurse und Beratungen für Stellensuchende und Arbeitslose, die von
-den RAV begleitet werden;
-Begleitung bei der Stellensuche;
-Evaluation der Kompetenzen;
-Kurse für Lehrpersonen und Berufsbildner im Betrieb;
-Beratungsdienstleistungen für subventionierte private Schulen und Institutionen.
-
-Art. 21
-
-Kostenpflichtige Angebote für spezifische Benutzergruppen *
-
-Die kostenpflichtigen erweiterten Dienstleistungen für spezifische Benutzergruppen bilden Gegenstand eines Leistungsauftrags mit einem Unternehmen oder einer Organisation. *
-1
-
-2
-
-Sie umfassen namentlich:
-
-a)
-b)
-
-c)
-
-detaillierte Kompetenzbilanzen;
-Kurse zu Themen im Zusammenhang mit der beruflichen Eingliederung oder dem Verbleib am Arbeitsplatz (zum Beispiel Laufbahnfragen, Motivation, Stressbewältigung, Konfliktbewältigung);
-Beratungsaufträge für Institutionen und Unternehmen;
-
-11
-
-412.103
-d)
-
-Beratungsdienstleistungen für nicht subventionierte private Schulen
-und Institutionen.
-
-Betriebe, die Lernende ausbilden, können je nach den budgetären Möglichkeiten der Ämter in den Genuss von Vorzugstarifen kommen.
-3
-
-Art. 22 *
-
-…
-
-Art. 23
-
-Personal für die kostenpflichtigen erweiterten Leistungen
-
-Die notwendigen Personal-Ressourcen für die erweiterten, kostenpflichtigen Dienstleistungen werden in Abhängigkeit der zugeteilten Aufträge
-pro BIZ bestimmt.
-1
-
-4 Organisation, Personal, Koordination und Finanzierung der
-Berufsberatung
-4.1 Organisation und Zuständigkeiten
-Art. 24
-
-Organisation
-
-Die Berufsberatung ist der kantonalen Dienststelle für Berufsbildung angegliedert.
-1
-
-Die regionalen Ämter befinden sich in den beiden Sprachregionen des
-Kantons, eines in Brig für das Oberwallis und das andere in Sitten für das
-französischsprachige Wallis.
-2
-
-Art. 25
-1
-
-Die Ämter verwalten:
-
-a)
-b)
-2
-
-die Beratungsstellen für die öffentlichen Schulen der Sekundarstufen I
-und II;
-die BIZ in den sozioökonomischen Regionen Monthey, Martigny, Sitten, Siders und Brig, die der gesamte Bevölkerung offenstehen.
-
-Jedes Amt sorgt namentlich für:
-
-a)
-b)
-
-12
-
-Zuständigkeiten der Ämter
-
-die Erfüllung der gesetzlichen Aufgaben der Berufsberatung;
-die Aufteilung der Mittel und das Personalmanagement;
-
-412.103
-c)
-d)
-e)
-
-das Erstellen des Budgets und die Finanzverwaltung innerhalb der
-Kompetenzen, die vom Staatsrat gewährt werden;
-die nötigen Synergien zwischen den Beratungsdiensten in den Schulen und den BIZ;
-die Koordination innerhalb des Kantons und über die Kantonsgrenzen
-hinweg.
-
-4.2 Personal der Berufsberatung und dezentrale Beratungsstellen
-Art. 26
-
-Personal der Ämter
-
-Das Personal der Ämter, das namentlich die Beratungspersonen umfasst,
-untersteht dem Gesetz über das Personal des Staates Wallis.
-1
-
-Die Beratungspersonen müssen über die Ausbildung und Berufserfahrung
-verfügen, die im Gesetz und in der Verordnung des Bundes über die
-Berufsbildung festgelegt oder vom Staatsrat als gleichwertig anerkannt
-wird.
-2
-
-3
-
-Die Beratungspersonen sorgen für ihre Weiterbildung, namentlich:
-
-a)
-
-b)
-
-c)
-
-über eine sehr gute Kenntnis der Arbeitswelt, der verschiedenen dahin führenden schulischen und beruflichen Ausbildungsgänge und deren Entwicklung;
-indem sie in Arbeitsgruppen und Koordinationssitzungen mit der Direktion des Amtes mitwirken und regelmässig ausserhalb der Zeit, in
-der die Jugendlichen in den bedienten Schulen anwesend sind, Praktika oder Betriebsbesuche machen;
-indem sie Weiterbildungskurse, die mit diesen Zielen organisiert werden, besuchen.
-
-Art. 27
-
-Aufteilung der Mittel für die dezentralen Beratungsstellen
-
-Das Personal der Ämter gewährleistet den Betrieb von Beratungsstellen
-vor Ort für die Schulen der Sekundarstufen I und II.
-1
-
-Das Amt verteilt die Mittel, die jeder dezentralen Beratungsstelle zugeteilt
-werden, namentlich die Präsenz der Beratungsperson; dabei berücksichtigt
-es folgende Punkte:
-2
-
-a)
-b)
-
-die Anzahl der in jeder OS eingeschriebenen Jugendlichen;
-die Anzahl Jugendlicher, die die öffentlichen Schule der allgemeinbildenden und der berufsbildenden Sekundarstufe II besuchen;
-13
-
-412.103
-c)
-d)
-
-die Zahl und die geografische Situierung der Schulen;
-das sozioökonomische Umfeld in der Region.
-
-Art. 28
-
-Einrichtung der dezentralen Beratungsstellen
-
-Die Schulen stellen die notwendigen Räumlichkeiten für die Beratungsgespräche und folgende Einrichtung bereit:
-1
-
-a)
-b)
-
-Büro-, Empfangs- und Ablagemobiliar;
-Telefon, Breitband-Internetverbindung.
-
-Der Unterhalt des Mobiliars und die Kosten für Telefongespräche und Internet gehen zulasten der Schule, beziehungsweise der Gemeinden für die
-Sekundarstufe I.
-2
-
-Das technische Material (Tests, Dokumentation), das Büromaterial (Papier, Toner, Ordner) und die Informatikausrüstung gehen zu Lasten der Ämter.
-3
-
-Die audiovisuelle Ausrüstung, das Informatikzimmer und die übrigen Einrichtungen der Schule werden dem Personal der Berufsberatung je nach
-Bedarf und Verfügbarkeit zur Verfügung gestellt.
-4
-
-Die Materialen für den Berufswahlunterricht werden von der Kantonalen
-Lehrmittelausgabestelle (KLAS) abgegeben.
-5
-
-4.3 Koordination
-Art. 29
-
-Koordination
-
-Die Ämter des Oberwallis und des französischsprachigen Wallis koordinieren ihre Tätigkeiten und sorgen auch für die interkantonale Koordination.
-1
-
-Die Ämter arbeiten mit den übrigen Dienststellen des Staates, die von ihren Tätigkeiten betroffen sind, der öffentlichen Hand und den Partnern zusammen, die von der Berufs- und Laufbahnwahl betroffen sind.
-2
-
-Die Ämter engagieren sich in der interinstitutionellen Zusammenarbeit, um
-den Jugendlichen und Erwachsenen in Schwierigkeiten die besten Chancen
-zu bieten, damit sie den Übergang zwischen obligatorischer Schule und der
-allgemeinbildenden und berufsbildenden Sekunderstufe II sowie den Übergang in die Arbeitswelt schaffen.
-3
-
-14
-
-412.103
-4.4 Finanzierung
-Art. 30
-
-Finanzierung
-
-Die Ämter bieten Personen, die im Kanton Wallis wohnhaft sind, in den
-Bereichen nach Artikeln 12 und 13 dieser Verordnung ein kostenloses
-Grundangebot an. Sie können auch kostenpflichtige erweiterte Dienstleistungen für spezifische Benutzergruppen anbieten. *
-1
-
-2
-
-…*
-
-3
-
-…*
-
-4
-
-…*
-
-Die übrigen Dienstleistungen, die zu den kostenpflichtigen erweiterten
-Angeboten gehören, werden in den Artikeln 19 bis 22 umschrieben.
-5
-
-Art. 31
-
-Finanzielle Beteiligung an den BIZ
-
-Die sozioökonomischen Regionen nach Artikel 25 Absatz 1 Buchstabe b
-übernehmen die Kosten für die Räumlichkeiten und die Einrichtung der BIZ
-auf ihrem Gebiet.
-1
-
-5 Schlussbestimmungen
-Art. 32
-
-Aufhebung bisherigen Rechts und Inkrafttreten
-
-Das Reglement für die Studien- und Berufsberatung vom 20. Februar
-1985 wird aufgehoben.
-1
-
-Diese Verordnung wird im Amtsblatt veröffentlicht und tritt auf den Beginn
-des Schuljahres 2012-2013 in Kraft.
-2
-
-15
-
-412.103
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-19.12.2012
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-
-16
-
-Inkrafttreten
-01.09.2012
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-
-Element
-Erlass
-Ingress
-Art. 6 Abs. 5
-Art. 14 Abs. 1
-Art. 15 Abs. 1
-Art. 19 Abs. 2
-Art. 20 Abs. 3
-Art. 21
-Art. 21 Abs. 1
-Art. 22
-Art. 30 Abs. 1
-Art. 30 Abs. 2
-Art. 30 Abs. 3
-Art. 30 Abs. 4
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-
-Quelle Publikation
-BO/Abl. 2/2013
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-
-412.103
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Ingress
-Art. 6 Abs. 5
-Art. 14 Abs. 1
-Art. 15 Abs. 1
-Art. 19 Abs. 2
-Art. 20 Abs. 3
-Art. 21
-Art. 21 Abs. 1
-Art. 22
-Art. 30 Abs. 1
-Art. 30 Abs. 2
-Art. 30 Abs. 3
-Art. 30 Abs. 4
-
-Beschluss
-19.12.2012
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-18.03.2020
-
-Inkrafttreten
-01.09.2012
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-01.03.2020
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-
-Quelle Publikation
-BO/Abl. 2/2013
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-RO/AGS 2020-033
-
-17
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 19.12.2012 | 01.09.2012 | Erstfassung | BO/Abl. 2/2013 |
+| Erlasstitel | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Ingress | 18.03.2020 | 01.03.2020 | geändert | RO/AGS 2020-033 |
+| Ingress | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 6 Abs. 5 | 18.03.2020 | 01.03.2020 | geändert | RO/AGS 2020-033 |
+| Art. 8 Abs. 2, c) | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 8 Abs. 2, d) | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 9 Abs. 1 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 10 Abs. 1, b), 5. | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 14 Abs. 1 | 18.03.2020 | 01.03.2020 | geändert | RO/AGS 2020-033 |
+| Art. 14 Abs. 1 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 14 Abs. 2 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 14 Abs. 3 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 15 Abs. 1 | 18.03.2020 | 01.03.2020 | geändert | RO/AGS 2020-033 |
+| Art. 15 Abs. 1 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 15 Abs. 2 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 17 Abs. 1, h) | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 19 Abs. 2 | 18.03.2020 | 01.03.2020 | geändert | RO/AGS 2020-033 |
+| Art. 20 Abs. 3 | 18.03.2020 | 01.03.2020 | geändert | RO/AGS 2020-033 |
+| Art. 21 | 18.03.2020 | 01.03.2020 | Titel geändert | RO/AGS 2020-033 |
+| Art. 21 Abs. 1 | 18.03.2020 | 01.03.2020 | geändert | RO/AGS 2020-033 |
+| Art. 21 Abs. 3 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 22 | 18.03.2020 | 01.03.2020 | aufgehoben | RO/AGS 2020-033 |
+| Art. 24 Abs. 1 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 24 Abs. 2 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 25 | 14.09.2022 | 22.04.2022 | Titel geändert | RO/AGS 2022-066 |
+| Art. 25 Abs. 1 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 25 Abs. 2 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 26 | 14.09.2022 | 22.04.2022 | Titel geändert | RO/AGS 2022-066 |
+| Art. 26 Abs. 1 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 27 Abs. 1 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 28 Abs. 3 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 29 Abs. 1 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 29 Abs. 2 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 29 Abs. 3 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 30 Abs. 1 | 18.03.2020 | 01.03.2020 | geändert | RO/AGS 2020-033 |
+| Art. 30 Abs. 1 | 14.09.2022 | 22.04.2022 | geändert | RO/AGS 2022-066 |
+| Art. 30 Abs. 2 | 18.03.2020 | 01.03.2020 | aufgehoben | RO/AGS 2020-033 |
+| Art. 30 Abs. 3 | 18.03.2020 | 01.03.2020 | aufgehoben | RO/AGS 2020-033 |
+| Art. 30 Abs. 4 | 18.03.2020 | 01.03.2020 | aufgehoben | RO/AGS 2020-033 |
