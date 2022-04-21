@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.4"
 title: "Weiterbildungsgesetz"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/417.4/versions/2737/show_as_json"
+version: "2022-04-22"
+source: "https://lex.vs.ch/api/fr/texts_of_law/417.4/versions/3048/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18807"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la formation continue des adultes
 
 (LFCA)
 
-du 13.03.2020 (état 01.01.2021)
+du 13.03.2020 (état 22.04.2022)
 
 Le Grand Conseil du canton du Valais
 
@@ -175,7 +175,7 @@ ordonne:[^1]
 - e) il applique les principes et pratiques découlant de la collaboration interinstitutionnelle (CII);
 - f) il peut déléguer à des antennes régionales un rôle de coordination dans certains domaines;
 - g) il assure la coordination avec les services de la Confédération et avec les autres départements des cantons compétents;
-- h) il charge le service en charge de la formation professionnelle d’élaborer les programmes cantonaux prévus par l’ordonnance fédérale sur la formation continue (OFCo).
+- h) \* il délègue au service en charge de l'orientation et de la formation continue des adultes l'élaboration des programmes cantonaux prévus par l’ordonnance fédérale sur la formation continue (OFCo).
 
 ###### Art. 15 Etablissements et institutions de formation continue
 
@@ -306,11 +306,11 @@ ordonne:[^1]
 
 ###### Art. 29 Ressources du fonds
 
-<sup>1</sup> Les ressources du fonds sont constituées par une contribution annuelle négociée entre les différentes parties, soit l’Etat, les communes, les employeurs et les employés:
+<sup>1</sup> Les ressources du fonds sont constituées par une contribution annuelle négociée entre les différentes parties, soit l’Etat, les communes, les employeurs, les indépendants et les employés: \*
 
 - a) l’Etat, par le département, conformément aux principes fixés à l’article 6, pour un montant annuel variant entre 500'000 et 700'000 francs, sous réserve des disponibilités financières;
 - b) les communes pour 1/5 du montant défini à l'article 29 alinéa 1 lettre a;
-- c) les employeurs et les employés via le fonds cantonal en faveur de la formation professionnelle (FCFP) selon la répartition prévue à l’article 9 alinéa 3 de la LFFP ou via les branches professionnelles disposant de leur propre fonds de formation, selon le même pourcentage.
+- c) \* les employeurs, les indépendants et les employés via le fonds cantonal en faveur de la formation professionnelle (FCFP) selon la répartition prévue à l’article 9 alinéa 3 de la LFFP ou via les branches professionnelles disposant de leur propre fonds de formation, selon le même pourcentage.
 
 # 8 Voies de droit
 
@@ -339,11 +339,17 @@ RCV RO/AGS 2020-101, 2020-102
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 13.03.2020 | 01.01.2021 | Acte législatif | première version | RO/AGS 2020-101, 2020-102 |
+| 16.12.2021 | 22.04.2022 | Art. 14 al. 1, h) | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 29 al. 1 | modifié | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 29 al. 1, c) | modifié | RO/AGS 2022-057, 2022-058 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 13.03.2020 | 01.01.2021 | première version | RO/AGS 2020-101, 2020-102 |
+| Art. 14 al. 1, h) | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 29 al. 1 | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
+| Art. 29 al. 1, c) | 16.12.2021 | 22.04.2022 | modifié | RO/AGS 2022-057, 2022-058 |
 
 [^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction, vise indifféremment l’homme ou la femme.

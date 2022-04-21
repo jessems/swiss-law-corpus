@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.4"
 title: "Weiterbildungsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/417.4/versions/2737/show_as_json"
+version: "2022-04-22"
+source: "https://lex.vs.ch/api/fr/texts_of_law/417.4/versions/3048/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18807"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Weiterbildungsgesetz
 
 (WBG)
 
-vom 13.03.2020 (Stand 01.01.2021)
+vom 13.03.2020 (Stand 22.04.2022)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -175,7 +175,7 @@ verordnet:[^1]
 - e) es wendet die Prinzipien und Praktiken gemäss der interinstitutionellen Zusammenarbeit (IIZ) an;
 - f) es kann in bestimmten Bereichen Koordinationsaufgaben an regionale Anlaufstellen delegieren;
 - g) es gewährleistet die Koordination zwischen den Dienststellen des Bundes und den anderen zuständigen kantonalen Departementen;
-- h) es beauftragt die für Berufsbildung zuständige Dienststelle mit der Ausarbeitung kantonaler Programme gemäss der Verordnung über die Weiterbildung (WeBiV).
+- h) \* es delegiert die Ausarbeitung kantonaler Programme gemäss der Verordnung über die Weiterbildung (WeBiV) an die für Beratung und Weiterbildung von Erwachsenen zuständige Dienststelle.
 
 ###### Art. 15 Weiterbildungseinrichtungen und -institutionen
 
@@ -306,11 +306,11 @@ verordnet:[^1]
 
 ###### Art. 29 Mittel des Fonds
 
-<sup>1</sup> Die Mittel des Fonds bestehen aus einem jährlichen Beitrag, der zwischen den verschiedenen Parteien, nämlich dem Staat, den Gemeinden, den Arbeitgebern und den Arbeitnehmern, ausgehandelt wird:
+<sup>1</sup> Die Mittel des Fonds bestehen aus einem jährlichen Beitrag, der zwischen den verschiedenen Parteien, nämlich dem Staat, den Gemeinden, den Arbeitgebern, den Selbstständigerwerbenden und den Arbeitnehmern, ausgehandelt wird: \*
 
 - a) der Staat, durch das Departement, gemäss den in Artikel 6 festgelegten Grundsätzen; für einen jährlichen Betrag zwischen 500'000 und 700'000 Franken, je nach finanzieller Verfügbarkeit;
 - b) die Gemeinden, die 1/5 des unter Artikel 29 Absatz 1 Buchstabe a festgelegten Betrag übernehmen;
-- c) Arbeitgeber und Arbeitnehmer über den Kantonalen Berufsbildungsfonds (KBBF) entsprechend der in Artikel 9 Absatz 3 des GBBF vorgesehenen Aufteilung oder über die Berufsverbände mit eigenem Ausbildungsfonds nach dem gleichen Prozentsatz.
+- c) \* Arbeitgeber, Selbstständigerwerbende und Arbeitnehmer über den Kantonalen Berufsbildungsfonds (KBBF) entsprechend der in Artikel 9 Absatz 3 des GBBF vorgesehenen Aufteilung oder über die Berufsverbände mit eigenem Ausbildungsfonds nach dem gleichen Prozentsatz.
 
 # 8 Rechtsmittel
 
@@ -339,11 +339,17 @@ CSW RO/AGS 2020-101, 2020-102
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 13.03.2020 | 01.01.2021 | Erlass | Erstfassung | RO/AGS 2020-101, 2020-102 |
+| 16.12.2021 | 22.04.2022 | Art. 14 Abs. 1, h) | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 29 Abs. 1 | geändert | RO/AGS 2022-057, 2022-058 |
+| 16.12.2021 | 22.04.2022 | Art. 29 Abs. 1, c) | geändert | RO/AGS 2022-057, 2022-058 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 13.03.2020 | 01.01.2021 | Erstfassung | RO/AGS 2020-101, 2020-102 |
+| Art. 14 Abs. 1, h) | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 29 Abs. 1 | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
+| Art. 29 Abs. 1, c) | 16.12.2021 | 22.04.2022 | geändert | RO/AGS 2022-057, 2022-058 |
 
 [^1]: In diesem Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
