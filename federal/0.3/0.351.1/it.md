@@ -4,8 +4,8 @@ sr: "0.351.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/831_871_866"
 title: "Convenzione europea di assistenza giudiziaria in materia penale, del 20 aprile 1959"
 lang: "it"
-version: "2013-01-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20130116/it/xml/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20130116-it-xml-1.xml"
+version: "2022-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20220422/it/xml/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20220422-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,13 @@ format: "akn"
 
 RU **1967** 866; FF **1966** I 425
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione europea<br>di assistenza giudiziaria in materia penale
 
-Conclusa a Strasburgo il 20 aprile 1959
+Conclusa a Strasburgo il 20 aprile 1959<br>Approvata dall’Assemblea federale il 27 settembre 1966[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 20 dicembre 1966<br>Entrata in vigore per la Svizzera il 20 marzo 1967
 
-Approvata dall’Assemblea federale il 27 settembre 1966[^2]
-
-Istrumento di ratificazione depositato dalla Svizzera il 20 dicembre 1966
-
-Entrata in vigore per la Svizzera il 20 marzo 1967
-
-(Stato 16 gennaio 2013)
+(Stato 22 aprile 2022)
 
 *Preambolo*
 
@@ -35,13 +29,13 @@ considerato che lo scopo del Consiglio d’Europa è di attuare un’unione più
 
 convinti che l’accettazione di regole uniformi per l’assistenza giudiziaria in materia penale è tale da conseguire siffatta direttiva;
 
-considerato che l’assistenza giudiziaria è in rapporto con l’estradizione che è già stata oggetto di una convenzione del 13 dicembre 1957[^3],
+considerato che l’assistenza giudiziaria è in rapporto con l’estradizione che è già stata oggetto di una convenzione del 13 dicembre 1957[^2],
 
 hanno convenuto quanto segue:
 
 # Titolo I Disposizioni generali
 
-###### Art. 1[^4]
+###### Art. 1[^3]
 
 <sup>1.</sup> Le Parti Contraenti si obbligano ad accordarsi reciprocamente, secondo le disposizioni della presente Convenzione, l’assistenza giudiziaria più ampia possibile in qualsiasi procedura concernente reati, la cui repressione, al momento in cui l’assistenza giudiziaria è domandata, è di competenza delle autorità giudiziarie della Parte richiedente.
 
@@ -64,7 +58,7 @@ L’assistenza giudiziaria potrà essere rifiutata:
 
 <sup>3.</sup> La Parte richiesta potrà trasmettere soltanto copie o fotocopie certificate conformi degli inserti o dei documenti richiesti. Tuttavia, se la Parte richiedente domanda espressamente la trasmissione degli originali, sarà dato seguito alla domanda in tutta la misura del possibile.
 
-###### Art. 4[^5]
+###### Art. 4[^4]
 
 Se la Parte richiedente ne fa domanda espressa, la Parte richiesta l’informerà della data e del luogo d’esecuzione della commissione rogatoria. Le autorità e le persone in causa potranno assistere all’esecuzione se la Parte richiesta vi acconsente.
 
@@ -114,7 +108,7 @@ La Parte richiesta farà conoscere la risposta del teste o del perito alla Parte
 
 <sup>3.</sup> La Parte richiesta potrà accordare un anticipo di denaro al teste o al perito, se una domanda le è presentata in tal senso. L’anticipo sarà menzionato sulla citazione e rimborsato dalla Parte richiedente.
 
-###### Art. 11[^6]
+###### Art. 11[^5]
 
 <sup>1.</sup> Qualsiasi persona detenuta, di cui la Parte richiedente domanda la comparsa personale in qualità di teste o per un confronto, sarà trasferita temporaneamente sul territorio, ove l’audizione deve aver luogo, a condizione che sia riconsegnata nel termine indicato dalla Parte richiesta e riservate le disposizioni dell’articolo 12 nella misura in cui possano essere applicate.
 
@@ -141,7 +135,7 @@ Qualsiasi Parte Contraente potrà rifiutare di accordare il transito ai suoi cit
 
 # Titolo IV Casellario giudiziale
 
-###### Art. 13[^7]
+###### Art. 13[^6]
 
 <sup>1.</sup> La Parte richiesta trasmetterà, nella misura in cui le sue autorità giudiziarie potranno ottenerli esse stesse in un caso simile, gli estratti del casellario giudiziale e tutte le informazioni relative al medesimo che le saranno chieste dalle autorità giudiziarie di una Parte Contraente per i bisogni di un affare penale.
 
@@ -162,7 +156,7 @@ Le domande di assistenza dovranno contenere le indicazioni seguenti:
 
 <sup>2.</sup> Le commissioni rogatorie previste negli articoli 3, 4 e 5 menzioneranno, inoltre, il reato e conterranno un riassunto dei fatti.
 
-###### Art. 15[^8]
+###### Art. 15[^7]
 
 <sup>1.</sup> Le commissioni rogatorie previste negli articoli 3, 4 e 5 e le domande previste nell’articolo 11 saranno trasmesse dal Ministero di Giustizia della Parte richiedente al Ministero di Giustizia della Parte richiesta e rispedite per la stessa via.
 
@@ -198,7 +192,7 @@ Se l’autorità cui è diretta una domanda di assistenza è incompetente per da
 
 Qualsiasi rifiuto di assistenza giudiziaria sarà motivato.
 
-###### Art. 20[^9]
+###### Art. 20[^8]
 
 Riservate le disposizioni dell’articolo 10, l’esecuzione delle domande di assistenza non darà luogo al rimborso di alcuna spesa, eccettuate quelle cagionate dall’intervento di periti sul territorio della Parte richiesta e dal trasferimento di persone detenute effettuato in applicazione dell’articolo 11.
 
@@ -228,7 +222,7 @@ Ciascuna delle Parti Contraenti avvertirà la Parte interessata delle sentenze p
 
 <sup>3.</sup> Una Parte Contraente che avesse espresso una riserva su una disposizione della Convenzione potrà pretendere l’applicazione della stessa disposizione da un’altra Parte soltanto nella misura in cui l’ha accettata.
 
-###### Art. 24[^10]
+###### Art. 24[^9]
 
 Qualsiasi Parte Contraente potrà, al momento della firma della presente Convenzione o del suo strumento di ratificazione o di adesione, indicare, mediante dichiarazione trasmessa al Segretario Generale del Consiglio d’Europa, le autorità che essa considera come autorità giudiziarie ai fini della presente Convenzione.
 
@@ -236,7 +230,7 @@ Qualsiasi Parte Contraente potrà, al momento della firma della presente Convenz
 
 <sup>1.</sup> La presente Convenzione sarà applicabile ai territori metropolitani delle Parti Contraenti.
 
-<sup>2.</sup> Essa sarà parimente applicabile, per quanto concerne la Francia, all’Algeria[^11] e ai dipartimenti d’oltremare e, per quanto concerne l’Italia, al territorio della Somalia sotto amministrazione italiana.
+<sup>2.</sup> Essa sarà parimente applicabile, per quanto concerne la Francia, all’Algeria[^10] e ai dipartimenti d’oltremare e, per quanto concerne l’Italia, al territorio della Somalia sotto amministrazione italiana.
 
 <sup>3.</sup> La Repubblica Federale di Germania potrà estendere l’applicazione della presente Convenzione al Land Berlino mediante una dichiarazione trasmessa al Segretario Generale del Consiglio d’Europa.
 
@@ -289,7 +283,7 @@ Fatto a Strasburgo, il 20 aprile 1959, nelle lingue francese e inglese, i cui te
 
 (Seguono le firme)
 
-Campo d'applicazione il 16 gennaio 2013
+Campo d’applicazione il 22 aprile 2022
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -302,9 +296,9 @@ Campo d'applicazione il 16 gennaio 2013
 | Bosnia ed Erzegovina | 25 aprile | 2005 | 24 luglio | 2005 |
 | Bulgaria<sup>*</sup> | 17 giugno | 1994 | 14 settembre | 1994 |
 | Ceca, Repubblica<sup>*</sup> | 15 aprile | 1992 | 1° gennaio | 1993 |
-| Cile* | 30 maggio | 2011 A | 28 agosto | 2011 |
+| Cile<sup>*</sup> | 30 maggio | 2011 A | 28 agosto | 2011 |
 | Cipro<sup>*</sup> | 24 febbraio | 2000 | 24 maggio | 2000 |
-| Corea del Sud* | 29 settembre | 2011 A | 29 dicembre | 2011 |
+| Corea del Sud<sup>*</sup> | 29 settembre | 2011 A | 29 dicembre | 2011 |
 | Croazia<sup>*</sup> | 7 maggio | 1999 | 5 agosto | 1999 |
 | Danimarca<sup>*</sup> | 13 settembre | 1962 | 12 dicembre | 1962 |
 | Estonia<sup>*</sup> | 28 aprile | 1997 | 27 luglio | 1997 |
@@ -321,7 +315,7 @@ Campo d'applicazione il 16 gennaio 2013
 | Liechtenstein<sup>*</sup> | 28 ottobre | 1969 A | 26 gennaio | 1970 |
 | Lituania<sup>*</sup> | 17 aprile | 1997 | 16 luglio | 1997 |
 | Lussemburgo<sup>*</sup> | 18 novembre | 1976 | 16 febbraio | 1977 |
-| Macedonia | 28 luglio | 1999 | 26 ottobre | 1999 |
+| Macedonia del Nord | 28 luglio | 1999 | 26 ottobre | 1999 |
 | Malta<sup>*</sup> | 3 marzo | 1994 | 1° giugno | 1994 |
 | Moldova<sup>*</sup> | 4 febbraio | 1998 | 5 maggio | 1998 |
 | Monaco<sup>*</sup> | 19 marzo | 2007 | 17 giugno | 2007 |
@@ -329,9 +323,9 @@ Campo d'applicazione il 16 gennaio 2013
 | Norvegia<sup>*</sup> | 14 marzo | 1962 | 12 giugno | 1962 |
 | Paesi Bassi<sup>*</sup> | 14 febbraio | 1969 | 15 maggio | 1969 |
 | Aruba<sup>*</sup> | 21 luglio | 1993 | 21 luglio | 1993 |
-| Curaçao* | 21 luglio | 1993 | 21 luglio | 1993 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba)* | 21 luglio | 1993 | 21 luglio | 1993 |
-| Sint Maarten* | 21 luglio | 1993 | 21 luglio | 1993 |
+| Curaçao<sup>*</sup> | 21 luglio | 1993 | 21 luglio | 1993 |
+| Parte caraibica (Bonaire, Sant’Eustachio e Saba)<sup>*</sup> | 21 luglio | 1993 | 21 luglio | 1993 |
+| Sint Maarten<sup>*</sup> | 21 luglio | 1993 | 21 luglio | 1993 |
 | Polonia<sup>*</sup> | 19 marzo | 1996 | 17 giugno | 1996 |
 | Portogallo<sup>*</sup> | 27 settembre | 1994 | 26 dicembre | 1994 |
 | Regno Unito<sup>*</sup> | 29 agosto | 1991 | 27 novembre | 1991 |
@@ -354,13 +348,13 @@ Campo d'applicazione il 16 gennaio 2013
 
 Riserve e dichiarazioni
 
-Svizzera**[^12]**
+Svizzera**[^11]**
 
 *Articolo 1.* Il Consiglio federale svizzero dichiara che le autorità seguenti devono essere considerate autorità giudiziarie svizzere ai fini della convenzione:
 
 - – i tribunali, le loro corti, camere o sezioni;
 - – il Ministero pubblico della Confederazione;
-- – l’Ufficio federale di giustizia[^13];
+- – l’Ufficio federale di giustizia[^12];
 - – le autorità abilitate dal diritto cantonale o federale a istruire cause penali, a emettere decreti d’accusa e a prendere decisioni in un procedimento connesso a una causa penale. Per le considerevoli differenze di denominazione delle funzioni attribuite alle dette autorità, l’autorità competente confermerà espressamente, ogniqualvolta sia necessario, al momento di trasmettere una domanda di assistenza giudiziaria, che essa è un’autorità giudiziaria nel senso della convenzione.
 
 Articolo 2.
@@ -382,7 +376,7 @@ Articolo 2.
 
 2. L’Ufficio federale di giustizia, a Berna, per presentare e ricevere le domande intese al rilascio di estratti del casellario giudiziale, secondo l’articolo 15 paragrafo 3 primo periodo.
 
-*Articolo 12 paragrafo 3*. Il Consiglio federale svizzero dichiara che, secondo l’opinione delle autorità svizzere, la condizione prescritta nell’articolo 12 paragrafo 3 della convenzione per la fine dell’immunità è adempiuta – contrariamente a quella sancita nell’articolo 14 della convenzione europea di estradizione[^14] – soltanto se il teste, il perito o il prevenuto in libertà non è impedito da alcun ostacolo giuridico o pratico di lasciare liberamente il territorio dello Stato richiedente.
+*Articolo 12 paragrafo 3*. Il Consiglio federale svizzero dichiara che, secondo l’opinione delle autorità svizzere, la condizione prescritta nell’articolo 12 paragrafo 3 della convenzione per la fine dell’immunità è adempiuta – contrariamente a quella sancita nell’articolo 14 della convenzione europea di estradizione[^13] – soltanto se il teste, il perito o il prevenuto in libertà non è impedito da alcun ostacolo giuridico o pratico di lasciare liberamente il territorio dello Stato richiedente.
 
 *Articolo 13 paragrafo 2*. Inteso che ogni persona può farsi rilasciare estratti del suo casellario giudiziale, la Svizzera si riserva il diritto di ottemperare alle domande presentate in virtù dell’articolo 13 paragrafo 2, soltanto se la necessità di ottenere tale estratto per la via ufficiale vi è pertinentemente dimostrata.
 
@@ -390,17 +384,21 @@ Articolo 2.
 
 *Articolo 16 paragrafo 2*. La Svizzera chiede che tutte le domande di assistenza giudiziaria trasmesse alle sue autorità e i loro allegati, eccettuate le domande intese alla consegna di citazioni per comparsa, siano corredate di una traduzione in lingua tedesca, francese o italiana, se esse non sono redatte in una di queste lingue.
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: RU 1967 839
-[^3]: RS 0.353.1
-[^4]: Vedi tuttavia l’art. 1 del secondo Prot. add. dell’8 nov. 2001 (RS 0.351.12).
-[^5]: Vedi tuttavia l’art. 2 del secondo Prot. add. dell’8 nov. 2001 (RS 0.351.12).
-[^6]: Vedi tuttavia l’art. 3 del secondo Prot. add. dell’8 nov. 2001 (RS 0.351.12).
-[^7]: Vedi l’O del 29 set. 2006 sul casellario giudiziale (RS 331).
-[^8]: Vedi tuttavia l’art. 4 del secondo Prot. add. dell’8 nov. 2001 e le dichiarazioni della Svizzera alla fine di detto Prot. (RS 0.351.12).
-[^9]: Vedi tuttavia l’art. 5 del secondo Prot. add. dell’8 nov. 2001 (RS 0.351.12).
-[^10]: Vedi tuttavia l’art. 6 del secondo Prot. add. dell’8 nov. 2001 e le dichiarazioni della Svizzera alla fine di detto prot. (RS 0.351.12).
-[^11]: La presente Conv. non è applicabile all’Algeria, avendo quest’ultima conseguito l’indipendenza (vf. la dichiarazione della Francia, che può essere consultare sul Sito Internet del Consiglio d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenuta presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna).
-[^12]: Art. 3 del DF del 27 set. 1966 (RU 1967 839), del 4 giu. 1984 (RU 1986 322) e art. 1 del DF del 21 mar. 1996 (RU 1999 1351).
-[^13]: La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto conto in tutto il presente testo.
-[^14]: RS 0.353.1
+Dichiarazione svizzera dell’1.2.2022 in reazione alle dichiarazioni degli Stati partecipanti alla Procura europea sulla designazione di quest’ultima come autorità giudiziaria. *[^14]*
+
+Il testo, in francese e inglese, della Dichiarazione svizzera può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+[^1]: RU 1967 839
+[^2]: RS 0.353.1
+[^3]: Vedi tuttavia l’art. 1 del secondo Prot. add. dell’8 nov. 2001 (RS 0.351.12).
+[^4]: Vedi tuttavia l’art. 2 del secondo Prot. add. dell’8 nov. 2001 (RS 0.351.12).
+[^5]: Vedi tuttavia l’art. 3 del secondo Prot. add. dell’8 nov. 2001 (RS 0.351.12).
+[^6]: Vedi l’O del 29 set. 2006 sul casellario giudiziale (RS 331).
+[^7]: Vedi tuttavia l’art. 4 del secondo Prot. add. dell’8 nov. 2001 e le dichiarazioni della Svizzera alla fine di detto Prot. (RS 0.351.12).
+[^8]: Vedi tuttavia l’art. 5 del secondo Prot. add. dell’8 nov. 2001 (RS 0.351.12).
+[^9]: Vedi tuttavia l’art. 6 del secondo Prot. add. dell’8 nov. 2001 e le dichiarazioni della Svizzera alla fine di detto prot. (RS 0.351.12).
+[^10]: La presente Conv. non è applicabile all’Algeria, avendo quest’ultima conseguito l’indipendenza (vf. la dichiarazione della Francia, che può essere consultare sul Sito Internet del Consiglio d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenuta presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna).
+[^11]: Art. 3 del DF del 27 set. 1966 (RU 1967 839), del 4 giu. 1984 (RU 1986 322) e art. 1 del DF del 21 mar. 1996 (RU 1999 1351).
+[^12]: La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto conto in tutto il presente testo.
+[^13]: RS 0.353.1
+[^14]: RU 2022 268

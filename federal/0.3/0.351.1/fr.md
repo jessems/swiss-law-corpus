@@ -4,8 +4,8 @@ sr: "0.351.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/831_871_866"
 title: "Convention européenne d'entraide judiciaire en matière pénale du 20 avril 1959"
 lang: "fr"
-version: "2013-01-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20130116/fr/xml/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20130116-fr-xml-1.xml"
+version: "2022-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20220422/fr/xml/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20220422-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,15 +19,15 @@ Convention européenne<br>d’entraide judiciaire en matière pénale
 
 Conclue à Strasbourg le 20 avril 1959<br>Approuvée par l’Assemblée fédérale le 27 septembre 1966[^1]<br>Instrument de ratification déposé par la Suisse le 20 décembre 1966<br>Entrée en vigueur pour la Suisse le 20 mars 1967
 
-(Etat le 16 janvier 2013)
+(Etat le 22 avril 2022)
 
-Préambule
+*Préambule*
 
 Les Gouvernements signataires, Membres du Conseil de l’Europe,
 
-considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses Membres;
+considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses Membres,
 
-convaincus que l’adoption de régies communes dans le domaine de l’entraide judiciaire en matière pénale est de nature à atteindre cet objectif;
+convaincus que l’adoption de régies communes dans le domaine de l’entraide judiciaire en matière pénale est de nature à atteindre cet objectif,
 
 considérant que l’entraide judiciaire est une matière connexe à celle de l’extradition qui a déjà fait l’objet d’une convention en date du 13 décembre 1957[^2],
 
@@ -123,7 +123,7 @@ Le transfèrement pourra être refusé;
 - c. Si son transfèrement est susceptible de prolonger sa détention, ou
 - d. Si d’autres considérations impérieuses s’opposent à son transfèrement sur le territoire de la Partie requérante.
 
-<sup>2.</sup> Dans le cas prévu au paragraphe précédent et sous réserve des dispositions de l’art. 2, le transit de la personne détenue par un territoire d’un Etat tiers, Partie à la présente Convention, sera accordé sur demande accompagnée de tous documents utiles et adressée par le Ministère de la Justice de la Partie requérante au Ministère de la Justice de la Partie requise du transit.
+<sup>2.</sup> Dans le cas prévu au paragraphe précédent et sous réserve des dispositions de l’art. 2, le transit de la personne détenue par un territoire d’un État tiers, Partie à la présente Convention, sera accordé sur demande accompagnée de tous documents utiles et adressée par le Ministère de la Justice de la Partie requérante au Ministère de la Justice de la Partie requise du transit.
 
 Toute Partie Contractante pourra refuser d’accorder le transit de ses ressortissants.
 
@@ -210,7 +210,7 @@ Sous réserve des dispositions de l’art. 10[^9], l’exécution des demandes d
 
 <sup>3.</sup> Les dispositions de l’art. 16 s’appliqueront aux dénonciations prévues au par. 1 du présent article.
 
-# Titre VII Echange d’avis de condamnation
+# Titre VII Échange d’avis de condamnation
 
 ###### Art. 22
 
@@ -262,7 +262,7 @@ Toute Partie Contractante pourra, au moment de la signature de la présente Conv
 
 ###### Art. 28
 
-<sup>1.</sup> Le Comité des Ministres du Conseil de l’Europe pourra inviter tout Etat non membre du Conseil à adhérer à la présente Convention. La résolution concernant cette invitation devra recevoir l’accord unanime des Membres du Conseil ayant ratifié la Convention.
+<sup>1.</sup> Le Comité des Ministres du Conseil de l’Europe pourra inviter tout État non membre du Conseil à adhérer à la présente Convention. La résolution concernant cette invitation devra recevoir l’accord unanime des Membres du Conseil ayant ratifié la Convention.
 
 <sup>2.</sup> L’adhésion s’effectuera par le dépôt, auprès du Secrétaire Général du Conseil, d’un instrument d’adhésion qui prendra effet 90 jours après son dépôt.
 
@@ -272,7 +272,7 @@ Toute Partie Contractante pourra, en ce qui la concerne, dénoncer la présente 
 
 ###### Art. 30
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Membres du Conseil et au Gouvernement de tout Etat ayant adhéré à la présente Convention:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Membres du Conseil et au Gouvernement de tout État ayant adhéré à la présente Convention:
 
 - a. Les noms des signataires et le dépôt de tout instrument de ratification ou d’adhésion;
 - b. La date de l’entrée en vigueur;
@@ -287,9 +287,9 @@ Fait à Strasbourg, le 20 avril 1959, en français et en anglais, les deux texte
 
 (Suivent les signatures)
 
-Champ d’application le 16 janvier 2013
+Champ d’application le 22 avril 2022
 
-| Etats parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie* | 4 avril | 2000 | 3 juillet | 2000 |
 | Allemagne* | 2 octobre | 1976 | 1<sup>er</sup> janvier | 1977 |
@@ -320,7 +320,7 @@ Champ d’application le 16 janvier 2013
 | Liechtenstein* | 28 octobre | 1969 A | 26 janvier | 1970 |
 | Lituanie* | 17 avril | 1997 | 16 juillet | 1997 |
 | Luxembourg* | 18 novembre | 1976 | 16 février | 1977 |
-| Macédoine* | 28 juillet | 1999 | 26 octobre | 1999 |
+| Macédoine du Nord* | 28 juillet | 1999 | 26 octobre | 1999 |
 | Malte* | 3 mars | 1994 | 1<sup>er</sup> juin | 1994 |
 | Moldova* | 4 février | 1998 | 5 mai | 1998 |
 | Monaco* | 19 mars | 2007 | 17 juin | 2007 |
@@ -337,7 +337,7 @@ Champ d’application le 16 janvier 2013
 | Roumanie* | 17 mars | 1999 | 15 juin | 1999 |
 | Royaume-Uni* | 29 août | 1991 | 27 novembre | 1991 |
 | Guernesey | 27 septembre | 2002 | 20 janvier | 2003 |
-| Ile de Man | 27 juin | 2003 | 8 octobre | 2003 |
+| Île de Man | 27 juin | 2003 | 8 octobre | 2003 |
 | Jersey* | 27 juin | 2008 | 2 octobre | 2008 |
 | Russie* | 10 décembre | 1999 | 9 mars | 2000 |
 | Saint-Marin* | 18 mars | 2009 | 16 juin | 2009 |
@@ -348,10 +348,9 @@ Champ d’application le 16 janvier 2013
 | Suisse* | 20 décembre | 1966 | 20 mars | 1967 |
 | Turquie* | 24 juin | 1969 | 22 septembre | 1969 |
 | Ukraine | 11 mars | 1998 | 9 juin | 1998 |
-| * | Réserves et déclarations. |  |  |  |
-| ** | Objections.<br>Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
-# Réserves et déclarations
+Réserves et déclarations
 
 Suisse**[^12]**
 
@@ -366,7 +365,7 @@ Art. 2
 
 - a. La Suisse se réserve le droit de refuser également l’entraide judiciaire lorsque l’acte motivant la demande est l’objet, en Suisse, d’une procédure pénale dirigée contre la même personne ou qu’une décision pénale y a été rendue, au fond, sur cet acte et sur la culpabilité de l’intéressé;
 - b. La Suisse se réserve en outre le droit de n’accorder l’entraide judiciaire en vertu de la convention qu’à la condition expresse que les résultats des investigations faites en Suisse et les renseignements contenus dans les documents ou dossiers transmis soient utilisés exclusivement pour instruire et juger les infractions à raison desquelles l’entraide est fournie;
-- c. L’Etat requérant peut utiliser les résultats des investigations faites en Suisse et les renseignements contenus dans les documents ou dossiers transmis nonobstant la condition mentionnée sous lettre b, lorsque les faits à l’origine de la demande constituent une autre infraction pour laquelle l’entraide est susceptible d’être accordée par la Suisse ou que la procédure pénale dans l’Etat requérant est dirigée contre d’autres personnes ayant participé à la commission de l’infraction.
+- c. L’État requérant peut utiliser les résultats des investigations faites en Suisse et les renseignements contenus dans les documents ou dossiers transmis nonobstant la condition mentionnée sous lettre b, lorsque les faits à l’origine de la demande constituent une autre infraction pour laquelle l’entraide est susceptible d’être accordée par la Suisse ou que la procédure pénale dans l’État requérant est dirigée contre d’autres personnes ayant participé à la commission de l’infraction.
 
 *Art. 5, par. 1.* Le Conseil fédéral suisse déclare que la Suisse subordonnera à la condition visée à l’art. 5, par. 1, let. *a*, de la Convention l’exécution de toute commission rogatoire exigeant l’application d’une mesure coercitive quelconque.
 
@@ -381,13 +380,15 @@ Art. 2
 
 2. L’Office fédéral de la justice[^14], à Berne, pour présenter et recevoir les demandes tendant à la délivrance d’extraits du casier judiciaire, selon l’art. 15, par. 3, 1<sup>re</sup> phrase.
 
-*Art. 12, par. 3.* Le Conseil fédéral suisse déclare que, de l’avis des autorités suisses, la condition prescrite par l’art. 12, par. 3, de la Convention pour faire cesser l’immunité n’est réalisée – contrairement à celle de l’art. 14 de la Convention européenne d’extradition[^15] – que si le témoin, l’expert ou le prévenu se trouvant en liberté n’est empêché par aucun obstacle juridique ou pratique de quitter librement le territoire de l’Etat requérant.
+*Art. 12, par. 3.* Le Conseil fédéral suisse déclare que, de l’avis des autorités suisses, la condition prescrite par l’art. 12, par. 3, de la Convention pour faire cesser l’immunité n’est réalisée – contrairement à celle de l’art. 14 de la Convention européenne d’extradition[^15] – que si le témoin, l’expert ou le prévenu se trouvant en liberté n’est empêché par aucun obstacle juridique ou pratique de quitter librement le territoire de l’État requérant.
 
 *Art. 13, par. 2.* Attendu que toute personne peut se faire délivrer des extraits de son propre casier judiciaire, la Suisse se réserve le droit de ne déferrer aux requêtes présentées en vertu de l’art. 13, par. 2, que si la nécessité d’obtenir un tel extrait par la voie officielle y est pertinemment démontrée.
 
 *Art. 15, par. 2.*La Suisse souhaite, par ailleurs, ajouter une phase introductive, de nature informative, à la déclaration relative à l’art. 15, par. 2, de la convention, dont la teneur est la suivante: «La liste des autorités centrales suisses compétentes à raison du lieu auxquelles une requête peut être adressée, peut être consultée en ligne à l’adresse suivante: http://www.elorge.admin.ch».
 
 *Art. 16, par. 2.* La Suisse demande que toutes les requêtes d’entraide judiciaire adressées à ses autorités ainsi que leurs annexes, à l’exception des demandes visant la remise de citations à comparaître, soient accompagnées d’une traduction en langue allemande, française ou italienne, si elles ne sont pas rédigées dans l’une de ces langues.
+
+*Déclaration suisse du 1.2.2022 en réaction aux déclarations des États participants au Parquet européen relatives à la désignation de ce dernier comme autorité judiciaire.*[^16]<br>Les textes en français et en anglais de la déclaration suisse peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 [^1]: RO 1967 845
 [^2]: RS 0.353.1
@@ -401,6 +402,7 @@ Art. 2
 [^10]: Voir toutefois l’art. 6 du 2e Prot. add. du 8 nov. 2001 et la déclaration de la Suisse à la fin de ce Prot. (RS 0.351.12).
 [^11]: La présente Conv. n’est pas applicable à l’Algérie, ce pays ayant accédé à l’indépendance (voir la déclaration de la France qui peut être consultée à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int/treaty/FR/cadreprincipal.htm).
 [^12]: Art. 3 des AF du 27 sept. 1966 (RO 1967 845), du 4 juin 1984 (RO 1986 322) et art. 1 de l’AF du 21 mars 1996 (RO 1999 1351).
-[^13]: La désignation de l’unité administrative a été adaptée selon l'art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).¶
-[^14]: La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^13]: La désignation de l’unité administrative a été adaptée selon l'art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).¶
+[^14]: La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 [^15]: RS 0.353.1
+[^16]: RO 2022 268
