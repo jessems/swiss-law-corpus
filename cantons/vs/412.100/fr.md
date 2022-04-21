@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "412.100"
 title: "Verordnung zum Einführungsgesetz des Bundesgesetzes über die Berufsbildung"
 lang: "fr"
-version: "2012-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/412.100/versions/1331/show_as_json"
+version: "2022-04-22"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.100/versions/3067/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19230"
 format: "lexwork"
 ---
@@ -15,19 +15,19 @@ Ordonnance<br>concernant la loi d'application de la loi fédérale sur la format
 
 (OLALFPr)
 
-du 09.02.2011 (état 01.09.2012)
+du 09.02.2011 (état 22.04.2022)
 
 Le Conseil d'Etat du canton du Valais
 
 vu l'article 57 alinéa 2 de la Constitution cantonale;
 
-vu l'article 89 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs;
+vu l'article 89 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996 (LOCRP);
 
-vu la loi d'application concernant la loi fédérale sur la formation professionnelle (LALFPr);
+vu la loi d'application concernant la loi fédérale sur la formation professionnelle du 13 juin 2008 (LALFPr);
 
-sur la proposition du Département de l'éducation, de la culture et du sport,
+sur la proposition du département en charge de la formation, \*
 
-arrête:
+ordonne:
 
 # 1 Dispositions générales
 
@@ -82,22 +82,22 @@ arrête:
 
 ###### Art. 6 Transition
 
-<sup>1</sup> Le département, notamment au travers des services compétents et des Offices d'orientation scolaire et professionnelle (ci-après: les OSP), prend les mesures utiles pour assurer la transition entre la fin du secondaire I et la formation professionnelle initiale et pour valoriser la formation duale, en collaboration avec les autres services de l'Etat concernés, les associations professionnelles et les milieux économiques et industriels.
+<sup>1</sup> Le département, notamment au travers des services compétents et de l'office d'orientation scolaire, professionnelle et de carrière (ci-après: l'office), prend les mesures utiles pour assurer la transition entre la fin du secondaire I et la formation professionnelle initiale et pour valoriser la formation duale, en collaboration avec les autres services de l'Etat concernés, les associations professionnelles et les milieux économiques et industriels. \*
 
-<sup>2</sup> Dans le cadre de la loi sur le cycle d'orientation, l'OSP prend toutes les mesures nécessaires et utiles afin de permettre à chaque élève, dans la mesure du possible, de disposer, au terme de la scolarité obligatoire, d'un projet professionnel réaliste et réalisable.
+<sup>2</sup> Dans le cadre de la loi sur le cycle d'orientation, l'office prend toutes les mesures nécessaires et utiles afin de permettre à chaque élève, dans la mesure du possible, de disposer, au terme de la scolarité obligatoire, d'un projet professionnel réaliste et réalisable. \*
 
 <sup>3</sup> Les jeunes qui, au terme de leur scolarité obligatoire, ne peuvent débuter un apprentissage, bénéficient des mesures prévues à l'article 40 de la LFPr.
 
 ###### Art. 7 Perméabilité du système
 
-<sup>1</sup> Le département édicte des directives de transfert et de passage d'une formation à l'autre en tenant compte des recommandations intercantonales (CDIP, CSFP, OFFT) et des ordonnances fédérales sur la formation professionnelle initiale.
+<sup>1</sup> Le département édicte des directives de transfert et de passage d'une formation à l'autre en tenant compte des recommandations intercantonales (CDIP, CSFP, SEFRI) et des ordonnances fédérales sur la formation professionnelle initiale. \*
 
 ###### Art. 8 Canton de formation
 
 <sup>1</sup> Lorsqu'il n'y a pas ou plus de possibilités d'acquérir une formation dans le canton, le SFOP est compétent pour autoriser à suivre une formation hors canton. Il prend notamment en compte les éléments suivants:
 
 - a) recherches écrites infructueuses de place de formation dans le canton tant en formation duale qu'en formation à plein temps;
-- b) aptitudes et choix professionnels validés par les OSP;
+- b) \* aptitudes et choix professionnels validés par l'office;
 - c) notes et résultats de la scolarité obligatoire;
 - d) pratiques intercantonales en la matière.
 
@@ -110,7 +110,7 @@ arrête:
 <sup>3</sup> Le mandat concerne les prestations suivantes:
 
 - a) les mesures préparatoires et d'insertion;
-- b) la formation professionnelle initiale, continue et supérieure;
+- b) \* la formation professionnelle initiale et supérieure;
 - c) les autres mesures prévues dans la LFPr et la LALFPr.
 
 <sup>4</sup> Il détermine notamment:
@@ -579,10 +579,22 @@ RCV BO/Abl. 12/2011
 |---|---|---|---|---|
 | 09.02.2011 | 01.09.2010 | Acte législatif | première version | BO/Abl. 12/2011 |
 | 06.06.2012 | 01.09.2012 | Art. 30 | abrogé | BO/Abl. 24/2012 |
+| 14.09.2022 | 22.04.2022 | Préambule | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 6 al. 1 | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 6 al. 2 | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 7 al. 1 | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 8 al. 1, b) | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 9 al. 3, b) | modifié | RO/AGS 2022-066 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 09.02.2011 | 01.09.2010 | première version | BO/Abl. 12/2011 |
+| Préambule | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. 6 al. 1 | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. 6 al. 2 | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. 7 al. 1 | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. 8 al. 1, b) | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. 9 al. 3, b) | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
 | Art. 30 | 06.06.2012 | 01.09.2012 | abrogé | BO/Abl. 24/2012 |
