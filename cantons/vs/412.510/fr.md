@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "412.510"
 title: "Reglement zum kantonalen Weiterbildungsfonds"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/412.510/versions/2752/show_as_json"
+version: "2022-04-22"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.510/versions/3069/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33120"
 format: "lexwork"
 ---
 
 412.510
 
-Règlement<br>concernant le fonds cantonal de la formation continue des adultes
+Règlement<br>concernant le fonds cantonal de la formation continue des adultes \*
 
-du 18.11.2020 (état 01.01.2021)
+(RFCFCA)
+
+du 18.11.2020 (état 22.04.2022)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -43,7 +45,7 @@ ordonne[^1]:
 
 <sup>1</sup> Le présent règlement détermine:
 
-- a) les modalités de perception des contributions annuelles versées par l’Etat, les communes, les employeurs et les employés, au fonds cantonal de la formation continue des adultes (ci-après: fonds);
+- a) \* les modalités de perception des contributions annuelles versées par l’Etat, les communes, les employeurs, les indépendants et les employés, au fonds cantonal de la formation continue des adultes (ci-après: fonds);
 - b) les conditions de prise en charge des prestations du fonds;
 - c) l’organisation de la commission de gestion et ses compétences;
 - d) l’administration du fonds.
@@ -56,7 +58,7 @@ ordonne[^1]:
 
 <sup>2</sup> Le taux de la contribution ne peut dépasser:
 
-- a) 0,04 pour mille de la masse salariale pour la part employeurs;
+- a) \* 0,04 pour mille de la masse salariale pour la part employeurs/indépendants;
 - b) 0,02 pour mille de la masse salariale pour la part employés.
 
 <sup>3</sup> Le Conseil d’Etat fixe annuellement la contribution du Canton à la formation continue des adultes conformément à l’article 29 alinéa 1 lettre a de la loi sur la formation continue des adultes (LFCA).
@@ -65,7 +67,7 @@ ordonne[^1]:
 
 <sup>5</sup> La perception des contributions annuelles est en principe effectuée par le fonds cantonal en faveur de la formation professionnelle qui reverse les montants dévolus au fonds de la formation continue.
 
-<sup>6</sup> La part employeur est déjà comprise dans la contribution au fonds cantonal en faveur de la formation professionnelle.
+<sup>6</sup> La part employeurs/indépendants est déjà comprise dans la contribution au fonds cantonal en faveur de la formation professionnelle. \*
 
 <sup>7</sup> Lorsqu’une branche professionnelle dispose de son propre fonds et que celui-ci perçoit la contribution annuelle, les modalités de perception sont régies par son propre règlement.
 
@@ -75,7 +77,7 @@ ordonne[^1]:
 
 <sup>1</sup> Les indemnités pour les frais administratifs relatifs à la part employés sont fixées à un pour cent des montants encaissés au titre de la contribution au fonds.
 
-<sup>2</sup> Les indemnités pour les frais administratifs relatifs à la part employeur sont réglées conformément à l'article 2 alinéa 1 du règlement d’exécution de la loi sur le fonds cantonal en faveur de la formation professionnelle. Les indemnités pour les frais administratifs relatifs à la part employé sont fixées hauteur de 1,5 pour cent des montants encaissés au titre de la contribution au fonds.
+<sup>2</sup> Les indemnités pour les frais administratifs relatifs à la part employeurs/indépendants sont réglées conformément à l'article 2 alinéa 1 du règlement d’exécution de la loi sur le fonds cantonal en faveur de la formation professionnelle. Les indemnités pour les frais administratifs relatifs à la part employé sont fixées hauteur de 1,5 pour cent des montants encaissés au titre de la contribution au fonds. \*
 
 <sup>3</sup> Les entreprises autorisées, l’Etat et les institutions de droit public autorisées n’ont pas droit à des indemnités pour les frais administratifs.
 
@@ -129,7 +131,7 @@ ordonne[^1]:
 
 - a) deux membres des syndicats ouvriers;
 - b) quatre représentants des employeurs, dont un de l’association valaisanne des entrepreneurs (AVE) et un du fonds cantonal en faveur de la formation professionnelle (FCFP);
-- c) deux représentants de l’Etat du Valais, dont le chef de service en charge de la formation professionnelle;
+- c) \* deux représentants de l’Etat du Valais, dont le chef de service en charge de la formation continue des adultes;
 - d) un représentant des communes valaisannes.
 
 <sup>3</sup> Le Conseil d’Etat consulte les associations professionnelles et la Fédération des Communes valaisannes avant de nommer leurs représentants.
@@ -197,7 +199,7 @@ ordonne[^1]:
 - e) tenir la comptabilité du fonds;
 - f) élaborer le rapport annuel de gestion du fonds;
 - g) préparer le budget annuel et le soumettre à la commission de gestion;
-- h) transmettre au Conseil d'Etat le taux de la contribution annuelle employeurs / employés ainsi que le montant de la part de l’Etat et des communes, chaque année au mois de mai;
+- h) \* transmettre au Conseil d'Etat le taux de la contribution annuelle employeurs/indépendants, celui des employés ainsi que le montant de la part de l’Etat et des communes, chaque année au mois de mai;
 - i) soumettre à la commission de gestion les demandes particulières.
 
 <sup>2</sup> L'administrateur est chargé de la promotion du fonds auprès des bénéficiaires. Il a notamment pour attributions de:
@@ -231,7 +233,7 @@ ordonne[^1]:
 
 <sup>4</sup> La contribution au Fonds cantonal en faveur de la formation continue des adultes est perçue dès le 1<sup>er</sup> janvier 2021 aux taux suivants:
 
-- a) 0,02 pour mille de la masse salariale pour la part employeurs;
+- a) \* 0,02 pour mille de la masse salariale pour la part employeurs/indépendants;
 - b) 0,01 pour mille de la masse salariale pour la part employés.
 
 <sup>5</sup> Les prestations accordées par la Commission cantonale de formation continue des adultes (COFCA) au moment de l’entrée en vigueur du présent règlement demeurent valables.
@@ -245,11 +247,27 @@ RCV RO/AGS 2020-100
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 18.11.2020 | 01.01.2021 | Acte législatif | première version | RO/AGS 2020-100 |
+| 14.09.2022 | 22.04.2022 | Titre de l'acte législatif | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 1 al. 1, a) | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 2 al. 2, a) | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 2 al. 6 | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 3 al. 2 | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 10 al. 2, c) | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. 18 al. 1, h) | modifié | RO/AGS 2022-066 |
+| 14.09.2022 | 22.04.2022 | Art. T1-1 al. 4, a) | modifié | RO/AGS 2022-066 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 18.11.2020 | 01.01.2021 | première version | RO/AGS 2020-100 |
+| Titre de l'acte législatif | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. 1 al. 1, a) | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. 2 al. 2, a) | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. 2 al. 6 | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. 3 al. 2 | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. 10 al. 2, c) | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. 18 al. 1, h) | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
+| Art. T1-1 al. 4, a) | 14.09.2022 | 22.04.2022 | modifié | RO/AGS 2022-066 |
 
 [^1]: Dans le présent règlement, toute désignation de personne, de statut ou de fonction, vise indifféremment l’homme ou la femme.
