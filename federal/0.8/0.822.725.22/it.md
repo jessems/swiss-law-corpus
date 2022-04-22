@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/268"
 title: "Accordo europeo del 1° luglio 1970 modificato relativo alle prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti internazionali su strada (AETR) (con allegato)"
 short: "AETR"
 lang: "it"
-version: "2021-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20211116/it/xml/fedlex-data-admin-ch-eli-cc-2003-268-20211116-it-xml-1.xml"
+version: "2022-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20220423/it/xml/fedlex-data-admin-ch-eli-cc-2003-268-20220423-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -20,15 +20,9 @@ Accordo europeo <br>relativo alle prestazioni lavorative degli equipaggi<br>dei 
 
 (AETR)
 
-Concluso a Ginevra il 1° luglio 1970
+Concluso a Ginevra il 1° luglio 1970<br>Approvato dall’Assemblea federale l’8 ottobre 1999[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 7 aprile 2000<br>Entrato in vigore per la Svizzera il 4 ottobre 2000
 
-Approvato dall’Assemblea federale l’8 ottobre 1999[^1]
-
-Ratificato con strumenti depositati dalla Svizzera il 7 aprile 2000
-
-Entrato in vigore per la Svizzera il 4 ottobre 2000
-
-(Stato 16 novembre 2021)
+(Stato 23 aprile 2022)
 
 Le parti contraenti,
 
@@ -300,7 +294,7 @@ Le disposizioni previste alla fine dell’articolo 12 paragrafi 7 a) e 7 b) dell
 
 ###### Art. 14 Disposizioni finali
 
-<sup>1.</sup> Il presente accordo è aperto alla firma fino al 31 marzo 1971 e, dopo tale data, all’adesione degli Stati membri della Commissione economica per l’Europa e degli Stati ammessi alla Commissione a titolo consultivo conformemente al paragrafo 8 o 11 del mandato di detta Commissione. L’adesione in virtù del paragrafo 11 del mandato della Commissione è limitata ai seguenti Stati: Algeria, Giordania, Libano, Marocco e Tunisia.[^40]
+<sup>1.</sup> Il presente accordo è aperto alla firma fino al 31 marzo 1971 e, dopo tale data, all’adesione degli Stati membri della Commissione economica per l’Europa e degli Stati ammessi alla Commissione a titolo consultivo conformemente al paragrafo 8 o 11 del mandato di detta Commissione. L’adesione in virtù del paragrafo 11 del mandato della Commissione è limitata ai seguenti Stati: Algeria, Egitto, Giordania, Libano, Marocco e Tunisia.[^40]
 
 <sup>2.</sup> Il presente accordo sarà ratificato.
 
@@ -598,7 +592,7 @@ I conducenti:
 - – provvedono alla concordanza tra la registrazione dell’ora sul foglio e l’ora legale nel paese di immatricolazione del veicolo;
 - – azionano i dispositivi di commutazione che consentono di registrare separatamente e distintamente i seguenti periodi di tempo:
 
-a) sotto il simbolo<sub>[Bild]</sub>o <sub>[Bild]</sub><sup><sub>*</sub></sup>:il tempo di guida;b) sotto il simbolo<sub>[Bild]</sub>o<sub>[Bild]</sub> <sup><sub>*</sub></sup>:tutti gli altri tempi di lavoro;c) sotto il simbolo<sub>[Bild]</sub>o<sub>[Bild]</sub> <sup><sub>*</sub></sup>:il tempo di disponibilità, ovvero:
+a) sotto il simbolo <sub>[Bild]</sub> o <sub>[Bild]</sub><sup><sub>*</sub></sup>: il tempo di guida; b) sotto il simbolo <sub>[Bild]</sub> o <sub>[Bild]</sub> <sup><sub>*</sub></sup>: tutti gli altri tempi di lavoro; c) sotto il simbolo <sub>[Bild]</sub> o <sub>[Bild]</sub> <sup><sub>*</sub></sup>: il tempo di disponibilità, ovvero:
 
 - – il tempo d’attesa, ossia il periodo durante il quale ai conducenti è richiesta la permanenza sul posto di lavoro soltanto per rispondere a eventuali chiamate al fine di riprendere la guida o di eseguire altri lavori;
 - – il tempo trascorso al fianco di un conducente durante la marcia del veicolo;
@@ -823,7 +817,7 @@ L’indicatore di tempo deve essere visibile dall’esterno dell’apparecchio e
 
 - a) L’apparecchio deve registrare il tempo di guida in modo totalmente automatico. Deve inoltre registrare, eventualmente mediante la manovra di un comando adeguato, gli altri gruppi di tempi come segue:
 
-i) sotto il simbolo[Bild]: il tempo di guida;ii) sotto il simbolo[Bild]: tutti gli altri tempi di lavoro;iii) sotto il simbolo[Bild]: il tempo di disponibilità, ovvero:
+i) sotto il simbolo [Bild] : il tempo di guida; ii) sotto il simbolo [Bild] : tutti gli altri tempi di lavoro; iii) sotto il simbolo [Bild] : il tempo di disponibilità, ovvero:
 
 - – il tempo d’attesa, ossia il periodo durante il quale ai conducenti è richiesta la permanenza sul posto di lavoro soltanto per rispondere ad eventuali chiamate al fine di iniziare o riprendere la guida o di eseguire altri lavori;
 - – il tempo trascorso a fianco di un conducente durante la marcia del veicolo;
@@ -1124,7 +1118,7 @@ Sistema di attribuzione dei numeri:
 
 La parte contraente che ha effettuato l’omologazione rilascia al richiedente una scheda di omologazione di cui viene riprodotto un modello qui di seguito. Per la comunicazione alle altre parti contraenti delle omologazioni accordate o degli eventuali ritiri, ciascuna parte contraente utilizza copie di questo documento.
 
-**Scheda di omologazione**
+Scheda di omologazione
 
 | Nome dell’amministrazione competente |  |
 |---|---|
@@ -1155,13 +1149,13 @@ La parte contraente che ha effettuato l’omologazione rilascia al richiedente u
 
 La parte contraente che ha effettuato l’omologazione rilascia al richiedente una scheda di omologazione di cui viene riprodotto un modello qui di seguito. Per la comunicazione alle altre parti contraenti delle omologazioni accordate o degli eventuali ritiri, ciascuna parte contraente utilizza copie di questo documento.
 
-**Scheda di omologazione per i prodotti conformi all’appendice 1B**
+Scheda di omologazione per i prodotti conformi all’appendice 1B
 
 | Nome dell’amministrazione competente |  |  |
 |---|---|---|
 | Comunicazione concernente (1): |  |  |
-| ❑ |  | [tab]l’omologazione di |
-| ❑ |  | [tab]il ritiro dell’omologazione di |
+| ❑ | [tab]l’omologazione di |  |
+| ❑ | [tab]il ritiro dell’omologazione di |  |
 |  | ❑ | [tab]un modello di apparecchio di controllo |
 |  | ❑ | [tab]un componente di apparecchio di controllo (2) |
 |  | ❑ | [tab]una carta del conducente |
@@ -1221,7 +1215,7 @@ Le dichiarazioni false costituiscono reato/*<br>False attestations constitute an
 | Parte da compilarsi a cura dell’impresa *(Part to be filled in by the undertaking)* |  |  |  |
 |---|---|---|---|
 | 1 | Nome dell’impresa/*Name of the undertaking:* |  |  |
-| 2 | Indirizzo, codice postale, città/*Street address, po**stal code, city:*       ,       , |  |  |
+| 2 | Indirizzo, codice postale, città/*Street address, postal code, city:*       ,       , |  |  |
 |  | Paese/*Country*: |  |  |
 | 3 | Numero di telefono (compreso il prefisso internazionale/*Telephone number (including international prefix):* |  |  |
 | 4 | Numero di fax (compreso il prefisso internazionale)/*Fax number (including international prefix):* |  |  |
@@ -1231,11 +1225,11 @@ Le dichiarazioni false costituiscono reato/*<br>False attestations constitute an
 | 7 | Posizione all’interno dell’impresa/*Position in the undertaking:* |  |  |
 | **dichiara che il conducente/*****declare that the driver:*** |  |  |  |
 | 8 | Cognome e nome/*Name and first name:* |  |  |
-| 9 | Data di nascita (giorno/mese/anno)/*Date of birth (day/month**/year):*       /       / |  |  |
+| 9 | Data di nascita (giorno/mese/anno)/*Date of birth (day/month/year):*       /       / |  |  |
 | 10 | Numero della licenza di condurre, della carta d’identità o del passaporto/ *Driving licence or identity card or passport number:* |  |  |
-| 11 | che ha iniziato a lavorare nell’impresa il (giorno/mese/anno)*/* *who has started to work at the underta**k**ing on (day/month/year):*      /       / |  |  |
+| 11 | che ha iniziato a lavorare nell’impresa il (giorno/mese/anno)*/* *who has started to work at the undertaking on (day/month/year):*      /       / |  |  |
 | durante il periodo/*for the period:* |  |  |  |
-| 12 | dal (ora/giorno/mese/anno)/*from (hour/day/month/year)**:*       /       /       / |  |  |
+| 12 | dal (ora/giorno/mese/anno)/*from (hour/day/month/year):*       /       /       / |  |  |
 | 13 | al (ora/giorno/mese/anno)/*to (hour/day/month/year):*       /       /       / |  |  |
 | 14 |  | era assente per malattia***/*was on sick leave* |  |
 | 15 |  | era in vacanza***/*was on annual leave* |  |
@@ -1248,13 +1242,13 @@ Le dichiarazioni false costituiscono reato/*<br>False attestations constitute an
 | 21 | Il sottoscritto conducente conferma di non essere stato alla guida di un veicolo rientrante nel campo d’applicazione del regolamento (CE) n. 561/2006 o dell’AETR durante il periodo indicato sopra/*I,**the driver**. confirm that I have not been driving a vehicle falling under the scope of Regulation (EC) 561/2006 or the AETR during the period mentioned above*. |  |  |
 | 22 | Luogo/*place:*       Data/*date:* |  |  |
 | Firma del conducente *(signature of the driver):* |  |  |  |
-| <sup>*</sup> | Il presente formulario è disponibile in formato elettronico e stampabile al seguente indirizzo/<br>*This Form is available in electronic and printable versions at the following address:* <br>http://www.unece.org/trans/main/sc1/aetr.html. |  |  |
-| <sup>**</sup> | Accordo europeo relativo alle prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti internazionali su strada*/European Agreement concerning the Work of Crews of Vehicles engaged in Intern**a**tional Road Transport.* |  |  |
+| <sup>*</sup> | Il presente formulario è disponibile in formato elettronico e stampabile al seguente indirizzo/<br>*This Form is available in electronic and printable versions at the following address:* <br> http://www.unece.org/trans/main/sc1/aetr.html . |  |  |
+| <sup>**</sup> | Accordo europeo relativo alle prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti internazionali su strada*/European Agreement concerning the Work of Crews of Vehicles engaged in International Road Transport.* |  |  |
 | *** | Contrassegnare una sola casella/*Choose only one box*. |  |  |
 
 Campo d’applicazione il 16 novembre 2021
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 20 luglio | 2006 A | 16 gennaio | 2007 |
 | Andorra | 13 febbraio | 1997 A | 12 agosto | 1997 |
@@ -1309,7 +1303,7 @@ Campo d’applicazione il 16 novembre 2021
 | Ucraina | 3 febbraio | 2006 | 2 agosto | 2006 |
 | Ungheria | 22 ottobre | 1999 A | 19 aprile | 2000 |
 | Uzbekistan | 22 ottobre | 1998 A | 19 aprile | 1999 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. <br>I testi, francese ed inglese, possono essere consultati sul sito Internet dell’ Organizzazione Internazionale del Lavoro: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. <br>Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 2003 1764
 [^2]: Nuovo testo giusta la mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010 (RU 2010 5727).
@@ -1350,7 +1344,7 @@ Campo d’applicazione il 16 novembre 2021
 [^37]: Introdotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010 (RU 2010 5727).
 [^38]: Nuovo testo giusta le mod. dei 27 feb. 2004/16 giu. 2006, in vigore per la Svizzera dal 16 giu. 2014 (RU 2007 2209).
 [^39]: Introdotto dalla mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010 (RU 2010 5727).
-[^40]: Nuovo testo giusta la mod. del 18 ott. 2017, in vigore per la Svizzera dall’8 gen. 2020 (RU 2020 349).
+[^40]: Nuovo testo giusta la mod. del 21 ott. 2020, in vigore per la Svizzera dal 23 apr. 2022 (RU 2022 91).
 [^41]: Introdotto dalle mod. dei 27 feb. 2004/16 giu. 2006, in vigore per la Svizzera dal 16 giu. 2014 (RU 2007 2209).
 [^42]: Introdotto dalle mod. dei 27 feb. 2004/16 giu. 2006, in vigore per la Svizzera dal 16 giu. 2014 (RU 2007 2209).).
 [^43]: Introdotto dalle mod. dei 27 feb. 2004/16 giu. 2006, in vigore per la Svizzera dal 16 giu. 2014 (RU 2007 2209).
