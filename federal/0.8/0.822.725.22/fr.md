@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/268"
 title: "Accord européen du 1<sup>er</sup> juillet 1970 relatif au travail des équipages des véhicules effectuant des transports internationaux par route (AETR) (avec annexe)"
 short: "AETR"
 lang: "fr"
-version: "2021-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20211116/fr/xml/fedlex-data-admin-ch-eli-cc-2003-268-20211116-fr-xml-1.xml"
+version: "2022-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20220423/fr/xml/fedlex-data-admin-ch-eli-cc-2003-268-20220423-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Instrument de ratification déposé par la Suisse le 7 avril 2000
 
 Entré en vigueur pour la Suisse le 4 octobre 2000
 
-(Etat le 16 novembre 2021)
+(État le 23 avril 2022)
 
 Les Parties contractantes,
 
@@ -305,7 +305,7 @@ Les dispositions contenues à la fin des par. 7 a) et 7 b) de l’art. 12 de l�
 
 ###### Art. 14 Dispositions finales
 
-<sup>1.</sup> Le présent Accord est ouvert à la signature jusqu’au 31 mars 1971 et, après cette date, à l’adhésion des États membres de la Commission économique pour l’Europe et des États admis à la Commission à titre consultatif conformément au par. 8 ou 11 du mandat de cette Commission. L’adhésion en vertu du par. 11 du mandat de la Commission doit être réservée aux États suivants: Algérie, Jordanie, Liban, Maroc et Tunisie.[^40]
+<sup>1.</sup> Le présent Accord est ouvert à la signature jusqu’au 31 mars 1971 et, après cette date, à l’adhésion des États membres de la Commission économique pour l’Europe et des États admis à la Commission à titre consultatif conformément au paragraphe 8 ou 11 du mandat de cette Commission. L’adhésion en vertu du paragraphe 11 du mandat de la Commission doit être réservée aux États suivants: Algérie, Égypte, Jordanie, Liban, Maroc et Tunisie.[^40]
 
 <sup>2.</sup> Le présent Accord sera ratifié.
 
@@ -605,7 +605,7 @@ Les conducteurs:
 - – Veillent à la concordance entre le marquage horaire sur la feuille et l’heure légale du pays d’immatriculation du véhicule;
 - – Actionnent les dispositifs de commutation permettant d’enregistrer séparément et distinctement les périodes de temps suivantes:
 
-(a) Sous le signe<sub>[Bild]</sub>ou<sub>[Bild]</sub><sup><sup>*</sup></sup>:le temps de conduite;(b) Sous le signe<sub>[Bild]</sub>ou<sub>[Bild]</sub><sup><sup>*</sup></sup>:tous les autres temps de travail;(c) Sous le signe<sub>[Bild]</sub>ou<sub>[Bild]</sub><sup><sup>*</sup></sup>:les temps de disponibilité, à savoir:
+(a) Sous le signe <sub>[Bild]</sub> ou <sub>[Bild]</sub><sup><sup>*</sup></sup>: le temps de conduite; (b) Sous le signe <sub>[Bild]</sub> ou <sub>[Bild]</sub><sup><sup>*</sup></sup>: tous les autres temps de travail; (c) Sous le signe <sub>[Bild]</sub> ou <sub>[Bild]</sub><sup><sup>*</sup></sup>: les temps de disponibilité, à savoir:
 
 - – Le temps d’attente, c’est-à-dire la période pendant laquelle les conducteurs ne sont pas tenus de rester à leur poste de travail, sauf pour répondre à des appels éventuels afin de reprendre la conduite ou de faire d’autres travaux;
 - – Le temps passé à côté d’un conducteur pendant la marche du véhicule;
@@ -831,7 +831,7 @@ L’indicateur de temps doit être visible de l’extérieur de l’appareil et 
 
 - a) L’appareil doit enregistrer le temps de conduite de façon entièrement automatique. Il doit également enregistrer, après manœuvre éventuelle d’une commande appropriée, les autres groupes de temps comme suit:
 
-i) sous le signe [Bild]: le temps de conduite;ii) sous le signe [Bild]: tous les autres temps de travail;iii) sous le signe[Bild]: le temps de disponibilité à savoir:
+i) sous le signe [Bild] : le temps de conduite; ii) sous le signe [Bild] : tous les autres temps de travail; iii) sous le signe [Bild] : le temps de disponibilité à savoir:
 
 - – le temps d’attente, c’est-à-dire la période pendant laquelle les conducteurs ne sont pas tenus de rester à leur poste de travail, sauf pour répondre à des appels éventuels afin d’entreprendre ou de reprendre la conduite ou de faire d’autres travaux;
 - – le temps passé à côté d’un conducteur pendant la marche du véhicule;
@@ -1027,7 +1027,7 @@ La détermination des erreurs à l’installation et à l’usage s’effectue d
 - – véhicules à vide, en conditions normales de marche;
 - – pression des pneus conforme aux indications données par le fabricant;
 - – usure des pneus dans les limites admises par les prescriptions en vigueur;
-- – mouvement du véhicule: celui-ci doit se déplacer, mû par son propre moteur, en ligne droite, sur une aire plane, à une vitesse de 50 ±5 km/h; le contrôle, pourvu qu’il soit d’une exactitude comparable, peut également être effectué sur un banc d’essai approprié.
+- mouvement du véhicule: celui-ci doit se déplacer, mû par son propre moteur, en ligne droite, sur une aire plane, à une vitesse de 50 ±5 km/h; le contrôle, pourvu qu’il soit d’une exactitude comparable, peut également être effectué sur un banc d’essai approprié.
 
 Appendice 1B
 
@@ -1116,7 +1116,8 @@ Mode d’attribution des chiffres suivants:
 
 - i) Aux pays qui sont Parties contractantes à l’Accord de 1958 concernant l’adoption de conditions uniformes d’homologation et la reconnaissance réciproque de l’homologation des équipements et pièces de véhicules à moteur, les mêmes chiffres que ceux qui sont attribués auxdits pays dans le présent Accord;
 - ii) Aux pays qui ne sont pas Parties contractantes à l’Accord de 1958, selon l’ordre chronologique dans lequel ils ratifient le présent Accord ou y adhèrent
-- et <br> un numéro d’homologation correspondant au numéro de la fiche d’homologation établie pour le prototype de l’appareil de contrôle ou de la feuille d’enregistrement, placé dans une position quelconque à proximité immédiate du rectangle.
+- et
+- un numéro d’homologation correspondant au numéro de la fiche d’homologation établie pour le prototype de l’appareil de contrôle ou de la feuille d’enregistrement, placé dans une position quelconque à proximité immédiate du rectangle.
 
 *Note:* Afin qu’à l’avenir il y ait conformité entre les signes conventionnels de l’Accord de 1958 et ceux définis dans l’AETR, le même chiffre devrait être attribués aux nouvelles Parties contractantes par les deux Accords.
 
@@ -1229,18 +1230,18 @@ Les fausses attestations constituent une infraction/<br>*False attestations cons
 | 1 | Nom de l’entreprise/*Name of the undertaking:* |  |  |
 | 2 | Rue, code postal, ville/*Street address, postal code, city:*       ,       , |  |  |
 |  | Pays/*Country:* |  |  |
-| 3 | Numéro de téléphone (y compris le préfixe international)/*Telephone number (including intern**ational prefix):* |  |  |
-| 4 | Numéro du télécopieur (y compris le préfixe international)/*Fax number (including international pr**e**fix):* |  |  |
+| 3 | Numéro de téléphone (y compris le préfixe international)/*Telephone number (including international prefix):* |  |  |
+| 4 | Numéro du télécopieur (y compris le préfixe international)/*Fax number (including international prefix):* |  |  |
 | 5 | Adresse courrier électronique/*E-mail address:* |  |  |
-| **Le soussigné*****(I, the u******ndersigned):*** |  |  |  |
+| **Le soussigné*****(I, the undersigned):*** |  |  |  |
 | 6 | Nom et prénom/*Name and first name:* |  |  |
 | 7 | Fonction dans l’entreprise/*Position in the undertaking:* |  |  |
 | **déclare que le conducteur/*****declare that the driver:*** |  |  |  |
 | 8 | Nom et prénom/*Name and first name:* |  |  |
 | 9 | Date de naissance (jour/mois/année)/*Date of birth (day/month/year):*       /       / |  |  |
-| 10 | Numéro du permis de conduire ou de la carte d’identité ou du passeport/ *Driving licence or identity card or passp**ort number:* |  |  |
-| 11 | qui a commencé travailler dans l’entreprise le (jour/mois/année)*/* *who has started to work at the underta**k**ing on (day/month/year):*      /       / |  |  |
-| Au cours de la période/*fo**r the period:* |  |  |  |
+| 10 | Numéro du permis de conduire ou de la carte d’identité ou du passeport/ *Driving licence or identity card or passport number:* |  |  |
+| 11 | qui a commencé travailler dans l’entreprise le (jour/mois/année)*/* *who has started to work at the undertaking on (day/month/year):*      /       / |  |  |
+| Au cours de la période/*for the period:* |  |  |  |
 | 12 | du (heure/jour/mois/année)/*from (hour/day/month/year):*       /       /       / |  |  |
 | 13 | au (heure/jour/mois/année)/*to (hour/day/month/year):*       /       /       / |  |  |
 | 14 |  | était en congé de maladie***/*was on sick leave* |  |
@@ -1254,13 +1255,13 @@ Les fausses attestations constituent une infraction/<br>*False attestations cons
 | 21 | Le soussigné, conducteur, confirme ne pas avoir conduit un véhicule relevant du champ d’application du règlement (CE) n<sup>o</sup> 561/2006 ou de l’AETR au cours de la période susmentionnée/*I,**the driver**. confirm that I have not been driving a vehicle falling under the scope of Regulation (EC) 561/2006 or the AETR during the period mentioned above*. |  |  |
 | 22 | Lieu/*place*:       Date/*date:* |  |  |
 | **Signature du conducteur*****(signature of the driver):*** |  |  |  |
-| * | Ce formulaire peut être obtenu en version électronique et en version imprimable à l’adresse suivante/*This form is available in electronic and printable versions at the following address:*<br>http://www.unece.org/trans/main/sc1/aetr.html |  |  |
-| ** | Accord européen relatif au travail des équipages des véhicules effectuant des transports internationaux par route*/ European Agreement concerning the Work of Crews of Vehicles engaged in Intern**a**tional Road Transport.* |  |  |
+| * | Ce formulaire peut être obtenu en version électronique et en version imprimable à l’adresse suivante/*This form is available in electronic and printable versions at the following address:*<br> http://www.unece.org/trans/main/sc1/aetr.html |  |  |
+| ** | Accord européen relatif au travail des équipages des véhicules effectuant des transports internationaux par route*/ European Agreement concerning the Work of Crews of Vehicles engaged in International Road Transport.* |  |  |
 | *** | Ne cocher qu’une des cases/*Choose only one box*. |  |  |
 
 Champ d’application le 16 novembre 2021
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 20 juillet | 2006 A | 16 janvier | 2007 |
 | Allemagne* | 9 juillet | 1975 | 5 janvier | 1976 |
@@ -1315,7 +1316,7 @@ Champ d’application le 16 novembre 2021
 | Turkménistan | 18 septembre | 1996 A | 17 mars | 1997 |
 | Turquie | 16 janvier | 2001 A | 16 juillet | 2001 |
 | Ukraine | 3 février | 2006 | 2 août | 2006 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 2003 1764
 [^2]: Nouvelle teneur selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010 (RO 2010 5727).
@@ -1356,7 +1357,7 @@ Champ d’application le 16 novembre 2021
 [^37]: Introduit par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010 (RO 2010 5727).
 [^38]: Nouvelle teneur selon les mod. des 27 fév. 2004/16 juin 2006, en vigueur depuis le 16 juin 2006 (RO 2007 2209).
 [^39]: Introduit par la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010 (RO 2010 5727).
-[^40]: Nouvelle teneur selon la mod. du 18 oct. 2017, en vigueur pour la Suisse depuis le 8 janv. 2020 (RO 2020 349).
+[^40]: Nouvelle teneur selon la mod. du 21 oct. 2020, en vigueur pour la Suisse depuis le 23 avr. 2022 (RO 2022 91).
 [^41]: Introduit par les mod. des 27 fév. 2004/16 juin 2006, en vigueur depuis le 16 juin 2006 (RO 2007 2209).
 [^42]: Introduit par les mod. des 27 fév. 2004/16 juin 2006, en vigueur depuis le 16 juin 2006 (RO 2007 2209).
 [^43]: Introduit par les mod. des 27 fév. 2004/16 juin 2006, en vigueur depuis le 16 juin 2006 (RO 2007 2209).

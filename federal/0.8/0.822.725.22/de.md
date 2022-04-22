@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/268"
 title: "Europäisches Übereinkommen vom 1. Juli 1970 über die Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals (AETR) (mit Anhang)"
 short: "AETR"
 lang: "de"
-version: "2021-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20211116/de/xml/fedlex-data-admin-ch-eli-cc-2003-268-20211116-de-xml-1.xml"
+version: "2022-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20220423/de/xml/fedlex-data-admin-ch-eli-cc-2003-268-20220423-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 7. April 2000
 
 In Kraft getreten für die Schweiz am 4. Oktober 2000
 
-(Stand am 16. November 2021)
+(Stand am 23. April 2022)
 
 Die Vertragsparteien,
 
@@ -40,7 +40,7 @@ haben Folgendes vereinbart:
 
 ###### Art. 1 Begriffsbestimmungen
 
-Im Sinne dieses Übereinkommens bedeutet,
+Im Sinne dieses Übereinkommens bedeutet:
 
 - a) «Fahrzeug» jedes Motorfahrzeug oder jeden Anhänger; dieser Begriff schliesst miteinander verbundene Fahrzeuge ein;
 - b) «Motorfahrzeuge» jedes mit eigener Kraft verkehrende Strassenfahrzeug mit Antriebsmotor, das üblicherweise auf der Strasse der Beförderung von Personen oder Gütern oder dem Ziehen von Fahrzeugen dient, die für die Personen- oder Güterbeförderung benutzt werden; dieser Begriff schliesst landwirtschaftliche Zugmaschinen nicht ein;
@@ -118,7 +118,7 @@ Das Mindestalter der im Güterverkehr eingesetzten Fahrer wird festgesetzt:
 
 <sup>2.</sup> Die im Personenverkehr eingesetzten Fahrer müssen mindestens 21 Jahre alt sein.
 
-Die im Personenverkehr im Umkreis von mehr als 50 km um den Standort des Fahrzeugs eingesetzten Fahrer müssen ausserdem
+Die im Personenverkehr im Umkreis von mehr als 50 km um den Standort des Fahrzeugs eingesetzten Fahrer müssen ausserdem:
 
 - a) mindestens ein Jahr lang die Tätigkeit eines im Güterverkehr eingesetzten Fahrers von Fahrzeugen mit einem zulässigen Höchstgewicht von mehr als 3,5 Tonnen ausgeübt haben, oder
 - b) mindestens ein Jahr lang die Tätigkeit eines Fahrers ausgeübt haben, der im Personenverkehr im Umkreis von bis zu 50 km um den Standort des Fahrzeugs oder in anderen Arten der Personenbeförderung eingesetzt war, die nicht unter dieses Übereinkommen fallen, aber nach Auffassung der zuständigen Behörde die erforderliche Erfahrung verliehen haben, oder
@@ -303,7 +303,7 @@ Die am Ende der Absätze 7 Buchstabe a und 7 Buchstabe b von Artikel 12 des Anha
 
 ###### Art. 14 Schlussbestimmungen
 
-<sup>1.</sup> Dieses Übereinkommen liegt bis zum 31. März 1971 zur Unterzeichnung auf, nach diesem Tag liegt es für die Mitgliedstaaten der Wirtschaftskommission für Europa und für Staaten, die nach Absatz 8 oder 11 der Statuten in beratender Eigenschaft zu dieser Kommission zugelassen sind, zum Beitritt auf. Der Beitritt gestützt auf Absatz 11 der Statuten ist beschränkt auf folgende Staaten: Algerien, Jordanien, Libanon, Marokko und Tunesien.[^40]
+<sup>1.</sup> Dieses Übereinkommen liegt bis zum 31. März 1971 zur Unterzeichnung auf, nach diesem Tag liegt es für die Mitgliedstaaten der Wirtschaftskommission für Europa und für Staaten, die nach Absatz 8 oder 11 der Statuten in beratender Eigenschaft zu dieser Kommission zugelassen sind, zum Beitritt auf. Der Beitritt gestützt auf Absatz 11 der Statuten ist beschränkt auf folgende Staaten: Algerien, Ägypten, Jordanien, Libanon, Marokko und Tunesien.[^40]
 
 <sup>2.</sup> Das Übereinkommen bedarf der Ratifikation.
 
@@ -601,7 +601,7 @@ Der Fahrer:
 - – achtet darauf, dass die Zeitmarkierung auf dem Einlageblatt mit der gesetzlichen Zeit des Landes übereinstimmt, in dem das Fahrzeug zugelassen ist;
 - – betätigt die Schaltvorrichtung des Kontrollgeräts so, dass folgende Zeiten getrennt und unterscheidbar aufgezeichnet werden:
 
-(a) unter dem Zeichen<sub>[Bild]</sub>oder<sub>[Bild]</sub><sup><sup>*</sup></sup>:die Lenkzeiten,(b) unter dem Zeichen<sub>[Bild]</sub>oder<sub>[Bild]</sub><sup><sup>*</sup></sup>:alle sonstigen Arbeitszeiten,(c) unter dem Zeichen<sub>[Bild]</sub>oder<sub>[Bild]</sub><sup><sup>*</sup></sup>:die Bereitschaftszeit, also:
+(a) unter dem Zeichen <sub>[Bild]</sub> oder <sub>[Bild]</sub><sup><sup>*</sup></sup>: die Lenkzeiten, (b) unter dem Zeichen <sub>[Bild]</sub> oder <sub>[Bild]</sub><sup><sup>*</sup></sup>: alle sonstigen Arbeitszeiten, (c) unter dem Zeichen <sub>[Bild]</sub> oder <sub>[Bild]</sub><sup><sup>*</sup></sup>: die Bereitschaftszeit, also:
 
 - – Wartezeit, d. h. die Zeit, in der die Fahrer nur an ihrem Arbeitsplatz verbleiben müssen, um der etwaigen Aufforderung nachzukommen, die Fahrtätigkeit aufzunehmen bzw. wieder aufzunehmen oder andere Arbeiten zu verrichten,
 - – die während der Fahrt neben dem Fahrer verbrachte Zeit,
@@ -612,7 +612,7 @@ Der Fahrer:
 
 * Symbol des digitalen Fahrtschreibers.
 
-<sup>4.</sup> [Bild]Jeder Vertragsstaat kann gestatten, dass die in Absatz 3 zweiter Gedankenstrich Buchstaben (b) und (c) genannten Zeiträume in die Einlageblätter, die für die in seinem Hoheitsgebiet zugelassenen Fahrzeuge verwendet werden, sämtlich unter dem Zeichen <sub>[Bild]</sub> eingetragen werden.
+<sup>4.</sup> [Bild]Jeder Vertragsstaat kann gestatten, dass die in Absatz 3 zweiter Gedankenstrich Buchstaben (b) und (c) genannten Zeiträume in die Einlageblätter, die für die in seinem Hoheitsgebiet zugelassenen Fahrzeuge verwendet werden, sämtlich unter dem Zeichen <sub><sub>[Bild]</sub></sub> eingetragen werden.
 
 <sup>5.</sup>
 
@@ -703,15 +703,15 @@ Für die dauerhafte Aufzeichnung von Angaben geeignetes Blatt, das in das Kontro
 
 c) Konstante des Kontrollgerätes:
 
-Kenngrösse, die den Wert des Eingangssignals angibt, der für das Anzeigen und Aufzeichnen einer zurückgelegten Wegstrecke von 1 km erforderlich ist; diese Konstante wird ausgedrückt in Umdrehungen je Kilometer (k = ... U/km) oder in Impulsen je Kilometer (k = ... Imp/km).
+Kenngrösse, die den Wert des Eingangssignals angibt, der für das Anzeigen und Aufzeichnen einer zurückgelegten Wegstrecke von 1 km erforderlich ist; diese Konstante wird ausgedrückt in Umdrehungen je Kilometer (k = … U/km) oder in Impulsen je Kilometer (k = … Imp/km).
 
 d) Wegdrehzahl des Motorfahrzeugs:
 
-Kenngrösse, die den Zahlenwert des Ausgangssignals angibt, das am Anschlussstutzen für das Kontrollgerät am Motorfahrzeug entsteht (in einigen Fällen Getriebestutzen und in anderen Fällen Radachse) bei einer unter den normalen Prüfbedingungen zurückgelegten Wegstrecke von einem Kilometer (vgl. Kapitel VI Nummer 4 dieser Anlage). Die Wegdrehzahl wird in Umdrehungen je Kilometer (w = ... U/km) oder in Impulsen je Kilometer (w = ... Imp/km) ausgedrückt.
+Kenngrösse, die den Zahlenwert des Ausgangssignals angibt, das am Anschlussstutzen für das Kontrollgerät am Motorfahrzeug entsteht (in einigen Fällen Getriebestutzen und in anderen Fällen Radachse) bei einer unter den normalen Prüfbedingungen zurückgelegten Wegstrecke von einem Kilometer (vgl. Kapitel VI Nummer 4 dieser Anlage). Die Wegdrehzahl wird in Umdrehungen je Kilometer (w = … U/km) oder in Impulsen je Kilometer (w = … Imp/km) ausgedrückt.
 
 e) Wirksamer Umfang der Fahrzeugräder:
 
-Mittelwert der von jedem Antriebsrad bei einer vollen Umdrehung zurückgelegten Wegstrecke. Die Messung dieser Wegstrecken muss unter den normalen Prüfbedingungen erfolgen (vgl. Kapitel VI Nummer 4 dieser Anlage) und wird in folgender Form ausgedrückt: 1 = ... mm.
+Mittelwert der von jedem Antriebsrad bei einer vollen Umdrehung zurückgelegten Wegstrecke. Die Messung dieser Wegstrecken muss unter den normalen Prüfbedingungen erfolgen (vgl. Kapitel VI Nummer 4 dieser Anlage) und wird in folgender Form ausgedrückt: 1 = … mm.
 
 ## II. Allgemeine Funktionsmerkmale des Kontrollgerätes
 
@@ -855,7 +855,7 @@ Die Zeitanzeige muss auf dem Gerät von aussen sichtbar sein und sich zuverläss
 
 - – in unmittelbarer Nähe der Anzeige des Wegstreckenzählers die Masseinheit der zurückgelegten Wegstrecken mit der Abkürzung «km»;
 - – in der Nähe der Geschwindigkeit die Abkürzung «km/h»;
-- – der Messbereich des Geschwindigkeitsmessgeräts in der Form «Vmin. ... km/h, Vmax. ... km/h». Diese Bezeichnung kann fehlen, wenn sie auf dem Typenschild des Gerätes erscheint.
+- – der Messbereich des Geschwindigkeitsmessgeräts in der Form «Vmin. … km/h, Vmax. … km/h». Diese Bezeichnung kann fehlen, wenn sie auf dem Typenschild des Gerätes erscheint.
 - [tab] Diese Vorschriften gelten jedoch nicht für Kontrollgeräte, für die die Bauartgenehmigung vor dem 10. August 1970 erteilt wurde.
 
 2. Das mit dem Gerät verbundene Typenschild muss folgende Angaben enthalten, die auf dem eingebauten Gerät leicht ablesbar sein müssen:
@@ -863,7 +863,7 @@ Die Zeitanzeige muss auf dem Gerät von aussen sichtbar sein und sich zuverläss
 - – Name und Adresse des Herstellers;
 - – Fabriknummer und Baujahr;
 - – Prüfzeichen des Gerätetyps;
-- – die Gerätekonstante in der Form «k = ... U/km» oder «k = ... Imp/km»;
+- – die Gerätekonstante in der Form «k = … U/km» oder «k = … Imp/km»;
 - – gegebenenfalls Geschwindigkeitsmessbereich in der unter Nummer 1 angegebenen Form;
 - – falls das Gerät so neigungsempfindlich ist, dass hierdurch die zulässigen Fehlergrenzen bei den Angaben des Geräts überschritten werden: die zulässige Neigung in der Form
 
@@ -971,8 +971,8 @@ Motorfahrzeuge mit mehreren Hinterachsuntersetzungen müssen mit einer Umschalte
 Das Einbauschild muss mindestens die nachstehenden Angaben enthalten:
 
 - – Name, Adresse oder Firmenzeichen des zugelassenen Installateurs oder der zugelassenen Werkstatt;
-- – Wegdrehzahl des Kraftfahrzeugs in der Form «w = ... U/km» oder «w = ... Imp/km»;
-- – wirksamer Reifenumfang in der Form «I = ... mm»;
+- – Wegdrehzahl des Kraftfahrzeugs in der Form «w = … U/km» oder «w = … Imp/km»;
+- – wirksamer Reifenumfang in der Form «I = … mm»;
 - – Datum der Messung der Wegdrehzahl des Fahrzeugs und des wirksamen Reifenumfangs.
 
 ### B. Plombierung
@@ -1089,7 +1089,7 @@ Anlage 2
 
 1. Das Prüfzeichen besteht
 
-- – aus einem Rechteck, in dem der Buchstabe e) angebracht ist, gefolgt von der Kennzahl des Landes, das die Bauartgenehmigung erteilt hat, und zwar
+- – aus einem Rechteck, in dem der Buchstabe e) angebracht ist, gefolgt von der Kennzahl des Landes, das die Bauartgenehmigung erteilt hat, und zwar:
 
 |  | Deutschland | –  1 | Dänemark | – 18 | Bulgarien | – 34 |
 |---|---|---|---|---|---|---|
@@ -1112,8 +1112,9 @@ Anlage 2
 Nachfolgende Nummern werden zugeteilt:
 
 - i) Ländern, die Vertragspartei des Abkommens von 1958 über die Annahme einheitlicher Zulassungsbedingungen und die gegenseitige Anerkennung von Zulassungen für Kraftfahrzeugausrüstung und -teile sind, dieselben Nummern, wie sie diesen Ländern im Rahmen dieses Abkommens zugeteilt wurden;
-- ii) Ländern, die Nichtvertragspartei des Abkommens von 1958 sind, in der chronologischen Reihenfolge der Ratifizierung oder des Beitritts zu diesem Abkommen; und
-- [tab] aus einer Bauartgenehmigungsnummer, die der Nummer des für das Muster des Kontrollgeräts oder des Einlageblatts ausgestellten Bauartgenehmigungsbogens entspricht und an einer beliebigen Stelle in der Nähe des Rechtecks anzubringen ist.
+- ii) Ländern, die Nichtvertragspartei des Abkommens von 1958 sind, in der chronologischen Reihenfolge der Ratifizierung oder des Beitritts zu diesem Abkommen;
+- und
+- aus einer Bauartgenehmigungsnummer, die der Nummer des für das Muster des Kontrollgeräts oder des Einlageblatts ausgestellten Bauartgenehmigungsbogens entspricht und an einer beliebigen Stelle in der Nähe des Rechtecks anzubringen ist.
 
 *Anmerkung:*Um eine künftige Übereinstimmung zwischen den Ländernummern im Abkommen von 1958 und den im AETR-Abkommen festgelegten Nummern zu gewährleisten, sollte neu beitretenden Ländern in beiden Abkommen dieselbe Nummer zugewiesen werden.
 
@@ -1233,7 +1234,7 @@ Falsche Bescheinigungen stellen einen Verstoss gegen geltendes Recht dar/*<br>Fa
 | 2 | Strasse, Postleitzahl, Ort/*Street address, postal code, city*:       ,       , |  |  |
 |  | Land/*Country*: |  |  |
 | 3 | Telefon-Nr. (mit internationaler Vorwahl)/*Telephone number (including international prefix):* |  |  |
-| 4 | Fax-Nr. (mit internationaler Vorwahl)/*Fax number (including international pr**e**fix):* |  |  |
+| 4 | Fax-Nr. (mit internationaler Vorwahl)/*Fax number (including international prefix):* |  |  |
 | 5 | E-Mail Adresse/*E-mail address:* |  |  |
 | **Ich der/die Unterzeichnete*****(I, the undersigned):*** |  |  |  |
 | 6 | Name und Vorname/*Name and first name:* |  |  |
@@ -1242,9 +1243,9 @@ Falsche Bescheinigungen stellen einen Verstoss gegen geltendes Recht dar/*<br>Fa
 | 8 | Name und Vorname/*Name and first name:* |  |  |
 | 9 | Geburtsdatum (Tag/Monat/Jahr)/*Date of birth (day/month/year):*       /       / |  |  |
 | 10 | Nummer des Führerscheins, des Personalausweises oder des Reisepasses/ *Driving licence or identity card or passport number:* |  |  |
-| 11 | der/die im Unternehmen tätig ist seit (Tag/Monat/Jahr)*/* *who has started to work at the underta**k**ing on (day/month/year):*      /       / |  |  |
+| 11 | der/die im Unternehmen tätig ist seit (Tag/Monat/Jahr)*/* *who has started to work at the undertaking on (day/month/year):*      /       / |  |  |
 | im Zeitraum/*for the period:* |  |  |  |
-| 12 | von (Uhrzeit/Tag/Monat/Jahr)/*from (hour/day/m**onth/year):*       /       /       / |  |  |
+| 12 | von (Uhrzeit/Tag/Monat/Jahr)/*from (hour/day/month/year):*       /       /       / |  |  |
 | 13 | bis (Uhrzeit/Tag/Monat/Jahr)/*to (hour/day/month/year):*       /       /       / |  |  |
 | 14 |  | sich im Krankheitsurlaub befand***/*was on sick leave* |  |
 | 15 |  | sich im Erholungsurlaub befand***/*was on annual leave* |  |
@@ -1254,16 +1255,16 @@ Falsche Bescheinigungen stellen einen Verstoss gegen geltendes Recht dar/*<br>Fa
 | 19 |  | zur Verfügung stand***/*was available* |  |
 | 20 | Ort/*place:*       Datum/*date:* |  |  |
 | Unterschrift/*signature:* |  |  |  |
-| 21 | Ich, der Fahrer/die Fahrerin, bestätige, dass ich im vorstehend genannten Zeitraum kein unter den <br>Anwendungsbereich der Verordnung (EG) Nr. 561/2006 oder des AETR fallendes Fahrzeug gelenkt habe/*I,**the dr**iver**, confirm that I have not been driving a vehicle falling under the scope of Regulation (EC) 561/2006 or the AETR during the period mentioned above*. |  |  |
+| 21 | Ich, der Fahrer/die Fahrerin, bestätige, dass ich im vorstehend genannten Zeitraum kein unter den <br>Anwendungsbereich der Verordnung (EG) Nr. 561/2006 oder des AETR fallendes Fahrzeug gelenkt habe/*I,**the driver**, confirm that I have not been driving a vehicle falling under the scope of Regulation (EC) 561/2006 or the AETR during the period mentioned above*. |  |  |
 | 22 | Ort/*place*:       Datum/*date:* |  |  |
-| **Unterschrift des Fahrers/der Fahreri****n*****(signature of the driver):*** |  |  |  |
-| * | Eine elektronische und druckfähige Fassung dieses Formulars ist verfügbar unter der Internetadresse/<br>*Thi**s Form is available in electronic and printable versions at the following address:* http://www.unece.org/trans/main/sc1/aetr.html. |  |  |
-| ** | Europäisches Übereinkommen über die Arbeit des im internationalen Strassenverkehr beschäftigen Fahrpersonals*/* *European Agreement concerning the Work of Crews of Vehicles engaged in Intern**a**tional Road Transport.* |  |  |
+| **Unterschrift des Fahrers/der Fahrerin*****(signature of the driver):*** |  |  |  |
+| * | Eine elektronische und druckfähige Fassung dieses Formulars ist verfügbar unter der Internetadresse/<br>*This Form is available in electronic and printable versions at the following address:**<br>* www.unece.org/trans/main/sc1/aetr.html . |  |  |
+| ** | Europäisches Übereinkommen über die Arbeit des im internationalen Strassenverkehr beschäftigen Fahrpersonals*/* *European Agreement concerning the Work of Crews of Vehicles engaged in International Road Transport.* |  |  |
 | *** | Nur ein Kästchen ankreuzen/*Choose only one box*. |  |  |
 
 Geltungsbereich am 16. November 2021
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 20. Juli | 2006 B | 16. Januar | 2007 |
 | Andorra | 13. Februar | 1997 B | 12. August | 1997 |
@@ -1318,7 +1319,7 @@ Geltungsbereich am 16. November 2021
 | Vereinigtes Königreich* | 4. Januar | 1978 | 18. August | 1978 |
 | Gibraltar | 3. September | 2019 | 4. März | 2020 |
 | Zypern | 5. September | 2003 B | 3. März | 2004 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 2003 1764
 [^2]: Fassung gemäss Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010 (AS 2010 5727).
@@ -1359,7 +1360,7 @@ Geltungsbereich am 16. November 2021
 [^37]: Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010 (AS 2010 5727).
 [^38]: Fassung gemäss Änd. vom 27. Febr. 2004/16. Juni 2006, in Kraft getreten für die Schweiz am 16. Juni 2006 (AS 2007 2209).
 [^39]: Eingefügt durch Änd. vom 20. Sept. 2010, in Kraft für die Schweiz seit 20. Sept. 2010 (AS 2010 5727).
-[^40]: Fassung gemäss Änd. vom 18. Okt. 2017, in Kraft für die Schweiz seit 8. Jan. 2020 (AS 2020 349).
+[^40]: Fassung gemäss Änd. vom 21. Okt. 2020, in Kraft für die Schweiz seit 23. April 2022 (AS 2022 91).
 [^41]: Eingefügt durch Änd. vom 27. Febr. 2004/16. Juni 2006, in Kraft getreten für die Schweiz am 16. Juni 2006 (AS 2007 2209).
 [^42]: Eingefügt durch Änd. vom 27. Febr. 2004/16. Juni 2006, in Kraft getreten für die Schweiz am 16. Juni 2006 (AS 2007 2209).
 [^43]: Eingefügt durch Änd. vom 27. Febr. 2004/16. Juni 2006, in Kraft getreten für die Schweiz am 16. Juni 2006 (AS 2007 2209).
