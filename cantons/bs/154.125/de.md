@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.125"
 title: "Reglement über das Finanz- und Rechnungswesen, das Inkasso- und das Nachzahlungsverfahren der Gerichte"
 lang: "de"
-version: "2019-02-28"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.125/versions/4621/show_as_json"
+version: "2022-04-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.125/versions/5541/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5269"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über das Finanz- und Rechnungswesen, das Inkasso- und das Nachzahlung
 
 (Finanzreglement)
 
-Vom 23. Januar 2019 (Stand 28. Februar 2019)
+Vom 23. Januar 2019 (Stand 26. April 2022)
 
 Der Gerichtsrat des Kantons Basel-Stadt,
 
@@ -77,10 +77,10 @@ beschliesst:
 
 <sup>2</sup> Leisten Parteien entsprechende Nachforderungen nicht freiwillig, wird das Dossier dem zuständigen Gericht zum nachträglichen Entscheid vorgelegt.
 
-<sup>3</sup> Zuständig zur Beurteilung eines Nachforderungsanspruchs aus dem erstinstanzlichen Verfahren wie auch einem kantonalen Rechtsmittelverfahren ist:
+<sup>3</sup> Zuständig zur Beurteilung eines Nachforderungsanspruchs aus dem erstinstanzlichen Verfahren wie auch einem kantonalen Rechtsmittelverfahren ist das Einzelgericht der jeweiligen ersten gerichtlichen Instanz oder des als einzige kantonale Instanz entscheidenden Gerichts. \*
 
-- a) in zivilrechtlichen Verfahren: Das Einzelgericht der ersten Instanz,
-- b) in strafrechtlichen Verfahren: Das Strafgericht als Einzelgericht.
+- a) \* …
+- b) \* …
 
 <sup>4</sup> Der Entscheid über Nachforderungen gemäss Art. 123 ZPO erfolgt im summarischen Verfahren, jener gemäss Art. 135 Abs. 4 StPO im Verfahren gemäss Art. 363 ff. StPO.
 
@@ -143,12 +143,18 @@ KB 23.02.2019
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 23.01.2019 | 28.02.2019 | Erlass | Erstfassung | KB 23.02.2019 |
+| 25.04.2022 | 26.04.2022 | § 9 Abs. 3 | geändert | KB 07.05.2022 |
+| 25.04.2022 | 26.04.2022 | § 9 Abs. 3, lit. a) | aufgehoben | KB 07.05.2022 |
+| 25.04.2022 | 26.04.2022 | § 9 Abs. 3, lit. b) | aufgehoben | KB 07.05.2022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.01.2019 | 28.02.2019 | Erstfassung | KB 23.02.2019 |
+| § 9 Abs. 3 | 25.04.2022 | 26.04.2022 | geändert | KB 07.05.2022 |
+| § 9 Abs. 3, lit. a) | 25.04.2022 | 26.04.2022 | aufgehoben | KB 07.05.2022 |
+| § 9 Abs. 3, lit. b) | 25.04.2022 | 26.04.2022 | aufgehoben | KB 07.05.2022 |
 
 [^1]: SG 154.100.
 [^2]: SG 610.100.
