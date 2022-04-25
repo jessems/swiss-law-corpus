@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/437"
 title: "Verordnung vom 15. Juni 2007 über die Zulassung von Fahrzeugführern und Fahrzeugführerinnen zum Personen- und Gütertransport auf der Strasse (Chauffeurzulassungsverordnung, CZV)"
 short: "CZV"
 lang: "de"
-version: "2022-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/437/20220301/de/xml/fedlex-data-admin-ch-eli-cc-2007-437-20220301-de-xml-2.xml"
+version: "2022-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/437/20220426/de/xml/fedlex-data-admin-ch-eli-cc-2007-437-20220426-de-xml-2.xml"
 format: "akn"
 ---
 
 741.521
 
-Verordnung<br>über die Zulassung von Fahrzeugführern und<br>Fahrzeugführerinnen zum Personen- und<br>Gütertransport auf der Strasse
+Verordnung<br>über die Zulassung von Fahrzeugführern und <br>Fahrzeugführerinnen zum Personen- und <br>Gütertransport auf der Strasse
 
 (Chauffeurzulassungsverordnung, CZV)
 
-vom 15. Juni 2007 (Stand am 1. März 2022)
+vom 15. Juni 2007 (Stand am 26. April 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 15 Absätze 4 und 5, 25 Absatz 2 Buchstaben b und d, <br>103 Absatz 1 und 106 Absatz 1 des Strassenverkehrsgesetzes<br>vom 19. Dezember 1958[^1],
+gestützt auf die Artikel 15 Absätze 4 und 5, 25 Absatz 2 Buchstaben b und d, <br>103 Absatz 1 und 106 Absatz 1 des Strassenverkehrsgesetzes <br>vom 19. Dezember 1958[^1],
 
 verordnet:
 
@@ -290,7 +290,7 @@ Die Kantone:
 
 <sup>2</sup> Sie können die Erfüllung dieser Aufgaben Dritten übertragen.
 
-<sup>3</sup> Das ASTRA kann für die Durchführung dieser Verordnung Weisungen erlassen. Zur Vermeidung von Härtefällen kann es generelle, abstrakte Ausnahmen von einzelnen Bestimmungen bewilligen.[^44]
+<sup>3</sup> Das ASTRA kann für die Durchführung dieser Verordnung Weisungen erlassen. Zur Vermeidung von Härtefällen kann es Ausnahmen von einzelnen Bestimmungen bewilligen.[^44]
 
 ###### Art. 27[^45]
 
@@ -298,13 +298,13 @@ Die Kantone:
 
 <sup>1</sup> Personen, die den Führerausweis der Kategorie C oder der Unterkategorie C1 <br>vor dem 1. September 2009 erworben haben und die Weiterbildung nach den Artikeln 16‒20 nachweisen, wird der Fähigkeitsausweis für den Gütertransport auf Gesuch hin ohne weitere Prüfung mit fünfjähriger Befristung erteilt.[^47]
 
-<sup>2</sup> ...[^48]
+<sup>2</sup> …[^48]
 
 <sup>3</sup> Personen, die den Führerausweis der Kategorie D oder der Unterkategorie D1 <br>vor dem 1. September 2008 erworben haben und die Weiterbildung nach den Artikeln 16‒20 nachweisen, wird der Fähigkeitsausweis für den Personentransport auf Gesuch hin ohne weitere Prüfung mit fünfjähriger Befristung erteilt.[^49]
 
 <sup>4</sup> Personen, die den Führerausweis der Kategorie D oder der Unterkategorie D1 in der Zeit vom 1. September 2008 bis zum 31. August 2009 erworben haben, wird der Fähigkeitsausweis für den Personentransport ohne weitere Prüfung mit fünfjähriger Befristung erteilt.
 
-<sup>5</sup> ...[^50]
+<sup>5</sup> …[^50]
 
 ###### Art. 28 Inkrafttreten
 
@@ -511,7 +511,7 @@ Kategorien D und DE sowie Unterkategorien D1 und D1E
 [^41]: SR 741.51
 [^42]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
 [^43]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2021, mit Wirkung seit 1. März 2022 (AS 2021 893).
-[^44]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^44]: Berichtigung vom 26. April 2022 (AS 2022 256).
 [^45]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2021, mit Wirkung seit 1. März 2022 (AS 2021 893).
 [^46]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
 [^47]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).

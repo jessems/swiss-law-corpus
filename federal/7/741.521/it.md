@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/437"
 title: "Ordinanza del 15 giugno 2007 sull'ammissione dei conducenti di veicoli al trasporto di persone e di merci su strada (Ordinanza sull'ammissione degli autisti, OAut)"
 short: "OAut"
 lang: "it"
-version: "2022-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/437/20220301/it/xml/fedlex-data-admin-ch-eli-cc-2007-437-20220301-it-xml-2.xml"
+version: "2022-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/437/20220426/it/xml/fedlex-data-admin-ch-eli-cc-2007-437-20220426-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’ammissione dei conducenti di veicoli al trasporto<br>di pers
 
 (Ordinanza sull’ammissione degli autisti, OAut)
 
-del 15 giugno 2007 (Stato 1° marzo 2022)
+del 15 giugno 2007 (Stato 26 aprile 2022)
 
 Il Consiglio federale svizzero,
 
@@ -290,7 +290,7 @@ I Cantoni:
 
 <sup>2</sup> Possono delegare a terzi l’adempimento di questi compiti.
 
-<sup>3</sup> L’USTRA può emanare istruzioni per l’esecuzione della presente ordinanza. Per evitare casi di rigore può autorizzare deroghe generali e astratte a singole disposizioni.[^43]
+<sup>3</sup> L’USTRA può emanare istruzioni per l’esecuzione della presente ordinanza. Per evitare casi di rigore può autorizzare deroghe a singole disposizioni.[^43]
 
 ###### Art. 27[^44]
 
@@ -510,7 +510,7 @@ Categorie D e DE e sottocategorie D1 e D1E
 [^40]: RS 741.51
 [^41]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° set. 2009 (RU 2008 5571).
 [^42]: Abrogato dal n. I dell’O del 10 dic. 2021, con effetto dal 1° mar. 2022 (RU 2021 893).
-[^43]: Nuovo testo giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 893).
+[^43]: Correzione del 26 apr. 2022 (RU 2022 256).
 [^44]: Abrogato dal n. I dell’O del 10 dic. 2021, con effetto dal 1° mar. 2022 (RU 2021 893).
 [^45]: Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° set. 2009 (RU 2008 5571, 2009 723).
 [^46]: Nuovo testo giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° mar. 2022 (RU 2021 893).
