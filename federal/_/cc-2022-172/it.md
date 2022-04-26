@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/172"
 title: "Ordinanza del 16 marzo 2022 che istituisce provvedimenti nei confronti della Bielorussia"
 lang: "it"
-version: "2022-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20220412/it/xml/fedlex-data-admin-ch-eli-cc-2022-172-20220412-it-xml-1.xml"
+version: "2022-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20220427/it/xml/fedlex-data-admin-ch-eli-cc-2022-172-20220427-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti della Bielorussia
 
-del 16 marzo 2022 (Stato 12 aprile 2022)
+del 16 marzo 2022 (Stato 27 aprile 2022)
 
 Il Consiglio federale svizzero,
 
@@ -302,7 +302,7 @@ D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare
 
 ###### Art. 21 Vendita di valori mobiliari
 
-<sup>1</sup> È vietato vendere valori mobiliari denominati in franchi svizzeri o in euro emessi dopo il 12 aprile 2022, o quote di investimenti collettivi di capitale che offrono esposizioni verso tali valori, a qualsiasi cittadino bielorusso o persona fisica residente in Bielorussia, o a qualsiasi banca, impresa o organizzazione stabilita in Bielorussia.
+<sup>1</sup> È vietato vendere valori mobiliari denominati in franchi svizzeri o nella valuta ufficiale di uno Stato membro dell’UE emessi dopo il 12 aprile 2022, o quote di investimenti collettivi di capitale che offrono esposizioni verso tali valori, a qualsiasi cittadino bielorusso o persona fisica residente in Bielorussia, o a qualsiasi banca, impresa od organizzazione stabilita in Bielorussia.[^8]
 
 <sup>2</sup> Questo divieto non si applica ai cittadini svizzeri, ai cittadini di uno Stato membro dell’UE o alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera o in uno Stato membro dell’UE.
 
@@ -312,17 +312,17 @@ D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare
 
 <sup>2</sup> D’intesa con il DFAE e il DFF, la SECO può autorizzare deroghe al divieto di cui al capoverso 1 se ciò è strettamente necessario per assicurare la stabilità finanziaria della Svizzera.
 
-###### Art. 23[^8] Divieto di fornire servizi specializzati di messaggistica finanziaria
+###### Art. 23[^9] Divieto di fornire servizi specializzati di messaggistica finanziaria
 
 È vietato fornire servizi specializzati di messaggistica finanziaria, utilizzati per scambiare dati finanziari, alle banche, imprese o organizzazioni di cui all’allegato 15 o a qualsiasi banca, impresa o organizzazione con sede in Bielorussia e controllata per oltre il 50 per cento da banche, imprese o organizzazioni di cui all’allegato 15.
 
 ###### Art. 24 Banconote
 
-<sup>1</sup> È vietato vendere, fornire, trasferire o esportare banconote denominate in franchi svizzeri o in euro a qualsiasi persona fisica o giuridica, organizzazione o impresa in Bielorussia, compresi il governo e la Banca nazionale della Repubblica di Bielorussia, o per un uso nella Bielorussia.
+<sup>1</sup> È vietato vendere, fornire, trasferire o esportare banconote denominate in franchi svizzeri o nella valuta ufficiale di uno Stato membro dell’UE a qualsiasi persona fisica o giuridica, organizzazione o impresa in Bielorussia, compresi il governo e la Banca nazionale della Repubblica di Bielorussia, o per un uso nella Bielorussia.[^10]
 
 <sup>2</sup>
 
-Il divieto di cui al capoverso 1 non si applica alla vendita, alla fornitura, al trasferimento o all’esportazione di banconote denominate in franchi svizzeri o in euro se tale vendita, fornitura, trasferimento o esportazione è necessaria per:
+Il divieto di cui al capoverso 1 non si applica alla vendita, alla fornitura, al trasferimento o all’esportazione di banconote denominate in franchi svizzeri o nella valuta ufficiale di uno Stato membro dell’UE se tale vendita, fornitura, trasferimento o esportazione è necessaria per:[^11]
 
 - a. uso personale da parte di persone fisiche che si recano in Bielorussia o dei loro familiari stretti che li accompagnano; o
 - b. adempiere gli scopi ufficiali di rappresentanze diplomatiche o consolari o di organizzazioni internazionali in Bielorussia.
@@ -384,7 +384,7 @@ La Segreteria di Stato della migrazione (SEM) può concedere deroghe:
 
 ###### Art. 30 Abrogazione di un altro atto normativo
 
-L’ordinanza dell’11 agosto 2021[^9] che istituisce provvedimenti nei confronti della Bielorussia è abrogata.
+L’ordinanza dell’11 agosto 2021[^12] che istituisce provvedimenti nei confronti della Bielorussia è abrogata.
 
 ###### Art. 31 Disposizioni transitorie
 
@@ -396,7 +396,7 @@ L’ordinanza dell’11 agosto 2021[^9] che istituisce provvedimenti nei confron
 
 ###### Art. 32 Pubblicazione
 
-I contenuti degli allegati 3, 5, 13, 14 e 15 non sono pubblicati né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS); possono essere richiesti alla SECO[^10].
+I contenuti degli allegati 3, 5, 13, 14 e 15 non sono pubblicati né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS); possono essere richiesti alla SECO[^13].
 
 ###### Art. 33 Entrata in vigore
 
@@ -415,7 +415,7 @@ Allegato 1
 
 # Beni che potrebbero essere utilizzati per la repressione interna
 
-- 1 Bombe e granate non menzionate né nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^11] sul materiale bellico (OMB) né nell’allegato 3 OBDI[^12];
+- 1 Bombe e granate non menzionate né nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^14] sul materiale bellico (OMB) né nell’allegato 3 OBDI[^15];
 - 2 Traguardi di puntamento di tutti i tipi non menzionati né nell’allegato 1 OMB né negli allegati 3 e 5 OBDI.
 - 3
   I seguenti veicoli o componenti, fatta eccezione per quelli appositamente progettati per la lotta antincendio:
@@ -502,7 +502,7 @@ Allegato 3
 
 (art. 5 cpv. 1)
 
-# Beni per il rafforzamento militare e tecnologico o per lo sviluppo del settore della difesa e della sicurezza[^13]
+# Beni per il rafforzamento militare e tecnologico o per lo sviluppo del settore della difesa e della sicurezza[^16]
 
 Allegato 4
 
@@ -587,7 +587,7 @@ Allegato 5
 
 (art. 7 cpv. 3)
 
-# Persone fisiche, imprese e organizzazioni a cui è stata negata l’autorizzazione di deroghe secondo l’articolo 7 capoverso 2[^14]
+# Persone fisiche, imprese e organizzazioni a cui è stata negata l’autorizzazione di deroghe secondo l’articolo 7 capoverso 2[^17]
 
 Allegato 6
 
@@ -677,19 +677,19 @@ Allegato 13
 
 (art. 12 cpv. 1 lett. a e 25 cpv. 1)
 
-# Persone fisiche soggette alle misure finanziarie e al divieto di entrata e di transito, nonché imprese e organizzazioni soggette alle misure finanziarie[^15]
+# Persone fisiche soggette alle misure finanziarie e al divieto di entrata e di transito, nonché imprese e organizzazioni soggette alle misure finanziarie[^18]
 
 Allegato 14
 
 (art. 16 cpv. 1 lett. b)
 
-# Banche e altre imprese e organizzazioni soggette a restrizioni sui mercati monetari e finanziari[^16]
+# Banche e altre imprese e organizzazioni soggette a restrizioni sui mercati monetari e finanziari[^19]
 
 Allegato 15
 
 (art. 23)
 
-# Banche e altre imprese e organizzazioni soggette al divieto di fornire servizi specializzati di messaggistica per il traffico dei pagamenti[^17]
+# Banche e altre imprese e organizzazioni soggette al divieto di fornire servizi specializzati di messaggistica per il traffico dei pagamenti[^20]
 
 [^1]: RS 946.231
 [^2]: RS 946.202.1
@@ -698,13 +698,16 @@ Allegato 15
 [^5]: In vigore dal 12 apr. 2022 (art. 33 cpv. 2 lett. a).
 [^6]: SR 952.0
 [^7]: SR 952.0
-[^8]: In vigore dal 27 mar. 2022 (art. 33 cpv. 2 lett. b).
-[^9]: [RU 2021 481, 585, 888]
-[^10]: Pubblicazione mediante rimando secondo l’art. 5 cpv. 1 della legge del 18 giugno 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^11]: RS 514.511
-[^12]: RS 946.202.1
-[^13]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi > Sanzioni della Svizzera.
-[^14]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi > Sanzioni della Svizzera.
-[^15]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi > Sanzioni della Svizzera
-[^16]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi > Sanzioni della Svizzera
-[^17]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi > Sanzioni della Svizzera.
+[^8]: Nuovo testo giusta il n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 259).
+[^9]: In vigore dal 27 mar. 2022 (art. 33 cpv. 2 lett. b).
+[^10]: Nuovo testo giusta il n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 259).
+[^11]: Nuovo testo giusta il n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 259).
+[^12]: [RU 2021 481, 585, 888]
+[^13]: Pubblicazione mediante rimando secondo l’art. 5 cpv. 1 della legge del 18 giugno 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^14]: RS 514.511
+[^15]: RS 946.202.1
+[^16]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi > Sanzioni della Svizzera.
+[^17]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi > Sanzioni della Svizzera.
+[^18]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi > Sanzioni della Svizzera
+[^19]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi > Sanzioni della Svizzera
+[^20]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi > Sanzioni della Svizzera.
