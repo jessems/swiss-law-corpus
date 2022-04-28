@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "941.100"
 title: "Legge sul turismo"
 lang: "it"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213608/it"
+version: "2022-04-29"
+source: "https://www.lexfind.ch/tolv/215445/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20697"
 format: "pdf"
 ---
 
 941.100
-
 Legge
 sul turismo
 (LTur)
@@ -29,9 +28,9 @@ soddisfare al meglio i bisogni del turista.
 2Essa mira in particolare ad aumentare la capacità concorrenziale del Ticino tramite strutture
 professionali e specializzate sia nello sviluppo di prodotti e servizi competitivi sia nella loro
 promozione.
-3Lo Stato e le organizzazioni competenti si coordinano nell’applicazione della legge per
-promuovere il turismo, valorizzando le peculiarità regionali e fornendo agli ospiti e alla popolazione
-la necessaria informazione, assistenza e offerta turistica.
+3Lo Stato e le organizzazioni competenti si coordinano nell’applicazione della legge per promuovere
+il turismo, valorizzando le peculiarità regionali e fornendo agli ospiti e alla popolazione la necessaria
+informazione, assistenza e offerta turistica.
 Competenze
 Art. 2
 L’applicazione della legge è di competenza:
@@ -64,13 +63,12 @@ d) l’ufficio esterno di revisione.
 Rappresentanza
 1Nell’assemblea ogni socio ha diritto a un voto.
 Art. 5
-
+2La composizione del consiglio di amministrazione deve tener conto, oltre che delle competenze
+specifiche delle persone proposte, di un’equa rappresentanza delle diverse componenti territoriali e
+delle associazioni di categoria del settore turistico.
 1
 
 941.100
-2La composizione del consiglio di amministrazione deve tener conto, oltre che delle competenze
-specifiche delle persone proposte, di un’equa rappresentanza delle diverse componenti territoriali
-e delle associazioni di categoria del settore turistico.
 3I consiglieri di amministrazione delle OTR possono rimanere in carica per un periodo massimo di
 12 anni.
 
@@ -85,9 +83,9 @@ d’amministrazione. I contenuti minimi del rapporto sono stabiliti dal Consigli
 discussione in assemblea.
 4Nelle OTR i rapporti d’impiego sono regolati dal diritto privato.
 5Per il resto, il funzionamento e le competenze delle OTR sono stabiliti nei rispettivi statuti.
-6Nell’assunzione del personale le OTR, a parità di requisiti e qualifiche e salvaguardando gli
-obiettivi aziendali, danno la precedenza alle persone residenti, purché idonee a occupare il posto
-di lavoro offerto.
+6Nell’assunzione del personale le OTR, a parità di requisiti e qualifiche e salvaguardando gli obiettivi
+aziendali, danno la precedenza alle persone residenti, purché idonee a occupare il posto di lavoro
+offerto.
 Esse tengono in debita considerazione candidature di chi si trova in disoccupazione o al beneficio
 dell’assistenza.1
 B. Agenzia turistica ticinese (ATT)
@@ -98,8 +96,8 @@ Art. 7
 25% delle azioni, le associazioni di categoria soggette alla tassa di promozione detengono
 complessivamente il 15% delle azioni.
 3Le associazioni di categoria azioniste dell’ATT sono elencate nel regolamento.
-4Le azioni sono nominative e non cedibili. Sono cedibili solo le azioni in possesso delle
-associazioni di categoria, previo esplicito accordo del Consiglio di Stato.
+4Le azioni sono nominative e non cedibili. Sono cedibili solo le azioni in possesso delle associazioni
+di categoria, previo esplicito accordo del Consiglio di Stato.
 Organi
 Art. 8
 Gli organi dell’ATT sono:
@@ -124,8 +122,10 @@ Art. 10
 4Le associazioni di categoria di cui all’art. 7 cpv. 3 hanno diritto a un seggio ciascuno nel consiglio
 di amministrazione.
 5La rappresentanza del Cantone è regolata ai sensi dell’art. 762 del Codice delle obbligazioni.
-6I consiglieri di amministrazione dell’ATT possono rimanere in carica per un periodo massimo di
-12 anni.
+6I consiglieri di amministrazione dell’ATT possono rimanere in carica per un periodo massimo di 12
+anni.
+C. Commissioni permanenti
+
 1
 2
 
@@ -135,8 +135,6 @@ Cpv. introdotto dalla L 21.2.2018; in vigore dal 13.4.2018 - BU 2018, 119.
 Cpv. introdotto dalla L 21.2.2018; in vigore dal 13.4.2018 - BU 2018, 119.
 
 941.100
-
-C. Commissioni permanenti
 Commissione marketing
 1L’ATT costituisce e gestisce una commissione marketing, con lo scopo di elaborare la
 Art. 11
@@ -169,8 +167,8 @@ assicurare il riversamento alle OTR della tassa di promozione sugli esercizi pub
 alloggio;
 j)
 assicurare il riversamento all’ATT della quota parte della tassa cantonale sulle case da gioco,
-prelevata secondo gli art. 43 della legge federale sul gioco d’azzardo e sulle case da gioco
-del 18 dicembre 1998 e art. 12 della legge di applicazione della legge federale sul commercio
+prelevata secondo gli art. 43 della legge federale sul gioco d’azzardo e sulle case da gioco del
+18 dicembre 1998 e art. 12 della legge di applicazione della legge federale sul commercio
 ambulante e della legge federale sul gioco d’azzardo e sulle case da gioco del 27 gennaio
 2003;
 k) stimolare e sostenere, in collaborazione con le OTR, la sensibilizzazione della popolazione
@@ -196,31 +194,32 @@ e) gestire i marchi turistici locali e regionali;
 f) elaborare e produrre l’informazione cartacea ed elettronica a fini commerciali e promozionali;
 g) gestire gli uffici e gli sportelli d’informazione;
 h) raccogliere e gestire le informazioni sull’offerta turistica nel proprio comprensorio;
+i)
+curare la rete dei sentieri escursionistici come previsto dalla legge sui percorsi pedonali ed i
+sentieri escursionistici del 9 febbraio 1994 (LCPS);
+
 3
 
 Lett. modificata dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
 3
 
 941.100
-i)
-
-curare la rete dei sentieri escursionistici come previsto dalla legge sui percorsi pedonali ed i
-sentieri escursionistici del 9 febbraio 1994 (LCPS);
 j)
+
 fissare l’aliquota per gli importi annuali fissi secondo l’offerta turistica esistente nel
-comprensorio di cui all’art. 21 cpv. 5 e la percentuale per il calcolo dei contributi comunali di
-cui all’art. 24 cpv. 4;
-k) fatturare, incassare e amministrare la tassa di soggiorno, la tassa di promozione sull’alloggio
-e il contributo comunale;
+comprensorio di cui all’art. 21 cpv. 5 e la percentuale per il calcolo dei contributi comunali di cui
+all’art. 24 cpv. 4;
+k) fatturare, incassare e amministrare la tassa di soggiorno, la tassa di promozione sull’alloggio e
+il contributo comunale;
 l)
 assicurare il riversamento all’ATT del 20% della tassa di promozione;
 m) garantire il coordinamento con le altre OTR.
-3Le OTR possono delegare specifici compiti loro attribuiti all’ATT o ad altre organizzazioni
-turistiche e sostenere iniziative turistiche anche al di fuori del loro comprensorio.
+3Le OTR possono delegare specifici compiti loro attribuiti all’ATT o ad altre organizzazioni turistiche
+e sostenere iniziative turistiche anche al di fuori del loro comprensorio.
 4Le OTR collaborano e curano i rapporti con gli enti regionali di sviluppo, i Comuni, le associazioni
-di categoria, i Patriziati e altri attori del settore turistico, come pure - in quanto opportuno - con
-altre organizzazioni, del settore turistico e di altri ambiti, esterne al territorio del proprio
-comprensorio, anche a livello transfrontaliero.
+di categoria, i Patriziati e altri attori del settore turistico, come pure - in quanto opportuno - con altre
+organizzazioni, del settore turistico e di altri ambiti, esterne al territorio del proprio comprensorio,
+anche a livello transfrontaliero.
 Agenzia turistica ticinese (ATT)
 1L’ATT elabora e attua, su mandato del Consiglio di Stato e delle OTR, la strategia
 Art. 15
@@ -231,8 +230,8 @@ b) svolgere attività di marketing e coordinare quelle delle OTR;
 c) sviluppare e realizzare progetti turistici strategici cantonali;
 d) svolgere analisi di mercato, consulenza e supporto per lo sviluppo di strategie, avvalendosi
 delle analisi dell’osservatorio del turismo;
-e) gestire il marchio turistico cantonale e promuovere i marchi regionali e locali, in accordo con
-le OTR;
+e) gestire il marchio turistico cantonale e promuovere i marchi regionali e locali, in accordo con le
+OTR;
 f) sviluppare e gestire la banca dati turistica cantonale, alimentata dalle OTR;
 g) sviluppare e gestire prodotti turistici, attività di marketing e servizi su specifico mandato;
 h) gestire i rapporti con organizzazioni cantonali, nazionali e internazionali;
@@ -240,16 +239,16 @@ i)
 affiancare le OTR e assisterle, se richiesto, nell’elaborazione e nello sviluppo dei prodotti
 turistici strategici e/o sovraregionali;
 l)
-concludere accordi con terzi, fintanto che essi siano nell’interesse delle OTR e/o dell’ATT o
-che si rendano necessari per l’attuazione della presente legge;4
+concludere accordi con terzi, fintanto che essi siano nell’interesse delle OTR e/o dell’ATT o che
+si rendano necessari per l’attuazione della presente legge;4
 m) sviluppare e gestire la piattaforma online per la registrazione e il rilascio di un numero
 identificativo per i datori di alloggio definiti dall’art. 21 cpv. 4 con lo scopo di avere una
 panoramica completa degli alloggi messi a disposizione del mercato turistico cantonale.5
 3La piattaforma online dell’ATT di cui al cpv. 2 lett. m centralizza le informazioni ed è in parte
 alimentata dalla banca dati SEPU (strutture soggette alla legge sugli esercizi alberghieri e sulla
 ristorazione del 1° giugno 2010).6
-4L’organo responsabile autorizza la trasmissione su base regolare dei dati raccolti nella
-piattaforma online alle seguenti autorità:
+4L’organo responsabile autorizza la trasmissione su base regolare dei dati raccolti nella piattaforma
+online alle seguenti autorità:
 –
 Polizia cantonale tramite accesso alla piattaforma online, allo scopo di avere una panoramica
 completa anche degli alloggi non sottoposti alla Lear;
@@ -257,8 +256,8 @@ completa anche degli alloggi non sottoposti alla Lear;
 Comuni ticinesi, allo scopo di confermare l’idoneità delle strutture ricettive da locare a uso
 turistico sul loro territorio;
 –
-OTR, allo scopo di controllare la regolare notifica dei pernottamenti e del pagamento delle
-tasse turistiche.7
+OTR, allo scopo di controllare la regolare notifica dei pernottamenti e del pagamento delle tasse
+turistiche.7
 5I dati delle strutture non più attive vengono conservati al massimo 5 anni, riservata la legge
 sull’archiviazione e sugli archivi pubblici del 15 marzo 2011 (LArch).8
 6Il Consiglio di Stato disciplina i particolari, segnatamente:
@@ -266,23 +265,21 @@ a) il catalogo dei dati personali elaborati;
 b) i diritti di accesso e la trasmissione dei dati, tenendo proporzionatamente conto della cerchia
 dei destinatari;
 c) la durata di conservazione, l’archiviazione e la distruzione dei dati;
+d) le misure di sicurezza.9
 Lett. introdotta dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 Lett. introdotta dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 6 Cpv. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 7 Cpv. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 8 Cpv. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
+9 Cpv. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 4
 5
 
 4
 
 941.100
-d)
-
-le misure di sicurezza.9
 Capitolo terzo
 Finanziamento
-
 OTR
 Art. 16
 Le OTR sono finanziate:
@@ -298,8 +295,7 @@ h) con il fondo di funzionamento, solo in casi di comprovata necessità.
 ATT
 Art. 17
 L’ATT è finanziata:
-a) con il credito quadro cantonale, stanziato in base al piano strategico e finanziario
-quadriennale;
+a) con il credito quadro cantonale, stanziato in base al piano strategico e finanziario quadriennale;
 b) con la quota parte della tassa cantonale sulle case da gioco, pari al 0.9% del prodotto lordo;
 c) con il 20% della tassa di promozione riversata dalle OTR;
 d) con eventuali ulteriori riversamenti da parte delle OTR;
@@ -312,10 +308,10 @@ non dispongono dei mezzi finanziari sufficienti per svolgere i compiti di animaz
 informazione, sviluppo e coordinamento dei prodotti turistici, debitamente comprovati nei piani
 strategici e finanziari regionali.
 2Il fondo è alimentato da un prelevamento del 5% massimo della tassa di soggiorno.
-3Il fondo è gestito dall’ATT, che valuta annualmente la percentuale di prelevamento, tenendo
-conto del fabbisogno del fondo.
-4Le OTR possono ricorrere al fondo soltanto per far fronte a bisogni reali corrispondenti agli
-obiettivi della strategia turistica regionale e cantonale.
+3Il fondo è gestito dall’ATT, che valuta annualmente la percentuale di prelevamento, tenendo conto
+del fabbisogno del fondo.
+4Le OTR possono ricorrere al fondo soltanto per far fronte a bisogni reali corrispondenti agli obiettivi
+della strategia turistica regionale e cantonale.
 5L’eventuale saldo del fondo è ripartito annualmente fra le OTR, in funzione del loro contributo al
 fondo.
 Capitolo quarto
@@ -333,25 +329,23 @@ Notifica dei pernottamenti
 Art. 20
 di tutti i pernottamenti, segnalando in modo esplicito i pernottamenti non assoggettati alla tassa di
 soggiorno.
-2Le modalità di trasmissione dei dati così come le eccezioni alla notifica in formato elettronico
-sono stabilite dal regolamento.
+2Le modalità di trasmissione dei dati così come le eccezioni alla notifica in formato elettronico sono
+stabilite dal regolamento.
 3I datori di alloggio sono tenuti a permettere alle persone designate dalle OTR di procedere con
 eventuali controlli riguardanti la registrazione dei pernottamenti e dei posti letto.
-9
-
-Cpv. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
-5
-
-941.100
 Tassa di soggiorno
 1La tassa di soggiorno è destinata esclusivamente al finanziamento delle infrastrutture
 Art. 21
 turistiche, dell’assistenza al turista, dell’informazione e dell’animazione.
+
+5
+
+941.100
 2L’importo della tassa di soggiorno, differenziato in funzione delle categorie di alloggio, è di 0.50
 franchi al minimo e di 4.50 franchi al massimo per pernottamento.10
 3Sono soggette al pagamento della tassa di soggiorno tutte le persone che pernottano quali ospiti
-in uno stabilimento d’alloggio in un comune che non è quello del domicilio ai sensi del Codice
-civile svizzero.11
+in uno stabilimento d’alloggio in un comune che non è quello del domicilio ai sensi del Codice civile
+svizzero.11
 4Quali stabilimenti d’alloggio s’intendono alberghi, pensioni, ostelli della gioventù, ristoranti con
 alloggio, campeggi, alloggi collettivi, capanne, camere, appartamenti e case date in locazione ad
 uso turistico, camper e altri stabilimenti analoghi, purché essi siano adatti all’alloggio ripetuto di
@@ -360,12 +354,13 @@ ospiti.12
 sono responsabili dell’incasso della tassa di soggiorno e del suo riversamento alle OTR, salvo
 laddove l’ATT sia stata delegata di tale compito (art. 15 cpv. 2 lett. l).13
 6Proprietari di appartamenti o case di vacanza, così come i membri delle loro famiglie, pagano una
-tassa di soggiorno nella forma di un importo annuale fisso. Questo importo è compreso tra 15
-franchi e 100 franchi per posto letto, a seconda dell’accessibilità e dell’offerta turistica esistente
-dove è ubicata la residenza.14
+tassa di soggiorno nella forma di un importo annuale fisso. Questo importo è compreso tra 15 franchi
+e 100 franchi per posto letto, a seconda dell’accessibilità e dell’offerta turistica esistente dove è
+ubicata la residenza.14
 7Sono pure tenuti al pagamento dell’importo annuale fisso gli ospiti nei campeggi o che hanno in
 usufrutto o che affittano camere, appartamenti e case date in locazione ad uso turistico, per un
 periodo pari o superiore a 3 mesi.15
+
 Numero identificativo
 Art. 21a16 1Ogni datore di alloggio, così come definito nell’art. 21 cpv. 4, per poter esercitare la
 propria attività, deve annunciarsi e ottenere un numero identificativo per il tramite dell’apposita
@@ -377,25 +372,28 @@ al termine dell’invio e della compilazione del formulario digitale creato dall
 datori di questi alloggi inseriscano in modo completo i dati richiesti relativi alla struttura ricettiva.
 3I comuni, per il tramite della piattaforma online dell’ATT, sono tenuti a confermare, entro 6 mesi
 dalla data di rilascio del numero identificativo, l’idoneità delle strutture ricettive da locare a uso
-turistico sul loro territorio, che non sottostanno alla Lear. In casi particolari può essere concessa
-una deroga relativa alla tempistica di conferma.
+turistico sul loro territorio, che non sottostanno alla Lear. In casi particolari può essere concessa una
+deroga relativa alla tempistica di conferma.
 4I datori di alloggio che pubblicano la loro struttura devono fornire e pubblicare il loro numero
-identificativo all’interno dell’annuncio. Nessun annuncio online e offline può essere pubblicato
-senza numero identificativo. In caso di abuso è applicabile l’art. 36.
+identificativo all’interno dell’annuncio. Nessun annuncio online e offline può essere pubblicato senza
+numero identificativo. In caso di abuso è applicabile l’art. 36.
 5I datori di alloggio ritenuti non idonei ai sensi dell’art. 21a cpv. 3 o che non si sono registrati
-definitivamente, non possono in nessun modo locare turisticamente la loro struttura, sia per il
-tramite di piattaforme online che per il tramite di altri canali. Le OTR devono segnalare i casi di
+definitivamente, non possono in nessun modo locare turisticamente la loro struttura, sia per il tramite
+di piattaforme online che per il tramite di altri canali. Le OTR devono segnalare i casi di
 contravvenzione.
 Esenzioni
 1Sono esenti dal pagamento della tassa di soggiorno:
 Art. 22
 a) gli ospiti di età inferiore ai 14 anni, esclusi i soggetti tassati a forfait;
 b) gli allievi e gli studenti che frequentano istituti scolastici riconosciuti dallo Stato ai sensi della
-legislazione scolastica e professionale e della legge sull’Università della Svizzera italiana,
-sulla Scuola universitaria professionale della Svizzera italiana e sugli Istituti di ricerca del 3
-ottobre 1995;
+legislazione scolastica e professionale e della legge sull’Università della Svizzera italiana, sulla
+Scuola universitaria professionale della Svizzera italiana e sugli Istituti di ricerca del 3 ottobre
+1995;
 c) gli ospiti di stabilimenti ospedalieri e assistenziali riconosciuti dallo Stato ai sensi della
 legislazione sociale e sanitaria;
+d) i membri dell’esercito, della protezione civile o di altri organismi simili quando sono in servizio
+comandato.
+2Le OTR, sentita l’ATT, possono inoltre accordare l’esenzione in casi eccezionali.
 Cpv. modificato dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 Cpv. modificato dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 12 Cpv. modificato dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
@@ -409,22 +407,17 @@ Cpv. modificato dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 6
 
 941.100
-d)
 
-i membri dell’esercito, della protezione civile o di altri organismi simili quando sono in servizio
-comandato.
-2Le OTR, sentita l’ATT, possono inoltre accordare l’esenzione in casi eccezionali.
 Tassa di promozione
 1La tassa di promozione è destinata al finanziamento delle attività di promozione del
 Art. 23
 prodotto turistico.
-2Sono soggetti al pagamento della tassa tutti i datori di alloggio e gli esercizi pubblici senza
-alloggio.
+2Sono soggetti al pagamento della tassa tutti i datori di alloggio e gli esercizi pubblici senza alloggio.
 3L’importo della tassa, differenziato in funzione delle categorie di alloggio, è di fr. 0.20 al minimo e
 di fr. 2.– al massimo per pernottamento assoggettato alla tassa di soggiorno.
 4L’importo della tassa per gli esercizi di cui all’art. 6 cpv. 1 lett. b e c della legge sugli esercizi
-alberghieri e sulla ristorazione del 1° giugno 2010 è compreso tra fr. 0.50 e fr. 1.50 per ogni
-singolo posto a sedere in base al numero stabilito dal Municipio.
+alberghieri e sulla ristorazione del 1° giugno 2010 è compreso tra fr. 0.50 e fr. 1.50 per ogni singolo
+posto a sedere in base al numero stabilito dal Municipio.
 Contributo comunale
 1Il contributo comunale è destinato al finanziamento delle attività delle OTR.
 Art. 24
@@ -437,9 +430,8 @@ categoria di alloggio, da un minimo del 5% fino a un massimo del 30% dell’impo
 OTR nel Comune.
 5Il contributo comunale minimo deve comunque essere di fr. 200.– all’anno.
 Tassazione d’ufficio
-1Le OTR possono tassare d’ufficio chi, nonostante diffida, non adempie ai propri
+1Le OTR possono tassare d’ufficio chi, nonostante diffida, non adempie ai propri obblighi.
 Art. 25
-obblighi.
 2La tassazione d’ufficio si basa sugli elementi conosciuti e sul confronto con situazioni analoghe.
 TITOLO III
 Misure cantonali17
@@ -463,6 +455,12 @@ c) progetti interdipartimentali, intercantonali e federali;
 d) altri contratti e mandati;
 e) quote di membro ad associazioni nazionali a sostegno del turismo.
 Percentuale del sussidio
+1Il sussidio per progetti di cui all’art 27, lett. a non può superare il 30% del costo
+Art. 28
+preventivato del progetto.
+2Il sussidio per progetti di cui all’art 27, lett. b e c non può superare il 90% del costo preventivato del
+progetto.
+
 Titolo modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
 Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
 19 Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
@@ -474,11 +472,6 @@ Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
 7
 
 941.100
-1Il sussidio per progetti di cui all’art 27, lett. a non può superare il 30% del costo
-Art. 28
-preventivato del progetto.
-2Il sussidio per progetti di cui all’art 27, lett. b e c non può superare il 90% del costo preventivato
-del progetto.
 3Il Consiglio di Stato può finanziare fino al 100% specifici contratti o mandati a favore del turismo
 cantonale, di cui all’art. 27 lett. d.22
 
@@ -512,14 +505,14 @@ Chiunque propone o domanda un aiuto secondo la presente legge deve fornire
 all’autorità ogni informazione relativa all’oggetto dell’aiuto, autorizzandola ad eseguire i necessari
 accertamenti.
 Restituzione
-1Se un oggetto sussidiato secondo la presente legge è destinato ad altro uso o è
+1Se un oggetto sussidiato secondo la presente legge è destinato ad altro uso o è alienato
 Art. 34
-alienato con lucro, il Consiglio di Stato può decretare la restituzione totale o parziale del sussidio.
+con lucro, il Consiglio di Stato può decretare la restituzione totale o parziale del sussidio.
 2L’obbligo di restituzione si estingue dopo un periodo di 20 anni dalla data dell’assegnazione del
 sussidio.
-3A garanzia dell’obbligo di restituzione compete allo Stato un diritto di ipoteca legale ai sensi
-dell’art. 836 del Codice civile svizzero, che richiede per la sua validità l’iscrizione nel registro
-fondiario.24
+3A garanzia dell’obbligo di restituzione compete allo Stato un diritto di ipoteca legale ai sensi dell’art.
+836 del Codice civile svizzero, che richiede per la sua validità l’iscrizione nel registro fondiario e che
+prende il primo rango libero con diritto di subingresso.24
 Diritto suppletorio
 Art. 35
 Per il resto sono applicabili le disposizioni di cui al capitolo III della legge sui sussidi
@@ -529,28 +522,30 @@ Capitolo primo
 Disposizioni penali, esecutive e rimedi di diritto
 Contravvenzioni
 Art. 36
-Le contravvenzioni alle disposizioni della presente legge sono punibili con una multa
-fino a fr. 10’000.–, giusta la legge di procedura per le contravvenzioni del 20 aprile 2010.
+Le contravvenzioni alle disposizioni della presente legge sono punibili con una multa fino
+a fr. 10’000.–, giusta la legge di procedura per le contravvenzioni del 20 aprile 2010.
+Esecuzione forzata
+
 Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319 e 333.
 Art. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
-24 Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
+24 Cpv. modificato dalla L 21.2.2022; in vigore dal 29.4.2022 - BU 2022, 97; precedente modifica: BU
+2018, 319.
 22
 23
 
 8
 
 941.100
-
-Esecuzione forzata
 Art. 37
 La decisione di tassazione cresciuta in giudicato costituisce titolo di rigetto definitivo
 dell’opposizione ai sensi dell’art. 80 della legge federale sulla esecuzione e sul fallimento dell’11
 aprile 1889.
 Rimedi di diritto
-1Contro le decisioni di diritto amministrativo degli enti è dato ricorso al Tribunale
-Art. 38
-cantonale amministrativo.
-2Le controversie riguardanti i rapporti di lavoro sottostanno alla giurisdizione civile.
+Art. 3825 1Contro le decisioni di tassazione è dato reclamo entro 30 giorni all’organo che ha
+emanato la decisione. La procedura di reclamo è gratuita.
+2Contro le decisioni di tassazione su reclamo e le altre decisioni di diritto amministrativo è dato
+ricorso entro 30 giorni al Tribunale cantonale amministrativo.
+3Le controversie riguardanti i rapporti di lavoro sottostanno alla giurisdizione civile.
 Capitolo secondo
 Disposizioni transitorie e finali
 Costituzione ATT
@@ -572,22 +567,23 @@ La legge sul turismo del 30 novembre 1998 è abrogata.
 
 Audit
 Art. 42
-Al termine del primo anno completo di attività la nuova organizzazione turistica
-cantonale sarà sottoposta ad audit esterno.
+Al termine del primo anno completo di attività la nuova organizzazione turistica cantonale
+sarà sottoposta ad audit esterno.
 Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge, con il suo
 Art. 43
 allegato, è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.25
-Disposizione transitoria della modifica del 15 marzo 2021 dell’art. 21a26
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.26
+Disposizione transitoria della modifica del 15 marzo 2021 dell’art. 21a27
 I datori di alloggio non assoggettati alla Lear che, al momento dell’entrata in vigore della modifica
 già locano turisticamente le loro strutture ricettive, hanno un anno di tempo per ottenere il numero
 identificativo.
 Pubblicata nel BU 2014, 431.
 
+Art. modificato dalla L 21.2.2022; in vigore dal 29.4.2022 - BU 2022, 97.
+Entrata in vigore: 1° gennaio 2015 - BU 2014, 431.
+27 Disposizione transitoria introdotta dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 25
 26
 
-Entrata in vigore: 1° gennaio 2015 - BU 2014, 431.
-Disposizione transitoria introdotta dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 9
