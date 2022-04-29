@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "H 1 20"
 title: "Loi sur la mobilité"
 lang: "fr"
-version: "2016-11-19"
-source: "https://www.lexfind.ch/tolv/201473/fr"
+version: "2022-04-30"
+source: "https://www.lexfind.ch/tolv/215504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31156"
 format: "pdf"
 ---
 
 rsGE H 1 20: Loi sur la mobilité (LMob)
 
-Texte en vigueur
-Nouvelle loi
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 30 avril 2022
 
 Loi sur la mobilité
 (LMob)
@@ -72,11 +73,12 @@ infrastructures de transport et les espaces naturels.
 2 La réalisation des axes de transport tient compte des environnements urbain et paysager, dans lesquels ils
 s’intègrent, en veillant notamment à développer des espaces publics de qualité et une bonne interconnexion
 des différents modes de transport.
-3 Le Conseil d’Etat veille à donner la priorité aux investissements en faveur des infrastructures de transport
-coordonnées avec la mise en œuvre de projets de développement urbain.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE H 1 20: Loi sur la mobilité (LMob)
+3 Le Conseil d’Etat veille à donner la priorité aux investissements en faveur des infrastructures de transport
+
+coordonnées avec la mise en œuvre de projets de développement urbain.
 Art. 6
 Coordination avec la politique de l’énergie
 1 La politique globale de la mobilité s’inscrit dans l’objectif fédéral et cantonal de réduction de la consommation
@@ -105,6 +107,29 @@ respecter les lignes directrices générales et les objectifs particuliers.
 3, alinéa 2, est conçue comme une partie intégrante de la sécurité routière et du trafic.
 3 Les principes fédéraux et cantonaux qui prévalent en matière de sécurité doivent être pris en compte dans la
 mise en œuvre de la politique globale de la mobilité.
+Art. 8A(1) Responsabilité de l’Etat
+1 L’Etat est exemplaire en matière de mobilité. Il encourage l’administration cantonale, les administrations
+communales et les institutions cantonales de droit public à un report modal en faveur des transports publics et
+de la mobilité douce.
+2 L’Etat diminue les aménagements de stationnement en matière de transports individuels motorisés pour le
+personnel de l’administration cantonale travaillant aux horaires de bureau usuels. Pour atteindre ce but, il fixe
+des critères sélectifs pour l’attribution des places. Des exceptions sont prévues pour les véhicules dits de
+service.
+3 Les places de stationnement libérées en ouvrage sont majoritairement ouvertes à la location auprès
+d’habitants vivant à proximité. Les places de stationnement libérées en surface sont majoritairement ouvertes
+à la location auprès d’habitants vivant à proximité, sous réserve de contraintes opérationnelles, techniques ou
+de réaménagements. Le solde des places est converti en stationnements dévolus aux deux-roues.
+4 Les services d’urgence sont exclus de ce report modal. Le département veille à leur conserver des
+aménagements suffisants. Par service d’urgence, on entend les services de police, les sapeurs-pompiers et les
+services de santé essentiels.
+5 L’Etat limite le nombre de véhicules de son parc automobile. La neutralité des émissions carbone est intégrée
+à la politique de renouvellement des véhicules de l’Etat avec comme objectif une conversion progressive de
+son parc automobile et sa neutralité globale d’ici 2030. Le renouvellement des véhicules spécialisés et des
+poids lourds de l’Etat est évalué sur la base de critères environnementaux objectifs et mesurables. Pour ces
+véhicules, les objectifs de la neutralité carbone sont également considérés au regard des limites de la technique,
+du marché et des coûts.
+6 Dès l’entrée en vigueur de la loi 12770, le Conseil d’Etat rend rapport tous les 2 ans au Grand Conseil sur
+l’évolution de son parc automobile et la réduction des émissions carbone liée.
 
 Chapitre III
 
@@ -114,7 +139,11 @@ Art. 9
 Principe
 1 La planification en matière de mobilité se décline en une stratégie multimodale à long terme, un programme
 multimodal à moyen terme et des plans d’actions thématiques pluriannuels.
+Source SILGENEVE PUBLIC, 2
+
+rsGE H 1 20: Loi sur la mobilité (LMob)
 2 Elle fait l’objet d’une évaluation environnementale stratégique, conformément aux dispositions du règlement
+
 d’application de l’ordonnance fédérale relative à l’étude de l’impact sur l’environnement, du 11 avril 2001.
 3 Elle fait l’objet d’une évaluation des impacts énergétiques.
 Art. 10
@@ -141,11 +170,7 @@ Art. 12
 Plans d’actions thématiques pluriannuels
 1 Sur la base de la stratégie multimodale à long terme et du programme multimodal à moyen terme, le Conseil
 d’Etat établit des plans d’actions thématiques, pour une période pluriannuelle.
-silgeneve, 2
-
-rsGE H 1 20: Loi sur la mobilité (LMob)
 2 Les plans d’actions thématiques sont les suivants :
-
 a) le plan d’actions du réseau routier, soumis aux dispositions de la loi sur les routes, du 28 avril 1967;
 b) le plan d’actions du réseau des transports collectifs soumis aux dispositions de la loi sur le réseau des
 transports publics, du 17 mars 1988;
@@ -179,13 +204,17 @@ Art. 15
 Entrée en vigueur
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d’avis officielle.
 
+Source SILGENEVE PUBLIC, 3
+
+rsGE H 1 20: Loi sur la mobilité (LMob)
+
 RSG
 
 Intitulé
 
-H 1 20
-L sur la mobilité
-Modification : néant
+H 1 20 L sur la mobilité
+Modification :
+1. n. : 8A
 
 Date
 d'adoption
@@ -197,4 +226,8 @@ vigueur
 
 19.11.2016
 
-silgeneve, 3
+25.02.2022
+
+30.04.2022
+
+Source SILGENEVE PUBLIC, 4
