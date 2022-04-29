@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 lang: "fr"
-version: "2019-09-07"
-source: "https://www.lexfind.ch/tolv/201794/fr"
+version: "2022-04-30"
+source: "https://www.lexfind.ch/tolv/220727/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31689"
 format: "pdf"
 ---
 
 rsGE L 4 10: Loi sur la protection générale des rives du lac (LPRLac)
 
-Texte en vigueur
-Dernières modifications au 7 septembre 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 30 avril 2022
 
 Loi sur la protection générale des
 rives du lac
@@ -34,25 +35,27 @@ naturels dignes de protection.
 effective.
 Art. 2(13) Périmètres
 1 Le périmètre du territoire à protéger, délimité par les plans N os 28122A-600, 28123-600 et 28124-600,
-complété ou adapté par les plans Nos 29287-516, 29691-228, 29779-541, 30002-198-261-516 et 29760-530,
-certifiés conformes par la présidence du Grand Conseil et déposés en annexe aux Archives d’Etat de Genève,
-est régi par les dispositions de la présente loi.(17) Il constitue une zone à protéger au sens de l’article 17 de la
-loi fédérale sur l’aménagement du territoire, du 22 juin 1979, et de l’article 29 de la loi d’application de la loi
-fédérale sur l’aménagement du territoire, du 4 juin 1987. Il indique, notamment, les secteurs accessibles, ou
-destinés à être accessibles au public, les secteurs inaccessibles au public, les secteurs de port, les secteurs
-de baignade, ainsi que les secteurs déclarés inconstructibles, sous réserve de constructions ou
-d’aménagements d’intérêt général dont l’emplacement est imposé par leur destination.
-2 Les secteurs inconstructibles, les secteurs de port et les secteurs de baignade, propriété des collectivités
-publiques, sont en principe accessibles au public selon les modalités fixées par elles, sauf indication contraire
-de la présente loi ou du plan concerné.
-3 Les secteurs de port, de baignade et de renaturation peuvent être divisés en sous-secteurs où sont précisés
-les types d’affectations et de constructions autorisables et les types d’accessibilité.
+complété ou adapté par les plans Nos 29287-516, 29691-228, 29760-530, 29779-541, 30002-198-261-516 et
+30085A-506-530, certifiés conformes par la présidence du Grand Conseil et déposés en annexe aux Archives
+d’Etat de Genève, est régi par les dispositions de la présente loi. Il constitue une zone à protéger au sens de
+l’article 17 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, et de l’article 29 de la loi
+d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. Il indique, notamment, les
+secteurs accessibles, ou destinés à être accessibles au public, les secteurs inaccessibles au public, les secteurs
+de port, les secteurs de baignade, les secteurs de loisirs, ainsi que les secteurs déclarés inconstructibles, sous
+réserve de constructions ou d’aménagements d’intérêt général dont l’emplacement est imposé par leur
+destination.(18)
+2 Les secteurs inconstructibles, les secteurs de port, les secteurs de baignade et les secteurs de loisirs,
+propriété des collectivités publiques, sont en principe accessibles au public selon les modalités fixées par elles,
+sauf indication contraire de la présente loi ou du plan concerné.(18)
+3 Les secteurs de port, de baignade, de loisirs et de renaturation peuvent être divisés en sous-secteurs où sont
+précisés les types d’affectations et de constructions autorisables et les types d’accessibilité. (18)
 4 Le Conseil d’Etat complète les plans annexés à la présente loi lorsque des secteurs ont été déclarés
 inconstructibles ou sont devenus accessibles au public.
 5 Le plan N° 30002-198-261-516, adopté le 23 septembre 2016, prévoyant la réalisation d’une plage publique,
 la création d’un port public et l’extension du port de la Nautique le long du quai Gustave-Ador, complète en
 conséquence le plan N° 28122A-600 et les plans de zones annexés à la loi d’application de la loi fédérale sur
 l’aménagement du territoire, du 4 juin 1987.
+6 Le plan N° 30085A-506-530, adopté le 25 février 2022, modifie en conséquence le plan N° 28122A-600.(18)
 Art. 2A(13) Dispositions particulières liées au plan N° 30002-198-261-516
 1 Les secteurs de baignade sont accessibles au public et destinés à la baignade. Aucun bâtiment ou installation
 ne peut y être implanté. Seuls peuvent y être autorisés, dans le sous-secteur parc, 5 édicules d’un seul niveau,
@@ -63,14 +66,13 @@ secteur de renaturation doit être aménagé et maintenu.
 2 Le secteur de port de plaisance est accessible au public et destiné aux installations et ouvrages de protection
 nécessaires à l’amarrage de la navigation de plaisance et au stockage hors d’eau des dériveurs. Il doit permettre
 l’accès lacustre au secteur de port de pêche.
-3 Le secteur de port de pêche est accessible au public et destiné à accueillir les bâtiments et installations
-nécessaires aux activités de pêche, notamment professionnelle, et aux activités de l’Etat liées au lac.
-
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE L 4 10: Loi sur la protection générale des rives du lac (LPRLac)
-4 Le secteur de renaturation est inaccessible au public et destiné à des espaces réservés à la faune et à la flore
+3 Le secteur de port de pêche est accessible au public et destiné à accueillir les bâtiments et installations
 
+nécessaires aux activités de pêche, notamment professionnelle, et aux activités de l’Etat liées au lac.
+4 Le secteur de renaturation est inaccessible au public et destiné à des espaces réservés à la faune et à la flore
 et à des interventions de renaturation. Des accès piétons aux autres secteurs, construits en superstructures,
 peuvent être autorisés. Ceux-ci doivent prendre la forme de passerelles de 5 m de large au maximum.
 5 La réalisation des secteurs de port et de baignade et en particulier les remblais nécessaires ne doivent pas
@@ -91,16 +93,29 @@ Nos 201, 275 et 1817, commune de Cologny, dans le périmètre du plan N° 30002-
 d’utilité publique au sens de l’article 3, alinéa 1, lettre a, de la loi sur l’expropriation pour cause d’utilité publique,
 du 10 juin 1933. En conséquence, l’acquisition des droits nécessaires à cette réalisation peut être poursuivie
 par voie d’expropriation.
+Art. 2B(18) Dispositions particulières liées au plan N° 30085A-506-530
+1 Le secteur de baignade est accessible au public et destiné à la baignade.
+2 Le secteur de port est accessible au public. Il est destiné aux installations, constructions et ouvrages de
+protection nécessaires à la navigation professionnelle liée aux travaux lacustres.
+3 Le secteur de loisirs est accessible au public. Il est destiné au délassement et aux activités sportives. Les
+constructions y relatives peuvent être autorisées.
+4 Le secteur de renaturation est accessible au public et destiné à des espaces réservés à la faune et à la flore
+et à des interventions de renaturation.
+5 Le département chargé de la gestion du lac et des ports est compétent pour réglementer les modalités
+d’utilisation et d’accès du secteur de port et des bâtiments qui y sont construits.
+6 Les remblais strictement nécessaires à la réalisation des sous-secteurs prévus par le plan N° 30085A-506530 peuvent être autorisés.
+7 Les précisions figurant sur le plan N° 30085A-506-530 ont portée obligatoire. L’article 9 n’est pas applicable
+dans le périmètre du plan N° 30085A-506-530.
 Art. 3
 Rapport de surface
-1 A l’intérieur du périmètre à protéger, la surface des constructions exprimée en m2 de plancher ne doit pas
+1 A l’intérieur du périmètre à protéger, la surface des constructions exprimée en m 2 de plancher ne doit pas
 excéder 20% de la surface des terrains situés en 5e zone. L’article 59, alinéa 4, de la loi sur les constructions
 et les installations diverses, du 14 avril 1988, n’est donc pas applicable.
 2 L’octroi d’une autorisation de construire portant sur un bâtiment nouveau projeté à l’intérieur du périmètre à
 protéger peut être subordonné à l’accord du propriétaire que la partie de sa parcelle bordant le lac fasse l’objet
 d’aménagements permettant de restituer le milieu naturel lorsque celui-ci a disparu au profit d’enrochements
 ou de murs dont le maintien dans leur état actuel ne se justifie pas et dont la suppression ou la modification
-n’entraîne pas un coût disproportionné. Le département du territoire (15) (ci-après : département) peut, toutefois,
+n’entraîne pas un coût disproportionné. Le département du territoire(15) (ci-après : département) peut, toutefois,
 renoncer à cette condition, si elle se révèle inappropriée. Le présent alinéa n’est pas applicable à l’octroi d’une
 autorisation portant sur une construction de peu d’importance.
 Art. 4
@@ -110,14 +125,18 @@ figurant à cet effet sur les plans visés à l’article 2, des plans de site a
 protection des monuments, de la nature et des sites, du 4 juin 1976.
 Art. 5(13) Alignements
 Les dispositions de l’article 15 de la loi sur les eaux, du 5 juillet 1961, sont notamment applicables.
+Source SILGENEVE PUBLIC, 2
+
+rsGE L 4 10: Loi sur la protection générale des rives du lac (LPRLac)
+
 Art. 6
 Constructions lacustres
 1 Aucune construction lacustre, telle que mur, digue, remblai, hangar, ne peut être édifiée sur les parties
 immergées des parcelles riveraines du lac.
 2 S’il n’en résulte pas d’atteinte au site, le département peut cependant autoriser des installations en rapport
 avec l’utilisation du lac ou des ouvrages de protection contre l’érosion.
-3 En outre, dans les secteurs de port et de baignade accessibles au public, le département (15) peut autoriser
-des constructions lacustres, telles que murs, remblais, digues et installations, pour autant qu’elles soient
+3 En outre, dans les secteurs de port et de baignade accessibles au public, le département (15) peut autoriser des
+constructions lacustres, telles que murs, remblais, digues et installations, pour autant qu’elles soient
 nécessaires aux aménagements prévus par les plans annexés à la présente loi.(13)
 4 La législation sur le domaine public, ainsi que l’application de la loi fédérale sur la pêche, du 21 juin 1991, sont
 réservées. A ce titre, le département, assisté de la commission consultative de la diversité biologique, veille
@@ -125,14 +144,10 @@ plus particulièrement à la protection des grèves et des roselières, de même
 frai.(13)
 Art. 7
 Normes de construction
-1 Les constructions situées en 5e zone ne peuvent en principe comporter que deux niveaux avec toiture plate
+1 Les constructions situées en 5 e zone ne peuvent en principe comporter que deux niveaux avec toiture plate
 ou un niveau avec toiture habitable. Le nombre de niveaux est déterminé sur la façade côté lac.
-silgeneve, 2
-
-rsGE L 4 10: Loi sur la protection générale des rives du lac (LPRLac)
 2 Les faîtes des toitures sont, en règle générale, parallèles à la rive.
 3 Les lucarnes sont, en règle générale, d’une expression discontinue.
-
 Art. 8
 Teintes et matériaux
 Le choix des teintes et matériaux doit respecter le caractère du site.
@@ -147,10 +162,10 @@ a) 1,50 m pour les murs, palissades à partir du niveau du terrain naturel;
 b) 2 m pour les haies.
 2 Afin de ménager les vues, les clôtures visées à l’alinéa 1, lettre a, doivent être discontinues.
 Art. 11(12) Frondaisons
-Le cadre végétal existant doit être sauvegardé. Au besoin, l’office cantonal de l'agriculture et de la nature (16)
-peut demander qu’il soit adapté. Les plantations nouvelles doivent s’intégrer au site tout en ménageant les
-vues. Un plan d’aménagements paysagers doit être joint à la requête d’autorisation de construire en cas de
-modification de l’état extérieur des lieux.
+Le cadre végétal existant doit être sauvegardé. Au besoin, l’office cantonal de l'agriculture et de la nature (16) peut
+demander qu’il soit adapté. Les plantations nouvelles doivent s’intégrer au site tout en ménageant les vues. Un
+plan d’aménagements paysagers doit être joint à la requête d’autorisation de construire en cas de modification
+de l’état extérieur des lieux.
 Art. 12
 Morcellement
 Toute division parcellaire peut être subordonnée au dépôt d’une demande préalable d’autorisation de construire
@@ -170,7 +185,11 @@ consultative de la diversité biologique.
 concernée, à l’office du patrimoine et des sites, le cas échéant à l’office cantonal de l’agriculture et de la
 nature(16), ainsi qu’à la commission consultative de la diversité biologique.
 Art. 14
+
 Restrictions du droit de propriété
+Source SILGENEVE PUBLIC, 3
+
+rsGE L 4 10: Loi sur la protection générale des rives du lac (LPRLac)
 Les restrictions du droit de propriété résultant de l’application de la présente loi peuvent faire l’objet d’une
 mention au registre foncier.
 Art. 15
@@ -187,10 +206,32 @@ Intitulé
 L sur la protection générale des
 rives du lac
 Modifications :
-1. n.t. : dénomination du département (2/1, 3/2,
-6/3)
+1. n.t. : dénomination du département (2/1,
+3/2, 6/3)
 2. n.t. : 6/3, 11 phr. 2, 13
 3. n.t. : 2/1
+4. n.t. : rectification selon 7C/1, B 2 05 (3,
+6, 11, 13)
+5. n.t. : rectification selon 7C/1, B 2 05 (11,
+13)
+6. n.t. : 2/1
+7. n.t. : rectification selon 7C/1, B 2 05 (6/3)
+8. n.t. : rectification selon 7C/1, B 2 05 (3/2,
+6/3)
+9. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+10. n.t. : rectification selon 7C/1, B 2 05 (3/2,
+6/3)
+11. n.t. : 2/1
+12. n.t. : 11, 13
+13. n. : 2A, (d. : 6/3 >> 6/4) 6/3;
+n.t. : 2, 5, 6/4
+14. n.t. : 13
+15. n.t. : rectification selon 7C/1, B 2 05 (3/2,
+6/4)
+16. n.t. : rectification selon 7C/1, B 2 05 (11,
+13/2, 13/3)
+17. n.t. : 2/1 phr. 1
+18. n. : 2/6, 2B; n.t. : 2/1, 2/2, 2/3
 
 Date
 d'adoption
@@ -208,65 +249,52 @@ vigueur
 
 20.05.1999
 12.03.2004
+30.05.2006
 
 01.01.2000
 15.05.2004
-
-silgeneve, 3
-
-rsGE L 4 10: Loi sur la protection générale des rives du lac (LPRLac)
-4. n.t. : rectification selon 7C/1, B 2 05 (3, 6, 11,
-13)
-5. n.t. : rectification selon 7C/1, B 2 05 (11, 13)
-6. n.t. : 2/1
-7. n.t. : rectification selon 7C/1, B 2 05 (6/3)
-8. n.t. : rectification selon 7C/1, B 2 05 (3/2, 6/3)
-9. n.t. : rectification selon 7C/1, B 2 05 (2/1)
-10. n.t. : rectification selon 7C/1, B 2 05 (3/2, 6/3)
-11. n.t. : 2/1
-12. n.t. : 11, 13
-13. n. : 2A, (d. : 6/3 >> 6/4) 6/3;
-n.t. : 2, 5, 6/4
-14. n.t. : 13
-15. n.t. : rectification selon 7C/1, B 2 05 (3/2, 6/4)
-16. n.t. : rectification selon 7C/1, B 2 05 (11, 13/2,
-13/3)
-17. n.t. : 2/1 phr. 1
-
-30.05.2006
-
 30.05.2006
 
 11.11.2008
+
+11.11.2008
+
 19.03.2010
 18.05.2010
 03.09.2012
+
+18.05.2010
+18.05.2010
+03.09.2012
+
 04.03.2013
 15.05.2014
+
+04.03.2013
+15.05.2014
+
 05.06.2014
 18.03.2016
 23.09.2016
 
-11.11.2008
-18.05.2010
-18.05.2010
-03.09.2012
-04.03.2013
-15.05.2014
 06.09.2014
 17.05.2016
 19.11.2016
 
 22.09.2017
 04.09.2018
-18.02.2019
 
 18.11.2017
 04.09.2018
+
+18.02.2019
+
 18.02.2019
 
 07.06.2019
+25.02.2022
 
 07.09.2019
+30.04.2022
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
