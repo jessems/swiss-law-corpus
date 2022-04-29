@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 50"
 title: "Loi sur le sport"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/201218/fr"
+version: "2022-04-30"
+source: "https://www.lexfind.ch/tolv/215505/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31974"
 format: "pdf"
 ---
 
 rsGE C 1 50: Loi sur le sport (LSport)
 
-Texte en vigueur
-Dernières modifications au 4 septembre 2018
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 30 avril 2022
 
 Loi sur le sport
 (LSport)
@@ -71,12 +72,12 @@ a) organiser les activités physiques et sportives à l'école publique;
 b) organiser, animer et développer le programme Jeunesse et Sport;
 c) coordonner le dispositif sport-art-études.
 2 Le canton collabore avec les communes pour accomplir les tâches suivantes :
+Source SILGENEVE PUBLIC, 1
+
+rsGE C 1 50: Loi sur le sport (LSport)
 a) soutenir les efforts des organisations sportives en matière d'activités physiques et sportives, notamment
 dans le domaine de la formation;
 b) favoriser le développement de la pratique individuelle des activités physiques et sportives;
-silgeneve, 1
-
-rsGE C 1 50: Loi sur le sport (LSport)
 c) encourager la promotion de la relève et contribuer à la mise en place de conditions cadres favorables à la
 pratique du sport d'élite;
 d) favoriser l'accueil et l'organisation de manifestations sportives régionales, nationales et internationales;
@@ -128,8 +129,7 @@ c) 4 représentants désignés par l'Association des communes genevoises assuran
 régions et des villes;
 d) 1 personne désignée par le groupement local de coopération transfrontalière (GLCT) du projet
 d'agglomération;
-e) 4 représentants des organisations sportives désignés par le Conseil d'Etat sur proposition de l’Association
-genevoise des sports;
+e) 4 représentants des organisations sportives désignés par l’Association genevoise des sports; (4)
 f) 3 experts dans le domaine du sport désignés par le Conseil d’Etat après consultation des collectivités
 publiques et de l’Association genevoise des sports.
 3 Les règles de fonctionnement du conseil consultatif du sport sont fixées dans le règlement d'application de la
@@ -144,15 +144,13 @@ Sport à l'école
 1 L’enseignement de l’éducation physique et sportive est obligatoire.
 2 Le canton organise et encourage les activités physiques et sportives à l'école.
 3 La législation scolaire est réservée.
-Art. 12
-
-Sport associatif
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE C 1 50: Loi sur le sport (LSport)
+Art. 12
+Sport associatif
 1 Le canton, en collaboration avec les communes, soutient le sport associatif.
 2 Il valorise, en collaboration avec les communes, le bénévolat dans le sport.
-
 Art. 13
 Sport pour tous
 Le canton, en collaboration avec les communes, encourage la pratique des activités physiques et sportives par
@@ -221,13 +219,12 @@ Art. 21
 Fonds de l’aide au sport
 1 Le Fonds de l’aide au sport (ci-après : fonds) est institué pour soutenir et développer les activités physiques
 et sportives à Genève, notamment le sport associatif, le sport pour tous, la promotion de la relève, le sport
-d’élite, le sport handicap, l'accueil et l'organisation de manifestations sportives et la réalisation d'infrastructures
-sportives.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE C 1 50: Loi sur le sport (LSport)
+d’élite, le sport handicap, l'accueil et l'organisation de manifestations sportives et la réalisation d'infrastructures
+sportives.
 2 Le fonds est alimenté notamment par la part du bénéfice attribué par la Loterie romande au canton de Genève
-
 pour le sport.
 3 Le fonctionnement du fonds est défini par voie réglementaire.
 4 Le fonds ne peut servir à couvrir des engagements que la loi met à la charge des pouvoirs publics.
@@ -244,7 +241,7 @@ Art. 23
 Voies de recours
 1 Toutes les décisions prises par l'Etat en application de la présente loi sont susceptibles de recours auprès de
 la chambre administrative de la Cour de justice, dans un délai de 30 jours à compter de leur notification.
-2 Demeurent réservées les voies de droit prévues par la loi sur l'instruction publique, du 17 septembre 2015. (1)
+2 Demeurent réservées les voies de droit prévues par la loi sur l'instruction publique, du 17 septembre 2015.(1)
 
 Chapitre XI
 
@@ -272,12 +269,12 @@ RSG
 
 Intitulé
 
-C 1 50
-L sur le sport
+C 1 50 L sur le sport
 Modifications :
 1. n.t. : 23/2
 2. n.t. : 4/2, 5/3, 15
 3. n.t. : rectification selon 7C/1, B 2 05 (25)
+4. n.t. : 10/2e
 
 Date
 d'adoption
@@ -292,9 +289,11 @@ vigueur
 17.09.2015
 31.08.2017
 04.09.2018
+25.02.2022
 
 01.01.2016
 01.01.2018
 04.09.2018
+30.04.2022
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
