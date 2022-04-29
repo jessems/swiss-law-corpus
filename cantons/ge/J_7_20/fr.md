@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/208282/fr"
+version: "2022-04-30"
+source: "https://www.lexfind.ch/tolv/220726/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30983"
 format: "pdf"
 ---
 
 rsGE J 7 20: Loi sur la gestion des établissements pour personnes âgées (LGEPA)
 
-Texte en vigueur
-Dernières modifications au 31 août 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 30 avril 2022
 
 Loi sur la gestion des
 établissements pour personnes
@@ -75,11 +76,11 @@ modes, hospitalier et domiciliaire, de prise en charge des personnes âgées;
 b) définit les standards de construction et d'équipement;
 c) fixe la procédure d'octroi des autorisations d'exploitation;
 d) définit les règles de fixation des prix de pension;
-e) propose un processus d'information et d'attribution des lits disponibles ainsi que la coordination des
-démarches administratives;
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 7 20: Loi sur la gestion des établissements pour personnes âgées (LGEPA)
+e) propose un processus d'information et d'attribution des lits disponibles ainsi que la coordination des
+démarches administratives;
 f) organise la surveillance;
 g) prend toute mesure utile à l'amélioration de la qualité et de l'efficience des prestations fournies.
 2 Le département peut confier à des tiers des prestations d'expertise, de support, de coordination ou de
@@ -144,10 +145,11 @@ Art. 12
 Direction
 1 Les établissements sont dirigés par un directeur.
 2 Ils sont placés sous la responsabilité médicale d'un médecin répondant.
-3 Une direction unique pour plusieurs établissements est admise.
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE J 7 20: Loi sur la gestion des établissements pour personnes âgées (LGEPA)
+3 Une direction unique pour plusieurs établissements est admise.
+
 Art. 13
 Directeur
 1 Le directeur de l'établissement doit posséder les compétences professionnelles et l'expérience requises et
@@ -157,7 +159,7 @@ celle-ci devant la personne morale qui détient l'autorisation d'exploitation.
 Art. 14
 Médecin répondant
 1 Le médecin répondant de l’établissement doit être au bénéfice d’un droit de pratiquer dans le canton et
-posséder une formation en gérontologie et/ou en soins palliatifs et/ou une expérience équivalente.(6)
+posséder une formation en gérontologie et/ou en soins palliatifs et/ou une expérience équivalente. (6)
 2 Il est responsable de la bonne organisation des activités médicales et des soins. En particulier, il doit :
 a) organiser, en collaboration directe avec le directeur de l'établissement et l'infirmier-chef, le service médical,
 les mesures préventives et les soins, y compris les soins palliatifs;
@@ -209,12 +211,14 @@ a) le prix de pension facturé aux résidants;
 b) le forfait versé par les assureurs maladie;
 c) la subvention cantonale.
 Art. 20
+
 Prix de pension
-1 Le prix de pension maximum est fixé par le département.
-2 Il comprend :
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE J 7 20: Loi sur la gestion des établissements pour personnes âgées (LGEPA)
+1 Le prix de pension maximum est fixé par le département.
+2 Il comprend :
+
 a) un forfait socio-hôtelier;
 b) le loyer et/ou les charges immobilières;
 c) les autres charges résultant d'une mission spécifique confiée par le département à l'établissement.
@@ -255,9 +259,25 @@ Mesures d'optimisation
 Le département encourage et peut fixer des mesures visant à rationaliser la gestion des établissements,
 notamment par une mutualisation des ressources. Il peut, si nécessaire, édicter des dispositions et en tient
 compte dans la fixation de la subvention et du prix de pension.
-Art. 27
-Sous-traitance
-La sous-traitance est interdite lorsqu'elle contourne les dispositions de la présente loi.
+Art. 27(10) Sous-traitance
+1 Les prestations de soins ne peuvent être externalisées ni durablement sous-traitées.
+2 Concernant les autres prestations, le Conseil d’Etat détermine par voie réglementaire, en concertation avec
+les milieux concernés, celles qui peuvent être externalisées ou sous-traitées, ainsi que les modalités de
+contrôle.
+3 L’externalisation et la sous-traitance sont dans tous les cas interdites lorsqu’elles contournent les dispositions
+de la présente loi et ne sont permises que pour autant que l’employeur certifie :
+a) qu’il est à jour avec le paiement des cotisations sociales du personnel et que la couverture de ce dernier
+en matière d’assurances sociales est garantie conformément à la législation en vigueur;
+b) qu’il est lié par la convention collective de travail de sa branche applicable à Genève ou qu’il a signé,
+auprès de l’office cantonal de l’inspection et des relations du travail, un engagement à respecter les usages
+de sa profession en vigueur à Genève, notamment en ce qui concerne la couverture du personnel en
+matière de retraite, de perte de gain en cas de maladie, d’assurance-accidents et d’allocations familiales;
+c) qu’il présente des garanties quant à sa capacité économique et financière.
+4 Dans le cas d’une externalisation ou d’une sous-traitance des prestations visées à l’alinéa 2, l’établissement
+garantit qu’il n’a pas d’intérêt économique avec le fournisseur de prestations.
+Source SILGENEVE PUBLIC, 4
+
+rsGE J 7 20: Loi sur la gestion des établissements pour personnes âgées (LGEPA)
 Art. 28
 Organe de contrôle
 1 Un cahier des charges spécifique pour les organes de contrôle des établissements, adapté à leur structure
@@ -278,10 +298,6 @@ peut ordonner la constitution d'une entité juridique unique ou exiger la prése
 consolidées.
 3 Le contrat de bail ainsi que la description des charges immobilières imputables et conformes aux directives
 du département doivent être tenus à disposition.
-silgeneve, 4
-
-rsGE J 7 20: Loi sur la gestion des établissements pour personnes âgées (LGEPA)
-
 Art. 30
 Loyers et charges immobilières
 1 Les loyers et charges immobilières admis se basent sur :
@@ -331,7 +347,11 @@ c) lorsque les professionnels de santé qui interviennent dans la résidence et 
 ambulatoires sont agréés.
 3 Les articles 9 et 10 de la présente loi sont applicables.
 Art. 35
+
 Surveillance
+Source SILGENEVE PUBLIC, 5
+
+rsGE J 7 20: Loi sur la gestion des établissements pour personnes âgées (LGEPA)
 La surveillance des résidences et l'instruction des réclamations sont assurées par le département compétent
 en vertu de la loi sur la santé, du 7 avril 2006, pour les domaines médical et de soins.
 
@@ -351,10 +371,6 @@ Art. 35B(8) Immeubles avec encadrement pour personnes âgées (IEPA)
 âgées.
 2 Le Conseil d’Etat définit par voie réglementaire les prestations, critères d’attribution de logements et
 autorisation d’exploiter.
-silgeneve, 5
-
-rsGE J 7 20: Loi sur la gestion des établissements pour personnes âgées (LGEPA)
-
 Art. 35C(8) Financement
 1 L’établissement autorisé à exploiter des lits d’unités d’accueil temporaire de répit ou un immeuble avec
 encadrement pour personnes âgées peut bénéficier d’une subvention à l’exploitation régie par la loi sur les
@@ -403,7 +419,11 @@ Art. 39
 Règlement d'application
 Le Conseil d'Etat fixe par règlement les dispositions nécessaires à l'application de la présente loi.
 Art. 40
+
 Clause abrogatoire
+Source SILGENEVE PUBLIC, 6
+
+rsGE J 7 20: Loi sur la gestion des établissements pour personnes âgées (LGEPA)
 La loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997, est
 abrogée.
 Art. 41
@@ -420,11 +440,7 @@ a) l'établissement cesse son activité;
 b) l'établissement change de destination;
 c) le nombre de places se réduit de manière significative;
 d) le bien ayant fait l'objet de la subvention est vendu.
-silgeneve, 6
-
-rsGE J 7 20: Loi sur la gestion des établissements pour personnes âgées (LGEPA)
 2 Il est tenu compte de la nature du bien concerné et de sa durée d'utilisation pour déterminer le montant à
-
 restituer.
 3 Toute constitution, pendant la durée mentionnée à l'alinéa 1, d'un droit de gage sur un bien ayant fait l'objet
 d'une subvention doit être approuvée préalablement par le département.
@@ -448,6 +464,9 @@ Modifications du 18 mars 2016 – Affiliation à la CPEG
 moment de l'entrée en vigueur de cette modification, sont affiliés à la Caisse de prévoyance de l'Etat de Genève
 en raison de leur affiliation antérieure à l'une des caisses de prévoyance ayant fusionné en application de
 l'article 60 de la loi instituant la Caisse de prévoyance de l'Etat de Genève, du 14 septembre 2012. (4)
+Sous-traitance
+9 Les établissements et résidences ont un délai de 2 ans à compter de l’entrée en vigueur de la modification de
+l’article 27, du 25 février 2022, pour s’y conformer.(10)
 
 RSG
 J 7 20
@@ -466,8 +485,6 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (4/2)
 6. n.t. : 14/1
 7. n.t. : rectification selon 7C/1, B 2 05 (4/2)
-8. n. : chap. IIIA, 35A, 35B, 35C
-9. n.t. : rectification selon 7C/1, B 2 05 (4/2)
 
 Date
 d'adoption
@@ -489,8 +506,6 @@ vigueur
 04.09.2018
 21.09.2018
 14.05.2019
-28.01.2021
-31.08.2021
 
 23.03.2013
 15.05.2014
@@ -498,7 +513,19 @@ vigueur
 04.09.2018
 17.11.2018
 14.05.2019
+Source SILGENEVE PUBLIC, 7
+
+rsGE J 7 20: Loi sur la gestion des établissements pour personnes âgées (LGEPA)
+8. n. : chap. IIIA, 35A, 35B, 35C
+9. n.t. : rectification selon 7C/1, B 2 05 (4/2)
+10. n. : 42/9; n.t. : 27
+
+28.01.2021
+31.08.2021
+25.02.2022
+
 27.03.2021
 31.08.2021
+30.04.2022
 
-silgeneve, 7
+Source SILGENEVE PUBLIC, 8
