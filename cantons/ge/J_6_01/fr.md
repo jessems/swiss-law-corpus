@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 6 01"
 title: "Loi sur l’enfance et la jeunesse"
 lang: "fr"
-version: "2019-07-20"
-source: "https://www.lexfind.ch/tolv/201646/fr"
+version: "2022-04-30"
+source: "https://www.lexfind.ch/tolv/218740/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32055"
 format: "pdf"
 ---
 
 rsGE J 6 01: Loi sur l’enfance et la jeunesse (LEJ)
 
-Texte en vigueur
-Dernières modifications au 20 juillet 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 30 avril 2022
 
 Loi sur l’enfance et la jeunesse
 (LEJ)
@@ -65,10 +66,10 @@ vu la loi relative aux centres de loisirs et de rencontres et à la Fondation ge
 socioculturelle, du 15 mai 1998;
 vu la loi sur la santé, du 7 avril 2006, notamment ses articles 6, 16 à 18, 21 à 23, 25 à 27 et 29;
 vu la loi sur les établissements publics médicaux, du 19 septembre 1980;
-vu la loi sur les structures d’accueil de la petite enfance et sur l’accueil familial de jour, du 14 novembre 2003,
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 6 01: Loi sur l’enfance et la jeunesse (LEJ)
+vu la loi sur les structures d’accueil de la petite enfance et sur l’accueil familial de jour, du 14 novembre 2003,
 décrète ce qui suit :
 
 Chapitre I
@@ -134,9 +135,10 @@ Art. 7
 Communes
 L’action du canton est complémentaire à celle des communes, notamment en matière de participation et de
 soutien aux activités des enfants et des jeunes, prévus aux articles 10 et 11 de la présente loi.
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE J 6 01: Loi sur l’enfance et la jeunesse (LEJ)
+
 Art. 8
 Commission de l’enfance, de la jeunesse et du soutien à la parentalité
 1 Une commission consultative de l’enfance, de la jeunesse et du soutien à la parentalité (ci-après : la
@@ -201,14 +203,12 @@ l’animation socioculturelle, du 15 mai 1998.
 2 Le département(1) déploie une action socio-éducative au sein d’établissements scolaires publics et dans les
 réseaux socio-éducatifs, visant à renforcer l’intégration sociale des enfants en vue de soutenir leur participation
 et leur autonomie d’apprentissage, conformément à la loi sur l’instruction publique, du 17 septembre 2015.
-Art. 15
-
-Soutien à la parentalité
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE J 6 01: Loi sur l’enfance et la jeunesse (LEJ)
+Art. 15
+Soutien à la parentalité
 1 Le département soutient la parentalité par des actions visant notamment à favoriser la construction d’une
-
 relation harmonieuse au sein de la famille, à promouvoir l’intégration sociale des membres de la famille et à
 prévenir les situations de négligences parentales, de comportements à risque et de carences éducatives.
 2 Il déploie des prestations et collabore avec des organismes délivrant des prestations socio-éducatives de
@@ -269,14 +269,12 @@ psychologiques, des troubles du langage et de la communication et de certaines a
 sensorielles ou motrices, le département peut proposer pour les enfants domiciliés ou résidant dans le canton
 ou scolarisés dans un établissement public un suivi de santé individuel et leur dispense des traitements.
 3 Il assure les traitements spécifiques ordonnés par le Tribunal des mineurs.
-Art. 21
-
-Gestion des situations de crise
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE J 6 01: Loi sur l’enfance et la jeunesse (LEJ)
+Art. 21
+Gestion des situations de crise
 1 Le département intervient à la demande des établissements scolaires publics lors d’événements exceptionnels
-
 exposant des enfants et des jeunes dans leur intégrité physique ou psychique.
 2 Dans ce cadre, il offre des prises en charge psychologiques appropriées aux enfants des établissements
 scolaires publics exposés à des événements potentiellement traumatisants.
@@ -338,17 +336,15 @@ Placement
 2 Le placement doit être décidé en dernier ressort, soit lorsqu’aucune mesure moins incisive n’est envisageable.
 3 Le placement est exécuté dans l’un des cas suivants :
 a) en accord avec les parents;
-b) sur décision de justice;
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE J 6 01: Loi sur l’enfance et la jeunesse (LEJ)
+b) sur décision de justice;
 c) sur décision du département prise en cas de péril au sens de l’article 27.
-département assure le suivi du placement des enfants en vue de vérifier si la mesure est toujours
+4 Le département assure le suivi du placement des enfants en vue de vérifier si la mesure est toujours
 nécessaire et prend les mesures en vue de sa levée si tel n’est plus le cas. Sont réservés les articles 17 et 19
 de la loi fédérale régissant la condition pénale des mineurs, du 20 juin 2003, et l’article 42 de la loi fédérale sur
 la procédure pénale applicable aux mineurs, du 20 mars 2009.
-4 Le
-
 Art. 29
 Protection internationale de l’enfant
 En matière d’enlèvement d’enfant et de protection de l’enfant, le département est compétent au sens des articles
@@ -375,9 +371,9 @@ Autorisation et surveillance
 
 Art. 32
 Accueil et placement d’enfants hors du milieu familial
-En vertu de l’article 316, alinéa 1, du code civil suisse, de l’ordonnance fédérale sur le placement d’enfants, du
-19 octobre 1977, et de l’ordonnance sur les prestations de la Confédération dans le domaine de l’exécution des
-peines et des mesures, du 21 novembre 2007, le département est l’autorité compétente :
+1 En vertu de l’article 316, alinéa 1, du code civil suisse, de l’ordonnance fédérale sur le placement d’enfants,
+du 19 octobre 1977, et de l’ordonnance sur les prestations de la Confédération dans le domaine de l’exécution
+des peines et des mesures, du 21 novembre 2007, le département est l’autorité compétente :
 a) pour autoriser et surveiller le placement d’enfants chez des parents nourriciers, dans une institution et à la
 journée;
 b) pour les prestations fournies dans le cadre du placement chez des parents nourriciers;
@@ -387,6 +383,8 @@ réunir, les héberger, leur donner un enseignement, organiser ou diriger leurs 
 s’étend également aux personnes et institutions dispensées d’autorisation ou de surveillance;
 d) pour désigner l’office de liaison au sens de l’article 26 de l’ordonnance sur les prestations de la
 Confédération dans le domaine de l’exécution des peines et des mesures, du 21 novembre 2007.
+2 Les hospitalisations sociales d’enfants ne doivent être permises qu’en dernier recours et si aucune alternative
+n’a pu être trouvée.(3)
 Art. 33
 Adoption
 1 En matière d’adoption, le département est l’autorité compétente au sens de l’article 316, alinéa 1bis, du code
@@ -408,14 +406,13 @@ Art. 35
 Accueil extra-familial pour enfant
 Le département est l’autorité compétente pour préaviser la demande d’aide financière au sens de la loi fédérale
 sur les aides financières à l’accueil extra-familial pour enfants, du 4 octobre 2002.
-Art. 36
-
-Financement parental
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE J 6 01: Loi sur l’enfance et la jeunesse (LEJ)
-1 En vertu de leur obligation d’entretien, les parents participent au financement des prestations prévues par la
 
+Art. 36
+Financement parental
+1 En vertu de leur obligation d’entretien, les parents participent au financement des prestations prévues par la
 présente loi.
 2 Le type de prestations pour lesquelles une participation financière peut être demandée ainsi que le montant
 des contributions y relatives sont fixés par voie réglementaire.
@@ -475,15 +472,16 @@ L’intérêt à la protection d’un enfant ou d’un jeune constitue un intér
 données personnelles à des personnes de droit privé au sens de l’article 39, alinéa 9, lettre b, de la loi sur
 l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.
 Art. 45
+
 Concours des autorités
-1 Les autorités compétentes désignées par le règlement d’application de la présente loi peuvent, dans le cadre
-de l’exécution de leurs tâches et lorsque les intérêts d’un enfant sont menacés, avoir recours aux forces de
-police.
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE J 6 01: Loi sur l’enfance et la jeunesse (LEJ)
-2 Les autorités scolaires et les organismes publics et privés s’occupant d’enfants sont tenus de prêter leur
+1 Les autorités compétentes désignées par le règlement d’application de la présente loi peuvent, dans le cadre
 
+de l’exécution de leurs tâches et lorsque les intérêts d’un enfant sont menacés, avoir recours aux forces de
+police.
+2 Les autorités scolaires et les organismes publics et privés s’occupant d’enfants sont tenus de prêter leur
 concours aux autorités désignées par le règlement d’application de la présente loi.
 Art. 46
 Secret professionnel
@@ -520,9 +518,10 @@ Intitulé
 J 6 01
 L sur l’enfance et la jeunesse
 Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (14/1,
-14/2)
+1. n.t. : rectification selon 7C/1, B 2 05
+(14/1, 14/2)
 2. n. : 10/3, 10/4, 10/5, 10/6
+3. n. : 32/2
 
 Date
 d'adoption
@@ -539,7 +538,9 @@ vigueur
 18.02.2019
 
 15.05.2019
+25.02.2022
 
 20.07.2019
+30.04.2022
 
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
