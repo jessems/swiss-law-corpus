@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.3"
 title: "Direktionsverordnung über die Berechtigungen der Sicherheitsdirektion für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214415/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215645/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33854"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Berechtigungen der Sicherheitsdirektion für die zentralen
 Personendatensammlungen (PDS DV SID)
-vom 07.02.2022 (Stand 01.03.2022)
+vom 07.02.2022 (Stand 01.05.2022)
 
 Die Sicherheitsdirektion des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1), Artikel
@@ -91,18 +91,23 @@ Der Sicherheitsdirektor: Müller
 Änderungstabelle - nach Beschluss
 Beschluss
 07.02.2022
+25.04.2022
 
 Inkrafttreten
 01.03.2022
+01.05.2022
 
 Element
 Erlass
+Anhang 1
 
 Änderung
 Erstfassung
+Inhalt geändert
 
 BAG-Fundstelle
 22-006
+22-039
 
 152.053.3
 
@@ -111,364 +116,194 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Anhang 1
 
 Beschluss
 07.02.2022
+25.04.2022
 
 Inkrafttreten
 01.03.2022
+01.05.2022
 
 Änderung
 Erstfassung
+Inhalt geändert
 
 BAG-Fundstelle
 22-006
-
-1
-Anhang 1 zu Artikel 2 Absatz 2 Buchstabe a
-
-152.053.3-A1
-
-(Stand 01.03.2022)
-
-Historisierung
-
-Datenraum
-
-Alter
-
-Geschlecht
-
-Staatsangehörigkeit
-
-Personenstatus (aktiv, weggezogen, verstorben)
-
-Meldeverhältnis (Niederlassung, Aufenthalt,
-anderer Wohnsitz)
-
-Art. 14 KDSG2, gesperrte Personen einsehen
-
-X
-
-X
-
-X
-
-Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-X
-
-Basisprofil
-
-Konfession
-
-Standardprofil 12: Ausweis- und Schriftensperre
-
-X
-
-Mutationsrecht
-
-Standardprofil 11: Haushalt
-
-X
-
-Standardprofil 10: Konfession
-
-Standardprofil 9: Eltern-/Kindbeziehungen
-
-X
-
-Standardprofil 7: ES-Massnahmen
-
-X
-
-Standardprofil 6: ZEMIS-Nummer
-
-X
-
-Standardprofil 5: Ausländerrecht
-
-X
-
-Standardprofil 4: Bevölkerungsbewegung
-
-X
-
-Standardprofil 3: Zivilstandsangaben
-
-X
-
-Standardprofil 2: Heimatort/Staatsangehörigkeit
-
-X
+22-039
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
 GERES V1
 
-Standardprofil 1: AHV - Nummer
-
-Standardprofil 8: KS-Massnahmen
-
-Berechtigungsregeln der SID für die GERES-Plattform
-
-1 Kantonspolizei (KAPO)
-1.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Abteilungsleitung und deren Stellvertretung
-1.1.1 Alle Mitarbeiterinnen und Mitarbeiter mit Polizeistatus
-Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss PolG und StPO.
-1.1.2 Zivile Mitarbeiterinnen und Mitarbeiter ohne Polizeistatus
-Zweck: Auch Zivilangestellte brauchen im Rahmen ihres Aufgabengebiets GERES-Zugang.
+1.1.1 Alle Mitarbeiterinnen und Mitarbeiter mit Polizeistatus sowie die Mitarbeiterinnen und Mitarbeiter ohne
+Polizeistatus in den Regionalpolizeien, in der Kriminalabteilung, im Fachbereich Waffen, Sprengstoff und Gewerbe sowie im psychologischen Dienst.
 
 1
+
 2
 
 BSG 152.051
 BSG 152.04
-
-152.053.3-A1
-
-Historisierung
-
-Datenraum
-
-Alter
-
-Geschlecht
-
-Staatsangehörigkeit
-
-Personenstatus (aktiv, weggezogen, verstorben)
-
-Meldeverhältnis (Niederlassung, Aufenthalt,
-anderer Wohnsitz)
-
-Art. 14 KDSG, gesperrte Personen einsehen
-
+X
+X
+X
+X
+X
+X
 X
 
-X
+1.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Abteilungsleitung und deren Stellvertretung
 
 X
-
 X
-
-Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
 X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-X
-
-Basisprofil
-
-Konfession
 
 Standardprofil 12: Ausweis- und Schriftensperre
 
 X
+X
+
+Historisierung
+Datenraum
+
+Alter
+Geschlecht
+Konfession
+Staatsangehörigkeit
+
+Personenstatus (aktiv, weggezogen, verstorben)
+Meldeverhältnis (Niederlassung, Aufenthalt,
+anderer Wohnsitz)
+Art. 14 KDSG2, gesperrte Personen einsehen
 
 Mutationsrecht
 
 Standardprofil 11: Haushalt
 
-X
-
 Standardprofil 10: Konfession
 
 Standardprofil 9: Eltern-/Kindbeziehungen
 
-X
-
-Standardprofil 7: ES-Massnahmen
-
-X
-
-Standardprofil 6: ZEMIS-Nummer
-
-X
-
-Standardprofil 5: Ausländerrecht
-
-X
-
-Standardprofil 4: Bevölkerungsbewegung
-
-X
-
-Standardprofil 3: Zivilstandsangaben
-
-X
-
-GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
-GERES V
-
-Standardprofil 1: AHV - Nummer
+1 Kantonspolizei (KAPO)
 
 Standardprofil 8: KS-Massnahmen
 
-Standardprofil 2: Heimatort / Staatsangehörigkeit
+Standardprofil 7: ES-Massnahmen
+
+Standardprofil 6: ZEMIS-Nummer
+
+Standardprofil 5: Ausländerrecht
+
+Standardprofil 4: Bevölkerungsbewegung
+
+Standardprofil 3: Zivilstandsangaben
+
+Standardprofil 2: Heimatort/Staatsangehörigkeit
+
+Standardprofil 1: AHV - Nummer
+
+Basisprofil
+
+1
+Anhang 1 zu Artikel 2 Absatz 2 Buchstabe a
+152.053.3-A1
+
+(Stand 01.05.2022)
+
+Berechtigungsregeln der SID für die GERES-Plattform
+
+Max
+Kt.
+Alle
+Alle
+Alle
+Alle
+Alle
+Alle
+X
 
 2
 
+152.053.3-A1
+Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss PolG1 und StPO2.
+1.1.2 Zivile Mitarbeiterinnen und Mitarbeiter ohne Polizeistatus, die nicht unter Ziffer 1.1.1 fallen.
+Zweck: Auch Zivilangestellte brauchen im Rahmen ihres Aufgabengebiets GERES-Zugang.
+
+X
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Aktiv
+
+Alle
+
+X
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+X
+
 1.2 Systeme Antragsrecht: Abteilungsleiterinnen und Abteilungsleiter sowie deren Stellvertretung
-1.2.1 Rialto
-- KAPO bzw. Swisscom
-- Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss PolG1 und StPO2
-1.2.2 MACS
+1.2.1 MACS
 - Entwicklung, Wartung, Betrieb und Support: Dycom
 AG
-- Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss PolG und StPO
-1.3 Beauftragte Antragsrecht: Dycom AG
-1.3.1 Dycom AG
-- Auftrag: Integration und Testing MACS:
-- MACS
-- Berechtigte: Eine Person mit Administrationsrechten für Implementation und Testing
+- Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss PolG und StPO.
 
 1
 2
 
 BSG 551.1
 SR 312.0
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
 
 Art. 14 KDSG, gesperrte Personen einsehen
 
@@ -525,17 +360,14 @@ Standardprofil 1: AHV - Nummer
 3
 
 2 Amt für Justizvollzug (AJV)
-2.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Geschäftsbereichsleiterinnen und Geschäftsbereichsleiter in den Vollzugseinrichtungen und Fachbereichsleiterinnen und Fachbereichsleiter im
+2.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Geschäftsbereichsleiterinnen und Geschäftsbereichsleiter in den Vollzugseinrichtungen sowie Fachbereichsleiterinnen und Fachbereichsleiter im
 Stab des AJV und deren Stellvertretung
 A. Bewährungs- und Vollzugsdienste (BVD)
 2.1.1 Leitung und Sachbearbeiter/in Vollzugskostenkontrolle (VKK)
 Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG1 und JVV2. Überprüfen, ob es sich um aktive
-Bernerinnen und Berner (Sozialdienst) oder um Kriminaltouristen etc. handelt
+Bernerinnen und Berner (Sozialdienst) oder um Kriminaltouristen etc. handelt, damit die Zuständigkeit bezüglich Kostenübernahme bzw. allfällige subsidiäre Kostenträger geklärt werden können / Zuweisung an Lastenausgleich.
 2.1.2 Leitung und Fallverantwortliche/r (FV) der Regionalstellen
-Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Adressen abklären, Nachtragen
-fehlender Angaben im GERES
-2.1.3 Leitung und Sachbearbeiter/in Geschäftskontrolle
-(GK)
+Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Adressen abklären, um Ausschreibungen zur Verhaftung zu vermeiden. Beistandschaft
 
 1
 2
@@ -561,30 +393,6 @@ X
 
 X
 
-Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-X
-
-X
-
-X
-
-X
-
-X
-
 X
 
 X
@@ -605,29 +413,15 @@ Alle
 
 Alle
 
+Aktiv
+
 Alle
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
 
 Max
 
 Kt.
+
+Alle
 
 Alle
 
@@ -642,30 +436,25 @@ Alle
 4
 
 152.053.3-A1
-Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Adressen abklären bei Urteilen oder bei Busseninkasso (BUI)-Fällen
-2.1.4 FV Electronic Monitoring (EM)
-Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Aktuelle Adresse, Auskunft Sozialdienste
-2.1.5 Leitung und FV BVD 1-3
+klären, um korrekte Adressaten bei Verfügungen zu ermitteln. Kindes- und Erwachsenenschutzmassnahmen,
+ausländerrechtlichen Status, Haushalt und Beziehungen klären, um über die Gewährung von besonderen
+Vollzugsformen entscheiden zu können. Nachtragen
+fehlender Angaben im Gina aufgrund der Daten im GERES.
+2.1.3 Leitung und Sachbearbeiter/in Geschäftskontrolle
+(GK)
+Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Adressen abklären bei Urteilen (inklusive Ersatzfreiheitsstrafen) zwecks Triage. Bei unbekanntem Aufenthalt schreibt die GK Klienten zur Verhaftung aus. Die RIPOL-Ausschreibung der Kantonspolizei verlangt u.a. Angaben zu Zivilstand, Heimatort/Staatsangehörigkeit und Elternnamen (zwecks eindeutiger Identifikation).
+2.1.4 Leitung und FV BVD 1-3
 Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Offizielles Melderegister mit aktueller Adresse, um Aufgebote/Verfügungen zuzustellen
-und bei Überstellungsgesuchen
-2.1.6 FV Bewährungshilfe (BwH) BVD 1-3
-Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Aktuelle Adresse, Auskunft Sozialdienste
-2.1.7 Lernende/r BVD 1-3
-Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Aktuelle Adresse, Auskunft Sozialdienste
+und bei Überstellungsgesuchen. Es werden Ausschreibungen im RIPOL veranlasst (Ziff. 2.1.3.) Die übrigen
+Informationen werden benötigt zwecks Definition von
+flankierenden Massnahmen im Rahmen von Vollzugsöffnungen und bedingter Entlassungen (bspw. bei bestehenden Kindesschutzmassnahmen erhöhter Kontrollbedarf oder keine Rückkehr in Familienwohnung).
+2.1.5 FV Bewährungshilfe (BwH) BVD 1-3
+Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Aktuelle Adresse abklären, Auskunft Sozialdienste einholen
+2.1.6 Lernende/r BVD 1-3
+Zweck: Zur Erfüllung der gesetzlichen Aufgaben gemäss JVG und JVV. Aktuelle Adresse abklären, Auskunft Sozialdienste einholen. Lernende werden während ihrer Ausbildungszeit in der VKK (Ziff. 2.1.1.) eingesetzt und benötigen die entsprechenden Zugriffsrechte
 B. Justizvollzugsanstalten (JVA)
+
 2.1.8 JVA St. Johannsen: Bereichsleiter/in Ressourcen
-Zweck: Kontrolle der aktuellen Datensätze im GinaWeb. Eingabe und/oder Anpassung der aktuellen Datensätze (AHV-Nummer aus GERES) im Gina-Web.
-Wohnsitzklärung (schweizerische und ausländische
-Staatsangehörige) zur Prüfung der Kostenübernahme
-als subsidiäre Kostenträger für persönliche Auslagen
-gemäss Justizvollzugsgesetzgebung.
-2.1.9 JVA Thorberg: Stv. Direktor/in und Leiter/in Assessment-Center / Vollzugsleiter/in
-Zweck: Kontrolle der aktuellen Datensätze im GinaWeb. Eingabe und/oder Anpassung der aktuellen Datensätze (AHV-Nummer aus GERES) im Gina-Web.
-Wohnsitzklärung (schweizerische und ausländische
-Staatsangehörige) zur Prüfung der Kostenübernahme
-als subsidiäre Kostenträger für persönliche Auslagen
-gemäss Justizvollzugsgesetzgebung.
-2.1.10 JVA Thorberg: Psychologin/Psychologe Assessment-Center
 
 X
 
@@ -685,19 +474,15 @@ X
 
 X
 
-Max
+X
 
-Kt.
+X
 
-Alle
+X
 
-Alle
+X
 
-Alle
-
-Alle
-
-Alle
+X
 
 X
 
@@ -731,23 +516,7 @@ Alle
 
 Alle
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
+Alle
 
 Max
 
@@ -761,25 +530,9 @@ Alle
 
 Alle
 
+Aktiv
+
 Alle
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
 
 Max
 
@@ -793,19 +546,9 @@ Alle
 
 Alle
 
+Aktiv
+
 Alle
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
 
 Max
 
@@ -819,49 +562,15 @@ Alle
 
 Alle
 
+Aktiv
+
 Alle
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
 
 Max
 
 Kt.
 
 Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Max
-
-Kt.
 
 Alle
 
@@ -876,43 +585,36 @@ Alle
 5
 
 152.053.3-A1
-Zweck: Kontrolle der aktuellen Datensätze im GinaWeb. Eingabe und/-oder Anpassung der aktuellen Datensätze (AHV-Nummer aus GERES) im Gina-Web.
-Wohnsitzklärung (schweizerische und ausländische
-Staatsangehörige) zur Prüfung der Kostenübernahme
-als subsidiäre Kostenträger für persönliche Auslagen
-gemäss Justizvollzugsgesetzgebung.
+Zweck: Kontrolle der aktuellen Datensätze im Gina. Eingabe und/oder Anpassung der aktuellen Datensätze
+(AHV-Nummer aus GERES) im Gina. Wohnsitzklärung
+(schweizerische und ausländische Staatsangehörige)
+zur Prüfung der Kostenübernahme als subsidiäre Kostenträger für persönliche Auslagen gemäss Justizvollzugsgesetzgebung.
+2.1.9 JVA Thorberg: Stv. Direktor/in und Leiter/in Assessment-Center / Vollzugsleiter/in
+Zweck: Kontrolle der aktuellen Datensätze im Gina. Eingabe und/oder Anpassung der aktuellen Datensätze
+(AHV-Nummer aus GERES) im Gina. Wohnsitzklärung
+(schweizerische und ausländische Staatsangehörige)
+zur Prüfung der Kostenübernahme als subsidiäre Kostenträger für persönliche Auslagen gemäss Justizvollzugsgesetzgebung.
+2.1.10 JVA Thorberg: Psychologin/Psychologe Assessment-Center
+Zweck: Kontrolle der aktuellen Datensätze im Gina. Eingabe und/-oder Anpassung der aktuellen Datensätze
+(AHV-Nummer aus GERES) im Gina. Wohnsitzklärung
+(schweizerische und ausländische Staatsangehörige)
+zur Prüfung der Kostenübernahme als subsidiäre Kostenträger für persönliche Auslagen gemäss Justizvollzugsgesetzgebung.
 2.1.11 JVA Witzwil: Sachbearbeiter/in Zentrale Dienste
-Zweck: Kontrolle der aktuellen Datensätze im GinaWeb.
+Zweck: Kontrolle der aktuellen Datensätze im Gina.
 Wohnsitzklärung (schweizerische und ausländische
 Staatsangehörige) zur Prüfung der Kostenübernahme
 als subsidiäre Kostenträger für persönliche Auslagen
 gemäss Justizvollzugsgesetzgebung.
 Eingabe und/oder Anpassung der aktuellen Datensätze
-(AHV-Nummer aus GERES) im Gina-Web.
+(AHV-Nummer aus GERES) im Gina.
 2.1.12 JVA Witzwil: Leiter/in Eintrittswohngruppe, Vollzugsverantwortliche/r
-Zweck: Kontrolle der aktuellen Datensätze im GinaWeb.
+Zweck: Kontrolle der aktuellen Datensätze im Gina.
 Wohnsitzklärung (schweizerische und ausländische
 Staatsangehörige) zur Prüfung der Kostenübernahme
 als subsidiäre Kostenträger für persönliche Auslagen
 gemäss Justizvollzugsgesetzgebung.
 Eingabe und/oder Anpassung der aktuellen Datensätze
-(AHV-Nummer aus GERES) im Gina-Web.
-2.1.13 JVA Witzwil: Vollzugsverantwortliche/r Eintrittsabteilung (mit grossem Abklärungsbedarf)
-Zweck: Kontrolle der aktuellen Datensätze im GinaWeb.
-Wohnsitzklärung (schweizerische und ausländische
-Staatsangehörige) zur Prüfung der Kostenübernahme
-als subsidiäre Kostenträger für persönliche Auslagen
-gemäss Justizvollzugsgesetzgebung.
-Eingabe und/oder Anpassung der aktuellen Datensätze
-(AHV-Nummer aus GERES) im Gina-Web.
-2.1.14 JVA Witzwil: Teamleiter/in Spezialvollzug
-Zweck: Kontrolle der aktuellen Datensätze im GinaWeb.
-Wohnsitzklärung (schweizerische und ausländische
-Staatsangehörige) zur Prüfung der Kostenübernahme
-als subsidiäre Kostenträger für persönliche Auslagen
-gemäss Justizvollzugsgesetzgebung.
-Eingabe und/oder Anpassung der aktuellen Datensätze
-(AHV-Nummer aus GERES) im Gina-Web.
+(AHV-Nummer aus GERES) im Gina.
 
 X
 
@@ -931,30 +633,6 @@ Max
 Kt.
 
 Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Max
-
-Kt.
 
 Alle
 
@@ -988,6 +666,12 @@ Alle
 
 Alle
 
+Alle
+
+Alle
+
+Alle
+
 X
 
 X
@@ -1003,6 +687,40 @@ X
 Max
 
 Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
 
 Alle
 
@@ -1013,20 +731,174 @@ Alle
 6
 
 152.053.3-A1
+2.1.13 JVA Witzwil: Vollzugsverantwortliche/r Eintrittsabteilung (mit grossem Abklärungsbedarf)
+Zweck: Kontrolle der aktuellen Datensätze im Gina.
+Wohnsitzklärung (schweizerische und ausländische
+Staatsangehörige) zur Prüfung der Kostenübernahme
+als subsidiäre Kostenträger für persönliche Auslagen
+gemäss Justizvollzugsgesetzgebung.
+Eingabe und/oder Anpassung der aktuellen Datensätze
+(AHV-Nummer aus GERES) im Gina.
+2.1.14 JVA Witzwil: Teamleiter/in Spezialvollzug
+Zweck: Kontrolle der aktuellen Datensätze im Gina.
+Wohnsitzklärung (schweizerische und ausländische
+Staatsangehörige) zur Prüfung der Kostenübernahme
+als subsidiäre Kostenträger für persönliche Auslagen
+gemäss Justizvollzugsgesetzgebung.
+Eingabe und/oder Anpassung der aktuellen Datensätze
+(AHV-Nummer aus GERES) im Gina.
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+X
+
+X
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Aktiv
+
+Alle
+
+X
+
+X
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Aktiv
+
+Alle
+
+X
+
+X
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Aktiv
+
+Alle
+
+X
+
+X
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
 C. Geschäftsfeld Haft: Regionalgefängnisse (RG)
 2.1.15 RG Burgdorf: Bereichsleitung und Stellvertretung
 Sicherheit, Loge
-Zweck: Kontrolle der aktuellen Datensätze im GinaWeb. Bei Unklarheiten ist die Kontrolle über die aktuelle
-Wohnsitzsituation im GERES zu klären.
+Zweck: Kontrolle der aktuellen Datensätze im Gina. Bei
+Unklarheiten ist die Kontrolle über die aktuelle Wohnsitzsituation im GERES zu klären.
 2.1.16 RG Burgdorf: Sachbearbeiter/in Effektenbewirtschaftung
 Zweck: Eingabe und/-oder Anpassung der aktuellen
-Datensätze (AHV-Nummer aus GERES ) im Gina-Web
-im Zusammenhang mit der Krankenkasse.
+Datensätze (AHV-Nummer aus GERES ) im Gina im
+Zusammenhang mit der Krankenkasse.
 2.1.17 RG Thun: Leiter/in Buchhaltung, Administration
 und Führungsunterstützung
-Zweck: Kontrolle der aktuellen Datensätze im GinaWeb. Bei Unklarheiten ist die Kontrolle über die aktuelle
-Wohnsitzsituation im GERES zu klären. Eingabe und/oder Anpassung der aktuellen Datensätze (AHV-Nummer aus GERES) im Gina-Web im Zusammenhang mit
-der Krankenkasse.
+Zweck: Kontrolle der aktuellen Datensätze im Gina. Bei
+Unklarheiten ist die Kontrolle über die aktuelle Wohnsitzsituation im GERES zu klären. Eingabe und/oder
+Anpassung der aktuellen Datensätze (AHV-Nummer
+aus GERES) im Gina im Zusammenhang mit der Krankenkasse.
 D. Fachbereich (FB) Finanzen im Stab des AJV
 2.1.18 Sachbearbeiter/in Vollzugskostenkontrolle AJV
 Zweck: Wohnsitzklärung (schweizerische und ausländische Staatsangehörige) zur Prüfung der Kostenübernahme als subsidiäre Kostenträger für persönliche Auslagen gemäss Justizvollzugsgesetzgebung.
@@ -1035,81 +907,19 @@ X
 
 X
 
-Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
 X
 
 X
 
-Max
+Historisierung
 
-Kt.
+Datenraum
 
-Alle
+Alter
 
-Alle
+Geschlecht
 
-Alle
-
-Alle
-
-Alle
-
-X
-
-X
-
-Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-X
-
-X
-
-Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-X
-
-X
-
-X
-
-X
+Konfession
 
 Staatsangehörigkeit
 
@@ -1120,7 +930,9 @@ anderer Wohnsitz)
 
 Art. 14 KDSG, gesperrte Personen einsehen
 
-Alle
+Max
+
+Kt.
 
 Alle
 
@@ -1133,36 +945,68 @@ Alle
 Alle
 
 Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Konfession
 
 X
 
-Geschlecht
+X
+
+X
+
+Max
+
+Kt.
 
 Alle
 
-Alter
+Alle
 
 Alle
 
-Datenraum
+Alle
 
 Alle
 
-Historisierung
+Alle
+
+Max
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+5 J.
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
 
 Mutationsrecht
 
+X
+
 Standardprofil 12: Ausweis- und Schriftensperre
+
+X
 
 Standardprofil 11: Haushalt
 
@@ -1194,38 +1038,6 @@ Standardprofil 2: Heimatort / Staatsangehörigkeit
 Standardprofil 1: AHV - Nummer
 
 7
-
-X
-
-X
-
-Max
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-X
-
-X
-
-Max
-
-Kt.
-
-Alle
-
-Max
-
-Kt.
-
-5 J.
-
-Kt.
 
 3 Amt für Bevölkerungsdienste (ABEV)
 3.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Abteilungsleiterinnen und Abteilungsleiter sowie deren Stellvertretung
@@ -1296,12 +1108,30 @@ X
 
 X
 
+X
+
+X
+
+Konfession
+
 Staatsangehörigkeit
 
 Personenstatus (aktiv, weggezogen, verstorben)
 
 Meldeverhältnis (Niederlassung, Aufenthalt,
 anderer Wohnsitz)
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+X
 
 5 J.
 
@@ -1317,23 +1147,72 @@ Alle
 
 Alle
 
-Basisprofil
+Alle
 
-Konfession
+4 Strassenverkehrs- und Schifffahrtsamt (SVSA)
+4.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Service-Owner und Servicemanager/innen ICT-SVSA gestützt auf Antrag der Linienverantwortlichen
+4.1.1 Administrative Verkehrssicherheit (Führerzulassung, ADMAS, Massnahmenvollzug)
+Bereichs- und fachverantwortliche Personen
+Sachbearbeiterinnen und Sachbearbeiter
+Zweck: Sicherstellen der Datenintegrität und Qualitätssicherung:
+Adressabklärungen, Todesfallmutationen, Verifizierung
+Ausländerbewilligungsstatus für die Zulassung von
+Fahrzeugführerinnen und Fahrzeugführern
+4.1.2 Verkehrszulassung (Bewilligungen, Ausweise,
+Verarbeitung)
+Bereichs- und fachverantwortliche Personen
+Sachbearbeiterinnen und Sachbearbeiter (ohne Mitarbeiterinnen und Mitarbeiter Kontrollschildermagazin)
+Zweck: Sicherstellen der Datenintegrität und Qualitätssicherung:
+Adressabklärungen, Todesfallmutationen, Verifizierung
+Ausländerbewilligungsstatus für die Zulassung von
+Fahrzeugen
+4.1.3 Verkehrsprüfzentren (VPZ BE, VPZ BO, VPZ OE,
+VPZ SB)
+Bereichs- und fachverantwortliche Personen
 
 X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Art. 14 KDSG, gesperrte Personen einsehen
 
 Geschlecht
 
-X
+Alle
 
 Alter
 
-X
+Kt.
 
 Datenraum
 
-X
+5 J.
 
 Historisierung
 
@@ -1361,66 +1240,38 @@ Alle
 
 Standardprofil 8: KS-Massnahmen
 
-Kt.
+Alle
 
 Standardprofil 7: ES-Massnahmen
 
-5 J.
+Kt.
 
 Standardprofil 6: ZEMIS-Nummer
 
-X
+5 J.
 
 Standardprofil 5: Ausländerrecht
 
-X
-
 Standardprofil 4: Bevölkerungsbewegung
-
-X
 
 Standardprofil 3: Zivilstandsangaben
 
-X
-
-Standardprofil 1: AHV - Nummer
-
-X
+Basisprofil
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
 GERES V
 
-4 Strassenverkehrs- und Schifffahrtsamt (SVSA)
-4.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Service-Owner und Servicemanager/innen ICT-SVSA gestützt auf Antrag der Linienverantwortlichen
-4.1.1 Administrative Verkehrssicherheit (Führerzulassung, ADMAS, Massnahmenvollzug)
-Bereichs- und fachverantwortliche Personen
-Sachbearbeiterinnen und Sachbearbeiter
-Zweck: Sicherstellen der Datenintegrität und Qualitätssicherung:
-Adressabklärungen, Todesfallmutationen, Verifizierung
-Ausländerbewilligungsstatus für die Zulassung von
-Fahrzeugführerinnen und Fahrzeugführern
-4.1.2 Verkehrszulassung (Bewilligungen, Ausweise,
-Verarbeitung)
-Bereichs- und fachverantwortliche Personen
-Sachbearbeiterinnen und Sachbearbeiter (ohne Mitarbeiterinnen und Mitarbeiter Kontrollschildermagazin)
-Zweck: Sicherstellen der Datenintegrität und Qualitätssicherung:
-Adressabklärungen, Todesfallmutationen, Verifizierung
-Ausländerbewilligungsstatus für die Zulassung von
-Fahrzeugen
-
-Art. 14 KDSG, gesperrte Personen einsehen
+Standardprofil 2: Heimatort / Staatsangehörigkeit
 
 152.053.3-A1
-Standardprofil 2: Heimatort / Staatsangehörigkeit
+
+Standardprofil 1: AHV - Nummer
 
 8
 
 9
 
 152.053.3-A1
-4.1.3 Verkehrsprüfzentren (VPZ BE, VPZ BO, VPZ OE,
-VPZ SB)
-Bereichs- und fachverantwortliche Personen
 Sachbearbeiterinnen und Sachbearbeiter in der Disposition und Fahrzeugzulassung
 Zweck: Sicherstellen der Datenintegrität und Qualitätssicherung:
 Adressabklärungen, Todesfallmutationen, Verifizierung
@@ -1453,6 +1304,8 @@ Rechtsdienst: Sachbearbeiterinnen und Sachbearbeiter
 Organisationsentwicklung & Projekte: Mitarbeiterinnen
 und Mitarbeiter Systementwicklung, Controlling und
 Qualitätskontrolle, IKS
+ICT-SVSA: Service-Owner und Servicemanager/innen
+Zweck: Sicherstellen der Datenintegrität und Qualitätssicherung:
 
 X
 
@@ -1464,19 +1317,7 @@ X
 
 X
 
-5 J.
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
+X
 
 X
 
@@ -1491,6 +1332,8 @@ X
 5 J.
 
 Kt.
+
+Alle
 
 Alle
 
@@ -1514,6 +1357,8 @@ Alle
 
 Alle
 
+Aktiv
+
 Alle
 
 5 J.
@@ -1530,24 +1375,12 @@ Alle
 
 Alle
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
+Alle
 
 10
 
 152.053.3-A1
 
-ICT-SVSA: Service-Owner und Servicemanager/innen
-Zweck: Sicherstellen der Datenintegrität und Qualitätssicherung:
 Adressabklärungen, Todesfallmutationen
 4.1.7 Stab
 Kundendienst Finanzen:
@@ -1556,7 +1389,8 @@ Lernende mit kaufmännischem Profil
 Sachbearbeiterinnen und Sachbearbeiter (Debitorenbewirtschaftung, Fakturierung, Steuerbefreiungen)
 Zweck: Sicherstellen der Datenintegrität und Qualitätssicherung:
 Adressabklärungen, Todesfallmutationen,
-Verifizierung der Wohngemeinschaft gem. Artikel 3 Absatz 2 Buchstabe d BSFG1 und Art. 15a BSFV2
+Verifizierung der Wohngemeinschaft gemäss Artikel 3
+Absatz 2 Buchstabe d BSFG1 und Artikel 15a BSFV2
 
 1
 2
@@ -1588,98 +1422,66 @@ Alle
 
 Alle
 
-Geschlecht
-
-Staatsangehörigkeit
-
-Personenstatus (aktiv, weggezogen, verstorben)
-
-Meldeverhältnis (Niederlassung, Aufenthalt,
-anderer Wohnsitz)
-
 Alle
 
-Alle
+GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
+GERES V
 
-Alle
-
-4.2 Systeme Antragsrecht: Service-Owner und Servicemanager/innen ICT-SVSA
 4.2.1 Strassenverkehrs- und Schifffahrtsanwendung
 (SUSA)
 - Entwicklung, Wartung, Betrieb und Support: Bedag
 Informatik AG
 - Zweck: Datenabgleich zwischen GERES und Strassenverkehrs- und Schifffahrtsanwendung (SUSA)
 via Personenindex (PIX)
-
+X
+X
+X
 X
 
-X
+Konfession
+Staatsangehörigkeit
 
-X
+Personenstatus (aktiv, weggezogen, verstorben)
+Meldeverhältnis (Niederlassung, Aufenthalt,
+anderer Wohnsitz)
 
-X
-
-4.3 Beauftragte Antragsrecht: Service-Owner und Servicemanager/innen ICT-SVSA
-4.3.1 Bedag Informatik AG
-- Auftrag: Entwicklung, Wartung, Betrieb und Support
-SUSA und Schnittstellen zu PIX
-- Berechtigte: Softwareentwicklung, Administratorinnen und Administratoren, Produktionsüberwachung
-
-X
-
-X
-
-X
-
-X
+Kt.
+Alle
+Alle
+Alle
+Alle
+Alle
+Alle
 
 Art. 14 KDSG, gesperrte Personen einsehen
 
-Alter
-
-Alle
-
-Konfession
-
-Datenraum
-
-Alle
+Geschlecht
 
 Historisierung
 
-Kt.
-
 Mutationsrecht
-
-X
 
 Standardprofil 12: Ausweis- und Schriftensperre
 
-Alle
-
 Standardprofil 11: Haushalt
-
-Alle
 
 Standardprofil 10: Konfession
 
-Alle
-
 Standardprofil 9: Eltern-/Kindbeziehungen
-
-Alle
 
 Standardprofil 8: KS-Massnahmen
 
-Alle
-
 Standardprofil 7: ES-Massnahmen
 
-Kt.
+Alter
 
-Standardprofil 6: ZEMIS-Nummer
+4.2 Systeme Antragsrecht: Service-Owner und Servicemanager/innen ICT-SVSA
+
+Datenraum
 
 X
+
+Standardprofil 6: ZEMIS-Nummer
 
 Standardprofil 5: Ausländerrecht
 
@@ -1687,18 +1489,14 @@ Standardprofil 4: Bevölkerungsbewegung
 
 Standardprofil 3: Zivilstandsangaben
 
-Basisprofil
-
-GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
-GERES V
-
 Standardprofil 2: Heimatort / Staatsangehörigkeit
-
-152.053.3-A1
 
 Standardprofil 1: AHV - Nummer
 
+Basisprofil
+
 11
+152.053.3-A1
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
 GERES V
@@ -1729,25 +1527,23 @@ X
 
 Alter
 Geschlecht
-
-5 J.
-Kt.
-Alle
-Alle
+Konfession
+Staatsangehörigkeit
 
 Personenstatus (aktiv, weggezogen, verstorben)
 Meldeverhältnis (Niederlassung, Aufenthalt,
 anderer Wohnsitz)
 
+5 J.
+Kt.
+Alle
+Alle
+Alle
 Alle
 Alle
 Alle
 
 Art. 14 KDSG, gesperrte Personen einsehen
-
-Staatsangehörigkeit
-
-Konfession
 
 Datenraum
 
@@ -1792,73 +1588,33 @@ Basisprofil
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
 GERES V
 
-5.2
-
-5.3.1 OM Computer Support AG
-- Auftrag: Entwicklung, Support Fachapplikation
-- Berechtigte: Service Manager
-
-5.3.2 Bedag Informatik AG
-- Auftrag: Betrieb Applikationsplattform
-- Berechtigte: Rechenzentrum (RZ)
-X
-
-X
-
+6.1 Mitarbeiterinnen und Mitarbeiter des Geschäftsfelds
+Stabsdienste und Raum (S+R)
+Zweck: Sicherstellen des Rechnungslaufs sowie Zustellen von Verfügungen und Entscheiden in der Verwaltungsrechtspflege
 X
 X
-
-X
-
-X
-
-X
-
-X
-
-X
-
+5 J.
 Kt.
-
-Kt.
-
-Kt.
-
+1599
 Alle
-
 Alle
-
 Alle
-
-Systeme Antragsrecht: Stabschef/in, Service Owner (IT-BSM)
-
-5.3 Beauftragte Antragsrecht: Stabschef/in, Service Owner (IT-BSM)
-
+Aktiv,
+weggezogen
 Alle
-
-Alle
-
-Staatsangehörigkeit
-Aktiv
-Niederlassung
-
-Aktiv
-Niederlassung
-
-Aktiv
-Niederlassung
 
 Art. 14 KDSG, gesperrte Personen einsehen
 
 Meldeverhältnis (Niederlassung, Aufenthalt,
 anderer Wohnsitz)
 
-5.2.1 Fachapplikation OM BaZu
-- Zweck: Steuerung Schutzraumbau und Zuweisungsplanung
+6.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Geschäftsfeldverantwortliche sowie deren Stellvertretung
 
 Personenstatus (aktiv, weggezogen, verstorben)
 
-Alle
+6 Generalsekretariat (GS)
+
+Staatsangehörigkeit
 
 Konfession
 
@@ -1908,9 +1664,11 @@ Basisprofil
 Stellungnahmen der Datenschutzaufsichtsstelle:
 Datum Version
 01.03.2022
+01.05.2022
 
 Datum Stellungnahme
 06.02.2022
+07.04.2022
 
 1
 
