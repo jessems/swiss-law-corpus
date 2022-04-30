@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "704.1"
 title: "Kantonales Geoinformationsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/704.1-099.html"
+version: "2022-05-01"
+source: "https://zh.odat.ch/cc/704.1-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23909"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -97,7 +97,7 @@ Die Geodaten gemäss § 3 Abs. 1 sind öffentlich zugänglich und können von je
 
 ###### § 11 Einwilligung, Nutzungsvorschriften
 
-<sup>1</sup> Die zuständige Stelle kann den Zugang zu Geodaten gemäss § 3 Abs. 1 sowie deren Nutzung und Weitergabe von ihrer Einwilligung abhängig machen. Bei der gewerblichen Nutzung der Daten der amtlichen Vermessung übernimmt die kantonale Fachstelle diese Aufgabe.
+<sup>1</sup> Die zuständige Stelle kann den Zugang zu Geodaten gemäss § 3 Abs. 1 sowie deren Nutzung und Weitergabe von ihrer Einwilligung abhängig machen.[^8]
 
 <sup>2</sup> Der Regierungsrat erlässt für Geodaten gemäss § 3 Abs. 1 Vorschriften über
 
@@ -113,7 +113,7 @@ Die Geodaten gemäss § 3 Abs. 1 sind öffentlich zugänglich und können von je
 
 <sup>2</sup> Zur optimalen Vernetzung dieser Geodienste erlässt er Vorschriften über die qualitativen und technischen Anforderungen.
 
-<sup>3</sup> Er kann vorschreiben, dass bestimmte Geobasisdaten allein oder in Verbindung mit anderen Daten, zu denen direkter elektronischer Zugriff besteht, im Abrufverfahren oder auf andere Weise in elektronischer Form zugänglich gemacht werden.
+<sup>3</sup> Er kann vorschreiben, dass bestimmte Geobasisdaten und andere Geodaten allein oder in Verbindung mit anderen Daten, zu denen direkter elektronischer Zugriff besteht, im Abrufverfahren oder auf andere Weise in elektronischer Form zugänglich gemacht werden.[^8]
 
 <sup>4</sup> Die zuständige Stelle sorgt für den Aufbau und Betrieb dieser Geodienste.
 
@@ -133,14 +133,7 @@ Die Geodaten gemäss § 3 Abs. 1 sind öffentlich zugänglich und können von je
 
 <sup>1</sup> Für den Zugang zu Geodaten des Kantons und der Gemeinden und deren Nutzung sowie für die Nutzung von Geodiensten können Gebühren erhoben werden.
 
-<sup>2</sup> Die Gebühren setzen sich zusammen:
-
-- a. bei Nutzung zum Eigengebrauch: höchstens aus den Grenzkosten und einem angemessenen Beitrag an die Infrastruktur und die Datenverwaltung,
-- b. bei gewerblicher Nutzung: aus den Grenzkosten und einem der Nutzung angemessenen Beitrag an die Kosten der Infrastruktur und der Datenverwaltung sowie an die Investitions- und Nachführungskosten.
-
-<sup>3</sup> Die Grenzkosten umfassen die festen und variablen Bereitstellungskosten sowie die Transportkosten.
-
-<sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
 
 ## D. Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
 
@@ -148,16 +141,15 @@ Die Geodaten gemäss § 3 Abs. 1 sind öffentlich zugänglich und können von je
 
 <sup>1</sup> Der Regierungsrat regelt die Organisation des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen gemäss Art. 16 GeoIG[^4] (ÖREB-Kataster) und bezeichnet die für den Kataster verantwortlichen Stellen.
 
-<sup>2</sup> Er erlässt Ausführungsbestimmungen insbesondere über
+<sup>2</sup> Er erlässt Ausführungsbestimmungen insbesondere über[^8]
 
 - a. die Aufnahme der Daten in den Kataster, deren Nachführung und das Meldewesen,
 - b. die Darstellung von Zusatzinformationen,
 - c. die Erstellung und Abgabe beglaubigter Auszüge,
-- d. die Ausstellung nachträglicher Beglaubigungen,
-- e. die amtliche Publikation,
-- f. die Kostentragung und die Staatsbeiträge.
+- d. die amtliche Publikation,
+- e. die Kostentragung und die Staatsbeiträge.
 
-<sup>3</sup> Er legt fest, welche Geobasisdaten des kantonalen Rechts im Sinne von Art. 16 Abs. 3 GeoIG[^4] Gegenstand des Katasters sind.
+<sup>3</sup> Er legt fest, welche Geobasisdaten des kantonalen Rechts und des Bundesrechts im Sinne von Art. 16 Abs. 3 GeoIG[^4] Gegenstand des Katasters sind.[^8]
 
 <sup>4</sup> Die zuständige Direktion setzt nach Anhörung der Gemeinden ein Programm für die Einführung des Katasters fest und ordnet die Ausführung an.
 
@@ -171,19 +163,19 @@ Art. 20 GeoIG[^4] gilt sinngemäss für Geobasisdaten des kantonalen und kommuna
 
 # 3. Abschnitt: Amtliche Vermessung
 
-###### § 17 Inhalt
+###### § 17[^8] Inhalt
 
-<sup>1</sup> Der Regierungsrat legt die kantonalen Erweiterungen des bundesrechtlich vorgegebenen Inhalts der amtlichen Vermessung fest. Er erlässt Ausführungsbestimmungen insbesondere für
+<sup>1</sup> Der Regierungsrat legt die kantonalen Erweiterungen des bundesrechtlich vorgegebenen Inhalts der amtlichen Vermessung fest. Er erlässt insbesondere Ausführungsbestimmungen für
 
 - a. die Vermarkung und Vermessung der Grundstücksgrenzen und das Erheben der übrigen Bestandteile der amtlichen Vermessung,
 - b. die Nachführung, das Meldewesen und die Verwaltung,
 - c. den Zugang und die Nutzung,
 - d. die Kostentragung und die Staatsbeiträge,
-- e. den Gebührentarif für die laufende Nachführung und für Zugang und Nutzung,
+- e. den Gebührentarif für die laufende Nachführung,
 - f. den Geschäftsverkehr mit dem Grundbuch,
 - g. die öffentliche Auflage und das Genehmigungsverfahren.
 
-<sup>2</sup> Der Kanton und die Gemeinden können Luftbilder und Orthofotos erstellen. Die Auflösung darf keine Bestimmung von Personen erlauben.
+<sup>2</sup> Der Kanton und die Gemeinden können weitere Abbildungen der Erdoberfläche, insbesondere Luftbilder, Orthofotos und 3D-Modelle, erstellen. Die Auflösung darf keine Bestimmung von Personen erlauben.
 
 ###### § 18 Planung und Umsetzung
 
@@ -195,20 +187,22 @@ Art. 20 GeoIG[^4] gilt sinngemäss für Geobasisdaten des kantonalen und kommuna
 
 # 4. Abschnitt: Leitungskataster
 
-###### § 19
+###### § 19[^8] Kantonaler Leitungskataster
 
-<sup>1</sup> Die Gemeinden legen einen digitalen Leitungskataster an und führen diesen nach. Aus dem Kataster geht die geografische Lage der Leitungen mit ihren ober- und unterirdischen baulichen Anlagen zur Versorgung und Entsorgung hervor.
+<sup>1</sup> Der kantonale Leitungskataster
 
-<sup>2</sup> Die Eigentümerinnen und Eigentümer der Leitungen oder die kommunalen und überkommunalen Werke stellen den Gemeinden die Leitungsdaten in geeigneter Form unentgeltlich zur Verfügung.
+- a. gewährt eine Übersicht über den Raum, der durch ober- und unterirdische Leitungen und Trassen sowie die zugehörigen baulichen Objekte belegt wird,
+- b. trägt zur Koordination für Planungs- und Vollzugsaufgaben bei.
 
-<sup>3</sup> Der Regierungsrat erlässt Ausführungsbestimmungen, insbesondere über den Inhalt des Katasters und die technische Ausgestaltung, den Zugang und die Nutzung sowie die Kostentragung und Gebühren.
+<sup>2</sup> Die zuständige Direktion betreibt eine zentrale Plattform zur Umsetzung des kantonalen Leitungskatasters.
 
-<sup>4</sup> Der Regierungsrat kann für besonders bezeichnete Gebiete und für überkommunal tätige Werke eine abweichende Regelung treffen.
+<sup>3</sup> Der Regierungsrat erlässt Ausführungsbestimmungen, insbesondere über den Inhalt und die technische Ausgestaltung des Katasters sowie den Zugang und die Nutzung.
 
-<sup>5</sup> Die Gemeinden können für den Zugang zu Leitungsdaten eine Gebühr verlangen. Wird der Zugang
+<sup>4</sup> Die Eigentümerinnen und Eigentümer der Leitungen stellen dem Kanton die Leitungskatasterinformationen unentgeltlich zur Verfügung und halten diese auf dem aktuellen Stand.
 
-- a. Behörden gewährt, entspricht die Gebühr den Grenzkosten gemäss § 14 Abs. 3,
-- b. Dritten gewährt, besteht die Gebühr aus den Grenzkosten und einem angemessenen Beitrag an die Kosten der Infrastruktur und der Datenverwaltung.
+###### § 19a[^9] Kommunaler Leitungskataster
+
+Die Gemeinden können einen kommunalen Leitungskataster betreiben.
 
 # 5. Abschnitt: Sachbereichsübergreifende Geoinformationssysteme
 
@@ -218,39 +212,39 @@ Art. 20 GeoIG[^4] gilt sinngemäss für Geobasisdaten des kantonalen und kommuna
 
 <sup>2</sup> Der Regierungsrat, auf kommunaler Stufe die Gemeinde, bezeichnet die dafür verantwortliche Stelle und regelt deren Aufgaben.
 
+<sup>3</sup> Kanton und Gemeinden können für den Zugang zu und die Nutzung von sachübergreifenden Geoinformationssystemen Kosten auferlegen.[^9]
+
 # 6. Abschnitt: Organisation
 
 ## A. Zuständigkeit
 
 ###### § 21 Aufgaben des Kantons
 
-<sup>1</sup> Der Kanton ist insbesondere zuständig für
+<sup>1</sup> Der Kanton ist insbesondere zuständig für[^8]
 
 - a. die Leitung, Verifikation, Überwachung und Genehmigung der amtlichen Vermessung,
 - b. das Erheben, Nachführen und Verwalten der Lage- und Höhenfixpunkte 2,
 - c. die Vermarkung und Vermessung der Staatsstrassen, der von ihm unterhaltenen öffentlichen Gewässer und der Kantonsgrenzen sowie das Verwalten der Hoheitsgrenzen,
-- d. die periodische Nachführung der Vermessungswerke, die auf der Grundlage der Verordnung vom 18. November 1992 über die amtliche Vermessung (VAV)[^9] erhoben oder aktualisiert worden sind,
-- e. das Bereitstellen kantonaler Kartenwerke,
+- d. die periodische Nachführung der Vermessungswerke, die auf der Grundlage der Verordnung vom 18. November 1992 über die amtliche Vermessung (VAV)[^10] erhoben oder aktualisiert worden sind,
+- e. das Bereitstellen kantonaler Geobasisprodukte,
 - f. die Leitung und Organisation des ÖREB-Katasters,
 - g. besondere Anpassungen des Vermessungswerks und des ÖREB-Katasters von grossem kantonalem oder nationalem Interesse,
-- h. die Zugänglichmachung der Daten der amtlichen Vermessung und des ÖREB-Katasters im Internet,
+- h. die Zugänglichmachung der Daten der amtlichen Vermessung, des ÖREB-Katasters und des kantonalen Leitungskatasters im Internet,
 - i. das Erheben, Nachführen, Verwalten und Gewährleisten der Verfügbarkeit der Geobasisdaten des Bundesrechts und des kantonalen Rechts in seiner Zuständigkeit,
 - j. die Koordination im Bereich der Geodaten und der Geodienste im kantonalen Interesse,
-- k. die Führung des kantonalen Geografischen Informationssystems.
+- k. die Führung des kantonalen Geografischen Informationssystems,
+- l. die Leitung und den Betrieb der zentralen Plattform zur Umsetzung des kantonalen Leitungskatasters.
 
 <sup>2</sup> Der Kanton kann einzelne dieser Aufgaben an Gemeinden oder Private übertragen.
 
-###### § 22 Aufgaben der Gemeinden
+###### § 22[^8] Aufgaben der Gemeinden
 
 <sup>1</sup> Die Gemeinden sind zuständig für
 
 - a. die Durchführung der amtlichen Vermessung, soweit das kantonale Recht nichts anderes bestimmt,
-- b. das Erheben, Nachführen, Verwalten und Gewährleisten der Verfügbarkeit der Geobasisdaten des Bundesrechts und des kantonalen Rechts in ihrer Zuständigkeit,
-- c. den digitalen Leitungskataster.
+- b. das Erheben, Nachführen, Verwalten und Gewährleisten der Verfügbarkeit der Geobasisdaten des Bundesrechts und des kantonalen Rechts in ihrer Zuständigkeit.
 
 <sup>2</sup> Die Gemeinden können einzelne dieser Aufgaben an Private übertragen.
-
-<sup>3</sup> Erfüllt eine Gemeinde ihre Aufgaben nicht zeitgerecht oder qualitativ ungenügend, kann die zuständige Direktion die Ersatzvornahme anordnen. Die Gemeinde ist vorgängig zu ermahnen und anzuhören.
 
 ###### § 23 Mitwirkung der Gemeinden
 
@@ -298,7 +292,7 @@ Mit Busse bis zu Fr. 5000 wird bestraft, wer vorsätzlich
 
 ###### § 29 Änderung bisherigen Rechts
 
-Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911[^10] wird wie folgt geändert: . . .[^11]
+Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911[^11] wird wie folgt geändert: . . .[^12]
 
 ###### § 30 Umsetzung
 
@@ -313,7 +307,7 @@ Der Regierungsrat legt einen Zeitplan fest für
 
 <sup>1</sup> Die Gemeinden arbeiten ihr Vermessungswerk bis spätestens ein Jahr nach Inkrafttreten dieses Gesetzes in das Datenmodell DM01/24 um.
 
-<sup>2</sup> Gemeinden, deren Vermessungswerk nicht auf der Grundlage der VAV[^9] erhoben oder aktualisiert worden ist, aktualisieren ihr Vermessungswerk bis spätestens drei Jahre nach Inkrafttreten dieses Gesetzes.
+<sup>2</sup> Gemeinden, deren Vermessungswerk nicht auf der Grundlage der VAV[^10] erhoben oder aktualisiert worden ist, aktualisieren ihr Vermessungswerk bis spätestens drei Jahre nach Inkrafttreten dieses Gesetzes.
 
 <sup>3</sup> Soweit die Erneuerungsarbeiten innerhalb der Fristen nach Abs. 1 und 2 vorgenommen werden, richtet der Kanton Beiträge nach § 27 aus.
 
@@ -326,7 +320,9 @@ Der Regierungsrat legt einen Zeitplan fest für
 [^5]: SR 510.620.
 [^6]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
 [^7]: LS 170.4.
-[^8]: Inkrafttreten: 1. Januar 2014 (OS 68, 429; ABl 2013-10-11).
-[^9]: SR 211.432.2.
-[^10]: LS 230.
-[^11]: Text siehe OS 67, 330.
+[^8]: Fassung gemäss G vom 25. Oktober 2021 (OS 77, 194; ABl 2020-12-18). In Kraft seit 1. Mai 2022.
+[^9]: Eingefügt durch G vom 25. Oktober 2021 (OS 77, 194; ABl 2020-12-18). In Kraft seit 1. Mai 2022.
+[^10]: SR 211.432.2.
+[^11]: LS 230.
+[^12]: Text siehe OS 67, 330.
+[^13]: Inkrafttreten: 1. Januar 2014 (OS 68, 429; ABl 2013-10-11).
