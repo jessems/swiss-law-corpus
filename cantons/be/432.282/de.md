@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.282"
 title: "Verordnung über das besondere Volksschulangebot"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211466/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215429/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33700"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das besondere Volksschulangebot (BVSV)
-vom 10.11.2021 (Stand 01.01.2022)
+vom 10.11.2021 (Stand 01.05.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 21c Absatz 3, 21f Absatz 4, 21g Absatz 3, 21m Absatz
@@ -983,21 +983,53 @@ Vereinbarung an eine Institution eines anderen Kantons erfolgt durch die zustän
 
 Sie setzt eine Zuweisung zum besonderen Volksschulangebot durch das regionale Schulinspektorat gemäss dieser Verordnung voraus.
 
-4 Übergangs- und Schlussbestimmungen
-4.1 Übergangsbestimmungen
-Art. 70
-Gehalt
+3a Pädagogisches Zentrum für Hören und Sprache
+Münchenbuchsee *
+Art. 69a * Zweck
 1
-Die besonderen Volksschulen entlöhnen diejenigen Lehrkräfte, die mit Inkrafttreten dieser Verordnung im Vergleich zu Lehrkräften der Schulen mit Regelklassen zu tief eingestuft sind, ab dem 1. August 2022 entsprechend den Lehrkräften der Schulen mit Regelklassen.
-
+Das Pädagogische Zentrum für Hören und Sprache Münchenbuchsee (HSM)
+ist eine kantonale Institution und bezweckt
+a
+b
 1)
 
+die heilpädagogische Schulung und sozialpädagogische Betreuung
+sprach- und hörbehinderter Kinder,
+die Führung des audiopädagogischen Dienstes.
 BSG 862.71-1
 
 19
 
 432.282
 
+Art. 69b * Schulkommission
+1
+Das Amt für Kindergarten, Volksschule und Beratung setzt eine Schulkommission ein zur Unterstützung und Weiterentwicklung des HSM.
+2
+
+Die Amtsdauer der Mitglieder beträgt vier Jahre.
+
+3
+
+Die Schulkommission
+
+a
+b
+c
+d
+
+unterstützt die regionale Verankerung des HSM,
+verfügt temporäre Schulausschlüsse gemäss der Volksschulgesetzgebung,
+berät die die zuständige Stelle des Amts für Kindergarten, Volksschule
+und Beratung in strategischen Fragen und
+erfüllt die weiteren Aufgaben, die ihr im Organisationsreglement zugewiesen sind.
+
+4 Übergangs- und Schlussbestimmungen
+4.1 Übergangsbestimmungen
+Art. 70
+Gehalt
+1
+Die besonderen Volksschulen entlöhnen diejenigen Lehrkräfte, die mit Inkrafttreten dieser Verordnung im Vergleich zu Lehrkräften der Schulen mit Regelklassen zu tief eingestuft sind, ab dem 1. August 2022 entsprechend den Lehrkräften der Schulen mit Regelklassen.
 2
 
 Für Lehrkräfte, die mit Inkrafttreten dieser Verordnung im Vergleich zu Lehrkräften in Schulen mit Regelklassen zu hoch eingestuft sind,
@@ -1015,6 +1047,10 @@ besonderen Volksschule angestellt.
 2
 
 Sie werden ab dem Schuljahr 2022/2023 durch die Gemeinden angestellt.
+
+432.282
+
+20
 
 Art. 72
 Infrastruktur- und Betriebskostenpauschale
@@ -1044,46 +1080,114 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2022 in Kraft.
 
+T1 Übergangsbestimmungen der Änderung vom 06.04.2022 *
+Art. T1-1 * Schulkommission
+1
+Das Amt für Kindergarten, Volksschule und Beratung setzt die Schulkommission des HSM auf den 1. Januar 2023 ein.
+Art. T1-2 * Anwendbares Recht
+1
+Das Kapitel 3a sowie die Artikel 69a und 69b sind ab dem 1. Januar 2023 anwendbar.
+
 1)
 
 BSG 631.1
-
-432.282
-
-20
-
-Änderungstabelle - nach Beschluss
-Beschluss
-10.11.2021
-
-Inkrafttreten
-01.01.2022
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-21-113
 
 21
 
 432.282
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-
+Änderungstabelle - nach Beschluss
 Beschluss
 10.11.2021
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
 
 Inkrafttreten
 01.01.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+
+Element
+Erlass
+Titel 3a
+Art. 69a
+Art. 69b
+Titel T1
+Art. T1-1
+Art. T1-2
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 21-113
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
+
+432.282
+
+22
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Titel 3a
+Art. 69a
+Art. 69b
+Titel T1
+Art. T1-1
+Art. T1-2
+
+Beschluss
+10.11.2021
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+
+Inkrafttreten
+01.01.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+
+Änderung
+Erstfassung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+21-113
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
