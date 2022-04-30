@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "413.254"
 title: "Ordonnance concernant le programme horaire des enseignants du Centre jurassien d'enseignement et de formation"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214494/fr"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215517/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9245"
 format: "pdf"
 ---
@@ -88,6 +88,16 @@ rattachés à l'unité de formation continue, la durée annuelle globale
 d’enseignement à plein temps est approximativement de mille sept cents
 heures. L'horaire annuel est validé par le chef du Service de la formation
 postobligatoire.5)7)
+Enseignant
+engagé à la
+période
+
+Art. 5a8) Puisqu'il n'effectue pas l'ensemble des tâches associées à
+l'enseignement au sens de l'article 48, alinéa 4, de la loi sur le personnel de
+l'Etat1), l'enseignant engagé à la période qui ne dispose pas de la totalité des
+formations requises par la description de la fonction voit son temps de travail
+réduit de 10 %.
+
 Leçons
 supplémentaires
 
@@ -96,7 +106,7 @@ un horaire complet, attribuer à celui-ci jusqu'à quatre leçons hebdomadaires
 supplémentaires.
 2 L'accord du chef du Service de la formation postobligatoire doit être requis
 
-pour attribuer un nombre de leçons supplémentaires dépassant cette limite.7)
+pour attribuer un nombre de leçons supplémentaires dépassant cette limite. 7)
 3 Les leçons supplémentaires ne sont pas rétribuées mais compensées sur
 
 une période maximale de trois ans.
@@ -107,6 +117,11 @@ a) dès 50 ans
 Art. 75) 1 Dès le début de l'année scolaire qui suit celle au cours de laquelle
 l'enseignant atteint l'âge de 50 ans, l'horaire hebdomadaire complet, au sens
 de l'article 5, alinéas 2 et 3, est réduit d'une période.
+
+2
+
+413.254
+
 2 A l'école des métiers techniques rattachée à la division technique, au sein
 
 des ateliers de formation pratique rattachés à la division artisanale ainsi que
@@ -114,11 +129,6 @@ dans les classes et les ateliers en charge de l'Agenda intégration suisse
 rattachés à l'unité de formation continue, la durée annuelle globale
 d'enseignement à plein temps, au sens de l'article 5, alinéa 4, est réduite de
 43 heures.7)
-
-2
-
-413.254
-
 b) dès 60 ans
 
 Art. 7a6) 1 En lieu et place de l'allégement prévu à l'article 7 et dès le début
@@ -160,15 +170,15 @@ Ordonnance concernant le programme horaire des enseignants de
 la scolarité obligatoire
 Article premier
 …4)
-Article 5, lettre c
-Abrogée
-Article 8, alinéa 2
-Abrogé.
 
 3
 
 413.254
 
+Article 5, lettre c
+Abrogée
+Article 8, alinéa 2
+Abrogé.
 Clause
 abrogatoire
 
@@ -202,6 +212,8 @@ Le chancelier : Jean-Christophe Kübler
 6)
 7)
 
+8)
+
 RSJU 173.11
 RSJU 412.11
 RSJU 410.252.1
@@ -212,5 +224,6 @@ Introduit par le ch. I de l'ordonnance du 30 juin 2015, en vigueur depuis le 1 e
 Nouvelle teneur selon le ch. I de l'ordonnance du 18 janvier 2022 concernant le
 programme horaire des enseignants du Centre jurassien d'enseignement et de formation,
 en vigueur depuis le 1er mars 2022
+Introduit par le ch. I de l'ordonnance du 22 mars 2022, en vigueur depuis le 1 er mai 2022
 
 4
