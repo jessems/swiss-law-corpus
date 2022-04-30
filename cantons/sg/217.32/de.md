@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.32"
 title: "Personalreglement der Universität St.Gallen (HSG)"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/85342/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/238321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17330"
 format: "pdf"
 ---
@@ -14,12 +14,12 @@ Gesetzessammlung des Kantons St.Gallen
 217.32
 
 Personalreglement der Universität St.Gallen (HSG)
-vom 5. Mai 2014 (Stand 1. Januar 2019)
+vom 5. Mai 2014 (Stand 1. Mai 2022)
 
 Der Universitätsrat der Universität St.Gallen
 erlässt
 gestützt auf Art. 1 Abs. 2, Art. 5 Abs. 1 Bst. c und Art. 9 Abs. 1 Bst. b des Universitätsgesetzes1 vom 26. Mai 1988 i.V.m. Art. 48 Abs. 3, Art. 67 Abs. 4 und Art. 68
-Abs. 2 des Universitätsstatuts vom 25. Oktober 2010 2 nach Einsicht in den Bericht
+Abs. 2 des Universitätsstatuts vom 25. Oktober 20102 nach Einsicht in den Bericht
 des Universitätsrats vom 5. Mai 20143als Verordnung
 nachfolgendes Personalreglement:4
 
@@ -395,18 +395,9 @@ Nebenaktivitäten und den Nebenerwerb von Dozierenden an der HSG vom 3. Mai
 201014. Die Rektorin oder der Rektor kontrolliert die Einhaltung der Regelung.
 2
 
-Art. 24
-1
+Art. 24*
 
-Rechte an Erfindungen
-
-Die Rechte an Erfindungen gehören der Universität St.Gallen.
-
-Die Universität richtet für die an sie übergegangenen Rechte an Erfindungen, die
-nicht in Erfüllung von Pflichten aus dem Arbeitsverhältnis entstanden sind, eine
-angemessene Vergütung im Sinne von Art. 70 Abs. 3 des Personalgesetzes vom
-25. Januar 201115 aus.
-2
+…
 
 Art. 25
 
@@ -431,19 +422,6 @@ Während des Prüfungsbetriebs müssen Dozierende und im Prüfungsbetrieb involv
 eine kompetente Stellvertretung sicherstellen.
 2
 
-12
-13
-14
-15
-
-sGS 143.11.
-sGS 217.15.
-In der Gesetzessammlung nicht veröffentlicht.
-sGS 143.1.
-
-7
-
-217.32
 Art. 27
 
 Arbeitsbeginn, Mittagspause, Arbeitsende
@@ -452,15 +430,26 @@ Innerhalb der Dienstzeit können Arbeitsbeginn, Mittagspause und Arbeitsende
 nach Absprache mit der oder dem Vorgesetzten frei gewählt werden.
 1
 
+12
+13
+14
+
+sGS 143.11.
+sGS 217.15.
+In der Gesetzessammlung nicht veröffentlicht.
+
+7
+
+217.32
 Art. 28
 
 Zeitguthaben und Zeitschuld
 
 Die Universität wendet keine Block- und Gleitzeiten gemäss Art. 34 und 40 der
-Personalverordnung vom 13. Dezember 201116 an.
+Personalverordnung vom 13. Dezember 201115 an.
 1
 
-Zeitguthaben oder Zeitschulden ergeben sich aus der Differenz zwischen der täglichen Normalarbeitszeit gemäss Art. 33 der Personalverordnung vom 13. Dezember 201117 oder der im Vertrag definierten täglichen Sollarbeitszeit und der tatsächlich geleisteten Arbeitszeit.
+Zeitguthaben oder Zeitschulden ergeben sich aus der Differenz zwischen der täglichen Normalarbeitszeit gemäss Art. 33 der Personalverordnung vom 13. Dezember 201116 oder der im Vertrag definierten täglichen Sollarbeitszeit und der tatsächlich geleisteten Arbeitszeit.
 2
 
 Der Ausgleich von Zeitguthaben oder Zeitschulden erfolgt nach Absprache zwischen Mitarbeiterin und Mitarbeiter und ihrer oder ihrem Vorgesetzten.
@@ -497,8 +486,13 @@ Vertrauensarbeitszeit
 Wird auf die Zeiterfassung gemäss Art. 29 dieses Erlasses verzichtet, gilt Vertrauensarbeitszeit. In diesem Fall wird die Arbeitszeit nicht erfasst.
 1
 
+Macht die Mitarbeiterin oder der Mitarbeiter eine Differenz zwischen der tatsächlich geleisteten Arbeitszeit und der definierten Sollarbeitszeit geltend, meldet
+sie oder er die Differenz spätestens bis Ende des entsprechenden Monats der oder
+dem Vorgesetzten.
+2
+
+15
 16
-17
 
 8
 
@@ -506,11 +500,6 @@ sGS 143.11.
 sGS 143.11.
 
 217.32
-Macht die Mitarbeiterin oder der Mitarbeiter eine Differenz zwischen der tatsächlich geleisteten Arbeitszeit und der definierten Sollarbeitszeit geltend, meldet
-sie oder er die Differenz spätestens bis Ende des entsprechenden Monats der oder
-dem Vorgesetzten.
-2
-
 Art. 31
 
 Besondere Arbeitszeiten
@@ -527,7 +516,7 @@ Art. 32
 
 Ferien
 
-Für Mitarbeiterinnen und Mitarbeiter mit Vertrauensarbeitszeit können in Ergänzung zum Ferienanspruch nach Art. 61 der Personalverordnung vom 13. Dezember 201118 zusätzliche Ferientage gewährt werden. Der Universitätsrat erlässt
+Für Mitarbeiterinnen und Mitarbeiter mit Vertrauensarbeitszeit können in Ergänzung zum Ferienanspruch nach Art. 61 der Personalverordnung vom 13. Dezember 201117 zusätzliche Ferientage gewährt werden. Der Universitätsrat erlässt
 unter Beachtung von Art. 8 Abs. 2 dieses Erlasses Vorschriften über deren Rahmenbedingungen und Voraussetzungen.
 1
 
@@ -553,7 +542,7 @@ Der Ferienanspruch wird je halber Monat Abwesenheit um einen Vierundzwanzigstel 
 
 Art. 34*
 
-18
+17
 
 …
 
@@ -567,9 +556,9 @@ Art. 34a*
 Referenzfunktionen für das Verwaltungspersonal
 
 Angelehnt an die Referenzfunktionen nach Anhang 1 der Personalverordnung
-vom 13. Dezember 201119 erlässt der Universitätsrat die Referenzfunktionen des
+vom 13. Dezember 201118 erlässt der Universitätsrat die Referenzfunktionen des
 Verwaltungspersonals der Universität mit den zugehörigen Lohnbändern als Anhang zu den Ausführungsbestimmungen zum Personalreglement vom 2. November 2015. Spezifische Stellenprofile können in eigenen Referenzfunktionen erfasst
-werden, die in Anhang 1 der Personalverordnung vom 13. Dezember 2011 20 nicht
+werden, die in Anhang 1 der Personalverordnung vom 13. Dezember 2011 19 nicht
 enthalten sind.
 1
 
@@ -585,7 +574,7 @@ Art. 35a*
 Anfangslohn und Lohnüberprüfung
 
 Der Universitätsrat kann Ausführungsbestimmungen zur Bemessung des Anfangslohns bei Eintritt in die Universität oder bei Übernahme einer anderen Stelle
-an der Universität sowie zur periodischen Überprüfung der Lohneinstufungen erlassen. Er orientiert sich dabei an den entsprechenden Regelungen in der Personalverordnung vom 13. Dezember 201121 und den zugehörigen Weisungen.
+an der Universität sowie zur periodischen Überprüfung der Lohneinstufungen erlassen. Er orientiert sich dabei an den entsprechenden Regelungen in der Personalverordnung vom 13. Dezember 201120 und den zugehörigen Weisungen.
 1
 
 4. Konfliktregelung
@@ -609,9 +598,9 @@ Schlichtungsverfahren und Ombudsstelle
 Für die Universität St.Gallen kommt das universitätseigene Schlichtungsverfahren zur Anwendung.
 1
 
+18
 19
 20
-21
 
 10
 
@@ -621,7 +610,7 @@ sGS 143.11.
 
 217.32
 Verfahren, Rechte und Pflichten der im Schlichtungsverfahren involvierten Stellen, insbesondere der Ombudsstelle der Universität, richten sich nach dem Reglement über die Schlichtungsverfahren an der Universität St.Gallen vom 1. März
-201222.
+201221.
 2
 
 Art. 38
@@ -638,12 +627,12 @@ Meldung von Missständen
 
 Die Mitarbeiterin oder der Mitarbeiter kann Missstände der vorgesetzten Stelle
 oder der nach dem Reglement über die Schlichtungsverfahren an der Universität
-St.Gallen vom 1. März 201223 zuständigen Stelle der Universität melden.
+St.Gallen vom 1. März 201222 zuständigen Stelle der Universität melden.
 1
 
 Die Mitarbeiterin oder der Mitarbeiter verstösst nicht gegen die Treuepflicht,
 wenn sie oder er der durch das Reglement über die Schlichtungsverfahren an der
-Universität St.Gallen vom 1. März 201224 bezeichneten internen Meldestelle in
+Universität St.Gallen vom 1. März 201223 bezeichneten internen Meldestelle in
 Treu und Glauben Missstände meldet.
 2
 
@@ -654,18 +643,18 @@ Art. 40
 
 Vorgehen bei Pflichtverletzung
 
-Das Vorgehen bei Pflichtverletzungen richtet sich nach Art. 71 bis 74 des Personalgesetzes vom 25. Januar 201125. Zuständig für Ermahnung, Beanstandung und
+Das Vorgehen bei Pflichtverletzungen richtet sich nach Art. 71 bis 74 des Personalgesetzes vom 25. Januar 201124. Zuständig für Ermahnung, Beanstandung und
 Einleitung einer Administrativuntersuchung ist:
 a) der Universitätsrat für Mitglieder des Rektorats und die Dozierenden gemäss
-Art. 38 Abs. 1 lit. a Universitätsstatut vom 25. Oktober 201026;
+Art. 38 Abs. 1 lit. a Universitätsstatut vom 25. Oktober 201025;
 b) die Rektorin oder der Rektor für das übrige Personal.
 1
 
+21
 22
 23
 24
 25
-26
 
 In der Gesetzessammlung nicht veröffentlicht; überholt durch Schlichtungsreglement vom
 20. Mai 2019.
@@ -684,9 +673,9 @@ Art. 41
 Personalrechtliche Massnahmen
 
 Die Anordnung von personalrechtlichen Massnahmen richtet sich nach Art. 75
-bis 77 des Personalgesetzes vom 25. Januar 201127. Zuständig für die Anordnung
+bis 77 des Personalgesetzes vom 25. Januar 201126. Zuständig für die Anordnung
 von personalrechtlichen Massnahmen ist:
-a) der Universitätsrat für die Mitglieder des Rektorats und die Dozierenden gemäss Art. 38 Abs. 1 lit. a Universitätsstatut vom 25. Oktober 201028;
+a) der Universitätsrat für die Mitglieder des Rektorats und die Dozierenden gemäss Art. 38 Abs. 1 lit. a Universitätsstatut vom 25. Oktober 201027;
 b) die Rektorin oder der Rektor für das übrige Personal.
 1
 
@@ -735,8 +724,8 @@ Das maximale Lehrdeputat für Lehrbeauftragte beträgt 24 Semesterwochenstunden 
 bewilligen.
 1
 
+26
 27
-28
 
 12
 
@@ -809,7 +798,7 @@ Art. 51
 Berufliche Vorsorge
 
 Die Übertragung der Rechte und Pflichten der beruflichen Vorsorge nach Art. 11
-Abs. 1 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 198229 im Rahmen einer ordentlichen Beschäftigung auf
+Abs. 1 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 198228 im Rahmen einer ordentlichen Beschäftigung auf
 eine Vorsorgeeinrichtung erfolgt bis spätestens acht Jahre nach Vollzugsbeginn
 dieses Erlasses.
 1
@@ -822,11 +811,11 @@ Art. 52
 Zeitguthaben: Übertragung auf das Folgejahr
 
 Die Bereinigung der Zeitguthaben nach Art. 43 der Personalverordnung vom
-13. Dezember 201130 erfolgt innerhalb von 24 Monaten nach Vollzugsbeginn dieses Erlasses.
+13. Dezember 201129 erfolgt innerhalb von 24 Monaten nach Vollzugsbeginn dieses Erlasses.
 1
 
+28
 29
-30
 
 14
 
@@ -839,6 +828,7 @@ sGS 143.11.
 Bestimmung
 Erlass
 Art. 8, Abs. 1, e)
+Art. 24
 Art. 34
 Art. 34a
 Art. 35
@@ -848,16 +838,19 @@ Art. 35a
 Grunderlass
 geändert
 aufgehoben
+aufgehoben
 eingefügt
 aufgehoben
 eingefügt
 
 nGS-Fundstelle
------------
+--2022-021
+---------
 
 Erlassdatum
 05.05.2014
 15.06.2018
+07.03.2022
 15.06.2018
 15.06.2018
 15.06.2018
@@ -866,6 +859,7 @@ Erlassdatum
 Vollzugsbeginn
 01.10.2014
 01.01.2019
+01.05.2022
 01.01.2019
 01.01.2019
 01.01.2019
@@ -878,9 +872,10 @@ aufgehoben
 eingefügt
 aufgehoben
 eingefügt
+aufgehoben
 
 nGS-Fundstelle
------------
+----------2022-021
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -890,6 +885,7 @@ Erlassdatum
 15.06.2018
 15.06.2018
 15.06.2018
+07.03.2022
 
 Vollzugsbeginn
 01.10.2014
@@ -898,6 +894,7 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
+01.05.2022
 
 Bestimmung
 Erlass
@@ -906,5 +903,6 @@ Art. 34
 Art. 34a
 Art. 35
 Art. 35a
+Art. 24
 
 15
