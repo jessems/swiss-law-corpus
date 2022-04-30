@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Direktion für Inneres und Justiz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211482/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215426/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Direktion für Inneres und
 Justiz * (Organisationsverordnung DIJ, OrV DIJ)
-vom 18.10.1995 (Stand 01.01.2022)
+vom 18.10.1995 (Stand 01.05.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1b , Artikel 25 Absatz 2a, Artikel 25a Absatz 2 und Artikel 50 Absatz 1 Buchstabe b des Gesetzes vom 20. Juni 1995
@@ -322,43 +322,40 @@ Art. 13a * Kantonales Jugendamt (KJA)*
 Das Kantonale Jugendamt*
 a
 
+übernimmt die Aufgaben der kantonalen Zentralen Behörde im Rahmen
+der internationalen Kindesentführungen und der Vollstreckungsbehörde
+im Bereich der Kindesrückführung gemäss dem Bundesgesetz vom 21.
+Dezember 2007 über internationale Kindesentführung und die Haager
+Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) 3);
 b
+sichert die zweckmässige Zusammenarbeit der Behörden und Stellen auf
+dem Gebiet des zivilrechtlichen Kindesschutzes, des Jugendstrafrechts
+und der übrigen Jugendhilfe;
 c
+übernimmt die der Direktion durch die Gesetzgebung über die Leistungen
+für Kinder mit besonderem Förder- und Schutzbedarf zugewiesenen Aufgaben;
 d
+übernimmt die der Direktion im Bereich der Steuerung und Aufsicht über
+die KESB zugewiesenen Aufgaben;
 e
+übernimmt für die KESB das Controlling über die Einhaltung der Leistungsvereinbarungen;
 f
+übernimmt die Aufgaben der Übermittlungs- und Empfangsstelle gemäss
+dem Übereinkommen vom 20. Juni 1956 über die Geltendmachung von
+Unterhaltsansprüchen im Ausland4);
 g
-h
-
+übernimmt die der Direktion durch die Gesetzgebung über die Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen zugewiesenen Aufgaben;
+h * übernimmt die Aufgaben der kantonalen Zentralen Behörde auf dem Gebiet der internationalen Adoptionen gemäss dem Bundesgesetz vom 22.
+Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen
+zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ) 5);
 i
-
+ist zuständig für die Bewilligung zur Aufnahme von Pflegekindern zur späteren Adoption;
 1)
 2)
 3)
 4)
 5)
 
-übernimmt die Aufgaben der kantonalen Zentralen Behörde im Rahmen
-der internationalen Kindesentführungen und der Vollstreckungsbehörde
-im Bereich der Kindesrückführung gemäss dem Bundesgesetz vom 21.
-Dezember 2007 über internationale Kindesentführung und die Haager
-Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) 3);
-sichert die zweckmässige Zusammenarbeit der Behörden und Stellen auf
-dem Gebiet des zivilrechtlichen Kindesschutzes, des Jugendstrafrechts
-und der übrigen Jugendhilfe;
-übernimmt die der Direktion durch die Gesetzgebung über die Leistungen
-für Kinder mit besonderem Förder- und Schutzbedarf zugewiesenen Aufgaben;
-übernimmt die der Direktion im Bereich der Steuerung und Aufsicht über
-die KESB zugewiesenen Aufgaben;
-übernimmt für die KESB das Controlling über die Einhaltung der Leistungsvereinbarungen;
-übernimmt die Aufgaben der Übermittlungs- und Empfangsstelle gemäss
-dem Übereinkommen vom 20. Juni 1956 über die Geltendmachung von
-Unterhaltsansprüchen im Ausland4);
-übernimmt die der Direktion durch die Gesetzgebung über die Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen zugewiesenen Aufgaben;
-übernimmt die Aufgaben der kantonalen Zentralen Behörde auf dem Gebiet der internationalen Adoptionen gemäss Bundesgesetz vom 22. Juni
-2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum
-Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ) 5);
-ist zuständig für die Bewilligung zur Aufnahme von Pflegekindern zur späteren Adoption;
 BSG 724.1
 Die Buchstaben i bis l entsprechen den bisherigen Buchstaben h bis k
 SR 211.222.32
@@ -366,21 +363,30 @@ SR 0.274.15
 SR 211.221.31
 
 152.221.131
-k
-
-l
-m
-n
 
 8
+
+k
 
 übernimmt die der kantonalen Behörde gemäss Bundesgesetzgebung zur
 Adoption zugewiesenen Aufgaben, insbesondere die Instruktion des Adoptionsverfahrens und die Auskunftsfunktion, und ist Beratungsstelle für
 die leiblichen Eltern, deren Nachkommen sowie das Kind;
-ist für die Führung und den Betrieb der Kantonalen Beobachtungsstation
-Bolligen verantwortlich;
-bereitet die Gesetzgebung in seinem Aufgabenbereich vor;
+l* …
+m bereitet die Gesetzgebung in seinem Aufgabenbereich vor;
+n
 besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel.
+2
+Es ist für die Steuerung und Aufsicht der folgenden Einrichtungen verantwortlich, soweit diese Aufgaben nicht einer anderen Organisationseinheit zugewiesen sind: *
+a
+b
+c
+d
+
+Jugendheim Lory,
+Kantonale Beobachtungsstation Bolligen,
+Zentrum für Sozial- und Heilpädagogik Landorf Köniz-Schlössli Kehrsatz
+(ZSHKK),
+Schulheim Schloss Erlach (SHE).
 
 Art. 14
 Rechtsamt (RA DIJ) *
@@ -391,10 +397,12 @@ a
 instruiert die Beschwerdeverfahren zuhanden des Regierungsrates und
 der Direktion;
 b * bereitet in Zusammenarbeit mit den betroffenen Stellen die Verfügungen
-der Direktion über streitige Ansprüche gegen den Kanton auf Schadenersatz oder Genugtuung vor (Art. 104 des Personalgesetzes vom 16. September 2004 [PG]3));
+der Direktion über streitige Ansprüche gegen den Kanton auf Schadenersatz oder Genugtuung vor (Art. 104 des Personalgesetzes vom 16. September 2004 [PG]2));
 b1 * bereitet die Verfügungen der Direktion vor, die im Bereich der dezentralen
 Organisationseinheiten und des Handelsregisteramts notwendig und nicht
 einer anderen Amtsstelle zugewiesen sind;
+b2 * bereitet die Verfügungen der Direktion vor betreffend den Entzug der Unterrichtsberechtigung von Personen, die an Einrichtungen gemäss Artikel
+13a Absatz 2 Unterricht erteilen, anleiten, überwachen oder Leitungsbzw. Betreuungsaufgaben wahrnehmen;
 c
 bereitet die Gesetzgebung vor, soweit sie nicht in den Aufgabenbereich
 eines andern Amtes fällt;
@@ -402,7 +410,16 @@ d
 bereitet die Regierungsratsbeschlüsse bei Meinungsverschiedenheiten
 zwischen einer andern Direktion und der Finanzkontrolle vor;
 e* …
+2)
+
+BSG 153.01
+
+9
+
+152.221.131
+
 f
+
 führt die rechtliche Begutachtung von Geschäften aus dem Fachbereich
 anderer Direktionen durch;
 g
@@ -411,14 +428,6 @@ h* …
 i * vertritt den Regierungsrat oder die Direktion im Geschäftsbereich der Direktion für Inneres und Justiz vor kantonalen und eidgenössischen Verwaltungsjustizbehörden und Gerichten;
 k * leistet den Ämtern rechtliche Unterstützung, soweit dies nicht in den Aufgabenbereich eines andern Amtes fällt;
 l * betreut die Zusammenarbeit zwischen der Verwaltung und der Justiz.
-3)
-
-BSG 153.01
-
-9
-
-152.221.131
-
 Art. 15 *
 
 …
@@ -440,37 +449,40 @@ g
 bereitet die Gesetzgebung in seinem Aufgabenbereich vor; 4)
 h
 besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel;5)
-i * vollzieht die Aufgaben des Kantons im Bereich der Alters-, Hinterlassenen- und Invalidenversicherung, der Ergänzungsleistungen zur AHV und
-zur IV, der Überbrückungsleistungen für ältere Arbeitslose und der landwirtschaftlichen Familienzulagen, soweit diese Aufgaben nicht durch die
-Gesetzgebung der Ausgleichskasse des Kantons Bern oder der IV-Stelle
-des Kantons Bern übertragen worden sind, und stellt die Mittel bereit, um
-der Ausgleichskasse des Kantons Bern die ihr übertragenen Aufgaben zu
-entschädigen;6)
-k * führt das Lastenausgleichsverfahren zwischen den Familienausgleichskassen durch.
-Art. 16a * Amt für Geoinformation (AGI)
-1
-Das Amt für Geoinformation
-a
-b
-c
+
 1)
 2)
 3)
 4)
 5)
-6)
 
-erfüllt die dem Kanton durch die eidgenössische und kantonale Geoinformationsgesetzgebung übertragenen Aufgaben;
-koordiniert und führt die der Direktion obliegenden Aufgaben der Baulandumlegung und Grenzregulierung durch;
-hat die Aufsicht im Vermessungswesen;
 SR 832.10
-Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
 Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
 Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
 Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
 Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
 
 152.221.131
+i*
+
+k*
+
+10
+
+vollzieht die Aufgaben des Kantons im Bereich der Alters-, Hinterlassenen- und Invalidenversicherung, der Ergänzungsleistungen zur AHV und
+zur IV, der Überbrückungsleistungen für ältere Arbeitslose und der landwirtschaftlichen Familienzulagen, soweit diese Aufgaben nicht durch die
+Gesetzgebung der Ausgleichskasse des Kantons Bern oder der IV-Stelle
+des Kantons Bern übertragen worden sind, und stellt die Mittel bereit, um
+der Ausgleichskasse des Kantons Bern die ihr übertragenen Aufgaben zu
+entschädigen;6)
+führt das Lastenausgleichsverfahren zwischen den Familienausgleichskassen durch.
+
+Art. 16a * Amt für Geoinformation (AGI)
+1
+Das Amt für Geoinformation
+a
+b
+c
 d
 e
 f
@@ -481,11 +493,12 @@ i
 k
 l
 
-m
-n
+6)
+2)
 
-10
-
+erfüllt die dem Kanton durch die eidgenössische und kantonale Geoinformationsgesetzgebung übertragenen Aufgaben;
+koordiniert und führt die der Direktion obliegenden Aufgaben der Baulandumlegung und Grenzregulierung durch;
+hat die Aufsicht im Vermessungswesen;
 leitet, überwacht und verifiziert die Arbeiten der amtlichen Vermessung
 und koordiniert diese mit den andern Vermessungsvorhaben;
 unterstützt andere Stellen der Kantonsverwaltung bei vermessungstechnischen Fragen;
@@ -498,9 +511,20 @@ hat die Aufsicht über den Leitungskataster;
 beschafft Geodaten von kantonaler Bedeutung, berät, unterstützt und koordiniert die Direktionen sowie die Staatskanzlei hinsichtlich der Geoinformation und erlässt die notwendigen fachlichen Weisungen;
 betreibt die kantonale Geodaten-Infrastruktur;
 ist die für die Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen verantwortliche Stelle nach Artikel 17 der Verordnung des Bundesrates vom 2. September 2009 über den Kataster der öffentlich-rechtlichen
-Eigentumsbeschränkungen (ÖREBKV)1);
+Eigentumsbeschränkungen (ÖREBKV)2);
+Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h
+SR 510.622.4
+
+11
+
+152.221.131
+
+m
+
 ist die zuständige Stelle für die Erstellung und Abgabe beglaubigter Auszüge aus dem Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen;
 besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel.
+
+n
 
 Art. 16b * Handelsregisteramt (HRA)
 1
@@ -508,26 +532,12 @@ Das Handelsregisteramt
 a
 b
 c
-
-1)
-2)
-3)
+d
 
 führt das Handelsregister und erfüllt die Aufgaben gemäss den bundesrechtlichen Bestimmungen über das Handelsregister;
 nimmt die Unterstellungserklärungen gemäss den Artikeln 52 ff. des Bundesgesetzes vom 18. Dezember 1987 über das Internationale Privatrecht
 (IPRG)2) entgegen;
 bewahrt das nach Artikel 10e Schlusstitel des Schweizerischen Zivilgesetzbuches (ZGB)3) auf den 31. Dezember 1987 geschlossene Güterrechtsregister auf und gewährt das Einsichtsrecht;
-
-SR 510.622.4
-SR 291
-SR 210
-
-11
-
-152.221.131
-
-d
-
 besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel.
 
 5 Personal
@@ -549,6 +559,15 @@ der Betreibungs- und Konkursämter, der KESB sowie der Regierungsstatthalterinne
 b * eine Vorsteherin oder einen Vorsteher des kantonalen Grundbuchamts.
 2
 Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
+2)
+3)
+
+SR 291
+SR 210
+
+152.221.131
+
+12
 
 6 Schlussbestimmungen
 Art. 18
@@ -560,15 +579,79 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
+T1 Übergangsbestimmungen der Änderung vom 06.04.2022 *
+Art. T1-1 * Überführung, Grundsatz
+1
+Die zuständigen Stellen der Direktion für Inneres und Justiz sorgen in Zusammenarbeit mit den zuständigen Stellen der Sicherheitsdirektion und der Gesundheits-, Sozial- und Integrationsdirektion für die Überführung des Jugendheims Lory, des Zentrums für Sozial- und Heilpädagogik Landorf KönizSchlössli Kehrsatz,(ZSHKK) und des Schulheims Schloss Erlach (SHE) in die
+Direktion für Inneres und Justiz.
+Art. T1-2 * Überführung der Arbeitsverhältnisse auf den 1. Januar 2023 ohne
+Änderungen
+1
+Die laufenden Arbeitsverhältnisse der Mitarbeitenden des Jugendheims Lory,
+des ZSHKK und des SHE werden ab dem 1. Januar 2023 ohne inhaltliche Änderungen weitergeführt, wenn weder die Anstellungsbehörde noch die Stellenbeschreibung oder der Arbeitsort ändern. Die Jahresarbeitszeit-, Ferien- und
+Langzeitkontoguthaben werden in Abweichung von den Artikeln 136c, 150 und
+160c der Personalverordnung vom 18. Mai 2005 (PV)1) übertragen. Das Gehalt
+wird nur aufgrund des generellen und des indivuellen Gehaltsaufstiegs angepasst.
+
+1)
+
+BSG 153.011.1
+
+13
+
+152.221.131
+
+Art. T1-3 * Überführung der Arbeitsverhältnisse auf den 1. Januar 2023 mit
+Änderungen
+1
+Ändert auf den 1. Januar 2023 die Anstellungsbehörde, die Stellenbeschreibung oder der Arbeitsort, so werden die entsprechenden Arbeitsverhältnisse
+des ZSHKK, des SHE und des Jugendheims Lory auf diesen Zeitpunkt angepasst. Die Jahresarbeitszeit-, Ferien- und Langzeitkontoguthaben werden in
+Abweichung von den Artikeln 136c, 150 und 160c PV übertragen. Für das Ge halt gelten nach den Anpassungen aufgrund des generellen und des individuellen Gehaltsaufstiegs die Absätze 3 und 4.
+2
+
+Zuständig für die Anpassungen auf den 1. Januar 2023 sind:
+
+a
+
+die Direktion für Inneres und Justiz für die Anpassung der Arbeitsverhältnisse mit der Gesamtleiterin oder dem Gesamtleiter des ZSHKK und des
+SHE,
+b
+das Kantonale Jugendamt für die Anpassung der Arbeitsverhältnisse mit
+den übrigen Mitarbeiterinnen und Mitarbeitern des ZSHKK und des SHE,
+c
+das Kantonale Jugendamt für die Anpassung der Arbeitsverhältnisse des
+Jugendheims Lory.
+3
+Ist mit der Anpassung eines Arbeitsverhältnisses eine Höhereinreihung verbunden, so wird das Gehalt auf diesen Zeitpunkt erhöht.
+4
+
+Ist mit der Anpassung des Arbeitsverhältnisses eine Tiefereinreihung verbunden, so richtet sich das Verfahren nach den Grundsätzen von Artikel 43 PV.
+Art. T1-4 * Überführung der Arbeitsverhältnisse der Lehrkräfte
+1
+Die Überführung der Arbeitsverhältnisse der Lehrkräfte des Jugendheims
+Lory, der Kantonalen Beobachtungsstation Bolligen, des ZSHKK und des SHE
+in ein Anstellungsverhältnis nach der Gesetzgebung über die Anstellung der
+Lehrkräfte richtet sich nach den Artikeln T3-1 und T3-2 der Verordnung vom
+28. März 2007 über die Anstellung der Lehrkräfte (LAV)1).
+Art. T1-5 * Anwendbares Recht
+1
+Die Änderungen von Artikel 13a Absatz 1 Buchstabe l und Absatz 2 sowie Artikel 14 Absatz 1 Buchstabe b2 sind ab dem 1. Januar 2023 anwendbar.
+
+1)
+
+BSG 430.251.0
+
+152.221.131
 Bern, 18. Oktober 1995
 
+14
 Im Namen des Regierungsrates
 Die Präsidentin: Schaer
 Der Staatsschreiber: Nuspliger
 
-152.221.131
+15
 
-12
+152.221.131
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -791,9 +874,9 @@ BAG-Fundstelle
 12-97
 12-97
 
-13
-
 152.221.131
+
+16
 
 Beschluss
 24.10.2012
@@ -1029,7 +1112,7 @@ BAG-Fundstelle
 19-062
 19-062
 
-152.221.131
+17
 Beschluss
 23.10.2019
 23.10.2019
@@ -1077,7 +1160,7 @@ Beschluss
 23.10.2019
 23.10.2019
 
-14
+152.221.131
 Inkrafttreten
 01.01.2020
 01.01.2020
@@ -1266,7 +1349,7 @@ BAG-Fundstelle
 19-062
 19-062
 
-15
+152.221.131
 Beschluss
 23.10.2019
 23.10.2019
@@ -1314,7 +1397,7 @@ Beschluss
 24.11.2021
 24.11.2021
 
-152.221.131
+18
 Inkrafttreten
 01.01.2020
 01.01.2020
@@ -1503,41 +1586,91 @@ BAG-Fundstelle
 21-119
 21-119
 
-152.221.131
+19
 Beschluss
 24.11.2021
 24.11.2021
 24.11.2021
 24.11.2021
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
 
-16
+152.221.131
 Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
 
 Element
 Art. 13
 Art. 13a
 Art. 17 Abs. 1, d
 Anhang 1
+Art. 13a Abs. 1, h
+Art. 13a Abs. 1, l
+Art. 13a Abs. 2
+Art. 14 Abs. 1, b2
+Titel T1
+Art. T1-1
+Art. T1-2
+Art. T1-3
+Art. T1-4
+Art. T1-5
 
 Änderung
 aufgehoben
 eingefügt
 geändert
 Inhalt geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 21-119
 21-119
 21-119
 21-119
-
-17
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
 
 152.221.131
+
+20
 
 Änderungstabelle - nach Artikel
 Element
@@ -1760,7 +1893,7 @@ BAG-Fundstelle
 21-028
 19-062
 
-152.221.131
+21
 Element
 Art. 3 Abs. 4
 Art. 3 Abs. 4
@@ -1808,7 +1941,7 @@ Art. 10
 Art. 10
 Art. 10
 
-18
+152.221.131
 Beschluss
 24.10.2012
 24.11.2021
@@ -1997,7 +2130,7 @@ BAG-Fundstelle
 21-028
 21-119
 
-19
+152.221.131
 Element
 Art. 10 Abs. 1
 Art. 10 Abs. 1
@@ -2045,7 +2178,7 @@ Art. 13 Abs. 1, n
 Art. 13 Abs. 1, o
 Art. 13 Abs. 1, p
 
-152.221.131
+22
 Beschluss
 08.11.2017
 23.10.2019
@@ -2234,17 +2367,21 @@ BAG-Fundstelle
 12-97
 09-47
 
-152.221.131
+23
 Element
 Art. 13 Abs. 1, q
 Art. 13 Abs. 1, q
 Art. 13a
+Art. 13a Abs. 1, h
+Art. 13a Abs. 1, l
+Art. 13a Abs. 2
 Art. 14
 Art. 14
 Art. 14 Abs. 1, b
 Art. 14 Abs. 1, b
 Art. 14 Abs. 1, b1
 Art. 14 Abs. 1, b1
+Art. 14 Abs. 1, b2
 Art. 14 Abs. 1, e
 Art. 14 Abs. 1, h
 Art. 14 Abs. 1, i
@@ -2277,21 +2414,22 @@ Art. 17 Abs. 1, g
 Art. 17 Abs. 1a
 Art. 17 Abs. 1a
 Art. 17 Abs. 1a
-Art. 17 Abs. 1a, a
-Art. 17 Abs. 1a, b
-Anhang 1
 
-20
+152.221.131
 Beschluss
 16.11.2011
 13.12.2017
 24.11.2021
+06.04.2022
+06.04.2022
+06.04.2022
 19.02.2014
 23.10.2019
 29.10.2008
 08.11.2017
 08.11.2017
 23.10.2019
+06.04.2022
 23.10.2019
 18.10.2000
 08.11.2017
@@ -2324,20 +2462,21 @@ Beschluss
 08.11.2017
 23.10.2019
 24.03.2021
-24.03.2021
-24.03.2021
-26.10.2011
 
 Inkrafttreten
 01.03.2012
 01.01.2018
 01.01.2022
+01.05.2022
+01.05.2022
+01.05.2022
 01.03.2014
 01.01.2020
 01.01.2009
 01.01.2018
 01.01.2018
 01.01.2020
+01.05.2022
 01.01.2020
 01.01.2001
 01.01.2018
@@ -2370,20 +2509,21 @@ Inkrafttreten
 01.01.2018
 01.01.2020
 01.07.2021
-01.07.2021
-01.07.2021
-01.01.2012
 
 Änderung
 eingefügt
 geändert
 eingefügt
+geändert
+aufgehoben
+eingefügt
 Titel geändert
 Titel geändert
 geändert
 geändert
 eingefügt
 geändert
+eingefügt
 aufgehoben
 aufgehoben
 eingefügt
@@ -2416,20 +2556,21 @@ aufgehoben
 eingefügt
 geändert
 geändert
-eingefügt
-eingefügt
-Inhalt geändert
 
 BAG-Fundstelle
 12-2
 17-069
 21-119
+22-037
+22-037
+22-037
 14-28
 19-062
 08-122
 17-053
 17-053
 19-062
+22-037
 19-062
 00-90
 17-053
@@ -2462,21 +2603,45 @@ BAG-Fundstelle
 17-053
 19-062
 21-028
-21-028
-21-028
-11-129
-
-21
 
 152.221.131
 
+24
+
 Element
+Art. 17 Abs. 1a, a
+Art. 17 Abs. 1a, b
+Titel T1
+Art. T1-1
+Art. T1-2
+Art. T1-3
+Art. T1-4
+Art. T1-5
+Anhang 1
 Anhang 1
 
 Beschluss
+24.03.2021
+24.03.2021
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+26.10.2011
 08.11.2017
 
 Inkrafttreten
+01.07.2021
+01.07.2021
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.01.2012
 01.01.2018
 
 Anhang 1
@@ -2492,6 +2657,15 @@ Anhang 1
 01.01.2022
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
@@ -2499,6 +2673,15 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+21-028
+21-028
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
+11-129
 17-053
 19-062
 21-028

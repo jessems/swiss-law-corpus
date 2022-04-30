@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Direktion für Inneres und Justiz"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211482/fr"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215426/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de l'intérieur et de la
 justice * (Ordonnance d'organisation DIJ, OO DIJ)
-du 18.10.1995 (état au 01.01.2022)
+du 18.10.1995 (état au 01.05.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2 et 50, alinéa 1, lettre b
@@ -332,42 +332,39 @@ Art. 13a * Office des mineurs (OM)*
 L’Office des mineurs*
 a
 
+joue le rôle d’autorité centrale cantonale dans le cadre de l’enlèvement international d’enfants et d’autorité d’exécution dans le domaine du retour
+d’enfants conformément à la loi fédérale du 21 décembre 2007 sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et des adultes3);
 b
+assure une collaboration efficace des autorités et des services chargés
+des mesures de droit civil pour la protection de l’enfance, du droit pénal
+des mineurs et d’autres formes d’aide à la jeunesse;
 c
+accomplit les tâches que la législation sur les prestations particulières
+d’encouragement et de protection destinées aux enfants attribue à la Direction;
 d
+accomplit les tâches qui sont attribuées à la Direction dans le domaine du
+pilotage et de la surveillance des APEA;
 e
+assure le controlling du respect, par les APEA, des conventions de prestations;
 f
+accomplit les tâches d’autorité expéditrice et d’institution intermédiaire
+conformément à la Convention du 20 juin 1956 sur le recouvrement des
+aliments à l’étranger4);
 g
-h
-
+accomplit les tâches que la législation sur l’aide au recouvrement et les
+avances de contributions d’entretien attribue à la Direction;
+h * assume le rôle d’autorité centrale cantonale en matière d’adoptions internationales conformément à la loi fédérale du 22 juin 2001 relative à la
+Convention de La Haye sur l’adoption et aux mesures de protection de
+l’enfant en cas d’adoption internationale (LF-CLaH) 5);
 i
-
+est responsable de l’octroi d’autorisations d’accueillir des enfants en vue
+de leur adoption;
 1)
 2)
 3)
 4)
 5)
 
-joue le rôle d’autorité centrale cantonale dans le cadre de l’enlèvement international d’enfants et d’autorité d’exécution dans le domaine du retour
-d’enfants conformément à la loi fédérale du 21 décembre 2007 sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et des adultes3);
-assure une collaboration efficace des autorités et des services chargés
-des mesures de droit civil pour la protection de l’enfance, du droit pénal
-des mineurs et d’autres formes d’aide à la jeunesse;
-accomplit les tâches que la législation sur les prestations particulières
-d’encouragement et de protection destinées aux enfants attribue à la Direction;
-accomplit les tâches qui sont attribuées à la Direction dans le domaine du
-pilotage et de la surveillance des APEA;
-assure le controlling du respect, par les APEA, des conventions de prestations;
-accomplit les tâches d’autorité expéditrice et d’institution intermédiaire
-conformément à la Convention du 20 juin 1956 sur le recouvrement des
-aliments à l’étranger4);
-accomplit les tâches que la législation sur l’aide au recouvrement et les
-avances de contributions d’entretien attribue à la Direction;
-assume le rôle d’autorité centrale cantonale en matière d’adoptions internationales conformément à la loi fédérale du 22 juin 2001 relative à la
-Convention de La Haye sur l’adoption et aux mesures de protection de
-l’enfant en cas d’adoption internationale (LF-CLaH) 5);
-est responsable de l’octroi d’autorisations d’accueillir des enfants en vue
-de leur adoption;
 RSB 724.1
 Anciennes lettres h à k
 RS 211.222.32
@@ -375,22 +372,32 @@ RS 0.274.15
 RS 211.221.31
 
 152.221.131
-k
-
-l
-m
-n
 
 8
+
+k
 
 accomplit les tâches attribuées à l’autorité cantonale compétente conformément à la législation fédérale sur l’adoption, en particulier l’instruction
 de la procédure d’adoption et la fonction de service de renseignements et
 agit à titre de centre de consultation pour les parents biologiques, leurs
 descendants et l’enfant;
-est responsable de la direction et de l'exploitation de la station d'observation pour adolescents de Bolligen;
-prépare la législation dans son domaine de compétence;
+l* …
+m prépare la législation dans son domaine de compétence;
+n
 s'occupe, dans son domaine d'activité, de la planification des tâches et
 des ressources, de l'exécution et des rapports y relatifs;
+2
+Il est responsable du pilotage et de la surveillance des établissements suivants, pour autant que ces tâches ne soient pas confiées à une autre unité administrative: *
+a
+b
+c
+d
+
+le Foyer d'éducation Lory,
+la Station cantonale d’observation de Bolligen,
+le Centre de pédagogie spécialisée Landorf Köniz-Schlössli Kehrsatz
+(CPSKK),
+le Foyer scolaire du Château de Cerlier (FSCC).
 
 Art. 14
 Office juridique (OJ DIJ) *
@@ -405,9 +412,20 @@ et concernent des dommages-intérêts ou une indemnité à titre de répara tion
 b1 * prépare les décisions de la Direction qui sont nécessaires dans le domaine des unités administratives décentralisées et de l'Office du registre
 du commerce pour autant que cette activité ne relève pas du domaine
 d'une autre unité;
+b2 * prépare les décisions de la Direction concernant le retrait du droit d’enseigner de personnes chargées de l'enseignement, du suivi, de la surveillance et des tâches de direction ou d'encadrement dans les établissements visés à l'article 13a, alinéa 2;
 c
 prépare la législation pour autant que cette activité ne relève pas du domaine d'un autre office;
+
+2)
+
+RSB 153.01
+
+9
+
+152.221.131
+
 d
+
 prépare les arrêtés du Conseil-exécutif statuant sur des divergences
 d'opinion entre une autre Direction et le Contrôle des finances;
 e* …
@@ -422,16 +440,7 @@ i * représente le Conseil-exécutif ou la Direction dans les affaires qui sont 
 ressort de celle-ci devant les autorités de justice administrative et les tribunaux aux niveaux cantonal et fédéral;
 k * fournit une assistance juridique aux offices pour autant que cette activité
 ne relève pas du domaine d’un autre office;
-2)
-
-RSB 153.01
-
-9
-l*
-
-152.221.131
-coordonne la collaboration entre l’administration et le pouvoir judiciaire.
-
+l * coordonne la collaboration entre l’administration et le pouvoir judiciaire.
 Art. 15 *
 
 …
@@ -453,39 +462,40 @@ prépare la législation dans son domaine;4)
 h
 s'occupe, dans son domaine d'activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs; 5)
-i * exécute les tâches du canton dans les domaines de l'assurance-vieillesse
-et survivants (AVS), de l'assurance-invalidité (AI), des prestations complémentaires à l'AVS et à l'AI, des prestations transitoires pour les chômeurs
-âgés et des allocations familiales dans l'agriculture pour autant que la législation ne confie pas ces tâches à la Caisse de compensation du canton
-de Berne ou à l'Office AI du canton de Berne, et met à disposition les
-moyens destinés à indemniser la Caisse de compensation du canton de
-Berne pour les tâches qui lui sont déléguées;6)
-k * mène la procédure de compensation des charges entre les caisses de
-compensation pour allocations familiales.
-Art. 16a * Office de l’information géographique (OIG)
-1
-L’Office d’information géographique
-a
-b
 
 1)
 2)
 3)
 4)
 5)
-6)
 
-exécute les tâches assignées au canton par les législations fédérale et
-cantonale en matière de géoinformation;
-coordonne et accomplit les tâches incombant à la Direction dans le domaine du remaniement parcellaire de terrains à bâtir et des rectifications
-des limites;
 RS 832.10
 Ancienne lettre c
 Anciennes lettres e à h
 Anciennes lettres e à h
 Anciennes lettres e à h
-Anciennes lettres e à h
 
 152.221.131
+i*
+
+k*
+
+10
+
+exécute les tâches du canton dans les domaines de l'assurance-vieillesse
+et survivants (AVS), de l'assurance-invalidité (AI), des prestations complémentaires à l'AVS et à l'AI, des prestations transitoires pour les chômeurs
+âgés et des allocations familiales dans l'agriculture pour autant que la législation ne confie pas ces tâches à la Caisse de compensation du canton
+de Berne ou à l'Office AI du canton de Berne, et met à disposition les
+moyens destinés à indemniser la Caisse de compensation du canton de
+Berne pour les tâches qui lui sont déléguées;3)
+mène la procédure de compensation des charges entre les caisses de
+compensation pour allocations familiales.
+
+Art. 16a * Office de l’information géographique (OIG)
+1
+L’Office d’information géographique
+a
+b
 c
 d
 e
@@ -496,15 +506,13 @@ h
 i
 
 k
-l
 
-m
-n
+3)
 
-1)
-
-10
-
+exécute les tâches assignées au canton par les législations fédérale et
+cantonale en matière de géoinformation;
+coordonne et accomplit les tâches incombant à la Direction dans le domaine du remaniement parcellaire de terrains à bâtir et des rectifications
+des limites;
 exerce la surveillance des mensurations cadastrales;
 dirige, surveille et vérifie les travaux concernant la mensuration officielle
 et les coordonne avec les autres travaux de mensuration;
@@ -519,6 +527,16 @@ soutient et assure la coordination entre les Directions et la Chancellerie
 d’Etat en matière d’informations géographiques et édicte les directives
 techniques requises;
 gère l’infrastructure cantonale des données géographiques;
+
+Anciennes lettres e à h
+
+11
+l
+
+m
+n
+
+152.221.131
 est l’organisme responsable du cadastre des restrictions de droit public à
 la propriété foncière au sens de l’article 17 de l’ordonnance du Conseil fédéral du 2 septembre 2009 sur le cadastre des restrictions de droit public
 à la propriété foncière (OCRDP)1);
@@ -526,12 +544,6 @@ a la compétence pour produire et délivrer des extraits certifiés conformes
 du cadastre des restrictions de droit public à la propriété foncière;
 s'occupe, dans son domaine d'activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs.
-
-RS 510.622.4
-
-11
-
-152.221.131
 
 Art. 16b * Office du registre du commerce (ORC)
 1
@@ -545,9 +557,9 @@ tient le registre du commerce et accomplit les tâches prescrites par le
 droit fédéral sur le registre du commerce;
 reçoit les déclarations d’adoption de la législation du nouveau domicile
 faites en conformité des articles 52 ss de la loi fédérale du 18 décembre
-1987 sur le droit international privé (LDIP)1);
+1987 sur le droit international privé (LDIP)2);
 garde en dépôt le registre des régimes matrimoniaux clos le 31 décembre
-1987 conformément à l’article 10e du titre final du Code civil suisse (CC) 2)
+1987 conformément à l’article 10e du titre final du Code civil suisse (CC) 3)
 et garantit le droit de le consulter;
 s'occupe, dans son domaine d'activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs.
@@ -569,6 +581,18 @@ Elle compte *
 a * un président ou une présidente pour chacun des directoires des offices
 des poursuites et des faillites, des autorités de protection de l'enfant et de
 l'adulte et des préfectures,
+1)
+2)
+3)
+
+RS 510.622.4
+RS 291
+RS 210
+
+152.221.131
+
+12
+
 b * un directeur exécutif ou une directrice exécutive du bureau cantonal du
 registre foncier.
 2
@@ -579,28 +603,89 @@ Art. 18
 Abrogation d'un texte législatif
 1
 L'ordonnance du 18 mars 1987 sur la Commission de surveillance de la station d'observation pour adolescents de Bolligen est abrogée.
-1)
-2)
-
-RS 291
-RS 210
-
-152.221.131
-
-12
-
 Art. 19
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
+T1 Dispositions transitoires de la modification du 06.04.2022 *
+Art. T1-1 * Transfert et principe
+1
+En collaboration avec les services compétents de la Direction de la sécurité et
+de la Direction de la santé, des affaires sociales et de l'intégration, les services
+compétents de la Direction de l'intérieur et de la justice sont chargés du transfert du Foyer d'éducation Lory, du Centre de pédagogie spécialisée Landorf
+Köniz-Schlössli Kehrsatz (CPSKK) et du Foyer scolaire du Château de Cerlier
+(FSCC) à la Direction de l'intérieur et de la justice.
+Art. T1-2 * Transfert des rapports de travail au 1er janvier 2023 sans changements
+1
+A partir du 1er janvier 2023, les rapports de travail des collaboratrices et collaborateurs du Foyer d'éducation Lory, du CPSKK et du FSCC sont transférés
+sans modifications sur le fond, pour autant que ni l'autorité d'engagement, ni le
+descriptif de poste et ni le lieu de travail ne changent. Les soldes de l’horaire
+de travail annualisé, les soldes de vacances et les soldes du compte épargnetemps sont transférés en dérogation aux articles 136c, 150 et 160c de l’ordon nance du 18 mai 2005 sur le personnel (OPers)1). Le traitement n'est adapté
+que sur la base des progressions générale et individuelle du traitement.
+
+1)
+
+RSB 153.011.1
+
+13
+
+152.221.131
+
+Art. T1-3 * Transfert des rapports de travail au 1er janvier 2023 avec changements
+1
+En cas de changement d'autorité d'engagement, de descriptif de poste ou de
+lieu de travail au 1er janvier 2023, les rapports de travail du CPSKK, du FSCC
+et du Foyer d'éducation Lory sont adaptés à la même date. Les soldes de l’horaire de travail annualisé, les soldes de vacances et les soldes du compte
+épargne-temps sont transférés en dérogation aux articles 136c, 150 et 160c
+OPers. Les alinéas 3 et 4 s'appliquent pour le traitement, après les adaptations
+effectuées sur la base des progressions générale et individuelle du traitement.
+2
+
+Sont compétents pour les adaptations au 1er janvier 2023
+
+a
+
+la Direction de l'intérieur et de la justice pour l'adaptation des rapports de
+travail des directrices ou des directeurs du CPSKK et du FSCC,
+b
+l'Office des mineurs pour l'adaptation des rapports de travail des autres
+collaboratrices et collaborateurs du CPSKK et du FSCC,
+c
+l'Office des mineurs pour l'adaptation des rapports de travail au Foyer
+d'éducation Lory.
+3
+Dans le cas où l'adaptation de rapports de travail entraîne l'affectation à une
+classe de traitement supérieure, le traitement est augmenté à cette date.
+4
+
+Dans le cas où l'adaptation de rapports de travail entraîne une affectation à
+une classe de traitement inférieure, la procédure est régie selon les principes
+de l'article 43 OPers.
+Art. T1-4 * Transfert des rapports de travail des membres du corps enseignant
+1
+Le transfert des rapports de travail des membres du corps enseignant du
+Foyer d'éducation Lory, de la Station cantonale d’observation de Bolligen, du
+CPSKK et du FSCC dans le régime des rapports de travail conformes à la lé gislation sur le statut du corps enseignant est régi par les articles T3-1 et T3-2
+de l'ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE) 1).
+Art. T1-5 * Droit applicable
+1
+Les modifications de l'article 13a, alinéa 1, lettre l et de l'alinéa 2, ainsi que de
+l'article 14, alinéa 1, lettre b2 s'appliquent à partir du 1er janvier 2023.
+
+1)
+
+RSB 430.251.0
+
+152.221.131
 Berne, 18 octobre 1995
 
+14
 Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
 
-13
+15
 
 152.221.131
 
@@ -826,7 +911,7 @@ modifié
 152.221.131
 Décision
 
-14
+16
 Elément
 
 Modification
@@ -1057,7 +1142,7 @@ introduit
 18-081
 19-062
 
-15
+17
 Décision
 23.10.2019
 23.10.2019
@@ -1339,7 +1424,7 @@ Décision
 24.11.2021
 24.11.2021
 
-16
+18
 Entrée en vigueur
 01.01.2020
 01.01.2020
@@ -1527,7 +1612,7 @@ titre modifié
 21-119
 21-119
 
-17
+19
 Décision
 24.11.2021
 24.11.2021
@@ -1538,6 +1623,16 @@ Décision
 24.11.2021
 24.11.2021
 24.11.2021
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
 
 152.221.131
 Entrée en vigueur
@@ -1550,6 +1645,16 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
 
 Elément
 
@@ -1566,6 +1671,16 @@ Art. 13
 Art. 13a
 Art. 17 al. 1, d
 Annexe 1
+Art. 13a al. 1, h
+Art. 13a al. 1, l
+Art. 13a al. 2
+Art. 14 al. 1, b2
+Titre T1
+Art. T1-1
+Art. T1-2
+Art. T1-3
+Art. T1-4
+Art. T1-5
 
 modifié
 modifié
@@ -1576,6 +1691,16 @@ abrogé
 introduit
 modifié
 Contenu modifié
+modifié
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 21-119
 21-119
@@ -1586,10 +1711,20 @@ Contenu modifié
 21-119
 21-119
 21-119
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
 
 152.221.131
 
-18
+20
 
 Tableau des modifications par disposition
 Elément
@@ -1810,7 +1945,7 @@ modifié
 19-062
 19-062
 
-19
+21
 
 152.221.131
 
@@ -2050,7 +2185,7 @@ introduit
 
 152.221.131
 
-20
+22
 
 Elément
 
@@ -2286,7 +2421,7 @@ modifié
 17-053
 14-28
 
-21
+23
 
 152.221.131
 
@@ -2301,12 +2436,16 @@ Art. 13 al. 1, p
 Art. 13 al. 1, q
 Art. 13 al. 1, q
 Art. 13a
+Art. 13a al. 1, h
+Art. 13a al. 1, l
+Art. 13a al. 2
 Art. 14
 Art. 14
 Art. 14 al. 1, b
 Art. 14 al. 1, b
 Art. 14 al. 1, b1
 Art. 14 al. 1, b1
+Art. 14 al. 1, b2
 Art. 14 al. 1, e
 Art. 14 al. 1, h
 Art. 14 al. 1, i
@@ -2334,10 +2473,6 @@ Art. 17 al. 1, c
 Art. 17 al. 1, d
 Art. 17 al. 1, d
 Art. 17 al. 1, e
-Art. 17 al. 1, f
-Art. 17 al. 1, g
-Art. 17 al. 1a
-Art. 17 al. 1a
 
 13.12.2017
 24.10.2012
@@ -2346,12 +2481,16 @@ Art. 17 al. 1a
 16.11.2011
 13.12.2017
 24.11.2021
+06.04.2022
+06.04.2022
+06.04.2022
 19.02.2014
 23.10.2019
 29.10.2008
 08.11.2017
 08.11.2017
 23.10.2019
+06.04.2022
 23.10.2019
 18.10.2000
 08.11.2017
@@ -2379,10 +2518,6 @@ Art. 17 al. 1a
 23.10.2019
 24.11.2021
 22.10.2008
-19.02.2014
-23.10.2019
-08.11.2017
-23.10.2019
 
 Entrée en vigueur
 01.01.2018
@@ -2392,12 +2527,16 @@ Entrée en vigueur
 01.03.2012
 01.01.2018
 01.01.2022
+01.05.2022
+01.05.2022
+01.05.2022
 01.03.2014
 01.01.2020
 01.01.2009
 01.01.2018
 01.01.2018
 01.01.2020
+01.05.2022
 01.01.2020
 01.01.2001
 01.01.2018
@@ -2425,10 +2564,6 @@ Entrée en vigueur
 01.01.2020
 01.01.2022
 01.01.2009
-01.03.2014
-01.01.2020
-01.01.2018
-01.01.2020
 
 Modification
 
@@ -2441,12 +2576,16 @@ introduit
 introduit
 modifié
 introduit
+modifié
+abrogé
+introduit
 titre modifié
 titre modifié
 modifié
 modifié
 introduit
 modifié
+introduit
 abrogé
 abrogé
 introduit
@@ -2474,10 +2613,6 @@ modifié
 modifié
 modifié
 abrogé
-abrogé
-abrogé
-introduit
-modifié
 
 17-069
 12-97
@@ -2486,12 +2621,16 @@ modifié
 12-2
 17-069
 21-119
+22-037
+22-037
+22-037
 14-28
 19-062
 08-122
 17-053
 17-053
 19-062
+22-037
 19-062
 00-90
 17-053
@@ -2519,35 +2658,61 @@ modifié
 19-062
 21-119
 08-119
-14-28
-19-062
-17-053
-19-062
 
 152.221.131
 
-22
+24
 
 Elément
 
 Décision
 
+Art. 17 al. 1, f
+Art. 17 al. 1, g
+Art. 17 al. 1a
+Art. 17 al. 1a
 Art. 17 al. 1a
 Art. 17 al. 1a, a
 Art. 17 al. 1a, b
+Titre T1
+Art. T1-1
+Art. T1-2
+Art. T1-3
+Art. T1-4
+Art. T1-5
 Annexe 1
 Annexe 1
 
+19.02.2014
+23.10.2019
+08.11.2017
+23.10.2019
 24.03.2021
 24.03.2021
 24.03.2021
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
 26.10.2011
 08.11.2017
 
 Entrée en vigueur
+01.03.2014
+01.01.2020
+01.01.2018
+01.01.2020
 01.07.2021
 01.07.2021
 01.07.2021
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
 01.01.2012
 01.01.2018
 
@@ -2567,7 +2732,17 @@ Modification
 
 Référence ROB
 
+abrogé
+abrogé
+introduit
 modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 introduit
 Contenu modifié
@@ -2577,9 +2752,19 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+14-28
+19-062
+17-053
+19-062
 21-028
 21-028
 21-028
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
 11-129
 17-053
 19-062
