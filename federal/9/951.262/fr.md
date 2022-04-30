@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/875"
 title: "Ordonnance du 25 novembre 2020 concernant les mesures pour les cas de rigueur destinées aux entreprises en lien avec l'épidémie de COVID-19 (Ordonnance COVID-19 cas de rigueur 2020, OMCR 20)"
 short: "OMCR 20"
 lang: "fr"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-875-20220401-fr-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20220501/fr/xml/fedlex-data-admin-ch-eli-cc-2020-875-20220501-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance<br>concernant les mesures pour les cas de rigueur <br>destinées aux entreprises en lien avec l’épidémie de COVID-19
 
-(Ordonnance COVID-19 cas de rigueur 2020, OMCR 20)**<sup>[^1]</sup>**
+(Ordonnance COVID-19 cas de rigueur 2020, OMCR 20)<sup>[^1]</sup>
 
-du 25 novembre 2020 (Etat le 1<sup>er</sup> avril 2022)
+du 25 novembre 2020 (État le 1<sup>er</sup> mai 2022)
 
 Le Conseil fédéral suisse,
 
@@ -94,9 +94,9 @@ La Confédération participe uniquement aux coûts et aux pertes que les mesures
 
 ###### Art. 16
 
-<sup>1</sup> et <sup>2</sup> …[^23]
+<sup>1 et <sup>2</sup></sup> …[^23]
 
-<sup>3</sup> Le canton qui sollicite des contributions supplémentaires au titre de l’art. 15 conclut un avenant relatif à leur utilisation avec le SECO au plus tard le 30 avril 2022.[^24]
+<sup>3</sup> …[^24]
 
 ###### Art. 17 Moment du versement, recouvrement et remboursements
 
@@ -132,7 +132,7 @@ Les comptes rendus des cantons sur les mesures de soutien versées ou allouées 
 
 <sup>2</sup> Le compte rendu est établi au moyen d’une solution informatique mise à disposition par le SECO. Il est établi une fois par mois jusqu’au 31 décembre 2021, une fois par trimestre à partir du 1<sup>er</sup> janvier 2022 et une fois par semestre à partir du 1<sup>er</sup> juillet 2022.[^35]
 
-<sup>3</sup> et <sup>4</sup> …[^36]
+<sup>3 et <sup>4</sup></sup> …[^36]
 
 ###### Art. 19[^37] Remboursement
 
@@ -165,7 +165,7 @@ Ne sont pas pris en compte comme capitaux de tiers pour le calcul de la couvertu
 
 <sup>4</sup> L’al. 3 entre en vigueur sous réserve de l’entrée en vigueur de la modification de la loi COVID-19 du 25 septembre 2020, qui prolonge la durée de validité de son art. 9, let. c, jusqu’au 31 décembre 2031.
 
-<sup>5</sup> Les art. 9, 11, 13, 17, al. 2, let. a et b, et 3, 18, al. 1, et 19 ont effet jusqu’au <br>31 décembre 2031.[^44]
+<sup>5</sup> Les art. 9, 11, 13, 17, al. 2, let. a et b, et 3, 18, al. 1, et 19 ont effet jusqu’au 31 décembre 2031.[^44]
 
 Annexe
 

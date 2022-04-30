@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/875"
 title: "Verordnung vom 25. November 2020 über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung 2020, HFMV 20)"
 short: "HFMV 20"
 lang: "de"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2020-875-20220401-de-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20220501/de/xml/fedlex-data-admin-ch-eli-cc-2020-875-20220501-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Verordnung<br>über Härtefallmassnahmen für Unternehmen <br>im Zusammenhang mit der Covid-19-Epidemie
 
-(Covid-19-Härtefallverordnung 2020, HFMV 20)**[^1]**
+(Covid-19-Härtefallverordnung 2020, HFMV 20)[^1]
 
-vom 25. November 2020 (Stand am 1. April 2022)
+vom 25. November 2020 (Stand am 1. Mai 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -92,11 +92,11 @@ Der Bund beteiligt sich nur an den Kosten und Verlusten, die dem Kanton aus sein
 
 ###### Art. 14 und 15[^22]
 
-###### Art. 16 Vertrag
+###### Art. 16
 
-<sup>1</sup> und <sup>2</sup> …[^23]
+<sup>1 und <sup>2</sup></sup> …[^23]
 
-<sup>3</sup> Beansprucht ein Kanton Zusatzbeiträge nach Artikel 15, so schliesst er mit dem SECO bis spätestens am 30. April 2022 einen Vertragszusatz über deren Verwendung ab.[^24]
+<sup>3</sup> …[^24]
 
 ###### Art. 17 Zahlungszeitpunkt, Wiedereinbringung und Rückerstattungen
 
@@ -132,7 +132,7 @@ Die Berichterstattung der Kantone über die geleisteten und die zugesicherten Un
 
 <sup>2</sup> Die Berichterstattung erfolgt über eine durch das SECO zur Verfügung gestellte Informatiklösung. Sie erfolgt bis am 31. Dezember 2021 monatlich, ab dem 1. Januar 2022 quartalsweise und ab dem 1. Juli 2022 halbjährlich.[^35]
 
-<sup>3</sup> und <sup>4</sup> …[^36]
+<sup>3 und <sup>4</sup></sup> …[^36]
 
 ###### Art. 19[^37] Rückforderung
 
