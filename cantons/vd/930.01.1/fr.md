@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "930.01.1"
 title: "RÈGLEMENT d'application de la loi du 31 mai 2005 sur l'exercice des activités économiques"
 lang: "fr"
-version: "2018-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3ed79509-c140-47e8-be17-4fb727f851b5/html"
+version: "2022-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fad9ba71-4a57-4de6-8f9d-3ab9b97dcd8b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21316"
 format: "portal-html"
 ---
@@ -29,7 +29,7 @@ arrête
 
 ###### Art. 1 But
 
-<sup>1</sup> Le présent règlement régit les modalités d'exécution de la loi sur l'exercice des activités économiques (ci-après : la loi).
+<sup>1</sup> Le présent règlement régit les modalités d'exécution de la loi sur l'exercice des activités économiques[^1] (ci-après : la loi).
 
 ###### Art. 2 Champ d'application
 
@@ -37,7 +37,7 @@ arrête
 
 ###### Art. 3 Service compétent
 
-<sup>1</sup> Le Service de la promotion économique et du commerce, Police cantonale du commerce exerce les compétences octroyées au département en charge de l'économie (ci-après : le département).
+<sup>1</sup> Le Service de la promotion économique et du commerce[^2], Police cantonale du commerce exerce les compétences octroyées au département en charge de l'économie[^2] (ci-après : le département).
 
 ###### Art. 4 Activités économiques présentant un danger pour la sécurité et l'ordre publics (art. 5 de la loi)
 
@@ -45,13 +45,13 @@ arrête
 
 <sup>2</sup> Les activités économiques soumises à l'article 5 de la loi[^1] ne sont autorisées que sur présentation d'une attestation d'assurance responsabilité civile couvrant le risque et valable pour la période d'exercice de l'activité. L'autorisation ne peut pas être délivrée pour une durée supérieure à deux ans.
 
-# Titre II ...[^2]
+# Titre II ...[^3]
 
-###### Art. 5 ...[^3]
+###### Art. 5 ...[^4]
 
 <sup>1</sup> ...
 
-###### Art. 6 ...[^4]
+###### Art. 6 ...[^5]
 
 <sup>1</sup> ...
 
@@ -59,11 +59,11 @@ arrête
 
 <sup>3</sup> ...
 
-###### Art. 7 ...[^5]
+###### Art. 7 ...[^6]
 
 <sup>1</sup> ...
 
-###### Art. 8 ...[^6]
+###### Art. 8 ...[^7]
 
 <sup>1</sup> ...
 
@@ -82,7 +82,7 @@ arrête
 
 <sup>2</sup> ...
 
-###### Art. 9 ...[^7]
+###### Art. 9 ...[^8]
 
 <sup>1</sup> ...
 
@@ -196,7 +196,7 @@ arrête
 
 ###### Art. 23 Procédure (art. 52 de la loi)
 
-<sup>1</sup> La demande d'autorisation doit être présentée au département, au moins deux mois avant le début de l'activité, conformément à l'article 5, alinéa 1, de l'ordonnance fédérale sur l'activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant (ci-après : l'ordonnance)[^8] .
+<sup>1</sup> La demande d'autorisation doit être présentée au département, au moins deux mois avant le début de l'activité, conformément à l'article 5, alinéa 1, de l'ordonnance fédérale sur l'activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant (ci-après : l'ordonnance)[^9] .
 
 <sup>2</sup> Elle doit comprendre tous les renseignements prévus à l'article 5, alinéa 2, de l'ordonnance et être accompagnée des pièces mentionnées à l'article 5, alinéa 3, de l'ordonnance.
 
@@ -239,35 +239,30 @@ arrête
 
 ###### Art. 30 Assurance responsabilité civile (art. 64, al. 2 de la loi)
 
-<sup>1</sup> Une attestation d'assurance responsabilité civile valable pour la durée de l'exploitation de l'installation et dont les montants assurés répondent aux montants fixés dans l'annexe 3 de l'ordonnance sur le commerce itinérant[^9] doit être produite à l'autorité qui autorise la manifestation.
+<sup>1</sup> Une attestation d'assurance responsabilité civile valable pour la durée de l'exploitation de l'installation et dont les montants assurés répondent aux montants fixés dans l'annexe 3 de l'ordonnance sur le commerce itinérant[^10] doit être produite à l'autorité qui autorise la manifestation.
 
-### Section II Vente en détail de tabac (Section II de la loi)[^10]
+### Section II Vente en détail de tabac (Section II de la loi)[^11]
 
-###### Art. 31 Définition du tabac (art. 66a à 66n de la loi)[^11]
+###### Art. 31 Définition du tabac (art. 66a à 66n de la loi)[^12]
 
-<sup>1</sup> L'article 2 de l'ordonnance sur les produits du tabac et les produits contenant des succédanés de tabac destinés à être fumés[^12] est applicable.
+<sup>1</sup> L'article 2 de l'ordonnance sur les produits du tabac et les produits contenant des succédanés de tabac destinés à être fumés[^13] est applicable.
 
-###### Art. 32 Forme et dépôt de la demande[^13]
+###### Art. 32 Forme et dépôt de la demande[^14]
 
 <sup>1</sup> La demande d'autorisation de vente en détail de tabac est déposée auprès de la municipalité, accompagnée des pièces suivantes :
 
-la copie d'une pièce d'identité valide, lisible et signée ;
-
-pour les ressortissants étrangers, la copie d'un livret ou d'une autorisation de séjour valide, lisible et signé.
+- a. la copie d'une pièce d'identité valide, lisible et signée ;
+- b. pour les ressortissants étrangers, la copie d'un livret ou d'une autorisation de séjour valide, lisible et signé.
 
 ###### Art. 33 Forme de l'autorisation
 
 <sup>1</sup> La préfecture délivre l'autorisation qui indique :
 
-l'identité du titulaire ;
-
-le point de vente (local, appareil automatique, par internet, point de vente temporaire, point de vente itinérant) ;
-
-le numéro de l'autorisation ;
-
-la date de délivrance ;
-
-la durée de validité de l'autorisation.
+- a. l'identité du titulaire ;
+- b. le point de vente (local, appareil automatique, par internet, point de vente temporaire, point de vente itinérant) ;
+- c. le numéro de l'autorisation ;
+- d. la date de délivrance ;
+- e. la durée de validité de l'autorisation.
 
 ###### Art. 34 Durée de validité
 
@@ -275,7 +270,7 @@ la durée de validité de l'autorisation.
 
 <sup>2</sup> Elle est renouvelable.
 
-###### Art. 35 Vente itinérante de tabac[^14]
+###### Art. 35 Vente itinérante de tabac[^15]
 
 <sup>1</sup> Les personnes titulaires d'une autorisation d'exercer le commerce itinérant peuvent solliciter l'octroi d'une autorisation de vente en détail de tabac sur le territoire du Canton de Vaud.
 
@@ -283,12 +278,12 @@ la durée de validité de l'autorisation.
 
 <sup>3</sup> La demande se fait :
 
-- a. pour les personnes :
-  - auprès de la préfecture du lieu de domicile du vendeur, ou
-  - auprès de la préfecture du lieu de première activité, pour les personnes domiciliées dans un autre canton ou à l'étranger.
+- a. pour les personnes:
+  - 1. auprès de la préfecture du lieu de domicile du vendeur, ou
+  - 2. auprès de la préfecture du lieu de première activité, pour les personnes domiciliées dans un autre canton ou à l'étranger.
 - b. pour les entreprises habilitées :
-  - auprès de la préfecture du lieu de leur siège social, si celui-ci se trouve dans le Canton de Vaud, ou
-  - auprès de la préfecture du lieu de première activité de l'un de leurs vendeurs, pour les entreprises ayant leur siège social dans un autre canton.
+  - 1. auprès de la préfecture du lieu de leur siège social, si celui-ci se trouve dans le Canton de Vaud, ou
+  - 2. auprès de la préfecture du lieu de première activité de l'un de leurs vendeurs, pour les entreprises ayant leur siège social dans un autre canton.
 
 ## Chapitre IV Autorisation délivrée par la commune
 
@@ -311,7 +306,7 @@ la durée de validité de l'autorisation.
 
 ###### Art. 38 Pièces à produire (art. 69 de la loi)
 
-<sup>1</sup> Les pièces de l'article 69, alinéa 1, lettres a) et b) et alinéa 2, de la loi[^15] doivent avoir été établies moins d'un mois avant le dépôt de la demande.
+<sup>1</sup> Les pièces de l'article 69, alinéa 1, lettres a) et b) et alinéa 2, de la loi[^16] doivent avoir été établies moins d'un mois avant le dépôt de la demande.
 
 <sup>2</sup> Un titre de propriété ou un bail d'une durée de trois mois au moins et établissant que le requérant dispose des locaux nécessaires à l'exercice de son activité est joint à la demande.
 
@@ -345,9 +340,9 @@ la durée de validité de l'autorisation.
 
 <sup>1</sup> Outre les cas prévus à l'article 72 de la loi[^1] , ne sont pas soumis à autorisation :
 
-- a. les appareils mis à disposition par les établissements bancaires au sens de la loi fédérale sur les banques et les caisses d'épargne[^16], notamment les bancomats ;
+- a. les appareils mis à disposition par les établissements bancaires au sens de la loi fédérale sur les banques et les caisses d'épargne[^17], notamment les bancomats ;
 - b. les distributeurs électroniques de jeux de loteries ;
-- c. les appareils à sous servant aux jeux de hasard ou aux jeux d'adresse et exploités dans les maisons de jeu au sens de la législation fédérale sur les jeux de hasard[^17].
+- c. les appareils à sous servant aux jeux de hasard ou aux jeux d'adresse et exploités dans les maisons de jeu au sens de la législation fédérale sur les jeux de hasard[^18].
 
 ## Chapitre V Autres autorisations
 
@@ -355,7 +350,7 @@ la durée de validité de l'autorisation.
 
 ###### Art. 45 Champ d'application (art. 75 de la loi)
 
-<sup>1</sup> Les articles 75 à 83 de la loi ne s'appliquent aux établissements bancaires au sens de la loi fédérale sur les banques et les caisses d'épargne[^16] qu'en ce qui concerne les crédits à la consommation non soumis à la loi fédérale sur le crédit à la consommation[^18].
+<sup>1</sup> Les articles 75 à 83 de la loi ne s'appliquent aux établissements bancaires au sens de la loi fédérale sur les banques et les caisses d'épargne[^17] qu'en ce qui concerne les crédits à la consommation non soumis à la loi fédérale sur le crédit à la consommation[^19].
 
 # Titre IV Autres activités économiques (Titre IV de la loi)
 
@@ -371,7 +366,7 @@ la durée de validité de l'autorisation.
 - d. que les risques pour la santé sont accrus pour les personnes présentant des facteurs de sensibilité aux rayonnements ultra-violets (caractéristiques de la peau, maladies, antécédents familiaux) ;
 - e. les précautions d'usage à prendre lors de l'utilisation de tels appareils.
 
-<sup>2</sup> Une directive du département, élaborée en collaboration avec le département en charge de la santé, précise l'information relative à l'alinéa 1, lettres c, d, et e devant figurer sur l'affiche.
+<sup>2</sup> Une directive du département, élaborée en collaboration avec le département en charge de la santé[^2], précise l'information relative à l'alinéa 1, lettres c, d, et e devant figurer sur l'affiche.
 
 # Titre V Surveillance et voies de droit (Titre V de la loi)
 
@@ -383,7 +378,7 @@ la durée de validité de l'autorisation.
 
 ###### Art. 48 Commission d'éthique (art. 98c, al. 2 de la loi)
 
-<sup>1</sup> Par "commission d'éthique" on entend la commission cantonale d'éthique de la recherche sur l'être humain (CER-VD) au sens de la loi sur la santé publique[^19] et de la loi fédérale y afférente.
+<sup>1</sup> Par "commission d'éthique" on entend la commission cantonale d'éthique de la recherche sur l'être humain (CER-VD) au sens de la loi sur la santé publique[^20] et de la loi fédérale y afférente.
 
 <sup>2</sup> Toute modification des dispositions du présent règlement ou de la directive liée aux achats-tests doit être préalablement soumise à cette commission d'éthique.
 
@@ -402,7 +397,7 @@ la durée de validité de l'autorisation.
 - e. des frais supplémentaires d'intervention ;
 - f. des émoluments pour l'élaboration de listes d'entreprises.
 
-###### Art. 50 Montant de l'émolument de délivrance (art. 20 de la loi)[^20]
+###### Art. 50 Montant de l'émolument de délivrance (art. 20 de la loi)[^21]
 
 <sup>1</sup> Le montant de l'émolument de délivrance est forfaitaire et est fixé par type d'autorisation, sur la base de l'échelle suivante :
 
@@ -420,29 +415,21 @@ la durée de validité de l'autorisation.
 
 <sup>1</sup> La décision de refus d'une autorisation est soumise à la perception d'un émolument, conformément au barème de l'article 54, du présent règlement.
 
-###### Art. 52 Emolument de renouvellement (art. 20 de la loi)[^21]
+###### Art. 52 Emolument de renouvellement (art. 20 de la loi)[^22]
 
 <sup>1</sup> Le montant de l'émolument de renouvellement d'une autorisation est forfaitaire et est fixé par type d'autorisation, sur la base de l'échelle suivante :
 
-autorisation pour activité économique présentant un danger pour la sécurité et l'ordre publics (art. 5 de la loi[^1] ) : CHF 250.-
+- a. autorisation pour activité économique présentant un danger pour la sécurité et l'ordre publics (art. 5 de la loi) : CHF 250.-
+- b. ventes aux enchères publiques volontaires : CHF 100.-
+- c. activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant : CHF 250.-
+- d. courtier ou prêteur en crédit : CHF 500.-
+- e. prêt sur gage ou achat à réméré : CHF 250.-
+- f. vente en détail de tabac : CHF 250.-
+- g. commerce d'occasions : CHF 250.-
+- h. par appareil automatique : CHF 100.-
+- i. autorisation globale d'appareils automatiques : CHF 250.-
 
-ventes aux enchères publiques volontaires : CHF 100.-
-
-activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant : CHF 250.-
-
-courtier ou prêteur en crédit : CHF 500.-
-
-prêt sur gage ou achat à réméré : CHF 250.-
-
-vente en détail de tabac : CHF 250.-
-
-commerce d'occasions : CHF 250.-
-
-par appareil automatique : CHF 100.-
-
-autorisation globale d'appareils automatiques : CHF 250.-
-
-###### Art. 53 Emoluments annuels de surveillance (art. 66m de la loi)[^22]
+###### Art. 53 Emoluments annuels de surveillance (art. 66m de la loi)[^23]
 
 <sup>1</sup> Un émolument annuel de surveillance est perçu par la préfecture et la municipalité concernées auprès des titulaires d'autorisation de vente en détail de tabac.
 
@@ -487,7 +474,44 @@ autorisation globale d'appareils automatiques : CHF 250.-
 
 <sup>1</sup> Lorsque la dette reste impayée, une poursuite est introduite. Le département a qualité de mandataire légal du canton tant dans les procédures de recouvrement que dans les procédures associées.
 
-# Titre VII Dispositions finales[^23]
+# Titre VIbis Protection des données[^24]
+
+###### Art. 58a Protection des données[^25]
+
+<sup>1</sup> Les autorités cantonales et communales compétentes pour traiter les données personnelles, y compris sensibles, s'assurent de l'utilité de la démarche dans le cadre de l'accomplissement de leurs tâches.
+
+###### Art. 58b Catégories de données personnelles[^26]
+
+<sup>1</sup> Outre les données, y compris sensibles, prévues à l'article 88e, alinéa 3 LEAE[^1], les catégories de données personnes traitées sont :
+
+- a. les noms, prénoms, date de naissance, lieu de naissance, état civil, nationalités ;
+- b. le numéro AVS à 13 chiffres (NAVS 13) ;
+- c. les filiations ascendante et descendante ;
+- d. les adresses postales et coordonnées de contact (courriel, téléphone) ;
+- e. les profession, employeur, formations ou l'acquisition d'une formation ;
+- f. les autres données nécessaires pour la délivrance et la surveillance des autorisations prévues dans la loi.
+
+###### Art. 58c Système d'information[^27]
+
+<sup>1</sup> Les données, y compris sensibles, sont traitées via un système d'information du département.
+
+<sup>2</sup> Seules les personnes autorisées des autorités cantonales et communales compétentes y ont accès.
+
+<sup>3</sup> Pour le surplus, les exigences de la Direction générale du numérique et des systèmes d'information (DGNSI) en matière de sécurité informatique et de droits d'accès aux systèmes d'information de l'Etat de Vaud sont applicables.
+
+###### Art. 58d Information[^28]
+
+<sup>1</sup> La consultation d'informations relatives aux données portant sur la situation pénale du requérant doit être portée à la connaissance de ce dernier par l'autorité consultante.
+
+###### Art. 58e Conservation, archivage et destruction des données[^29]
+
+<sup>1</sup> Les données sont conservées 10 ans après la clôture du dossier.
+
+<sup>2</sup> A l'échéance de ce délai de 10 ans, les données à archiver sont versées aux archives cantonales selon les règles définies dans le calendrier de conservation.
+
+<sup>3</sup> Les données qui ne sont pas versées aux archives cantonales à l'échéance de leur délai de conservation sont détruites.
+
+# Titre VII Dispositions finales[^30]
 
 ###### Art. 59 Abrogation
 
@@ -498,26 +522,32 @@ autorisation globale d'appareils automatiques : CHF 250.-
 <sup>1</sup> Le Département de l'économie et du sport est chargé de l'exécution du présent règlement qui entre en vigueur le 1er novembre 2014, à l'exception des articles 31 à 34, qui entrent en vigueur le 1er janvier 2016.
 
 [^1]: Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
-[^2]: Historique: Modif. 1 du 28.11.2018 (Abrogation ; entrée en vigueur au 01.07.2018)
-[^3]: Historique: Modif. 1 du 28.11.2018 (Abrogation tArt; entrée en vigueur au 01.07.2018; Abrogation Al. 1; entrée en vigueur au 01.07.2018)
-[^4]: Historique: Modif. 1 du 28.11.2018 (Abrogation tArt; entrée en vigueur au 01.07.2018; Abrogation Al. 1-3; entrée en vigueur au 01.07.2018)
-[^5]: Historique: Modif. 1 du 28.11.2018 (Abrogation tArt; entrée en vigueur au 01.07.2018; Abrogation Al. 1; entrée en vigueur au 01.07.2018)
-[^6]: Historique: Modif. 1 du 28.11.2018 (Abrogation tArt; entrée en vigueur au 01.07.2018; Abrogation Al. 1-2; entrée en vigueur au 01.07.2018)
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 1 du 28.11.2018 (Abrogation ; entrée en vigueur au 01.07.2018)
+[^4]: Historique: Modif. 1 du 28.11.2018 (Abrogation tArt; entrée en vigueur au 01.07.2018; Abrogation Al. 1; entrée en vigueur au 01.07.2018)
+[^5]: Historique: Modif. 1 du 28.11.2018 (Abrogation tArt; entrée en vigueur au 01.07.2018; Abrogation Al. 1-3; entrée en vigueur au 01.07.2018)
+[^6]: Historique: Modif. 1 du 28.11.2018 (Abrogation tArt; entrée en vigueur au 01.07.2018; Abrogation Al. 1; entrée en vigueur au 01.07.2018)
 [^7]: Historique: Modif. 1 du 28.11.2018 (Abrogation tArt; entrée en vigueur au 01.07.2018; Abrogation Al. 1-2; entrée en vigueur au 01.07.2018)
-[^8]: Ordonnance du 10.11.1999 sur l'activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant (RS 221.218.2)
-[^9]: Ordonnance du 04.09.2002 sur le commerce itinérant (RS 943.11)
-[^10]: Historique: Modif. 3 du 03.07.2024 (Modification ; entrée en vigueur au 15.07.2024)
-[^11]: Historique: Modif. 3 du 03.07.2024 (Modification tArt; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Introduction Art. 34a; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
-[^12]: Ordonnance du 27.10.2004 sur les produits du tabac et les produits contenant des succédanés de tabac destinés à être fumés (RS 817.06)
-[^13]: Historique: Modif. 3 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 15.07.2024; Introduction Art. 34a; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
-[^14]: Historique: Modif. 3 du 03.07.2024 (Introduction Art. 34a; entrée en vigueur au 15.07.2024; Modification tArt; entrée en vigueur au 15.07.2024; Modification Al. 1-2; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
-[^15]: Loi du 18.11.1935 sur la police du commerce (BLV 930.01)
-[^16]: Loi fédérale du 08.11.1934 sur les banques et les caisses d’épargne (RS 952.0)
-[^17]: Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
-[^18]: Loi fédérale du 23.03.2001 sur le crédit à la consommation (RS 221.214.1)
-[^19]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[^20]: Historique: Modif. 3 du 03.07.2024 (Introduction Art. 34a; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Modification Al. 1, f; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
+[^8]: Historique: Modif. 1 du 28.11.2018 (Abrogation tArt; entrée en vigueur au 01.07.2018; Abrogation Al. 1-2; entrée en vigueur au 01.07.2018)
+[^9]: Ordonnance du 10.11.1999 sur l'activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant (RS 221.218.2)
+[^10]: Ordonnance du 04.09.2002 sur le commerce itinérant (RS 943.11)
+[^11]: Historique: Modif. 3 du 03.07.2024 (Modification ; entrée en vigueur au 15.07.2024)
+[^12]: Historique: Modif. 3 du 03.07.2024 (Modification tArt; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Introduction Art. 34a; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
+[^13]: Ordonnance du 27.10.2004 sur les produits du tabac et les produits contenant des succédanés de tabac destinés à être fumés (RS 817.06)
+[^14]: Historique: Modif. 3 du 03.07.2024 (Modification Al. 1; entrée en vigueur au 15.07.2024; Introduction Art. 34a; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
+[^15]: Historique: Modif. 3 du 03.07.2024 (Introduction Art. 34a; entrée en vigueur au 15.07.2024; Modification tArt; entrée en vigueur au 15.07.2024; Modification Al. 1-2; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
+[^16]: Loi du 18.11.1935 sur la police du commerce (BLV 930.01)
+[^17]: Loi fédérale du 08.11.1934 sur les banques et les caisses d’épargne (RS 952.0)
+[^18]: Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
+[^19]: Loi fédérale du 23.03.2001 sur le crédit à la consommation (RS 221.214.1)
+[^20]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 [^21]: Historique: Modif. 3 du 03.07.2024 (Introduction Art. 34a; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Modification Al. 1, f; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
-[^22]: Historique: Modif. 3 du 03.07.2024 (Introduction Art. 34a; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Modification Al. 1-2; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
-[^23]: Historique: Modif. 3 du 03.07.2024 (Modification ; entrée en vigueur au 15.07.2024)
-[^24]: Voir l'organigramme de l'Etat de Vaud
+[^22]: Historique: Modif. 3 du 03.07.2024 (Introduction Art. 34a; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Modification Al. 1, f; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
+[^23]: Historique: Modif. 3 du 03.07.2024 (Introduction Art. 34a; entrée en vigueur au 15.07.2024; Introduction Art. 35a; entrée en vigueur au 15.07.2024; Modification Al. 1-2; entrée en vigueur au 15.07.2024; Introduction Art. 59a; entrée en vigueur au 15.07.2024)
+[^24]: Historique: Modif. 2 du 30.03.2022 (Introduction ; entrée en vigueur au 01.05.2022)
+[^25]: Historique: Modif. 2 du 30.03.2022 (Introduction Art. 58a; entrée en vigueur au 01.05.2022)
+[^26]: Historique: Modif. 2 du 30.03.2022 (Introduction tArt; entrée en vigueur au 01.05.2022; Introduction Al. 1; entrée en vigueur au 01.05.2022; Introduction Art. 58b; entrée en vigueur au 01.05.2022)
+[^27]: Historique: Modif. 2 du 30.03.2022 (Introduction Art. 58c; entrée en vigueur au 01.05.2022)
+[^28]: Historique: Modif. 2 du 30.03.2022 (Introduction Art. 58d; entrée en vigueur au 01.05.2022)
+[^29]: Historique: Modif. 2 du 30.03.2022 (Introduction tArt; entrée en vigueur au 01.05.2022; Introduction Al. 1-3; entrée en vigueur au 01.05.2022; Introduction Art. 58e; entrée en vigueur au 01.05.2022)
+[^30]: Historique: Modif. 3 du 03.07.2024 (Modification ; entrée en vigueur au 15.07.2024)
