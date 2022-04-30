@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338"
 title: "Verordnung vom 17. März 1976 über die Schifffahrt auf dem Bodensee (Bodensee-Schifffahrts-Ordnung, BSO)"
 short: "BSO"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1976-1338_1338_1338-20220101-de-xml-2.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338/20220501/de/xml/fedlex-data-admin-ch-eli-cc-1976-1338_1338_1338-20220501-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Schifffahrt auf dem Bodensee
 
 (Bodensee-Schifffahrts-Ordnung, BSO)[^1]
 
-vom 17. März 1976[^2] (Stand am 1. Januar 2022)
+vom 17. März 1976[^2] (Stand am 1. Mai 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -54,20 +54,11 @@ In dieser Verordnung gelten als:
 - m. *«fahrend» oder «in Fahrt befindlich»*: Fahrzeuge, Schwimmkörper oder schwimmende Anlagen, die weder unmittelbar noch mittelbar vor Anker liegen, am Ufer festgemacht oder festgefahren sind;
 - n. *«Nacht»*: der Zeitraum zwischen Sonnenuntergang und Sonnenaufgang;
 - o. *«Tag»*: der Zeitraum zwischen Sonnenaufgang und Sonnenuntergang;
-- p.[^7] *«Sportboot-Richtlinie»*: Richtlinie 94/25/EG[^8];
-- q.[^9]
-  *«wassergefährdende Stoffe»*: Stoffe und Gemische[^10], die:
-  - 1.
-    nach Anhang I Teil 4 der Verordnung (EG) Nr. 1272/2008[^11] als umweltgefährlich eingestuft werden und mit dem Gefahrenpiktogramm GHS09 (Umwelt) sowie mindestens einem der folgenden Gefahrenhinweise zu kennzeichnen sind:
-    - – H400 sehr giftig für Wasserorganismen
-    - – H410 sehr giftig für Wasserorganismen mit langfristiger Wirkung oder
-    - – H411 giftig für Wasserorganismen mit langfristiger Wirkung,
-  - 2.
-    nach der Richtlinie 67/548/EWG[^12] oder der Richtlinie 1999/45/EG[^13] als umweltgefährlich eingestuft werden, mit dem Symbol N, der Gefahrenbezeichnung «umweltgefährlich» und mindestens einem der folgenden Hinweise auf besondere Gefahren, auch in Kombination mit dem R‑Satz 53 (kann in Gewässern langfristig schädliche Wirkungen hervorrufen), zu kennzeichnen sind:
-    - – R50 sehr giftig für Wasserorganismen
-    - – R51 giftig für Wasserorganismen;
-- r.[^14] *«gefährliche Güter»*: Stoffe und Gegenstände, deren Beförderung gemäss der Anlage zum Europäischen Übereinkommen vom 26. Mai 2000[^15] über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN), in der jeweils geltenden Fassung, und gemäss den Anlagen A und B des Europäischen Übereinkommens vom 30. September 1957[^16] über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR), in der jeweils geltenden Fassung, verboten oder nur unter den in diesen Übereinkommen vorgesehenen Bedingungen gestattet ist;
-- s.[^17] *«Fähre»*: ein Fahrzeug, das für den Übersetzverkehr bestimmt ist oder hierfür verwendet wird.
+- p.[^7] *«Sportboot-Richtlinie»:* Richtlinie 2013/53/EU[^8];
+- q.[^9] *«wassergefährdende Stoffe»:* Stoffe und Gemische, die nach Anhang I Teil 4 der Verordnung (EG) Nr. 1272/2008[^10] als umweltgefährlich eingestuft werden und mit dem Gefahrenpiktogramm GHS09 sowie dem Gefahrenhinweis H400, H410 oder H411 zu kennzeichnen sind;
+- r.[^11] «gefährliche Güter»: Stoffe und Gegenstände, deren Beförderung gemäss der Anlage zum Europäischen Übereinkommen vom 26. Mai 2000[^12] über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN), in der jeweils geltenden Fassung, und gemäss den Anlagen A und B des Europäischen Übereinkommens vom 30. September 1957[^13] über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR), in der jeweils geltenden Fassung, verboten oder nur unter den in diesen Übereinkommen vorgesehenen Bedingungen gestattet ist;
+- s.[^14] *«Fähre»*: ein Fahrzeug, das für den Übersetzverkehr bestimmt ist oder hierfür verwendet wird;
+- t.[^15] *«unsichtiges Wetter»:* Bedingung, bei welcher die Sicht durch Nebel, Dunst, Schneefall, Starkregen oder ähnliche Wetterphänomene eingeschränkt ist.
 
 # Zweiter Teil: Verkehrsvorschriften
 
@@ -93,7 +84,9 @@ In dieser Verordnung gelten als:
 
 ###### Art. 1.03 Allgemeine Sorgfaltspflicht
 
-<sup>1</sup> Über die Vorschriften dieser Verordnung hinaus haben die Schiffsführer alle Vorsichtsmassnahmen zu treffen, welche die allgemeine Sorgfaltspflicht oder die berufliche Übung gebieten, um insbesondere
+<sup>1</sup>
+
+Über die Vorschriften dieser Verordnung hinaus haben die Schiffsführer alle Vorsichtsmassnahmen zu treffen, welche die allgemeine Sorgfaltspflicht oder die Praxis der Schifffahrt gebieten, um insbesondere:[^16]
 
 - a. die Gefährdung oder Belästigung von Menschen;
 - b. Beschädigungen anderer Fahrzeuge oder Schwimmkörper, der Ufer und von Anlagen jeder Art in dem Gewässer und an dessen Ufer;
@@ -114,11 +107,11 @@ Bei unmittelbar drohender Gefahr müssen die Schiffsführer alle Massnahmen tref
 
 <sup>2</sup> Die Ladung muss so angeordnet werden, dass sie die Sicherheit des Fahrzeuges und die Sicht vom Steuerstand aus nicht beeinträchtigt.
 
-<sup>3</sup> Eine von der zuständigen Behörde festgesetzte zulässige Personenzahl darf nicht überschritten werden. Wenn die Platzverhältnisse es erlauben, dürfen auf Vergnügungsfahrzeugen drei Kinder unter zwölf Jahren als zwei Erwachsene gerechnet werden. Keinesfalls darf ein Fahrzeug so belastet werden, dass seine Sicherheit beeinträchtigt ist.[^18]
+<sup>3</sup> Eine von der zuständigen Behörde festgesetzte zulässige Personenzahl darf nicht überschritten werden. Wenn die Platzverhältnisse es erlauben, dürfen auf Vergnügungsfahrzeugen drei Kinder unter zwölf Jahren als zwei Erwachsene gerechnet werden. Keinesfalls darf ein Fahrzeug so belastet werden, dass seine Sicherheit beeinträchtigt ist.[^17]
 
-###### Art. 1.06 Urkunden
+###### Art. 1.06[^18] Urkunden
 
-Wenn für den Betrieb eines Fahrzeuges eine Zulassung oder für die Führung eines Fahrzeuges ein Schifferpatent erforderlich ist, müssen die entsprechenden Urkunden an Bord mitgeführt werden. Die Urkunden sind auf Verlangen den Organen der zuständigen Behörde vorzulegen.
+Wenn für den Betrieb eines Fahrzeuges eine Zulassung (Art. 14.01.) oder ein Bootsausweis (Art. 2.01 Abs. 3) oder für die Führung eines Fahrzeuges ein Schifferpatent (Art. 12.02) oder ein Radarpatent (Art. 6.12 Abs. 1 Bst. a) erforderlich ist, müssen die entsprechenden Urkunden an Bord mitgeführt werden. Die Urkunden sind auf Verlangen den Organen der zuständigen Behörde vorzulegen.
 
 ###### Art. 1.07 Schifffahrtshindernisse
 
@@ -135,6 +128,8 @@ Bemerkt der Schiffsführer ein Hindernis, das die Schifffahrt gefährden kann so
 <sup>1</sup> Es ist verboten von Fahrzeugen oder schwimmenden Anlagen aus Stoffe, die das Wasser verunreinigen oder die Eigenschaften des Wassers nachteilig verändern können, in das Gewässer einzubringen oder einzuleiten. Sind derartige Stoffe unbeabsichtigt in das Gewässer gelangt oder drohen sie, in das Gewässer zu gelangen, so muss der Schiffsführer unverzüglich die nächsterreichbare Polizeidienststelle benachrichtigen, sofern er nicht in der Lage ist, die Gefahr oder die Verunreinigung selbst zu beseitigen.
 
 <sup>2</sup> Wenn ein Schiffsführer oder eine Person, unter deren Obhut eine schwimmende Anlage gestellt ist, Kraftstoff, Öl oder sonstige wassergefährdende Stoffe im Gewässer feststellt, ist unverzüglich die nächsterreichbare Polizeidienststelle zu benachrichtigen.
+
+<sup>3</sup> Das Betanken von Fahrzeugen mit eingebautem Tank mittels Kanister oder einem anderen Betankungssystem ist nur mit selbstschliessenden oder manuell regelbaren Systemen zulässig, die ein Überlaufen oder Verschütten des Treibstoffs verhindern.[^19]
 
 ###### Art. 1.10 Schutz vor Lärm, Rauch, Abgas und Geruchsbelästigungen
 
@@ -177,11 +172,13 @@ Die Schiffsführer sowie Personen, unter deren Obhut schwimmende Anlagen gestell
 Jedes Fahrzeug muss mit einem von der Behörde zugeteilten Kennzeichen versehen sein, das auf beiden Seiten des Fahrzeuges an gut sichtbarer Stelle anzubringen ist. Ausgenommen hiervon sind:
 
 - a. Fahrzeuge, deren Länge, gemessen über alles, unter 2,50 m liegt und die nicht mit Maschinenantrieb ausgestattet sind;
-- b. Segelsurfbretter, Paddelboote und Rennruderboote, die nicht mit Maschinenantrieb ausgestattet sind.
+- b.[^20] Segelsurfbretter, Drachensegelbretter, Stand-Up-Paddles, Paddelboote und Rennruderboote, die nicht mit Maschinenantrieb ausgestattet sind.
 
-Fahrzeuge nach Buchstabe b müssen ohne Rücksicht auf ihre Länge den Namen und die Anschrift des Eigentümers oder sonst Verfügungsberechtigten tragen.[^19]
+Fahrzeuge nach Buchstabe b müssen ohne Rücksicht auf ihre Länge den Namen und die Anschrift des Eigentümers oder sonst Verfügungsberechtigten tragen.[^21]
 
-<sup>2</sup> Absatz 1 Satz 1 gilt als erfüllt bei einem Fahrzeug mit amtlichem Kennzeichen, das von einer für andere schiffbare Gewässer zuständigen Behörde eines Vertragsstaates des Übereinkommens 1. Juni 1973[^20] über die Schifffahrt auf dem Bodensee erteilt wurde.
+<sup>2</sup> Absatz 1 Satz 1 gilt als erfüllt bei einem Fahrzeug mit amtlichem Kennzeichen, das von einer für andere schiffbare Gewässer zuständigen Behörde eines Vertragsstaates des Übereinkommens 1. Juni 1973[^22] über die Schifffahrt auf dem Bodensee erteilt wurde.
+
+<sup>3</sup> Über die Zuteilung des Kennzeichens für ein nicht zulassungspflichtiges Fahrzeug wird eine Urkunde (Bootsausweis) ausgestellt; die Artikel 14.02, ausgenommen die Buchstaben f, g, i und l, und 14.07 gelten entsprechend.[^23]
 
 ###### Art. 2.02 Anbringung der Kennzeichen
 
@@ -189,27 +186,53 @@ Die Kennzeichen nach Artikel 2.01 sind in gut lesbaren lateinischen Schriftzeich
 
 ## Abschnitt III: Sichtzeichen der Fahrzeuge
 
-###### Art. 3.01 Lichter
+###### Art. 3.01[^24] Lichter
 
-<sup>1</sup> Die in dieser Verordnung vorgeschriebenen Lichter müssen ihrer Funktion entsprechend sichtbar sein und ein gleichmässiges, ununterbrochenes Licht werfen. Die Lichter müssen so angebracht sein, dass sie den Schiffsführer nicht blenden.[^21]
+<sup>1</sup> Die in dieser Verordnung vorgeschriebenen Lichter müssen ihrer Funktion entsprechend sichtbar sein und ein gleichmässiges, ununterbrochenes Licht werfen. Die Lichter müssen so angebracht sein, dass sie den Schiffsführer nicht blenden und sie dürfen nicht durch feste Aufbauten oder zusätzliche Geräte unter üblichen Betriebsbedingungen verdeckt werden.
 
-<sup>2</sup> Die Sichtweite muss in dunkler Nacht bei klarer Luft etwa betragen:
+<sup>2</sup> In dieser Verordnung gelten als
 
-| Art des Lichtes | weiss | rot oder grün |
-|---|---|---|
-| hell | 4 km | 3 km |
-| gewöhnlich | 2 km | 1,5 km |
+- a. *«Topplicht»* (Buglicht): ein weisses helles Licht, das über einen Horizontbogen von 225° sichtbar sein muss, und zwar 112°30' nach jeder Seite, d. h. von vorne bis beiderseits 22°30' hinter die Querschiffslinie, und nur in diesem Bogen sichtbar sein darf; das Topplicht muss in der Mittellängsebene des Fahrzeuges angebracht sein;
+- b. *«Seitenlichter»:* an Steuerbord ein grünes helles Licht und an Backbord ein rotes, helles Licht, von denen jedes über einen Horizontbogen von 112°30' sichtbar sein muss, d. h. von vorne bis 22°30' hinter die Querschiffslinie, und nur in diesem Bogen sichtbar sein darf; die Seitenlichter müssen in gleicher Höhe über der Wasserlinie angebracht sein;
+- c. *«Hecklicht»:* ein weisses gewöhnliches Licht oder ein weisses, helles Licht, das über einen Horizontbogen von 135° sichtbar sein muss, und zwar 67°30' von hinten nach jeder Seite, und nur in diesem Bogen sichtbar sein darf; das Hecklicht muss so nahe wie möglich am Heck des Fahrzeuges angebracht sein;
+- d. *«Weisses* *Rundumlicht»:* ein weisses, von allen Seiten sichtbares (360°) gewöhnliches Licht; das weisse Rundumlicht muss in der Mittellängsebene des Fahrzeuges angebracht sein;
+- e. *«Kombinations-Seitenlicht»:* eine Leuchte, in der die Seitenlichter zusammengefasst sind; das Kombinations-Seitenlicht muss in der Mittellängsebene des Fahrzeuges angebracht sein;
+- f. *«Dreifarben-Topplicht»:* eine Leuchte, in der die Seitenlichter sowie das Hecklicht zusammengefasst sind; das Dreifarben-Topplicht muss am oder möglichst nahe am Masttopp angebracht sein.
 
-<sup>3</sup>
+Auf Fahrzeugen mit Maschinenantrieb mit einer Rumpflänge von weniger als 12 m darf das Topp- oder das Rundumlicht seitlich aus der Mittellängsebene versetzt angebracht sein, sofern das Anbringen in der Mittellängsebene nicht möglich ist. In diesem Fall muss ein Kombinations-Seitenlicht in der Mittellängsebene des Fahrzeuges oder so nahe wie möglich der Längsebene angebracht sein, in der das seitlich versetzte Topp- oder Rundumlicht montiert ist.
 
-In dieser Verordnung gelten als:
+<sup>3</sup> Die Sichtweite der Lichter hat in dunkler Nacht bei klarer Luft zu betragen:
 
-- a. «Topplicht» (Buglicht): ein weisses, helles Licht, das über einen Horizontbogen von 225° sichtbar sein muss, und zwar 112°30’ nach jeder Seite (d. h. von vorn bis beiderseits 22°30’ hinter die Querschiffslinie), und nur in diesem Bogen sichtbar sein darf;
-- b. «Seitenlichter»: an Steuerbord ein grünes, helles Licht und an Backbord ein rotes, helles Licht, von denen jedes über einen Horizontbogen von 112°30’ sichtbar sein muss (d. h. von vorne bis 22°30’ hinter die Querschiffslinie), und nur in diesem Bogen sichtbar sein darf, wobei sie in gleicher Höhe und in einer Ebene senkrecht zur Längsebene des Fahrzeuges gesetzt werden müssen;
-- c. «Hecklicht»: ein weisses, gewöhnliches Licht oder ein weisses, helles Licht, das über einen Horizontbogen von 135° sichtbar sein muss, und zwar 67°30’ von hinten nach jeder Seite, und nur in diesem Bogen sichtbar sein darf;
-- d. «Weisses Rundumlicht»: ein weisses, von allen Seiten sichtbares (360°), gewöhnliches Licht;
-- e.[^22] «Zweifarben-Leuchte»: eine Leuchte, in der die Seitenlichter zusammengefasst sind und die im vorderen Bereich in der Mittellängsebene des Fahrzeuges anzubringen ist;
-- f.[^23] «Dreifarben-Leuchte»: eine Leuchte, in der die Seitenlichter sowie das Hecklicht zusammengefasst sind und die am Masttopp anzubringen ist.[^24]
+| a. weisses helles Licht | 4 km (2,2 Seemeilen) |
+|---|---|
+| b. rotes oder grünes helles Licht | 3 km (1,6 Seemeilen) |
+| c. weisses gewöhnliches Licht | 2 km (1,1 Seemeilen) |
+| d. rotes oder grünes gewöhnliches Licht | 1,5 km (0,8 Seemeilen) |
+
+<sup>4</sup>
+
+Abweichend von den Absätzen 2 und 3 hat die Sichtweite der Lichter auf Fahrzeugen, die nach dem 30. April 2022 erstmals am Bodensee zugelassen werden, in dunkler Nacht bei klarer Luft zu betragen:
+
+- a. auf Fahrzeugen mit einer Rumpflänge von weniger als 12 m:
+
+| 1. Seitenlichter oder Kombinations-Seitenlicht | 1,85 km (1 Seemeile) |
+|---|---|
+| 2. Topplicht, Hecklicht und weisses Rundumlicht | 3,7 km (2 Seemeilen) |
+| 3. beim Dreifarben-Topplicht |  |
+| – für den Backbord- und Steuerbordsektor | 1,85 km (1 Seemeile) |
+| – für den Hecklichtsektor | 3,7 km (2 Seemeilen) |
+
+- b. auf Fahrzeugen mit einer Rumpflänge von 12 m oder mehr, aber weniger als 20 m:
+
+| 1. Seitenlichter, Kombinations-Seitenlicht, <br>Hecklicht und alle Sektoren des Dreifarben-Topplichtes | 3,7 km (2 Seemeilen) |
+|---|---|
+| 2. Topplicht | 5,55 km (3 Seemeilen) |
+
+- c. auf Fahrzeugen mit einer Rumpflänge von 20 m oder mehr:
+
+| 1. Seitenlichter und Hecklicht | 3,7 km (2 Seemeilen) |
+|---|---|
+| 2. Topplicht | 9,25 km (5 Seemeilen) |
 
 ###### Art. 3.02 Flaggen und Bälle
 
@@ -223,11 +246,13 @@ In dieser Verordnung gelten als:
 
 <sup>2</sup> Es ist verboten, Flaggen und Bälle zu gebrauchen, die geeignet sind, die Sichtbarkeit der in dieser Verordnung vorgesehenen Zeichen zu beeinträchtigen oder deren Erkennbarkeit zu erschweren.
 
-###### Art. 3.04 Ersatzlichter
+###### Art. 3.04[^26] Ersatz und Umrüstung bestehender Lichter
 
-<sup>1</sup> Wenn in dieser Verordnung vorgeschriebene Lichter ausfallen, müssen unverzüglich Ersatzlichter gesetzt werden. Hierbei kann als Ersatzlicht für ein vorgeschriebenes helles Licht ein gewöhnliches Licht geführt werden. Die Lichter mit der vorgeschriebenen Stärke sind so schnell wie möglich wieder zu setzen.
+<sup>1</sup> Fallen in dieser Verordnung vorgeschriebene Lichter aus, so müssen unverzüglich Ersatzlichter gesetzt werden. Hierbei kann als Ersatzlicht für ein vorgeschriebenes helles Licht ein gewöhnliches Licht geführt werden. Die Lichter mit der gemäss Artikel 3.01 Absatz 4 vorgeschriebenen Stärke sind so schnell wie möglich wieder zu setzen.
 
-<sup>2</sup> Ist bei einem Fahrzeug mit Maschinenantrieb das Setzen von Ersatzlichtern nicht unverzüglich möglich, so muss anstelle der Ersatzlichter ein von allen Seiten sichtbares weisses gewöhnliches Licht geführt werden.
+<sup>2</sup> Ist bei einem Fahrzeug mit Maschinenantrieb das Setzen von Ersatzlichtern nicht unverzüglich möglich, so muss anstelle der Ersatzlichter ein weisses Rundumlicht geführt werden.
+
+<sup>3</sup> Bei Fahrzeugen, die vor dem 1. Mai 2022 bereits am Bodensee zugelassen waren und noch nicht über Lichter verfügen, deren Sichtweite den Anforderungen in Artikel 3.01 Absatz 4 entspricht, müssen beim Ausfall eines Lichtes sämtliche Lichter in ihrer Gesamtheit möglichst rasch auf Lichter mit einer Sichtweite umgerüstet werden, die den Anforderungen in Artikel 3.01 Absatz 4 entspricht; eine freiwillige Umrüstung ist bei diesen Fahrzeugen jederzeit möglich.
 
 ###### Art. 3.05 Lampen und Scheinwerfer
 
@@ -236,7 +261,7 @@ Lampen und Scheinwerfer dürfen nicht so gebraucht werden, dass sie
 - a. mit den in dieser Verordnung vorgesehenen Lichtern und Zeichen verwechselt werden oder deren Sichtbarkeit beeinträchtigen können;
 - b. blenden und dadurch die Schifffahrt oder den Verkehr an Land gefährden oder behindern.
 
-###### Art. 3.06[^26] Bezeichnung während der Fahrt bei Nacht <br>oder bei unsichtigem Wetter
+###### Art. 3.06[^27] Bezeichnung während der Fahrt bei Nacht oder bei unsichtigem Wetter
 
 <sup>1</sup>
 
@@ -246,25 +271,51 @@ Fahrzeuge mit Maschinenantrieb müssen während der Fahrt bei Nacht oder bei uns
 - b. Seitenlichter;
 - c. Hecklicht.
 
-<sup>2</sup> Bei Fahrzeugen der Berufsfischer und bei Vergnügungsfahrzeugen mit Maschinenantrieb können anstelle der hellen Lichter auch gewöhnliche Lichter geführt, die Seitenlichter durch eine Zweifarbenleuchte und Topplicht und Hecklicht durch ein weisses Rundumlicht ersetzt werden.
+<sup>2</sup> Bei Fahrzeugen der Berufsfischer und Vergnügungsfahrzeugen mit Maschinenantrieb, die vor dem 1. Mai 2022 bereits am Bodensee zugelassen waren und noch nicht über Lichter verfügen, deren Sichtweite den Anforderungen in Artikel 3.01 Absatz 4 entspricht, können anstelle der hellen Lichter auch gewöhnliche Lichter, anstelle der Seitenlichter ein Kombinations-Seitenlicht und anstelle von Topplicht und Hecklicht ein weisses Rundumlicht geführt werden.
 
-<sup>3</sup> Bei Fahrzeugen mit Maschinenantrieb bis 4,4 kW, Fahrzeugen der Berufsfischer am Netz, Vergnügungsfahrzeugen und Fahrzeugen der Berufsfischer mit Zulassungsbeschränkung für die Strecke zwischen Stein am Rhein (Brücke) und Schaffhausen, deren Maschinenleistung nicht mehr als 30 kW beträgt, ist ein weisses Rundumlicht ausreichend.
+<sup>3</sup>
 
-<sup>4</sup> Fahrzeuge ohne Maschinenantrieb müssen während der Fahrt bei Nacht und bei unsichtigem Wetter Seitenlichter und ein Hecklicht oder eine Zweifarben-Leuchte und ein Hecklicht oder ein weisses Rundumlicht führen.
+Ein weisses Rundumlicht ist ausreichend auf:
 
-<sup>5</sup> Bei Segelfahrzeugen mit oder ohne Maschinenantrieb können die Seitenlichter und das Hecklicht durch eine Dreifarben-Leuchte ersetzt werden.
+- a. Fahrzeugen, deren Antriebsleistung nicht mehr als 4.4 kW beträgt;
+- b. Vergnügungsfahrzeugen, deren Rumpflänge 7 m und deren Geschwindigkeit über Grund 13 km/h (7 Knoten) nicht übersteigt, sofern dies in der Zulassungsurkunde eingetragen ist;
+- c. Fahrzeugen der Berufsfischer am Netz; und
+- d. Fahrzeugen der Berufsfischer und Vergnügungsfahrzeugen mit Zulassungsbeschränkung auf der Strecke zwischen Stein am Rhein (Brücke) und Schaffhausen, deren Maschinenleistung nicht mehr als 30 kW beträgt.
 
-###### Art. 3.07 Zusätzliche Bezeichnung der Vorrangfahrzeuge <br>während der Fahrt bei Nacht oder bei unsichtigem Wetter[^27]
+<sup>4</sup>
 
-Vorrangfahrzeuge müssen ausser den nach Artikel 3.06 vorgeschriebenen Lichtern ein von allen Seiten sichtbares grünes helles Licht an geeigneter Stelle und mindestens 1m höher als das Topplicht (Buglicht) nach Artikel 3.06 Absatz 1 Buchstabe a führen.
+Vergnügungsfahrzeuge mit Maschinenantrieb können bei Nacht und bei unsichtigem Wetter führen:
 
-###### Art. 3.08 Bezeichnung der Fahrzeuge und schwimmenden Anlagen <br>beim Stillliegen bei Nacht oder bei unsichtigem Wetter[^28]
+- a. Seitenlichter, ein Topplicht und ein Hecklicht;
+- b. ein Kombinations-Seitenlicht, ein Topplicht und ein Hecklicht;
+- c. ein Kombinations-Seitenlicht und ein weisses Rundumlicht; oder
+- d. Seitenlichter und ein weisses Rundumlicht.
 
-<sup>1</sup> Wenn Fahrzeuge und schwimmende Anlagen bei Nacht oder bei unsichtigem Wetter stillliegen, müssen sie ein von allen Seiten sichtbares weisses gewöhnliches Licht führen.[^29]
+Segelfahrzeuge mit Maschinenantrieb mit Lichterführung gemäss Buchstabe a können anstelle der Seitenlichter und des Hecklichtes ein Dreifarben-Topplicht führen.
+
+<sup>5</sup> Fahrzeuge ohne Maschinenantrieb müssen bei Nacht und bei unsichtigem Wetter ein weisses Rundumlicht führen.
+
+<sup>6</sup>
+
+Segelfahrzeuge, die nur unter Segel fahren, müssen bei Nacht und bei unsichtigem Wetter führen:
+
+- a. Seitenlichter und ein Hecklicht;
+- b. ein Kombinations-Seitenlicht und ein Hecklicht;
+- c. ein Dreifarben-Topplicht;
+- d. ein weisses Rundumlicht; oder
+- e. Seitenlichter, Hecklicht und zwei senkrecht übereinander angebrachte Rundumlichter an der am besten sichtbaren Stelle, das obere rot, das untere grün.
+
+###### Art. 3.07[^28] Zusätzliche Bezeichnung der Vorrangfahrzeuge während der Fahrt bei Nacht oder bei unsichtigem Wetter
+
+Vorrangfahrzeuge müssen ausser den nach Artikel 3.06 vorgeschriebenen Lichtern ein grünes helles Rundumlicht an geeigneter Stelle und mindestens 1 m höher als das Topplicht (Buglicht) nach Artikel 3.06 Absatz 1 Buchstabe a führen.
+
+###### Art. 3.08[^29] Bezeichnung der Fahrzeuge und schwimmenden Anlagen beim Stillliegen bei Nacht oder bei unsichtigem Wetter
+
+<sup>1</sup> Liegen Fahrzeuge und schwimmende Anlagen bei Nacht oder bei unsichtigem Wetter still, so müssen sie ein weisses Rundumlicht führen.
 
 <sup>2</sup> Absatz 1 gilt nicht für Fahrzeuge und schwimmende Anlagen, die sich an einem behördlich zugelassenen Liegeplatz befinden oder die unmittelbar oder mittelbar am Ufer festgemacht sind.
 
-<sup>3</sup> Fahrzeuge und schwimmende Anlagen, deren Verankerungen die Schifffahrt gefährden können, müssen ausser dem nach Absatz 1 vorgeschriebenen Licht mindestens 1m unter diesem ein zweites, von allen Seiten sichtbares weisses gewöhnliches Licht führen. Soweit es die Sicherheit der Schifffahrt erfordert, sind ausserdem die Verankerungen einzeln mit weissen Lichtern zu kennzeichnen.
+<sup>3</sup> Fahrzeuge und schwimmende Anlagen, deren Verankerungen die Schifffahrt gefährden können, müssen ausser dem nach Absatz 1 vorgeschriebenen Licht mindestens 1 m unter diesem ein zweites, weisses Rundumlicht führen. Soweit es die Sicherheit der Schifffahrt erfordert, sind ausserdem die Verankerungen einzeln mit weissen Lichtern zu kennzeichnen.
 
 ###### Art. 3.09[^30] Tagbezeichnung der Vorrangfahrzeuge während der Fahrt
 
@@ -298,7 +349,9 @@ Die in dieser Verordnung vorgesehenen Schallzeichen (Anlage A) müssen in Tönen
 
 ###### Art. 4.02 Schallzeichen der Fahrzeuge
 
-<sup>1</sup> Vorbehaltlich der in dieser Verordnung sonst vorgeschriebenen Schallzeichen müssen Fahrzeuge mit Maschinenantrieb, wenn die Sicherheit der Schifffahrt dies erfordert, die nachstehenden Schallzeichen geben. Dabei bedeutet
+<sup>1</sup>
+
+Vorbehaltlich der in dieser Verordnung sonst vorgeschriebenen Schallzeichen müssen Fahrzeuge mit Maschinenantrieb, wenn die Sicherheit der Schifffahrt dies erfordert, die nachstehenden Schallzeichen geben. Dabei bedeutet:
 
 - a. ein langer Ton: «Achtung» oder «Ich halte meinen Kurs bei»;
 - b. ein kurzer Ton: «Ich richte meinen Kurs nach Steuerbord»;
@@ -377,16 +430,18 @@ Fahrzeugen, die das blaue Blinklicht nach Artikel 3.12 zeigen, müssen andere Fa
 
 <sup>4</sup> Abweichend von Absatz 3 kann der Schiffsführer ausnahmsweise, insbesondere bei Landemanövern, verlangen, dass die Vorbeifahrt Steuerbord an Steuerbord stattfindet, wenn er sich vergewissert hat, dass dies ohne Gefahr möglich ist. In diesem Fall sind zwei kurze Töne zu geben. Das entgegenkommende Fahrzeug hat gleichfalls zwei kurze Töne zu geben und an Steuerbord den erforderlichen Raum zu lassen.
 
-###### Art. 6.05 Ausweichpflichtige Fahrzeuge
+###### Art. 6.05[^41] Ausweichpflichtige Fahrzeuge
 
-Abweichend von Artikel 6.04 und unbeschadet des Artikels 6.03 müssen beim Begegnen und Überholen ausweichen
+Abweichend von Artikel 6.04 und unbeschadet des Artikels 6.03 müssen beim Begegnen und Überholen ausweichen:
 
-- a. den Vorrangfahrzeugen und Schleppverbänden alle anderen Fahrzeuge;
-- b. den Fahrzeugen der Berufsfischer, welche den Ball nach Artikel 3.10 Absatz 1 führen, alle Fahrzeuge, ausgenommen Vorrangfahrzeuge und Schleppverbände;
-- c. den Segelfahrzeugen alle Fahrzeuge, ausgenommen Vorrangfahrzeuge, Schleppverbände und Fahrzeuge der Berufsfischer, welche den Ball nach Artikel 3.10 Absatz 1 führen;
-- d. den Ruderbooten Fahrzeuge mit Maschinenantrieb, ausgenommen Vorrangfahrzeuge, Schleppverbände sowie Fahrzeuge der Berufsfischer, welche den Ball nach Artikel 3.10 Absatz 1 führen.
+- a. den Vorrangfahrzeugen und Schleppverbänden: alle anderen Fahrzeuge;
+- b. den Güterschiffen: alle Fahrzeuge, ausgenommen Vorrangfahrzeuge und Schleppverbände;
+- c. den Fahrzeugen der Berufsfischer, welche den Ball nach Artikel 3.10 Absatz 1 führen: alle Fahrzeuge, ausgenommen Vorrangfahrzeuge, Schleppverbände und Güterschiffe;
+- d. den Segelfahrzeugen: alle Fahrzeuge, ausgenommen Vorrangfahrzeuge, Schleppverbände, Güterschiffe und Fahrzeuge der Berufsfischer, welche den Ball nach Artikel 3.10 Absatz 1 führen;
+- e. den Ruderbooten: Fahrzeuge mit Maschinenantrieb, ausgenommen Vorrangfahrzeuge, Schleppverbände, Güterschiffe sowie Fahrzeuge der Berufsfischer, welche den Ball nach Artikel 3.10 Absatz 1 führen;
+- f. allen anderen Fahrzeugen: Segelsurfbretter und Drachensegelbretter.
 
-###### Art. 6.06[^41] Verhalten gegenüber Vorrangfahrzeugen, Schleppverbänden, <br>Fahrzeugen der Berufsfischer und Tauchern
+###### Art. 6.06[^42] Verhalten gegenüber Vorrangfahrzeugen, Schleppverbänden, <br>Fahrzeugen der Berufsfischer und Tauchern
 
 <sup>1</sup> Gegenüber Vorrangfahrzeugen, Schleppverbänden, Fahrzeugen der Berufsfischer, welche den Ball nach Artikel 3.10 Absatz 1 führen, sowie nach Artikel 3.13 gekennzeichneten Fahrzeugen, Bojen oder Stellen an Land, müssen andere Fahrzeuge einen Abstand von mindestens 50 m einhalten.
 
@@ -398,7 +453,7 @@ Abweichend von Artikel 6.04 und unbeschadet des Artikels 6.03 müssen beim Begeg
 
 Nähern sich zwei Segelfahrzeuge einander so, dass die Gefahr eines Zusammenstosses nicht auszuschliessen ist, müssen sie abweichend von Artikel 6.04 Absätze 2 und 3 wie folgt ausweichen:
 
-- a.[^42] wenn sie den Wind nicht von derselben Seite haben, muss das Fahrzeug, das den Wind von Backbord hat, dem anderen ausweichen (Backbordbug vor Steuerbordbug);
+- a.[^43] wenn sie den Wind nicht von derselben Seite haben, muss das Fahrzeug, das den Wind von Backbord hat, dem anderen ausweichen (Backbordbug vor Steuerbordbug);
 - b. wenn sie den Wind von derselben Seite haben, muss das luvseitige dem leeseitigen ausweichen; dabei ist Luvseite die Seite, von der der Wind kommt, Leeseite die Seite, auf der sich das Grossegel befindet.
 
 ###### Art. 6.08 Verhalten beim Ausweichen
@@ -415,7 +470,7 @@ Fahrzeuge, die ausweichpflichtig sind, müssen den anderen Fahrzeugen den für d
 
 <sup>1</sup> Fahrzeuge dürfen nur in einen Hafen einfahren oder aus ihm ausfahren, wenn diese Manöver ohne Gefährdung oder Behinderung anderer Fahrzeuge ausgeführt werden können.
 
-<sup>2</sup> Fahrzeuge, die aus einem Hafen ausfahren, haben gegenüber den einfahrenden den Vorrang. Sie müssen das Ausfahren rechtzeitig durch Abgabe eines langen Tones ankündigen; davon kann abgesehen werden, wenn eine Gefährdung anderer Fahrzeuge nicht zu befürchten ist. Vorrangfahrzeuge, Schleppverbände und Fahrzeuge, die bei Not oder bei stürmischem Wind oder hohem Wellengang im Hafen Schutz suchen müssen, haben unbeschadet von Artikel 6.03 den Vorrang vor anderen Fahrzeugen, wenn sie die Einfahrt rechtzeitig durch Abgabe von drei langen Tönen ankündigen. Beim Zusammentreffen gleichberechtigter Fahrzeuge hat das ausfahrende in jedem Fall den Vorrang.[^43]
+<sup>2</sup> Fahrzeuge, die aus einem Hafen ausfahren, haben gegenüber den einfahrenden den Vorrang. Sie müssen das Ausfahren rechtzeitig durch Abgabe eines langen Tones ankündigen; davon kann abgesehen werden, wenn eine Gefährdung anderer Fahrzeuge nicht zu befürchten ist. Vorrangfahrzeuge, Schleppverbände und Fahrzeuge, die bei Not oder bei stürmischem Wind oder hohem Wellengang im Hafen Schutz suchen müssen, haben unbeschadet von Artikel 6.03 den Vorrang vor anderen Fahrzeugen, wenn sie die Einfahrt rechtzeitig durch Abgabe von drei langen Tönen ankündigen. Beim Zusammentreffen gleichberechtigter Fahrzeuge hat das ausfahrende in jedem Fall den Vorrang.[^44]
 
 <sup>3</sup> Fahrzeuge, die nicht in den Hafen einfahren wollen, dürfen sich in dem für das Ein- oder Ausfahren anderer Fahrzeuge erforderlichen Bereich des Fahrwassers vor der Hafeneinfahrt nicht aufhalten.
 
@@ -425,13 +480,13 @@ Fahrzeuge, die ausweichpflichtig sind, müssen den anderen Fahrzeugen den für d
 
 ###### Art. 6.11 Einschränkungen der Schifffahrt
 
-<sup>1</sup> Fahrzeuge mit Maschinenantrieb, ausgenommen solche mit elektrischem Antrieb bis zu einer Leistung von 2 kW, dürfen nicht näher als 300 m an das Ufer oder einen dem Ufer vorgelagerten Schilfgürtel heranfahren (Uferzone), es sei denn, um an oder abzulegen oder um stillzuliegen.[^44] Sie müssen dabei mit Ausnahme der Vorrangfahrzeuge und der Schleppverbände den kürzesten Weg nehmen und dürfen nicht schneller als 10 km/h fahren. Wo sich in Engstellen die Uferzonen berühren oder überschneiden, dürfen Fahrzeuge im Sinne des Satzes 1 im Bereich der Mitte des Gewässers, jedoch nicht schneller als 10 km/h, fahren; soweit Untiefen dies nicht zulassen, ist der nach den Umständen grösstmögliche Abstand vom Ufer einzuhalten.
+<sup>1</sup> Fahrzeuge mit Maschinenantrieb, ausgenommen solche mit elektrischem Antrieb bis zu einer Leistung von 2 kW, dürfen nicht näher als 300 m an das Ufer oder einen dem Ufer vorgelagerten Schilfgürtel heranfahren (Uferzone), es sei denn, um an oder abzulegen oder um stillzuliegen.[^45] Sie müssen dabei mit Ausnahme der Vorrangfahrzeuge und der Schleppverbände den kürzesten Weg nehmen und dürfen nicht schneller als 10 km/h fahren. Wo sich in Engstellen die Uferzonen berühren oder überschneiden, dürfen Fahrzeuge im Sinne des Satzes 1 im Bereich der Mitte des Gewässers, jedoch nicht schneller als 10 km/h, fahren; soweit Untiefen dies nicht zulassen, ist der nach den Umständen grösstmögliche Abstand vom Ufer einzuhalten.
 
 <sup>2</sup> Absatz 1 gilt mit Ausnahme der Geschwindigkeitsbeschränkung nicht für Fahrzeuge der Berufsfischer, welche den Ball nach Artikel 3.10 Absatz 1 führen.
 
-<sup>3</sup> Bestände von Wasserpflanzen wie Schilf, Binsen und Seerosen dürfen nicht befahren werden. Soweit die örtlichen Verhältnisse nicht entgegenstehen (z. B. Hafeneinfahrten oder Engstellen) ist ein Mindestabstand von 25 m einzuhalten; dies gilt nicht für Fahrzeuge der Berufsfischer.[^45]
+<sup>3</sup> Bestände von Wasserpflanzen wie Schilf, Binsen und Seerosen dürfen nicht befahren werden. Soweit die örtlichen Verhältnisse nicht entgegenstehen (z. B. Hafeneinfahrten oder Engstellen) ist ein Mindestabstand von 25 m einzuhalten; dies gilt nicht für Fahrzeuge der Berufsfischer.[^46]
 
-###### Art. 6.12[^46] Radarfahrt
+###### Art. 6.12[^47] Radarfahrt
 
 <sup>1</sup>
 
@@ -443,15 +498,15 @@ Bei der Führung eines Fahrzeuges kann Radar als Navigationshilfe verwendet werd
 
 <sup>2</sup> Verfügt das Fahrzeug über einen Radar-Einpersonen-Steuerstand, so ist die Anwesenheit einer zweiten Person im Steuerstand nach Absatz 1 Buchstabe b nicht erforderlich.
 
-###### Art. 6.13 Fahrt bei unsichtigem Wetter, Starkwind und Sturm[^47]
+###### Art. 6.13 Fahrt bei unsichtigem Wetter, Starkwind und Sturm[^48]
 
-<sup>1</sup> Bei unsichtigem Wetter (z. B. Nebel, Schneetreiben) dürfen Fahrzeuge, welche die nach Artikel 6.14 vorgeschriebenen Schallzeichen nicht geben können, nicht ausfahren. Befinden sich solche Fahrzeuge beim Eintreten unsichtigen Wetters auf dem Gewässer, so müssen sie die Häfen oder die Nähe des Ufers so rasch aufsuchen, als es die Umstände zulassen.
+<sup>1</sup> Bei unsichtigem Wetter dürfen Fahrzeuge, welche die nach Artikel 6.14 vorgeschriebenen Schallzeichen nicht geben können, nicht ausfahren. Befinden sich solche Fahrzeuge beim Eintreten unsichtigen Wetters auf dem Gewässer, so müssen sie die Häfen oder die Nähe des Ufers so rasch aufsuchen, als es die Umstände zulassen.[^49]
 
-<sup>2</sup> Bei unsichtigem Wetter müssen Fahrzeuge, bei denen die Entfernung zwischen Steuerstand und Bug mehr als 15 m beträgt, Radar nach Artikel 6.12 benützen. Andere Fahrzeuge müssen ihre Geschwindigkeit entsprechend der verminderten Sicht herabsetzen; dies gilt nicht für Fahrzeuge, die sich in Radarfahrt nach Artikel 6.12 befinden.[^48]
+<sup>2</sup> Bei unsichtigem Wetter müssen Fahrzeuge, bei denen die Entfernung zwischen Steuerstand und Bug mehr als 15 m beträgt, Radar nach Artikel 6.12 benützen. Andere Fahrzeuge müssen ihre Geschwindigkeit entsprechend der verminderten Sicht herabsetzen; dies gilt nicht für Fahrzeuge, die sich in Radarfahrt nach Artikel 6.12 befinden.[^50]
 
-<sup>3</sup> …[^49]
+<sup>3</sup> Der Schiffsführer eines Fahrzeuges, der ein anderes Schiff lediglich durch Radar ortet, muss feststellen, ob sich die Gefahr einer Kollision beider Schiffe ergeben könnte. Ist dies der Fall, so muss er unverzüglich Funkkontakt aufnehmen. Kann der Sprechfunkkontakt mit dem anderen Fahrzeug nicht aufgenommen werden, so ist das Schallzeichen gemäss Artikel 4.02 Absatz 1 Buchstabe a zu geben und sind weitere geeignete Massnahmen zur Kollisionsverhütung zu treffen.[^51]
 
-<sup>4</sup> Bereits bei Starkwind- und Sturmwarnung (Anlage B Buchstaben H.1 und H.2) muss der Schiffsführer die durch die Umstände gebotenen Massnahmen treffen (Artikel 1.03 und 1.04).[^50]
+<sup>4</sup> Bereits bei Starkwind- und Sturmwarnung (Anlage B Buchstaben H.1 und H.2) muss der Schiffsführer die durch die Umstände gebotenen Massnahmen treffen (Artikel 1.03 und 1.04).[^52]
 
 ###### Art. 6.14 Schallzeichen während der Fahrt bei unsichtigem Wetter
 
@@ -463,21 +518,21 @@ Bei der Führung eines Fahrzeuges kann Radar als Navigationshilfe verwendet werd
 
 <sup>4</sup> Fahrzeuge, die Radar als Navigationshilfe verwenden, können auf die Abgabe der in den Absätzen 1 und 2 vorgeschriebenen Schallzeichen verzichten, wenn durch Radarbeobachtung sichergestellt ist, dass die Gefahr eines Zusammenstosses mit anderen Fahrzeugen ausgeschlossen ist.
 
-###### Art. 6.15 Fahren mit Wasserski oder ähnlichen Geräten
+###### Art. 6.15[^53] Fahren mit Wasserski oder ähnlichen Geräten
 
-<sup>1</sup> Das Fahren mit Wasserski oder ähnlichen Geräten ist nur bei Tag und klarer Sicht gestattet.
+<sup>1</sup> Das Fahren mit Wasserski oder ähnlichen Geräten, ist nur bei Tag und klarer Sicht gestattet, darunter fallen auch Geräte wie Wakesurfbretter, die auf der Heckwelle eines vorausfahrenden Fahrzeuges fahren.
 
 <sup>2</sup> In der Uferzone ist das Fahren mit Wasserski oder ähnlichen Geräten verboten. Die zuständige Behörde kann Ausnahmen für bestimmte Bereiche (Startgassen) zulassen und dabei auch die zulässige Geschwindigkeit abweichend von Artikel 6.11 Absatz 1 regeln.
 
-<sup>3</sup> Der Schiffsführer des schleppenden Fahrzeuges muss in Begleitung einer geeigneten Person sein, die das Schleppseil und den Wasserskifahrer zu beobachten hat.
+<sup>3</sup> Der Schiffsführer des vorausfahrenden Fahrzeuges muss in Begleitung einer geeigneten Person sein, die das Schleppseil und den Wassersportler beobachtet.
 
-<sup>4</sup> Das schleppende Fahrzeug und der Wasserskifahrer müssen einen Abstand von mindestens 50 m von anderen Fahrzeugen und von Badenden halten. Das Schleppseil darf nicht elastisch sein und nicht leer im Wasser nachgezogen werden.
+<sup>4</sup> Das vorausfahrende Fahrzeug und der Wassersportler müssen einen Abstand von mindestens 50 m von anderen Fahrzeugen und von Badenden halten. Das Schleppseil darf nicht elastisch sein und nicht leer im Wasser nachgezogen werden.
 
-<sup>5</sup> Das gleichzeitige Schleppen von mehr als zwei Wasserskifahrern ist verboten.
+<sup>5</sup> Das gleichzeitige Schleppen von mehr als zwei Wassersportlern ist verboten.
 
-<sup>6</sup> Das Schleppen von Flugkörpern (Flugdrachen, Drachenfallschirmen und ähnlichen Geräten) ist verboten.
+<sup>6</sup> Das Schleppen von Flugkörpern, wie Flugdrachen, Drachenfallschirmen und ähnlichen Geräten, ist verboten
 
-<sup>7</sup> Das Fahren mit Aqua-Scootern, Jet-Bikes und ähnlichen Schwimmkörpern ist verboten.[^51]
+<sup>7</sup> Das Fahren mit Aqua-Scootern, Wassermotorrädern oder ähnlichen Schwimmkörpern jeglicher Antriebsart sowie der Betrieb von Sportgeräten mit Wasserstrahlantrieb, der von einem anderen Fahrzeug oder Schwimmkörper zur Verfügung gestellt wird, ist verboten.
 
 ###### Art. 6.16 Fahrzeuge in Not
 
@@ -493,30 +548,33 @@ Ein in Not befindliches Fahrzeug kann Hilfe herbeirufen durch
 
 <sup>1</sup> Ausserhalb der Häfen, der Landestellen und anderer für die Schifffahrt zugelassener Anlagen dürfen Fahrzeuge und schwimmende Anlagen länger als 24 Stunden nur stilliegen, wenn es die zuständige Behörde allgemein oder für den Einzelfall erlaubt. Dies gilt nicht für schwimmende Geräte bei der Arbeit.
 
-<sup>2</sup> Unbeschadet des Absatzes 1 müssen Fahrzeuge und schwimmende Anlagen ihren Liegeplatz so wählen, dass sie die Schifffahrt, insbesondere die Vorrangfahrzeuge, nicht behindern.[^52]
+<sup>2</sup> Unbeschadet des Absatzes 1 müssen Fahrzeuge und schwimmende Anlagen ihren Liegeplatz so wählen, dass sie die Schifffahrt, insbesondere die Vorrangfahrzeuge, nicht behindern.[^54]
 
 <sup>3</sup> Stilliegende Fahrzeuge und schwimmende Anlagen müssen genügend sicher verankert oder festgemacht werden, wobei der Wellenschlag und die Sogwirkung bei der Vorbeifahrt anderer Fahrzeuge zu berücksichtigen sind. Sie müssen den Wasserstandsschwankungen folgen können.
 
-## Abschnitt VIII:[^53] Wassergefährdende Stoffe und gefährliche Güter
+## Abschnitt VIII:[^55] Wassergefährdende Stoffe und gefährliche Güter
 
-###### Art. 8.01[^54] Grundsätzliches Beförderungsverbot
+###### Art. 8.01[^56] Grundsätzliches Beförderungsverbot
 
 Die Beförderung von wassergefährdenden Stoffen und von gefährlichen Gütern ist verboten.
 
-###### Art. 8.02[^55] Ausnahmen für die Beförderung von gefährlichen Gütern, die als wassergefährdende Stoffe zu behandeln sind
+###### Art. 8.02[^57] Ausnahmen für die Beförderung von gefährlichen Gütern, die als wassergefährdende Stoffe zu behandeln sind
 
-Artikel 8.01 gilt nicht für die Beförderung von wassergefährdenden Stoffen und gefährlichen Gütern nach:
+Artikel 8.01 gilt nicht für die Beförderung von wassergefährdenden Stoffen und gefährlichen Gütern:
 
-- a. Unterabschnitt 1.1.3.1 Buchstabe a der Anlage zum ADN[^56]; und
-- b. Unterabschnitt 1.1.3.3 der Anlage zum ADN, wobei der Begriff Fahrzeug nach der vorliegenden Verordnung dem Begriff Schiff nach der Anlage zum ADN gleichgestellt ist.
+- a. gemäss Unterabschnitt 1.1.3.1 Buchstabe a und 1.1.3.7 der Anlage zum ADN[^58], wobei die Bestimmungen auch für Beförderungen durch Fahrgäste und Besatzungsmitglieder anwendbar sind;
+- b. gemäss Unterabschnitt 1.1.3.3 der Anlage zum ADN, wobei der Begriff Fahrzeug nach der vorliegenden Verordnung dem Begriff Schiff im ADN gleichgestellt ist;
+- c. deren Beförderung gemäss den Sondervorschriften in Abschnitt 3.3.1 der Anlage zum ADN nicht den übrigen Vorschriften des ADN unterliegt.
 
-###### Art. 8.03[^57] Ausnahmen für die Beförderung von gefährlichen Gütern, <br>die nicht als wassergefährdende Stoffe zu behandeln sind
+###### Art. 8.03[^59] Ausnahmen für die Beförderung von gefährlichen Gütern, die nicht als wassergefährdende Stoffe zu behandeln sind
 
 Artikel 8.01 gilt nicht für die Beförderung der folgenden gefährlichen Güter, sofern es nicht wassergefährdende Stoffe sind und sie mit Kraftfahrzeugen auf für die Beförderung von gefährlichen Gütern zugelassenen Fähren transportiert werden:
 
-- a. Güter nach Unterabschnitt 1.1.3.1 Buchstaben b, c und e der Anlage A zum ADR[^58];
-- b. Güter nach Unterabschnitt 1.1.3.2 Buchstaben a, b, d, e und f der Anlage A zum ADR; und
-- c. Güter nach Unterabschnitt 1.1.3.3 der Anlage A zum ADR.
+- a. Güter nach Unterabschnitt 1.1.3.1 Buchstaben c und e der Anlage A zum ADR[^60];
+- b. Güter nach Unterabschnitt 1.1.3.2 Buchstaben a und d–f der Anlage A zum ADR;
+- c. Güter nach Unterabschnitt 1.1.3.3 Anlage A zum ADR;
+- d. gemäss Unterabschnitt 1.1.3.7 der Anlage A zum ADR;
+- e. deren Beförderung gemäss den Sondervorschriften in Abschnitt 3.3.1 der Anlage B zum ADR nicht den übrigen Vorschriften des ADR unterliegt.
 
 ## Abschnitt IX: Fahrgastschifffahrt
 
@@ -555,14 +613,14 @@ Auf Fahrgastschiffen ist an gut sichtbarer Stelle die höchstzulässige Anzahl d
 Die Vorschriften dieses Abschnittes gelten für:
 
 - a. den Alten Rhein von der Brücke Rheineck-Gaissau bis zur Mündung in den Bodensee (Ende Spundwand);
-- b.[^59] die Strecke vom Frauenpfahl in der Konstanzer Bucht bis zur Landestelle Ermatingen;
-- c.[^60] die Strecke von der Linie Landestelle Oehningen/oberste Steganlage Eschenz oberhalb der Stiegener Enge bis zur Strassenbrücke Schaffhausen-Feuerthalen.
+- b.[^61] die Strecke vom Frauenpfahl in der Konstanzer Bucht bis zur Landestelle Ermatingen;
+- c.[^62] die Strecke von der Linie Landestelle Oehningen/oberste Steganlage Eschenz oberhalb der Stiegener Enge bis zur Strassenbrücke Schaffhausen-Feuerthalen.
 
 ###### Art. 10.02 Ausgenommene Vorschriften
 
 <sup>1</sup> Auf den Strecken nach Artikel 10.01 gilt der Vorrang nach Artikel 6.05 Buchstabe a nur für Fahrgastschiffe.
 
-<sup>2</sup> Auf den Strecken nach Artikel 10.01 gelten Artikel 6.05 Buchstaben b–d sowie Artikel 6.11 Absätze 1 und 2 nicht.
+<sup>2</sup> Auf den Strecken nach Artikel 10.01 gelten die Artikel 6.05 Buchstaben b–f und 6.11 Absätze 1 und 2 nicht.[^63]
 
 <sup>3</sup> Auf den Strecken nach Artikel 10.01 Buchstaben b und c gilt Artikel 6.07 nicht.
 
@@ -574,9 +632,9 @@ Die zulässige Höchstgeschwindigkeit beträgt, jeweils gegen das Ufer gemessen,
 
 - a. nach Artikel 10.01 Buchstabe a 10 km/h;
 - b. nach Artikel 10.01 Buchstabe b 10 km/h;
-- c.[^61] nach Artikel 10.01 Buchstabe c 10 km/h in der Bergfahrt und 20 km/h in der Talfahrt.
+- c.[^64] nach Artikel 10.01 Buchstabe c 10 km/h in der Bergfahrt und 20 km/h in der Talfahrt.
 
-<sup>2</sup> Abweichend von Absatz 1 Buchstabe b gilt für Fahrgastschiffe eine zulässige Höchstgeschwindigkeit von 10 km/h in der Bergfahrt und 20 km/h in der Talfahrt.[^62]
+<sup>2</sup> Abweichend von Absatz 1 Buchstabe b gilt für Fahrgastschiffe eine zulässige Höchstgeschwindigkeit von 10 km/h in der Bergfahrt und 20 km/h in der Talfahrt.[^65]
 
 ###### Art. 10.04 Begegnen und Überholen
 
@@ -602,9 +660,9 @@ In den Fällen der Artikel 10.04 Absatz 3 und 10.05 Absatz 1 Satz 2 ist gegenüb
 
 <sup>2</sup> Alle Fahrzeuge, die den Rhein überqueren, müssen vom Bug eines zu Tal fahrenden Fahrgastschiffes mit Vorrang im Sinne des Artikels 1.15 mindestens 200 m und vom Bug eines solchen zu Berg fahrenden Fahrgastschiffes mindestens 100 m Abstand halten.
 
-###### Art. 10.08 Fahren mit Wasserski oder ähnlichen Geräten
+###### Art. 10.08[^66] Fahren mit Wasserski oder ähnlichen Geräten und anderen Schwimmkörpern
 
-Das Fahren mit Wasserski oder ähnlichen Geräten und die Verwendung von Wellenbrettern ist verboten.
+Das Fahren mit Wasserski oder ähnlichen Geräten, die Verwendung von Wellenbrettern und das Treibenlassen mit nicht lenkbaren Schwimmkörpern ist verboten.
 
 ###### Art. 10.09 Fahrt bei unsichtigem Wetter
 
@@ -648,7 +706,7 @@ Das Fischen mit der Schleppangel von nebeneinander oder hintereinander fahrenden
 
 Die Verkehrsvorschriften gelten für Wasserflugzeuge entsprechend, soweit nicht das Luftverkehrsrecht Anwendung findet.
 
-###### Art. 11.04[^63] Bade-, Tauch- und Brückenspringverbot[^64]
+###### Art. 11.04[^67] Bade-, Tauch- und Brückenspringverbot[^68]
 
 <sup>1</sup> Das Baden und Tauchen ist im Umkreis von 100 m um die Einfahrten von Häfen, die von Fahrgastschiffen benutzt werden, und die Landestellen der Fahrgastschifffahrt ausserhalb öffentlicher Badeplätze verboten. Dies gilt auch für andere Hafeneinfahrten, wenn dadurch die Schifffahrt behindert wird.
 
@@ -656,21 +714,23 @@ Die Verkehrsvorschriften gelten für Wasserflugzeuge entsprechend, soweit nicht 
 
 <sup>3</sup> Es ist verboten, unbefugt an Fahrzeuge heranzuschwimmen oder sich daran anzuhängen.
 
-<sup>4</sup> Das Herunterspringen von Brücken in das Fahrwasser ist bei Annäherung von Fahrzeugen verboten.[^65]
+<sup>4</sup> Das Herunterspringen von Brücken in das Fahrwasser ist bei Annäherung von Fahrzeugen verboten.[^69]
 
-###### Art. 11.05[^66] Genehmigung von Veranstaltungen
+<sup>5</sup> Beim Schwimmen ohne Begleitfahrzeug ausserhalb der Uferzone (Art. 6.11 Abs. 1) muss ein gut sichtbarer Schwimmkörper mitgeführt werden.[^70]
+
+###### Art. 11.05[^71] Genehmigung von Veranstaltungen
 
 Wettfahrten, Wasserfestlichkeiten und sonstige Veranstaltungen, die zu Ansammlungen von Fahrzeugen oder zu Verkehrsbehinderungen führen können, bedürfen der Genehmigung der zuständigen Behörde. Die Genehmigung ist zu verweigern, wenn von der Veranstaltung wesentliche Beeinträchtigungen der Schifffahrt, der Sicherheit von Personen, des Wassers, der Fischerei oder der Umwelt zu erwarten sind, die nicht durch Auflagen oder Bedingungen verhindert oder ausgeglichen werden können.
 
-###### Art. 11.06 Genehmigung von Sondertransporten
+###### Art. 11.06[^72] Genehmigung von Sondertransporten
 
-Die Fortbewegung von Fahrzeugen, welche den Vorschriften dieser Verordnung nicht entsprechen, und von schwimmenden Anlagen (Sondertransporte) bedarf der Genehmigung der zuständigen Behörde. Die Genehmigung darf nur erteilt werden, wenn hierdurch die Sicherheit und Leichtigkeit des Verkehrs nicht beeinträchtigt werden sowie Gefahren oder Nachteile, die durch die Schifffahrt verursacht werden können, nicht zu erwarten sind.
+Die Fortbewegung von Fahrzeugen, welche den Vorschriften dieser Verordnung nicht entsprechen, und von schwimmenden Anlagen (Sondertransporte) bedarf der Genehmigung der zuständigen Behörde. Die Genehmigung ist zu verweigern, wenn vom Sondertransport wesentliche Beeinträchtigungen der Schifffahrt, der Sicherheit von Personen, des Wassers, der Fischerei oder der Umwelt zu erwarten sind, die nicht durch Auflagen oder Bedingungen verhindert oder ausgeglichen werden können.
 
 # Dritter Teil: Zulassungsvorschriften
 
 ## Abschnitt XII: Berechtigung zum Führen von Fahrzeugen
 
-###### Art. 12.01[^67] Patentpflicht
+###### Art. 12.01[^73] Patentpflicht
 
 Zur Führung eines Fahrzeuges mit Maschinenantrieb, dessen Maschinenleistung 4,4 kW übersteigt, sowie eines Segelfahrzeuges mit mehr als 12 m<sup>2</sup> Segelfläche ist ein Schifferpatent erforderlich.
 
@@ -686,15 +746,15 @@ Kategorie C: Güterschiffe sowie schwimmende Geräte mit eigenem Antrieb;
 
 Kategorie D: Segelfahrzeuge.
 
-<sup>2</sup> Für Segelfahrzeuge mit Motor, dessen Maschinenleistung 4,4 kW übersteigt, ist zusätzlich eine Berechtigung der Kategorie A erforderlich.[^68]
+<sup>2</sup> Für Segelfahrzeuge mit Motor, dessen Maschinenleistung 4,4 kW übersteigt, ist zusätzlich eine Berechtigung der Kategorie A erforderlich.[^74]
 
 <sup>3</sup> Das Schifferpatent der Kategorie B oder C berechtigt auch zum Führen von Fahrzeugen im Sinne der Kategorie A.
 
 <sup>4</sup> Das Schifferpatent kann unter Bedingungen und Auflagen erteilt werden. Es kann insbesondere innerhalb einer Kategorie auf bestimmte Fahrzeugarten und Gewässerabschnitte beschränkt werden.
 
-<sup>5</sup> Zur Führung von Fahrzeugen besonderer Bauart (Art. 14.01 Abs. 6 erster Satz) ist unbeschadet des Absatzes 1 ein besonderer Befähigungsnachweis zu erbringen.[^69]
+<sup>5</sup> Zur Führung von Fahrzeugen besonderer Bauart (Art. 14.01 Abs. 6 erster Satz) ist unbeschadet des Absatzes 1 ein besonderer Befähigungsnachweis zu erbringen.[^75]
 
-<sup>6</sup> Zur Führung von Fahrgastschiffen mit einer zulässigen Anzahl von höchstens zwölf Fahrgästen genügt das Schifferpatent der Kategorie A bzw. D. Abweichend von Artikel 12.03 Absatz 1 Buchstabe a muss der Inhaber des Schifferpatentes mindestens 21 Jahre alt sein.[^70]
+<sup>6</sup> Zur Führung von Fahrgastschiffen mit einer zulässigen Anzahl von höchstens zwölf Fahrgästen genügt das Schifferpatent der Kategorie A bzw. D. Abweichend von Artikel 12.03 Absatz 1 Buchstabe a muss der Inhaber des Schifferpatentes mindestens 21 Jahre alt sein.[^76]
 
 ###### Art. 12.03 Allgemeine Voraussetzungen für das Schifferpatent
 
@@ -702,7 +762,7 @@ Kategorie D: Segelfahrzeuge.
 
 Der Inhaber eines Schifferpatents muss:
 
-- a.[^71] das folgende Alter erreicht haben:
+- a.[^77] das folgende Alter erreicht haben:
 
 | – für das Schifferpatent der | Kategorie A: | 18 Jahre |
 |---|---|---|
@@ -713,7 +773,7 @@ Der Inhaber eines Schifferpatents muss:
 - b. zum Schiffsführer geeignet sein;
 - c. die erforderliche Befähigung (Art. 12.05) besitzen.
 
-<sup>2</sup> Die Eignung nach Absatz 1 Buchstabe b ist gegeben, wenn jemand über ausreichende geistige und körperliche Eignung verfügt und nach seinem bisherigen Verhalten erwarten lässt, dass er als Schiffsführer die Vorschriften beachten und auf andere Rücksicht nehmen wird. Bestehen Zweifel über die geistige oder körperliche Eignung, kann ein ärztliches Zeugnis verlangt werden. Bewerber um ein Schifferpatent der Kategorie B müssen ein ärztliches Zeugnis vorlegen.[^72]
+<sup>2</sup> Die Eignung nach Absatz 1 Buchstabe b ist gegeben, wenn jemand über ausreichende geistige und körperliche Eignung verfügt und nach seinem bisherigen Verhalten erwarten lässt, dass er als Schiffsführer die Vorschriften beachten und auf andere Rücksicht nehmen wird. Bestehen Zweifel über die geistige oder körperliche Eignung, kann ein ärztliches Zeugnis verlangt werden. Bewerber um ein Schifferpatent der Kategorie B müssen ein ärztliches Zeugnis vorlegen.[^78]
 
 ###### Art. 12.04 Fahrzeiterfordernis für den Erwerb des Schifferpatents der Kategorien B und C
 
@@ -739,7 +799,7 @@ Der Bewerber um das Schifferpatent hat seine Befähigung in einer theoretischen 
 - c. Fertigkeit in der Führung des Fahrzeuges;
 - d. Kenntnis des Fahrwassers bei Bewerbern um das Schifferpatent der Kategorien B und C.
 
-<sup>2</sup> Inhaber eines von einem Bodenseeuferstaat ausgestellten amtlichen Befähigungsausweises sind von der Ablegung der praktischen Prüfung nach Absatz 1 Buchstabe c für das entsprechende Schifferpatent nach Artikel 12.02 befreit.[^73]
+<sup>2</sup> Inhaber eines von einem Bodenseeuferstaat ausgestellten amtlichen Befähigungsausweises sind von der Ablegung der praktischen Prüfung nach Absatz 1 Buchstabe c für das entsprechende Schifferpatent nach Artikel 12.02 befreit.[^79]
 
 ###### Art. 12.06 Inhalt des Schifferpatents
 
@@ -747,25 +807,27 @@ Der Bewerber um das Schifferpatent hat seine Befähigung in einer theoretischen 
 
 Das Schifferpatent muss mindestens folgende Angaben enthalten:
 
-- a. Familien- und Vorname, Lichtbild, Wohnort, Geburtsdatum und Unterschrift des Patentinhabers;
+- a.[^80] Familien- und Vorname, Lichtbild, Wohnort und Geburtsdatum des Patentinhabers;
 - b. Geltungsbereich;
 - c. Kategorie;
 - d. Bedingungen und Auflagen;
-- e.[^74] ausstellende Behörde, Ort und Datum der Ausstellung.
+- e.[^81] ausstellende Behörde, Ort und Datum der Ausstellung.
 
 <sup>2</sup> Ist ein Schifferpatent verloren gegangen, so stellt die Behörde, welche das Schifferpatent erteilt hat, auf Antrag eine zweite Ausfertigung aus, die als solche zu bezeichnen ist.
 
-###### Art. 12.07[^75] Verlegung des gewöhnlichen Aufenthaltes
+###### Art. 12.07[^82] Verlegung des gewöhnlichen Aufenthaltes
 
 Verlegt der Inhaber eines Schifferpatentes seinen gewöhnlichen Aufenthalt von einem Bodenseeuferstaat in einen anderen Bodenseeuferstaat oder von einem Nicht-Bodenseeuferstaat in einen anderen Bodenseeuferstaat als den, in dem ihm das Schifferpatent erteilt worden ist, so hat er bei der zuständigen Behörde nach innerstaatlichem Recht sein Schifferpatent aktualisieren zu lassen.
 
-###### Art. 12.08[^76] Entzug und Einschränkung des Schifferpatentes
+###### Art. 12.08[^83] Entzug und Einschränkung des Schifferpatentes
 
 Das Schifferpatent kann entzogen oder eingeschränkt werden, soweit die nach Artikel 12.03 Absatz 1 Buchstabe b erforderliche Voraussetzung nicht mehr gegeben ist. Dies gilt auch, wenn der Inhaber des Schifferpatents unter erheblicher Wirkung geistiger Getränke oder anderer berauschender Mittel am Verkehr teilgenommen oder erheblich gegen die ihm als Schiffsführer obliegenden Pflichten verstossen hat.
 
-###### Art. 12.09[^77] Anerkennung anderer Schifferpatente
+###### Art. 12.09[^84] Anerkennung anderer Schifferpatente
 
-Besitzt der Führer eines Vergnügungsfahrzeugs einen in einem Bodenseeuferstaat ausgestellten amtlichen Befähigungsnachweis, der nicht für den Bodensee gilt, oder das Internationale Zertifikat nach der ECE-Resolution Nr. 40 TRANS/SC.3/147[^78], so werden der Befähigungsnachweis und das Internationale Zertifikat als Schifferpatent im Sinne des Artikels 12.02 für insgesamt 30 Tage innerhalb eines Kalenderjahres anerkannt. Durch eine Bescheinigung der zuständigen Behörde ist nachzuweisen, an welchen Tagen die Anerkennung gilt.
+<sup>1</sup> Besitzt der Führer eines Vergnügungsfahrzeugs einen in einem Bodenseeuferstaat ausgestellten amtlichen Befähigungsnachweis, der nicht für den Bodensee gilt, oder das Internationale Zertifikat nach der ECE-Resolution Nr. 40 TRANS/SC.3/147[^85], so werden der Befähigungsnachweis und das Internationale Zertifikat als Schifferpatent im Sinne von Artikel 12.02 für insgesamt 30 Tage innerhalb eines Kalenderjahres anerkannt. Durch eine Bescheinigung der zuständigen Behörde ist nachzuweisen, an welchen Tagen die Anerkennung gilt.
+
+<sup>2</sup> Unionsbefähigungszeugnisse gemäss der Richtlinie (EU) 2017/2397[^86] werden anerkannt. In Bezug auf die in Artikel 12.10 angeführte Rheinstrecke ist Artikel 12.10. Absatz 3 zu beachten.
 
 ###### Art. 12.10 Schifferpatent für den Rhein
 
@@ -773,13 +835,15 @@ Besitzt der Führer eines Vergnügungsfahrzeugs einen in einem Bodenseeuferstaat
 
 <sup>2</sup> Bewerber um das Schifferpatent der Kategorie B oder C haben über die Vorschrift des Absatzes 1 hinaus nachzuweisen, dass sie diese Rheinstrecke zu Berg und zu Tal in den letzten drei Jahren vor der Antragstellung mindestens zwanzigmal als Patentbewerber am Steuer eines Fahrzeuges befahren haben.
 
+<sup>3</sup> Inhaber eines Unionsbefähigungszeugnisses gemäss der Richtlinie (EU) 2017/2397[^87], die diese Rheinstrecke befahren wollen, müssen die in Absatz 2 geforderte Fahrpraxis nachweisen und eine Ergänzungsprüfung ablegen, mit der sie eingehende Kenntnisse des Fahrwassers dieser Strecke nachweisen. Über die bestandene Prüfung ist eine Bescheinigung auszustellen, mit der dem Inhaber des Unionsbefähigungszeugnisses die Berechtigung zum Befahren der in Absatz 1 angeführten Rheinstrecke bescheinigt wird.[^88]
+
 ## Abschnitt XIII: Bau und Ausrüstung von Fahrzeugen
 
 ###### Art. 13.01 Grundregel
 
 <sup>1</sup> Fahrzeuge müssen so gebaut, ausgerüstet und unterhalten sein, dass die Verpflichtungen aus dieser Verordnung erfüllt werden können und die Sicherheit der Schifffahrt gewährleistet ist.
 
-<sup>2</sup> Bestehen bezüglich Bau und Ausrüstung Zweifel, können anlässlich von Untersuchungen entsprechende Nachweise verlangt werden.[^79]
+<sup>2</sup> Bestehen bezüglich Bau und Ausrüstung Zweifel, können anlässlich von Untersuchungen entsprechende Nachweise verlangt werden.[^89]
 
 ###### Art. 13.02 Schwimmfähigkeit
 
@@ -793,21 +857,21 @@ Fahrzeuge müssen in jedem Belastungszustand entsprechend ihrem Verwendungszweck
 
 Jedes Fahrzeug muss mit einer zuverlässigen Steuereinrichtung versehen und genügend manövrierfähig sein.
 
-###### Art. 13.05[^80] Höchstzulässiges Betriebsgeräusch
+###### Art. 13.05[^90] Höchstzulässiges Betriebsgeräusch
 
-Der Schallpegel von Fahrzeugen darf, gemessen nach der Norm EN ISO 2922:2000 über die Messung des von Wasserfahrzeugen auf Binnengewässern und in Häfen abgestrahlten Luftschalls[^81], 72 dB (A) nicht übersteigen. Andere Messverfahren, die den Schallpegel mindestens gleich genau messen, das gleiche Schutzniveau bieten und die gleichen Ziele erreichen, werden anerkannt. Der Nachweis der Gleichwertigkeit ist auf Verlangen der zuständigen Behörde vorzulegen.
+Der Schallpegel von Fahrzeugen darf, gemessen nach der Norm EN ISO 2922:2000 über die Messung des von Wasserfahrzeugen auf Binnengewässern und in Häfen abgestrahlten Luftschalls[^91], 72 dB (A) nicht übersteigen. Andere Messverfahren, die den Schallpegel mindestens gleich genau messen, das gleiche Schutzniveau bieten und die gleichen Ziele erreichen, werden anerkannt. Der Nachweis der Gleichwertigkeit ist auf Verlangen der zuständigen Behörde vorzulegen.
 
 ###### Art. 13.06 Schallgeräte
 
 <sup>1</sup> Fahrzeuge, ausgenommen Ruderboote, müssen mit einem geeigneten Schallgerät ausgerüstet sein, das so angebracht oder zu verwenden ist, dass sich der Schall möglichst frei ausbreiten kann.
 
-<sup>2</sup> Die Schallgeräte von Fahrgastschiffen, Güterschiffen und schwimmenden Geräten müssen in 1 m Entfernung vor der Mitte der Schallöffnung einen zwischen 130 und 140 dB (A) liegenden Schallpegel aufweisen.[^82]
+<sup>2</sup> Die Schallgeräte von Fahrgastschiffen, Güterschiffen und schwimmenden Geräten müssen in 1 m Entfernung vor der Mitte der Schallöffnung einen zwischen 130 und 140 dB (A) liegenden Schallpegel aufweisen.[^92]
 
 ###### Art. 13.07 Lenzeinrichtungen
 
 <sup>1</sup> Fahrzeuge müssen mit ausreichenden Lenzeinrichtungen oder Lenzgeräten ausgerüstet sein.
 
-<sup>2</sup> Automatische Lenzeinrichtungen in der Maschinenraumbilge sind verboten.[^83]
+<sup>2</sup> Automatische Lenzeinrichtungen in der Maschinenraumbilge sind verboten.[^93]
 
 ###### Art. 13.08 Steuerstand
 
@@ -817,11 +881,11 @@ Der Steuerstand muss so angeordnet sein, dass das Fahrwasser und bei Fahrgastsch
 
 Es dürfen nur für die Schifffahrt auf dem Bodensee geeignete, von der zuständigen Behörde zugelassene Radargeräte verwendet werden.
 
-###### Art. 13.10[^84] Gewässerschutz
+###### Art. 13.10[^94] Gewässerschutz
 
 <sup>1</sup> Fahrzeuge müssen so gebaut sein, dass die Beschaffenheit des Gewässers nicht nachteilig verändert werden kann.
 
-<sup>2</sup> Fahrgastschiffe, sonstige Fahrzeuge sowie schwimmende Anlagen mit Koch- oder Sanitäreinrichtungen müssen mit den jeweils erforderlichen Behältern für die Aufnahme von Fäkalien, Abwässern oder Abfällen ausgerüstet sein.[^85]
+<sup>2</sup> Fahrgastschiffe, sonstige Fahrzeuge sowie schwimmende Anlagen mit Koch- oder Sanitäreinrichtungen müssen mit den jeweils erforderlichen Behältern für die Aufnahme von Fäkalien, Abwässern oder Abfällen ausgerüstet sein.[^95]
 
 <sup>3</sup> Zum Auffangen von Öl und Kraftstoff muss sich unter Innenbordmotoren eine geeignete Auffangwanne befinden. Eine solche ist nicht erforderlich, wenn vor und hinter dem Motor Schotte oder Bodenwrangen eingebaut sind, die ein Auslaufen von Öl oder Kraftstoff in andere Teile des Fahrzeuges verhindern.
 
@@ -831,46 +895,72 @@ Es dürfen nur für die Schifffahrt auf dem Bodensee geeignete, von der zuständ
 
 <sup>6</sup> Die Aussenanstriche von Fahrzeugen und schwimmenden Anlagen müssen so beschaffen sein, dass sie das Gewässer nicht nachteilig verändern können.
 
-###### Art. 13.11[^86] Motoren mit Gemischschmierung
+###### Art. 13.11[^96] Motoren mit Gemischschmierung
 
-Motoren mit Gemischschmierung dürfen nur dann verwendet werden, wenn der Kraftstoff nicht mehr als 2 Prozent Öl enthält (Mischungsverhältnis 1:50). …[^87]
+Motoren mit Gemischschmierung dürfen nur dann verwendet werden, wenn der Kraftstoff nicht mehr als 2 Prozent Öl enthält (Mischungsverhältnis 1:50). …[^97]
 
-###### Art. 13.11a[^88] Abgasemissionen
+###### Art. 13.11a[^98] Abgasemissionen
 
-<sup>1</sup> Die Anlage C dieser Verordnung enthält die Abgasvorschriften für Schiffsmotoren.
+<sup>1</sup> Die Anlage C dieser Verordnung enthält die Abgasvorschriften für Verbrennungsmotoren, die nicht in den Anwendungsbereich von Absatz 7 fallen.
 
-<sup>2</sup> Fahrzeuge mit für den Antrieb bestimmten Ottomotoren (Fremdzündungsmotoren) oder Dieselmotoren (Selbstzündungsmotoren) müssen den Bauvorschriften der Anlage C entsprechen.
+<sup>2</sup> Fahrzeuge mit Verbrennungsmotoren, die nicht in den Anwendungsbereich von Absatz 7 fallen, müssen den Bauvorschriften der Anlage C entsprechen.
 
-<sup>3</sup> Alle Otto- und Dieselmotoren dürfen hinsichtlich der Abgasemissionen von Kohlenmonoxid (CO), Kohlenwasserstoffen (HC) und Stickstoffoxiden (NOx) die in der Anlage C festgelegten Grenzwerte nicht überschreiten. Dieselmotoren dürfen ausserdem hinsichtlich der Abgastrübung die in der Anlage C festgelegten Grenzwerte nicht überschreiten.
+<sup>3</sup> Alle Verbrennungsmotoren dürfen hinsichtlich der Abgasemissionen von Kohlenmonoxid (CO), Kohlenwasserstoffen (HC) und Stickstoffoxiden (NO<sub>x</sub>) die in der Anlage C festgelegten Grenzwerte nicht überschreiten. Dieselmotoren dürfen ausserdem hinsichtlich der Abgastrübung die in der Anlage C festgelegten Grenzwerte nicht überschreiten.
 
-<sup>4</sup> Fahrzeuge, die mit mehreren für den Antrieb bestimmten Otto- oder Dieselmotoren ausgerüstet sind, dürfen die Grenzwerte, bezogen auf die Gesamtleistung aller Motoren, nicht überschreiten.
+<sup>4</sup> Fahrzeuge, die mit mehreren für den Antrieb bestimmten Verbrennungsmotoren ausgerüstet sind, dürfen die Grenzwerte, bezogen auf die Gesamtleistung aller Motoren, nicht überschreiten.
 
-<sup>5</sup> Bei der Zulassung nach Artikel 14.01 ist nachzuweisen, dass die in der Anlage C festgelegten Bauvorschriften und Grenzwerte eingehalten sind. Dieser Nachweis ist durch Vorlage einer von einer zuständigen Behörde nach Anlage C erteilten Abgastypenprüfbescheinigung, mit Bezug auf den einzelnen Motor, in Form einer Bestätigung des Inhabers der Typenprüfbescheinigung zu erbringen.[^89] Die Abgastypenprüfbescheinigung wird aufgrund einer Abgasprüfung gemäss Anlage C erteilt. Bau-, Betriebs-, Abgas- und Nachprüfungsvorschriften sowie Prüfgeräte nach anderen Bestimmungen, welche die Abgas- und Verdunstungsemissionen mindestens gleich streng begrenzen bzw. gleich genau messen, das gleiche Schutzniveau bieten und die gleichen Ziele erreichen, werden anerkannt.
+<sup>5</sup> Bei der Zulassung nach Artikel 14.01 ist nachzuweisen, dass die in der Anlage C festgelegten Bauvorschriften und Grenzwerte eingehalten sind. Dieser Nachweis ist durch Vorlage einer von einer zuständigen Behörde nach der Anlage C erteilten Abgastypenprüfbescheinigung, mit Bezug auf den einzelnen Motor, in Form einer Bestätigung des Inhabers der Typenprüfbescheinigung zu erbringen. Die Abgastypenprüfbescheinigung wird aufgrund einer Abgasprüfung nach der Anlage C erteilt. Bau-, Betriebs-, Abgas- und Nachprüfungsvorschriften sowie Prüfgeräte nach anderen Bestimmungen, welche die Abgas- und Verdunstungsemissionen mindestens gleich streng begrenzen und gleich genau messen, das gleiche Schutzniveau bieten und die gleichen Ziele erreichen, werden anerkannt.
 
-<sup>6</sup> Typenprüfungen gemäss Richtlinie 1999/96/EG des Europäischen Parlaments und des Rates vom 13. Dezember 1999 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen gegen die Emission gasförmiger Schadstoffe und luftverunreinigender Partikel aus Selbstzündungsmotoren zum Antrieb von Fahrzeugen und die Emission gasförmiger Schadstoffe aus mit Erdgas oder Flüssiggas betriebenen Fremdzündungsmotoren zum Antrieb von Fahrzeugen und zur Änderung der Richtlinie 88/77/EWG des Rates werden anerkannt. Typenprüfungen für Dieselmotoren gemäss Richtlinie 2003/44/EG des Europäischen Parlaments und des Rates vom 16. Juni 2003 zur Änderung der Richtlinie 94/25/EG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über Sportboote werden unter Berücksichtigung der absoluten Massenemissionen (Anlage C Nr. 3.2.2 und 3.3.2) anerkannt. Andere gleichwertige Typenprüfungen werden anerkannt. Wurden bei einem Motor derartige Typenprüfungen bereits durchgeführt, sind die Bestimmungen der diesen Typenprüfungen zu Grunde liegenden Regelungen auf den Antrag, die Markierung des Motors, die Abgastypenprüfbescheinigung und das Verfahren zur Überprüfung der Produktion anzuwenden. [^90]
+<sup>6</sup>
 
-<sup>7</sup> Bei der Nachuntersuchung, Sonderuntersuchung oder Untersuchung von Amtes wegen nach der Anlage C sind Otto- und Dieselmotoren einer äusseren Besichtigung zu unterziehen; bei Ottomotoren sind zusätzlich mit typengeprüften und geeichten Abgasprüfgeräten die in den Abgasen enthaltenen Konzentrationen an Kohlenmonoxid, Kohlenwasserstoffen und Kohlendioxid sowie die Drehzahl zu messen. Die Messung ist bei stillstehendem Fahrzeug mit betriebswarmem Motor im Leerlauf durchzuführen. Die Referenzwerte der Abgastypenprüfbescheinigung dürfen bei der Nachuntersuchung, Sonderuntersuchung oder Untersuchung von Amtes wegen nach der Anlage C nicht überschritten werden. Bei Otto- und Dieselmotoren kann die Überprüfung sämtlicher abgasrelevanter Systeme verlangt werden. Wenn abgasrelevante Bauteile plombiert sind und eine Bestätigung über die Durchführung der erforderlichen Wartungsarbeiten vorliegt, kann auf eine Prüfung dieser Bauteile verzichtet werden. Das Ergebnis der Untersuchung ist der Behörde schriftlich zu bestätigen.[^91]
+Für Fahrzeuge mit für den Antrieb bestimmten Verbrennungsmotoren, die nicht in den Anwendungsbereich von Absatz 7 fallen, werden folgende Typenprüfungen anerkannt:
 
-###### Art. 13.11b[^92] Austausch von Motoren
+- a. Typenprüfungen nach Verordnung (EG) Nr. 595/2009[^99];
+- b. Typenprüfungen für Dieselmotoren nach der Sportboot-Richtlinie[^100] unter Berücksichtigung der absoluten Massenemissionen (Anlage C Nr. 3.2.2 und 3.3.2);
+- c. Typenprüfungen von Motoren der Klasse NRE, IWP und IWA nach Artikel 4 Absatz 1 Ziffern 1, 5 und 6 der Verordnung (EU) 2016/1628[^101] mit einer Nennleistung bis 560 kW;
+- d. Typenprüfungen von Motoren der Klasse NRE nach Artikel 4 Absatz 1 Ziffer 1 Buchstabe b der Verordnung (EU) 2016/1628 mit einer Nennleistung grösser 560 kW, aus denen hervorgeht, dass die spezifischen Grenzwerte für die Schadstoffe CO, HC und NO<sub>x</sub> sowie die Partikelmasse und die Partikelzahl für Motoren der Unterklasse NRE-v/c-6 nach Anhang II Tabelle II-1 der Verordnung (EU) 2016/1628 nicht überschritten werden.
 
-<sup>1</sup> Fahrzeuge nach Artikel 13.11*a* Absatz 2 dürfen nur noch mit Motoren (Austauschmotoren) ausgerüstet werden, die mindestens die Abgasgrenzwerte der Stufe 1 der Abgasvorschriften erreichen.
+Wurden bei einem Motor derartige Typenprüfungen bereits durchgeführt, so sind die Bestimmungen der diesen Typenprüfungen zugrunde liegenden Regelungen auf den Antrag, die Markierung des Motors, die Abgastypenprüfbescheinigung und das Verfahren zur Überprüfung der Produktion anzuwenden
 
-<sup>2</sup> Fahrzeuge nach Artikel 13.11*a* Absatz 2 dürfen nur noch mit Motoren (Austauschmotoren) ausgerüstet werden, die mindestens die Abgasgrenzwerte der Stufe 2 der Abgasvorschriften erreichen.
+<sup>7</sup>
 
-###### Art. 13.11c[^93] Wartung von nicht abgastypengeprüften Motoren
+Auf Fahrzeugen der gewerbsmässigen Schifffahrt dürfen nur Verbrennungsmotoren in Betrieb genommen werden, für die eine der folgenden Abgastypenprüfbescheinigungen oder Typengenehmigungen vorliegt:
 
-Otto- oder Dieselmotoren, die weder die Stufe 1 noch die Stufe 2 der Abgasvorschriften gemäss Anlage C erfüllen, müssen anlässlich der Nachuntersuchung gemäss Artikel 14.04 Absatz 1 einer Wartung unterzogen werden. Die Durchführung der Wartungsarbeiten hat innerhalb der letzten sechs Monate vor der Nachuntersuchung zu erfolgen und ist der zuständigen Behörde schriftlich zu bestätigen.
+- a. eine Abgastypenprüfbescheinigung nach der Anlage C für Fremd- und Selbstzündungsmotoren, deren Nennleistung weniger als 19 kW beträgt;
+- b. eine Abgastypenprüfbescheinigung nach der Anlage C für Aussenbord-Fremd- und -Selbstzündungsmotoren, deren Nennleistung 19 kW oder mehr beträgt;
+- c. eine Typengenehmigung für Motoren der Klasse IWP nach Artikel 4 Absatz 1 Ziffer 5 der Verordnung (EU) 2016/1628, die mittelbar oder unmittelbar dem Antrieb des Fahrzeuges dienen und deren Nennleistung 19 kW oder mehr beträgt;
+- d. eine Typengenehmigung für Motoren der Klasse IWA nach Artikel 4 Absatz 1 Ziffer 6 der Verordnung (EU) 2016/1628, die dem Antrieb von Generatoren dienen, soweit deren elektrische Energie nicht mittelbar oder unmittelbar dem Antrieb dient und deren Nennleistung 19 kW oder mehr beträgt;
+- e. eine Typengenehmigung für Motoren der Klasse NRE nach Artikel 4 Absatz 1 Ziffer 1 Buchstabe b der Verordnung (EU) 2016/1628, die mittelbar oder unmittelbar dem Antrieb des Fahrzeuges oder dem Antrieb von Generatoren dienen; ihre Nennleistung darf 560 kW nicht übersteigen; beträgt die Nennleistung des Motors der Klasse NRE mehr als 560 kW, so ist zusätzlich zur Typengenehmigung mittels eines Prüfberichtes einer technischen Prüfstelle nachzuweisen, dass die spezifischen Grenzwerte für die Schadstoffe CO, HC und NO<sub>x</sub> sowie die Partikelmasse und die Partikelzahl für Motoren der Unterklasse NRE-v/c-6 nach Anhang II Tabelle II-1 der Verordnung (EU) 2016/1628 nicht überschritten werden;
+- f. eine Typengenehmigung für Motoren der Klasse NRG nach Artikel 4 Absatz 1 Ziffer 2 der Verordnung (EU) 2016/1628, die dem Antrieb von Generatoren dienen;
+- g. eine Typengenehmigung nach der Verordnung (EG) Nr. 595/2009 oder nach der UNECE-Regelung Nummer 49[^102] Änderungsserie 06.
 
-###### Art. 13.11d[^94] Begrenzung des Partikelausstosses von Dieselmotoren
+Werden Motoren, für die eine Typengenehmigung nach den Buchstaben e, f oder g vorliegt, umgebaut, so ist von einer technischen Prüfstelle oder der Behörde, die die Typengenehmigung ausgestellt hat, zu bestätigen, dass die vorgesehenen Änderungen keinen Einfluss auf die Abgasemissionen des Motors haben und die Gültigkeit der Typengenehmigung nicht erlischt. Diese Bestätigung ist der für die Zulassung zuständigen Behörde vorzulegen,
 
-<sup>1</sup> Der Partikelausstoss von Dieselmotoren mit einer Leistung des einzelnen Motors von mehr als 37 kW ist mit geeigneten Mitteln zu begrenzen. Dies gilt nicht für Dieselmotoren, die in Vergnügungsfahrzeugen eingesetzt werden oder in Fahrgastschiffen, die für die Beförderung von bis zu 12 Fahrgästen zugelassen sind.
+Von dieser Bestimmung sind Motoren ausgenommen, die am 1. Mai 2022 in Fahrzeugen der gewerbsmässigen Schifffahrt nachweislich bereits in Betrieb waren oder beim Schifffahrtsunternehmen einlagerten und der zuständigen Behörde gemeldet waren.
+
+###### Art. 13.11b[^103] Austausch von Motoren
+
+Verbrennungsmotoren, die nicht in den Anwendungsbereich von Artikel 13.11*a* Absatz 7 fallen, dürfen nur durch Motoren ersetzt werden, die mindestens die Abgasgrenzwerte der Stufe 2 der Abgasvorschriften erreichen.
+
+###### Art. 13.11c[^104] Wartung von Motoren
+
+Alle Verbrennungsmotoren für Antrieb und Stromerzeugung (Generatoren) müssen anlässlich der Nachuntersuchung gemäss Artikel 14.04 Absatz 1 einer Wartung und Kontrolle aller abgasrelevanten Bauteile unterzogen werden. Die Durchführung dieser Wartung und Kontrolle hat innerhalb der letzten sechs Monate vor der Nachuntersuchung zu erfolgen und ist der Behörde schriftlich zu bestätigen.
+
+###### Art. 13.11d[^105] Begrenzung des Partikelausstosses von Dieselmotoren
+
+<sup>1</sup>
+
+Der Partikelausstoss von Dieselmotoren mit einer Leistung des einzelnen Motors von mehr als 37 kW ist mit geeigneten Mitteln zu begrenzen. Dies gilt nicht für Dieselmotoren:
+
+- a. die in Vergnügungsfahrzeugen eingesetzt werden oder in Fahrgastschiffen, die für die Beförderung von bis zu 12 Fahrgästen zugelassen sind; oder
+- b. die die Grenzwerte des Partikelausstosses ohne beschränkende Mittel einhalten.[^106]
 
 <sup>2</sup>
 
 Als geeignete Mittel zur Begrenzung des Partikelausstosses gelten:
 
-- a. ein System, für das nach dem Programm der UN/ECE zur Partikelmessung (PMP)[^95] in den für Schiffen relevanten Zyklen nach der Norm EN ISO 8178-4:1996 (Hubkolben-Verbrennungsmotoren – Abgasmessung – Teil 4: Prüfzyklen für verschiedene Motorverwendungen)[^96] der Nachweis erbracht wurde, dass der Grenzwert für die Partikelanzahl von 1×10<sup>12</sup> kWh<sup>-1</sup> für Feststoffpartikel mit einem Durchmesser ab 23 nm eingehalten werden kann;
-- b. ein Partikelfiltersystem, das der Filterliste der österreichischen Allgemeinen Unfallversicherungsanstalt (AUVA), der deutschen Berufsgenossenschaft der Bauwirtschaft (BGBau) oder des schweizerischen Bundesamtes für Umwelt und der Schweizerischen Unfallversicherungsanstalt (SUVA)[^97] entspricht; oder
+- a. ein System, für das nach dem Programm der UN/ECE zur Partikelmessung (PMP)[^107] in den für Schiffen relevanten Zyklen nach der Norm EN ISO 8178-4:1996 (Hubkolben-Verbrennungsmotoren – Abgasmessung – Teil 4: Prüfzyklen für verschiedene Motorverwendungen)[^108] der Nachweis erbracht wurde, dass der Grenzwert für die Partikelanzahl von 1×10<sup>12</sup> kWh<sup>-1</sup> für Feststoffpartikel mit einem Durchmesser ab 23 nm eingehalten werden kann;
+- b. ein Partikelfiltersystem, das der Filterliste der österreichischen Allgemeinen Unfallversicherungsanstalt (AUVA), der deutschen Berufsgenossenschaft der Bauwirtschaft (BGBau) oder des schweizerischen Bundesamtes für Umwelt und der Schweizerischen Unfallversicherungsanstalt (SUVA)[^109] entspricht; oder
 - c. bezüglich der Partikelemissionen gleichwertige Filter.
 
 <sup>3</sup>
@@ -884,7 +974,7 @@ Die Absätze 1 und 2 gelten für:
 
 Die Abgasleitungen der Motoren müssen gasdicht ausgeführt und so verlegt, erforderlichenfalls auch isoliert oder gekühlt sein, dass Feuersgefahren und Gesundheitsschädigungen ausgeschlossen sind.
 
-###### Art. 13.13[^98] Kraftstoffbehälter
+###### Art. 13.13[^110] Kraftstoffbehälter
 
 <sup>1</sup> Kraftstoffbehälter müssen aus geeigneten Werkstoffen hergestellt, im Fahrzeug sicher befestigt und erforderlichenfalls mit Schwallwänden ausgestattet sein.
 
@@ -902,19 +992,21 @@ Elektrische Anlagen und Flüssiggasanlagen müssen den anerkannten Regeln der Te
 
 <sup>2</sup> Die Akkumulatoren müssen so befestigt sein, dass sie sich bei Bewegungen des Fahrzeuges nicht verschieben können. Sie müssen gegen Beschädigung geschützt sein.
 
+<sup>3</sup> Fahrzeuge mit eingebauten Lithium-Ionen-Akkumulatoren für den Antrieb oder die Stromversorgung müssen mit dem Warnzeichen W012 «Warnung vor gefährlicher elektrischer Spannung» nach der Norm «EN ISO 7010, 2019, Graphische Symbole – Sicherheitsfarben und Sicherheitszeichen – Registrierte Sicherheitszeichen»[^111] gekennzeichnet sein. Das Zeichen muss gut sichtbar auf beiden Seiten des Fahrzeugs neben dem Kennzeichen und am Heck angebracht werden.[^112]
+
 ###### Art. 13.16 Heiz-, Koch- und Kühleinrichtungen
 
 Heiz-, Koch- und Kühleinrichtungen einschliesslich ihres Zubehörs müssen betriebssicher sein.
 
-###### Art. 13.17[^99] Motoren in Fahrgastschiffen
+###### Art. 13.17[^113] Motoren in Fahrgastschiffen
 
 In Fahrgastschiffen dürfen Motoren, die mit Kraftstoff mit einem Flammpunkt bis zu 55° Celsius betrieben oder angelassen werden, nicht verwendet werden.
 
-###### Art. 13.18[^100] Zulässige Maschinenleistung von Vergnügungsfahrzeugen
+###### Art. 13.18[^114] Zulässige Maschinenleistung von Vergnügungsfahrzeugen
 
 Die Gesamtleistung der Motoren von Vergnügungsfahrzeugen muss der Bauart des Fahrzeuges angemessen sein.
 
-###### Art. 13.19[^101] Mindestausrüstung der Fahrzeuge
+###### Art. 13.19[^115] Mindestausrüstung der Fahrzeuge
 
 <sup>1</sup> Fahrzeuge müssen mit den optischen und akustischen Geräten ausgerüstet sein, die zur Abgabe der im zweiten Teil dieser Verordnung vorgeschriebenen Zeichen erforderlich sind.
 
@@ -924,9 +1016,9 @@ Mit Feuerlöschgeräten oder -einrichtungen müssen ausgerüstet sein:
 
 - a. Fahrzeuge mit Heiz- oder Kocheinrichtungen;
 - b. Fahrzeuge mit Innenbordmotoren, deren Maschinenleistung 4,4 kW übersteigt und
-- c. Fahrzeuge mit Aussenbordmotoren, deren Maschinenleistung 7,4 kW übersteigt.[^102]
+- c. Fahrzeuge mit Aussenbordmotoren, deren Maschinenleistung 7,4 kW übersteigt.[^116]
 
-<sup>3</sup> Fahrzeuge, ausgenommen Ruderboote und Segelfahrzeuge ohne festen Ballast bis 4,4 kW Maschinenleistung, müssen mit einem Ankergeschirr mit ausreichender Wirkung ausgerüstet sein.[^103]
+<sup>3</sup> Fahrzeuge, ausgenommen Ruderboote und Segelfahrzeuge ohne festen Ballast bis 4,4 kW Maschinenleistung, müssen mit einem Ankergeschirr mit ausreichender Wirkung ausgerüstet sein.[^117]
 
 <sup>4</sup> Fahrgastschiffe und Güterschiffe mit Maschinenantrieb müssen darüber hinaus als Ausrüstung haben
 
@@ -942,7 +1034,7 @@ Mit Feuerlöschgeräten oder -einrichtungen müssen ausgerüstet sein:
 
 ###### Art. 13.20 Rettungsmittel
 
-<sup>1</sup> Für Fahrgastschiffe legt die zuständige Behörde Art und Anzahl der Rettungsmittel fest.[^104]
+<sup>1</sup> Für Fahrgastschiffe legt die zuständige Behörde Art und Anzahl der Rettungsmittel fest.[^118]
 
 <sup>2</sup> Auf Fahrgastschiffen, Güterschiffen und auf schwimmenden Geräten muss mindestens ein Rettungsring an geeigneter Stelle griffbereit vorhanden sein. Auf Fahrgastschiffen mit einer zulässigen Anzahl von mehr als 100 Fahrgästen muss für je 100 zugelassene Fahrgäste mindestens ein weiterer Rettungsring vorhanden sein.
 
@@ -952,23 +1044,24 @@ Auf folgenden Fahrzeugen muss für jede an Bord befindliche Person mit einem Kö
 
 - a. Vergnügungsfahrzeuge mit Maschinenantrieb;
 - b. Fahrzeuge der Berufsfischer;
-- c. Ruderboote, die sich ausserhalb der Uferzone (Art. 6.11 Abs. 1) aufhalten, ausgenommen Rennruderboote;
-- d. Segelfahrzeuge.[^105]
+- c.[^119] Ruderboote, die sich ausserhalb der Uferzone (Art. 6.11 Abs. 1) aufhalten; ausgenommen Rennruderboote, sofern diese von einem Fahrzeug mit Maschinenantrieb begleitet werden;
+- d. Segelfahrzeuge.[^120]
 
-<sup>4</sup> Für jede an Bord befindliche Person mit einem Körpergewicht von weniger als 40 kg muss auf Fahrzeugen nach Absatz 3 eine geeignete Rettungsweste mit Kragen mit entsprechendem Auftrieb vorhanden sein.[^106]
+Rettungswesten, welche die Normen «EN ISO 12402-4, 2020, Persönliche Auftriebsmittel – Teil 4: Rettungswesten, Stufe 100 – Sicherheitstechnische Anforderungen», «EN ISO 12402-3, 2020, Persönliche Auftriebsmittel – Rettungswesten, Stufe 150 – Teil 3: Sicherheits-technische Anforderungen» oder «EN ISO 12402-2, 2020, Persönliche Auftriebsmittel – Rettungswesten, Stufe 275 – Teil 2: Sicherheitstechnische Anforderungen»[^121] entsprechen, werden anerkannt, sofern diese den Mindestauftrieb aufweisen, der dem Körpergewicht des Trägers entspricht.[^122]
+
+<sup>4</sup> Für jede an Bord befindliche Person mit einem Körpergewicht von weniger als 40 kg muss auf Fahrzeugen nach Absatz 3 eine geeignete Rettungsweste mit Kragen mit entsprechendem Auftrieb vorhanden sein.[^123]
 
 <sup>5</sup>
 
-Auf Fahrzeugen nach Absatz 3, die nicht über ausreichend spritzwasser- oder wetterdicht verschliessbaren Stauraum zur Mitführung von Rettungsmitteln nach den Absätzen 3 und 4 verfügen, müssen die auf dem Fahrzeug befindlichen Personen eine Schwimmhilfe nach der Norm EN ISO 12402-5:2006 (Teil 5: Schwimmhilfen (Stufe 50) – sicherheitstechnische Anforderungen)[^107] mitführen oder tragen. Dies gilt insbesondere für:
+Auf Fahrzeugen nach Absatz 3, die nicht über ausreichend spritzwasser- oder wetterdicht verschliessbaren Stauraum zur Mitführung von Rettungsmitteln nach den Absätzen 3 und 4 verfügen, müssen die auf dem Fahrzeug befindlichen Personen eine Schwimmhilfe nach der Norm «EN ISO 12402-5, 2020, Persönliche Auftriebsmittel Teil 5: Schwimmhilfen (Stufe 50) – sicherheitstechnische Anforderungen»<sup>[^124]</sup> mitführen oder tragen. Dies gilt insbesondere für:
 
-- a. Drachensegelbretter;
-- b. Segelsurfbretter;
-- c. Segeljollen oder Mehrrumpfboote;
-- d. Kanus oder Kajaks.[^108]
+- a. Drachensegelbretter, Segelsurfbretter, Stand-Up-Paddles und ähnliche Geräte;
+- b. Segeljollen oder Mehrrumpfboote;
+- c. Kanus oder Kajaks.[^125]
 
-<sup>6</sup> Auf Vergnügungsfahrzeugen mit mehr als 30 kW Maschinenleistung und auf Segelfahrzeugen mit festem Ballast müssen zusätzlich zu den Rettungsmitteln nach den Absätzen 3 und 4 ein geeignetes Rettungswurfgerät mit mindestens 100 N Auftrieb und eine schwimmfähige Wurfleine von mindestens 10 m Länge mitgeführt werden.[^109]
+<sup>6</sup> Auf Vergnügungsfahrzeugen mit mehr als 30 kW Maschinenleistung und auf Segelfahrzeugen mit festem Ballast müssen zusätzlich zu den Rettungsmitteln nach den Absätzen 3 und 4 ein geeignetes Rettungswurfgerät mit mindestens 100 N Auftrieb und eine schwimmfähige Wurfleine von mindestens 10 m Länge mitgeführt werden.[^126]
 
-###### Art. 13.21[^110] Funkanlagen
+###### Art. 13.21[^127] Funkanlagen
 
 <sup>1</sup>
 
@@ -984,27 +1077,28 @@ Die folgenden Fahrzeuge müssen mit einer Sprechfunkanlage ausgerüstet sein, we
 
 ## Abschnitt XIV: Zulassung und Untersuchung von Fahrzeugen
 
-###### Art. 14.01[^111] Zulassung
+###### Art. 14.01[^128] Zulassung
 
 <sup>1</sup> Fahrzeuge mit Maschinenantrieb, Güterschiffe, schwimmende Geräte und Segelfahrzeuge, die mit einem Motor oder mit Wohn-, Koch- oder sanitären Einrichtungen ausgerüstet sind, dürfen nur in Betrieb genommen werden, wenn sie durch die zuständige Behörde zugelassen sind.
 
 <sup>2</sup> Die Zulassung wird erteilt, wenn das Fahrzeug nach dem Ergebnis einer amtlichen Untersuchung nach Artikel 14.03 Absatz 1 den Vorschriften dieser Verordnung entspricht.
 
-<sup>3</sup> Die Zulassung für ein Fahrzeug, das dem Geltungsbereich der Sportboot-Richtlinie unterliegt, wird abweichend von Absatz 2 erteilt, wenn eine gültige Konformitätserklärung nach Anhang XV der Sportboot-Richtlinie vorgelegt wird und die Untersuchung nach Artikel 14.03 Absatz 3 ergibt, dass das Fahrzeug den dort genannten Bestimmungen entspricht. Ist die Vorlage einer Konformitätserklärung nicht zumutbar, so kann dieses Fahrzeug nach Absatz 2 untersucht und zugelassen werden.
+<sup>3</sup> Die Zulassung für ein Fahrzeug, das dem Geltungsbereich der Sportboot-Richtlinie[^129] unterliegt, wird abweichend von Absatz 2 erteilt, wenn eine gültige Konformitätserklärung nach Anhang IV der Sportboot-Richtlinie vorgelegt wird und die Untersuchung nach Artikel 14.03 Absatz 3 ergibt, dass das Fahrzeug den dort genannten Bestimmungen entspricht. Ist die Vorlage einer Konformitätserklärung nicht zumutbar, so kann dieses Fahrzeug nach Absatz 2 untersucht und zugelassen werden.[^130]
 
 <sup>4</sup> Die Zulassung kann Bedingungen und Auflagen enthalten. Über die Zulassung wird eine Urkunde (Zulassungsurkunde) ausgestellt.
 
 <sup>5</sup> Die Zulassung von Vergnügungsfahrzeugen mit Maschinenantrieb erlischt nach drei Jahren.
 
-<sup>6</sup> Die zuständige Behörde kann die Zulassung von Fahrzeugen besonderer Bauart wie Luftkissenbooten, Hydrogleitern, Tragflügelbooten, Unterseebooten usw. verweigern, wenn es aus Gründen der Sicherheit und der Leichtigkeit des Verkehrs oder zum Schutz der Umwelt oder der Fischerei erforderlich ist.[^112]
+<sup>6</sup> Die zuständige Behörde kann die Zulassung von Fahrzeugen besonderer Bauart wie Luftkissenbooten, Hydrogleitern und Tragflügelbooten usw. verweigern, wenn es aus Gründen der Sicherheit und der Leichtigkeit des Verkehrs oder zum Schutz der Umwelt oder der Fischerei erforderlich ist.[^131]
 
 <sup>7</sup>
 
 Folgende Fahrzeuge werden nicht zugelassen:
 
 - a. Fahrzeuge, die nach ihrer Bau- oder Betriebsart oder nach ihrer Ausstattung überwiegend für Wohnzwecke bestimmt sind (z.B. Haus- oder Wohnboote);
-- b. Amphibienfahrzeuge; und
-- c. Fahrzeuge mit Maschinenantrieb, deren Rumpflänge, gemessen nach der Norm EN ISO 8666:2002[^113], weniger als 2,50 m beträgt.[^114]
+- b.[^132] Amphibienfahrzeuge, ausgenommen zeitlich beschränkt und eingeschränkt für den Unterhalt der Gewässer;
+- c.[^133] Fahrzeuge mit Maschinenantrieb, deren Rumpflänge, gemessen nach der Norm «EN ISO 8666, 2020[^134], Kleine Wasserfahrzeuge – Hauptdaten» weniger als 2,50 m beträgt;
+- d.[^135] Unterseeboote, ausgenommen für wissenschaftliche oder behördliche Zwecke.[^136]
 
 ###### Art. 14.02 Inhalt der Zulassungsurkunde
 
@@ -1017,8 +1111,8 @@ Die Zulassungsurkunde muss mindestens folgende Angaben enthalten:
 - c. gewöhnlicher Standort des Fahrzeuges;
 - d. Länge und Breite über alles;
 - e. zulässige Anzahl von Fahrgästen;
-- f. [^115] Wasserverdrängung bei Fahrgast- und Tragfähigkeit bei Güterschiffen;
-- g.[^116] Art, Fabrikat und Typ des Motors, Motornummer, Motorleistung und Abgastypenprüfnummer;
+- f. [^137] Wasserverdrängung bei Fahrgast- und Tragfähigkeit bei Güterschiffen;
+- g.[^138] Art, Fabrikat und Typ des Motors, Motornummer, Motorleistung und Abgastypenprüfnummer;
 - h. Segelfläche;
 - i. Mindestbesatzung;
 - j. vorgeschriebene Ausrüstung;
@@ -1026,7 +1120,7 @@ Die Zulassungsurkunde muss mindestens folgende Angaben enthalten:
 - l. Geltungsdauer bei Vergnügungsfahrzeugen mit Maschinenantrieb;
 - m. Name und Wohnsitz des Eigentümers oder sonst Verfügungsberechtigten;
 - n. ausstellende Behörde, Ort und Datum der Ausstellung, Unterschrift des Ausfertigenden;
-- o.[^117] Schalen (HIN)‑, Bau- oder Fabrikationsnummer (sofern vorhanden).
+- o.[^139] Schalen (HIN)‑, Bau- oder Fabrikationsnummer (sofern vorhanden).
 
 <sup>2</sup> Artikel 12.06 Absatz 2 gilt entsprechend.
 
@@ -1036,17 +1130,17 @@ Die Zulassungsurkunde muss mindestens folgende Angaben enthalten:
 
 <sup>2</sup> Eine Untersuchung kann entfallen, wenn durch eine Bescheinigung einer amtlich anerkannten Untersuchungsstelle nachgewiesen ist, dass Bau und Ausrüstung des Fahrzeuges den Vorschriften entsprechen.
 
-<sup>3</sup> Die Untersuchung von Fahrzeugen, die dem Geltungsbereich der Sportboot-Richtlinie unterliegen (Art. 14.01 Abs. 3), beschränkt sich auf die Einhaltung der Vorschriften der Artikel 13.05, 13.10 und 13.11*a*. Die zuständige Behörde kann Angaben im Handbuch für den Eigner als Nachweis anerkennen, dass die Vorschriften der Artikel 13.05 und 13.10 erfüllt sind.[^118]
+<sup>3</sup> Die Untersuchung von Fahrzeugen, die dem Geltungsbereich der Sportboot-Richtlinie unterliegen (Art. 14.01 Abs. 3), beschränkt sich auf die Einhaltung der Vorschriften der Artikel 13.05, 13.10 und 13.11*a*. Die zuständige Behörde kann Angaben im Handbuch für den Eigner als Nachweis anerkennen, dass die Vorschriften der Artikel 13.05 und 13.10 erfüllt sind.[^140]
 
 ###### Art. 14.04 Nachuntersuchung, Sonderuntersuchung, Untersuchung <br>von Amts wegen
 
-<sup>1</sup> Zugelassene Fahrzeuge sind in Abständen von drei Jahren zu untersuchen (Nachuntersuchung). Die zuständige Behörde kann in besonderen Fällen andere Fristen festsetzen.[^119]
+<sup>1</sup> Zugelassene Fahrzeuge sind in Abständen von drei Jahren zu untersuchen (Nachuntersuchung). Die zuständige Behörde kann in besonderen Fällen andere Fristen festsetzen.[^141]
 
 <sup>2</sup> Nach jeder wesentlichen Veränderung oder Instandsetzung, welche die Festigkeit des Schiffskörpers, die in der Zulassungsurkunde angegebenen baulichen Merkmale oder die Stabilität beeinflusst, muss das Fahrzeug erneut untersucht werden (Sonderuntersuchung).
 
 <sup>3</sup> Ergeben sich Zweifel, ob ein Fahrzeug den Vorschriften entspricht, kann die zuständige Behörde von Amts wegen eine Untersuchung anordnen (Untersuchung von Amts wegen).
 
-<sup>4</sup> Wirkt sich eine wesentliche Veränderung oder Instandsetzung gemäss Absatz 2 auf die Einhaltung der Sicherheitsanforderungen gemäss Sportboot-Richtlinie aus oder ergeben sich bei der Untersuchung von Amts wegen gemäss Absatz 3 Anhaltspunkte, dass die Sicherheitsanforderungen gemäss Sportboot-Richtlinie nicht eingehalten sind, kann die Behörde die Vorlage einer neuen Konformitätserklärung nach Anhang XV der Sportboot-Richtlinie verlangen, sofern dies zumutbar ist.[^120]
+<sup>4</sup> Wirkt sich eine wesentliche Veränderung oder Instandsetzung gemäss Absatz 2 auf die Einhaltung der Sicherheitsanforderungen gemäss Sportboot-Richtlinie[^142] aus oder ergeben sich bei der Untersuchung von Amts wegen gemäss Absatz 3 Anhaltspunkte, dass die Sicherheitsanforderungen gemäss Sportboot-Richtlinie nicht eingehalten sind, kann die Behörde die Vorlage einer neuen Konformitätserklärung nach Anhang IV der Sportboot-Richtlinie verlangen, sofern dies zumutbar ist.[^143]
 
 ###### Art. 14.05 Massnahmen bei Feststellung von Mängeln
 
@@ -1066,7 +1160,7 @@ Entspricht ein Fahrzeug nicht mehr den Vorschriften, so kann die zuständige Beh
 
 <sup>4</sup> Wird ein Fahrzeug dauernd aus dem Verkehr gezogen oder nicht mehr auf dem Bodensee eingesetzt, so hat der Eigentümer oder sonst Verfügungsberechtigte dies der Behörde, welche die Zulassungsurkunde ausgestellt hat, unter Vorlage der Zulassungsurkunde unverzüglich anzuzeigen.
 
-###### Art. 14.08[^121] Probe- und Überstellungszulassung
+###### Art. 14.08[^144] Probe- und Überstellungszulassung
 
 <sup>1</sup> Die Probe- und Überstellungszulassung wird Personen und Unternehmungen erteilt, die in ihrem Betrieb beruflich regelmässig Schiffe oder Schiffsmotoren herstellen, damit handeln, sie reparieren, umbauen oder an ihnen ähnliche Arbeiten vornehmen.
 
@@ -1102,35 +1196,37 @@ Die Probe- und Überstellungszulassung darf nur verwendet werden:
 
 Fahrzeuge, die für hoheitliche Aufgaben oder im gewässerkundlichen Dienst eingesetzt werden, und Fahrzeuge, die Zwecken der Rettung und Hilfeleistung dienen, sind von den Vorschriften der Abschnitte V bis VII, X, XI und XIII bis XV so weit befreit, als es die Erfüllung ihrer Aufgaben unbedingt erfordert.
 
-Fahrzeuge der Polizei, des Bundesamts für Zoll und Grenzsicherheit[^122] und der Fischereiaufsicht sind darüber hinaus unter den Voraussetzungen des ersten Satzes von den Vorschriften des Artikels 3.06 befreit, soweit die Sicherheit der Schifffahrt dadurch nicht beeinträchtigt wird.
+Fahrzeuge der Polizei, des Bundesamts für Zoll und Grenzsicherheit[^145] und der Fischereiaufsicht sind darüber hinaus unter den Voraussetzungen des ersten Satzes von den Vorschriften des Artikels 3.06 befreit, soweit die Sicherheit der Schifffahrt dadurch nicht beeinträchtigt wird.
 
 ###### Art. 16.02 Ausnahmen
 
-<sup>1</sup> Die zuständige Behörde kann für den Einzelfall Ausnahmen von den Vorschriften der Artikel 3.06, 5.02 Absätze 1, 2, 4 und 5, 6.02, 6.11, 6.15, 9.01, 10.03, 10.08, 11.02, 11.04, 12.03 Absatz 1 Buchstabe a, 12.04, 13.03 letzter Satzteil, 13.05, 13.06, 13.10, 13.11, 13.11*a*, 13.11*b*, 13.18, 13.19 und 14.08 zulassen, wenn hierdurch die Sicherheit und Leichtigkeit des Verkehrs nicht beeinträchtigt werden sowie Gefahren oder Nachteile, die durch die Schifffahrt verursacht werden können, nicht zu erwarten sind. [^123]
+<sup>1</sup> Die zuständige Behörde kann für den Einzelfall Ausnahmen von den Vorschriften der Artikel 3.06, 5.02 Absätze 1, 2, 4 und 5, 6.02, 6.11, 6.15, 9.01, 10.03, 10.08, 11.02, 11.04, 12.03 Absatz 1 Buchstabe a, 12.04, 13.03 letzter Satzteil, 13.05, 13.06, 13.10, 13.11, 13.11*a*, 13.11*b*, 13.18, 13.19 und 14.08 zulassen, wenn hierdurch die Sicherheit und Leichtigkeit des Verkehrs nicht beeinträchtigt werden sowie Gefahren oder Nachteile, die durch die Schifffahrt verursacht werden können, nicht zu erwarten sind. [^146]
 
 <sup>2</sup> Bei der Genehmigung von Veranstaltungen nach Artikel 11.05 sowie zur Durchführung von Versuchen und zur Erprobung technischer Entwicklungen auf dem Gebiet der Schifffahrt kann die zuständige Behörde unter den Voraussetzungen des Absatzes 1 Ausnahmen von einzelnen in Absatz 1 nicht genannten Vorschriften dieser Verordnung zulassen.
 
-<sup>3</sup> Die zuständige Behörde kann unter den Voraussetzungen des Absatzes 1 für Fahrzeuge mit Aussenbordmotoren, für Fahrzeuge mit einer zulässigen Anzahl von nicht mehr als 12 Fahrgästen und für Fahrgastschiffe mit neuen Antriebstechnologien Ausnahmen von der Vorschrift des Artikels 13.17 zulassen.[^124]
+<sup>3</sup> Die zuständige Behörde kann unter den Voraussetzungen des Absatzes 1 für Fahrzeuge mit Aussenbordmotoren, für Fahrzeuge mit einer zulässigen Anzahl von nicht mehr als 12 Fahrgästen und für Fahrgastschiffe mit neuen Antriebstechnologien Ausnahmen von der Vorschrift des Artikels 13.17 zulassen.[^147]
 
 <sup>4</sup> Die zuständige Behörde kann Ausnahmen von Artikel 13.20 Absatz 1 zulassen, wenn nach der Bauart des Fahrzeuges eine ausreichende Schwimmfähigkeit bei Havarie gewährleistet ist.
 
-<sup>5</sup> Die zuständige Behörde kann unter den Voraussetzungen des Absatzes 1 in bestimmten Uferbereichen die Verwendungen von Vergnügungsfahrzeugen, die den Bestimmungen des Abschnittes XIII nicht entsprechen, z.B. Segelsurfbretter oder Drachensegelbretter, zulassen.[^125]
+<sup>5</sup> Die zuständige Behörde kann unter den Voraussetzungen des Absatzes 1 in bestimmten Uferbereichen die Verwendungen von Vergnügungsfahrzeugen, die den Bestimmungen des Abschnittes XIII nicht entsprechen, z.B. Segelsurfbretter oder Drachensegelbretter, zulassen.[^148]
 
-<sup>6</sup> Die zuständige Behörde kann unter den Voraussetzungen des Absatzes 1 Ausnahmen vom Verbot des Artikels 8.01 Absatz 1 zulassen. Vor der Erteilung einer solchen Ausnahme sind im Einvernehmen mit den zuständigen Behörden der anderen Bodenseeuferstaaten gleiche Bedingungen für den Transport der Stoffe bzw. Güter festzusetzen. Dies gilt auch, wenn die Beförderung im Gebiet ein- und desselben Anrainerstaates durchgeführt wird.[^126]
+<sup>6</sup> Die zuständige Behörde kann unter den Voraussetzungen des Absatzes 1 Ausnahmen vom Verbot des Artikels 8.01 Absatz 1 zulassen. Vor der Erteilung einer solchen Ausnahme sind im Einvernehmen mit den zuständigen Behörden der anderen Bodenseeuferstaaten gleiche Bedingungen für den Transport der Stoffe bzw. Güter festzusetzen. Dies gilt auch, wenn die Beförderung im Gebiet ein- und desselben Anrainerstaates durchgeführt wird.[^149]
+
+<sup>7</sup> Die zuständige Behörde kann unter den Voraussetzungen von Absatz 1 in besonders berücksichtigungswürdigen Fällen, wie im Leistungs- und Spitzensport beim Segeln, auch amtliche Befähigungsnachweise, die nicht in einem Bodenseeuferstaat ausgestellt wurden, gemäss Artikel 12.09 anerkennen.[^150]
 
 ###### Art. 16.03 Übergangsvorschriften
 
 <sup>1</sup> Nach bisherigem Recht erteilte Schifferpatente gelten weiter.
 
-<sup>2–</sup> <sup>6</sup> …[^127]
+<sup>2–</sup> <sup>6</sup> …[^151]
 
-###### Art. 16.03a[^128] Übergangsbestimmungen zur Änderung vom 23. Oktober 2013
+###### Art. 16.03a[^152] Übergangsbestimmungen zur Änderung vom 23. Oktober 2013
 
 <sup>1</sup> Für den Erwerb des amtlichen Radarpatentes oder eines diesem gleichwertigen Patentes (Art. 6.12 Abs. 1 Bst. a) gilt eine Übergangsfrist von zwei Jahren ab Inkrafttreten der Änderung vom 23. Oktober 2013.
 
 <sup>2</sup>
 
-Gemische[^129], die nach den Artikeln 8.02 und 8.03 befördert werden und die nach der Richtlinie 1999/45/EG[^130] eingestuft, gekennzeichnet und verpackt sind, dürfen gestützt auf Artikel 61 Ziffer 4 Absatz 2 der Verordnung (EG) Nr. 1272/2008[^131]:
+Gemische[^153], die nach den Artikeln 8.02 und 8.03 befördert werden und die nach der Richtlinie 1999/45/EG[^154] eingestuft, gekennzeichnet und verpackt sind, dürfen gestützt auf Artikel 61 Ziffer 4 Absatz 2 der Verordnung (EG) Nr. 1272/2008[^155]:
 
 - a. bis zum 1. Juni 2015 in Verkehr gebracht werden; und
 - b. bis zum 1. Juni 2017 befördert werden.
@@ -1152,11 +1248,11 @@ Abweichend von Absatz 1 treten für Fahrzeuge, die am 31. März 1976 nach bisher
 - c. die Artikel 13.10 und 13.17 am 1. April 1979;
 - d. der Artikel 13.11 zweiter Satz am 1. April 1981.
 
-# Schlussbestimmungen der Änderung vom 4. Juni 1991[^132]
+# Schlussbestimmungen der Änderung vom 4. Juni 1991[^156]
 
 Diese Änderung gilt für Fahrzeuge mit Schiffsmotoren, die erstmals nach dem 1. Januar 1993 nach der Bodensee-Schifffahrts-Ordnung zugelassen werden.
 
-# Schlussbestimmungen der Änderung vom 23. Juni 1995[^133]
+# Schlussbestimmungen der Änderung vom 23. Juni 1995[^157]
 
 Die in Artikel 13.20 Absätze 3 und 6 gestellte Anforderung an den Auftrieb der Rettungsmittel gilt nur für Rettungsmittel auf Fahrzeugen, die nach Inkrafttreten dieser Novellierung erstmals zugelassen werden.
 
@@ -1184,13 +1280,15 @@ Anlage A
 
 Anlage B
 
-# Schifffahrtszeichen<sup>[^134]</sup>
+# Schifffahrtszeichen<sup>[^158]</sup>
 
 Allgemeines
 
 - 1. Die Schifffahrtszeichen mit Ausnahme der gelben Bojen nach Buchstabe G sind so zu gestalten, dass ihre projizierte Form derjenigen der Anlage entspricht. Sie sind so zu bemessen, dass ihre kürzeste Seitenlänge bzw. ihr Durchmesser mindestens 0,80 m beträgt.
 - 2. Sofern die Rückseite nicht als Schifffahrtszeichen dargestellt wird, ist sie in weisser Farbe zu halten.
 - 3. Die Schifffahrtszeichen können bei Nacht angeleuchtet werden.
+- 4. Gelbe Bojen zur Kennzeichnung der Grenzen von Wasserflächen weisen einen Durchmesser von mindestens 40 cm auf. End- oder Eckbojen müssen einen um 20 cm grösseren Durchmesser aufweisen als die übrigen Bojen.
+- 5. Anstelle von gelben Bojen können zur Kennzeichnung der Grenzen von Wasserflächen auch gelbe Bälle mit einem Durchmesser von mindestens 40 cm auf Pfählen verwendet werden.
 
 ## A. Verbotszeichen
 
@@ -1210,6 +1308,7 @@ Allgemeines
 | A.10 Verbot des Wasserskifahrens | [Bild] |
 | A.11 Verbot des Segelsurfbrettfahrens | [Bild] |
 | A.12 Verbot des Fahrens mit Segelfahrzeugen | [Bild] |
+| A.13 Verbot des Badens | [Bild] |
 
 ## B. Gebotszeichen
 
@@ -1274,7 +1373,7 @@ Die Hauptzeichen können durch zusätzliche Tafeln, Schilder oder Aufschriften i
 
 [Bild]
 
-## H. Starkwind- und Sturmwarnungen[^135]
+## H. Starkwind- und Sturmwarnungen[^159]
 
 H.1 Starkwindwarnung
 
@@ -1298,29 +1397,29 @@ Anlage C
 [^4]: SR 0.747.223.11
 [^5]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3659).
 [^6]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^7]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001 (AS 2002 284 283). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^8]: Richtlinie 94/25/EG des Europäischen Parlaments und des Rates vom 16. Juni 1994 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über Sportboote, ABl. L 164 vom 30.6.1994, S. 15; zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. L 311 vom 21.11.2008, S. 1.
-[^9]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Okt. 2003, genehmigt vom BR am 24. März 2004 (AS 2004 2081 2079). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^10]: Entspricht in der Schweiz der Zubereitung.
-[^11]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 618/2012, ABl. L 179 vom 11.7.2012, S. 3.
-[^12]: Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, Fassung gemäss ABl. L 196 vom 16.8.1967, S. 1.
-[^13]: Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. L 200 vom 30.7.1999, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1272/2008, ABl. L 353 vom 31.12.2008, S. 1.
-[^14]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Okt. 2003, genehmigt vom BR am 24. März 2004 (AS 2004 2081 2079). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^15]: SR 0.747.208. Die Anlage zum ADN wird nicht in der AS veröffentlicht. Sie kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder unter www.bav.admin.ch > > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Europäisches Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN 2015) abgerufen werden.
-[^16]: SR 0.741.621. Die Anlagen zum ADR werden nicht in der AS veröffentlicht. Sie können beim Bundesamt für Strassen, Mühlestrasse 2, 3063 Ittigen gratis eingesehen oder unter www.astra.admin.ch > Themen > Schwerverkehr und Gefahrgut > Gefährliche Güter > Recht international abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern, erhältlich.
-[^17]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Okt. 2003, genehmigt vom BR am 24. März 2004, in Kraft seit 1. Mai 2004 (AS 2004 2081 2079).
-[^18]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^19]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
-[^20]: SR 0.747.223.11
-[^21]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^22]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^23]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^24]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
+[^7]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001 (AS 2002 284 283). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^8]: Richtlinie 2013/53/EU des Europäischen Parlaments und des Rates vom 20. November 2013 über Sportboote und Wassermotorräder und zur Aufhebung der Richtlinie 94/25/EG, Fassung gemäss ABl. Nr. L 354 vom 28.12.2013, S. 90.
+[^9]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Okt. 2003, genehmigt vom BR am 24. März 2004 (AS 2004 2081 2079). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^10]: Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 353 vom 31.12.2008, S. 1, zuletzt geändert durch delegierte Verordnung (EU) 2021/1962, ABl. Nr. L 400 vom 12.8.2021, S. 16.
+[^11]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Okt. 2003, genehmigt vom BR am 24. März 2004 (AS 2004 2081 2079). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^12]: SR 0.747.208. Die Anlage zum ADN wird nicht in der AS veröffentlicht. Sie kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Europäisches Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN 2021) abgerufen werden.
+[^13]: SR 0.741.621. Die Anlagen zum ADR werden nicht in der AS veröffentlicht. Sie können beim Bundesamt für Strassen, Mühlestrasse 2, 3063 Ittigen gratis eingesehen oder unter www.astra.admin.ch > Fachleute und Verwaltung > Fahrzeuge und Gefahrgut > Gefährliche Güter > Recht international (ADR 2021 Band I und Band II) abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern, erhältlich.
+[^14]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Okt. 2003, genehmigt vom BR am 24. März 2004, in Kraft seit 1. Mai 2004 (AS 2004 2081 2079).
+[^15]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^16]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^17]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
+[^18]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^19]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^20]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^21]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^22]: SR 0.747.223.11
+[^23]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^24]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
 [^25]: Fassung des dritten Satzes gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^26]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^27]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^28]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^29]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
+[^26]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^27]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^28]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^29]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
 [^30]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211). Nach Ziff. II gilt Art. 3.09 spätestens ein Jahr nach Inkrafttreten dieser Änderung (für die Schweiz ab 1. Febr. 1990).
 [^31]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
 [^32]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
@@ -1332,98 +1431,122 @@ Anlage C
 [^38]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
 [^39]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
 [^40]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
-[^41]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
+[^41]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
 [^42]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^43]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
+[^43]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
 [^44]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
-[^45]: Satz eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^46]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659). Siehe auch die ÜeB Änd. 23.10.2013 am Ende dieses Textes.
-[^47]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
-[^48]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^49]: Aufgehoben durch Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^50]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
-[^51]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^52]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^53]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Okt. 2003, genehmigt vom BR am 24. März 2004, in Kraft seit 1. Mai 2004 (AS 2004 2081 2079).
-[^54]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659). Siehe auch die ÜeB Änd. 23.10.2013 am Ende dieses Textes.
-[^55]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^56]: SR 0.747.208. Die Anlage zum ADN wird nicht in der AS veröffentlicht. Sie kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder unter www.bav.admin.ch > > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Europäisches Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN 2015) abgerufen werden.
-[^57]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, vom BR genehmigt am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^58]: SR 0.741.621. Die Anlagen zum ADR werden nicht in der AS veröffentlicht. Sie können beim Bundesamt für Strassen, Mühlestrasse 2, 3063 Ittigen gratis eingesehen oder unter www.astra.admin.ch > Themen > Schwerverkehr und Gefahrgut > Gefährliche Güter > Recht international abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern erhältlich.
-[^59]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
-[^60]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
+[^45]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
+[^46]: Satz eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
+[^47]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659). Siehe auch die ÜeB Änd. 23.10.2013 am Ende dieses Textes.
+[^48]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
+[^49]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^50]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
+[^51]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^52]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
+[^53]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^54]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
+[^55]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Okt. 2003, genehmigt vom BR am 24. März 2004, in Kraft seit 1. Mai 2004 (AS 2004 2081 2079).
+[^56]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659). Siehe auch die ÜeB Änd. 23.10.2013 am Ende dieses Textes.
+[^57]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 (AS 2013 3659). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^58]: SR 0.747.208. Die Anlage zum ADN wird nicht in der AS veröffentlicht. Sie kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Internationale Vereinbarungen > Europäisches Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN 2021) abgerufen werden.
+[^59]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 (AS 2013 3659). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^60]: SR 0.741.621. Die Anlagen zum ADR werden nicht in der AS veröffentlicht. Sie können beim Bundesamt für Strassen, Mühlestrasse 2, 3063 Ittigen gratis eingesehen oder unter www.astra.admin.ch > Fachleute und Verwaltung > Fahrzeuge und Gefahrgut > Gefährliche Güter > Recht international (ADR 2021 Band I und Band II) abgerufen werden.
 [^61]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
-[^62]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^63]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^64]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^65]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^66]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^67]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
-[^68]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
-[^69]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^70]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^71]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
-[^72]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^73]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^74]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^75]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^76]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^77]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
-[^78]: Der Text der Resolution kann beim Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern, bezogen werden.
-[^79]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^80]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^81]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^82]: Für das Inkrafttreten siehe Art. 16.04 Abs. 2 Bst. b dieser Verordnung.
-[^83]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^84]: Für das Inkrafttreten siehe Art. 16.04 Abs. 2 Bst. c dieser Verordnung.
-[^85]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
-[^86]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
-[^87]: Zweiter Satz aufgehoben durch Ziff. I der V der Internationalen Schifffahrtskommission vom 4. Juni 1991, vom BR genehmigt am 9. Dez. 1991 (AS 1992 83 82).
-[^88]: Eingefügt durch Ziff. I der V der Internationalen Schifffahrtskommission vom 4. Juni 1991, vom BR genehmigt am 9. Dez. 1991 und in Kraft seit 1. Jan. 1992 (AS 1992 83 82).
-[^89]: Fassung des Satzes gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^90]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^91]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^92]: Eingefügt durch Ziff. I der V der Internationalen Schifffahrtskommission vom 28. Okt. 1992, vom BR genehmigt am 12. Jan. 1994, in Kraft seit 1. Febr. 1994, mit Ausnahme von Abs. 2, der erst am 1. Jan. 1996 in Kraft tritt (AS 1994 194 193).
-[^93]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^94]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^95]: Das aufgeführte Programm kann im Internet eingesehen und bezogen werden unter www.unece.org/unece/search?q=pmp+programm.
-[^96]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^97]: Die Filterliste des schweizerischen Bundesamtes für Umwelt und der Schweizerischen Unfallversicherung kann beim Bundesamt für Umwelt abgerufen werden unter www.bafu.admin.ch/partikelfilterliste.
-[^98]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^99]: Für das Inkrafttreten siehe Art. 16.04 Abs. 2 Bst. c dieser V.
-[^100]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^101]: Für das Inkrafttreten siehe Art. 16.04 Abs. 2 Bst. a dieser V.
-[^102]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
-[^103]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^104]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^105]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^106]: Eingefügt durch Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995 (AS 1996 976 984). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^107]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^108]: Eingefügt durch Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995 (AS 1996 976 984). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^109]: Eingefügt durch Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995 (AS 1996 976 984). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^110]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^111]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^112]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^113]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^114]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^115]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^116]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^117]: Eingefügt durch Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995 (AS 1996 976 984). Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
-[^118]: Eingefügt durch Ziff. I der V der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001 (AS 2002 284 283). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^119]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^120]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^121]: Eingefügt durch Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^122]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^123]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^124]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
-[^125]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^126]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Okt. 2003, genehmigt vom BR am 24. März 2004, in Kraft seit 1. Mai 2004 (AS 2004 2081 2079).
-[^127]: Aufgehoben durch Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^128]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^129]: Entspricht in der Schweiz der Zubereitung.
-[^130]: Siehe Fussn. zu Art. 0.02 Bst. q Ziff. 2.
-[^131]: Siehe Fussn. zu Art. 0.02 Bst. q Ziff. 1.
-[^132]: AS 1992 83
-[^133]: AS 1996 976
-[^134]: Farblegende siehe am Schluss des Anhangs.
-[^135]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
+[^62]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
+[^63]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^64]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
+[^65]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
+[^66]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^67]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
+[^68]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
+[^69]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
+[^70]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^71]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
+[^72]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^73]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
+[^74]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
+[^75]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
+[^76]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
+[^77]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
+[^78]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
+[^79]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
+[^80]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^81]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
+[^82]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
+[^83]: Fassung gemäss dem Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
+[^84]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^85]: Der Text der Resolution kann unter https://unece.org > Our work > Transport > Inland Water Transport > Legal Instruments and Resolutions > ICC Resolution No. 40 abgerufen werden.
+[^86]: Richtlinie 2017/2397/EU des Europäischen Parlaments und des Rates vom 12. Dezember 2017 über die Anerkennung von Berufsqualifikationen in der Binnenschifffahrt und zur Aufhebung der Richtlinien 91/672/EWG und 96/50/EG, ABl. Nr. L 345 vom 27.12.2017, S. 53.
+[^87]: Siehe Fussnote zu Art. 12.09 Abs. 2.
+[^88]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^89]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
+[^90]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
+[^91]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^92]: Für das Inkrafttreten siehe Art. 16.04 Abs. 2 Bst. b dieser Verordnung.
+[^93]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
+[^94]: Für das Inkrafttreten siehe Art. 16.04 Abs. 2 Bst. c dieser Verordnung.
+[^95]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
+[^96]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
+[^97]: Zweiter Satz aufgehoben durch Ziff. I der V der Internationalen Schifffahrtskommission vom 4. Juni 1991, vom BR genehmigt am 9. Dez. 1991 (AS 1992 83 82).
+[^98]: Eingefügt durch Ziff. I der V der Internationalen Schifffahrtskommission vom 4. Juni 1991, vom BR genehmigt am 9. Dez. 1991 (AS 1992 83 82). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^99]: Verordnung (EG) Nr. 595/2009 über die Typgenehmigung von Kraftfahrzeugen und Motoren hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Verordnung (EG) Nr. 715/2007 und der Richtlinie 2007/46/EG sowie zur Aufhebung der Richtlinien 80/1269/EWG, 2005/55/EG und 2005/78/EG, ABl. Nr. L 188 vom 18.6.2009, S. 1, in der Fassung der Verordnung (EU) 2019/1242, ABl. Nr. L 198 vom 25.7.2019, S. 202.
+[^100]: Siehe Fussnote zu Art. 0.02 Bst. p.
+[^101]: Verordnung (EU) 2016/1628 über die Anforderungen in Bezug auf die Emissionsgrenzwerte für gasförmige Schadstoffe und luftverunreinigende Partikel und die Typgenehmigung für Verbrennungsmotoren für nicht für den Strassenverkehr bestimmte mobile Maschinen und Geräte, zur Änderung der Verordnungen (EU) Nr. 1024/2012 und (EU) Nr. 167/2013 und zur Änderung und Aufhebung der Richtlinie 97/68/EG, ABl. Nr. L 252 vom 16.9.2016, S. 53, in der Fassung der Verordnung (EU) 2020/1040, ABl. Nr. L 231 vom 17.7.2020, S. 1.
+[^102]: Die UNECE-Regelung Nummer 49 Änderungsserie 06 kann bei der United Nations Economic Commission for Europe (UN/ECE) kostenlos abgerufen werden unter www.unece.org > Our work > Transport > Areas of Work > Vehicle regulations > Agreement and regulations > UN Regulations (1958 Agreement) > UN Regulations (Addenda to the 1958 Agreement) > Regulations 41–60.
+[^103]: Eingefügt durch Ziff. I der V der Internationalen Schifffahrtskommission vom 28. Okt. 1992, vom BR genehmigt am 12. Jan. 1994 (AS 1994 194 193). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^104]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005 (AS 2005 5739 6681). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^105]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
+[^106]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^107]: Das aufgeführte Programm kann im Internet eingesehen und bezogen werden unter www.unece.org/unece/search?q=pmp+programm.
+[^108]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^109]: Die Filterliste des schweizerischen Bundesamtes für Umwelt und der Schweizerischen Unfallversicherung kann beim Bundesamt für Umwelt abgerufen werden unter www.bafu.admin.ch/partikelfilterliste.
+[^110]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
+[^111]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^112]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^113]: Für das Inkrafttreten siehe Art. 16.04 Abs. 2 Bst. c dieser V.
+[^114]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
+[^115]: Für das Inkrafttreten siehe Art. 16.04 Abs. 2 Bst. a dieser V.
+[^116]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 29. April 1988, vom BR genehmigt am 21. Dez. 1988, in Kraft seit 1. Febr. 1989 (AS 1989 207 211).
+[^117]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
+[^118]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
+[^119]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^120]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
+[^121]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^122]: Absatz eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^123]: Eingefügt durch Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995 (AS 1996 976 984). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
+[^124]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^125]: Eingefügt durch Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995 (AS 1996 976 984). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^126]: Eingefügt durch Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995 (AS 1996 976 984). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
+[^127]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
+[^128]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
+[^129]: Siehe Fussnote zu Art. 0.02 Bst. p.
+[^130]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^131]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^132]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^133]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^134]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^135]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^136]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
+[^137]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
+[^138]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
+[^139]: Eingefügt durch Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995 (AS 1996 976 984). Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
+[^140]: Eingefügt durch Ziff. I der V der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001 (AS 2002 284 283). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
+[^141]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
+[^142]: Siehe Fussnote zu Art. 0.02 Bst. p.
+[^143]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005 (AS 2005 5739 6681). Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^144]: Eingefügt durch Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
+[^145]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^146]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
+[^147]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
+[^148]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
+[^149]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Okt. 2003, genehmigt vom BR am 24. März 2004, in Kraft seit 1. Mai 2004 (AS 2004 2081 2079).
+[^150]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 15. Dez. 2021, genehmigt vom BR am 13. April 2022 und in Kraft seit 1. Mai 2022 (AS 2022 253).
+[^151]: Aufgehoben durch Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5739 6681).
+[^152]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
+[^153]: Entspricht in der Schweiz der Zubereitung.
+[^154]: Siehe Fussn. zu Art. 0.02 Bst. q Ziff. 2.
+[^155]: Siehe Fussn. zu Art. 0.02 Bst. q Ziff. 1.
+[^156]: AS 1992 83
+[^157]: AS 1996 976
+[^158]: Farblegende siehe am Schluss des Anhangs.
+[^159]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
