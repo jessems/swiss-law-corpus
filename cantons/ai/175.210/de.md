@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "175.210"
 title: "Verordnung über die Grenzen der Bezirke, der Schul- und Kirchgemeinden sowie der Feuerschaugemeinde Appenzell"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211411/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215417/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/710"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Verordnung über die Grenzen der Bezirke,
 der Schul- und Kirchgemeinden sowie der
 Feuerschaugemeinde Appenzell
-vom 22. Oktober 2007 (Stand 1. Januar 2022)
+vom 22. Oktober 2007 (Stand 1. Mai 2022)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 27 Abs. 2 der Kantonsverfassung vom 24. Wintermonat
 1872,
@@ -94,6 +94,16 @@ Inhalt geändert
 
 2021-37
 
+07.02.2022
+
+01.05.2022
+
+Anhang Planbeilage 3
+
+Inhalt geändert
+
+2022-16
+
 2
 
 175.210
@@ -140,6 +150,16 @@ Anhang Planbeilage 1
 Inhalt geändert
 
 2021-37
+
+Anhang Planbeilage 3
+
+07.02.2022
+
+01.05.2022
+
+Inhalt geändert
+
+2022-16
 
 3
 
@@ -216,12 +236,6 @@ Bezirke / Feuerschaugemeinde
 
 Legende
 
-Januar 2018
-Stand: Dezember
-2017
-
-Appenzell
-
 §
 0
 
@@ -237,9 +251,14 @@ Appenzell
 
 Kilometer
 
-Schwende
-Rüte
+Stand: 01.05.2022
+
+Appenzell
+
+Schwende-Rüte
 Schlatt-Haslen
 Gonten
+
 Oberegg
+
 Feuerschaugemeinde
