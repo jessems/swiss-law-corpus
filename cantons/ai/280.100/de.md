@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "280.100"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/2225/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/780"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Einführungsgesetz zum Bundesgesetz über
 Schuldbetreibung und Konkurs
 (EG SchKG)
-vom 28. April 1996 (Stand 1. Mai 2019)
+vom 28. April 1996 (Stand 1. Mai 2022)
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 gestützt auf Art. 1 der Schlussbestimmung des Bundesgesetzes über
 Schuldbetreibung und Konkurs vom 11. April 1889 sowie Art. 20 Abs. 1 der
@@ -31,12 +31,12 @@ Betreibungskreise
 Der Kanton Appenzell I. Rh. bildet für die Durchführung der Schuldbetreibung zwei Betreibungskreise, nämlich
 1
 
-a)
+a) *
 b)
 2
 
 den Betreibungskreis Appenzell mit den Bezirken Appenzell,
-Schwende, Rüte, Schlatt-Haslen und Gonten;
+Schwende-Rüte, Schlatt-Haslen und Gonten;
 den Betreibungskreis Oberegg mit dem Bezirk Oberegg.
 
 Die Betreibungsämter haben ihren Sitz in Appenzell bzw. Oberegg.
@@ -334,6 +334,16 @@ geändert
 
 2019-6
 
+24.04.2022
+
+01.05.2022
+
+Art. 1 Abs. 1, a)
+
+geändert
+
+2022-14
+
 5
 
 280.100
@@ -370,6 +380,16 @@ Ingress
 geändert
 
 -
+
+Art. 1 Abs. 1, a)
+
+24.04.2022
+
+01.05.2022
+
+geändert
+
+2022-14
 
 Art. 3 Abs. 2
 
