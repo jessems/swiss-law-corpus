@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/31"
 title: "Bundesgesetz vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)"
 short: "BÜPF"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/31/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2018-31-20220101-de-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/31/20220501/de/xml/fedlex-data-admin-ch-eli-cc-2018-31-20220501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>betreffend die Überwachung des Post- und<br>Fernmeldeverkehrs
 
 (BÜPF)
 
-vom 18. März 2016 (Stand am 1. Januar 2022)
+vom 18. März 2016 (Stand am 1. Mai 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -84,7 +84,7 @@ Das Verarbeitungssystem dient dazu:
 - a. die durch die Überwachung des Fernmeldeverkehrs gesammelten Daten entgegenzunehmen und den berechtigten Behörden zur Verfügung zu stellen;
 - b. die Lesbarkeit und Sicherheit der durch die Überwachung des Fernmeldeverkehrs gesammelten Daten über einen längeren Zeitraum zu erhalten;
 - c. Auskünfte über den Zugang zu Fernmeldediensten zur Verfügung zu stellen;
-- d. Bearbeitungsfunktionen für die im System gespeicherten Daten anzubieten;
+- d.[^10] Bearbeitungsfunktionen, einschliesslich Analysefunktionen, wie Visualisierung, Alarmierung oder Sprechererkennung, für die im System gespeicherten Daten anzubieten;
 - e. die Geschäftsabwicklung und -kontrolle zu unterstützen.
 
 ###### Art. 8 Inhalt des Verarbeitungssystems
@@ -94,7 +94,8 @@ Das Verarbeitungssystem enthält:
 - a. den Inhalt des Fernmeldeverkehrs der überwachten Person;
 - b. die Daten, aus denen hervorgeht, mit wem, wann, wie lange und von wo aus die überwachte Person Verbindung hat oder gehabt hat, sowie die technischen Merkmale der entsprechenden Verbindung (Randdaten des Fernmeldeverkehrs);
 - c. Angaben über Fernmeldedienste;
-- d. die Daten, insbesondere Personendaten, die der Dienst für die Geschäftsabwicklung und -kontrolle benötigt.
+- d.[^11] die Daten, insbesondere Personendaten, die für die Geschäftsabwicklung und -kontrolle sowie für die Bearbeitungsfunktionen benötigt werden;
+- e.[^12] Ergebnisse aus der Bearbeitung von Daten, die im Rahmen einer Überwachung des Fernmeldeverkehrs nach diesem Gesetz erhoben wurden, einschliesslich der Analyse, wie Visualisierung, Alarmierung oder Sprechererkennung.
 
 ###### Art. 9 Zugriff auf das Verarbeitungssystem
 
@@ -118,11 +119,11 @@ Die Überwachungsdaten werden der Behörde auf ihr Ersuchen, nach Möglichkeit v
 In Bezug auf Daten, welche im Rahmen eines Strafverfahrens oder im Rahmen des Vollzugs eines Rechtshilfeersuchens gesammelt wurden, richten sich:
 
 - a. das Akteneinsichtsrecht und das Auskunftsrecht im Rahmen eines hängigen Verfahrens: nach dem anwendbaren Verfahrensrecht;
-- b. das Recht auf Auskunft nach Abschluss des Verfahrens: nach dem Bundesgesetz vom 19. Juni 1992[^10] über den Datenschutz (DSG), wenn eine Bundesbehörde mit dem Rechtshilfeersuchen befasst ist, oder nach kantonalem Recht, wenn eine kantonale Behörde damit befasst ist.
+- b. das Recht auf Auskunft nach Abschluss des Verfahrens: nach dem Bundesgesetz vom 19. Juni 1992[^13] über den Datenschutz (DSG), wenn eine Bundesbehörde mit dem Rechtshilfeersuchen befasst ist, oder nach kantonalem Recht, wenn eine kantonale Behörde damit befasst ist.
 
-<sup>2</sup> Das Recht auf Auskunft über die Daten, welche bei der Suche nach vermissten Personen oder der Fahndung nach verurteilten Personen gesammelt wurden, richtet sich nach dem DSG, wenn eine Bundesbehörde mit der Suche oder der Fahndung befasst ist, oder nach kantonalem Recht, wenn eine kantonale Behörde damit befasst ist. Artikel 279 StPO[^11] ist analog anwendbar.
+<sup>2</sup> Das Recht auf Auskunft über die Daten, welche bei der Suche nach vermissten Personen oder der Fahndung nach verurteilten Personen gesammelt wurden, richtet sich nach dem DSG, wenn eine Bundesbehörde mit der Suche oder der Fahndung befasst ist, oder nach kantonalem Recht, wenn eine kantonale Behörde damit befasst ist. Artikel 279 StPO[^14] ist analog anwendbar.
 
-<sup>2bis</sup> Das Recht auf Auskunft über die Daten, welche beim Vollzug des NDG[^12] gesammelt wurden, richtet sich nach dem NDG.[^13]
+<sup>2bis</sup> Das Recht auf Auskunft über die Daten, welche beim Vollzug des NDG[^15] gesammelt wurden, richtet sich nach dem NDG.[^16]
 
 <sup>3</sup> Die von einer Überwachung betroffene Person kann ihre Rechte gegenüber der mit dem Verfahren befassten Behörde geltend machen oder, wenn keine Behörde mehr mit dem Verfahren befasst ist, gegenüber der letzten damit befassten Behörde. Der Dienst ist nicht zuständig für die Auskunftserteilung.
 
@@ -138,7 +139,7 @@ In Bezug auf Daten, welche im Rahmen eines Strafverfahrens oder im Rahmen des Vo
 
 <sup>4</sup> Die Dauer, während der die Daten, welche im Rahmen der Fahndung nach einer zu einer Freiheitsstrafe verurteilten Person gesammelt wurden, im Verarbeitungssystem aufzubewahren sind, richtet sich nach dem anwendbaren Strafverfahrensrecht. Die im Rahmen der Fahndung nach einer mit einer freiheitsentziehenden Massnahme sanktionierten Person gesammelten Daten sind im Verarbeitungssystem so lange aufzubewahren, wie es für das verfolgte Ziel erforderlich ist, längstens aber 30 Jahre nach Abschluss der Überwachung.
 
-<sup>4bis</sup> Die im Rahmen des Vollzugs des NDG[^14] gesammelten Daten sind im Verarbeitungssystem so lange aufzubewahren, wie es für das verfolgte Ziel erforderlich ist, längstens aber 30 Jahre nach Abschluss der Überwachung.[^15]
+<sup>4bis</sup> Die im Rahmen des Vollzugs des NDG[^17] gesammelten Daten sind im Verarbeitungssystem so lange aufzubewahren, wie es für das verfolgte Ziel erforderlich ist, längstens aber 30 Jahre nach Abschluss der Überwachung.[^18]
 
 <sup>5</sup> Die mit dem Verfahren befasste Behörde oder, wenn keine Behörde mehr mit dem Verfahren befasst ist, die letzte damit befasste Behörde ist für die Einhaltung der in den Absätzen 1–4 genannten Fristen verantwortlich. Sie informiert den Dienst vor Ablauf der Aufbewahrungsfrist darüber, wie mit den Daten gestützt auf das anwendbare Recht vor der Löschung im System zu verfahren ist. 30 Jahre nach Abschluss einer Überwachung erkundigt sich der Dienst bei der vorgenannten Behörde, um zu klären, wie mit den im System noch vorhandenen Daten zu verfahren ist.
 
@@ -160,18 +161,18 @@ Die Behörden, die nach Artikel 9 Zugriff auf das Verarbeitungssystem haben, gel
 
 <sup>1</sup>
 
-Die im Verarbeitungssystem enthaltenen Daten können im Abrufverfahren in die Informationssysteme nach den Artikeln 10, 12 und 13 des Bundesgesetzes vom 13. Juni 2008[^16] über die polizeilichen Informationssysteme des Bundes (BPI) kopiert werden, sofern:
+Die im Verarbeitungssystem enthaltenen Daten können im Abrufverfahren in die Informationssysteme nach den Artikeln 10, 12 und 13 des Bundesgesetzes vom 13. Juni 2008[^19] über die polizeilichen Informationssysteme des Bundes (BPI) kopiert werden, sofern:
 
 - a. das anwendbare Recht die Datenbearbeitung in diesen Systemen erlaubt; und
 - b. sichergestellt ist, dass nur die mit dem betreffenden Verfahren befassten Personen Zugriff auf die Daten haben.
 
 <sup>2</sup> Die Übermittlung kann nur von einer Person ausgelöst werden, die über Zugriffsrechte auf das Verarbeitungssystem nach diesem Gesetz und auf das betreffende Informationssystem nach dem BPI verfügt.
 
-###### Art. 14a[^17] Schnittstelle zum Informationssystem des NDB
+###### Art. 14a[^20] Schnittstelle zum Informationssystem des NDB
 
 <sup>1</sup>
 
-Die im Verarbeitungssystem enthaltenen Daten können im Abrufverfahren in das Informationssystem nach Artikel 58 NDG[^18] kopiert werden, sofern:
+Die im Verarbeitungssystem enthaltenen Daten können im Abrufverfahren in das Informationssystem nach Artikel 58 NDG[^21] kopiert werden, sofern:
 
 - a. das anwendbare Recht die Datenbearbeitung in diesem System erlaubt; und
 - b. sichergestellt ist, dass nur die mit der betreffenden Überwachungsmassnahme befassten Personen Zugriff auf die Daten haben.
@@ -189,9 +190,9 @@ Der Dienst erteilt ausschliesslich den folgenden Behörden auf Gesuch Auskünfte
 - a. den Behörden des Bundes und der Kantone, welche eine Überwachung des Fernmeldeverkehrs anordnen oder genehmigen dürfen oder den von diesen bezeichneten Behörden: zwecks Bestimmung der zu überwachenden Dienste und Personen sowie der mit diesen in Verbindung stehenden Personen;
 - b. dem Bundesamt für Polizei und den Polizeibehörden der Kantone und Gemeinden: zwecks Erfüllung von Polizeiaufgaben;
 - c. den zuständigen Behörden des Bundes und der Kantone: zwecks Erledigung von Verwaltungsstrafsachen;
-- d.[^19] dem NDB: zwecks Erfüllung von Aufgaben nach dem NDG[^20].
+- d.[^22] dem NDB: zwecks Erfüllung von Aufgaben nach dem NDG[^23].
 
-<sup>2</sup> Der Dienst erteilt zudem der zuständigen Behörde des Bundes nach den Artikeln 10 Absatz 3 und 23 des Bundesgesetzes vom 19. Dezember 1986[^21] gegen den unlauteren Wettbewerb (UWG) auf Gesuch Auskünfte über die Daten nach Artikel 21, damit diese Strafanzeige wegen unlauteren Wettbewerbs nach Artikel 3 Absatz 1 Buchstabe u UWG einreichen kann.[^22]
+<sup>2</sup> Der Dienst erteilt zudem der zuständigen Behörde des Bundes nach den Artikeln 10 Absatz 3 und 23 des Bundesgesetzes vom 19. Dezember 1986[^24] gegen den unlauteren Wettbewerb (UWG) auf Gesuch Auskünfte über die Daten nach Artikel 21, damit diese Strafanzeige wegen unlauteren Wettbewerbs nach Artikel 3 Absatz 1 Buchstabe u UWG einreichen kann.[^25]
 
 ###### Art. 16 Allgemeine Aufgaben bei der Überwachung
 
@@ -200,7 +201,7 @@ Bei der Überwachung des Post- und Fernmeldeverkehrs hat der Dienst folgende all
 - a.
   Er nimmt unverzüglich mit der anordnenden Behörde und der Genehmigungsbehörde Kontakt auf, bevor Sendungen oder Informationen an die anordnende Behörde weitergeleitet werden, wenn die Überwachungsanordnung seiner Ansicht nach:
   - 1. im Fall einer Überwachung im Rahmen eines Strafverfahrens: keine gemäss dem anwendbaren Recht überwachungsfähige Straftat betrifft;
-  - 2.[^23] nicht von der zuständigen Behörde erlassen wurde oder nicht nach den Artikeln 29–31 NDG[^24] genehmigt und freigegeben wurde, oder
+  - 2.[^26] nicht von der zuständigen Behörde erlassen wurde oder nicht nach den Artikeln 29–31 NDG[^27] genehmigt und freigegeben wurde, oder
   - 3. nicht vollständig oder nicht klar ist.
 - b. Er nimmt unverzüglich mit der anordnenden Behörde und der Genehmigungsbehörde Kontakt auf, wenn die Überwachung seiner Ansicht nach technisch ungeeignet ist, nicht zu den im Gesetz und in den Ausführungsbestimmungen vorgesehenen Überwachungstypen gehört oder technisch nicht durchführbar ist.
 - c. Er liefert der zuständigen Behörde die für die Anordnung einer Überwachung notwendigen Informationen; falls erforderlich, fordert er die Mitwirkungspflichtigen auf, ihm diese Informationen zu liefern.
@@ -263,18 +264,18 @@ Die Anbieterinnen von Postdiensten müssen dem Dienst auf dessen Verlangen die f
 Die Anbieterinnen von Fernmeldediensten liefern dem Dienst folgende Angaben über bestimmte Fernmeldedienste:
 
 - a. Name, Vorname, Geburtsdatum, Adresse und, falls bekannt, Beruf der Teilnehmerin oder des Teilnehmers;
-- b.[^25] die Adressierungselemente nach Artikel 3 Buchstabe f des Fernmeldegesetzes vom 30. April 1997[^26] (FMG);
+- b.[^28] die Adressierungselemente nach Artikel 3 Buchstabe f des Fernmeldegesetzes vom 30. April 1997[^29] (FMG);
 - c. die Arten der Dienste;
 - d. weitere vom Bundesrat bezeichnete Daten über Fernmeldedienste; diese Daten können administrativer oder technischer Natur sein oder die Identifikation von Personen erlauben;
 - e. bei Kundenbeziehungen ohne Abonnementsverhältnis: zusätzlich Abgabestelle und Name und Vorname der Person, welche das für den Zugang zum Fernmeldedienst erforderliche Mittel abgegeben hat.
 
 <sup>2</sup> Sie müssen sicherstellen, dass diese Angaben bei der Aufnahme der Kundenbeziehung erfasst werden und während der Dauer der Kundenbeziehung sowie während 6 Monaten nach deren Beendigung geliefert werden können. Der Bundesrat legt fest, dass die Anbieterinnen von Fernmeldediensten bestimmte dieser Daten zum Zweck der Identifikation nur während 6 Monaten aufbewahren und liefern müssen.
 
-###### Art. 22 Auskünfte zur Identifikation der Täterschaft bei Straftaten über das Internet und zur Identifikation von Personen bei Bedrohungen der inneren oder äusseren Sicherheit[^27]
+###### Art. 22 Auskünfte zur Identifikation der Täterschaft bei Straftaten über das Internet und zur Identifikation von Personen bei Bedrohungen der inneren oder äusseren Sicherheit[^30]
 
 <sup>1</sup> Besteht der Verdacht, dass eine Straftat über das Internet begangen worden ist, so sind die Anbieterinnen von Fernmeldediensten verpflichtet, dem Dienst alle Angaben zu liefern, welche die Identifikation der Täterschaft ermöglichen.
 
-<sup>1bis</sup> Bestehen hinreichende Anhaltspunkte, dass eine Bedrohung der inneren oder äusseren Sicherheit über das Internet begangen wird oder worden ist, so sind die Anbieterinnen von Fernmeldediensten verpflichtet, dem Dienst alle Angaben zu liefern, welche die Identifikation der Urheberschaft oder Herkunft ermöglichen.[^28]
+<sup>1bis</sup> Bestehen hinreichende Anhaltspunkte, dass eine Bedrohung der inneren oder äusseren Sicherheit über das Internet begangen wird oder worden ist, so sind die Anbieterinnen von Fernmeldediensten verpflichtet, dem Dienst alle Angaben zu liefern, welche die Identifikation der Urheberschaft oder Herkunft ermöglichen.[^31]
 
 <sup>2</sup> Der Bundesrat bestimmt, welche Angaben die Anbieterinnen von Fernmeldediensten zum Zweck der Identifikation während der Dauer der Kundenbeziehung sowie während 6 Monaten nach deren Beendigung aufbewahren und liefern müssen. Er legt fest, dass die Anbieterinnen von Fernmeldediensten bestimmte dieser Daten zum Zweck der Identifikation nur während 6 Monaten aufbewahren und liefern müssen. Die Anbieterinnen von Fernmeldediensten müssen dem Dienst weitergehende Angaben liefern, über die sie verfügen.
 
@@ -288,7 +289,7 @@ Die Anbieterinnen von Fernmeldediensten liefern dem Dienst folgende Angaben übe
 
 <sup>2</sup> Er regelt die Form und die Aufbewahrung der Auskunftsbegehren.
 
-<sup>3</sup> Er kann vorsehen, dass die Daten nach den Artikeln 21 und 22 den Behörden nach Artikel 15 jederzeit im Abrufverfahren zugänglich sein müssen.[^29]
+<sup>3</sup> Er kann vorsehen, dass die Daten nach den Artikeln 21 und 22 den Behörden nach Artikel 15 jederzeit im Abrufverfahren zugänglich sein müssen.[^32]
 
 ###### Art. 24 Informationen vor Anordnung einer Überwachung
 
@@ -420,7 +421,7 @@ Als vermisst gilt eine Person:
 - a. deren Aufenthalt unbekannt oder unverhältnismässig schwer zu ermitteln ist; und
 - b. bei der begründete Anhaltspunkte für eine schwere Gefährdung ihrer Gesundheit oder ihres Lebens bestehen.
 
-<sup>3</sup> Die zuständige Behörde kann technische Geräte nach Artikel 269<sup>bis</sup> StPO[^30] einsetzen, sofern die bisherigen Massnahmen zur Überwachung des Fernmeldeverkehrs nach Artikel 269 StPO erfolglos geblieben sind oder die Suche mit diesen Massnahmen aussichtslos wäre oder unverhältnismässig erschwert würde. Sie führt eine Statistik über die Überwachungen nach Artikel 269<sup>bis</sup> StPO.
+<sup>3</sup> Die zuständige Behörde kann technische Geräte nach Artikel 269<sup>bis</sup> StPO[^33] einsetzen, sofern die bisherigen Massnahmen zur Überwachung des Fernmeldeverkehrs nach Artikel 269 StPO erfolglos geblieben sind oder die Suche mit diesen Massnahmen aussichtslos wäre oder unverhältnismässig erschwert würde. Sie führt eine Statistik über die Überwachungen nach Artikel 269<sup>bis</sup> StPO.
 
 <sup>4</sup> Die zuständige Behörde kann auch Daten über Dritte einsehen, sofern dies aufgrund der Umstände erforderlich erscheint, um die vermisste Person aufzufinden.
 
@@ -428,19 +429,19 @@ Als vermisst gilt eine Person:
 
 <sup>1</sup> Ausserhalb von Strafverfahren kann die zuständige Behörde eine Überwachung des Post- und Fernmeldeverkehrs anordnen, um eine Person zu finden, gegen die in einem rechtskräftigen und vollstreckbaren Entscheid eine Freiheitsstrafe verhängt oder eine freiheitsentziehende Massnahme angeordnet worden ist, sofern die bisherigen Fahndungsmassnahmen erfolglos geblieben sind oder die Fahndung ohne Überwachung aussichtslos wäre oder unverhältnismässig erschwert würde.
 
-<sup>2</sup> Die zuständige Behörde kann technische Geräte nach Artikel 269<sup>bis</sup> StPO[^31] und Informatikprogramme nach Artikel 269<sup>ter</sup> StPO einsetzen, sofern die bisherigen Massnahmen zur Überwachung des Fernmeldeverkehrs nach Artikel 269 StPO erfolglos geblieben sind oder die Fahndung mit diesen Massnahmen aussichtlos wäre oder unverhältnismässig erschwert würde. Sie führt eine Statistik über die Überwachungen nach den Artikeln 269<sup>bis</sup> und 269<sup>ter</sup> StPO.
+<sup>2</sup> Die zuständige Behörde kann technische Geräte nach Artikel 269<sup>bis</sup> StPO[^34] und Informatikprogramme nach Artikel 269<sup>ter</sup> StPO einsetzen, sofern die bisherigen Massnahmen zur Überwachung des Fernmeldeverkehrs nach Artikel 269 StPO erfolglos geblieben sind oder die Fahndung mit diesen Massnahmen aussichtlos wäre oder unverhältnismässig erschwert würde. Sie führt eine Statistik über die Überwachungen nach den Artikeln 269<sup>bis</sup> und 269<sup>ter</sup> StPO.
 
 <sup>3</sup> Sie kann auch Daten über Dritte einsehen, sofern die Voraussetzungen von Artikel 270 StPO sinngemäss erfüllt sind.
 
 ###### Art. 37 Verfahren
 
-<sup>1</sup> Für das Verfahren gelten die Artikel 271, 272 und 274–279 StPO[^32] sinngemäss.
+<sup>1</sup> Für das Verfahren gelten die Artikel 271, 272 und 274–279 StPO[^35] sinngemäss.
 
 <sup>2</sup> Bei der Notsuche werden die überwachten Personen abweichend von Artikel 279 StPO so bald als möglich informiert.
 
 <sup>3</sup> Der Bund und die Kantone bezeichnen die anordnende Behörde, die Genehmigungsbehörde und die Beschwerdeinstanz. Die Anordnung der Überwachung bedarf der Genehmigung durch eine richterliche Behörde.
 
-# 9. Abschnitt:[^33] Kosten
+# 9. Abschnitt:[^36] Kosten
 
 ###### Art. 38 Grundsätze
 
@@ -488,7 +489,7 @@ Sofern keine schwerere strafbare Handlung nach einem anderen Gesetz vorliegt, ka
 
 ###### Art. 40 Gerichtsbarkeit
 
-<sup>1</sup> Straftaten nach Artikel 39 werden gemäss dem Bundesgesetz vom 22. März 1974[^34] über das Verwaltungsstrafrecht verfolgt und beurteilt.
+<sup>1</sup> Straftaten nach Artikel 39 werden gemäss dem Bundesgesetz vom 22. März 1974[^37] über das Verwaltungsstrafrecht verfolgt und beurteilt.
 
 <sup>2</sup> Für die Verfolgung und Beurteilung ist der Dienst zuständig.
 
@@ -498,7 +499,7 @@ Sofern keine schwerere strafbare Handlung nach einem anderen Gesetz vorliegt, ka
 
 <sup>1</sup> Der Dienst wacht über die Einhaltung der Gesetzgebung betreffend die Überwachung des Post- und Fernmeldeverkehrs.
 
-<sup>2</sup> Stellt er eine Rechtsverletzung fest, so kann er gegenüber den Anbieterinnen von Fernmeldediensten sinngemäss die Massnahmen nach Artikel 58 Absatz 2 Buchstabe a FMG[^35] ergreifen. Er kann vorsorgliche Massnahmen anordnen.
+<sup>2</sup> Stellt er eine Rechtsverletzung fest, so kann er gegenüber den Anbieterinnen von Fernmeldediensten sinngemäss die Massnahmen nach Artikel 58 Absatz 2 Buchstabe a FMG[^38] ergreifen. Er kann vorsorgliche Massnahmen anordnen.
 
 ###### Art. 42 Rechtsschutz
 
@@ -530,15 +531,9 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 ###### Art. 46 Koordination mit dem Nachrichtendienstgesetz vom 25. September 2015
 
-Unabhängig davon, ob zuerst dieses Gesetz oder das Nachrichtendienstgesetz vom 25. September 2015*[^36]* in Kraft tritt, lauten mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die nachfolgend aufgeführten Bestimmungen wie folgt:
+Unabhängig davon, ob zuerst dieses Gesetz oder das Nachrichtendienstgesetz vom 25. September 2015*[^39]* in Kraft tritt, lauten mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die nachfolgend aufgeführten Bestimmungen wie folgt:
 
-<sup>1.</sup> Bundesgesetz vom 18. März 2016**[^37]** betreffend die Überwachung des Post- und Fernmeldeverkehrs
-
-...[^38]
-
-<sup>2.</sup> Nachrichtendienstgesetz vom 25. September 2015**[^39]**
-
-...[^40]
+…[^40]
 
 ###### Art. 47 Referendum und Inkrafttreten
 
@@ -562,7 +557,7 @@ II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...**[^43]**
+…**[^43]**
 
 [^1]: SR 101
 [^2]: BBl 2013 2683
@@ -573,35 +568,35 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^7]: SR 784.10
 [^8]: SR 312.0
 [^9]: Siehe Art. 46 Ziff. 1
-[^10]: SR 235.1
-[^11]: SR 312.0
-[^12]: SR 121
-[^13]: Siehe Art. 46 Ziff. 1
-[^14]: SR 121
-[^15]: Siehe Art. 46 Ziff. 1
-[^16]: SR 361
-[^17]: Siehe Art. 46 Ziff. 1
-[^18]: SR 121
-[^19]: Siehe Art. 46 Ziff. 1
-[^20]: SR 121
-[^21]: SR 241
+[^10]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021 (Anpassung der gesetzlichen Grundlage zur Nutzung der Daten im Verarbeitungssystem des Dienstes ÜPF), in Kraft seit 1. Mai 2022 (AS 2022 190; BBl 2020 6985).
+[^11]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021 (Anpassung der gesetzlichen Grundlage zur Nutzung der Daten im Verarbeitungssystem des Dienstes ÜPF), in Kraft seit 1. Mai 2022 (AS 2022 190; BBl 2020 6985).
+[^12]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021 (Anpassung der gesetzlichen Grundlage zur Nutzung der Daten im Verarbeitungssystem des Dienstes ÜPF), in Kraft seit 1. Mai 2022 (AS 2022 190; BBl 2020 6985).
+[^13]: SR 235.1
+[^14]: SR 312.0
+[^15]: SR 121
+[^16]: Siehe Art. 46 Ziff. 1
+[^17]: SR 121
+[^18]: Siehe Art. 46 Ziff. 1
+[^19]: SR 361
+[^20]: Siehe Art. 46 Ziff. 1
+[^21]: SR 121
 [^22]: Siehe Art. 46 Ziff. 1
-[^23]: Siehe Art. 46 Ziff. 1
-[^24]: SR 121
-[^25]: Fassung gemäss Anhang Ziff. 4 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^26]: SR 784.10
-[^27]: Siehe Art. 46 Ziff. 1
-[^28]: Siehe Art. 46 Ziff. 1
-[^29]: Fassung gemäss Ziff. I 9 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
-[^30]: SR 312.0
-[^31]: SR 312.0
-[^32]: SR 312.0
-[^33]: Fassung gemäss Ziff. I 9 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
-[^34]: SR 313.0
-[^35]: SR 784.10
-[^36]: SR 121
-[^37]: SR 780.1
-[^38]: Diese Bestimmungen sind im Text integriert.
+[^23]: SR 121
+[^24]: SR 241
+[^25]: Siehe Art. 46 Ziff. 1
+[^26]: Siehe Art. 46 Ziff. 1
+[^27]: SR 121
+[^28]: Fassung gemäss Anhang Ziff. 4 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^29]: SR 784.10
+[^30]: Siehe Art. 46 Ziff. 1
+[^31]: Siehe Art. 46 Ziff. 1
+[^32]: Fassung gemäss Ziff. I 9 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^33]: SR 312.0
+[^34]: SR 312.0
+[^35]: SR 312.0
+[^36]: Fassung gemäss Ziff. I 9 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^37]: SR 313.0
+[^38]: SR 784.10
 [^39]: SR 121
 [^40]: Die Bestimmungen können unter AS 2018 117 konsultiert werden.
 [^41]: BRB vom 15. Nov. 2017.
