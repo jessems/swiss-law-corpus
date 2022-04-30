@@ -4,8 +4,8 @@ sr: "442.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/759"
 title: "Verordnung vom 14. Oktober 2020 über die Massnahmen im Kulturbereich gemäss Covid-19-Gesetz (Covid-19-Kulturverordnung)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/759/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-759-20220101-de-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/759/20220501/de/xml/fedlex-data-admin-ch-eli-cc-2020-759-20220501-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Massnahmen im Kulturbereich <br>gemäss Covid-19-Gesetz
 
 (Covid-19-Kulturverordnung)
 
-vom 14. Oktober 2020 (Stand am 1. Januar 2022)
+vom 14. Oktober 2020 (Stand am 1. Mai 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -78,7 +78,7 @@ Es erhalten nur Kulturunternehmen Finanzhilfen, die:
 
 <sup>4</sup> Für die Finanzhilfen nach diesem Abschnitt gelten als Kulturunternehmen auch Veranstalter im Laienbereich, sofern sie ein Veranstaltungsbudget von mindesten 50 000 Franken aufweisen und einen Schaden von mindestens 10 000 Franken erleiden.
 
-<sup>5</sup> Bei vollständiger Aufhebung der staatlichen Massnahmen inklusive Zertifikatspflicht wird die Ausfallentschädigung für Kulturunternehmen und Kulturschaffende bis zum Ende des dannzumal laufenden Zeitraums gemäss Artikel 6 Absatz 1 ausgerichtet. Dasselbe gilt für die Entschädigungen für Kulturvereine im Laienbereich.[^8]
+<sup>5</sup> Die Finanzhilfen werden bis zum 30. Juni 2022 ausgerichtet. Für Schäden zwischen dem 17. Februar 2022 und dem 30. Juni 2022 findet Artikel 5 Absatz 1 Buchstabe a keine Anwendung.[^8]
 
 ###### Art. 5 Berechnung des Schadens und Höhe der Entschädigung
 
@@ -99,10 +99,8 @@ Ersatzfähig sind nur Schäden, die:
 
 Gesuche sind bei den von den Kantonen bezeichneten zuständigen Stellen wie folgt einzureichen:
 
-- a. für Schäden zwischen dem 1. Dezember 2021 und dem 31. Dezember 2021: bis zum 31. Januar 2022;
-- b. für Schäden zwischen dem 1. Januar 2022 und dem 30. April 2022: bis zum 31. Mai 2022;
-- c. für Schäden zwischen dem 1. Mai 2022 und dem 31. August 2022: bis zum 30. September 2022;
-  - d. für Schäden zwischen dem 1. September 2022 und dem 31. Dezember 2022: bis zum 30. November 2022.[^9]
+- a. für Schäden zwischen dem 1. Januar 2022 und dem 30. April 2022: bis zum 31. Mai 2022;
+- b. für Schäden zwischen dem 1. Mai 2022 und dem 30. Juni 2022: bis zum 31. Juli 2022.[^9]
 
 <sup>2</sup> Örtlich zuständig ist der Kanton am Sitz des Kulturunternehmens beziehungsweise am Wohnsitz des Kulturschaffenden.[^10]
 
@@ -183,7 +181,7 @@ Die Gesuche werden nach den folgenden Kriterien beurteilt:
 
 <sup>1</sup> Kulturvereine im Laienbereich erhalten auf Gesuch Finanzhilfen für den finanziellen Schaden, der aus der Absage, Verschiebung oder eingeschränkten Durchführung von Veranstaltungen entsteht.
 
-<sup>2</sup> …[^19]
+<sup>2</sup> Die Finanzhilfen werden bis zum 30. Juni 2022 ausgerichtet. Für Schäden zwischen dem 17. Februar 2022 und dem 30. Juni 2022 findet Artikel 16 Absatz 1 Buchstabe a keine Anwendung.[^19]
 
 ###### Art. 16 Berechnung des Schadens und Höhe der Entschädigung
 
@@ -202,7 +200,7 @@ Ersatzfähig sind nur Schäden, die:
 
 ###### Art. 17 Verfahren
 
-<sup>1</sup> Gesuche können bis zum 30. November 2022 bei den vom Eidgenössischen Departement des Innern anerkannten Dachverbänden eingereicht werden.[^20]
+<sup>1</sup> Gesuche können bis zum 31. Juli 2022 bei den vom Eidgenössischen Departement des Innern anerkannten Dachverbänden eingereicht werden.[^20]
 
 <sup>2</sup> Die Dachverbände entscheiden als Behörden im Sinne von Artikel 1 Absatz 2 Buchstabe e VwVG[^21] über die Gesuche.
 
@@ -262,8 +260,8 @@ Gesuche, die vor dem 21. September 2020 eingereicht wurden und beim Inkrafttrete
 [^5]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
 [^6]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
 [^7]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 182).
-[^8]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 905).
-[^9]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 905).
+[^8]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021 (AS 2021 905). Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Mai 2022 (AS 2022 245).
+[^9]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Mai 2022 (AS 2022 245).
 [^10]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
 [^11]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
 [^12]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 905).
@@ -273,8 +271,8 @@ Gesuche, die vor dem 21. September 2020 eingereicht wurden und beim Inkrafttrete
 [^16]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 182).
 [^17]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 905).
 [^18]: SR 172.021
-[^19]: Aufgehoben durch Ziff. I der V vom 18. Dez. 2020, mit Wirkung seit 19. Dez. 2020 (AS 2020 5799).
-[^20]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 905).
+[^19]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Mai 2022 (AS 2022 245).
+[^20]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Mai 2022 (AS 2022 245).
 [^21]: SR 172.021
 [^22]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 182).
 [^23]: AS 2020 855, 1583
