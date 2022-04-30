@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "173.000"
 title: "Gerichtsorganisationsgesetz"
 lang: "de"
-version: "2021-06-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/173.000/versions/1921/show_as_json"
+version: "2022-05-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/173.000/versions/2028/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/838"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gerichtsorganisationsgesetz
 
 (GOG)
 
-vom 25.04.2010 (Stand 01.06.2021)
+vom 25.04.2010 (Stand 01.05.2022)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -41,7 +41,7 @@ beschliesst:
 
 <sup>1</sup> Die Bezirke bilden zwei Gerichtskreise:
 
-- 1. Die Bezirke Appenzell, Schwende, Rüte, Schlatt-Haslen und Gonten bilden den Gerichtskreis Appenzell.
+- 1. \* Die Bezirke Appenzell, Schwende-Rüte, Schlatt-Haslen und Gonten bilden den Gerichtskreis Appenzell.
 - 2. Der Bezirk Oberegg bildet den Gerichtskreis Oberegg.
 
 # B. Organisation
@@ -72,7 +72,7 @@ beschliesst:
 
 ###### Art. 7 \* Bezirksgericht a. Konstituierung
 
-<sup>1</sup> Das Bezirksgericht für beide Gerichtskreise zusammen besteht aus einem Präsidenten und sechs Mitgliedern.
+<sup>1</sup> Das Bezirksgericht für beide Gerichtskreise zusammen besteht aus einem Präsidenten und fünf Mitgliedern. \*
 
 <sup>2</sup> Der Bezirksgerichtspräsident ist zugleich Präsident von ständigen Kommissionen. Im Übrigen konstituiert sich das Gericht zu Beginn der Amtsperiode selbst, insbesondere wählt es den Bezirksgerichtsvizepräsidenten und den Zwangsmassnahmerichter.
 
@@ -454,18 +454,22 @@ cGS -
 | 09.05.2021 | 01.06.2021 | Art. 16 Abs. 3 | geändert | 2021-10 |
 | 09.05.2021 | 01.06.2021 | Art. 20 Abs. 1, a) | geändert | 2021-10 |
 | 09.05.2021 | 01.06.2021 | Art. 24 Abs. 2, b) | geändert | 2021-10 |
+| 24.04.2022 | 01.05.2022 | Art. 3 Abs. 1, 1. | geändert | 2022-14 |
+| 24.04.2022 | 01.05.2022 | Art. 7 Abs. 1 | geändert | 2022-14 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 25.04.2010 | 01.01.2011 | Erstfassung | - |
+| Art. 3 Abs. 1, 1. | 24.04.2022 | 01.05.2022 | geändert | 2022-14 |
 | Art. 4 Abs. 1 | 09.05.2021 | 01.06.2021 | geändert | 2021-10 |
 | Art. 4 Abs. 2 | 09.05.2021 | 01.06.2021 | geändert | 2021-10 |
 | Art. 5 | 29.04.2012 | 29.04.2012 | geändert | - |
 | Art. 6 | 29.04.2012 | 29.04.2012 | geändert | - |
 | Art. 6 | 09.05.2021 | 01.06.2021 | aufgehoben | 2021-10 |
 | Art. 7 | 29.04.2012 | 29.04.2012 | geändert | - |
+| Art. 7 Abs. 1 | 24.04.2022 | 01.05.2022 | geändert | 2022-14 |
 | Art. 8 | 29.04.2012 | 29.04.2012 | geändert | - |
 | Art. 8 Abs. 1 | 09.05.2021 | 01.06.2021 | geändert | 2021-10 |
 | Art. 8 Abs. 2 | 09.05.2021 | 01.06.2021 | aufgehoben | 2021-10 |
