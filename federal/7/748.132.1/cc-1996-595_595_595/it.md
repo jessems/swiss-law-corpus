@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/595_595_595"
 title: "Ordinanza del 18 dicembre 1995 concernente il servizio della sicurezza aerea (OSA)"
 short: "OSA"
 lang: "it"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/595_595_595/20191001/it/xml/fedlex-data-admin-ch-eli-cc-1996-595_595_595-20191001-it-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/595_595_595/20220501/it/xml/fedlex-data-admin-ch-eli-cc-1996-595_595_595-20220501-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente il servizio della sicurezza aerea
 
 (OSA)
 
-del 18 dicembre 1995 (Stato 1° ottobre 2019) (Stato 1° ottobre 2019)
+del 18 dicembre 1995 (Stato 1° maggio 2022) (Stato 1° maggio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -118,38 +118,27 @@ I fornitori di servizi notificano immediatamente all’UFAC i seguenti eventi:
 
 ## Sezione 3: Lingua delle conversazioni radiotelefoniche
 
-###### Art. 5 Lingua delle conversazioni radiotelefoniche nelle zone di confine
+###### Art. 5[^15] Lingua delle conversazioni radiotelefoniche nelle zone di confine per i voli strumentali e i voli a vista commerciali
 
-<sup>1</sup>
+<sup>1</sup> Nelle zone all’interno delle quali Skyguide o terzi secondo l’articolo 9*a* forniscono servizi transfrontalieri, l’UFAC, su domanda di Skyguide o dell’esercente dell’aerodromo, autorizza deroghe al principio di cui all’articolo 10*a* capoverso 1 LNA per i voli strumentali e i voli a vista commerciali, purché il richiedente provi che la sicurezza aerea è garantita nel caso in cui sia utilizzata un’altra lingua oltre all’inglese.
 
-L’UFAC può autorizzare deroghe al principio di cui all’articolo 10*a* LNA, secondo il quale le conversazioni radiotelefoniche con il servizio della sicurezza aerea nello spazio aereo svizzero sono effettuate in inglese:
+<sup>2</sup> Se servizi della sicurezza aerea nello spazio aereo svizzero sono stati delegati a fornitori di servizi esteri che, su territorio estero, offrono prestazioni in più lingue, tali servizi nel settore transfrontaliero della sicurezza aerea sono ammessi anche nello spazio aereo svizzero.
 
-- a. nelle zone all’interno delle quali Skyguide fornisce servizi transfrontalieri, su domanda di Skyguide, dell’esercente di un aerodromo o delle associazioni aeronautiche interessate;
-- b. nelle zone all’interno delle quali i servizi della sicurezza aerea nello spazio aereo svizzero sono delegati a un’autorità o a un fornitore di servizi esteri, su domanda dell’esercente dell’aerodromo e previa consultazione dei fornitori esteri interessati.
+###### Art. 5a[^16] Lingua delle conversazioni radiotelefoniche con Swiss Radar per i voli a vista
 
-<sup>2</sup> Autorizza una deroga richiesta, se l’attuazione del principio di cui al capoverso 1 all’interno di un settore della sicurezza aerea comporta il cambiamento della lingua di comunicazione tra l’equipaggio e il servizio della sicurezza aerea pregiudicando la sicurezza aerea.
+Le conversazioni radiotelefoniche con Swiss Radar si tengono in inglese. Sono fatte salve le deroghe pubblicate nell’AIP.
 
-<sup>3</sup> L’UFAC emana una decisione generale e la pubblica nel Foglio federale e nell’AIP.
+# Capitolo 2: Compiti della sicurezza aerea[^17]
 
-###### Art. 5a Lingua delle conversazioni radiotelefoniche dei servizi d’informazione di volo
+## Sezione 1: Skyguide[^18]
 
-Nell’interesse della sicurezza aerea è possibile derogare al principio di cui all’articolo 10*a* LNA, secondo il quale le conversazioni radiotelefoniche con il servizio d’informazione di volo nello spazio aereo svizzero sono effettuate in inglese, se il volo è effettuato al di fuori delle seguenti zone:
+###### Art. 6[^19] Compiti
 
-- a. spazi aerei delle classi C e D;
-- b. zone radio obbligatorie (Radio Mandatory Zone, RMZ; zone regolamentate con obbligo di radiocomunicazione);
-- c*.* zone d’informazione di volo (Flight Information Zone; FIZ) secondo l’articolo 15 dell’ordinanza del DATEC del 20 maggio 2015[^15] concernente le norme di circolazione per aeromobili.
-
-# Capitolo 2: Compiti della sicurezza aerea[^16]
-
-## Sezione 1: Skyguide[^17]
-
-###### Art. 6[^18] Compiti
-
-<sup>1</sup> Skyguide svolge i compiti della sicurezza aerea secondo l’allegato 1, fatta salva la delega dei compiti di cui agli articoli 40*b* e 40*b*<sup>bis</sup> LNA. È inoltre autorità ATS (ATS-Authority) ai sensi degli allegati 2 e 11[^19] alla Convenzione di Chicago.
+<sup>1</sup> Skyguide svolge i compiti della sicurezza aerea secondo l’allegato 1, fatta salva la delega dei compiti di cui agli articoli 40*b* e 40*b*<sup>bis</sup> LNA. È inoltre autorità ATS (ATS-Authority) ai sensi degli allegati 2 e 11[^20] alla Convenzione di Chicago.
 
 <sup>2</sup> D’intesa con le Forze aeree e dopo aver sentito Skyguide, l’UFAC può in singoli casi obbligare temporaneamente quest’ultima a fornire altri servizi in materia di sicurezza aerea, designando il debitore dei costi.
 
-###### Art. 6a[^20] Limitazioni della collaborazione secondo l’articolo 40b capoverso 3 LNA
+###### Art. 6a[^21] Limitazioni della collaborazione secondo l’articolo 40b capoverso 3 LNA
 
 <sup>1</sup>
 
@@ -172,26 +161,27 @@ Per servizi della sicurezza aerea d’importanza nazionale secondo l’articolo 
 
 ###### Art. 7 Formazione
 
-<sup>1</sup> Skyguide provvede alla formazione del suo personale.[^21] Può formare controllori della navigazione aerea conformemente alle prescrizioni legali e può anche mettere a disposizione di terzi i suoi servizi per la formazione del personale.
+<sup>1</sup> Skyguide provvede alla formazione del suo personale.[^22] Può formare controllori della navigazione aerea conformemente alle prescrizioni legali e può anche mettere a disposizione di terzi i suoi servizi per la formazione del personale.
 
-<sup>2</sup> L’UFAC e le Forze aeree possono obbligare Skyguide a formare, contro rimunerazione, il personale della sicurezza aerea di terzi.[^22]
+<sup>2</sup> L’UFAC e le Forze aeree possono obbligare Skyguide a formare, contro rimunerazione, il personale della sicurezza aerea di terzi.[^23]
 
-###### Art. 8[^23] Contratti collettivi di lavoro
+###### Art. 8[^24] Contratti collettivi di lavoro
 
-Skyguide deve vigilare affinché il servizio della sicurezza aerea non venga intralciato da scioperi, serrate o boicottaggi o da altre misure rivendicative.[^24] A seconda delle possibilità, conclude a tal fine contratti collettivi di lavoro con il suo personale.
+Skyguide deve vigilare affinché il servizio della sicurezza aerea non venga intralciato da scioperi, serrate o boicottaggi o da altre misure rivendicative.[^25] A seconda delle possibilità, conclude a tal fine contratti collettivi di lavoro con il suo personale.
 
-###### Art. 9[^25] Finanziamento
+###### Art. 9[^26] Finanziamento
 
 Skyguide finanzia i suoi compiti segnatamente per mezzo:
 
 - a. della riscossione di tasse (art. 49 LNA);
 - b. degli indennizzi previsti dalle convenzioni internazionali;
-- c. dei contributi della Confederazione per la copertura delle perdite di proventi all’estero (art. 12):
+- c. dei contributi della Confederazione per la copertura delle perdite di proventi all’estero (art. 12);
+- c<sup>bis</sup>.[^27] dei contributi della Confederazione per servizi nell’ambito dell’integrazione di aeromobili civili senza occupanti nello spazio aereo (art. 12*a*);
 - d. degli indennizzi della Confederazione per i voli esenti da tasse (art. 34);
 - e. degli indennizzi della Confederazione per i voli militari (art. 37);
 - f. degli introiti provenienti da altre prestazioni.
 
-## Sezione 2:[^26] Delega della fornitura di servizi della sicurezza aerea locali
+## Sezione 2:[^28] Delega della fornitura di servizi della sicurezza aerea locali
 
 ###### Art. 9a Servizi della sicurezza aerea locali
 
@@ -225,17 +215,17 @@ La domanda dell’esercente dell’aerodromo o di Skyguide deve contenere i segu
 - b. un piano di attuazione contenente lo scadenzario delle tappe principali e la data prevista di messa in esercizio;
 - c. una descrizione della portata e dell’offerta dei servizi e dell’infrastruttura della sicurezza aerea dopo la loro presa a carico.
 
-## Sezione 3:[^27] Servizio di meteorologia aeronautica
+## Sezione 3:[^29] Servizio di meteorologia aeronautica
 
 ###### Art. 9c MeteoSvizzera
 
-- [tab] L’Ufficio federale di meteorologia e climatologia (MeteoSvizzera) garantisce il servizio civile di meteorologia aeronautica secondo l’articolo 1 lettera m ed è autorità meteorologica (Meteorological Authority) ai sensi dell’allegato 3[^28] alla Convenzione di Chicago. Il DATEC fissa le modalità d’intesa con il Dipartimento federale dell’interno.
+- [tab] L’Ufficio federale di meteorologia e climatologia (MeteoSvizzera) garantisce il servizio civile di meteorologia aeronautica secondo l’articolo 1 lettera m ed è autorità meteorologica (Meteorological Authority) ai sensi dell’allegato 3[^30] alla Convenzione di Chicago. Il DATEC fissa le modalità d’intesa con il Dipartimento federale dell’interno.
 
-# Capitolo 3:[^29] Finanziamento del servizio della sicurezza aerea
+# Capitolo 3:[^31] Finanziamento del servizio della sicurezza aerea
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 10[^30] Limitazione del campo d’applicazione del regolamento di esecuzione (UE) n. 391/2013
+###### Art. 10[^32] Limitazione del campo d’applicazione del regolamento di esecuzione (UE) n. 391/2013
 
 In applicazione dell’articolo 1 paragrafo 5 del regolamento di esecuzione (UE) n. 391/2013, il regolamento di esecuzione (UE) n. 391/2013 non vale per gli aerodromi della categoria II secondo l’articolo 25.
 
@@ -251,13 +241,27 @@ In applicazione dell’articolo 1 paragrafo 5 del regolamento di esecuzione (UE)
 
 <sup>1</sup> La Confederazione può indennizzare Skyguide, nei limiti dei crediti stanziati, per le perdite annuali di proventi dovute alla fornitura di servizi della sicurezza aerea all’estero. Per l’allestimento del preventivo Skyguide comunica all’UFAC una stima delle perdite di proventi presumibili.
 
-<sup>2</sup> Un’impresa di revisione sotto sorveglianza statale secondo l’articolo 7 della legge federale del 16 dicembre 2005[^31] sull’abilitazione e la sorveglianza dei revisori e l’UFAC esaminano l’ammontare effettivo delle perdite di proventi al termine dell’esercizio. I costi dell’esame sono a carico di Skyguide.
+<sup>2</sup> Un’impresa di revisione sotto sorveglianza statale secondo l’articolo 7 della legge del 16 dicembre 2005[^33] sui revisori (LSR) e l’UFAC esaminano l’ammontare effettivo delle perdite di proventi al termine dell’esercizio. I costi dell’esame sono a carico di Skyguide.[^34]
 
 <sup>3</sup> Se dall’esame risulta che nell’anno considerato la Confederazione ha versato indennizzi più elevati delle perdite di proventi effettive, la differenza è addebitata a Skyguide nell’anno successivo.
 
 <sup>4</sup> Skyguide comunica all’UFAC su richiesta tutte le informazioni necessarie per determinare l’importo da versare.
 
 <sup>5</sup> L’UFAC conclude con Skyguide ogni anno un accordo d’indennizzo
+
+###### Art. 12a[^35] Assunzione da parte della Confederazione dei costi di Skyguide nell’ambito dell’integrazione di aeromobili civili senza occupanti nello spazio aereo
+
+<sup>1</sup> La Confederazione può indennizzare Skyguide, nei limiti dei crediti stanziati, per i costi annuali dovuti ai servizi nell’ambito dell’integrazione di aeromobili civili senza occupanti nello spazio aereo. Per l’allestimento del preventivo Skyguide comunica all’UFAC una stima dei costi presumibili di questi servizi.
+
+<sup>2</sup> Un’impresa di revisione sotto sorveglianza statale secondo l’articolo 7 LSR[^36] e l’UFAC esaminano l’ammontare effettivo dei costi al termine dell’esercizio. I costi dell’esame sono a carico di Skyguide.
+
+<sup>3</sup> Se dall’esame risulta che nell’anno considerato la Confederazione ha versato indennizzi più elevati dei costi effettivi, la differenza è addebitata a Skyguide nell’anno successivo.
+
+<sup>4</sup> Skyguide comunica all’UFAC su richiesta tutte le informazioni necessarie per determinare l’importo da versare.
+
+<sup>5</sup> L’UFAC conclude con Skyguide ogni anno un accordo d’indennizzo. Questo disciplina in particolare il volume di servizi previsto nell’anno in questione, i contributi a carico della Confederazione e le modalità di pagamento.
+
+<sup>6</sup> L’UFAC verifica dopo tre anni se e in quale misura la Confederazione deve continuare a indennizzare i costi per questi servizi.
 
 ###### Art. 13 Disposizioni generali sulle zone di tariffazione
 
@@ -271,7 +275,7 @@ Lo spazio aereo svizzero è suddiviso in diverse zone di tariffazione per il ser
 
 <sup>1</sup> Le tasse di sicurezza aerea sono calcolate in base alla valutazione periodica dei futuri costi per i servizi e le installazioni, dedotti eventuali contributi e donazioni da parte della Confederazione o di terzi secondo gli articoli 12, 29, 31 e 34. Disavanzi o eccedenze del periodo di tariffazione precedente sono presi in considerazione.
 
-<sup>2</sup> Sono fatte salve le disposizioni nella legislazione europea concernenti l’elaborazione dei piani di prestazione e la ripartizione del rischio del costo e del traffico nell’ambito dei servizi della sicurezza aerea. Determinanti sono in particolare le disposizioni degli articoli 7, 13 e 14 del regolamento di esecuzione (UE) n. 391/2013.[^32]
+<sup>2</sup> Sono fatte salve le disposizioni nella legislazione europea concernenti l’elaborazione dei piani di prestazione e la ripartizione del rischio del costo e del traffico nell’ambito dei servizi della sicurezza aerea. Determinanti sono in particolare le disposizioni degli articoli 7, 13 e 14 del regolamento di esecuzione (UE) n. 391/2013.[^37]
 
 ###### Art. 15 Ponderazione delle tariffe delle tasse
 
@@ -296,7 +300,7 @@ Le tariffe delle tasse sono ponderate:
 
 <sup>4</sup> I detentori sono informati prima del decollo sull’imminente rifiuto di fornire una prestazione secondo i capoversi 1 e 2.
 
-###### Art. 18[^33] Pubblicazione delle tariffe delle tasse
+###### Art. 18[^38] Pubblicazione delle tariffe delle tasse
 
 Le tariffe delle tasse relative alla sicurezza aerea sono pubblicate dall’UFAC nell’AIP.
 
@@ -316,7 +320,7 @@ Il finanziamento dei servizi della sicurezza aerea di rotta incombe a Skyguide.
 
 <sup>2</sup> Skyguide fissa la tariffa delle tasse.
 
-<sup>3</sup> Ai fini del calcolo della base di costo per le tasse della sicurezza aerea delle rotte, Skyguide compila e trasmette all’UFAC le tabelle di rapportazione consolidate di cui all’allegato III dei Princìpi per fissare la base di costo per le tasse dei servizi di rotta e per il calcolo delle quote unitarie di Eurocontrol[^34].[^35]
+<sup>3</sup> Ai fini del calcolo della base di costo per le tasse della sicurezza aerea delle rotte, Skyguide compila e trasmette all’UFAC le tabelle di rapportazione consolidate di cui all’allegato III dei Princìpi per fissare la base di costo per le tasse dei servizi di rotta e per il calcolo delle quote unitarie di Eurocontrol[^39].[^40]
 
 <sup>4</sup> I fornitori dei singoli servizi della sicurezza aerea nella zona di tariffazione secondo l’articolo 19 trasmettono a Skyguide almeno le informazioni necessarie sotto forma di tabelle di rapportazione secondo il capoverso 3. Essi si attengono alle scadenze fissate da Skyguide.
 
@@ -334,11 +338,11 @@ Il finanziamento dei servizi della sicurezza aerea per gli aerodromi della categ
 
 <sup>1</sup> Per l’utilizzazione dei servizi e degli impianti messi a disposizione per l’avvicinamento e il decollo negli aerodromi della categoria I è riscossa una tassa per ogni avvicinamento.
 
-<sup>2</sup> Ai fini del calcolo della base di costo per le tasse per la sicurezza di avvicinamento e di decollo, il fornitore dei servizi di navigazione aerea compila e trasmette all’UFAC le tabelle di rapportazione consolidate di cui agli allegati II, V, VI e VII del regolamento di esecuzione (UE) n. 391/2013.[^36]
+<sup>2</sup> Ai fini del calcolo della base di costo per le tasse per la sicurezza di avvicinamento e di decollo, il fornitore dei servizi di navigazione aerea compila e trasmette all’UFAC le tabelle di rapportazione consolidate di cui agli allegati II, V, VI e VII del regolamento di esecuzione (UE) n. 391/2013.[^41]
 
 <sup>3</sup> I fornitori di singoli servizi della sicurezza aerea negli aerodromi della categoria I trasmettono al fornitore dei servizi di navigazione aerea almeno le informazioni necessarie sotto forma di tabelle di rapportazione secondo il capoverso 2. Essi si attengono alle scadenze fissate da Skyguide.
 
-<sup>4</sup> Le tasse per la sicurezza di avvicinamento e di decollo sono fissate e riscosse dal fornitore dei servizi di navigazione aerea. Questi può delegare l’incasso a un terzo.[^37]
+<sup>4</sup> Le tasse per la sicurezza di avvicinamento e di decollo sono fissate e riscosse dal fornitore dei servizi di navigazione aerea. Questi può delegare l’incasso a un terzo.[^42]
 
 ## Sezione 4: Finanziamento dei servizi per la sicurezza di avvicinamento e di decollo nella categoria di aerodromi II
 
@@ -352,7 +356,7 @@ Ogni aerodromo della categoria II conformemente all’allegato 2 costituisce per
 
 <sup>2</sup> Chiunque chiede all’UFAC di modificare le zone di tariffazione deve provvedere a consultare preventivamente le cerchie interessate e allegare alla richiesta l’esito della consultazione.
 
-###### Art. 27[^38] Finanziamento
+###### Art. 27[^43] Finanziamento
 
 Il finanziamento dei servizi per la sicurezza di avvicinamento e di decollo negli aerodromi della categoria II incombe all’esercente dell’aerodromo.
 
@@ -360,7 +364,7 @@ Il finanziamento dei servizi per la sicurezza di avvicinamento e di decollo negl
 
 <sup>1</sup> Una tassa è riscossa per ogni avvicinamento in caso di utilizzazione dei servizi e degli impianti messi a disposizione per l’avvicinamento e il decollo negli aerodromi della categoria II.
 
-<sup>2</sup> Per il calcolo delle tasse si applicano le disposizioni contenute nel capitolo III capoversi 44, 45 numero iii, 46, 47 numeri iii-iv e vi-viii nonché 48 del documento 9082 «ICAO’s Policies on Charges for Airports and Air Navigations Services» (8<sup>a</sup> edizione, 2009)[^39].
+<sup>2</sup> Per il calcolo delle tasse si applicano le disposizioni contenute nel capitolo III capoversi 44, 45 numero iii, 46, 47 numeri iii-iv e vi-viii nonché 48 del documento 9082 «ICAO’s Policies on Charges for Airports and Air Navigations Services» (8<sup>a</sup> edizione, 2009)[^44].
 
 <sup>3</sup> È possibile prevedere tasse per la sicurezza di avvicinamento e di decollo ridotte per i voli d’istruzione e i voli che si servono in misura minore di servizi della sicurezza aerea.
 
@@ -372,19 +376,19 @@ Il finanziamento dei servizi per la sicurezza di avvicinamento e di decollo negl
 
 <sup>2</sup> L’importo totale degli aiuti finanziari accordati secondo il presente articolo non deve superare i crediti provenienti dall’imposta sugli oli minerali concessi per l’anno considerato per i servizi per la sicurezza di avvicinamento e di decollo.
 
-<sup>3</sup> Le richieste di aiuti finanziari devono essere presentate all’UFAC al più tardi entro il 30 novembre per l’anno successivo. La richiesta deve essere corredata di una previsione dei costi e dei ricavi, compresi i contributi secondo gli articoli 31 e 34.[^40]
+<sup>3</sup> Le richieste di aiuti finanziari devono essere presentate all’UFAC al più tardi entro il 30 novembre per l’anno successivo. La richiesta deve essere corredata di una previsione dei costi e dei ricavi, compresi i contributi secondo gli articoli 31 e 34.[^45]
 
-<sup>4</sup> L’ammontare delle tasse per la sicurezza di avvicinamento e di decollo riscosse negli aerodromi che beneficiano di aiuti finanziari secondo il presente articolo deve essere almeno pari a quello dell’anno precedente l’ottenimento di tali aiuti finanziari. Questo importo minimo è adeguato almeno ogni cinque anni all’indice nazionale dei prezzi al consumo, qualora esso sia aumentato nel lasso di tempo in questione. Le riduzioni delle tasse sono ammesse solo in caso di una partecipazione di altri enti pubblici o di privati ai sensi dell’articolo 31.[^41]
+<sup>4</sup> L’ammontare delle tasse per la sicurezza di avvicinamento e di decollo riscosse negli aerodromi che beneficiano di aiuti finanziari secondo il presente articolo deve essere almeno pari a quello dell’anno precedente l’ottenimento di tali aiuti finanziari. Questo importo minimo è adeguato almeno ogni cinque anni all’indice nazionale dei prezzi al consumo, qualora esso sia aumentato nel lasso di tempo in questione. Le riduzioni delle tasse sono ammesse solo in caso di una partecipazione di altri enti pubblici o di privati ai sensi dell’articolo 31.[^46]
 
-<sup>5</sup> L’UFAC fissa l’aiuto finanziario per ogni zona di tariffazione mediante decisione. Accorda gli importi per ogni zona di tariffazione sulla base del programma pluriennale di cui all’articolo 5 dell’ordinanza del 29 giugno 2011[^42] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata per provvedimenti nel traffico aereo.[^43]
+<sup>5</sup> L’UFAC fissa l’aiuto finanziario per ogni zona di tariffazione mediante decisione. Accorda gli importi per ogni zona di tariffazione sulla base del programma pluriennale di cui all’articolo 5 dell’ordinanza del 29 giugno 2011[^47] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata per provvedimenti nel traffico aereo.[^48]
 
-<sup>6</sup> Esso esercita la vigilanza sulla rimunerazione che il fornitore di servizi per la sicurezza di avvicinamento e di decollo fattura agli organi responsabili del finanziamento. In caso di controversia tra il fornitore di servizi per la sicurezza di avvicinamento e di decollo e l’organo responsabile del finanziamento, approva, su richiesta di una delle due parti, l’importo dovuto dall’esercente dell’aerodromo.[^44]
+<sup>6</sup> Esso esercita la vigilanza sulla rimunerazione che il fornitore di servizi per la sicurezza di avvicinamento e di decollo fattura agli organi responsabili del finanziamento. In caso di controversia tra il fornitore di servizi per la sicurezza di avvicinamento e di decollo e l’organo responsabile del finanziamento, approva, su richiesta di una delle due parti, l’importo dovuto dall’esercente dell’aerodromo.[^49]
 
-<sup>7</sup> Un’impresa di revisione sotto sorveglianza statale secondo l’articolo 7 della legge del 16 dicembre 2005[^45] sui revisori esamina su mandato del fornitore dei servizi di cui all’articolo 27 il conto della sicurezza aerea delle relative zone di tariffazione.
+<sup>7</sup> Un’impresa di revisione sotto sorveglianza statale secondo l’articolo 7 della legge del 16 dicembre 2005[^50] sui revisori esamina su mandato del fornitore dei servizi di cui all’articolo 27 il conto della sicurezza aerea delle relative zone di tariffazione.
 
 <sup>8</sup> Se il conto secondo il capoverso 7 evidenzia che in un determinato anno l’aiuto finanziario è stato superiore ai costi non coperti da tasse e contributi secondo gli articoli 31 e 34, l’eccedenza deve essere restituita alla Confederazione.
 
-###### Art. 29a[^46] Finanziamento della Confederazione per la sicurezza di avvicinamento e di decollo: programma pluriennale
+###### Art. 29a[^51] Finanziamento della Confederazione per la sicurezza di avvicinamento e di decollo: programma pluriennale
 
 <sup>1</sup> Il programma pluriennale fissa per ciascun aerodromo della categoria II l’ammontare dell’aiuto finanziario della Confederazione per la sicurezza di avvicinamento e di decollo di cui all’articolo 29. Il DATEC consulta preliminarmente le cerchie interessate, in particolare Skyguide e gli esercenti di aerodromi della categoria II, e richiede il consenso del Dipartimento federale delle finanze.
 
@@ -419,7 +423,7 @@ I criteri d’attribuzione degli aiuti finanziari della Confederazione si basano
 
 Sono esonerati dalle tasse di rotta:
 
-- a.[^47] i voli secondo l’articolo 10 paragrafo 1 del regolamento di esecuzione (UE) n. 391/2013; per i voli di ricerca o soccorso l’esenzione è limitata ai voli secondo l’ordinanza del 7 novembre 2001[^48] concernente il servizio di ricerche e di salvataggio dell’aviazione civile (ORSA);
+- a.[^52] i voli secondo l’articolo 10 paragrafo 1 del regolamento di esecuzione (UE) n. 391/2013; per i voli di ricerca o soccorso l’esenzione è limitata ai voli secondo l’ordinanza del 7 novembre 2001[^53] concernente il servizio di ricerche e di salvataggio dell’aviazione civile (ORSA);
 - b. i voli svolti esclusivamente per verificare e collaudare equipaggiamenti utilizzati o da essere utilizzati come ausili terrestri alla navigazione aerea; non sono tuttavia esonerati i voli del relativo aeromobile verso un determinato luogo d’impiego;
 - c. i voli effettuati esclusivamente secondo le regole di volo a vista (VFR) all’interno della zona di tariffazione considerata.
 
@@ -435,12 +439,12 @@ Sono esonerati dalle tasse di avvicinamento e di decollo:
   i voli effettuati esclusivamente per trasportare le seguenti persone in missione ufficiale, se tale situazione è debitamente comprovata dall’indicatore di stato nel piano di volo:
   - 1. il monarca regnante e i suoi famigliari diretti,
   - 2. i capi di Stato, i capi e i ministri del Governo;
-- b. i voli di ricerca e soccorso secondo l’ORSA[^49];
+- b. i voli di ricerca e soccorso secondo l’ORSA[^54];
 - c. i voli svolti esclusivamente per verificare e collaudare equipaggiamenti utilizzati o da essere utilizzati come ausili terrestri alla navigazione aerea; non sono tuttavia esonerati i voli del relativo aeromobile verso un determinato luogo d’impiego.
 
 ###### Art. 34 Assunzione dei costi da parte della Confederazione
 
-<sup>1</sup> Le spese per voli esenti da tasse secondo gli articoli 32 e 33 sono iscritte nel preventivo dell’UFAC e rimborsate ai fornitori di servizi nella misura in cui non siano comprese nelle basi di calcolo per la determinazione delle tasse.[^50]
+<sup>1</sup> Le spese per voli esenti da tasse secondo gli articoli 32 e 33 sono iscritte nel preventivo dell’UFAC e rimborsate ai fornitori di servizi nella misura in cui non siano comprese nelle basi di calcolo per la determinazione delle tasse.[^55]
 
 <sup>2</sup> L’indennizzo si basa sui costi totali dei servizi della sicurezza aerea forniti per questi voli.
 
@@ -448,23 +452,23 @@ Sono esonerati dalle tasse di avvicinamento e di decollo:
 
 ## Sezione 6: Fissazione e approvazione delle tariffe delle tasse
 
-###### Art. 34a[^51] Aerodromi della categoria I
+###### Art. 34a[^56] Aerodromi della categoria I
 
 La fissazione e l’approvazione delle tariffe delle tasse per gli aerodromi della categoria I sono disciplinate dal regolamento di esecuzione (UE) n. 391/2013.
 
-###### Art. 35 Aerodromi della categoria II: consultazione sulle tasse di avvicinamento e di decollo[^52]
+###### Art. 35 Aerodromi della categoria II: consultazione sulle tasse di avvicinamento e di decollo[^57]
 
-<sup>1</sup> L’organo incaricato di fissare la tassa per gli aerodromi della categoria II consulta gli utenti dell’aerodromo direttamente interessati o le loro associazioni oralmente o per scritto a proposito delle tariffe delle tasse di avvicinamento e di decollo.[^53]
+<sup>1</sup> L’organo incaricato di fissare la tassa per gli aerodromi della categoria II consulta gli utenti dell’aerodromo direttamente interessati o le loro associazioni oralmente o per scritto a proposito delle tariffe delle tasse di avvicinamento e di decollo.[^58]
 
-<sup>2</sup> Esso informa gli utenti dell’aerodromo nella circolare d’informazioni aeronautiche (Aeronautical Information Circular, AIC)[^54] al più tardi quattro mesi prima della prevista entrata in vigore della tassa sull’ammontare, sulle modalità della consultazione e su dove ottenere la documentazione relativa alla consultazione.
+<sup>2</sup> Esso informa gli utenti dell’aerodromo nella circolare d’informazioni aeronautiche (Aeronautical Information Circular, AIC)[^59] al più tardi quattro mesi prima della prevista entrata in vigore della tassa sull’ammontare, sulle modalità della consultazione e su dove ottenere la documentazione relativa alla consultazione.
 
 <sup>3</sup> La documentazione relativa alla consultazione contiene almeno le indicazioni sulle basi di costo per il calcolo delle tariffe delle tasse e le rilevanti previsioni sul traffico aereo.
 
 <sup>4</sup> In caso di consultazione scritta è concesso un periodo per la presentazione dei pareri di almeno un mese dalla data di pubblicazione nell’AIC. In caso di consultazione orale la documentazione relativa alla consultazione deve essere messa a disposizione al più tardi due settimane prima della seduta di consultazione. Ai partecipanti alla consultazione è messo a disposizione un verbale.
 
-###### Art. 36 Aerodromi della categoria II: approvazione delle tasse di avvicinamento e di decollo[^55]
+###### Art. 36 Aerodromi della categoria II: approvazione delle tasse di avvicinamento e di decollo[^60]
 
-<sup>1</sup> Il DATEC approva le tariffe delle tasse praticate negli aerodromi della categoria II applicando per analogia l’articolo 15 della legge federale del 20 dicembre 1985<sup>[^56]</sup> sulla sorveglianza dei prezzi.[^57]
+<sup>1</sup> Il DATEC approva le tariffe delle tasse praticate negli aerodromi della categoria II applicando per analogia l’articolo 15 della legge federale del 20 dicembre 1985<sup>[^61]</sup> sulla sorveglianza dei prezzi.[^62]
 
 <sup>2</sup> L’organo incaricato di fissare la tassa presenta una richiesta motivata all’UFAC all’indirizzo del DATEC al più tardi due mesi e mezzo prima dell’entrata in vigore prevista per la tassa.
 
@@ -496,7 +500,7 @@ La richiesta deve contenere tutte le indicazioni e i documenti necessari per val
 
 <sup>1</sup> Il fornitore del servizio civile di meteorologia aeronautica fattura le sue prestazioni al fornitore dei servizi della circolazione aerea.
 
-<sup>2</sup> L’UFAC fattura al fornitore dei servizi della circolazione aerea le sue spese nel settore della vigilanza e nel settore dell’organizzazione del servizio della sicurezza aerea compresa la definizione della struttura dello spazio aereo, sempreché tali spese siano coperte da emolumenti riscossi secondo l’ordinanza del 28 settembre 2007[^58] sugli emolumenti dell’Ufficio federale dell’aviazione civile.
+<sup>2</sup> L’UFAC fattura al fornitore dei servizi della circolazione aerea le sue spese nel settore della vigilanza e nel settore dell’organizzazione del servizio della sicurezza aerea compresa la definizione della struttura dello spazio aereo, sempreché tali spese siano coperte da emolumenti riscossi secondo l’ordinanza del 28 settembre 2007[^63] sugli emolumenti dell’Ufficio federale dell’aviazione civile.
 
 <sup>3</sup> Il fornitore del servizio civile di meteorologia aeronautica e l’UFAC comunicano i costi presumibili delle loro prestazioni al fornitore dei servizi della navigazione aerea entro il termine impartito da quest’ultimo.
 
@@ -504,7 +508,7 @@ La richiesta deve contenere tutte le indicazioni e i documenti necessari per val
 
 ###### Art. 39 Fornitore dei servizi della circolazione aerea
 
-<sup>1</sup> Il fornitore dei servizi della circolazione aerea fattura le sue prestazioni all’organo responsabile del finanziamento. In caso di controversia Skyguide emana una decisione in merito alle sue prestazioni.[^59]
+<sup>1</sup> Il fornitore dei servizi della circolazione aerea fattura le sue prestazioni all’organo responsabile del finanziamento. In caso di controversia Skyguide emana una decisione in merito alle sue prestazioni.[^64]
 
 <sup>2</sup> Esso comunica i costi presumibili delle sue prestazioni al servizio responsabile del finanziamento entro il termine impartito da quest’ultimo.
 
@@ -516,11 +520,11 @@ La richiesta deve contenere tutte le indicazioni e i documenti necessari per val
 
 L’UFAC allestisce ogni anno il conto della sicurezza aerea svizzera. Quest’ultimo presenta una panoramica su costi e proventi totali dei servizi della sicurezza aerea forniti nello spazio aereo svizzero. Gli organi responsabili del finanziamento dei servizi della sicurezza aerea comunicano all’UFAC le informazioni necessarie.
 
-# Capitolo 4:[^60] Registrazione di conversazioni di fondo nel servizio della sicurezza aerea
+# Capitolo 4:[^65] Registrazione di conversazioni di fondo nel servizio della sicurezza aerea
 
 ###### Art. 40a Responsabilità e settore d’utilizzo
 
-<sup>1</sup> Il fornitore dei servizi di controllo del traffico aereo civile registra, mediante un sistema idoneo (Ambient Voice Recording Equipment; AVRE), conversazioni e rumori di fondo presso gli organi di controllo del traffico aereo ai fini delle inchieste sugli incidenti e inconvenienti dell’aviazione civile secondo gli articoli 3 e 4 dell’ordinanza del 17 dicembre 2014[^61] concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti.[^62]
+<sup>1</sup> Il fornitore dei servizi di controllo del traffico aereo civile registra, mediante un sistema idoneo (Ambient Voice Recording Equipment; AVRE), conversazioni e rumori di fondo presso gli organi di controllo del traffico aereo ai fini delle inchieste sugli incidenti e inconvenienti dell’aviazione civile secondo gli articoli 3 e 4 dell’ordinanza del 17 dicembre 2014[^66] concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti.[^67]
 
 <sup>2</sup> Esso gestisce la collezione di dati allestita con l’AVRE ed è il servizio responsabile della protezione dei dati.
 
@@ -616,31 +620,31 @@ Ai sensi dell’articolo 91 capoverso 1 lettera i LNA, è punito chiunque:
 - c. accede a registrazioni senza esserne autorizzato, utilizza o trasmette registrazioni, informazioni o dati marginali, oppure viola l’obbligo di trattare questi ultimi in modo confidenziale;
 - d. non rispetta le prescrizioni sui provvedimenti di protezione tecnici e organizzativi.
 
-# Capitolo 5:[^63] Disposizioni transitorie
+# Capitolo 5:[^68] Disposizioni transitorie
 
 ###### Art. 41
 
-<sup>1</sup> Tutti gli aerodromi della categoria II ai quali Skyguide, o una società che opera sotto la sua responsabilità, garantisce i servizi per la sicurezza di avvicinamento e di decollo costituiscono fino al 31 dicembre 2016 una zona di tariffazione unitaria. In deroga all’articolo 27 Skyguide è responsabile del finanziamento dei servizi per la sicurezza di avvicinamento e di decollo in questa zona di tariffazione. In deroga all’articolo 30 gli aiuti finanziari concessi a questa zona di tariffazione conformemente all’articolo 29 sono versati fino al 31 dicembre 2016 a titolo d’indennizzo a Skyguide. L’UFAC conclude a questo scopo un accordo d’indennizzo con Skyguide.[^64]
+<sup>1</sup> Tutti gli aerodromi della categoria II ai quali Skyguide, o una società che opera sotto la sua responsabilità, garantisce i servizi per la sicurezza di avvicinamento e di decollo costituiscono fino al 31 dicembre 2016 una zona di tariffazione unitaria. In deroga all’articolo 27 Skyguide è responsabile del finanziamento dei servizi per la sicurezza di avvicinamento e di decollo in questa zona di tariffazione. In deroga all’articolo 30 gli aiuti finanziari concessi a questa zona di tariffazione conformemente all’articolo 29 sono versati fino al 31 dicembre 2016 a titolo d’indennizzo a Skyguide. L’UFAC conclude a questo scopo un accordo d’indennizzo con Skyguide.[^69]
 
 <sup>2</sup> In deroga all’articolo 11 l’UFAC può autorizzare su richiesta di Skyguide fino al 31 dicembre 2015 sovvenzioni incrociate tra la categoria di aerodromi I e la zona di tariffazione comune secondo il capoverso 1. Gli utenti degli aeroporti nazionali o i loro rappresentanti devono essere consultati prima della presentazione della domanda.
 
-<sup>3</sup> Fino al 31 dicembre 2025 Skyguide può fissare, in deroga all’allegato V del regolamento di esecuzione (UE) n. 391/213, le tasse per la sicurezza di avvicinamento e di decollo della categoria I per gli aeromobili fino a un peso massimo al decollo di 30 tonnellate.[^65]
+<sup>3</sup> Fino al 31 dicembre 2025 Skyguide può fissare, in deroga all’allegato V del regolamento di esecuzione (UE) n. 391/213, le tasse per la sicurezza di avvicinamento e di decollo della categoria I per gli aeromobili fino a un peso massimo al decollo di 30 tonnellate.[^70]
 
-<sup>4</sup> L’UFAC allestisce per la prima volta il conto della sicurezza aerea svizzera (art. 40) per l’esercizio 2017.[^66]
+<sup>4</sup> L’UFAC allestisce per la prima volta il conto della sicurezza aerea svizzera (art. 40) per l’esercizio 2017.[^71]
 
 ###### Art. 42 Diritto previgente: abrogazione
 
 Sono abrogate:
 
-- a. l’ordinanza del 18 maggio 1988[^67] concernente il servizio della sicurezza aerea;
-- b. l’ordinanza del 10 settembre 1986[^68] istitutiva della tassa federale di sicurezza aerea;
-- c. l’ordinanza del 23 agosto 1989[^69] concernente la creazione di zone regolamentate intorno ad aerodromi militari.
+- a. l’ordinanza del 18 maggio 1988[^72] concernente il servizio della sicurezza aerea;
+- b. l’ordinanza del 10 settembre 1986[^73] istitutiva della tassa federale di sicurezza aerea;
+- c. l’ordinanza del 23 agosto 1989[^74] concernente la creazione di zone regolamentate intorno ad aerodromi militari.
 
 ###### Art. 43 Entrata in vigore
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 1996.
 
-<sup>2</sup> ...[^70]
+<sup>2</sup> ...[^75]
 
 Allegato 1
 
@@ -652,16 +656,18 @@ I compiti della sicurezza aerea di Skyguide comprendono:
 
 - *1.* *Gestione del traffico aereo*
 - 1.1 Gestione dello spazio aereo
-  - 1.1.1 elaborazione di proposte per l’ottimizzazione e la modifica della struttura dello spazio aereo all’attenzione dell’UFAC.
+  - 1.1.1 Elaborazione di proposte per l’ottimizzazione e la modifica della struttura dello spazio aereo all’attenzione dell’UFAC.
   - 1.1.2
-    gestione dello spazio aereo, compreso l’esercizio dell’Airspace Management Cell (AMC) della Svizzera, in particolare:
+    Gestione dello spazio aereo, compreso l’esercizio dell’Airspace Management Cell (AMC) della Svizzera, in particolare:
     - – l’amministrazione di tutti gli spazi aerei, zone e regioni secondo l’articolo 1 lettera b della presente ordinanza,
     - – l’amministrazione delle rotte ATS,
     - – il coordinamento di esigenze particolari negli spazi aerei delle classi C e D,
-    - – il coordinamento di voli che necessitano di un’autorizzazione del servizio della navigazione aerea conformemente all’ordinanza del DATEC del 24 novembre 1994[^71] sulle categorie speciali di aeromobili,
+    - – il coordinamento di voli che necessitano di un’autorizzazione del servizio della navigazione aerea conformemente all’ordinanza del DATEC del 24 novembre 1994[^76] sulle categorie speciali di aeromobili,
     - – il coordinamento tra i tiri dell’esercito e la sicurezza aerea (Koordination Schiessen Flugsicherung, KOSIF).
+  - 1.1.3 Messa a disposizione dei dati dinamici sullo spazio aereo ai fini dell’integrazione degli aeromobili civili senza occupanti nello spazio aereo.
 - 1.2 Gestione dei flussi e delle capacità del traffico aereo
 - 1.3 Ricezione e gestione di piani di volo e di rapporti concernenti i servizi della navigazione aerea, compresi i servizi degli uffici di pista ATS (ATS Reporting Office; ARO).
+- 1.4. Coordinamento e adeguamento con fornitori di servizi ai fini dell’integrazione degli aeromobili civili senza occupanti nello spazio aereo.
 - *2.* *Servizi di controllo del traffico aereo*
 - 2.1 Servizio di controllo dei voli in rotta
   - 2.1.1 per i voli effettuati secondo le regole del volo strumentale nello spazio aereo delle classi C, D e E, compresi i voli strumentali sulla Low Flight Network (LFN);
@@ -692,8 +698,9 @@ I compiti della sicurezza aerea di Skyguide comprendono:
   - 5.2.1 fornitura dei necessari servizi di navigazione nel settore delle aerovie;
   - 5.2.2 servizi di navigazione specifici su richiesta degli aerodromi.
 - 5.3 Servizio di sorveglianza
-  - 5.3.1 fornitura dei necessari servizi di sorveglianza per i servizi di controllo del traffico aereo secondo il n. 2,
-  - 5.3.2 servizi di sorveglianza specifici su richiesta degli aerodromi.
+  - 5.3.1 fornitura dei necessari servizi di sorveglianza per i servizi di controllo del traffico aereo secondo il n. 2;
+  - 5.3.2 servizi di sorveglianza specifici su richiesta degli aerodromi;
+  - 5.3.3. messa a disposizione dei dati sulla sorveglianza ai fini dell’integrazione degli aeromobili civili senza occupanti nello spazio aereo.
 - *6.* *Servizi d’informazione aeronautica, in particolare*
 - 6.1 gestione, archiviazione e storicizzazione di dati e informazioni aeronautici della Svizzera, compresi i relativi metadati;
 - 6.2 allestimento, aggiornamento e pubblicazione del Manuale d’informazione aeronautica, dell’AIP per voli strumentali nonché dell’AIP per voli a vista (manuale VFR), compresa la pubblicazione dei relativi aggiornamenti e supplementi;
@@ -710,13 +717,14 @@ I compiti della sicurezza aerea di Skyguide comprendono:
   messa a disposizione, pubblicazione e trasmissione di dati e informazioni aeronautici:
   - 6.6.1 coordinamento e controllo incrociato dei dati aeronautici con la banca europea dei dati aeronautici (EAD),
   - 6.6.2 aggiornamento, messa a disposizione, trasmissione e pubblicazione di dati e informazioni aeronautici,
-  - 6.6.3 aggiornamento, messa a disposizione, trasmissione e pubblicazione dei set di dati aeronautici esistenti definiti nei capitoli 10 e 11 dell’allegato 15 alla Convenzione di Chicago nonché dei set di dati destinati alla pubblicazione delle carte aeronautiche o altri prodotti relativi alle informazioni aeronautiche;
-- 6.7 gestione della biblioteca nazionale dei Manuali d’informazione aeronautica esteri.
+  - 6.6.3 aggiornamento, messa a disposizione, trasmissione e pubblicazione dei set di dati aeronautici esistenti definiti nei capitoli 10 e 11 dell’allegato 15 alla Convenzione di Chicago nonché dei set di dati destinati alla pubblicazione delle carte aeronautiche o altri prodotti relativi alle informazioni aeronautiche,
+- 6.7 gestione della biblioteca nazionale dei Manuali d’informazione aeronautica esteri,
+- 6.8. gestione, messa a disposizione, pubblicazione e trasmissione di dati e informazioni aeronautici ai fini dell’integrazione degli aeromobili civili senza occupanti nello spazio aereo.
 - *7.* *Servizi speciali per la salvaguardia della sovranità sullo spazio aereo conformemente al relativo mandato delle Forze aeree o dell’UFAC, in particolare*
 - 7.1
   rifiuto dell’autorizzazione per aeromobili esteri nel territorio svizzero o del Principato del Liechtenstein:
-  - – per aeromobili di Stato sprovvisti di autorizzazione di sorvolo o di atterraggio valida conformemente all’articolo 4 dell’ordinanza del 23 maggio 2005[^72] concernente la salvaguardia della sovranità sullo spazio aereo (diplomatic clearance),
-  - – per aeromobili di imprese di trasporti aerei il cui esercizio è stato vietato o limitato conformemente al regolamento (CE) n. 2111/2005[^73];
+  - – per aeromobili di Stato sprovvisti di autorizzazione di sorvolo o di atterraggio valida conformemente all’articolo 4 dell’ordinanza del 23 maggio 2005[^77] concernente la salvaguardia della sovranità sullo spazio aereo (diplomatic clearance);
+  - – per aeromobili di imprese di trasporti aerei il cui esercizio è stato vietato o limitato conformemente al regolamento (CE) n. 2111/2005[^78];
 - 7.2 coordinamento con l’UFAC e le Forze aeree per il sorvolo o l’atterraggio di aeromobili di Stato nel territorio svizzero o del Principato del Liechtenstein;
 - 7.3 notifiche all’UFAC e alle Forze aeree nei casi in cui risultano opportune misure di polizia aerea conformemente all’articolo 7 dell’ordinanza del 23 marzo 2005 concernente la salvaguardia della sovranità sullo spazio aereo;
 - 7.4 rapporti all’UFAC e alle Forze aeree sui voli di Stato effettuati e su irregolarità.
@@ -767,62 +775,67 @@ Allegato 3
 [^12]: Questi documenti possono essere acquistati presso Skyguide (aipversand@skyguide.ch) o consultati gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
 [^13]: Regolamento (UE) n. 376/2014 del Parlamento europeo e del Consiglio, del 3 aprile 2014, concernente la segnalazione, l’analisi e il monitoraggio di eventi nel settore dell’aviazione civile, che modifica il regolamento (UE) n. 996/2010 del Parlamento europeo e del Consiglio e che abroga la direttiva 2003/42 CE del Parlamento europeo e del Consiglio e i regolamenti (CE) n. 1321/2007 e (CE) n. 1330/2007 della Commissione.
 [^14]: Regolamento di esecuzione (UE) n. 2015/1018 della Commissione del 29 giugno 2015 che stabilisce un elenco per la classificazione di eventi nel settore dell’aviazione civile che devono essere obbligatoriamente segnalati a norma del regolamento (UE) n. 376/2014 del Parlamento europeo e del Consiglio.
-[^15]: RS 748.121.11
-[^16]: Originario avanti art. 5. Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
-[^17]: Introdotta dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
-[^18]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
-[^19]: Questi documenti possono essere ordinati o ottenuti tramite abbonamento presso l’OACI.
-[^20]: Introdotto dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
-[^21]: Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001 (RU 2001 514).
+[^15]: Nuovo testo giusta il n. I dell’O del 16 feb. 2022, in vigore dal 1° mag. 2022 (RU 2022 231).
+[^16]: Nuovo testo giusta il n. I dell’O del 16 feb. 2022, in vigore dal 1° mag. 2022 (RU 2022 231).
+[^17]: Originario avanti art. 5. Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
+[^18]: Introdotta dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
+[^19]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
+[^20]: Questi documenti possono essere ordinati o ottenuti tramite abbonamento presso l’OACI.
+[^21]: Introdotto dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
 [^22]: Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001 (RU 2001 514).
-[^23]: Nuovo testo giusta il n. I dell’O del 19 mag. 1999, in vigore il 1° giu. 1999 (RU 1999 1722).
-[^24]: Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001 (RU 2001 514).
-[^25]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3503).
-[^26]: Introdotta dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
-[^27]: Introdotta dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
-[^28]: Questi documenti possono essere ordinati o richiesti in abbonamento presso l’OACI.
-[^29]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3503).
-[^30]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
-[^31]: RS 221.302
+[^23]: Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001 (RU 2001 514).
+[^24]: Nuovo testo giusta il n. I dell’O del 19 mag. 1999, in vigore il 1° giu. 1999 (RU 1999 1722).
+[^25]: Nuovo testo giusta il n. I dell’O del 24 gen. 2001, in vigore dal 1° gen. 2001 (RU 2001 514).
+[^26]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3503).
+[^27]: Introdotta dal n. I dell’O del 16 feb. 2022, in vigore dal 1° mag. 2022 (RU 2022 231).
+[^28]: Introdotta dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
+[^29]: Introdotta dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
+[^30]: Questi documenti possono essere ordinati o richiesti in abbonamento presso l’OACI.
+[^31]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3503).
 [^32]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
-[^33]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
-[^34]: I Princìpi possono essere richiesti a Eurocontrol (Rue de la Fusée 96, 1130 Bruxelles, Belgio, www.eurocontrol.com) oppure essere consultati gratuitamente presso l’UFAC.
-[^35]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
-[^36]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
-[^37]: Nuovo testo giusta il n. I dell’O del 2 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4169).
-[^38]: Correzione del 23 giu. 2015 (RU 2015 2045).
-[^39]: Il documento può essere richiesto presso l’ Organizzazione dell’aviazione civile internazionale (Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7; www.icao.int) oppure consultato gratuitamente presso l’UFAC.
+[^33]: RS 221.302
+[^34]: Nuovo testo giusta il n. I dell’O del 16 feb. 2022, in vigore dal 1° mag. 2022 (RU 2022 231).
+[^35]: Introdotto dal n. I dell’O del 16 feb. 2022, in vigore dal 1° mag. 2022 (RU 2022 231).
+[^36]: RS 221.302
+[^37]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
+[^38]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
+[^39]: I Princìpi possono essere richiesti a Eurocontrol (Rue de la Fusée 96, 1130 Bruxelles, Belgio, www.eurocontrol.com) oppure essere consultati gratuitamente presso l’UFAC.
 [^40]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
-[^41]: Nuovo testo giusta il n. I dell’O del 2 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4169).
-[^42]: RS 725.116.22
-[^43]: Nuovo testo giusta il n. I dell’O del 2 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4169).
-[^44]: Nuovo testo giusta il n. I dell’O del 2 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4169).
-[^45]: RS 221.302
-[^46]: Introdotto dal n. I dell’O del 2 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 v).
-[^47]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
-[^48]: RS 748.126.1
-[^49]: RS 748.126.1
-[^50]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
-[^51]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
+[^41]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
+[^42]: Nuovo testo giusta il n. I dell’O del 2 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4169).
+[^43]: Correzione del 23 giu. 2015 (RU 2015 2045).
+[^44]: Il documento può essere richiesto presso l’ Organizzazione dell’aviazione civile internazionale (Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7; www.icao.int) oppure consultato gratuitamente presso l’UFAC.
+[^45]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
+[^46]: Nuovo testo giusta il n. I dell’O del 2 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4169).
+[^47]: RS 725.116.22
+[^48]: Nuovo testo giusta il n. I dell’O del 2 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4169).
+[^49]: Nuovo testo giusta il n. I dell’O del 2 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4169).
+[^50]: RS 221.302
+[^51]: Introdotto dal n. I dell’O del 2 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 v).
 [^52]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
-[^53]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
-[^54]: L’AIC può essere richiesta presso Skyguide (www.skyguide.ch oppure Casella postale 23, 8602 Wangen bei Dübendorf).
-[^55]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
-[^56]: RS 942.20
+[^53]: RS 748.126.1
+[^54]: RS 748.126.1
+[^55]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
+[^56]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
 [^57]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
-[^58]: RS 748.112.11
-[^59]: Nuovo testo del per. giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
-[^60]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1919).
-[^61]: RS 742.161
-[^62]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
-[^63]: Originario Cap. 4. Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3503).
-[^64]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
-[^65]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
-[^66]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
-[^67]: [RU 1988 940, 1992 2399]
-[^68]: [RU 1986 1683]
-[^69]: [RU 1989 1761]
-[^70]: Abrogato dal n. I dell’O del 17 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 3869).
-[^71]: RS 748.941
-[^72]: RS 748.111.1
-[^73]: Regolamento del Parlamento europeo e del Consiglio, del 14 dicembre 2005, relativo all’istituzione di un elenco comunitario di vettori aerei soggetti a un divieto operativo all’interno della Comunità e alle informazioni da fornire ai passeggeri del trasporto aereo sull’identità del vettore aereo effettivo che abroga l’articolo 9 della direttiva 2004/36/CE.
+[^58]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
+[^59]: L’AIC può essere richiesta presso Skyguide (www.skyguide.ch oppure Casella postale 23, 8602 Wangen bei Dübendorf).
+[^60]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
+[^61]: RS 942.20
+[^62]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
+[^63]: RS 748.112.11
+[^64]: Nuovo testo del per. giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
+[^65]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1919).
+[^66]: RS 742.161
+[^67]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
+[^68]: Originario Cap. 4. Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3503).
+[^69]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
+[^70]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
+[^71]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
+[^72]: [RU 1988 940, 1992 2399]
+[^73]: [RU 1986 1683]
+[^74]: [RU 1989 1761]
+[^75]: Abrogato dal n. I dell’O del 17 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 3869).
+[^76]: RS 748.941
+[^77]: RS 748.111.1
+[^78]: Regolamento del Parlamento europeo e del Consiglio, del 14 dicembre 2005, relativo all’istituzione di un elenco comunitario di vettori aerei soggetti a un divieto operativo all’interno della Comunità e alle informazioni da fornire ai passeggeri del trasporto aereo sull’identità del vettore aereo effettivo che abroga l’articolo 9 della direttiva 2004/36/CE.
