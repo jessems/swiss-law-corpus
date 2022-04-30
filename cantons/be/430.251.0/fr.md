@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211430/fr"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215428/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le statut du corps enseignant (OSE)
-du 28.03.2007 (état au 01.01.2022)
+du 28.03.2007 (état au 01.05.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 27 de la loi du 20 janvier 1993 sur le statut du corps enseignant
@@ -103,10 +103,12 @@ d’école de l’école obligatoire est l’autorité au sens de l’article 7,
 LSE1). *
 2
 
-L’Office de l’école obligatoire et du conseil engage les membres de la direction de l’école pour enfants hospitalisés de l’Hôpital de l’Ile. *
+Les directeurs et directrices d'établissements particuliers de la scolarité obligatoire cantonaux engagent leurs membres du corps enseignant. *
 3
 
-Les directions de l’Ecole cantonale de langue française et de l’école pour enfants hospitalisés de l’Hôpital de l’Ile engagent leurs membres du corps enseignant. *
+La direction de l'Ecole cantonale de langue française engage ses membres
+du corps enseignant. *
+
 1)
 
 RSB 430.250
@@ -1821,15 +1823,35 @@ Les enseignants et les enseignantes dont les rapports de travail sont résiliés
 à la suite d'une réorganisation avant l'entrée en vigueur de la présente modification sont soumis aux dispositions de l'ancien droit en matière d'indemnité de
 départ. *
 
+T3 Dispositions transitoires de la modification du 06.04.2022 *
+Art. T3-1 * Droit applicable
+1
+L'article 13 de l'ordonnance du 8 février 2006 sur les institutions pédagogiques et socio-pédagogiques cantonales de la Direction de la santé, des affaires sociales et de l’intégration (ordonnance sur les institutions pédagogiques, OIPS)1) reste applicable jusqu'au 31 juillet 2024.
+
+1)
+
+RSB 862.61
+
+430.251.0
+
+38
+
+Art. T3-2 * Membres du corps enseignant des établissements particuliers de
+la scolarité obligatoire cantonaux
+1
+Les membres du corps enseignant des établissements particuliers de la scolarité obligatoire cantonaux engagés au 1er janvier 2023 selon la législation sur
+le personnel sont engagés à partir du 1er août 2024 selon la législation sur le
+statut du corps enseignant.
+
 Berne, le 28 mars 2007
 
 Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
 
-430.251.0
+39
 
-38
+430.251.0
 
 Tableau des modifications par date de décision
 Décision
@@ -2050,7 +2072,7 @@ modifié
 10-27
 10-27
 
-39
+430.251.0
 Décision
 03.03.2010
 03.03.2010
@@ -2097,7 +2119,7 @@ Décision
 10.01.2013
 10.01.2013
 
-430.251.0
+40
 Entrée en vigueur
 01.08.2010
 01.08.2010
@@ -2285,7 +2307,7 @@ modifié
 13-9
 13-9
 
-430.251.0
+41
 Décision
 10.01.2013
 10.01.2013
@@ -2332,7 +2354,7 @@ Décision
 26.02.2014
 26.02.2014
 
-40
+430.251.0
 Entrée en vigueur
 01.08.2013
 01.08.2013
@@ -2520,7 +2542,7 @@ introduit
 14-31
 14-31
 
-41
+430.251.0
 Décision
 26.02.2014
 26.02.2014
@@ -2567,7 +2589,7 @@ Décision
 26.02.2014
 26.02.2014
 
-430.251.0
+42
 Entrée en vigueur
 01.08.2014
 01.08.2014
@@ -2755,7 +2777,7 @@ titre modifié
 14-31
 14-31
 
-430.251.0
+43
 Décision
 26.02.2014
 26.02.2014
@@ -2802,7 +2824,7 @@ Décision
 26.10.2016
 26.10.2016
 
-42
+430.251.0
 Entrée en vigueur
 01.08.2015
 01.08.2015
@@ -2990,7 +3012,7 @@ modifié
 16-071
 16-071
 
-43
+430.251.0
 Décision
 26.10.2016
 26.10.2016
@@ -3037,7 +3059,7 @@ Décision
 01.09.2021
 01.09.2021
 
-430.251.0
+44
 Entrée en vigueur
 01.08.2017
 01.08.2017
@@ -3225,7 +3247,7 @@ modifié
 21-067
 21-067
 
-430.251.0
+45
 Décision
 01.09.2021
 01.09.2021
@@ -3272,7 +3294,7 @@ Décision
 01.09.2021
 01.09.2021
 
-44
+430.251.0
 Entrée en vigueur
 01.11.2021
 01.11.2021
@@ -3460,7 +3482,7 @@ modifié
 21-067
 21-067
 
-45
+430.251.0
 Décision
 01.09.2021
 01.09.2021
@@ -3476,8 +3498,13 @@ Décision
 01.09.2021
 10.11.2021
 10.11.2021
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
 
-430.251.0
+46
 Entrée en vigueur
 01.11.2021
 01.11.2021
@@ -3493,6 +3520,11 @@ Entrée en vigueur
 01.11.2021
 01.01.2022
 01.01.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
 
 Elément
 
@@ -3514,6 +3546,11 @@ Art. 96 al. 1
 Art. 97 al. 1
 Art. 45a al. 1
 Art. 91 al. 3
+Art. 5 al. 2
+Art. 5 al. 3
+Titre T3
+Art. T3-1
+Art. T3-2
 
 modifié
 modifié
@@ -3529,6 +3566,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+introduit
+introduit
 
 21-067
 21-067
@@ -3544,10 +3586,15 @@ modifié
 21-067
 21-114
 21-114
+22-037
+22-037
+22-037
+22-037
+22-037
+
+47
 
 430.251.0
-
-46
 
 Tableau des modifications par disposition
 Elément
@@ -3575,6 +3622,8 @@ Art. 5 al. 1
 Art. 5 al. 2
 Art. 5 al. 2
 Art. 5 al. 2
+Art. 5 al. 2
+Art. 5 al. 3
 Art. 5 al. 3
 Art. 5 al. 4
 Art. 5 al. 4
@@ -3593,8 +3642,6 @@ Art. 9 al. 2, a
 Art. 9 al. 2, a
 Art. 9 al. 2, b
 Art. 9 al. 2, b
-Art. 9 al. 3
-Art. 9 al. 4
 
 28.03.2007
 26.02.2014
@@ -3617,7 +3664,9 @@ Art. 9 al. 4
 07.11.2007
 10.01.2013
 01.09.2021
+06.04.2022
 07.11.2007
+06.04.2022
 07.11.2007
 10.01.2013
 26.02.2014
@@ -3635,8 +3684,6 @@ Art. 9 al. 4
 26.02.2014
 26.02.2014
 01.09.2021
-26.02.2014
-26.02.2014
 
 Entrée en vigueur
 01.08.2007
@@ -3660,7 +3707,9 @@ Entrée en vigueur
 01.08.2008
 01.08.2013
 01.11.2021
+01.05.2022
 01.08.2008
+01.05.2022
 01.08.2008
 01.08.2013
 01.08.2014
@@ -3678,8 +3727,6 @@ Entrée en vigueur
 01.08.2014
 01.08.2014
 01.11.2021
-01.08.2014
-01.08.2014
 
 Modification
 
@@ -3706,7 +3753,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
+modifié
 introduit
 introduit
 modifié
@@ -3724,8 +3773,6 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-abrogé
 
 07-57
 14-31
@@ -3748,7 +3795,9 @@ abrogé
 08-9
 13-9
 21-067
+22-037
 08-9
+22-037
 08-9
 13-9
 14-31
@@ -3766,17 +3815,17 @@ abrogé
 14-31
 14-31
 21-067
-14-31
-14-31
-
-47
 
 430.251.0
+
+48
 
 Elément
 
 Décision
 
+Art. 9 al. 3
+Art. 9 al. 4
 Art. 9 al. 5
 Art. 9 al. 5
 Art. 9 al. 6
@@ -3819,9 +3868,9 @@ Titre 2.2.5
 Art. 25 al. 1
 Art. 27
 Art. 28 al. 1
-Art. 28 al. 1
-Art. 28 al. 1
 
+26.02.2014
+26.02.2014
 10.01.2013
 26.02.2014
 26.02.2014
@@ -3864,10 +3913,10 @@ Art. 28 al. 1
 16.09.2020
 03.03.2010
 10.01.2013
-26.02.2014
-01.09.2021
 
 Entrée en vigueur
+01.08.2014
+01.08.2014
 01.08.2013
 01.08.2014
 01.08.2014
@@ -3910,13 +3959,13 @@ Entrée en vigueur
 01.01.2021
 01.08.2010
 01.08.2013
-01.08.2014
-01.11.2021
 
 Modification
 
 Référence ROB
 
+abrogé
+abrogé
 modifié
 abrogé
 abrogé
@@ -3959,9 +4008,9 @@ abrogé
 abrogé
 modifié
 modifié
-modifié
-modifié
 
+14-31
+14-31
 13-9
 14-31
 14-31
@@ -4004,17 +4053,17 @@ modifié
 20-099
 10-27
 13-9
-14-31
-21-067
+
+49
 
 430.251.0
-
-48
 
 Elément
 
 Décision
 
+Art. 28 al. 1
+Art. 28 al. 1
 Art. 28 al. 2
 Art. 28 al. 2
 Art. 28 al. 3
@@ -4057,9 +4106,9 @@ Art. 35 al. 3
 Art. 35 al. 3
 Art. 35 al. 3
 Art. 35 al. 4
-Art. 35 al. 4
-Art. 35 al. 5
 
+26.02.2014
+01.09.2021
 10.01.2013
 26.02.2014
 26.02.2014
@@ -4100,12 +4149,12 @@ Art. 35 al. 5
 26.02.2014
 26.02.2014
 06.11.2019
-01.09.2021
-26.02.2014
 01.09.2021
 26.02.2014
 
 Entrée en vigueur
+01.08.2014
+01.11.2021
 01.08.2013
 01.08.2014
 01.08.2014
@@ -4146,8 +4195,6 @@ Entrée en vigueur
 01.08.2014
 01.08.2014
 01.01.2020
-01.11.2021
-01.08.2014
 01.11.2021
 01.08.2014
 
@@ -4165,6 +4212,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -4197,9 +4246,9 @@ modifié
 modifié
 modifié
 modifié
-modifié
-abrogé
 
+14-31
+21-067
 13-9
 14-31
 14-31
@@ -4242,17 +4291,17 @@ abrogé
 19-066
 21-067
 14-31
-21-067
-14-31
-
-49
 
 430.251.0
+
+50
 
 Elément
 
 Décision
 
+Art. 35 al. 4
+Art. 35 al. 5
 Art. 35a
 Art. 35a al. 1
 Art. 35a al. 2
@@ -4295,9 +4344,9 @@ Art. 49 al. 1, b
 Art. 49 al. 1, b
 Art. 49 al. 1, c
 Art. 49 al. 1, d
-Art. 49 al. 3
-Art. 49 al. 3, d
 
+01.09.2021
+26.02.2014
 26.02.2014
 01.09.2021
 01.09.2021
@@ -4340,10 +4389,10 @@ Art. 49 al. 3, d
 11.11.2020
 11.11.2020
 17.10.2012
-17.10.2012
-11.11.2020
 
 Entrée en vigueur
+01.11.2021
+01.08.2014
 01.08.2014
 01.11.2021
 01.11.2021
@@ -4386,13 +4435,13 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2013
-01.01.2013
-01.01.2021
 
 Modification
 
 Référence ROB
 
+modifié
+abrogé
 introduit
 modifié
 modifié
@@ -4435,9 +4484,9 @@ modifié
 modifié
 modifié
 introduit
-modifié
-modifié
 
+21-067
+14-31
 14-31
 21-067
 21-067
@@ -4480,17 +4529,17 @@ modifié
 20-117
 20-117
 12-93
-12-93
-20-117
+
+51
 
 430.251.0
-
-50
 
 Elément
 
 Décision
 
+Art. 49 al. 3
+Art. 49 al. 3, d
 Art. 49 al. 4
 Art. 49 al. 5
 Art. 49 al. 6
@@ -4533,9 +4582,9 @@ Art. 74 al. 2
 Art. 74 al. 3
 Art. 75 al. 1
 Art. 75 al. 1
-Art. 75 al. 1
-Art. 75 al. 2
 
+17.10.2012
+11.11.2020
 22.10.2014
 26.02.2014
 01.09.2021
@@ -4578,10 +4627,10 @@ Art. 75 al. 2
 01.09.2021
 03.03.2010
 10.01.2013
-01.09.2021
-10.01.2013
 
 Entrée en vigueur
+01.01.2013
+01.01.2021
 01.01.2015
 01.08.2014
 01.11.2021
@@ -4624,22 +4673,11 @@ Entrée en vigueur
 01.11.2021
 01.08.2010
 01.08.2013
-01.11.2021
-01.08.2013
 
 Modification
 
 Référence ROB
 
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 introduit
@@ -4653,6 +4691,17 @@ modifié
 modifié
 modifié
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -4666,8 +4715,6 @@ modifié
 modifié
 introduit
 introduit
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -4676,6 +4723,8 @@ modifié
 modifié
 modifié
 
+12-93
+20-117
 14-96
 14-31
 21-067
@@ -4718,17 +4767,17 @@ modifié
 21-067
 10-27
 13-9
-21-067
-13-9
-
-51
 
 430.251.0
+
+52
 
 Elément
 
 Décision
 
+Art. 75 al. 1
+Art. 75 al. 2
 Art. 75 al. 2
 Art. 75 al. 3
 Art. 75 al. 3
@@ -4771,9 +4820,9 @@ Art. 92 al. 3
 Titre 9.2b
 Titre 9.2b
 Art. 92a
-Art. 92a al. 3
-Art. 93
 
+01.09.2021
+10.01.2013
 01.09.2021
 03.03.2010
 01.09.2021
@@ -4816,10 +4865,10 @@ Art. 93
 26.02.2014
 05.07.2017
 26.02.2014
-01.09.2021
-03.03.2010
 
 Entrée en vigueur
+01.11.2021
+01.08.2013
 01.11.2021
 01.08.2010
 01.11.2021
@@ -4862,13 +4911,13 @@ Entrée en vigueur
 01.08.2015
 01.08.2017
 01.08.2015
-01.11.2021
-01.08.2010
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -4911,9 +4960,9 @@ modifié
 introduit
 modifié
 introduit
-modifié
-modifié
 
+21-067
+13-9
 21-067
 10-27
 21-067
@@ -4956,17 +5005,17 @@ modifié
 14-31
 17-036
 14-31
-21-067
-10-27
+
+53
 
 430.251.0
-
-52
 
 Elément
 
 Décision
 
+Art. 92a al. 3
+Art. 93
 Art. 93
 Art. 93 al. 1, a
 Art. 93 al. 2, a
@@ -5000,18 +5049,18 @@ Art. T2-1 al. 4
 Art. T2-1 al. 5
 Art. T2-1 al. 6
 Art. T2-1 al. 7
+Titre T3
+Art. T3-1
+Art. T3-2
 Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
-Annexe 1
-Annexe 1A
-Annexe 1A
-Annexe 1A
-Annexe 1A
 
+01.09.2021
+03.03.2010
 26.02.2014
 10.01.2013
 10.01.2013
@@ -5045,19 +5094,19 @@ Annexe 1A
 26.02.2014
 26.02.2014
 26.02.2014
+06.04.2022
+06.04.2022
+06.04.2022
 08.04.2009
 03.03.2010
 26.02.2014
 26.10.2016
 15.02.2017
 30.05.2018
-18.12.2019
-26.02.2014
-26.10.2016
-15.02.2017
-30.05.2018
 
 Entrée en vigueur
+01.11.2021
+01.08.2010
 01.08.2015
 01.08.2013
 01.08.2013
@@ -5091,13 +5140,11 @@ Entrée en vigueur
 01.08.2014
 01.08.2014
 01.08.2014
+01.05.2022
+01.05.2022
+01.05.2022
 01.08.2009
 01.08.2010
-01.08.2014
-01.08.2017
-01.08.2017
-01.08.2018
-01.08.2020
 01.08.2014
 01.08.2017
 01.08.2017
@@ -5107,6 +5154,8 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -5140,18 +5189,18 @@ introduit
 introduit
 introduit
 introduit
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
+introduit
+introduit
 introduit
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 
+21-067
+10-27
 14-31
 13-9
 13-9
@@ -5185,26 +5234,29 @@ Contenu modifié
 14-31
 14-31
 14-31
+22-037
+22-037
+22-037
 09-46
 10-27
 14-31
 16-071
 17-010
 18-044
-20-003
-14-31
-16-071
-17-010
-18-044
-
-53
 
 430.251.0
+
+54
 
 Elément
 
 Décision
 
+Annexe 1
+Annexe 1A
+Annexe 1A
+Annexe 1A
+Annexe 1A
 Annexe 2
 Annexe 2
 Annexe 2
@@ -5220,6 +5272,11 @@ Annexe 4
 Annexe 4
 Annexe 4
 
+18.12.2019
+26.02.2014
+26.10.2016
+15.02.2017
+30.05.2018
 03.03.2010
 26.02.2014
 26.10.2016
@@ -5236,6 +5293,11 @@ Annexe 4
 19.09.2018
 
 Entrée en vigueur
+01.08.2020
+01.08.2014
+01.08.2017
+01.08.2017
+01.08.2018
 01.08.2010
 01.08.2014
 01.08.2017
@@ -5256,6 +5318,11 @@ Modification
 Référence ROB
 
 Contenu modifié
+introduit
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -5270,6 +5337,11 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+20-003
+14-31
+16-071
+17-010
+18-044
 10-27
 14-31
 16-071
