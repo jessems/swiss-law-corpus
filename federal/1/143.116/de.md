@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/664"
 title: "Verordnung des EDA vom 13. November 2002 zur Ausweisverordnung (VVAwG)"
 short: "VVAwG"
 lang: "de"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/664/20120301/de/xml/fedlex-data-admin-ch-eli-cc-2002-664-20120301-de-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/664/20220501/de/xml/fedlex-data-admin-ch-eli-cc-2002-664-20220501-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDA<br>zur Ausweisverordnung
 
 (VVAwG)
 
-vom 13. November 2002 (Stand am 1. März 2012)
+vom 13. November 2002 (Stand am 1. Mai 2022)
 
 Das Eidgenössische Departement für auswärtige Angelegenheiten (EDA),
 
@@ -77,24 +77,24 @@ Sie kann ausnahmsweise von den Bestimmungen dieser Verordnung abweichen:
 
 ###### Art. 6 Angestellte des EDA
 
-Ein Diplomatenpass kann ausgestellt und während der Dauer des Anstellungsverhältnisses unbefristet überlassen werden:
+Ein Diplomatenpass kann ausgestellt und während der Dauer des Anstellungsverhältnisses überlassen werden:[^6]
 
-- a.[^6] den Angestellten des EDA, die der Versetzungspflicht unterstehen;
+- a.[^7] den Angestellten des EDA, die der Versetzungspflicht unterstehen;
 - b. den anderen Angestellten des EDA, welche Funktionen der diplomatischen oder konsularischen Interessenwahrung erfüllen;
 - c. den anderen im Ausland eingesetzten oder mit einer Auslandmission betrauten Angestellten des EDA, sofern dies aus wichtigen dienstlichen oder anderen Gründen notwendig und von der Direktion nach Anhörung der zuständigen politischen Abteilung im Einzelfall oder für bestimmte Arbeitsorte generell bewilligt worden ist;
-- d.[^7] den weiteren Angestellten des EDA, sofern sie in einer Funktion tätig sind, welche den Lohnklassen 18 und höher entspricht und dies aus wichtigen dienstlichen oder anderen Gründen notwendig ist.
+- d.[^8] den weiteren Angestellten des EDA, sofern sie in einer Funktion tätig sind, welche den Lohnklassen 18 und höher entspricht und dies aus wichtigen dienstlichen oder anderen Gründen notwendig ist.
 
 ###### Art. 7 Angestellte anderer Departemente
 
-Ein Diplomatenpass kann ausgestellt und während der Dauer des Anstellungsverhältnisses unbefristet überlassen werden:
+Ein Diplomatenpass kann ausgestellt und während der Dauer des Anstellungsverhältnisses überlassen werden:[^9]
 
 - a. den im Ausland eingesetzten Angestellten der anderen Departemente, die ins EDA detachiert sind und Funktionen der diplomatischen oder konsularischen Interessenwahrung erfüllen;
 - b. den Angestellten der anderen Departemente im Rang einer Staatssekretärin oder eines Staatssekretärs, einer Botschafterin oder eines Botschafters oder einer Ministerin oder eines Ministers;
-- c.[^8] den Direktorinnen oder Direktoren der Bundesämter.
+- c.[^10] den Direktorinnen oder Direktoren der Bundesämter.
 
 ###### Art. 8 Magistratspersonen des Bundes
 
-Ein Diplomatenpass wird ausgestellt und unbefristet überlassen:
+Ein Diplomatenpass wird ausgestellt und überlassen:[^11]
 
 - a. den Bundesrätinnen und Bundesräten im Amt und im Ruhestand;
 - b. der Bundeskanzlerin oder dem Bundeskanzler im Amt und im Ruhestand.
@@ -118,20 +118,22 @@ Ein Diplomatenpass kann ausgestellt und für die Dauer des Mandats, des Amtes, d
 - m. der Präsidentin oder dem Präsidenten des Internationalen Komitees des <br> Roten Kreuzes (IKRK) und den Mitgliedern und Delegierten des IKRK in der Kategorie Überklasse I;
 - n. den Mitarbeiterinnen und Mitarbeitern des IKRK der Kategorie Über-<br> klasse II;
 - o. den übrigen Mitarbeiterinnen und Mitarbeitern sowie Delegierten des IKRK, sofern dies aus Sicherheits- oder anderen wichtigen Gründen erforderlich ist;
-- p. der Präsidentin oder dem Präsidenten und der Chefärztin oder dem Chefarzt des Schweizerischen Roten Kreuzes.
+- p. der Präsidentin oder dem Präsidenten und der Chefärztin oder dem Chefarzt des Schweizerischen Roten Kreuzes;
+- q.[^12] der Präsidentin oder dem Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten sowie dem dritten Mitglied des Direktoriums der Schweizerischen Nationalbank;
+- r.[^13] der Präsidentin oder dem Präsidenten der Schweizerischen UNESCO-Kommission.
 
 ## 2. Abschnitt: Dienstpass
 
 ###### Art. 10 Angestellte des EDA
 
-Ein Dienstpass kann ausgestellt und während der Dauer des Anstellungsverhältnisses unbefristet überlassen werden:
+Ein Dienstpass kann ausgestellt und während der Dauer des Anstellungsverhältnisses überlassen werden:[^14]
 
-- a.[^9] den Angestellten des EDA, sofern sie in einer Funktion tätig sind, welche dies aus wichtigen Gründen notwendig macht;
+- a. den Angestellten des EDA, sofern sie in einer Funktion tätig sind, welche dies aus wichtigen Gründen notwendig macht;
 - b. den Honorarvertreterinnen und Honorarvertretern, denen von der Direktion ein konsularischer Titel verliehen wurde.
 
-###### Art. 11 Angestellte anderer Departemente
+###### Art. 11[^15] Angestellte anderer Departemente
 
-Den im Ausland eingesetzten Angestellten der anderen Departemente kann ein Dienstpass ausgestellt und während der Dauer des Anstellungsverhältnisses unbefristet überlassen werden, sofern diese ins EDA detachiert sind und keinen Diplomatenpass ausgestellt erhalten.
+Den im Ausland eingesetzten Angestellten der anderen Departemente kann ein Dienstpass ausgestellt und während der Dauer des Anstellungsverhältnisses überlassen werden, sofern diese ins EDA detachiert sind und keinen Diplomatenpass ausgestellt erhalten.
 
 ###### Art. 12 Übrige Personen
 
@@ -139,24 +141,24 @@ Ein Dienstpass kann ausgestellt und für die Dauer der offiziellen Mission im Au
 
 - a. den Personen, die vom Bundesrat oder von der Vorsteherin oder dem Vorsteher des EDA mit einer zeitlich befristeten Mission im Ausland beauftragt worden sind, die nicht bei einer ausländischen Regierung, einer internationalen Organisation oder einer internationalen Konferenz erfolgt;
 - b. den Delegierten des Schweizerischen Roten Kreuzes für ihre Einsätze im Ausland;
-- c. der Präsidentin oder dem Präsidenten, der Direktorin oder dem Direktor, den stellvertretenden Direktorinnen oder den stellvertretenden Direktoren sowie den Angestellten im Aussendienst der Schweizerischen Zentrale für Handelsförderung (OSEC);
+- c.[^16] der oder dem Vorsitzenden der Geschäftsleitung sowie den Angestellten im Aussendienst von Switzerland Global Enterprise
 - d. der Präsidentin oder dem Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten und der Direktorin oder dem Direktor der Stiftung Pro Helvetia sowie den Leiterinnen und Leitern der ausländischen Agenturen der Stiftung Pro Helvetia;
 - e. der Präsidentin oder dem Präsidenten und der Direktorin oder dem Direktor von Schweiz Tourismus, den Leiterinnen und Leitern der ausländischen Agenturen von Schweiz Tourismus sowie den von diesen Agenturen Angestellten.
 
 ## 3. Abschnitt: Pässe für Angehörige
 
-###### Art. 13[^10] Diplomatenpass
+###### Art. 13[^17] Diplomatenpass
 
-Ein Diplomatenpass kann ausgestellt und unbefristet überlassen werden:
+Ein Diplomatenpass kann ausgestellt und überlassen werden:[^18]
 
-- a. der Ehepartnerin oder dem Ehepartner der Passinhaberin oder des Passinhabers oder der eingetragenen Partnerin oder dem eingetragenen Partner der Passinhaberin oder des Passinhabers nach den Artikeln 6, 7 Buchstaben a und b sowie Artikel 8;
-- b. der Lebenspartnerin oder dem Lebenspartner der Passinhaberin oder des Passinhabers nach den Artikeln 6 Buchstaben a–c und 7 Buchstabe a für die Dauer des Einsatzes der Passinhaberin oder des Passinhabers im Ausland;
+- a.[^19] der Ehepartnerin oder dem Ehepartner der Passinhaberin oder des Passinhabers oder der eingetragenen Partnerin oder dem eingetragenen Partner der Passinhaberin oder des Passinhabers nach den Artikeln 6, 7 Buchstabe a sowie Artikel 8;
+- b.[^20] der Lebenspartnerin oder dem Lebenspartner der Passinhaberin oder des Passinhabers nach den Artikeln 6 Buchstaben a–c und 7 Buchstabe a;
 - c. den Kindern der Passinhaberin oder des Passinhabers nach den Artikeln 6 Buchstaben a–c und 7 Buchstabe a sowie Artikel 8 bis zur Erreichung des 18. Altersjahres;
 - d. den in Ausbildung stehenden Kindern der Passinhaberin oder des Passinhabers nach den Artikeln 6 Buchstaben a–c und 7 Buchstabe a zwischen dem 18. und 25. Altersjahr während der Dauer des Einsatzes der Passinhaberin oder des Passinhabers im Ausland für Besuchsreisen oder gemeinsame Reisen.
 
-###### Art. 14[^11] Dienstpass
+###### Art. 14[^21] Dienstpass
 
-Ein Dienstpass kann ausgestellt und unbefristet überlassen werden:
+Ein Dienstpass kann ausgestellt und überlassen werden:[^22]
 
 - a. der Ehepartnerin oder dem Ehepartner der Passinhaberin oder des Passinhabers oder der eingetragenen Partnerin oder dem eingetragenen Partner der Passinhaberin oder des Passinhabers nach den Artikeln 10 Buchstabe a und 11;
 - b. der Lebenspartnerin oder dem Lebenspartner der Passinhaberin oder des Passinhabers nach den Artikeln 10 Buchstabe a und 11 für die Dauer des Einsatzes der Passinhaberin oder des Passinhabers im Ausland;
@@ -173,7 +175,8 @@ Eine eheähnliche Lebensgemeinschaft liegt vor, wenn:
 
 - a. die Lebenspartnerin oder der Lebenspartner und die Passinhaberin oder der Passinhaber im gemeinsamen Haushalt leben; und
 - b. die Lebenspartnerin oder der Lebenspartner mit der Passinhaberin oder dem Passinhaber einen Einsatz im Ausland mitmacht.
-- [tab] <sup>3</sup> Die Lebenspartnerin oder der Lebenspartner muss, wenn sie oder er einen Diplomaten- oder Dienstpass erhalten will, der Direktion eine schriftliche Erklärung über das Bestehen und die bisherige Dauer der eheähnlichen Gemeinschaft abgeben.
+
+<sup>3</sup> Die Lebenspartnerin oder der Lebenspartner muss, wenn sie oder er einen Diplomaten- oder Dienstpass erhalten will, der Direktion eine schriftliche Erklärung über das Bestehen und die bisherige Dauer der eheähnlichen Gemeinschaft abgeben.
 
 ## 4. Abschnitt: Ausnahmen von der zeitlich befristeten Überlassung der Pässe
 
@@ -190,10 +193,10 @@ Die Direktion kann Personen nach den Artikeln 9 und 12, die mehrere Reisen im Ja
 Die ordentlichen Diplomaten- und Dienstpässe sind gültig:
 
 - a. für Personen, die im Zeitpunkt des Antrages das 18. Altersjahr zurückgelegt haben: höchstens zehn Jahre;
-- b.[^12] für Personen, die im Zeitpunkt des Antrages das 18. Altersjahr noch nicht erreicht haben: höchstens fünf Jahre;
-- c. …[^13]
+- b.[^23] für Personen, die im Zeitpunkt des Antrages das 18. Altersjahr noch nicht erreicht haben: höchstens fünf Jahre;
+- c. …[^24]
 
-<sup>1bis</sup> …[^14]
+<sup>1bis</sup> …[^25]
 
 <sup>2</sup> Die provisorischen Diplomaten- und Dienstpässe sind höchstens 12 Monate gültig.
 
@@ -209,15 +212,15 @@ Die ordentlichen Diplomaten- und Dienstpässe sind gültig:
 
 ## 1. Abschnitt: Antrags- und Ausstellungsverfahren
 
-###### Art. 18[^15] Antrag
+###### Art. 18[^26] Antrag
 
 <sup>1</sup> Für das Verfahren auf Ausstellung eines Diplomaten- oder Dienstpasses gelten die Artikel 9–14*a* der VAwG sinngemäss.
 
 <sup>2</sup> Die Direktion kann Hilfsformulare bereitstellen, die ihr als Grundlage für die Erstellung des ordentlichen Antragsformulars dienen.
 
-###### Art. 19[^16]
+###### Art. 19[^27]
 
-###### Art. 20[^17] Persönliche Vorsprache
+###### Art. 20[^28] Persönliche Vorsprache
 
 <sup>1</sup> Die antragstellende Person muss persönlich bei der Direktion vorsprechen, die allenfalls von dieser verlangten Dokumente mitbringen und sich über ihre Identität ausweisen.
 
@@ -225,7 +228,7 @@ Die ordentlichen Diplomaten- und Dienstpässe sind gültig:
 
 <sup>3</sup> Die antragstellende Person kann bei einer schweizerischen Vertretung im Ausland vorsprechen, sofern die Direktion vorgängig ihr Einverständnis gegeben hat.
 
-###### Art. 21[^18]
+###### Art. 21[^29]
 
 ###### Art. 22 Inhalt der Pässe
 
@@ -239,13 +242,17 @@ In den Diplomaten- und Dienstpässen können zusätzlich zu den Angaben nach Art
 
 ###### Art. 24 Hinterlegung der gewöhnlichen Schweizer Pässe
 
-<sup>1</sup> Bei der Abgabe eines Diplomaten- oder Dienstpasses ist ein bereits ausgestellter anderer gültiger Schweizer Pass bei der Direktion zu hinterlegen.[^19]
+<sup>1</sup> Bei der Abgabe eines Diplomaten- oder Dienstpasses ist ein bereits ausgestellter anderer gültiger Schweizer Pass bei der Direktion zu hinterlegen.[^30]
 
 <sup>2</sup> Die Direktion kann andere Hinterlegungsstellen bewilligen, wenn ein Missbrauch ausgeschlossen ist.
 
 ###### Art. 25 Hinterlegung der Diplomaten- und Dienstpässe
 
-Die Inhaberin oder der Inhaber eines Diplomaten- oder Dienstpasses hat diesen bei der Direktion zu hinterlegen, wenn sie oder er einen gewöhnlichen Schweizer Pass beantragt.
+<sup>1</sup> Die Inhaberin oder der Inhaber eines Diplomaten- oder Dienstpasses hat diesen bei der Direktion zu hinterlegen, wenn sie oder er einen gewöhnlichen Schweizer Pass beantragt.
+
+<sup>2</sup> Ehepartnerinnen oder Ehepartner, eingetragene Partnerinnen oder eingetragene Partner sowie Lebenspartnerinnen oder Lebenspartner der Passinhaberin oder des Passinhabers dürfen ihren Diplomaten- oder Dienstpass nicht für die geschäftliche Reisetätigkeit nutzen. Sie müssen ihren Diplomaten- oder Dienstpass bei der Direktion oder bei einer schweizerischen Vertretung im Ausland hinterlegen.[^31]
+
+<sup>3</sup> Kinder und in Ausbildung stehende Kinder der Passinhaberin oder des Passinhabers, die nicht im gleichen Haushalt wie die Passinhaberin oder der Passinhaber leben, dürfen ihren Diplomaten- oder Dienstpass nur für Besuchsreisen zur Passinhaberin oder zum Passinhaber oder für gemeinsame Reisen mit der Passinhaberin oder dem Passinhaber verwenden; vor und nach der Reise müssen sie ihren Diplomaten- oder Dienstpass bei der Direktion oder bei einer schweizerischen Vertretung im Ausland hinterlegen.[^32]
 
 ###### Art. 26 Zustellung
 
@@ -279,7 +286,7 @@ Die Inhaberin oder der Inhaber eines Diplomaten- oder Dienstpasses hat diesen be
 
 Ein Diplomaten- oder Dienstpass ist zurückzugeben oder wird von der Direktion entzogen, wenn:
 
-- a. die Voraussetzungen für dessen Ausstellung nicht oder nicht mehr erfüllt sind (Art. 7 Abs. 1 Bst. a AwG[^20]);
+- a. die Voraussetzungen für dessen Ausstellung nicht oder nicht mehr erfüllt sind (Art. 7 Abs. 1 Bst. a AwG[^33]);
 - b. eine eindeutige Identifizierung der Passinhaberin oder des Passinhabers nicht mehr möglich ist (Art. 7 Abs. 1 Bst. b AwG);
 - c. er falsche oder nicht amtliche Eintragungen enthält oder anderweitig abgeändert worden ist (Art. 7 Abs. 1 Bst. c AwG);
 - d. seine Gültigkeit weggefallen ist;
@@ -316,9 +323,9 @@ Die Diplomaten- und Dienstpässe werden gebührenfrei abgegeben.
 
 ###### Art. 33 Aufhebung bisherigen Rechts
 
-Das Reglement des EDA vom 28. Oktober 1998[^21] über die Diplomaten-, Dienst- und Sonderpässe wird aufgehoben.
+Das Reglement des EDA vom 28. Oktober 1998[^34] über die Diplomaten-, Dienst- und Sonderpässe wird aufgehoben.
 
-###### Art. 34[^22]
+###### Art. 34[^35]
 
 ###### Art. 35 Inkrafttreten
 
@@ -329,20 +336,33 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 [^3]: Eingefügt durch Ziff. I der V des EDA vom 22. Febr. 2007 (AS 2007 871). Aufgehoben durch Ziff. I der V des EDA vom 31. Jan. 2012, mit Wirkung seit 1. März 2012 (AS 2012 697).
 [^4]: SR 143.1
 [^5]: Fassung gemäss Ziff. I der V des EDA vom 31. Jan. 2012, in Kraft seit 1. März 2012 (AS 2012 697).
-[^6]: Fassung gemäss Ziff. I der V des EDA vom 31. Jan. 2012, in Kraft seit 1. März 2012 (AS 2012 697).
-[^7]: Eingefügt durch Ziff. I der V des EDA vom 22. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 871).
+[^6]: Fassung gemäss Ziff. I der V des EDA vom 17. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 199).
+[^7]: Fassung gemäss Ziff. I der V des EDA vom 31. Jan. 2012, in Kraft seit 1. März 2012 (AS 2012 697).
 [^8]: Eingefügt durch Ziff. I der V des EDA vom 22. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 871).
-[^9]: Fassung gemäss Ziff. I der V des EDA vom 31. Jan. 2012, in Kraft seit 1. März 2012 (AS 2012 697).
-[^10]: Fassung gemäss Ziff. I der V des EDA vom 22. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 871).
-[^11]: Fassung gemäss Ziff. I der V des EDA vom 22. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 871).
-[^12]: Fassung gemäss Ziff. I der V des EDA vom 31. Jan. 2012, in Kraft seit 1. März 2012 (AS 2012 697).
-[^13]: Aufgehoben durch Ziff. I der V des EDA vom 31. Jan. 2012, mit Wirkung seit 1. März 2012 (AS 2012 697).
-[^14]: Eingefügt durch Ziff. I der V des EDA vom 22. Febr. 2007 (AS 2007 871). Aufgehoben durch Ziff. I der V des EDA vom 31. Jan. 2012, mit Wirkung seit 1. März 2012 (AS 2012 697).
-[^15]: Fassung gemäss Ziff. I der V des EDA vom 31. Jan. 2012, in Kraft seit 1. März 2012 (AS 2012 697).
-[^16]: Aufgehoben durch Ziff. I der V des EDA vom 31. Jan. 2012, mit Wirkung seit 1. März 2012 (AS 2012 697).
-[^17]: Fassung gemäss Ziff. I der V des EDA vom 31. Jan. 2012, in Kraft seit 1. März 2012 (AS 2012 697).
-[^18]: Aufgehoben durch Ziff. I der V des EDA vom 31. Jan. 2012, mit Wirkung seit 1. März 2012 (AS 2012 697).
-[^19]: Fassung gemäss Ziff. I der V des EDA vom 22. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 871).
-[^20]: SR 143.1
-[^21]: In der AS nicht veröffentlicht.
-[^22]: Aufgehoben durch Ziff. I der V des EDA vom 31. Jan. 2012, mit Wirkung seit 1. März 2012 (AS 2012 697).
+[^9]: Fassung gemäss Ziff. I der V des EDA vom 17. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 199).
+[^10]: Eingefügt durch Ziff. I der V des EDA vom 22. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 871).
+[^11]: Fassung gemäss Ziff. I der V des EDA vom 17. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 199).
+[^12]: Eingefügt durch Ziff. I der V des EDA vom 17. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 199).
+[^13]: Eingefügt durch Ziff. I der V des EDA vom 17. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 199).
+[^14]: Fassung gemäss Ziff. I der V des EDA vom 17. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 199).
+[^15]: Fassung gemäss Ziff. I der V des EDA vom 17. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 199).
+[^16]: Fassung gemäss Ziff. I der V des EDA vom 17. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 199).
+[^17]: Fassung gemäss Ziff. I der V des EDA vom 22. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 871).
+[^18]: Fassung gemäss Ziff. I der V des EDA vom 17. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 199).
+[^19]: Fassung gemäss Ziff. I der V des EDA vom 17. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 199).
+[^20]: Fassung gemäss Ziff. I der V des EDA vom 17. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 199).
+[^21]: Fassung gemäss Ziff. I der V des EDA vom 22. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 871).
+[^22]: Fassung gemäss Ziff. I der V des EDA vom 17. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 199).
+[^23]: Fassung gemäss Ziff. I der V des EDA vom 31. Jan. 2012, in Kraft seit 1. März 2012 (AS 2012 697).
+[^24]: Aufgehoben durch Ziff. I der V des EDA vom 31. Jan. 2012, mit Wirkung seit 1. März 2012 (AS 2012 697).
+[^25]: Eingefügt durch Ziff. I der V des EDA vom 22. Febr. 2007 (AS 2007 871). Aufgehoben durch Ziff. I der V des EDA vom 31. Jan. 2012, mit Wirkung seit 1. März 2012 (AS 2012 697).
+[^26]: Fassung gemäss Ziff. I der V des EDA vom 31. Jan. 2012, in Kraft seit 1. März 2012 (AS 2012 697).
+[^27]: Aufgehoben durch Ziff. I der V des EDA vom 31. Jan. 2012, mit Wirkung seit 1. März 2012 (AS 2012 697).
+[^28]: Fassung gemäss Ziff. I der V des EDA vom 31. Jan. 2012, in Kraft seit 1. März 2012 (AS 2012 697).
+[^29]: Aufgehoben durch Ziff. I der V des EDA vom 31. Jan. 2012, mit Wirkung seit 1. März 2012 (AS 2012 697).
+[^30]: Fassung gemäss Ziff. I der V des EDA vom 22. Febr. 2007, in Kraft seit 1. April 2007 (AS 2007 871).
+[^31]: Eingefügt durch Ziff. I der V des EDA vom 17. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 199).
+[^32]: Eingefügt durch Ziff. I der V des EDA vom 17. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 199).
+[^33]: SR 143.1
+[^34]: In der AS nicht veröffentlicht.
+[^35]: Aufgehoben durch Ziff. I der V des EDA vom 31. Jan. 2012, mit Wirkung seit 1. März 2012 (AS 2012 697).

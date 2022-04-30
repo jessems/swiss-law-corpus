@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/664"
 title: "Ordonnance du DFAE du 13 novembre 2002 concernant l'ordonnance sur les documents d'identité des ressortissants suisses (OOLDI)"
 short: "OOLDI"
 lang: "fr"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/664/20120301/fr/xml/fedlex-data-admin-ch-eli-cc-2002-664-20120301-fr-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/664/20220501/fr/xml/fedlex-data-admin-ch-eli-cc-2002-664-20220501-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFAE<br>concernant l’ordonnance sur les documents d’identité<
 
 (OOLDI)
 
-du 13 novembre 2002 (Etat le 1<sup>er</sup> mars 2012)
+du 13 novembre 2002 (Etat le 1<sup>er</sup> mai 2022)
 
 Le Département fédéral des affaires étrangères (DFAE),
 
@@ -35,13 +35,13 @@ arrête:
 Les passeports diplomatiques et les passeports de service servent exclusivement à:
 
 - a. faciliter le passage des frontières;
-- b. être admis dans l’Etat accréditaire.
+- b. être admis dans l’État accréditaire.
 
 <sup>3</sup> Ils ne donnent droit à aucun privilège diplomatique ou consulaire.
 
 <sup>4</sup> Les passeports diplomatiques sont délivrés aux personnes chargées de défendre des intérêts diplomatiques ou consulaires; des passeports de service sont remis dans les autres cas.
 
-###### Art. 2 Passeports ordinaires et provisoires [^2]
+###### Art. 2 Passeports ordinaires et provisoires[^2]
 
 <sup>1</sup> Un passeport diplomatique ou un passeport de service ordinaire est délivré pour la durée du mandat, de la charge, de la fonction ou d’une mission.
 
@@ -89,12 +89,12 @@ Un passeport diplomatique peut être délivré et remis pour toute la durée des
 Un passeport diplomatique peut être délivré et remis pour toute la durée des rapports de service:
 
 - a. aux employés des autres départements affectés à l’étranger qui sont détachés auprès du DFAE et assument des fonctions de défense des intérêts diplomatiques ou consulaires;
-- b. aux employés des autres départements ayant le rang de Secrétaire d’Etat, d’ambassadeur ou de ministre;
+- b. aux employés des autres départements ayant le rang de Secrétaire d’État, d’ambassadeur ou de ministre;
 - c.[^8] aux directeurs des offices fédéraux.
 
 ###### Art. 8 Magistrats de la Confédération
 
-Un passeport diplomatique est délivré et remis pour une durée illimitée:
+Un passeport diplomatique est délivré et remis:[^9]
 
 - a. aux conseillers fédéraux en fonction et à la retraite;
 - b. aux chanceliers de la Confédération en fonction et à la retraite.
@@ -104,7 +104,7 @@ Un passeport diplomatique est délivré et remis pour une durée illimitée:
 Un passeport diplomatique peut être délivré et remis pour la durée du mandat, de la charge, de la fonction ou d’une mission:
 
 - a. au président du Conseil national;
-- b. au président du Conseil des Etats;
+- b. au président du Conseil des États;
 - c. aux membres des Chambres fédérales qui représentent la Suisse au Conseil de l’Europe;
 - d. aux membres des Chambres fédérales qui siègent dans des commissions internationales;
 - e. au président du Tribunal fédéral;
@@ -118,7 +118,9 @@ Un passeport diplomatique peut être délivré et remis pour la durée du mandat
 - m. au président du Comité international de la Croix-Rouge (CICR) ainsi qu’aux membres et délégués du CICR figurant dans la catégorie hors-classe 1;
 - n. aux collaborateurs du CICR de la catégorie hors classe II;
 - o. aux autres collaborateurs ainsi qu’aux délégués du CICR, si des raisons de sécurité ou d’autres raisons importantes l’exigent;
-- p. au président ainsi qu’au médecin-chef de la Croix-Rouge suisse.
+- p. au président ainsi qu’au médecin-chef de la Croix-Rouge suisse;
+- q.[^10] au président, au vice-président et au troisième membre de la direction générale de la Banque nationale suisse;
+- r.[^11] au président de la Commission suisse pour l’UNESCO.
 
 ## Section 2 Passeport de service
 
@@ -126,7 +128,7 @@ Un passeport diplomatique peut être délivré et remis pour la durée du mandat
 
 Un passeport de service peut être délivré et remis pour toute la durée des rapports de service:
 
-- a.[^9] aux employés du DFAE si leur fonction l’exige pour de justes de motifs;
+- a.[^12] aux employés du DFAE si leur fonction l’exige pour de justes de motifs;
 - b. aux représentants honoraires auxquels la Direction a décerné un titre consulaire.
 
 ###### Art. 11 Employés d’autres départements
@@ -139,24 +141,24 @@ Un passeport de service peut être délivré et remis pour la durée de leur mis
 
 - a. aux personnes qui sont chargées, par le Conseil fédéral ou par le chef ou la cheffe du DFAE, d’une mission temporaire à l’étranger qui ne s’effectue pas auprès d’un gouvernement étranger, d’une organisation ou d’une conférence internationale;
 - b. aux délégués de la Croix-Rouge suisse pour leurs affectations à l’étranger;
-- c. au président, au directeur et à leurs suppléants ainsi qu’aux employés au service externe de l’Office suisse d’expansion commerciale (OSEC);
+- c.[^13] au président de la direction ainsi qu’aux employés au service externe de Switzerland Global Enterprise;
 - d. au président, au vice-président et au directeur de la Fondation Pro Helvetia, ainsi qu’aux directeurs des agences de la Fondation Pro Helvetia à l’étranger;
 - e. au président et au directeur de Suisse Tourisme, aux directeurs des agences de Suisse Tourisme à l’étranger ainsi qu’aux personnes employées par ces agences.
 
 ## Section 3 Passeports pour les proches
 
-###### Art. 13[^10] Passeport diplomatique
+###### Art. 13[^14] Passeport diplomatique
 
-Un passeport diplomatique peut être délivré et remis pour une durée illimitée:
+Un passeport diplomatique peut être délivré et remis:[^15]
 
-- a. au conjoint de la personne titulaire du passeport au sens des art. 6, 7, let. a et b, et 8 ou à son partenaire enregistré;
-- b. au partenaire de la personne titulaire du passeport au sens des art. 6, let. a à c, et 7, let. a, pour la durée de l’affectation à l’étranger de la personne titulaire du passeport;
+- a.[^16] au conjoint ou au partenaire enregistré de la personne titulaire du passeport au sens des art. 6, 7, let. a, et 8;
+- b.[^17] au partenaire de la personne titulaire du passeport au sens des art. 6, let. a à c, et 7, let. a;
 - c. aux enfants de la personne titulaire du passeport au sens des art. 6, let. a à c, 7, let. a, et 8, jusqu’à 18 ans révolus;
 - d. aux enfants de la personne titulaire du passeport au sens des art. 6, let. a à c, et 7, let. a, âgés de 18 à 25 ans et qui sont en formation, pour la durée de l’affectation à l’étranger de la personne titulaire en vue de voyages de visite ou de voyages en commun.
 
-###### Art. 14[^11] Passeport de service
+###### Art. 14[^18] Passeport de service
 
-Un passeport de service peut être délivré et remis pour une durée illimitée:
+Un passeport de service peut être délivré et remis:[^19]
 
 - a. au conjoint de la personne titulaire du passeport au sens des art. 10, let. a, et 11 ou à son partenaire enregistré;
 - b. au partenaire de la personne titulaire du passeport au sens des art. 10, let. a, et 11, pour la durée de l’affectation à l’étranger de la personne titulaire du passeport;
@@ -191,10 +193,10 @@ La Direction peut remettre, pour une durée illimitée, des passeports diplomati
 Les passeports diplomatiques et les passeports de service ordinaires sont valables:
 
 - a. pour les personnes de 18 ans révolus au moment de la demande: au maximum 10 ans;
-- b.[^12] pour les personnes de moins de 18 ans révolus au moment de la demande: au maximum 5 ans;
-- c.[^13] …
+- b.[^20] pour les personnes de moins de 18 ans révolus au moment de la demande: au maximum 5 ans;
+- c.[^21] …
 
-<sup>1bis</sup> …[^14]
+<sup>1bis</sup> …[^22]
 
 <sup>2</sup> Les passeports diplomatiques et les passeports de service provisoires sont valables au maximum 12 mois.
 
@@ -206,19 +208,19 @@ Les passeports diplomatiques et les passeports de service ordinaires sont valabl
 
 <sup>6</sup> Si la production des passeports diplomatiques et des passeports de service est impossible pendant un certain temps, les passeports existants peuvent être prolongés d’une durée de 3 ans au maximum et les passeports provisoires peuvent être délivrés pour une durée de 3 ans.
 
-# Chapitre 4 Etablissement, perte et restitution
+# Chapitre 4 Établissement, perte et restitution
 
 ## Section 1 Procédure de demande et d’établissement
 
-###### Art. 18[^15] Demande
+###### Art. 18[^23] Demande
 
 <sup>1</sup> La procédure d’établissement d’un passeport diplomatique ou d’un passeport de service se fonde sur les art. 9 à 14*a* OLDI.
 
 <sup>2</sup> La Direction peut mettre à disposition des formulaires auxiliaires qui lui servent de base pour établir le formulaire ordinaire de demande.
 
-###### Art. 19[^16]
+###### Art. 19[^24]
 
-###### Art. 20[^17] Présentation en personne
+###### Art. 20[^25] Présentation en personne
 
 <sup>1</sup> Le requérant doit se présenter personnellement à la Direction, muni des documents requis, et attester de son identité.
 
@@ -226,7 +228,7 @@ Les passeports diplomatiques et les passeports de service ordinaires sont valabl
 
 <sup>3</sup> Le requérant peut se présenter à une représentation suisse à l’étranger, à condition que la Direction ait préalablement donné son accord.
 
-###### Art. 21[^18]
+###### Art. 21[^26]
 
 ###### Art. 22 Contenu des passeports
 
@@ -240,13 +242,17 @@ Outre les données nécessaires en vertu de l’art. 14 OLDI, il est possible de
 
 ###### Art. 24 Dépôt des passeports suisses ordinaires
 
-<sup>1</sup> Lors de la remise d’un passeport diplomatique ou d’un passeport de service, le passeport suisse valable déjà émis doit être déposé auprès de la Direction.[^19]
+<sup>1</sup> Lors de la remise d’un passeport diplomatique ou d’un passeport de service, le passeport suisse valable déjà émis doit être déposé auprès de la Direction.[^27]
 
 <sup>2</sup> La Direction peut autoriser d’autres services de dépôt à condition que tout abus soit exclu.
 
 ###### Art. 25 Dépôt des passeports diplomatiques et passeports de service
 
-La personne titulaire d’un passeport diplomatique ou d’un passeport de service doit déposer ledit document auprès de la Direction si elle fait la demande d’un passeport ordinaire.
+<sup>1</sup> La personne titulaire d’un passeport diplomatique ou d’un passeport de service doit déposer ledit document auprès de la Direction si elle fait la demande d’un passeport ordinaire.
+
+<sup>2</sup> Le conjoint, le partenaire enregistré ou le partenaire de la personne titulaire du passeport ne sont pas autorisés à utiliser leur passeport diplomatique ou leur passeport de service pour effectuer des voyages professionnels. Ils doivent déposer ledit document auprès de la Direction ou auprès d’une représentation suisse à l’étranger.[^28]
+
+<sup>3</sup> Lorsqu’ils ne vivent pas sous le même toit que la personne titulaire du passeport, les enfants et les enfants en formation ne peuvent utiliser leur passeport diplomatique ou leur passeport de service que pour rendre visite à la personne titulaire du passeport ou pour effectuer des voyages en sa compagnie; avant et après le voyage, ils doivent déposer leur passeport diplomatique ou leur passeport de service auprès de la Direction ou auprès d’une représentation suisse à l’étranger.[^29]
 
 ###### Art. 26 Remise
 
@@ -280,7 +286,7 @@ La personne titulaire d’un passeport diplomatique ou d’un passeport de servi
 
 Un passeport diplomatique ou un passeport de service doit être restitué ou est retiré par la Direction:
 
-- a. lorsque les conditions relatives à son établissement ne sont pas ou ne sont plus remplies (art. 7, al. 1, let. a, LDI[^20]);
+- a. lorsque les conditions relatives à son établissement ne sont pas ou ne sont plus remplies (art. 7, al. 1, let. a, LDI[^30]);
 - b. lorsque l’identification de son titulaire n’est plus possible (art. 7, al. 1, let. b, LDI);
 - c. lorsqu’il contient des inscriptions inexactes ou non officielles ou qu’il a été modifié d’une autre façon (art. 7, al. 1, let. c, LDI);
 - d. lorsque sa validité est échue;
@@ -299,9 +305,9 @@ Un passeport diplomatique ou un passeport de service doit être restitué ou peu
 
 Si la personne titulaire d’un passeport diplomatique ou d’un passeport de service n’obtempère pas à l’ordre de restituer le passeport ou s’oppose à son retrait, la Direction peut déclarer le passeport invalide et le faire inscrire dans la recherche d’objets RIPOL.
 
-# Chapitre 5 Emoluments et frais
+# Chapitre 5 Émoluments et frais
 
-###### Art. 31 Emoluments
+###### Art. 31 Émoluments
 
 Les passeports diplomatiques et les passeports de service sont remis gratuitement.
 
@@ -317,9 +323,9 @@ Les passeports diplomatiques et les passeports de service sont remis gratuitemen
 
 ###### Art. 33 Abrogation du droit en vigueur
 
-Le règlement du DFAE du 28 octobre 1998 sur les passeports diplomatiques, les passeports de service et les passeports spéciaux[^21] est abrogé.
+Le règlement du DFAE du 28 octobre 1998 sur les passeports diplomatiques, les passeports de service et les passeports spéciaux[^31] est abrogé.
 
-###### Art. 34[^22]
+###### Art. 34[^32]
 
 ###### Art. 35 Entrée en vigueur
 
@@ -333,17 +339,27 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2003.
 [^6]: Nouvelle teneur selon le ch. I de l’O du DFAE du 31 janv. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 697).
 [^7]: Introduite par le ch. I de l’O du DFAE du 22 fév. 2007, en vigueur depuis le 1er avr. 2007 (RO 2007 871).
 [^8]: Introduite par le ch. I de l’O du DFAE du 22 fév. 2007, en vigueur depuis le 1er avr. 2007 (RO 2007 871).
-[^9]: Nouvelle teneur selon le ch. I de l’O du DFAE du 31 janv. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 697).
-[^10]: Nouvelle teneur selon le ch. I de l’O du DFAE du 22 fév. 2007, en vigueur depuis le 1er avr. 2007 (RO 2007 871).
-[^11]: Nouvelle teneur selon le ch. I de l’O du DFAE du 22 fév. 2007, en vigueur depuis le 1er avr. 2007 (RO 2007 871).
+[^9]: Nouvelle teneur selon le ch. I de l’O du DFAE du 17 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 199).
+[^10]: Introduite par le ch. I de l’O du DFAE du 17 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 199).
+[^11]: Introduite par le ch. I de l’O du DFAE du 17 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 199).
 [^12]: Nouvelle teneur selon le ch. I de l’O du DFAE du 31 janv. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 697).
-[^13]: Abrogé par le ch. I de l’O du DFAE du 31 janv. 2012, avec effet au 1er mars 2012 (RO 2012 697).
-[^14]: Introduit par le ch. I de l’O du DFAE du 22 fév. 2007 (RO 2007 871). Abrogé par le ch. I de l’O du DFAE du 31 janv. 2012, avec effet au 1er mars 2012 (RO 2012 697).
-[^15]: Nouvelle teneur selon le ch. I de l’O du DFAE du 31 janv. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 697).
-[^16]: Abrogé par le ch. I de l’O du DFAE du 31 janv. 2012, avec effet au 1er mars 2012 (RO 2012 697).
-[^17]: Nouvelle teneur selon le ch. I de l’O du DFAE du 31 janv. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 697).
-[^18]: Abrogé par le ch. I de l’O du DFAE du 31 janv. 2012, avec effet au 1er mars 2012 (RO 2012 697).
-[^19]: Nouvelle teneur selon le ch. I de l’O du DFAE du 22 fév. 2007, en vigueur depuis le 1er avr. 2007 (RO 2007 871).
-[^20]: RS 143.1
-[^21]: Non publié dans le RO.
-[^22]: Abrogé par le ch. I de l’O du DFAE du 31 janv. 2012, avec effet au 1er mars 2012 (RO 2012 697).
+[^13]: Nouvelle teneur selon le ch. I de l’O du DFAE du 17 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 199).
+[^14]: Nouvelle teneur selon le ch. I de l’O du DFAE du 22 fév. 2007, en vigueur depuis le 1er avr. 2007 (RO 2007 871).
+[^15]: Nouvelle teneur selon le ch. I de l’O du DFAE du 17 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 199).
+[^16]: Nouvelle teneur selon le ch. I de l’O du DFAE du 17 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 199).
+[^17]: Nouvelle teneur selon le ch. I de l’O du DFAE du 17 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 199).
+[^18]: Nouvelle teneur selon le ch. I de l’O du DFAE du 22 fév. 2007, en vigueur depuis le 1er avr. 2007 (RO 2007 871).
+[^19]: Nouvelle teneur selon le ch. I de l’O du DFAE du 17 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 199).
+[^20]: Nouvelle teneur selon le ch. I de l’O du DFAE du 31 janv. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 697).
+[^21]: Abrogé par le ch. I de l’O du DFAE du 31 janv. 2012, avec effet au 1er mars 2012 (RO 2012 697).
+[^22]: Introduit par le ch. I de l’O du DFAE du 22 fév. 2007 (RO 2007 871). Abrogé par le ch. I de l’O du DFAE du 31 janv. 2012, avec effet au 1er mars 2012 (RO 2012 697).
+[^23]: Nouvelle teneur selon le ch. I de l’O du DFAE du 31 janv. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 697).
+[^24]: Abrogé par le ch. I de l’O du DFAE du 31 janv. 2012, avec effet au 1er mars 2012 (RO 2012 697).
+[^25]: Nouvelle teneur selon le ch. I de l’O du DFAE du 31 janv. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 697).
+[^26]: Abrogé par le ch. I de l’O du DFAE du 31 janv. 2012, avec effet au 1er mars 2012 (RO 2012 697).
+[^27]: Nouvelle teneur selon le ch. I de l’O du DFAE du 22 fév. 2007, en vigueur depuis le 1er avr. 2007 (RO 2007 871).
+[^28]: Introduit par le ch. I de l’O du DFAE du 17 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 199).
+[^29]: Introduit par le ch. I de l’O du DFAE du 17 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 199).
+[^30]: RS 143.1
+[^31]: Non publié dans le RO.
+[^32]: Abrogé par le ch. I de l’O du DFAE du 31 janv. 2012, avec effet au 1er mars 2012 (RO 2012 697).
