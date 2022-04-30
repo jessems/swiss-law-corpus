@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/673"
 title: "Ordinanza del 13 novembre 2019 riguardante l'inventario federale degli insediamenti svizzeri da proteggere (OISOS)"
 short: "OISOS"
 lang: "it"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/673/20210501/it/xml/fedlex-data-admin-ch-eli-cc-2019-673-20210501-it-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/673/20220501/it/xml/fedlex-data-admin-ch-eli-cc-2019-673-20220501-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>riguardante l’inventario federale degli <br>insediamenti svizzer
 
 (OISOS)
 
-del 13 novembre 2019 (Stato 1° maggio 2021)
+del 13 novembre 2019 (Stato 1° maggio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -536,16 +536,17 @@ Allegato 1
 | GE | 1813 | Carre, Le (Meinier, Choulex) | hameau |
 | GE | 1814 | Cartigny | village |
 | GE | 1815 | Céligny | village |
-| GE | 1828 | Compesières (Bardonnex) | cas particulier |
 | GE | 1834 | Dardagny | village |
 | GE | 1840 | Genève | ville |
 | GE | 1841 | Genthod | village |
+| GE | 6281 | Gradelle, La (Chêne-Bougeries) | cas particulier |
 | GE | 1845 | Hermance | petite ville/bourg |
 | GE | 1846 | Jussy (Jussy, Gy, Meinier) | village |
 | GE | 1848 | Landecy (Bardonnex) | village |
 | GE | 6282 | Lignon, Le (Vernier) | cas particulier |
 | GE | 1852 | Malval (Dardagny) | hameau |
 | GE | 6280 | Mandement, Coteau du (Satigny) | cas particulier |
+| GE | 1866 | Pregny (Pregny-Chambésy, Le Grand-Saconnex) | cas particulier |
 | GE | 1870 | Russin | village |
 | GE | 1877 | Sierne (Veyrier) | hameau |
 | GE | 1878 | Sionnet (Jussy, Meinier) | hameau |
@@ -563,14 +564,13 @@ Allegato 1
 | GR | 1935 | Alvaneu | vitg |
 | GR | 1937 | Alvaschein | vitg |
 | GR | 1938 | Andeer | vitg |
-| GR | 1943 | Ardez | vitg |
+| GR | 1943 | Ardez (Scuol) | vitg |
 | GR | 1946 | Augio (Rossa) | villaggio |
-| GR | 1950 | Bergün/Bravuogn | vitg |
+| GR | 1950 | Bergün/Bravuogn (Bergün Filisur) | vitg |
 | GR | 1951 | Bever | vitg |
 | GR | 1953 | Bodio/Cauco (Cauco) | villaggio |
 | GR | 2319 | Bondo | villaggio |
 | GR | 2320 | Borgonovo (Stampa) | villaggio |
-| GR | 1955 | Bos-cha (Ardez) | fracziun |
 | GR | 1956 | Braggio con Aira, Mezzana, Miaddi, Oer, Refontana, Stabbio (Braggio) | villaggio |
 | GR | 1959 | Brienz | vitg |
 | GR | 1960 | Brün (Valendas) | Weiler |
@@ -590,19 +590,19 @@ Allegato 1
 | GR | 6284 | Dusch (Domleschg) | Spezialfall |
 | GR | 2026 | Duvin | vitg |
 | GR | 2036 | Fideris | Dorf |
-| GR | 2037 | Filisur | vitg |
+| GR | 2037 | Filisur (Bergün Filisur) | vitg |
 | GR | 2038 | Fläsch | Dorf |
 | GR | 2049 | Fürstenau | Kleinstadt/Flecken |
 | GR | 2057 | Grono con Pont del Ram e San Clemente (Grono) | villaggio |
 | GR | 2058 | Grüsch/Schmitten (Grüsch, Seewis im Prättigau) | vitg |
-| GR | 2059 | Guarda | vitg |
+| GR | 2059 | Guarda (Scuol) | vitg |
 | GR | 2060 | Haldenstein | Dorf |
 | GR | 2063 | Ilanz | citadina |
 | GR | 2066 | Jenins | Dorf |
 | GR | 2071 | Küblis | Spezialfall |
 | GR | 2075 | Landarenca (Arvigo) | casale/piccolo villaggio |
-| GR | 2080 | Latsch (Bergün/Bravuogn) | fracziun |
-| GR | 2081 | Lavin | vitg |
+| GR | 2080 | Latsch (Bergün Filisur) | vitg |
+| GR | 2081 | Lavin (Zernez) | vitg |
 | GR | 2086 | Lohn | Dorf |
 | GR | 2090 | Lumbrein | vitg |
 | GR | 2093 | Luven | vitg |
@@ -612,7 +612,7 @@ Allegato 1
 | GR | 2108 | Medergen (Arosa) | Spezialfall |
 | GR | 2110 | Mesocco | villaggio |
 | GR | 2119 | Monstein (Davos) | Dorf |
-| GR | 2125 | Müstair | vitg urban |
+| GR | 2125 | Müstair (Val Müstair) | vitg |
 | GR | 2130 | Obermutten (Thusis) | Weiler |
 | GR | 2146 | Pignia (Andeer) | vitg |
 | GR | 2153 | Pontresina | cas spezial |
@@ -620,7 +620,6 @@ Allegato 1
 | GR | 2156 | Prada (Poschiavo) | villaggio |
 | GR | 2159 | Präz (Cazis) | Dorf |
 | GR | 2326 | Promontogno (Bondo) | villaggio |
-| GR | 5958 | Pulvermühle, Eidgenössische (Chur) | Spezialfall |
 | GR | 2161 | Punt, La (La Punt Chamues-ch) | cas spezial |
 | GR | 2163 | Putz (Luzein) | Weiler |
 | GR | 2171 | Reichenau (Tamins) | Spezialfall |
@@ -634,15 +633,16 @@ Allegato 1
 | GR | 2198 | San Carlo (Poschiavo) | villaggio |
 | GR | 2199 | San Vittore | villaggio |
 | GR | 2203 | Santa Maria in Calanca | villaggio |
-| GR | 2202 | Santa Maria | vitg |
+| GR | 2202 | Santa Maria Val Müstair (Val Müstair) | vitg |
 | GR | 2188 | S-chanf | vitg |
 | GR | 2209 | Scharans | Dorf |
 | GR | 2213 | Schlans | vitg |
 | GR | 6285 | Schloss Sins (Domleschg) | Spezialfall |
+| GR | 2215 | Schmitten | Dorf |
 | GR | 2218 | Scuol | vitg urban |
 | GR | 2220 | Seewis im Prättigau | Dorf |
 | GR | 2221 | Segnes (Disentis/Mustér) | vitg |
-| GR | 2225 | Sent | vitg |
+| GR | 2225 | Sent (Scuol) | vitg urban |
 | GR | 2231 | Sils im Domleschg | Verstädtertes Dorf |
 | GR | 2234 | Soazza | villaggio |
 | GR | 2328 | Soglio | villaggio |
@@ -651,20 +651,20 @@ Allegato 1
 | GR | 2330 | Stampa | villaggio |
 | GR | 2244 | Stierva | vitg |
 | GR | 2248 | Strassberg (Arosa) | Spezialfall |
-| GR | 2249 | Stugl (Bergün/Bravuogn) | fracziun |
+| GR | 2249 | Stugl/Stuls (Bergün Filisur) | fracziun |
 | GR | 2251 | Somvix | vitg |
-| GR | 2253 | Sur En (Ardez) | fracziun |
+| GR | 2253 | Sur En (Scuol) | fracziun |
 | GR | 2264 | Tamins | Dorf |
-| GR | 2265 | Tarasp | cas spezial |
+| GR | 2265 | Tarasp (Scuol) | cas spezial |
+| GR | 6288 | Tarasp, Kurhaus (Scuol) | cas spezial |
 | GR | 2269 | Tersnaus | vitg |
 | GR | 2277 | Trun | vitg urban |
-| GR | 2283 | Tschlin | vitg |
+| GR | 2283 | Tschlin (Valsot) | vitg |
 | GR | 2295 | Valendas | Dorf |
 | GR | 2300 | Villa | vitg |
 | GR | 2331 | Vicosoprano | villaggio |
-| GR | 2305 | Vnà (Ramosch) | vitg |
+| GR | 2305 | Vnà (Valsot) | vitg |
 | GR | 2306 | Vrin | vitg |
-| GR | 2308 | Vulpera (Tarasp) | cas spezial |
 | GR | 2309 | Waltensburg | vitg |
 | GR | 2313 | Zernez | vitg urban |
 | GR | 2315 | Zillis (Zillis-Reischen) | vitg |
@@ -1475,4 +1475,4 @@ Allegato 2
 [^4]: La prima edizione della carta Siegfried può essere consultata su map.geo.admin.ch > Mappe visualizzate > Carta Siegfried Prima edizione.
 [^5]: RS 700
 [^6]: RS 451.1
-[^7]: [RU 1981 1680, 1984 175, 1986 77, 1987 622, 1988 934, 1991 1044, 1992 488 1976, 1994 2726, 1995 2612, 1997 1628, 2000 1383, 2005 5023, 2009 1015, 2010 1477 1593 all. n. 3, 2011 1659, 2012 1789 6081, 2013 1339, 2014 2301, 2015 3165, 2016 3177]
+[^7]: [RU 1981 1680; 1984 175; 1986 77; 1987 622; 1988 934; 1991 1044; 1992 488, 1976; 1994 2726; 1995 2612; 1997 1628; 2000 1383; 2005 5023; 2009 1015; 2010 1477, 1593 all. n. 3; 2011 1659; 2012 1789, 6081; 2013 1339; 2014 2301; 2015 3165; 2016 3177]
