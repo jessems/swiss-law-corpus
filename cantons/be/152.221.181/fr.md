@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Bildungs- und Kulturdirektion"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214412/fr"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215431/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de l'instruction publique et
 de la culture * (Ordonnance d'organisation INC, OO INC)
-du 27.11.2002 (état au 01.03.2022)
+du 27.11.2002 (état au 01.05.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2, et 50, alinéa 1, lettre
@@ -258,15 +258,15 @@ des écoles de musique;
 e * dirige les services psychologiques pour enfants,
 f–g * …
 2
-Il administre la convention de prestations conclue avec l’Ecole cantonale de
-langue française et assure le controlling. *
+Il s'occupe des conventions de prestations conclues avec les institutions cantonales suivantes et pourvoit à leur gestion et à leur exploitation: *
+a * l'Ecole cantonale de langue française,
 
 152.221.181
 
 6
 
+b * le Centre pédagogique de logopédie et d’entraînement auditif de Münchenbuchsee.
 3
-
 Les inspections scolaires et les services psychologiques pour enfants sont organisés régionalement. *
 Art. 11
 
@@ -299,6 +299,10 @@ moyenne, des formations professionnelles initiales, des formations professionnel
 
 …*
 
+7
+
+152.221.181
+
 Art. 12
 Office de l'enseignement supérieur (OENS)
 1
@@ -306,11 +310,6 @@ L'Office de l'enseignement supérieur
 a * est responsable de l’exécution des tâches attribuées à la Direction de
 l’instruction publique et de la culture dans le domaine de l'enseignement
 supérieur;
-
-7
-
-152.221.181
-
 b * exerce la surveillance de l’Université, des hautes écoles spécialisées et
 des hautes écoles pédagogiques;
 c * conseille et informe les membres des hautes écoles;
@@ -348,18 +347,17 @@ Office des services centralisés (OSC INC) *
 L'Office des services centralisés
 a * est responsable de l'exécution des tâches attribuées à la Direction de
 l'instruction publique et de la culture dans le domaine des subsides de formation;
-b * est responsable du traitement des salaires versés au corps enseignant
-des communes ainsi qu'au corps enseignant et au personnel des écoles
-moyennes et des écoles et institutions de la formation professionnelle,
-pour autant que cette tâche ne soit pas déléguée à un autre office ou à
-une autre unité administrative;
 
 152.221.181
 
 8
 
+b * est responsable du traitement des salaires versés au corps enseignant
+des communes ainsi qu'au corps enseignant et au personnel des écoles
+moyennes et des écoles et institutions de la formation professionnelle,
+pour autant que cette tâche ne soit pas déléguée à un autre office ou à
+une autre unité administrative;
 c
-
 est responsable des autres prestations intéressant le personnel, pour autant que cette tâche ne soit pas déléguée à un autre office ou à une autre
 unité administrative;
 d
@@ -528,16 +526,78 @@ RSB 103.1
 2)
 
 11
-Berne, le 27 novembre 2002
 
 152.221.181
-Au nom du Conseil-exécutif,
-la présidente: Zölch
-le chancelier: Nuspliger
+
+T1 Dispositions transitoires de la modification du 06.04.2022 *
+Art. T1-1 * Transfert et principe
+1
+En collaboration avec les services compétents de la Direction de la santé, des
+affaires sociales et de l'intégration, les services compétents de la Direction de
+l'instruction publique et de la culture sont chargés du transfert du Centre pédagogique de logopédie et d’entraînement auditif de Münchenbuchsee
+(CPLEAM) à la Direction de l'instruction publique et de la culture.
+Art. T1-2 * Transfert des rapports de travail au 1er janvier 2023 sans changements
+1
+A partir du 1er janvier 2023, les rapports de travail des collaboratrices et collaborateurs du CPLEAM sont transférés sans modifications sur le fond, pour autant que ni l'autorité d'engagement, ni le descriptif de poste et ni le lieu de tra vail ne changent. Les soldes de l’horaire de travail annualisé, les soldes de vacances et les soldes du compte épargne-temps sont transférés en dérogation
+aux articles 136c, 150 et 160c de l’ordonnance du 18 mai 2005 sur le personnel (OPers)2). Le traitement n'est adapté que sur la base des progressions générale et individuelle du traitement.
+Art. T1-3 * Transfert des rapports de travail au 1er janvier 2023 avec changements
+1
+En cas de changement d'autorité d'engagement, de descriptif de poste ou de
+lieu de travail au 1er janvier 2023, les rapports de travail du CPLEAM sont
+adaptés à la même date. Les soldes de l’horaire de travail annualisé, les
+soldes de vacances et les soldes du compte épargne-temps sont transférés en
+dérogation aux articles 136c, 150 et 160c OPers. Les alinéas 3 et 4 s'appliquent pour le traitement, après les adaptations effectuées sur la base des
+progressions générale et individuelle du traitement.
+2
+
+Sont compétents pour les adaptations au 1er janvier 2023
+
+a
+
+la Direction de l'instruction publique et de la culture pour l'adaptation des
+rapports de travail de la directrice ou du directeur du CPLEAM,
+b
+l'Office de l'école obligatoire et du conseil pour l'adaptation des rapports
+de travail des autres collaboratrices et collaborateurs du CPLEAM.
+3
+Dans le cas où l'adaptation de rapports de travail entraîne l'affectation à une
+classe de traitement supérieure, le traitement est augmenté à cette date.
+
+2)
+
+RSB 153.011.1
 
 152.221.181
 
 12
+
+4
+
+Dans le cas où l'adaptation de rapports de travail entraîne une affectation à
+une classe de traitement inférieure, la procédure est régie selon les principes
+de l'article 43 OPers.
+Art. T1-4 * Transfert des rapports de travail des membres du corps enseignant
+1
+Le transfert des rapports de travail des membres du corps enseignant du
+CPLEAM dans le régime des rapports de travail conformes à la législation sur
+le statut du corps enseignant est régi par les articles T3-1 et T3-2 de l'ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE) 1).
+Art. T1-5 * Droit applicable
+1
+La modification de l'article 10, alinéa 2 s'applique à partir du 1er janvier 2023.
+
+Berne, le 27 novembre 2002
+
+1)
+
+RSB 430.251.0
+
+Au nom du Conseil-exécutif,
+la présidente: Zölch
+le chancelier: Nuspliger
+
+13
+
+152.221.181
 
 Tableau des modifications par date de décision
 Décision
@@ -758,10 +818,10 @@ abrogé
 11-53
 11-53
 
-13
+152.221.181
 Décision
 
-152.221.181
+14
 
 25.05.2011
 25.05.2011
@@ -994,7 +1054,7 @@ modifié
 19-056
 19-056
 
-152.221.181
+15
 Décision
 23.10.2019
 23.10.2019
@@ -1016,8 +1076,17 @@ Décision
 23.10.2019
 10.11.2021
 02.02.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
 
-14
+152.221.181
 Entrée en vigueur
 01.01.2020
 01.01.2020
@@ -1039,6 +1108,15 @@ Entrée en vigueur
 01.01.2020
 01.01.2022
 01.03.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
 
 Elément
 
@@ -1066,6 +1144,15 @@ Art. 15 al. 1, h
 Annexe 1
 Art. 10 al. 1, g
 Art. 5 al. 1
+Art. 10 al. 2
+Art. 10 al. 2, a
+Art. 10 al. 2, b
+Titre T1
+Art. T1-1
+Art. T1-2
+Art. T1-3
+Art. T1-4
+Art. T1-5
 
 titre modifié
 modifié
@@ -1087,6 +1174,15 @@ introduit
 Contenu modifié
 abrogé
 modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 19-056
 19-056
@@ -1108,10 +1204,19 @@ modifié
 19-056
 21-112
 22-010
-
-15
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
 
 152.221.181
+
+16
 
 Tableau des modifications par disposition
 Elément
@@ -1332,9 +1437,9 @@ abrogé
 11-53
 19-056
 
-152.221.181
+17
 
-16
+152.221.181
 
 Elément
 
@@ -1367,6 +1472,9 @@ Art. 10 al. 1, g
 Art. 10 al. 1, g
 Art. 10 al. 2
 Art. 10 al. 2
+Art. 10 al. 2
+Art. 10 al. 2, a
+Art. 10 al. 2, b
 Art. 10 al. 3
 Art. 11
 Art. 11 al. 1
@@ -1381,9 +1489,6 @@ Art. 11 al. 1, e
 Art. 11 al. 1, f
 Art. 11 al. 2
 Art. 11 al. 2
-Art. 11 al. 3
-Art. 12 al. 1, a
-Art. 12 al. 1, a
 
 25.05.2011
 25.05.2011
@@ -1412,6 +1517,9 @@ Art. 12 al. 1, a
 10.11.2021
 28.05.2008
 23.10.2019
+06.04.2022
+06.04.2022
+06.04.2022
 28.05.2008
 23.10.2019
 23.10.2019
@@ -1425,9 +1533,6 @@ Art. 12 al. 1, a
 24.01.2018
 09.11.2005
 25.05.2011
-23.10.2019
-30.06.2004
-05.03.2008
 23.10.2019
 
 Entrée en vigueur
@@ -1458,6 +1563,9 @@ Entrée en vigueur
 01.01.2022
 01.08.2008
 01.01.2020
+01.05.2022
+01.05.2022
+01.05.2022
 01.08.2008
 01.01.2020
 01.01.2020
@@ -1471,9 +1579,6 @@ Entrée en vigueur
 01.03.2018
 01.01.2006
 01.06.2011
-01.01.2020
-01.09.2004
-01.05.2008
 01.01.2020
 
 Modification
@@ -1507,6 +1612,9 @@ introduit
 abrogé
 modifié
 modifié
+modifié
+introduit
+introduit
 introduit
 titre modifié
 modifié
@@ -1518,9 +1626,6 @@ modifié
 modifié
 modifié
 abrogé
-abrogé
-modifié
-modifié
 abrogé
 modifié
 modifié
@@ -1552,6 +1657,9 @@ modifié
 21-112
 08-63
 19-056
+22-037
+22-037
+22-037
 08-63
 19-056
 19-056
@@ -1566,18 +1674,18 @@ modifié
 05-136
 11-53
 19-056
-04-55
-08-32
-19-056
-
-17
 
 152.221.181
+
+18
 
 Elément
 
 Décision
 
+Art. 11 al. 3
+Art. 12 al. 1, a
+Art. 12 al. 1, a
 Art. 12 al. 1, b
 Art. 12 al. 1, c
 Art. 12 al. 1, d
@@ -1595,10 +1703,19 @@ Art. 16 al. 1, c
 Art. 16 al. 1, d
 Art. 16 al. 2
 Art. 16 al. 3
+Titre T1
+Art. T1-1
+Art. T1-2
+Art. T1-3
+Art. T1-4
+Art. T1-5
 Annexe 1
 Annexe 1
 Annexe 1
 
+30.06.2004
+05.03.2008
+23.10.2019
 05.03.2008
 23.10.2019
 05.03.2008
@@ -1616,11 +1733,20 @@ Annexe 1
 17.09.2003
 25.05.2011
 25.05.2011
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
 17.09.2003
 30.06.2004
 23.10.2019
 
 Entrée en vigueur
+01.09.2004
+01.05.2008
+01.01.2020
 01.05.2008
 01.01.2020
 01.05.2008
@@ -1638,6 +1764,12 @@ Entrée en vigueur
 01.01.2004
 01.06.2011
 01.06.2011
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
 01.01.2004
 01.09.2009
 01.01.2020
@@ -1646,6 +1778,9 @@ Modification
 
 Référence ROB
 
+abrogé
+modifié
+modifié
 modifié
 modifié
 abrogé
@@ -1663,10 +1798,19 @@ modifié
 modifié
 modifié
 abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 Contenu modifié
 Contenu modifié
 Contenu modifié
 
+04-55
+08-32
+19-056
 08-32
 19-056
 08-32
@@ -1684,6 +1828,12 @@ Contenu modifié
 03-88
 11-53
 11-53
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
 03-88
 04-55
 19-056
