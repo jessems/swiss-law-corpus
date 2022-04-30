@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856"
 title: "Verordnung vom 14. November 1973 über die Luftfahrt (Luftfahrtverordnung, LFV)"
 short: "LFV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20190101/de/xml/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20190101-de-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20220501/de/xml/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20220501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Luftfahrt
 
 (Luftfahrtverordnung, LFV)**<sup>[^1]</sup>**
 
-vom 14. November 1973 (Stand am 1. Januar 2019)
+vom 14. November 1973 (Stand am 1. Mai 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -26,7 +26,7 @@ verordnet:
 
 # 1 Luftfahrzeuge
 
-## 11 ...
+## 11 …
 
 ###### Art. 1[^3]
 
@@ -81,7 +81,7 @@ Das BAZL trägt Flugzeuge, Hubschrauber, andere Drehflügler, Motorsegler, Segel
 
 <sup>4</sup> Die Eintragung kann verweigert werden, wenn das Luftfahrzeug offensichtlich den in der Schweiz anwendbaren Lufttüchtigkeitsanforderungen oder den Bestimmungen über den Umweltschutz nicht entspricht.
 
-<sup>5</sup> ...[^13]
+<sup>5</sup> …[^13]
 
 ###### Art. 4[^14] Eigentumsvoraussetzungen
 
@@ -138,7 +138,7 @@ Der Eintrag im Luftfahrzeugregister enthält mindestens folgende Angaben:
 
 <sup>1</sup> Das BAZL stellt dem Eigentümer des Luftfahrzeuges ein Zeugnis über den Eintrag aus.
 
-<sup>2</sup> ...[^20]
+<sup>2</sup> …[^20]
 
 ###### Art. 10 Änderungen
 
@@ -224,13 +224,13 @@ Ein im Luftfahrzeugregister eingetragenes Luftfahrzeug wird zum Verkehr zugelass
 - c.[^38] die Haftpflichtansprüche von Dritten auf der Erde und von Reisenden im vorgeschriebenen Umfang sichergestellt sind;
 - d.[^39] bei einem aus dem Ausland eingeführten Luftfahrzeug nachgewiesen wird, dass eine Zollveranlagung durchgeführt wurde oder dass es vorübergehend zollbefreit ist.
 
-<sup>2</sup> ...[^40]
+<sup>2</sup> …[^40]
 
 <sup>3</sup> Die Zulassung zum Verkehr wird mit der Erteilung des Lufttüchtigkeitszeugnisses, des eingeschränkten Lufttüchtigkeitszeugnisses oder mit der Fluggenehmigung bescheinigt. In diesen Bescheinigungen oder in Anhängen dazu kann das BAZL Auflagen, Bedingungen und Beschränkungen für den Betrieb festlegen.[^41]
 
 <sup>4</sup> In besonderen Fällen, namentlich während des Zulassungsverfahrens, stellt das BAZL eine provisorische Fluggenehmigung aus. Die Haftpflichtansprüche von Dritten auf der Erde und von Reisenden müssen in jedem Fall sichergestellt sein.[^42]
 
-<sup>5</sup> ...[^43]
+<sup>5</sup> …[^43]
 
 ###### Art. 19[^44] Gültigkeitsdauer des Lufttüchtigkeitszeugnisses, des <br>eingeschränkten Lufttüchtigkeitszeugnisses und <br>der Fluggenehmigung
 
@@ -408,13 +408,67 @@ Für den Einsatz von Besatzungsmitgliedern mit Familienpflichten gelten:
 - a. Artikel 36 Absatz 1 des Arbeitsgesetzes vom 13. März 1964[^85], soweit der Flugbetrieb es zulässt; und
 - b. Artikel 36 Absatz 3 des Arbeitsgesetzes vom 13. März 1964.
 
-# 4 ...
+## 35 Feststellung der Angetrunkenheit und anderer Zustände[^86]
 
-###### Art. 38–74[^86]
+### 351 Alkohol[^87]
+
+###### Art. 38[^88] Angetrunkenheit und Dienstunfähigkeit
+
+Als angetrunken und dienstunfähig gilt ein Besatzungsmitglied, das folgende Alkoholkonzentration aufweist:
+
+- a. eine Atemalkoholkonzentration von mehr als 0,1 mg Alkohol pro Liter Atemluft; oder
+- b. eine Blutalkoholkonzentration von mehr als 0,2 Gewichtspromille.
+
+###### Art. 39[^89] Alkoholkontrollen bei Anzeichen der Angetrunkenheit
+
+Bestehen bei einem Besatzungsmitglied Anzeichen für eine Angetrunkenheit, so ist eine Alkoholkontrolle durchzuführen. Diese richtet sich nach den Artikeln 40 Absätze 2–4, 41 und 42 Absätze 1 und 3.
+
+###### Art. 40[^90] Durchführung der anlasslosen Atemalkoholprobe
+
+<sup>1</sup>
+
+Die Durchführung der anlasslosen Atemalkoholprobe richtet sich:
+
+- a. nach der Verordnung (EU) 2018/1042[^91];
+- b. ergänzend nach der vorliegenden Verordnung.
+
+<sup>2</sup> Die erste Atemalkoholprobe wird mit einem Atemalkoholtestgerät durchgeführt.
+
+<sup>3</sup> Liegt das Resultat der ersten Atemalkoholprobe über dem Grenzwert nach Artikel 38 Buchstabe a, so ist frühestens 15 und spätestens 30 Minuten nach Beendigung der ersten Atemalkoholprobe eine zweite Probe mit einem Atemalkoholmessgerät durchzuführen. Dem Besatzungsmitglied ist es während der Wartezeit untersagt, zu essen, zu trinken oder sonst etwas zu sich zu nehmen.
+
+<sup>4</sup> Die Atemalkoholtest- und -messgeräte müssen die Anforderungen der Messmittelverordnung vom 15. Februar 2006[^92] (MessMV) und der entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements erfüllen. Die Durchführung der Atemalkoholprobe richtet sich sinngemäss nach der Strassenverkehrskontrollverordnung vom 28. März 2007[^93] (SKV) und den entsprechenden Ausführungsvorschriften des Bundesamts für Strassen (ASTRA).
+
+###### Art. 41[^94] Vorläufige Dienstunfähigkeit
+
+Liegt das Resultat der ersten Atemalkoholprobe mit dem Atemalkoholtestgerät über dem Grenzwert nach Artikel 38, oder muss gemäss Artikel 42 Absatz 1 Buchstaben a und c eine Blutprobe angeordnet werden, so gilt das Besatzungsmitglied als vorläufig dienstunfähig.
+
+###### Art. 42[^95] Anordnung und Durchführung eine Blutprobe
+
+<sup>1</sup>
+
+Eine Blutprobe ist anzuordnen, wenn:
+
+- a. eine erste Atemalkoholprobe mit einem Atemalkoholtestgerät ein Resultat über dem Grenzwert gemäss Artikel 38 ergibt und dieses nicht mittels einer zweiten Atemalkoholprobe mit einem Atemalkoholmessgerät bestätigt werden kann;
+- b. die Atemalkoholprobe verweigert oder vereitelt wird, oder das Besatzungsmitglied sich dieser entzieht; oder
+- c. aus medizinischen Gründen keine Atemalkoholprobe durchgeführt werden kann.
+
+<sup>2</sup> Liegt in Fällen von Absatz 1 Buchstabe c ein entsprechendes ärztliches Attest vor, kann von einer Blutprobe abgesehen und das Besatzungsmitglied in den Dienst entlassen werden.
+
+<sup>3</sup> Die Durchführung der Blutprobe richtet sich sinngemäss nach den Vorgaben von Artikel 13 Absatz 3 und Artikel 14 der SKV[^96] und den entsprechenden Ausführungsvorschriften des ASTRA.
+
+# 352 Betäubungsmittel oder psychotrope Substanzen[^97]
+
+###### Art. 43[^98] Untersuchungen bei Anzeichen des Einflusses von Betäubungs-mitteln oder psychotropen Substanzen
+
+Bestehen Anzeichen, dass ein Besatzungsmitglied unter dem Einfluss von Betäubungsmitteln oder psychotropen Substanzen steht, so richtet sich die Durchführung der angeordneten Untersuchungen sinngemäss nach den Artikeln 12*a*, 12*b*, 13 Absatz 3, 14, 15 und 17 der SKV[^99] und den entsprechenden Ausführungsvorschriften des ASTRA.
+
+# 4 …
+
+###### Art. 44–74[^100]
 
 # 5 Verkehr, Betrieb und Unterhalt
 
-## 51[^87] Verkehrs- und Betriebsregeln
+## 51[^101] Verkehrs- und Betriebsregeln
 
 ###### Art. 75 Verkehrsregeln
 
@@ -428,21 +482,21 @@ Das UVEK erlässt Verkehrsregeln für die Benutzung des schweizerischen Luftraum
 
 <sup>3</sup> Von den Betriebsregeln darf im Ausland abgewichen werden, wenn ausländisches Recht dies zwingend verlangt.
 
-## 52 Meldesystem für Ereignisse in der Luftfahrt[^88]
+## 52 Meldesystem für Ereignisse in der Luftfahrt[^102]
 
-###### Art. 77[^89] Grundsätze
+###### Art. 77[^103] Grundsätze
 
-<sup>1</sup> Das Meldesystem nach den Artikeln 77–77*e* dient der Verbesserung der Sicherheit in der Luftfahrt. Es richtet sich nach der Verordnung (EU) Nr. 376/2014[^90].
+<sup>1</sup> Das Meldesystem nach den Artikeln 77–77*e* dient der Verbesserung der Sicherheit in der Luftfahrt. Es richtet sich nach der Verordnung (EU) Nr. 376/2014[^104].
 
 <sup>2</sup> Andere im Bundesrecht vorgesehene Meldepflichten bleiben unberührt.
 
-<sup>3</sup> Die Verordnung (EU) Nr. 376/2014 ist auch auf Luftfahrzeuge anwendbar, die in Anhang II der Verordnung (EG) Nr. 216/2008[^91] aufgeführt sind.
+<sup>3</sup> Die Verordnung (EU) Nr. 376/2014 ist auch auf Luftfahrzeuge anwendbar, die in Anhang II der Verordnung (EG) Nr. 216/2008[^105] aufgeführt sind.
 
-<sup>4</sup> Die in der Durchführungsverordnung (EU) 2015/1018[^92] aufgeführten Ereignisse müssen gemeldet werden.
+<sup>4</sup> Die in der Durchführungsverordnung (EU) 2015/1018[^106] aufgeführten Ereignisse müssen gemeldet werden.
 
-###### Art. 77a–77c[^93]
+###### Art. 77a–77c[^107]
 
-###### Art. 77d[^94] Meldestelle
+###### Art. 77d[^108] Meldestelle
 
 <sup>1</sup> Das BAZL bestimmt eine interne Meldestelle, welche die ihr übermittelten meldepflichtigen Ereignisse sowie freiwilligen Meldungen erfasst und auswertet.
 
@@ -452,17 +506,17 @@ Das UVEK erlässt Verkehrsregeln für die Benutzung des schweizerischen Luftraum
 
 <sup>4</sup> Angehörige der Meldestelle, die mit der Erfassung und Auswertung von Ereignismeldungen betraut sind, sind im Rahmen dieser Tätigkeiten von ihrer Anzeige- und Verfolgungspflicht entbunden.
 
-###### Art. 77e[^95] Streitigkeiten betreffend den Schutz der Informationsquelle
+###### Art. 77e[^109] Streitigkeiten betreffend den Schutz der Informationsquelle
 
-Das UVEK ist die nach Artikel 16 Absatz 12 der Verordnung (EU) Nr. 376/2014[^96] zuständige Stelle.
+Das UVEK ist die nach Artikel 16 Absatz 12 der Verordnung (EU) Nr. 376/2014[^110] zuständige Stelle.
 
-###### Art. 77f und 77g[^97]
+###### Art. 77f und 77g[^111]
 
-###### Art. 78[^98]
+###### Art. 78[^112]
 
-## 53 ...
+## 53 …
 
-###### Art. 79[^99]
+###### Art. 79[^113]
 
 ## 54 Luftaufnahmen
 
@@ -480,11 +534,11 @@ Der Abwurf von Gegenständen aus Luftfahrzeugen während des Fluges ist unter Vo
 
 ###### Art. 82 an Luftfahrzeugen
 
-<sup>1</sup> Die Werbung mit Aufschriften und bildlichen Darstellungen an Luftfahrzeugen ist unter Vorbehalt der Bestimmungen der übrigen Bundesgesetzgebung gestattet.[^100]
+<sup>1</sup> Die Werbung mit Aufschriften und bildlichen Darstellungen an Luftfahrzeugen ist unter Vorbehalt der Bestimmungen der übrigen Bundesgesetzgebung gestattet.[^114]
 
 <sup>2</sup> Die Hoheits- und Eintragungszeichen müssen in jedem Fall deutlich erkennbar bleiben.
 
-<sup>3</sup> ...[^101]
+<sup>3</sup> …[^115]
 
 ###### Art. 83 mit Luftfahrzeugen
 
@@ -504,20 +558,20 @@ Akrobatische Vorführungen an Luftfahrzeugen bedürfen einer Bewilligung des BAZ
 
 ###### Art. 86 Bewilligungspflicht
 
-<sup>1</sup> Öffentliche Flugveranstaltungen bedürfen unter Vorbehalt von Absatz 2 einer Bewilligung des BAZL. Vor einer Bewilligung grosser Veranstaltungen ist das Bundesamt für Umwelt[^102] anzuhören.
+<sup>1</sup> Öffentliche Flugveranstaltungen bedürfen unter Vorbehalt von Absatz 2 einer Bewilligung des BAZL. Vor einer Bewilligung grosser Veranstaltungen ist das Bundesamt für Umwelt[^116] anzuhören.
 
 <sup>2</sup>
 
 Keiner Bewilligung bedürfen öffentliche Flugveranstaltungen:
 
 - a. auf Flugplätzen, wenn lediglich Passagierflüge und fliegerische Wettbewerbe unter den Mitgliedern einer ortsansässigen Organisation unter Einschluss einzelner Gäste, vorgesehen sind;
-- b.[^103] ausserhalb von Flugplätzen, wenn höchstens zwanzig Freiballone beteiligt sind;
+- b.[^117] ausserhalb von Flugplätzen, wenn höchstens zwanzig Freiballone beteiligt sind;
 - c. ausserhalb von Flugplätzen, wenn nicht mehr als zwei Hubschrauber beteiligt sind, unter Vorbehalt der Zustimmung durch die Gemeindebehörden:
-- d.[^104] ...
+- d.[^118] …
 
 ###### Art. 87 Gesuch
 
-<sup>1</sup> Das Gesuch um Bewilligung einer öffentlichen Flugveranstaltung ist dem BAZL spätestens sechs Wochen vor der Durchführung einzureichen.[^105]
+<sup>1</sup> Das Gesuch um Bewilligung einer öffentlichen Flugveranstaltung ist dem BAZL spätestens sechs Wochen vor der Durchführung einzureichen.[^119]
 
 <sup>2</sup>
 
@@ -547,15 +601,17 @@ Das BAZL prüft die Unterlagen und begutachtet insbesondere das für die Benütz
 
 <sup>1</sup> Das BAZL, erteilt die Bewilligung, wenn der Veranstalter die zusätzliche Sicherstellung der Haftpflichtansprüche von Dritten auf der Erde nach den Bestimmungen des Artikels 133 nachgewiesen hat und die übrigen Voraussetzungen erfüllt sind.
 
-<sup>1bis</sup> Veranstaltungen, in deren Rahmen mit Luftfahrzeugen mit motorischem Antrieb Aussenlandungen oberhalb von 1100 m über Meer und ausserhalb von Gebirgslandeplätzen durchgeführt werden, bewilligt das BAZL nur, wenn sie ein bedeutendes Jubiläum im Gebirgsflug zum Anlass haben.[^106]
+<sup>1bis</sup> Veranstaltungen, in deren Rahmen mit Luftfahrzeugen mit motorischem Antrieb Aussenlandungen oberhalb von 1100 m über Meer und ausserhalb von Gebirgslandeplätzen durchgeführt werden, bewilligt das BAZL nur, wenn sie ein bedeutendes Jubiläum im Gebirgsflug zum Anlass haben.[^120]
 
-<sup>1ter</sup> Veranstaltungen, in deren Rahmen mit Luftfahrzeugen mit motorischem Antrieb Aussenlandungen auf öffentlichen Gewässern durchgeführt werden, bewilligt das BAZL nur, wenn die zuständige kantonale Behörde die Einhaltung der gewässerschutz-, fischerei-, umwelt- und naturschutzrechtlichen Vorgaben geprüft und bejaht hat und keine Einwände aufgrund weiterer öffentlicher Interessen erhebt.[^107]
+<sup>1ter</sup> Veranstaltungen, in deren Rahmen mit Luftfahrzeugen mit motorischem Antrieb Aussenlandungen auf öffentlichen Gewässern durchgeführt werden, bewilligt das BAZL nur, wenn die zuständige kantonale Behörde die Einhaltung der gewässerschutz-, fischerei-, umwelt- und naturschutzrechtlichen Vorgaben geprüft und bejaht hat und keine Einwände aufgrund weiterer öffentlicher Interessen erhebt.[^121]
 
 <sup>2</sup> Es setzt die aus Sicherheits- und Lärmgründen nötigen Bedingungen und Auflagen fest.
 
 ###### Art. 90 Leitung
 
-<sup>1</sup> Dem verantwortlichen Leiter der Veranstaltung obliegt, neben der Leitung des Flugbetriebes, insbesondere,
+<sup>1</sup>
+
+Dem verantwortlichen Leiter der Veranstaltung obliegt, neben der Leitung des Flugbetriebes, insbesondere:
 
 - a. die Ausweise des teilnehmenden Flugpersonals und die Zeugnisse der verwendeten Luftfahrzeuge zu prüfen;
 - b. das für die Regelung des Flugdienstes verantwortliche Personal über die Flugdienstordnung und die getroffenen Sicherheitsmassnahmen zu unterrichten;
@@ -568,9 +624,9 @@ Das BAZL prüft die Unterlagen und begutachtet insbesondere das für die Benütz
 
 Das BAZL kann die Veranstaltung durch einen Sachverständigen überwachen lassen. Dessen Aufgaben werden von Fall zu Fall festgelegt.
 
-## 59 ...
+## 59 …
 
-###### Art. 92−98[^108]
+###### Art. 92−98[^122]
 
 ## 510 Rückzug von Bewilligungen
 
@@ -578,7 +634,7 @@ Das BAZL kann die Veranstaltung durch einen Sachverständigen überwachen lassen
 
 Bewilligungen können zurückgezogen oder eingeschränkt werden, wenn die bei der Erteilung massgebenden Voraussetzungen nicht mehr bestehen.
 
-# 6[^109] Gewerbsmässige Luftfahrt
+# 6[^123] Gewerbsmässige Luftfahrt
 
 ## 61 Betriebsbewilligung
 
@@ -595,7 +651,7 @@ Flüge gelten als gewerbsmässig, wenn:
 
 <sup>3</sup> Bei nicht gewerbsmässigen Flügen, für die ein Entgelt entrichtet wird, sind die Passagiere vor dem Abflug auf den privaten Charakter des Fluges und auf die damit verbundenen Folgen hinsichtlich des Versicherungsschutzes hinzuweisen.
 
-###### Art. 101[^110]
+###### Art. 101[^124]
 
 ###### Art. 102 Entzug der Betriebsbewilligung
 
@@ -614,22 +670,22 @@ Das BAZL kann die Betriebsbewilligung entziehen, wenn:
 Einem Unternehmen mit Sitz in der Schweiz wird eine Betriebsbewilligung für die gewerbsmässige Beförderung von Personen oder Gütern (Art. 27 LFG) erteilt, wenn:
 
 - a. das Unternehmen in der Schweiz im Handelsregister eingetragen ist mit dem Zweck, gewerbsmässigen Luftverkehr zu betreiben;
-- b. das Unternehmen sich unter tatsächlicher Kontrolle und mehrheitlich im Eigentum von Schweizer Bürgern befindet; vorbehalten bleibt der Fall, in dem Ausländer oder ausländische Gesellschaften auf Grund zwischenstaatlicher Vereinbarungen[^111] Schweizer Bürgern oder schweizerischen Gesellschaften gleichgestellt sind;
-- c. im Fall einer Aktiengesellschaft zudem mehr als die Hälfte des Aktienkapitals aus Namenaktien besteht und sich dieses mehrheitlich im Eigentum von Schweizer Bürgern oder schweizerisch beherrschten Handelsgesellschaften oder Genossenschaften befindet; vorbehalten bleibt der Fall, in dem Ausländer oder ausländische Gesellschaften aufgrund zwischenstaatlicher Vereinbarungen[^112] Schweizer Bürgern oder schweizerischen Gesellschaften gleichgestellt sind;
+- b. das Unternehmen sich unter tatsächlicher Kontrolle und mehrheitlich im Eigentum von Schweizer Bürgern befindet; vorbehalten bleibt der Fall, in dem Ausländer oder ausländische Gesellschaften auf Grund zwischenstaatlicher Vereinbarungen[^125] Schweizer Bürgern oder schweizerischen Gesellschaften gleichgestellt sind;
+- c. im Fall einer Aktiengesellschaft zudem mehr als die Hälfte des Aktienkapitals aus Namenaktien besteht und sich dieses mehrheitlich im Eigentum von Schweizer Bürgern oder schweizerisch beherrschten Handelsgesellschaften oder Genossenschaften befindet; vorbehalten bleibt der Fall, in dem Ausländer oder ausländische Gesellschaften aufgrund zwischenstaatlicher Vereinbarungen[^126] Schweizer Bürgern oder schweizerischen Gesellschaften gleichgestellt sind;
 - d. ein Luftverkehrsbetreiberzeugnis vorliegt, das insbesondere die Flugbetriebs- und Unterhaltsorganisation regelt;
-- e. die Luftfahrzeuge, die das Unternehmen betreibt, die Mindestanforderungen für die vorgesehenen Dienste erfüllen und im schweizerischen Luftfahrzeugregister eingetragen sind; im Einvernehmen mit der Oberzolldirektion können die Luftfahrzeuge im Luftfahrzeugregister eines Staates eingetragen sein, mit dem diese Möglichkeit in einer zwischenstaatlichen Vereinbarung[^113] vorgesehen wurde;
+- e. die Luftfahrzeuge, die das Unternehmen betreibt, die Mindestanforderungen für die vorgesehenen Dienste erfüllen und im schweizerischen Luftfahrzeugregister eingetragen sind; im Einvernehmen mit der Oberzolldirektion können die Luftfahrzeuge im Luftfahrzeugregister eines Staates eingetragen sein, mit dem diese Möglichkeit in einer zwischenstaatlichen Vereinbarung[^127] vorgesehen wurde;
 - f. das Unternehmen Halter von mindestens einem Luftfahrzeug ist, das es als Eigentümer oder auf Grund eines Leasingvertrages betreibt, der dem Unternehmen die freie Benützung des Luftfahrzeugs während mindestens sechs Monaten garantiert;
 - g. dem Unternehmen eigene Flugbesatzungen mit den erforderlichen Ausweisen zur Verfügung stehen;
-- h.[^114] ...;
+- h.[^128] …;
 - i. das Unternehmen glaubhaft machen kann, dass es seinen Verpflichtungen während eines Zeitraums von 24 Monaten nach Aufnahme der Tätigkeit jederzeit nachkommen kann und dass es für die fixen und variablen Kosten gemäss seinem Wirtschaftsplan während drei Monaten nach Aufnahme der Tätigkeit ohne Berücksichtigung von Betriebseinnahmen aufkommen kann; die Festlegung der Verpflichtungen und die Ermittlung der Kosten haben von realistischen Annahmen auszugehen.
 
-<sup>2</sup> Ein Unternehmen, das über eine Betriebsbewilligung verfügt, oder eine Beteiligungsgesellschaft, die direkt oder indirekt eine Mehrheitsbeteiligung an einem Unternehmen hält, hat zur Sicherung einer schweizerischen Mehrheit an seinem Gesellschaftskapital ein Kaufrecht an börsenkotierten Kapitalanteilen, die von Ausländern erworben worden sind. Das Kaufrecht darf bis zehn Tage nach Anmeldung des Erwerbs beim Unternehmer ausgeübt werden, wenn der im Aktienregister eingetragene ausländische Anteil am Gesellschaftskapital 40 Prozent des gesamten Gesellschaftskapitals erreicht hat oder wenn der im Aktienregister eingetragene ausländische Anteil am Gesellschaftskapital den eingetragenen schweizerischen Anteil überstiegen hat. Der Übernahmepreis entspricht dem Börsenkurs im Zeitpunkt der Kaufrechtsausübung. Das Unternehmen veröffentlicht regelmässig den ausländischen Anteil am Gesellschaftskapital. Vorbehalten bleibt der Fall, in dem Ausländer oder ausländische Gesellschaften auf Grund zwischenstaatlicher Vereinbarungen[^115] Schweizer Bürgern oder schweizerischen Gesellschaften gleichgestellt sind.
+<sup>2</sup> Ein Unternehmen, das über eine Betriebsbewilligung verfügt, oder eine Beteiligungsgesellschaft, die direkt oder indirekt eine Mehrheitsbeteiligung an einem Unternehmen hält, hat zur Sicherung einer schweizerischen Mehrheit an seinem Gesellschaftskapital ein Kaufrecht an börsenkotierten Kapitalanteilen, die von Ausländern erworben worden sind. Das Kaufrecht darf bis zehn Tage nach Anmeldung des Erwerbs beim Unternehmer ausgeübt werden, wenn der im Aktienregister eingetragene ausländische Anteil am Gesellschaftskapital 40 Prozent des gesamten Gesellschaftskapitals erreicht hat oder wenn der im Aktienregister eingetragene ausländische Anteil am Gesellschaftskapital den eingetragenen schweizerischen Anteil überstiegen hat. Der Übernahmepreis entspricht dem Börsenkurs im Zeitpunkt der Kaufrechtsausübung. Das Unternehmen veröffentlicht regelmässig den ausländischen Anteil am Gesellschaftskapital. Vorbehalten bleibt der Fall, in dem Ausländer oder ausländische Gesellschaften auf Grund zwischenstaatlicher Vereinbarungen[^129] Schweizer Bürgern oder schweizerischen Gesellschaften gleichgestellt sind.
 
-<sup>3</sup> In begründeten Fällen kann das BAZL, im Einvernehmen mit der Oberzolldirektion, auf bestimmte Zeit die Verwendung einzelner Luftfahrzeuge bewilligen, die im Luftfahrzeugregister eines Staates eingetragen sind, mit dem diese Möglichkeit nicht in einer zwischenstaatlichen Vereinbarung[^116] vorgesehen wurde.
+<sup>3</sup> In begründeten Fällen kann das BAZL, im Einvernehmen mit der Oberzolldirektion, auf bestimmte Zeit die Verwendung einzelner Luftfahrzeuge bewilligen, die im Luftfahrzeugregister eines Staates eingetragen sind, mit dem diese Möglichkeit nicht in einer zwischenstaatlichen Vereinbarung[^130] vorgesehen wurde.
 
-<sup>4</sup> Das BAZL kann in begründeten Fällen Ausnahmen von den Voraussetzungen nach Absatz 1 Buchstaben a, b und c gewähren. Es kann die Übertragung einzelner Betriebsaufgaben an andere in- oder ausländische Unternehmen bewilligen.[^117]
+<sup>4</sup> Das BAZL kann in begründeten Fällen Ausnahmen von den Voraussetzungen nach Absatz 1 Buchstaben a, b und c gewähren. Es kann die Übertragung einzelner Betriebsaufgaben an andere in- oder ausländische Unternehmen bewilligen.[^131]
 
-###### Art. 103a[^118] Sicherheitsmanagementsystem
+###### Art. 103a[^132] Sicherheitsmanagementsystem
 
 <sup>1</sup>
 
@@ -640,10 +696,10 @@ Folgende Unternehmen mit Sitz in der Schweiz müssen ein Sicherheitsmanagementsy
 
 <sup>2</sup>
 
-Für das Sicherheitsmanagementsystem sind unmittelbar anwendbar die folgenden Normen der Internationalen Zivilluftfahrt-Organisation (ICAO) in Anhang 19 zum Chicago-Übereinkommen[^119]:[^120]
+Für das Sicherheitsmanagementsystem sind unmittelbar anwendbar die folgenden Normen der Internationalen Zivilluftfahrt-Organisation (ICAO) in Anhang 19 zum Chicago-Übereinkommen[^133]:[^134]
 
-- a.[^121] Teil I Ziffern 3.3 und 8.7.3;
-- b.[^122] Teil III Sektion II Ziffern 1.3 und 6.1.2.
+- a.[^135] Teil I Ziffern 3.3 und 8.7.3;
+- b.[^136] Teil III Sektion II Ziffern 1.3 und 6.1.2.
 
 <sup>3</sup> Vorbehalten bleiben die nach Artikel 38 des Chicago-Übereinkommens von der Schweiz gemeldeten Abweichungen.
 
@@ -651,7 +707,7 @@ Für das Sicherheitsmanagementsystem sind unmittelbar anwendbar die folgenden No
 
 <sup>5</sup> Das BAZL kann zur Umsetzung der Normen und Empfehlungen der ICAO zusätzliche Weisungen erlassen.
 
-<sup>6</sup> Anhang 6 des Chicago-Übereinkommens wird in der Amtlichen Sammlung nicht veröffentlicht. Er kann beim BAZL in französischer und englischer Sprache eingesehen werden[^123].
+<sup>6</sup> Anhang 6 des Chicago-Übereinkommens wird in der Amtlichen Sammlung nicht veröffentlicht. Er kann beim BAZL in französischer und englischer Sprache eingesehen werden[^137].
 
 ###### Art. 104 Ballone, Segelflugzeuge und Luftfahrzeuge besonderer Kategorien
 
@@ -659,7 +715,7 @@ Für das Sicherheitsmanagementsystem sind unmittelbar anwendbar die folgenden No
 
 <sup>2</sup> Für Unternehmen, die Segelflugzeuge und Luftfahrzeuge besonderer Kategorien betreiben, ist keine Betriebsbewilligung erforderlich.
 
-###### Art. 105[^124] Einzelbewilligung
+###### Art. 105[^138] Einzelbewilligung
 
 Für eine kurze Zeit oder eine geringe Anzahl von Flügen kann eine Betriebsbewilligung als Einzelbewilligung erteilt werden, wenn der Betreiber einen vergleichbaren und der Operation angemessenen Sicherheitsstandard nachweisen kann.
 
@@ -672,9 +728,9 @@ Eine Betriebsbewilligung wird einem Gesuchsteller nur erteilt, wenn er:
 - a.
   über die folgenden Sicherstellungen verfügt:
   - 1. für Haftpflichtansprüche im Falle von Tod oder Körperverletzung: über eine minimale Sicherstellung von 250 000 Sonderziehungsrechten gemäss der Definition des Internationalen Währungsfonds je Reisenden,
-  - 2.[^125] für Haftpflichtansprüche im Falle von Beschädigung von Reisegepäck: über eine minimale Sicherstellung von 1131 Sonderziehungsrechten je Reisenden,
-  - 3.[^126] für Haftpflichtansprüche im Falle von Beschädigung von Gütern: über eine minimale Sicherstellung von 19 Sonderziehungsrechten je Kilogramm;und
-- b. nachweist, dass er gegen die Folgen seiner Haftpflicht bis zu den Beträgen nach Buchstabe a versichert ist.[^127]
+  - 2.[^139] für Haftpflichtansprüche im Falle von Beschädigung von Reisegepäck: über eine minimale Sicherstellung von 1131 Sonderziehungsrechten je Reisenden,
+  - 3.[^140] für Haftpflichtansprüche im Falle von Beschädigung von Gütern: über eine minimale Sicherstellung von 19 Sonderziehungsrechten je Kilogramm;und
+- b. nachweist, dass er gegen die Folgen seiner Haftpflicht bis zu den Beträgen nach Buchstabe a versichert ist.[^141]
 
 <sup>2</sup> In den Versicherungsvertrag ist folgende Bestimmung aufzunehmen: Endigt der Vertrag vor dem im Nachweis über die Sicherstellung angegebenen Zeitpunkt, so verpflichtet sich die Versicherungsunternehmung, gleichwohl Ersatzansprüche bis zum Entzug der Bewilligung nach den Bestimmungen des Vertrages zu decken, längstens aber während 15 Tagen, nachdem das BAZL vom Ende des Vertrags benachrichtigt worden ist. Als Zeitpunkt des Entzugs gilt der Tag, an dem die Entzugsverfügung rechtskräftig wird.
 
@@ -682,7 +738,7 @@ Eine Betriebsbewilligung wird einem Gesuchsteller nur erteilt, wenn er:
 
 <sup>1</sup> Unternehmen mit einer Betriebsbewilligung haben dem BAZL auf Verlangen jederzeit Einblick in ihre Betriebsführung und Geschäftsunterlagen zu gewähren und die für die Erstellung der Luftverkehrsstatistik erforderlichen Angaben zu liefern.
 
-<sup>2</sup> ...[^128]
+<sup>2</sup> …[^142]
 
 <sup>3</sup> Beabsichtigen Unternehmen, Kontinente oder Gebiete, die sie bisher nicht angeflogen haben, zu bedienen, so melden sie dem BAZL im Voraus ihre Pläne. Zudem melden sie ihm im Voraus alle beabsichtigten Zusammenschlüsse oder Übernahmen sowie innert 14 Tagen jede Änderung des Eigentums an Einzelbeteiligungen, die zehn Prozent oder mehr des gesamten Beteiligungskapitals des Unternehmens oder seiner Mutter- oder Dachgesellschaft ausmachen.
 
@@ -699,7 +755,7 @@ Einem Unternehmen mit Sitz im Ausland wird eine Betriebsbewilligung für die gew
 - c. durch die Erteilung der Betriebsbewilligung keine wesentlichen schweizerischen Interessen beeinträchtigt werden;
 - d. schweizerischen Unternehmen von seinem Heimatstaat die Beförderung von Personen oder Gütern in gleichwertiger Weise erlaubt wird;
 - e. die Haftpflichtansprüche von Dritten auf der Erde (Art. 125) sichergestellt sind; und
-- f.[^129] es nachweist, dass seine Sicherstellung der Haftpflichtansprüche mindestens den in Artikel 106 Absatz 1 Buchstaben a–c geforderten Beträgen entspricht.
+- f.[^143] es nachweist, dass seine Sicherstellung der Haftpflichtansprüche mindestens den in Artikel 106 Absatz 1 Buchstaben a–c geforderten Beträgen entspricht.
 
 <sup>2</sup> Besteht kein offensichtlicher Grund zur Annahme, dass die Voraussetzungen von Absatz 1 Buchstaben a und b nicht erfüllt sind, so kann auf eine Prüfung der technischen und betrieblichen Grundlagen des Unternehmens verzichtet werden. Eine entsprechende Überprüfung kann aber jederzeit angeordnet werden.
 
@@ -710,7 +766,7 @@ Einem Unternehmen mit Sitz im Ausland wird eine Betriebsbewilligung für die gew
 Der Inhaber der Betriebsbewilligung ist verpflichtet, dem BAZL ohne Verzug zu melden:
 
 - a. alle Flugprogramme und -pläne für Flüge von und nach der Schweiz;
-- b.[^130] alle Ereignisse im Sinne von Artikel 77*a*, die sich im Zusammenhang mit Flügen von und nach der Schweiz ereignen; und
+- b.[^144] alle Ereignisse im Sinne von Artikel 77*a*, die sich im Zusammenhang mit Flügen von und nach der Schweiz ereignen; und
 - c. die für die Erstellung der Luftverkehrsstatistik erforderlichen Angaben.
 
 ## 62 Streckenkonzession
@@ -738,11 +794,11 @@ Als Linienverkehr gelten Flüge zur gewerbsmässigen Beförderung von Personen o
 
 <sup>2</sup> Es kann die Konzession ferner entziehen, wenn die für die Erteilung erforderlichen Voraussetzungen nicht mehr erfüllt sind.
 
-###### Art. 113[^131]
+###### Art. 113[^145]
 
 ### 621 Unternehmen mit Sitz in der Schweiz
 
-###### Art. 114[^132] Gesuch
+###### Art. 114[^146] Gesuch
 
 <sup>1</sup>
 
@@ -788,7 +844,7 @@ Liegen mehrere Gesuche für die gleiche Luftverkehrslinie vor und ist die Erteil
 
 <sup>2</sup> Sie kann auf Gesuch hin erneuert werden.
 
-<sup>3</sup> Die Entscheidung über eine Erneuerung wird spätestens 6 Monate vor Ablauf der Konzession gefällt. Im Übrigen findet Artikel 115 Anwendung.[^133]
+<sup>3</sup> Die Entscheidung über eine Erneuerung wird spätestens 6 Monate vor Ablauf der Konzession gefällt. Im Übrigen findet Artikel 115 Anwendung.[^147]
 
 ###### Art. 117 Änderung und Übertragung von Rechten und Pflichten <br>aus Konzessionen
 
@@ -804,7 +860,7 @@ Es kann insbesondere einem konzessionierten Unternehmen erlauben, bestimmte Flü
 
 <sup>3</sup> Das BAZL kann die Übertragung einzelner Betriebsaufgaben an andere in- oder ausländische Unternehmen bewilligen.
 
-###### Art. 118[^134] Übertragung ungenutzter Streckenkonzessionen an Mitbewerber
+###### Art. 118[^148] Übertragung ungenutzter Streckenkonzessionen an Mitbewerber
 
 <sup>1</sup> Übt ein Unternehmen die in der Streckenkonzession gewährten Verkehrsrechte nicht aus, so kann jedes andere Unternehmen beim BAZL ein Gesuch um Übertragung der Konzession einreichen.
 
@@ -814,7 +870,7 @@ Es kann insbesondere einem konzessionierten Unternehmen erlauben, bestimmte Flü
 
 <sup>4</sup> Die Artikel 114 und 115 sind anwendbar.
 
-###### Art. 118a[^135] Heimfall unbenutzter Streckenkonzessionen
+###### Art. 118a[^149] Heimfall unbenutzter Streckenkonzessionen
 
 Bedient ein konzessioniertes Unternehmen eine Luftverkehrslinie während 12 Monaten nicht, so fällt die Streckenkonzession dahin.
 
@@ -840,9 +896,9 @@ Unternehmen mit Sitz im Ausland, die Luftverkehrslinien betreiben wollen, unterb
 
 ###### Art. 121–122
 
-...
+…
 
-# 6a[^136] Sicherheitsmassnahmen
+# 6a[^150] Sicherheitsmassnahmen
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
@@ -859,7 +915,7 @@ Als Sicherheitsmassnahmen kommen insbesondere in Betracht:
 - a. die auf Aspekte der Sicherheit ausgerichtete Kontrolle der Fluggäste, des nicht aufgegebenen Handgepäcks, des aufgegebenen Gepäcks, der Fracht, der Post und der Luftfahrzeuge;
 - b. andere Massnahmen, die sicherstellen sollen, dass keine verbotenen Gegenstände, welche zu widerrechtlichen Handlungen gegen die Sicherheit der zivilen Luftfahrt verwendet werden können, an Bord von Luftfahrzeugen gelangen.
 
-<sup>4</sup> Das UVEK ordnet die Sicherheitsmassnahmen an. Zuvor hört es die zuständige Kantonspolizei, den betroffenen Flugplatzhalter und die betroffenen Luftverkehrsunternehmen an.[^137]
+<sup>4</sup> Das UVEK ordnet die Sicherheitsmassnahmen an. Zuvor hört es die zuständige Kantonspolizei, den betroffenen Flugplatzhalter und die betroffenen Luftverkehrsunternehmen an.[^151]
 
 ###### Art. 122b Sicherheitsmassnahmen der Luftverkehrsunternehmen
 
@@ -874,16 +930,16 @@ Als Sicherheitsmassnahmen kommen insbesondere in Betracht:
 Die Sicherheitsmassnahmen richten sich nach:
 
 - a. den Bestimmungen unter der Gliederungseinheit 6*a*;
-- b. den unmittelbar anwendbaren Normen der ICAO im Anhang 17 zum Chicago-Übereinkommen<sup>[^138]</sup>; vorbehalten sind die nach Artikel 38 dieses Übereinkommens gemeldeten Abweichungen;
-- c. den für die Schweiz verbindlichen Bestimmungen des Rechts der Europäischen Union.[^139]
+- b. den unmittelbar anwendbaren Normen der ICAO im Anhang 17 zum Chicago-Übereinkommen<sup>[^152]</sup>; vorbehalten sind die nach Artikel 38 dieses Übereinkommens gemeldeten Abweichungen;
+- c. den für die Schweiz verbindlichen Bestimmungen des Rechts der Europäischen Union.[^153]
 
-<sup>2</sup> Zudem sind die Empfehlungen der ICAO im Anhang 17 zum Chicago- Übereinkommen vom 7. Dezember 1944 unmittelbar anwendbar.[^140]
+<sup>2</sup> Zudem sind die Empfehlungen der ICAO im Anhang 17 zum Chicago- Übereinkommen vom 7. Dezember 1944 unmittelbar anwendbar.[^154]
 
-<sup>2bis</sup> Die Sicherheitsbeauftragten treffen die notwendigen Massnahmen, wenn die Sicherheit der Passagiere, der Besatzung oder des Flugzeugs bedroht ist. Sie dürfen polizeilichen Zwang und polizeiliche Massnahmen nach dem Zwangsanwendungsgesetz vom 20. März 2008[^141] und seinen Ausführungsbestimmungen anwenden.[^142]
+<sup>2bis</sup> Die Sicherheitsbeauftragten treffen die notwendigen Massnahmen, wenn die Sicherheit der Passagiere, der Besatzung oder des Flugzeugs bedroht ist. Sie dürfen polizeilichen Zwang und polizeiliche Massnahmen nach dem Zwangsanwendungsgesetz vom 20. März 2008[^155] und seinen Ausführungsbestimmungen anwenden.[^156]
 
-<sup>3</sup> Das BAZL erlässt die notwendigen Vorschriften, insbesondere das Nationale Sicherheitsprogramm Luftfahrt[^143].
+<sup>3</sup> Das BAZL erlässt die notwendigen Vorschriften, insbesondere das Nationale Sicherheitsprogramm Luftfahrt[^157].
 
-###### Art. 122d[^144] Vollzug
+###### Art. 122d[^158] Vollzug
 
 <sup>1</sup>
 
@@ -905,23 +961,23 @@ Das UVEK erlässt Vorschriften über:
 
 <sup>2</sup> Die Sicherheitsbeauftragten können auch zu Arbeiten am Boden auf ausländischen Flugplätzen eingesetzt werden.
 
-<sup>3</sup> und <sup>4</sup> ...[^145]
+<sup>3</sup> und <sup>4</sup> …[^159]
 
 ###### Art. 122f Aufgaben und Kompetenzen
 
 <sup>1</sup>
 
-Die Sicherheitsbeauftragten haben, soweit das zwingend anwendbare ausländische Recht es nicht ausschliesst, insbesondere folgende Aufgaben und Kompetenzen:[^146]
+Die Sicherheitsbeauftragten haben, soweit das zwingend anwendbare ausländische Recht es nicht ausschliesst, insbesondere folgende Aufgaben und Kompetenzen:[^160]
 
 - a. An Bord überwachen sie das Verhalten der Fluggäste und verhindern widerrechtliche Handlungen, welche die Sicherheit an Bord des Flugzeugs gefährden.
-- b.[^147]
+- b.[^161]
   Auf ausländischen Flugplätzen können sie:
   - 1. zur Verhinderung der Einschleusung verbotener Gegenstände, die zur Gefährdung der Zivilluftfahrt eingesetzt werden können, Fluggäste und Handgepäck durchsuchen und das kontrollierte Gepäck und die Gepäckidentifikation überwachen,
   - 2. zuhanden der zuständigen ausländischen Stellen mögliche Gefährder bezeichnen,
   - 3. die ausländischen Stellen bei deren Aufgaben unterstützen.
-- c.[^148] ...
+- c.[^162] …
 
-<sup>2</sup> Fedpol[^149] erstellt in Zusammenarbeit mit dem BAZL Richtlinien über die Aufgaben der Sicherheitsbeauftragten.
+<sup>2</sup> Fedpol[^163] erstellt in Zusammenarbeit mit dem BAZL Richtlinien über die Aufgaben der Sicherheitsbeauftragten.
 
 ###### Art. 122g Ausbildung
 
@@ -966,7 +1022,7 @@ Fedpol:
 
 Fedpol ist zuständig für die Risiko- und Bedrohungsanalyse im Zusammenhang mit dem Einsatz von Sicherheitsbeauftragten.
 
-###### Art. 122k<sup>bis</sup>[^150] Daten der möglichen Gefährder
+###### Art. 122k<sup>bis</sup>[^164] Daten der möglichen Gefährder
 
 <sup>1</sup>
 
@@ -992,7 +1048,7 @@ Betreffend die Identität und die öffentlich zugänglichen Kontaktdaten von mö
 - h. öffentlich zugängliche Kontaktangaben wie Postadresse, E-Mail-Adresse, Telefonnummern;
 - i. Angaben zu Reisedokumenten wie Nummer, Ausstellungsstaat, Visa.
 
-###### Art. 122k<sup>ter</sup>[^151] Daten der Sicherheitsbeauftragten
+###### Art. 122k<sup>ter</sup>[^165] Daten der Sicherheitsbeauftragten
 
 Fedpol bearbeitet im Informationssystem die folgenden Daten der einsetzbaren Sicherheitsbeauftragten:
 
@@ -1035,7 +1091,7 @@ Ihnen können dabei namentlich folgende Aufgaben übertragen werden:
 
 <sup>3</sup> Das BAZL legt die Pflichten der Luftverkehrsunternehmen im Bereich der Sicherheitsbeauftragten in der Betriebsbewilligung fest.
 
-###### Art. 122n[^152] Vergütungen
+###### Art. 122n[^166] Vergütungen
 
 Das BAZL vergütet im Zusammenhang mit dem Einsatz der Sicherheitsbeauftragten:
 
@@ -1051,13 +1107,13 @@ Das BAZL vergütet im Zusammenhang mit dem Einsatz der Sicherheitsbeauftragten:
 
 ###### Art. 122o Verantwortlichkeit des Bundes
 
-Die Verantwortlichkeit des Bundes für Schäden, die ein Sicherheitsbeauftragter in Ausübung seiner Tätigkeit Drittpersonen widerrechtlich zufügt, beurteilt sich nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^153].
+Die Verantwortlichkeit des Bundes für Schäden, die ein Sicherheitsbeauftragter in Ausübung seiner Tätigkeit Drittpersonen widerrechtlich zufügt, beurteilt sich nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^167].
 
-# 6b[^154] Erleichterungen in der Luftfahrt
+# 6b[^168] Erleichterungen in der Luftfahrt
 
-###### Art. 122p[^155]
+###### Art. 122p[^169]
 
-Für die Durchführung von Massnahmen für Erleichterungen in der Luftfahrt (Facilitation) sind die Normen und Empfehlungen der ICAO im Anhang 9 zum ChicagoÜbereinkommen[^156] unmittelbar anwendbar. Vorbehalten sind die nach Artikel 38 dieses Übereinkommens gemeldeten Abweichungen.
+Für die Durchführung von Massnahmen für Erleichterungen in der Luftfahrt (Facilitation) sind die Normen und Empfehlungen der ICAO im Anhang 9 zum ChicagoÜbereinkommen[^170] unmittelbar anwendbar. Vorbehalten sind die nach Artikel 38 dieses Übereinkommens gemeldeten Abweichungen.
 
 # 7 Haftpflicht
 
@@ -1067,7 +1123,7 @@ Für die Durchführung von Massnahmen für Erleichterungen in der Luftfahrt (Fac
 
 ###### Art. 123
 
-<sup>1</sup> Die Haftpflichtansprüche Dritter auf der Erde sind unter Vorbehalt von Absatz 2 durch Abschluss einer Haftpflichtversicherung bei einem Versicherungsunternehmen sicherzustellen.[^157]
+<sup>1</sup> Die Haftpflichtansprüche Dritter auf der Erde sind unter Vorbehalt von Absatz 2 durch Abschluss einer Haftpflichtversicherung bei einem Versicherungsunternehmen sicherzustellen.[^171]
 
 <sup>2</sup> Wird eine Sicherstellung der Haftpflichtansprüche durch Hinterlegung oder Solidarbürgschaft angeboten, so regelt das BAZL die Sicherstellung im Rahmen der nachfolgenden Bestimmungen von Fall zu Fall.
 
@@ -1077,7 +1133,7 @@ Für die Durchführung von Massnahmen für Erleichterungen in der Luftfahrt (Fac
 
 <sup>1</sup> Als Nachweis der Sicherstellung der Haftpflichtansprüche hat der Halter des Luftfahrzeuges den Versicherungsnachweis, den Hinterlegungsschein oder die Bürgschaftserklärung vorzulegen.
 
-<sup>2</sup> Das BAZL kann vom Halter des Luftfahrzeuges, Versicherer, Aufbewahrer oder Bürgen nähere Auskunft über die Sicherstellung verlangen. Es kann die Erteilung des Lufttüchtigkeitszeugnisses bis zum Eingang dieser Auskunft aussetzen.[^158]
+<sup>2</sup> Das BAZL kann vom Halter des Luftfahrzeuges, Versicherer, Aufbewahrer oder Bürgen nähere Auskunft über die Sicherstellung verlangen. Es kann die Erteilung des Lufttüchtigkeitszeugnisses bis zum Eingang dieser Auskunft aussetzen.[^172]
 
 ### 713 Höhe der Sicherstellung
 
@@ -1096,11 +1152,11 @@ Für die Durchführung von Massnahmen für Erleichterungen in der Luftfahrt (Fac
 | g. Luftfahrzeuge mit einem Abfluggewicht von 25 000 kg oder höher, aber unter 50 000 kg | 150 |
 | h. Luftfahrzeuge mit einem Abfluggewicht von 50 000 kg oder höher, aber unter 200 000 kg | 300 |
 | i. Luftfahrzeuge mit einem Abfluggewicht von 200 000 kg oder höher, aber unter 500 000 kg | 500 |
-| j. Luftfahrzeuge mit einem Abfluggewicht von 500 000 kg oder höher | 700.[^159] |
+| j. Luftfahrzeuge mit einem Abfluggewicht von 500 000 kg oder höher | 700.[^173] |
 
-<sup>2</sup> Absatz 1 gilt nicht für Fesselballone, Hängegleiter, Hängegleiter mit elektrischem Antrieb, Fallschirme, Drachen und Drachenfallschirme. Für diese Luftfahrzeuge setzt das UVEK die Versicherungssumme fest.[^160]
+<sup>2</sup> Absatz 1 gilt nicht für Fesselballone, Hängegleiter, Hängegleiter mit elektrischem Antrieb, Fallschirme, Drachen und Drachenfallschirme. Für diese Luftfahrzeuge setzt das UVEK die Versicherungssumme fest.[^174]
 
-<sup>3</sup> Für Flüge, die namentlich wegen der Art der beförderten Güter eine besondere Gefährdung darstellen, kann das BAZL die Erteilung der Betriebsbewilligung vom Nachweis einer zusätzlichen Sicherstellung der Haftpflichtansprüche von Dritten auf der Erde abhängig machen.[^161]
+<sup>3</sup> Für Flüge, die namentlich wegen der Art der beförderten Güter eine besondere Gefährdung darstellen, kann das BAZL die Erteilung der Betriebsbewilligung vom Nachweis einer zusätzlichen Sicherstellung der Haftpflichtansprüche von Dritten auf der Erde abhängig machen.[^175]
 
 ### 714 Inhalt des Versicherungsvertrages
 
@@ -1115,7 +1171,7 @@ Für die Durchführung von Massnahmen für Erleichterungen in der Luftfahrt (Fac
 
 <sup>2</sup> Bei einem Rücktritt erlischt die Sicherstellung in dem in Artikel 128 Buchstabe b angegebenen Zeitpunkt.
 
-<sup>3</sup> Wird dem BAZL vor diesem Zeitpunkt keine neue Sicherstellung nachgewiesen, so ist das Lufttüchtigkeitszeugnis zu entziehen.[^162]
+<sup>3</sup> Wird dem BAZL vor diesem Zeitpunkt keine neue Sicherstellung nachgewiesen, so ist das Lufttüchtigkeitszeugnis zu entziehen.[^176]
 
 <sup>4</sup> Weist der neue Halter innert 14 Tagen seit dem Wechsel des Halters eine neue Sicherstellung nach, so tritt der bisherige Versicherungsvertrag ausser Kraft.
 
@@ -1132,14 +1188,14 @@ Für die Durchführung von Massnahmen für Erleichterungen in der Luftfahrt (Fac
 In den Versicherungsvertrag sind folgende Bestimmungen aufzunehmen:
 
 - a. Läuft der Vertrag ab, während sich das Luftfahrzeug auf einem Flug befindet, so verlängert sich die Haftung des Versicherers zugunsten des geschädigten Dritten bis zur nächsten Landung, bei der eine amtliche Nachprüfung der Bordpapiere möglich ist, höchstens aber um 24 Stunden.
-- b.[^163] Endigt der Vertrag vor dem im Nachweis über die Sicherstellung angegebenen Zeitpunkt, so verpflichtet sich die Versicherungsunternehmung, gleichwohl Ersatzansprüche bis zum Entzug des Lufttüchtigkeitszeugnisses nach den Bestimmungen des Vertrages zu decken, längstens aber während 15 Tagen, nachdem das BAZL vom Ende des Vertrages benachrichtigt worden ist. Als Zeitpunkt des Entzugs gilt der Tag, an dem die Entzugsverfügung rechtskräftig wird.
+- b.[^177] Endigt der Vertrag vor dem im Nachweis über die Sicherstellung angegebenen Zeitpunkt, so verpflichtet sich die Versicherungsunternehmung, gleichwohl Ersatzansprüche bis zum Entzug des Lufttüchtigkeitszeugnisses nach den Bestimmungen des Vertrages zu decken, längstens aber während 15 Tagen, nachdem das BAZL vom Ende des Vertrages benachrichtigt worden ist. Als Zeitpunkt des Entzugs gilt der Tag, an dem die Entzugsverfügung rechtskräftig wird.
 - c. Überfliegt ein Luftfahrzeug die im Nachweis über die Sicherstellung genannten geografischen Grenzen ihres Geltungsbereiches, so ist die Versicherung zugunsten des geschädigten Dritten auf der Erde trotzdem wirksam, wenn der Flug ausserhalb dieser Grenzen durch höhere Gewalt, durch eine nach den Umständen gebotene Beistandsleistung oder durch fehlerhafte Lenkung, Führung oder Navigation verursacht wurde.
 
 ###### Art. 129 Verhältnis zum Nachweis der Sicherstellung
 
 Der Versicherungsvertrag muss bestimmen, dass zugunsten des geschädigten Dritten die Bedingungen massgebend sind, die sich aus dem Nachweis über die Sicherstellung ergeben, auch wenn sie mit dem Inhalt des abgeschlossenen Vertrages nicht übereinstimmen.
 
-###### Art. 130[^164]
+###### Art. 130[^178]
 
 ### 715 Versicherer und geschädigter Dritter
 
@@ -1159,21 +1215,21 @@ Die Bescheinigung über die Sicherstellung gibt Auskunft über
 - – die Geltungsdauer der geleisteten Sicherheit und
 - – den geographischen Geltungsbereich.
 
-## 71a[^165] Haftpflicht des Luftfahrzeughalters gegenüber Reisenden
+## 71a[^179] Haftpflicht des Luftfahrzeughalters gegenüber Reisenden
 
-###### Art. 132a Minimale Sicherstellung der Haftpflichtansprüche der Reisenden[^166]
+###### Art. 132a Minimale Sicherstellung der Haftpflichtansprüche der Reisenden[^180]
 
-<sup>1</sup> B Die minimale Sicherstellung für Haftpflichtansprüche der Reisenden beträgt 250 000 Sonderziehungsrechte je Reisenden. Bei nichtgewerbsmässigen Flügen, die mit Luftfahrzeugen mit einem Abfluggewicht bis zu 2700 kg durchgeführt werden, kann die minimale Sicherstellung unter diesem Betrag liegen, muss aber mindestens 113 100 Sonderziehungsrechte je Reisenden betragen.[^167]
+<sup>1</sup> B Die minimale Sicherstellung für Haftpflichtansprüche der Reisenden beträgt 250 000 Sonderziehungsrechte je Reisenden. Bei nichtgewerbsmässigen Flügen, die mit Luftfahrzeugen mit einem Abfluggewicht bis zu 2700 kg durchgeführt werden, kann die minimale Sicherstellung unter diesem Betrag liegen, muss aber mindestens 113 100 Sonderziehungsrechte je Reisenden betragen.[^181]
 
 <sup>2</sup> Bei nichtgewerbsmässigen Flügen ohne Reisende kann auf die Sicherstellung für Haftpflichtansprüche der Reisenden verzichtet werden.
 
 <sup>3</sup> Die Artikel 123, 124 Absatz 1, 126 Absätze 1 und 4, 128 Buchstaben a und c, 129, 131 und 132 sind auf die Haftpflicht gegenüber Reisenden sinngemäss anwendbar.
 
-<sup>4</sup> Dieser Artikel gilt nicht für die Hängegleiter (Art. 132*b*).[^168]
+<sup>4</sup> Dieser Artikel gilt nicht für die Hängegleiter (Art. 132*b*).[^182]
 
-###### Art. 132b[^169] Haftpflicht von Hängegleiterpiloten für Reisende
+###### Art. 132b[^183] Haftpflicht von Hängegleiterpiloten für Reisende
 
-<sup>1</sup> Der Halter oder die Halterin eines Biplace-Hängegleiters ohne Antrieb oder mit elektrischem Antrieb haftet im Falle eines Unfalls für Tod und Körperverletzung der Reisenden nach den Bestimmungen des Obligationenrechts[^170].
+<sup>1</sup> Der Halter oder die Halterin eines Biplace-Hängegleiters ohne Antrieb oder mit elektrischem Antrieb haftet im Falle eines Unfalls für Tod und Körperverletzung der Reisenden nach den Bestimmungen des Obligationenrechts[^184].
 
 <sup>2</sup> Die Artikel 123, 124 Absatz 1, 126 Absätze 1 und 4, 128 Buchstaben a und c, 129, 131 und 132 sind sinngemäss anwendbar.
 
@@ -1194,21 +1250,21 @@ Die Bescheinigung über die Sicherstellung gibt Auskunft über
 | a. bei öffentlichen Flugveranstaltungen ohne akrobatische Patrouillenflüge und ohne Tiefflugakrobatik | 2 000 000 |
 | b. bei öffentlichen Flugveranstaltungen ohne akrobatische Patrouillenflüge, aber mit Tiefflugakrobatik | 4 000 000 |
 | c. bei öffentlichen Flugveranstaltungen ohne Tiefflugakrobatik, aber mit akrobatischen Patrouillenflügen | 4 000 000 |
-| d. bei öffentlichen Flugveranstaltungen mit akrobatischen Patrouillenflügen und mit Tiefflugakrobatik | 10 000 000.[^171] |
+| d. bei öffentlichen Flugveranstaltungen mit akrobatischen Patrouillenflügen und mit Tiefflugakrobatik | 10 000 000.[^185] |
 
 <sup>3</sup> Bei öffentlichen Flugveranstaltungen mit erhöhten Gefahren kann das BAZL diese Garantiesummen hinaufsetzen.
 
 ### 722 Versicherung für Ansprüche gegen die Halter
 
-###### Art. 134[^172]
+###### Art. 134[^186]
 
 Die Versicherung nach Artikel 133 muss subsidiär die Haftpflichtansprüche gegen die Halter der an der Veranstaltung teilnehmenden Luftfahrzeuge decken, wenn die Sicherstellung nach Artikel 125 für die Deckung der Ansprüche nicht ausreicht.
 
 ## 73 Ausländische Luftfahrzeuge
 
-### 731 Sicherstellungs- und Nachweispflicht[^173]
+### 731 Sicherstellungs- und Nachweispflicht[^187]
 
-###### Art. 135[^174]
+###### Art. 135[^188]
 
 <sup>1</sup> Der Halter eines ausländischen Luftfahrzeuges muss, bevor er es im schweizerischen Luftraum verwendet, die Haftpflichtansprüche Dritter nach den Ansätzen des Artikels 125 sicherstellen. Er muss die Sicherstellung nachweisen können.
 
@@ -1220,9 +1276,9 @@ Die Versicherung nach Artikel 133 muss subsidiär die Haftpflichtansprüche gege
 
 <sup>5</sup> Es kann von den Beteiligten die erforderlichen Auskünfte verlangen.
 
-### 732 Entscheid[^175]
+### 732 Entscheid[^189]
 
-###### Art. 136[^176]
+###### Art. 136[^190]
 
 <sup>1</sup> Das BAZL entscheidet über das Vorliegen einer ausreichenden Sicherstellung. Im nichtgewerbsmässigen Luftverkehr prüft es die Sicherstellung nur stichprobenweise.
 
@@ -1232,9 +1288,9 @@ Die Versicherung nach Artikel 133 muss subsidiär die Haftpflichtansprüche gege
 
 ###### Art. 137
 
-<sup>1</sup> Für entgeltliche Beförderungen mit Luftfahrzeugen sowie für unentgeltliche Beförderungen, die von einem Luftverkehrsunternehmen mit Betriebsbewilligung ausgeführt werden, gelten die besonderen Haftungsbestimmungen der Verordnung vom 17. August 2005[^177] über den Lufttransport sowie die Voraussetzungen nach den Artikeln 106 und 108.[^178]
+<sup>1</sup> Für entgeltliche Beförderungen mit Luftfahrzeugen sowie für unentgeltliche Beförderungen, die von einem Luftverkehrsunternehmen mit Betriebsbewilligung ausgeführt werden, gelten die besonderen Haftungsbestimmungen der Verordnung vom 17. August 2005[^191] über den Lufttransport sowie die Voraussetzungen nach den Artikeln 106 und 108.[^192]
 
-<sup>2</sup> Für andere Beförderungen mit Luftfahrzeugen gelten die Bestimmungen des Obligationenrechts[^179] über die Haftpflicht.
+<sup>2</sup> Für andere Beförderungen mit Luftfahrzeugen gelten die Bestimmungen des Obligationenrechts[^193] über die Haftpflicht.
 
 # 8 Luftfahrtinformationen
 
@@ -1245,15 +1301,15 @@ Das BAZL veröffentlicht folgende Luftfahrtinformationen:
 - a. das Luftfahrthandbuch der Schweiz (AIP-Schweiz) mit Informationen von bleibender Geltung, die für den sicheren Betrieb der Luftfahrt wesentlich sind:
 - b. die Nachrichten für Luftfahrer (NOTAM) und die Luftfahrtinformationsblätter (AIC), die namentlich über Errichtung, Zustand oder Änderungen von Luftfahrtanlagen sowie über Verkehrsdienste, Verfahren und Gefahren für die Luftfahrt Auskunft geben, deren rechtzeitige Kenntnis für das Luftfahrtpersonal wichtig ist.
 
-# 8a[^180] Internationale technische Vorschriften
+# 8a[^194] Internationale technische Vorschriften
 
 ###### Art. 138a
 
-<sup>1</sup> Das UVEK kann im Rahmen seiner Rechtsetzungsbefugnisse ausnahmsweise einzelne Anhänge, einschliesslich zugehöriger technischer Vorschriften, zum Übereinkommen vom 7. Dezember 1944[^181] über die internationale Zivilluftfahrt sowie technische Vorschriften, welche im Rahmen der Zusammenarbeit der europäischen Luftfahrtbehörden festgelegt werden, als unmittelbar anwendbar erklären.
+<sup>1</sup> Das UVEK kann im Rahmen seiner Rechtsetzungsbefugnisse ausnahmsweise einzelne Anhänge, einschliesslich zugehöriger technischer Vorschriften, zum Übereinkommen vom 7. Dezember 1944[^195] über die internationale Zivilluftfahrt sowie technische Vorschriften, welche im Rahmen der Zusammenarbeit der europäischen Luftfahrtbehörden festgelegt werden, als unmittelbar anwendbar erklären.
 
 <sup>2</sup> Es kann im Einvernehmen mit der Bundeskanzlei eine besondere Art der Veröffentlichung solcher Bestimmungen vorschreiben und bestimmen, dass von einer Übersetzung ganz oder teilweise abzusehen ist.
 
-<sup>3</sup> Es entscheidet über die Ablehnung von Anhängen oder Anhangsänderungen im Sinne von Artikel 90 Buchstabe a zweiter Satz des Übereinkommens vom 7. Dezember 1944 über die internationale Zivilluftfahrt.[^182]
+<sup>3</sup> Es entscheidet über die Ablehnung von Anhängen oder Anhangsänderungen im Sinne von Artikel 90 Buchstabe a zweiter Satz des Übereinkommens vom 7. Dezember 1944 über die internationale Zivilluftfahrt.[^196]
 
 # 9 Administrative Bestimmungen
 
@@ -1267,7 +1323,7 @@ Das BAZL veröffentlicht folgende Luftfahrtinformationen:
 
 ###### Art. 140 Gebühren
 
-Für die Amtshandlungen der Aufsichtsbehörden werden die in der Gebührenordnung zum Luftfahrtgesetz[^183] festgesetzten Gebühren erhoben.
+Für die Amtshandlungen der Aufsichtsbehörden werden die in der Gebührenordnung zum Luftfahrtgesetz[^197] festgesetzten Gebühren erhoben.
 
 ###### Art. 141 Statistik
 
@@ -1275,7 +1331,7 @@ Für die Amtshandlungen der Aufsichtsbehörden werden die in der Gebührenordnun
 
 <sup>2</sup> Inhaber von Konzessionen und Bewilligungen sowie die Träger von Ausweisen sind verpflichtet, dem BAZL die zur Führung der Statistik erforderlichen Unterlagen zu liefern.
 
-# 9a[^184] Strafbestimmungen
+# 9a[^198] Strafbestimmungen
 
 ###### Art. 141a
 
@@ -1284,18 +1340,18 @@ Nach Artikel 91 Absatz 1 Buchstabe i LFG wird bestraft, wer:
 - a. eine Pflicht nach den folgenden Bestimmungen verletzt: Artikel 2*a* Absatz 1, 2*b* Absatz 1, 26, 81, 83, 86 Absatz 1 erster Satz, 107 Absatz 2, 109 Buchstaben a oder b und 111 Absatz 1 erster oder zweiter Satz;
 - b. eine akrobatische Vorführung an Luftfahrzeugen ohne Bewilligung des BAZL durchführt (Art. 84);
 - c. Papiere, welche gestützt auf eine Bestimmung des Luftfahrtrechts an Bord des Luftfahrzeuges mitgeführt werden müssen, nicht mitführt;
-- d.[^185] Artikel 4 Absatz 1 der Verordnung (EU) Nr. 376/2014[^186] verletzt*.*
+- d.[^199] Artikel 4 Absatz 1 der Verordnung (EU) Nr. 376/2014[^200] verletzt*.*
 
 # 10 Übergangs- und Schlussbestimmungen
 
-###### Art. 142[^187]
+###### Art. 142[^201]
 
 ###### Art. 143 Aufhebung früherer Erlasse
 
 Es werden aufgehoben:
 
-- a. die Vollziehungsverordnung vom 5. Juni 1950[^188] zum Luftfahrtgesetz;
-- b. die Verordnung vom 22. November 1966[^189] über photographische Aufnahmen aus der Luft.
+- a. die Vollziehungsverordnung vom 5. Juni 1950[^202] zum Luftfahrtgesetz;
+- b. die Verordnung vom 22. November 1966[^203] über photographische Aufnahmen aus der Luft.
 
 ###### Art. 144 Inkrafttreten
 
@@ -1392,107 +1448,121 @@ Anhang
 [^83]: Eingefügt gemäss Ziff. I der V vom 18. Sept. 2009, in Kraft seit 15. Okt. 2009 (AS 2009 5027).
 [^84]: Fassung gemäss Ziff. I der V vom 18. Sept. 2009, in Kraft seit 15. Okt. 2009 (AS 2009 5027).
 [^85]: SR 822.11
-[^86]: Ursprünglich: vor Art. 30. Aufgehoben durch Ziff. I der V vom 23. Nov. 1994, mit Wirkung seit 1. Jan. 1995 (AS 1994 3028).
-[^87]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^88]: Urspünglich: vor Art. 78. Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^89]: Fassung gemäss Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
-[^90]: Verordnung (EU) Nr. 376/2014 des Europäischen Parlaments und des Rates vom 3. April 2014 über die Meldung, Analyse und Weiterverfolgung von Ereignissen in der Zivilluftfahrt, zur Änderung der Verordnung (EU) Nr. 996/2010 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2003/42/EG des Europäischen Parlaments und des Rates und der Verordnungen (EG) Nr. 1321/2007 und (EG) Nr. 1330/2007 der Kommission, in der für die Schweiz jeweils verbindlichen Fassung gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (siehe Fussnote zu Art. 13).
-[^91]: Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates vom 20. Februar 2008 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, zur Aufhebung der Richtlinie 91/670/EWG des Rates, der Verordnung (EG) Nr. 1592/2002 und der Richtlinie 2004/36/EG, in der für die Schweiz jeweils verbindlichen Fassung gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (siehe Fussnote zu Art. 13).
-[^92]: Durchführungsverordnung (EU) 2015/1018 der Kommission vom 29. Juni 2015 zur Festlegung einer Liste zur Einstufung von Ereignissen in der Zivilluftfahrt, die gemäss der Verordnung (EU) Nr. 376/2014 des Europäischen Parlaments und des Rates meldepflichtig sind, in der für die Schweiz jeweils verbindlichen Fassung gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (siehe Fussnote zu Art. 13).
-[^93]: Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 917). Aufgehoben durch Ziff. I der V vom 17. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 739).
-[^94]: Eingefügt durch Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 917).
-[^95]: Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 917). Fassung gemäss Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
-[^96]: Siehe Fussnote zu Art. 77 Abs. 1.
-[^97]: Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 917). Aufgehoben durch Ziff. I der V vom 17. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 739).
-[^98]: Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 917).Aufgehoben durch Ziff. I der V vom 27. Jan. 1988 (AS 1988 534).
-[^99]: Aufgehoben durch Ziff. I der V vom 27. Jan. 1988, mit Wirkung seit 1. April 1988 (AS 1988 534).Aufgehoben durch Ziff. I der V vom 27. Jan. 1988 (AS 1988 534).
-[^100]: Fassung gemäss Ziff. I der V vom 27. Jan. 1988, in Kraft seit 1. April 1988 (AS 1988 534).
-[^101]: Aufgehoben durch Ziff. I der V vom 27. Jan. 1988, mit Wirkung seit 1. April 1988 (AS 1988 534).
-[^102]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^103]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3843).
-[^104]: Aufgehoben durch Ziff. I der V vom 25. Aug. 1976, mit Wirkung seit 1. Jan. 1977 (AS 1976 1921).
-[^105]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3843).
-[^106]: Eingefügt durch Anhang Ziff. 3 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft seit 1. Sept. 2014 (AS 2014 1339).
-[^107]: Eingefügt durch Anhang Ziff. 3 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft seit 1. Sept. 2014 (AS 2014 1339).
-[^108]: Aufgehoben durch Ziff. I der V vom 23. Nov. 1994, mit Wirkung seit 1. Jan. 1995 (AS 1994 3028).
-[^109]: Fassung gemäss Ziff. I der V vom 28. Okt. 1998, in Kraft seit 15. Nov. 1998 (AS 1998 2570).
-[^110]: Aufgehoben durch Ziff. I 1 der V vom 4. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1139).
-[^111]: Eine Liste dieser Vereinbarungen kann beim BAZL eingesehen werden.
-[^112]: Eine Liste dieser Vereinbarungen kann beim BAZL eingesehen werden.
-[^113]: Eine Liste dieser Vereinbarungen kann beim BAZL eingesehen werden.
-[^114]: Aufgehoben durch Ziff. I 1 der V vom 4. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1139).
-[^115]: Eine Liste dieser Vereinbarungen kann beim BAZL eingesehen werden.
-[^116]: Eine Liste dieser Vereinbarungen kann beim BAZL eingesehen werden.
-[^117]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^118]: Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6005).
-[^119]: SR 0.748.0. Der Text dieses Anhanges wird in der AS nicht veröffentlicht. Er kann beim Bundesamt für Zivilluftfahrt unter www.bazl.admin.ch > Für Fachleute > Regulation und Grundlagen kostenlos abgerufen oder bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7; www.icao.int) kostenpflichtig bezogen werden.
-[^120]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3843).
-[^121]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^122]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^123]: Diese Dokumente können überdies beim Buchhandel oder bei der ICAO (www.icao.int) bestellt oder abonniert werden.
-[^124]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^125]: Fassung gemäss Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
-[^126]: Fassung gemäss Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
-[^127]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^128]: Aufgehoben durch Ziff. I der V vom 17. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 739).
-[^129]: Fassung gemäss Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, in Kraft seit 5. Sept. 2005 (AS 2005 4243).
-[^130]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^131]: Aufgehoben durch Art. 10 der Slotkoordinationsverordnung vom 17. Aug. 2005, mit Wirkung seit 1. Okt. 2005 (AS 2005 4425).
-[^132]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^133]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^134]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^135]: Eingefügt durch Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^136]: Eingefügt durch Ziff. I der V vom 27. Jan. 1988 (AS 1988 534). Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3645).
-[^137]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5625).
-[^138]: SR 0.748.0. Der Text dieses Anhanges wird in der AS nicht veröffentlicht. Er kann beim Bundesamt für Zivilluftfahrt unter www.bazl.admin.ch > Für Fachleute > Regulation und Grundlagen kostenlos abgerufen oder bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7; www.icao.int) kostenpflichtig bezogen werden.
-[^139]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3843).
-[^140]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3843).
-[^141]: SR 364
-[^142]: Eingefügt durch Anhang Ziff. 3 der Zwangsanwendungsverordnung vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5475).
-[^143]: Das Nationale Sicherheitsprogramm Luftfahrt ist in englischer Sprache verfasst. Es wird nicht veröffentlicht.
-[^144]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5625).
-[^145]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5625).
-[^146]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5625).
-[^147]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5625).
-[^148]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5625).
-[^149]: Ausdruck gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5625). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^150]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5625).
-[^151]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5625).
-[^152]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5625).
-[^153]: SR 170.32
-[^154]: Eingefügt durch Ziff. I der V vom 28. Okt. 1998 (AS 1998 2570). Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3645).
-[^155]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3843).
-[^156]: SR 0.748.0. Der Text dieses Anhanges wird in der AS nicht veröffentlicht. Er kann beim Bundesamt für Zivilluftfahrt unter www.bazl.admin.ch > Für Fachleute > Regulation und Grundlagen kostenlos abgerufen oder bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7) bezogen werden.
-[^157]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^158]: Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1994 3028).
-[^159]: Fassung gemäss Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, in Kraft seit 5. Sept. 2005 (AS 2005 4243).
-[^160]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 15. Juli 2015 (AS 2015 2175).
-[^161]: Eingefügt durch Ziff. I der V vom 28. Okt. 1998, in Kraft seit 15. Nov. 1998 (AS 1998 2570).
-[^162]: Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1994 3028).
-[^163]: Fassung gemäss Ziff. I der V vom 29. Mai 1996, in Kraft seit 1. Juli 1996 (AS 1996 1536).
-[^164]: Aufgehoben durch Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, mit Wirkung seit 5. Sept. 2005 (AS 2005 4243).
-[^165]: Eingefügt durch Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, in Kraft seit 5. Sept. 2005 (AS 2005 4243).
-[^166]: Eingefügt durch Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
-[^167]: Fassung gemäss Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
-[^168]: Eingefügt Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 739).
-[^169]: Eingefügt Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 739).
-[^170]: SR 220
-[^171]: Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1994 3028).
-[^172]: Fassung gemäss Ziff. I der V vom 29. Mai 1996, in Kraft seit 1. Juli 1996 (AS 1996 1536).
-[^173]: Fassung gemäss Ziff. I der V vom 27. Jan. 1988; in Kraft seit 1. April 1988 (AS 1988 534).
-[^174]: Fassung gemäss Ziff. I der V vom 27. Jan. 1988; in Kraft seit 1. April 1988 (AS 1988 534).
-[^175]: Fassung gemäss Ziff. I der V vom 27. Jan. 1988; in Kraft seit 1. April 1988 (AS 1988 534).
-[^176]: Fassung gemäss Ziff. I der V vom 27. Jan. 1988; in Kraft seit 1. April 1988 (AS 1988 534).
-[^177]: SR 748.411
-[^178]: Fassung gemäss Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, in Kraft seit 5. Sept. 2005 (AS 2005 4243).
-[^179]: SR 220
-[^180]: Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1994 3028).
-[^181]: SR 0.748.0. Die Anhänge sind in der AS nicht veröffentlicht.
-[^182]: Eingefügt durch Ziff. I der V vom 29. Mai 1996, in Kraft seit 1. Juli 1996 (AS 1996 1536).
-[^183]: [AS 1976 668, 1979 778. AS 1983 1526 Art. 35 Bst. a]. Heute: in der V vom 28. Sept. 2007 über die Gebühren des BAZL (SR 748.112.11).
-[^184]: Eingefügt durch Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
-[^185]: Eingefügt durch Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
-[^186]: Siehe Fussnote zu Art. 77 Abs. 1.
-[^187]: Aufgehoben durch Ziff. I der V vom 23. Nov. 1994, mit Wirkung seit 1. Jan. 1995 (AS 1994 3028).
-[^188]: [AS 1950 I 496, 1951 968 Art. 15, 1958 690, 1960 360 Art. 37 Abs. 2 1257 Art. 45, 1964 329, 1966 1506 Art. 5 Abs. 2, 1967 873 901 Art. 33 Ziff. 1, 1968 931 Art. 8 Abs. 2 1341, 1969 1141]
-[^189]: [AS 1966 1506]
+[^86]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 230).
+[^87]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 230).
+[^88]: Fassung gemäss Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 230).
+[^89]: Fassung gemäss Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 230).
+[^90]: Fassung gemäss Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 230).
+[^91]: Verordnung (EU) 2018/1042 der Kommission vom 23. Juli 2018 zur Änderung der Verordnung (EU) Nr. 965/2012 in Bezug auf die technischen Anforderungen und Verwaltungsverfahren für die Einführung von Unterstützungsprogrammen, einer psychologischen Beurteilung der Flugbesatzung sowie von systematischen und stichprobenartigen Tests, bei denen die Flugbesatzung und Flugbegleiter zur Gewährleistung ihrer flugmedizinischen Tauglichkeit auf psychoaktive Substanzen getestet werden, sowie in Bezug auf die Ausrüstung neu gebauter turbinengetriebener Flugzeuge mit einer höchstzulässigen Startmasse von höchstens 5 700 kg und einer genehmigten Anzahl von sechs bis neun Fluggastsitzen mit einem Geländewarnsystem, in der für die Schweiz gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen vom 21. Juni 1999 (SR 0.748.127.192.68) jeweils verbindlichen Fassung.
+[^92]: SR 941.210
+[^93]: SR 741.013
+[^94]: Fassung gemäss Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 230).
+[^95]: Fassung gemäss Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 230).
+[^96]: SR 741.013
+[^97]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 230).
+[^98]: Fassung gemäss Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 230).
+[^99]: SR 741.013
+[^100]: Aufgehoben durch Ziff. I der V vom 23. Nov. 1994, mit Wirkung seit 1. Jan. 1995 (AS 1994 3028).
+[^101]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^102]: Urspünglich: vor Art. 78. Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^103]: Fassung gemäss Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
+[^104]: Verordnung (EU) Nr. 376/2014 des Europäischen Parlaments und des Rates vom 3. April 2014 über die Meldung, Analyse und Weiterverfolgung von Ereignissen in der Zivilluftfahrt, zur Änderung der Verordnung (EU) Nr. 996/2010 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2003/42/EG des Europäischen Parlaments und des Rates und der Verordnungen (EG) Nr. 1321/2007 und (EG) Nr. 1330/2007 der Kommission, in der für die Schweiz jeweils verbindlichen Fassung gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (siehe Fussnote zu Art. 13).
+[^105]: Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates vom 20. Februar 2008 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, zur Aufhebung der Richtlinie 91/670/EWG des Rates, der Verordnung (EG) Nr. 1592/2002 und der Richtlinie 2004/36/EG, in der für die Schweiz jeweils verbindlichen Fassung gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (siehe Fussnote zu Art. 13).
+[^106]: Durchführungsverordnung (EU) 2015/1018 der Kommission vom 29. Juni 2015 zur Festlegung einer Liste zur Einstufung von Ereignissen in der Zivilluftfahrt, die gemäss der Verordnung (EU) Nr. 376/2014 des Europäischen Parlaments und des Rates meldepflichtig sind, in der für die Schweiz jeweils verbindlichen Fassung gemäss Ziffer 3 des Anhangs zum Luftverkehrsabkommen (siehe Fussnote zu Art. 13).
+[^107]: Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 917). Aufgehoben durch Ziff. I der V vom 17. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 739).
+[^108]: Eingefügt durch Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 917).
+[^109]: Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 917). Fassung gemäss Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
+[^110]: Siehe Fussnote zu Art. 77 Abs. 1.
+[^111]: Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 917). Aufgehoben durch Ziff. I der V vom 17. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 739).
+[^112]: Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 917).Aufgehoben durch Ziff. I der V vom 27. Jan. 1988 (AS 1988 534).
+[^113]: Aufgehoben durch Ziff. I der V vom 27. Jan. 1988, mit Wirkung seit 1. April 1988 (AS 1988 534).Aufgehoben durch Ziff. I der V vom 27. Jan. 1988 (AS 1988 534).
+[^114]: Fassung gemäss Ziff. I der V vom 27. Jan. 1988, in Kraft seit 1. April 1988 (AS 1988 534).
+[^115]: Aufgehoben durch Ziff. I der V vom 27. Jan. 1988, mit Wirkung seit 1. April 1988 (AS 1988 534).
+[^116]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^117]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3843).
+[^118]: Aufgehoben durch Ziff. I der V vom 25. Aug. 1976, mit Wirkung seit 1. Jan. 1977 (AS 1976 1921).
+[^119]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3843).
+[^120]: Eingefügt durch Anhang Ziff. 3 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft seit 1. Sept. 2014 (AS 2014 1339).
+[^121]: Eingefügt durch Anhang Ziff. 3 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft seit 1. Sept. 2014 (AS 2014 1339).
+[^122]: Aufgehoben durch Ziff. I der V vom 23. Nov. 1994, mit Wirkung seit 1. Jan. 1995 (AS 1994 3028).
+[^123]: Fassung gemäss Ziff. I der V vom 28. Okt. 1998, in Kraft seit 15. Nov. 1998 (AS 1998 2570).
+[^124]: Aufgehoben durch Ziff. I 1 der V vom 4. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1139).
+[^125]: Eine Liste dieser Vereinbarungen kann beim BAZL eingesehen werden.
+[^126]: Eine Liste dieser Vereinbarungen kann beim BAZL eingesehen werden.
+[^127]: Eine Liste dieser Vereinbarungen kann beim BAZL eingesehen werden.
+[^128]: Aufgehoben durch Ziff. I 1 der V vom 4. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1139).
+[^129]: Eine Liste dieser Vereinbarungen kann beim BAZL eingesehen werden.
+[^130]: Eine Liste dieser Vereinbarungen kann beim BAZL eingesehen werden.
+[^131]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^132]: Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6005).
+[^133]: SR 0.748.0. Der Text dieses Anhanges wird in der AS nicht veröffentlicht. Er kann beim Bundesamt für Zivilluftfahrt unter www.bazl.admin.ch > Für Fachleute > Regulation und Grundlagen kostenlos abgerufen oder bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7; www.icao.int) kostenpflichtig bezogen werden.
+[^134]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3843).
+[^135]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^136]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^137]: Diese Dokumente können überdies beim Buchhandel oder bei der ICAO (www.icao.int) bestellt oder abonniert werden.
+[^138]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^139]: Fassung gemäss Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
+[^140]: Fassung gemäss Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
+[^141]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^142]: Aufgehoben durch Ziff. I der V vom 17. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 739).
+[^143]: Fassung gemäss Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, in Kraft seit 5. Sept. 2005 (AS 2005 4243).
+[^144]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^145]: Aufgehoben durch Art. 10 der Slotkoordinationsverordnung vom 17. Aug. 2005, mit Wirkung seit 1. Okt. 2005 (AS 2005 4425).
+[^146]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^147]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^148]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^149]: Eingefügt durch Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^150]: Eingefügt durch Ziff. I der V vom 27. Jan. 1988 (AS 1988 534). Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3645).
+[^151]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5625).
+[^152]: SR 0.748.0. Der Text dieses Anhanges wird in der AS nicht veröffentlicht. Er kann beim Bundesamt für Zivilluftfahrt unter www.bazl.admin.ch > Für Fachleute > Regulation und Grundlagen kostenlos abgerufen oder bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7; www.icao.int) kostenpflichtig bezogen werden.
+[^153]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3843).
+[^154]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3843).
+[^155]: SR 364
+[^156]: Eingefügt durch Anhang Ziff. 3 der Zwangsanwendungsverordnung vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5475).
+[^157]: Das Nationale Sicherheitsprogramm Luftfahrt ist in englischer Sprache verfasst. Es wird nicht veröffentlicht.
+[^158]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5625).
+[^159]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5625).
+[^160]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5625).
+[^161]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5625).
+[^162]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5625).
+[^163]: Ausdruck gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5625). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^164]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5625).
+[^165]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5625).
+[^166]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5625).
+[^167]: SR 170.32
+[^168]: Eingefügt durch Ziff. I der V vom 28. Okt. 1998 (AS 1998 2570). Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3645).
+[^169]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3843).
+[^170]: SR 0.748.0. Der Text dieses Anhanges wird in der AS nicht veröffentlicht. Er kann beim Bundesamt für Zivilluftfahrt unter www.bazl.admin.ch > Für Fachleute > Regulation und Grundlagen kostenlos abgerufen oder bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7) bezogen werden.
+[^171]: Fassung gemäss Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^172]: Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1994 3028).
+[^173]: Fassung gemäss Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, in Kraft seit 5. Sept. 2005 (AS 2005 4243).
+[^174]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 15. Juli 2015 (AS 2015 2175).
+[^175]: Eingefügt durch Ziff. I der V vom 28. Okt. 1998, in Kraft seit 15. Nov. 1998 (AS 1998 2570).
+[^176]: Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1994 3028).
+[^177]: Fassung gemäss Ziff. I der V vom 29. Mai 1996, in Kraft seit 1. Juli 1996 (AS 1996 1536).
+[^178]: Aufgehoben durch Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, mit Wirkung seit 5. Sept. 2005 (AS 2005 4243).
+[^179]: Eingefügt durch Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, in Kraft seit 5. Sept. 2005 (AS 2005 4243).
+[^180]: Eingefügt durch Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
+[^181]: Fassung gemäss Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
+[^182]: Eingefügt Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 739).
+[^183]: Eingefügt Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 739).
+[^184]: SR 220
+[^185]: Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1994 3028).
+[^186]: Fassung gemäss Ziff. I der V vom 29. Mai 1996, in Kraft seit 1. Juli 1996 (AS 1996 1536).
+[^187]: Fassung gemäss Ziff. I der V vom 27. Jan. 1988; in Kraft seit 1. April 1988 (AS 1988 534).
+[^188]: Fassung gemäss Ziff. I der V vom 27. Jan. 1988; in Kraft seit 1. April 1988 (AS 1988 534).
+[^189]: Fassung gemäss Ziff. I der V vom 27. Jan. 1988; in Kraft seit 1. April 1988 (AS 1988 534).
+[^190]: Fassung gemäss Ziff. I der V vom 27. Jan. 1988; in Kraft seit 1. April 1988 (AS 1988 534).
+[^191]: SR 748.411
+[^192]: Fassung gemäss Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, in Kraft seit 5. Sept. 2005 (AS 2005 4243).
+[^193]: SR 220
+[^194]: Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1994 3028).
+[^195]: SR 0.748.0. Die Anhänge sind in der AS nicht veröffentlicht.
+[^196]: Eingefügt durch Ziff. I der V vom 29. Mai 1996, in Kraft seit 1. Juli 1996 (AS 1996 1536).
+[^197]: [AS 1976 668, 1979 778. AS 1983 1526 Art. 35 Bst. a]. Heute: in der V vom 28. Sept. 2007 über die Gebühren des BAZL (SR 748.112.11).
+[^198]: Eingefügt durch Ziff. I 1 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^199]: Eingefügt durch Ziff. I der V vom 17. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 739).
+[^200]: Siehe Fussnote zu Art. 77 Abs. 1.
+[^201]: Aufgehoben durch Ziff. I der V vom 23. Nov. 1994, mit Wirkung seit 1. Jan. 1995 (AS 1994 3028).
+[^202]: [AS 1950 I 496; 1951 968 Art. 15; 1958 690; 1960 360 Art. 37 Abs. 2, 1257 Art. 45; 1964 329; 1966 1506 Art. 5 Abs. 2; 1967 873, 901 Art. 33 Ziff. 1; 1968 931 Art. 8 Abs. 2, 1341; 1969 1141]
+[^203]: [AS 1966 1506]
