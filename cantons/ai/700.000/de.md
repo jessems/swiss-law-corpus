@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "700.000"
 title: "Baugesetz"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/3094/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/243863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/967"
 format: "pdf"
 ---
@@ -15,11 +15,9 @@ Kanton Appenzell Innerrhoden
 
 Baugesetz
 (BauG)
-vom 29. April 2012 (Stand 1. Mai 2017)
+vom 29. April 2012 (Stand 1. Mai 2022)
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
-gestützt auf Art. 25 des Bundesgesetzes über die Raumplanung vom
-22. Juni 1979 (Raumplanungsgesetz, RPG) sowie auf Art. 20 Abs. 1 der
-Kantonsverfassung vom 24. Wintermonat 1872,
+gestützt auf Art. 25 des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 (Raumplanungsgesetz, RPG) sowie auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
 beschliesst:
 
 l. Allgemeine Bestimmungen
@@ -94,7 +92,8 @@ Art. 5
 Baukommission
 
 Die Bezirksräte des inneren Landesteils und die Feuerschaukommission
-Appenzell bestimmen aus ihrer Mitte je einen Vertreter1) in die sechs Personen umfassende Baukommission.
+Appenzell bestimmen aus ihrer Mitte je einen Vertreter 1) in die fünf Personen
+umfassende Baukommission. *
 1
 
 Der Baukommission obliegt der Vollzug der Baugesetzgebung im Bereich
@@ -1717,8 +1716,7 @@ das Einreichen eines Baugesuchs. Wird das Gesuch nicht eingereicht oder
 kann es nicht bewilligt werden, verfügt die Baubewilligungsbehörde die Wiederherstellung des rechtmässigen Zustandes innert angemessener Frist.
 1
 
-Wird diese Verfügung nicht befolgt, ordnet die Baubewilligungsbehörde
-eine Ersatzvornahme auf Kosten des Säumigen an. Für die entstehenden
+Wird diese Verfügung nicht befolgt, ordnet die Baubewilligungsbehörde eine Ersatzvornahme auf Kosten des Säumigen an. Für die entstehenden
 Kosten besteht ein allen eingetragenen Belastungen vorgehendes gesetzliches Grundpfandrecht.
 2
 
@@ -2075,6 +2073,16 @@ geändert
 
 -
 
+24.04.2022
+
+01.05.2022
+
+Art. 5 Abs. 1
+
+geändert
+
+2022-14
+
 36
 
 700.000
@@ -2101,6 +2109,16 @@ Erlass
 Erstfassung
 
 -
+
+Art. 5 Abs. 1
+
+24.04.2022
+
+01.05.2022
+
+geändert
+
+2022-14
 
 Art. 48 Abs. 2
 
