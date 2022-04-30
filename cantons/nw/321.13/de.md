@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "321.13"
 title: "Verordnung zu Massnahmen im Kulturbereich gemäss Covid-19-Gesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/321.13/versions/1044/show_as_json"
+version: "2022-05-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/321.13/versions/1045/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33147"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zu Massnahmen im Kulturbereich gemäss Covid-19-Gesetz
 
 (kantonale Covid-19-Kulturverordnung)
 
-vom 15.02.2022 (Stand 01.01.2022)
+vom 15.02.2022 (Stand 01.05.2022)
 
 Der Regierungsrat von Nidwalden,
 
@@ -67,8 +67,8 @@ beschliesst:
 <sup>1</sup> Für die Einreichung der Gesuche für Ausfallentschädigungen gelten folgende Zwischenfristen:
 
 - 1. für Schäden zwischen dem 1. Januar 2022 und dem 30. April 2022: bis zum 31.Mai 2022;
-- 2. für Schäden zwischen dem 1. Mai 2022 und dem 31. August 2022: bis zum 30. September 2022;
-- 3. für Schäden zwischen dem 1. September 2022 und dem 31. Dezember 2022: bis zum 30. November 2022.
+- 2. \* für Schäden zwischen dem 1. Mai 2022 und dem 30. Juni 2022: bis zum 31. Juli 2022.
+- 3. \* …
 
 <sup>2</sup> Gesuche für Beiträge an Transformationsprojekte sind bis am 30. November 2022 einzureichen.
 
@@ -103,12 +103,16 @@ beschliesst:
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 15.02.2022 | 01.01.2022 | Erlass | Erstfassung | 2022-009 |
+| 05.07.2022 | 01.05.2022 | § 6 Abs. 1, 2. | geändert | 2022-024 |
+| 05.07.2022 | 01.05.2022 | § 6 Abs. 1, 3. | aufgehoben | 2022-024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.02.2022 | 01.01.2022 | Erstfassung | 2022-009 |
+| § 6 Abs. 1, 2. | 05.07.2022 | 01.05.2022 | geändert | 2022-024 |
+| § 6 Abs. 1, 3. | 05.07.2022 | 01.05.2022 | aufgehoben | 2022-024 |
 
 [^1]: SR818.102
 [^2]: NG 321.1
