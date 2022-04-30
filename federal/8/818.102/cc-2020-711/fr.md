@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (Loi COVID-19)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-711-20220101-fr-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20220501/fr/xml/fedlex-data-admin-ch-eli-cc-2020-711-20220501-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale <br>sur les bases légales des ordonnances du Conseil fédéral v
 
 (Loi COVID-19)
 
-du 25 septembre 2020 (Etat le 1<sup>er</sup> janvier 2022)
+du 25 septembre 2020 (Etat le 1<sup>er</sup> mai 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 

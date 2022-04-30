@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Legge federale del 25 settembre 2020 sulle basi legali delle ordinanze del Consiglio federale volte a far fronte all'epidemia di COVID-19 (Legge COVID-19)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-711-20220101-it-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20220501/it/xml/fedlex-data-admin-ch-eli-cc-2020-711-20220501-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sulle basi legali delle ordinanze del Consiglio federale <br>v
 
 (Legge COVID-19)
 
-del 25 settembre 2020 7 (Stato 1° gennaio 2022)
+del 25 settembre 2020 (Stato 1° maggio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -526,7 +526,7 @@ La Confederazione tiene una statistica, aggiornata periodicamente, dei sussidi c
 [^78]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2031 (RU 2020 5821; FF 2020 7713).
 [^79]: RS 831.10
 [^80]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2031 (RU 2021 878; FF 2021 2515).
-[^81]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 30 giu. 2022 (RU 2021 153, 878 II cpv. 1; FF 2021 285, 2515).
+[^81]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021, prorogato al 30 giu. 2022 (RU 2020 5821; 2021 878 II cpv. 1; FF 2020 7713; 2021 2515).
 [^82]: Nuovo testo giusta il I della LF del 18 giu. 2021 (Indennità per perdita di guadagno, sport e limitazioni della capienza), in vigore dal 19 giu. 2021 al 30 giu. 2022 (RU 2021 354 , 878 II cpv. 1; FF 2021 1093, 2515).
 [^83]: Abrogato dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), con effetto dal 1° gen. 2021 (RU 2021 153; FF 2021 285).
 [^84]: Sesto per. introdotto n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 1° gen. 2021 al 30 giu. 2022 (RU 2021 153, 878 II cpv. 1; FF 2021 285, 2515).
@@ -535,7 +535,7 @@ La Confederazione tiene una statistica, aggiornata periodicamente, dei sussidi c
 [^87]: RS 616.1
 [^88]: Nuovo testo giusta il I della LF del 18 giu. 2021 (Indennità per perdita di guadagno, sport e limitazioni della capienza (RU 2021 354; FF 2021 1093). Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2027 (RU 2021 878; FF 2021 2515).
 [^89]: Introdotto n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 1° gen. 2021 al 31 dic. 2021 (RU 2021 153; FF 2021 285).
-[^90]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 30 giu. 2022 (RU 2020 5821, 878 II cpv. 1; FF 2020 7713; 2021 2515).
+[^90]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 30 giu. 2022 (RU 2020 5821; 2021 878 II cpv. 1; FF 2020 7713; 2021 2515).
 [^91]: In vigore fino al 31 dic. 2021 (art. 21 cpv. 2).
 [^92]: In vigore fino al 31 dic. 2022 (art. 21 cpv. 11).
 [^93]: Nuovo testo del per. giusta il n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 1° apr. 2021 (RU 2021 153; FF 2021 285, 1093).
@@ -548,12 +548,12 @@ La Confederazione tiene una statistica, aggiornata periodicamente, dei sussidi c
 [^100]: In vigore fino al 31 dic. 2023 (art. 21 cpv. 7).
 [^101]: In vigore fino al 31 dic. 2022 (RU 2021 878 II cpv. 2; FF 2021 2515).
 [^102]: In vigore fino al 31 dic. 2022 (RU 2021 878 II cpv. 2; FF 2021 2515).
-[^103]: Introdotta dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2022 (RU 2020 5821, 878 II cpv. 2; FF 2020 7713; 2021 2515).
-[^104]: Introdotta dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° set. 2020 al 31 dic. 2022 (RU 2020 5821, 878 II cpv. 2; FF 2020 7713; 2021 2515).
+[^103]: Introdotta dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2022 (RU 2020 5821; 2021 878 II cpv. 2; FF 2020 7713; 2021 2515).
+[^104]: Introdotta dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° set. 2020 al 31 dic. 2022 (RU 2020 5821; 2021 878 II cpv. 2; FF 2020 7713; 2021 2515).
 [^105]: Introdotta dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2022 (RU 2021 153; FF 2021 285).
 [^106]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2023 (RU 2021 153; FF 2021 285).
 [^107]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 20 mar. 2021 al 31 dic. 2023 (RU 2021 153; FF 2021 285).
-[^108]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° dic. 2020 al 31 dic. 2022 (RU 2020 5821, 2021 153, 354, 878 II cpv. 2; FF 2020 7713, 2021 285, 1093, 2515). Correzione della Conissione di redazione dell’AF del 25 ago. 2021, pubblicata il 2 set. 2021 (RU 2021 527).
+[^108]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° dic. 2020 al 31 dic. 2022 (RU 2020 5821; 2021 153, 354, 878 II cpv. 2; FF 2020 7713, 2021 285, 1093, 2515). Correzione della Conissione di redazione dell’AF del 25 ago. 2021, pubblicata il 2 set. 2021 (RU 2021 527).
 [^109]: RS 837.0
 [^110]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi) (RU 2021 153; FF 2021 285). Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 18 dic. 2021 al 31 dic. 2022 (RU 2021 878; FF 2021 2515).
 [^111]: RS 837.0
