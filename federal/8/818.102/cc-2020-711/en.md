@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Federal Act of 25 September 2020 on the Statutory Principles for Federal Council Ordinances on Combating the COVID-19 Epidemic (COVID-19 Act)"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2020-711-20220101-en-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20220501/en/xml/fedlex-data-admin-ch-eli-cc-2020-711-20220501-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Federal Act<br>on the Statutory Principles <br>for Federal Council Ordinances on
 
 (COVID-19 Act)
 
-of 25 September 2020 (Status as of 1 January 2022)
+of 25 September 2020 (Status as of 1 May 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
