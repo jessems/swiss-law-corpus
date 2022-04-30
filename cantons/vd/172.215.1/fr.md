@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.215.1"
 title: "RÈGLEMENT sur les départements de l'administration"
 lang: "fr"
-version: "2020-03-18"
-source: "https://www.lexfind.ch/tolv/215136/fr"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215496/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20068"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 18.03.2020 jusqu'au 30.04.2022 (Actuelle)
-Document généré le : 05.04.2022
+Entrée en vigueur dès le 01.05.2022 (Actuelle)
+Document généré le : 01.05.2022
 
 RÈGLEMENT
 sur les départements de l'administration
@@ -213,13 +213,14 @@ Enseignement spécialisé.
 
 Art. 7
 
-2
+2, 3
 
 1 Les attributions et les domaines relevant de la compétence du Département de l'environnement et de
 
 la sécurité sont notamment les suivants :
 
 2
+3
 
 -
 
@@ -245,12 +246,14 @@ Sécurité publique
 
 Affaires pénitentiaires
 
+Modifié par le règlement du 25.03.2020 entré en vigueur le 18.03.2020
+Modifié par le règlement du 30.03.2022 entré en vigueur le 01.05.2022
+
+3
+
 -
 
 Sécurité civile et militaire
-Modifié par le règlement du 25.03.2020 entré en vigueur le 18.03.2020
-
-3
 
 -
 
@@ -275,6 +278,10 @@ Défense contre l'incendie et les éléments naturels
 -
 
 Lutte contre les nuisances
+
+-
+
+Plan Climat
 
 2 ...
 
