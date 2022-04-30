@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "910.103"
 title: "Reglement zur Festlegung des Tarifs der kantonalen Leistungen in Sachen Landwirtschaft"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/910.103/versions/2896/show_as_json"
+version: "2022-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/910.103/versions/3026/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>fixant le tarif des prestations cantonales en matière agricole \*
 
 (RTPMA)
 
-du 11.01.2017 (état 01.01.2018)
+du 11.01.2017 (état 01.05.2022)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -29,7 +29,7 @@ vu la directive cantonale relative à la perception des frais dans les affaires 
 
 vu l’arrêté cantonal fixant le barème du droit spécial perçu pour la promotion de la santé et la prévention des maladies du 2 novembre 2016 (ADSPS);
 
-sur proposition du Département de l’économie et de la formation, \*
+sur la proposition du département en charge de l’économie, \*
 
 ordonne:
 
@@ -110,26 +110,27 @@ ordonne:
 
 <sup>1</sup> Le laboratoire d'œnologie facture ses émoluments comme suit:
 
-- a) chromatographie
-- b) acidité totale
-- c) acide sulfureux libre
-- d) pH
+- a) \* pH et acidité totale
+- b) \* chromatographie
+- c) \* anhydride sulfureux libre
+- d) \* anhydride sulfureux total
 - e) clinitest
-- f) acide sulfureux total
+- f) \* sucres
 - g) alcool
-- h) microscope
-- i) acidité volatile
-- j) sucres
-- k) tests troubles
-- l) essais de collages (par essai)
-- m) rapport de dégustation (par vin)
-- n) essais d'assemblage (par essai)
-- o) test trouble protéique
-- p) acide malique
-- q) acide lactique
-- r) acide tartrique
-- s) indice formol
-- t) densité
+- h) \* acidité volatile
+- i) \* acide malique
+- j) \* acide lactique
+- k) \* acide tartrique
+- l) \* indice de formol
+- m) \* cuivre
+- n) \* densité
+- o) \* tests de trouble
+- p) \* tests stabilité protéique
+- q) \* microscopie
+- r) \* rapport de dégustation (par vin)
+- s) \* essais de collage (par vin)
+- t) \* essais d'assemblage (par vin)
+- u) \* autres prestations sur demande
 
 <sup>2</sup> Lorsque le traitement d'un dossier par le laboratoire d'œnologie nécessite des démarches administratives complémentaires, du fait notamment d'indications incomplètes ou inexactes, de requête à caractère urgent ou de modifications par rapport à la demande initiale, un émolument additionnel de 50 francs à 500 francs est perçu afin de couvrir les frais administratifs supplémentaires.
 
@@ -149,6 +150,19 @@ ordonne:
 - b) surfaces en propriété de 1'001m² jusqu’à 5'000m²
 - c) surfaces en propriété supérieures à 5'000m²
 
+###### Art. 7a \* Emoluments pour le contrôle des pulvérisateurs et des drones pulvérisateurs
+
+<sup>1</sup> Le tarif pour le contrôle des drones pulvérisateurs suit les prescriptions de l'Association suisse pour l'équipement technique de l'agriculture (ASETA) et d'Agroscope. Il est dégressif en fonction du nombre d'appareils contrôlés et se présente comme suit:
+
+- a) 250 francs pour le premier contrôle;
+- b) 75 francs par contrôle du deuxième au cinquième contrôle;
+- c) 50 francs par contrôle dès le sixième contrôle.
+
+<sup>2</sup> Le contrôle des pulvérisateurs est facturé forfaitairement, au vu des dispositions de l'ASETA, comme suit:
+
+- a) 50 francs par intervention pour la vérification des points de contrôle ordinaires selon le protocole;
+- b) 100 francs par intervention pour la vérification des points de contrôle ordinaires selon le protocole, le test de répartition du produit et l'adaptation des buses et des réflecteurs.
+
 ###### Art. 8 Emoluments pour les estimations et expertises LDFR
 
 <sup>1</sup> Lorsque l'objet de la procédure a trait à une estimation ou approbation de la valeur de rendement et de la charge maximale d'un immeuble ou d'une entreprise agricole, les frais de décision perçus se calculent comme suit:
@@ -157,6 +171,8 @@ ordonne:
 |---|---|---|---|---|
 | A (cas simple - uniquement des parcelles agricoles) | Fr. 120 par page | Fr. 8 par décision \* | Fr. 10 par page | Fr. 200 la 1<sup>re</sup> parcelle, puis Fr. 30 supplémentaires par No de folio pour les parcelles suivantes |
 | B (cas complexe - parcelles agricoles avec bâtiments) | Fr. 120 par page | Fr. 8 par décision \* | Fr. 20 par page | Fr. 400 la 1<sup>re</sup> parcelle, puis Fr. 30 supplémentaires par No de folio pour les parcelles suivantes |
+
+<sup>2</sup> Le montant de l'émolument fixé à l'alinéa 1 ne peut pas dépasser la valeur de rendement du bien sur lequel porte la décision. \*
 
 ###### Art. 9 Emoluments pour les paiements directs
 
@@ -256,6 +272,28 @@ RCV BO/Abl. 3/2017
 | 06.12.2017 | 01.01.2018 | Art. 10 al. 1, Tableau, "Brevet et maîtrise pour 1/2 journée avec matériel spécifique ou module spécifique" | abrogé | BO/Abl. 50/2017 |
 | 06.12.2017 | 01.01.2018 | Art. 10 al. 1, Tableau, "Brevet et maîtrise pour 1 journée avec matériel spécifique ou module spécifique" | abrogé | BO/Abl. 50/2017 |
 | 06.12.2017 | 01.01.2018 | Art. 10 al. 2 | introduit | BO/Abl. 50/2017 |
+| 13.04.2022 | 01.05.2022 | Préambule | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, a) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, b) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, c) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, d) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, f) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, h) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, i) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, j) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, k) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, l) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, m) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, n) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, o) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, p) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, q) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, r) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, s) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, t) | modifié | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 al. 1, u) | introduit | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 7a | introduit | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 8 al. 2 | introduit | RO/AGS 2022-031 |
 
 # Tableau des modifications par disposition
 
@@ -264,9 +302,31 @@ RCV BO/Abl. 3/2017
 | Acte législatif | 11.01.2017 | 01.02.2017 | première version | BO/Abl. 3/2017 |
 | Titre de l'acte législatif | 06.12.2017 | 01.01.2018 | modifié | BO/Abl. 50/2017 |
 | Préambule | 06.12.2017 | 01.01.2018 | modifié | BO/Abl. 50/2017 |
+| Préambule | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, a) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, b) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, c) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, d) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, f) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, h) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, i) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, j) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, k) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, l) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, m) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, n) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, o) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, p) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, q) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, r) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, s) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, t) | 13.04.2022 | 01.05.2022 | modifié | RO/AGS 2022-031 |
+| Art. 6 al. 1, u) | 13.04.2022 | 01.05.2022 | introduit | RO/AGS 2022-031 |
 | Art. 7 al. 3 | 06.12.2017 | 01.01.2018 | introduit | BO/Abl. 50/2017 |
+| Art. 7a | 13.04.2022 | 01.05.2022 | introduit | RO/AGS 2022-031 |
 | Art. 8 al. 1, Tableau, "A (cas simple - uniquement des parcelles agricoles)" / "TBC (timbre) fixe" | 06.12.2017 | 01.01.2018 | modifié | BO/Abl. 50/2017 |
 | Art. 8 al. 1, Tableau, "B (cas complexe - parcelles agricoles avec bâtiments)" / "TBC (timbre) fixe" | 06.12.2017 | 01.01.2018 | modifié | BO/Abl. 50/2017 |
+| Art. 8 al. 2 | 13.04.2022 | 01.05.2022 | introduit | RO/AGS 2022-031 |
 | Art. 9 al. 6 | 06.12.2017 | 01.01.2018 | introduit | BO/Abl. 50/2017 |
 | Art. 9a | 06.12.2017 | 01.01.2018 | introduit | BO/Abl. 50/2017 |
 | Art. 10 al. 1, Tableau, "Brevet et maîtrise pour 1/2 journée sans matériel spécifique" | 06.12.2017 | 01.01.2018 | abrogé | BO/Abl. 50/2017 |
