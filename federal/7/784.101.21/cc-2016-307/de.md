@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Verordnung des BAKOM vom 26. Mai 2016 über Fernmeldeanlagen (VFAV)"
 short: "VFAV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-307-20220101-de-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20220501/de/xml/fedlex-data-admin-ch-eli-cc-2016-307-20220501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM<br>über Fernmeldeanlagen
 
 (VFAV)
 
-vom 26. Mai 2016 (Stand am 1. Januar 2022)
+vom 26. Mai 2016 (Stand am 1. Mai 2022)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -146,7 +146,7 @@ Anhang 2
 | RIR0201 | Terrestrische Rundfunksender | 16 |
 | RIR0203 | Funkanwendungen für Programmerstellung und bei Veranstaltungen (PMSE) | 21 |
 | RIR0301 | Punkt-zu-Multipunkt-Richtfunkanlagen | 11 |
-| RIR0302 | Punkt-zu-Punkt-Richtfunkanlagen | 27 |
+| RIR0302 | Punkt-zu-Punkt-Richtfunkanlagen | 28 |
 | RIR0501 | Digitale zellulare Telefonie | 18 |
 | RIR0503 | Drahtlose Telefone | 9 |
 | RIR0504 | Funkanlagen für Notfalldienste | 11 |
@@ -159,8 +159,8 @@ Anhang 2
 | RIR0702 | Wettersonden | 7 |
 | RIR0703 | Wetterradar | 8 |
 | RIR0705 | Wind-Profiler | 6 |
-| RIR0806 | Terrestrische stationäre Satellitenfunkanlagen (FSS) | 16 |
-| RIR0808 | Terrestrische bewegliche Satellitenfunkanlagen (MSS) | 17 |
+| RIR0806 | Terrestrische stationäre Satellitenfunkanlagen (FSS) | 17 |
+| RIR0808 | Terrestrische bewegliche Satellitenfunkanlagen (MSS) | 18 |
 | RIR0809 | Satellitennavigationssysteme (RNSS) | 4 |
 | RIR1001 | Alarmanlagen | 12 |
 | RIR1002 | Eisenbahnanwendungen | 11 |
