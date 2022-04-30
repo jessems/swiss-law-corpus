@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.32"
 title: "Personalreglement der Universität St.Gallen (HSG)"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.32/versions/2757/show_as_json"
+version: "2022-05-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.32/versions/3345/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17330"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Personalreglement der Universität St.Gallen (HSG)
 
-vom 05.05.2014 (Stand 01.01.2019)
+vom 05.05.2014 (Stand 01.05.2022)
 
 Der Universitätsrat der Universität St.Gallen
 
@@ -199,11 +199,7 @@ nachfolgendes Personalreglement:[^4]
 
 <sup>2</sup> Für Dozentinnen und Dozenten gelten Art. 56 des Universitätsstatuts vom 25. Oktober 2010[^13] sowie die vom Universitätsrat erlassenen Richtlinien für Nebenaktivitäten und den Nebenerwerb von Dozierenden an der HSG vom 3. Mai 2010[^14]. Die Rektorin oder der Rektor kontrolliert die Einhaltung der Regelung.
 
-###### Art. 24 Rechte an Erfindungen
-
-<sup>1</sup> Die Rechte an Erfindungen gehören der Universität St.Gallen.
-
-<sup>2</sup> Die Universität richtet für die an sie übergegangenen Rechte an Erfindungen, die nicht in Erfüllung von Pflichten aus dem Arbeitsverhältnis entstanden sind, eine angemessene Vergütung im Sinne von Art. 70 Abs. 3 des Personalgesetzes vom 25. Januar 2011[^15] aus.
+###### Art. 24\* …
 
 ###### Art. 25 Dienstzeit
 
@@ -223,9 +219,9 @@ nachfolgendes Personalreglement:[^4]
 
 ###### Art. 28 Zeitguthaben und Zeitschuld
 
-<sup>1</sup> Die Universität wendet keine Block- und Gleitzeiten gemäss Art. 34 und 40 der Personalverordnung vom 13. Dezember 2011[^16] an.
+<sup>1</sup> Die Universität wendet keine Block- und Gleitzeiten gemäss Art. 34 und 40 der Personalverordnung vom 13. Dezember 2011[^15] an.
 
-<sup>2</sup> Zeitguthaben oder Zeitschulden ergeben sich aus der Differenz zwischen der täglichen Normalarbeitszeit gemäss Art. 33 der Personalverordnung vom 13. Dezember 2011[^17] oder der im Vertrag definierten täglichen Sollarbeitszeit und der tatsächlich geleisteten Arbeitszeit.
+<sup>2</sup> Zeitguthaben oder Zeitschulden ergeben sich aus der Differenz zwischen der täglichen Normalarbeitszeit gemäss Art. 33 der Personalverordnung vom 13. Dezember 2011[^16] oder der im Vertrag definierten täglichen Sollarbeitszeit und der tatsächlich geleisteten Arbeitszeit.
 
 <sup>3</sup> Der Ausgleich von Zeitguthaben oder Zeitschulden erfolgt nach Absprache zwischen Mitarbeiterin und Mitarbeiter und ihrer oder ihrem Vorgesetzten.
 
@@ -257,7 +253,7 @@ nachfolgendes Personalreglement:[^4]
 
 ###### Art. 32 Ferien
 
-<sup>1</sup> Für Mitarbeiterinnen und Mitarbeiter mit Vertrauensarbeitszeit können in Ergänzung zum Ferienanspruch nach Art. 61 der Personalverordnung vom 13. Dezember 2011[^18] zusätzliche Ferientage gewährt werden. Der Universitätsrat erlässt unter Beachtung von Art. 8 Abs. 2 dieses Erlasses Vorschriften über deren Rahmenbedingungen und Voraussetzungen.
+<sup>1</sup> Für Mitarbeiterinnen und Mitarbeiter mit Vertrauensarbeitszeit können in Ergänzung zum Ferienanspruch nach Art. 61 der Personalverordnung vom 13. Dezember 2011[^17] zusätzliche Ferientage gewährt werden. Der Universitätsrat erlässt unter Beachtung von Art. 8 Abs. 2 dieses Erlasses Vorschriften über deren Rahmenbedingungen und Voraussetzungen.
 
 <sup>2</sup> Mit den zusätzlichen Ferientagen sind sämtliche Überzeitansprüche abgegolten.
 
@@ -273,7 +269,7 @@ nachfolgendes Personalreglement:[^4]
 
 ###### Art. 34a\* Referenzfunktionen für das Verwaltungspersonal
 
-<sup>1</sup> Angelehnt an die Referenzfunktionen nach Anhang 1 der Personalverordnung vom 13. Dezember 2011[^19] erlässt der Universitätsrat die Referenzfunktionen des Verwaltungspersonals der Universität mit den zugehörigen Lohnbändern als Anhang zu den Ausführungsbestimmungen zum Personalreglement vom 2. November 2015. Spezifische Stellenprofile können in eigenen Referenzfunktionen erfasst werden, die in Anhang 1 der Personalverordnung vom 13. Dezember 2011[^20] nicht enthalten sind.
+<sup>1</sup> Angelehnt an die Referenzfunktionen nach Anhang 1 der Personalverordnung vom 13. Dezember 2011[^18] erlässt der Universitätsrat die Referenzfunktionen des Verwaltungspersonals der Universität mit den zugehörigen Lohnbändern als Anhang zu den Ausführungsbestimmungen zum Personalreglement vom 2. November 2015. Spezifische Stellenprofile können in eigenen Referenzfunktionen erfasst werden, die in Anhang 1 der Personalverordnung vom 13. Dezember 2011[^19] nicht enthalten sind.
 
 <sup>2</sup> Die Organisationeinheit ordnet jede Stelle einer Referenzfunktion zu. Die Zuordnung erfordert die Zustimmung des Ressorts Personal. Besteht kein Einvernehmen, entscheidet die Rektorin oder der Rektor.
 
@@ -281,7 +277,7 @@ nachfolgendes Personalreglement:[^4]
 
 ###### Art. 35a\* Anfangslohn und Lohnüberprüfung
 
-<sup>1</sup> Der Universitätsrat kann Ausführungsbestimmungen zur Bemessung des Anfangslohns bei Eintritt in die Universität oder bei Übernahme einer anderen Stelle an der Universität sowie zur periodischen Überprüfung der Lohneinstufungen erlassen. Er orientiert sich dabei an den entsprechenden Regelungen in der Personalverordnung vom 13. Dezember 2011[^21] und den zugehörigen Weisungen.
+<sup>1</sup> Der Universitätsrat kann Ausführungsbestimmungen zur Bemessung des Anfangslohns bei Eintritt in die Universität oder bei Übernahme einer anderen Stelle an der Universität sowie zur periodischen Überprüfung der Lohneinstufungen erlassen. Er orientiert sich dabei an den entsprechenden Regelungen in der Personalverordnung vom 13. Dezember 2011[^20] und den zugehörigen Weisungen.
 
 ## (1.4.) 4. Konfliktregelung
 
@@ -295,7 +291,7 @@ nachfolgendes Personalreglement:[^4]
 
 <sup>1</sup> Für die Universität St.Gallen kommt das universitätseigene Schlichtungsverfahren zur Anwendung.
 
-<sup>2</sup> Verfahren, Rechte und Pflichten der im Schlichtungsverfahren involvierten Stellen, insbesondere der Ombudsstelle der Universität, richten sich nach dem Reglement über die Schlichtungsverfahren an der Universität St.Gallen vom 1. März 2012[^22].
+<sup>2</sup> Verfahren, Rechte und Pflichten der im Schlichtungsverfahren involvierten Stellen, insbesondere der Ombudsstelle der Universität, richten sich nach dem Reglement über die Schlichtungsverfahren an der Universität St.Gallen vom 1. März 2012[^21].
 
 ###### Art. 38 Streitigkeiten aus dem Arbeitsverhältnis
 
@@ -303,24 +299,24 @@ nachfolgendes Personalreglement:[^4]
 
 ###### Art. 39 Meldung von Missständen
 
-<sup>1</sup> Die Mitarbeiterin oder der Mitarbeiter kann Missstände der vorgesetzten Stelle oder der nach dem Reglement über die Schlichtungsverfahren an der Universität St.Gallen vom 1. März 2012[^23] zuständigen Stelle der Universität melden.
+<sup>1</sup> Die Mitarbeiterin oder der Mitarbeiter kann Missstände der vorgesetzten Stelle oder der nach dem Reglement über die Schlichtungsverfahren an der Universität St.Gallen vom 1. März 2012[^22] zuständigen Stelle der Universität melden.
 
-<sup>2</sup> Die Mitarbeiterin oder der Mitarbeiter verstösst nicht gegen die Treuepflicht, wenn sie oder er der durch das Reglement über die Schlichtungsverfahren an der Universität St.Gallen vom 1. März 2012[^24] bezeichneten internen Meldestelle in Treu und Glauben Missstände meldet.
+<sup>2</sup> Die Mitarbeiterin oder der Mitarbeiter verstösst nicht gegen die Treuepflicht, wenn sie oder er der durch das Reglement über die Schlichtungsverfahren an der Universität St.Gallen vom 1. März 2012[^23] bezeichneten internen Meldestelle in Treu und Glauben Missstände meldet.
 
 <sup>3</sup> Der Universitätsrat erlässt ergänzende Richtlinien zum Schutz von Mitarbeiterinnen und Mitarbeitern, die Missstände nach Abs. 1 dieser Bestimmung melden.
 
 ###### Art. 40 Vorgehen bei Pflichtverletzung
 
-<sup>1</sup> Das Vorgehen bei Pflichtverletzungen richtet sich nach Art. 71 bis 74 des Personalgesetzes vom 25. Januar 2011[^25]. Zuständig für Ermahnung, Beanstandung und Einleitung einer Administrativuntersuchung ist:
+<sup>1</sup> Das Vorgehen bei Pflichtverletzungen richtet sich nach Art. 71 bis 74 des Personalgesetzes vom 25. Januar 2011[^24]. Zuständig für Ermahnung, Beanstandung und Einleitung einer Administrativuntersuchung ist:
 
-- a) der Universitätsrat für Mitglieder des Rektorats und die Dozierenden gemäss Art. 38 Abs. 1 lit. a Universitätsstatut vom 25. Oktober 2010[^26];
+- a) der Universitätsrat für Mitglieder des Rektorats und die Dozierenden gemäss Art. 38 Abs. 1 lit. a Universitätsstatut vom 25. Oktober 2010[^25];
 - b) die Rektorin oder der Rektor für das übrige Personal.
 
 ###### Art. 41 Personalrechtliche Massnahmen
 
-<sup>1</sup> Die Anordnung von personalrechtlichen Massnahmen richtet sich nach Art. 75 bis 77 des Personalgesetzes vom 25. Januar 2011[^27]. Zuständig für die Anordnung von personalrechtlichen Massnahmen ist:
+<sup>1</sup> Die Anordnung von personalrechtlichen Massnahmen richtet sich nach Art. 75 bis 77 des Personalgesetzes vom 25. Januar 2011[^26]. Zuständig für die Anordnung von personalrechtlichen Massnahmen ist:
 
-- a) der Universitätsrat für die Mitglieder des Rektorats und die Dozierenden gemäss Art. 38 Abs. 1 lit. a Universitätsstatut vom 25. Oktober 2010[^28];
+- a) der Universitätsrat für die Mitglieder des Rektorats und die Dozierenden gemäss Art. 38 Abs. 1 lit. a Universitätsstatut vom 25. Oktober 2010[^27];
 - b) die Rektorin oder der Rektor für das übrige Personal.
 
 # (2.) II. Besondere Bestimmungen
@@ -375,13 +371,13 @@ nachfolgendes Personalreglement:[^4]
 
 ###### Art. 51 Berufliche Vorsorge
 
-<sup>1</sup> Die Übertragung der Rechte und Pflichten der beruflichen Vorsorge nach Art. 11 Abs. 1 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982[^29] im Rahmen einer ordentlichen Beschäftigung auf eine Vorsorgeeinrichtung erfolgt bis spätestens acht Jahre nach Vollzugsbeginn dieses Erlasses.
+<sup>1</sup> Die Übertragung der Rechte und Pflichten der beruflichen Vorsorge nach Art. 11 Abs. 1 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982[^28] im Rahmen einer ordentlichen Beschäftigung auf eine Vorsorgeeinrichtung erfolgt bis spätestens acht Jahre nach Vollzugsbeginn dieses Erlasses.
 
 <sup>2</sup> In der Übergangsphase dürfen bestehende Vorsorgeverträge nicht mehr verlängert und neue Verträge dürfen nicht mehr abgeschlossen werden.
 
 ###### Art. 52 Zeitguthaben: Übertragung auf das Folgejahr
 
-<sup>1</sup> Die Bereinigung der Zeitguthaben nach Art. 43 der Personalverordnung vom 13. Dezember 2011[^30] erfolgt innerhalb von 24 Monaten nach Vollzugsbeginn dieses Erlasses.
+<sup>1</sup> Die Bereinigung der Zeitguthaben nach Art. 43 der Personalverordnung vom 13. Dezember 2011[^29] erfolgt innerhalb von 24 Monaten nach Vollzugsbeginn dieses Erlasses.
 
 nGS -
 
@@ -391,6 +387,7 @@ nGS -
 |---|---|---|---|---|
 | Erlass | Grunderlass | - | 05.05.2014 | 01.10.2014 |
 | Art. 8, Abs. 1, e) | geändert | --- | 15.06.2018 | 01.01.2019 |
+| Art. 24 | aufgehoben | 2022-021 | 07.03.2022 | 01.05.2022 |
 | Art. 34 | aufgehoben | --- | 15.06.2018 | 01.01.2019 |
 | Art. 34a | eingefügt | --- | 15.06.2018 | 01.01.2019 |
 | Art. 35 | aufgehoben | --- | 15.06.2018 | 01.01.2019 |
@@ -406,6 +403,7 @@ nGS -
 | 15.06.2018 | 01.01.2019 | Art. 34a | eingefügt | --- |
 | 15.06.2018 | 01.01.2019 | Art. 35 | aufgehoben | --- |
 | 15.06.2018 | 01.01.2019 | Art. 35a | eingefügt | --- |
+| 07.03.2022 | 01.05.2022 | Art. 24 | aufgehoben | 2022-021 |
 
 [^1]: sGS 217.11.
 [^2]: sGS 217.15.
@@ -421,19 +419,18 @@ nGS -
 [^12]: sGS 143.11.
 [^13]: sGS 217.15.
 [^14]: In der Gesetzessammlung nicht veröffentlicht.
-[^15]: sGS 143.1.
+[^15]: sGS 143.11.
 [^16]: sGS 143.11.
 [^17]: sGS 143.11.
 [^18]: sGS 143.11.
 [^19]: sGS 143.11.
 [^20]: sGS 143.11.
-[^21]: sGS 143.11.
+[^21]: In der Gesetzessammlung nicht veröffentlicht; überholt durch Schlichtungsreglement vom 20. Mai 2019.
 [^22]: In der Gesetzessammlung nicht veröffentlicht; überholt durch Schlichtungsreglement vom 20. Mai 2019.
 [^23]: In der Gesetzessammlung nicht veröffentlicht; überholt durch Schlichtungsreglement vom 20. Mai 2019.
-[^24]: In der Gesetzessammlung nicht veröffentlicht; überholt durch Schlichtungsreglement vom 20. Mai 2019.
-[^25]: sGS 143.1.
-[^26]: sGS 217.15.
-[^27]: sGS 143.1.
-[^28]: sGS 217.15.
-[^29]: SR 831.40.
-[^30]: sGS 143.11.
+[^24]: sGS 143.1.
+[^25]: sGS 217.15.
+[^26]: sGS 143.1.
+[^27]: sGS 217.15.
+[^28]: SR 831.40.
+[^29]: sGS 143.11.
