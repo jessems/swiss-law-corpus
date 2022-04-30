@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/299"
 title: "Ordonnance du 26 mai 2021 sur les mesures concernant les manifestations publiques d’importance supracantonale en lien avec l’épidémie de COVID-19 (Ordonnance COVID-19 manifestations publiques)"
 lang: "fr"
-version: "2021-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/299/20210626/fr/xml/fedlex-data-admin-ch-eli-cc-2021-299-20210626-fr-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/299/20220501/fr/xml/fedlex-data-admin-ch-eli-cc-2021-299-20220501-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les mesures concernant les manifestations publiques d’import
 
 (Ordonnance COVID-19 manifestations publiques)
 
-du 26 mai 2021 (Etat le 26 juin 2021)
+du 26 mai 2021 (Etat le 1<sup>er</sup> mai 2022)
 
 Le Conseil fédéral suisse,
 
@@ -48,16 +48,16 @@ Elle ne participe pas aux coûts occasionnés à un canton par le soutien accord
 
 ###### Art. 2 Manifestations
 
-<sup>1</sup> Le canton peut soutenir les manifestations d’importance supracantonale dont la tenue est prévue entre le 1<sup>er</sup> juin 2021 et le 30 avril 2022 et qui sont reportées ou annulées sur ordre ultérieur des autorités en raison de l’épidémie de COVID-19 (art. 11*a*, al. 1, de la loi COVID-19 du 25 septembre 2020).
+<sup>1</sup> Le canton peut soutenir les manifestations d’importance supracantonale dont la tenue est prévue entre le 1<sup>er</sup> juin 2021 et le 31 décembre 2022 et qui sont reportées ou annulées sur ordre ultérieur des autorités en raison de l’épidémie de COVID-19 (art. 11*a*, al. 1, de la loi COVID-19 du 25 septembre 2020).[^2]
 
 <sup>2</sup> Il peut, dans un cas particulier, apporter une aide aux manifestations qui ne sont pas annulées, mais qui ne peuvent, sur ordre ultérieur des autorités en raison de l’épidémie de COVID-19, être organisées qu’en réduisant de plus de 30 % le nombre de personnes par rapport à ce que prévoyait l’autorisation ou en supprimant la restauration, pour autant que la prestation de soutien cantonale soit réduite par rapport à celle qui aurait été versée en cas d’annulation.
 
 <sup>3</sup>
 
-N’entrent pas en ligne de compte les manifestations:
+N’ont pas droit à un soutien les manifestations pour lesquelles le droit cantonal exige une autorisation si:
 
-- a.[^2] qui, au moment du dépôt de la demande, ne sont pas autorisées à la date prévue, en vertu de l’art. 16 ou 18 de l’ordonnance COVID-19 du 23 juin 2021 situation particulière[^3] ou du droit cantonal, ou
-- b.[^4] dont l’autorisation est révoquée ultérieurement parce que l’entreprise organisatrice ne respecte pas les conditions prévues aux art. 16 et 17 ou à l’art. 18 de l’ordonnance COVID-19 situation particulière ou par le droit cantonal, notamment les exigences relatives au plan de protection.
+- a. au moment du dépôt de la demande de soutien, elles ne remplissent pas les prescriptions sanitaires cantonales à la date prévue de la manifestation, ou que
+- b. l’autorisation est révoquée ultérieurement parce que l’entreprise organisatrice ne respecte pas les prescriptions sanitaires cantonales, notamment les exigences relatives au plan de protection.[^3]
 
 <sup>4</sup>
 
@@ -80,9 +80,9 @@ Les manifestations doivent:
 
 <sup>1</sup> Pour chaque manifestation, l’entreprise organisatrice dépose préalablement une demande auprès de l’autorité cantonale compétente visée à l’art. 14, al. 1 à 3. Si plusieurs entreprises organisatrices sont associées à l’organisation d’une manifestation, la demande est présentée par celle qui en assume la responsabilité globale.
 
-<sup>2</sup> La demande déposée en vertu de la présente ordonnance doit être conforme à l’autorisation cantonale prévue à l’art. 16 ou 18 de l’ordonnance COVID-19 du 23 juin 2021 situation particulière[^5] et par le droit cantonal, en ce qui concerne la date, la durée, le lieu de la manifestation et le nombre de personnes envisagé.[^6]
+<sup>2</sup> Les demandes portant sur des manifestations soumises à une autorisation sanitaire cantonale doivent comporter, en ce qui concerne la date, la durée, le lieu de la manifestation et le nombre de participants envisagé, les mêmes indications que celles figurant dans l’autorisation.[^4]
 
-<sup>3</sup> Les demandes peuvent être déposées jusqu’au 28 février 2022.
+<sup>3</sup> Les demandes peuvent être déposées jusqu’au 31 octobre 2022.[^5]
 
 ###### Art. 5 Documents et pièces justificatives
 
@@ -91,7 +91,7 @@ Les manifestations doivent:
 L’entreprise organisatrice doit déposer la demande accompagnée de documents qui contiennent notamment les éléments suivants:
 
 - a. une description de la manifestation, en particulier le thème, la date et la durée, le lieu, le nombre de personnes envisagé, et la justification de la mesure dans laquelle le public ou le cercle des participants est plus large que celui du canton où elle se déroule;
-- b.[^7] l’autorisation cantonale déjà délivrée pour la manifestation, pour autant que l’art. 16 ou 18 de l’ordonnance COVID-19 du 23 juin 2021 situation particulière[^8] ou le droit cantonal en exige une; si l’autorisation n’a pas encore été délivrée: une confirmation du canton dans lequel se déroule la manifestation attestant que celle-ci répond aux conditions prévues aux art. 16 et 17 ou à l’art. 18 de l’ordonnance COVID-19 situation particulière et aux exigences cantonales;
+- b.[^6] si le droit cantonal exige une autorisation sanitaire: l’autorisation en question ou, lorsqu’elle n’a pas encore été délivrée, une confirmation du canton dans lequel se déroule la manifestation attestant que les prescriptions cantonales sont remplies;
 - c. les recettes et dépenses budgétisées, qui prouvent que les coûts sont couverts conformément à l’art. 2, al. 5;
 - d. un justificatif des contributions publiques budgétisées;
 - e. les dispositions prises pour atténuer le dommage;
@@ -249,11 +249,12 @@ Le SECO est compétent pour l’exécution de la présente ordonnance pour ce qu
 
 <sup>2</sup> Elle a effet jusqu’au 30 avril 2022.
 
+<sup>3</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2022.[^7]
+
 [^1]: RS 818.102
-[^2]: Nouvelle teneur selon l’annexe 3 ch. 2 de l’O COVID-19 du 23 juin 2021 situation particulière, en vigueur depuis le 26 juin 2021 (RO 2021 379).
-[^3]: RS 818.101.26
-[^4]: Nouvelle teneur selon l’annexe 3 ch. 2 de l’O COVID-19 du 23 juin 2021 situation particulière, en vigueur depuis le 26 juin 2021 (RO 2021 379).
-[^5]: RS 818.101.26
-[^6]: Nouvelle teneur selon l’annexe 3 ch. 2 de l’O COVID-19 du 23 juin 2021 situation particulière, en vigueur depuis le 26 juin 2021 (RO 2021 379).
-[^7]: Nouvelle teneur selon l’annexe 3 ch. 2 de l’O COVID-19 du 23 juin 2021 situation particulière, en vigueur depuis le 26 juin 2021 (RO 2021 379).
-[^8]: RS 818.101.26
+[^2]: Nouvelle teneur selon le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 246).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 246).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 246).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 246).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 246).
+[^7]: Introduit par le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 246).
