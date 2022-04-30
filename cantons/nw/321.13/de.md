@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "321.13"
 title: "Verordnung zu Massnahmen im Kulturbereich gemäss Covid-19-Gesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/219267/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/219582/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33147"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 zu Massnahmen im Kulturbereich gemäss Covid-19Gesetz
 (kantonale Covid-19-Kulturverordnung)
-vom 15. Februar 2022 (Stand 1. Januar 2022)
+vom 15. Februar 2022 (Stand 1. Mai 2022)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 der Kantonsverfassung, in Ausführung von
@@ -127,11 +127,9 @@ folgende Zwischenfristen:
 1.
 für Schäden zwischen dem 1. Januar 2022 und dem 30. April
 2022: bis zum 31.Mai 2022;
-2.
-für Schäden zwischen dem 1. Mai 2022 und dem 31. August
-2022: bis zum 30. September 2022;
-3.
-für Schäden zwischen dem 1. September 2022 und dem 31. Dezember 2022: bis zum 30. November 2022.
+2. * für Schäden zwischen dem 1. Mai 2022 und dem 30. Juni 2022:
+bis zum 31. Juli 2022.
+3. * …
 1
 
 Gesuche für Beiträge an Transformationsprojekte sind bis am 30. November 2022 einzureichen.
@@ -216,6 +214,26 @@ Erstfassung
 
 2022-009
 
+05.07.2022
+
+01.05.2022
+
+§ 6 Abs. 1, 2.
+
+geändert
+
+2022-024
+
+05.07.2022
+
+01.05.2022
+
+§ 6 Abs. 1, 3.
+
+aufgehoben
+
+2022-024
+
 5
 
 321.13
@@ -240,5 +258,25 @@ Erlass
 Erstfassung
 
 2022-009
+
+§ 6 Abs. 1, 2.
+
+05.07.2022
+
+01.05.2022
+
+geändert
+
+2022-024
+
+§ 6 Abs. 1, 3.
+
+05.07.2022
+
+01.05.2022
+
+aufgehoben
+
+2022-024
 
 6
