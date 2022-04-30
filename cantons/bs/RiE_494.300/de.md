@@ -1,157 +1,114 @@
 ---
 jurisdiction: "BS"
 number: "RiE 494.300"
-title: "Reglement der Kommission für Bildende Kunst der Gemeinde Riehen"
+title: "Reglement betreffend die Förderung der Bildenden Kunst durch die Gemeinde Riehen"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20494.300/versions/4644/show_as_json"
+version: "2022-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20494.300/versions/5509/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4889"
 format: "lexwork"
 ---
 
 RiE 494.300
 
-Reglement der Kommission für Bildende Kunst der Gemeinde Riehen
+Reglement betreffend die Förderung der Bildenden Kunst durch die Gemeinde Riehen
 
-(Reglement Kunstkommission)
+(Reglement Bildende Kunst)
 
-Vom 27. April 2010 (Stand 1. April 2019)
+Vom 29. März 2022 (Stand 1. Mai 2022)
 
-Der Gemeinderat Riehen
+Der Gemeinderat Riehen,
 
-erlässt gestützt auf die Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002[^1] nachstehendes Reglement:
+gestützt auf § 24 Abs. 3 lit. e der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002[^1],
+
+beschliesst:
 
 ###### § 1 Grundsatz
 
-<sup>1</sup> Die Gemeinde Riehen ist bestrebt, durch Ausstellungen und Ankauf von Werken der Bildenden Kunst den Kontakt zwischen Öffentlichkeit und Künstlerinnen und Künstlern zu fördern, um so zu einem vertieften Verständnis auch gegenüber ungewohnten Erscheinungsformen des heutigen Kunstschaffens zu finden.
+<sup>1</sup> Die Gemeinde Riehen ist bestrebt, durch Ausstellungen und Ankauf von Werken der Bildenden Kunst den Kontakt zwischen Öffentlichkeit und Kunstschaffenden zu fördern, um so zu einem vertieften Verständnis auch gegenüber ungewohnten Erscheinungsformen des heutigen Kunstschaffens zu finden.
 
-<sup>2</sup> Der Kunst Raum Riehen in den ehemaligen Ökonomiegebäuden des Berowerguts steht den Kunstausstellungen der Gemeinde zur Verfügung.
+<sup>2</sup> Die Gemeinde vernetzt sich mit Institutionen und Kunstschaffenden im Bereich der Bildenden Kunst.
 
-<sup>3</sup> Zur Förderung von Künstlerinnen und Künstlern stellt die Gemeinde subventionierte Ateliers zur Verfügung.
+<sup>3</sup> Die Gemeinde dokumentiert und pflegt das reiche kulturhistorische Erbe und macht es der Öffentlichkeit bekannt.
 
-###### § 2 Kommission
+###### § 2 Kunst Raum Riehen
+
+<sup>1</sup> Der Kunst Raum Riehen in den ehemaligen Ökonomiegebäuden des Berowerguts steht den Kunstausstellungen der Gemeinde zur Verfügung.
+
+<sup>2</sup> Der Kunst Raum Riehen bietet eine Plattform für Kunstschaffende der Bildenden Kunst.
+
+<sup>3</sup> Er dient auch der Vermittlung und Bildung zu Themen der Bildenden Kunst.
+
+###### § 3 Kunstbesitz
+
+<sup>1</sup> Der Kunstbesitz der Gemeinde dokumentiert das künstlerische Schaffen mit Bezug zur Gemeinde Riehen. Er dient der Repräsentation und Ausstattung ihrer Gebäude und der Gestaltung des öffentlichen Raumes.
+
+<sup>2</sup> Die zuständige Verwaltungsabteilung pflegt und dokumentiert den Kunstbesitz.
+
+###### § 4 Förderung von Kunstschaffenden
+
+<sup>1</sup> Zur Förderung von Kunstschaffenden stellt die Gemeinde subventionierte Ateliers zur Verfügung.
+
+###### § 5 Kommission für Bildende Kunst
 
 <sup>1</sup> Der Gemeinderat wählt auf seine eigene Amtsdauer eine Kommission für Bildende Kunst.
 
-###### § 3 Mitglieder \*
+<sup>2</sup> Sie berät als Fachgremium den Gemeinderat und die zuständige Verwaltungsabteilung im Bereich der Bildenden Kunst.
 
-<sup>1</sup> Die Kommission besteht aus einem Präsidium, einem Vizepräsidium und sechs bis acht Mitgliedern. \*
+<sup>3</sup> Sie hat insbesondere folgende Aufgaben:
 
-<sup>2</sup> Zwei Mitglieder sollen Künstlerinnen oder Künstler der Bildenden Kunst sein. Ihre Mitgliedschaft in der Kommission wird in der Regel auf vier Jahre begrenzt.
+- a) Beratung der Gemeinde in Sachen Bildende Kunst;
+- b) Förderung der Vernetzung der Gemeinde mit Kunstschaffenden und Institutionen der Region;
+- c) Beratung bei der Programmgestaltung des Kunst Raum Riehen;
+- d) Empfehlung für die Auswahl der Mietenden der subventionierten Künstlerateliers;
+- e) Unterbreitung von Vorschlägen für die Auftragserteilung an Kunstschaffende für Kunstprojekte der Gemeinde sowie Kunst- und Bauwettbewerbe;
+- f) Beratung bei Anfragen zur Übernahme von Nachlässen und Werkbeständen von Kunstschaffenden;
+- g) Empfehlung von Werkankäufen von regionalen Kunstschaffenden für den Kunstbesitz der Gemeinde Riehen.
+
+<sup>4</sup> Mitglieder der Kommission können für ausgewählte Ausstellungen die Kuratierung im Auftrag der Gemeinde übernehmen.
+
+###### § 6 Zusammensetzung der Kommission
+
+<sup>1</sup> Die Kommission besteht aus einem Präsidium, einem Vizepräsidium und mindestens vier weiteren Mitgliedern.
+
+<sup>2</sup> Zwei Mitglieder sollen Kunstschaffende der Bildenden Kunst sein.
 
 <sup>3</sup> Das für die Kultur zuständige Mitglied des Gemeinderats steht der Kommission ex officio vor.
 
-<sup>4</sup> Die Leitung des Kunst Raum Riehen hat das Vizepräsidium ex officio. Sie hat ein Stimmrecht. \*
+<sup>4</sup> Die Leitung des Kunst Raum Riehen hat das Vizepräsidium ex officio. Sie hat ein Stimmrecht.
 
-###### § 4 Organisation und Beschlussfähigkeit \*
+###### § 7 Organisation und Beschlussfähigkeit
 
 <sup>1</sup> Die Kommission tritt auf Einladung des Präsidiums so oft zusammen, als es die Geschäfte erfordern. Sie ist bei Anwesenheit von vier Mitgliedern (inklusive Präsidium) beschlussfähig.
 
 <sup>2</sup> Bei Stimmengleichheit entscheidet das Präsidium.
 
-<sup>3</sup> Widerspricht ein Beschluss der Kommission den Vorgaben und Zielsetzungen der Gemeinde oder ist aufgrund einer Beschlussunfähigkeit der Kommission die Aufgabenerfüllung im Zusammenhang mit dem Kunst Raum gefährdet oder nicht möglich, leitet das Präsidium die notwendigen Schritte ein. In diesem Fall muss das Geschäft dem Gemeinderat zur Genehmigung vorgelegt werden. \*
+###### § 8 Amtszeitbeschränkung und Nachrücken
 
-###### § 5
+<sup>1</sup> Die Amtsdauer der Mitglieder beträgt maximal acht Jahre.
 
-<sup>1</sup> Nachrückende Mitglieder der Kommission werden vom Gemeinderat gewählt. Die Kommission hat ein Vorschlagsrecht.
+<sup>2</sup> Nachrückende Mitglieder der Kommission werden vom Gemeinderat gewählt. Die Kommission hat ein Vorschlagsrecht.
 
-###### § 6 \* Aufgaben
+###### § 9 Richtlinien
 
-<sup>1</sup> Die Kommission für Bildende Kunst nimmt folgende Aufgaben in Zusammenarbeit mit der Verwaltung wahr:
+<sup>1</sup> Die Leitung der zuständigen Verwaltungsabteilung erlässt Richtlinien für die Nutzung und den Betrieb des Kunst Raum Riehen, die Bewirtschaftung des Kunstbesitzes der Gemeinde und die subventionierten Ateliers für Kunstschaffende, welche vom Gemeinderat zu genehmigen sind.
 
-- a) \* Kunst Raum Riehen: Programmgestaltung und Organisation von Ausstellungen und ergänzenden Veranstaltungen im Kunst Raum Riehen oder an anderen Orten, Jahresprogramm, Benennung der Kuratorinnen und Kuratoren;
-- b) \* Auswahl der Mieterinnen und Mieter der subventionierten Künstlerateliers;
-- c) \* Vorschlagsrecht für die Auftragserteilung an Künstlerinnen und Künstler für Kunstprojekte der Gemeinde und Überwachung der Ausführung;
-- d) \* Beratung betreffend Pflege, Ergänzung und Verwaltung des Kunstbesitzes;
-- e) \* Beratung des Gemeinderats in Belangen der bildenden Kunst.
+*Schlussbestimmung*
 
-###### § 7 Kunst Raum Riehen
+Dieses Reglement ist zu publizieren; es tritt am 1. Mai 2022 in Kraft. Auf den gleichen Zeitpunkt wird das Reglement der Kommission für Bildende Kunst der Gemeinde Riehen (Reglement Kunstkommission) vom 27. April 2010 aufgehoben.
 
-<sup>1</sup> Die Kommission erlässt ein Leitbild, welches vom Gemeinderat zu genehmigen ist. \*
-
-<sup>2</sup> Die Mitglieder der Kommission unterbreiten Vorschläge zur Kuratierung von Ausstellungen und Veranstaltungen. Die Kommission stimmt über die Vorschläge ab. \*
-
-<sup>3</sup> Die Leitung der zuständigen Verwaltungsabteilung kann Richtlinien für den Betrieb und die Nutzung des Kunst Raum Riehen erlassen. \*
-
-<sup>4</sup> Die Leitung des Kunst Raum Riehen ist zuständig für: \*
-
-- a) die Organisation, die Administration, die Einhaltung des Budgets und die Öffentlichkeitsarbeit für die Ausstellungen und ergänzenden Veranstaltungen in Zusammenarbeit mit den jeweiligen Kuratorinnen und Kuratoren;
-- b) den Abschluss der Verträge mit den von der Kommission für die einzelnen Ausstellungen bestimmten externen Kuratorinnen und Kuratoren;
-- c) den Abschluss von Verträgen mit Dritten im Zusammenhang mit den Ausstellungen und Veranstaltungen.
-
-<sup>5</sup> Kuratieren Mitglieder der Kommission einzelne Ausstellungen, erfüllen sie ihre Aufgaben im Rahmen der Budgetvorgaben und weiterer Vorgaben der Gemeinde. Sie erhalten für ihren Kuratierungsaufwand eine Pauschale. \*
-
-###### § 8 Subventionierte Ateliers
-
-<sup>1</sup> Die Leitung der zuständigen Verwaltungsabteilung erlässt Richtlinien für die Vermietung von subventionierten Künstlerateliers, welche vom Gemeinderat zu genehmigen sind. \*
-
-###### § 8a \* Kunstbesitz
-
-<sup>1</sup> Der Kunstbesitz der Gemeinde dient der Repräsentation und Ausstattung ihrer Gebäude, der Gestaltung des öffentlichen Raumes sowie dokumentarischen Zwecken.
-
-<sup>2</sup> Die Leitung der zuständigen Verwaltungsabteilung erlässt Richtlinien für die Bewirtschaftung des Kunstbesitzes der Gemeinde, welche vom Gemeinderat zu genehmigen sind. \*
-
-###### § 9 Schlussbestimmung
-
-<sup>1</sup> Das Reglement der Kommission für Bildende Kunst der Gemeinde Riehen (Reglement Kunstkommission) vom 6. März 2007 wird aufgehoben.
-
-###### § 10 Publikation und Wirksamkeit
-
-<sup>1</sup> Dieses Reglement wird publiziert; es wird sofort wirksam.[^2]
-
-KB 19.05.2010
+KB 02.04.2022
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 27.04.2010 | 20.05.2010 | Erlass | Erstfassung | KB 19.05.2010 |
-| 18.11.2014 | 01.01.2015 | § 6 | totalrevidiert | - |
-| 18.11.2014 | 01.01.2015 | § 6 Abs. 1, lit. b) | geändert | - |
-| 18.11.2014 | 01.01.2015 | § 6 Abs. 1, lit. c) | geändert | - |
-| 18.11.2014 | 01.01.2015 | § 6 Abs. 1, lit. e) | geändert | - |
-| 18.11.2014 | 01.01.2015 | § 8a | eingefügt | - |
-| 17.04.2018 | 01.05.2018 | § 3 | Titel geändert | KB 25.04.2018 |
-| 17.04.2018 | 01.05.2018 | § 3 Abs. 1 | geändert | KB 25.04.2018 |
-| 17.04.2018 | 01.05.2018 | § 3 Abs. 4 | eingefügt | KB 25.04.2018 |
-| 17.04.2018 | 01.05.2018 | § 4 | Titel geändert | KB 25.04.2018 |
-| 17.04.2018 | 01.05.2018 | § 8 Abs. 1 | geändert | KB 25.04.2018 |
-| 17.04.2018 | 01.05.2018 | § 8a Abs. 2 | geändert | KB 25.04.2018 |
-| 26.03.2019 | 01.04.2019 | § 3 Abs. 4 | geändert | KB 30.03.2019 |
-| 26.03.2019 | 01.04.2019 | § 4 Abs. 3 | eingefügt | KB 30.03.2019 |
-| 26.03.2019 | 01.04.2019 | § 6 Abs. 1, lit. a) | geändert | KB 30.03.2019 |
-| 26.03.2019 | 01.04.2019 | § 6 Abs. 1, lit. d) | geändert | KB 30.03.2019 |
-| 26.03.2019 | 01.04.2019 | § 7 Abs. 1 | geändert | KB 30.03.2019 |
-| 26.03.2019 | 01.04.2019 | § 7 Abs. 2 | eingefügt | KB 30.03.2019 |
-| 26.03.2019 | 01.04.2019 | § 7 Abs. 3 | eingefügt | KB 30.03.2019 |
-| 26.03.2019 | 01.04.2019 | § 7 Abs. 4 | eingefügt | KB 30.03.2019 |
-| 26.03.2019 | 01.04.2019 | § 7 Abs. 5 | eingefügt | KB 30.03.2019 |
+| 29.03.2022 | 01.05.2022 | Erlass | Erstfassung | KB 02.04.2022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 27.04.2010 | 20.05.2010 | Erstfassung | KB 19.05.2010 |
-| § 3 | 17.04.2018 | 01.05.2018 | Titel geändert | KB 25.04.2018 |
-| § 3 Abs. 1 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
-| § 3 Abs. 4 | 17.04.2018 | 01.05.2018 | eingefügt | KB 25.04.2018 |
-| § 3 Abs. 4 | 26.03.2019 | 01.04.2019 | geändert | KB 30.03.2019 |
-| § 4 | 17.04.2018 | 01.05.2018 | Titel geändert | KB 25.04.2018 |
-| § 4 Abs. 3 | 26.03.2019 | 01.04.2019 | eingefügt | KB 30.03.2019 |
-| § 6 | 18.11.2014 | 01.01.2015 | totalrevidiert | - |
-| § 6 Abs. 1, lit. a) | 26.03.2019 | 01.04.2019 | geändert | KB 30.03.2019 |
-| § 6 Abs. 1, lit. b) | 18.11.2014 | 01.01.2015 | geändert | - |
-| § 6 Abs. 1, lit. c) | 18.11.2014 | 01.01.2015 | geändert | - |
-| § 6 Abs. 1, lit. d) | 26.03.2019 | 01.04.2019 | geändert | KB 30.03.2019 |
-| § 6 Abs. 1, lit. e) | 18.11.2014 | 01.01.2015 | geändert | - |
-| § 7 Abs. 1 | 26.03.2019 | 01.04.2019 | geändert | KB 30.03.2019 |
-| § 7 Abs. 2 | 26.03.2019 | 01.04.2019 | eingefügt | KB 30.03.2019 |
-| § 7 Abs. 3 | 26.03.2019 | 01.04.2019 | eingefügt | KB 30.03.2019 |
-| § 7 Abs. 4 | 26.03.2019 | 01.04.2019 | eingefügt | KB 30.03.2019 |
-| § 7 Abs. 5 | 26.03.2019 | 01.04.2019 | eingefügt | KB 30.03.2019 |
-| § 8 Abs. 1 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
-| § 8a | 18.11.2014 | 01.01.2015 | eingefügt | - |
-| § 8a Abs. 2 | 17.04.2018 | 01.05.2018 | geändert | KB 25.04.2018 |
+| Erlass | 29.03.2022 | 01.05.2022 | Erstfassung | KB 02.04.2022 |
 
-[^1]: RiE 111.100.
-[^2]: Wirksam seit 20. 5. 2010.
+[^1]: RiE 111.100
