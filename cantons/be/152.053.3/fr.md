@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.3"
 title: "Direktionsverordnung über die Berechtigungen der Sicherheitsdirektion für die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214415/fr"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215645/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33854"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur les droits d'accès aux fichiers centralisés de données personnelles
 délivrés par la Direction de la sécurité (FDP OD DSE)
-du 07.02.2022 (état au 01.03.2022)
+du 07.02.2022 (état au 01.05.2022)
 
 La Direction de la sécurité du canton de Berne,
 vu l'article 8 de la loi du 10 mars 2020 sur les fichiers centralisés de données
@@ -91,9 +91,11 @@ Le directeur de la sécurité: Müller
 Tableau des modifications par date de décision
 Décision
 07.02.2022
+25.04.2022
 
 Entrée en vigueur
 01.03.2022
+01.05.2022
 
 Elément
 
@@ -102,10 +104,13 @@ Modification
 Référence ROB
 
 Texte législatif
+Annexe 1
 
 première version
+Contenu modifié
 
 22-006
+22-039
 
 152.053.3
 
@@ -117,27 +122,33 @@ Elément
 Décision
 
 Texte législatif
+Annexe 1
 
 07.02.2022
+25.04.2022
 
 Entrée en vigueur
 01.03.2022
+01.05.2022
 
 Modification
 
 Référence ROB
 
 première version
+Contenu modifié
 
 22-006
+22-039
 
 Profils et fonctionnalités GERES
 selon les annexes 1 et 2
 O GERES1
 
-1.1.1 Personnel disposant du statut de policier
-But: accomplir les tâches prévues par la LPol3 et le
-CPP4
+1.1.1 Personnel disposant du statut de policier et
+personnel non policier des polices régionales, de la
+Police judiciaire, du Domaine spécialisé armes,
+explosifs et commerce et du Service psychologique
 
 1
 
@@ -145,10 +156,6 @@ CPP4
 
 RSB 152.051
 RSB 152.04
-3
-RSB 551.1
-4
-RS 312.0
 X
 X
 X
@@ -168,16 +175,12 @@ et autres documents officiels
 X
 X
 
+Historisation (nombre d'années)
 Étendue territoriale des données
 
 Âge
 Sexe
-
-Max.
-Ct.
-Tous
-Tous
-
+Confession
 Nationalité
 
 Statut des personnes (active, partie, décédée)
@@ -185,10 +188,6 @@ Relation d'annonce (établissement, séjour, autre
 domicile)
 Art. 14 LCPD2, accès aux données personnelles
 bloquées
-
-Confession
-
-Historisation (nombre d'années)
 
 Droit de modification
 
@@ -224,10 +223,15 @@ Profil de base
 Annexe 1 à l'article 2, alinéa 2, lettre a
 152.053.3-A1
 
-(état au 01.03.2022)
+(état au 01.05.2022)
 
 Réglementation de la DSE des droits d'accès à la plateforme GERES
 
+Max.
+Ct.
+Tous
+Tous
+Toutes
 Toutes
 Tous
 Tous
@@ -236,31 +240,12 @@ X
 2
 
 152.053.3-A1
-1.1.2 Personnel civil dépourvu du statut de policier
+But: accomplir les tâches prévues par la LPol1 et le
+CPP2
+1.1.2 Personnel civil non policier autre que celui visé au
+ch. 1.1.1
 But: le personnel civil a également besoin d'accéder à
 la plateforme GERES pour accomplir ses tâches.
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
 
 X
 
@@ -271,6 +256,26 @@ Ct.
 Tous
 
 Tous
+
+Toutes
+
+Toutes
+
+Active
+
+Tous
+
+X
+
+Max.
+
+Ct.
+
+Tous
+
+Tous
+
+Toutes
 
 Toutes
 
@@ -281,52 +286,16 @@ Tous
 X
 
 1.2 Demande de droits pour des systèmes: cheffes et chefs de service et suppléance
-1.2.1 Rialto
-– POCA et Swisscom
-– But: accomplir les tâches prévues par la LPol et le
-CPP
-1.2.2 MACS
+1.2.1 MACS
 – Développement, maintenance, exploitation et assistance technique: Dycom AG
 – But: accomplir les tâches prévues par la LPol et le
 CPP
 
-X
+1
+2
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Max.
-
-Ct.
-
-Tous
-
-Tous
-
-Toutes
-
-Tous
-
-Tous
+RSB 551.1
+RS 312.0
 
 X
 
@@ -352,98 +321,28 @@ X
 
 X
 
-X
+Sexe
 
-Max.
+Confession
 
-Ct.
-
-Tous
-
-Tous
-
-Toutes
-
-Tous
-
-Tous
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Max.
-
-Ct.
-
-Tous
-
-Tous
-
-Toutes
-
-Tous
-
-Tous
-
-X
-
-1.3 Demande de droits pour des mandataires: Dycom AG
-1.3.1 Dycom AG
-– Mandat: intégration et tests MACS:
-– MACS
-– Ayants droit: une personne ayant des droits d'administration pour l'implémentation et les tests
+Nationalité
 
 Statut des personnes (active, partie, décédée)
 
 Relation d'annonce (établissement, séjour, autre
 domicile)
 
+Tous
+
+Tous
+
 Toutes
 
-Tous
+Toutes
+
+Active
 
 Tous
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
 
 Max.
 
@@ -455,21 +354,13 @@ Tous
 
 Toutes
 
-Tous
-
-Tous
-
-Tous
-
 Toutes
 
 Tous
 
 Tous
 
-Profil de base
 2 Office de l'exécution judiciaire (OEJ)
-
 2.1 Demande de droits pour le personnel: cheffes et chefs de secteur dans les établissements d'exécution et à l'État-major de l'OEJ et suppléance
 A. Section de la probation et de l'exécution des
 sanctions pénales (SPESP)
@@ -477,13 +368,15 @@ sanctions pénales (SPESP)
 collaboratrice spécialisée ou collaborateur spécialisé
 But: accomplir les tâches prévues par la LEJ1 et l'OEJ2;
 vérifier s'il s'agit de Bernoises et de Bernois actifs
-(service social) ou de touristes criminels, etc.
+(service social) ou de touristes criminels, etc., afin de
+déterminer les compétences en matière de prise en
+charge des frais, y compris à titre subsidiaire, et
+l'imputation à la compensation des charges de l'aide
+sociale
 2.1.2 Services régionaux: cheffe ou chef et responsable
 de dossier
 But: accomplir les tâches prévues par la LEJ et l'OEJ;
-rechercher des adresses; saisir les données manquantes issues de GERES
-2.1.3 Contrôle de gestion: cheffe ou chef et
-collaboratrice spécialisée ou collaborateur spécialisé
+rechercher des adresses afin d'éviter le signalement de
 
 1
 2
@@ -509,127 +402,109 @@ X
 
 X
 
-Max.
+X
 
-Ct.
+X
 
-Tous
+X
+
+X
 
 Art. 14 LCPD, accès aux données personnelles
 bloquées
 
-Nationalité
+Âge
 
-Tous
-
-Confession
-
-Sexe
-
-Tous
-
-Étendue territoriale des données
 Ct.
 
-Historisation (nombre d'années)
+Étendue territoriale des données
+
 Max.
 
+Historisation (nombre d'années)
+
 Droit de modification
-
-X
-
-Profil standard 11: ménage
-X
-
-Profil standard 10: confession
-
-X
-
-Profil standard 9: lien parents/enfants
-
-X
-
-Profil standard 6: numéro SYMIC
-
-X
-
-Profil standard 5: droit des étrangers
-
-X
-
-Profil standard 4: mouvement de population
-
-X
-
-Profil standard 3: état civil
-
-X
-
-Profil standard 2: lieu d'origine / nationalité
-
-X
-
-Profils et fonctionnalités GERES
-selon les annexes 1 et 2 O GERES
-
-Profil standard 1: numéro AVS
-
-Âge
 
 Profil standard 12: saisie des documents d'identité
 et autres documents officiels
 
+Profil standard 11: ménage
+
+Profil standard 10: confession
+
+Profil standard 9: lien parents/enfants
+
 Profil standard 8: mesures de protection de l'enfant
 
-152.053.3-A1
 Profil standard 7: mesures de protection de l'adulte
+
+Profil standard 6: numéro SYMIC
+
+Profil standard 5: droit des étrangers
+
+Profil standard 4: mouvement de population
+
+Profil standard 3: état civil
+
+Profil de base
+
+Profils et fonctionnalités GERES
+selon les annexes 1 et 2 O GERES
+
+Profil standard 2: lieu d'origine / nationalité
+
+152.053.3-A1
+
+Profil standard 1: numéro AVS
 
 3
 
 4
 
 152.053.3-A1
+personnes condamnées en vue de leur arrestation;
+vérifier l'existence d'une curatelle et identifier la
+personne qui l'exerce, le cas échéant, afin de garantir
+un adressage correct des décisions; clarifier les
+questions relatives aux mesures de protection de
+l'enfant et de l'adulte, au statut de séjour, au ménage et
+aux relations afin de statuer sur les demandes
+d'exécution d'une peine sous une forme particulière;
+saisir les données manquantes dans Gina en
+consultant GERES
+2.1.3 Contrôle de gestion: cheffe ou chef et
+collaboratrice spécialisée ou collaborateur spécialisé
 But: accomplir les tâches prévues par la LEJ et l'OEJ;
-rechercher des adresses en lien avec des jugements ou
-des amendes à encaisser
-2.1.4 Surveillance électronique: responsable de dossier
-But: accomplir les tâches prévues par la LEJ et l'OEJ;
-adresses actuelles, renseignements des services
-sociaux
-2.1.5 SPESP 1-3: cheffe ou chef et responsable de
+rechercher des adresses en lien avec des jugements
+(y c. peines privatives de liberté de substitution) en vue
+du tri; annoncer le signalement des personnes dont le
+lieu de séjour est inconnu, en vue de leur arrestation;
+pour les signalements au RIPOL, la POCA a besoin
+notamment d'informations sur l'état civil, le lieu
+d'origine, la nationalité et le nom des parents (afin de
+garantir une identification univoque).
+2.1.4 SPESP 1-3: cheffe ou chef et responsable de
 dossier
 But: accomplir les tâches prévues par la LEJ et l'OEJ;
 registre officiel comprenant les adresses actuelles pour
-la notification des décisions/convocations et les demandes de transfèrement
-2.1.6 SPESP 1-3: responsable de dossier de probation
+la notification des décisions/convocations et les demandes de transfèrement; annoncer des signalements au
+RIPOL (ch. 2.1.3); définir des mesures
+d'accompagnement dans le cadre d'allégements et de
+libérations conditionnelles (p. ex. contrôle accru ou
+interdiction de retourner dans le logement familial si des
+mesures de protection de l'enfant ont été prises), ce qui
+nécessite des informations supplémentaires
+2.1.5 SPESP 1-3: responsable de dossier de probation
 But: accomplir les tâches prévues par la LEJ et l'OEJ;
-adresses actuelles, renseignements des services
-sociaux
-2.1.7 SPESP 1-3: personne en formation
+rechercher les adresses actuelles; demander des
+renseignements aux services sociaux
+2.1.6 SPESP 1-3: personne en formation
 But: accomplir les tâches prévues par la LEJ et l'OEJ;
-adresses actuelles, renseignements des services
-sociaux
-B. Établissements pénitentiaires (EP)
-2.1.8 EP St-Jean, domaine Ressources: responsable
-But: contrôler les jeux de données dans GINA Web; saisir ou modifier des jeux de données (numéro AVS issu
-de GERES) dans GINA Web; déterminer le domicile
-(ressortissants suisses et étrangers) en vue de la prise
-en charge subsidiaire des dépenses personnelles
-conformément à la législation sur l'exécution judiciaire
-2.1.9 EP Thorberg: directrice suppléante ou directeur
-suppléant, cheffe ou chef du Centre d'évaluation et
-cheffe ou chef de l'exécution des peines et mesures
-But: contrôler les jeux de données dans GINA Web; saisir ou modifier des jeux de données (numéro AVS issu
-de GERES) dans GINA Web; déterminer le domicile
-(ressortissants suisses et étrangers) en vue de la prise
-en charge subsidiaire des dépenses personnelles
-conformément à la législation sur l'exécution judiciaire
-2.1.10 EP Thorberg, Centre d'évaluation: psychologue
-But: contrôler les jeux de données dans GINA Web; saisir ou modifier des jeux de données (numéro AVS issu
-de GERES) dans GINA Web; déterminer le domicile
-(ressortissants suisses et étrangers) en vue de la prise
-en charge subsidiaire des dépenses personnelles
-conformément à la législation sur l'exécution judiciaire
+rechercher les adresses actuelles; demander des
+renseignements aux services sociaux; les personnes en
+formation travaillent dans le contrôle des frais
+d'exécution (ch. 2.1.1) et doivent donc disposer des
+droits d'accès correspondants
 
 X
 
@@ -644,24 +519,6 @@ X
 X
 
 X
-
-X
-
-X
-
-Max.
-
-Ct.
-
-Tous
-
-Tous
-
-Toutes
-
-Tous
-
-Tous
 
 X
 
@@ -691,27 +548,11 @@ Tous
 
 Toutes
 
-Tous
+Toutes
 
 Tous
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
+Tous
 
 Max.
 
@@ -723,27 +564,11 @@ Tous
 
 Toutes
 
-Tous
+Toutes
+
+Active
 
 Tous
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
 
 Max.
 
@@ -755,21 +580,11 @@ Tous
 
 Toutes
 
-Tous
+Toutes
+
+Active
 
 Tous
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
 
 Max.
 
@@ -781,105 +596,61 @@ Tous
 
 Toutes
 
-Tous
-
-Tous
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Max.
-
-Ct.
-
-Tous
-
-Tous
-
 Toutes
 
-Tous
-
-Tous
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Max.
-
-Ct.
-
-Tous
-
-Tous
-
-Toutes
-
-Tous
+Active
 
 Tous
 
 5
 
 152.053.3-A1
+B. Établissements pénitentiaires (EP)
+2.1.8 EP St-Jean, domaine Ressources: responsable
+But: contrôler les jeux de données dans Gina; saisir ou
+modifier des jeux de données (numéro AVS issu de
+GERES) dans Gina; déterminer le domicile
+(ressortissants suisses et étrangers) en vue de la prise
+en charge subsidiaire des dépenses personnelles
+conformément à la législation sur l'exécution judiciaire
+2.1.9 EP Thorberg: directrice suppléante ou directeur
+suppléant, cheffe ou chef du Centre d'évaluation et
+cheffe ou chef de l'exécution des peines et mesures
+But: contrôler les jeux de données dans Gina; saisir ou
+modifier des jeux de données (numéro AVS issu de
+GERES) dans Gina; déterminer le domicile
+(ressortissants suisses et étrangers) en vue de la prise
+en charge subsidiaire des dépenses personnelles
+conformément à la législation sur l'exécution judiciaire
+2.1.10 EP Thorberg, Centre d'évaluation: psychologue
+But: contrôler les jeux de données dans Gina; saisir ou
+modifier des jeux de données (numéro AVS issu de
+GERES) dans Gina; déterminer le domicile
+(ressortissants suisses et étrangers) en vue de la prise
+en charge subsidiaire des dépenses personnelles
+conformément à la législation sur l'exécution judiciaire
 2.1.11 EP Witzwil, Services centraux: collaboratrice
 spécialisée ou collaborateur spécialisé
-But: contrôler les jeux de données dans GINA Web; saisir ou modifier des jeux de données (numéro AVS issu
-de GERES) dans GINA Web; déterminer le domicile
+But: contrôler les jeux de données dans Gina; saisir ou
+modifier des jeux de données (numéro AVS issu de
+GERES) dans Gina; déterminer le domicile
 (ressortissants suisses et étrangers) en vue de la prise
 en charge subsidiaire des dépenses personnelles
 conformément à la législation sur l'exécution judiciaire
 2.1.12 EP Witzwil, Section d'entrée: cheffe ou chef,
 responsable de l'exécution des peines
-But: contrôler les jeux de données dans GINA Web; saisir ou modifier des jeux de données (numéro AVS issu
-de GERES) dans GINA Web; déterminer le domicile
+But: contrôler les jeux de données dans Gina; saisir ou
+modifier des jeux de données (numéro AVS issu de
+GERES) dans Gina; déterminer le domicile
 (ressortissants suisses et étrangers) en vue de la prise
 en charge subsidiaire des dépenses personnelles
 conformément à la législation sur l'exécution judiciaire
 2.1.13 EP Witzwil, Service d'entrée: responsable de
 l'exécution des peines (devant procéder à des examens
 approfondis)
-But: contrôler les jeux de données dans GINA Web; saisir ou modifier des jeux de données (numéro AVS issu
-de GERES) dans GINA Web; déterminer le domicile
-(ressortissants suisses et étrangers) en vue de la prise
-en charge subsidiaire des dépenses personnelles
-conformément à la législation sur l'exécution judiciaire
-2.1.14 EP Witzwil, exécution des peines en régime
-spécial: cheffe ou chef d'équipe
-But: contrôler les jeux de données dans GINA Web; saisir ou modifier des jeux de données (numéro AVS issu
-de GERES) dans GINA Web; déterminer le domicile
-(ressortissants suisses et étrangers) en vue de la prise
-en charge subsidiaire des dépenses personnelles
-conformément à la législation sur l'exécution judiciaire
-C. Détention: prisons régionales (PR)
-2.1.15 PR Berthoud, Sécurité et loge: responsable et
-suppléance
-But: contrôler les jeux de données dans GINA Web; en
-cas d'incertitude, le domicile fait l'objet d'un contrôle sur
-la plateforme GERES.
-2.1.16 PR Berthoud, Gestion des effets personnels:
-collaboratrice spécialisée ou collaborateur spécialisé
-But: saisir ou modifier des jeux de données (numéro
-AVS issu de GERES) dans GINA Web en lien avec
-l'assurance-maladie
+But: contrôler les jeux de données dans Gina; saisir ou
+modifier des jeux de données (numéro AVS issu de
+GERES) dans Gina; déterminer le domicile
 
 X
 
@@ -900,6 +671,8 @@ Ct.
 Tous
 
 Tous
+
+Toutes
 
 Toutes
 
@@ -929,6 +702,8 @@ Tous
 
 Toutes
 
+Toutes
+
 Tous
 
 Tous
@@ -955,6 +730,12 @@ Tous
 
 Toutes
 
+Toutes
+
+Tous
+
+Tous
+
 X
 
 X
@@ -977,6 +758,20 @@ Tous
 
 Toutes
 
+Toutes
+
+Tous
+
+Tous
+
+X
+
+X
+
+X
+
+X
+
 X
 
 X
@@ -991,9 +786,19 @@ Tous
 
 Toutes
 
+Toutes
+
 Tous
 
 Tous
+
+X
+
+X
+
+X
+
+X
 
 X
 
@@ -1006,6 +811,8 @@ Ct.
 Tous
 
 Tous
+
+Toutes
 
 Toutes
 
@@ -1016,13 +823,35 @@ Tous
 6
 
 152.053.3-A1
+(ressortissants suisses et étrangers) en vue de la prise
+en charge subsidiaire des dépenses personnelles
+conformément à la législation sur l'exécution judiciaire
+2.1.14 EP Witzwil, exécution des peines en régime
+spécial: cheffe ou chef d'équipe
+But: contrôler les jeux de données dans Gina; saisir ou
+modifier des jeux de données (numéro AVS issu de
+GERES) dans Gina; déterminer le domicile
+(ressortissants suisses et étrangers) en vue de la prise
+en charge subsidiaire des dépenses personnelles
+conformément à la législation sur l'exécution judiciaire
+C. Détention: prisons régionales (PR)
+2.1.15 PR Berthoud, Sécurité et loge: responsable et
+suppléance
+But: contrôler les jeux de données dans Gina; en cas
+d'incertitude, le domicile fait l'objet d'un contrôle sur la
+plateforme GERES.
+2.1.16 PR Berthoud, Gestion des effets personnels:
+collaboratrice spécialisée ou collaborateur spécialisé
+But: saisir ou modifier des jeux de données (numéro
+AVS issu de GERES) dans Gina en lien avec
+l'assurance-maladie
 2.1.17 PR Thoune, comptabilité, administration et
 soutien à la direction: responsable
-But: contrôler les jeux de données dans GINA Web; en
-cas d'incertitude, le domicile fait l'objet d'un contrôle sur
-la plateforme GERES; saisir ou modifier des jeux de
-données (numéro AVS issu de GERES) dans GINA
-Web en lien avec l'assurance-maladie
+But: contrôler les jeux de données dans Gina; en cas
+d'incertitude, le domicile fait l'objet d'un contrôle sur la
+plateforme GERES; saisir ou modifier des jeux de
+données (numéro AVS issu de GERES) dans Gina en
+lien avec l'assurance-maladie
 D. État-major, Secteur des finances
 2.1.18 Contrôle des frais d'exécution: collaboratrice
 spécialisée ou collaborateur spécialisé
@@ -1031,6 +860,106 @@ But: déterminer le domicile (ressortissants suisses et
 dépenses personnelles conformément à la législation
 sur l'exécution judiciaire
 
+Max.
+
+Ct.
+
+Tous
+
+Tous
+
+Toutes
+
+Toutes
+
+Tous
+
+Tous
+
+X
+
+Max.
+
+Ct.
+
+Tous
+
+Tous
+
+Toutes
+
+Toutes
+
+Active
+
+Tous
+
+X
+
+X
+
+Max.
+
+Ct.
+
+Tous
+
+Tous
+
+Toutes
+
+Toutes
+
+Active
+
+Tous
+
+X
+
+X
+
+Max.
+
+Ct.
+
+Tous
+
+Tous
+
+Toutes
+
+Toutes
+
+Active
+
+Tous
+
+X
+
+X
+
+Max.
+
+Ct.
+
+Tous
+
+Tous
+
+Toutes
+
+Toutes
+
+Tous
+
+Tous
+
+X
+
+X
+
+X
+
 X
 
 X
@@ -1057,6 +986,30 @@ Tous
 
 Toutes
 
+Toutes
+
+Tous
+
+Tous
+
+X
+
+X
+
+X
+
+Max.
+
+Ct.
+
+Tous
+
+Tous
+
+Toutes
+
+Toutes
+
 Tous
 
 Tous
@@ -1071,9 +1024,30 @@ Tous
 
 Toutes
 
+Toutes
+
 Tous
 
 Tous
+
+5
+ans
+
+Ct.
+
+Tous
+
+Tous
+
+Toutes
+
+Toutes
+
+Tous
+
+Tous
+
+Droit de modification
 
 Art. 14 LCPD, accès aux données personnelles
 bloquées
@@ -1099,67 +1073,6 @@ Nationalité
 Profil standard 10: confession
 
 X
-
-Toutes
-
-Tous
-
-Tous
-
-X
-
-Tous
-
-Tous
-
-Tous
-
-Tous
-
-Tous
-
-Tous
-
-Tous
-
-Tous
-
-Tous
-
-Tous
-
-Tous
-
-Max.
-
-Ct.
-
-Tous
-
-Tous
-
-Toutes
-
-X
-
-X
-
-Max.
-
-Ct.
-
-Tous
-
-Max.
-
-Ct.
-
-5
-ans
-
-Ct.
-
-Droit de modification
 
 Confession
 
@@ -1264,12 +1177,20 @@ X
 
 X
 
+X
+
+X
+
+Statut des personnes (active, partie, décédée)
+
 Relation d'annonce (établissement, séjour, autre
 domicile)
 
-X
+Toutes
 
-X
+Tous
+
+Tous
 
 5
 ans
@@ -1282,13 +1203,13 @@ Tous
 
 Toutes
 
-Tous
+Toutes
 
 Tous
 
-Profil de base
+Tous
+
 4 Office de la circulation routière et de la navigation (OCRN)
-
 4.1 Demande de droits pour le personnel: propriétaires et gestionnaires de services de la section Informatique de l'OCRN, à la demande des responsables hiérarchiques
 4.1.1 Sécurité administrative de la circulation routière
 (admission des conducteurs à la circulation routière,
@@ -1306,85 +1227,89 @@ Collaboratrices spécialisées et collaborateurs
 spécialisés (excepté le personnel de l'entrepôt des
 plaques de contrôle)
 
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
 Art. 14 LCPD, accès aux données personnelless
 bloquées
 
-Statut des personnes (active, partie, décédée)
-
-X
-
-Confession
-
-X
-
-Sexe
-
-X
-
-Âge
-
-Tous
-
-Étendue territoriale des données
-
-Tous
-
-Historisation (nombre d'années)
+Nationalité
 
 Toutes
 
-Droit de modification
+Confession
 
 Tous
 
-Profil standard 11: ménage
+Sexe
 
 Tous
 
-Profil standard 10: confession
+Âge
 
 Ct.
 
-Profil standard 9: lien parents/enfants
+Étendue territoriale des données
 
 5
 ans
 
-Profil standard 6: numéro SYMIC
+Historisation (nombre d'années)
 
-X
-
-Profil standard 5: droit des étrangers
-
-X
-
-Profil standard 4: mouvement de population
-
-X
-
-Profil standard 3: état civil
-
-X
-
-Profil standard 2: lieu d'origine / nationalité
-
-X
-
-Profils et fonctionnalités GERES
-selon les annexes 1 et 2 O GERES
-
-Profil standard 1: numéro AVS
-
-Nationalité
+Droit de modification
 
 Profil standard 12: saisie des documents d'identité
 et autres documents officiels
 
+Profil standard 11: ménage
+
+Profil standard 10: confession
+
+Profil standard 9: lien parents/enfants
+
 Profil standard 8: mesures de protection de l'enfant
+
+Profil standard 7: mesures de protection de l'adulte
+
+Profil standard 6: numéro SYMIC
+
+Profil standard 5: droit des étrangers
+
+Profil standard 4: mouvement de population
+
+Profil standard 3: état civil
+
+Profil de base
+
+Profils et fonctionnalités GERES
+selon les annexes 1 et 2 O GERES
+
+Profil standard 2: lieu d'origine / nationalité
 
 152.053.3-A1
 
-Profil standard 7: mesures de protection de l'adulte
+Profil standard 1: numéro AVS
 
 8
 
@@ -1450,6 +1375,8 @@ Tous
 
 Toutes
 
+Toutes
+
 Tous
 
 Tous
@@ -1472,6 +1399,8 @@ Ct.
 Tous
 
 Tous
+
+Toutes
 
 Toutes
 
@@ -1489,7 +1418,9 @@ Tous
 
 Toutes
 
-Tous
+Toutes
+
+Active
 
 Tous
 
@@ -1501,6 +1432,8 @@ Ct.
 Tous
 
 Tous
+
+Toutes
 
 Toutes
 
@@ -1574,85 +1507,44 @@ Tous
 
 Toutes
 
-Tous
-
-Tous
-
-Sexe
-
-Nationalité
-
-Statut des personnes (active, partie, décédée)
-
-Relation d'annonce (établissement, séjour, autre
-domicile)
-
-Tous
-
-Tous
-
 Toutes
 
 Tous
 
 Tous
 
-Ct.
+Profils et fonctionnalités GERES
+selon les annexes 1 et 2 O GERES
 
-Tous
-
-Tous
-
-Toutes
-
-Tous
-
-Tous
-
-4.2 Demande de droits pour des systèmes: propriétaires et gestionnaires de services de la section Informatique de l'OCRN
 4.2.1 Système d'administration de la circulation routière
 et de la navigation (SUSA)
 – Développement, maintenance, exploitation et assistance technique: Bedag Informatique SA
 – But: synchronisation des données de GERES et de
 SUSA via l'index des personnes (PIX)
-
+X
+X
+X
 X
 
-X
+Confession
+Nationalité
 
-X
+Statut des personnes (active, partie, décédée)
+Relation d'annonce (établissement, séjour, autre
+domicile)
 
-X
-
-X
-
-4.3 Demande de droits pour des mandataires: propriétaires et gestionnaires de services de la section Informatique de l'OCRN
-4.3.1 Bedag Informatique SA
-– Mandat: développement, maintenance, exploitation
-et assistance technique pour SUSA et les interfaces
-avec PIX
-– Ayants droit: personnes chargées du développement logiciel, de l'administration et de la surveillance de la production
-
-X
-
-X
-
-X
-
-X
-
-X
+Ct.
+Tous
+Tous
+Toutes
+Toutes
+Tous
+Tous
 
 Art. 14 LCPD, accès aux données personnelles
 bloquées
 
-Âge
-
-Ct.
-
-Confession
-
-Étendue territoriale des données
+Sexe
 
 Historisation (nombre d'années)
 
@@ -1671,6 +1563,14 @@ Profil standard 8: mesures de protection de l'enfant
 
 Profil standard 7: mesures de protection de l'adulte
 
+Âge
+
+4.2 Demande de droits pour des systèmes: propriétaires et gestionnaires de services de la section Informatique de l'OCRN
+
+Étendue territoriale des données
+
+X
+
 Profil standard 6: numéro SYMIC
 
 Profil standard 5: droit des étrangers
@@ -1679,18 +1579,14 @@ Profil standard 4: mouvement de population
 
 Profil standard 3: état civil
 
-Profil de base
-
-Profils et fonctionnalités GERES
-selon les annexes 1 et 2 O GERES
-
 Profil standard 2: lieu d'origine / nationalité
-
-152.053.3-A1
 
 Profil standard 1: numéro AVS
 
+Profil de base
+
 11
+152.053.3-A1
 
 Profils et fonctionnalités GERES
 selon les annexes 1 et 2 O GERES
@@ -1719,26 +1615,26 @@ X
 X
 X
 X
-5
-ans
-Ct.
-Tous
-Tous
+
+Confession
+Nationalité
 
 Statut des personnes (active, partie, décédée)
 Relation d'annonce (établissement, séjour, autre
 domicile)
 
+5
+ans
+Ct.
+Tous
+Tous
+Toutes
 Toutes
 Tous
 Tous
 
 Art. 14 LCPD, accès aux données personnelles
 bloquées
-
-Nationalité
-
-Confession
 
 Sexe
 
@@ -1789,18 +1685,22 @@ Profil de base
 Profils et fonctionnalités GERES
 selon les annexes 1 et 2 O GERES
 
-5.2
-
+6.1 Personnel des Services d'état-major et bâtiments
+But: garantir la facturation et notifier les ordonnances et
+les décisions dans le domaine de la justice
+administrative
 X
 X
-X
+5
+ans
 Ct.
+1599
 Tous
+Toutes
+Toutes
+Active,
+partie
 Tous
-
-Nationalité
-Active
-Établissement
 
 Art. 14 LCPD, accès aux données personnelles
 bloquées
@@ -1808,13 +1708,13 @@ bloquées
 Relation d'annonce (établissement, séjour, autre
 domicile)
 
-Demande de droits pour des systèmes: cheffe ou chef d'état-major, propriétaires de services (section Informatique de l'OSSM)
+6.1 Demande de droits pour le personnel: cheffes et chefs de service et suppléance
 
 Statut des personnes (active, partie, décédée)
 
-5.2.1 Application spécialisée OM BaZu
-– But: pilotage de la construction d'abris et
-planification d'affectation
+6 Secrétariat général (SG)
+
+Nationalité
 
 Confession
 
@@ -1862,57 +1762,14 @@ Profil de base
 
 152.053.3-A1
 
-5.3 Demande de droits pour des mandataires: cheffe ou chef d'état-major, propriétaires de services (section Informatique de l'OSSM)
-5.3.1 OM Computer-Support AG
-– Mandat: développement et assistance technique
-pour l'application spécialisée
-– Ayants droit: gestionnaires de services
-5.3.2 Bedag Informatique SA
-– Mandat: exploitation de la plateforme d'applications
-– Ayants droit: centre de calcul
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Ct.
-
-Ct.
-
-Tous
-
-Tous
-
-Tous
-
-Active
-
-Établissement
-
-Tous
-
-Active
-
-Établissement
-
-15
-
-152.053.3-A1
-
 Avis du Bureau pour la surveillance de la protection des données:
 Date de la version
 01.03.2022
+01.05.2022
 
 Date de l'avis
 06.02.2022
+07.04.2022
 
 1
 
