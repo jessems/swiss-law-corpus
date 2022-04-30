@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "935.31.1"
 title: "RÈGLEMENT d'exécution de la loi du 26 mars 2002 sur les auberges et les débits de boissons"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/215259/fr"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/219284/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23539"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2018 jusqu'au 30.04.2022 (Actuelle)
-Document généré le : 12.04.2022
+Entrée en vigueur dès le 01.05.2022 (Actuelle)
+Document généré le : 29.06.2022
 
 RÈGLEMENT
 935.31.1
@@ -751,18 +751,16 @@ Section II
 Art. 44
 
 Mineurs
-Vente d'alcool aux mineurs 1
+Vente d'alcool aux mineurs 1, 5
 
-1 Conformément à l'article 11 de l'ordonnance fédérale sur les denrées alimentaires et les objets
+1 Les titulaires d'une licence permettant de vendre et de servir des boissons alcooliques ont l'obligation
 
-usuels[F] , les titulaires d'une licence permettant de vendre et de servir des boissons alcooliques ont
-l'obligation d'afficher, en nombre suffisant et bien en évidence dans l'établissement ou dans les locaux
-de vente, au rayon des boissons alcooliques et à la caisse, une mise en garde rappelant qu'en
-application de la loi fédérale[E] , la vente de boissons alcooliques est interdite aux jeunes de moins
-de 16 ans révolus et que la vente de boissons alcooliques distillées ou considérées comme telles
-(notamment les alcopops et les prémix) est interdite aux jeunes de moins de 18 ans révolus.
-[E] Loi fédérale du 21.06.1932 sur l’alcool (RS 680)
-[F] Ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02)
+d'afficher une mise en garde rappelant les dispositions fédérales en matière de vente d'alcool aux
+mineurs.
+
+2 Cet affichage doit être apposé en nombre suffisant et bien en évidence dans l'établissement ou dans
+
+les locaux de vente, au rayon des boissons alcooliques et à la caisse.
 
 Art. 45
 
@@ -801,9 +799,11 @@ qu'il est autorisé à fréquenter.
 2 Le mineur au bénéfice d'une telle autorisation doit être à même de la présenter en tout temps.
 
 1
+5
 4
 
 Modifié par le règlement du 01.07.2015 entré en vigueur le 01.07.2015
+Modifié par le règlement du 30.03.2022 entré en vigueur le 01.05.2022
 Modifié par le règlement du 20.12.2017 entré en vigueur le 01.01.2018
 
 12
@@ -812,21 +812,21 @@ Section III
 Art. 47
 
 Jeux autorisés
-Jeux autorisés (art. 52, al. 2 de la loi)
+Autres jeux autorisés (art. 52, al.2 de la loi) 5
 
-1 Sont seuls autorisés les jeux d'adresse non automatiques. Les dispositions fédérales sur les jeux de
+1 Par autres jeux au sens de la loi
 
-hasard et les maisons de jeu [G] sont réservées.
-
-[G] Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
+on entend les jeux qui échappent au champ d'application de la
+législation fédérale sur les jeux d'argent, et en particulier les jeux d'adresse qui ne sont exploités ni de
+manière automatisée, ni au niveau intercantonal, ni en ligne.
 
 Art. 48
 
-Enjeu minime (art. 52, al. 2 de la loi)
+Enjeu minime (art. 52, al. 2 de la loi) 5
 
-1 Constitue un enjeu minime, celui qui correspond à la valeur totale des consommations se trouvant sur
+1 Par enjeu minime, au sens de la loi, on entend un montant d'au maximum CHF 100.- de mise de départ
 
-la table, mais au plus à Fr. 50.-.
+par jour et par personne.
 
 Section IV
 
@@ -848,16 +848,12 @@ d'exploiter une terrasse.
 
 Art. 49
 
-Diffusion de musique 1
+Diffusion de musique et utilisation de laser 1, 5
 
 1 Toute diffusion de musique dans un établissement au bénéfice d'une licence, ainsi que l'exploitation
 
-d'une installation laser, doivent respecter les prescriptions fixées dans l'ordonnance fédérale sur la
-protection contre les nuisances sonores et les rayons laser[H], lors de manifestations (ordonnance son
-et laser, OSLa).
-[H] Ordonnance du 24.01.1996 sur la protection contre les nuisances sonores et les rayons laser,
-
-lors de manifestations (RS 814.49)
+d'une installation laser, doivent respecter les dispositions fédérales en matière de protection contre les
+dangers liés au rayonnement non ionisant et au son.
 
 Art. 50
 
@@ -869,17 +865,18 @@ souhaitant diffuser de la musique, présenter des retransmissions sportives ou c
 effectuer des animations musicales (concerts, disc-jockey, karaoké, etc.) doit déposer une demande
 d'autorisation auprès de la municipalité, avec copie au département.
 2 Dite demande doit être déposée en même temps que la demande de licence.
-
-1
-
-Modifié par le règlement du 01.07.2015 entré en vigueur le 01.07.2015
-
-13
-
 3 Si l'établissement est déjà en cours d'exploitation, la demande d'autorisation doit être déposée
 
 préalablement à toute diffusion de musique, retransmission sportive ou culturelle sur écran ou
 animation musicale.
+
+5
+1
+
+Modifié par le règlement du 30.03.2022 entré en vigueur le 01.05.2022
+Modifié par le règlement du 01.07.2015 entré en vigueur le 01.07.2015
+
+13
 
 Art. 51
 
@@ -940,12 +937,6 @@ municipalité.
 
 département.
 
-1
-
-Modifié par le règlement du 01.07.2015 entré en vigueur le 01.07.2015
-
-14
-
 Art. 55
 
 Retrait de l'autorisation 1
@@ -956,6 +947,13 @@ Retrait de l'autorisation 1
 l'environnement, d'ordre et de tranquillité publics.
 
 2 Le retrait de l'autorisation peut intervenir indépendamment d'éventuelles plaintes du voisinage.
+
+1
+
+Modifié par le règlement du 01.07.2015 entré en vigueur le 01.07.2015
+
+14
+
 3 La municipalité en informe le département qui, le cas échéant, peut retirer la licence d'établissement.
 
 Section V
@@ -988,23 +986,17 @@ Création, transformation, changement de destination des locaux d'un
 
 et d'agrandissement d'une terrasse, ainsi que de tout changement de catégorie de licence entraînant
 un changement de destination des locaux au sens des articles 103 de la loi sur l'aménagement du
-territoire et les constructions (ci-après : LATC)[I] et 68 du règlement d'application de la loi sur
-l'aménagement du territoire et les constructions (ci-après : RLATC)[J] doit être présentée préalablement
+territoire et les constructions (ci-après : LATC)[F] et 68 du règlement d'application de la loi sur
+l'aménagement du territoire et les constructions (ci-après : RLATC)[G] doit être présentée préalablement
 à la demande de licence.
 2 La demande d'autorisation prévue à l'alinéa premier doit être accompagnée d'un dossier comprenant
 
 les plans et pièces requis pour la demande du permis de construire par le RLATC.
 
-[I] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[J] Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire
+[F] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[G] Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire
 
 et les constructions (BLV 700.11.1)
-
-1
-
-Modifié par le règlement du 01.07.2015 entré en vigueur le 01.07.2015
-
-15
 
 Art. 57
 
@@ -1013,7 +1005,7 @@ destination des locaux 1
 
 1 Lorsque la demande relative à un changement de catégorie de licence n'entraîne pas de changement
 
-de destination des locaux au sens des articles 103 LATC[I] et 68 RLATC[J] , elle doit être présentée au
+de destination des locaux au sens des articles 103 LATC[F] et 68 RLATC[G] , elle doit être présentée au
 moyen du formulaire officiel de demande de licence établi par le département.
 
 2 La demande est déposée auprès du département qui statue après avoir pris l'avis de la municipalité.
@@ -1021,9 +1013,15 @@ moyen du formulaire officiel de demande de licence établi par le département.
 
 l'article 6 de la loi[A].
 
+1
+
+Modifié par le règlement du 01.07.2015 entré en vigueur le 01.07.2015
+
+15
+
 [A] Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
-[I] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[J] Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire
+[F] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[G] Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire
 
 et les constructions (BLV 700.11.1)
 
@@ -1066,11 +1064,6 @@ l'article 6 de la loi[A] .
 2 Toute remise ou fin d'exploitation doit être annoncée 30 jours à l'avance au département et en copie à
 
 la municipalité.
-1
-
-Modifié par le règlement du 01.07.2015 entré en vigueur le 01.07.2015
-
-16
 
 [A] Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
 
@@ -1081,6 +1074,12 @@ Préavis 1
 1 Avant de statuer définitivement sur toute demande de licence, d'autorisation d'exercer ou
 
 d'autorisation d'exploiter, le département sollicite le préavis de la municipalité concernée.
+
+1
+
+Modifié par le règlement du 01.07.2015 entré en vigueur le 01.07.2015
+
+16
 
 Art. 62
 
@@ -1146,9 +1145,6 @@ s'il est employé, une copie de son contrat de travail.
 3 La personne morale déposant une demande de licence, ou d'autorisation d'exploiter, joint à sa
 
 demande :
-
-1
-
 a.
 
 son numéro fédéral d'entreprise (numéro IDE) ;
@@ -1156,10 +1152,6 @@ son numéro fédéral d'entreprise (numéro IDE) ;
 b.
 
 un extrait de son inscription au registre du commerce.
-
-Modifié par le règlement du 01.07.2015 entré en vigueur le 01.07.2015
-
-17
 
 Art. 63
 
@@ -1169,6 +1161,12 @@ Changement de titulaires
 
 l'avance au département, avec copie à la municipalité. Une nouvelle demande de licence doit être
 déposée auprès du département durant ces 30 jours.
+
+1
+
+Modifié par le règlement du 01.07.2015 entré en vigueur le 01.07.2015
+
+17
 
 Art. 64
 
@@ -1221,12 +1219,6 @@ acquitté de sa participation aux assurances sociales en faveur de ses employé(
 
 après convocation de l'intéressé ou notification d'un avertissement demeuré sans effet.
 
-1
-
-Modifié par le règlement du 01.07.2015 entré en vigueur le 01.07.2015
-
-18
-
 Art. 67a
 
 Interdiction (art. 61 de la loi) 1
@@ -1237,6 +1229,12 @@ l'article 61 de la loi[A] est au minimum de 7 jours consécutifs.
 
 [A] Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
 
+1
+
+Modifié par le règlement du 01.07.2015 entré en vigueur le 01.07.2015
+
+18
+
 Art. 67b
 
 Formation complémentaire (art. 62a de la loi) 1
@@ -1246,6 +1244,90 @@ Formation complémentaire (art. 62a de la loi) 1
 assortie, de cas en cas, de l'obligation de se présenter et de réussir l'examen.
 
 [A] Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
+
+Titre XIIbis
+Art. 67c
+
+Protection des données 5
+
+Protection des données 5
+
+1 Les autorités cantonales et communales compétentes pour traiter les données personnelles, y
+
+compris sensibles, s'assurent de l'utilité de la démarche dans le cadre de l'accomplissement de leurs
+tâches
+
+Art. 67d
+
+Catégories des données personnelles 5
+
+1 Outre les données, y compris sensibles, prévues à l'article 58b, alinéa 3 LADB, les catégories de
+
+données personnelles traitées sont :
+a.
+
+Les noms, prénoms, date de naissance, lieu de naissance, état civil, nationalités ;
+
+b.
+
+le numéro AVS à 13 chiffres (NAVS 13) ;
+
+c.
+
+les filiations ascendante et descendante ;
+
+d.
+
+les adresses postales et coordonnées de contact (courriel, téléphone) ;
+
+e.
+
+les professions, employeurs, formations ou l'acquisition d'une formation ;
+
+f.
+
+les autres données nécessaires pour la délivrance et la surveillance des autorisations prévues dans
+la présente loi.
+
+Art. 67e
+
+Système d'information 5
+
+1 Les données, y compris sensibles, sont traitées via un système d'information du département.
+2 Seules les personnes autorisées des autorités cantonales et communales compétentes y ont accès
+3 Pour le surplus, les exigences de la Direction générale du numérique et des systèmes d'information
+
+(DGNSI) en matière de sécurité informatique et de droits d'accès aux systèmes d'information de l'Etat
+de Vaud sont applicables.
+
+Art. 67f
+
+Information 5
+
+1 La consultation d'informations relatives aux données portant sur la situation pénale du requérant doit
+
+être portée à la connaissance de ce dernier par l'autorité consultante.
+
+1
+5
+
+Modifié par le règlement du 01.07.2015 entré en vigueur le 01.07.2015
+Modifié par le règlement du 30.03.2022 entré en vigueur le 01.05.2022
+
+19
+
+Art. 67g
+
+Conservation, archivage et destruction des données 5
+
+1 Les données sont conservées 10 ans après la clôture du dossier.
+2 A l'échéance de ce délai de 10 ans, les données à archiver sont versées aux archives cantonales selon
+
+les règles définies dans le calendrier de conservation.
+
+3 Les données qui ne sont pas versées aux archives cantonales à l'échéance de leur délai de
+
+conservation sont détruites.
 
 Titre XIII
 Art. 68
@@ -1265,8 +1347,8 @@ Entrée en vigueur
 
 le 1er janvier 2010.
 
-1
+5
 
-Modifié par le règlement du 01.07.2015 entré en vigueur le 01.07.2015
+Modifié par le règlement du 30.03.2022 entré en vigueur le 01.05.2022
 
-19
+20
