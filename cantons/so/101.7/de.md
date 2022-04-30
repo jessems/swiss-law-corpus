@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "101.7"
 title: "Verordnung 2 über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19"
 lang: "de"
-version: "2022-04-06"
-source: "https://www.lexfind.ch/tolv/215138/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215440/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33849"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung 2 über
 Härtefallmassnahmen für Unternehmen
 im Zusammenhang mit Covid-19 (HFV
 2020)
-Vom 22. Februar 2022 (Stand 6. April 2022)
+Vom 22. Februar 2022 (Stand 1. Mai 2022)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 12 f. des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19Epidemie (Covid-19-Gesetz) vom 25. September 20201), die Verordnung
@@ -339,11 +339,7 @@ ausschliesslich ein im Geschäftsjahr 2020 entstandener steuerlich massgeblicher
 2
 Aussergewöhnliche Positionen in den Jahresrechnungen 2020 und 2021
 können bei der Berechnung der bedingten Gewinnbeteiligung korrigiert
-werden, soweit sie sich im Rahmen der Vorjahre 2018 und 2019 bewegen
-oder den steuerbaren Gewinn unzulässig mindern. Als aussergewöhnliche
-Positionen fallen insbesondere der Eigenlohn von Selbständigerwerbenden
-sowie Arbeitgeber-Beitragsreserven in Betracht. Eine Korrektur ist auch
-zugunsten des Unternehmens möglich.*
+werden, soweit sie sich nicht im Rahmen der Vorjahre 2018 und 2019 bewegen oder den steuerbaren Gewinn unzulässig mindern. Als aussergewöhnliche Positionen fallen insbesondere der Eigenlohn von Selbständigerwerbenden sowie Arbeitgeber-Beitragsreserven in Betracht. Eine Korrektur ist auch zugunsten des Unternehmens möglich.*
 
 1)
 2)
@@ -549,6 +545,7 @@ Beschluss
 05.04.2022
 05.04.2022
 05.04.2022
+26.04.2022
 
 Inkrafttreten
 06.04.2022
@@ -560,6 +557,7 @@ Inkrafttreten
 06.04.2022
 06.04.2022
 06.04.2022
+01.05.2022
 
 Element
 § 10 Abs. 1, b)
@@ -571,6 +569,7 @@ Element
 § 21 Abs. 1bis
 § 28 Abs. 1, b)
 § 28 Abs. 1, c)
+§ 17 Abs. 2
 
 Änderung
 geändert
@@ -580,6 +579,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 
@@ -593,6 +593,7 @@ GS 2022, 10
 GS 2022, 10
 GS 2022, 10
 GS 2022, 10
+GS 2022, 11
 
 11
 
@@ -603,6 +604,7 @@ Element
 § 10 Abs. 1, c)
 § 12 Abs. 3
 § 17 Abs. 1
+§ 17 Abs. 2
 § 17 Abs. 2
 § 20 Abs. 3
 § 21 Abs. 1bis
@@ -617,6 +619,7 @@ Beschluss
 05.04.2022
 05.04.2022
 05.04.2022
+26.04.2022
 05.04.2022
 05.04.2022
 05.04.2022
@@ -628,6 +631,7 @@ Inkrafttreten
 06.04.2022
 06.04.2022
 06.04.2022
+01.05.2022
 06.04.2022
 06.04.2022
 06.04.2022
@@ -640,6 +644,7 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -650,6 +655,7 @@ GS 2022, 10
 GS 2022, 10
 GS 2022, 10
 GS 2022, 10
+GS 2022, 11
 GS 2022, 10
 GS 2022, 10
 GS 2022, 10
