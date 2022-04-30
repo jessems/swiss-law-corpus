@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "101.000"
 title: "Verfassung für den Eidgenössischen Stand Appenzell I. Rh."
 lang: "de"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206752/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/243845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1209"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Verfassung für den Eidgenössischen
 Stand Appenzell I. Rh.
-vom 24. November 1872 (Stand 1. Juni 2021)
+vom 24. November 1872 (Stand 1. Mai 2022)
 Von der ausserordentlichen Landsgemeinde am 24. Wintermonat 1872
 angenommen.
 
@@ -252,10 +252,11 @@ Kanton Appenzell Innerrhoden
 
 II. Landeseinteilung
 Art. 15
-Der eidgenössische Stand Appenzell Innerrhoden teilt sich in sechs Bezirke:
 1
 
-Appenzell, Schwende, Rüte, Schlatt-Haslen, Gonten, Oberegg.
+Der eidgenössische Stand Appenzell Innerrhoden teilt sich in fünf Bezirke:
+
+Appenzell, Schwende-Rüte, Schlatt-Haslen, Gonten, Oberegg. *
 Appenzell ist der Hauptort des Kantons und als solcher Sitz der Kantonsbehörden.
 2
 
@@ -377,9 +378,9 @@ Art. 22 *
 
 Der Grosse Rat hat 50 Sitze.
 
-Jedem der sechs Bezirke werden zunächst vier Sitze zugewiesen, unter jeweiliger Anrechnung von 4/50 der Gesamteinwohnerzahl. Die restlichen 26
-Sitze werden proportional zu den Restbevölkerungszahlen zugewiesen, unter Abrundung von Bruchteilen. Restmandate werden den Bezirken der
-Grösse der abgerundeten Bruchteile nach zugewiesen, bei Gleichheit entscheidet das Los.
+Jedem Bezirk werden zunächst vier Sitze zugewiesen, unter jeweiliger Anrechnung von 4/50 der Gesamteinwohnerzahl. Die restlichen 30 Sitze werden proportional zu den Restbevölkerungszahlen zugewiesen, unter Abrundung von Bruchteilen. Restmandate werden den Bezirken der Grösse der
+abgerundeten Bruchteile nach zugewiesen, bei Gleichheit entscheidet das
+Los. *
 2
 
 Grundlage für die Zuweisung bildet die Bevölkerungszahl gemäss kantonaler Einwohnerkontrolle am letzten Tag des Vorjahres zum Erneuerungswahljahr.
@@ -835,6 +836,19 @@ Art. Ü2 *
 Art. Ü3 *
 
 …
+
+Art. Ü4 *
+Die Neuregelung der Sitzverteilung für den Grossen Rat nach Art. 22
+Abs. 2 gilt erst ab den Neuwahlen im Jahr 2023.
+1
+
+Bis zu den Neuwahlen 2023 behalten alle Bezirke ihre bisherigen Grossratssitze, der Bezirk Schwende-Rüte übernimmt die Sitze der Bezirke
+Schwende und Rüte.
+2
+
+Die Grossratsmandate für die Amtsperiode 2019 bis 2023 gelten bis zu den
+Neuwahlen im Jahr 2023.
+3
 
 17
 
@@ -2189,6 +2203,36 @@ eingefügt
 
 2021-9
 
+24.04.2022
+
+01.05.2022
+
+Art. 15 Abs. 1
+
+geändert
+
+2022-14
+
+24.04.2022
+
+01.05.2022
+
+Art. 22 Abs. 2
+
+geändert
+
+2022-14
+
+24.04.2022
+
+01.05.2022
+
+Art. Ü4
+
+eingefügt
+
+2022-14
+
 21
 
 101.000
@@ -2506,15 +2550,15 @@ geändert
 
 -
 
-Art. 16
+Art. 15 Abs. 1
 
-25.04.1971
+24.04.2022
 
-25.04.1971
+01.05.2022
 
 geändert
 
--
+2022-14
 
 22
 
@@ -2530,6 +2574,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 16
+
+25.04.1971
+
+25.04.1971
+
+geändert
+
+-
 
 Art. 16
 
@@ -2680,6 +2734,16 @@ Art. 22
 geändert
 
 -
+
+Art. 22 Abs. 2
+
+24.04.2022
+
+01.05.2022
+
+geändert
+
+2022-14
 
 Art. 23
 
@@ -2851,6 +2915,22 @@ geändert
 
 -
 
+23
+
+101.000
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 29bis
 
 24.04.1994
@@ -2870,22 +2950,6 @@ Art. 29bis
 geändert
 
 -
-
-23
-
-101.000
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 30
 
@@ -3207,6 +3271,21 @@ geändert
 
 -
 
+24
+
+101.000
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 39
 
 24.04.2005
@@ -3226,21 +3305,6 @@ Art. 39 Abs. 2
 geändert
 
 2021-9
-
-24
-
-101.000
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 39 Abs. 3
 
@@ -3542,14 +3606,24 @@ aufgehoben
 
 -
 
-25
+Art. Ü4
 
-101.000-A1
+24.04.2022
+
+01.05.2022
+
+eingefügt
+
+2022-14
+
+25
 
 Kanton Appenzell Innerrhoden
 
+101.000-A1
+
 Anhang 1: Gewährleistungen durch den Bund
-(Stand 29. April 2018)
+(Stand 24. April 2022)
 
 Gewährleistungen durch den Bund
 Landsgemeindebeschluss
@@ -3624,6 +3698,8 @@ Gewährleistungsbeschluss vom
 
 101.000-A1
 
+2
+
 Kanton Appenzell Innerrhoden
 Gewährleistungsbeschluss vom
 28. Juni 1946 (BBl 1946 II 704)
@@ -3650,8 +3726,7 @@ Gewährleistungsbeschluss vom
 
 Art. 1 und 7
 
-Gewährleistungsbeschluss vom
-6. Oktober 1966 (BBl 1966 II 471, 325)
+Gewährleistungsbeschluss vom 6. Oktober 1966 (BBl 1966 II 471, 325)
 
 30. April 1967
 
@@ -3708,8 +3783,6 @@ Gewährleistungsbeschluss vom
 16. Dezember 1982 (BBl 1982 III
 765, 1150)
 
-2
-
 Kanton Appenzell Innerrhoden
 
 101.000-A1
@@ -3753,18 +3826,12 @@ Gewährleistungsbeschluss vom
 Art. 7ter, 10, 20, 30,
 31, 33, 37 und Üb.
 
-Gewährleistungsbeschluss vom
-16. September 1996 (BBl 1996 I
-1301; 1996 IV 864)
-
 26. April 1998
 
 Art. 40, 41 und 42
-(Inkrafttreten:
-26. April 1999)
-
 Gewährleistungsbeschluss vom
-20. März 2001 (BBl 2001 1374)
+(Inkrafttreten: 26. Ap- 20. März 2001 (BBl 2001 1374)
+ril 1999)
 
 30. April 2000
 
@@ -3797,9 +3864,15 @@ Gewährleistungsbeschlüsse vom
 10. März 2004 (Art. 11) (BBI 2004
 1393) und 14. März 2005 (Bereinigung) (BBl 2005 2355)
 
+Gewährleistungsbeschluss vom
+16. September 1996 (BBl 1996 I
+1301; 1996 IV 864)
+
 3
 
 101.000-A1
+
+4
 
 Kanton Appenzell Innerrhoden
 
@@ -3889,7 +3962,26 @@ Art. 7bis Abs. 6
 Gewährleistungsbeschluss vom
 22. März 2019 (BBl 2019 2861)
 
-4
-
 Gewährleistungsbeschluss vom
 18. Juni 2007 (BBI 2007 4933)
+
+Kanton Appenzell Innerrhoden
+
+101.000-A1
+
+09. Mai 2021
+
+Art. 33 Abs. 7, Art. 38 Gewährleistungsbeschluss vom
+Abs. 1, Art. 39 Abs. 2 22. September 2022 (BBl 2022
+und Abs. 3 und
+2471
+Art. 44
+
+24. April 2022
+
+Art. 15 Abs. 1, Art. 22 Gewährleistungsbeschluss vom
+20. September 2023 (BBl 2023
+Abs. 2 und Üb.
+2331)
+
+5
