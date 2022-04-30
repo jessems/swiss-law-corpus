@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213469/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215423/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 153.011.1
 
 Personalverordnung (PV)
-vom 18.05.2005 (Stand 01.01.2022)
+vom 18.05.2005 (Stand 01.05.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 109 Absatz 1 des Personalgesetzes vom 16. September
@@ -295,8 +295,17 @@ Er umfasst insbesondere die Funktion, die Gehaltsklasse und den Beschäftigungsg
 Er wird nach den Vorgaben des Regierungsrates und der Justizleitung ausgestaltet und geführt. *
 4
 
-Die zuständige Stelle der Bildungs- und Kulturdirektion bewirtschaftet Stellen
-an Schulen der Sekundarstufe II und höheren Fachschulen, für die keine Planstellen vorhanden sind, im Rahmen der bewilligten Mittel gemäss der besonderen Gesetzgebung. *
+Soweit keine Planstellen vorhanden sind, bewirtschaftet die zuständige Stelle
+der Bildungs- und Kulturdirektion bzw. der Direktion für Inneres und Justiz folgende Stellen im Rahmen der bewilligten Mittel gemäss der besonderen Gesetzgebung: *
+a * Stellen an kantonalen Einrichtungen (mit oder ohne Volksschule), die ambulante und stationäre Leistungen für Kinder mit besonderem Förder- und
+Schutzbedarf erbringen,
+b * Stellen an Schulen der Sekundarstufe II,
+c * Stellen an höheren Fachschulen.
+
+7
+
+153.011.1
+
 Art. 11
 Festlegung Stellenbestand *
 1
@@ -305,11 +314,6 @@ Der Regierungsrat legt im Voranschlag die maximale Anzahl der Vollzeitstellen de
 
 Mit Bezug auf die Gerichtsbehörden und die Staatsanwaltschaft beschliesst
 die Justizleitung über die maximale Anzahl Vollzeitstellen. *
-
-7
-
-153.011.1
-
 2a
 
 Mit Bezug auf die Parlamenstdienste beschliesst das Büro des Grossen Rates über die maximale Anzahl der Vollzeitstellen. *
@@ -3928,9 +3932,16 @@ Mitarbeiterinnen und Mitarbeiter, die am 31. Dezember 2020 in einem laufenden An
 BSG 153.011.3
 
 153.011.1
-Bern, 18. Mai 2005
 
 82
+
+T8 Übergangsbestimmung der Änderung vom 06.04.2022 *
+Art. T8-1 * Anwendbares Recht
+1
+Die Änderungen von Artikel 10 Absatz 4 sind ab dem 1. Januar 2023 anwendbar.
+
+Bern, 18. Mai 2005
+
 Im Namen des Regierungsrates
 Die Präsidentin: Egger-Jenzer
 Der Staatsschreiber: Nuspliger
@@ -6118,8 +6129,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2012
 01.01.2013
+01.01.2012
 01.06.2014
 01.06.2014
 01.06.2014
@@ -7727,6 +7738,12 @@ Beschluss
 24.03.2021
 30.06.2021
 24.11.2021
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
 
 153.011.1
 Inkrafttreten
@@ -7740,6 +7757,12 @@ Inkrafttreten
 01.07.2021
 01.08.2021
 01.01.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
 
 Element
 Art. 157 Abs. 4
@@ -7752,6 +7775,12 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Art. 10 Abs. 4
+Art. 10 Abs. 4, a
+Art. 10 Abs. 4, b
+Art. 10 Abs. 4, c
+Titel T8
+Art. T8-1
 
 Änderung
 eingefügt
@@ -7764,6 +7793,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 20-117
@@ -7776,6 +7811,12 @@ BAG-Fundstelle
 21-028
 21-057
 21-119
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
 
 153.011.1
 
@@ -7817,14 +7858,14 @@ Titel 2
 Art. 10 Abs. 3
 Art. 10 Abs. 4
 Art. 10 Abs. 4
+Art. 10 Abs. 4
+Art. 10 Abs. 4, a
+Art. 10 Abs. 4, b
+Art. 10 Abs. 4, c
 Art. 11
 Art. 11 Abs. 1
 Art. 11 Abs. 1
 Art. 11 Abs. 2
-Art. 11 Abs. 2
-Art. 11 Abs. 2a
-Art. 11 Abs. 2b
-Art. 11 Abs. 2c
 
 Beschluss
 18.05.2005
@@ -7861,14 +7902,14 @@ Beschluss
 18.08.2010
 05.07.2017
 06.11.2019
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
 08.11.2017
 17.10.2012
 08.11.2017
 18.08.2010
-08.11.2017
-08.11.2017
-08.11.2017
-08.11.2017
 
 Inkrafttreten
 01.07.2005
@@ -7905,14 +7946,14 @@ Inkrafttreten
 01.01.2011
 01.08.2017
 01.01.2020
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
 01.01.2018
 01.01.2013
 01.01.2018
 01.01.2011
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
 
 Änderung
 Erstfassung
@@ -7949,13 +7990,13 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 Titel geändert
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
 eingefügt
 
 BAG-Fundstelle
@@ -7993,17 +8034,21 @@ BAG-Fundstelle
 10-65
 17-036
 19-066
+22-037
+22-037
+22-037
+22-037
 17-057
 12-93
 17-057
 10-65
-17-057
-17-057
-17-057
-17-057
 
 101
 Element
+Art. 11 Abs. 2
+Art. 11 Abs. 2a
+Art. 11 Abs. 2b
+Art. 11 Abs. 2c
 Art. 11 Abs. 3
 Art. 11 Abs. 3
 Art. 11 Abs. 4
@@ -8045,13 +8090,13 @@ Art. 18 Abs. 2a
 Art. 18 Abs. 3
 Art. 19
 Art. 19
-Art. 20
-Art. 21
-Titel 3.3
-Art. 22 Abs. 1
 
 153.011.1
 Beschluss
+08.11.2017
+08.11.2017
+08.11.2017
+08.11.2017
 17.10.2012
 08.11.2017
 18.08.2010
@@ -8093,12 +8138,12 @@ Beschluss
 15.10.2008
 13.09.2006
 15.10.2008
-15.10.2008
-15.10.2008
-19.10.2011
-19.10.2011
 
 Inkrafttreten
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2013
 01.01.2018
 01.01.2011
@@ -8140,13 +8185,13 @@ Inkrafttreten
 01.01.2009
 01.01.2007
 01.01.2009
-01.01.2009
-01.01.2009
-01.01.2012
-01.01.2012
 
 Änderung
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -8187,12 +8232,12 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
 
 BAG-Fundstelle
+17-057
+17-057
+17-057
+17-057
 12-93
 17-057
 10-65
@@ -8234,13 +8279,13 @@ BAG-Fundstelle
 08-114
 06-100
 08-114
-08-114
-08-114
-11-114
-11-114
 
 153.011.1
 Element
+Art. 20
+Art. 21
+Titel 3.3
+Art. 22 Abs. 1
 Art. 22 Abs. 2
 Art. 23 Abs. 1
 Art. 23 Abs. 1
@@ -8282,13 +8327,13 @@ Art. 34a
 Art. 34a
 Art. 34a
 Art. 34a
-Art. 35 Abs. 1
-Art. 35 Abs. 2
-Art. 38 Abs. 1
-Art. 38 Abs. 1
 
 102
 Beschluss
+15.10.2008
+15.10.2008
+19.10.2011
+19.10.2011
 06.11.2019
 18.08.2010
 19.10.2011
@@ -8330,12 +8375,12 @@ Beschluss
 15.10.2008
 18.08.2010
 22.10.2014
-09.11.2016
-18.08.2010
-13.09.2006
-09.11.2016
 
 Inkrafttreten
+01.01.2009
+01.01.2009
+01.01.2012
+01.01.2012
 01.01.2020
 01.01.2011
 01.01.2012
@@ -8377,12 +8422,12 @@ Inkrafttreten
 01.01.2009
 01.01.2011
 01.01.2015
-01.01.2017
-01.01.2011
-01.01.2007
-01.01.2017
 
 Änderung
+aufgehoben
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -8424,12 +8469,12 @@ eingefügt
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+08-114
+08-114
+11-114
+11-114
 19-066
 10-65
 11-114
@@ -8471,13 +8516,13 @@ BAG-Fundstelle
 08-114
 10-65
 14-96
-16-084
-10-65
-06-100
-16-084
 
 103
 Element
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 38 Abs. 1
+Art. 38 Abs. 1
 Art. 38 Abs. 1
 Art. 38 Abs. 1a
 Art. 38 Abs. 2
@@ -8519,13 +8564,13 @@ Art. 44 Abs. 2, b
 Art. 44 Abs. 2, c
 Art. 44 Abs. 4
 Art. 44 Abs. 4
-Art. 44 Abs. 4
-Art. 44 Abs. 5
-Art. 45 Abs. 1
-Art. 45 Abs. 1
 
 153.011.1
 Beschluss
+09.11.2016
+18.08.2010
+13.09.2006
+09.11.2016
 11.11.2020
 11.11.2020
 18.08.2010
@@ -8567,12 +8612,12 @@ Beschluss
 09.11.2016
 13.09.2006
 28.10.2015
-09.11.2016
-28.10.2015
-13.09.2006
-06.11.2019
 
 Inkrafttreten
+01.01.2017
+01.01.2011
+01.01.2007
+01.01.2017
 01.01.2021
 01.01.2021
 01.01.2011
@@ -8614,12 +8659,12 @@ Inkrafttreten
 01.01.2017
 01.01.2007
 01.01.2016
-01.01.2017
-01.01.2016
-01.01.2007
-01.01.2020
 
 Änderung
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -8661,12 +8706,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-geändert
-geändert
 
 BAG-Fundstelle
+16-084
+10-65
+06-100
+16-084
 20-117
 20-117
 10-65
@@ -8708,13 +8753,13 @@ BAG-Fundstelle
 16-084
 06-100
 15-85
-16-084
-15-85
-06-100
-19-066
 
 153.011.1
 Element
+Art. 44 Abs. 4
+Art. 44 Abs. 5
+Art. 45 Abs. 1
+Art. 45 Abs. 1
 Art. 45 Abs. 3
 Art. 46 Abs. 1
 Art. 46 Abs. 4
@@ -8756,13 +8801,13 @@ Art. 53
 Art. 53
 Art. 56 Abs. 2
 Art. 56 Abs. 4
-Art. 57 Abs. 1
-Art. 57 Abs. 3
-Art. 58
-Art. 58 Abs. 1
 
 104
 Beschluss
+09.11.2016
+28.10.2015
+13.09.2006
+06.11.2019
 18.08.2010
 18.08.2010
 06.11.2019
@@ -8804,12 +8849,12 @@ Beschluss
 17.10.2012
 15.10.2008
 15.10.2008
-06.11.2019
-06.11.2019
-13.09.2006
-13.09.2006
 
 Inkrafttreten
+01.01.2017
+01.01.2016
+01.01.2007
+01.01.2020
 01.01.2011
 01.01.2011
 01.01.2020
@@ -8851,13 +8896,13 @@ Inkrafttreten
 01.01.2013
 01.01.2009
 01.01.2009
-01.01.2020
-01.01.2020
-01.01.2007
-01.01.2007
 
 Änderung
 geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -8898,12 +8943,12 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-Titel geändert
-geändert
 
 BAG-Fundstelle
+16-084
+15-85
+06-100
+19-066
 10-65
 10-65
 19-066
@@ -8945,13 +8990,13 @@ BAG-Fundstelle
 12-93
 08-114
 08-114
-19-066
-19-066
-06-100
-06-100
 
 105
 Element
+Art. 57 Abs. 1
+Art. 57 Abs. 3
+Art. 58
+Art. 58 Abs. 1
 Art. 58 Abs. 2
 Art. 58 Abs. 3
 Art. 58 Abs. 4
@@ -8993,13 +9038,13 @@ Art. 78 Abs. 1, a
 Art. 78 Abs. 1, b
 Art. 78 Abs. 1, c
 Art. 78 Abs. 1, d
-Art. 78 Abs. 2
-Art. 78 Abs. 2, a
-Art. 78 Abs. 2, b
-Art. 78 Abs. 2, c
 
 153.011.1
 Beschluss
+06.11.2019
+06.11.2019
+13.09.2006
+13.09.2006
 13.09.2006
 13.09.2006
 13.09.2006
@@ -9041,12 +9086,12 @@ Beschluss
 15.10.2008
 15.10.2008
 15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
 
 Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2007
+01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
@@ -9088,13 +9133,13 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
 
 Änderung
 geändert
+geändert
+Titel geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -9132,15 +9177,15 @@ Titel geändert
 aufgehoben
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
 eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+19-066
+19-066
+06-100
+06-100
 06-100
 06-100
 06-100
@@ -9182,13 +9227,13 @@ BAG-Fundstelle
 08-114
 08-114
 08-114
-08-114
-08-114
-08-114
-08-114
 
 153.011.1
 Element
+Art. 78 Abs. 2
+Art. 78 Abs. 2, a
+Art. 78 Abs. 2, b
+Art. 78 Abs. 2, c
 Art. 78 Abs. 2, d
 Art. 79
 Art. 79
@@ -9230,13 +9275,13 @@ Art. 81 Abs. 1, a
 Art. 81 Abs. 1, b
 Art. 81 Abs. 1, c
 Art. 81 Abs. 1, d
-Art. 81 Abs. 2
-Art. 81 Abs. 3
-Art. 81 Abs. 3
-Art. 81 Abs. 3
 
 106
 Beschluss
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
 15.10.2008
 15.10.2008
 11.11.2020
@@ -9278,12 +9323,12 @@ Beschluss
 08.11.2017
 08.11.2017
 08.11.2017
-08.11.2017
-28.10.2015
-08.11.2017
-06.11.2019
 
 Inkrafttreten
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
 01.01.2009
 01.01.2009
 01.01.2021
@@ -9325,12 +9370,12 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
-01.01.2018
-01.01.2016
-01.01.2018
-01.01.2020
 
 Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 Titel geändert
 aufgehoben
@@ -9364,10 +9409,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -9378,6 +9419,10 @@ geändert
 geändert
 
 BAG-Fundstelle
+08-114
+08-114
+08-114
+08-114
 08-114
 08-114
 20-117
@@ -9419,13 +9464,13 @@ BAG-Fundstelle
 17-057
 17-057
 17-057
-17-057
-15-85
-17-057
-19-066
 
 107
 Element
+Art. 81 Abs. 2
+Art. 81 Abs. 3
+Art. 81 Abs. 3
+Art. 81 Abs. 3
 Art. 81 Abs. 3a
 Art. 81 Abs. 4
 Art. 81 Abs. 5
@@ -9467,13 +9512,13 @@ Art. 114a Abs. 1
 Titel 5.3.5
 Art. 114b
 Art. 114b
-Art. 114c
-Titel 5.4
-Art. 115
-Art. 116
 
 153.011.1
 Beschluss
+08.11.2017
+28.10.2015
+08.11.2017
+06.11.2019
 08.11.2017
 28.10.2015
 08.11.2017
@@ -9515,12 +9560,12 @@ Beschluss
 28.11.2007
 28.11.2007
 17.10.2012
-17.10.2012
-22.10.2014
-22.10.2014
-22.10.2014
 
 Inkrafttreten
+01.01.2018
+01.01.2016
+01.01.2018
+01.01.2020
 01.01.2018
 01.01.2016
 01.01.2018
@@ -9562,12 +9607,12 @@ Inkrafttreten
 01.03.2008
 01.03.2008
 01.01.2013
-01.01.2013
-01.01.2015
-01.01.2015
-01.01.2015
 
 Änderung
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -9609,12 +9654,12 @@ geändert
 eingefügt
 eingefügt
 Titel geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
 
 BAG-Fundstelle
+17-057
+15-85
+17-057
+19-066
 17-057
 15-85
 17-057
@@ -9656,13 +9701,13 @@ BAG-Fundstelle
 08-10
 08-10
 12-93
-12-93
-14-96
-14-96
-14-96
 
 153.011.1
 Element
+Art. 114c
+Titel 5.4
+Art. 115
+Art. 116
 Art. 117
 Art. 118
 Titel 5.5
@@ -9704,13 +9749,13 @@ Art. 129
 Art. 129
 Art. 129 Abs. 2
 Art. 129 Abs. 3
-Art. 129 Abs. 4
-Art. 129 Abs. 5
-Art. 129a
-Art. 129a
 
 108
 Beschluss
+17.10.2012
+22.10.2014
+22.10.2014
+22.10.2014
 22.10.2014
 22.10.2014
 22.10.2014
@@ -9752,12 +9797,12 @@ Beschluss
 06.11.2019
 28.10.2015
 28.10.2015
-28.10.2015
-28.10.2015
-13.09.2006
-28.11.2007
 
 Inkrafttreten
+01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -9799,12 +9844,12 @@ Inkrafttreten
 01.01.2020
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2016
-01.01.2007
-01.03.2008
 
 Änderung
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
@@ -9846,12 +9891,12 @@ geändert
 aufgehoben
 aufgehoben
 geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
 
 BAG-Fundstelle
+12-93
+14-96
+14-96
+14-96
 14-96
 14-96
 14-96
@@ -9893,13 +9938,13 @@ BAG-Fundstelle
 19-066
 15-85
 15-85
-15-85
-15-85
-06-100
-08-10
 
 109
 Element
+Art. 129 Abs. 4
+Art. 129 Abs. 5
+Art. 129a
+Art. 129a
 Art. 129a
 Art. 129a Abs. 2
 Art. 129a Abs. 2
@@ -9941,13 +9986,13 @@ Art. 144 Abs. 1, c
 Art. 144 Abs. 2
 Art. 144 Abs. 2, a
 Art. 144 Abs. 2, b
-Art. 144 Abs. 2, c
-Art. 146 Abs. 1
-Art. 146 Abs. 3
-Art. 146 Abs. 4
 
 153.011.1
 Beschluss
+28.10.2015
+28.10.2015
+13.09.2006
+28.11.2007
 06.11.2019
 28.11.2007
 17.10.2012
@@ -9989,12 +10034,12 @@ Beschluss
 17.10.2012
 17.10.2012
 17.10.2012
-17.10.2012
-11.11.2020
-17.10.2012
-11.11.2020
 
 Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2007
+01.03.2008
 01.01.2020
 01.03.2008
 01.01.2013
@@ -10036,12 +10081,12 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2021
-01.01.2013
-01.01.2021
 
 Änderung
+geändert
+eingefügt
+eingefügt
+Titel geändert
 aufgehoben
 geändert
 geändert
@@ -10083,12 +10128,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-aufgehoben
 
 BAG-Fundstelle
+15-85
+15-85
+06-100
+08-10
 19-066
 08-10
 12-93
@@ -10130,13 +10175,13 @@ BAG-Fundstelle
 12-93
 12-93
 12-93
-12-93
-20-117
-12-93
-20-117
 
 153.011.1
 Element
+Art. 144 Abs. 2, c
+Art. 146 Abs. 1
+Art. 146 Abs. 3
+Art. 146 Abs. 4
 Art. 148 Abs. 1
 Art. 149
 Art. 149 Abs. 1
@@ -10178,13 +10223,13 @@ Art. 156 Abs. 1, a
 Art. 156 Abs. 1, b
 Art. 156 Abs. 1, b
 Art. 156 Abs. 1, c
-Art. 156 Abs. 2
-Art. 156 Abs. 4
-Art. 156 Abs. 4
-Art. 156 Abs. 4
 
 110
 Beschluss
+17.10.2012
+11.11.2020
+17.10.2012
+11.11.2020
 28.10.2015
 13.09.2006
 13.09.2006
@@ -10226,12 +10271,12 @@ Beschluss
 17.10.2012
 22.10.2014
 17.10.2012
-13.09.2006
-13.09.2006
-17.10.2012
-06.11.2019
 
 Inkrafttreten
+01.01.2013
+01.01.2021
+01.01.2013
+01.01.2021
 01.01.2016
 01.01.2007
 01.01.2007
@@ -10273,13 +10318,13 @@ Inkrafttreten
 01.01.2013
 01.01.2015
 01.01.2013
-01.01.2007
-01.01.2007
-01.01.2013
-01.01.2020
 
 Änderung
 geändert
+geändert
+geändert
+aufgehoben
+geändert
 Titel geändert
 geändert
 eingefügt
@@ -10320,12 +10365,12 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+12-93
+20-117
+12-93
+20-117
 15-85
 06-100
 06-100
@@ -10367,13 +10412,13 @@ BAG-Fundstelle
 12-93
 14-96
 12-93
-06-100
-06-100
-12-93
-19-066
 
 111
 Element
+Art. 156 Abs. 2
+Art. 156 Abs. 4
+Art. 156 Abs. 4
+Art. 156 Abs. 4
 Art. 156 Abs. 4, b
 Art. 156 Abs. 4, c
 Art. 156 Abs. 4, d
@@ -10415,13 +10460,13 @@ Art. 165 Abs. 1
 Art. 167 Abs. 1
 Art. 168 Abs. 2
 Art. 169 Abs. 1
-Art. 169 Abs. 2
-Art. 169 Abs. 3
-Art. 169 Abs. 4
-Art. 171 Abs. 1
 
 153.011.1
 Beschluss
+13.09.2006
+13.09.2006
+17.10.2012
+06.11.2019
 15.10.2008
 15.10.2008
 13.09.2006
@@ -10463,12 +10508,12 @@ Beschluss
 18.08.2010
 15.10.2008
 17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
 
 Inkrafttreten
+01.01.2007
+01.01.2007
+01.01.2013
+01.01.2020
 01.01.2009
 01.01.2009
 01.01.2007
@@ -10510,12 +10555,12 @@ Inkrafttreten
 01.01.2011
 01.01.2009
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
 
 Änderung
+eingefügt
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -10556,13 +10601,13 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 geändert
 
 BAG-Fundstelle
+06-100
+06-100
+12-93
+19-066
 08-114
 08-114
 06-100
@@ -10604,13 +10649,13 @@ BAG-Fundstelle
 10-65
 08-114
 12-93
-12-93
-12-93
-12-93
-12-93
 
 153.011.1
 Element
+Art. 169 Abs. 2
+Art. 169 Abs. 3
+Art. 169 Abs. 4
+Art. 171 Abs. 1
 Art. 171 Abs. 2
 Art. 172 Abs. 1
 Art. 172 Abs. 2
@@ -10652,13 +10697,13 @@ Art. 192 Abs. 2
 Art. 193 Abs. 1
 Art. 194 Abs. 1
 Art. 194 Abs. 2
-Art. 194 Abs. 4
-Art. 194 Abs. 5
-Art. 194a
-Titel 9
 
 112
 Beschluss
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
 17.10.2012
 13.09.2006
 13.09.2006
@@ -10676,6 +10721,10 @@ Beschluss
 
 Inkrafttreten
 01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2007
 01.01.2007
 01.01.2020
@@ -10692,6 +10741,10 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -10707,6 +10760,10 @@ geändert
 eingefügt
 
 BAG-Fundstelle
+12-93
+12-93
+12-93
+12-93
 12-93
 06-100
 06-100
@@ -10754,10 +10811,6 @@ eingefügt
 15.10.2008
 15.10.2008
 15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
 
 01.01.2009
 01.01.2013
@@ -10778,10 +10831,6 @@ eingefügt
 01.01.2009
 01.01.2007
 01.01.2007
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
@@ -10812,10 +10861,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
-geändert
 
 08-114
 12-93
@@ -10836,10 +10881,6 @@ geändert
 08-114
 06-100
 06-100
-08-114
-08-114
-08-114
-08-114
 08-114
 08-114
 08-114
@@ -10848,6 +10889,10 @@ geändert
 
 113
 Element
+Art. 194 Abs. 4
+Art. 194 Abs. 5
+Art. 194a
+Titel 9
 Titel 9.1
 Art. 195
 Art. 195
@@ -10889,13 +10934,13 @@ Art. 197 Abs. 5
 Art. 197 Abs. 6
 Art. 197 Abs. 7
 Art. 200 Abs. 1
-Art. 200 Abs. 2
-Art. 201
-Art. 201 Abs. 1
-Art. 201 Abs. 2
 
 153.011.1
 Beschluss
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
 15.10.2008
 15.10.2008
 22.10.2014
@@ -10937,12 +10982,12 @@ Beschluss
 15.10.2008
 15.10.2008
 09.11.2016
-09.11.2016
-18.08.2010
-18.08.2010
-18.08.2010
 
 Inkrafttreten
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
 01.01.2009
 01.01.2009
 01.01.2015
@@ -10984,13 +11029,13 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2017
-01.01.2017
-01.01.2011
-01.01.2011
-01.01.2011
 
 Änderung
 geändert
+geändert
+eingefügt
+geändert
+geändert
 Titel geändert
 Titel geändert
 geändert
@@ -11030,13 +11075,13 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
-eingefügt
-Titel geändert
-geändert
 geändert
 
 BAG-Fundstelle
+08-114
+08-114
+08-114
+08-114
 08-114
 08-114
 14-96
@@ -11078,13 +11123,13 @@ BAG-Fundstelle
 08-114
 08-114
 16-084
-16-084
-10-65
-10-65
-10-65
 
 153.011.1
 Element
+Art. 200 Abs. 2
+Art. 201
+Art. 201 Abs. 1
+Art. 201 Abs. 2
 Art. 203 Abs. 1
 Art. 203 Abs. 2
 Art. 204
@@ -11126,13 +11171,13 @@ Art. 211 Abs. 6
 Art. 211 Abs. 6
 Art. 211 Abs. 7
 Art. 211 Abs. 7
-Art. 212 Abs. 1
-Art. 214 Abs. 3
-Titel T1
-Art. T1-1
 
 114
 Beschluss
+09.11.2016
+18.08.2010
+18.08.2010
+18.08.2010
 13.09.2006
 13.09.2006
 13.09.2006
@@ -11174,12 +11219,12 @@ Beschluss
 23.03.2011
 18.08.2010
 06.11.2019
-15.10.2008
-02.11.2005
-13.09.2006
-13.09.2006
 
 Inkrafttreten
+01.01.2017
+01.01.2011
+01.01.2011
+01.01.2011
 01.01.2007
 01.01.2007
 01.01.2007
@@ -11221,12 +11266,12 @@ Inkrafttreten
 01.06.2011
 01.01.2011
 01.01.2020
-01.01.2009
-01.07.2005
-01.01.2007
-01.01.2007
 
 Änderung
+eingefügt
+Titel geändert
+geändert
+geändert
 geändert
 eingefügt
 Titel geändert
@@ -11268,12 +11313,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
+16-084
+10-65
+10-65
+10-65
 06-100
 06-100
 06-100
@@ -11315,16 +11360,16 @@ BAG-Fundstelle
 11-33
 10-65
 19-066
-08-114
-05-132
-06-100
-06-100
 
 115
 
 153.011.1
 
 Element
+Art. 212 Abs. 1
+Art. 214 Abs. 3
+Titel T1
+Art. T1-1
 Titel T2
 Art. T2-1
 Titel T3
@@ -11339,6 +11384,8 @@ Titel T6
 Art. T6-1
 Titel T7
 Art. T7-1
+Titel T8
+Art. T8-1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -11363,6 +11410,10 @@ Anhang 1
 
 Beschluss
 15.10.2008
+02.11.2005
+13.09.2006
+13.09.2006
+15.10.2008
 15.10.2008
 17.10.2012
 17.10.2012
@@ -11374,6 +11425,10 @@ Beschluss
 
 Inkrafttreten
 01.01.2009
+01.07.2005
+01.01.2007
+01.01.2007
+01.01.2009
 01.01.2009
 01.01.2013
 01.01.2013
@@ -11384,6 +11439,10 @@ Inkrafttreten
 01.01.2017
 
 Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -11396,6 +11455,10 @@ eingefügt
 
 BAG-Fundstelle
 08-114
+05-132
+06-100
+06-100
+08-114
 08-114
 12-93
 12-93
@@ -11417,6 +11480,8 @@ eingefügt
 06.11.2019
 11.11.2020
 11.11.2020
+06.04.2022
+06.04.2022
 26.10.2005
 22.02.2006
 24.05.2006
@@ -11443,6 +11508,8 @@ eingefügt
 01.01.2020
 01.01.2021
 01.01.2021
+01.05.2022
+01.05.2022
 01.01.2006
 01.01.2006
 01.08.2006
@@ -11469,6 +11536,8 @@ eingefügt
 19-066
 20-117
 20-117
+22-037
+22-037
 05-129
 06-34
 06-69
@@ -11492,29 +11561,13 @@ eingefügt
 16-084
 
 Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
 
 08.11.2017
-24.10.2018
-20.03.2019
-24.04.2019
-23.10.2019
-06.11.2019
-11.11.2020
 
 01.01.2018
-01.01.2019
-01.05.2019
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2021
 
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -11542,20 +11595,8 @@ Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 17-057
-18-073
-19-017
-19-033
-19-069
-19-066
-20-117
 
 153.011.1
 
@@ -11565,11 +11606,23 @@ Element
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
 
 Beschluss
+24.10.2018
+20.03.2019
+24.04.2019
+23.10.2019
+06.11.2019
+11.11.2020
 24.03.2021
 30.06.2021
 24.11.2021
@@ -11578,6 +11631,12 @@ Beschluss
 09.11.2016
 
 Inkrafttreten
+01.01.2019
+01.05.2019
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2021
 01.07.2021
 01.08.2021
 01.01.2022
@@ -11603,6 +11662,12 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 eingefügt
@@ -11610,6 +11675,12 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+18-073
+19-017
+19-033
+19-069
+19-066
+20-117
 21-028
 21-057
 21-119
