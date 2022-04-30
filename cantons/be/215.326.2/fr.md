@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.326.2"
 title: "Gesetz betreffend die Handänderungssteuer"
 lang: "fr"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/202063/fr"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215425/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21875"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 concernant les impôts sur les mutations * (LIMu)
-du 18.03.1992 (état au 01.11.2020)
+du 18.03.1992 (état au 01.05.2022)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -105,25 +105,29 @@ nature pécuniaire auxquelles l'acquéreur ou l'acquéreuse s'oblige à l'égard
 l'aliénateur ou de l'aliénatrice ou à l'égard de tiers en relation avec l'immeuble.
 Art. 6a *
 
-1.a Constructions vendues clés en main; contrat de vente lié à un
-contrat d'entreprise
+1a. Constructions et unités d'étage vendues clés en main; contrat
+de vente lié à un contrat d'entreprise *
 1
 Lors de contrats de vente d'une construction ou d'une unité d'étage clés en
 main, et lors de contrats de vente qui sont liés à un contrat d'entreprise de telle
 manière que l'opération est assimilable à l'acquisition d'une construction ou
 d'une unité d'étage clés en main, l'impôt est calculé sur le prix global (prix du
 terrain et prix de l'ouvrage).
+2
+
+Un lien entre le contrat de vente et le contrat d’entreprise au sens de l’ali néa 1 existe lorsqu’un engagement contractuel entre l’acquéreur ou l’acquéreuse et l’aliénateur ou l’aliénatrice ou une personne qui lui est proche a été
+pris concernant un contrat d’entreprise actuel ou futur. *
+
+3
+
+215.326.2
+
 Art. 7
 2. Prestations périodiques
 1
 Si des prestations périodiques ont été convenues, la somme de toutes les
 prestations périodiques à verser pendant les 20 premières années de la durée
 du contrat est admise comme contre-prestation.
-
-3
-
-215.326.2
-
 2
 
 Lorsque les prestations périodiques ont été convenues jusqu'au décès de
@@ -169,15 +173,15 @@ Exonération fiscale a posteriori
 1. Demande, sursis
 1
 L’acquéreur ou l’acquéreuse d’un immeuble peut déposer lors de la réquisition d’inscription au registre foncier une demande d’exonération fiscale intervenant a posteriori, s’il ou elle veut faire de cet immeuble son domicile principal.
-2
-
-Le bureau du registre foncier rejette la demande si celle-ci, vu les conditions
-prévues à l’article 11b, apparaît d’emblée vouée à l’échec.
 
 215.326.2
 
 4
 
+2
+
+Le bureau du registre foncier rejette la demande si celle-ci, vu les conditions
+prévues à l’article 11b, apparaît d’emblée vouée à l’échec.
 3
 
 Dans les autres cas, le bureau du registre foncier accorde le sursis au paiement de l’impôt sur les mutations sur les 800 000 premiers francs de la contreprestation convenue pour l’acquisition de l’immeuble.
@@ -207,25 +211,19 @@ Art. 12 *
 Exonération *
 1
 Aucun impôt n'est à acquitter
-a*
-b
-c
-d
-
-e
-
-1)
-
-en cas d’acquisition par la Confédération, par le canton ou par une collectivité de droit public dotée de la personnalité juridique conformément à la
+a * en cas d’acquisition par la Confédération, par le canton ou par une collectivité de droit public dotée de la personnalité juridique conformément à la
 loi du 16 mars 1998 sur les communes (LCo)1);
+b
 lorsque le droit fédéral ou une loi cantonale exclut la perception;
+c
 lorsqu’une propriété commune est transformée en copropriété ou vice versa, sans que ni les personnes ni leurs parts respectives ne changent;
+d
 en cas d’acquisition par le conjoint, la conjointe, le partenaire enregistré,
 la partenaire enregistrée, les descendants, les enfants du conjoint ou de
 la conjointe et les enfants placés, pour autant que le placement ait duré
 au moins deux ans, la relation entre l’héritier ou l’héritière et le défunt ou
 la défunte étant déterminante en cas de partage successoral;
-en cas de succession, de liquidation du régime matrimonial ou de donation;
+1)
 
 RSB 170.11
 
@@ -233,8 +231,9 @@ RSB 170.11
 
 215.326.2
 
-f
+e
 
+en cas de succession, de liquidation du régime matrimonial ou de donation;
 en cas de donation mixte à un parent au sens des articles 457 ss CCS ou
 en cas de cession à titre d’avancement d’hoirie, lorsque la prestation du
 ou de la cessionnaire consiste exclusivement en la reprise d’une charge
@@ -246,6 +245,8 @@ en question serve exclusivement et irrévocablement ces buts;
 lorsque le canton contribue financièrement à l’acquisition d’un immeuble
 ou à la tâche à laquelle celui-ci est destiné;
 lors de modifications apportées au registre foncier à la suite du remaniement parcellaire d’un terrain à bâtir.
+
+f
 
 g
 h
@@ -285,11 +286,9 @@ Art. 17a *
 Exonération fiscale a posteriori selon l’article 11a
 1. Procédure
 1
-L’acquéreur ou l’acquéreuse doit spontanément prouver au bureau du registre
-foncier, avant l’expiration du sursis selon l’article 17, alinéa 2, que toutes les
-conditions d’une exonération fiscale selon l’article 11b sont réunies ou qu’elles
-le seront à la date de l’expiration du sursis. Il convient de joindre la totalité des
-moyens de preuve.
+L’acquéreur ou l’acquéreuse doit spontanément prouver au bureau du registre foncier, avant l’expiration du sursis selon l’article 17, alinéa 2, que toutes
+les conditions d’une exonération fiscale selon l’article 11b sont réunies ou
+qu’elles le seront à la date de l’expiration du sursis. Il convient de joindre la to talité des moyens de preuve.
 2
 
 Si les conditions d’une exonération fiscale sont réunies, le bureau du registre
@@ -458,7 +457,7 @@ la justice peut faire l'objet d'un recours devant le Tribunal administratif. *
 Art. 28 *
 1
 Les dispositions sur les infractions et le rappel d'impôt de la loi du 21 mai
-2000 sur les impôts (LI)1) s'appliquent par analogie. *
+2000 sur les impôts (LI)2) s'appliquent par analogie. *
 2
 
 L'autorité compétente est le bureau du registre foncier.
@@ -480,7 +479,7 @@ Les anciennes dispositions restent applicables aux cas d'assujettissement qui
 se sont réalisés avant l'entrée en vigueur de la présente loi. La procédure est
 régie dans tous les cas par les nouvelles dispositions.
 
-1)
+2)
 
 RSB 661.11
 
@@ -495,8 +494,8 @@ Les textes législatifs suivants sont modifiés:
 1.
 
 Décret du 12 février 1985 concernant le remaniement parcellaire de terrains à bâtir, les rectifications de limites et les libérations ou transferts de
-servitudes (Décret sur le remaniement parcellaire de terrains à bâtir 1)):
-2. * Décret du 11 novembre 1980 sur la réservation de terrains à bâtir: 2)
+servitudes (Décret sur le remaniement parcellaire de terrains à bâtir 2)):
+2. * Décret du 11 novembre 1980 sur la réservation de terrains à bâtir: 3)
 Art. 32
 Abrogation d'un texte législatif
 1
@@ -516,8 +515,8 @@ le vice-chancelier: Krähenbühl
 ACE n° 3404 du 2 septembre 1992:
 entrée en vigueur le 1er octobre 1992
 
-1)
 2)
+3)
 
 RSB 728.1
 Abrogé le 7. 4. 2003 (ROB 03–119); RSB 854.14
@@ -756,6 +755,8 @@ Décision
 02.09.2020
 02.09.2020
 02.09.2020
+16.09.2021
+16.09.2021
 
 12
 Entrée en vigueur
@@ -770,6 +771,8 @@ Entrée en vigueur
 01.11.2020
 01.11.2020
 01.11.2020
+01.05.2022
+01.05.2022
 
 Elément
 
@@ -788,6 +791,8 @@ Art. 27 al. 3
 Art. 27 al. 4
 Art. 28 al. 1
 Art. 28 al. 3
+Art. 6a
+Art. 6a al. 2
 
 introduit
 titre modifié
@@ -800,6 +805,8 @@ modifié
 modifié
 modifié
 modifié
+titre modifié
+introduit
 
 14-55
 20-088
@@ -812,6 +819,8 @@ modifié
 20-088
 20-088
 20-088
+22-029
+22-029
 
 13
 
@@ -838,6 +847,8 @@ Titre de l'acte législatif
 Art. 1
 Art. 2
 Art. 6a
+Art. 6a
+Art. 6a al. 2
 Art. 11 al. 1
 Art. 11 al. 2
 Art. 11 al. 3
@@ -871,8 +882,6 @@ Art. 24a al. 1
 Art. 25
 Art. 25 al. 1
 Art. 25 al. 3
-Art. 25 al. 3
-Art. 26 al. 2
 
 première version
 modifié
@@ -883,6 +892,8 @@ modifié
 17.11.2009
 17.11.2009
 26.01.1999
+16.09.2021
+16.09.2021
 26.01.1999
 09.04.2009
 09.04.2009
@@ -916,12 +927,12 @@ modifié
 09.04.2009
 09.04.2009
 09.04.2009
-02.09.2020
-22.11.2005
 
 01.01.2010
 01.01.2010
 01.08.1999
+01.05.2022
+01.05.2022
 01.08.1999
 01.01.2009
 01.01.2009
@@ -955,12 +966,12 @@ modifié
 01.01.2009
 01.01.2009
 01.01.2009
-01.11.2020
-01.07.2006
 
 modifié
 modifié
 introduit
+titre modifié
+introduit
 modifié
 abrogé
 modifié
@@ -992,14 +1003,14 @@ introduit
 titre modifié
 modifié
 titre modifié
-modifié
-modifié
 modifié
 modifié
 
 09-145
 09-145
 99-62
+22-029
+22-029
 99-62
 09-99
 09-99
@@ -1033,8 +1044,6 @@ modifié
 09-99
 09-99
 09-99
-20-088
-06-40
 
 215.326.2
 
@@ -1044,6 +1053,8 @@ Elément
 
 Décision
 
+Art. 25 al. 3
+Art. 26 al. 2
 Art. 27 al. 2
 Art. 27 al. 2
 Art. 27 al. 2
@@ -1056,6 +1067,8 @@ Art. 28 al. 1
 Art. 28 al. 3
 Art. 31 al. 1, 2.
 
+02.09.2020
+22.11.2005
 10.11.1993
 29.10.2008
 02.09.2020
@@ -1069,6 +1082,8 @@ Art. 31 al. 1, 2.
 07.04.2003
 
 Entrée en vigueur
+01.11.2020
+01.07.2006
 01.01.1994
 01.01.2009
 01.11.2020
@@ -1095,8 +1110,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 abrogé
 
+20-088
+06-40
 1993 d 696 | f 714
 08-123
 20-088
