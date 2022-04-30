@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "935.31.1"
 title: "RÈGLEMENT d'exécution de la loi du 26 mars 2002 sur les auberges et les débits de boissons"
 lang: "fr"
-version: "2018-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/bcfcc794-d0c5-4d73-8f0d-a2dd8bd1e0ef/html"
+version: "2022-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c520fc69-f396-45aa-976c-9e0cca430c86/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23539"
 format: "portal-html"
 ---
@@ -353,9 +353,11 @@ arrête
 
 ###### Art. 44 Vente d'alcool aux mineurs[^45]
 
-<sup>1</sup> Conformément à l'article 11 de l'ordonnance fédérale sur les denrées alimentaires et les objets usuels[^46] , les titulaires d'une licence permettant de vendre et de servir des boissons alcooliques ont l'obligation d'afficher, en nombre suffisant et bien en évidence dans l'établissement ou dans les locaux de vente, au rayon des boissons alcooliques et à la caisse, une mise en garde rappelant qu'en application de la loi fédérale[^14] , la vente de boissons alcooliques est interdite aux jeunes de moins de 16 ans révolus et que la vente de boissons alcooliques distillées ou considérées comme telles (notamment les alcopops et les prémix) est interdite aux jeunes de moins de 18 ans révolus.
+<sup>1</sup> Les titulaires d'une licence permettant de vendre et de servir des boissons alcooliques ont l'obligation d'afficher une mise en garde rappelant les dispositions fédérales en matière de vente d'alcool aux mineurs.
 
-###### Art. 45 Protection de la jeunesse (art. 51 de la loi)[^47]
+<sup>2</sup> Cet affichage doit être apposé en nombre suffisant et bien en évidence dans l'établissement ou dans les locaux de vente, au rayon des boissons alcooliques et à la caisse.
+
+###### Art. 45 Protection de la jeunesse (art. 51 de la loi)[^46]
 
 <sup>1</sup> Un avis placé à l'entrée et à l'intérieur des night-clubs rappelle l'interdiction d'entrée aux mineurs et l'obligation pour toute personne d'être en mesure d'établir son âge exact.
 
@@ -377,17 +379,17 @@ arrête
 
 ## Section III Jeux autorisés
 
-###### Art. 47 Jeux autorisés (art. 52, al. 2 de la loi)[^48]
+###### Art. 47 Autres jeux autorisés (art. 52, al.2 de la loi)[^47]
 
-<sup>1</sup> Sont seuls autorisés les jeux d'adresse non automatiques. Les dispositions fédérales sur les jeux de hasard et les maisons de jeu[^49] sont réservées.
+<sup>1</sup> Par autres jeux au sens de la loi on entend les jeux qui échappent au champ d'application de la législation fédérale sur les jeux d'argent, et en particulier les jeux d'adresse qui ne sont exploités ni de manière automatisée, ni au niveau intercantonal, ni en ligne.
 
-###### Art. 48 Enjeu minime (art. 52, al. 2 de la loi)[^50]
+###### Art. 48 Enjeu minime (art. 52, al. 2 de la loi)[^48]
 
-<sup>1</sup> Constitue un enjeu minime, celui qui correspond à la valeur totale des consommations se trouvant sur la table, mais au plus à Fr. 50.-.
+<sup>1</sup> Par enjeu minime, au sens de la loi, on entend un montant d'au maximum CHF 100.- de mise de départ par jour et par personne.
 
 ## Section IV Tranquilité publique (art. 53 de la loi) - diffusion de musiques, présentation de retransmissions sportives ou culturelles et animations musicales
 
-###### Art. 48a Terrasse[^51]
+###### Art. 48a Terrasse[^49]
 
 <sup>1</sup> La diffusion de musique, sur les terrasses autorisées d'établissements, est interdite.
 
@@ -395,11 +397,11 @@ arrête
 
 <sup>3</sup> Les établissements au bénéfice d'une licence de discothèque ou de night-club n'ont pas le droit d'exploiter une terrasse.
 
-###### Art. 49 Diffusion de musique[^52]
+###### Art. 49 Diffusion de musique et utilisation de laser[^50]
 
-<sup>1</sup> Toute diffusion de musique dans un établissement au bénéfice d'une licence, ainsi que l'exploitation d'une installation laser, doivent respecter les prescriptions fixées dans l'ordonnance fédérale sur la protection contre les nuisances sonores et les rayons laser[^53], lors de manifestations (ordonnance son et laser, OSLa).
+<sup>1</sup> Toute diffusion de musique dans un établissement au bénéfice d'une licence, ainsi que l'exploitation d'une installation laser, doivent respecter les dispositions fédérales en matière de protection contre les dangers liés au rayonnement non ionisant et au son.
 
-###### Art. 50 Demande d'autorisation[^54]
+###### Art. 50 Demande d'autorisation[^51]
 
 <sup>1</sup> Tout établissement au bénéfice d'une licence autre que celles de discothèque et de night-club souhaitant diffuser de la musique, présenter des retransmissions sportives ou culturelles sur écran ou effectuer des animations musicales (concerts, disc-jockey, karaoké, etc.) doit déposer une demande d'autorisation auprès de la municipalité, avec copie au département.
 
@@ -417,7 +419,7 @@ arrête
 
 <sup>2</sup> De telles mesures, visant au respect de la tranquillité et de l'ordre publics, peuvent aussi être ordonnées par la municipalité.
 
-###### Art. 53 Délivrance de l'autorisation[^55]
+###### Art. 53 Délivrance de l'autorisation[^52]
 
 <sup>1</sup> La municipalité délivre l'autorisation nécessaire, laquelle fait partie intégrante de la licence.
 
@@ -430,13 +432,13 @@ arrête
 - a. toutes les mesures nécessaires (niveau sonore, horaires, etc.) pour garantir la protection de l'environnement (conditions posées par le service cantonal compétent en matière de protection de l'environnement) ;
 - b. toutes les mesures nécessaires pour garantir l'ordre et la tranquillité publics (conditions posées par la municipalité).
 
-###### Art. 54a Contrôle du niveau sonore[^56]
+###### Art. 54a Contrôle du niveau sonore[^53]
 
 <sup>1</sup> Les contrôles du niveau sonore des installations d'amplification du son sont effectués par la municipalité.
 
 <sup>2</sup> Les rapports de contrôle sont établis sur une formule officielle. Une copie est adressée au département.
 
-###### Art. 55 Retrait de l'autorisation[^57]
+###### Art. 55 Retrait de l'autorisation[^54]
 
 <sup>1</sup> L'autorisation de diffuser de la musique, de présenter des retransmissions sportives ou culturelles sur écran ou d'effectuer une animation musicale peut être retirée pour les motifs de protection de l'environnement, d'ordre et de tranquillité publics.
 
@@ -444,25 +446,25 @@ arrête
 
 <sup>3</sup> La municipalité en informe le département qui, le cas échéant, peut retirer la licence d'établissement.
 
-## Section V Maintien de l'ordre[^58]
+## Section V Maintien de l'ordre[^55]
 
-###### Art. 55a Fouille[^59]
+###### Art. 55a Fouille[^56]
 
 <sup>1</sup> La fouille, prévue à l'article 53a, alinéa 2 de la loi[^1] , est exercée par une personne du même sexe que la personne fouillée. Des dérogations pourront être accordées par l'autorité communale compétente, lorsque le principe de proportionnalité le commande.
 
 # Titre XI Procédure
 
-## Section I Création, transformation, changement de catégorie de licence d'un établissement (art. 44 de la loi)[^60]
+## Section I Création, transformation, changement de catégorie de licence d'un établissement (art. 44 de la loi)[^57]
 
-###### Art. 56 Création, transformation, changement de destination des locaux d'un établissement[^61]
+###### Art. 56 Création, transformation, changement de destination des locaux d'un établissement[^58]
 
-<sup>1</sup> La demande d'autorisation de création d'un établissement, de transformation des locaux, de création et d'agrandissement d'une terrasse, ainsi que de tout changement de catégorie de licence entraînant un changement de destination des locaux au sens des articles 103 de la loi sur l'aménagement du territoire et les constructions (ci-après : LATC)[^62] et 68 du règlement d'application de la loi sur l'aménagement du territoire et les constructions (ci-après : RLATC)[^63] doit être présentée préalablement à la demande de licence.
+<sup>1</sup> La demande d'autorisation de création d'un établissement, de transformation des locaux, de création et d'agrandissement d'une terrasse, ainsi que de tout changement de catégorie de licence entraînant un changement de destination des locaux au sens des articles 103 de la loi sur l'aménagement du territoire et les constructions (ci-après : LATC)[^59] et 68 du règlement d'application de la loi sur l'aménagement du territoire et les constructions (ci-après : RLATC)[^60] doit être présentée préalablement à la demande de licence.
 
 <sup>2</sup> La demande d'autorisation prévue à l'alinéa premier doit être accompagnée d'un dossier comprenant les plans et pièces requis pour la demande du permis de construire par le RLATC.
 
-###### Art. 57 Changement de catégorie de licence n'entraînant pas de changement de destination des locaux[^64]
+###### Art. 57 Changement de catégorie de licence n'entraînant pas de changement de destination des locaux[^61]
 
-<sup>1</sup> Lorsque la demande relative à un changement de catégorie de licence n'entraîne pas de changement de destination des locaux au sens des articles 103 LATC[^62] et 68 RLATC[^63] , elle doit être présentée au moyen du formulaire officiel de demande de licence établi par le département.
+<sup>1</sup> Lorsque la demande relative à un changement de catégorie de licence n'entraîne pas de changement de destination des locaux au sens des articles 103 LATC[^59] et 68 RLATC[^60] , elle doit être présentée au moyen du formulaire officiel de demande de licence établi par le département.
 
 <sup>2</sup> La demande est déposée auprès du département qui statue après avoir pris l'avis de la municipalité.
 
@@ -484,17 +486,17 @@ arrête
 
 ## Section II Demande de licence
 
-###### Art. 60 Forme et dépôt de la demande[^65]
+###### Art. 60 Forme et dépôt de la demande[^62]
 
 <sup>1</sup> La demande de licence, d'autorisation d'exercer, ou d'autorisation d'exploiter doit être effectuée en complétant le formulaire officiel, disponible en téléchargement ou dans sa version papier, qui devra être envoyée au département ou à la municipalité, si cette dernière est compétente au sens de l'article 6 de la loi[^1] .
 
 <sup>2</sup> Toute remise ou fin d'exploitation doit être annoncée 30 jours à l'avance au département et en copie à la municipalité.
 
-###### Art. 61 Préavis[^66]
+###### Art. 61 Préavis[^63]
 
 <sup>1</sup> Avant de statuer définitivement sur toute demande de licence, d'autorisation d'exercer ou d'autorisation d'exploiter, le département sollicite le préavis de la municipalité concernée.
 
-###### Art. 62 Pièces à produire[^67]
+###### Art. 62 Pièces à produire[^64]
 
 <sup>1</sup> Le département peut refuser de traiter les demandes de licence, d'autorisation d'exercer ou d'autorisation d'exploiter qui ne comportent pas toutes les pièces à produire.
 
@@ -541,19 +543,56 @@ arrête
 
 # Titre XII Mesures administratives
 
-###### Art. 67 Contributions aux assurances sociales (art. 60a, al. 1, litt. d de la loi)[^68]
+###### Art. 67 Contributions aux assurances sociales (art. 60a, al. 1, litt. d de la loi)[^65]
 
 <sup>1</sup> L'exploitant est tenu de fournir à la demande du département une attestation prouvant qu'il s'est acquitté de sa participation aux assurances sociales en faveur de ses employé(e)s.
 
 <sup>2</sup> En cas de non respect du délai imparti, le département retire la licence d'établissement, le cas échéant après convocation de l'intéressé ou notification d'un avertissement demeuré sans effet.
 
-###### Art. 67a Interdiction (art. 61 de la loi)[^69]
+###### Art. 67a Interdiction (art. 61 de la loi)[^66]
 
 <sup>1</sup> La durée de l'interdiction temporaire de vendre et de servir des boissons alcooliques au sens de l'article 61 de la loi[^1] est au minimum de 7 jours consécutifs.
 
-###### Art. 67b Formation complémentaire (art. 62a de la loi)[^70]
+###### Art. 67b Formation complémentaire (art. 62a de la loi)[^67]
 
 <sup>1</sup> L'obligation de suivre une formation complémentaire au sens de l'article 62a de la loi[^1] peut être assortie, de cas en cas, de l'obligation de se présenter et de réussir l'examen.
+
+# Titre XIIbis Protection des données[^68]
+
+###### Art. 67c Protection des données[^69]
+
+<sup>1</sup> Les autorités cantonales et communales compétentes pour traiter les données personnelles, y compris sensibles, s'assurent de l'utilité de la démarche dans le cadre de l'accomplissement de leurs tâches
+
+###### Art. 67d Catégories des données personnelles[^70]
+
+<sup>1</sup> Outre les données, y compris sensibles, prévues à l'article 58b, alinéa 3 LADB, les catégories de données personnelles traitées sont :
+
+- a. Les noms, prénoms, date de naissance, lieu de naissance, état civil, nationalités ;
+- b. le numéro AVS à 13 chiffres (NAVS 13) ;
+- c. les filiations ascendante et descendante ;
+- d. les adresses postales et coordonnées de contact (courriel, téléphone) ;
+- e. les professions, employeurs, formations ou l'acquisition d'une formation ;
+- f. les autres données nécessaires pour la délivrance et la surveillance des autorisations prévues dans la présente loi.
+
+###### Art. 67e Système d'information[^71]
+
+<sup>1</sup> Les données, y compris sensibles, sont traitées via un système d'information du département.
+
+<sup>2</sup> Seules les personnes autorisées des autorités cantonales et communales compétentes y ont accès
+
+<sup>3</sup> Pour le surplus, les exigences de la Direction générale du numérique et des systèmes d'information (DGNSI) en matière de sécurité informatique et de droits d'accès aux systèmes d'information de l'Etat de Vaud sont applicables.
+
+###### Art. 67f Information[^72]
+
+<sup>1</sup> La consultation d'informations relatives aux données portant sur la situation pénale du requérant doit être portée à la connaissance de ce dernier par l'autorité consultante.
+
+###### Art. 67g Conservation, archivage et destruction des données[^73]
+
+<sup>1</sup> Les données sont conservées 10 ans après la clôture du dossier.
+
+<sup>2</sup> A l'échéance de ce délai de 10 ans, les données à archiver sont versées aux archives cantonales selon les règles définies dans le calendrier de conservation.
+
+<sup>3</sup> Les données qui ne sont pas versées aux archives cantonales à l'échéance de leur délai de conservation sont détruites.
 
 # Titre XIII Disposition finale
 
@@ -609,32 +648,38 @@ arrête
 [^42]: Historique: Modif. 1 du 01.07.2015 (Modification Art. 42; entrée en vigueur au 01.07.2015)
 [^43]: Historique: Modif. 1 du 01.07.2015 (Modification ; entrée en vigueur au 01.07.2015)
 [^44]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1,2; entrée en vigueur au 01.07.2015; Introduction Al. 3; entrée en vigueur au 01.07.2015) / Modif. 4 du 20.12.2017 (Abrogation Al. 3; entrée en vigueur au 01.01.2018)
-[^45]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015) / Modif. 5 du 30.03.2022 (Modification Al. 1; entrée en vigueur au 01.05.2022; Introduction Al. 2; entrée en vigueur au 01.05.2022; Introduction Art. 67c; entrée en vigueur au 01.05.2022; Introduction Art. 67d; entrée en vigueur au 01.05.2022; Introduction Art. 67e; entrée en vigueur au 01.05.2022; Introduction Art. 67f; entrée en vigueur au 01.05.2022; Introduction Art. 67g; entrée en vigueur au 01.05.2022)
-[^46]: Ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02)
-[^47]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1,3 a; entrée en vigueur au 01.07.2015; Introduction Al. 2bis; entrée en vigueur au 01.07.2015) / Modif. 4 du 20.12.2017 (Abrogation Al. 3; entrée en vigueur au 01.01.2018)
-[^48]: Historique: Modif. 5 du 30.03.2022 (Introduction Art. 44, Al. 2; entrée en vigueur au 01.05.2022; Modification tArt; entrée en vigueur au 01.05.2022; Modification Al. 1; entrée en vigueur au 01.05.2022; Introduction Art. 67c; entrée en vigueur au 01.05.2022; Introduction Art. 67d; entrée en vigueur au 01.05.2022; Introduction Art. 67e; entrée en vigueur au 01.05.2022; Introduction Art. 67f; entrée en vigueur au 01.05.2022; Introduction Art. 67g; entrée en vigueur au 01.05.2022)
-[^49]: Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
-[^50]: Historique: Modif. 5 du 30.03.2022 (Introduction Art. 44, Al. 2; entrée en vigueur au 01.05.2022; Modification Al. 1; entrée en vigueur au 01.05.2022; Introduction Art. 67c; entrée en vigueur au 01.05.2022; Introduction Art. 67d; entrée en vigueur au 01.05.2022; Introduction Art. 67e; entrée en vigueur au 01.05.2022; Introduction Art. 67f; entrée en vigueur au 01.05.2022; Introduction Art. 67g; entrée en vigueur au 01.05.2022)
-[^51]: Historique: Modif. 1 du 01.07.2015 (Introduction Art. 48a; entrée en vigueur au 01.07.2015)
-[^52]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015) / Modif. 5 du 30.03.2022 (Introduction Art. 44, Al. 2; entrée en vigueur au 01.05.2022; Modification tArt; entrée en vigueur au 01.05.2022; Modification Al. 1; entrée en vigueur au 01.05.2022; Introduction Art. 67c; entrée en vigueur au 01.05.2022; Introduction Art. 67d; entrée en vigueur au 01.05.2022; Introduction Art. 67e; entrée en vigueur au 01.05.2022; Introduction Art. 67f; entrée en vigueur au 01.05.2022; Introduction Art. 67g; entrée en vigueur au 01.05.2022)
-[^53]: Ordonnance du 24.01.1996 sur la protection contre les nuisances sonores et les rayons laser, lors de manifestations (RS 814.49)
-[^54]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1,2; entrée en vigueur au 01.07.2015)
-[^55]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
-[^56]: Historique: Modif. 1 du 01.07.2015 (Introduction Art. 54a; entrée en vigueur au 01.07.2015)
-[^57]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 3; entrée en vigueur au 01.07.2015)
-[^58]: Historique: Modif. 1 du 01.07.2015 (Introduction ; entrée en vigueur au 01.07.2015)
-[^59]: Historique: Modif. 1 du 01.07.2015 (Introduction Art. 55a; entrée en vigueur au 01.07.2015)
-[^60]: Historique: Modif. 1 du 01.07.2015 (Modification ; entrée en vigueur au 01.07.2015)
+[^45]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015) / Modif. 5 du 30.03.2022 (Modification Al. 1; entrée en vigueur au 01.05.2022; Introduction Al. 2; entrée en vigueur au 01.05.2022)
+[^46]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1,3 a; entrée en vigueur au 01.07.2015; Introduction Al. 2bis; entrée en vigueur au 01.07.2015) / Modif. 4 du 20.12.2017 (Abrogation Al. 3; entrée en vigueur au 01.01.2018)
+[^47]: Historique: Modif. 5 du 30.03.2022 (Modification tArt; entrée en vigueur au 01.05.2022; Modification Al. 1; entrée en vigueur au 01.05.2022)
+[^48]: Historique: Modif. 5 du 30.03.2022 (Modification Al. 1; entrée en vigueur au 01.05.2022)
+[^49]: Historique: Modif. 1 du 01.07.2015 (Introduction Art. 48a; entrée en vigueur au 01.07.2015)
+[^50]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015) / Modif. 5 du 30.03.2022 (Modification tArt; entrée en vigueur au 01.05.2022; Modification Al. 1; entrée en vigueur au 01.05.2022)
+[^51]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1,2; entrée en vigueur au 01.07.2015)
+[^52]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^53]: Historique: Modif. 1 du 01.07.2015 (Introduction Art. 54a; entrée en vigueur au 01.07.2015)
+[^54]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 3; entrée en vigueur au 01.07.2015)
+[^55]: Historique: Modif. 1 du 01.07.2015 (Introduction ; entrée en vigueur au 01.07.2015)
+[^56]: Historique: Modif. 1 du 01.07.2015 (Introduction Art. 55a; entrée en vigueur au 01.07.2015)
+[^57]: Historique: Modif. 1 du 01.07.2015 (Modification ; entrée en vigueur au 01.07.2015)
+[^58]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^59]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[^60]: Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
 [^61]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
-[^62]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[^63]: Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
-[^64]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
-[^65]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
-[^66]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
-[^67]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1, 2 a,b,e,g,h,j,k,,3; entrée en vigueur au 01.07.2015; Abrogation Al. 2 c,d,f,i; entrée en vigueur au 01.07.2015)
-[^68]: Historique: Modif. 1 du 01.07.2015 (Modification Al. t; entrée en vigueur au 01.07.2015)
-[^69]: Historique: Modif. 1 du 01.07.2015 (Introduction Art. 67a; entrée en vigueur au 01.07.2015)
-[^70]: Historique: Modif. 1 du 01.07.2015 (Introduction Art. 67b; entrée en vigueur au 01.07.2015)
-[^71]: Règlement du 19.09.1986 d'application de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
-[^72]: Le service de la consommation et des affaires vétérinaires
-[^73]: Ordonnance du 07.12.1998 sur la terminologie agricole et la reconnaissance des formes d'exploitation, RS 910.91
+[^62]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^63]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1; entrée en vigueur au 01.07.2015)
+[^64]: Historique: Modif. 1 du 01.07.2015 (Modification Al. 1, 2 a,b,e,g,h,j,k,,3; entrée en vigueur au 01.07.2015; Abrogation Al. 2 c,d,f,i; entrée en vigueur au 01.07.2015)
+[^65]: Historique: Modif. 1 du 01.07.2015 (Modification Al. t; entrée en vigueur au 01.07.2015)
+[^66]: Historique: Modif. 1 du 01.07.2015 (Introduction Art. 67a; entrée en vigueur au 01.07.2015)
+[^67]: Historique: Modif. 1 du 01.07.2015 (Introduction Art. 67b; entrée en vigueur au 01.07.2015)
+[^68]: Historique: Modif. 5 du 30.03.2022 (Introduction ; entrée en vigueur au 01.05.2022)
+[^69]: Historique: Modif. 5 du 30.03.2022 (Introduction Art. 67c; entrée en vigueur au 01.05.2022)
+[^70]: Historique: Modif. 5 du 30.03.2022 (Introduction Art. 67d; entrée en vigueur au 01.05.2022)
+[^71]: Historique: Modif. 5 du 30.03.2022 (Introduction Art. 67e; entrée en vigueur au 01.05.2022)
+[^72]: Historique: Modif. 5 du 30.03.2022 (Introduction Art. 67f; entrée en vigueur au 01.05.2022)
+[^73]: Historique: Modif. 5 du 30.03.2022 (Introduction tArt; entrée en vigueur au 01.05.2022; Introduction Al. 1-3; entrée en vigueur au 01.05.2022; Introduction Art. 67g; entrée en vigueur au 01.05.2022)
+[^74]: Règlement du 19.09.1986 d'application de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
+[^75]: Le service de la consommation et des affaires vétérinaires
+[^76]: Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
+[^77]: Ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02)
+[^78]: Ordonnance du 07.12.1998 sur la terminologie agricole et la reconnaissance des formes d'exploitation, RS 910.91
+[^79]: Ordonnance du 24.01.1996 sur la protection contre les nuisances sonores et les rayons laser, lors de manifestations (RS 814.49)
