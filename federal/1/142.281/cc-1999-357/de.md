@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Verordnung vom 11. August 1999 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen (VVWAL)"
 short: "VVWAL"
 lang: "de"
-version: "2022-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20220301/de/xml/fedlex-data-admin-ch-eli-cc-1999-357-20220301-de-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20220501/de/xml/fedlex-data-admin-ch-eli-cc-1999-357-20220501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Vollzug der Weg- und Ausweisung sowie <br>der Landesverw
 
 (VVWAL)**<sup>[^2]</sup>**
 
-vom 11. August 1999 (Stand am 1. März 2022)
+vom 11. August 1999 (Stand am 1. Mai 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -204,7 +204,7 @@ Die Kantone erstatten dem SEM die Vollzugs- und Ausreisekosten zurück, die bei 
 
 <sup>3</sup> Das SEM verfolgt gesamtschweizerisch die Entwicklung der Betriebskosten. Die Kantone übermitteln dem SEM die dazu notwendigen Grundlagen zur Zusammensetzung der Betriebskosten.
 
-<sup>4</sup> ...[^41]
+<sup>4</sup> …[^41]
 
 # 1a. Abschnitt:[^42] Datenerhebung im Bereich der Zwangsmassnahmen
 
@@ -388,13 +388,38 @@ Das BJ kann den Betrag der Rückforderung ermässigen oder auf eine Rückforderu
 
 <sup>2</sup> Im Übrigen richtet sich das Verfahren sinngemäss nach den Artikeln 25–33 LSMV[^79].
 
-# 1d. Abschnitt:[^80] Aufbewahrung und Löschung medizinischer Daten zur Beurteilung der Transportfähigkeit (Art. 71b Abs. 2 AIG)
+# 1d. Abschnitt:[^80] Beurteilung der Transportfähigkeit (Art. 71b Abs. 2 AIG)
 
-###### Art. 15p
+###### Art. 15p Zuständigkeit
 
-<sup>1</sup> Die medizinischen Daten können von den Anfrageberechtigten gemäss Artikel 71*b* Absatz 1 AIG bis zum Vollzug der Weg- oder Ausweisung oder der Landesverweisung bearbeitet werden.
+Die Ärztin oder der Arzt, die oder der im Auftrag des SEM die medizinische Überwachung beim Vollzug der Weg- oder Ausweisung im Zeitpunkt der Ausreise wahrnimmt, ist für den Entscheid zuständig, ob eine betroffene Person im Rahmen des Vollzugs einer Weg- oder Ausweisung aus medizinischer Sicht transportfähig ist.
 
-<sup>2</sup> Die medizinischen Daten sind spätestens zwölf Monate nachdem die Person die Schweiz verlassen hat oder nachdem ihr Untertauchen festgestellt wurde zu löschen.
+###### Art. 15q Weitergabe medizinischer Daten zur Beurteilung der Transportfähigkeit
+
+<sup>1</sup>
+
+Die behandelnde Ärztin oder der behandelnde Arzt darf auschliesslich medizinische Daten weitergeben, die:
+
+- a. ihr oder ihm zum Zeitpunkt der Anfrage zur Verfügung stehen; und
+- b. für die Beurteilung der Transportfähigkeit einer betroffenen Person für den Vollzug einer Weg- oder Ausweisung notwendig sind.
+
+<sup>2</sup> Die Stellen nach Artikel 71*b* Absatz 1 Buchstaben a–c AIG fordern die notwendigen medizinischen Daten bei der behandelnden Ärztin oder dem behandelnden Arzt schriftlich an und teilen ihr oder ihm mit, welche Ärztin oder welcher Arzt gemäss Artikel 15*p*für den Entscheid betreffend die Transportfähigkeit zuständig ist.
+
+<sup>3</sup> Die behandelnde Ärztin oder der behandelnde Arzt informiert die betroffene Person über seine oder ihre gesetzliche Pflicht zur Datenweitergabe.
+
+<sup>4</sup> Die behandelnde Ärztin oder der behandelnde Arzt leitet die notwendigen medizinischen Daten unverzüglich an die Ärztin oder den Arzt nach Artikel 15*p* weiter und informiert gleichzeitig die Stellen nach Artikel 71*b* Absatz 1 Buchstaben a und b AIG über die Weitergabe der Daten.
+
+###### Art. 15r Mitteilung über den Entscheid betreffend die Transportfähigkeit und über Informationen für die Ausreiseorganisation
+
+Die Ärztin oder der Arzt nach Artikel 15*p* teilt den Stellen nach Artikel 71*b* Absatz 1 Buchstaben a und b AIG den Entscheid über die Transportfähigkeit und die Informationen, die für die Ausreiseorganisation notwendig sind, unverzüglich mit.
+
+###### Art. 15s Bearbeitung und Löschung medizinischer Daten und von Informationen für die Ausreiseorganisation
+
+<sup>1</sup> Die medizinischen Daten können von der Ärztin oder dem Arzt nach Artikel 15*p* bis zum Vollzug der Weg- oder Ausweisung bearbeitet werden.
+
+<sup>2</sup> Die Informationen für die Ausreiseorganisation nach Artikel 15*r* können von den Stellen nach Artikel 71*b* Absatz 1 Buchstaben a und b AIG bis zum Vollzug der Weg- oder Ausweisung bearbeitet werden.
+
+<sup>3</sup> Die medizinischen Daten und die Informationen für die Ausreiseorganisation sind spätestens zwölf Monate nachdem die Person die Schweiz verlassen hat oder nachdem ihr Untertauchen festgestellt wurde zu löschen.
 
 # 2. Abschnitt: Vorläufige Aufnahme
 
@@ -430,7 +455,7 @@ Im Hinblick auf die Feststellung, dass die Rückkehr in einen Heimat- oder Herku
 
 <sup>2</sup> Die kantonalen Behörden stellen der ausländischen Person entsprechend der vom SEM getroffenen Verfügung einen auf höchstens ein Jahr befristeten und verlängerbaren Ausländerausweis F aus. Dieser gilt gegenüber allen eidgenössischen und kantonalen Behörden als Ausweispapier. Er hält nur die Rechtsstellung fest undberechtigt nicht zum Grenzübertritt.
 
-<sup>3</sup> ...[^87]
+<sup>3</sup> …[^87]
 
 <sup>4</sup> Aus der Gültigkeitsdauer des Ausweises F kann kein Anwesenheitsrecht abgeleitet werden.
 
@@ -464,7 +489,7 @@ Als definitive Ausreise nach Artikel 84 Absatz 4 AIG gilt eine Ausreise insbeson
 
 - a. in einem anderen Staat ein Asylgesuch einreicht;
 - b. in einem anderen Staat eine Aufenthaltsregelung erhält;
-- c.[^97] ...
+- c.[^97] …
 - d.[^98] ohne ein Rückreisevisum nach Artikel 7 der Verordnung vom 14. November 2012[^99] über die Ausstellung von Reisedokumenten für ausländische Personen (RDV) oder ohne einen Pass für eine ausländische Person nach Artikel 4 Absatz 4 RDV in ihren Heimat- oder Herkunftsstaat zurückgekehrt ist;
 - e.[^100] über die Gültigkeitsdauer eines Rückreisevisums nach Artikel 7 RDV oder eines Passes für eine ausländische Person nach Artikel 4 Absatz 4 RDV im Ausland verbleibt;
 - f. sich abmeldet und ausreist.
@@ -1223,7 +1248,7 @@ Die Schengen-Assoziierungsabkommen umfassen:
 [^77]: SR 341.1
 [^78]: SR 341
 [^79]: SR 341.1
-[^80]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6167).
+[^80]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017 (AS 2017 6167). Fassung gemäss Ziff. I der V vom 18. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 202).
 [^81]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
 [^82]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
 [^83]: Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6167).
@@ -1249,10 +1274,10 @@ Die Schengen-Assoziierungsabkommen umfassen:
 [^103]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2849).
 [^104]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2849).
 [^105]: SR 142.312
-[^106]: [AS 1987 1669, 1990 1579, 1991 1165, 1995 5041]
+[^106]: [AS 1987 1669; 1990 1579; 1991 1165; 1995 5041]
 [^107]: Eingefügt durch Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
 [^108]: AS 2004 1649
-[^109]: [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362 Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Ziff. IV 2, 2002 685 Ziff. I 1 701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2, 2004 1633 Ziff. I 1 4655 Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931 Art. 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das Ausländer- und Integrationsgesetz vom 16. Dez. 2005 (SR 142.20).
+[^109]: [BS 1 121; AS 1949 221; 1987 1665; 1988 332; 1990 1587 Art. 3 Abs. 2; 1991 362 Ziff. II 11, 1034 Ziff. III; 1995 146; 1999 1111, 2262 Anhang Ziff. 1; 2000 1891 Ziff. IV 2; 2002 685 Ziff. I 1, 701 Ziff. I 1, 3988 Anhang Ziff. 3; 2003 4557 Anhang Ziff. II 2; 2004 1633 Ziff. I 1, 4655 Ziff. I 1; 2005 5685 Anhang Ziff. 2; 2006 979 Art. 2 Ziff. 1, 1931 Art. 18 Ziff. 1, 2197 Anhang Ziff. 3, 3459 Anhang Ziff. 1, 4745 Anhang Ziff. 1; 2007 359 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das Ausländer- und Integrationsgesetz vom 16. Dez. 2005 (SR 142.20).
 [^110]: AS 2006 927
 [^111]: AS 2004 1649
 [^112]: SR 142.312
