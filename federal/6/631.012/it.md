@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20220401-it-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20220501/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20220501-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFF<br>sulle agevolazioni doganali per le merci in base allo scopo
 
 (Ordinanza sulle agevolazioni doganali, OADo)
 
-del 4 aprile 2007 (Stato 1° aprile 2022)
+del 4 aprile 2007 (Stato 1° maggio 2022)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -376,9 +376,9 @@ Allegato 1
 | 1005. 90 29 | Granoturco | per la fabbricazione di pop-corn per l’alimentazione umana | —.50 |
 | 1007. 90 29 | Sorgo a grani | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 10 29 | Grano saraceno | per la fabbricazione di derrate alimentari, senza residui per il foraggiamento | —.60 |
-| 1008. 10 29 | Grano saraceno | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 2.–– |
+| 1008. 10 29 | Grano saraceno | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 29 29 | Miglio | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
-| 1008. 30 20 | Scagliola | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 2.–– |
+| 1008. 30 20 | Scagliola | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 40 29 | Fonio (*Digitaria spp.*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 60 39 | Triticale | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
@@ -408,7 +408,7 @@ Allegato 1
 | 1104. 23 90 | Cereali di granoturco spezzati | per usi tecnici | 1.— |
 | 1104. 29 13 | Altri cereali lavorati di spelta, mondati o perlati | per usi tecnici | 40.— |
 | 1104. 29 18 | Altri cereali lavorati di frumento (grano), di segala, di frumento segalato o di triticale, mondati o perlati | per usi tecnici | 40.— |
-| 1104. 29 22 | Altri cereali lavorati di miglio | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | ––.85 |
+| 1104. 29 22 | Altri cereali lavorati, di miglio | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | ––.50 |
 | 1104. 29 22 | Altri cereali lavorati di miglio | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 29 32 | Altri cereali lavorati, di orzo | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 2.40 |
 | 1104. 29 32 | Altri cereali lavorati di orzo | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
