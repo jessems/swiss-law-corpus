@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.8"
 title: "Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.8/versions/2117/show_as_json"
+version: "2022-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.8/versions/3024/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18875"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>fixant le tarif des frais et dépens devant les autorités judiciaires ou
 
 (LTar)
 
-du 11.02.2009 (état 01.01.2018)
+du 11.02.2009 (état 01.05.2022)
 
 Le Grand Conseil du canton du Valais
 
@@ -158,8 +158,8 @@ ordonne:
 
 <sup>1</sup> Il est perçu un émolument:
 
-- a) de 50 francs pour la citation en conciliation;
-- b) de 60 à 120 francs pour la tenue de la séance de conciliation.
+- a) \* de 50 à 100 francs pour la citation en conciliation, selon le nombre de défendeurs;
+- b) \* de 120 à 250 francs pour la tenue de la séance de conciliation.
 
 <sup>2</sup> Pour les litiges patrimoniaux dont la valeur litigieuse ne dépasse pas 2'000 francs et pour les propositions de jugement, il est perçu un émolument de 60 à 500 francs.
 
@@ -236,7 +236,7 @@ ordonne:
 
 - a) \* commune, districts, organes de l'administration cantonale, corporations et établissements de droit public de 90 à 1'000 francs;
 - b) \* département de 90 à 1'650 francs;
-- c) \* Conseil d'Etat et autorité cantonale de surveillance des avocats de 90 à 1'800 francs.
+- c) \* Conseil d’Etat, autorité cantonale de surveillance des avocats et commission d’estimation en matière d’expropriation de 90 à 1'800 francs.
 
 <sup>2</sup> Dans les affaires pécuniaires, l'émolument peut atteindre le triple de ces montants.
 
@@ -530,6 +530,9 @@ RCV BO/Abl. 13/2009, RO/AGS 2010 f 390 | d 399
 | 10.11.2016 | 01.01.2018 | Art. 23 al. 1, c) | modifié | BO/Abl. 49/2016, 34/2017 |
 | 10.11.2016 | 01.01.2018 | Art. 25 al. 1 | modifié | BO/Abl. 49/2016, 34/2017 |
 | 10.11.2016 | 01.01.2018 | Art. 26 al. 1 | modifié | BO/Abl. 49/2016, 34/2017 |
+| 18.11.2021 | 01.05.2022 | Art. 15 al. 1, a) | modifié | RO/AGS 2022-029, 2022-030 |
+| 18.11.2021 | 01.05.2022 | Art. 15 al. 1, b) | modifié | RO/AGS 2022-029, 2022-030 |
+| 18.11.2021 | 01.05.2022 | Art. 23 al. 1, c) | modifié | RO/AGS 2022-029, 2022-030 |
 
 # Tableau des modifications par disposition
 
@@ -538,6 +541,8 @@ RCV BO/Abl. 13/2009, RO/AGS 2010 f 390 | d 399
 | Acte législatif | 11.02.2009 | 01.01.2011 | première version | BO/Abl. 13/2009, RO/AGS 2010 f 390 \| d 399 |
 | Art. 13 al. 3 | 16.12.2014 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 13 al. 3 | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
+| Art. 15 al. 1, a) | 18.11.2021 | 01.05.2022 | modifié | RO/AGS 2022-029, 2022-030 |
+| Art. 15 al. 1, b) | 18.11.2021 | 01.05.2022 | modifié | RO/AGS 2022-029, 2022-030 |
 | Art. 16 al. 1, Tableau, "jusqu'à 2'000 francs" / "L'émolument est fixé dans les limites" | 16.12.2014 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 16 al. 1, Tableau, "jusqu'à 2'000 francs" / "L'émolument est fixé dans les limites" | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
 | Art. 16 al. 1, Tableau, "de 2'001 à 8'000 francs" / "L'émolument est fixé dans les limites" | 16.12.2014 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
@@ -584,6 +589,7 @@ RCV BO/Abl. 13/2009, RO/AGS 2010 f 390 | d 399
 | Art. 23 al. 1, b) | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
 | Art. 23 al. 1, c) | 12.03.2014 | 01.01.2015 | modifié | BO/Abl. 15/2014 |
 | Art. 23 al. 1, c) | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
+| Art. 23 al. 1, c) | 18.11.2021 | 01.05.2022 | modifié | RO/AGS 2022-029, 2022-030 |
 | Art. 25 al. 1 | 16.12.2014 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 25 al. 1 | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
 | Art. 26 al. 1 | 16.12.2014 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
