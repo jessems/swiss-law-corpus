@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Bundesgesetz vom 13. Dezember 1996 über das Kriegsmaterial (Kriegsmaterialgesetz, KMG)"
 short: "KMG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20220101-de-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20220501/de/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20220501-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,13 +16,13 @@ Bundesgesetz <br>über das Kriegsmaterial
 
 (Kriegsmaterialgesetz, KMG)
 
-vom 13. Dezember 1996 (Stand am 1. Januar 2022)
+vom 13. Dezember 1996 (Stand am 1. Mai 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 41 Absätze 2 und 3 sowie 64<sup>bis</sup> der Bundesverfassung[^1] <br>und auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten[^2],[^3]
+gestützt auf die Artikel 54 Absatz 1, 107 Absatz 2 und 123 der Bundesverfassung[^1],[^2]<br>und auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten[^3],[^4]
 
-nach Einsicht in die Botschaft des Bundesrates vom 15. Februar 1995[^4],
+nach Einsicht in die Botschaft des Bundesrates vom 15. Februar 1995[^5],
 
 beschliesst:
 
@@ -42,13 +42,13 @@ Einer Bewilligung des Bundes bedürfen:
 - d. die Einfuhr, Ausfuhr und Durchfuhr von Kriegsmaterial;
 - e. die Übertragung von Immaterialgütern, einschliesslich Know-how, und die Einräumung von Rechten daran, sofern sie sich auf Kriegsmaterial beziehen und an natürliche oder juristische Personen mit Wohnsitz oder Sitz im Ausland erfolgen.
 
-###### Art. 3[^5] Verhältnis zu anderen Gesetzen
+###### Art. 3[^6] Verhältnis zu anderen Gesetzen
 
 Vorbehalten bleiben die Zollgesetzgebung, die Vorschriften über den Zahlungsverkehr und weitere Erlasse über den Aussenhandel.
 
 ###### Art. 4 Anwendung auf die Rüstungsbetriebe des Bundes
 
-Auf die Rüstungsbetriebe des Bundes finden die Bestimmungen über die Grundbewilligung (Art. 9–11) keine Anwendung.[^6] Die Bestimmungen über die Vermittlung (Art. 15 und 16), die Ein- und Ausfuhr (Art. 17–19) und die Übertragung von Immaterialgütern oder die Einräumung von Rechten daran (Art. 20 und 21) gelten für die Rüstungsbetriebe nicht, soweit ihre Geschäfte im Zusammenhang mit der Beschaffung von Kriegsmaterial für die schweizerische Armee stehen.
+Auf die Rüstungsbetriebe des Bundes finden die Bestimmungen über die Grundbewilligung (Art. 9–11) keine Anwendung.[^7] Die Bestimmungen über die Vermittlung (Art. 15 und 16), die Ein- und Ausfuhr (Art. 17–19) und die Übertragung von Immaterialgütern oder die Einräumung von Rechten daran (Art. 20 und 21) gelten für die Rüstungsbetriebe nicht, soweit ihre Geschäfte im Zusammenhang mit der Beschaffung von Kriegsmaterial für die schweizerische Armee stehen.
 
 ###### Art. 5 Begriff des Kriegsmaterials
 
@@ -76,7 +76,7 @@ Als Vermittlung gilt:
 - a. die Schaffung der wesentlichen Voraussetzungen für den Abschluss von Verträgen betreffend die Herstellung, das Anbieten, Erwerben oder Weitergeben von Kriegsmaterial, die Übertragung von Immaterialgütern, einschliesslich Know-how, oder die Einräumung von Rechten daran, soweit sich diese auf Kriegsmaterial beziehen;
 - b. der Abschluss solcher Verträge, wenn die Leistung durch Dritte erbracht werden soll.
 
-# 2. Kapitel: Verbotenes Kriegsmaterial[^7]
+# 2. Kapitel: Verbotenes Kriegsmaterial[^8]
 
 ###### Art. 7 Kernwaffen, biologische und chemische Waffen
 
@@ -102,7 +102,7 @@ Das Verbot gilt, unabhängig vom Recht des Tatorts, auch für Handlungen, die im
 - a. sie völkerrechtliche Vereinbarungen verletzen, an welche die Schweiz gebunden ist; und
 - b. der Täter Schweizer ist oder Wohnsitz in der Schweiz hat.
 
-###### Art. 8 Antipersonenminen[^8]
+###### Art. 8 Antipersonenminen[^9]
 
 <sup>1</sup>
 
@@ -110,15 +110,15 @@ Es ist verboten:
 
 - a. Antipersonenminen zu entwickeln, herzustellen, zu vermitteln, zu erwerben, jemandem zu überlassen, ein-, aus-, durchzuführen, zu lagern oder anderweitig über sie zu verfügen;
 - b. jemanden zu einer Handlung nach Buchstabe a zu verleiten;
-- c. eine Handlung nach Buchstabe a zu fördern.[^9]
+- c. eine Handlung nach Buchstabe a zu fördern.[^10]
 
-<sup>2</sup> Für die Entwicklung von Verfahren zur Suche, Räumung oder Vernichtung von Antipersonenminen und für die Ausbildung in diesen Verfahren kann eine beschränkte Anzahl von Antipersonenminen zurückbehalten oder weitergegeben werden. Die für diese Zwecke unbedingt erforderliche Mindestzahl darf jedoch nicht überschritten werden.[^10]
+<sup>2</sup> Für die Entwicklung von Verfahren zur Suche, Räumung oder Vernichtung von Antipersonenminen und für die Ausbildung in diesen Verfahren kann eine beschränkte Anzahl von Antipersonenminen zurückbehalten oder weitergegeben werden. Die für diese Zwecke unbedingt erforderliche Mindestzahl darf jedoch nicht überschritten werden.[^11]
 
-<sup>3</sup> Als Antipersonenminen gelten Sprengkörper, die unter oder auf dem Boden oder einer anderen Oberfläche oder in deren Nähe angebracht werden und die so konzipiert oder abgeändert worden sind, dass sie bei Anwesenheit oder Näherung einer Person oder durch Kontakt mit ihr explodieren, und die dazu bestimmt sind, eine oder mehrere Personen ausser Gefecht zu setzen, zu verletzen oder zu töten. Minen, die dazu bestimmt sind, durch die Gegenwart, Nähe oder Berührung eines Fahrzeuges, aber nicht einer Person, zur Explosion gebracht zu werden und mit einer Wiederaufnahmesperre[^11] versehen sind, gelten nicht als Antipersonenminen, wenn sie mit dieser Vorrichtung ausgerüstet sind.[^12]
+<sup>3</sup> Als Antipersonenminen gelten Sprengkörper, die unter oder auf dem Boden oder einer anderen Oberfläche oder in deren Nähe angebracht werden und die so konzipiert oder abgeändert worden sind, dass sie bei Anwesenheit oder Näherung einer Person oder durch Kontakt mit ihr explodieren, und die dazu bestimmt sind, eine oder mehrere Personen ausser Gefecht zu setzen, zu verletzen oder zu töten. Minen, die dazu bestimmt sind, durch die Gegenwart, Nähe oder Berührung eines Fahrzeuges, aber nicht einer Person, zur Explosion gebracht zu werden und mit einer Wiederaufnahmesperre[^12] versehen sind, gelten nicht als Antipersonenminen, wenn sie mit dieser Vorrichtung ausgerüstet sind.[^13]
 
-<sup>4</sup> Unter Wiederaufnahmesperre versteht man eine Vorrichtung, die eine Mine schützen soll und ein Teil der Mine ist, der mit ihr verbunden, an ihr befestigt oder unter ihr angebracht ist und der beim Versuch, sich an der Mine zu schaffen zu machen oder sie anderweitig gezielt zu stören, aktiviert wird.[^13]
+<sup>4</sup> Unter Wiederaufnahmesperre versteht man eine Vorrichtung, die eine Mine schützen soll und ein Teil der Mine ist, der mit ihr verbunden, an ihr befestigt oder unter ihr angebracht ist und der beim Versuch, sich an der Mine zu schaffen zu machen oder sie anderweitig gezielt zu stören, aktiviert wird.[^14]
 
-###### Art. 8a[^14] Streumunition
+###### Art. 8a[^15] Streumunition
 
 <sup>1</sup>
 
@@ -132,13 +132,13 @@ Es ist verboten:
 
 <sup>3</sup> Für die Entwicklung von Verfahren zur Suche, Räumung oder Vernichtung von Streumunition, für die Ausbildung in diesen Verfahren und für die Entwicklung von Massnahmen gegen Streumunition kann eine beschränkte Menge davon zurückbehalten, erworben oder weitergegeben werden. Die für diese Zwecke unbedingt erforderliche Mindestmenge darf jedoch nicht überschritten werden.
 
-###### Art. 8b[^15] Verbot der direkten Finanzierung
+###### Art. 8b[^16] Verbot der direkten Finanzierung
 
 <sup>1</sup> Die direkte Finanzierung der Entwicklung, der Herstellung oder des Erwerbs von verbotenem Kriegsmaterial ist verboten.
 
 <sup>2</sup> Als direkte Finanzierung im Sinne dieses Gesetzes gilt die unmittelbare Gewährung von Krediten, Darlehen und Schenkungen oder vergleichbaren finanziellen Vorteilen zur Bezahlung oder Bevorschussung von Kosten und Aufwendungen, die mit der Entwicklung, der Herstellung oder dem Erwerb von verbotenem Kriegsmaterial verbunden sind.
 
-###### Art. 8c[^16] Verbot der indirekten Finanzierung
+###### Art. 8c[^17] Verbot der indirekten Finanzierung
 
 <sup>1</sup> Die indirekte Finanzierung der Entwicklung, der Herstellung oder des Erwerbs von verbotenem Kriegsmaterial ist verboten, wenn damit das Verbot der direkten Finanzierung umgangen werden soll.
 
@@ -166,8 +166,8 @@ Keiner Grundbewilligung bedarf, wer:
 
 - a. als Unterlieferant Firmen in der Schweiz beliefert, die über eine Grundbewilligung verfügen;
 - b. Aufträge des Bundes für Kriegsmaterial der schweizerischen Armee ausführt;
-- c.[^17] Feuerwaffen gemäss Waffengesetzgebung, deren Bestandteile oder Zubehör oder deren Munition oder Munitionsbestandteile herstellt, damit handelt oder diese gewerbsmässig ins Ausland vermittelt und dafür eine Waffenhandelsbewilligung nach der Waffengesetzgebung hat;
-- d. Sprengmittel, pyrotechnische Gegenstände oder Schiesspulver, die von der Sprengstoffgesetzgebung erfasst sind, herstellt oder damit im Inland handelt und dafür eine Bewilligung nach der Sprengstoffgesetzgebung hat.[^18]
+- c.[^18] Feuerwaffen gemäss Waffengesetzgebung, deren Bestandteile oder Zubehör oder deren Munition oder Munitionsbestandteile herstellt, damit handelt oder diese gewerbsmässig ins Ausland vermittelt und dafür eine Waffenhandelsbewilligung nach der Waffengesetzgebung hat;
+- d. Sprengmittel, pyrotechnische Gegenstände oder Schiesspulver, die von der Sprengstoffgesetzgebung erfasst sind, herstellt oder damit im Inland handelt und dafür eine Bewilligung nach der Sprengstoffgesetzgebung hat.[^19]
 
 ###### Art. 10 Voraussetzungen
 
@@ -196,17 +196,17 @@ Die Grundbewilligung wird natürlichen oder juristischen Personen erteilt, wenn:
 
 Für Tätigkeiten, die nach diesem Gesetz einer Bewilligung bedürfen, werden folgende Einzelbewilligungen unterschieden:
 
-- a. ...[^19]
+- a. …[^20]
 - b. Vermittlungsbewilligung;
 - c. Einfuhrbewilligung;
 - d. Ausfuhrbewilligung;
 - e. Durchfuhrbewilligung;
 - f. Bewilligung für den Abschluss von Verträgen betreffend die Übertragung von Immaterialgütern, einschliesslich Know-how, oder die Einräumung von Rechten daran;
-- g.[^20] Handelsbewilligung.
+- g.[^21] Handelsbewilligung.
 
-## 2. Abschnitt: ...
+## 2. Abschnitt: …
 
-###### Art. 13 und 14[^21]
+###### Art. 13 und 14[^22]
 
 ## 3. Abschnitt: Vermittlungsbewilligung
 
@@ -216,7 +216,7 @@ Für Tätigkeiten, die nach diesem Gesetz einer Bewilligung bedürfen, werden fo
 
 <sup>2</sup> Der Bundesrat kann für bestimmte Länder Ausnahmen vorsehen.
 
-<sup>3</sup> Wer Feuerwaffen gemäss Waffengesetzgebung, deren Bestandteile oder Zubehör oder deren Munition oder Munitionsbestandteile gewerbsmässig an Empfänger im Ausland vermittelt, erhält die Einzelbewilligung nur, wenn er nachweist, dass er eine entsprechende Waffenhandelsbewilligung nach der Waffengesetzgebung hat.[^22]
+<sup>3</sup> Wer Feuerwaffen gemäss Waffengesetzgebung, deren Bestandteile oder Zubehör oder deren Munition oder Munitionsbestandteile gewerbsmässig an Empfänger im Ausland vermittelt, erhält die Einzelbewilligung nur, wenn er nachweist, dass er eine entsprechende Waffenhandelsbewilligung nach der Waffengesetzgebung hat.[^23]
 
 ###### Art. 16 Geltung
 
@@ -224,7 +224,7 @@ Für Tätigkeiten, die nach diesem Gesetz einer Bewilligung bedürfen, werden fo
 
 <sup>2</sup> Wenn ausserordentliche Umstände es erfordern, kann die Vermittlungsbewilligung suspendiert oder widerrufen werden.
 
-## 3a. Abschnitt:[^23] Handelsbewilligung
+## 3a. Abschnitt:[^24] Handelsbewilligung
 
 ###### Art. 16a Gegenstand
 
@@ -232,7 +232,7 @@ Für Tätigkeiten, die nach diesem Gesetz einer Bewilligung bedürfen, werden fo
 
 <sup>2</sup> Der Bundesrat kann für bestimmte Länder Ausnahmen vorsehen.
 
-<sup>3</sup> Wer von schweizerischem Territorium aus im Ausland gemäss Waffengesetzgebung mit Feuerwaffen, deren Bestandteilen oder Zubehör oder deren Munition oder Munitionsbestandteilen handelt, erhält die Einzelbewilligung nur, wenn er nachweist, dass er eine Waffenhandelsbewilligung nach der Waffengesetzgebung hat.[^24]
+<sup>3</sup> Wer von schweizerischem Territorium aus im Ausland gemäss Waffengesetzgebung mit Feuerwaffen, deren Bestandteilen oder Zubehör oder deren Munition oder Munitionsbestandteilen handelt, erhält die Einzelbewilligung nur, wenn er nachweist, dass er eine Waffenhandelsbewilligung nach der Waffengesetzgebung hat.[^25]
 
 ###### Art. 16b Geltung
 
@@ -246,21 +246,21 @@ Für Tätigkeiten, die nach diesem Gesetz einer Bewilligung bedürfen, werden fo
 
 <sup>1</sup> Die Ein‑, Aus- und Durchfuhr von Kriegsmaterial bedürfen einer Bewilligung des Bundes.
 
-<sup>2</sup> Einer Durchfuhrbewilligung bedürfen auch Lieferungen in schweizerische Zolllager und Zollfreilager sowie Lieferungen aus solchen Lagern ins Ausland.[^25]
+<sup>2</sup> Einer Durchfuhrbewilligung bedürfen auch Lieferungen in schweizerische Zolllager und Zollfreilager sowie Lieferungen aus solchen Lagern ins Ausland.[^26]
 
 <sup>3</sup> Der Bundesrat regelt die Bewilligungspflicht und das Verfahren für Kriegsmaterialdurchfuhren im Luftraum.
 
-<sup>3bis</sup> Er kann für die Aus- und Durchfuhr aus oder nach bestimmten Ländern erleichterte Bewilligungsverfahren oder Ausnahmen von der Bewilligungspflicht vorsehen.[^26]
+<sup>3bis</sup> Er kann für die Aus- und Durchfuhr aus oder nach bestimmten Ländern erleichterte Bewilligungsverfahren oder Ausnahmen von der Bewilligungspflicht vorsehen.[^27]
 
-<sup>3ter</sup> Er kann für Einfuhren von Einzelteilen, Baugruppen oder anonymen Teilen erleichterte Bewilligungsverfahren vorsehen.[^27]
+<sup>3ter</sup> Er kann für Einfuhren von Einzelteilen, Baugruppen oder anonymen Teilen erleichterte Bewilligungsverfahren vorsehen.[^28]
 
 <sup>4</sup>
 
 Keiner Einfuhrbewilligung nach diesem Gesetz bedarf, wer:
 
 - a. Kriegsmaterial, das für den Bund bestimmt ist, einführt;
-- b.[^28] gemäss Waffengesetzgebung Feuerwaffen, deren Bestandteile, Zubehör, Munition oder Munitionsbestandteile in das schweizerische Staatsgebiet verbringt;
-- c. Sprengmittel, pyrotechnische Gegenstände oder Schiesspulver einführt.[^29]
+- b.[^29] gemäss Waffengesetzgebung Feuerwaffen, deren Bestandteile, Zubehör, Munition oder Munitionsbestandteile in das schweizerische Staatsgebiet verbringt;
+- c. Sprengmittel, pyrotechnische Gegenstände oder Schiesspulver einführt.[^30]
 
 ###### Art. 18 Nichtwiederausfuhr-Erklärungen; Ausnahmen
 
@@ -301,6 +301,31 @@ Die Bewilligung wird nicht erteilt, wenn der Erwerber seinen Sitz oder Wohnsitz 
 
 Die Herstellung, die Vermittlung, die Ausfuhr und die Durchfuhr von Kriegsmaterial für Empfänger im Ausland werden bewilligt, wenn dies dem Völkerrecht, den internationalen Verpflichtungen und den Grundsätzen der schweizerischen Aussenpolitik nicht widerspricht.
 
+###### Art. 22a[^31] Bewilligungskriterien für Auslandsgeschäfte
+
+<sup>1</sup>
+
+Bei der Beurteilung eines Gesuchs um die Bewilligung von Auslandsgeschäften nach Artikel 22 und von Abschlüssen von Verträgen nach Artikel 20 sind zu berücksichtigen:
+
+- a. die Aufrechterhaltung des Friedens, der internationalen Sicherheit und der regionalen Stabilität;
+- b. die Situation im Innern des Bestimmungslandes; namentlich sind zu berücksichtigen die Respektierung der Menschenrechte und der Verzicht auf Kindersoldaten;
+- c. die Bestrebungen der Schweiz im Bereich der Entwicklungszusammenarbeit; namentlich ist der mögliche Umstand zu berücksichtigen, dass das Bestimmungsland auf der jeweils geltenden Liste der Entwicklungshilfeempfänger des Entwicklungsausschusses der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD-DAC-Liste)[^32] unter den am wenigsten entwickelten Ländern aufgeführt ist;
+- d. das Verhalten des Bestimmungslandes gegenüber der Staatengemeinschaft, namentlich hinsichtlich der Einhaltung des Völkerrechts;
+- e. die Haltung der Länder, die sich zusammen mit der Schweiz an internationalen Exportkontrollregimes beteiligen.
+
+<sup>2</sup>
+
+Auslandsgeschäfte nach Artikel 22 und Abschlüsse von Verträgen nach Artikel 20 werden nicht bewilligt, wenn:
+
+- a. das Bestimmungsland in einen internen oder internationalen bewaffneten Konflikt verwickelt ist;
+- b. das Bestimmungsland Menschenrechte schwerwiegend und systematisch verletzt;
+- c. im Bestimmungsland ein hohes Risiko besteht, dass das auszuführende Kriegsmaterial gegen die Zivilbevölkerung eingesetzt wird; oder
+- d. im Bestimmungsland ein hohes Risiko besteht, dass das auszuführende Kriegsmaterial an einen unerwünschten Endempfänger weitergegeben wird.
+
+<sup>3</sup> Abweichend von den Absätzen 1 und 2 kann eine Bewilligung erteilt werden für einzelne Hand- und Faustfeuerwaffen jeglichen Kalibers mit der dazugehörigen Munition, sofern die Waffen zur ausschliesslichen Verwendung für private oder sportliche Zwecke bestimmt sind.
+
+<sup>4</sup> Abweichend von Absatz 2 kann eine Bewilligung für Auslandsgeschäfte für Ein-sätze zugunsten des Friedens erteilt werden, die auf der Grundlage eines Mandats der Vereinten Nationen, der Organisation für Sicherheit und Zusammenarbeit in Europa oder einer supranationalen Organisation, deren Ziel die Friedensförderung ist, durchgeführt werden.
+
 ###### Art. 23 Ersatzteillieferungen
 
 Die Ausfuhr von Ersatzteilen für Kriegsmaterial, dessen Ausfuhr bewilligt worden ist, wird ebenfalls bewilligt, wenn in der Zwischenzeit keine ausserordentlichen Umstände eingetreten sind, die einen Widerruf der ersten Bewilligung verlangen würden.
@@ -311,9 +336,9 @@ Die Einfuhr von Kriegsmaterial wird bewilligt, wenn dies dem Völkerrecht nicht 
 
 ## 7. Abschnitt: Embargo
 
-###### Art. 25[^30]
+###### Art. 25[^33]
 
-Die Erteilung von Bewilligungen ist ausgeschlossen, wenn entsprechende Zwangsmassnahmen nach dem Embargogesetz vom 22. März 2002[^31] erlassen worden sind.
+Die Erteilung von Bewilligungen ist ausgeschlossen, wenn entsprechende Zwangsmassnahmen nach dem Embargogesetz vom 22. März 2002[^34] erlassen worden sind.
 
 # 5. Kapitel: Kontrollen, Verfahren, Gebühren
 
@@ -329,7 +354,7 @@ Die Inhaber einer Bewilligung nach diesem Gesetz beziehungsweise die Inhaber und
 
 <sup>1</sup> Die Kontrollorgane sind befugt, die Geschäftsräume der auskunftspflichtigen Personen während der üblichen Arbeitszeit ohne Voranmeldung zu betreten und zu besichtigen sowie in die einschlägigen Unterlagen Einsicht zu nehmen. Sie beschlagnahmen belastendes Material. Bei Verdacht auf strafbare Handlungen bleiben weitergehende Bestimmungen des Verfahrens- und Prozessrechts vorbehalten.
 
-<sup>2</sup> Soweit notwendig können sie bei ihren Kontrollen die Polizeiorgane der Kantone und der Gemeinden, die Untersuchungsorgane des Bundesamtes für Zoll und Grenzsicherheit sowie den Nachrichtendienst des Bundes beiziehen.[^32]
+<sup>2</sup> Soweit notwendig können sie bei ihren Kontrollen die Polizeiorgane der Kantone und der Gemeinden, die Untersuchungsorgane des Bundesamtes für Zoll und Grenzsicherheit sowie den Nachrichtendienst des Bundes beiziehen.[^35]
 
 <sup>3</sup> Sie können im Rahmen der Zweckbestimmung dieses Gesetzes Personendaten bearbeiten. Von den besonders schützenswerten Personendaten dürfen nur solche über administrative oder strafrechtliche Verfolgungen und Sanktionen bearbeitet werden. Weitere besonders schützenswerte Personendaten dürfen bearbeitet werden, wenn dies zur Behandlung des Einzelfalles unentbehrlich ist.
 
@@ -339,7 +364,7 @@ Die Inhaber einer Bewilligung nach diesem Gesetz beziehungsweise die Inhaber und
 
 <sup>1</sup> Der Bundesrat bezeichnet die zuständigen Stellen und regelt das Verfahren im einzelnen. Die Kontrolle an der Grenze obliegt den Zollorganen.
 
-<sup>2</sup> Der Bundesrat entscheidet über Gesuche mit erheblicher aussen- oder sicherheitspolitischer Tragweite. Im Übrigen sind für das Verfahren die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^33] massgebend.
+<sup>2</sup> Der Bundesrat entscheidet über Gesuche mit erheblicher aussen- oder sicherheitspolitischer Tragweite. Im Übrigen sind für das Verfahren die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^36] massgebend.
 
 <sup>3</sup> Das Verfahren für Beschwerden gegen Verfügungen nach diesem Gesetz richtet sich nach den allgemeinen Bestimmungen über die Bundesverwaltungsrechtspflege.
 
@@ -347,7 +372,7 @@ Die Inhaber einer Bewilligung nach diesem Gesetz beziehungsweise die Inhaber und
 
 <sup>1</sup> Der Bundesrat bezeichnet eine Zentralstelle zur Bekämpfung illegaler Tätigkeiten im Zusammenhang mit Kriegsmaterial.
 
-<sup>2</sup> Die Zentralstelle wirkt beim Vollzug sowie bei der Deliktsverhütung mit und meldet Verstösse gegen Bestimmungen dieses Gesetzes den zuständigen Strafverfolgungsbehörden. Soweit und solange es ihre Aufgaben erfordern, ist sie befugt, Personendaten, mit Einschluss von besonders schützenswerten Personendaten und von Persönlichkeitsprofilen zu bearbeiten.[^34]
+<sup>2</sup> Die Zentralstelle wirkt beim Vollzug sowie bei der Deliktsverhütung mit und meldet Verstösse gegen Bestimmungen dieses Gesetzes den zuständigen Strafverfolgungsbehörden. Soweit und solange es ihre Aufgaben erfordern, ist sie befugt, Personendaten, mit Einschluss von besonders schützenswerten Personendaten und von Persönlichkeitsprofilen zu bearbeiten.[^37]
 
 ###### Art. 31 Gebühren
 
@@ -363,18 +388,18 @@ Der Bundesrat orientiert die Geschäftsprüfungskommissionen der eidgenössische
 
 <sup>1</sup>
 
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:[^35]
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:[^38]
 
 - a. ohne entsprechende Bewilligung oder entgegen den in einer Bewilligung festgesetzten Bedingungen oder Auflagen Kriegsmaterial herstellt, einführt, durchführt, ausführt, damit handelt, es vermittelt oder Verträge betreffend die Übertragung von Immaterialgütern einschliesslich Know-how, die sich auf Kriegsmaterial beziehen, oder die Einräumung von Rechten daran abschliesst;
 - b. in einem Gesuch Angaben, die für die Erteilung einer Bewilligung wesentlich sind, unrichtig oder unvollständig macht oder ein von einem Dritten verfasstes Gesuch dieser Art verwendet;
-- c.[^36] Kriegsmaterial nicht oder nicht richtig zur Ein-, Aus- oder Durchfuhr anmeldet;
+- c.[^39] Kriegsmaterial nicht oder nicht richtig zur Ein-, Aus- oder Durchfuhr anmeldet;
 - d. an einen anderen als den in der Bewilligung genannten Empfänger oder Bestimmungsort Kriegsmaterial liefert, überträgt oder vermittelt;
 - e. an einen anderen als den in der Bewilligung genannten Empfänger oder Bestimmungsort Immaterialgüter, einschliesslich Know-how, überträgt oder Rechte daran einräumt;
 - f. bei der finanziellen Abwicklung eines illegalen Kriegsmaterialgeschäfts mitwirkt oder dessen Finanzierung vermittelt.
 
-<sup>2</sup> In schweren Fällen ist die Strafe Freiheitsstrafe von einem Jahr bis zu zehn Jahren. Mit der Freiheitsstrafe kann eine Geldstrafe verbunden werden.[^37]
+<sup>2</sup> In schweren Fällen ist die Strafe Freiheitsstrafe von einem Jahr bis zu zehn Jahren. Mit der Freiheitsstrafe kann eine Geldstrafe verbunden werden.[^40]
 
-<sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.[^38]
+<sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.[^41]
 
 <sup>4</sup> Bei der nicht bewilligten Ein- oder Durchfuhr ist auch die im Ausland verübte Tat strafbar.
 
@@ -382,15 +407,15 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsä
 
 <sup>1</sup>
 
-Mit einer Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer vorsätzlich und ohne dass er eine Ausnahme nach Artikel 7 Absatz 2 in Anspruch nehmen kann:[^39]
+Mit einer Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer vorsätzlich und ohne dass er eine Ausnahme nach Artikel 7 Absatz 2 in Anspruch nehmen kann:[^42]
 
 - a. Kernwaffen, biologische oder chemische Waffen (ABC-Waffen) entwickelt, herstellt, vermittelt, erwirbt, jemandem überlässt, einführt, ausführt, durchführt, lagert oder anderweitig über sie verfügt;
 - b. jemanden zu einer der unter Buchstabe a bezeichneten Handlungen verleitet; oder
 - c. eine unter Buchstabe a bezeichnete Handlung fördert.
 
-<sup>2</sup> Mit der Freiheitsstrafe kann eine Geldstrafe verbunden werden.[^40]
+<sup>2</sup> Mit der Freiheitsstrafe kann eine Geldstrafe verbunden werden.[^43]
 
-<sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.[^41]
+<sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.[^44]
 
 <sup>4</sup>
 
@@ -399,23 +424,23 @@ Die im Ausland verübte Tat ist, unabhängig vom Recht des Tatorts, nach diesen 
 - a. sie völkerrechtliche Vereinbarungen verletzt, an welche die Schweiz gebunden ist; und
 - b. der Täter Schweizer ist oder Wohnsitz in der Schweiz hat.
 
-<sup>5</sup> Artikel 7 Absätze 4 und 5 des Strafgesetzbuches[^42] sind anwendbar.[^43]
+<sup>5</sup> Artikel 7 Absätze 4 und 5 des Strafgesetzbuches[^45] sind anwendbar.[^46]
 
 ###### Art. 35 Widerhandlungen gegen das Verbot der Antipersonenminen
 
 <sup>1</sup>
 
-Mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer vorsätzlich und ohne dass er eine Ausnahme nach Artikel 8 Absatz 2 in Anspruch nehmen kann:[^44]
+Mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer vorsätzlich und ohne dass er eine Ausnahme nach Artikel 8 Absatz 2 in Anspruch nehmen kann:[^47]
 
 - a. Antipersonenminen entwickelt, herstellt, vermittelt, erwirbt, jemandem überlässt, einführt, ausführt, durchführt, lagert oder anderweitig über sie verfügt;
 - b. jemanden zu einer der unter Buchstabe a bezeichneten Handlungen verleitet; oder
 - c. eine der unter Buchstabe a bezeichneten Handlungen fördert.
 
-<sup>2</sup> Mit der Freiheitsstrafe kann eine Geldstrafe verbunden werden.[^45]
+<sup>2</sup> Mit der Freiheitsstrafe kann eine Geldstrafe verbunden werden.[^48]
 
-<sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.[^46]
+<sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.[^49]
 
-###### Art. 35a[^47] Widerhandlungen gegen das Verbot der Streumunition
+###### Art. 35a[^50] Widerhandlungen gegen das Verbot der Streumunition
 
 <sup>1</sup>
 
@@ -429,7 +454,7 @@ Mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer vorsä
 
 <sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.
 
-###### Art. 35b[^48] Widerhandlungen gegen das Finanzierungsverbot
+###### Art. 35b[^51] Widerhandlungen gegen das Finanzierungsverbot
 
 <sup>1</sup> Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer vorsätzlich und ohne dass er eine Ausnahme nach Artikel 7 Absatz 2, Artikel 8 Absatz 2 oder Artikel 8*a* Absatz 3 in Anspruch nehmen kann, gegen das Finanzierungsverbot nach den Artikeln 8*b* oder 8*c*verstösst.
 
@@ -441,7 +466,7 @@ Mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer vorsä
 
 <sup>1</sup>
 
-Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:[^49]
+Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:[^52]
 
 - a. die Auskünfte, die Vorlage von Unterlagen oder den Zutritt zu den Geschäftsräumen gemäss den Artikeln 27 und 28 Absatz 1 verweigert oder in diesem Zusammenhang falsche Angaben macht;
 - b. auf andere Weise einer Bestimmung dieses Gesetzes oder einer Ausführungsvorschrift, deren Übertretung für strafbar erklärt wird, oder einer unter Hinweis auf die Strafdrohung dieses Artikels erlassenen Verfügung zuwiderhandelt, ohne dass ein strafbares Verhalten nach einem anderen Straftatbestand vorliegt.
@@ -450,19 +475,19 @@ Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:[^49]
 
 <sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 40 000 Franken.
 
-<sup>4</sup> Die Strafverfolgung verjährt in fünf Jahren.[^50]
+<sup>4</sup> Die Strafverfolgung verjährt in fünf Jahren.[^53]
 
 ###### Art. 37 Widerhandlungen in Geschäftsbetrieben
 
-Auf Widerhandlungen in Geschäftsbetrieben ist Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^51] anwendbar.
+Auf Widerhandlungen in Geschäftsbetrieben ist Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^54] anwendbar.
 
-###### Art. 38[^52] Einziehung von Kriegsmaterial
+###### Art. 38[^55] Einziehung von Kriegsmaterial
 
-Der Richter verfügt ohne Rücksicht auf die Strafbarkeit einer bestimmten Person die Einziehung des betreffenden Kriegsmaterials, wenn und soweit keine Gewähr für eine rechtmässige weitere Verwendung geboten wird. Das eingezogene Kriegsmaterial sowie ein allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^53] über die Teilung eingezogener Vermögenswerte dem Bund.
+Der Richter verfügt ohne Rücksicht auf die Strafbarkeit einer bestimmten Person die Einziehung des betreffenden Kriegsmaterials, wenn und soweit keine Gewähr für eine rechtmässige weitere Verwendung geboten wird. Das eingezogene Kriegsmaterial sowie ein allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^56] über die Teilung eingezogener Vermögenswerte dem Bund.
 
-###### Art. 39[^54] Einziehung von Vermögenswerten
+###### Art. 39[^57] Einziehung von Vermögenswerten
 
-Eingezogene Vermögenswerte oder Ersatzforderungen verfallen unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^55] über die Teilung eingezogener Vermögenswerte dem Bund.
+Eingezogene Vermögenswerte oder Ersatzforderungen verfallen unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^58] über die Teilung eingezogener Vermögenswerte dem Bund.
 
 ###### Art. 40 Gerichtsbarkeit und Anzeigepflicht
 
@@ -510,19 +535,19 @@ Hält der ausländische Staat Gegenrecht, so können die Behörden des Bundes na
 
 <sup>1</sup> Der Bundesrat erlässt die Ausführungsvorschriften.
 
-<sup>2</sup> ...[^56]
+<sup>2</sup> …[^59]
 
 ###### Art. 44 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 30. Juni 1972[^57] über das Kriegsmaterial wird aufgehoben.
+Das Bundesgesetz vom 30. Juni 1972[^60] über das Kriegsmaterial wird aufgehoben.
 
 ###### Art. 45 Änderung bisherigen Rechts
 
-...[^58]
+…[^61]
 
 ###### Art. 46 Übergangsbestimmungen
 
-<sup>1</sup> ...[^59]
+<sup>1</sup> …[^62]
 
 <sup>2</sup> Verträge über die Übertragung von Immaterialgütern, einschliesslich Know-how, oder der Einräumung von Rechten daran, die vor dem Inkrafttreten dieses Gesetzes abgeschlossen wurden, benötigen keine Bewilligung nach diesem Gesetz.
 
@@ -534,65 +559,68 @@ Das Bundesgesetz vom 30. Juni 1972[^57] über das Kriegsmaterial wird aufgehoben
 
 <sup>3</sup> Er regelt den Verkehr mit Schiesspulver, das für zivile Zwecke vorgesehen ist, bis entsprechende gesetzliche Bestimmungen in Kraft getreten sind.
 
-Datum des Inkrafttretens: 1. April 1998[^60]
+Datum des Inkrafttretens: 1. April 1998[^63]
 
-[^1]: [BS 1 3]. Diesen Bestimmungen entsprechen die Artikel 107 Absatz 2 und 123 der Bundesverfassung vom 18. April 1999 (SR 101).
-[^2]: Dieser Zuständigkeitsumschreibung entspricht Artikel 54 Absatz 1 der Bundesverfassung vom 18. April 1999 (SR 101).
-[^3]: Fassung gemäss Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-[^4]: BBl 1995 II 1027
-[^5]: Fassung gemäss Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+[^1]: SR 101
+[^2]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Mai 2022 (AS 2022 226; BBl 2021 623).
+[^3]: Dieser Zuständigkeitsumschreibung entspricht Artikel 54 Absatz 1 der Bundesverfassung vom 18. April 1999 (SR 101).
+[^4]: Fassung gemäss Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+[^5]: BBl 1995 II 1027
 [^6]: Fassung gemäss Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-[^7]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^8]: Ausdruck gemäss Ziff. I des BG vom 19. Dez. 2003, in Kraft seit 1. Juni 2004 (AS 2004 2451; BBl 2003 2196 2210). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^9]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^7]: Fassung gemäss Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+[^8]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^9]: Ausdruck gemäss Ziff. I des BG vom 19. Dez. 2003, in Kraft seit 1. Juni 2004 (AS 2004 2451; BBl 2003 2196 2210). Diese Änd. ist im ganzen Erlass berücksichtigt.
 [^10]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^11]: Ausdruck gemäss Ziff. I des BG vom 19. Dez. 2003, in Kraft seit 1. Juni 2004 (AS 2004 2451; BBl 2003 2196 2210). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^12]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. März 1999 (AS 1999 1155; BBl 1998 679).
-[^13]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2003, in Kraft seit 1. Juni 2004 (AS 2004 2451; BBl 2003 2196 2210).
-[^14]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^11]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^12]: Ausdruck gemäss Ziff. I des BG vom 19. Dez. 2003, in Kraft seit 1. Juni 2004 (AS 2004 2451; BBl 2003 2196 2210). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^13]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. März 1999 (AS 1999 1155; BBl 1998 679).
+[^14]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2003, in Kraft seit 1. Juni 2004 (AS 2004 2451; BBl 2003 2196 2210).
 [^15]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
 [^16]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^17]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
-[^18]: Fassung gemäss Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-[^19]: Aufgehoben durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, mit Wirkung seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-[^20]: Eingefügt durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-[^21]: Aufgehoben durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, mit Wirkung seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-[^22]: Eingefügt durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369). Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
-[^23]: Eingefügt durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-[^24]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
-[^25]: Fassung gemäss Anhang Ziff. 5 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^26]: Eingefügt durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter (AS 2002 248; BBl 2000 3369). Fassung gemäss Art. 3 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. d; BBl 2004 5965).
-[^27]: Eingefügt durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-[^28]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
-[^29]: Fassung gemäss Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-[^30]: Fassung gemäss Art. 17 Ziff. 1 des Embargogesetzes vom 22. März 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3673; BBl 2001 1433).
-[^31]: SR 946.231
-[^32]: Fassung gemäss Ziff. I 15 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^33]: SR 172.021
-[^34]: Fassung gemäss Ziff. I 6 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
-[^35]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^36]: Fassung gemäss Anhang Ziff. 5 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^37]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^17]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^18]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+[^19]: Fassung gemäss Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+[^20]: Aufgehoben durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, mit Wirkung seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+[^21]: Eingefügt durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+[^22]: Aufgehoben durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, mit Wirkung seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+[^23]: Eingefügt durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369). Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+[^24]: Eingefügt durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+[^25]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+[^26]: Fassung gemäss Anhang Ziff. 5 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+[^27]: Eingefügt durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter (AS 2002 248; BBl 2000 3369). Fassung gemäss Art. 3 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. d; BBl 2004 5965).
+[^28]: Eingefügt durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+[^29]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst. d; BBl 2006 2713).
+[^30]: Fassung gemäss Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+[^31]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Mai 2022 (AS 2022 226; BBl 2021 623).
+[^32]: Die OECD-DAC Liste ist unter folgender Internetadresse abrufbar: www.oecd.org (Text nur auf Französisch und Englisch verfügbar).
+[^33]: Fassung gemäss Art. 17 Ziff. 1 des Embargogesetzes vom 22. März 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3673; BBl 2001 1433).
+[^34]: SR 946.231
+[^35]: Fassung gemäss Ziff. I 15 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^36]: SR 172.021
+[^37]: Fassung gemäss Ziff. I 6 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
 [^38]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^39]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^39]: Fassung gemäss Anhang Ziff. 5 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
 [^40]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
 [^41]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^42]: SR 311.0
-[^43]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^42]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^43]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
 [^44]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^45]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^46]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^47]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^48]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^45]: SR 311.0
+[^46]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^47]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^48]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
 [^49]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^50]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
-[^51]: SR 313.0
-[^52]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
-[^53]: SR 312.4
-[^54]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
-[^55]: SR 312.4
-[^56]: Aufgehoben durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter (AS 2002 248; BBl 2000 3369).
-[^57]: [AS 1973 108]
-[^58]: Die Änderungen können konsultiert werden unter AS 1998 794.
-[^59]: Aufgehoben durch Ziff. II 23 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^60]: BRB vom 25. Febr. 1998
+[^50]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^51]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^52]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^53]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Febr. 2013 (AS 2013 295; BBl 2011 5905).
+[^54]: SR 313.0
+[^55]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
+[^56]: SR 312.4
+[^57]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
+[^58]: SR 312.4
+[^59]: Aufgehoben durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare Güter (AS 2002 248; BBl 2000 3369).
+[^60]: [AS 1973 108]
+[^61]: Die Änderungen können konsultiert werden unter AS 1998 794.
+[^62]: Aufgehoben durch Ziff. II 23 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^63]: BRB vom 25. Febr. 1998
