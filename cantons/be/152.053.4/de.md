@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.4"
 title: "Direktionsverordnung über die Berechtigungen der Gesundheits-, Sozial- und Integrationsdirektion für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214407/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33853"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Direktionsverordnung
 über die Berechtigungen der Gesundheits-, Sozial- und
 Integrationsdirektion für die zentralen Personendatensammlungen (PDS
 DV GSI)
-vom 26.01.2022 (Stand 01.03.2022)
+vom 26.01.2022 (Stand 01.05.2022)
 
 Die Gesundheits-, Sozial- und Integrationsdirektion des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1) und Artikel 18 Absatz 1 der Verordnung vom 20. Januar 2021 über die Gemeinderegistersysteme-Plattform (GERES V)2),
@@ -81,18 +81,23 @@ Der Gesundheits-, Sozial- und Integrationsdirektor: Schnegg
 Änderungstabelle - nach Beschluss
 Beschluss
 26.01.2022
+05.04.2022
 
 Inkrafttreten
 01.03.2022
+01.05.2022
 
 Element
 Erlass
+Anhang 1
 
 Änderung
 Erstfassung
+Inhalt geändert
 
 BAG-Fundstelle
 22-007
+22-036
 
 152.053.4
 
@@ -101,18 +106,23 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Anhang 1
 
 Beschluss
 26.01.2022
+05.04.2022
 
 Inkrafttreten
 01.03.2022
+01.05.2022
 
 Änderung
 Erstfassung
+Inhalt geändert
 
 BAG-Fundstelle
 22-007
+22-036
 
 1.1 Systeme
 
@@ -210,7 +220,7 @@ Basisprofil
 Anhang 1 zu Artikel 2 Absätze 2 und 3 PDS DV GSI
 152.053.4-A1
 
-(Stand 01.03.2022)
+(Stand 01.05.2022)
 
 Berechtigungsregeln der GSI für die GERES-Plattform
 
@@ -509,6 +519,8 @@ alle
 Ab 50. Lebensjahr
 
 Kanton
+
+5 Jahre zurück
 
 GERES-Profile und Funktionalitäten nach den
 Anhängen 1 und 2 GERES V1
@@ -832,6 +844,6 @@ Datum Version
 
 Datum Stellungnahme
 
-29.11.2021
+15.03.2022
 
-03.12.2021
+29.03.2022
