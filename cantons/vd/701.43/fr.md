@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "701.43"
 title: "LOI sur le plan de protection de Lavaux"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/183694/fr"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215616/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22303"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.09.2014 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.05.2022 (Actuelle)
+Document généré le : 10.05.2022
 
 LOI
 sur le plan de protection de Lavaux
@@ -22,7 +22,6 @@ du 12 février 1979
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu l'article 6 bis de la Constitution vaudoise [A]
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 [A] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 
@@ -121,7 +120,7 @@ de conciliation.
 
 Art. 4b
 
-3
+3, 4
 
 1 Le Conseil d'Etat transmet le projet, les observations et oppositions, les procès-verbaux de la séance
 
@@ -135,11 +134,54 @@ sujet des oppositions.
 
 2
 3
+4
 
 Modifié par la loi du 29.11.2011 entrée en vigueur le 01.07.2012
 Modifié par le décret du 21.01.2014 entré en vigueur le 04.02.2014
+Modifié par la loi du 08.02.2022 entrée en vigueur le 01.05.2022
 
 2
+
+4 Sont tenus de se récuser lors de l'examen, en commission ou en séance plénière, du plan et des
+
+oppositions, les membres du Grand Conseil :
+a.
+
+qui ont déposé une opposition au projet et sont propriétaires d'un bien-fonds sis dans le périmètre du
+plan;
+
+b.
+
+qui représentent ou ont représenté dans la procédure d'adoption du plan une personne visée à la
+lettre a;
+
+c.
+
+qui sont conjoint, partenaire enregistré, font durablement ménage commun ou sont parent en ligne
+directe ou en ligne collatérale jusqu'au deuxième degré inclus avec une personne visée aux lettres a
+et b, qu'elle soit ou non membre du Grand Conseil.
+
+5 Tout membre du Grand Conseil visé par l'un des motifs décrits à l'alinéa précédent se récuse
+
+spontanément, en informant la présidence du Grand Conseil ou de la commission. A défaut, la
+récusation peut être demandée par un autre membre ou prononcée d'office par l'autorité compétente.
+6 Sont compétents pour statuer sur la récusation :
+
+-
+
+la commission pour ses membres;
+
+-
+
+le Bureau du Grand Conseil pour les autres membres du Grand Conseil.
+
+7 La récusation est consignée au procès-verbal de la séance de commission ou au bulletin de séance
+
+du Grand Conseil pour la séance considérée.
+
+8 Le membre récusé ne prend pas part aux séances de la commission ou du Grand Conseil au cours
+
+desquelles le plan et les oppositions sont examinés.
 
 Art. 4c
 
@@ -167,6 +209,12 @@ Art. 4d
 3 Le Tribunal cantonal dispose d'un libre pouvoir d'examen.
 
 [B] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+
+3
+
+Modifié par le décret du 21.01.2014 entré en vigueur le 04.02.2014
+
+3
 
 Art. 5
 
@@ -203,16 +251,7 @@ par les communes.
 
 5 Au surplus, l'arrêté sur les commissions du 19 octobre 1977 [E] s'applique.
 
-3
-2
-
-Modifié par le décret du 21.01.2014 entré en vigueur le 04.02.2014
-Modifié par la loi du 29.11.2011 entrée en vigueur le 01.07.2012
-
-3
-
 [D] Service du développement territorial
-
 [E] Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5 )
 
 Chapitre II
@@ -238,6 +277,15 @@ plus restrictifs.
 
 prioritairement la préservation du site de Lavaux et le Plan directeur cantonal en vigueur au moment de
 l'adoption de la présente loi. Le droit fédéral est réservé.
+
+2
+3
+
+Modifié par la loi du 29.11.2011 entrée en vigueur le 01.07.2012
+Modifié par le décret du 21.01.2014 entré en vigueur le 04.02.2014
+
+4
+
 4…
 
 Art. 8
@@ -265,16 +313,7 @@ améliorations foncières [G] .
 
 législation sur la protection de la nature, des monuments et des sites.
 [F] Voir RSV section 725
-
 [G] Voir RSV section 913
-
-3
-2
-
-Modifié par le décret du 21.01.2014 entré en vigueur le 04.02.2014
-Modifié par la loi du 29.11.2011 entrée en vigueur le 01.07.2012
-
-4
 
 Art. 10
 
@@ -317,6 +356,14 @@ l'entretien et la réfection des murs de vigne en pierres.
 
 en tenant compte de la nécessité et de l'intérêt des mesures pour la préservation du site de Lavaux
 ainsi que de la capacité financière des bénéficiaires.
+2
+3
+
+Modifié par la loi du 29.11.2011 entrée en vigueur le 01.07.2012
+Modifié par le décret du 21.01.2014 entré en vigueur le 04.02.2014
+
+5
+
 3 Les subventions sont octroyées au travers des crédits d'améliorations foncières. L'autorité
 
 compétente pour les octroyer est celle prévue par la loi sur les améliorations foncières.
@@ -342,14 +389,9 @@ Territoires et principes matériels
 Art. 14
 1 Les principes matériels s'appliquent aux territoires suivants désignés sur la carte :
 
-2
-3
+-
 
 territoire viticole,
-Modifié par la loi du 29.11.2011 entrée en vigueur le 01.07.2012
-Modifié par le décret du 21.01.2014 entré en vigueur le 04.02.2014
-
-5
 
 -
 
@@ -381,6 +423,8 @@ Art. 15
 
 1 Le territoire viticole est régi par les principes suivants :
 
+2
+
 a.
 
 Il est généralement planté et cultivé en vigne.
@@ -403,6 +447,11 @@ d.
 e.
 
 ...
+
+Modifié par la loi du 29.11.2011 entrée en vigueur le 01.07.2012
+
+6
+
 [H] Voir l'ensemble de la section 700
 
 Art. 16
@@ -434,9 +483,6 @@ Art. 17
 
 1 Le territoire d'intérêt public et d'équipements collectifs est régi par les principes suivants :
 
-2
-3
-
 a.
 
 Il est destiné à des équipements d'intérêt public, en général des aménagements de plein air.
@@ -445,11 +491,6 @@ b.
 
 Des constructions annexes aux aménagements de plein air peuvent être admises. Les campings
 existants sont réservés.
-
-Modifié par la loi du 29.11.2011 entrée en vigueur le 01.07.2012
-Modifié par le décret du 21.01.2014 entré en vigueur le 04.02.2014
-
-6
 
 c.
 
@@ -477,6 +518,9 @@ Art. 18
 
 1 Le territoire de villages et hameaux est régi par les principes suivants :
 
+2
+3
+
 a.
 
 Il est destiné prioritairement aux activités en relation avec la viticulture ainsi qu'à l'habitat.
@@ -491,6 +535,11 @@ c.
 Sont protégés également la volumétrie générale de l'ensemble, y compris celle des rues, places et
 ruelles, la volumétrie et le caractère des bâtiments (architecture des toits, style des façades,
 ornementation, harmonie des teintes et nature des matériaux mis en oeuvre).
+
+Modifié par la loi du 29.11.2011 entrée en vigueur le 01.07.2012
+Modifié par le décret du 21.01.2014 entré en vigueur le 04.02.2014
+
+7
 
 d.
 
@@ -520,9 +569,6 @@ Art. 19
 
 1 Le territoire de centre ancien de bourgs est régi par les principes suivants :
 
-2
-3
-
 a.
 
 Il est destiné à toutes les activités liées à un centre de bourg régional ainsi qu'à l'habitat.
@@ -536,11 +582,6 @@ c.
 Sont protégés également la volumétrie générale de l'ensemble, y compris celle des rues, places et
 ruelles, la volumétrie et le caractère des bâtiments (architecture des toits, style des façades,
 ornementation, harmonie des teintes et nature des matériaux mis en oeuvre).
-
-Modifié par la loi du 29.11.2011 entrée en vigueur le 01.07.2012
-Modifié par le décret du 21.01.2014 entré en vigueur le 04.02.2014
-
-7
 
 d.
 
@@ -567,6 +608,9 @@ entre les bâtiments et les territoires viticoles ou agricoles doit être prése
 Art. 20
 1 Le territoire d'agglomération I est régi par les principes suivants :
 
+2
+3
+
 a.
 
 Il est destiné à l'habitat en prédominance et peut accueillir toutes les activités compatibles avec
@@ -577,6 +621,11 @@ b.
 Les constructions nouvelles ont une hauteur maximum de trois niveaux y compris les parties
 dégagées par la pente. En fonction du site, les règlements communaux peuvent toutefois déterminer
 la possibilité d'utiliser les combles comme niveau habitable supplémentaire.
+
+Modifié par la loi du 29.11.2011 entrée en vigueur le 01.07.2012
+Modifié par le décret du 21.01.2014 entré en vigueur le 04.02.2014
+
+8
 
 Art. 21
 
@@ -621,12 +670,6 @@ ils s'intègrent au site.
 
 sont appropriées et bien intégrées.
 
-2
-
-Modifié par la loi du 29.11.2011 entrée en vigueur le 01.07.2012
-
-8
-
 Chapitre V
 
 Principes généraux
@@ -653,6 +696,12 @@ travaux viticoles sont proscrites.
 Art. 27
 1 En principe, les cours d'eau restent à ciel ouvert.
 
+2
+
+Modifié par la loi du 29.11.2011 entrée en vigueur le 01.07.2012
+
+9
+
 Art. 28
 1 Le long des axes routiers touristiques et des voies ferroviaires, les vues intéressantes sont
 
@@ -678,12 +727,6 @@ Art. 32
 1 Les teintes mettant en évidence les volumes et les surfaces, de nature à nuire à l'harmonie du site,
 
 sont interdites.
-
-2
-
-Modifié par la loi du 29.11.2011 entrée en vigueur le 01.07.2012
-
-9
 
 Art. 33
 1 Les communes veillent à opérer une transition correcte entre les territoires situés au voisinage du
@@ -712,6 +755,14 @@ présente loi.
 
 de l'enquête publique.
 
+1
+2
+
+Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
+Modifié par la loi du 29.11.2011 entrée en vigueur le 01.07.2012
+
+10
+
 3 Pendant le délai prévu à l'alinéa 1er, les municipalités des communes concernées peuvent refuser des
 
 permis de construire qui seraient contraires aux plans d'affectation mentionnés à l'alinéa 1er, alors
@@ -739,13 +790,11 @@ vigueur.
 Annexes 2
 1. Plan de protection de Lavaux modifié
 
-1
 2
 
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
 Modifié par la loi du 29.11.2011 entrée en vigueur le 01.07.2012
 
-10
+11
 
 Plan de protection de
 Lavaux modifié
