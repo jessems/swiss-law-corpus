@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Bildungs- und Kulturdirektion"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214412/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215431/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Bildungs- und
 Kulturdirektion * (Organisationsverordnung BKD, OrV BKD)
-vom 27.11.2002 (Stand 01.03.2022)
+vom 27.11.2002 (Stand 01.05.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1b, 25 Absatz 2a, 25a Absatz 2 und 50 Absatz 1
@@ -232,9 +232,10 @@ d * ist verantwortlich für die Erledigung der der Bildungs- und Kulturdirektion
 e * führt die Erziehungsberatung,
 f–g * …
 2
-Es betreut die Leistungsvereinbarung mit der kantonalen Schule französischer Sprache und stellt das Controlling sicher. *
+Es betreut die Leistungsvereinbarung mit den folgenden kantonalen Institutionen und sorgt für deren Führung und Betrieb: *
+a * Kantonale Schule französischer Sprache,
+b * Pädagogisches Zentrum für Hören und Sprache Münchenbuchsee.
 3
-
 Das Schulinspektorat und die Erziehungsberatung sind regional organisiert. *
 
 152.221.181
@@ -461,12 +462,12 @@ nicht mehr gültig (bis 31. 12. 2005)
 10
 
 19. Verordnung vom 15. Januar 1997 über die Verwaltungskommission des
-CIP (VK CIP)2)
-20. Verordnung vom 6. Juli 1988 über die Ausbildungsbeiträge (Stipendienverordnung)3)
-21. Reglement vom 3. November 1931 für die Stiftung de Harries 4)
+CIP (VK CIP)3)
+20. Verordnung vom 6. Juli 1988 über die Ausbildungsbeiträge (Stipendienverordnung)4)
+21. Reglement vom 3. November 1931 für die Stiftung de Harries 5)
 22. Verordnung vom 22. August 2001 über den Finanz- und Lastenausgleich
-(FILAV)5)
-23. Kantonale Waldverordnung vom 29. Oktober 1997 (KWaV)6)
+(FILAV)6)
+23. Kantonale Waldverordnung vom 29. Oktober 1997 (KWaV)7)
 Art. 19
 Aufhebung eines Erlasses
 1
@@ -479,20 +480,20 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 2
 
 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18.
-Januar 19937) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+Januar 19938) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
 
-Bern, 27. November 2002
+T1 Übergangsbestimmungen der Änderung vom 06.04.2022 *
+Art. T1-1 * Überführung, Grundsatz
+1
+Die zuständigen Stellen der Bildungs- und Kulturdirektion sorgen in Zusammenarbeit mit den zuständigen Stellen der Gesundheits-, Sozial- und Integrationsdirektion für die Überführung des Pädagogischen Kompetenzzentrums für
+Hören und Sprache Münchenbuchsee (HSM) in die Bildungs- und Kulturdirektion.
 
-2)
 3)
 4)
 5)
 6)
 7)
-
-Im Namen des Regierungsrates
-Die Präsidentin: Zölch-Balmer
-Der Staatsschreiber: Nuspliger
+8)
 
 Aufgehoben durch G vom 9.4.2003 über das interregionale Fortbildungszentrum, BSG 435.311
 Aufgehoben durch V vom 5. 4. 2006 über die Ausbildungsbeiträge, BSG 438.312
@@ -502,6 +503,67 @@ BSG 921.111
 BSG 103.1
 
 11
+
+152.221.181
+
+Art. T1-2 * Überführung der Arbeitsverhältnisse auf den 1. Januar 2023 ohne
+Änderungen
+1
+Die laufenden Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des
+HSM werden ab dem 1. Januar 2023 ohne inhaltliche Änderungen weitergeführt, wenn weder die Anstellungsbehörde noch die Stellenbeschreibung oder
+der Arbeitsort ändern. Die Jahresarbeitszeit-, Ferien- und Langzeitkontoguthaben werden in Abweichung von den Artikeln 136c, 150 und 160c der Personalverordnung vom 18. Mai 2005 (PV)1) übertragen. Das Gehalt wird nur aufgrund
+des generellen und des individuellen Gehaltsaufstiegs angepasst.
+Art. T1-3 * Überführung der Arbeitsverhältnisse auf den 1. Januar 2023 mit
+Änderungen
+1
+Ändert auf den 1. Januar 2023 die Anstellungsbehörde, die Stellenbeschreibung oder der Arbeitsort, so werden die entsprechenden Arbeitsverhältnisse
+des HSM auf diesen Zeitpunkt angepasst. Die Jahresarbeitszeit-, Ferien- und
+Langzeitkontoguthaben werden in Abweichung von den Artikeln 136c, 150 und
+160c PV übertragen. Für das Gehalt gelten nach den Anpassungen aufgrund
+des generellen und des individuellen Gehaltsaufstiegs die Absätze 3 und 4.
+2
+
+Zuständig für die Anpassungen auf den 1. Januar 2023 sind:
+
+a
+
+die Bildungs- und Kulturdirektion für die Anpassung der Arbeitsverhältnisse mit der Gesamtleiterin oder dem Gesamtleiter des HSM,
+b
+das Amt für Kindergarten, Volksschule und Beratung für die Anpassung
+der Arbeitsverhältnisse mit den übrigen Mitarbeiterinnen und Mitarbeitern
+des HSM.
+3
+Ist mit der Anpassung eines Arbeitsverhältnisses eine Höhereinreihung verbunden, so wird das Gehalt auf diesen Zeitpunkt erhöht.
+4
+
+Ist mit der Anpassung des Arbeitsverhältnisses eine Tiefereinreihung verbunden, so richtet sich das Verfahren nach den Grundsätzen von Artikel 43 PV.
+Art. T1-4 * Überführung der Arbeitsverhältnisse der Lehrkräfte
+1
+Die Überführung der Arbeitsverhältnisse der Lehrkräfte des HSM in ein Anstellungsverhältnis nach der Gesetzgebung über die Anstellung der Lehrkräfte
+richtet sich nach den Artikeln T3-1 und T3-2 der Verordnung vom 28. März
+2007 über die Anstellung der Lehrkräfte (LAV) 2).
+
+1)
+2)
+
+BSG 153.011.1
+BSG 430.251.0
+
+152.221.181
+
+12
+
+Art. T1-5 * Anwendbares Recht
+1
+Die Änderung von Artikel 10 Absatz 2 ist ab dem 1. Januar 2023 anwendbar.
+
+Bern, 27. November 2002
+
+Im Namen des Regierungsrates
+Die Präsidentin: Zölch-Balmer
+Der Staatsschreiber: Nuspliger
+
+13
 
 152.221.181
 
@@ -774,7 +836,7 @@ Beschluss
 23.10.2019
 23.10.2019
 
-12
+14
 Inkrafttreten
 01.06.2011
 01.06.2011
@@ -963,7 +1025,7 @@ BAG-Fundstelle
 19-056
 19-056
 
-13
+15
 Beschluss
 23.10.2019
 23.10.2019
@@ -982,6 +1044,15 @@ Beschluss
 23.10.2019
 10.11.2021
 02.02.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
 
 152.221.181
 Inkrafttreten
@@ -1002,6 +1073,15 @@ Inkrafttreten
 01.01.2020
 01.01.2022
 01.03.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
 
 Element
 Art. 10 Abs. 1, d
@@ -1021,6 +1101,15 @@ Art. 15 Abs. 1, h
 Anhang 1
 Art. 10 Abs. 1, g
 Art. 5 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 2, a
+Art. 10 Abs. 2, b
+Titel T1
+Art. T1-1
+Art. T1-2
+Art. T1-3
+Art. T1-4
+Art. T1-5
 
 Änderung
 geändert
@@ -1040,6 +1129,15 @@ eingefügt
 Inhalt geändert
 aufgehoben
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 19-056
@@ -1059,10 +1157,19 @@ BAG-Fundstelle
 19-056
 21-112
 22-010
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
 
 152.221.181
 
-14
+16
 
 Änderungstabelle - nach Artikel
 Element
@@ -1285,7 +1392,7 @@ BAG-Fundstelle
 11-53
 11-53
 
-15
+17
 Element
 Art. 9 Abs. 1, q
 Art. 9 Abs. 1, q
@@ -1312,6 +1419,9 @@ Art. 10 Abs. 1, g
 Art. 10 Abs. 1, g
 Art. 10 Abs. 2
 Art. 10 Abs. 2
+Art. 10 Abs. 2
+Art. 10 Abs. 2, a
+Art. 10 Abs. 2, b
 Art. 10 Abs. 3
 Art. 11
 Art. 11 Abs. 1
@@ -1329,9 +1439,6 @@ Art. 11 Abs. 2
 Art. 11 Abs. 3
 Art. 12 Abs. 1, a
 Art. 12 Abs. 1, a
-Art. 12 Abs. 1, b
-Art. 12 Abs. 1, c
-Art. 12 Abs. 1, d
 
 152.221.181
 Beschluss
@@ -1360,6 +1467,9 @@ Beschluss
 10.11.2021
 28.05.2008
 23.10.2019
+06.04.2022
+06.04.2022
+06.04.2022
 28.05.2008
 23.10.2019
 23.10.2019
@@ -1377,9 +1487,6 @@ Beschluss
 30.06.2004
 05.03.2008
 23.10.2019
-05.03.2008
-23.10.2019
-05.03.2008
 
 Inkrafttreten
 01.09.2004
@@ -1407,6 +1514,9 @@ Inkrafttreten
 01.01.2022
 01.08.2008
 01.01.2020
+01.05.2022
+01.05.2022
+01.05.2022
 01.08.2008
 01.01.2020
 01.01.2020
@@ -1424,9 +1534,6 @@ Inkrafttreten
 01.09.2004
 01.05.2008
 01.01.2020
-01.05.2008
-01.01.2020
-01.05.2008
 
 Änderung
 geändert
@@ -1454,6 +1561,9 @@ eingefügt
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 Titel geändert
 geändert
@@ -1471,9 +1581,6 @@ geändert
 aufgehoben
 geändert
 geändert
-geändert
-geändert
-aufgehoben
 
 BAG-Fundstelle
 04-55
@@ -1501,6 +1608,9 @@ BAG-Fundstelle
 21-112
 08-63
 19-056
+22-037
+22-037
+22-037
 08-63
 19-056
 19-056
@@ -1518,12 +1628,12 @@ BAG-Fundstelle
 04-55
 08-32
 19-056
-08-32
-19-056
-08-32
 
 152.221.181
 Element
+Art. 12 Abs. 1, b
+Art. 12 Abs. 1, c
+Art. 12 Abs. 1, d
 Art. 12 Abs. 1, e
 Art. 12 Abs. 2
 Art. 13
@@ -1538,12 +1648,21 @@ Art. 16 Abs. 1, c
 Art. 16 Abs. 1, d
 Art. 16 Abs. 2
 Art. 16 Abs. 3
+Titel T1
+Art. T1-1
+Art. T1-2
+Art. T1-3
+Art. T1-4
+Art. T1-5
 Anhang 1
 Anhang 1
 Anhang 1
 
-16
+18
 Beschluss
+05.03.2008
+23.10.2019
+05.03.2008
 05.03.2008
 05.03.2008
 25.05.2011
@@ -1558,11 +1677,20 @@ Beschluss
 17.09.2003
 25.05.2011
 25.05.2011
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
 17.09.2003
 30.06.2004
 23.10.2019
 
 Inkrafttreten
+01.05.2008
+01.01.2020
+01.05.2008
 01.05.2008
 01.05.2008
 01.06.2011
@@ -1577,11 +1705,20 @@ Inkrafttreten
 01.01.2004
 01.06.2011
 01.06.2011
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
 01.01.2004
 01.09.2009
 01.01.2020
 
 Änderung
+geändert
+geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -1596,11 +1733,20 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+08-32
+19-056
+08-32
 08-32
 08-32
 11-53
@@ -1615,6 +1761,12 @@ BAG-Fundstelle
 03-88
 11-53
 11-53
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
 03-88
 04-55
 19-056
