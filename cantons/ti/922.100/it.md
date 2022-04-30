@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "922.100"
 title: "Legge sulla caccia e la protezione dei mammiferi e degli uccelli selvatici"
 lang: "it"
-version: "2021-06-18"
-source: "https://www.lexfind.ch/tolv/206888/it"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215442/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20414"
 format: "pdf"
 ---
 
 922.100
-
 Legge
 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici
 (dell’11 dicembre 1990)
@@ -61,6 +60,7 @@ Patente
 1L’esercizio della caccia è vincolato al possesso della patente.
 Art. 5
 2La patente è individuale, non trasferibile, valida per il relativo periodo venatorio.
+3Il rilascio della patente è subordinato al superamento dell’esame di abilitazione nel Cantone.
 RS 922.0
 RS 922.01
 3 Art. modificato dalla L 4.12.2007; in vigore dal 1.3.2008 - BU 2008, 121.
@@ -70,7 +70,6 @@ RS 922.01
 1
 
 922.100
-3Il rilascio della patente è subordinato al superamento dell’esame di abilitazione nel Cantone.
 4È rilasciata dal Municipio del Comune di domicilio del richiedente o dal Dipartimento se il richiedente
 
 è domiciliato in altro Cantone od all’estero.
@@ -128,6 +127,7 @@ Registrazione, controllo
 Art. 11
 Il cacciatore è tenuto a registrare la selvaggina da lui uccisa e a permetterne il controllo,
 secondo le norme fissate dal Consiglio di Stato.
+
 Art. modificato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
 Art. modificato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282; precedente modifica: BU 1999,
 42.
@@ -138,7 +138,6 @@ Art. modificato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282; prece
 2
 
 922.100
-
 Tasse
 Art. 127 1Il rilascio della patente è vincolato al pagamento delle seguenti tasse:
 a) caccia alta
@@ -187,6 +186,8 @@ b) autorizzare, previo consenso dell’Ufficio federale delle foreste e della pr
 la caccia ad animali protetti, se ciò fosse necessario per la tutela del biotopo o per la
 conservazione della diversità delle specie.
 Armi e munizioni
+1Le seguenti armi e munizioni sono autorizzate:
+Art. 18
 Art. modificato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
 Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 80.
 9 Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 80.
@@ -197,9 +198,9 @@ Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 80.
 3
 
 922.100
-1Le seguenti armi e munizioni sono autorizzate:
-Art. 18
-a) fucile a palla, di calibro non inferiore a 7 mm o a 270 millesimi di pollice (misura inglese) ad un
+a)
+
+fucile a palla, di calibro non inferiore a 7 mm o a 270 millesimi di pollice (misura inglese) ad un
 sol colpo, senza magazzino o con magazzino bloccato;11
 b) fucile a pallini di calibro 12 al massimo e 20 al minimo (misura inglese):
 - a due canne e un solo colpo per canna, oppure
@@ -210,7 +211,6 @@ I pallini non devono essere di diametro superiore a 4,5 mm (00).
 c) fucile calibro 12 (misura inglese) con palla asciutta (brenneke).
 2Il Consiglio di Stato può stabilire norme per il controllo, l’uso e la detenzione di armi e munizioni,
 nonchè prescrivere il tipo di arma e munizioni per determinate cacce.
-
 Mezzi e metodi ausiliari proibiti
 Art. 19
 Oltre ai mezzi e metodi ausiliari proibiti dalla legislazione federale, nell’esercizio della
@@ -249,6 +249,7 @@ Sentito il parere delle associazioni e dei servizi statali interessati, il Consi
 istituisce bandite di caccia e riserve ornitologiche. Ne fissa la delimitazione, l’adeguata gestione e
 vigilanza, la durata, le norme di transito e di comportamento.
 Disturbi
+
 Lett. modificata dalla L 14.12.1998; in vigore dal 12.2.1999 - BU 1999, 42.
 Cpv. modificato dalla L 24.2.2021; in vigore dal 18.6.2021 - BU 2021, 191.
 13 Cpv. introdotto dalla L 4.12.2007; in vigore dal 1.3.2008 - BU 2008, 121.
@@ -474,39 +475,48 @@ e) eventuali devoluzioni del Cantone.
 Capitolo ottavo
 Norme penali
 Contravvenzioni
+1Chi, intenzionalmente o per negligenza, contravviene alla presente legge e alle relative
 Art. 41
-Chi, intenzionalmente o per negligenza, contravviene alla presente legge e alle relative
 norme di applicazione è punibile con una multa fino a fr. 20 000.-. Il tentativo e la complicità sono
 punibili.
+2Sono fatte salve le contravvenzioni soggette alla procedura della multa disciplinare.29
+Multe disciplinari: principio, competenza e procedura
+Art. 41a30 1Il Consiglio di Stato elenca le fattispecie contravvenzionali punite con multa disciplinare
+e stabilisce l’importo delle multe.
+2Le multe disciplinari sono riscosse dalla polizia della caccia.
+3Per la procedura si applica la legislazione federale in materia di multe disciplinari.
 Autodenuncia
 Art. 42
 Il cacciatore che ha abbattuto per lieve negligenza un capo di selvaggina del quale non è
 permessa la caccia, non viene punito se ha sollecitamente:
 a) autodenunciato l’abbattimento illecito ai locali agenti della polizia della caccia;
-b) consegnato il capo di selvaggina, compreso il trofeo; e se nel corso degli ultimi 5 anni non ha già
-beneficiato dell’impunità concessa dal presente articolo.
-Ritiro della patente
-Art. 4329 Oltre ai casi previsti dalla legge federale sulla caccia, la patente è ritirata dall’Autorità
-giudicante in caso di grave o reiterata violazione della legislazione cantonale.
-Competenza e procedura
 
 Lett. modificata dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
 Lett. introdotta dalla L 21.4.1998; in vigore dal 1.3.1999 - BU 1999, 74.
 28 Cpv. modificato dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
-29 Art. modificato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
+29 Cpv. introdotto dalla L 13.12.2021; in vigore dal 1.5.2022 - BU 2022, 96.
+30 Art. introdotto dalla L 13.12.2021; in vigore dal 1.5.2022 - BU 2022, 96.
 26
 27
 
 8
 
 922.100
+b)
+
+consegnato il capo di selvaggina, compreso il trofeo; e se nel corso degli ultimi 5 anni non ha già
+beneficiato dell’impunità concessa dal presente articolo.
+
+Ritiro della patente
+Art. 4331 Oltre ai casi previsti dalla legge federale sulla caccia, la patente è ritirata dall’Autorità
+giudicante in caso di grave o reiterata violazione della legislazione cantonale.
+Competenza e procedura
 1I reati elencati all’art. 17 della legge federale sulla caccia sono perseguiti e giudicati
 Art. 44
 dall’Autorità giudiziaria.
 2Gli altri reati di caccia previsti dalla legge federale sulla caccia e le contravvenzioni di diritto cantonale
 sono perseguiti e giudicati dal Dipartimento in applicazione alle norme della legge di procedura per le
-contravvenzioni del 20 aprile 2010.30
-
+contravvenzioni del 20 aprile 2010.32
 Risarcimento per danni causati al patrimonio faunistico
 1Chi contravviene alle disposizioni federali o cantonali è tenuto al risarcimento del danno.
 Art. 45
@@ -523,12 +533,12 @@ Art. 47
 confisca degli animali illegalmente catturati od uccisi, imbalsamati, offerti in vendita, venduti,
 comperati, trasportati, importati, in fase di importazione o transito, come pure indipendentemente dalla
 proprietà, delle armi, delle munizioni, dei mezzi ausiliari proibiti per la caccia, dei registri e degli arnesi
-di cattura illegalmente adoperati o destinati all’esercizio della caccia od al bracconaggio.31
+di cattura illegalmente adoperati o destinati all’esercizio della caccia od al bracconaggio.33
 2L’Autorità competente può ordinare che gli oggetti confiscati siano resi inservibili o distrutti.
 Capitolo nono
 Ricorsi
 Ricorso
-Art. 4832 1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato; è riservata la
+Art. 4834 1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato; è riservata la
 regolamentazione prevista al capitolo ottavo.
 2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale amministrativo cantonale.
 3È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.
@@ -536,7 +546,7 @@ Capitolo decimo
 Disposizioni transitorie
 Art. 49
 
-…33
+…35
 
 Eccezione per stranieri
 1La patente viene rilasciata allo straniero domiciliato all’estero che ha superato l’esame
@@ -545,6 +555,19 @@ dopo il 1° gennaio 1981, nonché allo straniero domiciliato all’estero che ha
 una volta dal 1981 al 1990. È riservato quanto previsto dall’art. 7 lett. b).
 2Il rilascio della patente è subordinato al pagamento di una tassa tripla della tariffa più alta di ogni
 singola categoria.
+Art. modificato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
+Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; precedenti modifiche: BU 2004,
+389; BU 2007, 19.
+33 Cpv. modificato dalla L 12.5.2009; in vigore dal 31.8.2009 - BU 2009, 301.
+34 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 478 e 482.
+35 Art. abrogato dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
+31
+32
+
+9
+
+922.100
+
 Abrogazione
 Art. 51
 
@@ -553,24 +576,15 @@ La legge cantonale sulla caccia e la protezione degli uccelli del 7 luglio 1964 
 Pubblicazione, entrata in vigore
 Art. 52
 Decorsi i termini per l’esercizio del diritto di referendum ed ottenuta l’approvazione del
-Consiglio federale34 in conformità con l’art. 25 cpv. 2 della legge federale sulla caccia, il Consiglio di
-
-30 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; precedenti modifiche: BU 2004,
-389; BU 2007, 19.
-31 Cpv. modificato dalla L 12.5.2009; in vigore dal 31.8.2009 - BU 2009, 301.
-32 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 478 e 482.
-33 Art. abrogato dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
-34 Approvazione federale: 22 aprile 1991.
-
-9
-
-922.100
+Consiglio federale36 in conformità con l’art. 25 cpv. 2 della legge federale sulla caccia, il Consiglio di
 Stato ordina la pubblicazione della presente legge nel Bollettino ufficiale delle leggi e degli atti
-esecutivi e ne fissa la data d’entrata in vigore.35
+esecutivi e ne fissa la data d’entrata in vigore.37
 Pubblicata nel BU 1991, 231.
 
-35
+36
+37
 
 10
 
+Approvazione federale: 22 aprile 1991.
 Entrata in vigore: 1° settembre 1991 - BU 1991, 240.
