@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "505.12"
 title: "Verordnung über Massnahmen für Publikumsanlässe im Zusammenhang mit Covid-19"
 lang: "de"
-version: "2021-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/505.12/versions/3062/show_as_json"
+version: "2022-05-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/505.12/versions/3289/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33533"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen für Publikumsanlässe im Zusammenhang mit Covid-
 
 (Schutzschirmverordnung BL)
 
-Vom 29.06.2021 (Stand 01.07.2021)
+Vom 29.06.2021 (Stand 01.05.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### § 3 Anforderungen an die Veranstaltungen
 
-<sup>1</sup> In Abweichung zur Covid-19-Verordnung Publikumsanlässe werden Veranstaltungen von überkantonaler Bedeutung unterstützt, deren Durchführungen zwischen dem 20. August 2021 und dem 30. April 2022 im Kanton Basel-Landschaft geplant sind.
+<sup>1</sup> In Abweichung zur Covid-19-Verordnung Publikumsanlässe werden Veranstaltungen von überkantonaler Bedeutung unterstützt, deren Durchführungen zwischen dem 20. August 2021 und dem 31. Dezember 2022 im Kanton Basel-Landschaft geplant sind. \*
 
 <sup>2</sup> Die Veranstaltungen müssen:
 
@@ -95,7 +95,7 @@ beschliesst:
 
 ###### § 8 Frist zur Gesuchseinreichung
 
-<sup>1</sup> Gesuche um Zusicherung der Beteiligung an den ungedeckten Kosten können bis spätestens 28. Februar 2022 eingereicht werden. Verspätet eingereichte Gesuche werden ohne weitere Begründung abgelehnt.
+<sup>1</sup> Gesuche um Zusicherung der Beteiligung an den ungedeckten Kosten können bis spätestens am 31. Oktober 2022 eingereicht werden. Verspätet eingereichte Gesuche werden ohne weitere Begründung abgelehnt. \*
 
 ###### § 9 Entscheide nach dieser Verordnung
 
@@ -123,12 +123,16 @@ GS 2021.061
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 29.06.2021 | 01.07.2021 | Erlass | Erstfassung | GS 2021.061 |
+| 22.03.2022 | 01.05.2022 | § 3 Abs. 1 | geändert | GS 2022.042 |
+| 22.03.2022 | 01.05.2022 | § 8 Abs. 1 | geändert | GS 2022.042 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 29.06.2021 | 01.07.2021 | Erstfassung | GS 2021.061 |
+| § 3 Abs. 1 | 22.03.2022 | 01.05.2022 | geändert | GS 2022.042 |
+| § 8 Abs. 1 | 22.03.2022 | 01.05.2022 | geändert | GS 2022.042 |
 
 [^1]: SGS 100
 [^2]: SR 818.102
