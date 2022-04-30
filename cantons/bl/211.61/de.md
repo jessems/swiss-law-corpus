@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.61"
 title: "Grundbuchverordnung Basel-Landschaft"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/208608/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/252432/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2879"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ format: "pdf"
 1
 
 Grundbuchverordnung Basel-Landschaft (GBV BL)
-Vom 6. November 2018 (Stand 1. Oktober 2020)
-
+Vom 6. November 2018 (Stand 1. Mai 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 154 Abs. 4 des Gesetzes vom 16. November 20062) über
@@ -72,7 +71,7 @@ Die Adressen der im Grundbuch eingetragenen Personen können vom Kantonalen Pers
 2
 Das informatisierte Grundbuch darf mit den Geodiensten und Applikationen
 gemäss § 26 Abs. 1 der Kantonalen Verordnung über Geoinformation vom
-17. Juni 20081) verknüpft werden. *
+17. Juni 20083) verknüpft werden. *
 3
 Der Informationsaustausch zwischen der amtlichen Vermessung und dem
 Grundbuch wird beidseitig über die digitale Datenschnittstelle der amtlichen
@@ -81,7 +80,7 @@ Vermessung und dem Grundbuch (AVGBS) vollzogen.
 Personendaten
 1
 Die Angaben im Anmeldungsbeleg gemäss Art. 51 der Grundbuchverordnung
-(GBV) vom 23. September 20112) können elektronisch gespeichert werden. *
+(GBV) vom 23. September 20114) können elektronisch gespeichert werden. *
 § 7
 Meldung von Systemänderungen
 1
@@ -105,8 +104,8 @@ Serienabfragen sind unzulässig.
 Der elektronische Zugang zu Personendaten im Sinne von Art. 26 Abs. 1
 Bst. a GBV ist auf Antrag der betroffenen Person zu sperren.
 
-1) SGS 211.58
-2) SR 211.432.1
+3) SGS 211.58
+4) SR 211.432.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -125,6 +124,8 @@ im Abrufverfahren gewährt.
 2
 Die Sicherheitsdirektion setzt einen privaten Aufgabenträger ein, um den Zugriff auf die Daten des Grundbuchs im Abrufverfahren zu gewährleisten. Sie
 schliesst mit diesem einen Rahmenvertrag ab.
+2bis
+Zusätzlich können auch kantonseigene Auskunftsportale eingesetzt werden. *
 3
 Die Sicherheitsdirektion schliesst Vereinbarungen ab mit den:
 a.
@@ -132,10 +133,10 @@ a.
 b.
 kantonalen Gerichten;
 c. * Dienstzweigen der Gemeinden und den Gemeindekooperationen gemäss
-§ 34 des Gesetzes vom 28. Mai 19701) über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz).
+§ 34 des Gesetzes vom 28. Mai 19705) über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz).
 4
-Der private Aufgabenträger schliesst direkt mit den übrigen Benutzerinnen
-und Benutzern Vereinbarungen ab.
+Mit den übrigen Personen und Behörden schliesst der private Aufgabenträger
+für den Zugang zu seinem Auskunftsportal direkt Vereinbarungen ab. *
 5
 Zugriffe werden vom Auskunftssystem automatisch protokolliert. Die Protokolle werden während 2 Jahren aufbewahrt.
 § 10
@@ -147,13 +148,26 @@ Gemeindekooperationen
 Die Sicherheitsdirektion bewilligt den erweiterten Zugang auf die Daten des
 Grundbuchs aufgrund eines schriftlichen und begründeten Gesuchs.
 2
-Die Zugriffsberechtigungen werden den Benutzerinnen und Benutzern gestützt auf Anhang I gewährt.
+Die Zugriffsberechtigungen werden den Benutzerinnen und Benutzern gestützt auf Anhang I gewährt. Vorbehalten bleibt Abs. 2bis. *
+2bis
+Beim Abruf von Eigentumslisten wird der Zugriff auf die Daten gemäss
+Art. 26 Abs. 1 Bst. a GBV beschränkt. *
 3
 Mit der Bewilligung des erweiterten Zugangs werden Benutzerkonten vergeben. Diese müssen auf natürliche Personen lauten und dürfen nur von diesen
 genutzt werden.
 4
 Die Sicherheitsdirektion legt die Art und Weise der Benutzeridentifikation sowie die Anforderungen an das Passwort gemäss Informationssicherheitskonzept (ISK BL) fest.
-5
+
+5) SGS 180
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2019.004
+
+211.61
+
+4
+
 Die Inhaberinnen und Inhaber der Bewilligung haben sämtliche Massnahmen
 zur Einhaltung der datenschutzrechtlichen Bestimmungen zu treffen. Insbesondere haben sie folgende Pflichten:
 a.
@@ -162,27 +176,15 @@ Daten nicht unbefugten Dritten zugänglich gemacht werden.
 b.
 Sie bringen dem Personal die mit der Bewilligung verbundenen Auflagen
 zur Kenntnis und sorgen für deren Einhaltung.
-
-1) SGS 180
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2019.004
-
-4
-
-211.61
-
 c.
-
 Sie führen eine Liste der Benutzerkonten und stellen diese der Sicherheitsdirektion einmal jährlich zu.
+d.
 Sie melden der Sicherheitsdirektion umgehend Mutationen, insbesondere
 Austritte und Funktionsänderungen ihrer Mitarbeitenden.
+e.
 Sie erteilen der Sicherheitsdirektion die erforderlichen Auskünfte und
 gewähren ihr Einsicht in die erforderlichen Unterlagen.
-
-d.
-e.
+5
 
 § 11
 Wirkung der Datenbezüge
@@ -213,6 +215,15 @@ erweiterten Zugangs durch unberechtigte Dritte ist verboten.
 Handänderungsanzeigen
 1
 Handänderungsanzeigen werden elektronisch erstellt und übermittelt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2019.004
+
+5
+
+211.61
+
 § 14
 Elektronischer Geschäftsverkehr
 1
@@ -223,22 +234,13 @@ Grundbuchamts an die beteiligten Parteien gemäss Art. 38 GBV.
 3
 Der Geschäftsverkehr mit dem Grundbuchamt erfolgt entweder vollständig in
 Papierform oder vollständig in elektronischer Form.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2019.004
-
-5
-
-211.61
-
 4
-
 Zu einer elektronischen Eingabe gehörende Papierschuldbriefe sind unter Angabe der elektronischen Referenznummer innert 10 Tagen nachzureichen.
 § 15
 Übermittlung
 1
 Der elektronische Geschäftsverkehr mit dem Grundbuchamt wird mit den Personen und Behörden mit erweitertem Zugang gemäss Art. 28 ff. GBV über eine
-Zustellplattform gemäss Art. 2 und 4 der Verordnung vom 18. Juni 20101) über
+Zustellplattform gemäss Art. 2 und 4 der Verordnung vom 18. Juni 20106) über
 die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie
 von Schuldbetreibungs- und Konkursverfahren bzw. gemäss Art. 40 Abs. 2
 GBV über eine anerkannte alternative Übermittlungsplattform abgewickelt. *
@@ -269,8 +271,7 @@ Die kantonale Verwaltung und die kantonalen Gerichte sowie die Dienstzweige der 
 4
 Der Zugriff auf die rechtswirksamen Daten des Hauptbuches nach § 8a ist
 kostenlos. *
-
-1) SR 272.1
+6) SR 272.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -280,8 +281,8 @@ GS 2019.004
 
 6
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -335,7 +336,7 @@ geändert
 
 01.05.2019
 
-§ 9 Abs. 3, lit. c.
+§ 9 Abs. 3, Bst. c.
 
 geändert
 
@@ -410,6 +411,56 @@ Anhang I
 Inhalt geändert
 
 GS 2021.074
+
+01.02.2022
+
+01.05.2022
+
+§ 9 Abs. 2bis
+
+eingefügt
+
+GS 2022.046
+
+01.02.2022
+
+01.05.2022
+
+§ 9 Abs. 4
+
+geändert
+
+GS 2022.046
+
+01.02.2022
+
+01.05.2022
+
+§ 10 Abs. 2
+
+geändert
+
+GS 2022.046
+
+01.02.2022
+
+01.05.2022
+
+§ 10 Abs. 2bis
+
+eingefügt
+
+GS 2022.046
+
+01.02.2022
+
+01.05.2022
+
+Anhang I
+
+Inhalt geändert
+
+GS 2022.046
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -419,10 +470,10 @@ GS 2019.004
 
 7
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -480,7 +531,17 @@ eingefügt
 
 GS 2020.068
 
-§ 9 Abs. 3, lit. c.
+§ 9 Abs. 2bis
+
+01.02.2022
+
+01.05.2022
+
+eingefügt
+
+GS 2022.046
+
+§ 9 Abs. 3, Bst. c.
 
 26.03.2019
 
@@ -489,6 +550,36 @@ GS 2020.068
 geändert
 
 2019.018
+
+§ 9 Abs. 4
+
+01.02.2022
+
+01.05.2022
+
+geändert
+
+GS 2022.046
+
+§ 10 Abs. 2
+
+01.02.2022
+
+01.05.2022
+
+geändert
+
+GS 2022.046
+
+§ 10 Abs. 2bis
+
+01.02.2022
+
+01.05.2022
+
+eingefügt
+
+GS 2022.046
 
 § 15 Abs. 1
 
@@ -550,16 +641,27 @@ Inhalt geändert
 
 GS 2021.074
 
+Anhang I
+
+01.02.2022
+
+01.05.2022
+
+Inhalt geändert
+
+GS 2022.046
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2019.004
 
 Anhang I:
-1. Benutzerrollen
+
 Den Ämtern und Dienststellen der kantonalen Verwaltung und kantonalen Gerichten sowie den Dienstzweigen der
-Gemeinden und Gemeindeverbänden wird jeweils zur Erfüllung ihrer gesetzlichen Aufgaben eine der
-nachstehenden Benutzerrollen zugeteilt:
-Abfragerechte auf Daten des Grundbuchs:
+Gemeinden und Gemeindeverbänden wird jeweils zur Erfüllung ihrer gesetzlichen Aufgaben eine der nachstehenden
+Rollen und Suchfunktionen sowie optional Zusatzrollen zugeteilt:
+Rollen
+R1 R2 R3
 Anzeigen von Daten aus dem Grundbuch
 Eigentum
 Dominierte Grundstücke
@@ -570,37 +672,11 @@ Vormerkungen
 Anmerkungen
 Pendente Tagebucheinträge
 
-Benutzerrolle
-1 2 3 4 5
 x
 x
 x
 x
 
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-
-x
-x
-x
-x
-
-x
-
-6
-
-x
-x
-x
 x
 x
 x
@@ -630,58 +706,53 @@ x
 x
 
 x
+x
 
 Anzeigen aus Daten aus Hilfsregistern
 Korrespondenzadresse
+Steuer- und Versicherungswert zum Grundstück (wo verfügbar)
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-
-x
-x
-
+Suche
+S1 S2 S3
 Suchfunktionen
 Grundstückbezogene Suche
-Personenbezogene Suche
+Personenbezogene Suche (via Name, Firma oder UID)
+Suche ehemaliger Eigentümer
 
-2. Zugriffsberechtigungen
+x
+
+x
+x
+
+x
+x
+x
+
+Zusatzrollen
+
+Anzeige von Daten aus dem Grundbuch
+Ehemalige Eigentümer
+Belege (wo verfügbar)
+
+Z1 Z2
+x
+
+x
+
 Den Ämtern und Dienststellen der kantonalen Verwaltung und kantonalen Gerichten sowie den Dienstzweigen der
 Gemeinden und Gemeindeverbänden werden die nachstehenden Zugriffsrechte gewährt:
-Benutzerrollen
-1 2 3 4 5 6
+Rollen
+
+Zusatzrollen
+
+Suche
+
+R1 R2 R3 S1 S2 S3 Z1 Z2
 Kantonale Verwaltung
 Volkswirtschafts- und Gesundheitsdirektion
 Generalsekretariat
 Amt für Geoinformation
 Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)
-
-x
-x
-x
-x
-x
-
 Amt für Wald beider Basel
 Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung
 Landwirtschaftliche Kreditkasse
@@ -691,9 +762,10 @@ Schlichtungsstelle für Mietangelegenheiten
 x
 x
 x
+x
+x
+x
 
-Benutzerrollen
-1 2 3 4 5 6
 Sicherheitsdirektion
 Generalsekretariat
 Rechtsdienst von Regierungsrat und Landrat
@@ -706,9 +778,7 @@ Staatsanwaltschaft
 x
 x
 x
-x
-x
-x
+
 x
 
 Bildungs-, Kultur- und Sportdirektion
@@ -717,14 +787,18 @@ Amt für Kultur
 
 x
 x
+x
+x
+
+x
+x
 
 Finanz- und Kirchendirektion
 Generalsekretariat
 Steuerverwaltung
 Kantonales Sozialamt
-Statistisches Amt
+Amt für Daten und Statistik
 
-x
 x
 x
 x
@@ -752,7 +826,6 @@ x
 x
 x
 x
-x
 
 Kantonale Anstalten / Institutionen / Besondere Behörden
 Landeskanzlei
@@ -767,23 +840,85 @@ x
 x
 x
 x
-x
 
 Gerichte / weitere Behörden
 Kantonsgericht
 Zivilkreisgerichte
 Steuer- und Enteignungsgericht
 Zwangsmassnahmengericht
-Dienstzweige der Gemeinden und Gemeindeverbände
+Dienstzweige der Gemeinden und Gemeindekooperationen
 Notariat der Gemeinde Muttenz
 Sonderfälle
 Stiftung Kirchengut BL
+
+x
+
+x
+x
+x
+
+x
 
 x
 x
 x
 x
 x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+
+x
+x
+
 x
 
 x
