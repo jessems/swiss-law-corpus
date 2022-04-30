@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/518"
 title: "Verordnung des EJPD vom 13. August 2015 über die dem Zustimmungsverfahren unterliegenden ausländerrechtlichen Bewilligungen und Vorentscheide"
 short: "ZV-EJPD"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/518/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2015-518-20210101-de-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/518/20220501/de/xml/fedlex-data-admin-ch-eli-cc-2015-518-20220501-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Verordnung des EJPD<br>über die dem Zustimmungsverfahren unterliegenden ausländerrechtlichen Bewilligungen und Vorentscheide
 
-(Verordnung des EJPD über das ausländerrechtliche Zustimmungsverfahren, ZV-EJPD)**[^1]**
+(Verordnung des EJPD über das ausländerrechtliche Zustimmungsverfahren, ZV-EJPD)[^1]
 
-vom 13. August 2015 (Stand am 1. Januar 2021)
+vom 13. August 2015 (Stand am 1. Mai 2022)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
@@ -54,7 +54,7 @@ Dem SEM ist zur Zustimmung zu unterbreiten:
 - d. die vorzeitige Erteilung der Niederlassungsbewilligung nach Artikel 34 Absätze 3 und 4 AIG;
 - e. die sofortige Erteilung der Niederlassungsbewilligung an Professorinnen und Professoren;
 - f.[^7] die Erteilung einer Aufenthaltsbewilligung gestützt auf Artikel 8 der Konvention vom 4. November 1950[^8] zum Schutze der Menschenrechte und Grundfreiheiten;
-- g.[^9] die Erteilung einer Aufenthaltsbewilligung zur Ersetzung einer widerrufenen Niederlassungsbewilligung (Art. 63 Abs. 2 AIG).
+- g.[^9] ….
 
 ###### Art. 4 Verlängerung von Aufenthaltsbewilligungen in speziellen Fällen
 
@@ -112,7 +112,7 @@ Diese Verordnung tritt am 1. September 2015 in Kraft.
 [^6]: Fassung gemäss Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
 [^7]: Eingefügt durch Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
 [^8]: SR 0.101
-[^9]: Eingefügt durch Ziff. I der V des EJPD vom 28. Okt. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4743).
+[^9]: Eingefügt durch Ziff. I der V des EJPD vom 28. Okt. 2020 (AS 2020 4743). Aufgehoben durch Ziff. I der V des EJPD vom 6. April 2022, mit Wirkung seit 1. Mai 2022 (AS 2022 238).
 [^10]: Fassung gemäss Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
 [^11]: Fassung gemäss Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
 [^12]: Eingefügt durch Ziff. I der V des EJPD vom 19. März 2018, in Kraft seit 15. April 2018 (AS 2018 1237).
