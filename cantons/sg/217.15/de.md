@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.15"
 title: "Universitätsstatut"
 lang: "de"
-version: "2020-05-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.15/versions/2925/show_as_json"
+version: "2022-05-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.15/versions/3346/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14898"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Universitätsstatut
 
 (US)
 
-vom 25.10.2010 (Stand 01.05.2020)
+vom 25.10.2010 (Stand 01.05.2022)
 
 Der Universitätsrat der Universität St.Gallen
 
@@ -169,7 +169,7 @@ als Statut:[^2]
 
 <sup>1</sup> Die Unterrichtssprache ist deutsch. In einzelnen Lehrveranstaltungen, Studienschwerpunkten und Programmen kann der Unterricht gemäss Grundlehrplan ab dem fünften Semester in einer anderen Landessprache oder, soweit in einem Fachbereich in Lehre und Forschung üblich, in Englisch durchgeführt werden. Ein entsprechender Unterricht ist auch in einem früheren Semester möglich, wenn ein ebenbürtiges Lehrangebot in deutscher Sprache besteht. Im Studienschwerpunkt Informatik ist die Unterrichtssprache teilweise Englisch.\*
 
-<sup>2</sup> Im Wahl- und Pflichtwahlbereich kann der Unterricht in einer andern Landessprache oder in Englisch durchgeführt werden, soweit dies in einem Fachbereich in Lehre und Forschung üblich ist.
+<sup>2</sup> Im Wahl- und Pflichtwahlbereich kann der Unterricht in einer anderen Landessprache oder in Englisch durchgeführt werden, soweit dies in einem Fachbereich in Lehre und Forschung üblich ist.\*
 
 ###### Art. 19 Grade
 
@@ -491,13 +491,29 @@ als Statut:[^2]
 
 <sup>5</sup> Der Senat erlässt Ausführungsbestimmungen.
 
+<sup>6</sup> Für im Rahmen des Dienstverhältnisses oder im Rahmen von wissenschaftlichen Arbeiten der Studierenden entwickelte Computerprogramme ist die Universität allein zur Ausübung der ausschliesslichen Verwendungsbefugnisse berechtigt. Der Arbeitgeber kann solche Programme unter einer Open-Source-Lizenz veröffentlichen.\*
+
+###### Art. 55<sup>bis</sup>\* Diensterfindungen
+
+<sup>1</sup> Die Rechte an Erfindungen, die Universitätsangehörige im Rahmen des Dienstverhältnisses gemacht haben, stehen der Universität zu (Diensterfindung). Sie kann diese im Rahmen von Forschungskooperationen an Dritte abtreten. In diesem Fall behält sie das Recht, die Diensterfindung bei Bedarf unentgeltlich für wissenschaftliche Zwecke zu verwenden.
+
+<sup>2</sup> Erfindungen, die Studierende im Rahmen von wissenschaftlichen Arbeiten gemacht haben, werden wie Diensterfindungen behandelt.
+
+<sup>3</sup> Die Universität beteiligt die Erfinderin oder den Erfinder angemessen am Gewinn.
+
+<sup>4</sup> Diensterfindungen werden möglichst rasch der von der Rektorin oder dem Rektor bestimmten Stelle gemeldet.
+
+<sup>5</sup> Die Patentanmeldung erfolgt durch die Universität. Sofern die Universität auf eine Patentanmeldung verzichtet, kann die Rektorin oder der Rektor die Rechte der Universität an der Diensterfindung schriftlich und in der Regel unentgeltlich an die Erfinderin oder den Erfinder abtreten.
+
+<sup>6</sup> Der Universitätsrat kann auf Antrag des Senats Ausführungsbestimmungen erlassen.
+
 ###### Art. 56 Nebenbeschäftigungen und Verfügbarkeit
 
 <sup>1</sup> Die Dozierenden stellen gemäss ihrem Beschäftigungsgrad ihre Arbeitskraft der Lehre und Forschung sowie der akademischen Selbstverwaltung zur Verfügung. Sie dürfen keine Tätigkeiten ausüben, welche die Erfüllung ihrer Dienstpflicht oder die Unabhängigkeit von Lehre und Forschung beeinträchtigen.
 
-<sup>2</sup> Die Dozierenden melden Nebenbeschäftigungen von Belang und alle Organfunktionen in Organisationen, die einen wirtschaftlichen Zweck verfolgen, der Rektorin oder dem Rektor. Diese oder dieser kann die Betätigung im Fall eines Konfliktes mit den Interessen der Universität untersagen. Die Bestimmung gilt entsprechend für Nebenbeschäftigungen in Non-Profit-Organisationen.
+<sup>2</sup> Der Universitätsrat ernennt eine Kommission für Nebenbeschäftigungen.\*
 
-<sup>3</sup> Der Universitätsrat genehmigt auf Antrag der Rektorin oder des Rektors zeitintensive Nebenbeschäftigungen.
+<sup>3</sup> Der Universitätsrat erlässt Richtlinien für Nebenbeschäftigungen zur Regelung der Einzelheiten.\*
 
 <sup>4</sup> Die Dozierenden sorgen entsprechend ihrem Auftrag an der HSG für ihre Verfügbarkeit.
 
@@ -677,7 +693,7 @@ als Statut:[^2]
 
 ###### Art. 75 Prüfungen
 
-<sup>1</sup> Prüfungen an der Universität kann absolvieren, wer immatrikuliert ist oder aufgrund einer Vereinbarung mit einer andern Bildungsstätte zum Studium an der Universität St.Gallen zugelassen ist.
+<sup>1</sup> Prüfungen an der Universität kann absolvieren, wer immatrikuliert ist oder aufgrund einer Vereinbarung mit einer anderen Bildungsstätte zum Studium an der Universität St.Gallen zugelassen ist.\*
 
 <sup>2</sup> Die Zulassung zu Prüfungen kann abhängig gemacht werden von:
 
@@ -1025,7 +1041,7 @@ als Statut:[^2]
 
 ###### Art. 111 Weitere Kommissionen
 
-<sup>1</sup> Der Senat kann weitere akademische Kommissionen von gesamtuniversitärer Bedeutung einsetzen; insbesondere setzt er eine Internationalisierungskommission ein. Der Senat legt die Zusammensetzung und die Aufgaben dieser Kommissionen fest.
+<sup>1</sup> Der Senat kann weitere akademische Kommissionen von gesamtuniversitärer Bedeutung einsetzen. Der Senat legt die Zusammensetzung und die Aufgaben dieser Kommissionen fest.\*
 
 ###### Art. 112 Ombudsstelle
 
@@ -1269,6 +1285,7 @@ nGS 46–4
 | Art. 15, Abs. 1 | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 15, Abs. 1 | geändert | 2020-023 | 16.03.2020 | 01.05.2020 |
 | Art. 18, Abs. 1 | geändert | 2020-023 | 16.03.2020 | 01.05.2020 |
+| Art. 18, Abs. 2 | geändert | 2022-021 | 07.03.2022 | 01.05.2022 |
 | Art. 19, Abs. 1, a) | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 19, Abs. 1, b) | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 19, Abs. 1, c) | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
@@ -1295,17 +1312,23 @@ nGS 46–4
 | Art. 50, Abs. 3 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
 | Art. 50, Abs. 3 | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 50, Abs. 4 | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 55, Abs. 6 | eingefügt | 2022-021 | 07.03.2022 | 01.05.2022 |
+| Art. 55<sup>bis</sup> | eingefügt | 2022-021 | 07.03.2022 | 01.05.2022 |
+| Art. 56, Abs. 2 | geändert | 2022-021 | 07.03.2022 | 01.05.2022 |
+| Art. 56, Abs. 3 | geändert | 2022-021 | 07.03.2022 | 01.05.2022 |
 | Art. 60, Abs. 1, a<sup>bis</sup>) | eingefügt | 2017-035 | 13.03.2017 | 01.06.2017 |
 | Art. 61, Abs. 1 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
 | Art. 70 | Artikeltitel geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 70a | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 72 | Artikeltitel geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 72a | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 75, Abs. 1 | geändert | 2022-021 | 07.03.2022 | 01.05.2022 |
 | Art. 92, Abs. 1, c<sup>bis</sup>) | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 104, Abs. 1, a<sup>bis</sup>) | eingefügt | 2017-035 | 13.03.2017 | 01.06.2017 |
 | Art. 109 | Artikeltitel geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 110 | Artikeltitel geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 110, Abs. 1, a) | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
+| Art. 111, Abs. 1 | geändert | 2022-021 | 07.03.2022 | 01.05.2022 |
 | Art. 114, Abs. 1, b) | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 114, Abs. 1, c) | eingefügt | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 116, Abs. 2 | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
@@ -1386,6 +1409,13 @@ nGS 46–4
 | 16.03.2020 | 01.05.2020 | Art. 7, Abs. 1 | geändert | 2020-023 |
 | 16.03.2020 | 01.05.2020 | Art. 15, Abs. 1 | geändert | 2020-023 |
 | 16.03.2020 | 01.05.2020 | Art. 18, Abs. 1 | geändert | 2020-023 |
+| 07.03.2022 | 01.05.2022 | Art. 18, Abs. 2 | geändert | 2022-021 |
+| 07.03.2022 | 01.05.2022 | Art. 55, Abs. 6 | eingefügt | 2022-021 |
+| 07.03.2022 | 01.05.2022 | Art. 55<sup>bis</sup> | eingefügt | 2022-021 |
+| 07.03.2022 | 01.05.2022 | Art. 56, Abs. 2 | geändert | 2022-021 |
+| 07.03.2022 | 01.05.2022 | Art. 56, Abs. 3 | geändert | 2022-021 |
+| 07.03.2022 | 01.05.2022 | Art. 75, Abs. 1 | geändert | 2022-021 |
+| 07.03.2022 | 01.05.2022 | Art. 111, Abs. 1 | geändert | 2022-021 |
 
 [^1]: sGS 217.11.
 [^2]: Abgekürzt US. Von der Regierung genehmigt am 23. November 2010; in Vollzug ab 1. Januar 2011.
