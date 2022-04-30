@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213411/fr"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/219711/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10413"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de la loi sur le statut de la fonction publique
 (RSt)
 
 Etat au
-1er janvier 2022
+1er mai 2022
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -361,25 +361,24 @@ Prime de fidélité
 Principe
 
 Art. 2014) 1La prime de fidélité versée aux titulaires de fonctions publiques
-après vingt et trente ans d'activité est égale au treizième du traitement annuel,
-sans les allocations complémentaires et les allocations familiales.
+après vingt, trente et quarante ans d'activité s’élève à 2'000 francs pour un poste
+complet.
 2
 
-Elle s'élève à 6.000 francs au minimum (IPC: novembre 2004) pour un poste
-complet. Les décisions prises par le Conseil d'Etat en vertu de l'article 56 LSt
-s'appliquent au montant minimal de la prime de fidélité.
+Abrogé.
+
 3
 
 Lorsque l'ayant droit n'a pas consacré tout son temps à sa fonction, la prime de
 fidélité est fixée proportionnellement au taux d'activité moyen des dix dernières
 années.
-Le montant de la prime de fidélité calculée selon les modalités ci-dessus s’élève
-à 80% en 2019, à 60% en 2020, à 40% en 2021.
 4
 
-Dès 2022, le montant maximum de la prime de fidélité s’élève à 2.000 francs.
+Abrogé.
 
 5
+
+Abrogé.
 
 Modalités
 d'application
@@ -393,17 +392,17 @@ stagiaire ou d'apprenti-e.
 
 Si un ou une titulaire de fonction publique a obtenu un congé pour se consacrer
 à une autre activité de caractère temporaire, l'activité exercée au service de
+l'Etat, d'un établissement de l'Etat ou d'un établissement d'enseignement public
+avant et après cet événement est considérée comme ininterrompue.
 14)
-15)
 
-Teneur selon A du 4 juillet 2018 (FO 2018 N° 27) avec effet au 1er août 2018
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+Teneur selon A du 4 juillet 2018 (FO 2018 N° 27) avec effet au 1 er août 2018 et A du 11 mai
+2022 (FO 2022 N° 19) avec effet au 1er mai 2022
+15) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 
 5
 
 152.511
-l'Etat, d'un établissement de l'Etat ou d'un établissement d'enseignement public
-avant et après cet événement est considérée comme ininterrompue.
 3
 
 Le versement de la prime de fidélité est suspendu si l'autorité de nomination
@@ -414,18 +413,16 @@ Supplément de
 vacances
 
 Art. 2216) 1Pour autant que la marche du service ne s’y oppose pas, un
-supplément de vacances payées peut être accordé en lieu et place de la prime
-de fidélité aux titulaires qui en font la demande avant l’échéance de la prime.
+supplément de cinq jours de vacances payées peut être accordé en lieu et place
+de la prime de fidélité aux titulaires qui en font la demande au plus tard trois mois
+avant son échéance.
 2
 
-Le supplément peut être de 20 jours en 2018, 16 jours en 2019, 12 jours en
-2020, 8 jours en 2021 et de 5 jours dès l’année 2022.
+Abrogé.
+
 3
 
-Une transformation partielle de la prime de fidélité en jours de vacances peut
-également être accordée. Le cas échéant, le fractionnement, respectivement la
-réduction de la prime doit correspondre au quart, à la moitié ou aux trois quarts
-de la prime.
+Abrogé.
 
 CHAPITRE 6
 Déplacements
@@ -482,14 +479,6 @@ affaires de service hors du lieu habituel de leur travail ont droit à une indem
 couvrant leurs frais de transport, de subsistance et de logement, selon un tarif
 arrêté par le Conseil d'Etat.
 
-16)
-
-6
-
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100) et A du 4 juillet 2018 (FO 2018 N° 27)
-avec effet au 1er août 2018
-
-152.511
 Directives du
 service des
 ressources
@@ -498,6 +487,14 @@ humaines
 Art. 28 Le service des ressources humaines arrête les dispositions
 particulières par voie de directives.
 
+16)
+
+6
+
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100), A du 4 juillet 2018 (FO 2018 N° 27)
+avec effet au 1er août 2018 et A du 11 mai 2022 (FO 2022 N° 19) avec effet au 1er mai 2022
+
+152.511
 CHAPITRE 7
 Congés
 Congés de courte
@@ -551,16 +548,21 @@ Congé de
 maternité
 
 Art. 3220) 1Le congé de maternité d'une durée de quatre mois, soit 122 jours,
-qui inclut les jours fériés qui y sont liés, est fixé par le ou la chef-fe de service.
-Celle-ci ou celui-ci prend en considération les propositions de l'intéressée.
+inclut les jours fériés qui y sont liés.
 2
 
-Le congé doit en tous les cas comprendre une période ininterrompue de 98
-jours dès l'accouchement. Cette dernière ne peut pas être partagée avec le père.
+Il comprend une période minimale ininterrompue de 98 jours dès
+l’accouchement.
 3
 
-Le solde du congé, soit 24 jours, peut être pris avant ou après l'accouchement,
-le cas échéant partagé avec le père ou échelonné pour autant que les exigences
+Le solde du congé, soit 24 jours, peut être partagé avec le père ou le ou la
+conjoint-e ou la ou le partenaire enregistré-e, ou échelonné pour autant que les
+exigences du service ne s'y opposent pas. L'ensemble du congé doit en tous les
+cas se répartir sur une période ininterrompue de 146 jours maximum.
+4
+
+Abrogé.
+
 17)
 
 Teneur selon A du 30 mai 2012 (FO 2012 N° 22) avec effet au 1er juin 2012, A du 10 avril 2019
@@ -568,19 +570,12 @@ Teneur selon A du 30 mai 2012 (FO 2012 N° 22) avec effet au 1er juin 2012, A du
 effet au 1er janvier 2022
 18) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 19) Teneur selon A du 12 décembre 2018 (FO 2018 N° 50) avec effet au 1er janvier 2019
-20) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+20) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100) et A du 11 mai 2022 (FO 2022 N° 19)
+avec effet au 1er mai 2022
 
 7
 
 152.511
-du service ne s'y opposent pas. L'ensemble du congé doit en tous les cas se
-répartir sur une période ininterrompue de 146 jours maximum.
-4
-
-Sous réserve de celles qui sont dues à de graves complications médicales
-reconnues de cas en cas par le/la médecin cantonal-e, les absences pour cause
-de maladie survenant dans les 24 jours précédant l'accouchement sont
-imputées au congé de maternité lorsqu'elles sont dues à la grossesse.
 Congé de
 paternité
 
@@ -639,19 +634,6 @@ accident
 Art. 32d25) 1Si la ou le titulaire de fonction publique a droit à une allocation de
 prise en charge au sens des articles 16n à 16s LAPG, elle ou il a droit à un
 congé de prise en charge de 14 semaines au plus.
-
-21)
-
-Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019 et A du 21
-décembre 2020 (FO 2020 N° 52) avec effet au 1er janvier 2022
-22) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-23) Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-24) RS 834.1
-25) Introduit par A du 21 décembre 2021 (FO 2021 N° 50) avec effet au 1er janvier 2022
-
-8
-
-152.511
 2
 
 Le congé de prise en charge doit être pris dans un délai-cadre de 18 mois. Le
@@ -666,6 +648,18 @@ partager à leur convenance.
 
 Le congé peut être pris en une fois ou sous forme de journées.
 
+21)
+
+Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019 et A du 21
+décembre 2020 (FO 2020 N° 52) avec effet au 1er janvier 2022
+22) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+23) Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+24) RS 834.1
+25) Introduit par A du 21 décembre 2021 (FO 2021 N° 50) avec effet au 1er janvier 2022
+
+8
+
+152.511
 5
 
 La cheffe ou le chef de service est informé-e sans délai des modalités selon
@@ -719,20 +713,6 @@ directives y relatives et de statuer sur la prise en charge de l'assistance.
 
 Réglementation
 
-26)
-
-Teneur selon A du 9 avril 2008 (FO 2008 N° 16)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
-26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
-avec effet immédiat.
-28) Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet au 1 er octobre 2018
-27)
-
-9
-
-152.511
 Art. 36 Les titulaires de fonctions publiques peuvent obtenir du service des
 ressources humaines tout renseignement sur les dispositions légales ou
 réglementaires applicables à leur statut.
@@ -743,7 +723,21 @@ Abrogation
 
 Art. 37 Le règlement général d'application de la loi sur le statut de la fonction
 publique, du 15 janvier 199629), est abrogé.
+26)
 
+Teneur selon A du 9 avril 2008 (FO 2008 N° 16)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
+avec effet immédiat.
+28) Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet au 1er octobre 2018
+29) FO 1996 N° 5
+27)
+
+9
+
+152.511
 Entrée en vigueur
 et publication
 
@@ -754,8 +748,4 @@ Art. 38 1Le présent règlement entre en vigueur avec effet rétroactif au
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-29)
-
 10
-
-FO 1996 N° 5
