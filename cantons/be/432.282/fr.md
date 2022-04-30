@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.282"
 title: "Verordnung über das besondere Volksschulangebot"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211466/fr"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215429/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33700"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'offre spécialisée de l'école obligatoire (OOSEO)
-du 10.11.2021 (état au 01.01.2022)
+du 10.11.2021 (état au 01.05.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21c, alinéa 3, 21f, alinéa 4, 21g, alinéa 3, 21m, alinéa 2, 21o, alinéa 4, 21p, 21q alinéa 3 et 21r, alinéa 2 de la loi du 19 mars 1992 sur l'école
@@ -1030,6 +1030,46 @@ compétent de la Direction de la santé, des affaires sociales et de l’intégr
 Elle présuppose que l’inspection scolaire régionale ait admis l’élève à l’offre
 spécialisée de l’école obligatoire conformément à la présente ordonnance.
 
+3a Centre pédagogique de logopédie et d’entraînement auditif de
+Münchenbuchsee *
+Art. 69a * But
+1
+Le Centre pédagogique de logopédie et d’entraînement auditif de Münchenbuchsee (CPLEAM) est une institution cantonale qui assure
+a
+b
+
+l'encadrement sociopédagogique et le soutien pédagogique spécialisé
+d'enfants présentant des troubles du langage et de l'audition,
+la conduite du service audiopédagogique du canton de Berne.
+
+Art. 69b * Commission scolaire
+1
+L'Office de l'école obligatoire et du conseil institue une commission scolaire
+visant à soutenir et développer le CPLEAM.
+2
+
+La durée du mandat des membres est de quatre ans.
+
+3
+
+La commission scolaire
+
+a
+b
+c
+d
+
+soutient l'ancrage régional du CPLEAM;
+arrête les exclusions temporaires du centre selon la législation sur l'école
+obligatoire;
+conseille le service compétent de l'Office de l'école obligatoire et du
+conseil pour les questions stratégiques et
+accomplit les autres tâches qui lui sont assignées par le règlement d'organisation.
+
+21
+
+432.282
+
 4 Dispositions transitoires et disposition finale
 4.1 Dispositions transitoires
 Art. 70
@@ -1070,9 +1110,9 @@ ans après l’entrée en vigueur de la présente ordonnance.
 
 Les forfaits seront ajustés aux forfaits ordinaires de manière échelonnée.
 
-21
-
 432.282
+
+22
 
 Art. 73
 Compensation des transferts de charges
@@ -1097,20 +1137,42 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2022.
 
+T1 Dispositions transitoires de la modification du 06.04.2022 *
+Art. T1-1 * Commission scolaire
+1
+L'Office de l'école obligatoire et du conseil institue la commission scolaire du
+CPLEAM au 1er janvier 2023.
+Art. T1-2 * Droit applicable
+1
+Le chapitre 3a et les articles 69a et 69b s'appliquent à partir du 1er janvier
+2023.
+
 1)
 
 RSB 631.1
 
-432.282
+23
 
-22
+432.282
 
 Tableau des modifications par date de décision
 Décision
 10.11.2021
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
 
 Entrée en vigueur
 01.01.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
 
 Elément
 
@@ -1119,14 +1181,32 @@ Modification
 Référence ROB
 
 Texte législatif
+Titre 3a
+Art. 69a
+Art. 69b
+Titre T1
+Art. T1-1
+Art. T1-2
 
 première version
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 21-113
-
-23
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
 
 432.282
+
+24
 
 Tableau des modifications par disposition
 Elément
@@ -1134,16 +1214,46 @@ Elément
 Décision
 
 Texte législatif
+Titre 3a
+Art. 69a
+Art. 69b
+Titre T1
+Art. T1-1
+Art. T1-2
 
 10.11.2021
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
 
 Entrée en vigueur
 01.01.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
 
 Modification
 
 Référence ROB
 
 première version
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 21-113
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
