@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213469/fr"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215423/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le personnel (OPers)
-du 18.05.2005 (état au 01.01.2022)
+du 18.05.2005 (état au 01.05.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 109, alinéa 1 de la loi du 16 septembre 2004 sur le personnel
@@ -302,9 +302,16 @@ Il est établi et géré selon les consignes du Conseil-exécutif et de la Direc
 de la magistrature. *
 4
 
-Le service compétent de la Direction de l’instruction publique et de la culture
-administre, dans la limite des ressources autorisées en vertu de la législation
-spéciale, des postes dans les écoles du degré secondaire II et les écoles supérieures pour lesquelles aucun poste n’est prévu à l’état des postes. *
+Pour autant qu'aucun poste ne soit prévu à l'état des postes, les services
+compétents de la Direction de l'instruction publique et de la culture et de la Direction de l'intérieur et de la justice administrent les postes suivants, dans la li mite des ressources autorisées en vertu de la législation spéciale: *
+a * les postes dans les institutions cantonales (comportant ou non un établissement de la scolarité obligatoire) qui fournissent des prestations particulières d’encouragement et de protection destinées aux enfants, tant ambulatoires que résidentielles,
+b * les postes dans les écoles du degré secondaire II,
+c * les postes dans les écoles supérieures.
+
+7
+
+153.011.1
+
 Art. 11
 Fixation de l'effectif du personnel *
 1
@@ -319,11 +326,6 @@ temps des autorités judiciaires et du Ministère public. *
 
 Le Bureau du Grand Conseil arrête le nombre maximal de postes à plein
 temps des Services parlementaires. *
-
-7
-
-153.011.1
-
 2b
 
 Le délégué ou la déléguée à la protection des données arrête le nombre
@@ -360,6 +362,11 @@ unités administratives par elles habilitées gèrent leur état des postes sur 
 L’Office du personnel établit régulièrement des évaluations sur les modifications de l’effectif. Les modifications suivantes doivent être portées à la connaissance de l'Office du personnel à l'intention du Conseil-exécutif: *
 a * nouveaux projets prévus qui nécessitent l'engagement de plus de trois
 postes à plein temps, pour une durée déterminée ou non;
+
+153.011.1
+
+8
+
 b * postes créés pour une durée déterminée en plus de l'effectif maximal.
 
 3 Création, modification et fin des rapports de travail
@@ -369,11 +376,7 @@ Principe
 1
 Les rapports de travail des employés et employées sont créés par contrat de
 droit public pour une durée indéterminée. L’article 18, alinéa 1 est réservé. *
-
-153.011.1
 2
-
-8
 
 …*
 
@@ -408,7 +411,13 @@ l’administration et du Parquet général pour leur personnel et pour le person
 d’autorités. La délégation de compétence de l’article 19, alinéas 2a, 3 et 4
 LPers est réservée.
 d* …
+
+9
+
+153.011.1
+
 2
+
 S’agissant de l’Université, de la Haute école spécialisée bernoise et de la
 Haute Ecole Pédagogique, les compétences sont fixées dans la législation
 spéciale.
@@ -420,14 +429,8 @@ Pour être valable, le contrat de travail doit revêtir la forme écrite. *
 
 Le contrat règle au minimum les points suivants: *
 
-a * l'autorité d’engagement,
+a*
 b
-la nature des rapports de travail,
-
-9
-
-153.011.1
-
 c
 d
 e
@@ -437,6 +440,8 @@ h
 i*
 k
 
+l'autorité d’engagement,
+la nature des rapports de travail,
 la désignation de la fonction,
 le renvoi aux bases légales régissant le personnel,
 l'affectation à une classe de traitement,
@@ -467,6 +472,13 @@ Fin des rapports de travail pour d’autres motifs
 1
 Les rapports de travail prennent fin lorsque la limite d’âge prévue à l’article
 14, alinéa 1 LPers est atteinte ou en cas de départ volontaire à la retraite anticipée. *
+1)
+
+RSB 153.01
+
+153.011.1
+
+10
 
 3.2 … *
 Art. 18
@@ -477,15 +489,6 @@ parties peuvent en outre convenir d’une période probatoire. *
 2
 
 Les rapports de travail à durée déterminée prennent fin à l’expiration de la durée convenue. *
-
-1)
-
-RSB 153.01
-
-153.011.1
-
-10
-
 2a
 
 Ils peuvent être résiliés conformément aux articles 24 à 26 LPers ou conformément à l’article 27a LPers. Si une période probatoire a été convenue, les
@@ -530,6 +533,10 @@ démission. *
 
 La démission n’est autorisée que pour la fin d’un mois.
 
+11
+
+153.011.1
+
 3.4 Modification des rapports de travail sans modification des exigences
 (mutation)
 Art. 25
@@ -538,11 +545,6 @@ Principe
 La mutation d'un agent ou d'une agente intervient avec l’attribution d’un autre
 travail impliquant une modification fondamentale touchant la description du
 poste, le lieu de travail ou l’affectation dans l’organisation. *
-
-11
-
-153.011.1
-
 2
 
 Elle peut être décidée à titre provisoire ou permanent. Les mesures de soutien prévues à l’article 27 sont réservées.
@@ -580,6 +582,11 @@ d'entrée en fonction au nouveau poste.
 
 Les Directions et la Chancellerie d'Etat décident des indemnisations prévues
 à l’alinéa 1, après avoir reçu le corapport de l’Office du personnel.
+
+153.011.1
+
+12
+
 Art. 28
 Trajet
 1
@@ -587,10 +594,6 @@ Lorsque des indemnités au sens de l’article 27 sont versées, les Directions,
 Chancellerie d'Etat ou les unités administratives par elles habilitées peuvent
 considérer une partie de la durée nécessaire pour parcourir le trajet jusqu’au
 lieu de travail comme faisant partie du temps de travail.
-
-153.011.1
-
-12
 
 3.5 Libération des fonctions pendant le délai de résiliation
 Art. 29
@@ -620,15 +623,16 @@ Art. 30a * Conditions et compétences
 1
 L’autorité compétente en vertu de l’alinéa 3 peut convenir avec la personne
 concernée de résilier les rapports de travail (art. 27a LPers) lorsqu’une collaboration profitable n’est plus possible et qu’il n’existe manifestement pas de motifs pertinents au sens de l’article 25, alinéa 2 LPers.
+
+13
+
+153.011.1
+
 2
 
 Avant la conclusion d’une convention de départ, elle remet au service compétent un compte-rendu des circonstances de la résiliation des rapports de travail
 d’un commun accord, accompagné de la demande d’approbation.
-
-13
 3
-
-153.011.1
 
 Sont compétents pour conclure la convention de départ:
 
@@ -660,6 +664,10 @@ la contribution éventuelle aux coûts attestés d’un soutien externe à la r�
 Le montant de l’indemnité de départ versée dans le cadre d’une convention
 de départ représente au maximum 13 mois de traitement.
 
+153.011.1
+
+14
+
 3.6.2 Résiliation des rapports de travail sans garantie de prestations
 conformément à l’article 27a de la loi sur le personnel *
 Art. 30c *
@@ -669,10 +677,6 @@ rapports de travail par convention écrite.
 2
 
 Les articles 30a et 30b ne s’appliquent pas.
-
-153.011.1
-
-14
 
 4 Traitement
 4.1 Généralités
@@ -706,6 +710,11 @@ Traitement de base, échelons de traitement, échelons de départ *
 1
 Les traitements de base des 30 classes de traitement sont fixés en annexe de
 la loi sur le personnel.
+
+15
+
+153.011.1
+
 2
 
 Chaque classe de traitement se compose du traitement de base de 100 pour
@@ -716,11 +725,6 @@ c * 20 échelons de 0,5 pour cent chacun.
 3
 Le traitement de base est précédé de six échelons de départ qui représentent
 chacun 1,5 pour cent de ce dernier. *
-
-15
-
-153.011.1
-
 Art. 34
 Classement des fonctions
 1
@@ -751,6 +755,11 @@ Suppléance d’une durée indéterminée
 1
 Un rapport de suppléance d’une durée indéterminée est créé lorsqu’une personne assume durablement les tâches et les compétences significatives d’un
 poste plus élevé dans la hiérarchie qui n’entrent pas dans le domaine d’activités de son propre poste. Les suppléances de postes situés à un niveau inférieur ou égal dans la hiérarchie ne font pas l’objet d’une indemnisation distincte.
+
+153.011.1
+
+16
+
 2
 
 Les suppléances peuvent être indemnisées par l’octroi d’une classe de traitement supplémentaire par rapport à la fonction de base. Lorsque la suppléance
@@ -762,10 +771,6 @@ Lors de l’extinction du rapport de suppléance, les classes ou échelons de tr
 4
 
 L’article 81 s’applique aux suppléances établies pour une durée déterminée.
-
-153.011.1
-
-16
 
 Art. 37
 
@@ -799,16 +804,16 @@ c * juges à titre principal de la Commission des recours en matière fiscale,
 d * présidents et présidentes de tribunal,
 e * présidents et présidentes du Tribunal des mineurs,
 f * procureurs et procureures,
-g * procureurs et procureures des mineurs,
-h * membres à titre principal des autorités de conciliation.
-3
-Le traitement de départ des préfets et des préfètes ainsi que des ecclésiastiques est fixé par la Direction de l’intérieur et de la justice en vertu des principes fixés aux articles 39, 40 et 40a. En cas d’écart par rapport aux valeurs
-déterminées à l’annexe 2, l’accord de l’Office du personnel est nécessaire. *
 
 17
 
 153.011.1
 
+g * procureurs et procureures des mineurs,
+h * membres à titre principal des autorités de conciliation.
+3
+Le traitement de départ des préfets et des préfètes ainsi que des ecclésiastiques est fixé par la Direction de l’intérieur et de la justice en vertu des principes fixés aux articles 39, 40 et 40a. En cas d’écart par rapport aux valeurs
+déterminées à l’annexe 2, l’accord de l’Office du personnel est nécessaire. *
 4
 
 Le traitement de départ du délégué ou de la déléguée à la protection des données est fixé par la Direction de l’intérieur et de la justice, après consultation de
@@ -841,15 +846,15 @@ Echelons de traitements accordés au personnel à l'engagement
 1
 L’échelon de traitement attribué au personnel à l'engagement est déterminé
 en tenant compte de l’expérience et des capacités utiles à l’exercice de la fonction.
-2
-
-L'attribution d'échelons de traitement au personnel à l'engagement doit tenir
-compte du nombre d'échelons dont bénéficient les agents et agentes qui occupent des fonctions comparables et présentent des caractéristiques professionnelles et personnelles semblables.
 
 153.011.1
 
 18
 
+2
+
+L'attribution d'échelons de traitement au personnel à l'engagement doit tenir
+compte du nombre d'échelons dont bénéficient les agents et agentes qui occupent des fonctions comparables et présentent des caractéristiques professionnelles et personnelles semblables.
 3
 
 Les années de pratique ayant une utilité directe peuvent donner lieu à l’attribution de quatre échelons de traitement au maximum. Le degré d’occupation
@@ -887,14 +892,14 @@ de base de la classe de traitement 1.
 Pour les postes qui nécessitent une formation professionnelle commerciale,
 artisanale ou technique de trois ou quatre ans, le traitement de départ est fixé
 au 6e échelon de la classe de traitement correspondante.
-4
-
-Pour les postes qui nécessitent une formation initiale dans une école supérieure spécialisée, le traitement de départ est fixé comme suit:
 
 19
 
 153.011.1
 
+4
+
+Pour les postes qui nécessitent une formation initiale dans une école supérieure spécialisée, le traitement de départ est fixé comme suit:
 Classe de traitement
 
 Traitement de départ
@@ -4141,9 +4146,17 @@ conformément au droit en vigueur jusqu’à cette date.
 RSB 153.011.3
 
 85
-Berne, le 18 mai 2005
 
 153.011.1
+
+T8 Dispositions transitoires de la modification du 06.04.2022 *
+Art. T8-1 * Droit applicable
+1
+La modification de l'article 10, alinéa 4 s'appliquent à partir du 1 er janvier
+2023.
+
+Berne, le 18 mai 2005
+
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Nuspliger
@@ -6321,8 +6334,8 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2012
 01.01.2013
+01.01.2012
 01.06.2014
 01.06.2014
 01.06.2014
@@ -7921,6 +7934,12 @@ Décision
 24.03.2021
 30.06.2021
 24.11.2021
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
 
 102
 Entrée en vigueur
@@ -7948,6 +7967,12 @@ Entrée en vigueur
 01.07.2021
 01.08.2021
 01.01.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
 
 Elément
 
@@ -7979,6 +8004,12 @@ Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
+Art. 10 al. 4
+Art. 10 al. 4, a
+Art. 10 al. 4, b
+Art. 10 al. 4, c
+Titre T8
+Art. T8-1
 
 abrogé
 abrogé
@@ -8004,6 +8035,12 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 
 20-117
 20-117
@@ -8029,6 +8066,12 @@ Contenu modifié
 21-028
 21-057
 21-119
+22-037
+22-037
+22-037
+22-037
+22-037
+22-037
 
 103
 
@@ -8073,13 +8116,13 @@ Titre 2
 Art. 10 al. 3
 Art. 10 al. 4
 Art. 10 al. 4
+Art. 10 al. 4
+Art. 10 al. 4, a
+Art. 10 al. 4, b
+Art. 10 al. 4, c
 Art. 11
 Art. 11 al. 1
 Art. 11 al. 1
-Art. 11 al. 2
-Art. 11 al. 2
-Art. 11 al. 2a
-Art. 11 al. 2b
 
 18.05.2005
 21.10.2020
@@ -8115,12 +8158,12 @@ Art. 11 al. 2b
 18.08.2010
 05.07.2017
 06.11.2019
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
 08.11.2017
 17.10.2012
-08.11.2017
-18.08.2010
-08.11.2017
-08.11.2017
 08.11.2017
 
 Entrée en vigueur
@@ -8158,12 +8201,12 @@ Entrée en vigueur
 01.01.2011
 01.08.2017
 01.01.2020
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
 01.01.2018
 01.01.2013
-01.01.2018
-01.01.2011
-01.01.2018
-01.01.2018
 01.01.2018
 
 Modification
@@ -8204,13 +8247,13 @@ modifié
 modifié
 introduit
 modifié
+modifié
+introduit
+introduit
+introduit
 titre modifié
 modifié
 modifié
-introduit
-modifié
-introduit
-introduit
 
 05-42
 20-105
@@ -8246,12 +8289,12 @@ introduit
 10-65
 17-036
 19-066
+22-037
+22-037
+22-037
+22-037
 17-057
 12-93
-17-057
-10-65
-17-057
-17-057
 17-057
 
 153.011.1
@@ -8262,6 +8305,10 @@ Elément
 
 Décision
 
+Art. 11 al. 2
+Art. 11 al. 2
+Art. 11 al. 2a
+Art. 11 al. 2b
 Art. 11 al. 2c
 Art. 11 al. 3
 Art. 11 al. 3
@@ -8302,11 +8349,11 @@ Art. 18 al. 2
 Art. 18 al. 2
 Art. 18 al. 2a
 Art. 18 al. 3
-Art. 19
-Art. 19
-Art. 20
-Art. 21
 
+18.08.2010
+08.11.2017
+08.11.2017
+08.11.2017
 08.11.2017
 17.10.2012
 08.11.2017
@@ -8347,12 +8394,12 @@ Art. 21
 06.11.2019
 06.11.2019
 15.10.2008
-13.09.2006
-15.10.2008
-15.10.2008
-15.10.2008
 
 Entrée en vigueur
+01.01.2011
+01.01.2018
+01.01.2018
+01.01.2018
 01.01.2018
 01.01.2013
 01.01.2018
@@ -8393,10 +8440,6 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2009
-01.01.2007
-01.01.2009
-01.01.2009
-01.01.2009
 
 Modification
 
@@ -8404,6 +8447,10 @@ Référence ROB
 
 introduit
 modifié
+introduit
+introduit
+introduit
+modifié
 modifié
 modifié
 introduit
@@ -8442,11 +8489,11 @@ modifié
 modifié
 introduit
 introduit
-modifié
-abrogé
-abrogé
-abrogé
 
+10-65
+17-057
+17-057
+17-057
 17-057
 12-93
 17-057
@@ -8487,10 +8534,6 @@ abrogé
 19-066
 19-066
 08-114
-06-100
-08-114
-08-114
-08-114
 
 105
 
@@ -8500,6 +8543,10 @@ Elément
 
 Décision
 
+Art. 19
+Art. 19
+Art. 20
+Art. 21
 Titre 3.3
 Art. 22 al. 1
 Art. 22 al. 2
@@ -8540,11 +8587,11 @@ Art. 34 al. 3
 Art. 34 al. 3
 Art. 34 al. 3
 Art. 34a
-Art. 34a
-Art. 34a
-Art. 34a
-Art. 35 al. 1
 
+13.09.2006
+15.10.2008
+15.10.2008
+15.10.2008
 19.10.2011
 19.10.2011
 06.11.2019
@@ -8585,12 +8632,12 @@ Art. 35 al. 1
 22.10.2014
 09.11.2016
 22.02.2006
-15.10.2008
-18.08.2010
-22.10.2014
-09.11.2016
 
 Entrée en vigueur
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2009
 01.01.2012
 01.01.2012
 01.01.2020
@@ -8631,15 +8678,15 @@ Entrée en vigueur
 01.01.2015
 01.01.2017
 01.01.2006
-01.01.2009
-01.01.2011
-01.01.2015
-01.01.2017
 
 Modification
 
 Référence ROB
 
+modifié
+abrogé
+abrogé
+abrogé
 modifié
 modifié
 modifié
@@ -8680,11 +8727,11 @@ abrogé
 introduit
 modifié
 introduit
-modifié
-modifié
-abrogé
-modifié
 
+06-100
+08-114
+08-114
+08-114
 11-114
 11-114
 19-066
@@ -8725,10 +8772,6 @@ modifié
 14-96
 16-084
 06-34
-08-114
-10-65
-14-96
-16-084
 
 153.011.1
 
@@ -8738,6 +8781,10 @@ Elément
 
 Décision
 
+Art. 34a
+Art. 34a
+Art. 34a
+Art. 35 al. 1
 Art. 35 al. 2
 Art. 38 al. 1
 Art. 38 al. 1
@@ -8778,11 +8825,11 @@ Art. 43 al. 1
 Art. 43 al. 1
 Art. 43 al. 1
 Art. 43 al. 1
-Art. 44 al. 2, b
-Art. 44 al. 2, c
-Art. 44 al. 4
-Art. 44 al. 4
 
+15.10.2008
+18.08.2010
+22.10.2014
+09.11.2016
 18.08.2010
 13.09.2006
 09.11.2016
@@ -8823,12 +8870,12 @@ Art. 44 al. 4
 17.10.2012
 22.10.2014
 08.11.2017
-09.11.2016
-09.11.2016
-13.09.2006
-28.10.2015
 
 Entrée en vigueur
+01.01.2009
+01.01.2011
+01.01.2015
+01.01.2017
 01.01.2011
 01.01.2007
 01.01.2017
@@ -8869,15 +8916,15 @@ Entrée en vigueur
 01.01.2013
 01.01.2015
 01.01.2018
-01.01.2017
-01.01.2017
-01.01.2007
-01.01.2016
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+abrogé
+modifié
 modifié
 modifié
 modifié
@@ -8918,11 +8965,11 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
 
+08-114
+10-65
+14-96
+16-084
 10-65
 06-100
 16-084
@@ -8963,10 +9010,6 @@ modifié
 12-93
 14-96
 17-057
-16-084
-16-084
-06-100
-15-85
 
 107
 
@@ -8976,6 +9019,10 @@ Elément
 
 Décision
 
+Art. 44 al. 2, b
+Art. 44 al. 2, c
+Art. 44 al. 4
+Art. 44 al. 4
 Art. 44 al. 4
 Art. 44 al. 5
 Art. 45 al. 1
@@ -9016,11 +9063,11 @@ Art. 52 al. 4
 Art. 52a
 Art. 52a
 Art. 52b
-Art. 52b al. 1
-Art. 53
-Art. 53
-Art. 56 al. 2
 
+09.11.2016
+09.11.2016
+13.09.2006
+28.10.2015
 09.11.2016
 28.10.2015
 13.09.2006
@@ -9061,12 +9108,12 @@ Art. 56 al. 2
 13.09.2006
 15.10.2008
 13.09.2006
-17.10.2012
-15.10.2008
-17.10.2012
-15.10.2008
 
 Entrée en vigueur
+01.01.2017
+01.01.2017
+01.01.2007
+01.01.2016
 01.01.2017
 01.01.2016
 01.01.2007
@@ -9107,15 +9154,15 @@ Entrée en vigueur
 01.01.2007
 01.01.2009
 01.01.2007
-01.01.2013
-01.01.2009
-01.01.2013
-01.01.2009
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
 modifié
 introduit
 modifié
@@ -9156,11 +9203,11 @@ modifié
 introduit
 abrogé
 introduit
-modifié
-modifié
-modifié
-modifié
 
+16-084
+16-084
+06-100
+15-85
 16-084
 15-85
 06-100
@@ -9201,10 +9248,6 @@ modifié
 06-100
 08-114
 06-100
-12-93
-08-114
-12-93
-08-114
 
 153.011.1
 
@@ -9214,6 +9257,10 @@ Elément
 
 Décision
 
+Art. 52b al. 1
+Art. 53
+Art. 53
+Art. 56 al. 2
 Art. 56 al. 4
 Art. 57 al. 1
 Art. 57 al. 3
@@ -9254,11 +9301,11 @@ Art. 77
 Art. 77 al. 1
 Art. 77 al. 2
 Art. 78
-Art. 78
-Art. 78 al. 1
-Art. 78 al. 1, a
-Art. 78 al. 1, b
 
+17.10.2012
+15.10.2008
+17.10.2012
+15.10.2008
 15.10.2008
 06.11.2019
 06.11.2019
@@ -9299,12 +9346,12 @@ Art. 78 al. 1, b
 15.10.2008
 15.10.2008
 15.10.2008
-11.11.2020
-15.10.2008
-15.10.2008
-15.10.2008
 
 Entrée en vigueur
+01.01.2013
+01.01.2009
+01.01.2013
+01.01.2009
 01.01.2009
 01.01.2020
 01.01.2020
@@ -9345,15 +9392,15 @@ Entrée en vigueur
 01.01.2009
 01.01.2009
 01.01.2009
-01.01.2021
-01.01.2009
-01.01.2009
-01.01.2009
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -9394,11 +9441,11 @@ abrogé
 modifié
 introduit
 titre modifié
-abrogé
-modifié
-introduit
-introduit
 
+12-93
+08-114
+12-93
+08-114
 08-114
 19-066
 19-066
@@ -9439,10 +9486,6 @@ introduit
 08-114
 08-114
 08-114
-20-117
-08-114
-08-114
-08-114
 
 109
 
@@ -9452,6 +9495,10 @@ Elément
 
 Décision
 
+Art. 78
+Art. 78 al. 1
+Art. 78 al. 1, a
+Art. 78 al. 1, b
 Art. 78 al. 1, c
 Art. 78 al. 1, d
 Art. 78 al. 2
@@ -9492,11 +9539,11 @@ Art. 80 al. 4d
 Art. 80 al. 4e
 Art. 80 al. 5
 Art. 80 al. 5
-Art. 80 al. 5
-Art. 81 al. 1
-Art. 81 al. 1
-Art. 81 al. 1, a
 
+11.11.2020
+15.10.2008
+15.10.2008
+15.10.2008
 15.10.2008
 15.10.2008
 15.10.2008
@@ -9537,12 +9584,12 @@ Art. 81 al. 1, a
 06.11.2019
 28.10.2015
 08.11.2017
-06.11.2019
-13.09.2006
-08.11.2017
-08.11.2017
 
 Entrée en vigueur
+01.01.2021
+01.01.2009
+01.01.2009
+01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
@@ -9583,15 +9630,15 @@ Entrée en vigueur
 01.01.2020
 01.01.2016
 01.01.2018
-01.01.2020
-01.01.2007
-01.01.2018
-01.01.2018
 
 Modification
 
 Référence ROB
 
+abrogé
+modifié
+introduit
+introduit
 introduit
 introduit
 modifié
@@ -9631,12 +9678,12 @@ introduit
 introduit
 introduit
 introduit
-modifié
-modifié
-modifié
-modifié
 modifié
 
+20-117
+08-114
+08-114
+08-114
 08-114
 08-114
 08-114
@@ -9677,10 +9724,6 @@ modifié
 19-066
 15-85
 17-057
-19-066
-06-100
-17-057
-17-057
 
 153.011.1
 
@@ -9690,6 +9733,10 @@ Elément
 
 Décision
 
+Art. 80 al. 5
+Art. 81 al. 1
+Art. 81 al. 1
+Art. 81 al. 1, a
 Art. 81 al. 1, b
 Art. 81 al. 1, c
 Art. 81 al. 1, d
@@ -9730,11 +9777,11 @@ Art. 108
 Art. 109 al. 1
 Art. 109 al. 2
 Art. 109 al. 3
-Art. 111 al. 2
-Art. 113 al. 3
-Titre 5.3.4
-Art. 114a
 
+06.11.2019
+13.09.2006
+08.11.2017
+08.11.2017
 08.11.2017
 08.11.2017
 08.11.2017
@@ -9775,12 +9822,12 @@ Art. 114a
 18.08.2010
 18.08.2010
 18.08.2010
-06.11.2019
-17.10.2012
-28.11.2007
-28.11.2007
 
 Entrée en vigueur
+01.01.2020
+01.01.2007
+01.01.2018
+01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -9821,15 +9868,15 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2020
-01.01.2013
-01.03.2008
-01.03.2008
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -9870,11 +9917,11 @@ titre modifié
 modifié
 introduit
 introduit
-modifié
-modifié
-introduit
-introduit
 
+19-066
+06-100
+17-057
+17-057
 17-057
 17-057
 17-057
@@ -9915,10 +9962,6 @@ introduit
 10-65
 10-65
 10-65
-19-066
-12-93
-08-10
-08-10
 
 111
 
@@ -9928,6 +9971,10 @@ Elément
 
 Décision
 
+Art. 111 al. 2
+Art. 113 al. 3
+Titre 5.3.4
+Art. 114a
 Art. 114a al. 1
 Titre 5.3.5
 Art. 114b
@@ -9968,11 +10015,11 @@ Art. 125 al. 2
 Art. 125 al. 2
 Art. 125 al. 3
 Art. 126 al. 1
-Art. 126 al. 1
-Art. 126 al. 3
-Art. 128
-Art. 129
 
+06.11.2019
+17.10.2012
+28.11.2007
+28.11.2007
 06.11.2019
 28.11.2007
 28.11.2007
@@ -10013,12 +10060,12 @@ Art. 129
 08.11.2017
 13.09.2006
 13.09.2006
-08.11.2017
-13.09.2006
-06.11.2019
-13.09.2006
 
 Entrée en vigueur
+01.01.2020
+01.01.2013
+01.03.2008
+01.03.2008
 01.01.2020
 01.03.2008
 01.03.2008
@@ -10059,15 +10106,15 @@ Entrée en vigueur
 01.01.2018
 01.01.2007
 01.01.2007
-01.01.2018
-01.01.2007
-01.01.2020
-01.01.2007
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+introduit
+introduit
 modifié
 introduit
 introduit
@@ -10108,11 +10155,11 @@ modifié
 modifié
 modifié
 introduit
-modifié
-introduit
-abrogé
-modifié
 
+19-066
+12-93
+08-10
+08-10
 19-066
 08-10
 08-10
@@ -10153,10 +10200,6 @@ modifié
 17-057
 06-100
 06-100
-17-057
-06-100
-19-066
-06-100
 
 153.011.1
 
@@ -10166,6 +10209,10 @@ Elément
 
 Décision
 
+Art. 126 al. 1
+Art. 126 al. 3
+Art. 128
+Art. 129
 Art. 129
 Art. 129
 Art. 129
@@ -10206,11 +10253,11 @@ Art. 136f
 Art. 137 al. 1
 Art. 138 al. 1
 Art. 139 al. 1
-Art. 141 al. 1
-Art. 143 al. 1
-Art. 144
-Art. 144 al. 1
 
+08.11.2017
+13.09.2006
+06.11.2019
+13.09.2006
 18.08.2010
 17.10.2012
 06.11.2019
@@ -10251,12 +10298,12 @@ Art. 144 al. 1
 15.10.2008
 09.11.2016
 17.10.2012
-15.10.2008
-06.11.2019
-28.11.2007
-17.10.2012
 
 Entrée en vigueur
+01.01.2018
+01.01.2007
+01.01.2020
+01.01.2007
 01.01.2011
 01.01.2013
 01.01.2020
@@ -10297,15 +10344,15 @@ Entrée en vigueur
 01.01.2009
 01.01.2017
 01.01.2013
-01.01.2009
-01.01.2020
-01.03.2008
-01.01.2013
 
 Modification
 
 Référence ROB
 
+modifié
+introduit
+abrogé
+modifié
 modifié
 modifié
 abrogé
@@ -10346,11 +10393,11 @@ introduit
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
 
+17-057
+06-100
+19-066
+06-100
 10-65
 12-93
 19-066
@@ -10391,10 +10438,6 @@ modifié
 08-114
 16-084
 12-93
-08-114
-19-066
-08-10
-12-93
 
 113
 
@@ -10404,6 +10447,10 @@ Elément
 
 Décision
 
+Art. 141 al. 1
+Art. 143 al. 1
+Art. 144
+Art. 144 al. 1
 Art. 144 al. 1, a
 Art. 144 al. 1, b
 Art. 144 al. 1, c
@@ -10444,11 +10491,11 @@ Art. 150 al. 2
 Art. 150 al. 3
 Art. 150 al. 3
 Art. 150 al. 3
-Art. 150 al. 3
-Art. 151 al. 5
-Art. 151 al. 5
-Art. 151 al. 6
 
+15.10.2008
+06.11.2019
+28.11.2007
+17.10.2012
 17.10.2012
 17.10.2012
 17.10.2012
@@ -10489,12 +10536,12 @@ Art. 151 al. 6
 28.11.2007
 17.10.2012
 06.11.2019
-11.11.2020
-13.09.2006
-22.10.2014
-13.09.2006
 
 Entrée en vigueur
+01.01.2009
+01.01.2020
+01.03.2008
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -10535,10 +10582,6 @@ Entrée en vigueur
 01.03.2008
 01.01.2013
 01.01.2020
-01.01.2021
-01.01.2007
-01.01.2015
-01.01.2007
 
 Modification
 
@@ -10553,6 +10596,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 modifié
 titre modifié
@@ -10584,11 +10631,11 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-abrogé
 
+08-114
+19-066
+08-10
+12-93
 12-93
 12-93
 12-93
@@ -10629,10 +10676,6 @@ abrogé
 08-10
 12-93
 19-066
-20-117
-06-100
-14-96
-06-100
 
 153.011.1
 
@@ -10642,6 +10685,10 @@ Elément
 
 Décision
 
+Art. 150 al. 3
+Art. 151 al. 5
+Art. 151 al. 5
+Art. 151 al. 6
 Art. 154 al. 1
 Art. 156 al. 1
 Art. 156 al. 1, a
@@ -10682,11 +10729,11 @@ Art. 160c al. 3
 Art. 160c al. 4
 Art. 160d
 Art. 160e
-Art. 160f
-Titre 6.6
-Art. 160g
-Art. 162 al. 2
 
+11.11.2020
+13.09.2006
+22.10.2014
+13.09.2006
 15.10.2008
 06.11.2019
 17.10.2012
@@ -10727,12 +10774,12 @@ Art. 162 al. 2
 17.10.2012
 13.09.2006
 13.09.2006
-17.10.2012
-06.11.2019
-06.11.2019
-17.10.2012
 
 Entrée en vigueur
+01.01.2021
+01.01.2007
+01.01.2015
+01.01.2007
 01.01.2009
 01.01.2020
 01.01.2013
@@ -10773,10 +10820,6 @@ Entrée en vigueur
 01.01.2013
 01.01.2007
 01.01.2007
-01.01.2013
-01.01.2020
-01.01.2020
-01.01.2013
 
 Modification
 
@@ -10785,6 +10828,10 @@ Référence ROB
 modifié
 modifié
 modifié
+abrogé
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -10822,11 +10869,11 @@ modifié
 introduit
 introduit
 introduit
-introduit
-introduit
-introduit
-modifié
 
+20-117
+06-100
+14-96
+06-100
 08-114
 19-066
 12-93
@@ -10867,10 +10914,6 @@ modifié
 12-93
 06-100
 06-100
-12-93
-19-066
-19-066
-12-93
 
 115
 
@@ -10880,6 +10923,10 @@ Elément
 
 Décision
 
+Art. 160f
+Titre 6.6
+Art. 160g
+Art. 162 al. 2
 Art. 163 al. 2, c
 Art. 164 al. 1
 Art. 164 al. 1
@@ -10920,11 +10967,11 @@ Art. 180 al. 1
 Art. 180 al. 1, c
 Art. 180 al. 1, c
 Art. 181 al. 1
-Art. 185
-Art. 185 al. 1
-Art. 185 al. 2
-Art. 187
 
+17.10.2012
+06.11.2019
+06.11.2019
+17.10.2012
 09.11.2016
 09.11.2016
 11.11.2020
@@ -10965,12 +11012,12 @@ Art. 187
 13.09.2006
 15.10.2008
 15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
 
 Entrée en vigueur
+01.01.2013
+01.01.2020
+01.01.2020
+01.01.2013
 01.01.2017
 01.01.2017
 01.01.2021
@@ -11011,15 +11058,15 @@ Entrée en vigueur
 01.01.2007
 01.01.2009
 01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
 
 Modification
 
 Référence ROB
 
+introduit
+introduit
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -11060,11 +11107,11 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
-modifié
-introduit
-abrogé
 
+12-93
+19-066
+19-066
+12-93
 16-084
 16-084
 20-117
@@ -11105,10 +11152,6 @@ abrogé
 06-100
 08-114
 08-114
-08-114
-08-114
-08-114
-08-114
 
 153.011.1
 
@@ -11118,6 +11161,10 @@ Elément
 
 Décision
 
+Art. 185
+Art. 185 al. 1
+Art. 185 al. 2
+Art. 187
 Titre 8.1.3
 Art. 191a
 Art. 192 al. 1
@@ -11158,11 +11205,11 @@ Art. 196 al. 1, d
 Art. 196 al. 1, d
 Art. 196 al. 1, e
 Art. 197 al. 1
-Art. 197 al. 1
-Art. 197 al. 1
-Art. 197 al. 2
-Art. 197 al. 2
 
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
 13.09.2006
 13.09.2006
 15.10.2008
@@ -11203,12 +11250,12 @@ Art. 197 al. 2
 22.10.2014
 22.10.2014
 18.08.2010
-22.10.2014
-09.11.2016
-15.10.2008
-18.08.2010
 
 Entrée en vigueur
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
 01.01.2007
 01.01.2007
 01.01.2009
@@ -11249,15 +11296,15 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.01.2011
-01.01.2015
-01.01.2017
-01.01.2009
-01.01.2011
 
 Modification
 
 Référence ROB
 
+titre modifié
+modifié
+introduit
+abrogé
 introduit
 introduit
 modifié
@@ -11296,13 +11343,13 @@ abrogé
 introduit
 introduit
 abrogé
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 
+08-114
+08-114
+08-114
+08-114
 06-100
 06-100
 08-114
@@ -11343,10 +11390,6 @@ modifié
 14-96
 14-96
 10-65
-14-96
-16-084
-08-114
-10-65
 
 117
 
@@ -11356,6 +11399,10 @@ Elément
 
 Décision
 
+Art. 197 al. 1
+Art. 197 al. 1
+Art. 197 al. 2
+Art. 197 al. 2
 Art. 197 al. 3
 Art. 197 al. 3
 Art. 197 al. 4
@@ -11396,11 +11443,11 @@ Art. 211 al. 1
 Art. 211 al. 2
 Art. 211 al. 2
 Art. 211 al. 2
-Art. 211 al. 2, a
-Art. 211 al. 2, b
-Art. 211 al. 2, c
-Art. 211 al. 2, c
 
+22.10.2014
+09.11.2016
+15.10.2008
+18.08.2010
 15.10.2008
 28.10.2015
 15.10.2008
@@ -11441,12 +11488,12 @@ Art. 211 al. 2, c
 15.10.2008
 18.08.2010
 06.11.2019
-18.08.2010
-18.08.2010
-18.08.2010
-06.11.2019
 
 Entrée en vigueur
+01.01.2015
+01.01.2017
+01.01.2009
+01.01.2011
 01.01.2009
 01.01.2016
 01.01.2009
@@ -11487,10 +11534,6 @@ Entrée en vigueur
 01.01.2009
 01.01.2011
 01.01.2020
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2020
 
 Modification
 
@@ -11500,6 +11543,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -11534,13 +11581,13 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-abrogé
 modifié
 modifié
 
+14-96
+16-084
+08-114
+10-65
 08-114
 15-85
 08-114
@@ -11581,10 +11628,6 @@ modifié
 08-114
 10-65
 19-066
-10-65
-10-65
-10-65
-19-066
 
 153.011.1
 
@@ -11598,6 +11641,10 @@ Modification
 
 Référence ROB
 
+18.08.2010
+18.08.2010
+18.08.2010
+06.11.2019
 19.02.2014
 19.02.2014
 15.10.2008
@@ -11622,6 +11669,10 @@ Référence ROB
 09.11.2016
 
 Entrée en vigueur
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2020
 01.06.2014
 01.06.2014
 01.01.2009
@@ -11645,6 +11696,10 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 
+Art. 211 al. 2, a
+Art. 211 al. 2, b
+Art. 211 al. 2, c
+Art. 211 al. 2, c
 Art. 211 al. 2, d
 Art. 211 al. 2, e
 Art. 211 al. 3
@@ -11672,12 +11727,8 @@ Titre T6
 Art. T6-1
 Titre T7
 Art. T7-1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
+Titre T8
+Art. T8-1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -11689,6 +11740,10 @@ Annexe 1
 Annexe 1
 
 modifié
+abrogé
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -11711,6 +11766,10 @@ introduit
 introduit
 introduit
 
+10-65
+10-65
+10-65
+19-066
 14-28
 14-28
 08-114
@@ -11746,6 +11805,8 @@ introduit
 06.11.2019
 11.11.2020
 11.11.2020
+06.04.2022
+06.04.2022
 26.10.2005
 22.02.2006
 24.05.2006
@@ -11755,17 +11816,13 @@ introduit
 15.10.2008
 29.10.2008
 12.05.2010
-18.08.2010
-26.10.2011
-17.10.2012
-17.10.2012
-19.02.2014
-22.10.2014
 
 01.01.2020
 01.01.2020
 01.01.2021
 01.01.2021
+01.05.2022
+01.05.2022
 01.01.2006
 01.01.2006
 01.08.2006
@@ -11775,23 +11832,13 @@ introduit
 01.01.2009
 01.01.2009
 01.08.2010
-01.01.2011
-01.01.2012
-01.01.2012
-01.01.2013
-01.06.2014
-01.01.2014
 
 introduit
 introduit
 introduit
 introduit
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
+introduit
+introduit
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -11806,6 +11853,8 @@ Contenu modifié
 19-066
 20-117
 20-117
+22-037
+22-037
 05-129
 06-34
 06-69
@@ -11815,12 +11864,6 @@ Contenu modifié
 08-114
 08-125
 10-41
-10-65
-11-129
-12-93
-12-93
-14-28
-14-96
 
 119
 
@@ -11836,7 +11879,19 @@ Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
 
+18.08.2010
+26.10.2011
+17.10.2012
+17.10.2012
+19.02.2014
+22.10.2014
 29.10.2014
 28.10.2015
 20.01.2016
@@ -11845,6 +11900,12 @@ Annexe 1
 09.11.2016
 
 Entrée en vigueur
+01.01.2011
+01.01.2012
+01.01.2012
+01.01.2013
+01.06.2014
+01.01.2014
 01.01.2015
 01.01.2016
 01.03.2016
@@ -11915,6 +11976,12 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Titre et contenu
 modifiés
 Contenu modifié
@@ -11935,6 +12002,12 @@ introduit
 Contenu modifié
 Contenu modifié
 
+10-65
+11-129
+12-93
+12-93
+14-28
+14-96
 14-100
 15-85
 16-007
