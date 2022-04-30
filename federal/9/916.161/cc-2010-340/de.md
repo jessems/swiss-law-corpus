@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/340"
 title: "Verordnung vom 12. Mai 2010 über das Inverkehrbringen von Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung, PSMV)"
 short: "PSMV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/340/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2010-340-20220101-de-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/340/20220501/de/xml/fedlex-data-admin-ch-eli-cc-2010-340-20220501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über das Inverkehrbringen von Pflanzenschutzmitteln
 
 (Pflanzenschutzmittelverordnung, PSMV)
 
-vom 12. Mai 2010 (Stand am 1. Januar 2022)
+vom 12. Mai 2010 (Stand am 1. Mai 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf das Chemikaliengesetz vom 15. Dezember 2000[^1] (ChemG), <br>auf die Artikel 148*a* Absatz 3, 158 Absatz 2, 159*a*, 160 Absätze 3–5, 161, 164, 168 und 177 des Landwirtschaftsgesetzes vom 29. April 1998[^2] (LwG), <br>auf Artikel 17 des Gentechnikgesetzes vom 21. März 2003[^3] (GTG) <br>und auf die Artikel 29, 29*d*Absatz 4 und 30*b*Absätze 1 und 2 Buchstabe a des Umweltschutzgesetzes vom 7. Oktober 1983[^4] (USG) <br>sowie in Ausführung des Bundesgesetzes vom 6. Oktober 1995[^5] über die <br>technischen Handelshemmnisse (THG),
+gestützt auf das Chemikaliengesetz vom 15. Dezember 2000[^1] (ChemG), <br>auf die Artikel 148*a* Absatz 3, 158 Absatz 2, 159*a*, 160 Absätze 3–5, 161, 164, 168 und 177 des Landwirtschaftsgesetzes vom 29. April 1998[^2] (LwG), <br>auf Artikel 17 des Gentechnikgesetzes vom 21. März 2003[^3] (GTG) <br>und auf die Artikel 29, 29*d* Absatz 4 und 30*b* Absätze 1 und 2 Buchstabe a des Umweltschutzgesetzes vom 7. Oktober 1983[^4] (USG) <br>sowie in Ausführung des Bundesgesetzes vom 6. Oktober 1995[^5] über die <br>technischen Handelshemmnisse (THG),
 
 verordnet:
 
@@ -1057,7 +1057,7 @@ Pflanzenschutzmittel, die nach Artikel 36 zugelassen sind, müssen nach den ents
 
 ###### Art. 55a[^120] Kennzeichnung von Pflanzenschutzmitteln, <br>die ausschliesslich genehmigte Grundstoffe enthalten
 
-Für Pflanzenschutzmittel, die ausschliesslich genehmigte Grundstoffe enthalten und die in Verkehr gebracht werden, müssen auf der Etikette in einer der Sprachen des Verkaufsgebiets folgende Informationen deutlich lesbar und dauerhaft aufgeführt sein:
+Für Pflanzenschutzmittel, die ausschliesslich genehmigte Grundstoffe enthalten und die in Verkehr gebracht werden, müssen auf der Etikette in mindestens einer Amtssprache des Abgabeortes folgende Informationen deutlich lesbar und dauerhaft aufgeführt sein:[^121]
 
 - a. Handelsnamen;
 - b. der Hinweis «Pflanzenschutzmittel aus Grundstoffen (zugelassen ohne Wirkungs- und Pflanzenverträglichkeitsnachweis)»;
@@ -1068,7 +1068,7 @@ Für Pflanzenschutzmittel, die ausschliesslich genehmigte Grundstoffe enthalten 
   - 1. bei festen Formulierungen in Gramm oder Kilogramm,
   - 2. bei Gasen in Gramm, Kilogramm, Millilitern oder Litern,
   - 3. bei flüssigen Formulierungen in Millilitern oder Litern;
-- f.[^121] gegebenenfalls die entsprechenden Angaben nach Artikel 10 ChemV[^122] zur Kennzeichnung gefährlicher Zubereitungen;
+- f.[^122] gegebenenfalls die entsprechenden Angaben nach Artikel 10 ChemV[^123] zur Kennzeichnung gefährlicher Zubereitungen;
 - g. Anwendungszweck;
 - h. Gebrauchsanweisung;
 - i. gegebenenfalls die Anwendungsbedingungen und ‑einschränkungen nach Anhang 1 Teil D;
@@ -1078,13 +1078,11 @@ Für Pflanzenschutzmittel, die ausschliesslich genehmigte Grundstoffe enthalten 
 
 <sup>1</sup> Die Angaben nach Artikel 55 Absatz 3 müssen auf der Etikette des Pflanzenschutzmittels angebracht sein.
 
-<sup>2</sup> Die Angaben nach Anhang 11 Ziffern 13, 14, 15 und 17 können in einem begleitenden Merkblatt stehen.[^123]
+<sup>2</sup> Die Angaben nach Anhang 11 Ziffern 13, 14, 15 und 17 können in einem begleitenden Merkblatt stehen.[^124]
 
-###### Art. 57 Sprache der Kennzeichnung
+###### Art. 57[^125] Sprache der Kennzeichnung
 
-<sup>1</sup> Die Kennzeichnung muss in mindestens zwei Amtssprachen abgefasst sein, wovon eine die Amtssprache des Verkaufsgebietes sein muss.
-
-<sup>2</sup> Die Kennzeichnung von Pflanzenschutzmitteln, die nach Artikel 36 zugelassen sind, muss mindestens in der Amtssprache des Verkaufsgebietes abgefasst sein.
+Die Kennzeichnung muss in mindestens einer Amtssprache des Abgabeortes erfolgen.
 
 ###### Art. 58 Deklaration gentechnisch veränderter Pflanzenschutzmittel
 
@@ -1094,11 +1092,11 @@ Für Pflanzenschutzmittel, die ausschliesslich genehmigte Grundstoffe enthalten 
 
 ###### Art. 59 Sicherheitsdatenblatt
 
-<sup>1</sup> Für Pflanzenschutzmittel müssen Sicherheitsdatenblätter sinngemäss nach den Artikeln 19–22 ChemV[^124] erstellt und abgegeben werden; die Expositionsszenarien nach Artikel 20 Absatz 2 ChemV müssen dem Sicherheitsdatenblatt nicht beigefügt werden. Die Bewilligungsinhaberin nach dieser Verordnung entspricht der Herstellerin nach der ChemV.[^125]
+<sup>1</sup> Für Pflanzenschutzmittel müssen Sicherheitsdatenblätter sinngemäss nach den Artikeln 19–22 ChemV[^126] erstellt und abgegeben werden; die Expositionsszenarien nach Artikel 20 Absatz 2 ChemV müssen dem Sicherheitsdatenblatt nicht beigefügt werden. Die Bewilligungsinhaberin nach dieser Verordnung entspricht der Herstellerin nach der ChemV.[^127]
 
-<sup>2</sup> Die Sicherheitsdatenblätter können in elektronischer Form zur Verfügung gestellt werden. Auf Anfrage sind sie in Papierform abzugeben.[^126]
+<sup>2</sup> Die Sicherheitsdatenblätter können in elektronischer Form zur Verfügung gestellt werden. Auf Anfrage sind sie in Papierform abzugeben.[^128]
 
-<sup>3</sup> Die Sicherheitsdatenblätter müssen gemäss Artikel 23 ChemV aufbewahrt werden.[^127]
+<sup>3</sup> Die Sicherheitsdatenblätter müssen gemäss Artikel 23 ChemV aufbewahrt werden.[^129]
 
 ###### Art. 60 Werbung
 
@@ -1118,7 +1116,7 @@ Für Pflanzenschutzmittel, die ausschliesslich genehmigte Grundstoffe enthalten 
 
 <sup>1</sup> Wer mit Pflanzenschutzmitteln oder ihren Abfällen umgeht, muss dafür sorgen, dass sie keine unannehmbaren Nebenwirkungen auf Mensch, Tier und Umwelt haben.
 
-<sup>2</sup> Pflanzenschutzmittel müssen sachgemäss verwendet werden. Sie dürfen nur zu Zwecken verwendet werden, für die sie zugelassen wurden. Diese Verwendung umfasst die Befolgung der Grundsätze der guten Pflanzenschutzpraxis und die Einhaltung der in Artikel 18 festgelegten und auf der Etikette angegebenen Anforderungen. Wer Pflanzenschutzmittel verwendet, die ausschliesslich genehmigte Grundstoffe enthalten, muss zusätzlich die Bedingungen und Einschränkungen nach Anhang 1 Teil D einhalten.[^128]
+<sup>2</sup> Pflanzenschutzmittel müssen sachgemäss verwendet werden. Sie dürfen nur zu Zwecken verwendet werden, für die sie zugelassen wurden. Diese Verwendung umfasst die Befolgung der Grundsätze der guten Pflanzenschutzpraxis und die Einhaltung der in Artikel 18 festgelegten und auf der Etikette angegebenen Anforderungen. Wer Pflanzenschutzmittel verwendet, die ausschliesslich genehmigte Grundstoffe enthalten, muss zusätzlich die Bedingungen und Einschränkungen nach Anhang 1 Teil D einhalten.[^130]
 
 <sup>3</sup> Es dürfen nur Geräte eingesetzt werden, die eine fachgerechte und gezielte Verwendung der Pflanzenschutzmittel ermöglichen.
 
@@ -1126,27 +1124,27 @@ Für Pflanzenschutzmittel, die ausschliesslich genehmigte Grundstoffe enthalten 
 
 <sup>1</sup> Herstellerinnen, Lieferantinnen, Händlerinnen, Importeurinnen und Exporteurinnen von Pflanzenschutzmitteln müssen über mindestens fünf Jahre Aufzeichnungen über die Pflanzenschutzmittel führen, die sie herstellen, einführen, ausführen, lagern, verwenden oder in Verkehr bringen. Berufliche Verwender und Verwenderinnen von Pflanzenschutzmitteln müssen über mindestens drei Jahre Aufzeichnungen über die Pflanzenschutzmittel führen, die sie verwenden, in denen die Bezeichnung des Pflanzenschutzmittels, der Zeitpunkt der Anwendung, die verwendete Menge, die behandelte Fläche und die Nutzpflanze, für die das Pflanzenschutzmittel verwendet wurde, vermerkt sind. Sie müssen die einschlägigen Informationen in diesen Aufzeichnungen auf Anfrage der zuständigen Behörde zur Verfügung stellen.
 
-<sup>2</sup> Bewilligungsinhaberinnen und Importeurinnen von Pflanzenschutzmitteln, die in der Liste nach Artikel 36 aufgeführt und zum Weiterverkauf bestimmt sind, müssen dem Bundesamt für Landwirtschaft (BLW) jährlich alle Daten über das Umsatzvolumen mit Pflanzenschutzmitteln übermitteln.[^129]
+<sup>2</sup> Bewilligungsinhaberinnen und Importeurinnen von Pflanzenschutzmitteln, die in der Liste nach Artikel 36 aufgeführt und zum Weiterverkauf bestimmt sind, müssen dem Bundesamt für Landwirtschaft (BLW) jährlich alle Daten über das Umsatzvolumen mit Pflanzenschutzmitteln übermitteln.[^131]
 
 <sup>3</sup> Die Daten nach Absatz 2 müssen mit den im Rahmen internationaler Informationssysteme erforderlichen Daten, insbesondere jenen der EU, vergleichbar sein.
 
-###### Art. 63[^130] Aufbewahrung
+###### Art. 63[^132] Aufbewahrung
 
-Pflanzenschutzmittel müssen nach den Artikeln 57 und 62 ChemV[^131] aufbewahrt werden.
+Pflanzenschutzmittel müssen nach den Artikeln 57 und 62 ChemV[^133] aufbewahrt werden.
 
-###### Art. 64[^132] Abgabe
+###### Art. 64[^134] Abgabe
 
-<sup>1</sup> Für die Abgabe von Pflanzenschutzmitteln gelten die Artikel 58, 63–66 und 68 ChemV[^133] sinngemäss.
+<sup>1</sup> Für die Abgabe von Pflanzenschutzmitteln gelten die Artikel 58, 63–66 und 68 ChemV[^135] sinngemäss.
 
 <sup>2</sup> Zusätzlich gilt Artikel 59 ChemV sinngemäss für Betriebe, die Pflanzenschutzmittel in Verkehr bringen.
 
-<sup>3</sup> Pflanzenschutzmittel, deren Kennzeichnung ein Element nach Anhang 5 Ziffer 1.2 Buchstabe a oder b oder Ziffer 2.2 Buchstabe a oder b ChemV enthält, dürfen nicht an nichtberufliche Verwender und Verwenderinnen abgegeben werden. Für die gewerbliche Abgabe solcher Pflanzenschutzmittel an berufliche Verwender und Verwenderinnen gelten die Artikel 65 Absatz 1 und 66 Absatz 1 Buchstabe a ChemV sinngemäss.[^134]
+<sup>3</sup> Pflanzenschutzmittel, deren Kennzeichnung ein Element nach Anhang 5 Ziffer 1.2 Buchstabe a oder b oder Ziffer 2.2 Buchstabe a oder b ChemV enthält, dürfen nicht an nichtberufliche Verwender und Verwenderinnen abgegeben werden. Für die gewerbliche Abgabe solcher Pflanzenschutzmittel an berufliche Verwender und Verwenderinnen gelten die Artikel 65 Absatz 1 und 66 Absatz 1 Buchstabe a ChemV sinngemäss.[^136]
 
-<sup>4</sup> An nichtberufliche Verwender und Verwenderinnen dürfen ausschliesslich Pflanzenschutzmittel abgegeben werden, die für die nichtberufliche Verwendung bewilligt sind.[^135]
+<sup>4</sup> An nichtberufliche Verwender und Verwenderinnen dürfen ausschliesslich Pflanzenschutzmittel abgegeben werden, die für die nichtberufliche Verwendung bewilligt sind.[^137]
 
-###### Art. 65[^136] Diebstahl, Verlust, irrtümliches Inverkehrbringen
+###### Art. 65[^138] Diebstahl, Verlust, irrtümliches Inverkehrbringen
 
-Für Diebstahl, Verlust oder irrtümliches Inverkehrbringen von Pflanzenschutzmitteln gilt Artikel 67 ChemV[^137].
+Für Diebstahl, Verlust oder irrtümliches Inverkehrbringen von Pflanzenschutzmitteln gilt Artikel 67 ChemV[^139].
 
 ###### Art. 66 Allgemeine Verwendungsvorschriften
 
@@ -1158,17 +1156,17 @@ Wird das Gefährdungspotenzial eines Pflanzenschutzmittels von der Zulassungsste
 
 ###### Art. 68 Anwendungsbeschränkungen
 
-<sup>1</sup> Pflanzenschutzmittel dürfen in den Zonen S2 und S<sub>h</sub> von Grundwasserschutzzonen nicht angewendet werden, sofern sie oder ihre biologisch bedeutsamen Metaboliten aufgrund ihrer Mobilität oder ihrer mangelnden Abbaubarkeit in die Trinkwasserfassung gelangen können.[^138]
+<sup>1</sup> Pflanzenschutzmittel dürfen in den Zonen S2 und S<sub>h</sub> von Grundwasserschutzzonen nicht angewendet werden, sofern sie oder ihre biologisch bedeutsamen Metaboliten aufgrund ihrer Mobilität oder ihrer mangelnden Abbaubarkeit in die Trinkwasserfassung gelangen können.[^140]
 
-<sup>2</sup> Die Zulassungsstelle verfügt eine entsprechende Auflage, wenn die Prüfung des Dossiers zeigt, dass zu erwarten ist, dass in den Grundwasserfassungen im Trinkwasser die Höchstkonzentration des Pflanzenschutzmittels nach der Verordnung des EDI vom 16. Dezember 2016[^139] über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen erreicht werden könnte.[^140]
+<sup>2</sup> Die Zulassungsstelle verfügt eine entsprechende Auflage, wenn die Prüfung des Dossiers zeigt, dass zu erwarten ist, dass in den Grundwasserfassungen im Trinkwasser die Höchstkonzentration des Pflanzenschutzmittels nach der Verordnung des EDI vom 16. Dezember 2016[^141] über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen erreicht werden könnte.[^142]
 
-<sup>3</sup> Die Zulassungsstelle veröffentlicht ein Verzeichnis der Pflanzenschutzmittel, die in den Zonen S2 und S<sub>h</sub> von Grundwasserschutzzonen nicht verwendet werden dürfen, und führt dieses laufend nach.[^141]
+<sup>3</sup> Die Zulassungsstelle veröffentlicht ein Verzeichnis der Pflanzenschutzmittel, die in den Zonen S2 und S<sub>h</sub> von Grundwasserschutzzonen nicht verwendet werden dürfen, und führt dieses laufend nach.[^143]
 
-<sup>4</sup> Die Verwendung von Pflanzenschutzmitteln deren Kennzeichnung ein Element nach Anhang 5 Ziffer 1.1 oder Ziffer 1.2 Buchstabe a oder b oder Ziffer 2.1 oder Ziffer 2.2 Buchstabe a oder b ChemV[^142] enthält ist in Siedlungsgebieten auf Flächen wie Parks, Gärten, Sport- und Freizeitanlagen, Pausenplätzen oder Spielplätzen sowie in unmittelbarer Nähe von Gesundheitseinrichtungen untersagt. Das Verbot gilt nicht für die Verwendung auf landwirtschaftlichen Produktionsflächen in Siedlungsgebieten.[^143]
+<sup>4</sup> Die Verwendung von Pflanzenschutzmitteln deren Kennzeichnung ein Element nach Anhang 5 Ziffer 1.1 oder Ziffer 1.2 Buchstabe a oder b oder Ziffer 2.1 oder Ziffer 2.2 Buchstabe a oder b ChemV[^144] enthält ist in Siedlungsgebieten auf Flächen wie Parks, Gärten, Sport- und Freizeitanlagen, Pausenplätzen oder Spielplätzen sowie in unmittelbarer Nähe von Gesundheitseinrichtungen untersagt. Das Verbot gilt nicht für die Verwendung auf landwirtschaftlichen Produktionsflächen in Siedlungsgebieten.[^145]
 
 <sup>5</sup> Die zuständigen kantonalen Stellen können Abweichungen von den Bestimmungen von Absatz 4 bewilligen, wenn keine anderen Bekämpfungsmittel bestehen. In diesem Fall sind geeignete Massnahmen zu treffen, um die Nutzer und Nutzerinnen der betroffenen Zonen zu schützen.
 
-<sup>6</sup> Für die übrigen Verbote und Einschränkungen bei der Verwendung von Pflanzenschutzmitteln gilt Anhang 2.5 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^144] (ChemRRV).
+<sup>6</sup> Für die übrigen Verbote und Einschränkungen bei der Verwendung von Pflanzenschutzmitteln gilt Anhang 2.5 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^146] (ChemRRV).
 
 <sup>7</sup> Für Pflanzenschutzmittel, die aus Organismen bestehen, die nicht gentechnisch verändert sind und auch keine solchen enthalten, gilt Anhang 2.5 ChemRRV sinngemäss.
 
@@ -1192,9 +1190,9 @@ Wird das Gefährdungspotenzial eines Pflanzenschutzmittels von der Zulassungsste
 
 ###### Art. 71 Zulassungsstelle und Steuerungsausschuss
 
-<sup>1</sup> Die Zulassungsstelle für Pflanzenschutzmittel ist dem Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) zugewiesen.[^145]
+<sup>1</sup> Die Zulassungsstelle für Pflanzenschutzmittel ist dem Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) zugewiesen.[^147]
 
-<sup>2</sup> Für die Zulassungsstelle wird ein Steuerungsausschuss eingesetzt. Seine Zusammensetzung richtet sich nach Artikel 77 ChemV[^146].[^147]
+<sup>2</sup> Für die Zulassungsstelle wird ein Steuerungsausschuss eingesetzt. Seine Zusammensetzung richtet sich nach Artikel 77 ChemV[^148].[^149]
 
 <sup>3</sup>
 
@@ -1205,7 +1203,7 @@ Der Steuerungsausschuss hat folgende Aufgaben und Befugnisse:
 
 <sup>4</sup> Der Steuerungsausschuss entscheidet einvernehmlich.
 
-###### Art. 72[^148] Beurteilungsstellen
+###### Art. 72[^150] Beurteilungsstellen
 
 <sup>1</sup>
 
@@ -1218,7 +1216,7 @@ Beurteilungsstellen sind:
 
 <sup>2</sup> Die Beurteilungsstellen berücksichtigen bei der Beurteilung von Pflanzenschutzmitteln die technischen Dokumente und andere Leitlinien, die in der EU verabschiedet wurden.
 
-###### Art. 72a[^149] Aufgaben des BAFU
+###### Art. 72a[^151] Aufgaben des BAFU
 
 <sup>1</sup>
 
@@ -1228,9 +1226,9 @@ Das BAFU beurteilt:
 - b. den Verbleib und die Verteilung der Pflanzenschutzmittel in der Umwelt;
 - c. die Auswirkungen der Pflanzenschutzmittel auf Vögel und andere terrestrische Wirbeltiere, auf Wasserorganismen und ausserhalb der behandelten landwirtschaftlichen Fläche auf andere Nichtzielarten.
 
-<sup>2</sup> Handelt es sich um Pflanzenschutzmittel, die gentechnisch veränderte Organismen sind oder solche enthalten, so richten sich die Aufgaben des BAFU nach den Bestimmungen der FrSV[^150].
+<sup>2</sup> Handelt es sich um Pflanzenschutzmittel, die gentechnisch veränderte Organismen sind oder solche enthalten, so richten sich die Aufgaben des BAFU nach den Bestimmungen der FrSV[^152].
 
-###### Art. 72b[^151] Aufgaben des BLV
+###### Art. 72b[^153] Aufgaben des BLV
 
 Das BLV beurteilt:
 
@@ -1242,7 +1240,7 @@ Das BLV beurteilt:
   - 2. die zu bekämpfenden Wirbeltiere;
 - d. die Auswirkungen möglicher Rückstände von Pflanzenschutzmitteln in oder auf Lebensmitteln auf die Gesundheit von Menschen.
 
-###### Art. 72c[^152] Aufgaben des BLW
+###### Art. 72c[^154] Aufgaben des BLW
 
 Das BLW mit seiner eidgenössischen landwirtschaftlichen Forschungsanstalt (Agroscope) und der Eidgenössischen Forschungsanstalt für Wald, Schnee und Landschaft (WSL) beurteilt:
 
@@ -1252,7 +1250,7 @@ Das BLW mit seiner eidgenössischen landwirtschaftlichen Forschungsanstalt (Agro
 - d. das Verhalten von Rückständen von Pflanzenschutzmitteln auf Nutzpflanzen und Erntegüter;
 - e. die Identität und die physikalisch-chemischen Eigenschaften der Pflanzenschutzmittel.
 
-###### Art. 72d[^153] Aufgaben des SECO
+###### Art. 72d[^155] Aufgaben des SECO
 
 Das SECO beurteilt die Auswirkungen der Pflanzenschutzmittel auf die Gesundheit der beruflichen Verwender und Verwenderinnen sowie der Arbeitskräfte, die nach der Verwendung eines Pflanzenschutzmittels einer Belastung ausgesetzt sind. Es stützt sich dabei auf die toxikologische Beurteilung des Pflanzenschutzmittels durch das BLV.
 
@@ -1264,11 +1262,11 @@ Die Zulassungsstelle hat folgende Aufgaben:
 
 - a. Sie koordiniert die Zusammenarbeit der Beurteilungsstellen.
 - b. Sie holt die Bewertung und Stellungnahme der fachlich zuständigen Beurteilungsstellen ein.
-- c.[^154] Sie entscheidet im Einvernehmen mit den Beurteilungsstellen über die Gesuche um Bewilligung eines Pflanzenschutzmittels.
+- c.[^156] Sie entscheidet im Einvernehmen mit den Beurteilungsstellen über die Gesuche um Bewilligung eines Pflanzenschutzmittels.
 
 <sup>2</sup> Sie holt vor der Aufnahme eines Pflanzenschutzmittels in die Liste nach Artikel 36 sowie vor der Zulassung zur Bewältigung von Notfallsituationen nach Artikel 40 die Stellungnahme derjenigen Beurteilungsstellen ein, deren Zuständigkeitsbereiche betroffen sind.
 
-<sup>3</sup> Sie leitet und koordiniert das Zulassungsverfahren für Pflanzenschutzmittel, die aus gentechnisch veränderten Organismen bestehen oder solche enthalten, unter Berücksichtigung der FrSV[^155]. Sie führt die für die Erteilung der Bewilligung allenfalls erforderlichen Freisetzungsversuche nur durch, wenn dabei die Anforderungen der FrSV erfüllt sind.
+<sup>3</sup> Sie leitet und koordiniert das Zulassungsverfahren für Pflanzenschutzmittel, die aus gentechnisch veränderten Organismen bestehen oder solche enthalten, unter Berücksichtigung der FrSV[^157]. Sie führt die für die Erteilung der Bewilligung allenfalls erforderlichen Freisetzungsversuche nur durch, wenn dabei die Anforderungen der FrSV erfüllt sind.
 
 <sup>4</sup>
 
@@ -1281,7 +1279,7 @@ Sie verfügt die Änderung oder den Widerruf von Bewilligungen:
 
 <sup>6</sup> Die Zulassungsstelle kann mit kantonalen Vollzugsbehörden Kontrollen des Inverkehrbringens oder der Verwendung bestimmter Pflanzenschutzmittel organisieren.
 
-<sup>7</sup> Für die Mitwirkung der Beurteilungsstellen gelten die Artikel 62*a* und 62*b* RVOG[^156].[^157]
+<sup>7</sup> Für die Mitwirkung der Beurteilungsstellen gelten die Artikel 62*a* und 62*b* RVOG[^158].[^159]
 
 ###### Art. 74 Auskunftsstelle für Vergiftungen
 
@@ -1291,7 +1289,7 @@ Auskunftsstelle für Vergiftungen ist das Schweizerische Toxikologische Informat
 
 <sup>1</sup> Das BLW bestimmt, nach Anhörung der Schweizerischen Akkreditierungsstelle (SAS), das Verfahren, um bei Versuchen die Konformität mit der guten experimentellen Praxis zu attestieren.
 
-<sup>2</sup> Das BLW oder die von ihm bezeichnete Stelle attestiert auf Anfrage die Konformität der Versuche. Die Gebühren zulasten der Gesuchstellerin sind in der Verordnung vom 10. März 2006<sup>[^158]</sup> über die Gebühren des Staatssekretariats für Wirtschaft im Bereich der Akkreditierung festgelegt.
+<sup>2</sup> Das BLW oder die von ihm bezeichnete Stelle attestiert auf Anfrage die Konformität der Versuche. Die Gebühren zulasten der Gesuchstellerin sind in der Verordnung vom 10. März 2006<sup>[^160]</sup> über die Gebühren des Staatssekretariats für Wirtschaft im Bereich der Akkreditierung festgelegt.
 
 ###### Art. 76 Sachverständige
 
@@ -1299,7 +1297,7 @@ Die Zulassungsstelle kann für den Vollzug dieser Verordnung Sachverständige be
 
 ###### Art. 77 Einfuhr und Generaleinfuhrbewilligung
 
-<sup>1</sup> Die Einfuhr von Pflanzenschutzmitteln zu Berufs- oder Handelszwecken bedarf einer Generaleinfuhrbewilligung (GEB). Diese wird vom BLW erteilt.[^159]
+<sup>1</sup> Die Einfuhr von Pflanzenschutzmitteln zu Berufs- oder Handelszwecken bedarf einer Generaleinfuhrbewilligung (GEB). Diese wird vom BLW erteilt.[^161]
 
 <sup>2</sup> Die GEB wird auf schriftliches Gesuch hin Personen erteilt, die ihren Wohn- oder Geschäftssitz oder eine Zweigniederlassung in der Schweiz haben oder Angehörige eines Staates sind, mit dem die Schweiz in einem Abkommen den Verzicht auf diese Anforderung festgelegt hat.
 
@@ -1309,15 +1307,15 @@ Die Zulassungsstelle kann für den Vollzug dieser Verordnung Sachverständige be
 
 <sup>5</sup> Die Zulassungsstelle informiert die kantonalen Behörden über die in ihrem Gebiet ansässigen Inhaberinnen einer GEB.
 
-<sup>6</sup> Ein Pflanzenschutzmittel darf nur eingeführt werden, wenn es gemäss dieser Verordnung zugelassen wurde oder wenn gemäss Artikel 14 Absatz 2 keine Zulassung erforderlich ist.[^160]
+<sup>6</sup> Ein Pflanzenschutzmittel darf nur eingeführt werden, wenn es gemäss dieser Verordnung zugelassen wurde oder wenn gemäss Artikel 14 Absatz 2 keine Zulassung erforderlich ist.[^162]
 
-###### Art. 78[^161] Befugnisse der Zollstellen
+###### Art. 78[^163] Befugnisse der Zollstellen
 
-Die Zollstellen kontrollieren auf Ersuchen der Zulassungsstelle, ob Pflanzenschutzmittel den Einfuhrbestimmungen dieser Verordnung entsprechen. Im Übrigen gilt Artikel 83 Absatz 3 ChemV[^162].
+Die Zollstellen kontrollieren auf Ersuchen der Zulassungsstelle, ob Pflanzenschutzmittel den Einfuhrbestimmungen dieser Verordnung entsprechen. Im Übrigen gilt Artikel 83 Absatz 3 ChemV[^164].
 
-###### Art. 79[^163] Gebühren
+###### Art. 79[^165] Gebühren
 
-Die Gebührenpflicht und die Gebührenbemessung für Verwaltungshandlungen nach dieser Verordnung richten sich nach der Gebührenverordnung BLV vom 30. Oktober 1985[^164].
+Die Gebührenpflicht und die Gebührenbemessung für Verwaltungshandlungen nach dieser Verordnung richten sich nach der Gebührenverordnung BLV vom 30. Oktober 1985[^166].
 
 ## 2. Abschnitt: Kantone
 
@@ -1328,7 +1326,7 @@ Die Gebührenpflicht und die Gebührenbemessung für Verwaltungshandlungen nach 
 Die Kantone sind für die Marktüberwachung von Pflanzenschutzmitteln und für die Kontrolle der vorschriftsgemässen Verwendung von Pflanzenschutzmitteln verantwortlich. Subsidiär werden die Aufgaben von folgenden Stellen wahrgenommen:
 
 - a. die Aufgabe der Marktüberwachung von Pflanzenschutzmitteln: von der Zulassungsstelle in Zusammenarbeit mit dem BLW;
-- b. die Aufgaben der Kontrolle der vorschriftsgemässen Verwendung von Pflanzenschutzmitteln in der Landwirtschaft: vom BLW.[^165]
+- b. die Aufgaben der Kontrolle der vorschriftsgemässen Verwendung von Pflanzenschutzmitteln in der Landwirtschaft: vom BLW.[^167]
 
 <sup>2</sup>
 
@@ -1336,7 +1334,7 @@ Die Kantone überprüfen insbesondere die Einhaltung:
 
 - a. der gestützt auf die Artikel 18 und 37 getroffenen Verfügungen;
 - b. der Vorschriften über Verpackung, Kennzeichnung, Sicherheitsdatenblatt und Werbung (Art. 54–60);
-- c.[^166] der Vorschriften über die Sorgfaltspflicht (Art. 61), die Aufbewahrung (Art. 63), die Abgabe (Art. 64), über Diebstahl, Verlust und irrtümliches Inverkehrbringen (Art. 65), über die Anwendungsbeschränkungen (Art. 68) und die Rücknahmepflicht (Art. 70).
+- c.[^168] der Vorschriften über die Sorgfaltspflicht (Art. 61), die Aufbewahrung (Art. 63), die Abgabe (Art. 64), über Diebstahl, Verlust und irrtümliches Inverkehrbringen (Art. 65), über die Anwendungsbeschränkungen (Art. 68) und die Rücknahmepflicht (Art. 70).
 
 <sup>3</sup> Sie stellen den Vollzug von Verwendungsverboten nach Artikel 67 sicher.
 
@@ -1356,9 +1354,9 @@ Die Kantone überprüfen insbesondere die Einhaltung:
 
 ## 4. Abschnitt: Weitergabe von Daten und Dokumentation
 
-###### Art. 82[^167] Weitergabe von Daten
+###### Art. 82[^169] Weitergabe von Daten
 
-Für die Weitergabe von Daten zu Pflanzenschutzmitteln gelten die Artikel 74–76 ChemV[^168] sinngemäss.
+Für die Weitergabe von Daten zu Pflanzenschutzmitteln gelten die Artikel 74–76 ChemV[^170] sinngemäss.
 
 ###### Art. 83 Dokumentation
 
@@ -1376,25 +1374,25 @@ Die Zulassungsstelle führt die bereichsübergreifende Dokumentation für Pflanz
 
 ###### Art. 84 Aufhebung bisherigen Rechts
 
-Die Pflanzenschutzmittelverordnung vom 18. Mai 2005[^169] wird aufgehoben.
+Die Pflanzenschutzmittelverordnung vom 18. Mai 2005[^171] wird aufgehoben.
 
 ###### Art. 85 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^170]
+…[^172]
 
 ## 2. Abschnitt: Übergangsbestimmungen
 
-###### Art. 86 Übergangsbestimmungen zum Inkrafttreten vom 1. Juli 2011[^171]
+###### Art. 86 Übergangsbestimmungen zum Inkrafttreten vom 1. Juli 2011[^173]
 
 <sup>1</sup>
 
 Die Bedingungen für die Aufnahme von Wirkstoffen in Anhang 1 nach altem Recht gelten nach Inkrafttreten dieser Verordnung für:
 
-- a. Gesuche um Genehmigung von Wirkstoffen, für die eine Entscheidung nach Artikel 6 Absatz 3 der Richtlinie 91/414/EWG[^172] vor dem 14. Juni 2011 getroffen wurde;
-- b. Gesuche um Genehmigung, Überprüfung oder Neubewertung von Stoffen, bei denen Vollständigkeit nach Artikel 16 der Verordnung (EG) Nr. 33/2008[^173] festgestellt wurde;
-- c. Gesuche um Genehmigung, Überprüfung oder Neubewertung von Stoffen, bei denen Vollständigkeit nach Artikel 6 der Verordnung (EG) Nr. 33/2008[^174] vor dem 14. Juni 2011 festgestellt wurde.
+- a. Gesuche um Genehmigung von Wirkstoffen, für die eine Entscheidung nach Artikel 6 Absatz 3 der Richtlinie 91/414/EWG[^174] vor dem 14. Juni 2011 getroffen wurde;
+- b. Gesuche um Genehmigung, Überprüfung oder Neubewertung von Stoffen, bei denen Vollständigkeit nach Artikel 16 der Verordnung (EG) Nr. 33/2008[^175] festgestellt wurde;
+- c. Gesuche um Genehmigung, Überprüfung oder Neubewertung von Stoffen, bei denen Vollständigkeit nach Artikel 6 der Verordnung (EG) Nr. 33/2008[^176] vor dem 14. Juni 2011 festgestellt wurde.
 
 <sup>2</sup> Bewilligungen, die vor dem Inkrafttreten dieser Verordnung erteilt worden sind, bleiben gültig. Wurde nach den vor Inkrafttreten dieser Verordnung geltenden Bestimmungen kein anderes Datum festgelegt, laufen sie spätestens am 31. Juli 2015 ab.
 
@@ -1408,7 +1406,7 @@ Die Bedingungen für die Aufnahme von Wirkstoffen in Anhang 1 nach altem Recht g
 
 <sup>7</sup> Für Stoffe und Pflanzenschutzmittel, für die vor Inkrafttreten dieser Verordnung ein Gesuch gestellt wurde, gelten die Bestimmungen nach Artikel 48 Absätze 1 und 2 nicht.
 
-###### Art. 86a[^175] Übergangsbestimmungen zur Änderung vom 23. Mai 2012
+###### Art. 86a[^177] Übergangsbestimmungen zur Änderung vom 23. Mai 2012
 
 <sup>1</sup>
 
@@ -1417,29 +1415,29 @@ Pflanzenschutzmittel, die nach bisherigem Recht gekennzeichnet und verpackt sind
 - a. bis zum 31. Mai 2018 in Verkehr gebracht werden;
 - b. bis zum 31. Oktober 2020 verwendet werden.
 
-<sup>2</sup> Soll die Zulassungsstelle die neue Einstufung und Kennzeichnung nach der Verordnung (EG) Nr. 1272/2008[^176] im Sinne des GHS bis spätestens Mitte 2017 verfügen, so müssen ihr die Vorschläge zur neuen Einstufung und Kennzeichnung bis zum 31. Dezember 2014 eingereicht werden. Verfügt die Zulassungsstelle die neue Einstufung und Kennzeichnung nicht bis spätestens Mitte 2017, so kann sie die Fristen nach Absatz 1 für das betroffene Pflanzenschutzmittel angemessen verlängern.
+<sup>2</sup> Soll die Zulassungsstelle die neue Einstufung und Kennzeichnung nach der Verordnung (EG) Nr. 1272/2008[^178] im Sinne des GHS bis spätestens Mitte 2017 verfügen, so müssen ihr die Vorschläge zur neuen Einstufung und Kennzeichnung bis zum 31. Dezember 2014 eingereicht werden. Verfügt die Zulassungsstelle die neue Einstufung und Kennzeichnung nicht bis spätestens Mitte 2017, so kann sie die Fristen nach Absatz 1 für das betroffene Pflanzenschutzmittel angemessen verlängern.
 
-<sup>3</sup> …[^177]
+<sup>3</sup> …[^179]
 
-###### Art. 86b[^178] Übergangsbestimmung zur Änderung vom 20. Mai 2015
+###### Art. 86b[^180] Übergangsbestimmung zur Änderung vom 20. Mai 2015
 
 Für Pflanzenschutzmittel, die nach Artikel 86*a* Absatz 1 nach bisherigem Recht gekennzeichnet und verpackt sind, darf bis zum 31. Mai 2018 ein nach bisherigem Recht erstelltes Sicherheitsdatenblatt abgegeben werden.
 
-###### Art. 86c[^179] Übergangsbestimmungen zur Änderung vom 28. Oktober 2015
+###### Art. 86c[^181] Übergangsbestimmungen zur Änderung vom 28. Oktober 2015
 
 <sup>1</sup> Die Unterlagen zum Gesuch um Aufnahmen eines Wirkstoffes in Anhang 1 können bis zum 31. Dezember 2016 nach den Anforderungen nach bisherigem Recht eingereicht werden.
 
 <sup>2</sup> Die Unterlagen zum Gesuch um Bewilligung für das Inverkehrbringen eines Pflanzenschutzmittels können bis zum 31. Dezember 2016 nach den Anforderungen nach bisherigem Recht eingereicht werden.
 
-###### Art. 86d<sup>[^180]</sup> Übergangsbestimmung zur Änderung vom 31. Oktober 2018
+###### Art. 86d<sup>[^182]</sup> Übergangsbestimmung zur Änderung vom 31. Oktober 2018
 
 Pflanzenschutzmittel, deren Bewilligung nach bisherigem Recht auf ein Datum nach dem 1. Januar 2019 befristet ist, können nach diesem Datum ohne zeitliche Beschränkung in Verkehr gebracht und verwendet werden, es sei denn, die Bewilligung wurde gestützt auf Artikel 29, 29*a* oder 30 widerrufen oder geändert.
 
-###### Art. 86e[^181] Übergangsbestimmung zur Änderung vom 11. November 2020
+###### Art. 86e[^183] Übergangsbestimmung zur Änderung vom 11. November 2020
 
 Gesuche um die Reevaluation von Wirkstoffen, die vor Inkrafttreten der Änderung vom 11. November 2020 eingereicht wurden, werden nach den Verfahrensregeln des bisherigen Rechts behandelt.
 
-###### Art. 86f[^182] Übergangsbestimmung zur Änderung vom 17. Mai 2021
+###### Art. 86f[^184] Übergangsbestimmung zur Änderung vom 17. Mai 2021
 
 Pflanzenschutzmittel, die Wirkstoffe enthalten, die mit der Änderung vom 17. Mai 2021 aus Anhang 1 gestrichen werden, dürfen bis zu den folgenden Daten in Verkehr gebracht und verwendet werden:
 
@@ -1461,7 +1459,7 @@ Pflanzenschutzmittel, die Wirkstoffe enthalten, die mit der Änderung vom 17. Ma
 | Thiophanate-methyl | 30.09.2021 | 31.12.2021 |
 | zeta-Cypermethrin | 31.12.2021 | 01.06.2022 |
 
-###### Art. 86g[^183] Übergangsbestimmung zur Änderung vom 30. November 2021
+###### Art. 86g[^185] Übergangsbestimmung zur Änderung vom 30. November 2021
 
 Pflanzenschutzmittel, die Wirkstoffe enthalten, die mit der Änderung vom 30. November 2021 aus Anhang 1 gestrichen werden, dürfen bis zu den folgenden Daten in Verkehr gebracht und verwendet werden:
 
@@ -1876,7 +1874,7 @@ Anhang 1
 | Gebräuchliche Bezeichnung | Spezifikation | Wirkungsart / Besondere Bedingungen und Einschränkungen |
 |---|---|---|
 | Bier CAS-Nr.: 8029-31-0 | Lebensmittel gemäss Lebensmittelgesetzgebung | Anwendung als Lockmittel für Becherfallen |
-| Tonhaltige Pflanzenkohle – CAS-Nr.: 7440-44-0 (Aktivkohle)– CAS-Nr.: 1333-86-4 (Kohlenschwarz)– CAS-Nr.: 1302-78-9 (Bentonit) | Gemisch aus Pflanzenkohle und Bentonit. Kohle: Erforderliche Reinheit gemäss Verordnung (EU) Nr. 231/2012[^184] Bentonit: Erforderliche Reinheit gemäss Durchführungsverordnung (EU) Nr. 1060/2013[^185] | Anwendung zur Bekämpfung von Esca im Weinbau mittels Einarbeitung in den Boden; Höchstdosis 500 kg/ha |
+| Tonhaltige Pflanzenkohle – CAS-Nr.: 7440-44-0 (Aktivkohle)– CAS-Nr.: 1333-86-4 (Kohlenschwarz)– CAS-Nr.: 1302-78-9 (Bentonit) | Gemisch aus Pflanzenkohle und Bentonit. Kohle: Erforderliche Reinheit gemäss Verordnung (EU) Nr. 231/2012[^186] Bentonit: Erforderliche Reinheit gemäss Durchführungsverordnung (EU) Nr. 1060/2013[^187] | Anwendung zur Bekämpfung von Esca im Weinbau mittels Einarbeitung in den Boden; Höchstdosis 500 kg/ha |
 | Chitosanhydrochlorid CAS-Nr.: 70694-72-3 | Reinheit gemäss Spezifikationen des <br>Europäischen Arzneibuches. <br>Höchstgehalt an Schwermetallen: 40 ppm | Anwendung als Fungizid und Bakterizid zur Saat- und Pflanzgutbehandlung oder Blattanwendung; Höchstdosis 800 g a.i/ha. |
 | Natriumchlorid CAS-Nr.: 7647-14-5 | Reinheit 970 g/kg Lebensmittel gemäss Lebensmittelgesetzgebung | Anwendung als Fungizid gegen Echten Mehltau der Weinrebe, Stadium BBCH 10 bis 57; Höchstdosis 6 kg a.i./ha und pro Jahr; Wartefrist 30 Tage. Anwendung als Insektizid gegen Traubenwickler, Stadium BBCH 55 bis 91; Höchstdosis 3.6 kg a.i./ha und pro Jahr; Wartefrist 30 Tage. Anwendung gegen Pilzkrankheiten in Speisepilzen; max. 0.03g a.i./kg Substrat. |
 | Equisetum arvense L. | Reinheit gemäss Spezifikationen des Europäischen Arzneibuches | Extraktion, mittels Abkochen in heissem Wasser, der sterilen, getrockneten, oberirdischen Sprossachsen |
@@ -1885,10 +1883,10 @@ Anhang 1
 | Sonnenblumenöl CAS-Nr.: 8001-21-6 | Lebensmittel gemäss Lebensmittelgesetzgebung | Anwendung als Fungizid in Tomate gegen Echten Mehltau, Stadium 32 bis 71; Höchstkonzentration 0,5 %; Blüten nicht behandeln |
 | Natriumhydrogencarbonat CAS-Nr.: 144-55-8 | Lebensmittel gemäss Lebensmittelgesetzgebung | Anwendung als Fungizid für folgende Indikationen:– Gemüse, Zierpflanzen, Rebe, Echter Mehltau; Stadium BBCH 12 bis 89; Höchstkonzentration 1 %; Wartefrist 1 Tag;– Apfel, Schorf, Stadium 10 bis 85; Höchstkonzentration 1 %; Wartefrist 1 Tag;– Bekämpfung von Lagerkrankheiten im Obst, nach der Ernte; max. 2 Behandlungen mit max. 4%. Bekämpfung von Moosen in Topfpflanzen, max. 122 kg/ha; Verträglichkeit zuerst auf wenigen Pflanzen prüfen. |
 | Calciumhydroxid CAS-Nr. 1305-62-0 | 920 g/kg Lebensmittelqualität Folgende Verunreinigung dürfen die nachstehend genannten Werte nicht überschreiten (ausgedrückt in mg/kg in der Trockensubstanz): Barium 300 mg/kg, Fluorid 50 mg/kg, Arsen 3 mg/kg, <br>Blei 2 mg/kg. | Anwendung ausschliesslich ausserhalb der Vegetationsperiode in Kern- und Steinobst zur Bekämpfung von Krebs. |
-| Entrahmte Milch (Magermilch) | Lebensmittel gemäss Lebensmittelgesetzgebung | Die verwendete Magermilch muss mit einem Verfahren nach Artikel 49 Absatz 1 der Hygieneverordnung EDI vom 16. Dezember 2016[^186] (HyV) hitzebehandelt worden sein. Die Magermilch darf nicht eingesetzt werden auf den essbaren Teilen von Pflanzen, die zum menschlichen Verzehr gedacht sind. Eine Anwendung auf Keltertrauben ist erlaubt, wenn die Etikette des damit hergestellten Weins die Angaben nach Artikel 75 Absatz 1 Buchstabe e der Verordnung des EDI vom 16. Dezember 2016[^187] über Getränke enthält. |
+| Entrahmte Milch (Magermilch) | Lebensmittel gemäss Lebensmittelgesetzgebung | Die verwendete Magermilch muss mit einem Verfahren nach Artikel 49 Absatz 1 der Hygieneverordnung EDI vom 16. Dezember 2016[^188] (HyV) hitzebehandelt worden sein. Die Magermilch darf nicht eingesetzt werden auf den essbaren Teilen von Pflanzen, die zum menschlichen Verzehr gedacht sind. Eine Anwendung auf Keltertrauben ist erlaubt, wenn die Etikette des damit hergestellten Weins die Angaben nach Artikel 75 Absatz 1 Buchstabe e der Verordnung des EDI vom 16. Dezember 2016[^189] über Getränke enthält. |
 | Lecithine CAS-Nr.: 8002-43-5 | Lebensmittel gemäss Lebensmittelgesetzgebung | Anwendung als Fungizid gemäss folgenden Indikationen:– Apfel, Echter Mehltau, Stadium BBCH 03 bis 79; Höchstdosis 750 g a.i/ha; Wartefrist 5 Tage;– Pfirsich, Kräuselkrankheit, Stadium BBCH 03 bis 79; Höchstdosis 750 g a.i/ha; Wartefrist 5 Tage;– Stachelbeere, Stadium BBCH 10 bis 85; Höchstdosis 2000 g a.i/ha; Wartefrist 5 Tage; – Gurke, Kopfsalat, Nüsslisalat/Feldsalat, Tomate, Brüsseler Witloof, Echter Mehltau, Krautfäule, Alternaria, Stadium BBCH 10 bis 89; Höchstdosis 2250 g a.i/ha; Wartefrist 5 Tage;– Zierpflanzen, Stadium BBCH 10 bis 89; Höchstdosis 225 g a.i/ha;– Rebe, Echter und Falscher Mehltau, Stadium BBCH 10 bis 85; Höchstdosis 225 g a.i/ha; Wartefrist 30 Tage;– Erdbeeren, Himbeeren, Pilzkrankheiten, Stadium BBCH 10-89; Höchstdosis 1 kg a.i./ha;– Kartoffeln, Krautfäule, Stadium BBCH 10-90; Höchstdosis 800 g a.i./ha;– Karotten, Echter Mehltau, Stadium BBCH 19-90; Höchstdosis 2 kg a.i./ha. |
 | Molke | Lebensmittel gemäss Lebensmittelgesetzgebung | Die verwendete Molke muss mit einem Verfahren nach Artikel 49 Absatz 1 HyV hitzebehandelt worden sein. Die Molke darf nicht eingesetzt werden auf den essbaren Teilen von Pflanzen, die zum menschlichen Verzehr gedacht sind. Eine Anwendung auf Keltertrauben ist erlaubt, wenn die Etikette des damit hergestellten Weins die Angaben nach Artikel 75 Absatz 1 Buchstabe e der Verordnung des EDI über Getränke enthält. |
-| Wasserstoffperoxid CAS-Nr.: 7722-84-1 | Wässrige Lösung (< 5 %) Zur Herstellung der Lösung verwendetes Wasserstoffperoxid muss eine Reinheit gemäss den Spezifikationen des JECFA[^188] der FAO/WHO haben. | Anwendung als Saatbeizmittel und zur Desinfektion von Schnittwerkzeug |
+| Wasserstoffperoxid CAS-Nr.: 7722-84-1 | Wässrige Lösung (< 5 %) Zur Herstellung der Lösung verwendetes Wasserstoffperoxid muss eine Reinheit gemäss den Spezifikationen des JECFA[^190] der FAO/WHO haben. | Anwendung als Saatbeizmittel und zur Desinfektion von Schnittwerkzeug |
 | Diammoniumphosphat CAS-Nr.: 7783-28-0 | Weintaugliche Qualität | Anwendung als Lockmittel für Becherfallen zum Massenfang der Kirschfruchtfliege und Olivenfruchtfliege |
 | Senfsaatpulver | Lebensmittel gemäss Lebensmittelgesetzgebung | Anwendung zur Beizung von Weizensaat; Höchstdosis 1500 g a.i/100 kg Saatgut |
 | *Salix* spp. cortex | Reinheit gemäss Spezifikationen <br>des Europäischen Arzneibuches. | Extraktion durch Aufguss der Rinde in heissem Wasser. Anwendung als Fungizid für folgende Indikationen:– Apfel, Echter Mehltau, Schorf, Stadium BBCH 53 bis 67; max. 2222 g a.i/ha;– Pfirsich, Kräuselkrankheit, Stadium BBCH 10 bis 57; max. 2222 g a.i/ha;– Rebpflanze, Echter und Falscher Mehltau, Stadium BBCH 10 bis 57; <br>max. 667 g a.i/ha. |
@@ -1965,11 +1963,11 @@ In Ausnahmefällen kann ein Wirkstoff, Safener oder Synergist trotz des Fehlens 
 
 ## 3. Kriterien für die Genehmigung eines Wirkstoffs
 
-Die Kriterien für die Genehmigung eines Wirkstoffs entsprechen jenen in Anhang II Ziffer 3 der Verordnung (EG) Nr. 1107/2009[^189].
+Die Kriterien für die Genehmigung eines Wirkstoffs entsprechen jenen in Anhang II Ziffer 3 der Verordnung (EG) Nr. 1107/2009[^191].
 
 ## 4. Substitutionskandidat
 
-Ein Wirkstoff, der als Substitutionskandidat gilt, wird nach Artikel 5 zugelassen, wenn eine der in Anhang II Ziffer 4 der Verordnung (EG) Nr. 1107/2009[^190] festgelegten Bedingungen erfüllt ist.
+Ein Wirkstoff, der als Substitutionskandidat gilt, wird nach Artikel 5 zugelassen, wenn eine der in Anhang II Ziffer 4 der Verordnung (EG) Nr. 1107/2009[^192] festgelegten Bedingungen erfüllt ist.
 
 ## 5. Wirkstoffe mit geringem Risiko
 
@@ -1977,7 +1975,7 @@ Ein Wirkstoff, der als Substitutionskandidat gilt, wird nach Artikel 5 zugelasse
 - 5.1.1
   Ein Wirkstoff, der kein Mikroorganismus ist, gilt nicht als Wirkstoff mit geringem Risiko, wenn eines der folgenden Kriterien auf ihn zutrifft:
   - a.
-    Er ist gemäss der Verordnung (EG) Nr. 1272/2008[^191] in eine der folgenden Klassen eingestuft oder einzustufen:
+    Er ist gemäss der Verordnung (EG) Nr. 1272/2008[^193] in eine der folgenden Klassen eingestuft oder einzustufen:
     - – karzinogen, Kategorien 1A, 1B oder 2;
     - – mutagen, Kategorien 1A, 1B oder 2;
     - – reproduktionstoxisch, Kategorien 1A, 1B oder 2;
@@ -1989,7 +1987,7 @@ Ein Wirkstoff, der als Substitutionskandidat gilt, wird nach Artikel 5 zugelasse
     - – giftig für Wasserorganismen, akut oder chronisch, Kategorie 1, auf der Grundlage geeigneter Standardprüfungen;
     - – explosiv;
     - – hautätzend, Kategorien 1A, 1B oder 1C.
-  - b. Er wurde gemäss der Richtlinie 2000/60/EG[^192] als prioritärer Stoff bestimmt.
+  - b. Er wurde gemäss der Richtlinie 2000/60/EG[^194] als prioritärer Stoff bestimmt.
   - c. Er gilt als endokrinschädlich.
   - d. Er hat neurotoxische oder immuntoxische Wirkungen.
 - 5.1.2 Ein Wirkstoff, der kein Mikroorganismus ist, gilt nicht als Wirkstoff mit geringem Risiko, wenn er persistent ist (Halbwertszeit im Boden über 60 Tage) oder sein Biokonzentrationsfaktor höher ist als 100.
@@ -2007,7 +2005,7 @@ Anhang 3
 
 <sup>1</sup> Die Verwendung des Beistoffs POE-Tallowamin (CAS-Nr. 61791-26-2) ist in Pflanzenschutzmitteln, die den Wirkstoff Glyphosat enthalten, nicht zulässig.
 
-<sup>2</sup> Die Liste der übrigen Beistoffe, deren Verwendung in Pflanzenschutzmitteln unzulässig ist, entspricht der Liste in Anhang III der Verordnung (EG) Nr. 1107/2009[^193].
+<sup>2</sup> Die Liste der übrigen Beistoffe, deren Verwendung in Pflanzenschutzmitteln unzulässig ist, entspricht der Liste in Anhang III der Verordnung (EG) Nr. 1107/2009[^195].
 
 Anhang 4
 
@@ -2015,7 +2013,7 @@ Anhang 4
 
 # Vergleichende Bewertung
 
-Das Verfahren für die vergleichende Bewertung eines Pflanzenschutzmittels, das einen Substitutionskandidaten enthält, entspricht jenem in Anhang IV der Verordnung (EG) Nr. 1107/2009[^194].
+Das Verfahren für die vergleichende Bewertung eines Pflanzenschutzmittels, das einen Substitutionskandidaten enthält, entspricht jenem in Anhang IV der Verordnung (EG) Nr. 1107/2009[^196].
 
 Anhang 5
 
@@ -2035,17 +2033,17 @@ Anhang 5
   Es ist ein vollständiger, objektiver Bericht über die durchgeführten Versuche mit deren vollständiger Beschreibung vorzulegen, oder es ist eine für die Zulassungsstelle annehmbare Begründung vorzulegen für den Fall, dass:
   - 1. spezifische Daten oder Informationen, die aufgrund der Art des Mittels oder der vorgesehenen Verwendung entbehrlich scheinen, nicht übermittelt werden; oder
   - 2. eine Übermittlung der Informationen und Daten aus wissenschaftlicher Sicht entbehrlich oder technisch unmöglich ist.
-- f. Die Informationen sind gegebenenfalls gemäss den Bestimmungen des Tierschutzgesetzes vom 16. Dezember 2005[^195] (TSchG) gewonnen worden.
+- f. Die Informationen sind gegebenenfalls gemäss den Bestimmungen des Tierschutzgesetzes vom 16. Dezember 2005[^197] (TSchG) gewonnen worden.
 
-<sup>1bis</sup> Bei Wirkstoffen, die ein Nanomaterial nach Artikel 2 Absatz 2 Buchstabe q ChemV[^196] enthalten, müssen die Informationen zusätzlich die Zusammensetzung des Nanomaterials, die Teilchenform und die mittlere Korngrösse sowie, soweit vorhanden, die Anzahlgrössenverteilung, das spezifische Oberflächen-Volumen-Verhältnis, den Aggregationsstatus, die Oberflächenbeschichtung und die Oberflächenfunktionalisierung enthalten.
+<sup>1bis</sup> Bei Wirkstoffen, die ein Nanomaterial nach Artikel 2 Absatz 2 Buchstabe q ChemV[^198] enthalten, müssen die Informationen zusätzlich die Zusammensetzung des Nanomaterials, die Teilchenform und die mittlere Korngrösse sowie, soweit vorhanden, die Anzahlgrössenverteilung, das spezifische Oberflächen-Volumen-Verhältnis, den Aggregationsstatus, die Oberflächenbeschichtung und die Oberflächenfunktionalisierung enthalten.
 
-<sup>2</sup> Versuche und Analysen, die der Gewinnung von Daten über Eigenschaften und/oder die Unbedenklichkeit für die menschliche und tierische Gesundheit oder die Umwelt dienen, sind nach den Grundsätzen durchzuführen, die in der Verordnung vom 18. Mai 2005[^197]über die Gute Laborpraxis (GLPV) festgelegt sind.
+<sup>2</sup> Versuche und Analysen, die der Gewinnung von Daten über Eigenschaften und/oder die Unbedenklichkeit für die menschliche und tierische Gesundheit oder die Umwelt dienen, sind nach den Grundsätzen durchzuführen, die in der Verordnung vom 18. Mai 2005[^199]über die Gute Laborpraxis (GLPV) festgelegt sind.
 
 ## 2. Chemische Stoffe
 
-<sup>1</sup> Die Anforderungen an die Unterlagen zum Gesuch um Bewilligung eines Pflanzenschutzmittels, das chemische Stoffe oder Mikroorganismen enhält, entsprechen jenen des Anhangs der Verordnung (EU) Nr. 283/2013[^198].
+<sup>1</sup> Die Anforderungen an die Unterlagen zum Gesuch um Bewilligung eines Pflanzenschutzmittels, das chemische Stoffe oder Mikroorganismen enhält, entsprechen jenen des Anhangs der Verordnung (EU) Nr. 283/2013[^200].
 
-<sup>2</sup> Bei Pflanzenschutzmitteln, die Nanomaterialien nach Artikel 2 Absatz 2 Buchstabe q ChemV[^199] enthalten, müssen die Informationen zusätzlich die Zusammensetzung der Nanomaterialien, die Teilchenform und die mittlere Korngrösse sowie, soweit vorhanden, die Anzahlgrössenverteilung, das spezifische Oberflächen-Volumen-Verhältnis, den Aggregationsstatus, die Oberflächenbeschichtung und die Oberflächenfunktionalisierung enthalten.
+<sup>2</sup> Bei Pflanzenschutzmitteln, die Nanomaterialien nach Artikel 2 Absatz 2 Buchstabe q ChemV[^201] enthalten, müssen die Informationen zusätzlich die Zusammensetzung der Nanomaterialien, die Teilchenform und die mittlere Korngrösse sowie, soweit vorhanden, die Anzahlgrössenverteilung, das spezifische Oberflächen-Volumen-Verhältnis, den Aggregationsstatus, die Oberflächenbeschichtung und die Oberflächenfunktionalisierung enthalten.
 
 <sup>3</sup> Für die korrekte Auslegung des Anhangs der Verordnung (EU) Nr. 283/2013 gelten die folgenden Entsprechungen von Ausdrücken und Erlassen:
 
@@ -2053,13 +2051,13 @@ Anhang 5
 |---|---|
 | zuständige europäische Behörde (Ziff. 1.6 und 1.7) | Zulassungsstelle |
 | zuständige Behörde (Ziff. 3.2.3) | Zulassungsstelle |
-| Richtlinie (EG) Nr. 2010/63/EU (Ziff. 1.10) | Tierschutzgesetz vom 16. Dezember 2005[^200] (TSchG) |
-| Richtlinie (EG) Nr. 2004/10/EG (Ziff. 3.1) | Verordnung vom <br>18. Mai 2005[^201] über die gute Laborpraxis (GLPV) |
-| Verordnung (EG) Nr. 396/2005 (Ziff. 1.11 Bst. s) | Verordnung des EDI vom 16. Dezember 2016[^202] über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlichen und tierischer Herkunft (VPRH) |
+| Richtlinie (EG) Nr. 2010/63/EU (Ziff. 1.10) | Tierschutzgesetz vom 16. Dezember 2005[^202] (TSchG) |
+| Richtlinie (EG) Nr. 2004/10/EG (Ziff. 3.1) | Verordnung vom <br>18. Mai 2005[^203] über die gute Laborpraxis (GLPV) |
+| Verordnung (EG) Nr. 396/2005 (Ziff. 1.11 Bst. s) | Verordnung des EDI vom 16. Dezember 2016[^204] über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlichen und tierischer Herkunft (VPRH) |
 
 ## 3. Mikroorganismen
 
-<sup>1</sup> Die Anforderungen an die Unterlagen für ein Gesuch um Aufnahme eines Mikroorganismus in Anhang 1 entsprechen den Anforderungen nach Anhang Teil B der Verordnung (EU) Nr. 544/2011[^203].
+<sup>1</sup> Die Anforderungen an die Unterlagen für ein Gesuch um Aufnahme eines Mikroorganismus in Anhang 1 entsprechen den Anforderungen nach Anhang Teil B der Verordnung (EU) Nr. 544/2011[^205].
 
 <sup>2</sup> Für die korrekte Auslegung von Anhang Teil B der Verordnung (EU) Nr. 544/2011 gelten die folgenden Entsprechungen von Ausdrücken:
 
@@ -2086,24 +2084,24 @@ Anhang 6
   Es ist ein vollständiger, objektiver Bericht über die durchgeführten Versuche mit deren vollständiger Beschreibung vorzulegen. Es ist eine für die Zulassungsstelle annehmbare Begründung vorzulegen für den Fall, dass:
   - 1. spezifische Daten oder Informationen, die aufgrund der Art des Mittels oder der vorgesehenen Verwendung entbehrlich scheinen, nicht übermittelt werden; oder
   - 2. eine Übermittlung der Informationen und Daten aus wissenschaftlicher Sicht entbehrlich oder technisch unmöglich ist.
-- f. Die Informationen sind gegebenenfalls gemäss dem TSchG[^204] gewonnen worden.
+- f. Die Informationen sind gegebenenfalls gemäss dem TSchG[^206] gewonnen worden.
 
-<sup>1bis</sup> Bei Pflanzenschutzmitteln, die Nanomaterialien nach Artikel 2 Absatz 2 Buchstabe m ChemV[^205] enthalten, müssen die Informationen zusätzlich die Zusammensetzung der Nanomaterialien, die Teilchenform und die mittlere Korngrösse sowie, soweit vorhanden, die Anzahlgrössenverteilung, das spezifische Oberflächen-Volumen-Verhältnis, den Aggregationsstatus, die Oberflächenbeschichtung und die Oberflächenfunktionalisierung enthalten.
+<sup>1bis</sup> Bei Pflanzenschutzmitteln, die Nanomaterialien nach Artikel 2 Absatz 2 Buchstabe m ChemV[^207] enthalten, müssen die Informationen zusätzlich die Zusammensetzung der Nanomaterialien, die Teilchenform und die mittlere Korngrösse sowie, soweit vorhanden, die Anzahlgrössenverteilung, das spezifische Oberflächen-Volumen-Verhältnis, den Aggregationsstatus, die Oberflächenbeschichtung und die Oberflächenfunktionalisierung enthalten.
 
-<sup>2</sup> Versuche und Analysen, die der Gewinnung von Daten über Eigenschaften und/oder die Unbedenklichkeit für die menschliche und tierische Gesundheit oder die Umwelt dienen, sind nach den Grundsätzen durchzuführen, die in der GLPV[^206] festgelegt sind.
+<sup>2</sup> Versuche und Analysen, die der Gewinnung von Daten über Eigenschaften und/oder die Unbedenklichkeit für die menschliche und tierische Gesundheit oder die Umwelt dienen, sind nach den Grundsätzen durchzuführen, die in der GLPV[^208] festgelegt sind.
 
 <sup>3</sup> Die verlangten Informationen müssen die beabsichtigte Einstufung und Kennzeichnung des Pflanzenschutzmittels nach den einschlägigen Richtlinien enthalten.
 
-<sup>4</sup> In einzelnen Fällen kann es erforderlich sein, bestimmte in Anhang II Teil A der Richtlinie 91/414/EWG[^207] für Beistoffe vorgesehene Informationen zu verlangen. Bevor dies geschieht und bevor allfällige neue Versuche durchgeführt werden müssen, werden alle der Zulassungsstelle zur Verfügung gestellten Informationen über den Beistoff berücksichtigt, insbesondere wenn:
+<sup>4</sup> In einzelnen Fällen kann es erforderlich sein, bestimmte in Anhang II Teil A der Richtlinie 91/414/EWG[^209] für Beistoffe vorgesehene Informationen zu verlangen. Bevor dies geschieht und bevor allfällige neue Versuche durchgeführt werden müssen, werden alle der Zulassungsstelle zur Verfügung gestellten Informationen über den Beistoff berücksichtigt, insbesondere wenn:
 
 - a. die Verwendung des Beistoffes in Lebensmitteln, Futtermitteln, Arzneimitteln oder Körperpflegemitteln nach schweizerischem Recht zugelassen ist; oder
 - b. für den Beistoff ein Sicherheitsdatenblatt übermittelt wurde.
 
 ## 2. Pflanzenschutzmittel, die chemische Stoffe enthalten
 
-<sup>1</sup> Die Anforderungen an die Unterlagen zum Gesuch um Bewilligung eines Pflanzenschutzmittels, das chemische Stoffe oder Mikroorganismen enthält, entsprechen jenen des Anhangs der Verordnung (EU) Nr. 284/2013[^208].
+<sup>1</sup> Die Anforderungen an die Unterlagen zum Gesuch um Bewilligung eines Pflanzenschutzmittels, das chemische Stoffe oder Mikroorganismen enthält, entsprechen jenen des Anhangs der Verordnung (EU) Nr. 284/2013[^210].
 
-<sup>2</sup> Bei Pflanzenschutzmitteln, die Nanomaterialien nach Artikel 2 Absatz 2 Buchstabe q ChemV[^209] enthalten, müssen die Informationen zusätzlich die Zusammensetzung der Nanomaterialien, die Teilchenform und die mittlere Korngrösse sowie, soweit vorhanden, die Anzahlgrössenverteilung, das spezifische Oberflächen-Volumen-Verhältnis, den Aggregationsstatus, die Oberflächenbeschichtung und die Oberflächenfunktionalisierung enthalten.
+<sup>2</sup> Bei Pflanzenschutzmitteln, die Nanomaterialien nach Artikel 2 Absatz 2 Buchstabe q ChemV[^211] enthalten, müssen die Informationen zusätzlich die Zusammensetzung der Nanomaterialien, die Teilchenform und die mittlere Korngrösse sowie, soweit vorhanden, die Anzahlgrössenverteilung, das spezifische Oberflächen-Volumen-Verhältnis, den Aggregationsstatus, die Oberflächenbeschichtung und die Oberflächenfunktionalisierung enthalten.
 
 <sup>3</sup> Für die korrekte Auslegung des Anhangs der Verordnung (EU) Nr. 284/2013 gelten die folgenden Entsprechungen von Ausdrücken und Erlassen:
 
@@ -2114,12 +2112,12 @@ Anhang 6
 | zuständige nationale Behörde (Ziff. 3.3) | Zulassungsstelle |
 | in einem Mitgliedstaat (Ziff. 3.2. Bst. g) | in der Schweiz |
 | jeder Mitgliedstaat (Ziff. 3.3) | die Schweiz |
-| Richtlinie (EG) Nr. 2010/63/EU (Ziff. 1.8) | Tierschutzgesetz <br>vom 16. Dezember 2005[^210] (TSchG) |
-| Richtlinie (EG) Nr. 2004/10/EU (Ziff. 3.1) | Verordnung vom <br>18. Mai 2005[^211] über die gute Laborpraxis (GLPV) |
+| Richtlinie (EG) Nr. 2010/63/EU (Ziff. 1.8) | Tierschutzgesetz <br>vom 16. Dezember 2005[^212] (TSchG) |
+| Richtlinie (EG) Nr. 2004/10/EU (Ziff. 3.1) | Verordnung vom <br>18. Mai 2005[^213] über die gute Laborpraxis (GLPV) |
 
 ## 3. Pflanzenschutzmittel, die Mikroorganismen enthalten
 
-<sup>1</sup> Die Anforderungen an die Unterlagen für ein Gesuch um Bewilligung eines Pflanzenschutzmittels, das Mikroorganismen enthält, entsprechen den Anforderungen nach Anhang Teil B der Verordnung (EU) 545/2011[^212].
+<sup>1</sup> Die Anforderungen an die Unterlagen für ein Gesuch um Bewilligung eines Pflanzenschutzmittels, das Mikroorganismen enthält, entsprechen den Anforderungen nach Anhang Teil B der Verordnung (EU) 545/2011[^214].
 
 <sup>2</sup> Für die korrekte Auslegung von Anhang Teil B der Verordnung (EU) Nr. 545/2011 gelten die folgenden Entsprechungen von Ausdrücken:
 
@@ -2135,17 +2133,17 @@ Anhang 7
 
 ## Einleitung
 
-<sup>1</sup> Können die spezifischen Risiken, die bei der Anwendung von Pflanzenschutzmitteln auftreten können, mit der Kennzeichnung nach Artikel 10 ChemV[^213] nicht ausreichend beschrieben werden, so ist die Art von besonderen Auswirkungen auf die Gesundheit von Mensch und Tier sowie auf die Umwelt durch spezifische Sätze nach diesem Anhang zu kennzeichnen.
+<sup>1</sup> Können die spezifischen Risiken, die bei der Anwendung von Pflanzenschutzmitteln auftreten können, mit der Kennzeichnung nach Artikel 10 ChemV[^215] nicht ausreichend beschrieben werden, so ist die Art von besonderen Auswirkungen auf die Gesundheit von Mensch und Tier sowie auf die Umwelt durch spezifische Sätze nach diesem Anhang zu kennzeichnen.
 
-<sup>2</sup> Die Bestimmungen dieses Anhangs sind auch auf Pflanzenschutzmittel anzuwenden, die Mikroorganismen einschliesslich Viren als Wirkstoffe enthalten. Die Kennzeichnung dieser Produkte muss auch die Bestimmungen für Sensibilisierungsversuche an Haut und Atmungsorganen nach Teil B des Anhangs der Verordnung (EU) Nr. 283/2013[^214] und Teil B des Anhangs der Verordnung (EU) Nr. 284/2013[^215] widerspiegeln.
+<sup>2</sup> Die Bestimmungen dieses Anhangs sind auch auf Pflanzenschutzmittel anzuwenden, die Mikroorganismen einschliesslich Viren als Wirkstoffe enthalten. Die Kennzeichnung dieser Produkte muss auch die Bestimmungen für Sensibilisierungsversuche an Haut und Atmungsorganen nach Teil B des Anhangs der Verordnung (EU) Nr. 283/2013[^216] und Teil B des Anhangs der Verordnung (EU) Nr. 284/2013[^217] widerspiegeln.
 
 <sup>3</sup> Da Pflanzenschutzmittel nur für bestimmte Anwendungen zugelassen sind, liegt es im Ermessen der Beurteilungsstellen, ob ein bestimmter R-Satz (besondere Gefahren) oder S-Satz (Sicherheitshinweise) berechtigt ist oder nicht. Dabei werden die Anwendung, die Art der Zubereitung, die Verpackung und andere Faktoren, die ein vorhersehbares Risiko beeinflussen können, in Betracht gezogen.
 
 | Code | Besondere Gefahren | Zuteilungskriterien für Standardsätze |
 |---|---|---|
-| RSh 1 | Giftig bei Kontakt mit <br>den Augen | Dieser Satz wird zugeteilt, wenn ein Augenreizungstest nach Ziffer 7.1.5 in Teil A des Anhangs der Verordnung (EU) Nr. 284/2013[^216] deutliche Zeichen für eine systemische Toxizität (z. B. in Verbindung <br>mit einer Cholineste-rase-Inhibition) oder Mortalität der Versuchstiere ergeben hat, die wahrscheinlich auf die Absorption des Wirkstoffs durch die Schleimhäute der Augen zurückzuführen ist. Der Standardsatz sollte ebenfalls angewandt werden, wenn nach Berührung mit den Augen eine systemische Toxizität beim Menschen nachgewiesen werden konnte. |
+| RSh 1 | Giftig bei Kontakt mit <br>den Augen | Dieser Satz wird zugeteilt, wenn ein Augenreizungstest nach Ziffer 7.1.5 in Teil A des Anhangs der Verordnung (EU) Nr. 284/2013[^218] deutliche Zeichen für eine systemische Toxizität (z. B. in Verbindung <br>mit einer Cholineste-rase-Inhibition) oder Mortalität der Versuchstiere ergeben hat, die wahrscheinlich auf die Absorption des Wirkstoffs durch die Schleimhäute der Augen zurückzuführen ist. Der Standardsatz sollte ebenfalls angewandt werden, wenn nach Berührung mit den Augen eine systemische Toxizität beim Menschen nachgewiesen werden konnte. |
 | RSh 2 | Sensibilisierung durch <br>Licht möglich | Dieser Satz sollte zugeteilt werden, wenn <br>experimentelle Systeme oder die Exposition des Menschen nachweislich gezeigt haben, dass die Produkte eine Lichtsensibilisierung verursachen können. Der Satz ist auch bei Erzeugnissen anzuwenden, die einen bestimmten Wirkstoff oder Formulierungsbestandteil enthalten, der eine Lichtsensibilisierung beim Menschen verursacht, wenn dieser Bestandteil in einer Konzentration von 1 Gewichtsprozent oder höher vorkommt. <br>In diesen Fällen sollten persönliche Schutzmassnahmen gemäss den allgemeinen Bestimmungen von Anhang 8 präzisiert <br>werden. |
-| RSh 3 | Kontakt mit Dämpfen verursacht Verätzungen an Haut und Augen und Kontakt mit der Flüssigkeit verursacht Erfrierungen | Dieser Satz sollte gegebenenfalls für Pflanzenschutzmittel verwendet werden, die als flüssiges Gas formuliert sind (z.B. Zubereitungen von Methyl-bromid). In diesen Fällen sollten persönliche Schutzmassnahmen gemäss den allgemeinen Bestimmungen von Anhang 8 präzisiert werden. Der Standardsatz ist nicht zu verwenden, wenn folgende Gefahrenhinweise angewandt werden: – R34 oder R35 gemäss der Chemikalienverordnung vom 18. Mai 2005[^217]; oder – H314 gemäss der technischen Vorschriften nach Anhang 2 Ziffer 1 ChemV. |
+| RSh 3 | Kontakt mit Dämpfen verursacht Verätzungen an Haut und Augen und Kontakt mit der Flüssigkeit verursacht Erfrierungen | Dieser Satz sollte gegebenenfalls für Pflanzenschutzmittel verwendet werden, die als flüssiges Gas formuliert sind (z.B. Zubereitungen von Methyl-bromid). In diesen Fällen sollten persönliche Schutzmassnahmen gemäss den allgemeinen Bestimmungen von Anhang 8 präzisiert werden. Der Standardsatz ist nicht zu verwenden, wenn folgende Gefahrenhinweise angewandt werden: – R34 oder R35 gemäss der Chemikalienverordnung vom 18. Mai 2005[^219]; oder – H314 gemäss der technischen Vorschriften nach Anhang 2 Ziffer 1 ChemV. |
 
 Anhang 8
 
@@ -2167,7 +2165,7 @@ Alle Pflanzenschutzmittel müssen mit dem folgenden Sicherheitshinweis gekennzei
 
 ### 2.1 Sicherheitshinweise für Anwender <br>und Anwenderinnen (SPo)
 
-<sup>1</sup> Die Zulassungsstelle kann geeignete persönliche Schutzausrüstungen für Anwender und Anwenderinnen festlegen und bestimmte Elemente dieser Schutzausrüstung vorschreiben (z.B. Overall, Schürze, Handschuhe, festes Schuhwerk, Gummistiefel, Gesichtsschutz, Visier, eng anliegende Schutzbrille, Kappe, Kapuze oder bestimmte Atemschutzmasken). Solche zusätzlichen Sicherheitshinweise gelten zusätzlich zu den Standardsätzen nach der ChemV[^218].
+<sup>1</sup> Die Zulassungsstelle kann geeignete persönliche Schutzausrüstungen für Anwender und Anwenderinnen festlegen und bestimmte Elemente dieser Schutzausrüstung vorschreiben (z.B. Overall, Schürze, Handschuhe, festes Schuhwerk, Gummistiefel, Gesichtsschutz, Visier, eng anliegende Schutzbrille, Kappe, Kapuze oder bestimmte Atemschutzmasken). Solche zusätzlichen Sicherheitshinweise gelten zusätzlich zu den Standardsätzen nach der ChemV[^220].
 
 <sup>2</sup> Es können ferner spezifische Aufgaben benannt werden, die spezielle Schutzvorrichtungen erfordern, wie das Mischen, Verladen, die Handhabung der unverdünnten Produkte, die Anwendung und das Ausbringen des verdünnten Produktes, die Handhabung frisch behandelter Materialien wie Pflanzen oder Böden oder das Betreten frisch behandelter Flächen.
 
@@ -2182,7 +2180,7 @@ Alle Pflanzenschutzmittel müssen mit dem folgenden Sicherheitshinweis gekennzei
 | SPo 1 | Nach Kontakt mit der Haut zuerst das Mittel mit einem trockenen Tuch entfernen und dann die Haut mit reichlich Wasser abspülen. | Dieser Satz sollte bei Pflanzenschutzmitteln verwendet werden, deren Inhaltsstoffe heftig mit Wasser reagieren können, wie Zyanidsalze und Aluminiumphosphid. |
 | SPo 2 | Die gesamte Schutzkleidung muss nach Gebrauch gewaschen werden. | Dieser Satz wird empfohlen, wenn Schutzkleidung zum Schutz der Anwender und Anwenderinnen erforderlich ist. Er ist für Pflanzenschutzmittel vorgeschrieben, deren Kennzeichnung ein Element nach Anhang 5 Ziffer 1.1 Buchstabe a oder c, Ziffer 1.2 Buchstabe a oder b, Ziffer 2.1 Buchstabe a oder c oder Ziff. 2.2 Buchstabe a oder b ChemV enthält. |
 | SPo 3 | Nach Anzünden des Mittels Rauch nicht einatmen und die behandelte Fläche sofort verlassen. | Dieser Satz kann für Pflanzenschutzmittel, die zur Begasung eingesetzt werden, in den Fällen verwendet werden, in denen eine Atemschutzmaske nicht zwingend vorgeschrieben ist. |
-| SPo 4 | Der Behälter muss im <br>Freien und Trockenen <br>geöffnet werden. | Dieser Satz sollte für Pflanzenschutzmittel mit Wirkstoffen verwendet werden, die heftig mit Wasser oder feuchter Luft reagieren können, wie Aluminiumphosphid, oder die spontane Verbrennungen verursachen können, wie (Alkylenebis-)Dithiocarbamate. Er kann auch bei flüchtigen Erzeugnissen verwendet werden, die eingestuft sind mit:– R20, R23 oder R26 gemäss der Chemikalienverordnung vom 18. Mai 2005[^219]; oder– H330, H331 oder H332 gemäss den technischen Vorschriften nach Anhang 2 Ziffer 1 ChemV. |
+| SPo 4 | Der Behälter muss im <br>Freien und Trockenen <br>geöffnet werden. | Dieser Satz sollte für Pflanzenschutzmittel mit Wirkstoffen verwendet werden, die heftig mit Wasser oder feuchter Luft reagieren können, wie Aluminiumphosphid, oder die spontane Verbrennungen verursachen können, wie (Alkylenebis-)Dithiocarbamate. Er kann auch bei flüchtigen Erzeugnissen verwendet werden, die eingestuft sind mit:– R20, R23 oder R26 gemäss der Chemikalienverordnung vom 18. Mai 2005[^221]; oder– H330, H331 oder H332 gemäss den technischen Vorschriften nach Anhang 2 Ziffer 1 ChemV. |
 |  |  | In einzelnen Fällen sind Fachleute zu konsultieren, um zu prüfen, ob die Eigenschaften der Zubereitung und die Verpackung schädlich für den Anwender oder die Anwenderin sein könnten. |
 | SPo 5 | Vor dem Wiederbetreten ist die behandelte Fläche / das Gewächshaus [gründlich / *oder Zeit angeben* / bis zur Abtrocknung des Spritzbelages] zu lüften | Dieser Satz sollte für Pflanzenschutzmittel verwendet werden, die in Gewächshäusern oder anderen geschlossenen Räumen wie Lagern verwendet werden. |
 
@@ -2449,7 +2447,7 @@ Die Beurteilungsstellen bewerten die Rückstandsmengen in protokollierten Versuc
 
 #### 9BI-2.4.2.4Rückstandsmengen in Erzeugnissen tierischen Ursprungs
 
-Die Beurteilungsstellen bewerten die Rückstandsmengen in Erzeugnissen tierischen Ursprungs und berücksichtigen dabei die in Anhang III Teil A Ziffer 8.4 der Richtlinie 91/414/EWG[^220] vorgesehenen Informationen sowie die Rückstände anderer Anwendungen.
+Die Beurteilungsstellen bewerten die Rückstandsmengen in Erzeugnissen tierischen Ursprungs und berücksichtigen dabei die in Anhang III Teil A Ziffer 8.4 der Richtlinie 91/414/EWG[^222] vorgesehenen Informationen sowie die Rückstände anderer Anwendungen.
 
 #### 9BI-2.4.2.5Potenzielle Exposition der Konsumenten und <br>Konsumentinnen über die Nahrung
 
@@ -2467,7 +2465,7 @@ Bei der Bewertung des Verbleibs und der Verteilung des Pflanzenschutzmittels in 
 
 #### 9BI-2.5.1.1Verbleib und Verteilung im Boden
 
-<sup>1</sup> Die Beurteilungsstellen bewerten, ob das Pflanzenschutzmittel unter den vorgeschlagenen Anwendungsbedingungen bis in den Boden gelangen kann. Besteht diese Möglichkeit, so bewerten sie die Abbaugeschwindigkeit und den Abbauweg, die Mobilität im Boden sowie die Veränderung der Gesamtkonzentration des Wirkstoffs (gebundene und nicht gebundene Rückstände [^221]) und der Metaboliten, Abbau- und Reaktionsprodukte, die bei Verwendung des Pflanzenschutzmittels unter den vorgeschlagenen Anwendungsbedingungen im Boden der vorgesehenen Anwendungsregion zu erwarten sind.
+<sup>1</sup> Die Beurteilungsstellen bewerten, ob das Pflanzenschutzmittel unter den vorgeschlagenen Anwendungsbedingungen bis in den Boden gelangen kann. Besteht diese Möglichkeit, so bewerten sie die Abbaugeschwindigkeit und den Abbauweg, die Mobilität im Boden sowie die Veränderung der Gesamtkonzentration des Wirkstoffs (gebundene und nicht gebundene Rückstände [^223]) und der Metaboliten, Abbau- und Reaktionsprodukte, die bei Verwendung des Pflanzenschutzmittels unter den vorgeschlagenen Anwendungsbedingungen im Boden der vorgesehenen Anwendungsregion zu erwarten sind.
 
 <sup>2</sup> Bei dieser Bewertung werden folgende Informationen berücksichtigt:
 
@@ -2733,7 +2731,7 @@ Die Beurteilungsstellen bewerten die tatsächliche Wirkstoffkonzentration des Pf
 <sup>1</sup> Die Beurteilungsstellen bewerten die physikalischen und chemischen Eigenschaften des Pflanzenschutzmittels, insbesondere folgende Punkte:
 
 - a. die in der betreffenden Spezifikation aufgeführten physikalischen und chemischen Eigenschaften, sofern es eine adäquate FAO-Spezifikation gibt;
-- b. alle im «Manual on the development and use of FAO specifications for plant protection products»[^222] aufgeführten, für die Zubereitung relevanten physikalischen und chemischen Eigenschaften, wenn es keine adäquate FAO-Spezifikation gibt.
+- b. alle im «Manual on the development and use of FAO specifications for plant protection products»[^224] aufgeführten, für die Zubereitung relevanten physikalischen und chemischen Eigenschaften, wenn es keine adäquate FAO-Spezifikation gibt.
 
 <sup>2</sup> Bei der Bewertung werden folgende Informationen berücksichtigt:
 
@@ -2851,7 +2849,7 @@ Die vorgeschlagenen Anweisungen zur Reinigung der Ausbringungsgeräte müssen de
 
 <sup>1</sup> Es wird keine Bewilligung erteilt, wenn der Anwender oder die Anwenderin bei der Handhabung und Anwendung des Pflanzenschutzmittels gemäss den vorgeschlagenen Bedingungen, einschliesslich Dosis und Anwendungsmethode, einer höheren als der annehmbaren Anwenderexposition (AOEL = Acceptable Operator Exposition Level) ausgesetzt ist.
 
-<sup>2</sup> Darüber hinaus setzt die Erteilung der Bewilligung voraus, dass die Höchstkonzentration eingehalten wird, die für den Wirkstoff und/oder die toxikologisch massgebliche(n) Verbindung(en) des Erzeugnisses nach der Verordnung des EDI vom 16. Dezember 2016[^223] über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlichen und tierischer Herkunft festgesetzt worden ist.
+<sup>2</sup> Darüber hinaus setzt die Erteilung der Bewilligung voraus, dass die Höchstkonzentration eingehalten wird, die für den Wirkstoff und/oder die toxikologisch massgebliche(n) Verbindung(en) des Erzeugnisses nach der Verordnung des EDI vom 16. Dezember 2016[^225] über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlichen und tierischer Herkunft festgesetzt worden ist.
 
 #### 9CI-2.4.1.2Schutzkleidung oder -ausrüstung
 
@@ -2883,7 +2881,7 @@ Bei den Bewilligungen ist sicherzustellen, dass die Rückstände von den Mindest
 
 <sup>1</sup> Gibt es noch keine Angabe der Höchstkonzentration setzen die Beurteilungsstellen eine vorläufige Höchstkonzentration fest. Die Schlussfolgerungen in Bezug auf die festgelegten Höchstkonzentrationen müssen für alle Bedingungen gelten, die den Rückstandsgehalt in der Kultur beeinflussen können, wie der Anwendungszeitpunkt, die Aufwandmenge, die Anwendungshäufigkeit und die Anwendungsweise.
 
-<sup>2</sup> Basierend auf der Beurteilung potenzieller Rückstände in und auf essbaren Teilen von Pflanzen und -erzeugnissen durch die verantwortliche Beurteilungsstelle und gestützt auf die VPRH[^224] legt das BLV die Höchstkonzentrationen von Wirkstoffen fest.
+<sup>2</sup> Basierend auf der Beurteilung potenzieller Rückstände in und auf essbaren Teilen von Pflanzen und -erzeugnissen durch die verantwortliche Beurteilungsstelle und gestützt auf die VPRH[^226] legt das BLV die Höchstkonzentrationen von Wirkstoffen fest.
 
 #### 9CI-2.4.2.3ADI-Wert
 
@@ -2914,7 +2912,7 @@ Sollen behandelte Pflanzen oder Pflanzenerzeugnisse als Futtermittel verwendet w
 
 #### 9CI-2.5.1.2Verbleib und Verhalten in Grundwasser
 
-Es wird keine Bewilligung erteilt, wenn die zu erwartende Konzentration des Wirkstoffs oder seiner relevanten Metaboliten, Abbau- oder Reaktionsprodukte im Grundwasser, das als Trinkwasser genutzt wird oder dafür vorgesehen ist, den Anforderungen nach Anhang 2 Ziffer 22 GSchV[^225] nicht genügt.
+Es wird keine Bewilligung erteilt, wenn die zu erwartende Konzentration des Wirkstoffs oder seiner relevanten Metaboliten, Abbau- oder Reaktionsprodukte im Grundwasser, das als Trinkwasser genutzt wird oder dafür vorgesehen ist, den Anforderungen nach Anhang 2 Ziffer 22 GSchV[^227] nicht genügt.
 
 #### 9CI-2.5.1.3Verbleib und Verhalten in Oberflächengewässern
 
@@ -3081,7 +3079,7 @@ Wird auf der vorgeschlagenen Etikette vorgeschrieben oder empfohlen, dass die Zu
 
 <sup>8</sup> Die Beurteilungsstellen müssen den Leitlinien Rechnung tragen, auf die im Ständigen Ausschuss für die Lebensmittelkette und Tiergesundheit (SCFCAH) hingewiesen wurde.
 
-<sup>9</sup> Im Falle gentechnisch veränderter Mikroorganismen ist den Bestimmungen der FrSV[^226] Rechnung zu tragen. Bewertungen, die im Rahmen dieser Verordnung vorgenommen wurden, müssen mitgeteilt und berücksichtigt werden.
+<sup>9</sup> Im Falle gentechnisch veränderter Mikroorganismen ist den Bestimmungen der FrSV[^228] Rechnung zu tragen. Bewertungen, die im Rahmen dieser Verordnung vorgenommen wurden, müssen mitgeteilt und berücksichtigt werden.
 
 <sup>10</sup> Es gelten folgende Definitionen und Erläuterungen mikrobiologischer Begriffe:
 
@@ -3510,7 +3508,7 @@ Die verschiedenen Entwicklungsstadien und der Lebenszyklus des Mikroorganismus s
 
 <sup>2</sup> Informationen über den Ursprung und die Eigenschaften (z.B. Spezifität) des Mikroorganismus/seiner rückstandsbildenden Metaboliten/-toxine und seine beabsichtigte Verwendung bilden die Grundlage für die Bewertung von Verbleib und Verhalten von Pflanzenschutzmitteln in der Umwelt. Der Wirkungsweise des Mikroorganismus sollte Rechnung getragen werden.
 
-<sup>3</sup> Auch Verbleib und Verhalten jedes bekannten relevanten Metaboliten, der vom Mikroorganismus gebildet wird, ist zu bewerten. Diese Prüfung betrifft jedes Umweltkompartiment und erfolgt aufgrund der in Anhang IIB Abschnitt 7 Ziffer iv) der Richtlinie 91/414/EWG[^227] genannten Kriterien.
+<sup>3</sup> Auch Verbleib und Verhalten jedes bekannten relevanten Metaboliten, der vom Mikroorganismus gebildet wird, ist zu bewerten. Diese Prüfung betrifft jedes Umweltkompartiment und erfolgt aufgrund der in Anhang IIB Abschnitt 7 Ziffer iv) der Richtlinie 91/414/EWG[^229] genannten Kriterien.
 
 <sup>4</sup> Bei der Bewertung von Verbleib und Verhalten der Pflanzenschutzmittel in der Umwelt berücksichtigen die Beurteilungsstellen alle Umweltaspekte, einschliesslich Biota. Die Persistenz- und Vermehrungsfähigkeit von Mikroorganismen ist für alle Umweltkompartimente zu bewerten, es sei denn, es kann nachgewiesen werden, dass besondere Mikroorganismen nicht in ein spezifisches Kompartiment gelangen. Entsprechend ist die Mobilität von Mikroorganismen und ihrer rückstandsbildenden Metaboliten und -toxine zu prüfen.
 
@@ -3737,7 +3735,7 @@ Die Zulassungsstelle teilt den Gesuchstellerinnen etwa getroffene Massnahmen nac
 
 <sup>10</sup> Eine Bewilligung wird nicht erteilt, wenn relevante Metaboliten/Toxine (d.h. Metaboliten/Toxine, die erwartungsgemäss für die Gesundheit des Menschen und/oder die Umwelt von Belang sind), die bekanntermassen von Mikroorganismen und/oder mikrobiellen Kontaminanten gebildet werden, im Pflanzenschutzmittel vorhanden sind, es sei denn, es kann nachgewiesen werden, dass die vorhandene Menge vor und nach der vorgeschlagenen Anwendung ein annehmbares Niveau nicht übersteigt.
 
-<sup>11</sup> Die Zulassungsstelle trägt dafür Sorge, dass angemessene Qualitätssicherungsmassnahmen getroffen werden, um die Identität des Mikroorganismus und den Inhalt des Pflanzenschutzmittels sicherzustellen. Zu diesen Massnahmen muss ein System wie das HACCP-Konzept (Hazard Analysis and Critical Control Points – Gefahrenanalyse und Überwachung kritischer Kontrollpunkte[^228]) oder ein gleichartiges System gehören.
+<sup>11</sup> Die Zulassungsstelle trägt dafür Sorge, dass angemessene Qualitätssicherungsmassnahmen getroffen werden, um die Identität des Mikroorganismus und den Inhalt des Pflanzenschutzmittels sicherzustellen. Zu diesen Massnahmen muss ein System wie das HACCP-Konzept (Hazard Analysis and Critical Control Points – Gefahrenanalyse und Überwachung kritischer Kontrollpunkte[^230]) oder ein gleichartiges System gehören.
 
 ### 9CII-2 Besondere Grundsätze
 
@@ -3751,7 +3749,7 @@ Um eine Bewilligung erteilen zu können, stellt die Zulassungsstelle sicher, das
 
 #### 9CII-2.2.1Bewertung des Mikroorganismusmindest- <br>und ­höchstgehalts
 
-Für eine Bewertung des Mikroorganismusmindest- und -höchstgehalts in dem für die Herstellung von Pflanzenschutzmitteln verwendeten Ausgangsmaterial und im Pflanzenschutzmittel selbst müssen hinreichend Informationen vorhanden sein. Der Gehalt des Pflanzenschutzmittels an anderen Komponenten und Beistoffen und kontaminierende Mikroorganismen, die bei der Herstellung anfallen, müssen möglichst umfassend definiert sein. Die Zulassungsstelle trägt dafür Sorge, dass die Menge an kontaminierenden Organismen auf einem akzeptablen Niveau gehalten wird. Darüber hinaus sind der physikalische Zustand und die Art des Pflanzenschutzmittels im Einzelnen anzugeben, vorzugsweise gemäss dem «Catalogue of pesticide formulation types and international coding system»[^229].
+Für eine Bewertung des Mikroorganismusmindest- und -höchstgehalts in dem für die Herstellung von Pflanzenschutzmitteln verwendeten Ausgangsmaterial und im Pflanzenschutzmittel selbst müssen hinreichend Informationen vorhanden sein. Der Gehalt des Pflanzenschutzmittels an anderen Komponenten und Beistoffen und kontaminierende Mikroorganismen, die bei der Herstellung anfallen, müssen möglichst umfassend definiert sein. Die Zulassungsstelle trägt dafür Sorge, dass die Menge an kontaminierenden Organismen auf einem akzeptablen Niveau gehalten wird. Darüber hinaus sind der physikalische Zustand und die Art des Pflanzenschutzmittels im Einzelnen anzugeben, vorzugsweise gemäss dem «Catalogue of pesticide formulation types and international coding system»[^231].
 
 #### 9CII-2.2.2Resistenzen
 
@@ -3886,7 +3884,7 @@ Wartezeiten und Wiederbetretungsfristen oder andere Sicherheitsvorkehrungen, mit
 
 #### 9CII-2.6.1.9Bewilligungsbedingungen
 
-Die Bewilligungsbedingungen müssen den Vorgaben der Richtlinie 98/24/EG[^230] und der Richtlinie 2000/54/EG[^231] entsprechen. Die darin vorgesehenen Versuchsdaten und Informationen über die Erkennung von Symptomen einer Infektion oder Pathogenität und über die Wirksamkeit erster Hilfe und therapeutischer Massnahmen sind zu berücksichtigen. Die Bewilligungsbedingungen müssen ferner der Richtlinie 2004/37/EG[^232] entsprechen. Die Bewilligungsbedingungen müssen darüber hinaus der Richtlinie 89/656/EWG[^233] genügen.
+Die Bewilligungsbedingungen müssen den Vorgaben der Richtlinie 98/24/EG[^232] und der Richtlinie 2000/54/EG[^233] entsprechen. Die darin vorgesehenen Versuchsdaten und Informationen über die Erkennung von Symptomen einer Infektion oder Pathogenität und über die Wirksamkeit erster Hilfe und therapeutischer Massnahmen sind zu berücksichtigen. Die Bewilligungsbedingungen müssen ferner der Richtlinie 2004/37/EG[^234] entsprechen. Die Bewilligungsbedingungen müssen darüber hinaus der Richtlinie 89/656/EWG[^235] genügen.
 
 #### 9CII-2.6.2Durch Rückstände hervorgerufene Auswirkungen
 
@@ -3987,7 +3985,7 @@ Auf der Verpackung eines Pflanzenschutzmittels müssen die folgenden Angaben deu
 
 - 1. Handelsname des Pflanzenschutzmittels;
 - 2. Name und Adresse der Inhaberin der Bewilligung oder der Verkaufserlaubnis, die Zulassungsnummer des Pflanzenschutzmittels sowie, falls nicht identisch, Name und Adresse der Personen, die für die Endverpackung und die Endkennzeichnung des Pflanzenschutzmittels verantwortlich sind;
-- 3. Name jedes Wirkstoffs, mit klarer Angabe der chemischen Form; der Wirkstoff muss mit dem in Anhang 1 genannten Namen oder, sofern er dort nicht aufgeführt ist, mit seiner bei der Internationalen Normenorganisation gebräuchlichen allgemeinen Bezeichnungen (ISO Common Name) angegeben werden; liegt diese Bezeichnung nicht vor, so wird der Wirkstoff mit seiner chemischen Bezeichnung nach den Regeln der Internationalen Union für reine und angewandte Chemie (IUPAC-Regeln)[^234] bezeichnet; handelt es sich beim Wirkstoff um einen Mikroorganismus, so ist der Name der Art und des Stammes, des Isolates oder des Biotyps anzugeben; handelt es sich beim Wirkstoff um einen Makroorganismus, so ist der Name der Art und der Zucht anzugeben;
+- 3. Name jedes Wirkstoffs, mit klarer Angabe der chemischen Form; der Wirkstoff muss mit dem in Anhang 1 genannten Namen oder, sofern er dort nicht aufgeführt ist, mit seiner bei der Internationalen Normenorganisation gebräuchlichen allgemeinen Bezeichnungen (ISO Common Name) angegeben werden; liegt diese Bezeichnung nicht vor, so wird der Wirkstoff mit seiner chemischen Bezeichnung nach den Regeln der Internationalen Union für reine und angewandte Chemie (IUPAC-Regeln)[^236] bezeichnet; handelt es sich beim Wirkstoff um einen Mikroorganismus, so ist der Name der Art und des Stammes, des Isolates oder des Biotyps anzugeben; handelt es sich beim Wirkstoff um einen Makroorganismus, so ist der Name der Art und der Zucht anzugeben;
 - 4.
   Konzentration jedes Wirkstoffs, ausgedrückt wie folgt:
   - 4.1 bei Feststoffen, Aerosolen, flüchtigen Flüssigkeiten mit Siedepunkt bei maximal 50 Grad Celsius oder zähflüssigen Flüssigkeiten mit nicht weniger als 1 Pas bei 20 Grad Celsius: in Gewichtsprozent und Gramm pro Kilogramm,
@@ -4142,117 +4140,119 @@ Auf der Verpackung eines Pflanzenschutzmittels müssen die folgenden Angaben deu
 [^118]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6135).
 [^119]: Fassung gemäss Ziff. I der V vom 23. Mai 2012, in Kraft seit 1. Dez. 2012 (AS 2012 3451).
 [^120]: Eingefügt durch Ziff. I der V vom 23. Mai 2012, in Kraft seit 1. Dez. 2012 (AS 2012 3451).
-[^121]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781).
-[^122]: SR 813.11
-[^123]: Fassung gemäss Ziff. I der V vom 23. Mai 2012, in Kraft seit 1. Dez. 2012 (AS 2012 3451).
-[^124]: SR 813.11
-[^125]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781).
-[^126]: Fassung gemäss Ziff. I der V vom 23. Mai 2012, in Kraft seit 1. Dez. 2012 (AS 2012 3451).
+[^121]: Fassung gemäss Anhang Ziff. 3 der V vom 11. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 220).
+[^122]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781).
+[^123]: SR 813.11
+[^124]: Fassung gemäss Ziff. I der V vom 23. Mai 2012, in Kraft seit 1. Dez. 2012 (AS 2012 3451).
+[^125]: Fassung gemäss Anhang Ziff. 3 der V vom 11. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 220).
+[^126]: SR 813.11
 [^127]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781).
 [^128]: Fassung gemäss Ziff. I der V vom 23. Mai 2012, in Kraft seit 1. Dez. 2012 (AS 2012 3451).
-[^129]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^130]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781).
-[^131]: SR 813.11
+[^129]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781).
+[^130]: Fassung gemäss Ziff. I der V vom 23. Mai 2012, in Kraft seit 1. Dez. 2012 (AS 2012 3451).
+[^131]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
 [^132]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781).
 [^133]: SR 813.11
-[^134]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5563).
-[^135]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5563).
-[^136]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781).
-[^137]: SR 813.11
-[^138]: Fassung gemäss Anhang Ziff. 4 der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4791).
-[^139]: SR 817.022.11
-[^140]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5563).
-[^141]: Fassung gemäss Anhang Ziff. 4 der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4791).
-[^142]: SR 813.11
-[^143]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781).
-[^144]: SR 814.81
-[^145]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^146]: SR 813.11
-[^147]: Fassung gemäss Anhang Ziff. 3 der V vom 18. Nov. 2020, in Kraft seit 15. Dez. 2020 (AS 2020 5125).
-[^148]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^149]: Eingefügt durch Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^150]: SR 814.911
+[^134]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781).
+[^135]: SR 813.11
+[^136]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5563).
+[^137]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5563).
+[^138]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781).
+[^139]: SR 813.11
+[^140]: Fassung gemäss Anhang Ziff. 4 der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4791).
+[^141]: SR 817.022.11
+[^142]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5563).
+[^143]: Fassung gemäss Anhang Ziff. 4 der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4791).
+[^144]: SR 813.11
+[^145]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781).
+[^146]: SR 814.81
+[^147]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^148]: SR 813.11
+[^149]: Fassung gemäss Anhang Ziff. 3 der V vom 18. Nov. 2020, in Kraft seit 15. Dez. 2020 (AS 2020 5125).
+[^150]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
 [^151]: Eingefügt durch Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^152]: Eingefügt durch Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^152]: SR 814.911
 [^153]: Eingefügt durch Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^154]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^155]: SR 814.911
-[^156]: SR 172.010
-[^157]: Eingefügt durch Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^158]: SR 946.513.7
-[^159]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^160]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 685).
-[^161]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781). Berichtigung vom 17. Nov. 2015 (AS 2015 4483).
-[^162]: SR 813.11
-[^163]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^164]: SR 916.472
+[^154]: Eingefügt durch Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^155]: Eingefügt durch Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^156]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^157]: SR 814.911
+[^158]: SR 172.010
+[^159]: Eingefügt durch Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^160]: SR 946.513.7
+[^161]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^162]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 685).
+[^163]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781). Berichtigung vom 17. Nov. 2015 (AS 2015 4483).
+[^164]: SR 813.11
 [^165]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^166]: Fassung gemäss Ziff. I der V vom 23. Mai 2012, in Kraft seit 1. Dez. 2012 (AS 2012 3451).
-[^167]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781).
-[^168]: SR 813.11
-[^169]: [AS 2005 3035, 4097, 5211; 2006 4851; 2007 821 Ziff. III, 1469 Anhang 4 Ziff. 54, 1843, 4541, 6291; 2008 2155, 4377 Anhang 5 Ziff. 11, 5271; 2009 401 Anhang Ziff. 3, 2845; 2010 2101]
-[^170]: Die Änderungen können unter AS 2010 2331 konsultiert werden.
-[^171]: Eingefügt durch Ziff. I der V vom 23. Mai 2012, in Kraft seit 1. Dez. 2012 (AS 2012 3451).
-[^172]: Richtlinie 91/414/EWG des Rates vom 15. Juli 1991 über das Inverkehrbringen von Pflanzenschutzmitteln, ABl. L 230 vom 19. Aug. 1991, S. 1, zuletzt geändert durch die Richtlinie 2009/160/EG des Rates vom 17. Dez. 2009, ABl. L 338 vom 19. Dez. 2009, S. 83.
-[^173]: Richtlinie (EG) Nr. 33/2008 der Kommission vom 17. Jan. 2008 mit Durchführungsbestimmungen zur Richtlinie 91/414/EWG des Rates in Bezug auf ein reguläres und ein beschleunigtes Verfahren für die Bewertung von Wirkstoffen im Rahmen des in Artikel 8 Absatz 2 dieser Richtlinie genannten Arbeitsprogramms, die nicht in Anhang I dieser Richtlinie aufgenommen wurden, in der Fassung des ABl. L 15 vom 18. Jan. 2008, S. 5.
-[^174]: Siehe Fussnote zu Art. 86 Abs. 1 Bst. b.
-[^175]: Eingefügt durch Ziff. I der V vom 23. Mai 2012, in Kraft seit 1. Dez. 2012 (AS 2012 3451).
-[^176]: Siehe Fussn. zu Art. 3 Abs. 1 Bst. d
-[^177]: Aufgehoben durch Anhang Ziff. 4 der V vom 7. Nov. 2012, mit Wirkung seit 1. Dez. 2012 (AS 2012 6103).
-[^178]: Eingefügt durch Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781).
-[^179]: Eingefügt durch Ziff. I der V des WBF vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4555).
-[^180]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4199).
-[^181]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5563).
-[^182]: Eingefügt durch Ziff. I der V des WBF vom 17. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 321).
-[^183]: Eingefügt durch Ziff. I der V des WBF vom 30. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 795).
-[^184]: Verordnung (EU) Nr. 231/2012 der Kommission vom 9. März 2012 mit Spezifikationen für die in den Anhängen II und III der Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des Rates aufgeführten Lebensmittelzusatzstoffe, Fassung gemäss ABl. L 83 vom 22.3.2012, S. 1.
-[^185]: Durchführungsverordnung (EU) Nr. 1060/2013 der Kommission vom 29. Oktober 2013 zur Zulassung von Bentonit als Zusatzstoff in Futtermitteln für alle Tierarten, Fassung gemäss ABl. L 289 vom 31.10.2013, S. 33.
-[^186]: SR 817.024.1
-[^187]: SR 817.022.12
-[^188]: Gemeinsame FAO/WHO-Sachverständigenausschuss für Lebensmittelzusatzstoffe
-[^189]: Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates, ABl. L 309 vom 24.11.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2018/605 der Kommission vom 19. April 2018, ABl. L 101 vom 20.4.2018, S. 33.
-[^190]: Siehe Fussnote zu Art. 3 Abs. 2.
-[^191]: Siehe Fussnote zu Art. 3 Abs. 1 Bst. d.
-[^192]: Richtlinie 2000/60/EG des Europäischen Parlaments und des Rates vom 23. Oktober 2000 zur Schaffung eines Ordnungsrahmens für Maßnahmen der Gemeinschaft im Bereich der Wasserpolitik, ABl. L 327 vom 22.12.2000, S. 1.
-[^193]: Siehe Fussnote zu Art. 3 Abs. 2.
-[^194]: Siehe Fussnote zu Art. 3 Abs. 2.
-[^195]: SR 455
-[^196]: SR 813.11
-[^197]: SR 813.112.1
-[^198]: Verordnung (EU) Nr. 283/2013 der Kommission vom 1. März 2013 zur Festlegung der Datenanforderungen für Wirkstoffe gemäss der Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates über das Inverkehrbringen von Pflanzenschutzmitteln, gemäss ABl. L 93 vom 3.4.2013, S. 1.
-[^199]: SR 813.11
-[^200]: SR 455
-[^201]: SR 813.112.1
-[^202]: SR 817.021.23
-[^203]: Siehe Fussn. zu Ziff. 2 Abs. 1
-[^204]: SR 455
-[^205]: SR 813.11
-[^206]: SR 813.112.1
-[^207]: Siehe Fussnote zu Art. 86 Abs. 1 Bst. a.
-[^208]: Verordnung (EU) Nr. 284/2013 der Kommission vom 1. März 2013 zur Festlegung der Datenanforderungen für Pflanzenschutzmittel gemäss der Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates über das Inverkehrbringen von Pflanzenschutzmitteln, Fassung gemäss ABl. L 93 vom 3.4.2013, S. 85.
-[^209]: SR 813.11
-[^210]: SR 455
-[^211]: SR 813.112.1
-[^212]: Siehe Fussn. zu Ziff. 2 Abs. 1.
-[^213]: SR 813.11
-[^214]: Siehe Fussn. zu Anhang 5 Ziff. 2 Abs. 1.
-[^215]: Siehe Fussn. zu Anhang 6 Ziff. 2 Abs. 1.
-[^216]: Siehe Fussn. zu Anhang 6 Ziff. 2 Abs. 1.
-[^217]: AS 2005 2721; 2007 821; 2009 401, 805, 1135; 2010 5223; 2011 5227; 2012 6103; 2013 201, 3041; 2014 2073, 3857
-[^218]: SR 813.11
+[^166]: SR 916.472
+[^167]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^168]: Fassung gemäss Ziff. I der V vom 23. Mai 2012, in Kraft seit 1. Dez. 2012 (AS 2012 3451).
+[^169]: Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781).
+[^170]: SR 813.11
+[^171]: [AS 2005 3035, 4097, 5211; 2006 4851; 2007 821 Ziff. III, 1469 Anhang 4 Ziff. 54, 1843, 4541, 6291; 2008 2155, 4377 Anhang 5 Ziff. 11, 5271; 2009 401 Anhang Ziff. 3, 2845; 2010 2101]
+[^172]: Die Änderungen können unter AS 2010 2331 konsultiert werden.
+[^173]: Eingefügt durch Ziff. I der V vom 23. Mai 2012, in Kraft seit 1. Dez. 2012 (AS 2012 3451).
+[^174]: Richtlinie 91/414/EWG des Rates vom 15. Juli 1991 über das Inverkehrbringen von Pflanzenschutzmitteln, ABl. L 230 vom 19. Aug. 1991, S. 1, zuletzt geändert durch die Richtlinie 2009/160/EG des Rates vom 17. Dez. 2009, ABl. L 338 vom 19. Dez. 2009, S. 83.
+[^175]: Richtlinie (EG) Nr. 33/2008 der Kommission vom 17. Jan. 2008 mit Durchführungsbestimmungen zur Richtlinie 91/414/EWG des Rates in Bezug auf ein reguläres und ein beschleunigtes Verfahren für die Bewertung von Wirkstoffen im Rahmen des in Artikel 8 Absatz 2 dieser Richtlinie genannten Arbeitsprogramms, die nicht in Anhang I dieser Richtlinie aufgenommen wurden, in der Fassung des ABl. L 15 vom 18. Jan. 2008, S. 5.
+[^176]: Siehe Fussnote zu Art. 86 Abs. 1 Bst. b.
+[^177]: Eingefügt durch Ziff. I der V vom 23. Mai 2012, in Kraft seit 1. Dez. 2012 (AS 2012 3451).
+[^178]: Siehe Fussn. zu Art. 3 Abs. 1 Bst. d
+[^179]: Aufgehoben durch Anhang Ziff. 4 der V vom 7. Nov. 2012, mit Wirkung seit 1. Dez. 2012 (AS 2012 6103).
+[^180]: Eingefügt durch Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1781).
+[^181]: Eingefügt durch Ziff. I der V des WBF vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4555).
+[^182]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4199).
+[^183]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5563).
+[^184]: Eingefügt durch Ziff. I der V des WBF vom 17. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 321).
+[^185]: Eingefügt durch Ziff. I der V des WBF vom 30. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 795).
+[^186]: Verordnung (EU) Nr. 231/2012 der Kommission vom 9. März 2012 mit Spezifikationen für die in den Anhängen II und III der Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des Rates aufgeführten Lebensmittelzusatzstoffe, Fassung gemäss ABl. L 83 vom 22.3.2012, S. 1.
+[^187]: Durchführungsverordnung (EU) Nr. 1060/2013 der Kommission vom 29. Oktober 2013 zur Zulassung von Bentonit als Zusatzstoff in Futtermitteln für alle Tierarten, Fassung gemäss ABl. L 289 vom 31.10.2013, S. 33.
+[^188]: SR 817.024.1
+[^189]: SR 817.022.12
+[^190]: Gemeinsame FAO/WHO-Sachverständigenausschuss für Lebensmittelzusatzstoffe
+[^191]: Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates, ABl. L 309 vom 24.11.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2018/605 der Kommission vom 19. April 2018, ABl. L 101 vom 20.4.2018, S. 33.
+[^192]: Siehe Fussnote zu Art. 3 Abs. 2.
+[^193]: Siehe Fussnote zu Art. 3 Abs. 1 Bst. d.
+[^194]: Richtlinie 2000/60/EG des Europäischen Parlaments und des Rates vom 23. Oktober 2000 zur Schaffung eines Ordnungsrahmens für Maßnahmen der Gemeinschaft im Bereich der Wasserpolitik, ABl. L 327 vom 22.12.2000, S. 1.
+[^195]: Siehe Fussnote zu Art. 3 Abs. 2.
+[^196]: Siehe Fussnote zu Art. 3 Abs. 2.
+[^197]: SR 455
+[^198]: SR 813.11
+[^199]: SR 813.112.1
+[^200]: Verordnung (EU) Nr. 283/2013 der Kommission vom 1. März 2013 zur Festlegung der Datenanforderungen für Wirkstoffe gemäss der Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates über das Inverkehrbringen von Pflanzenschutzmitteln, gemäss ABl. L 93 vom 3.4.2013, S. 1.
+[^201]: SR 813.11
+[^202]: SR 455
+[^203]: SR 813.112.1
+[^204]: SR 817.021.23
+[^205]: Siehe Fussn. zu Ziff. 2 Abs. 1
+[^206]: SR 455
+[^207]: SR 813.11
+[^208]: SR 813.112.1
+[^209]: Siehe Fussnote zu Art. 86 Abs. 1 Bst. a.
+[^210]: Verordnung (EU) Nr. 284/2013 der Kommission vom 1. März 2013 zur Festlegung der Datenanforderungen für Pflanzenschutzmittel gemäss der Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates über das Inverkehrbringen von Pflanzenschutzmitteln, Fassung gemäss ABl. L 93 vom 3.4.2013, S. 85.
+[^211]: SR 813.11
+[^212]: SR 455
+[^213]: SR 813.112.1
+[^214]: Siehe Fussn. zu Ziff. 2 Abs. 1.
+[^215]: SR 813.11
+[^216]: Siehe Fussn. zu Anhang 5 Ziff. 2 Abs. 1.
+[^217]: Siehe Fussn. zu Anhang 6 Ziff. 2 Abs. 1.
+[^218]: Siehe Fussn. zu Anhang 6 Ziff. 2 Abs. 1.
 [^219]: AS 2005 2721; 2007 821; 2009 401, 805, 1135; 2010 5223; 2011 5227; 2012 6103; 2013 201, 3041; 2014 2073, 3857
-[^220]: Siehe Fussnote zu Art. 86 Abs. 1 Bst. a.
-[^221]: Nicht gebundene Rückstände in Pflanzen und im Boden sind definiert als chemische Stoffe, die auf den Einsatz von Pflanzenschutzmitteln nach guter landwirtschaftlicher Praxis zurückzuführen sind und die ohne entscheidende Veränderung der chemischen Eigenschaften dieser Rückstände nicht extrahiert werden können. Nicht zu den nicht gebundenen Rückständen zählen Metaboliten, die in natürliche Stoffe umgewandelt werden.
-[^222]: Manual on Development and Use of FAO Specifications for Plant Protection Products. Fifth Edition, prepared by the Group on Specifications of the FAO panel of Experts on Pesticide Specifications, Registration Requirements and Application Standards and Prior Informed Consent, January 1999.
-[^223]: SR 817.021.23
-[^224]: SR 817.021.23
-[^225]: SR 814.201
-[^226]: SR 814.911
-[^227]: Siehe Fussnote zu Art. 86 Abs. 1 Bst. a.
-[^228]: FAO & WHO. 2003. Recommended international codex of practice. General principles of food hygiene, CAC/RCP 1 - 1969, Rev. 4-2003, including «Annex on Hazard Analysis Critical Control Point (HACCP) System and Guidelines for its Application»
-[^229]: CropLife International: Technical Monograf No. 2, 5th Edition, 2002
-[^230]: Richtlinie 98/24/EG des Rates vom 7. April 1998 zum Schutz von Gesundheit und Sicherheit der Arbeitnehmer vor der Gefährdung durch chemische Arbeitsstoffe bei der Arbeit, ABl. L 131 vom 5.5.1998, S. 11; zuletzt geändert durch Richtlinie 2007/30/EG, ABl. L 165 vom 27.6.2007, S. 21
-[^231]: Richtlinie 2000/54/EG des Europäischen Parlaments und des Rates vom 18. Sept. 2000 über den Schutz der Arbeitnehmer gegen Gefährdung durch biologische Arbeitsstoffe bei der Arbeit, in der Fassung gemäss ABl. L 262 vom 17.10.2000, S. 21
-[^232]: Richtlinie 2004/37/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über den Schutz der Arbeitnehmer gegen Gefährdung durch Karzinogene oder Mutagene bei der Arbeit, in der Fassung gemäss ABl. L 204 vom 4.8.2007, S. 28
-[^233]: Richtlinie 89/656/EWG des Rates vom 30. Nov. 1989 über Mindestvorschriften für Sicherheit und Gesundheitsschutz bei Benutzung persönlicher Schutzausrüstungen durch Arbeitnehmer bei der Arbeit, ABl. L 393 vom 30.12.1989, S. 18; zuletzt geändert durch Richtlinie 2007/30/EG, ABl. L 165 vom 27.6.2007, S. 21
-[^234]: Die IUPAC-Regeln können bei der Internationalen Union für reine und angewandte Chemie unter www.iupac.org abgerufen werden.
+[^220]: SR 813.11
+[^221]: AS 2005 2721; 2007 821; 2009 401, 805, 1135; 2010 5223; 2011 5227; 2012 6103; 2013 201, 3041; 2014 2073, 3857
+[^222]: Siehe Fussnote zu Art. 86 Abs. 1 Bst. a.
+[^223]: Nicht gebundene Rückstände in Pflanzen und im Boden sind definiert als chemische Stoffe, die auf den Einsatz von Pflanzenschutzmitteln nach guter landwirtschaftlicher Praxis zurückzuführen sind und die ohne entscheidende Veränderung der chemischen Eigenschaften dieser Rückstände nicht extrahiert werden können. Nicht zu den nicht gebundenen Rückständen zählen Metaboliten, die in natürliche Stoffe umgewandelt werden.
+[^224]: Manual on Development and Use of FAO Specifications for Plant Protection Products. Fifth Edition, prepared by the Group on Specifications of the FAO panel of Experts on Pesticide Specifications, Registration Requirements and Application Standards and Prior Informed Consent, January 1999.
+[^225]: SR 817.021.23
+[^226]: SR 817.021.23
+[^227]: SR 814.201
+[^228]: SR 814.911
+[^229]: Siehe Fussnote zu Art. 86 Abs. 1 Bst. a.
+[^230]: FAO & WHO. 2003. Recommended international codex of practice. General principles of food hygiene, CAC/RCP 1 - 1969, Rev. 4-2003, including «Annex on Hazard Analysis Critical Control Point (HACCP) System and Guidelines for its Application»
+[^231]: CropLife International: Technical Monograf No. 2, 5th Edition, 2002
+[^232]: Richtlinie 98/24/EG des Rates vom 7. April 1998 zum Schutz von Gesundheit und Sicherheit der Arbeitnehmer vor der Gefährdung durch chemische Arbeitsstoffe bei der Arbeit, ABl. L 131 vom 5.5.1998, S. 11; zuletzt geändert durch Richtlinie 2007/30/EG, ABl. L 165 vom 27.6.2007, S. 21
+[^233]: Richtlinie 2000/54/EG des Europäischen Parlaments und des Rates vom 18. Sept. 2000 über den Schutz der Arbeitnehmer gegen Gefährdung durch biologische Arbeitsstoffe bei der Arbeit, in der Fassung gemäss ABl. L 262 vom 17.10.2000, S. 21
+[^234]: Richtlinie 2004/37/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über den Schutz der Arbeitnehmer gegen Gefährdung durch Karzinogene oder Mutagene bei der Arbeit, in der Fassung gemäss ABl. L 204 vom 4.8.2007, S. 28
+[^235]: Richtlinie 89/656/EWG des Rates vom 30. Nov. 1989 über Mindestvorschriften für Sicherheit und Gesundheitsschutz bei Benutzung persönlicher Schutzausrüstungen durch Arbeitnehmer bei der Arbeit, ABl. L 393 vom 30.12.1989, S. 18; zuletzt geändert durch Richtlinie 2007/30/EG, ABl. L 165 vom 27.6.2007, S. 21
+[^236]: Die IUPAC-Regeln können bei der Internationalen Union für reine und angewandte Chemie unter www.iupac.org abgerufen werden.
