@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "651.11"
 title: "Verordnung zum Einführungsgesetz zur eidgenössischen Waldgesetzgebung"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/209030/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215439/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14024"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Einführungsgesetz zur eidgenössischen Waldgesetzgebung
-vom 7. Dezember 1999 (Stand 1. Oktober 2021)
+vom 7. Dezember 1999 (Stand 1. Mai 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -93,13 +93,15 @@ Waldregion
 a) Bestand6
 
 Der Kanton hat folgende Waldregionen:
-a) Waldregion 1: politische Gemeinden St.Gallen, Wittenbach, Häggenschwil,
+a)* Waldregion 1: politische Gemeinden St.Gallen, Wittenbach, Häggenschwil,
 Muolen, Mörschwil, Goldach, Steinach, Berg, Tübach, Untereggen, Eggersriet,
-Rorschacherberg, Rorschach, Jonschwil, Oberuzwil, Uzwil, Flawil, Degersheim, Wil, Bronschhofen, Zuzwil, Oberbüren, Niederbüren, Niederhelfenschwil, Lütisburg, Kirchberg, Gossau, Andwil, Waldkirch und Gaiserwald;
+Rorschacherberg, Rorschach, Jonschwil, Oberuzwil, Uzwil, Flawil, Degersheim, Wil, Zuzwil, Oberbüren, Niederbüren, Niederhelfenschwil, Lütisburg,
+Kirchberg, Gossau, Andwil, Waldkirch und Gaiserwald;
 b) Waldregion 2: politische Gemeinden Thal, Rheineck, St.Margrethen, Au, Berneck, Balgach, Diepoldsau, Widnau, Rebstein, Marbach, Altstätten, Eichberg,
 Oberriet, Rüthi, Sennwald, Gams, Grabs, Buchs, Sevelen und Wartau;
 c) Waldregion 3: politische Gemeinden Sargans, Vilters-Wangs, Bad Ragaz, Pfäfers, Mels, Flums, Walenstadt und Quarten;
-d) Waldregion 4: politische Gemeinden Amden, Weesen, Schänis, Benken, Kaltbrunn, Rieden, Gommiswald, Ernetschwil, Uznach, Schmerikon, RapperswilJona, Eschenbach, Goldingen und St.Gallenkappel;
+d)* Waldregion 4: politische Gemeinden Amden, Weesen, Schänis, Benken, Kaltbrunn, Gommiswald, Uznach, Schmerikon, Rapperswil-Jona und Eschenbach;
+e)* Waldregion 5: politische Gemeinden Wildhaus-Alt St.Johann, Nesslau, EbnatKappel, Wattwil, Lichtensteig, Oberhelfenschwil, Neckertal, Hemberg, Mosnang und Bütschwil-Ganterschwil.
 1
 
 4
@@ -113,11 +115,6 @@ Art. 16 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
 Art. 3 Abs. 2 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
 
 651.11
-e)
-
-Waldregion 5: politische Gemeinden Wildhaus, Alt St.Johann, Stein, NesslauKrummenau, Ebnat-Kappel, Wattwil, Lichtensteig, Oberhelfenschwil, Brunnadern, Hemberg, St.Peterzell, Krinau, Bütschwil, Mosnang, Mogelsberg und
-Ganterschwil.
-
 Art. 6*
 
 b) Aufgaben7
@@ -169,23 +166,6 @@ Verfahren11
 Das Rodungsverfahren richtet sich nach dem Gesetz über die Verfahrenskoordination in Bausachen vom 18.Juni 1998.12
 1
 
-7
-8
-9
-10
-11
-12
-
-Art. 4 Abs. 1 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-Art. 5 f. EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-Art. 5ter Abs. 2 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-sGS 145.1.
-Art. 6 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-sGS 731.2.
-
-3
-
-651.11
 Art. 13
 
 Kaution13
@@ -193,6 +173,25 @@ Kaution13
 Zur Sicherstellung des Realersatzes wird in der Regel eine Kaution erhoben. Ausgenommen sind Bund und Kanton sowie die politischen Gemeinden.
 1
 
+7
+8
+9
+10
+11
+12
+13
+
+Art. 4 Abs. 1 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+Art. 5 f. EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+Art. 5ter Abs. 2 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+sGS 145.1.
+Art. 6 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+sGS 731.2.
+Art. 7 Abs. 2 lit. b des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+
+3
+
+651.11
 Die Kaution kann als Bareinlage oder als Garantieerklärung einer Bank oder einer Versicherungsgesellschaft hinterlegt werden.
 2
 
@@ -231,7 +230,11 @@ Reiten und Radfahren16
 Im Wald sind Reiten und Radfahren auf öffentlichen Strassen und Wegen erlaubt. Vorbehalten sind Einschränkungen, die sich aus der Umsetzung 17 des Waldentwicklungsplans sowie von Reit- und Radwegkonzepten oder aus übergeordnetem Recht18 ergeben.
 1
 
-13
+Auf privaten Strassen und Wegen sind Radfahren und Reiten erlaubt, soweit der
+Waldentwicklungsplan oder entsprechende Rad- und Reitwegkonzepte dies vorsehen. Solange diese Grundlagen fehlen, sind Radfahren und Reiten auf privaten
+Strassen und Wegen zulässig, wenn sie mehr als zwei Meter breit sind.
+2
+
 14
 15
 16
@@ -240,7 +243,6 @@ Im Wald sind Reiten und Radfahren auf öffentlichen Strassen und Wegen erlaubt. 
 
 4
 
-Art. 7 Abs. 2 lit. b des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
 Art. 13 Abs. 2 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
 Art. 15 Abs. 1 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
 Art. 15 Abs. 2 und 3 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
@@ -248,11 +250,6 @@ Vgl. Art. 15 Abs. 3 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
 Vgl. Art. 43 Abs.1 des eidg Strassenverkehrsgesetzes vom 19. Dezember 1958, SR 741.01.
 
 651.11
-Auf privaten Strassen und Wegen sind Radfahren und Reiten erlaubt, soweit der
-Waldentwicklungsplan oder entsprechende Rad- und Reitwegkonzepte dies vorsehen. Solange diese Grundlagen fehlen, sind Radfahren und Reiten auf privaten
-Strassen und Wegen zulässig, wenn sie mehr als zwei Meter breit sind.
-2
-
 Art. 17
 
 Motorfahrzeugverkehr19
@@ -290,17 +287,6 @@ Um dem Fahrverbot für Motorfahrzeuge auf Waldstrassen Nachachtung zu verschaffe
 eine entsprechende Signalisation und allenfalls weitere Massnahmen an.
 2
 
-19
-20
-21
-
-Art. 16 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-Art. 15 Abs. 3 und Art. 16 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-sGS 651.1.
-
-5
-
-651.11
 4. Veranstaltungen
 Art. 19
 
@@ -310,17 +296,32 @@ Meldepflicht
 a) meldepflichtige Veranstaltungen22
 
 Meldepflichtige Veranstaltungen sind:
-a) rad-, reit- und flugsportliche Veranstaltungen mit mehr als 50 Teilnehmenden;
-b) hundesportliche Veranstaltungen mit mehr als 10 Hunden;
-c) übrige sportliche Veranstaltungen mit mehr als 50 Teilnehmenden, die in der
-Zeit vom 1. Mai bis 15. Juli stattfinden;
-d) Veranstaltungen mit technischen Einrichtungen und Geräten wie Licht- und
-Verstärkeranlagen;
-e) Kriegs- und Kampfspiele.
+a)* sportliche Veranstaltungen mit insgesamt mehr als:
+1.* 50 Teilnehmenden in der Zeit vom 1. Mai bis 15. Juli;
+2.* 100 Teilnehmenden in der übrigen Zeit;
+b)* Hundeveranstaltungen mit insgesamt mehr als 10 Hunden;
+c)* …
 1
 
-Veranstaltungen mit mehr als 150 Teilnehmenden oder Besuchern sind in jedem
-Fall meldepflichtig.
+19
+20
+21
+22
+
+Art. 16 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+Art. 15 Abs. 3 und Art. 16 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+sGS 651.1.
+Art. 17 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+
+5
+
+651.11
+d) Veranstaltungen mit technischen Einrichtungen und Geräten wie Licht- und
+Verstärkeranlagen;
+e)* …
+f)* mehrtägige Veranstaltungen mit mehr als 50 Teilnehmenden je Tag.
+Veranstaltungen mit insgesamt mehr als 200 Teilnehmenden sind in jedem Fall
+meldepflichtig.*
 2
 
 Art. 20*
@@ -331,47 +332,55 @@ Die Meldung erfolgt schriftlich und rechtzeitig an die politische Gemeinde, auf
 deren Gebiet der infrastrukturelle Schwerpunkt der Veranstaltung liegt.
 1
 
-Sie enthält insbesondere Angaben über die Art und den genauen Ort der Veranstaltung, die voraussichtliche Teilnehmer-und Besucherzahl sowie die erforderliche Infrastruktur.
+Sie enthält insbesondere Angaben über die Art, den genauen Ort, die Zeit und
+die Dauer der Veranstaltung, die voraussichtliche Teilnehmerzahl sowie die erforderliche Infrastruktur.*
 2
 
-Die zuständige Gemeindebehörde prüft die Auswirkungen der gemeldeten Veranstaltung und schliesst das Verfahren innert Monatsfrist ab mit:
-a) der schriftlichen Mitteilung, dass der Durchführung der Veranstaltung nichts
-entgegensteht;
-b) der Ausarbeitung einer einvernehmlichen Regelung über die wald- und
-lebensraumverträgliche Durchführung der Veranstaltung unter Beizug des
-Regionalförsters und des Wildhüters;
-c) der schriftlichen Mitteilung, dass die Veranstaltung bewilligungspflichtig ist
-und die Eingabe dem Kantonsforstamt weitergeleitet wird.
+Die zuständige politische Gemeinde prüft die Auswirkungen der gemeldeten
+Veranstaltung unter Beizug der Waldregion und der kantonalen Wildhut und
+schliesst das Verfahren innert Monatsfrist ab mit der schriftlichen Mitteilung,
+dass:*
+a)* der Durchführung der Veranstaltung nichts entgegensteht;
+b)* eine einvernehmliche Regelung über die wald- und lebensraumverträgliche
+Durchführung der Veranstaltung ausgearbeitet wird;
+c)* die Veranstaltung bewilligungspflichtig ist und die Eingabe dem Kantonsforstamt weitergeleitet wird.
 3
 
-Kommt keine einvernehmliche Regelung nach lit. b dieses Absatzes zustande, gilt
-das Vorhaben als bewilligungspflichtig.
+Kommt keine einvernehmliche Regelung nach Abs. 3 Bst. b dieser Bestimmung zustande, verfügt die zuständige politische Gemeinde Einschränkungen 23.*
 4
 
-22
-
-6
-
-Art. 17 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-
-651.11
 Art. 21
 
 Bewilligungspflicht
-a) bewilligungspflichtige Veranstaltungen23
+a) bewilligungspflichtige Veranstaltungen24
 
 Bewilligungspflichtige Veranstaltungen sind:
-a) rad-, reit- und flugsportliche Veranstaltungen mit mehr als 100 Teilnehmenden;
-b) hundesportliche Veranstaltungen mit mehr als 30 Hunden;
-c) Veranstaltungen nach Art. 19 lit. c dieser Verordnung;
-d) meldepflichtige Veranstaltungen in Waldreservaten, Naturschutzgebieten
-oder Kern- und Schongebieten nach kantonalem Richtplan;
-e) Veranstaltungen, für die keine einvernehmliche Regelung nach
-Art. 20 Abs. 3 lit. b dieser Verordnung zustande gekommen ist.
+a)* sportliche Veranstaltungen mit insgesamt mehr als:
+1.* 150 Teilnehmenden in der Zeit vom 1. Mai bis 15. Juli;
+2.* 300 Teilnehmenden in der übrigen Zeit;
+b)* Hundeveranstaltungen mit insgesamt mehr als 30 Hunden;
+c)* …
+d)* meldepflichtige Veranstaltungen in Waldreservaten, Naturschutzgebieten von
+nationaler oder regionaler Bedeutung oder Kerngebieten nach kantonalem
+Richtplan oder kommunaler Schutzverordnung;
+e)* …
 1
 
-Veranstaltungen mit mehr als 300 Teilnehmenden oder Besuchern sind in jedem
-Fall bewilligungspflichtig.
+23
+24
+
+6
+
+Art. 17 Abs. 2 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+Art. 18 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+
+651.11
+f)* Veranstaltungen mit technischen Einrichtungen und Geräten wie Licht- und
+Verstärkeranlagen mit insgesamt mehr als 300 Teilnehmenden;
+g)* Kriegs- und Kampfspiele;
+h)* mehrtägige Veranstaltungen mit mehr als 150 Teilnehmenden je Tag.
+Veranstaltungen mit insgesamt mehr als 600 Teilnehmenden sind in jedem Fall
+bewilligungspflichtig.*
 2
 
 Art. 22*
@@ -382,52 +391,53 @@ b) Verfahren und Zuständigkeit
 Das Kantonsforstamt ist für die Erteilung der Bewilligung zuständig.
 
 Es holt vor seinem Entscheid die Stellungnahmen der betroffenen Stellen des
-Kantons und der Gemeinden ein.
+Kantons und der politischen Gemeinden ein.*
 2
 
 Es entscheidet spätestens innert drei Monaten nach Eingang der Meldung bei der
-Gemeinde. Kann der Entscheid nicht innert dieser Frist erfolgen, teilt es den Verfahrensbeteiligten die voraussichtliche Behandlungsfrist unter Angabe der Gründe
-mit.24
+zuständigen politischen Gemeinde. Kann der Entscheid nicht innert dieser Frist
+erfolgen, teilt es den Verfahrensbeteiligten die voraussichtliche Behandlungsfrist
+unter Angabe der Gründe mit.25*
 3
 
 Art. 23
 
 c) Bewilligung
 
-Die Bewilligung wird erteilt, wenn die Veranstaltung zu keiner übermässigen
-Störung oder Gefährdung des Waldes oder der Lebensgemeinschaft von Tieren
-und Pflanzen führt.
+Die Bewilligung wird erteilt, wenn die Veranstaltung zu keiner erheblichen Störung oder Gefährdung des Waldes oder der Lebensgemeinschaft von Tieren und
+Pflanzen führt.*
 1
 
 Für periodisch stattfindende Veranstaltungen kann unter dem Vorbehalt unveränderter Verhältnisse eine Pauschalbewilligung zur mehrmaligen Durchführung
 erteilt werden.
 2
 
-Vorbehalten bleibt die Zustimmung des Waldeigentümers für Nutzungen, die
-über das ortsübliche Mass hinausgehen.
+Vorbehalten bleibt die Zustimmung des Grundeigentümers für Nutzungen, die
+über das ortsübliche Mass hinausgehen.*
 3
 
-23
-24
-
-Art. 18 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-Vgl. Art. 5 f. VKoV, sGS 731.21.
-
-7
-
-651.11
 5. Schutz vor anderen Beeinträchtigungen
 Art. 24
 
 (2.5.)
 
-Nachteilige Nutzungen25
+Nachteilige Nutzungen26
 
 Als nachteilige Nutzungen gelten insbesondere:
 a) Beweidung von geschlossenem Wald;
 b) Niederhalten von Bäumen;
 c) Radfahren und Reiten abseits der in Art. 16 Abs. 2 dieser Verordnung bezeichneten Strassen und Wege.
 1
+
+25
+26
+
+Vgl. Art. 131 Abs. 2 des Planungs- und Baugesetzes, sGS 731.1.
+Art. 19 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+
+7
+
+651.11
 
 III. Pflege und Nutzung des Waldes
 1. Bewirtschaftung des Waldes
@@ -437,9 +447,9 @@ Art. 25*
 (3.1.)
 
 Waldentwicklungsplan
-a) Inhalt26
+a) Inhalt27
 
-Der Waldentwicklungsplan orientiert sich an den Waldzielen 27 und legt insbesondere fest:
+Der Waldentwicklungsplan orientiert sich an den Waldzielen 28 und legt insbesondere fest:
 a) Waldfunktionen und deren Gewichtung;
 b) Ziele der Waldentwicklung;
 c) Flächen mit besonderer Zielsetzung;
@@ -464,21 +474,10 @@ f) bestehende Inventare und Pläne von Bund, Kanton und Gemeinden.
 Art. 27*
 1
 
-Das Kantonsforstamt erlässt Richtlinien über das Verfahren.
-
-25
-26
-27
-
-8
-
 c) Richtlinien
 
-Art. 19 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-Art. 20 f. EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-Art. 2 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+Das Kantonsforstamt erlässt Richtlinien über das Verfahren.
 
-651.11
 Es regelt darin insbesondere:
 a) Planungsablauf;
 b) Festlegung der Planungseinheiten;
@@ -495,6 +494,15 @@ d) Anpassung
 Der Waldentwicklungsplan wird angepasst, wenn sich die Verhältnisse wesentlich geändert haben oder wenn wesentliche neue Bedürfnisse vorliegen.
 1
 
+27
+28
+
+8
+
+Art. 20 f. EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+Art. 2 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+
+651.11
 2
 
 Er wird nach spätestens 20 Jahren gesamthaft überprüft und angepasst.
@@ -503,7 +511,7 @@ Art. 29
 1
 
 Betriebsplan
-a) Inhalt28
+a) Inhalt29
 
 Der Betriebsplan ist für Waldeigentümer verbindlich.
 
@@ -526,29 +534,18 @@ haben oder wenn wesentliche neue Bedürfnisse vorliegen.
 Art. 31
 1
 
-Waldreservate29
+Waldreservate30
 
 Das Kantonsforstamt erstellt ein Waldreservate-Konzept.
 
 Gestützt auf die Waldentwicklungspläne werden die Reservate sachgemäss nach
-dem Verfahren für Schutzzonen und Schutzverordnungen 30 ausgeschieden. Zuständige Behörde ist das Kantonsforstamt.
+dem Verfahren für Schutzzonen und Schutzverordnungen 31 ausgeschieden. Zuständige Behörde ist das Kantonsforstamt.
 2
 
 Ergänzend zu den planerischen Massnahmen können mit den Waldeigentümern
 Schutz- und Beitragsvereinbarungen getroffen werden.
 3
 
-28
-29
-30
-
-Art. 22 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-Art. 23 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-Art. 29 ff. BauG, sGS 731.1.
-
-9
-
-651.11
 4
 
 Schutzmassnahmen werden für eine Dauer von wenigstens 50 Jahren festgelegt.
@@ -556,7 +553,7 @@ Schutzmassnahmen werden für eine Dauer von wenigstens 50 Jahren festgelegt.
 Art. 32
 1
 
-Bewirtschaftungsgrundsätze31
+Bewirtschaftungsgrundsätze32
 
 Der Wald wird nachhaltig bewirtschaftet.
 
@@ -567,10 +564,23 @@ c) vielfältige Alters- und Bestandesstrukturen;
 d) Arten- und Lebensraumvielfalt.
 2
 
+29
+30
+31
+32
+
+Art. 22 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+Art. 23 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+Art. 29 ff. BauG, sGS 731.1.
+Art. 24 Abs. 1 und 2 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+
+9
+
+651.11
 Art. 33*
 1
 
-Holzschlagbewilligung32
+Holzschlagbewilligung33
 
 Gesuche für Holzschläge sind dem zuständigen Förster rechtzeitig einzureichen.
 
@@ -583,9 +593,9 @@ Art. 34
 
 (3.2.)
 
-Waldschäden33
+Waldschäden34
 
-Die Meldung von Waldschäden, die durch jagdbare Säugetiere verursacht werden, richtet sich nach der Jagdgesetzgebung. 34
+Die Meldung von Waldschäden, die durch jagdbare Säugetiere verursacht werden, richtet sich nach der Jagdgesetzgebung. 35
 1
 
 IV. Förderungsmassnahmen und Finanzierung
@@ -593,7 +603,7 @@ Art. 35*
 
 (4.)
 
-Förderung der Holzverwendung35
+Förderung der Holzverwendung36
 
 Der Kanton fördert bei seinen Tätigkeiten die Verwendung von Holz als Bauund Werkstoff sowie als Energieträger.
 1
@@ -602,34 +612,41 @@ Bei der Planung eigener oder von ihm subventionierter Bauten prüft er Möglichk
 öffentlichen Hand bei Bauten.*
 2
 
-31
-32
+Art. 35bis*
+
+Kantonsbeiträge
+a) Voraussetzungen37
+
+Beiträge an Massnahmen nach Art. 30 des Einführungsgesetzes zur eidgenössischen Waldgesetzgebung vom 29. November 199838 werden geleistet, wenn sie:
+a) der forstlichen Planung39 entsprechen;
+b) für die Erreichung der mit dem Bund vereinbarten Ziele und der von der Regierung festgelegten Waldziele40 zweckmässig sind;
+c) den technischen, wirtschaftlichen und ökologischen Anforderungen genügen;
+1
+
 33
 34
 35
+36
+37
+38
+39
+40
 
 10
 
-Art. 24 Abs. 1 und 2 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
 Art. 24 Abs. 3 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
 Art. 26 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
 Art. 49 ff. JG, sGS 853.1; Art. 48JV, sGS 853.11.
 Art. 29 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+Art. 30ter EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+sGS 651.1.
+Art. 20 ff. EG zur eidgenössischen Waldgesetzgebung, sGS 651.1, und Art. 25 ff. der V zum
+EG zur eidgenössischen Waldgesetzgebung, sGS 651.11.
+Art. 2 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
 
 651.11
-Art. 35bis*
-
-Kantonsbeiträge
-a) Voraussetzungen36
-
-Beiträge an Massnahmen nach Art. 30 des Einführungsgesetzes zur eidgenössischen Waldgesetzgebung vom 29. November 199837 werden geleistet, wenn sie:
-a) der forstlichen Planung38 entsprechen;
-b) für die Erreichung der mit dem Bund vereinbarten Ziele und der von der Regierung festgelegten Waldziele39 zweckmässig sind;
-c) den technischen, wirtschaftlichen und ökologischen Anforderungen genügen;
-d) die weiteren Voraussetzungen des Bundesrechts 40 und des kantonalen
-Rechts41 erfüllen.
-1
-
+d) die weiteren Voraussetzungen des Bundesrechts 41 und des kantonalen
+Rechts42 erfüllen.
 Art. 35ter*
 
 b) Bemessung
@@ -639,36 +656,41 @@ der Massnahmen in Bezug auf die festgelegten Ziele. Die Beiträge einschliesslic
 Bundesanteil betragen höchstens:
 a) 80 Prozent der anrechenbaren Kosten bei Massnahmen nach
 Art. 30 Abs. 1 Bst. a und c des Einführungsgesetzes zur eidgenössischen
-Waldgesetzgebung vom 29. November 1998;42
+Waldgesetzgebung vom 29. November 1998;43
 b) 100 Prozent der anrechenbaren Kosten bei Massnahmen nach
-Art. 30 Abs. 1 Bst. b des Einführungsgesetzes zur eidgenössischen Waldgesetzgebung vom 29. November 1998;43
+Art. 30 Abs. 1 Bst. b des Einführungsgesetzes zur eidgenössischen Waldgesetzgebung vom 29. November 1998;44
 c)* 70 Prozent der anrechenbaren Kosten bei Massnahmen nach
-Art. 30 Abs. 1 Bst. d des Einführungsgesetzes zur eidgenössischen Waldgesetzgebung vom 29. November 1998;44
+Art. 30 Abs. 1 Bst. d des Einführungsgesetzes zur eidgenössischen Waldgesetzgebung vom 29. November 1998;45
 d)* 80 Prozent der anrechenbaren Kosten bei Massnahmen nach Art. 30 Abs. 3
 Ziff. 3 des Einführungsgesetzes zur eidgenössischen Waldgesetzgebung vom
-29. November 1998.45
+29. November 1998.46
 1
 
 Art. 35quater* c) Anrechenbare Kosten
 Anrechenbar sind die für die Massnahme notwendigen Kosten, abzüglich allfälliger Erlöse.
 1
 
-36
-37
-38
-39
-40
+Art. 36*
+
+Kantonsbeiträge an Verbesserungen der Bewirtschaftungsbedingungen47
+
+Ein Betrieb der Waldwirtschaft weist eine hinreichende Betriebsgrösse nach Art.
+30bis des Einführungsgesetzes zur eidgenössischen Waldgesetzgebung vom 29. November 199848 auf, wenn er:
+a) wenigstens 800 Hektaren eigene oder fremde Waldfläche zur Bewirtschaftung
+hat;
+b) eine durchschnittliche jährliche Nutzung von wenigstens 6000 Kubikmetern
+aufweist.
+1
+
 41
 42
 43
 44
 45
+46
+47
+48
 
-Art. 30ter EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-sGS 651.1.
-Art. 20 ff. EG zur eidgenössischen Waldgesetzgebung, sGS 651.1, und Art. 25 ff. der V zum
-EG zur eidgenössischen Waldgesetzgebung, sGS 651.11.
-Art. 2 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
 SR 921.
 Vgl. auch Art. 30bis EG zur eidgenössischen Waldgesetzgebung, sGS 651.1, und Art. 36 der V
 zum EG zur eidgenössischen Waldgesetzgebung, sGS 651.11.
@@ -676,78 +698,42 @@ sGS 651.1.
 sGS 651.1.
 sGS 651.1.
 sGS 651.1.
+Art. 30bis EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+sGS 651.1.
 
 11
 
 651.11
-Art. 36*
-
-Kantonsbeiträge an Verbesserungen der Bewirtschaftungsbedingungen46
-
-Ein Betrieb der Waldwirtschaft weist eine hinreichende Betriebsgrösse nach Art.
-30bis des Einführungsgesetzes zur eidgenössischen Waldgesetzgebung vom 29. November 199847 auf, wenn er:
-a) wenigstens 800 Hektaren eigene oder fremde Waldfläche zur Bewirtschaftung
-hat;
-b) eine durchschnittliche jährliche Nutzung von wenigstens 6000 Kubikmetern
-aufweist.
-1
-
 Art. 36bis*
 
-Kosten der Waldregion aufgrund des Leistungsauftrags48
-a) Kostenschlüssel49
+Kosten der Waldregion aufgrund des Leistungsauftrags49
+a) Kostenschlüssel50
 
 Die Waldfläche bemisst sich nach der Gesamtwaldfläche gemäss kantonaler
-Forststatistik, die Einwohnerzahl nach der ständigen Einwohnerzahl. 51
-1 50
+Forststatistik, die Einwohnerzahl nach der ständigen Einwohnerzahl. 52
+1 51
 
 Art. 36ter*
 
-b) Veranlagung und Bezug der Waldeigentümeranteile5253
+b) Veranlagung und Bezug der Waldeigentümeranteile5354
 
 Das Kantonsforstamt teilt der politischen Gemeinde den für Veranlagung und
 Bezug der Kostenanteile der Waldeigentümer nötigen Beitragssatz mit.
 1
 
 Art. 36quater* Weitere Kosten der Waldregion
-a) Kostenteiler54
+a) Kostenteiler55
 Die politischen Gemeinden und die Waldeigentümer der Waldregion regeln die
 Deckung des Fehlbetrags nach Art. 34quinquies Abs. 3 des Einführungsgesetzes zur
-eidgenössischen Waldgesetzgebung vom 29. November 199855 durch Vereinbarung.
+eidgenössischen Waldgesetzgebung vom 29. November 199856 durch Vereinbarung.
 1
 
 2
 
 Kommt keine Vereinbarung zustande, verfügt der Waldrat.
 
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-
-12
-
-Art. 30bis EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-sGS 651.1.
-Art. 32 ff. EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-Art. 34 Abs. 1 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-In Vollzug ab 1. Januar 2009.
-Grundlage ist die eidgenössische Statistik des jährlichen Bevölkerungsstandes: Bundesstatistikgesetz, SR 431.01, sowie eidgV über die Durchführung von statistischen Erhebungen des
-Bundes, SR 431.012.1, Anhang 1.
-Art. 34bis EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-In Vollzug ab 1. Januar 2009.
-In Vollzug ab 1. Januar 2009.
-sGS 651.1.
-
-651.11
-Art. 36quinquies* b) Verfahren56
-Der Waldrat bezieht bei der politischen Gemeinde den ganzen auf ihr Gemeindegebiet entfallenden Anteil am Fehlbetrag. Die Verfügung ist bei der Verwaltungsrekurskommission anfechtbar.57
+Art. 36quinquies* b) Verfahren57
+Der Waldrat bezieht bei der politischen Gemeinde den ganzen auf ihr Gemeindegebiet entfallenden Anteil am Fehlbetrag. Die Verfügung ist bei der Verwaltungsrekurskommission anfechtbar.58
 1
 
 Die politische Gemeinde kann den auf die Waldeigentümer entfallenden Anteil
@@ -757,22 +743,50 @@ am Fehlbetrag mit der Grundsteuer beziehen.
 Art. 37
 1
 
-Kostentragung durch Dritte58
+Kostentragung durch Dritte59
 
 Das Kantonsforstamt führt das Kostenverlegungsverfahren durch.
 
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+
+12
+
+Art. 32 ff. EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+Art. 34 Abs. 1 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+In Vollzug ab 1. Januar 2009.
+Grundlage ist die eidgenössische Statistik des jährlichen Bevölkerungsstandes: Bundesstatistikgesetz, SR 431.01, sowie eidgV über die Durchführung von statistischen Erhebungen des
+Bundes, SR 431.012.1, Anhang 1.
+Art. 34bis EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+In Vollzug ab 1. Januar 2009.
+In Vollzug ab 1. Januar 2009.
+sGS 651.1.
+In Vollzug ab 1. Januar 2009.
+Art. 41 Bst. g des Gesetzes über die Verwaltungsrechtspflege, sGS 951.1.
+Art. 35 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+
+651.11
 Das Verfahren richtet sich nach den Vorschriften des Strassengesetzes vom 12.
-Juni 1988.59
+Juni 1988.60
 2
 
 Der Kostenverlegungsentscheid kann bei der Verwaltungsrekurskommission
-angefochten werden.60
+angefochten werden.61
 3
 
 Art. 38
 
 Forstreserve
-a) Verminderung und Erhöhung des Waldvermögens61
+a) Verminderung und Erhöhung des Waldvermögens62
 
 Als Verminderungen des Waldvermögens gelten insbesondere:
 a) Übernutzung;
@@ -799,23 +813,6 @@ d) Anteile an schweizerischen Anlagefonds, soweit sie Vermögen nach lit. a, b
 und c dieses Absatzes verwalten.
 1
 
-56
-57
-58
-59
-60
-61
-
-In Vollzug ab 1. Januar 2009.
-Art. 41 Bst. g des Gesetzes über die Verwaltungsrechtspflege, sGS 951.1.
-Art. 35 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-Art. 77 ff. StrG, sGS 732.1.
-Art. 41 lit. g VRP, sGS 951.1.
-Art. 38 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-
-13
-
-651.11
 Der Anteil an Aktien nach Abs. 1 lit. c und d dieser Bestimmung darf insgesamt
 10 Prozent des Gesamtwertes der Forstreserve nicht übersteigen.
 2
@@ -830,19 +827,32 @@ Das Kantonsforstamt überwacht die Einlagen und bewilligt die Entnahmen.
 V. Schlussbestimmungen
 Art. 41
 
+60
+61
 62
+63
 
-Art. 42
+(5.)
 
 63
+
+Art. 77 ff. StrG, sGS 732.1.
+Art. 41 lit. g VRP, sGS 951.1.
+Art. 38 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+13
+
+651.11
+Art. 42
+
+64
 
 Art. 43
 
 Aufhebung bisherigen Rechts
 
-(5.)
-
-Die Vollzugsverordnung zum Forstgesetz vom 17. August 197164 wird aufgehoben.
+Die Vollzugsverordnung zum Forstgesetz vom 17. August 197165 wird aufgehoben.
 1
 
 Art. 44
@@ -859,13 +869,11 @@ Vollzugsbeginn
 
 Diese Verordnung wird ab 1. Januar 2000 angewendet.
 
-62
-63
 64
+65
 
 14
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 30–30 (sGS 651.11).
 
@@ -875,6 +883,9 @@ nGS 30–30 (sGS 651.11).
 Bestimmung
 Erlass
 Art. 5
+Art. 5, Abs. 1, a)
+Art. 5, Abs. 1, d)
+Art. 5, Abs. 1, e)
 Art. 6
 Art. 7
 Art. 8
@@ -882,8 +893,210 @@ Art. 8, Abs. 1
 Art. 9
 Art. 10
 Art. 11
+Art. 19, Abs. 1, a)
+Art. 19, Abs. 1, a), 1.
+Art. 19, Abs. 1, a), 2.
+Art. 19, Abs. 1, b)
+Art. 19, Abs. 1, c)
+Art. 19, Abs. 1, e)
+Art. 19, Abs. 1, f)
+Art. 19, Abs. 2
 Art. 20
+Art. 20, Abs. 2
+Art. 20, Abs. 3
+Art. 20, Abs. 3, a)
+Art. 20, Abs. 3, b)
+Art. 20, Abs. 3, c)
+Art. 20, Abs. 4
+Art. 21, Abs. 1, a)
+Art. 21, Abs. 1, a), 1.
+Art. 21, Abs. 1, a), 2.
+Art. 21, Abs. 1, b)
+Art. 21, Abs. 1, c)
+Art. 21, Abs. 1, d)
+Art. 21, Abs. 1, e)
+Art. 21, Abs. 1, f)
+Art. 21, Abs. 1, g)
+Art. 21, Abs. 1, h)
+Art. 21, Abs. 2
 Art. 22
+Art. 22, Abs. 2
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+35-10
+41–81
+2022-004
+2022-004
+2022-004
+41–81
+41–81
+41–81
+2020-032
+41–81
+41–81
+41–81
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+41–81
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+41–81
+2022-004
+
+Erlassdatum
+07.12.1999
+07.11.2006
+11.01.2022
+11.01.2022
+11.01.2022
+07.11.2006
+07.11.2006
+07.11.2006
+12.05.2020
+07.11.2006
+07.11.2006
+07.11.2006
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+07.11.2006
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+07.11.2006
+11.01.2022
+
+Vollzugsbeginn
+01.01.2000
+keine Angabe
+01.05.2022
+01.05.2022
+01.05.2022
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2020
+keine Angabe
+keine Angabe
+keine Angabe
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+keine Angabe
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+keine Angabe
+01.05.2022
+
+15
+
+651.11
+Bestimmung
+Art. 22, Abs. 3
+Art. 23, Abs. 1
+Art. 23, Abs. 3
 Art. 25
 Art. 27
 Art. 33
@@ -901,15 +1114,7 @@ Art. 36quater
 Art. 36quinquies
 
 Änderungstyp
-Grunderlass
 geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
 geändert
 geändert
@@ -929,17 +1134,9 @@ eingefügt
 eingefügt
 
 nGS-Fundstelle
-35-10
-41–81
-41–81
-41–81
-41–81
-2020-032
-41–81
-41–81
-41–81
-41–81
-41–81
+2022-004
+2022-004
+2022-004
 41–81
 41–81
 41–81
@@ -957,17 +1154,9 @@ nGS-Fundstelle
 41–81
 
 Erlassdatum
-07.12.1999
-07.11.2006
-07.11.2006
-07.11.2006
-07.11.2006
-12.05.2020
-07.11.2006
-07.11.2006
-07.11.2006
-07.11.2006
-07.11.2006
+11.01.2022
+11.01.2022
+11.01.2022
 07.11.2006
 07.11.2006
 07.11.2006
@@ -985,17 +1174,9 @@ Erlassdatum
 07.11.2006
 
 Vollzugsbeginn
-01.01.2000
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.06.2020
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.05.2022
+01.05.2022
+01.05.2022
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1022,6 +1203,18 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 35-10
@@ -1033,6 +1226,18 @@ nGS-Fundstelle
 41–81
 41–81
 41–81
+41–81
+41–81
+41–81
+41–81
+41–81
+41–81
+41–81
+41–81
+41–81
+41–81
+43–24
+43–24
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1045,6 +1250,20 @@ Erlassdatum
 07.11.2006
 07.11.2006
 07.11.2006
+07.11.2006
+07.11.2006
+07.11.2006
+07.11.2006
+07.11.2006
+07.11.2006
+07.11.2006
+07.11.2006
+07.11.2006
+07.11.2006
+11.12.2007
+11.12.2007
+
+16
 
 Vollzugsbeginn
 01.01.2000
@@ -1054,6 +1273,18 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
 keine Angabe
 keine Angabe
 
@@ -1067,51 +1298,6 @@ Art. 9
 Art. 10
 Art. 11
 Art. 20
-
-15
-
-651.11
-Erlassdatum
-07.11.2006
-07.11.2006
-07.11.2006
-07.11.2006
-07.11.2006
-07.11.2006
-07.11.2006
-07.11.2006
-07.11.2006
-07.11.2006
-11.12.2007
-11.12.2007
-11.12.2007
-19.05.2015
-19.05.2015
-12.05.2020
-29.06.2021
-
-16
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-keine Angabe
-keine Angabe
-keine Angabe
-01.04.2016
-01.04.2016
-01.06.2020
-01.10.2021
-
-Bestimmung
 Art. 22
 Art. 25
 Art. 27
@@ -1124,13 +1310,129 @@ Art. 36quater
 Art. 36quinquies
 Art. 35bis
 Art. 35ter
+
+651.11
+Erlassdatum
+11.12.2007
+19.05.2015
+19.05.2015
+12.05.2020
+29.06.2021
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+11.01.2022
+
+Vollzugsbeginn
+keine Angabe
+01.04.2016
+01.04.2016
+01.06.2020
+01.10.2021
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+
+Bestimmung
 Art. 35quater
 Art. 35ter, Abs. 1, c)
 Art. 35ter, Abs. 1, d)
 Art. 8, Abs. 1
 Art. 35, Abs. 2
+Art. 5, Abs. 1, a)
+Art. 5, Abs. 1, d)
+Art. 5, Abs. 1, e)
+Art. 19, Abs. 1, a)
+Art. 19, Abs. 1, a), 1.
+Art. 19, Abs. 1, a), 2.
+Art. 19, Abs. 1, b)
+Art. 19, Abs. 1, c)
+Art. 19, Abs. 1, e)
+Art. 19, Abs. 1, f)
+Art. 19, Abs. 2
+Art. 20, Abs. 2
+Art. 20, Abs. 3
+Art. 20, Abs. 3, a)
+Art. 20, Abs. 3, b)
+Art. 20, Abs. 3, c)
+Art. 20, Abs. 4
+Art. 21, Abs. 1, a)
+Art. 21, Abs. 1, a), 1.
+Art. 21, Abs. 1, a), 2.
+Art. 21, Abs. 1, b)
+Art. 21, Abs. 1, c)
+Art. 21, Abs. 1, d)
+Art. 21, Abs. 1, e)
+Art. 21, Abs. 1, f)
+Art. 21, Abs. 1, g)
+Art. 21, Abs. 1, h)
+Art. 21, Abs. 2
+Art. 22, Abs. 2
+Art. 22, Abs. 3
+Art. 23, Abs. 1
+Art. 23, Abs. 3
 
 Änderungstyp
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1139,34 +1441,73 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
 geändert
-eingefügt
+geändert
+geändert
 geändert
 geändert
 
 nGS-Fundstelle
-41–81
-41–81
-41–81
-41–81
-41–81
-41–81
-41–81
-41–81
-41–81
-41–81
-43–24
-43–24
 43–24
 2015-064
 2015-064
 2020-032
 2021-066
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+2022-004
+
+17
 
 651.11
 Anhang
