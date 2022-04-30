@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338"
 title: "Ordonnance du 17 mars 1976 concernant la navigation sur le lac de Constance (Règlement de la Navigation sur le lac de Constance, RNC)"
 short: "RNC"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1976-1338_1338_1338-20220101-fr-xml-2.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338/20220501/fr/xml/fedlex-data-admin-ch-eli-cc-1976-1338_1338_1338-20220501-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>concernant la navigation sur le lac de Constance
 
 (Règlement de la Navigation sur le lac de Constance, RNC)[^1]
 
-du 17 mars 1976[^2] (État le 1<sup>er</sup> janvier 2022)
+du 17 mars 1976[^2] (Etat le 1<sup>er</sup> mai 2022)
 
 Le Conseil fédéral suisse,
 
@@ -54,20 +54,11 @@ Dans la présente ordonnance:
 - m. Un bâtiment, une construction flottante ou un établissement flottant *«fait route»* ou est *«en route»* lorsqu’il n’est directement ou indirectement ni à l’ancre ni amarré à la rive et qu’il n’est pas échoué.
 - n. Le terme *«nuit»* désigne la période comprise entre le coucher et le lever du soleil.
 - o. Le terme *«jour»* désigne la période comprise entre le lever et le coucher du soleil.
-- p.[^7] la *«Directive sur les bateaux de plaisance»* désigne la directive 94/25/CE[^8];
-- q.[^9]
-  le terme *«substances pouvant polluer l’eau»* désigne les substances et mélanges[^10] qui:
-  - 1.
-    sont classés dangereux pour l’environnement conformément à l’annexe I, partie 4, du règlement (CE) n<sup>o</sup> 1272/2008[^11] et qui doivent être marqués du pictogramme de danger GHS09 (environnement) ainsi que d’au moins une des mentions de danger suivantes:
-    - – H400 très toxique pour les organismes aquatiques
-    - – H410 très toxique pour les organismes aquatiques, entraîne des effets à long terme
-    - – H411 toxique pour les organismes aquatiques, entraîne des effets à long terme,
-  - 2.
-    sont classés dangereux pour l’environnement conformément aux directives 67/548/CEE[^12] ou 1999/45/CE[^13], qui doivent être marqués du symbole N, de l’indication de danger «dangereux pour l’environnement» et d’au moins une des mentions de danger particulier suivantes, également en combinaison avec la phrase de risque R 53 (peut entraîner des effets nocifs à long terme dans les eaux):
-    - – R50 très toxique pour les organismes aquatiques
-    - – R51 toxique pour les organismes aquatiques;
-- r.[^14] le terme *«marchandises dangereuses»* désigne les substances et les objets dont le transport est interdit par l’annexe à l’Accord européen du 26 mai 2000 relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN)[^15], la version en vigueur faisant foi, et par les annexes A et B de l’Accord européen relatif au transport international des marchandises dangereuses par route du 30 septembre 1957 (ADR)[^16], les versions en vigueur faisant foi, ou dont le transport n’est autorisé que dans les conditions prévues dans ces accords;
-- s.[^17] Le terme *«ferry-boat»* désigne un véhicule destiné au trafic de traversée ou utilisé à cet effet.
+- p.[^7] la *«directive sur les bateaux de plaisance»* désigne la directive 2013/53/UE[^8];
+- q.[^9] le terme *«substances pouvant polluer l’eau»* désigne les substances et mélanges qui sont classés dangereux pour l’environnement conformément à l’annexe I, partie 4, du règlement (CE) n<sup>o</sup> 1272/2008[^10] et qui doivent être marqués du pictogramme de danger GHS09 (environnement) ainsi que des mentions de danger H400, H410 ou H411;
+- r.[^11] le terme «marchandises dangereuses» désigne les matières et objets dont le transport est interdit par l’annexe de l’Accord européen du 26 mai 2000 relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN)[^12], dans sa version actualisée, et par les annexes A et B de l’Accord européen du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)[^13], dans leur version actualisée, ou n’est autorisé que dans les conditions prévues par ces accords;
+- s.[^14] Le terme *«ferry-boat»* désigne un véhicule destiné au trafic de traversée ou utilisé à cet effet;
+- t.[^15] le terme *«temps bouché»*désigne les conditions dans lesquelles la visibilité est restreinte par du brouillard, de la brume, des chutes de neige, de fortes pluies ou d’autres phénomènes météorologiques similaires.
 
 # Deuxième partie: Prescriptions concernant la circulation
 
@@ -79,7 +70,7 @@ Dans la présente ordonnance:
 
 <sup>2</sup> Sans préjudice des prescriptions concernant le permis de conduire, le conducteur d’un bâtiment motorisé doit être âgé de 14 ans au moins.
 
-<sup>3</sup> Lorsque le bateau est en route, le conducteur doit être à bord. Il est responsable de l’observation des prescriptions de la présente ordonnance à bord de son bâtiment. Àbord des engins flottants en travail, le maître de l’engin peut remplacer le conducteur. Le maître de l’engin n’est pas tenu d’être titulaire d’un permis de conduire.
+<sup>3</sup> Lorsque le bateau est en route, le conducteur doit être à bord. Il est responsable de l’observation des prescriptions de la présente ordonnance à bord de son bâtiment. À bord des engins flottants en travail, le maître de l’engin peut remplacer le conducteur. Le maître de l’engin n’est pas tenu d’être titulaire d’un permis de conduire.
 
 <sup>4</sup> Les bâtiments remorqués ou menés à couple ne doivent être placés sous l’autorité d’un conducteur que lorsque le conducteur du bâtiment assurant la propulsion du convoi ou de l’ensemble l’exige. Dans le cas contraire, il doit en même temps assumer les devoirs du conducteur manquant.
 
@@ -95,7 +86,7 @@ Dans la présente ordonnance:
 
 <sup>1</sup>
 
-Au-delà des prescriptions de la présente ordonnance, les conducteurs prendront toutes les mesures de précaution que commandent le devoir général de vigilance ou les règles de la pratique professionnelle, notamment aux fins d’éviter:
+Au-delà des prescriptions de la présente ordonnance, les conducteurs prendront toutes les mesures de précaution que commandent le devoir général de vigilance ou les règles de la pratique de la navigation, notamment afin d’éviter:[^16]
 
 - a. de mettre en danger ou d’incommoder des personnes;
 - b. de causer des dommages à d’autres bâtiments ou constructions flottants, aux rives ou aux ouvrages de toute nature se trouvant dans l’eau ou aux abords;
@@ -114,11 +105,11 @@ En cas de danger imminent, les conducteurs doivent prendre toutes les dispositio
 
 <sup>2</sup> La charge doit être disposée de façon à ne pas mettre en danger la sécurité du bâtiment et à ne pas gêner la visibilité nécessaire à la timonerie.
 
-<sup>3</sup> Le nombre maximal de personnes autorisé par l’autorité compétente ne doit pas être dépassé. Lorsque l’espace disponible sur les bâtiments de plaisance le permet, trois enfants de moins de douze ans peuvent compter comme deux adultes. En aucun cas, un bâtiment ne peut être chargé au point que sa sécurité soit compromise.[^18]
+<sup>3</sup> Le nombre maximal de personnes autorisé par l’autorité compétente ne doit pas être dépassé. Lorsque l’espace disponible sur les bâtiments de plaisance le permet, trois enfants de moins de douze ans peuvent compter comme deux adultes. En aucun cas, un bâtiment ne peut être chargé au point que sa sécurité soit compromise.[^17]
 
-###### Art. 1.06 Documents
+###### Art. 1.06[^18] Documents
 
-Lorsqu’un permis est exigé pour la mise en service d’un bâtiment ou pour sa conduite, les documents doivent se trouver à bord. Les documents seront présentés à toute réquisition des organes de l’autorité compétente.
+Lorsqu’une admission (art. 14.01) ou un permis (art. 2.01, al. 3) sont exigés pour l’exploitation d’un bâtiment ou un permis de conduire (art. 12.02.) ou de naviguer au radar (art. 6.12, al. 1, let. a) pour sa conduite, les documents doivent se trouver à bord. Les documents doivent être présentés sur demande aux organes de l’autorité compétente.
 
 ###### Art. 1.07 Obstacles à la navigation
 
@@ -135,6 +126,8 @@ Lorsqu’un conducteur constate qu’un obstacle met en danger la navigation, il
 <sup>1</sup> Il est interdit de jeter par-dessus bord de bâtiments ou d’établissements flottants ou de faire écouler des substances de nature à polluer ou à altérer les eaux. Lorsque, à la suite d’une inadvertance, de telles substances sont tombées ou risquent de tomber dans l’eau, le conducteur doit aviser sans délai le poste de police le plus proche s’il ne lui est pas possible de faire disparaître le danger ou la pollution.
 
 <sup>2</sup> Le conducteur ou le surveillant d’un établissement flottant doit aviser sans délai le poste de police le plus proche lorsqu’il constate la présence de carburant, de lubrifiants ou d’autres matières de nature à polluer les eaux.
+
+<sup>3</sup> Le ravitaillement des bâtiments à réservoir intégré au moyen de bidons ou d’un autre système de ravitaillement n’est autorisé qu’avec des systèmes à fermeture automatique ou à réglage manuel qui empêchent le carburant de déborder ou de se répandre.[^19]
 
 ###### Art. 1.10 Protection contre le bruit, les fumées, les gaz d’échappement <br>et les odeurs
 
@@ -177,11 +170,13 @@ Les conducteurs, ainsi que les surveillants d’établissements flottants doiven
 Tout bâtiment doit être pourvu de signes distinctifs attribués par l’autorité et appliqués sur chaque bord du bâtiment à un endroit bien visible. Font exception:
 
 - a. les bâtiments sans moyens mécaniques de propulsion dont la longueur hors tout est inférieure à 2,50 m;
-- b. les planches à voile, les canoës et les canots de course sans moyens mécaniques de propulsion.
+- b.[^20] les planches à voile, les *kitesurfs*, les planches destinées au «stand-up paddle», les canoës et les canots de course sans moyens mécaniques de propulsion.
 
-Indépendamment de leur longueur, les bâtiments visés à la lettre b doivent porter le nom et l’adresse du propriétaire ou de l’ayant droit.[^19]
+Indépendamment de leur longueur, les bâtiments visés à la lettre b doivent porter le nom et l’adresse du propriétaire ou de l’ayant droit.[^21]
 
-<sup>2</sup> L’obligation imposée par le al. 1, 1<sup>er</sup> phrase, est considérée comme remplie lorsqu’un bâtiment porte les signes distinctifs officiels qui sont attribués par l’autorité compétente pour d’autres voies navigables d’une des parties contractantes de l’accord du 1<sup>er</sup> juin 1973 concernant la navigation sur le lac de Constance[^20].
+<sup>2</sup> L’obligation imposée par le al. 1, 1<sup>er</sup> phrase, est considérée comme remplie lorsqu’un bâtiment porte les signes distinctifs officiels qui sont attribués par l’autorité compétente pour d’autres voies navigables d’une des parties contractantes de l’accord du 1<sup>er</sup> juin 1973 concernant la navigation sur le lac de Constance[^22].
+
+<sup>3</sup> Un document (permis de bateau ou*Bootsausweis*) est délivré pour l’attribution du numéro d’immatriculation d’un bâtiment non soumis au régime de l’homologation; les art. 14.02, à l’exception des lettres f, g, i et l, et 14.07 s’appliquent.[^23]
 
 ###### Art. 2.02 Application des signes distinctifs
 
@@ -189,27 +184,55 @@ Les signes distinctifs visés à l’art. 2.01 doivent être appliqués de faço
 
 ## Chapitre III: Signalisation visuelle des bâtiments
 
-###### Art. 3.01 Feux
+###### Art. 3.01[^24] Feux
 
-<sup>1</sup> Les feux prescrits dans la présente ordonnance doivent être visibles conformément à leur fonction et émettre une lumière uniforme et continue. Ils doivent être installés de manière à ne pas éblouir le conducteur.[^21]
+<sup>1</sup> Les feux prescrits dans la présente ordonnance doivent être visibles conformément à leur fonction et émettre une lumière uniforme et continue. Ils doivent être installés de manière à ne pas éblouir le conducteur et ils ne doivent pas être masqués par des superstructures fixes ou des appareils supplémentaires dans des conditions normales d’exploitation.
 
-<sup>2</sup> Par nuit sombre et air pur, la portée doit être d’environ:
-
-| Genre du feu | blanc | rouge ou vert |
-|---|---|---|
-| clair | 4 km | 3 km |
-| ordinaire | 2 km | 1,5 km |
-
-<sup>3</sup>
+<sup>2</sup>
 
 Définitions de l’ordonnance:
 
-- a. «Feu de mât» (feu de proue): feu blanc clair, qui doit être visible sur un arc d’horizon de 225°, soit 112° 30′ de chaque côté (c’est-à-dire depuis l’avant jusqu’à 22° 30′ sur l’arrière du travers de chaque bord); il ne doit être visible que sur cet arc.
-- b. «Feux de côté»: vert clair, à tribord, rouge clair, à bâbord; chacun de ces feux doit être visible sur un arc d’horizon de 112° 30′ (c’est-à-dire depuis l’avant jusqu’à 22° 30′ sur l’arrière du travers) et seulement sur cet arc; les feux de côté doivent se trouver à la même hauteur et dans un plan perpendiculaire à l’axe du bâtiment.
-- c. «Feu de poupe»: feu blanc ordinaire ou feu blanc clair, visible sur un arc d’horizon de 135°, soit 67° 30′ sur chaque bord à partir de l’arrière; il ne doit être visible que sur cet arc.
-- d. «Feu blanc circulaire»: feu blanc ordinaire visible de tous les côtés (360°).
-- e.[^22] «Lanterne bicolore»: lanterne qui réunit les feux de côté et qui doit être installée à l’avant du véhicule, sur son axe longitudinal.
-- f.[^23] «Lanterne tricolore»: lanterne qui réunit les feux de côté et le feu de poupe et qui doit être installée à la tête du mat.[^24]
+- a. *«feu de mât»* (feu de proue): feu blanc clair, qui doit être visible sur un arc d’horizon de 225°, soit 112°30' de chaque côté (c’est-à-dire depuis l’avant jusqu’à 22°30' sur l’arrière du travers de chaque bord) et seulement sur cet arc; le feu de mât doit être placé sur l’axe longitudinal du bâtiment;
+- b. *«feux de côté»*: feu vert clair, à tribord, rouge clair, à bâbord; chacun de ces feux doit être visible sur un arc d’horizon de 112°30' (c’est-à-dire depuis l’avant jusqu’à 22°30' sur l’arrière du travers) et seulement sur cet arc; les feux de côté doivent être placés à la même hauteur au-dessus de la ligne de flottaison;
+- c. *«feu de poupe»*: feu blanc ordinaire ou feu blanc clair, visible sur un arc d’horizon de 135°, soit 67°30' sur chaque bord à partir de l’arrière et seulement sur cet arc; le feu de poupe doit être placé aussi près que possible de la poupe;
+- d. *«feu blanc circulaire»*: feu blanc ordinaire visible de tous les côtés (360°); le feu blanc circulaire doit être placé sur l’axe longitudinal du bâtiment;
+- e. *«feu de côté combiné»*: lanterne qui réunit les feux de côté; les feux de côté combinés doivent être placés sur l’axe longitudinal du bâtiment;
+- f. *«feu de mât tricolore»*: lanterne qui réunit les feux de côté et le feu de poupe; le feu de mât tricolore doit être placé à la tête du mât ou aussi proche que possible de celle-ci.
+
+Sur les bâtiments motorisés dont la longueur de la coque est inférieure à 12 m, le feu de mât ou le feu circulaire peut être déplacé latéralement par rapport à l’axe longitudinal central s’il n’est pas possible de le placer sur ce dernier. Dans ce cas, un feu de côté combiné doit être placé sur l’axe longitudinal central du bâtiment ou aussi près que possible de l’axe longitudinal sur lequel se situe le feu de mât ou le feu circulaire déplacé latéralement.
+
+<sup>3</sup> La visibilité des feux par nuit sombre et air limpide est de:
+
+| a. feu blanc clair | 4 km (2,2 milles nautiques) |
+|---|---|
+| b. feu rouge ou vert clair | 3 km (1,6 mille nautique) |
+| c. feu blanc ordinaire | 2 km (1,1 mille nautique) |
+| d. feu rouge ou vert ordinaire | 1,5 km (0,8 mille nautique) |
+
+<sup>4</sup>
+
+En dérogation aux al. 2 et 3, la visibilité, par nuit sombre et air limpide, des feux des bâtiments admis pour la première fois sur le lac de Constance après le 30 avril 2022 est de:
+
+- a. sur les bâtiments dont la longueur de la coque est inférieure à 12 m:
+
+| 1. feux de côté ou feu de côté combiné | 1,85 km (1 mille nautique), |
+|---|---|
+| 2. feu de mât, feu de poupe ou feu blanc <br>circulaire | 3,7 km (2 milles nautiques), |
+| 3. feu de mât tricolore |  |
+| – pour les faisceaux lumineux bâbord <br>et tribord | 1,85 km (1 mille nautique) |
+| – pour le faisceau lumineux de poupe | 3,7 km (2 milles nautiques); |
+
+- b. sur les bâtiments dont la longueur de la coque est égale ou supérieure à 12 m mais inférieure à 20 m:
+
+| 1. feux de côté, feu de côté combiné, feu de poupe et tous les faisceaux lumineux du feu de mât tricolore | 3,7 km (2 milles nautiques), |
+|---|---|
+| 2. feu de mât | 5,55 km (3 milles nautiques); |
+
+- c. sur les bâtiments dont la longueur de la coque est égale ou supérieure à 20 m:
+
+| 1. Feux de côté et feu de poupe | 3,7 km (2 milles nautiques), |
+|---|---|
+| 2. Feu de mât | 9,25 km (5 milles nautiques) |
 
 ###### Art. 3.02 Pavillons et ballons
 
@@ -223,11 +246,13 @@ Définitions de l’ordonnance:
 
 <sup>2</sup> Il est interdit de faire usage de pavillons ou de ballons qui pourraient gêner la visibilité ou compliquer l’identification des signaux prévus par la présente ordonnance.
 
-###### Art. 3.04 Feux de secours
+###### Art. 3.04[^26] Remplacement et équipement de feux
 
-<sup>1</sup> Lorsque des feux prescrits par la présente ordonnance ne fonctionnent pas, ils doivent être remplacés sans délai par des feux de secours. Toutefois, lorsque le feux prescrit doit être clair, le feu de secours peut être ordinaire. Le rétablissement des feux ayant la puissance prescrite aura lieu dans le plus bref délai possible.
+<sup>1</sup> Lorsque des feux prescrits par la présente ordonnance ne fonctionnent pas, ils doivent être remplacés sans délai par des feux de secours. Toutefois, lorsque le feu prescrit doit être clair, le feu de secours peut être ordinaire. Le rétablissement des feux ayant la puissance prescrite conformément à l’art. 3.01, al. 4, aura lieu dans le plus bref délai possible.
 
-<sup>2</sup> Lorsque, dans le cas de bâtiments motorisés, les feux de secours ne peuvent pas être mis en service immédiatement, le bâtiment portera un feu ordinaire blanc, visible sur tout l’horizon.
+<sup>2</sup> Lorsque, dans le cas de bâtiments motorisés, les feux de secours ne peuvent pas être mis en service immédiatement, le bâtiment portera un feu blanc circulaire.
+
+<sup>3</sup> Pour les bâtiments qui étaient déjà admis sur le lac de Constance avant le 1<sup>er</sup> mai 2022 et qui ne disposent pas encore de feux dont la visibilité répond aux exigences de l’art. 3.01, al. 4, il est obligatoire, en cas de défaillance d’un feu, de remplacer le plus rapidement possible l’intégralité des feux pour que leur visibilité réponde aux exigences de l’art. 3.01, al. 4; un équipement volontaire de ces bâtiments est possible à tout moment.
 
 ###### Art. 3.05 Lumières et projecteurs
 
@@ -236,7 +261,7 @@ Il est interdit de faire usage de lumières et de projecteurs:
 - a. pouvant être confondus avec les feux et signaux prévus par la présente ordonnance ou pouvant nuire à leur visibilité;
 - b. produisant un éblouissement qui représenterait un danger ou une gêne pour la navigation ou pour la circulation à terre.
 
-###### Art. 3.06[^26] Signalisation en cours de route de nuit ou par temps bouché
+###### Art. 3.06[^27] Signalisation en cours de route de nuit ou par temps bouché
 
 <sup>1</sup>
 
@@ -246,25 +271,51 @@ Les bâtiments motorisés faisant route de nuit ou par temps bouché doivent por
 - b. des feux de côté;
 - c. un feu de poupe.
 
-<sup>2</sup> Les bâtiments de pêche professionnelle et les bâtiments de plaisance motorisés peuvent être munis de feux normaux au lieu de feux clairs, les feux de côté peuvent être remplacés par une lanterne bicolore et les feux de mât et de poupe par un feu blanc circulaire.
+<sup>2</sup> Les bâtiments de pêche professionnelle et les bâtiments de plaisance motorisés admis sur le lac de Constance avant le 1<sup>er</sup> mai 2022 et ne disposant pas à cette date de feux répondant aux exigences de l’art. 3.01, al. 4, peuvent être munis de feux ordinaires au lieu de feux clairs, les feux de côté peuvent être remplacés par un feu de côté combiné et les feux de mât et de poupe par un feu blanc circulaire.
 
-<sup>3</sup> Un feu blanc circulaire est suffisant pour les bâtiments dont la puissance du moteur ne dépasse pas 4,4 kW, les bâtiments de pêche professionnelle au filet, les bâtiments de plaisance et les bâtiments de pêche professionnelle avec une autorisation limitée à la ligne Stein am Rhein (pont) – Schaffhouse et dont la puissance du moteur ne dépasse pas 30 kW.
+<sup>3</sup>
 
-<sup>4</sup> Les bâtiments non motorisés doivent porter, lorsqu’ils circulent de nuit et par temps bouché, des feux de côté et un feu de poupe, ou une lanterne bicolore et un feu de poupe, ou encore un feu blanc circulaire.
+Un feu blanc circulaire est suffisant pour:
 
-<sup>5</sup> Les feux de côté et le feu de poupe des bâtiments à voiles, motorisés ou non, peuvent être remplacés par une lanterne bicolore.
+- a. les bâtiments dont la puissance propulsive ne dépasse pas 4,4 kW;
+- b. les bâtiments de plaisance dont la longueur de coque ne dépasse pas 7 m et dont la vitesse n’excède pas 13 km/h (7 nœuds), à condition que cela soit inscrit dans le document d’admission;
+- c. les bâtiments de pêche professionnelle au filet, et
+- d. les bâtiments de pêche professionnelle et les bâtiments de plaisance avec une autorisation limitée à la ligne Stein am Rhein (pont)–Schaffhouse et dont la puissance propulsive ne dépasse pas 30 kW.
 
-###### Art. 3.07 Signalisation supplémentaire pour les bâtiments prioritaires<br>en cours de route de nuit ou par temps bouché[^27]
+<sup>4</sup>
 
-Les bâtiments prioritaires doivent porter, outre les feux prescrits à l’art. 3.06, un feu vert clair, placé à un endroit approprié et à 1 m au moins plus haut que le feu de mât (feu de proue), visé à l’art. 3.06, al. 1, let. a.
+Les bâtiments de plaisance motorisés peuvent porter, lorsqu’ils circulent de nuit et par temps bouché:
 
-###### Art. 3.08 Signalisation des bâtiments et des installations flottantes<br>en stationnement, de nuit ou par temps bouché[^28]
+- a. des feux de côté, un feu de mât et un feu de poupe;
+- b. un feu de côté combiné, un feu de mât et un feu de poupe;
+- c. un feu de côté combiné et un feu blanc circulaire, ou
+- d. des feux de côté et un feu blanc circulaire.
 
-<sup>1</sup> Lorsque les bâtiments et les installations flottantes sont en stationnement, de nuit ou par temps bouché, ils doivent porter un feu ordinaire blanc, visible de tous les côtés.[^29]
+Les bâtiments à voile motorisés équipés de feux conformément à la let. a peuvent porter un feu de mât tricolore à la place des feux de côté et du feu de poupe.
 
-<sup>2</sup> Les dispositions du al. 1 ne s’appliquent pas aux bâtiments et établissements flottants qui sont en stationnement en des lieux autorisés ou qui sont amarrés directement ou indirectement à la rive.
+<sup>5</sup> Les bâtiments non motorisés doivent porter un feu blanc circulaire lorsqu’ils circulent de nuit et par temps bouché.
 
-<sup>3</sup> Les bâtiments et les établissements flottants dont les ancrages peuvent présenter un danger pour la navigation doivent porter, outre le feu prescrit au al. 1, au moins 1 m au-dessous de ce feu, un deuxième feu ordinaire blanc, visible de tous les côtés. Lorsque la sécurité de la navigation l’exige, les ancrages doivent en outre être signalés par des feux blancs.
+<sup>6</sup>
+
+Les bâtiments à voile qui ne circulent qu’à l’aide de la voile portent, lorsqu’ils circulent de nuit et par temps bouché:
+
+- a. des feux de côté et un feu de poupe;
+- b. un feu de côté combiné et un feu de poupe;
+- c. un feu de mât tricolore;
+- d. un feu blanc circulaire, ou
+- e. des feux de côté, un feu de de poupe et deux feux circulaires installés verticalement l’un au-dessus de l’autre au point le plus visible, le feu supérieur étant rouge, le feu inférieur vert.
+
+###### Art. 3.07[^28] Signalisation supplémentaire pour les bâtiments prioritaires<br>en cours de route de nuit ou par temps bouché
+
+Les bâtiments prioritaires doivent porter, outre les feux prescrits à l’art. 3.06, un feu vert clair visible de tous les côtés, placé à un endroit approprié et à au moins 1 m au-dessus du feu de mât (feu de proue) visé à l’art. 3.06, al. 1, let. a.
+
+###### Art. 3.08[^29] Signalisation des bâtiments et des installations flottantes en stationnement, de nuit ou par temps bouché
+
+<sup>1</sup> Lorsque les bâtiments et les installations flottantes sont en stationnement, de nuit ou par temps bouché, ils doivent porter un feu blanc circulaire.
+
+<sup>2</sup> L’al. 1 ne s’applique pas aux bâtiments et établissements flottants qui sont en stationnement en des lieux autorisés ou qui sont amarrés directement ou indirectement à la rive.
+
+<sup>3</sup> Les bâtiments et les installations flottantes dont les ancrages peuvent présenter un danger pour la navigation doivent porter, outre le feu prescrit à l’al. 1, un deuxième feu blanc circulaire placé au moins 1 m plus bas. Lorsque la sécurité de la navigation l’exige, les ancrages doivent en outre être signalés individuellement par des feux blancs.
 
 ###### Art. 3.09[^30] Signalisation de jour des bâtiments prioritaires en route
 
@@ -379,16 +430,18 @@ Tout bâtiment doit s’écarter de la route des bateaux portant le feu bleu cli
 
 <sup>4</sup> Dans des cas exceptionnels, notamment lors de manoeuvres d’accostage et en dérogation aux dispositions du al. 3, le conducteur peut demander de passer tribord sur tribord à condition de s’être assuré que cela est possible sans danger. Dans ce cas, son bâtiment émet «deux sons brefs». L’autre bâtiment doit alors également émettre «deux sons brefs» et laisser l’espace nécessaire à tribord.
 
-###### Art. 6.05 Priorités
+###### Art. 6.05[^41] Priorités
 
-En dérogation aux dispositions de l’article 6.04 et sans préjudice de l’art. 6.03, en cas de rencontre et de dépassement:
+En dérogation à l’art. 6.04 et sans préjudice de l’art. 6.03, en cas de rencontre et de dépassement:
 
 - a. tout bâtiment doit s’écarter des bâtiments prioritaires et des convois remorqués;
-- b. tout bâtiment, à l’exception des bâtiments prioritaires et des convois remorqués doit s’écarter des bâtiments de pêche professionnelle, portant le ballon prévu à l’art. 3.10, al. 1;
-- c. tout bâtiment, à l’exception des bâtiments prioritaires, des convois remorqués et des bâtiments de pêche professionnelle portant le ballon prévu à l’art. 3.10, al. 1, doit s’écarter des bateaux à voile;
-- d. tout bâtiment motorisé, à l’exception des bâtiments prioritaires, des convois remorqués et des bâtiments de pêche professionnelle portant le ballon prévu à l’art. 3.10, al. 1, doit s’écarter des bateaux à rames.
+- b. tout bâtiment, à l’exception des bâtiments prioritaires et des convois remorqués doit s’écarter des bateaux à marchandises;
+- c. tout bâtiment, à l’exception des bâtiments prioritaires, des convois remorqués et des bateaux à marchandises doit s’écarter des bâtiments de pêche professionnelle portant le ballon prévu à l’art. 3.10, al. 1;
+- d. tout bâtiment, à l’exception des bâtiments prioritaires, des convois remorqués, des bateaux à marchandises et des bâtiments de pêche professionnelle portant le ballon prévu à l’art. 3.10, al. 1, doit s’écarter des bâtiments à voile;
+- e. tout bâtiment motorisé, à l’exception des bâtiments prioritaires, des convois remorqués, des bateaux à marchandises et des bâtiments de pêche professionnelle portant le ballon prévu à l’art. 3.10, al. 1, doit s’écarter des bateaux à rames;
+- f. les planches à voiles et les *kitesurfs* doivent s’écarter de tous les autres bâtiments.
 
-###### Art. 6.06[^41] Comportement à l’égard des bâtiments prioritaires, des convois<br>remorqués et des bâtiments des pêcheurs professionnels <br>et des plongeurs
+###### Art. 6.06[^42] Comportement à l’égard des bâtiments prioritaires, des convois<br>remorqués et des bâtiments des pêcheurs professionnels <br>et des plongeurs
 
 <sup>1</sup> Tout bâtiment doit se tenir à une distance d’au moins 50 m des bâtiments prioritaires, des convois remorqués, des bâtiments de pêche professionnelle qui portent le ballon mentionné à l’art. 3.10, al. 1, ainsi que des bâtiments, bouées ou points terrestres signalisés selon l’art. 3.13.
 
@@ -400,7 +453,7 @@ En dérogation aux dispositions de l’article 6.04 et sans préjudice de l’ar
 
 Lorsque deux bâtiments à voile s’approchent l’un de l’autre de manière qu’un danger d’abordage ne soit pas exclu, ils doivent, en dérogation à l’art. 6.04, al. 2 et 3, s’écarter l’un de l’autre comme il suit:
 
-- a.[^42] lorsque les bâtiments à voile reçoivent le vent d’un bord diffèrent, celui qui reçoit le vent de bâbord doit s’écarter de la route de l’autre (la proue de bâbord passe avant la proue de tribord);
+- a.[^43] lorsque les bâtiments à voile reçoivent le vent d’un bord diffèrent, celui qui reçoit le vent de bâbord doit s’écarter de la route de l’autre (la proue de bâbord passe avant la proue de tribord);
 - b. lorsque les deux bâtiments reçoivent le vent du même bord, celui qui est au vent doit s’écarter de la route de celui qui est sous le vent; dans ce cas, le côté d’où vient le vent doit être considéré comme étant celui du bord opposé au bord de brassage de la grande voile.
 
 ###### Art. 6.08 Comportement des bâtiments devant s’écarter d’autres bâtiments
@@ -417,7 +470,7 @@ Les bâtiments qui doivent s’écarter d’autres bâtiments doivent leur laiss
 
 <sup>1</sup> Les bâtiments ne peuvent entrer dans un port ou en sortir que lorsque ces manoeuvres peuvent se faire sans danger et sans gêner d’autres bâtiments.
 
-<sup>2</sup> Les bâtiments sortant d’un port ont la priorité sur ceux qui veulent y entrer. Ils doivent annoncer leur sortie assez tôt en émettant un son prolongé; on peut y renoncer lorsqu’il n’y a pas lieu de craindre la mise en danger d’autres bâtiments. Indépendamment de l’art. 6.03, les bâtiments prioritaires, les convois remorqués et les bâtiments qui doivent se mettre à l’abri dans un port en cas de détresse, de tempête ou de fortes vagues ont la priorité sur les autres bâtiments lorsqu’ils annoncent leur arrivée assez tôt en émettant trois sons prolongés. Lorsque deux bâtiments ayant les mêmes droits se rencontrent, c’est le bâtiment sortant qui a toujours la priorité.[^43]
+<sup>2</sup> Les bâtiments sortant d’un port ont la priorité sur ceux qui veulent y entrer. Ils doivent annoncer leur sortie assez tôt en émettant un son prolongé; on peut y renoncer lorsqu’il n’y a pas lieu de craindre la mise en danger d’autres bâtiments. Indépendamment de l’art. 6.03, les bâtiments prioritaires, les convois remorqués et les bâtiments qui doivent se mettre à l’abri dans un port en cas de détresse, de tempête ou de fortes vagues ont la priorité sur les autres bâtiments lorsqu’ils annoncent leur arrivée assez tôt en émettant trois sons prolongés. Lorsque deux bâtiments ayant les mêmes droits se rencontrent, c’est le bâtiment sortant qui a toujours la priorité.[^44]
 
 <sup>3</sup> Les bâtiments qui ne veulent pas entrer dans un port ne doivent pas se tenir sur les lieux où les bâtiments entrant ou sortant doivent passer.
 
@@ -427,13 +480,13 @@ Les bâtiments qui doivent s’écarter d’autres bâtiments doivent leur laiss
 
 ###### Art. 6.11 Restrictions à la navigation
 
-<sup>1</sup> Les bâtiments motorisés, à l’exception de ceux qui sont propulsés électriquement avec une puissance ne dépassant pas 2 kW, ne doivent naviguer à moins de 300 m des rives ou des roseaux s’étendant devant les rives (zone côtière) que pour accoster, partir ou stationner.[^44] En pareil cas, ils doivent, sauf s’il s’agit de bâtiments prioritaires et de convois remorqués, choisir la route la plus courte et naviguer à une vitesse ne dépassant pas 10 km/h. Lorsque, dans des passages étroits, les zones côtières se touchent ou chevauchent, les bâtiments visés à la première phrase ci-dessus peuvent naviguer au milieu de la voie navigable à une vitesse ne dépassant pas 10 km/h; si des hauts-fonds ne permettent pas d’observer cette prescription, ils doivent se tenir à la plus grande distance possible de la rive.
+<sup>1</sup> Les bâtiments motorisés, à l’exception de ceux qui sont propulsés électriquement avec une puissance ne dépassant pas 2 kW, ne doivent naviguer à moins de 300 m des rives ou des roseaux s’étendant devant les rives (zone côtière) que pour accoster, partir ou stationner.[^45] En pareil cas, ils doivent, sauf s’il s’agit de bâtiments prioritaires et de convois remorqués, choisir la route la plus courte et naviguer à une vitesse ne dépassant pas 10 km/h. Lorsque, dans des passages étroits, les zones côtières se touchent ou chevauchent, les bâtiments visés à la première phrase ci-dessus peuvent naviguer au milieu de la voie navigable à une vitesse ne dépassant pas 10 km/h; si des hauts-fonds ne permettent pas d’observer cette prescription, ils doivent se tenir à la plus grande distance possible de la rive.
 
-<sup>2</sup> Àl’exception de la limitation de vitesse, les dispositions du al. 1 ne s’appliquent pas aux bâtiments de pêche professionnelle portant le ballon prévu à l’art. 3.10, al. 1.
+<sup>2</sup> À l’exception de la limitation de vitesse, les dispositions du al. 1 ne s’appliquent pas aux bâtiments de pêche professionnelle portant le ballon prévu à l’art. 3.10, al. 1.
 
-<sup>3</sup> Il est interdit de naviguer dans les champs de végétation aquatique tels que roseaux, nénuphars ou joncs. Si les circonstances locales ne s’y opposent pas (p. ex. entrées de ports ou passages étroits), il faut observer une distance minimale de 25 m.[^45] Cette disposition ne s’applique pas aux bâtiments de pêche professionnelle.[^46]
+<sup>3</sup> Il est interdit de naviguer dans les champs de végétation aquatique tels que roseaux, nénuphars ou joncs. Si les circonstances locales ne s’y opposent pas (p. ex. entrées de ports ou passages étroits), il faut observer une distance minimale de 25 m.[^46] Cette disposition ne s’applique pas aux bâtiments de pêche professionnelle.[^47]
 
-###### Art. 6.12[^47] Navigation au radar
+###### Art. 6.12[^48] Navigation au radar
 
 <sup>1</sup>
 
@@ -445,15 +498,15 @@ Le radar peut être utilisé comme moyen auxiliaire de navigation lorsque:
 
 <sup>2</sup> Si le bâtiment est pourvu d’une timonerie prévue pour une seule personne naviguant au radar, la présence d’une deuxième personne conformément à l’al. 1, let. b, n’est pas nécessaire.
 
-###### Art. 6.13 Navigation par temps bouché, gros vent et tempête[^48]
+###### Art. 6.13 Navigation par temps bouché, gros vent et tempête[^49]
 
-<sup>1</sup> Par temps bouché (par exemple brouillard, chute de neige), les bâtiments qui ne peuvent pas émettre les signaux sonores prescrits à l’art. 6.14 ne doivent pas partir. Si le temps se bouche en cours de route, ces bâtiments doivent gagner sans délai un port ou s’approcher de la rive autant que les circonstances le permettent.
+<sup>1</sup> Par temps bouché, les bâtiments qui ne peuvent pas émettre les signaux sonores prescrits à l’art. 6.14 ne doivent pas partir. Si le temps se bouche en cours de route, ces bâtiments doivent gagner sans délai un port ou s’approcher de la rive autant que les circonstances le permettent.[^50]
 
-<sup>2</sup> Par temps bouché, tout bâtiment doit naviguer au radar conformément à l’art. 6.12 lorsque la distance entre la timonerie et la proue est supérieure à 15 m. Les autres bâtiments doivent réduire leur vitesse en fonction de la diminution de la visibilité; la présente disposition n’est pas applicable aux bâtiments navigant au radar conformément à l’art. 6.12.[^49]
+<sup>2</sup> Par temps bouché, tout bâtiment doit naviguer au radar conformément à l’art. 6.12 lorsque la distance entre la timonerie et la proue est supérieure à 15 m. Les autres bâtiments doivent réduire leur vitesse en fonction de la diminution de la visibilité; la présente disposition n’est pas applicable aux bâtiments navigant au radar conformément à l’art. 6.12.[^51]
 
-<sup>3</sup> … [^50]
+<sup>3</sup> Le conducteur d’un bâtiment qui détecte un autre bateau uniquement par radar doit déterminer s’il existe un risque de collision entre les deux bateaux. Si tel est le cas, il doit immédiatement établir un contact radiotéléphonique. S’il lui est impossible d’établir un contact par radiotéléphonie, il doit dans tous les cas émettre un signal sonore conformément à l’art. 4.02, al. 1, let. a, et prendre d’autres mesures appropriées pour éviter une collision.[^52]
 
-<sup>4</sup> Dès l’annonce de gros vent ou de tempête, (annexe B, let. H.1 et H.2), le conducteur doit prendre les mesures imposées par les circonstances (art. 1.03 et 1.04).[^51]
+<sup>4</sup> Dès l’annonce de gros vent ou de tempête, (annexe B, let. H.1 et H.2), le conducteur doit prendre les mesures imposées par les circonstances (art. 1.03 et 1.04).[^53]
 
 ###### Art. 6.14 Signaux sonores durant la marche par temps bouché
 
@@ -465,21 +518,21 @@ Le radar peut être utilisé comme moyen auxiliaire de navigation lorsque:
 
 <sup>4</sup> Les bâtiments utilisant le radar comme moyen auxiliaire de navigation peuvent renoncer à émettre les signaux sonores prescrits aux al. 1 et 2 lorsque le danger d’abordage avec d’autres bâtiments peut être considéré comme exclu par suite de l’interprétation des renseignements fournis par le radar.
 
-###### Art. 6.15 Utilisation de skis nautiques ou d’engins analogues
+###### Art. 6.15[^54] Utilisation de skis nautiques ou d’engins analogues
 
-<sup>1</sup> L’utilisation de skis nautiques ou d’engins analogues n’est autorisée que de jour et par bonne visibilité.
+<sup>1</sup> L’utilisation de skis nautiques ou d’engins analogues, comme les planches de *wakesurf*, pour naviguer sur la vague de poupe d’un bâtiment qui les remorque, n’est autorisée que de jour et par bonne visibilité.
 
-<sup>2</sup> L’utilisation de skis nautiques ou d’engins analogues est interdite dans les zones côtières. L’autorité compétente peut autoriser des dérogations pour certains secteurs (chenaux pour le départ) et fixer, en dérogation à l’article 6.11, 1<sup>er</sup> alinéa, la vitesse admissible dans ces cas.
+<sup>2</sup> L’utilisation de skis nautiques ou d’engins analogues est interdite dans les zones côtières. L’autorité compétente peut autoriser des dérogations pour certains secteurs (chenaux pour le départ) et fixer, en dérogation à l’art. 6.11, 1<sup>er</sup> al., la vitesse admissible dans ces cas.
 
-<sup>3</sup> Le conducteur du bâtiment remorqueur doit être accompagné par une personne chargée du service de la remorque et de la surveillance du skieur, qui soit apte à assumer ce rôle.
+<sup>3</sup> Le conducteur du bâtiment remorqueur doit être accompagné par une personne chargée du service de la remorque et de la surveillance de la personne pratiquant un sport nautique, qui soit apte à assumer ce rôle.
 
-<sup>4</sup> Le bâtiment remorqueur et le skieur nautique doivent se tenir à une distance d’au moins 50 m de tout autre bâtiment et des baigneurs. La corde de traction ne doit pas être élastique ni traînée à vide.
+<sup>4</sup> Le bâtiment remorqueur et la personne pratiquant un sport nautique doivent se tenir à une distance d’au moins 50 m de tout autre bâtiment et des baigneurs. La corde de traction ne doit pas être élastique ni traînée à vide.
 
-<sup>5</sup> Le remorquage simultané de plus de deux skieurs nautiques est interdit.
+<sup>5</sup> Le remorquage simultané de plus de deux personnes pratiquant un sport nautique est interdit.
 
-<sup>6</sup> Le remorquage d’engins volants (cerfs-volants, parachutes et engins analogues) est interdit.
+<sup>6</sup> Le remorquage d’engins volants, comme les cerfs-volants ou les parachutes, et engins similaires est interdit.
 
-<sup>7</sup> Il est interdit d’utiliser des scooters aquatiques, des jetskis et d’autres engins flottants similaires.[^52]
+<sup>7</sup> La conduite de scooters aquatiques et de véhicules nautiques à moteur ou de constructions flottantes similaires de tout type de propulsion ainsi que l’utilisation d’équipements sportifs avec force de propulsion hydraulique fournie par un autre bâtiment ou une autre construction flottante, sont interdites.
 
 ###### Art. 6.16 Bâtiments en détresse
 
@@ -495,30 +548,33 @@ Lorsqu’un bâtiment en détresse veut demander du secours, il doit:
 
 <sup>1</sup> En dehors des ports, des débarcadères et de toute autre installation pour la navigation, les bâtiments et établissements flottants ne peuvent stationner plus de vingt-quatre heures que lorsque l’autorité compétente le permet d’une manière générale ou dans chaque cas particulier. Cette disposition ne s’applique pas aux engins flottants en travail.
 
-<sup>2</sup> Sans préjudice des dispositions du al. 1, les bâtiments et établissements flottants doivent choisir leur lieu de stationnement de manière à ne pas entraver la navigation, notamment les bâtiments qui ont la priorité.[^53]
+<sup>2</sup> Sans préjudice des dispositions du al. 1, les bâtiments et établissements flottants doivent choisir leur lieu de stationnement de manière à ne pas entraver la navigation, notamment les bâtiments qui ont la priorité.[^55]
 
 <sup>3</sup> Les bâtiments et établissements flottants en stationnement doivent être ancrés ou amarrés de façon suffisamment solide, compte tenu des remous et de l’effet de succion causés par les autres bâtiments. Ils doivent pouvoir suivre les variations du niveau de l’eau.
 
 ## Chapitre VIII: Substances pouvant polluer les eaux et marchandises dangereuses
 
-###### Art. 8.01[^54] Interdiction générale de transport
+###### Art. 8.01[^56] Interdiction générale de transport
 
 L’acheminement de substances pouvant polluer les eaux et de marchandises dangereuses est interdit.
 
-###### Art. 8.02[^55] Exceptions pour l’acheminement de marchandises dangereuses<br>à traiter comme substances pouvant polluer les eaux
+###### Art. 8.02[^57] Exceptions pour l’acheminement de marchandises dangereuses à traiter comme substances pouvant polluer les eaux
 
-L’art. 8.01 ne s’applique pas à l’acheminement de substances pouvant polluer les eaux et de marchandises dangereuses au sens des sous-sections:
+L’art. 8.01 ne s’applique pas à l’acheminement de substances pouvant polluer les eaux et de marchandises dangereuses:
 
-- a. 1.1.3.1, let. a, de l’annexe à l’ADN[^56]; et
-- b. 1.1.3.3 de l’annexe à l’ADN, le terme «bâtiment» utilisé dans la présente ordonnance étant assimilé au terme «bateau» utilisé dans l’annexe à l’ADN.
+- a. au sens des sous-sections 1.1.3.1, let. a, et 1.1.3.7 de l’annexe à l’ADN[^58], les dispositions étant également applicables aux acheminements effectués par les passagers et les membres de l’équipage;
+- b. au sens de la sous-section 1.1.3.3 de l’annexe à l’ADN, le terme «bâtiment» utilisé dans la présente ordonnance étant assimilé au terme «bateau» utilisé dans l’ADN;
+- c. dont l’acheminement n’est pas soumis aux autres prescriptions de l’ADN conformément aux dispositions spéciales de la section 3.3.1 de l’annexe à l’ADN.
 
-###### Art. 8.03[^57] Exceptions pour l’acheminement de marchandises dangereuses<br>à ne pas traiter comme substances pouvant polluer les eaux
+###### Art. 8.03[^59] Exceptions pour l’acheminement de marchandises dangereuses à ne pas traiter comme substances pouvant polluer les eaux
 
-Àcondition qu’il ne s’agisse pas de substances pouvant polluer les aux et que leur acheminement se fasse par des véhicules automoteurs sur un ferry-boat admis à cet effet, l’art. 8.01 ne s’applique pas à l’acheminement des marchandises dangereuses au sens des sous-sections:
+À condition qu’il ne s’agisse pas de substances pouvant polluer les eaux et que leur acheminement se fasse par des véhicules automoteurs sur un ferry-boat admis à cet effet, l’art. 8.01 ne s’applique pas à l’acheminement de marchandises dangereuses:
 
-- a. 1.1.3.1, let. b, c et e, annexe A, ADR[^58];
-- b. 1.1.3.2, let. a, b, d, e et f, annexe A, ADR; et
-- c. 1.1.3.3, annexe A, ADR.
+- a. au sens de la sous-section 1.1.3.1, let. c et e, ADR[^60];
+- b. au sens de la sous-section 1.1.3.2, let. a, d à f, ADR;
+- c. au sens de la sous-section 1.1.3.3 ADR;
+- d. au sens de la sous-section 1.1.3.7 ADR;
+- e. dont l’acheminement n’est pas soumis aux autres prescriptions de l’ADR conformément aux dispositions spéciales de la section 3.3.1 de l’annexe de l’ADR.
 
 ## Chapitre IX: Navigation des bâtiments à passagers
 
@@ -557,14 +613,14 @@ Le nombre maximum des passagers doit être indiqué en un endroit bien visible.
 Les prescriptions du présent chapitre s’appliquent:
 
 - a. au vieux Rhin, du pont entre Rheineck et Gaussau à l’embouchure dans le lac de Constance (fin de la bonde);
-- b.[^59] au secteur compris entre le Frauenpfahl dans la baie de Constance et le débarcadère d’Ermatingen;
-- c.[^60] au secteur compris entre la ligne débarcadère Oehningen/débarcadère supérieur d’Eschenz en amont de la Stiegener Enge et le pont routier Schaffhouse-Feuerthalen.
+- b.[^61] au secteur compris entre le Frauenpfahl dans la baie de Constance et le débarcadère d’Ermatingen;
+- c.[^62] au secteur compris entre la ligne débarcadère Oehningen/débarcadère supérieur d’Eschenz en amont de la Stiegener Enge et le pont routier Schaffhouse-Feuerthalen.
 
 ###### Art. 10.02 Dispositions particulières
 
 <sup>1</sup> Sur les secteurs mentionnés à l’art. 10.01, la priorité prévue à l’art. 6.05, let. a, ne s’applique qu’aux bâtiments à passagers.
 
-<sup>2</sup> L’art. 6.05, let. b à d, ainsi que l’art. 6.11, al. 1 et 2, ne s’appliquent pas aux secteurs mentionnés à l’art. 10.01.
+<sup>2</sup> Les art. 6.05, let. b à f, et 6.11, al. 1 et 2, ne s’appliquent pas aux secteurs mentionnés à l’art. 10.01.[^63]
 
 <sup>3</sup> L’art. 6.07 ne s’applique pas aux secteurs mentionnés à l’art. 10.01. let. b et c.
 
@@ -576,9 +632,9 @@ La vitesse maximum, mesurée par rapport à la rive, est:
 
 - a. de 10 km/h sur le secteur mentionné à l’art. 10.01, let. a;
 - b. de 10 km/h sur le secteur mentionné à l’art. 10.01, let. b;
-- c.[^61] de 10 km/h à la montée et de 20 km/h à la descente dans le secteur mentionné à l’art. 10.01, let. c.
+- c.[^64] de 10 km/h à la montée et de 20 km/h à la descente dans le secteur mentionné à l’art. 10.01, let. c.
 
-<sup>2</sup> En dérogation au al. 1, let. b, la vitesse maximale admissible pour les bâtiments à passagers est de 10 km/h à la montée et de 20 km/h à la descente.[^62]
+<sup>2</sup> En dérogation au al. 1, let. b, la vitesse maximale admissible pour les bâtiments à passagers est de 10 km/h à la montée et de 20 km/h à la descente.[^65]
 
 ###### Art. 10.04 Rencontre et dépassement
 
@@ -604,9 +660,9 @@ Dans les cas visés aux art. 10.04, al. 3, et 10.05, al. 1, 2<sup>e</sup> phrase
 
 <sup>2</sup> Les bâtiments qui traversent le Rhin doivent se tenir à 200 m au moins de la proue d’un bâtiment à passagers prioritaire au sens de l’art. 1.15, qui descend le fleuve, et à 100 m au moins de la proue d’un bâtiment qui le remonte.
 
-###### Art. 10.08 Utilisation de skis nautiques ou d’engins analogues
+###### Art. 10.08[^66] Utilisation de skis nautiques, d’engins analogues ou d’autres constructions flottantes
 
-L’utilisation de skis nautiques, d’engins analogues et de glisseurs est interdite.
+Il est interdit d’utiliser des skis nautiques, des engins analogues ou des glisseurs de même que de se laisser dériver avec des constructions flottantes non dirigeables.
 
 ###### Art. 10.09 Navigation par temps bouché
 
@@ -654,7 +710,7 @@ La pêche à la traîne par plusieurs bâtiments faisant route de front ou l’u
 
 Les prescriptions concernant la circulation sont applicables aux hydravions dans la mesure où le droit concernant la navigation aérienne ne s’applique pas.
 
-###### Art. 11.04[^63] Interdiction de se baigner, de plonger et de sauter des ponts[^64]
+###### Art. 11.04[^67] Interdiction de se baigner, de plonger et de sauter des ponts[^68]
 
 <sup>1</sup> En dehors des bains publics, il est interdit de se baigner et de plonger à une distance de 100 m des entrées de ports et des débarcadères des bâtiments à passagers. Il en va de même pour les autres entrées de ports si la navigation en est gênée.
 
@@ -662,21 +718,23 @@ Les prescriptions concernant la circulation sont applicables aux hydravions dans
 
 <sup>3</sup> Il est interdit aux baigneurs de s’approcher des bâtiments ou de s’y accrocher.
 
-<sup>4</sup> Il est interdit de sauter d’un pont dans les voies navigables à l’approche d’un bâtiment.[^65]
+<sup>4</sup> Il est interdit de sauter d’un pont dans les voies navigables à l’approche d’un bâtiment.[^69]
 
-###### Art. 11.05[^66] Approbation des manifestations
+<sup>5</sup> En cas de baignade sans bâtiment d’accompagnement en dehors de la zone riveraine (art. 6.11, al. 1), il est obligatoire d’emporter avec soi une construction flottante bien visible.[^70]
+
+###### Art. 11.05[^71] Approbation des manifestations
 
 Les courses de vitesse, les fêtes nautiques et toutes autres manifestations pouvant causer des concentrations de bâtiments ou gêner la navigation doivent être approuvées par l’autorité compétente. L’approbation n’est pas accordée s’il y a lieu de craindre que la manifestation nuise considérablement à la navigation, à la sécurité des personnes, à la qualité des eaux, à la pêche ou à l’environnement et que ces inconvénients ne puissent être empêchés ou compensés par des charges ou des conditions adéquates.
 
-###### Art. 11.06 Approbation de transports particuliers
+###### Art. 11.06[^72] Approbation des transports particuliers
 
-Le déplacement de bâtiments qui ne sont pas construits de manière à répondre aux prescriptions de la présente ordonnance et d’établissements flottants (transports particuliers) doit être approuvé par l’autorité compétente. L’approbation ne peut être accordée que si la sécurité et la fluidité de la navigation ne sont pas compromises et qu’il n’y ait pas lieu de craindre des dangers ou des désavantages qui pourraient être causés par la navigation.
+Le déplacement de bâtiments qui ne sont pas construits de manière à répondre aux prescriptions de la présente ordonnance et d’établissements flottants (transports particuliers) doit être approuvé par l’autorité compétente. L’approbation n’est pas accordée s’il y a lieu de craindre que le transport spécial nuise considérablement à la navigation, à la sécurité des personnes, à la qualité des eaux, à la pêche ou à l’environnement et que ces inconvénients ne puissent être empêchés ou compensés par des charges ou des conditions adéquates.
 
 # Troisième partie: Dispositions d’admission
 
 ## Chapitre XII : Autorisation de conduire des bâtiments
 
-###### Art. 12.01[^67] Obligation d’avoir un permis
+###### Art. 12.01[^73] Obligation d’avoir un permis
 
 Un permis est nécessaire pour conduire un bâtiment dont le moteur a une puissance dépassant 4,4 kW, ou un bâtiment dont les voiles ont une surface de plus de 12 m<sup>2</sup>.
 
@@ -692,15 +750,15 @@ Catégorie C: Bâtiments à marchandises, ainsi qu’engins flottants munis de m
 
 Catégorie D: Bâtiments à voile.
 
-<sup>2</sup> Pour conduire des bâtiments à voile munis d’un moteur d’une puissance dépassant 4,4 kW, une autorisation de catégorie A est exigée en plus.[^68]
+<sup>2</sup> Pour conduire des bâtiments à voile munis d’un moteur d’une puissance dépassant 4,4 kW, une autorisation de catégorie A est exigée en plus.[^74]
 
 <sup>3</sup> Le permis de conduire de la catégorie B ou C est également valable pour les bâtiments de la catégorie A.
 
 <sup>4</sup> Le permis de conduire peut être délivré sous conditions et avec certaines charges. Il peut notamment être limité à certains types de bâtiments et secteurs de la voie navigable dans chaque catégorie.
 
-<sup>5</sup> Sans préjudice des dispositions de l’al. 1, l’aptitude à conduire doit être prouvée quand il s’agit de bâtiments de construction particulière (art. 14.01, al. 6, <br>1<sup>re</sup> phrase). [^69]
+<sup>5</sup> Sans préjudice des dispositions de l’al. 1, l’aptitude à conduire doit être prouvée quand il s’agit de bâtiments de construction particulière (art. 14.01, al. 6, <br>1<sup>re</sup> phrase). [^75]
 
-<sup>6</sup> Le permis de conduire de la catégorie A et D suffit pour la conduite des bâtiments pouvant transporter douze passagers au maximum. En dérogation à l’art. 12.03, al. 1, let. a, le titulaire du permis de conduire doit avoir au moins 21 ans.[^70]
+<sup>6</sup> Le permis de conduire de la catégorie A et D suffit pour la conduite des bâtiments pouvant transporter douze passagers au maximum. En dérogation à l’art. 12.03, al. 1, let. a, le titulaire du permis de conduire doit avoir au moins 21 ans.[^76]
 
 ###### Art. 12.03 Conditions générales dont dépend l’obtention du permis de conduire
 
@@ -708,7 +766,7 @@ Catégorie D: Bâtiments à voile.
 
 Le titulaire d’un permis de conduire doit:
 
-- a.[^71] Avoir atteint l’âge de:
+- a.[^77] Avoir atteint l’âge de:
 
 |  | 18 ans révolus pour les bâtiments de la catégorie A |
 |---|---|
@@ -719,7 +777,7 @@ Le titulaire d’un permis de conduire doit:
 - b. Être apte à conduire un bâtiment;
 - c. Avoir subi les examens prescrits (art. 12.05).
 
-<sup>2</sup> Les conditions d’aptitude requises selon l’al. 1, let. b, sont remplies lorsque le candidat a des aptitudes physiques et psychiques suffisantes et que son comportement antérieur permet de présumer qu’il observera les prescriptions et qu’il aura égard aux autres navigateurs. Si des doutes subsistent quant à son aptitude physique ou psychique, il est possible de demander un certificat médical. Les candidats au permis B doivent présente un certificat médical.[^72]
+<sup>2</sup> Les conditions d’aptitude requises selon l’al. 1, let. b, sont remplies lorsque le candidat a des aptitudes physiques et psychiques suffisantes et que son comportement antérieur permet de présumer qu’il observera les prescriptions et qu’il aura égard aux autres navigateurs. Si des doutes subsistent quant à son aptitude physique ou psychique, il est possible de demander un certificat médical. Les candidats au permis B doivent présente un certificat médical.[^78]
 
 ###### Art. 12.04 Temps de navigation exigé pour l’obtention des permis de conduire des catégories B et C
 
@@ -747,7 +805,7 @@ Le requérant d’un permis de conduire doit prouver son aptitude par un examen 
 - c. habileté à conduire un bâtiment;
 - d. connaissance de la voie navigable pour les requérants d’un permis des catégories B et C.
 
-<sup>2</sup> Les titulaires d’un certificat de capacité officiel établi par un État riverain du lac de Constance sont dispensés de l’examen pratique visé à l’al. 1, let. c, pour les permis de conduire visés à l’art. 12.02.[^73]
+<sup>2</sup> Les titulaires d’un certificat de capacité officiel établi par un État riverain du lac de Constance sont dispensés de l’examen pratique visé à l’al. 1, let. c, pour les permis de conduire visés à l’art. 12.02.[^79]
 
 ###### Art. 12.06 Contenu du permis de conduire
 
@@ -755,25 +813,27 @@ Le requérant d’un permis de conduire doit prouver son aptitude par un examen 
 
 Le permis de conduire doit contenir au moins les indications suivantes:
 
-- a. nom et prénom, photo, domicile, date de naissance et signature du titulaire;
+- a.[^80] nom et prénom, photo, domicile et date de naissance du titulaire;
 - b. étendue de la validité;
 - c. catégorie;
 - d. conditions et charges;
-- e.[^74] autorité qui a délivré le permis, lieu et date de l’établissement.
+- e.[^81] autorité qui a délivré le permis, lieu et date de l’établissement.
 
 <sup>2</sup> Si un permis de conduire a été perdu, l’autorité d’établissement délivre sur demande un double désigné comme tel.
 
-###### Art. 12.07[^75] Changement de résidence habituelle
+###### Art. 12.07[^82] Changement de résidence habituelle
 
 Lorsque le titulaire d’un permis de conduire change de résidence habituelle pour aller d’un État riverain du lac de Constance dans un autre État riverain ou d’un État non riverain dans un État riverain autre que celui qui a délivré le permis de conduire, il doit faire actualiser son permis de conduire auprès de l’autorité compétente, selon le droit national.
 
-###### Art. 12.08[^76] Retrait et limitation du permis de conduire
+###### Art. 12.08[^83] Retrait et limitation du permis de conduire
 
 Le permis de conduire peut être retiré ou limité si les conditions d’octroi, prévues à l’art. 12.03, al. 1, let. b, ne sont plus remplies. Cette disposition est aussi valable lorsque le titulaire a navigué sous l’effet sensible de boissons alcooliques ou d’autres substances enivrantes ou qu’il a manqué notablement à ses devoirs de conducteur.
 
-###### Art. 12.09[^77] Reconnaissance d’autres permis de conduire
+###### Art. 12.09[^84] Reconnaissance d’autres permis de conduire
 
-Si le conducteur d’un bateau de plaisance est titulaire d’un certificat de capacité officiel établi dans un État riverain du lac de Constance mais non valable pour ce lac, ou du certificat international visé dans la Résolution ECE N<sup>o</sup> 40 TRANS/SC.3/147[^78], le certificat de capacité et le certificat international sont néanmoins reconnus comme permis de conduire au sens de l’art. 12.02 pour 30 jours au total pendant une période d’une année civile. Les jours pour lesquels la reconnaissance est valable doivent être certifiés par une attestation de l’autorité compétente.
+<sup>1</sup> Si le conducteur d’un bâtiment de plaisance est titulaire d’un certificat de qualification officiel établi dans un État riverain du lac de Constance mais qui est non valable pour ce lac, ou du certificat international visé dans la résolution ECE n<sup>o</sup> 40 TRANS/SC.3/147[^85], le certificat de qualification et le certificat international sont néanmoins reconnus comme permis de conduire au sens de l’art. 12.02 pour 30 jours au total pendant une période d’une année civile. Les jours pour lesquels la reconnaissance est valable doivent être certifiés par une attestation de l’autorité compétente.
+
+<sup>2</sup> Les certificats de qualification de l’Union selon la directive (UE) 2017/2397[^86] sont reconnus. L’art. 12.10, al. 3, est applicable au secteur du Rhin visé à l’art. 12.10.
 
 ###### Art. 12.10 Permis de conduire pour le Rhin
 
@@ -781,13 +841,15 @@ Si le conducteur d’un bateau de plaisance est titulaire d’un certificat de c
 
 <sup>2</sup> De plus, les requérants du permis de conduire des catégories B ou C doivent prouver qu’ils ont navigué sur ce secteur à la barre d’un bâtiment au moins vingt fois en amont et en aval pendant les trois années qui précédent la demande.
 
+<sup>3</sup> Les titulaires d’un certificat de qualification de l’Union selon la directive (UE) 2017/2397[^87] qui souhaitent naviguer sur ce secteur du Rhin doivent justifier de la pratique de navigation requise à l’al. 2 et passer un examen complémentaire dans lequel ils démontrent les connaissances détaillées du chenal de ce secteur. Une attestation est délivrée confirmant que le titulaire du certificat de qualification de l’Union est habilité à naviguer sur le secteur du Rhin visé à l’al. 1.[^88]
+
 ## Chapitre XIII: Construction et équipement des bâtiments
 
 ###### Art. 13.01 Principe
 
 <sup>1</sup> Les bâtiments doivent être construits, gréés et entretenus de manière à satisfaire aux dispositions de la présente ordonnance et à assurer la sécurité de la navigation.
 
-<sup>2</sup> S’il existe des doutes quant à la construction et à l’équipement, on pourra exiger des preuves ad hoc lors des contrôles.[^79]
+<sup>2</sup> S’il existe des doutes quant à la construction et à l’équipement, on pourra exiger des preuves ad hoc lors des contrôles.[^89]
 
 ###### Art. 13.02 Flottabilité
 
@@ -801,21 +863,21 @@ La stabilité et le franc-bord des bâtiments doivent être suffisants par toute
 
 Tout bâtiment doit être pourvu d’une installation de gouverne d’un fonctionnement sûr, garantissant une bonne manoeuvrabilité.
 
-###### Art. 13.05[^80] Bruit maximum admissible en service
+###### Art. 13.05[^90] Bruit maximum admissible en service
 
-Le niveau de pression acoustique des bâtiments, mesuré selon la norme EN ISO 2292:2000 relative au mesurage du bruit aérien émis par les bateaux de navigation intérieure et portuaire[^81] ne doit pas dépasser 72 dB (A). Les autres procédés de mesure de la pression acoustique sont reconnus s’ils garantissent au moins autant de précision, le même niveau de protection et qu’ils permettent d’atteindre les mêmes objectifs. Sur demande de l’autorité compétente, il y a lieu de présenter la preuve que ces procédés sont équivalents.
+Le niveau de pression acoustique des bâtiments, mesuré selon la norme EN ISO 2292:2000 relative au mesurage du bruit aérien émis par les bateaux de navigation intérieure et portuaire[^91] ne doit pas dépasser 72 dB (A). Les autres procédés de mesure de la pression acoustique sont reconnus s’ils garantissent au moins autant de précision, le même niveau de protection et qu’ils permettent d’atteindre les mêmes objectifs. Sur demande de l’autorité compétente, il y a lieu de présenter la preuve que ces procédés sont équivalents.
 
 ###### Art. 13.06 Avertisseurs sonores
 
 <sup>1</sup> Les bâtiments, à l’exception des bateaux à rames, doivent être équipés d’un avertisseur sonore approprié, placé de manière à permettre la libre propagation du son.
 
-<sup>2</sup> Les avertisseurs sonores des bâtiments à passagers, des bâtiments à marchandises, ainsi que des engins flottants doivent avoir un niveau de pression acoustique compris entre 130 et 140 dB (A), mesuré à 1 m en avant du centre de l’ouverture du pavillon.[^82]
+<sup>2</sup> Les avertisseurs sonores des bâtiments à passagers, des bâtiments à marchandises, ainsi que des engins flottants doivent avoir un niveau de pression acoustique compris entre 130 et 140 dB (A), mesuré à 1 m en avant du centre de l’ouverture du pavillon.[^92]
 
 ###### Art. 13.07 Installations d’épuisement
 
 <sup>1</sup> Les bâtiments doivent être équipés d’installations ou d’engins d’épuisement suffisants.
 
-<sup>2</sup> Les installations d’épuisement automatiques aménagées en fond de cale sont interdites.[^83]
+<sup>2</sup> Les installations d’épuisement automatiques aménagées en fond de cale sont interdites.[^93]
 
 ###### Art. 13.08 Poste du timonier
 
@@ -825,11 +887,11 @@ Le poste du timonier doit être disposé de manière que le conducteur puisse su
 
 Les appareils radar doivent être d’un type admis par l’autorité compétente et adaptés à la navigation sur le lac de Constance.
 
-###### Art. 13.10[^84] Protection des eaux
+###### Art. 13.10[^94] Protection des eaux
 
 <sup>1</sup> Les bâtiments doivent être construits de manière à ne pas altérer les eaux.
 
-<sup>2</sup> Les bâtiments de passagers, d’autres bâtiments ainsi que les établissements flottants pourvus de cuisines et d’installations sanitaires doivent être munis de récipients pour recueillir les matières fécales, les eaux usées et les déchets.[^85]
+<sup>2</sup> Les bâtiments de passagers, d’autres bâtiments ainsi que les établissements flottants pourvus de cuisines et d’installations sanitaires doivent être munis de récipients pour recueillir les matières fécales, les eaux usées et les déchets.[^95]
 
 <sup>3</sup> Pour la récupération d’huile et de carburant, une caisse appropriée doit être installée sous les moteurs fixes. Elle n’est pas exigée lorsque des cloisons ou varangues sont installées à l’avant et à l’arrière du moteur pour empêcher l’écoulement d’huile ou de carburant dans d’autres parties du bâtiment.
 
@@ -839,46 +901,72 @@ Les appareils radar doivent être d’un type admis par l’autorité compétent
 
 <sup>6</sup> La peinture des parties extérieures des bâtiments et établissements flottants doit être de nature à ne pas altérer la qualité de l’eau.
 
-###### Art. 13.11[^86] Moteurs utilisant un mélange de carburant et de lubrifiant
+###### Art. 13.11[^96] Moteurs utilisant un mélange de carburant et de lubrifiant
 
-Les moteurs utilisant un mélange de carburant et de lubrifiant ne doivent être mis en service que lorsque le carburant ne contient pas plus de 2 pour cent d’huile (mélange 1:50) …[^87]
+Les moteurs utilisant un mélange de carburant et de lubrifiant ne doivent être mis en service que lorsque le carburant ne contient pas plus de 2 pour cent d’huile (mélange 1:50) …[^97]
 
-###### Art. 13.11a[^88] Émissions de gaz d’échappement
+###### Art. 13.11a[^98] Émissions de gaz d’échappement
 
-<sup>1</sup> L’annexe C de la présente ordonnance contient les prescriptions sur les gaz d’échappement des moteurs de bateaux.
+<sup>1</sup> L’annexe C contient les prescriptions sur les gaz d’échappement des moteurs à combustion qui n’entrent pas dans le champ d’application de l’al. 7.
 
-<sup>2</sup> Les véhicules équipés d’un moteur à allumage commandé ou d’un moteur à allumage par compression, servant à la propulsion, doivent répondre aux prescriptions de l’annexe C relatives à la construction.
+<sup>2</sup> Les bâtiments équipés de moteurs à combustion qui n’entrent pas dans le champ d’application de l’al. 7 doivent répondre aux prescriptions de l’annexe C relatives à la construction.
 
-<sup>3</sup> La quantité de monoxyde de carbone (CO), d’hydrocarbures (HC) et d’oxydes d’azote (NO<sub>x</sub>) ne doit pas dépasser les valeurs-limites d’émission fixées dans l’annexe C, lesquelles sont applicables aux moteurs à allumage commandé et aux moteurs à allumage par compression. De plus, l’opacité des gaz d’échappement des moteurs à allumage par compression ne doit pas dépasser les valeurs-limites figurant dans cette annexe.
+<sup>3</sup> La quantité de monoxyde de carbone (CO), d’hydrocarbures (HC) et d’oxydes d’azote (NO<sub>x</sub>) ne doit pas dépasser les valeurs-limites d’émission fixées dans l’annexe C, lesquelles sont applicables aux moteurs à combustion. De plus, l’opacité des gaz d’échappement des moteurs à allumage par compression ne doit pas dépasser les valeurs-limites figurant dans cette annexe.
 
-<sup>4</sup> Les véhicules équipés de plusieurs moteurs à allumage commandé ou à allumage par compression, servant à la propulsion, ne doivent pas dépasser les valeurs-limites, rapportées à la puissance globale de tous les moteurs.
+<sup>4</sup> Les véhicules équipés de plusieurs moteurs à combustion, servant à la propulsion, ne doivent pas dépasser les valeurs-limites, rapportées à la puissance globale de tous les moteurs.
 
-<sup>5</sup> Lors de l’admission selon l’article 14.01, il faut démontrer que les prescriptions de l’annexe C relatives à la construction et les valeurs-limites sont respectées. Cette preuve sera fournie par la présentation d’un certificat d’expertise de type concernant les gaz d’échappement, délivré selon l’annexe C par l’autorité compétente et indiquant le moteur considéré et elle prendra la forme d’une attestation du titulaire dudit certificat.[^89] Ce certificat est octroyé sur la base d’un contrôle des gaz d’échappement selon ladite annexe. Les prescriptions relatives à la construction, à l’exploitation, aux gaz d’échappement et aux contrôles ultérieurs, ainsi que les appareils de contrôle, découlant d’autres dispositions, limitant de manière au moins aussi sévère ou mesurant avec au moins autant de précision les émissions de gaz et de vapeurs, assurant un même niveau de protection et permettant d’atteindre les mêmes objectifs, peuvent également être reconnus par le Service d’homologation.
+<sup>5</sup> Lors de l’admission selon l’art. 14.01, il doit être démontré que les prescriptions de l’annexe C relatives à la construction et les valeurs-limites sont respectées. Cette preuve sera fournie par la présentation d’un certificat d’expertise de type concernant les gaz d’échappement, délivré selon l’annexe C par l’autorité compétente et indiquant le moteur considéré et elle prendra la forme d’une attestation du titulaire dudit certificat. Ce certificat est octroyé sur la base d’un contrôle des gaz d’échappement selon ladite annexe. Les prescriptions relatives à la construction, à l’exploitation, aux gaz d’échappement et aux contrôles ultérieurs, ainsi que les appareils de contrôle, découlant d’autres dispositions, limitant de manière au moins aussi sévère ou mesurant avec au moins autant de précision les émissions de gaz et de vapeurs, assurant un même niveau de protection et permettant d’atteindre les mêmes objectifs, peuvent également être reconnus par le Service d’homologation.
 
-<sup>6</sup> Les expertises de type conformes à la Directive 1999/96/CE du Parlement européen et du Conseil du 13 décembre 1999, concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives aux mesures contre l’émission de substances polluantes à l’état gazeux et de particules polluantes provenant de moteurs à allumage commandé au gaz naturel ou au gaz liquéfié et concernant la modification de la directive 88/77/CE du Conseil sont reconnues. Les expertises de type pour les moteurs diesel conformément à la directive 2003/44/CE du Parlement européen et du Conseil du 16 juin 2003 modifiant la directive 94/25/CE concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives aux bateaux de plaisance sont reconnues, compte tenu des émissions de masses absolues (annexe C, n° 3.2.2 et 3.3.2). Les autres expertises de type équivalentes sont reconnues. Si un moteur a déjà passé une expertise de ce genre, les dispositions des règlements servant de base à ces expertises de type s’appliquent pour la demande, le marquage du moteur, le certificat d’expertise de type de gaz d’échappement et la procédure d’examen de la production.[^90]
+<sup>6</sup>
 
-<sup>7</sup> Lors du contrôle subséquent ou périodique, du contrôle spécial ou du contrôle d’office visés par l’annexe C, les moteurs à allumage commandé et les moteurs à allumage par compression doivent être soumis à un examen externe; pour les moteurs à allumage commandé, il faudra en outre mesurer, à l’aide d’appareils certifiés et étalonnés, les concentrations de monoxyde de carbone, d’hydrocarbures et de dioxyde de carbone contenues dans les gaz d’échappement, ainsi que le régime du moteur. La mesure doit être effectuée sur le véhicule arrêté, moteur chaud tournant au ralenti. Les valeurs de référence inscrites sur le certificat d’expertise de type ne doivent pas être dépassées lors du contrôle périodique, spécial ou d’office prévu par l’annexe C. La vérification de tous les systèmes présentant de l’importance pour les gaz d’échappement peut être exigée pour les moteurs à allumage commandé et les moteurs à allumage par compression. Lorsque des éléments de construction pertinents pour ces gaz sont plombés et qu’on dispose d’une attestation certifiant que les travaux d’entretien nécessaires ont été effectués, il est possible de renoncer à contrôler ces éléments de construction. Le résultat du contrôle doit être confirmé par écrit à l’autorité.[^91]
+Pour les bâtiments équipés de moteurs à combustion, servant à la propulsion et qui n’entrent pas dans le champ d’application de l’al. 7, les expertises de type suivantes sont reconnues:
 
-###### Art. 13.11b[^92] Échange des moteurs
+- a. les expertises de type selon le règlement (CE) n<sup>o</sup> 595/2009[^99];
+- b. les expertises de type pour les moteurs à allumage par compression selon la directive sur les bateaux de plaisance[^100], compte tenu des émissions de masses absolues (annexe C, n<sup>o</sup> 3.2.2 et 3.3.2);
+- c. les expertises de type des moteurs des catégories NRE, IWP et IWA visés à l’art. 4, par. 1, ch. 1, 5 et 6, du règlement (UE) 2016/1628[^101], d’une puissance nominale inférieure à 560 kW;
+- d. les expertises de type des moteurs de la catégorie NRE visés à l’art. 4, par. 1, ch. 1, let. b, du règlement (UE) 2016/1628 et d’une puissance nominale supérieure à 560 kW, desquelles il ressort que les valeurs-limites spécifiques pour les substances polluantes CO, HC et NO<sub>x</sub> ainsi que la masse et le nombre de particules pour les moteurs de la sous-classe NRE-v/c-6 selon l’annexe II, tableau II-1 du règlement (UE) 2016/1628 ne sont pas dépassées.
 
-<sup>1</sup> Les véhicules selon l’art. 13.11*a*, al. 2, ne peuvent désormais être équipés que de moteurs (moteurs de remplacement) qui atteignent au moins les valeurs limites du degré 1 des prescriptions sur les gaz d’échappement.
+Si un moteur a déjà passé une expertise de ce genre, les dispositions des règlements servant de base à ces expertises de type s’appliquent à la demande, au marquage du moteur, au certificat d’expertise de type de gaz d’échappement et à la procédure d’examen de la production.
 
-<sup>2</sup> Les véhicules selon l’art. 13.11*a*, al. 2, ne peuvent désormais être équipés que de moteurs (moteurs de remplacement) qui atteignent au moins les valeurs limites du degré 2 des prescriptions sur les gaz d’échappement.
+<sup>7</sup>
 
-###### Art. 13.11c[^93] Entretien de moteurs sans expertise de type de gaz d’échappement
+Seuls les moteurs à combustion pour lesquels un des certificats d’expertise de type de gaz d’échappement ou une des expertises de type ci-après ont été obtenus peuvent être mis en service sur les bâtiments de la navigation professionnelle:
 
-Les bâtiments à moteur à allumage commandé ou diesel qui ont été mis en circulation sur le lac de Constance pour la première fois avant le 1<sup>er</sup> janvier 1993 doivent faire l’objet d’un entretien dans le cadre de l’examen périodique conformément à l’art. 14.04, al. 1. L’exécution des travaux de maintenance est confirmée par écrit à l’autorité compétente.
+- a. un certificat d’expertise de type de gaz d’échappement selon l’annexe C pour les moteurs à allumage commandé ou par compression dont la puissance nominale est inférieure à 19 kW;
+- b. un certificat d’expertise de type de gaz d’échappement selon l’annexe C pour les moteurs hors-bord à allumage commandé ou par compression dont la puissance nominale est égale ou supérieure à 19 kW;
+- c. une expertise de type pour les moteurs de la catégorie IWP visés à l’art. 4, par. 1, ch. 5, du règlement (UE) 2016/1628 et qui servent directement ou indirectement à la propulsion du bâtiment et dont la puissance nominale est égale ou supérieure à 19 kW;
+- d. une expertise de type pour les moteurs de la catégorie IWA visés à l’art. 4, par. 1, ch. 6, du règlement (UE) 2016/1628 et destinés à entraîner des génératrices, pour autant que leur énergie électrique ne serve pas directement ou indirectement à la propulsion et que leur puissance nominale soit égale ou supérieure à 19 kW;
+- e. une expertise de type pour les moteurs de la catégorie NRE visés à l’art. 4, par. 1, ch. 1, let. b, du règlement (UE) 2016/1628 et qui servent directement ou indirectement à la propulsion du bâtiment ou à l’entraînement de génératrices et dont la puissance nominale est inférieure à 560 kW; si la puissance nominale du moteur de la catégorie NRE est supérieure à 560 kW, il est obligatoire, en plus de l’expertise de type, de fournir au moyen d’un rapport d’examen établi par un organisme de contrôle technique la preuve que les valeurs-limites spécifiques pour les substances polluantes CO, HC et NO<sub>x</sub> ainsi que la masse et le nombre de particules pour les moteurs de la sous-catégorie NRE-v/c-6 selon l’annexe II, tableau II-1 du règlement (UE) 2016/1628 ne sont pas dépassées;
+- f. une expertise de type pour les moteurs de la catégorie NRG visés à l’art. 4, par. 1, ch. 2, du règlement (UE) 2016/1628 et qui servent à l’entraînement de génératrices;
+- g. une expertise de type selon le règlement (CE) 595/2009 ou selon le règlement n<sup>o</sup> 49 de la CEE-ONU[^102], série 06 d’amendements.
 
-###### Art. 13.11d[^94] Limitation de l’émission de particules de moteurs à allumage<br>par compression
+Si des moteurs pour lesquels il existe une expertise de type telle que visée aux let. e, f ou g font l’objet de transformations, un organisme de contrôle technique ou l’autorité qui a établi l’expertise de type doit confirmer que les modifications prévues n’ont pas d’effet sur les émissions de gaz d’échappement du moteur et que la validité de l’expertise de type n’expire pas. Cette confirmation doit être présentée à l’autorité compétente pour l’admission.
 
-<sup>1</sup> L’émission de particules des moteurs à allumage par compression dont la puissance non cumulée dépasse 37 kW doit être limitée par des moyens adéquats. Cette disposition ne s’applique pas aux moteurs à allumage par compression posés dans les bâtiments de plaisance ou dans les bâtiments à passagers admis au transport de 12 passagers au plus.
+Sont exceptés de cette disposition les moteurs dont il est prouvé, au 1<sup>er</sup> mai 2022, qu’ils étaient déjà en service sur des bâtiments de la navigation professionnelle ou qu’ils étaient entreposés par l’entreprise de navigation et déclarés auprès de l’autorité compétente.
+
+###### Art. 13.11b[^103] Échange des moteurs
+
+Les moteurs à combustion qui n’entrent pas dans le champ d’application de l’art. 13.11*a*, al. 7, peuvent être remplacés uniquement par des moteurs qui atteignent au moins les valeurs-limites du degré 2 des prescriptions sur les gaz d’échappement.
+
+###### Art. 13.11c[^104] Entretien de moteurs
+
+Tous les moteurs à combustion qui servent à la propulsion ou à la production d’électricité (génératrices) doivent faire l’objet d’un entretien et d’un contrôle dans le cadre de l’inspection périodique prévue à l’art. 14.04, al. 1. Cet entretien et ce contrôle doivent être effectués dans les six mois qui précèdent l’inspection périodique et doivent être confirmés par écrit à l’autorité.
+
+###### Art. 13.11d[^105] Limitation de l’émission de particules de moteurs à allumage<br>par compression
+
+<sup>1</sup>
+
+L’émission de particules des moteurs à allumage par compression dont la puissance non cumulée dépasse 37 kW doit être limitée par des moyens adéquats. Cette disposition ne s’applique pas aux moteurs à allumage par compression:
+
+- a. qui sont utilisés dans les bâtiments de plaisance ou dans les bateaux à passagers admis au transport de 12 passagers au plus, ou
+- b. qui respectent les valeurs-limites d’émissions de particules sans moyens restrictifs.[^106]
 
 <sup>2</sup>
 
 Sont considérés comme moyens adéquats pour limiter l’émission de particules:
 
-- a. un système pour lequel il a été prouvé selon le programme de l’UN/ECE concernant la mesure de particules (PMP)[^95] dans les cycles déterminants pour les bateaux conformément à la norme EN ISO 8178-4:1996 (Moteurs alternatifs à combustion interne – Mesurage des émissions de gaz d’échappement – Partie 4: Cycles d’essai en régime permanent pour différentes applications des moteurs)[^96] que la valeur-limite du nombre de particules solides d’un diamètre de 23 m, et plus, à savoir 1×10<sup>12</sup> kWh<sup>-1</sup>, est respecté;
-- b. un système de filtres à particules satisfaisant à la liste des filtres à particules de la société autrichienne d’assurance accidents (AUVA), de la coopérative allemande de professionnels de la construction (BGBau), de l’Office fédéral suisse de l’environnement et de la SUVA[^97], ou
+- a. un système pour lequel il a été prouvé selon le programme de l’UN/ECE concernant la mesure de particules (PMP)[^107] dans les cycles déterminants pour les bateaux conformément à la norme EN ISO 8178-4:1996 (Moteurs alternatifs à combustion interne – Mesurage des émissions de gaz d’échappement – Partie 4: Cycles d’essai en régime permanent pour différentes applications des moteurs)[^108] que la valeur-limite du nombre de particules solides d’un diamètre de 23 m, et plus, à savoir 1×10<sup>12</sup> kWh<sup>-1</sup>, est respecté;
+- b. un système de filtres à particules satisfaisant à la liste des filtres à particules de la société autrichienne d’assurance accidents (AUVA), de la coopérative allemande de professionnels de la construction (BGBau), de l’Office fédéral suisse de l’environnement et de la SUVA[^109], ou
 - c. des filtres équivalents en ce qui concerne les émissions de particules.
 
 <sup>3</sup>
@@ -892,7 +980,7 @@ Les al. 1 et 2 sont applicables aux bâtiments:
 
 Les tuyaux d’échappement des moteurs doivent être étanches aux gaz et installés de manière à exclure tout danger d’incendie et toute atteinte à la santé; si besoin est, ils doivent être isolés ou refroidis.
 
-###### Art. 13.13[^98] Récipients à carburant
+###### Art. 13.13[^110] Récipients à carburant
 
 <sup>1</sup> Les récipients à carburant doivent être fabriqués en matériaux appropriés et installés solidement; s’il le faut, des chicanes doivent être prévues.
 
@@ -910,19 +998,21 @@ Les installations électriques ou à gaz liquéfié doivent satisfaire aux règl
 
 <sup>2</sup> Les accumulateurs seront disposés de manière à ne pas se déplacer en cas de mouvements du bâtiment. Ils doivent être protégés contre les dommages mécaniques.
 
+<sup>3</sup> Les bâtiments équipés d’accumulateurs lithium-ion intégrés pour la propulsion ou l’alimentation électrique doivent porter le symbole d’avertissement W012 «Danger électrique» conformément à la norme «EN ISO 7010, 2019, Symboles graphiques – Couleurs de sécurité et signaux de sécurité – Signaux de sécurité enregistrés»[^111]. Le symbole doit être placé de manière bien visible des deux côtés du bâtiment, à côté du numéro d’immatriculation à la poupe.[^112]
+
 ###### Art. 13.16 Installations de chauffage, cuisinières et frigorifiques
 
 Les installations de chauffage, cuisinières et frigorifiques, y compris leurs accessoires, doivent être en état de fonctionnement sûr.
 
-###### Art. 13.17[^99] Moteurs à bord des bâtiments à passagers
+###### Art. 13.17[^113] Moteurs à bord des bâtiments à passagers
 
 Les moteurs qui utilisent du carburant ayant un point d’éclair jusqu’à 55° C ne doivent pas être installés à bord des bâtiments à passagers.
 
-###### Art. 13.18[^100] Puissance admissible des bâtiments de plaisance
+###### Art. 13.18[^114] Puissance admissible des bâtiments de plaisance
 
 La puissance totale des moteurs des bâtiments de plaisance doit correspondre à la construction de ceux-ci.
 
-###### Art. 13.19[^101] Équipement minimum des bâtiments
+###### Art. 13.19[^115] Équipement minimum des bâtiments
 
 <sup>1</sup> Les bâtiments doivent être pourvus des appareils optiques et acoustiques nécessaires à l’émission des signaux prescrits dans la deuxième partie de la présente ordonnance.
 
@@ -932,9 +1022,9 @@ Doivent être munis d’extincteurs ou d’installations de protection contre l�
 
 - a. les bâtiments dotés d’installations de chauffage ou de cuisson;
 - b. les bâtiments ayant des moteurs intérieurs dont la puissance dépasse 4,4 kW, et
-- c. les bâtiments ayant des moteurs hors-bord dont la puissance dépasse 7,4 kW.[^102]
+- c. les bâtiments ayant des moteurs hors-bord dont la puissance dépasse 7,4 kW.[^116]
 
-<sup>3</sup> Àl’exception des bateaux à rames et des bateaux à voile sans ballast fixe et dont la puissance du moteur n’excède pas 4,4 kW, tout bâtiment doit être équipé d’un dispositif d’ancrage d’une tenue suffisante.[^103]
+<sup>3</sup> À l’exception des bateaux à rames et des bateaux à voile sans ballast fixe et dont la puissance du moteur n’excède pas 4,4 kW, tout bâtiment doit être équipé d’un dispositif d’ancrage d’une tenue suffisante.[^117]
 
 <sup>4</sup>
 
@@ -952,9 +1042,9 @@ Les bâtiments à passagers et les bâtiments à marchandises motorisés doivent
 
 ###### Art. 13.20 Engins de sauvetage
 
-<sup>1</sup> L’autorité compétente fixe le genre et le nombre des engins de sauvetage dont doivent disposer les bâtiments à passagers.[^104]
+<sup>1</sup> L’autorité compétente fixe le genre et le nombre des engins de sauvetage dont doivent disposer les bâtiments à passagers.[^118]
 
-<sup>2</sup> Àbord des bâtiments à passagers et à marchandises et des engins flottants, une bouée de sauvetage au moins doit être disponible en un endroit approprié et aisément accessible. Àbord des bâtiments pouvant recevoir plus de 100 passagers, il doit y avoir au moins une bouée de sauvetage de plus pour chaque groupe de 100 personnes.
+<sup>2</sup> À bord des bâtiments à passagers et à marchandises et des engins flottants, une bouée de sauvetage au moins doit être disponible en un endroit approprié et aisément accessible. À bord des bâtiments pouvant recevoir plus de 100 passagers, il doit y avoir au moins une bouée de sauvetage de plus pour chaque groupe de 100 personnes.
 
 <sup>3</sup>
 
@@ -962,23 +1052,24 @@ Les bâtiments suivants doivent être équipés d’une veste de sauvetage munie
 
 - a. bâtiments de plaisance motorisés;
 - b. bâtiments de pêche professionnelle;
-- c. bâtiments à rames lorsqu’ils sortent de la zone riveraine (art. 6.11, al. 1), à l’exception des canots de courses;
-- d. bâtiments à voile.[^105]
+- c.[^119] bâtiments à rames lorsqu’ils sortent de la zone riveraine (art. 6.11, al. 1), à l’exception des canots de course accompagnés par un bâtiment motorisé;
+- d. bâtiments à voile.[^120]
 
-<sup>4</sup> Les bâtiments visés à l’al. 3 doivent être équipés d’une veste de sauvetage munie d’un col à poussée hydrostatique appropriée pour chaque personne à bord pesant moins de 40 kg.[^106]
+Les gilets de sauvetage qui répondent aux normes «EN ISO 12402-4, 2020, Équipements individuels de flottabilité - partie 4: gilets de sauvetage, niveau de performance 100», «EN ISO 12402-3, 2020, Équipements individuels de flottabilité - partie 3: gilets de sauvetage, niveau de performance 150» ou «EN ISO 12402-2, 2020, Équipements individuels de flottabilité - partie 2: gilets de sauvetage, niveau de performance 275»[^121] sont acceptés dès lors qu’ils ont une poussée hydrostatique minimale correspondant au poids du porteur.[^122]
+
+<sup>4</sup> Les bâtiments visés à l’al. 3 doivent être équipés d’une veste de sauvetage munie d’un col à poussée hydrostatique appropriée pour chaque personne à bord pesant moins de 40 kg.[^123]
 
 <sup>5</sup>
 
-Lorsque les bâtiments visés à l’al. 3 ne disposent pas de place suffisante pour entreposer les vestes de sauvetage visées aux al. 3 et 4 dans un espace étanche ou à l’abri des intempéries, les personnes à bord de ce bâtiment doivent porter sur ou avec soi une aide à la flottabilité conforme à la norme EN ISO 12402-5:2006 (Partie 5: Aides à la flottabilité (niveau 50) – Exigences de sécurité)[^107]. Cela vaut notamment pour:
+Lorsque les bâtiments visés à l’al. 3 ne disposent pas de place suffisante pour entreposer les engins de sauvetage visés aux al. 3 et 4 dans un espace étanche ou à l’abri des intempéries, les personnes à bord de ce bâtiment doivent porter sur ou avec soi une aide à la flottabilité conforme à la norme EN ISO 12402-5, 2020, Équipements individuels de flottabilité – Partie 5: Aides à la flottabilité (niveau 50) – Exigences de sécurité[^124]. Cela vaut notamment pour:
 
-- a. les kitesurfs;
-- b. les planches à voile;
-- c. les dériveurs et les bâtiments multicoques;
-- d. les canoës et les kayaks.[^108]
+- a. les kitesurfs, les planches à voile, les planches destinées au «stand-up paddle» et appareils similaires;
+- b. les dériveurs et les bâtiments multicoques;
+- c. les canoës et les kayaks.[^125]
 
-<sup>6</sup> Les bâtiments de plaisance d’une puissance de moteur de plus de 30 kW et les bâtiments à voile à ballast fixe doivent être pourvus, en sus des engins de sauvetage énumérés aux al. 3 et 4, d’un engin de sauvetage d’une poussée hydrostatique d’au moins 100 N et d’une drisse de rappel flottante d’une longueur d’au moins 10 m.[^109]
+<sup>6</sup> Les bâtiments de plaisance d’une puissance de moteur de plus de 30 kW et les bâtiments à voile à ballast fixe doivent être pourvus, en sus des engins de sauvetage énumérés aux al. 3 et 4, d’un engin de sauvetage d’une poussée hydrostatique d’au moins 100 N et d’une drisse de rappel flottante d’une longueur d’au moins 10 m.[^126]
 
-###### Art. 13.21[^110] Installations radio
+###### Art. 13.21[^127] Installations radio
 
 <sup>1</sup>
 
@@ -994,27 +1085,28 @@ Les bâtiments suivants doivent être équipés d’un dispositif de radiotélé
 
 ## Chapitre XIV: Admission et inspection des bâtiments
 
-###### Art. 14.01[^111] Admission
+###### Art. 14.01[^128] Admission
 
 <sup>1</sup> Les bâtiments motorisés, les bâtiments à marchandises, les engins flottants et les bâtiments à voile équipés d’un moteur ou pourvus d’installations d’habitation, de cuisine ou d’installations sanitaires ne peuvent être mis en service que s’ils sont admis par l’autorité compétente.
 
 <sup>2</sup> L’admission est accordée lorsque l’inspection officielle selon l’art. 14.03, al. 1, a montré que le bâtiment est conforme aux prescriptions de la présente ordonnance.
 
-<sup>3</sup> L’admission pour un bâtiment régi par la directive sur les bateaux de plaisance est octroyée en dérogation à l’al. 2 si une déclaration de conformité au sens de l’annexe XV de la directive sur les bateau de plaisance est présentée et que l’inspection selon l’art. 14.03, al. 3, établit que le bâtiment répond aux exigences qui y figurent. S’il n’est pas possible de présenter ou d’exiger la présentation d’une déclaration de conformité, le bâtiment en question peut être inspecté et admis selon l’al. 2.
+<sup>3</sup> L’admission pour un bâtiment régi par la directive sur les bateaux de plaisance[^129] est octroyée en dérogation à l’al. 2 si une déclaration de conformité au sens de l’annexe IV de la directive sur les bateaux de plaisance est présentée et que l’inspection selon l’art. 14.03, al. 3, établit que le bâtiment répond aux exigences qui y figurent. S’il n’est pas possible de présenter ou d’exiger la présentation d’une déclaration de conformité, le bâtiment en question peut être inspecté et admis selon l’al. 2.[^130]
 
 <sup>4</sup> L’admission peut inclure des conditions et des charges. Un document d’admission (certificat d’admission) est délivré.
 
 <sup>5</sup> L’admission des bâtiments de plaisance motorisés devient caduque après trois ans.
 
-<sup>6</sup> L’autorité compétente peut refuser l’admission des bâtiments de construction particulière tels que bâtiments à coussin d’air, hydroglisseurs, bâtiments à ailes portantes, sous-marins, etc., si la sécurité et la fluidité de la navigation ou la protection de l’environnement et de la pêche l’exigent.[^112]
+<sup>6</sup> L’autorité compétente peut refuser l’admission des bâtiments de construction particulière tels que des bâtiments à coussin d’air, hydroglisseurs ou bâtiments à ailes portantes, etc. si la sécurité et la fluidité de la navigation ou la protection de l’environnement et de la pêche l’exigent.[^131]
 
 <sup>7</sup>
 
 Les bâtiments suivants ne sont pas admis:
 
 - a. bâtiments qui, par leur construction, leur mode d’exploitation et leur aménagement, sont essentiellement destinés à l’habitation (par ex. bateaux-maisons ou bateaux d’habitation);
-- b. bâtiments amphibie, et
-- c. bâtiments motorisés dont la coque selon la norme EN ISO 8666:2002[^113] mesure moins de 2,5 m.[^114]
+- b.[^132] bâtiments amphibies, à l’exception de ceux dont l’utilisation est limitée dans le temps et destinée à l’entretien des voies navigables;
+- c.[^133] bâtiments motorisés dont la coque selon la norme «EN ISO 8666, 2020, petits navires - données principales»[^134] mesure moins de 2,5 m;
+- d.[^135] sous-marins, sauf à des fins scientifiques ou officielles.[^136]
 
 ###### Art. 14.02 Contenu du document d’admission
 
@@ -1027,8 +1119,8 @@ Le document d’admission doit contenir au moins les indications suivantes:
 - c. lieu de stationnement habituel du bâtiment;
 - d. longueur et largeur hors tout;
 - e. nombre de passagers admissible;
-- f. [^115] déplacement d’eau des bateaux à passagers et port en lourd des bateaux de marchandises;
-- g.[^116] genre, marque et type du moteur, numéro du moteur et puissance, numéro de contrôle du type concernant les gaz d’échappement;
+- f. [^137] déplacement d’eau des bateaux à passagers et port en lourd des bateaux de marchandises;
+- g.[^138] genre, marque et type du moteur, numéro du moteur et puissance, numéro de contrôle du type concernant les gaz d’échappement;
 - h. surface des voiles;
 - i. équipage minimum;
 - j. équipement prescrit;
@@ -1036,7 +1128,7 @@ Le document d’admission doit contenir au moins les indications suivantes:
 - l. validité pour les bâtiments de plaisance motorisés;
 - m. nom et domicile du propriétaire ou des personnes pouvant disposer du bâtiment;
 - n. autorité qui a établi le document, lieu et date de l’établissement, signature de la personne responsable;
-- o.[^117] numéro de coque (HIN), de construction ou de fabrication (s’il en existe un).
+- o.[^139] numéro de coque (HIN), de construction ou de fabrication (s’il en existe un).
 
 <sup>2</sup> L’art. 12.06, al. 2, est applicable par analogie.
 
@@ -1046,17 +1138,17 @@ Le document d’admission doit contenir au moins les indications suivantes:
 
 <sup>2</sup> L’inspection peut être supprimée lorsqu’un organisme reconnu officiellement atteste que la construction et l’équipement du bâtiment répondent aux prescriptions.
 
-<sup>3</sup> L’inspection de bâtiments régis par la directive sur les bateaux de plaisance (art. 14.01, al. 3) se limite au respect des prescriptions définies aux art. 13.05, 13.10 et 13.11*a*. L’autorité compétente peut reconnaître les indications du manuel pour le propriétaire comme attestation que les prescriptions des art. 13.05 et 13.10 sont remplies.[^118]
+<sup>3</sup> L’inspection de bâtiments régis par la directive sur les bateaux de plaisance (art. 14.01, al. 3) se limite au respect des prescriptions définies aux art. 13.05, 13.10 et 13.11*a*. L’autorité compétente peut reconnaître les indications du manuel pour le propriétaire comme attestation que les prescriptions des art. 13.05 et 13.10 sont remplies.[^140]
 
 ###### Art. 14.04 Inspection périodique, inspection particulière, inspection d’office
 
-<sup>1</sup> Les bâtiments admis sont soumis à une inspection tous les trois ans (inspection périodique). L’autorité compétente peut fixer d’autres fréquences dans des cas particuliers.[^119]
+<sup>1</sup> Les bâtiments admis sont soumis à une inspection tous les trois ans (inspection périodique). L’autorité compétente peut fixer d’autres fréquences dans des cas particuliers.[^141]
 
 <sup>2</sup> Le bâtiment est soumis à une inspection particulière s’il a subi des modifications essentielles ou des remises en état qui influent sur la résistance de la coque, les caractéristiques de construction mentionnées dans le permis de navigation ou la stabilité.
 
 <sup>3</sup> L’autorité compétente peut exiger une inspection d’office lorsqu’il y a doute que le bâtiment réponde aux prescriptions.
 
-<sup>4</sup> Lorsqu’une modification importante ou une remise en état selon l’al. 2 influe sur les exigences en matière de sécurité définies par la directive sur les bateaux de plaisance ou que l’inspection effectuée d’office selon l’al. 3 révèle des indices qui laissent présumer que les exigences en matière de sécurité de ladite directive ne sont pas respectées, l’autorité peut demander qu’une nouvelle déclaration de conformité au sens de l’annexe XV de la directive soit présentée, pour autant que cela soit exigible.[^120]
+<sup>4</sup> Lorsqu’une modification importante ou une remise en état selon l’al. 2 influe sur les exigences en matière de sécurité définies par la directive sur les bateaux de plaisance[^142] ou que l’inspection effectuée d’office selon l’al. 3 révèle des indices qui laissent présumer que les exigences en matière de sécurité de ladite directive ne sont pas respectées, l’autorité peut demander qu’une nouvelle déclaration de conformité au sens de l’annexe IV de la directive soit présentée, pour autant que cela soit raisonnablement exigible.[^143]
 
 ###### Art. 14.05 Mesures en cas de défauts
 
@@ -1076,7 +1168,7 @@ L’autorité compétente peut retirer le document d’admission lorsque le bât
 
 <sup>4</sup> Lorsqu’un bâtiment est mis hors service pour une longue durée ou ne navigue plus sur le lac de Constance, le propriétaire ou les personnes pouvant disposer du bâtiment doivent l’annoncer sans délai à l’autorité qui a établi le document d’admission en présentant celui-ci.
 
-###### Art. 14.08[^121] Admission à l’essai et au transfert
+###### Art. 14.08[^144] Admission à l’essai et au transfert
 
 <sup>1</sup> L’admission à l’essai et au transfert est octroyée aux personnes et aux entreprises qui construisent à titre professionnel et régulier des bateaux ou des moteurs de bateau, en font le commerce, les réparent, les transforment ou effectuent des travaux similaires.
 
@@ -1110,35 +1202,37 @@ L’admission à l’essai et au transfert ne doit être utilisée que:
 
 ###### Art. 16.01 Droits particuliers
 
-Les bâtiments utilisés pour des fins de l’État ou les besoins de l’hydrologie et de l’hydrographie, ainsi que les bâtiments de sauvetage sont dispensés d’appliquer les prescriptions de chap. V à VII, X, XI et XIII à XV dans la mesure où l’accomplissement de leurs tâches l’exige absolument. Les bâtiments de la police, de l’Office fédéral de la douane et de la sécurité des frontières[^122] et de la surveillance de la pêche ne sont, en outre, pas tenus, dans les conditions mentionnées ci-dessus, d’appliquer les prescriptions de l’art. 3.06 à condition qu’il n’en résulte pas une atteinte à la sécurité de la navigation.
+Les bâtiments utilisés pour des fins de l’État ou les besoins de l’hydrologie et de l’hydrographie, ainsi que les bâtiments de sauvetage sont dispensés d’appliquer les prescriptions de chap. V à VII, X, XI et XIII à XV dans la mesure où l’accomplissement de leurs tâches l’exige absolument. Les bâtiments de la police, de l’Office fédéral de la douane et de la sécurité des frontières[^145] et de la surveillance de la pêche ne sont, en outre, pas tenus, dans les conditions mentionnées ci-dessus, d’appliquer les prescriptions de l’art. 3.06 à condition qu’il n’en résulte pas une atteinte à la sécurité de la navigation.
 
 ###### Art. 16.02 Exceptions
 
-<sup>1</sup> L’autorité compétente peut, dans des cas particuliers, autoriser des dérogations aux prescriptions des art. 3.06, 5.02, al. 1, 2, 4 et 5, 6.02, 6.11, 6.15, 9.01, 10.03, 10.08, 11.02, 11.04, 12.03, al. 1, let. a, 12.04, 13.03, dernière phrase, 13.05, 13.06, 13.10, 13.11, 13.11*a*, 13.11*b*, 13.18, 13.19 et 14.08 s’il n’en résulte aucune atteinte à la sécurité et à la fluidité de la navigation et qu’il n’y a pas lieu de craindre des dangers ou des désavantages qui pourraient être dus à la navigation.[^123]
+<sup>1</sup> L’autorité compétente peut, dans des cas particuliers, autoriser des dérogations aux prescriptions des art. 3.06, 5.02, al. 1, 2, 4 et 5, 6.02, 6.11, 6.15, 9.01, 10.03, 10.08, 11.02, 11.04, 12.03, al. 1, let. a, 12.04, 13.03, dernière phrase, 13.05, 13.06, 13.10, 13.11, 13.11*a*, 13.11*b*, 13.18, 13.19 et 14.08 s’il n’en résulte aucune atteinte à la sécurité et à la fluidité de la navigation et qu’il n’y a pas lieu de craindre des dangers ou des désavantages qui pourraient être dus à la navigation.[^146]
 
 <sup>2</sup> Lorsque des manifestations selon l’art. 11.05, ainsi que des essais et contrôles de nouveautés techniques dans le domaine de la navigation sont autorisés, l’autorité compétente peut, sous les conditions prévues au al. 1, autoriser d’autres exceptions à des prescriptions de la présente ordonnance.
 
-<sup>3</sup> L’autorité compétente peut autoriser des dérogations aux prescriptions de l’art. 13.17, sous les conditions prévues à l’al. 1, pour les bâtiments à moteur hors-bord, pour les bâtiments autorisés à transporter 12 passagers au plus et pour les bateaux à passagers dotés de nouvelles technologies de propulsion.[^124]
+<sup>3</sup> L’autorité compétente peut autoriser des dérogations aux prescriptions de l’art. 13.17, sous les conditions prévues à l’al. 1, pour les bâtiments à moteur hors-bord, pour les bâtiments autorisés à transporter 12 passagers au plus et pour les bateaux à passagers dotés de nouvelles technologies de propulsion.[^147]
 
 <sup>4</sup> L’autorité compétente peut autoriser des exceptions à l’art. 13.20 lorsque le bâtiment présente, en raison de sa construction, une flottabilité suffisante en cas d’avarie.
 
-<sup>5</sup> L’autorité compétente peut autoriser, dans certaines zones situées près de la rive, aux conditions prévues à l’al. 1, utilisation de bâtiments de plaisance, tels que les planches à voile ou les kitesurfs, qui ne répondent pas aux prescriptions du chap. XIII.[^125]
+<sup>5</sup> L’autorité compétente peut autoriser, dans certaines zones situées près de la rive, aux conditions prévues à l’al. 1, utilisation de bâtiments de plaisance, tels que les planches à voile ou les kitesurfs, qui ne répondent pas aux prescriptions du chap. XIII.[^148]
 
-<sup>6</sup> Si les conditions mentionnées à l’al. 1 sont réalisées, l’autorité compétente peut autoriser des exceptions à l’interdiction de l’art. 8.01 al. 1. Avant de le faire, elle doit en informer les autres États riverains du lac de Constance et fixer, en accord avec les autorités compétentes des autres États riverains du lac de Constance, les mêmes conditions pour le transport des substances ou des marchandises, ceci même si le transport n’a lieu que dans un seul État riverain.[^126]
+<sup>6</sup> Si les conditions mentionnées à l’al. 1 sont réalisées, l’autorité compétente peut autoriser des exceptions à l’interdiction de l’art. 8.01 al. 1. Avant de le faire, elle doit en informer les autres États riverains du lac de Constance et fixer, en accord avec les autorités compétentes des autres États riverains du lac de Constance, les mêmes conditions pour le transport des substances ou des marchandises, ceci même si le transport n’a lieu que dans un seul État riverain.[^149]
+
+<sup>7</sup> L’autorité compétente peut, aux conditions de l’al. 1 et dans des cas particulièrement dignes d’être pris en considération, comme dans le sport de compétition et de haut niveau à la voile, reconnaître conformément à l’art. 12.09 des certificats de qualification qui n’ont pas été délivrés dans un État riverain du lac de Constance.[^150]
 
 ###### Art. 16.03 Dispositions transitoires
 
 <sup>1</sup> Les permis de conduire délivrés avant l’entrée en vigueur de la présente ordonnance restent valables.
 
-<sup>2</sup> à <sup>6</sup> …[^127]
+<sup>2</sup> à <sup>6</sup> …[^151]
 
-###### Art. 16.03a[^128] Dispositions transitoires de la modification du 23 octobre 2013
+###### Art. 16.03a[^152] Dispositions transitoires de la modification du 23 octobre 2013
 
 <sup>1</sup> Un délai de transition de deux ans est fixé à partir de l’entrée en vigueur de la présente modification pour l’obtention du permis officiel de naviguer au radar ou d’un permis équivalent (art. 6.12, al. 1, let. a).
 
 <sup>2</sup>
 
-Vu l’art. 61, par. 4, al. 2, du règlement (CE) n<sup>o</sup> 1272/2008[^129], les mélanges[^130] à acheminer conformément aux art. 8.02 et 8.03 et qui sont classés, marqués et emballés conformément à la directive 1999/45/CE[^131] peuvent être:
+Vu l’art. 61, par. 4, al. 2, du règlement (CE) n<sup>o</sup> 1272/2008[^153], les mélanges[^154] à acheminer conformément aux art. 8.02 et 8.03 et qui sont classés, marqués et emballés conformément à la directive 1999/45/CE[^155] peuvent être:
 
 - a. mis sur le marché jusqu’au 1<sup>er</sup> juin 2015, et
 - b. acheminés jusqu’au 1<sup>er</sup> juin 2017.
@@ -1160,11 +1254,11 @@ En dérogation au al. 1, entrent en vigueur, pour les bâtiments qui, le 31 mars
 - c. les art. 13.10 et 13.17, le 1<sup>er</sup> avril 1979;
 - d. l’art. 3.11 , 2<sup>e</sup> phrase, le 1<sup>er</sup> avril 1981.
 
-# Disposition finale de la modification du 4 juin 1991[^132]
+# Disposition finale de la modification du 4 juin 1991[^156]
 
 La présente modification s’applique aux véhicules munis de moteurs de bateaux qui, pour la première fois, sont admis après le 1<sup>er</sup> janvier 1993 en vertu de l’ordonnance concernant la navigation sur le lac de Constance.
 
-# Disposition finale de la modification du 23 juin 1995[^133]
+# Disposition finale de la modification du 23 juin 1995[^157]
 
 L’exigence concernant la poussée hydrostatique des engins de sauvetage, qui figure à l’art. 13.20, al. 3 et 6, ne s’applique qu’aux engins de sauvetage et aux véhicules qui sont immatriculés pour la première fois après l’entrée en vigueur de la présente modification.
 
@@ -1192,13 +1286,15 @@ Annexe A
 
 Annexe B
 
-# Signalisation de la voie navigable<sup>[^134]</sup>
+# Signalisation de la voie navigable<sup>[^158]</sup>
 
 Généralités
 
-- 1. Àl’exception des bouées jaunes selon lettre G, les signaux doivent être constitués de manière à présenter la forme prévue à l’annexe. Leurs dimensions doivent être telles que la longueur du côté le plus petit, respectivement leur diamètre soit de 0,80 m au moins.
+- 1. À l’exception des bouées jaunes selon lettre G, les signaux doivent être constitués de manière à présenter la forme prévue à l’annexe. Leurs dimensions doivent être telles que la longueur du côté le plus petit, respectivement leur diamètre soit de 0,80 m au moins.
 - 2. Lorsque le revers d’un signal ne porte pas d’indication, il est peint en couleur blanche.
 - 3. Les signaux peuvent être éclairés de nuit.
+- 4. Les bouées jaunes délimitant les plans d’eau ont un diamètre d’au moins 40 cm. Les bouées d’extrémité ou de coin doivent avoir un diamètre supérieur de 20 cm à celui des autres bouées.
+- 5. Pour délimiter les plans d’eau, les bouées jaunes peuvent être remplacées par des ballons jaunes d’au moins 40 cm de diamètre placés sur des pieux.
 
 ## A. Signaux d’interdiction
 
@@ -1214,10 +1310,11 @@ Généralités
 | A.6 | Interdiction de s’amarrer | [Bild] |
 | A.7 | Interdiction de virer | [Bild] |
 | A.8 | Interdiction de causer des remous ou <br>des effets de succion | [Bild] |
-| A.9 | Interdiction de naviguer en dehors des <br>limites indiquées | [Bild] |
+| A.9 | Interdiction de naviguer en dehors des <br>limites indiquées | [Bild] [Bild] |
 | A.10 | [tab]Interdiction du ski nautique | [Bild] |
 | A.11 | [tab]Interdiction des planches à voile | [Bild] |
 | A.12 | [tab]Interdiction des voiliers | [Bild] |
+| A.13 | [tab]Baignade interdite | [Bild] |
 
 ## B. Signaux d’obligation
 
@@ -1237,9 +1334,10 @@ Généralités
 
 ## D. Signaux de recommandation
 
-| D.1 | Passe recommandée des ponts a. Dans les deux sensb. Dans le seul sens indiqué | [Bild] |
+| D.1 | Passe recommandée des ponts a. Dans les deux sens | [Bild] |
 |---|---|---|
-| D.2 | Recommandation de se tenir dans <br>l’espace indiqué en «vert» | [Bild] |
+|  | b. Dans le seul sens indiqué | [Bild] ou [Bild] |
+| D.2 | Recommandation de se tenir dans <br>l’espace indiqué en «vert» | [Bild] [Bild] |
 
 ## E. Signaux d’indication
 
@@ -1290,17 +1388,9 @@ Les signaux principaux peuvent être complétés par des panneaux, cartouches ou
 - Feu orange clignotant d’environ 90 apparitions de lumière par minute provenant de la lampe d’avis de tempête.
 - Les avis de tempête annoncent des rafales de vent de 34 nœuds et plus (à partir de 8 Beaufort).
 
-### Légende des couleurs
-
-| [Bild] | = bleu | [Bild] | = vert |
-|---|---|---|---|
-| [Bild] | = jaune | [Bild] | = rouge |
-| [Bild] | = gris | [Bild] | = noir |
-|  |  | [Bild] | = blanc |
-
 Annexe C
 
-# Prescriptions sur les gaz d’échappement[^135]
+# Prescriptions sur les gaz d’échappement[^159]
 
 [^1]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
 [^2]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
@@ -1308,29 +1398,29 @@ Annexe C
 [^4]: RS 0.747.223.11
 [^5]: Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
 [^6]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^7]: Introduite par la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001 (RO 2002 284 283). Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^8]: Directive 94/25/CE du Parlement européen et du Conseil du 16 juin 1994, concernant le rapprochement des dispositions législatives, réglementaires et administratives des Etats membres relatives aux bateaux de plaisance dans la directive 2003/44/CE, JO L 164 du 30.6.1994, p. 15; modifiée en dernier lieu par le R no 1137/2008, JO L 311 du 21.11.2008, p. 1.
-[^9]: Introduite par la D de la Commission internationale de la navigation du 23 oct. 2003, approuvée par le CF le 24 mars 2004 (RO 2004 2081 2079). Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^10]: En Suisse: préparations.
-[^11]: R (CE) no 1272/2008 du Parlement européen et du Conseil du 16 déc. 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le R (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le R (UE) no 618/2012, JO L 179 du 11.7.2012, p. 3.
-[^12]: Directive 67/548/CEE du Conseil, du 27 juin 1967, concernant le rapprochement des dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et l’étiquetage des substances dangereuses, JO L 196 du 16.8.1967, p. 1.
-[^13]: Directive 1999/45/CE du Parlement européen et du Conseil du 31 mai 1999 concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses, JO L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par le R (CE) no 1272/2008, JO L 353 du 31.12.2008, p. 1.
-[^14]: Introduite par la D de la Commission internationale de la navigation du 23 oct. 2003, approuvée par le CF le 24 mars 2004 (RO 2004 2081 2079). Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^15]: RS 0.747.208. L’annexe à l’ADN n’est pas publiée au RO. Elle peut être consultée gratuitement à l’Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen ,ou téléchargée sur le site Internet www.bav.admin.ch > Prescriptions > Conventions internationales.
-[^16]: RS 0.741.621. Les annexes à l’ADR ne sont pas publiées au RO. Elles peuvent être consultées gratuitement à l’Office fédéral des routes, Mühlestrasse 2, 3063 Ittigen ,ou téléchargées sur le site Internet www.astra.admin.ch > Thèmes > Trafic lourd et marchandises dangereuses. Des tirés à part peuvent être commandés auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
-[^17]: Introduite par la D de la Commission internationale de la navigation du 23 oct. 2003, approuvée par le CF le 24 mars 2004, en vigueur depuis le 1er mai 2004 (RO 2004 2081 2079).
-[^18]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^19]: Nouvelle teneur selon le ch. I de la D de la commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
-[^20]: RS 0.747.223.11
-[^21]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^22]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^23]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^24]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^7]: Introduite par la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001 (RO 2002 284 283). Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^8]: Directive 2013/53/UE du Parlement européen et du Conseil du 20 novembre 2013 relative aux bateaux de plaisance et aux véhicules nautiques à moteur et abrogeant la directive 94/25/CE, JO L 354 du 28.12.2013, p. 90.
+[^9]: Introduite par la D de la Commission internationale de la navigation du 23 oct. 2003, approuvée par le CF le 24 mars 2004 (RO 2004 2081 2079). Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^10]: Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le R (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement (UE) no 2021/1962, JO L 400 du 12.8.2021, p. 16.
+[^11]: Introduite par la D de la Commission internationale de la navigation du 23 oct. 2003, approuvée par le CF le 24 mars 2004 (RO 2004 2081 2079). Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^12]: RS 0.747.208. L’annexe de l’ADN n’est pas publiée au RO. Elle peut être consultée gratuitement auprès de l’Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen, ou en ligne sous www.bav.admin.ch > Droit > Autres bases légales et prescriptions > Conventions internationales > Accord européen relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN 2021).
+[^13]: RS 0.741.621. Les annexes de l’ADR ne sont pas publiées au RO. Elles peuvent être consultées gratuitement auprès de l’Office fédéral des routes, Mühlestrasse 2, 3063 Ittigen, ou en ligne sous www.astra.admin.ch > Public professionnel > Véhicules et marchandises dangereuses > Marchandises dangereuses > Droit international (ADR 2021 volume I et volume II). Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
+[^14]: Introduite par la D de la Commission internationale de la navigation du 23 oct. 2003, approuvée par le CF le 24 mars 2004, en vigueur depuis le 1er mai 2004 (RO 2004 2081 2079).
+[^15]: Introduite par la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^16]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^17]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^18]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^19]: Introduit par la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^20]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^21]: Nouvelle teneur selon le ch. I de la D de la commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
+[^22]: RS 0.747.223.11
+[^23]: Introduit par la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^24]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
 [^25]: Nouvelle teneur de la phrase selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^26]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^27]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^28]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^29]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
+[^26]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^27]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^28]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^29]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
 [^30]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211). Selon le ch. II, cette disp. s’applique une année après l’entrée en vigueur de la mod. (pour la Suisse dès le 1er fév. 1990).
 [^31]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
 [^32]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
@@ -1342,98 +1432,122 @@ Annexe C
 [^38]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
 [^39]: Introduit par la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
 [^40]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
-[^41]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^41]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
 [^42]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^43]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
+[^43]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
 [^44]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
-[^45]: Phrase introduite par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^45]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
 [^46]: Phrase introduite par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^47]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^48]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
-[^49]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^50]: Abrogé par la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, avec effet au 1er janv. 2006 (RO 2005 5739 6681).
-[^51]: Introduit par la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
-[^52]: Introduit par la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^53]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^54]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^55]: Introduit par la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^56]: RS 0.747.208. L’annexe à l’ADN n’est pas publiée au RO. Elle peut être consultée gratuitement à l’Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen ,ou téléchargée sur le site Internet www.bav.admin.ch >. Prescriptions > Conventions internationales.
-[^57]: Introduit par la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^58]: RS 0.741.621.L’annexe à l’ADN n’est pas publiée au RO. Elle peut être consultée gratuitement à l’Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen ,ou téléchargée sur le site Internet www.bav.admin.ch >. Prescriptions > Conventions internationales.
-[^59]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
-[^60]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
+[^47]: Phrase introduite par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^48]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
+[^49]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
+[^50]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^51]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
+[^52]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^53]: Introduit par la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
+[^54]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^55]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^56]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
+[^57]: Introduit par la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013 (RO 2013 3659). Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^58]: RS 0.747.208. L’annexe à l’ADN n’est pas publiée au RO. Elle peut être consultée gratuitement à l’Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen, ou téléchargée sur le site Internet www.bav.admin.ch > Droit> Autres bases légales et prescriptions > Conventions internationales> Accord européen relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN 2021).
+[^59]: Introduit par la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013 (RO 2013 3659). Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^60]: RS 0.741.621. L’annexe à l’ADR n’est pas publiée au RO. Elle peut être consultée gratuitement à l’Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen, ou téléchargée sur le site Internet www.astra.admin.ch > Public professionnel > Véhicules et marchandises dangereuses> Marchandises dangereuses> Droit international.
 [^61]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
-[^62]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^63]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^64]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^65]: Introduit par la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^66]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^67]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
-[^68]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
-[^69]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^70]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^71]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
-[^72]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^73]: Introduit par la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^74]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^75]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^76]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^77]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
-[^78]: Selon l’O du 21 déc. 1994 sur les émoluments de l’OCFIM (RS 172.041.11), le texte de la résolution peut être obtenu auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
-[^79]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^80]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^81]: Cette norme peut être consultée et obtenue auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-[^82]: Pour l’entrée en vigueur, voir art. 16.04 al. 2 let. b.
-[^83]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^84]: Pour l’entrée en vigueur, voir art. 16.04 al. 2 let. c.
-[^85]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
-[^86]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
-[^87]: 2e phrase abrogée par le ch. I de la D de la Commission internationale de la navigation du 4 juin 1991, approuvée par le CF le 9 déc. 1991, avec effet au 1er janv. 1993 (RO 1992 83 82).
-[^88]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 4 juin 1991, approuvée par le CF le 9 déc. 1991, en vigueur depuis le 1er janv. 1992 (RO 1992 83 82).
-[^89]: Nouvelle teneur de la phrase selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^90]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^91]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^92]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 28 oct. 1992, approuvée par le CF le 12 janv. 1994, en vigueur depuis le 1er fév. 1994, sauf l’al. 2, en vigueur depuis le 1er janv. 1996 (RO 1994 194 193).
-[^93]: Introduit par la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^94]: Introduit par la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^95]: Ce programme peut être consulté et obtenu sur Internet sous: www.unece.org/unece/search?q=pmp+programm ou United Nations Economic Commission for Europe (UN/ECE), Transport Division, Working Party on Pollution and Energy (GRPE), ECE Regulation No. 49, Annex 4C, Particle Number Measurement Test Procedure; source: www.unece.org
-[^96]: Cette norme peut être consultée et obtenue auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
-[^97]: La liste des filtres à particules établie par l’Office fédéral de l’environnement et la SUVA peut être consultée sur le site Internet de l’Office fédéral de l’environnement sous: www.bafu.admin.ch/partikelfilterliste/index.html?lang=fr.
-[^98]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^99]: Pour l’entrée en vigueur, voir art. 16.04 al. 2 let. c.
-[^100]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^101]: Pour l’entrée en vigueur, voir art. 16.04 al. 2 let. a.
-[^102]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
-[^103]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^104]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^105]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^106]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995 (RO 1996 976 984). Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^107]: Cette norme peut être consultée et obtenue auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
-[^108]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995 (RO 1996 976 984). Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^109]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995 (RO 1996 976 984). Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^110]: Introduit par la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^111]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^112]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^113]: Cette norme peut être consultée et obtenue auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
-[^114]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984). Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^115]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^116]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^117]: Introduite par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984). Nouvelle teneur selon la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
-[^118]: Introduit par la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001 (RO 2002 284 283). Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^119]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^120]: Introduit par la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^121]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
-[^122]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^123]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^124]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
-[^125]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
-[^126]: Introduite par la D de la Commission internationale de la navigation sur le lac de Constance du 23 oct. 2003, approuvée par le CF le 24 mars 2004, en vigueur depuis le 1er mai 2004 (RO 2004 2081 2079).
-[^127]: Abrogés par la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, avec effet au 1er janv. 2006 (RO 2005 5739 6681).
-[^128]: Introduit par la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
-[^129]: Cf. note ad art. 0.02, let. q, ch. 1
-[^130]: En Suisse: préparations.
-[^131]: Cf. note ad art. 0.02, let. q, ch. 2
-[^132]: RO 1992 83
-[^133]: RO 1996 976
-[^134]: Pour la légende des couleurs, voir à la fin de l’annexe.
-[^135]: Cette annexe et ses mod. ne sont publiées ni au RO ni au RS (voir RO 1992 83, 1996 976, 2002 284, 2005 5739). Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
+[^62]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
+[^63]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^64]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
+[^65]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^66]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^67]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
+[^68]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
+[^69]: Introduit par la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
+[^70]: Introduit par la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^71]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
+[^72]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^73]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
+[^74]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
+[^75]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
+[^76]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^77]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
+[^78]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
+[^79]: Introduit par la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
+[^80]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^81]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^82]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^83]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^84]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^85]: Le texte de la résolution peut être consulté et téléchargé gratuitement sous https://unece. org > Nos activités > Transport > Inland Water Transport > Legal Instruments and Resolutions > https://unece.org/icc-resolution-no-40.
+[^86]: Directive (UE) 2017/2397 du Parlement européen et du Conseil du 12 décembre 2017 relative à la reconnaissance des qualifications professionnelles dans le domaine de la navigation intérieure et abrogeant les directives du Conseil 91/672/CEE et 96/50/CE, JO L 345 du 27.12.2017, p. 53.
+[^87]: Cf. note de bas de page relative à l’art. 12.09, al. 2.
+[^88]: Introduit par la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^89]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^90]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
+[^91]: Cette norme peut être consultée et obtenue auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+[^92]: Pour l’entrée en vigueur, voir art. 16.04 al. 2 let. b.
+[^93]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^94]: Pour l’entrée en vigueur, voir art. 16.04 al. 2 let. c.
+[^95]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
+[^96]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
+[^97]: 2e phrase abrogée par le ch. I de la D de la Commission internationale de la navigation du 4 juin 1991, approuvée par le CF le 9 déc. 1991, avec effet au 1er janv. 1993 (RO 1992 83 82).
+[^98]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 4 juin 1991, approuvée par le CF le 9 déc. 1991 (RO 1992 83 82). Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^99]: Règlement (CE) no 595/2009 du Parlement européen et du Conseil du 18 juin 2009 relatif à la réception des véhicules à moteur et des moteurs au regard des émissions des véhicules utilitaires lourds (Euro VI) et à l’accès aux informations sur la réparation et l’entretien des véhicules, et modifiant le règlement (CE) no 715/2007 et la directive 2007/46/CE, et abrogeant les directives 80/1269/CEE, 2005/55/CE et 2005/78/CE, JO L 188 du 18.7.2009, p. 1, dans la version du règlement (UE)2019/1242, JO L 198 du 25.7.2019, p. 202.
+[^100]: Cf. note ad art. 0.02, let. p.
+[^101]: Règlement (UE) 2016/1628 du Parlement européen et du Conseil du 14 septembre 2016 relatif aux exigences concernant les limites d’émission pour les gaz polluants et les particules polluantes et la réception par type pour les moteurs à combustion interne destinés aux engins mobiles non routiers, modifiant les règlements (UE) no 1024/2012 et (UE) no 167/2013 et modifiant et abrogeant la directive 97/68/CE, JO L 252 du 16.9.2016, p. 53, dans la version du règlement (UE) 2020/1040, JO L 231du 17.7.2020, p. 1.
+[^102]: Le texte de la résolution peut être consulté et téléchargé gratuitement sous https://unece. org > Nos activités > Transport > Areas of Work > Vehicle regulations > Agreement and regulations > UN Regulations (1958 Agreement) > UN Regulations (Addenda to the 1958 Agreement) > Regulations 41–60.
+[^103]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 28 oct. 1992, approuvée par le CF le 12 janv. 1994 (RO 1994 194 193). Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^104]: Introduit par la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005 (RO 2005 5739 6681). Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^105]: Introduit par la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
+[^106]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^107]: Ce programme peut être consulté et obtenu sur Internet sous: www.unece.org/unece/search?q=pmp+programm ou United Nations Economic Commission for Europe (UN/ECE), Transport Division, Working Party on Pollution and Energy (GRPE), ECE Regulation No. 49, Annex 4C, Particle Number Measurement Test Procedure; source: www.unece.org
+[^108]: Cette norme peut être consultée et obtenue auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+[^109]: La liste des filtres à particules établie par l’Office fédéral de l’environnement et la SUVA peut être consultée sur le site Internet de l’Office fédéral de l’environnement sous: www.bafu.admin.ch/partikelfilterliste/index.html?lang=fr.
+[^110]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^111]: Cette norme peut être consultée gratuitement et obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch.
+[^112]: Introduit par la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^113]: Pour l’entrée en vigueur, voir art. 16.04 al. 2 let. c.
+[^114]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
+[^115]: Pour l’entrée en vigueur, voir art. 16.04 al. 2 let. a.
+[^116]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 29 avril 1988, approuvée par le CF le 21 déc. 1988, en vigueur depuis le 1er fév. 1989 (RO 1989 207 211).
+[^117]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^118]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^119]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^120]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
+[^121]: Cette norme peut être consultée gratuitement et obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch.
+[^122]: Introduit par la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^123]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995 (RO 1996 976 984). Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
+[^124]: Cette norme peut être consultée gratuitement et obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch.
+[^125]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995 (RO 1996 976 984). Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^126]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995 (RO 1996 976 984). Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
+[^127]: Introduit par la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
+[^128]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
+[^129]: Cf. note ad art. 0.02, let. p.
+[^130]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^131]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^132]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^133]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^134]: Cette norme peut être consultée gratuitement et obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch.
+[^135]: Introduite par la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^136]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984). Nouvelle teneur selon la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
+[^137]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
+[^138]: Nouvelle teneur selon le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^139]: Introduite par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984). Nouvelle teneur selon la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
+[^140]: Introduit par la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001 (RO 2002 284 283). Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
+[^141]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
+[^142]: Cf. note ad art. 0.02, let. p.
+[^143]: Introduit par la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005 (RO 2005 5739 6681). Nouvelle teneur selon la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^144]: Introduit par le ch. I de la D de la Commission internationale de la navigation du 23 juin 1995, approuvée par le CF le 29 nov. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 976 984).
+[^145]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^146]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
+[^147]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 27 juin 2001, approuvée par le CF le 21 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2002 284 283).
+[^148]: Nouvelle teneur selon la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5739 6681).
+[^149]: Introduite par la D de la Commission internationale de la navigation sur le lac de Constance du 23 oct. 2003, approuvée par le CF le 24 mars 2004, en vigueur depuis le 1er mai 2004 (RO 2004 2081 2079).
+[^150]: Introduit par la D de la Commission internationale de la navigation du 15 déc. 2021, approuvée par le CF le 13 avr. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 253).
+[^151]: Abrogés par la D de la Commission internationale de la navigation du 16 juin 2005, approuvée par le CF le 2 déc. 2005, avec effet au 1er janv. 2006 (RO 2005 5739 6681).
+[^152]: Introduit par la D de la Commission internationale de la navigation du 18 avril 2013, approuvée par le CF le 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3659).
+[^153]: Cf. note ad art. 0.02, let. q, ch. 1
+[^154]: En Suisse: préparations.
+[^155]: Cf. note ad art. 0.02, let. q, ch. 2
+[^156]: RO 1992 83
+[^157]: RO 1996 976
+[^158]: Pour la légende des couleurs, voir à la fin de l’annexe.
+[^159]: Cette annexe et ses mod. ne sont publiées ni au RO ni au RS (voir RO 1992 83, 1996 976, 2002 284, 2005 5739). Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
