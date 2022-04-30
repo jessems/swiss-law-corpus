@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213131/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215537/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Abs. 1 des Dekrets.
 Amtsblatt 1996, S. 939.
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2023
 
 1
 
@@ -66,25 +66,23 @@ f) die Abrechnung mit dem Kanton über die ausbezahlten Beiträge;
 g) der Entscheid über Gesuche um Befreiung von der Versicherungspflicht;
 h) die Vergütung des bundesrechtlich festgelegten Anteils der offenen Forderungen an die Versicherer und die Entgegen-nahme
 der Rückzahlungen gemäss Art. 64a Abs. 4 und 5 KVG; 34)
-i) das Führen der elektronischen Liste gemäss § 26d des
-Dekrets; 34)
+i) … 39)
 j) die Information der Gemeinden über säumige Prämienzahlerinnen und -zahler. 34)
-2
-Die Buchhaltung und Geschäftsführung der AHV-Ausgleichskasse
+2 Die Buchhaltung und Geschäftsführung der AHV-Ausgleichskasse
 betreffend die Durchführung der Prämienverbilligung wird jährlich
 von einer unabhängigen Revisionsstelle geprüft, die auch für die Revision der AHV-Ausgleichskasse zuständig ist. Diese stellt den Bericht dem Departement des Innern zu.
 
 § 2
-1
 
-§ 3
 Aufgaben der
 Gemeinden
 
 2
 
 1
-Aufgabe der Gemeinde ist:
+
+§ 3
+1 Aufgabe der Gemeinde ist:
 a) die Prüfung des Versicherungsobligatoriums;
 b) die Zuweisung von Personen, welche der Versicherungspflicht
 nicht nachkommen, zu einem Versicherer;
@@ -388,142 +386,76 @@ Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
 832.111
 
-§ 24b 34)
-Der Leistungserbringer entscheidet, was als Notfallbehandlung im Notfallbehandlungen
-Sinne von Art. 64a Abs. 7 KVG gilt.
-§ 24c 34)
-Die von den Versicherern gemeldeten Personen gemäss Art. 64a Meldung
-Abs. 3 KVG werden auf der Liste gemäss § 26d Abs. 1 des Dekrets säumiger
-Prämiengeführt.
-zahlerinnen und
-–zahler
+§ 24b 39)
+§ 24c 39)
+§ 24d 39)
+§ 24e 39)
+§ 24f 39)
+§ 24g 34)
+Als Rechtstitel, die das Fehlen von finanziellen Mitteln der versicher- Einem
+Verlustschein
+ten Person belegen, gelten:
+gleichzua) die Verfügung über die Ausrichtung von Ergänzungsleistungen setzende
+Rechtstitel
+gemäss Bundesgesetz über Ergänzungsleistungen zur Alters-,
+Hinterlassenen- und Invalidenversicherung;
+b) die Verfügung über die Ausrichtung von Erwerbsersatzleistungen für Alleinerziehende gemäss kantonalem Familien- und Sozialzulagengesetz;
+c) die Verfügung oder die Mitteilung über die Zusprechung von Sozialhilfeleistungen.
+§ 24h 40)
+Als Revisionsstelle gilt die Revisionsstelle des Versicherers nach Revisionsstelle
+Art. 64a
+Art. 25 des Bundesgesetzes betreffend die Aufsicht über die soziale gemäss
+Abs. 3 KVG
+Krankenversicherung vom 26. September 2014 (Krankenversicherungsaufsichtsgesetz, KVAG; SR 832.12).
 
-§ 24d 34)
-1 Die Liste gemäss § 26d des Dekretes enthält die folgenden Anga- Liste säumiger
-Prämienben:
-zahlerinnen und
-a) den Namen, den Vornamen und das Geburtsdatum der versi- –zahler
-cherten Person;
-b) die AHV-Versichertennummer;
-c) die Adresse der versicherten Person;
-d) den Namen und die Adresse des Versicherers;
-e) das Datum der Aufnahme in die Liste und das Datum des Beginns des Leistungsaufschubs.
-2
-Die AHV-Ausgleichskasse erfasst die versicherten Personen auf
-der Liste und erstattet darüber den Versicherern Meldung. Die versicherte Person und die Sozialhilfebehörde der Wohnsitzgemeinde
-erhalten eine Kopie der Mitteilung.
-3 Die Versicherer melden der AHV-Ausgleichskasse den Leistungsaufschub und dessen Aufhebung nach Begleichung der ausstehenden Forderungen.
-4 Die Sozialhilfebehörde meldet der AHV-Ausgleichskasse auf der
-Liste erfasste Personen, die wirtschaftliche Sozialhilfe beziehen.
-5 Sind die ausstehenden Forderungen beglichen oder bezieht die
-versicherte Person Sozialhilfe, Ergänzungsleistungen oder Erwerbsersatzleistungen für Alleinerziehende, wird die versicherte Person
-von der AHV-Ausgleichskasse umgehend von der Liste gelöscht.
-6 Die AHV-Ausgleichskasse informiert die versicherte Person, die
-Versicherer und die Sozialhilfebehörde über die Löschung der versicherten Person von der Liste.
-
-§ 24e 34)
-1
-
-Zum Zugriff auf die Liste berechtigt sind:
-a) Leistungserbringer mit einer KVG-Zulassung;
-b) die für die Sozialhilfe zuständigen Stellen der Schaffhauser
-
-Zugriffsberechtigung
-auf die Liste
+V. Übergangs- und Schlussbestimmungen 35)
+§ 25
+1 Im Laufe des Jahres 1996 überprüfen die Gemeinden den Versi- Versicherungscherungsschutz sämtlicher Gemeindeeinwohnerinnen und -einwoh- pflicht
+ner.
+2 Versicherungspflichtige Personen, bei denen das Bestehen eines
+genügenden Versicherungsschutzes nicht aufgrund der Mitgliederlisten der Krankenversicherer erkannt werden kann, sind durch die
+Gemeinden vor Ablauf des 3. Quartals schriftlich aufzufordern, einen
+Versicherungsnachweis beizubringen bzw. ein Gesuch um Befreiung von der Versicherungspflicht einzureichen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2023
 
 9
 
 832.111
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
-Gemeinden.
-Die Zugriffsberechtigten sind betreffend die aus der Liste bezogenen Daten verantwortlich für die Einhaltung des Berufs- beziehungsweise Amtsgeheimnisses und der Vorschriften des Datenschutzgesetzes. Bei Missbrauch kann die AHV-Ausgleichskasse die Zugriffsberechtigung sperren. Vorbehalten bleibt die strafrechtliche Verfolgung nach Art. 320 StGB 2).
-2
+3 Die Gemeinden sorgen dafür, dass sämtliche Personen, welche bis
+dahin keinen genügenden Versicherungsnachweis beigebracht haben bzw. nicht von der Versicherungspflicht befreit wurden, bis spätestens 1. Januar 1997 einem Versicherer zugewiesen sind.
 
-§ 24f 34)
-Abfrage
+§ 26
+Aufhebung
+bisherigen
+Rechts
 
-Die Abfrage, ob eine bestimmte Person auf der Liste verzeichnet
-ist, kann schriftlich oder online erfolgen.
-2
-Für die Einsichtnahme haben die Zugriffsberechtigten sich als solche auszuweisen. Die zugriffsberechtigten Personen haben zu diesem Zweck ihren Namen, Vornamen, ihr Amt oder ihre Firma und
-ihre Adresse anzugeben.
-3 Um Einsicht zu erhalten, haben die Zugriffsberechtigten vorgängig
-Name, Vorname und Geburtsdatum der versicherten Person korrekt
-anzugeben.
-4 Sämtliche Einsichtnahmen werden von der AHV-Ausgleichskasse
-protokolliert.
+Die Verordnung über die Ausrichtung von Beiträgen zur Verbilligung
+der Krankenversicherungsprämien vom 20. Juni 1995 wird aufgehoben.
+
+Inkrafttreten
+
+Diese Verordnung tritt rückwirkend auf den 1. Januar 1996 in Kraft.
+Sie ist im Amtsblatt zu veröffentlichen 12) und in die kantonale Gesetzessammlung aufzunehmen.
+
+§ 27
 1
-
-§ 24g 34)
-Einem
-Verlustschein
-gleichzusetzende
-Rechtstitel
-
-Als Rechtstitel, die das Fehlen von finanziellen Mitteln der versicherten Person belegen, gelten:
-a) die Verfügung über die Ausrichtung von Ergänzungsleistungen
-gemäss Bundesgesetz über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung;
-b) die Verfügung über die Ausrichtung von Erwerbsersatzleistungen für Alleinerziehende gemäss kantonalem Familien- und Sozialzulagengesetz;
-c) die Verfügung oder die Mitteilung über die Zusprechung von Sozialhilfeleistungen.
-§ 24h 34)
-
-Revisionsstelle
-gemäss Art. 64a
-Abs. 3 KVG
+2
 
 10
 
-Als Revisionsstelle gilt die Revisionsstelle des Versicherers nach
-Art. 86 KVV.
-
 Schaffhauser Rechtsbuch 1997
-
-Verordnung über den Vollzug des Krankenversicherungsgesetzes
-
-832.111
-
-V. Übergangs- und Schlussbestimmungen 35)
-§ 25
-Im Laufe des Jahres 1996 überprüfen die Gemeinden den Versi- Versicherungscherungsschutz sämtlicher Gemeindeeinwohnerinnen und -einwoh- pflicht
-ner.
-2 Versicherungspflichtige Personen, bei denen das Bestehen eines
-genügenden Versicherungsschutzes nicht aufgrund der Mitgliederlisten der Krankenversicherer erkannt werden kann, sind durch die
-Gemeinden vor Ablauf des 3. Quartals schriftlich aufzufordern, einen
-Versicherungsnachweis beizubringen bzw. ein Gesuch um Befreiung von der Versicherungspflicht einzureichen.
-3 Die Gemeinden sorgen dafür, dass sämtliche Personen, welche bis
-dahin keinen genügenden Versicherungsnachweis beigebracht haben bzw. nicht von der Versicherungspflicht befreit wurden, bis spätestens 1. Januar 1997 einem Versicherer zugewiesen sind.
-1
-
-§ 26
-Die Verordnung über die Ausrichtung von Beiträgen zur Verbilligung Aufhebung
-der Krankenversicherungsprämien vom 20. Juni 1995 wird aufgeho- bisherigen
-Rechts
-ben.
-§ 27
-Diese Verordnung tritt rückwirkend auf den 1. Januar 1996 in Kraft. Inkrafttreten
-Sie ist im Amtsblatt zu veröffentlichen 12) und in die kantonale Gesetzessammlung aufzunehmen.
-
-1
-2
-
-Schaffhauser Rechtsbuch 1997
-
-1/2022
-
-11
-
-832.111
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
 Durchführung der Prämienverbilligung
-im Jahre 2022 38)
+im Jahre 2021 38)
+
+832.111
 
 Anhang
 
@@ -574,13 +506,15 @@ d) Zuschlag pro Kind Jahrgang 2004 und jünger Fr. 6’930
 e) Zuschlag pro Kind Jahrgang 2002 / 2003
 Fr. 19'800
 
-12
-
 Schaffhauser Rechtsbuch 1997
 
-Verordnung über den Vollzug des Krankenversicherungsgesetzes
+1/2023
+
+11
 
 832.111
+
+Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
 3. Fristen
 Für das Antragsverfahren gelten die folgenden Termine:
@@ -614,8 +548,8 @@ den 1. Januar 1997 (Amtsblatt 1997, S. 137).
 1. Januar 2003 (Amtsblatt 2002, S. 2067).
 22) Fassung gemäss RRB vom 18. Januar 2005, in Kraft getreten am
 1. Januar 2005 (Amtsblatt 2005, S. 117).
-23) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am 1.
-Januar 2005 (Amtsblatt 2005, S. 117).
+23) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am
+1. Januar 2005 (Amtsblatt 2005, S. 117).
 25) Eingefügt durch RRB vom 3. Oktober 2006, in Kraft getreten am
 1. Oktober 2006 (Amtsblatt 2006, S. 1359).
 26) Fassung gemäss RRB vom 3. Oktober 2006, in Kraft getreten am
@@ -625,15 +559,14 @@ Januar 2005 (Amtsblatt 2005, S. 117).
 29) Fassung gemäss RRB vom 2. Dezember 2008, in Kraft getreten am
 1. Januar 2009 (Amtsblatt 2008, S. 1789).
 
+12
+
 Schaffhauser Rechtsbuch 1997
 
-1/2022
-
-13
+Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
 832.111
 
-Verordnung über den Vollzug des Krankenversicherungsgesetzes
 31) Fassung von Satz 2 gemäss RRB vom 2. September 2009, in Kraft
 getreten am 1. März 2010 (Amtsblatt 2009, S. 1807).
 32) Fassung gemäss RRB vom 13. Dezember 2011, in Kraft getreten am
@@ -650,7 +583,13 @@ getreten am 1. März 2010 (Amtsblatt 2009, S. 1807).
 1. Januar 2014 (Amtsblatt 2013, S. 1866).
 38) Fassung gemäss RRB vom 16. November 2021, in Kraft getreten am
 1. Januar 2022 (Amtsblatt 2021, S. 2085).
-
-14
+39) Aufgehoben durch RRB vom 29. März 2022, in Kraft getreten am
+1. Mai 2022 (Amtsblatt 2021, S. 614).
+40) Fassung gemäss RRB vom 29. März 2022, in Kraft getreten am
+1. Mai 2022 (Amtsblatt 2021, S. 614).
 
 Schaffhauser Rechtsbuch 1997
+
+1/2023
+
+13
