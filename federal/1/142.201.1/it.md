@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/518"
 title: "Ordinanza del DFGP del 13 agosto 2015 concernente i permessi e le decisioni preliminari nel diritto in materia di stranieri sottoposti alla procedura di approvazione"
 short: "OA-DFGP"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/518/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2015-518-20210101-it-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/518/20220501/it/xml/fedlex-data-admin-ch-eli-cc-2015-518-20220501-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza del DFGP<br>concernente i permessi e le decisioni preliminari<br>nel diritto in materia di stranieri sottoposti alla procedura di approvazione
 
-(Ordinanza del DFGP concernente l’approvazione, OA-DFGP)**[^1]**
+(Ordinanza del DFGP concernente l’approvazione, OA-DFGP)[^1]
 
-del 13 agosto 2015 (Stato 1° gennaio 2021)
+del 13 agosto 2015 (Stato 1° maggio 2022)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 
@@ -54,7 +54,7 @@ Sono sottoposti per approvazione alla SEM:
 - d. il rilascio anticipato del permesso di domicilio in virtù dell’articolo 34 capoversi 3 e 4 LStrI;
 - e. il rilascio immediato del permesso di domicilio a professori;
 - f.[^7] il rilascio di un permesso di dimora in virtù dell’articolo 8 della Convenzione del 4 novembre 1950[^8] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali;
-- g.[^9] il rilascio di un permesso di dimora in sostituzione di un permesso di domicilio revocato (art. 63 cpv. 2 LStrI).
+- g.[^9] ...
 
 ###### Art. 4 Proroga del permesso di dimora in casi particolari
 
@@ -112,7 +112,7 @@ La presente ordinanza entra in vigore il 1° settembre 2015
 [^6]: Nuovo testo giusta il n. I dell’O del DFGP del 19 mar. 2018, in vigore dal 15 apr. 2018 (RU 2018 1237).
 [^7]: Introdotta dal n. I dell’O del DFGP del 19 mar. 2018, in vigore dal 15 apr. 2018 (RU 2018 1237).
 [^8]: RS 0.101
-[^9]: Introdotta dal n. I dell’O del DFGP del 28 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4743).
+[^9]: Introdotta dal n. I dell’O del DFGP del 28 ott. 2020 (RU 2020 4743). Abrogata dal n. I dell’O del DFGP del 6 apr. 2022, con effetto dal 1° mag. 2022 (RU 2022 238).
 [^10]: Nuovo testo giusta il n. I dell’O del DFGP del 19 mar. 2018, in vigore dal 15 apr. 2018 (RU 2018 1237).
 [^11]: Nuovo testo giusta il n. I dell’O del DFGP del 19 mar. 2018, in vigore dal 15 apr. 2018 (RU 2018 1237).
 [^12]: Nuovo testo giusta il n. I dell’O del DFGP del 19 mar. 2018, in vigore dal 15 apr. 2018 (RU 2018 1237).
