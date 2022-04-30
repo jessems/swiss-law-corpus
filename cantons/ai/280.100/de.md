@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "280.100"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2019-05-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/280.100/versions/1756/show_as_json"
+version: "2022-05-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/280.100/versions/2029/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/780"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 (EG SchKG)
 
-vom 28.04.1996 (Stand 01.05.2019)
+vom 28.04.1996 (Stand 01.05.2022)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton Appenzell I. Rh. bildet für die Durchführung der Schuldbetreibung zwei Betreibungskreise, nämlich
 
-- a) den Betreibungskreis Appenzell mit den Bezirken Appenzell, Schwende, Rüte, Schlatt-Haslen und Gonten;
+- a) \* den Betreibungskreis Appenzell mit den Bezirken Appenzell, Schwende-Rüte, Schlatt-Haslen und Gonten;
 - b) den Betreibungskreis Oberegg mit dem Bezirk Oberegg.
 
 <sup>2</sup> Die Betreibungsämter haben ihren Sitz in Appenzell bzw. Oberegg.
@@ -119,6 +119,7 @@ cGS -
 | 28.04.2019 | 01.05.2019 | Art. 7 | aufgehoben | 2019-6 |
 | 28.04.2019 | 01.05.2019 | Art. 9 Abs. 1 | geändert | 2019-6 |
 | 28.04.2019 | 01.05.2019 | Art. 11 Abs. 1 | geändert | 2019-6 |
+| 24.04.2022 | 01.05.2022 | Art. 1 Abs. 1, a) | geändert | 2022-14 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -126,6 +127,7 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 28.04.1996 | 01.01.1997 | Erstfassung | - |
 | Ingress | 27.04.2003 | 27.04.2003 | geändert | - |
+| Art. 1 Abs. 1, a) | 24.04.2022 | 01.05.2022 | geändert | 2022-14 |
 | Art. 3 Abs. 2 | 28.04.2019 | 01.05.2019 | eingefügt | 2019-6 |
 | Art. 3a | 28.04.2019 | 01.05.2019 | eingefügt | 2019-6 |
 | Art. 4 Abs. 1 | 28.04.2019 | 01.05.2019 | geändert | 2019-6 |
