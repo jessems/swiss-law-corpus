@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211430/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung der Lehrkräfte (LAV)
-vom 28.03.2007 (Stand 01.01.2022)
+vom 28.03.2007 (Stand 01.05.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 27 des Gesetzes vom 20. Januar 1993 über die Anstellung
@@ -92,10 +92,11 @@ Anstellungsbehörde
 Anstellungsbehörde für die Lehrkräfte und die Schulleitungen an den Volksschulen ist die Behörde nach Artikel 7 Absatz 2 LAG. *
 2
 
-Das Amt für Kindergarten, Volksschule und Beratung stellt an der Patientenschule im Inselspital die Schulleitung an. *
+Die Gesamtleiterinnen und Gesamtleiter bzw. die Direktorinnen und Direktoren stellen die Lehrkräfte an den kantonalen besonderen Volksschulen an. *
 3
 
-Die Schulleitungen der kantonalen Schule französischer Sprache und der Patientenschule im Inselspital stellen ihre jeweiligen Lehrkräfte an. *
+Die Schulleitung der kantonalen Schule französischer Sprache stellt ihre
+Lehrkräfte an. *
 4
 
 Das Mittelschul- und Berufsbildungsamt stellt an kantonalen Schulen der Sekundarstufe II und an den höheren Fachschulen die gesamtverantwortlichen
@@ -1701,9 +1702,26 @@ Lehrkräfte, deren Anstellungsverhältnis aufgrund einer Reorganisation vor
 dem Inkrafttreten dieser Änderung aufgelöst wird, werden bezüglich der Kriterien für eine Abgangsentschädigung nach bisherigem Recht behandelt. *
 
 430.251.0
-Bern, 28. März 2007
 
 36
+
+T3 Übergangsbestimmungen der Änderung vom 06.04.2022 *
+Art. T3-1 * Anwendbares Recht
+1
+Artikel 13 der Verordnung vom 8. Februar 2006 über die kantonalen
+pädagogischen und sozialpädagogischen Institutionen der Gesundheits-,
+Sozial- und Integrationsdirektion (PSIV)1) bleibt bis am 31. Juli 2024 anwendbar.
+Art. T3-2 * Lehrkräfte an kantonalen besonderen Volksschulen
+1
+Die Lehrkräfte an kantonalen besonderen Volksschulen, die am 1. Januar
+2023 nach der Personalgesetzgebung angestellt sind, werden ab dem 1. August 2024 nach der Gesetzgebung über die Anstellung der Lehrkräfte angestellt.
+
+Bern, 28. März 2007
+
+1)
+
+BSG 862.61
+
 Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
@@ -3364,6 +3382,11 @@ Beschluss
 01.09.2021
 10.11.2021
 10.11.2021
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
+06.04.2022
 
 44
 Inkrafttreten
@@ -3374,6 +3397,11 @@ Inkrafttreten
 01.11.2021
 01.01.2022
 01.01.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
 
 Element
 Art. 95 Abs. 1
@@ -3383,6 +3411,11 @@ Art. 96 Abs. 1
 Art. 97 Abs. 1
 Art. 45a Abs. 1
 Art. 91 Abs. 3
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Titel T3
+Art. T3-1
+Art. T3-2
 
 Änderung
 geändert
@@ -3392,6 +3425,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 21-067
@@ -3401,6 +3439,11 @@ BAG-Fundstelle
 21-067
 21-114
 21-114
+22-037
+22-037
+22-037
+22-037
+22-037
 
 45
 
@@ -3429,6 +3472,8 @@ Art. 5 Abs. 1
 Art. 5 Abs. 2
 Art. 5 Abs. 2
 Art. 5 Abs. 2
+Art. 5 Abs. 2
+Art. 5 Abs. 3
 Art. 5 Abs. 3
 Art. 5 Abs. 4
 Art. 5 Abs. 4
@@ -3448,8 +3493,6 @@ Art. 9 Abs. 2, a
 Art. 9 Abs. 2, b
 Art. 9 Abs. 2, b
 Art. 9 Abs. 3
-Art. 9 Abs. 4
-Art. 9 Abs. 5
 
 Beschluss
 28.03.2007
@@ -3473,7 +3516,9 @@ Beschluss
 07.11.2007
 10.01.2013
 01.09.2021
+06.04.2022
 07.11.2007
+06.04.2022
 07.11.2007
 10.01.2013
 26.02.2014
@@ -3492,8 +3537,6 @@ Beschluss
 26.02.2014
 01.09.2021
 26.02.2014
-26.02.2014
-10.01.2013
 
 Inkrafttreten
 01.08.2007
@@ -3517,7 +3560,9 @@ Inkrafttreten
 01.08.2008
 01.08.2013
 01.11.2021
+01.05.2022
 01.08.2008
+01.05.2022
 01.08.2008
 01.08.2013
 01.08.2014
@@ -3536,8 +3581,6 @@ Inkrafttreten
 01.08.2014
 01.11.2021
 01.08.2014
-01.08.2014
-01.08.2013
 
 Änderung
 Erstfassung
@@ -3561,7 +3604,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -3580,8 +3625,6 @@ geändert
 geändert
 geändert
 aufgehoben
-aufgehoben
-geändert
 
 BAG-Fundstelle
 07-57
@@ -3605,7 +3648,9 @@ BAG-Fundstelle
 08-9
 13-9
 21-067
+22-037
 08-9
+22-037
 08-9
 13-9
 14-31
@@ -3624,11 +3669,11 @@ BAG-Fundstelle
 14-31
 21-067
 14-31
-14-31
-13-9
 
 430.251.0
 Element
+Art. 9 Abs. 4
+Art. 9 Abs. 5
 Art. 9 Abs. 5
 Art. 9 Abs. 6
 Art. 10
@@ -3672,12 +3717,12 @@ Art. 27
 Art. 28 Abs. 1
 Art. 28 Abs. 1
 Art. 28 Abs. 1
-Art. 28 Abs. 2
-Art. 28 Abs. 2
 
 46
 Beschluss
 26.02.2014
+10.01.2013
+26.02.2014
 26.02.2014
 03.03.2010
 26.02.2014
@@ -3720,11 +3765,11 @@ Beschluss
 10.01.2013
 26.02.2014
 01.09.2021
-10.01.2013
-26.02.2014
 
 Inkrafttreten
 01.08.2014
+01.08.2013
+01.08.2014
 01.08.2014
 01.08.2010
 01.08.2014
@@ -3767,10 +3812,10 @@ Inkrafttreten
 01.08.2013
 01.08.2014
 01.11.2021
-01.08.2013
-01.08.2014
 
 Änderung
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -3814,11 +3859,11 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
 
 BAG-Fundstelle
 14-31
+13-9
+14-31
 14-31
 10-27
 14-31
@@ -3861,11 +3906,11 @@ BAG-Fundstelle
 13-9
 14-31
 21-067
-13-9
-14-31
 
 47
 Element
+Art. 28 Abs. 2
+Art. 28 Abs. 2
 Art. 28 Abs. 3
 Art. 28 Abs. 3
 Art. 29 Abs. 1
@@ -3909,11 +3954,11 @@ Art. 35 Abs. 4
 Art. 35 Abs. 4
 Art. 35 Abs. 5
 Art. 35a
-Art. 35a Abs. 1
-Art. 35a Abs. 2
 
 430.251.0
 Beschluss
+10.01.2013
+26.02.2014
 26.02.2014
 01.09.2021
 26.02.2014
@@ -3957,10 +4002,10 @@ Beschluss
 01.09.2021
 26.02.2014
 26.02.2014
-01.09.2021
-01.09.2021
 
 Inkrafttreten
+01.08.2013
+01.08.2014
 01.08.2014
 01.11.2021
 01.08.2015
@@ -4004,8 +4049,6 @@ Inkrafttreten
 01.11.2021
 01.08.2014
 01.08.2014
-01.11.2021
-01.11.2021
 
 Änderung
 geändert
@@ -4016,6 +4059,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -4051,10 +4096,10 @@ geändert
 geändert
 aufgehoben
 eingefügt
-geändert
-geändert
 
 BAG-Fundstelle
+13-9
+14-31
 14-31
 21-067
 14-31
@@ -4098,11 +4143,11 @@ BAG-Fundstelle
 21-067
 14-31
 14-31
-21-067
-21-067
 
 430.251.0
 Element
+Art. 35a Abs. 1
+Art. 35a Abs. 2
 Art. 36 Abs. 1
 Art. 36a
 Art. 37 Abs. 2
@@ -4146,11 +4191,11 @@ Art. 49 Abs. 3
 Art. 49 Abs. 3, d
 Art. 49 Abs. 4
 Art. 49 Abs. 5
-Art. 49 Abs. 6
-Art. 50 Abs. 1
 
 48
 Beschluss
+01.09.2021
+01.09.2021
 26.02.2014
 26.02.2014
 26.02.2014
@@ -4194,10 +4239,10 @@ Beschluss
 11.11.2020
 22.10.2014
 26.02.2014
-01.09.2021
-03.03.2010
 
 Inkrafttreten
+01.11.2021
+01.11.2021
 01.08.2014
 01.08.2014
 01.08.2014
@@ -4241,10 +4286,10 @@ Inkrafttreten
 01.01.2021
 01.01.2015
 01.08.2014
-01.11.2021
-01.08.2010
 
 Änderung
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -4288,10 +4333,10 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
 
 BAG-Fundstelle
+21-067
+21-067
 14-31
 14-31
 14-31
@@ -4335,11 +4380,11 @@ BAG-Fundstelle
 20-117
 14-96
 14-31
-21-067
-10-27
 
 49
 Element
+Art. 49 Abs. 6
+Art. 50 Abs. 1
 Art. 50 Abs. 1
 Art. 51 Abs. 3
 Art. 60 Abs. 3
@@ -4383,11 +4428,11 @@ Art. 75 Abs. 2
 Art. 75 Abs. 2
 Art. 75 Abs. 3
 Art. 75 Abs. 3
-Art. 76 Abs. 1
-Art. 78 Abs. 2
 
 430.251.0
 Beschluss
+01.09.2021
+03.03.2010
 10.01.2013
 01.09.2021
 10.01.2013
@@ -4431,10 +4476,10 @@ Beschluss
 01.09.2021
 03.03.2010
 01.09.2021
-01.09.2021
-03.03.2010
 
 Inkrafttreten
+01.11.2021
+01.08.2010
 01.08.2013
 01.11.2021
 01.08.2013
@@ -4478,8 +4523,6 @@ Inkrafttreten
 01.11.2021
 01.08.2010
 01.11.2021
-01.11.2021
-01.08.2010
 
 Änderung
 geändert
@@ -4489,32 +4532,32 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
-geändert
-geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -4529,6 +4572,8 @@ geändert
 geändert
 
 BAG-Fundstelle
+21-067
+10-27
 13-9
 21-067
 13-9
@@ -4572,11 +4617,11 @@ BAG-Fundstelle
 21-067
 10-27
 21-067
-21-067
-10-27
 
 430.251.0
 Element
+Art. 76 Abs. 1
+Art. 78 Abs. 2
 Art. 78 Abs. 2
 Art. 79 Abs. 2
 Art. 80 Abs. 1
@@ -4620,11 +4665,11 @@ Art. 93
 Art. 93 Abs. 1, a
 Art. 93 Abs. 2, a
 Titel 9.2c
-Art. 94
-Art. 94 Abs. 1
 
 50
 Beschluss
+01.09.2021
+03.03.2010
 10.01.2013
 01.09.2021
 01.09.2021
@@ -4668,10 +4713,10 @@ Beschluss
 10.01.2013
 10.01.2013
 26.02.2014
-26.02.2014
-26.02.2014
 
 Inkrafttreten
+01.11.2021
+01.08.2010
 01.08.2013
 01.11.2021
 01.11.2021
@@ -4715,8 +4760,6 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2015
-01.08.2015
-01.08.2015
 
 Änderung
 geändert
@@ -4734,38 +4777,40 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
 geändert
 geändert
 aufgehoben
+Titel geändert
 geändert
 geändert
 eingefügt
 Titel geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
+21-067
+10-27
 13-9
 21-067
 21-067
@@ -4809,11 +4854,11 @@ BAG-Fundstelle
 13-9
 13-9
 14-31
-14-31
-14-31
 
 51
 Element
+Art. 94
+Art. 94 Abs. 1
 Art. 94 Abs. 1, a
 Art. 94 Abs. 1, a
 Art. 94 Abs. 1, a
@@ -4841,6 +4886,9 @@ Art. T2-1 Abs. 4
 Art. T2-1 Abs. 5
 Art. T2-1 Abs. 6
 Art. T2-1 Abs. 7
+Titel T3
+Art. T3-1
+Art. T3-2
 Anhang 1
 Anhang 1
 Anhang 1
@@ -4854,14 +4902,11 @@ Anhang 1A
 Anhang 1A
 Anhang 2
 Anhang 2
-Anhang 2
-Anhang 3A
-Anhang 3A
-Anhang 3A
-Anhang 3A
 
 430.251.0
 Beschluss
+26.02.2014
+26.02.2014
 03.03.2010
 10.01.2013
 26.02.2014
@@ -4889,6 +4934,9 @@ Beschluss
 26.02.2014
 26.02.2014
 26.02.2014
+06.04.2022
+06.04.2022
+06.04.2022
 08.04.2009
 03.03.2010
 26.02.2014
@@ -4902,13 +4950,10 @@ Beschluss
 30.05.2018
 03.03.2010
 26.02.2014
-26.10.2016
-03.03.2010
-26.02.2014
-26.10.2016
-15.02.2017
 
 Inkrafttreten
+01.08.2015
+01.08.2015
 01.08.2010
 01.08.2013
 01.08.2015
@@ -4936,6 +4981,9 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.05.2022
+01.05.2022
+01.05.2022
 01.08.2009
 01.08.2010
 01.08.2014
@@ -4949,13 +4997,10 @@ Inkrafttreten
 01.08.2018
 01.08.2010
 01.08.2014
-01.08.2017
-01.08.2010
-01.08.2014
-01.08.2017
-01.08.2017
 
 Änderung
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -4983,6 +5028,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4991,11 +5039,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -5003,6 +5046,8 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+14-31
+14-31
 10-27
 13-9
 14-31
@@ -5030,6 +5075,9 @@ BAG-Fundstelle
 14-31
 14-31
 14-31
+22-037
+22-037
+22-037
 09-46
 10-27
 14-31
@@ -5043,14 +5091,14 @@ BAG-Fundstelle
 18-044
 10-27
 14-31
-16-071
-10-27
-14-31
-16-071
-17-010
 
 430.251.0
 Element
+Anhang 2
+Anhang 3A
+Anhang 3A
+Anhang 3A
+Anhang 3A
 Anhang 3B
 Anhang 4
 Anhang 4
@@ -5061,6 +5109,11 @@ Anhang 4
 
 52
 Beschluss
+26.10.2016
+03.03.2010
+26.02.2014
+26.10.2016
+15.02.2017
 26.02.2014
 18.09.2007
 28.05.2008
@@ -5070,6 +5123,11 @@ Beschluss
 19.09.2018
 
 Inkrafttreten
+01.08.2017
+01.08.2010
+01.08.2014
+01.08.2017
+01.08.2017
 01.08.2014
 01.01.2008
 01.08.2008
@@ -5086,8 +5144,18 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
+16-071
+10-27
+14-31
+16-071
+17-010
 14-31
 07-99
 08-63
