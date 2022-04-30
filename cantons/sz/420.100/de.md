@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.100"
 title: "Kantonales Energiegesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206651/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/219107/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17498"
 format: "pdf-layout"
 ---
@@ -21,13 +21,17 @@ beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 Zweck
+###### § 1[^3] Zweck
 
 <sup>1</sup> Dieses Gesetz dient dem Vollzug der Energiegesetzgebung des Bundes und legt die Grundlagen für eine kantonale Energiepolitik unter besonderer Berücksichtigung der Energienutzung in Gebäuden.
 
-<sup>2</sup> Es schafft günstige Rahmenbedingungen für eine sparsame und rationelle Energienutzung sowie für die Nutzung erneuerbarer Energien.
+<sup>2</sup> Es schafft günstige Rahmenbedingungen für eine effiziente, sparsame, wirtschaftliche und umweltverträgliche Energieversorgung und -nutzung.
 
 <sup>3</sup> Es fördert Massnahmen für eine ausreichende, breit gefächerte, wirtschaftliche und umweltverträgliche Energieversorgung.
+
+###### § 1a[^4] Ziel
+
+Der Kanton verfolgt das Ziel, bis 2050 bei den Wärmeerzeugungsanlagen für Heizung und Warmwasser in den Gebäuden keine fossilen Brennstoffe mehr zu nutzen.
 
 # II. Organisation
 
@@ -39,49 +43,132 @@ Der Regierungsrat überwacht den Vollzug dieses Gesetzes und erlässt die erford
 
 Das zuständige Departement nimmt für den Regierungsrat die Aufsicht über den Vollzug der Energiegesetzgebung und die Tätigkeit der damit beauftragten Behörden, Amtsstellen und Privaten wahr.
 
-###### § 4 Fachstelle
+###### § 4[^5] Fachstelle
 
 <sup>1</sup> Der Kanton führt eine Energiefachstelle.
 
-<sup>2</sup> Die Energiefachstelle berät Behörden, Fachleute und Private über die Möglichkeiten einer sparsamen und rationellen Energienutzung, über die Nutzung erneuerbarer Energien sowie über Vollzugsfragen und erfüllt die weiteren, ihr durch die Gesetzgebung zugewiesenen Aufgaben.
+<sup>2</sup> Die Energiefachstelle berät Behörden, Fachleute und Private über die Möglichkeiten einer effizienten, sparsamen, wirtschaftlichen und umweltverträglichen Energienutzung, über die Nutzung erneuerbarer Energien sowie über Vollzugsfragen und erfüllt die weiteren, ihr durch die Gesetzgebung zugewiesenen Aufgaben.
 
 ###### § 5 Baubewilligungsbehörde der Gemeinde
 
 Sofern nicht Bundesrecht oder kantonales Recht ein anderes Organ bezeichnen, vollzieht die Baubewilligungsbehörde der Gemeinde die Energiegesetzgebung.
 
-# III. Energiesparmassnahmen bei Bauten und Anlagen
+# III. Kantonale Energieplanung[^6]
 
-###### § 6 Grundanforderungen
+###### § 5a[^7] Inhalt
 
-<sup>1</sup> Neubauten, Umbauten und Umnutzungen sowie Anlagen zur Erzeugung, Nutzung und Verteilung von Energie sind so zu planen, auszuführen und zu betreiben, dass die Energie sparsam und rationell genutzt wird.
+Der Kanton führt eine Energieplanung. Diese:
 
-<sup>2</sup> Der Regierungsrat regelt die Einzelheiten in einer Verordnung. Er stützt sich dabei auf die Mustervorschriften der Kantone im Energiebereich (MuKEn) und kann Normen und Empfehlungen anerkannter Fachorganisationen verbindlich erklären.
+- a) enthält eine Beurteilung des aktuellen Bedarfs und Angebots an Energie im Kanton;
+- b) liefert im Bereich der Energieversorgung und -nutzung die Entscheidungsgrundlagen für Massnahmen der Raumplanung und der Projektierung von Anlagen;
+- c) dient den Gemeinden, Bezirken und den mit der Energieversorgung betrauten Unternehmen als Grundlage für ihre Energieplanung.
 
-<sup>3</sup> Er regelt insbesondere die Anforderungen an:
+###### § 5b[^8] Mitwirkung
 
-- a) den winterlichen Wärmeschutz der Gebäudehülle und die Berechnung des Standard-Wärmebedarfs für Raumheizung und Warmwasser;
-- b) die Gebäudetechnik sowie den Elektrizitätsbedarf für die Beleuchtung, Lüftung und Klimatisierung;
-- c) den Höchstanteil an nichterneuerbarer Energie beim zulässigen Wärmebedarf für Raumheizung und Warmwasser bei Neubauten und Erweiterungen von bestehenden Bauten;
-- d) den sommerlichen Wärmeschutz;
-- e) die Ausstellung des freiwilligen Gebäudeenergieausweises der Kantone (GEAK).
+Die Gemeinden, die Bezirke und die mit der Energieversorgung betrauten Unternehmen sowie weitere Energieversorger sind zur Mitwirkung verpflichtet. Sie liefern den zuständigen Behörden die für die Energieplanung und für den Vollzug dieses Gesetzes notwendigen Auskünfte.
+
+# IV. Energiesparmassnahmen bei Bauten und Anlagen[^9]
+
+## A. Wärmeschutz von Gebäuden[^10]
+
+###### § 6[^11] Anforderungen
+
+<sup>1</sup> Gebäude und gebäudetechnische Anlagen sind so zu erstellen, zu betreiben und zu unterhalten, dass der gesamte Energieverbrauch optimiert wird. Der winterliche und sommerliche Wärmeschutz, die gebäudetechnischen Anlagen und die Nutzung der Elektrizität in Gebäuden haben dem Stand der Technik zu entsprechen.
+
+<sup>2</sup> Die Minimalanforderungen an Gebäude und gebäudetechnische Anlagen gemäss Absatz 1 gelten unter Vorbehalt abweichender Regelungen für
+
+- a) Neubauten;
+- b) die Änderung von bestehenden Bauten;
+- c) die von einem Umbau oder einer Umnutzung betroffenen Bauteile;
+- d) Neuinstallation, Ersatz oder Änderung gebäudetechnischer Anlagen zur Aufbereitung und Verteilung von Wärme, Kälte, Warmwasser und Raumluft, auch wenn diese Massnahmen baurechtlich nicht bewilligungspflichtig sind.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten in einer Verordnung. Er kann Normen und Empfehlungen anerkannter Fachorganisationen verbindlich erklären.
 
 ###### § 7 Zusätzliche Massnahmen
 
 Werden zur Förderung der Energieeffizienz bei neuen und bestehenden Bauten bauliche Massnahmen getroffen, die sich auf die Berechnung des Nutzungsmasses auswirken, so werden die dafür erforderlichen Grundflächen gegenüber einer konventionellen Bauweise nicht angerechnet.
 
-###### § 8 Bauten zur Erfüllung öffentlicher Aufgaben
+###### § 8[^12] Vorbildfunktion der öffentlichen Hand
 
-Bauten zur Erfüllung von öffentlichen Aufgaben, die durch den Kanton subventioniert werden, haben die Anforderungen des Leitbildes Nachhaltiges Bauen des Kantons zu erfüllen.
+<sup>1</sup> Bauten zur Erfüllung von öffentlichen Aufgaben, die Eigentum des Kantons sind oder durch den Kanton subventioniert werden, haben nach Möglichkeit erhöhte Anforderungen an die Energienutzung zu erfüllen.
 
-###### § 9 Grossverbraucher
+<sup>2</sup> Der Regierungsrat legt dazu Standards fest.
+
+## B. Anforderung an gebäudetechnische Anlagen[^13]
+
+###### § 8a[^14] Ortsfeste elektrische Widerstandsheizungen
+
+<sup>1</sup> Die Neuinstallation ortsfester elektrischer Widerstandsheizungen zur Gebäudeheizung ist nicht zulässig.
+
+<sup>2</sup> Ebenfalls nicht zulässig ist der Ersatz von ortsfesten elektrischen Widerstandsheizungen mit Wasserverteilsystem durch eine ortsfeste elektrische Widerstandsheizung.
+
+<sup>3</sup> Der Regierungsrat bestimmt die Ausnahmen für Notheizungen und besondere Verhältnisse.
+
+###### § 8b[^15] Elektro-Wassererwärmer
+
+<sup>1</sup> Der Neueinbau oder Ersatz eines direkt elektrischen Erwärmers ist in Wohnbauten nur erlaubt, wenn das Warmwasser:
+
+- a) während der Heizperiode mit dem Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt wird, oder
+- b) zu mindestens 50% mittels erneuerbarer Energie oder Abwärme erwärmt wird.
+
+<sup>2</sup> Für den Ersatz von dezentralen Elektro-Wassererwärmern sind die Voraussetzungen von Absatz 1 nicht zu erfüllen.
+
+<sup>3</sup> Der Ersatz eines zentralen Elektro-Wassererwärmers ist meldepflichtig.
+
+###### § 8c[^16] Eigenstromerzeugung bei Neubauten
+
+<sup>1</sup> Neubauten haben einen Teil der benötigten Elektrizität selbst zu erzeugen.
+
+<sup>2</sup> Der Regierungsrat regelt Art und Umfang der Eigenstromerzeugung sowie die Ausnahmen. Zu berücksichtigen ist dabei die Energiebezugsfläche als Berechnungsgrundlage für die selbst zu erzeugende Elektrizität.
+
+###### § 8d[^17] Erneuerbare Wärme beim Wärmeerzeugerersatz
+
+<sup>1</sup> Bestehende Bauten mit Wohnnutzung sind beim Ersatz des Wärmeerzeugers so auszurüsten, dass der Anteil an nichterneuerbarer Energie höchstens 90% des massgebenden Bedarfs beträgt. Für die Festlegung der Standardlösung gilt ein massgebender Energiebedarf für Heizung und Warmwasser von 100 kWh pro m<sup>2</sup> und Jahr.
+
+<sup>2</sup> Der Ersatz eines Wärmeerzeugers setzt voraus, dass:
+
+- a) die fachgerechte Umsetzung einer Standardlösung gewährleistet ist;
+- b) gemäss GEAK die Klasse D bei der Gesamtenergieeffizienz erreicht ist;
+- c) im Meldeverfahren und bei Nachkontrollen der Nachweis erbracht wird, dass der Wärmeerzeuger während einer angenommenen Lebensdauer der Anlage von 20 Jahren zu wenigstens 20% mit einem erneuerbaren Brennstoff betrieben wird, der gemäss schweizerischem Treibhausgasinventar dem Sektor Gebäude angerechnet wird, oder
+- d) im Meldeverfahren Zertifikate über erneuerbare Energie abgegeben werden, die den Nachweis für eine angenommene Lebensdauer von 20 Jahren periodengerecht erbringen.
+
+<sup>3</sup> Die Energielieferanten stellen die Überprüfbarkeit der Zertifikate für die in ihrem Standardprodukt enthaltenen Anteile erneuerbarer Brennstoffe sicher und geben dem Departement auf Verlangen Einsicht.
+
+<sup>4</sup> Der Regierungsrat regelt die Berechnungsweise, die Standardlösungen, das Nachweisverfahren und die Ausnahmen, namentlich für Übergangslösungen und Härtefälle.
+
+###### § 8e[^18] Elektrische Energie in Gebäuden
+
+<sup>1</sup> Gebäude und Anlagen sowie damit zusammenhängende Ausstattungen und Ausrüstungen sind so zu planen und auszuführen, dass die Elektrizität sparsam und effizient genutzt wird.
+
+<sup>2</sup> Bei Neubauten, Umbauten und Umnutzungen von Dienstleistungs- und Gewerbebauten mit einer Energiebezugsfläche von mehr als 1000 m<sup>2</sup> muss die Einhaltung der festgelegten Werte nachgewiesen werden.
+
+<sup>3</sup> Der Regierungsrat legt das Nachweisverfahren und die einzuhaltenden Werte fest.
+
+###### § 8f[^19] Heizungen im Freien
+
+<sup>1</sup> Heizungen im Freien sind ausschliesslich mit erneuerbarer Energie oder nicht anders nutzbarer Abwärme zu betreiben.
+
+<sup>2</sup> Ausnahmen für den Bau, den Ersatz und die Änderung von Aussenheizungen können bewilligt werden, wenn:
+
+- a) die Sicherheit von Personen und Sachen oder der Schutz von technischen Einrichtungen den Betrieb einer Aussenheizung erfordert;
+- b) bauliche und betriebliche Massnahmen nicht ausführbar oder unverhältnismässig sind und
+- c) die Aussenheizung mit einer temperatur- und feuchtigkeitsabhängigen Regelung ausgerüstet ist.
+
+###### § 8g[^20] Beheizte Freiluftbäder
+
+<sup>1</sup> Der Bau und die Sanierung beheizter Freiluftbäder mit einem Inhalt von mehr als 8 m³ sowie der Ersatz und die wesentliche Änderung der technischen Einrichtungen zu deren Beheizung sind nur zulässig, wenn sie ausschliesslich mit erneuerbaren Energien oder nicht anderweitig nutzbarer Abwärme betrieben werden.
+
+<sup>2</sup> Elektrische Wärmepumpen dürfen zur Beheizung von Freiluftbädern eingesetzt werden, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste vorhanden ist.
+
+###### § 9[^21] Grossverbraucher
 
 <sup>1</sup> Grossverbraucher mit einem jährlichen Wärmeverbrauch von mehr als 5 GWh oder einem jährlichen Elektrizitätsverbrauch von mehr als 0.5 GWh können vom zuständigen Departement verpflichtet werden, ihren Energieverbrauch zu analysieren und zumutbare Massnahmen zur Verbrauchsoptimierung zu realisieren.
 
 <sup>2</sup> Die aufgrund einer Verbrauchsanalyse zu realisierenden Massnahmen sind für Grossverbraucher zumutbar, wenn sie dem Stand der Technik entsprechen sowie über die Nutzungsdauer der Investition wirtschaftlich und nicht mit wesentlichen betrieblichen Nachteilen verbunden sind.
 
-<sup>3</sup> Absatz 1 ist nicht anwendbar für Grossverbraucher, die sich verpflichten, individuell oder in einer Gruppe vom zuständigen Departement vorgegebene Ziele für die Entwicklung des Energieverbrauchs einzuhalten.
+<sup>3</sup> Absatz 1 ist nicht anwendbar für Grossverbraucher, die sich verpflichten, individuell oder in einer Gruppe mit der zuständigen Behörde vereinbarte Ziele für die Entwicklung des Energieverbrauchs einzuhalten.
 
-<sup>4</sup> Grossverbraucher, die individuell oder in einer Gruppe Zielvereinbarungen abschliessen, können für die Dauer dieser Zielvereinbarung von der Einhaltung der §§ 6 bis 10 entbunden werden. Das zuständige Departement kann die Vereinbarung aufheben, wenn die Verbrauchsziele nicht eingehalten werden.
+<sup>4</sup> Grossverbraucher, die individuell oder in einer Gruppe Zielvereinbarungen abschliessen, können für die Dauer dieser Zielvereinbarung von der Einhaltung der §§ 6 bis 8 und § 10 entbunden werden. Das zuständige Departement kann die Vereinbarung aufheben, wenn die Verbrauchsziele nicht eingehalten werden.
 
 ###### § 10 Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
 
@@ -104,45 +191,49 @@ Bauten zur Erfüllung von öffentlichen Aufgaben, die durch den Kanton subventio
 
 <sup>4</sup> Der Betrieb von Elektrizitätserzeugungsanlagen mit erneuerbaren festen oder flüssigen Brennstoffen ist nur zulässig, wenn die dabei entstehende Wärme fachgerecht und weitgehend genutzt wird.
 
-###### § 12 Ausnahmen
+## C. Ausnahmen und Erleichterungen[^22]
 
-<sup>1</sup> Die zuständige Bewilligungsbehörde kann Ausnahmen oder Erleichterungen von den Bestimmungen dieses Gesetzes oder von den Ausführungsvorschriften bewilligen, wenn:
+###### § 12[^23]
 
-- a) sonst eine unzumutbare Härte einträte,
-- b) keine überwiegenden öffentlichen Interessen entgegenstehen, und
-- c) Art, Zweckbestimmung oder Dauer der Bauten und Anlage eine Abweichung nahelegen.
+<sup>1</sup> Die zuständige Bewilligungsbehörde kann Ausnahmen oder Erleichterungen von den Bestimmungen dieses Gesetzes oder von den Ausführungsvorschriften bewilligen, wenn besondere Verhältnisse vorliegen, die sonst zu unzumutbaren Härtefällen führen würden und dies mit den öffentlichen Interessen vereinbar ist.
 
 <sup>2</sup> Die Ausnahmebewilligung kann mit Bedingungen und Auflagen verknüpft und befristet werden.
 
-# IV. Fördermassnahmen
+# V. Fördermassnahmen[^24]
 
-###### § 13 Beratung, Aus- und Weiterbildung
+###### § 13[^25] Beratung, Aus- und Weiterbildung
 
-<sup>1</sup> Der Kanton und die Gemeinden informieren und beraten die Bevölkerung über den sparsamen, rationellen und umweltschonenden Einsatz von Energie sowie die Nutzung von erneuerbaren Energien. Sie können mit aussenstehenden Fachleuten und privaten Organisationen zusammenarbeiten.
+<sup>1</sup> Der Kanton und die Gemeinden informieren und beraten die Bevölkerung über den effizienten, sparsamen, wirtschaftlichen und umweltverträglichen Einsatz von Energie sowie die Nutzung von erneuerbaren Energien.
 
 <sup>2</sup> Der Kanton fördert die Aus- und Weiterbildung in Energiefragen im Sinne der Zielsetzungen dieses Gesetzes.
 
-###### § 14 Förderprogramm
+###### § 14[^26] Förderprogramm
 
-<sup>1</sup> Der Kanton fördert Massnahmen zur sparsamen und rationellen Energienutzung sowie zur Nutzung von erneuerbaren Energien und Abwärme, sofern der Bund diese mit Globalbeiträgen nach EnG[^3] unterstützt.
+<sup>1</sup> Der Kanton fördert im Rahmen der verfügbaren Mittel die effiziente, sparsame, wirtschaftliche und umweltverträgliche Energieversorgung und -nutzung.
 
-<sup>2</sup> Insbesondere fördert der Kanton die Umstellung des Gebäudewärmebezugs von nichterneuerbarer Energie auf erneuerbare Energie oder Abwärme mit einem Pauschalbeitrag.
+<sup>2</sup> Er fördert insbesondere folgende Massnahmen:
 
-###### § 15[^4] Finanzierung
+- a) effiziente Energienutzung;
+- b) Nutzung von erneuerbaren Energien und Abwärme;
+- c) Aus- und Weiterbildung sowie Information und Beratung im Energiebereich.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
+
+###### § 15[^27] Finanzierung
 
 <sup>1</sup> Die Förderung nach § 14 wird aus Beiträgen des Bundes, des Kantons und Dritter finanziert.
 
-<sup>2</sup> Der Kanton stellt für die Förderung jährlich 2.5 Mio. Franken zur Verfügung.
+<sup>2</sup> Der Kanton stellt für die Förderung des Gebäudeprogramms jährlich 2.5 Mio. Franken zur Verfügung.
 
 <sup>3</sup> Der Beitrag nach Abs. 2 ist auf vier Jahre befristet. Der Kantonsrat kann eine Verlängerung für jeweils vier weitere Jahre beschliessen.
 
-# V. Verfahrens- und Strafbestimmungen
+# VI. Verfahrens- und Strafbestimmungen[^28]
 
 ###### § 16 Grundsatz
 
 <sup>1</sup> Werden Massnahmen nach diesem Gesetz im Zusammenhang mit dem Errichten oder Ändern von Bauten umgesetzt, richtet sich das Baubewilligungsverfahren nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
-<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz.[^5]
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz.[^29]
 
 ###### § 17 Energienachweis
 
@@ -170,15 +261,15 @@ Der Regierungsrat kann mit anderen Kantonen die gemeinsame Erfüllung oder die �
 
 ###### § 21 Strafbestimmungen
 
-Widerhandlungen gegen dieses Gesetz oder seine Ausführungsbestimmungen werden nach den Strafbestimmungen des Planungs- und Baugesetzes[^6] verfolgt.
+Widerhandlungen gegen dieses Gesetz oder seine Ausführungsbestimmungen werden nach den Strafbestimmungen des Planungs- und Baugesetzes[^30] verfolgt.
 
-# VI. Schlussbestimmungen
+# VII. Schlussbestimmungen[^31]
 
 ###### § 22 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über das Energiesparen bei Bauten und Anlagen (ESpV) vom 15. Dezember 1993[^7] wird aufgehoben.
+<sup>1</sup> Die Verordnung über das Energiesparen bei Bauten und Anlagen (ESpV) vom 15. Dezember 1993[^32] wird aufgehoben.
 
-<sup>2</sup> Das Planungs- und Baugesetz vom 14. Mai 1987[^8] wird wie folgt geändert:
+<sup>2</sup> Das Planungs- und Baugesetz vom 14. Mai 1987[^33] wird wie folgt geändert:
 
 § 24 Abs. 2 und 3
 
@@ -186,21 +277,52 @@ Widerhandlungen gegen dieses Gesetz oder seine Ausführungsbestimmungen werden n
 
 <sup>3</sup> Vorteile im Sinne von Abs. 2 liegen namentlich vor, wenn eine besonders grosszügige und zweckmässige Anlage der Frei-, Spiel- und Abstellflächen vorgesehen ist, preisgünstiger Wohnraum für Familien geschaffen wird, die Bauten sich gut in die Umgebung einfügen, ein gutes Gesamtbild ergeben, dank verdichtetem Bauen wenig Land verbrauchen und sich architektonisch besonders auszeichnen oder andere im öffentlichen Interesse liegende Mehrleistungen ausgewiesen werden.
 
-###### § 23[^9] Referendum, Publikation, Inkrafttreten
+###### § 22a Übergangsbestimmungen zur Änderung vom 24. Juni 2021
+
+<sup>1</sup> Bestehende ortsfeste elektrische Widerstandsheizungen mit Warmwasserverteilsystem sind bis 2050 zu ersetzen.
+
+<sup>2</sup> Bestehende zentrale Wassererwärmer bei Wohnnutzungen, die ausschliesslich direkt elektrisch beheizt werden, sind bis 2050 durch Anlagen zu ersetzen oder Einrichtungen zu ergänzen, die den Anforderungen dieses Gesetzes entsprechen.
+
+###### § 23[^34] Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^10]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^35]
 
-[^1]: GS 22-77 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Juni 2020 (Gegenvorschlag zur Initiative «Geld zurück in den Kanton Schwyz», GS 26-17).
+[^1]: GS 22-77 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. Juni 2020 (Gegenvorschlag zur Initiative «Geld zurück in den Kanton Schwyz», GS 26-17) und vom 24. Juni 2021 (GS 26-51).
 [^2]: Angenommen in der Volksabstimmung vom 29. November 2009 mit 31 104 Ja gegen 14 789 Nein (Abl 2009 2725). Änderungen vom 25. Juni 2020 in der Volksabstimmung vom 29. November 2020 angenommen mit 28 637 Ja gegen 17 410 Nein (Abl 2020 2996).
-[^3]: SR 730.0.
-[^4]: Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 25. Juni 2020.
-[^5]: SRSZ 234.110.
-[^6]: SRSZ 400.100.
-[^7]: SRSZ 420.110; GS 18-363.
-[^8]: SRSZ 400.100; GS 17-685.
-[^9]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
-[^10]: Am 1. April 2010 in Kraft getreten (Abl 2010 450); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Juni 2020 am 1. Januar 2021 (Abl 2021 2) in Kraft getreten.
+[^3]: Abs. 2 in der Fassung vom 24. Juni 2021.
+[^4]: Neu eingefügt am 24. Juni 2021.
+[^5]: Abs. 2 in der Fassung vom 24. Juni 2021.
+[^6]: Haupttitel neu eingefügt am 24. Juni 2021.
+[^7]: Neu eingefügt am 24. Juni 2021.
+[^8]: Neu eingefügt am 24. Juni 2021.
+[^9]: Haupttitel in der Fassung vom 24. Juni 2021.
+[^10]: Untertitel neu eingefügt am 24. Juni 2021.
+[^11]: Überschrift, Abs. 1 bis 3 in der Fassung vom 24. Juni 2021.
+[^12]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 24. Juni 2021.
+[^13]: Untertitel neu eingefügt am 24. Juni 2021.
+[^14]: Neu eingefügt am 24. Juni 2021.
+[^15]: Neu eingefügt am 24. Juni 2021.
+[^16]: Neu eingefügt am 24. Juni 2021.
+[^17]: Neu eingefügt am 24. Juni 2021.
+[^18]: Neu eingefügt am 24. Juni 2021.
+[^19]: Neu eingefügt am 24. Juni 2021.
+[^20]: Neu eingefügt am 24. Juni 2021.
+[^21]: Abs. 3 und 4 in der Fassung vom 24. Juni 2021.
+[^22]: Untertitel neu eingefügt am 24. Juni 2021.
+[^23]: Überschrift aufgehoben am und Abs. 1 in der Fassung vom 24. Juni 2021.
+[^24]: Haupttitel in der Fassung vom 24. Juni 2021.
+[^25]: Abs. 1 in der Fassung vom 24. Juni 2021.
+[^26]: Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 24. Juni 2021.
+[^27]: Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 25. Juni 2020, Abs. 2 in der Fassung vom 24. Juni 2021.
+[^28]: Haupttitel in der Fassung vom 24. Juni 2021.
+[^29]: SRSZ 234.110.
+[^30]: SRSZ 400.100.
+[^31]: Haupttitel in der Fassung vom 24. Juni 2021.
+[^32]: SRSZ 420.110; GS 18-363.
+[^33]: SRSZ 400.100; GS 17-685.
+[^34]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^35]: Am 1. April 2010 in Kraft getreten (Abl 2010 450); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. Juni 2020 am 1. Januar 2021 (Abl 2021 2) und vom 24. Juni 2021 am 1. Mai 2022 (Abl 2022 690) in Kraft getreten.
