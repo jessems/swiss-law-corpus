@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.2"
 title: "Direktionsverordnung über die Berechtigungen der Direktion für Inneres und Justiz für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213582/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215427/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33622"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Berechtigungen der Direktion für Inneres und Justiz für die
 zentralen Personendatensammlungen (PDS DV DIJ)
-vom 24.09.2021 (Stand 01.02.2022)
+vom 24.09.2021 (Stand 01.05.2022)
 
 Die Direktion für Inneres und Justiz des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1), Artikel
@@ -95,19 +95,23 @@ Beschluss
 24.09.2021
 20.12.2021
 20.12.2021
+31.03.2022
 
 Inkrafttreten
 01.11.2021
 01.02.2022
 01.02.2022
+01.05.2022
 
 Element
 Erlass
 Anhang 1
 Anhang 2
+Anhang 1
 
 Änderung
 Erstfassung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -115,6 +119,7 @@ BAG-Fundstelle
 21-083
 22-001
 22-001
+22-032
 
 152.053.2
 
@@ -124,26 +129,31 @@ BAG-Fundstelle
 Element
 Erlass
 Anhang 1
+Anhang 1
 Anhang 2
 
 Beschluss
 24.09.2021
 20.12.2021
+31.03.2022
 20.12.2021
 
 Inkrafttreten
 01.11.2021
 01.02.2022
+01.05.2022
 01.02.2022
 
 Änderung
 Erstfassung
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 21-083
 22-001
+22-032
 22-001
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
@@ -224,7 +234,7 @@ Basisprofil
 Anhang 1 zu Artikel 2 Absatz 2 Buchstabe a
 152.053.2-A1
 
-(01.02.2022)
+(01.05.2022)
 
 Berechtigungsregeln der DIJ für die GERES-Plattform
 
@@ -323,6 +333,8 @@ X
 X
 
 Personenstatus (aktiv, weggezogen, verstorben)
+Meldeverhältnis (Niederlassung, Aufenthalt,
+anderer Wohnsitz)
 
 5 J.
 Kt.
@@ -341,9 +353,6 @@ Alle
 Alle
 
 Art. 14 KDSG, gesperrte Personen einsehen
-
-Meldeverhältnis (Niederlassung, Aufenthalt,
-anderer Wohnsitz)
 
 Konfession
 Staatsangehörigkeit
@@ -395,36 +404,9 @@ Basisprofil
 3
 152.053.2-A1
 
-Geschlecht
+GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
+GERES V
 
-Staatsangehörigkeit
-
-Personenstatus (aktiv, weggezogen, verstorben)
-Alle
-
-Alle
-
-X
-
-X
-
-5 J.
-
-Kt.
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Alle
-
-Standardprofil 11: Haushalt
-
-2.2 Systeme Antragsrecht: Applikationsverantwortliche und Stellvertretung ASV
 2.2.1 EVOK
 - Bezug von Personendaten via GERES-Webservice
 zur vollständigen Abbildung von Personendossiers,
@@ -433,73 +415,51 @@ da in der Applikation u.a. Namen und Adressinformationen weder persistent gespei
 etc.)
 - Entwicklung, Wartung, Betrieb und Support:
 DV Bern AG (siehe Ziff. 2.3.1)
-
 X
-
 X
-
 X
-
 X
-
 X
-
 X
-
 X
-
-2.3 Beauftragte Antragsrecht: Applikationsverantwortliche und Stellvertretung ASV (Auftraggeber)
-2.3.1 DV Bern AG
-- Auftrag: Entwicklung, Wartung, Betrieb und Support
-von EVOK
-- Berechtigte: Business Analyst, Software-Entwickler
-
 X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Art. 14 KDSG, gesperrte Personen einsehen
 
 Alter
+Geschlecht
 
+5 J.
+Kt.
+Alle
 Alle
 
+Personenstatus (aktiv, weggezogen, verstorben)
 Meldeverhältnis (Niederlassung, Aufenthalt,
 anderer Wohnsitz)
 
-Datenraum
-
 Alle
+Alle
+Alle
+
+Art. 14 KDSG, gesperrte Personen einsehen
+
+Staatsangehörigkeit
 
 Konfession
 
-Historisierung
-
-Alle
+Datenraum
 
 Mutationsrecht
+Historisierung
 
-Kt.
+X
 
 Standardprofil 12: Ausweis- und Schriftensperre
 
-5 J.
+Standardprofil 11: Haushalt
 
 Standardprofil 10: Konfession
-X
 
 Standardprofil 9: Eltern-/Kindbeziehungen
-X
 
 Standardprofil 8: KS-Massnahmen
 
@@ -507,23 +467,22 @@ Standardprofil 7: ES-Massnahmen
 
 Standardprofil 6: ZEMIS-Nummer
 
+2.2 Systeme Antragsrecht: Applikationsverantwortliche und Stellvertretung ASV
+
 Standardprofil 5: Ausländerrecht
 
+Standardprofil 4: Bevölkerungsbewegung
+
 Standardprofil 3: Zivilstandsangaben
+
+Standardprofil 2: Heimatort / Staatsangehörigkeit
 
 Standardprofil 1: AHV - Nummer
 
 Basisprofil
 
-GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
-GERES V
-
-Standardprofil 4: Bevölkerungsbewegung
-
-152.053.2-A1
-Standardprofil 2: Heimatort / Staatsangehörigkeit
-
 4
+152.053.2-A1
 
 3 Grundbuchämter
 3.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Leitung und Stellvertretung kantonales Grundbuchamt; Delegation an Leitungen der regionalen Ämter bzw. Dienststellen-Leiterinnen und Leiter
@@ -621,19 +580,20 @@ Standardprofil 6: ZEMIS-Nummer
 
 Standardprofil 5: Ausländerrecht
 
-Standardprofil 3: Zivilstandsangaben
+Standardprofil 4: Bevölkerungsbewegung
 
-Standardprofil 1: AHV - Nummer
+Standardprofil 3: Zivilstandsangaben
 
 Basisprofil
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
 GERES V
 
-Standardprofil 4: Bevölkerungsbewegung
+Standardprofil 2: Heimatort / Staatsangehörigkeit
 
 152.053.2-A1
-Standardprofil 2: Heimatort / Staatsangehörigkeit
+
+Standardprofil 1: AHV - Nummer
 
 5
 
@@ -646,35 +606,66 @@ Zweck: Erfüllung der gesetzlichen Aufgaben
 Zweck: Erfüllung der gesetzlichen Aufgaben
 x
 x
+x
+x
+x
+x
+x
+x
+x
 
 x
 x
 x
+x
+x
+x
+x
+x
+x
 
-4 Regierungsstatthalterämter
+Konfession
+Staatsangehörigkeit
 
-4.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Regierungsstatthalterinnen und Regierungsstatthalter sowie Stellvertretung
-
-Art. 14 KDSG, gesperrte Personen einsehen
-
+Personenstatus (aktiv, weggezogen, verstorben)
 Meldeverhältnis (Niederlassung, Aufenthalt,
 anderer Wohnsitz)
 
-Personenstatus (aktiv, weggezogen, verstorben)
+5 J.
+Kt.
+Alle
+Alle
+Alle
+Alle
+Alle
+Alle
 
-Staatsangehörigkeit
+5 J.
+Kt.
+Alle
+Alle
+Alle
+Alle
+Alle
+Alle
 
-Konfession
+Art. 14 KDSG, gesperrte Personen einsehen
 
 Geschlecht
 
+Mutationsrecht
+
 Alter
+
+4.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Regierungsstatthalterinnen und Regierungsstatthalter sowie Stellvertretung
 
 Datenraum
 
+4 Regierungsstatthalterämter
+
 Historisierung
 
-Mutationsrecht
+x
 
 Standardprofil 12: Ausweis- und Schriftensperre
 
@@ -715,27 +706,36 @@ der Geschäftsverwaltung Evidence
 1st Level Support
 x
 x
-
-4.2 Beauftragte Antragsrecht: Geschäftsleitung der Regierungsstatthalterinnen und Regierungsstatthalter
-
+x
+x
+x
+x
+x
+x
+x
 x
 
-Art. 14 KDSG, gesperrte Personen einsehen
+Datenraum
 
+Alter
+Geschlecht
+Konfession
+Staatsangehörigkeit
+
+Personenstatus (aktiv, weggezogen, verstorben)
 Meldeverhältnis (Niederlassung, Aufenthalt,
 anderer Wohnsitz)
 
-Personenstatus (aktiv, weggezogen, verstorben)
+5 J.
+Kt.
+Alle
+Alle
+Alle
+Alle
+Alle
+Alle
 
-Staatsangehörigkeit
-
-Konfession
-
-Geschlecht
-
-Alter
-
-Datenraum
+Art. 14 KDSG, gesperrte Personen einsehen
 
 Historisierung
 
@@ -744,6 +744,8 @@ Mutationsrecht
 Standardprofil 12: Ausweis- und Schriftensperre
 
 Standardprofil 11: Haushalt
+
+4.2 Beauftragte Antragsrecht: Geschäftsleitung der Regierungsstatthalterinnen und Regierungsstatthalter
 
 Standardprofil 10: Konfession
 
@@ -800,6 +802,8 @@ Konfession
 Staatsangehörigkeit
 
 Personenstatus (aktiv, weggezogen, verstorben)
+Meldeverhältnis (Niederlassung, Aufenthalt,
+anderer Wohnsitz)
 
 5 J.
 Kt
@@ -811,9 +815,6 @@ Alle
 Alle
 
 Art. 14 KDSG, gesperrte Personen einsehen
-
-Meldeverhältnis (Niederlassung, Aufenthalt,
-anderer Wohnsitz)
 
 Alter
 
@@ -882,15 +883,14 @@ Alle
 Alle
 
 Personenstatus (aktiv, weggezogen, verstorben)
+Meldeverhältnis (Niederlassung, Aufenthalt,
+anderer Wohnsitz)
 
 Alle
 Alle
 Alle
 
 Art. 14 KDSG, gesperrte Personen einsehen
-
-Meldeverhältnis (Niederlassung, Aufenthalt,
-anderer Wohnsitz)
 
 Staatsangehörigkeit
 
@@ -952,6 +952,8 @@ x
 Staatsangehörigkeit
 
 Personenstatus (aktiv, weggezogen, verstorben)
+Meldeverhältnis (Niederlassung, Aufenthalt,
+anderer Wohnsitz)
 
 Kt.
 Alle
@@ -962,9 +964,6 @@ Alle
 Alle
 
 Art. 14 KDSG, gesperrte Personen einsehen
-
-Meldeverhältnis (Niederlassung, Aufenthalt,
-anderer Wohnsitz)
 
 Konfession
 
@@ -1021,10 +1020,12 @@ Stellungnahmen der Datenschutzaufsichtsstelle
 Datum Version
 14.09.2021
 01.02.2022
+01.05.2022
 
 Datum Stellungnahme
 14.09.2021
 09.12.2021
+31.03.2022
 
 1
 

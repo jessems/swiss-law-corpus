@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.2"
 title: "Direktionsverordnung über die Berechtigungen der Direktion für Inneres und Justiz für die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213582/fr"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215427/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33622"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur les droits d'accès aux fichiers centralisés de données personnelles
 délivrés par la Direction de l'intérieur et de la justice (FDP OD DIJ)
-du 24.09.2021 (état au 01.02.2022)
+du 24.09.2021 (état au 01.05.2022)
 
 La Direction de l'intérieur et de la justice du canton de Berne,
 vu l'article 8 de la loi du 10 mars 2020 sur les fichiers centralisés de données
@@ -96,11 +96,13 @@ Décision
 24.09.2021
 20.12.2021
 20.12.2021
+31.03.2022
 
 Entrée en vigueur
 01.11.2021
 01.02.2022
 01.02.2022
+01.05.2022
 
 Elément
 
@@ -111,14 +113,17 @@ Référence ROB
 Texte législatif
 Annexe 1
 Annexe 2
+Annexe 1
 
 première version
+Contenu modifié
 Contenu modifié
 Contenu modifié
 
 21-083
 22-001
 22-001
+22-032
 
 152.053.2
 
@@ -131,15 +136,18 @@ Décision
 
 Texte législatif
 Annexe 1
+Annexe 1
 Annexe 2
 
 24.09.2021
 20.12.2021
+31.03.2022
 20.12.2021
 
 Entrée en vigueur
 01.11.2021
 01.02.2022
+01.05.2022
 01.02.2022
 
 Modification
@@ -149,9 +157,11 @@ Référence ROB
 première version
 Contenu modifié
 Contenu modifié
+Contenu modifié
 
 21-083
 22-001
+22-032
 22-001
 
 Profils et fonctionnalités GERES
@@ -237,7 +247,7 @@ Profil de base
 Annexe 1 à l’article 2, alinéa 2, lettre a
 152.053.2-A1
 
-(état au 01.02.2022)
+(état au 01.05.2022)
 
 Réglementation de la DIJ des droits d’accès à la plateforme GERES
 
@@ -307,9 +317,9 @@ Profil de base
 2
 152.053.2-A1
 
-Profils et fonctionnalités GERES
-selon les annexes 1 et 2
-O GERES
+2 Office des assurances sociales (OAS)
+
+2.1 Demande de droits pour le personnel: direction au sein de l’OAS et sa suppléance
 
 2.1.1 Personnel du domaine de l’assurance obligatoire des soins (suppléance comprise)
 But: contrôle du respect de l’obligation de contracter
@@ -323,21 +333,20 @@ X
 X
 X
 X
-
-X
-X
-X
-X
-X
 X
 
 X
-
+X
+X
+X
+X
+X
 X
 
-2.1 Demande de droits pour le personnel: direction au sein de l’OAS et sa suppléance
+Statut des personnes (active, partie, décédée)
+Relation d'annonce (établissement, séjour, autre
+domicile)
 
-X
 5
 canton
 tous
@@ -357,11 +366,6 @@ tous
 Art. 14 LCPD, accès aux données des personnes
 bloquées
 
-Relation d'annonce (établissement, séjour, autre
-domicile)
-
-Statut des personnes (active, partie, décédée)
-
 Nationalité
 
 Confession
@@ -374,7 +378,7 @@ Droit de modification
 
 Sexe
 
-2 Office des assurances sociales (OAS)
+X
 
 Age
 
@@ -393,10 +397,6 @@ Profil standard 8: mesures de protection de l'enfant
 Profil standard 7: mesures de protection de
 l'adulte
 
-Profil standard 6: numéro SYMIC
-
-Profil standard 5: droit des étrangers
-
 Profil standard 4: mouvement de population
 
 Profil standard 3: état civil
@@ -405,42 +405,20 @@ Profil standard 2: lieu d'origine / nationalité
 
 Profil standard 1: numéro AVS
 
+Profil standard 6: numéro SYMIC
+
+Profils et fonctionnalités GERES
+selon les annexes 1 et 2
+O GERES
+Profil standard 5: droit des étrangers
+
 Profil de base
 
 3
 152.053.2-A1
 
-X
-
-X
-
-5
-
-canton
-
-tous
-
-tous
-
-toutes
-
-tous
-
-tous
-
-X
-
-X
-
-5
-
-canton
-
-tous
-
-tous
-
-toutes
+Relation d'annonce (établissement, séjour, autre
+domicile)
 
 tous
 
@@ -472,37 +450,28 @@ X
 
 X
 
-2.3 Demande de droit pour le mandataire: responsable de l’application pour l’OAS et sa suppléance (mandant)
-2.3.1 DV Bern SA
-- Mandat: développement, maintenance et exploitation d’EVOK et assistance technique
-- Ayants droit: analystes d’affaires, ingénieurs en
-développement logiciel
-
 X
 
 X
 
-X
+5
 
-X
+canton
 
-X
-
-X
-
-X
+toutes
 
 Art. 14 LCPD, accès aux données des personnes
 bloquées
 
-Relation d'annonce (établissement, séjour, autre
-domicile)
-
 Statut des personnes (active, partie, décédée)
+
+tous
 
 Nationalité
 
 Sexe
+
+tous
 
 Confession
 
@@ -531,9 +500,9 @@ Profil standard 6: numéro SYMIC
 
 Profil standard 5: droit des étrangers
 
-Profil standard 3: état civil
+Profil standard 4: mouvement de population
 
-Profil standard 1: numéro AVS
+Profil standard 3: état civil
 
 Profil de base
 
@@ -541,16 +510,68 @@ Profils et fonctionnalités GERES
 selon les annexes 1 et 2
 O GERES
 
-Profil standard 4: mouvement de population
+Profil standard 2: lieu d'origine / nationalité
 
 152.053.2-A1
-Profil standard 2: lieu d'origine / nationalité
+
+Profil standard 1: numéro AVS
 
 4
 
 Profils et fonctionnalités GERES
 selon les annexes 1 et 2
 O GERES
+Art. 14 LCPD, accès aux données des personnes
+bloquées
+
+Relation d'annonce (établissement, séjour, autre
+domicile)
+
+Statut des personnes (active, partie, décédée)
+
+Nationalité
+
+Confession
+
+Sexe
+
+Age
+
+Etendue territoriale des données
+
+Historisation
+
+Droit de modification
+
+Profil standard 12: saisie des documents d'identité et autres documents officiels
+
+Profil standard 11: ménage
+
+Profil standard 10: confession
+
+Profil standard 9: lien parents / enfants
+
+Profil standard 8: mesures de protection de l'enfant
+
+Profil standard 7: mesures de protection de
+l'adulte
+
+Profil standard 6: numéro SYMIC
+
+Profil standard 5: droit des étrangers
+
+Profil standard 4: mouvement de population
+
+Profil standard 3: état civil
+
+Profil standard 2: lieu d'origine / nationalité
+
+Profil standard 1: numéro AVS
+
+Profil de base
+
+5
+152.053.2-A1
 
 3 Bureaux du registre foncier
 
@@ -586,57 +607,11 @@ tes
 tes
 modifications dans la GCP
 
-Art. 14 LCPD, accès aux données des personnes
-bloquées
-
-Relation d'annonce (établissement, séjour, autre
-domicile)
-
-Statut des personnes (active, partie, décédée)
-
-Nationalité
-
-Confession
-
-Sexe
-
-Age
-
-Etendue territoriale des données
-
-Historisation
-
-Droit de modification
-
-Profil standard 12: saisie des documents d'identité et autres documents officiels
-
-Profil standard 11: ménage
-
-Profil standard 10: confession
-
-Profil standard 9: lien parents / enfants
-
-Profil standard 8: mesures de protection de l'enfant
-
 Profil standard 7: mesures de protection de
 l'adulte
-
-Profil standard 6: numéro SYMIC
-
-Profil standard 5: droit des étrangers
-
-Profil standard 4: mouvement de population
-
-Profil standard 3: état civil
-
-Profil standard 2: lieu d'origine / nationalité
-
-Profil standard 1: numéro AVS
-
-Profil de base
-
-5
-152.053.2-A1
+Profil standard 8: mesures de protection de l'enfant
+Profil standard 9: lien parents / enfants
+Profil standard 10: confession
 
 Profils et fonctionnalités GERES
 selon les annexes 1 et 2
@@ -644,54 +619,78 @@ O GERES
 
 4.1.1 Tout le personnel
 But: accomplissement des tâches légales
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
 4.1.2 Personnel du domaine des expulsions
 But: accomplissement des tâches légales
 X
 X
-
 X
 X
-
-4 Préfectures
-
-4.1 Demande de droits pour le personnel: préfets, préfètes et leur suppléance
-
 X
+X
+X
+X
+X
+
+Statut des personnes (active, partie, décédée)
+Relation d'annonce (établissement, séjour, autre
+domicile)
+
+5
+canton
+tous
+tous
+tou
+tes
+toutes
+tous
+tous
+
+5
+canton
+tous
+tous
+tou
+tes
+toutes
+tous
+tous
 
 Art. 14 LCPD, accès aux données des personnes
 bloquées
 
-Relation d'annonce (établissement, séjour, autre
-domicile)
-
-Statut des personnes (active, partie, décédée)
+Etendue territoriale des données
 
 Nationalité
-
-Confession
-
-Sexe
-
-Age
-
-Etendue territoriale des données
 
 Historisation
 
 Droit de modification
 
+Confession
+
+4.1 Demande de droits pour le personnel: préfets, préfètes et leur suppléance
+
+Sexe
+
+4 Préfectures
+
+Age
+
+X
+
 Profil standard 12: saisie des documents d'identité et autres documents officiels
 
 Profil standard 11: ménage
-
-Profil standard 10: confession
-
-Profil standard 9: lien parents / enfants
-
-Profil standard 8: mesures de protection de l'enfant
-
-Profil standard 7: mesures de protection de
-l'adulte
 
 Profil standard 6: numéro SYMIC
 
@@ -722,10 +721,25 @@ développement logiciel et personnes chargées
 de l’assistance de premier niveau
 X
 X
+X
+X
+X
 
-4.2 Demande de droits pour le mandataire: Directoire des préfectures
+Profil standard 8: mesures de protection de l'enfant
+Profil standard 9: lien parents / enfants
+Profil standard 10: confession
+Profil standard 11: ménage
 
 X
+X
+X
+X
+X
+5
+tous
+toutes
+tous
+tous
 
 Art. 14 LCPD, accès aux données des personnes
 bloquées
@@ -733,13 +747,20 @@ bloquées
 Relation d'annonce (établissement, séjour, autre
 domicile)
 
+tou
+tes
+
 Statut des personnes (active, partie, décédée)
 
 Nationalité
 
+tous
+
 Confession
 
 Sexe
+
+canton
 
 Age
 
@@ -751,14 +772,6 @@ Droit de modification
 
 Profil standard 12: saisie des documents d'identité et autres documents officiels
 
-Profil standard 11: ménage
-
-Profil standard 10: confession
-
-Profil standard 9: lien parents / enfants
-
-Profil standard 8: mesures de protection de l'enfant
-
 Profil standard 7: mesures de protection de
 l'adulte
 
@@ -767,6 +780,8 @@ Profil standard 6: numéro SYMIC
 Profil standard 5: droit des étrangers
 
 Profil standard 4: mouvement de population
+
+4.2 Demande de droits pour le mandataire: Directoire des préfectures
 
 Profil standard 3: état civil
 
@@ -809,8 +824,6 @@ X
 5.1 Demande de droits pour le personnel: présidence de chacune des onze APEA; direction au sein du Secrétariat général du directoire des APEA
 canton
 tous
-tou
-tes
 toutes
 tous
 tous
@@ -820,6 +833,9 @@ bloquées
 
 Relation d'annonce (établissement, séjour, autre
 domicile)
+
+tou
+tes
 
 Statut des personnes (active, partie, décédée)
 
@@ -895,7 +911,6 @@ X
 canton
 tous
 tous
-toutes
 tous
 tous
 
@@ -904,6 +919,8 @@ bloquées
 
 Relation d'annonce (établissement, séjour, autre
 domicile)
+
+toutes
 
 Statut des personnes (active, partie, décédée)
 
@@ -953,6 +970,10 @@ Profil de base
 9
 152.053.2-A1
 
+tous
+
+tous
+
 7 Service de la surveillance du notariat
 7.1 Demande de droits pour les personnes inscrites au registre des notaires du canton de Berne: personnes inscrites au registre des notaires du canton de Berne
 7.1.1 Personnes inscrites au registre des notaires du
@@ -973,18 +994,16 @@ Avis du Bureau pour la surveillance de la protection des données:
 Date de la version
 14.09.2021
 01.02.2022
+01.05.2022
 
 Date de l’avis
 14.09.2021
 09.12.2021
+31.03.2022
 
 X
 
 canton
-
-tous
-
-tous
 
 tous
 
@@ -1036,7 +1055,7 @@ Profil standard 5: droit des étrangers
 
 Profil standard 4: mouvement de population
 
-Profil standard 1: numéro AVS
+Profil standard 3: état civil
 
 Profil de base
 
@@ -1044,10 +1063,11 @@ Profils et fonctionnalités GERES
 selon les annexes 1 et 2
 O GERES
 
-Profil standard 3: état civil
+Profil standard 2: lieu d'origine / nationalité
 
 152.053.2-A1
-Profil standard 2: lieu d'origine / nationalité
+
+Profil standard 1: numéro AVS
 
 10
 
