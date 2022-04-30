@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "910.103"
 title: "Reglement zur Festlegung des Tarifs der kantonalen Leistungen in Sachen Landwirtschaft"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/910.103/versions/2896/show_as_json"
+version: "2022-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/910.103/versions/3026/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>zur Festlegung des Tarifs der kantonalen Leistungen in Sachen Landw
 
 (RTLSL)
 
-vom 11.01.2017 (Stand 01.01.2018)
+vom 11.01.2017 (Stand 01.05.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -29,7 +29,7 @@ eingesehen die kantonale Weisung über die Erhebung der Kosten in Verwaltungs-an
 
 eingesehen den kantonalen Beschluss zur Festlegung des Spezialgebührentarifs für die Gesundheitsförderung und die Verhütung von Krankheiten vom 2. November 2016 (BSGGF);
 
-auf Antrag des Departements für Volkswirtschaft und Bildung, \*
+auf Antrag des für die Volkswirtschaft zuständigen Departements, \*
 
 beschliesst:
 
@@ -110,26 +110,27 @@ beschliesst:
 
 <sup>1</sup> Das Laboratorium für Önologie fakturiert seine Gebühren wie folgt:
 
-- a) Chromatographie
-- b) Gesamtsäuregehalt
-- c) freie Schwefelsäure
-- d) pH-Wert
+- a) \* pH und Gesamtsäure
+- b) \* Chromatographie
+- c) \* freies Schwefeldioxid
+- d) \* gesamtes Schwefeldioxid
 - e) Clinitest
-- f) totale Schwefelsäure
+- f) \* Zucker
 - g) Alkohol
-- h) Mikroskop
-- i) flüchtige Säure
-- j) Zuckerarten
-- k) Trübungstest
-- l) Klärversuche (pro Versuch)
-- m) Degustationsbericht (pro Wein)
-- n) Verschnittversuche (pro Versuch)
-- o) Test einer Eiweisstrübung
-- p) Apfelsäure
-- q) Milchsäure
-- r) Weinsäure
-- s) Formolzahl
-- t) Dichte
+- h) \* flüchtige Säure
+- i) \* Apfelsäure
+- j) \* Milchsäure
+- k) \* Weinsäure
+- l) \* Formolzahl
+- m) \* Kupfer
+- n) \* Dichte
+- o) \* Trübungstest
+- p) \* Eiweissstabilität
+- q) \* Mikroskopie
+- r) \* Degustationsbericht (pro Wein)
+- s) \* Schönungsversuche (pro Wein)
+- t) \* Assemblageversuche (pro Wein)
+- u) \* weitere Analysen auf Anfrage
 
 <sup>2</sup> Sollte die Bearbeitung eines Dossiers durch das Laboratorium für Önologie namentlich wegen unvollständigen oder ungenauen Angaben, dringlichen Anfragen oder Änderungen der ursprünglichen Anfrage weitere administrative Schritte nach sich ziehen, wird eine Sondergebühr von 50 Franken bis 500 Franken erhoben, um diese zusätzlichen administrativen Kosten zu decken.
 
@@ -149,6 +150,19 @@ beschliesst:
 - b) Eigentumsfläche von 1'001m² bis 5'000m²
 - c) Eigentumsfläche über 5'000m²
 
+###### Art. 7a \* Gebühren für die Kontrolle von Sprühgeräten und Pflanzenschutz-Drohnen
+
+<sup>1</sup> Der Tarif für die Kontrolle der Pflanzenschutz-Drohnen folgt den Vorschriften des Schweizerischen Verbands für Landtechnik (SVLT) und von Agroscope. Er ist degressiv nach Anzahl kontrollierter Geräte wie folgt:
+
+- a) 250 Franken für die erste Kontrolle;
+- b) 75 Franken pro Kontrolle für die zweite bis fünfte Kontrolle;
+- c) 50 Franken pro Kontrolle ab der sechsten Kontrolle.
+
+<sup>2</sup> Die Kontrolle der Sprühgeräte wird pauschal entsprechend der Bestimmungen des SVLT wie folgt verrechnet:
+
+- a) 50 Franken pro Einsatz für die Überprüfung der ordentlichen Kontrollpunkte gemäss Protokoll;
+- b) 100 Franken pro Einsatz für die Überprüfung der ordentlichen Kontrollpunkte gemäss Protokoll und für den Verteiltest inklusive Einstellung der Düsen und Reflektoren.
+
 ###### Art. 8 Gebühren für Schätzungen und Gutachten BGBB
 
 <sup>1</sup> Handelt es sich beim Gegenstand des Verfahrens um eine Schätzung oder Genehmigung des Ertragswerts und der Höchstbelastung eines Gebäudes oder eines Landwirtschaftsbetriebs, werden die Entscheidskosten wie folgt berechnet:
@@ -157,6 +171,8 @@ beschliesst:
 |---|---|---|---|---|
 | A (Einfacher Fall - nur landwirtschaftliche Parzellen) | Fr. 120 pro Seite | Fr. 8 pro Entscheid \* | Fr. 10 pro Seite | Fr. 200 für die 1. Parzelle, danach Fr. 30 zusätzlich pro Registerblattnummer für alle weiteren Parzellen |
 | B (Komplexer Fall - landwirtschaftliche Parzellen mit Gebäuden) | Fr. 120 pro Seite | Fr. 8 pro Entscheid \* | Fr. 20 pro Seite | Fr. 400 für die 1. Parzelle, danach Fr. 30 zusätzlich pro Registerblattnummer für alle weiteren Parzellen |
+
+<sup>2</sup> Der Betrag der Gebühren gemäss Absatz 1 kann den Ertragswert der Liegenschaft, auf die sich der Entscheid bezieht, nicht übersteigen. \*
 
 ###### Art. 9 Gebühren für Direktzahlungen
 
@@ -256,6 +272,28 @@ CSW BO/Abl. 3/2017
 | 06.12.2017 | 01.01.2018 | Art. 10 Abs. 1, Tabelle, "Diplom und Meisterprüfung halbtags mit spezifischem Material oder spezifischem Modul" | aufgehoben | BO/Abl. 50/2017 |
 | 06.12.2017 | 01.01.2018 | Art. 10 Abs. 1, Tabelle, "Diplom und Meisterprüfung ganztags mit spezifischem Material oder spezifischem Modul" | aufgehoben | BO/Abl. 50/2017 |
 | 06.12.2017 | 01.01.2018 | Art. 10 Abs. 2 | eingefügt | BO/Abl. 50/2017 |
+| 13.04.2022 | 01.05.2022 | Ingress | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, a) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, b) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, c) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, d) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, f) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, h) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, i) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, j) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, k) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, l) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, m) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, n) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, o) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, p) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, q) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, r) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, s) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, t) | geändert | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 6 Abs. 1, u) | eingefügt | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 7a | eingefügt | RO/AGS 2022-031 |
+| 13.04.2022 | 01.05.2022 | Art. 8 Abs. 2 | eingefügt | RO/AGS 2022-031 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -264,9 +302,31 @@ CSW BO/Abl. 3/2017
 | Erlass | 11.01.2017 | 01.02.2017 | Erstfassung | BO/Abl. 3/2017 |
 | Erlasstitel | 06.12.2017 | 01.01.2018 | geändert | BO/Abl. 50/2017 |
 | Ingress | 06.12.2017 | 01.01.2018 | geändert | BO/Abl. 50/2017 |
+| Ingress | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, a) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, b) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, c) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, d) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, f) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, h) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, i) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, j) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, k) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, l) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, m) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, n) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, o) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, p) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, q) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, r) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, s) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, t) | 13.04.2022 | 01.05.2022 | geändert | RO/AGS 2022-031 |
+| Art. 6 Abs. 1, u) | 13.04.2022 | 01.05.2022 | eingefügt | RO/AGS 2022-031 |
 | Art. 7 Abs. 3 | 06.12.2017 | 01.01.2018 | eingefügt | BO/Abl. 50/2017 |
+| Art. 7a | 13.04.2022 | 01.05.2022 | eingefügt | RO/AGS 2022-031 |
 | Art. 8 Abs. 1, Tabelle, "A (Einfacher Fall - nur landwirtschaftliche Parzellen)" / "Stempelgebühr" | 06.12.2017 | 01.01.2018 | geändert | BO/Abl. 50/2017 |
 | Art. 8 Abs. 1, Tabelle, "B (Komplexer Fall - landwirtschaftliche Parzellen mit Gebäuden)" / "Stempelgebühr" | 06.12.2017 | 01.01.2018 | geändert | BO/Abl. 50/2017 |
+| Art. 8 Abs. 2 | 13.04.2022 | 01.05.2022 | eingefügt | RO/AGS 2022-031 |
 | Art. 9 Abs. 6 | 06.12.2017 | 01.01.2018 | eingefügt | BO/Abl. 50/2017 |
 | Art. 9a | 06.12.2017 | 01.01.2018 | eingefügt | BO/Abl. 50/2017 |
 | Art. 10 Abs. 1, Tabelle, "Diplom und Meisterprüfung halbtags ohne spezifisches Material" | 06.12.2017 | 01.01.2018 | aufgehoben | BO/Abl. 50/2017 |
