@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordonnance du 25 février 1998 sur le matériel de guerre (OMG)"
 short: "OMG"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20220101-fr-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20220501/fr/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20220501-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le matériel de guerre
 
 (OMG)
 
-du 25 février 1998 (Etat le 1<sup>er</sup> janvier 2022)
+du 25 février 1998 (Etat le 1<sup>er</sup> mai 2022)
 
 Le Conseil fédéral suisse,
 
@@ -59,33 +59,9 @@ Il faut joindre à la demande d’obtention d’une autorisation initiale:
 
 # Section 3 Autorisations spécifiques
 
-###### Art. 5 Critères d’autorisation pour les marchés passés avec l’étranger (art. 22 LFMG)
+###### Art. 5[^9]
 
-<sup>1</sup>
-
-L’autorisation concernant les marchés passés avec l’étranger et la conclusion de contrats aux termes de l’art. 20 LFMG doit reposer sur les considérations suivantes:
-
-- a. le maintien de la paix, de la sécurité internationale et de la stabilité régionale;
-- b.[^9] la situation qui prévaut dans le pays de destination; il faut tenir compte notamment du respect des droits de l’homme et de la renonciation à utiliser des enfants-soldats;
-- c.[^10] les efforts déployés par la Suisse dans le domaine de la coopération au développement,en particulier l’éventualité que le pays de destination figure parmi les pays les moins avancés sur la liste en vigueur des pays bénéficiaires de l’aide publique au développement établie par le Comité d’aide au développement de l’Organisation de coopération et de développement économiques[^11];
-- d. l’attitude du pays de destination envers la communauté internationale, notamment sous l’angle du respect du droit international public;
-- e. la conduite adoptée par les pays qui, comme la Suisse, sont affiliés aux régimes internationaux de contrôle des exportations.
-
-<sup>2</sup>
-
-L’autorisation concernant les marchés passés avec l’étranger et la conclusion de contrats aux termes de l’art. 20 LFMG n’est pas accordée:
-
-- a. si le pays de destination est impliqué dans un conflit armé interne ou international;
-- b. si le pays de destination viole systématiquement et gravement les droits de l’homme;
-- c.[^12] ...
-- d.[^13] s’il y a de forts risques que, dans le pays de destination, le matériel de guerre à exporter soit utilisé contre la population civile, ou
-- e.[^14] s’il y a de forts risques que, dans le pays de destination, le matériel de guerre à exporter soit transmis à un destinataire final non souhaité.[^15]
-
-<sup>3</sup> En dérogation aux al. 1 et 2, une autorisation peut être accordée pour des armes individuelles de la catégorie KM 1 répertoriées dans l’annexe 1 et pour leurs munitions, lorsqu’elles sont destinées exclusivement à un usage privé ou sportif.[^16]
-
-<sup>4</sup> Par dérogation à l’al. 2, let. b, une autorisation peut être accordée si le risque est faible que le matériel de guerre à exporter soit utilisé pour commettre des violations graves des droits de l’homme.[^17]
-
-###### Art. 5a[^18] Déclaration de non-réexportation (art. 18 LFMG)
+###### Art. 5a[^10] Déclaration de non-réexportation (art. 18 LFMG)
 
 <sup>1</sup> Pour autoriser l’exportation de produits finis ainsi que de pièces détachées ou d’éléments d’assemblage destinés à un gouvernement étranger ou à une entreprise travaillant pour un tel gouvernement, une déclaration de non-réexportation du gouvernement du pays de destination est requise. Cette déclaration n’est pas exigée s’il s’agit de pièces détachées ou d’éléments d’assemblage de faible valeur.
 
@@ -95,17 +71,17 @@ L’autorisation concernant les marchés passés avec l’étranger et la conclu
 
 <sup>4</sup> S’il y a lieu de soupçonner une violation d’une déclaration de non-réexportation, l’autorité compétente en matière d’autorisation peut prendre des mesures provisionnelles. Le Département fédéral de l’économie décide de la levée de celles-ci.
 
-###### Art. 5b[^19] Exportations destinées à des services non gouvernementaux (art. 18 LFMG)
+###### Art. 5b[^11] Exportations destinées à des services non gouvernementaux (art. 18 LFMG)
 
 Quiconque veut exporter du matériel de guerre vers un destinataire autre qu’un gouvernement étranger ou une entreprise travaillant pour le compte de celui-ci doit, lorsqu’il dépose la demande d’exportation, prouver l’existence de l’autorisation d’importation requise du pays de destination final ou le fait que cette autorisation n’est pas nécessaire.
 
-###### Art. 5c[^20] Autorisation de transit dans l’espace aérien d’aéronefs civils transportant du matériel de guerre (art. 17, al. 3, et 22 LFMG)
+###### Art. 5c[^12] Autorisation de transit dans l’espace aérien d’aéronefs civils transportant du matériel de guerre (art. 17, al. 3, 22 et 22a LFMG)[^13]
 
 <sup>1</sup> Le transit dans l’espace aérien d’aéronefs civils transportant du matériel de guerre est autorisé si cette activité ne contrevient pas au droit international et n’est pas contraire aux principes de la politique étrangère de la Suisse et à ses obligations internationales.
 
-<sup>2</sup> Lors de l’examen de l’autorisation, l’autorité compétente tient également compte des critères énoncés à l’art. 5.
+<sup>2</sup> Lors de l’examen de l’autorisation, l’autorité compétente tient également compte des critères énoncés à l’art. 22*a* LFMG.[^14]
 
-###### Art. 6[^21] Autorisation de courtage ou de commerce (art. 15 et 16, respectivement 16a et 16b, LFMG)
+###### Art. 6[^15] Autorisation de courtage ou de commerce (art. 15 et 16, respectivement 16a et 16b, LFMG)
 
 <sup>1</sup> Quiconque fabrique en Suisse du matériel de guerre dans ses propres ateliers de production ne peut en faire le courtage ou le commerce à l’étranger sans autorisation spécifique que s’il est au bénéfice d’une autorisation initiale de courtage ou de commerce de produits analogues, fabriqués dans ses ateliers de production.
 
@@ -113,9 +89,9 @@ Quiconque veut exporter du matériel de guerre vers un destinataire autre qu’u
 
 <sup>3</sup> Dans les cas visés aux art. 15, al. 3, ou 16*a*, al. 3, LFMG, les al. 1 et 2 sont applicables par analogie; dans les cas où des autorisations spécifiques sont requises, il faut, lors du dépôt de chaque demande d’autorisation, apporter la preuve de l’existence d’une autorisation de faire le commerce des armes.
 
-###### Art. 6a[^22] Renonciation aux autorisations d’exportation et de transit (art. 17 LFMG)
+###### Art. 6a[^16] Renonciation aux autorisations d’exportation et de transit (art. 17 LFMG)
 
-<sup>1</sup> Aucune autorisation de transit n’est requise pour les personnes voyageant par avion, y compris les agents de sûreté aérienne, qui transitent par la Suisse avec, dans leurs bagages ou dans les bagages envoyés d’avance ou que l’on fait suivre, des armes à feu pour leur usage personnel, ainsi que leurs composants et accessoires, leurs munitions et composants de munitions, pour autant que ces biens ne quittent pas la zone de transit de l’aéroport.[^23]
+<sup>1</sup> Aucune autorisation de transit n’est requise pour les personnes voyageant par avion, y compris les agents de sûreté aérienne, qui transitent par la Suisse avec, dans leurs bagages ou dans les bagages envoyés d’avance ou que l’on fait suivre, des armes à feu pour leur usage personnel, ainsi que leurs composants et accessoires, leurs munitions et composants de munitions, pour autant que ces biens ne quittent pas la zone de transit de l’aéroport.[^17]
 
 <sup>2</sup> Aucune autorisation de transit n’est requise pour les personnes qui veulent faire transiter par la Suisse des armes à feu leurs composants, accessoires, munitions ou composants de munitions avec un document de suivi d’un État lié par l’un des accords d’association à Schengen (État Schengen) vers un autre État Schengen.
 
@@ -131,7 +107,7 @@ La conclusion de contrats concernant le transfert de biens immatériels, dont le
 
 Les fournitures en provenance de représentations diplomatiques ou consulaires, ou d’organisations internationales sises en Suisse et dans la Principauté de Liechtenstein sont assimilées à des importations; les fournitures qui leur sont destinées, à des exportations.
 
-###### Art. 9[^24] Allégements relatifs à l’exportation temporaire et au transit
+###### Art. 9[^18] Allégements relatifs à l’exportation temporaire et au transit
 
 <sup>1</sup>
 
@@ -142,29 +118,29 @@ Les personnes des catégories suivantes n’ont besoin d’aucune autorisation p
 - c. les agents de sécurité mandatés par des États étrangers, lorsqu’ils accompagnent des visites officielles annoncées qui transitent par la Suisse;
 - d. les agents de sécurité mandatés par la Suisse lorsqu’ils accompagnent des visites officielles à l’étranger annoncées, s’ils réimportent ensuite lesdites armes;
 - e. les membres des organes de police et des douanes étrangers qui transitent par la Suisse pour des raisons professionnelles ou de formation;
-- f. les membres des corps de police suisses et les collaborateurs de l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^25], lorsqu’ils se rendent à l’étranger pour des raisons professionnelles ou de formation, s’ils réimportent ensuite lesdites armes;
+- f. les membres des corps de police suisses et les collaborateurs de l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^19], lorsqu’ils se rendent à l’étranger pour des raisons professionnelles ou de formation, s’ils réimportent ensuite lesdites armes;
 - g. les gardes de sûreté du trafic aérien qui accompagnent les vols avec passagers à destination de l’étranger;
 - h. les gardes de sûreté du trafic aérien qui accompagnent les vols avec passagers à destination de la Suisse ou transitant par la Suisse, pour autant que les armes ne quittent pas la zone de transit de l’aéroport.
 
 <sup>2</sup> L’importation et la réexportation d’armes à feu et de leurs munitions par des personnes des catégories visées à l’al. 1 sont régies par la législation sur les armes.
 
-###### Art. 9a[^26]
+###### Art. 9a[^20]
 
-###### Art. 9b[^27] Procédures simplifiées pour les agents de sécurité accompagnant des transports de valeurs ou des personnes
+###### Art. 9b[^21] Procédures simplifiées pour les agents de sécurité accompagnant des transports de valeurs ou des personnes
 
-<sup>1</sup> Les agents de sécurité accompagnant des transports de valeurs ou des personnes n’ont besoin, pour exporter, réimporter ou faire transiter des armes à feu[^28] ainsi que les munitions afférentes dans le cadre de leur activité d’agent de sécurité, que d’une autorisation par arme, munitions comprises. Cette autorisation, valable une année, permet des passages répétés de la frontière.
+<sup>1</sup> Les agents de sécurité accompagnant des transports de valeurs ou des personnes n’ont besoin, pour exporter, réimporter ou faire transiter des armes à feu[^22] ainsi que les munitions afférentes dans le cadre de leur activité d’agent de sécurité, que d’une autorisation par arme, munitions comprises. Cette autorisation, valable une année, permet des passages répétés de la frontière.
 
 <sup>2</sup> L’importation et la réexportation d’armes à feu ainsi que les munitions afférentes dans le cadre de cette activité sont réglementées par la législation sur les armes.
 
-###### Art. 9c[^29] Procédures simplifiées en cas de réparation, d’exposition, de démonstration ou d’évaluation
+###### Art. 9c[^23] Procédures simplifiées en cas de réparation, d’exposition, de démonstration ou d’évaluation
 
-<sup>1</sup> L’autorisation d’exportation délivrée pour du matériel de guerre exporté temporairement pour être réparé, exposé, évalué ou servir à une démonstration, est également valable pour sa réimportation.
+<sup>1</sup> L’autorisation d’exportation délivrée pour le matériel de guerre exporté, sur la base d’une déclaration en douane écrite, sous le régime douanier de l’admission temporaire pour être exposé, évalué ou servir à une démonstration est également valable pour sa réimportation.[^24]
 
-<sup>2</sup> L’al. 1 s’applique par analogie au matériel de guerre importé temporairement pour être exposé, évalué ou servir à une démonstration.
+<sup>2</sup> L’autorisation d’importation délivrée pour le matériel de guerre importé, sur la base d’une déclaration en douane écrite, sous le régime douanier de l’admission temporaire pour être exposé, évalué ou servir à une démonstration est également valable pour sa réexportation.[^25]
 
-<sup>3</sup> Pour le matériel de guerre qui est également compris dans le champ d’application de la loi du 20 juin 1997 sur les armes[^30], les dispositions de la législation sur les armes sont réservées.
+<sup>3</sup> Pour le matériel de guerre qui est également compris dans le champ d’application de la loi du 20 juin 1997 sur les armes[^26], les dispositions de la législation sur les armes sont réservées.
 
-###### Art. 9d[^31] Allégements relatifs à la formation et aux engagements internationaux de troupes
+###### Art. 9d[^27] Allégements relatifs à la formation et aux engagements internationaux de troupes
 
 <sup>1</sup> Les troupes suisses et les personnes qui y sont incorporées n’ont besoin d’aucune autorisation pour exporter ou réimporter le matériel de guerre qu’elles emportent avec elles à l’étranger lors de leurs engagements internationaux ou à des fins d’instruction.
 
@@ -172,17 +148,17 @@ Les personnes des catégories suivantes n’ont besoin d’aucune autorisation p
 
 <sup>3</sup> Les troupes étrangères et les personnes qui y sont incorporées n’ont besoin d’aucune autorisation pour faire transiter par la Suisse le matériel de guerre nécessaire à des cours d’instruction dans des États tiers ou à des engagements internationaux, pour autant que des troupes suisses ou des personnes qui y sont incorporées participent également à ces cours d’instruction ou à ces engagements internationaux.
 
-<sup>4</sup> Pour le matériel qui est également compris dans le champ d’application de la loi du 20 juin 1997 sur les armes[^32], les dispositions de la législation sur les armes sont réservées.
+<sup>4</sup> Pour le matériel qui est également compris dans le champ d’application de la loi du 20 juin 1997 sur les armes[^28], les dispositions de la législation sur les armes sont réservées.
 
-###### Art. 9e[^33] Procédures simplifiées en matière d’importation et de transit
+###### Art. 9e[^29] Procédures simplifiées en matière d’importation et de transit
 
-<sup>1</sup> Les fabricants au bénéfice d’une autorisation initiale peuvent demander une licence générale d’importation (LGI) pour importer des pièces détachées, des éléments d’assemblage ou des pièces anonymes de matériel de guerre au sens de l’art. 18, al. 2, LFMG, pour autant qu’il ne s’agisse pas de pièces qui relèvent également du champ d’application de la loi du 20 juin 1997 sur les armes[^34]. Une autorisation spécifique est nécessaire dans chaque cas pour importer temporairement du matériel de guerre de ce type avec le carnet ATA ou dans le cadre d’une procédure d’admission temporaire. [^35]
+<sup>1</sup> Les fabricants au bénéfice d’une autorisation initiale peuvent demander une licence générale d’importation (LGI) pour importer des pièces détachées, des éléments d’assemblage ou des pièces anonymes de matériel de guerre au sens de l’art. 18, al. 2, LFMG, pour autant qu’il ne s’agisse pas de pièces qui relèvent également du champ d’application de la loi du 20 juin 1997 sur les armes[^30]. Une autorisation spécifique est nécessaire dans chaque cas pour importer temporairement du matériel de guerre de ce type avec le carnet ATA ou dans le cadre d’une procédure d’admission temporaire. [^31]
 
-<sup>2</sup> Les personnes au bénéfice d’une autorisation initiale ainsi que les entreprises de transport et les transitaires ayant leur siège ou un établissement en Suisse peuvent demander une licence générale de transit (LGT) pour faire transiter du matériel de guerre vers les pays de destination finals mentionnés à l’annexe 2. [^36]
+<sup>2</sup> Les personnes au bénéfice d’une autorisation initiale ainsi que les entreprises de transport et les transitaires ayant leur siège ou un établissement en Suisse peuvent demander une licence générale de transit (LGT) pour faire transiter du matériel de guerre vers les pays de destination finals mentionnés à l’annexe 2. [^32]
 
-<sup>3</sup> L’autorité compétente en matière d’autorisation peut demander à n’importe quel moment aux bénéficiaires d’une autorisation des renseignements sur le genre, la quantité, les données relatives au placement sous régime douanier et la destination finale des biens qui sont ou ont été importés, transitent ou ont transité au moyen d’une LGI ou d’une LGT; l’obligation de renseigner s’éteint dix ans après le placement sous régime douanier.[^37]
+<sup>3</sup> L’autorité compétente en matière d’autorisation peut demander à n’importe quel moment aux bénéficiaires d’une autorisation des renseignements sur le genre, la quantité, les données relatives au placement sous régime douanier et la destination finale des biens qui sont ou ont été importés, transitent ou ont transité au moyen d’une LGI ou d’une LGT; l’obligation de renseigner s’éteint dix ans après le placement sous régime douanier.[^33]
 
-<sup>4</sup> L’autorité compétente en matière d’autorisation refuse d’octroyer une LGI ou une LGT si la personne physique ou morale, ou les organes de cette dernière, ont été condamnés durant les deux ans précédant le dépôt de la demande pour infraction à la LFMG, à la loi du 13 décembre 1996 sur le contrôle des biens[^38] ou à la loi du 20 juin 1997 sur les armes. Elle refuse une LGI si elle a des motifs de le faire aux termes de l’art. 24 LFMG.
+<sup>4</sup> L’autorité compétente en matière d’autorisation refuse d’octroyer une LGI ou une LGT si la personne physique ou morale, ou les organes de cette dernière, ont été condamnés durant les deux ans précédant le dépôt de la demande pour infraction à la LFMG, à la loi du 13 décembre 1996 sur le contrôle des biens[^34] ou à la loi du 20 juin 1997 sur les armes. Elle refuse une LGI si elle a des motifs de le faire aux termes de l’art. 24 LFMG.
 
 <sup>5</sup> Le cas échéant, la LGI ou la LGT est refusée pour une année; dans des cas fondés, cette durée peut être ramenée à six mois.
 
@@ -193,7 +169,7 @@ Les personnes des catégories suivantes n’ont besoin d’aucune autorisation p
 <sup>1</sup> Le Secrétariat d’État à l’économie (SECO) établit, sur demande écrite de l’importateur de matériel de guerre, un certificat d’importation officiel, en complément de l’autorisation d’importer, si
 
 - a. l’État fournisseur du matériel de guerre le demande expressément, et
-- b.[^39] le requérant est domicilié ou établi en Suisse ou au Liechtenstein.
+- b.[^35] le requérant est domicilié ou établi en Suisse ou au Liechtenstein.
 
 <sup>2</sup> Il peut subordonner l’octroi de certificats d’importation à la présentation de preuves relatives à l’importation envisagée (copies de commandes, etc.) et à l’utilisation finale du matériel de guerre.
 
@@ -203,17 +179,17 @@ Les personnes des catégories suivantes n’ont besoin d’aucune autorisation p
 
 <sup>1</sup> L’importateur doit importer dans les six mois à compter de la date d’établissement du certificat d’importation le matériel de guerre pour lequel il a requis ce certificat. Ce délai peut être prolongé sur demande écrite dûment motivée.
 
-<sup>2</sup> Il doit prouver au SECO, au moyen de l’original de la décision de taxation douanière et des factures pertinentes du fournisseur, que l’importation a bien eu lieu. La preuve doit être apportée dès réception de l’original de la décision de taxation douanière. Les procédures d’admission temporaire en Suisse telles que celle du carnet ATA ne sont pas assimilées à un placement sous régime douanier.[^40]
+<sup>2</sup> Il doit prouver au SECO, au moyen de l’original de la décision de taxation douanière et des factures pertinentes du fournisseur, que l’importation a bien eu lieu. La preuve doit être apportée dès réception de l’original de la décision de taxation douanière.[^36]
 
 ###### Art. 12 Certificats d’importation inutilisés ou partiellement utilisés
 
-<sup>1</sup> Si le matériel de guerre à propos duquel un certificat d’importation a été délivré n’est pas importé en Suisse, le certificat doit être retourné au SECO[^41].
+<sup>1</sup> Si le matériel de guerre à propos duquel un certificat d’importation a été délivré n’est pas importé en Suisse, le certificat doit être retourné au SECO[^37].
 
 <sup>2</sup> Si le certificat d’importation ne peut plus être rétrocédé par l’autorité étrangère, ou si une partie seulement du matériel de guerre annoncé est réellement importée, l’importateur doit en aviser le SECO par écrit, avant l’échéance du délai d’importation.
 
 # Section 5 Procédure d’autorisation
 
-###### Art. 12a[^42] Conditions d’octroi de l’autorisation
+###### Art. 12a[^38] Conditions d’octroi de l’autorisation
 
 <sup>1</sup> Les autorisations ne sont accordées qu’à des personnes physiques ou morales ayant leur domicile, leur siège ou un établissement sur le territoire douanier suisse ou dans une enclave douanière suisse. Le SECO peut prévoir des exceptions dans des cas motivés.
 
@@ -221,35 +197,35 @@ Les personnes des catégories suivantes n’ont besoin d’aucune autorisation p
 
 ###### Art. 13 Autorité compétente en matière d’autorisation
 
-<sup>1</sup> L’autorité habilitée à délivrer les autorisations est le SECO, sous réserve de l’al. 3.[^43]
+<sup>1</sup> L’autorité habilitée à délivrer les autorisations est le SECO, sous réserve de l’al. 3.[^39]
 
-<sup>2</sup> ...[^44]
+<sup>2</sup> ...[^40]
 
-<sup>2bis</sup> ...[^45]
+<sup>2bis</sup> ...[^41]
 
-<sup>3</sup> La compétence en matière de transit d’aéronefs militaires et d’autres aéronefs d’État étrangers est régie par l’ordonnance du 23 mars 2005 sur la sauvegarde de la souveraineté sur l’espace aérien[^46].[^47]
+<sup>3</sup> La compétence en matière de transit d’aéronefs militaires et d’autres aéronefs d’État étrangers est régie par l’ordonnance du 23 mars 2005 sur la sauvegarde de la souveraineté sur l’espace aérien[^42].[^43]
 
 ###### Art. 14 Procédure (art. 29 LFMG)
 
-<sup>1</sup> Le SECO se prononce sur les demandes d’octroi d’une autorisation initiale, après avoir consulté le Service de renseignement de la Confédération (SRC).[^48]
+<sup>1</sup> Le SECO se prononce sur les demandes d’octroi d’une autorisation initiale, après avoir consulté le Service de renseignement de la Confédération (SRC).[^44]
 
 <sup>2</sup>
 
-Le SECO se prononce, en accord avec les services compétents du Département fédéral des affaires étrangères (DFAE), sur les demandes d’autorisation concernant les marchés passés avec l’étranger aux termes de l’art. 22 LFMG et la conclusion de contrats aux termes de l’art. 20 LFMG. En outre, la décision du SECO se prend en accord avec:[^49]
+Le SECO se prononce, en accord avec les services compétents du Département fédéral des affaires étrangères (DFAE), sur les demandes d’autorisation concernant les marchés passés avec l’étranger aux termes de l’art. 22 LFMG et la conclusion de contrats aux termes de l’art. 20 LFMG. En outre, la décision du SECO se prend en accord avec:[^45]
 
 - a. les services compétents du Département fédéral de la défense, de la protection de la population et des sports (DDPS), si des intérêts de politique de sécurité ou d’armement sont en jeu;
 - b. l’Office fédéral de l’énergie (OFEN), si le secteur nucléaire est concerné;
-- c.[^50] l’Office fédéral de l’aviation civile et les services compétents du DDPS pour les transits dans l’espace aérien d’aéronefs civils transportant du matériel de guerre.
+- c.[^46] l’Office fédéral de l’aviation civile et les services compétents du DDPS pour les transits dans l’espace aérien d’aéronefs civils transportant du matériel de guerre.
 
-<sup>2bis</sup> Le SECO consulte le SRC lorsque les procédures d’autorisation sont importantes. [^51]
+<sup>2bis</sup> Le SECO consulte le SRC lorsque les procédures d’autorisation sont importantes. [^47]
 
-<sup>3</sup> Les services intéressés déterminent les demandes dont la portée sur le plan de la politique extérieure ou de la politique de sécurité est considérable aux termes de l’art. 29, al. 2, LFMG, et qui doivent par conséquent être soumises pour décision au Conseil fédéral.[^52]
+<sup>3</sup> Les services intéressés déterminent les demandes dont la portée sur le plan de la politique extérieure ou de la politique de sécurité est considérable aux termes de l’art. 29, al. 2, LFMG, et qui doivent par conséquent être soumises pour décision au Conseil fédéral.[^48]
 
 <sup>4</sup> Si les services intéressés ne peuvent se mettre d’accord sur le traitement d’une demande aux termes des al. 2 ou 3, celle-ci est soumise pour décision au Conseil fédéral.
 
 <sup>5</sup> Dans les cas d’importance mineure ou s’il existe des précédents, les services intéressés peuvent renoncer à traiter les demandes en commun et autoriser le SECO à prendre seul la décision.
 
-###### Art. 15[^53] Interdiction de céder les autorisations et durée de validité
+###### Art. 15[^49] Interdiction de céder les autorisations et durée de validité
 
 <sup>1</sup> Les autorisations initiales, les licences générales et les autorisations spécifiques sont incessibles.
 
@@ -257,11 +233,11 @@ Le SECO se prononce, en accord avec les services compétents du Département fé
 
 <sup>3</sup> Les licences générales d’importation et les licences générales de transit sont valables deux ans. Si elles ont été établies sur la base d’une autorisation initiale, elles deviennent caduques lorsque cette autorisation arrive à échéance.
 
-###### Art. 16[^54] Placement sous régime douanier
+###### Art. 16[^50] Placement sous régime douanier
 
 <sup>1</sup> Le placement sous régime douanier effectué lors d’une importation, d’une exportation ou d’un transit est régi par les dispositions de la législation douanière.
 
-<sup>2</sup> Quiconque importe, exporte ou fait transiter des marchandises au moyen d’une autorisation est tenu d’indiquer le type d’autorisation, l’autorité qui a accordé l’autorisation et le numéro de l’autorisation dans la déclaration en douane.[^55]
+<sup>2</sup> Quiconque importe, exporte ou fait transiter des marchandises au moyen d’une autorisation est tenu d’indiquer le type d’autorisation, l’autorité qui a accordé l’autorisation et le numéro de l’autorisation dans la déclaration en douane.[^51]
 
 # Section 6 Contrôle et mesures administratives
 
@@ -282,7 +258,7 @@ Les documents suivants doivent pouvoir être présentés pendant dix ans au titr
 - a. les factures des fournisseurs;
 - b. le double des factures adressées aux acheteurs et aux parties aux contrats; les reçus signés par les acheteurs de la marchandise dans les cas de paiement comptant;
 - c. les contrats portant sur des transactions de biens immatériels, dont le savoir-faire, en matière de matériel de guerre;
-- d.[^56] les documents de transport y compris les données sur les pays de transit.
+- d.[^52] les documents de transport y compris les données sur les pays de transit.
 
 ###### Art. 18 Devoir de diligence
 
@@ -292,13 +268,13 @@ Celui qui est astreint à tenir les registres doit, avant de remettre le matéri
 
 <sup>1</sup> Le SECO procède aux contrôles.
 
-<sup>2</sup> Le contrôle à la frontière incombe à l’OFDF.[^57]
+<sup>2</sup> Le contrôle à la frontière incombe à l’OFDF.[^53]
 
-###### Art. 20[^58] Examen par l’Office central chargé de lutter contre les transactions illégales de matériel de guerre
+###### Art. 20[^54] Examen par l’Office central chargé de lutter contre les transactions illégales de matériel de guerre
 
 L’Office central chargé de lutter contre les transactions illégales de matériel de guerre doit notamment vérifier si les livraisons de matériel de guerre sont arrivées aux lieux de destination prévus et approuvés.
 
-###### Art. 21[^59] Mesures administratives
+###### Art. 21[^55] Mesures administratives
 
 <sup>1</sup> Les licences générales d’importation et les licences générales de transit peuvent être révoquées si des circonstances extraordinaires l’exigent. Elles sont révoquées si, après leur octroi, les conditions ont changé de telle manière que les conditions d’un refus aux termes de l’art. 9*e*, al. 4, sont remplies.
 
@@ -310,28 +286,28 @@ L’Office central chargé de lutter contre les transactions illégales de maté
 
 <sup>1</sup>
 
-Les autorisations sont soumises aux émoluments suivants:[^60]
+Les autorisations sont soumises aux émoluments suivants:[^56]
 
 - a. pour une autorisation initiale: 500 francs;
 - b. pour la révision ou l’adaptation d’une autorisation initiale ou pour l’établissement d’une nouvelle autorisation initiale: 250 francs;
 - c. pour les autorisations d’importation et d’exportation: 0,8 % de la valeur du bien, mais au minimum 50 francs et au maximum 5000 francs;
-- d.[^61] pour les autorisations de courtage, de commerce, les licences générales d’importation et de transit et les autorisations de conclure un contrat aux termes de l’art. 20 LFMG: 200 francs;
-- e.[^62] ...
-- f.[^63] pour les autorisations spécifiques de transit: 100 francs.
+- d.[^57] pour les autorisations de courtage, de commerce, les licences générales d’importation et de transit et les autorisations de conclure un contrat aux termes de l’art. 20 LFMG: 200 francs;
+- e.[^58] ...
+- f.[^59] pour les autorisations spécifiques de transit: 100 francs.
 
-<sup>2</sup> Les émoluments perçus conformément à l’al. 1, let. a, b, d et f peuvent être augmentés au maximum de moitié lorsque l’octroi de l’autorisation engendre des dépenses extraordinaires.[^64]
+<sup>2</sup> Les émoluments perçus conformément à l’al. 1, let. a, b, d et f peuvent être augmentés au maximum de moitié lorsque l’octroi de l’autorisation engendre des dépenses extraordinaires.[^60]
 
 <sup>3</sup> Lorsque les autorisations d’importation ou d’exportation n’ont pas été utilisées, ou ne l’ont été qu’en partie, ou encore lorsque le matériel a été renvoyé, le trop-perçu des émoluments peut être remboursé sur demande, après déduction des coûts administratifs. La demande de remboursement doit être présentée au plus tard trois ans après l’octroi de l’autorisation.
 
-<sup>4</sup> Aucun émolument n’est perçu pour les autorisations d’importation ou d’exportation de matériel de guerre destiné à l’armée suisse, à l’OFDF, aux corps de police de Suisse et du Liechtenstein, à des organisations internationales ou à leurs bureaux en Suisse.[^65]
+<sup>4</sup> Aucun émolument n’est perçu pour les autorisations d’importation ou d’exportation de matériel de guerre destiné à l’armée suisse, à l’OFDF, aux corps de police de Suisse et du Liechtenstein, à des organisations internationales ou à leurs bureaux en Suisse.[^61]
 
 <sup>5</sup>
 
 Aucun émolument n’est perçu pour les autorisations de transit:
 
-- a.[^66] d’armes à feu et de leurs munitions que des tireurs ou des chasseurs font transiter en rendant plausible le fait qu’elles serviront à des concours ou des entraînements de tir, à une formation ou à la chasse dans un État tiers;
+- a.[^62] d’armes à feu et de leurs munitions que des tireurs ou des chasseurs font transiter en rendant plausible le fait qu’elles serviront à des concours ou des entraînements de tir, à une formation ou à la chasse dans un État tiers;
 - b. de matériel de guerre qui doit transiter par la Suisse pour servir dans des États tiers dans le cadre de procédures d’enquête policière ou judiciaire;
-- c.[^67] ... .[^68]
+- c.[^63] ... .[^64]
 
 <sup>6</sup>
 
@@ -340,9 +316,9 @@ Aucun émolument n’est perçu pour:
 - a. le rejet d’une demande d’autorisation, la suspension ou la révocation d’une autorisation;
 - b. la prolongation d’une autorisation;
 - c. les contrôles prévus à l’art. 19;
-- d. les services tels que des réponses à des demandes de renseignements, des visites d’entreprises et des séances d’information.[^69]
+- d. les services tels que des réponses à des demandes de renseignements, des visites d’entreprises et des séances d’information.[^65]
 
-<sup>7</sup> L’ordonnance générale du 8 septembre 2004 sur les émoluments[^70] s’applique au demeurant.[^71]
+<sup>7</sup> L’ordonnance générale du 8 septembre 2004 sur les émoluments[^66] s’applique au demeurant.[^67]
 
 # Section 8 Dispositions finales
 
@@ -354,17 +330,25 @@ Aucun émolument n’est perçu pour:
 
 ###### Art. 24 Abrogation du droit en vigueur
 
-L’ordonnance du 10 janvier 1973 sur le matériel de guerre[^72] est abrogée.
+L’ordonnance du 10 janvier 1973 sur le matériel de guerre[^68] est abrogée.
 
-###### Art. 24a[^73] Disposition transitoire de la modification du 19 septembre 2014
+###### Art. 24a[^69] Disposition transitoire de la modification du 19 septembre 2014
 
 Les demandes qui sont pendantes à l’entrée en vigueur des modifications du 19 septembre 2014 sont traitées conformément au nouveau droit.
 
+###### Art. 24b[^70] Dispositions transitoires de la modification du 30 mars 2022
+
+<sup>1</sup> Les demandes qui sont pendantes à l’entrée en vigueur de la modification du 30 mars 2022 sont traitées conformément à l’ancien droit.
+
+<sup>2</sup> La prolongation des autorisations d’exportation délivrées avant l’entrée en vigueur de la modification du 30 mars 2022 est régie par l’ancien droit.
+
+<sup>3</sup> Une nouvelle demande d’exportation doit être déposée pour le matériel de guerre dont l’exportation a été autorisée avant l’entrée en vigueur de la modification du 30 mars 2022 et qui n’a pas ou n’a pas totalement pu être exporté pendant la durée de validité de l’autorisation et de sa prolongation. La nouvelle demande est traitée conformément à l’ancien droit.
+
 ###### Art. 25 ...
 
-<sup>1</sup> et <sup>2</sup> ...[^74]
+<sup>1</sup> et <sup>2</sup> ...[^71]
 
-<sup>3</sup> ...[^75]
+<sup>3</sup> ...[^72]
 
 ###### Art. 26 Entrée en vigueur
 
@@ -494,11 +478,11 @@ Annexe 3
 
 Les accords d’association à Schengen comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen [^76];
-- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^77];
-- c. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^78];
-- d. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^79];
-- e. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^80].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen [^73];
+- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^74];
+- c. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^75];
+- d. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^76];
+- e. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^77].
 
 [^1]: RS 514.51
 [^2]: RS 510.10
@@ -508,75 +492,72 @@ Les accords d’association à Schengen comprennent les accords suivants:
 [^6]: Nouvelle teneur selon l’annexe 4 ch. 10 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 [^7]: Abrogé par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2002 (RO 2002 312).
 [^8]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3045).
-[^11]: La liste établie par le Comité d’aide au développement de l’OCDE peut être consultée en ligne à l’adresse suivante: www.ocde.org
-[^12]: Abrogée par le ch. I de l’O du 19 sept. 2014, avec effet au 1er nov. 2014 (RO 2014 3045).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3045).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3045).
-[^15]: Introduit par le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008 (RO 2008 5495).
-[^16]: Introduit par le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008 (RO 2008 5495).
-[^17]: Introduit par le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3045).
-[^18]: Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5533).
-[^19]: Anciennement art. 5a. Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
-[^20]: Introduit par le ch. I de l’O du 19 août 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 2943).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
-[^22]: Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312). Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 2 juil. 2008 sur les armes, en vigueur depuis le 12 déc. 2008 (RO 2008 5525).
-[^23]: Nouvelle teneur selon le ch. III 1 de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008 (RO 2008 5495).
-[^25]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^26]: Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la teneur du 16 mars 2001 (RO 2001 1009). Abrogé par le ch. I de l’O du 27 août 2008, avec effet au 12 déc. 2008 (RO 2008 5495).
-[^27]: Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la teneur du 16 mars 2001 (RO 2001 1009). Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
-[^28]: Nouvelle expression selon l’annexe 4 ch. II 2 de l’O du 2 juil. 2008 sur les armes, en vigueur depuis le 12 déc. 2008 (RO 2008 5525). Il a été tenu compte de cette mod. dans tout le texte.
+[^9]: Abrogé par le ch. I de l’O du 30 mars 2022, avec effet au 1er mai 2022 (RO 2022 227).
+[^10]: Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5533).
+[^11]: Anciennement art. 5a. Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
+[^12]: Introduit par le ch. I de l’O du 19 août 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 2943).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 227).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 227).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
+[^16]: Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312). Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 2 juil. 2008 sur les armes, en vigueur depuis le 12 déc. 2008 (RO 2008 5525).
+[^17]: Nouvelle teneur selon le ch. III 1 de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008 (RO 2008 5495).
+[^19]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^20]: Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la teneur du 16 mars 2001 (RO 2001 1009). Abrogé par le ch. I de l’O du 27 août 2008, avec effet au 12 déc. 2008 (RO 2008 5495).
+[^21]: Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la teneur du 16 mars 2001 (RO 2001 1009). Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
+[^22]: Nouvelle expression selon l’annexe 4 ch. II 2 de l’O du 2 juil. 2008 sur les armes, en vigueur depuis le 12 déc. 2008 (RO 2008 5525). Il a été tenu compte de cette mod. dans tout le texte.
+[^23]: Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 227).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 227).
+[^26]: RS 514.54
+[^27]: Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
+[^28]: RS 514.54
 [^29]: Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
 [^30]: RS 514.54
-[^31]: Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
-[^32]: RS 514.54
-[^33]: Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
-[^34]: RS 514.54
-[^35]: Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008 (RO 2008 5495).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008 (RO 2008 5495).
-[^37]: Nouvelle teneur selon l’annexe 4 ch. 10 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^38]: RS 946.202
+[^31]: Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008 (RO 2008 5495).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008 (RO 2008 5495).
+[^33]: Nouvelle teneur selon l’annexe 4 ch. 10 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^34]: RS 946.202
+[^35]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 227).
+[^37]: Nouvelle dénomination selon l’art. 21 ch. 4 de l’O du 17 nov. 1999, en vigueur depuis le 1er juil. 1999 (RO 2000 187). Il a été tenu compte de cette mod. dans tout le texte.
+[^38]: Introduit par le ch. III 1 de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
 [^39]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
-[^40]: Nouvelle teneur selon l’annexe 4 ch. 10 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^41]: Nouvelle dénomination selon l’art. 21 ch. 4 de l’O du 17 nov. 1999, en vigueur depuis le 1er juil. 1999 (RO 2000 187). Il a été tenu compte de cette mod. dans tout le texte.
-[^42]: Introduit par le ch. III 1 de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
-[^44]: Abrogé par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2002 (RO 2002 312).
-[^45]: Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la teneur du 16 mars 2001 (RO 2001 1009). Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 312).
-[^46]: RS 748.111.1
-[^47]: Nouvelle teneur selon le ch. I de l’O du 19 août 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 2943).
-[^48]: Nouvelle teneur selon l’annexe 4 ch. II 20 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 19 août 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 2943).
-[^50]: Introduite par le ch. I de l’O du 19 août 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 2943).
-[^51]: Introduit par le ch. I de l’O du 27 août 2008 (RO 2008 5495). Nouvelle teneur selon l’annexe 4 ch. II 20 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
-[^53]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
-[^54]: Nouvelle teneur selon l’annexe 4 ch. 10 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^55]: Introduit par le ch. III 1 de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
-[^56]: Introduite par l’appendice 2 ch. 2 de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008 (RO 2008 5495).
-[^58]: Nouvelle teneur selon l’annexe ch. 19 de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
+[^40]: Abrogé par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2002 (RO 2002 312).
+[^41]: Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la teneur du 16 mars 2001 (RO 2001 1009). Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 312).
+[^42]: RS 748.111.1
+[^43]: Nouvelle teneur selon le ch. I de l’O du 19 août 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 2943).
+[^44]: Nouvelle teneur selon l’annexe 4 ch. II 20 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 19 août 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 2943).
+[^46]: Introduite par le ch. I de l’O du 19 août 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 2943).
+[^47]: Introduit par le ch. I de l’O du 27 août 2008 (RO 2008 5495). Nouvelle teneur selon l’annexe 4 ch. II 20 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
+[^50]: Nouvelle teneur selon l’annexe 4 ch. 10 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^51]: Introduit par le ch. III 1 de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^52]: Introduite par l’appendice 2 ch. 2 de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008 (RO 2008 5495).
+[^54]: Nouvelle teneur selon l’annexe ch. 19 de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
+[^58]: Abrogée par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2012 (RO 2002 312).
+[^59]: Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
 [^60]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
 [^61]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
-[^62]: Abrogée par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2012 (RO 2002 312).
-[^63]: Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
-[^64]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008 (RO 2008 5495).
-[^67]: Abrogée par le ch. I de l’O du 27 août 2008, avec effet au 12 déc. 2008 (RO 2008 5495).
-[^68]: Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
-[^69]: Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2671).
-[^70]: RS 172.041.1
-[^71]: Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2671).
-[^72]: [RO 1973 114 256, 1978 199, 1980 536 art. 91, 1987 791, 1992 2497, 1996 1035 ch. II, 1997 17 art. 38 ch. 2]
-[^73]: Introduit par le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov.2014 (RO 2014 3045).
-[^74]: Abrogés par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2002 (RO 2002 312).
-[^75]: Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2002 312). Abrogé par le ch. IV 14 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^76]: RS 0.362.31
-[^77]: RS 0.362.1
-[^78]: RS 0.362.32
-[^79]: RS 0.362.33
-[^80]: RS 0.362.311
+[^62]: Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008 (RO 2008 5495).
+[^63]: Abrogée par le ch. I de l’O du 27 août 2008, avec effet au 12 déc. 2008 (RO 2008 5495).
+[^64]: Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
+[^65]: Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2671).
+[^66]: RS 172.041.1
+[^67]: Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2671).
+[^68]: [RO 1973 114 256, 1978 199, 1980 536 art. 91, 1987 791, 1992 2497, 1996 1035 ch. II, 1997 17 art. 38 ch. 2]
+[^69]: Introduit par le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov.2014 (RO 2014 3045).
+[^70]: Introduit par le ch. I de l’O du 30 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 227).
+[^71]: Abrogés par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2002 (RO 2002 312).
+[^72]: Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2002 312). Abrogé par le ch. IV 14 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^73]: RS 0.362.31
+[^74]: RS 0.362.1
+[^75]: RS 0.362.32
+[^76]: RS 0.362.33
+[^77]: RS 0.362.311
