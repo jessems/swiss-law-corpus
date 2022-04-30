@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.18"
 title: "Verordnung über die Vergütung von Mandaten an unselbständig Erwerbende"
 lang: "de"
-version: "2021-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.18/versions/2763/show_as_json"
+version: "2022-05-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.18/versions/3313/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3890"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Vergütung von Mandaten an unselbständig Erwerbende
 
-Vom 12.03.2013 (Stand 01.01.2021)
+Vom 12.03.2013 (Stand 01.05.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -192,21 +192,21 @@ beschliesst:
 
 ###### § 26 Betreuung von Lehrkräften an den Schulen
 
-<sup>1</sup> Die Betreuung von Lehrkräften durch Fachpersonen oder Mentoratspersonen wird mit CHF 50.– pro Stunde vergütet.
+<sup>1</sup> Die Betreuung von Lehrkräften durch Fachpersonen oder Mentoratspersonen wird mit CHF 52.50 pro Stunde vergütet. \*
 
 <sup>2</sup> Im Bereich der Volksschule sind die Kosten durch das Amt für Volksschulen, im Bereich der weiterführenden Schulen durch die Schulen zu budgetieren.
 
 ###### § 27 \* …
 
-###### § 28 Kursleitungen für die Fachstelle Erwachsenenbildung
+###### § 28 Kursleitungen Weiterbildung Schulbereich des Amts für Volksschulen \*
 
-<sup>1</sup> Die Vergütung pro Unterrichtslektion beträgt CHF 100.–.
+<sup>1</sup> Die Vergütung pro Kursstunde à 60 Minuten beträgt CHF 150.–. \*
 
-<sup>2</sup> Die Vergütung pro Unterrichtstag beträgt CHF 1'200.–.
+<sup>2</sup> Die Vergütung pro Unterrichtstag beträgt CHF 1'200.–. Als Unterrichtstag gilt ein Kurs mit mindestens 7 Kursstunden à 60 Minuten an einem Tag. \*
 
-<sup>3</sup> Bei mehr als 16 Teilnehmenden kann eine Co-Kursleitung eingesetzt werden. Ihre Entschädigung beträgt 80 % des ordentlichen Ansatzes für die Kursleitung.
+<sup>3</sup> Bei mehr als 16 Teilnehmenden kann eine Co-Kursleitung eingesetzt werden. \*
 
-<sup>4</sup> Mit der Vergütung sind der Vorbereitungsaufwand und allfällige Auslagen gedeckt.
+<sup>4</sup> Mit der Vergütung sind der Vorbereitungsaufwand und allfällige Auslagen gedeckt. Ausgenommen sind die Fahrkosten zum und vom Kursort zurück, wenn die Kursleitung von einem Ort ausserhalb des Netzes des Tarifverbunds Nordwestschweiz anreist. \*
 
 ###### § 29 Kursleitung bei internen Weiterbildungsveranstaltungen des Kantons Basel-Landschaft
 
@@ -236,7 +236,7 @@ beschliesst:
   -  verantwortliche Kursleitung, ganztägig, mind. 6 Std.: CHF 360.–;
   -  Vor- und Nachbereitung: GK, pauschal: CHF 250.–, MF, pauschal: CHF 130.–;
   -  Klassenleitung: ganztägig, mind. 6 Std.: CHF 360.–; stundenweise für kürzere Einsätze: CHF 60.–;
-- i. \* Kursleitung in der Lehrerfortbildung: stundenweise: CHF 100.–;
+- i. \* Kursleitung in der Lehrerfortbildung: Ansätze gemäss § 28 für die Kursleitungen Weiterbildung Schulbereich des Amts für Volksschulen;
 - j. Lagerleitung:
   -  Lagerleitung in Sportwochen: ganztägig, 6–12 Std., mit Übernachtung: CHF 300.–; ganztägig, 6–12 Std., ohne Übernachtung: CHF 220.–;
   -  Lagerleitung ohne anerkannte Ausbildung für Sportwochen: ganztägig, mit Übernachtung: CHF 150.–; ganztägig, ohne Übernachtung: CHF 100.–;
@@ -313,6 +313,13 @@ GS 38.0081
 | 10.11.2020 | 01.01.2021 | § 21 Abs. 2 | geändert | GS 2020.087 |
 | 10.11.2020 | 01.01.2021 | § 22 Abs. 1 | geändert | GS 2020.087 |
 | 10.11.2020 | 01.01.2021 | § 25 Abs. 1 | geändert | GS 2020.087 |
+| 26.04.2022 | 01.05.2022 | § 26 Abs. 1 | geändert | GS 2022.047 |
+| 26.04.2022 | 01.05.2022 | § 28 | Titel geändert | GS 2022.047 |
+| 26.04.2022 | 01.05.2022 | § 28 Abs. 1 | geändert | GS 2022.047 |
+| 26.04.2022 | 01.05.2022 | § 28 Abs. 2 | geändert | GS 2022.047 |
+| 26.04.2022 | 01.05.2022 | § 28 Abs. 3 | geändert | GS 2022.047 |
+| 26.04.2022 | 01.05.2022 | § 28 Abs. 4 | geändert | GS 2022.047 |
+| 26.04.2022 | 01.05.2022 | § 30 Abs. 1, Bst. i. | geändert | GS 2022.047 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -326,10 +333,17 @@ GS 38.0081
 | § 21 Abs. 3, Bst. b. | 14.05.2019 | 01.01.2019 | eingefügt | GS 2019.023 |
 | § 22 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 25 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
+| § 26 Abs. 1 | 26.04.2022 | 01.05.2022 | geändert | GS 2022.047 |
 | § 27 | 04.06.2013 | 01.06.2013 | aufgehoben | GS 38.133 |
+| § 28 | 26.04.2022 | 01.05.2022 | Titel geändert | GS 2022.047 |
+| § 28 Abs. 1 | 26.04.2022 | 01.05.2022 | geändert | GS 2022.047 |
+| § 28 Abs. 2 | 26.04.2022 | 01.05.2022 | geändert | GS 2022.047 |
+| § 28 Abs. 3 | 26.04.2022 | 01.05.2022 | geändert | GS 2022.047 |
+| § 28 Abs. 4 | 26.04.2022 | 01.05.2022 | geändert | GS 2022.047 |
 | § 30 Abs. 1, Bst. h., 1. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
 | § 30 Abs. 1, Bst. h., 3. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
 | § 30 Abs. 1, Bst. i. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
+| § 30 Abs. 1, Bst. i. | 26.04.2022 | 01.05.2022 | geändert | GS 2022.047 |
 | § 30 Abs. 1, Bst. j., 1. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
 | § 30 Abs. 1, Bst. j., 2. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
 | § 30 Abs. 1, Bst. k., 1. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
