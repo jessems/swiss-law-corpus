@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "704.14"
 title: "Leitungskatasterverordnung"
 lang: "de"
-version: "2012-11-01"
-source: "https://zh.odat.ch/cc/704.14-078.html"
+version: "2022-05-01"
+source: "https://zh.odat.ch/cc/704.14-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23907"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,172 +12,88 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Leitungskatasterverordnung (LKV)
 
-(vom 27. Juni 2012)[^1][^2]
+(vom 26. Januar 2022)[^1][^2]
 
 Der Regierungsrat,
 
-gestützt auf § 19 des Geoinformationsgesetzes (KGeoIG) vom 24. Oktober 2011[^3],
+gestützt auf § 19 Abs. 3 des Kantonalen Geoinformationsgesetzes vom 24. Oktober 2011[^3],
 
 beschliesst:
 
-# A. Zuständigkeit und Aufgaben
+###### § 1 Geltungsbereich
 
-###### § 1 Zuständige Stellen
+<sup>1</sup> Der kantonale Leitungskataster umfasst alle ober- und unterirdischen Versorgungs- und Entsorgungsleitungen, Trassen und die zugehörigen baulichen Objekte der Medien Abwasser, Elektrizität, Fernwärme, Gas, Kommunikation und Wasser.
 
-<sup>1</sup> Die Gemeinden sind für den Leitungskataster zuständig.
+<sup>2</sup> Zusätzlich können weitere Medien und Leitungselemente sowie die Projektperimeter im kantonalen Leitungskataster dargestellt werden.
 
-<sup>2</sup> Für folgende Gebiete sind die Eigentümerinnen und Eigentümer für den Leitungskataster zuständig:
+<sup>3</sup> Die Leitungskatasterinformationen werden durch Metadaten beschrieben. Diese umfassen zusätzlich die Zuständigkeitsperimeter der verschiedenen Leitungsmedien.
 
-- a. Flughafen Zürich,
-- b. Militärflugplatz Dübendorf,
-- c. Waffenplatz Reppischtal,
-- d. Bahngebiet,
-- e. Staatsstrassengebiet,
-- f. Nationalstrassengebiet.
+###### § 2 Begriffe
 
-###### § 2 Aufgaben
+In dieser Verordnung bedeuten:
 
-Die zuständigen Stellen sind für das Anlegen, Verwalten, Nachführen und Archivieren des Leitungskatasters verantwortlich und gewährleisten dessen Verfügbarkeit.
+- a. Werkinformationen: die Gesamtheit aller Daten eines Mediums, die eine Eigentümerin oder ein Eigentümer der Leitungen für den Betrieb und den Unterhalt des Werks benötigt,
+- b. Leitungskatasterinformationen: Teil der Werkinformationen über die Leitungen und Trassen sowie die zugehörigen baulichen Objekte,
+- c. Leitungskatasterauszug: digitaler grafischer Auszug aus den Leitungskatasterinformationen,
+- d. Zuständigkeitsperimeter: Gebiet der dargestellten Versorgungs- und Entsorgungsleitungen (Endversorgung), der Transportleitungen (Durchleitungen) und optional das potenzielle Erschliessungsgebiet einer Eigentümerin oder eines Eigentümers der Leitungen.
 
-# B. Gegenstand und Anforderungen
+###### § 3 Katasterleitung
 
-###### § 3 Gegenstand des Leitungskatasters – a. Nach kantonalem Recht
+<sup>1</sup> Das Amt für Raumentwicklung leitet den kantonalen Leitungskataster.
 
-<sup>1</sup> Der Leitungskataster erfasst die Leitungen mit ihren ober- und unterirdischen baulichen Anlagen insbesondere in den folgenden Bereichen:
+<sup>2</sup> Die Katasterleitung hat insbesondere folgende Aufgaben: sie
 
-- a. Wasserversorgung,
-- b. Gasversorgung,
-- c. Elektrizitätsversorgung,
-- d. Abwasserentsorgung,
-- e. elektrische Anlagen an Strassen,
-- f. Rohrpost, Tele- und Kabelkommunikation,
-- g. Drainagen der landwirtschaftlichen Nutzflächen und der Erholungszonen,
-- h. Transport flüssiger Brennstoffe,
-- i. Wärmeversorgung,
-- j. Verkehrsbetriebe.
+- a. beaufsichtigt die am kantonalen Leitungskataster beteiligten Stellen,
+- b. gibt Standards vor,
+- c. betreibt ein zentrales System zur Datenlieferung und Datenbereitstellung,
+- d. betreibt ein zentrales Leitungskatasterportal,
+- e. stellt Darstellungs- und Downloaddienste bereit,
+- f. regelt die erforderlichen Prozesse für den Zugang und die Nutzung,
+- g. führt ein Monitoring durch.
 
-<sup>2</sup> Leitungen und Anlagen gemäss Rohrleitungsgesetz vom 4. Oktober 1963[^4] sowie öffentliche Gewässer sind nicht Bestandteil des Leitungskatasters.
+<sup>3</sup> Sie setzt eine beratende Fachkommission für den kantonalen Leitungskataster ein.
 
-###### § 4 b. Nach kommunalem Recht
+###### § 4 Eigentümerinnen und Eigentümer
 
-<sup>1</sup> Die Gemeinden können den Gegenstand des Leitungskatasters erweitern.
+Die Eigentümerinnen und Eigentümer der Leitungen sind verpflichtet zur
 
-<sup>2</sup> Sie können projektierte Änderungen von Leitungen in vereinfachter Form erfassen und im Leitungskataster als «Leitung in Planung» oder in Form von Projektperimetern darstellen.
+- a. Lieferung der Leitungskatasterinformationen nach den vorgegebenen Standards
+  - 1. am Ende jeden Quartals und
+  - 2. nach jeder Änderung in den Werkinformationen, die für den kantonalen Leitungskataster von Bedeutung ist,
+- b. Bewirtschaftung der Metadaten im zentralen System,
+- c. Bereinigung der Leitungskatasterinformationen.
 
-###### § 5 Technische und administrative Vorgaben – a. Der Baudirektion
+###### § 5 Zugang
 
-<sup>1</sup> Die Baudirektion erlässt Ausführungsbestimmungen über
+<sup>1</sup> Der Zugang zum Leitungskatasterportal erfolgt über eine automatische Benutzerregistrierung.
 
-- a. die Datenbeschreibungssprache und die Mindestanforderungen an die Daten,
-- b. die Daten- und Darstellungsmodelle sowie die Normen für Geometadaten,
-- c. die Schnittstellen für den Austausch der digitalen Daten und die Anforderungen an den georeferenzierten, webbasierten Darstellungsdienst,
-- d. weitere administrative und technische Belange unter Vorbehalt von § 6.
+<sup>2</sup> Die Nutzung der Dienste setzt eine geprüfte Benutzerregistrierung voraus.
 
-<sup>2</sup> Die Ausführungsbestimmungen richten sich nach den geltenden Normen und Richtlinien der Branchenverbände.
+<sup>3</sup> Die Katasterleitung löscht die Anmeldedaten für die Benutzerregistrierung sechs Monate nach der letzten Anmeldung.
 
-<sup>3</sup> Beim Erlass der Ausführungsbestimmungen stellt die Baudirektion die Mitwirkung der kantonalen Fachstellen, der Gemeinden und der Leitungseigentümerinnen und -eigentümer sicher.
+<sup>4</sup> Sie kann den Zugang sperren.
 
-###### § 6 b. Des ARE
+###### § 6 Nutzung
 
-Das Amt für Raumentwicklung (ARE)
+<sup>1</sup> Die Nutzung des zentralen Leitungskatasterportals umfasst die Einsicht in einen eingeschränkten Ausschnitt des kantonalen Leitungskatasters sowie den Bezug eines Leitungskatasterauszugs und von Daten.
 
-- a. stellt die Geodienste für den Austausch unter Behörden bereit,
-- b. berät in Zusammenarbeit mit den kantonalen Fachstellen sowie den Leitungseigentümerinnen und -eigentümern die Gemeinden beim Anlegen, Verwalten, Nachführen und Archivieren des Leitungskatasters,
-- c. kann in Absprache mit den kantonalen Fachstellen Grundsätze über die Nachführung, Verfügbarkeit und Archivierung des Leitungskatasters festlegen,
-- d. stellt für die vom Kanton vorgegebenen Modelle allgemein zugängliche Prüfinstrumente zur Verfügung.
+<sup>2</sup> Die Katasterleitung kann für die Nutzung der Daten und Dienste technische und verwaltungsorganisatorische Massnahmen treffen.
 
-###### § 7 Geometadaten
+###### § 7 Monitoring
 
-Die Daten des Leitungskatasters werden durch Geometadaten beschrieben.
+Das Monitoring umfasst insbesondere die Überprüfung des Betriebs des zentralen Leitungskatasterportals, der Benutzerregistrierung sowie der Einhaltung der datenschutzrechtlichen Vorschriften.
 
-# C. Anlage, Nachführung und Archivierung
+###### § 8 Besondere Gebiete
 
-###### § 8 Pflichten der Leitungseigentümerinnen und -eigentümer
+Die Katasterleitung kann für besondere Gebiete auf begründetes Gesuch hin
 
-<sup>1</sup> Die Leitungseigentümerinnen und -eigentümer geben den zuständigen Stellen die Daten entsprechend den Anforderungen gemäss §§ 3–7 ab.
+- a. die Entlassung aus der Lieferungspflicht der gebietsinternen Leitungen verfügen,
+- b. die Nutzungsrechte einschränken.
 
-<sup>2</sup> Das ARE kann in Absprache mit den zuständigen Stellen bewilligen, dass die Leitungseigentümerinnen und -eigentümer die Daten in der Form eines georeferenzierten, webbasierten Darstellungsdienstes zur Verfügung stellen.
+###### § 9 Übergangsbestimmung
 
-###### § 9 Datengrundlage – a. Im Allgemeinen
+Die Eigentümerinnen und Eigentümer der Leitungen müssen ihre Lieferpflicht erstmals spätestens zwei Jahre nach Inkrafttreten dieser Verordnung erfüllen.
 
-<sup>1</sup> Der Leitungskataster wird auf der Grundlage der Daten der amtlichen Vermessung angelegt.
-
-<sup>2</sup> Die sichtbaren und die zugänglichen Leitungen sind nach Möglichkeit auf Fixpunkte und Grenzzeichen der amtlichen Vermessung einzumessen.
-
-<sup>3</sup> Die Lage der übrigen Leitungen wird anhand von Plänen der Leitungseigentümerinnen und -eigentümer in den Leitungskataster übertragen.
-
-<sup>4</sup> Lässt sich die Lage einer Leitung vorläufig nicht feststellen, wird diese als «Leitung mit ungenauer Lage» aufgenommen.
-
-###### § 10 b. Einmessen von Leitungen im Besonderen
-
-<sup>1</sup> Die Leitungseigentümerinnen und -eigentümer sind verpflichtet, neue Leitungen vor dem Eindecken der Gräben einmessen zu lassen.
-
-<sup>2</sup> Werden bestehende Leitungen mit ungenauer Lage oder noch nicht im Leitungskataster enthaltene Leitungen freigelegt, so sind sie einzumessen.
-
-<sup>3</sup> Werden neue oder freigelegte Leitungen vor dem Einmessen eingedeckt, so sind sie auf Kosten der Leitungseigentümerinnen und -eigentümer so weit freizulegen, dass die einwandfreie Einmessung möglich wird.
-
-<sup>4</sup> Die zuständigen Stellen regeln in Absprache mit den Leitungseigentümerinnen und -eigentümern das Meldewesen für das Einmessen von Leitungen und das Verfahren für die Aufnahme der Daten in den Leitungskataster.
-
-###### § 11 Zusammenarbeit der zuständigen Stellen
-
-Fällt eine Leitung in den Zuständigkeitsbereich verschiedener Stellen, gleichen diese ihre Daten ab.
-
-# D. Zugang und Nutzung
-
-###### § 12 Zugang
-
-<sup>1</sup> Der Leitungskataster ist beschränkt öffentlich zugänglich (§ 13 Abs. 1 lit. b KGeoIV[^5]).
-
-<sup>2</sup> Folgende Personen haben Zugang:
-
-- a. Werkeigentümerinnen und -eigentümer, die am Leitungskataster beteiligt sind,
-- b. Mitarbeitende der kantonalen und kommunalen Verwaltung, sofern die Daten für die Erfüllung ihrer gesetzlichen Aufgaben notwendig sind,
-- c. Dritte, wenn sie im Auftrag des Kantons oder der Gemeinde handeln oder ein berechtigtes Interesse nachweisen und die Geheimhaltungsinteressen wahren.
-
-###### § 13 Nutzung
-
-<sup>1</sup> Der Leitungskataster steht als Download- und Darstellungsdienst zur Verfügung.
-
-<sup>2</sup> Die Daten des Leitungskatasters werden zusammen mit den Daten der amtlichen Vermessung dargestellt.
-
-<sup>3</sup> Bei der Abgabe von Daten werden Nutzerinnen und Nutzer in geeigneter Form über die Qualität, Aktualität und Vollständigkeit der Daten sowie über den erlaubten Verwendungszweck informiert.
-
-# E. Kostentragung
-
-###### § 14
-
-<sup>1</sup> Die zuständigen Stellen tragen die Kosten für das Anlegen und Verwalten des Leitungskatasters.
-
-<sup>2</sup> Die Kosten für das Erheben der Daten und für den Datentransfer zur zuständigen Stelle gehen zulasten der Leitungseigentümerin oder des Leitungseigentümers.
-
-<sup>3</sup> Die zuständigen Stellen können die Kosten für die Anpassung der Daten oder für die Digitalisierung von Plänen entsprechend den Anforderungen gemäss §§ 3–7 ganz oder teilweise auf die Leitungseigentümerinnen und -eigentümer überwälzen.
-
-<sup>4</sup> Führen die Gemeinden den Leitungskataster gemeinsam mit den Leitungseigentümerinnen und -eigentümern, regeln sie die Kostentragung einvernehmlich.
-
-# F. Schlussbestimmungen
-
-###### § 15 Übergangsfristen
-
-<sup>1</sup> Die Baudirektion erlässt die Ausführungsvorschriften über
-
-- a. die Datenbeschreibung und die Mindestanforderungen gemäss § 5 Abs. 1 lit. a bis zum 31. Dezember 2014,
-- b. die Daten- und Darstellungsmodelle sowie die Normen für die Geometadaten gemäss § 5 Abs. 1 lit. b bis zum 31. Dezember 2015,
-- c. die Schnittstelle für den Austausch der digitalen Daten gemäss § 5 Abs. 1 lit. c bis zum 31. Dezember 2015.
-
-<sup>2</sup> Das ARE stellt die Geodienste für den Austausch unter Behörden gemäss § 6 lit. a bis zum 31. Dezember 2015 bereit.
-
-<sup>3</sup> Die zuständigen Stellen legen den Leitungskataster bis zum 31. Dezember 2021 an.
-
-###### § 16 Übergangsbestimmung
-
-<sup>1</sup> Hausanschlüsse, die im Zeitpunkt des Inkrafttretens der Verordnung noch nicht auf der Grundlage von § 9 Abs. 1–3 erfasst sind, werden nicht in den Leitungskataster aufgenommen.
-
-<sup>2</sup> Vorbehalten bleiben abweichende kommunale Bestimmungen gemäss § 4 Abs. 1.
-
-<sup>3</sup> Sind nach kommunalem Recht die bestehenden Hausanschlüsse ebenfalls zu erfassen, können die Gemeinden die Kosten hierfür der Bauherrschaft auferlegen.
-
-[^1]: OS 67, 384; Begründung siehe ABl 2012-07-13.
-[^2]: Inkrafttreten: 1. November 2012.
+[^1]: OS 77, 198; Begründung siehe ABl 2022-02-04.
+[^2]: Inkrafttreten: 1. Mai 2022.
 [^3]: LS 704.1.
-[^4]: SR 746.1.
-[^5]: LS 704.11.
