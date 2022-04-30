@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.12"
 title: "Gebührentarif für die Berufsbildung"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188454/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215443/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16771"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gebührentarif
 für die Berufsbildung
-vom 9. März 2010 (Stand 1. Juni 2020)
+vom 9. März 2010 (Stand 1. Mai 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -96,14 +96,16 @@ Anhang –
 Anhang –
 Anhang –
 Anhang –
+Anhang –
 
 Änderungstyp
 Grunderlass
 geändert
 Inhalt geändert
 aufgehoben
-Inhalt geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -120,6 +122,7 @@ nGS-Fundstelle
 2015-082
 2015-082
 2020-027
+2022-025
 
 Erlassdatum
 09.03.2010
@@ -132,26 +135,29 @@ Erlassdatum
 22.09.2015
 22.09.2015
 28.04.2020
+20.04.2022
 
 Vollzugsbeginn
 01.08.2010
 01.08.2014
 01.08.2014
 01.01.2015
-01.08.2015
 01.01.2015
 01.08.2015
 01.08.2015
 01.01.2015
+01.08.2015
 01.06.2020
+01.05.2022
 
 Änderungstyp
 Grunderlass
 geändert
 Inhalt geändert
 aufgehoben
-Inhalt geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -168,6 +174,7 @@ nGS-Fundstelle
 2015-082
 2015-082
 2020-027
+2022-025
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -181,24 +188,27 @@ Erlassdatum
 22.09.2015
 22.09.2015
 28.04.2020
+20.04.2022
 
 Vollzugsbeginn
 01.08.2010
 01.08.2014
 01.08.2014
 01.01.2015
-01.08.2015
 01.01.2015
 01.08.2015
 01.08.2015
 01.01.2015
+01.08.2015
 01.06.2020
+01.05.2022
 
 Bestimmung
 Erlass
 Art. 2, Abs. 1, a)
 Anhang 1
 Anhang 1
+Anhang –
 Anhang –
 Anhang –
 Anhang –
@@ -353,15 +363,13 @@ Fr.
 Nr.
 
 20	In kantonalen Berufs-, Studien- und Laufbahnberatungsstellen bezahlen
-20.1	Ratsuchende ab dem 25. Altersjahr und mit anerkanntem
-Abschluss der Sekundarstufe II sowie mit ständigem Wohnsitz im Kanton St.Gallen je Beratungseinheit . . . . . . . . . .
+20.16
 20.2	Ratsuchende ohne ständigen Wohnsitz im Kanton St.Gallen
 je Beratungseinheit  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-20.3	Teilnehmende an Laufbahn- und Standortseminaren je Beratungsstunde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+20.3	Teilnehmende an Laufbahn- und Standortseminaren je Beratungsstunde  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 Fr.
 
-65.–
 130.–
 50.– bis 500.–
 
@@ -374,6 +382,8 @@ sGS 231.811.
 4
 sGS 211.82.
 5	Ganzer Abschnitt geändert durch Nachtrag vom 13. Dezember 2011, nGS 47–5.
+6
+Aufgehoben durch V. Nachtrag vom 20. April 2022, nGS 2022-025; in Vollzug ab 1. Mai 2022.
 
 231.12
 4. Gestalterischer Vorkurs für Erwachsene 1
