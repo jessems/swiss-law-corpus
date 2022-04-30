@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "930.01.1"
 title: "RÈGLEMENT d'application de la loi du 31 mai 2005 sur l'exercice des activités économiques"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/215261/fr"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/241724/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21316"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2018 jusqu'au 30.04.2022 (Actuelle)
-Document généré le : 12.04.2022
+Entrée en vigueur dès le 01.05.2022 jusqu'au 14.07.2024 (Actuelle)
+Document généré le : 08.07.2024
 
 RÈGLEMENT
 930.01.1
@@ -30,9 +30,11 @@ Art. 1
 Dispositions générales
 But
 
-1 Le présent règlement régit les modalités d'exécution de la loi sur l'exercice des activités économiques
+1 Le présent règlement régit les modalités d'exécution de la loi sur l'exercice des activités
 
-(ci-après : la loi).
+économiques[A] (ci-après : la loi).
+
+[A] Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
 
 Art. 2
 
@@ -47,9 +49,14 @@ Art. 3
 
 Service compétent
 
-1 Le Service de la promotion économique et du commerce, Police cantonale du commerce exerce les
+1 Le Service de la promotion économique et du commerce[B], Police cantonale du commerce exerce les
 
-compétences octroyées au département en charge de l'économie (ci-après : le département).
+compétences octroyées au département en charge de l'économie[B] (ci-après : le département).
+[B]
+
+Voir l'organigramme de l'Etat de Vaud
+
+1
 
 Art. 4
 
@@ -60,9 +67,6 @@ Activités économiques présentant un danger pour la sécurité et l'ordre publ
 
 peut porter atteinte à la sécurité, la tranquillité, la santé et la moralité publiques, ainsi qu'à la bonne foi
 en affaires.
-
-1
-
 2 Les activités économiques soumises à l'article 5 de la loi[A] ne sont autorisées que sur présentation
 
 d'une attestation d'assurance responsabilité civile couvrant le risque et valable pour la période
@@ -127,6 +131,10 @@ g.
 
 ...
 
+Modifié par le règlement du 28.11.2018 entré en vigueur le 01.07.2018
+
+2
+
 h.
 
 ...
@@ -142,10 +150,6 @@ j.
 k.
 
 ...
-
-Modifié par le règlement du 28.11.2018 entré en vigueur le 01.07.2018
-
-2
 
 l.
 
@@ -206,6 +210,12 @@ l'autorité qui l'a accordée.
 
 2 L'autorité établit alors un avis d'annulation de l'autorisation, avec copie aux autorités intéressées.
 
+1
+
+Modifié par le règlement du 28.11.2018 entré en vigueur le 01.07.2018
+
+3
+
 Art. 14
 
 Registre cantonal des autorisations (art. 17 de la loi)
@@ -217,12 +227,6 @@ programme informatique nécessaire à la tenue du registre.
 2 Il établit par directive la fréquence de transmission des données des autorisations communales et le
 
 mode de transfert.
-
-1
-
-Modifié par le règlement du 28.11.2018 entré en vigueur le 01.07.2018
-
-3
 
 Art. 15
 
@@ -292,6 +296,8 @@ un préavis motivé au département qui statue.
 2 L'autorisation est établie au nom du requérant.
 3 Elle est valable pour un temps, un lieu et une vente déterminés à l'avance.
 
+4
+
 Art. 18
 
 Inventaire (art. 40 de la loi)
@@ -300,9 +306,6 @@ Inventaire (art. 40 de la loi)
 
 l'indication de leur provenance, de leur valeur et, le cas échéant, de leur prix minimum de vente.
 2 Il doit produire en outre une pièce établissant la propriété de ces objets.
-
-4
-
 3 Le département est en droit de faire contrôler aux frais du requérant la valeur portée à l'inventaire des
 
 marchandises mises en vente, si cette valeur lui paraît sous-estimée ou surestimée. Le prix
@@ -371,6 +374,8 @@ de gré à gré.
 
 enchérisseurs sur le prix ou les qualités d'un objet sont interdits.
 
+5
+
 Art. 22
 
 Procès-verbal de la vente
@@ -380,8 +385,6 @@ Procès-verbal de la vente
 transmis à la commune, à la fin de la vente.
 
 2 La commune transmet le procès-verbal au département.
-
-5
 
 Section II
 
@@ -397,14 +400,14 @@ Procédure (art. 52 de la loi)
 
 l'activité, conformément à l'article 5, alinéa 1, de l'ordonnance fédérale sur l'activité à titre professionnel
 de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un partenariat stable entre
-des personnes venant de l'étranger ou s'y rendant (ci-après : l'ordonnance)[B] .
+des personnes venant de l'étranger ou s'y rendant (ci-après : l'ordonnance)[C] .
 2 Elle doit comprendre tous les renseignements prévus à l'article 5, alinéa 2, de l'ordonnance et être
 
 accompagnée des pièces mentionnées à l'article 5, alinéa 3, de l'ordonnance.
 
 3 Le requérant doit fournir les sûretés prévues aux articles 8 et 9 de l'ordonnance.
 
-[B] Ordonnance du 10.11.1999 sur l'activité à titre professionnel de mandataire visant à la
+[C] Ordonnance du 10.11.1999 sur l'activité à titre professionnel de mandataire visant à la
 
 conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des personnes venant
 de l'étranger ou s'y rendant (RS 221.218.2)
@@ -438,6 +441,8 @@ avant le dépôt de la demande.
 
 [A] Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
 
+6
+
 Art. 27
 
 Durée
@@ -451,8 +456,6 @@ Sûretés (art. 59 de la loi)
 1 Le département fixe le montant des sûretés dans une fourchette comprise entre CHF 10'000.- et
 
 CHF 100'000.-, en fonction de l'importance de l'activité.
-
-6
 
 Chapitre III
 
@@ -488,8 +491,8 @@ Assurance responsabilité civile (art. 64, al. 2 de la loi)
 1 Une attestation d'assurance responsabilité civile valable pour la durée de l'exploitation de l'installation
 
 et dont les montants assurés répondent aux montants fixés dans l'annexe 3 de l'ordonnance sur le
-commerce itinérant[C] doit être produite à l'autorité qui autorise la manifestation.
-[C] Ordonnance du 04.09.2002 sur le commerce itinérant (RS 943.11)
+commerce itinérant[D] doit être produite à l'autorité qui autorise la manifestation.
+[D] Ordonnance du 04.09.2002 sur le commerce itinérant (RS 943.11)
 
 Section II
 Art. 31
@@ -499,10 +502,9 @@ Définition du tabac (art. 66a à 66n de la loi)
 
 1 L'article 2 de l'ordonnance sur les produits du tabac et les produits contenant des succédanés de
 
-tabac destinés à être fumés[D] est applicable.
+tabac destinés à être fumés[E] est applicable.
 
-Aux termes de l'article 60 du présent règlement, cet article entre en vigueur le 1er janvier 2016
-[D] Ordonnance du 27.10.2004 sur les produits du tabac et les produits contenant des succédanés
+[E] Ordonnance du 27.10.2004 sur les produits du tabac et les produits contenant des succédanés
 
 de tabac destinés à être fumés (RS 817.06)
 
@@ -513,11 +515,16 @@ Forme et dépôt de la demande
 1 La demande d'autorisation de vente en détail de tabac est déposée auprès de la municipalité,
 
 accompagnée des pièces suivantes :
+a.
 
-a. la copie d'une pièce d'identité valide, lisible et signée ;
-b. pour les ressortissants étrangers, la copie d'un livret ou d'une autorisation de séjour valide,
-lisible et signé.
-Aux termes de l'article 60 du présent règlement, cet article entre en vigueur le 1er janvier 2016
+la copie d'une pièce d'identité valide, lisible et signée ;
+
+7
+
+b.
+
+pour les ressortissants étrangers, la copie d'un livret ou d'une autorisation de séjour valide, lisible et
+signé.
 
 Art. 33
 
@@ -525,15 +532,26 @@ Forme de l'autorisation
 
 1 La préfecture délivre l'autorisation qui indique :
 
-7
+a.
 
-a. l'identité du titulaire ;
-b. le point de vente (local, appareil automatique, par internet, point de vente temporaire, point de
-vente itinérant) ;
-c. le numéro de l'autorisation ;
-d. la date de délivrance ;
-e. la durée de validité de l'autorisation.
-Aux termes de l'article 60 du présent règlement, cet article entre en vigueur le 1er janvier 2016
+l'identité du titulaire ;
+
+b.
+
+le point de vente (local, appareil automatique, par internet, point de vente temporaire, point de vente
+itinérant) ;
+
+c.
+
+le numéro de l'autorisation ;
+
+d.
+
+la date de délivrance ;
+
+e.
+
+la durée de validité de l'autorisation.
 
 Art. 34
 
@@ -541,8 +559,6 @@ Durée de validité
 
 1 L'autorisation est valable cinq ans.
 2 Elle est renouvelable.
-
-Aux termes de l'article 60 du présent règlement, cet article entre en vigueur le 1er janvier 2016
 
 Art. 35
 
@@ -561,18 +577,28 @@ analogie.
 
 a.
 
-pour les personnes :
-
-- auprès de la préfecture du lieu de domicile du vendeur, ou
-- auprès de la préfecture du lieu de première activité, pour les personnes domiciliées dans un autre canton
-ou à l'étranger.
 b.
 
-pour les entreprises habilitées :
+pour les personnes:
+1.
 
-- auprès de la préfecture du lieu de leur siège social, si celui-ci se trouve dans le Canton de Vaud, ou
-- auprès de la préfecture du lieu de première activité de l'un de leurs vendeurs, pour les entreprises ayant
-leur siège social dans un autre canton.
+auprès de la préfecture du lieu de domicile du vendeur, ou
+
+2.
+
+auprès de la préfecture du lieu de première activité, pour les personnes domiciliées dans un
+autre canton ou à l'étranger.
+
+pour les entreprises habilitées :
+1.
+
+auprès de la préfecture du lieu de leur siège social, si celui-ci se trouve dans le Canton de Vaud,
+ou
+
+2.
+
+auprès de la préfecture du lieu de première activité de l'un de leurs vendeurs, pour les
+entreprises ayant leur siège social dans un autre canton.
 
 8
 
@@ -616,14 +642,14 @@ Art. 38
 
 Pièces à produire (art. 69 de la loi)
 
-1 Les pièces de l'article 69, alinéa 1, lettres a) et b) et alinéa 2, de la loi[E] doivent avoir été établies moins
+1 Les pièces de l'article 69, alinéa 1, lettres a) et b) et alinéa 2, de la loi[F] doivent avoir été établies moins
 
 d'un mois avant le dépôt de la demande.
 
 2 Un titre de propriété ou un bail d'une durée de trois mois au moins et établissant que le requérant
 
 dispose des locaux nécessaires à l'exercice de son activité est joint à la demande.
-[E] Loi du 18.11.1935 sur la police du commerce (BLV 930.01)
+[F] Loi du 18.11.1935 sur la police du commerce (BLV 930.01)
 
 Art. 39
 
@@ -677,7 +703,7 @@ Exceptions à l'autorisation (art. 72 de la loi)
 a.
 
 les appareils mis à disposition par les établissements bancaires au sens de la loi fédérale sur les
-banques et les caisses d'épargne[F], notamment les bancomats ;
+banques et les caisses d'épargne[G], notamment les bancomats ;
 
 b.
 
@@ -686,10 +712,10 @@ les distributeurs électroniques de jeux de loteries ;
 c.
 
 les appareils à sous servant aux jeux de hasard ou aux jeux d'adresse et exploités dans les maisons
-de jeu au sens de la législation fédérale sur les jeux de hasard[G].
+de jeu au sens de la législation fédérale sur les jeux de hasard[H].
 [A] Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
-[F] Loi fédérale du 08.11.1934 sur les banques et les caisses d’épargne (RS 952.0)
-[G] Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
+[G] Loi fédérale du 08.11.1934 sur les banques et les caisses d’épargne (RS 952.0)
+[H] Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
 
 Chapitre V
 
@@ -705,10 +731,10 @@ Champ d'application (art. 75 de la loi)
 
 1 Les articles 75 à 83 de la loi ne s'appliquent aux établissements bancaires au sens de la loi fédérale
 
-sur les banques et les caisses d'épargne[F] qu'en ce qui concerne les crédits à la consommation non
-soumis à la loi fédérale sur le crédit à la consommation[H].
-[F] Loi fédérale du 08.11.1934 sur les banques et les caisses d’épargne (RS 952.0)
-[H] Loi fédérale du 23.03.2001 sur le crédit à la consommation (RS 221.214.1)
+sur les banques et les caisses d'épargne[G] qu'en ce qui concerne les crédits à la consommation non
+soumis à la loi fédérale sur le crédit à la consommation[I].
+[G] Loi fédérale du 08.11.1934 sur les banques et les caisses d’épargne (RS 952.0)
+[I] Loi fédérale du 23.03.2001 sur le crédit à la consommation (RS 221.214.1)
 
 10
 
@@ -753,9 +779,12 @@ e.
 
 les précautions d'usage à prendre lors de l'utilisation de tels appareils.
 
-2 Une directive du département, élaborée en collaboration avec le département en charge de la santé,
+2 Une directive du département, élaborée en collaboration avec le département en charge de la santé[B],
 
 précise l'information relative à l'alinéa 1, lettres c, d, et e devant figurer sur l'affiche.
+[B]
+
+Voir l'organigramme de l'Etat de Vaud
 
 Titre V
 
@@ -780,15 +809,15 @@ Commission d'éthique (art. 98c, al. 2 de la loi)
 
 1 Par "commission d'éthique" on entend la commission cantonale d'éthique de la recherche sur l'être
 
-humain (CER-VD) au sens de la loi sur la santé publique[I] et de la loi fédérale y afférente.
+humain (CER-VD) au sens de la loi sur la santé publique[J] et de la loi fédérale y afférente.
 
 2 Toute modification des dispositions du présent règlement ou de la directive liée aux achats-tests doit
 
 être préalablement soumise à cette commission d'éthique.
 
-[I] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-
 11
+
+[J] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
 Titre VI
 Art. 49
@@ -890,17 +919,43 @@ Emolument de renouvellement (art. 20 de la loi)
 1 Le montant de l'émolument de renouvellement d'une autorisation est forfaitaire et est fixé par type
 
 d'autorisation, sur la base de l'échelle suivante :
+a.
 
-a. autorisation pour activité économique présentant un danger pour la sécurité et l'ordre publics
-(art. 5 de la loi[A] ) : CHF 250.b. ventes aux enchères publiques volontaires : CHF 100.c. activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à
-l'établissement d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant :
-CHF 250.d. courtier ou prêteur en crédit : CHF 500.e. prêt sur gage ou achat à réméré : CHF 250.f.
+autorisation pour activité économique présentant un danger pour la sécurité et l'ordre publics
+(art. 5 de la loi) : CHF 250.-
+
+b.
+
+ventes aux enchères publiques volontaires : CHF 100.-
+
+c.
+
+activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement
+d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant : CHF 250.-
+
+d.
+
+courtier ou prêteur en crédit : CHF 500.-
+
+e.
+
+prêt sur gage ou achat à réméré : CHF 250.-
+
+f.
 
 vente en détail de tabac : CHF 250.-
 
-g. commerce d'occasions : CHF 250.h. par appareil automatique : CHF 100.i.
+g.
 
-autorisation globale d'appareils automatiques : CHF 250.[A] Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
+commerce d'occasions : CHF 250.-
+
+h.
+
+par appareil automatique : CHF 100.-
+
+i.
+
+autorisation globale d'appareils automatiques : CHF 250.-
 
 Art. 53
 
@@ -931,8 +986,6 @@ a.
 
 moins d'une demi-journée de travail : CHF 300.-
 
-13
-
 b.
 
 une demi-journée de travail : CHF 500.-
@@ -940,6 +993,8 @@ une demi-journée de travail : CHF 500.-
 c.
 
 une journée de travail : CHF 800.-
+
+13
 
 Art. 55
 
@@ -994,6 +1049,95 @@ Exécution forcée
 
 légal du canton tant dans les procédures de recouvrement que dans les procédures associées.
 
+Titre VIbis
+Art. 58a
+
+Protection des données 2
+
+Protection des données 2
+
+1 Les autorités cantonales et communales compétentes pour traiter les données personnelles, y
+
+compris sensibles, s'assurent de l'utilité de la démarche dans le cadre de l'accomplissement de leurs
+tâches.
+
+2
+
+Modifié par le règlement du 30.03.2022 entré en vigueur le 01.05.2022
+
+14
+
+Art. 58b
+
+Catégories de données personnelles 2
+
+1 Outre les données, y compris sensibles, prévues à l'article 88e, alinéa 3 LEAE[A], les catégories de
+
+données personnes traitées sont :
+a.
+
+les noms, prénoms, date de naissance, lieu de naissance, état civil, nationalités ;
+
+b.
+
+le numéro AVS à 13 chiffres (NAVS 13) ;
+
+c.
+
+les filiations ascendante et descendante ;
+
+d.
+
+les adresses postales et coordonnées de contact (courriel, téléphone) ;
+
+e.
+
+les profession, employeur, formations ou l'acquisition d'une formation ;
+
+f.
+
+les autres données nécessaires pour la délivrance et la surveillance des autorisations prévues dans
+la loi.
+[A] Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
+
+Art. 58c
+
+Système d'information 2
+
+1 Les données, y compris sensibles, sont traitées via un système d'information du département.
+2 Seules les personnes autorisées des autorités cantonales et communales compétentes y ont accès.
+3 Pour le surplus, les exigences de la Direction générale du numérique et des systèmes d'information
+
+(DGNSI) en matière de sécurité informatique et de droits d'accès aux systèmes d'information de l'Etat
+de Vaud sont applicables.
+
+Art. 58d
+
+Information 2
+
+1 La consultation d'informations relatives aux données portant sur la situation pénale du requérant doit
+
+être portée à la connaissance de ce dernier par l'autorité consultante.
+
+Art. 58e
+
+Conservation, archivage et destruction des données 2
+
+1 Les données sont conservées 10 ans après la clôture du dossier.
+2 A l'échéance de ce délai de 10 ans, les données à archiver sont versées aux archives cantonales selon
+
+les règles définies dans le calendrier de conservation.
+
+3 Les données qui ne sont pas versées aux archives cantonales à l'échéance de leur délai de
+
+conservation sont détruites.
+
+2
+
+Modifié par le règlement du 30.03.2022 entré en vigueur le 01.05.2022
+
+15
+
 Titre VII
 Art. 59
 
@@ -1004,8 +1148,6 @@ Abrogation
 
 économiques (RLEAE) est abrogé, dès l'entrée en vigueur du présent règlement.
 
-14
-
 Art. 60
 
 Disposition finale
@@ -1015,4 +1157,4 @@ Disposition finale
 vigueur le 1er novembre 2014, à l'exception des articles 31 à 34, qui entrent en vigueur le 1er
 janvier 2016.
 
-15
+16
