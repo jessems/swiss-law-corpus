@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "921.153"
 title: "Reglement über die Vergütungen für angeordnete Überwachungs- und Bekämpfungsmassnahmen von schädlichen Organismen"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/921.153/versions/2220/show_as_json"
+version: "2022-05-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/921.153/versions/2351/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33377"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Vergütungen für angeordnete Überwachungs- und Bekämpfungsmassnahmen von schädlichen Organismen
 
-Vom 23. Februar 2021 (Stand 1. Januar 2021)
+Vom 23. Februar 2021 (Stand 1. Mai 2022)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
@@ -85,7 +85,7 @@ beschliesst:
 
 <sup>2</sup> Diese Strategie wird mit dem kantonalen Pflanzenschutzdienst in einer vorgängig unterzeichneten Vereinbarung festgelegt.
 
-<sup>3</sup> Finanziell unterstützt wird der zeitliche Aufwand für die Bekämpfungsmethode (exkl. Büro und Verwaltung) sowie die Maschinenkosten (exkl. Spritzmittelprodukte) bis maximal Fr. 5000.– pro ha.
+<sup>3</sup> Finanziell unterstützt wird der zeitliche Aufwand für die Bekämpfungsmethode (exkl. Büro und Verwaltung) sowie die Maschinenkosten (exkl. Spritzmittelprodukte) bis maximal Fr. 10 000.– pro ha. \*
 
 ###### § 6 Höhe der Entschädigung bei schädlichen Organismen bei Feldkulturen
 
@@ -94,6 +94,7 @@ beschliesst:
 - a) Arbeitskosten pro Stunde: Fr. 32.–
 - b) Fahrkosten pro Kilometer (PKW): Fr. 0.70
 - c) Maschinen, Geräte: Tarife der Forschungsanstalt Agroscope FAT Tänikon
+- d) \* weitere Kosten: gemäss Bekämpfungsstrategie.
 
 ###### § 7 Höhe der Entschädigung bei beauftragten Kontrolleuren
 
@@ -121,12 +122,16 @@ GS 2021/013
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 23.02.2021 | 01.01.2021 | Erlass | Erstfassung | GS 2021/013 |
+| 25.06.2022 | 01.05.2022 | § 5 Abs. 3 | geändert | GS 2022/039 |
+| 25.06.2022 | 01.05.2022 | § 6 Abs. 1, d) | eingefügt | GS 2022/039 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.02.2021 | 01.01.2021 | Erstfassung | GS 2021/013 |
+| § 5 Abs. 3 | 25.06.2022 | 01.05.2022 | geändert | GS 2022/039 |
+| § 6 Abs. 1, d) | 25.06.2022 | 01.05.2022 | eingefügt | GS 2022/039 |
 
 [^1]: BGS 921.15
 [^2]: BGS 921.15
