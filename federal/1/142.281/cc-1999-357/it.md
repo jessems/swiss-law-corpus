@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordinanza dell' 11 agosto 1999 concernente l'esecuzione dell'allontanamento e dell'espulsione di stranieri (OEAE)"
 short: "OEAE"
 lang: "it"
-version: "2022-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20220301/it/xml/fedlex-data-admin-ch-eli-cc-1999-357-20220301-it-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20220501/it/xml/fedlex-data-admin-ch-eli-cc-1999-357-20220501-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’esecuzione dell’allontanamento <br>e dell’espul
 
 (OEAE)
 
-dell’11 agosto 1999 (Stato 1° marzo 2022) (Stato 1° marzo 2022)
+dell’11 agosto 1999 (Stato 1° maggio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -388,13 +388,38 @@ L’UFG può ridurre l’importo da restituire o rinunciare alla restituzione se
 
 <sup>2</sup> Per il rimanente, la procedura è retta per analogia dagli articoli 25–33 OPPM[^78].
 
-# Sezione 1d:[^79] Conservazione e cancellazione dei dati medici per valutare l’idoneità al trasporto (art. 71b cpv. 2 LStrI)
+# Sezione 1d:[^79] Valutazione dell’idoneità al trasporto (art. 71b LStrI)
 
-###### Art. 15p
+###### Art. 15p Competenza
 
-<sup>1</sup> Le autorità abilitate a richiedere dati medici in virtù dell’articolo 71*b* capoverso 1 LStrI possono trattarli fino all’esecuzione dell’allontanamento o dell’espulsione dello straniero.
+Il medico che, su incarico della SEM, assicura il monitoraggio medico sull’esecuzione dell’allontanamento o dell’espulsione al momento della partenza ha competenza di decidere se, dal punto di vista medico, la persona interessata è idonea al trasporto nel quadro dell’esecuzione di un allontanamento o di un’espulsione.
 
-<sup>2</sup> I dati medici sono cancellati al più tardi dodici mesi dopo che lo straniero ha lasciato la Svizzera o dopo la costatazione del suo passaggio alla clandestinità.
+###### Art. 15q Trasmissione di dati medici per valutare l’idoneità al trasporto
+
+<sup>1</sup>
+
+Il medico curante può trasmettere unicamente i dati medici:
+
+- a. di cui dispone al momento della richiesta; e
+- b. che sono necessari per valutare l’idoneità al trasporto della persona interessata in vista dell’esecuzione dell’allontanamento o dell’espulsione.
+
+<sup>2</sup> I servizi di cui all’articolo 71*b* capoverso 1 lettere a–c LStrI chiedono per scritto al medico curante i dati medici necessari e gli indicano il medico competente per la decisione relativa all’idoneità al trasporto secondo l’articolo 15*p*.
+
+<sup>3</sup> Il medico curante informa la persona interessata sull’obbligo di comunicare i dati che lo vincola per legge.
+
+<sup>4</sup> Il medico curante trasmette senza indugio i dati medici necessari al medico di cui all’articolo 15*p* e informa al contempo i servizi di cui all’articolo 71*b* capoverso 1 lettere a e b LStrI in merito alla trasmissione dei dati.
+
+###### Art. 15r Comunicazione della decisione riguardante l’idoneità al trasporto e delle informazioni per l’organizzazione della partenza
+
+Il medico di cui all’articolo 15*p* comunica senza indugio ai servizi di cui all’articolo 71*b* capoverso 1 lettere a e b LStrI la decisione relativa all’idoneità al trasporto e le informazioni necessarie per l’organizzazione della partenza.
+
+###### Art. 15s Trattamento e cancellazione di dati medici e di informazioni per l’organizzazione della partenza
+
+<sup>1</sup> I medici di cui all’articolo 15*p* possono trattare i dati medici fino all’esecuzione dell’allontanamento o dell’espulsione dello straniero.
+
+<sup>2</sup> I servizi di cui all’articolo 71*b* capoverso 1 lettere a e b LStrI possono trattare le informazioni per l’organizzazione della partenza di cui all’articolo 15*r* fino all’esecuzione dell’allontanamento o dell’espulsione dello straniero.
+
+<sup>3</sup> I dati medici e le informazioni per l’organizzazione della partenza sono cancellati al più tardi dodici mesi dopo che lo straniero ha lasciato la Svizzera o che è stato constatato il suo passaggio alla clandestinità.
 
 # Sezione 2: Ammissione provvisoria
 
@@ -1225,7 +1250,7 @@ Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 [^76]: RS 341.1
 [^77]: RS 341
 [^78]: RS 341.1
-[^79]: Introdotta dal n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6167).
+[^79]: Introdotta dal n. I dell’O del 25 ott. 2017 (RU 2017 6167). Nuovo testo giusta il n. I dell’O del 18 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 202).
 [^80]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
 [^81]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
 [^82]: Nuovo testo giusta il n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6167).
