@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20220401-fr-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20220501/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20220501-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur les marchandises bénéficiant d’allégements douanie
 
 (Ordonnance sur les allégements douaniers, OADou)
 
-du 4 avril 2007 (Etat le 1<sup>er</sup> avril 2022)
+du 4 avril 2007 (Etat le 1<sup>er</sup> mai 2022)
 
 Le Département fédéral des finances (DFF),
 
@@ -376,9 +376,9 @@ Annexe 1
 | 1005. 90 29 | Grains de maïs | pour la fabrication de pop-corn pour l’alimentation humaine | —.50 |
 | 1007. 90 29 | Sorgho à grains | pour la fabrication de denrées alimentaires avec résidus pour <br>l’affouragement | exempt |
 | 1008. 10 29 | Sarrasin | pour la fabrication de denrées alimentaires sans résidus pour l’affouragement | —.60 |
-| 1008. 10 29 | Sarrasin | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 2.–– |
+| 1008. 10 29 | Sarrasin | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
 | 1008. 29 29 | Millet | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
-| 1008. 30 20 | Alpiste | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 2.–– |
+| 1008. 30 20 | Alpiste | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
 | 1008. 40 29 | Fonio (*Digitaria spp.*) | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | exempt |
 | 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | exempt |
 | 1008. 60 39 | Triticale | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | exempt |
@@ -408,7 +408,7 @@ Annexe 1
 | 1104. 23 90 | Grains de maïs concassés | pour usages techniques | 1.— |
 | 1104. 29 13 | Autres grains travaillés d’épeautre, mondés ou perlés | pour usages techniques | 40.— |
 | 1104. 29 18 | Autres grains travaillés de froment (blé), de seigle, de méteil ou de triticale, mondés ou perlés | pour usages techniques | 40.— |
-| 1104. 29 22 | Autres grains travaillés de millet | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | ––.85 |
+| 1104. 29 22 | Autres grains travaillés de millet | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | ––.50 |
 | 1104. 29 22 | Autres grains travaillés de millet | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 29 32 | Autres grains travaillés d’orge | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 2.40 |
 | 1104. 29 32 | Autres grains travaillés d’orge | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
