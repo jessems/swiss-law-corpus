@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "2.3225"
 title: "REGLEMENT über die Justizverwaltung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/215364/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215617/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18320"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 2.3225
 REGLEMENT
 über die Justizverwaltung
-(vom 28. November 20191; Stand am 1. Januar 2020)
+(vom 28. November 20191; Stand am 1. Mai 2022)
 
 Das Obergericht des Kantons Uri,
 gestützt auf Artikel 8c des Gesetzes vom 17. Mai 1992 über die Organisation der richterlichen Behörden (Gerichtsorganisationsgesetz [GOG]) 2,
@@ -36,33 +36,34 @@ Aufsichtskommission
 
 Die Zusammensetzung, die Beschlussfähigkeit, die Beratung und
 Abstimmung richten sich nach dem GOG.
-Artikel 4
+Artikel 43
 
 Verwaltungskommission
 a) Zusammensetzung
 
 1 Die Kommission besteht aus dem oder der Vorsitzenden, einer Stellvertre-
 
-tung und zwei ständigen Mitgliedern sowie aus nicht ständigen Mitgliedern.
-2 Der oder die Vorsitzende, die Stellvertretung und ein ständiges Mitglied
-
-gehören der Aufsichtskommission an und werden von dieser gewählt.
-
-1
-2
+tung und drei Mitgliedern.
 
 AB vom 20. Dezember 2019
 RB 2.3221
+Fassung gemäss OGB vom 22. April 2022, in Kraft gesetzt auf den 1. Mai 2022 (AB vom
+29. April 2022).
+1
+2
+3
 
 1
 
 2.3225
-3 Das Landgerichtspräsidium I Uri ist das andere ständige Mitglied. Davon
+2 Der oder die Vorsitzende, die Stellvertretung und zwei Mitglieder gehören
 
-ausgenommen sind Angelegenheiten gemäss Artikel 9 Absatz 2 Buchstabe b Ziffer 2 und 3 und Artikel 10 Absatz 3. Hier ist ein weiteres Mitglied
-der Aufsichtskommission das zweite ständige Mitglied.
-4 Die ständigen Mitglieder können sich im Einzelfall auch vertreten lassen.
+der Aufsichtskommission an und werden von dieser gewählt. Das fünfte
+Mitglied ist das Landgerichtspräsidium I Uri.
+3 Das Landgerichtspräsidium I Uri wirkt in Angelegenheiten, die das
 
+Personal anderer richterlicher Behörden als das Landgericht oder Landgerichtspräsidium Uri betreffen, nicht mit. In diesen Fällen ist die Kommission
+durch ein weiteres Mitglied aus der Aufsichtskommission zu ergänzen.
 Artikel 5
 
 b) Anhörungsrecht
@@ -70,16 +71,14 @@ b) Anhörungsrecht
 1 Berührt ein Geschäft eine andere richterliche Behörde als das Obergericht
 
 oder das Landgerichtspräsidium oder Landgericht Uri, ist diese anzuhören.
-2 Berührt ein Geschäft in besonderer Weise eine andere richterliche
+2 ...4
 
-Behörde als das Obergericht oder das Landgerichtspräsidium oder Landgericht Uri, wird durch die Verwaltungskommission ein Mitglied oder eine
-mitarbeitende Person dieser Behörde als nicht ständiges Mitglied beigezogen.
-Artikel 6
+Artikel 65
 
 c) Beschlussfähigkeit
 
 Die Beschlussfähigkeit der Kommission richtet sich nach Artikel 80 Absatz 1
-der Kantonsverfassung3. Nicht ständige Mitglieder sind stimmberechtigt.
+der Kantonsverfassung6.
 Artikel 7
 
 d) Abstimmung
@@ -104,9 +103,14 @@ b) Verwaltungskommission
 terlichen Behörden. Mit Ausnahme des Personalrechts nimmt sie alle
 Aufgaben wahr, deren Erledigung nicht einer Verfügung bedarf.
 
-3
-
+Aufgehoben durch OGB vom 22. April 2022, in Kraft gesetzt auf den 1. Mai 2022 (AB
+vom 29. April 2022).
+5
+Fassung gemäss OGB vom 22. April 2022, in Kraft gesetzt auf den 1. Mai 2022 (AB vom
+29. April 2022).
+6
 RB 1.1101
+4
 
 2
 
@@ -138,7 +142,27 @@ d) Informatik (Hardware/Software):
 5. Verantwortlichkeit IT-Sicherheit.
 e) Diverses:
 1. Verantwortlichkeit Webauftritt Gerichte;
-2. Erstellung von Statistiken und Erstellung des Rechenschaftsberichtes über die Rechtspflege des Kantons Uri.
+2. Erstellung von Statistiken.7
+
+Fassung gemäss OGB vom 22. April 2022, in Kraft gesetzt auf den 1. Mai 2022 (AB vom
+29. April 2022).
+7
+
+3
+
+2.3225
+Artikel 9a8
+
+Personalrechtliche Verfügungen
+
+1 Die Zuständigkeit des oder der Vorsitzenden und der Verwaltungskom-
+
+mission zum Erlass personalrechtlicher Verfügungen richtet sich sinngemäss nach der Personalverordnung9 und dem Personalreglement10.
+
+2 Soweit in diesen Erlassen der Regierungsrat als zuständig erklärt wird, ist
+
+es im Bereich der Justizverwaltung die Verwaltungskommission andernfalls
+der oder die Vorsitzende.
 Artikel 10
 
 Administrative Leiterin oder Administrativer Leiter
@@ -151,10 +175,6 @@ richterlichen Behörden wahr.
 2 Sie oder er nimmt an den Sitzungen der Verwaltungskommission mit bera-
 
 tender Stimme teil. Sie oder er bereitet die Geschäfte der Verwaltungskommission vor und setzt deren Beschlüsse um.
-
-3
-
-2.3225
 3 Wahlbehörde ist die Verwaltungskommission. Das Landgerichtspräsidium
 
 I Uri ist anzuhören.
@@ -166,5 +186,13 @@ Dieses Reglement tritt am 1. Januar 2020 in Kraft.
 Im Namen des Obergerichtes
 Der Präsident: Rolf Dittli
 Der Gerichtsschreiber: Matthias Jenal
+
+Eingefügt durch OGB vom 22. April 2022, in Kraft gesetzt auf den 1. Mai 2022 (AB vom
+29. April 2022).
+9
+RB 2.4211
+10
+RB 2.4213
+8
 
 4
