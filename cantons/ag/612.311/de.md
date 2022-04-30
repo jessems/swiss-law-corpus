@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.311"
 title: "Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211357/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215414/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1641"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF)
-Vom 5. Dezember 2012 (Stand 1. Januar 2022)
+Vom 5. Dezember 2012 (Stand 1. Mai 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 36 Abs. 2, 42 Abs. 2, 44 und 45 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 1), die §§ 1
@@ -99,8 +99,7 @@ Kostenstellen und Kostenträger
 2 Kostenträger sind die Leistungen und Vorhaben des Aufgabenbereichs.
 § 8
 Kostenstufen
-1
-Die Kosten sind gemäss den nachfolgenden 4 Stufen auszuweisen:
+1 Die Kosten sind gemäss den nachfolgenden 4 Stufen auszuweisen:
 a)
 Kostenstufe 1: sämtliche der Leistung oder dem Vorhaben direkt zugewiesene
 Primärkosten und -erlöse (ohne bilanzielle Abschreibungen Verwaltungsvermögen),
@@ -131,8 +130,7 @@ Aufgabenbereichs innerhalb derselben Steuergrösse vorgenommen.
 Grundsätze
 1 Die zuständige Instanz führt das Rechnungswesen in ihren Aufgabenbereichen. Sie
 bestimmt die zentrale Stelle für das Rechnungswesen.
-2
-Das Büro des Grossen Rats, die Finanzkontrolle und die beauftragte Person für Öffentlichkeit und Datenschutz können ihre Aufgaben im Zusammenhang mit dem
+2 Das Büro des Grossen Rats, die Finanzkontrolle und die beauftragte Person für Öffentlichkeit und Datenschutz können ihre Aufgaben im Zusammenhang mit dem
 Rechnungswesen einem Departement oder der Staatskanzlei übertragen.
 3 Das DFR ist verantwortlich für die Aufsicht über die fachliche Führung sowie die
 Weiterentwicklung des kantonalen Rechnungswesens inklusive der dazugehörigen
@@ -195,17 +193,15 @@ Fr. 5 Mio. dem Regierungsrat vorgelegt. *
 5 Die bei Vergaben und Ausgaben abzuschliessenden Verträge werden von den für
 die Vergabe beziehungsweise die Ausgabe zuständigen Stellen unterzeichnet. Die
 Verträge sind von mindestens zwei Personen zu unterschreiben. *
-§ 14
-Anweisungen
-1 Eine Anweisung stellt den Auftrag für eine Buchung zu Lasten oder zu Gunsten
-eines Kontos der Erfolgsrechnung, der Investitionsrechnung oder der Bilanz dar.
 
 5
 
 612.311
-2 Mit der Belegprüfung wird die Ordnungsmässigkeit der Buchung bestätigt bezüg-
-
-lich: *
+§ 14
+Anweisungen
+1 Eine Anweisung stellt den Auftrag für eine Buchung zu Lasten oder zu Gunsten
+eines Kontos der Erfolgsrechnung, der Investitionsrechnung oder der Bilanz dar.
+2 Mit der Belegprüfung wird die Ordnungsmässigkeit der Buchung bestätigt bezüglich: *
 a) * …
 b) * …
 c) * …
@@ -291,7 +287,8 @@ primären Bedürfnis geführt.
 2 Erfordert die Umsetzung eines Vorhabens eine Aufteilung des Verpflichtungskredits
 auf mehrere Aufgabenbereiche, ist dies in der Kreditvorlage aufzuzeigen. Die Zuständigkeiten der an einem Verpflichtungskredit beteiligten Aufgabenbereiche oder Instanzen sind schriftlich festzulegen und dem DFR zur Kenntnis zu bringen.
 3 Im Aufgabenbereich Immobilien stellt das Bedürfnisdepartement in der Regel Antrag für einen Verpflichtungskredit.
-4 Verpflichtungskredite im Bereich Hochbau werden im Aufgabenbereich Immobilien
+4
+Verpflichtungskredite im Bereich Hochbau werden im Aufgabenbereich Immobilien
 geführt. Davon ausgenommen sind Hochbauten im Aufgabenbereich Verkehrsinfrastruktur.
 § 21
 Führung von Verpflichtungskrediten
@@ -331,8 +328,7 @@ des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
 VRPG) vom 4. Dezember 2007 1) in der Regel zu verzinsen. Ab der zweiten Mahnung
 wird jeweils eine Mahngebühr von Fr. 35.– erhoben.
 4 Ein Zahlungsaufschub darf nur gewährt werden, wenn er die Erfüllung der Forderung nicht zusätzlich gefährdet.
-5
-Ein Erlass ist zulässig, wenn feststeht, dass die Betreibung erfolglos sein wird oder
+5 Ein Erlass ist zulässig, wenn feststeht, dass die Betreibung erfolglos sein wird oder
 die Kosten in einem offensichtlichen Missverhältnis zum ausstehenden Betrag stehen.
 Der Erlass von Forderungen aus anderen Gründen bedarf der Zustimmung des DFR,
 wenn er nicht auf einem richterlichen Entscheid beruht oder rechtsatzmässig vorgesehen ist.
@@ -447,8 +443,7 @@ mit den verabschiedeten Planungsgrundlagen (Entwicklungsleitbild, Aufgaben- und
 Finanzplan sowie Planungsberichte).
 § 34
 Risiko-Minimierung und internes Kontrollsystem (IKS)
-1
-Der Risiko-Minimierung dient ein wirksames und vorausschauendes Chancen- und
+1 Der Risiko-Minimierung dient ein wirksames und vorausschauendes Chancen- und
 Risikomanagement. Dieses soll mögliche künftige Ereignisse und Entwicklungen sowie deren finanzielle und nichtfinanzielle Auswirkungen auf die Erreichung der Ziele
 voraussehen.
 2 Chancen und Risiken sollen frühzeitig identifiziert, analysiert und bewertet werden.
@@ -835,18 +830,23 @@ AGS Fundstelle
 612.311
 Beschluss
 10.11.2021
+02.03.2022
 
 Inkrafttreten
 01.01.2022
+01.05.2022
 
 Element
+Anhang 04
 Anhang 04
 
 Änderung
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2021/18-19
+2022/10-08
 
 15
 
@@ -1185,18 +1185,23 @@ AGS Fundstelle
 612.311
 Element
 Anhang 04
+Anhang 04
 
 Beschluss
 10.11.2021
+02.03.2022
 
 Inkrafttreten
 01.01.2022
+01.05.2022
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
 2021/18-19
+2022/10-08
 
 17
 
@@ -2198,13 +2203,11 @@ Verrechnung Anklagegebühr
 4
 
 612.311
-Anhang 4 1 (Stand 1. Januar 2022)
-Verwendungszweck und Verfügungskompetenz Fonds (§ 30 Abs. 2)
+Anhang 4 1 (Stand 1. Mai 2022)
+Verwendungszweck und Verfügungskompetenz Fonds und Legate (§ 30 Abs. 2)
 Aufgabenbereich 315 Sonderschulung, Heime und Werkstätte
 Bezeichnung
 Behindertenfonds
-
-1
 
 Verwendungszweck
 Unterstützung und Förderung, für die keine
@@ -2222,7 +2225,7 @@ Departement Bildung, Kultur und Sport auf
 Antrag der Abteilung Sonderschulung,
 Heime und Werkstätten.
 
-Anhang 4 zur Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311).
+1 Anhang 4 zur Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311).
 
 1
 
@@ -2507,6 +2510,11 @@ Aargauische
 Maturitätsschule für
 Erwachsene (AME)
 
+Unterstützungsfonds
+Chagall Baden
+
+6
+
 Verwendungszweck
 Finanzielle Unterstützung für Schülerinnen
 und Schüler im Zusammenhang mit
@@ -2519,25 +2527,40 @@ der AME, die sich durch eine grosse
 Leistungsbereitschaft auszeichnen und sich
 in einer finanziellen Notlage befinden.
 
+Förderprogramm für talentierte und
+motivierte Jugendliche aus finanziell
+bescheidenen Verhältnissen (insbesondere
+mit Migrationshintergrund) für einen
+erfolgreichen Übergang von der
+Sekundarstufe I in die Mittelschule oder in
+eine anspruchsvolle Berufslehre mit
+Berufsmaturität.
+
 Verfügungskompetenz
 Bis Fr. 100'000.– im Einzelfall die
 Schulleitung, in allen anderen Fällen das
 Departement Bildung, Kultur und Sport auf
 Antrag der Abteilung Berufsbildung und
 Mittelschulen.
-Bis Fr. 3'000. – im Einzelfall (maximal pro
+Bis Fr. 3'000.– im Einzelfall (maximal pro
 Gesuch) abschliessend zwei Mitglieder der
 Schulleitung der AME und einem Mitglied
 der Schulkommission der AME. Auf Antrag
 der Studierenden ab dem zweiten Semester
 nach Eintritt in die AME.
+Bis Fr. 100'000.– im Einzelfall durch die
+Rektorin/den Rektor der Kantonsschule
+Baden mit Einbezug von zwei Mitgliedern
+der Projektleitung. In allen anderen Fällen
+das Departement Bildung, Kultur und Sport
+auf Antrag der Abteilung Berufsbildung und
+Mittelschulen.
 
+612.311
 Aufgabenbereich 325 Hochschulen
 Bezeichnung
 Fonds Alice
 Weiersmüller
-
-6
 
 Verwendungszweck
 Ausrichtung von Stipendien an Studierende
@@ -2549,8 +2572,13 @@ Gesuch); abschliessend die Sektion
 Stipendien des Departements Bildung.
 Kultur und Sport
 
+7
+
 612.311
 Aufgabenbereich 340 Kultur
+
+8
+
 Bezeichnung
 Aargauischer
 Kulturfonds
@@ -2590,15 +2618,11 @@ Abteilung Kultur, in allen anderen Fällen das
 Departement Bildung, Kultur und Sport auf
 Antrag der Abteilung Kultur.
 
-7
-
 612.311
 Aufgabenbereich 510 Soziale Sicherheit
 Bezeichnung
 Aargauischer
 Sozialfonds
-
-8
 
 Verwendungszweck
 Unterstützung und Förderung im
@@ -2617,11 +2641,15 @@ Fällen das Departement Gesundheit und
 Soziales auf Antrag des Kantonalen
 Sozialdiensts.
 
+9
+
 612.311
 Aufgabenbereich 535 Gesundheit
 Bezeichnung
 Fonds Hugo und Elsa
 Isler
+
+10
 
 Verwendungszweck
 Förderung von Behandlungsmethoden und
@@ -2645,15 +2673,11 @@ Vorsteherin beziehungsweise der Vorsteher
 des Departements Gesundheit und
 Soziales.
 
-9
-
 612.311
 Aufgabenbereich 540 Militär und Bevölkerungsschutz
 Bezeichnung
 Aargauischer
 Winkelriedfonds
-
-10
 
 Verwendungszweck
 a. Im Militärdienst erkrankte oder
@@ -2687,3 +2711,5 @@ der Regierungsrat. Für Zuwendungen
 werden grundsätzlich die Fondserträge
 verwendet. Im Bedarfsfall kann auch das
 Kapital des Fonds verwendet werden.
+
+11
