@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/595_595_595"
 title: "Ordonnance du 18 décembre 1995 sur le service de la navigation aérienne (OSNA)"
 short: "OSNA"
 lang: "fr"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/595_595_595/20191001/fr/xml/fedlex-data-admin-ch-eli-cc-1996-595_595_595-20191001-fr-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/595_595_595/20220501/fr/xml/fedlex-data-admin-ch-eli-cc-1996-595_595_595-20220501-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le service de la navigation aérienne
 
 (OSNA)**[^1]**
 
-du 18 décembre 1995 (Etat le 1<sup>er</sup> octobre 2019)
+du 18 décembre 1995 (Etat le 1<sup>er</sup> mai 2022)
 
 Le Conseil fédéral suisse,
 
@@ -116,38 +116,27 @@ Les prestataires de services rendent immédiatement compte des événements suiv
 
 ## Section 3 Langue utilisée en radiotéléphonie
 
-###### Art. 5 Langue utilisée en radiotéléphonie dans les régions limitrophes
+###### Art. 5[^16] Langue utilisée en radiotéléphonie dans les régions limitrophes pour le trafic selon les règles de vol aux instruments et le trafic commercial selon les règles de vol à vue
 
-<sup>1</sup>
+<sup>1</sup> Dans les régions où Skyguide ou un tiers au sens de l’art. 9*a* fournit des services de navigation aérienne transfrontaliers, l’OFAC peut, à la demande de Skyguide ou de l’exploitant d’aérodrome, autoriser des dérogations au principe consacré par l’art. 10*a*, al. 1, LA pour le trafic selon les règles de vol aux instruments et le trafic commercial selon les règles de vol à vue lorsque le requérant démontre que l’usage d’une autre langue, en plus de l’anglais, ne compromet pas la sécurité aérienne.
 
-L’OFAC peut autoriser des dérogations au principe consacré par l’art. 10*a* LA selon lequel les communications radiotéléphoniques avec le service de la navigation aérienne s’effectuent en anglais dans l’espace aérien suisse:
+<sup>2</sup> Lorsque la fourniture de services de navigation aérienne dans l’espace aérien suisse a été déléguée à des prestataires étrangers qui fournissent des services de navigation aérienne en plusieurs langues sur territoire étranger, l’usage de ces langues est aussi admis dans l’espace aérien suisse dans le secteur de contrôle aérien transfrontalier.
 
-- a. dans les régions où Skyguide fournit des services transfrontaliers: à la demande de Skyguide, d’un exploitant d’aérodrome ou des organisations aéronautiques concernées;
-- b. dans les régions où des services de navigation aérienne dans l’espace aérien suisse sont sous-traités ou délégués à une autorité ou à des organismes étrangers, à la demande d’un exploitant d’aérodrome et après avoir entendu le prestataire de services étranger concerné.
+###### Art. 5a[^17] Langue utilisée en radiotéléphonie avec Swiss Radar pour le trafic selon les règles de vol à vue
 
-<sup>2</sup> L’OFAC accepte une demande de dérogation lorsque l’application du principe visé à l’al. 1 entraînerait au sein d’un secteur de contrôle aérien un changement de langue dans la communication entre l’équipage de conduite et le service de la navigation aérienne et compromettrait de ce fait la sécurité aérienne.
+Les communications radiotéléphoniques avec Swiss Radar ont lieu en anglais. Les dérogations publiées dans l’AIP sont réservées.
 
-<sup>3</sup> L’OFAC statue par voie de décision de portée générale, décision qu’il fait publier dans la Feuille fédérale et dans l’AIP.
+# Chapitre 2 Tâches de la navigation aérienne[^18]
 
-###### Art. 5a Langue utilisée en radiotéléphonie pour les services d’information de vol
+## Section 1 Skyguide[^19]
 
-Pour des raisons de sécurité, il peut être dérogé au principe consacré par l’art. 10*a* LA selon lequel les communications radiotéléphoniques avec le service de la navigation aérienne s’effectuent en anglais dans l’espace aérien suisse lorsque le vol a lieu hors des zones suivantes:
+###### Art. 6[^20] Tâches
 
-- a. les espaces aériens de classe C et D;
-- b. les zones à utilisation obligatoire de radio (Radio Mandatory Zone; RMZ); les zones réglementées à utilisation obligatoire de radio;
-- c. les zones d’information de vol (Flight Information Zone; FIZ) visées à l’art. 15 de l’ordonnance du DETEC du 20 mai 2015 concernant les règles de l’air applicables aux aéronefs[^16].
-
-# Chapitre 2 Tâches de la navigation aérienne[^17]
-
-## Section 1 Skyguide[^18]
-
-###### Art. 6[^19] Tâches
-
-<sup>1</sup> Skyguide fournit les services figurant dans l’annexe 1, pour autant qu’ils n’aient pas été délégués en vertu des art. 40*b* et 40*b*<sup>bis</sup> LA. Skyguide est en outre l’autorité ATS, au sens des annexes 2 et 11[^20] de la Convention de Chicago.
+<sup>1</sup> Skyguide fournit les services figurant dans l’annexe 1, pour autant qu’ils n’aient pas été délégués en vertu des art. 40*b* et 40*b*<sup>bis</sup> LA. Skyguide est en outre l’autorité ATS, au sens des annexes 2 et 11[^21] de la Convention de Chicago.
 
 <sup>2</sup> D’entente avec les Forces aériennes, et après avoir entendu Skyguide, l’OFAC peut contraindre cette dernière à fournir, à titre temporaire et dans des cas particuliers, d’autres prestations relevant de la navigation aérienne; ce faisant, il désigne le débiteur des coûts.
 
-###### Art. 6a[^21] Restrictions de la collaboration au sens de l’art. 40b, al. 3, LA
+###### Art. 6a[^22] Restrictions de la collaboration au sens de l’art. 40b, al. 3, LA
 
 <sup>1</sup>
 
@@ -170,26 +159,27 @@ Sont réputés services de navigation aérienne d’importance nationale au sens
 
 ###### Art. 7 Formation
 
-<sup>1</sup> Skyguide veille à la formation de son personnel.[^22] Elle peut former des contrôleurs de la circulation aérienne conformément aux prescriptions légales et peut aussi mettre ses services pour la formation du personnel de la navigation aérienne à la disposition de tiers.
+<sup>1</sup> Skyguide veille à la formation de son personnel.[^23] Elle peut former des contrôleurs de la circulation aérienne conformément aux prescriptions légales et peut aussi mettre ses services pour la formation du personnel de la navigation aérienne à la disposition de tiers.
 
-<sup>2</sup> L’OFAC et les Forces aériennes peuvent obliger Skyguide à former, contre rémunération, le personnel de la navigation aérienne de tiers.[^23]
+<sup>2</sup> L’OFAC et les Forces aériennes peuvent obliger Skyguide à former, contre rémunération, le personnel de la navigation aérienne de tiers.[^24]
 
-###### Art. 8[^24] Contrats collectifs de travail
+###### Art. 8[^25] Contrats collectifs de travail
 
-Skyguide veille à ce que la navigation aérienne ne soit pas entravée par des grèves, des opérations de lock-out ou de boycottage, ni par d’autres actions revendicatives.[^25] Dans la mesure du possible, elle passe à cet effet des contrats collectifs de travail avec son personnel.
+Skyguide veille à ce que la navigation aérienne ne soit pas entravée par des grèves, des opérations de lock-out ou de boycottage, ni par d’autres actions revendicatives.[^26] Dans la mesure du possible, elle passe à cet effet des contrats collectifs de travail avec son personnel.
 
-###### Art. 9[^26] Financement
+###### Art. 9[^27] Financement
 
 Skyguide finance ses tâches notamment au moyen:
 
 - a. des redevances qu’elle perçoit (art. 49 LA);
 - b. des indemnisations prévues par les conventions internationales;
 - c. des indemnisations de la Confédération pour les pertes de recettes à l’étranger (art. 12);
+- c<sup>bis</sup>.[^28] des contributions de la Confédération aux prestations liées à l’intégration des aéronefs civils sans occupants dans l’espace aérien (art. 12*a*);
 - d. des indemnisations de la Confédération pour les vols exonérés de redevances (art. 34);
 - e. des indemnisations de la Confédération pour les vols militaires (art. 37);
 - f. des recettes provenant d’autres prestations.
 
-## Section 2[^27] Délégation de la fourniture de services locaux de navigation aérienne
+## Section 2[^29] Délégation de la fourniture de services locaux de navigation aérienne
 
 ###### Art. 9a Services locaux de navigation aérienne
 
@@ -223,17 +213,17 @@ La demande de l’exploitant d’aérodrome ou de Skyguide comprend les informat
 - b. un plan de mise en œuvre incluant notamment un calendrier des étapes et la date de mise en service prévue;
 - c. la description de l’étendue et de l’offre de services et d’infrastructures de navigation aérienne après la prise en charge des services.
 
-## Section 3[^28] Service de la météorologie aéronautique
+## Section 3[^30] Service de la météorologie aéronautique
 
 ###### Art. 9c MétéoSuisse
 
-L’Office fédéral de météorologie et de climatologie (MétéoSuisse) assure le service civil de la météorologie aéronautique, conformément à l’art. 1, let. m; il est aussi l’Administration météorologique au sens de l’annexe 3[^29] de la Convention de Chicago. Le DETEC règle les modalités avec l’accord du Département fédéral de l’intérieur.
+L’Office fédéral de météorologie et de climatologie (MétéoSuisse) assure le service civil de la météorologie aéronautique, conformément à l’art. 1, let. m; il est aussi l’Administration météorologique au sens de l’annexe 3[^31] de la Convention de Chicago. Le DETEC règle les modalités avec l’accord du Département fédéral de l’intérieur.
 
-# Chapitre 3[^30] Financement du service de la navigation aérienne
+# Chapitre 3[^32] Financement du service de la navigation aérienne
 
 ## Section 1 Prescriptions générales
 
-###### Art. 10[^31] Restriction du champ d’application du règlement d’exécution (UE) n<sup>o</sup>391/2013
+###### Art. 10[^33] Restriction du champ d’application du règlement d’exécution (UE) n<sup>o</sup>391/2013
 
 En application de l’art. 1, par. 5, du règlement d’exécution (UE) n<sup>o</sup> 391/2013, le règlement d’exécution (UE) n<sup>o</sup> 391/2013 ne s’applique pas aux aérodromes de la catégorie II visés à l’art. 25.
 
@@ -249,13 +239,27 @@ En application de l’art. 1, par. 5, du règlement d’exécution (UE) n<sup>o<
 
 <sup>1</sup> La Confédération peut, dans le cadre des crédits accordés, prendre en charge les pertes de recettes annuelles subies par Skyguide sur la fourniture de services de navigation aérienne à l’étranger. Afin d’établir le budget, Skyguide communique à l’OFAC l’estimation des pertes prévisionnelles de recettes.
 
-<sup>2</sup> Une entreprise de révision soumise à la surveillance de l’État au sens de l’art. 7 de la loi du 16 décembre 2005 sur la surveillance de la révision[^32] et l’OFAC vérifient le montant effectif des pertes de recettes à la fin de chaque exercice comptable. Les coûts de la vérification sont supportés par Skyguide.
+<sup>2</sup> Une entreprise de révision soumise à la surveillance de l’État au sens de l’art. 7 de la loi du 16 décembre 2005 sur la surveillance de la révision (LSR)[^34] et l’OFAC vérifient le montant effectif des pertes de recettes à la fin de chaque exercice comptable. Les coûts de la vérification sont supportés par Skyguide.[^35]
 
 <sup>3</sup> Lorsque, pour l’année concernée, la vérification démontre que les indemnisations versées par la Confédération ont été plus élevées que les pertes de recettes effectives, la différence est imputée à Skyguide l’année suivante.
 
 <sup>4</sup> Skyguide communique sur demande à l’OFAC toutes les informations nécessaires pour vérifier le montant dû.
 
 <sup>5</sup> L’OFAC passe un accord d’indemnisation annuel avec Skyguide. Cette dernière règle en particulier les contributions de la Confédération pour l’année considérée et les modalités de paiement.
+
+###### Art. 12a[^36] Prise en charge par la Confédération des coûts encourus par Skyguide liés à l’intégration des aéronefs civils sans occupants dans l’espace aérien
+
+<sup>1</sup> La Confédération peut, dans le cadre des crédits approuvés, prendre à sa charge les coûts annuels encourus par Skyguide liés à l’intégration des aéronefs civils sans occupants dans l’espace aérien. Aux fins de l’établissement du budget, Skyguide communique à l’OFAC l’estimation des coûts prévisionnels de ces prestations.
+
+<sup>2</sup> Une entreprise de révision soumise à la surveillance de l’État au sens de l’art. 7 LSR[^37] et l’OFAC vérifient le montant effectif des coûts à la fin de chaque exercice comptable. Les coûts de la vérification sont supportés par Skyguide.
+
+<sup>3</sup> Lorsque, pour l’année considérée, la vérification montre que les indemnisations versées par la Confédération ont été plus élevées que les coûts effectifs, la différence est imputée à Skyguide l’année suivante.
+
+<sup>4</sup> Skyguide communique sur demande à l’OFAC toutes les informations nécessaires pour vérifier le montant dû.
+
+<sup>5</sup> L’OFAC passe un accord d’indemnisation annuel avec Skyguide. Cet accord règle en particulier l’étendue des prestations attendues pour l’année considérée, les contributions de la Confédération et les modalités de paiement.
+
+<sup>6</sup> L’OFAC réexamine au bout de trois ans si la Confédération doit continuer à prendre ces coûts à sa charge et, si oui, dans quelle proportion.
 
 ###### Art. 13 Dispositions générales concernant les zones tarifaires
 
@@ -269,7 +273,7 @@ L’espace aérien suisse est subdivisé en plusieurs zones tarifaires pour les 
 
 <sup>1</sup> Les redevances de navigation aérienne sont calculées en fonction de l’estimation périodique des coûts futurs des services et installations, déduction faite d’éventuelles contributions et allocations de la Confédération ou de tiers conformément aux art. 12, 29, 31 et 34. Le déficit ou le solde de la période tarifaire antérieure est pris en compte.
 
-<sup>2</sup> Les dispositions du droit européen relatives à l’établissement de plans de performance ainsi qu’au partage de risques de trafic et de coûts dans le domaine des services de navigation aérienne sont réservées. En particulier, les dispositions des art. 7, 13 et 14 du règlement d’exécution (UE) n<sup>o</sup> 391/2013 sont déterminantes.[^33]
+<sup>2</sup> Les dispositions du droit européen relatives à l’établissement de plans de performance ainsi qu’au partage de risques de trafic et de coûts dans le domaine des services de navigation aérienne sont réservées. En particulier, les dispositions des art. 7, 13 et 14 du règlement d’exécution (UE) n<sup>o</sup> 391/2013 sont déterminantes.[^38]
 
 ###### Art. 15 Pondération des tarifs des redevances
 
@@ -294,7 +298,7 @@ Les tarifs des redevances sont pondérés:
 
 <sup>4</sup> L’exploitant doit être informé avant le départ du vol que la fourniture de services va lui être refusée conformément aux al. 1 et 2.
 
-###### Art. 18[^34] Publication des tarifs des redevances
+###### Art. 18[^39] Publication des tarifs des redevances
 
 L’OFAC publie les tarifs des redevances de navigation aérienne dans l’AIP.
 
@@ -314,7 +318,7 @@ Le financement des services en route incombe à Skyguide.
 
 <sup>2</sup> Skyguide établit le tarif des redevances.
 
-<sup>3</sup> Aux fins du calcul de l’assiette des redevances de route, Skyguide établit les tableaux de déclaration consolidés conformément à l’appendice III des Principes d’établissement de l’assiette des coûts pour les redevances des services de route et principes de calcul des taux unitaires d’Eurocontrol[^35] et les transmet à l’OFAC.[^36]
+<sup>3</sup> Aux fins du calcul de l’assiette des redevances de route, Skyguide établit les tableaux de déclaration consolidés conformément à l’appendice III des Principes d’établissement de l’assiette des coûts pour les redevances des services de route et principes de calcul des taux unitaires d’Eurocontrol[^40] et les transmet à l’OFAC.[^41]
 
 <sup>4</sup> Les prestataires fournissant des services de navigation aérienne spécifiques dans la zone tarifaire visée à l’art. 19 communiquent à Skyguide les informations requises au moins sous la forme des tableaux de déclaration visés à l’al. 3. Ils observent les délais impartis par Skyguide.
 
@@ -332,11 +336,11 @@ Le financement des services de contrôle d’approche et de départ sur les aér
 
 <sup>1</sup> Une redevance est perçue pour chaque arrivée sur les aéroports de la catégorie I en contrepartie de l’utilisation des services et installations fournis par le service de la navigation aérienne pour l’approche et le départ.
 
-<sup>2</sup> Aux fins du calcul de l’assiette des redevances d’approche et de départ, le prestataire de services de la circulation aérienne établit les tableaux de déclaration consolidés conformément aux annexes II, V, VI et VII du règlement d’exécution (UE) n<sup>o</sup> 391/2013 et les transmet à l’OFAC.[^37]
+<sup>2</sup> Aux fins du calcul de l’assiette des redevances d’approche et de départ, le prestataire de services de la circulation aérienne établit les tableaux de déclaration consolidés conformément aux annexes II, V, VI et VII du règlement d’exécution (UE) n<sup>o</sup> 391/2013 et les transmet à l’OFAC.[^42]
 
 <sup>3</sup> Les prestataires fournissant des services de navigation aérienne spécifiques sur les aéroports de la catégorie I communiquent au prestataire de services de la circulation aérienne les informations requises au moins sous la forme des tableaux de déclaration visés à l’al. 2. Ils observent les délais impartis par Skyguide.
 
-<sup>4</sup> Le prestataire de services de la circulation aérienne établit et perçoit les redevances d’approche et de départ. Il peut confier leur recouvrement à un tiers.[^38]
+<sup>4</sup> Le prestataire de services de la circulation aérienne établit et perçoit les redevances d’approche et de départ. Il peut confier leur recouvrement à un tiers.[^43]
 
 ## Section 4 Financement des services de contrôle d’approche et de départ sur les aérodromes de la catégorie II
 
@@ -350,7 +354,7 @@ Chaque aérodrome de la catégorie II selon l’annexe 2 constitue une zone tari
 
 <sup>2</sup> Quiconque dépose auprès du DETEC une demande visant à modifier les zones tarifaires doit consulter auparavant les milieux intéressés et joindre les résultats de la consultation à la demande.
 
-###### Art. 27[^39] Financement
+###### Art. 27[^44] Financement
 
 Le financement des services de contrôle d’approche et de départ sur les aérodromes de la catégorie II incombe à l’exploitant d’aérodrome.
 
@@ -358,7 +362,7 @@ Le financement des services de contrôle d’approche et de départ sur les aér
 
 <sup>1</sup> Une redevance est perçue pour chaque arrivée sur les aérodromes de la catégorie II en contrepartie de l’utilisation des services et installations fournis par le service de la navigation aérienne pour l’approche et le départ.
 
-<sup>2</sup> Pour le calcul des redevances, les dispositions du chap. III, par. 44, 45, ch. iii, 46, 47, ch. iii à iv et vi à viii, et 48 du document 9082 de l’Organisation de l’aviation civile internationale intitulé «Politique de l’OACI sur les redevances d’aéroport et de services de navigation aérienne» (8<sup>e</sup> édition, 2009)[^40] s’appliquent.
+<sup>2</sup> Pour le calcul des redevances, les dispositions du chap. III, par. 44, 45, ch. iii, 46, 47, ch. iii à iv et vi à viii, et 48 du document 9082 de l’Organisation de l’aviation civile internationale intitulé «Politique de l’OACI sur les redevances d’aéroport et de services de navigation aérienne» (8<sup>e</sup> édition, 2009)[^45] s’appliquent.
 
 <sup>3</sup> Des redevances d’approche et de départ réduites peuvent être établies pour les vols d’instruction et les vols qui utilisent dans une moindre mesure les services de la navigation aérienne.
 
@@ -370,19 +374,19 @@ Le financement des services de contrôle d’approche et de départ sur les aér
 
 <sup>2</sup> Le montant total des aides financières allouées en application du présent article ne peut excéder les crédits provenant de l’imposition des huiles minérales accordés pour l’année considérée au service de contrôle d’approche et de départ.
 
-<sup>3</sup> Les demandes d’aides financières pour l’année suivante doivent être adressées à l’OFAC le 30 novembre au plus tard. Doivent y être joints les coûts et recettes budgétés pour l’année suivante, compte tenu des contributions visées aux art. 31 et 34.[^41]
+<sup>3</sup> Les demandes d’aides financières pour l’année suivante doivent être adressées à l’OFAC le 30 novembre au plus tard. Doivent y être joints les coûts et recettes budgétés pour l’année suivante, compte tenu des contributions visées aux art. 31 et 34.[^46]
 
-<sup>4</sup> Le tarif des redevances d’approche et de départ pratiqué sur les aérodromes bénéficiant d’aides financières en application du présent article doit être au moins équivalent à celui pratiqué durant l’année avant l’obtention de ces dernières. Le tarif minimal est indexé au moins tous les cinq ans à l’indice des prix à la consommation, pour autant que celui-ci ait augmenté pendant la période concernée. Le tarif effectivement pratiqué ne peut être réduit qu’en contrepartie de la participation d’autres collectivités publiques ou de particuliers telle que prévue à l’art. 31.[^42]
+<sup>4</sup> Le tarif des redevances d’approche et de départ pratiqué sur les aérodromes bénéficiant d’aides financières en application du présent article doit être au moins équivalent à celui pratiqué durant l’année avant l’obtention de ces dernières. Le tarif minimal est indexé au moins tous les cinq ans à l’indice des prix à la consommation, pour autant que celui-ci ait augmenté pendant la période concernée. Le tarif effectivement pratiqué ne peut être réduit qu’en contrepartie de la participation d’autres collectivités publiques ou de particuliers telle que prévue à l’art. 31.[^47]
 
-<sup>5</sup> L’OFAC établit les aides financières de chaque zone tarifaire par voie de décision. Il les octroie à chaque zone tarifaire conformément au programme pluriannuel défini à l’art. 5 de l’ordonnance du 29 juin 2011 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire en faveur de mesures dans le domaine du trafic aérien[^43].[^44]
+<sup>5</sup> L’OFAC établit les aides financières de chaque zone tarifaire par voie de décision. Il les octroie à chaque zone tarifaire conformément au programme pluriannuel défini à l’art. 5 de l’ordonnance du 29 juin 2011 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire en faveur de mesures dans le domaine du trafic aérien[^48].[^49]
 
-<sup>6</sup> Il exerce la surveillance sur la rémunération demandée par le prestataire des services d’approche et de départ aux organismes financeurs. En cas de litige entre le prestataire des services d’approche et de départ et l’organisme financeur, il approuve, sur demande de l’une des parties, le montant dû par l’exploitant de l’aérodrome.[^45]
+<sup>6</sup> Il exerce la surveillance sur la rémunération demandée par le prestataire des services d’approche et de départ aux organismes financeurs. En cas de litige entre le prestataire des services d’approche et de départ et l’organisme financeur, il approuve, sur demande de l’une des parties, le montant dû par l’exploitant de l’aérodrome.[^50]
 
-<sup>7</sup> Une entreprise de révision soumise à la surveillance de l’État au sens de l’art. 7 de la loi du 16 décembre 2005 sur la surveillance de la révision[^46] vérifie, sur mandat de l’organisme financeur visé à l’art. 27, les comptes du service de la navigation aérienne pour la zone tarifaire correspondante.
+<sup>7</sup> Une entreprise de révision soumise à la surveillance de l’État au sens de l’art. 7 de la loi du 16 décembre 2005 sur la surveillance de la révision[^51] vérifie, sur mandat de l’organisme financeur visé à l’art. 27, les comptes du service de la navigation aérienne pour la zone tarifaire correspondante.
 
 <sup>8</sup> Si les comptes visés à l’al. 7 laissent apparaître pour une année donnée que l’aide financière excède les coûts non couverts par les redevances ou les contributions visées aux art. 31 et 34, la différence est restituée à la Confédération.
 
-###### Art. 29a[^47] Aides financières de la Confédération pour le contrôle d’approche et de départ: programme pluriannuel
+###### Art. 29a[^52] Aides financières de la Confédération pour le contrôle d’approche et de départ: programme pluriannuel
 
 <sup>1</sup> Le programme pluriannuel prévoit, pour chaque aérodrome de la catégorie II, le montant des aides financières de la Confédération pour le contrôle d’approche et de départ visées à l’art. 29. Au préalable, le DETEC entend les milieux intéressés, en particulier Skyguide et les exploitants d’aérodromes de la catégorie II, et demande l’accord du Département fédéral des finances.
 
@@ -417,7 +421,7 @@ Les critères d’attribution des aides financières de la Confédération se fo
 
 Sont exonérés de redevances de route:
 
-- a.[^48] les vols visés à l’art. 10, par. 1, du règlement d’exécution (UE) n<sup>o</sup> 391/2013; dans le cas des vols de recherche et de sauvetage, cette exonération se limite aux vols visés par l’ordonnance du 7 novembre 2001 concernant le service de recherches et de sauvetage de l’aviation civile (ORSA)[^49];
+- a.[^53] les vols visés à l’art. 10, par. 1, du règlement d’exécution (UE) n<sup>o</sup> 391/2013; dans le cas des vols de recherche et de sauvetage, cette exonération se limite aux vols visés par l’ordonnance du 7 novembre 2001 concernant le service de recherches et de sauvetage de l’aviation civile (ORSA)[^54];
 - b. les vols effectués exclusivement aux fins du contrôle ou d’essais d’équipements utilisés ou devant être utilisés comme aides au sol pour la navigation aérienne, à l’exclusion des vols de mise en place effectués par les aéronefs concernés;
 - c. les vols effectués exclusivement selon les règles de vol à vue (VFR) à l’intérieur de la zone tarifaire considérée.
 
@@ -433,12 +437,12 @@ Sont exonérés de redevances d’approche et de départ:
   les vols effectués exclusivement pour transporter les personnes suivantes en mission officielle, à condition que le statut correspondant soit indiqué dans le plan de vol:
   - 1. les monarques régnants et les membres de leur famille proche,
   - 2. les chefs d’État, les chefs de gouvernement et les ministres faisant partie d’un gouvernement;
-- b. les vols de recherche et de sauvetage visés par l’ORSA[^50];
+- b. les vols de recherche et de sauvetage visés par l’ORSA[^55];
 - c. les vols effectués exclusivement aux fins du contrôle ou d’essais d’équipements utilisés ou devant être utilisés comme aides au sol pour la navigation aérienne, à l’exclusion des vols de mise en place effectués par les aéronefs concernés.
 
 ###### Art. 34 Coûts pris en charge par la Confédération
 
-<sup>1</sup> Les dépenses liées aux vols exemptés des redevances conformément aux art. 32 et 33 sont inscrites au budget de l’OFAC et remboursées aux prestataires de services pour autant qu’elles ne soient pas comprises dans les bases de calcul servant à l’établissement des redevances.[^51]
+<sup>1</sup> Les dépenses liées aux vols exemptés des redevances conformément aux art. 32 et 33 sont inscrites au budget de l’OFAC et remboursées aux prestataires de services pour autant qu’elles ne soient pas comprises dans les bases de calcul servant à l’établissement des redevances.[^56]
 
 <sup>2</sup> L’indemnisation se fonde sur les coûts totaux de la fourniture de services de navigation aérienne supportés pour ces vols.
 
@@ -446,23 +450,23 @@ Sont exonérés de redevances d’approche et de départ:
 
 ## Section 6 Établissement et approbation des tarifs des redevances
 
-###### Art. 34a[^52] Aérodromes de la catégorie I
+###### Art. 34a[^57] Aérodromes de la catégorie I
 
 L’établissement et l’approbation des tarifs des redevances sur les aérodromes de la catégorie I sont régis par le règlement d’exécution (UE) n° 391/2013.
 
-###### Art. 35 Aérodromes de la catégorie II: consultation sur les redevances d’approche et de départ[^53]
+###### Art. 35 Aérodromes de la catégorie II: consultation sur les redevances d’approche et de départ[^58]
 
-<sup>1</sup> L’organisme chargé d’établir la redevance pour les aérodromes de la catégorie II consulte les usagers d’aérodrome ou leurs associations sur les tarifs des redevances d’approche et de départ soit par oral, soit par écrit.[^54]
+<sup>1</sup> L’organisme chargé d’établir la redevance pour les aérodromes de la catégorie II consulte les usagers d’aérodrome ou leurs associations sur les tarifs des redevances d’approche et de départ soit par oral, soit par écrit.[^59]
 
-<sup>2</sup> Il informe les usagers de l’aérodrome sur la redevance envisagée, les modalités de la procédure de consultation et la source de renseignement auprès de laquelle ils peuvent se procurer le dossier de consultation au moins quatre mois avant l’entrée en vigueur dans la Circulaire d’information aéronautique (Aeronautical Information Circular, AIC)[^55].
+<sup>2</sup> Il informe les usagers de l’aérodrome sur la redevance envisagée, les modalités de la procédure de consultation et la source de renseignement auprès de laquelle ils peuvent se procurer le dossier de consultation au moins quatre mois avant l’entrée en vigueur dans la Circulaire d’information aéronautique (Aeronautical Information Circular, AIC)[^60].
 
 <sup>3</sup> Le dossier de consultation doit contenir au minimum les informations sur l’assiette des coûts servant de base pour le calcul des redevances et sur les prévisions de trafic aérien pertinentes.
 
 <sup>4</sup> En cas de consultation écrite, le délai pour le dépôt d’une prise de position doit être d’au moins un mois à compter de la publication dans l’AIC. En cas de consultation orale, le dossier de consultation doit être mis à disposition au plus tard deux semaines avant la séance de consultation. Un procès-verbal doit être mis à la disposition des participants.
 
-###### Art. 36 Aérodromes de la catégorie II: approbation des tarifs des redevances d’approche et de départ[^56]
+###### Art. 36 Aérodromes de la catégorie II: approbation des tarifs des redevances d’approche et de départ[^61]
 
-<sup>1</sup> Le DETEC approuve les tarifs des redevances pratiqués sur les aérodromes de la catégorie II en appliquant par analogie l’art. 15 de la loi fédérale du 20 décembre 1985 concernant la surveillance des prix[^57].[^58]
+<sup>1</sup> Le DETEC approuve les tarifs des redevances pratiqués sur les aérodromes de la catégorie II en appliquant par analogie l’art. 15 de la loi fédérale du 20 décembre 1985 concernant la surveillance des prix[^62].[^63]
 
 <sup>2</sup> L’organisme chargé d’établir la redevance adresse à l’OFAC, qui la fera suivre au DETEC, une demande motivée au plus tard deux mois et demi avant l’entrée en vigueur prévue de ladite redevance.
 
@@ -494,7 +498,7 @@ Doivent être joints à la demande toutes les informations et tous les documents
 
 <sup>1</sup> Le prestataire de services de météorologie aéronautique civils facture ses prestations au prestataire de services de la circulation aérienne.
 
-<sup>2</sup> L’OFAC facture au prestataire des services de la circulation aérienne ses dépenses dans le domaine de la surveillance et de l’organisation du service de la navigation aérienne, y compris l’établissement de la structure de l’espace aérien, pour autant que ces dépenses ne soient par couvertes par des redevances selon l’ordonnance du 28 septembre 2007 sur les émoluments de l’Office fédéral de l’aviation civile[^59].
+<sup>2</sup> L’OFAC facture au prestataire des services de la circulation aérienne ses dépenses dans le domaine de la surveillance et de l’organisation du service de la navigation aérienne, y compris l’établissement de la structure de l’espace aérien, pour autant que ces dépenses ne soient par couvertes par des redevances selon l’ordonnance du 28 septembre 2007 sur les émoluments de l’Office fédéral de l’aviation civile[^64].
 
 <sup>3</sup> Le prestataire de services de météorologie aéronautique civils ainsi que l’OFAC communiquent les coûts prévisionnels de leurs prestations au prestataire de services de la circulation aérienne dans le délai imparti par ce dernier.
 
@@ -502,7 +506,7 @@ Doivent être joints à la demande toutes les informations et tous les documents
 
 ###### Art. 39 Prestataire de services de la circulation aérienne
 
-<sup>1</sup> Le prestataire de services de la circulation aérienne facture ses prestations à l’organisme auquel incombe le financement. En cas de litige, Skyguide rend une décision formelle.[^60]
+<sup>1</sup> Le prestataire de services de la circulation aérienne facture ses prestations à l’organisme auquel incombe le financement. En cas de litige, Skyguide rend une décision formelle.[^65]
 
 <sup>2</sup> Il communique les coûts prévisionnels de ses prestations aux organismes financeurs dans le délai imparti par ces derniers.
 
@@ -514,11 +518,11 @@ Doivent être joints à la demande toutes les informations et tous les documents
 
 L’OFAC établit chaque année le compte de la navigation aérienne suisse. Ce dernier offre un aperçu de l’ensemble des coûts et des recettes des services de navigation aérienne fournis dans l’espace aérien suisse. Les organismes financeurs des services de navigation aérienne transmettent à l’OFAC les informations nécessaires.
 
-# Chapitre 4[^61] Enregistrement des communications en arrière-plan dans le cadre du service de la navigation aérienne
+# Chapitre 4[^66] Enregistrement des communications en arrière-plan dans le cadre du service de la navigation aérienne
 
 ###### Art. 40a Compétence et domaine d’utilisation
 
-<sup>1</sup> Les prestataires de services du contrôle de la circulation aérienne destinés au trafic civil enregistrent à l’aide d’un système adéquat (Ambient Voice Recording Équipment; AVRE) les communications en arrière-plan et les bruits de fond dans les organismes du contrôle de la circulation aérienne aux fins des enquêtes sur les accidents d’aviation et incidents graves au sens des art. 3 et 4 de l’ordonnance du 17 décembre 2014 sur les enquêtes de sécurité en cas d’incident dans le domaine des transports[^62].[^63]
+<sup>1</sup> Les prestataires de services du contrôle de la circulation aérienne destinés au trafic civil enregistrent à l’aide d’un système adéquat (Ambient Voice Recording Équipment; AVRE) les communications en arrière-plan et les bruits de fond dans les organismes du contrôle de la circulation aérienne aux fins des enquêtes sur les accidents d’aviation et incidents graves au sens des art. 3 et 4 de l’ordonnance du 17 décembre 2014 sur les enquêtes de sécurité en cas d’incident dans le domaine des transports[^67].[^68]
 
 <sup>2</sup> Il gère le fichier de données constitué au moyen de l’AVRE et est l’organe responsable pour la protection des données.
 
@@ -614,31 +618,31 @@ Est puni aux termes de l’art. 91, al. 1, let. i, LA quiconque:
 - c. accède sans y être autorisé à des enregistrements ou utilise ou transmet à des tiers sans y être autorisé des enregistrements, informations ou données secondaires ou enfreint le devoir de traiter ces derniers de manière confidentielle;
 - d. n’observe pas les prescriptions relatives aux mesures de protection techniques ou organisationnelles.
 
-# Chapitre 5[^64] Dispositions transitoires
+# Chapitre 5[^69] Dispositions transitoires
 
 ###### Art. 41
 
-<sup>1</sup> Les aérodromes de la catégorie II pour lesquels Skyguide ou une société agissant sous sa responsabilité fournit des services de contrôle d’approche et de départ forment une zone tarifaire commune jusqu’au 31 décembre 2016. Par dérogation à l’art. 27, Skyguide est responsable du financement des services de contrôle d’approche et de départ au sein de cette zone tarifaire. Par dérogation à l’art. 30, les montants attribués à cette zone tarifaire en application de l’art. 29 sont versés à titre d’indemnisation à Skyguide jusqu’au 31 décembre 2016. L’OFAC passe à cet effet un accord d’indemnisation avec Skyguide.[^65]
+<sup>1</sup> Les aérodromes de la catégorie II pour lesquels Skyguide ou une société agissant sous sa responsabilité fournit des services de contrôle d’approche et de départ forment une zone tarifaire commune jusqu’au 31 décembre 2016. Par dérogation à l’art. 27, Skyguide est responsable du financement des services de contrôle d’approche et de départ au sein de cette zone tarifaire. Par dérogation à l’art. 30, les montants attribués à cette zone tarifaire en application de l’art. 29 sont versés à titre d’indemnisation à Skyguide jusqu’au 31 décembre 2016. L’OFAC passe à cet effet un accord d’indemnisation avec Skyguide.[^70]
 
 <sup>2</sup> Par dérogation à l’art. 11 et sur demande de Skyguide, le DETEC peut admettre des subventions croisées entre la catégorie d’aérodromes I et la zone tarifaire commune mentionnée à l’al. 1 jusqu’au 31 décembre 2015. Les usagers des aéroports nationaux ou leurs représentants doivent être consultés avant le dépôt de la demande.
 
-<sup>3</sup> Sur les aérodromes de la catégorie I, Skyguide peut établir les redevances d’approche et de départ pour les aéronefs d’une masse maximale au décollage n’excédant pas 30 tonnes jusqu’au 31 décembre 2025, par dérogation aux dispositions de l’annexe V du règlement d’exécution (UE) n<sup>o</sup> 391/2013.[^66]
+<sup>3</sup> Sur les aérodromes de la catégorie I, Skyguide peut établir les redevances d’approche et de départ pour les aéronefs d’une masse maximale au décollage n’excédant pas 30 tonnes jusqu’au 31 décembre 2025, par dérogation aux dispositions de l’annexe V du règlement d’exécution (UE) n<sup>o</sup> 391/2013.[^71]
 
-<sup>4</sup> L’OFAC établit le compte de la navigation aérienne suisse (art. 40) la première fois pour l’exercice 2017.[^67]
+<sup>4</sup> L’OFAC établit le compte de la navigation aérienne suisse (art. 40) la première fois pour l’exercice 2017.[^72]
 
 ###### Art. 42 Abrogation du droit en vigueur
 
 Sont abrogées:
 
-- a. l’ordonnance du 18 mai 1988 concernant le service de la sécurité aérienne[^68];
-- b. l’ordonnance du 10 septembre 1986 relative à la perception de la redevance fédérale de sécurité aérienne[^69];
-- c. l’ordonnance du 23 août 1989 concernant la création de zones réglementées autour de certains aérodromes militaires[^70].
+- a. l’ordonnance du 18 mai 1988 concernant le service de la sécurité aérienne[^73];
+- b. l’ordonnance du 10 septembre 1986 relative à la perception de la redevance fédérale de sécurité aérienne[^74];
+- c. l’ordonnance du 23 août 1989 concernant la création de zones réglementées autour de certains aérodromes militaires[^75].
 
 ###### Art. 43 Entrée en vigueur
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1996.
 
-<sup>2</sup> …[^71]
+<sup>2</sup> …[^76]
 
 Annexe 1
 
@@ -657,10 +661,12 @@ Les tâches de la navigation aérienne incombant à Skyguide comprennent:
     - – gestion des espaces aériens, zones et régions visés à l’art. 1, let. b, de la présente ordonnance,
     - – gestion des routes ATS,
     - – coordination des demandes spéciales d’espace aérien dans les espaces aériens de classe C et D,
-    - – coordination des vols qui requièrent une autorisation des services de la circulation aérienne aux termes de l’ordonnance du DETEC du 24 novembre 1994 sur les aéronefs de catégories spéciales[^72],
-    - – coordination des tirs de l’armée et de la sécurité de navigation aérienne (Coordination des tirs et de la sécurité de navigation aérienne [COTSENA]).
+    - – coordination des vols qui requièrent une autorisation des services de la circulation aérienne aux termes de l’ordonnance du DETEC du 24 novembre 1994 sur les aéronefs de catégories spéciales[^77],
+    - – coordination des tirs de l’armée et de la sécurité de navigation aérienne (Coordination des tirs et de la sécurité de navigation aérienne [COTSENA]);
+  - 1.1.3 fourniture des données dynamiques relatives à l’espace aérien destinées à l’intégration des aéronefs sans occupants dans l’espace aérien.
 - 1.2 Gestion des courants et de la capacité de trafic aérien.
-- 1.3 Réception et gestion des plans de vol et rapports sur les services de circulation aérienne incluant les services en tant que bureau de piste des services de la circulation aérienne (ATS Reporting Office; ARO);
+- 1.3 Réception et gestion des plans de vol et rapports sur les services de circulation aérienne incluant les services en tant que bureau de piste des services de la circulation aérienne (ATS Reporting Office; ARO).
+- 1.4 Coordination avec les prestataires de services destinés à l’intégration des aéronefs sans occupants dans l’espace aérien.
 - *2.* *Service du contrôle de la circulation aérienne*
 - 2.1
   Service de contrôle en route:
@@ -681,7 +687,7 @@ Les tâches de la navigation aérienne incombant à Skyguide comprennent:
   FIS pour les vols en route effectués selon les règles de vol aux instruments ou à vue:
   - 3.1.1 pour tous les vols au moyen d’aéronefs certifiés pour les communications radiotéléphoniques avec le service de la navigation aérienne;
   - 3.1.2 dans l’espace aérien compris jusqu’à la hauteur au-dessus du sol à laquelle on s’attend à ce que les aéronefs soient en vol en route compte tenu des particularités géographiques;
-  - 3.1.3 dans le cadre des services du contrôle de la circulation aérienne visés au ch. 2;.
+  - 3.1.3 dans le cadre des services du contrôle de la circulation aérienne visés au ch. 2.
 - 3.2 AFIS pour les aérodromes de catégorie II dans le cadre des prestations convenues aux termes de l’art. 2, al. 6, pour autant qu’aucun service de contrôle d’aérodrome ne soit fourni.
 - *4.* *Service d’alerte*
 - [tab] Dans le cadre de la fourniture des services visés aux ch. 1.3, 2 et 3,
@@ -699,7 +705,8 @@ Les tâches de la navigation aérienne incombant à Skyguide comprennent:
 - 5.3
   Service de surveillance:
   - 5.3.1 fourniture des services de surveillance nécessaires pour les services du contrôle de la circulation aérienne visés au ch. 2 ci-dessus;
-  - 5.3.2 sur mandat des aérodromes, fourniture de services de surveillance spécifiques.
+  - 5.3.2 sur mandat des aérodromes, fourniture de services de surveillance spécifiques;
+  - 5.3.3 fourniture des données de surveillance destinées à l’intégration des aéronefs sans occupants dans l’espace aérien.
 - *6.* *Services d’information aéronautique, en particulier*
 - 6.1 tenue, archivage et établissement de l’historique des données et informations aéronautiques de Suisse et des métadonnées afférentes;
 - 6.2 établissement, mise à jour et publication de la publication d’information aéronautique, de l’AIP pour le trafic selon les règles de vol aux instruments ou selon les règles de vol à vue (Manuel VFR), mises à jour et suppléments compris;
@@ -718,12 +725,13 @@ Les tâches de la navigation aérienne incombant à Skyguide comprennent:
   - 6.6.1 coordination et vérification par recoupement des données aéronautiques de la base de données européennes d’information aéronautique (EAD),
   - 6.6.2 mise à jour, préparation, transmission et publication des données aéronautiques et de l’information aéronautique,
   - 6.6.3 mise à jour, préparation, transmission et publication des jeux de données existants définis conformément aux chapitres 10 et 11 de l’annexe 15 de la Convention de Chicago et des jeux de données destinés à la publication des cartes aéronautiques ou d’autres produits d’information aéronautique;
-- 6.7 tenue de la bibliothèque nationale des manuels de l’aviation étrangers.
+- 6.7 tenue de la bibliothèque nationale des manuels de l’aviation étrangers;
+- 6.8 tenue, fourniture, publication et communication des données et informations aéronautiques destinées à l’intégration des aéronefs sans occupants dans l’espace aérien.
 - *7.* *Services spéciaux de sauvegarde de la souveraineté sur l’espace aérien conformément au mandat des Forces aériennes ou de l’OFAC, en particulier*
 - 7.1
   refus de délivrer l’autorisation aux aéronefs étrangers dans le territoire de la Suisse ou de la Principauté du Liechtenstein:
-  - – aux aéronefs d’État sans autorisation de survol ou d’atterrissage en cours de validité (diplomatic clearance) telle que celle visée à l’art. 4 de l’ordonnance du 23 mars 2005 sur la sauvegarde de la souveraineté sur l’espace aérien[^73],
-  - – aux aéronefs d’entreprises de transport aérien, dont l’exploitation est interdite ou limitée en vertu du règlement (UE) n<sup>o</sup> 2111/2005[^74];
+  - – aux aéronefs d’État sans autorisation de survol ou d’atterrissage en cours de validité (diplomatic clearance) telle que celle visée à l’art. 4 de l’ordonnance du 23 mars 2005 sur la sauvegarde de la souveraineté sur l’espace aérien[^78],
+  - – aux aéronefs d’entreprises de transport aérien, dont l’exploitation est interdite ou limitée en vertu du règlement (UE) n<sup>o</sup> 2111/2005[^79];
 - 7.2 coordination avec l’OFAC et avec les Forces aériennes en matière de survol ou d’atterrissage d’aéronefs d’État dans le territoire de la Suisse ou de la Principauté du Liechtenstein;
 - 7.3 annonces à l’OFAC et aux Forces aériennes des cas où des mesures de police aérienne paraissent indiquées en vertu de l’art. 7 de l’ordonnance du 23 mars 2005 sur la sauvegarde de la souveraineté sur l’espace aérien;
 - 7.4 compte rendu à l’OFAC et aux Forces aériennes des vols d’État effectués et des irrégularités constatées.
@@ -752,7 +760,7 @@ Les aérodromes suivants sont attribués à la catégorie II visée à l’art. 
 - a. l’aérodrome régional de Berne-Belp;
 - b. l’aérodrome de Buochs;
 - c. l’aérodrome régional de Granges;
-- d. l’aérodrome régional de La Chaux-de-Fonds-Les Eplatures;
+- d. l’aérodrome régional de La Chaux-de-Fonds-Les Éplatures;
 - e. l’aérodrome régional de Lugano-Agno;
 - f. l’aérodrome régional de Samedan;
 - g. l’aérodrome régional de Sion;
@@ -775,62 +783,67 @@ Annexe 3
 [^13]: Ces documents peuvent être obtenus contre paiement auprès de Skyguide (aipversand@skyguide.ch) ou consultés gratuitement auprès de l’Office fédéral de l’aviation civile (OFAC), 3003 Berne.
 [^14]: Règlement (UE) no 376/2014 du Parlement européen et du Conseil du 3 avril 2014 concernant les comptes rendus, l’analyse et le suivi d’événements dans l’aviation civile, modifiant le règlement (UE) no 996/2010 du Parlement européen et du Conseil et abrogeant la directive 2003/42/CE du Parlement européen et du Conseil et les règlements de la Commission (CE) no 1321/2007 et (CE) no 1330/2007.
 [^15]: Règlement d’exécution (UE) 2015/1018 de la Commission du 29 juin 2015 établissant une liste classant les événements dans l’aviation civile devant être obligatoirement notifiés conformément au règlement (UE) no 376/2014 du Parlement européen et du Conseil.
-[^16]: RS 748.121.11
-[^17]: Anciennement avant l’art 5. Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
-[^18]: Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
-[^20]: Ces documents peuvent être commandés ou acquis par abonnement auprès de l’OACI.
-[^21]: Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 24 janv. 2001, en vigueur depuis le 1er janv. 2001 (RO 2001 514).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 16 fév. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 231).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 16 fév. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 231).
+[^18]: Anciennement avant l’art 5. Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
+[^19]: Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
+[^21]: Ces documents peuvent être commandés ou acquis par abonnement auprès de l’OACI.
+[^22]: Introduit par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 24 janv. 2001, en vigueur depuis le 1er janv. 2001 (RO 2001 514).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 19 mai 1999, en vigueur depuis le 1er juin 1999 (RO 1999 1722).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 24 janv. 2001, en vigueur depuis le 1er janv. 2001 (RO 2001 514).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er août 2011 (RO 2011 3503).
-[^27]: Introduite par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
-[^28]: Introduite par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
-[^29]: Il est possible de commander ces documents ou de s’y abonner auprès de l’OACI.
-[^30]: Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er août 2011 (RO 2011 3503).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
-[^32]: RS 221.302
+[^24]: Nouvelle teneur selon le ch. I de l’O du 24 janv. 2001, en vigueur depuis le 1er janv. 2001 (RO 2001 514).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 19 mai 1999, en vigueur depuis le 1er juin 1999 (RO 1999 1722).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 24 janv. 2001, en vigueur depuis le 1er janv. 2001 (RO 2001 514).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er août 2011 (RO 2011 3503).
+[^28]: Introduite par le ch. I de l’O du 16 fév. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 231).
+[^29]: Introduite par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
+[^30]: Introduite par le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
+[^31]: Il est possible de commander ces documents ou de s’y abonner auprès de l’OACI.
+[^32]: Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er août 2011 (RO 2011 3503).
 [^33]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
-[^35]: Les Principes peuvent être obtenus auprès d’Eurocontrol (www.eurocontrol.int ou Rue de la Fusée 96, 1130 Bruxelles, Belgique) ou consultés gratuitement auprès de l’OFAC.
-[^36]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4169).
-[^39]: Erratum du 23 juin 2015, ne concerne que le texte italien (RO 2015 2045).
-[^40]: Ce document peut être obtenu auprès de l’Organisation de l’aviation civile internationale (OACI, Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7 ou via www.icao.int) ou consulté gratuitement auprès de l’OFAC.
+[^34]: RS 221.302
+[^35]: Nouvelle teneur selon le ch. I de l’O du 16 fév. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 231).
+[^36]: Introduit par le ch. I de l’O du 16 fév. 2022, en vigueur depuis le 1er mai 2022 (RO 2022 231).
+[^37]: RS 221.302
+[^38]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
+[^40]: Les Principes peuvent être obtenus auprès d’Eurocontrol (www.eurocontrol.int ou Rue de la Fusée 96, 1130 Bruxelles, Belgique) ou consultés gratuitement auprès de l’OFAC.
 [^41]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4169).
-[^43]: RS 725.116.22
-[^44]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4169).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4169).
-[^46]: RS 221.302
-[^47]: Introduit par le ch. I de l’O du 2 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4169).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
-[^49]: RS 748.126.1
-[^50]: RS 748.126.1
-[^51]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
-[^52]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4169).
+[^44]: Erratum du 23 juin 2015, ne concerne que le texte italien (RO 2015 2045).
+[^45]: Ce document peut être obtenu auprès de l’Organisation de l’aviation civile internationale (OACI, Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7 ou via www.icao.int) ou consulté gratuitement auprès de l’OFAC.
+[^46]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4169).
+[^48]: RS 725.116.22
+[^49]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4169).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4169).
+[^51]: RS 221.302
+[^52]: Introduit par le ch. I de l’O du 2 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4169).
 [^53]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
-[^55]: L’AIC peut être obtenue auprès de Skyguide (www.skyguide.ch ou case postale 23, 8602 Wangen bei Dübendorf).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
-[^57]: RS 942.20
+[^54]: RS 748.126.1
+[^55]: RS 748.126.1
+[^56]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
+[^57]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
 [^58]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
-[^59]: RS 748.112.11
-[^60]: Nouvelle teneur de la phrase selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
-[^61]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1919).
-[^62]: RS 742.161
-[^63]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
-[^64]: Anciennement chap. 4. Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er août 2011 (RO 2011 3503).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
-[^68]: [RO 1988 940, 1992 2399]
-[^69]: [RO 1986 1683]
-[^70]: [RO 1989 1761]
-[^71]: Abrogé par le ch. I de l’O du 17 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 3869).
-[^72]: RS 748.941
-[^73]: RS 748.111.1
-[^74]: Règlement (CE) no 2111/2005 du Parlement européen et du Conseil du 14 décembre 2005 concernant l’établissement d’une liste communautaire des transporteurs aériens qui font l’objet d’une interdiction d’exploitation dans la Communauté et l’information des passagers du transport aérien sur l’identité du transporteur aérien effectif, et abrogeant l’art. 9 de la directive 2004/36/CE.
+[^59]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
+[^60]: L’AIC peut être obtenue auprès de Skyguide (www.skyguide.ch ou case postale 23, 8602 Wangen bei Dübendorf).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
+[^62]: RS 942.20
+[^63]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
+[^64]: RS 748.112.11
+[^65]: Nouvelle teneur de la phrase selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
+[^66]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1919).
+[^67]: RS 742.161
+[^68]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
+[^69]: Anciennement chap. 4. Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er août 2011 (RO 2011 3503).
+[^70]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
+[^71]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
+[^73]: [RO 1988 940, 1992 2399]
+[^74]: [RO 1986 1683]
+[^75]: [RO 1989 1761]
+[^76]: Abrogé par le ch. I de l’O du 17 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 3869).
+[^77]: RS 748.941
+[^78]: RS 748.111.1
+[^79]: Règlement (CE) no 2111/2005 du Parlement européen et du Conseil du 14 décembre 2005 concernant l’établissement d’une liste communautaire des transporteurs aériens qui font l’objet d’une interdiction d’exploitation dans la Communauté et l’information des passagers du transport aérien sur l’identité du transporteur aérien effectif, et abrogeant l’art. 9 de la directive 2004/36/CE.
