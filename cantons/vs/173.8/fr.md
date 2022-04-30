@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.8"
 title: "Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/95416/fr"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215455/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18875"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 fixant le tarif des frais et dépens devant les
 autorités judiciaires ou administratives
 (LTar)
-du 11.02.2009 (état 01.01.2018)
+du 11.02.2009 (état 01.05.2022)
 
 Le Grand Conseil du canton du Valais
 vu le code de procédure civile suisse (CPC);
@@ -30,12 +30,11 @@ Art. 1
 
 Champ d'application
 
-La présente loi fixe le tarif des frais et dépens dans les causes civiles, pé nales et administratives portées devant une autorité judiciaire ou administrative.
+La présente loi fixe le tarif des frais et dépens dans les causes civiles, pénales et administratives portées devant une autorité judiciaire ou administrative.
 1
 
-La définition des frais et dépens, leur charge, leur répartition, le sursis et
-la remise, les avances, la fourniture de sûretés, la décision sur les frais et
-le recours sont, en principe, réglés:
+La définition des frais et dépens, leur charge, leur répartition, le sursis et la
+remise, les avances, la fourniture de sûretés, la décision sur les frais et le recours sont, en principe, réglés:
 2
 
 a)
@@ -65,8 +64,8 @@ b)
 
 les dispositions de la législation spéciale;
 toute convention de procédure dérogeant à la présente loi, les parties
-ne pouvant toutefois pas déroger aux dispositions fixant les débours
-et l'émolument.
+ne pouvant toutefois pas déroger aux dispositions fixant les débours et
+l'émolument.
 
 Art. 2
 
@@ -89,18 +88,15 @@ Les débours de l'autorité comprennent les honoraires des experts, interprètes
 autres dépenses nécessitées par la procédure engagée.
 2
 
-L'émolument de justice (ci-après: émolument) est la taxe perçue en
-contrepartie de l'intervention de l'autorité saisie de la cause, couvrant en
-outre, forfaitairement, les frais de chancellerie et autres frais analogues.
+L'émolument de justice (ci-après: émolument) est la taxe perçue en contrepartie de l'intervention de l'autorité saisie de la cause, couvrant en outre, forfaitairement, les frais de chancellerie et autres frais analogues.
 3
 
 Art. 4
 
 Dépens
 
-Les dépens comprennent l'indemnité à la partie pouvant y prétendre (al.
-2) et ses frais de conseil juridique (al. 3). Ils couvrent, en principe, les frais
-indispensables occasionnés par le litige. La décision fixant les dépens ne lie
+Les dépens comprennent l'indemnité à la partie pouvant y prétendre (al. 2)
+et ses frais de conseil juridique (al. 3). Ils couvrent, en principe, les frais indispensables occasionnés par le litige. La décision fixant les dépens ne lie
 pas le conseil juridique et son client dans leurs relations internes.
 1
 
@@ -120,7 +116,8 @@ Décision sur les frais et dépens
 
 La décision de l'autorité sur le montant des débours, des émoluments ou
 l'ampleur et le sort des dépens est fixée dans le dispositif de toute décision
-et de tout jugement. Si les circonstances le justifient, l'autorité peut renvoyer sa décision sur les dépens à fin de cause.
+et de tout jugement. Si les circonstances le justifient, l'autorité peut renvoyer
+sa décision sur les dépens à fin de cause.
 1
 
 Jusqu'aux débats, jusqu'à la décision finale, ou dans le délai assigné par
@@ -140,14 +137,13 @@ Art. 6
 Recours en matière de droit public
 
 Le recours dirigé contre la seule décision en matière de frais et dépens
-s'exerce, en procédure administrative, par la voie du recours administratif
-ou de droit administratif.
+s'exerce, en procédure administrative, par la voie du recours administratif ou
+de droit administratif.
 1
 
 En cas de recours dirigé exclusivement contre une décision en matière de
 frais et dépens, les frais et dépens finalement arrêtés portent intérêt à cinq
-pour cent dès le trentième jour à compter du jugement ou de la décision
-objet du recours.
+pour cent dès le trentième jour à compter du jugement ou de la décision objet du recours.
 2
 
 L'entrée en force de la décision ou du jugement au fond n'est pas affectée
@@ -160,7 +156,8 @@ Art. 7
 
 Experts, interprètes et traducteurs
 
-L'autorité fixe les honoraires alloués aux experts, interprètes et traducteurs, le cas échéant sur la base d'un devis, en tenant compte:
+L'autorité fixe les honoraires alloués aux experts, interprètes et traducteurs,
+le cas échéant sur la base d'un devis, en tenant compte:
 1
 
 a)
@@ -189,8 +186,7 @@ Témoins
 
 une indemnité de déplacement selon l'article 9;
 une indemnité de présence de 50 francs;
-une indemnité de 120 francs par nuit s'ils ne peuvent regagner leur
-domicile.
+une indemnité de 120 francs par nuit s'ils ne peuvent regagner leur domicile.
 
 Selon les circonstances, ces indemnités peuvent être majorées.
 
@@ -201,8 +197,8 @@ Frais de déplacement
 Les experts, interprètes, traducteurs et témoins reçoivent pour leurs déplacements une indemnité de 0.60 franc par kilomètre effectif parcouru.
 1
 
-Les frais de déplacement alloués aux juges, procureurs, greffiers et fonctionnaires sont arrêtés par le règlement du Conseil d'Etat sur les indemnités de déplacement, faute de dispositions spéciales du Tribunal cantonal,
-du ministère public ou du conseil municipal.
+Les frais de déplacement alloués aux juges, procureurs, greffiers et fonctionnaires sont arrêtés par le règlement du Conseil d'Etat sur les indemnités
+de déplacement, faute de dispositions spéciales du Tribunal cantonal, du ministère public ou du conseil municipal.
 2
 
 Art. 10
@@ -215,15 +211,13 @@ L'intervention de fonctionnaires de police sur délégation de l'autorité occas
 a)
 b)
 c)
+2
 
 une indemnité kilométrique de 0.60 franc par véhicule utilisé;
-un émolument de 20 à 1'000 francs par opération, tel que rapport,
-graphique, dossier photographique, expertise ou autre intervention;
+un émolument de 20 à 1'000 francs par opération, tel que rapport, graphique, dossier photographique, expertise ou autre intervention;
 le remboursement des indemnités allouées aux agents selon la législation spéciale.
 
-Pour les services d'un huissier judiciaire, il est perçu 25 francs par
-séance.
-2
+Pour les services d'un huissier judiciaire, il est perçu 25 francs par séance.
 
 Art. 11
 
@@ -234,9 +228,6 @@ leur montant effectif. Dans la mesure où ils n'excèdent pas le montant de
 200 francs, ils peuvent être remplacés par un montant forfaitaire.
 1
 
-4
-
-173.8
 Art. 12
 
 Réduction ou renonciation
@@ -244,6 +235,9 @@ Réduction ou renonciation
 A titre exceptionnel, il peut être renoncé partiellement ou totalement à percevoir les débours de l'autorité.
 1
 
+4
+
+173.8
 3.2 Emolument
 3.2.1 Généralités
 Art. 13
@@ -261,16 +255,16 @@ de la couverture des frais et de l'équivalence des prestations.
 2
 
 Lorsque des circonstances particulières le justifient, l'autorité peut majorer
-ces limites jusqu'au double et en matière pénale et en matière de droit public jusqu'au quintuple. *
+ces limites jusqu'au double et en matière pénale et en matière de droit public
+jusqu'au quintuple. *
 3
 
 Art. 14
 
 Réduction ou renonciation
 
-Lorsque la cause n'est pas conduite jusqu'à son terme, l'émolument est
-réduit proportionnellement. Il en va de même en cas de jugement sur le
-fond préjudiciel ou partiel, de jugement par défaut ou sans motivation.
+Lorsque la cause n'est pas conduite jusqu'à son terme, l'émolument est réduit proportionnellement. Il en va de même en cas de jugement sur le fond
+préjudiciel ou partiel, de jugement par défaut ou sans motivation.
 1
 
 L'autorité peut renoncer, à titre exceptionnel, à percevoir tout ou partie de
@@ -285,20 +279,17 @@ Procédure devant le juge de commune
 
 Il est perçu un émolument:
 
-a)
-b)
-
-de 50 francs pour la citation en conciliation;
-de 60 à 120 francs pour la tenue de la séance de conciliation.
+a) * de 50 à 100 francs pour la citation en conciliation, selon le nombre de
+défendeurs;
+b) * de 120 à 250 francs pour la tenue de la séance de conciliation.
+Pour les litiges patrimoniaux dont la valeur litigieuse ne dépasse pas 2'000
+francs et pour les propositions de jugement, il est perçu un émolument de 60
+à 500 francs.
+2
 
 5
 
 173.8
-Pour les litiges patrimoniaux dont la valeur litigieuse ne dépasse pas 2'000
-francs et pour les propositions de jugement, il est perçu un émolument de
-60 à 500 francs.
-2
-
 Art. 16
 
 Autres contestations civiles de nature pécuniaire
@@ -364,24 +355,26 @@ ou simplifiée, l'émolument est de 280 à 9'600 francs. *
 1
 
 L'émolument prévu à l'alinéa 1 s'applique également aux procédures en
-modification du jugement de divorce, de séparation de corps, de contribution d'entretien ou de dissolution du partenariat enregistré.
+modification du jugement de divorce, de séparation de corps, de contribution
+d'entretien ou de dissolution du partenariat enregistré.
 2
+
+Si, dans un procès en divorce, en séparation de corps ou en dissolution du
+partenariat enregistré, la contestation porte également sur la liquidation des
+rapports patrimoniaux, il est perçu, en sus, l'émolument prévu à l'article 16.
+3
 
 6
 
 173.8
-Si, dans un procès en divorce, en séparation de corps ou en dissolution
-du partenariat enregistré, la contestation porte également sur la liquidation
-des rapports patrimoniaux, il est perçu, en sus, l'émolument prévu à l'article
-16.
-3
-
 Art. 18
 
 Autres procédures
 
-L'émolument est de 90 à 4'800 francs pour les autres procédures, en particulier pour les affaires relevant de la protection de l'enfant et de l'adulte,
-les affaires non contentieuses, les causes soumises à une procédure sommaire, les procédures de recours limités au droit, de révision, d'interpréta tion et de rectification ainsi que pour les incidents de procédure. *
+L'émolument est de 90 à 4'800 francs pour les autres procédures, en particulier pour les affaires relevant de la protection de l'enfant et de l'adulte, les
+affaires non contentieuses, les causes soumises à une procédure sommaire,
+les procédures de recours limités au droit, de révision, d'interprétation et de
+rectification ainsi que pour les incidents de procédure. *
 1
 
 Art. 19
@@ -389,8 +382,7 @@ Art. 19
 Appel ou recours au Tribunal cantonal
 
 L'émolument est calculé par référence au barème applicable en première
-instance et peut tenir compte d'un coefficient de réduction de 60 pour
-cent. *
+instance et peut tenir compte d'un coefficient de réduction de 60 pour cent. *
 1
 
 3.2.3 En matière pénale
@@ -422,9 +414,6 @@ e)
 90 à 500 Francs pour la procédure d'appel devant le tribunal des mineurs;
 90 à 1'000 francs pour la procédure d'appel devant le Tribunal cantonal.
 
-7
-
-173.8
 Art. 22
 1
 
@@ -432,16 +421,19 @@ Autres procédures
 
 Pour les autres causes pénales, il est perçu un émolument de:
 
-a) * 40 à 1'200 francs pour la procédure de conciliation devant le ministère public;
+a) * 40 à 1'200 francs pour la procédure de conciliation devant le ministère
+public;
 b) * 90 à 6'000 francs pour les autres procédures devant le ministère public;
 c) * 90 à 2'400 francs pour la procédure devant le tribunal de district;
+7
+
+173.8
 d) * 190 à 6'000 francs pour la procédure devant le tribunal d'arrondissement;
-e) * 90 à 1'200 francs pour la procédure devant le tribunal des mesures
-de contrainte;
+e) * 90 à 1'200 francs pour la procédure devant le tribunal des mesures de
+contrainte;
 f) * 380 à 6'000 francs pour la procédure d'appel ou de révision devant le
 Tribunal cantonal;
-g) * 90 à 2'400 francs pour la procédure de recours devant la chambre
-pénale du Tribunal cantonal ou un juge du Tribunal cantonal et jusqu'à
+g) * 90 à 2'400 francs pour la procédure de recours devant la chambre pénale du Tribunal cantonal ou un juge du Tribunal cantonal et jusqu'à
 6'600 francs en matière d'entraide judiciaire internationale;
 h) * 90 à 1'200 francs pour la procédure devant le tribunal de l'application
 des peines et mesures et dans les procédures d'autres affaires judiciaires pénales au sens de la loi d'application du code pénal suisse.
@@ -456,20 +448,17 @@ l'émolument suivant:
 
 a) * commune, districts, organes de l'administration cantonale, corporations et établissements de droit public de 90 à 1'000 francs;
 b) * département de 90 à 1'650 francs;
-c) * Conseil d'Etat et autorité cantonale de surveillance des avocats de 90
-à 1'800 francs.
+c) * Conseil d’Etat, autorité cantonale de surveillance des avocats et commission d’estimation en matière d’expropriation de 90 à 1'800 francs.
 Dans les affaires pécuniaires, l'émolument peut atteindre le triple de ces
 montants.
 2
 
-8
-
-173.8
 Art. 24
 
 Procédures par voie d'action
 
-En cas d'action portée devant le Tribunal cantonal, l'émolument est calculé d'après le barème suivant:
+En cas d'action portée devant le Tribunal cantonal, l'émolument est calculé
+d'après le barème suivant:
 1
 
 a)
@@ -477,14 +466,16 @@ a)
 b)
 c)
 
+8
+
 en conformité de l'article 18 pour les procédures sommaires, pour les
 procédures incidentes, ainsi que pour les procédures de révision et
 d'interprétation;
-en conformité de l'article 16 pour les procédures ordinaires dans les
-affaires pécuniaires;
+en conformité de l'article 16 pour les procédures ordinaires dans les affaires pécuniaires;
 entre un minimum de 280 francs et un maximum de 8'000 francs pour
 les procédures ordinaires dans les affaires non pécuniaires.
 
+173.8
 Art. 25
 
 Procédures de recours
@@ -510,15 +501,14 @@ Art. 27
 Honoraires du conseil juridique - critères de détermination
 
 Les honoraires sont fixés entre un minimum et un maximum prévus par le
-présent chapitre, d'après la nature et l'importance de la cause, ses difficultés, l'ampleur du travail, le temps utilement consacré par le conseil juridique, et la situation financière de la partie.
+présent chapitre, d'après la nature et l'importance de la cause, ses difficultés, l'ampleur du travail, le temps utilement consacré par le conseil juridique,
+et la situation financière de la partie.
 1
 
-Les honoraires sont, en règle générale, proportionnels à la valeur litigieuse.
 2
 
-9
+Les honoraires sont, en règle générale, proportionnels à la valeur litigieuse.
 
-173.8
 Lorsque la valeur litigieuse ne peut être chiffrée, les honoraires sont fixés
 d'après les éléments d'appréciation mentionnés à l'alinéa 1.
 3
@@ -528,8 +518,8 @@ surplus, aux dispositions spéciales des diverses lois de procédure.
 4
 
 Les dépens s'entendent TVA comprise. Si le taux de TVA existant au moment de l'entrée en vigueur de la présente loi est modifié, le Conseil d'Etat
-procède par voie réglementaire à l'adaptation des honoraires prévus dans
-la présente loi.
+procède par voie réglementaire à l'adaptation des honoraires prévus dans la
+présente loi.
 5
 
 Art. 28
@@ -540,39 +530,44 @@ La valeur litigieuse se détermine conformément aux dispositions du code
 de procédure civile suisse.
 1
 
-Si les conclusions d'une partie sont manifestement exagérées, les honoraires sont fixés d'après les conclusions qu'elle eût dû prendre de bonne
-foi.
+9
+
+173.8
+Si les conclusions d'une partie sont manifestement exagérées, les honoraires sont fixés d'après les conclusions qu'elle eût dû prendre de bonne foi.
 2
 
 Art. 29
 
 Honoraires du conseil juridique - Cas spéciaux
 
-Dans les causes qui ont nécessité un travail particulier, notamment
-lorsque le mandat a dû être exécuté en partie en dehors des heures de travail, que les moyens de preuve ont été longs et difficiles à réunir ou coordonner, que le dossier de la procédure probatoire a pris une ampleur considérable, que les questions de fait ou de droit ont été spécialement compliquées, que le conseil juridique représente plusieurs parties ou que son
-client est opposé à plusieurs parties, l'autorité peut accorder des honoraires
-d'un montant supérieur à celui prévu par le tarif.
+Dans les causes qui ont nécessité un travail particulier, notamment lorsque
+le mandat a dû être exécuté en partie en dehors des heures de travail, que
+les moyens de preuve ont été longs et difficiles à réunir ou coordonner, que
+le dossier de la procédure probatoire a pris une ampleur considérable, que
+les questions de fait ou de droit ont été spécialement compliquées, que le
+conseil juridique représente plusieurs parties ou que son client est opposé à
+plusieurs parties, l'autorité peut accorder des honoraires d'un montant supérieur à celui prévu par le tarif.
 1
 
-Lorsqu'il y a une disproportion manifeste entre la valeur litigieuse et l'intérêt des parties au procès ou entre la rémunération due d'après le présent
-tarif et le travail effectif du conseil juridique, l'autorité peut ramener les honoraires au-dessous du minimum prévu.
+Lorsqu'il y a une disproportion manifeste entre la valeur litigieuse et l'intérêt
+des parties au procès ou entre la rémunération due d'après le présent tarif et
+le travail effectif du conseil juridique, l'autorité peut ramener les honoraires
+au-dessous du minimum prévu.
 2
 
 En cas de désistement, de retrait du recours, de jugement par défaut, de
 transaction, d'irrecevabilité et, d'une manière générale, lorsque la cause ne
-se termine pas par un jugement au fond, les honoraires peuvent être réduits en conséquence.
+se termine pas par un jugement au fond, les honoraires peuvent être réduits
+en conséquence.
 3
 
-10
-
-173.8
 Art. 30
 
 Conseil juridique commis d'office
 
 Le conseil juridique habilité à se faire indemniser en vertu des dispositions
 en matière d'assistance judiciaire perçoit, en sus du remboursement de ses
-débours justifiés, des honoraires correspondant au 70 pour cent des honoraires prévus aux articles 31 à 40, mais au moins à une rémunération équi table telle que définie par la jurisprudence du Tribunal fédéral.
+débours justifiés, des honoraires correspondant au 70 pour cent des honoraires prévus aux articles 31 à 40, mais au moins à une rémunération équitable telle que définie par la jurisprudence du Tribunal fédéral.
 1
 
 2
@@ -588,11 +583,12 @@ le conseil juridique commis d'office au sens de l'article 132 alinéa 1
 lettre b CPP, lorsque le prévenu est au bénéfice d'une ordonnance de
 classement ou est acquitté.
 
-La procédure d'indemnisation du conseil juridique commis d'office et de
-recouvrement des prestations versées sont réglementées par le code de
-procédure pénale suisse, le code de procédure civile suisse, la loi sur l'assistance judiciaire (LAJ) et son ordonnance.
+La procédure d'indemnisation du conseil juridique commis d'office et de recouvrement des prestations versées sont réglementées par le code de procédure pénale suisse, le code de procédure civile suisse, la loi sur l'assistance judiciaire (LAJ) et son ordonnance.
 3
 
+10
+
+173.8
 4.2 Honoraires du conseil juridique en matière civile
 Art. 31
 1
@@ -615,8 +611,7 @@ Art. 32
 Autres contestations et affaires civiles de nature pécuniaire
 
 Pour les contestations et affaires civiles de nature pécuniaire, soumises à
-la procédure ordinaire ou simplifiée, et tranchées en première ou unique
-instance, les honoraires sont fixés comme il suit:
+la procédure ordinaire ou simplifiée, et tranchées en première ou unique instance, les honoraires sont fixés comme il suit:
 1
 
 Pour une valeur litigieuse
@@ -631,14 +626,6 @@ de 550 à 1'400 francs
 de 2'001 à 10'000 francs
 
 de 1'500 à 2'500 francs
-
-11
-
-173.8
-Pour une valeur litigieuse
-
-Les honoraires sont fixés dans
-les limites
 
 de 10'001 à 15'000 francs
 
@@ -692,6 +679,14 @@ de 200'001 à 250'000 francs
 
 de 14'400 à 19'700 francs
 
+11
+
+173.8
+Pour une valeur litigieuse
+
+Les honoraires sont fixés dans
+les limites
+
 de 250'001 à 300'000 francs
 
 de 16'100 à 21'900 francs
@@ -737,9 +732,6 @@ supérieure à 1'000'000 de francs
 3.3 pour cent sans dépasser
 140'000 francs
 
-12
-
-173.8
 Le barème du présent article s'applique également aux procédures sommaires portant sur une contestation de nature pécuniaire et conduisant au
 prononcé d'un jugement à caractère final.
 2
@@ -765,11 +757,14 @@ Les honoraires prévus à l'alinéa 1 s'appliquent également aux procédures
 en modification du jugement de divorce, de séparation de corps, de contribution d'entretien ou de dissolution du partenariat enregistré.
 2
 
-Si, dans un procès en divorce, en séparation de corps ou en dissolution
-du partenariat enregistré, la contestation porte également sur la liquidation
-des rapports patrimoniaux, des honoraires proportionnels sont fixés en sus.
+Si, dans un procès en divorce, en séparation de corps ou en dissolution du
+partenariat enregistré, la contestation porte également sur la liquidation des
+rapports patrimoniaux, des honoraires proportionnels sont fixés en sus.
 3
 
+12
+
+173.8
 Art. 35
 
 Appel, recours, révision, interprétation et rectification
@@ -795,9 +790,6 @@ en matière de protection de l'enfant et de l'adulte, pour les procédures
 de recours à l'autorité de protection et d'appel au juge;
 pour les procédures de révision, d'interprétation et de rectification.
 
-13
-
-173.8
 4.3 Honoraires du conseil juridique en matière pénale
 Art. 36
 En cas de procédure devant l'autorité pénale, les honoraires sont fixé
@@ -815,24 +807,29 @@ h)
 i)
 j)
 k)
-l)
 
 devant le tribunal de police de 250 à 650 francs;
 devant la police, dans la procédure d'investigation (avocat de la première heure) de 250 à 1'600 francs;
-devant le ministère public comme autorité de conciliation de 60 à
-1'100 francs;
+devant le ministère public comme autorité de conciliation de 60 à 1'100
+francs;
 devant le ministère public pour les autres procédures de 550 à 5'500
 francs,
 devant le tribunal des mesures de contrainte de 550 à 3'300 francs;
 devant le tribunal de district de 550 à 3'300 francs;
 devant le tribunal d'arrondissement de 1'100 à 8'800 francs;
-devant le juge ou le tribunal des mineurs, en première instance de
-550 à 3'300 francs;
+devant le juge ou le tribunal des mineurs, en première instance de 550
+à 3'300 francs;
 devant le tribunal des mineurs, en appel de 550 à 5'500 francs;
 devant le Tribunal cantonal, en appel et en révision de 1'100 à 8'800
 francs;
 devant un juge du Tribunal cantonal ou la chambre pénale, en recours
 de 300 à 2'200 francs;
+
+13
+
+173.8
+l)
+
 devant le tribunal de l'application des peines et mesures et dans les
 procédures d'autres affaires judiciaires pénales au sens de la loi d'application code pénal suisse de 300 à 2'200 francs.
 
@@ -850,9 +847,6 @@ Pour la procédure de recours administratif, les honoraires sont fixés entre
 550 et 8'800 francs.
 2
 
-14
-
-173.8
 Art. 38
 
 Procédures par voie d'action
@@ -884,15 +878,17 @@ Art. 40
 
 Assurances sociales
 
-Pour la procédure devant la cour des assurances sociales du Tribunal
-cantonal et le tribunal arbitral au sens de la loi fédérale sur l'assurance maladie, les honoraires sont fixés entre 550 et 11'000 francs.
+Pour la procédure devant la cour des assurances sociales du Tribunal cantonal et le tribunal arbitral au sens de la loi fédérale sur l'assurance maladie,
+les honoraires sont fixés entre 550 et 11'000 francs.
 1
 
 Les honoraires fixés à l'article 32 s'appliquent aux procédures fondées sur
-l'article 52 de la loi fédérale sur la prévoyance professionnelle vieillesse,
-survivants et invalidité ainsi que sur l'article 52 de la loi fédérale sur l'assurance-vieillesse et survivants.
+l'article 52 de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité ainsi que sur l'article 52 de la loi fédérale sur l'assurance-vieillesse et survivants.
 2
 
+14
+
+173.8
 5 Dispositions diverses, transitoires et finales
 Art. 41
 
@@ -903,14 +899,10 @@ loi, du code de procédure pénale suisse et du code de procédure civile
 suisse, ne peuvent être encaissés par voie de rembours postal.
 1
 
-Lorsque les modalités d'une avance ne sont pas régies par la loi de procédure, l'autorité peut exiger que l'avance soit fournie au plus tard le jour
-de l'audience ou du prononcé de la décision, à peine d'irrecevabilité de la
-requête.
+Lorsque les modalités d'une avance ne sont pas régies par la loi de procédure, l'autorité peut exiger que l'avance soit fournie au plus tard le jour de
+l'audience ou du prononcé de la décision, à peine d'irrecevabilité de la requête.
 2
 
-15
-
-173.8
 L'avance exigée d'une seule partie, en raison d'un acte de procédure particulier qu'elle requiert, fait l'objet d'une comptabilisation spéciale à boucler
 sans délai dès l'aboutissement dudit acte de procédure.
 3
@@ -928,9 +920,10 @@ timbre proportionnel.
 2
 
 Sont affranchis du droit spécial perçu en application de la loi créant un
-fonds cantonal pour la lutte contre la tuberculose les séances devant le
-juge de commune ou une autorité judiciaire, ainsi que les jugements et décisions des autorités judiciaires et des autorités de protection de l'enfant et
-de l'adulte.
+fonds cantonal pour la lutte contre la tuberculose les séances devant le juge
+de commune ou une autorité judiciaire, ainsi que les jugements et décisions
+des autorités judiciaires et des autorités de protection de l'enfant et de
+l'adulte.
 3
 
 Art. 43
@@ -940,10 +933,12 @@ Renchérissement
 Le Grand Conseil peut adapter, par voie de décision, les montants des
 frais, des émoluments et des honoraires du conseil juridique calculés sans
 référence à la valeur litigieuse chaque fois que l'indice suisse des prix à la
-consommation subit une variation de cinq points comptés dès l'entrée en
-vigueur de la présente loi.
+consommation subit une variation de cinq points comptés dès l'entrée en vigueur de la présente loi.
 1
 
+15
+
+173.8
 Art. 44
 
 Abrogation
@@ -956,22 +951,19 @@ Art. 45
 
 Modifications du droit en vigueur
 
-L'article 13a du règlement d'exécution de la loi concernant la protection
-des données à caractère personnel du 26 février 1986 est modifié.
+L'article 13a du règlement d'exécution de la loi concernant la protection des
+données à caractère personnel du 26 février 1986 est modifié.
 1
 
-Le troisième considérant de l'arrêté fixant la part des frais administratifs
-mis à la charge du débiteur dans le cadre de la procédure d'encaissement
-du 11 février 1987 est modifié.
+Le troisième considérant de l'arrêté fixant la part des frais administratifs mis
+à la charge du débiteur dans le cadre de la procédure d'encaissement du 11
+février 1987 est modifié.
 2
 
 Le troisième considérant de l'arrêté fixant le tarif des émoluments en matière de registres d'impôts du 27 novembre 2001 est modifié.
 3
 
-16
-
-173.8
-L'article 240 alinéa 2 de la loi sur les routes du 3 septembre 1965 est mo difié.
+L'article 240 alinéa 2 de la loi sur les routes du 3 septembre 1965 est modifié.
 4
 
 L'article 1er alinéa 2 du règlement sur les taxes et émoluments perçus en
@@ -1013,7 +1005,7 @@ La présente loi est soumise au référendum facultatif.
 
 Le Conseil d'Etat fixe la date de son entrée en vigueur.
 
-17
+16
 
 173.8
 
@@ -1148,7 +1140,7 @@ modifié
 
 BO/Abl. 4/2015
 
-18
+17
 
 173.8
 Décision
@@ -1207,6 +1199,8 @@ vigueur
 10.11.2016
 
 01.01.2018
+
+18
 
 Elément
 
@@ -1325,8 +1319,6 @@ modifié
 BO/Abl. 49/2016,
 34/2017
 
-19
-
 173.8
 Décision
 10.11.2016
@@ -1334,6 +1326,12 @@ Décision
 Entrée en
 vigueur
 01.01.2018
+
+Elément
+
+Modification
+
+Source publication
 
 10.11.2016
 
@@ -1402,6 +1400,51 @@ fixé dans les
 limites"
 Art. 17 al. 1
 
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+
 10.11.2016
 
 01.01.2018
@@ -1442,58 +1485,7 @@ Art. 22 al. 1, c)
 
 modifié
 
-20
-
-Elément
-
-Modification
-
-Source publication
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
+19
 
 173.8
 Décision
@@ -1586,28 +1578,58 @@ Art. 26 al. 1
 
 modifié
 
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
+18.11.2021
 
-21
+01.05.2022
+
+Art. 15 al. 1, a)
+
+modifié
+
+18.11.2021
+
+01.05.2022
+
+Art. 15 al. 1, b)
+
+modifié
+
+18.11.2021
+
+01.05.2022
+
+Art. 23 al. 1, c)
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
+RO/AGS 2022-029,
+2022-030
+RO/AGS 2022-029,
+2022-030
+RO/AGS 2022-029,
+2022-030
+
+20
 
 173.8
 
@@ -1643,6 +1665,22 @@ Art. 13 al. 3
 modifié
 modifié
 
+Art. 15 al. 1, a)
+
+18.11.2021
+
+01.05.2022
+
+modifié
+
+Art. 15 al. 1, b)
+
+18.11.2021
+
+01.05.2022
+
+modifié
+
 Art. 16 al. 1,
 Tableau, "jusqu'à
 2'000 francs" /
@@ -1676,13 +1714,6 @@ limites"
 Art. 16 al. 1,
 Tableau, "de 8'001
 à 20'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de
-20'001 à 50'000
-francs" /
 "L'émolument est
 fixé dans les
 limites"
@@ -1699,6 +1730,10 @@ RO/AGS 2010 f 390 | d
 BO/Abl. 4/2015
 BO/Abl. 49/2016,
 34/2017
+RO/AGS 2022-029,
+2022-030
+RO/AGS 2022-029,
+2022-030
 BO/Abl. 4/2015
 
 10.11.2016
@@ -1744,31 +1779,20 @@ modifié
 BO/Abl. 49/2016,
 34/2017
 
-16.12.2014
-
-01.01.2015
-
-modifié
-
-BO/Abl. 4/2015
-
-22
+21
 
 173.8
 Elément
 
 Décision
 
-Modification
-
-Source publication
-
-10.11.2016
-
-Entrée en
-vigueur
-01.01.2018
-
+Art. 16 al. 1,
+Tableau, "de
+20'001 à 50'000
+francs" /
+"L'émolument est
+fixé dans les
+limites"
 Art. 16 al. 1,
 Tableau, "de
 20'001 à 50'000
@@ -1811,6 +1835,89 @@ francs" /
 "L'émolument est
 fixé dans les
 limites"
+
+22
+
+Modification
+
+Source publication
+
+16.12.2014
+
+Entrée en
+vigueur
+01.01.2015
+
+modifié
+
+BO/Abl. 4/2015
+
+10.11.2016
+
+01.01.2018
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+16.12.2014
+
+01.01.2015
+
+modifié
+
+BO/Abl. 4/2015
+
+10.11.2016
+
+01.01.2018
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+16.12.2014
+
+01.01.2015
+
+modifié
+
+BO/Abl. 4/2015
+
+10.11.2016
+
+01.01.2018
+
+modifié
+
+BO/Abl. 49/2016,
+34/2017
+
+16.12.2014
+
+01.01.2015
+
+modifié
+
+BO/Abl. 4/2015
+
+173.8
+Elément
+
+Décision
+
+Modification
+
+Source publication
+
+10.11.2016
+
+Entrée en
+vigueur
+01.01.2018
+
 Art. 16 al. 1,
 Tableau, "de
 200'001 à 500'000
@@ -1818,6 +1925,34 @@ francs" /
 "L'émolument est
 fixé dans les
 limites"
+Art. 16 al. 1,
+Tableau, "de
+500'001 à
+1'000'000 francs" /
+"L'émolument est
+fixé dans les
+limites"
+Art. 16 al. 1,
+Tableau, "de
+500'001 à
+1'000'000 francs" /
+"L'émolument est
+fixé dans les
+limites"
+Art. 16 al. 1,
+Tableau, "audessus de
+1'000'000 francs" /
+"L'émolument est
+fixé dans les
+limites"
+Art. 16 al. 1,
+Tableau, "audessus de
+1'000'000 francs" /
+"L'émolument est
+fixé dans les
+limites"
+Art. 17 al. 1
+Art. 17 al. 1
 
 modifié
 
@@ -1859,21 +1994,101 @@ BO/Abl. 49/2016,
 34/2017
 
 16.12.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+modifié
+modifié
+
+Art. 18 al. 1
+Art. 18 al. 1
+
+16.12.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+modifié
+modifié
+
+Art. 19 al. 1
+Art. 19 al. 1
+
+16.12.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+modifié
+modifié
+
+Art. 22 al. 1, a)
+Art. 22 al. 1, a)
+
+16.12.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+modifié
+modifié
+
+Art. 22 al. 1, b)
+Art. 22 al. 1, b)
+
+16.12.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+modifié
+modifié
+
+Art. 22 al. 1, c)
+Art. 22 al. 1, c)
+
+16.12.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+modifié
+modifié
+
+Art. 22 al. 1, d)
+
+16.12.2014
 
 01.01.2015
 
 modifié
 
 BO/Abl. 4/2015
-
-10.11.2016
-
-01.01.2018
-
-modifié
-
 BO/Abl. 49/2016,
 34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 4/2015
 
 23
 
@@ -1886,150 +2101,14 @@ Modification
 
 Source publication
 
-16.12.2014
+10.11.2016
 
 Entrée en
 vigueur
-01.01.2015
-
-Art. 16 al. 1,
-Tableau, "de
-500'001 à
-1'000'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "de
-500'001 à
-1'000'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "audessus de
-1'000'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 16 al. 1,
-Tableau, "audessus de
-1'000'000 francs" /
-"L'émolument est
-fixé dans les
-limites"
-Art. 17 al. 1
-Art. 17 al. 1
-
-modifié
-
-BO/Abl. 4/2015
-
-10.11.2016
-
 01.01.2018
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-16.12.2014
-
-01.01.2015
-
-modifié
-
-BO/Abl. 4/2015
-
-10.11.2016
-
-01.01.2018
-
-modifié
-
-BO/Abl. 49/2016,
-34/2017
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 18 al. 1
-Art. 18 al. 1
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 19 al. 1
-Art. 19 al. 1
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 22 al. 1, a)
-Art. 22 al. 1, a)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 22 al. 1, b)
-Art. 22 al. 1, b)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 22 al. 1, c)
-Art. 22 al. 1, c)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
 
 Art. 22 al. 1, d)
-Art. 22 al. 1, d)
 
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
 modifié
 
 Art. 22 al. 1, e)
@@ -2056,7 +2135,98 @@ Art. 22 al. 1, f)
 modifié
 modifié
 
-BO/Abl. 4/2015
+Art. 22 al. 1, g)
+Art. 22 al. 1, g)
+
+16.12.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+modifié
+modifié
+
+Art. 22 al. 1, h)
+Art. 22 al. 1, h)
+
+16.12.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+modifié
+modifié
+
+Art. 23 al. 1, a)
+Art. 23 al. 1, a)
+
+12.03.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+modifié
+modifié
+
+Art. 23 al. 1, b)
+Art. 23 al. 1, b)
+
+12.03.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+modifié
+modifié
+
+Art. 23 al. 1, c)
+Art. 23 al. 1, c)
+
+12.03.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+modifié
+modifié
+
+Art. 23 al. 1, c)
+
+18.11.2021
+
+01.05.2022
+
+modifié
+
+Art. 25 al. 1
+Art. 25 al. 1
+
+16.12.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+modifié
+modifié
+
+Art. 26 al. 1
+Art. 26 al. 1
+
+16.12.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+modifié
+modifié
+
 BO/Abl. 49/2016,
 34/2017
 BO/Abl. 4/2015
@@ -2071,12 +2241,17 @@ BO/Abl. 49/2016,
 BO/Abl. 4/2015
 BO/Abl. 49/2016,
 34/2017
-BO/Abl. 4/2015
+BO/Abl. 15/2014
 BO/Abl. 49/2016,
 34/2017
-BO/Abl. 4/2015
+BO/Abl. 15/2014
 BO/Abl. 49/2016,
 34/2017
+BO/Abl. 15/2014
+BO/Abl. 49/2016,
+34/2017
+RO/AGS 2022-029,
+2022-030
 BO/Abl. 4/2015
 BO/Abl. 49/2016,
 34/2017
@@ -2085,122 +2260,3 @@ BO/Abl. 49/2016,
 34/2017
 
 24
-
-173.8
-Elément
-
-Décision
-
-Modification
-
-Source publication
-
-16.12.2014
-10.11.2016
-
-Entrée en
-vigueur
-01.01.2015
-01.01.2018
-
-Art. 22 al. 1, g)
-Art. 22 al. 1, g)
-
-modifié
-modifié
-
-Art. 22 al. 1, h)
-Art. 22 al. 1, h)
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 23 al. 1, a)
-Art. 23 al. 1, a)
-
-12.03.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 23 al. 1, b)
-Art. 23 al. 1, b)
-
-12.03.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 23 al. 1, c)
-Art. 23 al. 1, c)
-
-12.03.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 25 al. 1
-Art. 25 al. 1
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-Art. 26 al. 1
-Art. 26 al. 1
-
-16.12.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-
-25

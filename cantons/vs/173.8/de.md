@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.8"
 title: "Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/95416/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215455/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18875"
 format: "pdf"
 ---
@@ -16,13 +16,13 @@ betreffend den Tarif der Kosten und
 Entschädigungen vor Gerichts- oder
 Verwaltungsbehörden
 (GTar)
-vom 11.02.2009 (Stand 01.01.2018)
+vom 11.02.2009 (Stand 01.05.2022)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Schweizerische Zivilprozessordnung (ZPO);
 eingesehen die Schweizerische Strafprozessordnung (StPO);
-eingesehen die Artikel 31 Absatz 1 Buchstabe a, 42 Absatz 1, 62 und 63
-der Kantonsverfassung;
+eingesehen die Artikel 31 Absatz 1 Buchstabe a, 42 Absatz 1, 62 und 63 der
+Kantonsverfassung;
 auf Antrag des Staatsrates,
 verordnet:
 
@@ -75,8 +75,8 @@ Art. 2
 
 Gleichstellung von Mann und Frau
 
-Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts
-oder der Funktion in gleicher Weise für Mann oder Frau.
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder
+der Funktion in gleicher Weise für Mann oder Frau.
 1
 
 2 Anwendbare Sonderbestimmungen in Fällen des öffentlichen
@@ -85,17 +85,14 @@ Art. 3
 
 Kosten
 
-Unter Kosten versteht man die Auslagen der Behörde (Abs. 2) und die
-Gerichtsgebühren (Abs. 3).
+Unter Kosten versteht man die Auslagen der Behörde (Abs. 2) und die Gerichtsgebühren (Abs. 3).
 1
 
 Die Auslagen der Behörde beinhalten das Honorar der Sachverständigen,
-Dolmetscher und Übersetzer, die Entschädigung für Reisen und Präsenz
-sowie die anderen im hängigen Verfahren nötigen Ausgaben.
+Dolmetscher und Übersetzer, die Entschädigung für Reisen und Präsenz sowie die anderen im hängigen Verfahren nötigen Ausgaben.
 2
 
-Die Gerichtsgebühr (nachstehend: Gebühr) ist eine Abgabe als Gegenleistung für die Intervention der mit dem Fall befassten Behörde, die zudem
-global die Kosten der Kanzlei und andere ähnliche Kosten deckt.
+Die Gerichtsgebühr (nachstehend: Gebühr) ist eine Abgabe als Gegenleistung für die Intervention der mit dem Fall befassten Behörde, die zudem global die Kosten der Kanzlei und andere ähnliche Kosten deckt.
 3
 
 Art. 4
@@ -105,8 +102,8 @@ Parteientschädigung
 Die Parteientschädigung umfasst die Entschädigung an die berechtigte
 Partei (Abs. 2) und die Kosten des Rechtsbeistands (Abs. 3). Sie deckt
 grundsätzlich die durch den Rechtsstreit verursachten notwendigen Kosten.
-Der Entscheid, der die Parteientschädigung festsetzt, hat keinen Einfluss
-auf das interne Verhältnis zwischen Rechtsbeistand und Klient.
+Der Entscheid, der die Parteientschädigung festsetzt, hat keinen Einfluss auf
+das interne Verhältnis zwischen Rechtsbeistand und Klient.
 1
 
 Die einer Partei gewährte Entschädigung umfasst die Rückerstattung ihrer
@@ -127,12 +124,13 @@ Entscheid über die Kosten und Parteientschädigung
 
 Der Entscheid der Behörde über den Betrag der Kosten, der Gebühren
 oder den Umfang und das Schicksal der Parteientschädigung wird im Dispositiv jedes Entscheides und Urteils festgesetzt. Wenn es die Umstände
-rechtfertigen, kann die Behörde ihren Entscheid über die Entschädigung
-auf den Schluss des Verfahrens verschieben.
+rechtfertigen, kann die Behörde ihren Entscheid über die Entschädigung auf
+den Schluss des Verfahrens verschieben.
 1
 
-Bis zu den Verhandlungen, bis zum Schlussentscheid oder innert einer
-von der Behörde angesetzten Frist kann die Partei eine Abrechnung hinterlegen, die Folgendes enthält:
+Bis zu den Verhandlungen, bis zum Schlussentscheid oder innert einer von
+der Behörde angesetzten Frist kann die Partei eine Abrechnung hinterlegen,
+die Folgendes enthält:
 2
 
 a)
@@ -193,8 +191,7 @@ Zeugen
 
 eine Reiseentschädigung gemäss Artikel 9;
 eine Präsenzentschädigung von 50 Franken;
-eine Entschädigung von 120 Franken pro Nacht, wenn sie ihren
-Wohnort nicht mehr erreichen können.
+eine Entschädigung von 120 Franken pro Nacht, wenn sie ihren Wohnort nicht mehr erreichen können.
 
 Je nach den Umständen können diese Entschädigungen erhöht werden.
 
@@ -202,8 +199,8 @@ Art. 9
 
 Reiseentschädigung
 
-Die Sachverständigen, Dolmetscher, Übersetzer und Zeugen erhalten
-eine Reiseentschädigung von 0.60 Franken für jeden gefahrenen Kilometer.
+Die Sachverständigen, Dolmetscher, Übersetzer und Zeugen erhalten eine
+Reiseentschädigung von 0.60 Franken für jeden gefahrenen Kilometer.
 1
 
 Die Reiseentschädigung für Richter, Staatsanwälte, Gerichtsschreiber und
@@ -215,8 +212,8 @@ Art. 10
 
 Polizeibeamte und Gerichtsweibel
 
-Die von der Behörde angeordnete Intervention von Polizeibeamten führt
-zu folgenden Auslagen:
+Die von der Behörde angeordnete Intervention von Polizeibeamten führt zu
+folgenden Auslagen:
 1
 
 a)
@@ -242,8 +239,8 @@ Art. 11
 
 Andere Auslagen
 
-Die anderen durch das Verfahren verursachten Auslagen werden mit ihrem effektiven Betrag in Rechnung gestellt. Soweit sie 200 Franken nicht
-übersteigen, können sie durch einen Pauschalbetrag ersetzt werden.
+Die anderen durch das Verfahren verursachten Auslagen werden mit ihrem
+effektiven Betrag in Rechnung gestellt. Soweit sie 200 Franken nicht übersteigen, können sie durch einen Pauschalbetrag ersetzt werden.
 1
 
 Art. 12
@@ -261,8 +258,8 @@ Art. 13
 Ermessenskriterien
 
 Die Gerichtsgebühr wird aufgrund des Streitwertes, des Umfangs und der
-Schwierigkeit des Falls, der Art von Prozessführung der Parteien sowie ihrer finanziellen Situation festgesetzt. Wenn der Streitwert nicht in Zahlen
-ausgedrückt werden kann, wird die Gebühr nach den anderen Beurteilungselementen festgesetzt.
+Schwierigkeit des Falls, der Art von Prozessführung der Parteien sowie ihrer
+finanziellen Situation festgesetzt. Wenn der Streitwert nicht in Zahlen ausgedrückt werden kann, wird die Gebühr nach den anderen Beurteilungselementen festgesetzt.
 1
 
 Sie bewegt sich zwischen einem Minimum und einem Maximum, welche
@@ -297,13 +294,10 @@ Verfahren vor dem Gemeinderichter
 
 Es wird eine Gebühr erhoben von:
 
-a)
-b)
-
-50 Franken für die Vorladung zur Versöhnungssitzung;
-60 bis 120 Franken für die Versöhnungssitzung.
-
-Für Güterrechtsstreitigkeiten, deren Streitwert 2'000 Franken nicht übersteigt, und für Urteilsanträge wird eine Gebühr von 60 bis 500 Franken er hoben.
+a) * 50 bis 100 Franken für die Vorladung zur Versöhnungssitzung je nach
+Anzahl Beklagter;
+b) * 120 bis 250 Franken für die Versöhnungssitzung.
+Für Güterrechtsstreitigkeiten, deren Streitwert 2'000 Franken nicht übersteigt, und für Urteilsanträge wird eine Gebühr von 60 bis 500 Franken erhoben.
 2
 
 Art. 16
@@ -350,13 +344,17 @@ von 500'001 bis 1'000'000 Franken
 
 von 18'000 bis 60'000 Franken *
 
+6
+
+173.8
+Für den Streitwert
+
+Wird die Gebühr wie folgt festgesetzt
+
 mehr als 1'000'000 Franken
 
 von 27'000 bis 120'000 Franken *
 
-6
-
-173.8
 Die Grundsätze für die Bestimmungen des Streitwertes (Art. 28) gelten
 analog.
 2
@@ -373,44 +371,43 @@ Andere nicht geldwerte Streitigkeiten
 Für nicht geldwerte Streitigkeiten des ordentlichen oder vereinfachten Verfahrens belaufen sich die Gebühren auf 280 bis 9'600 Franken. *
 1
 
-Die in Absatz 1 vorgesehene Gebühr ist auch anwendbar auf Verfahren
-zur Änderung eines Scheidungs-, Trennungs- oder Unterhaltsurteils oder
-der Auflösung einer eingetragenen Partnerschaft.
+Die in Absatz 1 vorgesehene Gebühr ist auch anwendbar auf Verfahren zur
+Änderung eines Scheidungs-, Trennungs- oder Unterhaltsurteils oder der
+Auflösung einer eingetragenen Partnerschaft.
 2
 
-Wenn sich in einem Scheidungs- oder Trennungsprozess oder einem Prozess auf Auflösung der eingetragenen Partnerschaft die Streitigkeit auch
-auf die güterrechtliche Auseinandersetzung bezieht, wird zudem die in Artikel 16 vorgesehene Gebühr erhoben.
+Wenn sich in einem Scheidungs- oder Trennungsprozess oder einem Prozess auf Auflösung der eingetragenen Partnerschaft die Streitigkeit auch auf
+die güterrechtliche Auseinandersetzung bezieht, wird zudem die in Artikel 16
+vorgesehene Gebühr erhoben.
 3
 
 Art. 18
 
 Andere Verfahren
 
-Für andere Verfahren wird eine Gebühr von 90 bis 4'800 Franken erhoben, insbesondere bei Fällen des Kindes- und Erwachsenenschutzes, bei
-nicht streitiger Gerichtsbarkeit, im summarischen Verfahren, bei auf das
-Recht beschränkten Beschwerdeverfahren, im Revisions-, Erläuterungsund Berichtigungsverfahren sowie bei Prozesseinreden. *
+Für andere Verfahren wird eine Gebühr von 90 bis 4'800 Franken erhoben,
+insbesondere bei Fällen des Kindes- und Erwachsenenschutzes, bei nicht
+streitiger Gerichtsbarkeit, im summarischen Verfahren, bei auf das Recht beschränkten Beschwerdeverfahren, im Revisions-, Erläuterungs- und Berichtigungsverfahren sowie bei Prozesseinreden. *
 1
 
 Art. 19
 
 Berufung und Beschwerde an das Kantonsgericht
 
-Die Gebühr wird entsprechend der für Fälle erster Instanz geltenden Tabelle festgelegt und kann einen Reduktions-Koeffizienten von 60 Prozent
-berücksichtigen. *
-1
-
-3.2.3 Im Strafrecht
-Art. 20
-
-Verfahren vor dem Polizeigericht
-
-Für die Fälle, die in die Kompetenz des Polizeigerichts fallen, wird eine
-Gebühr von 50 bis 500 Franken erhoben
+Die Gebühr wird entsprechend der für Fälle erster Instanz geltenden Tabelle festgelegt und kann einen Reduktions-Koeffizienten von 60 Prozent berücksichtigen. *
 1
 
 7
 
 173.8
+3.2.3 Im Strafrecht
+Art. 20
+
+Verfahren vor dem Polizeigericht
+
+Für die Fälle, die in die Kompetenz des Polizeigerichts fallen, wird eine Gebühr von 50 bis 500 Franken erhoben
+1
+
 Art. 21
 
 Verfahren vor dem Richter und dem Jugendgericht
@@ -444,10 +441,10 @@ b) * 90 bis 6'000 Franken für die anderen Verfahren vor dem Staatsanwalt;
 c) * 90 bis 2'400 Franken für das Verfahren vor dem Bezirksgericht;
 d) * 190 bis 6'000 Franken für das Verfahren vor dem Kreisgericht;
 e) * 90 bis 1'200 Franken für das Verfahren vor dem Zwangsmassnahmengericht;
-f) * 380 bis 6'000 Franken für das Berufungs- oder Revisionsverfahren
-vor dem Kantonsgericht;
-g) * 90 bis 2'400 Franken für das Beschwerdeverfahren vor der Strafkammer des Kantonsgerichts oder einem Richter des Kantonsgerichts
-und bis 6'600 Franken bei internationalen Rechtshilfegesuchen;
+f) * 380 bis 6'000 Franken für das Berufungs- oder Revisionsverfahren vor
+dem Kantonsgericht;
+g) * 90 bis 2'400 Franken für das Beschwerdeverfahren vor der Strafkammer des Kantonsgerichts oder einem Richter des Kantonsgerichts und
+bis 6'600 Franken bei internationalen Rechtshilfegesuchen;
 h) * 90 bis 1'200 Franken für Verfahren vor dem Straf- und Massnahmenvollzugsgericht und in anderen Strafgerichtsverfahren im Sinne des
 Einführungsgesetzes zum Schweizerischen Strafgesetzbuch.
 
@@ -466,8 +463,7 @@ Gebühren:
 a) * Gemeinden, Bezirke, Organe der Kantonsverwaltung, Körperschaften
 und öffentlich-rechtliche Anstalten von 90 bis 1'000 Franken;
 b) * Departemente 90 bis 1'650 Franken;
-c) * Staatsrat und kantonale Aufsichtsbehörde der Anwälte 90 bis 1'800
-Franken.
+c) * Staatsrat, kantonale Aufsichtsbehörde der Anwälte und Schätzungskommission in Enteignungssachen 90 bis 1'800 Franken.
 In geldwerten Fällen kann die Gebühr das Dreifache dieser Beträge erreichen.
 2
 
@@ -480,12 +476,11 @@ folgender Tabelle festgesetzt:
 1
 
 a)
-
 b)
 c)
 
-in Übereinstimmung mit Artikel 18 für das summarische Verfahren,
-das Zwischenverfahren sowie das Revisions- und Erläuterungsverfahren;
+in Übereinstimmung mit Artikel 18 für das summarische Verfahren, das
+Zwischenverfahren sowie das Revisions- und Erläuterungsverfahren;
 in Übereinstimmung mit Artikel 16 für das ordentliche Verfahren bei
 geldwerten Fällen;
 zwischen einem Minimum von 280 Franken und einem Maximum von
@@ -495,16 +490,15 @@ Art. 25
 
 Beschwerdeverfahren
 
-Für das Verfahren bei einer Verwaltungsgerichtsbeschwerde wird eine
-Gebühr von 280 bis 5'000 Franken erhoben. *
+Für das Verfahren bei einer Verwaltungsgerichtsbeschwerde wird eine Gebühr von 280 bis 5'000 Franken erhoben. *
 1
 
 Art. 26
 
 Sozialversicherungen
 
-Unter Vorbehalt gegensätzlicher Bestimmungen des Bundesrechts wird
-für die Verfahren vor der Sozialversicherungsabteilung des Kantonsgerichts
+Unter Vorbehalt gegensätzlicher Bestimmungen des Bundesrechts wird für
+die Verfahren vor der Sozialversicherungsabteilung des Kantonsgerichts
 eine Gebühr von 280 bis 5'000 Franken erhoben. *
 1
 
@@ -520,8 +514,7 @@ Art. 27
 
 Honorar des Rechtsbeistands - Bestimmungskriterien
 
-Das Honorar hält sich zwischen einem in diesem Kapitel vorgesehenen
-Minimum und Maximum; berücksichtigt wird die Natur und Bedeutung des
+Das Honorar hält sich zwischen einem in diesem Kapitel vorgesehenen Minimum und Maximum; berücksichtigt wird die Natur und Bedeutung des
 Falls, die Schwierigkeit, der Umfang, die vom Rechtsbeistand nützlich aufgewandte Zeit und die finanzielle Situation der Partei.
 1
 
@@ -538,8 +531,8 @@ den Sonderbestimmungen in den verschiedenen Prozessordnungen nachkommt.
 4
 
 Die Entschädigungen verstehen sich inklusive Mehrwertsteuer. Wenn der
-Mehrwertsteuersatz im Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes geändert wurde, passt der Staatsrat auf dem reglementarischen
-Weg die im vorliegenden Gesetz vorgesehenen Honorare an.
+Mehrwertsteuersatz im Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes geändert wurde, passt der Staatsrat auf dem reglementarischen Weg
+die im vorliegenden Gesetz vorgesehenen Honorare an.
 5
 
 Art. 28
@@ -561,22 +554,23 @@ Honorar des Rechtsbeistands - Sonderfälle
 
 In Fällen, die eine aussergewöhnliche Arbeit erforderten, insbesondere
 wenn sie teilweise ausserhalb der ordentlichen Arbeitsstunden ausgeführt
-werden musste, wenn die Beweismittel zahlreich und schwierig beizubringen oder zu koordinieren waren, das Dossier des Beweisverfahrens einen
-ganz besonderen Umfang annahm, die Rechts- und Sachverhaltsfragen
-heikel waren, der Rechtsbeistand mehrere Parteien vertreten musste oder
-sein Klient mehreren Parteien gegenüberstand, kann die Behörde als
-Honorar einen höheren Betrag gewähren, als im Tarif vorgesehen ist.
+werden musste, wenn die Beweismittel zahlreich und schwierig beizubringen
+oder zu koordinieren waren, das Dossier des Beweisverfahrens einen ganz
+besonderen Umfang annahm, die Rechts- und Sachverhaltsfragen heikel
+waren, der Rechtsbeistand mehrere Parteien vertreten musste oder sein Klient mehreren Parteien gegenüberstand, kann die Behörde als Honorar
+einen höheren Betrag gewähren, als im Tarif vorgesehen ist.
 1
 
 10
 
 173.8
-Wenn ein offensichtliches Missverhältnis zwischen Streitwert und Prozessinteresse der Parteien oder zwischen der Entschädigung gemäss vorliegendem Tarif und der effektiven Arbeit des Rechtsbeistands besteht, kann
-die Behörde das Honorar unter das erwähnte Minimum senken.
+Wenn ein offensichtliches Missverhältnis zwischen Streitwert und Prozessinteresse der Parteien oder zwischen der Entschädigung gemäss vorliegendem Tarif und der effektiven Arbeit des Rechtsbeistands besteht, kann die
+Behörde das Honorar unter das erwähnte Minimum senken.
 2
 
 Im Falle des Prozessabstandes, des Beschwerderückzuges, des Säumnisurteils, des Vergleichs, des Nichteintretens und allgemein, wenn der Fall
-nicht durch ein Sachurteil endet, können die Honorare entsprechend gekürzt werden.
+nicht durch ein Sachurteil endet, können die Honorare entsprechend gekürzt
+werden.
 3
 
 Art. 30
@@ -602,9 +596,9 @@ der unentgeltliche Rechtsbeistand im Sinne des Artikels 132 Absatz 1
 Buchstabe b StPO, wenn die beschuldigte Person im Besitze einer
 Einstellungsverfügung ist oder freigesprochen wurde.
 
-Das Entschädigungsverfahren für den amtlich eingesetzten Rechtsbeistand und die Rückerstattung der überwiesenen Leistungen sind in der
-Schweizerischen Strafprozessordnung, der Schweizerischen Zivilprozessordnung und im Gesetz über die unentgeltliche Rechtspflege (GUR) und
-seiner Verordnung geregelt.
+Das Entschädigungsverfahren für den amtlich eingesetzten Rechtsbeistand
+und die Rückerstattung der überwiesenen Leistungen sind in der Schweizerischen Strafprozessordnung, der Schweizerischen Zivilprozessordnung und
+im Gesetz über die unentgeltliche Rechtspflege (GUR) und seiner Verordnung geregelt.
 3
 
 4.2 Honorar des Rechtsbeistands in Zivilsachen
@@ -832,9 +826,9 @@ l)
 14
 
 vor dem Polizeigericht 250 bis 650 Franken;
-vor der Polizei, im Untersuchungsverfahren (Anwalt der ersten Stunde) 250 bis 1'600 Franken;
-vor der Staatsanwaltschaft als Schlichtungsbehörde 60 bis 1'100
-Franken;
+vor der Polizei, im Untersuchungsverfahren (Anwalt der ersten Stunde)
+250 bis 1'600 Franken;
+vor der Staatsanwaltschaft als Schlichtungsbehörde 60 bis 1'100 Franken;
 vor der Staatsanwaltschaft für die übrigen Verfahren 550 bis 5'500
 Franken;
 vor dem Zwangsmassnahmengericht 550 bis 3'300 Franken;
@@ -894,8 +888,7 @@ Art. 40
 Sozialversicherungen
 
 Beim Verfahren vor der Sozialversicherungsabteilung des Kantonsgerichts
-und dem Schiedsgericht im Sinne des Bundesgesetzes über die Krankenversicherung wird das Pauschalhonorar festgesetzt auf 550 bis 11'000
-Franken.
+und dem Schiedsgericht im Sinne des Bundesgesetzes über die Krankenversicherung wird das Pauschalhonorar festgesetzt auf 550 bis 11'000 Franken.
 1
 
 Das in Artikel 32 festgesetzte Honorar ist auch auf die Verfahren anwendbar, die sich auf Artikel 52 des Bundesgesetzes über die berufliche AltersHinterlassenen- und Invalidenvorsorge sowie auf Artikel 52 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung stützen.
@@ -915,8 +908,7 @@ des vorliegenden Gesetzes und der Schweizerischen Strafprozessordnung
 und der Schweizerischen Zivilprozessordnung können nicht mittels Nachnahme einkassiert werden.
 1
 
-Wenn die Modalitäten eines Vorschusses nicht durch das Verfahrensgesetz geregelt werden, kann die Behörde verlangen, dass der Vorschuss,
-unter Strafe der Unzulässigkeit des Gesuches, spätestens am Tag der Verhandlung oder der Ausfällung des Entscheides geleistet wird.
+Wenn die Modalitäten eines Vorschusses nicht durch das Verfahrensgesetz geregelt werden, kann die Behörde verlangen, dass der Vorschuss, unter Strafe der Unzulässigkeit des Gesuches, spätestens am Tag der Verhandlung oder der Ausfällung des Entscheides geleistet wird.
 2
 
 Der nur von einer Partei aufgrund einer von ihr beantragten besonderen
@@ -929,17 +921,17 @@ Art. 42
 Stempelgebühren
 
 Alle Akten im Zivil-, Straf- und Verwaltungsverfahren sowie die Kopien von
-Akten zum Zweck der Hinterlegung in einem Verfahren vor dem Richter
-oder der Behörde werden auf freiem Papier geschrieben.
+Akten zum Zweck der Hinterlegung in einem Verfahren vor dem Richter oder
+der Behörde werden auf freiem Papier geschrieben.
 1
 
 Die Urteile, Entscheide, gerichtlichen Vergleiche, Klageabstand und Klageanerkennung, welche die Verpflichtung zur Zahlung einer Summe enthalten, sind vom Wertstempel befreit.
 2
 
-Die Sitzungen des Gemeinderichters oder einer Gerichtsbehörde sowie
-die Urteile der Gerichtsbehörden und die Entscheide der Kinder- und Erwachsenenschutzbehörde sind, in Anwendung des Gesetzes über die
-Schaffung eines kantonalen Fonds für Tuberkulosenbekämpfung, einer
-Spezialgebühr unterworfen.
+Die Sitzungen des Gemeinderichters oder einer Gerichtsbehörde sowie die
+Urteile der Gerichtsbehörden und die Entscheide der Kinder- und Erwachsenenschutzbehörde sind, in Anwendung des Gesetzes über die Schaffung
+eines kantonalen Fonds für Tuberkulosenbekämpfung, einer Spezialgebühr
+unterworfen.
 3
 
 Art. 43
@@ -992,8 +984,7 @@ Gesundheitsgesetzes anfallenden Kosten und Gebühren vom 2 März 1997
 wird geändert.
 6
 
-Artikel 5 Absatz 1 des Beschlusses über die Kosten und Gebühren für
-Verrichtungen im Umweltbereich vom 28. November 1990 wird abgeändert.
+Artikel 5 Absatz 1 des Beschlusses über die Kosten und Gebühren für Verrichtungen im Umweltbereich vom 28. November 1990 wird abgeändert.
 7
 
 Die vierte Erwägung im Beschluss zur Festsetzung der Gebühren in der
@@ -1231,16 +1222,16 @@ Element
 Art. 16 Abs. 1,
 Tabelle, "von
 500'001 bis
-1'000'000 Franken"
-/ "Wird die Gebühr
-wie folgt
-festgesetzt"
+1'000'000
+Franken" / "Wird
+die Gebühr wie
+folgt festgesetzt"
 Art. 16 Abs. 1,
 Tabelle, "mehr als
-1'000'000 Franken"
-/ "Wird die Gebühr
-wie folgt
-festgesetzt"
+1'000'000
+Franken" / "Wird
+die Gebühr wie
+folgt festgesetzt"
 Art. 17 Abs. 1
 Art. 18 Abs. 1
 Art. 19 Abs. 1
@@ -1400,16 +1391,16 @@ festgesetzt"
 Art. 16 Abs. 1,
 Tabelle, "von
 500'001 bis
-1'000'000 Franken"
-/ "Wird die Gebühr
-wie folgt
-festgesetzt"
+1'000'000
+Franken" / "Wird
+die Gebühr wie
+folgt festgesetzt"
 Art. 16 Abs. 1,
 Tabelle, "mehr als
-1'000'000 Franken"
-/ "Wird die Gebühr
-wie folgt
-festgesetzt"
+1'000'000
+Franken" / "Wird
+die Gebühr wie
+folgt festgesetzt"
 Art. 17 Abs. 1
 
 10.11.2016
@@ -1582,6 +1573,30 @@ Art. 26 Abs. 1
 
 geändert
 
+18.11.2021
+
+01.05.2022
+
+Art. 15 Abs. 1, a)
+
+geändert
+
+18.11.2021
+
+01.05.2022
+
+Art. 15 Abs. 1, b)
+
+geändert
+
+18.11.2021
+
+01.05.2022
+
+Art. 23 Abs. 1, c)
+
+geändert
+
 22
 
 Quelle Publikation
@@ -1595,6 +1610,12 @@ BO/Abl. 49/2016,
 34/2017
 BO/Abl. 49/2016,
 34/2017
+RO/AGS 2022-029,
+2022-030
+RO/AGS 2022-029,
+2022-030
+RO/AGS 2022-029,
+2022-030
 
 173.8
 
@@ -1618,6 +1639,10 @@ RO/AGS 2010 f 390 | d
 BO/Abl. 4/2015
 BO/Abl. 49/2016,
 34/2017
+RO/AGS 2022-029,
+2022-030
+RO/AGS 2022-029,
+2022-030
 BO/Abl. 4/2015
 
 Art. 13 Abs. 3
@@ -1630,6 +1655,22 @@ Art. 13 Abs. 3
 01.01.2018
 
 geändert
+geändert
+
+Art. 15 Abs. 1, a)
+
+18.11.2021
+
+01.05.2022
+
+geändert
+
+Art. 15 Abs. 1, b)
+
+18.11.2021
+
+01.05.2022
+
 geändert
 
 Art. 16 Abs. 1,
@@ -1672,12 +1713,6 @@ Tabelle, "von
 Franken" / "Wird
 die Gebühr wie
 folgt festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-20'001 bis 50'000
-Franken" / "Wird
-die Gebühr wie
-folgt festgesetzt"
 
 16.12.2014
 
@@ -1735,15 +1770,6 @@ BO/Abl. 49/2016,
 geändert
 
 BO/Abl. 4/2015
-
-10.11.2016
-
-01.01.2018
-
-geändert
-
-BO/Abl. 49/2016,
-34/2017
 
 23
 
@@ -1751,6 +1777,12 @@ BO/Abl. 49/2016,
 Element
 Art. 16 Abs. 1,
 Tabelle, "von
+20'001 bis 50'000
+Franken" / "Wird
+die Gebühr wie
+folgt festgesetzt"
+Art. 16 Abs. 1,
+Tabelle, "von
 50'001 bis 100'000
 Franken" / "Wird
 die Gebühr wie
@@ -1792,38 +1824,23 @@ festgesetzt"
 Art. 16 Abs. 1,
 Tabelle, "von
 500'001 bis
-1'000'000 Franken"
-/ "Wird die Gebühr
-wie folgt
-festgesetzt"
-Art. 16 Abs. 1,
-Tabelle, "von
-500'001 bis
-1'000'000 Franken"
-/ "Wird die Gebühr
-wie folgt
-festgesetzt"
+1'000'000
+Franken" / "Wird
+die Gebühr wie
+folgt festgesetzt"
 
 24
 
 Beschluss
-16.12.2014
+10.11.2016
 
 Inkrafttreten
-01.01.2015
+01.01.2018
 
 Änderung
 geändert
 
 Quelle Publikation
-BO/Abl. 4/2015
-
-10.11.2016
-
-01.01.2018
-
-geändert
-
 BO/Abl. 49/2016,
 34/2017
 
@@ -1877,34 +1894,58 @@ geändert
 
 BO/Abl. 49/2016,
 34/2017
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+BO/Abl. 4/2015
 
 173.8
 Element
 Art. 16 Abs. 1,
-Tabelle, "mehr als
-1'000'000 Franken"
-/ "Wird die Gebühr
-wie folgt
-festgesetzt"
+Tabelle, "von
+500'001 bis
+1'000'000
+Franken" / "Wird
+die Gebühr wie
+folgt festgesetzt"
 Art. 16 Abs. 1,
 Tabelle, "mehr als
-1'000'000 Franken"
-/ "Wird die Gebühr
-wie folgt
-festgesetzt"
+1'000'000
+Franken" / "Wird
+die Gebühr wie
+folgt festgesetzt"
+Art. 16 Abs. 1,
+Tabelle, "mehr als
+1'000'000
+Franken" / "Wird
+die Gebühr wie
+folgt festgesetzt"
 Art. 17 Abs. 1
 Art. 17 Abs. 1
 
 Beschluss
-16.12.2014
+10.11.2016
 
 Inkrafttreten
-01.01.2015
+01.01.2018
 
 Änderung
 geändert
 
 Quelle Publikation
+BO/Abl. 49/2016,
+34/2017
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
 BO/Abl. 4/2015
 
 10.11.2016
@@ -2058,32 +2099,8 @@ geändert
 geändert
 
 Art. 23 Abs. 1, b)
-Art. 23 Abs. 1, b)
 
 12.03.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 23 Abs. 1, c)
-Art. 23 Abs. 1, c)
-
-12.03.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-geändert
-geändert
-
-Art. 25 Abs. 1
-
-16.12.2014
 
 01.01.2015
 
@@ -2126,18 +2143,12 @@ BO/Abl. 15/2014
 BO/Abl. 49/2016,
 34/2017
 BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 4/2015
 
 25
 
 173.8
 Element
-Art. 25 Abs. 1
+Art. 23 Abs. 1, b)
 
 Beschluss
 10.11.2016
@@ -2146,6 +2157,38 @@ Inkrafttreten
 01.01.2018
 
 Änderung
+geändert
+
+Art. 23 Abs. 1, c)
+Art. 23 Abs. 1, c)
+
+12.03.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+geändert
+geändert
+
+Art. 23 Abs. 1, c)
+
+18.11.2021
+
+01.05.2022
+
+geändert
+
+Art. 25 Abs. 1
+Art. 25 Abs. 1
+
+16.12.2014
+10.11.2016
+
+01.01.2015
+01.01.2018
+
+geändert
 geändert
 
 Art. 26 Abs. 1
@@ -2163,6 +2206,14 @@ geändert
 26
 
 Quelle Publikation
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 15/2014
+BO/Abl. 49/2016,
+34/2017
+RO/AGS 2022-029,
+2022-030
+BO/Abl. 4/2015
 BO/Abl. 49/2016,
 34/2017
 BO/Abl. 4/2015
