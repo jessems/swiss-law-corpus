@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/299"
 title: "Ordinanza del 26 maggio 2021 sui provvedimenti concernenti eventi pubblici di importanza sovracantonale in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 eventi pubblici)"
 lang: "it"
-version: "2021-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/299/20210626/it/xml/fedlex-data-admin-ch-eli-cc-2021-299-20210626-it-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/299/20220501/it/xml/fedlex-data-admin-ch-eli-cc-2021-299-20220501-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>sui provvedimenti concernenti eventi pubblici di importanza sovraca
 
 (Ordinanza COVID-19 eventi pubblici)
 
-del 26 maggio 2021 (Stato 26 giugno 2021)
+del 26 maggio 2021 (Stato 1° maggio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -48,16 +48,16 @@ La Confederazione non partecipa ai costi assunti da un Cantone per sostenere:
 
 ###### Art. 2 Eventi
 
-<sup>1</sup> Il Cantone può sostenere eventi di importanza sovracantonale previsti tra il 1° giugno 2021 e il 30 aprile 2022 che, a causa dell’epidemia di COVID-19, sono annullati o posticipati su ordine successivo delle autorità (art. 11*a* cpv. 1 della legge COVID-19 del 25 settembre 2020).
+<sup>1</sup> Il Cantone può sostenere eventi di importanza sovracantonale previsti tra il 1° giugno 2021 e il 31 dicembre 2022 che, a causa dell’epidemia di COVID-19, sono annullati o posticipati su ordine successivo delle autorità (art. 11*a* cpv. 1 della legge COVID-19 del 25 settembre 2020).[^2]
 
 <sup>2</sup> Può sostenere singoli eventi che non sono annullati ma che, su ordine delle autorità a causa dell’epidemia di COVID-19, rispetto all’evento autorizzato possono svolgersi successivamente solo riducendo il numero di persone di oltre il 30 per cento o senza ristorazione, se in questo modo la prestazione di sostegno cantonale si riduce rispetto a quella che sarebbe stata accordata in caso di annullamento.
 
 <sup>3</sup>
 
-Non entrano in considerazione gli eventi:
+Non sono sostenuti gli eventi soggetti ad autorizzazione secondo il diritto cantonale se:
 
-- a.[^2] che al momento della presentazione della domanda non sono ammessi, secondo l’articolo 16 o 18 dell’ordinanza COVID-19 situazione particolare del 23 giugno 2021[^3] o secondo il diritto cantonale, per la data dell’evento prevista; o
-- b.[^4] la cui autorizzazione è successivamente revocata perché l’impresa organizzatrice non rispetta le condizioni di autorizzazione previste dagli articoli 16 e 17 o 18 dell’ordinanza COVID-19 situazione particolare o dal diritto cantonale, in particolare i requisiti relativi al piano di protezione.
+- a. al momento della presentazione della domanda di sostegno non soddisfano le prescrizioni sanitarie cantonali per la data dell’evento prevista; o
+- b. l’autorizzazione è successivamente revocata perché l’impresa organizzatrice non rispetta le prescrizioni sanitarie cantonali, in particolare i requisiti relativi al piano di protezione.[^3]
 
 <sup>4</sup>
 
@@ -80,9 +80,9 @@ Gli eventi devono:
 
 <sup>1</sup> L’impresa organizzatrice presenta anticipatamente una domanda per ogni evento all’autorità cantonale competente di cui all’articolo 14 capoversi 1–3. Se un evento coinvolge più imprese organizzatrici, la domanda è presentata da quella che ne assume l’intera responsabilità.
 
-<sup>2</sup> Per quanto riguarda la data, la durata, il luogo dell’evento e il numero previsto di persone, la domanda presentata secondo la presente ordinanza deve essere conforme all’autorizzazione cantonale secondo l’articolo 16 o 18 dell’ordinanza COVID-19 situazione particolare del 23 giugno 2021[^5] e secondo il diritto cantonale.[^6]
+<sup>2</sup> Le domande per gli eventi che necessitano di un’autorizzazione sanitaria secondo il diritto cantonale devono contenere le stesse indicazioni riportate nell’autorizzazione per quanto riguarda la data, la durata, il luogo dell’evento e il numero previsto di partecipanti.[^4]
 
-<sup>3</sup> Le domande possono essere presentate fino al 28 febbraio 2022.
+<sup>3</sup> Le domande possono essere presentate fino al 31 ottobre 2022.[^5]
 
 ###### Art. 5 Documenti e giustificativi
 
@@ -91,7 +91,7 @@ Gli eventi devono:
 L’impresa organizzatrice deve presentare la domanda accompagnata da documenti che contengono in particolare le seguenti indicazioni:
 
 - a. una descrizione dell’evento, in particolare il tema, la data e la durata, il luogo, il numero previsto di persone e la motivazione della misura in cui il pubblico o la cerchia dei partecipanti si estende oltre il Cantone in cui si svolge l’evento;
-- b.[^7] l’autorizzazione cantonale già rilasciata per l’evento, qualora sia necessaria un’autorizzazione secondo l’articolo 16 o 18 dell’ordinanza COVID-19 situazione particolare del 23 giugno 2021<sup>[^8]</sup> o secondo il diritto cantonale; se l’autorizzazione non è ancora stata rilasciata, una conferma del Cantone in cui si svolge l’evento secondo la quale quest’ultimo soddisfa le condizioni previste dagli articoli 16 e 17 o 18 dell’ordinanza COVID-19 situazione particolare e le condizioni cantonali;
+- b.[^6] qualora sia necessaria un’autorizzazione sanitaria secondo il diritto cantonale: l’autorizzazione, oppure, se l’autorizzazione non è ancora stata rilasciata, una conferma del Cantone in cui si svolge l’evento secondo la quale le prescrizioni cantonali sono rispettate;
 - c. le entrate e le uscite preventivate che dimostrano la copertura dei costi secondo l’articolo 2 capoverso 5;
 - d. un giustificativo dei contributi pubblici preventivati;
 - e. i provvedimenti per ridurre il danno;
@@ -249,11 +249,12 @@ Per quanto concerne la Confederazione l’esecuzione della presente ordinanza è
 
 <sup>2</sup> Ha effetto sino al 30 aprile 2022.
 
+<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2022.[^7]
+
 [^1]: RS 818.102
-[^2]: Nuovo testo giusta l’all. 3 n. 2 dell’O del 23 giu. 2021 sui provvedimenti per combattere l’epidemia di COVID-19 nella situazione particolare, in vigore dal 26 giu. 2021 (RU 2021 379).
-[^3]: RS 818.101.26
-[^4]: Nuovo testo giusta l’all. 3 n. 2 dell’O del 23 giu. 2021 sui provvedimenti per combattere l’epidemia di COVID-19 nella situazione particolare, in vigore dal 26 giu. 2021 (RU 2021 379).
-[^5]: RS 818.101.26
-[^6]: Nuovo testo giusta l’all. 3 n. 2 dell’O del 23 giu. 2021 sui provvedimenti per combattere l’epidemia di COVID-19 nella situazione particolare, in vigore dal 26 giu. 2021 (RU 2021 379).
-[^7]: Nuovo testo giusta l’all. 3 n. 2 dell’O del 23 giu. 2021 sui provvedimenti per combattere l’epidemia di COVID-19 nella situazione particolare, in vigore dal 26 giu. 2021 (RU 2021 379).
-[^8]: RS 818.101.26
+[^2]: Nuovo testo giusta il n. I dell’O del 13 apr. 2022, in vigore dal 1° mag. 2022 (RU 2022 246).
+[^3]: Nuovo testo giusta il n. I dell’O del 13 apr. 2022, in vigore dal 1° mag. 2022 (RU 2022 246).
+[^4]: Nuovo testo giusta il n. I dell’O del 13 apr. 2022, in vigore dal 1° mag. 2022 (RU 2022 246).
+[^5]: Nuovo testo giusta il n. I dell’O del 13 apr. 2022, in vigore dal 1° mag. 2022 (RU 2022 246).
+[^6]: Nuovo testo giusta il n. I dell’O del 13 apr. 2022, in vigore dal 1° mag. 2022 (RU 2022 246).
+[^7]: Introdotto dal n. I dell’O del 13 apr. 2022, in vigore dal 1° mag. 2022 (RU 2022 246).

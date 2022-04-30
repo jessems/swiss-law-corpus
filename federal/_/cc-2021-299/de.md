@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/299"
 title: "Verordnung vom 26. Mai 2021 über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung Publikumsanlässe)"
 lang: "de"
-version: "2021-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/299/20210626/de/xml/fedlex-data-admin-ch-eli-cc-2021-299-20210626-de-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/299/20220501/de/xml/fedlex-data-admin-ch-eli-cc-2021-299-20220501-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung <br>über Massnahmen für Publikumsanlässe von überkantonaler Bedeu
 
 (Covid-19-Verordnung Publikumsanlässe)
 
-vom 26. Mai 2021 (Stand am 26. Juni 2021)
+vom 26. Mai 2021 (Stand am 1. Mai 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -48,16 +48,16 @@ Er beteiligt sich nicht an den Kosten, die einem Kanton aus Unterstützungen ent
 
 ###### Art. 2 Veranstaltungen
 
-<sup>1</sup> Der Kanton kann Veranstaltungen von überkantonaler Bedeutung, deren Durchführung zwischen dem 1. Juni 2021 und dem 30. April 2022 geplant ist und die aufgrund einer nachträglichen behördlichen Anordnung wegen der Covid-19-Epidemie verschoben oder abgesagt werden, unterstützen (Art. 11*a* Abs. 1 Covid-19-Gesetz vom 25. Sept. 2020).
+<sup>1</sup> Der Kanton kann Veranstaltungen von überkantonaler Bedeutung, deren Durchführung zwischen dem 1. Juni 2021 und dem 31. Dezember 2022 geplant ist und die aufgrund einer nachträglichen behördlichen Anordnung wegen der Covid-19-Epidemie verschoben oder abgesagt werden, unterstützen (Art. 11*a* Abs. 1 Covid-19-Gesetz vom 25. September 2020).[^2]
 
 <sup>2</sup> Er kann im Einzelfall Veranstaltungen unterstützen, die zwar nicht abgesagt, aber aufgrund einer behördlichen Anordnung wegen der Covid-19-Epidemie nachträglich im Vergleich zur bewilligten Veranstaltung nur mit einer Reduktion der Anzahl Personen um mehr als 30 Prozent oder ohne Restauration durchgeführt werden können, sofern dadurch die kantonale Unterstützungsleistung verglichen mit derjenigen bei einer Absage reduziert wird.
 
 <sup>3</sup>
 
-Ausser Betracht fallen Veranstaltungen:
+Nicht unterstützt werden Veranstaltungen, die nach kantonalem Recht bewilligungspflichtig sind, wenn:
 
-- a.[^2] die im Zeitpunkt der Gesuchseinreichung gemäss Artikel 16 beziehungsweise 18 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^3] oder nach dem kantonalen Recht für das geplante Veranstaltungsdatum nicht zulässig sind; oder
-- b.[^4] deren Bewilligung nachträglich widerrufen wird, weil das Veranstaltungsunternehmen die Bewilligungsvoraussetzungen nach den Artikeln 16 und 17 oder nach Artikel 18 der Covid-19-Verordnung besondere Lage oder nach dem kantonalen Recht nicht einhält, insbesondere die Anforderungen an das Schutzkonzept.
+- a. sie im Zeitpunkt der Einreichung des Gesuchs um Unterstützung die gesundheitspolizeilichen Vorgaben nicht erfüllen, die das kantonale Recht für das geplante Veranstaltungsdatum vorsieht; oder
+- b. die Bewilligung nachträglich widerrufen wird, weil das Veranstaltungsunternehmen die gesundheitspolizeilichen Vorgaben nach kantonalem Recht nicht einhält, insbesondere die Anforderungen an das Schutzkonzept.[^3]
 
 <sup>4</sup>
 
@@ -80,9 +80,9 @@ Die Veranstaltungen müssen:
 
 <sup>1</sup> Das Veranstaltungsunternehmen reicht pro Veranstaltung vorgängig ein Gesuch bei der zuständigen kantonalen Behörde nach Artikel 14 Absätze 1–3 ein. Sind an einer Veranstaltung mehrere Veranstaltungsunternehmen beteiligt, so reicht dasjenige Unternehmen das Gesuch ein, das die Gesamtverantwortung für die Veranstaltung trägt.
 
-<sup>2</sup> Das Gesuch nach dieser Verordnung muss bezüglich Zeitpunkt, Dauer, Ort und geplanter Anzahl Personen der Veranstaltung der kantonalen Bewilligung nach Artikel 16 beziehungsweise 18 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^5] und nach dem kantonalen Recht entsprechen.[^6]
+<sup>2</sup> Gesuche für Veranstaltungen, die nach kantonalem Recht eine gesundheitspolizeiliche Bewilligung benötigen, müssen die gleichen Angaben zu Zeitpunkt, Dauer, Ort und geplanter Teilnehmerzahl enthalten wie die Bewilligung.[^4]
 
-<sup>3</sup> Gesuche können bis zum 28. Februar 2022 eingereicht werden.
+<sup>3</sup> Gesuche können bis zum 31. Oktober 2022 eingereicht werden.[^5]
 
 ###### Art. 5 Unterlagen und Belege
 
@@ -91,7 +91,7 @@ Die Veranstaltungen müssen:
 Das Veranstaltungsunternehmen hat mit dem Gesuch Unterlagen einzureichen, die insbesondere folgende Angaben enthalten:
 
 - a. eine Beschreibung der Veranstaltung, insbesondere Thema, Datum und Dauer, Ort, geplante Anzahl Personen sowie Begründung, inwiefern der Kreis der Besucherinnen und Besucher oder der Teilnehmenden über den Kanton hinausgeht, in dem die Veranstaltung stattfindet;
-- b.[^7] die bereits erteilte kantonale Bewilligung für die Veranstaltung, sofern eine Bewilligung nach Artikel 16 beziehungsweise 18 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^8] oder dem kantonalen Recht erforderlich ist; falls die Bewilligung noch nicht erteilt ist: eine Bestätigung des Kantons, in dem die Veranstaltung stattfindet, dass die Veranstaltung die Voraussetzungen nach den Artikeln 16 und 17 oder nach Artikel 18 der Covid-19-Verordnung besondere Lage und die kantonalen Voraussetzungen erfüllt;
+- b.[^6] wenn nach kantonalem Recht eine gesundheitspolizeiliche Bewilligung erforderlich ist: die Bewilligung, oder, falls die Bewilligung noch nicht erteilt ist, eine Bestätigung des Kantons, in dem die Veranstaltung stattfindet, dass die kantonalen Vorgaben erfüllt sind;
 - c. die budgetierten Einnahmen und Ausgaben, welche die Kostendeckung nach Artikel 2 Absatz 5 belegen;
 - d. einen Ausweis über budgetierte staatliche Beiträge;
 - e. die Vorkehrungen zur Schadensminderung;
@@ -249,11 +249,12 @@ Für den Vollzug dieser Verordnung auf Seite des Bundes ist das SECO zuständig.
 
 <sup>2</sup> Sie gilt bis zum 30. April 2022.
 
+<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2022 verlängert.[^7]
+
 [^1]: SR 818.102
-[^2]: Fassung gemäss Anhang 3 Ziff. 2 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 379).
-[^3]: SR 818.101.26
-[^4]: Fassung gemäss Anhang 3 Ziff. 2 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 379).
-[^5]: SR 818.101.26
-[^6]: Fassung gemäss Anhang 3 Ziff. 2 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 379).
-[^7]: Fassung gemäss Anhang 3 Ziff. 2 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 379).
-[^8]: SR 818.101.26
+[^2]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Mai 2022 (AS 2022 246).
+[^3]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Mai 2022 (AS 2022 246).
+[^4]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Mai 2022 (AS 2022 246).
+[^5]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Mai 2022 (AS 2022 246).
+[^6]: Fassung gemäss Ziff. I der V vom 13. April 2022, in Kraft seit 1. Mai 2022 (AS 2022 246).
+[^7]: Eingefügt durch Ziff. I der V vom 13. April 2022, in Kraft seit 1. Mai 2022 (AS 2022 246).
