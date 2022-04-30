@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "173.000"
 title: "Gerichtsorganisationsgesetz"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206748/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215420/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/838"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Gerichtsorganisationsgesetz
 (GOG)
-vom 25. April 2010 (Stand 1. Juni 2021)
+vom 25. April 2010 (Stand 1. Mai 2022)
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
 1872,
@@ -51,10 +51,10 @@ Gerichtskreise
 
 Die Bezirke bilden zwei Gerichtskreise:
 
-1.
+1. *
 2.
 
-Die Bezirke Appenzell, Schwende, Rüte, Schlatt-Haslen und Gonten
+Die Bezirke Appenzell, Schwende-Rüte, Schlatt-Haslen und Gonten
 bilden den Gerichtskreis Appenzell.
 Der Bezirk Oberegg bildet den Gerichtskreis Oberegg.
 
@@ -123,7 +123,7 @@ Bezirksgericht
 a. Konstituierung
 
 Das Bezirksgericht für beide Gerichtskreise zusammen besteht aus einem
-Präsidenten und sechs Mitgliedern.
+Präsidenten und fünf Mitgliedern. *
 1
 
 Der Bezirksgerichtspräsident ist zugleich Präsident von ständigen Kommissionen. Im Übrigen konstituiert sich das Gericht zu Beginn der Amtsperiode
@@ -1295,6 +1295,26 @@ geändert
 
 2021-10
 
+24.04.2022
+
+01.05.2022
+
+Art. 3 Abs. 1, 1.
+
+geändert
+
+2022-14
+
+24.04.2022
+
+01.05.2022
+
+Art. 7 Abs. 1
+
+geändert
+
+2022-14
+
 16
 
 173.000
@@ -1321,6 +1341,16 @@ Erlass
 Erstfassung
 
 -
+
+Art. 3 Abs. 1, 1.
+
+24.04.2022
+
+01.05.2022
+
+geändert
+
+2022-14
 
 Art. 4 Abs. 1
 
@@ -1381,6 +1411,16 @@ Art. 7
 geändert
 
 -
+
+Art. 7 Abs. 1
+
+24.04.2022
+
+01.05.2022
+
+geändert
+
+2022-14
 
 Art. 8
 
@@ -1602,6 +1642,22 @@ geändert
 
 2020-27
 
+17
+
+173.000
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 20 Abs. 3
 
 28.04.2019
@@ -1621,22 +1677,6 @@ Art. 20 Abs. 4
 eingefügt
 
 2020-27
-
-17
-
-173.000
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 21 Abs. 1
 
