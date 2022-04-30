@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordinanza del 25 febbraio 1998 concernente il materiale bellico (Ordinanza sul materiale bellico, OMB)"
 short: "OMB"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20220101-it-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20220501/it/xml/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20220501-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente il materiale bellico
 
 (Ordinanza sul materiale bellico, OMB)
 
-del 25 febbraio 1998 (Stato 1° gennaio 2022)
+del 25 febbraio 1998 (Stato 1° maggio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -59,33 +59,9 @@ Alla domanda di autorizzazione di principio devono essere allegati:
 
 # Sezione 3: Autorizzazioni specifiche
 
-###### Art. 5 Criteri per l’autorizzazione di affari con l’estero (art. 22 LMB)
+###### Art. 5[^9]
 
-<sup>1</sup>
-
-In caso di autorizzazione per affari con l’estero e di conclusione di contratti di cui all’articolo 20 LMB occorre considerare:
-
-- a. il mantenimento della pace, la sicurezza internazionale e la stabilità regionale;
-- b.[^9] la situazione all’interno del Paese destinatario; occorre tener conto in particolare del rispetto dei diritti umani e della rinuncia all’impiego di bambini-soldato;
-- c.[^10] gli sforzi della Svizzera nell’ambito della cooperazione allo sviluppo, in particolare il caso possibile in cui il Paese destinatario figura tra i Paesi meno sviluppati nell’elenco in vigore dei Paesi beneficiari dell’aiuto pubblico allo sviluppo[^11], stilato dal Comitato d’aiuto allo sviluppo dell’Organizzazione per la cooperazione e lo sviluppo economico;
-- d. il comportamento del Paese destinatario rispetto alla comunità internazionale, in particolare in relazione all’osservanza del diritto internazionale;
-- e. la posizione dei Paesi che partecipano con la Svizzera a regimi internazionali di controllo delle esportazioni.
-
-<sup>2</sup>
-
-L’autorizzazione per affari con l’estero e la conclusione di contratti conformemente all’articolo 20 LMB non è rilasciata se:
-
-- a. il Paese destinatario è implicato in un conflitto armato interno o interna-zionale;
-- b. il Paese destinatario viola in modo grave e sistematico i diritti umani;
-- c.[^12] ...
-- d.[^13] esiste un forte rischio che, nel Paese destinatario, il materiale bellico da esportare sia impiegato contro la popolazione civile; o
-- e.[^14] esiste un forte rischio che, nel Paese destinatario, il materiale bellico da esportare sia trasferito a un destinatario finale indesiderato.[^15]
-
-<sup>3</sup> In deroga ai capoversi 1 e 2, può essere rilasciata un’autorizzazione per singole armi della categoria KM 1 menzionate nell’allegato 1 e per le relative munizioni, se le armi sono destinate esclusivamente a uso privato o sportivo.[^16]
-
-<sup>4</sup> In deroga al capoverso 2 lettera b, un’autorizzazione può essere rilasciata se sussiste un rischio esiguo che il materiale bellico da esportare venga impiegato per commettere gravi violazioni dei diritti dell’uomo.[^17]
-
-###### Art. 5a[^18] Dichiarazioni di non riesportazione (art. 18 LMB)
+###### Art. 5a[^10] Dichiarazioni di non riesportazione (art. 18 LMB)
 
 <sup>1</sup> Per autorizzare l’esportazione di prodotti finiti, nonché di componenti o assemblaggi, a un Governo estero o a un’azienda che agisce per conto di quest’ultimo è necessaria una dichiarazione di non riesportazione da parte del Governo del Paese destinatario. Si rinuncia alla dichiarazione di non riesportazione per le componenti o gli assemblaggi di modesto valore.
 
@@ -95,17 +71,17 @@ L’autorizzazione per affari con l’estero e la conclusione di contratti confo
 
 <sup>4</sup> Se vi sono elementi che fanno supporre una violazione della dichiarazione di non riesportazione, l’autorità competente per il rilascio delle autorizzazioni può adottare provvedimenti preventivi. Il Dipartimento federale dell'economia decide in merito all’abrogazione di tali provvedimenti.
 
-###### Art. 5b[^19] Esportazioni destinate a servizi non governativi (art. 18 LMB)
+###### Art. 5b[^11] Esportazioni destinate a servizi non governativi (art. 18 LMB)
 
 Chi vuole esportare materiale bellico non destinato a un Governo estero o a un’azienda che agisce per conto di quest’ultimo, quando presenta la domanda d’esportazione deve provare che lo Stato di destinazione finale ha rilasciato la necessaria autorizzazione d’importazione o che quest’ultima non è necessaria.
 
-###### Art. 5c[^20] Autorizzazioni di transito per aeromobili civili con materiale bellico a bordo (art. 17 cpv. 3 e 22 LMB)
+###### Art. 5c[^12] Autorizzazioni di transito per aeromobili civili con materiale bellico a bordo (art. 17 cpv. 3, 22 e 22a LMB)[^13]
 
 <sup>1</sup> Il transito di materiale bellico con aeromobili civili è permesso se non viola il diritto internazionale pubblico, non lede i principi della politica estera svizzera e gli impegni internazionali da essa contratti.
 
-<sup>2</sup> In sede di rilascio dell’autorizzazione l’autorità competente considera anche i criteri di cui all’articolo 5.
+<sup>2</sup> In sede di rilascio dell’autorizzazione l’autorità competente considera anche i criteri di cui all’articolo 22*a* LMB.[^14]
 
-###### Art. 6[^21] Autorizzazione di mediazione o di commercio (art. 15 e 16, risp. 16a e 16b LMB)
+###### Art. 6[^15] Autorizzazione di mediazione o di commercio (art. 15 e 16, risp. 16a e 16b LMB)
 
 <sup>1</sup> Chi, in Svizzera, fabbrica materiale bellico in un’officina di produzione propria, può svolgere attività di mediazione o attività commerciale all’estero senza un’autorizzazione specifica soltanto se l’autorizzazione di principio per la mediazione o per il commercio è stata rilasciata per prodotti analoghi a quelli fabbricati nell’officina di produzione.
 
@@ -113,9 +89,9 @@ Chi vuole esportare materiale bellico non destinato a un Governo estero o a un�
 
 <sup>3</sup> I capoversi 1 e 2 si applicano per analogia anche ai casi contemplati negli articoli 15 capoverso 3 o 16*a* capoverso 3 LMB; qualora siano necessarie autorizzazioni specifiche, per ogni domanda d’autorizzazione presentata il richiedente deve fornire la prova che dispone di una patente per il commercio di armi.
 
-###### Art. 6a[^22] Rinuncia all’autorizzazione d’esportazione e di transito (art. 17 LMB)
+###### Art. 6a[^16] Rinuncia all’autorizzazione d’esportazione e di transito (art. 17 LMB)
 
-<sup>1</sup> Alle persone che viaggiano in aereo, inclusi gli agenti di sicurezza nell’aviazione, e fanno scalo intermedio in Svizzera con, nei loro bagagli o in quelli spediti in precedenza o in seguito, armi da fuoco, relative parti e accessori, nonché munizioni o elementi di munizioni, non è richiesta l’autorizzazione di transito sempreché queste merci siano destinate all’uso personale e non lascino la zona di transito dell’aeroporto.[^23]
+<sup>1</sup> Alle persone che viaggiano in aereo, inclusi gli agenti di sicurezza nell’aviazione, e fanno scalo intermedio in Svizzera con, nei loro bagagli o in quelli spediti in precedenza o in seguito, armi da fuoco, relative parti e accessori, nonché munizioni o elementi di munizioni, non è richiesta l’autorizzazione di transito sempreché queste merci siano destinate all’uso personale e non lascino la zona di transito dell’aeroporto.[^17]
 
 <sup>2</sup> Chiunque intende far transitare dalla Svizzera con bolletta di scorta armi da fuoco, relative parti, accessori, munizioni o elementi di munizioni da uno Stato vincolato da un accordo di associazione alla normativa di Schengen (Stato Schengen) verso un altro Stato Schengen non necessita di un’autorizzazione di transito.
 
@@ -131,7 +107,7 @@ Non è necessaria alcuna autorizzazione specifica per la conclusione di contratt
 
 La fornitura da e per rappresentanze diplomatiche e consolari nonché da e per organizzazioni internazionali in Svizzera e nel Principato del Liechtenstein è equiparata all’importazione e all’esportazione.
 
-###### Art. 9[^24] Agevolazioni per l’esportazione temporanea e il transito
+###### Art. 9[^18] Agevolazioni per l’esportazione temporanea e il transito
 
 <sup>1</sup>
 
@@ -142,29 +118,29 @@ Le persone delle categorie seguenti non necessitano di alcuna autorizzazione per
 - c. gli agenti di scorta incaricati da Stati esteri, se accompagnano visite ufficiali annunciate in transito dalla Svizzera;
 - d. gli agenti di scorta incaricati dalla Svizzera in caso di visite ufficiali annunciate all’estero, se in seguito reimportano le armi;
 - e. i membri degli organi di polizia e doganali esteri in transito dalla Svizzera a scopo professionale o d’istruzione;
-- f. i membri degli organi di polizia svizzeri e i collaboratori dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^25] in caso di viaggi all’estero a scopo professionale o d’istruzione, se in seguito reimportano le armi;
+- f. i membri degli organi di polizia svizzeri e i collaboratori dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^19] in caso di viaggi all’estero a scopo professionale o d’istruzione, se in seguito reimportano le armi;
 - g. le guardie di sicurezza dell’aviazione che accompagnano voli con passeggeri dalla Svizzera all’estero;
 - h. le guardie di sicurezza dell’aviazione che accompagnano voli con passeggeri dall’estero in Svizzera o fanno scalo intermedio in Svizzera, sempreché le armi non escano dalla zona di transito dell’aeroporto.
 
 <sup>2</sup> L’importazione e la riesportazione di armi da fuoco con le relative munizioni da parte di persone delle categorie elencate nel capoverso 1 sono rette dalla legislazione sulle armi.
 
-###### Art. 9a[^26]
+###### Art. 9a[^20]
 
-###### Art. 9b[^27] Procedura semplificata nell’ambito dell’attività di scorta <br>a trasporti di valori e a persone
+###### Art. 9b[^21] Procedura semplificata nell’ambito dell’attività di scorta <br>a trasporti di valori e a persone
 
-<sup>1</sup> Gli agenti di scorta che accompagnano trasporti di valori o persone necessitano, per esportare, reimportare o far transitare armi da fuoco[^28] nonché le relative munizioni nell’ambito della loro attività di agenti di scorta, soltanto di un’autorizzazione per ogni arma e relativa munizione. Detta autorizzazione è valida un anno e consente di passare ripetutamente la frontiera.
+<sup>1</sup> Gli agenti di scorta che accompagnano trasporti di valori o persone necessitano, per esportare, reimportare o far transitare armi da fuoco[^22] nonché le relative munizioni nell’ambito della loro attività di agenti di scorta, soltanto di un’autorizzazione per ogni arma e relativa munizione. Detta autorizzazione è valida un anno e consente di passare ripetutamente la frontiera.
 
 <sup>2</sup> L’importazione e la riesportazione di armi da fuoco con le relative munizioni nell’ambito di dette attività sono rette dalla legislazione sulle armi.
 
-###### Art. 9c[^29] Procedura semplificata in caso di riparazione, esposizione, <br>dimostrazione o valutazione
+###### Art. 9c[^23] Procedura semplificata in caso di riparazione, esposizione, dimostrazione o valutazione
 
-<sup>1</sup> L’autorizzazione di esportazione concessa per materiale bellico esportato temporaneamente a scopo di riparazione, esposizione, dimostrazione o valutazione è valida anche per la sua reimportazione.
+<sup>1</sup> L’autorizzazione di esportazione concessa nel regime di ammissione temporanea con dichiarazione doganale scritta per il materiale bellico esportato temporaneamente a scopo di esposizione, dimostrazione o valutazione è valida anche per la sua reimportazione.[^24]
 
-<sup>2</sup> Il capoverso 1 si applica per analogia al materiale bellico importato temporaneamente a scopo di esposizione, dimostrazione o valutazione.
+<sup>2</sup> L’autorizzazione di importazione concessa nel regime di ammissione temporanea con dichiarazione doganale scritta per il materiale bellico importato temporaneamente a scopo di esposizione, dimostrazione o valutazione è valida anche per la sua riesportazione.[^25]
 
-<sup>3</sup> Per il materiale bellico che rientra anche nel campo d’applicazione della legge del 20 giugno 1997[^30] sulle armi sono fatte salve le disposizioni della legislazione sulle armi.
+<sup>3</sup> Per il materiale bellico che rientra anche nel campo d’applicazione della legge del 20 giugno 1997[^26] sulle armi sono fatte salve le disposizioni della legislazione sulle armi.
 
-###### Art. 9d[^31] Agevolazioni per l’istruzione e l’impiego internazionale <br>di truppe militari
+###### Art. 9d[^27] Agevolazioni per l’istruzione e l’impiego internazionale <br>di truppe militari
 
 <sup>1</sup> Le truppe svizzere e i relativi membri non hanno bisogno di alcuna autorizzazione per esportare o reimportare il materiale bellico che prendono con sé all’estero nel quadro di un impiego internazionale o a scopo d’istruzione.
 
@@ -172,17 +148,17 @@ Le persone delle categorie seguenti non necessitano di alcuna autorizzazione per
 
 <sup>3</sup> Le truppe estere e i relativi membri non hanno bisogno di alcuna autorizzazione per far transitare attraverso la Svizzera il materiale bellico necessario a corsi d’istruzione in Paesi terzi o a impegni internazionali, per quanto a tali corsi d’istruzione o a tali impegni internazionali partecipino anche truppe svizzere o i relativi membri.
 
-<sup>4</sup> Per il materiale bellico che rientra anche nel campo d’applicazione della legge del 20 giugno 1997[^32] sulle armi sono fatte salve le disposizioni della legislazione sulle armi.
+<sup>4</sup> Per il materiale bellico che rientra anche nel campo d’applicazione della legge del 20 giugno 1997[^28] sulle armi sono fatte salve le disposizioni della legislazione sulle armi.
 
-###### Art. 9e[^33] Procedura semplificata in materia di importazione e di transito
+###### Art. 9e[^29] Procedura semplificata in materia di importazione e di transito
 
-<sup>1</sup> I fabbricanti titolari di un’autorizzazione di principio possono chiedere un’autorizzazione generale d’importazione (AGI) per importare componenti, assemblaggi o parti staccate di materiale bellico ai sensi dell’articolo 18 capoverso 2 LMB, per quanto non si tratti di parti che rientrano parimenti nel campo d’applicazione della legge del 20 giugno 1997[^34] sulle armi. L’importazione temporanea di questo tipo di materiale bellico con il Carnet ATA o nell’ambito del regime dell’ammissione temporanea necessita in ogni caso di un’autorizzazione specifica.[^35]
+<sup>1</sup> I fabbricanti titolari di un’autorizzazione di principio possono chiedere un’autorizzazione generale d’importazione (AGI) per importare componenti, assemblaggi o parti staccate di materiale bellico ai sensi dell’articolo 18 capoverso 2 LMB, per quanto non si tratti di parti che rientrano parimenti nel campo d’applicazione della legge del 20 giugno 1997[^30] sulle armi. L’importazione temporanea di questo tipo di materiale bellico con il Carnet ATA o nell’ambito del regime dell’ammissione temporanea necessita in ogni caso di un’autorizzazione specifica.[^31]
 
-<sup>2</sup> I titolari di un’autorizzazione di principio, nonché le imprese di trasporto e le case di spedizione con sede o domicilio in Svizzera possono chiedere un’autorizzazione generale di transito (AGT) per far transitare materiale bellico verso i Paesi di destinazione finali menzionati nell’allegato 2.[^36]
+<sup>2</sup> I titolari di un’autorizzazione di principio, nonché le imprese di trasporto e le case di spedizione con sede o domicilio in Svizzera possono chiedere un’autorizzazione generale di transito (AGT) per far transitare materiale bellico verso i Paesi di destinazione finali menzionati nell’allegato 2.[^32]
 
-<sup>3</sup> L’autorità che rilascia l’autorizzazione può domandare in qualsiasi momento ai titolari di un’autorizzazione informazioni sul genere, la quantità, l’imposizione doganale e la destinazione finale dei beni che sono o sono stati importati, transitano o sono transitati grazie a un’AGI o un’AGT; l’obbligo di informare si estingue dieci anni dopo l’imposizione doganale.[^37]
+<sup>3</sup> L’autorità che rilascia l’autorizzazione può domandare in qualsiasi momento ai titolari di un’autorizzazione informazioni sul genere, la quantità, l’imposizione doganale e la destinazione finale dei beni che sono o sono stati importati, transitano o sono transitati grazie a un’AGI o un’AGT; l’obbligo di informare si estingue dieci anni dopo l’imposizione doganale.[^33]
 
-<sup>4</sup> L’autorità che rilascia l’autorizzazione rifiuta di concedere un’AGI o un’AGT se la persona fisica o giuridica, o gli organi di quest’ultima, sono stati condannati, nel corso dei due anni precedenti la presentazione della domanda, per violazione della LMB, della legge del 13 dicembre 1996[^38] sul controllo dei beni a duplice impiego o della legge del 20 giugno 1997 sulle armi. Essa rifiuta di concedere un’AGI se ha un motivo per farlo conformemente all’articolo 24 LMB.
+<sup>4</sup> L’autorità che rilascia l’autorizzazione rifiuta di concedere un’AGI o un’AGT se la persona fisica o giuridica, o gli organi di quest’ultima, sono stati condannati, nel corso dei due anni precedenti la presentazione della domanda, per violazione della LMB, della legge del 13 dicembre 1996[^34] sul controllo dei beni a duplice impiego o della legge del 20 giugno 1997 sulle armi. Essa rifiuta di concedere un’AGI se ha un motivo per farlo conformemente all’articolo 24 LMB.
 
 <sup>5</sup> Se del caso, l’AGI o l’AGT è rifiutata per un anno; in casi motivati tale durata può essere ridotta a sei mesi.
 
@@ -195,7 +171,7 @@ Le persone delle categorie seguenti non necessitano di alcuna autorizzazione per
 Su richiesta scritta dell’importatore, la Segreteria di Stato dell’economia (SECO) rilascia, assieme all’autorizzazione di importazione, un certificato di importazione ufficiale per l’importazione di materiale bellico se:
 
 - a. lo Stato che fornisce il materiale bellico lo richiede esplicitamente; e
-- b.[^39] il richiedente è domiciliato o ha sede in Svizzera o nel Liechtenstein.
+- b.[^35] il richiedente è domiciliato o ha sede in Svizzera o nel Liechtenstein.
 
 <sup>2</sup> Esso può subordinare il rilascio di certificati di importazione alla presentazione di prove relative all’importazione prevista (copie delle ordinazioni ecc.), nonché all’utilizzazione finale del materiale bellico.
 
@@ -205,17 +181,17 @@ Su richiesta scritta dell’importatore, la Segreteria di Stato dell’economia 
 
 <sup>1</sup> L’importatore deve importare il materiale bellico per il quale è stato rilasciato un certificato di importazione entro sei mesi dal rilascio del certificato. Tale termine può essere prorogato su richiesta scritta e motivata.
 
-<sup>2</sup> Egli deve dimostrare alla SECO l’avvenuta importazione mediante l’originale della decisione d’imposizione doganale e le relative fatture dei fornitori. I giustificativi sono da esibire immediatamente dopo la ricezione dell’originale della decisione d’imposizione doganale. Il regime dell’ammissione temporanea in Svizzera e il Carnet ATA non sono considerati imposizione doganale.[^40]
+<sup>2</sup> Egli deve dimostrare alla SECO l’avvenuta importazione mediante l’originale della decisione d’imposizione doganale e le relative fatture dei fornitori. I giustificativi sono da esibire immediatamente dopo la ricezione dell’originale della decisione d’imposizione doganale.[^36]
 
 ###### Art. 12 Certificati di importazione inutilizzati o utilizzati solo parzialmente
 
-<sup>1</sup> Se il materiale bellico per il quale è stato rilasciato il certificato di importazione non è importato in Svizzera, il certificato deve essere restituito alla SECO[^41].
+<sup>1</sup> Se il materiale bellico per il quale è stato rilasciato il certificato di importazione non è importato in Svizzera, il certificato deve essere restituito alla SECO[^37].
 
 <sup>2</sup> Se il certificato di importazione non può più essere richiesto all’autorità estera o se solo una parte del materiale bellico notificato è importato, l’importatore deve darne comunicazione scritta alla SECO entro il termine fissato per l’importazione del materiale.
 
 # Sezione 5: Procedura d’autorizzazione
 
-###### Art. 12a[^42] Presupposti per il rilascio dell’autorizzazione
+###### Art. 12a[^38] Presupposti per il rilascio dell’autorizzazione
 
 <sup>1</sup> Le autorizzazioni sono rilasciate unicamente a persone fisiche o giuridiche che hanno il domicilio oppure la sede o uno stabilimento nel territorio doganale svizzero o in una enclave doganale svizzera. In casi motivati la SECO può prevedere deroghe.
 
@@ -223,35 +199,35 @@ Su richiesta scritta dell’importatore, la Segreteria di Stato dell’economia 
 
 ###### Art. 13 Autorità di rilascio
 
-<sup>1</sup> Fatto salvo il capoverso 3, la SECO è l’autorità preposta al rilascio delle autorizzazioni.[^43]
+<sup>1</sup> Fatto salvo il capoverso 3, la SECO è l’autorità preposta al rilascio delle autorizzazioni.[^39]
 
-<sup>2</sup> ...[^44]
+<sup>2</sup> ...[^40]
 
-<sup>2bis</sup> ...[^45]
+<sup>2bis</sup> ...[^41]
 
-<sup>3</sup> La competenza per il transito con aeromobili militari esteri e altri aeromobili di Stato è retta dall’ordinanza del 23 marzo 2005[^46] concernente la salvaguardia della sovranità sullo spazio aereo.[^47]
+<sup>3</sup> La competenza per il transito con aeromobili militari esteri e altri aeromobili di Stato è retta dall’ordinanza del 23 marzo 2005[^42] concernente la salvaguardia della sovranità sullo spazio aereo.[^43]
 
 ###### Art. 14 Procedura (art. 29 LMB)
 
-<sup>1</sup> La SECO decide delle domande di autorizzazione di principio, dopo aver sentito il Servizio delle attività informative della Confederazione (SIC).[^48]
+<sup>1</sup> La SECO decide delle domande di autorizzazione di principio, dopo aver sentito il Servizio delle attività informative della Confederazione (SIC).[^44]
 
 <sup>2</sup>
 
-Per le autorizzazioni di affari con l’estero secondo l’articolo 22 LMB e la conclusione di contratti di cui all’articolo 20 LMB decide la SECO d’intesa con i servizi competenti del Dipartimento federale degli affari esteri (DFAE). La SECO decide inoltre d’intesa con:[^49]
+Per le autorizzazioni di affari con l’estero secondo l’articolo 22 LMB e la conclusione di contratti di cui all’articolo 20 LMB decide la SECO d’intesa con i servizi competenti del Dipartimento federale degli affari esteri (DFAE). La SECO decide inoltre d’intesa con:[^45]
 
 - a. i servizi competenti del Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS) se sono in gioco interessi di politica di sicurezza o di armamento;
 - b. l’Ufficio federale dell’energia se sono in gioco interessi in materia nucleare;
-- c.[^50] l’Ufficio federale dell’aviazione civile e i servizi competenti del DDPS per i transiti con aeromobili civili.
+- c.[^46] l’Ufficio federale dell’aviazione civile e i servizi competenti del DDPS per i transiti con aeromobili civili.
 
-<sup>2bis</sup> In caso di importanti procedure d’autorizzazione, la SECO consulta il SIC.[^51]
+<sup>2bis</sup> In caso di importanti procedure d’autorizzazione, la SECO consulta il SIC.[^47]
 
-<sup>3</sup> I servizi interessati stabiliscono quali domande sono rilevanti ai fini della politica estera o di sicurezza ai sensi dell’articolo 29 capoverso 2 LMB e devono pertanto essere sottoposte per decisione al Consiglio federale.[^52]
+<sup>3</sup> I servizi interessati stabiliscono quali domande sono rilevanti ai fini della politica estera o di sicurezza ai sensi dell’articolo 29 capoverso 2 LMB e devono pertanto essere sottoposte per decisione al Consiglio federale.[^48]
 
 <sup>4</sup> Se i servizi interessati non possono accordarsi sulla trattazione di una domanda ai sensi dei capoversi 2 e 3, la domanda è sottoposta alla decisione del Consiglio federale.
 
 <sup>5</sup> In casi di importanza minore o qualora vi siano dei precedenti, i servizi interessati possono rinunciare a una trattazione comune e autorizzare la SECO a decidere autonomamente.
 
-###### Art. 15[^53] Divieto di trasferire l’autorizzazione e durata della validità
+###### Art. 15[^49] Divieto di trasferire l’autorizzazione e durata della validità
 
 <sup>1</sup> Le autorizzazioni di principio, quelle generali e quelle specifiche non sono trasferibili.
 
@@ -259,11 +235,11 @@ Per le autorizzazioni di affari con l’estero secondo l’articolo 22 LMB e la 
 
 <sup>3</sup> Le autorizzazioni generali d’importazione e le autorizzazioni generali di transito sono valide due anni. Se sono state rilasciate sulla base di un’autorizzazione di principio, esse perdono la loro validità alla scadenza dell’autorizzazione di principio.
 
-###### Art. 16[^54] Imposizione doganale
+###### Art. 16[^50] Imposizione doganale
 
 <sup>1</sup> L’imposizione doganale al momento dell’importazione, dell’esportazione e del transito è retta dalle disposizioni previste dalla normativa doganale.
 
-<sup>2</sup> Chiunque importa, esporta o fa transitare merci con un’autorizzazione deve indicare nella dichiarazione doganale il tipo di autorizzazione, l’autorità preposta all’autorizzazione e il numero dell’autorizzazione.[^55]
+<sup>2</sup> Chiunque importa, esporta o fa transitare merci con un’autorizzazione deve indicare nella dichiarazione doganale il tipo di autorizzazione, l’autorità preposta all’autorizzazione e il numero dell’autorizzazione.[^51]
 
 # Sezione 6: Controllo e disposizioni amministrative
 
@@ -284,7 +260,7 @@ I documenti seguenti devono poter essere prodotti per dieci anni quali giustific
 - a. le fatture dei fornitori;
 - b. le copie delle fatture inviate ai clienti e ai contraenti; in caso di pagamento in contanti, una dichiarazione firmata dal cliente con la quale certifica di aver ricevuto la merce;
 - c. i contratti inerenti alle transazioni di beni immateriali, «know-how» compreso, concernenti materiale bellico;
-- d.[^56] i documenti di trasporto con indicazione dei Paesi di transito.
+- d.[^52] i documenti di trasporto con indicazione dei Paesi di transito.
 
 ###### Art. 18 Obbligo di diligenza
 
@@ -294,13 +270,13 @@ Chi ha l’obbligo di tenere la contabilità deve accertarsi, prima di consegnar
 
 <sup>1</sup> La SECO esegue i controlli.
 
-<sup>2</sup> Il controllo al confine incombe all’Ufficio federale della dogana e dell’UDSC.[^57]
+<sup>2</sup> Il controllo al confine incombe all’Ufficio federale della dogana e dell’UDSC.[^53]
 
-###### Art. 20[^58] Esame da parte dell’Ufficio centrale per la repressione delle attività illegali concernenti materiale bellico
+###### Art. 20[^54] Esame da parte dell’Ufficio centrale per la repressione delle attività illegali concernenti materiale bellico
 
 L’Ufficio centrale per la repressione delle attività illegali concernenti materiale bellico ha il compito, in particolare, di verificare se le forniture di materiale bellico sono arrivate nel luogo di destinazione previsto e autorizzato.
 
-###### Art. 21[^59] Misure amministrative
+###### Art. 21[^55] Misure amministrative
 
 <sup>1</sup> Le autorizzazioni generali d’importazione e le autorizzazioni generali di transito possono essere revocate se circostanze straordinarie lo esigono. Sono revocate se, dopo la loro concessione, le condizioni sono mutate a tal punto da adempiere le premesse per il rifiuto ai sensi dell’articolo 9*e* capoverso 4.
 
@@ -317,23 +293,23 @@ Gli emolumenti per le autorizzazioni ammontano a:
 - a. 500 franchi per un’autorizzazione di principio;
 - b. 250 franchi per la successiva revisione, l’adeguamento o il rilascio di una nuova autorizzazione di principio;
 - c. 0,8 per cento del valore dei beni, ma almeno a 50 franchi e al massimo a 5000 franchi per le autorizzazioni di importazione o di esportazione;
-- d.[^60] 200 franchi per le autorizzazioni di mediazione e di commercio, per le autorizzazioni generali d’importazione e di transito nonché per le autorizzazioni necessarie per la conclusione di un contratto giusta l’articolo 20 LMB;
-- e.[^61] ...
-- f.[^62] 100 franchi per le autorizzazioni specifiche di transito.
+- d.[^56] 200 franchi per le autorizzazioni di mediazione e di commercio, per le autorizzazioni generali d’importazione e di transito nonché per le autorizzazioni necessarie per la conclusione di un contratto giusta l’articolo 20 LMB;
+- e.[^57] ...
+- f.[^58] 100 franchi per le autorizzazioni specifiche di transito.
 
-<sup>2</sup> Se il rilascio di un’autorizzazione comporta spese straordinarie, gli emolumenti giusta il capoverso 1 lettere a, b, d, f possono essere aumentati al massimo della metà.[^63]
+<sup>2</sup> Se il rilascio di un’autorizzazione comporta spese straordinarie, gli emolumenti giusta il capoverso 1 lettere a, b, d, f possono essere aumentati al massimo della metà.[^59]
 
 <sup>3</sup> Se le autorizzazioni di importazione o di esportazione non sono state utilizzate o lo sono state solo parzialmente oppure se i beni autorizzati sono stati rispediti, gli emolumenti riscossi in eccedenza possono essere rimborsati su domanda e dopo aver dedotto le spese amministrative. La domanda deve essere presentata entro tre anni dal rilascio dell’autorizzazione.
 
-<sup>4</sup> Non è riscosso alcun emolumento per le autorizzazioni di importazione e di esportazione di materiale bellico destinato all’esercito svizzero, all’UDSC, ai corpi di polizia svizzero e del Liechtenstein o a organizzazioni internazionali o ai loro uffici in Svizzera.[^64]
+<sup>4</sup> Non è riscosso alcun emolumento per le autorizzazioni di importazione e di esportazione di materiale bellico destinato all’esercito svizzero, all’UDSC, ai corpi di polizia svizzero e del Liechtenstein o a organizzazioni internazionali o ai loro uffici in Svizzera.[^60]
 
 <sup>5</sup>
 
 Non è riscosso alcun emolumento per le autorizzazioni di transito di:
 
-- a.[^65] armi da fuoco e relative munizioni che i tiratori o i cacciatori fanno transitare verosimilmente allo scopo di partecipare a gare, esercitazioni di tiro, istruzioni o battute di caccia in uno Stato terzo;
+- a.[^61] armi da fuoco e relative munizioni che i tiratori o i cacciatori fanno transitare verosimilmente allo scopo di partecipare a gare, esercitazioni di tiro, istruzioni o battute di caccia in uno Stato terzo;
 - b. materiale bellico che deve essere fatto transitare dalla Svizzera nel quadro di procedure d’indagine di polizia o giudiziarie per inchieste in Stati terzi;
-- c.[^66] ... [^67]
+- c.[^62] ... [^63]
 
 <sup>6</sup>
 
@@ -342,9 +318,9 @@ Non è riscosso alcun emolumento per:
 - a. il rifiuto di una domanda d’autorizzazione, la sospensione e la revoca dell’autorizzazione;
 - b. la proroga di un’autorizzazione;
 - c. i controlli di cui all’articolo 19;
-- d. le prestazioni di servizio, segnatamente le risposte a richieste di chiarimento, le ispezioni in aziende e le manifestazioni informative.[^68]
+- d. le prestazioni di servizio, segnatamente le risposte a richieste di chiarimento, le ispezioni in aziende e le manifestazioni informative.[^64]
 
-<sup>7</sup> Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004[^69] sugli emolumenti.[^70]
+<sup>7</sup> Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004[^65] sugli emolumenti.[^66]
 
 # Sezione 8: Disposizioni finali
 
@@ -356,17 +332,25 @@ Non è riscosso alcun emolumento per:
 
 ###### Art. 24 Abrogazione e modifica del diritto vigente
 
-L’ordinanza del 10 gennaio 1973[^71] sul materiale bellico è abrogata.
+L’ordinanza del 10 gennaio 1973[^67] sul materiale bellico è abrogata.
 
-###### Art 24a[^72] Disposizione transitoria della modifica del 19 settembre 2014
+###### Art 24a[^68] Disposizione transitoria della modifica del 19 settembre 2014
 
 Le domande pendenti al momento dell’entrata in vigore della modifica del 19 settembre 2014 sono trattate conformemente al nuovo diritto.
 
+###### Art. 24b[^69] Disposizioni transitorie della modifica del 30 marzo 2022
+
+<sup>1</sup> Le domande pendenti al momento dell’entrata in vigore delle modifiche del 30 marzo 2022 sono trattate conformemente al diritto anteriore.
+
+<sup>2</sup> La proroga delle autorizzazioni di esportazione rilasciate prima dell’entrata in vigore delle modifiche del 30 marzo 2022 è effettuata conformemente al diritto anteriore.
+
+<sup>3</sup> Per il materiale bellico la cui esportazione è stata autorizzata prima dell’entrata in vigore delle modifiche del 30 marzo 2022 e che non è stato possibile esportare interamente o in parte entro la durata di validità dell’autorizzazione o della sua proroga è necessario presentare una nuova domanda di esportazione. La nuova domanda è trattata conformemente al diritto anteriore.
+
 ###### Art. 25 ...
 
-<sup>1</sup> e <sup>2</sup> ...[^73]
+<sup>1</sup> e <sup>2</sup> ...[^70]
 
-<sup>3</sup> ...[^74]
+<sup>3</sup> ...[^71]
 
 ###### Art. 26 Entrata in vigore
 
@@ -495,11 +479,11 @@ Allegato 3
 
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-- a. l’Accordo del 26 ottobre 2004[^75] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
-- b. l’Accordo del 26 ottobre 2004[^76] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. l’Accordo del 17 dicembre 2004[^77] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- d. l’Accordo del 28 aprile 2005[^78] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- e. il Protocollo del 28 febbraio 2008[^79] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen*.*
+- a. l’Accordo del 26 ottobre 2004[^72] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
+- b. l’Accordo del 26 ottobre 2004[^73] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. l’Accordo del 17 dicembre 2004[^74] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- d. l’Accordo del 28 aprile 2005[^75] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- e. il Protocollo del 28 febbraio 2008[^76] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen*.*
 
 [^1]: RS 514.51
 [^2]: RS 510.10
@@ -509,74 +493,71 @@ Gli accordi di associazione alla normativa di Schengen comprendono:
 [^6]: Nuovo testo giusta l’all. 9 n. 10 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^7]: Abrogata dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
 [^8]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^9]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^10]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3045).
-[^11]: L’elenco OECD-DAC può essere consultato al seguente sito Internet: www.oecd.org.
-[^12]: Abrogata dal n. I dell’O del 19 set. 2014, con effetto dal 1° nov. 2014 (RU 2014 3045).
-[^13]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3045).
-[^14]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3045).
-[^15]: Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
-[^16]: Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
-[^17]: Introdotto dal n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3045).
-[^18]: Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5533).
-[^19]: Originario art. 5a. Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^20]: Introdotto dal n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
-[^21]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^22]: Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Nuovo testo giusta l’all. 4 n. II 2 dell’O del 2 lug. 2008 sulle armi, in vigore dal 12 dic. 2008 (RU 2008 5525).
-[^23]: Nuovo testo giusta il n. III 1 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
-[^24]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
-[^25]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^26]: Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001 (RU 2001 1009). Abrogato dal n. I dell’O del 27 ago. 2008, con effetto dal 12 dic. 2008 (RU 2008 5495).
-[^27]: Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001 (RU 2001 1009). Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^28]: Nuova espr. giusta l’all. 4 n. II 2 dell’O del 2 lug. 2008 sulle armi, in vigore dal 12 dic. 2008 (RU 2008 5525). Di detta mod. è tenuto conto in tutto il presente testo.
+[^9]: Abrogato dal n. I dell’O del 30 mar. 2022, con effetto dal 1° mag. 2022 (RU 2022 227).
+[^10]: Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5533).
+[^11]: Originario art. 5a. Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^12]: Introdotto dal n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
+[^13]: Nuovo testo giusta il n. I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
+[^14]: Nuovo testo giusta il n. I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
+[^15]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^16]: Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Nuovo testo giusta l’all. 4 n. II 2 dell’O del 2 lug. 2008 sulle armi, in vigore dal 12 dic. 2008 (RU 2008 5525).
+[^17]: Nuovo testo giusta il n. III 1 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
+[^18]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
+[^19]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^20]: Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001 (RU 2001 1009). Abrogato dal n. I dell’O del 27 ago. 2008, con effetto dal 12 dic. 2008 (RU 2008 5495).
+[^21]: Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001 (RU 2001 1009). Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^22]: Nuova espr. giusta l’all. 4 n. II 2 dell’O del 2 lug. 2008 sulle armi, in vigore dal 12 dic. 2008 (RU 2008 5525). Di detta mod. è tenuto conto in tutto il presente testo.
+[^23]: Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^24]: Nuovo testo giusta il n. I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
+[^25]: Nuovo testo giusta il n. I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
+[^26]: RS 514.54
+[^27]: Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^28]: RS 514.54
 [^29]: Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 [^30]: RS 514.54
-[^31]: Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^32]: RS 514.54
-[^33]: Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^34]: RS 514.54
-[^35]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
-[^36]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
-[^37]: Nuovo testo giustal’all. 9 n. 10 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^38]: RS 946.202
+[^31]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
+[^32]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
+[^33]: Nuovo testo giustal’all. 9 n. 10 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^34]: RS 946.202
+[^35]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^36]: Nuovo testo giusta il n. I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
+[^37]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto conto in tutto il presente testo.
+[^38]: Introdotto dal n. III 1 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
 [^39]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^40]: Nuovo testo giusta l’all. 9 n. 10 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^41]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto conto in tutto il presente testo.
-[^42]: Introdotto dal n. III 1 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
-[^43]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^44]: Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
-[^45]: Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001 (RU 2001 1009). Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
-[^46]: RS 748.111.1
-[^47]: Nuovo testo giusta il n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
-[^48]: Nuovo testo giusta l’all. 4 n. II 20 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^49]: Nuovo testo giusta il n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
-[^50]: Introdotta dal n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
-[^51]: Introdotto dal n. I dell’O del 27 ago. 2008 (RU 2008 5495). Nuovo testo giusta l’all. 4 n. II 20 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^52]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^53]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^54]: Nuovo testo giusta l’all. 9 n. 10 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^55]: Introdotto dal n. III 1 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
-[^56]: Introdotta dall’appendice 2 n. 2 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
-[^57]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
-[^58]: Nuovo testo giusta l’all. n. 19 dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
+[^40]: Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
+[^41]: Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001 (RU 2001 1009). Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
+[^42]: RS 748.111.1
+[^43]: Nuovo testo giusta il n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
+[^44]: Nuovo testo giusta l’all. 4 n. II 20 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^45]: Nuovo testo giusta il n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
+[^46]: Introdotta dal n. I dell’O del 19 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2943).
+[^47]: Introdotto dal n. I dell’O del 27 ago. 2008 (RU 2008 5495). Nuovo testo giusta l’all. 4 n. II 20 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^48]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^49]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^50]: Nuovo testo giusta l’all. 9 n. 10 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^51]: Introdotto dal n. III 1 dell’O del 17 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 595).
+[^52]: Introdotta dall’appendice 2 n. 2 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^53]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
+[^54]: Nuovo testo giusta l’all. n. 19 dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
+[^55]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^56]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^57]: Abrogata dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
+[^58]: Introdotta dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 [^59]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 [^60]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^61]: Abrogata dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
-[^62]: Introdotta dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^63]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^64]: Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^65]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
-[^66]: Abrogata dal n. I dell’O del 27 ago. 2008, con effetto dal 12 dic. 2008 (RU 2008 5495).
-[^67]: Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-[^68]: Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
-[^69]: RS 172.041.1
-[^70]: Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
-[^71]: [RU 1973 120 256, 1978 199, 1980 536 art. 91, 1987 791, 1992 2497, 1996 1035 n. II, 1997 17 art. 38 n. 2]
-[^72]: Introdotto dal n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3045).
-[^73]: Abrogati dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
-[^74]: Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Abrogato dal n. IV 14 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^75]: RS 0.362.31
-[^76]: RS 0.362.1
-[^77]: RS 0.362.32
-[^78]: RS 0.362.33
-[^79]: RS 0.362.311
+[^61]: Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
+[^62]: Abrogata dal n. I dell’O del 27 ago. 2008, con effetto dal 12 dic. 2008 (RU 2008 5495).
+[^63]: Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+[^64]: Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
+[^65]: RS 172.041.1
+[^66]: Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
+[^67]: [RU 1973 120, 256; 1978 199; 1980 536 art. 91; 1987 791; 1992 2497; 1996 1035 n. II; 1997 17 art. 38 n. 2]
+[^68]: Introdotto dal n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3045).
+[^69]: Introdotto dal n. I dell’O del 30 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 227).
+[^70]: Abrogati dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 312).
+[^71]: Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Abrogato dal n. IV 14 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^72]: RS 0.362.31
+[^73]: RS 0.362.1
+[^74]: RS 0.362.32
+[^75]: RS 0.362.33
+[^76]: RS 0.362.311
