@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20220101-fr-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20220501/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20220501-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFCOM<br>sur les installations de télécommunication
 
 (OOIT)
 
-du 26 mai 2016 (Etat le 1<sup>er</sup> janvier 2022)
+du 26 mai 2016 (Etat le 1<sup>er</sup> mai 2022)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -146,7 +146,7 @@ Annexe 2
 | RIR0201 | Émetteurs de radiodiffusion terrestre | 16 |
 | RIR0203 | Services pour réalisation de programmes et d’événements spéciaux (PMSE) | 21 |
 | RIR0301 | Faisceaux hertziens point à multipoint | 11 |
-| RIR0302 | Faisceaux hertziens point à point | 27 |
+| RIR0302 | Faisceaux hertziens point à point | 28 |
 | RIR0501 | Téléphonie digitale cellulaire | 18 |
 | RIR0503 | Téléphones sans fil | 9 |
 | RIR0504 | Équipements radio pour services d’urgence | 11 |
@@ -159,8 +159,8 @@ Annexe 2
 | RIR0702 | Sondes météorologiques | 7 |
 | RIR0703 | Radars météorologiques | 8 |
 | RIR0705 | Wind-Profiler | 6 |
-| RIR0806 | Stations terriennes fixes de communication par satellite (FSS) | 16 |
-| RIR0808 | Stations terriennes mobiles de communication par satellite (MSS) | 17 |
+| RIR0806 | Stations terriennes fixes de communication par satellite (FSS) | 17 |
+| RIR0808 | Stations terriennes mobiles de communication par satellite (MSS) | 18 |
 | RIR0809 | Systèmes de radionavigation par satellite (RNSS) | 4 |
 | RIR1001 | Systèmes d’alarme | 12 |
 | RIR1002 | Applications ferroviaires | 11 |

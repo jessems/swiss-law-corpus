@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20220101-it-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20220501/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20220501-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFCOM<br>sugli impianti di telecomunicazione
 
 (OOIT)
 
-del 26 maggio 2016 (Stato 1° gennaio 2022)
+del 26 maggio 2016 (Stato 1° maggio 2022) (Stato 1° maggio 2022)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -132,7 +132,7 @@ Allegato 2
 
 (art. 2 cpv. 1)
 
-# Prescrizioni tecniche applicabili alle interfacce di cui all’articolo 3 capoverso 1 OIT[^15]
+# Prescrizioni tecniche applicabili alle interfacce di cui all’articolo 3 capoverso 1 OIT<sup>[^15]</sup>
 
 | N. | Titolo del documento | Edizione |
 |---|---|---|
@@ -145,7 +145,7 @@ Allegato 2
 | RIR0201 | Emittenti di radiodiffusione terrestre | 16 |
 | RIR0203 | Servizi per realizzazione di programmi e di eventi speciali (PMSE) | 21 |
 | RIR0301 | Ponti radio punto a multipunto | 11 |
-| RIR0302 | Ponti radio punto a punto | 27 |
+| RIR0302 | Ponti radio punto a punto | 28 |
 | RIR0501 | Telefonia digitale cellulare | 18 |
 | RIR0503 | Telefoni senza filo | 9 |
 | RIR0504 | Impianti di radiocomunicazione del servizio di emergenza | 11 |
@@ -158,8 +158,8 @@ Allegato 2
 | RIR0702 | Sonde meteorologiche | 7 |
 | RIR0703 | Radar meteorologici | 8 |
 | RIR0705 | Wind-Profiler | 6 |
-| RIR0806 | Stazioni terrestri fisse di comunicazioni via satellite (FSS) | 16 |
-| RIR0808 | Stazioni terrestri mobili di comunicazioni via satellite (MSS) | 17 |
+| RIR0806 | Stazioni terrestri fisse di comunicazioni via satellite (FSS) | 17 |
+| RIR0808 | Stazioni terrestri mobili di comunicazioni via satellite (MSS) | 18 |
 | RIR0809 | Sistemi di navigazione satellitare (RNSS) | 4 |
 | RIR1001 | Sistemi d’allarme | 12 |
 | RIR1002 | Applicazioni ferroviarie | 11 |
