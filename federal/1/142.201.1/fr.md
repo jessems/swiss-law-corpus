@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/518"
 title: "Ordonnance du DFJP du 13 août 2015 relative aux autorisations et aux décisions préalables dans le domaine du droit des étrangers soumises à la procédure d'approbation"
 short: "OA-DFJP"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/518/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-518-20210101-fr-xml-1.xml"
+version: "2022-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/518/20220501/fr/xml/fedlex-data-admin-ch-eli-cc-2015-518-20220501-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance du DFJP <br>relative aux autorisations et aux décisions préalables dans le domaine du droit des étrangers soumises à la procédure d’approbation
 
-(Ordonnance du DFJP concernant l’approbation, OA-DFJP)**[^1]**
+(Ordonnance du DFJP concernant l’approbation, OA-DFJP)[^1]
 
-du 13 août 2015 (Etat le 1<sup>er</sup> janvier 2021)
+du 13 août 2015 (Etat le 1<sup>er</sup> mai 2022)
 
 Le Département fédéral de justice et police (DFJP),
 
@@ -54,7 +54,7 @@ Sont soumis au SEM pour approbation:
 - d. l’octroi anticipé de l’autorisation d’établissement en vertu l’art. 34, al. 3 et 4, LEI;
 - e. l’octroi immédiat de l’autorisation d’établissement à un professeur;
 - f.[^6] l’octroi d’une autorisation de séjour en vertu de l’art. 8 de la Convention du 4 novembre 1950 de sauvegarde des droits de l’homme et des libertés fondamentales[^7];
-- g.[^8] l’octroi d’une autorisation de séjour en remplacement d’une autorisation d’établissement révoquée (art. 63, al. 2, LEI).
+- g.[^8] …
 
 ###### Art. 4 Prolongation des autorisations de séjour dans des cas particuliers
 
@@ -111,7 +111,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> septembre 2015.
 [^5]: Nouvelle teneur selon le ch. I de l’O du DFJP du 19 mars 2018, en vigueur depuis le 15 avr. 2018 (RO 2018 1237).
 [^6]: Introduite par le ch. I de l’O du DFJP du 19 mars 2018, en vigueur depuis le 15 avr. 2018 (RO 2018 1237).
 [^7]: RS 0.101
-[^8]: Introduite par le ch. I de l’O du DFJP du 28 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4743).
+[^8]: Introduite par le ch. I de l’O du DFJP du 28 oct. 2020 (RO 2020 4743). Abrogée par le ch. I de l’O du DFJP du 6 avr. 2022, avec effet au 1er mai 2022 (RO 2022 238).
 [^9]: Nouvelle teneur selon le ch. I de l’O du DFJP du 19 mars 2018, en vigueur depuis le 15 avr. 2018 (RO 2018 1237).
 [^10]: Nouvelle teneur selon le ch. I de l’O du DFJP du 19 mars 2018, en vigueur depuis le 15 avr. 2018 (RO 2018 1237).
 [^11]: Nouvelle teneur selon le ch. I de l’O du DFJP du 19 mars 2018, en vigueur depuis le 15 avr. 2018 (RO 2018 1237).
