@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.1"
 title: "Gesetz über die Organisation der Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2022-04-09"
-source: "https://www.lexfind.ch/tolv/215200/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20357"
 format: "pdf"
 ---
@@ -16,17 +16,19 @@ Kanton Zug
 Gesetz
 über die Organisation der Zivil- und Strafrechtspflege
 (Gerichtsorganisationsgesetz, GOG)
-Vom 26. August 2010 (Stand 9. April 2022)
+Vom 26. August 2010 (Stand 1. Mai 2022)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf Art. 14 und 445 der Schweizerischen Strafprozessordnung
-(Strafprozessordnung, StPO) vom 5. Oktober 20071), Art. 4, 5, 54 Abs. 2,
-68 Abs. 2 lit. d, 129, 142 Abs. 3 und 356 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 20082),
-Art. 6 Abs. 2, 7 Abs. 3 und 8 der Schweizerischen Jugendstrafprozessordnung (Jugendstrafprozessordnung, JStPO) vom 20. März 2009 3),
-Art. 91 Abs. 3 des Schweizerischen Strafgesetzbuchs (StGB) vom 21. Dezember 19374), Art. 13 des Bundesgesetzes vom 11. April 1889 über
-Schuldbetreibung und Konkurs (SchKG)5) sowie gestützt auf
-§ 41 Abs. 1 Bst. b und l, § 54 Abs. 3, § 56, § 58 und § 63 Abs. 1 der
-Kantonsverfassung (KV)6), *
+gestützt auf Art. 14 und Art. 445 der Schweizerischen Strafprozessordnung
+(Strafprozessordnung, StPO) vom 5. Oktober 20071), auf Art. 4, Art. 5,
+Art. 54 Abs. 2, Art. 68 Abs. 2 lit. d, Art. 129, Art. 142 Abs. 3 und Art. 356
+der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom
+19. Dezember 20082), auf Art. 6 Abs. 2, Art. 7 Abs. 3 und Art. 8 der
+Schweizerischen Jugendstrafprozessordnung (Jugendstrafprozessordnung,
+JStPO) vom 20. März 20093), auf Art. 91 Abs. 3 des Schweizerischen Strafgesetzbuchs (StGB) vom 21. Dezember 19374), auf Art. 13 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April
+18895), auf Art. 2 Abs. 1 des Ordnungsbussengesetzes (OBG) vom 18. März
+20166) sowie auf § 41 Abs. 1 Bst. b und l, § 54 Abs. 3, § 56, § 58 und
+§ 63 Abs. 1 der Kantonsverfassung (KV)7), *
 beschliesst:
 
 1)
@@ -35,12 +37,14 @@ beschliesst:
 4)
 5)
 6)
+7)
 
 SR 312.0
 SR 272
 SR 312.1
 SR 311.0
 SR 281.1
+SR 314.1
 BGS 111.1
 
 GS 30, 619
@@ -1679,29 +1683,26 @@ Diese Person muss die Wählbarkeitsvoraussetzungen (§ 67 Bst. c) erfüllen.
 Zuständigkeit
 1
 Die Zuständigkeit für das Erheben strafrechtlicher Ordnungsbussen richtet
-sich nach dem Polizeigesetz1) und nach dem Übertretungsstrafgesetz2). *
+sich nach dem Ordnungsbussengesetz 1), diesem Gesetz2), dem Polizeigesetz3) und dem Übertretungsstrafgesetz4). *
 a) * …
 b) * …
 2
 Die Ordnungsbussen für disziplinwidriges Verhalten im Verfahren gemäss
-ZPO3), StPO4) und JStPO5) werden vom zuständigen Gericht oder von der
+ZPO5), StPO6) und JStPO7) werden vom zuständigen Gericht oder von der
 Staatsanwaltschaft erhoben. *
-§ 105
 
-Erhebung von Ordnungsbussen gemäss Ordnungsbussengesetz
-(OBG) *
-1
-Die Polizeiorgane, zu denen auch die Sicherheitsassistentinnen und assistenten sowie die Mitarbeitenden des Verkehrskontrolldienstes gehören,
-sind zum Erheben von Ordnungsbussen nur befugt, wenn sie Dienstuniform
-tragen.
 1)
 2)
 3)
 4)
 5)
+6)
+7)
 
 40
 
+SR 314.1
+BGS 161.1
 BGS 512.1
 BGS 312.1
 SR 272
@@ -1709,16 +1710,26 @@ SR 312.0
 SR 312.1
 
 161.1
-2
+§ 105
 
-Sie können Ordnungsbussen für den ruhenden Verkehr und nach den Ordnungsbussenvorschriften in kantonalen Gesetzen oder in gemeindlichen Reglementen auch in Zivil erheben. In diesem Fall weisen sie sich unaufgefordert aus.
+Erhebung von Ordnungsbussen gemäss Ordnungsbussengesetz
+(OBG) *
+1
+Uniformierte und nicht uniformierte Mitarbeitende der Polizei mit hoheitlicher polizeilicher Gewalt sowie Sicherheitsassistentinnen und -assistenten
+erheben Ordnungsbussen. *
+2
+…*
+3
+Försterinnen und Förster, Wildhüterinnen und Wildhüter sowie Fischereiaufseherinnen und Fischereiaufseher des kantonalen Amts für Wald und
+Wild sind zudem in den Bereichen Natur- und Heimatschutz, Wald, Jagd
+und Fischerei (IV, XI, XII, XIII gemäss Anhang 2 zur Ordnungsbussenverordnung [OBV]1)) auf dem ganzen Kantonsgebiet ermächtigt, Ordnungsbussen zu erheben. *
 § 106
 Verfahren
 1
 Das Verfahren für den Vollzug des Bundes-Ordnungsbussenrechts richtet
-sich nach den Bestimmungen des jeweiligen Bundesgesetzes, dasjenige für
+sich nach den Bestimmungen des Ordnungsbussengesetzes 2), dasjenige für
 den Vollzug des kantonalen Ordnungsbussenrechts nach den Bestimmungen
-des Übertretungsstrafgesetzes1). *
+des Übertretungsstrafgesetzes3). *
 2
 Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab oder bezahlt die Busse nicht innert der Bedenkfrist, so übermitteln die Polizeiorgane die Akten gemäss Art. 307 Abs. 3 StPO an die Staatsanwaltschaft, in den
 Fällen, in welchen die Übertretungsstrafbehörde der Gemeinde zuständig ist
@@ -1732,6 +1743,17 @@ Hat der Gemeinderat mit der Polizei eine Verwaltungsvereinbarung über
 den Beizug von Sicherheitsassistentinnen und -assistenten sowie von Mitarbeitenden des Verkehrskontrolldienstes abgeschlossen, fallen die von ihnen
 erhobenen Ordnungsbussen wegen Verletzung von Verkehrsregeln im ruhenden Verkehr auf öffentlichen Parkplätzen in die jeweilige Gemeindekasse. *
 
+1)
+2)
+3)
+
+SR 314.11
+SR 314.1
+BGS 312.1
+
+41
+
+161.1
 7.4. Begnadigung
 § 108
 Zuständigkeit
@@ -1744,15 +1766,7 @@ Das Begnadigungsgesuch ist schriftlich begründet unter Beilage oder Nennung der
 2
 Der Regierungsrat prüft das Begnadigungsgesuch und leitet es mit Bericht
 und Antrag an den Kantonsrat weiter.
-1)
-
-BGS 312.1
-
-41
-
-161.1
 3
-
 Er kann eine Stellungnahme der Justizbehörde einholen, die das
 rechtskräftige Urteil gefällt hat.
 § 110
@@ -1777,6 +1791,14 @@ Nachträgliche Entscheide (Art. 363 Abs. 3 StPO)
 Für nachträgliche Entscheide im Sinne von Art. 363 Abs. 3 StPO, die nicht
 dem Gericht zustehen, ist die vom Regierungsrat bezeichnete Stelle der
 kantonalen Verwaltung zuständig.
+
+1)
+
+42
+
+BGS 141.1
+
+161.1
 § 114
 Amtliche Bekanntmachung (Art. 444 StPO)
 1
@@ -1791,16 +1813,7 @@ Regierungsrat
 Für den Straf- und Massnahmenvollzug bei Erwachsenen ist vorbehältlich
 abweichender gesetzlicher Regelungen der Regierungsrat oder die von ihm
 bezeichnete Stelle zuständig.
-
-1)
-
-42
-
-BGS 141.1
-
-161.1
 2
-
 Die Zuständigkeit schliesst alle für den Vollzug in Art. 74 bis 96 StGB
 vorgesehenen Entscheide ein, für die nach dem StGB und diesem Gesetz
 nicht ein Gericht zuständig ist.
@@ -1828,6 +1841,10 @@ gemäss Art. 64c Abs. 1 und 2 StGB;
 f)
 der anderen Massnahmen nach Art. 67 bis 67b StGB;
 g) der Sicherungseinziehung (Art. 69 StGB) einschliesslich der angeordneten Unbrauchbarmachung oder Vernichtung.
+
+43
+
+161.1
 § 116
 Obergericht
 1
@@ -1842,13 +1859,6 @@ Es kann das Konkursamt oder geeignete Dritte mit der Verwertung gemäss
 Abs. 1 Bst. c beauftragen.
 3
 Es ist zuständige kantonale Behörde nach dem Bundesgesetz über die Teilung eingezogener Vermögenswerte (TEVG) vom 19. März 20041).
-1)
-
-SR 312.4
-
-43
-
-161.1
 § 117
 Kostenteilung
 1
@@ -1870,12 +1880,20 @@ stationäre oder psychiatrische Einrichtungen.
 Vorzeitiger Massnahmenvollzug
 1
 Die Bewilligung des vorzeitigen Massnahmenvollzugs setzt die Zustimmung der Vollzugsbehörde voraus.
+
+1)
+
+44
+
+SR 312.4
+
+161.1
 § 119a * ViCLAS-Konkordat: Meldung
 1
 Die Polizei meldet der Leitung der vom Regierungsrat bezeichneten Stelle
 jene Personen, die im ViCLAS verzeichnet sind und bei welchen eine Freiheitsstrafe oder stationäre Massnahme bevorsteht. Die Leitung meldet den
 ViCLAS-Koordinierenden der Polizei den Beginn und das Ende von Freiheitsstrafen oder stationären Massnahmen (Art. 13 Abs. 3 in Verbindung
-mit Art. 13 Abs. 1 Bst. d ViCLAS-Konkordat1)).
+mit Art. 13 Abs. 1 Bst. d ViCLAS-Konkordat2)).
 
 7.7. Straf- und Massnahmenvollzug bei Jugendlichen
 § 120
@@ -1886,15 +1904,7 @@ anderer gesetzlicher Regelungen die Jugendanwältin bzw. der Jugendanwalt
 zuständig. § 116 ist anwendbar.
 2
 Das Obergericht übt die Aufsicht über die Vollstreckung von Schutzmassnahmen und Strafen gegenüber Jugendlichen aus.
-1)
-
-44
-
-BGS 511.2
-
-161.1
 3
-
 Es erlässt die für den Vollzug erforderliche Verordnung. Es erlässt im
 Rahmen des Bundesrechts insbesondere Vorschriften über die Kostenbeteiligung der Verurteilten im Straf- und Massnahmenvollzug.
 § 121
@@ -1915,7 +1925,13 @@ Mitteilung an die Polizei
 1
 Die Strafjustizbehörden teilen der Polizei die rechtskräftige Erledigung
 von Strafverfahren betreffend Vergehen und Verbrechen mit sowie betreffend Übertretungen gemäss ViCLAS-Konkordat. *
+2)
 
+BGS 511.2
+
+45
+
+161.1
 8. Schluss- und Übergangsbestimmungen
 8.1. Übergangsbestimmungen
 § 124
@@ -1929,10 +1945,6 @@ Wählbarkeitsvoraussetzungen
 Auf Personen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes
 gewählt bzw. angestellt sind, finden die Wählbarkeitsvoraussetzungen
 (§ 67) keine Anwendung, auch nicht für die Wiederwahl.
-
-45
-
-161.1
 § 126
 Schlichtungsbehörden
 1
@@ -1950,79 +1962,81 @@ gestützt auf Art. 258 ZPO geahndet; ist die publizierte Strafandrohung milder, 
 
 1)
 
+46
+
+1)
+
+Die Änderungen sind in den entsprechenden Erlassen publiziert. Sie werden hier nicht abgedruckt.
+
+161.1
 8.3. Aufhebung bisherigen Rechts
 § 129
 1
 Die folgenden Erlasse werden aufgehoben:
 a) Gesetz über die Organisation der Gerichtsbehörden vom 3. Oktober
-19402);
-b) Zivilprozessordnung für den Kanton Zug vom 3. Oktober 19403);
-c) Strafprozessordung für den Kanton Zug vom 3. Oktober 19404);
+19401);
+b) Zivilprozessordnung für den Kanton Zug vom 3. Oktober 19402);
+c) Strafprozessordung für den Kanton Zug vom 3. Oktober 19403);
 d) Einführungsgesetz zum Bundesgesetz über internationale Rechtshilfe
-in Strafsachen vom 31. Januar 19855);
-e) Einführungsgesetz über die Behörden und das Verfahren in Mietsachen vom 25. Januar 20016);
+in Strafsachen vom 31. Januar 19854);
+e) Einführungsgesetz über die Behörden und das Verfahren in Mietsachen vom 25. Januar 20015);
 f)
-Gesetz betreffend Ablösung von Dienstbarkeiten vom 21. Juni 19007).
-
-1)
-
-2)
-3)
-4)
-5)
-6)
-7)
-
-46
-
-Die Änderungen sind in den entsprechenden Erlassen publiziert. Sie werden hier nicht abgedruckt.
-GS 14, 187 (BGS 161.1)
-GS 14, 219 (BGS 222.1)
-GS 14, 297 (BGS 321.1)
-GS 22, 633 (BGS 332.61)
-GS 27, 81 (BGS 216.3)
-GS 8, 249 (BGS 215.21)
-
-161.1
+Gesetz betreffend Ablösung von Dienstbarkeiten vom 21. Juni 19006).
 2
-
 Der Beitritt zu folgenden interkantonalen Verträgen wird aufgehoben bzw.
 gekündigt:
 a) Konkordat über die Rechtshilfe und interkantonale Zusammenarbeit in
-Strafsachen vom 5. November 19921);
+Strafsachen vom 5. November 19927);
 b) Konkordat betreffend die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten (cautio judicatum solvi) vom 5./20.
-November 19032);
-c) Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 26. April 1974 bzw. 8./9. November 19743);
+November 19038);
+c) Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 26. April 1974 bzw. 8./9. November 19749);
 d) Konkordat über die Vollstreckung von Zivilurteilen vom 10. März
-19774);
-e) Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche vom 28. Oktober 19715);
+197710);
+e) Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche vom 28. Oktober 197111);
 f)
-Konkordat über die Schiedsgerichtsbarkeit vom 27. März 19696).
+Konkordat über die Schiedsgerichtsbarkeit vom 27. März 196912).
 
+1)
+
+GS 14, 187 (BGS 161.1)
+GS 14, 219 (BGS 222.1)
+3)
+GS 14, 297 (BGS 321.1)
+4)
+GS 22, 633 (BGS 332.61)
+5)
+GS 27, 81 (BGS 216.3)
+6)
+GS 8, 249 (BGS 215.21)
+7)
+GS 24, 359 (BGS 332.2)
+8)
+SH III S. 286
+9)
+GS 21, 439 (BGS 231.5)
+10)
+GS 21, 433 (BGS 231.4)
+11)
+GS 20, 307 (BGS 231.2)
+12)
+GS 22, 73 (BGS 222.4)
+2)
+
+47
+
+161.1
 8.4. Inkrafttreten
 § 130
 1
 Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 KV.
 2
-Es tritt zum gleichen Zeitpunkt wie die ZPO, StPO und JStPO in Kraft 7).
+Es tritt zum gleichen Zeitpunkt wie die ZPO, StPO und JStPO in Kraft 1).
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
 
-GS 24, 359 (BGS 332.2)
-SH III S. 286
-GS 21, 439 (BGS 231.5)
-GS 21, 433 (BGS 231.4)
-GS 20, 307 (BGS 231.2)
-GS 22, 73 (BGS 222.4)
+48
+
 In-Kraft-Treten am 1. Jan. 2011
-
-47
 
 161.1
 
@@ -2051,8 +2065,12 @@ Beschluss
 31.01.2019
 30.04.2020
 27.01.2022
-
-48
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
+27.01.2022
 
 Inkrafttreten
 01.01.2011
@@ -2077,7 +2095,13 @@ Inkrafttreten
 13.04.2019
 13.04.2019
 01.09.2020
+01.05.2022
 09.04.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
+01.05.2022
 
 Element
 Erlass
@@ -2102,7 +2126,13 @@ Ingress
 § 46 Abs. 8
 § 67a
 § 69 Abs. 2
+Ingress
 § 94 Abs. 1a
+§ 104 Abs. 1
+§ 105 Abs. 1
+§ 105 Abs. 2
+§ 105 Abs. 3
+§ 106 Abs. 1
 
 Änderung
 Erstfassung
@@ -2127,7 +2157,13 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
 
 GS Fundstelle
 GS 30, 619
@@ -2147,18 +2183,27 @@ GS 2013/052
 GS 2014/062
 GS 2017/052
 GS 2017/052
-GS 2019/021
 GS 2019/022
+GS 2019/021
 GS 2019/021
 GS 2019/022
 GS 2020/046
+GS 2022/024
 GS 2022/021
+GS 2022/024
+GS 2022/024
+GS 2022/024
+GS 2022/024
+GS 2022/024
+
+49
 
 161.1
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 Ingress
 Ingress
 Ingress
@@ -2172,21 +2217,29 @@ Ingress
 § 102 Abs. 1
 § 102 Abs. 1
 § 104 Abs. 1
+§ 104 Abs. 1
 § 104 Abs. 1, a)
 § 104 Abs. 1, b)
 § 104 Abs. 2
 § 105
+§ 105 Abs. 1
+§ 105 Abs. 2
+§ 105 Abs. 3
+§ 106 Abs. 1
 § 106 Abs. 1
 § 106 Abs. 1
 § 107 Abs. 2
 § 119a
 § 123 Abs. 1
 
+50
+
 Beschluss
 26.08.2010
 31.08.2017
 31.01.2019
 31.01.2019
+27.01.2022
 24.02.2011
 31.01.2019
 23.05.2013
@@ -2197,12 +2250,17 @@ Beschluss
 23.09.2011
 23.05.2013
 23.05.2013
+27.01.2022
 23.05.2013
 23.05.2013
 23.05.2013
 23.05.2013
+27.01.2022
+27.01.2022
+27.01.2022
 23.05.2013
 25.09.2014
+27.01.2022
 23.05.2013
 24.02.2011
 24.02.2011
@@ -2212,6 +2270,7 @@ Inkrafttreten
 01.01.2018
 13.04.2019
 13.04.2019
+01.05.2022
 01.06.2011
 13.04.2019
 01.10.2013
@@ -2222,12 +2281,17 @@ Inkrafttreten
 10.12.2011
 01.10.2013
 01.10.2013
+01.05.2022
 01.10.2013
 01.10.2013
 01.10.2013
 01.10.2013
+01.05.2022
+01.05.2022
+01.05.2022
 01.10.2013
 06.12.2014
+01.05.2022
 01.10.2013
 01.06.2011
 01.06.2011
@@ -2237,6 +2301,7 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2244,6 +2309,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2251,6 +2317,10 @@ aufgehoben
 aufgehoben
 geändert
 Titel geändert
+geändert
+aufgehoben
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2262,6 +2332,7 @@ GS 30, 619
 GS 2017/052
 GS 2019/021
 GS 2019/022
+GS 2022/024
 GS 31, 131
 GS 2019/021
 GS 2013/052
@@ -2272,14 +2343,17 @@ GS 2022/021
 GS 31, 334
 GS 2013/052
 GS 2013/052
+GS 2022/024
 GS 2013/052
 GS 2013/052
 GS 2013/052
 GS 2013/052
+GS 2022/024
+GS 2022/024
+GS 2022/024
 GS 2013/052
 GS 2014/062
+GS 2022/024
 GS 2013/052
 GS 31, 131
 GS 31, 131
-
-49
