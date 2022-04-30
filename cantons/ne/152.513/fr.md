@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique dans l'enseignement"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213445/fr"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/219705/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10326"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de la loi sur le statut de la fonction publique
 dans l'enseignement (RSten)
 
 Etat au
-1er janvier 2022
+1er mai 2022
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951);
@@ -88,7 +88,7 @@ l’Etat.
 2. d'engagement
 
 Art. 46) 1L’autorité compétente pour procéder à l’engagement provisoire du
-personnel enseignant (ci-après l’autorité d’engagement ou l’autorité) est:
+personnel enseignant (ci-après: l’autorité d’engagement ou l’autorité) est:
 a) dans les établissements cantonaux d’enseignement public, l’autorité de
 nomination, ou par délégation, le service des ressources humaines (ci-après:
 SRHE);
@@ -835,9 +835,8 @@ Prime de fidélité
 Principe
 
 Art. 3134) 1La prime de fidélité versée aux membres du personnel enseignant
-et de direction des établissements d’enseignement public après vingt et trente
-ans d'activité est égale au treizième du traitement annuel, sans les allocations
-complémentaires et les allocations familiales.
+et de direction des établissements d’enseignement public après vingt, trente et
+quarante ans d'activité s’élève à 2'000 francs pour un poste complet.
 2
 
 Lorsque l'ayant droit n'a pas consacré tout son temps à sa fonction, la prime de
@@ -845,11 +844,11 @@ fidélité est fixée proportionnellement au taux d'activité moyen des dix dern
 années.
 3
 
-Le montant de la prime de fidélité, calculée selon les modalités ci-dessus,
-s’élève à 80% en 2019, à 60% en 2020, à 40% en 2021.
-Dès 2022, le montant maximum de la prime de fidélité s’élève à 2.000 francs.
+Abrogé.
 
 4
+
+Abrogé.
 
 Modalités
 d'application
@@ -894,27 +893,30 @@ rendre d'un lieu d'enseignement à l'autre.
 Font exception les déplacements dans le cadre d'une demi-journée de travail
 dans la mesure où ils occasionnent des frais supplémentaires pour la personne
 concernée.
-
-34)
-
-Teneur selon A du 4 juillet 2018 (FO 2018 N° 27) avec effet au 1 er août 2018 et A du 17 octobre
-2018 (FO 2018 N° 42) avec effet au 19 octobre 2018
-35) Teneur selon A du 17 octobre 2018 (FO 2018 N° 42) avec effet au 19 octobre 2018
-
-11
-
-152.513
 3
 
 Ne sont en outre pas remboursés les frais de subsistance dans un rayon de
 quatre kilomètres à compter du lieu habituel de travail, sauf exception admise
 par l'autorité.
+
+34)
+
+Teneur selon A du 4 juillet 2018 (FO 2018 N° 27) avec effet au 1 er août 2018, A du 17 octobre
+2018 (FO 2018 N° 42) avec effet au 19 octobre 2018 et A du 11 mai 2022 (FO 2022 N° 19)
+avec effet au 1er mai 2022
+35) Teneur selon A du 17 octobre 2018 (FO 2018 N° 42) avec effet au 19 octobre 2018
+
+11
+
+152.513
 Limitation des frais Art. 35 1Les personnes
 et utilisation des
 déplacements.
 transports publics
 
-concernées veillent à limiter leurs frais de
+concernées veillent
+
+à limiter leurs frais de
 
 2
 
@@ -962,7 +964,8 @@ Le cas des cours obligatoires organisés sous l'égide des conventions
 intercantonales est réservé.
 2. Facultatifs
 Art. 40 1Les frais de subsistance, de logement et de transport engendrés par
-a) dont les frais ne les cours facultatifs de formation continue ayant lieu dans le canton ne sont pas
+a) dont les frais ne
+les cours facultatifs de formation continue ayant lieu dans le canton ne sont pas
 sont pas
 remboursés.
 remboursés
@@ -982,6 +985,14 @@ frais d'inscription.
 
 Le cas des cours facultatifs organisés sous l'égide de conventions
 intercantonales est réservé.
+3
+
+Pour l'octroi de la part de l'Etat, la participation à un cours facultatif de formation
+continue est subordonnée à l'autorisation préalable de l'autorité scolaire
+compétente et du département.
+4
+
+Le département peut en outre:
 
 36)
 
@@ -992,15 +1003,6 @@ Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011 e
 12
 
 152.513
-3
-
-Pour l'octroi de la part de l'Etat, la participation à un cours facultatif de formation
-continue est subordonnée à l'autorisation préalable de l'autorité scolaire
-compétente et du département.
-4
-
-Le département peut en outre:
-
 a) limiter l'accès aux cours à un nombre restreint de participant-e-s;
 b) réduire dans une mesure appropriée la participation cantonale aux frais
 d'inscription si ceux-ci sont fixés selon un tarif peu conforme aux usages
@@ -1058,17 +1060,6 @@ l'autorité pour participer à l'organisation de la rentrée.
 
 D'autres obligations peuvent incomber au personnel enseignant visé par
 l'article premier, alinéa 2.
-
-38)
-
-Teneur selon A du 20 juin 2017 (FO 2017 N° 26) avec effet au 14 août 2017
-Abrogé par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 er août 2017
-40) Teneur selon A du 24 mars 2021 (FO 2021 N° 12) avec effet au 16 août 2021
-39)
-
-13
-
-152.513
 4
 
 Si un jour férié tombe pendant les vacances scolaires, aucun congé
@@ -1078,6 +1069,17 @@ direction
 
 Art. 4741) 1Les vacances annuelles des membres de la direction ont une durée
 de huit semaines.
+38)
+
+Teneur selon A du 20 juin 2017 (FO 2017 N° 26) avec effet au 14 août 2017
+Abrogé par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 er août 2017
+40) Teneur selon A du 24 mars 2021 (FO 2021 N° 12) avec effet au 16 août 2021
+41) Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013
+39)
+
+13
+
+152.513
 2
 
 Pour les membres de direction de la scolarité obligatoire qui enseignent plus de
@@ -1138,19 +1140,6 @@ Si l'un de ces événements se produit pendant les vacances de la personne
 concernée ou un jour férié, aucun congé compensatoire n'est accordé.
 3
 
-41)
-
-Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1er janvier 2013
-Teneur selon A du 24 mars 2021 (FO 2021 N° 12) avec effet au 16 août 2021
-43) Introduit par A du 24 mars 2021 (FO 2021 N° 12) avec effet au 16 août 2021
-44) Teneur selon A du 8 janvier 2019 (FO 2019 N° 2) avec effet au 1 er janvier 2019, A du 10 avril
-2019 (FO 2019 N° 15) avec effet au 1er mai 2019 et A du 15 décembre 2021 (FO 2021 N° 50)
-avec effet au 1er janvier 2022
-42)
-
-14
-
-152.513
 2. de 6 jours à 1
 mois
 
@@ -1160,32 +1149,39 @@ exceptionnellement être accordés par l'autorité.
 Congés de longue
 durée
 
+42)
+
+Teneur selon A du 24 mars 2021 (FO 2021 N° 12) avec effet au 16 août 2021
+Introduit par A du 24 mars 2021 (FO 2021 N° 12) avec effet au 16 août 2021
+44) Teneur selon A du 8 janvier 2019 (FO 2019 N° 2) avec effet au 1 er janvier 2019, A du 10 avril
+2019 (FO 2019 N° 15) avec effet au 1er mai 2019 et A du 15 décembre 2021 (FO 2021 N° 50)
+avec effet au 1er janvier 2022
+45) Teneur selon A du 8 janvier 2019 (FO 2019 N° 2) avec effet au 1er janvier 2019
+43)
+
+14
+
+152.513
 Art. 51a46) L'autorité de nomination est compétente pour accorder des congés
 payés ou non payés de plus longue durée. Elle en fixe les modalités.
-
 Congé de
 maternité
 
-Art. 5247) 1Le congé de maternité, fixé d'entente avec l'autorité, dure quatre
-mois, soit 122 jours. Il inclut les vacances scolaires et les jours fériés qui lui sont
-liés et ne peut être échelonné.
+Art. 5247) 1Le congé de maternité dure quatre mois, soit 122 jours. Il inclut les
+vacances scolaires et les jours fériés qui y sont liés et ne peut être échelonné.
 2
 
-Le congé doit en tous les cas comprendre une période ininterrompue de 98
-jours dès l'accouchement. Cette dernière ne peut pas être partagée avec le père.
+Il comprend une période minimale ininterrompue de 98 jours dès
+l’accouchement.
 3
 
-Le solde du congé, soit 24 jours, peut être pris avant ou après l'accouchement,
-le cas échéant partagé avec le père pour autant que l'organisation du travail le
-permette.
+Le solde du congé, soit 24 jours, peut être partagé avec le père ou le ou la
+conjoint-e ou le ou la partenaire enregistré-e, pour autant que l’organisation du
+travail le permette.
 4
 
-Sous réserve de celles qui sont dues à de graves complications médicales,
-reconnues de cas en cas par le/la médecin cantonal-e dans les écoles
-cantonales, ou par un médecin-conseil pour les autres employeurs, les
-absences pour cause de maladie survenant dans les 24 jours précédant
-l'accouchement sont imputées au congé de maternité lorsqu'elles sont dues à la
-grossesse.
+Abrogé.
+
 5
 
 L'allaitement de l'enfant ne donne pas lieu à un congé supplémentaire.
@@ -1219,19 +1215,6 @@ compromise.
 
 Le congé est ininterrompu et ne peut être échelonné.
 
-45)
-
-Teneur selon A du 8 janvier 2019 (FO 2019 N° 2) avec effet au 1er janvier 2019
-Introduit par A du 8 janvier 2019 (FO 2019 N° 2) avec effet au 1er janvier 2019
-47) Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1er août 2017
-48) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019 et A du 21
-décembre 2020 (FO 2020 N° 52) avec effet au 1er janvier 2021
-49) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-46)
-
-15
-
-152.513
 3
 
 La demande de congé parental doit être présentée à l'autorité au plus tard trois
@@ -1248,6 +1231,21 @@ maternité (loi sur les allocations pour perte de gain, LAPG), du 25 septembre
 1952, l'autorité compétente accorde à la mère dès la fin de son congé maternité
 un congé payé d'une durée équivalente à celle de l'hospitalisation, mais de 4
 mois au maximum.
+
+46)
+
+Introduit par A du 8 janvier 2019 (FO 2019 N° 2) avec effet au 1er janvier 2019
+Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1er août 2017 2018 et A du 11
+mai 2022 (FO 2022 N° 19) avec effet au 1er mai 2022
+48) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019 et A du 21
+décembre 2020 (FO 2020 N° 52) avec effet au 1er janvier 2021
+49) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+50) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+47)
+
+15
+
+152.513
 2
 
 Lorsqu'il s'agit d'un couple relevant du budget de l'Etat, le congé pourra être
@@ -1313,18 +1311,6 @@ L'autorité et la personne concernée en fixent les modalités par convention.
 Le département élabore la documentation nécessaire à la préparation et à la
 mise en œuvre des congés, en collaboration avec les représentants des
 associations professionnelles et les services de l'Etat concernés.
-
-50)
-
-Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-Introduit par A du 15 décembre 2021 (FO 2021 N° 50) avec effet au 1er janvier 2022
-52) Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
-53) Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-51)
-
-16
-
-152.513
 Communication
 
 Art. 55 L'autorité communique au service concerné du département les congés
@@ -1341,6 +1327,17 @@ retraite anticipée peuvent la prendre partiellement.
 
 L'autorité en est informée dans les formes et délai prescrits à l'article 43 de la
 loi.
+
+51)
+
+Introduit par A du 15 décembre 2021 (FO 2021 N° 50) avec effet au 1 er janvier 2022
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+53) Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+52)
+
+16
+
+152.513
 3
 
 La retraite partielle entraîne une réduction du traitement et des allocations au
@@ -1387,7 +1384,8 @@ La même règle est applicable lors d'une réduction de poste.
 
 Priorité à
 Art. 58a56) 1Dans les établissements d'enseignement public créés par une ou
-l'engagement dans plusieurs communes ou par d'autres personnes morales et reconnus par l'Etat,
+l'engagement dans
+plusieurs communes ou par d'autres personnes morales et reconnus par l'Etat,
 la scolarité
 les membres du personnel enseignant ou de direction nommés et dont le poste
 obligatoire
@@ -1398,17 +1396,6 @@ a été supprimé, bénéficient d'une priorité à l'engagement.
 Elle leur permet d'être engagés prioritairement à un poste d'enseignant vacant
 correspondant à leur profil tout en conservant leur statut de titulaire de fonction
 publique nommé.
-
-54)
-
-Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-56) Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-55)
-
-17
-
-152.513
 3
 
 La priorité à l'engagement ne donne pas droit au maintien du taux d'activité
@@ -1425,6 +1412,17 @@ indemnités au sens de l'article 44 LSt lui sont versées.
 
 Lorsque plusieurs titulaires de fonction publique nommés bénéficient d'une
 priorité à l'engagement pour un même poste d'enseignement vacant, l'autorité
+
+54)
+
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+56) Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+55)
+
+17
+
+152.513
 opère son choix en tenant compte équitablement en particulier de l'expérience,
 du résultat de l'entretien d'embauche et des circonstances personnelles.
 Réinsertion
@@ -1478,6 +1476,14 @@ b) le traitement non autorisé de données d'autres utilisateurs;
 c) l'atteinte à leur personnalité et à leur sensibilité, notamment par le biais de
 messages, textes ou images provocants, immoraux ou attentatoires à
 l'honneur;
+d) le traitement de données illégales, par consultation, téléchargement,
+stockage ou diffusion;
+e) l'utilisation ou la copie non autorisée de logiciels;
+f) le téléchargement d'œuvres musicales, cinématographiques ou autres
+protégées par la loi fédérale du 9 octobre 1992 sur le droit d'auteur et les
+droits voisins.
+2. Journal
+
 57)
 
 Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
@@ -1488,14 +1494,6 @@ Introduit par A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
 18
 
 152.513
-d) le traitement de données illégales, par consultation, téléchargement,
-stockage ou diffusion;
-e) l'utilisation ou la copie non autorisée de logiciels;
-f) le téléchargement d'œuvres musicales, cinématographiques ou autres
-protégées par la loi fédérale du 9 octobre 1992 sur le droit d'auteur et les
-droits voisins.
-2. Journal
-
 Art. 6160) 1Les traitements de données effectués sur les ordinateurs connectés
 au réseau pédagogique neuchâtelois peuvent être journalisés, afin de permettre
 à l'office de l'informatique scolaire et de l'organisation (ci-après: l'office) de
@@ -1550,6 +1548,16 @@ inexactes.
 Art. 65 Le département radie d'office les données de la liste:
 a) si le droit d'enseigner a été restitué par l'autorité compétente;
 b) à l'échéance de la période pour laquelle le droit d'enseigner a été retiré;
+c) lorsque la personne concernée est à la retraite;
+d) en cas de décès de cette dernière.
+
+4. Communication
+de données
+
+Art. 66 1Le département communique sans délai chaque inscription,
+rectification et radiation de la liste cantonale à la Conférence des directeurs de
+l'instruction publique, laquelle tient une liste intercantonale des retraits du droit
+d'enseigner prononcés en Suisse.
 60)
 
 Teneur selon A du 20 juin 216 (FO 2016 N° 25) avec effet immédiat
@@ -1560,15 +1568,6 @@ Teneur selon A du 20 juin 216 (FO 2016 N° 25) avec effet immédiat
 19
 
 152.513
-c) lorsque la personne concernée est à la retraite;
-d) en cas de décès de cette dernière.
-4. Communication
-de données
-
-Art. 66 1Le département communique sans délai chaque inscription,
-rectification et radiation de la liste cantonale à la Conférence des directeurs de
-l'instruction publique, laquelle tient une liste intercantonale des retraits du droit
-d'enseigner prononcés en Suisse.
 2
 
 Sur demande écrite, le département peut communiquer des données
@@ -1627,6 +1626,10 @@ Art. 68 Sont abrogés:
 a) le règlement des enseignants, du 3 juillet 199666);
 b) l'arrêté concernant le statut du personnel enseignant nommé exerçant une
 activité partielle dans les écoles publiques, du 19 décembre 198367);
+c) l'arrêté concernant les obligations des membres de la direction des écoles
+primaires et secondaires du degré inférieur, du 7 décembre 198768);
+d) l'arrêté concernant l'enseignement à temps partiel dans les écoles enfantines
+publiques, du 11 décembre 198969);
 
 63)
 
@@ -1635,15 +1638,13 @@ Introduit par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 er août 201
 65) Introduit par A du 8 janvier 2019 (FO 2019 N° 2) avec effet au 1 er janvier 2019
 66) FO 1996 N° 50
 67) RLN X 74
+68) RLN XIII 141
+69) RLN XIV 389
 64)
 
 20
 
 152.513
-c) l'arrêté concernant les obligations des membres de la direction des écoles
-primaires et secondaires du degré inférieur, du 7 décembre 198768);
-d) l'arrêté concernant l'enseignement à temps partiel dans les écoles enfantines
-publiques, du 11 décembre 198969);
 e) l'arrêté relatif aux indemnités de présence et aux rétributions par mandat
 d'auteur servies aux membres du personnel enseignant des écoles
 cantonales et communales, du 17 février 199370);
@@ -1665,14 +1666,12 @@ Le présent règlement entre en vigueur le 1er janvier 2006.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-68)
+70)
 
-RLN XIII 141
-RLN XIV 389
-70) FO 1993 N° 30
-71) RSN 152.511
+FO 1993 N° 30
+RSN 152.511
 72) RSN 152.511.2
-69)
+71)
 
 21
 
