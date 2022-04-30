@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.18"
 title: "Verordnung über die Vergütung von Mandaten an unselbständig Erwerbende"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192577/de"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/222029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3890"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Verordnung
 über die Vergütung von Mandaten an unselbständig
 Erwerbende
-Vom 12. März 2013 (Stand 1. Januar 2021)
-
+Vom 12. März 2013 (Stand 1. Mai 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -57,12 +56,12 @@ GS 38.0081
 
 153.18
 
-3
-
 Eine Vergütung für nicht geleistete Einsätze erfolgt nur, wenn eine Vergütung
 in diesem Fall explizit vereinbart war und die Einsätze von den Mandatierten
 unverschuldet, aufgrund des Verhaltens des Kantons Basel-Landschaft, nicht
 geleistet werden konnten.
+3
+
 § 4
 Vergütung
 1
@@ -86,7 +85,7 @@ die Vergütung nicht als Pauschale vereinbart wurde.
 Auslagenersatz
 1
 Auslagen können maximal gemäss den Ansätzen der Verordnung vom
-15. Juni 19991) über den Auslagenersatz entschädigt werden.
+15. Juni 19993) über den Auslagenersatz entschädigt werden.
 2
 Der Aufwand für die An- und Rückfahrt zum Einsatzort wird in der Regel nicht
 vergütet.
@@ -102,7 +101,7 @@ gesetzlichen Grenze gegen Nichtberufsunfall versichert.
 Bei ununterbrochenem Mandatsverhältnis kommen die Bestimmungen der
 Vorsorgeeinrichtung für die Mitarbeitenden des Kantons zur Anwendung.
 
-1) SGS 153.15
+3) SGS 153.15
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -116,7 +115,7 @@ GS 38.0081
 Familien- und Erziehungszulagen
 1
 Die Mandatierten haben Anspruch auf Ausrichtung von Familienzulagen (Kinder- und Ausbildungszulagen) entsprechend dem Einführungsgesetz vom
-7. Mai 20092) zum Bundesgesetz über die Familienzulagen.
+7. Mai 20094) zum Bundesgesetz über die Familienzulagen.
 2
 Aus dem Mandatsverhältnis entsteht kein Anspruch auf Erziehungszulagen.
 § 9
@@ -138,7 +137,7 @@ Vergütungsfortzahlung
 Bei Krankheit oder Unfall haben die Mandatierten Anspruch auf die Vergütung der vereinbarten Einsätze, jedoch längstens bis zur Kündigung des Vertrags.
 2
 Bei einer Mutterschaft haben die Mandatierten Anspruch auf die Leistungen
-gemäss dem Erwerbsersatzgesetz (EOG)2).
+gemäss dem Erwerbsersatzgesetz (EOG)5).
 3
 Darüber hinaus behalten die Mandatierten ihre Ansprüche aus den Sozialversicherungen.
 § 13
@@ -152,8 +151,8 @@ Mandate an Mitarbeitende des Kantons Basel-Landschaft
 Eine besondere Abgeltung von Mandaten an Mitarbeitende des Kantons Basel-Landschaft kann nur erfolgen, wenn das Mandat nicht zum Stelleninhalt
 des Mitarbeitenden gehört und das Mandat ausserhalb der Arbeitszeit ausgeführt wird.
 
-2) SGS 838
-2) SR 834.1
+4) SGS 838
+5) SR 834.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -163,10 +162,10 @@ GS 38.0081
 
 153.18
 
-2
-
 Für die Übernahme von Mandaten haben die Mitarbeitenden des Kantons Basel-Landschaft bei ihrer Anstellungsbehörde vorgängig eine Bewilligung für die
 Ausübung der Nebenbeschäftigung einzuholen.
+2
+
 § 15
 Teuerung
 1
@@ -296,7 +295,7 @@ Die Vergütungen von externen Expertinnen und Experten erfolgt im Stundenlohn ge
 Betreuung von Lehrkräften an den Schulen
 1
 Die Betreuung von Lehrkräften durch Fachpersonen oder Mentoratspersonen
-wird mit CHF 50.– pro Stunde vergütet.
+wird mit CHF 52.50 pro Stunde vergütet. *
 2
 Im Bereich der Volksschule sind die Kosten durch das Amt für Volksschulen,
 im Bereich der weiterführenden Schulen durch die Schulen zu budgetieren.
@@ -305,16 +304,18 @@ im Bereich der weiterführenden Schulen durch die Schulen zu budgetieren.
 …
 
 § 28
-Kursleitungen für die Fachstelle Erwachsenenbildung
+
+Kursleitungen Weiterbildung Schulbereich des Amts für Volksschulen *
 1
-Die Vergütung pro Unterrichtslektion beträgt CHF 100.–.
+Die Vergütung pro Kursstunde à 60 Minuten beträgt CHF 150.–. *
 2
-Die Vergütung pro Unterrichtstag beträgt CHF 1'200.–.
+Die Vergütung pro Unterrichtstag beträgt CHF 1'200.–. Als Unterrichtstag gilt
+ein Kurs mit mindestens 7 Kursstunden à 60 Minuten an einem Tag. *
 3
-Bei mehr als 16 Teilnehmenden kann eine Co-Kursleitung eingesetzt werden.
-Ihre Entschädigung beträgt 80 % des ordentlichen Ansatzes für die Kursleitung.
+Bei mehr als 16 Teilnehmenden kann eine Co-Kursleitung eingesetzt werden. *
 4
-Mit der Vergütung sind der Vorbereitungsaufwand und allfällige Auslagen gedeckt.
+Mit der Vergütung sind der Vorbereitungsaufwand und allfällige Auslagen gedeckt. Ausgenommen sind die Fahrkosten zum und vom Kursort zurück, wenn
+die Kursleitung von einem Ort ausserhalb des Netzes des Tarifverbunds Nord westschweiz anreist. *
 § 29
 
 Kursleitung bei internen Weiterbildungsveranstaltungen des
@@ -323,10 +324,6 @@ Kantons Basel-Landschaft
 Die Honoraransätze pro Tag für die Kursleitung betragen:
 a.
 CHF 2'000.– pro Tag für Personalentwicklungsseminare;
-b.
-CHF 2'200.– pro Tag für Führungsausbildungen;
-c.
-CHF 1'200.– pro Tag für IT-/Computer-Anwender/innen-Seminare;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0081
@@ -335,6 +332,10 @@ GS 38.0081
 
 153.18
 
+b.
+CHF 2'200.– pro Tag für Führungsausbildungen;
+c.
+CHF 1'200.– pro Tag für IT-/Computer-Anwender/innen-Seminare;
 d.
 CHF 100.– pro Stunde für Sport- und Gesundheitskurse.
 2
@@ -375,31 +376,33 @@ Ausbildungskurse:
 2.
 Vor- und Nachbereitung: GK, pauschal: CHF 250.–, MF, pauschal:
 CHF 130.–;
-*
-3.
-Klassenleitung: ganztägig, mind. 6 Std.: CHF 360.–; stundenweise
+3. * Klassenleitung: ganztägig, mind. 6 Std.: CHF 360.–; stundenweise
 für kürzere Einsätze: CHF 60.–;
-*
-i.
-Kursleitung in der Lehrerfortbildung: stundenweise: CHF 100.–;
+i. * Kursleitung in der Lehrerfortbildung: Ansätze gemäss § 28 für die Kursleitungen Weiterbildung Schulbereich des Amts für Volksschulen;
 j.
 Lagerleitung:
 1. * Lagerleitung in Sportwochen: ganztägig, 6–12 Std., mit Übernachtung: CHF 300.–; ganztägig, 6–12 Std., ohne Übernachtung:
 CHF 220.–;
-2. * Lagerleitung ohne anerkannte Ausbildung für Sportwochen: ganztägig, mit Übernachtung: CHF 150.–; ganztägig, ohne Übernachtung:
-CHF 100.–;
-3.
-Rekognoszierung: ganztägig, mit Übernachtung: CHF 200.–; ganztägig, ohne Übernachtung: CHF 150.–;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0081
 
-8
-
 153.18
+
+8
+2. *
 
 k.
 
+l.
+
+m.
+
+Lagerleitung ohne anerkannte Ausbildung für Sportwochen: ganztägig, mit Übernachtung: CHF 150.–; ganztägig, ohne Übernachtung:
+CHF 100.–;
+3.
+Rekognoszierung: ganztägig, mit Übernachtung: CHF 200.–; ganztägig, ohne Übernachtung: CHF 150.–;
 Klassenleitung:
 1. * Klassenleitung für J+S/ESA Leitende und Spezialisten mit Ausbildung (z.B. Sozialpädagogen, Physiotherapeuten): ganztägig, mit
 Übernachtung: CHF 200.–; ganztägig, ohne Übernachtung:
@@ -433,10 +436,6 @@ Leitung eines 75-minütigen Trainings: pauschal CHF 100.–;
 2.
 Aufnahme-, Zwischen-, Endtest pro Test: pauschal CHF 100.–.
 
-l.
-
-m.
-
 § 31
 Wachbeauftragte in Bezirksgefängnissen
 1
@@ -451,14 +450,6 @@ Trainingsprogramm gegen häusliche Gewalt
 1
 Die Durchführung eines Kurses gegen häusliche Gewalt wird pauschal mit
 CHF 300.– pro Kurs vergütet.
-2
-Die Vorbereitung der Kurse, Intervisionen und Supervisionen werden mit
-CHF 60.– pro Stunde vergütet.
-3
-Einzel- und Paargespräche werden mit CHF 90.– pro Stunde vergütet.
-§ 32a *
-
-…
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -467,8 +458,18 @@ GS 38.0081
 153.18
 
 9
-3 Schlussbestimmungen
 
+Die Vorbereitung der Kurse, Intervisionen und Supervisionen werden mit
+CHF 60.– pro Stunde vergütet.
+3
+Einzel- und Paargespräche werden mit CHF 90.– pro Stunde vergütet.
+2
+
+§ 32a *
+
+…
+
+3 Schlussbestimmungen
 § 33
 Übergangsbestimmungen
 1
@@ -478,31 +479,24 @@ Laufende Verträge werden unter Einhaltung der Kündigungsfristen den Bestimmung
 1
 Es werden geändert:
 a.
-Die Verordnung vom 15. März 20051) über die Schulvergütung an den
-Schulen des Kantons Basel Landschaft wird wie folgt geändert: ... 2)
+Die Verordnung vom 15. März 20056) über die Schulvergütung an den
+Schulen des Kantons Basel Landschaft wird wie folgt geändert: ... 7)
 b.
-Die Verordnung vom 26. März 1991 3) über die Vergütung für den Unterricht in den Weiterbildungskursen der gewerblich-industriellen Berufsschulen wird wie folgt geändert: ...4)
+Die Verordnung vom 26. März 1991 8) über die Vergütung für den Unterricht in den Weiterbildungskursen der gewerblich-industriellen Berufsschulen wird wie folgt geändert: ...9)
 c.
-Die Verordnung vom 17. März 2009 5) über die Organisation und Durchführung der Qualifikationsverfahren der beruflichen Grundbildung wird wie
-folgt geändert: ...6)
+Die Verordnung vom 17. März 2009 10) über die Organisation und Durchführung der Qualifikationsverfahren der beruflichen Grundbildung wird wie
+folgt geändert: ...11)
 § 35
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Juni 2013 in Kraft.
 
-1)
-2)
-3)
-4)
-5)
-6)
-
-GS 35.478, SGS 156.11
-Vgl. GS 38.81
-GS 30.557, SGS 156.12
-Vgl. GS 38.81
-GS 36.1015, SGS 681.16
-Vgl. GS 38.81
+6) GS 35.478, SGS 156.11
+7) Vgl. GS 38.81
+8) GS 30.557, SGS 156.12
+9) Vgl. GS 38.81
+10) GS 36.1015, SGS 681.16
+11) Vgl. GS 38.81
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -512,8 +506,8 @@ GS 38.0081
 
 10
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -693,6 +687,76 @@ geändert
 
 GS 2020.087
 
+26.04.2022
+
+01.05.2022
+
+§ 26 Abs. 1
+
+geändert
+
+GS 2022.047
+
+26.04.2022
+
+01.05.2022
+
+§ 28
+
+Titel geändert
+
+GS 2022.047
+
+26.04.2022
+
+01.05.2022
+
+§ 28 Abs. 1
+
+geändert
+
+GS 2022.047
+
+26.04.2022
+
+01.05.2022
+
+§ 28 Abs. 2
+
+geändert
+
+GS 2022.047
+
+26.04.2022
+
+01.05.2022
+
+§ 28 Abs. 3
+
+geändert
+
+GS 2022.047
+
+26.04.2022
+
+01.05.2022
+
+§ 28 Abs. 4
+
+geändert
+
+GS 2022.047
+
+26.04.2022
+
+01.05.2022
+
+§ 30 Abs. 1, lit. i.
+
+geändert
+
+GS 2022.047
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0081
@@ -704,7 +768,7 @@ GS 38.0081
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -792,6 +856,16 @@ geändert
 
 GS 2020.087
 
+§ 26 Abs. 1
+
+26.04.2022
+
+01.05.2022
+
+geändert
+
+GS 2022.047
+
 § 27
 
 04.06.2013
@@ -801,6 +875,56 @@ GS 2020.087
 aufgehoben
 
 GS 38.133
+
+§ 28
+
+26.04.2022
+
+01.05.2022
+
+Titel geändert
+
+GS 2022.047
+
+§ 28 Abs. 1
+
+26.04.2022
+
+01.05.2022
+
+geändert
+
+GS 2022.047
+
+§ 28 Abs. 2
+
+26.04.2022
+
+01.05.2022
+
+geändert
+
+GS 2022.047
+
+§ 28 Abs. 3
+
+26.04.2022
+
+01.05.2022
+
+geändert
+
+GS 2022.047
+
+§ 28 Abs. 4
+
+26.04.2022
+
+01.05.2022
+
+geändert
+
+GS 2022.047
 
 § 30 Abs. 1, lit. h., 1.
 
@@ -831,6 +955,16 @@ GS 2020.021
 geändert
 
 GS 2020.021
+
+§ 30 Abs. 1, lit. i.
+
+26.04.2022
+
+01.05.2022
+
+geändert
+
+GS 2022.047
 
 § 30 Abs. 1, lit. j., 1.
 
