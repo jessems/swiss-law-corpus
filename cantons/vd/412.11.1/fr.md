@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "412.11.1"
 title: "RÈGLEMENT des gymnases"
 lang: "fr"
-version: "2019-11-01"
-source: "https://www.lexfind.ch/tolv/200484/fr"
+version: "2022-05-01"
+source: "https://www.lexfind.ch/tolv/215614/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18423"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.11.2019 (Actuelle)
-Document généré le : 25.02.2021
+Entrée en vigueur dès le 01.05.2022 (Actuelle)
+Document généré le : 10.05.2022
 
 RÈGLEMENT
 des gymnases
@@ -1447,27 +1447,30 @@ Section II
 Art. 86
 
 Certificat de culture générale
-Admission
+Admission 2
 
 1 Pour être admis de droit à l'Ecole de culture générale, l'élève doit être porteur d'un certificat de fin
 
 d'études de la voie prégymnasiale ou d'un certificat de fin d'études de la voie générale s'il a obtenu les
-totaux suivants dans un groupe constitué du français, des mathématiques, de l'allemand et des
-sciences de la nature :
+totaux suivants dans un groupe constitué du français, des mathématiques et de l'allemand :
+2
+
+Modifié par le règlement du 04.05.2022 entré en vigueur le 01.05.2022
+
 20
 
 -
 
-au moins 18 points s'il a suivi, en niveau 2, les trois disciplines à niveaux ;
+au moins 13.5 points s'il a suivi, en niveau 2, les trois disciplines à niveaux ;
 
 -
 
-au moins 19 points s'il a suivi, deux disciplines en niveau 2 et une discipline en niveau 1.
+au moins 14.5 points s'il a suivi deux disciplines en niveau 2 et une discipline en niveau 1.
 
 2 Un élève ayant échoué en voie prégymnasiale mais au bénéfice d'un certificat de la voie générale est
 
-admissible en Ecole de culture générale à condition d'avoir obtenu une moyenne annuelle finale
-de 4.0 ou plus dans au moins deux disciplines du groupe 1, dont le français et/ou les mathématiques.
+admissible en Ecole de culture générale à condition d'avoir obtenu une moyenne annuelle finale de 4.0
+ou plus dans au moins deux disciplines du groupe restreint, dont le français et/ou les mathématiques.
 3 Le conseil de direction de l'établissement d'enseignement obligatoire d'où provient le candidat
 
 apprécie les cas limites ou les circonstances particulières et délivre le cas échéant une attestation
@@ -2021,25 +2024,24 @@ durée d'une année, dans une entreprise ou institution agréées par le départ
 
 Art. 114
 
-Admission
+Admission 2
 
 1 Pour être admis de droit à l'Ecole de commerce, l'élève doit être porteur d'un certificat de fin d'études
 
 de la voie prégymnasiale ou d'un certificat de fin d'études de la voie générale s'il a obtenu les totaux
-suivants dans un groupe constitué du français, des mathématiques, de l'allemand et des sciences de la
-nature :
+suivants dans un groupe constitué du français, des mathématiques et de l'allemand :
 -
 
-au moins 18 points s'il a suivi, en niveau 2, les trois disciplines à niveaux ;
+au moins 13.5 points s'il a suivi, en niveau 2, les trois disciplines à niveaux ;
 
 -
 
-au moins 19 points s'il a suivi deux disciplines en niveau 2 et une discipline en niveau 1.
+au moins 14.5 points s'il a suivi deux disciplines en niveau 2 et une discipline en niveau 1.
 
 2 Un élève ayant échoué en voie prégymnasiale mais au bénéfice d'un certificat de la voie générale est
 
-admissible en Ecole de culture générale à condition d'avoir obtenu une moyenne annuelle finale
-de 4.0 ou plus dans au moins deux disciplines du groupe 1, dont le français et/ou les mathématiques.
+admissible en Ecole de commerce à condition d'avoir obtenu une moyenne annuelle finale de 4.0 ou
+plus dans au moins deux disciplines du groupe restreint, dont le français et/ou les mathématiques.
 3 Le conseil de direction de l'établissement d'enseignement obligatoire d'où provient le candidat
 
 apprécie les cas limites ou les circonstances particulières et délivre le cas échéant une attestation
@@ -2063,6 +2065,10 @@ pendant les deux premières semaines de la 1re année, sans condition ;
 pas déjà redoublé cette année.
 
 2 La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
+
+2
+
+Modifié par le règlement du 04.05.2022 entré en vigueur le 01.05.2022
 
 28
 
