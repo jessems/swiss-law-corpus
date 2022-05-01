@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220401-it-xml-1.xml"
+version: "2022-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220502/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220502-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 1° aprile 2022) (Stato 1° aprile 2022)
+del 19 giugno 2020 (Stato 2 maggio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -512,37 +512,11 @@ Allegato 1
 
 ## 1. Paesi e regioni a rischio (art. 3 cpv. 2 lett. a)
 
-Tutti gli Stati e regioni al di fuori dello spazio Schengen, tranne:
-
-- – Andorra
-- – Arabia Saudita
-- – Bahrein
-- – Bulgaria
-- – Cile
-- – Cipro
-- – Colombia
-- – Corea (Sud)
-- – Croazia
-- – Emirati Arabi Uniti
-- – Hong Kong
-- – Indonesia
-- – Irlanda
-- – Kuwait
-- – Macao
-- – Monaco
-- – Nuova Zelanda
-- – Perù
-- – Qatar
-- – Romania
-- – Ruanda
-- – San Marino
-- – Santa Sede
-- – Taiwan (Taipei cinese)
-- – Uruguay
+Questo elenco attualmente non contiene voci.
 
 ## 2. Paesi e regioni a rischio con una variante del virus SARS-CoV-2 che presenta un rischio di contagio più elevato o un decorso più grave della malattia rispetto alla variante del virus diffusa nello spazio Schengen (art. 3 cpv. 2 lett. b)
 
-*Questo allegato attualmente non contiene voci.*
+Questo elenco attualmente non contiene voci.
 
 Allegato 1a
 

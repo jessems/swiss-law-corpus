@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220401-fr-xml-1.xml"
+version: "2022-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220502/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220502-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 1<sup>er</sup> avril 2022)
+du 19 juin 2020 (Etat le 2 mai 2022)
 
 Le Conseil fédéral suisse,
 
@@ -512,37 +512,11 @@ Annexe 1
 
 ## 1. Liste des pays et régions à risque (art. 3, al. 2, let. a)
 
-Tous les États et régions en dehors de l’espace Schengen, sauf les suivants:
-
-- – Andorre
-- – Arabie saoudite
-- – Bahreïn
-- – Bulgarie
-- – Chili
-- – Chypre
-- – Colombie
-- – Corée (Sud)
-- – Croatie
-- – Émirats arabes unis
-- – Hong Kong
-- – Indonésie
-- – Irlande
-- – Koweït
-- – Macao
-- – Monaco
-- – Nouvelle-Zélande
-- – Pérou
-- – Qatar
-- – Roumanie
-- – Rwanda
-- – Saint-Marin
-- – Saint-Siège
-- – Taïwan (Taipei chinois)
-- – Uruguay
+La présente liste ne contient actuellement aucune entrée.
 
 ## 2. Pays et régions à risque avec un variant du virus SARS-CoV-2 dont le risque d’infection ou d’évolution grave de la maladie est plus élevé que pour le variant du virus qui prévaut dans l’espace Schengen (art. 3, al. 2, let. b)
 
-L’annexe ne contient actuellement aucune entrée.
+La présente liste ne contient actuellement aucune entrée.
 
 Annexe 1a
 
