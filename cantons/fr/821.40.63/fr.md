@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle"
 lang: "fr"
-version: "2021-12-24"
-source: "https://www.lexfind.ch/tolv/211669/fr"
+version: "2022-05-03"
+source: "https://www.lexfind.ch/tolv/220576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance sur les mesures économiques destinées à lutter
 contre les effets du coronavirus par un soutien aux cas de
 rigueur (OMECR COVID-19)
-du 16.11.2020 (version entrée en vigueur le 24.12.2021)
+du 16.11.2020 (version entrée en vigueur le 03.05.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 12 de la loi fédérale du 25 septembre 2020 sur les bases légales
@@ -89,6 +89,9 @@ a) d'une part, du montant de 15 millions de francs fixé à l'article 6 al. 1 de
 la loi du 14 octobre 2020 approuvant les mesures urgentes du Conseil
 d'Etat visant à surmonter l'épidémie de COVID-19 (ci-après: la loi cantonale d'approbation) et,
 b) d'autre part, des montants déjà engagés dans des mesures d'aide d'urgence reconnues par le droit fédéral.
+1abis
+Le financement dévolu aux aides complémentaires pour décembre 2021
+provient du décret du 23 mars 2022 relatif au financement des mesures complémentaires pour les cas de rigueur et au financement des mesures concernant les manifestations publiques (parapluie de protection).
 1b
 En cas de besoin, le Conseil d'Etat détermine la manière dont la part cantonale additionnelle doit être couverte.
 2
@@ -125,13 +128,47 @@ c) qui ont déjà bénéficié d'un soutien financier de l'Etat ou de la Conféd
 
 COVID-19, soutien aux cas de rigueur – O
 
+Art. 3a
+Aide complémentaire pour décembre 2021
+1
+Sont éligibles à une aide complémentaire au sens du présent article les entreprises qui remplissent les conditions cumulatives suivantes:
+a) elles ont subi une perte de chiffre d'affaires de 30 % au minimum en décembre 2021 par rapport à décembre 2019 en raison des mesures de
+protection contre l'épidémie de COVID-19 en vigueur durant cette
+même période;
+b) elles ont été créées ou inscrites au registre du commerce avant le 1 er octobre 2020;
+c) elles ont bénéficié d'une indemnité ou d'une subvention octroyée au
+sens de la présente ordonnance dans la mesure où celle-ci était due;
+d) elles entrent dans un des groupes d'activités suivants:
+1.
+groupe 1: bars et discothèques au bénéfice d'une patente D, domaine des sports et loisirs;
+2.
+groupe 2: hôtellerie au bénéfice d'une patente A;
+3.
+groupe 3: parahôtellerie au bénéfice d'une patente I, restauration,
+transport de personnes hors délégation d'une tâche publique (autocaristes, taxis), prestataires de services dans l'évènementiel, traiteurs;
+4.
+groupe 4: agences de voyage, voyagistes.
+2
+Sont dispensées de justifier d'une perte de chiffre d'affaires de 30 % au minimum:
+a) les entreprises du groupe 1;
+b) les entreprises créées ou inscrites au registre du commerce entre le 1 er
+mars 2020 et le 30 septembre 2020.
+3
+Pour les entreprises créées entre le 2 décembre 2019 et le 29 février 2020,
+est considéré comme chiffre d'affaires pour décembre 2019 le chiffre d'affaires mensuel moyen calculé de la date de création au 29 février 2020.
 Art. 4
 Cas de rigueur
 1
 Sont considérées comme «cas de rigueur» les entreprises particulièrement
 touchées par les conséquences de l'épidémie de COVID-19 en raison de la
 nature même de leur activité économique, en particulier les entreprises actives dans la chaîne de création de valeur du secteur évènementiel, les forains, les prestataires du secteur des voyages ainsi que les entreprises touristiques.
-2
+
+4
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
 Un cas de rigueur existe si le chiffre d'affaires annuel de l'entreprise est inférieur à 60 % de la moyenne pluriannuelle (chiffre d'affaires de référence) en
 raison des effets des mesures prises par les autorités afin de lutter contre la
 pandémie.
@@ -144,6 +181,8 @@ moins quarante jours civils cumulés entre le 1 er novembre 2020 et le 30 juin
 3
 La situation patrimoniale et la dotation en capital globales doivent être
 prises en considération.
+2
+
 2
 
 Conditions relatives aux entreprises
@@ -169,22 +208,24 @@ Art. 5a
 Date de création – Dérogation
 1
 Si la forme juridique de l'entreprise a changé après le 1 er octobre 2020, s'applique alors le principe de prééminence de la substance sur la forme.
-
-4
-
-821.40.63
-
-COVID-19, soutien aux cas de rigueur – O
-
+2
 En cas d'inscription au registre du commerce postérieure au 1 er octobre
 2020, la demanderesse atteste que la date de création de l'entreprise est antérieure au 1er octobre 2020.
 3
 Si une société de défaisance est créée après le 1er octobre 2020, la demanderesse atteste que:
 a) cette société a repris une partie substantielle des opérations d'une entreprise;
-b) l'entreprise qui transfère une part a été créée avant le 1er octobre 2020;
-c) l'entreprise qui transfère une part n'a pas déjà reçu de soutien au titre de
+5
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
+b)
+c)
+
+l'entreprise qui transfère une part a été créée avant le 1er octobre 2020;
+l'entreprise qui transfère une part n'a pas déjà reçu de soutien au titre de
 l'ordonnance COVID-19 cas de rigueur.
-2
 
 Art. 5b
 Siège – Dérogation
@@ -213,21 +254,19 @@ La demanderesse atteste que:
 a) elle est rentable ou viable;
 b) elle a pris les mesures qui s'imposent pour protéger ses liquidités et sa
 base de capital;
-5
-
-821.40.63
-
-COVID-19, soutien aux cas de rigueur – O
-
-c)
-
-elle n'a pas droit aux aides financières au titre du COVID-19 accordées
+c) elle n'a pas droit aux aides financières au titre du COVID-19 accordées
 spécifiquement par la Confédération aux domaines de la culture, du
 sport, des transports publics ou des médias ni n'a déjà bénéficié d'autres
 soutiens financiers COVID de l'Etat de Fribourg, à l'exception de ceux
 qui sont admis à l'article 10 al. 2 et 3.
 2
 Pour les entreprises au sens de l'article 3 al. 1a, l'attestation concernant l'alinéa 1 let. c du présent article vaut pour les activités clairement délimitées objet de la demande de soutien aux cas de rigueur.
+6
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
 Art. 7
 Viabilité ou rentabilité
 1
@@ -247,6 +286,18 @@ d) …
 Si, lors de l'examen de la demande, l'entreprise présente une situation de
 surendettement qui permet de préjuger que sa survie demeurerait menacée
 malgré l'aide, celle-ci peut lui être refusée.
+Art. 7a
+Viabilité ou rentabilité des entreprises éligibles selon l'article 3a
+1
+Est considérée comme rentable ou viable en vertu des articles 6 al. 1 let. a
+l'entreprise qui atteste que:
+a) elle ne fait pas l'objet d'une procédure de faillite ou d'une liquidation au
+moment du dépôt de la demande;
+b) elle est à jour avec sa situation fiscale (paiement des impôts et dépôt de
+la déclaration 2020);
+c) elle ne fait pas l'objet d'une procédure de poursuite relative à des cotisations sociales, à moins qu'un plan de paiement n'ait été convenu ou que
+la procédure ne se soit conclue par un paiement au moment du dépôt de
+la demande.
 Art. 8
 
 …
@@ -261,19 +312,21 @@ pour l'exercice comptable durant lequel la mesure est octroyée et
 pour les trois exercices comptables qui suivent l'obtention d'une
 contribution non remboursable ou jusqu'à restitution volontaire de
 cette contribution au canton;
-2.
-pendant toute la durée du prêt, du cautionnement ou de la garantie
-ou jusqu'à remboursement du prêt ou extinction des obligations
-contractuelles mentionnées ci-avant.
-b) …
-6
+7
 
 821.40.63
 
 COVID-19, soutien aux cas de rigueur – O
 
+2.
+b)
 c)
 
+pendant toute la durée du prêt, du cautionnement ou de la garantie
+ou jusqu'à remboursement du prêt ou extinction des obligations
+contractuelles mentionnées ci-avant.
+
+…
 elle ne transfère pas les fonds accordés à une société du groupe qui lui
 est liée directement ou indirectement et n'a pas son siège en Suisse; il
 lui est toutefois permis en particulier de s'acquitter des obligations préexistantes de paiement d'intérêts et d'amortissements à l'intérieur d'un
@@ -299,17 +352,20 @@ b) les indemnités pour réduction d'horaire de travail (RHT) et les allocations
 COVID-19) et par l'ordonnance du 16 novembre 2020 sur les mesures
 d'accompagnement pour les employé-e-s d'établissements contraints à
 la fermeture lors de la deuxième vague de coronavirus (OMAE COVID-19);
-c) les soutiens prévus par l'ordonnance du 21 avril 2020 sur les mesures
-économiques destinées à lutter contre les effets du coronavirus par un
-soutien aux loyers ou fermages de locaux commerciaux (OMEB COVID-19) et par l'ordonnance du 16 novembre 2020 sur les mesures d'accompagnement pour les établissements contraints à la fermeture sur décision des autorités lors de la deuxième vague de coronavirus (OMAF
-COVID-19).
 
-7
+8
 
 821.40.63
 
 COVID-19, soutien aux cas de rigueur – O
 
+c)
+
+les soutiens prévus par l'ordonnance du 21 avril 2020 sur les mesures
+économiques destinées à lutter contre les effets du coronavirus par un
+soutien aux loyers ou fermages de locaux commerciaux (OMEB COVID-19) et par l'ordonnance du 16 novembre 2020 sur les mesures d'accompagnement pour les établissements contraints à la fermeture sur décision des autorités lors de la deuxième vague de coronavirus (OMAF
+COVID-19).
+3
 Il en va de même pour les bénéficiaires du soutien obtenu en vertu de l'ordonnance du 14 avril 2020 sur les mesures économiques destinées à lutter
 contre les effets du coronavirus dans le domaine du tourisme (MET COVID19) et du soutien obtenu en vertu de l'article 4a de l'ordonnance d'exécution
 du 24 novembre 2020 du plan cantonal de relance en vue de contrer les effets
@@ -317,8 +373,6 @@ de la crise sanitaire et économique due au coronavirus (OPCR-Gastro COVID-19). 
 entièrement déduite du montant de l'aide octroyée en application de la présente ordonnance; celle qui est allouée pour 2021 n'est, quant à elle, déduite
 que si elle correspond à la même période que l'aide octroyée au titre de cas de
 rigueur.
-3
-
 Art. 11
 Perte de chiffre d'affaires
 1
@@ -343,24 +397,23 @@ base de la part au chiffre d'affaires total que représente la partie de l'entre
 4
 Dans tous les cas, l'entreprise a confirmé au canton que le recul du chiffre
 d'affaires entraîne d'importants coûts fixes non couverts.
+
+9
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
 Art. 11a Dérogation en faveur des entreprises fermées par les autorités
 1
 Conformément à l'article 5b de l'ordonnance fédérale COVID-19 cas de rigueur, les entreprises qui ont dû fermer, sur décision des autorités fédérales
 ou cantonales, au moins quarante jours entre le 1 er novembre 2020 et le
 30 juin 2021 ne sont pas tenues de remplir les conditions d'octroi d'un soutien
 financier visées aux articles 6 al. 1 let. b et 11 al. 1, 1a et 4.
-
-8
-
-821.40.63
-
-COVID-19, soutien aux cas de rigueur – O
-
+2
 Si, après obtention d'une indemnité sur la base de l'article 13a, l'entreprise
 peut démontrer qu'il subsiste une part importante de coûts fixes non couverts,
 elle peut déposer une demande d'aide au sens de l'article 13.
-2
-
 3
 
 Calcul, montant maximal et durée du soutien
@@ -391,24 +444,26 @@ a) les salaires versés par l'entreprise, après déduction de l'indemnité RHT
 ou des APG et de leurs pendants cantonaux prévus par la LMEI COVID-19 et l'OMAE COVID-19;
 b) 50 % des coûts liés aux frais de publicité et de représentation et frais
 analogues, mais au maximum 100 % des coûts effectifs s'ils sont disponibles au travers d'un bouclement intermédiaire ou provisoire;
-c) les autres coûts fixes directement liés à l'exploitation (loyer, électricité,
-etc.), après déduction des contributions y liées déjà versées dans le
-cadre d'une mesure visant à contrer les effets de la crise due au coronavirus (notamment le soutien cantonal perçu par le biais de l'OMEB COVID-19 et la renonciation à la perception du loyer accordée par le
-bailleur dans ce cadre et dans celui de l'OMAF COVID-19) et de 75 %
-des indemnités d'assurance perçues en couverture du risque objet de la
-présente aide.
-9
+
+10
 
 821.40.63
 
 COVID-19, soutien aux cas de rigueur – O
 
+c)
+
+les autres coûts fixes directement liés à l'exploitation (loyer, électricité,
+etc.), après déduction des contributions y liées déjà versées dans le
+cadre d'une mesure visant à contrer les effets de la crise due au coronavirus (notamment le soutien cantonal perçu par le biais de l'OMEB COVID-19 et la renonciation à la perception du loyer accordée par le
+bailleur dans ce cadre et dans celui de l'OMAF COVID-19) et de 75 %
+des indemnités d'assurance perçues en couverture du risque objet de la
+présente aide.
+2a
 Les amortissements sont exclus de l'alinéa 2.
+3
 Sont pris en compte les coûts correspondant à la période pour laquelle le
 soutien est demandé.
-2a
-3
-
 Art. 13a
 
 Prise en charge des coûts fixes – Procédure allégée (fermeture totale)
@@ -436,21 +491,24 @@ loyer mensuel hors charges ou des intérêts mensuels de la dette ou à une
 prise en charge partielle de la perte de chiffre d'affaires documentée,
 pour les mois suivants et jusqu'à la levée de la décision de fermeture par
 les autorités;
-c) un solde versé à la suite de la réouverture et sur décompte, correspondant au nominal du loyer mensuel hors charges ou des intérêts mensuels
-de la dette et à un pourcentage de la perte effective de chiffre d'affaires
-mensuel durant l'entier de la période de fermeture, duquel sont déduits
-les acomptes versés selon les lettres a et b ci-avant ainsi que 75 % des
-indemnités d'assurance perçues en couverture du risque objet de la présente aide.
-3a
-…
 
-10
+11
 
 821.40.63
 
 COVID-19, soutien aux cas de rigueur – O
 
+c)
+
+un solde versé à la suite de la réouverture et sur décompte, correspondant au nominal du loyer mensuel hors charges ou des intérêts mensuels
+de la dette et à un pourcentage de la perte effective de chiffre d'affaires
+mensuel durant l'entier de la période de fermeture, duquel sont déduits
+les acomptes versés selon les lettres a et b ci-avant ainsi que 75 % des
+indemnités d'assurance perçues en couverture du risque objet de la présente aide.
+
+…
 Le loyer mensuel pris en considération ne peut excéder 40'000 francs.
+5
 En fonction de sa situation, la demanderesse peut renoncer à tout ou partie
 des acomptes selon l'alinéa 3 let. a et b.
 6
@@ -460,8 +518,8 @@ b) 15 % pour les activités sportives, récréatives et de loisirs, sous réserv
 de l'article 10 al. 1;
 c) 10 % pour le commerce de détail;
 d) 10 % pour les autres secteurs.
+3a
 4
-5
 
 Art. 13b
 
@@ -482,14 +540,50 @@ L'entreprise qui peut produire une comptabilité par secteur pour des domaines d
 chiffre d'affaires exigée à l'alinéa 1.
 2
 Au demeurant, les exigences de l'article 13a sont applicables.
+
+12
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
 Art. 13c Prise en charge des coûts fixes – Dérogation
 1
 Pour les entreprises et les établissements publics soumis à patente, au sens
 de la loi sur les établissements publics (LEPu), créés après le 1er octobre 2020
 et ayant déjà perçu de l'aide par le biais de l'OMAF COVID-19 ou de l'OPCR-Gastro COVID-19, une aide forfaitaire exceptionnelle équivalant à un
 loyer mensuel hors charges ou aux intérêts mensuels de la dette peut être octroyée, sans déduction des aides déjà perçues sur la base desdites ordonnances, pour chaque mois de fermeture à compter du 1 er février 2021 et jusqu'à réouverture complète autorisée par les autorités.
+Art. 13d
 
-11
+Aide complémentaire pour les entreprises éligibles selon l'article
+3a
+1
+Le soutien financier consiste en une aide complémentaire calculée en pourcentage de la perte de chiffre d'affaires sur le mois de décembre 2021 en
+comparaison avec le mois de décembre 2019:
+a) 25 % pour les groupes 1, 2 et 3 au sens de l'article 3a al. 1 let. d de la
+présente ordonnance;
+b) 10 % pour le groupe 4 au sens de l'article 3a al. 1 let. d de la présente
+ordonnance.
+2
+Pour les entreprises créées entre le 2 décembre 2019 et le 29 février 2020,
+est considéré comme chiffre d'affaires pour décembre 2019 le chiffre d'affaires mensuel moyen calculé selon l'article 3a al. 3.
+3
+Pour les entreprises créées ou inscrites entre le 1er mars 2020 et le 30 septembre 2020, l'aide consiste en un loyer mensuel hors charges ou l'équivalent
+des intérêts mensuels de la dette pour le mois de décembre 2021.
+4
+Pour les entreprises précédemment indemnisées en application de l'article
+17c de la présente ordonnance, le soutien financier de l'alinéa 1 porte sur le
+même secteur.
+5
+Si l'aide complémentaire calculée selon l'alinéa 1 occasionne une surindemnisation par rapport aux coûts fixes non couverts sur ce même mois, le Service peut fixer un pourcentage de la perte de chiffre d'affaires plus faible.
+6
+En cas de surindemnisation non remboursée de l'indemnité ou de la subvention allouée en vertu de la présente ordonnance, celle-ci est déduite de l'aide
+complémentaire pour décembre 2021.
+7
+En cas d'indemnisation de la perte de chiffre d'affaires de décembre 2021
+par une assurance privée, 75 % de cette indemnité est déduite de l'aide complémentaire.
+
+13
 
 821.40.63
 
@@ -535,12 +629,25 @@ par entreprise pour l'entier de la période au sens de l'article 16.
 2
 Il peut être décidé et versé en plusieurs étapes.
 
-12
+14
 
 821.40.63
 
 COVID-19, soutien aux cas de rigueur – O
 
+Art. 15a Montant maximal de l'aide complémentaire au sens de l'article 3a
+1
+L'article 15 ci-avant ne s'applique pas à l'aide complémentaire au sens de
+l'article 3a de la présente ordonnance.
+2
+Le montant maximal de l'aide complémentaire est plafonné à un pourcentage du chiffre d'affaires moyen des exercices 2018 et 2019 comme il suit selon les groupes déterminés à l'article 3a al. 1 let. d:
+a) 2,5 % pour les groupes 1 et 2;
+b) 1,5 % pour les groupes 3 et 4.
+3
+Dans tous les cas, le montant maximal de l'aide complémentaire est plafonné à 100'000 francs par entreprise bénéficiaire pour le mois de décembre
+2021.
+4
+Ce plafond s'applique aussi aux entreprises bénéficiaires dont le chiffre d'affaires est supérieur à 5 millions de francs.
 Art. 16
 Durée
 1
@@ -559,6 +666,13 @@ Art. 16a Dérogation – Importance majeure ou systémique
 Pour des cas exceptionnels, qui représentent une importance majeure ou
 systémique pour l'économie cantonale, le Conseil d'Etat peut prévoir des exceptions sous l'angle aussi bien des conditions d'éligibilité que de celles du
 calcul, des montants et/ou de la durée du soutien.
+
+15
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
 4
 
 Procédure
@@ -566,8 +680,8 @@ Procédure
 Art. 17
 Demande – Procédure ordinaire
 1
-Les entreprises qui s'estiment éligibles à la mesure de soutien aux cas de rigueur au sens de l'article 4 al. 1 et 2 (procédure ordinaire) déposent leur demande auprès du Secrétariat général de la Direction de l'économie et de l'emploi (ci-après: le Service), au moyen de la formule en ligne sur le site dédié à
-cette fin www.promfr.ch.
+Les entreprises qui s'estiment éligibles à la mesure de soutien aux cas de rigueur au sens de l'article 4 al. 1 et 2 (procédure ordinaire) déposent leur demande auprès du Secrétariat général de la Direction de l'économie, de l'emploi et de la formation professionnelle (ci-après: le Service), au moyen de la
+formule en ligne sur le site dédié à cette fin www.promfr.ch.
 2
 Elles annexent à leur demande:
 a) les états financiers, soit au minimum leurs bilans et comptes de pertes et
@@ -578,15 +692,7 @@ d) le décompte des indemnités RHT ou des APG touchées et leurs pendants canto
 à la demande, le cas échéant le décompte des soutiens touchés sur la
 base de l'OMEB COVID-19 et de l'OMAF COVID-19;
 e) …
-
-13
-
-821.40.63
-
-COVID-19, soutien aux cas de rigueur – O
-
 f)
-
 l'attestation que l'entreprise est à jour s'agissant de sa situation fiscale,
 notamment en ce qui concerne le respect des délais de dépôt de ses déclarations fiscales, le paiement de ses impôts et les retenues de l'impôt à
 la source de ses employé-e-s;
@@ -603,7 +709,12 @@ En cas de renouvellement de la demande, seuls les documents prévus à l'alinéa
 4
 Le Service est autorisé à exiger de l'entreprise requérante qu'elle lui fournisse, dans des délais raisonnables, les compléments et/ou clarifications nécessaires au traitement de la demande. Si celle-ci ne fournit pas les renseignements demandés dans le délai imparti, elle est présumée retirer sa demande.
 Cette obligation de renseigner s'étend également au-delà de la période de soutien, dans la mesure où des contrôles sont nécessaires.
-5
+16
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
 Par le dépôt de sa demande, l'entreprise requérante autorise le Service à
 échanger toutes les données contenues dans celle-ci avec d'autres autorités
 publiques (fédérales, cantonales et communales), qu'elle délie de leur secret
@@ -613,6 +724,8 @@ Le Service peut s'adjoindre les services d'un tiers mandaté afin de traiter les
 demandes, en collaboration avec le Service cantonal des contributions (SCC).
 7
 L'article 7 de la loi cantonale d'approbation demeure réservé.
+5
+
 Art. 17a Demande – Procédure allégée
 1
 Les entreprises qui s'estiment éligibles à la mesure de soutien aux cas de rigueur au sens de l'article 4 al. 2a (procédure allégée) déposent leur demande
@@ -625,19 +738,9 @@ profits des années 2018 et 2019;
 b) les recettes hors TVA réparties mensuellement;
 c) les justificatifs permettant d'attester les recettes indiquées sous la
 lettre b (extraits des comptes de produits et attestations bancaires, lectures des caisses enregistreuses);
-
-14
-
-821.40.63
-
-COVID-19, soutien aux cas de rigueur – O
-
-d)
-e)
+d) un extrait récent du registre des poursuites;
+e) la copie du contrat de bail ou l'attestation de la dette hypothécaire;
 f)
-
-un extrait récent du registre des poursuites;
-la copie du contrat de bail ou l'attestation de la dette hypothécaire;
 la copie d'une pièce d'identité du ou des représentants de la demanderesse.
 3
 En cas de renouvellement de la demande, seuls les documents prévus à l'alinéa 2 let. b et c actualisés au mois faisant l'objet de la demande doivent être
@@ -651,7 +754,16 @@ LEPu si son activité est soumise à patente au sens de dite loi;
 c) la demanderesse est à jour s'agissant de sa situation fiscale, notamment
 en ce qui concerne le respect des délais de dépôt de ses déclarations fiscales, le paiement de ses impôts et les retenues de l'impôt à la source de
 ses employé-e-s;
-d) l'entreprise ne dispose pas d'une assurance privée permettant de couvrir
+
+17
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
+d)
+
+l'entreprise ne dispose pas d'une assurance privée permettant de couvrir
 tout ou partie des pertes de chiffres d'affaires ou, le cas échéant, elle
 s'engage à fournir une attestation des indemnités obtenues grâce à une
 telle assurance.
@@ -669,13 +781,6 @@ la forme d'un prêt pour tout ou partie du montant de dite aide.
 4
 En cas de retrait de la demande en procédure ordinaire au profit d'un traitement en procédure allégée, la demanderesse n'est plus autorisée à déposer à la
 suite une nouvelle demande complémentaire en procédure ordinaire.
-
-15
-
-821.40.63
-
-COVID-19, soutien aux cas de rigueur – O
-
 Art. 17c Secteur
 1
 Les entreprises dont les domaines d'activité sont clairement délimités au
@@ -689,6 +794,13 @@ Chaque secteur fera l'objet d'une demande spécifique qui sera traitée par
 l'autorité compétente.
 4
 Les entreprises dont le domaine d'activité culturel engendre un chiffre d'affaires inférieur à 50 % de leur chiffre d'affaires total peuvent déposer une demande d'aide au sens de la présente ordonnance.
+
+18
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
 Art. 17d
 
 Entreprises dont le chiffre d'affaires est supérieur à 5 millions de
@@ -702,6 +814,45 @@ garanties.
 Le Service est compétent pour traiter ces demandes dans la stricte application des prescriptions fédérales, sans dérogation aucune.
 3
 Les articles 20 à 26 de la présente ordonnance sont réservés.
+Art. 17e Entreprises éligibles selon l'article 3a
+1
+Les entreprises qui s'estiment éligibles à la mesure de soutien aux cas de rigueur au sens de l'article 3a sont invitées par le Service à déposer leur demande via le portail électronique communiqué directement par courriel.
+2
+Elles annexent à leur demande:
+a) les recettes hors TVA des mois de décembre 2019 et 2021;
+b) un extrait récent du registre des poursuites;
+c) les justificatifs permettant de les attester (extraits des comptes de produits ou lectures des caisses enregistreuses);
+d) une copie de la police d'assurance de l'entreprise et, en cas de clause
+d'indemnité de perte de chiffre d'affaires liée à la pandémie figurant
+dans cette dernière, une copie des décomptes d'indemnités correspondants;
+e) pour les entreprises créées entre le 1 er mars 2020 et le 30 septembre
+2020, la copie du contrat de bail ou l'attestation de la dette hypothécaire.
+3
+Elles certifient les informations suivantes par auto-déclaration:
+a) la demanderesse a régulièrement payé les charges sociales à sa charge
+et celles qu'elle doit verser pour le compte de ses employé-e-s;
+b) la demanderesse a régulièrement payé ses taxes d'exploitation selon la
+LEPu si son activité est soumise à patente au sens de dite loi;
+c) au jour de la demande, la demanderesse est à jour s'agissant de sa situation fiscale, notamment en ce qui concerne le respect des délais de dépôt de ses déclarations fiscales, le paiement de ses impôts et les retenues de l'impôt à la source de ses employé-e-s;
+19
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
+d)
+
+l'entreprise ne dispose pas d'une assurance privée permettant de couvrir
+tout ou partie des pertes de chiffres d'affaires ou, le cas échéant, elle
+s'engage à fournir une attestation des indemnités obtenues grâce à une
+telle assurance.
+4
+Le Service est autorisé à exiger de l'entreprise requérante qu'elle lui fournisse, dans un délai de 10 jours ouvrables, les compléments et/ou clarifications nécessaires au traitement de la demande. Si celle-ci ne fournit pas les
+renseignements demandés dans le délai imparti, la demande est considérée
+comme retirée. Cette obligation de renseigner s'étend également au-delà de la
+période de soutien, dans la mesure où des contrôles sont nécessaires.
+5
+Au demeurant, les alinéas 5 à 7 de l'article 17 sont applicables.
 Art. 18
 Délais
 1
@@ -713,35 +864,44 @@ c) …
 d) …
 2
 Une première demande au sens de l'article 17 al. 1 peut être introduite à partir de n'importe laquelle des périodes mentionnées dans le précédent alinéa.
-
-16
-
-821.40.63
-
-COVID-19, soutien aux cas de rigueur – O
-
+3
 Pour les demandes en procédure allégée au sens de l'article 17a, la demande
 d'aide est introduite d'ici au 30 juin 2021.
 4
 Pour les entreprises qui déposent une demande en procédure ordinaire pour
 une période qui suit une aide en procédure allégée, un délai de dix jours s'applique à compter de la réception du décompte final selon l'article 13a al. 3
 let. c.
-3
-
+Art. 18a Délai – Entreprises éligibles au sens de l'article 3a
+1
+La demande pour une aide complémentaire au sens de l'article 3a est introduite d'ici au 31 mai 2022.
 Art. 19
 Compétences décisionnelle et financières
 1
 Toute décision d'octroi ne peut intervenir que dans les limites des disponibilités financières, au sens de l'article 2.
 2
-La Direction de l'économie et de l'emploi (DEE), respectivement le Conseil
-d'Etat, statuent par voie de décision.
+La Direction de l'économie, de l'emploi et de la formation professionnelle
+(DEEF), respectivement le Conseil d'Etat, statuent par voie de décision.
+
+20
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
+L'entreprise bénéficiaire reçoit un décompte final. En cas de désaccord avec
+ce dernier et dans un délai de 10 jours dès réception, elle peut déposer une
+demande en reconsidération dûment motivée auprès de la DEEF. En cas de
+maintien dudit décompte, celle-ci rend une décision attaquable. Dans le cas
+contraire, l'entreprise bénéficiaire reçoit un nouveau décompte final et le versement correspondant à la différence.
 3
 Pour l'octroi des contributions au sens de la présente ordonnance, les compétences financières sont fixées comme suit:
-a) jusqu'à 200'000 francs pour la DEE;
+a) jusqu'à 200'000 francs pour la DEEF;
 b) au-delà, pour le Conseil d'Etat.
 4
-Les décisions prises par la DEE ou le Conseil d'Etat sont sujettes à recours
+Les décisions prises par la DEEF ou le Conseil d'Etat sont sujettes à recours
 conformément au code de procédure et de juridiction administrative.
+2a
+
 Art. 19a Procédure et modalités des prêts
 1
 Lorsque l'aide est accordée sous forme de prêt, l'autorité compétente pour le
@@ -767,16 +927,16 @@ Comptabilisation
 1
 Les contributions versées au titre de la présente ordonnance doivent être
 identifiées de manière spécifique dans les comptes de l'Etat.
-17
+2
+L'Administration des finances fournit les instructions nécessaires à cet effet.
+3
+Le montant de la contribution octroyée par l'Etat au sens de la présente ordonnance fera partie intégrante de la comptabilité commerciale de l'entité bénéficiaire.
+
+21
 
 821.40.63
 
 COVID-19, soutien aux cas de rigueur – O
-
-L'Administration des finances fournit les instructions nécessaires à cet effet.
-Le montant de la contribution octroyée par l'Etat au sens de la présente ordonnance fera partie intégrante de la comptabilité commerciale de l'entité bénéficiaire.
-2
-3
 
 Art. 21
 Contrôles
@@ -814,20 +974,18 @@ leur(s) tâche(s) légale(s) respective(s), sous réserve de l'existence d'une d
 3
 Le Service est responsable du traitement des données. Il peut déléguer cette
 tâche à un tiers externe à l'administration.
-
-18
-
-821.40.63
-
-COVID-19, soutien aux cas de rigueur – O
-
+4
 Tout traitement de données effectué directement par le Service ou par un
 tiers mandaté est soumis à la législation sur la protection des données, notamment en matière d'utilisation, de conservation des données d'accès, de mesures techniques et organisationnelles, de transferts de données et d'hébergement.
 5
 La décision d'octroi de l'aide prévoit que le canton peut se procurer des données sur l'entreprise concernée auprès d'autres services de la Confédération et
 des cantons ou qu'il peut communiquer à ces services des données sur l'entreprise, dans la mesure où celles-ci sont nécessaires à l'examen des demandes, à
 la gestion des aides et à la lutte contre les abus.
-4
+22
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
 
 Art. 24
 
@@ -852,6 +1010,11 @@ tout ou partie de la perte de chiffre d'affaires objet des mesures de soutien en
 application de la présente ordonnance, l'entreprise bénéficiaire s'engage à
 rembourser à l'Etat le montant, jusqu'à concurrence de l'aide perçue mais au
 maximum à hauteur de 75 % des indemnités versées par l'assurance privée.
+5
+Si la bénéficiaire de l'aide au sens de l'article 3a ne communique pas, dans
+le délai imparti par l'autorité, les documents complémentaires demandés
+après obtention de l'aide, le montant perçu pour le mois de décembre 2021
+devra être remboursé.
 6
 
 Dispositions finales
@@ -860,13 +1023,7 @@ Art. 24a Droit transitoire relatif à la modification du 8 février 2021
 1
 Le droit faisant suite à la modification du 8 février 2021 de la présente or donnance est applicable à toutes les demandes pendantes et rétroactivement à
 toutes les demandes déjà traitées, quelle que soit la décision prise, à la condition qu'elle concerne une demande d'aide recevable à compter du 1 er novembre 2020.
-
-19
-
-821.40.63
-
-COVID-19, soutien aux cas de rigueur – O
-
+2
 La révision des décisions s'effectue d'office par le Service, ou sur requête
 des demanderesses. Au besoin, le Service demande les pièces complémentaires nécessaires selon les articles 17 al. 2 et 17a al. 2 afin que les conditions
 d'octroi soient conformes aux exigences minimales des articles 14 et suivants
@@ -875,9 +1032,14 @@ de l'ordonnance fédérale COVID-19 cas de rigueur.
 Les demandes déposées en procédure ordinaire au sens de l'article 17 sont
 traitées selon dite procédure, sous réserve qu'elles remplissent les critères
 d'éligibilité.
-4
+23
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
 Les demandes déposées dans le cadre de l'article 4a OPCR-Gastro COVID19 sont traitées d'office en procédure allégée au sens de l'article 17a. Est réservée une nouvelle demande en procédure ordinaire.
-2
+4
 
 Art. 24b Droit transitoire relatif à la modification du 4 mai 2021
 1
@@ -903,19 +1065,12 @@ L'alinéa 1 n'est pas applicable pour les cas d'assouplissement qui impliquent u
 2
 La participation de la Confédération aux mesures cantonales prévues par la
 présente ordonnance est conditionnée à l'approbation de celle-ci par le Secrétariat d'Etat à l'économie (SECO).
-
-20
-
-821.40.63
-
-COVID-19, soutien aux cas de rigueur – O
-
 Art. 26
 Durée de validité
 1
 La présente ordonnance reste en vigueur jusqu'au 31 août 2022. Selon l'évolution de la situation, sa durée de validité peut être prolongée.
 
-21
+24
 
 821.40.63
 
@@ -1077,7 +1232,7 @@ introduit
 modifié
 modifié
 
-22
+25
 
 Entrée en
 vigueur
@@ -1347,7 +1502,7 @@ modifié
 introduit
 introduit
 
-23
+26
 
 Entrée en
 vigueur
@@ -1621,7 +1776,7 @@ modifié
 modifié
 modifié
 
-24
+27
 
 Entrée en
 vigueur
@@ -1778,6 +1933,16 @@ Elément touché
 31.08.2021
 31.08.2021
 21.12.2021
+15.03.2022
+15.03.2022
+15.03.2022
+15.03.2022
+15.03.2022
+15.03.2022
+15.03.2022
+15.03.2022
+15.03.2022
+15.03.2022
 
 Art. 12 al. 2
 Art. 12 al. 3
@@ -1820,6 +1985,16 @@ Art. 15 al. 1c
 Art. 17 al. 2, i)
 Art. 18 al. 4
 Art. 26 al. 1
+Art. 2 al. 1abis
+Art. 3a
+Art. 7a
+Art. 13d
+Art. 15a
+Art. 17 al. 1
+Art. 17e
+Art. 18a
+Art. 19 al. 2
+Art. 19 al. 2a
 
 Type de
 modification
@@ -1864,6 +2039,18 @@ introduit
 abrogé
 modifié
 modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+
+28
 
 Entrée en
 vigueur
@@ -1908,16 +2095,18 @@ vigueur
 31.08.2021
 31.08.2021
 24.12.2021
+03.05.2022
+03.05.2022
+03.05.2022
+03.05.2022
+03.05.2022
+03.05.2022
+03.05.2022
+03.05.2022
+03.05.2022
+03.05.2022
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-16.11.2020
-12.02.2021
-
-Source (ROF depuis 2002)
-
 2021_049
 2021_049
 2021_049
@@ -1959,33 +2148,103 @@ Source (ROF depuis 2002)
 2021_101
 2021_101
 2021_190
+2022_040
+2022_040
+2022_040
+2022_040
+2022_040
+2022_040
+2022_040
+2022_040
+2022_040
+2022_040
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+Adoption
+
+Elément touché
+
+15.03.2022
+15.03.2022
+15.03.2022
+
+Art. 19 al. 3, a)
+Art. 19 al. 4
+Art. 24 al. 5
+
+Type de
+modification
+modifié
+modifié
+introduit
+
+Entrée en
+vigueur
+03.05.2022
+03.05.2022
+03.05.2022
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+16.11.2020
+12.02.2021
+12.02.2021
+12.02.2021
+12.02.2021
+03.05.2022
+12.02.2021
+01.12.2020
+12.02.2021
+01.12.2020
+12.02.2021
+12.02.2021
+12.02.2021
+05.03.2021
+01.12.2020
+01.12.2020
+05.03.2021
+03.05.2022
+12.02.2021
+14.05.2021
+01.12.2020
+14.05.2021
+01.12.2020
+14.05.2021
+01.12.2020
+14.05.2021
+05.03.2021
+14.05.2021
+14.05.2021
+14.05.2021
+14.05.2021
+14.05.2021
+14.05.2021
+01.12.2020
+01.12.2020
+01.12.2020
+12.02.2021
+05.03.2021
+01.12.2020
+12.02.2021
+
+Source (ROF depuis 2002)
+
+2022_040
+2022_040
+2022_040
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 1 al. 2a
-
-Type de
-modification
-acte de base
-introduit
-
-Adoption
-16.11.2020
-08.02.2021
-
-25
-
-2020_148
-2021_015
-
-821.40.63
-
-COVID-19, soutien aux cas de rigueur – O
-Elément touché
 Art. 1 al. 4
 Art. 2 al. 1
 Art. 2 al. 1a
+Art. 2 al. 1abis
 Art. 2 al. 1b
 Art. 2 al. 2
 Art. 2 al. 2
@@ -1997,6 +2256,7 @@ Art. 3 al. 1a
 Art. 3 al. 2, a)
 Art. 3 al. 2, b)
 Art. 3 al. 2, c)
+Art. 3a
 Art. 4 al. 2a
 Art. 5 al. 1, a)
 Art. 5 al. 1, b)
@@ -2019,6 +2279,139 @@ Art. 6 al. 1, c)
 Art. 6 al. 2
 Art. 7 al. 1, a)
 Art. 7 al. 1, a)
+
+Type de
+modification
+acte de base
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+
+Adoption
+16.11.2020
+08.02.2021
+08.02.2021
+08.02.2021
+08.02.2021
+15.03.2022
+08.02.2021
+01.12.2020
+08.02.2021
+01.12.2020
+08.02.2021
+08.02.2021
+08.02.2021
+16.03.2021
+01.12.2020
+01.12.2020
+16.03.2021
+15.03.2022
+08.02.2021
+04.05.2021
+01.12.2020
+04.05.2021
+01.12.2020
+04.05.2021
+01.12.2020
+04.05.2021
+16.03.2021
+04.05.2021
+04.05.2021
+04.05.2021
+04.05.2021
+04.05.2021
+04.05.2021
+01.12.2020
+01.12.2020
+01.12.2020
+08.02.2021
+16.03.2021
+01.12.2020
+08.02.2021
+
+29
+
+2020_148
+2021_015
+2021_015
+2021_015
+2021_015
+2022_040
+2021_015
+2020_170
+2021_015
+2020_170
+2021_015
+2021_015
+2021_015
+2021_037
+2020_170
+2020_170
+2021_037
+2022_040
+2021_015
+2021_049
+2020_170
+2021_049
+2020_170
+2021_049
+2020_170
+2021_049
+2021_037
+2021_049
+2021_049
+2021_049
+2021_049
+2021_049
+2021_049
+2020_170
+2020_170
+2020_170
+2021_015
+2021_037
+2020_170
+2021_015
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+Elément touché
 Art. 7 al. 1, b)
 Art. 7 al. 1, c)
 Art. 7 al. 1, c)
@@ -2026,6 +2419,7 @@ Art. 7 al. 1, d)
 Art. 7 al. 1, d)
 Art. 7 al. 2
 Art. 7 al. 3
+Art. 7a
 Art. 8
 Art. 9 al. 1, a)
 Art. 9 al. 1, a), 1.
@@ -2034,227 +2428,6 @@ Art. 9 al. 1, a), 1.
 Art. 9 al. 1, a), 2.
 Art. 9 al. 1, b)
 Art. 9 al. 1, c)
-
-Type de
-modification
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-
-Adoption
-08.02.2021
-08.02.2021
-08.02.2021
-08.02.2021
-01.12.2020
-08.02.2021
-01.12.2020
-08.02.2021
-08.02.2021
-08.02.2021
-16.03.2021
-01.12.2020
-01.12.2020
-16.03.2021
-08.02.2021
-04.05.2021
-01.12.2020
-04.05.2021
-01.12.2020
-04.05.2021
-01.12.2020
-04.05.2021
-16.03.2021
-04.05.2021
-04.05.2021
-04.05.2021
-04.05.2021
-04.05.2021
-04.05.2021
-01.12.2020
-01.12.2020
-01.12.2020
-08.02.2021
-16.03.2021
-01.12.2020
-08.02.2021
-01.12.2020
-01.12.2020
-08.02.2021
-01.12.2020
-08.02.2021
-08.02.2021
-08.02.2021
-01.12.2020
-01.12.2020
-01.12.2020
-08.02.2021
-04.05.2021
-08.02.2021
-01.12.2020
-01.12.2020
-
-26
-
-Entrée en
-vigueur
-12.02.2021
-12.02.2021
-12.02.2021
-12.02.2021
-01.12.2020
-12.02.2021
-01.12.2020
-12.02.2021
-12.02.2021
-12.02.2021
-05.03.2021
-01.12.2020
-01.12.2020
-05.03.2021
-12.02.2021
-14.05.2021
-01.12.2020
-14.05.2021
-01.12.2020
-14.05.2021
-01.12.2020
-14.05.2021
-05.03.2021
-14.05.2021
-14.05.2021
-14.05.2021
-14.05.2021
-14.05.2021
-14.05.2021
-01.12.2020
-01.12.2020
-01.12.2020
-12.02.2021
-05.03.2021
-01.12.2020
-12.02.2021
-01.12.2020
-01.12.2020
-12.02.2021
-01.12.2020
-12.02.2021
-12.02.2021
-12.02.2021
-01.12.2020
-01.12.2020
-01.12.2020
-12.02.2021
-14.05.2021
-12.02.2021
-01.12.2020
-01.12.2020
-
-Source (ROF depuis 2002)
-2021_015
-2021_015
-2021_015
-2021_015
-2020_170
-2021_015
-2020_170
-2021_015
-2021_015
-2021_015
-2021_037
-2020_170
-2020_170
-2021_037
-2021_015
-2021_049
-2020_170
-2021_049
-2020_170
-2021_049
-2020_170
-2021_049
-2021_037
-2021_049
-2021_049
-2021_049
-2021_049
-2021_049
-2021_049
-2020_170
-2020_170
-2020_170
-2021_015
-2021_037
-2020_170
-2021_015
-2020_170
-2020_170
-2021_015
-2020_170
-2021_015
-2021_015
-2021_015
-2020_170
-2020_170
-2020_170
-2021_015
-2021_049
-2021_015
-2020_170
-2020_170
-
-821.40.63
-
-COVID-19, soutien aux cas de rigueur – O
-Elément touché
 Art. 10 al. 1
 Art. 10 al. 1a
 Art. 10 al. 2
@@ -2290,6 +2463,227 @@ Art. 13a al. 1a
 Art. 13a al. 2
 Art. 13a al. 3, a)
 Art. 13a al. 3, a)
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+
+Adoption
+01.12.2020
+01.12.2020
+08.02.2021
+01.12.2020
+08.02.2021
+08.02.2021
+08.02.2021
+15.03.2022
+01.12.2020
+01.12.2020
+01.12.2020
+08.02.2021
+04.05.2021
+08.02.2021
+01.12.2020
+01.12.2020
+16.03.2021
+16.03.2021
+01.12.2020
+08.02.2021
+08.02.2021
+16.03.2021
+04.05.2021
+01.12.2020
+08.02.2021
+04.05.2021
+01.12.2020
+01.12.2020
+16.03.2021
+04.05.2021
+08.02.2021
+08.02.2021
+08.02.2021
+16.03.2021
+04.05.2021
+04.05.2021
+08.02.2021
+04.05.2021
+08.02.2021
+08.02.2021
+04.05.2021
+08.02.2021
+08.02.2021
+08.02.2021
+08.02.2021
+08.02.2021
+08.02.2021
+04.05.2021
+04.05.2021
+16.03.2021
+04.05.2021
+
+30
+
+Entrée en
+vigueur
+01.12.2020
+01.12.2020
+12.02.2021
+01.12.2020
+12.02.2021
+12.02.2021
+12.02.2021
+03.05.2022
+01.12.2020
+01.12.2020
+01.12.2020
+12.02.2021
+14.05.2021
+12.02.2021
+01.12.2020
+01.12.2020
+05.03.2021
+05.03.2021
+01.12.2020
+12.02.2021
+12.02.2021
+05.03.2021
+14.05.2021
+01.12.2020
+12.02.2021
+14.05.2021
+01.12.2020
+01.12.2020
+05.03.2021
+14.05.2021
+12.02.2021
+12.02.2021
+12.02.2021
+05.03.2021
+14.05.2021
+14.05.2021
+12.02.2021
+14.05.2021
+12.02.2021
+12.02.2021
+14.05.2021
+12.02.2021
+12.02.2021
+12.02.2021
+12.02.2021
+12.02.2021
+12.02.2021
+14.05.2021
+14.05.2021
+05.03.2021
+14.05.2021
+
+Source (ROF depuis 2002)
+2020_170
+2020_170
+2021_015
+2020_170
+2021_015
+2021_015
+2021_015
+2022_040
+2020_170
+2020_170
+2020_170
+2021_015
+2021_049
+2021_015
+2020_170
+2020_170
+2021_037
+2021_037
+2020_170
+2021_015
+2021_015
+2021_037
+2021_049
+2020_170
+2021_015
+2021_049
+2020_170
+2020_170
+2021_037
+2021_049
+2021_015
+2021_015
+2021_015
+2021_037
+2021_049
+2021_049
+2021_015
+2021_049
+2021_015
+2021_015
+2021_049
+2021_015
+2021_015
+2021_015
+2021_015
+2021_015
+2021_015
+2021_049
+2021_049
+2021_037
+2021_049
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+Elément touché
 Art. 13a al. 3, b)
 Art. 13a al. 3, c)
 Art. 13a al. 3, c)
@@ -2305,228 +2699,8 @@ Art. 13b al. 1b
 Art. 13c
 Art. 13c al. 1
 Art. 13c al. 1
+Art. 13d
 Art. 14
-
-Type de
-modification
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-modifié
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-titre modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-modifié
-introduit
-abrogé
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-titre modifié
-
-Adoption
-16.03.2021
-16.03.2021
-01.12.2020
-08.02.2021
-08.02.2021
-16.03.2021
-04.05.2021
-01.12.2020
-08.02.2021
-04.05.2021
-01.12.2020
-01.12.2020
-16.03.2021
-04.05.2021
-08.02.2021
-08.02.2021
-08.02.2021
-16.03.2021
-04.05.2021
-04.05.2021
-08.02.2021
-04.05.2021
-08.02.2021
-08.02.2021
-04.05.2021
-08.02.2021
-08.02.2021
-08.02.2021
-08.02.2021
-08.02.2021
-08.02.2021
-04.05.2021
-04.05.2021
-16.03.2021
-04.05.2021
-04.05.2021
-16.03.2021
-04.05.2021
-16.03.2021
-04.05.2021
-04.05.2021
-04.05.2021
-08.02.2021
-16.03.2021
-16.03.2021
-04.05.2021
-04.05.2021
-08.02.2021
-16.03.2021
-04.05.2021
-04.05.2021
-
-27
-
-Entrée en
-vigueur
-05.03.2021
-05.03.2021
-01.12.2020
-12.02.2021
-12.02.2021
-05.03.2021
-14.05.2021
-01.12.2020
-12.02.2021
-14.05.2021
-01.12.2020
-01.12.2020
-05.03.2021
-14.05.2021
-12.02.2021
-12.02.2021
-12.02.2021
-05.03.2021
-14.05.2021
-14.05.2021
-12.02.2021
-14.05.2021
-12.02.2021
-12.02.2021
-14.05.2021
-12.02.2021
-12.02.2021
-12.02.2021
-12.02.2021
-12.02.2021
-12.02.2021
-14.05.2021
-14.05.2021
-05.03.2021
-14.05.2021
-14.05.2021
-05.03.2021
-14.05.2021
-05.03.2021
-14.05.2021
-14.05.2021
-14.05.2021
-12.02.2021
-05.03.2021
-05.03.2021
-14.05.2021
-14.05.2021
-12.02.2021
-05.03.2021
-14.05.2021
-14.05.2021
-
-Source (ROF depuis 2002)
-2021_037
-2021_037
-2020_170
-2021_015
-2021_015
-2021_037
-2021_049
-2020_170
-2021_015
-2021_049
-2020_170
-2020_170
-2021_037
-2021_049
-2021_015
-2021_015
-2021_015
-2021_037
-2021_049
-2021_049
-2021_015
-2021_049
-2021_015
-2021_015
-2021_049
-2021_015
-2021_015
-2021_015
-2021_015
-2021_015
-2021_015
-2021_049
-2021_049
-2021_037
-2021_049
-2021_049
-2021_037
-2021_049
-2021_037
-2021_049
-2021_049
-2021_049
-2021_015
-2021_037
-2021_037
-2021_049
-2021_049
-2021_015
-2021_037
-2021_049
-2021_049
-
-821.40.63
-
-COVID-19, soutien aux cas de rigueur – O
-Elément touché
 Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 2
@@ -2547,6 +2721,7 @@ Art. 15 al. 1b
 Art. 15 al. 1b
 Art. 15 al. 1c
 Art. 15 al. 2
+Art. 15a
 Art. 16 al. 1
 Art. 16 al. 2
 Art. 16 al. 2a
@@ -2557,33 +2732,32 @@ Art. 16a
 Art. 16a al. 1
 Art. 17
 Art. 17 al. 1
+Art. 17 al. 1
 Art. 17 al. 2, a)
 Art. 17 al. 2, a)
-Art. 17 al. 2, b)
-Art. 17 al. 2, b)
-Art. 17 al. 2, d)
-Art. 17 al. 2, e)
-Art. 17 al. 2, e)
-Art. 17 al. 2, h)
-Art. 17 al. 2, h)
-Art. 17 al. 2, i)
-Art. 17 al. 2, i)
-Art. 17 al. 2, i)
-Art. 17 al. 2, j)
-Art. 17 al. 7
-Art. 17a
-Art. 17b
-Art. 17b al. 2
-Art. 17b al. 3
-Art. 17b al. 4
-Art. 17c
-Art. 17c al. 1
 
 Type de
 modification
 modifié
 modifié
 modifié
+introduit
+abrogé
+modifié
+modifié
+introduit
+abrogé
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
 modifié
 abrogé
 modifié
@@ -2599,6 +2773,7 @@ abrogé
 introduit
 modifié
 modifié
+introduit
 introduit
 introduit
 modifié
@@ -2613,27 +2788,26 @@ titre modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-introduit
-modifié
-abrogé
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 modifié
 
 Adoption
+04.05.2021
+16.03.2021
+04.05.2021
+16.03.2021
+04.05.2021
+04.05.2021
+04.05.2021
+08.02.2021
+16.03.2021
+16.03.2021
+04.05.2021
+04.05.2021
+08.02.2021
+16.03.2021
+04.05.2021
+15.03.2022
+04.05.2021
 08.02.2021
 04.05.2021
 08.02.2021
@@ -2654,6 +2828,7 @@ Adoption
 04.05.2021
 28.06.2021
 01.12.2020
+15.03.2022
 08.02.2021
 08.02.2021
 04.05.2021
@@ -2664,32 +2839,31 @@ Adoption
 04.05.2021
 08.02.2021
 08.02.2021
+15.03.2022
 08.02.2021
 16.03.2021
-01.12.2020
-08.02.2021
-16.03.2021
-01.12.2020
-08.02.2021
-01.12.2020
-08.02.2021
-01.12.2020
-08.02.2021
-31.08.2021
-08.02.2021
-08.02.2021
-08.02.2021
-08.02.2021
-16.03.2021
-16.03.2021
-16.03.2021
-08.02.2021
-04.05.2021
 
-28
+31
 
 Entrée en
 vigueur
+14.05.2021
+05.03.2021
+14.05.2021
+05.03.2021
+14.05.2021
+14.05.2021
+14.05.2021
+12.02.2021
+05.03.2021
+05.03.2021
+14.05.2021
+14.05.2021
+12.02.2021
+05.03.2021
+14.05.2021
+03.05.2022
+14.05.2021
 12.02.2021
 14.05.2021
 12.02.2021
@@ -2710,6 +2884,7 @@ vigueur
 14.05.2021
 19.06.2021
 01.12.2020
+03.05.2022
 12.02.2021
 12.02.2021
 14.05.2021
@@ -2720,29 +2895,28 @@ vigueur
 14.05.2021
 12.02.2021
 12.02.2021
+03.05.2022
 12.02.2021
 05.03.2021
-01.12.2020
-12.02.2021
-05.03.2021
-01.12.2020
-12.02.2021
-01.12.2020
-12.02.2021
-01.12.2020
-12.02.2021
-31.08.2021
-12.02.2021
-12.02.2021
-12.02.2021
-12.02.2021
-05.03.2021
-05.03.2021
-05.03.2021
-12.02.2021
-14.05.2021
 
 Source (ROF depuis 2002)
+2021_049
+2021_037
+2021_049
+2021_037
+2021_049
+2021_049
+2021_049
+2021_015
+2021_037
+2021_037
+2021_049
+2021_049
+2021_015
+2021_037
+2021_049
+2022_040
+2021_049
 2021_015
 2021_049
 2021_015
@@ -2763,6 +2937,7 @@ Source (ROF depuis 2002)
 2021_049
 2021_074
 2020_170
+2022_040
 2021_015
 2021_015
 2021_049
@@ -2773,8 +2948,230 @@ Source (ROF depuis 2002)
 2021_049
 2021_015
 2021_015
+2022_040
 2021_015
 2021_037
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+Elément touché
+Art. 17 al. 2, b)
+Art. 17 al. 2, b)
+Art. 17 al. 2, d)
+Art. 17 al. 2, e)
+Art. 17 al. 2, e)
+Art. 17 al. 2, h)
+Art. 17 al. 2, h)
+Art. 17 al. 2, i)
+Art. 17 al. 2, i)
+Art. 17 al. 2, i)
+Art. 17 al. 2, j)
+Art. 17 al. 7
+Art. 17a
+Art. 17b
+Art. 17b al. 2
+Art. 17b al. 3
+Art. 17b al. 4
+Art. 17c
+Art. 17c al. 1
+Art. 17c al. 2
+Art. 17c al. 4
+Art. 17d
+Art. 17e
+Art. 18 al. 1
+Art. 18 al. 1
+Art. 18 al. 1, a)
+Art. 18 al. 1, b)
+Art. 18 al. 1, b)
+Art. 18 al. 1, c)
+Art. 18 al. 1, c)
+Art. 18 al. 1, d)
+Art. 18 al. 1, d)
+Art. 18 al. 3
+Art. 18 al. 4
+Art. 18 al. 4
+Art. 18a
+Art. 19 al. 2
+Art. 19 al. 2a
+Art. 19 al. 3, a)
+Art. 19 al. 3, a)
+Art. 19 al. 4
+Art. 19 al. 4
+Art. 19a
+Art. 20 al. 3
+Art. 21 al. 2
+Art. 21 al. 4
+Art. 21 al. 5
+Art. 22 al. 1
+Art. 23 al. 1
+Art. 23 al. 5
+Art. 24 al. 2
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+introduit
+modifié
+abrogé
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+introduit
+abrogé
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+
+Adoption
+01.12.2020
+08.02.2021
+16.03.2021
+01.12.2020
+08.02.2021
+01.12.2020
+08.02.2021
+01.12.2020
+08.02.2021
+31.08.2021
+08.02.2021
+08.02.2021
+08.02.2021
+08.02.2021
+16.03.2021
+16.03.2021
+16.03.2021
+08.02.2021
+04.05.2021
+16.03.2021
+16.03.2021
+04.05.2021
+15.03.2022
+08.02.2021
+04.05.2021
+08.02.2021
+08.02.2021
+04.05.2021
+08.02.2021
+04.05.2021
+08.02.2021
+04.05.2021
+08.02.2021
+04.05.2021
+31.08.2021
+15.03.2022
+15.03.2022
+15.03.2022
+08.02.2021
+15.03.2022
+08.02.2021
+15.03.2022
+08.02.2021
+08.02.2021
+04.05.2021
+04.05.2021
+04.05.2021
+08.02.2021
+08.02.2021
+01.12.2020
+08.02.2021
+
+32
+
+Entrée en
+vigueur
+01.12.2020
+12.02.2021
+05.03.2021
+01.12.2020
+12.02.2021
+01.12.2020
+12.02.2021
+01.12.2020
+12.02.2021
+31.08.2021
+12.02.2021
+12.02.2021
+12.02.2021
+12.02.2021
+05.03.2021
+05.03.2021
+05.03.2021
+12.02.2021
+14.05.2021
+05.03.2021
+05.03.2021
+14.05.2021
+03.05.2022
+12.02.2021
+14.05.2021
+12.02.2021
+12.02.2021
+14.05.2021
+12.02.2021
+14.05.2021
+12.02.2021
+14.05.2021
+12.02.2021
+14.05.2021
+31.08.2021
+03.05.2022
+03.05.2022
+03.05.2022
+12.02.2021
+03.05.2022
+12.02.2021
+03.05.2022
+12.02.2021
+12.02.2021
+14.05.2021
+14.05.2021
+14.05.2021
+12.02.2021
+12.02.2021
+01.12.2020
+12.02.2021
+
+Source (ROF depuis 2002)
 2020_170
 2021_015
 2021_037
@@ -2794,41 +3191,48 @@ Source (ROF depuis 2002)
 2021_037
 2021_015
 2021_049
+2021_037
+2021_037
+2021_049
+2022_040
+2021_015
+2021_049
+2021_015
+2021_015
+2021_049
+2021_015
+2021_049
+2021_015
+2021_049
+2021_015
+2021_049
+2021_101
+2022_040
+2022_040
+2022_040
+2021_015
+2022_040
+2021_015
+2022_040
+2021_015
+2021_015
+2021_049
+2021_049
+2021_049
+2021_015
+2021_015
+2020_170
+2021_015
 
 821.40.63
 
 COVID-19, soutien aux cas de rigueur – O
 Elément touché
-Art. 17c al. 2
-Art. 17c al. 4
-Art. 17d
-Art. 18 al. 1
-Art. 18 al. 1
-Art. 18 al. 1, a)
-Art. 18 al. 1, b)
-Art. 18 al. 1, b)
-Art. 18 al. 1, c)
-Art. 18 al. 1, c)
-Art. 18 al. 1, d)
-Art. 18 al. 1, d)
-Art. 18 al. 3
-Art. 18 al. 4
-Art. 18 al. 4
-Art. 19 al. 3, a)
-Art. 19 al. 4
-Art. 19a
-Art. 20 al. 3
-Art. 21 al. 2
-Art. 21 al. 4
-Art. 21 al. 5
-Art. 22 al. 1
-Art. 23 al. 1
-Art. 23 al. 5
-Art. 24 al. 2
 Art. 24 al. 2
 Art. 24 al. 3
 Art. 24 al. 4
 Art. 24 al. 4
+Art. 24 al. 5
 Art. 24a
 Art. 24b
 Art. 25 al. 1
@@ -2843,32 +3247,7 @@ modifié
 introduit
 introduit
 modifié
-modifié
-abrogé
-modifié
-abrogé
-modifié
-abrogé
 introduit
-abrogé
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
 introduit
 introduit
 modifié
@@ -2878,36 +3257,11 @@ modifié
 modifié
 
 Adoption
-16.03.2021
-16.03.2021
-04.05.2021
-08.02.2021
-04.05.2021
-08.02.2021
-08.02.2021
-04.05.2021
-08.02.2021
-04.05.2021
-08.02.2021
-04.05.2021
-08.02.2021
-04.05.2021
-31.08.2021
-08.02.2021
-08.02.2021
-08.02.2021
-08.02.2021
-04.05.2021
-04.05.2021
-04.05.2021
-08.02.2021
-08.02.2021
-01.12.2020
-08.02.2021
 04.05.2021
 08.02.2021
 08.02.2021
 16.03.2021
+15.03.2022
 08.02.2021
 04.05.2021
 08.02.2021
@@ -2916,40 +3270,15 @@ Adoption
 08.02.2021
 21.12.2021
 
-29
+33
 
 Entrée en
 vigueur
-05.03.2021
-05.03.2021
-14.05.2021
-12.02.2021
-14.05.2021
-12.02.2021
-12.02.2021
-14.05.2021
-12.02.2021
-14.05.2021
-12.02.2021
-14.05.2021
-12.02.2021
-14.05.2021
-31.08.2021
-12.02.2021
-12.02.2021
-12.02.2021
-12.02.2021
-14.05.2021
-14.05.2021
-14.05.2021
-12.02.2021
-12.02.2021
-01.12.2020
-12.02.2021
 14.05.2021
 12.02.2021
 12.02.2021
 05.03.2021
+03.05.2022
 12.02.2021
 14.05.2021
 12.02.2021
@@ -2959,36 +3288,11 @@ vigueur
 24.12.2021
 
 Source (ROF depuis 2002)
-2021_037
-2021_037
-2021_049
-2021_015
-2021_049
-2021_015
-2021_015
-2021_049
-2021_015
-2021_049
-2021_015
-2021_049
-2021_015
-2021_049
-2021_101
-2021_015
-2021_015
-2021_015
-2021_015
-2021_049
-2021_049
-2021_049
-2021_015
-2021_015
-2020_170
-2021_015
 2021_049
 2021_015
 2021_015
 2021_037
+2022_040
 2021_015
 2021_049
 2021_015
