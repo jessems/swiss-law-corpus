@@ -4,8 +4,8 @@ sr: "951.153"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/438"
 title: "Regolamento di organizzazione della Banca nazionale svizzera del 14 maggio 2004"
 lang: "it"
-version: "2016-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/438/20160715/it/xml/fedlex-data-admin-ch-eli-cc-2004-438-20160715-it-xml-1.xml"
+version: "2022-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/438/20220504/it/xml/fedlex-data-admin-ch-eli-cc-2004-438-20220504-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Regolamento di organizzazione<br>della Banca nazionale svizzera
 
-del 14 maggio 2004 (Stato 15 luglio 2016)
+del 14 maggio 2004 (Stato 4 maggio 2022)
 
 Approvato dal Consiglio federale il 23 giugno 2004
 
@@ -27,7 +27,7 @@ adotta il seguente regolamento:
 
 ###### Art. 1[^2] Oggetto
 
-Il presente regolamento stabilisce l’organizzazione interna della Banca nazionale svizzera (BNS), disciplina lo svolgimento dell’Assemblea generale in complemento agli articoli 34–38 LBN e regola i compiti e l’attività del Consiglio di banca, della Direzione generale, della Direzione generale allargata e del Collegio dei supplenti.
+Il presente regolamento stabilisce l’organizzazione interna della Banca nazionale svizzera (BNS), disciplina lo svolgimento dell’Assemblea generale in complemento agli articoli 34–38 LBN e regola i compiti e l’attività del Consiglio di banca, della Direzione generale, della Direzione generale allargata e del Collegio supplenti.
 
 ###### Art. 2 Relazione con altri regolamenti
 
@@ -35,63 +35,61 @@ Il regolamento di organizzazione costituisce l’ordinamento interno di base del
 
 # Sezione 2: Organizzazione interna
 
-###### Art. 3 Dipartimenti
+###### Art. 3[^3] Dipartimenti
 
 <sup>1</sup> La BNS è suddivisa in tre dipartimenti. Ogni dipartimento ha un determinato ambito di attività.
 
-<sup>2</sup> Le unità organizzative dei Dipartimenti I e III sono in maggioranza alla sede di Zurigo e quelle del Dipartimento II in maggioranza alla sede di Berna.
+<sup>2</sup> Le unità organizzative del 1° e del 3° dipartimento sono in maggioranza alla sede di Zurigo e quelle del 2° dipartimento in maggioranza alla sede di Berna.
 
-<sup>3</sup> Ogni dipartimento è diretto da un membro della Direzione generale e il Dipartimento I dal presidente della Direzione generale.
+<sup>3</sup> Ogni dipartimento è diretto da un membro della Direzione generale e il 1° dipartimento dal presidente della Direzione generale.
 
-<sup>4</sup> Ogni membro della Direzione generale ha un supplente. I membri della Direzione generale integrano i supplenti nella direzione dei rispettivi dipartimenti. I supplenti rappresentano i membri della Direzione generale in seno alla Direzione generale e sono responsabili della gestione del proprio dipartimento.[^3]
+<sup>4</sup> Ogni membro della Direzione generale ha fino a due supplenti. I membri che dispongono di due supplenti decidono da quale dei due farsi rappresentare in seno alla Direzione generale e alla Direzione generale allargata in caso di impedimento. Qualora un membro della Direzione generale dovesse mancare per un periodo prolungato o indeterminato, il Consiglio di banca decide, su proposta degli altri membri della Direzione generale, quale dei due supplenti assume la rappresentanza e la direzione del dipartimento durante il periodo di assenza.
+
+<sup>5</sup> I membri della Direzione generale integrano i supplenti nella direzione dei rispettivi dipartimenti. I supplenti sono responsabili della gestione del proprio dipartimento. La ripartizione dei compiti tra supplenti all’interno di un dipartimento è stabilita nell’ambito delle prescrizioni della Direzione generale.
+
+<sup>6</sup> È opportuno garantire una rotazione regolare dei supplenti fra i dipartimenti.
 
 ###### Art. 4[^4] Ambiti di attività
 
-<sup>1</sup> L’ambito di attività del Dipartimento I comprende: la cooperazione monetaria internazionale, le questioni economiche, nonché le questioni giuridiche e i servizi.
+<sup>1</sup> L’ambito di attività del 1° dipartimento comprende in particolare le questioni economiche, la cooperazione monetaria internazionale e la statistica.
 
-<sup>2</sup> L’ambito di attività del Dipartimento II comprende: le banconote e le monete, le finanze e i rischi, nonché la stabilità finanziaria.
+<sup>2</sup> L’ambito di attività del 2° dipartimento comprende in particolare la stabilità finanziaria nonché le banconote e le monete.
 
-<sup>3</sup> L’ambito di attività del Dipartimento III comprende: i mercati finanziari, le operazioni bancarie e l’informatica.
+<sup>3</sup> L’ambito di attività del 3° dipartimento comprende in particolare i mercati finanziari e le operazioni bancarie.
 
-###### Art. 5 Segretariato generale
+###### Art. 5[^5] Segretariato generale
 
-<sup>1</sup> Il Segretariato generale è l’organo di stato maggiore della Direzione generale e del Consiglio di banca. È diretto dal segretario generale.
+<sup>1</sup> Il Segretariato generale è l’organo di stato maggiore degli organi di vigilanza e di direzione. È diretto dal segretario generale.
 
-<sup>2</sup> Esso sottostà alla Direzione generale. Nell’ambito delle sue attività per conto dell’Assemblea generale e del Consiglio di banca esso sottostà specificamente al presidente del Consiglio di banca.
+<sup>2</sup> Il Segretariato generale sottostà alla Direzione generale. Nell’ambito delle sue attività per conto dell’Assemblea generale e del Consiglio di banca esso sottostà specificamente al presidente del Consiglio di banca.
 
-<sup>3</sup> Il Segretariato generale è aggregato amministrativamente al Dipartimento I.
+<sup>3</sup> Il Segretariato generale è aggregato amministrativamente al 1° dipartimento.
 
 ###### Art. 6 Revisione interna
 
-<sup>1</sup> La revisione interna è uno strumento indipendente di sorveglianza e di controllo dell’attività operativa della BNS. Essa sottostà al Comitato di verifica.[^5]
+<sup>1</sup> La revisione interna è uno strumento indipendente di sorveglianza e di controllo dell’attività operativa della BNS. Essa sottostà al Comitato di verifica.[^6]
 
-<sup>2</sup> La revisione interna è aggregata amministrativamente al Dipartimento I.
+<sup>2</sup> La Revisione interna è aggregata amministrativamente al 1° dipartimento.[^7]
 
-###### Art. 7[^6] Succursali e rappresentanze
+###### Art. 7[^8] Succursali e rappresentanze
 
 <sup>1</sup> Per adempiere i compiti di cui all’articolo 5 LBN, la BNS può mantenere succursali e rappresentanze in Svizzera e all’estero.
 
-<sup>2</sup> La BNS mantiene rappresentanze incaricate di osservare l’andamento dell’economia nelle rispettive regioni e di provvedervi alla trasmissione delle informazioni. I competenti delegati alle relazioni economiche regionali sottostanno al Dipartimento I.
+<sup>2</sup> La BNS mantiene rappresentanze incaricate di osservare l’andamento dell’economia nelle rispettive regioni e di provvedere alla trasmissione delle informazioni in loco. I delegati alle relazioni economiche regionali preposti a tale compito sottostanno al 1° dipartimento.[^9]
 
 # Sezione 3: Svolgimento dell’Assemblea generale
 
-###### Art. 8 Costituzione
+###### Art. 8[^10] Costituzione
 
 <sup>1</sup> La presidenza dell’Assemblea generale è esercitata dal presidente del Consiglio di banca o, in caso di impedimento, dal vicepresidente.
 
-<sup>2</sup> L’Assemblea generale designa gli scrutatori con voto palese della maggioranza assoluta degli azionisti presenti. I membri del Consiglio di banca non possono essere designati come scrutatori.
+<sup>2</sup> Il presidente dell’Assemblea generale designa le persone addette allo scrutinio.
 
-<sup>3</sup> Il verbale dell’Assemblea generale è redatto dal segretario generale o, in caso di impedimento, da un supplente.
+<sup>3</sup> Il verbale dell’Assemblea generale è redatto dal segretario generale o, in caso di impedimento, da un supplente. Si tratta di un verbale delle decisioni.
 
 <sup>4</sup> È allestito un elenco delle presenze. Esso indica il numero degli azionisti presenti e rappresentati all’Assemblea generale e il numero di azioni rappresentate.
 
-<sup>5</sup>
-
-Il verbale e l’elenco delle presenze devono essere firmati:
-
-- a. dal presidente;
-- b. dal redattore del verbale;
-- c. dagli scrutatori.
+<sup>5</sup> Il verbale e l’elenco delle presenze devono essere firmati dal presidente e dalla persona che redige il verbale.
 
 ###### Art. 9 Quorum
 
@@ -103,49 +101,49 @@ Il verbale e l’elenco delle presenze devono essere firmati:
 
 # Sezione 4: Consiglio di banca
 
-###### Art. 10[^7] Compiti
+###### Art. 10[^11] Compiti
 
-<sup>1</sup> Il Consiglio di banca esercita la vigilanza e il controllo sull’attività d’affari della BNS. Emana i regolamenti necessari per l’adempimento dei suoi compiti.[^8]
+<sup>1</sup> Il Consiglio di banca esercita la vigilanza e il controllo sull’attività d’affari della BNS. Emana i regolamenti necessari per l’adempimento dei suoi compiti.[^12]
 
 <sup>2</sup>
 
 Il Consiglio di banca:
 
-- a. stabilisce i principi di organizzazione della Banca nazionale, decide in merito alla creazione o alla soppressione di succursali, agenzie e rappresentanze; adotta regolamenti sul riconoscimento e la rappresentanza degli azionisti, sui comitati consultivi regionali, nonché sulle norme di firma giuridicamente vincolante in nome della Banca nazionale;
-- b. regola l’organizzazione della contabilità e del controllo finanziario nonché l’allestimento del piano finanziario, sorveglia l’attività della revisione interna ed esterna e valuta l’efficacia del sistema interno di controllo (SCI);
-- c.[^9] adotta il preventivo annuale e una riserva progettuale per spese impreviste e approva investimenti e spese non iscritti nel preventivo che superano i limiti di tale riserva. I nuovi progetti che comportano costi unici di oltre 5 milioni di franchi o costi ricorrenti di oltre 1 milione di franchi devono essergli sottoposti con una richiesta separata. Approva il conteggio degli attingimenti dal preventivo;
+- a.[^13] stabilisce i principi di organizzazione della Banca nazionale, decide in merito alla creazione o alla soppressione di succursali, agenzie e rappresentanze; adotta regolamenti sul riconoscimento e la rappresentanza degli azionisti, sui comitati consultivi economici regionali, nonché sulle norme di firma giuridicamente vincolante in nome della Banca nazionale;
+- b.[^14] regola l’organizzazione della contabilità e del controllo finanziario nonché l’allestimento del piano finanziario, sorveglia l’attività della revisione interna ed esterna e valuta l’efficacia del sistema di controllo interno (SCI);
+- c.[^15] adotta il preventivo annuale e una riserva progettuale per spese impreviste e approva investimenti e spese non iscritti nel preventivo che superano i limiti di tale riserva. I nuovi progetti che comportano costi unici di oltre 5 milioni di franchi o costi ricorrenti di oltre 1 milione di franchi devono essergli sottoposti con una richiesta separata. Approva il conteggio degli attingimenti dal preventivo;
 - d. approva il volume degli accantonamenti;
-- e. valuta la gestione dei rischi di credito e di mercato e sorveglia la sua attuazione. Valuta i principi del processo di investimento e ne sorveglia l’osservanza;
+- e.[^16] sorveglia la gestione dei rischi in relazione agli investimenti e valuta la governance del processo di investimento;
 - f. prende atto delle strategie di gestione delle risorse della Banca nazionale, in particolare nei settori dell’informatica, del personale e degli immobili e ne ordina il controllo periodico;
-- g.[^10] presenta, a destinazione del Consiglio federale, proposte di nomina dei membri e supplenti della Direzione generale e decide in merito all’assunzione, alla promozione e al licenziamento dei direttori e del capo della revisione interna;
-- h. stabilisce in un regolamento le indennità corrisposte ai suoi membri e la rimunerazione dei membri e supplenti della Direzione generale e stabilisce i principi di rimunerazione del personale;
-- i.[^11] esercita la vigilanza sull’attività d’affari da parte della Direzione generale allargata, in particolare per quanto riguarda l’osservanza di leggi, statuti, regolamenti e direttive (*compliance*);
+- g.[^17] elabora, a destinazione del Consiglio federale, proposte di nomina dei membri e supplenti della Direzione generale e decide in merito all’assunzione, alla promozione e al licenziamento dei direttori e del capo della Revisione interna;
+- h.[^18] stabilisce in un regolamento le indennità corrisposte ai suoi membri e la remunerazione dei membri e supplenti della Direzione generale e stabilisce i principi di remunerazione del personale;
+- i.[^19] esercita la vigilanza sull’attività d’affari da parte della Direzione generale allargata, in particolare per quanto riguarda l’osservanza di leggi, statuti, regolamenti e direttive (*compliance*);
 - j. valuta la gestione dei rischi operativi e ne sorveglia l’attuazione;
 - k. adotta il rapporto annuale di gestione e il consuntivo annuale a destinazione del Consiglio federale e dell’Assemblea generale, prepara l’Assemblea generale e ne esegue le decisioni;
 - l. approva le convenzioni in materia di distribuzione degli utili concluse con il Dipartimento federale delle finanze;
 - m. decide in merito all’aspetto delle banconote;
-- n. designa i membri dei consultori economici regionali;
-- o.[^12] emana un regolamento sugli investimenti finanziari e le operazioni finanziarie dei membri della Direzione della banca.
+- n.[^20] designa i membri dei comitati consultivi economici regionali;
+- o.[^21] emana un regolamento sugli investimenti finanziari e le operazioni finanziarie dei membri della Direzione della banca.
 
 ###### Art. 11 Comitato di verifica
 
 <sup>1</sup> Il Consiglio di banca istituisce un Comitato di verifica. Esso consta di almeno due membri del Consiglio di banca.
 
-<sup>2</sup> Esso coadiuva il Consiglio di banca in materia di vigilanza sulla contabilità e di rendiconto finanziario, come pure di osservanza delle leggi e delle disposizioni di regolazione. Il Comitato valuta l’efficacia del sistema interno di controllo (SIC) e sorveglia l’attività della revisione interna ed esterna. I compiti del Comitato di verifica sono disciplinati da un apposito regolamento.
+<sup>2</sup> Esso coadiuva il Consiglio di banca in materia di vigilanza sulla contabilità e di rendiconto finanziario, come pure di osservanza delle leggi e delle disposizioni di regolamentazione. Il Comitato valuta l’efficacia del sistema di controllo interno (SCI) e sorveglia l’attività della revisione interna ed esterna. I compiti del Comitato di verifica sono disciplinati da un apposito regolamento.[^22]
 
 ###### Art. 12 Comitato dei rischi
 
 <sup>1</sup> Il Consiglio di banca istituisce un Comitato dei rischi*.* Esso consta di almeno due membri del Consiglio di banca.
 
-<sup>2</sup> Esso coadiuva il Consiglio di banca nella valutazione e sorveglianza della gestione dei rischi e del processo di investimento. I compiti del Comitato dei rischi sono disciplinati da un apposito regolamento.[^13]
+<sup>2</sup> Esso coadiuva il Consiglio di banca nella sorveglianza della gestione dei rischi in relazione agli investimenti e nella valutazione della governance del processo di investimento. I compiti del Comitato dei rischi sono disciplinati da un apposito regolamento.[^23]
 
-###### Art. 13 Comitato di rimunerazione
+###### Art. 13[^24] Comitato di remunerazione
 
-<sup>1</sup> Il Consiglio di banca istituisce un Comitato di rimunerazione*.*Esso consta di almeno tre membri del Consiglio di banca, fra i quali il suo presidente.
+<sup>1</sup> Il Consiglio di banca istituisce un Comitato di remunerazione. Esso consta di almeno tre membri del Consiglio di banca, fra i quali il suo presidente.
 
-<sup>2</sup> Esso coadiuva il Consiglio di banca nella fissazione della politica salariale e di indennizzo della BNS e gli presenta proposte relativamente alla fissazione degli stipendi dei membri della Direzione generale e dei loro supplenti. A tale scopo esso si orienta sui principi dell’articolo 6*a* capoversi 1–6 della legge del 24 marzo 2000[^14] sul personale federale. I compiti del Comitato di rimunerazione sono disciplinati da un apposito regolamento.
+<sup>2</sup> Esso coadiuva il Consiglio di banca nella fissazione della politica retributiva della BNS e gli presenta proposte relativamente alla fissazione degli stipendi dei membri della Direzione generale e dei loro supplenti. A tale scopo esso si orienta sui principi dell’articolo 6*a* capoversi 1–6 della legge del 24 marzo 2000[^25] sul personale federale. I compiti del Comitato di remunerazione sono disciplinati da un apposito regolamento.
 
-###### Art. 14[^15] Comitato di nomina
+###### Art. 14[^26] Comitato di nomina
 
 <sup>1</sup> Il Consiglio di banca istituisce un Comitato di nomina. Il Comitato di nomina consta di almeno tre membri del Consiglio di banca, fra i quali il suo presidente.
 
@@ -158,29 +156,29 @@ Il Comitato di nomina elabora proposte di nomina di:
 
 ###### Art. 15 Diritto e obbligo di informazione
 
-<sup>1</sup> La Direzione generale trasmette al Consiglio di banca, unitamente ad un breve commento, i risultati intermedi che sono pubblicati trimestralmente, come pure i valori di riferimento del risultato annuale.[^16]
+<sup>1</sup> La Direzione generale trasmette al Consiglio di banca, unitamente ad un breve commento, i risultati intermedi che sono pubblicati trimestralmente, come pure i valori di riferimento del risultato annuale.[^27]
 
-<sup>2</sup> Su richiesta del Consiglio di banca essa gli mette a disposizione tutti i documenti necessari all’adempimento del suo compito.
+<sup>2</sup> Su richiesta essa mette a disposizione del Consiglio di banca tutti i documenti necessari all’adempimento dei suoi compiti.[^28]
 
-<sup>3</sup> Inoltre essa orienta regolarmente il Consiglio di banca sulla situazione economica, sulla situazione sul fronte dei mercati finanziari, sulla politica monetaria, sulla stabilità del sistema finanziario e sull’investimento degli attivi.[^17]
+<sup>3</sup> Inoltre, essa informa regolarmente il Consiglio di banca sulla situazione economica, sulla situazione sul fronte dei mercati finanziari, sulla politica monetaria, sulla stabilità del sistema finanziario e sull’investimento degli attivi.[^29]
 
-###### Art. 16 Sedute
+###### Art. 16[^30] Sedute
 
-<sup>1</sup> Il Consiglio di banca si riunisce di norma sei volte all’anno in seduta ordinaria. Può essere convocato in seduta straordinaria dal presidente o su richiesta di almeno tre membri.
+<sup>1</sup> Il Consiglio di banca si riunisce di norma sei volte all’anno in seduta ordinaria. Può essere convocato in seduta straordinaria dal presidente o su richiesta di almeno tre membri. Su disposizione del presidente della seduta la partecipazione alle riunioni ordinarie e straordinarie può avvenire in modalità elettronica.
 
-<sup>2</sup> È atto a deliberare se sono presenti almeno sei membri, compreso il presidente.
+<sup>2</sup> Il Consiglio di banca è atto a deliberare se sono presenti almeno sei membri, compreso il presidente della seduta.
 
-<sup>3</sup> Le decisioni sono prese alla maggioranza assoluta dei voti dei membri presenti; in caso di parità dei voti, quello del presidente conta doppio.
+<sup>3</sup> Le decisioni sono prese alla maggioranza assoluta dei voti dei membri presenti; in caso di parità dei voti, quello del presidente della seduta conta doppio.
 
-<sup>4</sup> I membri della Direzione generale partecipano di norma alle sedute del Consiglio di banca a titolo consultivo. Il Consiglio di banca può convocare specialisti alle deliberazioni.
+<sup>4</sup> I membri della Direzione generale partecipano di norma alle sedute del Consiglio di banca a titolo consultivo. Il Consiglio di banca può convocare specialisti alle consultazioni.
 
-<sup>5</sup> Nei casi urgenti le decisioni possono essere prese mediante conferenza telefonica o per via circolare. Tali decisioni sono prese alla maggioranza assoluta dei voti dei membri del Consiglio di banca. Esse devono essere iscritte nel verbale della seduta successiva.
+<sup>5</sup> In casi particolari le decisioni possono essere prese per via circolare. Tali decisioni sono prese alla maggioranza assoluta dei voti dei membri del Consiglio di banca. Esse sono iscritte nel verbale della seduta successiva.
 
-###### Art. 17 Ordine del giorno e verbale
+###### Art. 17[^31] Ordine del giorno e verbale
 
-<sup>1</sup> Il presidente del Consiglio di banca stabilisce l’ordine del giorno. Entro 10 giorni prima della seduta, ogni membro può chiedere per scritto l’iscrizione di un oggetto all’ordine del giorno. Le proposte al Consiglio di banca possono essere redatte in tedesco o in francese.
+<sup>1</sup> Il presidente della seduta del Consiglio di banca stabilisce l’ordine del giorno. Fino a 10 giorni prima della seduta, ogni membro può chiedere per scritto l’iscrizione di un oggetto all’ordine del giorno. Le proposte al Consiglio di banca possono essere redatte in tedesco o in francese.
 
-<sup>2</sup> Il verbale delle sedute del Consiglio di banca è redatto dal segretario generale o da un supplente. Esso contiene il testo delle decisioni e, trattandosi di questioni importanti, anche la relativa motivazione.
+<sup>2</sup> Il verbale delle sedute del Consiglio di banca è redatto dal segretario generale o da un supplente. Esso contiene il testo delle decisioni e, se le consultazioni riguardano questioni importanti, anche la relativa motivazione.
 
 # Sezione 5: Direzione generale
 
@@ -193,32 +191,32 @@ Il Comitato di nomina elabora proposte di nomina di:
 Oltre ai compiti enumerati all’articolo 46 capoverso 2 LBN, alla Direzione generale competono:
 
 - a. l’esame preliminare degli affari sottoposti al Consiglio di banca, fatti salvi quelli che rientrano nell’ambito di competenza della Direzione generale allargata (art. 22 cpv. 2 lett. b–d);
-- b. l’adozione di direttive di politica monetaria, comprese quelle relative alla pubblicazione di dati importanti dal profilo della politica monetaria;
+- b.[^32] l’adozione di direttive di politica monetaria, comprese quelle relative alla pubblicazione di dati rilevanti di politica monetaria;
 - c. l’adozione di direttive di politica di investimento;
-- d. l’adozione delle condizioni generali d’affari e di condizioni generali applicabili alle agenzie gestite da altre banche;
+- d.[^33] l’adozione delle condizioni generali e di condizioni generali applicabili alle agenzie gestite da altre banche;
 - e. la fissazione della strategia in materia di investimento degli attivi;
 - f. la fissazione del valore nominale delle banconote da emettere;
 - g. l’emissione e il ritiro di tipi e di serie di banconote;
 - h. la conclusione di convenzioni di prestazioni bancarie ai servizi della Confederazione;
 - i. la decisione di avviare processi (eccettuate le procedure in materia di lavoro e di pigioni).
 
-###### Art. 19 Sedute
+###### Art. 19[^34] Sedute
 
-<sup>1</sup> La Direzione generale si riunisce di norma due volte al mese in seduta ordinaria. Il presidente o il vicepresidente ne assumono la presidenza. Ogni membro può esigere la convocazione di sedute straordinarie.
+<sup>1</sup> La Direzione generale si riunisce di norma due volte al mese in seduta ordinaria. Il presidente o, in caso di impedimento, il vicepresidente ne assume la presidenza. Ogni membro può esigere la convocazione di sedute straordinarie. Su disposizione del presidente della seduta la partecipazione alle riunioni ordinarie e straordinarie può avvenire in modalità elettronica.
 
-<sup>2</sup> Gli affari che postulano una decisione devono essere oggetto di proposte scritte dei dipartimenti o del Segretariato generale prima della seduta.
+<sup>2</sup> Gli affari che postulano una decisione devono essere oggetto, prima della seduta, di proposte scritte dei dipartimenti o del Segretariato generale.
 
 <sup>3</sup> Il presidente del Consiglio di banca è autorizzato a partecipare a titolo consultivo alle sedute della Direzione generale; ne sono escluse le sedute alle quali sono elaborate e prese decisioni di politica monetaria.
 
-<sup>4</sup> La Direzione generale è atta a deliberare se sono presenti almeno due suoi membri e il supplente del membro assente. Tutte le decisioni sono prese alla maggioranza dei voti.
+<sup>4</sup> La Direzione generale è atta a deliberare se sono presenti almeno due suoi membri e il supplente designato del membro assente. Tutte le decisioni sono prese alla maggioranza dei voti.
 
-<sup>5</sup> Nei casi urgenti le decisioni possono essere prese mediante conferenza telefonica o per via circolare. Tali decisioni devono essere iscritte nel verbale della seduta successiva.
+<sup>5</sup> In casi particolari le decisioni possono essere prese per via circolare. Tali decisioni sono iscritte nel verbale della seduta successiva.
 
 ###### Art. 20 Ordine del giorno e verbale
 
-<sup>1</sup> Il presidente stabilisce l’ordine del giorno. Ogni membro può esigere che la discussione di proposte che non figurano all’ordine del giorno sia rinviata a una seduta ulteriore, eccettuati i casi urgenti.
+<sup>1</sup> Il presidente della seduta stabilisce l’ordine del giorno. Ogni membro può esigere che la discussione di proposte che non figurano all’ordine del giorno sia rinviata a una seduta ulteriore, eccettuati i casi urgenti.[^35]
 
-<sup>2</sup> Il verbale delle sedute della Direzione generale è redatto dal segretario generale o da un supplente. Esso contiene il testo delle decisioni e, trattandosi di questioni importanti, anche la relativa motivazione.
+<sup>2</sup> Il verbale delle sedute della Direzione generale è redatto dal segretario generale o da un supplente. Esso contiene il testo delle decisioni e, se le consultazioni riguardano questioni importanti, anche la relativa motivazione.[^36]
 
 <sup>3</sup> Il verbale della Direzione generale è inviato anche al presidente del Consiglio di banca.
 
@@ -228,7 +226,7 @@ Oltre ai compiti enumerati all’articolo 46 capoverso 2 LBN, alla Direzione gen
 
 La Direzione generale allargata della BNS consta dei membri della Direzione generale e dei loro supplenti.
 
-###### Art. 22[^18] Compiti
+###### Art. 22[^37] Compiti
 
 <sup>1</sup> La Direzione generale allargata emana le direttive strategiche per la gestione della BNS.
 
@@ -241,37 +239,37 @@ La Direzione generale allargata:
 - c. decide in merito all’assunzione, alla promozione e al licenziamento dei membri della direzione, ad eccezione dei direttori;
 - d. scioglie i membri della direzione dall’obbligo di tutelare il segreto di cui all’articolo 49 LBN.
 
-<sup>3</sup> La Direzione generale allargata può decidere in qualsiasi momento di trattare direttamente le questioni che, secondo l’articolo 24*b*, rientrano nelle competenze del Collegio dei supplenti.
+<sup>3</sup> La Direzione generale allargata può decidere in qualsiasi momento di trattare direttamente le questioni che, secondo l’articolo 24*b*, rientrano nelle competenze del Collegio supplenti.[^38]
 
-###### Art. 23 Sedute
+###### Art. 23[^39] Sedute
 
-<sup>1</sup> La Direzione generale allargata si riunisce di norma da quattro a sei volte all’anno. Il presidente o il vicepresidente della Direzione generale ne assume la presidenza.[^19]
+<sup>1</sup> La Direzione generale allargata si riunisce di norma da quattro a sei volte all’anno. Il presidente o, in caso di impedimento, il vicepresidente della Direzione generale assume la presidenza delle sedute. Su disposizione del presidente della seduta la partecipazione può avvenire in modalità elettronica.
 
-<sup>2</sup> Gli affari che postulano una decisione devono essere oggetto prima della seduta di proposte scritte dei dipartimenti o del Segretariato generale.
+<sup>2</sup> Gli affari che postulano una decisione devono essere oggetto, prima della seduta, di proposte scritte dei dipartimenti o del Segretariato generale.
 
 <sup>3</sup> Il presidente del Consiglio di banca è autorizzato a partecipare a titolo consultivo alle sedute della Direzione generale allargata.
 
-<sup>4</sup> La Direzione generale allargata è atta a deliberare se sono presenti almeno due membri della Direzione generale, il supplente del membro assente della Direzione generale e un ulteriore supplente. Tutte le decisioni sono prese alla maggioranza dei voti, ma abbisognano del voto di almeno due membri della Direzione generale per essere valide. In caso di parità dei voti, quelli dei membri della Direzione generale e dell’eventuale supplente del membro assente contano doppio.
+<sup>4</sup> La Direzione generale allargata è atta a deliberare se sono presenti almeno due membri della Direzione generale, il supplente designato del membro assente della Direzione generale e almeno un ulteriore supplente. Tutte le decisioni sono prese alla maggioranza dei voti dei membri presenti; i voti dei membri della Direzione generale e il voto del supplente designato del membro assente della Direzione generale contano doppio. Le decisioni necessitano dell’approvazione di almeno due membri della Direzione generale. In caso di parità dei voti, sono determinanti quelli dei membri della Direzione generale e del supplente designato del membro assente della Direzione generale.
+
+<sup>5</sup> In casi particolari le decisioni possono essere prese per via circolare. Tali decisioni sono iscritte nel verbale della seduta successiva.
 
 ###### Art. 24 Ordine del giorno e verbale
 
-<sup>1</sup> Il presidente della Direzione generale allargata stabilisce l’ordine del giorno, previa consultazione del presidente del Collegio dei supplenti. Ogni membro può esigere che la discussione di proposte che non figurano all’ordine del giorno sia rinviata a una seduta ulteriore, eccettuati i casi urgenti.[^20]
+<sup>1</sup> Il presidente della seduta della Direzione generale allargata stabilisce l’ordine del giorno, previa consultazione del presidente della seduta del Collegio supplenti. Ogni membro può esigere che la discussione di proposte che non figurano all’ordine del giorno sia rinviata a una seduta ulteriore, eccettuati i casi urgenti.[^40]
 
-<sup>2</sup> Il verbale delle sedute della Direzione generale allargata è redatto dal segretario generale o da un supplente. Esso contiene il testo delle decisioni e, trattandosi di questioni importanti, anche la relativa motivazione.
+<sup>2</sup> Il verbale delle sedute della Direzione generale allargata è redatto dal segretario generale o da un supplente. Esso contiene il testo delle decisioni e, se le consultazioni riguardano questioni importanti, anche la relativa motivazione.[^41]
 
 <sup>3</sup> Il verbale della Direzione generale allargata è inviato anche al presidente del Consiglio di banca.
 
-# Sezione 6a:[^21] Collegio dei supplenti
+# Sezione 6a:[^42] Collegio supplenti[^43]
 
-###### Art. 24a Composizione
+###### Art. 24a[^44] Composizione
 
-<sup>1</sup> Il Collegio dei supplenti (Collegio) consta dei supplenti dei membri della Direzione generale.
+<sup>1</sup> Il Collegio supplenti (Collegio) consta dei supplenti dei membri della Direzione generale.
 
-<sup>2</sup> La presidenza è esercitata per un anno. Il nuovo turno comincia all’inizio di ogni anno.
+<sup>2</sup> La presidenza è esercitata per un anno. L’avvicendamento fra i supplenti ha luogo all’inizio di ogni anno.
 
-<sup>3</sup> In caso di assenza di un membro del Collegio, la direzione del dipartimento può designare un altro membro del dipartimento, che partecipa con diritto di voto alle sedute del Collegio.
-
-###### Art. 24b[^22] Compiti
+###### Art. 24b[^45] Compiti
 
 <sup>1</sup> Il Collegio è responsabile della pianificazione e dell’attuazione delle direttive strategiche per la gestione della Banca nazionale. Esso assicura il coordinamento in tutte le questioni aziendali di importanza interdipartimentale.
 
@@ -284,19 +282,21 @@ Il Collegio:
 - c. approva i supplementi al preventivo nei limiti della riserva progettuale. Verifica il conteggio degli attingimenti dal preventivo e stila il rendiconto destinato al Consiglio di banca, incluso il rendiconto sulla riserva progettuale;
 - d. emana istruzioni e direttive sulla gestione;
 - e. decide in merito a questioni aziendali di importanza interdipartimentale concernenti l’organizzazione, gli immobili, il personale e l’informatica;
-- f. adotta le esigenze poste al sistema interno di controllo e alla gestione dei rischi operativi;
+- f.[^46] adotta le esigenze poste al sistema di controllo interno e alla gestione dei rischi operativi;
 - g. decide in merito all’assunzione, alla promozione e al licenziamento dei membri dei quadri e conferisce il diritto di firma e la procura;
 - h. scioglie i collaboratori che non sono membri della direzione dall’obbligo di tutelare il segreto di cui all’articolo 49 LBN.
 
-###### Art. 24c Sedute e decisioni
+###### Art. 24c[^47] Sedute e decisioni
 
-<sup>1</sup> Il Collegio delibera all’unanimità. Se non giunge a una decisione, il Collegio sottopone la questione, per decisione, alla Direzione generale allargata.
+<sup>1</sup> Il Collegio si riunisce di norma due volte al mese. Il presidente della seduta stabilisce l’ordine del giorno, previa consultazione dei membri del Collegio. Su disposizione del presidente della seduta la partecipazione può avvenire in modalità elettronica.
 
-<sup>2</sup> l Collegio si riunisce di norma due volte al mese. Il presidente stabilisce l’ordine del giorno, previa consultazione dei membri del Collegio.[^23]
+<sup>2</sup> Il Collegio è atto a deliberare se è presente almeno un supplente di ogni dipartimento. Il Collegio delibera all’unanimità. Se non giunge a una decisione, il Collegio sottopone la questione, per decisione, alla Direzione generale allargata.
 
-<sup>3</sup> Il verbale delle sedute del Collegio è redatto dal segretario generale supplente. Esso contiene il testo delle decisioni e, trattandosi di questioni importanti, anche la relativa motivazione.[^24]
+<sup>3</sup> In casi particolari le decisioni possono essere prese per via circolare. Tali decisioni sono iscritte nel verbale della seduta successiva.
 
-<sup>4</sup> Il presidente fa rapporto alla Direzione generale allargata. Le decisioni del Collegio sono discusse in seno alla Direzione generale allargata soltanto su espressa richiesta di un dipartimento.[^25]
+<sup>4</sup> Il verbale delle sedute del Collegio è redatto dal Segretariato generale. Esso contiene il testo delle decisioni e, se le consultazioni riguardano questioni importanti, anche la relativa motivazione.
+
+<sup>5</sup> Il presidente della seduta informa il presidente della Direzione generale in merito alle attività e alle decisioni del Collegio. Egli fa inoltre rapporto alla Direzione generale allargata. Le decisioni del Collegio sono discusse in seno alla Direzione generale allargata soltanto su espressa richiesta di un membro della Direzione generale.
 
 # Sezione 7: Altre disposizioni
 
@@ -319,11 +319,11 @@ I membri della Direzione generale sono designati come segue:
 I membri del Consiglio di banca, i membri e i supplenti della Direzione generale devono ricusarsi nel caso di affari:
 
 - a. ai quali sono personalmente interessati;
-- b. ai quali partecipano o hanno un interesse personale persone alle quali sono imparentati sino al terzo grado o affini oppure vincolati da matrimonio o convivenza;
-- c. ai quali partecipa o è interessata una persona giuridica o una società della cui amministrazione o direzione fanno parte oppure sulla quale esercitano un influsso determinante come azionista o socio;
+- b.[^48] ai quali partecipano o hanno un interesse personale persone con le quali sono imparentati sino al terzo grado o affini oppure vincolati da matrimonio o convivenza;
+- c.[^49] ai quali partecipa o è interessata una persona giuridica o una società della cui amministrazione o direzione fanno parte oppure sulla quale esercitano un influsso determinante come azionista oppure come socio;
 - d. nei quali potrebbero essere prevenuti per altri motivi.
 
-<sup>2</sup> Se la ricusazione è contestata, l’organo pertinente decide in assenza del membro in causa. In caso di parità dei voti, quello del presidente conta doppio.
+<sup>2</sup> Se la ricusazione è contestata, l’organo pertinente decide in assenza del membro in causa. In caso di parità dei voti, quello del presidente della seduta conta doppio.[^50]
 
 ###### Art. 27 Disposizioni in merito alle dimissioni dal Consiglio di banca
 
@@ -331,34 +331,60 @@ I membri del Consiglio di banca, i membri e i supplenti della Direzione generale
 
 <sup>2</sup> Se raggiungono prima di tale età la durata massima del mandato di 12 anni, essi lo depongono alla data dell’Assemblea generale ordinaria dell’anno in cui completano tale durata.
 
-<sup>3</sup> Se ritengono che le condizioni legali della loro nomina non siano più adempiute, i membri del Consiglio di banca dichiarano al presidente le loro dimissioni per la data della prossima Assemblea generale ordinaria, anche se non hanno completato il loro mandato.
+<sup>3</sup> Se ritengono che le condizioni legali della loro nomina non siano più adempiute, i membri del Consiglio di banca dichiarano al presidente le loro dimissioni per la data della successiva Assemblea generale ordinaria, anche se non hanno completato il loro mandato.[^51]
 
 ###### Art. 28 Entrata in vigore
 
 Il presente regolamento entra retroattivamente in vigore il 1° maggio 2004.
 
 [^1]: RS 951.11
-[^2]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2016, approvata dal CF il 3 giu. 2016 ed in vigore dal 15 lug. 2016 (RU 2016 2367).
-[^3]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
-[^4]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
-[^5]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
+[^2]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^3]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^4]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^5]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
 [^6]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
-[^7]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 24 ott. 2008, approvata dal CF il 19 dic. 2008 ed in vigore dal 1° gen. 2009 (RU 2009 51).
-[^8]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2016, approvata dal CF il 3 giu. 2016 ed in vigore dal 15 lug. 2016 (RU 2016 2367).
-[^9]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
-[^10]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
-[^11]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2016, approvata dal CF il 3 giu. 2016 ed in vigore dal 15 lug. 2016 (RU 2016 2367).
-[^12]: Introdotta dal n. I della Dec. del Consiglio di banca dell’8 apr. 2016, approvata dal CF il 3 giu. 2016 ed in vigore dal 15 lug. 2016 (RU 2016 2367).
-[^13]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
-[^14]: RS 172.220.1
+[^7]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^8]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
+[^9]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^10]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^11]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 24 ott. 2008, approvata dal CF il 19 dic. 2008 ed in vigore dal 1° gen. 2009 (RU 2009 51).
+[^12]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2016, approvata dal CF il 3 giu. 2016 ed in vigore dal 15 lug. 2016 (RU 2016 2367).
+[^13]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^14]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
 [^15]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
-[^16]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
-[^17]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
-[^18]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
-[^19]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
-[^20]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
-[^21]: Introdotta dal n. I della Dec. del Consiglio di banca del 24 ott. 2008, approvata dal CF il 19 dic. 2008 ed in vigore dal 1° gen. 2009 (RU 2009 51).
-[^22]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
-[^23]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
-[^24]: Introdotto dal n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
-[^25]: Introdotto dal n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
+[^16]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^17]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^18]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^19]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2016, approvata dal CF il 3 giu. 2016 ed in vigore dal 15 lug. 2016 (RU 2016 2367).
+[^20]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^21]: Introdotta dal n. I della Dec. del Consiglio di banca dell’8 apr. 2016, approvata dal CF il 3 giu. 2016 ed in vigore dal 15 lug. 2016 (RU 2016 2367).
+[^22]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^23]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^24]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^25]: RS 172.220.1
+[^26]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
+[^27]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
+[^28]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^29]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^30]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^31]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^32]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^33]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^34]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^35]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^36]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^37]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
+[^38]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^39]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^40]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^41]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^42]: Introdotta dal n. I della Dec. del Consiglio di banca del 24 ott. 2008, approvata dal CF il 19 dic. 2008 ed in vigore dal 1° gen. 2009 (RU 2009 51).
+[^43]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^44]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^45]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca dell’8 apr. 2011, approvata dal CF il 29 giu. 2011 ed in vigore dal 15 lug. 2011 (RU 2011 3285).
+[^46]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^47]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^48]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^49]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^50]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
+[^51]: Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 20 apr. 2022, approvata dal CF il 4 mag. 2022 ed in vigore dal 4 mag. 2022 (RU 2022 323).
