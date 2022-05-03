@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordonnance du 4 mars 2022 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2022-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220427/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220427-fr-xml-1.xml"
+version: "2022-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220504/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220504-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures en lien avec la situation <br>en Ukraine
 
-du 4 mars 2022 (Etat le 27 avril 2022)
+du 4 mars 2022 (Etat le 4 mai 2022)
 
 Le Conseil fédéral suisse,
 
