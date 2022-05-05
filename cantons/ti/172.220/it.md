@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2022-02-18"
-source: "https://www.lexfind.ch/tolv/213842/it"
+version: "2022-05-06"
+source: "https://www.lexfind.ch/tolv/215559/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -2554,9 +2554,9 @@ L
 
 801.100
 
-23 cpv. 1, concessione autorizzazioni al libero esercizio
+23 cpv. 1, concessione autorizzazioni al libero esercizio della
 55 cpv. 1
-della professione di psicoterapeuta
+professione di psicoterapeuta
 legge
 sanitaria in
 combinazio
@@ -2636,8 +2636,8 @@ no
 
 23 cpv. 1, misure disciplinari per violazione degli obblighi
 59 cpv. 2 e professionali da parte di un operatore esercitante
-4 legge
 la professione di psicoterapeuta
+4 legge
 sanitaria in
 combinazio
 ne con 30
@@ -4364,6 +4364,8 @@ DT
 
 DSTM/DA/DC
 
+no
+
 L
 
 723.100
@@ -4443,23 +4445,6 @@ L
 
 725.100
 
-45
-
-autorizzazione al deposito e all’abbandono del
-materiale; per altri casi speciali
-
-DT
-
-Area dell’esercizio e della
-manutenzione
-DC
-
-no
-
-L
-
-725.100
-
 46
 
 chiusura strade periodo invernale
@@ -4496,12 +4481,6 @@ chiusura strade per altri motivi:
 
 CdS
 
-L
-
-725.100
-
-49
-
 no
 
 nel contesto di manifestazioni sportive
@@ -4512,20 +4491,21 @@ nel contesto di manifestazioni ricreative
 
 Polizia
 
+L
+
+725.100
+
+49
+
 autorizzazione per scavi e costruzioni
 
 DT
-
-no
 
 Area dell’esercizio e della
 manutenzione
 
 no
 
-31
-
-172.220
 L
 
 726.100
@@ -4542,6 +4522,9 @@ Sezione della mobilità
 
 no
 
+31
+
+172.220
 L
 
 726.100
@@ -4722,11 +4705,6 @@ dell’acqua e del suolo
 Ufficio della protezione delle acque
 e dell’approvigionamento idrico
 
-32
-
-no
-
-172.220
 L
 
 833.100
@@ -4735,16 +4713,45 @@ L
 
 autorizzazione preventiva a costruire impianti di
 fognatura
-ordini di allacciamento alla rete delle canalizzazioni o
-per sistemi speciali di evacuazione e depurazione
+
+Sezione della protezione dell’aria
+dell’acqua e del suolo
+
+no
+
+32
 
 DT
 
+no
+
+172.220
 L
 
 833.100
 
 45-50
+
+ordini di allacciamento alla rete delle canalizzazioni o
+per sistemi speciali di evacuazione e depurazione
+
+Dipartimento
+
+Ufficio competente della Sezione
+no
+della protezione dell’aria dell’acqua
+e del suolo
+a) Ufficio della protezione delle
+no
+acque e dell’approvigionamento
+idrico per singoli collettori quali
+elementi di un Piano generale di
+smaltimento approvato;
+b) SPAAS per collettori al di fuori
+del criterio a), per impianti di
+depurazione pubblici, e per progetti
+generali consortili equiparabili ad un
+Piano generale di smaltimento
 
 L
 
@@ -4880,32 +4887,6 @@ e dell’approvigionamento idrico
 
 no
 
-Dipartimento
-
-Sezione della protezione dell’aria
-no
-dell’acqua e del suolo
-Ufficio competente della Sezione
-no
-della protezione dell’aria dell’acqua
-e del suolo
-a) Ufficio della protezione delle
-no
-acque e dell’approvigionamento
-idrico per singoli collettori quali
-elementi di un Piano generale di
-smaltimento approvato;
-b) SPAAS per collettori al di fuori
-del criterio a), per impianti di
-depurazione pubblici, e per progetti
-generali consortili equiparabili ad un
-Piano generale di smaltimento
-
-no
-
-33
-
-172.220
 L
 
 833.100
@@ -4921,6 +4902,11 @@ e dell’approvigionamento idrico
 
 sì
 
+no
+
+33
+
+172.220
 L
 
 833.100
@@ -5102,9 +5088,6 @@ DA
 
 no
 
-34
-
-172.220
 L
 
 922.100
@@ -5135,6 +5118,9 @@ Ufficio della caccia e della pesca
 
 no
 
+34
+
+172.220
 L
 
 922.100
@@ -5296,9 +5282,6 @@ SRU e Direzione IAS
 
 sì
 
-35
-
-172.220
 L
 
 173.100
@@ -5328,6 +5311,9 @@ SRU e Direzione IAS
 
 no
 
+35
+
+172.220
 L
 
 173.100
@@ -5477,9 +5463,6 @@ Area di gestione
 
 no
 
-36
-
-172.220
 L
 
 173.300
@@ -5489,18 +5472,6 @@ L
 concessione di gratificazioni per anzianità di servizio ai
 dipendenti dello Stato
 
-L
-
-173.300
-
-22 cpv. 2
-
-L
-
-173.300
-
-L
-
 CdS
 
 SRU / Ufficio degli stipendi e delle
@@ -5508,12 +5479,25 @@ assicurazioni e Direzione IAS
 
 sì
 
+L
+
+173.300
+
+22 cpv. 2
+
 fissazione della scadenza per il pagamento della 13.ma CdS
 mensilità
 
 DR
 
 no
+
+36
+
+172.220
+L
+
+173.300
 
 22 cpv. 2
 
@@ -5525,6 +5509,8 @@ SRU / Ufficio degli stipendi e delle
 assicurazioni e Direzione IAS
 
 sì
+
+L
 
 173.300
 
@@ -5569,8 +5555,6 @@ L
 L
 
 600.100
-
-L
 
 L
 
@@ -5626,6 +5610,8 @@ CdS
 
 no
 
+L
+
 600.100
 
 alienazione di materiale tecnico, apparecchiature
@@ -5639,11 +5625,6 @@ SL e CSI
 - fino a fr. 100'000: (valore
 d’acquisto) DR
 
-DFE
-
-37
-
-172.220
 L
 
 600.100
@@ -5651,15 +5632,15 @@ L
 fissazione dei tassi d’interesse per depositi presso lo
 Stato
 
-L
-
-600.100
-
-L
+CdS
 
 DR
 
 sì
+
+L
+
+600.100
 
 accettazione o rinuncia all’eredità per successioni senza CdS
 eredi
@@ -5667,6 +5648,13 @@ eredi
 - fino a fr. 30’000: SF, oltre DR
 
 sì
+
+DFE
+
+37
+
+172.220
+L
 
 600.100
 
@@ -5751,23 +5739,16 @@ prestazioni di manutenzione e di riparazione e
 attribuzione di mandati di consulenza tecnica per i Corpi
 pompieri, la lotta contro gli incendi e la polizia del fuoco
 
-38
-
-CdS
-
 - fino a fr. 20’000: Ufficio della difesa no
 contro gli incendi
 - fino a fr. 50’000: DR
 
-172.220
 L
 
 600.100
 
 aggiudicazione di lavori e forniture nell’ambito della
 costruzione
-
-CdS
 
 - fino a fr. 5000: SL / Direttori di
 cantiere
@@ -5776,8 +5757,13 @@ costruzione / capi progetto
 - fino a fr. 30’000: SL
 - fino a fr. 50’000: DR
 
+38
+
+CdS
+
 no
 
+172.220
 L
 
 600.100
@@ -5900,9 +5886,6 @@ SF
 
 no
 
-39
-
-172.220
 L
 
 721.100
@@ -5959,6 +5942,9 @@ Ufficio dell’energia
 
 no
 
+39
+
+172.220
 L
 
 721.100
@@ -6111,17 +6097,27 @@ controlling
 
 no
 
-40
-
-no
-
-172.220
 DL
 
 901.200
 
 4
 
+pagamento acconti e liquidazioni in relazione agli aiuti
+concessi
+
+CdS
+
+Ufficio dell’amministrazione e del
+controlling
+
+no
+
+40
+
+no
+
+172.220
 L
 
 L
@@ -6133,16 +6129,6 @@ sui cani del
 (abrogato
 BU 2009,
 121)
-
-pagamento acconti e liquidazioni in relazione agli aiuti
-concessi
-
-CdS
-
-Ufficio dell’amministrazione e del
-controlling
-
-no
 
 contravvenzioni
 
@@ -6168,6 +6154,6 @@ BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126
 BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU 2016, 19; BU 2016, 54-55;
 BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017, 337;
 BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453; BU
-2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339; BU 2021, 360; BU 2022, 43.
+2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339; BU 2021, 360; BU 2022, 43; BU 2022, 124.
 
 41
