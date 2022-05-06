@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/615"
 title: "Ordinanza dell’USAV del 15 ottobre 2021 che istituisce provvedimenti per evitare l’introduzione dell’influenza aviaria da taluni Stati membri dell’Unione europea e dall'Irlanda nel Nord"
 lang: "it"
-version: "2022-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20220423/it/xml/fedlex-data-admin-ch-eli-cc-2021-615-20220423-it-xml-1.xml"
+version: "2022-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20220507/it/xml/fedlex-data-admin-ch-eli-cc-2021-615-20220507-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce provvedimenti per evitare l’introduzione <br>dell’influenza aviaria da taluni Stati membri <br>dell’Unione europea**[^1]**
 
-del 15 ottobre 2021 (Stato 23 aprile 2022)
+del 15 ottobre 2021 (Stato 7 maggio 2022)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -66,7 +66,7 @@ Gli Stati membri dell’UE interessati nonché le zone soggette a restrizioni ne
 
 | Atto normativo di base UE | Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date di pubblicazione |
 |---|---|
-| Decisione di esecuzione (UE) 2021/641 | Decisione di esecuzione (UE) 2021/641 della Commissione, del 16 aprile 2021, relativa a misure di emergenza in relazione a focolai di influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 134 del 20 aprile 2021, pag. 166; modificata da ultimo dalla decisione di esecuzione (UE) 2022/623, GU L 115 del 13.04.2022, pag. 90. |
+| Decisione di esecuzione (UE) 2021/641 | Decisione di esecuzione (UE) 2021/641 della Commissione, del 16 aprile 2021, relativa a misure di emergenza in relazione a focolai di influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 134 del 20 aprile 2021, pag. 166; modificata da ultimo dalla decisione di esecuzione (UE) 2022/690, GU L 128 del 2.5.2022, pag. 3. |
 
 ## 2 Stati membri dell’UE interessati
 
@@ -90,11 +90,11 @@ Paesi Bassi
 
 Polonia
 
-Portogallo
-
 Romania
 
 Spagna
+
+Ungheria
 
 [^1]: Nuovo testo giusta il n. I dell’O dell’USAV del 7 apr. 2022, in vigore dal 9 apr. 2022 (RU 2022 224).
 [^2]: RS 916.40
