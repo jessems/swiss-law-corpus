@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/615"
 title: "Verordnung des BLV vom 15. Oktober 2021 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union sowie Nordirland"
 lang: "de"
-version: "2022-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20220423/de/xml/fedlex-data-admin-ch-eli-cc-2021-615-20220423-de-xml-1.xml"
+version: "2022-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20220507/de/xml/fedlex-data-admin-ch-eli-cc-2021-615-20220507-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen zur Verhinderung <br>der Einschleppung der Aviären Influenza aus bestimmten <br>Mitgliedstaaten der Europäischen Union**[^1]**
 
-vom 15. Oktober 2021 (Stand am 23. April 2022)
+vom 15. Oktober 2021 (Stand am 7. Mai 2022)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -66,7 +66,7 @@ Die betroffenen Mitgliedstaaten der EU sowie die dort festgelegten Sperrzonen we
 
 | EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse <br>mit Publikationsdaten |
 |---|---|
-| Durchführungsbeschluss (EU) 2021/641 | Durchführungsbeschluss (EU) 2021/641 der Kommission vom 16. April 2021 betreffend Sofortmassnahmen im Zusammenhang mit Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 134 vom 20. April 2021, S. 166; zuletzt geändert durch Durchführungsbeschluss (EU) 2022/623, ABl. L 115 vom 13.04.2022, S. 90 |
+| Durchführungsbeschluss (EU) 2021/641 | Durchführungsbeschluss (EU) 2021/641 der Kommission vom 16. April 2021 betreffend Sofortmassnahmen im Zusammenhang mit Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 134 vom 20. April 2021, S. 166; zuletzt geändert durch Durchführungsbeschluss (EU) 2022/690, ABl. L 128 vom 2.5.2022, S. 3. |
 
 ## 2 Betroffene Mitgliedstaaten der EU
 
@@ -88,13 +88,13 @@ Niederlande
 
 Polen
 
-Portugal
-
 Rumänien
 
 Spanien
 
 Tschechien
+
+Ungarn
 
 [^1]: Fassung gemäss Ziff. I der V des BLV vom 7. April 2022, in Kraft seit 9. April 2022 (AS 2022 224).
 [^2]: SR 916.40
