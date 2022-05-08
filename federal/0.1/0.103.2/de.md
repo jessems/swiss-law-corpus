@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Internationaler Pakt vom 16. Dezember 1966 über bürgerliche und politische Rechte"
 lang: "de"
-version: "2022-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20220124/de/xml/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20220124-de-xml-1.xml"
+version: "2022-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20220509/de/xml/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20220509-de-xml-14.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationaler Pakt <br>über bürgerliche und politische Rechte
 
 Abgeschlossen in New York am 16. Dezember 1966 <br>Von der Bundesversammlung genehmigt am 13. Dezember 1991<sup>[^1]</sup> <br>Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992 <br>In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 24. Januar 2022)
+(Stand am 9. Mai 2022)
 
 Die Vertragsstaaten dieses Paktes,
 
@@ -53,7 +53,9 @@ vereinbaren folgende Artikel:
 
 <sup>(2)</sup> Jeder Vertragsstaat verpflichtet sich, im Einklang mit seinem verfassungsmässigen Verfahren und mit den Bestimmungen dieses Paktes die erforderlichen Schritte zu unternehmen, um die gesetzgeberischen oder sonstigen Vorkehrungen zu treffen, die notwendig sind, um den in diesem Pakt anerkannten Rechten Wirksamkeit zu verleihen, soweit solche Vorkehrungen nicht bereits getroffen worden sind.
 
-<sup>(3)</sup> Jeder Vertragsstaat verpflichtet sich,
+<sup>(3)</sup>
+
+Jeder Vertragsstaat verpflichtet sich:
 
 - a) dafür Sorge zu tragen, dass jeder, der in seinen in diesem Pakt anerkannten Rechten oder Freiheiten verletzt worden ist, das Recht hat, eine wirksame Beschwerde einzulegen, selbst wenn die Verletzung von Personen begangen worden ist, die in amtlicher Eigenschaft gehandelt haben;
 - b) dafür Sorge zu tragen, dass jeder, der eine solche Beschwerde erhebt, sein Recht durch das zuständige Gerichts-, Verwaltungs- oder Gesetzgebungsorgan oder durch eine andere, nach den Rechtsvorschriften des Staates zuständige Stelle feststellen lassen kann, und den gerichtlichen Rechtsschutz auszubauen;
@@ -103,7 +105,7 @@ Niemand darf der Folter oder grausamer, unmenschlicher oder erniedrigender Behan
 
 <sup>(2)</sup> Niemand darf in Leibeigenschaft gehalten werden.
 
-- (3) a) Niemand darf gezwungen werden, Zwangs- oder Pflichtarbeit zu verrichten;
+- (3) a) Niemand darf gezwungen werden, Zwangs- oder Pflichtarbeit zu verrichten:
 - b) Buchstabe a ist nicht so auszulegen, dass er in Staaten, in denen bestimmte Straftaten mit einem mit Zwangsarbeit verbundenen Freiheitsentzug geahndet werden können, die Leistung von Zwangsarbeit auf Grund einer Verurteilung durch ein zuständiges Gericht ausschliesst;
 - c) als «Zwangs- oder Pflichtarbeit» im Sinne dieses Absatzes gilt nicht
   - i) jede nicht unter Buchstabe b genannte Arbeit oder Dienstleistung, die normalerweise von einer Person verlangt wird, der auf Grund einer rechtmässigen Gerichtsentscheidung die Freiheit entzogen oder die aus einem solchen Freiheitsentzug bedingt entlassen worden ist;
@@ -208,7 +210,9 @@ Jedermann hat das Recht, überall als rechtsfähig anerkannt zu werden.
 
 <sup>(2)</sup> Jedermann hat das Recht auf freie Meinungsäusserung; dieses Recht schliesst die Freiheit ein, ohne Rücksicht auf Staatsgrenzen Informationen und Gedankengut jeder Art in Wort, Schrift oder Druck, durch Kunstwerke oder andere Mittel eigener Wahl sich zu beschaffen, zu empfangen und weiterzugeben.
 
-<sup>(3)</sup> Die Ausübung der in Absatz 2 vorgesehenen Rechte ist mit besonderen Pflichten und einer besonderen Verantwortung verbunden. Sie kann daher bestimmten, gesetzlich vorgesehenen Einschränkungen unterworfen werden, die erforderlich sind
+<sup>(3)</sup>
+
+Die Ausübung der in Absatz 2 vorgesehenen Rechte ist mit besonderen Pflichten und einer besonderen Verantwortung verbunden. Sie kann daher bestimmten, gesetzlich vorgesehenen Einschränkungen unterworfen werden, die erforderlich sind:
 
 - a) für die Achtung der Rechte oder des Rufs anderer;
 - b) für den Schutz der nationalen Sicherheit, der öffentlichen Ordnung (ordre public), der Volksgesundheit oder der öffentlichen Sittlichkeit.
@@ -243,7 +247,7 @@ Das Recht, sich friedlich zu versammeln, wird anerkannt. Die Ausübung dieses Re
 
 ###### Art. 24
 
-(l) Jedes Kind hat ohne Diskriminierung hinsichtlich der Rasse, der Hautfarbe, des Geschlechts, der Sprache, der Religion, der nationalen oder sozialen Herkunft, des Vermögens oder der Geburt das Recht auf diejenigen Schutzmassnahmen durch seine Familie, die Gesellschaft und den Staat, die seine Rechtsstellung als Minderjähriger erfordert.
+<sup>(1)</sup> Jedes Kind hat ohne Diskriminierung hinsichtlich der Rasse, der Hautfarbe, des Geschlechts, der Sprache, der Religion, der nationalen oder sozialen Herkunft, des Vermögens oder der Geburt das Recht auf diejenigen Schutzmassnahmen durch seine Familie, die Gesellschaft und den Staat, die seine Rechtsstellung als Minderjähriger erfordert.
 
 <sup>(2)</sup> Jedes Kind muss unverzüglich nach seiner Geburt in ein Register eingetragen werden und einen Namen erhalten.
 
@@ -251,7 +255,7 @@ Das Recht, sich friedlich zu versammeln, wird anerkannt. Die Ausübung dieses Re
 
 ###### Art. 25
 
-Jeder Staatsbürger hat das Recht und die Möglichkeit, ohne Unterschied nach den in Artikel 2 genannten Merkmalen und ohne unangemessene Einschränkungen
+Jeder Staatsbürger hat das Recht und die Möglichkeit, ohne Unterschied nach den in Artikel 2 genannten Merkmalen und ohne unangemessene Einschränkungen:
 
 - a) an der Gestaltung der öffentlichen Angelegenheiten unmittelbar oder durch frei gewählte Vertreter teilzunehmen;
 - b) bei echten, wiederkehrenden, allgemeinen, gleichen und geheimen Wahlen, bei denen die freie Äusserung des Wählerwillens gewährleistet ist, zu wählen und gewählt zu werden;
@@ -352,7 +356,9 @@ Der Ausschuss gibt sich eine Geschäftsordnung, die u. a. folgende Bestimmungen 
 
 ###### Art. 40
 
-<sup>(1)</sup> Die Vertragsstaaten verpflichten sich, über die Massnahmen, die sie zur Verwirklichung der in diesem Pakt anerkannten Rechte getroffen haben, und über die dabei erzielten Fortschritte Berichte vorzulegen, und zwar
+<sup>(1)</sup>
+
+Die Vertragsstaaten verpflichten sich, über die Massnahmen, die sie zur Verwirklichung der in diesem Pakt anerkannten Rechte getroffen haben, und über die dabei erzielten Fortschritte Berichte vorzulegen, und zwar:
 
 - a) innerhalb eines Jahres nach Inkrafttreten dieses Paktes für den betreffenden Vertragsstaat,
 - b) danach jeweils auf Anforderung des Ausschusses.
@@ -486,9 +492,9 @@ Unabhängig von den Notifikationen nach Artikel 48 Absatz 5 unterrichtet der Gen
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 28. Mai 2019
+Geltungsbereich am 9. Mai 2022
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 24. Januar | 1983 B | 24. April | 1983 |
 | Ägypten* | 14. Januar | 1982 | 14. April | 1982 |
@@ -496,6 +502,7 @@ Geltungsbereich am 28. Mai 2019
 | Algerien* | 12. September | 1989 | 12. Dezember | 1989 |
 | Andorra | 22. September | 2006 | 22. Dezember | 2006 |
 | Angola | 10. Januar | 1992 B | 10. April | 1992 |
+| Antigua und Barbuda | 3. Juli | 2019 B | 3. Oktober | 2019 |
 | Äquatorialguinea | 25. September | 1987 B | 25. Dezember | 1987 |
 | Argentinien* | 8. August | 1986 | 8. November | 1986 |
 | Armenien | 23. Juni | 1993 B | 23. September | 1993 |
@@ -663,7 +670,7 @@ Geltungsbereich am 28. Mai 2019
 | Uruguay** | 1. April | 1970 | 23. März | 1976 |
 | Usbekistan | 28. September | 1995 B | 28. Dezember | 1995 |
 | Vanuatu | 21. November | 2008 | 21. Februar | 2009 |
-| Venezuela* | 10. Mai | 1978 | 10. August | 1978 |
+| Venezuela | 10. Mai | 1978 | 10. August | 1978 |
 | Vereinigte Staaten* ** | 8. Juni | 1992 | 8. September | 1992 |
 | Vereinigtes Königreich* ** | 20. Mai | 1976 | 20. August | 1976 |
 | Bermudas | 20. Mai | 1976 | 20. August | 1976 |
@@ -675,13 +682,13 @@ Geltungsbereich am 28. Mai 2019
 | Jersey | 20. Mai | 1976 | 20. August | 1976 |
 | Kaimaninseln | 20. Mai | 1976 | 20. August | 1976 |
 | Montserrat | 20. Mai | 1976 | 20. August | 1976 |
-| Pitcairn-Inseln (Ducie, Oeno, Henderson und Pitcairn) | 20. Mai | 1976 | 20. August | 1976 |
+| Pitcairn-Inseln (Ducie, Oeno, <br> Henderson und Pitcairn) | 20. Mai | 1976 | 20. August | 1976 |
 | St. Helena und Nebengebiete <br> (Ascension und Tristan da <br> Cunha) | 20. Mai | 1976 | 20. August | 1976 |
 | Turks- und Caicosinseln | 20. Mai | 1976 | 20. August | 1976 |
 | Vietnam* | 24. September | 1982 B | 24. Dezember | 1982 |
 | Zentralafrikanische Republik | 8. Mai | 1981 B | 8. August | 1981 |
 | Zypern** | 2. April | 1969 | 23. März | 1976 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Erklärung der Schweiz betreffend Anerkennung der Zuständigkeit
 
@@ -699,7 +706,7 @@ Die Verlängerung ist am 24. Januar 2022 wirksam geworden.
 
 Andere Vorbehalte und Erklärungen
 
-Schweiz**[^5]**
+Schweiz[^5]
 
 Artikel 10 Absatz 2 Buchstabe b:
 
