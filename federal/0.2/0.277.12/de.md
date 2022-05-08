@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Übereinkommen vom 10. Juni 1958 über die Anerkennung und Vollstreckung ausländischer Schiedssprüche"
 lang: "de"
-version: "2020-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20200908/de/xml/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20200908-de-xml-1.xml"
+version: "2022-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20220509/de/xml/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20220509-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1965** 795; BBl **1964** II 605
 
 Abgeschlossen in New York am 10. Juni 1958 <br>Von der Bundesversammlung genehmigt am 2. März 1965[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 1. Juni 1965 <br>In Kraft getreten für die Schweiz am 30. August 1965
 
-(Stand am 8. September 2020)
+(Stand am 9. Mai 2022)
 
 ###### Art. I
 
@@ -54,7 +54,9 @@ Zur Anerkennung und Vollstreckung, die im vorangehenden Artikel erwähnt wird, i
 
 ###### Art. V
 
-<sup>1.</sup> Die Anerkennung und Vollstreckung des Schiedsspruches darf auf Antrag der Partei, gegen die er geltend gemacht wird, nur versagt werden, wenn diese Partei der zuständigen Behörde des Landes, in dem die Anerkennung und Vollstreckung nachgesucht wird, den Beweis erbringt.
+<sup>1.</sup>
+
+Die Anerkennung und Vollstreckung des Schiedsspruches darf auf Antrag der Partei, gegen die er geltend gemacht wird, nur versagt werden, wenn diese Partei der zuständigen Behörde des Landes, in dem die Anerkennung und Vollstreckung nachgesucht wird, den Beweis erbringt:
 
 - a. dass die Parteien, die eine Vereinbarung im Sinne des Artikels II geschlossen haben, nach dem Recht, das für sie persönlich massgebend ist, in irgendeiner Hinsicht hierzu nicht fähig waren, oder dass die Vereinbarung nach dem Recht, dem die Parteien sie unterstellt haben, oder, falls die Parteien hierüber nichts bestimmt haben, nach dem Recht des Landes, in dem der Schiedsspruch ergangen ist, ungültig ist, oder
 - b. dass die Partei, gegen die der Schiedsspruch geltend gemacht wird, von der Bestellung des Schiedsrichters oder von dem schiedsrichterlichen Verfahren nicht gehörig in Kenntnis gesetzt worden ist oder dass sie aus einem anderen Grund ihre Angriffs- oder Verteidigungsmittel nicht hat geltend machen können, oder
@@ -141,7 +143,7 @@ Der Generalsekretär der Vereinten Nationen notifiziert allen in Artikel VIII be
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 8. September 2020
+Geltungsbereich am 9. Mai 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -163,6 +165,7 @@ Geltungsbereich am 8. September 2020
 | Barbados* | 16. März | 1993 B | 14. Juni | 1993 |
 | Belarus* | 15. November | 1960 | 13. Februar | 1961 |
 | Belgien* | 18. August | 1975 | 16. November | 1975 |
+| Belize* | 15. März | 2021 B | 13. Juni | 2021 |
 | Benin | 16. Mai | 1974 B | 14. August | 1974 |
 | Bhutan* | 25. September | 2014 B | 24. Dezember | 2014 |
 | Bolivien | 28. April | 1995 B | 27. Juli | 1995 |
@@ -206,6 +209,7 @@ Geltungsbereich am 8. September 2020
 | Honduras | 3. Oktober | 2000 B | 1. Januar | 2001 |
 | Indien* | 13. Juli | 1960 | 11. Oktober | 1960 |
 | Indonesien* | 7. Oktober | 1981 B | 5. Januar | 1982 |
+| Irak* | 11. November | 2021 B | 9. Februar | 2022 |
 | Iran* | 15. Oktober | 2001 B | 13. Januar | 2002 |
 | Irland* | 12. Mai | 1981 B | 10. August | 1981 |
 | Island | 24. Januar | 2002 B | 24. April | 2002 |
@@ -238,6 +242,7 @@ Geltungsbereich am 8. September 2020
 | Litauen* | 14. März | 1995 B | 12. Juni | 1995 |
 | Luxemburg* | 9. September | 1983 | 8. Dezember | 1983 |
 | Madagaskar* | 16. Juli | 1962 B | 14. Oktober | 1962 |
+| Malawi* | 4. März | 2021 B | 2. Juni | 2021 |
 | Malaysia* | 5. November | 1985 B | 3. Februar | 1986 |
 | Malediven | 17. September | 2019 B | 16. Dezember | 2019 |
 | Mali | 8. September | 1994 B | 7. Dezember | 1994 |
@@ -288,6 +293,7 @@ Geltungsbereich am 8. September 2020
 | Senegal | 17. Oktober | 1994 B | 15. Januar | 1995 |
 | Serbien* | 12. März | 2001 N | 27. April | 1992 |
 | Seychellen* | 3. Februar | 2020 B | 3. Mai | 2020 |
+| Sierra Leone* | 28. Oktober | 2020 B | 26. Januar | 2021 |
 | Simbabwe | 29. September | 1994 B | 28. Dezember | 1994 |
 | Singapur* | 21. August | 1986 B | 19. November | 1986 |
 | Slowakei* | 28. Mai | 1993 N | 1. Januar | 1993 |
@@ -306,6 +312,7 @@ Geltungsbereich am 8. September 2020
 | Tschechische Republik* | 30. September | 1993 N | 1. Januar | 1993 |
 | Tunesien* | 17. Juli | 1967 B | 15. Oktober | 1967 |
 | Türkei* | 2. Juli | 1992 B | 30. September | 1992 |
+| Turkmenistan* | 4. Mai | 2022 B | 2. August | 2022 |
 | Uganda* | 12. Februar | 1992 B | 12. Mai | 1992 |
 | Ukraine* | 10. Oktober | 1960 | 8. Januar | 1961 |
 | Ungarn* | 5. März | 1962 B | 3. Juni | 1962 |
@@ -326,9 +333,9 @@ Geltungsbereich am 8. September 2020
 | Vietnam* | 12. September | 1995 B | 11. Dezember | 1995 |
 | Zentralafrikanische Republik* | 15. Oktober | 1962 B | 13. Januar | 1963 |
 | Zypern* | 29. Dezember | 1980 B | 29. März | 1981 |
-| * Vorbehalte und Erklärungen. ** Einwendungen. Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen. ** Einwendungen. Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 1965 793
 [^2]: SR 0.277.11
-[^3]: [BS 12 392. AS 46 688, AS 2005 1513. AS 2009 4239].
+[^3]: [BS 12 392. AS 46 688; AS 2005 1513. AS 2009 4239].
 [^4]: SR 0.193.501

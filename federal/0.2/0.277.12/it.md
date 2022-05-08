@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Convenzione del 10 giugno 1958 concernente il riconoscimento e l'esecuzione delle sentenze arbitrali estere"
 lang: "it"
-version: "2020-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20200908/it/xml/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20200908-it-xml-1.xml"
+version: "2022-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20220509/it/xml/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20220509-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione <br>concernente il riconoscimento e l’esecuzione <br>delle sentenze arbitrali estere
 
-Conchiusa a Nuova York il l0 giugno 1958
+Conchiusa a Nuova York il l0 giugno 1958<br>Approvata dall’Assemblea federale il 2 marzo 1965[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il l° giugno 1965<br>Entrata in vigore per la Svizzera il 30 agosto 1965
 
-Approvata dall’Assemblea federale il 2 marzo 1965[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il l° giugno 1965
-
-Entrata in vigore per la Svizzera il 30 agosto 1965
-
-(Stato 8 settembre 2020)
+(Stato 9 maggio 2022)
 
 ###### Art. I
 
@@ -151,7 +145,7 @@ Il Segretario generale dell’Organizzazione delle Nazioni Unite deve notificare
 
 *(Seguono le firme)*
 
-Campo d’applicazione l’8 settembre 2020
+Campo d’applicazione il 9 maggio 2022
 
 | Stati partecipanti | Ratifica Adesione (A) Successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -173,6 +167,7 @@ Campo d’applicazione l’8 settembre 2020
 | Barbados<sup>*</sup> | 16 marzo | 1993 A | 14 giugno | 1993 |
 | Belarus<sup>*</sup> | 15 novembre | 1960 | 13 febbraio | 1961 |
 | Belgio<sup>*</sup> | 18 agosto | 1975 | 16 novembre | 1975 |
+| Belize<sup>*</sup> | 15 marzo | 2021 A | 13 giugno | 2021 |
 | Benin | 16 maggio | 1974 A | 14 agosto | 1974 |
 | Bhutan<sup>*</sup> | 25 settembre | 2014 A | 24 dicembre | 2014 |
 | Bolivia | 28 aprile | 1995 A | 27 luglio | 1995 |
@@ -235,6 +230,7 @@ Campo d’applicazione l’8 settembre 2020
 | India<sup>*</sup> | 13 luglio | 1960 | 11 ottobre | 1960 |
 | Indonesia<sup>*</sup> | 7 ottobre | 1981 A | 5 gennaio | 1982 |
 | Iran<sup>*</sup> | 15 ottobre | 2001 A | 13 gennaio | 2002 |
+| Iraq<sup>*</sup> | 11 novembre | 2021 A | 9 febbraio | 2022 |
 | Irlanda<sup>*</sup> | 12 maggio | 1981 A | 10 agosto | 1981 |
 | Islanda | 24 gennaio | 2002 A | 24 aprile | 2002 |
 | Isole Marshall | 21 dicembre | 2006 A | 21 marzo | 2007 |
@@ -254,6 +250,7 @@ Campo d’applicazione l’8 settembre 2020
 | Lussemburgo<sup>*</sup> | 9 settembre | 1983 | 8 dicembre | 1983 |
 | Macedonia del Nord | 10 marzo | 1994 S | 17 novembre | 1991 |
 | Madagascar<sup>*</sup> | 16 luglio | 1962 A | 14 ottobre | 1962 |
+| Malawi<sup>*</sup> | 4 marzo | 2021 A | 2 giugno | 2021 |
 | Malaysia<sup>*</sup> | 5 novembre | 1985 A | 3 febbraio | 1986 |
 | Maldive | 17 settembre | 2019 A | 16 dicembre | 2019 |
 | Mali | 8 settembre | 1994 A | 7 dicembre | 1994 |
@@ -308,6 +305,7 @@ Campo d’applicazione l’8 settembre 2020
 | Seicelle<sup>*</sup> | 3 febbraio | 2020 A | 3 maggio | 2020 |
 | Senegal | 17 ottobre | 1994 A | 15 gennaio | 1995 |
 | Serbia<sup>*</sup> | 12 marzo | 2001 S | 27 aprile | 1992 |
+| Sierra Leone<sup>*</sup> | 28 ottobre | 2020 A | 26 gennaio | 2021 |
 | Singapore<sup>*</sup> | 21 agosto | 1986 A | 19 novembre | 1986 |
 | Siria | 9 marzo | 1959 A | 7 giugno | 1959 |
 | Slovacchia<sup>*</sup> | 28 maggio | 1993 S | 1° gennaio | 1993 |
@@ -327,6 +325,7 @@ Campo d’applicazione l’8 settembre 2020
 | Trinidad e Tobago<sup>*</sup> | 14 febbraio | 1966 A | 15 maggio | 1966 |
 | Tunisia<sup>*</sup> | 17 luglio | 1967 A | 15 ottobre | 1967 |
 | Turchia<sup>*</sup> | 2 luglio | 1992 A | 30 settembre | 1992 |
+| Turkmenistan<sup>*</sup> | 4 maggio | 2022 A | 2 agosto | 2022 |
 | Ucraina<sup>*</sup> | 10 ottobre | 1960 | 8 gennaio | 1961 |
 | Uganda<sup>*</sup> | 12 febbraio | 1992 A | 12 maggio | 1992 |
 | Ungheria<sup>*</sup> | 5 marzo | 1962 A | 3 giugno | 1962 |
@@ -336,7 +335,7 @@ Campo d’applicazione l’8 settembre 2020
 | Vietnam<sup>*</sup> | 12 settembre | 1995 A | 11 dicembre | 1995 |
 | Zambia | 14 marzo | 2002 A | 12 giugno | 2002 |
 | Zimbabwe | 29 settembre | 1994 A | 28 dicembre | 1994 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), <br>Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), <br>Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 1965 791
 [^2]: RU 1982 1496
