@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti civili e politici"
 lang: "it"
-version: "2022-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20220124/it/xml/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20220124-it-xml-1.xml"
+version: "2022-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20220509/it/xml/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20220509-it-xml-14.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ RU **1993** 750; FF **1991** I 925
 
 Traduzione
 
-Patto internazionale<br>relativo ai diritti civili e politici
+Patto internazionale <br>relativo ai diritti civili e politici
 
-Concluso a Nuova York il 16 dicembre 1966<br>Approvato dall’Assemblea federale il 13 dicembre 1991[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992<br>Entrato in vigore per la Svizzera il 18 settembre 1992
+Concluso a Nuova York il 16 dicembre 1966 <br>Approvato dall’Assemblea federale il 13 dicembre 1991[^1] <br>Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992 <br>Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 24 gennaio 2022)
+(Stato 9 maggio 2022)
 
 Gli Stati parti del presente Patto,
 
@@ -260,7 +260,7 @@ Ogni cittadino ha il diritto, e deve avere la possibilità, senza alcuna delle d
 
 - a) di partecipare alla direzione degli affari pubblici, personalmente o attraverso rappresentanti liberamente scelti;
 - b) di votare e di essere eletto, nel corso di elezioni periodiche, veritiere, effettuate a suffragio universale ed eguale, ed a voto segreto, che garantiscano la libera espressione della volontà degli elettori;
-- c) di accedere, in condizioni generali di eguaglianza, ai pubblici impieghi dei proprio Paese.
+- c) di accedere, in condizioni generali di eguaglianza, ai pubblici impieghi del proprio Paese.
 
 ###### Art. 26
 
@@ -464,7 +464,7 @@ Nessuna disposizione del presente Patto può essere interpretata in senso lesivo
 
 ###### Art. 49
 
-l. Il presente Patto entrerà in vigore tre mesi dopo la data del deposito presso il Segretario generale delle Nazioni Unite del trentacinquesimo strumento di ratifica o di adesione.
+<sup>1.</sup> Il presente Patto entrerà in vigore tre mesi dopo la data del deposito presso il Segretario generale delle Nazioni Unite del trentacinquesimo strumento di ratifica o di adesione.
 
 <sup>2.</sup> Per ognuno degli Stati che ratificheranno il presente Patto o vi aderiranno successivamente al deposito dei trentacinquesimo strumento di ratifica o di adesione, il Patto medesimo entrerà in vigore tre mesi dopo la data del deposito, da parte di tale Stato, dei suo strumento di ratifica o di adesione.
 
@@ -495,15 +495,16 @@ Indipendentemente dalle notifiche effettuate ai sensi dei paragrafo 5 dell’art
 
 (Seguono le firme)
 
-Campo d’applicazione il 28 maggio 2019
+Campo d’applicazione il 9 maggio 2022
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 24 gennaio | 1983 A | 24 aprile | 1983 |
 | Albania | 4 ottobre | 1991 A | 4 gennaio | 1992 |
 | Algeria<sup>*</sup> | 12 settembre | 1989 | 12 dicembre | 1989 |
 | Andorra | 22 settembre | 2006 | 22 dicembre | 2006 |
 | Angola | 10 gennaio | 1992 A | 10 aprile | 1992 |
+| Antigua e Barbuda | 3 luglio | 2019 A | 3 ottobre | 2019 |
 | Argentina<sup>*</sup> | 8 agosto | 1986 | 8 novembre | 1986 |
 | Armenia | 23 giugno | 1993 A | 23 settembre | 1993 |
 | Australia<sup>* **</sup> | 13 agosto | 1980 | 13 novembre | 1980 |
@@ -622,7 +623,7 @@ Campo d’applicazione il 28 maggio 2019
 | Paesi Bassi | 11 dicembre | 1978 | 11 marzo | 1979 |
 | Aruba | 11 dicembre | 1978 | 11 marzo | 1979 |
 | Curaçao | 11 dicembre | 1978 | 11 marzo | 1979 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 11 dicembre | 1978 | 11 marzo | 1979 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 11 dicembre | 1978 | 11 marzo | 1979 |
 | Sint Maarten | 11 dicembre | 1978 | 11 marzo | 1979 |
 | Pakistan<sup>* **</sup> | 23 giugno | 2010 | 23 settembre | 2010 |
 | Palestina | 2 aprile | 2014 A | 2 luglio | 2014 |
@@ -644,8 +645,8 @@ Campo d’applicazione il 28 maggio 2019
 | Isole Vergini britanniche | 20 maggio | 1976 | 20 agosto | 1976 |
 | Jersey | 20 maggio | 1976 | 20 agosto | 1976 |
 | Montserrat | 20 maggio | 1976 | 20 agosto | 1976 |
-| Sant’Elena e dipendenze<br> (Ascension e Tristan da<br> Cunha) | 20 maggio | 1976 | 20 agosto | 1976 |
-| gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn) | 20 maggio | 1976 | 20 agosto | 1976 |
+| Sant’Elena e dipendenze <br> (Ascension e Tristan da <br> Cunha) | 20 maggio | 1976 | 20 agosto | 1976 |
+| gruppo Pitcairn (Ducie, Oeno, <br> Henderson e Pitcairn) | 20 maggio | 1976 | 20 agosto | 1976 |
 | Rep. Centrafricana | 8 maggio | 1981 A | 8 agosto | 1981 |
 | Romania<sup>* **</sup> | 9 dicembre | 1974 | 23 marzo | 1976 |
 | Ruanda | 16 aprile | 1975 A | 23 marzo | 1976 |
@@ -685,12 +686,12 @@ Campo d’applicazione il 28 maggio 2019
 | Uruguay<sup>**</sup> | 1° aprile | 1970 | 23 marzo | 1976 |
 | Uzbekistan | 28 settembre | 1995 A | 28 dicembre | 1995 |
 | Vanuatu | 21 novembre | 2008 | 21 febbraio | 2009 |
-| Venezuela<sup>*</sup> | 10 maggio | 1978 | 10 agosto | 1978 |
+| Venezuela | 10 maggio | 1978 | 10 agosto | 1978 |
 | Vietnam<sup>*</sup> | 24 settembre | 1982 A | 24 dicembre | 1982 |
 | Yemen<sup>*</sup> | 9 febbraio | 1987 A | 9 maggio | 1987 |
 | Zambia | 10 aprile | 1984 A | 10 luglio | 1984 |
 | Zimbabwe* | 13 maggio | 1991 A | 13 agosto | 1991 |
-| <sup>*</sup> Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto le riserve e le dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazio-nali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Rinnovo della dichiarazione della Svizzera in merito al riconoscimento della competenza del Comitato dei diritti dell’uomo in virtù dell’articolo 41
 
@@ -702,9 +703,9 @@ Conformemente al paragrafo 1 dell’articolo 41 del Patto, il 24 gennaio 2022 la
 
 Altre riserve e dichiarazioni
 
-Svizzera**[^5]**
+Svizzera[^5]
 
-Articolo 10 paragrafo 2 lettera b*[^6]*
+Articolo 10 paragrafo 2 lettera b[^6]
 
 ...
 
@@ -712,15 +713,15 @@ Articolo 12 paragrafo 1
 
 Il diritto di circolare e di scegliere liberamente la propria residenza è applicabile con riserva delle disposizioni della legislazione federale sugli stranieri, secondo cui i permessi di soggiorno e di domicilio sono validi soltanto per il Cantone che li ha concessi.
 
-Articolo 14 paragrafo 1*[^7]*
+Articolo 14 paragrafo 1[^7]
 
 ...
 
-Articolo 14 paragrafo 3 lettere d e f*[^8]*
+Articolo 14 paragrafo 3 lettere d e f[^8]
 
 ...
 
-Articolo 14 paragrafo 5*[^9]*
+Articolo 14 paragrafo 5[^9]
 
 ...
 
