@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Pacte international du 16 décembre 1966 relatif aux droits civils et politiques"
 lang: "fr"
-version: "2022-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20220124/fr/xml/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20220124-fr-xml-1.xml"
+version: "2022-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20220509/fr/xml/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20220509-fr-xml-14.xml"
 format: "akn"
 ---
 
@@ -15,17 +15,11 @@ RO **1993** 750; FF **1991** I 1129
 
 Texte original
 
-Pacte international<br>relatif aux droits civils et politiques
+Pacte international <br>relatif aux droits civils et politiques
 
-Conclu à New York le 16 décembre 1966
+Conclu à New York le 16 décembre 1966 <br>Approuvé par l’Assemblée fédérale le 13 décembre 1991[^1] <br>Instrument d’adhésion déposé par la Suisse le 18 juin 1992 <br>Entré en vigueur pour la Suisse le 18 septembre 1992
 
-Approuvé par l’Assemblée fédérale le 13 décembre 1991[^1]
-
-Instrument d’adhésion déposé par la Suisse le 18 juin 1992
-
-Entré en vigueur pour la Suisse le 18 septembre 1992
-
-(Etat le 24 janvier 2022)
+(État le 9 mai 2022)
 
 Les États parties au présent Pacte,
 
@@ -396,7 +390,8 @@ Tout État partie au présent Pacte peut, en vertu du présent article, déclare
   Le Comité doit présenter un rapport dans un délai de douze mois à compter du jour où il a reçu la notification visée à l’al. b:
   - i) si une solution a pu être trouvée conformément aux dispositions de l’alinéa e, le Comité se borne, dans son rapport, à un bref exposé des faits et de la solution intervenue,
   - ii) si une solution n’a pu être trouvée conformément aux dispositions de l’alinéa e, le Comité se borne, dans son rapport, à un bref exposé des faits; le texte des observations écrites et le procès-verbal des observations orales présentées par les États parties intéressés sont joints au rapport.
-- Pour chaque affaire, le rapport est communiqué aux États parties intéressés.
+
+Pour chaque affaire, le rapport est communiqué aux États parties intéressés.
 
 <sup>2.</sup> Les dispositions du présent article entreront en vigueur lorsque dix États parties au présent Pacte auront fait la déclaration prévue au paragraphe 1 du présent article. Ladite déclaration est déposée par l’État partie auprès du Secrétaire général de l’Organisation des Nations Unies, qui en communique copie aux autres États parties. Une déclaration peut être retirée à tout moment au moyen d’une notification adressée au Secrétaire général. Ce retrait est sans préjudice de l’examen de toute question qui fait l’objet d’une communication déjà transmise en vertu du présent article; aucune autre communication d’un État partie ne sera reçue après que le Secrétaire général aura reçu notification du retrait de la déclaration, à moins que l’État partie intéressé n’ait fait une nouvelle déclaration.
 
@@ -499,9 +494,9 @@ Indépendamment des notifications prévues au par. 5 de l’art. 48, le Secréta
 
 (Suivent les signatures)
 
-Champ d’application le 28 mai 2019
+Champ d’application le 9 mai 2022
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 24 janvier | 1983 A | 24 avril | 1983 |
 | Afrique du Sud* | 10 décembre | 1998 | 10 mars | 1999 |
@@ -510,6 +505,7 @@ Champ d’application le 28 mai 2019
 | Allemagne* ** | 17 décembre | 1973 | 3 janvier | 1976 |
 | Andorre | 22 septembre | 2006 | 22 décembre | 2006 |
 | Angola | 10 janvier | 1992 A | 10 avril | 1992 |
+| Antigua-et-Barbuda | 3 juillet | 2019 A | 3 octobre | 2019 |
 | Argentine* | 8 août | 1986 | 8 novembre | 1986 |
 | Arménie | 23 juin | 1993 A | 23 septembre | 1993 |
 | Australie* ** | 13 août | 1980 | 13 novembre | 1980 |
@@ -689,12 +685,12 @@ Champ d’application le 28 mai 2019
 | Ukraine* | 12 novembre | 1973 | 23 mars | 1976 |
 | Uruguay** | 1<sup>er</sup> avril | 1970 | 23 mars | 1976 |
 | Vanuatu | 21 novembre | 2008 | 21 février | 2009 |
-| Venezuela* | 10 mai | 1978 | 10 août | 1978 |
+| Venezuela | 10 mai | 1978 | 10 août | 1978 |
 | Vietnam* | 24 septembre | 1982 A | 24 décembre | 1982 |
 | Yémen* | 9 février | 1987 A | 9 mai | 1987 |
 | Zambie | 10 avril | 1984 A | 10 juillet | 1984 |
 | Zimbabwe* | 13 mai | 1991 A | 13 août | 1991 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Renouvellement de la déclaration de la Suisse reconnaissant la compétence du Comité des droits de l’homme en vertu de l’art. 41
 
