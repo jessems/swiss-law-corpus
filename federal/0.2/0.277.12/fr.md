@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Convention du 10 juin 1958 pour la reconnaissance et l'exécution des sentences arbitrales étrangères"
 lang: "fr"
-version: "2020-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20200908/fr/xml/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20200908-fr-xml-1.xml"
+version: "2022-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20220509/fr/xml/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20220509-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 1<sup>er</sup> juin 1965
 
 Entrée en vigueur pour la Suisse le 30 août 1965
 
-(Etat le 8 septembre 2020)
+(Etat le 9 mai 2022)
 
 ###### Art. I
 
@@ -151,7 +151,7 @@ Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous
 
 (Suivent les signatures)
 
-Champ d’application le 8 septembre 2020
+Champ d’application le 9 mai 2022
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -175,6 +175,7 @@ Champ d’application le 8 septembre 2020
 | Barbade* | 16 mars | 1993 A | 14 juin | 1993 |
 | Bélarus* | 15 novembre | 1960 | 13 février | 1961 |
 | Belgique* | 18 août | 1975 | 16 novembre | 1975 |
+| Belize<sup>*</sup> | 15 mars | 2021 A | 13 juin | 2021 |
 | Bénin | 16 mai | 1974 A | 14 août | 1974 |
 | Bhoutan* | 25 septembre | 2014 A | 24 décembre | 2014 |
 | Bolivie | 28 avril | 1995 A | 27 juillet | 1995 |
@@ -235,6 +236,7 @@ Champ d’application le 8 septembre 2020
 | Inde* | 13 juillet | 1960 | 11 octobre | 1960 |
 | Indonésie* | 7 octobre | 1981 A | 5 janvier | 1982 |
 | Iran* | 15 octobre | 2001 A | 13 janvier | 2002 |
+| Iraq<sup>*</sup> | 11 novembre | 2021 A | 9 février | 2022 |
 | Irlande* | 12 mai | 1981 A | 10 août | 1981 |
 | Islande | 24 janvier | 2002 A | 24 avril | 2002 |
 | Israël* | 5 janvier | 1959 | 7 juin | 1959 |
@@ -257,6 +259,7 @@ Champ d’application le 8 septembre 2020
 | Macédoine du Nord | 10 mars | 1994 S | 17 novembre | 1991 |
 | Madagascar* | 16 juillet | 1962 A | 14 octobre | 1962 |
 | Malaisie* | 5 novembre | 1985 A | 3 février | 1986 |
+| Malawi<sup>*</sup> | 4 mars | 2021 A | 2 juin | 2021 |
 | Maldives | 17 septembre | 2019 A | 16 décembre | 2019 |
 | Mali | 8 septembre | 1994 A | 7 décembre | 1994 |
 | Malte* | 22 juin | 2000 A | 20 septembre | 2000 |
@@ -315,6 +318,7 @@ Champ d’application le 8 septembre 2020
 | Sénégal | 17 octobre | 1994 A | 15 janvier | 1995 |
 | Serbie* | 12 mars | 2001 S | 27 avril | 1992 |
 | Seychelles* | 3 février | 2020 A | 3 mai | 2020 |
+| Sierra Leone<sup>*</sup> | 28 octobre | 2020 A | 26 janvier | 2021 |
 | Singapour* | 21 août | 1986 A | 19 novembre | 1986 |
 | Slovaquie* | 28 mai | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 6 juillet | 1992 S | 25 juin | 1991 |
@@ -329,6 +333,7 @@ Champ d’application le 8 septembre 2020
 | Tonga* | 12 juin | 2020 A | 10 septembre | 2020 |
 | Trinité-et-Tobago* | 14 février | 1966 A | 15 mai | 1966 |
 | Tunisie* | 17 juillet | 1967 A | 15 octobre | 1967 |
+| Turkménistan<sup>*</sup> | 4 mai | 2022 A | 2 août | 2022 |
 | Turquie* | 2 juillet | 1992 A | 30 septembre | 1992 |
 | Ukraine* | 10 octobre | 1960 | 8 janvier | 1961 |
 | Uruguay | 30 mars | 1983 A | 28 juin | 1983 |
