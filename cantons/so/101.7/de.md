@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "101.7"
 title: "Verordnung 2 über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19"
 lang: "de"
-version: "2022-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/101.7/versions/5289/show_as_json"
+version: "2022-05-10"
+source: "https://bgs.so.ch/api/de/texts_of_law/101.7/versions/5290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33849"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung 2 über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Cov
 
 (HFV 2020)
 
-Vom 22.02.2022 (Stand 01.05.2022)
+Vom 22.02.2022 (Stand 10.05.2022)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -175,7 +175,7 @@ beschliesst:
 
 <sup>1</sup> Für die Berechnung der bedingten Gewinnbeteiligung nach Artikel 12 Absatz 1<sup>septies</sup> des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) vom 25. September 2020[^8] massgeblich ist der steuerbare Jahresgewinn 2021 vor Verlustverrechnung, der sinngemäss nach den Artikeln 58 – 67 des Bundesgesetzes vom 14. Dezember 1990[^9] über die direkte Bundessteuer ermittelt wird. Vom steuerbaren Jahresgewinn abziehbar ist ausschliesslich ein im Geschäftsjahr 2020 entstandener steuerlich massgeblicher Verlust.\*
 
-<sup>2</sup> Aussergewöhnliche Positionen in den Jahresrechnungen 2020 und 2021 können bei der Berechnung der bedingten Gewinnbeteiligung korrigiert werden, soweit sie sich nicht im Rahmen der Vorjahre 2018 und 2019 bewegen oder den steuerbaren Gewinn unzulässig mindern. Als aussergewöhnliche Positionen fallen insbesondere der Eigenlohn von Selbständigerwerbenden sowie Arbeitgeber-Beitragsreserven in Betracht. Eine Korrektur ist auch zugunsten des Unternehmens möglich.\*
+<sup>2</sup> …\*
 
 # 5. Verfahren
 
@@ -293,6 +293,7 @@ GS 2022, 5
 | 05.04.2022 | 06.04.2022 | § 28 Abs. 1, b) | geändert | GS 2022, 10 |
 | 05.04.2022 | 06.04.2022 | § 28 Abs. 1, c) | geändert | GS 2022, 10 |
 | 26.04.2022 | 01.05.2022 | § 17 Abs. 2 | geändert | GS 2022, 11 |
+| 09.05.2022 | 10.05.2022 | § 17 Abs. 2 | aufgehoben | GS 2022, 12 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -305,6 +306,7 @@ GS 2022, 5
 | § 17 Abs. 1 | 05.04.2022 | 06.04.2022 | geändert | GS 2022, 10 |
 | § 17 Abs. 2 | 05.04.2022 | 06.04.2022 | eingefügt | GS 2022, 10 |
 | § 17 Abs. 2 | 26.04.2022 | 01.05.2022 | geändert | GS 2022, 11 |
+| § 17 Abs. 2 | 09.05.2022 | 10.05.2022 | aufgehoben | GS 2022, 12 |
 | § 20 Abs. 3 | 05.04.2022 | 06.04.2022 | geändert | GS 2022, 10 |
 | § 21 Abs. 1<sup>bis</sup> | 05.04.2022 | 06.04.2022 | eingefügt | GS 2022, 10 |
 | § 28 Abs. 1, b) | 05.04.2022 | 06.04.2022 | geändert | GS 2022, 10 |
