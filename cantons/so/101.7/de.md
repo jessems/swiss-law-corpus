@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "101.7"
 title: "Verordnung 2 über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215440/de"
+version: "2022-05-10"
+source: "https://www.lexfind.ch/tolv/237891/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33849"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung 2 über
 Härtefallmassnahmen für Unternehmen
 im Zusammenhang mit Covid-19 (HFV
 2020)
-Vom 22. Februar 2022 (Stand 1. Mai 2022)
+Vom 22. Februar 2022 (Stand 10. Mai 2022)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 12 f. des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19Epidemie (Covid-19-Gesetz) vom 25. September 20201), die Verordnung
@@ -31,8 +31,7 @@ Zweck
 Diese Verordnung bezweckt die Bereitstellung von finanziellen Mitteln
 zur Unterstützung von Unternehmen, welche aufgrund der Natur ihrer
 wirtschaftlichen Tätigkeit von den vom Bund angeordneten Massnahmen
-zur Bekämpfung von Covid-19 im Sinne eines Härtefalls betroffen sind
-sowie die Sicherstellung der Missbrauchsbekämpfung mit geeigneten Mitteln.
+zur Bekämpfung von Covid-19 im Sinne eines Härtefalls betroffen sind sowie die Sicherstellung der Missbrauchsbekämpfung mit geeigneten Mitteln.
 
 2. Zuständigkeiten
 § 2
@@ -73,9 +72,9 @@ die Missbrauchskontrolle betreffend Härtefallbeiträge.
 2
 Das Volkswirtschaftsdepartement wird bei der Erfüllung seiner Aufgaben
 gemäss dieser Verordnung insbesondere unterstützt vom Steueramt, von
-der Fachstelle Standortförderung, vom Amt für Wirtschaft und Arbeit betreffend Arbeitslosenkasse und Arbeitsinspektorat, vom Amt für Finanzen
-betreffend kantonales Einwohnerregister, Auszahlung und Rechtsinkasso,
-vom kantonalen Konkursamt und von den Betreibungsämtern für Abklärungen und Datenbekanntgaben.
+der Fachstelle Standortförderung, vom Amt für Wirtschaft und Arbeit
+betreffend Arbeitslosenkasse und Arbeitsinspektorat, vom Amt für Finanzen betreffend kantonales Einwohnerregister, Auszahlung und Rechtsinkasso, vom kantonalen Konkursamt und von den Betreibungsämtern für
+Abklärungen und Datenbekanntgaben.
 3
 Das Volkswirtschaftsdepartement, das Steueramt, die Fachstelle Standortförderung, das Amt für Wirtschaft und Arbeit, das Amt für Finanzen, das
 kantonale Konkursamt und die Betreibungsämter können sämtliche Personendaten bearbeiten, die sie zur Erfüllung der Aufgaben gemäss dieser
@@ -94,14 +93,12 @@ Rechtsform und UID-Nummer
 Das Unternehmen hat die Rechtsform eines Einzelunternehmens, einer
 Personengesellschaft oder einer juristischen Person mit Sitz im Kanton Solothurn.
 2
-Es verfügt über eine Unternehmens-Identifikationsnummer (UIDNummer).
+Es verfügt über eine Unternehmens-Identifikationsnummer (UID-Nummer).
 § 4
 Unternehmen mit klar abgrenzbaren Tätigkeitsbereichen
 1
-Unternehmen, deren Tätigkeitsbereiche mittels Spartenrechnung klar
-abgegrenzt werden, können beantragen, dass die Anforderungen nach
-den §§ 5 Absatz 1 Buchstabe c, 6 Absatz 1 Buchstabe c, 7, 8 und 13 – 15 je
-Sparte separat beurteilt werden.
+Unternehmen, deren Tätigkeitsbereiche mittels Spartenrechnung klar abgegrenzt werden, können beantragen, dass die Anforderungen nach den
+§§ 5 Absatz 1 Buchstabe c, 6 Absatz 1 Buchstabe c, 7, 8 und 13 – 15 je Sparte separat beurteilt werden.
 
 1)
 2)
@@ -129,7 +126,8 @@ für ein Unternehmen, das zwischen dem 31. Dezember 2017 und
 dem 29. Februar 2020 gegründet wurde:
 1.
 der durchschnittliche Umsatz, der von der Gründung bis zum
-29. Februar 2020 erzielt wurde, berechnet auf 12 Monate, oder
+29. Februar 2020 erzielt wurde, berechnet auf 12 Monate,
+oder
 2.
 der durchschnittliche Umsatz, der von der Gründung bis zum
 31. Dezember 2020 erzielt wurde, berechnet auf 12 Monate.
@@ -141,6 +139,7 @@ der von der Gründung bis zum 31. Dezember 2020 erzielt wurde, berechnet auf 12 
 Die Umsatzangaben nach dieser Verordnung beziehen sich auf den Einzelabschluss des gesuchstellenden Unternehmens.
 § 6
 Vermögens- und Kapitalsituation
+1
 Das Unternehmen hat gegenüber dem Kanton belegt, dass es:
 a)
 profitabel oder überlebensfähig ist;
@@ -153,37 +152,34 @@ Medien hat.
 2
 Als profitabel oder überlebensfähig gilt ein Unternehmen, das:
 a)
-sich zum Zeitpunkt der Einreichung des Gesuchs nicht in einem Konkursverfahren oder in Liquidation befindet;
+sich zum Zeitpunkt der Einreichung des Gesuchs nicht in einem
+Konkursverfahren oder in Liquidation befindet;
 b)
 sich am 15. März 2020 nicht in einem Betreibungsverfahren für Sozialversicherungsbeiträge befunden hat, es sei denn, dass zum Zeitpunkt der Einreichung des Gesuchs eine vereinbarte Zahlungsplanung vorliegt oder das Verfahren durch Zahlung abgeschlossen ist.
-1
-
 § 7
 Umsatzrückgang
+1
 Das Unternehmen hat gegenüber dem Kanton belegt, dass sein Jahresumsatz 2020 im Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie unter 60 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 liegt.
 2
 Bei Umsatzrückgängen in den Monaten Januar 2021 bis Juni 2021 im Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung
-der Covid-19-Epidemie kann das Unternehmen für die Berechnung des
-Umsatzrückgangs anstelle des Jahresumsatzes 2020 den Umsatz einer späteren Periode von 12 Monaten verwenden.
-1
+der Covid-19-Epidemie kann das Unternehmen für die Berechnung des Umsatzrückgangs anstelle des Jahresumsatzes 2020 den Umsatz einer späteren
+Periode von 12 Monaten verwenden.
 
 3
 
 101.7
 § 8
 Ungedeckte Fixkosten
+1
 Das Unternehmen hat gegenüber dem Kanton bestätigt, dass aus dem
 Umsatzrückgang erhebliche ungedeckte Fixkosten resultieren.
-
-1
-
 § 9
 Einschränkung der Verwendung
+1
 Das Unternehmen hat gegenüber dem Kanton bestätigt, dass es:
 a)
-im Geschäftsjahr, in dem der Härtefallbeitrag ausgerichtet wird,
-sowie für die drei darauffolgenden Jahre oder bis zur Rückzahlung
-der erhaltenen Hilfe:
+im Geschäftsjahr, in dem der Härtefallbeitrag ausgerichtet wird, sowie für die drei darauffolgenden Jahre oder bis zur Rückzahlung der
+erhaltenen Hilfe:
 1.
 keine Dividenden oder Tantiemen beschliesst oder ausschüttet
 oder Kapitaleinlagen rückerstattet, und
@@ -194,8 +190,6 @@ b)
 die ihm gewährten Mittel nicht an eine mit ihm direkt oder indirekt
 verbundene Gruppengesellschaft, die ihren Sitz nicht in der Schweiz
 hat, überträgt; zulässig ist jedoch insbesondere das Erfüllen vorbestehender ordentlicher Zins- und Amortisationszahlungspflichten innerhalb einer Gruppenstruktur.
-1
-
 § 10
 Ausschluss der Zulassung
 1
@@ -204,8 +198,7 @@ a)
 an deren Kapital Bund, Kantone oder Gemeinden mit mehr als
 12'000 Einwohnerinnen und Einwohnern insgesamt zu mehr als 10
 Prozent beteiligt sind;
-b)*
-die in der Schweiz weder eine Geschäftstätigkeit ausüben noch eigenes Personal beschäftigen;
+b)* die in der Schweiz weder eine Geschäftstätigkeit ausüben noch eigenes Personal beschäftigen;
 c)*
 welche ihren Sitz gemäss Handelsregistereintrag oder UID-Register
 per 1. Oktober 2020 in einem anderen Kanton hatten.
@@ -238,8 +231,7 @@ BGS 101.6.
 b)
 
 Unternehmen mit einem Jahresumsatz bis 5 Millionen Franken und
-einem Härtefallbeitrag für eine spätere Periode von 12 Monaten
-gemäss § 7 Absatz 2: Umsatzrückgang vom 1. Juli 2021 bis 31. Dezember 2021;
+einem Härtefallbeitrag für eine spätere Periode von 12 Monaten gemäss § 7 Absatz 2: Umsatzrückgang vom 1. Juli 2021 bis 31. Dezember 2021;
 c)
 Unternehmen mit einem Jahresumsatz bis 5 Millionen Franken und
 einem Härtefallbeitrag für das Jahr 2020: Umsatzrückgang für eine
@@ -259,22 +251,20 @@ vom 1. Juli 2021 bis 31. Dezember 2021 einreichen.*
 Höchstgrenzen für Härtefallbeiträge für Unternehmen mit einem
 Jahresumsatz bis 5 Millionen Franken
 1
-Die Härtefallbeiträge an Unternehmen mit einem Jahresumsatz bis
-5 Millionen Franken belaufen sich auf höchstens 20 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 und auf höchstens
-1 Million Franken pro Unternehmen. Sie können gestaffelt beschlossen
-und ausgerichtet werden.
+Die Härtefallbeiträge an Unternehmen mit einem Jahresumsatz bis 5 Millionen Franken belaufen sich auf höchstens 20 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 und auf höchstens 1 Million
+Franken pro Unternehmen. Sie können gestaffelt beschlossen und ausgerichtet werden.
 2
 Für Unternehmen nach Absatz 1 belaufen sich die Härtefallbeiträge auf
 höchstens 30 Prozent des Jahresumsatzes und auf höchstens 1,5 Millionen
-Franken, wenn der Umsatz des Unternehmens im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und 2019 um mehr als
-70 Prozent zurückgegangen ist.
+Franken, wenn der Umsatz des Unternehmens im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und 2019 um mehr als 70 Prozent zurückgegangen ist.
 § 14
 
 Höchstgrenzen für Härtefallbeiträge für Unternehmen mit einem
 Jahresumsatz über 5 Millionen Franken
 1
 Für Unternehmen mit einem Jahresumsatz über 5 Millionen Franken belaufen sich die Härtefallbeiträge auf höchstens 20 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 und auf höchstens
-5 Millionen Franken pro Unternehmen. Die Härtefallbeiträge können gestaffelt beschlossen und ausgerichtet werden.
+5 Millionen Franken pro Unternehmen. Die Härtefallbeiträge können
+gestaffelt beschlossen und ausgerichtet werden.
 2
 Für Unternehmen nach Absatz 1 belaufen sich die Härtefallbeiträge auf
 höchstens 30 Prozent des Jahresumsatzes und auf höchstens 10 Millionen
@@ -299,11 +289,9 @@ Der Härtefallbeiträge an ein Unternehmen mit einem Jahresumsatz über
 5 Millionen Franken berechnet sich, indem der Umsatzrückgang nach § 7
 mit einem pauschalen Fixkostenanteil multipliziert wird.
 2
-Unternehmen, die in mehr als 12 Monaten einen Umsatzrückgang zu
-verzeichnen hatten, können den Umsatzrückgang für diejenigen Monate
-von Januar bis Juni 2021 hinzuzählen, die nicht in die Berechnung nach § 7
-eingeflossen sind; dabei bemisst sich der Umsatzrückgang im Vergleich zu
-den entsprechenden Perioden im Durchschnitt der Jahre 2018 und 2019.
+Unternehmen, die in mehr als 12 Monaten einen Umsatzrückgang zu verzeichnen hatten, können den Umsatzrückgang für diejenigen Monate von
+Januar bis Juni 2021 hinzuzählen, die nicht in die Berechnung nach § 7 eingeflossen sind; dabei bemisst sich der Umsatzrückgang im Vergleich zu den
+entsprechenden Perioden im Durchschnitt der Jahre 2018 und 2019.
 3
 Der pauschale Fixkostenanteil beträgt:
 a)
@@ -322,9 +310,8 @@ nach § 5 Absatz 2 erzielt wurde. Stellt ein Unternehmen einen Antrag nach
 § 4, so gilt der Fixkostenanteil der jeweiligen Sparte.
 § 16
 Gesamte Höchstgrenze
-Ein Unternehmen darf Härtefallbeiträge nur bis zum einmaligen Erreichen der Höchstgrenzen nach den §§ 13 und 14 beziehen.
 1
-
+Ein Unternehmen darf Härtefallbeiträge nur bis zum einmaligen Erreichen der Höchstgrenzen nach den §§ 13 und 14 beziehen.
 § 17
 
 Massgebliche Basis für die bedingte Gewinnbeteiligung bei Unternehmen mit einem Jahresumsatz über 5 Millionen Franken
@@ -337,9 +324,7 @@ Jahresgewinn 2021 vor Verlustverrechnung, der sinngemäss nach den Artikeln 58 �
 Bundessteuer ermittelt wird. Vom steuerbaren Jahresgewinn abziehbar ist
 ausschliesslich ein im Geschäftsjahr 2020 entstandener steuerlich massgeblicher Verlust.*
 2
-Aussergewöhnliche Positionen in den Jahresrechnungen 2020 und 2021
-können bei der Berechnung der bedingten Gewinnbeteiligung korrigiert
-werden, soweit sie sich nicht im Rahmen der Vorjahre 2018 und 2019 bewegen oder den steuerbaren Gewinn unzulässig mindern. Als aussergewöhnliche Positionen fallen insbesondere der Eigenlohn von Selbständigerwerbenden sowie Arbeitgeber-Beitragsreserven in Betracht. Eine Korrektur ist auch zugunsten des Unternehmens möglich.*
+…*
 
 1)
 2)
@@ -354,32 +339,27 @@ SR 642.11.
 § 18
 Gesuchsformular
 1
-Das Gesuch ist mit Originalunterschrift der zeichnungsberechtigten Personen per Post sowie als Scan in elektronischer Form beim Volkswirtschaftsdepartement über die vom Kanton bezeichneten digitalen Kanäle
-einzureichen. Die Unterlagen zum Gesuch sind ausschliesslich in elektronischer Form einzureichen.
+Das Gesuch ist mit Originalunterschrift der zeichnungsberechtigten Personen per Post sowie als Scan in elektronischer Form beim Volkswirtschaftsdepartement über die vom Kanton bezeichneten digitalen Kanäle einzureichen. Die Unterlagen zum Gesuch sind ausschliesslich in elektronischer
+Form einzureichen.
 2
 Die im Gesuch gemachten Angaben gelten als verbindliche Selbstdeklaration. Es kann eine stichprobenweise Überprüfung erfolgen.
 § 19
 Frist zur Gesuchseinreichung
+1
 Gesuche für Härtefallbeiträge können vom 1. März 2022 bis spätestens
 30. April 2022 eingereicht werden.
 2
-Unternehmen haben das Gesuchsformular vollständig auszufüllen, zu
-unterzeichnen und sämtliche im Gesuchsformular genannten Unterlagen
-einzureichen. Gesuche, welche diese Anforderungen nicht erfüllen, gelten
-als unvollständig und werden abgelehnt.
-1
-
+Unternehmen haben das Gesuchsformular vollständig auszufüllen, zu unterzeichnen und sämtliche im Gesuchsformular genannten Unterlagen einzureichen. Gesuche, welche diese Anforderungen nicht erfüllen, gelten als
+unvollständig und werden abgelehnt.
 § 20
 Datenbekanntgabe
-Das Volkswirtschaftsdepartement wird ermächtigt, bei anderen Amtsstellen von Bund und Kantonen Daten zum betreffenden Unternehmen einzuholen oder diesen Amtsstellen Daten zum betreffenden Unternehmen
-bekannt zu geben, soweit dies für die Beurteilung der Gesuche, die Bewirtschaftung der Unterstützungen und die Missbrauchsbekämpfung gemäss
+1
+Das Volkswirtschaftsdepartement wird ermächtigt, bei anderen Amtsstellen von Bund und Kantonen Daten zum betreffenden Unternehmen einzuholen oder diesen Amtsstellen Daten zum betreffenden Unternehmen bekannt zu geben, soweit dies für die Beurteilung der Gesuche, die Bewirtschaftung der Unterstützungen und die Missbrauchsbekämpfung gemäss
 dieser Verordnung nötig ist.
 2
 Das Steueramt kann dem Volkswirtschaftsdepartement die für die Erfüllung seiner Aufgaben erforderlichen Auskünfte aus Steuerakten erteilen.
 3
-Das Volkswirtschaftsdepartement ist berechtigt, dem Steueramt systematisch alle Unternehmen, welche einen Härtefallbeitrag erhalten haben,
-sowie den jeweils zugesprochenen Beitrag zu melden.*
-1
+Das Volkswirtschaftsdepartement ist berechtigt, dem Steueramt systematisch alle Unternehmen, welche einen Härtefallbeitrag erhalten haben, sowie den jeweils zugesprochenen Beitrag zu melden.*
 
 6. Gewährung von Härtefallbeiträgen
 § 21
@@ -392,26 +372,26 @@ Kantonsbeitrag umfassend, gewähren.
 Hat ein Unternehmen gestützt auf die Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19 (Härtefallverordnung-SO) vom 7. Dezember 20201) bereits einen Härtefallbeitrag oder
 eine kantonale Unterstützungsmassnahme erhalten, wird dieser Betrag
 vom zugesicherten Härtefallbeitrag abgezogen.*
-
+2
+Gegen Verfügungen des Volkswirtschaftsdepartements steht die Beschwerde an das Verwaltungsgericht offen. Das Verfahren richtet sich nach
+dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 19702).
 1)
+2)
 
 BGS 101.6.
+BGS 124.11.
 
 7
 
 101.7
-2
-Gegen Verfügungen des Volkswirtschaftsdepartements steht die Beschwerde an das Verwaltungsgericht offen. Das Verfahren richtet sich nach
-dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 19701).
-3
 Auf die Gewährung von Härtefallbeiträgen gemäss dieser Verordnung
 besteht kein Rechtsanspruch.
+3
 
 § 22
 Mindestbetrag
-Härtefallbeiträge werden ab einem Mindestbetrag von 500 Franken ausbezahlt.
 1
-
+Härtefallbeiträge werden ab einem Mindestbetrag von 500 Franken ausbezahlt.
 § 23
 Entscheid über die Gewährung von Härtefallbeiträgen
 1
@@ -442,61 +422,51 @@ Soweit für die Missbrauchskontrolle Dritte beigezogen werden, stehen
 diesen alle Kontrollinstrumente gemäss Absatz 1 zur Verfügung.
 § 25
 Meldung des Steueramtes
-Das Steueramt ist berechtigt, dem Volkswirtschaftsdepartement über
-vermutlich zu Unrecht bezogene Leistungen gemäss dieser Verordnung
-von sich aus Meldung zu erstatten.
-
 1
-
+Das Steueramt ist berechtigt, dem Volkswirtschaftsdepartement über vermutlich zu Unrecht bezogene Leistungen gemäss dieser Verordnung von
+sich aus Meldung zu erstatten.
 § 26
 Rückforderung von Härtefallbeiträgen
+1
 Härtefallbeiträge werden von einem Unternehmen ganz oder teilweise
 zurückgefordert,
 a)
 falls sie ohne Rechtsgrundlage oder zu viel ausbezahlt wurden;
 b)
 falls nachträglich Tatsachen bekannt werden, die das Unternehmen
-im Zusammenhang mit der Beantragung eines Härtefallbeitrages
-gemäss dieser Verordnung nicht, nicht vollständig oder falsch deklariert hat und aufgrund derer der gewährte Härtefallbeitrag hätte
+im Zusammenhang mit der Beantragung eines Härtefallbeitrages gemäss dieser Verordnung nicht, nicht vollständig oder falsch deklariert hat und aufgrund derer der gewährte Härtefallbeitrag hätte
 verweigert werden müssen; oder
-
-1
+c)
+falls die Einschränkung der Verwendung von Härtefallbeiträgen gemäss § 9 nicht eingehalten wird.
+2
+Der Verzugszins für Rückforderungen richtet sich nach § 9 des Gebührentarifs (GT) vom 8. März 20161).
 
 1)
 
 8
 
-BGS 124.11.
+BGS 615.11.
 
 101.7
-c)
-
-falls die Einschränkung der Verwendung von Härtefallbeiträgen
-gemäss § 9 nicht eingehalten wird.
-2
-Der Verzugszins für Rückforderungen richtet sich nach § 9 des Gebührentarifs (GT) vom 8. März 20161).
+Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November
+19701).
 3
-Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in
-Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November
-19702).
+
 § 27
 Verzicht auf die Rückforderung von Härtefallbeiträgen
+1
 Das Volkswirtschaftsdepartement kann auf Gesuch hin auf die Rückforderung von Härtefallbeiträgen ganz oder teilweise verzichten, wenn ein Unternehmen aufgrund der vom Bund angeordneten Massnahmen zur Bekämpfung von Covid-19 in seiner Zahlungsfähigkeit weiterhin stark beeinträchtigt ist und die Rückzahlung der Leistungen zu einer grossen Härte
 führen würde.
-
-1
 
 8. Zusatzbeiträge des Bundes
 § 28
 Bundesratsreserven
 1
-Das Volkswirtschaftsdepartement kann die dem Kanton Solothurn zustehenden Bundesratsreserven gemäss Artikel 15 der Verordnung über
-Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid19-Epidemie (Covid-19-Härtefallverordnung) vom 25. November 20203) wie
-folgt einsetzen:
+Das Volkswirtschaftsdepartement kann die dem Kanton Solothurn zustehenden Bundesratsreserven gemäss Artikel 15 der Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung) vom 25. November 20202) wie folgt
+einsetzen:
 a)
 hat ein Unternehmen bereits eine branchenspezifische Covid-19Finanzhilfe in den Bereichen Kultur oder Sport erhalten, und ist diese geringer ausgefallen als ein Härtefallbeitrag gemäss dieser Verordnung, wird der Differenzbetrag ausbezahlt;
-b)*
-hat ein Unternehmen mit einem Jahresumsatz über 5 Millionen
+b)* hat ein Unternehmen mit einem Jahresumsatz über 5 Millionen
 Franken aufgrund eines Umsatzrückgangs in den Monaten Juli 2021
 bis Dezember 2021 einen Anspruch auf einen zusätzlichen Härtefallbeitrag, wird diesem ein anteilsmässiger Betrag ausbezahlt. Der ausbezahlte Anteil richtet sich nach den verfügbaren Mitteln der Bundesratsreserve und ist für alle Unternehmen im Verhältnis gleich
 hoch. Die Höchstgrenzen gemäss § 14 gelten nicht;
@@ -504,27 +474,22 @@ c)*
 hat ein Unternehmen mit einem Jahresumsatz bis 5 Millionen Franken aufgrund des Umsatzrückgangs in den Monaten Juli 2021 bis
 Dezember 2021 einen höheren Anspruch auf Härtefallbeiträge als
 aufgrund der Höchstgrenzen gemäss den §§ 13 und 16 ausbezahlt
-werden könnte, wird ein anteilsmässiger Betrag ausbezahlt. Der
-ausbezahlte Anteil richtet sich nach den verfügbaren Mitteln der
-Bundesratsreserve und ist für alle Unternehmen im Verhältnis gleich
+werden könnte, wird ein anteilsmässiger Betrag ausbezahlt. Der ausbezahlte Anteil richtet sich nach den verfügbaren Mitteln der Bundesratsreserve und ist für alle Unternehmen im Verhältnis gleich
 hoch.
+2
+Die Höchstgrenze des nominellen Härtefallbeitrages kann bis auf maximal 30 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und
+2019 auf 1,5 Millionen Franken bei Unternehmen bis zu 5 Millionen Franken Umsatz und 7,5 Millionen Franken bei Unternehmen über 5 Millionen
+Franken Umsatz angehoben werden.
 
 1)
 2)
-3)
 
-BGS 615.11.
 BGS 124.11.
 SR 951.262.
 
 9
 
 101.7
-2
-Die Höchstgrenze des nominellen Härtefallbeitrages kann bis auf maximal 30 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und
-2019 auf 1,5 Millionen Franken bei Unternehmen bis zu 5 Millionen Franken Umsatz und 7,5 Millionen Franken bei Unternehmen über 5 Millionen
-Franken Umsatz angehoben werden.
-
 RRB Nr. 2022/203 vom 22. Februar 2022.
 Inkrafttreten am 23. Februar 2022.
 Die Notverordnung gilt längstens bis zum 22. Februar 2023.
@@ -546,6 +511,7 @@ Beschluss
 05.04.2022
 05.04.2022
 26.04.2022
+09.05.2022
 
 Inkrafttreten
 06.04.2022
@@ -558,6 +524,7 @@ Inkrafttreten
 06.04.2022
 06.04.2022
 01.05.2022
+10.05.2022
 
 Element
 § 10 Abs. 1, b)
@@ -569,6 +536,7 @@ Element
 § 21 Abs. 1bis
 § 28 Abs. 1, b)
 § 28 Abs. 1, c)
+§ 17 Abs. 2
 § 17 Abs. 2
 
 Änderung
@@ -582,6 +550,7 @@ eingefügt
 geändert
 geändert
 geändert
+aufgehoben
 
 GS Fundstelle
 GS 2022, 10
@@ -594,6 +563,7 @@ GS 2022, 10
 GS 2022, 10
 GS 2022, 10
 GS 2022, 11
+GS 2022, 12
 
 11
 
@@ -604,6 +574,7 @@ Element
 § 10 Abs. 1, c)
 § 12 Abs. 3
 § 17 Abs. 1
+§ 17 Abs. 2
 § 17 Abs. 2
 § 17 Abs. 2
 § 20 Abs. 3
@@ -620,6 +591,7 @@ Beschluss
 05.04.2022
 05.04.2022
 26.04.2022
+09.05.2022
 05.04.2022
 05.04.2022
 05.04.2022
@@ -632,6 +604,7 @@ Inkrafttreten
 06.04.2022
 06.04.2022
 01.05.2022
+10.05.2022
 06.04.2022
 06.04.2022
 06.04.2022
@@ -644,6 +617,7 @@ geändert
 geändert
 eingefügt
 geändert
+aufgehoben
 geändert
 eingefügt
 geändert
@@ -656,6 +630,7 @@ GS 2022, 10
 GS 2022, 10
 GS 2022, 10
 GS 2022, 11
+GS 2022, 12
 GS 2022, 10
 GS 2022, 10
 GS 2022, 10
