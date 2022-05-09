@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "101.8"
 title: "Verordnung 3 über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19 im Jahr 2022"
 lang: "de"
-version: "2022-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/101.8/versions/5286/show_as_json"
+version: "2022-05-10"
+source: "https://bgs.so.ch/api/de/texts_of_law/101.8/versions/5291/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33903"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung 3 über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Cov
 
 (HFV 2022)
 
-Vom 26.04.2022 (Stand 01.05.2022)
+Vom 26.04.2022 (Stand 10.05.2022)
 
 Der Regierungsrat des Kantons Solothurn
 
-gestützt auf Artikel 11b und 12 f. des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) vom 25. September 2020[^1], die Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie im Jahr 2022 (Covid-19-Härtefallverordnung 2022, HFMV 22) vom 2. Februar 2022[^2], Artikel 79 Absatz 4 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^3] und § 128 Absatz 3 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) vom 1. Dezember 1985[^4]
+gestützt auf Artikel 11b und 12 f. des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) vom 25. September 2020[^1], die Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie im Jahr 2022 (Covid-19-Härtefallverordnung 2022, HFMV 22) vom 2. Februar 2022[^2], Artikel 79 Absatz 4 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^3] und § 128 Absatz 3 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) vom 1. Dezember 1985[^4]\*
 
 beschliesst:
 
@@ -149,7 +149,7 @@ beschliesst:
 
 <sup>2</sup> Ein Verlust im Geschäftsjahr 2020 ist nur abziehbar, soweit er bei der Berechnung des steuerbaren Reingewinns im Geschäftsjahr 2021 nicht berücksichtigt werden konnte.
 
-<sup>3</sup> Aussergewöhnliche Positionen in den Jahresrechnungen 2020 bis 2022 können bei der Berechnung der bedingten Gewinnbeteiligung korrigiert werden, soweit sie sich nicht im Rahmen der Vorjahre 2018 und 2019 bewegen oder den steuerbaren Gewinn unzulässig mindern. Als aussergewöhnliche Positionen fallen insbesondere der Eigenlohn von Selbständigerwerbenden sowie Arbeitgeber-Beitragsreserven in Betracht. Eine Korrektur ist auch zugunsten des Unternehmens möglich.
+<sup>3</sup> …\*
 
 # 5. Verfahren
 
@@ -245,15 +245,19 @@ GS 2022, 11
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 26.04.2022 | 01.05.2022 | Erlass | Erstfassung | GS 2022, 11 |
+| 09.05.2022 | 10.05.2022 | Ingress | geändert | GS 2022, 13 |
+| 09.05.2022 | 10.05.2022 | § 14 Abs. 3 | aufgehoben | GS 2022, 13 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.04.2022 | 01.05.2022 | Erstfassung | GS 2022, 11 |
+| Ingress | 09.05.2022 | 10.05.2022 | geändert | GS 2022, 13 |
+| § 14 Abs. 3 | 09.05.2022 | 10.05.2022 | aufgehoben | GS 2022, 13 |
 
 [^1]: SR 818.102.
-[^2]: SR 818.102.
+[^2]: SR 951.264.
 [^3]: BGS 111.1.
 [^4]: BGS 614.11.
 [^5]: SR 951.262.
