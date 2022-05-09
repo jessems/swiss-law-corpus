@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "101.8"
 title: "Verordnung 3 über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19 im Jahr 2022"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215561/de"
+version: "2022-05-10"
+source: "https://www.lexfind.ch/tolv/237890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33903"
 format: "pdf"
 ---
@@ -14,15 +14,14 @@ Verordnung 3 über
 Härtefallmassnahmen für Unternehmen
 im Zusammenhang mit Covid-19 im Jahr
 2022 (HFV 2022)
-Vom 26. April 2022 (Stand 1. Mai 2022)
+Vom 26. April 2022 (Stand 10. Mai 2022)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 11b und 12 f. des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der
 Covid-19-Epidemie (Covid-19-Gesetz) vom 25. September 20201), die Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang
 mit der Covid-19-Epidemie im Jahr 2022 (Covid-19-Härtefallverordnung
 2022, HFMV 22) vom 2. Februar 20222), Artikel 79 Absatz 4 der Verfassung
-des Kantons Solothurn (KV) vom 8. Juni 19863) und § 128 Absatz 3 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) vom
-1. Dezember 19854)
+des Kantons Solothurn (KV) vom 8. Juni 19863) und § 128 Absatz 3 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) vom 1. Dezember 19854)*
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -32,8 +31,7 @@ Zweck
 Diese Verordnung bezweckt die Bereitstellung von finanziellen Mitteln
 zur Unterstützung von Unternehmen, welche aufgrund der Natur ihrer
 wirtschaftlichen Tätigkeit von den vom Bund angeordneten Massnahmen
-zur Bekämpfung von Covid-19 im Sinne eines Härtefalls betroffen sind
-sowie die Sicherstellung der Missbrauchsbekämpfung mit geeigneten Mitteln.
+zur Bekämpfung von Covid-19 im Sinne eines Härtefalls betroffen sind sowie die Sicherstellung der Missbrauchsbekämpfung mit geeigneten Mitteln.
 
 2. Zuständigkeiten
 § 2
@@ -52,7 +50,7 @@ den Entscheid über die Gewährung von Härtefallbeiträgen;
 4)
 
 SR 818.102.
-SR 818.102.
+SR 951.264.
 BGS 111.1.
 BGS 614.11.
 
@@ -72,7 +70,8 @@ die Missbrauchskontrolle betreffend Härtefallbeiträge.
 2
 Das Volkswirtschaftsdepartement wird bei der Erfüllung seiner Aufgaben
 gemäss dieser Verordnung insbesondere unterstützt vom Steueramt, von
-der Fachstelle Standortförderung, vom Amt für Wirtschaft und Arbeit betreffend Arbeitslosenkasse und Arbeitsinspektorat, von der zuständigen
+der Fachstelle Standortförderung, vom Amt für Wirtschaft und Arbeit
+betreffend Arbeitslosenkasse und Arbeitsinspektorat, von der zuständigen
 Ausgleichskasse, vom Amt für Finanzen betreffend kantonales Einwohnerregister, Auszahlung und Rechtsinkasso, vom kantonalen Konkursamt und
 von den Betreibungsämtern für Abklärungen und Datenbekanntgaben.
 3
@@ -92,12 +91,12 @@ Ein Unternehmen mit einem Jahresumsatz bis 5 Millionen Franken ist zum
 Härtefallprogramm 2022 zugelassen, wenn es:
 a)
 die Anforderungen nach den Artikeln 2, 2a, 3 Absatz 1, 4 Absatz 1, 5
-und 5b der Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie (Covid-19Härtefallverordnung) vom 25. November 20201) in der Fassung vom
-18. Dezember 2021 erfüllt;
+und 5b der Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung) vom 25. November 20201) in der Fassung vom 18.
+Dezember 2021 erfüllt;
 b)
 einen Härtefallbeitrag gestützt auf die Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19
-(Härtefallverordnung-SO) vom 7. Dezember 20202) oder die Verordnung 2 über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19 (HFV 2020) vom 22. Februar 20223) erhalten hat
-und kein Rückforderungsgrund vorliegt;
+(Härtefallverordnung-SO) vom 7. Dezember 20202) oder die Verordnung 2 über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19 (HFV 2020) vom 22. Februar 2022 3) erhalten
+hat und kein Rückforderungsgrund vorliegt;
 c)
 sich zum Zeitpunkt der Einreichung des Gesuchs nach dieser Verordnung nicht in einem Konkursverfahren oder in Liquidation befindet;
 
@@ -137,8 +136,8 @@ Ein Unternehmen mit einem Jahresumsatz über 5 Millionen Franken ist
 zum Härtefallprogramm 2022 zugelassen, wenn es:
 a)
 die Anforderungen nach den Artikeln 2, 2a, 3 Absatz 1, 4 Absatz 1, 5
-und 5b der Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie (Covid-19Härtefallverordnung) vom 25. November 20201) in der Fassung vom
-18. Dezember 2021 erfüllt;
+und 5b der Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung) vom 25. November 20201) in der Fassung vom 18.
+Dezember 2021 erfüllt;
 b)
 sich zum Zeitpunkt der Einreichung des Gesuchs nach dieser Verordnung nicht in einem Konkursverfahren oder in Liquidation befindet;
 c)
@@ -155,19 +154,18 @@ gegenüber dem Kanton bestätigt hat, dass es seit dem 1. Januar
 Schutz seiner Liquiditäts- und Kapitalbasis, ergriffen hat.
 § 5
 Schausteller
+1
 Ein Unternehmen ist als Schausteller zum Härtefallprogramm 2022 zugelassen, wenn es:
 a)
 die Voraussetzungen gemäss § 3 oder § 4 dieser Verordnung erfüllt;
 b)
 als Schausteller im Sinne von Artikel 2 Buchstabe c der Verordnung
-über das Gewerbe der Reisenden (RGV) vom 4. September 20022) zu
+über das Gewerbe der Reisenden (RGV) vom 4. September 2002 2) zu
 qualifizieren ist; und
 c)
 über eine Bewilligung gemäss Artikel 2 Absatz 1 Buchstabe c des
 Bundesgesetzes über das Gewerbe der Reisenden vom 23. März
 20013) verfügt oder im Jahr 2021 über eine solche verfügt hat.
-1
-
 1)
 2)
 3)
@@ -181,6 +179,7 @@ SR 943.1.
 101.8
 § 6
 Einschränkung der Verwendung
+1
 Das Unternehmen hat gegenüber dem Kanton bestätigt, dass es:
 a)
 im Geschäftsjahr, in dem der Härtefallbeitrag nach dieser Verordnung ausgerichtet wird, sowie für die drei darauffolgenden Jahre
@@ -197,9 +196,6 @@ b)
 die ihm gewährten Mittel nicht an eine mit ihm direkt oder indirekt
 verbundene Gruppengesellschaft überträgt, die ihren Sitz nicht in
 der Schweiz hat; zulässig ist jedoch insbesondere das Erfüllen vorbestehender ordentlicher Zins- und Amortisationszahlungspflichten innerhalb einer Gruppenstruktur.
-
-1
-
 § 7
 Ausschluss der Zulassung
 1
@@ -237,17 +233,16 @@ Als durchschnittlicher Jahresumsatz nach dieser Verordnung gilt für ein
 Unternehmen:
 a)
 das vor dem 31. Dezember 2017 gegründet wurde: der durchschnittliche Umsatz der Jahre 2018 und 2019;
-
 4
 
 101.8
 b)
 
-das zwischen dem 31. Dezember 2017 und dem 29. Februar 2020
-gegründet wurde:
+das zwischen dem 31. Dezember 2017 und dem 29. Februar 2020 gegründet wurde:
 1.
 der durchschnittliche Umsatz, der von der Gründung bis zum
-29. Februar 2020 erzielt wurde, berechnet auf 12 Monate, oder
+29. Februar 2020 erzielt wurde, berechnet auf 12 Monate,
+oder
 2.
 der durchschnittliche Umsatz, der von der Gründung bis zum
 31. Dezember 2020 erzielt wurde, berechnet auf 12 Monate;
@@ -283,17 +278,15 @@ Absatz 1 Buchstabe e belegt, dass sein gesamter Umsatz im ersten
 Halbjahr 2022 im Vergleich zum durchschnittlichen Umsatz der ersten Halbjahre 2018 und 2019 um mehr als 30 Prozent zurückgegangen ist.
 § 13
 Höchstgrenzen für Schausteller
-Der Härtefallbeiträg beträgt für nach § 5 als Schausteller qualifizierte
-Unternehmen höchstens 18 Prozent der Umsatzbasis und höchstens
-2.4 Millionen Franken.
-
 1
+Der Härtefallbeiträg beträgt für nach § 5 als Schausteller qualifizierte Unternehmen höchstens 18 Prozent der Umsatzbasis und höchstens 2.4 Millionen Franken.
+§ 14
+
+Massgebliche Basis für die bedingte Gewinnbeteiligung
 
 5
 
 101.8
-§ 14
-Massgebliche Basis für die bedingte Gewinnbeteiligung
 Für die Berechnung der bedingten Gewinnbeteiligung nach Artikel 12
 Absatz 1septies des Bundesgesetzes über die gesetzlichen Grundlagen für
 Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie
@@ -305,35 +298,37 @@ massgeblichen Verluste.
 2
 Ein Verlust im Geschäftsjahr 2020 ist nur abziehbar, soweit er bei der Berechnung des steuerbaren Reingewinns im Geschäftsjahr 2021 nicht berücksichtigt werden konnte.
 3
-Aussergewöhnliche Positionen in den Jahresrechnungen 2020 bis 2022
-können bei der Berechnung der bedingten Gewinnbeteiligung korrigiert
-werden, soweit sie sich nicht im Rahmen der Vorjahre 2018 und 2019 bewegen oder den steuerbaren Gewinn unzulässig mindern. Als aussergewöhnliche Positionen fallen insbesondere der Eigenlohn von Selbständigerwerbenden sowie Arbeitgeber-Beitragsreserven in Betracht. Eine Korrektur ist auch zugunsten des Unternehmens möglich.
+…*
 1
 
 5. Verfahren
 § 15
 Gesuchsformular
 1
-Das Gesuch ist mit Originalunterschrift der zeichnungsberechtigten Personen per Post sowie als Scan in elektronischer Form beim Volkswirtschaftsdepartement über die vom Kanton bezeichneten digitalen Kanäle
-einzureichen. Die Unterlagen zum Gesuch sind ausschliesslich in elektronischer Form einzureichen.
+Das Gesuch ist mit Originalunterschrift der zeichnungsberechtigten Personen per Post sowie als Scan in elektronischer Form beim Volkswirtschaftsdepartement über die vom Kanton bezeichneten digitalen Kanäle einzureichen. Die Unterlagen zum Gesuch sind ausschliesslich in elektronischer
+Form einzureichen.
 2
 Die im Gesuch gemachten Angaben gelten als verbindliche Selbstdeklaration. Es kann eine stichprobenweise Überprüfung erfolgen.
 § 16
 Frist zur Gesuchseinreichung
+1
 Gesuche für Härtefallbeiträge können vom 16. Mai 2022 bis spätestens
 30. Juni 2022 eingereicht werden.
 2
-Unternehmen haben das Gesuchsformular vollständig auszufüllen, zu
-unterzeichnen und sämtliche im Gesuchsformular genannten Unterlagen
-einzureichen. Gesuche, welche diese Anforderungen nicht erfüllen, gelten
-als unvollständig und werden abgelehnt.
+Unternehmen haben das Gesuchsformular vollständig auszufüllen, zu unterzeichnen und sämtliche im Gesuchsformular genannten Unterlagen einzureichen. Gesuche, welche diese Anforderungen nicht erfüllen, gelten als
+unvollständig und werden abgelehnt.
 3
 Unternehmen mit einem Jahresumsatz über 5 Millionen Franken haben
 bis 31. August 2022 den rechtsgültig unterzeichneten Finanzabschluss für
 die Monate Januar bis Juni 2022 sowie die Mehrwertsteuer-Abrechnung
 für die Monate Januar bis Juni 2022 nachzureichen. Werden diese Unterlagen nicht fristgerecht eingereicht, wird das Gesuch abgelehnt.
+§ 17
+Datenbekanntgabe
 1
-
+Das Volkswirtschaftsdepartement wird ermächtigt, bei anderen Amtsstellen von Bund und Kantonen Daten zum betreffenden Unternehmen einzuholen oder diesen Amtsstellen Daten zum betreffenden Unternehmen bekannt zu geben, soweit dies für die Beurteilung der Gesuche, die Bewirtschaftung der Unterstützungen und die Missbrauchsbekämpfung gemäss
+dieser Verordnung nötig ist.
+2
+Das Steueramt kann dem Volkswirtschaftsdepartement die für die Erfüllung seiner Aufgaben erforderlichen Auskünfte aus Steuerakten erteilen.
 1)
 2)
 
@@ -343,17 +338,8 @@ SR 818.102.
 SR 642.11.
 
 101.8
-§ 17
-Datenbekanntgabe
-1
-Das Volkswirtschaftsdepartement wird ermächtigt, bei anderen Amtsstellen von Bund und Kantonen Daten zum betreffenden Unternehmen einzuholen oder diesen Amtsstellen Daten zum betreffenden Unternehmen
-bekannt zu geben, soweit dies für die Beurteilung der Gesuche, die Bewirtschaftung der Unterstützungen und die Missbrauchsbekämpfung gemäss
-dieser Verordnung nötig ist.
-2
-Das Steueramt kann dem Volkswirtschaftsdepartement die für die Erfüllung seiner Aufgaben erforderlichen Auskünfte aus Steuerakten erteilen.
+Das Volkswirtschaftsdepartement ist berechtigt, dem Steueramt systematisch alle Unternehmen, welche einen Härtefallbeitrag erhalten haben, sowie den jeweils zugesprochenen Beitrag zu melden.
 3
-Das Volkswirtschaftsdepartement ist berechtigt, dem Steueramt systematisch alle Unternehmen, welche einen Härtefallbeitrag erhalten haben,
-sowie den jeweils zugesprochenen Beitrag zu melden.
 
 6. Gewährung von Härtefallbeiträgen
 § 18
@@ -370,12 +356,11 @@ Auf die Gewährung von Härtefallbeiträgen gemäss dieser Verordnung
 besteht kein Rechtsanspruch.
 § 19
 Mindestbetrag
-Härtefallbeiträge werden ab einem Mindestbetrag von 500 Franken ausbezahlt.
-
 1
-
+Härtefallbeiträge werden ab einem Mindestbetrag von 500 Franken ausbezahlt.
 § 20
 Entscheid über die Gewährung von Härtefallbeiträgen
+1
 Die Gewährung eines Härtefallbeitrags erfolgt durch Verfügung an das
 Unternehmen.
 2
@@ -383,7 +368,6 @@ Die Abweisung erfolgt durch einfache Mitteilung an das Unternehmen.
 Ist ein Unternehmen mit der einfachen Mitteilung nicht einverstanden,
 kann es beim Volkswirtschaftsdepartement eine anfechtbare Verfügung
 verlangen.
-1
 
 7. Missbrauchskontrolle
 § 21
@@ -396,15 +380,7 @@ b)
 weitere Unterlagen einverlangen;
 c)
 im Rahmen der Amtshilfe zusätzliche Informationen einholen;
-1)
-
-BGS 124.11.
-
-7
-
-101.8
 d)
-
 vor Ort das Vorhandensein, die Vollständigkeit und die Richtigkeit
 der von den Unternehmen gemachten Angaben überprüfen.
 2
@@ -412,46 +388,44 @@ Soweit für die Missbrauchskontrolle Dritte beigezogen werden, stehen
 diesen alle Kontrollinstrumente gemäss Absatz 1 zur Verfügung.
 § 22
 Meldung des Steueramtes
-Das Steueramt ist berechtigt, dem Volkswirtschaftsdepartement über
-vermutlich zu Unrecht bezogene Leistungen gemäss dieser Verordnung
-von sich aus Meldung zu erstatten.
-
 1
+Das Steueramt ist berechtigt, dem Volkswirtschaftsdepartement über vermutlich zu Unrecht bezogene Leistungen gemäss dieser Verordnung von
+sich aus Meldung zu erstatten.
+1)
 
+BGS 124.11.
+
+7
+
+101.8
 § 23
 Rückforderung von Härtefallbeiträgen
+1
 Härtefallbeiträge werden von einem Unternehmen ganz oder teilweise
 zurückgefordert,
 a)
 falls sie ohne Rechtsgrundlage oder zu viel ausbezahlt wurden;
 b)
 falls nachträglich Tatsachen bekannt werden, die das Unternehmen
-im Zusammenhang mit der Beantragung eines Härtefallbeitrages
-gemäss dieser Verordnung nicht, nicht vollständig oder falsch deklariert hat und aufgrund derer der gewährte Härtefallbeitrag hätte
+im Zusammenhang mit der Beantragung eines Härtefallbeitrages gemäss dieser Verordnung nicht, nicht vollständig oder falsch deklariert hat und aufgrund derer der gewährte Härtefallbeitrag hätte
 verweigert werden müssen; oder
 c)
-falls die Einschränkung der Verwendung von Härtefallbeiträgen
-gemäss § 6 nicht eingehalten wird.
+falls die Einschränkung der Verwendung von Härtefallbeiträgen gemäss § 6 nicht eingehalten wird.
 2
 Der Verzugszins für Rückforderungen richtet sich nach § 9 des Gebührentarifs (GT) vom 8. März 20161).
 3
-Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in
-Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November
+Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November
 19702).
-1
-
 § 24
 Verzicht auf die Rückforderung von Härtefallbeiträgen
+1
 Das Volkswirtschaftsdepartement kann auf Gesuch hin auf die Rückforderung von Härtefallbeiträgen ganz oder teilweise verzichten, wenn ein Unternehmen aufgrund der vom Bund angeordneten Massnahmen zur Bekämpfung von Covid-19 in seiner Zahlungsfähigkeit weiterhin stark beeinträchtigt ist und die Rückzahlung der Leistungen zu einer grossen Härte
 führen würde.
-
-1
-
 RRB Nr. 2022/654 vom 26. April 2022.
 Inkrafttreten am 1. Mai 2022.
 Die Notverordnung gilt längstens bis zum 30. April 2023.
 Publiziert im Amtsblatt vom 29. April 2022.
-Vom Kantonsrat genehmigt am ... (KRB Nr. ...).
+Vom Kantonsrat genehmigt am 18. Mai 2022 (KRB Nr. RG 0063/2022).
 
 1)
 2)
@@ -460,3 +434,51 @@ Vom Kantonsrat genehmigt am ... (KRB Nr. ...).
 
 BGS 615.11.
 BGS 124.11.
+
+101.8
+* Änderungstabelle - Nach Beschluss
+Beschluss
+09.05.2022
+09.05.2022
+
+Inkrafttreten
+10.05.2022
+10.05.2022
+
+Element
+Ingress
+§ 14 Abs. 3
+
+Änderung
+geändert
+aufgehoben
+
+GS Fundstelle
+GS 2022, 13
+GS 2022, 13
+
+9
+
+101.8
+* Änderungstabelle - Nach Artikel
+Element
+Ingress
+§ 14 Abs. 3
+
+10
+
+Beschluss
+09.05.2022
+09.05.2022
+
+Inkrafttreten
+10.05.2022
+10.05.2022
+
+Änderung
+geändert
+aufgehoben
+
+GS Fundstelle
+GS 2022, 13
+GS 2022, 13
