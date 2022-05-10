@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.21"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.21/versions/6727/show_as_json"
+version: "2022-05-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.21/versions/7538/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6421"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den E
 
 (ELKVF)
 
-vom 06.09.2010 (Fassung in Kraft getreten am 01.01.2021)
+vom 06.09.2010 (Fassung in Kraft getreten am 11.05.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -199,7 +199,7 @@ beschliesst:
 
 ###### Art. 20a Schutzmasken
 
-<sup>1</sup> Auf Gesuch hin können die Bezügerinnen und Bezüger von Ergänzungsleistungen für das Jahr 2021 einen Betrag von 30 Franken als Beteiligung an den Kosten von Schutzmasken gegen das Coronavirus erhalten.
+<sup>1</sup> Auf Gesuch hin können die Bezügerinnen und Bezüger von Ergänzungsleistungen für das Jahr 2022 einen Betrag von 30 Franken als Beteiligung an den Kosten von Schutzmasken gegen das Coronavirus erhalten.
 
 <sup>2</sup> Das Gesuch muss schriftlich bei der kantonalen Ausgleichskasse eingereicht werden.
 
@@ -216,6 +216,14 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
+**Genehmigung**
+
+Diese Verordnung wurde am 03.11.2010 vom Eidgenössischen Departement des Innern genehmigt (ASF INFO 2022-07).
+
+Die Änderungen vom 02.07.2012, vom 01.09.2020 und vom 19.01.2021 wurden am 20.01.2022 vom Eidgenössischen Departement des Innern genehmigt (ASF INFO 2022-07).
+
+Die Änderung vom 14.12.2021 wurde am 11.05.2022 vom Eidgenössischen Departement des Innern genehmigt (ASF INFO 2022-25).
+
 2010_087
 
 # Änderungstabelle – Nach Beschlussdatum
@@ -228,6 +236,7 @@ beschliesst:
 | 01.09.2020 | Abschnitt 3a | eingefügt | 01.09.2020 | 2020_104 |
 | 01.09.2020 | Art. 20a | eingefügt | 01.09.2020 | 2020_104 |
 | 19.01.2021 | Art. 20a Abs. 1 | geändert | 01.01.2021 | 2021_007 |
+| 14.12.2021 | Art. 20a Abs. 1 | geändert | 11.05.2022 | 2021_176 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -239,3 +248,4 @@ beschliesst:
 | Abschnitt 3a | eingefügt | 01.09.2020 | 01.09.2020 | 2020_104 |
 | Art. 20a | eingefügt | 01.09.2020 | 01.09.2020 | 2020_104 |
 | Art. 20a Abs. 1 | geändert | 19.01.2021 | 01.01.2021 | 2021_007 |
+| Art. 20a Abs. 1 | geändert | 14.12.2021 | 11.05.2022 | 2021_176 |
