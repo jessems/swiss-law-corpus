@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.21"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.21/versions/6727/show_as_json"
+version: "2022-05-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.21/versions/7538/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6421"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance relative au remboursement des frais de maladie et d'invalidité en ma
 
 (OMPCF)
 
-du 06.09.2010 (version entrée en vigueur le 01.01.2021)
+du 06.09.2010 (version entrée en vigueur le 11.05.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -199,7 +199,7 @@ Arrête:
 
 ###### Art. 20a Masques de protection
 
-<sup>1</sup> Sur demande, les bénéficiaires de prestations complémentaires peuvent obtenir un montant de 30 francs à titre de participation aux coûts des masques de protection contre le coronavirus pour l'année 2021.
+<sup>1</sup> Sur demande, les bénéficiaires de prestations complémentaires peuvent obtenir un montant de 30 francs à titre de participation aux coûts des masques de protection contre le coronavirus pour l'année 2022.
 
 <sup>2</sup> La demande doit être faite par écrit auprès de la Caisse cantonale de compensation.
 
@@ -216,6 +216,14 @@ Arrête:
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2011.
 
+**Approbation**
+
+La présente ordonnance a été approuvée par le Département fédéral de l'intérieur le 03.11.2010 (ROF INFO 2022-07).
+
+Les modifications du 02.07.2012, du 01.09.2020 et 19.01.2021 ont été approuvées par le Département fédéral de l'intérieur le 20.01.2022 (ROF INFO 2022-07).
+
+La modification du 14.12.2021 a été approuvée par le Département fédéral de l'intérieur le 11.05.2022 (ROF INFO 2022-25).
+
 2010_087
 
 # Tableau des modifications – Par date d'adoption
@@ -228,6 +236,7 @@ Arrête:
 | 01.09.2020 | Section 3a | introduit | 01.09.2020 | 2020_104 |
 | 01.09.2020 | Art. 20a | introduit | 01.09.2020 | 2020_104 |
 | 19.01.2021 | Art. 20a al. 1 | modifié | 01.01.2021 | 2021_007 |
+| 14.12.2021 | Art. 20a al. 1 | modifié | 11.05.2022 | 2021_176 |
 
 # Tableau des modifications – Par article
 
@@ -239,3 +248,4 @@ Arrête:
 | Section 3a | introduit | 01.09.2020 | 01.09.2020 | 2020_104 |
 | Art. 20a | introduit | 01.09.2020 | 01.09.2020 | 2020_104 |
 | Art. 20a al. 1 | modifié | 19.01.2021 | 01.01.2021 | 2021_007 |
+| Art. 20a al. 1 | modifié | 14.12.2021 | 11.05.2022 | 2021_176 |
