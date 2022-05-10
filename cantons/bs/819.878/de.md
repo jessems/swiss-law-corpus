@@ -3,133 +3,105 @@ jurisdiction: "BS"
 number: "819.878"
 title: "Dringlicher Grossratsbeschluss über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-06-27"
-source: "https://www.lexfind.ch/tolv/207505/de"
+version: "2022-05-11"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/819.878/versions/5559/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33501"
-format: "pdf"
+format: "lexwork"
 ---
 
-COVID-19-GRB-Publikumsanlässe
-
 819.878
 
-Dringlicher Grossratsbeschluss über Massnahmen für Publikumsanlässe
-von überkantonaler Bedeutung im Zusammenhang mit der Covid-19Epidemie
+Dringlicher Grossratsbeschluss über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der Covid-19-Epidemie
+
 (Covid-19-GRB-Publikumsanlässe)
-Vom 23. Juni 2021 (Stand 27. Juni 2021)
+
+Vom 23. Juni 2021 (Stand 11. Mai 2022)
+
 Der Grosse Rat des Kantons Basel-Stadt,
-in Ausführung von § 29 und gestützt auf §§ 84 sowie 88 Abs. 1 lit. a der Verfassung des Kantons
-Basel-Stadt vom 23. März 2005 1) sowie gestützt auf Art. 11a des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid19-Gesetz) vom 25. September 2020 2) und die Verordnung des Bundesrates über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung Publikumsanlässe) vom 26. Mai 2021 3), nach Einsichtnahme in den Ratschlag des
-Regierungsrates Nr. 21.0789.01 vom 8. Juni 2021,
+
+in Ausführung von § 29 und gestützt auf §§ 84 sowie 88 Abs. 1 lit. a der Verfassung des Kantons Basel-Stadt vom 23. März 2005[^1] sowie gestützt auf Art. 11a des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) vom 25. September 2020[^2] und die Verordnung des Bundesrates über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung Publikumsanlässe) vom 26. Mai 2021[^3], nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 21.0789.01 vom 8. Juni 2021,
+
 beschliesst:
 
-I. Allgemein
-Ziff. 1
+# I. Allgemein
 
-Gegenstand und Zweck
+###### Ziff. 1 Gegenstand und Zweck
 
-Dieser Beschluss regelt die Unterstützung gemäss Covid-19-Verordnung Publikumsanlässe.
-Soweit der vorliegende Beschluss keine abweichenden Regelungen enthält, gelten die Bestimmungen
-der Covid-19-Verordnung Publikumsanlässe.
-1
-2
+<sup>1</sup> Dieser Beschluss regelt die Unterstützung gemäss Covid-19-Verordnung Publikumsanlässe.
 
-Ziff. 2
-1
+<sup>2</sup> Soweit der vorliegende Beschluss keine abweichenden Regelungen enthält, gelten die Bestimmungen der Covid-19-Verordnung Publikumsanlässe.
 
-Zu diesem Zweck wird ein Betrag von Fr. 19 Mio. bereitgestellt.
+###### Ziff. 2 Finanzierung
 
-Ziff. 3
-1
+<sup>1</sup> Zu diesem Zweck wird ein Betrag von Fr. 31.75 Mio. bereitgestellt. \*
 
-Finanzierung
+###### Ziff. 3 Einreichen der Gesuche
 
-Einreichen der Gesuche
+<sup>1</sup> Das Präsidialdepartement ist für die Abwicklung zuständig und richtet ein Sekretariat ein.
 
-Das Präsidialdepartement ist für die Abwicklung zuständig und richtet ein Sekretariat ein.
+# II. Anforderungen
 
-II. Anforderungen
-Ziff. 4
+###### Ziff. 4 Anforderungen an die Veranstaltungsunternehmen
 
-Anforderungen an die Veranstaltungsunternehmen
+<sup>1</sup> Gesuchsberechtigt sind Veranstaltungsunternehmen gemäss Art. 3 Covid-19-Verordnung Publikumsanlässe.
 
-Gesuchsberechtigt sind Veranstaltungsunternehmen gemäss Art. 3 Covid-19-Verordnung Publikumsanlässe.
-1
+###### Ziff. 5 Anforderungen an die Veranstaltungen
 
-Ziff. 5
+<sup>1</sup> In Abweichung zur Covid-19-Verordnung Publikumsanlässe werden Veranstaltungen von überkantonaler Bedeutung unterstützt, deren Durchführungen zwischen dem 1. Juli 2021 und dem 31. Dezember 2022 im Kanton Basel-Stadt geplant sind. \*
 
-Anforderungen an die Veranstaltungen
+<sup>2</sup> Die Veranstaltungen müssen ausserdem
 
-In Abweichung zur Covid-19-Verordnung Publikumsanlässe werden Veranstaltungen von überkantonaler Bedeutung unterstützt, deren Durchführungen zwischen dem 1. Juli 2021 und dem 30. April
-2022 im Kanton Basel-Stadt geplant sind.
-2
-Die Veranstaltungen müssen ausserdem
-a)
-als öffentlich zugängliche Publikumsanlässe für mehr als 5'000 Personen pro Tag oder
-1
+- a) als öffentlich zugängliche Publikumsanlässe für mehr als 5'000 Personen pro Tag oder
+- b) als mehrtägige und öffentlich zugängliche Publikumsanlässe konzipiert sein, die an direkt aufeinander folgenden Tagen stattfinden und pro Tag für mehr als 1'000 Personen und insgesamt für mehr als 5'000 Personen konzipiert sind.
 
-1)
-2)
-3)
+<sup>3</sup> Im Übrigen richten sich die Anforderungen nach der Covid-19-Verordnung Publikumsanlässe.
 
-SG 111.100
-SR 818.102
-SR 818.101.28
+###### Ziff. 6 Prüfung der Gesuche
 
-1
+<sup>1</sup> Über Gesuche gemäss Ziff. 7 und 8 entscheidet der Regierungsrat abschliessend.
 
-COVID-19-GRB-Publikumsanlässe
+<sup>2</sup> Es besteht kein Rechtsanspruch auf Zusicherungen gemäss Ziff. 7.
 
-b)
+# III. Zusicherung betreffend Beteiligung an ungedeckten Kosten
 
-3
+###### Ziff. 7 Verfügung über Zusicherung der Kostenbeteiligung
 
-2
+<sup>1</sup> Sind die Voraussetzungen gemäss diesem Beschluss sowie der Covid-19-Verordnung Publikumsanlässe erfüllt, entscheidet der Regierungsrat vorab der Veranstaltung und in der Planungsphase über die Zusicherung der Beteiligung an ungedeckten Kosten.
 
-als mehrtägige und öffentlich zugängliche Publikumsanlässe konzipiert sein, die an direkt
-aufeinander folgenden Tagen stattfinden und pro Tag für mehr als 1'000 Personen und
-insgesamt für mehr als 5'000 Personen konzipiert sind.
+# IV. Entscheid betreffend Beteiligung an ungedeckten Kosten
 
-Im Übrigen richten sich die Anforderungen nach der Covid-19-Verordnung Publikumsanlässe.
+###### Ziff. 8 Gesuch um Kostenbeteiligung
 
-Ziff. 6
-1
+<sup>1</sup> Veranstaltungsunternehmen, welche eine Zusicherung gemäss Ziff. 7 haben, müssen bis spätestens am 30. Juni 2023 ein Gesuch um Beteiligung an ungedeckten Kosten stellen, sofern die Voraussetzungen gemäss Art. 2 Covid-19-Verordnung Publikumsanlässe eingetreten sind. \*
 
-819.878
+# V. Schlussbestimmungen
 
-Prüfung der Gesuche
+###### Ziff. 9 Ausführungsbestimmungen
 
-Über Gesuche gemäss Ziff. 7 und 8 entscheidet der Regierungsrat abschliessend.
-Es besteht kein Rechtsanspruch auf Zusicherungen gemäss Ziff. 7.
+<sup>1</sup> Der Regierungsrat kann das Nähere in einer Verordnung regeln.
 
-III. Zusicherung betreffend Beteiligung an ungedeckten Kosten
-Ziff. 7
+Dieser dringliche Beschluss ist zu publizieren; er unterliegt dem Referendum und tritt nach Massgabe von § 84 der Verfassung des Kantons Basel-Stadt sofort in Kraft. Er hat dieselbe Geltungsdauer wie die Covid-19-Verordnung Publikumsanlässe des Bundesrates.
 
-Verfügung über Zusicherung der Kostenbeteiligung
+KB 26.06 2021
 
-Sind die Voraussetzungen gemäss diesem Beschluss sowie der Covid-19-Verordnung Publikumsanlässe erfüllt, entscheidet der Regierungsrat vorab der Veranstaltung und in der Planungsphase über die
-Zusicherung der Beteiligung an ungedeckten Kosten.
-1
+# Änderungstabelle - Nach Beschluss
 
-IV. Entscheid betreffend Beteiligung an ungedeckten Kosten
-Ziff. 8
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 23.06.2021 | 27.06.2021 | Erlass | Erstfassung | KB 26.06 2021 |
+| 11.05.2022 | 11.05.2022 | Ziff. 2 Abs. 1 | geändert | KB 14.05.2022 |
+| 11.05.2022 | 11.05.2022 | Ziff. 5 Abs. 1 | geändert | KB 14.05.2022 |
+| 11.05.2022 | 11.05.2022 | Ziff. 8 Abs. 1 | geändert | KB 14.05.2022 |
 
-Gesuch um Kostenbeteiligung
+# Änderungstabelle - Nach Artikel
 
-Veranstaltungsunternehmen, welche eine Zusicherung gemäss Ziff. 7 haben, können ein Gesuch um
-Beteiligung an ungedeckten Kosten stellen, sofern die Voraussetzungen gemäss Art. 2 Covid-19-Verordnung Publikumsanlässe eingetreten sind.
-1
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.06.2021 | 27.06.2021 | Erstfassung | KB 26.06 2021 |
+| Ziff. 2 Abs. 1 | 11.05.2022 | 11.05.2022 | geändert | KB 14.05.2022 |
+| Ziff. 5 Abs. 1 | 11.05.2022 | 11.05.2022 | geändert | KB 14.05.2022 |
+| Ziff. 8 Abs. 1 | 11.05.2022 | 11.05.2022 | geändert | KB 14.05.2022 |
 
-V. Schlussbestimmungen
-Ziff. 9
-1
-
-Ausführungsbestimmungen
-
-Der Regierungsrat kann das Nähere in einer Verordnung regeln.
-
-Dieser dringliche Beschluss ist zu publizieren; er unterliegt dem Referendum und tritt nach Massgabe
-von § 84 der Verfassung des Kantons Basel-Stadt sofort in Kraft. Er hat dieselbe Geltungsdauer wie
-die Covid-19-Verordnung Publikumsanlässe des Bundesrates.
-
-2
+[^1]: SG 111.100
+[^2]: SR 818.102
+[^3]: SR 818.101.28
