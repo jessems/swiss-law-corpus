@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "819.878"
 title: "Dringlicher Grossratsbeschluss über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-06-27"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/819.878/versions/5288/show_as_json"
+version: "2022-05-11"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/819.878/versions/5559/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33501"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dringlicher Grossratsbeschluss über Massnahmen für Publikumsanlässe von über
 
 (Covid-19-GRB-Publikumsanlässe)
 
-Vom 23. Juni 2021 (Stand 27. Juni 2021)
+Vom 23. Juni 2021 (Stand 11. Mai 2022)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### Ziff. 2 Finanzierung
 
-<sup>1</sup> Zu diesem Zweck wird ein Betrag von Fr. 19 Mio. bereitgestellt.
+<sup>1</sup> Zu diesem Zweck wird ein Betrag von Fr. 31.75 Mio. bereitgestellt. \*
 
 ###### Ziff. 3 Einreichen der Gesuche
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ###### Ziff. 5 Anforderungen an die Veranstaltungen
 
-<sup>1</sup> In Abweichung zur Covid-19-Verordnung Publikumsanlässe werden Veranstaltungen von überkantonaler Bedeutung unterstützt, deren Durchführungen zwischen dem 1. Juli 2021 und dem 30. April 2022 im Kanton Basel-Stadt geplant sind.
+<sup>1</sup> In Abweichung zur Covid-19-Verordnung Publikumsanlässe werden Veranstaltungen von überkantonaler Bedeutung unterstützt, deren Durchführungen zwischen dem 1. Juli 2021 und dem 31. Dezember 2022 im Kanton Basel-Stadt geplant sind. \*
 
 <sup>2</sup> Die Veranstaltungen müssen ausserdem
 
@@ -72,7 +72,7 @@ beschliesst:
 
 ###### Ziff. 8 Gesuch um Kostenbeteiligung
 
-<sup>1</sup> Veranstaltungsunternehmen, welche eine Zusicherung gemäss Ziff. 7 haben, können ein Gesuch um Beteiligung an ungedeckten Kosten stellen, sofern die Voraussetzungen gemäss Art. 2 Covid-19-Verordnung Publikumsanlässe eingetreten sind.
+<sup>1</sup> Veranstaltungsunternehmen, welche eine Zusicherung gemäss Ziff. 7 haben, müssen bis spätestens am 30. Juni 2023 ein Gesuch um Beteiligung an ungedeckten Kosten stellen, sofern die Voraussetzungen gemäss Art. 2 Covid-19-Verordnung Publikumsanlässe eingetreten sind. \*
 
 # V. Schlussbestimmungen
 
@@ -89,12 +89,18 @@ KB 26.06 2021
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 23.06.2021 | 27.06.2021 | Erlass | Erstfassung | KB 26.06 2021 |
+| 11.05.2022 | 11.05.2022 | Ziff. 2 Abs. 1 | geändert | KB 14.05.2022 |
+| 11.05.2022 | 11.05.2022 | Ziff. 5 Abs. 1 | geändert | KB 14.05.2022 |
+| 11.05.2022 | 11.05.2022 | Ziff. 8 Abs. 1 | geändert | KB 14.05.2022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.06.2021 | 27.06.2021 | Erstfassung | KB 26.06 2021 |
+| Ziff. 2 Abs. 1 | 11.05.2022 | 11.05.2022 | geändert | KB 14.05.2022 |
+| Ziff. 5 Abs. 1 | 11.05.2022 | 11.05.2022 | geändert | KB 14.05.2022 |
+| Ziff. 8 Abs. 1 | 11.05.2022 | 11.05.2022 | geändert | KB 14.05.2022 |
 
 [^1]: SG 111.100
 [^2]: SR 818.102
