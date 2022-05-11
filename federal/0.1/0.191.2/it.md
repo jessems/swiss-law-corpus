@@ -4,44 +4,38 @@ sr: "0.191.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1260_1260_1260"
 title: "Convenzione dell'8 dicembre 1969 sulle missioni speciali"
 lang: "it"
-version: "2008-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1260_1260_1260/20080123/it/xml/fedlex-data-admin-ch-eli-cc-1985-1260_1260_1260-20080123-it-xml-1.xml"
+version: "2022-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1260_1260_1260/20220512/it/xml/fedlex-data-admin-ch-eli-cc-1985-1260_1260_1260-20220512-it-xml-10.xml"
 format: "akn"
 ---
 
 0.191.2
 
-RU **1985** 1260; FF **1976** III 325
+<sup></sup>RU **1985** 1260; FF **1976** III 325
 
 Traduzione
 
 Convenzione<br>sulle missioni speciali
 
-Conchiusa a New York l’8 dicembre 1969
+Conchiusa a New York l’8 dicembre 1969<br>Approvata dall’Assemblea federale il 25 marzo 1977[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 3 novembre 1977<br>Entrata in vigore per la Svizzera il 21 giugno 1985
 
-Approvata dall’Assemblea federale il 25 marzo 1977[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 3 novembre 1977
-
-Entrata in vigore per la Svizzera il 21 giugno 1985
-
-(Stato 23 gennaio 2008)
+(Stato 12 maggio 2022)
 
 Gli Stati Partecipanti alla presente Convenzione,
 
-Rammentando che sempre è stato concesso un trattamento particolare alle missioni speciali,
+Rammentando che sempre è stato concesso un trattamento particolare alle missioni speciali;
 
-Coscienti delle finalità e dei principi della Carta delle Nazioni Unite[^2] concernente l’uguaglianza sovrana degli Stati, il mantenimento della pace e della sicurezza internazionali e lo sviluppo delle relazioni pacifiche della cooperazione tra gli Stati,
+Coscienti delle finalità e dei principi della Carta delle Nazioni Unite[^2] concernente l’uguaglianza sovrana degli Stati, il mantenimento della pace e della sicurezza internazionali e lo sviluppo delle relazioni pacifiche della cooperazione tra gli Stati;
 
-Rammentando che l’importanza del problema delle missioni speciali è stato riconosciuto nella Conferenza delle Nazioni Unite sui rapporti e le immunità diplomatiche come anche nella risoluzione prima adottata da detta Conferenza il 10 aprile 1961,
+Rammentando che l’importanza del problema delle missioni speciali è stato riconosciuto nella Conferenza delle Nazioni Unite sui rapporti e le immunità diplomatiche come anche nella risoluzione prima adottata da detta Conferenza il 10 aprile 1961;
 
-Considerando che la Conferenza delle Nazioni Unite sui rapporti e le immunità diplomatiche ha adottato la Convenzione di Vienna sui rapporti diplomatici che è stata aperta alla firma il 18 aprile 1961[^3],
+Considerando che la Conferenza delle Nazioni Unite sui rapporti e le immunità diplomatiche ha adottato la Convenzione di Vienna sui rapporti diplomatici che è stata aperta alla firma il 18 aprile 1961[^3];
 
-Considerando che la Conferenza delle Nazioni Unite sui rapporti consolari ha adottato la Convenzione di Vienna sui rapporti consolari che è stata aperta alla firma il 24 aprile 1963[^4],
+Considerando che la Conferenza delle Nazioni Unite sui rapporti consolari ha adottato la Convenzione di Vienna sui rapporti consolari che è stata aperta alla firma il 24 aprile 1963[^4];
 
-Persuasi che una Convenzione internazionale sulle missioni speciali completerebbe le due menzionate Convenzioni e contribuirebbe a promuovere i rapporti d’amicizia tra i Paesi indipendentemente dai loro regimi costituzionali e sociali,
+Persuasi che una Convenzione internazionale sulle missioni speciali completerebbe le due menzionate Convenzioni e contribuirebbe a promuovere i rapporti d’amicizia tra i Paesi indipendentemente dai loro regimi costituzionali e sociali;
 
-Convinti che la finalità dei privilegi e dell’immunità concernenti le missioni speciali non risiedono nell’avvantaggiare individui bensì nel garantire il compimento efficace delle funzioni della missione avente carattere rappresentativo di uno Stato,
+Convinti che la finalità dei privilegi e dell’immunità concernenti le missioni speciali non risiedono nell’avvantaggiare individui bensì nel garantire il compimento efficace delle funzioni della missione avente carattere rappresentativo di uno Stato;
 
 Affermando che le regole del diritto internazionale abitudinario continuano a reggere le questioni che non sono state disciplinate dalle disposizioni della presente Convenzione,
 
@@ -438,10 +432,11 @@ L’originale della presente Convenzione, i cui testi inglese, cinese, spagnolo,
 
 (Seguono le firme)
 
-Campo d’applicazione il 23 gennaio 2008
+Campo d’applicazione il 12 maggio 2022
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Arabia Saudita | 10 maggio | 2022 A | 9 giugno | 2022 |
 | Argentina | 13 ottobre | 1972 | 21 giugno | 1985 |
 | Austria | 22 agosto | 1978 A | 21 giugno | 1985 |
 | Belarus | 28 agosto | 1997 A | 27 settembre | 1997 |
@@ -463,9 +458,10 @@ Campo d’applicazione il 23 gennaio 2008
 | Liberia | 16 settembre | 2005 A | 16 ottobre | 2005 |
 | Liechtenstein | 3 agosto | 1977 | 21 giugno | 1985 |
 | Lituania | 5 agosto | 2004 A | 4 settembre | 2004 |
-| Macedonia | 29 dicembre | 2005 S | 17 novembre | 1991 |
+| Macedonia del Nord | 29 dicembre | 2005 S | 17 novembre | 1991 |
 | Messico | 31 gennaio | 1979 A | 21 giugno | 1985 |
 | Montenegro | 23 ottobre | 2006 S | 3 giugno | 2006 |
+| Palestina | 22 marzo | 2018 A | 21 aprile | 2018 |
 | Paraguay | 19 settembre | 1975 A | 21 giugno | 1985 |
 | Polonia | 22 marzo | 1977 A | 21 giugno | 1985 |
 | Repubblica Ceca | 22 febbraio | 1993 S | 1° gennaio | 1993 |
@@ -480,23 +476,7 @@ Campo d’applicazione il 23 gennaio 2008
 | Tunisia | 2 novembre | 1971 | 21 giugno | 1985 |
 | Ucraina | 27 agosto | 1993 A | 26 settembre | 1993 |
 | Uruguay | 17 dicembre | 1980 A | 21 giugno | 1985 |
-| * Riserve, vedi qui appresso. |  |  |  |  |
-
-Riserve
-
-# Bulgaria
-
-Riserva relativa all’articolo 8:
-
-Conformemente al principio di uguaglianza sovrana degli Stati, la Repubblica popolare di Bulgaria è del parere che ogni divergenza sulla determinazione dell’effettivo della missione speciale deve essere retta da un accordo tra lo Stato inviante e quello ospitante.
-
-Riserva relativa all’articolo 25:
-
-La Repubblica popolare di Bulgaria non riconosce le disposizioni dell’articolo 25 paragrafo 1 della Convenzione secondo le quali in caso d’incendio o altro sinistro gli agenti dello Stato ospitante possono penetrare nei locali in cui la missione speciale è sistemata senza il consenso esplicito del capo della missione speciale o, all’occorrenza, del capo della missione permanente.
-
-# Cuba
-
-Il Governo rivoluzionario della Repubblica di Cuba formula una riserva espressa per quanto concerne l’articolo 25 paragrafo 1 terzo periodo e, per conseguenza, non accetta che il consenso del capo della missione speciale si possa presumere acquisito nei casi contemplati nel detto paragrafo né in nessun altro caso.
+| * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org , oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), <br>Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 lett. a del DF del 25 mar. 1977 (RU 1985 1259).
 [^2]: RS 0.120
