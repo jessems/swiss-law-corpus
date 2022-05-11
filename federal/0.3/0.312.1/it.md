@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statuto di Roma della Corte penale internazionale del 17 luglio 1998"
 lang: "it"
-version: "2021-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20210707/it/xml/fedlex-data-admin-ch-eli-cc-2002-586-20210707-it-xml-1.xml"
+version: "2022-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20220512/it/xml/fedlex-data-admin-ch-eli-cc-2002-586-20220512-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,17 +15,11 @@ RU **2002** 3743; FF **2001** 311
 
 Traduzione
 
-Statuto di Roma<br>della Corte penale internazionale[^1]
+Statuto di Roma<br>della Corte penale internazionale**[^1]**
 
-Concluso a Roma il 17 luglio 1998
+Concluso a Roma il 17 luglio 1998<br>Approvato dall’Assemblea federale il 22 giugno 2001[^2]<br>Ratificato con strumenti depositati dalla Svizzera il 12 ottobre 2001<br>Entrato in vigore per la Svizzera il 1° luglio 2002
 
-Approvato dall’Assemblea federale il 22 giugno 2001[^2]
-
-Ratificato con strumenti depositati dalla Svizzera il 12 ottobre 2001
-
-Entrato in vigore per la Svizzera il 1° luglio 2002
-
-(Stato 7 luglio 2021)
+(Stato 12 maggio 2022)
 
 *Preambolo*
 
@@ -1953,7 +1947,7 @@ Seguono le firme
 
 )
 
-Campo d’applicazione il 2 agosto 2018
+Campo d’applicazione il 12 maggio 2022
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -1999,7 +1993,6 @@ Campo d’applicazione il 2 agosto 2018
 | El Salvador<sup>*</sup> | 3 marzo | 2016 A | 1° giugno | 2016 |
 | Estonia<sup>*</sup> | 30 gennaio | 2002 | 1° luglio | 2002 |
 | Figi | 29 novembre | 1999 | 1° luglio | 2002 |
-| Filippine[^22] | 30 agosto | 2011 | 1° novembre | 2011 |
 | Finlandia<sup>* **</sup> | 29 dicembre | 2000 | 1° luglio | 2002 |
 | Francia<sup>*</sup> | 9 giugno | 2000 | 1° luglio | 2002 |
 | Gabon | 20 settembre | 2000 | 1° luglio | 2002 |
@@ -2022,13 +2015,14 @@ Campo d’applicazione il 2 agosto 2018
 | Isole Marshall<sup>*</sup> | 7 dicembre | 2000 | 1° luglio | 2002 |
 | Italia<sup>*</sup> | 26 luglio | 1999 | 1° luglio | 2002 |
 | Kenya | 15 marzo | 2005 | 1° giugno | 2005 |
+| Kiribati | 26 novembre | 2019 A | 1° febbraio | 2020 |
 | Lesotho<sup>*</sup> | 6 settembre | 2000 | 1° luglio | 2002 |
 | Lettonia<sup>*</sup> | 28 giugno | 2002 | 1° settembre | 2002 |
 | Liberia | 22 settembre | 2004 | 1° dicembre | 2004 |
 | Liechtenstein<sup>*</sup> | 2 ottobre | 2001 | 1° luglio | 2002 |
 | Lituania<sup>*</sup> | 12 maggio | 2003 | 1° agosto | 2003 |
 | Lussemburgo<sup>*</sup> | 8 settembre | 2000 | 1° luglio | 2002 |
-| Macedonia<sup>*</sup> | 6 marzo | 2002 | 1° luglio | 2002 |
+| Macedonia del Nord<sup>*</sup> | 6 marzo | 2002 | 1° luglio | 2002 |
 | Madagascar | 14 marzo | 2008 | 1° giugno | 2008 |
 | Malawi | 19 settembre | 2002 | 1° dicembre | 2002 |
 | Maldive | 21 settembre | 2011 A | 1° dicembre | 2011 |
@@ -2098,11 +2092,11 @@ Campo d’applicazione il 2 agosto 2018
 | Vanuatu | 2 dicembre | 2011 A | 1° febbraio | 2012 |
 | Venezuela | 7 giugno | 2000 | 1° luglio | 2002 |
 | Zambia | 13 novembre | 2002 | 1° febbraio | 2003 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Lo Statuto non vale per Tokelau.<sup>b</sup> Al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Lo Statuto non vale per Tokelau.<sup>b</sup> Al Regno in Europa. |  |  |  |  |
 
 Riserve e dichiarazioni
 
-**Svizzera**[^23]
+**Svizzera**[^22]
 
 Dichiarazione in virtù dell’articolo 87 paragrafi 1 e 2
 
@@ -2137,5 +2131,4 @@ Conformemente all’articolo 103 paragrafo 1 dello Statuto, la Svizzera dichiara
 [^19]: Introdotto dall’all. I n. 4 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2015 6(RU 2015 3825; FF 2014 1827).
 [^20]: Nuovo testo giusta l’all. I n. 7 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3825; FF 2014 1827).
 [^21]: Introdotto dall’all. I n. 5 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3825; FF 2014 1827).
-[^22]: Il 27 mar. 2018 le Filippine hanno notificato la rescissione dello Statuto giusta l’art. 127 cpv. 1, con effeto dal 17 mar. 2019.
-[^23]: Art. 1 cpv. 3 del DF del 22 giu. 2001 (RU 2002 3741).
+[^22]: Art. 1 cpv. 3 del DF del 22 giu. 2001 (RU 2002 3741).
