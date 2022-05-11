@@ -4,34 +4,34 @@ sr: "0.191.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1260_1260_1260"
 title: "Übereinkommen vom 8. Dezember 1969 über Sondermissionen"
 lang: "de"
-version: "2008-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1260_1260_1260/20080123/de/xml/fedlex-data-admin-ch-eli-cc-1985-1260_1260_1260-20080123-de-xml-1.xml"
+version: "2022-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1260_1260_1260/20220512/de/xml/fedlex-data-admin-ch-eli-cc-1985-1260_1260_1260-20220512-de-xml-10.xml"
 format: "akn"
 ---
 
-0.191.2 (Stand am 23. Januar 2008)**N****icht löschen bitte "****[^1]****" !!**
-
 0.191.2
+
+<sup></sup>AS **1985**1260; BBl **1976** III 301
 
 Übersetzung
 
 Übereinkommen über Sondermissionen
 
-Abgeschlossen in New York am 8. Dezember 1969<br>Von der Bundesversammlung genehmigt am 25. März 1977[^2]<br>Schweizerische Ratifikationsurkunde hinterlegt am 3. November 1977<br>In Kraft getreten für die Schweiz am 21. Juni 1985
+Abgeschlossen in New York am 8. Dezember 1969 <br>Von der Bundesversammlung genehmigt am 25. März 1977[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 3. November 1977 <br>In Kraft getreten für die Schweiz am 21. Juni 1985
 
-(Stand am 23. Januar 2008)
+(Stand am 12. Mai 2022)
 
 Die Vertragsstaaten dieses Übereinkommens
 
 eingedenk der besonderen Behandlung, die Sondermissionen stets zuteil geworden ist,
 
-in Anbetracht der in der Charta der Vereinten Nationen[^3] verkündeten Ziele und Grundsätze in bezug auf die souveräne Gleichheit der Staaten, in Wahrung des Weltfriedens und der internationalen Sicherheit sowie auf die Förderung freundschaftlicher Beziehungen und freundschaftlicher Zusammenarbeit zwischen den Staaten, eingedenk der Tatsache, dass die Bedeutung der Frage der Sondermissionen
+in Anbetracht der in der Charta der Vereinten Nationen[^2] verkündeten Ziele und Grundsätze in bezug auf die souveräne Gleichheit der Staaten, in Wahrung des Weltfriedens und der internationalen Sicherheit sowie auf die Förderung freundschaftlicher Beziehungen und freundschaftlicher Zusammenarbeit zwischen den Staaten, eingedenk der Tatsache, dass die Bedeutung der Frage der Sondermissionen
 
 während der Konferenz der Vereinten Nationen über den diplomatischen Verkehr und diplomatische Immunitäten sowie in der von der Konferenz am 10. April 1961 angenommenen Entschliessung 1 anerkannt wurde,
 
-in Anbetracht dessen, dass die Konferenz der Vereinten Nationen über den diplomatischen Verkehr und die diplomatischen Immunitäten das Wiener Übereinkommen über diplomatische Beziehungen angenommen und am 18. April 1961[^4] zur Unterzeichnung aufgelegt hat,
+in Anbetracht dessen, dass die Konferenz der Vereinten Nationen über den diplomatischen Verkehr und die diplomatischen Immunitäten das Wiener Übereinkommen über diplomatische Beziehungen angenommen und am 18. April 1961[^3] zur Unterzeichnung aufgelegt hat,
 
-in Anbetracht dessen, dass die Konferenz der Vereinten Nationen über konsularische Beziehungen das Wiener Übereinkommen über konsularische Beziehungen angenommen und am 24. April 1963[^5] zur Unterzeichnung aufgelegt hat,
+in Anbetracht dessen, dass die Konferenz der Vereinten Nationen über konsularische Beziehungen das Wiener Übereinkommen über konsularische Beziehungen angenommen und am 24. April 1963[^4] zur Unterzeichnung aufgelegt hat,
 
 in der Auffassung, dass ein internationales Übereinkommen über Sondermissionen die beiden genannten Übereinkommen ergänzen und zur Entwicklung freundschaftlicher Beziehungen zwischen den Nationen ungeachtet ihrer Verfassungs‑ und Gesellschaftsordnungen beitragen würde,
 
@@ -46,7 +46,7 @@ haben folgendes vereinbart:
 Im Sinne dieses Übereinkommens haben die nachstehenden Ausdrücke folgende Bedeutung:
 
 - a) der Ausdruck «Sondermission» bezeichnet eine einen Staat vertretende zeitweilige Mission, die von einem Staat mit Zustimmung eines anderen Staates in diesen entsandt wird, um mit ihm über besondere Fragen zu verhandeln oder dort eine bestimmte Aufgabe zu erfüllen;
-- b) der Ausdruck «ständige diplomatische Mission» bezeichnet eine diplomatische Mission im Sinne des Wiener Übereinkommens über diplomatische Beziehungen[^6];
+- b) der Ausdruck «ständige diplomatische Mission» bezeichnet eine diplomatische Mission im Sinne des Wiener Übereinkommens über diplomatische Beziehungen[^5];
 - c) der Ausdruck «konsularische Vertretung» bezeichnet jedes Generalkonsulat, Konsulat, Vizekonsulat und jede Konsularagentur;
 - d) der Ausdruck «Leiter einer Sondermission» bezeichnet eine Person, die vom Entsendestaat beauftragt ist, in dieser Eigenschaft tätig zu sein;
 - e) der Ausdruck «Vertreter des Entsendestaats in der Sondermission» bezeichnet jede Person, welcher der Entsendestaat diese Eigenschaft verliehen hat;
@@ -134,7 +134,7 @@ Dem Ministerium für Auswärtige Angelegenheiten oder einer anderen vereinbarten
 
 Sinne des Absatzes 1 befugt werden, für den Leiter der Sondermission oder den bezeichneten Vertreter zu amtieren oder im Namen der Mission einzelne Handlungen vorzunehmen.
 
-###### Art. 15 Dienststelle des Empfangsstaats, mit der die Amtsgeschäfte<br>zu führen sind
+###### Art. 15 Dienststelle des Empfangsstaats, mit der die Amtsgeschäfte <br>zu führen sind
 
 Alle Amtsgeschäfte, mit deren Wahrnehmung gegenüber dem Empfangsstaat der Entsendestaat die Sondermission beauftragt, sind mit dem oder über das Ministerium für Auswärtige Angelegenheiten oder mit einer anderen vereinbarten Dienststelle des Empfangsstaats zu führen.
 
@@ -430,7 +430,7 @@ Der Originaltext dieses Übereinkommens, dessen chinesischer, englischer, franz�
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 23. Januar 2008
+Geltungsbereich am 12. Mai 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -452,14 +452,16 @@ Geltungsbereich am 23. Januar 2008
 | Liberia | 16. September | 2005 B | 16. Oktober | 2005 |
 | Liechtenstein | 3. August | 1977 | 21. Juni | 1985 |
 | Litauen | 5. August | 2004 B | 4. September | 2004 |
-| Mazedonien | 29. Dezember | 2005 N | 17. November | 1991 |
 | Mexiko | 31. Januar | 1979 B | 21. Juni | 1985 |
 | Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
+| Nordmazedonien | 29. Dezember | 2005 N | 17. November | 1991 |
 | Österreich | 22. August | 1978 B | 21. Juni | 1985 |
+| Palästina | 22. März | 2018 B | 21. April | 2018 |
 | Paraguay | 19. September | 1975 B | 21. Juni | 1985 |
 | Philippinen | 26. November | 1976 | 21. Juni | 1985 |
 | Polen | 22. März | 1977 B | 21. Juni | 1985 |
 | Ruanda | 29. November | 1977 B | 21. Juni | 1985 |
+| Saudi-Arabien | 10. Mai | 2022 B | 9. Juni | 2022 |
 | Schweiz | 3. November | 1977 | 21. Juni | 1985 |
 | Serbien | 12. März | 2001 N | 27. April | 1992 |
 | Seychellen | 28. Dezember | 1977 B | 21. Juni | 1985 |
@@ -472,11 +474,10 @@ Geltungsbereich am 23. Januar 2008
 | Ukraine | 27. August | 1993 B | 26. September | 1993 |
 | Uruguay | 17. Dezember | 1980 B | 21. Juni | 1985 |
 | Zypern | 24. Januar | 1972 | 21. Juni | 1985 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
-[^1]: AS 1985 1260; BBl 1976 III 301
-[^2]: Art. 1 Abs. 1 Bst. a des BB vom 25. März 1977 (AS 1985 1259)
-[^3]: SR 0.120
-[^4]: SR 0.191.01
-[^5]: SR 0.191.02
-[^6]: SR 0.191.01
+[^1]: Art. 1 Abs. 1 Bst. a des BB vom 25. März 1977 (AS 1985 1259).
+[^2]: SR 0.120
+[^3]: SR 0.191.01
+[^4]: SR 0.191.02
+[^5]: SR 0.191.01
