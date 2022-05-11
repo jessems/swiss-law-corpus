@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statut de Rome de la Cour pénale internationale du 17 juillet 1998"
 lang: "fr"
-version: "2021-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20210707/fr/xml/fedlex-data-admin-ch-eli-cc-2002-586-20210707-fr-xml-1.xml"
+version: "2022-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20220512/fr/xml/fedlex-data-admin-ch-eli-cc-2002-586-20220512-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 12 octobre 2001
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 2002
 
-(Etat le 7 juillet 2021)
+(Etat le 12 mai 2022)
 
 *Préambule*
 
@@ -1949,7 +1949,7 @@ Fait à Rome ce dix-septième jour de juillet de l’an mil neuf cent quatre-vin
 
 *(Suivent les signatures)*
 
-Champ d’application le 2 août 2018
+Champ d’application le 12 mai 2022
 
 | États parties | Ratification Adhésion (A) Succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -2017,13 +2017,14 @@ Champ d’application le 2 août 2018
 | Japon | 17 juillet | 2007 A | 1<sup>er</sup> octobre | 2007 |
 | Jordanie* | 11 avril | 2002 | 1<sup>er</sup> juillet | 2002 |
 | Kenya | 15 mars | 2005 | 1<sup>er</sup> juin | 2005 |
+| Kiribati | 26 novembre | 2019 A | 1<sup>er</sup> février | 2020 |
 | Lesotho* | 6 septembre | 2000 | 1<sup>er</sup> juillet | 2002 |
 | Lettonie* | 28 juin | 2002 | 1<sup>er</sup> septembre | 2002 |
 | Libéria | 22 septembre | 2004 | 1<sup>er</sup> décembre | 2004 |
 | Liechtenstein* | 2 octobre | 2001 | 1<sup>er</sup> juillet | 2002 |
 | Lituanie* | 12 mai | 2003 | 1<sup>er</sup> août | 2003 |
 | Luxembourg* | 8 septembre | 2000 | 1<sup>er</sup> juillet | 2002 |
-| Macédoine* | 6 mars | 2002 | 1<sup>er</sup> juillet | 2002 |
+| Macédoine du Nord* | 6 mars | 2002 | 1<sup>er</sup> juillet | 2002 |
 | Madagascar | 14 mars | 2008 | 1<sup>er</sup> juin | 2008 |
 | Malawi | 19 septembre | 2002 | 1<sup>er</sup> décembre | 2002 |
 | Maldives | 21 septembre | 2011 A | 1<sup>er</sup> décembre | 2011 |
@@ -2050,7 +2051,7 @@ Champ d’application le 2 août 2018
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 17 juillet | 2001 | 1<sup>er</sup> juillet | 2002 |
 | Sint Maarten | 17 juillet | 2001 | 1<sup>er</sup> juillet | 2002 |
 | Pérou* | 10 novembre | 2001 | 1<sup>er</sup> juillet | 2002 |
-| Philippines[^22] | 30 août | 2011 | 1<sup>er</sup> novembre | 2011 |
+| Philippines | 30 août | 2011 | 1<sup>er</sup> novembre | 2011 |
 | Pologne* | 12 novembre | 2001 | 1<sup>er</sup> juillet | 2002 |
 | Portugal* | 5 février | 2002 | 1<sup>er</sup> juillet | 2002 |
 | République centrafricaine | 3 octobre | 2001 | 1<sup>er</sup> juillet | 2002 |
@@ -2100,7 +2101,7 @@ Champ d’application le 2 août 2018
 
 Réserves et déclarations
 
-**Suisse**[^23]
+**Suisse**[^22]
 
 Déclarations en vertu des par. 1 et 2 de l’art. 87
 
@@ -2135,5 +2136,4 @@ Conformément à l’art. 103, par. 1 du Statut, la Suisse déclare être prête
 [^19]: Introduit par le ch. 4 de l’annexe I des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825; FF 2014 1973).
 [^20]: Nouvelle teneur selon le ch. 7 de l’annexe I des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825; FF 2014 1973).
 [^21]: Introduit par le ch. 5 de l’annexe I des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825; FF 2014 1973).
-[^22]: Retrait du Statut conformément à son art. 27, par. 1, avec effet au 17 mars 2019.
-[^23]: Art. 1 al. 3 de l’AF du 21 juin 2001 (RO 2002 3741)
+[^22]: Art. 1 al. 3 de l’AF du 21 juin 2001 (RO 2002 3741)

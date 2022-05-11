@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Römer Statut des Internationalen Strafgerichtshofs vom 17. Juli 1998"
 lang: "de"
-version: "2021-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20210707/de/xml/fedlex-data-admin-ch-eli-cc-2002-586-20210707-de-xml-1.xml"
+version: "2022-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20220512/de/xml/fedlex-data-admin-ch-eli-cc-2002-586-20220512-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ AS **2002**3743; BBl **2001** 391
 
 Übersetzung
 
-Römer Statut <br>des Internationalen Strafgerichtshofs<sup>[^1]</sup> <sup>[^2]</sup>
+Römer Statut <br>des Internationalen Strafgerichtshofs**<sup>[^1]</sup>** **<sup>[^2]</sup>**
 
 Abgeschlossen in Rom am 17. Juli 1998 <br>Von der Bundesversammlung genehmigt am 22. Juni 2001[^3] <br>Ratifikationsurkunde durch die Schweiz hinterlegt am 12. Oktober 2001 <br>In Kraft getreten für die Schweiz am 1. Juli 2002
 
-(Stand am 7. Juli 2021)
+(Stand am 12. Mai 2022)
 
 *Präambel*
 
@@ -86,7 +86,7 @@ Die Gerichtsbarkeit des Gerichtshofs ist auf die schwersten Verbrechen beschrän
 - c) Kriegsverbrechen;
 - d) das Verbrechen der Aggression.
 
-<sup>2.</sup> ...[^5]
+<sup>2.</sup> …[^5]
 
 ###### Art. 6 Völkermord
 
@@ -654,7 +654,7 @@ Der Präsident sowie der Erste und der Zweite Vizepräsident bilden das Präsidi
 
 <sup>1.</sup> Die Anklagebehörde handelt unabhängig als selbstständiges Organ des Gerichtshofs. Ihr obliegt es, Unterbreitungen und inhaltlich erhärtete Informationen über der Gerichtsbarkeit des Gerichtshofs unterliegende Verbrechen entgegenzunehmen und zu prüfen sowie die Ermittlungen durchzuführen und vor dem Gerichtshof die Anklage zu vertreten. Ein Mitglied der Anklagebehörde darf Weisungen von einer Stelle ausserhalb des Gerichtshofs weder einholen noch befolgen.
 
-<sup>2.</sup> Der Ankläger ist Leiter der Anklagebehörde. Er besitzt die volle Dienstaufsicht über Führung und Verwaltung der Behörde einschliesslich ihres Personals, ihrer Einrichtungen und sonstigen Mittel. Dem Ankläger stehen ein oder mehrere Stellvertretende Ankläger zur Seite, die zur Ausführung aller Handlungen befugt sind, <br><br>welche nach diesem Statut dem Ankläger obliegen. Der Ankläger und die Stellvertretenden Ankläger müssen unterschiedliche Staatsangehörigkeit besitzen. Sie üben ihr Amt hauptamtlich aus.
+<sup>2.</sup> Der Ankläger ist Leiter der Anklagebehörde. Er besitzt die volle Dienstaufsicht über Führung und Verwaltung der Behörde einschliesslich ihres Personals, ihrer Einrichtungen und sonstigen Mittel. Dem Ankläger stehen ein oder mehrere Stellvertretende Ankläger zur Seite, die zur Ausführung aller Handlungen befugt sind, welche nach diesem Statut dem Ankläger obliegen. Der Ankläger und die Stellvertretenden Ankläger müssen unterschiedliche Staatsangehörigkeit besitzen. Sie üben ihr Amt hauptamtlich aus.
 
 <sup>3.</sup> Der Ankläger und die Stellvertretenden Ankläger müssen ein hohes sittliches Ansehen geniessen sowie ein Höchstmass an Sachverstand und umfangreiche praktische Erfahrung in der Strafverfolgung oder der Verhandlung von Strafsachen besitzen. Sie müssen über ausgezeichnete Kenntnisse mindestens einer der Arbeitssprachen des Gerichtshofs verfügen und diese fliessend sprechen.
 
@@ -810,7 +810,9 @@ so unterrichtet der Ankläger die Vorverfahrenskammer und den nach Artikel 14 un
 - b) ergreift geeignete Massnahmen, um die wirksame Ermittlung und Strafverfolgung von der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechen zu gewährleisten, wobei er die Interessen und persönlichen Lebensumstände der Opfer und Zeugen, namentlich Alter, Geschlecht im Sinne des Artikels 7 Absatz 3 und Gesundheitszustand, achtet und die Art des Verbrechens berücksichtigt, insbesondere soweit es mit sexueller Gewalt, geschlechtsspezifischer Gewalt oder Gewalt gegen Kinder verbunden ist, und
 - c) achtet uneingeschränkt die sich aus diesem Statut ergebenden Rechte der Personen.
 
-<sup>2.</sup> Der Ankläger kann Ermittlungen im Hoheitsgebiet eines Staates durchführen
+<sup>2.</sup>
+
+Der Ankläger kann Ermittlungen im Hoheitsgebiet eines Staates durchführen:
 
 - a) in Übereinstimmung mit Teil 9 oder
 - b) auf Grund einer Ermächtigung der Vorverfahrenskammer nach Artikel 57 Absatz 3 Buchstabe d.
@@ -1822,7 +1824,7 @@ Geschehen zu Rom am 17. Juli 1998.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 2. August 2018
+Geltungsbereich am 12. Mai 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1879,6 +1881,7 @@ Geltungsbereich am 2. August 2018
 | Kanada | 7. Juli | 2000 | 1. Juli | 2002 |
 | Kap Verde* | 10. Oktober | 2011 | 1. Januar | 2012 |
 | Kenia | 15. März | 2005 | 1. Juni | 2005 |
+| Kiribati | 26. November | 2019 B | 1. Februar | 2020 |
 | Kolumbien<sup>*</sup> | 5. August | 2002 | 1. November | 2002 |
 | Komoren | 18. August | 2006 | 1. November | 2006 |
 | Kongo (Brazzaville) | 3. Mai | 2004 | 1. August | 2004 |
@@ -1919,7 +1922,6 @@ Geltungsbereich am 2. August 2018
 | Panama<sup>*</sup> | 21. März | 2002 | 1. Juli | 2002 |
 | Paraguay | 14. Mai | 2001 | 1. Juli | 2002 |
 | Peru<sup>*</sup> | 10. November | 2001 | 1. Juli | 2002 |
-| Philippinen[^76] | 30. August | 2011 | 1. November | 2011 |
 | Polen<sup>*</sup> | 12. November | 2001 | 1. Juli | 2002 |
 | Portugal<sup>*</sup> | 5. Februar | 2002 | 1. Juli | 2002 |
 | Rumänien<sup>*</sup> | 11. April | 2002 | 1. Juli | 2002 |
@@ -1967,11 +1969,11 @@ Geltungsbereich am 2. August 2018
 | Turks- und Caicosinseln | 11. März | 2010 | 11. März | 2010 |
 | Zentralafrikanische Republik | 3. Oktober | 2001 | 1. Juli | 2002 |
 | Zypern<sup>*</sup> | 7. März | 2002 | 1. Juli | 2002 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Statut gilt nicht für Tokelau.<sup>b</sup>Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Statut gilt nicht für Tokelau.<sup>b</sup>Für das Königreich in Europa. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
-Schweiz**[^77]**
+Schweiz**[^76]**
 
 Erklärungen der Schweiz auf Grund des Artikels 87 Absätze 1 und 2
 
@@ -2060,5 +2062,4 @@ Die Schweiz erklärt ihre Bereitschaft, nach Artikel 103 Absatz 1 des Statuts Pe
 [^73]: D, A: Vernehmung
 [^74]: D, A: Vernehmung
 [^75]: D, A: vernommenen
-[^76]: Rücktritt vom Statut gemäss Art. 127 Abs. 1 mit Wirkung per 17. März 2019
-[^77]: Art. 1 Abs. 3 des BB vom 22. Juni 2001 (AS 2002 3741)
+[^76]: Art. 1 Abs. 3 des BB vom 22. Juni 2001 (AS 2002 3741)
