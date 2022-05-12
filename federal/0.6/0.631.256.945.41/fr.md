@@ -4,20 +4,22 @@ sr: "0.631.256.945.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1956/532_577_581"
 title: "Convention du 2 juillet 1953 entre la Suisse et l'Italie relative au trafic de frontière et au pacage (avec annexes, échanges de lettres et procès-verbal)"
 lang: "fr"
-version: "1956-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/532_577_581/19560217/fr/xml/fedlex-data-admin-ch-eli-cc-1956-532_577_581-19560217-fr-xml-1.xml"
+version: "2022-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/532_577_581/20220513/fr/xml/fedlex-data-admin-ch-eli-cc-1956-532_577_581-20220513-fr-xml-2.xml"
 format: "akn"
 ---
 
-0.631.256.945.41 (Etat le 5 novembre 1999)Nicht löschen bitte "[^1] " !!
-
 0.631.256.945.41
 
-Traduction*[^2]*
+<sup></sup>RO **1956** 577; FF **1955** II 762
+
+Traduction[^1]
 
 Convention<br>entre la Suisse et l’Italie<br>relative au trafic de frontière et au pacage
 
-Conclue le 2 juillet 1953<br>Approuvée par l’Assemblée fédérale le 22 décembre 1955[^3]<br>Instruments de ratification échangés le 17 février 1956<br>Entrée en vigueur le 17 février 1956
+Conclue le 2 juillet 1953<br>Approuvée par l’Assemblée fédérale le 22 décembre 1955[^2]<br>Instruments de ratification échangés le 17 février 1956<br>Entrée en vigueur le 17 février 1956
+
+(État le 13 mai 2022)
 
 Le président de la République italienne<br>e<br>le Conseil fédéral de la Confédération suisse
 
@@ -37,7 +39,7 @@ Les listes des Communes ou fractions de Communes comprises dans les zones préci
 
 Sont réputés «frontaliers», au sens de la présente Convention, les personnes qui habitent dans la zone frontière de l’un des deux Pays et qui se rendent fréquemment dans la zone frontière limitrophe pour leur activité habituelle, pour leurs intérêts privés ou pour des raisons permanentes de famille.
 
-A part les exceptions prévues par la présente Convention, le «trafic de frontière» s’entend des importations et des exportations (définitives ou temporaires) se déroulant entre les deux zones susmentionnées, limitrophes et contiguës, en tant qu’il s’agit d’échanges effectués exclusivement par des frontaliers pour les besoins normaux de leur propre ménage ou de la culture et de l’amodiation de leurs terres.
+À part les exceptions prévues par la présente Convention, le «trafic de frontière» s’entend des importations et des exportations (définitives ou temporaires) se déroulant entre les deux zones susmentionnées, limitrophes et contiguës, en tant qu’il s’agit d’échanges effectués exclusivement par des frontaliers pour les besoins normaux de leur propre ménage ou de la culture et de l’amodiation de leurs terres.
 
 Le mouvement des personnes dans le trafic de frontière précité est, en ce qui concerne les prescriptions de police, régi par les accords spéciaux en la matière, conclus entre les deux Pays.
 
@@ -57,7 +59,7 @@ I. Les «frontaliers» qui ont leurs exploitations agricoles et forestières dan
 - d. les vivres et les boissons (sauf les boissons alcooliques, à l’exception du vin, du cidre et de la bière) nécessaires à l’entretien des ouvriers pendant la période des travaux;
 - e. les fourrages nécessaires à l’entretien des animaux durant la même période.
 
-A la fin du pacage ou des travaux, les animaux, engins, outils, machines et véhicules, de même que les excédents de fourrages, de carburants contenus dans le réservoir normal précité, de lubrifiants, d’engrais, de semences et de tout autre matériel devront être réexportés. Un cautionnement ne sera pas exigé, sauf si l’on est fondé à soupçonner des abus. En ce qui concerne les animaux conduits au pacage journalier, les bureaux n’appliqueront que les mesures de contrôle tendant à empêcher des abus éventuels. Le pacage de longue durée est régi par les normes de l’art. 6.
+À la fin du pacage ou des travaux, les animaux, engins, outils, machines et véhicules, de même que les excédents de fourrages, de carburants contenus dans le réservoir normal précité, de lubrifiants, d’engrais, de semences et de tout autre matériel devront être réexportés. Un cautionnement ne sera pas exigé, sauf si l’on est fondé à soupçonner des abus. En ce qui concerne les animaux conduits au pacage journalier, les bureaux n’appliqueront que les mesures de contrôle tendant à empêcher des abus éventuels. Le pacage de longue durée est régi par les normes de l’art. 6.
 
 II. Sont également au bénéfice de la franchise de tout droit d’entrée ou de sortie, ainsi que de toute autre taxe ou impôt:
 
@@ -161,7 +163,7 @@ Lorsque cette nécessité est établie, on pourra renoncer, en règle générale
 
 ###### Art. 8
 
-Les médecins, les vétérinaires et les sages-femmes domiciliés dans l’une des deux zones et autorisés à exercer leur profession aux termes de la Convention du 28 juin 1888[^4] peuvent franchir la frontière au moyen d’un véhicule (bicyclette, motocyclette ou automobile) sans fournir de garantie pour ces moyens de transport. Les normes régissant l’application de cette facilité seront fixées, d’un commun accord, par les douanes des deux pays.
+Les médecins, les vétérinaires et les sages-femmes domiciliés dans l’une des deux zones et autorisés à exercer leur profession aux termes de la Convention du 28 juin 1888[^3] peuvent franchir la frontière au moyen d’un véhicule (bicyclette, motocyclette ou automobile) sans fournir de garantie pour ces moyens de transport. Les normes régissant l’application de cette facilité seront fixées, d’un commun accord, par les douanes des deux pays.
 
 En cas de nécessité, ces personnes pourront franchir la frontière – sans payer de taxes spéciales – à toute heure et même par des routes non ouvertes au trafic douanier, à condition qu’elles n’emportent pas de marchandises passibles de droits de douane.
 
@@ -207,7 +209,7 @@ Après la première séance, la Commission se réunira à la demande de l’une 
 
 ###### Art. 13
 
-Les dispositions des art. 16 et 17 du Traité de commerce du 27 janvier 1923[^5] entre l’Italie et la Suisse sont abrogées.
+Les dispositions des art. 16 et 17 du Traité de commerce du 27 janvier 1923[^4] entre l’Italie et la Suisse sont abrogées.
 
 ###### Art. 14
 
@@ -230,7 +232,7 @@ Annexe I
 
 Val d’Aoste
 
-Courmayeur, Saint-Rhémy, Saint-Oyen, Etroubles, Allain, Gignod, Doues, Valpelline, Oyace, Bionaz, Valtournanche, Ayas, Gressoney-la-Trinité, Gressoney-Saint-Jean (application de la convention uniquement au chef-lieu et au territoire situé au nord de ce dernier).
+Courmayeur, Saint-Rhémy, Saint-Oyen, Etroubles, Allain, Gignod, Doues, Ollomont, Valpelline, Oyace, Bionaz, Valtournanche, Ayas, Gressoney-la-Trinité, Gressoney-Saint-Jean (application de la convention uniquement au chef-lieu et au territoire situé au nord de ce dernier).
 
 Province de Vercelli
 
@@ -391,7 +393,7 @@ Le soussigné déclare qu’il cultive lui-même les biens-fonds précités et c
 |---|---|---|
 | La douane italienne<br>autorise l’importation |  | La douane suisse<br>autorise l’importation |
 
-# Echanges de lettres du 2 juillet 1953
+# Échanges de lettres du 2 juillet 1953
 
 | Le Président | Rome, le 2 juillet 1953 |
 |---|---|
@@ -404,7 +406,7 @@ Monsieur le Président,
 
 J’ai l’honneur d’accuser réception de votre lettre d’hier, dont voici la teneur:
 
-- «Au cours des pourparlers qui se sont terminés hier, nous avons eu l’occasion de relever que, aux termes de l’art. 6 du procès-verbal de signature de l’Accord Commercial du 21 octobre 1950[^6] entre l’Italie et la Suisse, les produits, y compris ceux de la vigne (raisins et vin), provenant des biens-fonds situés dans la zone frontière italienne, appartenant à des personnes domiciliées dans la zone frontière suisse et cultivés par ces personnes, ne sont pas soumis à des restrictions quantitatives lors de l’exportation d’Italie.
+- «Au cours des pourparlers qui se sont terminés hier, nous avons eu l’occasion de relever que, aux termes de l’art. 6 du procès-verbal de signature de l’Accord Commercial du 21 octobre 1950[^5] entre l’Italie et la Suisse, les produits, y compris ceux de la vigne (raisins et vin), provenant des biens-fonds situés dans la zone frontière italienne, appartenant à des personnes domiciliées dans la zone frontière suisse et cultivés par ces personnes, ne sont pas soumis à des restrictions quantitatives lors de l’exportation d’Italie.
 - En ce qui concerne les droits de sortie et toute autre redevance douanière à l’exportation, j’ai l’honneur de vous assurer que les produits précités, en particulier ceux de la vigne (raisins et vin), ne seront assujettis à aucun droit semblable, tant que la législation douanière en vigueur ne prévoit pas de droits de douane ni autres droits à l’exportation.
 - Si, par suite d’un changement dans la politique douanière italienne, ce régime d’exemption devait être modifié à l’avenir, nous examinerions la situation d’un commun accord.
 - Veuillez agréer, Monsieur le Président, l’assurance de ma haute considération.»
@@ -426,7 +428,7 @@ Monsieur le Président,
 J’ai l’honneur d’accuser réception de votre lettre d’hier, dont voici la teneur:
 
 - «Au cours des pourparlers qui se sont terminés hier, nous avons eu l’occasion d’examiner la question concernant la situation des viticulteurs italiens dans la Valteline.
-- A ce sujet, la Délégation italienne a présenté à la Délégation suisse un mémorandum précisant la requête italienne.
+- À ce sujet, la Délégation italienne a présenté à la Délégation suisse un mémorandum précisant la requête italienne.
 - Au demeurant, il a été constaté qu’il s’agit d’un problème spécial.
 - Ayant pris note de la grande importance que l’Italie attache à cette requête – importance que vous avez soulignée avec chaleur – j’ai l’honneur de vous assurer que je ne manquerai pas d’attirer sur elle l’attention des Autorités suisses compétentes, auxquelles nous nous empresserons de soumettre la question, afin de tendre à une solution satisfaisante.
 - Veuillez agréer, Monsieur le Président, l’expression de ma plus haute considération.»
@@ -442,7 +444,7 @@ Au cours des pourparlers qui se sont terminés hier par la conclusion de la Conv
 
 Il ressort de cet examen qu’il est utile et opportun de simplifier les formalités douanières concernant ces transports.
 
-A cet effet, il a été convenu ce qui suit:
+À cet effet, il a été convenu ce qui suit:
 
 - 1. Les documents douaniers utilisés actuellement sont remplacés par un seul document commun, établi en 4 exemplaires par le procédé du décalque; le premier et le 4<sup>e</sup> exemplaires sont destinés aux douanes du Pays dans lequel le transport commence et se termine; le 2<sup>e</sup> et le 3<sup>e</sup> exemplaires, aux douanes du Pays de transit;
 - 2. En principe, les plombs apposés au convoi par les douanes de l’un des deux Pays seront reconnus valables par les douanes de l’autre pays, sous réserve de la faculté pour ces douanes d’y apposer, suivant le cas, leurs propres plombs supplémentaires et de vérifier le chargement en cours de route;
@@ -455,9 +457,8 @@ Rome, le 2 juillet 1953.
 |---|---|
 | Widmer | Ettore Spallazzi |
 
-[^1]: RO 1956 577; FF 1955 II 762
-[^2]: Le texte original est publié, sous le même chiffre, dans l’édition italienne du présent recueil.
-[^3]: RO 1956 575
-[^4]: RS 0.811.119.454.1
-[^5]: RS 0.946.294.541
-[^6]: RS 0.946.294.542
+[^1]: Le texte original est publié, sous le même chiffre, dans l’édition italienne du présent recueil.
+[^2]: RO 1956 575
+[^3]: RS 0.811.119.454.1
+[^4]: RS 0.946.294.541
+[^5]: RS 0.946.294.542
