@@ -4,20 +4,22 @@ sr: "0.631.256.945.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1956/532_577_581"
 title: "Convenzione tra la Svizzera e l'Italia del 2 luglio 1953 per il traffico di frontiera ed il pascolo (con All., Scambio di lettere e Processo verbale)"
 lang: "it"
-version: "1956-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/532_577_581/19560217/it/xml/fedlex-data-admin-ch-eli-cc-1956-532_577_581-19560217-it-xml-1.xml"
+version: "2022-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/532_577_581/20220513/it/xml/fedlex-data-admin-ch-eli-cc-1956-532_577_581-20220513-it-xml-2.xml"
 format: "akn"
 ---
 
-(Stato 5 novembre 1999)0.631.256.945.41Nicht löschen bitte "[^1] " !!
-
 0.631.256.945.41
+
+<sup></sup>RU **1956** 581; FF **1955** II 738 ediz. ted. 762 ediz. franc.
 
 Testo originale
 
 Convenzione<br>tra la Svizzera e l’Italia<br>per il traffico di frontiera ed il pascolo
 
-Conchiusa il 2 luglio 1953<br>Approvato dall’Assemblea federale il 22 dicembre 1955[^2]<br>Istrumenti di ratificazione scambiati il 17 febbraio 1956<br>Entrata in vigore il 17 febbraio 1956
+Conchiusa il 2 luglio 1953<br>Approvato dall’Assemblea federale il 22 dicembre 1955[^1]<br>Istrumenti di ratificazione scambiati il 17 febbraio 1956<br>Entrata in vigore il 17 febbraio 1956
+
+(Stato 13 maggio 2022)
 
 Il Presidente della Repubblica Italiana<br>ed<br>il Consiglio federale della Confederazione Svizzera,
 
@@ -161,7 +163,7 @@ Quando questa necessità sia riconosciuta sì potrà prescindere, in via normale
 
 ###### Art. 8
 
-I medici, i veterinari e le levatrici domiciliati in una delle zone di frontiera e autorizzati a esercitare la loro professione a’ termini della Convenzione del 28 giugno 1888[^3], possono attraversare la frontiera con un veicolo (bicicletta, motocicletta o automobile) senza fornire – per detti mezzi di trasporto – delle garanzie. Le norme per l’attuazione della suddetta facilitazione saranno fissate di comune accordo dalle Dogane dei due Paesi.
+I medici, i veterinari e le levatrici domiciliati in una delle zone di frontiera e autorizzati a esercitare la loro professione a’ termini della Convenzione del 28 giugno 1888[^2], possono attraversare la frontiera con un veicolo (bicicletta, motocicletta o automobile) senza fornire – per detti mezzi di trasporto – delle garanzie. Le norme per l’attuazione della suddetta facilitazione saranno fissate di comune accordo dalle Dogane dei due Paesi.
 
 In caso di necessità, dette persone potranno attraversare – senza pagamento di speciali indennità – la frontiera in ogni ora, anche per vie non doganali, a condizione che non portino o trasportino merci passibili di dogana.
 
@@ -207,7 +209,7 @@ Dopo la prima riunione la Commissione sarà convocata su domanda di una delle du
 
 ###### Art. 13
 
-Le disposizioni degli articoli 16 e 17 del Trattato di commercio tra l’Italia e la Svizzera del 27 gennaio 1923[^4] sono abrogate.
+Le disposizioni degli articoli 16 e 17 del Trattato di commercio tra l’Italia e la Svizzera del 27 gennaio 1923[^3] sono abrogate.
 
 ###### Art. 14
 
@@ -230,7 +232,7 @@ Allegato I
 
 Valle d’Aosta
 
-Courmayeur – Saint Rhémy – Saint Oyen – Etroubles – Allain – Gignod – Doues – Valpelline – Oyace – Bionaz – Valtournanche –Ayas – Gressoney la Trinité – Gressoney St. Jean (limitatamente al capoluogo e al territorio a Nord di esso).
+Courmayeur – Saint Rhémy – Saint Oyen – Etroubles – Allain – Gignod – Doues – Ollomont – Valpelline – Oyace – Bionaz – Valtournanche –Ayas – Gressoney la Trinité – Gressoney St. Jean (limitatamente al capoluogo e al territorio a Nord di esso).
 
 Provincia di Vercelli
 
@@ -407,7 +409,7 @@ Signor Presidente,
 
 ho l’onore di accusare ricevuta della Sua lettera in data odierna del seguente tenore:
 
-- «nel corso delle trattative che si sono terminate in data odierna, abbiamo avuto occasione di rilevare che, ai sensi dell’articolo 6 del protocollo di firma dell’Accordo Commerciale tra l’Italia e la Svizzera del 21.10.1950[^5], i prodotti, ivi compresi quelli dei vigneti (uva e vino), provenienti dai fondi situati nella zona di frontiera italiana e appartenenti a persone domiciliate nella zona di frontiera svizzera e da esse coltivati, non sono sottoposti a restrizioni quantitative all’esportazione dall’Italia.
+- «nel corso delle trattative che si sono terminate in data odierna, abbiamo avuto occasione di rilevare che, ai sensi dell’articolo 6 del protocollo di firma dell’Accordo Commerciale tra l’Italia e la Svizzera del 21.10.1950[^4], i prodotti, ivi compresi quelli dei vigneti (uva e vino), provenienti dai fondi situati nella zona di frontiera italiana e appartenenti a persone domiciliate nella zona di frontiera svizzera e da esse coltivati, non sono sottoposti a restrizioni quantitative all’esportazione dall’Italia.
 - Per quanto concerne i diritti di uscita e ogni altro tributo doganale all’esportazione, ho l’onore di assicurarLe che i suaccennati prodotti, e in particolare quelli dei vigneti (uva e vino), non sono assoggettati ad alcuno di tali diritti in quanto la legislazione doganale in vigore non prevede dazi e altri diritti all’esportazione.
 - Qualora, per diverso orientamento della politica doganale italiana, tale regime di esenzione dovesse essere modificato in avvenire, la situazione sarà riesaminata di comune accordo.
 - Voglia gradire, Signor Presidente, l’assicurazione della mia alta considerazione».
@@ -454,12 +456,10 @@ A tale scopo, si è convenuto quanto appresso:
 
 Roma, 2 luglio 1953.
 
-| Il Direttore generale<br>delle dogane svizzere: | Il Direttore generale<br>delle dogane ed I. I. italiane: |
+| Il Direttore generale<br>delle dogane svizzere: Widmer | Il Direttore generale<br>delle dogane ed I. I. italiane: Ettore Spallazzi |
 |---|---|
-| Widmer | Ettore Spallazzi |
 
-[^1]: RU 1956 581; FF 1955 II 738 ediz. ted. 762 ediz. franc.
-[^2]: RU 1956 579
-[^3]: RS 0.811.119.454.1
-[^4]: RS 0.946.294.541
-[^5]: RS 0.946.294.542
+[^1]: RU 1956 579
+[^2]: RS 0.811.119.454.1
+[^3]: RS 0.946.294.541
+[^4]: RS 0.946.294.542
