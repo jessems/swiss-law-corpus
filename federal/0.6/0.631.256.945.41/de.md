@@ -4,22 +4,24 @@ sr: "0.631.256.945.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1956/532_577_581"
 title: "Abkommen vom 2. Juli 1953 zwischen der Schweiz und Italien betreffend den Grenz- und Weideverkehr (mit Anhängen, Briefwechseln und Prot.)"
 lang: "de"
-version: "1956-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/532_577_581/19560217/de/xml/fedlex-data-admin-ch-eli-cc-1956-532_577_581-19560217-de-xml-1.xml"
+version: "2022-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/532_577_581/20220513/de/xml/fedlex-data-admin-ch-eli-cc-1956-532_577_581-20220513-de-xml-2.xml"
 format: "akn"
 ---
 
-0.631.256.945.41Nicht löschen bitte "[^1] " !! (Stand am 5. November 1999)
-
 0.631.256.945.41
 
-Übersetzung*[^2]*
+AS **1956** 532; BBl **1955** II 738
 
-Abkommen<br>zwischen der Schweiz und Italien<br>betreffend den Grenz- und Weideverkehr
+Übersetzung
 
-Abgeschlossen am 2. Juli 1953<br>Von der Bundesversammlung genehmigt am 22. Dezember 1955[^3]<br>Ratifikationsurkunden ausgetauscht am 17. Februar 1956<br>In Kraft getreten am 17. Februar 1956
+Abkommen <br>zwischen der Schweiz und Italien <br>betreffend den Grenz- und Weideverkehr
 
-Der Präsident der Italienischen Republik<br>und<br>der Bundesrat der Schweizerischen Eidgenossenschaft
+Abgeschlossen am 2. Juli 1953 <br>Von der Bundesversammlung genehmigt am 22. Dezember 1955[^1] <br>Ratifikationsurkunden ausgetauscht am 17. Februar 1956 <br>In Kraft getreten am 17. Februar 1956
+
+(Stand am 13. Mai 2022)
+
+Der Präsident der Italienischen Republik <br>und <br>der Bundesrat der Schweizerischen Eidgenossenschaft
 
 von dem Wunsche geleitet, ein Abkommen zur besseren Regelung des Grenz‑ und Weideverkehrs zwischen den beiden Staaten abzuschliessen, haben zu diesem Zweck zu ihren Bevollmächtigten ernannt:
 
@@ -161,7 +163,7 @@ Wenn diese Notwendigkeit anerkannt wird, kann normalerweise von der Erhebung ein
 
 ###### Art. 8
 
-Die in einer der beiden Grenzzonen niedergelassenen und gemäss Übereinkunft vom 28. Juni 1888[^4] zur Ausübung ihres Berufes ermächtigten Ärzte, Tierärzte und Hebammen, können die Grenze mit einem Fahrzeug (Fahrrad, Motorfahrrad oder Automobil) überschreiten, ohne für genannte Transportmittel Sicherheit zu leisten. Die Richtlinien für die Anwendung der obgenannten Erleichterung werden im gegenseitigen Einvernehmen der Zollbehörden der beiden Staaten festgelegt.
+Die in einer der beiden Grenzzonen niedergelassenen und gemäss Übereinkunft vom 28. Juni 1888[^2] zur Ausübung ihres Berufes ermächtigten Ärzte, Tierärzte und Hebammen, können die Grenze mit einem Fahrzeug (Fahrrad, Motorfahrrad oder Automobil) überschreiten, ohne für genannte Transportmittel Sicherheit zu leisten. Die Richtlinien für die Anwendung der obgenannten Erleichterung werden im gegenseitigen Einvernehmen der Zollbehörden der beiden Staaten festgelegt.
 
 Nötigenfalls können die obgenannten Personen ohne Bezahlung besonderer Gebühren die Grenze zu jeder Stunde und auch auf andern als Zollstrassen überschreiten, vorausgesetzt, dass sie keine zollpflichtigen Waren auf sich tragen oder mit sich führen.
 
@@ -207,7 +209,7 @@ Schlussbestimmungen
 
 ###### Art. 13
 
-Die Bestimmungen der Artikel 16 und 17 des Handelsvertrages vom 27. Januar 1923[^5] zwischen Italien und der Schweiz werden aufgehoben.
+Die Bestimmungen der Artikel 16 und 17 des Handelsvertrages vom 27. Januar 1923[^3] zwischen Italien und der Schweiz werden aufgehoben.
 
 ###### Art. 14
 
@@ -226,11 +228,11 @@ Ausgefertigt in Rom am 2. Juli 1953.
 
 Anhang I
 
-# Verzeichnis der italienischen Gemeinden und<br>Gemeindefraktionen, die im Genusse der im Abkommen über<br>den Grenz- und Weideverkehr vorgesehenen Bestimmungen stehen
+# Verzeichnis der italienischen Gemeinden und <br>Gemeindefraktionen, die im Genusse der im Abkommen über <br>den Grenz- und Weideverkehr vorgesehenen Bestimmungen stehen
 
 Aostatal
 
-Courmayeur, Saint-Rhémy, Saint-Oyen, Etroubles, Allain, Gignod, Doues, Valpelline, Oyace, Bionaz, Valtournanche, Ayas, Gressonney-la-Trinité, Gressoney Saint-Jean (nur Hauptort und das Gebiet nördlich davon).
+Courmayeur, Saint-Rhémy, Saint-Oyen, Etroubles, Allain, Gignod, Doues, Ollomont, Valpelline, Oyace, Bionaz, Valtournanche, Ayas, Gressonney-la-Trinité, Gressoney Saint-Jean (nur Hauptort und das Gebiet nördlich davon).
 
 Provinz Vercelli
 
@@ -322,12 +324,12 @@ Müstair, Sta. Maria, Valchava, Fuldera, Tschierv, Lü-Lüsai.
 
 Anhang II
 
-| Schweizerische<br>Zollverwaltung | Zollamt |  | Italienische Zollverwaltung |
+| Schweizerische <br>Zollverwaltung | Zollamt |  | Italienische Zollverwaltung |
 |---|---|---|---|
 
 # Ertrags-Ausweis
 
-die zollbegünstigte Einfuhr land- und forstwirtschaftlicher Erzeugnisse<br>im Sinne von Artikel 2 des italienisch/schweizerischen Abkommens<br>betreffend den Grenz- und Weideverkehr
+die zollbegünstigte Einfuhr land- und forstwirtschaftlicher Erzeugnisse <br>im Sinne von Artikel 2 des italienisch/schweizerischen Abkommens <br>betreffend den Grenz- und Weideverkehr
 
 Gültig für das Jahr
 
@@ -339,7 +341,7 @@ Gültig für das Jahr
 
 # Verzeichnis der Grundstücke
 
-| Grund-<br>buch-<br>Nr. | Benennung<br>des Grundstücks | Fläche | Kulturart<sup>1</sup> | Bäume<sup>2</sup> | Eigentum, Nutzniessung oder Pachtverhältnis<sup>3</sup> |
+| Grund-<br>buch-<br>Nr. | Benennung <br>des Grundstücks | Fläche | Kulturart<sup>1</sup> | Bäume<sup>2</sup> | Eigentum, Nutzniessung oder Pachtverhältnis<sup>3</sup> |
 |---|---|---|---|---|---|
 
 Der Unterzeichnete bescheinigt hiermit, dass der obgenannte Eigentümer<sup>3)</sup>, Nutzniesser<sup>3)</sup>, Pächter<sup>3)</sup> der vorstehend bezeichneten Grundstücke ist und dass diese in der anstossenden, ausländischen Wirtschaftszone liegen.
@@ -357,7 +359,7 @@ Der Unterzeichnete bescheinigt hiermit, dass der obgenannte Eigentümer<sup>3)</
 
 # Erklärung über den mutmasslichen Ernteertrag
 
-|  | Benennung der Bodenerzeugnisse |  | Bebaute Fläche | Anzahl Bäume | Menge Kilogramm oder Liter | Allfällige<br>Bemerkungen und<br>Berichtigungen |
+|  | Benennung der Bodenerzeugnisse |  | Bebaute Fläche | Anzahl Bäume | Menge Kilogramm oder Liter | Allfällige <br>Bemerkungen und <br>Berichtigungen |
 |---|---|---|---|---|---|---|
 |  | Weizen |  |  |  |  |  |
 |  | Roggen |  |  |  |  |  |
@@ -384,7 +386,7 @@ Der Unterzeichnete erklärt, dass die vorstehend bezeichneten Grundstücke durch
 
 | Datum |  | Unterschrift |
 |---|---|---|
-| Einfuhr von der italienischen<br>Zollverwaltung bewilligt<sup>1)</sup> |  | Einfuhr von der Schweizerischen<br>Zollverwaltung bewilligt<sup>1)</sup> |
+| Einfuhr von der italienischen <br>Zollverwaltung bewilligt<sup>1)</sup> |  | Einfuhr von der Schweizerischen <br>Zollverwaltung bewilligt<sup>1)</sup> |
 
 | <sup>1</sup> | Nicht Zutreffendes streichen. |
 |---|---|
@@ -402,7 +404,7 @@ Herr Präsident,
 
 Ich habe die Ehre, den Empfang Ihres heutigen Schreibens zu bestätigen, das wie folgt lautet:
 
-- «Im Laufe der heute abgeschlossenen Verhandlungen hatten wir Gelegenheit hervorzuheben, dass, im Sinne von Artikel 6 des Unterzeichnungsprotokolls zum Handelsvertrag vom 21. Oktober 1950[^6], zwischen Italien und der Schweiz, Produkte, einschliesslich jener der Rebberge (Trauben und Wein), der in der italienischen Grenzzone gelegenen Grundstücke, die in der schweizerischen Grenzzone domizilierten Personen gehören und von ihnen bewirtschaftet werden, italienischerseits keinen mengenmässigen Ausfuhrbeschränkungen unterliegen.
+- «Im Laufe der heute abgeschlossenen Verhandlungen hatten wir Gelegenheit hervorzuheben, dass, im Sinne von Artikel 6 des Unterzeichnungsprotokolls zum Handelsvertrag vom 21. Oktober 1950[^4], zwischen Italien und der Schweiz, Produkte, einschliesslich jener der Rebberge (Trauben und Wein), der in der italienischen Grenzzone gelegenen Grundstücke, die in der schweizerischen Grenzzone domizilierten Personen gehören und von ihnen bewirtschaftet werden, italienischerseits keinen mengenmässigen Ausfuhrbeschränkungen unterliegen.
 - In bezug auf die Ausfuhrzölle und jede andere Zollabgabe bei der Ausfuhr habe ich die Ehre Sie zu versichern, dass die oben erwähnten Produkte und im besonderen jene der Rebberge (Trauben und Wein) mit keiner dieser Gebühren belegt werden, solange die geltende Zollgesetzgebung Zölle und andere Ausfuhrabgaben nicht vorsieht.
 - Sollte in der Zukunft das Regime der Zollbefreiung zufolge einer Umorientierung der italienischen Zollpolitik geändert werden müssen, so würde die Lage im gemeinsamen Einvernehmen erneut geprüft.
 - Genehmigen Sie, Herr Präsident, die Versicherung meiner ausgezeichneten Hochachtung.»
@@ -449,13 +451,10 @@ Zu diesem Zwecke ist folgendes vereinbart worden:
 
 Rom, den 2. Juli 1953.
 
-| Der Oberzolldirektor<br>der schweizerischen Zollverwaltung: | Der Generaldirektor<br>der italienischen Zölle<br>und indirekten Steuern: |
+| Der Oberzolldirektor <br>der schweizerischen Zollverwaltung: <br>Widmer | Der Generaldirektor <br>der italienischen Zölle <br>und indirekten Steuern: Ettore Spallazzi |
 |---|---|
-| Widmer | Ettore Spallazzi |
 
-[^1]: AS 1956 532; BBl 1955 II 738
-[^2]: Der Originaltext findet sich unter der gleichen Nummer in der italienischen Ausgabe dieser Sammlung.
-[^3]: AS 1956 531
-[^4]: SR 0.811.119.454.1
-[^5]: SR 0.946.294.541
-[^6]: SR 0.946.294.542
+[^1]: AS 1956 531
+[^2]: SR 0.811.119.454.1
+[^3]: SR 0.946.294.541
+[^4]: SR 0.946.294.542
