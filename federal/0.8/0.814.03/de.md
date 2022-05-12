@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Stockholmer Übereinkommen vom 22. Mai 2001 über persistente organische Schadstoffe (POP-Konvention) (mit Anlagen)"
 lang: "de"
-version: "2020-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20201203/de/xml/fedlex-data-admin-ch-eli-cc-2004-347-20201203-de-xml-1.xml"
+version: "2022-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20220513/de/xml/fedlex-data-admin-ch-eli-cc-2004-347-20220513-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 30. Juli 2003
 
 In Kraft getreten für die Schweiz am 17. Mai 2004
 
-(Stand am 3. Dezember 2020)
+(Stand am 13. Mai 2022)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -740,7 +740,6 @@ Anlage B
 |  | Verwendung | Akzeptabler Zweck: Bekämpfung von Krankheitsüberträgern nach Teil II dieser Anlage Spezifische Ausnahmeregelungen: *Produktion von Dicofol* *Zwischenprodukt* |
 | Perfluoroctansulfonsäure (CAS-Nr.: 1763-23-1), ihre Salze<sup>a</sup> und Perfluoroctansulfonylfluorid* (CAS-Nr.: 307-35-7) | Produktion | Akzeptabler Zweck: Nach Teil III dieser Anlage Produktion anderer Chemikalien, die nur für die nachstehenden Verwendungen verwendet werden dürfen. Produktion für die nachstehend aufgeführten Verwendungen. Spezifische Ausnahmeregelungen: keine |
 | <sup>a</sup> Zum Beispiel: Kalium-Perfluoroctansulfonat <br>(CAS-Nr.: 2795-39-3); Lithium-Perfluoroctansulfonat <br>(CAS-Nr.: 29457-72-5); Ammonium-Perfluoroctansulfonat <br>(CAS-Nr.: 29081-56-9); Diethanolammonium-Perfluoroctansulfonat <br>(CAS-Nr.: 70225-14-8); Tetraethylammonium-Perfluoroctansulfonat <br>(CAS-Nr.: 56773-42-3); Didecyldimethylammonium-Perfluoroctansulfonat <br>(CAS-Nr.: 251099-16-8) | Verwendung | **Akzeptabler Zweck:** Nach Teil III dieser Anlage für die folgenden akzeptablen Zwecke oder als Zwischenprodukt bei der Produktion von Chemikalien mit den folgenden akzeptablen Zwecken:– Insektenköder mit Wirkstoff Sulfluramid (CAS-Nr. 4151-50-2) zur Bekämpfung von Blattschneideameisen der Gattungen *Atta spp.* und *Acromyr**mex spp.* ausschliesslich zur Verwendung in der Landwirtschaft Spezifische Ausnahmeregelungen:– Metallgalvanisierung (Hartmetallbeschichtung) ausschliesslich in geschlossenen Kreislaufsystemen– Feuerlöschschaum zur Bekämpfung von Dämpfen aus Flüssigbrennstoffen und Bränden von Flüssigbrennstoffen<br>(Brandklasse B), der bereits in installierten Systemen – sowohl mobiler als auch stationärer Art – enthalten ist, wie in Teil III Absatz 10 dieser Anlage aufgeführt |
-|  |  | Spezifische Ausnahmeregelung: Für die folgenden spezifischen Verwendungen oder als Zwischenprodukt bei der Produktion von Chemikalien mit den folgenden spezifischen Verwendungen:– Fotomasken in der Halbleiter- und Flüssigkristall-(LCD)-Industrie– Metallgalvanisierung (Hartmetallbeschichtung)– Metallgalvanisierung (Zierbeschichtung) – Elektrische und elektronische Bauteile für verschiedene Farbdrucker und Farbkopierer– Insektizide zur Bekämpfung von Roten Feuerameisen und Termiten– Chemisch gestützte Ölproduktion– Teppiche– Leder und Bekleidung– Textilien und Polster– Papier und Verpackungen– Beschichtungen und Beschichtungsadditive– Gummi und Kunststoffe |
 
 Anmerkungen:
 
@@ -1134,7 +1133,7 @@ Bei Meinungsverschiedenheiten über die Zuständigkeit der Vergleichskommission 
 
 Die Kosten der Vergleichskommission werden von den Streitparteien zu zwischen ihnen vereinbarten Teilen getragen. Die Kommission verzeichnet alle ihre Kosten und legt den Streitparteien eine Schlussabrechnung vor.
 
-Geltungsbereich am 9. August 2019
+Geltungsbereich am 13. Mai 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1144,6 +1143,7 @@ Geltungsbereich am 9. August 2019
 | Algerien | 22. September | 2006 | 21. Dezember | 2006 |
 | Angola | 23. Oktober | 2006 B | 21. Januar | 2007 |
 | Antigua und Barbuda | 10. September | 2003 | 17. Mai | 2004 |
+| Äquatorialguinea | 24. Dezember | 2019 B | 23. März | 2020 |
 | Argentinien* | 25. Januar | 2005 | 25. April | 2005 |
 | Armenien | 26. November | 2003 | 17. Mai | 2004 |
 | Aserbaidschan | 13. Januar | 2004 B | 17. Mai | 2004 |
@@ -1190,6 +1190,7 @@ Geltungsbereich am 9. August 2019
 | Gambia | 28. April | 2006 | 27. Juli | 2006 |
 | Georgien | 4. Oktober | 2006 | 2. Januar | 2007 |
 | Ghana | 30. Mai | 2003 | 17. Mai | 2004 |
+| Grenada | 15. Oktober | 2021 B | 13. Januar | 2022 |
 | Griechenland | 3. Mai | 2006 | 1. August | 2006 |
 | Guatemala* | 30. Juli | 2008 | 28. Oktober | 2008 |
 | Guinea | 11. Dezember | 2007 | 10. März | 2008 |
