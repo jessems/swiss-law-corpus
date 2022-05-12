@@ -1,25 +1,25 @@
 ---
 jurisdiction: "NE"
 number: "727.22"
-title: "Arrêté portant sur la mise à disposition d’un site provisoire pour le séjour des convois nomades suisses"
+title: "Arrêté portant sur la mise à disposition d'un site provisoire pour le séjour des convois nomades suisses"
 lang: "fr"
-version: "2021-05-19"
-source: "https://www.lexfind.ch/tolv/207737/fr"
+version: "2022-05-13"
+source: "https://www.lexfind.ch/tolv/219724/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12528"
 format: "pdf"
 ---
 
 727.22
-19
+2
 mai
-2021
+2022
 
 Arrêté
-portant sur la mise à disposition d’un site provisoire pour
+portant sur la mise à disposition d'un site provisoire pour
 le séjour des convois nomades suisses
 
 État au
-19 mai 2021
+13 mai 2022
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le commerce itinérant, du 23 mars 20011) ;
@@ -45,12 +45,12 @@ précité.
 Période
 d’ouverture
 
-Art. 2 1Le site provisoire est ouvert du 21 mai 2021 au 30 septembre 2021. Des
+Art. 2 1Le site provisoire est ouvert du 13 mai 2022 au 30 septembre 2022. Des
 fermetures temporaires peuvent intervenir pour des manifestations particulières.
 2
 
-Le site provisoire peut être fermé à tout moment pour des raisons sanitaires.
-
+Le site provisoire peut être fermé à tout moment pour des raisons
+extraordinaires.
 Durée du séjour
 
 Art. 3 1Le séjour sur le site provisoire est limité à un maximum de 20 jours
@@ -62,7 +62,7 @@ de quelques jours.
 Capacité du site
 provisoire
 
-Art. 4 La capacité maximale du site provisoire est de 20 caravanes.
+Art. 4 La capacité maximale du site provisoire est de 15 caravanes.
 
 Annonce
 
@@ -71,7 +71,7 @@ Art. 5 1Les utilisateurs ou les utilisatrices du site provisoire annoncent au mo
 neuchâteloise, au numéro de téléphone +41 32 889 90 00, les jours ouvrables
 du lundi au vendredi de 09h00 à 12h00 et de 14h00 à 17h00.
 
-FO 2021 No 20
+FO 2022 No 18
 1) RS 943.1
 2) RSN 727.2
 
@@ -161,7 +161,7 @@ les zones sises dans la parcelle 4511 et illustrées en bleu sur la carte ci-des
 
 2
 
-152.510
+727.22
 
 Séquestre
 
@@ -179,23 +179,14 @@ d’exécution ou au présent arrêté peut faire l’objet d’une peine d’am
 
 Les dispositions du code pénal demeurent par ailleurs réservées.
 
-Abrogation
-
-Art. 15 L’arrêté portant sur la mise à disposition d'un site provisoire pour le
-séjour des convois nomades suisses, du 17 mars 20213), est abrogé.
-
 Entrée en vigueur
 et publication
 
-Art. 16 1Le présent arrêté entre en vigueur au 21 mai 2021 et a effet jusqu’au
-30 septembre 2021.
+Art. 15 1Le présent arrêté entre en vigueur au 13 mai 2022 et a effet jusqu’au
+30 septembre 2022.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
-3)
-
-FO 2021 N° 11
 
 3
