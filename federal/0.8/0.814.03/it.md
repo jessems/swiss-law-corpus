@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convenzione di Stoccolma del 22 maggio 2001 sugli inquinanti organici persistenti (Convenzione POP) (con allegati)"
 lang: "it"
-version: "2020-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20201203/it/xml/fedlex-data-admin-ch-eli-cc-2004-347-20201203-it-xml-1.xml"
+version: "2022-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20220513/it/xml/fedlex-data-admin-ch-eli-cc-2004-347-20220513-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,15 +19,9 @@ Convenzione di Stoccolma<br>sugli inquinanti organici persistenti
 
 (Convenzione POP)
 
-Conclusa a Stoccolma il 22 maggio 2001
+Conclusa a Stoccolma il 22 maggio 2001<br>Approvata dall’Assemblea federale il 2 giugno 2003[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 30 luglio 2003<br>Entrata in vigore per la Svizzera il 17 maggio 2004
 
-Approvata dall’Assemblea federale il 2 giugno 2003[^1]
-
-Ratificata con strumenti depositati dalla Svizzera il 30 luglio 2003
-
-Entrata in vigore per la Svizzera il 17 maggio 2004
-
-(Stato 3 dicembre 2020)
+(Stato 13 maggio 2022)
 
 Le Parti alla presente Convenzione,
 
@@ -610,7 +604,7 @@ Allegato A
 |  | Uso | Nessuno |
 | Pentaclorofenolo e i suoi sali ed esteri | Produzione | Come ammessa per le Parti iscritte nel registro conformemente alle disposizioni della parte VIII del presente allegato |
 |  | Uso | Come ammessa per le Parti iscritte nel registro conformemente alle disposizioni della parte VIII del presente allegato |
-| Acido perfluoroottanoico (PFOA), i suoi sali e i composti a esso correlati Per «acido perfluoroottanoico (PFOA), i suoi sali e i composti a esso correlati» si intende: i) l’acido perfluoroottanoico (PFOA; n. CAS 335-67-1), compresi i suoi isomeri ramificati;ii) i suoi sali;iii) i composti a esso correlati che siano, ai fini della presente Convenzione, sostanze che degradano in PFOA, compresa qualsiasi sostanza (a inclusione di sali e polimeri) avente, come uno degli elementi strutturali, un gruppo perfluoroeptil lineare o ramificato con la frazione (C<sub>7</sub>F<sub>15</sub>)C direttamente correlato a un altro atomo di carbonio; I composti seguenti non sono inclusi tra i composti correlati al PFOA:i) composti con la formula C<sub>8</sub>F<sub>17</sub>-X, dove X= F, Cl, Br;ii) fluoropolimeri con la formula CF<sub>3</sub>[CF<sub>2</sub>]n-R’, dove R’ designa un gruppo qualsiasi, con n>16;iii) acidi perfluorocarbossilici e acidi fosfonici (compresi i loro sali, esteri, alogenuri e anidridi) con almeno otto atomi di perfluorocarburi;iv) acidi perfluoroalcani solfonici (compresi i loro sali, esteri, alogenuri e anidridi) con almeno nove atomi di perfluorocarburi;v) acido perfluorottano solfonico (PFOS), i suoi sali e il fluoruro di solfato di perfluorottano sulfonile (PFOSF), che figurano nell’allegato B della Convenzione di Stoccolma. | Produzione | Schiume antincendio: nessuna Altre produzioni: quali quelle autorizzate dalle Parti iscritte nel registro, conformemente alle disposizioni della parte X del presente allegato |
+| Acido perfluoroottanoico (PFOA), i suoi sali e i composti a esso correlati Per «acido perfluoroottanoico (PFOA), i suoi sali e i composti a esso correlati» si intende: i) l’acido perfluoroottanoico (PFOA; n. CAS 335-67-1), compresi i suoi isomeri ramificati;ii) i suoi sali;iii) i composti a esso correlati che siano, ai fini della presente Convenzione, sostanze che degradano in PFOA, compresa qualsiasi sostanza (a inclusione di sali e polimeri) avente, come uno degli elementi strutturali, un gruppo perfluoroeptil lineare o ramificato con la frazione (C<sub>7</sub>F<sub>15</sub>)C direttamente correlato a un altro atomo di carbonio; I composti seguenti non sono inclusi tra i composti correlati al PFOA:i) composti con la formula C<sub>8</sub>F<sub>17</sub>-X, dove X= F, Cl, Br;ii) fluoropolimeri con la formula CF<sub>3</sub>[CF<sub>2</sub>]n-R’, dove R’ designa un gruppo qualsiasi, con n>16;iii) acidi perfluorocarbossilici e acidi fosfonici (compresi i loro sali, esteri, alogenuri e anidridi) con almeno otto atomi di perfluorocarburi;iv) acidi perfluoroalcani solfonici (compresi i loro sali, esteri, alogenuri e anidridi) con almeno nove atomi di perfluorocarburi;v) acido perfluoroottansolfonico (PFOS), i suoi sali e il fluoruro di solfato di perfluorottano sulfonile (PFOSF), che figurano nell’allegato B della Convenzione di Stoccolma. | Produzione | Schiume antincendio: nessuna Altre produzioni: quali quelle autorizzate dalle Parti iscritte nel registro, conformemente alle disposizioni della parte X del presente allegato |
 |  | Uso | Conformemente alle disposizioni della parte X del presente allegato: fotolitografia o processi di incisione rivestimenti fotografici applicati alle pellicole tessuti idrorepellenti e oleorepellenti per la protezione dei lavoratori dai liquidi pericolosi che comportano rischi per la loro salute e la loro sicurezza dispositivi medici invasivi e impiantabili |
 | [tab] |  | Schiume antincendio per l’eliminazione dei vapori dei combustibili liquidi e per gli incendi di combustibili liquidi (incendi di classe B) già installate in sistemi, sia mobili sia fissi, conformemente al paragrafo 2 della parte X del presente allegato. Uso di ioduro di perfluoroottile per la produzione di bromuro di perfluoroottile per la fabbricazione di prodotti farmaceutici conformemente alle disposizioni del paragrafo 3 della parte X del presente allegato. Produzione di politetrafluoroetilene (PTFE) e di fluoruro di polivinilidene (PVDF) per la fabbricazione di:– membrane per la filtrazione del gas, membrane per la filtrazione dell’acqua e membrane per tessuti medicali ad alte prestazioni e resistenti alla corrosione– scambiatori di calore per il recupero di calore residuo industriale– sigillanti industriali in grado di impedire la dispersione di composti organici volatili e particolato PM2,5 Produzione di polifluoroetilene-propilene per la fabbricazione di fili e cavi elettrici ad alta tensione per la trasmissione di corrente Produzione di fluoroelastomeri per la fabbricazione di guarnizioni O-ring, di cinghie di trasmissione trapezoidali e di accessori in plastica per gli interni dei veicoli automobili |
 | Bifenili policlorurati (PCB)* | Produzione | Nessuna |
@@ -765,7 +759,7 @@ Allegato B
 
 | Sostanza chimica | Attività | Scopo accettabile o deroga specifica |
 |---|---|---|
-| Acido perfluorottano solfonico (n. CAS 1763-23-1), suoi sali<sup>a</sup> e fluoruro di perfluorottano sulfonile (n. CAS 307-35-7) | Produzione | **Scopo accettabile:** conformemente alla parte III del presente allegato, produzione di altre sostanze chimiche destinate esclusivamente all’uso indicato qui appresso. Produzione per gli usi elencati qui appresso. Deroga specifica: nessuna |
+| Acido perfluoroottansolfonico (n. CAS 1763-23-1), suoi sali<sup>a</sup> e fluoruro di perfluorottano sulfonile (n. CAS 307-35-7) | Produzione | **Scopo accettabile:** conformemente alla parte III del presente allegato, produzione di altre sostanze chimiche destinate esclusivamente all’uso indicato qui appresso. Produzione per gli usi elencati qui appresso. Deroga specifica: nessuna |
 | <sup>a</sup> Per esempio: perfluorottano solfonato di potassio (n. CAS 2795-39-3); perfluorottano solfonato di litio (n. CAS 29457-72-5); perfluorottano solfonato di ammonio (n. CAS 29081-56-9); perfluorottano solfonato di dietanolammonio (n. CAS 70225-14-8); perfluorottano solfonato di tetraetilammonio (n. CAS 56773-42-3); perfluorottano solfonato di didecildimetilammonio (n. CAS 251099-16-8) | Uso | **Scopo accettabile:** uso conforme alla parte III del presente allegato per il seguente scopo accettabile o in quanto prodotto intermedio per la produzione di sostanze chimiche per il seguente scopo accettabile:– esche contenenti sulfluramid (n. CAS 4151-50-2) come ingrediente attivo per la lotta contro le formiche tagliatrici di foglie appartenenti alle specie *Atta spp.* e *Acromyrmex spp.*, esclusivamente a fini agricoli Deroga specifica:– metallizzazione (rivestimento in metallo duro) in circuito chiuso– schiume antincendio per l’eliminazione dei vapori dei combustibili liquidi e per gli incendi di combustibili liquidi (incendi di classe B) già installate in sistemi, sia mobili sia fissi, conformemente al paragrafo 10 della parte III del presente allegato |
 
 Note:
@@ -802,13 +796,13 @@ Note:
 
 <sup>7</sup> In qualsiasi momento, una Parte può ritirare il proprio nome dal registro del DDT tramite notifica scritta al Segretariato. Il ritiro entra in vigore alla data indicata nella notifica.
 
-## Parte III Acido perfluorottano solfonico, i suoi sali e fluoruro di perfluorottano sulfonile
+## Parte III Acido perfluoroottansolfonico, i suoi sali e fluoruro di perfluorottano sulfonile
 
-<sup>1</sup> La produzione e l’uso di acido perfluorottano solfonico, dei suoi sali e di fluoruro di perfluorottano sulfonile sono abbandonati da tutte le Parti, salvo nei casi previsti nella prima parte del presente allegato per le Parti che hanno espresso al Segretariato l’intenzione di produrli o di utilizzarli per uno scopo accettabile. La presente Convenzione istituisce un Registro degli scopi accettabili accessibile al pubblico. La tenuta di detto Registro è garantita dal Segretariato. Se una Parte non iscritta al registro constata l’esigenza di ricorrere all’acido perfluorottano solfonico, ai suoi sali o al fluoruro di perfluorottano sulfonile per uno scopo accettabile menzionato nella prima parte del presente allegato, deve notificarlo quanto prima al Segretariato in modo tale da poter essere immediatamente iscritta nel registro.
+<sup>1</sup> La produzione e l’uso di acido perfluoroottansolfonico, dei suoi sali e di fluoruro di perfluorottano sulfonile sono abbandonati da tutte le Parti, salvo nei casi previsti nella prima parte del presente allegato per le Parti che hanno espresso al Segretariato l’intenzione di produrli o di utilizzarli per uno scopo accettabile. La presente Convenzione istituisce un Registro degli scopi accettabili accessibile al pubblico. La tenuta di detto Registro è garantita dal Segretariato. Se una Parte non iscritta al registro constata l’esigenza di ricorrere all’acido perfluoroottansolfonico, ai suoi sali o al fluoruro di perfluorottano sulfonile per uno scopo accettabile menzionato nella prima parte del presente allegato, deve notificarlo quanto prima al Segretariato in modo tale da poter essere immediatamente iscritta nel registro.
 
 <sup>2</sup> Le Parti che producono o utilizzano queste sostanze tengono conto, se del caso, degli orientamenti forniti nei passaggi pertinenti delle indicazioni generali sulle migliori tecniche disponibili e sulle migliori prassi ambientali di cui alla parte V dell’allegato C alla presente Convenzione.
 
-<sup>3</sup> Ogni Parte che utilizza e/o produce queste sostanze stende, a scadenza quadriennale, un rapporto sui propri progressi nell’eliminazione dell’acido perfluorottano solfonico, dei suoi sali e del fluoruro di perfluorottano sulfonile e trasmette le informazioni su detti progressi alla Conferenza delle Parti nel quadro dell’obbligo di rapporto in virtù dell’articolo 15 della Convenzione.
+<sup>3</sup> Ogni Parte che utilizza e/o produce queste sostanze stende, a scadenza quadriennale, un rapporto sui propri progressi nell’eliminazione dell’acido perfluoroottansolfonico, dei suoi sali e del fluoruro di perfluorottano sulfonile e trasmette le informazioni su detti progressi alla Conferenza delle Parti nel quadro dell’obbligo di rapporto in virtù dell’articolo 15 della Convenzione.
 
 <sup>4</sup> Al fine di ridurre e, a termine, di eliminare l’uso e/o la produzione di queste sostanze, la Conferenza delle Parti sollecita:
 
@@ -831,13 +825,13 @@ Note:
 
 <sup>9</sup> Le disposizioni della nota iii) della parte I dell’allegato B non si applicano a queste sostanze.
 
-<sup>10</sup> Ciascuna Parte che, conformemente all’articolo 4, ha fatto registrare una deroga per l’uso di acido perfluorottano solfonico, dei suoi sali o di fluoruro di perfluorottano sulfonile nelle schiume antincendio deve:
+<sup>10</sup> Ciascuna Parte che, conformemente all’articolo 4, ha fatto registrare una deroga per l’uso di acido perfluoroottansolfonico, dei suoi sali o di fluoruro di perfluorottano sulfonile nelle schiume antincendio deve:
 
-- a) nonostante il paragrafo 2 dell’articolo 3, fare in modo che le schiume antincendio che contengono o possono contenere acido perfluorottano solfonico, suoi sali o fluoruro di perfluorottano sulfonile non siano esportate o importate, salvo ai fini di uno smaltimento rispettoso dell’ambiente, come previsto alla lettera d del paragrafo 1 dell’articolo 6;
-- b) evitare di usare schiume antincendio che contengono o possono contenere acido perfluorottano solfonico, suoi sali o fluoruro di perfluorottano sulfonile a fini di formazione;
-- c) evitare di usare schiume antincendio che contengono o possono contenere acido perfluorottano solfonico, suoi sali o fluoruro perfluorottano sulfonile a fini di prova, a meno che i rilasci siano totalmente segregati;
-- d) entro la fine del 2022, se la Parte è in grado di farlo, limitare l’uso di schiume antincendio che contengono o possono contenere acido perfluorottano solfonico, suoi sali o fluoruro di perfluorottano sulfonile ai siti nei quali i rilasci possano essere totalmente segregati;
-- e) impegnarsi con determinazione per arrivare quanto prima a una gestione razionale dal profilo ecologico delle scorte di schiume antincendio e dei rifiuti che contengono o possono contenere acido perfluorottano solfonico, suoi sali o fluoruro di perfluorottano sulfonile, conformemente al paragrafo 1 dell’articolo 6.
+- a) nonostante il paragrafo 2 dell’articolo 3, fare in modo che le schiume antincendio che contengono o possono contenere acido perfluoroottansolfonico, suoi sali o fluoruro di perfluorottano sulfonile non siano esportate o importate, salvo ai fini di uno smaltimento rispettoso dell’ambiente, come previsto alla lettera d del paragrafo 1 dell’articolo 6;
+- b) evitare di usare schiume antincendio che contengono o possono contenere acido perfluoroottansolfonico, suoi sali o fluoruro di perfluorottano sulfonile a fini di formazione;
+- c) evitare di usare schiume antincendio che contengono o possono contenere acido perfluoroottansolfonico, suoi sali o fluoruro perfluorottano sulfonile a fini di prova, a meno che i rilasci siano totalmente segregati;
+- d) entro la fine del 2022, se la Parte è in grado di farlo, limitare l’uso di schiume antincendio che contengono o possono contenere acido perfluoroottansolfonico, suoi sali o fluoruro di perfluorottano sulfonile ai siti nei quali i rilasci possano essere totalmente segregati;
+- e) impegnarsi con determinazione per arrivare quanto prima a una gestione razionale dal profilo ecologico delle scorte di schiume antincendio e dei rifiuti che contengono o possono contenere acido perfluoroottansolfonico, suoi sali o fluoruro di perfluorottano sulfonile, conformemente al paragrafo 1 dell’articolo 6.
 
 Allegato C
 
@@ -1159,7 +1153,7 @@ In caso di disaccordo sulla competenza della commissione di conciliazione, è la
 
 Le spese della commissione sono sostenute dalle Parti in causa secondo le proporzioni da esse convenute. La commissione tiene un registro di tutte le proprie spese e ne fornisce un estratto finale alle.
 
-Campo d’applicazione il 9 agosto 2019
+Campo d’applicazione il 13 maggio 2022
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -1237,8 +1231,10 @@ Campo d’applicazione il 9 agosto 2019
 | Gibuti | 11 marzo | 2004 | 9 giugno | 2004 |
 | Giordania | 8 novembre | 2004 | 6 febbraio | 2005 |
 | Grecia | 3 maggio | 2006 | 1° agosto | 2006 |
+| Grenada | 15 ottobre | 2021 A | 13 gennaio | 2022 |
 | Guatemala<sup>*</sup> | 30 luglio | 2008 | 28 ottobre | 2008 |
 | Guinea | 11 dicembre | 2007 | 10 marzo | 2008 |
+| Guinea Equatoriale | 24 dicembre | 2019 A | 23 marzo | 2020 |
 | Guinea-Bissau | 6 agosto | 2008 | 4 novembre | 2008 |
 | Guyana | 12 settembre | 2007 A | 11 dicembre | 2007 |
 | Honduras | 23 maggio | 2005 | 21 agosto | 2005 |
@@ -1348,7 +1344,7 @@ Campo d’applicazione il 9 agosto 2019
 | Yemen | 9 gennaio | 2004 | 17 maggio | 2004 |
 | Zambia | 7 luglio | 2006 | 5 ottobre | 2006 |
 | Zimbabwe | 1° marzo | 2012 | 30 maggio | 2012 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto interna-zionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto interna-zionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> La Conv. non si applica alla Groenlandia. |  |  |  |  |
 | <sup>b</sup> La Conv. non vale per Tokelau. |  |  |  |  |
 | <sup>c</sup> Al Regno in Europa. |  |  |  |  |
