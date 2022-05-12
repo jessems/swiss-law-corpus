@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2022-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220502/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220502-de-xml-1.xml"
+version: "2022-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220513/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220513-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 2. Mai 2022)
+vom 19. Juni 2020 (Stand am 13. Mai 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -668,7 +668,7 @@ Anhang 5a
 
 (Art. 21 Abs. 1<sup>bis</sup> und 3)
 
-# Liste der Wirkstoffe für die Verhütung einer Covid-19 Infektion
+# Liste der Wirkstoffe für die Verhütung einer Covid-19-Infektion
 
 1. Tixagevimab/Cilgavimab
 
