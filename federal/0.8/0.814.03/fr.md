@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants (Convention POP) (avec annexes)"
 lang: "fr"
-version: "2020-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20201203/fr/xml/fedlex-data-admin-ch-eli-cc-2004-347-20201203-fr-xml-1.xml"
+version: "2022-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20220513/fr/xml/fedlex-data-admin-ch-eli-cc-2004-347-20220513-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Texte original
 
 Convention de Stockholm<br>sur les polluants organiques persistants
 
-(Convention-POP)
+(Convention POP)
 
 Conclue à Stockholm le 22 mai 2001
 
@@ -27,7 +27,7 @@ Instrument de ratification déposé par la Suisse le 30 juillet 2003
 
 Entrée en vigueur pour la Suisse le 17 mai 2004
 
-(Etat le 3 décembre 2020)
+(Etat le 13 mai 2022)
 
 Les Parties à la présente Convention,
 
@@ -1165,7 +1165,7 @@ En cas de désaccord au sujet de la compétence de la commission de conciliation
 
 Les frais de la commission sont supportés par les parties au différend dans des proportions dont elles conviennent. La commission tient un relevé de tous ses frais et en fournit un état final aux parties.
 
-Champ d’application le 9 août 2019
+Champ d’application le 13 mai 2022
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -1237,8 +1237,10 @@ Champ d’application le 9 août 2019
 | Géorgie | 4 octobre | 2006 | 2 janvier | 2007 |
 | Ghana | 30 mai | 2003 | 17 mai | 2004 |
 | Grèce | 3 mai | 2006 | 1<sup>er</sup> août | 2006 |
+| Grenade | 15 octobre | 2021 A | 13 janvier | 2022 |
 | Guatemala* | 30 juillet | 2008 | 28 octobre | 2008 |
 | Guinée | 11 décembre | 2007 | 10 mars | 2008 |
+| Guinée équatoriale | 24 décembre | 2019 A | 23 mars | 2020 |
 | Guinée-Bissau | 6 août | 2008 | 4 novembre | 2008 |
 | Guyana | 12 septembre | 2007 A | 11 décembre | 2007 |
 | Honduras | 23 mai | 2005 | 21 août | 2005 |
