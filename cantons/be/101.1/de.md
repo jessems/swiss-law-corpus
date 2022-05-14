@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.1"
 title: "Verfassung des Kantons Bern"
 lang: "de"
-version: "2021-09-26"
-source: "https://www.lexfind.ch/tolv/210293/de"
+version: "2022-05-15"
+source: "https://www.lexfind.ch/tolv/219630/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23149"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Bern (KV1))
-vom 06.06.1993 (Stand 26.09.2021)
+vom 06.06.1993 (Stand 15.05.2022)
 
 In der Absicht, Freiheit und Recht zu schützen und ein Gemeinwesen zu gestalten, in dem alle in Verantwortung gegenüber der Schöpfung zusammenleben,
 gibt sich das Volk des Kantons Bern folgende Verfassung:
@@ -895,11 +895,14 @@ Kanton gültig abgegebenen Stimmen erhalten hat.
 2
 
 Der Grosse Rat kann in einer Vorlage, die der Volksabstimmung untersteht,
-einen Eventualantrag stellen. Findet die Volksabstimmung statt, so ist neben
-der Hauptvorlage auch der Eventualantrag den Stimmberechtigten zu unterbreiten. Findet keine Volksabstimmung statt, so fällt der Eventualantrag dahin.
+einen Eventualantrag stellen. Findet die Volksabstimmung statt und wird kein
+Volksvorschlag nach Absatz 3 eingereicht, so ist neben der Hauptvorlage auch
+der Eventualantrag den Stimmberechtigten zu unterbreiten. Findet keine Volksabstimmung statt oder wird ein Volksvorschlag eingereicht, so fällt der Eventualantrag dahin. *
 3
 
-Stellt der Grosse Rat keinen Eventualantrag, können 10'000 Stimmberechtigte innert drei Monaten seit Publikation eines Gesetzes oder eines Grundsatzbeschlusses einen Volksvorschlag einreichen. Dieser gilt als Referendum.
+10'000 Stimmberechtigte können innert drei Monaten seit Publikation eines
+Gesetzes oder eines Grundsatzbeschlusses einen Volksvorschlag einreichen.
+Dieser gilt als Referendum. *
 4
 
 Bei Eventualanträgen und Volksvorschlägen findet das gleiche Abstimmungsverfahren wie bei einem Gegenvorschlag zu einer Initiative Anwendung.
@@ -2072,6 +2075,8 @@ Beschluss
 24.11.2013
 26.09.2021
 26.09.2021
+15.05.2022
+15.05.2022
 
 Inkrafttreten
 01.01.1995
@@ -2113,6 +2118,8 @@ Inkrafttreten
 11.12.2013
 26.09.2021
 26.09.2021
+15.05.2022
+15.05.2022
 
 Element
 Erlass
@@ -2154,6 +2161,8 @@ Art. 7 Abs. 3
 Art. 7 Abs. 4
 Titel 3.1
 Art. 31a
+Art. 63 Abs. 2
+Art. 63 Abs. 3
 
 Änderung
 Erstfassung
@@ -2195,6 +2204,8 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 94-1
@@ -2236,6 +2247,8 @@ BAG-Fundstelle
 14-4 | 15-60
 21-095
 21-095
+22-049
+22-049
 
 101.1
 
@@ -2256,6 +2269,8 @@ Art. 31a
 Art. 61 Abs. 2
 Art. 62 Abs. 1, f
 Art. 62 Abs. 1, f
+Art. 63 Abs. 2
+Art. 63 Abs. 3
 Art. 68 Abs. 1, c
 Art. 72
 Art. 73 Abs. 2
@@ -2297,6 +2312,8 @@ Beschluss
 22.09.2002
 22.09.2002
 24.02.2008
+15.05.2022
+15.05.2022
 24.09.2006
 22.09.2002
 22.09.2002
@@ -2338,6 +2355,8 @@ Inkrafttreten
 01.06.2006
 01.06.2006
 01.01.2008
+15.05.2022
+15.05.2022
 01.01.2010
 01.01.2006
 01.01.2006
@@ -2386,6 +2405,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2420,6 +2441,8 @@ BAG-Fundstelle
 04-9
 04-9
 08-58 | 09-14
+22-049
+22-049
 09-83
 04-9
 04-9
@@ -2446,3 +2469,7 @@ BAG-Fundstelle
 12-82 | 14-93
 07-102 | 09-37
 12-82 | 14-93
+
+41
+
+101.1
