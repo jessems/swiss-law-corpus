@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2022-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220501/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220501-it-xml-1.xml"
+version: "2022-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220515/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220515-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 1° maggio 2022)
+del 26 ottobre 2011 (Stato 15 maggio 2022) (Stato 15 maggio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -2752,6 +2752,7 @@ Allegato 3
 | 14.2.2 | Aumento temporaneo del contingente doganale parziale<br>per il 2022: dal 1° marzo al 30 giugno 2022 | **20 000** |
 | 14.3 | Patate da tavola | **6500** |
 | 14.3.1 | Aumento temporaneo del contingente doganale parziale <br>per il 2022: dal 1° marzo al 15 luglio 2022 | **20 000** |
+| 14.3.2 | Aumento temporaneo del contingente doganale parziale<br>per il 2022: dal 15 maggio al 31 luglio 2022 | 5000 |
 | 14.4 | Prodotti a base di patate, di cui: | **4000** |
 | 14.4.1 | Categoria di merce prodotti semilavorati | **1500** |
 | 14.4.2 | Categoria di merce prodotti finiti | **2500** |
