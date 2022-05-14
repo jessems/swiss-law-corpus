@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2022-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220501/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220501-de-xml-1.xml"
+version: "2022-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220515/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220515-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. Mai 2022)
+vom 26. Oktober 2011 (Stand am 15. Mai 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -2766,6 +2766,7 @@ Anhang 3
 | 14.2.2 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. März bis 30. Juni 2022 | **20 000** |
 | 14.3 | Speisekartoffeln | **6500** |
 | 14.3.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. März bis 15. Juli 2022 | **20 000** |
+| 14.3.2 | Vorübergehende Erhöhung des Teilzollkontingents<br>für 2022: 15. Mai bis 31. Juli 2022 | **5000** |
 | 14.4 | Kartoffelprodukte, davon: | **4000** |
 | 14.4.1 | Warenkategorie Halbfabrikate | **1500** |
 | 14.4.2 | Warenkategorie Fertigprodukte | **2500** |

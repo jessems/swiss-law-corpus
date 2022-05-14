@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2022-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220501/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220501-fr-xml-1.xml"
+version: "2022-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220515/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220515-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation de produits agricoles
 
 (Ordonnance sur les importations agricoles, OIAgr)
 
-du 26 octobre 2011 (Etat le 1<sup>er</sup> mai 2022)
+du 26 octobre 2011 (Etat le 15 mai 2022)
 
 Le Conseil fédéral suisse,
 
@@ -2501,7 +2501,7 @@ Annexe 2
 
 # Droits de douane applicables aux marchés des semences <br>des céréales, des aliments pour animaux, des oléagineux, <br>des marchandises dont les sous-produits de transformation<br>servent à l’alimentation des animaux et des céréales secondaires pour l’alimentation humaine
 
-| Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>**(**CHF) |  | Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>**(**CHF) |  | Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>**(**CHF) |  | Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>**(**CHF) |  |
+| Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>(CHF) |  | Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>(CHF) |  | Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>(CHF) |  | Numéro <br>tarifaire | Droit de douane par 100 kg brut<br>(CHF) |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |  | **[1]** |  |  | **[1]** |  |  | **[1]** |  |  | **[1]** |  |
 | 0505.9011 | 5.70 |  | 0508.0091 | 5.70 |  | 0511.9110 | 0.00 |  | 0511.9911 | 4.70 |  |
@@ -2617,7 +2617,7 @@ Annexe 2
 | 2309.9011 | 0.00 |  | 2309.9041 | 0.00 |  | 2309.9081 | 161.25 |  | 2309.9082 | 0.00 |  |
 | 2309.9089 | 0.00 |  | 3505.1010 | 0.00 |  | 3505.2010 | 0.00 | * | 3809.1010 | 0.00 | * |
 | 3823.1110 | 0.00 |  | 3823.1210 | 0.00 | * |  |  |  |  |  |  |
-| **[1]** | Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés sont signalés par un astérisque («*»). |  |  |  |  |  |  |  |  |  |  |
+| **[1]** Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés sont signalés par un astérisque («*»). |  |  |  |  |  |  |  |  |  |  |  |
 
 Annexe 3
 
@@ -2738,6 +2738,7 @@ Annexe 3
 | 14.2.2 | Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1<sup>er</sup> mars au 30 juin 2022 | **20 000** |
 | 14.3 | Pommes de terre de table | **6500** |
 | 14.3.1 | Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1<sup>er</sup> mars au 15 juillet 2022 | **20 000** |
+| 14.3.2 | Augmentation temporaire du contingent tarifaire partiel pour 2022: du 15 mai au 31 juillet 2022 | **5000** |
 | 14.4 | Produits de pommes de terre, dont | **4000** |
 | 14.4.1 | Catégorie de marchandises produits semi-finis | **1500** |
 | 14.4.2 | Catégorie de marchandises produits finis | **2500** |
