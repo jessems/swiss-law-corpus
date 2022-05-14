@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.1"
 title: "Verfassung des Kantons Bern"
 lang: "fr"
-version: "2021-09-26"
-source: "https://www.lexfind.ch/tolv/210293/fr"
+version: "2022-05-15"
+source: "https://www.lexfind.ch/tolv/219630/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23149"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Constitution
 du canton de Berne (ConstC1))
-du 06.06.1993 (état au 26.09.2021)
+du 06.06.1993 (état au 15.05.2022)
 
 Dans l'intention de protéger la liberté et le droit et d'aménager une collectivité
 dans laquelle tous vivent solidairement et sont conscients de leur responsabilité envers la création,
@@ -909,21 +909,19 @@ Un projet soumis au vote populaire est accepté lorsqu'il a recueilli la majorit
 des suffrages valablement exprimés dans le canton.
 2
 
-Le Grand Conseil peut joindre un projet alternatif à tout projet soumis à la votation facultative ou obligatoire. Si le vote populaire a lieu, le corps électoral se
-prononce sur le projet principal et sur le projet alternatif. Si, en cas de votation
-facultative, le vote populaire n'est pas demandé, le projet alternatif est caduc.
-3
-
-10'000 citoyens et citoyennes peuvent proposer un projet populaire dans les
-trois mois qui suivent la publication d'un projet de loi ou d'arrêté de principe si
-le Grand Conseil renonce à présenter lui-même un projet alternatif. Le projet
-populaire a également la valeur d'une demande de vote populaire sur le projet
-du Grand Conseil.
+Le Grand Conseil peut joindre un projet alternatif à tout projet soumis à la votation facultative ou obligatoire. Si le vote populaire a lieu et si aucun projet populaire selon l'alinéa 3 n’est soumis, le corps électoral se prononce sur le projet
+principal et sur le projet alternatif. Si, en cas de votation facultative, le vote populaire n'est pas demandé ou si un projet populaire est soumis, le projet alternatif est caduc. *
 
 101.1
 
 18
 
+3
+
+10'000 citoyens et citoyennes peuvent proposer un projet populaire dans les
+trois mois qui suivent la publication d'un projet de loi ou d'arrêté de principe. Le
+projet populaire a également la valeur d'une demande de vote populaire sur le
+projet du Grand Conseil. *
 4
 
 Lorsqu'un projet alternatif ou un projet populaire est présenté, le vote a lieu
@@ -969,6 +967,11 @@ Eligibilité, rapports de service
 1
 Les citoyens et citoyennes sont éligibles au Grand Conseil, au Conseil-exécutif, au Conseil des Etats et aux autorités judiciaires cantonales, pour autant que
 la Constitution ou la loi ne prévoit pas de conditions supplémentaires.
+
+19
+
+101.1
+
 2
 
 La loi règle les conditions d'éligibilité des membres des autres autorités et les
@@ -976,10 +979,6 @@ conditions de nomination du personnel de l'administration cantonale.
 3
 
 Les rapports de service sont régis par la législation.
-
-19
-
-101.1
 
 Art. 68
 Incompatibilités, récusation
@@ -1026,21 +1025,21 @@ Les normes fondamentales et importantes du droit cantonal sont édictées
 dans la forme de la loi. Il s'agit en particulier des normes pour lesquelles la
 Constitution exige expressément la forme de la loi ainsi que des normes
 a
-b
-c
 
 qui fixent les grandes lignes du statut juridique des particuliers;
-qui fixent l'objet des contributions publiques, le principe de leur calcul et le
-cercle des personnes qui y sont assujetties, à l'exception des émoluments
-peu élevés;
-qui déterminent le but, la nature et le cadre des prestations cantonales importantes;
 
 101.1
+b
+c
 d
 e
 
 20
 
+qui fixent l'objet des contributions publiques, le principe de leur calcul et le
+cercle des personnes qui y sont assujetties, à l'exception des émoluments
+peu élevés;
+qui déterminent le but, la nature et le cadre des prestations cantonales importantes;
 qui fixent les grandes lignes de l'organisation et des tâches des autorités;
 qui chargent le canton d'une nouvelle tâche durable.
 
@@ -1085,6 +1084,11 @@ française du cercle électoral de Bienne-Seeland. *
 4
 
 Les sièges sont répartis entre les listes en fonction des suffrages de parti obtenus dans les cercles électoraux. *
+
+21
+
+101.1
+
 Art. 74
 Compétences législatives
 1
@@ -1092,17 +1096,12 @@ Le Grand Conseil édicte les lois et les décrets. La loi désigne les dispositi
 qui seront précisées par un décret.
 2
 
-a
-
 Le Grand Conseil approuve
-les traités internationaux et
 
-21
-
-101.1
-
+a
 b
 
+les traités internationaux et
 les traités intercantonaux qui ne ressortissent pas exclusivement au
 Conseil-exécutif.
 
@@ -1153,6 +1152,11 @@ Surveillance
 1
 Le Grand Conseil exerce la surveillance sur le Conseil-exécutif et sur la gestion des tribunaux suprêmes ainsi que la haute surveillance sur l'administration
 et sur les autres organisations chargées de tâches publiques.
+
+101.1
+
+22
+
 Art. 79
 Autres compétences
 1
@@ -1163,15 +1167,9 @@ b
 débat et arrête tout objet soumis à la votation obligatoire ou facultative;
 exerce les droits de participation que la Constitution fédérale confère aux
 cantons;
-
-101.1
-
-22
-
 c
-d
-
 peut donner son avis lors de consultations fédérales;
+d
 statue sur les conflits de compétence qui surgissent entre les autorités suprêmes du canton;
 e
 accorde l'amnistie et la grâce;
@@ -1212,6 +1210,11 @@ Statut des membres du Grand Conseil
 Les membres du Grand Conseil délibèrent et votent sans instructions. Sous
 réserve du secret professionnel, ils rendent publics les liens particuliers qui les
 rattachent à des intérêts privés et publics.
+
+23
+
+101.1
+
 2
 
 Ils s'expriment librement au parlement. Ils ne peuvent être poursuivis que
@@ -1220,11 +1223,6 @@ dans les cas prévus par la loi.
 
 Ils peuvent déposer une initiative et faire les interventions spécifiées dans la
 loi.
-
-23
-
-101.1
-
 4
 
 Ils disposent, vis-à-vis de l'administration et dans le cadre fixé par la loi, d'un
@@ -1267,22 +1265,23 @@ L'ensemble du territoire cantonal forme un seul cercle électoral.
 Sous réserve du siège garanti au Jura bernois, sont élus au Conseil-exécutif,
 
 a
+b
 
 au premier tour de scrutin, dans l'ordre du nombre de suffrages, les candidats et les candidates qui ont obtenu la majorité absolue des suffrages
 valablement exprimés;
-b
 au scrutin de ballottage, les candidats et les candidates qui ont obtenu le
 plus grand nombre de suffrages.
-4
-Les suffrages recueillis par les candidats et les candidates du Jura bernois
-sont comptés séparément à l'échelle du canton et à celle du Jura bernois. Le
-siège garanti au Jura bernois est attribué au candidat ou à la candidate qui obtient la moyenne géométrique la plus élevée. L'élection au premier tour exige
-également la majorité absolue des suffrages dans le canton.
 
 101.1
 
 24
 
+4
+
+Les suffrages recueillis par les candidats et les candidates du Jura bernois
+sont comptés séparément à l'échelle du canton et à celle du Jura bernois. Le
+siège garanti au Jura bernois est attribué au candidat ou à la candidate qui obtient la moyenne géométrique la plus élevée. L'élection au premier tour exige
+également la majorité absolue des suffrages dans le canton.
 Art. 86
 Planification et coordination
 1
@@ -1321,6 +1320,11 @@ sont nécessaires à l'introduction du droit supérieur. Ces dispositions introd
 Il peut conclure des traités intercantonaux et internationaux sous réserve du
 droit d'approbation du Grand Conseil. Les traités intercantonaux dénonçables à
 court terme ressortissent exclusivement au Conseil-exécutif s'ils sont d'une importance mineure ou s'ils se situent dans le cadre de ses compétences législatives.
+
+25
+
+101.1
+
 Art. 89
 Compétences financières
 1
@@ -1328,18 +1332,13 @@ Le Conseil-exécutif élabore le plan intégré «mission-financement» et arrê
 budget et le rapport de gestion à l'intention du Grand Conseil. *
 2
 
+Il arrête
+
 a
 
-Il arrête
 les dépenses nouvelles uniques jusqu'à concurrence d'un million de
 francs,
-
-25
-
-101.1
-
 b
-
 les dépenses nouvelles périodiques jusqu'à concurrence de 200'000
 francs,
 c
@@ -1383,6 +1382,10 @@ ainsi qu'à des situations de crise sociale. Les ordonnances édictées dans ces
 circonstances sont immédiatement soumises à l'approbation du Grand Conseil;
 elles sont caduques au plus tard un an après leur entrée en vigueur.
 
+101.1
+
+26
+
 5.4 Administration cantonale
 Art. 92
 Administration centrale
@@ -1394,10 +1397,6 @@ La Chancellerie d'Etat sert d'état-major au Grand Conseil et au Conseil-exécut
 3
 
 Une proportion équitable du personnel doit être de langue française.
-
-101.1
-
-26
 
 Art. 93 *
 Administration de district
@@ -1437,14 +1436,20 @@ attribuer des tâches publiques à des personnes privées ou à des institutions
 2
 La loi règle notamment
 a
+b
+c
 
 les grandes lignes de l'organisation et des tâches des établissements et
 institutions qui sont créés par le canton;
-b
 la nature et le cadre de la délégation de compétences législatives;
-c
 la nature et l'étendue des participations cantonales importantes;
+
+27
+
+101.1
+
 d
+
 la nature et l'étendue de l'attribution de tâches publiques, si celles-ci impliquent des prestations importantes, la restriction de droits fondamentaux
 ou la perception de contributions publiques.
 3
@@ -1454,10 +1459,6 @@ Art. 96
 Service de médiation
 1
 La loi peut créer un service cantonal de médiation.
-
-27
-
-101.1
 
 5.5 Tribunaux
 Art. 97
@@ -1501,6 +1502,11 @@ la Cour suprême.
 2
 La loi peut attribuer des compétences en matière de droit pénal administratif
 aux autorités administratives du canton et des communes. Le contrôle judiciaire est réservé.
+
+101.1
+
+28
+
 Art. 100
 Juridiction administrative
 1
@@ -1510,10 +1516,6 @@ autre autorité.
 
 La loi peut instituer des autorités judiciaires spéciales pour connaître de
 contestations administratives.
-
-101.1
-
-28
 
 6 Régime des finances
 Art. 101
@@ -1552,6 +1554,11 @@ ans. *
 Lors de l'approbation du rapport de gestion, le Grand Conseil peut déroger à
 l'alinéa 2, dans une mesure à déterminer, si trois cinquièmes au moins de ses
 membres le décident. Le découvert doit être amorti dans les quatre ans. *
+
+29
+
+101.1
+
 5
 
 Les gains comptables et les amortissements réalisés sur les placements du
@@ -1561,11 +1568,6 @@ Art. 101b * Frein à l’endettement appliqué au compte des investissements
 1
 Le degré d’autofinancement de l’investissement net doit être de 100 pour cent
 au moins à moyen terme.
-
-29
-
-101.1
-
 2
 
 Si le degré d’autofinancement de l’investissement net inscrit dans le budget
@@ -1611,7 +1613,13 @@ c
 un impôt sur le revenu et la fortune des personnes physiques,
 un impôt sur le bénéfice et le capital des personnes morales,
 un impôt sur les gains de fortune.
+
+101.1
+
+30
+
 2
+
 En outre le canton prélève un impôt sur les successions et les donations, un
 impôt sur les véhicules automobiles et, dans la mesure où la législation le prévoit, d'autres impôts sur des dépenses ou des transactions.
 Art. 104
@@ -1619,11 +1627,6 @@ Principes de taxation
 1
 Le régime fiscal est aménagé sur la base des principes de l'universalité et de
 l'égalité de droit et tient compte de la capacité économique des contribuables.
-
-101.1
-
-30
-
 2
 
 Les impôts des personnes physiques sont calculés de manière à ménager les
@@ -1663,20 +1666,20 @@ c
 d
 
 Le canton de Berne connaît les types de communes suivants:
-
 les communes municipales,
 les communes bourgeoises,
 les communes mixtes,
 les paroisses.
-3
-Les sections et les syndicats de communes de droit public sont en principe
-assimilés aux communes. La loi peut soumettre d'autres collectivités au droit
-communal.
 
 31
 
 101.1
 
+3
+
+Les sections et les syndicats de communes de droit public sont en principe
+assimilés aux communes. La loi peut soumettre d'autres collectivités au droit
+communal.
 4
 
 Les tâches attribuées aux communes par la présente Constitution n'incombent qu'aux communes municipales et aux communes mixtes. Elles
@@ -1729,15 +1732,15 @@ La loi détermine le contenu nécessaire des statuts des organisations intercomm
 
 Les droits de participation du corps électoral et des autorités des communes
 qui sont membres d'une organisation intercommunale seront sauvegardés.
-Art. 110a * Coopération régionale
-1
-Le canton prévoit des collectivités de droit communal particulières en vue de
-la coopération régionale des communes sur une base contraignante.
 
 101.1
 
 32
 
+Art. 110a * Coopération régionale
+1
+Le canton prévoit des collectivités de droit communal particulières en vue de
+la coopération régionale des communes sur une base contraignante.
 2
 
 La législation fixe les tâches et le périmètre des collectivités; elle règle les
@@ -1776,24 +1779,23 @@ Les communes municipales prélèvent des impôts sur le revenu et la fortune,
 sur le bénéfice et le capital ainsi que sur les gains de fortune, en se fondant sur
 l'assiette des impôts cantonaux. Elles fixent la quotité des impôts.
 2
+3
 
 Elles peuvent prélever d'autres impôts pour autant que la loi le prévoie.
-
-3
 
 La péréquation financière atténue les inégalités résultant des différences de
 capacité contributive entre les communes municipales et tend à équilibrer la
 charge fiscale. Dans les cas prévus par la loi, les prestations liées à la péréquation financière peuvent être réduites ou refusées. *
-Art. 114
-Droit de vote
-1
-Le droit de vote appartient à toute personne qui a le droit de vote en matière
-cantonale et qui réside dans la commune depuis trois mois au moins.
 
 33
 
 101.1
 
+Art. 114
+Droit de vote
+1
+Le droit de vote appartient à toute personne qui a le droit de vote en matière
+cantonale et qui réside dans la commune depuis trois mois au moins.
 Art. 115
 Elections
 1
@@ -1835,6 +1837,10 @@ Les communes municipales peuvent constituer des sections avec l'approbation du C
 Les sections peuvent se charger d'autres tâches de la commune municipale
 pour autant que celle-ci ne les assume pas elle-même.
 
+101.1
+
+34
+
 7.2.2 Autres communes
 Art. 119
 Communes bourgeoises
@@ -1844,10 +1850,6 @@ leurs moyens.
 2
 
 Elles s'acquittent des tâches qui leur incombent de par la tradition.
-
-101.1
-
-34
 
 Art. 120
 Communes mixtes
@@ -1888,13 +1890,17 @@ Organisation, finances
 1
 Les Eglises nationales désignent démocratiquement leurs autorités.
 2
+3
 
 Elles sont organisées en paroisses.
 
-3
-
 Elles financent leurs dépenses par les contributions de leurs paroisses et par
 les prestations cantonales fixées dans la loi.
+
+35
+
+101.1
+
 Art. 124
 Appartenance
 1
@@ -1902,10 +1908,6 @@ L'appartenance à une Eglise nationale est déterminée par les statuts de celle
 2
 
 La sortie de l'Eglise est possible en tout temps par une déclaration écrite.
-
-35
-
-101.1
 
 Art. 125
 Paroisses
@@ -1952,17 +1954,17 @@ Révision totale
 Le corps électoral décide de l'ouverture de la procédure de révision totale. Il
 décide en outre si la révision sera préparée par une assemblée constituante ou
 par le Grand Conseil.
+
+101.1
+
+36
+
 2
 
 Au cas où la préparation de la révision totale est attribuée à une assemblée
 constituante, celle-ci est élue sans délai. Les dispositions sur l'élection des
 membres du Grand Conseil sont applicables, à l'exception de celles sur les incompatibilités et la durée de fonction. L'assemblée constituante adopte son
 propre règlement.
-
-101.1
-
-36
-
 3
 
 Au lieu d'un projet alternatif au sens de l'article 63, le projet de constitution
@@ -2004,16 +2006,16 @@ La Constitution du canton de Berne du 4 juin 1893 ainsi que l'Additif constituti
 2
 
 Les dispositions du droit en vigueur qui sont contraires à la présente Constitution sont abrogées.
-Art. 132
-Maintien provisoire en vigueur
-1
-Les actes normatifs édictés par une autorité qui n'est plus compétente ou se lon une procédure qui n'est plus autorisée restent provisoirement en vigueur.
-Ils ne pourront être modifiés que conformément à la présente Constitution.
 
 37
 
 101.1
 
+Art. 132
+Maintien provisoire en vigueur
+1
+Les actes normatifs édictés par une autorité qui n'est plus compétente ou se lon une procédure qui n'est plus autorisée restent provisoirement en vigueur.
+Ils ne pourront être modifiés que conformément à la présente Constitution.
 2
 
 L'élection et la durée de fonction du président ou de la présidente du Conseilexécutif sont régies par l'article 35 de l'ancienne Constitution jusqu'à l'entrée en
@@ -2058,13 +2060,14 @@ Art. T1-1
 1
 L'article 101a, alinéa 2 n'est pas applicable au compte d'Etat de l'exercice
 2002.
-2
-
-La présente modification s'applique pour la première fois au budget de l'exercice 2003.
 
 101.1
 
 38
+
+2
+
+La présente modification s'applique pour la première fois au budget de l'exercice 2003.
 
 T2 Disposition transitoire de la modification du 24.02.2008
 Art. T2-1
@@ -2122,6 +2125,8 @@ Décision
 24.11.2013
 26.09.2021
 26.09.2021
+15.05.2022
+15.05.2022
 
 Entrée en vigueur
 01.01.1995
@@ -2163,6 +2168,8 @@ Entrée en vigueur
 11.12.2013
 26.09.2021
 26.09.2021
+15.05.2022
+15.05.2022
 
 Elément
 
@@ -2209,6 +2216,8 @@ Art. 7 al. 3
 Art. 7 al. 4
 Titre 3.1
 Art. 31a
+Art. 63 al. 2
+Art. 63 al. 3
 
 première version
 introduit
@@ -2249,6 +2258,8 @@ introduit
 introduit
 modifié
 introduit
+modifié
+modifié
 
 94-1
 02-33 | 03-57
@@ -2289,6 +2300,8 @@ introduit
 14-4 | 15-60
 21-095
 21-095
+22-049
+22-049
 
 101.1
 
@@ -2312,6 +2325,8 @@ Art. 31a
 Art. 61 al. 2
 Art. 62 al. 1, f
 Art. 62 al. 1, f
+Art. 63 al. 2
+Art. 63 al. 3
 Art. 68 al. 1, c
 Art. 72
 Art. 73 al. 2
@@ -2352,6 +2367,8 @@ Art. 113 al. 3
 22.09.2002
 22.09.2002
 24.02.2008
+15.05.2022
+15.05.2022
 24.09.2006
 22.09.2002
 22.09.2002
@@ -2393,6 +2410,8 @@ Entrée en vigueur
 01.06.2006
 01.06.2006
 01.01.2008
+15.05.2022
+15.05.2022
 01.01.2010
 01.01.2006
 01.01.2006
@@ -2444,6 +2463,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -2477,6 +2498,8 @@ modifié
 04-9
 04-9
 08-58 | 09-14
+22-049
+22-049
 09-83
 04-9
 04-9
@@ -2503,3 +2526,7 @@ modifié
 12-82 | 14-93
 07-102 | 09-37
 12-82 | 14-93
+
+41
+
+101.1
