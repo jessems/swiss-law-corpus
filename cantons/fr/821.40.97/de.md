@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.97"
 title: "Verordnung über Massnahmen für Publikumsanlässe im Zusammenhang mit dem Coronavirus"
 lang: "de"
-version: "2021-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.97/versions/6837/show_as_json"
+version: "2022-05-16"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.97/versions/7479/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33484"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Massnahmen für Publikumsanlässe im Zusammenhang mit dem Coron
 
 (MPAV-COVID-19)
 
-vom 26.05.2021 (Fassung in Kraft getreten am 01.06.2021)
+vom 26.05.2021 (Fassung in Kraft getreten am 16.05.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -65,11 +65,13 @@ beschliesst:
 
 <sup>1</sup> Die Mittel, die zur Finanzierung der Beiträge für Publikumsanlässe bereitgestellt werden, richten sich nach Bundesrecht.
 
-<sup>2</sup> Die vom Bund verlangte Kostenbeteiligung des Kantons wird im Rahmen der verfügbaren Mittel durch die «COVID-19»-Rückstellung gedeckt, die beim Jahresabschluss 2020 gebildet wurde.
+<sup>2</sup> Die vom Bund verlangte Kostenbeteiligung des Kantons wird über den Betrag von 3 Millionen Franken finanziert, der gestützt auf Artikel 1 Abs. 2 Bst. b des Dekrets vom 23. März 2022 über einen Verpflichtungskredit zur Finanzierung von ergänzenden Massnahmen für Härtefälle und von Massnahmen für Publikumsanlässe (Schutzschirm) bereitgestellt wird.
 
-<sup>3</sup> Bei Bedarf legt der Staatsrat fest, wie der zusätzliche kantonale Anteil gedeckt werden muss.
+<sup>3</sup> …
 
 <sup>4</sup> Werden die Gesuche durch einen beauftragten Dritten bearbeitet, so werden die damit verbundenen Kosten über die Mittel nach Absatz 2 finanziert.
+
+<sup>5</sup> Die aufgrund dieser Verordnung ausgezahlten Beiträge müssen in der Staatsrechnung besonders gekennzeichnet werden. Die Finanzverwaltung erteilt die entsprechenden Anweisungen.
 
 ###### Art. 3 Veranstaltungen
 
@@ -186,7 +188,7 @@ beschliesst:
 
 ###### Art. 14 Geltungsdauer
 
-<sup>1</sup> Diese Verordnung gilt bis am 30. April 2022. Je nach Entwicklung der Lage kann ihre Geltungsdauer verlängert werden.
+<sup>1</sup> Diese Verordnung gilt bis am 31. Dezember 2022. Je nach Entwicklung der Lage kann die Geltungsdauer verlängert werden.
 
 2021_062
 
@@ -195,9 +197,17 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 26.05.2021 | Erlass | Grunderlass | 01.06.2021 | 2021_062 |
+| 16.05.2022 | Art. 2 Abs. 2 | geändert | 16.05.2022 | 2022_054 |
+| 16.05.2022 | Art. 2 Abs. 3 | aufgehoben | 16.05.2022 | 2022_054 |
+| 16.05.2022 | Art. 2 Abs. 5 | eingefügt | 16.05.2022 | 2022_054 |
+| 16.05.2022 | Art. 14 Abs. 1 | geändert | 16.05.2022 | 2022_054 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 26.05.2021 | 01.06.2021 | 2021_062 |
+| Art. 2 Abs. 2 | geändert | 16.05.2022 | 16.05.2022 | 2022_054 |
+| Art. 2 Abs. 3 | aufgehoben | 16.05.2022 | 16.05.2022 | 2022_054 |
+| Art. 2 Abs. 5 | eingefügt | 16.05.2022 | 16.05.2022 | 2022_054 |
+| Art. 14 Abs. 1 | geändert | 16.05.2022 | 16.05.2022 | 2022_054 |
