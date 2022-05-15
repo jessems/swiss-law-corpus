@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.97"
 title: "Verordnung über Massnahmen für Publikumsanlässe im Zusammenhang mit dem Coronavirus"
 lang: "fr"
-version: "2021-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.97/versions/6837/show_as_json"
+version: "2022-05-16"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.97/versions/7479/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33484"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures en lien avec le coronavirus concernant les manifestat
 
 (OMMP COVID-19)
 
-du 26.05.2021 (version entrée en vigueur le 01.06.2021)
+du 26.05.2021 (version entrée en vigueur le 16.05.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -65,11 +65,13 @@ Arrête:
 
 <sup>1</sup> Les moyens financiers mis à disposition pour le financement des mesures de soutien en faveur des manifestations publiques sont définis par le droit fédéral.
 
-<sup>2</sup> Le financement de la part cantonale exigée par le droit fédéral est couvert par la provision «COVID-19» constituée lors du bouclement des comptes 2020 de l'Etat, dans les limites des disponibilités financières.
+<sup>2</sup> Le financement de la part cantonale exigée par le droit fédéral provient du montant de 3 millions de francs fixé à l'article 1 al. 2 let. b du Décret du 23 mars 2022 relatif à l'octroi d'un crédit d'engagement en vue du financement des mesures complémentaires pour les cas de rigueur et au financement des mesures concernant les manifestations publiques (parapluie de protection).
 
-<sup>3</sup> En cas de besoin, le Conseil d'Etat détermine la manière dont la part cantonale additionnelle doit être couverte.
+<sup>3</sup> …
 
 <sup>4</sup> En cas de traitement des demandes par un tiers mandaté, les frais sont couverts par le montant prévu à l'alinéa 2.
+
+<sup>5</sup> Les aides versées au titre de la présente ordonnance doivent être identifiées de manière spécifique dans les comptes de l'Etat. L'Administration des finances fournit les instructions nécessaires à cet effet.
 
 ###### Art. 3 Manifestations
 
@@ -186,7 +188,7 @@ Arrête:
 
 ###### Art. 14 Durée de validité
 
-<sup>1</sup> La présente ordonnance reste en vigueur jusqu'au 30 avril 2022. Selon l'évolution de la situation, sa durée de validité peut être prolongée.
+<sup>1</sup> La présente ordonnance reste en vigueur jusqu'au 31 décembre 2022. Selon l'évolution de la situation, cette durée peut être prolongée.
 
 2021_062
 
@@ -195,9 +197,17 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 26.05.2021 | Acte | acte de base | 01.06.2021 | 2021_062 |
+| 16.05.2022 | Art. 2 al. 2 | modifié | 16.05.2022 | 2022_054 |
+| 16.05.2022 | Art. 2 al. 3 | abrogé | 16.05.2022 | 2022_054 |
+| 16.05.2022 | Art. 2 al. 5 | introduit | 16.05.2022 | 2022_054 |
+| 16.05.2022 | Art. 14 al. 1 | modifié | 16.05.2022 | 2022_054 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 26.05.2021 | 01.06.2021 | 2021_062 |
+| Art. 2 al. 2 | modifié | 16.05.2022 | 16.05.2022 | 2022_054 |
+| Art. 2 al. 3 | abrogé | 16.05.2022 | 16.05.2022 | 2022_054 |
+| Art. 2 al. 5 | introduit | 16.05.2022 | 16.05.2022 | 2022_054 |
+| Art. 14 al. 1 | modifié | 16.05.2022 | 16.05.2022 | 2022_054 |
