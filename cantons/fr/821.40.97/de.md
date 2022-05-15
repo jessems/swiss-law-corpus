@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.97"
 title: "Verordnung über Massnahmen für Publikumsanlässe im Zusammenhang mit dem Coronavirus"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206791/de"
+version: "2022-05-16"
+source: "https://www.lexfind.ch/tolv/218139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33484"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.97
 Verordnung über Massnahmen für Publikumsanlässe im
 Zusammenhang mit dem Coronavirus (MPAV-COVID-19)
-vom 26.05.2021 (Fassung in Kraft getreten am 01.06.2021)
+vom 26.05.2021 (Fassung in Kraft getreten am 16.05.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 11, 11a, 12b und 13 des Bundesgesetzes vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (COVID-19-Gesetz des
@@ -76,21 +76,23 @@ Finanzierung
 1
 Die Mittel, die zur Finanzierung der Beiträge für Publikumsanlässe bereitgestellt werden, richten sich nach Bundesrecht.
 2
-Die vom Bund verlangte Kostenbeteiligung des Kantons wird im Rahmen
-der verfügbaren Mittel durch die «COVID-19»-Rückstellung gedeckt, die
-beim Jahresabschluss 2020 gebildet wurde.
-
+Die vom Bund verlangte Kostenbeteiligung des Kantons wird über den Betrag von 3 Millionen Franken finanziert, der gestützt auf Artikel 1 Abs. 2 Bst.
+b des Dekrets vom 23. März 2022 über einen Verpflichtungskredit zur Finanzierung von ergänzenden Massnahmen für Härtefälle und von Massnahmen
+für Publikumsanlässe (Schutzschirm) bereitgestellt wird.
 2
 
 COVID-19, Massnahmen für Publikumsanlässe – V
 
 821.40.97
 
-Bei Bedarf legt der Staatsrat fest, wie der zusätzliche kantonale Anteil gedeckt werden muss.
-4
+…
 Werden die Gesuche durch einen beauftragten Dritten bearbeitet, so werden
 die damit verbundenen Kosten über die Mittel nach Absatz 2 finanziert.
+5
+Die aufgrund dieser Verordnung ausgezahlten Beiträge müssen in der
+Staatsrechnung besonders gekennzeichnet werden. Die Finanzverwaltung erteilt die entsprechenden Anweisungen.
 3
+4
 
 Art. 3
 Veranstaltungen
@@ -269,41 +271,84 @@ COVID-19, Massnahmen für Publikumsanlässe – V
 Art. 14
 Geltungsdauer
 1
-Diese Verordnung gilt bis am 30. April 2022. Je nach Entwicklung der Lage
-kann ihre Geltungsdauer verlängert werden.
+Diese Verordnung gilt bis am 31. Dezember 2022. Je nach Entwicklung der
+Lage kann die Geltungsdauer verlängert werden.
 
 7
 
-COVID-19, Massnahmen für Publikumsanlässe – V
-
 821.40.97
 
+COVID-19, Massnahmen für Publikumsanlässe – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 26.05.2021
+16.05.2022
+16.05.2022
+16.05.2022
+16.05.2022
 
 Berührtes Element
 Erlass
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 2 Abs. 5
+Art. 14 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+aufgehoben
+eingefügt
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.06.2021
+16.05.2022
+16.05.2022
+16.05.2022
+16.05.2022
+
+Quelle (ASF seit 2002)
 2021_062
+2022_054
+2022_054
+2022_054
+2022_054
+
+Inkrafttreten
+01.06.2021
+16.05.2022
+16.05.2022
+16.05.2022
+16.05.2022
+
+Quelle (ASF seit 2002)
+2021_062
+2022_054
+2022_054
+2022_054
+2022_054
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 2 Abs. 5
+Art. 14 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+aufgehoben
+eingefügt
+geändert
 
 Beschluss
 26.05.2021
+16.05.2022
+16.05.2022
+16.05.2022
+16.05.2022
 
 8
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.06.2021
-2021_062

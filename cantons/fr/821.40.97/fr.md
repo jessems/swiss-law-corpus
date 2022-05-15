@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.97"
 title: "Verordnung über Massnahmen für Publikumsanlässe im Zusammenhang mit dem Coronavirus"
 lang: "fr"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206791/fr"
+version: "2022-05-16"
+source: "https://www.lexfind.ch/tolv/218139/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33484"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.97
 Ordonnance sur les mesures en lien avec le coronavirus
 concernant les manifestations publiques (OMMP COVID19)
-du 26.05.2021 (version entrée en vigueur le 01.06.2021)
+du 26.05.2021 (version entrée en vigueur le 16.05.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 11, 11a, 12b et 13 de la loi fédérale du 25 septembre 2020 sur
@@ -78,10 +78,6 @@ Moyens financiers
 1
 Les moyens financiers mis à disposition pour le financement des mesures de
 soutien en faveur des manifestations publiques sont définis par le droit fédéral.
-2
-Le financement de la part cantonale exigée par le droit fédéral est couvert
-par la provision «COVID-19» constituée lors du bouclement des comptes
-2020 de l'Etat, dans les limites des disponibilités financières.
 
 2
 
@@ -89,10 +85,18 @@ COVID-19, mesures concernant les manifestations publiques – O
 
 821.40.97
 
-En cas de besoin, le Conseil d'Etat détermine la manière dont la part cantonale additionnelle doit être couverte.
+Le financement de la part cantonale exigée par le droit fédéral provient du
+montant de 3 millions de francs fixé à l'article 1 al. 2 let. b du Décret du
+23 mars 2022 relatif à l'octroi d'un crédit d'engagement en vue du financement des mesures complémentaires pour les cas de rigueur et au financement
+des mesures concernant les manifestations publiques (parapluie de protection).
+3
+…
 4
 En cas de traitement des demandes par un tiers mandaté, les frais sont couverts par le montant prévu à l'alinéa 2.
-3
+5
+Les aides versées au titre de la présente ordonnance doivent être identifiées
+de manière spécifique dans les comptes de l'Etat. L'Administration des finances fournit les instructions nécessaires à cet effet.
+2
 
 Art. 3
 Manifestations
@@ -126,16 +130,6 @@ Le cas échéant, l'organisateur joint à sa requête d'autorisation une demande
 de soutien financier fondée sur la présente ordonnance. Celle-ci doit être déposée au moins soixante jours avant l'ouverture de la manifestation.
 3
 La décision sur la demande d'autorisation est traitée et rendue par la préfecture, conformément à la procédure ordinaire.
-4
-La demande de soutien financier est transmise par cette dernière à l'autorité
-compétente selon la présente ordonnance.
-5
-La préfecture saisie assure la coordination.
-Art. 6
-Demande de soutien financier
-1
-La demande de soutien financier doit répondre aux exigences formulées aux
-articles 4 et 5 de l'ordonnance fédérale.
 
 3
 
@@ -143,6 +137,18 @@ COVID-19, mesures concernant les manifestations publiques – O
 
 821.40.97
 
+La demande de soutien financier est transmise par cette dernière à l'autorité
+compétente selon la présente ordonnance.
+5
+La préfecture saisie assure la coordination.
+4
+
+Art. 6
+Demande de soutien financier
+1
+La demande de soutien financier doit répondre aux exigences formulées aux
+articles 4 et 5 de l'ordonnance fédérale.
+2
 L'autorité compétente pour la traiter est l'Union fribourgeoise du tourisme
 (ci-après: l'UFT ou l'autorité compétente).
 3
@@ -157,8 +163,6 @@ de relance pour contrer les effets du coronavirus relevant de la Direction de
 l'instruction publique, de la culture et du sport, l'UFT la transmet au Service
 de la culture (SeCu), ou au Service du sport (SSpo), pour traitement selon
 dite ordonnance.
-2
-
 Art. 7
 Décisions
 1
@@ -176,7 +180,14 @@ l'utilisation des fonds, concernant la distribution de dividendes ou de tantièm
 5
 Les décisions sont sujettes à recours, conformément au code de procédure et
 de juridiction administrative.
+
+4
+
+COVID-19, mesures concernant les manifestations publiques – O
+
 3
+
+821.40.97
 
 Divers
 
@@ -187,17 +198,9 @@ Les contributions versées au titre de la présente ordonnance doivent être
 identifiées de manière spécifique dans les comptes de l'Etat.
 2
 L'Administration des finances fournit les instructions nécessaires à cet effet.
-
-4
-
-COVID-19, mesures concernant les manifestations publiques – O
-
-821.40.97
-
+3
 Le montant de la contribution octroyée par l'Etat au sens de la présente ordonnance fera partie intégrante de la comptabilité commerciale de l'entreprise
 organisatrice.
-3
-
 Art. 9
 Contrôle
 1
@@ -228,16 +231,17 @@ déléguer cette tâche à un tiers externe à l'administration.
 4
 Tout traitement de données effectué directement par l'autorité compétente
 ou par un tiers mandaté est soumis à la législation sur la protection des données, notamment en matière d'utilisation et de conservation des données d'accès, de mesures techniques et organisationnelles, de transferts et d'hébergement de données.
-5
-La décision d'octroi de l'aide prévoit que le canton peut se procurer des données sur l'entreprise concernée auprès d'autres services de la Confédération et
-des cantons ou qu'il peut communiquer à ces services des données sur l'entreprise, dans la mesure où celles-ci sont nécessaires à l'examen des demandes, à
-la gestion des aides et à la lutte contre les abus.
 
 5
 
 COVID-19, mesures concernant les manifestations publiques – O
 
 821.40.97
+
+La décision d'octroi de l'aide prévoit que le canton peut se procurer des données sur l'entreprise concernée auprès d'autres services de la Confédération et
+des cantons ou qu'il peut communiquer à ces services des données sur l'entreprise, dans la mesure où celles-ci sont nécessaires à l'examen des demandes, à
+la gestion des aides et à la lutte contre les abus.
+5
 
 Art. 12
 
@@ -277,12 +281,20 @@ un choix de la part des cantons.
 3
 La participation de la Confédération aux mesures cantonales prévues par la
 présente ordonnance est conditionnée à l'approbation de celle-ci par le Secrétariat d'Etat à l'économie (SECO).
+
+6
+
+COVID-19, mesures concernant les manifestations publiques – O
+
+821.40.97
+
 Art. 14
 Durée de validité
 1
-La présente ordonnance reste en vigueur jusqu'au 30 avril 2022. Selon l'évolution de la situation, sa durée de validité peut être prolongée.
+La présente ordonnance reste en vigueur jusqu'au 31 décembre 2022. Selon
+l'évolution de la situation, cette durée peut être prolongée.
 
-6
+7
 
 821.40.97
 
@@ -293,38 +305,78 @@ Adoption
 Elément touché
 
 26.05.2021
+16.05.2022
+16.05.2022
+16.05.2022
+16.05.2022
 
 Acte
+Art. 2 al. 2
+Art. 2 al. 3
+Art. 2 al. 5
+Art. 14 al. 1
 
 Type de
 modification
 acte de base
+modifié
+abrogé
+introduit
+modifié
 
 Entrée en
 vigueur
 01.06.2021
+16.05.2022
+16.05.2022
+16.05.2022
+16.05.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.06.2021
+16.05.2022
+16.05.2022
+16.05.2022
+16.05.2022
 
 Source (ROF depuis 2002)
 
 2021_062
+2022_054
+2022_054
+2022_054
+2022_054
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2 al. 2
+Art. 2 al. 3
+Art. 2 al. 5
+Art. 14 al. 1
 
 Type de
 modification
 acte de base
+modifié
+abrogé
+introduit
+modifié
 
 Adoption
 26.05.2021
+16.05.2022
+16.05.2022
+16.05.2022
+16.05.2022
 
-7
+8
 
 2021_062
+2022_054
+2022_054
+2022_054
+2022_054
