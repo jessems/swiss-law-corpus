@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.716"
 title: "Verfügung über die Delegation von Befugnissen der Direktion des Innern im Bereich des Denkmalschutzes und der Archäologie an das Amt für Denkmalpflege und Archäologie"
 lang: "de"
-version: "2020-11-21"
-source: "https://www.lexfind.ch/tolv/192006/de"
+version: "2022-05-16"
+source: "https://www.lexfind.ch/tolv/243063/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21182"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verfügung über die Delegation von Befugnissen der
 Direktion des Innern im Bereich des Denkmalschutzes und
 der Archäologie an das Amt für Denkmalpflege und
 Archäologie
-Vom 27. Mai 2008 (Stand 21. November 2020)
+Vom 27. Mai 2008 (Stand 16. Mai 2022)
 
 Die Direktion des Innern des Kantons Zug,
 gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
@@ -51,26 +51,26 @@ Ziff. 2
 1
 Die Befugnis der Direktion des Innern zur Einleitung des Verfahrens für
 die Unterschutzstellung gemäss § 24 Denkmalschutzgesetz wird an die
-Leiterin oder den Leiter der Abteilung Denkmalpflege und Bauberatung delegiert. *
+Leiterin oder den Leiter des Amts für Denkmalpflege und Archäologie delegiert. *
 Ziff. 3
 1
 Die Befugnis der Direktion des Innern zur Ausrichtung von kantonalen
 Beiträgen an die Restaurierung von geschützten Denkmälern nach § 4 Abs.
-1 Ziff. 3 der Delegationsverordnung (DelV) 1) in Verbindung mit
+1 Ziff. 3 der Delegationsverordnung (DelV) 3) in Verbindung mit
 §§ 11 Abs. 5 Bst. d und 34 des Denkmalschutzgesetzes wird, sofern der
 Kantonsbeitrag an die Restaurierung den Betrag von 50’000 Franken nicht
-übersteigt, an die Leiterin oder den Leiter der Abteilung Denkmalpflege und
-Bauberatung delegiert. *
+übersteigt, an die Leiterin oder den Leiter des Amts für Denkmalpflege und
+Archäologie delegiert. *
 Ziff. 4 *
 1
 Die Befugnis der Direktion des Innern zur Zustimmung für die Veränderung des Bauzustands oder der geschützten Ausstattung eines unter Schutz
 gestellten Denkmals gemäss § 30 Denkmalschutzgesetz wird an die Leiterin
-oder den Leiter der Abteilung Denkmalpflege und Bauberatung delegiert. *
+oder den Leiter des Amts für Denkmalpflege und Archäologie delegiert. *
 Ziff. 5 *
 1
 Diese Verfügung tritt am 1. Juli 2008 in Kraft.
 
-1)
+3)
 
 2
 
@@ -82,153 +82,107 @@ BGS 153.3
 Beschluss
 27.05.2008
 21.12.2011
+21.12.2011
+21.12.2011
+21.12.2011
+07.07.2014
+07.07.2014
+07.07.2014
+07.07.2014
+07.07.2014
+07.07.2014
+07.07.2014
+17.12.2019
+17.12.2019
+17.12.2019
+13.11.2020
+13.04.2022
+13.04.2022
+13.04.2022
 
 Inkrafttreten
 01.07.2008
 01.01.2012
-
-21.12.2011
-
 01.01.2012
-
-21.12.2011
-21.12.2011
-07.07.2014
-
 01.01.2012
 01.01.2012
 07.07.2014
-
 07.07.2014
-
 07.07.2014
-
 07.07.2014
-
 07.07.2014
-
 07.07.2014
-
 07.07.2014
-
-07.07.2014
-
-07.07.2014
-
-07.07.2014
-
-07.07.2014
-
-07.07.2014
-
-07.07.2014
-
-17.12.2019
-
 21.12.2019
-
-17.12.2019
-
 21.12.2019
-
-17.12.2019
-
 21.12.2019
-
-13.11.2020
-
 21.11.2020
+16.05.2022
+16.05.2022
+16.05.2022
 
 Element
 Erlass
-Ziff. 2 Abs.
-1
-Ziff. 3 Abs.
-1
+Ziff. 2 Abs. 1
+Ziff. 3 Abs. 1
 Ziff. 4
 Ziff. 5
-Ziff. 1 Abs.
-1
-Ziff. 1 Abs.
-1, a)
-Ziff. 1 Abs.
-1, b)
-Ziff. 1 Abs.
-2
-Ziff. 2 Abs.
-1
-Ziff. 3 Abs.
-1
-Ziff. 4 Abs.
-1
-Ziff. 1 Abs.
-1
-Ziff. 1 Abs.
-2
-Ziff. 3 Abs.
-1
-Ziff. 1 Abs.
-1
+Ziff. 1 Abs. 1
+Ziff. 1 Abs. 1, a)
+Ziff. 1 Abs. 1, b)
+Ziff. 1 Abs. 2
+Ziff. 2 Abs. 1
+Ziff. 3 Abs. 1
+Ziff. 4 Abs. 1
+Ziff. 1 Abs. 1
+Ziff. 1 Abs. 2
+Ziff. 3 Abs. 1
+Ziff. 1 Abs. 1
+Ziff. 2 Abs. 1
+Ziff. 3 Abs. 1
+Ziff. 4 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 
 GS Fundstelle
 GS 29, 747
 GS 31, 369
-
-geändert
-
 GS 31, 369
-
-eingefügt
-eingefügt
-geändert
-
 GS 31, 369
 GS 31, 369
 GS 2014/039
-
-eingefügt
-
 GS 2014/039
-
-eingefügt
-
 GS 2014/039
-
-eingefügt
-
 GS 2014/039
-
-geändert
-
 GS 2014/039
-
-geändert
-
 GS 2014/039
-
-geändert
-
 GS 2014/039
-
-geändert
-
 GS 2019/092
-
-aufgehoben
-
 GS 2019/092
-
-geändert
-
 GS 2019/092
-
-geändert
-
 GS 2020/069
+GS 2022/025
+GS 2022/025
+GS 2022/025
 
 3
 
@@ -246,10 +200,13 @@ Ziff. 1 Abs. 2
 Ziff. 1 Abs. 2
 Ziff. 2 Abs. 1
 Ziff. 2 Abs. 1
+Ziff. 2 Abs. 1
+Ziff. 3 Abs. 1
 Ziff. 3 Abs. 1
 Ziff. 3 Abs. 1
 Ziff. 3 Abs. 1
 Ziff. 4
+Ziff. 4 Abs. 1
 Ziff. 4 Abs. 1
 Ziff. 5
 
@@ -266,11 +223,14 @@ Beschluss
 17.12.2019
 21.12.2011
 07.07.2014
+13.04.2022
 21.12.2011
 07.07.2014
 17.12.2019
+13.04.2022
 21.12.2011
 07.07.2014
+13.04.2022
 21.12.2011
 
 Inkrafttreten
@@ -284,11 +244,14 @@ Inkrafttreten
 21.12.2019
 01.01.2012
 07.07.2014
+16.05.2022
 01.01.2012
 07.07.2014
 21.12.2019
+16.05.2022
 01.01.2012
 07.07.2014
+16.05.2022
 01.01.2012
 
 Änderung
@@ -305,7 +268,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
+geändert
 geändert
 eingefügt
 
@@ -320,9 +286,12 @@ GS 2014/039
 GS 2019/092
 GS 31, 369
 GS 2014/039
+GS 2022/025
 GS 31, 369
 GS 2014/039
 GS 2019/092
+GS 2022/025
 GS 31, 369
 GS 2014/039
+GS 2022/025
 GS 31, 369
