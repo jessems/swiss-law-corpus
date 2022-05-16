@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Accordo internazionale del 2007 sul caffè del 28 settembre 2007 (con all. e Risoluzione)"
 lang: "it"
-version: "2022-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20220202/it/xml/fedlex-data-admin-ch-eli-cc-2011-608-20220202-it-xml-2.xml"
+version: "2022-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20220517/it/xml/fedlex-data-admin-ch-eli-cc-2011-608-20220517-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo internazionale del 2007<br>sul caffè
 
 Concluso a Londra il 28 settembre 2007<br>Approvato dall’Assemblea federale il 10 marzo 2009[^1]<br>Strumento di ratifica depositato dalla Svizzera l’11 settembre 2009<br>Entrato in vigore per la Svizzera il 2 febbraio 2011
 
-(Stato 2 febbraio 2022)
+(Stato 17 maggio 2022)
 
 *Preambolo*
 
@@ -587,7 +587,7 @@ decide di:
 - g) provvedere alla registrazione dell’Accordo presso il Segretariato dell’Organizzazione delle Nazioni Unite;
 - h) in caso di divergenza fra uno Stato e il depositario a proposito dell’espletamento delle funzioni di quest’ultimo, sottoporre la questione all’attenzione degli Stati firmatari e delle Parti contraenti o, se del caso, del Consiglio internazionale del caffè.
 
-Campo d’applicazione il 2 dicembre 2020
+Campo d’applicazione il 17 maggio 2022
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -622,6 +622,7 @@ Campo d’applicazione il 2 dicembre 2020
 | Panama | 12 marzo | 2009 | 2 febbraio | 2011 |
 | Papua Nuova Guinea <sup>a</sup> | 16 dicembre | 2016 | 16 dicembre | 2016 |
 | Perù | 14 dicembre | 2015 A | 14 dicembre | 2015 |
+| Regno Unito | 31 dicembre | 2020 A | 31 dicembre | 2020 |
 | Rep. Centrafricana | 24 agosto | 2010 | 2 febbraio | 2011 |
 | Ruanda | 17 maggio | 2012 | 17 maggio | 2012 |
 | Russia | 24 aprile | 2015 A | 24 aprile | 2015 |
@@ -632,7 +633,6 @@ Campo d’applicazione il 2 dicembre 2020
 | Timor-Leste | 5 gennaio | 2009 | 2 febbraio | 2011 |
 | Togo | 21 settembre | 2010 | 2 febbraio | 2011 |
 | Tunisia | 21 settembre | 2010 | 2 febbraio | 2011 |
-| Uganda | 1° marzo | 2010 | 2 febbraio | 2011 |
 | Unione europea<sup>*</sup> | 17 giugno | 2008 | 2 febbraio | 2011 |
 | Venezuela | 12 ottobre | 2017 A | 12 ottobre | 2017 |
 | Vietnam | 28 agosto | 2008 | 2 febbraio | 2011 |
