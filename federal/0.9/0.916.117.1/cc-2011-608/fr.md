@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Accord international de 2007 sur le café du 28 septembre 2007 (avec annexe et résolution)"
 lang: "fr"
-version: "2022-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20220202/fr/xml/fedlex-data-admin-ch-eli-cc-2011-608-20220202-fr-xml-2.xml"
+version: "2022-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20220517/fr/xml/fedlex-data-admin-ch-eli-cc-2011-608-20220517-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 11 septembre 2009
 
 Entré en vigueur pour la Suisse le 2 février 2011
 
-(Etat le 2 février 2022)
+(Etat le 17 mai 2022)
 
 *Préambule*
 
@@ -593,7 +593,7 @@ décide:
 - g) Assurer l’enregistrement de l’Accord auprès du Secrétariat de l’Organisation des Nations Unies.
 - h) En cas de questions au sujet de l’accomplissement des fonctions du dépositaire, porter ces questions à l’attention des signataires et des Parties Contractantes ou, le cas échéant, du Conseil international du Café.
 
-Champ d’application le 2 décembre 2020
+Champ d’application le 17 mai 2022
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -624,12 +624,12 @@ Champ d’application le 2 décembre 2020
 | Népal | 17 mars | 2017 A | 17 mars | 2017 |
 | Nicaragua | 12 août | 2009 | 2 février | 2011 |
 | Norvège | 21 septembre | 2010 | 2 février | 2011 |
-| Ouganda | 1<sup>er</sup> mars | 2010 | 2 février | 2011 |
 | Panama | 12 mars | 2009 | 2 février | 2011 |
 | Papouasie-Nouvelle-Guinée <sup>a</sup> | 16 décembre | 2016 | 16 décembre | 2016 |
 | Pérou | 14 décembre | 2015 A | 14 décembre | 2015 |
 | Philippines | 29 mars | 2011 A | 29 mars | 2011 |
 | République centrafricaine | 24 août | 2010 | 2 février | 2011 |
+| Royaume-Uni | 31 décembre | 2020 A | 31 décembre | 2020 |
 | Russie | 24 avril | 2015 A | 24 avril | 2015 |
 | Rwanda | 17 mai | 2012 | 17 mai | 2012 |
 | Sierra Leone | 5 mai | 2011 A | 5 mai | 2011 |

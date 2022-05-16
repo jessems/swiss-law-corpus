@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Internationales Kaffee-Übereinkommen von 2007 vom 28. September 2007 (mit Anlagen und Resolution)"
 lang: "de"
-version: "2022-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20220202/de/xml/fedlex-data-admin-ch-eli-cc-2011-608-20220202-de-xml-2.xml"
+version: "2022-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20220517/de/xml/fedlex-data-admin-ch-eli-cc-2011-608-20220517-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. September 2009
 
 Für die Schweiz in Kraft getreten am 2. Februar 2011
 
-(Stand am 2. Februar 2022)
+(Stand am 17. Mai 2022)
 
 *Präambel*
 
@@ -605,7 +605,7 @@ entscheidet:
 - g) das Übereinkommen beim Sekretariat der Vereinten Nationen registrieren zu lassen;
 - h) im Fall von Fragen zur Erfüllung der Aufgaben des Depositars, die Unterzeichnerstaaten und die Vertragsstaaten oder, wenn angebracht, den Internationalen Kaffeerat darauf aufmerksam zu machen.
 
-Geltungsbereich am 2. Dezember 2020
+Geltungsbereich am 17. Mai 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -653,8 +653,8 @@ Geltungsbereich am 2. Dezember 2020
 | Timor-Leste | 5. Januar | 2009 | 2. Februar | 2011 |
 | Togo | 21. September | 2010 | 2. Februar | 2011 |
 | Tunesien | 21. September | 2010 | 2. Februar | 2011 |
-| Uganda | 1. März | 2010 | 2. Februar | 2011 |
 | Venezuela | 12. Oktober | 2017 B | 12. Oktober | 2017 |
+| Vereinigtes Königreich | 31. Dezember | 2020 B | 31. Dezember | 2020 |
 | Vietnam | 28. August | 2008 | 2. Februar | 2011 |
 | Zentralafrikanische Republik | 24. August | 2010 | 2. Februar | 2011 |
 | * Vorbehalte und Erklärungen:Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationale Kaffee-Organisation (ICO): www.ico.org > Français > À notre sujet > Accord de 2007 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge 3003 Bern, bezogen werden.<sup>a</sup> Vorläufige Anwendung des Übereinkommens seit dem 6. November 2009. |  |  |  |  |
