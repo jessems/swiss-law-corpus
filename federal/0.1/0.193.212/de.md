@@ -4,8 +4,8 @@ sr: "0.193.212"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/305_271_293"
 title: "Abkommen vom 18. Oktober 1907 zur friedlichen Erledigung internationaler Streitfälle (mit Schlussakte)"
 lang: "de"
-version: "2016-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20160705/de/xml/fedlex-data-admin-ch-eli-cc-26-305_271_293-20160705-de-xml-1.xml"
+version: "2022-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20220518/de/xml/fedlex-data-admin-ch-eli-cc-26-305_271_293-20220518-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 BS **11** 207; BBl **1909** I 1
 
-Übersetzung*[^1]*
+Übersetzung
 
 Abkommen<br>zur friedlichen Erledigung internationaler Streitfälle
 
-Abgeschlossen im Haag am 18. Oktober 1907 <br>Von der Bundesversammlung genehmigt am 4. April 1910[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 12. Mai 1910 <br>In Kraft getreten für die Schweiz am 11. Juli 1910
+Abgeschlossen im Haag am 18. Oktober 1907 <br>Von der Bundesversammlung genehmigt am 4. April 1910[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 12. Mai 1910 <br>In Kraft getreten für die Schweiz am 11. Juli 1910
 
-(Stand am 5. Juli 2016)
+(Stand am 18. Mai 2022)
 
 Seine Majestät der Deutsche Kaiser, König von Preussen; der Präsident der <br>Vereinigten Staaten von Amerika; der Präsident der Argentinischen Republik; <br>Seine Majestät der Kaiser von Österreich, König von Böhmen usw. und <br>Apostolischer König von Ungarn; Seine Majestät der König der Belgier; <br>der Präsident der Republik Bolivien; der Präsident der Republik der Vereinigten Staaten von Brasilien; Seine Königliche Hoheit der Fürst von Bulgarien; <br>der Präsident der Republik Chile; Seine Majestät der Kaiser von China; <br>der Präsident der Republik Kolumbien; der einstweilige Gouverneur der Republik Kuba; Seine Majestät der König von Dänemark‑, der Präsident der <br>Dominikanischen Republik; der Präsident der Republik Ecuador; Seine Majestät der König von Spanien; der Präsident der Französischen Republik; Seine Majestät der König des Vereinigten Königreichs von Grossbritannien und Irland und der <br>Britischen überseeischen Lande, Kaiser von Indien; Seine Majestät der König der Hellenen; der Präsident der Republik Guatemala; der Präsident der Republik Haiti; Seine Majestät der König von Italien; Seine Majestät der Kaiser von Japan; <br>Seine Königliche Hoheit der Grossherzog von Luxemburg, Herzog zu Nassau; der Präsident der Vereinigten Staaten von Mexiko; Seine Königliche Hoheit der Fürst von Montenegro; Seine Majestät der König von Norwegen; der Präsident der <br>Republik Panama; der Präsident der Republik Paraguay; Ihre Majestät die Königin der Niederlande; der Präsident der Republik Peru; Seine Kaiserliche Majestät der Schah von Persien; Seine Majestät der König von Portugal und Algarbien usw.; Seine Majestät der König von Rumänien; Seine Majestät der Kaiser aller Reussen, der Präsident der Republik Salvador; Seine Majestät der König von Serbien; <br>Seine Majestät der König von Siam; Seine Majestät der König von Schweden; <br>der Schweizerische Bundesrat; Seine Majestät der Kaiser der Osmanen; <br>der Präsident des Orientalischen Freistaats Uruguay; der Präsident der Vereinigten Staaten von Venezuela,
 
@@ -396,7 +396,7 @@ Der ständige Schiedshof ist für die Feststellung des Schiedsvertrages zuständ
 Er ist ferner auf Antrag auch nur einer der Parteien zuständig, wenn zuvor eine Verständigung auf diplomatischem Wege vergeblich versucht worden ist und es sich handelt:
 
 - 1. um einen Streitfall, der unter ein nach dem Inkrafttreten dieses Abkommens abgeschlossenes oder erneuertes allgemeines Schiedsabkommen fällt, sofern letzteres für jeden einzelnen Streitfall einen Schiedsvertrag vorsieht und dessen Feststellung der Zuständigkeit des Schiedshofes weder ausdrücklich noch stillschweigend entzieht. Doch ist, wenn die Gegenpartei erklärt, dass nach ihrer Auffassung der Streitfall nicht zu den der obligatorischen Schiedssprechung unterliegenden Streitfällen gehört, die Anrufung des Schiedshofes nicht zulässig, es sei denn, dass das Schiedsabkommen dem Schiedsgericht die Befugnis zur Entscheidung dieser Vorfrage überträgt;
-- 2.[^3] um einen Streitfall, der aus den bei einer Macht von einer anderen Macht für deren Angehörige eingeforderten Vertragsschulden herrührt und für dessen Beilegung das Anerbieten schiedsgerichtlicher Erledigung angenommen worden ist. Diese Bestimmung findet keine Anwendung, wenn die Annahme unter der Bedingung erfolgt ist, dass der Schiedsvertrag auf einem anderen Wege festgestellt werden soll.
+- 2.[^2] um einen Streitfall, der aus den bei einer Macht von einer anderen Macht für deren Angehörige eingeforderten Vertragsschulden herrührt und für dessen Beilegung das Anerbieten schiedsgerichtlicher Erledigung angenommen worden ist. Diese Bestimmung findet keine Anwendung, wenn die Annahme unter der Bedingung erfolgt ist, dass der Schiedsvertrag auf einem anderen Wege festgestellt werden soll.
 
 ###### Art. 54
 
@@ -596,7 +596,7 @@ Das Verfahren ist ausschliesslich schriftlich. Doch hat jede Partei das Recht, d
 
 ###### Art. 91
 
-Dieses Abkommen tritt nach seiner Ratifikation für die Beziehungen zwischen den Vertragsmächten an die Stelle des Abkommens vom 29. Juli 1899[^4] zur friedlichen Erledigung internationaler Streitfälle.
+Dieses Abkommen tritt nach seiner Ratifikation für die Beziehungen zwischen den Vertragsmächten an die Stelle des Abkommens vom 29. Juli 1899[^3] zur friedlichen Erledigung internationaler Streitfälle.
 
 ###### Art. 92
 
@@ -644,7 +644,7 @@ Geschehen Im Haag, am achtzehnten Oktober neunzehnhundertsieben in einer einzige
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 5. Juli 2016
+Geltungsbereich am 18. Mai 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -665,6 +665,8 @@ Geltungsbereich am 5. Juli 2016
 | Burkina Faso | 30. August | 1961 B | 30. August | 1961 |
 | Chile* | 19. November | 1997 | 18. Januar | 1998 |
 | China | 27. November | 1909 | 26. Januar | 1910 |
+| Hongkong | 1. Juli | 1997 | 1. Juli | 1997 |
+| Macau | 20. Dezember | 1999 | 20. Dezember | 1999 |
 | Costa Rica | 21. Mai | 1999 B | 20. Juli | 1999 |
 | Dänemark | 27. November | 1909 | 26. Januar | 1910 |
 | Deutschland | 27. November | 1909 | 26. Januar | 1910 |
@@ -673,6 +675,7 @@ Geltungsbereich am 5. Juli 2016
 | El Salvador | 27. November | 1909 | 26. Januar | 1910 |
 | Eritrea | 5. August | 1997 B | 4. Oktober | 1997 |
 | Estland | 3. Juli | 2003 B | 1. September | 2003 |
+| Eswatini | 26. Oktober | 1970 B | 25. Dezember | 1970 |
 | Finnland | 10. April | 1922 B | 9. Juni | 1922 |
 | Frankreich | 7. Oktober | 1910 | 6. Dezember | 1910 |
 | Georgien* | 21. Januar | 2015 B | 22. März | 2015 |
@@ -709,9 +712,9 @@ Geltungsbereich am 5. Juli 2016
 | Malaysia | 7. März | 2002 B | 6. Mai | 2002 |
 | Malta | 9. Juli | 1968 B | 7. September | 1968 |
 | Marokko | 5. April | 2001 B | 4. Juni | 2001 |
-| Mazedonien | 19. Dezember | 2000 B | 17. Februar | 2001 |
 | Mexiko* | 27. November | 1909 | 26. Januar | 1910 |
-| Neuseeland<sup>a</sup> | 13. April | 2010 | 12. Juni | 2010 |
+| Mongolei | 15. März | 2019 B | 14. Mai | 2019 |
+| Neuseeland <sup>a</sup> | 13. April | 2010 | 12. Juni | 2010 |
 | Nicaragua | 16. Dezember | 1909 B | 14. Februar | 1910 |
 | Niederlande | 27. November | 1909 | 26. Januar | 1910 |
 | Aruba | 27. November | 1909 | 26. Januar | 1910 |
@@ -719,6 +722,7 @@ Geltungsbereich am 5. Juli 2016
 | Sint Maarten | 27. November | 1909 | 26. Januar | 1910 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 27. November | 1909 | 26. Januar | 1910 |
 | Nigeria | 18. Dezember | 1986 B | 16. Februar | 1987 |
+| Nordmazedonien | 19. Dezember | 2000 B | 17. Februar | 2001 |
 | Norwegen | 19. September | 1910 | 18. November | 1910 |
 | Österreich | 27. November | 1909 | 26. Januar | 1910 |
 | Palästina | 30. Oktober | 2015 B | 29. Dezember | 2015 |
@@ -743,7 +747,6 @@ Geltungsbereich am 5. Juli 2016
 | Südafrika | 22. Oktober | 1998 B | 21. Dezember | 1998 |
 | Sudan | 3. Oktober | 1966 B | 2. Dezember | 1966 |
 | Suriname | 28. Oktober | 1992 B | 27. Dezember | 1992 |
-| Swasiland | 26. Oktober | 1970 B | 25. Dezember | 1970 |
 | Thailand | 12. März | 1910 | 11. Mai | 1910 |
 | Togo | 18. Oktober | 2004 B | 17. Dezember | 2004 |
 | Tschechische Republik | 11. Oktober | 1993 N | 1. Januar | 1993 |
@@ -753,13 +756,23 @@ Geltungsbereich am 5. Juli 2016
 | Vereinigte Staaten* | 27. November | 1909 | 26. Januar | 1910 |
 | Vereinigtes Königreich | 13. August | 1970 | 12. Oktober | 1970 |
 | Anguilla | 13. August | 1970 | 12. Oktober | 1970 |
+| Bermudas | 12. Oktober | 1970 | 12. Oktober | 1970 |
+| Britisches Antarktis-Territorium | 12. Oktober | 1970 | 12. Oktober | 1970 |
+| Falklandinseln | 12. Oktober | 1970 | 12. Oktober | 1970 |
+| Gibraltar | 12. Oktober | 1970 | 12. Oktober | 1970 |
+| Kaimaninseln | 12. Oktober | 1970 | 12. Oktober | 1970 |
+| Montserrat | 12. Oktober | 1970 | 12. Oktober | 1970 |
+| Pitcairn-Inseln (Ducie, Oeno, <br> Henderson und Pitcairn) | 12. Oktober | 1970 | 12. Oktober | 1970 |
+| St. Helena und Nebengebiete <br> (Ascension und <br> Tristan da Cunha) | 12. Oktober | 1970 | 12. Oktober | 1970 |
+| Südgeorgien und <br> Südliche Sandwichinseln | 12. Oktober | 1970 | 12. Oktober | 1970 |
+| Turks- und Caicosinseln | 12. Oktober | 1970 | 12. Oktober | 1970 |
 | Vietnam | 29. Dezember | 2011 B | 27. Februar | 2012 |
 | Zypern | 13. September | 1993 B | 12. November | 1993 |
 | * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite <br>der Niederländischen Regierung: https://treatydatabase.overheid.nl/eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Abkommen gilt nicht für Tokelau. |  |  |  |  |
 
 Vorbehalt
 
-**Schweiz**[^5]
+**Schweiz**[^4]
 
 Unter Vorbehalt von Artikel 53 Buchstabe 2.
 
@@ -777,20 +790,20 @@ Folgende Mächte haben an der Konferenz teilgenommen und dazu die nachstehend au
 
 In einer Reihe von Sitzungen während der Zeit vom 15. Juni bis zum 18. Oktober 1907, in denen die genannten Delegierten beständig von dem Wunsche beseelt waren, in möglichst weitem Masse die hochherzigen Gedanken des Erlauchten Veranstalters der Konferenz und die Absichten ihrer Regierungen zu verwirklichen, hat die Konferenz den Wortlaut der Abkommen und der Erklärung festgestellt, die nachstehend aufgezählt und dieser Akte als Anlage beigegeben sind, um den Bevollmächtigten zur Unterzeichnung unterbreitet zu werden:
 
-- I. Abkommen zur friedlichen Erledigung internationaler Streitfälle[^6];
-- II. Abkommen betreffend die Beschränkung der Anwendung von Gewalt bei der Eintreibung von Vertragsschulden[^7];
-- III. Abkommen über den Beginn der Feindseligkeiten[^8];
-- IV. Abkommen betreffend die Gesetze und Gebräuche des Landkriegs[^9];
-- V. Abkommen betreffend die Rechte und Pflichten der neutralen Mächte und Personen im Falle eines Landkriegs[^10];
-- VI. Abkommen über die Behandlung der feindlichen Kauffahrteischiffe beim Ausbruch der Feindseligkeiten[^11];
-- VII. Abkommen über die Umwandlung von Kauffahrteischiffen in Kriegsschiffe[^12];
-- VIII. Abkommen über die Legung von unterseeischen, selbsttätigen Kontaktminen[^13];
-- IX. Abkommen betreffend die Beschiessung durch Seestreitkräfte in Kriegszeiten[^14];
-- X. Abkommen über die Anwendung der Grundsätze des Genfer Abkommens auf den Seekrieg[^15];
-- XI. Abkommen über gewisse Beschränkungen in der Ausübung des Beuterechts im Seekrieg[^16];
-- XII. Abkommen über die Errichtung eines internationalen Prisenhofs[^17];
-- XIII. Abkommen betreffend die Rechte und die Pflichten der neutralen Mächte im Falle eines Seekrieges[^18];
-- XIV. Erklärung betreffend das Verbot des Werfens von Geschossen und Sprengstoffen aus Luftschiffen[^19].
+- I. Abkommen zur friedlichen Erledigung internationaler Streitfälle[^5];
+- II. Abkommen betreffend die Beschränkung der Anwendung von Gewalt bei der Eintreibung von Vertragsschulden[^6];
+- III. Abkommen über den Beginn der Feindseligkeiten[^7];
+- IV. Abkommen betreffend die Gesetze und Gebräuche des Landkriegs[^8];
+- V. Abkommen betreffend die Rechte und Pflichten der neutralen Mächte und Personen im Falle eines Landkriegs[^9];
+- VI. Abkommen über die Behandlung der feindlichen Kauffahrteischiffe beim Ausbruch der Feindseligkeiten[^10];
+- VII. Abkommen über die Umwandlung von Kauffahrteischiffen in Kriegsschiffe[^11];
+- VIII. Abkommen über die Legung von unterseeischen, selbsttätigen Kontaktminen[^12];
+- IX. Abkommen betreffend die Beschiessung durch Seestreitkräfte in Kriegszeiten[^13];
+- X. Abkommen über die Anwendung der Grundsätze des Genfer Abkommens auf den Seekrieg[^14];
+- XI. Abkommen über gewisse Beschränkungen in der Ausübung des Beuterechts im Seekrieg[^15];
+- XII. Abkommen über die Errichtung eines internationalen Prisenhofs[^16];
+- XIII. Abkommen betreffend die Rechte und die Pflichten der neutralen Mächte im Falle eines Seekrieges[^17];
+- XIV. Erklärung betreffend das Verbot des Werfens von Geschossen und Sprengstoffen aus Luftschiffen[^18].
 
 Diese Abkommen und diese Erklärung sollen ebenso viele besondere Urkunden bilden. Diese Urkunden sollen das Datum des heutigen Tages tragen und können bis zum 30. Juni 1908 im Haag von den Bevollmächtigten der auf der zweiten Friedenskonferenz vertretenen Mächte unterzeichnet werden.
 
@@ -805,14 +818,14 @@ Sie ist endlich einstimmig darin, auszusprechen, dass, wenn es ihr auch nicht ge
 
 Ausserdem hat die Konferenz mit Einstimmigkeit folgenden Beschluss gefasst:
 
-Die zweite Friedenskonferenz bestätigt den auf der Konferenz von 1899 in Ansehung der Beschränkungen der Militärlasten angenommenen Beschluss[^20] und erklärt im Hinblick darauf, dass die Militärlasten seit jenem Jahre in fast allen Ländern erheblich gewachsen sind, es für höchst wünschenswert, dass die Regierungen das ernstliche Studium dieser Frage wieder aufnehmen.
+Die zweite Friedenskonferenz bestätigt den auf der Konferenz von 1899 in Ansehung der Beschränkungen der Militärlasten angenommenen Beschluss[^19] und erklärt im Hinblick darauf, dass die Militärlasten seit jenem Jahre in fast allen Ländern erheblich gewachsen sind, es für höchst wünschenswert, dass die Regierungen das ernstliche Studium dieser Frage wieder aufnehmen.
 
 Sie hat ferner folgende Wünsche ausgesprochen:
 
-- 1. Die Konferenz empfiehlt den Signatarmächten die Annahme des anliegenden Entwurfs eines Abkommens über die Errichtung eines Schiedsgerichtshofes und seine Inkraftsetzung, sobald eine Einigung über die Auswahl der Richter und die Zusammensetzung des Gerichtshofes erfolgt ist.[^21]
+- 1. Die Konferenz empfiehlt den Signatarmächten die Annahme des anliegenden Entwurfs eines Abkommens über die Errichtung eines Schiedsgerichtshofes und seine Inkraftsetzung, sobald eine Einigung über die Auswahl der Richter und die Zusammensetzung des Gerichtshofes erfolgt ist.[^20]
 - 2. Die Konferenz spricht den Wunsch aus, dass im Kriegsfalle die zuständigen Zivil‑ und Militärbehörden es sich zur ganz besonderen Pflicht machen, den Fortbestand des friedlichen Verkehrs und namentlich der kaufmännischen und industriellen Beziehungen zwischen der Bevölkerung der kriegführenden Staaten und den neutralen Ländern zu sichern und zu schützen.
 - 3. Die Konferenz spricht den Wunsch aus, dass die Mächte durch besondere Abkommen die Lage der auf ihren Gebieten ansässigen Ausländer in Ansehung der Militärlasten regeln.
-- 4. Die Konferenz spricht den Wunsch aus, dass die Ausarbeitung einer Ordnung der Gesetze und Gebräuche des Seekriegs in das Programm der nächsten Konferenz aufgenommen werde und dass jedenfalls die Mächte die Grundsätze des Abkommens über die Gesetze und Gebräuche des Landkriegs[^22] soweit wie möglich auf den Seekrieg anwenden.
+- 4. Die Konferenz spricht den Wunsch aus, dass die Ausarbeitung einer Ordnung der Gesetze und Gebräuche des Seekriegs in das Programm der nächsten Konferenz aufgenommen werde und dass jedenfalls die Mächte die Grundsätze des Abkommens über die Gesetze und Gebräuche des Landkriegs[^21] soweit wie möglich auf den Seekrieg anwenden.
 
 Endlich empfiehlt die Konferenz den Mächten, die Zusammenberufung einer dritten Friedenskonferenz, deren Zusammentritt nach Ablauf eines Zeitraums, etwa so wie er seit der vorigen Konferenz verstrichen ist, zu einer zwischen den Mächten zu vereinbarenden Zeit stattzufinden hätte; sie lenkt ihre Aufmerksamkeit auf die Notwendigkeit, die Arbeiten dieser dritten Konferenz im voraus so rechtzeitig vorzubereiten, dass deren Beratungen mit der unerlässlichen Würde und Schnelligkeit Fortgang nehmen.
 
@@ -824,25 +837,24 @@ Geschehen Im Haag, am achtzehnten Oktober neunzehnhundertsieben in einer einzige
 
 (Es folgen die Unterschriften)
 
-[^1]: Übersetzung des französischen Originaltexts.
-[^2]: BS 11 229
-[^3]: Die Schweiz hat die Anwendbarkeit von Art. 53 Ziff. 2 abgelehnt.
-[^4]: SR 0.193.211
-[^5]: Ziff. I des BB vom 4. April 1910 (BS 11 229)
-[^6]: Siehe hiervor.
-[^7]: Dieses Abkommen wurde von der Schweiz nicht unterzeichnet.
-[^8]: SR 0.515.10
-[^9]: SR 0.515.112
-[^10]: SR 0.515.21
-[^11]: SR 0.515.122
-[^12]: SR 0.515.123
-[^13]: SR 0.515.124
-[^14]: SR 0.515.125
-[^15]: [BS 11 522. AS 1951 207 Art. 58]
-[^16]: SR 0.515.126
-[^17]: Dieses Abkommen ist nur von Nicaragua ratifiziert worden und nie in Kraft getreten.
-[^18]: SR 0.515.22
-[^19]: SR 0.515.104
-[^20]: SR 0.193.211 Schlussprot.
-[^21]: Diesem Wunsch hat der Schweizerische Bundesrat nicht beigepflichtet.
-[^22]: SR 0.515.112
+[^1]: BS 11 229
+[^2]: Die Schweiz hat die Anwendbarkeit von Art. 53 Ziff. 2 abgelehnt.
+[^3]: SR 0.193.211
+[^4]: Ziff. I des BB vom 4. April 1910 (BS 11 229)
+[^5]: Siehe hiervor.
+[^6]: Dieses Abkommen wurde von der Schweiz nicht unterzeichnet.
+[^7]: SR 0.515.10
+[^8]: SR 0.515.112
+[^9]: SR 0.515.21
+[^10]: SR 0.515.122
+[^11]: SR 0.515.123
+[^12]: SR 0.515.124
+[^13]: SR 0.515.125
+[^14]: [BS 11 522. AS 1951 207 Art. 58]
+[^15]: SR 0.515.126
+[^16]: Dieses Abkommen ist nur von Nicaragua ratifiziert worden und nie in Kraft getreten.
+[^17]: SR 0.515.22
+[^18]: SR 0.515.104
+[^19]: SR 0.193.211 Schlussprot.
+[^20]: Diesem Wunsch hat der Schweizerische Bundesrat nicht beigepflichtet.
+[^21]: SR 0.515.112

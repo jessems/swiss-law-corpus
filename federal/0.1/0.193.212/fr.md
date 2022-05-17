@@ -4,8 +4,8 @@ sr: "0.193.212"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/305_271_293"
 title: "Convention du 18 octobre 1907 pour le règlement pacifique des conflits internationaux (avec acte final)"
 lang: "fr"
-version: "2016-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20160705/fr/xml/fedlex-data-admin-ch-eli-cc-26-305_271_293-20160705-fr-xml-1.xml"
+version: "2022-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20220518/fr/xml/fedlex-data-admin-ch-eli-cc-26-305_271_293-20220518-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,9 +25,9 @@ Instrument de ratification déposé par la Suisse le 12 mai 1910
 
 Entrée en vigueur pour la Suisse le 11 juillet 1910
 
-(Etat le 5 juillet 2016)
+(État le 18 mai 2022)
 
-Sa Majesté l’Empereur d’Allemagne, Roi de Prusse; le Président des Etats-Unis d’Amérique; le Président de la République Argentine; Sa Majesté l’Empereur d’Autriche, Roi de Bohême, etc., et Roi Apostolique de Hongrie; Sa Majesté le Roi des Belges; le Président de la République de Bolivie; le Président de la République des Etats-Unis du Brésil; Son Altesse Royale le Prince de Bulgarie; le Président de la République de Chili; Sa Majesté l’Empereur de Chine; le Président de la<br>République de Colombie; le Gouverneur Provisoire de la République de Cuba;<br>Sa Majesté Je Roi de Danemark; le Président de la République Dominicaine;<br>le Président de la République de l’Equateur; Sa Majesté le Roi d’Espagne;<br>le Président de la République Française; Sa Majesté le Roi du Royaume-Uni de Grande-Bretagne et d’Irlande et des Territoires Britanniques au delà des Mers,<br>Empereur des Indes; Sa Majesté le Roi des Hellènes; le Président de la République de Guatemala; le Président de la République d’Haïti; Sa Majesté le Roi d’Italie;<br>Sa Majesté l’Empereur du Japon; Son Altesse Royale le Grand-Duc<br>de Luxembourg, Duc de Nassau; le Président des Etats-Unis Mexicains; Son Altesse Royale le Prince de Monténégro; Sa Majesté le Roi de Norvège; le Président de la République de Panama; le Président de la République du Paraguay: Sa Majesté la Reine des Pays-Bas; le Président de la République du Pérou; Sa Majesté Impériale le Schah de Perse; Sa Majesté le Roi de Portugal et des Algarves, etc.; Sa Majesté le Roi de Roumanie; Sa Majesté l’Empereur de Toutes les Russies; le Président de la République du Salvador, Sa Majesté le Roi de Serbie; Sa Majesté le Roi de Siam;<br>Sa Majesté le Roi de Suède; le Conseil Fédéral Suisse; Sa Majesté l’Empereur des Ottomans; le Président de la République Orientale de l’Uruguay; le Président des Etats-Unis de Venezuela,
+Sa Majesté l’Empereur d’Allemagne, Roi de Prusse; le Président des États-Unis d’Amérique; le Président de la République Argentine; Sa Majesté l’Empereur d’Autriche, Roi de Bohême, etc., et Roi Apostolique de Hongrie; Sa Majesté le Roi des Belges; le Président de la République de Bolivie; le Président de la République des États-Unis du Brésil; Son Altesse Royale le Prince de Bulgarie; le Président de la République de Chili; Sa Majesté l’Empereur de Chine; le Président de la<br>République de Colombie; le Gouverneur Provisoire de la République de Cuba;<br>Sa Majesté Je Roi de Danemark; le Président de la République Dominicaine;<br>le Président de la République de l’Équateur; Sa Majesté le Roi d’Espagne;<br>le Président de la République Française; Sa Majesté le Roi du Royaume-Uni de Grande-Bretagne et d’Irlande et des Territoires Britanniques au delà des Mers,<br>Empereur des Indes; Sa Majesté le Roi des Hellènes; le Président de la République de Guatemala; le Président de la République d’Haïti; Sa Majesté le Roi d’Italie;<br>Sa Majesté l’Empereur du Japon; Son Altesse Royale le Grand-Duc<br>de Luxembourg, Duc de Nassau; le Président des États-Unis Mexicains; Son Altesse Royale le Prince de Monténégro; Sa Majesté le Roi de Norvège; le Président de la République de Panama; le Président de la République du Paraguay: Sa Majesté la Reine des Pays-Bas; le Président de la République du Pérou; Sa Majesté Impériale le Schah de Perse; Sa Majesté le Roi de Portugal et des Algarves, etc.; Sa Majesté le Roi de Roumanie; Sa Majesté l’Empereur de Toutes les Russies; le Président de la République du Salvador, Sa Majesté le Roi de Serbie; Sa Majesté le Roi de Siam;<br>Sa Majesté le Roi de Suède; le Conseil Fédéral Suisse; Sa Majesté l’Empereur des Ottomans; le Président de la République Orientale de l’Uruguay; le Président des États-Unis de Venezuela,
 
 animés de la ferme volonté de concourir au maintien de la paix générale,
 
@@ -41,7 +41,7 @@ convaincus que l’institution permanente d’une juridiction arbitrale accessib
 
 considérant les avantages d’une organisation générale et régulière de la procédure arbitrale,
 
-estimant avec l’Auguste Initiateur de la Conférence internationale de la Paix qu’il importe de consacrer dans un accord international les principes d’équité et de droit sur lesquels reposent la sécurité des Etats et le bien-être des peuples,
+estimant avec l’Auguste Initiateur de la Conférence internationale de la Paix qu’il importe de consacrer dans un accord international les principes d’équité et de droit sur lesquels reposent la sécurité des États et le bien-être des peuples,
 
 désireux, dans ce but, de mieux assurer le fonctionnement pratique des Commissions d’enquête et des tribunaux d’arbitrage et de faciliter le recours à la justice arbitrale lorsqu’il s’agit de litiges de nature à comporter une procédure sommaire,
 
@@ -59,7 +59,7 @@ sont convenus de ce qui suit:
 
 ###### Art. 1
 
-En vue de prévenir autant que possible le recours à la force dans les rapports entre les Etats, les Puissances contractantes conviennent d’employer tous leurs efforts pour assurer le règlement pacifique des différends internationaux.
+En vue de prévenir autant que possible le recours à la force dans les rapports entre les États, les Puissances contractantes conviennent d’employer tous leurs efforts pour assurer le règlement pacifique des différends internationaux.
 
 # Titre II Des bons offices et de la médiation
 
@@ -69,7 +69,7 @@ En cas de dissentiment grave ou de conflit, avant d’en appeler aux armes, les 
 
 ###### Art. 3
 
-Indépendamment de ce recours, les Puissances contractantes jugent utile et désirable qu’une ou plusieurs Puissances étrangères au conflit offrent de leur propre initiative, en tant que les circonstances s’y prêtent, leurs bons offices ou leur médiation aux Etats en conflit.
+Indépendamment de ce recours, les Puissances contractantes jugent utile et désirable qu’une ou plusieurs Puissances étrangères au conflit offrent de leur propre initiative, en tant que les circonstances s’y prêtent, leurs bons offices ou leur médiation aux États en conflit.
 
 Le droit d’offrir les bons offices ou la médiation appartient aux Puissances étrangères au conflit, même pendant le cours des hostilités.
 
@@ -77,7 +77,7 @@ L’exercice de ce droit ne peut jamais être considéré par l’une ou l’aut
 
 ###### Art. 4
 
-Le rôle du médiateur consiste à concilier les prétentions opposées et à apaiser les ressentiments qui peuvent s’être produits entre les Etats en conflit.
+Le rôle du médiateur consiste à concilier les prétentions opposées et à apaiser les ressentiments qui peuvent s’être produits entre les États en conflit.
 
 ###### Art. 5
 
@@ -97,9 +97,9 @@ Si elle intervient après l’ouverture des hostilités, elle n’interrompt pas
 
 Les Puissances contractantes sont d’accord pour recommander l’application, dans les circonstances qui le permettent, d’une médiation spéciale sous la forme suivante.
 
-En cas de différend grave compromettant la paix, les Etats en conflit choisissent respectivement une Puissance à laquelle ils confient la mission d’entrer en rapport direct avec la Puissance choisie d’autre part, à l’effet de prévenir la rupture des relations pacifiques.
+En cas de différend grave compromettant la paix, les États en conflit choisissent respectivement une Puissance à laquelle ils confient la mission d’entrer en rapport direct avec la Puissance choisie d’autre part, à l’effet de prévenir la rupture des relations pacifiques.
 
-Pendant la durée de ce mandat dont le terme, sauf stipulation contraire, ne peut excéder trente jours, les Etats en litige cessent tout rapport direct au sujet du conflit, lequel est considéré comme déféré exclusivement aux Puissances médiatrices. Celles-ci doivent appliquer tous leurs efforts à régler le différend.
+Pendant la durée de ce mandat dont le terme, sauf stipulation contraire, ne peut excéder trente jours, les États en litige cessent tout rapport direct au sujet du conflit, lequel est considéré comme déféré exclusivement aux Puissances médiatrices. Celles-ci doivent appliquer tous leurs efforts à régler le différend.
 
 En cas de rupture effective des relations pacifiques, ces Puissances demeurent chargées de la mission commune de profiter de toute occasion pour rétablir la paix.
 
@@ -169,7 +169,7 @@ Aux dates prévues, chaque Partie communique à la Commission et à l’autre Pa
 
 La Commission a la faculté, avec l’assentiment des Parties, de se transporter momentanément sur les lieux où elle juge utile de recourir à ce moyen d’information, ou d’y déléguer un ou plusieurs de ses membres.
 
-L’autorisation de l’Etat sur le territoire duquel il doit être procédé à cette information devra être obtenue.
+L’autorisation de l’État sur le territoire duquel il doit être procédé à cette information devra être obtenue.
 
 ###### Art.21
 
@@ -197,7 +197,7 @@ La Commission aura aussi toujours la faculté de recourir à l’intermédiaire 
 
 ###### Art. 25
 
-Les témoins et les experts sont appelés à la requête des Parties ou d’office par la Commission, et, dans tous les cas, par l’intermédiaire du gouvernement de l’Etat sur le territoire duquel ils se trouvent.
+Les témoins et les experts sont appelés à la requête des Parties ou d’office par la Commission, et, dans tous les cas, par l’intermédiaire du gouvernement de l’État sur le territoire duquel ils se trouvent.
 
 Les témoins sont entendus, successivement et séparément, en présence des agents et des conseils et dans un ordre à fixer par la Commission.
 
@@ -265,7 +265,7 @@ Chaque Partie supporte ses propres frais et une part égale des frais de la Comm
 
 ###### Art.37
 
-L’arbitrage international a pour objet le règlement de litiges entre les Etats par des juges de leur choix et sur la base du respect du droit.
+L’arbitrage international a pour objet le règlement de litiges entre les États par des juges de leur choix et sur la base du respect du droit.
 
 Le recours à l’arbitrage implique l’engagement de se soumettre de bonne foi à la sentence.
 
@@ -325,7 +325,7 @@ En cas de décès ou de retraite d’un membre de la Cour, il est pourvu à son 
 
 Lorsque les Puissances contractantes veulent s’adresser à la Cour permanente pour le règlement d’un différend survenu entre Elles, le choix des arbitres appelés à former le Tribunal compétent pour statuer sur ce différend doit être fait dans la liste générale des membres de la Cour.
 
-A défaut de constitution du Tribunal arbitral par l’accord des Parties, il est procédé de la manière suivante:
+À défaut de constitution du Tribunal arbitral par l’accord des Parties, il est procédé de la manière suivante:
 
 Chaque Partie nomme deux arbitres, dont un seulement peut être son national ou choisi parmi ceux qui ont été désignés par Elle comme Membres de la Cour permanente. Ces arbitres choisissent ensemble un sur-arbitre.
 
@@ -363,7 +363,7 @@ Le Bureau devra porter aussitôt la déclaration à la connaissance de l’autre
 
 ###### Art.49
 
-Le Conseil administratif permanent, composé des Représentants diplomatiques des Puissances contractantes accrédités à La Haye et du Ministre des Affaires Etrangères des Pays-Bas, qui remplit les fonctions de Président, a la direction et le contrôle du Bureau international.
+Le Conseil administratif permanent, composé des Représentants diplomatiques des Puissances contractantes accrédités à La Haye et du Ministre des Affaires Étrangères des Pays-Bas, qui remplit les fonctions de Président, a la direction et le contrôle du Bureau international.
 
 Le Conseil arrête son règlement d’ordre ainsi que tous autres règlements nécessaires.
 
@@ -414,11 +414,11 @@ Le cinquième membre est de droit Président de la commission.
 
 Les fonctions arbitrales peuvent être conférées à un arbitre unique ou à plusieurs arbitres désignés par les Parties à leur gré, ou choisis par Elles parmi les membres de la Cour permanente d’arbitrage établie par la présente Convention.
 
-A défaut de constitution du Tribunal par l’accord des Parties, il est procédé de la manière indiquée à l’art. 45, al. 3 à 6.
+À défaut de constitution du Tribunal par l’accord des Parties, il est procédé de la manière indiquée à l’art. 45, al. 3 à 6.
 
 ###### Art.56
 
-Lorsqu’un Souverain ou un chef d’Etat est choisi pour arbitre, la procédure arbitrale est réglée par Lui.
+Lorsqu’un Souverain ou un chef d’État est choisi pour arbitre, la procédure arbitrale est réglée par Lui.
 
 ###### Art.57
 
@@ -436,7 +436,7 @@ En cas de décès, de démission ou d’empêchement, pour quelque cause que fix
 
 ###### Art.60
 
-A défaut de désignation par les Parties, le Tribunal siège à La Haye.
+À défaut de désignation par les Parties, le Tribunal siège à La Haye.
 
 Le Tribunal ne peut siéger sur le territoire d’une tierce Puissance qu’avec l’assentiment de celle-ci.
 
@@ -470,7 +470,7 @@ Toute pièce produite par l’une des Parties doit être communiquée, en copie 
 
 ###### Art.65
 
-A moins de circonstances spéciales, le Tribunal ne se réunit qu’après la clôture de l’instruction.
+À moins de circonstances spéciales, le Tribunal ne se réunit qu’après la clôture de l’instruction.
 
 ###### Art.66
 
@@ -588,7 +588,7 @@ Le sur-arbitre préside le Tribunal, qui rend ses décisions à la majorité des
 
 ###### Art.88
 
-A défaut d’accord préalable, le Tribunal fixe, dès qu’il est constitué, le délai dans lequel les deux Parties devront lui soumettre leurs mémoires respectifs.
+À défaut d’accord préalable, le Tribunal fixe, dès qu’il est constitué, le délai dans lequel les deux Parties devront lui soumettre leurs mémoires respectifs.
 
 ###### Art.89
 
@@ -610,7 +610,7 @@ La présente Convention sera ratifiée aussitôt que possible.
 
 Les ratifications seront déposées à La Haye.
 
-Le premier dépôt de ratifications sera constaté par un procès-verbal signé par les représentants des Puissances qui y prennent part et par le Ministre des Affaires Etrangères des Pays-Bas.
+Le premier dépôt de ratifications sera constaté par un procès-verbal signé par les représentants des Puissances qui y prennent part et par le Ministre des Affaires Étrangères des Pays-Bas.
 
 Les dépôts ultérieurs de ratifications se feront au moyen d’une notification écrite, adressée au Gouvernement des Pays-Bas et accompagnée de l’instrument de ratification.
 
@@ -640,7 +640,7 @@ La dénonciation ne produira ses effets qu’à l’égard de la Puissance qui l
 
 ###### Art.97
 
-Un registre tenu par le Ministère des Affaires Etrangères des Pays-Bas indiquera la date du dépôt de ratifications effectué en vertu de l’art. 92, al. 3 et 4, ainsi que la date à laquelle auront été reçues les notifications d’adhésion (art. 93, al. 2) ou de dénonciation (art. 96, al. 1).
+Un registre tenu par le Ministère des Affaires Étrangères des Pays-Bas indiquera la date du dépôt de ratifications effectué en vertu de l’art. 92, al. 3 et 4, ainsi que la date à laquelle auront été reçues les notifications d’adhésion (art. 93, al. 2) ou de dénonciation (art. 96, al. 1).
 
 Chaque Puissance contractante est admise à prendre connaissance de ce registre et à en demander des extraits certifiés conformes.
 
@@ -650,9 +650,9 @@ Fait à La Haye, le dix-huit octobre mil neuf cent sept, en un seul exemplaire q
 
 (Suivent les signatures)
 
-Champ d’application le 5 juillet 2016
+Champ d’application le 18 mai 2022
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 22 octobre | 1998 A | 21 décembre | 1998 |
 | Albanie | 28 octobre | 2011 A | 27 décembre | 2011 |
@@ -676,6 +676,8 @@ Champ d’application le 5 juillet 2016
 | Canada* | 10 mai | 1994 | 9 juillet | 1994 |
 | Chili* | 19 novembre | 1997 | 18 janvier | 1998 |
 | Chine | 27 novembre | 1909 | 26 janvier | 1910 |
+| Hong Kong | 1<sup>er</sup> juillet | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Macao | 20 décembre | 1999 | 20 décembre | 1999 |
 | Chypre | 13 septembre | 1993 A | 12 novembre | 1993 |
 | Colombie | 16 janvier | 1997 | 17 mars | 1997 |
 | Congo (Kinshasa) | 25 mars | 1961 A | 25 mars | 1961 |
@@ -684,14 +686,15 @@ Champ d’application le 5 juillet 2016
 | Cuba | 22 février | 1912 | 22 avril | 1912 |
 | Danemark | 27 novembre | 1909 | 26 janvier | 1910 |
 | Djibouti | 17 février | 2016 A | 17 avril | 2016 |
-| Egypte | 5 septembre | 1968 A | 4 novembre | 1968 |
+| Égypte | 5 septembre | 1968 A | 4 novembre | 1968 |
 | El Salvador | 27 novembre | 1909 | 26 janvier | 1910 |
-| Emirats arabes unis | 6 novembre | 2008 A | 5 janvier | 2009 |
-| Erythrée | 5 août | 1997 A | 4 octobre | 1997 |
+| Émirats arabes unis | 6 novembre | 2008 A | 5 janvier | 2009 |
+| Érythrée | 5 août | 1997 A | 4 octobre | 1997 |
 | Espagne* | 18 mars | 1913 | 17 mai | 1913 |
 | Estonie | 3 juillet | 2003 A | 1<sup>er</sup> septembre | 2003 |
-| Etats-Unis* | 27 novembre | 1909 | 26 janvier | 1910 |
-| Ethiopie | 30 juillet | 2003 A | 28 septembre | 2003 |
+| Eswatini | 26 octobre | 1970 A | 25 décembre | 1970 |
+| États-Unis* | 27 novembre | 1909 | 26 janvier | 1910 |
+| Éthiopie | 30 juillet | 2003 A | 28 septembre | 2003 |
 | Finlande | 10 avril | 1922 A | 9 juin | 1922 |
 | France | 7 octobre | 1910 | 6 décembre | 1910 |
 | Géorgie* | 21 janvier | 2015 A | 22 mars | 2015 |
@@ -716,12 +719,13 @@ Champ d’application le 5 juillet 2016
 | Liechtenstein* | 25 juillet | 1994 A | 23 septembre | 1994 |
 | Lituanie* | 10 novembre | 2004 A | 9 janvier | 2005 |
 | Luxembourg | 5 septembre | 1912 | 4 novembre | 1912 |
-| Macédoine | 19 décembre | 2000 A | 17 février | 2001 |
+| Macédoine du Nord | 19 décembre | 2000 A | 17 février | 2001 |
 | Madagascar | 7 octobre | 2009 A | 6 décembre | 2009 |
 | Malaisie | 7 mars | 2002 A | 6 mai | 2002 |
 | Malte | 9 juillet | 1968 A | 7 septembre | 1968 |
 | Maroc | 5 avril | 2001 A | 4 juin | 2001 |
 | Mexique* | 27 novembre | 1909 | 26 janvier | 1910 |
+| Mongolie | 15 mars | 2019 A | 14 mai | 2019 |
 | Nicaragua | 16 décembre | 1909 A | 14 février | 1910 |
 | Nigéria | 18 décembre | 1986 A | 16 février | 1987 |
 | Norvège | 19 septembre | 1910 | 18 novembre | 1910 |
@@ -739,11 +743,21 @@ Champ d’application le 5 juillet 2016
 | Pologne | 27 mars | 1922 A | 26 mai | 1922 |
 | Portugal | 13 avril | 1911 | 12 juin | 1911 |
 | Qatar | 3 octobre | 2005 A | 2 décembre | 2005 |
+| République dominicaine | 9 juillet | 1958 | 7 septembre | 1958 |
+| République tchèque | 11 octobre | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie* | 1<sup>er</sup> mars | 1912 | 30 avril | 1912 |
 | Royaume-Uni | 13 août | 1970 | 12 octobre | 1970 |
 | Anguilla | 13 août | 1970 | 12 octobre | 1970 |
-| République dominicaine | 9 juillet | 1958 | 7 septembre | 1958 |
-| République tchèque | 11 octobre | 1993 S | 1<sup>er</sup> janvier | 1993 |
+| Bermudes | 12 octobre | 1970 | 12 octobre | 1970 |
+| Géorgie du Sud et Îles Sandwich du Sud | 12 octobre | 1970 | 12 octobre | 1970 |
+| Gibraltar | 12 octobre | 1970 | 12 octobre | 1970 |
+| Îles Cayman | 12 octobre | 1970 | 12 octobre | 1970 |
+| Îles Falkland | 12 octobre | 1970 | 12 octobre | 1970 |
+| Îles Pitcairn (Ducie, Oeno, Henderson et Pitcairn) | 12 octobre | 1970 | 12 octobre | 1970 |
+| Îles Turques et Caïques | 12 octobre | 1970 | 12 octobre | 1970 |
+| Montserrat | 12 octobre | 1970 | 12 octobre | 1970 |
+| Sainte-Hélène et dépendances (Ascension et Tristan da Cunha) | 12 octobre | 1970 | 12 octobre | 1970 |
+| Territoire antarctique britannique | 12 octobre | 1970 | 12 octobre | 1970 |
 | Russie* | 7 mars | 1955 A | 7 mars | 1955 |
 | Rwanda | 29 avril | 2011 A | 28 juin | 2011 |
 | Sao Tomé-et-Principe | 5 septembre | 2014 A | 4 novembre | 2014 |
@@ -755,14 +769,13 @@ Champ d’application le 5 juillet 2016
 | Suède | 27 novembre | 1909 | 26 janvier | 1910 |
 | Suisse* | 12 mai | 1910 | 11 juillet | 1910 |
 | Suriname | 28 octobre | 1992 A | 27 décembre | 1992 |
-| Swaziland | 26 octobre | 1970 A | 25 décembre | 1970 |
 | Thaïlande | 12 mars | 1910 | 11 mai | 1910 |
 | Togo | 18 octobre | 2004 A | 17 décembre | 2004 |
 | Ukraine* | 4 avril | 1962 A | 4 avril | 1962 |
 | Vietnam | 29 décembre | 2011 A | 27 février | 2012 |
 | Zambie | 1<sup>er</sup> novembre | 1999 A | 31 décembre | 1999 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Gouvernement des Pays-Bas: https://treatydatabase.overheid.nl/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>La Convention ne s’applique pas à Tokelau. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet du Gouvernement des Pays-Bas: https://treatydatabase.overheid.nl/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>a</sup> La Convention ne s’applique pas à Tokelau. |  |  |  |  |
 
 Réserve
 
@@ -776,7 +789,7 @@ de la Deuxième Conférence internationale de la Paix
 
 Signé à La Haye le 18 octobre 1907
 
-La Deuxième Conférence Internationale de la Paix, proposée d’abord par Monsieur le Président des Etats-Unis d’Amérique, ayant été, sur l’invitation de Sa Majesté l’Empereur de Toutes les Russies, convoquée par Sa Majesté la Reine des Pays-Bas, s’est réunie le 15 juin 1907 à La Haye, dans la Salle des Chevaliers, avec la mission de donner un développement nouveau aux principes humanitaires qui ont servi de base à l’œuvre de la Première Conférence de 1899.
+La Deuxième Conférence Internationale de la Paix, proposée d’abord par Monsieur le Président des États-Unis d’Amérique, ayant été, sur l’invitation de Sa Majesté l’Empereur de Toutes les Russies, convoquée par Sa Majesté la Reine des Pays-Bas, s’est réunie le 15 juin 1907 à La Haye, dans la Salle des Chevaliers, avec la mission de donner un développement nouveau aux principes humanitaires qui ont servi de base à l’œuvre de la Première Conférence de 1899.
 
 Les Puissances, dont l’énumération suit, ont pris part à la Conférence, pour laquelle elles avaient désigné les Délégués nommés ci-après:
 
@@ -805,8 +818,8 @@ La Conférence, se conformant à l’esprit d’entente et de concessions récip
 
 Elle est unanime,
 
-- 1. A reconnaître le principe de l’arbitrage obligatoire;
-- 2. A déclarer que certains différends, et notamment ceux relatifs à l’interprétation et à l’application des stipulations conventionnelles internationales, sont susceptibles d’être soumis à l’arbitrage obligatoire sans aucune restriction.
+- 1. À reconnaître le principe de l’arbitrage obligatoire;
+- 2. À déclarer que certains différends, et notamment ceux relatifs à l’interprétation et à l’application des stipulations conventionnelles internationales, sont susceptibles d’être soumis à l’arbitrage obligatoire sans aucune restriction.
 
 Elle est unanime enfin à proclamer que, s’il n’a pas été donné de conclure dès maintenant une Convention en ce sens, les divergences d’opinion qui se sont manifestées n’ont pas dépassé les limites d’une controverse juridique, et qu’en travaillant ici ensemble pendant quatre mois, toutes les Puissances du monde, non seulement ont appris à se comprendre et à se rapprocher davantage, mais ont su dégager, au cours de cette longue collaboration, un sentiment très élevé du bien commun de l’humanité.
 
@@ -817,7 +830,7 @@ La Deuxième Conférence de la Paix confirme la Résolution adoptée par la Conf
 Elle a, de plus, émis les Vœux suivants:
 
 - 1. La Conférence recommande aux Puissances signataires l’adoption du projet ci-annexé de Convention pour l’établissement d’une Cour de Justice arbitrale, et sa mise en vigueur dès qu’un accord sera intervenu sur le choix des juges et la constitution de la Cour.[^10]
-- 2. La Conférence émet le vœu qu’en cas de guerre, les autorités compétentes, civiles et militaires, se fassent un devoir tout spécial d’assurer et de protéger le maintien des rapports pacifiques et notamment des relations commerciales et industrielles entre les populations des Etats belligérants et les pays neutres.
+- 2. La Conférence émet le vœu qu’en cas de guerre, les autorités compétentes, civiles et militaires, se fassent un devoir tout spécial d’assurer et de protéger le maintien des rapports pacifiques et notamment des relations commerciales et industrielles entre les populations des États belligérants et les pays neutres.
 - 3. La Conférence émet le vœu que les Puissances règlent, par des Conventions particulières, la situation, au point de vue des Charges militaires, des étrangers établis sur leurs territoires.
 - 4. La Conférence émet le vœu que l’élaboration d’un règlement relatif aux lois et coutumes de la guerre-maritime figure au programme de la prochaine Conférence et que, dans tous les cas, les Puissances appliquent, autant que possible, à la guerre sur mer, les principes de la Convention relative aux lois et coutumes de la guerre sur terre[^11].
 

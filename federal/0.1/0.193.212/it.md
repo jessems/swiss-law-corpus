@@ -4,8 +4,8 @@ sr: "0.193.212"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/305_271_293"
 title: "Convenzione del 18 ottobre 1907 per la risoluzione pacifica dei conflitti internazionali (con Atto finale)"
 lang: "it"
-version: "2016-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20160705/it/xml/fedlex-data-admin-ch-eli-cc-26-305_271_293-20160705-it-xml-1.xml"
+version: "2022-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/305_271_293/20220518/it/xml/fedlex-data-admin-ch-eli-cc-26-305_271_293-20220518-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 CS **11** 196; FF **1909** I l ediz. ted. 97 ediz. franc.
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione<br>per la risoluzione pacifica dei conflitti internazionali
 
-Conchiusa all’Aja il 18 ottobre 1907<br>Approvata dall’Assemblea federale il 4 aprile 1910[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 12 maggio 1910<br>Entrata in vigore per la Svizzera l’11 luglio 1910
+Conchiusa all’Aja il 18 ottobre 1907<br>Approvata dall’Assemblea federale il 4 aprile 1910[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 12 maggio 1910<br>Entrata in vigore per la Svizzera l’11 luglio 1910
 
-(Stato 5 luglio 2016)
+(Stato 18 maggio 2022)
 
 Sua Maestà l’Imperatore di Germania, Re di Prussia; il Presidente degli Stati Uniti d’America; il Presidente della Repubblica Argentina; Sua Maestà l’Imperatore d’Austria, Re di Boemia, ecc., e Re Apostolico di Ungheria; Sua Maestà il Re dei Belgi; il Presidente della Repubblica di Bolivia; il Presidente della Repubblica<br>degli Stati Uniti del Brasile; Sua Altezza Reale il Principe di Bulgaria; il Presidente della Repubblica del Chili; Sua Maestà l’Imperatore della Cina; il Presidente della Repubblica di Colombia; il Governatore Provvisorio della Repubblica di Cuba;<br>Sua Maestà il Re di Danimarca; il Presidente della Repubblica Dominicana;<br>il Presidente della Repubblica dell’Equatore; Sua Maestà il Re di Spagna;<br>il Presidente della Repubblica Francese; Sua Maestà il Re del Regno Unito<br>di Gran Bretagna e d’Irlanda e dei Territori Britannici al di là dei Mari,<br>Imperatore delle Indie; Sua Maestà il Re degli Elleni; il Presidente della<br>Repubblica di Guatemala; il Presidente della Repubblica di Haiti; Sua Maestà il Re d’Italia; Sua Maestà l’Imperatore del Giappone; Sua Altezza Reale il Granduca di Lussemburgo, Duca di Nassau; il Presidente degli Stati Uniti Messicani;<br>Sua Altezza Reale il Principe di Montenegro; Sua Maestà il Re di Norvegia;<br>il Presidente della Repubblica di Panama; il Presidente della Repubblica<br>del Paraguay; Sua Maestà la Regina dei Paesi Bassi; il Presidente della<br>Repubblica del Perù; Sua Maestà Imperiale lo Scià di Persia; Sua Maestà il Re di Portogallo e degli Algarvi, ecc.; Sua Maestà il Re di Romania; Sua Maestà l’Imperatore di Tutte le Russie; il Presidente della Repubblica del Salvador;<br>Sua Maestà il Re di Serbia; Sua Maestà il Re del Siam; Sua Maestà il Re di Svezia; il Consiglio Federale Svizzero; Sua Maestà l’Imperatore degli Ottomani;<br>il Presidente della Repubblica Orientale dell`Uruguay; il Presidente degli Stati Uniti del Venezuela,
 
@@ -394,7 +394,7 @@ La Corte permanente è competente per stabilire il compromesso, se le Parti sono
 Essa è altresì competente, anche se la domanda sia fatta solamente da una delle Parti, dopo che un accordo in via diplomatica sia stato tentato invano, quando si tratti:
 
 - 1. di una controversia compresa in un Trattato generale d’arbitrato concluso o rinnovato dopo l’entrata in vigore di questa Convenzione e che prevede per ogni controversia un compromesso e non esclude, per lo stabilimento del medesimo, né esplicitamente né implicitamente, la competenza della Corte. Il ricorso alla Corte non ha però luogo se l’altra Parte dichiara che, a suo avviso, non si tratta di una di quelle controversie che sono da sottoporre ad un arbitrato obbligatorio, salvo che il Trattato d’arbitrato non conferisca al Tribunale arbitrale il potere di decidere tale questione pregiudiziale;
-- 2. [^3] di una controversia derivante da debiti contrattuali reclamati ad una Potenza da un’altra Potenza come dovuti a’ suoi nazionali e per la soluzione della quale sia stata accettata l’offerta d’arbitrato. Tale disposizione non è applicabile se l’accettazione è stata subordinata alla condizione che il compromesso sia stabilito secondo un altro modo.
+- 2. [^2] di una controversia derivante da debiti contrattuali reclamati ad una Potenza da un’altra Potenza come dovuti a’ suoi nazionali e per la soluzione della quale sia stata accettata l’offerta d’arbitrato. Tale disposizione non è applicabile se l’accettazione è stata subordinata alla condizione che il compromesso sia stabilito secondo un altro modo.
 
 ###### Art. 54
 
@@ -596,7 +596,7 @@ La procedura ha luogo esclusivamente per iscritto. Ciascuna Parte ha però il di
 
 ###### Art. 91
 
-La presente Convenzione debitamente ratificata sostituirà, nei rapporti fra le Potenze contraenti, la Convenzione per il regolamento pacifico dei conflitti internazionali del 29 luglio 1899[^4].
+La presente Convenzione debitamente ratificata sostituirà, nei rapporti fra le Potenze contraenti, la Convenzione per il regolamento pacifico dei conflitti internazionali del 29 luglio 1899[^3].
 
 ###### Art. 92
 
@@ -614,7 +614,7 @@ Copia certificata conforme del processo verbale concernente il primo deposito d�
 
 Le Potenze non firmatarie, che sono state invitate alla Seconda Conferenza per la Pace, potranno accedere alla presente Convenzione.
 
-La Potenza che desidera accedere notifica per iscritto[^5] la sua intenzione al Governo dei Paesi Bassi, inviandogli l’atto d’adesione che sarà depositato nell’archivio del detto Governo.
+La Potenza che desidera accedere notifica per iscritto[^4] la sua intenzione al Governo dei Paesi Bassi, inviandogli l’atto d’adesione che sarà depositato nell’archivio del detto Governo.
 
 Quest’ultimo manderà subito a tutte le altre Potenze, invitate alla Seconda Conferenza per la Pace, copia conforme della notificazione e dell’atto d’adesione, indicando il giorno in cui ha ricevuto la notificazione.
 
@@ -644,9 +644,9 @@ Fatto all’Aja, il diciotto ottobre millenovecentosette, in un solo esemplare c
 
 (Seguono le firme)
 
-Campo d’applicazione il 5 luglio 2016
+Campo d’applicazione il 18 maggio 2022
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 28 ottobre | 2011 A | 27 dicembre | 2011 |
 | Arabia Saudita | 21 novembre | 2001 A | 20 gennaio | 2002 |
@@ -669,6 +669,8 @@ Campo d’applicazione il 5 luglio 2016
 | Ceca, Repubblica | 11 ottobre | 1993 S | 1° gennaio | 1993 |
 | Cile<sup>*</sup> | 19 novembre | 1997 | 18 gennaio | 1998 |
 | Cina | 27 novembre | 1909 | 26 gennaio | 1910 |
+| Hong Kong | 1° luglio | 1997 | 1° luglio | 1997 |
+| Macao | 20 dicembre | 1999 | 20 dicembre | 1999 |
 | Cipro | 13 settembre | 1993 A | 12 novembre | 1993 |
 | Colombia | 16 gennaio | 1997 | 17 marzo | 1997 |
 | Congo (Kinshasa) | 25 marzo | 1961 A | 25 marzo | 1961 |
@@ -682,6 +684,7 @@ Campo d’applicazione il 5 luglio 2016
 | Emirati Arabi Uniti | 6 novembre | 2008 A | 5 gennaio | 2009 |
 | Eritrea | 5 agosto | 1997 A | 4 ottobre | 1997 |
 | Estonia | 3 luglio | 2003 A | 1° settembre | 2003 |
+| Eswatini | 26 ottobre | 1970 A | 25 dicembre | 1970 |
 | Etiopia | 30 luglio | 2003 A | 28 settembre | 2003 |
 | Filippine | 14 luglio | 2010 A | 12 settembre | 2010 |
 | Finlandia | 10 aprile | 1922 A | 9 giugno | 1922 |
@@ -710,7 +713,7 @@ Campo d’applicazione il 5 luglio 2016
 | Liechtenstein<sup>*</sup> | 25 luglio | 1994 A | 23 settembre | 1994 |
 | Lituania<sup>*</sup> | 10 novembre | 2004 A | 9 gennaio | 2005 |
 | Lussemburgo | 5 settembre | 1912 | 4 novembre | 1912 |
-| Macedonia | 19 dicembre | 2000 A | 17 febbraio | 2001 |
+| Macedonia del Nord | 19 dicembre | 2000 A | 17 febbraio | 2001 |
 | Madagascar | 7 ottobre | 2009 A | 6 dicembre | 2009 |
 | Malaysia | 7 marzo | 2002 A | 6 maggio | 2002 |
 | Malta | 9 luglio | 1968 A | 7 settembre | 1968 |
@@ -733,6 +736,16 @@ Campo d’applicazione il 5 luglio 2016
 | Qatar | 3 ottobre | 2005 A | 2 dicembre | 2005 |
 | Regno Unito | 13 agosto | 1970 | 12 ottobre | 1970 |
 | Anguilla | 13 agosto | 1970 | 12 ottobre | 1970 |
+| Bermuda | 12 ottobre | 1970 | 12 ottobre | 1970 |
+| Cayman, Isole | 12 ottobre | 1970 | 12 ottobre | 1970 |
+| Falkland, Isole | 12 ottobre | 1970 | 12 ottobre | 1970 |
+| Georgia del Sud e Sandwich<br> Australi, Isole | 12 ottobre | 1970 | 12 ottobre | 1970 |
+| Gibilterra | 12 ottobre | 1970 | 12 ottobre | 1970 |
+| Montserrat | 12 ottobre | 1970 | 12 ottobre | 1970 |
+| Pitcairn, Isole (Ducie, Oeno,<br> Henderson e Pitcairn) | 12 ottobre | 1970 | 12 ottobre | 1970 |
+| Sant’Elena e dipendenze <br> (Ascension e Tristan da Cunha) | 12 ottobre | 1970 | 12 ottobre | 1970 |
+| Territorio antartico britannico | 12 ottobre | 1970 | 12 ottobre | 1970 |
+| Turks e Caicos, Isole | 12 ottobre | 1970 | 12 ottobre | 1970 |
 | Romania<sup>*</sup> | 1° marzo | 1912 | 30 aprile | 1912 |
 | Ruanda | 29 aprile | 2011 A | 28 giugno | 2011 |
 | Russia<sup>*</sup> | 7 marzo | 1955 A | 7 marzo | 1955 |
@@ -748,7 +761,6 @@ Campo d’applicazione il 5 luglio 2016
 | Suriname | 28 ottobre | 1992 A | 27 dicembre | 1992 |
 | Svezia | 27 novembre | 1909 | 26 gennaio | 1910 |
 | Svizzera<sup>*</sup> | 12 maggio | 1910 | 11 luglio | 1910 |
-| Swaziland | 26 ottobre | 1970 A | 25 dicembre | 1970 |
 | Thailandia | 12 marzo | 1910 | 11 maggio | 1910 |
 | Togo | 18 ottobre | 2004 A | 17 dicembre | 2004 |
 | Ucraina<sup>*</sup> | 4 aprile | 1962 A | 4 aprile | 1962 |
@@ -759,7 +771,7 @@ Campo d’applicazione il 5 luglio 2016
 
 Riserva
 
-**Svizzera**[^6]
+**Svizzera**[^5]
 
 Con riserva dell’articolo 53 numero 2.
 
@@ -777,20 +789,20 @@ Le Potenze, di cui segue l’enumerazione, hanno preso parte alla Conferenza, pe
 
 In una serie di riunioni, tenute dal 15 giugno al 18 ottobre 1907, nelle quali i Delegati delle Potenze sono stati costantemente animati dal desiderio di attuare, nella maggior misura possibile, le vedute generose dell’Augusto Iniziatore della Conferenza e le intenzioni dei loro Governi, la Conferenza ha stabilito, per essere sottoposto alla firma dei Plenipotenziari, il testo delle Convenzioni e della Dichiarazione enumerate qui appresso e allegate al presente Atto:
 
-- I. Convenzione per la risoluzione pacifica dei conflitti internazionali[^7].
-- II. Convenzione concernente la limitazione dell’uso della forza per la ricuperazione dei debiti contrattuali[^8].
-- III. Convenzione concernente l’apertura delle ostilità[^9].
-- IV. Convenzione concernente le leggi e i costumi della guerra per terra[^10].
-- V. Convenzione concernente i diritti e i doveri delle Potenze e delle persone neutrali in caso di guerra per terra[^11].
-- VI. Convenzione concernente il regime delle navi di commercio nemiche allo scoppiare delle ostilità[^12].
-- VII. Convenzione concernente la trasformazione delle navi di commercio in bastimenti da guerra[^13].
-- VIII. Convenzione concernente il collocamento di mine sottomarine automatiche di contatto[^14].
-- IX. Convenzione concernente il bombardamento con forze navali in tempo di guerra[^15].
-- X. Convenzione per l’adattamento alla guerra marittima dei principi della Convenzione di Ginevra[^16].
-- XI. Convenzione concernente certe restrizioni all’esercizio del diritto di cattura nella guerra marittima[^17].
-- XII. Convenzione concernente l’istituzione di una Corte internazionale delle prede[^18].
-- XIII. Convenzione concernente i diritti e i doveri delle Potenze neutrali in caso di guerra marittima[^19].
-- XIV. Dichiarazione circa la proibizione di lanciare proiettili ed esplodenti dall’alto dei palloni[^20].
+- I. Convenzione per la risoluzione pacifica dei conflitti internazionali[^6].
+- II. Convenzione concernente la limitazione dell’uso della forza per la ricuperazione dei debiti contrattuali[^7].
+- III. Convenzione concernente l’apertura delle ostilità[^8].
+- IV. Convenzione concernente le leggi e i costumi della guerra per terra[^9].
+- V. Convenzione concernente i diritti e i doveri delle Potenze e delle persone neutrali in caso di guerra per terra[^10].
+- VI. Convenzione concernente il regime delle navi di commercio nemiche allo scoppiare delle ostilità[^11].
+- VII. Convenzione concernente la trasformazione delle navi di commercio in bastimenti da guerra[^12].
+- VIII. Convenzione concernente il collocamento di mine sottomarine automatiche di contatto[^13].
+- IX. Convenzione concernente il bombardamento con forze navali in tempo di guerra[^14].
+- X. Convenzione per l’adattamento alla guerra marittima dei principi della Convenzione di Ginevra[^15].
+- XI. Convenzione concernente certe restrizioni all’esercizio del diritto di cattura nella guerra marittima[^16].
+- XII. Convenzione concernente l’istituzione di una Corte internazionale delle prede[^17].
+- XIII. Convenzione concernente i diritti e i doveri delle Potenze neutrali in caso di guerra marittima[^18].
+- XIV. Dichiarazione circa la proibizione di lanciare proiettili ed esplodenti dall’alto dei palloni[^19].
 
 Queste Convenzioni e questa Dichiarazione formeranno altrettanti atti separati. Tali atti porteranno la data d’oggi e potranno essere firmati fino al 30 giugno 1908 all’Aja dai Plenipotenziari delle Potenze rappresentate alla Seconda Conferenza per la Pace.
 
@@ -805,44 +817,25 @@ Essa è infine unanime nel proclamare, che se non è stato concesso di concluder
 
 Inoltre, la Conferenza ha accettato all’unanimità la seguente Risoluzione:
 
-La Seconda Conferenza per la Pace conferma la Risoluzione accettata dalla Conferenza del 1899 circa la limitazione delle spese militari[^21]; e considerando che le spese militari si sono considerevolmente accresciute dopo il detto anno in quasi tutti i paesi, la Conferenza dichiara che è grandemente desiderabile che i Governi riprendano lo studio serio di tale questione. Essa ha inoltre espresso i seguenti Voti:
+La Seconda Conferenza per la Pace conferma la Risoluzione accettata dalla Conferenza del 1899 circa la limitazione delle spese militari[^20]; e considerando che le spese militari si sono considerevolmente accresciute dopo il detto anno in quasi tutti i paesi, la Conferenza dichiara che è grandemente desiderabile che i Governi riprendano lo studio serio di tale questione. Essa ha inoltre espresso i seguenti Voti:
 
-- 1. La Conferenza raccomanda alle Potenze firmatarie di accettare l’allegato progetto di Convenzione per l’istituzione di una Corte di Giustizia arbitrale, e di attuarlo, dopo che sarà intervenuto un accordo su la scelta dei giudici e la costituzione della Corte[^22].
-- 2. La Conferenza esprime il voto che in caso di guerra, le autorità competenti,
-- civili e militari, si facciano uno speciale dovere di assicurare e di proteggere il mantenimento dei rapporti pacifici e specialmente delle relazioni commerciali e industriali tra le popolazioni degli Stati belligeranti e i paesi neutrali.
-- 3. La Conferenza esprime il voto che le Potenze regolino, mediante Convenzioni particolari, la condizione degli stranieri stabiliti nel loro territorio, per quanto riguarda gli obblighi militari.
-- 4. La Conferenza esprime il voto che nel programma della prossima Conferenza sia compresa la compilazione di un regolamento sulle leggi e sui costumi della guerra marittima, e che in ogni caso le Potenze applichino, per quanto è possibile, alla guerra per mare, i principi della Convenzione concernente le leggi e i costumi della guerra per terra[^23].
-
-La Conferenza raccomanda, infine, alle Potenze che sia convocata una terza Conferenza per la Pace, che potrebbe aver luogo, entro un periodo analogo a quello decorso dopo la precedente Conferenza, a una data da fissarsi di comune accordo fra le Potenze, e richiama la loro attenzione sulla necessità di preparare i lavori di questa terza Conferenza molto tempo innanzi, affinché le sue deliberazioni proseguano con l’autorità e la rapidità necessarie.
-
-Per conseguire tale scopo, la Conferenza stima che sarebbe molto desiderabile che, circa due anni avanti il tempo probabile della riunione, un Comitato preparatorio fosse incaricato dai Governi di raccogliere le varie proposte da sottoporsi alla Conferenza, di ricercare le materie che possono formare l’oggetto d’un prossimo regolamento internazionale e di preparare un programma che i Governi stabilirebbero abbastanza in tempo per poter essere seriamente studiato in ogni paese. Questo Comitato sarebbe, inoltre, incaricato di proporre un modo d’organizzazione e di procedura per la Conferenza stessa.
-
-*In fede di che,* i Plenipotenziari hanno sottoscritto il presente atto e vi hanno apposto i loro sigilli.
-
-Fatto all’Aja, il diciotto ottobre millenovecentosette, in un solo esemplare che sarà depositato nell’archivio del Governo dei Paesi Bassi e di cui copie, certificate conformi, saranno rilasciate a tutte le Potenze rappresentate alla Conferenza.
-
-(Seguono le firme)
-
-[^1]: Dal testo originale francese.
-[^2]: CS 11 217
-[^3]: La Svizzera non ha aderito all’art. 53 n. 2.
-[^4]: RS 0.193.211
-[^5]: Rettificazione della traduzione italiana pubblicata nella RU.
-[^6]: N. I del DF del 4 apr. 1910 (CS 11 217).
-[^7]: Vedi qui avanti.
-[^8]: Questa Conv. non è stata firmata dalla Svizzera.
-[^9]: RS 0.515.10
-[^10]: RS 0.515.112
-[^11]: RS 0.515.21
-[^12]: RS 0.515.122
-[^13]: RS 0.515.123
-[^14]: RS 0.515.124
-[^15]: RS 0.515.125
-[^16]: [CS 11 495. RU 1951 215 art. 58].
-[^17]: RS 0.515.126
-[^18]: Questa Conv. è stata ratificata solamente dal Nicaragua e non è mai entrata in vigore.
-[^19]: RS 0.515.22
-[^20]: RS 0.515.104
-[^21]: RS 0.193.211 Atto finale.
-[^22]: Il Consiglio federale svizzero non ha accettato questa raccomandazione.
-[^23]: RS 0.515.112
+[^1]: CS 11 217
+[^2]: La Svizzera non ha aderito all’art. 53 n. 2.
+[^3]: RS 0.193.211
+[^4]: Rettificazione della traduzione italiana pubblicata nella RU.
+[^5]: No I del DF del 4 apr. 1910 (CS 11 217).
+[^6]: Vedi qui avanti.
+[^7]: Questa Conv. non è stata firmata dalla Svizzera.
+[^8]: RS 0.515.10
+[^9]: RS 0.515.112
+[^10]: RS 0.515.21
+[^11]: RS 0.515.122
+[^12]: RS 0.515.123
+[^13]: RS 0.515.124
+[^14]: RS 0.515.125
+[^15]: [CS 11 495. RU 1951 215 art. 58]
+[^16]: RS 0.515.126
+[^17]: Questa Conv. è stata ratificata solamente dal Nicaragua e non è mai entrata in vigore.
+[^18]: RS 0.515.22
+[^19]: RS 0.515.104
+[^20]: RS 0.193.211 (Atto finale).
