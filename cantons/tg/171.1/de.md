@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "171.1"
 title: "Geschäftsordnung des Grossen Rates des Kantons Thurgau"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/215257/de"
+version: "2022-05-18"
+source: "https://www.lexfind.ch/tolv/215647/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17723"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Geschäftsordnung des Grossen Rates des Kantons Thurgau
 (GOGR)
-vom 22. März 2000 (Stand 1. Mai 2016)
+vom 22. März 2000 (Stand 18. Mai 2022)
 
 1. Konstituierung und Organisation
 § 1
@@ -572,6 +572,19 @@ Andere Anträge
 Für Anträge von Kommissionen oder Ratsmitgliedern an den Regierungsrat, welche die Einhaltung geltenden Rechtes, die Einholung von Berichten oder die Anordnung einer Untersuchung betreffen, gilt das Verfahren für Motionen sinngemäss. *
 1
 
+§ 52a * Fragestunde
+1 Mit einer Frage wird vom Regierungsrat Auskunft über eine zu seinem Geschäftsbereich gehörende kantonale Angelegenheit verlangt.
+2 Pro traktandierte Fragestunde darf von einem Ratsmitglied maximal eine Frage gestellt werden. Sie ist kurz und klar zu formulieren und zu begründen.
+3 Die Frage ist bei den Parlamentsdiensten zuhanden des Präsidiums und zur Weiterleitung an den Regierungsrat bis am Mittwoch der Vorwoche vor der traktandierten
+Fragestunde schriftlich einzureichen.
+4 Die Fragestunde findet in der Regel alle zwei Monate statt. Das Präsidium kann
+wegen übergeordneter Geschäfte oder aus zeitlichen Gründen die Fragestunde auf
+die Folgesitzung verschieben. Im Bedarfsfall kann eine zusätzliche Fragestunde
+traktandiert werden.
+5 Der Regierungsrat beantwortet in der Fragestunde die eingereichten Fragen mündlich.
+6 Eine sachbezogene Verständnis- oder Nachfrage ist zulässig.
+7 Es findet keine Diskussion statt.
+
 3.4. Volksinitiativen, Petitionen und andere Eingaben
 § 53
 Volksinitiativen
@@ -582,12 +595,21 @@ Liegt kein solcher Antrag vor, kann der Grosse Rat die Kommission mit der Ausar 
 § 53a * Beschlussfassung über Volksinitiativen
 1 Die Beratungen über Begehren nach § 26 der Kantonsverfassung und über allfällige Gegenvorschläge erfolgen in einer Lesung.
 2 Ein allfälliger Gegenvorschlag ist vom Rat vor der Beschlussfassung zum Initiativbegehren zu bereinigen.
-3 Der Rat entscheidet zuerst über die Zustimmung zum Initiativbegehren. Stimmt er
+
+15
+
+171.1
+
+GOGR
+
+Der Rat entscheidet zuerst über die Zustimmung zum Initiativbegehren. Stimmt er
 ihm zu, entfällt der Gegenvorschlag. Lehnt er es ab, so beschliesst er anschliessend
 über den Gegenvorschlag.
 4 Für den Fall des Rückzugs der Initiative beschliesst der Rat im Rahmen der
 Schlussabstimmung über einen ausformulierten Gegenvorschlag auf Gesetzesstufe
 in einer Eventualabstimmung über das Behördenreferendum.
+3
+
 § 54 *
 Petitionen
 1 Petitionen an den Grossen Rat nimmt das Präsidium entgegen und überweist sie an
@@ -597,25 +619,11 @@ behandelt. In den anderen Fällen kann die Justizkommission die Stellungnahme de
 Regierungsrates einholen. Sie erstattet dem Grossen Rat Bericht und stellt Antrag.
 Die Antwort im Sinne von § 4 des Gesetzes über die Ausübung des Petitionsrechts
 erfolgt durch Protokollauszug.
-
-1)
-
-RB 162
-
-15
-
-171.1
 § 55
-
-GOGR
-
 Andere Eingaben
-
-Andere Eingaben an den Grossen Rat legt das Präsidium dem Büro zur Erledigung
+1 Andere Eingaben an den Grossen Rat legt das Präsidium dem Büro zur Erledigung
 vor. Das Büro kann die Eingabe ad acta legen, dem Rat unter Auflage der Akten im
 Ratssaal Antrag stellen oder eine Stellungnahme der Justizkommission, des Regierungsrates oder der davon betroffenen Behörde einholen. *
-1
-
 § 56 *
 Bürgerrechtsgesuche, Begnadigungsgesuche
 1 Der Grosse Rat entscheidet über Gesuche um Erteilung des Kantonsbürgerrechtes
@@ -630,9 +638,22 @@ Mehr der massgebenden Stimmen. *
 § 58 Abs. 1 Ziff. 8 werden zur Ermittlung des absoluten Mehrs die leeren Wahlzettel
 nicht ausgeschieden. *
 2 Das Präsidium gibt den Wahlgang, die Wahlart und die Wahlvorschläge bekannt.
+
+1)
+
+16
+
+RB 162
+
+171.1
+
+GOGR
+
 § 58
+
 Geheime Wahl
-1 In geheimer Wahl werden gewählt: *
+
+In geheimer Wahl werden gewählt: *
 1.
 der Präsident oder die Präsidentin und der Vizepräsident oder die Vizepräsidentin des Grossen Rates;
 2.
@@ -656,14 +677,7 @@ Kantonalbank;
 die Mitglieder des Verwaltungsrates der Gebäudeversicherung;
 10. der Präsident oder die Präsidentin, die Mitglieder und die Ersatzmitglieder der
 Rekurskommission in Anwaltssachen.
-
-16
-
-GOGR
-
-171.1
-
-Bei Listenwahl kann höchstens für so viele Personen gestimmt werden, als zu wählen sind; jeder Name darf nur einmal geschrieben werden. *
+2 Bei Listenwahl kann höchstens für so viele Personen gestimmt werden, als zu wählen sind; jeder Name darf nur einmal geschrieben werden. *
 3 Die Wahlzettel werden durch die Stimmenzählenden eingesammelt und vom Büro
 ausgezählt. Finden mehrere geheime Wahlgänge in der gleichen Sitzung statt, kann
 das Präsidium das Büro so aufteilen, dass je zwei Stimmenzählende mit einem Mitglied des Ratssekretariates ein Wahlresultat ermitteln und protokollieren. Das Büro
@@ -678,11 +692,18 @@ unmittelbar nach der Sitzung, durch die Parlamentsdienste vernichtet. *
 5 Für gemeinsame Wahlvorschläge der Fraktionen sind bei Listenwahlen gedruckte
 Wahlzettel der Parlamentsdienste zulässig. Die Mitglieder können Streichungen oder
 Abänderungen vornehmen.
-2
+1
 
+17
+
+171.1
 § 59
+
+GOGR
+
 Offene Wahl
-1 Offene Wahl ist zulässig, sofern ein gemeinsamer Wahlvorschlag der Fraktionen
+
+Offene Wahl ist zulässig, sofern ein gemeinsamer Wahlvorschlag der Fraktionen
 vorliegt, der nicht mehr Personen aufführt als zu wählen sind. Eine Wahl muss jedoch geheim durchgeführt werden, wenn 30 Ratsmitglieder einem entsprechenden
 Antrag zustimmen.
 2 Offene Wahl ist möglich für:
@@ -694,12 +715,7 @@ die Revisionsstelle der Kantonalbank;
 4.
 die Kontrollstelle der Gebäudeversicherung.
 3 Bei offener Wahl gilt § 32. Die Wahl mehrerer Kommissionsmitglieder kann gesamthaft erfolgen, wenn kein Mitglied opponiert. Die Resultate sind wie bei Abstimmungen zu protokollieren.
-
-17
-
-171.1
-
-GOGR
+1
 
 4. Kommissionen
 § 60 *
@@ -721,31 +737,33 @@ eine Gesetzgebungs- und Redaktionskommission von neun Mitgliedern.
 1 Die Parlamentsdienste veröffentlichen die Zusammensetzung der Kommissionen.
 Sie führen ein Verzeichnis aller Kommissionen.
 2 Die Kommissionen konstituieren sich mit Ausnahme des Präsidiums selbst.
+
+18
+
+171.1
+
+GOGR
+
 § 60c *
+
 Protokollführung
-1 Die Kantonale Verwaltung sorgt in der Regel für die Protokollführung, sofern nicht
+
+Die Kantonale Verwaltung sorgt in der Regel für die Protokollführung, sofern nicht
 ein Kommissionsmitglied diese Aufgabe übernimmt.
 2 Die Gesetzgebungs- und Redaktionskommission kann auf die Protokollführung
 verzichten. In diesem Fall gilt die Gesetzesfassung der Kommission als Protokoll. *
+1
+
 § 61
 Vertretung der Fraktionen
 1 Bei der Bestellung der Kommissionen sind die Fraktionen ihrer Stärke entsprechend zu berücksichtigen. Das Büro legt auf Antrag der Fraktionspräsidienkonferenz
 zu Beginn einer Legislaturperiode den Verteilschlüssel für die Zuteilung der Kommissionssitze an die Fraktionen fest. Es wendet dabei sinngemäss die Bestimmungen
 über die Verteilung der Nationalratsmandate an. In der Geschäftsprüfungs- und Finanzkommission steht jeder Fraktion mindestens ein Sitz zu. *
-
-18
-
-GOGR
-
-171.1
-
-Fraktionen, denen kein Sitz zusteht, können in alle Kommissionen einen Beobachter oder eine Beobachterin delegieren. Kommissionsmitglieder mit diesem Status
+1bis Fraktionen, denen kein Sitz zusteht, können in alle Kommissionen einen Beobachter oder eine Beobachterin delegieren. Kommissionsmitglieder mit diesem Status
 haben Antragsrecht und sind wie die Mitglieder zur Teilnahme an den Sitzungen
 verpflichtet. Ein Stimmrecht steht ihnen nur zu, wenn sie das Präsidium einer Kommission innehaben. *
 1ter Bestandesänderungen einer Fraktion innerhalb der Legislatur haben keinen Einfluss auf den Verteilschlüssel. *
 2 Scheidet ein Mitglied einer Kommission gemäss § 60 Abs. 1 während der Amtsdauer aus der delegierenden Fraktion aus, erlischt sein Kommissionsmandat. *
-1bis
-
 § 62 *
 Geschäftsprüfungs- und Finanzkommission
 1 Die Geschäftsprüfungs- und Finanzkommission (GFK) erfüllt folgende Aufgaben:
@@ -763,9 +781,18 @@ Prüfung Bericht und stellt die erforderlichen Anträge.
 3 Die GFK kann zur Wahrnehmung ihrer Aufgaben Subkommissionen bilden und
 diesen Aufgaben und Kompetenzen übertragen. Gegenüber dem Grossen Rat bleibt
 die GFK verantwortlich.
-4 Die GFK bestimmt im Einvernehmen mit dem Regierungsrat die Grundsätze für
+
+19
+
+171.1
+
+GOGR
+
+Die GFK bestimmt im Einvernehmen mit dem Regierungsrat die Grundsätze für
 die Durchführung der Prüfungen und legt die näheren Bestimmungen über ihre Organisation und Befugnisse fest.
 5 Die Amtsdauer des Präsidiums der GFK ist auf zwei Jahre beschränkt.
+4
+
 § 63
 Justizkommission
 1 Die Justizkommission erfüllt folgende Aufgaben:
@@ -776,19 +803,7 @@ richterlichen Behörden;
 Prüfung der Rechenschaftsberichte der kantonalen Gerichte;
 3.
 Tätigkeit und Befugnisse gemäss Reglement des Grossen Rates über das Begnadigungsverfahren1);
-
-1)
-
-RB 171.12
-
-19
-
-171.1
-
-GOGR
-
 4.
-
 Tätigkeit und Befugnisse gemäss Gesetz über die Ausübung des Petitionsrechtes;
 5.
 Vorberatung der Gesuche um Erteilung des Kantonsbürgerrechtes.
@@ -815,7 +830,17 @@ Spezialkommissionen
 Kommissionssitzungen
 1 Die Kommissionen werden zu den Sitzungen auf Anordnung des Präsidiums durch
 die Parlamentsdienste eingeladen.
-2 Die Kommissionen ziehen, soweit erforderlich, jene Mitglieder des Regierungsrates bei, welche die Vorlage vor dem Rat vertreten werden. Sie können sich durch
+1)
+
+20
+
+RB 171.12
+
+GOGR
+
+171.1
+
+Die Kommissionen ziehen, soweit erforderlich, jene Mitglieder des Regierungsrates bei, welche die Vorlage vor dem Rat vertreten werden. Sie können sich durch
 Sachverständige beraten lassen, die dem Rat nicht angehören.
 3 Für Kommissionssitzungen gelten die Vorschriften dieser Geschäftsordnung sinngemäss.
 4 Die Kommissionen genehmigen ihre Protokolle selber. Eine Ausfertigung wird den
@@ -823,15 +848,8 @@ Parlamentsdiensten zur Aufbewahrung im Staatsarchiv übergeben.
 5 Die Ratsmitglieder sind berechtigt, Einsicht in Protokolle der vorberatenden Kommissionen zu nehmen. Protokolle werden ihnen auf Wunsch zugestellt. Die Kommissionen können beschliessen, dass Protokolle oder Teile davon ausnahmsweise
 vertraulich zu behandeln sind oder erst nach Abschluss der Beratungen freigegeben
 werden. Nach Abschluss der Beratungen im Rat sind Kommissionsprotokolle grundsätzlich zugänglich. *
-
-20
-
-GOGR
-
-171.1
-
-Die Kommissionen beschliessen, ob und wie sie die Öffentlichkeit über die Ergebnisse der Beratungen informieren wollen.
-6
+6 Die Kommissionen beschliessen, ob und wie sie die Öffentlichkeit über die Ergebnisse der Beratungen informieren wollen.
+2
 
 5. Fraktionen
 § 69
@@ -850,6 +868,12 @@ Fraktionssitzungen
 1 Für die Teilnahme an den Fraktionssitzungen werden den Mitgliedern des Grossen
 Rates Sitzungsgelder und Reiseentschädigungen gemäss § 72 ausgerichtet.
 
+21
+
+171.1
+
+GOGR
+
 6. Entschädigungen
 § 72
 Entschädigungen
@@ -858,21 +882,12 @@ Entschädigungen
 Amtsblatt, Thurgauer Rechtsbuch
 1 Jedem Mitglied werden auf Wunsch das Amtsblatt und das Thurgauer Rechtsbuch
 kostenlos zugestellt. *
-
-21
-
-171.1
 § 74
-
-GOGR
-
 Rechnungsführung
-
-Die Parlamentsdienste erstellen die Abrechnung über die Entschädigungen der
+1 Die Parlamentsdienste erstellen die Abrechnung über die Entschädigungen der
 Ratsmitglieder. Für die Teilnahme an den Ratssitzungen ist das Protokoll, für Kommissions- oder Fraktionssitzungen die Meldung des jeweiligen Präsidiums massgebend. Die kantonale Finanzkontrolle überprüft die Abrechnung. In Streitfällen über
 Entschädigungen entscheidet das Büro.
 2 Die Entschädigungen werden den Mitgliedern halbjährlich überwiesen. Die Parlamentsdienste stellen eine detaillierte Abrechnung zu.
-1
 
 7. Schlussbestimmung *
 § 75 *
@@ -1387,6 +1402,7 @@ Element
 § 50 Abs. 5
 § 52
 § 52 Abs. 1
+§ 52a
 § 53 Abs. 1
 § 53 Abs. 2
 § 53a
@@ -1423,6 +1439,7 @@ Titel 7.
 § 75
 § 76
 Anhang 1
+Anhang 1
 
 Beschluss
 09.03.2016
@@ -1433,6 +1450,7 @@ Beschluss
 09.03.2016
 14.05.2008
 09.03.2016
+27.10.2021
 14.03.2012
 14.05.2008
 14.03.2012
@@ -1468,6 +1486,7 @@ Beschluss
 09.03.2016
 14.03.2012
 14.05.2008
+14.03.2012
 14.03.2012
 
 Inkrafttreten
@@ -1479,6 +1498,7 @@ Inkrafttreten
 01.05.2016
 28.05.2008
 01.05.2016
+18.05.2022
 30.05.2012
 28.05.2008
 30.05.2012
@@ -1514,6 +1534,7 @@ Inkrafttreten
 01.05.2016
 30.05.2012
 28.05.2008
+30.05.2012
 30.05.2012
 
 Änderung
@@ -1525,6 +1546,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1561,6 +1583,7 @@ geändert
 geändert
 aufgehoben
 Inhalt geändert
+Inhalt geändert
 
 Amtsblatt
 11/2016
@@ -1571,6 +1594,7 @@ Amtsblatt
 11/2016
 21/2008
 11/2016
+44/2021
 12/2012
 21/2008
 12/2012
@@ -1606,9 +1630,16 @@ Amtsblatt
 11/2016
 12/2012
 21/2008
+12/2012
 12/2012
 
 25
+
+171.1
+
+26
+
+GOGR
 
 GOGR
 
