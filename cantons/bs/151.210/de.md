@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "151.210"
 title: "Verordnung zum Gesetz über Publikationen im Kantonsblatt und über die Gesetzessammlung des Kantons Basel-Stadt"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/187392/de"
+version: "2022-05-19"
+source: "https://www.lexfind.ch/tolv/241069/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5264"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Publikationsverordnung
 Verordnung zum Gesetz über Publikationen im Kantonsblatt und über die
 Gesetzessammlung des Kantons Basel-Stadt
 (Publikationsverordnung, PublV)
-Vom 11. Dezember 2018 (Stand 1. Januar 2019)
+Vom 11. Dezember 2018 (Stand 19. Mai 2022)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 13 des Gesetzes über Publikationen im Kantonsblatt und über die Gesetzessammlung
 des Kantons Basel-Stadt (Publikationsgesetz) vom 19. Oktober 2016 1), unter Verweis auf seine Erläuterungen P181699,
@@ -48,9 +48,13 @@ Meldestellen
 Meldestellen sind:
 a)
 die Organisationseinheiten des Kantons und der Gemeinden;
-b) die juristischen Personen des kantonalen und kommunalen öffentlichen Rechts, die eine öffentliche Aufgabe erfüllen;
+b)
+die juristischen Personen des kantonalen und kommunalen öffentlichen Rechts, die eine
+öffentliche Aufgabe erfüllen;
 c)
-Private, soweit ihnen von Kanton oder Gemeinden die Erfüllung öffentlicher Aufgaben übertragen ist oder sie aufgrund gesetzlicher Bestimmungen zur Publikation verpflichtet sind.
+Private, soweit ihnen von Kanton oder Gemeinden die Erfüllung öffentlicher Aufgaben
+übertragen ist oder sie aufgrund gesetzlicher Bestimmungen zur Publikation verpflichtet
+sind.
 1
 
 3
@@ -71,10 +75,6 @@ Die Publikation von Erlasstexten im Kantonsblatt erfolgt in einem elektronischen
 wird ebenfalls im Format PDF mit elektronischer Signatur veröffentlicht und ist die massgebliche Fassung.
 4
 Die Meldungen werden mittels einer Suchfunktion erschlossen.
-5
-Auf Ersuchen hin kann gegen Entrichtung einer Gebühr bei der Staatskanzlei eine gedruckte Ausgabe
-bezogen werden. Die gedruckte Ausgabe umfasst die amtlichen Mitteilungen sowie Hinweise auf die
-publizierten Erlasstexte.
 1
 
 1)
@@ -85,9 +85,14 @@ SG 151.200
 
 Publikationsverordnung
 
-§ 5
-
 151.210
+
+Auf Ersuchen hin kann gegen Entrichtung einer Gebühr bei der Staatskanzlei eine gedruckte Ausgabe
+bezogen werden. Die gedruckte Ausgabe umfasst die amtlichen Mitteilungen sowie Hinweise auf die
+publizierten Erlasstexte.
+5
+
+§ 5
 
 Andere Formen der Publikation
 
@@ -105,7 +110,8 @@ Datensicherheit
 Die Staatskanzlei stellt sicher, dass die im Kantonsblatt veröffentlichten Texte
 a)
 tatsächlich von den die Meldungen veranlassenden Meldestellen stammen und
-b) nach der Veröffentlichung nicht unberechtigt oder unbeabsichtigt verändert werden.
+b)
+nach der Veröffentlichung nicht unberechtigt oder unbeabsichtigt verändert werden.
 
 Sie ergreift die dazu notwendigen technischen und organisatorischen Massnahmen.
 Von den im Kantonsblatt veröffentlichten Texten werden alle Daten aufbewahrt, die notwendig sind,
@@ -137,7 +143,7 @@ Die Dauer des Zugriffs auf Meldungen, die sowohl im Kantonsblatt wie auch im SHA
 
 Publikationsgebühren
 
-Für die Veröffentlichung der Meldungen im Kantonsblatt werden bei den Meldestellen Gebühren er hoben, sofern dies nicht aufgrund spezialgesetzlicher Regelung ausgeschlossen ist.
+Für die Veröffentlichung der Meldungen im Kantonsblatt werden bei den Meldestellen Gebühren erhoben, sofern dies nicht aufgrund spezialgesetzlicher Regelung ausgeschlossen ist.
 2
 Die Meldestellen können die Publikationsgebühren den natürlichen und juristischen Personen des
 Privatrechts und des öffentlichen Rechts auferlegen, die die Meldung verursacht haben.
@@ -183,9 +189,10 @@ Kantonsblatt publizierten rechtsetzenden Erlasse und Verträge.
 2
 In die Chronologische Gesetzessammlung werden insbesondere aufgenommen:
 a)
-Kantonsverfassung, Gesetze, Verordnungen, Beschlüsse, Reglemente, Ordnungen und weitere rechtsetzende Erlasse;
-b) Konkordate sowie übrige Verträge mit rechtsetzendem Inhalt oder von grossem öffentlichem
-Interesse.
+Kantonsverfassung, Gesetze, Verordnungen, Beschlüsse, Reglemente, Ordnungen und
+weitere rechtsetzende Erlasse;
+b)
+Konkordate sowie übrige Verträge mit rechtsetzendem Inhalt oder von grossem öffentlichem Interesse.
 1
 
 Die Aufnahme in die Chronologische Gesetzessammlung erfolgt nach Eintritt der Rechtskraft.
@@ -226,11 +233,13 @@ Das Kantonsblatt, die Gesetzessammlung sowie die Publikationen gemäss Art. 18 d
 
 Redaktionelle und gesetzestechnische Prüfung
 
-Das Justiz- und Sicherheitsdepartement prüft zur Publikation bestimmte Erlassentwürfe vor der Be schlussfassung in redaktioneller und gesetzestechnischer Hinsicht.
+Das Justiz- und Sicherheitsdepartement prüft zur Publikation bestimmte Erlassentwürfe vor der Beschlussfassung in redaktioneller und gesetzestechnischer Hinsicht. Es erlässt die hierfür erforderlichen
+Richtlinien. *
 2
-Diese Prüfung erfolgt in der Regel innert 14 Tagen. Gleichzeitig erfolgt bei kantonalen Erlassentwürfen eine Überprüfung gemäss § 2 Abs. 2 lit. b der Verordnung betreffend die Abteilung Gleichstellung
+Die Prüfung erfolgt in der Regel innert 14 Tagen. Gleichzeitig erfolgt bei kantonalen Erlassentwürfen
+eine Überprüfung gemäss § 2 Abs. 2 lit. b der Verordnung betreffend die Abteilung Gleichstellung
 von Frauen und Männern und die Gleichstellungskommission Basel-Stadt. Die Bestätigung erfolgt mit
-der Zustellung des publikationsfähigen Erlassentwurfs.
+der Zustellung des publikationsfähigen Erlassentwurfs. *
 1
 
 3
@@ -264,3 +273,97 @@ Diese Verordnung ist zu publizieren; sie tritt gleichzeitig mit den §§ 5, 10, 
 über Publikationen im Kantonsblatt und über die Gesetzessammlung des Kantons Basel-Stadt (Publikationsgesetz) am 1. Januar 2019 in Kraft.
 
 4
+
+151.210
+
+Publikationsverordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+11.12.2018
+
+01.01.2019
+
+Erlass
+
+Erstfassung
+
+KB 15.12.2018
+
+10.05.2022
+
+19.05.2022
+
+§ 15 Abs. 1
+
+geändert
+
+KB 14.05.2022
+
+10.05.2022
+
+19.05.2022
+
+§ 15 Abs. 2
+
+geändert
+
+KB 14.05.2022
+
+5
+
+151.210
+
+Publikationsverordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+11.12.2018
+
+01.01.2019
+
+Erstfassung
+
+KB 15.12.2018
+
+§ 15 Abs. 1
+
+10.05.2022
+
+19.05.2022
+
+geändert
+
+KB 14.05.2022
+
+§ 15 Abs. 2
+
+10.05.2022
+
+19.05.2022
+
+geändert
+
+KB 14.05.2022
+
+6
