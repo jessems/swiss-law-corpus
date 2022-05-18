@@ -3,26 +3,22 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/247"
 title: "Accordo del 9 dicembre 2019 in forma di scambio di lettere tra l’Unione europea e la Confederazione Svizzera nel quadro dei negoziati ai sensi dell’articolo XXVIII del GATT del 1994 sulla modifica delle concessioni della Svizzera all’OMC per quanto riguarda le carni insaporite"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/247/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2021-247-20210101-it-xml-1.xml"
+version: "2022-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/247/20220519/it/xml/fedlex-data-admin-ch-eli-cc-2021-247-20220519-it-xml-4.xml"
 format: "akn"
 ---
 
 0.632.290.17
 
-RU **2021** 247; FF **2021** 348
+<sup></sup>RU **2021** 247; FF **2021** 348
 
 Testo originale
 
 Accordo<br>in forma di scambio di lettere tra l’Unione europea e la Confederazione Svizzera nel quadro dei negoziati ai sensi dell’articolo XXVIII <br>del GATT del 1994 sulla modifica delle concessioni della Svizzera all’OMC per quanto riguarda le carni insaporite
 
-Concluso a Bruxelles il 9 dicembre 2019
+Concluso a Bruxelles il 9 dicembre 2019<br>Approvato dall’Assemblea federale il 19 marzo 2021[^1]<br>Applicato provvisoriamente dal 1° gennaio 2021<br>Entrato in vigore il 19 maggio 2022[^2]
 
-Approvato dall’Assemblea federale il 19 marzo 2021[^1]
-
-Applicato provvisoriamente dal 1° gennaio 2021
-
-(Stato 1° gennaio 2021)
+(Stato 19 maggio 2022)
 
 # A. Lettera della Confederazione Svizzera
 
@@ -108,6 +104,7 @@ Le sarei grato se volesse confermare l’accordo dell’Unione europea su quanto
 
 Posso confermarLe l’accordo dell’Unione europea sul contenuto della Sua lettera.
 
-## Voglia accettare, Eccellenza, l’espressione della mia profonda stima.
+Voglia accettare, Eccellenza, l’espressione della mia profonda stima.
 
-[^1]: FF 2021 679
+[^1]: Art. 1 cpv. 1 lett. b del DF del 19 mar. 2021 (RU 2026 622; FF 2021 348).
+[^2]: RU 2022 341
