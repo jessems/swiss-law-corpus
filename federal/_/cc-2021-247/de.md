@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/247"
 title: "Abkommen vom 9. Dezember 2019 in Form eines Briefwechsels zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union im Rahmen von Verhandlungen gemäss Artikel XXVIII des GATT 1994 über die Änderung der WTO-Zugeständnisse der Schweiz für gewürztes Fleisch"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/247/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2021-247-20210101-de-xml-1.xml"
+version: "2022-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/247/20220519/de/xml/fedlex-data-admin-ch-eli-cc-2021-247-20220519-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -22,7 +22,9 @@ Von der Bundesversammlung genehmigt am 19. März 2021[^1]
 
 Provisorisch angewendet seit dem 1. Januar 2021
 
-(Stand am 1. Januar 2021)
+In Kraft getreten am 19. Mai 2022[^2]
+
+(Stand am 19. Mai 2022)
 
 # A. Schreiben der Schweizerischen Eidgenossenschaft
 
@@ -112,4 +114,5 @@ Ich darf Ihnen die Zustimmung der Europäischen Union zum Inhalt dieses Schreibe
 
 Gestatten Sie mir den Ausdruck meiner vorzüglichen Hochachtung.
 
-[^1]: BBl 2021 679
+[^1]: Art. 1 Abs. 1 Bst. b des BB vom 19. März 2021 (AS 2026 622; BBl 2021 348)
+[^2]: AS 2022 341
