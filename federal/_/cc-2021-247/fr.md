@@ -3,14 +3,14 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/247"
 title: "Accord du 9 décembre 2019 sous forme d’échange de lettres entre la Confédération suisse et l’Union européenne dans le cadre des négociations au titre de l’art. XXVIII du GATT de 1994 sur la modification des concessions de la Suisse à l’OMC en ce qui concerne la viande assaisonnée"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/247/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-247-20210101-fr-xml-1.xml"
+version: "2022-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/247/20220519/fr/xml/fedlex-data-admin-ch-eli-cc-2021-247-20220519-fr-xml-4.xml"
 format: "akn"
 ---
 
 0.632.290.17
 
-RO **2021** 247, FF **2021** 348
+<sup></sup>RO **2021** 247, FF **2021** 348
 
 Texte original
 
@@ -22,7 +22,9 @@ Approuvé par l’Assemblée fédérale le 19 mars 2021[^1]
 
 Appliqué provisoirement dès le 1<sup>er</sup> janvier 2021
 
-(Etat le 1<sup>er</sup> janvier 2021)
+Entré en vigueur par échange de notes le 19 mai 2022[^2]
+
+(État le 19 mai 2022)
 
 # A. Lettre de la Confédération suisse
 
@@ -110,4 +112,5 @@ Je suis en mesure de vous faire connaître l’accord de l’Union européenne s
 
 Veuillez croire, Monsieur, à l’assurance de ma très haute considération.
 
-[^1]: FF 2021 679
+[^1]: Art. 1, al. 1, let. b, de l’AF du 19 mars 2021 (RO 2026 622; FF 2021 348)
+[^2]: RO 2022 341
