@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordonnance du 29 avril 2015 sur la lutte contre les maladies transmissibles de l'homme (Ordonnance sur les épidémies, OEp)"
 short: "OEp"
 lang: "fr"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220401-fr-xml-1.xml"
+version: "2022-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220520/fr/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220520-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la lutte contre les maladies transmissibles de l’homme
 
 (Ordonnance sur les épidémies, OEp)
 
-du 29 avril 2015 (Etat le 1<sup>er</sup> avril 2022)
+du 29 avril 2015 (Etat le 20 mai 2022)
 
 Le Conseil fédéral suisse,
 
@@ -786,31 +786,21 @@ Le DFI peut ajouter d’autres médicaments dans l’annexe dès lors qu’ils r
 
 <sup>3</sup> Chaque médicament a une valeur comptable unique de 150 francs.
 
-<sup>4</sup>
-
-Lorsque le médicament est remis par un pharmacien admis comme fournisseur de prestations au sens de la LAMal, la Confédération prend en charge 4 fr. 20 supplémentaires pour la vérification, à condition que l’ordonnance comporte uniquement ledit médicament. Ce montant comprend les prestations suivantes:
-
-- a. vérification de l’ordonnance;
-- b. vérification de l’admissibilité;
-- c. vérification du dosage et des limitations éventuelles de quantité à l’intérieur de l’ordonnance;
-- d. contrôle des interactions dans le cadre du traitement;
-- e. vérification des facteurs de risque et des contre-indications, pour autant qu’ils soient connus du pharmacien;
-- f. prise de contact avec le médecin ayant délivré l’ordonnance, pour autant que cela soit médicalement nécessaire ou souhaité par le patient;
-- g. contrôle des abus à l’intérieur de l’ordonnance.
+<sup>4</sup> Lorsque le médicament est remis par un pharmacien admis comme fournisseur de prestations au sens de la LAMal, la Confédération prend en charge 24 francs supplémentaires pour les frais liés à la remise du médicament.[^23]
 
 <sup>5</sup>
 
-La rémunération de la valeur comptable unique du médicament visée à l’al. 3 et de la vérification visée à l’al. 4 est effectuée selon le système du tiers payant au sens de l’art. 42, al. 2, LAMal. Elle est due par les assureurs dans les cas suivants:
+La rémunération de la valeur comptable unique du médicament visée à l’al. 3 et des frais liés à la remise du médicament visés à l’al. 4 est effectuée selon le système du tiers payant au sens de l’art. 42, al. 2, LAMal. Elle est due par les assureurs dans les cas suivants:[^24]
 
-- a. pour les personnes qui disposent d’une assurance obligatoire des soins au sens de la LAMal, par la caisse-maladie visée à l’art. 2 de la loi du 26 septembre 2014 sur la surveillance de l’assurance-maladie[^23], auprès de laquelle la personne traitée est assurée;
+- a. pour les personnes qui disposent d’une assurance obligatoire des soins au sens de la LAMal, par la caisse-maladie visée à l’art. 2 de la loi du 26 septembre 2014 sur la surveillance de l’assurance-maladie[^25], auprès de laquelle la personne traitée est assurée;
 - b. pour les personnes qui sont assurées en cas de maladie auprès de l’assurance militaire, par l’assurance militaire;
 - c. pour les personnes qui ne disposent pas d’une assurance obligatoire des soins au sens de la LAMal par l’institution commune visée à l’art. 18 LAMal.
 
-###### Art. 64f[^24] Procédure pour la prise en charge des coûts des médicaments pour le traitement ambulatoire du COVID-19
+###### Art. 64f[^26] Procédure pour la prise en charge des coûts des médicaments pour le traitement ambulatoire du COVID-19
 
 <sup>1</sup> Les fournisseurs de prestations envoient à l’assureur compétent la facture relative aux coûts visés à l’art. 64*e*, al. 3 et 4, par personne traitée, au cas par cas ou de manière groupée sur une base trimestrielle, au plus tard 9 mois après la fourniture des prestations. La facture ne peut contenir que les coûts visés à l’art. 64*e*, al. 3 et 4. Dans l’idéal, la transmission se fait par voie électronique.
 
-<sup>2</sup> Les assureurs et l’institution commune contrôlent les factures et vérifient si le fournisseur de prestations a facturé correctement les prestations. Ils traitent les données conformément aux art. 84 à 84*b* LAMal[^25].
+<sup>2</sup> Les assureurs et l’institution commune contrôlent les factures et vérifient si le fournisseur de prestations a facturé correctement les prestations. Ils traitent les données conformément aux art. 84 à 84*b* LAMal[^27].
 
 <sup>3</sup> Ils communiquent à l’OFSP le nombre d’emballages de médicaments qu’ils ont remboursés aux fournisseurs de prestations, ainsi que le montant remboursé au début des mois de janvier, d’avril, de juillet et d’octobre. Les services de révision externes des assureurs procèdent à un contrôle annuel des communications et de l’existence de contrôles appropriés au sens de l’al. 2 et font rapport à l’OFSP. L’OFSP peut demander aux assureurs des informations supplémentaires relatives aux montants remboursés par fournisseur de prestations.
 
@@ -834,7 +824,7 @@ Pour empêcher la propagation transfrontalière d’une maladie, le DFI peut:
 
 <sup>2</sup> Les prescriptions doivent être limitées dans le temps.
 
-<sup>3</sup> Le DFI peut confier l’exécution des mesures aux cantons ou à l’Office fédéral de la douane et de la sécurité des frontières[^26].
+<sup>3</sup> Le DFI peut confier l’exécution des mesures aux cantons ou à l’Office fédéral de la douane et de la sécurité des frontières[^28].
 
 <sup>4</sup> À la demande de l’OFSP, l’Office fédéral de la douane et de la sécurité des frontières lui fournit des renseignements sur tous les faits importants pour l’exécution des mesures visées à l’al. 1. Il permet à l’OFSP de consulter les dossiers et l’informe sans délai des incidents observés durant l’importation, le transit ou l’exportation.
 
@@ -880,7 +870,7 @@ En cas de risque particulier pour la santé publique, l’autorité cantonale co
 
 <sup>1</sup> Le transport de cadavres de l’étranger en Suisse ou via la Suisse a lieu conformément aux conventions internationales sur le transport des cadavres auxquelles la Suisse a adhéré.
 
-<sup>2</sup> Les art. 1 à 11 de l’Arrangement international du 10 février 1937 concernant le transport des corps[^27] sont applicables aux transports de cadavres en provenance de pays avec lesquels la Suisse n’a pas conclu de convention selon l’al. 1. Dans ces cas, le laissez-passer pour cadavre prescrit par l’art. 1 de cet arrangement et établi par l’autorité compétente du pays de départ doit être visé par la représentation diplomatique ou consulaire suisse dans ce pays; il peut également être établi par cette dernière.
+<sup>2</sup> Les art. 1 à 11 de l’Arrangement international du 10 février 1937 concernant le transport des corps[^29] sont applicables aux transports de cadavres en provenance de pays avec lesquels la Suisse n’a pas conclu de convention selon l’al. 1. Dans ces cas, le laissez-passer pour cadavre prescrit par l’art. 1 de cet arrangement et établi par l’autorité compétente du pays de départ doit être visé par la représentation diplomatique ou consulaire suisse dans ce pays; il peut également être établi par cette dernière.
 
 ###### Art. 72 Transport de cadavres vers l’étranger
 
@@ -929,7 +919,7 @@ La requête doit être accompagnée des pièces suivantes:
 
 Toute personne qui exerce la charge de médecin cantonal dans le cadre des tâches prévues par la loi sur les épidémies doit disposer:
 
-- a. d’un diplôme fédéral ou d’un diplôme étranger reconnu de médecin selon la LPMéd[^28], et
+- a. d’un diplôme fédéral ou d’un diplôme étranger reconnu de médecin selon la LPMéd[^30], et
 - b. d’un titre postgrade fédéral, d’un titre postgrade étranger reconnu selon la LPMéd ou d’une formation postgrade équivalente.
 
 ###### Art. 78 Obligations
@@ -1057,7 +1047,7 @@ Le système d’information se compose:
 - a. du système «déclarations»;
 - b. du module «gestion des contacts».
 
-<sup>2</sup> Le module «gestion des contacts» est un module autonome intégré dans le système d’information et de conduite du Service sanitaire coordonné visé à l’art. 35 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée[^29].
+<sup>2</sup> Le module «gestion des contacts» est un module autonome intégré dans le système d’information et de conduite du Service sanitaire coordonné visé à l’art. 35 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée[^31].
 
 <sup>3</sup> Le système «déclarations» contient les données relatives aux observations soumises à déclaration.
 
@@ -1107,7 +1097,7 @@ La saisie des données selon l’al. 1 s’effectue uniquement si les conditions
 Les personnes suivantes ont accès au système «déclarations» lorsque cela est nécessaire à l’accomplissement de leurs tâches selon la LEp:
 
 - a. collaborateurs de la division Maladies transmissibles de l’OFSP;
-- a<sup>bis</sup>.[^30] …
+- a<sup>bis</sup>.[^32] …
 - b. accès en ligne: médecins cantonaux et collaborateurs des services des médecins cantonaux.
 
 <sup>2</sup> Les personnes bénéficiant d’une autorisation d’accès peuvent lire, saisir, muter et effacer des données dans le système «déclarations».
@@ -1136,7 +1126,7 @@ Les personnes suivantes ont accès au module «gestion des contacts» lorsque ce
 
 ###### Art. 96 Sécurité des données
 
-La sauvegarde de la sécurité des données est régie par les art. 20 et 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^31].
+La sauvegarde de la sécurité des données est régie par les art. 20 et 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^33].
 
 ###### Art. 97 Journalisation
 
@@ -1208,7 +1198,7 @@ Les cantons veillent au respect des dispositions suivantes:
 
 <sup>1</sup> Les autorités d’exécution cantonales et fédérales collaborent dans la mesure de leurs compétences respectives, en particulier dans les domaines suivants: la préparation, l’information, le dépistage et la surveillance des maladies, les mesures visant le transport international de personnes et la coopération internationale.
 
-<sup>2</sup> La Confédération et les cantons prennent les dispositions organisationnelles nécessaires pour que la Suisse se conforme aux engagements internationaux découlant du RSI[^32].
+<sup>2</sup> La Confédération et les cantons prennent les dispositions organisationnelles nécessaires pour que la Suisse se conforme aux engagements internationaux découlant du RSI[^34].
 
 ###### Art. 104 Rapports
 
@@ -1247,15 +1237,15 @@ L’OFSP collabore avec les autorités fédérales et cantonales compétentes po
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. ordonnance du 20 novembre 2002 sur la prévention de la maladie de Creutzfeldt-Jakob lors des interventions médico-chirurgicales (OMCJ)[^33];
-- 2. ordonnance du 27 avril 2005 sur la pandémie d’influenza[^34];
-- 3. ordonnance du 17 juin 1974 sur le Service sanitaire de frontière[^35];
-- 4. ordonnance du DFI du 9 décembre 2005 sur les mesures à prendre par le Service sanitaire de frontière[^36];
-- 5. ordonnance du DFI du 15 décembre 2003 sur la prévention de l’introduction de nouvelles maladies infectieuses émergentes[^37];
-- 6. ordonnance du 22 décembre 1976 sur les vaccinations gratuites[^38];
-- 7. ordonnance du 13 janvier 1999 sur la déclaration[^39];
-- 8. ordonnance du 2 décembre 1985 sur l’octroi de subventions pour la lutte contre les maladies[^40];
-- 9. ordonnance du 17 juin 1974 sur le transport et la sépulture de cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l’étranger[^41].
+- 1. ordonnance du 20 novembre 2002 sur la prévention de la maladie de Creutzfeldt-Jakob lors des interventions médico-chirurgicales (OMCJ)[^35];
+- 2. ordonnance du 27 avril 2005 sur la pandémie d’influenza[^36];
+- 3. ordonnance du 17 juin 1974 sur le Service sanitaire de frontière[^37];
+- 4. ordonnance du DFI du 9 décembre 2005 sur les mesures à prendre par le Service sanitaire de frontière[^38];
+- 5. ordonnance du DFI du 15 décembre 2003 sur la prévention de l’introduction de nouvelles maladies infectieuses émergentes[^39];
+- 6. ordonnance du 22 décembre 1976 sur les vaccinations gratuites[^40];
+- 7. ordonnance du 13 janvier 1999 sur la déclaration[^41];
+- 8. ordonnance du 2 décembre 1985 sur l’octroi de subventions pour la lutte contre les maladies[^42];
+- 9. ordonnance du 17 juin 1974 sur le transport et la sépulture de cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l’étranger[^43].
 
 ###### Art. 108 Dispositions transitoires
 
@@ -1290,7 +1280,7 @@ Annexe
 - 3.
   Elle prend en charge les coûts uniquement dans les cas suivants:
   - a.
-    si les médicaments sont ordonnés par les fournisseurs de prestations au sens de la LAMal[^42] suivants:
+    si les médicaments sont ordonnés par les fournisseurs de prestations au sens de la LAMal[^44] suivants:
     - 1. médecins,
     - 2. hôpitaux;
   - b.
@@ -1321,23 +1311,25 @@ Annexe
 [^20]: Introduit par le ch. I de l’O du 3 nov. 2021 (RO 2021 648). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur du 1er janv. au 31 déc. 2022 (RO 2021 825).
 [^21]: Introduit par le ch. I de l’O du 16 fév. 2022 (Prise en charge des coûts des médicaments utilisés pour le traitement du COVID-19), en vigueur depuis le 17 fév. 2022 (RO 2022 95).
 [^22]: RS 832.10
-[^23]: RS 832.12
-[^24]: Introduit par le ch. I de l’O du 16 fév. 2022 (Prise en charge des coûts des médicaments utilisés pour le traitement du COVID-19), en vigueur depuis le 17 fév. 2022 (RO 2022 95).
-[^25]: RS 832.10
-[^26]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^27]: RS 0.818.61
-[^28]: RS 811.11
-[^29]: RS 510.911
-[^30]: Introduite par le ch. III de l’O du 18 nov. 2020 (RO 2020 4733). Abrogée par l’art. 6 de l’O du 30 mars 2022 sur l’arrêt du système de traçage de proximité pour le coronavirus SARS-CoV-2 et du système visant à informer d’une infection possible au coronavirus SARS-CoV-2 lors de manifestations, avec effet au 1er avr. 2022 (RO 2022 207).
-[^31]: RS 235.11
-[^32]: RS 0.818.103
-[^33]: [RO 2002 3902]
-[^34]: [RO 2005 2137; 2007 2941; 2011 5227 ch. I 2.9]
-[^35]: [RO 1974 1103; 2003 4837]
-[^36]: [RO 2005 6643]
-[^37]: [RO 2003 4839; 2009 2805]
-[^38]: [RO 1976 2820]
-[^39]: [RO 1999 1092; 2001 3294 ch. II 12; 2003 4841; 2013 3041 ch. I 10]
-[^40]: [RO 1985 1997; 2006 4705 ch. II 83]
-[^41]: [RO 1974 1106; 1991 370 annexe ch. 12; 2007 1469 annexe 4 ch. 48]
-[^42]: RS 832.10
+[^23]: Nouvelle teneur selon le ch. I de l’O du 10 juin 2022, en vigueur depuis le 20 mai 2022 (RO 2022 345).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 10 juin 2022, en vigueur depuis le 20 mai 2022 (RO 2022 345).
+[^25]: RS 832.12
+[^26]: Introduit par le ch. I de l’O du 16 fév. 2022 (Prise en charge des coûts des médicaments utilisés pour le traitement du COVID-19), en vigueur depuis le 17 fév. 2022 (RO 2022 95).
+[^27]: RS 832.10
+[^28]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^29]: RS 0.818.61
+[^30]: RS 811.11
+[^31]: RS 510.911
+[^32]: Introduite par le ch. III de l’O du 18 nov. 2020 (RO 2020 4733). Abrogée par l’art. 6 de l’O du 30 mars 2022 sur l’arrêt du système de traçage de proximité pour le coronavirus SARS-CoV-2 et du système visant à informer d’une infection possible au coronavirus SARS-CoV-2 lors de manifestations, avec effet au 1er avr. 2022 (RO 2022 207).
+[^33]: RS 235.11
+[^34]: RS 0.818.103
+[^35]: [RO 2002 3902]
+[^36]: [RO 2005 2137; 2007 2941; 2011 5227 ch. I 2.9]
+[^37]: [RO 1974 1103; 2003 4837]
+[^38]: [RO 2005 6643]
+[^39]: [RO 2003 4839; 2009 2805]
+[^40]: [RO 1976 2820]
+[^41]: [RO 1999 1092; 2001 3294 ch. II 12; 2003 4841; 2013 3041 ch. I 10]
+[^42]: [RO 1985 1997; 2006 4705 ch. II 83]
+[^43]: [RO 1974 1106; 1991 370 annexe ch. 12; 2007 1469 annexe 4 ch. 48]
+[^44]: RS 832.10
