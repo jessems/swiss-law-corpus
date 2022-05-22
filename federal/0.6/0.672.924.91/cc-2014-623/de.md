@@ -4,8 +4,8 @@ sr: "0.672.924.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/623"
 title: "Abkommen vom 25. September 2013 zwischen dem Schweizerischen Bundesrat und der Regierung der Volksrepublik China zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Prot.)"
 lang: "de"
-version: "2021-09-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/623/20210917/de/xml/fedlex-data-admin-ch-eli-cc-2014-623-20210917-de-xml-1.xml"
+version: "2022-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/623/20220523/de/xml/fedlex-data-admin-ch-eli-cc-2014-623-20220523-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 20. Juni 2014[^1]
 
 In Kraft getreten durch Notenaustausch am 15. November 2014
 
-(Stand am 17. September 2021)
+(Stand am 23. Mai 2022)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung der Volksrepublik China,
 
@@ -229,7 +229,7 @@ Dieser Absatz berührt nicht die Besteuerung der Gesellschaft in Bezug auf die G
 
 <sup>2.</sup> Diese Lizenzgebühren können jedoch auch im Vertragsstaat, aus dem sie stammen, nach dem Recht dieses Staates besteuert werden; die Steuer darf aber, wenn die nutzungsberechtigte Person eine im andern Vertragsstaat ansässige Person ist, 9 Prozent des Bruttobetrags der Lizenzgebühren nicht übersteigen. Die zuständigen Behörden der Vertragsstaaten regeln die Durchführung dieser Beschränkung in gegenseitigem Einvernehmen.
 
-<sup>3.</sup> Der in diesem Artikel verwendete Ausdruck «Lizenzgebühren» bedeutet Vergütungen jeder Art, die für die Benutzung oder für das Recht auf Benutzung von Urheberrechten an literarischen, künstlerischen oder wissenschaftlichen Werken, einschliesslich kinematografischer Filme oder Bandaufzeichnungen für Rundfunk und Fernsehen, von Patenten, Marken, Mustern oder Modellen, Plänen, geheimen Formeln oder Verfahren oder für die Benutzung oder das Recht auf Benutzung gewerblicher, kaufmännischer oder wissenschaftlicher Ausrüstungen oder für die Mitteilung gewerblicher, kaufmännischer oder wissenschaftlicher Erfahrungen gezahlt werden.
+<sup>3.</sup> Der in diesem Artikel verwendete Ausdruck «Lizenzgebühren» bedeutet Vergütungen jeder Art, die für die Benutzung oder für das Recht auf Benutzung von Urheberrechten an literarischen, künstlerischen oder wissenschaftlichen Werken, einschliesslich kinematografischer Filme oder Bandaufzeichnungen für Rundfunk und Fernsehen, von Patenten, Marken, Mustern oder Modellen, Plänen, geheimen Formeln oder Verfahren oder für die Benutzung oder das Recht auf Benutzung gewerblicher, kaufmännischer oder wissenschaftlicher Ausrüstungen oder für die Mitteilung gewerblicher, kaufmännischer oder wissenschaftlicher Erfahrungen gezahlt werden.[^3]
 
 <sup>4.</sup> Die Absätze 1 und 2 sind nicht anwendbar, wenn die in einem Vertragsstaat ansässige nutzungsberechtigte Person im anderen Vertragsstaat, aus dem die Lizenzgebühren stammen, eine gewerbliche Tätigkeit durch eine dort gelegene Betriebsstätte oder eine selbstständige Arbeit durch eine dort gelegene feste Einrichtung ausübt und wenn die Rechte oder Vermögenswerte, für die die Lizenzgebühren gezahlt werden, tatsächlich zu dieser Betriebsstätte oder festen Einrichtung gehören. In einem solchen Fall ist, je nachdem, Artikel 7 oder Artikel 14 anwendbar.
 
@@ -406,7 +406,7 @@ Die Absätze 1 und 2 sind nicht so auszulegen, als verpflichteten sie einen Vert
 
 <sup>1.</sup> Jeder Vertragsstaat notifiziert dem anderen Vertragsstaat auf diplomatischem Weg, dass die innerstaatlichen gesetzlichen Erfordernisse für das Inkrafttreten dieses Abkommens erfüllt sind. Das Abkommen tritt am 30. Tag nach Eingang der späteren dieser beiden Notifikationen in Kraft. Das Abkommen findet Anwendung hinsichtlich aller Steuern auf Steuerjahre, die am oder nach dem 1. Januar des auf das Inkrafttreten des Abkommens folgenden Kalenderjahres beginnen.
 
-<sup>2.</sup> Das am 6. Juli 1990[^3] in Peking unterzeichnete Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Volksrepublik China zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen mit dem dazugehörigen Protokoll ist nicht mehr anwendbar auf Steuern ab dem Tag, an dem dieses Abkommen Anwendung auf diese Steuern in Übereinstimmung mit Absatz 1 findet.
+<sup>2.</sup> Das am 6. Juli 1990[^4] in Peking unterzeichnete Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Volksrepublik China zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen mit dem dazugehörigen Protokoll ist nicht mehr anwendbar auf Steuern ab dem Tag, an dem dieses Abkommen Anwendung auf diese Steuern in Übereinstimmung mit Absatz 1 findet.
 
 ###### Art. 30 Kündigung
 
@@ -469,4 +469,5 @@ Geschehen zu Peking, am 25. September 2013, im Doppel in deutscher, chinesischer
 
 [^1]: AS 2014 3581
 [^2]: Die Berichtigung des Staatssekretariats für internationale Finanzfragen vom 17. Sept. 2021, publiziert am 23. Sept. 2021, betrifft nur den italienischen Text (AS 2021 575).
-[^3]: [AS 1991 2175]
+[^3]: Die Berichtigung vom 23. Mai 2022 betrifft nur den französischen Text (AS 2022 312).
+[^4]: [AS 1991 2175]

@@ -4,8 +4,8 @@ sr: "0.672.924.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/623"
 title: "Convenzione del 25 settembre 2013 tra il Consiglio federale svizzero e il Governo della Repubblica popolare Cinese per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con Protocollo)"
 lang: "it"
-version: "2021-09-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/623/20210917/it/xml/fedlex-data-admin-ch-eli-cc-2014-623-20210917-it-xml-1.xml"
+version: "2022-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/623/20220523/it/xml/fedlex-data-admin-ch-eli-cc-2014-623-20220523-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,13 +15,9 @@ Traduzione
 
 Convenzione<br>tra il Consiglio federale svizzero <br>e il Governo della Repubblica popolare Cinese per evitare le doppie<br>imposizioni in materia di imposte sul reddito e sul patrimonio
 
-Conclusa il 25 settembre 2013
+Conclusa il 25 settembre 2013<br>Approvata dall’Assemblea federale il 20 giugno 2014[^1]<br>Entrata in vigore attraverso uno scambio di note il 15 novembre 2014
 
-Approvata dall’Assemblea federale il 20 giugno 2014[^1]
-
-Entrata in vigore attraverso uno scambio di note il 15 novembre 2014
-
-(Stato 17 settembre 2021)
+(Stato 23 maggio 2022)
 
 Il Consiglio federale svizzero <br>e <br>il Governo della Repubblica popolare Cinese,
 
@@ -228,7 +224,7 @@ Le disposizioni del presente paragrafo non riguardano l’imposizione della soci
 
 <sup>2.</sup> Tuttavia, tali canoni sono imponibili anche nello Stato contraente dal quale essi provengono e in conformità alla legislazione di detto Stato, ma, se il beneficiario effettivo è un residente dell’altro Stato contraente, l’imposta così applicata non può eccedere il 9 per cento dell’importo lordo dei canoni. Le autorità competenti degli Stati contraenti regolano di comune accordo le modalità di applicazione di dette limitazioni.
 
-<sup>3.</sup> Ai fini del presente articolo il termine «canoni» designa i compensi di qualsiasi natura corrisposti per l’uso o la concessione in uso di un diritto d’autore su opere letterarie, artistiche o scientifiche, ivi comprese le pellicole cinematografiche, o le registrazioni su nastro per trasmissioni radiofoniche e televisive, di brevetti, marchi di fabbrica o di commercio, disegni o modelli, progetti, formule o procedimenti segreti oppure per l’uso o la concessione in uso di attrezzature industriali, commerciali o scientifiche o per informazioni concernenti esperienze di carattere industriale, commerciale o scientifico.
+<sup>3.</sup> Ai fini del presente articolo il termine «canoni» designa i compensi di qualsiasi natura corrisposti per l’uso o la concessione in uso di un diritto d’autore su opere letterarie, artistiche o scientifiche, ivi comprese le pellicole cinematografiche, o le registrazioni su nastro per trasmissioni radiofoniche e televisive, di brevetti, marchi di fabbrica o di commercio, disegni o modelli, progetti, formule o procedimenti segreti oppure per l’uso o la concessione in uso di attrezzature industriali, commerciali o scientifiche o per informazioni concernenti esperienze di carattere industriale, commerciale o scientifico.[^3]
 
 <sup>4.</sup> Le disposizioni dei paragrafi 1–2 non si applicano nel caso in cui il beneficiario effettivo dei canoni residente di uno Stato contraente eserciti, nell’altro Stato contraente da cui provengono i canoni, un’attività commerciale o industriale per mezzo di una stabile organizzazione ivi situata, o una professione indipendente mediante una sede fissa ivi situata e i diritti o i beni generatori dei canoni si ricolleghino effettivamente a detta stabile organizzazione o sede fissa. In tale ipotesi, si applicano le disposizioni dell’articolo 7 o dell’articolo 14, a seconda dei casi.
 
@@ -405,7 +401,7 @@ I paragrafi 1 e 2 non possono essere interpretati nel senso che facciano obbligo
 
 <sup>1.</sup> I due Stati contraenti si notificheranno vicendevolmente per via diplomatica l’adempimento dei presupposti legali interni necessari all’entrata in vigore della presente Convenzione. La Convenzione entrerà in vigore il trentesimo giorno che segue l’ultima di tali notificazioni. La Convenzione si applica a tutte le imposte per gli anni fiscali che iniziano il 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore della Convenzione, o dopo tale data.
 
-<sup>2.</sup> La Convenzione del 6 luglio 1990[^3] tra il Consiglio federale svizzero e il Governo della Repubblica di Cina per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio, completata dal Protocollo addizionale, cessa di essere applicabile alle imposte alla data dell’entrata in vigore delle disposizioni della presente Convenzione in merito a tali imposte conformemente al paragrafo 1.
+<sup>2.</sup> La Convenzione del 6 luglio 1990[^4] tra il Consiglio federale svizzero e il Governo della Repubblica di Cina per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio, completata dal Protocollo addizionale, cessa di essere applicabile alle imposte alla data dell’entrata in vigore delle disposizioni della presente Convenzione in merito a tali imposte conformemente al paragrafo 1.
 
 ###### Art. 30 Denuncia
 
@@ -468,4 +464,5 @@ Fatto a Pechino, il 25 settembre 2013, in due esemplari in lingua tedesca, cines
 
 [^1]: RU 2014 3581
 [^2]: Correzione della Segreteria di Stato per le questioni finanziarie internazionali del 17 set. 2021, pubblicata il 23 set. 2021 (RU 2021 575).
-[^3]: [RU 1991 2175]
+[^3]: La correzione del 23 mag. 2022 concerne soltanto il testo francese (RU 2022 312).
+[^4]: [RU 1991 2175]
