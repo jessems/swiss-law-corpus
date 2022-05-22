@@ -4,8 +4,8 @@ sr: "0.672.924.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/623"
 title: "Convention du 25 septembre 2013 entre le Conseil fédéral suisse et le Gouvernement de la République populaire de Chine en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec prot.)"
 lang: "fr"
-version: "2021-09-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/623/20210917/fr/xml/fedlex-data-admin-ch-eli-cc-2014-623-20210917-fr-xml-1.xml"
+version: "2022-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/623/20220523/fr/xml/fedlex-data-admin-ch-eli-cc-2014-623-20220523-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,17 @@ format: "akn"
 
 RO **2014** 3583; FF **2014**45
 
-Traduction*[^1]*
+Traduction
 
 Convention<br>entre le Conseil fédéral suisse et le Gouvernement de la <br>République populaire de Chine en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune
 
 Conclue le 25 septembre 2013
 
-Approuvée par l’Assemblée fédérale le 20 juin 2014[^2]
+Approuvée par l’Assemblée fédérale le 20 juin 2014[^1]
 
 Entrée en vigueur par échange de notes le 15 novembre 2014
 
-(Etat le 17 septembre 2021)
+(Etat le 23 mai 2022)
 
 Le Conseil fédéral suisse<br>et<br>le Gouvernement de la République populaire de Chine,
 
@@ -188,7 +188,7 @@ et que, dans l’un et l’autre cas, les deux entreprises sont, dans leurs rela
 
 Toutefois, ces dividendes sont aussi imposables dans l’État contractant dont la société qui paie les dividendes est un résident, et selon la législation de cet État, mais si le bénéficiaire effectif des dividendes est un résident de l’autre État contractant, l’impôt ainsi établi ne peut excéder:
 
-- a)[^3] 5 % du montant brut des dividendes si le bénéficiaire effectif est une société (autre qu’une société de personnes) qui détient directement au moins 25 % du capital de la société qui paie les dividendes;
+- a)[^2] 5 % du montant brut des dividendes si le bénéficiaire effectif est une société (autre qu’une société de personnes) qui détient directement au moins 25 % du capital de la société qui paie les dividendes;
 - b) 10 % du montant brut des dividendes dans tous les autres cas.
 
 Les autorités compétentes des États contractants règlent d’un commun accord les modalités d’application de ces limitations.
@@ -229,7 +229,7 @@ Le présent paragraphe n’affecte pas l’imposition de la société au titre d
 
 <sup>2.</sup> Toutefois, ces redevances sont aussi imposables dans l’État contractant d’où elles proviennent et selon la législation de cet État, mais si la personne qui est le bénéficiaire effectif de ces redevances est résidente d’un autre État contractant, l’impôt ainsi établi ne peut excéder 9 % du montant brut des redevances. Les autorités compétentes des États contractants règlent d’un commun accord les modalités d’application de cette limitation.
 
-<sup>3.</sup> Le terme «redevances» employé dans le présent article désigne les rémunérations de toute nature payées pour l’usage ou la concession de l’usage d’un droit d’auteur sur une œuvre littéraire, artistique ou scientifique, y compris les films cinématographiques, les enregistrements sur bande pour la radiodiffusion et la télévision, d’un brevet, d’une marque de fabrique ou de commerce, d’un dessin ou d’un modèle, d’un plan, d’une formule ou d’un procédé secrets et pour des informations ayant trait à une expérience acquise dans le domaine industriel, commercial ou scientifique.
+<sup>3.</sup> Le terme «redevances» employé dans le présent article désigne les rémunérations de toute nature payées pour l’usage ou la concession de l’usage d’un droit d’auteur sur une œuvre littéraire, artistique ou scientifique, y compris les films cinématographiques, les enregistrements sur bande pour la radiodiffusion et la télévision, d’un brevet, d’une marque de fabrique ou de commerce, d’un dessin ou d’un modèle, d’un plan, d’une formule ou d’un procédé secrets, ainsi que pour l’usage ou la concession de l’usage d’un équipement industriel, commercial ou scientifique ou pour des informations ayant trait à une expérience acquise dans le domaine industriel, commercial ou scientifique.[^3]
 
 <sup>4.</sup> Les par. 1 et 2 ne s’appliquent pas lorsque le bénéficiaire effectif des redevances, résident d’un État contractant, exerce dans l’autre État contractant d’où proviennent les redevances, soit une activité industrielle ou commerciale par l’intermédiaire d’un établissement stable qui y est situé, soit une profession indépendante au moyen d’une base fixe qui y est située, et que le droit ou le bien générateur des redevances s’y rattache effectivement. Dans ce cas, les dispositions de l’art. 7 ou de l’art. 14, suivant les cas, sont applicables.
 
@@ -469,7 +469,7 @@ Fait en deux exemplaires à Pékin, le 25 septembre 2013, en langues allemande, 
 |---|---|
 | Jacques de Watteville | Zhang Zhiyong |
 
-[^1]: Traduction du texte original allemand.
-[^2]: RO 2014 3581
-[^3]: Erratum du Secrétariat d’État aux questions financières internationales du 17 sept. 2021, publié le 23 sept. 2021, ne concerne que le texte italien (RO 2021 575).
+[^1]: RO 2014 3581
+[^2]: Erratum du Secrétariat d’État aux questions financières internationales du 17 sept. 2021, publié le 23 sept. 2021, ne concerne que le texte italien (RO 2021 575).
+[^3]: Erratum du 23 mai 2022 (RO 2022 312).
 [^4]: [RO 1991 2175]
