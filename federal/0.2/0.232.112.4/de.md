@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protokoll vom 27. Juni 1989 zum Madrider Abkommen über die internationale Registrierung von Marken"
 lang: "de"
-version: "2020-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20200714/de/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20200714-de-xml-1.xml"
+version: "2022-05-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20220524/de/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20220524-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll <br>zum Madrider Abkommen über die <br>internationale Registrierung v
 
 Abgeschlossen in Madrid am 27. Juni 1989 <br>Von der Bundesversammlung genehmigt am 1. Oktober 1996[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 1. Februar 1997 <br>In Kraft getreten für die Schweiz am 1. Mai 1997
 
-(Stand am 14. Juli 2020)
+(Stand am 24. Mai 2022)
 
 # Verzeichnis der Artikel des Protokolls
 
@@ -357,16 +357,16 @@ Soweit die Vertragsparteien betroffen sind, werden die Finanzen des Verbands nac
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 14. Juli 2020
+Geltungsbereich am 24. Mai 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
-| Afghanistan | 26. März | 2008 B | 26. Juni | 2018 |
-| Afrikanische Organisation <br>für Geistiges Eigentum | 5. Dezember | 2014 B | 5. März | 2015 |
+| Afghanistan | 26. März | 2018 B | 26. Juni | 2018 |
+| Afrikanische Organisation für Geistiges Eigentum (OAPI) * | 5. Dezember | 2014 B | 5. März | 2015 |
 | Ägypten | 3. Juni | 2009 | 3. September | 2009 |
 | Albanien | 30. April | 2003 B | 30. Juli | 2003 |
-| Algerien | 31. Juli | 2015 B | 31. Oktober | 2015 |
-| Antigua und Barbuda | 17. Dezember | 1999 B | 17. März | 2000 |
+| Algerien* | 31. Juli | 2015 B | 31. Oktober | 2015 |
+| Antigua und Barbuda* | 17. Dezember | 1999 B | 17. März | 2000 |
 | Armenien* | 19. Juli | 2000 B | 19. Oktober | 2000 |
 | Aserbaidschan | 15. Januar | 2007 B | 15. April | 2007 |
 | Australien* | 11. April | 2001 B | 11. Juli | 2001 |
@@ -376,19 +376,21 @@ Geltungsbereich am 14. Juli 2020
 | Bhutan | 4. Mai | 2000 B | 4. August | 2000 |
 | Bosnien und Herzegowina | 27. Oktober | 2008 B | 27. Januar | 2009 |
 | Botsuana | 5. September | 2006 B | 5. Dezember | 2006 |
-| Brasilien | 2. Juli | 2019 B | 2. Oktober | 2019 |
+| Brasilien* | 2. Juli | 2019 B | 2. Oktober | 2019 |
 | Brunei* | 6. Oktober | 2016 B | 6. Januar | 2017 |
 | Bulgarien* | 2. Juli | 2001 B | 2. Oktober | 2001 |
+| Chile* | 4. April | 2022 B | 4. Juli | 2022 |
 | China* <sup>a</sup> | 1. September | 1995 B | 1. Dezember | 1995 |
-| Dänemark* <sup>b</sup> | 10. November | 1995 | 13. Februar | 1996 |
+| Dänemark* | 10. November | 1995 | 13. Februar | 1996 |
+| Färöer | 13. Januar | 2016 | 13. April | 2016 |
 | Grönland | 11. Oktober | 2010 | 11. Januar | 2011 |
 | Deutschland | 20. Dezember | 1995 | 20. März | 1996 |
 | Estland* | 18. August | 1998 B | 18. November | 1998 |
 | Eswatini | 14. September | 1998 B | 14. Dezember | 1998 |
 | Europäische Union* | 1. Juli | 2004 B | 1. Oktober | 2004 |
 | Finnland* | 29. Dezember | 1995 | 1. April | 1996 |
-| Frankreich <sup>c</sup> | 7. August | 1997 | 7. November | 1997 |
-| Gambia | 18. September | 2015 B | 18. Dezember | 2015 |
+| Frankreich <sup>b</sup> | 7. August | 1997 | 7. November | 1997 |
+| Gambia* | 18. September | 2015 B | 18. Dezember | 2015 |
 | Georgien* | 20. Mai | 1998 B | 20. August | 1998 |
 | Ghana* | 16. Juni | 2008 B | 16. September | 2008 |
 | Griechenland* | 10. Mai | 2000 B | 10. August | 2000 |
@@ -399,9 +401,11 @@ Geltungsbereich am 14. Juli 2020
 | Island* | 15. Januar | 1997 B | 15. April | 1997 |
 | Israel* | 31. Mai | 2010 B | 1. September | 2010 |
 | Italien* | 17. Januar | 2000 | 17. April | 2000 |
+| Jamaika* | 27. Dezember | 2021 B | 27. März | 2022 |
 | Japan* | 14. Dezember | 1999 B | 14. März | 2000 |
-| Kambodscha | 5. März | 2015 B | 5. Juni | 2015 |
-| Kanada | 17. März | 2019 B | 17. Juni | 2019 |
+| Kambodscha* | 5. März | 2015 B | 5. Juni | 2015 |
+| Kanada* | 17. März | 2019 B | 17. Juni | 2019 |
+| Kap Verde | 6. April | 2022 B | 6. Juli | 2022 |
 | Kasachstan | 8. September | 2010 B | 8. Dezember | 2010 |
 | Kenia* | 26. März | 1998 B | 26. Juni | 1998 |
 | Kolumbien* | 29. Mai | 2012 B | 29. August | 2012 |
@@ -418,40 +422,41 @@ Geltungsbereich am 14. Juli 2020
 | Litauen* | 15. August | 1997 B | 15. November | 1997 |
 | Luxemburg* | 1. Januar | 1998 | 1. April | 1998 |
 | Madagaskar* | 28. Januar | 2008 B | 28. April | 2008 |
-| Malawi | 25. September | 2018 B | 25. Dezember | 2018 |
-| Malaysia | 27. September | 2018 | 27. Dezember | 2018 |
-| Marokko | 8. Juli | 1999 | 8. Oktober | 1999 |
+| Malawi* | 25. September | 2018 B | 25. Dezember | 2018 |
+| Malaysia* | 27. September | 2019 B | 27. Dezember | 2019 |
+| Marokko* | 8. Juli | 1999 | 8. Oktober | 1999 |
 | Mexiko* | 19. November | 2012 B | 19. Februar | 2013 |
 | Moldau* | 1. September | 1997 B | 1. Dezember | 1997 |
 | Monaco | 27. Juni | 1996 | 27. September | 1996 |
 | Mongolei | 16. März | 2001 | 16. Juni | 2001 |
 | Montenegro | 4. Dezember | 2006 N | 3. Juni | 2006 |
 | Mosambik | 7. Juli | 1998 B | 7. Oktober | 1998 |
-| Namibia* | 31. März | 2004 B | 30. Juni | 2004 |
-| Neuseeland* | 10. September | 2012 B | 10. Dezember | 2012 |
+| Namibia | 31. März | 2004 B | 30. Juni | 2004 |
+| Neuseeland* <sup>c</sup> | 10. September | 2012 B | 10. Dezember | 2012 |
 | Niederlande* | 28. November | 1997 | 1. April | 1998 |
 | Curaçao | 28. Januar | 2003 | 28. April | 2003 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 28. Januar | 2003 | 28. April | 2003 |
 | Sint Maarten | 28. Januar | 2003 | 28. April | 2003 |
 | Nordmazedonien | 30. Mai | 2002 B | 30. August | 2002 |
 | Norwegen* | 29. Dezember | 1995 B | 29. März | 1996 |
-| Oman | 16. Juli | 2007 B | 16. Oktober | 2007 |
+| Oman* | 16. Juli | 2007 B | 16. Oktober | 2007 |
 | Österreich | 13. Januar | 1999 | 13. April | 1999 |
+| Pakistan* | 24. Februar | 2021 B | 24. Mai | 2021 |
 | Philippinen* | 25. April | 2012 B | 25. Juli | 2012 |
 | Polen* | 4. Dezember | 1996 B | 4. März | 1997 |
 | Portugal | 20. Dezember | 1996 | 20. März | 1997 |
 | Ruanda | 17. Mai | 2013 B | 17. August | 2013 |
 | Rumänien | 28. April | 1998 | 28. Juli | 1998 |
 | Russland | 10. März | 1997 | 10. Juni | 1997 |
-| Sambia | 15. August | 2001 B | 15. November | 2001 |
-| Samoa | 4. Dezember | 2018 B | 4. März | 2019 |
+| Sambia* | 15. August | 2001 B | 15. November | 2001 |
+| Samoa* | 4. Dezember | 2018 B | 4. März | 2019 |
 | San Marino* | 12. Juni | 2007 B | 12. September | 2007 |
 | São Tomé und Príncipe | 8. September | 2008 B | 8. Dezember | 2008 |
 | Schweden* | 30. Dezember | 1994 | 1. Dezember | 1995 |
 | Schweiz* | 1. Februar | 1997 | 1. Mai | 1997 |
 | Serbien | 17. November | 1997 | 17. Februar | 1998 |
 | Sierra Leone | 28. September | 1999 B | 28. Dezember | 1999 |
-| Simbabwe | 11. Dezember | 2014 B | 11. März | 2015 |
+| Simbabwe* | 11. Dezember | 2014 B | 11. März | 2015 |
 | Singapur* | 31. Juli | 2000 B | 31. Oktober | 2000 |
 | Slowakei* | 13. Juni | 1997 B | 13. September | 1997 |
 | Slowenien | 12. Dezember | 1997 B | 12. März | 1998 |
@@ -460,22 +465,23 @@ Geltungsbereich am 14. Juli 2020
 | Syrien* | 5. Mai | 2004 B | 5. August | 2004 |
 | Tadschikistan* | 31. März | 2011 B | 30. Juni | 2011 |
 | Thailand* | 7. August | 2017 B | 7. November | 2017 |
+| Trinidad und Tobago* | 12. Oktober | 2020 B | 12. Januar | 2021 |
 | Tschechische Republik | 25. Juni | 1996 B | 25. September | 1996 |
-| Tunesien | 16. Juli | 2013 B | 16. Oktober | 2013 |
+| Tunesien* | 16. Juli | 2013 B | 16. Oktober | 2013 |
 | Türkei* | 1. Oktober | 1998 B | 1. Januar | 1999 |
 | Turkmenistan* | 28. Juni | 1999 B | 28. September | 1999 |
 | Ukraine* | 29. September | 2000 B | 29. Dezember | 2000 |
 | Ungarn | 3. Juli | 1997 | 3. Oktober | 1997 |
 | Usbekistan* | 27. September | 2006 B | 27. Dezember | 2006 |
+| Vereinigte Arabische Emirate* | 28. September | 2021 B | 28. Dezember | 2021 |
 | Vereinigte Staaten* | 2. August | 2003 B | 2. November | 2003 |
 | Vereinigtes Königreich* | 6. April | 1995 | 1. Dezember | 1995 |
+| Gibraltar | 1. Oktober | 2020 | 1. Januar | 2021 |
+| Guernsey* | 1. Oktober | 2020 | 1. Oktober | 2021 |
 | Insel Man* | 6. April | 1995 | 1. Dezember | 1995 |
 | Vietnam* | 11. April | 2006 B | 11. Juli | 2006 |
 | Zypern | 4. August | 2003 B | 4. November | 2003 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup>Nicht anwendbar auf die Sonderverwaltungsregionen Hongkong und Macao. |  |  |  |  |
-| <sup>b</sup>Nicht anwendbar auf die Färöer. |  |  |  |  |
-| <sup>c</sup>Anwendbar auf die Überseedepartemente und -territorien. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Nicht anwendbar auf die Sonderverwaltungsregionen Hongkong und Macao.<sup>b</sup> Anwendbar auf die Überseedepartemente und -territorien.<sup>c</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 

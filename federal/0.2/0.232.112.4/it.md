@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protocollo del 27 giugno 1989 relativo all'Accordo di Madrid per la registrazione internazionale dei marchi"
 lang: "it"
-version: "2020-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20200714/it/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20200714-it-xml-1.xml"
+version: "2022-05-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20220524/it/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20220524-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,15 +15,9 @@ Traduzione
 
 Protocollo<br>relativo all’Accordo di Madrid<br>per la registrazione internazionale dei marchi
 
-Concluso a Madrid il 27 giugno 1989
+Concluso a Madrid il 27 giugno 1989<br>Approvato dall’Assemblea federale il 1° ottobre 1996[^1]<br>Ratificato dalla Svizzera con strumento depositato il 1° febbraio 1997<br>Entrato in vigore per la Svizzera il 1° maggio 1997
 
-Approvato dall’Assemblea federale il 1° ottobre 1996[^1]
-
-Ratificato dalla Svizzera con strumento depositato il 1° febbraio 1997
-
-Entrato in vigore per la Svizzera il 1° maggio 1997
-
-(Stato 14 luglio 2020)
+(Stato 24 maggio 2022)
 
 # Elenco degli articoli del Protocollo
 
@@ -356,125 +350,131 @@ Per ciò che concerne le parti contraenti, le finanze dell’Unione sono regolat
 
 (Seguono le firme)
 
-Campo d’applicazione il 14 luglio 2020
+Campo d’applicazione il 24 maggio 2022
 
 | Stati partecipanti | Ratifica Adesione (A) Successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
-| Afghanistan | 26 marzo | 2008 A | 26 giugno | 2018 |
+| Afghanistan | 26 marzo | 2018 A | 26 giugno | 2018 |
 | Albania | 30 aprile | 2003 A | 30 luglio | 2003 |
-| Algeria | 31 luglio | 2015 A | 31 ottobre | 2015 |
-| Antigua e Barbuda | 17 dicembre | 1999 A | 17 marzo | 2000 |
-| Armenia<sup>*</sup> | 19 luglio | 2000 A | 19 ottobre | 2000 |
-| Australia<sup>*</sup> | 11 aprile | 2001 A | 11 luglio | 2001 |
+| Algeria* | 31 luglio | 2015 A | 31 ottobre | 2015 |
+| Antigua e Barbuda* | 17 dicembre | 1999 A | 17 marzo | 2000 |
+| Armenia* | 19 luglio | 2000 A | 19 ottobre | 2000 |
+| Australia* | 11 aprile | 2001 A | 11 luglio | 2001 |
 | Austria | 13 gennaio | 1999 | 13 aprile | 1999 |
 | Azerbaigian | 15 gennaio | 2007 A | 15 aprile | 2007 |
-| Bahrein<sup>*</sup> | 15 settembre | 2005 A | 15 dicembre | 2005 |
-| Belarus<sup>*</sup> | 18 ottobre | 2001 A | 18 gennaio | 2002 |
-| Belgio<sup>*</sup> | 22 dicembre | 1997 | 1° aprile | 1998 |
+| Bahrein* | 15 settembre | 2005 A | 15 dicembre | 2005 |
+| Belarus* | 18 ottobre | 2001 A | 18 gennaio | 2002 |
+| Belgio* | 22 dicembre | 1997 | 1° aprile | 1998 |
 | Bhutan | 4 maggio | 2000 A | 4 agosto | 2000 |
 | Bosnia ed Erzegovina | 27 ottobre | 2008 A | 27 gennaio | 2009 |
 | Botswana | 5 settembre | 2006 A | 5 dicembre | 2006 |
-| Brasile | 2 luglio | 2019 A | 2 ottobre | 2019 |
-| Brunei<sup>*</sup> | 6 ottobre | 2016 A | 6 gennaio | 2017 |
-| Bulgaria<sup>*</sup> | 2 luglio | 2001 A | 2 ottobre | 2001 |
-| Cambogia | 5 marzo | 2015 A | 5 giugno | 2015 |
-| Canada | 17 marzo | 2019 A | 17 giugno | 2019 |
+| Brasile* | 2 luglio | 2019 A | 2 ottobre | 2019 |
+| Brunei* | 6 ottobre | 2016 A | 6 gennaio | 2017 |
+| Bulgaria* | 2 luglio | 2001 A | 2 ottobre | 2001 |
+| Cambogia* | 5 marzo | 2015 A | 5 giugno | 2015 |
+| Canada* | 17 marzo | 2019 A | 17 giugno | 2019 |
+| Capo Verde | 6 aprile | 2022 A | 6 luglio | 2022 |
 | Ceca, Repubblica | 25 giugno | 1996 A | 25 settembre | 1996 |
-| Cina <sup>a</sup> <sup>*</sup> | 1° settembre | 1995 A | 1° dicembre | 1995 |
+| Cile* | 4 aprile | 2022 A | 4 luglio | 2022 |
+| Cina* <sup>a</sup> | 1° settembre | 1995 A | 1° dicembre | 1995 |
 | Cipro | 4 agosto | 2003 A | 4 novembre | 2003 |
-| Colombia<sup>*</sup> | 29 maggio | 2012 A | 29 agosto | 2012 |
+| Colombia* | 29 maggio | 2012 A | 29 agosto | 2012 |
 | Corea (Nord) | 3 luglio | 1996 | 3 ottobre | 1996 |
-| Corea (Sud)<sup>*</sup> | 10 gennaio | 2003 A | 10 aprile | 2003 |
+| Corea (Sud)* | 10 gennaio | 2003 A | 10 aprile | 2003 |
 | Croazia | 23 ottobre | 2003 A | 23 gennaio | 2004 |
 | Cuba | 26 settembre | 1995 A | 26 dicembre | 1995 |
-| Danimarca<sup>b</sup><sup>*</sup> | 10 novembre | 1995 | 13 febbraio | 1996 |
+| Danimarca* | 10 novembre | 1995 | 13 febbraio | 1996 |
 | Groenlandia | 11 ottobre | 2010 | 11 gennaio | 2011 |
+| Isole Faeröer | 13 gennaio | 2016 | 13 aprile | 2016 |
 | Egitto | 3 giugno | 2009 | 3 settembre | 2009 |
-| Estonia<sup>*</sup> | 18 agosto | 1998 A | 18 novembre | 1998 |
+| Emirati Arabi Uniti* | 28 settembre | 2021 A | 28 dicembre | 2021 |
+| Estonia* | 18 agosto | 1998 A | 18 novembre | 1998 |
 | Eswatini | 14 settembre | 1998 A | 14 dicembre | 1998 |
-| Filippine<sup>*</sup> | 25 aprile | 2012 A | 25 luglio | 2012 |
-| Finlandia<sup>*</sup> | 29 dicembre | 1995 | 1° aprile | 1996 |
-| Francia <sup>c</sup> | 7 agosto | 1997 | 7 novembre | 1997 |
-| Gambia | 18 settembre | 2015 A | 18 dicembre | 2015 |
-| Georgia<sup>*</sup> | 20 maggio | 1998 A | 20 agosto | 1998 |
+| Filippine* | 25 aprile | 2012 A | 25 luglio | 2012 |
+| Finlandia* | 29 dicembre | 1995 | 1° aprile | 1996 |
+| Francia <sup>b</sup> | 7 agosto | 1997 | 7 novembre | 1997 |
+| Gambia* | 18 settembre | 2015 A | 18 dicembre | 2015 |
+| Georgia* | 20 maggio | 1998 A | 20 agosto | 1998 |
 | Germania | 20 dicembre | 1995 | 20 marzo | 1996 |
-| Ghana<sup>*</sup> | 16 giugno | 2008 A | 16 settembre | 2008 |
-| Giappone<sup>*</sup> | 14 dicembre | 1999 A | 14 marzo | 2000 |
-| Grecia<sup>*</sup> | 10 maggio | 2000 A | 10 agosto | 2000 |
-| India<sup>*</sup> | 8 aprile | 2013 A | 8 luglio | 2013 |
-| Indonesia<sup>*</sup> | 2 ottobre | 2017 A | 2 gennaio | 2018 |
+| Ghana* | 16 giugno | 2008 A | 16 settembre | 2008 |
+| Giamaica* | 27 dicembre | 2021 A | 27 marzo | 2022 |
+| Giappone* | 14 dicembre | 1999 A | 14 marzo | 2000 |
+| Grecia* | 10 maggio | 2000 A | 10 agosto | 2000 |
+| India* | 8 aprile | 2013 A | 8 luglio | 2013 |
+| Indonesia* | 2 ottobre | 2017 A | 2 gennaio | 2018 |
 | Iran | 25 settembre | 2003 A | 25 dicembre | 2003 |
-| Irlanda<sup>*</sup> | 19 luglio | 2001 | 19 ottobre | 2001 |
-| Islanda<sup>*</sup> | 15 gennaio | 1997 A | 15 aprile | 1997 |
-| Israele<sup>*</sup> | 31 maggio | 2010 A | 1° settembre | 2010 |
-| Italia<sup>*</sup> | 17 gennaio | 2000 | 17 aprile | 2000 |
+| Irlanda* | 19 luglio | 2001 | 19 ottobre | 2001 |
+| Islanda* | 15 gennaio | 1997 A | 15 aprile | 1997 |
+| Israele* | 31 maggio | 2010 A | 1° settembre | 2010 |
+| Italia* | 17 gennaio | 2000 | 17 aprile | 2000 |
 | Kazakistan | 8 settembre | 2010 A | 8 dicembre | 2010 |
-| Kenya<sup>*</sup> | 26 marzo | 1998 A | 26 giugno | 1998 |
-| Kirghizistan<sup>*</sup> | 17 marzo | 2004 A | 17 giugno | 2004 |
-| Laos<sup>*</sup> | 7 dicembre | 2015 A | 7 marzo | 2016 |
+| Kenya* | 26 marzo | 1998 A | 26 giugno | 1998 |
+| Kirghizistan* | 17 marzo | 2004 A | 17 giugno | 2004 |
+| Laos* | 7 dicembre | 2015 A | 7 marzo | 2016 |
 | Lesotho | 12 novembre | 1998 A | 12 febbraio | 1999 |
 | Lettonia | 5 ottobre | 1999 A | 5 gennaio | 2000 |
 | Liberia | 11 settembre | 2009 A | 11 dicembre | 2009 |
 | Liechtenstein | 17 dicembre | 1997 | 17 marzo | 1998 |
-| Lituania<sup>*</sup> | 15 agosto | 1997 A | 15 novembre | 1997 |
-| Lussemburgo<sup>*</sup> | 1° gennaio | 1998 | 1° aprile | 1998 |
+| Lituania* | 15 agosto | 1997 A | 15 novembre | 1997 |
+| Lussemburgo* | 1° gennaio | 1998 | 1° aprile | 1998 |
 | Macedonia del Nord | 30 maggio | 2002 A | 30 agosto | 2002 |
-| Madagascar<sup>*</sup> | 28 gennaio | 2008 A | 28 aprile | 2008 |
-| Malawi | 25 settembre | 2018 A | 25 dicembre | 2018 |
-| Malaysia | 27 settembre | 2018 | 27 dicembre | 2018 |
-| Marocco | 8 luglio | 1999 | 8 ottobre | 1999 |
-| Messico<sup>*</sup> | 19 novembre | 2012 A | 19 febbraio | 2013 |
-| Moldova<sup>*</sup> | 1° settembre | 1997 A | 1° dicembre | 1997 |
+| Madagascar* | 28 gennaio | 2008 A | 28 aprile | 2008 |
+| Malawi* | 25 settembre | 2018 A | 25 dicembre | 2018 |
+| Malaysia* <sup>a</sup> | 27 settembre | 2019 A | 27 dicembre | 2019 |
+| Marocco* | 8 luglio | 1999 | 8 ottobre | 1999 |
+| Messico* | 19 novembre | 2012 A | 19 febbraio | 2013 |
+| Moldova* | 1° settembre | 1997 A | 1° dicembre | 1997 |
 | Monaco | 27 giugno | 1996 | 27 settembre | 1996 |
 | Mongolia | 16 marzo | 2001 | 16 giugno | 2001 |
 | Montenegro | 4 dicembre | 2006 S | 3 giugno | 2006 |
 | Mozambico | 7 luglio | 1998 A | 7 ottobre | 1998 |
-| Namibia<sup>*</sup> | 31 marzo | 2004 A | 30 giugno | 2004 |
-| Norvegia<sup>*</sup> | 29 dicembre | 1995 A | 29 marzo | 1996 |
-| Nuova Zelanda<sup>*</sup> | 10 settembre | 2012 A | 10 dicembre | 2012 |
-| Oman | 16 luglio | 2007 A | 16 ottobre | 2007 |
-| Organizzazione africana della propriétà intellettuale (OAPI) | 5 dicembre | 2014 A | 5 marzo | 2015 |
-| Paesi Bassi<sup>*</sup> | 28 novembre | 1997 | 1° aprile | 1998 |
+| Namibia | 31 marzo | 2004 A | 30 giugno | 2004 |
+| Norvegia* | 29 dicembre | 1995 A | 29 marzo | 1996 |
+| Nuova Zelanda* <sup>c</sup> | 10 settembre | 2012 A | 10 dicembre | 2012 |
+| Oman* | 16 luglio | 2007 A | 16 ottobre | 2007 |
+| Organizzazione africana della <br>propriétà intellettuale (OAPI)* | 5 dicembre | 2014 A | 5 marzo | 2015 |
+| Paesi Bassi* | 28 novembre | 1997 | 1° aprile | 1998 |
 | Curaçao | 28 gennaio | 2003 | 28 aprile | 2003 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 28 gennaio | 2003 | 28 aprile | 2003 |
+| Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 28 gennaio | 2003 | 28 aprile | 2003 |
 | Sint Maarten | 28 gennaio | 2003 | 28 aprile | 2003 |
-| Polonia<sup>*</sup> | 4 dicembre | 1996 A | 4 marzo | 1997 |
+| Pakistan* | 24 febbraio | 2021 A | 24 maggio | 2021 |
+| Polonia* | 4 dicembre | 1996 A | 4 marzo | 1997 |
 | Portogallo | 20 dicembre | 1996 | 20 marzo | 1997 |
-| Regno Unito<sup>*</sup> | 6 aprile | 1995 | 1° dicembre | 1995 |
-| Isola di Man<sup>*</sup> | 6 aprile | 1995 | 1° dicembre | 1995 |
+| Regno Unito* | 6 aprile | 1995 | 1° dicembre | 1995 |
+| Gibilterra | 1° ottobre | 2020 | 1° gennaio | 2021 |
+| Guernesey* | 1° ottobre | 2020 | 1° ottobre | 2021 |
+| Isola di Man* | 6 aprile | 1995 | 1° dicembre | 1995 |
 | Romania | 28 aprile | 1998 | 28 luglio | 1998 |
 | Ruanda | 17 maggio | 2013 A | 17 agosto | 2013 |
 | Russia | 10 marzo | 1997 | 10 giugno | 1997 |
-| Samoa | 4 dicembre | 2018 A | 4 marzo | 2019 |
-| San Marino<sup>*</sup> | 12 giugno | 2007 A | 12 settembre | 2007 |
+| Samoa* | 4 dicembre | 2018 A | 4 marzo | 2019 |
+| San Marino* | 12 giugno | 2007 A | 12 settembre | 2007 |
 | São Tomé e Príncipe | 8 settembre | 2008 A | 8 dicembre | 2008 |
 | Serbia | 17 novembre | 1997 | 17 febbraio | 1998 |
 | Sierra Leone | 28 settembre | 1999 A | 28 dicembre | 1999 |
-| Singapore<sup>*</sup> | 31 luglio | 2000 A | 31 ottobre | 2000 |
-| Siria<sup>*</sup> | 5 maggio | 2004 A | 5 agosto | 2004 |
-| Slovacchia<sup>*</sup> | 13 giugno | 1997 A | 13 settembre | 1997 |
+| Singapore* | 31 luglio | 2000 A | 31 ottobre | 2000 |
+| Siria* | 5 maggio | 2004 A | 5 agosto | 2004 |
+| Slovacchia* | 13 giugno | 1997 A | 13 settembre | 1997 |
 | Slovenia | 12 dicembre | 1997 A | 12 marzo | 1998 |
 | Spagna | 17 aprile | 1991 | 1° dicembre | 1995 |
-| Stati Uniti<sup>*</sup> | 2 agosto | 2003 A | 2 novembre | 2003 |
+| Stati Uniti* | 2 agosto | 2003 A | 2 novembre | 2003 |
 | Sudan | 16 novembre | 2009 A | 16 febbraio | 2010 |
-| Svezia<sup>*</sup> | 30 dicembre | 1994 | 1° dicembre | 1995 |
-| Svizzera<sup>*</sup> | 1° febbraio | 1997 | 1° maggio | 1997 |
-| Tagikistan<sup>*</sup> | 31 marzo | 2011 A | 30 giugno | 2011 |
-| Thailandia<sup>*</sup> | 7 agosto | 2017 A | 7 novembre | 2017 |
-| Tunisia | 16 luglio | 2013 A | 16 ottobre | 2013 |
-| Turchia<sup>*</sup> | 1° ottobre | 1998 A | 1° gennaio | 1999 |
-| Turkmenistan<sup>*</sup> | 28 giugno | 1999 A | 28 settembre | 1999 |
-| Ucraina<sup>*</sup> | 29 settembre | 2000 A | 29 dicembre | 2000 |
+| Svezia* | 30 dicembre | 1994 | 1° dicembre | 1995 |
+| Svizzera* | 1° febbraio | 1997 | 1° maggio | 1997 |
+| Tagikistan* | 31 marzo | 2011 A | 30 giugno | 2011 |
+| Thailandia* | 7 agosto | 2017 A | 7 novembre | 2017 |
+| Trinidad e Tobago* | 12 ottobre | 2020 A | 12 gennaio | 2021 |
+| Tunisia* | 16 luglio | 2013 A | 16 ottobre | 2013 |
+| Turchia* | 1° ottobre | 1998 A | 1° gennaio | 1999 |
+| Turkmenistan* | 28 giugno | 1999 A | 28 settembre | 1999 |
+| Ucraina* | 29 settembre | 2000 A | 29 dicembre | 2000 |
 | Ungheria | 3 luglio | 1997 | 3 ottobre | 1997 |
-| Unione euroepa<sup>*</sup> | 1° luglio | 2004 | 1° ottobre | 2004 |
-| Uzbekistan<sup>*</sup> | 27 settembre | 2006 A | 27 dicembre | 2006 |
-| Vietnam<sup>*</sup> | 11 aprile | 2006 A | 11 luglio | 2006 |
-| Zambia | 15 agosto | 2001 A | 15 novembre | 2001 |
-| Zimbabwe | 11 dicembre | 2014 A | 11 marzo | 2015 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
-| a Non applicabile alla Regione amministrativa speciale di Hong Kong e alla Regione amministrativa speciale di Macao. |  |  |  |  |
-| <sup>b</sup> Non applicabile né alle Isole Faeröer. |  |  |  |  |
-| c Applicabile ai dipartimenti e territori d’oltremare. |  |  |  |  |
+| Unione euroepa* | 1° luglio | 2004 | 1° ottobre | 2004 |
+| Uzbekistan* | 27 settembre | 2006 A | 27 dicembre | 2006 |
+| Vietnam* | 11 aprile | 2006 A | 11 luglio | 2006 |
+| Zambia* | 15 agosto | 2001 A | 15 novembre | 2001 |
+| Zimbabwe* | 11 dicembre | 2014 A | 11 marzo | 2015 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.<sup>a</sup> Non applicabile alla Regione amministrativa speciale di Hong Kong e alla Regione amministrativa speciale di Macao.<sup>b</sup> Applicabile ai dipartimenti e territori d’oltremare.<sup>c</sup> Il Prot. non si applica a Tokelau. |  |  |  |  |
 
 Riserve e dichiarazioni
 
