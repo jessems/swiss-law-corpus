@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protocole du 27 juin 1989 relatif à l'Arrangement de Madrid concernant l'enregistrement international des marques"
 lang: "fr"
-version: "2020-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20200714/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20200714-fr-xml-1.xml"
+version: "2022-05-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20220524/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20220524-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 1<sup>er</sup> février 199
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> mai 1997
 
-(Etat le 14 juillet 2020)
+(État le 24 mai 2022)
 
 # Liste des articles du Protocole
 
@@ -358,15 +358,15 @@ En ce qui concerne les parties contractantes, les finances de l’Union sont ré
 
 (Suivent les signatures)
 
-Champ d’application le 14 juillet 2020
+Champ d’application le 24 mai 2022
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 26 mars | 2008 A | 26 juin | 2018 |
 | Albanie | 30 avril | 2003 A | 30 juillet | 2003 |
-| Algérie | 31 juillet | 2015 A | 31 octobre | 2015 |
+| Algérie* | 31 juillet | 2015 A | 31 octobre | 2015 |
 | Allemagne | 20 décembre | 1995 | 20 mars | 1996 |
-| Antigua-et-Barbuda | 17 décembre | 1999 A | 17 mars | 2000 |
+| Antigua-et-Barbuda* | 17 décembre | 1999 A | 17 mars | 2000 |
 | Arménie* | 19 juillet | 2000 A | 19 octobre | 2000 |
 | Australie* | 11 avril | 2001 A | 11 juillet | 2001 |
 | Autriche | 13 janvier | 1999 | 13 avril | 1999 |
@@ -377,38 +377,44 @@ Champ d’application le 14 juillet 2020
 | Bhoutan | 4 mai | 2000 A | 4 août | 2000 |
 | Bosnie et Herzégovine | 27 octobre | 2008 A | 27 janvier | 2009 |
 | Botswana | 5 septembre | 2006 A | 5 décembre | 2006 |
-| Brésil | 2 juillet | 2019 A | 2 octobre | 2019 |
+| Brésil* | 2 juillet | 2019 A | 2 octobre | 2019 |
 | Brunéi* | 6 octobre | 2016 A | 6 janvier | 2017 |
 | Bulgarie* | 2 juillet | 2001 A | 2 octobre | 2001 |
-| Cambodge | 5 mars | 2015 A | 5 juin | 2015 |
-| Canada | 17 mars | 2019 A | 17 juin | 2019 |
+| Cambodge* | 5 mars | 2015 A | 5 juin | 2015 |
+| Canada* | 17 mars | 2019 A | 17 juin | 2019 |
+| Cap-Vert | 6 avril | 2022 A | 6 juillet | 2022 |
+| Chili* | 4 avril | 2022 A | 4 juillet | 2022 |
 | Chine* <sup>a</sup> | 1<sup>er</sup> septembre | 1995 A | 1<sup>er</sup> décembre | 1995 |
 | Chypre | 4 août | 2003 A | 4 novembre | 2003 |
-| Colombie<sup>*</sup> | 29 mai | 2012 A | 29 août | 2012 |
+| Colombie* | 29 mai | 2012 A | 29 août | 2012 |
 | Corée (Nord) | 3 juillet | 1996 | 3 octobre | 1996 |
 | Corée (Sud)* | 10 janvier | 2003 A | 10 avril | 2003 |
 | Croatie | 23 octobre | 2003 A | 23 janvier | 2004 |
 | Cuba | 26 septembre | 1995 A | 26 décembre | 1995 |
-| Danemark*<sup>b</sup> | 10 novembre | 1995 | 13 février | 1996 |
+| Danemark* | 10 novembre | 1995 | 13 février | 1996 |
+| Groenland | 11 octobre | 2010 | 11 janvier | 2011 |
+| Îles Féroé | 13 janvier | 2016 | 13 avril | 2016 |
 | Égypte | 3 juin | 2009 | 3 septembre | 2009 |
+| Émirats arabes unis* | 28 septembre | 2021 A | 28 décembre | 2021 |
 | Espagne | 17 avril | 1991 | 1<sup>er</sup> décembre | 1995 |
 | Estonie* | 18 août | 1998 A | 18 novembre | 1998 |
 | Eswatini | 14 septembre | 1998 A | 14 décembre | 1998 |
 | États-Unis* | 2 août | 2003 A | 2 novembre | 2003 |
 | Finlande* | 29 décembre | 1995 | 1<sup>er</sup> avril | 1996 |
-| France<sup>c</sup> | 7 août | 1997 | 7 novembre | 1997 |
-| Gambie | 18 septembre | 2015 A | 18 décembre | 2015 |
+| France<sup>b</sup> | 7 août | 1997 | 7 novembre | 1997 |
+| Gambie* | 18 septembre | 2015 A | 18 décembre | 2015 |
 | Géorgie* | 20 mai | 1998 A | 20 août | 1998 |
 | Ghana* | 16 juin | 2008 A | 16 septembre | 2008 |
 | Grèce* | 10 mai | 2000 A | 10 août | 2000 |
 | Hongrie | 3 juillet | 1997 | 3 octobre | 1997 |
-| Inde<sup>*</sup> | 8 avril | 2013 A | 8 juillet | 2013 |
+| Inde* | 8 avril | 2013 A | 8 juillet | 2013 |
 | Indonésie* | 2 octobre | 2017 A | 2 janvier | 2018 |
 | Iran | 25 septembre | 2003 A | 25 décembre | 2003 |
 | Irlande* | 19 juillet | 2001 | 19 octobre | 2001 |
 | Islande* | 15 janvier | 1997 A | 15 avril | 1997 |
 | Israël* | 31 mai | 2010 A | 1<sup>er</sup> septembre | 2010 |
 | Italie* | 17 janvier | 2000 | 17 avril | 2000 |
+| Jamaïque* | 27 décembre | 2021 A | 27 mars | 2022 |
 | Japon* | 14 décembre | 1999 A | 14 mars | 2000 |
 | Kazakhstan | 8 septembre | 2010 A | 8 décembre | 2010 |
 | Kenya* | 26 mars | 1998 A | 26 juin | 1998 |
@@ -422,36 +428,39 @@ Champ d’application le 14 juillet 2020
 | Luxembourg* | 1<sup>er</sup> janvier | 1998 | 1<sup>er</sup> avril | 1998 |
 | Macédoine du Nord | 30 mai | 2002 A | 30 août | 2002 |
 | Madagascar* | 28 janvier | 2008 A | 28 avril | 2008 |
-| Malaisie | 27 septembre | 2018 | 27 décembre | 2018 |
-| Malawi | 25 septembre | 2018 A | 25 décembre | 2018 |
-| Maroc | 8 juillet | 1999 | 8 octobre | 1999 |
-| Mexique<sup>*</sup> | 19 novembre | 2012 A | 19 février | 2013 |
+| Malaisie* | 27 septembre | 2018 A | 27 décembre | 2018 |
+| Malawi* | 25 septembre | 2018 A | 25 décembre | 2018 |
+| Maroc* | 8 juillet | 1999 | 8 octobre | 1999 |
+| Mexique* | 19 novembre | 2012 A | 19 février | 2013 |
 | Moldova* | 1<sup>er</sup> septembre | 1997 A | 1<sup>er</sup> décembre | 1997 |
 | Monaco | 27 juin | 1996 | 27 septembre | 1996 |
 | Mongolie | 16 mars | 2001 | 16 juin | 2001 |
 | Monténégro | 4 décembre | 2006 S | 3 juin | 2006 |
 | Mozambique | 7 juillet | 1998 A | 7 octobre | 1998 |
-| Namibie* | 31 mars | 2004 A | 30 juin | 2004 |
+| Namibie | 31 mars | 2004 A | 30 juin | 2004 |
 | Norvège* | 29 décembre | 1995 A | 29 mars | 1996 |
-| Nouvelle-Zélande<sup>*</sup> | 10 septembre | 2012 A | 10 décembre | 2012 |
-| Oman | 16 juillet | 2007 A | 16 octobre | 2007 |
-| Organisation africaine de la propriété intellectuelle (OAPI) | 5 décembre | 2014 A | 5 mars | 2015 |
+| Nouvelle-Zélande* <sup>c</sup> | 10 septembre | 2012 A | 10 décembre | 2012 |
+| Oman* | 16 juillet | 2007 A | 16 octobre | 2007 |
+| Organisation africaine de la propriété intellectuelle (OAPI)* | 5 décembre | 2014 A | 5 mars | 2015 |
 | Ouzbékistan* | 27 septembre | 2006 A | 27 décembre | 2006 |
+| Pakistan* | 24 février | 2021 A | 24 mai | 2021 |
 | Pays-Bas* | 28 novembre | 1997 | 1<sup>er</sup> avril | 1998 |
 | Curaçao | 28 janvier | 2003 | 28 avril | 2003 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 28 janvier | 2003 | 28 avril | 2003 |
-| [tab] Sint Maarten | 28 janvier | 2003 | 28 avril | 2003 |
-| Philippines<sup>*</sup> | 25 avril | 2012 A | 25 juillet | 2012 |
+| Partie caraïbe (Bonaire, Sint<br> Eustatius et Saba) | 28 janvier | 2003 | 28 avril | 2003 |
+| Sint Maarten | 28 janvier | 2003 | 28 avril | 2003 |
+| Philippines* | 25 avril | 2012 A | 25 juillet | 2012 |
 | Pologne* | 4 décembre | 1996 A | 4 mars | 1997 |
 | Portugal | 20 décembre | 1996 | 20 mars | 1997 |
 | République tchèque | 25 juin | 1996 A | 25 septembre | 1996 |
 | Roumanie | 28 avril | 1998 | 28 juillet | 1998 |
 | Royaume-Uni* | 6 avril | 1995 | 1<sup>er</sup> décembre | 1995 |
+| Gibraltar | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
+| Guernesey* | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> octobre | 2021 |
 | Île de Man* | 6 avril | 1995 | 1<sup>er</sup> décembre | 1995 |
 | Russie | 10 mars | 1997 | 10 juin | 1997 |
 | Rwanda | 17 mai | 2013 A | 17 août | 2013 |
 | Saint-Marin* | 12 juin | 2007 A | 12 septembre | 2007 |
-| Samoa | 4 décembre | 2018 A | 4 mars | 2019 |
+| Samoa* | 4 décembre | 2018 A | 4 mars | 2019 |
 | Sao Tomé-et-Principe | 8 septembre | 2008 A | 8 décembre | 2008 |
 | Serbie | 17 novembre | 1997 | 17 février | 1998 |
 | Sierra Leone | 28 septembre | 1999 A | 28 décembre | 1999 |
@@ -464,18 +473,16 @@ Champ d’application le 14 juillet 2020
 | Syrie* | 5 mai | 2004 A | 5 août | 2004 |
 | Tadjikistan* | 31 mars | 2011 A | 30 juin | 2011 |
 | Thaïlande* | 7 août | 2017 A | 7 novembre | 2017 |
-| Tunisie | 16 juillet | 2013 A | 16 octobre | 2013 |
+| Trinité-et-Tobago* | 12 octobre | 2020 A | 12 janvier | 2021 |
+| Tunisie* | 16 juillet | 2013 A | 16 octobre | 2013 |
 | Turkménistan* | 28 juin | 1999 A | 28 septembre | 1999 |
 | Turquie* | 1<sup>er</sup> octobre | 1998 A | 1<sup>er</sup> janvier | 1999 |
 | Ukraine* | 29 septembre | 2000 A | 29 décembre | 2000 |
 | Union européenne* | 1<sup>er</sup> juillet | 2004 A | 1<sup>er</sup> octobre | 2004 |
 | Vietnam* | 11 avril | 2006 A | 11 juillet | 2006 |
-| Zambie | 15 août | 2001 A | 15 novembre | 2001 |
-| Zimbabwe | 11 décembre | 2014 A | 11 mars | 2015 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| a Non applicable à la région administrative spéciale de Hong Kong et à la région administrative spéciale de Macao. |  |  |  |  |
-| <sup>b</sup>Non applicable aux Îles Féroé. |  |  |  |  |
-| c Applicable aux départements et territoires d’outre-mer. |  |  |  |  |
+| Zambie* | 15 août | 2001 A | 15 novembre | 2001 |
+| Zimbabwe* | 11 décembre | 2014 A | 11 mars | 2015 |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle (OMPI): www.wipo.int > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Non applicable à la région administrative spéciale de Hong Kong et à la région administrative spéciale de Macao.<sup>b</sup> Applicable aux départements et territoires d’outre-mer.<sup>c</sup> Le Protocole ne s’applique pas au Tokélaou. |  |  |  |  |
 
 Réserves et déclarations
 
