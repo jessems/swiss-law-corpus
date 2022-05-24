@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20220101-fr-xml-2.xml"
+version: "2022-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20220525/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20220525-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la République islamique d’Iran
 
-du 11 novembre 2015 (État le 1<sup>er</sup> janvier 2022)
+du 11 novembre 2015 (État le 25 mai 2022)
 
 Le Conseil fédéral suisse,
 
