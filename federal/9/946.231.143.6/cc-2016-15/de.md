@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Verordnung vom 11. November 2015 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-15-20220101-de-xml-2.xml"
+version: "2022-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20220525/de/xml/fedlex-data-admin-ch-eli-cc-2016-15-20220525-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber der <br>Islamischen Republik Iran
 
-vom 11. November 2015 (Stand am 1. Januar 2022)
+vom 11. November 2015 (Stand am 25. Mai 2022)
 
 Der Schweizerische Bundesrat,
 
