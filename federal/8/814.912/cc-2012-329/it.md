@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/329"
 title: "Ordinanza del 9 maggio 2012 sull'utilizzazione di organismi in sistemi chiusi (Ordinanza sull'impiego confinato, OIConf)"
 short: "OIConf"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2012-329-20200101-it-xml-1.xml"
+version: "2022-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20220526/it/xml/fedlex-data-admin-ch-eli-cc-2012-329-20220526-it-xml-8.xml"
 format: "akn"
 ---
 
 814.912
 
-Ordinanza<br>sull’utilizzazione di organismi in sistemi chiusi
+Ordinanza <br>sull’utilizzazione di organismi in sistemi chiusi
 
 (Ordinanza sull’impiego confinato, OIConf)
 
-del 9 maggio 2012 (Stato 1° gennaio 2020)
+del 9 maggio 2012 (Stato 26 maggio 2022)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 29*b* capoversi 2 e 3, 29*f*, 38 capoverso 3, 39 capoverso 1, <br>41 capoversi 2 e 3, 44 capoverso 3, 46 capoversi 2 e 3, 48 capoverso 2 e 59*b* <br>della legge del 7 ottobre 1983[^1] sulla protezione dell’ambiente (LPAmb);<br>visti gli articoli 10 capoverso 2, 14, 19, 20, 24 capoversi 2 e 3, 25 e 34 <br>della legge del 21 marzo 2003[^2] sull’ingegneria genetica (LIG)<br>visti gli articoli 26 capoversi 2 e 3, 29 e 78 capoverso 1 della legge del <br>28 settembre 2012[^3] sulle epidemie;<br>nonché in esecuzione degli articoli 8 lettere g, h ed l e 19 capoverso 4 della Convenzione del 5 giugno 1992[^4] sulla diversità biologica,[^5]
+visti gli articoli 29*b* capoversi 2 e 3, 29*f*, 38 capoverso 3, 39 capoverso 1, 41 capoversi 2 e 3, 44 capoverso 3, 46 capoversi 2 e 3, 48 capoverso 2 e 59*b* della legge del 7 ottobre 1983[^1] sulla protezione dell’ambiente (LPAmb);<br>visti gli articoli 10 capoverso 2, 14, 19, 20, 24 capoversi 2 e 3, 25 e 34 della legge del 21 marzo 2003[^2] sull’ingegneria genetica (LIG) <br>visti gli articoli 26 capoversi 2 e 3, 29 e 78 capoverso 1 della legge del 28 settembre 2012[^3] sulle epidemie; <br>nonché in esecuzione degli articoli 8 lettere g, h ed l e 19 capoverso 4 della Convenzione del 5 giugno 1992[^4] sulla diversità biologica,[^5]
 
 ordina:
 
@@ -47,25 +47,25 @@ Lo scopo della presente ordinanza è di proteggere l’uomo, gli animali e l’a
 La presente ordinanza non si applica all’utilizzazione di organismi:
 
 - a. conformemente all’ordinanza del 20 settembre 2013[^10] sulle sperimentazioni cliniche nella ricerca umana;
-- b. per l’uso proprio di dispositivi medici per la diagnostica in vitro la cui dispensazione in virtù dell’articolo 17 capoverso 3 dell’ordinanza del 17 ottobre 2001[^11] relativa ai dispositivi medici è autorizzata.[^12]
+- b.[^11] per l’uso proprio di dispositivi la cui dispensazione in virtù degli articoli 61 capoverso 3 o 84 dell’ordinanza del 4 maggio 2022 relativa ai dispositivi medico-diagnostici in vitro è autorizzata.[^12]
 
 ###### Art. 3 Definizioni
 
 Ai sensi della presente ordinanza s’intende per:
 
-- a. *organismi*: entità biologiche cellulari o non cellulari capaci di moltiplicarsi o di trasmettere materiale genetico, in particolare animali, piante e microrganismi; sono loro equiparati anche le miscele, gli oggetti e i prodotti che contengono tali entità;
-- b. *microrganismi*: entità microbiologiche, in particolare batteri, alghe, funghi, protozoi, virus e viroidi; sono loro equiparati le colture cellulari, i prioni e il materiale genetico biologicamente attivo;
+- a. *organismi**:* entità biologiche cellulari o non cellulari capaci di moltiplicarsi o di trasmettere materiale genetico, in particolare animali, piante e microrganismi; sono loro equiparati anche le miscele, gli oggetti e i prodotti che contengono tali entità;
+- b. *microrganismi**:* entità microbiologiche, in particolare batteri, alghe, funghi, protozoi, virus e viroidi; sono loro equiparati le colture cellulari, i prioni e il materiale genetico biologicamente attivo;
 - c. *piccoli invertebrati:* artropodi, anellidi, nematodi e platelminti;
-- d. *organismi geneticamente modificati*: organismi il cui materiale genetico è stato modificato con tecniche di modificazione genetica secondo l’allegato 1 in un modo non riscontrabile in condizioni naturali in seguito a incrocio o a ricombinazione naturale, nonché organismi patogeni o alloctoni che sono nel contempo geneticamente modificati;
-- e. *organismi patogeni*: organismi che possono causare malattie nell’uomo, negli animali e nelle piante addomesticati, nella flora e nella fauna selvatiche o in altri organismi, nonché organismi alloctoni che sono nel contempo patogeni;
+- d. *organismi geneticamente modificati**:* organismi il cui materiale genetico è stato modificato con tecniche di modificazione genetica secondo l’allegato 1 in un modo non riscontrabile in condizioni naturali in seguito a incrocio o a ricombinazione naturale, nonché organismi patogeni o alloctoni che sono nel contempo geneticamente modificati;
+- e. *organismi patogeni:* organismi che possono causare malattie nell’uomo, negli animali e nelle piante addomesticati, nella flora e nella fauna selvatiche o in altri organismi, nonché organismi alloctoni che sono nel contempo patogeni;
 - f.
-  *organismi alloctoni*: organismi di una specie, sottospecie o unità tassonomica inferiore se:
+  *organismi alloctoni:* organismi di una specie, sottospecie o unità tassonomica inferiore se:
   - 1. la loro area di diffusione naturale non comprende né la Svizzera né gli altri Stati membri dell’AELS e i Paesi membri dell’UE (senza territori d’oltremare), e
   - 2. non sono stati coltivati per un’utilizzazione nell’agricoltura o nell’orticoltura produttiva, al punto tale da ridurne le capacità di sopravvivenza in natura;
 - g. *organismi alloctoni invasivi:* organismi alloctoni che, notoriamente o presumibilmente, possono diffondersi in Svizzera e raggiungere una densità di popolazione tale da pregiudicare la diversità biologica e la sua utilizzazione sostenibile o mettere in pericolo l’uomo, gli animali o l’ambiente;
-- h. *sistema chiuso*: installazione che, mediante barriere fisiche o mediante una combinazione di barriere fisiche e barriere chimiche o biologiche, limita o impedisce il contatto degli organismi con l’uomo o con l’ambiente;
-- i. *utilizzazione*: qualsiasi attività intenzionale con organismi, in particolare l’impiego, la lavorazione, la moltiplicazione, la modificazione, la rilevazione, il trasporto, il deposito o lo smaltimento;
-- j.[^13] *utilizzazione indebita*: utilizzazione di organismi soggetti a impiego confinato che in maniera illecita e dolosa mette in pericolo o pregiudica l’uomo, gli animali e l’ambiente o la diversità biologica e la sua utilizzazione sostenibile.
+- h. *sistema chiuso**:* installazione che, mediante barriere fisiche o mediante una combinazione di barriere fisiche e barriere chimiche o biologiche, limita o impedisce il contatto degli organismi con l’uomo o con l’ambiente;
+- i. *utilizzazione**:* qualsiasi attività intenzionale con organismi, in particolare l’impiego, la lavorazione, la moltiplicazione, la modificazione, la rilevazione, il trasporto, il deposito o lo smaltimento;
+- j.[^13] *utilizzazione indebita:* utilizzazione di organismi soggetti a impiego confinato che in maniera illecita e dolosa mette in pericolo o pregiudica l’uomo, gli animali e l’ambiente o la diversità biologica e la sua utilizzazione sostenibile.
 
 # Capitolo 2: Esigenze relative all’utilizzazione di organismi in sistemi chiusi
 
@@ -297,7 +297,7 @@ Per le decisioni necessarie nel quadro delle attività soggette all’obbligo di
 Per servizi specializzati s’intendono:
 
 - a. per tutte le attività: l’UFSP, l’UFAM, la Commissione federale d’etica per la biotecnologia nel settore non umano (CENU), il servizio specializzato designato dal Cantone nonché, su sua richiesta, la Segreteria di Stato dell’economia (SECO);
-- b. per le attività delle classi 2-4: l’Istituto nazionale svizzero di assicurazione contro gli infortuni (SUVA);
+- b. per le attività delle classi 2–4: l’Istituto nazionale svizzero di assicurazione contro gli infortuni (SUVA);
 - c. per le attività delle classi 3 e 4 e per le domande secondo l’articolo 12 capoverso 3 lettera a: la CFSB;
 - d. per le attività con organismi patogeni per gli animali: l’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^30];
 - e. per le attività con organismi fitopatogeni e alloctoni soggetti a impiego confinato: l’Ufficio federale dell’agricoltura (UFAG).
@@ -752,12 +752,13 @@ Tabella
 
 Legenda:
 
-- P significa che la misura è necessaria per le attività di produzione.
-- L significa che la misura è necessaria per tutte le altre attività di laboratorio.
-- G significa che la misura è necessaria per le attività in serre.
-- V significa che la misura è necessaria per le attività in impianti con animali.
-- [ ] significa che la misura è necessaria per il settore di attività tra parentesi, ma può essere modificata, sostituita o tralasciata con l’approvazione dell’Ufficio federale competente.
-- – significa che la misura corrispondente non è necessaria.
+| P | significa che la misura è necessaria per le attività di produzione. |
+|---|---|
+| L | significa che la misura è necessaria per tutte le altre attività di laboratorio. |
+| G | significa che la misura è necessaria per le attività in serre. |
+| V | significa che la misura è necessaria per le attività in impianti con animali. |
+| [ ] | significa che la misura è necessaria per il settore di attività tra parentesi, ma può essere modificata, sostituita o tralasciata con l’approvazione dell’Ufficio federale competente. |
+| – | significa che la misura corrispondente non è necessaria. |
 
 BSM II/III significa banco di lavoro di sicurezza microbiologica della classe II/III.
 
@@ -771,7 +772,7 @@ Filtro HEPA significa «High Efficiency Particulate Air Filter» (sistema di fil
 | 2 | Accesso limitato al settore di lavoro | – – – – | P L G V | P L G V | P L G V |
 | 3 | Locali in cui sono tenuti gli animali separati da porte che possono essere bloccate | – – – V solo in impianti con vertebrati | – – – V solo in impianti con vertebrati | – – – V | – – – V |
 | 4 | Accesso al settore di lavoro attraverso una camera di separazione (locale separato) La parte interna della camera di separazione deve essere divisa dalla parte esterna da un vestiario e, di preferenza, da porte che possono essere chiuse a chiave | – – – – | – – – – | [P] [L] [G] [V] | P L G V porte della camera di separazione bloccate da ambo le parti |
-| 5 | Locale docce nella camera di separazione | – – – – | – – – – | P L G V secondo il rischio è possi-bile rinunciare a tale misura sen-za l’autorizza-zione dell’Uffi-cio federale competente | [P] [L] [G] [V] |
+| 5 | Locale docce nella camera di separazione | – – – – | – – – – | P L G V secondo il rischio è possi-bile rinunciare a tale misura senza l’autorizzazione dell’Ufficio federale competente | [P] [L] [G] [V] |
 | 6 | Kit di decontaminazione personale nel settore di lavoro | – – – – | P L G V | P L G V | P L G V |
 | 7 | Finestre o altri dispositivi per l’osservazione del settore di lavoro | – – – – | – – – – | [P] [L] [G] [V] | P L G V |
 | 8 | Segnalazioni di pericolo biologico | – – – – | P L G V | P L G V | P L G V |
@@ -790,7 +791,7 @@ Filtro HEPA significa «High Efficiency Particulate Air Filter» (sistema di fil
 | 20 | Settore di lavoro con proprio equipaggiamento completo | – – – – | – – – – | [P] [L] [G] [V] | P L G V |
 | 21 | Banco di lavoro di sicurezza microbiologica (BSM) in caso di lavoro con microrganismi | – – – – | [P] [L] [G] [V] | P L G V | P L G V BSM III con sistema di introduzione ed estrazione o BSM II con protezione totale; previa autorizzazione dell’Ufficio federale competente è possibile rinunciare alla protezione totale in caso di attività con organismi patogeni per piante e animali |
 | 22 | Misure contro la propagazione di aerosol | – – – – | P L G V ridurre al minimo la propagazione di aerosol | P L G V impedire la propagazione di aerosol | P L G V impedire la propagazione di aerosol |
-| 23 | ... |  |  |  |  |
+| 23 | … |  |  |  |  |
 | 24 | Sistemi di detenzione degli animali adatti alla specie (p. es. gabbie), facilmente decontaminabili | – – – V lavabili | – – – V decontaminabili | – – – V decontaminabili | – – – V decontaminabili |
 | 25 | Isolatori muniti di filtro (isolatore = contenitore trasparente nel quale gli animali sono tenuti all’interno o all’esterno di una gabbia) o locali isolati (per animali di grossa taglia) | – – – – | – – – [V] | – – – V | – – – V |
 | 26 | Requisiti relativi alla sigillatura dei sistemi chiusi primari | – – – – | P – – – ridurre al minimo la fuoriuscita di organismi | P – – – impedire la fuoriuscita di organismi | P – – – impedire la fuoriuscita di organismi |
@@ -801,7 +802,7 @@ Filtro HEPA significa «High Efficiency Particulate Air Filter» (sistema di fil
 | 30 | Inattivazione di microrganismi nell’acqua di scarico dei bacini di lavaggio, delle condotte e delle docce | – – – – | – – – – | [P] [L] [G] [V] | P L G V |
 | 31 | Fuoriuscita di acque di scarico contaminate | – – [G] – ridurre al minimo | – – [G] – ridurre al minimo | – – G – impedire | – – G – impedire |
 | 32 | Fuoriuscita di parti riproduttive di piante attraverso l’aria o vettori | – – [G] – ridurre al minimo | – – [G] – ridurre al minimo | – – G – impedire | – – G – impedire |
-| 33 | ... |  |  |  |  |
+| 33 | … |  |  |  |  |
 | 34 | Inattivazione di grandi quantità di terreno di coltura prima del prelievo dai recipienti di coltura | – – – – | P – – – | P – – – | P – – – |
 | 35 | Ridurre al minimo o impedire la fuoriuscita di organismi durante il trasporto all’interno dell’azienda tra un settore di lavoro e l’altro | P L G V ridurre al minimo | P L G V ridurre al minimo | P L G V impedire | P L G V impedire |
 | 36 | Inattivazione di microrganismi nel materiale contaminato, nei rifiuti e sugli apparecchi contaminati, di animali e piante e di liquidi di processo per le attività di produzione «P» | P L G V smaltimento innocuo; inattivazione di microrganismi geneticamente modificati in loco o smaltimento come rifiuti speciali; i metodi di inattivazione sono consentiti se ne è comprovata l’efficacia | [P] [L] [G] [V] l’autoclave nell’edificio può avvenire all’esterno previa autorizzazione dell’Ufficio federale competente; altri metodi di inattivazione equivalenti sono consentiti se ne è comprovata l’efficacia; possono essere smaltiti come rifiuti speciali: a. il materiale contaminato, le carcasse di animali e i campioni diagnostici; b. le colture solide, previa autorizzazione dell’Ufficio federale competente | [P] [L] [G] [V] l’autoclave nel settore di lavoro può avvenire altrove nell’edificio previa autorizzazione dell’Ufficio federale competente; altri metodi di inattivazione equivalenti sono consentiti se convalidati; l’autoclave può essere tralasciata previa autorizzazione dell’Ufficio federale competente. | P L G V inattivazione e autoclave ad attraversamento nel settore di lavoro |
@@ -821,7 +822,7 @@ Allegato 5
 
 # Modifica del diritto vigente
 
-...[^46]
+…[^46]
 
 [^1]: RS 814.01
 [^2]: RS 814.91
@@ -833,7 +834,7 @@ Allegato 5
 [^8]: Nuovo testo giusta il n. III 2 dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
 [^9]: RS 832.321
 [^10]: RS 810.305
-[^11]: RS 812.213
+[^11]: Nuovo testo giusta l’all. 5 n. 2 dell’O del 4 mag. 2022 relativa ai dispositivi medico-diagnostici in vitro, in vigore dal 26 mag. 2022 (RU 2022 291).
 [^12]: Nuovo testo giusta il n. I dell’O del 27 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3131).
 [^13]: Introdotta dal n. I dell’O del 27 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3131).
 [^14]: RS 814.911
@@ -860,10 +861,10 @@ Allegato 5
 [^35]: Introdotto dal n. I dell’O del 27 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3131).
 [^36]: RS 172.041.1
 [^37]: RS 172.010.1
-[^38]: [RU 1999 2783, 2003 4793 n. I 3, 2006 4705 n. II 82, 2007 4477 n. IV 35, 2008 4377 all. 5 n. 6]
+[^38]: [RU 1999 2783; 2003 4793 n. I 3; 2006 4705 n. II 82; 2007 4477 n. IV 35; 2008 4377 all. 5 n. 6]
 [^39]: [RU 2001 2878]
 [^40]: Introdotto dal n. 4 dell’all. 8 all’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
-[^41]: RU 2010 6167, 2011 3331, 2012 6385, 2014 4009, 2015 4567, 2016 2445 3215, 2017 6141, 2018 2041
+[^41]: RU 2010 6167; 2011 3331; 2012 6385; 2014 4009; 2015 4567; 2016 2445, 3215; 2017 6141; 2018 2041
 [^42]: RS 916.401
 [^43]: RS 455.1
 [^44]: RS 455.1

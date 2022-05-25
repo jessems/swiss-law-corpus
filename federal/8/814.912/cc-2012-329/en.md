@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/329"
 title: "Ordinance of 9 May 2012 on Handling Organisms in Contained Systems (Containment Ordinance, ContainO)"
 short: "ContainO"
 lang: "en"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20200101/en/xml/fedlex-data-admin-ch-eli-cc-2012-329-20200101-en-xml-1.xml"
+version: "2022-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20220526/en/xml/fedlex-data-admin-ch-eli-cc-2012-329-20220526-en-xml-8.xml"
 format: "akn"
 ---
 
@@ -18,13 +18,13 @@ Ordinance<br>on Handling Organisms in Contained Systems
 
 (Containment Ordinance, ContainO)
 
-of 9 May 2012 (Status as of 1 January 2020)
+of 9 May 2012 (Status as of 26 May 2022)
 
 The Swiss Federal Council,
 
-on the basis of Articles 29*b* paragraphs 2 and 3, 29*f*, 38 paragraph 3, 39 paragraph 1, <br>41 paragraphs 2 and 3, 44 paragraph 3, 46 paragraphs 2 and 3, 48 paragraph 2 and 59*b*of the Environmental Protection Act of 7 October 1983<sup>[^1]</sup> (EPA), <br>and Articles 10 paragraph 2, 14, 19, 20, 24 paragraphs 2 and 3, 25 and 34 of the Gene Technology Act of 21 March 2003[^2] (GTA), <br>on Articles 26 paragraphs 2 and 3, 29 and 78 paragraph 1 of the Epidemics Act of 28 September 2012[^3]
+on the basis of Articles 29*b* paragraphs 2 and 3, 29*f*, 38 paragraph 3, 39 paragraph 1, 41 paragraphs 2 and 3, 44 paragraph 3, 46 paragraphs 2 and 3, 48 paragraph 2 and 59*b*of the Environmental Protection Act of 7 October 1983[^1] (EPA), <br>and Articles 10 paragraph 2, 14, 19, 20, 24 paragraphs 2 and 3, 25 and 34 of the Gene Technology Act of 21 March 2003[^2] (GTA), <br>on Articles 26 paragraphs 2 and 3, 29 and 78 paragraph 1 of the Epidemics Act of 28 September 2012[^3]
 
-and in implementation of Article 8 letters g, h and l and Article 19 paragraph 4 <br>of the Convention of 5 June 1992[^4] on Biological Diversity,[^5]
+and in implementation of Articles 8 letters g, h and l and 19 paragraph 4 of the Convention of 5 June 1992[^4] on Biological Diversity,[^5]
 
 ordains:
 
@@ -51,7 +51,7 @@ This Ordinance is intended to protect human beings, animals and the environment,
 This Ordinance does not apply to the handling of organisms:
 
 - a. in accordance with the Ordinance of 20 September 2013[^10] on Clinical Trials in Human Research;
-- b. in the case of personal use of medical devices for the purposes of in-vitro diagnostics, the dispensing of which is authorised in accordance with Article 17 paragraph 3 of the Medical Devices Ordinance of 17 October 2001[^11].[^12]
+- b.[^11] in the case of personal use of devices the supply of which is authorised in accordance with Article 61 paragraph 3 or Article 84 of the Ordinance of 4 May 2022[^12] on In Vitro Diagnostic Medical Devices.[^13]
 
 ###### Art. 3 Definitions
 
@@ -69,7 +69,7 @@ In this Ordinance:
 - g. *invasive alien organisms* means alien organisms of which it is known or must be assumed that they will spread in Switzerland and could achieve such a high population density that biological diversity or its sustainable use could be harmed or human beings, animals and the environment could be endangered;
 - h. *contained system* means a system that uses physical barriers or a combination of physical and chemical or biological barriers to limit or prevent contact between organisms and people or the environment;
 - i. *handling* means any deliberate activity involving organisms, and in particular use, processing, propagation, modification, detection, transport, storage or disposal;
-- j.[^13] *improper use* means the handling of organisms subject to a containment obligation which illegally and intentionally endangers or harms humans, animals, the environment or biological diversity and their sustainable use.
+- j.[^14] *improper use* means the handling of organisms subject to a containment obligation which illegally and intentionally endangers or harms humans, animals, the environment or biological diversity and their sustainable use.
 
 # Chapter 2 Requirements for Handling Organisms in Contained Systems
 
@@ -84,7 +84,7 @@ Any person handling organisms in contained systems must take all due care to ens
 - a. cannot endanger people, animals or the environment;
 - b. do not harm biological diversity or its sustainable use.
 
-<sup>2</sup> The relevant regulations and the distributor's instructions and recommendations must be observed.
+<sup>2</sup> The relevant regulations and the distributor’s instructions and recommendations must be observed.
 
 <sup>3</sup> Compliance with the duty of care must be clearly documented. The documentation must be retained for ten years following the conclusion of the activity and must be made available on request to the enforcement authorities.
 
@@ -92,21 +92,21 @@ Any person handling organisms in contained systems must take all due care to ens
 
 <sup>1</sup>
 
-The following organisms must be handled only in contained systems unless they may be handled in the environment in accordance with the Release Ordinance of 10 September 2008,[^14] the Plant Protection Products Ordinance of 12 May 2010[^15] or the Biocidal Products Ordinance of 18 May 2005[^16]:
+The following organisms must be handled only in contained systems unless they may be handled in the environment in accordance with the Release Ordinance of 10 September 2008[^15], the Plant Protection Products Ordinance of 12 May 2010[^16] or the Biocidal Products Ordinance of 18 May 2005[^17]:
 
 - a. genetically modified organisms;
 - b. pathogenic organisms;
-- c.[^17]
+- c.[^18]
   organisms subject to a containment obligation:
   - 1. alien small invertebrates,
   - 2. invasive alien organisms as defined in Annex 2 of the Release Ordinance, and
-  - 3. harmful organisms that are considered particularly dangerous in accordance with the Ordinance issued by the Federal Department of Economic Affairs, Education and Research and the Federal Department of the Environment, Transport, Energy and Communications based on Articles 4 paragraph 3, 24 paragraph 2 and 29 paragraph 2 of the Plant Health Ordinance of 31 October 2018[^18], and organisms that are considered potential quarantine organisms in accordance with the Ordinance issued by the Federal Office for Agriculture (FOAG) and the Federal Office for the Environment (FOEN) based on Article 5 paragraph 2 of the Plant Health Ordinance.
+  - 3. harmful organisms that are considered particularly dangerous in accordance with the Ordinance issued by the Federal Department of Economic Affairs, Education and Research and the Federal Department of the Environment, Transport, Energy and Communications based on Articles 4 paragraph 3, 24 paragraph 2 and 29 paragraph 2 of the Plant Health Ordinance of 31 October 2018[^19], and organisms that are considered potential quarantine organisms in accordance with the Ordinance issued by the Federal Office for Agriculture (FOAG) and the Federal Office for the Environment (FOEN) based on Article 5 paragraph 2 of the Plant Health Ordinance.
 
 <sup>2</sup> Any person who handles organisms in contained systems must first determine and assess the risk of the occurrence of the organisms (allocate the organisms to a group) and thereafter determine and assess the risk due to the planned activities with the organisms (classify the activities).
 
 <sup>3</sup> Any person who handles genetically modified animals and plants in contained systems must first ensure by weighing the interests in accordance with Article 8 GTA that the dignity of living beings is respected.
 
-###### Art. 5a[^19] Primary detection outside contained systems
+###### Art. 5a[^20] Primary detection outside contained systems
 
 <sup>1</sup>
 
@@ -121,9 +121,9 @@ Where a pathogenic organism with the potential to do considerable harm naturally
 
 Detection as defined in paragraph 1 is only permissible if carried out by employees of the following competent authorities who possess the requisite specialist expertise:
 
-- a. the cantonal emergency services for B-incidents in accordance with Article 3 letter e of the Ordinance of 29 April[^20] on Microbiological Laboratories;
-- b. the competent veterinary authorities responsible for measures to combat disease in accordance with Article 63 of the Epizootic Diseases Ordinance of 27 June 1995[^21];
-- c. the federal or cantonal plant protection services responsible for preventive measures in accordance with Article 10, for monitoring in accordance with Article 18 and for surveying in accordance with Article 19 of the Plant Health Ordinance of 31 October 2018[^22] (PHO);
+- a. the cantonal emergency services for B-incidents in accordance with Article 3 letter e of the Ordinance of 29 April 2015[^21] on Microbiological Laboratories;
+- b. the competent veterinary authorities responsible for measures to combat disease in accordance with Article 63 of the Epizootic Diseases Ordinance of 27 June 1995[^22] (TSV);
+- c. the federal or cantonal plant protection services responsible for preventive measures in accordance with Article 10, for monitoring in accordance with Article 18 and for surveying in accordance with Article 19 of the Plant Health Ordinance of 31 October 2018[^23] (PHO);
 - d. the establishments authorised in accordance with Article 76 PHO to conduct assessments in accordance with Article 84 PHO.
 
 ###### Art. 6 Grouping of organisms
@@ -156,7 +156,7 @@ In order to assess the risks determined, the planned activity must be allocated 
 
 <sup>3</sup> The risk must be determined and assessed again if the activity is modified or significant new findings are made.
 
-<sup>4</sup> In activities where employees may be exposed to microorganisms, the risk determination and assessment in accordance with this Ordinance may be combined with the risk assessment in accordance with Articles 5–7 of the Ordinance of 25 August 1999[^23] on the Protection of Employees from Dangerous Organisms.
+<sup>4</sup> In activities where employees may be exposed to microorganisms, the risk determination and assessment in accordance with this Ordinance may be combined with the risk assessment in accordance with Articles 5–7 of the Ordinance of 25 August 1999[^24] on the Protection of Employees from Dangerous Organisms.
 
 ## Section 2 Requirements for Handling Genetically Modified or Pathogenic Organisms or Alien Organisms subject to a Containment Obligation
 
@@ -172,7 +172,7 @@ In order to assess the risks determined, the planned activity must be allocated 
 
 <sup>2</sup> Any technical or administrative change in the notified activity or its termination must be notified.
 
-<sup>3</sup> If an authorisation is required under Article 49 paragraph 2 of the Epizootic Diseases Ordinance of 27 June 1995[^24] (EzDO), this must be obtained before starting the activity.
+<sup>3</sup> If an authorisation is required under Article 49 paragraph 2 TSV[^25], this must be obtained before starting the activity.
 
 ###### Art. 10 Authorisation of activities in Classes 3 and 4
 
@@ -188,7 +188,7 @@ In order to assess the risks determined, the planned activity must be allocated 
 
 <sup>2</sup> Notifications and authorisation applications must include the information listed in Annex 3. In the information, procedures and methods related in their nature, extent and purpose may be summarised.
 
-<sup>3</sup> The information must be entered directly into the ECOGEN electronic database (Art. 27*a*).[^25]
+<sup>3</sup> The information must be entered directly into the ECOGEN electronic database (Art. 27*a*).[^26]
 
 ###### Art. 12 Safety measures
 
@@ -199,7 +199,7 @@ Any person involved in the contained handling of genetically modified or pathoge
 - a. ensure in the case of activities in Classes 1 and 2 that any escape by these organisms is limited to the extent that human beings, animals and the environment as well as biological diversity and its sustainable use cannot be endangered;
 - b. ensure in the case of activities in Classes 3 and 4 that these organisms cannot escape.
 
-<sup>2</sup> The general safety measures listed in Annex 4 and the special safety measures required according to the type and class of activity must be taken, and an operational safety concept must be devised which takes appropriate account of whether organisms could potentially be put to improper use. The safety measures taken must take account of the risk determined in the individual case and the state of the art of safety technology.[^26]
+<sup>2</sup> The general safety measures listed in Annex 4 and the special safety measures required according to the type and class of activity must be taken, and an operational safety concept must be devised which takes appropriate account of whether organisms could potentially be put to improper use. The safety measures taken must take account of the risk determined in the individual case and the state of the art of safety technology.[^27]
 
 <sup>3</sup>
 
@@ -259,7 +259,7 @@ The specialist agency appointed by the canton must be informed immediately in th
 
 - a. organisms that should have been prevented from escaping into the environment under Article 12 paragraph 1 have done so;
 - b. there was a genuine risk of organisms being released into the environment in the course of activities in Classes 3 and 4; or
-- c.[^27] there is a strong suspicion of improper use.
+- c.[^28] there is a strong suspicion of improper use.
 
 <sup>2</sup> The cantons shall inform the competent federal office of any reported incidents.
 
@@ -275,12 +275,12 @@ The specialist agency appointed by the canton must be informed immediately in th
 
 The Coordination Centre has the following administrative duties:
 
-- a. it accepts notifications and authorisation applications under Articles 8–12 as well as notifications under the Ordinance of 25 August 1999[^28] on the Protection of Employees from Dangerous Organisms;
+- a. it accepts notifications and authorisation applications under Articles 8–12 as well as notifications under the Ordinance of 25 August 1999[^29] on the Protection of Employees from Dangerous Organisms;
 - b. it examines the notifications and authorisation applications, requests any missing information within 20 days and confirms to the person filing the notification or application that the document is complete;
 - c. it forwards complete notifications and authorisation applications to the competent federal office (Art. 18 para. 1) for a decision and to the specialist agencies (Art. 18 para. 2) for an opinion;
 - d. it gives notice of receipt of notifications and authorisation applications in the Official Federal Gazette and makes these notifications and authorisation applications available for public inspection unless they are confidential;
 - e. it monitors progress in processing the notifications and authorisation applications received;
-- f.[^29] it maintains the ECOGEN electronic database (Art. 27*a*);
+- f.[^30] it maintains the ECOGEN electronic database (Art. 27*a*);
 - g. it maintains a register of notified and authorised activities and makes this information, and the results of surveys under Article 27, publicly accessible via automated information and communications services unless they concern confidential information;
 - h.
   it is the information and advice centre for enquiries about:
@@ -306,12 +306,12 @@ The following are the specialist agencies:
 - a. for all activities, the FOPH, the FOEN, the Federal Ethics Committee on Non-Human Biotechnology (ECNH), the specialist agency appointed by the canton, and, at its request, the State Secretariat for Economic Affairs (SECO);
 - b. for activities in Classes 2‒4, the Swiss National Accident Insurance Fund (SUVA);
 - c. for activities in Classes 3 and 4 and applications under Article 12 paragraph 3 letter a, the SECB;
-- d. for activities with organisms pathogenic to animals, the Federal Food Safety and Veterinary Office (FSVO)[^30];
+- d. for activities with organisms pathogenic to animals, the Federal Food Safety and Veterinary Office (FSVO)[^31];
 - e. for activities with organisms pathogenic to plants and alien organisms subject to a containment obligation, the Federal Office for Agriculture (FOAG).
 
 <sup>3</sup> If the FOPH, the FOEN, the FOAG or the FSVO are the specialist agencies, the competent federal office decides with their consent in cases where the matter in question relates to compliance with the legislation enforced by these agencies.
 
-<sup>4</sup> In the case of activities with highly contagious epizootic diseases under Article 2 EzDO[^31] that are intended to be carried out outside the Institute for Virology and Immunology (IVI) [^32], the competent federal office coordinates its decision with that of the FSVO under Article 49 paragraph 2 EzDO.
+<sup>4</sup> In the case of activities with highly contagious epizootic diseases under Article 2 TSV[^32] that are intended to be carried out outside the Institute for Virology and Immunology (IVI)[^33], the competent federal office coordinates its decision with that of the FSVO under Article 49 paragraph 2 EzDO.
 
 ###### Art. 19 Notification procedure
 
@@ -319,7 +319,7 @@ The following are the specialist agencies:
 
 <sup>2</sup> The competent federal office may prohibit the activity entirely or in part if there is reason to assume that the requirements of Articles 4–7 have not been met. It communicates its decision within 90 days of confirmation of its completeness to the notifying person, the specialist agencies, and the Federal Coordination Centre for Biotechnology.
 
-<sup>3</sup> If the competent federal office fails to issue a decision within the said period, Class 1 activities subject to notification and changes to Class 2 activities of which the office has already been notified are deemed to be in compliance with this Ordinance, unless this is contradicted by substantial new findings.[^33]
+<sup>3</sup> If the competent federal office fails to issue a decision within the said period, Class 1 activities subject to notification and changes to Class 2 activities of which the office has already been notified are deemed to be in compliance with this Ordinance, unless this is contradicted by substantial new findings.[^34]
 
 ###### Art. 20 Authorisation procedure
 
@@ -383,7 +383,7 @@ The responsibility for monitoring the transport of genetically modified or patho
 
 ## Section 4 Obtaining, Processing and Confidentiality of Data
 
-###### Art. 26[^34] Lists of classified organisms
+###### Art. 26[^35] Lists of classified organisms
 
 <sup>1</sup> The FOEN maintains with consent of the FOPH, SECO, FSVO, FOAG and SUVA and after consulting the SECB a publicly accessible, non-conclusive list in which organisms are classified in one of the four groups according to the criteria in Annex 2.1.
 
@@ -395,7 +395,7 @@ The responsibility for monitoring the transport of genetically modified or patho
 
 The FOEN and the FOPH may carry out surveys of all activities involving genetically modified, pathogenic and alien organisms in contained systems, in particular as to the type and number of and time schedule for these activities.
 
-###### Art. 27a[^35] ECOGEN electronic database
+###### Art. 27a[^36] ECOGEN electronic database
 
 <sup>1</sup>
 
@@ -447,7 +447,7 @@ The following information shall always be accessible to the public:
 
 <sup>1</sup> Any person who causes the Federal Coordination Centre for Biotechnology, the FOEN or the FOPH to provide a service or the offices to issue a ruling under this Ordinance must pay a fee.
 
-<sup>2</sup> Unless this Ordinance contains special regulations, the provisions of the General Fees Ordinance of 8 September 2004[^36]apply.
+<sup>2</sup> Unless this Ordinance contains special regulations, the provisions of the General Fees Ordinance of 8 September 2004[^37] apply.
 
 ###### Art. 30 Level of fees
 
@@ -469,7 +469,7 @@ The following information shall always be accessible to the public:
 
 Outlays are the costs additionally incurred for an individual service, and in particular:
 
-- a. remuneration for members of extra-parliamentary committees under the Government and Administration Organisation Ordinance of 25 November 1998[^37];
+- a. remuneration for members of extra-parliamentary committees under the Government and Administration Organisation Ordinance of 25 November 1998[^38];
 - b. costs incurred in gathering evidence, conducting scientific investigations or special examinations or obtaining documents;
 - c. costs of work that the Federal Coordination Centre for Biotechnology, the FOEN or the FOPH arranges to be carried out by third parties.
 
@@ -487,8 +487,8 @@ Outlays are the costs additionally incurred for an individual service, and in pa
 
 The following ordinances are repealed:
 
-- 1. Containment Ordinance of 25 August 1999[^38];
-- 2. Ordinance of 15 October 2001[^39] on Fees for Services under the Containment Ordinance.
+- 1. Containment Ordinance of 25 August 1999[^39];
+- 2. Ordinance of 15 October 2001[^40] on Fees for Services under the Containment Ordinance.
 
 ###### Art. 34 Amendment of Current Legislation
 
@@ -504,9 +504,9 @@ The amendment of current legislation is regulated in Annex 5.
 
 <sup>4</sup> Activities with alien organisms subject to a containment obligation may only be carried out without a notification or an authorisation application for one year from the date on which this Ordinance comes into force.
 
-###### Art. 35a[^40] Transitional provision to the Amendment of 31 October 2018
+###### Art. 35a[^41] Transitional provision to the Amendment of 31 October 2018
 
-The duty to contain particularly dangerous plants as listed in Annex 6 of the Plant Protection Ordinance of 27 October 2010[^41] in accordance with Article 5 paragraph 1 letter c applies until 31 December 2023.
+The duty to contain particularly dangerous plants as listed in Annex 6 of the Plant Protection Ordinance of 27 October 2010[^42] in accordance with Article 5 paragraph 1 letter c applies until 31 December 2023.
 
 ###### Art. 36 Commencement
 
@@ -673,7 +673,7 @@ In order to determine the risk arising from planned activities with organisms in
 
 <sup>4</sup> When Group 4 organisms are processed, the activity should in most cases be assigned to Class 4. However, if a primary diagnostics of Group 4 organisms from non-inactivated clinical material is performed by direct or indirect methods without replication, this activity may be assigned to Class 3. Where further testing is carried out using the same source material containing Group 4 organisms, this activity must in all cases be assigned to Class 4.
 
-<sup>5</sup> Primary diagnosis of Group 3 organisms that are pathogenic to animals may in exceptional cases and in accordance with Article 49 para. 2 EzDO[^42] be assigned to Class 2 if it can be assumed that there is a high probability that no pathogen organisms are present in the samples.
+<sup>5</sup> Primary diagnosis of Group 3 organisms that are pathogenic to animals may in exceptional cases and in accordance with Article 49 para. 2 TSV[^43] be assigned to Class 2 if it can be assumed that there is a high probability that no pathogen organisms are present in the samples.
 
 Annex 3
 
@@ -690,7 +690,7 @@ The global notification under Article 8 includes the following information:
 - a. the names and postal addresses of the establishment, of the persons responsible for the activities and the persons responsible for monitoring biological safety;
 - b. the location and type of the installations where the activities are carried out;
 - c. confirmation that in these installations Class 1 activities with genetically modified organisms are carried out;
-- d. confirmation that a weighing of interests under Article 8 GTA has been carried out for activities with genetically modified animals covered by the Animal Protection Ordinance of 23 April 2008[^43].
+- d. confirmation that a weighing of interests under Article 8 GTA has been carried out for activities with genetically modified animals covered by the Animal Protection Ordinance of 23 April 2008[^44].
 
 Annex 3.2
 
@@ -709,7 +709,7 @@ Annex 3.2
 - c. The duration the activities;
 - d. The location and type of the installation;
 - e. Confirmation of the guarantee of liability for activities with genetically modified and pathogenic organisms of Classes 3 and 4 (Art. 13);
-- f. Confirmation that a weighing of interests under Article 8 GTA has been carried out for activities with genetically modified animals covered by the Animal Protection Ordinance of 23 April 2008[^44].
+- f. Confirmation that a weighing of interests under Article 8 GTA has been carried out for activities with genetically modified animals covered by the Animal Protection Ordinance of 23 April 2008[^45].
 
 ## 3 Technical information
 
@@ -735,7 +735,7 @@ The following safety measures apply to all species and classes of activity:
 - b. Compliance with the operational safety concept and the related operating instructions and codes of conduct;
 - c. Employment of at least one person to monitor biological safety and prevent the improper use of organisms; the person must have sufficient knowledge of and competence in both technical matters and safety issues to carry out his or her duties; the tasks include in particular preparing, updating and implementing the safety concept, informing, advising and training staff, verifying compliance with biosafety rules and communicating with the authorities in relation to notifications, authorisation applications, safety measures and the safety concept;
 - d. Employment of a sufficient number of staff adequately trained on security issues;
-- e. Compliance with the principles of good microbiological practice in accordance with Annex 3 number 1 paragraph 1 of the Ordinance of 25 August 1999[^45] on the Protection of Employees from Dangerous Organisms, including the provision of washing and decontamination facilities for the staff;
+- e. Compliance with the principles of good microbiological practice in accordance with Annex 3 number 1 paragraph 1 of the Ordinance of 25 August 1999[^46] on the Protection of Employees from Dangerous Organisms, including the provision of washing and decontamination facilities for the staff;
 - f. Appropriate inspections and maintenance of the monitoring measures and the equipment;
 - g. If required, testing for the occurrence of viable forms of the organisms used outside the primary physical barriers;
 - h. Use of suitable storage facilities for equipment and materials that could be contaminated;
@@ -745,7 +745,7 @@ The following safety measures apply to all species and classes of activity:
 
 ## 2 Special safety measures
 
-### 2.1 Activities with genetically modified<br>or pathogenic organisms
+### 2.1 Activities with genetically modified or pathogenic organisms
 
 Depending on the nature and class of the activity, special safety measures that go beyond the general safety measures must be taken which:
 
@@ -759,17 +759,13 @@ Table
 
 Key
 
-P means that the measure is required for production activities.
-
-L means that the measure is required for all other laboratory activities.
-
-G means that the measure is required for activities in greenhouses.
-
-V means that the measure is required for activities in installations with animals.
-
-[ ] means that the measure is required for the field of activity in brackets, but may be modified, replaced or omitted with the authorisation of the competent federal office.
-
-– means that the relevant measure is not required.
+| P | means that the measure is required for production activities. |
+|---|---|
+| L | means that the measure is required for all other laboratory activities. |
+| G | means that the measure is required for activities in greenhouses. |
+| V | means that the measure is required for activities in installations with animals. |
+| [ ] | means that the measure is required for the field of activity in brackets, but may be modified, replaced or omitted with the authorisation of the competent federal office. |
+| – | means that the relevant measure is not required. |
 
 MSC II/III means the Class II/III microbiological safety cabinet.
 
@@ -791,7 +787,7 @@ HEPA filter means High Efficiency Particulate Air Filter
 | 10 | Rooms with easily cleanable walls | – – – – | – – – – | P L G V | P L G V |
 | 11 | Work area sealed so that fumigation is possible | – – – – | [P] – – – | [P] [L] [G] [V] | P L G V |
 | 12 | Work area under negative air pressure with respect to the immediate surroundings | – – – – | – – – – | [P] [L] [G] [V] | P L G V |
-| 13 | Air supply to the work area <br>via HEPA filter | – – – – | – – – – | [P] – – – | [P] [L] [G] [V] |
+| 13 | Air supply to the work area via HEPA filter | – – – – | – – – – | [P] – – – | [P] [L] [G] [V] |
 | 14 | Exhaust air outlet from the work area via HEPA filter | – – – – | – – – – | P [L] [G] [V] | P L G V For viruses that are not retained by HEPA filters, additional measures are required. |
 | 15 | Microorganisms must be held in a primary contained system that physically separates the process from the rest of the work area. This primary contained system must be entirely within the work area. | – – – – | P – – – | P – – – | P – – – |
 | 16 | The work area must be constructed so that a release of the entire contents of the primary contained system can be captured and retained. | P – – – | P – – – | P – – – | P – – – |
@@ -802,21 +798,21 @@ HEPA filter means High Efficiency Particulate Air Filter
 | 20 | Work area with complete, independent equipment | – – – – | – – – – | [P] [L] [G] [V] | P L G V |
 | 21 | Microbiological safety cabinet (MSC) when working with microorganisms | – – – – | [P] [L] [G] [V] | P L G V | P L G V MSC III including airlock entry and exit system or MSC II with full protection; full protection may be omitted for activities with animal and plant pathogens if authorised by the competent federal office |
 | 22 | Measures against aerosol formation and dissemination | – – – – | P L G V Minimise aerosol dissemination | P L G V Prevent aerosol dissemination | P L G V Prevent aerosol dissemination |
-| 23 | ... |  |  |  |  |
-| 24 | For the animal species concerned, suitable systems for keeping animals (e.g. cages), that are easily decontaminated | – – – V Washable | – – – V Decontaminable | – – – V Decontaminable | – – – V Decontaminable |
+| 23 | … |  |  |  |  |
+| 24 | For the animal species concerned, suitable systems for keeping animals (e. g. cages), that are easily decontaminated | – – – V Washable | – – – V Decontaminable | – – – V Decontaminable | – – – V Decontaminable |
 | 25 | Filter on isolation chambers (Isolation chamber = transparent container in which the animal is kept when inside or outside a cage) or isolation rooms (for large animals) | – – – – | – – – [V] | – – – V | – – – V |
 | 26 | Requirements for seals on primary contained systems | – – – – | P – – – Minimise any escape of organisms | P – – – Prevent any escape of organisms | P – – – Prevent any escape of organisms |
 |  | Work Organisation |  |  |  |  |
 | 27 | Suitable clothing for the work area | P L G V For laboratory activities: laboratory clothing | P L G V For laboratory activities: laboratory clothing | P L G V Suitable protective clothing and, if applicable, shoes | P L G V Change all clothing and shoes before entering or leaving |
 | 28 | Personal safety equipment Personal safety measures must be adapted to the activity and the organisms used. | P L G V | P L G V | P L G V | P L G V |
-| 29 | Regular disinfection <br>of the workplaces | – – – – | P L G V | P L G V | P L G V |
+| 29 | Regular disinfection of the workplaces | – – – – | P L G V | P L G V | P L G V |
 | 30 | Inactivation of microorganisms in the outflow of sinks, pipes and showers | – – – – | – – – – | [P] [L] [G] [V] | P L G V |
 | 31 | Escape of contaminated waste water | – – [G] – Minimise | – – [G] – Minimise | – – G – Prevent | – – G – Prevent |
 | 32 | Escape of reproductive plant parts in the air or via vectors | – – [G] – Minimise | – – [G] – Minimise | – – G – Prevent | – – G – Prevent |
-| 33 | ... |  |  |  |  |
+| 33 | … |  |  |  |  |
 | 34 | Inactivation of large volumes of culture medium prior to its removal from the primary contained system | – – – – | P – – – | P – – – | P – – – |
 | 35 | Minimise or prevent the escape of organisms during internal transport between various work areas | P L G V Minimise | P L G V Minimise | P L G V Prevent | P L G V Prevent |
-| 36 | Inactivation of the microorganisms in contaminated material, in waste and on contaminated apparatus, from animals, plants and process fluid in production activities ‘P’. | P L G V Harmless disposal; inactivation of genetically modified microorganisms on site or disposal as hazardous waste; Deactivation methods are permissible if their effectiveness is proven. | [P] [L] [G] [V] Autoclaving in the building, may take place outside the building if approval given by the federal office responsible; other equivalent deactivation methods are permissible if their effectiveness is proven; may be disposed of as hazardous waste: a. contaminated material, animal cadavers, diagnostic samples; b. solid cultures, if approval given by the federal office responsible | [P] [L] [G] [V] Autoclaving in the work area, may take place elsewhere in the building if approval given by the federal office responsible; other equivalent deactivation methods are permissible if validated; the autoclave may be omitted if approval given by the federal office responsible. | P L G V Deactivation and pass-through autoclave in work area |
+| 36 | Inactivation of the microorganisms in contaminated material, in waste and on contaminated apparatus, from animals, plants and process fluid in production activities ’P’. | P L G V Harmless disposal; inactivation of genetically modified microorganisms on site or disposal as hazardous waste; Deactivation methods are permissible if their effectiveness is proven. | [P] [L] [G] [V] Autoclaving in the building, may take place outside the building if approval given by the federal office responsible; other equivalent deactivation methods are permissible if their effectiveness is proven; may be disposed of as hazardous waste: a. contaminated material, animal cadavers, diagnostic samples; b. solid cultures, if approval given by the federal office responsible | [P] [L] [G] [V] Autoclaving in the work area, may take place elsewhere in the building if approval given by the federal office responsible; other equivalent deactivation methods are permissible if validated; the autoclave may be omitted if approval given by the federal office responsible. | P L G V Deactivation and pass-through autoclave in work area |
 
 ### 2.2 Activities with alien organisms subject to a containment obligation
 
@@ -833,7 +829,7 @@ Annex 5
 
 # Amendment of Current Legislation
 
-...[^46]
+…[^47]
 
 [^1]: SR 814.01
 [^2]: SR 814.91
@@ -845,39 +841,40 @@ Annex 5
 [^8]: Amended by No III 2 of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
 [^9]: SR 832.321
 [^10]: SR 810.305
-[^11]: SR 812.213
-[^12]: Amended by No I of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
+[^11]: Amended by Annex 5 No 2 of the O of 4 May 2022 on In Vitro Diagnostic Medical Devices, in force since 26 May 2022 (AS 2022 291).
+[^12]: SR 812.219
 [^13]: Amended by No I of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
-[^14]: SR 814.911
-[^15]: SR 916.161
-[^16]: SR 813.12
-[^17]: Amended by Annex 8 No 4 of the Plant Health Ordinance of 31 October 2018, in force since 1 Jan. 2020 (AS 2018 4209).
-[^18]: SR 916.20
-[^19]: Inserted by No I of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
-[^20]: SR 818.101.32
-[^21]: SR 916.401
-[^22]: SR 916.20
-[^23]: SR 832.321
-[^24]: SR 916.401
-[^25]: Amended by No I of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
+[^14]: Inserted by No I of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
+[^15]: SR 814.911
+[^16]: SR 916.161
+[^17]: SR 813.12
+[^18]: Amended by Annex 8 No 4 of the Plant Health Ordinance of 31 Oct. 2018, in force since 1 Jan. 2020 (AS 2018 4209).
+[^19]: SR 916.20
+[^20]: Inserted by No I of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
+[^21]: SR 818.101.32
+[^22]: SR 916.401
+[^23]: SR 916.20
+[^24]: SR 832.321
+[^25]: SR 916.401
 [^26]: Amended by No I of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
-[^27]: Inserted by No I of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
-[^28]: SR 832.321
-[^29]: Amended by No I of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
-[^30]: The name of the federal office was changed on 1 Jan. 2014 in accordance with Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937). The change has been made throughout the text.
-[^31]: SR 916.401
-[^32]: The name of this administrative unit was modified in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (SR 170.512.1) on 1 May 2013.
-[^33]: Amended by No I of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
+[^27]: Amended by No I of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
+[^28]: Inserted by No I of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
+[^29]: SR 832.321
+[^30]: Amended by No I of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
+[^31]: The name of the federal office was changed on 1 Jan. 2014 in accordance with Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937). The change has been made throughout the text.
+[^32]: SR 916.401
+[^33]: The name of this administrative unit was modified in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (SR 170.512.1) on 1 May 2013.
 [^34]: Amended by No I of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
-[^35]: Inserted by No I of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
-[^36]: SR 172.041.1
-[^37]: SR 172.010.1
-[^38]: [AS 1999 2783, 2003 4793 No I 3, 2006 4705 No II 82, 2007 4477 No IV 35, 2008 4377 Annex 5 No 6]
-[^39]: [AS 2001 2878]
-[^40]: Inserted by Annex 8 No 4 of the Plant Health Ordinance of 31 Oct. 2018, in force since 1 Jan. 2020 (AS 2018 4209).
-[^41]: AS 2010 6167, 2011 3331, 2012 6385, 2014 4009, 2015 4567, 2016 2445 3215, 2017 6141, 2018 2041
-[^42]: SR 916.401
-[^43]: SR 455.1
+[^35]: Amended by No I of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
+[^36]: Inserted by No I of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
+[^37]: SR 172.041.1
+[^38]: SR 172.010.1
+[^39]: [AS 1999 2783; 2003 4793 No I 3; 2006 4705 No II 82; 2007 4477 No IV 35; 2008 4377 Annex 5 No 6]
+[^40]: [AS 2001 2878]
+[^41]: Inserted by Annex 8 No 4 of the Plant Health Ordinance of 31 Oct. 2018, in force since 1 Jan. 2020 (AS 2018 4209).
+[^42]: AS 2010 6167; 2011 3331; 2012 6385; 2014 4009; 2015 4567; 2016 2445, 3215; 2017 6141; 2018 2041
+[^43]: SR 916.401
 [^44]: SR 455.1
-[^45]: SR 832.321
-[^46]: These amendments may be consulted under AS 2012 2777.
+[^45]: SR 455.1
+[^46]: SR 832.321
+[^47]: These amendments may be consulted under AS 2012 2777.
