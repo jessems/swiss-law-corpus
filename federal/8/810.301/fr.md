@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/642"
 title: "Ordonnance du 20 septembre 2013 relative à la recherche sur l'être humain à l'exception des essais cliniques (Ordonnance relative à la recherche sur l'être humain, ORH)"
 short: "ORH"
 lang: "fr"
-version: "2021-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20210526/fr/xml/fedlex-data-admin-ch-eli-cc-2013-642-20210526-fr-xml-1.xml"
+version: "2022-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20220526/fr/xml/fedlex-data-admin-ch-eli-cc-2013-642-20220526-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à la recherche sur l’être humain à l’exception des
 
 (Ordonnance relative à la recherche sur l’être humain, ORH)
 
-du 20 septembre 2013 (Etat le 26 mai 2021)
+du 20 septembre 2013 (Etat le 26 mai 2022)
 
 Le Conseil fédéral suisse,
 
@@ -99,7 +99,10 @@ Les risques et les contraintes inhérents au prélèvement de matériel biologiq
 - c. le prélèvement ou le recueil de substances corporelles sans mesures invasives (notamment l’échantillon de salive, d’urine ou de selles);
 - d. les frottis;
 - e. les tomographies à résonance magnétique sans produit de contraste, les échographies et les électrogrammes;
-- f.[^3] les examens au moyen de dispositifs médicaux visés à l’art. 3 de l’ordonnance du 1<sup>er</sup> juillet 2020 sur les dispositifs médicaux[^4] pourvus d’un marquage de conformité sans produit de contraste ou au moyen de médicaments autorisés susceptibles d’émettre des rayonnements ionisants, dans la mesure où la dose efficace est inférieure à 5 mSv par projet de recherche et par personne examinée.
+- f.[^3]
+  les examens au moyen de rayonnements ionisants, dans la mesure où la dose efficace est inférieure à 5 mSv par projet de recherche et par personne examinée et où:
+  - 1. les médicaments utilisés à cet effet sont autorisés ou dispensés d’une autorisation, ou
+  - 2. les dispositifs au sens de l’art. 1 de l’ordonnance du 1<sup>er</sup> juillet 2020 sur les dispositifs médicaux[^4] sont pourvus d’un marquage de conformité et aucun produit de contraste n’est utilisé.
 
 ###### Art. 8 Information
 
@@ -564,7 +567,7 @@ Les dispositions suivantes sont applicables par analogie:
 - a. pour le dépôt de la demande, l’art. 14;
 - b. pour la procédure et les délais, l’art. 16;
 - c. pour les projets de recherche multicentriques, la procédure selon l’art. 17;
-- c. pour les obligations en matière d’annonce, l’art. 36.
+- d. pour les obligations en matière d’annonce, l’art. 36.
 
 # Chapitre 6 Dispositions finales
 
@@ -703,7 +706,7 @@ Annexe 2
 
 [^1]: RS 810.30
 [^2]: RS 810.305
-[^3]: Nouvelle teneur selon l’annexe 2 ch. 1 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
+[^3]: Nouvelle teneur selon l’annexe 2 ch. 1 de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
 [^4]: RS 812.213
 [^5]: RS 810.305
 [^6]: RS 810.305

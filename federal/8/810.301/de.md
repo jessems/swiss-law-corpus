@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/642"
 title: "Verordnung vom 20. September 2013 über die Humanforschung mit Ausnahme der klinischen Versuche (Humanforschungsverordnung, HFV)"
 short: "HFV"
 lang: "de"
-version: "2021-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20210526/de/xml/fedlex-data-admin-ch-eli-cc-2013-642-20210526-de-xml-1.xml"
+version: "2022-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20220526/de/xml/fedlex-data-admin-ch-eli-cc-2013-642-20220526-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Humanforschung mit Ausnahme <br>der klinischen Versuche
 
 (Humanforschungsverordnung, HFV)
 
-vom 20. September 2013 (Stand am 26. Mai 2021)
+vom 20. September 2013 (Stand am 26. Mai 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -99,7 +99,10 @@ Die Entnahme biologischen Materials oder die Erhebung gesundheitsbezogener Perso
 - c. die Entnahme oder Abgabe von Körpersubstanzen ohne invasive Massnahmen (insbesondere Speichel-, Urin- und Stuhlproben);
 - d. Abstriche;
 - e. Magnetresonanztomographien ohne Kontrastmittel, Ultraschalluntersuchungen oder Elektrogramme;
-- f.[^3] Untersuchungen mit Medizinprodukten nach Artikel 3 der Medizinprodukteverordnung vom 1. Juli 2020[^4], die ein Konformitätskennzeichen aufweisen und ohne Kontrastmittel angewendet werden, und Untersuchungen mit zugelassenen Arzneimitteln, die ionisierende Strahlen aussenden können, sofern die effektive Dosis unter 5 mSv pro Forschungsprojekt und teilnehmender Person liegt.
+- f.[^3]
+  Untersuchungen mit ionisierender Strahlung, sofern die effektive Dosis unter 5 mSv pro Forschungsprojekt und teilnehmender Person liegt und:
+  - 1. die dazu angewendeten Arzneimittel zugelassen oder zulassungsbefreit sind, oder
+  - 2. die Produkte nach Artikel 1 der Medizinprodukteverordnung vom 1. Juli 2020[^4] ein Konformitätskennzeichen aufweisen und kein Kontrastmittel angewendet wird.
 
 ###### Art. 8 Aufklärung
 
@@ -703,7 +706,7 @@ Anhang 2
 
 [^1]: SR 810.30
 [^2]: SR 810.305
-[^3]: Fassung gemäss Anhang 2 Ziff. 1 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033).
+[^3]: Fassung gemäss Anhang 2 Ziff. 1 der V vom 4. Mai 2022, in Kraft seit 26. Mai 2022 (AS 2022 294).
 [^4]: SR 812.213
 [^5]: SR 810.305
 [^6]: SR 810.305
