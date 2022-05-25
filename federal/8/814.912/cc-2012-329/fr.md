@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/329"
 title: "Ordonnance du 9 mai 2012 sur l'utilisation des organismes en milieu confiné (Ordonnance sur l'utilisation confinée, OUC)"
 short: "OUC"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-329-20200101-fr-xml-1.xml"
+version: "2022-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20220526/fr/xml/fedlex-data-admin-ch-eli-cc-2012-329-20220526-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur l’utilisation des organismes en milieu confiné
 
 (Ordonnance sur l’utilisation confinée, OUC)
 
-du 9 mai 2012 (Etat le 1<sup>er</sup> janvier 2020)
+du 9 mai 2012 (État le 26 mai 2022)
 
 *Le Conseil fédéral suisse,*
 
-vu les art. 29*b,*al. 2 et 3, 29*f*, 38, al. 3, 39, al. 1, 41, al. 2 et 3, 44, al. 3, 46, al. 2 et 3, 48, al. 2, et 59*b* de la loi du 7 octobre 1983 sur la protection de l’environnement (LPE)[^1],<br>vu les art. 10, al. 2, 14, 19, 20, 24, al. 2 et 3, 25, et 34 de la loi du 21 mars 2003 <br>sur le génie génétique (LGG)[^2],<br>vu les art. 26*,*al. 2 et 3, 29 et 78, al. 1, de la loi du 28 septembre 2012 <br>sur les épidémies[^3],<br>en exécution des art. 8, let. g, h et l, et 19, al. 4, de la Convention <br>du 5 juin 1992 sur la diversité biologique[^4],[^5]
+vu les art. 29*b*, al. 2 et 3, 29*f*, 38, al. 3, 39, al. 1, 41, al. 2 et 3, 44, al. 3, 46, al. 2 et 3, 48, al. 2, et 59*b* de la loi du 7 octobre 1983 sur la protection de l’environnement (LPE)[^1], <br>vu les art. 10, al. 2, 14, 19, 20, 24, al. 2 et 3, 25, et 34 de la loi du 21 mars 2003 sur le génie génétique (LGG)[^2], <br>vu les art. 26*,*al. 2 et 3, 29 et 78, al. 1, de la loi du 28 septembre 2012 sur les épidémies[^3], <br>en exécution des art. 8, let. g, h et l, et 19, al. 4, de la Convention du 5 juin 1992 sur la diversité biologique[^4],[^5]
 
 arrête:
 
@@ -47,7 +47,7 @@ La présente ordonnance a pour but de protéger l’être humain, les animaux et
 La présente ordonnance ne s’applique pas à l’utilisation d’organismes:
 
 - a. au sens de l’ordonnance du 20 septembre 2013 sur les essais cliniques[^10];
-- b. dans le cadre d’un usage personnel de dispositifs médicaux destinés au diagnostic *in vitro* dont la remise est autorisée en vertu de l’art. 17, al. 3, de l’ordonnance du 17 octobre 2001 sur les dispositifs médicaux[^11].[^12]
+- b.[^11] dans le cadre d’un usage personnel de dispositifs dont la remise est autorisée en vertu de l’art. 61, al. 3, ou 84 de l’ordonnance du 4 mai 2022 sur les dispositifs médicaux de diagnostic in vitro.[^12]
 
 ###### Art. 3 Définitions
 
@@ -120,7 +120,7 @@ La détection au sens de l’al. 1 n’est autorisée que pour les collaborateur
 - a. les services cantonaux d’intervention en cas d’événements B au sens de l’art. 3, let. e, de l’ordonnance du 29 avril 2015 sur les laboratoires de microbiologie[^20];
 - b. les organes de la police des épizooties en cas de mesures de lutte au sens de l’art. 63 de l’ordonnance du 27 juin 1995 sur les épizooties[^21];
 - c. les services phytosanitaires fédéraux ou cantonaux en cas de mesures de précaution au sens de l’art. 10, de surveillance au sens de l’art. 18 ou d’enquête au sens de l’art. 19 de l’ordonnance du 31 octobre 2018 sur la santé des végétaux (OSaVé)[^22];
-- d. les entreprises agréées en vertu de l’art. 76 OSaVé en cas d’examens au sens de l’art. 84 de celle-ci.
+- d. les entreprises agréées en vertu de l’art. 76 OSaVé en cas d’examens au sens de l’art. 84 de celle‑ci.
 
 ###### Art. 6 Attribution des organismes à des groupes
 
@@ -154,7 +154,7 @@ Pour évaluer le risque étudié, on attribuera l’activité prévue à l’une
 
 <sup>4</sup> Lorsque l’activité peut exposer les travailleurs à des microorganismes, l’étude et l’évaluation du risque au sens de la présente ordonnance peuvent être combinées à l’évaluation du risque au sens des art. 5 à 7 de l’ordonnance du 25 août 1999 sur la protection des travailleurs contre les risques liés aux microorganismes[^23].
 
-## Section 2 Exigences relatives à l’utilisation d’organismes génétiquement modifiés, d’organismes pathogènes ou d’organismes exotiques soumis<br>au confinement obligatoire
+## Section 2 Exigences relatives à l’utilisation d’organismes génétiquement modifiés, d’organismes pathogènes ou d’organismes exotiques soumis au confinement obligatoire
 
 ###### Art. 8 Notification des activités de classe 1
 
@@ -327,7 +327,7 @@ Sont considérés comme services spécialisés:
 
 <sup>4</sup> Il transmet sa décision au requérant, aux services spécialisés ainsi qu’au Bureau de biotechnologie de la Confédération.
 
-###### Art. 21 Autorisation de modifier, de remplacer ou d’omettre certaines<br>mesures de sécurité particulières
+###### Art. 21 Autorisation de modifier, de remplacer ou d’omettre certaines mesures de sécurité particulières
 
 <sup>1</sup> L’office fédéral compétent délivre, dans les 90 jours qui suivent la confirmation que le dossier est complet, l’autorisation de déroger à certaines mesures de sécurité particulières si les conditions (art. 12, al. 3, let. a) sont remplies. Pour ce faire, il tient compte des avis émis par les services spécialisés.
 
@@ -449,11 +449,11 @@ Les informations suivantes sont dans tous les cas accessibles au public:
 
 <sup>1</sup> Il est perçu les émoluments suivants:
 
-|  |  |  |  | Francs |
-|---|---|---|---|---|
-|  | a. | examen des notifications au sens de l’art. 19 |  | 100–2000 |
-|  | b. | examen des demandes d’autorisation au sens de l’art. 20 |  | 300–4000 |
-|  | c. | examen des demandes d’autorisation au sens de l’art. 21 |  | 100–4000 |
+|  | Francs |
+|---|---|
+| a. examen des notifications au sens de l’art. 19 | 100–2000 |
+| b. examen des demandes d’autorisation au sens de l’art. 20 | 300–4000 |
+| c. examen des demandes d’autorisation au sens de l’art. 21 | 100–4000 |
 
 <sup>2</sup> L’émolument est calculé en fonction du travail fourni. Si le travail fourni est exceptionnellement important, l’émolument peut être augmenté de 50 % au plus.
 
@@ -679,7 +679,7 @@ Annexe 3
 
 Annexe 3.1
 
-# Informations requises pour la notification globale d’activités<br>de classe 1 impliquant des organismes génétiquement modifiés
+# Informations requises pour la notification globale d’activités de classe 1 impliquant des organismes génétiquement modifiés
 
 La notification globale au sens de l’art. 8 comprend les informations suivantes:
 
@@ -741,7 +741,7 @@ Les mesures de sécurité suivantes sont valables pour tous les types et classes
 
 ## 2 Mesures de sécurité particulières
 
-### 2.1 Activités impliquant des organismes génétiquement<br>modifiés ou pathogènes
+### 2.1 Activités impliquant des organismes génétiquement modifiés ou pathogènes
 
 En sus des mesures de sécurité générales et selon le type et la classe de l’activité, il convient de prendre des mesures de sécurité particulières:
 
@@ -779,10 +779,10 @@ Filtre HEPA signifie «High Efficiency Particulate Air Filter» (filtre à parti
 | 6 | Installation de décontamination individuelle dans la zone de travail | – – – – | P L G V | P L G V | P L G V |
 | 7 | Fenêtre de sécurité ou autre installation permettant d’observer la zone de travail | – – – – | – – – – | [P] [L] [G] [V] | P L G V |
 | 8 | Panneau de risque biologique | – – – – | P L G V | P L G V | P L G V |
-| 9 | Locaux avec sols faciles<br>à laver | P L – V | P L G V | P L G V | P L G V |
-| 10 | Locaux avec murs faciles<br>à laver | – – – – | – – – – | P L G V | P L G V |
+| 9 | Locaux avec sols faciles à laver | P L – V | P L G V | P L G V | P L G V |
+| 10 | Locaux avec murs faciles à laver | – – – – | – – – – | P L G V | P L G V |
 | 11 | Zone de travail rendue étanche, de manière à permettre les fumigations | – – – – | [P] – – – | [P] [L] [G] [V] | P L G V |
-| 12 | Pression atmosphérique <br>de la zone de travail inférieure à celle de l’environnement immédiat | – – – – | – – – – | [P] [L] [G] [V] | P L G V |
+| 12 | Pression atmosphérique de la zone de travail inférieure à celle de l’environnement immédiat | – – – – | – – – – | [P] [L] [G] [V] | P L G V |
 | 13 | Air entrant filtré par un filtre HEPA | – – – – | – – – – | [P] – – – | [P] [L] [G] [V] |
 | 14 | Air sortant filtré par un filtre HEPA | – – – – | – – – – | P [L] [G] [V] | P L G V Pour les virus qui ne sont pas retenus par les filtres HEPA, des mesures supplémentaires sont requises. |
 | 15 | Maintien des microorganismes dans une zone de confinement primaire qui isole physiquement le processus du reste de la zone de travail. Ce confinement primaire doit se trouver complètement à l’intérieur de la zone de travail. | – – – – | P – – – | P – – – | P – – – |
@@ -808,9 +808,9 @@ Filtre HEPA signifie «High Efficiency Particulate Air Filter» (filtre à parti
 | 33 | … |  |  |  |  |
 | 34 | Inactivation des milieux de culture en quantités importantes avant de les extraire des récipients de culture | – – – – | P – – – | P – – – | P – – – |
 | 35 | Réduire autant que possible ou empêcher l’échappement d’organismes durant le transport entre zones de travail à l’intérieur de l’entreprise | P L G V réduire autant que possible | P L G V réduire autant que possible | P L G V empêcher | P L G V empêcher |
-| 36 | Inactivation des microorganismes présents dans le matériel contaminé, les déchets et les appareils contaminés, des animaux et des plantes ainsi que des solutions utilisées dans le processus lors d’activités de production «P» | P L G V Élimination inoffensive; inactivation de microorganismes génétiquement modifiés sur place ou élimination en tant que déchets spéciaux; les méthodes d’inactivation sont admises lorsque leur efficacité est démontrée. | [P] [L] [G] [V] Autoclavage dans le bâtiment, peut être effectué en dehors de celui-ci lorsque l’office fédéral compétent l’autorise; d’autres méthodes d’inactivation équivalentes sont admises lorsque leur efficacité est démontrée; peuvent être éliminés en tant que déchets spéciaux: a. le matériel contaminé, les cadavres d’animaux et les échantillons de diagnostic, b. les cultures solides lorsque l’office fédéral compétent l’autorise. | [P] [L] [G] [V] Autoclavage dans la zone de travail, peut être effectué ailleurs dans <br>le bâtiment lorsque l’office fédéral compétent l’autorise; d’autres méthodes d’inactivation équivalentes sont admises lorsqu’elles sont validées; il est possible de renoncer à l’utilisation de l’autoclave lorsque l’office fédéral compétent l’autorise. | P L G V Inactivation et autoclavage à double entrée dans la zone de travail. |
+| 36 | Inactivation des microorganismes présents dans le matériel contaminé, les déchets et les appareils contaminés, des animaux et des plantes ainsi que des solutions utilisées dans le processus lors d’activités de production «P» | P L G V Élimination inoffensive; inactivation de microorganismes génétiquement modifiés sur place ou élimination en tant que déchets spéciaux; les méthodes d’inactivation sont admises lorsque leur efficacité est démontrée. | [P] [L] [G] [V] Autoclavage dans le bâtiment, peut être effectué en dehors de celui-ci lorsque l’office fédéral compétent l’autorise; d’autres méthodes d’inactivation équivalentes sont admises lorsque leur efficacité est démontrée; peuvent être éliminés en tant que déchets spéciaux: a. le matériel contaminé, les cadavres d’animaux et les échantillons de diagnostic, b. les cultures solides lorsque l’office fédéral compétent l’autorise. | [P] [L] [G] [V] Autoclavage dans la zone de travail, peut être effectué ailleurs dans le bâtiment lorsque l’office fédéral compétent l’autorise; d’autres méthodes d’inactivation équivalentes sont admises lorsqu’elles sont validées; il est possible de renoncer à l’utilisation de l’autoclave lorsque l’office fédéral compétent l’autorise. | P L G V Inactivation et autoclavage à double entrée dans la zone de travail. |
 
-### 2.2 Activités impliquant des organismes exotiques soumis<br>au confinement obligatoire
+### 2.2 Activités impliquant des organismes exotiques soumis au confinement obligatoire
 
 <sup>1</sup> Pour les activités impliquant des organismes exotiques soumis au confinement obligatoire, il y a lieu de garantir, par des mesures de sécurité particulières prises sur toutes les voies de dissémination possibles, que l’échappement de ces organismes:
 
@@ -837,7 +837,7 @@ Annexe 5
 [^8]: Nouvelle teneur selon le ch. III 2 de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1337).
 [^9]: RS 832.321
 [^10]: RS 810.305
-[^11]: RS 812.213
+[^11]: Nouvelle teneur selon l’annexe 5 ch. 2 de l’O du 4 mai 2022 sur les dispositifs médicaux de diagnostic in vitro, en vigueur depuis le 26 mai 2022 (RO 2022 291).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
 [^13]: Introduite par le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
 [^14]: RS 814.911
@@ -864,10 +864,10 @@ Annexe 5
 [^35]: Introduit par le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3131).
 [^36]: RS 172.041.1
 [^37]: RS 172.010.1
-[^38]: [RO 1999 2783, 2003 4793 ch. I 3, 2006 4705 ch. II 82, 2007 4477 ch. IV 35, 2008 4377 annexe 5 ch. 6]
+[^38]: [RO 1999 2783; 2003 4793 ch. I 3; 2006 4705 ch. II 82; 2007 4477 ch. IV 35; 2008 4377 annexe 5 ch. 6]
 [^39]: [RO 2001 2878]
 [^40]: Introduit par l’annexe 8 ch. 4 de l’O du 31 oct. 2018 sur la santé des végétaux, en vigueur depuis le 1er janv. 2020 (RO 2018 4209).
-[^41]: RO 2010 6167, 2011 3331, 2012 6385, 2014 4009, 2015 4567, 2016 2445 3215, 2017 6141, 2018 2041
+[^41]: RO 2010 6167; 2011 3331; 2012 6385; 2014 4009; 2015 4567; 2016 2445, 3215; 2017 6141; 2018 2041
 [^42]: RS 916.401
 [^43]: RS 455.1
 [^44]: RS 455.1
