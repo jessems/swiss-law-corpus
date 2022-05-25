@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Ordinanza del 20 settembre 2013 sulle sperimentazioni cliniche ad eccezione delle sperimentazioni cliniche con dispositivi medici (Ordinanza sulle sperimentazioni cliniche, OSRUm)"
 short: "OSRUm"
 lang: "it"
-version: "2021-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20210526/it/xml/fedlex-data-admin-ch-eli-cc-2013-643-20210526-it-xml-1.xml"
+version: "2022-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20220526/it/xml/fedlex-data-admin-ch-eli-cc-2013-643-20220526-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle sperimentazioni cliniche ad eccezione delle sperimentazioni c
 
 (Ordinanza sulle sperimentazioni cliniche, OSRUm)
 
-del 20 settembre 2013 (Stato 26 maggio 2021)
+del 20 settembre 2013 (Stato 26 maggio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -37,7 +37,7 @@ La presente ordinanza disciplina:
 - a.[^5]
   i requisiti posti allo svolgimento di:
   - 1.[^6] sperimentazioni cliniche con medicamenti, incluse le combinazioni ai sensi dell’articolo 2 capoverso 1 lettere f e g dell’ordinanza del 1° luglio 2020[^7] relativa ai dispositivi medici (ODmed), o gli espianti standardizzati,
-  - 2. sperimentazioni cliniche con dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer[^8],
+  - 2. sperimentazioni cliniche con ...[^8] dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer[^9],
   - 3. sperimentazioni cliniche di trapianti,
   - 4. sperimentazioni cliniche che non sono sperimentazioni cliniche di cui ai numeri 1–3;
 - b. le procedure di autorizzazione e di notifica per le sperimentazioni cliniche;
@@ -48,10 +48,10 @@ La presente ordinanza disciplina:
 
 Sono applicabili:
 
-- a. alle sperimentazioni cliniche con dispositivi medici ai sensi dell’ODmed, l’ordinanza del 1° luglio 2020[^9] sulle sperimentazioni cliniche con dispositivi medici;
-- b. alle sperimentazioni cliniche di xenotrapianti, l’ordinanza del 16 marzo 2007[^10] sugli xenotrapianti.[^11]
+- a.[^10] alle sperimentazioni cliniche con dispositivi medici secondo l’articolo 1 ODmed e secondo l’articolo 1 dell’ordinanza del 4 maggio 2022[^11] relativa ai dispositivi medico-diagnostici in vitro: l’ordinanza del 1° luglio 2020[^12] sulle sperimentazioni cliniche con dispositivi medici;
+- b. alle sperimentazioni cliniche di xenotrapianti, l’ordinanza del 16 marzo 2007[^13] sugli xenotrapianti.[^14]
 
-###### Art. 2[^12] Definizioni
+###### Art. 2[^15] Definizioni
 
 Ai sensi della presente ordinanza s’intende per:
 
@@ -64,7 +64,10 @@ Ai sensi della presente ordinanza s’intende per:
   - 3. il prelievo o la raccolta di sostanze organiche senza misure invasive (in particolare campioni di saliva, urina e feci),
   - 4. gli strisci,
   - 5. le tomografie a risonanza magnetica senza mezzo di contrasto, le ecografie o gli elettrogrammi,
-  - 6. gli esami con dispositivi medici secondo l’articolo 3 dell’ODmed[^13], provvisti di marchio di conformità senza mezzo di contrasto oppure con medicamenti omologati che possono emettere radiazioni ionizzanti, se la dose efficace è inferiore a 5 mSv per progetto di ricerca e per persona interessata;
+  - 6.[^16]
+    gli esami con radiazioni ionizzanti, se la dose efficace è inferiore a 5 mSv per progetto di ricerca e per persona partecipante, e:
+    - – i medicamenti utilizzati a tale scopo sono omologati o esenti da omologazione, oppure
+    - – i dispositivi secondo l’articolo 1 ODmed[^17] sono provvisti di marchio di conformità e non è utilizzato alcun mezzo di contrasto;
 - d. *promotore:* persona o istituzione con sede o rappresentanza in Svizzera che assume la responsabilità dell’organizzazione di una sperimentazione clinica, segnatamente dell’avvio, della gestione e del finanziamento della stessa in Svizzera;
 - e. *sperimentatore:*persona responsabile sul posto dello svolgimento pratico di una sperimentazione clinica in Svizzera, nonché della protezione delle persone partecipanti; lo sperimentatore che assume la responsabilità di organizzare in Svizzera una sperimentazione clinica ne è allo stesso tempo il promotore.
 
@@ -108,9 +111,9 @@ Lo sperimentatore responsabile di una sperimentazione clinica deve:
 - a. disporre di una formazione sufficiente in materia di Buona prassi clinica, nonché delle necessarie conoscenze ed esperienze specifiche per la sperimentazione clinica; e
 - b. essere a conoscenza delle condizioni legali poste a una sperimentazione clinica o essere in grado di garantirle avvalendosi di un esperto.
 
-<sup>2</sup> Lo sperimentatore responsabile di una sperimentazione clinica con medicamenti o trapianti deve inoltre essere autorizzato a esercitare la professione di medico sotto la propria responsabilità professionale.
+<sup>2</sup> Lo sperimentatore responsabile di una sperimentazione clinica con medicamenti, prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer o trapianti deve inoltre essere autorizzato a esercitare la professione di medico sotto la propria responsabilità professionale.[^18]
 
-<sup>3</sup> È abilitata a svolgere sperimentazioni cliniche con dispositivi medico-diagnostici in vitro[^14] o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer e sperimentazioni cliniche secondo il capitolo 4 in veste di sperimentatore anche una persona senza qualifiche mediche, sempre che sia autorizzata a esercitare la professione che le conferisce le qualifiche specifiche per svolgere la sperimentazione clinica sotto la propria responsabilità.
+<sup>3</sup> È abilitata a svolgere sperimentazioni cliniche secondo il capitolo 4 in veste di sperimentatore anche una persona senza qualifiche mediche, sempre che sia autorizzata a esercitare la professione che le conferisce le qualifiche specifiche per svolgere la sperimentazione clinica sotto la propria responsabilità.[^19]
 
 <sup>4</sup> Le altre persone che svolgono la sperimentazione clinica devono disporre delle conoscenze ed esperienze specifiche corrispondenti all’attività in questione.
 
@@ -132,7 +135,7 @@ Oltre alle informazioni previste nell’articolo 16 capoverso 2 LRUm la persona 
 - h. il promotore e le principali fonti di finanziamento della sperimentazione clinica;
 - i. ulteriori informazioni necessarie alla persona interessata per decidere.
 
-<sup>2</sup> Se il materiale biologico prelevato nella sperimentazione clinica o i dati sanitari personali raccolti nella stessa sono destinati ad un ulteriore utilizzo nella ricerca, la persona interessata dev’essere informata anche sulle disposizioni degli articoli 28−32 dell’ordinanza del 20 settembre 2013[^15] sulla ricerca umana.
+<sup>2</sup> Se il materiale biologico prelevato nella sperimentazione clinica o i dati sanitari personali raccolti nella stessa sono destinati ad un ulteriore utilizzo nella ricerca, la persona interessata dev’essere informata anche sulle disposizioni degli articoli 28−32 dell’ordinanza del 20 settembre 2013[^20] sulla ricerca umana.
 
 <sup>3</sup> L’informazione può aver luogo a tappe. Può inoltre avvenire in forme diverse da quella testuale.
 
@@ -177,7 +180,7 @@ Si può omettere l’anonimizzazione del materiale biologico e dei dati personal
 
 - a. alla somministrazione di un medicamento omologato, utilizzato conformemente all’informazione professionale;
 - b. alla somministrazione di un medicamento omologato, qualora sia considerata un trattamento standard in una direttiva redatta secondo criteri qualitativi riconosciuti a livello internazionale;
-- c. all’impiego di un dispositivo medico-diagnostico in vitro o dispositivo ai sensi dell’articolo 2*a* capoverso 2 LATer, recante un marchio di conformità e utilizzato conformemente alle istruzioni per l’uso;
+- c.[^21] all’impiego di un prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer e notificato secondo l’articolo 6 capoverso 3 ODmed[^22] nella versione del 1° gennaio 2002[^23] in applicazione dell’articolo 108 capoverso 1 lettera b ODmed e utilizzato conformemente alle istruzioni per l’uso;
 - d. all’esecuzione di un altro intervento relativo alla salute, considerato un intervento standard in una direttiva redatta secondo criteri qualitativi riconosciuti a livello internazionale.
 
 <sup>2</sup>
@@ -191,8 +194,8 @@ Si può omettere l’anonimizzazione del materiale biologico e dei dati personal
 
 La prescrizione delle pretese di risarcimento per danni imputabili all’utilizzo di:
 
-- a. radiazioni ionizzanti è retta dall’articolo 40 della legge federale del 22 marzo 1991[^16] sulla radioprotezione;
-- b. organismi geneticamente modificati è retta dall’articolo 32 della legge del 21 marzo 2003[^17] sull’ingegneria genetica.
+- a. radiazioni ionizzanti è retta dall’articolo 40 della legge federale del 22 marzo 1991[^24] sulla radioprotezione;
+- b. organismi geneticamente modificati è retta dall’articolo 32 della legge del 21 marzo 2003[^25] sull’ingegneria genetica.
 
 ###### Art. 12 Eccezioni dall’obbligo di garanzia
 
@@ -218,7 +221,7 @@ L’obbligo di garanzia può essere adempiuto mediante:
 
 <sup>1</sup> Il recesso dal contratto d’assicurazione da parte dell’impresa di assicurazione non è ammesso dopo il sopraggiungere dell’evento temuto.
 
-<sup>2</sup> Il danneggiato o i suoi successori legali vantano un diritto di credito diretto nei confronti dell’impresa di assicurazione nei limiti della copertura assicurativa. Le eccezioni derivanti dal contratto d’assicurazione o dalla legge del 2 aprile 1908[^18] sul contratto d’assicurazione non possono essere opposte agli aventi diritto.
+<sup>2</sup> Il danneggiato o i suoi successori legali vantano un diritto di credito diretto nei confronti dell’impresa di assicurazione nei limiti della copertura assicurativa. Le eccezioni derivanti dal contratto d’assicurazione o dalla legge del 2 aprile 1908[^26] sul contratto d’assicurazione non possono essere opposte agli aventi diritto.
 
 <sup>3</sup> Se è citata in giudizio in virtù del capoverso 2, l’impresa di assicurazione può far valere una pretesa di regresso nei confronti dello stipulante.
 
@@ -281,7 +284,7 @@ Chi conserva materiale biologico nell’ambito di una sperimentazione clinica de
 - b. garantire i requisiti tecnici per la conservazione appropriata del materiale biologico;
 - c. mettere a disposizione le risorse necessarie alla conservazione.
 
-# Capitolo 2: Procedura di autorizzazione e di notifica per sperimentazioni cliniche con medicamenti, dispositivi medico-diagnostici in vitro, dispositivi ai sensi dell’articolo 2a capoverso 2 LATer o espianti standardizzati
+# Capitolo 2: Procedura di autorizzazione e di notifica per sperimentazioni cliniche con medicamenti o dispositivi ai sensi dell’articolo 2a capoverso 2 LATer o espianti standardizzati
 
 ## Sezione 1: Disposizioni generali
 
@@ -309,22 +312,22 @@ Le sperimentazioni cliniche con medicamenti rientrano nella categoria B se il me
 
 <sup>4</sup> In casi motivati, una sperimentazione clinica con un medicamento omologato in Svizzera può essere classificata in un’altra categoria se ciò è possibile o necessario dal punto di vista della sicurezza dei medicamenti o della garanzia della sicurezza e della salute delle persone partecipanti alla sperimentazione.
 
-###### Art. 20 Classificazione delle sperimentazioni cliniche con dispositivi medico-diagnostici in vitro o di dispositivi ai sensi dell’articolo 2a capoverso 2 LATer
+###### Art. 20[^27] Classificazione delle sperimentazioni cliniche con prodotti ai sensi dell’articolo 2a capoverso 2 LATer
 
 <sup>1</sup>
 
-Le sperimentazioni cliniche con dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer rientrano nella categoria A se:
+Le sperimentazioni cliniche con prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer rientrano nella categoria A se:
 
-- a. il dispositivo medico-diagnostico in vitro o il dispositivo ai sensi dell’articolo 2*a* capoverso 2 LATer è provvisto di un marchio di conformità; e
+- a. il prodotto in esame è stato notificato secondo l’articolo 6 capoverso 3 ODmed[^28] nella versione del 1° gennaio 2002[^29] in applicazione dell’articolo 108 capoverso 1 lettera b ODmed; e
 - b. viene utilizzato conformemente alle istruzioni per l’uso.
 
 <sup>2</sup>
 
 Esse rientrano nella categoria C se:
 
-- a. il dispositivo medico-diagnostico in vitro o il dispositivo ai sensi dell’articolo 2*a* capoverso 2 LATer non è provvisto di un marchio di conformità;
-- b. la sua utilizzazione diverge dalle prescrizioni contenute nelle istruzioni per l’uso riconosciute nell’ambito del marchio di conformità; oppure
-- c. l’utilizzazione del dispositivo medico-diagnostico in vitro o del dispositivo ai sensi dell’articolo 2*a* capoverso 2 LATer è proibita in Svizzera.
+- a. il prodotto in esame non è stato notificato secondo l’articolo 6 capoverso 3 ODmed nella versione del 1° gennaio 2002 in applicazione dell’articolo 108 capoverso 1 lettera b ODmed;
+- b. la sua utilizzazione diverge dalle prescrizioni contenute nelle istruzioni per l’uso riconosciute; oppure
+- c. l’utilizzazione del prodotto in esame è proibita in Svizzera.
 
 ###### Art. 21 Sperimentazioni cliniche con espianti standardizzati
 
@@ -334,7 +337,7 @@ Alle sperimentazioni cliniche con espianti standardizzati si applicano per analo
 
 <sup>1</sup> Sono considerate sperimentazioni cliniche della terapia genica ai sensi della presente ordinanza le sperimentazioni nel corso delle quali sono introdotte informazioni genetiche nelle cellule somatiche (terapia genica somatica).
 
-<sup>2</sup> Sono considerate sperimentazioni cliniche con organismi geneticamente modificati ai sensi della presente ordinanza le sperimentazioni con medicamenti contenenti organismi geneticamente modificati ai sensi dell’ordinanza del 10 settembre 2008[^19] sull’emissione deliberata nell’ambiente, in particolare con virus competenti per la replicazione.
+<sup>2</sup> Sono considerate sperimentazioni cliniche con organismi geneticamente modificati ai sensi della presente ordinanza le sperimentazioni con medicamenti contenenti organismi geneticamente modificati ai sensi dell’ordinanza del 10 settembre 2008[^30] sull’emissione deliberata nell’ambiente, in particolare con virus competenti per la replicazione.
 
 <sup>3</sup> Sono considerate sperimentazioni cliniche con organismi patogeni ai sensi della presente ordinanza le sperimentazioni con medicamenti contenenti organismi patogeni ai sensi dell’ordinanza sull’emissione deliberata nell’ambiente.
 
@@ -378,8 +381,8 @@ La commissione d’etica competente verifica:
 - g. le sufficienti conoscenze ed esperienze dello sperimentatore e delle altre persone che svolgono la sperimentazione clinica in merito al settore specifico e allo svolgimento di una sperimentazione clinica;
 - h. l’idoneità delle infrastrutture nel luogo di svolgimento;
 - i. il finanziamento della sperimentazione clinica e gli accordi tra il promotore, i terzi e lo sperimentatore in merito alla ripartizione dei compiti, alla retribuzione e alla pubblicazione;
-- j. nelle sperimentazioni cliniche con medicamenti, dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer, che possono emettere radiazioni ionizzanti e che sono classificati nelle categoria A, inoltre, il rispetto della legislazione sulla radioprotezione e la stima delle dosi;
-- k. negli esami con sorgenti di radiazioni[^20], inoltre, il rispetto della legislazione sulla radioprotezione e la stima delle dosi, ove non sia necessario ottenere un parere dell’UFSP conformemente all’articolo 28;
+- j. nelle sperimentazioni cliniche con medicamenti o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer, che possono emettere radiazioni ionizzanti e che sono classificati nelle categoria A, inoltre, il rispetto della legislazione sulla radioprotezione e la stima delle dosi;
+- k. negli esami con sorgenti di radiazioni[^31], inoltre, il rispetto della legislazione sulla radioprotezione e la stima delle dosi, ove non sia necessario ottenere un parere dell’UFSP conformemente all’articolo 28;
 - l. altri ambiti, ove necessario per garantire la protezione delle persone partecipanti.
 
 ###### Art. 26 Procedura e termini
@@ -414,7 +417,7 @@ Lo sperimentatore fornisce inoltre all’UFSP la documentazione di cui all’all
 
 - a. viene utilizzato un radiofarmaco non omologato in Svizzera;
 - b. viene utilizzato un radiofarmaco omologato in Svizzera e non si tratta di un esame di routine di medicina nucleare; oppure
-- c. viene utilizzata un’altra sorgente radioattiva[^21].
+- c. viene utilizzata un’altra sorgente radioattiva[^32].
 
 <sup>3</sup> L’UFSP formula un parere all’attenzione della commissione d’etica in merito al rispetto della legislazione sulla radioprotezione e alla stima delle dosi.
 
@@ -450,7 +453,7 @@ Sono considerate modifiche essenziali:
 
 ## Sezione 3: Procedura presso l’Istituto svizzero per gli agenti terapeutici
 
-###### Art. 30[^22] Deroghe all’obbligo di autorizzazione
+###### Art. 30[^33] Deroghe all’obbligo di autorizzazione
 
 Le sperimentazioni cliniche della categoria A sono esonerate dall’obbligo di autorizzazione da parte dell’Istituto conformemente all’articolo 54 capoverso 1 LATer.
 
@@ -476,7 +479,7 @@ Per le sperimentazioni cliniche con medicamenti, l’Istituto verifica:
 
 <sup>3</sup>
 
-Per le sperimentazioni cliniche con dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer, l’Istituto verifica:
+Per le sperimentazioni cliniche con dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer, l’Istituto verifica:
 
 - a. la completezza della domanda;
 - b. i requisiti di cui all’articolo 54 capoverso 4 lettera b LATer.
@@ -534,9 +537,9 @@ Esso rilascia l’autorizzazione se:
 
 <sup>7</sup> L’Istituto, l’UFSP e l’UFAM emanano congiuntamente direttive sulla valutazione dei rischi per gli esseri umani e l’ambiente.
 
-###### Art. 36 Sperimentazioni cliniche con medicamenti, dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2a capoverso 2 LATer che possono emettere radiazioni ionizzanti
+###### Art. 36 Sperimentazioni cliniche con medicamenti o dispositivi ai sensi dell’articolo 2a capoverso 2 LATer che possono emettere radiazioni ionizzanti
 
-<sup>1</sup> Per le sperimentazioni cliniche delle categorie B e C con medicamenti, dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer che possono emettere radiazioni ionizzanti, devono essere presentati all’Istituto anche i documenti previsti nell’allegato 4 numero 5.
+<sup>1</sup> Per le sperimentazioni cliniche delle categorie B e C con medicamenti o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer che possono emettere radiazioni ionizzanti, devono essere presentati all’Istituto anche i documenti previsti nell’allegato 4 numero 5.
 
 <sup>2</sup> Per le sperimentazioni cliniche della categoria C, prima di rilasciare l’autorizzazione l’Istituto chiede il parere dell’UFSP. L’UFSP verifica il rispetto della legislazione sulla radioprotezione e la stima delle dosi.
 
@@ -562,7 +565,7 @@ Per le sperimentazioni cliniche della categoria C, esso trasmette all’UFSP imm
 
 <sup>1</sup> Se durante lo svolgimento di una sperimentazione clinica devono essere adottate senza indugio misure di sicurezza e tutela, lo sperimentatore notifica entro sette giorni alla commissione d’etica tali misure e le circostanze per cui si sono rese necessarie.
 
-<sup>2</sup> Per le sperimentazioni cliniche con dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer, tale notifica deve aver luogo entro due giorni.
+<sup>2</sup> Per le sperimentazioni cliniche con dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer, tale notifica deve aver luogo entro due giorni.
 
 <sup>3</sup> Per le sperimentazioni cliniche delle categorie B e C le notifiche di cui ai capoversi 1 e 2 devono essere presentate all’Istituto. Tale obbligo incombe al promotore.
 
@@ -610,39 +613,39 @@ Per le sperimentazioni cliniche della categoria C, esso trasmette all’UFSP imm
 
 <sup>5</sup> La definizione del sospetto di reazione avversa grave e inattesa a un medicamento è retta dalle norme della Buona prassi clinica di cui all’allegato 1 numero 2.
 
-###### Art. 42[^23] Eventi indesiderati gravi (Serious Adverse Events, SAE) e vizi del dispositivo medico-diagnostico in vitro sopraggiunti durante sperimentazioni cliniche con dispositivi medico-diagnostici in vitro
+###### Art. 42[^34] Eventi indesiderati gravi (Serious Adverse Events, SAE) e vizi del prodotto ai sensi dell’articolo 2a capoverso 2 LATer sopraggiunti durante sperimentazioni cliniche con prodotti ai sensi dell’articolo 2a capoverso 2 LATer
 
 <sup>1</sup>
 
 Lo sperimentatore notifica alla commissione d’etica competente entro sette giorni:
 
 - a.
-  qualsiasi evento indesiderato grave sopraggiunto durante una sperimentazione clinica con dispositivi medico-diagnostici in vitro della categoria C in persone partecipanti in Svizzera, per il quale non si può escludere che sia imputabile:
-  - 1. al dispositivo medico-diagnostico in vitro in esame, oppure
+  qualsiasi evento indesiderato grave sopraggiunto durante una sperimentazione clinica della categoria C con prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer in persone partecipanti in Svizzera, per il quale non si può escludere che sia imputabile:
+  - 1. al prodotto in esame, oppure
   - 2. a un intervento avvenuto durante la sperimentazione clinica;
-- b. i vizi del dispositivo medico-diagnostico in vitro in esame che avrebbero potuto causare eventi indesiderati gravi senza provvedimenti appropriati, senza un intervento oppure in condizioni meno favorevoli.
+- b. i vizi del prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer in esame che avrebbero potuto causare eventi indesiderati gravi senza provvedimenti appropriati, senza un intervento oppure in condizioni meno favorevoli.
 
-<sup>2</sup> Se in una sperimentazione clinica multicentrica sopraggiungono eventi indesiderati gravi o vizi del dispositivo medico-diagnostico in vitro in uno dei luoghi di svolgimento, lo sperimentatore coordinatore presenta la notifica anche alla competente commissione d’etica partecipante.
+<sup>2</sup> Se in una sperimentazione clinica multicentrica sopraggiungono eventi indesiderati gravi o vizi del prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer in esame in uno dei luoghi di svolgimento, lo sperimentatore coordinatore presenta la notifica anche alla competente commissione d’etica partecipante.
 
-<sup>3</sup> Per una sperimentazione clinica della categoria C, le notifiche di cui al capoverso 1 devono essere presentate anche all’Istituto. Quest’obbligo incombe al promotore. Egli notifica all’Istituto anche gli eventi sopraggiunti all’estero e i vizi constatati sul dispositivo medico-diagnostico in vitro. Per una sperimentazione clinica della categoria A, l’obbligo di notifica incombe al promotore secondo all’articolo 15 capoverso 1 dell’ordinanza del 17 ottobre 2001[^24] relativa ai dispositivi medici.
+<sup>3</sup> Per una sperimentazione clinica della categoria C, le notifiche di cui al capoverso 1 devono essere presentate anche all’Istituto. Quest’obbligo incombe al promotore. Egli notifica all’Istituto anche gli eventi sopraggiunti all’estero e i vizi constatati sul prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer in esame. Per una sperimentazione clinica della categoria A, l’obbligo di notifica incombe al promotore secondo l’articolo 15 capoverso 1 ODmed[^35] nella versione del 1° gennaio 2002[^36] in applicazione dell’articolo 103 capoverso 2 ODmed.
 
-<sup>4</sup> La definizione degli eventi indesiderati gravi e dei vizi del dispositivo medico-diagnostico in vitro è retta dalle norme della Buona prassi clinica di cui all’allegato 1 numero 2 numero 2.
+<sup>4</sup> La definizione degli eventi indesiderati gravi e dei vizi del prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer è retta dalle norme della Buona prassi clinica di cui all’allegato 1 numero 2.
 
 ###### Art. 43 Rapporto sulla sicurezza delle persone partecipanti alla sperimentazione
 
-<sup>1</sup> Lo sperimentatore sottopone una volta all’anno alla commissione d’etica competente un elenco degli eventi, dei vizi del dispositivo medico-diagnostico in vitro in esame e delle reazioni avverse ai medicamenti di cui agli articoli 40–42 e le presenta un rapporto basato su di esso sul grado di gravità di tali eventi e reazioni, sul relativo nesso di causalità con l’intervento e sulla sicurezza delle persone partecipanti (*Annual Safety Report, ASR*).[^25]
+<sup>1</sup> Lo sperimentatore sottopone una volta all’anno alla commissione d’etica competente un elenco degli eventi, dei vizi constatati sul prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer in esame e delle reazioni avverse ai medicamenti di cui agli articoli 40–42 e su questa base le presenta un rapporto sul grado di gravità di tali eventi e reazioni, sul relativo nesso di causalità con l’intervento e sulla sicurezza delle persone partecipanti (*Annual Safety Report, ASR*).[^37]
 
-<sup>2</sup> Per le sperimentazioni cliniche che sono condotte anche all’estero sulla base dello stesso protocollo della sperimentazione, nell’elenco e nel rapporto devono inoltre figurare gli eventi, i vizi del dispositivo medico-diagnostico in vitro in esame e le reazioni avverse ai medicamenti sopraggiunti all’estero.[^26]
+<sup>2</sup> Per le sperimentazioni cliniche che sono condotte anche all’estero sulla base dello stesso protocollo della sperimentazione, nell’elenco e nel rapporto devono inoltre figurare gli eventi, i vizi constatati sul prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer in esame e le reazioni avverse ai medicamenti sopraggiunti all’estero.[^38]
 
 <sup>3</sup> Per le sperimentazioni cliniche delle categorie B e C occorre presentare anche all’Istituto un rapporto conformemente ai capoversi 1 e 2. Tale obbligo incombe al promotore.
 
-###### Art. 44[^27] Monitoraggio, notifica e rapporto in caso di impiego di sorgenti di radiazioni
+###### Art. 44[^39] Monitoraggio, notifica e rapporto in caso di impiego di sorgenti di radiazioni
 
-<sup>1</sup> Nel caso di sperimentazioni cliniche con medicamenti, dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer che possono emettere radiazioni ionizzanti e di esami con sorgenti di radiazioni, lo sperimentatore monitora il rispetto del vincolo di dose di cui all’articolo 45 dell’ordinanza sulla radioprotezione del 26 aprile 2017[^28].
+<sup>1</sup> Nel caso di sperimentazioni cliniche con medicamenti o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer che possono emettere radiazioni ionizzanti e di esami con sorgenti di radiazioni, lo sperimentatore monitora il rispetto del vincolo di dose di cui all’articolo 45 dell’ordinanza sulla radioprotezione del 26 aprile 2017[^40].
 
 <sup>2</sup> Notifica alla commissione d’etica competente il superamento del vincolo di dose ammesso entro sette giorni lavorativi dal momento in cui ne ha conoscenza.
 
-<sup>3</sup> Per le sperimentazioni cliniche delle categorie B e C con medicamenti, dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer che emettono radiazioni ionizzanti occorre dare notifica anche all’Istituto conformemente al capoverso 2. Tale obbligo incombe al promotore.
+<sup>3</sup> Per le sperimentazioni cliniche delle categorie B e C con medicamenti o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer che emettono radiazioni ionizzanti occorre dare notifica anche all’Istituto conformemente al capoverso 2. Tale obbligo incombe al promotore.
 
 <sup>4</sup> La commissione d’etica competente e l’Istituto possono richiedere la consulenza tecnica dell’UFSP per valutare il calcolo o la stima della dose nonché per definire ulteriori misure.
 
@@ -654,9 +657,9 @@ Lo sperimentatore notifica alla commissione d’etica competente entro sette gio
 
 ###### Art. 45 Obbligo di conservazione
 
-<sup>1</sup> Il promotore conserva tutti i dati relativi alla sperimentazione clinica fino alla data di scadenza dell’ultimo lotto fornito del medicamento esaminato o dell’ultimo dispositivo medico-diagnostico in vitro fabbricato, ma almeno per dieci anni dalla conclusione o dall’arresto della sperimentazione clinica.[^29]
+<sup>1</sup> Il promotore conserva tutti i dati relativi alla sperimentazione clinica fino alla data di scadenza dell’ultimo lotto fornito del medicamento in esame o dell’ultimo prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer fabbricato, ma almeno per dieci anni dalla conclusione o dall’arresto della sperimentazione clinica. Per i prodotti impiantabili ai sensi dell’articolo 2*a* capoverso 2 LATer il termine di conservazione è di almeno 15 anni.[^41]
 
-<sup>2</sup> Lo sperimentatore conserva tutti i documenti necessari all’identificazione e alla cura successiva delle persone partecipanti alla sperimentazione, nonché tutti gli altri dati originali durante almeno dieci anni dalla conclusione o dall’arresto della sperimentazione clinica.[^30]
+<sup>2</sup> Lo sperimentatore conserva tutti i documenti necessari all’identificazione e alla cura successiva delle persone partecipanti alla sperimentazione, nonché tutti gli altri dati originali durante almeno dieci anni dalla conclusione o dall’arresto della sperimentazione clinica. Per i prodotti impiantabili ai sensi dell’articolo 2*a* capoverso 2 LATer il termine di conservazione è di almeno 15 anni.[^42]
 
 <sup>3</sup> Per le sperimentazioni cliniche con espianti standardizzati e per le sperimentazioni cliniche con sangue e suoi derivati il termine di conservazione è retto dall’articolo 40 capoverso 1 LATer.
 
@@ -664,11 +667,11 @@ Lo sperimentatore notifica alla commissione d’etica competente entro sette gio
 
 ###### Art. 46 Ispezioni dell’Istituto
 
-<sup>1</sup> L’Istituto è autorizzato a procedere a ispezioni per tutte le sperimentazioni cliniche con medicamenti, dispositivi medico-diagnostici in vitro, dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer o espianti standardizzati.
+<sup>1</sup> L’Istituto è autorizzato a procedere a ispezioni per tutte le sperimentazioni cliniche con medicamenti o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer o espianti standardizzati.
 
 <sup>2</sup> Se procede a ispezioni, l’Istituto ne informa previamente la commissione d’etica competente, nonché altre autorità cantonali e federali competenti. Queste ultime possono partecipare all’ispezione.
 
-<sup>3</sup> Le competenze dell’Istituto sono rette dall’articolo 62 dell’ordinanza del 14 novembre 2018[^31] sull’autorizzazione dei medicamenti.
+<sup>3</sup> Le competenze dell’Istituto sono rette dall’articolo 62 dell’ordinanza del 14 novembre 2018[^43] sull’autorizzazione dei medicamenti.
 
 <sup>4</sup> L’Istituto può inoltre svolgere ispezioni all’estero a spese del promotore, ove necessario per la verifica delle sperimentazioni cliniche svolte in Svizzera. Il promotore deve essere informato previamente.
 
@@ -758,7 +761,7 @@ Sono considerate modifiche essenziali:
 
 ###### Art. 56 Disposizioni particolari per sperimentazioni cliniche di trapianti di tessuti e cellule embrionali o fetali
 
-<sup>1</sup> L’UFSP rilascia l’autorizzazione se, oltre all’articolo 53, sono adempite le condizioni di cui all’articolo 34 dell’ordinanza del 16 marzo 2007[^32] sui trapianti.
+<sup>1</sup> L’UFSP rilascia l’autorizzazione se, oltre all’articolo 53, sono adempite le condizioni di cui all’articolo 34 dell’ordinanza del 16 marzo 2007[^44] sui trapianti.
 
 <sup>2</sup> Rilascia l’autorizzazione entro 60 giorni dal ricevimento dei documenti completi, ma entro 30 giorni nel caso delle modifiche essenziali.
 
@@ -768,7 +771,7 @@ Sono considerate modifiche essenziali:
 
 ###### Art. 57
 
-<sup>1</sup> Gli articoli 37–41, 43 e 44 sono applicabili per analogia alle notifiche e ai rapporti relativi alle sperimentazioni cliniche di trapianti.[^33]
+<sup>1</sup> Gli articoli 37–41, 43 e 44 sono applicabili per analogia alle notifiche e ai rapporti relativi alle sperimentazioni cliniche di trapianti.[^45]
 
 <sup>2</sup> Gli obblighi che, conformemente a tali disposizioni, sono da osservare nei confronti dell’Istituto vanno adempiuti nei confronti dell’UFSP per le sperimentazioni cliniche di trapianti.
 
@@ -799,7 +802,7 @@ L’UFSP può revocare o sospendere l’autorizzazione rilasciata oppure vincola
 
 ###### Art. 60 Oggetto
 
-Il presente capitolo è applicabile alle sperimentazioni cliniche che non trattano né medicamenti, dispositivi medico-diagnostici in vitro, dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer o espianti standardizzati, né trapianti.
+Il presente capitolo è applicabile alle sperimentazioni cliniche che non trattano né medicamenti o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer o espianti standardizzati, né trapianti.
 
 ###### Art. 61 Classificazione
 
@@ -849,7 +852,7 @@ Se durante una sperimentazione clinica si manifestano nelle persone partecipanti
 
 <sup>3</sup> Se necessario per garantire la sicurezza e la salute delle persone partecipanti, occorre indicare nel protocollo della sperimentazione o su richiesta della commissione d’etica competente ulteriori eventi indesiderati che devono essere documentati o notificati.
 
-<sup>4</sup> Se nel caso di una sperimentazione clinica multicentrica si manifestano eventi indesiderati gravi in uno dei luoghi di svolgimento, lo sperimentatore coordinatore presenta la notifica conformemente ai capoversi 1 e 3 entro lo stesso termine anche alla commissione d’etica competente.[^34]
+<sup>4</sup> Se nel caso di una sperimentazione clinica multicentrica si manifestano eventi indesiderati gravi in uno dei luoghi di svolgimento, lo sperimentatore coordinatore presenta la notifica conformemente ai capoversi 1 e 3 entro lo stesso termine anche alla commissione d’etica competente.[^46]
 
 # Capitolo 5: Registrazione
 
@@ -859,8 +862,8 @@ Se durante una sperimentazione clinica si manifestano nelle persone partecipanti
 
 Per una sperimentazione clinica autorizzata, il promotore deve iscrivere i dati di cui all’allegato 5 numero 1:
 
-- a. in un registro primario riconosciuto dall’Organizzazione mondiale della sanità (OMS)[^35]; oppure
-- b. nel registro della Biblioteca medica nazionale degli Stati Uniti d’America[^36].
+- a. in un registro primario riconosciuto dall’Organizzazione mondiale della sanità (OMS)[^47]; oppure
+- b. nel registro della Biblioteca medica nazionale degli Stati Uniti d’America[^48].
 
 <sup>2</sup> Inoltre egli registra in una banca dati complementare della Confederazione i dati di cui all’allegato 5 numero 2 formulati in una lingua nazionale della Svizzera.
 
@@ -889,7 +892,7 @@ Il portale permette segnatamente di:
 - a. collegare i dati della banca dati complementare della Confederazione con quelli dei registri ammessi secondo l’articolo 64 capoverso 1;
 - b. cercare le sperimentazioni cliniche mediante parole chiavi.
 
-<sup>3</sup> La gestione del portale e della banca dati complementare della Confederazione è garantita dall’organo di coordinamento di cui all’articolo 10 dell’ordinanza del 20 settembre 2013[^37] sull’organizzazione relativa alla LRUm.
+<sup>3</sup> La gestione del portale e della banca dati complementare della Confederazione è garantita dall’organo di coordinamento di cui all’articolo 10 dell’ordinanza del 20 settembre 2013[^49] sull’organizzazione relativa alla LRUm.
 
 # Capitolo 6: Disposizioni finali
 
@@ -901,9 +904,9 @@ Il Dipartimento federale dell’interno può aggiornare gli allegati 1–5 confo
 
 Sono abrogate:
 
-- 1. l’ordinanza del 14 giugno 1993[^38] concernente l’autorizzazione a togliere il segreto professionale in materia di ricerca medica;
-- 2. l’ordinanza del 17 ottobre 2001[^39] sulle sperimentazioni cliniche con agenti terapeutici;
-- 3. l’ordinanza del 30 giugno 1993[^40] sugli studi HIV.
+- 1. l’ordinanza del 14 giugno 1993[^50] concernente l’autorizzazione a togliere il segreto professionale in materia di ricerca medica;
+- 2. l’ordinanza del 17 ottobre 2001[^51] sulle sperimentazioni cliniche con agenti terapeutici;
+- 3. l’ordinanza del 30 giugno 1993[^52] sugli studi HIV.
 
 ###### Art. 70 Modifica di altri atti normativi
 
@@ -917,7 +920,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato 6.
 
 <sup>3</sup> Su richiesta, l’autorità che ha autorizzato la sperimentazione clinica prima del 1° gennaio 2014 può classificare la sperimentazione in un’altra categoria. In tal caso, gli obblighi di responsabilità, garanzia, notifica, rapporto e documentazione sono retti dal nuovo diritto.
 
-<sup>4</sup> La commissione d’etica competente prende la decisione di cui al capoverso 3 secondo la procedura semplificata prevista all’articolo 6 dell’ordinanza del 20 settembre 2013[^41] sull’organizzazione relativa alla LRUm.
+<sup>4</sup> La commissione d’etica competente prende la decisione di cui al capoverso 3 secondo la procedura semplificata prevista all’articolo 6 dell’ordinanza del 20 settembre 2013[^53] sull’organizzazione relativa alla LRUm.
 
 <sup>5</sup> La verifica delle modifiche essenziali è retta dal nuovo diritto.
 
@@ -941,19 +944,19 @@ Allegato 1
 
 ## 1. Regole in materia di integrità scientifica
 
-Sono applicabili i principi e le regole procedurali in materia di integrità scientifica delle Accademie svizzere delle scienze nella versione del 28 febbraio 2008[^42].
+Sono applicabili i principi e le regole procedurali in materia di integrità scientifica delle Accademie svizzere delle scienze nella versione del 28 febbraio 2008[^54].
 
 ## 2. Regole della Buona prassi clinica
 
 Quali regole della Buona prassi clinica sono applicabili:
 
-- 1. per le sperimentazioni cliniche con medicamenti ed espianti standardizzati, la direttiva sulla Buona prassi clinica della Conferenza internazionale di armonizzazione nella versione del 9 novembre 2016<sup>[^43]</sup> (Linea guida ICH);
-- 2. per le sperimentazioni cliniche con dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer, gli allegati VIII e X della direttiva 93/42/CEE[^44] nonché gli allegati 6 e 7 della direttiva 90/385/CEE[^45] e la concretizzazione mediante la norma EN ISO 14155: 2011[^46]. La definizione di *«Serious Adverse Event»* di cui all’articolo 42 è retta dalle *Guidelines on Medical Devices* (MEDDEV 2.7/3) del maggio 2015<sup>[^47]</sup>;
+- 1. per le sperimentazioni cliniche con medicamenti ed espianti standardizzati, la direttiva sulla Buona prassi clinica della Conferenza internazionale di armonizzazione nella versione del 9 novembre 2016<sup>[^55]</sup> (Linea guida ICH);
+- 2. per le sperimentazioni cliniche con dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer, gli allegati VIII e X della direttiva 93/42/CEE[^56] nonché gli allegati 6 e 7 della direttiva 90/385/CEE[^57] e la concretizzazione mediante la norma EN ISO 14155: 2011[^58]. La definizione di *«Serious Adverse Event»* di cui all’articolo 42 è retta dalle *Guidelines on Medical Devices* (MEDDEV 2.7/3) del maggio 2015<sup>[^59]</sup>;
 - 3. per le sperimentazioni cliniche di cui ai capitoli 3 e 4 della presente ordinanza, per analogia la Linea guida ICH.
 
 ## 3. Classificazione internazionale delle malattie
 
-È applicabile l’*International Classification of Diseases* dell’OMS nella versione del 2010 (ICD-10)[^48]; è determinante il gruppo di malattie definito da un codice a tre caratteri.
+È applicabile l’*International Classification of Diseases* dell’OMS nella versione del 2010 (ICD-10)[^60]; è determinante il gruppo di malattie definito da un codice a tre caratteri.
 
 Allegato 2
 
@@ -978,7 +981,7 @@ Allegato 3
 
 # Documentazione richiesta per la procedura presso la commissione d’etica competente in materia di sperimentazioni cliniche
 
-## 1 Documenti richiesti per le sperimentazioni cliniche della categoria A con medicamenti, dispositivi medico-diagnostici in vitro, dispositivi ai sensi dell’articolo 2a capoverso 2 LATer o espianti standardizzati
+## 1 Documenti richiesti per le sperimentazioni cliniche della categoria A con medicamenti, dispositivi ai sensi dell’articolo 2a capoverso 2 LATer o espianti standardizzati
 
 - 1.1 Modulo di base, compresa la sintesi del protocollo della sperimentazione redatta nella lingua nazionale del luogo di svolgimento e il motivo della classificazione richiesta;
 - 1.2 protocollo della sperimentazione;
@@ -987,8 +990,8 @@ Allegato 3
 - 1.5 altri documenti consegnati alla persona partecipante alla sperimentazione;
 - 1.6 indicazioni relative al genere e all’entità dell’indennizzo previsto per le persone partecipanti alla sperimentazione;
 - 1.7 in caso di sperimentazioni cliniche con medicamenti: l’informazione professionale;
-- 1.8 in caso di sperimentazioni cliniche con dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer: il marchio di conformità, compresa la relativa destinazione e le istruzioni per l’uso;
-- 1.9 in caso di sperimentazioni cliniche in cui sono utilizzati preparati non originali: prova del rispetto della Buona prassi di fabbricazione e della corretta caratterizzazione dei medicamenti, dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer;
+- 1.8 in caso di sperimentazioni cliniche con prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer notificati secondo l’articolo 6 capoverso 3 ODmed[^61] nella versione del 1° gennaio 2002[^62] in applicazione dell’articolo 108 capoverso 1 lettera b ODmed: le indicazioni concernenti la conformità, la relativa destinazione d’uso e le istruzioni per l’uso fornite all’atto della notifica;
+- 1.9 in caso di sperimentazioni cliniche in cui sono utilizzati preparati non originali: prova del rispetto della Buona prassi di fabbricazione e della corretta caratterizzazione dei medicamenti o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer;
 - 1.10 curriculum vitae dello sperimentatore, compreso l’attestato delle sue conoscenze ed esperienze, nonché un elenco delle altre persone coinvolte nella sperimentazione clinica con l’indicazione delle loro funzioni, conoscenze ed esperienze in materia;
 - 1.11 indicazioni sull’idoneità e sulla disponibilità delle infrastrutture nel luogo di svolgimento della sperimentazione;
 - 1.12 indicazioni sull’impiego sicuro dei dati personali;
@@ -996,7 +999,7 @@ Allegato 3
 - 1.14 certificato d’assicurazione o altro attestato di garanzia per eventuali danni, compresi i relativi accordi tra il promotore o terzi da esso incaricate e lo sperimentatore;
 - 1.15 eventuali decisioni o pareri delle commissioni d’etica all’estero in merito alla sperimentazione clinica, compresi eventuali oneri e relativa motivazione.
 
-## 2 Documenti richiesti per le sperimentazioni cliniche delle categorie B e C con medicamenti, dispositivi medico-diagnostici in vitro, dispositivi ai sensi dell’articolo 2a capoverso 2 LATer o espianti standardizzati
+## 2 Documenti richiesti per le sperimentazioni cliniche delle categorie B e C con medicamenti, dispositivi ai sensi dell’articolo 2a capoverso 2 LATer o espianti standardizzati
 
 - 2.1 Modulo di base, compresa la sintesi del protocollo della sperimentazione redatta nella lingua nazionale del luogo di svolgimento e il motivo della classificazione richiesta;
 - 2.2 protocollo della sperimentazione;
@@ -1006,8 +1009,8 @@ Allegato 3
 - 2.6 indicazioni relative al genere e all’entità dell’indennizzo previsto per le persone partecipanti alla sperimentazione;
 - 2.7 in caso di sperimentazioni cliniche con medicamenti della categoria B: l’informazione professionale e le divergenze rispetto al dossier per lo sperimentatore (*Investigator’s Brochure, IB*) riguardanti la somministrazione del prodotto;
 - 2.8 in caso di sperimentazioni cliniche con medicamenti della categoria C: il dossier per lo sperimentatore (*Investigator’s Brochure, IB*);
-- 2.9 in caso di sperimentazioni cliniche con dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer della categoria C senza valutazione della conformità: i documenti di cui all’allegato 4 numero 3.4 lettera a;
-- 2.10 in caso di sperimentazioni cliniche con dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer della categoria C provviste di marchio di conformità, che non sono utilizzati conformemente allo scopo o alle modalità d’uso: i documenti di cui all’allegato 4 numero 3.5 lettere a−d;
+- 2.9 in caso di sperimentazioni cliniche con dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer della categoria C senza valutazione della conformità: i documenti di cui all’allegato 4 numero 3.4 lettera a;
+- 2.10 in caso di sperimentazioni cliniche della categoria C con prodotti ai sensi dell’articolo 2*a* capoverso 2 LATer notificati secondo l’articolo 6 capoverso 3 ODmed nella versione del 1° gennaio 2002 in applicazione dell’articolo 108 capoverso 1 lettera b ODmed, che non sono utilizzati conformemente alla destinazione d’uso o alle istruzioni per l’uso: i documenti di cui all’allegato 4 numero 3.5 lettere a−d;
 - 2.11 curriculum vitae dello sperimentatore, compreso l’attestato delle sue conoscenze ed esperienze, nonché un elenco delle altre persone coinvolte nella sperimentazione clinica con l’indicazione delle loro funzioni, conoscenze ed esperienze in materia;
 - 2.12 indicazioni sull’idoneità e sulla disponibilità delle infrastrutture nel luogo di svolgimento della sperimentazione;
 - 2.13 indicazioni sull’impiego sicuro dei dati personali;
@@ -1016,7 +1019,7 @@ Allegato 3
 - 2.16 in caso di sperimentazioni cliniche della terapia genica: le indicazioni di cui all’allegato 4 numero 4;
 - 2.17 eventuali decisioni o pareri delle commissioni d’etica all’estero in merito alla sperimentazione clinica, compresi eventuali oneri e relativa motivazione.
 
-## 3 Documenti richiesti per le sperimentazioni cliniche di trapianti e le sperimentazioni cliniche senza medicamenti, dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2a capoverso 2 LATer
+## 3 Documenti richiesti per le sperimentazioni cliniche di trapianti e le sperimentazioni cliniche senza medicamenti, o dispositivi ai sensi dell’articolo 2a capoverso 2 LATer
 
 - 3.1 Modulo di base, compresa la sintesi del protocollo della sperimentazione redatta nella lingua nazionale del luogo di svolgimento e il motivo della classificazione richiesta;
 - 3.2 protocollo della sperimentazione;
@@ -1048,10 +1051,10 @@ Allegato 3
 - 4.6 accordi tra il promotore o terzi da esso incaricati e lo sperimentatore coordinatore e altri sperimentatori negli altri luoghi di svolgimento della sperimentazione, segnatamente per quanto concerne la retribuzione dello sperimentatore nel corrispondente luogo di svolgimento della sperimentazione;
 - 4.7 certificato d’assicurazione o altro attestato di garanzia per eventuali danni nel luogo di svolgimento della sperimentazione, compresi i relativi accordi tra il promotore o terzi da esso incaricati e lo sperimentatore.
 
-## 5 Ulteriori documenti per le sperimentazioni cliniche della categoria A con medicamenti, dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2a capoverso 2 LATer che possono emettere radiazioni ionizzanti e per gli esami con sorgenti di radiazioni
+## 5 Ulteriori documenti per le sperimentazioni cliniche della categoria A con medicamenti o dispositivi ai sensi dell’articolo 2a capoverso 2 LATer che possono emettere radiazioni ionizzanti e per gli esami con sorgenti di radiazioni
 
 - 5.1 Indicazioni relative ad aspetti essenziali della radioprotezione, in particolare un calcolo o una stima della dose efficace di radiazioni, delle dosi relative agli organi e delle dosi tumorali;
-- 5.2 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo 1991[^49] sulla radioprotezione.
+- 5.2 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo 1991[^63] sulla radioprotezione.
 
 ## 6 Ulteriori documenti per le sperimentazioni cliniche che comprendono esami con sorgenti di radiazioni e richiedono un parere dell’UFSP conformemente all’articolo 28 capoverso 2
 
@@ -1059,13 +1062,13 @@ Allegato 3
 - 6.2 in caso di radiofarmaci omologati: l’informazione professionale;
 - 6.3 in caso di radiofarmaci non omologati: indicazioni sul procedimento di fabbricazione e sul controllo di qualità del radiofarmaco, nomi delle persone responsabili e indicazioni sulle loro qualifiche specifiche;
 - 6.4 nomi delle persone responsabili dell’utilizzazione del radiofarmaco sull’essere umano e indicazioni sulle loro qualifiche specifiche;
-- 6.5 indicazioni secondo il modulo dell’UFSP per sperimentazioni cliniche con radiofarmaci o con sostanze contrassegnate come radioattive[^50].
+- 6.5 indicazioni secondo il modulo dell’UFSP per sperimentazioni cliniche con radiofarmaci o con sostanze contrassegnate come radioattive[^64].
 
 Allegato 4
 
 (art. 31, 34–36, 54, 55)
 
-# Documentazione per la procedura presso l’Istituto svizzero per gli agenti terapeutici o l’UFSP relativa a sperimentazioni cliniche con medicamenti, dispositivi medico-diagnostici in vitro, dispositivi ai sensi dell’articolo 2a capoverso 2 LATer o espianti standardizzati, a sperimentazioni cliniche della terapia genica e con organismi geneticamente modificati o con agenti patogeni, nonché a sperimentazioni cliniche di trapianti
+# Documentazione per la procedura presso l’Istituto svizzero per gli agenti terapeutici o l’UFSP relativa a sperimentazioni cliniche con medicamenti, dispositivi ai sensi dell’articolo 2a capoverso 2 LATer o espianti standardizzati, a sperimentazioni cliniche della terapia genica e con organismi geneticamente modificati o con agenti patogeni, nonché a sperimentazioni cliniche di trapianti
 
 ## 1 Documenti relativi alle sperimentazioni cliniche della categoria B con medicamenti ed espianti standardizzati
 
@@ -1091,26 +1094,26 @@ Allegato 4
 - 2.8 eventuali decisioni sulla sperimentazione clinica delle autorità di vigilanza sui medicamenti di altri Paesi, compresi eventuali oneri e relativa motivazione;
 - 2.9 informazioni su eventuali domande pendenti presso le commissioni d’etica in Svizzera e su eventuali decisioni delle stesse.
 
-## 3 Documenti relativi a sperimentazioni cliniche della categoria C con dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2a capoverso 2 LATer
+## 3 Documenti relativi a sperimentazioni cliniche della categoria C con dispositivi ai sensi dell’articolo 2a capoverso 2 LATer
 
 - 3.1. Modulo di base;
 - 3.2 protocollo della sperimentazione;
 - 3.3 scheda di raccolta dei dati (*Case Report Form, CRF*);
 - 3.4
-  in caso di sperimentazioni cliniche con dispositivo medico-diagnostico in vitro o dispositivo ai sensi dell’articolo 2*a* capoverso 2 LATer privo del marchio di conformità, la relativa documentazione comprendente:
+  in caso di sperimentazioni cliniche con un prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer che non è stato notificato secondo l’articolo 6 capoverso 3 ODmed[^65] nella versione del 1° gennaio 2002[^66] in applicazione dell’articolo 108 capoverso 1 lettera b ODmed, la relativa documentazione comprendente:
   - a. il dossier per lo sperimentatore con un elenco delle informazioni cliniche e non cliniche attuali relative al prodotto oggetto della sperimentazione e ai suoi componenti,
-  - b. l’elenco delle norme applicabili ai dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer e la descrizione di tutte le divergenze,
+  - b. l’elenco delle norme applicabili ai dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer e la descrizione di tutte le divergenze,
   - c. la documentazione e la motivazione di eventuali divergenze rispetto alla norma ISO 14155,
-  - d. l’assicurazione o la liberazione del fabbricante conformemente all’allegato VIII della direttiva 93/42/CEE[^51] o all’allegato 6 della direttiva 90/385/CEE[^52],
+  - d. l’assicurazione o la liberazione del fabbricante conformemente all’allegato VIII della direttiva 93/42/CEE[^67] o all’allegato 6 della direttiva 90/385/CEE[^68],
   - e. conferma della disponibilità dei documenti conformemente all’allegato VIII della direttiva 93/42/CEE o all’allegato 6 della direttiva 90/385/CEE,
   - f. se il promotore della sperimentazione clinica e il fabbricante del prodotto non coincidono: il contratto concluso tra il promotore e il fabbricante in materia di gestione dei rischi;
 - 3.5
-  in caso di sperimentazioni cliniche con dispositivo medico-diagnostico in vitro o dispositivo ai sensi dell’articolo 2*a* capoverso 2 LATer provvisto del marchio di conformità, che viene utilizzato diversamente dalla destinazione prevista o dalle istruzioni per l’uso: la documentazione relativa al dispositivo medico-diagnostico in vitro o dispositivo ai sensi dell’articolo 2*a* capoverso 2 LATer comprendente:
+  in caso di sperimentazioni cliniche con un prodotto ai sensi dell’articolo 2*a* capoverso 2 LATer notificato secondo l’articolo 6 capoverso 3 ODmed nella versione del 1° gennaio 2002 in applicazione dell’articolo 108 capoverso 1 lettera b ODmed, che viene utilizzato diversamente dalla destinazione d’uso prevista o dalle istruzioni per l’uso: la relativa documentazione comprendente:
   - a. indicazioni sulla conformità del dispositivo medico-diagnostico in vitro o dispositivo ai sensi dell’articolo 2*a* capoverso 2 LATer,
   - b. informazione relativa al dispositivo medico-diagnostico in vitro o dispositivo ai sensi dell’articolo 2*a* capoverso 2 LATer,
   - c. analisi dei rischi della nuova utilizzazione e misure di sicurezza che ne derivano,
   - d. altri elementi che figurano nel dossier per lo sperimentatore (*Investigator’s Brochure,*IB) che concernono la nuova utilizzazione,
-  - e. elenco delle norme applicabili per i dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer, descrizione delle deroghe a queste ultime dovute alla nuova applicazione,
+  - e. elenco delle norme applicabili per i dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer, descrizione delle deroghe a queste ultime dovute alla nuova applicazione,
   - f. documentazione e motivazione di eventuali deroghe alla norma ISO 14155;
 - 3.6 foglio esplicativo e dichiarazione di consenso informato;
 - 3.7 eventuali decisioni sulla sperimentazione clinica delle autorità di vigilanza sui medicamenti di altri Paesi, compresi eventuali oneri e la relativa motivazione;
@@ -1122,17 +1125,17 @@ Allegato 4
 - 4.2 analisi dei rischi della sperimentazione clinica dal punto di vista della tutela dell’essere umano e dell’ambiente;
 - 4.3 una descrizione delle misure di sicurezza necessarie per la tutela degli esseri umani, degli animali e dell’ambiente, segnatamente le misure volte a impedire la liberazione di microrganismi nell’ambiente durante e dopo il trapianto o durante il trasporto, la conservazione e l’eliminazione.
 
-## 5 Documenti supplementari per le sperimentazioni cliniche con medicamenti, dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2a capoverso 2 LATer che possono emettere radiazioni ionizzanti
+## 5 Documenti supplementari per le sperimentazioni cliniche con medicamenti o dispositivi ai sensi dell’articolo 2a capoverso 2 LATer che possono emettere radiazioni ionizzanti
 
 - 5.1 Indicazioni relative ad aspetti essenziali della radioprotezione, in particolare un calcolo o una stima della dose efficace di radiazioni, delle dosi relative agli organi e delle dosi tumorali;
-- 5.2 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo 1991[^53] sulla radioprotezione;
+- 5.2 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo 1991[^69] sulla radioprotezione;
 - 5.3
-  in caso di medicamenti, dispositivi medico-diagnostici in vitro o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer contenenti sorgenti radioattive:
+  in caso di medicamenti o dispositivi ai sensi dell’articolo 2*a* capoverso 2 LATer contenenti sorgenti radioattive:
   - a. dati sulle caratteristiche radiofarmacologiche, segnatamente in materia di farmacocinetica, qualità, stabilità, purezza radiochimica e purezza radionuclidica,
   - b. in caso di radiofarmaci omologati: l’informazione professionale,
   - c. in caso di radiofarmaci non omologati: indicazioni sul procedimento di fabbricazione e sul controllo di qualità del radiofarmaco, nomi delle persone responsabili e indicazioni sulle loro qualifiche specifiche,
   - d. nomi delle persone responsabili dell’utilizzazione del radiofarmaco sull’essere umano e indicazioni sulle loro qualifiche specifiche,
-  - e. indicazioni secondo il modulo dell’UFSP per sperimentazioni cliniche con radiofarmaci o con sostanze contrassegnate come radioattive[^54].
+  - e. indicazioni secondo il modulo dell’UFSP per sperimentazioni cliniche con radiofarmaci o con sostanze contrassegnate come radioattive[^70].
 
 ## 6 Documenti relativi a sperimentazioni cliniche della categoria C di trapianti di organi, tessuti e cellule di origine umana
 
@@ -1154,7 +1157,7 @@ Allegato 5
 
 ## 1. Dati da iscrivere a registro
 
-Vanno iscritti a registro conformemente all’articolo 64 capoverso 1 i dati corrispondenti alla serie minima di dati fissata dall’OMS nella versione 1.2.1[^55].
+Vanno iscritti a registro conformemente all’articolo 64 capoverso 1 i dati corrispondenti alla serie minima di dati fissata dall’OMS nella versione 1.2.1[^71].
 
 ## 2. Dati da iscrivere nella banca dati complementare
 
@@ -1175,7 +1178,7 @@ Allegato 6
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^56]
+…[^72]
 
 [^1]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
 [^2]: RS 810.30
@@ -1184,52 +1187,68 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^5]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
 [^6]: Nuovo testo giusta l’all. n. 2 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
 [^7]: RS 812.213
-[^8]: Nuova espressione giusta l’all. n. 2 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281). Di detta mod. è tenuto conto in tutto il presente testo.
-[^9]: RS 812.213.3
-[^10]: RS 810.213
-[^11]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
-[^12]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
-[^13]: RS 812.213
-[^14]: Nuova espressione giusta l’all. 2 n. 2 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033). Di detta mod. è tenuto conto in tutto il presente testo.
-[^15]: RS 810.301
-[^16]: RS 814.50
-[^17]: RS 814.91
-[^18]: RS 221.229.1
-[^19]: RS 814.911
-[^20]: Nuova espr. giusta l’all. 11 n. 6 dell’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261). Di detta mod. é tenuto conto in tutto il presente testo.
-[^21]: Nuova espr. giusta l’all. 11 n. 6 dell’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261).
-[^22]: Nuovo testo giusta l’all. n. 2 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
-[^23]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
-[^24]: RU 2001 3487, 2010 1215
-[^25]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
-[^26]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
-[^27]: Nuovo testo giusta l’all. 11 n. 6 dell’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261).
-[^28]: RS 814.501
-[^29]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
-[^30]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
-[^31]: RS 812.212.1. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
-[^32]: RS 810.211
-[^33]: Correzione del 27 dic. 2013 (RU 2013 5579).
-[^34]: Correzione del 27 dic. 2013 (RU 2013 5579).
-[^35]: I registri possono essere consultati all’indirizzo: www.who.int > programmes and projects > clinical trials international registry platform.
-[^36]: Il registro può essere consultato all’indirizzo: www.clinicaltrials.gov.
-[^37]: RS 810.308
-[^38]: [RU 1993 1983]
-[^39]: [RU 2001 3511, 2004 4037 n. I 6, 2007 5651 n. II 3, 2010 1215 all. 7 4043, 2012 2777 all. 5 n. 4]
-[^40]: [RU 1993 2294]
-[^41]: RS 810.308
-[^42]: Il testo della direttiva può essere ottenuto dietro fattura, o consultato gratuitamente, presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.akademien-schweiz.ch > Publications > Directives et Recommandations.
-[^43]: Il testo della direttiva può essere consultato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.ich.org > Work Products > ICH Guidelines > Efficacy Guidelines.
-[^44]: Direttiva 93/42/CEE del Consiglio, del 14 giugno 1993, concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1; modificata da ultimo dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
-[^45]: Direttiva 90/385/CEE del Consiglio, del 20 giugno 1990, per il ravvicinamento delle legislazioni degli Stati membri relative ai dispositivi medici impiantabili attivi, GU L 189 del 20.7.1990, pag. 17; modificata da ultimo dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
-[^46]: Questa norma può essere consultata gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, e l’Istituto svizzero per gli agenti terapeutici, 3003 Berna. Può essere inoltre ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^47]: Il testo della linea guida può essere consultato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna oppure scaricato dal sito: www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
-[^48]: Il testo della Classificazione può essere ottenuto dietro fattura, o consultato gratuitamente, presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.who.int > health topics > Classifications.
-[^49]: RS 814.50
-[^50]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, Divisione radioprotezione, 3003 Berna, oppure scaricato dal sito www.bag.admin.ch > Vivere in salute > Ambiente & salute > Radiazioni, radioattività & suono.
-[^51]: Direttiva 93/42/CEE del Consiglio del 14 giugno 1993 concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1; modificata dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
-[^52]: Direttiva 90/385/CEE del Consiglio del 20 giugno 1990 per il ravvicinamento delle legislazioni degli Stati membri relative ai dispositivi medici impiantabili attivi, GU L 189 del 20.7.1990, pag. 17; modificata dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
-[^53]: RS 814.50
-[^54]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, Divisione radioprotezione, 3003 Berna, oppure scaricato dal sito www.bag.admin.ch > Vivere in salute > Ambiente & salute > Radiazioni, radioattività & suono.
-[^55]: La serie minima di dati può essere consultata gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricata dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.who.int > programmes and projects > clinical trials international registry platform > registry network.
-[^56]: Le mod. possono essere consultate alla RU 2013 3407.
+[^8]: Espr. stralciata giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, con effetto dal 26 mag. 2022 (RU 2022 294). Di detta mod. è tenuto conto in tutto il presente testo.
+[^9]: Nuova espr. giusta l’all. n. 2 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281). Di detta mod. è tenuto conto in tutto il presente testo.
+[^10]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^11]: RS 812.219
+[^12]: RS 810.306
+[^13]: RS 810.213
+[^14]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
+[^15]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
+[^16]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^17]: RS 812.213
+[^18]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^19]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^20]: RS 810.301
+[^21]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^22]: RS 812.213
+[^23]: RU 2001 3487
+[^24]: RS 814.50
+[^25]: RS 814.91
+[^26]: RS 221.229.1
+[^27]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^28]: RS 812.213
+[^29]: RU 2001 3487
+[^30]: RS 814.911
+[^31]: Nuova espr. giusta l’all. 11 n. 6 dell’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261). Di detta mod. é tenuto conto in tutto il presente testo.
+[^32]: Nuova espr. giusta l’all. 11 n. 6 dell’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261).
+[^33]: Nuovo testo giusta l’all. n. 2 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^34]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^35]: RS 812.213
+[^36]: RU 2001 3487
+[^37]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^38]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^39]: Nuovo testo giusta l’all. 11 n. 6 dell’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261).
+[^40]: RS 814.501
+[^41]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^42]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^43]: RS 812.212.1. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
+[^44]: RS 810.211
+[^45]: Correzione del 27 dic. 2013 (RU 2013 5579).
+[^46]: Correzione del 27 dic. 2013 (RU 2013 5579).
+[^47]: I registri possono essere consultati all’indirizzo: www.who.int > programmes and projects > clinical trials international registry platform.
+[^48]: Il registro può essere consultato all’indirizzo: www.clinicaltrials.gov.
+[^49]: RS 810.308
+[^50]: [RU 1993 1983]
+[^51]: [RU 2001 3511; 2004 4037 n. I 6; 2007 5651 n. II 3; 2010 1215 all. 7, 4043; 2012 2777 all. 5 n. 4]
+[^52]: [RU 1993 2294]
+[^53]: RS 810.308
+[^54]: Il testo della direttiva può essere ottenuto dietro fattura, o consultato gratuitamente, presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.akademien-schweiz.ch > Publications > Directives et Recommandations.
+[^55]: Il testo della direttiva può essere consultato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.ich.org > Work Products > ICH Guidelines > Efficacy Guidelines.
+[^56]: Direttiva 93/42/CEE del Consiglio, del 14 giugno 1993, concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1; modificata da ultimo dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
+[^57]: Direttiva 90/385/CEE del Consiglio, del 20 giugno 1990, per il ravvicinamento delle legislazioni degli Stati membri relative ai dispositivi medici impiantabili attivi, GU L 189 del 20.7.1990, pag. 17; modificata da ultimo dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
+[^58]: Questa norma può essere consultata gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, e l’Istituto svizzero per gli agenti terapeutici, 3003 Berna. Può essere inoltre ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^59]: Il testo della linea guida può essere consultato gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna oppure scaricato dal sito: www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
+[^60]: Il testo della Classificazione può essere ottenuto dietro fattura, o consultato gratuitamente, presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.who.int > health topics > Classifications.
+[^61]: RS 812.213
+[^62]: RU 2001 3487
+[^63]: RS 814.50
+[^64]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, Divisione radioprotezione, 3003 Berna, oppure scaricato dal sito www.bag.admin.ch > Vivere in salute > Ambiente & salute > Radiazioni, radioattività & suono.
+[^65]: RS 812.213
+[^66]: RU 2001 3487
+[^67]: Direttiva 93/42/CEE del Consiglio del 14 giugno 1993 concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1; modificata dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
+[^68]: Direttiva 90/385/CEE del Consiglio del 20 giugno 1990 per il ravvicinamento delle legislazioni degli Stati membri relative ai dispositivi medici impiantabili attivi, GU L 189 del 20.7.1990, pag. 17; modificata dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
+[^69]: RS 814.50
+[^70]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, Divisione radioprotezione, 3003 Berna, oppure scaricato dal sito www.bag.admin.ch > Vivere in salute > Ambiente & salute > Radiazioni, radioattività & suono.
+[^71]: La serie minima di dati può essere consultata gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricata dai siti www.bag.admin.ch > Medicina & ricerca > Ricerca sull’essere umano e www.who.int > programmes and projects > clinical trials international registry platform > registry network.
+[^72]: Le mod. possono essere consultate alla RU 2013 3407.
