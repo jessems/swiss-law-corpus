@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/329"
 title: "Verordnung vom 9. Mai 2012 über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV)"
 short: "ESV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2012-329-20200101-de-xml-1.xml"
+version: "2022-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20220526/de/xml/fedlex-data-admin-ch-eli-cc-2012-329-20220526-de-xml-8.xml"
 format: "akn"
 ---
 
 814.912
 
-Verordnung<br>über den Umgang mit Organismen <br>in geschlossenen Systemen
+Verordnung<br>über den Umgang mit Organismen in geschlossenen Systemen
 
 (Einschliessungsverordnung, ESV)
 
-vom 9. Mai 2012 (Stand am 1. Januar 2020)
+vom 9. Mai 2012 (Stand am 26. Mai 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 29*b* Absätze 2 und 3, 29*f*, 38 Absatz 3, 39 Absatz 1, <br>41 Absätze 2 und 3, 44 Absatz 3, 46 Absätze 2 und 3, 48 Absatz 2 sowie 59*b*<br>des Umweltschutzgesetzes vom 7. Oktober 1983[^1] (USG), <br>auf die Artikel 10 Absatz 2, 14, 19, 20, 24 Absätze 2 und 3, 25 und 34 <br>des Gentechnikgesetzes vom 21. März 2003[^2] (GTG) <br>und auf die Artikel 26 Absätze 2 und 3, 29 sowie 78 Absatz 1 des Epidemiengesetzes vom 28. September 2012[^3]<br>sowie in Ausführung der Artikel 8 Buchstaben g, h und l sowie 19 Absatz 4 <br>des Übereinkommens vom 5. Juni 1992[^4] über die Biologische Vielfalt,[^5]
+gestützt auf die Artikel 29*b* Absätze 2 und 3, 29*f*, 38 Absatz 3, 39 Absatz 1, 41 Absätze 2 und 3, 44 Absatz 3, 46 Absätze 2 und 3, 48 Absatz 2 sowie 59*b* des Umweltschutzgesetzes vom 7. Oktober 1983[^1] (USG), <br>auf die Artikel 10 Absatz 2, 14, 19, 20, 24 Absätze 2 und 3, 25 und 34 des Gentechnikgesetzes vom 21. März 2003[^2] (GTG) <br>und auf die Artikel 26 Absätze 2 und 3, 29 sowie 78 Absatz 1 des Epidemiengesetzes vom 28. September 2012[^3] <br>sowie in Ausführung der Artikel 8 Buchstaben g, h und l sowie 19 Absatz 4 des Übereinkommens vom 5. Juni 1992[^4] über die Biologische Vielfalt,[^5]
 
 verordnet:
 
@@ -47,7 +47,7 @@ Diese Verordnung soll den Menschen, die Tiere und die Umwelt sowie die biologisc
 Diese Verordnung gilt nicht für den Umgang mit Organismen:
 
 - a. nach der Verordnung vom 20. September 2013[^10] über klinische Versuche in der Humanforschung;
-- b. bei der Eigenanwendung von Medizinprodukten zur In-vitro-Diagnostik, deren Abgabe nach Artikel 17 Absatz 3 der Medizinprodukteverordnung vom 17. Oktober 2001[^11] bewilligt ist.[^12]
+- b.[^11] bei der Eigenanwendung von Produkten, deren Abgabe nach Artikel 61 Absatz 3 oder 84 der Verordnung vom 4. Mai 2022 über In-vitro-Diagnostika bewilligt ist.[^12]
 
 ###### Art. 3 Begriffe
 
@@ -67,7 +67,7 @@ Im Sinne dieser Verordnung gelten als:
 - i. *Umgang**:* jede beabsichtigte Tätigkeit mit Organismen, insbesondere das Verwenden, Verarbeiten, Vermehren, Verändern, Nachweisen, Transportieren, Lagern oder Entsorgen;
 - j.[^13] *missbräuchliche Verwendung*: der Umgang mit einschliessungspflichtigen Organismen, bei dem unerlaubt und vorsätzlich Mensch, Tier und Umwelt oder die biologische Vielfalt und deren nachhaltige Nutzung gefährdet oder beeinträchtigt werden.
 
-# 2. Kapitel: Anforderungen an den Umgang mit Organismen <br>in geschlossenen Systemen
+# 2. Kapitel: Anforderungen an den Umgang mit Organismen in geschlossenen Systemen
 
 ## 1. Abschnitt: Allgemeine Anforderungen
 
@@ -154,7 +154,7 @@ Zur Bewertung des ermittelten Risikos ist die geplante Tätigkeit nach den Krite
 
 <sup>4</sup> Handelt es sich um eine Tätigkeit, bei der Arbeitnehmerinnen und Arbeitnehmer Mikroorganismen ausgesetzt sein können, so kann die Risikoermittlung und ‑bewertung nach dieser Verordnung mit der Risikobewertung nach den Artikeln 5–7 der Verordnung vom 25. August 1999[^23] über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen kombiniert werden.
 
-## 2. Abschnitt: Anforderungen an den Umgang mit gentechnisch veränderten, <br>pathogenen oder einschliessungspflichtigen gebietsfremden Organismen
+## 2. Abschnitt: Anforderungen an den Umgang mit gentechnisch veränderten, pathogenen oder einschliessungspflichtigen gebietsfremden Organismen
 
 ###### Art. 8 Meldung von Tätigkeiten der Klasse 1
 
@@ -271,7 +271,7 @@ Die vom Kanton bezeichnete Fachstelle ist unverzüglich zu informieren, sofern b
 
 Die Kontaktstelle hat folgende administrative Aufgaben:
 
-- a. sie nimmt die Meldungen und Bewilligungsgesuche nach den Artikeln <br> 8–12 sowie die Meldungen nach der Verordnung vom 25. August 1999[^28] über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen entgegen;
+- a. sie nimmt die Meldungen und Bewilligungsgesuche nach den Artikeln 8–12 sowie die Meldungen nach der Verordnung vom 25. August 1999[^28] über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen entgegen;
 - b. sie prüft die Meldungen und Bewilligungsgesuche, fordert allfällige fehlende Angaben innert 20 Tagen nach und bestätigt die Vollständigkeit der meldenden oder gesuchstellenden Person;
 - c. sie übermittelt die vollständigen Meldungen und Bewilligungsgesuche dem zuständigen Bundesamt (Art. 18 Abs. 1) zum Entscheid und den Fachstellen (Art. 18 Abs. 2) zur Stellungnahme;
 - d. sie zeigt den Eingang der Meldungen und Bewilligungsgesuche im Bundesblatt an und macht die Meldungen und Bewilligungsgesuche, soweit sie nicht vertraulich sind, öffentlich zugänglich;
@@ -327,7 +327,7 @@ Als Fachstellen gelten:
 
 <sup>4</sup> Das zuständige Bundesamt übermittelt seinen Entscheid an die gesuchstellende Person, die Fachstellen sowie die Kontaktstelle Biotechnologie des Bundes.
 
-###### Art. 21 Bewilligung für das Ändern, Ersetzen oder Weglassen <br>bestimmter besonderer Sicherheitsmassnahmen
+###### Art. 21 Bewilligung für das Ändern, Ersetzen oder Weglassen bestimmter besonderer Sicherheitsmassnahmen
 
 <sup>1</sup> Das zuständige Bundesamt erteilt die Bewilligung für die beantragten Abweichungen von bestimmten besonderen Sicherheitsmassnahmen bei Vorliegen der Voraussetzungen (Art. 12 Abs. 3 Bst. a) innerhalb von 90 Tagen nach Bestätigung der Vollständigkeit. Es berücksichtigt dabei die eingegangenen Stellungnahmen der Fachstellen.
 
@@ -679,7 +679,7 @@ Anhang 3
 
 Anhang 3.1
 
-# Angaben für die globale Meldung von Tätigkeiten <br>mit gentechnisch veränderten Organismen der Klasse 1
+# Angaben für die globale Meldung von Tätigkeiten mit gentechnisch veränderten Organismen der Klasse 1
 
 Die globale Meldung nach Artikel 8 umfasst folgende Angaben:
 
@@ -690,7 +690,7 @@ Die globale Meldung nach Artikel 8 umfasst folgende Angaben:
 
 Anhang 3.2
 
-# Angaben für die Meldung und Bewilligung <br>von Tätigkeiten der Klassen 2–4
+# Angaben für die Meldung und Bewilligung von Tätigkeiten der Klassen 2–4
 
 ## 1 Grundsätze
 
@@ -716,7 +716,6 @@ Anhang 3.2
 - e. Art der Abfälle und ihre Entsorgung;
 - f. vorgesehene Sicherheitsstufen und Sicherheitsmassnahmen für die Tätigkeiten und gegebenenfalls einzelne Arbeitsschritte;
 - g. Informationen zu Zeitpunkt und Ort der Einfuhr von humanpathogenen Organismen der Gruppen 3 und 4.
-- [tab]
 
 Anhang 4
 
@@ -742,7 +741,7 @@ Folgende Sicherheitsmassnahmen gelten für alle Arten und Klassen von Tätigkeit
 
 ## 2 Besondere Sicherheitsmassnahmen
 
-### 2.1 Tätigkeiten mit gentechnisch veränderten<br>oder pathogenen Organismen
+### 2.1 Tätigkeiten mit gentechnisch veränderten oder pathogenen Organismen
 
 Über die allgemeinen Sicherheitsmassnahmen hinaus sind, je nach Art und Klasse der Tätigkeit, besondere Sicherheitsmassnahmen zu ergreifen, die:
 
@@ -775,7 +774,7 @@ HEPA-Filter bedeutet High Efficiency Particulate Air Filter (Hochleistungs-Schwe
 | 1 | Arbeitsbereich von übrigen Bereichen räumlich abgetrennt | – – – – | P – – – | P L G V | P L G V |
 | 2 | Zugang zum Arbeitsbereich eingeschränkt | – – – – | P L G V | P L G V | P L G V |
 | 3 | Tierhaltungsräume durch verriegelbare Türen abgetrennt | – – – V nur in Anlagen mit Wirbeltieren | – – – V nur in Anlagen mit Wirbeltieren | – – – V | – – – V |
-| 4 | Der Zugang zum Arbeitsbereich muss durch eine Schleuse (getrennter Raum) erfolgen. Die innere Seite der Schleuse muss von der äusseren Seite durch Umkleideeinrichtungen, und vorzugsweise durch abschliessbare Türen, getrennt sein. | – – – – | – – – – | [P] [L] [G] [V] | P L G V Schleusentüren gegenseitig <br>verriegelt |
+| 4 | Der Zugang zum Arbeitsbereich muss durch eine Schleuse (getrennter Raum) erfolgen. Die innere Seite der Schleuse muss von der äusseren Seite durch Umkleideeinrichtungen, und vorzugsweise durch abschliessbare Türen, getrennt sein. | – – – – | – – – – | [P] [L] [G] [V] | P L G V Schleusentüren gegenseitig verriegelt |
 | 5 | Duscheinrichtungen in Schleuse | – – – – | – – – – | P L G V Je nach Risiko kann auf diese Massnahme ohne Bewilligung des zuständigen Bundesamts verzichtet werden. | [P] [L] [G] [V] |
 | 6 | Einrichtung zur persönlichen Dekontamination im Arbeitsbereich | – – – – | P L G V | P L G V | P L G V |
 | 7 | Sichtfenster oder andere Vorrichtung zur Beobachtung des Arbeitsbereichs | – – – – | – – – – | [P] [L] [G] [V] | P L G V |
@@ -784,8 +783,8 @@ HEPA-Filter bedeutet High Efficiency Particulate Air Filter (Hochleistungs-Schwe
 | 10 | Räume mit leicht abwaschbaren Wänden | – – – – | – – – – | P L G V | P L G V |
 | 11 | Arbeitsbereich so abgedichtet, dass Begasung möglich ist | – – – – | [P] – – – | [P] [L] [G] [V] | P L G V |
 | 12 | Atmosphärischer Unterdruck des Arbeitsbereichs gegenüber der unmittelbaren Umgebung | – – – – | – – – – | [P] [L] [G] [V] | P L G V |
-| 13 | Zuluft zum Arbeitsbereich <br>via HEPA-Filter | – – – – | – – – – | [P] – – – | [P] [L] [G] [V] |
-| 14 | Abluft des Arbeitsbereichs <br>via HEPA-Filter | – – – – | – – – – | P [L] [G] [V] | P L G V Für Viren, die nicht durch HEPA-Filter zurückgehalten werden, sind zusätzliche Massnahmen erforderlich. |
+| 13 | Zuluft zum Arbeitsbereich via HEPA-Filter | – – – – | – – – – | [P] – – – | [P] [L] [G] [V] |
+| 14 | Abluft des Arbeitsbereichs via HEPA-Filter | – – – – | – – – – | P [L] [G] [V] | P L G V Für Viren, die nicht durch HEPA-Filter zurückgehalten werden, sind zusätzliche Massnahmen erforderlich. |
 | 15 | Mikroorganismen müssen in einem primären geschlossenen System gehalten werden, das den Prozess physikalisch ganz vom übrigen Arbeitsbereich abtrennt. Dieses primäre geschlossene System muss vollständig innerhalb des Arbeitsbereichs sein. | – – – – | P – – – | P – – – | P – – – |
 | 16 | Der Arbeitsbereich muss so gebaut sein, dass er ein allfälliges Austreten des gesamten Inhalts des primären geschlossenen Systems auffangen und zurückhalten kann. | P – – – | P – – – | P – – – | P – – – |
 | 17 | Anforderungen an die Abluft aus dem primären geschlossenen System | – – – – | P – – – Entweichen von Organismen minimieren | P – – – Entweichen von Organismen verhindern | P – – – Entweichen von Organismen verhindern |
@@ -794,15 +793,15 @@ HEPA-Filter bedeutet High Efficiency Particulate Air Filter (Hochleistungs-Schwe
 | 19 | Oberflächen gegen Wasser, Säuren, Laugen, Lösungs-, Desinfektions- und Dekontaminationsmittel resistent | P L G V Werkbank | P L G V Werkbank | P L G V Werkbank und Fussboden | P L G V Werkbank, Fussboden, Decke und Wände |
 | 20 | Arbeitsbereich mit kompletter, eigener Ausrüstung | – – – – | – – – – | [P] [L] [G] [V] | P L G V |
 | 21 | Mikrobiologische Sicherheitswerkbank (MSW), falls mit Mikroorganismen gearbeitet wird | – – – – | [P] [L] [G] [V] | P L G V | P L G V MSW III inklusive Ein- und Ausschleusesystem oder MSW II mit Vollschutz; auf den Vollschutz kann bei Tätigkeiten mit Tier- und Pflanzenpathogenen verzichtet werden, wenn das zuständige Bundesamt dies bewilligt |
-| 22 | Massnahmen gegen die die Verbreitung von Aerosolen | – – – – | P L G V Aerosolverbreitung minimieren | P L G V Aerosolverbreitung verhindern | P L G V Aerosolverbreitung verhindern |
+| 22 | Massnahmen gegen die Verbreitung von Aerosolen | – – – – | P L G V Aerosolverbreitung minimieren | P L G V Aerosolverbreitung verhindern | P L G V Aerosolverbreitung verhindern |
 | 23 | … |  |  |  |  |
-| 24 | Für die jeweilige Tierart geeignete Haltungssysteme (z.B. Käfige), die leicht zu dekontaminieren sind | – – – V waschbar | – – – V dekontaminierbar | – – – V dekontaminierbar | – – – V dekontaminierbar |
+| 24 | Für die jeweilige Tierart geeignete Haltungssysteme (z. B. Käfige), die leicht zu dekontaminieren sind | – – – V waschbar | – – – V dekontaminierbar | – – – V dekontaminierbar | – – – V dekontaminierbar |
 | 25 | Filter an den Isolatoren (Isolator = durchsichtiger Behälter, in dem das Tier inner- oder ausserhalb eines Käfigs aufbewahrt wird) oder isolierte Räume (für grosse Tiere) | – – – – | – – – [V] | – – – V | – – – V |
 | 26 | Anforderungen an Dichtungen von primären geschlossenen Systemen | – – – – | P – – – Entweichen von Organismen minimieren | P – – – Entweichen von Organismen verhindern | P – – – Entweichen von Organismen verhindern |
 |  | Arbeitsorganisation |  |  |  |  |
 | 27 | Geeignete Bekleidung für den Arbeitsbereich | P L G V für Labortätigkeiten: Laborbekleidung | P L G V für Labortätigkeiten: Laborbekleidung | P L G V geeignete Schutzkleidung und gegebenenfalls Schuhe | P L G V vollständiger Kleider- und Schuhwechsel vor dem Betreten bzw. Verlassen |
 | 28 | Persönliche Schutzausrüstungen Personenbezogene Schutzmassnahmen sind je nach Tätigkeit und verwendeten Organismen zu treffen. | P L G V | P L G V | P L G V | P L G V |
-| 29 | Regelmässige Desinfektion <br>der Arbeitsplätze | – – – – | P L G V | P L G V | P L G V |
+| 29 | Regelmässige Desinfektion der Arbeitsplätze | – – – – | P L G V | P L G V | P L G V |
 | 30 | Inaktivierung der Mikroorganismen im Ausfluss von Abwaschbecken, Leitungen und Duschen | – – – – | – – – – | [P] [L] [G] [V] | P L G V |
 | 31 | Austritt von kontaminiertem Ablaufwasser | – – [G] – minimieren | – – [G] – minimieren | – – G – verhindern | – – G – verhindern |
 | 32 | Entweichen von reproduktiven Pflanzenteilen über die Luft oder über Vektoren | – – [G] – minimieren | – – [G] – minimieren | – – G – verhindern | – – G – verhindern |
@@ -811,7 +810,7 @@ HEPA-Filter bedeutet High Efficiency Particulate Air Filter (Hochleistungs-Schwe
 | 35 | Entweichen von Organismen während des innerbetrieblichen Transports zwischen verschiedenen Arbeitsbereichen minimieren oder verhindern | P L G V minimieren | P L G V minimieren | P L G V verhindern | P L G V verhindern |
 | 36 | Inaktivierung der Mikroorganismen in kontaminiertem Material, im Abfall und an kontaminierten Geräten, von Tieren und Pflanzen sowie Prozessflüssigkeit bei Produktionstätigkeiten «P» | P L G V Unschädliche Entsorgung; Inaktivierung von gentechnisch veränderten Mikroorganismen vor Ort oder Entsorgung als Sonderabfall; Inaktivierungsmethoden sind zulässig, wenn deren Wirksamkeit nachgewiesen ist. | [P] [L] [G] [V] Autoklavierung im Gebäude, kann ausserhalb erfolgen, wenn das zuständige Bundesamt dies bewilligt; andere gleichwertige Inaktivierungsmethoden sind zulässig, wenn deren Wirksamkeit nachgewiesen ist; als Sonderabfall entsorgt werden können: a. kontami-niertes Material, Tierkadaver, diagnostische Proben; b. feste Kulturen, wenn das zuständige Bundesamt dies bewilligt | [P] [L] [G] [V] Autoklavierung im Arbeitsbereich, kann anderswo im Gebäude erfolgen, wenn das zuständige Bundesamt dies bewilligt; andere gleichwertige Inaktivierungsmethoden sind zulässig, wenn sie validiert sind; der Autoklav kann weggelassen werden, wenn das zuständige Bundesamt dies bewilligt. | P L G V Inaktivierung und Durchreicheauto-klav im Arbeitsbereich |
 
-### 2.2 Tätigkeiten mit einschliessungspflichtigen gebietsfremden<br>Organismen
+### 2.2 Tätigkeiten mit einschliessungspflichtigen gebietsfremden Organismen
 
 <sup>1</sup> Für Tätigkeiten mit einschliessungspflichtigen gebietsfremden Organismen muss an sämtlichen möglichen Austrittspfaden durch geeignete besondere Sicherheitsmassnahmen sichergestellt werden, dass ein Entweichen von einschliessungspflichtigen gebietsfremden Organismen:
 
@@ -838,7 +837,7 @@ Anhang 5
 [^8]: Fassung gemäss Ziff. III 2 der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
 [^9]: SR 832.321
 [^10]: SR 810.305
-[^11]: SR 812.213
+[^11]: Fassung gemäss Anhang 5 Ziff. 2 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
 [^12]: Fassung gemäss Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
 [^13]: Eingefügt durch Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
 [^14]: SR 814.911
@@ -865,10 +864,10 @@ Anhang 5
 [^35]: Eingefügt durch Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
 [^36]: SR 172.041.1
 [^37]: SR 172.010.1
-[^38]: [AS 1999 2783, 2003 4793 Ziff. I 3, 2006 4705 Ziff. II 82, 2007 4477 Ziff. IV 35, 2008 4377 Anhang 5 Ziff. 6]
+[^38]: [AS 1999 2783; 2003 4793 Ziff. I 3; 2006 4705 Ziff. II 82; 2007 4477 Ziff. IV 35; 2008 4377 Anhang 5 Ziff. 6]
 [^39]: [AS 2001 2878]
 [^40]: Eingefügt durch Anhang 8 Ziff. 4 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
-[^41]: AS 2010 6167, 2011 3331, 2012 6385, 2014 4009, 2015 4567, 2016 2445 3215, 2017 6141, 2018 2041
+[^41]: AS 2010 6167; 2011 3331; 2012 6385; 2014 4009; 2015 4567; 2016 2445, 3215; 2017 6141; 2018 2041
 [^42]: SR 916.401
 [^43]: SR 455.1
 [^44]: SR 455.1
