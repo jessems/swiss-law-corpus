@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/644"
 title: "Ordinanza sull'organizzazione del 20 settembre 2013 relativa alla legge sulla ricerca umana (Ordinanza sull'organizzazione relativa alla LRUm, Org-LRUm)"
 short: "Org-LRUm"
 lang: "it"
-version: "2021-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20210526/it/xml/fedlex-data-admin-ch-eli-cc-2013-644-20210526-it-xml-1.xml"
+version: "2022-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20220526/it/xml/fedlex-data-admin-ch-eli-cc-2013-644-20220526-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza sull’organizzazione <br>relativa alla legge sulla ricerca umana
 
 (Ordinanza sull’organizzazione relativa alla LRUm, Org-LRUm)
 
-del 20 settembre 2013 (Stato 26 maggio 2021)
+del 20 settembre 2013 (Stato 26 maggio 2022) (Stato 26 maggio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -100,7 +100,7 @@ I membri della commissione d’etica si ricusano se:
 La commissione d’etica decide nella composizione di tre membri su:
 
 - a.[^2] sperimentazioni cliniche della categoria A secondo gli articoli 19 capoverso 1, 20 capoverso 1, 49 capoverso 1 e 61 capoverso 1 dell’ordinanza del 20 settembre 2013<sup>[^3]</sup> sulle sperimentazioni cliniche (OSRUm), se la sperimentazione non solleva questioni particolari di natura etica, scientifica o giuridica;
-- a<sup>bis</sup>.[^4] sperimentazioni cliniche con dispositivi della sottocategoria A1 secondo l’articolo 6 capoverso 1 dell’ordinanza del 1° luglio 2020 [^5] sulle sperimentazioni cliniche con dispositivi medici, se la sperimentazione non solleva questioni particolari di natura etica, scientifica o giuridica;
+- a<sup>bis</sup>.[^4] sperimentazioni cliniche della sottocategoria A1 secondo gli articoli 6 capoverso 2 lettera a e 6*a* capoverso 1 lettera a dell’ordinanza del 1° luglio 2020[^5] sulle sperimentazioni cliniche con dispositivi medici, se la sperimentazione non solleva questioni particolari di natura etica, scientifica o giuridica;
 - b. progetti di ricerca con persone della categoria A secondo l’articolo 7 capoverso 1 dell’ordinanza del 20 settembre 2013[^6] sulla ricerca umana;
 - c. la riutilizzazione di materiale biologico e di dati sanitari personali per la ricerca in caso di assenza di consenso o informazione secondo l’articolo 34 LRUm, se non solleva questioni particolari di natura etica, scientifica o giuridica;
 - d. progetti di ricerca su persone decedute, ad eccezione dei progetti di ricerca su persone decedute sottoposte a respirazione artificiale secondo l’articolo 37 capoverso 2 LRUm;
@@ -217,8 +217,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2014.
 [^1]: RS 810.30
 [^2]: Nuovo testo giusta l’all. n. 3 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
 [^3]: RS 810.305
-[^4]: Introdotta dall’all. 2 n. 3 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
-[^5]: RS 812.213.3
+[^4]: Introdotta dall’all. 2 n. 3 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici (RU 2020 3033). Nuovo testo giusta l’all. 2 n. 3 dell’O del 4 mag. 2022, in vigore dal 26 mag. 2022 (RU 2022 294).
+[^5]: RS 810.306
 [^6]: RS 810.301
 [^7]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
 [^8]: RS 810.305
