@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/642"
 title: "Ordinance of 20 September 2013 on Human Research with the Exception of Clinical Trials (Human Research Ordinance, HRO)"
 short: "HRO"
 lang: "en"
-version: "2021-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20210526/en/xml/fedlex-data-admin-ch-eli-cc-2013-642-20210526-en-xml-1.xml"
+version: "2022-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20220526/en/xml/fedlex-data-admin-ch-eli-cc-2013-642-20220526-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Human Research with the Exception of Clinical Trials
 
 (Human Research Ordinance, HRO)
 
-of 20 September 2013 (Status as of 26 May 2021)
+of 20 September 2013 (Status as of 26 May 2022)
 
 The Swiss Federal Council,
 
@@ -101,7 +101,10 @@ Sampling biological material or collecting health-related personal data entails 
 - c. removing or collecting bodily substances without invasive interventions (in particular, saliva, urine and stool samples);
 - d. taking swabs;
 - e. magnetic resonance imaging scans without a contrast medium, ultrasound examinations or electrograms;
-- f.[^3] examinations using medical devices in accordance with Article 3 of the Medical Devices Ordinance of 1 July 2020[^4] that bear a conformity marking and are used without a contrast medium, and examinations using authorised medicinal products capable of emitting ionising radiation, provided that the effective dose is below 5 mSv per research project and per participant.
+- f.[^3]
+  examinations using ionising radiation, provided that the effective dose is below 5 mSv per research project and per person concerned and:
+  - 1. the medicinal product used is authorised or exempt from authorisation, or
+  - 2. the devices under Article 1 of the Medical Devices Ordinance of 1 July 2020<sup>[^4]</sup> bear conformity markings and no contrast medium is used.
 
 ###### Art. 8 Information
 
@@ -707,7 +710,7 @@ Annex 2
 
 [^1]: SR 810.30
 [^2]: SR 810.305
-[^3]: Amended by Annex 2 No 1 of the O of 1 July 2020 on Clinical Trials with Medical Devices, in force since 26 May 2021 (AS 2020 3033).
+[^3]: Amended by Annex 2 No 1 of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
 [^4]: SR 812.213
 [^5]: SR 810.305
 [^6]: SR 810.305
