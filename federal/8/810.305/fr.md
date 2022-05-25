@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Ordonnance du 20 septembre 2013 sur les essais cliniques hors essais cliniques de dispositifs médicaux (Ordonnance sur les essais cliniques, OClin)"
 short: "OClin"
 lang: "fr"
-version: "2021-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20210526/fr/xml/fedlex-data-admin-ch-eli-cc-2013-643-20210526-fr-xml-1.xml"
+version: "2022-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20220526/fr/xml/fedlex-data-admin-ch-eli-cc-2013-643-20220526-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les essais cliniques hors essais cliniques de dispositifs méd
 
 (Ordonnance sur les essais cliniques, OClin)
 
-du 20 septembre 2013 (Etat le 26 mai 2021)
+du 20 septembre 2013 (Etat le 26 mai 2022)
 
 Le Conseil fédéral suisse,
 
@@ -37,10 +37,10 @@ La présente ordonnance règle:
 - a.[^5]
   les exigences fixées pour la réalisation:
   - 1.[^6] d’essais cliniques de médicaments, y compris de combinaisons au sens de l’art. 2, al. 1, let. f et g, de l’ordonnance du 1<sup>er</sup> juillet 2020 sur les dispositifs médicaux (ODim)[^7], ou de transplants standardisés,
-  - 2. d’essais cliniques de dispositifs médicaux de diagnostic *in vitro* ou de dispositifs au sens de l’art. 2*a*, al. 2, LPTh[^8],
+  - 2. d’essais cliniques …[^8] de dispositifs au sens de l’art. 2*a*, al. 2, LPTh[^9],
   - 3. d’essais cliniques de transplantation,
   - 4. d’essais cliniques qui ne sont pas des essais cliniques visés aux ch. 1 à 3;
-- b. les procédures d’autorisation et de déclaration[^9] pour les essais cliniques;
+- b. les procédures d’autorisation et de déclaration[^10] pour les essais cliniques;
 - c. les tâches et les compétences des commissions d’éthique de la recherche (commissions d’éthique), de l’Institut suisse des produits thérapeutiques (institut) ainsi que de l’Office fédéral de la santé publique (OFSP) en matière de procédures d’autorisation et de déclaration;
 - d. l’enregistrement des essais cliniques et l’accès du public au registre.
 
@@ -48,10 +48,10 @@ La présente ordonnance règle:
 
 Sont applicables:
 
-- a. pour les essais cliniques de dispositifs médicaux au sens de l’ODim, l’ordonnance du 1<sup>er</sup> juillet 2020 sur les essais cliniques de dispositifs médicaux[^10];
-- b. pour les essais cliniques de xénotransplantation, l’ordonnance du 16 mars 2007 sur la xénotransplantation[^11].[^12]
+- a.[^11] pour les essais cliniques de dispositifs médicaux au sens de l’art. 1 ODim et de l’art. 1 de l’ordonnance du 4 mai 2022 sur les dispositifs médicaux de diagnostic in vitro[^12], l’ordonnance du 1<sup>er</sup> juillet 2020 sur les essais cliniques de dispositifs médicaux[^13];
+- b. pour les essais cliniques de xénotransplantation, l’ordonnance du 16 mars 2007 sur la xénotransplantation[^14].[^15]
 
-###### Art. 2[^13] Définitions
+###### Art. 2[^16] Définitions
 
 Dans la présente ordonnance, on entend par:
 
@@ -64,7 +64,10 @@ Dans la présente ordonnance, on entend par:
   - 3. le prélèvement ou le recueil de substances corporelles sans mesures invasives, notamment les échantillons de salive, d’urine ou de selles,
   - 4. les frottis,
   - 5. les tomographies à résonance magnétique sans produit de contraste, échographies et électrogrammes,
-  - 6. les examens au moyen de dispositifs médicaux au sens de l’art. 3 ODim[^14] pourvus d’un marquage de conformité sans produit de contraste ou au moyen de médicaments autorisés susceptibles d’émettre des rayonnements ionisants, dans la mesure où la dose efficace est inférieure à 5 mSv par projet de recherche et par personne examinée;
+  - 6.[^17]
+    les examens au moyen de rayonnements ionisants, dans la mesure où la dose efficace est inférieure à 5 mSv par projet de recherche et par personne examinée et où:
+    - – les médicaments utilisés à cet effet sont autorisés ou dispensés d’une autorisation, ou
+    - – les dispositifs au sens de l’art. 1 ODim[^18] sont pourvus d’un marquage de conformité et aucun produit de contraste n’est utilisé;
 - d. *promoteur:* toute personne ou institution dont le siège ou une représentation se trouvent en Suisse, qui assume la responsabilité de l’initiative d’un essai clinique en Suisse, notamment du lancement, de la gestion et du financement;
 - e. *investigateur:*toute personne responsable de la réalisation pratique de l’essai clinique en Suisse ainsi que de la protection des personnes participant à l’essai clinique au lieu de réalisation; lorsqu’un investigateur assume la responsabilité de l’initiative d’un essai clinique en Suisse, il est également promoteur.
 
@@ -108,9 +111,9 @@ L’investigateur d’un essai clinique doit:
 - a. justifier d’une formation suffisante en matière de bonnes pratiques cliniques ainsi que des connaissances et de l’expérience professionnelles nécessaires; et
 - b. disposer des connaissances relatives aux exigences légales applicables aux essais cliniques ou être en mesure de les garantir par le biais d’un expert.
 
-<sup>2</sup> L’investigateur d’un essai clinique de médicaments ou de transplantation doit de surcroît être habilité à exercer la profession de médecin sous sa propre responsabilité professionnelle.
+<sup>2</sup> L’investigateur d’un essai clinique de médicaments, de produits au sens de l’art. 2*a*, al. 2, LPTh ou de transplantation doit de surcroît être habilité à exercer la profession de médecin sous sa propre responsabilité professionnelle.[^19]
 
-<sup>3</sup> S’agissant d’essais cliniques de dispositifs médicaux de diagnostic *in vitro*[^15] ou de dispositifs au sens de l’art. 2*a*, al. 2, LPTh et d’essais cliniques au sens du chapitre 4, la responsabilité à titre d’investigateur peut également être assumée par une personne sans qualification médicale, pour autant qu’elle soit habilitée à exercer sous sa propre responsabilité la profession qui lui donne les qualifications spécifiquement requises pour pratiquer l’essai clinique.
+<sup>3</sup> S’agissant d’essais cliniques au sens du chapitre 4, la responsabilité à titre d’investigateur peut également être assumée par une personne sans qualification médicale, pour autant qu’elle soit habilitée à exercer sous sa propre responsabilité la profession qui lui donne les qualifications spécifiquement requises pour pratiquer l’essai clinique.[^20]
 
 <sup>4</sup> Les autres personnes qui accomplissent l’essai clinique doivent disposer des connaissances et de l’expérience professionnelles nécessaires à l’activité concernée.
 
@@ -132,7 +135,7 @@ En plus des informations figurant à l’art. 16, al. 2, LRH, la personne concer
 - h. du promoteur et des principales sources de financement de l’essai clinique;
 - i. d’autres éléments nécessaires pour qu’elle puisse prendre sa décision.
 
-<sup>2</sup> Si une réutilisation du matériel biologique prélevé lors de l’essai clinique ou des données personnelles liées à la santé récoltées lors de l’essai clinique est prévue pour la recherche, les informations figurant aux art. 28 à 32 de l’ordonnance du 20 septembre 2013 relative à la recherche sur l’être humain[^16] doivent être fournies à la personne concernée.
+<sup>2</sup> Si une réutilisation du matériel biologique prélevé lors de l’essai clinique ou des données personnelles liées à la santé récoltées lors de l’essai clinique est prévue pour la recherche, les informations figurant aux art. 28 à 32 de l’ordonnance du 20 septembre 2013 relative à la recherche sur l’être humain[^21] doivent être fournies à la personne concernée.
 
 <sup>3</sup> L’information peut être effectuée par étapes successives. Elle peut, de plus, être donnée autrement que sous forme de texte.
 
@@ -173,11 +176,11 @@ L’anonymisation du matériel biologique et des données personnelles n’est p
 
 <sup>1</sup>
 
-Est libéré de la responsabilité liée à l’essai clinique au sens de l’art. 19 LRH celui qui prouve que le dommage est imputable à:
+Est libéré de la responsabilité liée à l’essai clinique au sens de l’art. 19, al. 1, LRH celui qui prouve que le dommage est imputable à:[^22]
 
 - a. l’administration d’un médicament autorisé et utilisé conformément à l’information professionnelle;
 - b. l’administration d’un médicament autorisé, lorsque la directive dont l’élaboration obéit à des critères de qualité reconnus internationalement en établit le caractère standard;
-- c. l’emploi d’un dispositif médical de diagnostic *in vitro* ou d’un dispositif au sens de l’art. 2*a*, al. 2, LPTh pourvu d’une marque de conformité et utilisé conformément au mode d’emploi;
+- c.[^23] l’emploi d’un produit au sens de l’art. 2*a*, al. 2, LPTh qui a été déclaré conformément à l’art. 6, al. 3, ODim[^24] dans sa version du 1<sup>er</sup> janvier 2002[^25] en application de l’art. 108, al. 1, let. b, ODim et utilisé conformément au mode d’emploi;
 - d. l’application d’une autre intervention liée à la santé lorsque la directive dont l’élaboration obéit à des critères de qualité reconnus internationalement en établit le caractère standard.
 
 <sup>2</sup>
@@ -191,8 +194,8 @@ Est en outre libéré de la responsabilité au sens de l’art. 19, al. 1, LRH c
 
 La prescription pour le droit à l’indemnisation des dommages dus à:
 
-- a. l’application de rayons ionisants est réglée par l’art. 40 de la loi du 22 mars 1991 sur la radioprotection[^17];
-- b. l’utilisation d’organismes génétiquement modifiés est réglée par l’art. 32 de la loi du 21 mars 2003 sur le génie génétique[^18].
+- a. l’application de rayons ionisants est réglée par l’art. 40 de la loi du 22 mars 1991 sur la radioprotection[^26];
+- b. l’utilisation d’organismes génétiquement modifiés est réglée par l’art. 32 de la loi du 21 mars 2003 sur le génie génétique[^27].
 
 ###### Art. 12 Exceptions à l’obligation de garantie
 
@@ -218,7 +221,7 @@ L’obligation de garantie peut être remplie:
 
 <sup>1</sup> Il est interdit à l’assureur de résilier le contrat d’assurance après la survenance du sinistre.
 
-<sup>2</sup> Dans le cadre de la couverture d’assurance, la personne lésée ou ses ayants droit bénéficient d’un droit direct vis-à-vis de l’assureur. Les objections découlant du contrat d’assurance ou de la loi du 2 avril 1908 sur le contrat d’assurance[^19] ne peuvent pas lui être opposées.
+<sup>2</sup> Dans le cadre de la couverture d’assurance, la personne lésée ou ses ayants droit bénéficient d’un droit direct vis-à-vis de l’assureur. Les objections découlant du contrat d’assurance ou de la loi du 2 avril 1908 sur le contrat d’assurance[^28] ne peuvent pas lui être opposées.
 
 <sup>3</sup> Si l’assureur est poursuivi en vertu de l’al. 2, il bénéficie d’une action récursoire à l’encontre du preneur d’assurance.
 
@@ -281,7 +284,7 @@ Quiconque conserve du matériel biologique dans le cadre d’un essai clinique d
 - b. garantir le respect des exigences techniques pour la conservation appropriée du matériel biologique;
 - c. mettre à disposition les ressources nécessaires à la conservation.
 
-# Chapitre 2 Procédures d’autorisation et de déclaration pour les essais cliniques de médicament, dispositif médical de diagnostic in vitro[^20], dispositif au sens de l’art. 2a, al. 2, LPTh ou de transplants standardisés
+# Chapitre 2 Procédures d’autorisation et de déclaration pour les essais cliniques de médicaments, de dispositifs au sens de l’art. 2a, al. 2, LPTh ou de transplants standardisés
 
 ## Section 1 Dispositions générales
 
@@ -309,22 +312,22 @@ Les essais cliniques de médicaments sont de catégorie B lorsque le médicament
 
 <sup>4</sup> Dans des cas justifiés, un essai clinique d’un médicament autorisé en Suisse peut être classé dans une autre catégorie si cela est possible ou nécessaire du point de vue de la sécurité des médicaments ou de la garantie de la sécurité et de la santé des personnes participant à l’essai clinique.
 
-###### Art. 20 Classification des essais cliniques de dispositifs médicaux de diagnostic in vitro ou de dispositifs au sens de l’art. 2a, al. 2, LPTh
+###### Art. 20[^29] Classification des essais cliniques de produits au sens de l’art. 2a, al. 2, LPTh
 
 <sup>1</sup>
 
-Les essais cliniques de dispositifs médicaux de diagnostic *in vitro* ou de dispositifs au sens de l’art. 2*a*, al. 2, LPTh sont de catégorie A lorsque le dispositif médical de diagnostic *in vitro* ou le dispositif au sens de l’art. 2*a*, al. 2, LPTh:
+Les essais cliniques de produits au sens de l’art. 2*a*, al. 2, LPTh sont de catégorie A lorsque le produit à analyser répond aux conditions suivantes:
 
-- a. est pourvu d’une marque de conformité, et
-- b. est utilisé conformément au mode d’emploi.
+- a. avoir été déclaré conformément à l’art. 6, al. 3, ODim[^30] dans sa version du 1<sup>er</sup> janvier 2002[^31] en application de l’art. 108, al. 1, let. b, ODim;
+- b. être utilisé conformément au mode d’emploi.
 
 <sup>2</sup>
 
-Ils sont de catégorie C lorsque:
+Ils sont de catégorie C dans les cas suivants:
 
-- a. le dispositif médical de diagnostic *in vitro* ou le dispositif au sens de l’art. 2*a*, al. 2, LPTh n’est pas pourvu d’une marque de conformité;
-- b. l’utilisation du dispositif médical de diagnostic *in vitro* ou du dispositif au sens de l’art. 2*a*, al. 2, LPTh s’écarte du mode d’emploi admis lors de l’évaluation de la conformité, ou que
-- c. l’utilisation du dispositif médical de diagnostic *in vitro* ou du dispositif au sens de l’art. 2*a*, al. 2, LPTh est interdite en Suisse.
+- a. le produit à analyser n’a pas été déclaré conformément à l’art. 6, al. 3, ODim dans sa version du 1<sup>er</sup> janvier 2002 en application de l’art. 108, al. 1, let. b, ODim;
+- b. l’utilisation du produit à analyser s’écarte du mode d’emploi admis;
+- c. l’utilisation du produit à analyser est interdite en Suisse.
 
 ###### Art. 21 Essais cliniques de transplants standardisés
 
@@ -334,7 +337,7 @@ Les dispositions de la présente ordonnance relatives aux essais cliniques de m�
 
 <sup>1</sup> Sont considérés comme des essais cliniques de thérapie génique au sens de la présente ordonnance les essais cliniques au cours desquels une information génétique est introduite dans des cellules somatiques (thérapie génique somatique).
 
-<sup>2</sup> Sont considérés comme des essais cliniques avec des organismes génétiquement modifiés au sens de la présente ordonnance les essais cliniques de médicaments qui contiennent des organismes génétiquement modifiés au sens de l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^21], notamment des virus reproductibles.
+<sup>2</sup> Sont considérés comme des essais cliniques avec des organismes génétiquement modifiés au sens de la présente ordonnance les essais cliniques de médicaments qui contiennent des organismes génétiquement modifiés au sens de l’ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^32], notamment des virus reproductibles.
 
 <sup>3</sup> Sont considérés comme des essais cliniques avec des organismes pathogènes au sens de la présente ordonnance les essais cliniques de médicaments qui comprennent des organismes pathogènes au sens de l’ordonnance sur la dissémination dans l’environnement.
 
@@ -378,8 +381,8 @@ La commission d’éthique compétente vérifie:
 - g. que l’investigateur et les autres personnes qui réalisent l’essai clinique disposent de connaissances et d’une expérience suffisantes dans le domaine concerné et pour la réalisation d’un essai clinique;
 - h. l’existence d’infrastructures appropriées au lieu de réalisation de l’essai clinique;
 - i. le financement de l’essai clinique et les accords entre le promoteur, les tiers et l’investigateur relatifs à la répartition des tâches, la rémunération et à la publication;
-- j. en outre, pour les essais cliniques de médicament, dispositif médical de diagnostic *in vitro* ou dispositif au sens de l’art. 2*a*, al. 2, LPTh classés dans la catégorie A susceptibles d’émettre des rayonnements ionisants, la conformité à la législation sur la radioprotection ainsi que l’estimation de la dose;
-- k. en outre, pour les examens de sources de rayonnement[^22], la conformité à la législation sur la radioprotection ainsi que l’estimation de la dose, sauf si un avis de l’OFSP doit être sollicité en application de l’art. 28;
+- j. en outre, pour les essais cliniques de médicaments ou de dispositifs au sens de l’art. 2*a*, al. 2, LPTh classés dans la catégorie A susceptibles d’émettre des rayonnements ionisants, la conformité à la législation sur la radioprotection ainsi que l’estimation de la dose;
+- k. en outre, pour les examens de sources de rayonnement[^33], la conformité à la législation sur la radioprotection ainsi que l’estimation de la dose, sauf si un avis de l’OFSP doit être sollicité en application de l’art. 28;
 - l. d’autres domaines dans la mesure où cela est nécessaire pour évaluer la protection des personnes participant à l’essai clinique.
 
 ###### Art. 26 Procédure et délais
@@ -410,11 +413,11 @@ La commission d’éthique compétente vérifie:
 
 <sup>2</sup>
 
-L’investigateur fournit de plus à l’OFSP les documents de la demande requis au sens de l’annexe 3, ch. 6; il avise parallèlement la commission d’éthique lorsque la dose efficace est supérieure à 5 mSv par personne et par an, compte tenu du facteur d’incertitude, et:[^23]
+L’investigateur fournit de plus à l’OFSP les documents de la demande requis au sens de l’annexe 3, ch. 6; il avise parallèlement la commission d’éthique lorsque la dose efficace est supérieure à 5 mSv par personne et par an, compte tenu du facteur d’incertitude, et:[^34]
 
 - a. qu’un produit radiopharmaceutique non autorisé en Suisse est utilisé;
 - b. qu’un produit radiopharmaceutique autorisé en Suisse est utilisé et qu’il ne s’agit pas d’un examen de routine de médecine nucléaire, ou
-- c. qu’une autre source radioactive[^24] est utilisée.
+- c. qu’une autre source radioactive[^35] est utilisée.
 
 <sup>3</sup> L’OFSP émet un avis à l’intention de la commission d’éthique sur le respect de la législation en matière de radioprotection ainsi que sur l’évaluation de la dose.
 
@@ -450,7 +453,7 @@ Sont considérées comme des modifications essentielles:
 
 ## Section 3 Procédure auprès de l’Institut suisse des produits thérapeutiques
 
-###### Art. 30[^25] Exception au régime de l’autorisation
+###### Art. 30[^36] Exception au régime de l’autorisation
 
 Les essais cliniques de catégorie A ne sont pas soumis à l’autorisation de l’institut selon l’art. 54, al. 1, LPTh.
 
@@ -476,7 +479,7 @@ Pour les essais cliniques de médicaments, l’institut vérifie:
 
 <sup>3</sup>
 
-Pour les essais cliniques de dispositifs médicaux de diagnostic *in vitro* ou de dispositifs au sens de l’art. 2*a*, al. 2, LPTh, il vérifie:
+Pour les essais cliniques de dispositifs au sens de l’art. 2*a*, al. 2, LPTh, il vérifie:
 
 - a. que le dossier de demande est complet;
 - b. les exigences fixées par l’art. 54, al. 4, let. b, LPTh.
@@ -487,7 +490,7 @@ Pour les essais cliniques de dispositifs médicaux de diagnostic *in vitro* ou d
 
 <sup>2</sup> Il rend une décision dans les 30 jours à compter de la confirmation de la réception du dossier conforme aux exigences formelles.
 
-<sup>3</sup> Si le médicament, dispositif médical de diagnostic *in vitro* ou dispositif au sens de l’art. 2*a*, al. 2, LPTh est utilisé pour la première fois sur des personnes ou s’il est fabriqué selon un nouveau procédé, il peut prolonger ce délai de 30 jours au plus. Il communique cette prolongation au promoteur.
+<sup>3</sup> Si le médicament ou le dispositif au sens de l’art. 2*a*, al. 2, LPTh est utilisé pour la première fois sur des personnes ou s’il est fabriqué selon un nouveau procédé, il peut prolonger ce délai de 30 jours au plus. Il communique cette prolongation au promoteur.
 
 <sup>4</sup> Si l’institut exige des informations supplémentaires au sens de l’art. 31, al. 2, le délai est suspendu jusqu’à la réception de ces documents.
 
@@ -503,9 +506,9 @@ Pour les essais cliniques de dispositifs médicaux de diagnostic *in vitro* ou d
 
 Sont considérées comme des modifications essentielles:
 
-- a. les modifications apportées au médicament, dispositif médical de diagnostic *in vitro* ou dispositif au sens de l’art. 2*a*, al. 2, LPTh ou encore à l’administration, respectivement l’utilisation de celui-ci;
+- a. les modifications apportées au médicament ou au dispositif au sens de l’art. 2*a*, al. 2, LPTh ou encore à l’administration, respectivement l’utilisation de celui-ci;
 - b. les modifications apportées sur la base de nouvelles données précliniques ou cliniques qui peuvent avoir un effet sur la sécurité du produit, ou
-- c. les modifications dans la fabrication du médicament, dispositif médical de diagnostic *in vitro* ou dispositif au sens de l’art. 2*a*, al. 2, LPTh qui peuvent avoir un effet sur la sécurité du produit.
+- c. les modifications dans la fabrication du médicament ou du dispositif au sens de l’art. 2*a*, al. 2, LPTh qui peuvent avoir un effet sur la sécurité du produit.
 
 <sup>4</sup> L’institut rend une décision dans les 30 jours à compter de la réception de l’ensemble des documents concernés par la modification. L’art. 33 est applicable par analogie.
 
@@ -525,7 +528,7 @@ Sont considérées comme des modifications essentielles:
 
 Il accorde l’autorisation lorsque:
 
-- a.[^26] la CFSB a confirmé la qualité et la sécurité biologique du produit aussi bien à l’égard des personnes participant à l’essai clinique que des êtres humains et de l’environnement, et que
+- a.[^37] la CFSB a confirmé la qualité et la sécurité biologique du produit aussi bien à l’égard des personnes participant à l’essai clinique que des êtres humains et de l’environnement, et que
 - b. l’OFSP et l’OFEV n’ont pas formulé d’objections à l’égard de l’essai clinique sur la base de l’évaluation des données environnementales.
 
 <sup>5</sup> L’institut octroie l’autorisation dans les 60 jours à compter de la confirmation de la réception du dossier conforme aux exigences formelles. L’institut communique sa décision aux autorités fédérales et cantonales compétentes.
@@ -534,9 +537,9 @@ Il accorde l’autorisation lorsque:
 
 <sup>7</sup> L’institut, l’OFSP et l’OFEV édictent conjointement des directives relatives à l’évaluation des risques pour l’être humain et l’environnement.
 
-###### Art. 36 Essais cliniques de médicament, dispositif médical de diagnostic in vitro ou dispositif au sens de l’art. 2a, al. 2, LPTh susceptibles d’émettre des rayonnements ionisants
+###### Art. 36 Essais cliniques de médicaments ou de dispositifs au sens de l’art. 2a, al. 2, LPTh susceptibles d’émettre des rayonnements ionisants
 
-<sup>1</sup> Pour les essais cliniques de catégories B et C de médicament, dispositif médical de diagnostic *in vitro* ou dispositif au sens de l’art. 2*a*, al. 2, LPTh susceptibles d’émettre des rayonnements ionisants, les documents supplémentaires requis au sens de l’annexe 4, ch. 5, doivent être fournis à l’institut.
+<sup>1</sup> Pour les essais cliniques de catégories B et C de médicaments ou de dispositifs au sens de l’art. 2*a*, al. 2, LPTh susceptibles d’émettre des rayonnements ionisants, les documents supplémentaires requis au sens de l’annexe 4, ch. 5, doivent être fournis à l’institut.
 
 <sup>2</sup> Pour les essais cliniques de catégorie C, l’institut sollicite l’avis de l’OFSP avant d’octroyer l’autorisation. L’OFSP vérifie la conformité à la législation sur la radioprotection ainis que l’estimation de la dose.
 
@@ -562,7 +565,7 @@ Pour les essais cliniques de catégorie C, il transmet à l’OFSP immédiatemen
 
 <sup>1</sup> L’investigateur déclare à la commission d’éthique dans les sept jours les mesures de sécurité et de protection qui doivent être prises immédiatement pendant la réalisation d’un essai clinique ainsi que les circonstances qui ont rendu ces mesures nécessaires.
 
-<sup>2</sup> Pour les essais cliniques de dispositifs médicaux de diagnostic *in vitro* ou de dispositifs au sens de l’art. 2*a*, al. 2, LPTh, la déclaration est à remettre dans les deux jours.
+<sup>2</sup> Pour les essais cliniques de dispositifs au sens de l’art. 2*a*, al. 2, LPTh, la déclaration est à remettre dans les deux jours.
 
 <sup>3</sup> Pour les essais cliniques de catégories B et C, les déclarations au sens des al. 1 et 2 sont effectuées auprès de l’institut. Cette obligation incombe au promoteur.
 
@@ -610,39 +613,39 @@ Pour les essais cliniques de catégorie C, il transmet à l’OFSP immédiatemen
 
 <sup>5</sup> La définition de la suspicion d’événements indésirables graves inattendus obéit aux règles de bonnes pratiques cliniques selon l’annexe 1, ch. 2.
 
-###### Art. 42[^27] Événements indésirables graves (Serious Adverse Events, SAE) et défectuosités des dispositif médicaux de diagnostic in vitro au cours d’essais cliniques de dispositifs médicaux de diagnostics in vitro
+###### Art. 42[^38] Événements indésirables graves (Serious Adverse Events, SAE) et défectuosités des produits au sens de l’art. 2a, al. 2, LPTh au cours d’essais cliniques de produits au sens de l’art. 2a, al. 2, LPTh
 
 <sup>1</sup>
 
 L’investigateur déclare dans les sept jours à la commission d’éthique compétente:
 
 - a.
-  tout événement indésirable grave qui s’est produit sur des personnes participant à l’essai clinique en Suisse au cours d’un essai clinique de catégorie C de dispositifs médicaux de diagnostic *in vitro* et dont on ne peut pas exclure qu’il soit imputable:
-  - 1. au dispositif médical de diagnostic *in vitro* soumis à l’essai clinique, ou
+  tout événement indésirable grave qui s’est produit sur des personnes participant à l’essai clinique en Suisse au cours d’un essai clinique de catégorie C de produits au sens de l’art. 2*a*, al. 2, LPTh et dont on ne peut pas exclure qu’il soit imputable:
+  - 1. au produit à analyser, ou
   - 2. à une intervention effectuée au cours de l’essai clinique;
-- b. toute défectuosité des dispositifs médicaux de diagnostic *in vitro* qui aurait pu déboucher sur un événement indésirable grave en l’absence de mesures appropriées ou d’une intervention ou si les circonstances avaient été moins favorables.
+- b. toute défectuosité des produits à analyser au sens de l’art. 2*a*, al. 2, LPTh qui aurait pu déboucher sur un événement indésirable grave en l’absence de mesures appropriées ou d’une intervention ou si les circonstances avaient été moins favorables.
 
-<sup>2</sup> Si des événements indésirables graves ou des défectuosités des dispositifs médicaux de diagnostic *in vitro* se produisent lors d’un essai clinique multicentrique sur l’un des lieux de réalisation, l’investigateur coordinateur remet également la déclaration à la commission d’éthique compétente concernée.
+<sup>2</sup> Si des événements indésirables graves ou des défectuosités des produits au sens de l’art. 2*a*, al. 2, LPTh se produisent lors d’un essai clinique multicentrique sur l’un des lieux de réalisation, l’investigateur coordinateur remet également la déclaration à la commission d’éthique compétente concernée.
 
-<sup>3</sup> Pour un essai clinique de catégorie C, les déclarations visées à l’al. 1 sont également remises à l’institut. Cette obligation incombe au promoteur. Il déclare de surcroît à l’institut les événements survenus à l’étranger et les défectuosités des dispositifs médicaux de diagnostic *in vitro* constatés. Pour un essai clinique de catégorie A, l’obligation de déclarer visée à l’art. 15, al. 1, de l’ordonnance du 17 octobre 2001 sur les dispositifs médicaux[^28] incombe au promoteur.
+<sup>3</sup> Pour un essai clinique de catégorie C, les déclarations visées à l’al. 1 sont également remises à l’institut. Cette obligation incombe au promoteur. Il déclare de surcroît à l’institut les événements survenus à l’étranger et les défectuosités constatées des produits au sens de l’art. 2*a*, al. 2, LPTh. Pour un essai clinique de catégorie A, l’obligation de déclarer visée à l’art. 15, al. 1, ODim[^39] dans sa version du 1<sup>er</sup> janvier 2002[^40] en application de l’art. 103, al. 2, ODim incombe au promoteur.
 
-<sup>4</sup> La définition des événements indésirables graves et des défectuosités des dispositifs médicaux de diagnostic *in vitro* obéit aux règles de bonnes pratiques cliniques définies dans l’annexe 1, ch. 2, ch. 2.
+<sup>4</sup> La définition des événements indésirables graves et des défectuosités des produits au sens de l’art. 2*a*, al. 2, LPTh obéit aux règles de bonnes pratiques cliniques définies dans l’annexe 1, ch. 2.
 
 ###### Art. 43 Rapport sur la sécurité des personnes participant au projet de recherche
 
-<sup>1</sup> L’investigateur soumet une fois par an à la commission d’éthique compétente une liste des événements, défectuosités des dispositifs médicaux de diagnostic *in vitro* et effets du médicament au sens des art. 40 à 42, avec un rapport sur leur degré de gravité, le lien de causalité avec l’intervention et la sécurité des personnes participant à l’essai clinique (*Annual Safety Report*).[^29]
+<sup>1</sup> L’investigateur soumet une fois par an à la commission d’éthique compétente une liste des événements et des défectuosités des produits à analyser au sens de l’art. 2*a*, al. 2, LPTh et des effets du médicament au sens des art. 40 à 42, avec un rapport sur leur degré de gravité, leur lien de causalité avec l’intervention et la sécurité des personnes participant à l’essai clinique (*Annual Safety Report, ASR*).[^41]
 
-<sup>2</sup> Pour les essais cliniques qui sont aussi réalisés à l’étranger sur la base du même protocole de recherche, les événements, défectuosités des dispositifs médicaux de diagnostic *in vitro* et effets du médicament observés à l’étranger doivent figurer en sus dans la liste et le rapport.[^30]
+<sup>2</sup> Pour les investigations cliniques qui sont aussi réalisées à l’étranger sur la base du même protocole de recherche, les événements, les défectuosités des produits à analyser au sens de l’art. 2*a*, al. 2, LPTh et les effets du médicament observés à l’étranger doivent figurer en sus dans la liste et le rapport.[^42]
 
 <sup>3</sup> Pour les essais cliniques de catégories B et C, le rapport visé aux al. 1 et 2 est également remis à l’institut. Cette obligation incombe au promoteur.
 
-###### Art. 44[^31] Contrôle, déclaration et rapport sur les examens à l’aide de sources de rayonnement
+###### Art. 44[^43] Contrôle, déclaration et rapport sur les examens à l’aide de sources de rayonnement
 
-<sup>1</sup> Lors des essais cliniques de médicament, dispositif médical de diagnostic *in vitro* ou dispositif au sens de l’art. 2*a*, al. 2, LPTh qui peuvent émettre des rayonnements ionisants ainsi que lors d’examens avec des sources de rayonnement, l’investigateur contrôle le respect de la contrainte de dose visée à l’art. 45 de l’ordonnance du 26 avril 2017 sur la radioprotection[^32].
+<sup>1</sup> Lors des essais cliniques de médicaments ou de dispositifs au sens de l’art. 2*a*, al. 2, LPTh qui peuvent émettre des rayonnements ionisants ainsi que lors d’examens avec des sources de rayonnement, l’investigateur contrôle le respect de la contrainte de dose visée à l’art. 45 de l’ordonnance du 26 avril 2017 sur la radioprotection[^44].
 
 <sup>2</sup> Il déclare un dépassement de la contrainte de dose dans un délai de sept jours ouvrables suivant la constatation de l’événement à la commission d’éthique.
 
-<sup>3</sup> Pour les essais cliniques de catégories B et C de médicament, dispositif médical de diagnostic *in vitro* ou dispositif au sens de l’art. 2*a*, al. 2, LPTh émettant des rayonnements ionisants, la déclaration visée à l’al. 2 doit aussi être envoyée à l’Institut. Cette obligation incombe au sponsor.
+<sup>3</sup> Pour les essais cliniques de catégories B et C de médicaments ou de dispositifs au sens de l’art. 2*a*, al. 2, LPTh émettant des rayonnements ionisants, la déclaration visée à l’al. 2 doit aussi être envoyée à l’Institut. Cette obligation incombe au sponsor.
 
 <sup>4</sup> La commission d’éthique et l’Institut peuvent solliciter l’expertise technique de l’OFSP pour l’appréciation du calcul ou de l’estimation des doses ainsi que la détermination des mesures à prendre.
 
@@ -654,9 +657,9 @@ L’investigateur déclare dans les sept jours à la commission d’éthique com
 
 ###### Art. 45 Obligation de conservation
 
-<sup>1</sup> Le promoteur est tenu de conserver toutes les données relatives à l’essai clinique jusqu’à la date de péremption du dernier lot livré du médicament testé ou du dernier dispositif médical de diagnostic *in vitro* fabriqué, mais au moins pendant 10 ans à compter de la fin ou de l’arrêt de l’essai clinique.[^33]
+<sup>1</sup> Le promoteur est tenu de conserver toutes les données relatives à l’essai clinique jusqu’à la date du dernier lot livré du médicament testé ou du dernier produit à analyser au sens de l’art. 2*a*, al. 2, LPTh fabriqué, mais au moins pendant 10 ans à compter de la fin ou de l’arrêt de l’essai clinique. Pour les produits implantables au sens de l’art. 2*a*, al. 2, LPTh, le délai de conservation est de 15 ans au moins.[^45]
 
-<sup>2</sup> L’investigateur est tenu de conserver tous les documents nécessaires à l’identification et au suivi médical des personnes participant à l’essai clinique ainsi que toutes les autres données originales pendant 10 ans au moins à compter de la fin ou de l’arrêt de l’essai clinique.[^34]
+<sup>2</sup> L’investigateur est tenu de conserver tous les documents nécessaires à l’identification et au suivi médical des personnes participant à l’essai clinique ainsi que toutes les autres données originales pendant 10 ans au moins à compter de la fin ou de l’arrêt de l’essai clinique. Pour les produits implantables au sens de l’art. 2*a*, al. 2, LPTh, le délai de conservation est de 15 ans au moins.[^46]
 
 <sup>3</sup> Pour les essais cliniques de transplants standardisés et pour les essais cliniques avec du sang ou des produits sanguins, l’obligation de conservation est régie par l’art. 40, al. 1, LPTh.
 
@@ -664,11 +667,11 @@ L’investigateur déclare dans les sept jours à la commission d’éthique com
 
 ###### Art. 46 Inspections effectuées par l’institut
 
-<sup>1</sup> L’institut a le droit d’inspecter tous les essais cliniques de médicament, dispositif médical de diagnostic *in vitro*, dispositif au sens de l’art. 2*a*, al. 2, LPTh ou de transplants standardisés.
+<sup>1</sup> L’institut a le droit d’inspecter tous les essais cliniques de médicaments, de dispositifs au sens de l’art. 2*a*, al. 2, LPTh ou de transplants standardisés.
 
 <sup>2</sup> Si l’institut procède à des inspections, il en informe au préalable la commission d’éthique ainsi que les autorités cantonales et fédérales compétentes. Celles-ci peuvent prendre part à l’inspection.
 
-<sup>3</sup> Les compétences de l’institut sont réglées par l’art. 62 de l’ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments[^35].
+<sup>3</sup> Les compétences de l’institut sont réglées par l’art. 62 de l’ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments[^47].
 
 <sup>4</sup> L’institut peut de surcroît faire des inspections à l’étranger aux frais du promoteur, lorsqu’une telle mesure est nécessaire pour vérifier l’essai clinique mis en œuvre en Suisse. Le sponsor doit être informé au préalable.
 
@@ -758,7 +761,7 @@ Sont considérées comme des modifications essentielles:
 
 ###### Art. 56 Dispositions particulières relatives aux essais cliniques de transplantation de tissus ou de cellules issus d’embryons ou de fœtus
 
-<sup>1</sup> L’OFSP octroie l’autorisation lorsqu’en sus de l’art. 53, les conditions posées par l’art. 34 de l’ordonnance du 16 mars 2007 sur la transplantation[^36] sont remplies.
+<sup>1</sup> L’OFSP octroie l’autorisation lorsqu’en sus de l’art. 53, les conditions posées par l’art. 34 de l’ordonnance du 16 mars 2007 sur la transplantation[^48] sont remplies.
 
 <sup>2</sup> Il octroie l’autorisation dans les 60 jours à compter de la réception de l’intégralité des documents requis; pour les modifications essentielles, le délai est de 30 jours.
 
@@ -768,7 +771,7 @@ Sont considérées comme des modifications essentielles:
 
 ###### Art. 57
 
-<sup>1</sup> Les art. 37 à 41, 43 et 44 sont applicables par analogie aux déclarations et aux rapports relatifs aux essais cliniques de transplantation.[^37]
+<sup>1</sup> Les art. 37 à 41, 43 et 44 sont applicables par analogie aux déclarations et aux rapports relatifs aux essais cliniques de transplantation.[^49]
 
 <sup>2</sup> Les obligations qui doivent être observées selon ces dispositions à l’égard de l’institut sont à observer à l’égard de l’OFSP pour les essais cliniques de transplantation.
 
@@ -799,7 +802,7 @@ L’OFSP peut révoquer l’autorisation, la suspendre ou soumettre la poursuite
 
 ###### Art. 60 Objet
 
-Le présent chapitre est applicable aux essais cliniques qui ne sont ni des essais cliniques de médicament, dispositif médical de diagnostic *in vitro*, dispositif au sens de l’art. 2*a*, al. 2, LPTh ou de transplants standardisés, ni des essais cliniques de transplantation.
+Le présent chapitre est applicable aux essais cliniques qui ne sont ni des essais cliniques de médicaments, de dispositifs au sens de l’art. 2*a*, al. 2, LPTh ou de transplants standardisés, ni des essais cliniques de transplantation.
 
 ###### Art. 61 Classification
 
@@ -849,7 +852,7 @@ Sont considérés comme des événements indésirables graves les incidents qui:
 
 <sup>3</sup> Si cela est nécessaire pour garantir la sécurité et la santé des personnes participant à l’essai clinique, d’autres événements indésirables sont à désigner comme devant être documentés et déclarés dans le protocole de recherche ou à la demande de la commission d’éthique compétente.
 
-<sup>4</sup> Si, au cours d’un essai clinique multicentrique, des événements indésirables graves se produisent sur un lieu de réalisation, l’investigateur coordinateur remet la déclaration selon les al. 1 et 3 dans le même délai à la commission d’éthique compétente concernée.[^38]
+<sup>4</sup> Si, au cours d’un essai clinique multicentrique, des événements indésirables graves se produisent sur un lieu de réalisation, l’investigateur coordinateur remet la déclaration selon les al. 1 et 3 dans le même délai à la commission d’éthique compétente concernée.[^50]
 
 # Chapitre 5 Enregistrement
 
@@ -859,8 +862,8 @@ Sont considérés comme des événements indésirables graves les incidents qui:
 
 Le promoteur doit enregistrer pour un essai clinique autorisé les données mentionnées dans l’annexe, 5 ch. 1, dans:
 
-- a. un registre primaire reconnu par l’Organisation mondiale de la santé (OMS)[^39], ou
-- b. le registre de la bibliothèque médicale nationale des États-Unis d’Amérique[^40].
+- a. un registre primaire reconnu par l’Organisation mondiale de la santé (OMS)[^51], ou
+- b. le registre de la bibliothèque médicale nationale des États-Unis d’Amérique[^52].
 
 <sup>2</sup> Il enregistre de plus les données mentionnées dans l’annexe 5, ch. 2, formulées dans une des langues nationales de la Suisse dans la banque de données complémentaire de la Confédération.
 
@@ -889,7 +892,7 @@ Le portail permet notamment:
 - a. de relier les données de la banque de données complémentaire de la Confédération à celles des registres admis visés à l’art. 64, al. 1;
 - b. de rechercher des essais cliniques par mot-clé.
 
-<sup>3</sup> L’exploitation du portail et de la banque de données complémentaire de la Confédération est assurée par le service de coordination selon l’art. 10 de l’ordonnance d’organisation concernant la LRH du 20 septembre 2013[^41].
+<sup>3</sup> L’exploitation du portail et de la banque de données complémentaire de la Confédération est assurée par le service de coordination selon l’art. 10 de l’ordonnance d’organisation concernant la LRH du 20 septembre 2013[^53].
 
 # Chapitre 6 Dispositions finales
 
@@ -901,9 +904,9 @@ Le Département fédéral de l’intérieur peut mettre à jour les annexes 1 à
 
 Sont abrogées:
 
-- 1. l’ordonnance du 14 juin 1993 concernant les autorisations de lever le secret professionnel en matière de recherche médicale[^42];
-- 2. l’ordonnance du 17 octobre 2001 sur les essais cliniques de produits thérapeutiques[^43];
-- 3. l’ordonnance du 30 juin 1993 sur les études VIH[^44].
+- 1. l’ordonnance du 14 juin 1993 concernant les autorisations de lever le secret professionnel en matière de recherche médicale[^54];
+- 2. l’ordonnance du 17 octobre 2001 sur les essais cliniques de produits thérapeutiques[^55];
+- 3. l’ordonnance du 30 juin 1993 sur les études VIH[^56].
 
 ###### Art. 70 Modification d’autres actes
 
@@ -917,7 +920,7 @@ La modification d’autres actes est réglée dans l’annexe 6.
 
 <sup>3</sup> L’autorité qui a autorisé un essai clinique avant le 1<sup>er</sup> janvier 2014 peut classer un essai clinique dans une autre catégorie sur demande. En pareil cas, les obligations en matière de responsabilité, de garantie, d’annonces, de rapports et de documentation sont régies par le nouveau droit.
 
-<sup>4</sup> La commission d’éthique compétente rend une décision selon l’al. 3 en procédure simplifiée selon l’art. 6 de l’ordonnance d’organisation concernant la LRH du 20 septembre 2013[^45].
+<sup>4</sup> La commission d’éthique compétente rend une décision selon l’al. 3 en procédure simplifiée selon l’art. 6 de l’ordonnance d’organisation concernant la LRH du 20 septembre 2013[^57].
 
 <sup>5</sup> L’examen des modifications essentielles est régi par le nouveau droit.
 
@@ -941,19 +944,19 @@ Annexe 1
 
 ## 1. Règles relatives à l’intégrité scientifique
 
-Les principes de base et procédures des Académies suisses des sciences relatives à l’intégrité dans la recherche scientifique sont applicables en leur version du 28 février 2008[^46].
+Les principes de base et procédures des Académies suisses des sciences relatives à l’intégrité dans la recherche scientifique sont applicables en leur version du 28 février 2008[^58].
 
 ## 2. Règles de bonnes pratiques cliniques
 
 Les règles de bonnes pratiques cliniques suivantes sont applicables:
 
-- 1. pour les essais cliniques de médicaments et de transplants standardisés, la directive de la Conférence internationale sur l’harmonisation relative aux bonnes pratiques cliniques, dans sa version du 9 novembre 2016 (directive ICH)<sup>[^47]</sup>;
-- 2. pour les essais cliniques de dispositifs médicaux de diagnostic *in vitro* ou de dispositifs au sens de l’art. 2*a*, al. 2, LPTh, les annexes VIII et X de la directive 93/42/CEE[^48] et les annexes 6 et 7 de la directive 90/385/CEE[^49] concrétisée par la norme EN ISO 14155: 2011[^50]; la définition de l’événement indésirable grave (*Serious Adverse Event*) visé à l’art. 42 est régie par les *Guidelines on Medical Devices*(MEDDEV 2.7/3) de mai 2015[^51];
+- 1. pour les essais cliniques de médicaments et de transplants standardisés, la directive de la Conférence internationale sur l’harmonisation relative aux bonnes pratiques cliniques, dans sa version du 9 novembre 2016 (directive ICH)<sup>[^59]</sup>;
+- 2. pour les essais cliniques de dispositifs au sens de l’art. 2*a*, al. 2, LPTh, les annexes VIII et X de la directive 93/42/CEE[^60] et les annexes 6 et 7 de la directive 90/385/CEE[^61] concrétisée par la norme EN ISO 14155: 2011[^62]; la définition de l’événement indésirable grave (*Serious Adverse Event*) visé à l’art. 42 est régie par les *Guidelines on Medical Devices*(MEDDEV 2.7/3) de mai 2015[^63];
 - 3. pour les essais cliniques au sens des chapitres 3 et 4 de la présente ordonnance, la directive ICH est applicable par analogie.
 
 ## 3. Classification internationale des maladies
 
-La classification internationale des maladies de l’Organisation mondiale de la santé (*International Classification of Diseases*) est applicable en sa version de 2010 (ICD‑10)[^52]. Est déterminant le groupe de maladies défini par un code à trois caractères.
+La classification internationale des maladies de l’Organisation mondiale de la santé (*International Classification of Diseases*) est applicable en sa version de 2010 (ICD‑10)[^64]. Est déterminant le groupe de maladies défini par un code à trois caractères.
 
 Annexe 2
 
@@ -978,7 +981,7 @@ Annexe 3
 
 # Documents requis pour la procédure auprès de la commission d’éthique compétente pour les essais cliniques
 
-## 1 Documents requis pour les essais cliniques de catégorie A de médicament, dispositif médical de diagnostic in vitro, dispositif au sens de l’art. 2a, al. 2, LPTh ou de transplants standardisés
+## 1 Documents requis pour les essais cliniques de catégorie A de médicaments, de dispositifs au sens de l’art. 2a, al. 2, LPTh ou de transplants standardisés
 
 - 1.1 Formulaire de base incluant le résumé du protocole de recherche rédigé dans la langue nationale du lieu de réalisation et une motivation de la demande de classification dans la catégorie souhaitée;
 - 1.2 protocole de recherche;
@@ -987,16 +990,16 @@ Annexe 3
 - 1.5 autres documents remis à la personne participant au projet de recherche;
 - 1.6 données relatives au mode et au montant du dédommagement des personnes participant au projet de recherche;
 - 1.7 pour les essais cliniques de médicaments, l’information professionnelle relative au produit;
-- 1.8 pour les essais cliniques de dispositifs médicaux de diagnostic *in vitro* ou de dispositifs au sens de l’art. 2*a*, al. 2, LPTh, la marque de conformité, y compris l’usage prévu et le mode d’emploi;
-- 1.9 pour les essais cliniques qui n’utilisent pas de préparations originales, documentation de la conformité aux bonnes pratiques cliniques et à l’étiquetage correct des médicament, dispositif médical de diagnostic *in vitro* ou dispositif au sens de l’art. 2*a*, al. 2, LPTh;
+- 1.8 pour les essais cliniques de produits au sens de l’art. 2*a*, al. 2, LPTh déclarés conformément à l’art. 6, al. 3, ODim[^65] dans sa version du 1<sup>er</sup>janvier 2002[^66] en application de l’art. 108, al. 1, let. b, ODim, les données sur la conformité, l’usage prévu et le mode d’emploi fournies lors de la déclaration;
+- 1.9 pour les essais cliniques qui n’utilisent pas de préparations originales, documentation de la conformité aux bonnes pratiques cliniques et à l’étiquetage correct des médicaments ou des dispositifs au sens de l’art. 2*a*, al. 2, LPTh;
 - 1.10 curriculum vitæ de l’investigateur incluant l’attestation de ses connaissances et de son expérience, ainsi qu’une liste des autres personnes qui accomplissent l’essai clinique, avec leurs fonctions ainsi que leurs connaissances professionnelles en la matière;
 - 1.11 données relatives aux infrastructures appropriées et disponibles au lieu de réalisation de l’essai clinique;
 - 1.12 données relatives à la sécurité du traitement des données personnelles;
 - 1.13 accords entre le promoteur, ou les tiers qu’il a mandatés, et l’investigateur, notamment en ce qui concerne le financement de l’essai clinique, la rémunération de l’investigateur et la publication;
-- 1.14 certificat d’assurance ou autre attestation de garantie d’éventuels dommages, y compris les accords y relatifs entre le promoteur, ou les tiers qu’il a mandatés, et l’investigateur;
+- 1.14 certificat d’assurance ou autre attestation de garantie d’éventuels dommages, y compris les accords qui s’y rapportent entre le promoteur, ou les tiers qu’il a mandatés, et l’investigateur;
 - 1.15 décisions ou avis éventuels rendus sur l’essai clinique par des commissions d’éthique à l’étranger, y compris les éventuelles objections et leurs motivations.
 
-## 2 Documents requis pour les essais cliniques des catégories B et C de médicament, dispositif médical de diagnostic in vitro, dispositif au sens de l’art. 2a, al. 2, LPTh ou de transplants standardisés
+## 2 Documents requis pour les essais cliniques des catégories B et C de médicaments, de dispositifs au sens de l’art. 2a, al. 2, LPTh ou de transplants standardisés
 
 - 2.1 Formulaire de base incluant le résumé du protocole de recherche rédigé dans la langue nationale du lieu de réalisation et une motivation de la demande de classification dans la catégorie souhaitée;
 - 2.2 protocole de recherche;
@@ -1006,17 +1009,17 @@ Annexe 3
 - 2.6 données relatives au mode et au montant du dédommagement des personnes participant au projet de recherche;
 - 2.7 pour les essais cliniques de médicaments de catégorie B, l’information professionnelle et la brochure de l’investigateur (*Investigator’s Brochure, IB*), uniquement en ce qui concerne les déviations de l’administration du produit;
 - 2.8 pour les essais cliniques de médicaments de catégorie C, la brochure de l’investigateur (*Investigator’s Brochure, IB)*;
-- 2.9 pour les essais cliniques de dispositifs médicaux de diagnostic *in vitro* ou de dispositifs au sens de l’art. 2*a*, al. 2, LPTh de catégorie C sans marque de conformité: les documents mentionnés dans l’annexe 4, ch. 3.4, let. a;
-- 2.10 pour les essais cliniques de dispositifs médicaux de diagnostic *in vitro* ou de dispositifs au sens de l’art. 2*a*, al. 2, LPTh de catégorie C avec marque de conformité qui s’écartent de l’usage prévu ou du mode d’emploi: les documents mentionnés dans l’annexe 4, ch. 3.5, let. a à d;
+- 2.9 pour les essais cliniques de dispositifs au sens de l’art. 2*a*, al. 2, LPTh de catégorie C sans marque de conformité: les documents mentionnés dans l’annexe 4, ch. 3.4, let. a;
+- 2.10 pour les essais cliniques de classe C de produits au sens de l’art. 2*a*, al. 2, LPTh déclarés conformément à l’art. 6, al. 3, ODim[^67] dans sa version du 1<sup>er</sup> janvier 2002[^68] en application de l’art. 108, al. 1, let. b, ODim qui s’écartent de l’usage prévu ou du mode d’emploi: les documents mentionnés dans l’annexe 4, ch. 3.5, let. a à d;
 - 2.11 curriculum vitæ de l’investigateur incluant l’attestation de ses connaissances et de son expérience, ainsi qu’une liste des autres personnes qui accomplissent l’essai clinique, avec leurs fonctions ainsi que leurs connaissances professionnelles en la matière;
 - 2.12 données relatives aux infrastructures appropriées et disponibles au lieu de réalisation de l’essai clinique;
 - 2.13 données relatives à la sécurité du traitement des données personnelles;
 - 2.14 accords entre le promoteur, ou les tiers qu’il a mandatés, et l’investigateur, notamment en ce qui concerne le financement de l’essai clinique, la rémunération de l’investigateur et la publication;
-- 2.15 certificat d’assurance ou autre attestation de garantie d’éventuels dommages, y compris les accords y relatifs entre le promoteur, ou les tiers qu’il a mandatés, et l’investigateur;
+- 2.15 certificat d’assurance ou autre attestation de garantie d’éventuels dommages, y compris les accords qui s’y rapportent entre le promoteur, ou les tiers qu’il a mandatés, et l’investigateur;
 - 2.16 pour les essais cliniques de thérapie génique, les données mentionnées dans l’annexe 4, ch. 4;
 - 2.17 décisions ou avis éventuels rendus sur l’essai clinique par des commissions d’éthique à l’étranger, y compris les éventuelles objections et leurs motivations.
 
-## 3 Documents requis pour les essais cliniques de transplantation et les essais cliniques sans médicament, dispositif médical de diagnostic in vitro ou dispositif au sens de l’art. 2a, al. 2, LPTh
+## 3 Documents requis pour les essais cliniques de transplantation et les essais cliniques sans médicament ou dispositif au sens de l’art. 2a, al. 2, LPTh
 
 - 3.1 Formulaire de base incluant le résumé du protocole de recherche rédigé dans la langue nationale du lieu de réalisation et une motivation de la demande de classification dans la catégorie souhaitée;
 - 3.2 protocole de recherche;
@@ -1034,7 +1037,7 @@ Annexe 3
 - 3.10 données relatives aux infrastructures appropriées et disponibles au lieu de réalisation de l’essai clinique;
 - 3.11 données relatives à la sécurité du traitement des données personnelles;
 - 3.12 accords entre le promoteur, ou les tiers qu’il a mandatés, et l’investigateur, notamment en ce qui concerne le financement de l’essai clinique, la rémunération de l’investigateur et la publication;
-- 3.13 certificat d’assurance ou autre attestation de garantie d’éventuels dommages, y compris les accords y relatifs entre le promoteur, ou les tiers qu’il a mandatés, et l’investigateur;
+- 3.13 certificat d’assurance ou autre attestation de garantie d’éventuels dommages, y compris les accords qui s’y rapportent entre le promoteur, ou les tiers qu’il a mandatés, et l’investigateur;
 - 3.14 pour les essais cliniques de transplantation d’organes, de tissus ou de cellules génétiquement modifiés d’origine humaine, les données mentionnées dans l’annexe 4, ch. 6.7;
 - 3.15 décisions ou avis éventuels rendus sur l’essai clinique par des commissions d’éthique à l’étranger, y compris les éventuelles charges et leurs motivations.
 
@@ -1046,12 +1049,12 @@ Annexe 3
 - 4.4 curriculum vitæ de l’investigateur actif au lieu de réalisation concerné, incluant l’attestation de ses connaissances et de son expérience, ainsi qu’une liste des autres personnes qui accomplissent l’essai clinique au lieu de réalisation concerné, avec leurs fonctions ainsi que leurs connaissances professionnelles en la matière;
 - 4.5 données relatives aux infrastructures appropriées et disponibles au lieu de réalisation concerné de l’essai clinique;
 - 4.6 accords entre le promoteur, ou les tiers qu’il a mandatés, et l’investigateur coordinateur ainsi que les investigateurs sur les autres lieux de réalisation, notamment en ce qui concerne la rémunération de l’investigateur actif au lieu de réalisation concerné;
-- 4.7 certificat d’assurance ou autre attestation de garantie d’éventuels dommages survenus au lieu de réalisation concerné, y compris les accords y relatifs entre le promoteur, ou les tiers qu’il a mandatés, et l’investigateur.
+- 4.7 certificat d’assurance ou autre attestation de garantie d’éventuels dommages survenus au lieu de réalisation concerné, y compris les accords qui s’y rapportent entre le promoteur, ou les tiers qu’il a mandatés, et l’investigateur.
 
-## 5 Documents supplémentaires requis pour les essais cliniques de médicament, dispositif médical de diagnostic in vitro ou dispositif au sens de l’art. 2a, al. 2, LPTh susceptibles d’émettre des rayonnements ionisants entrant dans la catégorie A et pour les examens de sources de rayonnement
+## 5 Documents supplémentaires requis pour les essais cliniques de médicaments ou de dispositifs au sens de l’art. 2a, al. 2, LPTh susceptibles d’émettre des rayonnements ionisants entrant dans la catégorie A et pour les examens de sources de rayonnement
 
 - 5.1 Données sur les aspects essentiels de la radioprotection, en particulier un calcul ou une estimation de la dose efficace, des doses délivrées aux organes et des éventuelles doses tumorales;
-- 5.2 les autorisations nécessaires en vertu de l’art. 28 de la loi du 22 mars 1991 sur la radioprotection[^53].
+- 5.2 les autorisations nécessaires en vertu de l’art. 28 de la loi du 22 mars 1991 sur la radioprotection[^69].
 
 ## 6 Documents supplémentaires requis pour les essais cliniques comportant des examens à l’aide de sources de rayonnement et nécessitant un avis de l’OFSP selon l’art. 28, al. 2
 
@@ -1059,13 +1062,13 @@ Annexe 3
 - 6.2 pour les produits radiopharmaceutiques autorisés, l’information professionnelle;
 - 6.3 pour les produits radiopharmaceutiques non autorisés, les données sur le procédé de fabrication et le contrôle de la qualité du produit, le nom des personnes responsables et des informations sur leurs qualifications professionnelles;
 - 6.4 le nom des personnes responsables de l’utilisation du produit radiopharmaceutique sur l’être humain et des informations sur leurs qualifications professionnelles;
-- 6.5 les données selon le formulaire de l’OFSP pour les essais cliniques de produits radiopharmaceutiques ou de substances radiomarquées[^54].
+- 6.5 les données selon le formulaire de l’OFSP pour les essais cliniques de produits radiopharmaceutiques ou de substances radiomarquées[^70].
 
 Annexe 4
 
 (art. 31, 34 à 36, 54 et 55)
 
-# Documents requis pour la procédure auprès de l’Institut suisse des produits thérapeutiques et auprès de l'OFSP pour les essais cliniques de médicaments, de dispositifs médicaux de diagnostic in vitro, de dispositifs selon l'art. 2a, al. 2, LPTh ouet de transplants standardisés, pour les essais de thérapie génique, pour les essais avec des organismes génétiquement modifiés ou pathogènes et pour les essais cliniques de transplantation
+# Documents requis pour la procédure auprès de l’Institut suisse des produits thérapeutiques et auprès de l’OFSP pour les essais cliniques de médicaments, de dispositifs selon l’art. 2a, al. 2, LPTh ou de transplants standardisés, pour les essais de thérapie génique, pour les essais avec des organismes génétiquement modifiés ou pathogènes et pour les essais cliniques de transplantation
 
 ## 1 Documents requis pour les essais cliniques de catégorie B de médicaments et de transplants standardisés
 
@@ -1091,26 +1094,26 @@ Annexe 4
 - 2.8 éventuelles décisions relatives à l’essai clinique prises par des autorités chargées de la surveillance des médicaments dans d’autres pays, incluant d’éventuelles charges et leur motivation;
 - 2.9 informations sur d’éventuelles demandes pendantes devant une commisson d’éthique en Suisse, et sur d’éventuelles décisions de commissions d’éthique en Suisse.
 
-## 3 Documents requis pour les essais cliniques de catégorie C de dispositifs médicaux de diagnostic in vitro ou de dispositifs au sens de l’art. 2a, al. 2, LPTh
+## 3 Documents requis pour les essais cliniques de catégorie C de dispositifs au sens de l’art. 2a, al. 2, LPTh
 
 - 3.1 Formulaire de base;
 - 3.2 protocole de recherche;
 - 3.3 cahier d’observation (*Case Report Form, CRF*);
 - 3.4
-  pour les essais cliniques d’un dispositif médical de diagnostic *in vitro* ou d’un dispositif au sens de l’art. 2*a*, al. 2, LPTh sans marque de conformité, la documentation y relative incluant:
+  pour les essais cliniques d’un produit au sens de l’art. 2*a*, al. 2, LPTh n’ayant pas été déclaré conformément à l’art. 6, al. 3, ODim[^71] dans sa version du 1<sup>er</sup> janvier 2002[^72] en application de l’art. 108, al. 2, let. b, ODim, la documentation qui s’y rapporte incluant:
   - a. la brochure de l’investigateur *(Investigator’s Brochure, IB)* avec une liste des informations cliniques et non cliniques actuelles relatives au produit à tester et à ses composants,
-  - b. la liste des normes applicables aux dispositifs médicaux de diagnostic *in vitro* ou aux dispositifs au sens de l’art. 2*a*, al. 2, LPTh et la description de tous les écarts,
+  - b. la liste des normes applicables aux dispositifs au sens de l’art. 2*a*, al. 2, LPTh et la description de tous les écarts,
   - c. la documentation et la motivation des éventuels écarts par rapport à la norme ISO 14155,
-  - d. la déclaration, respectivement la libération du fabricant au sens de l’annexe VIII de la directive 93/42/CEE[^55] ou de l’annexe 6 de la directive 90/385/CEE[^56],
+  - d. la déclaration, respectivement la libération du fabricant au sens de l’annexe VIII de la directive 93/42/CEE[^73] ou de l’annexe 6 de la directive 90/385/CEE[^74],
   - e. déclaration de mise à disposition des documents mentionnés dans l’annexe VIII de la directive 93/42/CEE ou de l’annexe 6 de la directive 90/385/CEE,
   - f. pour autant que le promoteur de l’essai clinique et le fabricant ne soient pas identiques: le contrat conclu par le promoteur et le fabricant en matière de gestion des risques;
 - 3.5
-  pour les essais cliniques d’un dispositif médical de diagnostic *in vitro* ou d’un dispositif au sens de l’art. 2*a*, al. 2, LPTh avec marque de conformité qui s’écartent de l’usage prévu ou du mode d’emploi, la documentation relative au dispositif médical de diagnostic *in vitro* ou relative au dispositif au sens de l’art. 2*a*, al. 2, LPTh incluant:
-  - a. les données sur la conformité du dispositif médical de diagnostic *in vitro* ou du dispositif au sens de l’art. 2*a*, al. 2, LPTh,
+  pour les essais cliniques d’un produit au sens de l’art. 2*a*, al. 2, LPTh déclaré conformément à l’art. 6, al. 3, ODim dans sa version du 1<sup>er</sup> janvier 2002 en application de l’art. 108, al. 1, let. b, ODim qui s’écartent de l’usage prévu ou du mode d’emploi, la documentation qui s’y rapporte incluant:
+  - a. les données sur la conformité du dispositif au sens de l’art. 2*a*, al. 2, LPTh,
   - b. l’information sur le produit (notice d’emballage),
   - c. l’analyse des risques de la nouvelle utilisation et les mesures de sécurité qui en découlent,
   - d. d’autres éléments figurant dans la brochure de l’investigateur *(Invest**i**gator’s Brochure, IB)* et qui concernent la nouvelle utilisation,
-  - e. une liste des normes pour dispositifs médicaux de diagnostic *in vitro* ou dispositifs au sens de l’art. 2*a*, al. 2, LPTh applicables et la description des éventuelles déviations dues à la nouvelle utilisation,
+  - e. une liste des normes pour dispositifs au sens de l’art. 2*a*, al. 2, LPTh applicables et la description des éventuelles déviations dues à la nouvelle utilisation,
   - f. la documentation et la motivation des éventuels écarts par rapport à la norme ISO 14155;
 - 3.6 feuille d’information et déclaration du consentement éclairé;
 - 3.7 éventuelles décisions relatives à l’essai clinique prises par des autorités chargées de la surveillance des médicaments dans d’autres pays, incluant d’éventuelles conditions et leur motivation;
@@ -1122,17 +1125,17 @@ Annexe 4
 - 4.2 évaluation des risques liés à la réalisation de l’essai clinique pour la protection de l’être humain et de l’environnement;
 - 4.3 description des mesures de sécurité nécessaires à la protection de l’être humain, de l’animal et de l’environnement, notamment les mesures permettant d’empêcher la libération de microorganismes dans l’environnement pendant et après la transplantation, lors du transport, du stockage et du traitement des déchets.
 
-## 5 Documents supplémentaires requis pour les essais cliniques de médicament, dispositif médical de diagnostic in vitro ou dispositif au sens de l’art. 2a, al. 2, LPTh susceptibles d’émettre des rayonnements ionisants
+## 5 Documents supplémentaires requis pour les essais cliniques de médicaments ou de dispositifs au sens de l’art. 2a, al. 2, LPTh susceptibles d’émettre des rayonnements ionisants
 
 - 5.1 Données sur les aspects essentiels de la radioprotection, en particulier un calcul ou une estimation de la dose efficace, des doses délivrées aux organes et des éventuelles doses tumorales;
-- 5.2 les autorisations nécessaires en vertu de l’art. 28 de la loi du 22 mars 1991 sur la radioprotection[^57];
+- 5.2 les autorisations nécessaires en vertu de l’art. 28 de la loi du 22 mars 1991 sur la radioprotection[^75];
 - 5.3
-  pour les médicament, dispositifs médicaux de diagnostic *in vitro* ou de dispositifs au sens de l’art. 2*a*, al. 2, LPTh qui contiennent des sources radioactives[^58]:
+  pour les médicament ou dispositifs au sens de l’art. 2*a*, al. 2, LPTh qui contiennent des sources radioactives[^76]:
   - a. les données relatives aux propriétés radiopharmaceutiques, notamment la pharmacocinétique, la qualité, la stabilité, la pureté radiochimique et l’unité d’activité du radionucléide,
   - b. pour les produits radiopharmaceutiques autorisés, l’information professionnelle,
   - c. pour les produits radiopharmaceutiques non autorisés, les données sur le procédé de fabrication et le contrôle de la qualité du produit, le nom des personnes responsables et des informations sur leurs qualifications professionnelles,
   - d. les noms des personnes responsables de l’utilisation du produit radiopharmaceutique sur l’être humain et des informations sur leurs qualifications professionnelles,
-  - e. les données selon le formulaire de l’OFSP pour les essais cliniques de produits radiopharmaceutiques ou de substances radiomarquées[^59].
+  - e. les données selon le formulaire de l’OFSP pour les essais cliniques de produits radiopharmaceutiques ou de substances radiomarquées[^77].
 
 ## 6 Documents requis pour les essais cliniques de catégorie C de transplantation d’organes, de tissus ou de cellules d’origine humaine
 
@@ -1154,7 +1157,7 @@ Annexe 5
 
 ## 1. Données à inscrire dans un registre
 
-Les données correspondant à la série minimale de données fixée par l’OMS dans la version 1.2.1[^60] doivent être inscrites dans un registre selon l’art. 64, al. 1.
+Les données correspondant à la série minimale de données fixée par l’OMS dans la version 1.2.1[^78] doivent être inscrites dans un registre selon l’art. 64, al. 1.
 
 ## 2. Données à enregistrer dans la banque de données complémentaire
 
@@ -1175,7 +1178,7 @@ Annexe 6
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^61]
+...[^79]
 
 [^1]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
 [^2]: RS 810.30
@@ -1184,57 +1187,75 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^5]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
 [^6]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281).
 [^7]: RS 812.213
-[^8]: Nouvelle expression selon l’annexe ch. 2 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281). Il a été tenu compte de cette mod. dans tout le texte.
-[^9]: Nouvelle expression selon l’annexe 2 ch. 2 al. 2 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033). Il a été tenu compte de cette mod. dans tout le texte.
-[^10]: RS 812.213.3
-[^11]: RS 810.213
-[^12]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
-[^13]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
-[^14]: RS 812.213
-[^15]: Nouvelle expression selon l’annexe 2 ch. 2 al. 1 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033). Il a été tenu compte de cette mod. dans tout le texte.
-[^16]: RS 810.301
-[^17]: RS 814.50
-[^18]: RS 814.91
-[^19]: RS 221.229.1
-[^20]: Nouvelle expression selon l’annexe 2 ch. 2 al. 1 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033). Il a été tenu compte de cette mod. dans tout le texte.
-[^21]: RS 814.911
-[^22]: Nouvelle expression selon l’annexe 11 ch. 6 de l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261). Il a été tenu compte de cette mod. dans tout le texte.
-[^23]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
-[^24]: Nouvelle expression selon l’annexe 11 ch. 6 de l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
-[^25]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281).
-[^26]: Erratum du 27 déc. 2013 (RO 2013 5579).
-[^27]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
-[^28]: RO 2001 3487, 2010 1215
-[^29]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
-[^30]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
-[^31]: Nouvelle teneur selon l’annexe 11 ch. 6 de l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
-[^32]: RS 814.501
-[^33]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
+[^8]: Expression abrogée par l’annexe 2 ch. 2 de l’O du 4 mai 2022, avec effet au 26 mai 2022 (RO 2022 294). Il a été tenu compte de cette mod. dans tout le texte.
+[^9]: Nouvelle expression selon l’annexe ch. 2 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281). Il a été tenu compte de cette mod. dans tout le texte.
+[^10]: Nouvelle expression selon l’annexe 2 ch. 2 al. 2 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033). Il a été tenu compte de cette mod. dans tout le texte.
+[^11]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^12]: RS 812.219
+[^13]: RS 810.306
+[^14]: RS 810.213
+[^15]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
+[^16]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
+[^17]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^18]: RS 812.213
+[^19]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^20]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^21]: RS 810.301
+[^22]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^23]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^24]: RS 812.213
+[^25]: RO 2001 3487
+[^26]: RS 814.50
+[^27]: RS 814.91
+[^28]: RS 221.229.1
+[^29]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^30]: RS 812.213
+[^31]: RO 2001 3487
+[^32]: RS 814.911
+[^33]: Nouvelle expression selon l’annexe 11 ch. 6 de l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261). Il a été tenu compte de cette mod. dans tout le texte.
 [^34]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
-[^35]: RS 812.212.1. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
-[^36]: RS 810.211
+[^35]: Nouvelle expression selon l’annexe 11 ch. 6 de l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
+[^36]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281).
 [^37]: Erratum du 27 déc. 2013 (RO 2013 5579).
-[^38]: Erratum du 27 déc. 2013 (RO 2013 5579).
-[^39]: Les registres peuvent être consultés sous www.who.int > programmes and projects > clinical trials international registry platform.
-[^40]: Le registre peut être consulté sous www.clinicaltrials.gov.
-[^41]: RS 810.308
-[^42]: [RO 1993 1983]
-[^43]: [RO 2001 3511, 2004 4037 ch. I 6, 2007 5651 ch. II 3, 2010 1215 annexe 7 4043, 2012 2777 annexe 5 ch. 4]
-[^44]: [RO 1993 2294]
-[^45]: RS 810.308
-[^46]: Cette directive peut être obtenue contre paiement ou consultée gratuitement auprès de l’Office fédéral de la santé publique, 3003 Berne, ou être consultée gratuitement sur les sites suivants: www.bag.admin.ch > Médecine & recherche > Recherche sur l’être humain et www.academies-suisses.ch > Publications > Directives et Recommandations.
-[^47]: Cette directive peut être consultée gratuitement auprès de l’Office fédéral de la santé publique, 3003 Berne, ou sur les sites suivants: www.bag.admin.ch > Médecine & recherche > Recherche sur l’être humain et www.ich.org > work products > ICH Guidelines > Efficacy Guidelines.
-[^48]: Directive 93/42/CEE du Conseil, du 14 juin 1993, relative aux dispositifs médicaux, JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE, JO L 247 du 21.9.2007, p. 21.
-[^49]: Directive 90/385/CEE du Conseil, du 20 juin 1990, concernant le rapprochement des législations des États membres relatives aux dispositifs médicaux implantables actifs, JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE, JO L 247 du 21.9.2007, p. 21.
-[^50]: Cette norme peut être consultée gratuitement auprès de l’Office fédéral de la santé publique, 3003 Berne ou auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. Elle peut être obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^51]: Cette directive peut être consultée gratuitement auprès de l’Office fédéral de la santé publique, 3003 Berne, ou à l’adresse suivante: www.ec.europa.eu > dg health & consumer > public health > medical devices > documents.
-[^52]: Cette classification peut être obtenue contre paiement ou consultée gratuitement auprès de l’Office fédéral de la santé publique, 3003 Berne, ou être consultée sur les sites suivants: www.bag.admin.ch > Médecine & recherche > Recherche sur l’être humain et www.who.int > health topics > Classifications.
-[^53]: RS 814.50
-[^54]: Ce formulaire peut être obtenu auprès de l’Office fédéral de la santé publique, Division de la radioprotection, 3003 Berne, ou être consulté sur le site de l’office à l’adresse suivante: www.bag.admin.ch > Vivre en bonne santé > Environnement & santé > Rayonnement, radioactivité & son.
-[^55]: Directive 93/42/CEE du Conseil du 14 juin 1993 relative aux dispositifs médicaux, JO L 169 du 12.7.1993, p. 1; modifiée en dernier lieu par la directive 2007/47/CEE, JO L 247 du 21.9.2007, p. 21.
-[^56]: Directive 90/385/CEE du Conseil du 20 juin 1990 concernant le rapprochement des législations des Etats membres relatives aux dispositifs médicaux implantables actifs, JO L 189 du 20.7.1990, p. 17; modifiée en dernier lieu par la directive 2007/47/CEE, JO L 247 du 21.9.2007, p. 21.
-[^57]: RS 814.50
-[^58]: Nouvelle expression selon l’annexe 11 ch. 6 de l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
-[^59]: Ce formulaire peut être obtenu auprès de l’Office fédéral de la santé publique, Division de la radioprotection, 3003 Berne, ou être consulté auprès de l’office à l’adresse suivante: www.bag.admin.ch > Vivre en bonne santé > Environnement & santé > Rayonnement, radioactivité & son.
-[^60]: La série minimale de données peut être consultée gratuitement auprès de l’Office fédéral de la santé publique, 3003 Berne, ou sur les sites suivants: www.bag.admin.ch > Médecine & recherche > Recherche sur l’être humain et www.who.int > Programmes and projects > Clinical trial international registry platform > Registry network.
-[^61]: Les mod. peuvent être consultées au RO 2013 3407.
+[^38]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^39]: RS 812.213
+[^40]: RO 2001 3487
+[^41]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^42]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^43]: Nouvelle teneur selon l’annexe 11 ch. 6 de l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
+[^44]: RS 814.501
+[^45]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^46]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 4 mai 2022, en vigueur depuis le 26 mai 2022 (RO 2022 294).
+[^47]: RS 812.212.1. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
+[^48]: RS 810.211
+[^49]: Erratum du 27 déc. 2013 (RO 2013 5579).
+[^50]: Erratum du 27 déc. 2013 (RO 2013 5579).
+[^51]: Les registres peuvent être consultés sous www.who.int > programmes and projects > clinical trials international registry platform.
+[^52]: Le registre peut être consulté sous www.clinicaltrials.gov.
+[^53]: RS 810.308
+[^54]: [RO 1993 1983]
+[^55]: [RO 2001 3511, 2004 4037 ch. I 6, 2007 5651 ch. II 3, 2010 1215 annexe 7 4043, 2012 2777 annexe 5 ch. 4]
+[^56]: [RO 1993 2294]
+[^57]: RS 810.308
+[^58]: Cette directive peut être obtenue contre paiement ou consultée gratuitement auprès de l’Office fédéral de la santé publique, 3003 Berne, ou être consultée gratuitement sur les sites suivants: www.bag.admin.ch > Médecine & recherche > Recherche sur l’être humain et www.academies-suisses.ch > Publications > Directives et Recommandations.
+[^59]: Cette directive peut être consultée gratuitement auprès de l’Office fédéral de la santé publique, 3003 Berne, ou sur les sites suivants: www.bag.admin.ch > Médecine & recherche > Recherche sur l’être humain et www.ich.org > work products > ICH Guidelines > Efficacy Guidelines.
+[^60]: Directive 93/42/CEE du Conseil, du 14 juin 1993, relative aux dispositifs médicaux, JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE, JO L 247 du 21.9.2007, p. 21.
+[^61]: Directive 90/385/CEE du Conseil, du 20 juin 1990, concernant le rapprochement des législations des États membres relatives aux dispositifs médicaux implantables actifs, JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE, JO L 247 du 21.9.2007, p. 21.
+[^62]: Cette norme peut être consultée gratuitement auprès de l’Office fédéral de la santé publique, 3003 Berne ou auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. Elle peut être obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^63]: Cette directive peut être consultée gratuitement auprès de l’Office fédéral de la santé publique, 3003 Berne, ou à l’adresse suivante: www.ec.europa.eu > dg health & consumer > public health > medical devices > documents.
+[^64]: Cette classification peut être obtenue contre paiement ou consultée gratuitement auprès de l’Office fédéral de la santé publique, 3003 Berne, ou être consultée sur les sites suivants: www.bag.admin.ch > Médecine & recherche > Recherche sur l’être humain et www.who.int > health topics > Classifications.
+[^65]: RS 812.213
+[^66]: RO 2001 3487
+[^67]: RS 812.213
+[^68]: RO 2001 3487
+[^69]: RS 814.50
+[^70]: Ce formulaire peut être obtenu auprès de l’Office fédéral de la santé publique, Division de la radioprotection, 3003 Berne, ou être consulté sur le site de l’office à l’adresse suivante: www.bag.admin.ch > Vivre en bonne santé > Environnement & santé > Rayonnement, radioactivité & son.
+[^71]: RS 812.213
+[^72]: RO 2001 3487
+[^73]: Directive 93/42/CEE du Conseil du 14 juin 1993 relative aux dispositifs médicaux, JO L 169 du 12.7.1993, p. 1; modifiée en dernier lieu par la directive 2007/47/CEE, JO L 247 du 21.9.2007, p. 21.
+[^74]: Directive 90/385/CEE du Conseil du 20 juin 1990 concernant le rapprochement des législations des Etats membres relatives aux dispositifs médicaux implantables actifs, JO L 189 du 20.7.1990, p. 17; modifiée en dernier lieu par la directive 2007/47/CEE, JO L 247 du 21.9.2007, p. 21.
+[^75]: RS 814.50
+[^76]: Nouvelle expression selon l’annexe 11 ch. 6 de l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
+[^77]: Ce formulaire peut être obtenu auprès de l’Office fédéral de la santé publique, Division de la radioprotection, 3003 Berne, ou être consulté auprès de l’office à l’adresse suivante: www.bag.admin.ch > Vivre en bonne santé > Environnement & santé > Rayonnement, radioactivité & son.
+[^78]: La série minimale de données peut être consultée gratuitement auprès de l’Office fédéral de la santé publique, 3003 Berne, ou sur les sites suivants: www.bag.admin.ch > Médecine & recherche > Recherche sur l’être humain et www.who.int > Programmes and projects > Clinical trial international registry platform > Registry network.
+[^79]: Les mod. peuvent être consultées au RO 2013 3407.
