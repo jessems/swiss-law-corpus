@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/644"
 title: "Ordinance of 20 September 2013 on Organisational Aspects of the Human Research Act (HRA Organisation Ordinance, OrgO-HRA)"
 short: "OrgO-HRA"
 lang: "en"
-version: "2021-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20210526/en/xml/fedlex-data-admin-ch-eli-cc-2013-644-20210526-en-xml-1.xml"
+version: "2022-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20220526/en/xml/fedlex-data-admin-ch-eli-cc-2013-644-20220526-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance on Organisational Aspects<br>of the Human Research Act
 
 (HRA Organisation Ordinance, OrgO-HRA)
 
-of 20 September 2013 (Status as of 26 May 2021)
+of 20 September 2013 (Status as of 26 May 2022)
 
 The Swiss Federal Council,
 
@@ -102,7 +102,7 @@ Members of the ethics committee shall withdraw from participation in cases where
 The ethics committee shall make decisions with the participation of three members on:
 
 - a.[^2] Category A clinical trials, as specified in Article 19 paragraph 1, Article 20 paragraph 1, Article 49 paragraph 1 and Article 61 paragraph 1 of the Ordinance of 20 September 2013[^3] on Clinical Trials (ClinO), provided that the trial does not raise any particular ethical, scientific or legal issues;
-- a<sup>bis</sup>.<sup>[^4]</sup> clinical trials of devices in Subcategory A1 as referred to in Article 6 paragraph 1 of the Ordinance of 1 July 2020[^5] on Clinical Trials with Medical Devices, provided the trial does not raise any particular specific ethical, scientific or legal issues;
+- a<sup>bis</sup>.<sup>[^4]</sup> clinical trials in Subcategory A1 as referred to in Article 6 paragraph 2 letter a and Article 6*a* paragraph 1 letter a of the Ordinance of 1 July 2020[^5] on Clinical Trials with Medical Devices, provided the trial does not raise any particular specific ethical, scientific or legal issues;
 - b. Category A research projects involving persons, as specified in Article 7 paragraph 1 of the Human Research Ordinance of 20 September 2013[^6];
 - c. the further use for research of biological material or health-related personal data in the absence of informed consent, in accordance with Article 34 HRA, provided that this does not raise any particular ethical, scientific or legal issues;
 - d. research projects involving deceased persons, with the exception of research projects involving deceased persons undergoing artificial respiration, as specified in Article 37 paragraph 2 HRA;
@@ -210,16 +210,16 @@ In the absence of legislation that guarantees adequate protection, personal data
 - c. sufficient safeguards, in particular contractual clauses, ensure an adequate level of protection abroad; or
 - d. the data subject has consented in the particular case.
 
-# Chapter 4 Commencement
+# Chapter 4 Entry into Force
 
 ###### Art. 13
 
-This Ordinance shall come into force on 1 January 2014.
+This Ordinance shall enter into force on 1 January 2014.
 
 [^1]: SR 810.30
 [^2]: Amended by Annex No 3 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
 [^3]: SR 810.305
-[^4]: Inserted by Annex 2 No 3 of the O of 1 July 2020 on Clinical Trials with Medical Devices, in force since 26 May 2021 (AS 2020 3033).
+[^4]: Inserted by Annex 2 No 3 of the O of 1 July 2020 on Clinical Trials with Medical Devices (AS 2020 3033). Amended by Annex 2 No 3 of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
 [^5]: SR 812.213.3
 [^6]: SR 810.301
 [^7]: Amended by Annex 2 No 3 of the O of 1 July 2020 on Clinical Trials with Medical Devices, in force since 26 May 2021 (AS 2020 3033).
