@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.110"
 title: "Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/215158/de"
+version: "2022-05-28"
+source: "https://www.lexfind.ch/tolv/218132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3060"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ermittlungsverfahren: Verordnung
 
 Verordnung über die Durchführung des polizeilichen
 Ermittlungsverfahrens bei Vergehen und Übertretungen
-Vom 21. Dezember 2010 (Stand 1. Januar 2021)
+Vom 21. Dezember 2010 (Stand 28. Mai 2022)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 14 Abs. 4 und Art. 17 Abs. 1 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007 1) sowie §§ 7, 12, 19 und 28 des Gesetzes über die Einführung der Schweizerischen Strafprozessordnung (EG StPO) vom 13. Oktober 2010 2),
 beschliesst:
@@ -132,7 +132,7 @@ wird die Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren 
 
 2
 
-Ermittlungsverfahren: Verordnung
+Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
 
 Anhang 1
 
@@ -174,6 +174,9 @@ Strassenverkehrsgesetz (SR 741.01) und Vergehen
 zugehörige Verordnungen
 Bundesgesetz über die Binnenschifffahrt Vergehen
 (SR 747.201)
+
+1)
+
 Chemikaliengesetz (SR 813.1)
 
 49 (Tränengas)
@@ -198,15 +201,13 @@ Sprengstoffgesetz (SR 941.41)
 
 37 Ziff. 1 (Vergehen)
 
-1)
-
 Anhang in der Fassung des RRB vom 5. 5. 2020 (in Kraft seit 1. 7. 2020).
 
 1
 
 Anhang 2 257.110
 
-Ermittlungsverfahren: Verordnung
+Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
 
 Anhang 2 1)
 Zuständigkeit für die Durchführung des polizeilichen Ermittlungsverfahrens bei Übertretungen
@@ -279,13 +280,20 @@ Zivilprozessordnung (SR 272)
 
 JSD
 
-Schweizerisches Strafgesetzbuch
-(SR 311.0)
-
-179septies
+septies
 
 JSD
 
+Bundeserlasse
+Ausländer- und Integrationsgesetz
+(SR 142.20)
+
+Schweizerisches Strafgesetzbuch
+(SR 311.0)
+
+1)
+
+179
 199
 
 JSD
@@ -327,19 +335,13 @@ Heimatschutz (SR 451)
 
 JSD, BVD
 
-Bundeserlasse
-Ausländer- und Integrationsgesetz
-(SR 142.20)
-
-1)
-
-Anhang in der Fassung des RRB vom 08. 12. 2020 (in Kraft seit 01. 01. 2021).
+Fassung vom 26. 04. 2022, in Kraft seit 28. 05. 2022 (KB 30.04.2022)
 
 1
 
 Anhang 2 257.110
 
-Ermittlungsverfahren: Verordnung
+Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
 
 Erlass
 
@@ -497,7 +499,7 @@ WSU
 
 Anhang 2 257.110
 
-Ermittlungsverfahren: Verordnung
+Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
 
 Erlass
 
@@ -649,7 +651,7 @@ JSD
 
 Anhang 2 257.110
 
-Ermittlungsverfahren: Verordnung
+Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
 
 Erlass
 
@@ -774,7 +776,7 @@ Kantonale Erlasse
 
 Anhang 2 257.110
 
-Ermittlungsverfahren: Verordnung
+Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
 
 Erlass
 
@@ -915,7 +917,7 @@ BVD
 
 Anhang 2 257.110
 
-Ermittlungsverfahren: Verordnung
+Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
 
 Erlass
 
@@ -999,7 +1001,7 @@ Wohnraumfördergesetz (SG 861.500)
 
 20
 
-FD, WSU
+FD, WSU, PD
 
 Waldgesetz Basel-Stadt (SG 911.600)
 
@@ -1052,13 +1054,13 @@ Rheinhafen-Vertrag (SG 955.400)
 
 Schweizerische Rheinhä6
 
-Anhang 2 257.110
-
-Ermittlungsverfahren: Verordnung
+Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
 
 Erlass
 
 Artikel / §
+
+Anhang 2 257.110
 
 Zuständige Behörde
 fen (SRH)
@@ -1153,7 +1155,7 @@ WSU Departement für Wirtschaft, Soziales und Umwelt
 
 Anhang 3 257.110
 
-Ermittlungsverfahren: Verordnung
+Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
 
 Anhang 3 1)
 Zuständigkeit bei von Jugendlichen begangenen Vergehen und Übertretungen
