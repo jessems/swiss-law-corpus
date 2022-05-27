@@ -3,63 +3,71 @@ jurisdiction: "BS"
 number: "790.150"
 title: "Verordnung betreffend die Sachverständigen der Baurekurskommission"
 lang: "de"
-version: "2016-06-19"
-source: "https://www.lexfind.ch/tolv/186196/de"
+version: "2022-05-28"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/790.150/versions/5550/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3317"
-format: "pdf"
+format: "lexwork"
 ---
-
-Sachverständige der Baurekurskommission: Verordnung
 
 790.150
 
 Verordnung betreffend die Sachverständigen der Baurekurskommission
-Vom 14. Mai 1996 (Stand 19. Juni 2016)
+
+Vom 14. Mai 1996 (Stand 28. Mai 2022)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 1 Abs. 2 des Gesetzes betreffend die Baurekurskommission vom 22. April 1976 1)
+
+gestützt auf § 1 Abs. 2 des Gesetzes betreffend die Baurekurskommission vom 22. April 1976[^1]
+
 beschliesst:
-§ 1 2)
-Die Baurekurskommission kann bei Bedarf Sachverständige aus folgenden Fachgebieten zur Behandlung von Rekursen beiziehen:
-1.
-Stadtbildschutz,
-2.
-Denkmalschutz,
-3.
-Statik,
-4.
-Naturschutz,
-5.
-Baumschutz,
-6.
-Lärmschutz,
-7.
-Lufthygiene,
-8.
-Mobilfunk,
-9.
-Altlasten,
-10. Biotechnische Anlagen,
-11. Grundwasser,
-12. Sonderabfälle und industrielle Abwässer,
-13. Tankanlagen,
-14. 3) Brandschutz.
-1
 
-§ 2
-Der Regierungsrat wählt aus jedem Fachgebiet in der Regel zwei Sachverständige auf die Amtsdauer
-der Baurekurskommission.
-1
+###### § 1 \*
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 4)
+<sup>1</sup> Die Baurekurskommission kann bei Bedarf Sachverständige aus folgenden Fachgebieten zur Behandlung von Rekursen beiziehen:
 
-1)
-2)
-3)
-4)
+- 1. Stadtbildschutz,
+- 2. Denkmalschutz,
+- 3. Statik,
+- 4. Naturschutz,
+- 5. Baumschutz,
+- 6. Lärmschutz,
+- 7. Lufthygiene,
+- 8. Mobilfunk,
+- 9. Altlasten,
+- 10. Biotechnische Anlagen,
+- 11. Grundwasser,
+- 12. Sonderabfälle und industrielle Abwässer,
+- 13. Tankanlagen,
+- 14. \* Brandschutz,
+- 15. \* Wohnraumschutz.
 
-Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Gesetz betreffend die Baurekurskommission vom 7. 6. 2000 (SG 790.100).
-§ 1 in der Fassung des RRB vom 26. 6. 2007 (wirksam seit 1. 7. 2007).
-Eingefügt am 7. Juni 2016, wirksam seit 19. Juni 2016 (KB 18.06.2016)
-Wirksam seit 23. 5. 1996.
+###### § 2
 
-1
+<sup>1</sup> Der Regierungsrat wählt aus jedem Fachgebiet in der Regel zwei Sachverständige auf die Amtsdauer der Baurekurskommission.
+
+*Schlussbestimmung*
+
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^2]
+
+KB 22.05.1996
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 14.05.1996 | 23.05.1996 | Erlass | Erstfassung | KB 22.05.1996 |
+| 26.06.2007 | 01.07.2007 | § 1 | totalrevidiert | - |
+| 26.04.2022 | 28.05.2022 | § 1 Abs. 1, lit. 14. | geändert | KB 30.04.2022 |
+| 26.04.2022 | 28.05.2022 | § 1 Abs. 1, lit. 15. | eingefügt | KB 30.04.2022 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 14.05.1996 | 23.05.1996 | Erstfassung | KB 22.05.1996 |
+| § 1 | 26.06.2007 | 01.07.2007 | totalrevidiert | - |
+| § 1 Abs. 1, lit. 14. | 26.04.2022 | 28.05.2022 | geändert | KB 30.04.2022 |
+| § 1 Abs. 1, lit. 15. | 26.04.2022 | 28.05.2022 | eingefügt | KB 30.04.2022 |
+
+[^1]: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Gesetz betreffend die Baurekurskommission vom 7. 6. 2000 (SG 790.100).
+[^2]: Wirksam seit 23. 5. 1996.
