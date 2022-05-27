@@ -3,24 +3,24 @@ jurisdiction: "BS"
 number: "861.500"
 title: "Gesetz über die Wohnraumförderung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192653/de"
+version: "2022-05-28"
+source: "https://www.lexfind.ch/tolv/240715/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3956"
 format: "pdf"
 ---
 
-Wohnraumfördergesetz
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
 
 861.500
 
 Gesetz über die Wohnraumförderung
 (Wohnraumfördergesetz, WRFG)
-Vom 5. Juni 2013 (Stand 1. Januar 2021)
+Vom 5. Juni 2013 (Stand 28. Mai 2022)
 Der Grosse Rat des Kantons Basel-Stadt,
 im Sinne eines Gegenvorschlages zur formulierten Volksinitiative «Bezahlbares und sicheres Wohnen für alle!» und nach Einsichtnahme in den Ratschlag und Bericht des Regierungsrates
 Nr. 12.1202.01 vom 20. August 2012 sowie in den Bericht der Wirtschafts- und Abgabekommission
 Nr. 12.1202.02 vom 28. Januar 2013 und den Mitbericht der Bau- und Raumplanungskommission
-Nr. 12.1202.02 vom 30. April 2013,
+Nr. 12.1202.02 vom 30. April 2013, *
 beschliesst:
 
 A. Allgemeine Bestimmungen
@@ -28,29 +28,42 @@ A. Allgemeine Bestimmungen
 
 Zweck
 
-Dieses Gesetz bezweckt den Erhalt und die Schaffung von vielfältigem, unterschiedlichen Ansprüchen genügendem, insbesondere familiengerechtem Wohnraum.
+Dieses Gesetz bezweckt den Erhalt und die Schaffung von vielfältigem, unterschiedlichen Ansprüchen genügendem, insbesondere familiengerechtem, bezahlbarem wie auch preisgünstigem
+Wohnraum. *
+2
+In Zeiten von Wohnungsnot bezweckt es gemäss den überwiegenden Bedürfnissen der Wohnbevölkerung zudem deren wirksamen Schutz, insbesondere für die langjährigen und älteren Mietparteien,
+vor Verdrängung durch Kündigungen und Mietzinserhöhungen. *
 1
 
 § 2
-1
 
 Fördergrundsätze
 
-Im Rahmen der Wohnraumförderung sollen insbesondere
-a)
-die Nachhaltigkeit bezüglich Zahl der Einwohnerinnen und Einwohner und eine ausgewogene Gesellschaftsstruktur begünstigt werden,
-b)
-das verdichtete Bauen gefördert werden,
-c)
-eine hohe Flexibilität für mittelfristige Entwicklungen des Wohnraums bewahrt werden
-und
-d)
-Ressourcen und Umwelt geschont werden.
+Wohnraumförderung besteht gleichrangig in der Förderung des Wohnungsbaus wie in der Erhaltung
+und Sicherung von bestehendem bezahlbarem (leistbarem) sowie von preisgünstigem Wohnraum. *
+a) *
+…
+b) *
+…
+c) *
+…
+d) *
+…
+1
 
-Der Kanton sorgt primär für gute Rahmenbedingungen, damit der Zweck und die Grundsätze dieses
-Gesetzes durch private Initiativen verwirklicht werden. Daneben fördert er die Wohnraumentwicklung
-mit eigenen Mitteln.
 2
+
+Im Rahmen der Wohnraumförderung sollen insbesondere: *
+a) *
+der Erhalt von bestehendem bezahlbarem Wohnraum gefördert werden;
+b) *
+die Nachhaltigkeit in Bezug auf Zahl der Einwohnerinnen und Einwohner und eine ausgewogene Gesellschaftsstruktur begünstigt werden;
+c) *
+das verdichtete Bauen unterstützt werden;
+d) *
+Ressourcen und Umwelt geschont werden und
+e) *
+Flexibilität für mittelfristige Entwicklungen des Wohnraums bewahrt werden.
 
 § 3
 
@@ -61,6 +74,29 @@ Das Gesetz gilt für alle Arten von Wohnraum im Kanton Basel-Stadt, namentlich f
 Es ergänzt die in diesem Bereich bestehenden Massnahmen des Bundes.
 1
 
+1
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
+§ 3a *
+
+861.500
+
+Wohnschutzkommission
+
+Die Wohnschutzkommission ist Teil der Staatlichen Schlichtungsstelle für Mietstreitigkeiten und untersteht administrativ und disziplinarisch der Aufsicht des zuständigen Departements. In ihrer Tätigkeit ist sie unabhängig. Ihre Entscheide sind für die Bewilligungsbehörden verbindlich. Sie erhält ausreichend Ressourcen zur Wahrung der Fristen gemäss Bau- und Planungsgesetz.
+2
+Sie setzt sich paritätisch aus drei Mitgliedern der Staatlichen Schlichtungsstelle für Mietstreitigkeiten
+zusammen. Den Vorsitz führt ein Mitglied, das Gewähr für eine unabhängige Behandlung der Verfahren bietet.
+3
+Der Regierungsrat wählt die Mitglieder und die notwendigen Ersatzmitglieder. Wählbar ist, wer den
+Wohnsitz in der Schweiz hat. Der Regierungsrat berücksichtigt bei der Wahl den Bezug zum Kanton
+Basel-Stadt. Die Amtsdauer beträgt vier Jahre.
+4
+Er wählt eine Person als Schreiberin oder Schreiber. Die a.o. Schreiberinnen und Schreiber werden
+mit Genehmigung des zuständigen Departements von der Staatlichen Schlichtungsstelle für Mietstreitigkeiten ernannt. Die Amtsdauer beträgt vier Jahre.
+1
+
 § 4
 
 Begriffe
@@ -69,14 +105,18 @@ Als Wohnraum gelten alle ständig dem Wohnen dienenden Räume.
 Als Organisationen des gemeinnützigen Wohnungsbaus gelten die Träger des gemeinnützigen Wohnungsbaus, ihre Dachorganisationen und andere nicht gewinnstrebige Institutionen, die sich der Förderung von und der Deckung des Bedarfs an preisgünstigem Wohnraum widmen.
 3
 Als Zweckentfremdung gilt die Verwendung von Wohnraum als Verwaltungsräume oder zu gewerblichen Zwecken.
+4
+Wohnungsnot besteht bei einem Leerwohnungsbestand von 1,5 Prozent oder weniger. *
+5
+Der geschützte bezahlbare Mietwohnraum umfasst allen bestehenden Mietwohnraum. Ausgenommen
+sind für höchstens drei Monate gemietete Wohnungen, luxuriöse Wohnungen gemäss Art. 253b
+Abs. 2 OR sowie Fälle von nur ein bis drei Wohnungen. *
+6
+Mit bezahlbar (leistbar) sind Mietzinse gemeint, die in Bezug auf die überwiegenden Bedürfnisse der
+Wohnbevölkerung geeignet sind, den Charakter der Quartiere, den aktuellen Wohnbestand sowie die
+bestehenden Wohn- und Lebensverhältnisse zu bewahren. *
 1
 2
-
-1
-
-Wohnraumfördergesetz
-
-861.500
 
 B. Erhalt, Schaffung und Aufwertung von Wohnraum
 I. Grundzüge der Wohnraumförderung
@@ -100,6 +140,12 @@ Richt- und Nutzungsplanung
 Der Kanton trägt im Rahmen der Richt- und Nutzungsplanung dem Zweck und den Grundsätzen dieses Gesetzes Rechnung.
 1
 
+2
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
+861.500
+
 II. Schutz bestehenden Wohnraums
 § 7
 
@@ -109,35 +155,44 @@ Jeder Abbruch von Gebäuden, die vorwiegend Wohnzwecken dienen, bedarf einer Bew
 Keiner Bewilligung gemäss diesem Gesetz bedarf der Abbruch, der aufgrund einer rechtskräftigen
 behördlichen Verfügung oder im Interesse von öffentlichen Bauten und Anlagen oder des gemeinnützigen Wohnungsbaus erforderlich ist.
 3
-Vorbehältlich der Einhaltung der nutzungsplanerischen Vorschriften zum Wohnanteil wird die Abbruchbewilligung erteilt, wenn in der Folge
-a)
-mindestens gleich viel Wohnraum entsteht oder
-b)
-das zulässige Mass der baulichen Nutzung in einem städtebaulich sinnvollen Rahmen
-ausgeschöpft wird und der Anteil der Wohnnutzung gleich bleibt.
+Vorbehältlich der Einhaltung der nutzungsplanerischen Vorschriften zum Wohnanteil kann die Abbruchbewilligung ausnahmsweise erteilt werden, wenn: *
+a) *
+der Ersatzneubau mindestens 20 % mehr Wohnraum umfasst, sofern eine Aufstockung im
+Bestand technisch nicht möglich oder nach ökologischen Kriterien auch unter Berücksichtigung des Aspekts der grauen Energie nicht sinnvoll erscheint und der Ersatzneubau
+ökologischen Kriterien vollumfänglich entspricht;
+b) *
+der Ersatzbau mindestens 40 % mehr Wohnraum umfasst, sofern die ökologischen Kriterien nicht erfüllt werden und
+c) *
+die gesicherte Finanzierung nachgewiesen ist.
 1
 2
 
-Die Abbruchbewilligung kann erteilt werden, wenn es die Umstände rechtfertigen, insbesondere
-wenn:
-a)
-die Mehrzahl der Wohnungen dem zeitgemässen Wohnstandard nicht mehr entspricht;
-b)
-der zum Abbruch vorgesehene Wohnraum mit angemessenem Aufwand nicht erhalten
-werden kann;
-c)
-mit der Ersatzbaute mehrheitlich gewerblichen Zwecken dienende Räume oder Verwaltungsräume geschaffen werden sollen und die Voraussetzungen erfüllt sind, eine Zweckentfremdung der betroffenen Wohnräume zu bewilligen.
+In Zeiten der Wohnungsnot kann eine Ausnahmebewilligung gemäss Abs. 3 zudem nur erteilt werden, sofern die Kriterien von §§ 8a bis 8e erfüllt sind. *
+a) *
+…
+b) *
+…
+c) *
+…
 4
 
-Die Erteilung einer Bewilligung für den Abbruch kann vom Nachweis der gesicherten Finanzierung
-des geplanten Projektes abhängig gemacht werden.
 5
+
+Die Abbruchbewilligung kann auch in Zeiten der Wohnungsnot erteilt werden, wenn: *
+a) *
+der zum Abbruch vorgesehene Wohnraum mit angemessenem Aufwand nicht erhalten
+werden kann, es sei denn, dieser Aufwand ist auf eine offensichtliche Vernachlässigung
+des Gebäudeunterhalts zurückzuführen;
+b) *
+mit der Ersatzbaute mehrheitlich gewerblichen Zwecken dienende Räume oder Verwaltungsräume geschaffen werden sollen und die Voraussetzungen erfüllt sind, eine Zweckentfremdung der betroffenen Wohnräume zu bewilligen.
 
 § 8
 1
 2
 
-Zweckentfremdung von Wohnraum
+3
+
+Zweckentfremdung und Umwandlung in Stockwerkeigentum *
 
 Jede Zweckentfremdung von bestehendem Wohnraum bedarf einer Bewilligung.
 Keiner Bewilligung gemäss diesem Gesetz bedarf
@@ -148,13 +203,6 @@ b)
 die Nutzung eines Teils des Wohnraums durch Bewohnerinnen bzw. Bewohner zur Berufsausübung;
 c)
 die Zweckentfremdung von Wohnraum, wenn dieser in der Vergangenheit bereits rechtmässig als Verwaltungsraum oder zu gewerblichen Zwecken genutzt worden ist.
-2
-
-Wohnraumfördergesetz
-3
-
-861.500
-
 Die Bewilligung kann erteilt werden, wenn es die Umstände rechtfertigen, insbesondere wenn:
 a)
 die betreffenden Wohnräume nicht mehr zum Wohnen geeignet sind;
@@ -167,11 +215,168 @@ d)
 die Zweckänderung der richt- und nutzungsplanerisch angestrebten Entwicklung des
 Quartiers entspricht.
 
-Die Bewilligungsbehörde berücksichtigt bei ihrem Entscheid das im betroffenen Quartier verträgli che Mass gewerblicher Nutzung.
-5
-Bewilligungen können befristet, auf Widerruf, unter Bedingungen oder mit Auflagen erteilt werden.
-Befristungen und Widerrufsvorbehalte können im Grundbuch angemerkt werden.
+Die Bewilligungsbehörde berücksichtigt bei ihrem Entscheid das im betroffenen Quartier verträgliche Mass gewerblicher Nutzung.
 4
+
+3
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
+861.500
+
+Die Begründung von Stockwerkeigentum bei bereits gebauten Liegenschaften mit vier oder mehr
+Wohnungen ist in Zeiten der Wohnungsnot bewilligungspflichtig. Die Eigentümerschaft hat gegenüber der Wohnschutzkommission den Nachweis zu erbringen, dass die ganze Liegenschaft im Zeitpunkt der Stockwerkseigentumsbegründung einen für Stockwerkeigentum angemessenen Standard
+aufweist. *
+6
+Die Wohnschutzkommission prüft innerhalb von vier Monaten, ob eine Bewilligung im Sinne von
+Abs. 5 erteilt werden kann. *
+7
+Bewilligungen können befristet, auf Widerruf, unter Bedingungen oder mit Auflagen erteilt werden.
+Befristungen und Widerrufsvorbehalte können im Grundbuch angemerkt werden. *
+5
+
+§ 8a *
+
+Sanierung, Renovation und Umbau in Zeiten der Wohnungsnot
+
+Sämtliche Umbau-, Renovations- und Sanierungsvorhaben, die über den einfachen ordentlichen Unterhalt hinausgehen, unterliegen in Zeiten der Wohnungsnot einer Bewilligungspflicht gemäss §§ 8d
+und 8e. In den Fällen von § 8c genügt eine Meldepflicht. Dies gilt für das ordentliche, vereinfachte
+und generelle Baubewilligungsverfahren sowie für das Meldeverfahren und Kanalisationsbegehren.
+2
+Keiner Bewilligung gemäss Abs. 1 bedürfen Umbau, Renovation und Sanierung, die aufgrund einer
+rechtskräftigen behördlichen Verfügung oder im Interesse von öffentlichen Bauten und Anlagen oder
+des gemeinnützigen Wohnungsbaus erforderlich sind.
+3
+Die Bewilligung wird erteilt, wenn in der Folge:
+a) *
+den Mietparteien das Recht zur Rückkehr in die sanierte oder umgebaute Liegenschaft
+zusteht und 1)
+b)
+die gemäss §§ 8b bis 8e festgelegten Mietzinse eingehalten werden.
+1
+
+§ 8b *
+
+Überwiegende Bedürfnisse der Wohnbevölkerung und Bewahrung des aktuellen
+Wohnbestands
+
+Mietzinse für Wohnraum, der gestützt auf eine Bewilligung gemäss diesem Gesetz ersetzt, umgebaut
+oder saniert wurde, unterliegen während fünf Jahren von der definitiven Nutzungsfreigabe an einer
+amtlichen Beschränkung der Mietzinsaufschläge und einer Mietzinskontrolle. Diese ist im Grundbuch
+von der zuständigen Behörde anmerken zu lassen. Ausgenommen ist der im Rahmen eines Ersatzneu baus zusätzlich geschaffene Wohnraum.
+2
+Die Massnahmen, insbesondere jene in § 8e, haben zum Zweck, die Mietzinse so zu gestalten, dass
+sie den überwiegenden Bedürfnissen der Wohnbevölkerung entsprechen und so den Charakter der
+Quartiere, den aktuellen Wohnbestand sowie die bestehenden Wohn- und Lebensverhältnisse schützen
+und bewahren.
+1
+
+§ 8c *
+
+Einfaches Prüfungsverfahren
+
+Für Umbau-, Renovations- oder Sanierungsvorhaben in bewohntem Zustand, welche zu keinen Mietzinsanpassungen führen, besteht ein einfaches Meldeverfahren.
+2
+Die Wohnschutzkommission stellt der beantragenden Vermieterschaft nach einfacher Prüfung eine
+Verfügung zu, welche die Parteien, den vom Vorhaben betroffenen Wohnraum sowie die Feststellung
+enthält, dass keinerlei Mietzinsanpassung erfolgt. Eine vollständige Kopie geht an die Mieterschaften.
+1
+
+§ 8d *
+
+Vereinfachtes Bewilligungsverfahren
+
+Für ein Umbau-, Renovations- oder Sanierungsvorhaben in bewohntem Zustand besteht ein einfaches
+Bewilligungsverfahren, sofern es einen monatlichen Mietzinsaufschlag zur Folge hat, der sich in einer
+Bandbreite von zwischen 0 und 80 Franken für Wohnungen mit ein oder zwei Zimmern, von zwischen
+0 und 120 Franken für Wohnungen mit drei Zimmern und von zwischen 0 und 160 Franken für Woh nungen mit vier und mehr Zimmern bewegt.
+1
+
+1)
+
+§ 8a Abs. 3 lit. a wurde gemäss Urteil des Bundesgerichts vom 19. Dezember 2022 (1C 759/2021) aufgehoben.
+
+4
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
+861.500
+
+Diese Pauschalen können reduziert werden, wenn sich unter Bezugnahme auf verlässliche Statistiken
+oder vergleichbare Dokumente ergibt, dass sie die überwiegenden Bedürfnisse der Wohnbevölkerung
+nicht oder nicht genügend wiedergeben. Eine Erhöhung der Pauschale ist auf gleiche Art nachzuweisen. Eine Bezugnahme auf das Basler Mietpreisraster genügt hierbei nicht.
+3
+Die Wohnschutzkommission prüft anhand der eingereichten Unterlagen inklusive einer Kostenzusammenstellung, ob die Wohnungen nach Umbau, Renovation oder Sanierung in derselben Kategorie
+verbleiben wie zuvor und den überwiegenden Bedürfnissen der Wohnbevölkerung entsprechen. Sie
+stellt der beantragenden Vermieterschaft eine Verfügung zu. Diese hat die Parteien des Mietvertrags,
+das Vorhaben sowie das Ausmass des bewilligten Mietzinsaufschlags zu enthalten. Eine vollständige
+Kopie geht an die Mieterschaften.
+2
+
+§ 8e *
+
+Umfassendes Bewilligungsverfahren
+
+Mit begründetem Antrag kann verlangt werden, dass Sanierungsvorhaben nicht gemäss §§ 8c und 8d
+beurteilt werden. Die Wohnschutzkommission unterzieht die Unterlagen, wenn sie vollständig vorliegen, einer Vorprüfung. In der Regel findet ein Augenschein statt. In Abwägung aller Umstände und
+nach Anhörung der Parteien legt sie fest, ob und gegebenenfalls in welchem Umfang ein Mietzinsauf schlag nach Abschluss des Vorhabens zulässig ist.
+2
+Gemäss diesem Verfahren kann sie eine Bewilligung erteilen, wenn die Wohnungen nach Abschluss
+des Vorhabens in derselben Kategorie verbleiben wie zuvor, den überwiegenden Bedürfnissen der
+Wohnbevölkerung entsprechen und so den Charakter der Quartiere, den aktuellen Wohnbestand sowie
+die bestehenden Wohn- und Lebensverhältnisse schützen und bewahren.
+3
+Das Vorhaben entspricht insbesondere dann den überwiegenden Bedürfnissen der Wohnbevölkerung,
+wenn es auch nach Auffassung von Fachorganisationen:
+a)
+notwendig ist, weil der Lebenszyklus einzelner Bauteile oder Einrichtungen abgelaufen
+ist;
+b)
+standardisiert vorgenommen wird, indem bei Mehrfamilienhäusern von mindestens sechs
+Wohnungen die Arbeitsvorgänge nach einfachen fachlichen Kriterien durchgeführt werden;
+c)
+schonend vorgenommen wird, indem die bestehende Baustruktur sowie der bisherige
+Standard des Wohnraums belassen werden, und
+d)
+nachweislich zu bedeutenden Energieeinsparungen insbesondere bezüglich grauer Energie führt.
+1
+
+Zur Festlegung der Mietzinse nach Umbau, Renovation oder Sanierung dürfen nur solche Investitionskosten berücksichtigt werden, welche direkt den Zielen nach Abs. 3 lit. a bis d dienen, die Woh nungen nach Abschluss des Vorhabens in derselben Kategorie belassen und den überwiegenden Be dürfnissen der Wohnbevölkerung entsprechen.
+5
+Soweit erschwerte bauliche Bedingungen vorliegen, welche trotz standardisiertem Vorgehen im Sinne des Abs. 3 Mehrkosten verursachen, können diese bei der Bewilligungserteilung mitberücksichtigt
+werden, soweit dies mit Bezug auf die überwiegenden Bedürfnisse der Wohnbevölkerung angemessen
+erscheint.
+6
+Dasselbe gilt für unvermeidliche Mehrkosten aufgrund besonders wertvoller ökologischer Sanierungsvorhaben, soweit sie nicht durch Ausschöpfung sämtlicher Förderbeiträge und entsprechender
+weiterer Kostenträger ohne Rückgriff auf die Mieterinnen und Mieter ausgeglichen werden können.
+7
+Vorbehalten bleiben besondere Nachweise im Rahmen des Bundesrechts, soweit die Bauherrschaft
+Antrag stellt und sie im Detail belegt.
+8
+Die Verordnung regelt die Einzelheiten.
+4
+
+5
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
+§ 8f *
+
+861.500
+
+Ersatzneubau
+
+Bei Ersatzneubau werden pro Wohnung nach Zimmerzahl maximale Netto-Mietzinse festgelegt, welche sich an preisgünstigen Neubauwohnungen orientieren und gewährleisten, dass sie den überwiegenden Bedürfnissen der Wohnbevölkerung entsprechen und den aktuellen Wohnbestand bewahren.
+2
+Dies ist im Grundbuch von der zuständigen Behörde anmerken zu lassen.
+1
+
+§ 8g *
+
+Gebühren
+
+Für die Prüfung von Gesuchen gemäss diesem Gesetz kann eine Gebühr bis Fr. 1’000 erhoben werden.
+1
 
 III. Förderung des gemeinnützigen Wohnraumangebots
 § 9
@@ -209,8 +414,8 @@ Darlehensgewährung verbundenen Auflagen.
 
 Bürgschaften
 
-Für die Schaffung von neuem und die Sanierung sowie den Um- und Ausbau von bestehendem Mietwohnraum kann der Regierungsrat Organisationen des gemeinnützigen Wohnungsbaus unter Auflagen
-Bürgschaften bis höchstens 94% der anerkannten Anlagekosten gewähren.
+Für die Schaffung von neuem und die Sanierung sowie den Um- und Ausbau und Erwerb von bestehendem Mietwohnraum kann der Regierungsrat Organisationen des gemeinnützigen Wohnungsbaus
+unter Auflagen Bürgschaften bis höchstens 94 % der anerkannten Anlagekosten gewähren. *
 2
 Der Regierungsrat kann eine geeignete Institution mit der Prüfung entsprechender Gesuche betrauen.
 3
@@ -219,18 +424,19 @@ Bürgschaften werden jeweils für die Dauer von maximal 30 Jahren ab Baubeginn g
 Der Regierungsrat regelt die mit der Bürgschaftsgewährung verbundenen Auflagen. Er legt insbesondere Auflagen zur Sicherstellung der Nachhaltigkeit und Qualität der Bauvorhaben sowie wohnpolitische Auflagen fest.
 1
 
-3
-
-Wohnraumfördergesetz
-
 § 13
-
-861.500
 
 Abgabe von Grundstücken im Baurecht
 
 Um die Schaffung von neuem und die Sanierung sowie den Um- und Ausbau von bestehendem Mietwohnraum zu fördern, kann der Kanton Organisationen des gemeinnützigen Wohnungsbaus für staatliche Grundstücke unter Auflagen ein Baurecht einräumen.
-2
+1
+
+6
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
+861.500
+
 Er kann den Erwerb der hierfür erforderlichen Grundstücke im Finanzvermögen durch Mittel aus
 dem Verwaltungsvermögen fördern, damit diese an Organisationen des gemeinnützigen Wohnungsbaus zu einem angemessenen Baurechtszins im Baurecht abgegeben werden können.
 3
@@ -238,7 +444,7 @@ Der Regierungsrat regelt die mit der Baurechtsgewährung verbundenen Auflagen. E
 4
 Baurechte, die in Anwendung dieses Gesetzes gewährt werden, dürfen nur mit Zustimmung des Bau rechtgebers in Stockwerkeigentum sowie andere Formen des Mit- oder Gesamteigentums überführt
 werden.
-1
+2
 
 IV. Weitere Fördermassnahmen
 § 14
@@ -255,7 +461,7 @@ betrauen.
 
 Förderung von Wohneigentum
 
-Der Kanton kann Wohneigentum fördern, indem er beispielsweise Baugemeinschaften oder alternati ve Wohneigentumsmodelle mit geeigneten Massnahmen unterstützt.
+Der Kanton kann Wohneigentum fördern, indem er beispielsweise Baugemeinschaften oder alternative Wohneigentumsmodelle mit geeigneten Massnahmen unterstützt.
 2
 Die Förderung kann unter anderem durch Beratung, Darlehen oder finanzielle Beiträge erfolgen.
 3
@@ -271,34 +477,33 @@ Der Kanton kann zu Gunsten von besonders benachteiligten Personen kostengünstig
 mit vergleichsweise geringen Grundflächen, einfachem und nachhaltigem Ausbaustandard sowie geringen Lebenszykluskosten bereitstellen und kostendeckend an diese vermieten. Der Regierungsrat
 kann eine geeignete Institution mit diesen Aufgaben betrauen.
 2
-Als besonders benachteiligt gelten insbesondere Personen, die Anspruch auf Ausrichtung von Familienmietzinsbeiträgen, Sozialhilfe oder Ergänzungsleistungen zur AHV/IV haben und trotz dieser Sozi alleistungen aufgrund ihres soziokulturellen Hintergrunds, der Familiengrösse, einer Behinderung oder
+Als besonders benachteiligt gelten insbesondere Personen, die Anspruch auf Ausrichtung von Familienmietzinsbeiträgen, Sozialhilfe oder Ergänzungsleistungen zur AHV/IV haben und trotz dieser Sozialleistungen aufgrund ihres soziokulturellen Hintergrunds, der Familiengrösse, einer Behinderung oder
 zufolge eingeschränkter bzw. fehlender Wohnkompetenz keine ihren Bedürfnissen entsprechende
-Wohnung finden. 1)
+Wohnung finden. *
 3
 Es besteht kein Rechtsanspruch auf Abschluss eines entsprechenden Mietvertrages.
 1
 
-§ 16a 2)
+§ 16a
 
-Beratung und Unterstützung bei der Suche nach geeignetem Wohnraum
+Bedürfnisse von älteren und langjährigen Mietparteien *
 
-Der Kanton kann für Menschen mit Behinderungen Beratung und Unterstützung bei der Suche nach
-geeignetem Wohnraum anbieten.
+Der Kanton verpflichtet Investoren, bei geplanten Vorhaben ergänzend zu den Vorgaben dieses Gesetzes in einer sehr frühen Planungsphase Massnahmen für unterschiedliche Zielgruppen von älteren
+und langjährigen Personen zu ergreifen. Hierzu gehören auch Wohnungsangebote aus dem Portfolio,
+Unterstützung bei der Wohnungssuche und Angebote für bezahlbare Wohnungen im bisherigen
+Wohnquartier sowie darüber hinaus Massnahmen für finanzielle Härtesituationen. *
 2
-Der Regierungsrat kann eine geeignete Institution mit den entsprechenden Aufgaben betrauen.
+Der Kanton kann benachteiligten Personen bei Bedarf Beratung und Unterstützung bei der Suche
+nach geeignetem Wohnraum anbieten. *
+3
+Der Regierungsrat kann geeignete Institutionen mit dieser Aufgabe betrauen. *
 1
 
-1)
-2)
+7
 
-Fassung vom 18. September 2019, in Kraft seit 1. Januar 2021 (KB 19.10.2019)
-Eingefügt am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 19.10.2019)
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
 
-4
-
-Wohnraumfördergesetz
-
-§ 16b 3)
+§ 16b *
 
 861.500
 
@@ -319,6 +524,17 @@ Beobachtung der Entwicklung
 
 Der Kanton beobachtet die Wohnraum- und Wohnumfeldentwicklung, insbesondere die Zusammensetzung des Wohnungs- und Leerwohnungsbestands sowie die Entwicklung der Mietzinsen und er
 analysiert die entsprechenden Daten.
+1
+
+§ 17a *
+
+Kantonale Strategie zur Wohnraumentwicklung
+
+Die kantonale Strategie zur Wohnraumentwicklung legt die Ziele der Wohnraumentwicklung und die
+entsprechenden Massnahmen fest.
+2
+Der Regierungsrat legt dem Grossen Rat zur Kenntnisnahme alle vier Jahre eine kantonale Strategie
+zur Wohnraumentwicklung vor.
 1
 
 § 18
@@ -349,48 +565,40 @@ Bürgschaften gekündigt werden.
 1
 
 § 20
+1
 
 Strafbestimmung
 
-Wer den Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen zuwiderhandelt, wird
-mit Busse bestraft, namentlich wer: 4)
-a) 5)
-vorsätzlich durch unwahre oder unvollständige Angaben oder in anderer Weise zu Unrecht eine Bewilligung bzw. staatliche Leistungen nach diesem Gesetz erwirkt;
-b) 6)
-vorsätzlich Bedingungen oder Auflagen missachtet, die mit einer Bewilligung bzw. staat lichen Leistung verbunden sind.
-1
+Mit Busse bis zu Fr. 100‘000 wird bestraft, wer vorsätzlich: *
+a) *
+durch unwahre oder unvollständige Angaben oder in anderer Weise zu Unrecht eine Bewilligung bzw. staatliche Leistungen nach diesem Gesetz erwirkt oder
+b) *
+Bedingungen oder Auflagen missachtet, die mit einer Bewilligung bzw. staatlichen Leistung verbunden sind, oder
+c) *
+als Eigentümerschaft ihre Mitwirkungspflichten verletzt.
+8
 
-3)
-4)
-5)
-6)
-
-Eingefügt am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 19.10.2019)
-Fassung vom 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
-Fassung vom 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
-Fassung vom 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
-
-5
-
-Wohnraumfördergesetz
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
 
 § 21
 
 861.500
 
-Besondere Bestimmungen zum Abbruch und zur Zweckentfremdung von Wohnraum
+Besondere Bestimmungen *
 
-Für Abbrüche und Zweckentfremdungen, welche ohne Bewilligung oder in wesentlicher Abweichung von einer Bewilligung vorgenommen wurden, gelten die Abwehrmassnahmen des Bau- und
-Planungsgesetzes vom 17. November 1999.
+Für Abbruch, Umbau, Sanierung und Ersatzneubau sowie Zweckentfremdung, welche ohne die erforderliche Bewilligung oder in wesentlicher Abweichung von einer Bewilligung vorgenommen wurden,
+gelten die Abwehrmassnahmen des Bau- und Planungsgesetzes (BPG) vom 17. November 1999. *
 2
 Das Verwaltungsgericht prüft auch die Angemessenheit von Entscheiden der Baurekurskommission
-betreffend Abbruch und Zweckentfremdung von Wohnraum.
+betreffend Abbruch, Umbau, Sanierung und Ersatzneubau sowie Zweckentfremdung von
+Wohnraum. *
 3
-Zur Rekurserhebung gegen Entscheide betreffend Abbruch und Zweckentfremdung von Wohnraum
-ist die betroffene Mieterin bzw. der betroffene Mieter, unabhängig vom Fortbestand des Mietverhältnisses, befugt, wenn das Mietverhältnis beim Einreichen des Rekurses noch bestand.
+Zur Rekurserhebung gegen Entscheide betreffend Abbruch, Umbau, Sanierung und Ersatzneubau sowie Zweckentfremdung von Wohnraum ist die betroffene Mieterschaft, unabhängig vom Fortbestand
+des Mietverhältnisses, befugt, wenn das Mietverhältnis beim Einreichen des Rekurses noch bestand. *
 4
-Private Organisationen im Kanton, die seit mindestens zehn Jahren statutengemäss die Interessen der
-Mieterinnen und Mieter wahren, sind im Verfahren betreffend die Bewilligung eines Abbruchs rekursberechtigt. Sie haben sich im Einspracheverfahren vor der Bewilligungsbehörde als Partei zu beteiligen.
+Private kantonale Organisationen im Kanton, die seit mindestens zehn Jahren statutengemäss die Interessen der Mieterschaft wahren, sind in jedem Verfahren betreffend Abbruch, Umbau, Renovation,
+Sanierung oder Zweckentfremdung rekursberechtigt. Die Wohnschutzkommission informiert sie über
+die eingehenden Gesuche und ermöglicht ihnen, ihr Rekursrecht im Bedarfsfall auszuüben. *
 1
 
 § 22
@@ -399,6 +607,16 @@ Mieterinnen und Mieter wahren, sind im Verfahren betreffend die Bewilligung eine
 Ausführungsbestimmungen
 
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+
+§ 22a *
+
+Übergangsbestimmungen gemäss Grossratsbeschluss vom 8. September 2021
+
+Bei Inkrafttreten der neuen Vorschriften hängige Verfahren unterstehen bis zum Abschluss der jeweiligen Verfahrensstufe dem bisherigen Recht. Daran anschliessende Rechtsmittelverfahren unterstehen
+dem neuen Recht.
+2
+Das Gesetz tritt sechs Monate nach Annahme der Initiative in Kraft.
+1
 
 E. Schlussbestimmungen
 § 23
@@ -414,23 +632,23 @@ aufgehoben.
 
 Änderung bisherigen Rechts
 
-Die nachstehenden Erlasse werden wie folgt geändert: 7)
+Die nachstehenden Erlasse werden wie folgt geändert: 2)
 1.
-Das Gesetz über die direkten Steuern (Steuergesetz) vom 12. April 2000 8)
+Das Gesetz über die direkten Steuern (Steuergesetz) vom 12. April 2000 3)
 2.
 Das Gesetz über die Handänderungssteuer (Handänderungssteuergesetz) vom 26. Juni
-1996 9)
+1996 4)
 3.
-Das Übertretungsstrafgesetz vom 15. Juni 1978 10)
+Das Übertretungsstrafgesetz vom 15. Juni 1978 5)
 
 Publikation und Wirksamkeit
-Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft be stimmt der Regierungsrat den Zeitpunkt der Wirksamkeit 11).
+Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Nach Eintritt der Rechtskraft be stimmt der Regierungsrat den Zeitpunkt der Wirksamkeit 6).
 
-7)
-8)
-9)
-10)
-11)
+2)
+3)
+4)
+5)
+6)
 
 Diese Änderungen werden hier nicht abgedruckt.
 SG 640.100.
@@ -438,4 +656,1288 @@ SG 650.100.
 SG 253.100.
 Wirksam seit 1. 7. 2014.
 
-6
+9
+
+861.500
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+05.06.2013
+
+01.07.2014
+
+Erlass
+
+Erstfassung
+
+KB 08.06.2013
+
+18.09.2019
+
+01.01.2021
+
+§ 16 Abs. 2
+
+geändert
+
+KB 19.10.2019
+
+18.09.2019
+
+01.01.2021
+
+§ 16b
+
+eingefügt
+
+KB 19.10.2019
+
+28.11.2021
+
+28.05.2022
+
+Ingress
+
+geändert
+
+KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 1 Abs. 1
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 1 Abs. 2
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 2 Abs. 1
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 2 Abs. 1, lit. a)
+
+aufgehoben
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 2 Abs. 1, lit. b)
+
+aufgehoben
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 2 Abs. 1, lit. c)
+
+aufgehoben
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 2 Abs. 1, lit. d)
+
+aufgehoben
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 2 Abs. 2
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 2 Abs. 2, lit. a)
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 2 Abs. 2, lit. b)
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 2 Abs. 2, lit. c)
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 2 Abs. 2, lit. d)
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 2 Abs. 2, lit. e)
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 3a
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 4 Abs. 4
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 4 Abs. 5
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 4 Abs. 6
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 7 Abs. 3
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 7 Abs. 3, lit. a)
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 7 Abs. 3, lit. b)
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 7 Abs. 3, lit. c)
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 7 Abs. 4
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 7 Abs. 4, lit. a)
+
+aufgehoben
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 7 Abs. 4, lit. b)
+
+aufgehoben
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 7 Abs. 4, lit. c)
+
+aufgehoben
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 7 Abs. 5
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 7 Abs. 5, lit. a)
+
+geändert
+
+KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 7 Abs. 5, lit. a)
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 7 Abs. 5, lit. b)
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§8
+
+Titel geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 8 Abs. 5
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 8 Abs. 6
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 8 Abs. 7
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 8a
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 8a Abs. 3, lit. a)
+
+geändert
+
+KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 8b
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 8c
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 8d
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 8e
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 8f
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 8g
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 12 Abs. 1
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 16a
+
+Titel geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+10
+
+861.500
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+28.11.2021
+
+28.05.2022
+
+§ 16a Abs. 1
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 16a Abs. 2
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 16a Abs. 3
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 17a
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 20 Abs. 1
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 20 Abs. 1, lit. a)
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 20 Abs. 1, lit. b)
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 20 Abs. 1, lit. c)
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 21
+
+Titel geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 21 Abs. 1
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 21 Abs. 2
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 21 Abs. 3
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 21 Abs. 4
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+28.11.2021
+
+28.05.2022
+
+§ 22a
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+11
+
+861.500
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+05.06.2013
+
+01.07.2014
+
+Erstfassung
+
+KB 08.06.2013
+
+Ingress
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+KB 06.06.2020
+
+§ 1 Abs. 1
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 1 Abs. 2
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 2 Abs. 1
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 2 Abs. 1, lit. a)
+
+28.11.2021
+
+28.05.2022
+
+aufgehoben
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 2 Abs. 1, lit. b)
+
+28.11.2021
+
+28.05.2022
+
+aufgehoben
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 2 Abs. 1, lit. c)
+
+28.11.2021
+
+28.05.2022
+
+aufgehoben
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 2 Abs. 1, lit. d)
+
+28.11.2021
+
+28.05.2022
+
+aufgehoben
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 2 Abs. 2
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 2 Abs. 2, lit. a)
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 2 Abs. 2, lit. b)
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 2 Abs. 2, lit. c)
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 2 Abs. 2, lit. d)
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 2 Abs. 2, lit. e)
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 3a
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 4 Abs. 4
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 4 Abs. 5
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 4 Abs. 6
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 7 Abs. 3
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 7 Abs. 3, lit. a)
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 7 Abs. 3, lit. b)
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 7 Abs. 3, lit. c)
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 7 Abs. 4
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 7 Abs. 4, lit. a)
+
+28.11.2021
+
+28.05.2022
+
+aufgehoben
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 7 Abs. 4, lit. b)
+
+28.11.2021
+
+28.05.2022
+
+aufgehoben
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 7 Abs. 4, lit. c)
+
+28.11.2021
+
+28.05.2022
+
+aufgehoben
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 7 Abs. 5
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 7 Abs. 5, lit. a)
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+KB 06.06.2020
+
+§ 7 Abs. 5, lit. a)
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 7 Abs. 5, lit. b)
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§8
+
+28.11.2021
+
+28.05.2022
+
+Titel geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 8 Abs. 5
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 8 Abs. 6
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 8 Abs. 7
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 8a
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 8a Abs. 3, lit. a)
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+KB 06.06.2020
+
+§ 8b
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 8c
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 8d
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 8e
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 8f
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 8g
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 12 Abs. 1
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 16 Abs. 2
+
+18.09.2019
+
+01.01.2021
+
+geändert
+
+KB 19.10.2019
+
+§ 16a
+
+28.11.2021
+
+28.05.2022
+
+Titel geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 16a Abs. 1
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+12
+
+861.500
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 16a Abs. 2
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 16a Abs. 3
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 16b
+
+18.09.2019
+
+01.01.2021
+
+eingefügt
+
+KB 19.10.2019
+
+§ 17a
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 20 Abs. 1
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 20 Abs. 1, lit. a)
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 20 Abs. 1, lit. b)
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 20 Abs. 1, lit. c)
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 21
+
+28.11.2021
+
+28.05.2022
+
+Titel geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 21 Abs. 1
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 21 Abs. 2
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 21 Abs. 3
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 21 Abs. 4
+
+28.11.2021
+
+28.05.2022
+
+geändert
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+§ 22a
+
+28.11.2021
+
+28.05.2022
+
+eingefügt
+
+infolge Volksabstimmung vom 28.11.2021; KB 06.06.2020
+
+13
