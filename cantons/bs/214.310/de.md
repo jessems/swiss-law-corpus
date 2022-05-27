@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.310"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/214.310/versions/5001/show_as_json"
+version: "2022-05-28"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/214.310/versions/5547/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4427"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Grundbuch \*
 
 (VOGB)
 
-Vom 16. Dezember 2003 (Stand 1. September 2020)
+Vom 16. Dezember 2003 (Stand 28. Mai 2022)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -132,6 +132,14 @@ Das Grundbuch- und Vermessungsamt stellt die notwendigen Eigentumsangaben für d
 ###### § 9a \* Aufteilungspläne
 
 <sup>1</sup> Die Aufteilungspläne gemäss Art. 68 GBV müssen im DIN-Format A4 oder A3 eingereicht werden.
+
+###### § 9b \* Bewilligung gemäss § 8 Abs. 5 des Gesetzes über die Wohnraumförderung (Wohnraumfördergesetz, WRFG) vom 5. Juni 2013
+
+<sup>1</sup> Für die Bewilligung gemäss § 8 Abs. 5 WRFG ist die Wohnschutzkommission zuständig.
+
+<sup>2</sup> Kann das Grundbuch- und Vermessungsamt die Bewilligungspflicht nicht ohne weiteres ausschliessen, so setzt es das Verfahren aus und verweist die Antragstellerin oder den Antragsteller an die Bewilligungsbehörde, um innert 30 Tagen ein Gesuch einzureichen. Wird nicht fristgerecht gehandelt oder die Bewilligung verweigert, wird die Anmeldung abgewiesen.
+
+<sup>3</sup> Weist das Grundbuch- und Vermessungsamt die Anmeldung aufgrund fehlender Bewilligung ab, kann dagegen Beschwerde an die nach dem WRFG zuständige Beschwerdeinstanz erhoben werden.
 
 ###### § 10 Eintragung von Dienstbarkeiten und Grundlasten
 
@@ -322,6 +330,7 @@ KB 20.12.2003
 | 25.08.2020 | 01.09.2020 | § 18 Abs. 5 | eingefügt | KB 29.08.2020 |
 | 25.08.2020 | 01.09.2020 | § 18 Abs. 6 | eingefügt | KB 29.08.2020 |
 | 25.08.2020 | 01.09.2020 | § 18 Abs. 7 | eingefügt | KB 29.08.2020 |
+| 26.04.2022 | 28.05.2022 | § 9b | eingefügt | KB 30.04.2022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -353,6 +362,7 @@ KB 20.12.2003
 | § 8 | 18.12.2012 | 23.02.2013 | totalrevidiert | - |
 | § 9 | 18.12.2012 | 23.02.2013 | totalrevidiert | - |
 | § 9a | 18.12.2012 | 23.02.2013 | eingefügt | - |
+| § 9b | 26.04.2022 | 28.05.2022 | eingefügt | KB 30.04.2022 |
 | § 10 Abs. 2 | 25.08.2020 | 01.09.2020 | aufgehoben | KB 29.08.2020 |
 | § 10 Abs. 2<sup>bis</sup> | 25.08.2020 | 01.09.2020 | aufgehoben | KB 29.08.2020 |
 | § 10 Abs. 3 | 18.12.2012 | 23.02.2013 | aufgehoben | - |
