@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "861.520"
 title: "Verordnung über die Wohnraumförderung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/213725/de"
+version: "2022-05-28"
+source: "https://www.lexfind.ch/tolv/241014/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5187"
 format: "pdf"
 ---
@@ -15,10 +15,9 @@ Wohnraumförderungsverordnung
 
 Verordnung über die Wohnraumförderung
 (Wohnraumförderungsverordnung, WRFV)
-Vom 17. Juni 2014 (Stand 1. Januar 2021)
+Vom 17. Juni 2014 (Stand 28. Mai 2022)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf das Gesetz über die Wohnraumförderung (Wohnraumfördergesetz; WRFG) vom 5.
-Juni 2013 1),
+gestützt auf das Gesetz über die Wohnraumförderung (Wohnraumfördergesetz; WRFG) vom 5. Juni 2013 1),
 beschliesst:
 
 A. Förderung des gemeinnützigen Wohnraumangebots
@@ -182,19 +181,17 @@ die Summe der Nutzflächen angerechnet.
 3
 Die Empfängerinnen und Empfänger von Leistungen gemäss §§ 11-13 des Gesetzes sind überdies zu
 verpflichten, dass
-a) 2)
+a) *
 die Vermietung des geförderten Wohnraums während der gesamten Dauer des Mietverhältnisses im Hinblick auf eine gute soziale Durchmischung erfolgt, dabei wird insbesondere auf eine angemessene Berücksichtigung von Mietenden mit geringen Einkommen
 und Vermögen geachtet; die zuständige Stelle konkretisiert diese Auflage im Einzelfall
 gegenüber den Leistungsempfängerinnen und -empfängern;
-b) 3)
+b) *
 die Vermietung des geförderten Wohnraums während der gesamten Dauer des Mietverhältnisses diskriminierungsfrei, das heisst insbesondere unabhängig von Alter, Geschlecht, Nationalität, Behinderung, ethnische oder religiöse Zugehörigkeit erfolgt;
-4)
-c)
+c) *
 sichergestellt ist, dass die Mietenden dieser Wohnungen während der Mietdauer dort ihren zivilrechtlichen Wohnsitz haben;
-5)
-d)
-die Wohnungen höchstens ein Zimmer mehr als Bewohnerinnen und Bewohner aufweisen und von dieser Belegungsvorschrift während der gesamten Dauer des Mietverhältnis ses nur in begründeten Ausnahmefällen abgewichen werden darf.
-Der Mietzins der geförderten Wohnungen ist nach dem Grundsatz der Kostenmiete gemäss Bundesgesetz über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG) vom
+d) *
+die Wohnungen höchstens ein Zimmer mehr als Bewohnerinnen und Bewohner aufweisen und von dieser Belegungsvorschrift während der gesamten Dauer des Mietverhältnisses nur in begründeten Ausnahmefällen abgewichen werden darf.
+Der Mietzins der geförderten Wohnungen ist nach dem Grundsatz der Kostenmiete gemäss Bundes gesetz über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG) vom
 21. März 2003 und Art. 8 der Verordnung über die Förderung von preisgünstigem Wohnraum
 (Wohnraumförderungsverordnung, WFV) vom 26. November 2003 ohne dessen Abs. 4, 5 und 7 zu
 bemessen.
@@ -215,36 +212,25 @@ Zuständigkeiten
 
 Die Bereitstellung von günstigem Mietwohnraum für besonders benachteiligte Personen erfolgt
 durch die Sozialhilfe Basel. Sie ist zuständig für die Vermietung, einschliesslich Auswahl der Mieterschaft, sowie für Bewirtschaftung, Betrieb und Unterhalt des Wohnraums.
+2
+Die Beschaffung und Instandsetzung der Gebäude und des Wohnraums erfolgen durch Immobilien
+Basel-Stadt.
 1
-
-2)
-3)
-4)
-5)
-
-Fassung vom 17. März 2020, in Kraft seit 1. April 2020 (KB 25.03.2020)
-Fassung vom 17. März 2020, in Kraft seit 1. April 2020 (KB 25.03.2020)
-Fassung vom 17. März 2020, in Kraft seit 1. April 2020 (KB 25.03.2020)
-Eingefügt am 17. März 2020, in Kraft seit 1. April 2020 (KB 25.03.2020)
 
 3
 
 Wohnraumförderungsverordnung
 
-861.520
-
-Die Beschaffung und Instandsetzung der Gebäude und des Wohnraums erfolgen durch Immobilien
-Basel-Stadt.
-2
-
 § 13
+
+861.520
 
 Lage des Wohnraums
 
 Der bereitzustellende Wohnraum verteilt sich nach Möglichkeit über das ganze Gebiet des Kantons
 Basel-Stadt und steht in angemessenem Ausmass zur Verfügung.
 2
-Die Auswahl der Liegenschaften erfolgt möglichst im Hinblick auf eine angemessene soziale Durch mischung des jeweils betroffenen Quartiers.
+Die Auswahl der Liegenschaften erfolgt möglichst im Hinblick auf eine angemessene soziale Durchmischung des jeweils betroffenen Quartiers.
 1
 
 § 14
@@ -255,7 +241,7 @@ Der bereitzustellende Wohnraum soll kostengünstig sein.
 Im Allgemeinen werden bestehende Gebäude mit geringen Betriebs- und Unterhaltskosten und Wohnungen mit effizienten Grundrissen bevorzugt, die unter Berücksichtigung der Anzahl Zimmer über
 eine vergleichsweise geringe Grundfläche verfügen.
 3
-Der Ausbaustandard ist einfach, aber möglichst nachhaltig, d.h. mit möglichst geringen Lebenszy kluskosten verbunden. Die Lebenszykluskosten berücksichtigen die Summe aller relevanten Kosten
+Der Ausbaustandard ist einfach, aber möglichst nachhaltig, d.h. mit möglichst geringen Lebenszykluskosten verbunden. Die Lebenszykluskosten berücksichtigen die Summe aller relevanten Kosten
 einer Liegenschaft (Projektkosten, Umbau-, Sanierungs- oder Erstellungskosten, Nutzungskosten und
 Leerstandskosten).
 4
@@ -311,24 +297,25 @@ Massgebend sind jene Personen, welche in der fraglichen Wohnung ihren zivilrecht
 haben.
 1
 
-4
-
-Wohnraumförderungsverordnung
-
 § 19
-
-861.520
 
 Kündigung
 
 Bei laufenden Mietverhältnissen kann Mieterinnen und Mietern, welche nicht mehr zum Mieterkreis
 gehören, das Mietverhältnis gekündigt werden.
-2
+1
+
+4
+
+Wohnraumförderungsverordnung
+
+861.520
+
 Eine Kündigung kann trotz Zugehörigkeit zum Mieterkreis insbesondere aufgrund von Unterbelegung, baulichen Massnahmen, bei schweren Verstössen gegen das Mietreglement oder im Hinblick
 auf einen Verkauf der Liegenschaft erfolgen.
 3
 Weitere mögliche Kündigungsgründe ergeben sich aus dem OR.
-1
+2
 
 § 20
 
@@ -347,17 +334,18 @@ Information und Beratung
 Die für die Information und Beratung gemäss § 14 des Gesetzes zuständige Behörde ist die Fachstel le Wohnraumentwicklung im Präsidialdepartement.
 1
 
-V. Beiträge für die Miete einer rollstuhlgängigen Wohnung 6)
-§ 22 7)
+V. Beiträge für die Miete einer rollstuhlgängigen Wohnung *
+§ 22 *
 
 Bedarf nach einer rollstuhlgängigen Wohnung
 
-Ein Beitrag an den Mietzins gemäss § 16b des Gesetzes über die Rechte von Menschen mit Behinderungen (Behindertenrechtegesetz, BRG) vom 18. September 2019 kann beantragt werden, wenn mindestens eine im Haushalt wohnende Person auf eine rollstuhlgängige Wohnung angewiesen ist.
+Ein Beitrag an den Mietzins gemäss § 16b des Gesetzes über die Wohnraumförderung (Wohnraumfördergesetz, WRFG) vom 5. Juni 2013 kann beantragt werden, wenn mindestens eine im Haushalt
+wohnende Person auf eine rollstuhlgängige Wohnung angewiesen ist. *
 2
 Eine Person ist dann auf den Rollstuhl angewiesen, wenn sie die Voraussetzungen für den Erhalt eines Rollstuhls seitens der AHV oder der IV erfüllt.
 1
 
-§ 23 8)
+§ 23 *
 
 Wohnsitzdauer
 
@@ -366,7 +354,7 @@ die auf einen Rollstuhl angewiesene erwachsene Person oder mindestens ein Eltern
 Rollstuhl angewiesenen Kindes den zivilrechtlichen Wohnsitz und gewöhnlichen Aufenthalt seit mindestens zwei Jahren ununterbrochen im Kanton Basel-Stadt hat.
 1
 
-§ 24 9)
+§ 24 *
 
 Wohnungsbelegung
 
@@ -380,23 +368,13 @@ haben.
 den Mietzins.
 1
 
-6)
-7)
-8)
-9)
-
-Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-
 5
 
 861.520
 
 Wohnraumförderungsverordnung
 
-§ 25 10)
+§ 25 *
 
 Berücksichtigung der Einkommens- und Vermögensverhältnisse
 
@@ -422,23 +400,22 @@ Fr. 3'000 pro Jahr
 Fr. 1'500 pro Jahr
 
 Die Beiträge nach Abs. 1 werden monatlich ausbezahlt.
-Liegt der vertraglich festgelegte Jahresmietzins (exkl. Nebenkosten) der Wohnung unterhalb der
-Höhe des nach Abs. 1 bemessenen Beitragsanspruchs, entspricht der Beitrag höchstens dem Betrag
-des tatsächlich geschuldeten Jahresmietzinses.
+Liegt der vertraglich festgelegte Jahresmietzins (exkl. Nebenkosten) der Wohnung unterhalb der Höhe des nach Abs. 1 bemessenen Beitragsanspruchs, entspricht der Beitrag höchstens dem Betrag des
+tatsächlich geschuldeten Jahresmietzinses.
 4
 Wohnen mehrere Personen, die auf einen Rollstuhl angewiesen sind, gemeinsam in einer Wohnung,
 wird für diese Wohnung insgesamt höchstens der maximale Beitrag von Fr. 6'000 pro Jahr ausgerichtet. Dieser Betrag wird auf die Berechtigten im Verhältnis ihrer Ansprüche aufgeteilt.
 2
 3
 
-§ 26 11)
+§ 26 *
 
 Verhältnis zu Ergänzungsleistungen und Sozialhilfe
 
 An Personen, die Ergänzungsleistungen zur AHV/IV oder Leistungen der Sozialhilfe beziehen, werden keine Beiträge nach § 16b BRG und dieser Verordnung ausgerichtet.
 1
 
-§ 27 12)
+§ 27 *
 
 Antragstellung, Anspruchsbeginn und Meldepflicht
 
@@ -455,7 +432,7 @@ Jede wesentliche Änderung in den für den Beitragsanspruch massgebenden Verhäl
 Bezügerinnen und Bezügern oder ihren Angehörigen dem Amt für Sozialbeiträge zu melden.
 1
 
-§ 28 13)
+§ 28 *
 
 Vollzug
 
@@ -463,7 +440,7 @@ Das Departement für Wirtschaft, Soziales und Umwelt (Amt für Sozialbeiträge) 
 Vollzug der Aufgaben gemäss § 16b BRG beauftragt.
 1
 
-§ 29 14)
+§ 29 *
 
 Rechtsmittelverfahren
 
@@ -476,19 +453,342 @@ Der weitere Rechtsmittelweg richtet sich nach den Bestimmungen des Gesetzes betr
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie wird gleichzeitig mit dem Gesetz über die Wohnraumförderung (Wohnraumfördergesetz; WRFG) vom 5. Juni 2013 auf den 1. Juli 2014 wirksam.
-10)
-11)
-12)
-13)
-14)
-
-Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
-Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
 
 6
+
+861.520
+
+Wohnraumförderungsverordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+17.06.2014
+
+01.07.2014
+
+Erlass
+
+Erstfassung
+
+KB 21.06.2014
+
+17.03.2020
+
+01.04.2020
+
+§ 10 Abs. 3, lit. a)
+
+geändert
+
+KB 25.03.2020
+
+17.03.2020
+
+01.04.2020
+
+§ 10 Abs. 3, lit. b)
+
+geändert
+
+KB 25.03.2020
+
+17.03.2020
+
+01.04.2020
+
+§ 10 Abs. 3, lit. c)
+
+geändert
+
+KB 25.03.2020
+
+17.03.2020
+
+01.04.2020
+
+§ 10 Abs. 3, lit. d)
+
+eingefügt
+
+KB 25.03.2020
+
+23.06.2020
+
+01.01.2021
+
+Titel V.
+
+eingefügt
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 22
+
+eingefügt
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 23
+
+eingefügt
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 24
+
+eingefügt
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 25
+
+eingefügt
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 26
+
+eingefügt
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 27
+
+eingefügt
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 28
+
+eingefügt
+
+KB 27.06.2020
+
+23.06.2020
+
+01.01.2021
+
+§ 29
+
+eingefügt
+
+KB 27.06.2020
+
+26.04.2022
+
+28.05.2022
+
+§ 22 Abs. 1
+
+geändert
+
+KB 30.04.2022
+
+7
+
+861.520
+
+Wohnraumförderungsverordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+17.06.2014
+
+01.07.2014
+
+Erstfassung
+
+KB 21.06.2014
+
+§ 10 Abs. 3, lit. a)
+
+17.03.2020
+
+01.04.2020
+
+geändert
+
+KB 25.03.2020
+
+§ 10 Abs. 3, lit. b)
+
+17.03.2020
+
+01.04.2020
+
+geändert
+
+KB 25.03.2020
+
+§ 10 Abs. 3, lit. c)
+
+17.03.2020
+
+01.04.2020
+
+geändert
+
+KB 25.03.2020
+
+§ 10 Abs. 3, lit. d)
+
+17.03.2020
+
+01.04.2020
+
+eingefügt
+
+KB 25.03.2020
+
+Titel V.
+
+23.06.2020
+
+01.01.2021
+
+eingefügt
+
+KB 27.06.2020
+
+§ 22
+
+23.06.2020
+
+01.01.2021
+
+eingefügt
+
+KB 27.06.2020
+
+§ 22 Abs. 1
+
+26.04.2022
+
+28.05.2022
+
+geändert
+
+KB 30.04.2022
+
+§ 23
+
+23.06.2020
+
+01.01.2021
+
+eingefügt
+
+KB 27.06.2020
+
+§ 24
+
+23.06.2020
+
+01.01.2021
+
+eingefügt
+
+KB 27.06.2020
+
+§ 25
+
+23.06.2020
+
+01.01.2021
+
+eingefügt
+
+KB 27.06.2020
+
+§ 26
+
+23.06.2020
+
+01.01.2021
+
+eingefügt
+
+KB 27.06.2020
+
+§ 27
+
+23.06.2020
+
+01.01.2021
+
+eingefügt
+
+KB 27.06.2020
+
+§ 28
+
+23.06.2020
+
+01.01.2021
+
+eingefügt
+
+KB 27.06.2020
+
+§ 29
+
+23.06.2020
+
+01.01.2021
+
+eingefügt
+
+KB 27.06.2020
+
+8
 
 Wohnraumförderungsverordnung
 
