@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2022-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220504/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220504-it-xml-1.xml"
+version: "2022-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220529/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220529-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 4 maggio 2022)
+del 4 marzo 2022 (Stato 29 maggio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -1757,7 +1757,7 @@ Allegato 23
 [^77]: RS 0.422.10
 [^78]: RS 0.424.10
 [^79]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^80]: In vigore dal dal 29 mag. 2022 (RU 2022 260)
+[^80]: In vigore dal 29 mag. 2022 (RU 2022 260).
 [^81]: RS 142.204
 [^82]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
 [^83]: RS 748.111.1
