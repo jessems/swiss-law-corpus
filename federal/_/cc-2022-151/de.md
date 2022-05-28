@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2022-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220504/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220504-de-xml-1.xml"
+version: "2022-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220529/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220529-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 4. Mai 2022)
+vom 4. März 2022 (Stand am 29. Mai 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -1772,7 +1772,7 @@ Anhang 23
 [^81]: SR 0.422.10
 [^82]: SR 0.424.10
 [^83]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^84]: Tritt am 29. Mai 2022 in Kraft (AS 2022 260).
+[^84]: In Kraft seit 29. Mai 2022 (AS 2022 260).
 [^85]: SR 142.204
 [^86]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
 [^87]: SR 748.111.1
