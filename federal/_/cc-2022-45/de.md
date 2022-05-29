@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/45"
 title: "Zusatzübereinkommen vom 31. Januar 1963 zum Pariser Übereinkommen vom 29. Juli 1960 über die Haftung gegenüber Dritten auf dem Gebiet der Kernenergie in der Fassung des Zusatzprotokolls vom 28. Januar 1964, des Protokolls vom 16. November 1982 und des Protokolls vom 12. Februar 2004"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/45/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2022-45-20220101-de-xml-1.xml"
+version: "2022-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/45/20220530/de/xml/fedlex-data-admin-ch-eli-cc-2022-45-20220530-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -22,11 +22,11 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 11. März 2009
 
 In Kraft getreten für die Schweiz am 1. Januar 2022
 
-(Stand am 1. Januar 2022)
+(Stand am 30. Mai 2022)
 
 *Originaltext*
 
-Die Regierungen der Bundesrepublik Deutschland, des Königreichs Belgien,<br>des Königreichs Dänemark, des Königreichs Spanien, der Republik Finnland,<br>der Französischen Republik, der Italienischen Republik, des Königreichs Norwegen, des Königreichs der Niederlande, des Vereinigten Königreichs Grossbritannien und Nordirland, der Republik Slowenien, des Königreichs Schweden und der<br>Schweizerischen Eidgenossenschaft,*[^3]*
+Die Regierungen der Bundesrepublik Deutschland, des Königreichs Belgien,<br>des Königreichs Dänemark, des Königreichs Spanien, der Republik Finnland, <br>der Französischen Republik, der Italienischen Republik, des Königreichs Norwegen, des Königreichs der Niederlande, des Vereinigten Königreichs Grossbritannien und Nordirland, der Republik Slowenien, des Königreichs Schweden und der <br>Schweizerischen Eidgenossenschaft,*[^3]*
 
 als Vertragsparteien des im Rahmen der Organisation für Europäische Wirtschaftliche Zusammenarbeit, nunmehr Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung, geschlossenen Übereinkommens vom 29. Juli 1960[^4] über die Haftung gegenüber Dritten auf dem Gebiet der Kernenergie in der Fassung des am 28. Januar 1964 in Paris geschlossenen Zusatzprotokolls, des am 16. November 1982 in Paris geschlossenen Protokolls und des am 12. Februar 2004 in Paris geschlossenen Protokolls (im Folgenden «Pariser Übereinkommen» genannt);
 
@@ -230,7 +230,7 @@ Geschehen zu Brüssel am 31. Januar 1963 in französischer, deutscher, englische
 
 Anhang
 
-# zum Zusatzübereinkommen vom 31. Januar 1963<br>zum Pariser Übereinkommen vom 29. Juli 1960<br>über die Haftung gegenüber Dritten auf dem Gebiet<br>der Kernenergie in der Fassung des Zusatzprotokolls <br>vom 28. Januar 1964, des Protokolls vom 16. November 1982 und des Protokolls vom 12. Februar 2004
+# zum Zusatzübereinkommen vom 31. Januar 1963 <br>zum Pariser Übereinkommen vom 29. Juli 1960 <br>über die Haftung gegenüber Dritten auf dem Gebiet <br>der Kernenergie in der Fassung des Zusatzprotokolls <br>vom 28. Januar 1964, des Protokolls vom 16. November 1982 und des Protokolls vom 12. Februar 2004
 
 Die Regierungen der Vertragsparteien erklären,
 
@@ -250,7 +250,7 @@ II
 - e) Dieses Protokoll tritt nach Artikel 21 des Übereinkommens in Kraft.
 - f) Die belgische Regierung zeigt allen Unterzeichnern und allen beitretenden Regierungen den Eingang jeder Ratifikations-, Annahme-, Genehmigungs- und Beitrittsurkunde an.
 
-Geltungsbereiche am 11. Januar 2022:
+Geltungsbereich am 30. Mai 2022:
 
 # Zusatzübereinkommen vom 31. Januar 1963 <br>und des Zusatzprotokolls vom 28. Januar 1964
 
@@ -262,6 +262,18 @@ Geltungsbereiche am 11. Januar 2022:
 | Grönland | 4. September | 1974 | 4. Dezember | 1974 |
 | Finnland* | 14. Januar | 1977 B | 14. April | 1977 |
 | Frankreich | 30. März | 1966 | 4. Dezember | 1974 |
+| Französisch Guyana | 30. März | 1966 | 4. Dezember | 1974 |
+| Französisch Polynesien | 30. März | 1966 | 4. Dezember | 1974 |
+| Französische Süd- <br> und Antarktisgebiete | 30. März | 1966 | 4. Dezember | 1974 |
+| Guadeloupe | 30. März | 1966 | 4. Dezember | 1974 |
+| Martinique | 30. März | 1966 | 4. Dezember | 1974 |
+| Mayotte | 30. März | 1966 | 4. Dezember | 1974 |
+| Neukaledonien | 30. März | 1966 | 4. Dezember | 1974 |
+| Réunion | 30. März | 1966 | 4. Dezember | 1974 |
+| Saint-Barthélemy | 30. März | 1966 | 4. Dezember | 1974 |
+| St. Martin | 30. März | 1966 | 4. Dezember | 1974 |
+| St. Pierre und Miquelon | 30. März | 1966 | 4. Dezember | 1974 |
+| Wallis und Futuna | 30. März | 1966 | 4. Dezember | 1974 |
 | Italien | 3. Februar | 1976 | 3. Mai | 1976 |
 | Niederlande* | 28. September | 1979 | 28. Dezember | 1979 |
 | Norwegen* | 9. Juli | 1973 | 4. Dezember | 1974 |
@@ -274,6 +286,8 @@ Geltungsbereiche am 11. Januar 2022:
 | Insel Man | 24. November | 1978 | 24. November | 1978 |
 | Jersey | 9. Mai | 1983 | 9. Mai | 1983 |
 | * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite <br>der Belgischen Regierung: http://diplomatie.belgium.be/fr/traites/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Zusatzübereinkommen und das Zusatzprotokoll gelten nicht für die Färöer.[tab] |  |  |  |  |
+
+Geltungsbereiche am 11. Januar 2022:
 
 Protokoll vom 16. November 1982
 

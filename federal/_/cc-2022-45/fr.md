@@ -3,20 +3,20 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/45"
 title: "Convention du 31 janvier 1963 complémentaire à la Convention de Paris du 29 juillet 1960 sur la responsabilité civile dans le domaine de l’énergie nucléaire, amendée par le protocole additionnel du 28 janvier 1964, par le protocole du 16 novembre 1982 et par le protocole du 12 février 2004"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/45/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-45-20220101-fr-xml-1.xml"
+version: "2022-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/45/20220530/fr/xml/fedlex-data-admin-ch-eli-cc-2022-45-20220530-fr-xml-3.xml"
 format: "akn"
 ---
 
 0.732.440
 
-<sup>R</sup>O **2022** 45; FF **2007** 5125
+RO **2022** 45; FF **2007** 5125
 
 Convention du 31 janvier 1963<br>complémentaire à la Convention de Paris du 29 juillet 1960<br>sur la responsabilité civile dans le domaine de l’énergie nucléaire, amendée par le protocole additionnel du 28 janvier 1964,<br>par le protocole du 16 novembre 1982 et par le protocole<br>du 12 février 2004**[^1]**
 
 Conclue à Bruxelles le 31 janvier 1963<br>Approuvée par l’Assemblée fédérale le 13 juin 2008[^2]<br>Instrument de ratification déposé par la Suisse le 11 mars 2009<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2022
 
-(Etat le 1<sup>er</sup> janvier 2022)
+(Etat le 30 mai 2022)
 
 *Texte original*
 
@@ -243,19 +243,31 @@ II
 - e) Le présent Protocole entrera en vigueur conformément aux dispositions de l’art. 21 de la Convention.
 - f) Le Gouvernement Belge donnera communication à tous les Signataires ainsi qu’aux Gouvernements adhérents de la réception des instruments de ratification, d’acceptation, d’approbation ou d’adhésion.
 
-# Champs d’application du 11 janvier 2022:
+Champ d’application le 30 mai 2022
 
-## Convention du 31 janvier 1963 complémentaire et du Protocole additionnel du 28 janvier 1964
+Convention du 31 janvier 1963 complémentaire et du Protocole additionnel du 28 janvier 1964
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
-| Allemagne* | 1<sup>er</sup> octobre | 1975 | <sup>er</sup> janvier | 1976 |
+| Allemagne* | 1<sup>er</sup> octobre | 1975 | 1<sup>er</sup> janvier | 1976 |
 | Belgique | 20 août | 1985 | 20 novembre | 1985 |
 | Danemark <sup>a</sup> | 4 septembre | 1974 | 4 décembre | 1974 |
 | Groenland | 4 septembre | 1974 | 4 décembre | 1974 |
 | Espagne | 27 juillet | 1966 | 4 décembre | 1974 |
 | Finlande* | 14 janvier | 1977 A | 14 avril | 1977 |
 | France | 30 mars | 1966 | 4 décembre | 1974 |
+| [tab]Guadeloupe | 30 mars | 1966 | 4 décembre | 1974 |
+| [tab]Guyana (française) | 30 mars | 1966 | 4 décembre | 1974 |
+| [tab]Martinique | 30 mars | 1966 | 4 décembre | 1974 |
+| [tab]Mayotte | 30 mars | 1966 | 4 décembre | 1974 |
+| [tab]Nouvelle-Calédonie | 30 mars | 1966 | 4 décembre | 1974 |
+| [tab]Polynésie française | 30 mars | 1966 | 4 décembre | 1974 |
+| [tab]Réunion | 30 mars | 1966 | 4 décembre | 1974 |
+| [tab]Saint-Barthélemy | 30 mars | 1966 | 4 décembre | 1974 |
+| [tab]Saint-Martin | 30 mars | 1966 | 4 décembre | 1974 |
+| [tab]Saint-Pierre-et-Miquelon | 30 mars | 1966 | 4 décembre | 1974 |
+| [tab]Terres australes et <br>antarctiques françaises | 30 mars | 1966 | 4 décembre | 1974 |
+| [tab]Îles de Wallis-et-Futuna | 30 mars | 1966 | 4 décembre | 1974 |
 | Italie | 3 février | 1976 | 3 mai | 1976 |
 | Norvège* | 9 juillet | 1973 | 4 décembre | 1974 |
 | Pays-Bas* | 28 septembre | 1979 | 28 décembre | 1979 |
@@ -268,7 +280,9 @@ II
 | Suède | 3 avril | 1968 | 4 décembre | 1974 |
 | * Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Gouvernement belge: http://diplomatie.belgium.be/fr/traites/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention complémentaire et le Protocole additionnel ne s’appliquent pas aux îles Féroé.[tab] |  |  |  |  |
 
-## Protocole du 16 novembre 1982 portant modification de la Convention complémentaire du 31 janvier 1963
+Champs d’application le 11 janvier 2022
+
+Protocole du 16 novembre 1982 portant modification de la Convention complémentaire du 31 janvier 1963
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -290,7 +304,7 @@ II
 | Suède | 22 mars | 1983 | 1er août | 1991 |
 | <sup>a</sup> Le Protocole ne s’applique pas aux îles Féroé.[tab] |  |  |  |  |
 
-# Protocole du 12 février 2004 portant modification de la Convention complémentaire du 31 janvier 1963
+Protocole du 12 février 2004 portant modification de la Convention complémentaire du 31 janvier 1963
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
