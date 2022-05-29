@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Geschäftsreglement des Nationalrates vom 3. Oktober 2003 (GRN)"
 short: "GRN"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2003-514-20210101-de-xml-2.xml"
+version: "2022-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20220530/de/xml/fedlex-data-admin-ch-eli-cc-2003-514-20220530-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Geschäftsreglement des Nationalrates
 
 (GRN)
 
-vom 3. Oktober 2003 (Stand am 1. Januar 2021)
+vom 3. Oktober 2003 (Stand am 30. Mai 2022)
 
-Der Nationalrat (N),
+Der Nationalrat,
 
 gestützt auf Artikel 36 des Parlamentsgesetzes vom 13. Dezember 2002[^1] (ParlG), <br>nach Einsicht in den Bericht der Staatspolitischen Kommission des Nationalrates vom 10. April 2003[^2],
 
@@ -201,7 +201,7 @@ Die Legislaturplanungskommission wird in der ersten Session einer Legislaturperi
 
 ###### Art. 14 Subkommissionen
 
-<sup>1</sup> Jede Kommission kann mit Zustimmung des Büros aus ihrer Mitte Subkommissionen einsetzen.
+<sup>1</sup> Jede Kommission kann aus ihrer Mitte Subkommissionen einsetzen.[^7]
 
 <sup>2</sup> Die Kommission erteilt ihrer Subkommission einen Auftrag, der ihre Aufgabe umschreibt und ihr eine Frist für die Berichterstattung an die Kommission setzt.
 
@@ -211,16 +211,16 @@ Die Legislaturplanungskommission wird in der ersten Session einer Legislaturperi
 
 <sup>1</sup>
 
-Folgende Sitze werden in sinngemässer Anwendung der Artikel 40 und 41 des Bundesgesetzes vom 17. Dezember 1976[^7] über die politischen Rechte auf die Fraktionen verteilt:
+Folgende Sitze werden in sinngemässer Anwendung der Artikel 40 und 41 des Bundesgesetzes vom 17. Dezember 1976[^8] über die politischen Rechte auf die Fraktionen verteilt:
 
-- a.[^8] die Gesamtzahl der Sitze in den ständigen Kommissionen nach Artikel 10 Ziffern 1–11;
-- a<sup>bis</sup>.[^9] die Sitze in einzelnen weiteren Kommissionen;
+- a.[^9] die Gesamtzahl der Sitze in den ständigen Kommissionen nach Artikel 10 Ziffern 1–11;
+- a<sup>bis</sup>.[^10] die Sitze in einzelnen weiteren Kommissionen;
 - b. die dem Nationalrat zustehenden Sitze in einer Kommission der Vereinigten Bundesversammlung oder in einer gemeinsamen Kommission beider Räte;
 - c. die Präsidentensitze der ständigen Kommissionen.
 
-<sup>2</sup> …[^10]
+<sup>2</sup> …[^11]
 
-<sup>3</sup> Ein Ratsmitglied darf in der Regel gleichzeitig nicht mehr als zwei Kommissionen nach Artikel 10 angehören.[^11]
+<sup>3</sup> Ein Ratsmitglied darf in der Regel gleichzeitig nicht mehr als zwei Kommissionen nach Artikel 10 angehören.[^12]
 
 ###### Art. 16 Leitung
 
@@ -252,7 +252,7 @@ Die Präsidentin oder der Präsident der Kommission:
 Eine ausserordentliche Gesamterneuerung der Kommissionen für den Rest der Amtsdauer findet statt, wenn:
 
 - a. eine Änderung der Mitgliederzahl einer Fraktion dazu führt, dass eine Fraktion in einer ständigen Kommission gemäss Artikel 10 mit mehr als einem Mitglied über- oder untervertreten ist;
-- b. eine neue Fraktion gebildet wird.[^12]
+- b. eine neue Fraktion gebildet wird.[^13]
 
 ###### Art. 18 Stellvertretung
 
@@ -262,7 +262,7 @@ Eine ausserordentliche Gesamterneuerung der Kommissionen für den Rest der Amtsd
 
 <sup>3</sup> Die Fraktion meldet in den Fällen nach den Absätzen 1 und 2 die Vertretung ohne Verzug dem Kommissionssekretariat.
 
-<sup>3bis</sup> Ein Mitglied einer Subkommission kann sich, ausser in der Finanzkommission, nur durch ein anderes Mitglied der Gesamtkommission vertreten lassen.[^13]
+<sup>3bis</sup> Ein Mitglied einer Subkommission kann sich, ausser in der Finanzkommission, nur durch ein anderes Mitglied der Gesamtkommission vertreten lassen.[^14]
 
 <sup>4</sup> Die Mitglieder der Geschäftsprüfungskommission und einer parlamentarischen Untersuchungskommission sowie von deren Subkommissionen können sich nicht vertreten lassen.
 
@@ -302,7 +302,7 @@ Die Beratungsgegenstände nach Artikel 71 ParlG werden von den zuständigen Komm
 
 <sup>2</sup> Ein Vorstoss kann vorberaten werden, wenn die zuständige Kommission oder der Rat dies beschliesst.
 
-<sup>3</sup> …[^14]
+<sup>3</sup> …[^15]
 
 ###### Art. 22 Zuweisung
 
@@ -326,7 +326,7 @@ Die Beratungsgegenstände nach Artikel 71 ParlG werden von den zuständigen Komm
 
 <sup>2</sup> Wurden die Unterlagen nicht rechtzeitig zugestellt, so prüft das Büro, ob der Beratungsgegenstand aus dem Sessionsprogramm gestrichen wird.
 
-###### Art. 24a[^15]
+###### Art. 24a[^16]
 
 ## 2. Abschnitt: Beratungsgegenstände und ihre Behandlung
 
@@ -342,27 +342,27 @@ Ein Ratsmitglied oder eine Fraktion kann eine parlamentarische Initiative oder e
 
 <sup>2</sup> Einer parlamentarischen Initiative muss, einer Motion, einem Postulat und einer Interpellation kann eine Begründung beigefügt werden.
 
-###### Art. 27[^16] Beantwortung von Vorstössen
+###### Art. 27[^17] Beantwortung von Vorstössen
 
 Kann der Adressat eines Vorstosses die Frist zur Beantwortung ausnahmsweise nicht einhalten, so informiert er das Büro und die Urheberin oder den Urheber des Vorstosses und begründet die Verzögerung.
 
-###### Art. 28 Behandlung im Rat, allgemeine Bestimmungen[^17]
+###### Art. 28 Behandlung im Rat, allgemeine Bestimmungen[^18]
 
-<sup>1</sup> In jeder ordentlichen Session werden während mindestens acht Stunden parlamentarische Initiativen vorgeprüft und Vorstösse (ohne dringlich erklärte Interpellationen) behandelt. Kann die Beratungszeit von acht Stunden ausnahmsweise nicht erreicht werden, so wird sie in der nächsten Session entsprechend verlängert.[^18]
+<sup>1</sup> In jeder ordentlichen Session werden während mindestens acht Stunden parlamentarische Initiativen vorgeprüft und Vorstösse (ohne dringlich erklärte Interpellationen) behandelt. Kann die Beratungszeit von acht Stunden ausnahmsweise nicht erreicht werden, so wird sie in der nächsten Session entsprechend verlängert.[^19]
 
-<sup>2</sup> Vorstösse von einzelnen Ratsmitgliedern und Fraktionen, die den gleichen oder einen ähnlichen Gegenstand betreffen, werden in der Reihenfolge ihrer Einreichung behandelt. Vorstösse, die der Bundesrat zur Annahme beantragt und die aus der Mitte des Rates bekämpft werden, werden vor den Vorstössen behandelt, die der Bundesrat zur Ablehnung beantragt.[^19]
+<sup>2</sup> Vorstösse von einzelnen Ratsmitgliedern und Fraktionen, die den gleichen oder einen ähnlichen Gegenstand betreffen, werden in der Reihenfolge ihrer Einreichung behandelt. Vorstösse, die der Bundesrat zur Annahme beantragt und die aus der Mitte des Rates bekämpft werden, werden vor den Vorstössen behandelt, die der Bundesrat zur Ablehnung beantragt.[^20]
 
 <sup>3</sup> Eine parlamentarische Initiative, die in der Kommission von weniger als einem Fünftel der Mitglieder unterstützt worden ist, wird im Rat im schriftlichen Verfahren behandelt (Art. 49).
 
 <sup>4</sup> Eine Interpellantin oder ein Interpellant kann erklären, ob sie oder er von der Antwort des Bundesrates befriedigt ist, auch wenn der Rat die Diskussion über die Interpellation ablehnt.
 
-###### Art. 28a[^20] Behandlung von Motionen und Postulaten im Rat
+###### Art. 28a[^21] Behandlung von Motionen und Postulaten im Rat
 
 <sup>1</sup> Eine im anderen Rat angenommene Motion, eine Kommissionsmotion oder ein Kommissionspostulat muss spätestens in der zweiten ordentlichen Session nach der Annahme im anderen Rat beziehungsweise nach der Stellungnahme des Bundesrates abschliessend behandelt werden.
 
-<sup>2</sup> …[^21]
+<sup>2</sup> …[^22]
 
-###### Art. 28b[^22] Vorprüfung von parlamentarischen Initiativen im Rat
+###### Art. 28b[^23] Vorprüfung von parlamentarischen Initiativen im Rat
 
 <sup>1</sup> Die Kommission, welcher eine parlamentarische Initiative eines Ratsmitglieds oder einer Fraktion zur Vorprüfung zugewiesen wurde, beschliesst spätestens ein Jahr nach der Zuweisung, ob sie der Initiative Folge gibt oder ob sie dem Rat beantragt, der Initiative keine Folge zu geben.
 
@@ -370,13 +370,13 @@ Kann der Adressat eines Vorstosses die Frist zur Beantwortung ausnahmsweise nich
 
 <sup>3</sup> Eine parlamentarische Initiative, welcher der Ständerat Folge gegeben hat, wird spätestens in der zweiten ordentlichen Session nach dem Beschluss des Ständerates vom Rat behandelt.
 
-<sup>4</sup> …[^23]
+<sup>4</sup> …[^24]
 
 ###### Art. 29 Mitunterzeichnerinnen und Mitunterzeichner
 
 <sup>1</sup> Eine parlamentarische Initiative oder ein Vorstoss kann von mehreren Ratsmitgliedern unterzeichnet werden. Als Urheberin oder Urheber gilt das erstunterzeichnende Ratsmitglied.
 
-<sup>1bis</sup> …[^24]
+<sup>1bis</sup> …[^25]
 
 <sup>2</sup> Die Urheberin oder der Urheber kann die Initiative oder den Vorstoss ohne Zustimmung der Mitunterzeichnerinnen und Mitunterzeichner zurückziehen.
 
@@ -389,13 +389,13 @@ Kann der Adressat eines Vorstosses die Frist zur Beantwortung ausnahmsweise nich
 Zuständig für die Dringlicherklärung ist:
 
 - a. bei der Interpellation das Büro, unter Vorbehalt eines anders lautenden Ratsbeschlusses;
-- b. bei der Anfrage die Präsidentin oder der Präsident; lehnt die Präsidentin oder der Präsident die Dringlichkeit ab, so entscheidet das Büro endgültig.[^25]
+- b. bei der Anfrage die Präsidentin oder der Präsident; lehnt die Präsidentin oder der Präsident die Dringlichkeit ab, so entscheidet das Büro endgültig.[^26]
 
-<sup>3</sup> Eine dringliche Interpellation oder eine dringliche Anfrage muss spätestens bis zu Beginn der dritten Sitzung einer dreiwöchigen Session eingereicht werden. Sie wird vom Bundesrat in der gleichen Session beantwortet.[^26]
+<sup>3</sup> Eine dringliche Interpellation oder eine dringliche Anfrage muss spätestens bis zu Beginn der dritten Sitzung einer dreiwöchigen Session eingereicht werden. Sie wird vom Bundesrat in der gleichen Session beantwortet.[^27]
 
-<sup>4</sup> Das Büro kann eine dringliche Interpellation im Einverständnis mit deren Urheberin oder Urheber in eine dringliche Anfrage umwandeln.[^27]
+<sup>4</sup> Das Büro kann eine dringliche Interpellation im Einverständnis mit deren Urheberin oder Urheber in eine dringliche Anfrage umwandeln.[^28]
 
-### a<sup>bis</sup>.[^28] Aktuelle Debatte
+### a<sup>bis</sup>.[^29] Aktuelle Debatte
 
 ###### Art. 30a
 
@@ -409,13 +409,13 @@ Zuständig für die Dringlicherklärung ist:
 
 <sup>1</sup> Für die Behandlung aktueller Fragen wird die zweite und die dritte Sessionswoche mit einer Fragestunde eröffnet; sie dauert höchstens 90 Minuten.
 
-<sup>2</sup> Die Fragen sind knapp gefasst und ohne Begründung bis zum Mittag des der Fragestunde vorangehenden Mittwochs vor Schluss der Ratssitzung schriftlich einzureichen.[^29]
+<sup>2</sup> Die Fragen sind knapp gefasst und ohne Begründung bis zum Mittag des der Fragestunde vorangehenden Mittwochs vor Schluss der Ratssitzung schriftlich einzureichen.[^30]
 
 <sup>3</sup> Die Fragen werden vor Sitzungsbeginn den Ratsmitgliedern schriftlich ausgeteilt; sie werden nicht mündlich vorgetragen.
 
 <sup>4</sup> Wenn die Fragestellerin oder der Fragesteller anwesend ist, gibt die Vertreterin oder der Vertreter des Bundesrates eine kurze Antwort. Die Fragestellerin oder der Fragesteller kann eine sachbezogene Zusatzfrage stellen.
 
-<sup>4bis</sup> …[^30]
+<sup>4bis</sup> …[^31]
 
 <sup>5</sup> Gleich lautende oder thematisch zusammengehörende Fragen werden gemeinsam beantwortet.
 
@@ -437,9 +437,9 @@ Zuständig für die Dringlicherklärung ist:
 
 <sup>2</sup> Der Rat kann auf Antrag eines Mitglieds eine Diskussion über die Erklärung beschliessen.
 
-### d.[^31] Legislaturplanung
+### d.[^32] Legislaturplanung
 
-###### Art. 33a[^32]
+###### Art. 33a[^33]
 
 ###### Art. 33b Anträge
 
@@ -449,11 +449,11 @@ Zuständig für die Dringlicherklärung ist:
 
 <sup>3</sup> Die Frist zur Einreichung von Anträgen wird den Fraktionen und den Ratsmitgliedern spätestens drei Wochen vor Ablauf mitgeteilt.
 
-<sup>4</sup> …[^33]
+<sup>4</sup> …[^34]
 
 ###### Art. 33c Organisierte Debatte
 
-<sup>1</sup> Für die Beratung der Legislaturplanung (allgemeine einleitende Stellungnahmen der Vertretung des Bundesrates und der Fraktionen und Detailberatung der Anträge aus der Kommission) wird eine organisierte Debatte gemäss Artikel 47 durchgeführt.[^34]
+<sup>1</sup> Für die Beratung der Legislaturplanung (allgemeine einleitende Stellungnahmen der Vertretung des Bundesrates und der Fraktionen und Detailberatung der Anträge aus der Kommission) wird eine organisierte Debatte gemäss Artikel 47 durchgeführt.[^35]
 
 <sup>2</sup> Die Gesamtredezeit und ihre Aufteilung werden festgelegt, bevor die vorberatende Kommission die Beratung des Bundesbeschlusses beginnt.
 
@@ -461,9 +461,9 @@ Zuständig für die Dringlicherklärung ist:
 
 ### e. …
 
-###### Art. 33c<sup>bis</sup>[^35]
+###### Art. 33c<sup>bis</sup>[^36]
 
-### f.[^36] Relative Immunität
+### f.[^37] Relative Immunität
 
 ###### Art. 33c<sup>ter</sup>
 
@@ -471,7 +471,7 @@ Die Immunitätskommission ist zuständig für die Behandlung von Gesuchen um Auf
 
 ## 3. Abschnitt: Organisation der Ratssitzungen
 
-###### Art. 33d[^37] Sessionen
+###### Art. 33d[^38] Sessionen
 
 <sup>1</sup>
 
@@ -518,10 +518,10 @@ Die Tagesordnung wird bekannt gegeben:
 Die Ratssekretärin oder der Ratssekretär erstellt für jede Sitzung ein Protokoll in der Sprache der Präsidentin oder des Präsidenten. Das Protokoll nennt:
 
 - a. die behandelten und zurückgezogenen Beratungsgegenstände;
-- b.[^38] …
+- b.[^39] …
 - c. die Anträge;
 - d. das Ergebnis der Abstimmungen und Wahlen;
-- e.[^39] die abwesenden Ratsmitglieder; ist ein Ratsmitglied gemäss Artikel 57 Absatz 4 Buchstabe e entschuldigt, so ist dies zu kennzeichnen;
+- e.[^40] die abwesenden Ratsmitglieder; ist ein Ratsmitglied gemäss Artikel 57 Absatz 4 Buchstabe e entschuldigt, so ist dies zu kennzeichnen;
 - f. die Mitteilungen der Präsidentin oder des Präsidenten.
 
 <sup>2</sup> Die Präsidentin oder der Präsident genehmigt das Protokoll.
@@ -536,7 +536,7 @@ Die Ratssekretärin oder der Ratssekretär erstellt für jede Sitzung ein Protok
 
 Die Präsidentin oder der Präsident prüft, ob der Rat verhandlungsfähig ist:
 
-- a. vor Wahlen, Gesamt- und Schlussabstimmungen sowie Abstimmungen über Bestimmungen, für deren Annahme die Mehrheit der Ratsmitglieder gemäss Artikel 159 Absatz 3 der Bundesverfassung[^40] erforderlich ist;
+- a. vor Wahlen, Gesamt- und Schlussabstimmungen sowie Abstimmungen über Bestimmungen, für deren Annahme die Mehrheit der Ratsmitglieder gemäss Artikel 159 Absatz 3 der Bundesverfassung[^41] erforderlich ist;
 - b. auf Antrag eines Ratsmitglieds.
 
 ###### Art. 39 Ordnungsruf
@@ -619,8 +619,8 @@ Die Beratungsgegenstände werden in einer der folgenden Formen beraten:
 
 - I: Freie Debatte
 - II: Organisierte Debatte
-- IIIa:[^41] Fraktionsdebatte
-- IIIb:[^42] Verkürzte Fraktionsdebatte
+- IIIa:[^42] Fraktionsdebatte
+- IIIb:[^43] Verkürzte Fraktionsdebatte
 - IV: Kurzdebatte
 - V: Schriftliches Verfahren
 
@@ -628,9 +628,9 @@ Die Beratungsgegenstände werden in einer der folgenden Formen beraten:
 
 <sup>3</sup> Unabhängig von der Beratungsform können sich die Berichterstatterin oder der Berichterstatter der Kommission und die Vertreterin oder der Vertreter des Bundesrates zu jedem Beratungsgegenstand zu Wort melden.
 
-<sup>4</sup> Unabhängig von der Beratungsform kann die Urheberin oder der Urheber eine parlamentarische Initiative, eine Motion oder ein Postulat mündlich begründen. Ebenfalls erhält das Wort, wer zuerst die Ablehnung beantragt hat. Eine Interpellantin oder ein Interpellant erhält das Wort, wenn Diskussion beschlossen wird.[^43]
+<sup>4</sup> Unabhängig von der Beratungsform kann die Urheberin oder der Urheber eine parlamentarische Initiative, eine Motion oder ein Postulat mündlich begründen. Ebenfalls erhält das Wort, wer zuerst die Ablehnung beantragt hat. Eine Interpellantin oder ein Interpellant erhält das Wort, wenn Diskussion beschlossen wird.[^44]
 
-<sup>5</sup> Unabhängig von der Beratungsform kann bei der Vorprüfung einer Standesinitiative ein Ratsmitglied aus dem Kanton, welcher Urheber der Initiative ist, die Initiative mündlich begründen, sofern die Mehrheit der Abgeordneten des Kantons ein solches Ratsmitglied bezeichnet.[^44]
+<sup>5</sup> Unabhängig von der Beratungsform kann bei der Vorprüfung einer Standesinitiative ein Ratsmitglied aus dem Kanton, welcher Urheber der Initiative ist, die Initiative mündlich begründen, sofern die Mehrheit der Abgeordneten des Kantons ein solches Ratsmitglied bezeichnet.[^45]
 
 ###### Art. 47 Organisierte Debatte
 
@@ -641,21 +641,21 @@ Die organisierte Debatte kann insbesondere durchgeführt werden:
 - a. bei der Eintretensdebatte;
 - b. bei der Beratung einer Interpellation oder eines Berichtes.
 
-<sup>2</sup> Das Büro legt eine Gesamtredezeit für die Fraktionen fest und weist diesen gemäss ihrer Stärke im Rat ihren Anteil zu.[^45]
+<sup>2</sup> Das Büro legt eine Gesamtredezeit für die Fraktionen fest und weist diesen gemäss ihrer Stärke im Rat ihren Anteil zu.[^46]
 
-<sup>3</sup> …[^46]
+<sup>3</sup> …[^47]
 
 <sup>4</sup> Die Fraktionen teilen rechtzeitig mit, wie die ihnen zustehende Redezeit unter den Fraktionsmitgliedern aufgeteilt wird.
 
 <sup>5</sup> Den Ratsmitgliedern, die keiner Fraktion angehören, wird ein angemessener Teil der Gesamtredezeit zur Verfügung gestellt.
 
-###### Art. 48 Fraktionsdebatte und Kurzdebatte[^47]
+###### Art. 48 Fraktionsdebatte und Kurzdebatte[^48]
 
-<sup>1</sup> Bei der normalen Fraktionsdebatte wird das Rederecht auf die Sprecherinnen und Sprecher der Fraktionen sowie die Antragstellenden beschränkt. Bei der verkürzten Fraktionsdebatte werden die Redezeiten in der Eintretensdebatte gemäss Artikel 44 halbiert, mit Ausnahme der Redezeit für die übrigen Rednerinnen und Redner gemäss Artikel 44 Absatz 1 Buchstabe d.[^48]
+<sup>1</sup> Bei der normalen Fraktionsdebatte wird das Rederecht auf die Sprecherinnen und Sprecher der Fraktionen sowie die Antragstellenden beschränkt. Bei der verkürzten Fraktionsdebatte werden die Redezeiten in der Eintretensdebatte gemäss Artikel 44 halbiert, mit Ausnahme der Redezeit für die übrigen Rednerinnen und Redner gemäss Artikel 44 Absatz 1 Buchstabe d.[^49]
 
 <sup>2</sup> Bei der Kurzdebatte wird das Rederecht auf die Sprecherinnen und Sprecher der Kommissionsminderheiten beschränkt.
 
-<sup>2bis</sup> Bei einer Kurzdebatte zu Motionen und Postulaten von Ratsmitgliedern oder Fraktionen erhält das Wort, wer zuerst die Ablehnung des Vorstosses beantragt hat.[^49]
+<sup>2bis</sup> Bei einer Kurzdebatte zu Motionen und Postulaten von Ratsmitgliedern oder Fraktionen erhält das Wort, wer zuerst die Ablehnung des Vorstosses beantragt hat.[^50]
 
 <sup>3</sup> Artikel 46 Absätze 3 und 4 bleibt in jedem Fall vorbehalten.
 
@@ -675,7 +675,7 @@ Die organisierte Debatte kann insbesondere durchgeführt werden:
 
 <sup>4</sup> Ein Antrag wird von der zuständigen Kommission vorberaten, wenn es die Kommission verlangt oder der Rat beschliesst.
 
-<sup>5</sup> Anträge zu Beratungsgegenständen, die in den Beratungsformen I–III beraten werden, können mündlich begründet werden. Anträge zu Beratungsgegenständen, die in den Beratungsformen IV und V beraten werden, können nur schriftlich begründet werden. Vorbehalten bleibt Artikel 46 Absätze 3 und 4.[^50]
+<sup>5</sup> Anträge zu Beratungsgegenständen, die in den Beratungsformen I–III beraten werden, können mündlich begründet werden. Anträge zu Beratungsgegenständen, die in den Beratungsformen IV und V beraten werden, können nur schriftlich begründet werden. Vorbehalten bleibt Artikel 46 Absätze 3 und 4.[^51]
 
 <sup>6</sup> Werden mehrere gleich lautende Anträge zu Beratungsgegenständen eingereicht, die in den Beratungsformen I–III beraten werden, so erhält das Wort, wer den ersten Antrag stellt. Wer später einen Antrag eingereicht hat, kann eine kurze Zusatzerklärung abgeben.
 
@@ -727,7 +727,7 @@ Vor der Abstimmung gibt die Präsidentin oder der Präsident eine kurze Übersic
 
 <sup>2</sup> Die Präsidentin oder der Präsident gibt das Ergebnis bekannt.
 
-<sup>3</sup> Das Abstimmungsergebnis wird in Form einer Namensliste veröffentlicht.[^51]
+<sup>3</sup> Das Abstimmungsergebnis wird in Form einer Namensliste veröffentlicht.[^52]
 
 <sup>4</sup>
 
@@ -737,21 +737,21 @@ Auf der Namensliste wird für jedes Ratsmitglied vermerkt, ob es:
 - b. Nein stimmt;
 - c. sich der Stimme enthält;
 - d. an der Abstimmung nicht teilnimmt; oder
-- e.[^52] entschuldigt ist; als entschuldigt gilt, wer sich bis spätestens bis zu Sitzungsbeginn aufgrund eines Auftrages einer ständigen Delegation gemäss Artikel 60 ParlG oder wegen Todesfalls im engen Familienkreis, Mutterschaft, Vaterschaft, Unfall oder Krankheit für die ganze Sitzung abgemeldet hat.[^53]
+- e.[^53] entschuldigt ist; als entschuldigt gilt, wer sich bis spätestens bis zu Sitzungsbeginn aufgrund eines Auftrages einer ständigen Delegation gemäss Artikel 60 ParlG oder wegen Todesfalls im engen Familienkreis, Mutterschaft, Vaterschaft, Unfall oder Krankheit für die ganze Sitzung abgemeldet hat.[^54]
 
-<sup>5</sup> …[^54]
+<sup>5</sup> …[^55]
 
-###### Art. 58[^55] Ausnahmen von der elektronischen Stimmabgabe
+###### Art. 58[^56] Ausnahmen von der elektronischen Stimmabgabe
 
 Bei Ausfall der elektronischen Abstimmungsanlage erfolgt die Stimmabgabe unter Namensaufruf.
 
-###### Art. 58a[^56]
+###### Art. 58a[^57]
 
-###### Art. 59[^57]
+###### Art. 59[^58]
 
 ###### Art. 60 Namensaufruf
 
-<sup>1</sup> …[^58]
+<sup>1</sup> …[^59]
 
 <sup>2</sup> Bei der Abstimmung unter Namensaufruf antworten die Ratsmitglieder in der alphabetischen Reihenfolge ihrer Namen auf die von der Präsidentin oder vom Präsidenten vorgelegte Abstimmungsfrage von ihrem Platz aus mit «Ja», «Nein» oder «Enthaltung».
 
@@ -798,11 +798,11 @@ Zum Ratssaal und zu seinen Vorräumen (Wandelhalle und Vorzimmer) haben während
 
 ###### Art. 63 Aufhebung bisherigen Rechts
 
-Das Geschäftsreglement des Nationalrates vom 22. Juni 1990[^59] wird aufgehoben.
+Das Geschäftsreglement des Nationalrates vom 22. Juni 1990[^60] wird aufgehoben.
 
 ###### Art. 64 Übergangsbestimmungen über die Wahlprüfung
 
-<sup>1</sup> Bis zum Inkrafttreten von Artikel 189 Absatz 1 Buchstabe f der Bundesverfassung in der Fassung vom 12. März 2000[^60] beschliesst der Rat auf Antrag des provisorischen Büros über Wahlbeschwerden gegen Entscheide einer Kantonsregierung über die Gültigkeit einer Wahl in den Nationalrat.
+<sup>1</sup> Bis zum Inkrafttreten von Artikel 189 Absatz 1 Buchstabe f der Bundesverfassung in der Fassung vom 12. März 2000[^61] beschliesst der Rat auf Antrag des provisorischen Büros über Wahlbeschwerden gegen Entscheide einer Kantonsregierung über die Gültigkeit einer Wahl in den Nationalrat.
 
 <sup>2</sup>
 
@@ -817,7 +817,7 @@ Der Rat beschliesst:
 
 Dieses Reglement tritt zusammen mit dem Parlamentsgesetz auf den 1. Dezember 2003 in Kraft.
 
-# Übergangsbestimmungen zur Änderung vom 3. Oktober 2008<sup>[^61]</sup>
+# Übergangsbestimmungen zur Änderung vom 3. Oktober 2008<sup>[^62]</sup>
 
 1. Übergangsbestimmung zu Art. 15
 
@@ -827,7 +827,7 @@ Einer Fraktion, welche nach Artikel 15 Absatz 1 Buchstabe a Anspruch auf zusätz
 
 Die Artikel 28*a* und 28*b* gelten für parlamentarische Initiativen, Motionen und Postulate, welche zum Zeitpunkt des Inkrafttretens der Änderung vom 3. Oktober 2008 noch nicht eingereicht worden sind.
 
-# Übergangsbestimmung zur Änderung vom 12. Dezember 2014[^62]
+# Übergangsbestimmung zur Änderung vom 12. Dezember 2014[^63]
 
 Artikel 28 Absatz 2 zweiter Satz gilt für Vorstösse, die ab dem Zeitpunkt des Inkrafttretens der Änderung vom 12. Dezember 2014 aus der Mitte des Rates bekämpft werden.
 
@@ -837,59 +837,60 @@ Artikel 28 Absatz 2 zweiter Satz gilt für Vorstösse, die ab dem Zeitpunkt des 
 [^4]: Fassung gemäss Ziff. I des Beschlusses des N vom 30. Sept. 2011 (Immunitätskommission), in Kraft seit 5. Dez. 2011 (AS 2011 4633; BBl 2010 7345 7385).
 [^5]: Fassung gemäss Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), in Kraft seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
 [^6]: Eingefügt durch Ziff. I des Beschlusses des N vom 30. Sept. 2011 (Immunitätskommission), in Kraft seit 5. Dez. 2011 (AS 2011 4633; BBl 2010 7345 7385).
-[^7]: SR 161.1
-[^8]: Fassung gemäss Ziff. I des Beschlusses des N vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3473; BBl 2017 6797 6865).
-[^9]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-[^10]: Aufgehoben durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-[^11]: Fassung gemäss Ziff. I des Beschlusses des N vom 1. Okt. 2010, in Kraft seit 5. Dez. 2011 (AS 2010 4543; BBl 2010 5977 5983).
-[^12]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft ab Beginn der Wintersession 2011 (AS 2009 733; BBl 2008 1869 3177).
-[^13]: Eingefügt durch Ziff. I des Beschlusses des N vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
-[^14]: Aufgehoben durch Ziff. I des Beschlusses des N vom 30. Sept. 2011 (Immunitätskommission), mit Wirkung seit 5. Dez. 2011 (AS 2011 4633; BBl 2010 7345 7385).
-[^15]: Eingefügt durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1601; BBl 2020 4305).
-[^16]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^7]: Fassung gemäss Ziff. I des Beschlusses des N vom 18. März 2022 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 30. Mai 2022 (AS 2022 295; BBl 2022 301, 433).
+[^8]: SR 161.1
+[^9]: Fassung gemäss Ziff. I des Beschlusses des N vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3473; BBl 2017 6797 6865).
+[^10]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^11]: Aufgehoben durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^12]: Fassung gemäss Ziff. I des Beschlusses des N vom 1. Okt. 2010, in Kraft seit 5. Dez. 2011 (AS 2010 4543; BBl 2010 5977 5983).
+[^13]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft ab Beginn der Wintersession 2011 (AS 2009 733; BBl 2008 1869 3177).
+[^14]: Eingefügt durch Ziff. I des Beschlusses des N vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
+[^15]: Aufgehoben durch Ziff. I des Beschlusses des N vom 30. Sept. 2011 (Immunitätskommission), mit Wirkung seit 5. Dez. 2011 (AS 2011 4633; BBl 2010 7345 7385).
+[^16]: Eingefügt durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1601; BBl 2020 4305).
 [^17]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
 [^18]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-[^19]: Zweiter Satz eingefügt durch Ziff. I des Beschlusses des N vom 12. Dez. 2014 (Prioritäre Behandlung von bekämpften Vorstössen), in Kraft seit 2. März 2015 (AS 2015 649; BBl 2014 9413). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^20]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^21]: Eingefügt durch Ziff. I des Beschlusses des N vom 17. Dez. 2010 (AS 2011 637; BBl 2010 8075 8083). Aufgehoben durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), mit Wirkung seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
-[^22]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^23]: Aufgehoben durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), mit Wirkung seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
-[^24]: Eingefügt durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1601; BBl 2020 4305).
-[^25]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-[^26]: Fassung gemäss Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
+[^19]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^20]: Zweiter Satz eingefügt durch Ziff. I des Beschlusses des N vom 12. Dez. 2014 (Prioritäre Behandlung von bekämpften Vorstössen), in Kraft seit 2. März 2015 (AS 2015 649; BBl 2014 9413). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^21]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^22]: Eingefügt durch Ziff. I des Beschlusses des N vom 17. Dez. 2010 (AS 2011 637; BBl 2010 8075 8083). Aufgehoben durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), mit Wirkung seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
+[^23]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^24]: Aufgehoben durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), mit Wirkung seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
+[^25]: Eingefügt durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1601; BBl 2020 4305).
+[^26]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
 [^27]: Fassung gemäss Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
-[^28]: Eingefügt durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
-[^29]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-[^30]: Eingefügt durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1601; BBl 2020 4305).
-[^31]: Eingefügt durch Ziff. I des Beschlusses des N vom 22. Juni 2007, in Kraft seit 1. Dez. 2007 (AS 2007 3773 5231; BBl 2006 1837 1857).
-[^32]: Aufgehoben durch Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), mit Wirkung seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
+[^28]: Fassung gemäss Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
+[^29]: Eingefügt durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
+[^30]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^31]: Eingefügt durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1601; BBl 2020 4305).
+[^32]: Eingefügt durch Ziff. I des Beschlusses des N vom 22. Juni 2007, in Kraft seit 1. Dez. 2007 (AS 2007 3773 5231; BBl 2006 1837 1857).
 [^33]: Aufgehoben durch Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), mit Wirkung seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
-[^34]: Fassung gemäss Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), in Kraft seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
-[^35]: Eingefügt durch Ziff. I des Beschlusses des N vom 19. Dez. 2008 (Geschäftsbericht des Bundesrates) (AS 2009 699; BBl 2008 1095 1105). Aufgehoben durch Ziff. I des Beschlusses vom 29. Sept. 2017 (Geschäftsbericht des Bundesrates), mit Wirkung seit 1. Jan. 2018 (AS 2017 5141; BBl 2017 3419 3425).
-[^36]: Eingefügt durch Ziff. I des Beschlusses des N vom 30. Sept. 2011 (Immunitätskommission), in Kraft seit 5. Dez. 2011 (AS 2011 4633; BBl 2010 7345 7385).
-[^37]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-[^38]: Aufgehoben durch Ziff. I des Beschlusses des N vom 26. Sept. 2014 (Todesfall im engen Familienkreis als Entschuldigungsgrund), mit Wirkung seit 24. Nov. 2014 (AS 2014 3621; BBl 2014 7209).
-[^39]: Fassung gemäss Ziff. I des Beschlusses des N vom 26. Sept. 2014 (Todesfall im engen Familienkreis als Entschuldigungsgrund), in Kraft seit 24. Nov. 2014 (AS 2014 3621; BBl 2014 7209).
-[^40]: SR 101
-[^41]: Ursprünglich Ziff. III. Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-[^42]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-[^43]: Fassung gemäss Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
-[^44]: Eingefügt durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
-[^45]: Fassung gemäss Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), in Kraft seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
-[^46]: Aufgehoben durch Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), mit Wirkung seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
-[^47]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^34]: Aufgehoben durch Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), mit Wirkung seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
+[^35]: Fassung gemäss Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), in Kraft seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
+[^36]: Eingefügt durch Ziff. I des Beschlusses des N vom 19. Dez. 2008 (Geschäftsbericht des Bundesrates) (AS 2009 699; BBl 2008 1095 1105). Aufgehoben durch Ziff. I des Beschlusses vom 29. Sept. 2017 (Geschäftsbericht des Bundesrates), mit Wirkung seit 1. Jan. 2018 (AS 2017 5141; BBl 2017 3419 3425).
+[^37]: Eingefügt durch Ziff. I des Beschlusses des N vom 30. Sept. 2011 (Immunitätskommission), in Kraft seit 5. Dez. 2011 (AS 2011 4633; BBl 2010 7345 7385).
+[^38]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^39]: Aufgehoben durch Ziff. I des Beschlusses des N vom 26. Sept. 2014 (Todesfall im engen Familienkreis als Entschuldigungsgrund), mit Wirkung seit 24. Nov. 2014 (AS 2014 3621; BBl 2014 7209).
+[^40]: Fassung gemäss Ziff. I des Beschlusses des N vom 26. Sept. 2014 (Todesfall im engen Familienkreis als Entschuldigungsgrund), in Kraft seit 24. Nov. 2014 (AS 2014 3621; BBl 2014 7209).
+[^41]: SR 101
+[^42]: Ursprünglich Ziff. III. Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^43]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^44]: Fassung gemäss Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
+[^45]: Eingefügt durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
+[^46]: Fassung gemäss Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), in Kraft seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
+[^47]: Aufgehoben durch Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), mit Wirkung seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
 [^48]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-[^49]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-[^50]: Dritter Satz eingefügt durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
-[^51]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-[^52]: Fassung gemäss Ziff. I des Beschlusses des N vom 18. März 2022 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 1. Jan. 2021 (AS 2022 295; BBl 2022 301, 433).
-[^53]: Fassung gemäss Ziff. I des Beschlusses des N vom 1. Okt. 2010 (Entschuldigungen auf Namenslisten bei Abstimmungen), in Kraft seit 29. Nov. 2010 (AS 2011 1; BBl 2010 5997 6007).
-[^54]: Aufgehoben durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-[^55]: Fassung gemäss Ziff. I des Beschlusses des N vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
-[^56]: Eingefügt durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1601; BBl 2020 4305).
-[^57]: Aufgehoben durch Ziff. I des Beschlusses des N vom 15. Juni 2018, mit Wirkung seit 26. Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
+[^49]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^50]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^51]: Dritter Satz eingefügt durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
+[^52]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^53]: Fassung gemäss Ziff. I des Beschlusses des N vom 18. März 2022 (Verbesserungen der Funktionsweise des Parlamentes, insbesondere in Krisensituationen), in Kraft seit 1. Jan. 2021 (AS 2022 295; BBl 2022 301, 433).
+[^54]: Fassung gemäss Ziff. I des Beschlusses des N vom 1. Okt. 2010 (Entschuldigungen auf Namenslisten bei Abstimmungen), in Kraft seit 29. Nov. 2010 (AS 2011 1; BBl 2010 5997 6007).
+[^55]: Aufgehoben durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^56]: Fassung gemäss Ziff. I des Beschlusses des N vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
+[^57]: Eingefügt durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1601; BBl 2020 4305).
 [^58]: Aufgehoben durch Ziff. I des Beschlusses des N vom 15. Juni 2018, mit Wirkung seit 26. Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
-[^59]: [AS 1990 954; 1991 2158; 1992 505; 1994 362, 2150; 1995 530, 4358; 1998 782; 1999 161, 2612]
-[^60]: SR 101. Dieser Art. ist am 1. Jan. 2007 in Kraft getreten.
-[^61]: AS 2009 733
-[^62]: AS 2015 649
+[^59]: Aufgehoben durch Ziff. I des Beschlusses des N vom 15. Juni 2018, mit Wirkung seit 26. Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
+[^60]: [AS 1990 954; 1991 2158; 1992 505; 1994 362, 2150; 1995 530, 4358; 1998 782; 1999 161, 2612]
+[^61]: SR 101. Dieser Art. ist am 1. Jan. 2007 in Kraft getreten.
+[^62]: AS 2009 733
+[^63]: AS 2015 649
