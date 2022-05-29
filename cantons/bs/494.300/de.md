@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "494.300"
 title: "Kulturfördergesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/494.300/versions/5121/show_as_json"
+version: "2022-05-30"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/494.300/versions/5830/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4707"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Kulturfördergesetz
 
-Vom 21. Oktober 2009 (Stand 1. Januar 2021)
+Vom 21. Oktober 2009 (Stand 30. Mai 2022)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
-nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 09.0218.01 vom 17. März 2009 sowie in den Bericht der Bildungs- und Kulturkommission Nr. 09.0218.02 vom 11. Juni 2009, gestützt auf § 35 Abs. 1 der Verfassung des Kantons Basel-Stadt vom 23. März 2005[^1],
+nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 09.0218.01 vom 17. März 2009 sowie in den Bericht der Bildungs- und Kulturkommission Nr. 09.0218.02 vom 11. Juni 2009, gestützt auf § 35 Abs. 1 der Verfassung des Kantons Basel-Stadt vom 23. März 2005[^1], \*
 
 beschliesst:
 
@@ -31,15 +31,11 @@ beschliesst:
 
 <sup>3</sup> Vorbehalten bleiben:
 
-– Gesetz über das Archivwesen (Archivgesetz) vom 11. September 1996[^2];
-
-– Gesetz über die Museen des Kantons Basel-Stadt (Museumsgesetz) vom 16. Juni 1999[^3];
-
-– Gesetz über das Universitätsgut (Universitätsgutsgesetz) vom 16. Juni 1999[^4];
-
-– Gesetz über den Denkmalschutz vom 20. März 1980[^5];
-
-– Gesetz betreffend Vorführung von Filmen vom 11. Februar 1971[^6].
+- Gesetz über das Archivwesen (Archivgesetz) vom 11. September 1996[^2];
+- Gesetz über die Museen des Kantons Basel-Stadt (Museumsgesetz) vom 16. Juni 1999[^3];
+- Gesetz über das Universitätsgut (Universitätsgutsgesetz) vom 16. Juni 1999[^4];
+- Gesetz über den Denkmalschutz vom 20. März 1980[^5];
+- Gesetz betreffend Vorführung von Filmen vom 11. Februar 1971[^6]. \*
 
 ###### § 2 Leitlinien und Rahmenbedingungen
 
@@ -55,7 +51,7 @@ beschliesst:
 
 <sup>6</sup> Er zeigt sich offen gegenüber neuen kulturellen Ausdrucksformen.
 
-<sup>7</sup> Er setzt sich insbesondere für die Förderung der Jugendkultur und entsprechende Rahmenbedingungen ein. \*
+<sup>7</sup> Er setzt sich insbesondere für die Förderung der Jugend- und Alternativkultur in allen Sparten und entsprechende Rahmenbedingungen ein. \*
 
 ###### § 3 Zusammenarbeit
 
@@ -128,11 +124,17 @@ beschliesst:
 
 <sup>1</sup> Die Kulturförderung im Kanton wird insbesondere finanziert durch die im Budget eingestellten Mittel, von Dritten zur Verfügung gestellte Mittel und weitere öffentliche Beiträge.
 
+<sup>2</sup> Von den im Budget eingestellten Mitteln für die Kulturförderung werden mindestens 5 % für die Jugend- und Alternativkultur gemäss § 2 Abs. 7 eingesetzt. Der Regierungsrat berichtet dem Grossen Rat alle vier Jahre. \*
+
 ###### § 12 Verfahren, Rechtsanspruch
 
 <sup>1</sup> Der Regierungsrat erlässt die zu diesem Gesetz notwendigen Verordnungen.
 
 <sup>2</sup> Dieses Gesetz gewährt keinen Rechtsanspruch auf staatliche Leistungen.
+
+###### § 12a \* Übergangsbestimmung
+
+<sup>1</sup> Die Umsetzung des § 11 Abs. 2 erfolgt ab Inkrafttreten der Bestimmung stufenweise innert drei Jahren.
 
 ###### § 13 Publikation und Wirksamkeit
 
@@ -145,20 +147,28 @@ KB 24.10.2009
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 21.10.2009 | 01.01.2010 | Erlass | Erstfassung | KB 24.10.2009 |
-| 10.04.2013 | 08.06.2013 | § 2 Abs. 7 | eingefügt | - |
 | 10.04.2013 | 08.06.2013 | § 6 Abs. 3 | eingefügt | - |
 | 11.12.2013 | 26.01.2014 | § 4 Abs. 1, lit. a) | geändert | - |
 | 18.09.2019 | 01.01.2021 | § 2 Abs. 1 | geändert | KB 19.10.2019 |
+| 23.03.2022 | 30.05.2022 | Ingress | geändert | KB 02.04.2022 |
+| 23.03.2022 | 30.05.2022 | § 1 Abs. 3 | geändert | KB 02.04.2022 |
+| 23.03.2022 | 30.05.2022 | § 2 Abs. 7 | geändert | KB 02.04.2022 |
+| 23.03.2022 | 30.05.2022 | § 11 Abs. 2 | eingefügt | KB 02.04.2022 |
+| 23.03.2022 | 30.05.2022 | § 12a | eingefügt | KB 02.04.2022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.10.2009 | 01.01.2010 | Erstfassung | KB 24.10.2009 |
+| Ingress | 23.03.2022 | 30.05.2022 | geändert | KB 02.04.2022 |
+| § 1 Abs. 3 | 23.03.2022 | 30.05.2022 | geändert | KB 02.04.2022 |
 | § 2 Abs. 1 | 18.09.2019 | 01.01.2021 | geändert | KB 19.10.2019 |
-| § 2 Abs. 7 | 10.04.2013 | 08.06.2013 | eingefügt | - |
+| § 2 Abs. 7 | 23.03.2022 | 30.05.2022 | geändert | KB 02.04.2022 |
 | § 4 Abs. 1, lit. a) | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 6 Abs. 3 | 10.04.2013 | 08.06.2013 | eingefügt | - |
+| § 11 Abs. 2 | 23.03.2022 | 30.05.2022 | eingefügt | KB 02.04.2022 |
+| § 12a | 23.03.2022 | 30.05.2022 | eingefügt | KB 02.04.2022 |
 
 [^1]: SG 111.100.
 [^2]: SG 153.600.
