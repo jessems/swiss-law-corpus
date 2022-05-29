@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166"
 title: "Verordnung der Bundesversammlung vom 18. März 1988 zum Parlamentsressourcengesetz (VPRG)"
 short: "VPRG"
 lang: "de"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20140901/de/xml/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20140901-de-xml-1.xml"
+version: "2022-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20220530/de/xml/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20220530-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Verordnung der Bundesversammlung <br>zum Parlamentsressourcengesetz
 
-(VPRG)**[^1]**
+(VPRG)[^1]
 
-vom 18. März 1988 (Stand am 1. September 2014)
+vom 18. März 1988 (Stand am 30. Mai 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -47,43 +47,54 @@ Für die Tätigkeit im Ausland beträgt die Mahlzeiten- und Übernachtungsentsch
 
 Die Ratsmitglieder erhalten als Pauschalentschädigung für Reisen im Inland:
 
-- a. ein Generalabonnement 1. Klasse der schweizerischen Transportunternehmungen; oder
+- a. ein Generalabonnement 1. Klasse der schweizerischen Transportunternehmen; oder
 - b. einen Betrag in Höhe der dem Bund entstehenden Kosten eines solchen Abonnements.
-
-<sup>1bis</sup> Die Verwaltungsdelegation legt für Ratsmitglieder, die im Zeitpunkt ihrer Wahl den Wohnsitz im Ausland haben, weitergehende Entschädigungen fest. Die Distanz vom Wohnort wird dabei angemessen berücksichtigt.[^13]
 
 <sup>2</sup> Ratsmitgliedern, die ihr Motorfahrzeug benützen, werden die Parkgebühren zurückerstattet. Schäden, die bei diesen Fahrten am Motorfahrzeug entstehen, deckt der Bund.
 
-<sup>3</sup> In Sonderfällen erhalten Ratsmitglieder einen zusätzlichen Beitrag an effektive Reisekosten, vor allem für inländische Linienflüge von und nach Bern. Über die Gewährung und die Höhe dieses Beitrages entscheidet die Verwaltungsdelegation.
+<sup>3</sup> Für Reisen zu offiziellen parlamentarischen Anlässen im Ausland organisiert der Bund die notwendigen Billette.
 
 <sup>4</sup>
 
-Für Reisen zu Anlässen im Ausland besorgt der Bund die notwendigen Billette. Organisiert das Ratsmitglied seine Reise selbst, so werden ihm folgende Kosten erstattet:
+Flugreisen werden organisiert, wenn die Reisezeit mit dem Flugzeug kürzer ist als mit dem Zug und:
 
-- a. für Reisen, die mit Linienflügen ausgeführt werden können: die Hälfte der dem Bund entstehenden Kosten für einen Flug in der Business-Class;
-- b. für übrige Reisen: die Kosten für ein Bahnbillett der 1. Klasse ab der Schweizergrenze.
+- a. die Reisezeit mit dem Zug mindestens sechs Stunden beträgt; oder
+- b. die Reisezeit mit dem Zug weniger als sechs Stunden beträgt, mit einer Zugreise jedoch eine oder mehrere zusätzliche Übernachtungen notwendig werden.
 
-###### Art. 5[^14] Gemeinsame Bestimmungen für das Taggeld, die Mahlzeiten‑, <br>Übernachtungs‑, Reise- und Distanzentschädigung
+<sup>5</sup> Für die Berechnung der Flugreisezeit ist die Reisezeit vom nächstgelegenen inländischen internationalen Abflughafen vom Wohnort des Ratsmitglieds bis zum Ankunftsflughafen massgebend. Für die Berechnung der Zugreisezeit ist die Reisezeit vom nächst gelegenen Hauptbahnhof des möglichen Abflugorts bis zum Reiseziel massgebend.
+
+<sup>6</sup>
+
+Organisiert das Ratsmitglied seine Reise gemäss Absatz 3 ausnahmsweise selbst, so werden ihm folgende Kosten erstattet:
+
+- a. für Flugreisen gemäss Absatz 4, die mit Linienflügen ausgeführt werden können, die Hälfte der dem Bund entstehenden Flugkosten;
+- b. für übrige Reisen, die Kosten für eine Zugreise in der 1. Klasse ab der Schweizergrenze.
+
+<sup>7</sup> Die Verwaltungsdelegation kann in begründeten Fällen eine Flugreise anstelle einer Zugreise bewilligen. Sie kann den Entscheid an ein Mitglied der Verwaltungsdelegation delegieren. Die Einzelheiten regelt sie in einer Weisung.
+
+<sup>8</sup> Die Verwaltungsdelegation legt für Ratsmitglieder, die im Zeitpunkt ihrer Wahl den Wohnsitz im Ausland haben, weitergehende Entschädigungen fest. Die Distanz vom Wohnort wird dabei angemessen berücksichtigt.
+
+###### Art. 5[^13] Gemeinsame Bestimmungen für das Taggeld, die Mahlzeiten‑, <br>Übernachtungs‑, Reise- und Distanzentschädigung
 
 <sup>1</sup> Ratsmitglieder, die ohne Auftrag des Büros oder einer Kommission auf Einladung einer Bundesbehörde an einer von ihr durchgeführten Tagung oder Veranstaltung teilnehmen, haben Anspruch auf die Mahlzeiten‑, Übernachtungs‑, Reise- und Distanzentschädigung, jedoch nicht auf ein Taggeld.
 
 <sup>2</sup> Mahlzeiten‑, Übernachtungs- und Reiseentschädigung entfallen, soweit der Bund Verkehrsmittel, Verpflegung und Unterkunft zur Verfügung stellt. Vereinzelte vom Bund angebotene Mahlzeiten werden jedoch nicht angerechnet.
 
-###### Art. 6[^15] Distanzentschädigung
+###### Art. 6[^14] Distanzentschädigung
 
 <sup>1</sup> Die Distanzentschädigung besteht aus zwei Dritteln Spesenersatz und einem Drittel Entschädigung für Einkommensausfall. Sie wird in Form einer Pauschale pro Reise festgelegt.
 
 <sup>2</sup> Sie wird auf Grund der Reisezeit mit öffentlichen Verkehrsmitteln in der Regel einmal pro Legislaturperiode berechnet.
 
-<sup>3</sup> Sie beträgt 22.50 Franken[^16] für jede Viertelstunde, die eine Reisezeit von 1<sup>1</sup>/<sub>2</sub> Stunden vom Wohnort nach Bern übersteigt.
+<sup>3</sup> Sie beträgt 22.50 Franken[^15] für jede Viertelstunde, die eine Reisezeit von 1<sup>1</sup>/<sub>2</sub> Stunden vom Wohnort nach Bern übersteigt.
 
-<sup>3bis</sup> Die Verwaltungsdelegation legt für Ratsmitglieder, die im Zeitpunkt ihrer Wahl den Wohnsitz im Ausland haben, weitergehende Entschädigungen fest. Die Distanz vom Wohnort wird dabei angemessen berücksichtigt.[^17]
+<sup>3bis</sup> Die Verwaltungsdelegation legt für Ratsmitglieder, die im Zeitpunkt ihrer Wahl den Wohnsitz im Ausland haben, weitergehende Entschädigungen fest. Die Distanz vom Wohnort wird dabei angemessen berücksichtigt.[^16]
 
 <sup>4</sup> Die Verwaltungsdelegation genehmigt die von den Parlamentsdiensten berechneten Distanzentschädigungen und entscheidet in Sonderfällen.
 
-###### Art. 7[^18] Vorsorgeentschädigung
+###### Art. 7[^17] Vorsorgeentschädigung
 
-<sup>1</sup> Die Vorsorgeentschädigung beträgt pro Jahr 16 Prozent des oberen Grenzbetrages nach Artikel 8 Absatz 1 des Bundesgesetzes vom 25. Juni 1982[^19] über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge (BVG). Das Ratsmitglied trägt einen Viertel der Vorsorgeentschädigung aus eigenen Mitteln bei.
+<sup>1</sup> Die Vorsorgeentschädigung beträgt pro Jahr 16 Prozent des oberen Grenzbetrages nach Artikel 8 Absatz 1 des Bundesgesetzes vom 25. Juni 1982[^18] über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge (BVG). Das Ratsmitglied trägt einen Viertel der Vorsorgeentschädigung aus eigenen Mitteln bei.
 
 <sup>2</sup>
 
@@ -98,25 +109,25 @@ Die Vorsorgeleistung aus dem Vorsorgewerk nach Artikel 7 Absatz 3 PRG wird wie f
 
 <sup>4</sup> Mit dieser Vorsorgeentschädigung sind für das mit dem Parlamentsmandat verbundene Einkommen sowohl die Beitragspflicht des Bundes als auch diejenige des Ratsmitgliedes an die berufliche Vorsorge erfüllt.
 
-###### Art. 7a[^20] Vorsorge für den Invaliditätsfall
+###### Art. 7a[^19] Vorsorge für den Invaliditätsfall
 
 <sup>1</sup> Die Ratsmitglieder erhalten im Invaliditätsfall eine Rente.
 
-<sup>2</sup> Für die Bestimmung des Grades der Invalidität und den Beginn des Anspruches auf Invalidenrente sind die Artikel 28 und 29 des Bundesgesetzes vom 19. Juni 1959[^21] über die Invalidenversicherung sowie die entsprechenden Ausführungsbestimmungen massgebend.
+<sup>2</sup> Für die Bestimmung des Grades der Invalidität und den Beginn des Anspruches auf Invalidenrente sind die Artikel 28 und 29 des Bundesgesetzes vom 19. Juni 1959[^20] über die Invalidenversicherung sowie die entsprechenden Ausführungsbestimmungen massgebend.
 
-<sup>3</sup> Die volle Invalidenrente beträgt jährlich 250 Prozent des Höchstbetrages der jährlichen Altersrente nach Artikel 34 des Bundesgesetzes vom 20. Dezember 1946[^22] über die Alters- und Hinterlassenenversicherung (AHVG). Allfällige Invaliditätsleistungen von Vorsorgeeinrichtungen der beruflichen Vorsorge oder anerkannter Formen der gebundenen Selbstvorsorge (Säule 3a) im Falle von Selbstständigerwerbenden werden angerechnet.
+<sup>3</sup> Die volle Invalidenrente beträgt jährlich 250 Prozent des Höchstbetrages der jährlichen Altersrente nach Artikel 34 des Bundesgesetzes vom 20. Dezember 1946[^21] über die Alters- und Hinterlassenenversicherung (AHVG). Allfällige Invaliditätsleistungen von Vorsorgeeinrichtungen der beruflichen Vorsorge oder anerkannter Formen der gebundenen Selbstvorsorge (Säule 3a) im Falle von Selbstständigerwerbenden werden angerechnet.
 
-###### Art. 7b[^23] Vorsorge für den Todesfall
+###### Art. 7b[^22] Vorsorge für den Todesfall
 
 <sup>1</sup> Im Todesfall erhalten die vom Ratsmitglied bezeichneten Personen eine Kapitalleistung.
 
-<sup>2</sup> Das Todesfallkapital entspricht dem Höchstbetrag der jährlichen Altersrente nach Artikel 34 AHVG[^24] multipliziert mit der Anzahl Jahre, die sich aus der Differenz zwischen dem 65. Altersjahr und dem Alter am Todestag ergibt. Das Alter am Todestag ergibt sich aus der Differenz zwischen dem laufenden Kalenderjahr und dem Geburtsjahr.
+<sup>2</sup> Das Todesfallkapital entspricht dem Höchstbetrag der jährlichen Altersrente nach Artikel 34 AHVG[^23] multipliziert mit der Anzahl Jahre, die sich aus der Differenz zwischen dem 65. Altersjahr und dem Alter am Todestag ergibt. Das Alter am Todestag ergibt sich aus der Differenz zwischen dem laufenden Kalenderjahr und dem Geburtsjahr.
 
 <sup>3</sup> Für Selbstständigerwerbende werden Leistungen von Vorsorgeeinrichtungen der beruflichen Vorsorge oder anerkannter Formen der gebundenen Selbstvorsorge (Säule 3a) angerechnet. Rentenleistungen werden zum kapitalisierten Wert berücksichtigt.
 
-<sup>4</sup> Die Rangfolge der begünstigten Personen richtet sich nach Artikel 15 Absatz 1 Buchstabe b und Absatz 2 der Freizügigkeitsverordnung vom 3. Oktober 1994[^25].
+<sup>4</sup> Die Rangfolge der begünstigten Personen richtet sich nach Artikel 15 Absatz 1 Buchstabe b und Absatz 2 der Freizügigkeitsverordnung vom 3. Oktober 1994[^24].
 
-###### Art. 8[^26] Krankheit und Unfall im Ausland
+###### Art. 8[^25] Krankheit und Unfall im Ausland
 
 <sup>1</sup>
 
@@ -130,7 +141,7 @@ Der Bund schliesst eine Versicherung ab, die bei Krankheit oder Unfall eines Rat
 
 <sup>3</sup> Der Leistungsanspruch des Ratsmitgliedes besteht direkt gegenüber der Versicherung.
 
-###### Art. 8a[^27] Taggeldersatz
+###### Art. 8a[^26] Taggeldersatz
 
 <sup>1</sup> Der Anspruch auf Ersatz für das entgangene Taggeld besteht ab Eintritt der Krankheit oder ab dem Unfallereignis während maximal 730 Kalendertagen. Er endet mit dem Beginn eines Anspruchs auf Invalidenrente.
 
@@ -140,19 +151,19 @@ Der Bund schliesst eine Versicherung ab, die bei Krankheit oder Unfall eines Rat
 
 <sup>4</sup> Wird ein Anspruch auf mehr als fünf Taggeldersatzzahlungen geltend gemacht, so ist ein Arztzeugnis vorzulegen.
 
-###### Art. 8b[^28] Überbrückungshilfe
+###### Art. 8b[^27] Überbrückungshilfe
 
-<sup>1</sup> Die Überbrückungshilfe beträgt höchstens 100 Prozent des Höchstbetrages der jährlichen Altersrente nach Artikel 34 AHVG[^29].
+<sup>1</sup> Die Überbrückungshilfe beträgt höchstens 100 Prozent des Höchstbetrages der jährlichen Altersrente nach Artikel 34 AHVG[^28].
 
 <sup>2</sup> Das Einkommen eines Ratsmitgliedes gemäss Artikel 8*a* Absatz 1 Buchstabe a des Parlamentsressourcengesetzes vom 18. März 1988 bemisst sich nach dem Jahreseinkommen und der durchschnittlichen Summe der während des letzten Kalenderjahres an die Ratsmitglieder entrichteten Taggelder.
 
 ###### Art. 9 Zulage für Ratspräsidenten und Vizepräsidenten
 
-<sup>1</sup> Die Zulage beträgt für die Ratspräsidenten 44 000 Franken[^30], für die Vizepräsidenten 11 000 Franken[^31].
+<sup>1</sup> Die Zulage beträgt für die Ratspräsidenten 44 000 Franken[^29], für die Vizepräsidenten 11 000 Franken[^30].
 
 <sup>2</sup> Sie ist Ersatz für die Auslagen und Spesen, die ihnen aus dem Amt erwachsen. Für die Teilnahme an Veranstaltungen im Ausland sowie für die Begleitung von ausländischen Parlamentsdelegationen in der Schweiz werden sie jedoch gesondert entschädigt.
 
-###### Art. 10[^32] Fraktionsbeiträge
+###### Art. 10[^31] Fraktionsbeiträge
 
 <sup>1</sup> Der Grundbeitrag beträgt 144 500 Franken, der Beitrag pro Mitglied 26 800 Franken.
 
@@ -162,19 +173,19 @@ Der Bund schliesst eine Versicherung ab, die bei Krankheit oder Unfall eines Rat
 
 <sup>1</sup> Die Ratspräsidenten verwalten den Kredit für die Repräsentationsauslagen.
 
-<sup>2</sup> Die von den Kommissionen und Delegationen beigezogenen Experten und Auskunftspersonen erhalten in der Regel die gleiche Entschädigung wie die Ratsmitglieder, sofern sie nicht im eigenen Interesse Auskunft erteilen.[^33] Für Gutachten und ständige Expertenbegleitung wird in einem schriftlichen Vertrag eine Entschädigung festgelegt, die dem Arbeitsaufwand, der Schwierigkeit und der Bedeutung des Auftrages Rechnung trägt. Es werden die vergleichbaren Tarife der Berufsorganisationen berücksichtigt. Die Verwaltungsdelegation kann abweichende Entschädigungen festlegen, insbesondere bei ausländischen Experten und in Sonderfällen.[^34]
+<sup>2</sup> Die von den Kommissionen und Delegationen beigezogenen Experten und Auskunftspersonen erhalten in der Regel die gleiche Entschädigung wie die Ratsmitglieder, sofern sie nicht im eigenen Interesse Auskunft erteilen.[^32] Für Gutachten und ständige Expertenbegleitung wird in einem schriftlichen Vertrag eine Entschädigung festgelegt, die dem Arbeitsaufwand, der Schwierigkeit und der Bedeutung des Auftrages Rechnung trägt. Es werden die vergleichbaren Tarife der Berufsorganisationen berücksichtigt. Die Verwaltungsdelegation kann abweichende Entschädigungen festlegen, insbesondere bei ausländischen Experten und in Sonderfällen.[^33]
 
-###### Art. 12[^35] Einschränkungen
+###### Art. 12[^34] Einschränkungen
 
 <sup>1</sup> Die Einkommen, Entschädigungen und Beiträge nach den Artikeln 2 und 3*a* des Parlamentsressourcengesetzes vom 18. März 1988 und nach den Artikeln 7, 9 und 10 dieser Verordnung werden bei Ein- und Rücktritten im Laufe eines Amtsjahres entsprechend angepasst.
 
 <sup>2</sup> Die Jahreseinkommen und -entschädigungen werden angemessen gekürzt, wenn ein Ratsmitglied während eines Quartals oder länger aus andern als aus Krankheits- oder Unfallgründen nicht an den Arbeiten seines Rates und der Kommissionen teilnimmt.
 
-###### Art. 13[^36] Referendum und Inkrafttreten
+###### Art. 13[^35] Referendum und Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss ist allgemeinverbindlich[^37]; er untersteht jedoch auf Grund von Artikel 14 Absatz 1 des Entschädigungsgesetzes vom 18. März 1988[^38] nicht dem Referendum.
+<sup>1</sup> Dieser Beschluss ist allgemeinverbindlich[^36]; er untersteht jedoch auf Grund von Artikel 14 Absatz 1 des Entschädigungsgesetzes vom 18. März 1988[^37] nicht dem Referendum.
 
-<sup>2</sup> Er tritt zusammen mit dem Entschädigungsgesetz vom 18. März 1988[^39] in Kraft.
+<sup>2</sup> Er tritt zusammen mit dem Entschädigungsgesetz vom 18. März 1988[^38] in Kraft.
 
 [^1]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3632; BBl 2002 4001 4006).
 [^2]: SR 171.21
@@ -187,31 +198,30 @@ Der Bund schliesst eine Versicherung ab, die bei Krankheit oder Unfall eines Rat
 [^9]: Eingefügt durch Ziff. I der V der BVers vom 18. März 2011 (Ratsmitglieder mit Wohnsitz im Ausland), in Kraft seit 5. Dez. 2011 (AS 2011 5005; BBl 2010 8759 8765).
 [^10]: Entschädigung gemäss gemäss Ziff. I Bst. f der V der BVers vom 15. Juni 2012, in Kraft seit 1. Sept. 2012 (AS 2012 4573; BBl 2012 383 393).
 [^11]: Ausdruck gemäss Ziff. I der V der BVers vom 18. März 2011 (Ratsmitglieder mit Wohnsitz im Ausland), in Kraft seit 5. Dez. 2011 (AS 2011 5005; BBl 2010 8759 8765). Die Anpassung wurde im ganzen Text berücksichtigt.
-[^12]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3632; BBl 2002 4001 4006).
-[^13]: Eingefügt durch Ziff. I der V der BVers vom 18. März 2011 (Ratsmitglieder mit Wohnsitz im Ausland), in Kraft seit 5. Dez. 2011 (AS 2011 5005; BBl 2010 8759 8765).
+[^12]: Fassung gemäss Ziff. I der V der BVers vom 17. Dez. 2021, in Kraft seit 30. Mai 2022 (AS 2022 141; BBl 2021 2074).
+[^13]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3632; BBl 2002 4001 4006).
 [^14]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3632; BBl 2002 4001 4006).
-[^15]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3632; BBl 2002 4001 4006).
-[^16]: Entschädigung gemäss gemäss Ziff. I Bst. g der V der BVers vom 15. Juni 2012, in Kraft seit 1. Sept. 2012 (AS 2012 4573; BBl 2012 383 393).
-[^17]: Eingefügt durch Ziff. I der V der BVers vom 18. März 2011 (Ratsmitglieder mit Wohnsitz im Ausland), in Kraft seit 5. Dez. 2011 (AS 2011 5005; BBl 2010 8759 8765).
-[^18]: Fassung gemäss Ziff. I der V der BVers vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 713; BBl 2004 1485 1497).
-[^19]: SR 831.40
-[^20]: Eingefügt durch Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3665; BBl 2002 7082 7102).
-[^21]: SR 831.20
-[^22]: SR 831.10
-[^23]: Eingefügt durch Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3665; BBl 2002 7082 7102).
-[^24]: SR 831.10
-[^25]: SR 831.425
-[^26]: Fassung gemäss Ziff. I der V der BVers vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 713; BBl 2004 1485 1497).
+[^15]: Entschädigung gemäss gemäss Ziff. I Bst. g der V der BVers vom 15. Juni 2012, in Kraft seit 1. Sept. 2012 (AS 2012 4573; BBl 2012 383 393).
+[^16]: Eingefügt durch Ziff. I der V der BVers vom 18. März 2011 (Ratsmitglieder mit Wohnsitz im Ausland), in Kraft seit 5. Dez. 2011 (AS 2011 5005; BBl 2010 8759 8765).
+[^17]: Fassung gemäss Ziff. I der V der BVers vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 713; BBl 2004 1485 1497).
+[^18]: SR 831.40
+[^19]: Eingefügt durch Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3665; BBl 2002 7082 7102).
+[^20]: SR 831.20
+[^21]: SR 831.10
+[^22]: Eingefügt durch Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3665; BBl 2002 7082 7102).
+[^23]: SR 831.10
+[^24]: SR 831.425
+[^25]: Fassung gemäss Ziff. I der V der BVers vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2005 713; BBl 2004 1485 1497).
+[^26]: Eingefügt durch Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3665; BBl 2002 7082 7102).
 [^27]: Eingefügt durch Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3665; BBl 2002 7082 7102).
-[^28]: Eingefügt durch Ziff. I der V der BVers vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3665; BBl 2002 7082 7102).
-[^29]: SR 831.10
-[^30]: Entschädigung gemäss gemäss Ziff. I Bst. h der V der BVers vom 15. Juni 2012, in Kraft seit 1. Sept. 2012 (AS 2012 4573; BBl 2012 383 393).
-[^31]: Entschädigung gemäss gemäss Ziff. I Bst. i der V der BVers vom 15. Juni 2012, in Kraft seit 1. Sept. 2012 (AS 2012 4573; BBl 2012 383 393).
-[^32]: Fassung gemäss Ziff. I der V der BVers vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6571; BBl 2009 6197 6205).
-[^33]: Fassung gemäss Ziff. I der V der BVers vom 20. März 2008, in Kraft seit 1. April 2008 (AS 2008 1219; BBl 2008 149 161).
-[^34]: Fassung des vierten Satzes gemäss Ziff. I der V der BVers vom 20. März 2008, in Kraft seit 1. April 2008 (AS 2008 1219; BBl 2008 149 161).
+[^28]: SR 831.10
+[^29]: Entschädigung gemäss gemäss Ziff. I Bst. h der V der BVers vom 15. Juni 2012, in Kraft seit 1. Sept. 2012 (AS 2012 4573; BBl 2012 383 393).
+[^30]: Entschädigung gemäss gemäss Ziff. I Bst. i der V der BVers vom 15. Juni 2012, in Kraft seit 1. Sept. 2012 (AS 2012 4573; BBl 2012 383 393).
+[^31]: Fassung gemäss Ziff. I der V der BVers vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6571; BBl 2009 6197 6205).
+[^32]: Fassung gemäss Ziff. I der V der BVers vom 20. März 2008, in Kraft seit 1. April 2008 (AS 2008 1219; BBl 2008 149 161).
+[^33]: Fassung des vierten Satzes gemäss Ziff. I der V der BVers vom 20. März 2008, in Kraft seit 1. April 2008 (AS 2008 1219; BBl 2008 149 161).
+[^34]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3632; BBl 2002 4001 4006).
 [^35]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3632; BBl 2002 4001 4006).
-[^36]: Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Dez. 2002 (AS 2002 3632; BBl 2002 4001 4006).
-[^37]: Heute: Verordnung der BVers (Art. 163 Abs. 1 der BV – SR 101).
-[^38]: Heute: Parlamentsressourcengesetz.
-[^39]: Dieses BG ist am 1. Juli 1988 in Kraft getreten.
+[^36]: Heute: Verordnung der BVers (Art. 163 Abs. 1 der BV – SR 101).
+[^37]: Heute: Parlamentsressourcengesetz.
+[^38]: Dieses BG ist am 1. Juli 1988 in Kraft getreten.

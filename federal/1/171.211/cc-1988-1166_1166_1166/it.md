@@ -4,16 +4,16 @@ sr: "171.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166"
 title: "Ordinanza dell'Assemblea federale del 18 marzo 1988 concernente la legge sulle indennità parlamentari"
 lang: "it"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20140901/it/xml/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20140901-it-xml-1.xml"
+version: "2022-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1166_1166_1166/20220530/it/xml/fedlex-data-admin-ch-eli-cc-1988-1166_1166_1166-20220530-it-xml-2.xml"
 format: "akn"
 ---
 
 171.211
 
-Ordinanza dell’Assemblea federale<br>concernente la legge sulle indennità parlamentari**<sup>[^1]</sup>**
+Ordinanza dell’Assemblea federale<br>concernente la legge sulle indennità parlamentari<sup>[^1]</sup>
 
-del 18 marzo 1988 (Stato 1° settembre 2014)
+del 18 marzo 1988 (Stato 30 maggio 2022) (Stato 30 maggio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -45,42 +45,53 @@ Per le attività all’estero, l’indennità per il vitto e quella di pernottam
 Quale contributo forfettario a copertura delle spese di viaggio all’interno del Paese il parlamentare riceve:
 
 - a. un abbonamento generale di 1<sup>a</sup> classe delle imprese svizzere di trasporto; oppure
-- b. un importo corrispondente al prezzo pagato dalla Confederazione per l’abbonamento generale.
-
-<sup>1bis</sup> La Delegazione amministrativa stabilisce indennità specifiche per parlamentari domiciliati all’estero al momento della loro elezione. Tiene adeguatamente conto della distanza dal luogo di domicilio.[^13]
+- b. un importo corrispondente al prezzo pagato dalla Confederazione per tale abbonamento.
 
 <sup>2</sup> Al parlamentare che viaggia con il proprio veicolo a motore sono rimborsate le tasse di parcheggio. La Confederazione copre i danni causati al veicolo durante le trasferte.
 
-<sup>3</sup> In casi speciali, la Confederazione può versare ai parlamentari un contributo supplementare a copertura delle spese di viaggio effettive, in particolare per i voli di linea interni da e per Berna. La concessione e l’importo di tale contributo sono decisi dalla Delegazione amministrativa.
+<sup>3</sup> La Confederazione procura i biglietti necessari per i viaggi effettuati per partecipare a manifestazioni parlamentari ufficiali all’estero.
 
 <sup>4</sup>
 
-La Confederazione procura i biglietti necessari per i viaggi effettuati per partecipare a manifestazioni all’estero. Se il parlamentare organizza il viaggio individualmente, la Confederazione gli rimborsa le seguenti spese:
+Sono organizzati viaggi in aereo se la durata del viaggio in aereo è inferiore a quella del viaggio in treno e se:
 
-- a. per i viaggi che possono essere effettuati con un volo di linea: la metà del prezzo pagato dalla Confederazione per un biglietto d’aereo in business class;
-- b. per gli altri viaggi: il prezzo di un biglietto ferroviario di prima classe a partire dalla frontiera svizzera.
+- a. la durata del viaggio in treno è di almeno sei ore; oppure
+- b. la durata del viaggio in treno è inferiore a sei ore, ma con un viaggio in treno si renderebbero necessari uno o più pernottamenti supplementari.
 
-###### Art. 5[^14] Disposizioni comuni per la diaria e per le indennità per il vitto,<br>il pernottamento e le spese di viaggio nonché per l’indennità<br>di percorso
+<sup>5</sup> Per il calcolo della durata del viaggio in aereo è determinante la durata del viaggio dall’aeroporto internazionale interno di partenza più vicino al domicilio del parlamentare fino all’aeroporto di arrivo. Per il calcolo della durata del viaggio in treno è determinante la durata del viaggio dalla stazione ferroviaria centrale più vicina al possibile aeroporto di partenza fino al luogo di destinazione.
+
+<sup>6</sup>
+
+Se, a titolo eccezionale, il parlamentare organizza individualmente il viaggio secondo il capoverso 3, la Confederazione gli rimborsa le seguenti spese:
+
+- a. per i viaggi in aereo di cui al capoverso 4 che possono essere effettuati con un volo di linea, la metà del prezzo pagato dalla Confederazione;
+- b. per gli altri viaggi, il prezzo di un biglietto ferroviario di prima classe a partire dalla frontiera svizzera.
+
+<sup>7</sup> In casi giustificati la Delegazione amministrativa può autorizzare un viaggio in aereo invece di un viaggio in treno. Può delegare tale decisione a un membro della Delegazione amministrativa. Essa disciplina i dettagli in istruzioni.
+
+<sup>8</sup> La Delegazione amministrativa stabilisce indennità specifiche per parlamentari domiciliati all’estero al momento della loro elezione. Tiene adeguatamente conto della distanza dal luogo di domicilio.
+
+###### Art. 5[^13] Disposizioni comuni per la diaria e per le indennità per il vitto, il pernottamento e le spese di viaggio nonché per l’indennità di percorso
 
 <sup>1</sup> Il parlamentare che, senza esserne stato incaricato dall’Ufficio o da una commissione, partecipa, su invito di un’autorità federale, a un congresso o a un’altra manifestazione da questa organizzata, ha diritto a un’indennità per il vitto, il pernottamento e le spese di viaggio nonché all’indennità di percorso, ma non alla diaria.
 
 <sup>2</sup> L’indennità per il vitto, il pernottamento e le spese di viaggio non è versata se la Confederazione mette a disposizione mezzi di trasporto nonché vitto e alloggio. Non sono tuttavia conteggiati i pasti offerti occasionalmente dalla Confederazione.
 
-###### Art. 6[^15] Indennità di percorso
+###### Art. 6[^14] Indennità di percorso
 
 <sup>1</sup> L’indennità di percorso consta di due terzi di risarcimento spese e un terzo di risarcimento per perdita di guadagno. È versata sotto forma di importo forfettario per singolo viaggio.
 
 <sup>2</sup> Questo importo è calcolato di regola una volta per legislatura in base alla durata del viaggio effettuato mediante i mezzi di trasporto pubblici.
 
-<sup>3</sup> L’indennità di percorso ammonta a 22.50[^16] franchi per ogni quarto d’ora di viaggio tra il domicilio e Berna che superi la durata di un’ora e mezzo.
+<sup>3</sup> L’indennità di percorso ammonta a 22.50[^15] franchi per ogni quarto d’ora di viaggio tra il domicilio e Berna che superi la durata di un’ora e mezzo.
 
-<sup>3bis</sup> La Delegazione amministrativa stabilisce indennità specifiche per parlamentari domiciliati all’estero al momento della loro elezione. Tiene adeguatamente conto della distanza dal luogo di domicilio.[^17]
+<sup>3bis</sup> La Delegazione amministrativa stabilisce indennità specifiche per parlamentari domiciliati all’estero al momento della loro elezione. Tiene adeguatamente conto della distanza dal luogo di domicilio.[^16]
 
 <sup>4</sup> La Delegazione amministrativa approva le indennità di percorso calcolate dai Servizi del Parlamento e decide nei casi particolari.
 
-###### Art. 7[^18] Indennità di previdenza
+###### Art. 7[^17] Indennità di previdenza
 
-<sup>1</sup> L’indennità di previdenza ammonta annualmente al 16 per cento dell’importo massimo di cui all’articolo 8 capoverso 1 della legge federale del 25 giugno 1982[^19] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP). Il parlamentare finanzia tale indennità in ragione di un quarto.
+<sup>1</sup> L’indennità di previdenza ammonta annualmente al 16 per cento dell’importo massimo di cui all’articolo 8 capoverso 1 della legge federale del 25 giugno 1982[^18] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP). Il parlamentare finanzia tale indennità in ragione di un quarto.
 
 <sup>2</sup>
 
@@ -95,25 +106,25 @@ La prestazione della cassa di previdenza di cui all’articolo 7 capoverso 3 LI 
 
 <sup>4</sup> Mediante l’indennità di previdenza, sia la Confederazione sia il parlamentare soddisfanno l’obbligo di contribuzione alla previdenza professionale per il reddito derivante dall’esercizio del mandato parlamentare.
 
-###### Art. 7a[^20] Previdenza in caso di invalidità
+###### Art. 7a[^19] Previdenza in caso di invalidità
 
 <sup>1</sup> In caso di invalidità il parlamentare riceve una rendita.
 
-<sup>2</sup> Per stabilire il grado di invalidità e l’inizio del diritto alla rendita sono determinanti gli articoli 28 e 29 della legge federale del 19 giugno 1959[^21] sull’assicurazione per l’invalidità e le relative disposizioni di esecuzione.
+<sup>2</sup> Per stabilire il grado di invalidità e l’inizio del diritto alla rendita sono determinanti gli articoli 28 e 29 della legge federale del 19 giugno 1959[^20] sull’assicurazione per l’invalidità e le relative disposizioni di esecuzione.
 
-<sup>3</sup> La rendita intera di invalidità ammonta annualmente al 250 per cento dell’importo massimo della rendita di vecchiaia annua secondo l’articolo 34 della legge federale del 20 dicembre 1946[^22] sull’assicurazione per la vecchiaia e per i superstiti (LAVS). Sono computate eventuali prestazioni di invalidità versate da istituti di previdenza professionale o, se il parlamentare esercita un’attività indipendente, da forme di previdenza individuale vincolata riconosciute (pilastro 3a).
+<sup>3</sup> La rendita intera di invalidità ammonta annualmente al 250 per cento dell’importo massimo della rendita di vecchiaia annua secondo l’articolo 34 della legge federale del 20 dicembre 1946[^21] sull’assicurazione per la vecchiaia e per i superstiti (LAVS). Sono computate eventuali prestazioni di invalidità versate da istituti di previdenza professionale o, se il parlamentare esercita un’attività indipendente, da forme di previdenza individuale vincolata riconosciute (pilastro 3a).
 
-###### Art. 7b[^23] Previdenza in caso di decesso
+###### Art. 7b[^22] Previdenza in caso di decesso
 
 <sup>1</sup> In caso di decesso del parlamentare, le persone da lui designate ricevono una prestazione in capitale.
 
-<sup>2</sup> Il capitale garantito in caso di decesso è pari all’importo massimo della rendita di vecchiaia annua secondo l’articolo 34 LAVS[^24] moltiplicato per il numero di anni corrispondenti alla differenza tra il 65° anno di età e l’età del parlamentare il giorno del decesso. L’età il giorno del decesso corrisponde alla differenza tra l’anno civile in corso e l’anno di nascita.
+<sup>2</sup> Il capitale garantito in caso di decesso è pari all’importo massimo della rendita di vecchiaia annua secondo l’articolo 34 LAVS[^23] moltiplicato per il numero di anni corrispondenti alla differenza tra il 65° anno di età e l’età del parlamentare il giorno del decesso. L’età il giorno del decesso corrisponde alla differenza tra l’anno civile in corso e l’anno di nascita.
 
 <sup>3</sup> Se il parlamentare esercita un’attività indipendente, sono computate le prestazioni versate da istituti di previdenza professionale o da forme di previdenza individuale vincolata riconosciute (pilastro 3a). Le prestazioni di rendita sono prese in considerazione al loro valore capitalizzato.
 
-<sup>4</sup> L’ordine dei beneficiari è retto dall’articolo 15 capoversi 1 lettera b e 2 dell’ordinanza del 3 ottobre 1994[^25] sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+<sup>4</sup> L’ordine dei beneficiari è retto dall’articolo 15 capoversi 1 lettera b e 2 dell’ordinanza del 3 ottobre 1994[^24] sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
-###### Art. 8[^26] Malattia o infortunio all’estero
+###### Art. 8[^25] Malattia o infortunio all’estero
 
 <sup>1</sup>
 
@@ -127,7 +138,7 @@ La Confederazione conclude un’assicurazione che, in caso di malattia o infortu
 
 <sup>3</sup> Il diritto del parlamentare alle prestazioni sussiste direttamente nei confronti dell’assicurazione.
 
-###### Art. 8a[^27] Importo sostitutivo della diaria
+###### Art. 8a[^26] Importo sostitutivo della diaria
 
 <sup>1</sup> Il diritto all’importo sostitutivo della diaria persa nasce all’insorgenza della malattia o al verificarsi dell’infortunio e sussiste per 730 giorni civili al massimo. Si estingue al sorgere del diritto a una rendita di invalidità.
 
@@ -137,19 +148,19 @@ La Confederazione conclude un’assicurazione che, in caso di malattia o infortu
 
 <sup>4</sup> Il parlamentare che fa valere un diritto al versamento di un importo sostitutivo di più di cinque diarie deve produrre un certificato medico.
 
-###### Art. 8b[^28] Aiuto transitorio
+###### Art. 8b[^27] Aiuto transitorio
 
-<sup>1</sup> L’aiuto transitorio non può superare il 100 per cento dell’importo massimo della rendita di vecchiaia annua secondo l’articolo 34 LAVS[^29].
+<sup>1</sup> L’aiuto transitorio non può superare il 100 per cento dell’importo massimo della rendita di vecchiaia annua secondo l’articolo 34 LAVS[^28].
 
 <sup>2</sup> Il reddito del mandato parlamentare secondo l’articolo 8*a* capoverso 1 lettera a della legge federale del 18 marzo 1988 sulle indennità parlamentari si determina in base alla retribuzione annua e alla somma media delle diarie versate ai parlamentari durante l’anno civile precedente.
 
 ###### Art. 9 Assegno di presidenza e di vicepresidenza
 
-<sup>1</sup> L’assegno ai presidenti dei due Consigli è di 44 000[^30] franchi e quello ai vicepresidenti di 11 000[^31] franchi.
+<sup>1</sup> L’assegno ai presidenti dei due Consigli è di 44 000[^29] franchi e quello ai vicepresidenti di 11 000[^30] franchi.
 
 <sup>2</sup> L’assegno compensa i disborsi e le spese insorte nell’esercizio del mandato. Le spese per la partecipazione a sedute all’estero e per l’accompagnamento di delegazioni parlamentari estere in Svizzera sono indennizzate a parte.
 
-###### Art. 10[^32] Contributi ai gruppi parlamentari
+###### Art. 10[^31] Contributi ai gruppi parlamentari
 
 <sup>1</sup> Il contributo di base è di 144 500 franchi e il contributo per membro di 26 800 franchi.
 
@@ -159,19 +170,19 @@ La Confederazione conclude un’assicurazione che, in caso di malattia o infortu
 
 <sup>1</sup> I presidenti dei due Consigli amministrano il credito per le spese di rappresentanza.
 
-<sup>2</sup> I periti e le altre persone consultate dalle commissioni e dalle delegazioni ricevono di norma la stessa indennità dei parlamentari, sempreché non diano informazioni nel loro proprio interesse.[^33] Per perizie e consulenza peritale permanente è convenuta per scritto un’indennità che tenga conto dell’onere lavorativo, della difficoltà e dell’importanza del mandato. È tenuto conto delle tariffe comparabili delle associazioni professionali. La Delegazione amministrativa può stabilire altre indennità, segnatamente per periti stranieri e in casi speciali.[^34]
+<sup>2</sup> I periti e le altre persone consultate dalle commissioni e dalle delegazioni ricevono di norma la stessa indennità dei parlamentari, sempreché non diano informazioni nel loro proprio interesse.[^32] Per perizie e consulenza peritale permanente è convenuta per scritto un’indennità che tenga conto dell’onere lavorativo, della difficoltà e dell’importanza del mandato. È tenuto conto delle tariffe comparabili delle associazioni professionali. La Delegazione amministrativa può stabilire altre indennità, segnatamente per periti stranieri e in casi speciali.[^33]
 
-###### Art. 12[^35] Restrizioni
+###### Art. 12[^34] Restrizioni
 
 <sup>1</sup> Le retribuzioni, le indennità e i contributi di cui agli articoli 2 e 3*a* della legge del 18 marzo 1988 sulle indennità parlamentari e agli articoli 7, 9 e 10 della presente ordinanza sono proporzionalmente aumentate o ridotte in caso di entrata in funzione o di dimissioni nel corso dell’anno parlamentare.
 
 <sup>2</sup> Le retribuzioni e le indennità sono adeguatamente ridotte se il parlamentare non partecipa ai lavori consiliari e commissionali per un trimestre o più e la sua assenza non è dovuta a malattia o infortunio.
 
-###### Art. 13[^36] Referendum e entrata in vigore
+###### Art. 13[^35] Referendum e entrata in vigore
 
-<sup>1</sup> Il presente decreto, di obbligatorietà generale[^37], non sottostà al referendum in virtù dell’articolo 14 capoverso 1 della legge del 18 marzo 1988 sulle indennità parlamentari.
+<sup>1</sup> Il presente decreto, di obbligatorietà generale[^36], non sottostà al referendum in virtù dell’articolo 14 capoverso 1 della legge del 18 marzo 1988 sulle indennità parlamentari.
 
-<sup>2</sup> Esso entra in vigore simultaneamente alla legge del 18 marzo 1988[^38] sulle indennità parlamentari.
+<sup>2</sup> Esso entra in vigore simultaneamente alla legge del 18 marzo 1988[^37] sulle indennità parlamentari.
 
 [^1]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3632; FF 2002 3570 3591).
 [^2]: RS 171.21
@@ -184,30 +195,29 @@ La Confederazione conclude un’assicurazione che, in caso di malattia o infortu
 [^9]: Introdotto dal n. I dell’O dell’AF del 18 mar. 2011 (Parlamentari con domicilio all’estero), in vigore dal 5 dic. 2011 (RU 2011 5005; FF 2010 7761 7767).
 [^10]: Nuova indennità giusta il n. I lett. f dell’O dell’AF del 15 giu. 2012, in vigore dal 1° set. 2012 (RU 2012 4573; FF 2012 265 275).
 [^11]: Nuova espr. giusta il n. I dell’O dell’AF del 18 mar. 2011 (Parlamentari con domicilio all’estero), in vigore dal 5 dic. 2011 (RU 2011 5005; FF 2010 7761 7767). Di detta mod. é tenuto conto in tutto il presente testo.
-[^12]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3632; FF 2002 3570 3591).
-[^13]: Introdotto dal n. I dell’O dell’AF del 18 mar. 2011 (Parlamentari con domicilio all’estero), in vigore dal 5 dic. 2011 (RU 2011 5005; FF 2010 7761 7767).
+[^12]: Nuovo testo giusta il n. I dell’O dell’AF del 17 dic. 2021, in vigore dal 30 mag. 2022 (RU 2022 141; FF 2021 2074).
+[^13]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3632; FF 2002 3570 3591).
 [^14]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3632; FF 2002 3570 3591).
-[^15]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3632; FF 2002 3570 3591).
-[^16]: Nuova indennità giusta il n. I lett. g dell’O dell’AF del 15 giu. 2012, in vigore dal 1° set. 2012 (RU 2012 4573; FF 2012 265 275).
-[^17]: Introdotto dal n. I dell’O dell’AF del 18 mar. 2011 (Parlamentari con domicilio all’estero), in vigore dal 5 dic. 2011 (RU 2011 5005; FF 2010 7761 7767).
-[^18]: Nuovo testo giusta il n. I dell’O dell’AF dell’8 ott. 2004, in vigore dal 1° gen. 2005 (RU 2005 713; FF 2004 1287 1297).
-[^19]: RS 831.40
-[^20]: Introdotto dal n. I dell’O dell’AF del 13 dic. 2002, in vigore dal 1° dic. 2003 (RU 2003 3665; FF 2002 6323 6243).
-[^21]: RS 831.20
-[^22]: RS 831.10
-[^23]: Introdotto dal n. I dell’O dell’AF del 13 dic. 2002, in vigore dal 1° dic. 2003 (RU 2003 3665; FF 2002 6323 6243).
-[^24]: RS 831.10
-[^25]: RS 831.425
-[^26]: Nuovo testo giusta il n. I dell’O dell’AF dell’8 ott. 2004, in vigore dal 1° gen. 2005 (RU 2005 713; FF 2004 1287 1297).
+[^15]: Nuova indennità giusta il n. I lett. g dell’O dell’AF del 15 giu. 2012, in vigore dal 1° set. 2012 (RU 2012 4573; FF 2012 265 275).
+[^16]: Introdotto dal n. I dell’O dell’AF del 18 mar. 2011 (Parlamentari con domicilio all’estero), in vigore dal 5 dic. 2011 (RU 2011 5005; FF 2010 7761 7767).
+[^17]: Nuovo testo giusta il n. I dell’O dell’AF dell’8 ott. 2004, in vigore dal 1° gen. 2005 (RU 2005 713; FF 2004 1287 1297).
+[^18]: RS 831.40
+[^19]: Introdotto dal n. I dell’O dell’AF del 13 dic. 2002, in vigore dal 1° dic. 2003 (RU 2003 3665; FF 2002 6323 6243).
+[^20]: RS 831.20
+[^21]: RS 831.10
+[^22]: Introdotto dal n. I dell’O dell’AF del 13 dic. 2002, in vigore dal 1° dic. 2003 (RU 2003 3665; FF 2002 6323 6243).
+[^23]: RS 831.10
+[^24]: RS 831.425
+[^25]: Nuovo testo giusta il n. I dell’O dell’AF dell’8 ott. 2004, in vigore dal 1° gen. 2005 (RU 2005 713; FF 2004 1287 1297).
+[^26]: Introdotto dal n. I dell’O dell’AF del 13 dic. 2002, in vigore dal 1° dic. 2003 (RU 2003 3665; FF 2002 6323 6243).
 [^27]: Introdotto dal n. I dell’O dell’AF del 13 dic. 2002, in vigore dal 1° dic. 2003 (RU 2003 3665; FF 2002 6323 6243).
-[^28]: Introdotto dal n. I dell’O dell’AF del 13 dic. 2002, in vigore dal 1° dic. 2003 (RU 2003 3665; FF 2002 6323 6243).
-[^29]: RS 831.10
-[^30]: Nuova indennità giusta il n. I lett. h dell’O dell’AF del 15 giu. 2012, in vigore dal 1° set. 2012 (RU 2012 4573; FF 2012 265 275).
-[^31]: Nuova indennità giusta il n. I lett. i dell’O dell’AF del 15 giu. 2012, in vigore dal 1° set. 2012 (RU 2012 4573; FF 2012 265 275).
-[^32]: Nuovo testo giusta il n. I dell’O dell’AF dell’11 dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6571; FF 2009 5381 5389).
-[^33]: Nuovo testo giusta il n. I dell’O dell’AF del 20 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1219; FF 2008 109 121).
-[^34]: Nuovo testo del per. giusta il n. I dell’O dell’AF del 20 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1219; FF 2008 109 121).
+[^28]: RS 831.10
+[^29]: Nuova indennità giusta il n. I lett. h dell’O dell’AF del 15 giu. 2012, in vigore dal 1° set. 2012 (RU 2012 4573; FF 2012 265 275).
+[^30]: Nuova indennità giusta il n. I lett. i dell’O dell’AF del 15 giu. 2012, in vigore dal 1° set. 2012 (RU 2012 4573; FF 2012 265 275).
+[^31]: Nuovo testo giusta il n. I dell’O dell’AF dell’11 dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6571; FF 2009 5381 5389).
+[^32]: Nuovo testo giusta il n. I dell’O dell’AF del 20 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1219; FF 2008 109 121).
+[^33]: Nuovo testo del per. giusta il n. I dell’O dell’AF del 20 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1219; FF 2008 109 121).
+[^34]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3632; FF 2002 3570 3591).
 [^35]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3632; FF 2002 3570 3591).
-[^36]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3632; FF 2002 3570 3591).
-[^37]: Ora: O dell’AF (art. 163 cpv. 1 Cost. – RS 101).
-[^38]: Questa L è entrata in vigore il 1° lug. 1988.
+[^36]: Ora: O dell’AF (art. 163 cpv. 1 Cost. – RS 101).
+[^37]: Questa L è entrata in vigore il 1° lug. 1988.
