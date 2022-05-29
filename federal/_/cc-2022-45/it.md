@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/45"
 title: "Convenzione del 31 gennaio 1963 complementare alla Convenzione di Parigi del 29 luglio 1960 sulla responsabilità civile nel campo dell’energia nucleare, emendate dal Protocollo addizionale del 28 gennaio 1964, dal Protocollo del 16 novembre 1982 e dal Protocollo del 12 febbraio 2004"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/45/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2022-45-20220101-it-xml-1.xml"
+version: "2022-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/45/20220530/it/xml/fedlex-data-admin-ch-eli-cc-2022-45-20220530-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Convenzione del 31 gennaio 1963<br>complementare alla Convenzione di Parigi del 
 
 Conclusa a Bruxelles il 31 gennaio 1963<br>Approvata dall’Assemblea federale il 13 giugno 2008[^2]<br>Strumento di ratifica depositato dalla Svizzera l’11 marzo 2009<br>Entrata in vigore per la Svizzera il 1° gennaio 2022
 
-(Stato 1° gennaio 2022)
+(Stato 30 maggio 2022)
 
 *Testo originale*
 
@@ -242,7 +242,7 @@ II
 - e) Il Protocollo entrerà in vigore in conformità alle disposizioni dell’articolo 21 della Convenzione.
 - f) Il Governo belga comunicherà a tutti i Firmatari nonché ai Governi aderenti, la ricezione degli strumenti di ratifica, di accettazione, di approvazione o di adesione.
 
-# Campi di applicazione dell’11 gennaio 2022:
+# Campo di applicazione il 30 maggio 2022[^7]
 
 ## Convenzione del 31 gennaio 1963 complementare e Protocollo addizionale del 28 gennaio 1964
 
@@ -253,6 +253,18 @@ II
 | Groenlandia | 4 settembre | 1974 | 4 dicembre | 1974 |
 | Finlandia* | 14 gennaio | 1977 A | 14 aprile | 1977 |
 | Francia | 30 marzo | 1966 | 4 dicembre | 1974 |
+| [tab]Guadalupa | 30 marzo | 1966 | 4 dicembre | 1974 |
+| [tab]Guyana francese | 30 marzo | 1966 | 4 dicembre | 1974 |
+| [tab]Isole Wallis e Futuna | 30 marzo | 1966 | 4 dicembre | 1974 |
+| [tab]Martinica | 30 marzo | 1966 | 4 dicembre | 1974 |
+| [tab]Mayotte | 30 marzo | 1966 | 4 dicembre | 1974 |
+| [tab]Nuova Caledonia | 30 marzo | 1966 | 4 dicembre | 1974 |
+| [tab]Polinesia francese | 30 marzo | 1966 | 4 dicembre | 1974 |
+| [tab]Riunione | 30 marzo | 1966 | 4 dicembre | 1974 |
+| [tab]Saint Barthélemy | 30 marzo | 1966 | 4 dicembre | 1974 |
+| [tab]Saint Martin | 30 marzo | 1966 | 4 dicembre | 1974 |
+| [tab]St. Pierre e Miquelon | 30 marzo | 1966 | 4 dicembre | 1974 |
+| [tab]Territori australi e <br>antartici francesi | 30 marzo | 1966 | 4 dicembre | 1974 |
 | Germania* | 1° ottobre | 1975 | 1° gennaio | 1976 |
 | Italia | 3 febbraio | 1976 | 3 maggio | 1976 |
 | Norvegia* | 9 luglio | 1973 | 4 dicembre | 1974 |
@@ -265,7 +277,9 @@ II
 | Spagna | 27 luglio | 1966 | 4 dicembre | 1974 |
 | Svezia | 3 aprile | 1968 | 4 dicembre | 1974 |
 | Svizzera | 11 marzo | 2009 | 1° gennaio | 2022 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese ed in inglese si possono consultare sul sito internet del Governo belga: http://diplomatie.belgium.be/fr/traites o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> La Convenzione complementare e il Protocollo addizionale non si applicano alle Isole Faeröer.[tab] |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Agenzia per l’energia nucleare dell’OCSE (NEA): www.oecd-nea.org > Topics > Nuclear Law > Nuclear liability > the 1960 Paris Convention on Third Party Liability in the Field of Nuclear Energy > Resources, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. complementare e il Prot. addizionale non si applicano alle Isole Faeröer.[tab] |  |  |  |  |
+
+# Campi di applicazione dell’11 gennaio 2022:
 
 # Protocollo di modifica del 16 novembre 1982 della Convenzione complementare del 31 gennaio 1963
 
@@ -314,3 +328,4 @@ II
 [^4]: RS 0.732.44
 [^5]: L’art. 4 è stato soppresso dal Prot. del 12 feb. 2004.
 [^6]: RS 0.732.021
+[^7]: RU 2022 45, 329. Una versione aggiornata del campo d’applicazione è pubblicata sulla piattaforma di pubblicazione del diritto federale «Fedlex» all’indirizzo seguente: www.fedlex.admin.ch/it/treaty
