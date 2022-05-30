@@ -4,8 +4,8 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Abkommen vom 15. August 1996 zur Erhaltung der afrikanisch-eurasischen wandernden Wasservögel (mit Anhängen)"
 lang: "de"
-version: "2019-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20190702/de/xml/fedlex-data-admin-ch-eli-cc-2004-420-20190702-de-xml-1.xml"
+version: "2022-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20220531/de/xml/fedlex-data-admin-ch-eli-cc-2004-420-20220531-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Schweiz unterzeichnet am 15. Oktober 1996[^1]
 
 In Kraft getreten für die Schweiz am 1. November 1999
 
-(Stand am 2. Juli 2019)
+(Stand am 31. Mai 2022)
 
 Die Vertragsparteien –
 
@@ -866,7 +866,7 @@ Bemerkungen
 
 | Bestände | A | B | C |
 |---|---|---|---|
-| Familie ANATIDAE (Entenverwandte) |  |  |  |
+| **Familie ANATIDAE (Entenverwandte)** |  |  |  |
 | *Dendrocygna viduata* (Witwenpfeifgans (-ente)) |  |  |  |
 | – Westafrika (von Senegal bis Tschad) |  |  | 1 |
 | – Ostafrika und südliches Afrika |  |  | 1 |
@@ -1057,7 +1057,7 @@ Bemerkungen
 | – Nordwesteuropa |  |  | 1 |
 | – W-Sibirien und NO-Europa/Schwarzes Meer und Mittelmeer |  |  | 1 |
 | – Westsibirien/SW-Asien und NO-Afrika |  | 2c |  |
-| Familie PODICIPEDIDAE (Lappentaucher) |  |  |  |
+| **Familie PODICIPEDIDAE (Lappentaucher)** |  |  |  |
 | *Tachybaptus ruficollis ruficollis* (Zwergtaucher) |  |  |  |
 | – Europa und Nordwestafrika |  |  | 1 |
 | *Podiceps grisegena grisegena* (Rothalstaucher) |  |  |  |
@@ -1080,7 +1080,7 @@ Bemerkungen
 | – Westasien/Südwest- und Südasien | 3c |  |  |
 | *Podiceps nigricollis gurneyi* (Schwarzhalstaucher) |  |  |  |
 | – Südliches Afrika | 2 |  |  |
-| Familie PHOENICOPTERIDAE (Flamingos) |  |  |  |
+| **Familie PHOENICOPTERIDAE (Flamingos)** |  |  |  |
 | *Phoenicopterus roseus* (Rosaflamingo) |  |  |  |
 | – Westafrika | 3a |  |  |
 | – Ostafrika | 3a/3c |  |  |
@@ -1092,7 +1092,7 @@ Bemerkungen
 | – Westafrika | 3a |  |  |
 | – Ostafrika | (3c) |  |  |
 | – Südliches Afrika (bis Madagaskar) | 4 |  |  |
-| Familie PHAETHONTIDAE (Tropikvögel) |  |  |  |
+| **Familie PHAETHONTIDAE (Tropikvögel)** |  |  |  |
 | *Phaethon aethereus aethereus* (Rotschnabel-Tropikvogel) |  |  |  |
 | – Südatlantik | 1c |  |  |
 | *Phaethon aethereus indicus* (Rotschnabel-Tropikvogel) |  |  |  |
@@ -1101,7 +1101,7 @@ Bemerkungen
 | – Indischer Ozean |  | 1 |  |
 | *Phaethon lepturus lepturus* (Weissschwanz-Tropikvogel) |  |  |  |
 | – Westlicher Indischer Ozean |  | 1 |  |
-| Familie RALLIDAE (Rallen) |  |  |  |
+| **Familie RALLIDAE (Rallen)** |  |  |  |
 | *Sarothrura elegans reichenovi* (Tropfenralle) |  |  |  |
 | – S-Westafrika bis Zentralafrika |  |  | (1) |
 | *Sarothrura elegans elegans* (Tropfenralle) |  |  |  |
@@ -1145,7 +1145,7 @@ Bemerkungen
 | – Nordwesteuropa (Wi) |  | 2c |  |
 | – Schwarzes Meer und Mittelmeer (Wi) |  |  | 1 |
 | – Südwestasien (Wi) |  |  | (1) |
-| Familie GRUIDAE (Kraniche) |  |  |  |
+| **Familie GRUIDAE (Kraniche)** |  |  |  |
 | *Balearica regulorum regulorum* (Südafrikanischer Kronenkranich) |  |  |  |
 | – Südliches Afrika (nördlich von Angola und S‑Simbabwe) | 1b/1c |  |  |
 | *Balearica regulorum gibbericeps* (Südafrikanischer Kronenkranich) |  |  |  |
@@ -1171,7 +1171,7 @@ Bemerkungen
 | – Westsibirien/Südasien |  | (1) |  |
 | *Grus grus archibaldi* (Kranich) |  |  |  |
 | – Türkei und Georgien (Br) | 1c |  |  |
-| Familie GAVIIDAE (Seetaucher) |  |  |  |
+| **Familie GAVIIDAE (Seetaucher)** |  |  |  |
 | *Gavia stellata* (Sterntaucher) |  |  |  |
 | – Nordwesteuropa (Wi) |  |  | (1) |
 | – Kaspisches Meer, Schwarzes Meer und östliches Mittelmeer (Wi) | 1c |  |  |
@@ -1182,10 +1182,10 @@ Bemerkungen
 | – Europa (Wi) | 1c |  |  |
 | *Gavia adamsii* (Gelbschnabeltaucher) |  |  |  |
 | – Nordeuropa (Wi) | 1c |  |  |
-| Familie SPHENISCIDAE (Pinguine) |  |  |  |
+| **Familie SPHENISCIDAE (Pinguine)** |  |  |  |
 | *Spheniscus demersus* (Brillenpinguin) |  |  |  |
 | – Südliches Afrika | 1b/3c |  |  |
-| Familie CICONIIDAE (Störche) |  |  |  |
+| **Familie CICONIIDAE (Störche)** |  |  |  |
 | *Leptoptilos crumenifer* (Marabu) |  |  |  |
 | – Subsahara-Afrika |  |  | 1 |
 | *Mycteria ibis* (Nimmersatt) |  |  |  |
@@ -1205,7 +1205,7 @@ Bemerkungen
 | – Westliches Europa und Nordwestafrika/Subsahara-Afrika |  | 2b |  |
 | – Mittel- und Osteuropa/Subsahara-Afrika |  |  | 1 |
 | – Westasien/Südwestasien | 3c |  |  |
-| Familie THRESKIORNITHIDAE (Ibisse) |  |  |  |
+| **Familie THRESKIORNITHIDAE (Ibisse)** |  |  |  |
 | *Platalea alba* (Afrikanischer Löffler/Rosenfusslöffler) |  |  |  |
 | [tab]Subsahara-Afrika |  | 1 |  |
 | *Platalea leucorodia leucorodia* (Löffler) |  |  |  |
@@ -1226,7 +1226,7 @@ Bemerkungen
 | – Subsahara-Afrika (Br) |  | 1 |  |
 | – Schwarzes Meer und Mittelmeer/Westafrika |  | 1 |  |
 | – Südwestasien/Ostafrika |  | (1) |  |
-| Familie ARDEIDAE (Reiher) |  |  |  |
+| **Familie ARDEIDAE (Reiher)** |  |  |  |
 | *Botaurus stellaris stellaris* (Rohrdommel) |  |  |  |
 | – W-Europa, NW-Afrika (Br) | 1c |  |  |
 | – Mittel- und O-Europa, Schwarzes Meer und östliches Mittelmeer (Br) |  |  | 1 |
@@ -1297,10 +1297,10 @@ Bemerkungen
 | – Südwestasien und Südasien | 2 |  |  |
 | *Egretta gularis dimorpha* (Küstenreiher) |  |  |  |
 | – Küste Ostafrikas | 2 |  |  |
-| Familie BALAENICIPITIDAE (Schuhschnabel) |  |  |  |
+| **Familie BALAENICIPITIDAE (Schuhschnabel)** |  |  |  |
 | *Balaeniceps rex* (Schuhschnabel) |  |  |  |
 | – Tropisches Zentralafrika | 1b/1c |  |  |
-| Familie PELECANIDAE (Pelikane) |  |  |  |
+| **Familie PELECANIDAE (Pelikane)** |  |  |  |
 | *Pelecanus crispus* (Krauskopfpelikan) |  |  |  |
 | – Schwarzes Meer und Mittelmeer (Wi) | 1a/1c |  |  |
 | – Südwestasien und Südasien (Wi) | 1a/2 |  |  |
@@ -1311,19 +1311,19 @@ Bemerkungen
 | – Westafrika |  | 1 |  |
 | – Ostafrika |  | 2c |  |
 | – Europa und Westasien (Br) | 1a |  |  |
-| Familie FREGATIDAE (Fregattvögel) |  |  |  |
+| **Familie FREGATIDAE (Fregattvögel)** |  |  |  |
 | *Fregata ariel iredalei* (Arielfregattvogel) |  |  |  |
 | – Westlicher Indischer Ozean | 2 |  |  |
 | *Fregata minor aldabrensis* (Bindenfregattvogel) |  |  |  |
 | – Westlicher Indischer Ozean | 2 |  |  |
-| Familie SULIDAE (Tölpel) |  |  |  |
+| **Familie SULIDAE (Tölpel)** |  |  |  |
 | *Morus bassanus* (Basstölpel) |  |  |  |
 | – Nordatlantik |  |  | 1 |
 | *Morus capensis* (Kaptölpel) |  |  |  |
 | – Südliches Afrika | 1b |  |  |
 | *Sula dactylatra melanops* (Maskentölpel) |  |  |  |
 | – Westlicher Indischer Ozean | 3c |  |  |
-| Familie PHALACROCORACIDAE (Kormorane) |  |  |  |
+| **Familie PHALACROCORACIDAE (Kormorane)** |  |  |  |
 | *Microcarbo coronatus* (Wahlberg-Scharbe) |  |  |  |
 | – Küste Südwestafrikas | 1c |  |  |
 | *Microcarbo pygmaeus* (Zwergscharbe) |  |  |  |
@@ -1348,23 +1348,23 @@ Bemerkungen
 | – Golf von Aden, Sokotra, Arabisches Meer | 1b |  |  |
 | *Phalacrocorax neglectus* (Küstenscharbe) |  |  |  |
 | – Küste Südwestafrikas | 1b/2 |  |  |
-| Familie BURHINIDAE (Triele) |  |  |  |
+| **Familie BURHINIDAE (Triele)** |  |  |  |
 | *Burhinus senegalensis* (Senegaltriel) |  |  |  |
 | – Westafrika |  | 1 |  |
 | – Nordost- und Ostafrika | (3c) |  |  |
-| Familie PLUVIANIDAE (Krokodilwächter) |  |  |  |
+| **Familie PLUVIANIDAE (Krokodilwächter)** |  |  |  |
 | *Pluvianus aegyptius* (Krokodilwächter) |  |  |  |
 | – Westafrika |  | (1) |  |
 | – Ostafrika | 1c |  |  |
 | – Unteres Kongobecken | 1c |  |  |
-| Familie HAEMATOPODIDAE (Austernfischer) |  |  |  |
+| **Familie HAEMATOPODIDAE (Austernfischer)** |  |  |  |
 | *Haematopus moquini* (Schwarzer Austernfischer) |  |  |  |
 | – Küste des südlichen Afrikas | 1c |  |  |
 | *Haematopus ostralegus ostralegus* (Austernfischer) |  |  |  |
 | – Europa/Süd- und Westeuropa sowie NW-Afrika | 4 |  |  |
 | *Haematopus ostralegus longipes* (Austernfischer) |  |  |  |
 | – SO-Europa und W-Asien/SW-Asien und NO‑Afrika | 4 |  |  |
-| Familie RECURVIROSTRIDAE (Säbelschnäblerverwandte) |  |  |  |
+| **Familie RECURVIROSTRIDAE (Säbelschnäblerverwandte)** |  |  |  |
 | *Recurvirostra avosetta* (Säbelschnäbler) |  |  |  |
 | – Südliches Afrika | 2 |  |  |
 | – Ostafrika |  | (1) |  |
@@ -1377,7 +1377,7 @@ Bemerkungen
 | – SW-Europa und Nordwestafrika/Westafrika |  |  | 1 |
 | – Mitteleuropa und östliches Mittelmeer/<br>N‑Zentralafrika |  | 1 |  |
 | – W-, Zentral- und SW-Asien/SW-Asien und NO‑Afrika |  | (1) |  |
-| Familie CHARADRIIDAE (Regenpfeiferverwandte) |  |  |  |
+| **Familie CHARADRIIDAE (Regenpfeiferverwandte)** |  |  |  |
 | *Pluvialis squatarola squatarola* (Kiebitzregenpfeifer) |  |  |  |
 | – W-Sibirien /W-Europa und W-Afrika |  |  | 1 |
 | – Mittel- und Ostsibirien/SW-Asien und südliches Afrika |  | 1 |  |
@@ -1457,7 +1457,7 @@ Bemerkungen
 | – SW-Asien/SW-Asien und NO-Afrika |  |  |  |
 | – Zentralasiatische Republiken/Südasien |  |  |  |
 | – Zentral- & SW-Asien/NO-Afrika, SW- & S‑Asien |  | 1 |  |
-| Familie SCOLOPACIDAE (Schnepfenverwandte) |  |  |  |
+| **Familie SCOLOPACIDAE (Schnepfenverwandte)** |  |  |  |
 | *Numenius phaeopus phaeopus* (Regenbrachvogel) |  |  |  |
 | – Nordeuropa/Westafrika |  |  | (1) |
 | – Westsibirien/südliches Afrika und Ostafrika |  |  | (1) |
@@ -1574,10 +1574,10 @@ Bemerkungen
 | *Tringa stagnatilis* (Teichwasserläufer) |  |  |  |
 | – Osteuropa/West- und Zentralafrika |  | (1) |  |
 | – Westasien/SW-Asien, Ostafrika und südliches Afrika |  | 1 |  |
-| Familie DROMADIDAE (Reihenläufer) |  |  |  |
+| **Familie DROMADIDAE (Reihenläufer)** |  |  |  |
 | *Dromas ardeola* (Reiherläufer) |  |  |  |
 | – Nordwestlicher Indischer Ozean, Rotes Meer und Golf |  | 1 |  |
-| Familie GLAREOLIDAE (Brachschwalbenverwandte) |  |  |  |
+| **Familie GLAREOLIDAE (Brachschwalbenverwandte)** |  |  |  |
 | *Glareola pratincola pratincola* (Rotflügelbrachschwalbe) |  |  |  |
 | – Westeuropa und NW-Afrika/Westafrika |  | 1 |  |
 | – Schwarzes Meer und O-Mittelmeer/östliche Sahelzone | 2 |  |  |
@@ -1592,7 +1592,7 @@ Bemerkungen
 | – Westafrika |  |  | 1 |
 | *Glareola cinerea* (Weissachselbrachschwalbe) |  |  |  |
 | – SO-Westafrika und Zentralafrika | (2) |  |  |
-| Familie LARIDAE (Möwen, Seeschwalben) |  |  |  |
+| **Familie LARIDAE (Möwen, Seeschwalben)** |  |  |  |
 | *Anous stolidus plumbeigularis* (Noddiseeschwalbe) |  |  |  |
 | – Rotes Meer und Golf von Aden |  |  | 1 |
 | *Anous tenuirostris tenuirostris* (Kleine Noddiseeschwalbe/Schlankschnabelnoddi) |  |  |  |
@@ -1743,12 +1743,12 @@ Bemerkungen
 | – Rotes Meer und Nordostafrika | 2 |  |  |
 | *Thalasseus bergii thalassinus* (Eilseeschwalbe) |  |  |  |
 | – Ostafrika und Seychellen | 1c |  |  |
-| Familie STERCORARIIDAE (Raubmöwen) |  |  |  |
+| **Familie STERCORARIIDAE (Raubmöwen)** |  |  |  |
 | *Stercorarius longicaudus longicaudus* (Kleine Raubmöwe) |  |  |  |
 | – N-Europa & W-Sibirien/S-Atlantik | [tab] | [tab] | [tab]1 |
 | *Catharacta skua* (Grosse Raubmöwe) |  |  |  |
 | – N-Europa / N-Atlantik | [tab] | [tab]1 | [tab] |
-| Familie ALCIDAE (Alken) |  |  |  |
+| **Familie ALCIDAE (Alken)** |  |  |  |
 | *Fratercula arctica* (Papageitaucher) |  |  |  |
 | – Von Hudson Bay und Maine ostwärts bis S‑Grönland, Island, Bäreninsel, Norwegen bis S‑Nowaja Semlja | 1b |  |  |
 | – NO-Kanada, N-Grönland bis Jan Mayen, Spitzbergen, N-Nowaja Semlja | 1b |  |  |
@@ -1778,7 +1778,7 @@ Bemerkungen
 | *Uria aalge hyperborea* (Trottellumme) |  |  |  |
 | – Spitzbergen, von N-Norwegen bis Nowaja Semlja |  |  | 1 |
 
-Geltungsbereich am 21. März 2019
+Geltungsbereich am 31. Mai 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1786,6 +1786,7 @@ Geltungsbereich am 21. März 2019
 | Albanien | 20. Juni | 2001 B | 1. September | 2001 |
 | Algerien | 4. Juli | 2006 B | 1. Oktober | 2006 |
 | Äquatorialguinea | 3. Oktober | 2002 B | 1. Januar | 2003 |
+| Armenien | 9. April | 2020 B | 1. Juli | 2020 |
 | Äthiopien | 3. November | 2009 B | 1. Februar | 2010 |
 | Belarus* | 15. Januar | 2016 B | 1. April | 2016 |
 | Belgien | 3. März | 2006 | 1. Juni | 2006 |
@@ -1800,7 +1801,7 @@ Geltungsbereich am 21. März 2019
 | Dschibuti | 31. Dezember | 2003 B | 1. März | 2004 |
 | Estland* | 1. August | 2008 B | 1. November | 2008 |
 | Eswatini | 23. Oktober | 2012 B | 1. Januar | 2013 |
-| Europäische Union | 27. Juli | 2005 | 1. Oktober | 2005 |
+| Europäische Union (EU)* | 27. Juli | 2005 | 1. Oktober | 2005 |
 | Finnland* | 29. Oktober | 1999 | 1. Januar | 2000 |
 | Frankreich | 30. September | 2003 | 1. Dezember | 2003 |
 | Gabun | 10. September | 2012 B | 1. Dezember | 2012 |
@@ -1823,6 +1824,7 @@ Geltungsbereich am 21. März 2019
 | Litauen | 23. August | 2004 B | 1. November | 2004 |
 | Luxemburg | 12. September | 2003 | 1. Dezember | 2003 |
 | Madagaskar | 12. Oktober | 2006 B | 1. Januar | 2007 |
+| Malawi | 25. Juni | 2019 B | 1. September | 2019 |
 | Mali | 18. Oktober | 1999 | 1. Januar | 2000 |
 | Marokko | 24. September | 2012 | 1. Dezember | 2012 |
 | Mauretanien | 25. Februar | 2015 B | 1. Mai | 2015 |
@@ -1854,6 +1856,7 @@ Geltungsbereich am 21. März 2019
 | Tschad | 1. August | 2011 B | 1. November | 2011 |
 | Tschechische Republik* | 23. Juni | 2006 B | 1. September | 2006 |
 | Tunesien | 26. April | 2005 B | 1. Juli | 2005 |
+| Turkmenistan | 27. Oktober | 2020 B | 1. Januar | 2021 |
 | Uganda | 22. September | 2000 B | 1. Dezember | 2000 |
 | Ukraine | 18. Oktober | 2002 | 1. Januar | 2003 |
 | Ungarn* | 17. Dezember | 2002 B | 1. März | 2003 |
@@ -1867,7 +1870,7 @@ Geltungsbereich am 21. März 2019
 | Zentralafrikanische Republik | 15. Oktober | 2018 B | 1. Januar | 2019 |
 | Zypern | 19. Juni | 2008 B | 1. September | 2008 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite des Aussenministeriums der Niederlande https://treatydatabase.overheid.nl/ eingesehen oder bei der Direktion für Völkerrecht, <br>Sektion Staatsverträge, 3003 Bern (in Französisch und Englisch) bezogen werden. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Aussenministeriums der Niederlande https://treatydatabase.overheid.nl/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 | <sup>a</sup> Mit einem Vorbehalt betreffend Grönland. |  |  |  |  |
 
 [^1]: Ohne Ratifikationsvorbehalt.

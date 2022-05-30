@@ -4,8 +4,8 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Accordo del 15 agosto 1996 sulla conservazione degli uccelli acquatici migratori dell'Africa-Eurasia (con allegati)"
 lang: "it"
-version: "2019-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20190702/it/xml/fedlex-data-admin-ch-eli-cc-2004-420-20190702-it-xml-1.xml"
+version: "2022-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20220531/it/xml/fedlex-data-admin-ch-eli-cc-2004-420-20220531-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ Traduzione
 
 Accordo<br>sulla conservazione degli uccelli acquatici migratori<br>dell’Africa-Eurasia
 
-Concluso all’Aia il 15 agosto 1996
+Concluso all’Aia il 15 agosto 1996<br>Firmato dalla Svizzera il 15 ottobre 1996[^1]<br>Entrato in vigore per la Svizzera il 1° novembre 1999
 
-Firmato dalla Svizzera il 15 ottobre 1996[^1]
-
-Entrato in vigore per la Svizzera il 1° novembre 1999
-
-(Stato 2 luglio 2019)
+(Stato 31 maggio 2022)
 
 Le Parti contraenti
 
@@ -870,7 +866,7 @@ Note
 
 | Popolazioni | A | B | C |
 |---|---|---|---|
-| Famiglia ANATIDAE (Anatre, oche, cigni) |  |  |  |
+| **Famiglia ANATIDAE (Anatre, oche, cigni)** |  |  |  |
 | *Dendrocygna viduata* (Anatra fischiatrice facciabianca) |  |  |  |
 | – Africa O (dal Senegal al Ciad) |  |  | 1 |
 | – Africa E e S |  |  | 1 |
@@ -1061,7 +1057,7 @@ Note
 | – Europa NO |  |  | 1 |
 | – Siberia O ed Europa NE/Mar Nero e Mediterraneo |  |  | 1 |
 | – Siberia O/Asia SO e Africa NE |  | 2c |  |
-| Famiglia PODICIPEDIDAE (Svassi) |  |  |  |
+| **Famiglia****PODICIPEDIDAE****(Svassi)** |  |  |  |
 | *Tachybaptus ruficollis ruficollis* (Tuffetto) |  |  |  |
 | – Europa e Africa NO |  |  | 1 |
 | *Podiceps grisegena grisegena* (Svasso collorosso) |  |  |  |
@@ -1084,7 +1080,7 @@ Note
 | – Asia O/Asia SO e S | 3c |  |  |
 | *Podiceps nigricollis gurneyi* (Svasso piccolo) |  |  |  |
 | – Africa S | 2 |  |  |
-| Famiglia PHOENICOPTERIDAE (Fenicotteri) |  |  |  |
+| **Famiglia****PHOENICOPTERIDAE (Fenicotteri)** |  |  |  |
 | *Phoenicopterus roseus* (Fenicottero) |  |  |  |
 | – Africa O | 3a |  |  |
 | – Africa E | 3a/3c |  |  |
@@ -1096,7 +1092,7 @@ Note
 | – Africa O | 3a |  |  |
 | – Africa E | (3c) |  |  |
 | – Africa S (fino al Madagascar) | 4 |  |  |
-| Famiglia PHAETHONTIDAE (Fetonti) |  |  |  |
+| **Famiglia****PHAETHONTIDAE****(Fetonti)** |  |  |  |
 | *Phaethon aetherus aethereus* (Fetonte beccorosso) |  |  |  |
 | – Atlantico S | 1c |  |  |
 | *Phaethon aetherus indicus* (Fetonte beccorosso) |  |  |  |
@@ -1105,7 +1101,7 @@ Note
 | – Oceano Indiano |  | 1 |  |
 | *Phaethon lepturus lepturus* (Fetonte codabianca) |  |  |  |
 | – Oceano Indiano O |  | 1 |  |
-| Famiglia RALLIDAE (Rallidi, folaga, gallinella d’acqua e simili) |  |  |  |
+| **Famiglia RALLIDAE (Rallidi, folaga, gallinella d’acqua e simili)** |  |  |  |
 | *Sarothrura elegans reichenovi* (Schiribilla macchiefulve) |  |  |  |
 | – dall’Africa SO all’Africa centrale |  |  | (1) |
 | *Sarothrura elegans elegans* (Schiribilla macchiefulve) |  |  |  |
@@ -1149,7 +1145,7 @@ Note
 | – Europa NO (svern) |  | 2c |  |
 | – Mar Nero e Mediterraneo (svern) |  |  | 1 |
 | – Asia SO (svern) |  |  | (1) |
-| Famiglia GRUIDAE (Gru) |  |  |  |
+| **Famiglia GRUIDAE (Gru)** |  |  |  |
 | *Balearica regulorum regulorum* (Gru coronata grigia) |  |  |  |
 | – Africa S (a N di Angola e Zimbabwe S) | 1b/1c |  |  |
 | *Balearica regulorum gibbericeps* (Gru coronata grigia) |  |  |  |
@@ -1175,7 +1171,7 @@ Note
 | – Siberia O/Asia S |  | (1) |  |
 | *Grus grus archibaldi* (Gru) |  |  |  |
 | [tab]Turchia e Georgia (rip) | 1c |  |  |
-| Famiglia GAVIIDAE (Strolaghe) |  |  |  |
+| **Famiglia GAVIIDAE (Strolaghe)** |  |  |  |
 | *Gavia stellata* (Strolaga minore) |  |  |  |
 | – Europa NO (svern) |  |  | (1) |
 | – Mar Caspio, Mar Nero e Mediterraneo E (svern) | 1c |  |  |
@@ -1186,10 +1182,10 @@ Note
 | – Europa (svern) | 1c |  |  |
 | *Gavia adamsii* (Strolaga beccogiallo) |  |  |  |
 | – Europa N (svern) | 1c |  |  |
-| Famiglia SPHENISCIDAE (Pinguini) |  |  |  |
+| **Famiglia SPHENISCIDAE (Pinguini)** |  |  |  |
 | *Spheniscus demersus* (Pinguino africano; pinguino del Capo) |  |  |  |
 | – Africa S | 1b/3c |  |  |
-| Famiglia CICONIIDAE (Cigogne) |  |  |  |
+| **Famiglia CICONIIDAE (Cigogne)** |  |  |  |
 | *Leptoptilos crumenifer* (Marabù africano) |  |  |  |
 | – Africa subsahariana |  |  | 1 |
 | *Mycteria ibis* (Tantalo africano) |  |  |  |
@@ -1209,7 +1205,7 @@ Note
 | – Europa O e Africa NO/Africa subsahariana |  | 2b |  |
 | – Europa centrale ed E/Africa subsahariana |  |  | 1 |
 | – Asia O/Asia SO | 3c |  |  |
-| Famiglia THRESKIORNITHIDAE (Ibis, Spatole) |  |  |  |
+| **Famiglia THRESKIORNITHIDAE (Ibis, Spatole)** |  |  |  |
 | *Platalea alba* (Spatola bianca) |  |  |  |
 | – Africa subsahariana |  | 1 |  |
 | *Platalea leucorodia leucorodia* (Spatola) |  |  |  |
@@ -1230,7 +1226,7 @@ Note
 | – Africa subsahariana (rip) |  | 1 |  |
 | – Mar Nero e Mediterraneo/Africa O |  | 1 |  |
 | – Asia SO/Africa E |  | (1) |  |
-| Famiglia ARDEIDAE (Aironi, tarabusi, nitticore) |  |  |  |
+| **Famiglia ARDEIDAE (Aironi, tarabusi, nitticore)** |  |  |  |
 | *Botaurus stellaris stellaris* (Tarabuso) |  |  |  |
 | – Europa O, Africa NO (rip) | 1c |  |  |
 | – Europa centrale ed E/Mar Nero e Mediterraneo E (rip) |  |  | 1 |
@@ -1301,10 +1297,10 @@ Note
 | – Asia SO e Asia S | 2 |  |  |
 | *Egretta gularis dimorpha* (Airone schistaceo) |  |  |  |
 | – Africa costiera E | 2 |  |  |
-| Famiglia BALAENICIPITIDAE (Becco a scarpa) |  |  |  |
+| **Famiglia BALAENICIPITIDAE (Becco a scarpa)** |  |  |  |
 | *Balaeniceps rex* (Becco a scarpa) |  |  |  |
 | – Africa centro-tropicale | 1b/1c |  |  |
-| Famiglia PELECANIDAE (Pellicani) |  |  |  |
+| **Famiglia PELECANIDAE (Pellicani)** |  |  |  |
 | *Pelecanus crispus*(Pellicano riccio) |  |  |  |
 | – Mar Nero e Mediterraneo (svern) | 1a/1c |  |  |
 | – Asia SO e Asia S (svern) | 1a/2 |  |  |
@@ -1315,19 +1311,19 @@ Note
 | – Africa O |  | 1 |  |
 | – Africa E |  | 2c |  |
 | – Europa e Asia O (rip) | 1a |  |  |
-| Famiglia FREGATIDAE (Fregate) |  |  |  |
+| **Famiglia FREGATIDAE (Fregate)** |  |  |  |
 | *Fregata ariel iredalei* (Fregata ariel) |  |  |  |
 | – Oceano Indiano O | 2 |  |  |
 | *Fregata minor aldabrensis* (Fregata minore) |  |  |  |
 | – Oceano Indiano O | 2 |  |  |
-| Famiglia SULIDAE (Sule) |  |  |  |
+| **Famiglia SULIDAE (Sule)** |  |  |  |
 | *Morus bassanus* (Sula settentrionale; sula bassana) |  |  |  |
 | – Atlantico N |  |  | 1 |
 | *Morus capensis* (Sula del Capo) |  |  |  |
 | – Africa S | 1b |  |  |
 | *Sula dactylatra melanops* (Sula mascherata) |  |  |  |
 | – Oceano Indiano O | 3c |  |  |
-| Famiglia PHALACROCORACIDAE (Cormorani) |  |  |  |
+| **Famiglia PHALACROCORACIDAE (Cormorani)** |  |  |  |
 | *Microcarbo coronatus* (Cormorano coronato) |  |  |  |
 | – Africa costiera SO | 1c |  |  |
 | *Microcarbo pygmaeus* (Marangone minore) |  |  |  |
@@ -1352,23 +1348,23 @@ Note
 | – Golfo di Aden, Socotra, Mare Arabico | 1b |  |  |
 | *Phalacrocorax neglectus* (Cormorano di riva africano) |  |  |  |
 | – Africa costiera SO | 1b/2 |  |  |
-| Famiglia BURHINIDAE (Occhioni) |  |  |  |
+| **Famiglia BURHINIDAE (Occhioni)** |  |  |  |
 | *Burhinus senegalensis* (Occhione del Senegal) |  |  |  |
 | – Africa O |  | 1 |  |
 | – Africa NE ed E | (3c) |  |  |
-| Famiglia PLUVIANIDAE (Guardiano dei coccodrilli) |  |  |  |
+| **Famiglia PLUVIANIDAE (Guardiano dei coccodrilli)** |  |  |  |
 | *Pluvianus aegyptius* (Guardiano dei coccodrilli) |  |  |  |
 | – Africa O |  | (1) |  |
 | – Africa E | 1c |  |  |
 | – Bacino inferiore del Congo | 1c |  |  |
-| Famiglia HAEMATOPODIDAE (Beccacce di mare) |  |  |  |
+| **Famiglia HAEMATOPODIDAE (Beccacce di mare)** |  |  |  |
 | *Haematopus moquini* (Beccaccia di mare nera africana) |  |  |  |
 | – Africa costiera S | 1c |  |  |
 | *Haematopus ostralegus ostralegus* (Beccaccia di mare) |  |  |  |
 | – Europa/Europa S e O e Africa NO | 4 |  |  |
 | *Haematopus ostralegus longipes* (Beccaccia di mare) |  |  |  |
 | – Europa SE e Asia O/Asia SO e Africa NE | 4 |  |  |
-| Famiglia RECURVIROSTRIDAE (Avocette, Cavaliere d’Italia) |  |  |  |
+| **Famiglia RECURVIROSTRIDAE (Avocette, Cavaliere d’Italia)** |  |  |  |
 | *Recurvirostra avosetta* (Avocetta) |  |  |  |
 | – Africa S | 2 |  |  |
 | – Africa E |  | (1) |  |
@@ -1381,7 +1377,7 @@ Note
 | – Europa SO e Africa NO/Africa O |  |  | 1 |
 | – Europa centrale e Mediterraneo E/Africa centrale, Africa N |  | 1 |  |
 | – Asia O, centrale e SO/Asia SO e Africa NE |  | (1) |  |
-| Famiglia CHARADRIIDAE (Pivieri, pavoncelle) |  |  |  |
+| **Famiglia CHARADRIIDAE (Pivieri, pavoncelle)** |  |  |  |
 | *Pluvialis squatarola squatarola* (Pivieressa) |  |  |  |
 | – Siberia O/Europa O e Africa O |  |  | 1 |
 | – Siberia E e centrale/Asia SO, Africa E e S |  | 1 |  |
@@ -1459,7 +1455,7 @@ Note
 | – Asia centrale/S, Asia SO, Africa NE | 1a/1b/2 |  |  |
 | *Vanellus leucurus* (Pavoncella codabianca) |  |  |  |
 | – Asia centrale & Asia SO/Africa NE, Asia SO & S |  | 1 |  |
-| Famiglia SCOLOPACIDAE (Beccacce, beccaccini, piovanelli, falaropi e affini) |  |  |  |
+| **Famiglia SCOLOPACIDAE (Beccacce, beccaccini, piovanelli, falaropi e affini)** |  |  |  |
 | *Numenius phaeopus phaeopus* (Chiurlo piccolo) |  |  |  |
 | – Europa N/Africa O |  |  | (1) |
 | – Siberia O/Africa S ed E |  |  | (1) |
@@ -1576,10 +1572,10 @@ Note
 | *Tringa stagnatilis* (Albastrello) |  |  |  |
 | – Europa E/Africa O e centrale |  | (1) |  |
 | – Asia O/Asia SO, Africa E e S |  | 1 |  |
-| Famiglia DROMADIDAE (Dromas) |  |  |  |
+| **Famiglia DROMADIDAE (Dromas)** |  |  |  |
 | *Dromas ardeola* (Droma) |  |  |  |
 | – Oceano Indiano NO, Mar Rosso e Golfo |  | 1 |  |
-| Famiglia GLAREOLIDAE (Pernici di mare e corrioni) |  |  |  |
+| **Famiglia GLAREOLIDAE (Pernici di mare e corrioni)** |  |  |  |
 | *Glareola pratincola pratincola* (Pernice di mare) |  |  |  |
 | – Europa O e Africa NO/Africa O |  | 1 |  |
 | – Mar Nero e Mediterraneo E/zona E del Sahel | 2 |  |  |
@@ -1594,7 +1590,7 @@ Note
 | – Africa O |  |  | 1 |
 | *Glareola cinerea* (Pernice di mare cenerina) |  |  |  |
 | – Africa occidentale SE e Africa centrale | (2) |  |  |
-| Famiglia LARIDAE (Gabbiani, sterne, becchi a cesoie) |  |  |  |
+| **Famiglia LARIDAE (Gabbiani, sterne, becchi a cesoie)** |  |  |  |
 | *Anous stolidus plumbeigularis* (Sterna stolida bruna) |  |  |  |
 | – Mar Rosso e Golfo di Aden |  |  | 1 |
 | *Anous tenuirostris tenuirostris* (Sterna stolida minore) |  |  |  |
@@ -1745,12 +1741,12 @@ Note
 | – Mar Rosso e Africa NE | 2 |  |  |
 | *Thalasseus bergii thalassinus* (Beccapesci di Berg) |  |  |  |
 | – Africa E e Seychelles | 1c |  |  |
-| Famiglia STERCORARIIDAE (Stercorari) |  |  |  |
+| **Famiglia STERCORARIIDAE (Stercorari)** |  |  |  |
 | *Stercorarius longicaudus longicaudus* (Labbo codalunga) |  |  |  |
 | – Europa N & Siberia O/Atlantico S | [tab] | [tab] | [tab]1 |
 | *Catharacta skua* (Stercorario maggiore) |  |  |  |
 | – Europa N/Atlantico N | [tab] | [tab]1 | [tab] |
-| Famiglia ALCIDAE (Pulcinelle di mare, urie, gazze di mare e affini) |  |  |  |
+| **Famiglia ALCIDAE (Pulcinelle di mare, urie, gazze di mare e affini)** |  |  |  |
 | *Fratercula arctica* (Pulcinella di mare) |  |  |  |
 | – Dalla Baia di Hudson e dal Maine E fino alla Groenlandia S, Islanda, isola di Bear, dalla Norvegia alla Nuova Zemlya S | 1b |  |  |
 | – Canada NE, Groenlandia N fino a Jan Mayen, Svalbard, Nuova Zemlya N | 1b |  |  |
@@ -1780,12 +1776,13 @@ Note
 | *Uria aalge hyperborea* (Uria comune) |  |  |  |
 | – Svalbard, dalla Norvegia N alla Nuova Zemlya |  |  | 1 |
 
-Campo d’applicazione il 21 marzo 2019
+Campo d’applicazione il 31 maggio 2022
 
-| Stati partecipanti | Ratifica Adesione (A) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 20 giugno | 2001 A | 1° settembre | 2001 |
 | Algeria | 4 luglio | 2006 A | 1° ottobre | 2006 |
+| Armenia | 9 aprile | 2020 A | 1° luglio | 2020 |
 | Belarus<sup>*</sup> | 15 gennaio | 2016 A | 1° aprile | 2016 |
 | Belgio | 3 marzo | 2006 | 1° giugno | 2006 |
 | Benin | 26 ottobre | 1999 F | 1° gennaio | 2000 |
@@ -1828,6 +1825,7 @@ Campo d’applicazione il 21 marzo 2019
 | Lussemburgo | 12 settembre | 2003 | 1° dicembre | 2003 |
 | Macedonia del Nord | 1° novembre | 1999 A | 1° febbraio | 2000 |
 | Madagascar | 12 ottobre | 2006 A | 1° gennaio | 2007 |
+| Malawi | 25 giugno | 2019 A | 1° settembre | 2019 |
 | Mali | 18 ottobre | 1999 | 1° gennaio | 2000 |
 | Marocco | 24 settembre | 2012 | 1° dicembre | 2012 |
 | Mauritania | 25 febbraio | 2015 A | 1° maggio | 2015 |
@@ -1862,14 +1860,15 @@ Campo d’applicazione il 21 marzo 2019
 | Tanzania | 31 agosto | 1999 | 1° novembre | 1999 |
 | Togo | 22 marzo | 1999 | 1° novembre | 1999 |
 | Tunisia | 26 aprile | 2005 A | 1° luglio | 2005 |
+| Turkmenistan | 27 ottobre | 2020 A | 1° gennaio | 2021 |
 | Ucraina | 18 ottobre | 2002 | 1° gennaio | 2003 |
 | Uganda | 22 settembre | 2000 A | 1° dicembre | 2000 |
 | Ungheria<sup>*</sup> | 17 dicembre | 2002 A | 1° marzo | 2003 |
-| Unione europea | 27 luglio | 2005 | 1° ottobre | 2005 |
+| Unione europea (UE)<sup>*</sup> | 27 luglio | 2005 | 1° ottobre | 2005 |
 | Uzbekistan | 30 gennaio | 2004 A | 1° aprile | 2004 |
 | Zimbabwe | 8 marzo | 2012 A | 1° giugno | 2012 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, in inglese, possono essere consultati sul sito Internet del Ministero degli Affari esteri dei Paesi Bassi: https://treatydatabase.overheid.nl/ oppure ottenuti (in francese e inglese) presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Con una riserva riguardante la Groenlandia. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup>Con una riserva riguardante la Groenlandia. |  |  |  |  |
 
 [^1]: Senza riserva di ratifica.
 [^2]: RS 0.451.46
