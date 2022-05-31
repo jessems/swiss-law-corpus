@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/66"
 title: "Verordnung vom 16. Dezember 2016 über das Schlachten und die Fleischkontrolle (VSFK)"
 short: "VSFK"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-66-20220101-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2017-66-20220601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Schlachten und die Fleischkontrolle
 
 (VSFK)
 
-vom 16. Dezember 2016 (Stand am 1. Januar 2022)
+vom 16. Dezember 2016 (Stand am 1. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -200,11 +200,13 @@ Ausserhalb von bewilligten Schlachtbetrieben sind zulässig:
 
 ## 2a. Abschnitt:[^25] Hof- und Weidetötung zur Fleischgewinnung
 
-**Art. 9**a
+###### Art. 9a
 
 <sup>1</sup> Die Hoftötung zur Fleischgewinnung ist zulässig für Schlachtvieh, die Weidetötung zur Fleischgewinnung für Tiere der Rindergattung ab vier Monaten und für Gehegewild.
 
-<sup>2</sup> Tierhalterinnen und Tierhalter, die Hof- oder Weidetötungen zur Fleischgewinnung vornehmen wollen, bedürfen einer Bewilligung der zuständigen kantonalen Behörde. Diese wird mit folgenden Auflagen erteilt:
+<sup>2</sup>
+
+Tierhalterinnen und Tierhalter, die Hof- oder Weidetötungen zur Fleischgewinnung vornehmen wollen, bedürfen einer Bewilligung der zuständigen kantonalen Behörde. Diese wird mit folgenden Auflagen erteilt:
 
 - a.
   Die Tierhalterin oder der Tierhalter muss gewährleisten, dass die Anforderungen der Tierschutzgesetzgebung an das Betäuben und das Entbluten der Tiere eingehalten werden; er oder sie muss insbesondere dafür sorgen, dass:
@@ -865,6 +867,8 @@ Die amtliche Tierärztin oder der amtliche Tierarzt kontrolliert regelmässig un
 
 <sup>2</sup> Die Kontrollbefunde sind aufzuzeichnen und zu bewerten. Bei der Kontrolle der Hygiene sind die Ergebnisse der Selbstkontrolle und dokumentierte Systeme wie Zertifizierungen zu berücksichtigen.
 
+<sup>3</sup> Die Kontrollbefunde sind im Informationssystem für Kontrolldaten nach den Artikeln 6–9 der Verordnung vom 23. Oktober 2013[^58] über Informationssysteme im Bereich der Landwirtschaft zu erfassen.[^59]
+
 ###### Art. 56 Weitere Aufgaben
 
 <sup>1</sup>
@@ -888,7 +892,7 @@ Die Kantonstierärztin oder der Kantonstierarzt kann die amtliche Tierärztin od
 
 <sup>1</sup> Die amtliche Tierärztin oder der amtliche Tierarzt muss die Ergebnisse der Schlachttier- und Fleischuntersuchung sowie der weiteren Kontrollen täglich aufzeichnen, diese in einer Statistik zusammenfassen und jährlich einen allgemeinen Bericht über die Tätigkeit zuhanden der Kantonstierärztin oder des Kantonstierarztes erstellen.
 
-<sup>2</sup> Die kantonale Vollzugsbehörde erfasst die Ergebnisse der Schlachttier- und Fleischuntersuchung im Informationssystem über die Ergebnisse der Schlachttier- und Fleischuntersuchungen (Fleko) nach der Verordnung vom 6. Juni 2014[^58] über die Informationssysteme für den öffentlichen Veterinärdienst (ISVet-V) oder lässt sie aus den Systemen der Schlachtbetriebe an Fleko übermitteln. Zu erfassen oder zu übermitteln sind die TVD-Nummern der Schlachtbetriebe sowie die Daten nach Anhang 2*a* Ziffer 2 ISVet-V.[^59]
+<sup>2</sup> Die kantonale Vollzugsbehörde erfasst die Ergebnisse der Schlachttier- und Fleischuntersuchung im Informationssystem für die Ergebnisse der Schlachttier- und Fleischuntersuchungen (Fleko) nach der Verordnung vom 27. April 2022[^60] über Informationssysteme des BLV für die Lebensmittelkette (ISLK-V) oder lässt sie aus den Systemen der Schlachtbetriebe an das Fleko übermitteln. Zu erfassen oder zu übermitteln sind die TVD-Nummern der Schlachtbetriebe sowie die Daten nach Anhang 3 Ziffer 2 ISLK-V.[^61]
 
 <sup>3</sup> Die Unterlagen nach Absatz 1 sind während drei Kalenderjahren aufzubewahren.
 
@@ -928,11 +932,11 @@ Sie oder er stellt dem BLV auf Verlangen zur Verfügung:
 - d. die Bewilligungen nach Artikel 6;
 - e. die Gesundheitsmeldungen.
 
-<sup>4</sup> …[^60]
+<sup>4</sup> …[^62]
 
 # 7. Kapitel: Gebühren
 
-###### Art. 60[^61] Gebühren für die Schlachttier- und Fleischuntersuchung
+###### Art. 60[^63] Gebühren für die Schlachttier- und Fleischuntersuchung
 
 <sup>1</sup> Die Gebühren für die Schlachttier- und Fleischuntersuchung richten sich nach dem Aufwand für die Untersuchung. Es dürfen nur insoweit Gebühren erhoben werden, als sie dem Zweck des LMG dienen.
 
@@ -957,16 +961,15 @@ Sie setzen die Gebühren für die Untersuchung wie folgt fest:
 |---|---|---|
 | a. Tier der Rindergattung, <br>das 8 Monate alt oder älter ist | 7.50 | 12.– |
 | b. Tier der Rindergattung, das jünger ist als 8 Monate | 5.– | 10.– |
-| c. Schaf | 0.30 | 8.- |
-| d. Ziege | 0.30 | 8.- |
-| e. Schwein | 1.50 | 8.- |
-| f. Pferd | 4.50 | 12.- |
-| g. anderes Schlachtvieh | 4.50 | 8.- |
+| c. Schaf | 0.30 | 8.– |
+| d. Ziege | 0.30 | 8.– |
+| e. Schwein | 1.50 | 8.– |
+| f. Pferd | 4.50 | 12.– |
+| g. anderes Schlachtvieh | 4.50 | 8.– |
 | h. Hausgeflügel, Hauskaninchen | 0.01 | 0.20 |
-| i. Gehegewild | 0.75 | 8.- |
-| [tab] |  |  |
+| i. Gehegewild | 0.75 | 8.– |
 | j. Federwild, Hase | 0.01 | 0.20 |
-| k. anderes Wild | 0.50 | 8.- |
+| k. anderes Wild | 0.50 | 8.– |
 
 <sup>5</sup> Pro Kilogramm Fleisch nach Abschluss der Schlachtung beträgt die Gebühr für die Untersuchung unabhängig von der Tierart zwischen drei und zehn Rappen pro Kilogramm.
 
@@ -977,7 +980,7 @@ Nach Zeitaufwand beträgt die Gebühr für die Untersuchung unabhängig von der 
 - a. zwischen 100 und 160 Franken pro Stunde für die Tätigkeiten der amtlichen Tierärztinnen und Tierärzte;
 - b. zwischen 60 und 100 Franken pro Stunden für die Tätigkeiten der amtlichen Fachassistentinnen und Fachassistenten Schlachttier- und Fleischuntersuchung.
 
-###### Art. 61[^62] Übrige Gebühren
+###### Art. 61[^64] Übrige Gebühren
 
 <sup>1</sup> Die Kantone können für die Überwachung einer Hof- oder einer Weidetötung zur Fleischgewinnung durch die amtlichen Tierärztinnen und Tierärzte eine Gebühr zwischen 100 und 160 Franken pro Stunde festsetzen.
 
@@ -993,13 +996,13 @@ Nach Zeitaufwand beträgt die Gebühr für die Untersuchung unabhängig von der 
 
 ###### Art. 62 Aufhebung und Änderung anderer Erlasse
 
-<sup>1</sup> Die Verordnung vom 23. November 2005[^63] über das Schlachten und die Fleischkontrolle wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 23. November 2005[^65] über das Schlachten und die Fleischkontrolle wird aufgehoben.
 
 <sup>2</sup> Der nachstehende Erlass wird wie folgt geändert:
 
-…[^64]
+…[^66]
 
-###### Art. 63[^65] Übergangsbestimmung
+###### Art. 63[^67] Übergangsbestimmung
 
 Personen, die bei Inkrafttreten dieser Verordnung die Ausbildung zur Jägerin oder zum Jäger beendet haben oder diese bis zum 30. April 2018 beenden, gelten als fachkundige Personen nach Artikel 21.
 
@@ -1064,11 +1067,13 @@ Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 [^55]: Fassung gemäss Ziff. II 1 der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
 [^56]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
 [^57]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
-[^58]: SR 916.408
-[^59]: Fassung gemäss Anhang Ziff. 1 der V vom 31. Okt. 2018 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^60]: Aufgehoben durch Anhang Ziff. 1 der V vom 31. Okt. 2018 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^61]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
-[^62]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
-[^63]: [AS 2005 5493; 2006 4807, 4809; 2007 561 Anhang 2 Ziff. 2, 2711 Ziff. II 1; 2008 5169; 2011 2699 Anhang 8 Ziff. II 2, 5453 Anhang 2 Ziff. II 2; 2013 3041 Ziff. I 8; 2014 1691 Anhang 3 Ziff. II 6; 2015 3629, 5201 Anhang Ziff. II 3]
-[^64]: Die Änd. kann unter AS 2017 411 konsultiert werden.
-[^65]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 719).
+[^58]: SR 919.117.71
+[^59]: Eingefügt durch Anhang 4 Ziff. II 6 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^60]: SR 916.408
+[^61]: Fassung gemäss Anhang 4 Ziff. II 6 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^62]: Aufgehoben durch Anhang Ziff. 1 der V vom 31. Okt. 2018 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^63]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
+[^64]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
+[^65]: [AS 2005 5493; 2006 4807, 4809; 2007 561 Anhang 2 Ziff. 2, 2711 Ziff. II 1; 2008 5169; 2011 2699 Anhang 8 Ziff. II 2, 5453 Anhang 2 Ziff. II 2; 2013 3041 Ziff. I 8; 2014 1691 Anhang 3 Ziff. II 6; 2015 3629, 5201 Anhang Ziff. II 3]
+[^66]: Die Änd. kann unter AS 2017 411 konsultiert werden.
+[^67]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 719).
