@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/372"
 title: "Verordnung vom 25. Mai 2011 über tierische Nebenprodukte (VTNP)"
 short: "VTNP"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-372-20220101-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2011-372-20220601-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über tierische Nebenprodukte
 
 (VTNP)**[^1]**
 
-vom 25. Mai 2011 (Stand am 1. Januar 2022)
+vom 25. Mai 2011 (Stand am 1. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -227,27 +227,27 @@ Keine Meldepflicht besteht für:
 
 <sup>1</sup>
 
-Die Kantonstierärztin oder der Kantonstierarzt gibt die folgenden Daten in das Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes nach der Verordnung vom 6. Juni 2014[^41] über die Informationssysteme für den öffentlichen Veterinärdienst ein:
+Die Kantonstierärztin oder der Kantonstierarzt gibt die folgenden Daten in das Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes nach der Verordnung vom 27. April 2022[^41] über Informationssysteme des BLV für die Lebensmittelkette ein:[^42]
 
 - a. für jede registrierte natürliche oder juristische Person: die Registrierungsnummer, den Namen und die Adresse, ihre Tätigkeiten einschliesslich der Kategorien der betroffenen tierischen Nebenprodukte sowie die von ihr bezeichneten Anlagen und Betriebe;
 - b. für jede bewilligte Anlage und jeden bewilligten Betrieb: die Bewilligungsnummer, den Namen und die Adresse der Anlage oder des Betriebs und die darin ausgeübten Tätigkeiten einschliesslich der Kategorien der betroffenen tierischen Nebenprodukte.
 
 <sup>2</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) kann Vorschriften technischer Art erlassen über die Art und das Format der Einträge nach Absatz 1.
 
-###### Art. 14 Entzug der Bewilligung und Verbot des Handels oder der Entsorgung[^42]
+###### Art. 14 Entzug der Bewilligung und Verbot des Handels oder der Entsorgung[^43]
 
-Werden im Rahmen der amtlichen Kontrollen schwerwiegende Mängel festgestellt, so kann die Kantonstierärztin oder der Kantonstierarzt die Bewilligung sistieren oder entziehen und registrierten natürlichen und juristischen Personen den Handel mit tierischen Nebenprodukten oder deren Entsorgung vorübergehend oder dauerhaft verbieten. Sie oder er berücksichtigt dabei namentlich:[^43]
+Werden im Rahmen der amtlichen Kontrollen schwerwiegende Mängel festgestellt, so kann die Kantonstierärztin oder der Kantonstierarzt die Bewilligung sistieren oder entziehen und registrierten natürlichen und juristischen Personen den Handel mit tierischen Nebenprodukten oder deren Entsorgung vorübergehend oder dauerhaft verbieten. Sie oder er berücksichtigt dabei namentlich:[^44]
 
 - a. die Art und den Schweregrad der Mängel im Hinblick auf Gefahren für die Gesundheit von Menschen und Tieren;
 - b. ob zu erwarten ist, dass die Mängel innerhalb einer vertretbaren Frist behoben werden können.
 
 ###### Art. 15 Selbstkontrolle
 
-<sup>1</sup> Registrierte natürliche und juristische Personen müssen ein Kontrollverfahren erstellen, dokumentieren und kontinuierlich anwenden, das gewährleistet, dass die Vorgaben dieser Verordnung eingehalten werden. Für Anlagen und Betriebe nach Anhang 1*b* Ziffern 1, 4 und 5 muss das Kontrollverfahren nach den in Anhang 2 festgelegten Grundsätzen der Selbstkontrolle erstellt, dokumentiert und angewendet werden.[^44]
+<sup>1</sup> Registrierte natürliche und juristische Personen müssen ein Kontrollverfahren erstellen, dokumentieren und kontinuierlich anwenden, das gewährleistet, dass die Vorgaben dieser Verordnung eingehalten werden. Für Anlagen und Betriebe nach Anhang 1*b* Ziffern 1, 4 und 5 muss das Kontrollverfahren nach den in Anhang 2 festgelegten Grundsätzen der Selbstkontrolle erstellt, dokumentiert und angewendet werden.[^45]
 
 <sup>2</sup> Den zuständigen Kontrollorganen des Bundes und der Kantone ist Einsicht in die Dokumentation zu gewähren. Die Unterlagen sind drei Jahre aufzubewahren.
 
-<sup>3</sup> Entsprechen die Ergebnisse der Kontrolle nicht den Vorschriften, so sind unverzüglich die erforderlichen Massnahmen einzuleiten. In schwerwiegenden Fällen, wie der Anlieferung von tierischen Nebenprodukten einer Kategorie, für welche die betreffende Anlage oder der betreffende Betrieb keine Bewilligung hat, oder wie bei Abweichungen im Sterilisationsprozess, ist die amtliche Tierärztin oder der amtliche Tierarzt zu informieren.[^45]
+<sup>3</sup> Entsprechen die Ergebnisse der Kontrolle nicht den Vorschriften, so sind unverzüglich die erforderlichen Massnahmen einzuleiten. In schwerwiegenden Fällen, wie der Anlieferung von tierischen Nebenprodukten einer Kategorie, für welche die betreffende Anlage oder der betreffende Betrieb keine Bewilligung hat, oder wie bei Abweichungen im Sterilisationsprozess, ist die amtliche Tierärztin oder der amtliche Tierarzt zu informieren.[^46]
 
 ## 2. Abschnitt: Anlagen
 
@@ -255,7 +255,7 @@ Werden im Rahmen der amtlichen Kontrollen schwerwiegende Mängel festgestellt, s
 
 <sup>1</sup> Anlagen müssen so gebaut und eingerichtet sein, dass die unreinen von den reinen Arbeitsgängen getrennt sind und eine Verunreinigung der verarbeiteten tierischen Nebenprodukte ausgeschlossen ist.
 
-<sup>2</sup> Sie müssen in einem von einer Nutztierhaltung, einem Schlacht- oder einem anderen Lebensmittelbetrieb getrennten Gebäudeteil untergebracht und von öffentlichen Strassen getrennt sein.[^46]
+<sup>2</sup> Sie müssen in einem von einer Nutztierhaltung, einem Schlacht- oder einem anderen Lebensmittelbetrieb getrennten Gebäudeteil untergebracht und von öffentlichen Strassen getrennt sein.[^47]
 
 <sup>3</sup> Jede Anlage ist für die Entsorgung einer einzigen Kategorie von tierischen Nebenprodukten zugelassen. Eine Anlage darf keinen räumlichen oder betrieblichen Zusammenhang mit Anlagen anderer Kategorien haben.
 
@@ -263,11 +263,11 @@ Werden im Rahmen der amtlichen Kontrollen schwerwiegende Mängel festgestellt, s
 
 <sup>5</sup> Die Kantonstierärztin oder der Kantonstierarzt kann Abweichungen von den Anforderungen nach Anhang 3 bewilligen, wenn nachgewiesen wird, dass die Grundsätze nach Artikel 9 eingehalten werden. Insbesondere muss eine Trennung der unreinen von den reinen Arbeitsgängen gewährleistet und eine Verunreinigung der verarbeiteten tierischen Nebenprodukte ausgeschlossen sein.
 
-###### Art. 17[^47] Meldung der Entsorgungsmenge
+###### Art. 17[^48] Meldung der Entsorgungsmenge
 
 Registrierte natürliche und juristische Personen müssen der Kantonstierärztin oder dem Kantonstierarzt die Gesamtmenge der in ihren Anlagen in einem Jahr entsorgten tierischen Nebenprodukte melden. Die Meldung muss bis am 31. Januar des Folgejahres, aufgeschlüsselt nach Warengruppen, erfolgen.
 
-###### Art. 18[^48]
+###### Art. 18[^49]
 
 ## 3. Abschnitt: Transport
 
@@ -275,13 +275,13 @@ Registrierte natürliche und juristische Personen müssen der Kantonstierärztin
 
 <sup>1</sup> Rohe tierische Nebenprodukte müssen im Schlachtbetrieb oder in einer Sammelstelle gekühlt aufbewahrt oder möglichst rasch in eine nach Artikel 12 bewilligte Anlage verbracht werden. Sie dürfen nicht zusammen mit Tieren transportiert werden.
 
-<sup>2</sup> Die Anforderungen an das Sammeln, Zwischenlagern und Transportieren von tierischen Nebenprodukten sowie an die Sammelstellen sind in Anhang 4 festgelegt. Für Speisereste der Kategorie 3 gelten nur die Anforderungen an Fahrzeuge und Behälter nach Anhang 4 Ziffern 21–24.[^49]
+<sup>2</sup> Die Anforderungen an das Sammeln, Zwischenlagern und Transportieren von tierischen Nebenprodukten sowie an die Sammelstellen sind in Anhang 4 festgelegt. Für Speisereste der Kategorie 3 gelten nur die Anforderungen an Fahrzeuge und Behälter nach Anhang 4 Ziffern 21–24.[^50]
 
 ###### Art. 20 Kennzeichnungen und Begleitpapiere
 
-<sup>1</sup> Tierische Nebenprodukte müssen so gekennzeichnet sein, dass ersichtlich ist, welcher Kategorie sie zugeordnet sind, ausser im Rahmen von nicht meldepflichtigen Tätigkeiten (Art. 10 Abs. 3).[^50]
+<sup>1</sup> Tierische Nebenprodukte müssen so gekennzeichnet sein, dass ersichtlich ist, welcher Kategorie sie zugeordnet sind, ausser im Rahmen von nicht meldepflichtigen Tätigkeiten (Art. 10 Abs. 3).[^51]
 
-<sup>2</sup> Während des Transports muss den tierischen Nebenprodukten ein Begleitpapier oder ein Entscheid der Fleischkontrolle nach Anhang 4 Ziffer 3 beiliegen. Davon ausgenommen sind Transporte für nicht meldepflichtige Tätigkeiten (Art. 10 Abs. 3) sowie Transporte von Speiseresten.[^51]
+<sup>2</sup> Während des Transports muss den tierischen Nebenprodukten ein Begleitpapier oder ein Entscheid der Fleischkontrolle nach Anhang 4 Ziffer 3 beiliegen. Davon ausgenommen sind Transporte für nicht meldepflichtige Tätigkeiten (Art. 10 Abs. 3) sowie Transporte von Speiseresten.[^52]
 
 <sup>3</sup>
 
@@ -305,7 +305,7 @@ Für Folgeprodukte gelten die Anforderungen nach den Absätzen 1 und 2:
 
 <sup>2</sup> Das BLV kann weitere Verarbeitungsmethoden zulassen, wenn sie in der Wirkung mindestens den Methoden nach Anhang 5 entsprechen.
 
-<sup>3</sup> …[^52]
+<sup>3</sup> …[^53]
 
 ###### Art. 22 Entsorgen von tierischen Nebenprodukten der Kategorie 1
 
@@ -317,16 +317,16 @@ Tierische Nebenprodukte der Kategorie 1 sind zu entsorgen:
 - b.
   durch Drucksterilisation nach Anhang 5 Ziffer 1 und anschliessende:
   - 1. Verbrennung, oder
-  - 2.[^53] Gewinnung von Brenn- oder Treibstoffen vor der Verbrennung.
+  - 2.[^54] Gewinnung von Brenn- oder Treibstoffen vor der Verbrennung.
 
 <sup>2</sup>
 
 Tierkörper und Teile davon dürfen als Futter für vom Menschen gehaltene Fleischfresser und aasfressende Vögel verwendet werden, sofern sie keine Anzeichen einer auf Menschen oder Tiere übertragbaren Krankheit aufweisen. Nicht verwendet werden dürfen Tierkörper und Teile davon von:
 
-- a.[^54] Wiederkäuern, die älter als 12 Monate sind;
+- a.[^55] Wiederkäuern, die älter als 12 Monate sind;
 - b. gentechnisch veränderten Tieren;
 - c. Heimtieren;
-- d.[^55] Tieren, denen Stoffe oder Zubereitungen nach Anhang 4 der Tierarzneimittelverordnung vom 18. August 2004[^56] verabreicht worden sind oder bei denen Rückstandshöchstgehalte nach den vom Eidgenössischen Departement des Innern gestützt auf Artikel 10 Absatz 4 Buchstabe e der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^57] erlassenen Bestimmungen festgestellt wurden;
+- d.[^56] Tieren, denen Stoffe oder Zubereitungen nach Anhang 4 der Tierarzneimittelverordnung vom 18. August 2004[^57] verabreicht worden sind oder bei denen Rückstandshöchstgehalte nach den vom Eidgenössischen Departement des Innern gestützt auf Artikel 10 Absatz 4 Buchstabe e der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^58] erlassenen Bestimmungen festgestellt wurden;
 - e. Tieren, die radioaktiv kontaminiert sein könnten.
 
 <sup>3</sup> Die amtliche Tierärztin oder der amtliche Tierarzt kann die Verwendung von tierischen Nebenprodukten der Kategorie 1 für künstlerische Aktivitäten oder zu Diagnose-, Lehr- und Forschungszwecken sowie zu taxidermischen Zwecken oder zur Herstellung von Trophäen bewilligen, sofern weder für Menschen noch für Tiere ein Gesundheitsrisiko besteht.
@@ -342,11 +342,11 @@ Tierische Nebenprodukte der Kategorie 2 sind zu entsorgen:
   nach Drucksterilisation gemäss Anhang 5 durch Verwertung:
   - 1. in einer Biogas- oder Kompostierungsanlage,
   - 2. des ausgeschmolzenen Fettes in organischen Düngern oder in anderen technischen Erzeugnissen, ausgenommen in pharmazeutischen, kosmetischen oder medizinischen Produkten,
-  - 3.[^58] der protein- und knochenhaltigen Materialien in organischen Düngern.
+  - 3.[^59] der protein- und knochenhaltigen Materialien in organischen Düngern.
 
 <sup>2</sup> Stoffwechselprodukte dürfen direkt in einer Biogas- oder Kompostierungsanlage verwertet oder für die Herstellung technischer Erzeugnisse verwendet werden. Kleinstmengen dürfen auch im Herkunftsbetrieb des Schlachttieres kompostiert werden.
 
-<sup>3</sup> Tierische Nebenprodukte mit Rückständen oder einem positiven Hemmstofftest nach Artikel 6 Buchstabe f dürfen auch in einer öffentlichen Abwasserreinigungsanlage entsorgt oder, falls es sich um Milch oder Kolostrum handelt, in eine Jauchegrube eingeleitet werden. Ist die Entsorgung auf anderem Weg nicht möglich, so kann die Kantonstierärztin oder der Kantonstierarzt gestatten, dass die Milch oder das Kolostrum nach einer Verdünnung um mindestens den Faktor 4 direkt auf landwirtschaftliche Flächen ausgebracht wird, sofern dadurch weder für Menschen noch Tiere ein übermässiges Gesundheitsrisiko entsteht.[^59]
+<sup>3</sup> Tierische Nebenprodukte mit Rückständen oder einem positiven Hemmstofftest nach Artikel 6 Buchstabe f dürfen auch in einer öffentlichen Abwasserreinigungsanlage entsorgt oder, falls es sich um Milch oder Kolostrum handelt, in eine Jauchegrube eingeleitet werden. Ist die Entsorgung auf anderem Weg nicht möglich, so kann die Kantonstierärztin oder der Kantonstierarzt gestatten, dass die Milch oder das Kolostrum nach einer Verdünnung um mindestens den Faktor 4 direkt auf landwirtschaftliche Flächen ausgebracht wird, sofern dadurch weder für Menschen noch Tiere ein übermässiges Gesundheitsrisiko entsteht.[^60]
 
 ###### Art. 24 Entsorgen von tierischen Nebenprodukten der Kategorie 3
 
@@ -356,9 +356,9 @@ Tierische Nebenprodukte der Kategorie 3 sind zu entsorgen:
 
 - a. nach den Methoden für Nebenprodukte der Kategorie 2 gemäss Artikel 23;
 - b. durch Verwertung in einer Biogas- oder Kompostierungsanlage;
-- c.[^60] durch Verwertung als Tierfutter oder für die Herstellung von Dünger oder von technischen Erzeugnissen nach Artikel 35.
+- c.[^61] durch Verwertung als Tierfutter oder für die Herstellung von Dünger oder von technischen Erzeugnissen nach Artikel 35.
 
-<sup>2</sup> Die Kantonstierärztin oder der Kantonstierarzt kann nach Absprache mit der zuständigen Fischereiaufsichts- und Gewässerschutzbehörde bewilligen, dass Nebenprodukte von Wassertieren, die im Rahmen der einheimischen Fischerei auf dem Fangboot oder unmittelbar nach dem Anlanden ausgeweidet werden, im Herkunftsgewässer entsorgt werden dürfen.[^61]
+<sup>2</sup> Die Kantonstierärztin oder der Kantonstierarzt kann nach Absprache mit der zuständigen Fischereiaufsichts- und Gewässerschutzbehörde bewilligen, dass Nebenprodukte von Wassertieren, die im Rahmen der einheimischen Fischerei auf dem Fangboot oder unmittelbar nach dem Anlanden ausgeweidet werden, im Herkunftsgewässer entsorgt werden dürfen.[^62]
 
 ###### Art. 25 Vergraben von tierischen Nebenprodukten
 
@@ -370,15 +370,15 @@ Vergraben werden dürfen:
 - b. Tierkörper, die mit Fremdkörpern vermengt sind und deshalb nicht in einer Anlage entsorgt werden können;
 - c. Tierkörper, die infolge einer Seuche oder Katastrophe anfallen und die nicht in einer Anlage entsorgt werden können;
 - d. einzelne kleine Tiere bis zu einem Gewicht von zehn Kilogramm auf Privatgrund;
-- e.[^62] Heimtiere und Equiden auf Tierfriedhöfen.
+- e.[^63] Heimtiere und Equiden auf Tierfriedhöfen.
 
 <sup>2</sup> Die Anforderungen an Plätze, die zum Vergraben von Tierkörpern nach Absatz 1 Buchstaben b, c und e vorgesehen sind, und die beim Vergraben auf diesen Plätzen zu beachtenden Schutzmassnahmen sind in Anhang 7 festgelegt.
 
 ###### Art. 26 Entsorgung von Verbrennungs- und Fermentationsrückständen
 
-Die Entsorgung oder Verwertung von Rückständen aus Verbrennungs-, Biogas- und Kompostierungsanlagen richtet sich nach der Umweltschutz- und der Landwirtschaftsgesetzgebung, insbesondere nach der Abfallverordnung vom 4. Dezember 2015[^63] (VVEA)[^64], der Verordnung vom 22. Juni 2005[^65] über den Verkehr mit Abfällen, der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^66] und der Dünger-Verordnung vom 10. Januar 2001[^67].
+Die Entsorgung oder Verwertung von Rückständen aus Verbrennungs-, Biogas- und Kompostierungsanlagen richtet sich nach der Umweltschutz- und der Landwirtschaftsgesetzgebung, insbesondere nach der Abfallverordnung vom 4. Dezember 2015[^64] (VVEA)[^65], der Verordnung vom 22. Juni 2005[^66] über den Verkehr mit Abfällen, der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^67] und der Dünger-Verordnung vom 10. Januar 2001[^68].
 
-# 4. Kapitel: Verwendung von tierischen Nebenprodukten zur Fütterung sowie zur Herstellung von Dünger und von technischen Erzeugnissen[^68]
+# 4. Kapitel: Verwendung von tierischen Nebenprodukten zur Fütterung sowie zur Herstellung von Dünger und von technischen Erzeugnissen[^69]
 
 ## 1. Abschnitt: Verbote und Ausnahmen
 
@@ -397,20 +397,20 @@ An Nutztiere dürfen nicht verfüttert werden:
 - c. Dicalciumphosphat und Tricalciumphosphat tierischer Herkunft;
 - d. Futtermittel, die Bestandteile nach den Buchstaben a–c enthalten.
 
-<sup>4</sup> Das BLV kann nach Anhörung des Bundesamtes für Landwirtschaft für den Vollzug der Absätze 1–3 in einer Verordnung technische Methoden und Schwellenwerte sowie Kriterien zur Verhinderung von Kreuzkontaminationen zwischen den Futtermitteln für verschiedene Tierarten festlegen.[^69]
+<sup>4</sup> Das BLV kann nach Anhörung des Bundesamtes für Landwirtschaft für den Vollzug der Absätze 1–3 in einer Verordnung technische Methoden und Schwellenwerte sowie Kriterien zur Verhinderung von Kreuzkontaminationen zwischen den Futtermitteln für verschiedene Tierarten festlegen.[^70]
 
 ###### Art. 28 Ausnahmen
 
 Abweichend von Artikel 27 dürfen verfüttert werden:
 
-- a.[^70] Milch und Milchprodukte, Kolostrum, Zentrifugen- und Separatorenschlamm aus der Milchverarbeitung nach Anhang 5 Ziffer 31a, Eier und Eierzeugnisse;
-- b.[^71] Kollagen und Gelatine von Nichtwiederkäuern;
+- a.[^71] Milch und Milchprodukte, Kolostrum, Zentrifugen- und Separatorenschlamm aus der Milchverarbeitung nach Anhang 5 Ziffer 31a, Eier und Eierzeugnisse;
+- b.[^72] Kollagen und Gelatine von Nichtwiederkäuern;
 - c. hydrolisiertes Protein von Nichtwiederkäuern und aus Häuten und Fellen von Wiederkäuern;
-- d.[^72] ausgeschmolzene Fette aus tierischen Nebenprodukten der Kategorie 3 nach Artikel 7 Buchstaben a und d–f nach einer Verarbeitung gemäss Anhang 5 Ziffer 31.
+- d.[^73] ausgeschmolzene Fette aus tierischen Nebenprodukten der Kategorie 3 nach Artikel 7 Buchstaben a und d–f nach einer Verarbeitung gemäss Anhang 5 Ziffer 31.
 
 ## 2. Abschnitt: Fütterung von Nutztieren
 
-###### Art. 29[^73] Verfütterung von Fischmehl an Nichtwiederkäuer und an Kälber
+###### Art. 29[^74] Verfütterung von Fischmehl an Nichtwiederkäuer und an Kälber
 
 Abweichend von Artikel 27 Absatz 3 darf Fischmehl als Bestandteil von Futtermitteln für Nichtwiederkäuer und von pulverförmigen Milchaustauschfuttermitteln für Kälber verwendet werden, wenn:
 
@@ -421,7 +421,7 @@ Abweichend von Artikel 27 Absatz 3 darf Fischmehl als Bestandteil von Futtermitt
 - e. der Herstellerbetrieb über die Verwendung des Fischmehls Buch führt; und
 - f. die Futtermittel, mit Ausnahme der pulverförmigen Milchaustauschfuttermitteln für Kälber, nur in Tierhaltungen gelagert und verfüttert werden, in denen keine Wiederkäuer gehalten werden.
 
-###### Art. 30[^74] Verfütterung von Blutprodukten an Nichtwiederkäuer und an Wassertiere
+###### Art. 30[^75] Verfütterung von Blutprodukten an Nichtwiederkäuer und an Wassertiere
 
 Abweichend von Artikel 27 dürfen Blutprodukte als Bestandteil von Futtermitteln für Nichtwiederkäuer und Wassertiere verwendet werden, wenn:
 
@@ -434,7 +434,7 @@ Abweichend von Artikel 27 dürfen Blutprodukte als Bestandteil von Futtermitteln
 - g. der Herstellerbetrieb über die Verwendung der Blutprodukte Buch führt; und
 - h. die Futtermittel nur in Tierhaltungen gelagert und verfüttert werden, in denen keine Wiederkäuer gehalten werden.
 
-###### Art. 31[^75] Verfütterung von verarbeitetem tierischem Protein von Nichtwiederkäuern an Wassertiere: allgemeine Regelung
+###### Art. 31[^76] Verfütterung von verarbeitetem tierischem Protein von Nichtwiederkäuern an Wassertiere: allgemeine Regelung
 
 Abweichend von Artikel 27 Absatz 3 darf verarbeitetes tierisches Protein von Nichtwiederkäuern, mit Ausnahme von solchem von Insekten und von Fischmehl, als Bestandteil von Futtermitteln für Wassertiere verwendet werden, wenn:
 
@@ -443,10 +443,10 @@ Abweichend von Artikel 27 Absatz 3 darf verarbeitetes tierisches Protein von Nic
 - c. es auf allen Stufen von der Gewinnung bis zum Zeitpunkt der Verfütterung in Einrichtungen und Anlagen, die nicht für Futtermittel von Wiederkäuern benutzt werden, gesammelt, gelagert, verarbeitet und transportiert wird;
 - d. der Herstellerbetrieb des Futtermittels der amtlichen Futtermittelkontrolle von Agroscope gemeldet ist;
 - e. der Herstellerbetrieb über die Verwendung des verarbeiteten tierischen Proteins Buch führt;
-- f. die Futtermittel in keinen anderen Tierhaltungen gelagert und verfüttert werden als in registrierten Aquakulturbetrieben nach Artikel 6 Buchstabe o<sup>bis</sup> TSV[^76]; und
+- f. die Futtermittel in keinen anderen Tierhaltungen gelagert und verfüttert werden als in registrierten Aquakulturbetrieben nach Artikel 6 Buchstabe o<sup>bis</sup> TSV[^77]; und
 - g. andere Nutztiere, die auf dem Areal des Aquakulturbetriebs gehalten werden, weder direkt noch indirekt mit den Futtermitteln für Wassertiere in Kontakt kommen.
 
-###### Art. 31a[^77] Verfütterung von verarbeitetem tierischem Protein von Nichtwiederkäuern an Wassertiere: Regelung für verarbeitetes tierisches Protein von Insekten
+###### Art. 31a[^78] Verfütterung von verarbeitetem tierischem Protein von Nichtwiederkäuern an Wassertiere: Regelung für verarbeitetes tierisches Protein von Insekten
 
 <sup>1</sup>
 
@@ -461,13 +461,13 @@ Abweichend von Artikel 27 Absatz 3 darf verarbeitetes tierisches Protein von Ins
   - 4. Heimchen oder Hausgrille (*Acheta domesticus*),
   - 5. Kurzflügelgrille oder südliche Hausgrille (*Gryllodes sigillatus*),
   - 6. Steppengrille (*Gryllus assimilis*),
-  - 7.[^78] Stubenfliege (*Musca domestica*);
+  - 7.[^79] Stubenfliege (*Musca domestica*);
 - c. die Insektenlarven ausschliesslich mit Produkten nach Absatz 2 gefüttert werden;
 - d. es nach Anhang 5 Ziffer 30 hergestellt und die Einhaltung der mikrobiologischen Normen nach Anhang 5 Ziffer 38 nachgewiesen wird;
 - e. es auf allen Stufen von der Gewinnung bis zum Zeitpunkt der Verfütterung in Einrichtungen und Anlagen, die nicht für Futtermittel von Wiederkäuern benutzt werden, gesammelt, gelagert, verarbeitet und transportiert wird;
 - f. der Herstellerbetrieb des Futtermittels der amtlichen Futtermittelkontrolle von Agroscope gemeldet ist;
 - g. der Herstellerbetrieb über die Verwendung des verarbeiteten tierischen Proteins Buch führt;
-- h. die Futtermittel in keinen anderen Tierhaltungen gelagert und verfüttert werden als in registrierten Aquakulturbetrieben nach Artikel 6 Buchstabe o<sup>bis</sup> TSV[^79]; und
+- h. die Futtermittel in keinen anderen Tierhaltungen gelagert und verfüttert werden als in registrierten Aquakulturbetrieben nach Artikel 6 Buchstabe o<sup>bis</sup> TSV[^80]; und
 - i. andere Nutztiere, die auf dem Areal des Aquakulturbetriebs gehalten werden, weder direkt noch indirekt mit den Futtermitteln für Wassertiere in Kontakt kommen.
 
 <sup>2</sup>
@@ -479,7 +479,7 @@ Den Insektenlarven dürfen pflanzliche Substrate sowie die folgenden tierischen 
 - c. Di- und Tricalciumphosphat;
 - d. Fischmehl.
 
-###### Art. 32[^80] Verfütterung von Dicalciumphosphat und Tricalciumphosphat an Nichtwiederkäuer
+###### Art. 32[^81] Verfütterung von Dicalciumphosphat und Tricalciumphosphat an Nichtwiederkäuer
 
 Abweichend von Artikel 27 Absatz 3 dürfen Dicalciumphosphat und Tricalciumphosphat als Bestandteil von Futtermitteln für Nichtwiederkäuer verwendet werden, wenn:
 
@@ -491,15 +491,15 @@ Abweichend von Artikel 27 Absatz 3 dürfen Dicalciumphosphat und Tricalciumphosp
 - f. die Futtermittel, in denen sie enthalten sind, insgesamt weniger als 10 Prozent Phosphor enthalten; und
 - g. die Futtermittel nur in Tierhaltungen gelagert werden, in denen keine Wiederkäuer gehalten werden.
 
-###### Art. 32a[^81] Anforderungen an die Trennung entlang der Futtermittelketten für unterschiedliche Tierarten
+###### Art. 32a[^82] Anforderungen an die Trennung entlang der Futtermittelketten für unterschiedliche Tierarten
 
-<sup>1</sup> Für die Anforderungen an die Trennung entlang der Futtermittelketten nach den Artikeln 29 Buchstaben b, c und f, 30 Buchstaben b, e und h, 31 Buchstaben c, f und g, 31*a* Buchstaben e, h und i sowie 32 Buchstaben c und g gelten die Bestimmungen nach Anhang IV Kapitel III und IV sowie Kapitel V Abschnitte B und C der Verordnung (EG) Nr. 999/2001[^82].
+<sup>1</sup> Für die Anforderungen an die Trennung entlang der Futtermittelketten nach den Artikeln 29 Buchstaben b, c und f, 30 Buchstaben b, e und h, 31 Buchstaben c, f und g, 31*a* Buchstaben e, h und i sowie 32 Buchstaben c und g gelten die Bestimmungen nach Anhang IV Kapitel III und IV sowie Kapitel V Abschnitte B und C der Verordnung (EG) Nr. 999/2001[^83].
 
 <sup>2</sup> Im Rahmen der Verordnung (EG) Nr. 999/2001 kann das BLV in einer Verordnung Massnahmen technischer Art festlegen, um eine Kreuzkontamination zwischen den Futtermitteln zu verhindern.
 
 ## 3. Abschnitt: Fütterung von anderen Tieren
 
-###### Art. 33[^83] Herstellung von Heimtierfutter
+###### Art. 33[^84] Herstellung von Heimtierfutter
 
 <sup>1</sup> Rohes Heimtierfutter darf nur aus tierischen Nebenprodukten nach Artikel 7 Buchstabe a hergestellt werden und muss die mikrobiologischen Anforderungen nach Anhang 5 Ziffer 38 erfüllen.
 
@@ -522,7 +522,7 @@ Folgeprodukte dürfen für die Herstellung von Heimtierfutter verwendet werden, 
 
 <sup>5</sup> Tierische Nebenprodukte, die für die Herstellung von Heimtierfutter verwendet werden, dürfen offen nur in gesonderten Räumen gelagert und in ausschliesslich dafür vorgesehenen Behältern transportiert werden.
 
-###### Art. 34[^84] Direkte Abgabe zur Verfütterung an Fleischfresser und aasfressende Vögel
+###### Art. 34[^85] Direkte Abgabe zur Verfütterung an Fleischfresser und aasfressende Vögel
 
 <sup>1</sup>
 
@@ -533,21 +533,21 @@ Zur Fütterung von Heimtieren und anderen vom Menschen gehaltenen Fleischfresser
 
 <sup>2</sup> Der Betrieb, in dem die tierischen Nebenprodukte anfallen, muss sie direkt an die Tierhalterin oder den Tierhalter abgeben. Diese oder dieser darf sie nur den eigenen Tieren verfüttern.
 
-<sup>3</sup> Tierische Nebenprodukte nach Artikel 7 Buchstabe a Ziffer 2 von Tieren, für die nach der Verordnung vom 16. Dezember 2016[^85] über das Schlachten und die Fleischkontrolle eine Fleischkontrolle vorgeschrieben ist, müssen von einem Entscheid der Fleischkontrolle begleitet sein, der die Bezeichnung «ungeniessbar, ohne Anzeichen einer für Menschen oder Tiere ansteckenden Krankheit» enthält.
+<sup>3</sup> Tierische Nebenprodukte nach Artikel 7 Buchstabe a Ziffer 2 von Tieren, für die nach der Verordnung vom 16. Dezember 2016[^86] über das Schlachten und die Fleischkontrolle eine Fleischkontrolle vorgeschrieben ist, müssen von einem Entscheid der Fleischkontrolle begleitet sein, der die Bezeichnung «ungeniessbar, ohne Anzeichen einer für Menschen oder Tiere ansteckenden Krankheit» enthält.
 
-## 4. Abschnitt: Herstellung von Dünger und von technischen Erzeugnissen[^86]
+## 4. Abschnitt: Herstellung von Dünger und von technischen Erzeugnissen[^87]
 
-###### Art. 34a[^87] Herstellung von Dünger
+###### Art. 34a[^88] Herstellung von Dünger
 
 Für die Herstellung von Dünger gelten die Anforderungen nach Anhang 5 Ziffer 39.
 
-###### Art. 35 Herstellung von technischen Erzeugnissen[^88]
+###### Art. 35 Herstellung von technischen Erzeugnissen[^89]
 
 Tierische Nebenprodukte der Kategorie 3 dürfen für die Herstellung von pharmazeutischen, kosmetischen oder medizinischen Produkten sowie weiteren technischen Erzeugnissen, für die Normen aus anderen Rechtsbereichen existieren, verwendet werden, wenn:
 
-- a.[^89] die Nebenprodukte nach Anhang 5 Ziffer 5 verarbeitet werden;
+- a.[^90] die Nebenprodukte nach Anhang 5 Ziffer 5 verarbeitet werden;
 - b. die Erzeugnisse den jeweils geltenden Normen aus den anderen Rechtsbereichen entsprechen; und
-- c.[^90] die bei der Herstellung anfallenden tierischen Nebenprodukte nach den Vorgaben dieser Verordnung entsorgt werden.
+- c.[^91] die bei der Herstellung anfallenden tierischen Nebenprodukte nach den Vorgaben dieser Verordnung entsorgt werden.
 
 # 5. Kapitel: Verantwortung für die Entsorgung
 
@@ -555,7 +555,7 @@ Tierische Nebenprodukte der Kategorie 3 dürfen für die Herstellung von pharmaz
 
 <sup>1</sup> Wer gewerbsmässig Erzeugnisse tierischer Herkunft gewinnt oder verarbeitet, muss die dabei anfallenden tierischen Nebenprodukte entsorgen oder entsorgen lassen.
 
-<sup>2</sup> Wer Tiere schlachtet oder Fleisch verarbeitet und die anfallenden tierischen Nebenprodukte durch Dritte entsorgen lässt, muss gegenüber dem Kanton durch Vorlegen schriftlicher Vereinbarungen nachweisen, dass die Entsorgung für mindestens zwei Jahre gesichert ist. Die Vereinbarungen müssen Angaben zu den Mengen und den Ausstiegskonditionen enthalten. Der Kanton erfasst den Nachweis im Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes nach der Verordnung vom 6. Juni 2014[^91] über die Informationssysteme für den öffentlichen Veterinärdienst.[^92]
+<sup>2</sup> Wer Tiere schlachtet oder Fleisch verarbeitet und die anfallenden tierischen Nebenprodukte durch Dritte entsorgen lässt, muss gegenüber dem Kanton durch Vorlegen schriftlicher Vereinbarungen nachweisen, dass die Entsorgung für mindestens zwei Jahre gesichert ist. Die Vereinbarungen müssen Angaben zu den Mengen und den Ausstiegskonditionen enthalten. Der Kanton erfasst den Nachweis im Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes nach der Verordnung vom 6. Juni 2014[^92] über die Informationssysteme für den öffentlichen Veterinärdienst.[^93]
 
 <sup>3</sup> Alle übrigen Inhaberinnen und Inhaber von tierischen Nebenprodukten müssen diese in die vom Kanton bestimmte Sammelstelle liefern, sofern sie zu deren Entsorgung nicht selber in der Lage sind.
 
@@ -582,13 +582,13 @@ Jeder Kanton sorgt dafür, dass:
 
 <sup>1</sup> Wer tierische Nebenprodukte ausführt, muss in der Lage sein, diese auch im Inland in einer für die Entsorgung von tierischen Nebenprodukten der entsprechenden Kategorie zugelassenen Anlage zu entsorgen, falls das Bestimmungsland die Einfuhr beschränken oder verbieten sollte. Vorbehalten bleiben staatsvertragliche Vereinbarungen über die grenzüberschreitende Entsorgung.
 
-<sup>2</sup> Der Nachweis, dass die tierischen Nebenprodukte im Fall einer Einfuhrbeschränkung im Inland entsorgt werden können, ist mit einer schriftlichen Übernahmegarantie zu erbringen. Eine Übernahmegarantie kann nur ausgestellt werden, sofern und solange die Anlage über freie Kapazität verfügt. Diese ergibt sich aus der Differenz zwischen der in der Bewilligung für die Anlage festgelegten Verarbeitungskapazität und der pro Jahr entsorgten Gesamtmenge.[^93]
+<sup>2</sup> Der Nachweis, dass die tierischen Nebenprodukte im Fall einer Einfuhrbeschränkung im Inland entsorgt werden können, ist mit einer schriftlichen Übernahmegarantie zu erbringen. Eine Übernahmegarantie kann nur ausgestellt werden, sofern und solange die Anlage über freie Kapazität verfügt. Diese ergibt sich aus der Differenz zwischen der in der Bewilligung für die Anlage festgelegten Verarbeitungskapazität und der pro Jahr entsorgten Gesamtmenge.[^94]
 
-<sup>3</sup> Handelt es sich bei den ausgeführten tierischen Nebenprodukten um Häute und Felle, Speisereste, Produkte nach Artikel 7 Buchstabe d oder um bei Umgebungstemperatur lagerfähige Folgeprodukte oder beträgt die Gesamtmenge weniger als 1000 kg pro Jahr, so ist keine Übernahmegarantie erforderlich.[^94]
+<sup>3</sup> Handelt es sich bei den ausgeführten tierischen Nebenprodukten um Häute und Felle, Speisereste, Produkte nach Artikel 7 Buchstabe d oder um bei Umgebungstemperatur lagerfähige Folgeprodukte oder beträgt die Gesamtmenge weniger als 1000 kg pro Jahr, so ist keine Übernahmegarantie erforderlich.[^95]
 
 <sup>4</sup> Die Menge der ausgeführten tierischen Nebenprodukte muss dem BLV monatlich gemeldet werden.
 
-<sup>5</sup> Im Übrigen richtet sich die Ausfuhr von tierischen Nebenprodukten nach Artikel 27 Absatz 1 der Verordnung vom 18. November 2015[^95] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen und Artikel 52 Absatz 1 der Verordnung vom 18. November 2015[^96] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten.[^97]
+<sup>5</sup> Im Übrigen richtet sich die Ausfuhr von tierischen Nebenprodukten nach Artikel 27 Absatz 1 der Verordnung vom 18. November 2015[^96] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen und Artikel 52 Absatz 1 der Verordnung vom 18. November 2015[^97] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten.[^98]
 
 ###### Art. 40 Kostentragung
 
@@ -618,7 +618,7 @@ Der Entsorgungsbetrieb muss:
 
 # 6. Kapitel: Massnahmen im Seuchenfall
 
-###### Art. 42[^98] Grundsatz
+###### Art. 42[^99] Grundsatz
 
 Tierische Nebenprodukte dürfen nicht aus Gebieten oder Betrieben verbracht werden, die seuchenpolizeilichen Einschränkungen infolge hochansteckender Seuchen unterworfen sind. Sie dürfen in diesem Fall auch nicht als Tierfutter oder für die Herstellung von Dünger oder von technischen Erzeugnissen verwendet werden. Vorbehalten bleiben die Artikel 43 und 44.
 
@@ -631,7 +631,7 @@ Wird eine Seuche festgestellt, so bestimmt die Kantonstierärztin oder der Kanto
 - a. in welcher Anlage die Tierkörper zu entsorgen sind, falls mehrere Anlagen in Frage kommen;
 - b. welche besonderen Vorsichtsmassnahmen getroffen werden müssen.
 
-<sup>2</sup> Ist die Entsorgung von tierischen Nebenprodukten der Kategorien 1 und 2 infolge eines massiven Ausbruchs einer Seuche oder anderer aussergewöhnlicher, nicht vorhersehbarer Umstände in den dafür vorgesehenen Anlagen und Betrieben nicht mehr möglich, so kann die Kantonstierärztin oder der Kantonstierarzt die Entsorgung in einer für die Kategorie 3 zugelassenen Anlage gestatten. Werden in dieser Anlage wieder ausschliesslich tierische Nebenprodukte der Kategorie 3 entsorgt, so bedarf sie erneut einer Bewilligung nach Artikel 12.[^99]
+<sup>2</sup> Ist die Entsorgung von tierischen Nebenprodukten der Kategorien 1 und 2 infolge eines massiven Ausbruchs einer Seuche oder anderer aussergewöhnlicher, nicht vorhersehbarer Umstände in den dafür vorgesehenen Anlagen und Betrieben nicht mehr möglich, so kann die Kantonstierärztin oder der Kantonstierarzt die Entsorgung in einer für die Kategorie 3 zugelassenen Anlage gestatten. Werden in dieser Anlage wieder ausschliesslich tierische Nebenprodukte der Kategorie 3 entsorgt, so bedarf sie erneut einer Bewilligung nach Artikel 12.[^100]
 
 ###### Art. 44 Anordnungen des BLV
 
@@ -650,7 +650,7 @@ Die Kantone vollziehen diese Verordnung.
 
 <sup>1</sup> Die Kantone beaufsichtigen die Entsorgung der tierischen Nebenprodukte. Sie kontrollieren die Anlagen mindestens einmal jährlich, die anderen bewilligten Betriebe und die registrierten Betriebe periodisch je nach Art und Umfang ihrer Tätigkeit.
 
-<sup>2</sup> Die Kontrolle über die Herstellung und das Inverkehrbringen von Futtermitteln richtet sich zusätzlich nach der Futtermittel-Verordnung vom 26. Oktober 2011[^100].[^101]
+<sup>2</sup> Die Kontrolle über die Herstellung und das Inverkehrbringen von Futtermitteln richtet sich zusätzlich nach der Futtermittel-Verordnung vom 26. Oktober 2011[^101].[^102]
 
 # 8. Kapitel: Schlussbestimmungen
 
@@ -675,7 +675,7 @@ Anhang 1a
 # Folgeprodukte, die den Endpunkt erreicht haben
 
 - 1 Biodiesel einschliesslich Rückstände aus dem Destillationsprozess, Biogas und andere Treibstoffe aus Folgeprodukten;
-- 2 endkonfektioniertes Heimtierfutter und Kauartikel in gebrauchsfertigen und nach Artikel 15 der Futtermittel-Verordnung vom 26. Oktober 2011[^102] gekennzeichneten Gebinden oder Verpackungen;
+- 2 endkonfektioniertes Heimtierfutter und Kauartikel in gebrauchsfertigen und nach Artikel 15 der Futtermittel-Verordnung vom 26. Oktober 2011[^103] gekennzeichneten Gebinden oder Verpackungen;
 - 3
   Häute und Felle von Klauentieren, die:
   - a. für die Herstellung von Lebensmitteln tauglich sind, aber für andere Zwecke verwendet werden,
@@ -706,11 +706,11 @@ Anhang 1b
 - 8
   Betriebe, die tierische Nebenprodukte lagern; für die Lagerung von Folgeprodukten ist eine Bewilligung nur erforderlich, wenn sie:
   - a. durch Verbrennung entsorgt werden;
-  - b. als Futtermittel verwendet werden und der Betrieb nicht nach den Artikeln 46–54 der Futtermittel-Verordnung vom 26. Oktober 2011[^103] registriert oder zugelassen ist;
+  - b. als Futtermittel verwendet werden und der Betrieb nicht nach den Artikeln 46–54 der Futtermittel-Verordnung vom 26. Oktober 2011[^104] registriert oder zugelassen ist;
   - c. zur Herstellung von organischen Düngern und Bodenverbesserungsmitteln bestimmt sind;
 - 9 Betriebe, die gesammelte tierische Nebenprodukte weiterverarbeiten, insbesondere Betriebe, die Nebenprodukte sortieren, zerlegen, erhitzen, kühlen, einfrieren, salzen oder die Häute und Felle oder spezifiziertes Risikomaterial entfernen;
 
-10 Lebensmittel-, Verarbeitungs- und Futtermittelbetriebe nach Anhang IV Kapitel V Abschnitt A der Verordnung (EG) Nr. 999/2001[^104], in denen:
+10 Lebensmittel-, Verarbeitungs- und Futtermittelbetriebe nach Anhang IV Kapitel V Abschnitt A der Verordnung (EG) Nr. 999/2001[^105], in denen:
 
 - a. tierische Nebenprodukte zur Herstellung von Futtermitteln gewonnen, verarbeitet und verwendet werden;
 - b. tierische Nebenprodukte für die Ausfuhr von verarbeitetem tierischen Protein nach Drittstaaten gewonnen, verarbeitet und vor der Ausfuhr gelagert werden.
@@ -784,14 +784,14 @@ Anhang 3
 ### 22 Anforderungen an Verbrennungsanlagen
 
 - 221 Tierische Nebenprodukte sind vor der Verbrennung in geschlossenen Behältern zu lagern.
-- 222 Die Anlagen müssen baulich, technisch und betrieblich so angelegt sein, dass daraus keine Krankheitserreger verbreitet werden; im Übrigen gelten die Artikel 26–28 sowie 31 und 32 VVEA[^105] und die Luftreinhalte-Verordnung vom 16. Dezember 1985[^106].
-- 223 Die tierischen Nebenprodukte müssen so verbrannt werden, dass die Überreste nach der VVEA[^107] entsorgt werden können.
+- 222 Die Anlagen müssen baulich, technisch und betrieblich so angelegt sein, dass daraus keine Krankheitserreger verbreitet werden; im Übrigen gelten die Artikel 26–28 sowie 31 und 32 VVEA[^106] und die Luftreinhalte-Verordnung vom 16. Dezember 1985[^107].
+- 223 Die tierischen Nebenprodukte müssen so verbrannt werden, dass die Überreste nach der VVEA[^108] entsorgt werden können.
 - 224 Die relevanten Parameter der Verbrennung, insbesondere Temperatur und Zeit, müssen ständig erhoben und aufgezeichnet werden.
 - 225 Der ordnungsgemässe Einbau und das Funktionieren automatischer Überwachungsgeräte müssen kontrolliert werden, und jedes Jahr ist ein Überwachungstest durchzuführen. Die Kalibrierung muss mindestens alle drei Jahre anhand von parallelen Messungen nach den Referenzmethoden erfolgen.
 
 ### 23 Anforderungen an Biogas- und Kompostierungsanlagen
 
-- 231 Die Anforderungen nach den Artikeln 26–28 sowie 33 und 34 VVEA[^108] und diejenigen nach Anhang 2.6 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^109] müssen eingehalten werden.
+- 231 Die Anforderungen nach den Artikeln 26–28 sowie 33 und 34 VVEA[^109] und diejenigen nach Anhang 2.6 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^110] müssen eingehalten werden.
 - 232 Anlage und Betrieb müssen gewährleisten, dass sämtliches Rohmaterial, das tierische Nebenprodukte enthält, nach Anhang 5 Ziffer 4 behandelt wird. Die Behandlung kann in der Anlage erfolgen oder von einem Betrieb durchgeführt werden, der Rohmaterial sammelt und vorbehandelt.
 - 233 Die Hygienisierungsstufe muss unumgehbar und mit Geräten zur Überwachung und Aufzeichnung der Prozessparameter ausgerüstet sein.
 - 234 Die Lagerung und die Verarbeitung müssen soweit wie möglich sicherstellen, dass Wildtiere, einschliesslich Nagetiere und Vögel, zu den rohen tierischen Nebenprodukten keinen Zugang haben.
@@ -907,7 +907,7 @@ Anhang 5
 
 - 301
   Verarbeitetes tierisches Protein von Säugetieren, das zur Herstellung von Tierfutter verwendet wird, muss nach Ziffer 1 drucksterilisiert werden. Abweichend davon darf eine der folgenden Methoden verwendet werden:
-  - a. Schweineblut oder Bestandteile von Schweineblut dürfen für die Herstellung von Blutmehl mit einer der Methoden 2–5 oder 7 nach Anhang IV Kapitel III der Verordnung (EU) Nr. 142/2011[^110] behandelt werden. Bei der Anwendung der Methode 7 muss die Hitzebehandlung bei einer Kerntemperatur von 80 °C durchgeführt werden.
+  - a. Schweineblut oder Bestandteile von Schweineblut dürfen für die Herstellung von Blutmehl mit einer der Methoden 2–5 oder 7 nach Anhang IV Kapitel III der Verordnung (EU) Nr. 142/2011[^111] behandelt werden. Bei der Anwendung der Methode 7 muss die Hitzebehandlung bei einer Kerntemperatur von 80 °C durchgeführt werden.
   - b.
     Das verarbeitete tierische Protein darf mit einer der Methoden 2–5 oder 7 nach Anhang IV Kapitel III der Verordnung (EU) Nr. 142/2011 behandelt werden, sofern es:
     - 1. ausschliesslich zur Herstellung von Heimtierfutter verwendet wird,
@@ -1033,7 +1033,7 @@ Anhang 7
 
 ## 1 Standort
 
-- 11 Plätze zum Vergraben von Tierkörpern dürfen nicht in Grundwasserschutzzonen und in Grundwasserschutzarealen liegen. Werden grosse Mengen von Tierkörpern vergraben, so darf der Platz nicht in den besonders gefährdeten Bereichen nach Artikel 29 Absatz 1 der Gewässerschutzverordnung vom 28. Oktober 1998[^111] liegen.
+- 11 Plätze zum Vergraben von Tierkörpern dürfen nicht in Grundwasserschutzzonen und in Grundwasserschutzarealen liegen. Werden grosse Mengen von Tierkörpern vergraben, so darf der Platz nicht in den besonders gefährdeten Bereichen nach Artikel 29 Absatz 1 der Gewässerschutzverordnung vom 28. Oktober 1998[^112] liegen.
 - 12 Sie dürfen nicht in Gebieten mit vernässtem Boden liegen oder in Gebieten, die überschwemmungs-, steinschlag-, rutsch- oder besonders erosionsgefährdet sind.
 - 13 Tierkörper dürfen nicht im Einzugsgebiet von Quellen und in Gebieten vergraben werden, die für die Trinkwassergewinnung von Bedeutung sind.
 
@@ -1051,13 +1051,13 @@ Anhang 8
 
 I
 
-Die Verordnung vom 23. Juni 2004[^112] über die Entsorgung von tierischen Nebenprodukten wird aufgehoben.
+Die Verordnung vom 23. Juni 2004[^113] über die Entsorgung von tierischen Nebenprodukten wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^113]
+…[^114]
 
 [^1]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
 [^2]: SR 916.40
@@ -1100,75 +1100,76 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^39]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
 [^40]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
 [^41]: SR 916.408
-[^42]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^42]: Fassung gemäss Anhang 4 Ziff. II 10 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
 [^43]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
 [^44]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
 [^45]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
 [^46]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
 [^47]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
-[^48]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4271).
-[^49]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4271).
-[^50]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^48]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^49]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4271).
+[^50]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4271).
 [^51]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
-[^52]: Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Juni 2018 (AS 2018 2097).
-[^53]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^52]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^53]: Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Juni 2018 (AS 2018 2097).
 [^54]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
 [^55]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
-[^56]: SR 812.212.27
-[^57]: SR 817.02
-[^58]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
-[^59]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4271).
-[^60]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
-[^61]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4271).
+[^56]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^57]: SR 812.212.27
+[^58]: SR 817.02
+[^59]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^60]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4271).
+[^61]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
 [^62]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4271).
-[^63]: SR 814.600
-[^64]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-[^65]: SR 814.610
-[^66]: SR 814.81
-[^67]: SR 916.171
-[^68]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^63]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4271).
+[^64]: SR 814.600
+[^65]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^66]: SR 814.610
+[^67]: SR 814.81
+[^68]: SR 916.171
 [^69]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
-[^70]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4271).
-[^71]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^70]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^71]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4271).
 [^72]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
 [^73]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
 [^74]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
 [^75]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
-[^76]: SR 916.401
-[^77]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
-[^78]: Eingefügt durch Anhang Ziff. 2 der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
-[^79]: SR 916.401
-[^80]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
-[^81]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
-[^82]: Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch Verordnung (EU) 2017/894 vom 24. Mai 2017, ABl. L 138 vom 25.5.2017, S. 117.
-[^83]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^76]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^77]: SR 916.401
+[^78]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^79]: Eingefügt durch Anhang Ziff. 2 der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
+[^80]: SR 916.401
+[^81]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^82]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^83]: Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch Verordnung (EU) 2017/894 vom 24. Mai 2017, ABl. L 138 vom 25.5.2017, S. 117.
 [^84]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
-[^85]: SR 817.190
-[^86]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
-[^87]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^85]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^86]: SR 817.190
+[^87]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
 [^88]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
-[^89]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^89]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
 [^90]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
-[^91]: SR 916.408
-[^92]: Fassung gemäss Anhang 3 Ziff. II 12 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
-[^93]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
-[^94]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4271).
-[^95]: SR 916.443.11
-[^96]: SR 916.443.10
-[^97]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^91]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^92]: [AS 2004 3079; 2005 4199 Anhang 3 Ziff. II 9; 2006 5217 Anhang Ziff. 6; 2007 2711 Ziff. II 2; 2008 1189. AS 2022 272 Anhang 8 Ziff. I]
+[^93]: Fassung gemäss Anhang 3 Ziff. II 12 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^94]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^95]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4271).
+[^96]: SR 916.443.11
+[^97]: SR 916.443.10
 [^98]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
 [^99]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
-[^100]: SR 916.307
-[^101]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
-[^102]: SR 916.307
+[^100]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
+[^101]: SR 916.307
+[^102]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2097).
 [^103]: SR 916.307
-[^104]: Siehe Fussnote zu Art. 32a.
-[^105]: SR 814.600. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-[^106]: SR 814.318.142.1
-[^107]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^104]: SR 916.307
+[^105]: Siehe Fussnote zu Art. 32a.
+[^106]: SR 814.600. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^107]: SR 814.318.142.1
 [^108]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-[^109]: SR 814.81
-[^110]: Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2017/893 vom 24. Mai 2017, ABl. L 138 vom 25.5.2017, S. 92.
-[^111]: SR 814.201
-[^112]: [AS 2004 3079; 2005 4199 Anhang 3 Ziff. II 9; 2006 5217 Anhang Ziff. 6; 2007 2711 Ziff. II 2; 2008 1189]
-[^113]: Die Änderungen können unter AS 2011 2699 konsultiert werden.
+[^109]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^110]: SR 814.81
+[^111]: Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2017/893 vom 24. Mai 2017, ABl. L 138 vom 25.5.2017, S. 92.
+[^112]: SR 814.201
+[^113]: [AS 2004 3079; 2005 4199 Anhang 3 Ziff. II 9; 2006 5217 Anhang Ziff. 6; 2007 2711 Ziff. II 2; 2008 1189]
+[^114]: Die Änderungen können unter AS 2011 2699 konsultiert werden.
