@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/213934/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/219674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 351
 Verordnung
 über die Luzerner Polizei *
 (PolV)
-vom 6. April 2004 (Stand 1. November 2021)
+vom 6. April 2004 (Stand 1. Juni 2022)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 2 Absatz 3, 13b Absatz 5, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998 1, auf § 81 des Personalgesetzes vom 26. Juni 20012 und auf Artikel 7 des Polizeikonkordats Zentralschweiz
@@ -67,22 +67,25 @@ Gewässerschutz- und der Veterinärpolizei wahr.
 2
 
 Die Luzerner Polizei ist zuständig für *
-a.
-Massnahmen nach dem Bundesgesetz über Massnahmen zur Wahrung der inneren
-Sicherheit (BWIS) vom 21. März 19976; insbesondere kann sie beim zuständigen
-Bundesamt Ausreisebeschränkungen beantragen,
+a. * Massnahmen nach dem Bundesgesetz über Massnahmen zur Wahrung der inneren
+Sicherheit (BWIS) vom 21. März 19976; insbesondere beantragt sie beim zuständigen Bundesamt Ausreisebeschränkungen und Massnahmen zur Verhinderung
+terroristischer Aktivitäten gemäss den Artikeln 23k–23q BWIS; für den Antrag
+auf Massnahmen gemäss den Artikeln 23k–23q BWIS spricht sie sich gegebenenfalls mit dem Amt für Migration und der Staatsanwaltschaft ab; für die elektronischen Überwachungen nach Artikel 23q BWIS kann sie mit der gemäss § 1 der
+Verordnung über den Vollzug zivilgerichtlicher Anordnungen der elektronischen
+Überwachung zum Schutz vor Gewalt, Drohungen oder Nachstellungen vom
+23. November 20217 zuständigen Dienststelle oder mit der von dieser beauftragten privaten Einrichtung und mit anderen Kantonen Leistungsvereinbarungen abschliessen oder im Einzelfall zusammenarbeiten,
 b.
 Bewilligungen nach Artikel 3a Absatz 1 und Massnahmen nach den Artikeln 3a
 Absätze 2–4, 3b und 4–9 sowie Meldungen nach Artikel 13 Absatz 3 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom
-15. November 2007/2. Februar 20127.
+15. November 2007/2. Februar 20128.
 3
-Die in Anwendung des BWIS und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19728 angefochten werden. Vorbehalten bleiben besondere Bestimmungen über die Anfechtbarkeit im BWIS,
+Die in Anwendung des BWIS und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19729 angefochten werden. Vorbehalten bleiben besondere Bestimmungen über die Anfechtbarkeit im BWIS,
 im Konkordat oder im Gesetz über die Luzerner Polizei. *
 4
 
 Die Luzerner Polizei nimmt die Aufgaben gemäss der Interkantonalen Vereinbarung
 über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von
-Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 20099 wahr, soweit diese Aufgaben
+Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 200910 wahr, soweit diese Aufgaben
 nicht anderen Behörden zugewiesen sind. Sie führt insbesondere die ViCLAS-Aussenstelle Zentralschweiz. *
 5
 
@@ -90,12 +93,7 @@ nicht anderen Behörden zugewiesen sind. Sie führt insbesondere die ViCLAS-Auss
 
 6
 
-Die Luzerner Polizei ist die kantonale Vollzugsbehörde im Sinn von Artikel 9 des Bundesgesetzes über den Nachrichtendienst (NDG) vom 25. September 2015 10. *
-7
-
-Das Polizeikommando kann die Überwachung des Post- und Fernmeldeverkehrs anordnen, um eine verurteilte Person zu finden (Art. 36 und 37 Bundesgesetz betreffend
-die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 201611). Die Anordnung bedarf der Genehmigung des Zwangsmassnahmengerichtes. *
-
+Die Luzerner Polizei ist die kantonale Vollzugsbehörde im Sinn von Artikel 9 des Bundesgesetzes über den Nachrichtendienst (NDG) vom 25. September 2015 11. *
 6
 7
 8
@@ -104,15 +102,20 @@ die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 201611). Die Anor
 11
 
 SR 120
+SRL Nr. 203a
 SRL Nr. 353
 SRL Nr. 40
 SRL Nr. 354
 SR 121
-SR 780.1
 
 Nr. 351
 
 3
+
+7
+
+Das Polizeikommando kann die Überwachung des Post- und Fernmeldeverkehrs anordnen, um eine verurteilte Person zu finden (Art. 36 und 37 Bundesgesetz betreffend
+die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 201612). Die Anordnung bedarf der Genehmigung des Zwangsmassnahmengerichtes. *
 
 § 2a *
 
@@ -156,6 +159,14 @@ sowie der Sicherheitsassistentinnen und -assistenten gemäss § 25a des Gesetzes
 Luzerner Polizei. *
 1
 
+12
+
+SR 780.1
+
+4
+
+Nr. 351
+
 § 5*
 
 Rekrutierung von Polizeianwärterinnen und -anwärtern
@@ -169,16 +180,10 @@ eine abgeschlossene Berufslehre oder eine gleichwertige Ausbildung vorweisen
 kann,
 d.
 nach Möglichkeit militärdiensttauglich ist und
-1
-
-4
-
-Nr. 351
-
 e.
-
 die erforderlichen charakterlichen, geistigen und körperlichen Voraussetzungen
 mitbringt.
+1
 
 § 6
 
@@ -191,7 +196,7 @@ leihweise ab.
 
 Besoldung
 Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung für das
-Staatspersonal vom 24. September 200212.
+Staatspersonal vom 24. September 200213.
 1
 
 3 Organisation
@@ -212,6 +217,14 @@ h. * Verwaltungspolizei.
 Jede Abteilung wird von einem Leiter oder einer Leiterin geführt. *
 1
 
+13
+
+SRL Nr. 73a
+
+Nr. 351
+
+5
+
 § 8a *
 
 Wahl der Abteilungsleiterinnen und -leiter sowie des stellvertretenden Kommandanten oder der stellvertretenden Kommandantin *
@@ -224,30 +237,7 @@ Antrag des Kommandanten oder der Kommandantin die Abteilungsleiterinnen und leit
 Polizeiregionen und Postenkreise
 Das Kantonsgebiet wird in Bezug auf die Sicherheitspolizei in folgende Polizeiregionen und Postenkreise aufgeteilt:
 a. * Polizeiregion Stadt Luzern
-1
-
-12
-
-SRL Nr. 73a
-
-Nr. 351
-b. *
-
-c. *
-
-d. *
-
-e.
-
-f.
-
-g.
-
-h.
-
-5
-
-Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
+b. * Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1. * …
 2.
 Ebikon: Ebikon, Buchrain, Dierikon
@@ -256,24 +246,26 @@ Ebikon: Ebikon, Buchrain, Dierikon
 Root: Root, Gisikon, Honau
 5.
 Weggis: Weggis, Greppen, Vitznau
-Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden
+c. * Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden
 und Gemeindeteilen:
 1.
 Reussbühl: Ortsteil Littau von Luzern
 2.
 Emmenbrücke: Emmen
 3. * Rothenburg: Rothenburg
-Polizeiregion Kriens-Horw mit folgenden Postenkreisen und zugeteilten Gemeinden:
+d. * Polizeiregion Kriens-Horw mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1.
 Horw: Horw
 2.
 Kriens: Kriens
 3.
 Malters: Malters, Schwarzenberg
+e.
 Polizeiregion Hochdorf mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1. * Hochdorf: Hochdorf, Ballwil, Hohenrain, Römerswil
 2. * Eschenbach: Eschenbach, Inwil, Rain
 3. * Hitzkirch: Hitzkirch, Aesch, Ermensee, Schongau
+f.
 Polizeiregion Sursee mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1.
 Sursee: Sursee, Geuensee, Knutwil, Mauensee, Nottwil, Oberkirch, Schenkon
@@ -285,11 +277,20 @@ Triengen: Triengen, Büron, Schlierbach
 5.
 Dagmersellen: Dagmersellen, Altishofen
 6. * Reiden: Reiden, Wikon
+g.
 Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1. * Willisau: Willisau, Hergiswil, Menznau
 2.
 Pfaffnau: Pfaffnau, Roggliswil
 3. * Schötz: Schötz, Alberswil, Egolzwil, Ettiswil, Nebikon, Wauwil
+1
+
+6
+
+Nr. 351
+
+h.
+
 4.
 Zell: Zell, Altbüron, Fischbach, Grossdietwil, Luthern, Ufhusen
 5.
@@ -303,10 +304,6 @@ Entlebuch: Entlebuch, Doppleschwand, Hasle, Romoos
 3. * Escholzmatt: Escholzmatt-Marbach
 4.
 Sörenberg: Flühli
-
-6
-
-Nr. 351
 
 4 Dienstgrade
 § 10
@@ -368,7 +365,15 @@ Leitung Dienst- oder Fachgruppe:
 Anwärter, Polizist, Gefreiter, Korporal
 Korporal, Wachtmeister, Wachtmeister
 mbV
+
+Nr. 351
+Funktionen
+
+7
+Dienstgrade
+
 Spezialisierter Polizeidienst:
+
 Korporal, Wachtmeister, Wachtmeister
 mbV
 Leitung Teilbereich Polizei:
@@ -382,10 +387,6 @@ Wahlbehörde in Einzelfällen nach eigenem Ermessen einen höheren Dienstgrad zu
 
 Der Dienstgrad der Kommandantin oder des Kommandanten wird von der Vorsteherin
 oder vom Vorsteher des Justiz- und Sicherheitsdepartementes festgelegt.
-
-Nr. 351
-
-7
 
 § 12
 
@@ -405,7 +406,7 @@ neuen Funktion angepasst werden.
 
 Einvernahme von Zeuginnen und Zeugen
 Das Polizeikommando bezeichnet die Polizeiangehörigen, die berechtigt sind, im Auftrag der Staatsanwaltschaft Zeuginnen und Zeugen einzuvernehmen (Art. 142 Abs. 2
-Schweizerische Strafprozessordnung vom 5. Oktober 200713; StPO).
+Schweizerische Strafprozessordnung vom 5. Oktober 200714; StPO).
 1
 
 § 13a *
@@ -414,6 +415,14 @@ Längere vorläufige Festnahme wegen Übertretung
 Soll eine Person wegen einer Übertretung länger als 3 Stunden vorläufig festgenommen werden, ist dies von einem Offizier oder einer Offizierin anzuordnen (Art. 219
 Abs. 5 StPO).
 1
+
+14
+
+SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+8
+
+Nr. 351
 
 6 Gewerbsmässige Gefahrenabwehr
 § 14
@@ -426,31 +435,23 @@ Bewilligungsvoraussetzungen nach § 30 des Gesetzes über die Luzerner Polizei z
 Juristische Personen haben Änderungen ihres Personalbestands der Luzerner Polizei
 unaufgefordert innert zehn Tagen zu melden.
 
-13
-
-SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-8
-
-Nr. 351
-
 7 Schlussbestimmungen
 § 15
 
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
-Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 199814,
+Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 199815,
 b.
 Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über
-die Kantonspolizei vom 16. Dezember 200315.
+die Kantonspolizei vom 16. Dezember 200316.
 1
 
 § 16
 1
 
-14
 15
+16
 
 Inkrafttreten
 Die Verordnung tritt am 1. Mai 2004 in Kraft. Sie ist zu veröffentlichen.
@@ -472,6 +473,7 @@ Ingress
 § 1 Abs. 2
 §2
 § 2 Abs. 2
+§ 2 Abs. 2, a.
 § 2 Abs. 3
 § 2 Abs. 3
 § 2 Abs. 4
@@ -532,6 +534,7 @@ Beschlussdatum
 21.01.2011
 11.06.2004
 22.01.2013
+05.07.2022
 22.01.2013
 04.09.2018
 21.01.2011
@@ -592,6 +595,7 @@ Inkrafttreten
 01.02.2011
 01.07.2004
 10.01.2013
+01.06.2022
 10.01.2013
 01.10.2018
 01.02.2011
@@ -645,6 +649,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -712,6 +717,7 @@ G 2007 378
 G 2011 47
 G 2004 331
 G 2013 34
+G 2022-037
 G 2013 34
 G 2018-051
 G 2011 47
@@ -827,6 +833,7 @@ Beschlussdatum
 09.12.2020
 09.12.2020
 28.09.2021
+05.07.2022
 
 Inkrafttreten
 01.05.2004
@@ -887,6 +894,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.11.2021
+01.06.2022
 
 Element
 Erlass
@@ -947,6 +955,7 @@ Ingress
 § 9 Abs. 1, e., 3.
 § 9 Abs. 1, g., 1.
 § 5 Abs. 1, b.
+§ 2 Abs. 2, a.
 
 Änderung
 Erstfassung
@@ -1003,6 +1012,7 @@ Titel geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1067,3 +1077,8 @@ G 2020-085
 G 2020-099
 G 2020-099
 G 2021-067
+G 2022-037
+
+Nr. 351
+
+11
