@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordonnance du 17 novembre 1999 sur l'organisation du Département fédéral de justice et police (Org DFJP)"
 short: "Org DFJP"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-57-20210101-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2000-57-20220601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du Département fédéral de justice et polic
 
 (Org DFJP)
 
-du 17 novembre 1999 (Etat le 1<sup>er</sup> janvier 2021)
+du 17 novembre 1999 (Etat le 1<sup>er</sup> juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -268,13 +268,15 @@ Fedpol gère:
 
 <sup>2</sup> Le Conseil fédéral convient avec les cantons des modalités de la collaboration visée à l’al. 1, en particulier pour ce qui est de l’exécution des tâches, de l’organisation et du financement.
 
-## Section 5[^68] Secrétariat d’État aux migrations[^69]
+<sup>3</sup> Fedpol peut conclure seul des conventions de nature opérationnelle, technique et administrative avec les autorités cantonales de poursuite pénale dans le cadre de l’accomplissement de ses tâches légales.[^68]
+
+## Section 5[^69] Secrétariat d’État aux migrations[^70]
 
 ###### Art. 12 Objectifs et fonctions
 
 <sup>1</sup>
 
-Le Secrétariat d’État aux migrations (SEM) est l’autorité compétente de la Confédération pour les questions relevant de l’immigration et de l’émigration, du droit des étrangers et de la nationalité suisse, ainsi qu’en matière d’asile et de réfugiés. Il poursuit notamment les objectifs suivants:[^70]
+Le Secrétariat d’État aux migrations (SEM) est l’autorité compétente de la Confédération pour les questions relevant de l’immigration et de l’émigration, du droit des étrangers et de la nationalité suisse, ainsi qu’en matière d’asile et de réfugiés. Il poursuit notamment les objectifs suivants:[^71]
 
 - a.
   assurer une politique cohérente en matière d’étrangers, notamment en ce qui concerne:
@@ -285,7 +287,7 @@ Le Secrétariat d’État aux migrations (SEM) est l’autorité compétente de 
 
 <sup>2</sup>
 
-Afin de poursuivre les objectifs visés à l’al. 1 dans les domaines des étrangers et de la nationalité, le SEM[^71] exerce les fonctions suivantes:
+Afin de poursuivre les objectifs visés à l’al. 1 dans les domaines des étrangers et de la nationalité, le SEM[^72] exerce les fonctions suivantes:
 
 - a. en collaboration avec le DFAE et d’autres services fédéraux intéressés, il crée les bases de la politique suisse en matière de visas et met au point des stratégies, qu’il met en œuvre, visant à lutter contre les abus commis dans le domaine du droit des étrangers, compte tenu de la situation internationale;
 - b. en collaboration avec le DEFR, il évalue quels sont les intérêts macro-économiques en relation avec la politique des étrangers;
@@ -306,43 +308,43 @@ Afin de poursuivre les objectifs visés à l’al. 1 dans les domaines des étra
 
 <sup>1</sup> Le SEM instruit les recours adressés au Conseil fédéral pour violation de traités internationaux touchant la libre circulation et l’établissement.
 
-<sup>2</sup> D’entente avec le DFAE, il prépare des accords de réadmission et de transit, des accords sur le versement de contributions au sens de l’art. 114 de la loi du 26 juin 1998 sur l’asile[^72], ainsi que des conventions de partenariat dans le domaine des migrations, et les exécute.[^73]
+<sup>2</sup> D’entente avec le DFAE, il prépare des accords de réadmission et de transit, des accords sur le versement de contributions au sens de l’art. 114 de la loi du 26 juin 1998 sur l’asile[^73], ainsi que des conventions de partenariat dans le domaine des migrations, et les exécute.[^74]
 
 <sup>3</sup> Il établit des pièces de légitimation pour les réfugiés, les personnes sans papiers et les apatrides.
 
-<sup>4</sup> En outre, il entretient un service d’information et de conseil en vue du placement de stagiaires.[^74]
+<sup>4</sup> En outre, il entretient un service d’information et de conseil en vue du placement de stagiaires.[^75]
 
 ###### Art. 14 Compétences particulières
 
 <sup>1</sup> Le SEM est habilité à régler toutes les affaires relevant de la nationalité suisse.
 
-<sup>2</sup> Il a qualité pour recourir devant le Tribunal fédéral, dans les domaines du droit des étrangers et de la nationalité, contre des décisions cantonales de dernière instance.[^75]
+<sup>2</sup> Il a qualité pour recourir devant le Tribunal fédéral, dans les domaines du droit des étrangers et de la nationalité, contre des décisions cantonales de dernière instance.[^76]
 
 <sup>3</sup> Il est compétent en matière de reconnaissance de la qualité d’apatride.
 
 ## Section 6 ...
 
-###### Art. 15 et 16[^76]
+###### Art. 15 et 16[^77]
 
 ## Section 7 ...
 
-###### Art. 17 et 18[^77]
+###### Art. 17 et 18[^78]
 
 ## Section 8 ...
 
-###### Art. 19 à 21[^78]
+###### Art. 19 à 21[^79]
 
 ## Section 9 ...
 
-###### Art. 22 à 24[^79]
+###### Art. 22 à 24[^80]
 
 # Chapitre 3 Unités de l’administration fédérale décentralisée
 
-## Section 1[^80] Service chargé de la surveillance de la correspondance par poste et télécommunication
+## Section 1[^81] Service chargé de la surveillance de la correspondance par poste et télécommunication
 
-###### Art. 25[^81]
+###### Art. 25[^82]
 
-Le service chargé de la surveillance de la correspondance par poste et télécommunication au sens de l’art. 3 de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^82] est rattaché administrativement au Secrétariat général.
+Le service chargé de la surveillance de la correspondance par poste et télécommunication au sens de l’art. 3 de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^83] est rattaché administrativement au Secrétariat général.
 
 ###### Art. 26 et 27
 
@@ -354,49 +356,49 @@ Abrogés
 
 <sup>1</sup> L’Institut suisse de droit comparé (ISDC), centre de documentation et de recherche en matière de droit comparé, de droit étranger et de droit international, donne aux autorités et aux particuliers accès à des informations concernant le droit étranger et donne des avis sur des questions de droit relevant de son domaine d’activité.
 
-<sup>2</sup> Son statut, ses tâches et son organisation sont régis par la loi fédérale du 6 octobre 1978 sur l’Institut suisse de droit comparé[^83].
+<sup>2</sup> Son statut, ses tâches et son organisation sont régis par la loi fédérale du 6 octobre 1978 sur l’Institut suisse de droit comparé[^84].
 
 ## Section 3 Institut fédéral de la Propriété intellectuelle
 
 ###### Art. 29
 
-<sup>1</sup> Conformément à la loi fédérale du 24 mars 1995 sur le statut et les tâches de l’Institut fédéral de la Propriété intellectuelle[^84], ce dernier est l’autorité compétente de la Confédération pour les questions relevant des biens immatériels[^85]. Il accomplit ses tâches dans le cadre des lois et accords internationaux applicables en la matière.
+<sup>1</sup> Conformément à la loi fédérale du 24 mars 1995 sur le statut et les tâches de l’Institut fédéral de la Propriété intellectuelle[^85], ce dernier est l’autorité compétente de la Confédération pour les questions relevant des biens immatériels[^86]. Il accomplit ses tâches dans le cadre des lois et accords internationaux applicables en la matière.
 
 <sup>2</sup> Il s’acquitte, sous la surveillance du DFJP, de ses tâches d’intérêt général et des autres tâches que le Conseil fédéral lui confie.
 
-<sup>3</sup> Il a qualité pour recourir devant le Tribunal fédéral dans son domaine de compétences.[^86]
+<sup>3</sup> Il a qualité pour recourir devant le Tribunal fédéral dans son domaine de compétences.[^87]
 
-## Section 4[^87] Autorité fédérale de surveillance en matière de révision
+## Section 4[^88] Autorité fédérale de surveillance en matière de révision
 
 ###### Art. 29a
 
 <sup>1</sup> L’Autorité fédérale de surveillance en matière de révision est l’autorité compétente de la Confédération pour les questions d’agrément des personnes physiques et des entreprises qui fournissent des prestations en matière de révision prévues par la loi, de surveillance des organes de révision des sociétés ouvertes au public et d’entraide administrative et judiciaire dans le domaine de la surveillance de la révision.
 
-<sup>2</sup> Son statut, ses tâches, ses compétences et son organisation sont régis par la loi du 16 décembre 2005 sur la surveillance de la révision[^88], par l’ordonnance du 22 août 2007 sur la surveillance de la révision[^89] et par les accords internationaux applicables.
+<sup>2</sup> Son statut, ses tâches, ses compétences et son organisation sont régis par la loi du 16 décembre 2005 sur la surveillance de la révision[^89], par l’ordonnance du 22 août 2007 sur la surveillance de la révision[^90] et par les accords internationaux applicables.
 
-## Section 5[^90] Commission fédérale des maisons de jeu
+## Section 5[^91] Commission fédérale des maisons de jeu
 
 ###### Art. 29b
 
-<sup>1</sup> L’organisation et les tâches de la Commission fédérale des maisons de sont régies par les art. 46 à 53 de la loi du 18 décembre 1998 sur les maisons de jeu[^91].
+<sup>1</sup> L’organisation et les tâches de la Commission fédérale des maisons de sont régies par les art. 46 à 53 de la loi du 18 décembre 1998 sur les maisons de jeu[^92].
 
 <sup>2</sup> La commission et son secrétariat sont rattachés administrativement au Secrétariat général.
 
-## Section 6[^92] Commission arbitrale fédérale pour la gestion de droits d’auteur et de droits voisins
+## Section 6[^93] Commission arbitrale fédérale pour la gestion de droits d’auteur et de droits voisins
 
 ###### Art. 29c
 
-<sup>1</sup> L’organisation et les tâches de la Commission arbitrale fédérale pour la gestion de droits d’auteur et de droits voisins sont régies par les art. 55 à 60 de la loi du 9 octobre 1992 sur le droit d’auteur[^93].
+<sup>1</sup> L’organisation et les tâches de la Commission arbitrale fédérale pour la gestion de droits d’auteur et de droits voisins sont régies par les art. 55 à 60 de la loi du 9 octobre 1992 sur le droit d’auteur[^94].
 
 <sup>2</sup> La commission et son secrétariat sont rattachés administrativement au Secrétariat général.
 
-## Section 7<sup>[^94]</sup> Institut fédéral de métrologie
+## Section 7<sup>[^95]</sup> Institut fédéral de métrologie
 
 ###### Art. 29d
 
 <sup>1</sup> L’Institut fédéral de métrologie (METAS) est l’autorité compétente de la Confédération pour les questions de métrologie.
 
-<sup>2</sup> Son organisation et ses tâches sont régies par la loi fédérale du 17 juin 2011 sur la métrologie[^95] et par la loi du 17 juin 2011 sur l’Institut fédéral de métrologie[^96].
+<sup>2</sup> Son organisation et ses tâches sont régies par la loi fédérale du 17 juin 2011 sur la métrologie[^96] et par la loi du 17 juin 2011 sur l’Institut fédéral de métrologie[^97].
 
 <sup>3</sup> METAS a qualité pour recourir devant le Tribunal fédéral dans son domaine de compétences.
 
@@ -420,13 +422,13 @@ I
 
 L’acte législatif suivant est abrogé:
 
-Ordonnance du 7 septembre 1977 sur la représentation du Conseil fédéral devant la Commission européenne des droits de l’homme et la Cour européenne des droits de l’homme[^97]
+Ordonnance du 7 septembre 1977 sur la représentation du Conseil fédéral devant la Commission européenne des droits de l’homme et la Cour européenne des droits de l’homme[^98]
 
 II
 
 Les actes législatifs suivants sont modifiés comme suit:
 
-...[^98]
+...[^99]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
@@ -438,7 +440,7 @@ Les actes législatifs suivants sont modifiés comme suit:
 [^8]: Abrogée par le ch. I de l’O du 19 déc. 2003, avec effet au 1er fév. 2004 (RO 2004 433).
 [^9]: Introduit par l’art. 125 ch. 2 de l’O du 23 fév. 2000 sur les maisons de jeu (RO 2000 766). Abrogé par le ch. I de l’O du 27 oct. 2010, avec effet au 1er janv. 2011 (RO 2010 5051).
 [^10]: Introduit par le ch. II 2 de l’O du 22 août 2007 (RO 2007 3967). Abrogé par le ch. I de l’O du 27 oct. 2010, avec effet au 1er janv. 2011 (RO 2010 5051).
-[^11]: [RO 1996 1651, 2000 1157, 2008 5949. RO 2009 6137 ch. II 1]. Voir actuellement les art. 8l à 8t de l’O du 25 nov. 1998 sur l’organisation du gouvernement et de l’administration (RS 172.010.1).
+[^11]: [RO 1996 1651; 2000 1157;2008 5949. RO 2009 6137 ch. II 1]. Voir actuellement les art. 8l à 8t de l’O du 25 nov. 1998 sur l’organisation du gouvernement et de l’administration (RS 172.010.1).
 [^12]: Introduit par le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5391).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er juil. 2000 (RO 2000 1849).
 [^14]: Nouvelle expression selon le ch. I de l’O du 4 déc. 2000, en vigueur depuis le 1er janv. 2001 (RO 2001 265).
@@ -489,40 +491,41 @@ Les actes législatifs suivants sont modifiés comme suit:
 [^59]: Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
 [^60]: Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
 [^61]: RS 101
-[^62]: Nouvelle teneur selon le ch. II 9 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+[^62]: Nouvelle teneur selon l’annexe 4 ch. II 9 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 [^63]: Abrogé par le ch. I de l’O du 2 mars 2018, avec effet au 15 avr. 2018 (RO 2018 1241).
 [^64]: RS 143.1
 [^65]: Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
 [^66]: Introduit par le ch. I de l’O du 17 oct. 2007 (RO 2007 4787). Nouvelle teneur selon de l’annexe 4 ch. II 9 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 [^67]: Introduit par le ch. I de l’O du 2 mars 2018, en vigueur depuis le 15 avr. 2018 (RO 2018 1241).
-[^68]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4813).
-[^69]: Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4451).
+[^68]: Introduit par le ch. I 6 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^69]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4813).
 [^70]: Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4451).
-[^71]: Nouvelle expression selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4451). Il a été tenu compte de cette mod. dans tout le texte.
-[^72]: RS 142.31
-[^73]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 4003).
-[^74]: Nouvelle teneur selon l’art. 76 ch. 2 de l’O du 7 oct. 2015 sur les Suisses de l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3879).
-[^75]: Nouvelle teneur selon le ch. II 10 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^76]: Abrogée par le ch. II 2 de l’O du 25 juin 2003, avec effet au 1er juil. 2003 (RO 2003 2122).
-[^77]: Abrogée par le ch. I de l’O du 28 juin 2000, avec effet au 1er juil. 2000 (RO 2000 1849).
-[^78]: Abrogés par l’annexe ch. 3 de l’O du 21 nov. 2012 sur l’Institut fédéral de métrologie, avec effet au 1er janv. 2013 (RO 2012 6887).
-[^79]: Abrogée par le ch. I de l’O du 3 nov. 2004, avec effet au 1er janv. 2005 (RO 2004 4813).
-[^80]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5051).
-[^81]: Nouvelle teneur selon l’art. 73 ch. 1 de l’O du 15 nov. 2017 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 147).
-[^82]: RS 780.1
-[^83]: [RO 1979 3199, 1997 896, 2006 2197 annexe ch. 40. RO 2019 3199 art. 23 al. 1]. Voir actuellement la LF du 28 sept. 2018 (RS 425.1).
-[^84]: RS 172.010.31
-[^85]: RS 231.1 à 232.23,0.231.0 à 0.232.163
-[^86]: Introduit par le ch. II 10 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-[^87]: Introduite par l’annexe ch. II 2 de l’O du 22 août 2007 sur la surveillance de la révision, en vigueur depuis le 1er sept. 2007 (RO 2007 3989).
-[^88]: RS 221.302
-[^89]: RS 221.302.3
-[^90]: Introduite par le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5051).
-[^91]: [RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15. RO 2018 5103 annexe ch. I 2]. Voir actuellement la LF du 29 sept. 2017 sur les jeux d’argent (RS 935.51).
-[^92]: Introduite par le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5051).
-[^93]: RS 231.1
-[^94]: Introduite par l’annexe ch. 3 de l’O du 21 nov. 2012 sur l’Institut fédéral de métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6887).
-[^95]: RS 941.20
-[^96]: RS 941.27
-[^97]: [RO 1977 1549]
-[^98]: Les mod. peuvent être consultées au RO 2000 291.
+[^71]: Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4451).
+[^72]: Nouvelle expression selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4451). Il a été tenu compte de cette mod. dans tout le texte.
+[^73]: RS 142.31
+[^74]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 4003).
+[^75]: Nouvelle teneur selon l’art. 76 ch. 2 de l’O du 7 oct. 2015 sur les Suisses de l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3879).
+[^76]: Nouvelle teneur selon le ch. II 10 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^77]: Abrogée par le ch. II 2 de l’O du 25 juin 2003, avec effet au 1er juil. 2003 (RO 2003 2122).
+[^78]: Abrogée par le ch. I de l’O du 28 juin 2000, avec effet au 1er juil. 2000 (RO 2000 1849).
+[^79]: Abrogés par l’annexe ch. 3 de l’O du 21 nov. 2012 sur l’Institut fédéral de métrologie, avec effet au 1er janv. 2013 (RO 2012 6887).
+[^80]: Abrogée par le ch. I de l’O du 3 nov. 2004, avec effet au 1er janv. 2005 (RO 2004 4813).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5051).
+[^82]: Nouvelle teneur selon l’art. 73 ch. 1 de l’O du 15 nov. 2017 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 147).
+[^83]: RS 780.1
+[^84]: [RO 1979 3199, 1997 896, 2006 2197 annexe ch. 40. RO 2019 3199 art. 23 al. 1]. Voir actuellement la LF du 28 sept. 2018 (RS 425.1).
+[^85]: RS 172.010.31
+[^86]: RS 231.1 à 232.23,0.231.0 à 0.232.163
+[^87]: Introduit par le ch. II 10 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+[^88]: Introduite par l’annexe ch. II 2 de l’O du 22 août 2007 sur la surveillance de la révision, en vigueur depuis le 1er sept. 2007 (RO 2007 3989).
+[^89]: RS 221.302
+[^90]: RS 221.302.3
+[^91]: Introduite par le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5051).
+[^92]: [RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15. RO 2018 5103 annexe ch. I 2]. Voir actuellement la LF du 29 sept. 2017 sur les jeux d’argent (RS 935.51).
+[^93]: Introduite par le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5051).
+[^94]: RS 231.1
+[^95]: Introduite par l’annexe ch. 3 de l’O du 21 nov. 2012 sur l’Institut fédéral de métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6887).
+[^96]: RS 941.20
+[^97]: RS 941.27
+[^98]: [RO 1977 1549]
+[^99]: Les mod. peuvent être consultées au RO 2000 291.
