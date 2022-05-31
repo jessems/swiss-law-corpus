@@ -4,8 +4,8 @@ sr: "360.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/29"
 title: "Ordonnance du 30 novembre 2001 concernant l'exécution de tâches de police judiciaire au sein de l'Office fédéral de la police"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-29-20220101-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2002-29-20220601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>concernant l’exécution de tâches de police judiciaire au sein de l’Office fédéral de la police
 
-du 30 novembre 2001 (Etat le 1<sup>er</sup> janvier 2022)
+du 30 novembre 2001 (Etat le 1<sup>er</sup> juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -29,8 +29,8 @@ La Police judiciaire fédérale au sein de l’Office fédéral de la police (fe
 - b. en tant qu’office central de lutte contre le crime organisé selon l’art. 7 LOC;
 - c. en tant qu’office central de lutte contre le trafic illicite de stupéfiants selon l’art. 9 LOC et l’art. 29 de la loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes (LStup)[^6];
 - d. en tant qu’office central de lutte contre la fausse monnaie selon l’art. 12 de la Convention internationale du 20 avril 1929 pour la répression du faux monnayage[^7];
-- e. en tant qu’office central de lutte contre la traite des blanches selon l’art. 1 de l’Arrangement international du 18 mai 1904 en vue d’assurer une protection efficace contre le trafic criminel connu sous le nom de traite des blanches[^8];
-- f. en tant qu’office central de lutte contre la circulation des publications obscènes selon l’art. 1 de l’Arrangement du 4 mai 1910 relatif à la répression de la circulation des publications obscènes[^9].
+- e.[^8] en tant qu’office central de lutte contre la traite d’êtres humains selon l’art. 5, al. 1, de la Convention du 16 mai 2005 sur la lutte contre la traite des êtres humains[^9];
+- f. en tant qu’office central de lutte contre la circulation des publications obscènes selon l’art. 1 de l’Arrangement du 4 mai 1910 relatif à la répression de la circulation des publications obscènes[^10].
 
 ###### Art. 2 Tâches de police judiciaire
 
@@ -38,11 +38,11 @@ La Police judiciaire fédérale au sein de l’Office fédéral de la police (fe
 
 <sup>2</sup> Dans le cadre de ses activités de police judiciaire, la Police judiciaire fédérale procède à des analyses opérationnelles qui permettent d’assurer un suivi constant et d’apporter un soutien dans le traitement de cas complexes.
 
-<sup>3</sup> La communication de données issues de procédures d’enquêtes de police judiciaire est réglée conformément aux dispositions de la PPF et de la loi fédérale du 20 mars 1981 sur l’entraide internationale en matière pénale[^10].
+<sup>3</sup> La communication de données issues de procédures d’enquêtes de police judiciaire est réglée conformément aux dispositions de la PPF et de la loi fédérale du 20 mars 1981 sur l’entraide internationale en matière pénale[^11].
 
-###### Art. 3[^11] Tâches en tant qu’office central
+###### Art. 3[^12] Tâches en tant qu’office central
 
-<sup>1</sup> En tant qu’office central de lutte contre le crime international organisé, la Police judiciaire fédérale exécute, en collaboration avec la division principale Coopération policière internationale de l’office, les tâches d’information et de coordination prévues à l’art. 2, let. a, b, d et e, LOC.
+<sup>1</sup> En tant qu’office central de lutte contre le crime international organisé, la Police judiciaire fédérale exécute, en collaboration avec la division principale Coopération policière internationale de fedpol, les tâches prévues à l’art. 2*a*, let. a, b, d, e et f, LOC.[^13]
 
 <sup>2</sup>
 
@@ -54,7 +54,38 @@ Dans le cadre de ses activités de coordination, la Police judiciaire fédérale
 
 <sup>2bis</sup> La division principale Coopération policière internationale est chargée d’assurer l’assistance aux agents de liaison étrangers stationnés en Suisse.
 
-<sup>3</sup> Les tâches d’analyse stratégique décrites à l’art. 2, let. c, LOC sont exécutées par la division Analyse de l’office. Elles consistent d’une part en l’analyse de données portant sur des groupes de malfaiteurs, notamment leur origine, leur composition, leur type de délinquance, leurs caractéristiques, les types de délits et les méthodes d’action criminelle; la division Analyse de l’office établit d’autre part des rapports de situation à l’intention du Département fédéral de justice et police, ainsi que des autorités de poursuite pénale de la Confédération et des cantons. L’accès à ces rapports, rendus anonymes, peut être également accordé à d’autres autorités et organisations, dans la mesure où cela est nécessaire à l’accomplissement de leurs tâches. La dépersonnalisation n’est toutefois pas requise si le public a déjà été informé par une autorité de poursuite pénale de l’identité des personnes concernées, ainsi que des faits les concernant. La communication des données personnelles selon les art. 5 à 7 demeure réservée.
+<sup>3</sup> La tâche visée à l’art. 2*a*, let. c, LOC incombe à la Police judiciaire fédérale. Elle consiste d’une part en l’analyse de données portant sur des groupes de malfaiteurs, notamment leur origine, leur composition, leur type de délinquance, leurs caractéristiques, les types de délits et les méthodes d’action criminelle; la division Analyse de l’office établit d’autre part des rapports de situation à l’intention du Département fédéral de justice et police, ainsi que des autorités de poursuite pénale de la Confédération et des cantons. L’accès à ces rapports, rendus anonymes, peut être également accordé à d’autres autorités et organisations, dans la mesure où cela est nécessaire à l’accomplissement de leurs tâches. La dépersonnalisation n’est toutefois pas requise si le public a déjà été informé par une autorité de poursuite pénale de l’identité des personnes concernées, ainsi que des faits les concernant. La communication des données personnelles selon les art. 5 à 7 demeure réservée.[^14]
+
+###### Art. 3a[^15] Attestation
+
+<sup>1</sup>
+
+L’attestation prévue à l’art. 23n, al. 8, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)[^16] doit contenir les données suivantes:
+
+- a.
+  sur la personne dont le document de voyage a été mis sous séquestre ou saisi:
+  - 1. photo,
+  - 2. noms et prénoms,
+  - 3. sexe,
+  - 4. lieu de naissance,
+  - 5. date de naissance,
+  - 6. lieux d’origine,
+  - 7. nationalités,
+  - 8. taille,
+  - 9. signature;
+- b.
+  sur le document de voyage mis sous séquestre ou saisi, si elles sont disponibles:
+  - 1. catégorie,
+  - 2. numéro,
+  - 3. date d’établissement,
+  - 4. durée de validité;
+- c. une mention signalant que la personne n’a pas le droit de quitter la Suisse.
+
+<sup>2</sup> Si la personne concernée est un ressortissant étranger, l’attestation ne précisera pas le lieu d’origine ni la nationalité.
+
+<sup>3</sup> Si un document de voyage étranger est saisi (art. 23*n*, al. 2, let. b, LMSI), fedpol informe le service du Secrétariat d’État aux migrations compétent pour les documents de voyage.
+
+<sup>4</sup> Tout document de voyage mis sous séquestre ou saisi est rendu à la personne concernée dès que les motifs de la mise sous séquestre ou de la saisie ne sont plus valables.
 
 ###### Art. 4 Collaboration avec les autorités
 
@@ -63,12 +94,15 @@ Dans le cadre de ses activités de coordination, la Police judiciaire fédérale
 Les autorités énumérées ci-après sont tenues, sur demande de la Police judiciaire fédérale, de collaborer et de fournir des renseignements au sens de l’art. 4 LOC:
 
 - a. les autorités de poursuite pénale, notamment les ministères publics, les juges d’instruction, les autorités d’entraide judiciaire et les organes de police judiciaire de la Confédération et des cantons;
-- b. les services de police, notamment les organes de la police de sûreté et de la police administrative de la Confédération et des cantons, ainsi que les autorités fédérales chargées de l’application de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)[^12];
+- b.[^17] les services de police, notamment les organes de la police de sûreté et de la police administrative de la Confédération et des cantons, ainsi que les autorités fédérales chargées de l’exécution de la LMSI[^18];
 - c. les organes de surveillance des frontières et les services douaniers;
-- d.[^13] les autorités de la Confédération et des cantons assumant des tâches relevant du droit des étrangers, compétentes en matière d’entrée et de séjour d’étrangers ou d’octroi du droit d’asile ou chargées de rendre les décisions d’admission provisoire;
+- d.[^19] les autorités de la Confédération et des cantons assumant des tâches relevant du droit des étrangers, compétentes en matière d’entrée et de séjour d’étrangers ou d’octroi du droit d’asile ou chargées de rendre les décisions d’admission provisoire;
 - e. les contrôles des habitants et les registres publics, notamment les registres du commerce, les registres d’état civil, les registres fiscaux, les registres de la circulation routière, les registres fonciers et les registres de l’aviation civile;
 - f. les autorités compétentes en matière de relations diplomatiques et consulaires;
-- g. les autorités chargées de délivrer les autorisations de la circulation pour certains biens.
+- g. les autorités chargées de délivrer les autorisations de la circulation pour certains biens;
+- h.[^20] l’Office fédéral de l’environnement;
+- i.[^21] le Secrétariat d’État à l’économie;
+- j.[^22] les autorités qui passent des marchés publics.
 
 <sup>2</sup> Les autorités mentionnées à l’al. 1 sont tenues de fournir des renseignements dans la mesure où les données personnelles réclamées sont indispensables à l’accomplissement des tâches légales de la Police judiciaire fédérale. En outre, elles communiquent à cette dernière tous les renseignements sans caractère personnel qui lui sont nécessaires pour accomplir ses tâches légales et elles lui fournissent un appui logistique.
 
@@ -92,7 +126,7 @@ Les renseignements selon l’al. 2 comportent notamment:
 Afin de les assister dans l’accomplissement de leurs tâches légales, la Police judiciaire fédérale peut en outre communiquer spontanément des données personnelles aux autorités suivantes:
 
 - a. les autorités mentionnées à l’art. 4, al. 1, let. a, dans le cadre de procédures pénales, d’enquête de police judiciaire et de procédures d’entraide judiciaire;
-- b. les autorités mentionnées à l’art. 4, al. 1, let. b et c, dans le cadre d’enquêtes de police judiciaire, ainsi que pour l’accomplissement des tâches au sens de la LMSI[^14];
+- b. les autorités mentionnées à l’art. 4, al. 1, let. b et c, dans le cadre d’enquêtes de police judiciaire, ainsi que pour l’accomplissement des tâches au sens de la LMSI[^23];
 - c. les autorités mentionnées à l’art. 4, al. 1, let. d, chargées d’accomplir des tâches de police des étrangers, d’empêcher ou de réprimer les infractions aux dispositions relatives à l’entrée et au séjour des étrangers et à la législation en matière d’asile.
 
 ###### Art. 6 Communication de données à d’autres destinataires
@@ -107,11 +141,11 @@ Si cela lui est nécessaire pour obtenir les renseignements dont elle a besoin e
 - d. les organisations internationales exerçant des fonctions de poursuite pénale et de police (notamment EUROPOL et INTERPOL), dans la mesure où les conditions énumérées à l’art. 13, al. 2, LOC sont remplies;
 - e. les autorités financières de la Confédération et des cantons;
 - f. l’Administration fédérale des finances;
-- g. l’Autorité fédérale de surveillance des marchés financiers[^15];
+- g. l’Autorité fédérale de surveillance des marchés financiers[^24];
 - h. la Commission fédérale des maisons de jeu;
-- i. l’Autorité fédérale de surveillance des marchés financiers[^16];
+- i. l’Autorité fédérale de surveillance des marchés financiers[^25];
 - j. le Secrétariat d’État à l’économie;
-- k. les autorités fédérales chargées des contrôles de sécurité relatifs à des personnes et des mesures de protection au sens de l’art. 2, al. 4, let. c et d, LMSI[^17];
+- k. les autorités fédérales chargées des contrôles de sécurité relatifs à des personnes et des mesures de protection au sens de l’art. 2, al. 4, let. c et d, LMSI[^26];
 - l. l’Office fédéral de l’aviation civile;
 - m. les autorités compétentes en matière d’acquisition de terrains par des personnes résidant à l’étranger;
 - n. les organisations non étatiques qui oeuvrent notamment en faveur de la lutte contre l’exploitation sexuelle à des fins commerciales, dans la mesure où il s’agit de prévenir et d’identifier des formes spécifiques de criminalité;
@@ -119,21 +153,22 @@ Si cela lui est nécessaire pour obtenir les renseignements dont elle a besoin e
 
 <sup>2</sup>
 
-Afin de les assister dans l’accomplissement de leurs tâches légales, la Police judiciaire fédérale peut en outre communiquer spontanément des données personnelles aux autorités suivantes:
+La Police judiciaire fédérale peut en outre communiquer spontanément des données personnelles aux autorités ci-après afin qu’elles puissent accomplir leurs tâches légales:[^27]
 
 - a. les autres services de fedpol;
 - b. les autorités d’autres États exerçant des fonctions de poursuite pénale, pour leurs enquêtes de police judiciaire, dans la mesure où les conditions énumérées à l’art. 13, al. 2, LOC sont remplies;
 - c. les organisations internationales exerçant des fonctions de poursuite pénale et de police (notamment EUROPOL et INTERPOL), pour le traitement d’affaires déterminées, dans la mesure où les conditions énumérées à l’art. 13, al. 2, LOC sont remplies;
 - d. les autorités financières de la Confédération et des cantons, pour leurs enquêtes de police judiciaire dans le domaine fiscal;
 - e. l’Administration fédérale des finances, dans le cadre des procédures pénales administratives qu’elle mène;
-- f.[^18] l’Autorité fédérale de surveillance des marchés financiers, pour l’assister dans son activité de surveillance dans le cadre des lois sur les marchés financiers conformément à l’art. 1, al. 1, de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^19], s’il s’agit d’informations fiables qui sont nécessaires à une procédure ou susceptibles d’entraîner l’ouverture d’une procédure;
+- f.[^28] l’Autorité fédérale de surveillance des marchés financiers, pour l’assister dans son activité de surveillance dans le cadre des lois sur les marchés financiers conformément à l’art. 1, al. 1, de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^29], s’il s’agit d’informations fiables qui sont nécessaires à une procédure ou susceptibles d’entraîner l’ouverture d’une procédure;
 - g. la Commission fédérale des maisons de jeu, pour l’assister dans son activité de surveillance découlant de la législation sur les maisons de jeu;
-- h.[^20] …
-- i. les autorités fédérales chargées des contrôles de sécurité relatifs à des personnes et des mesures de protection au sens de l’art. 2, al. 4, let. c et d, LMSI, pour leurs investigations, s’il s’agit d’informations fiables.
+- h.[^30] …
+- i.[^31] les autorités fédérales chargées des contrôles de sécurité relatifs à des personnes et des mesures de protection au sens de l’art. 2, al. 2, let. a et b, LMSI[^32] pour leurs investigations, s’il s’agit d’informations fiables;
+- j.[^33] le service de police cantonal compétent, dans le cadre de la vérification des an-técédents visée aux art. 108b à 108e de la loi fédérale du 21 décembre 1948 sur l’aviation (LA), pour déterminer le risque pour la sécurité, s’il s’agit d’informations fiables.
 
-<sup>3</sup> Toutes les données personnelles sont communiquées sur requête aux autorités de surveillance de la Confédération et des cantons, ainsi qu’au Préposé fédéral à la protection des données et à la transparence[^21], pour l’exercice de leurs fonctions de contrôle.
+<sup>3</sup> Toutes les données personnelles sont communiquées sur requête aux autorités de surveillance de la Confédération et des cantons, ainsi qu’au Préposé fédéral à la protection des données et à la transparence[^34], pour l’exercice de leurs fonctions de contrôle.
 
-<sup>4</sup> Tous les dossiers dont la Police judiciaire fédérale n’a plus besoin en permanence sont proposés aux Archives fédérales en vue d’archivage, conformément à la loi fédérale du 26 juin 1998 sur l’archivage[^22].
+<sup>4</sup> Tous les dossiers dont la Police judiciaire fédérale n’a plus besoin en permanence sont proposés aux Archives fédérales en vue d’archivage, conformément à la loi fédérale du 26 juin 1998 sur l’archivage[^35].
 
 ###### Art. 7 Restrictions de communication de données
 
@@ -147,7 +182,7 @@ Afin de les assister dans l’accomplissement de leurs tâches légales, la Poli
 
 ###### Art. 8 Agents de liaison
 
-<sup>1</sup> Les agents de liaison sont déclarés comme attachés diplomatiques de l’Ambassade de Suisse dans l’État d’accueil. Ils sont placés sous la conduite de la division principale Coopération policière internationale.[^23]
+<sup>1</sup> Les agents de liaison sont déclarés comme attachés diplomatiques de l’Ambassade de Suisse dans l’État d’accueil. Ils sont placés sous la conduite de la division principale Coopération policière internationale.[^36]
 
 <sup>2</sup>
 
@@ -162,9 +197,9 @@ Ils sont chargés en particulier des tâches suivantes:
 
 <sup>3</sup> Pour remplir leurs tâches, ils coopèrent avec les autorités étrangères, dans le cadre de l’art. 13, al. 2, LOC et de l’art. 6, al. 2, let. a et b, de la présente ordonnance. La coopération avec les autorités nationales est régie par les art. 4 à 7.
 
-<sup>3bis</sup> D’entente avec l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^24], fedpol peut déléguer des tâches de ses propres agents de liaison aux agents de liaison de l’OFDF. Dans le cadre des tâches confiées par fedpol, les agents de liaison de l’OFDF possèdent les mêmes droits que les agents de liaison de fedpol quant à l’accès aux systèmes d’information et au traitement des données, dans la mesure où cela est nécessaire à l’accomplissement de leurs tâches.[^25]
+<sup>3bis</sup> ...[^37]
 
-<sup>4</sup> Le Département fédéral de justice et police est habilité à conclure avec les États étrangers des accords portant sur le stationnement d’agents de liaison de fedpol.[^26]
+<sup>4</sup> Le Département fédéral de justice et police est habilité à conclure avec les États étrangers des accords portant sur le stationnement d’agents de liaison de fedpol.[^38]
 
 ###### Art. 9 Obligation d’informer dans le domaine du crime organisé
 
@@ -183,11 +218,11 @@ Ces autorités doivent fournir des renseignements sur l’ouverture et la suspen
 
 ###### Art. 10 Obligation d’informer dans le domaine du trafic illicite de stupéfiants
 
-<sup>1</sup> Sont soumis à l’obligation d’informer conformément à l’art. 10 LOC les autorités de poursuite pénale, notamment les ministères publics, les juges d’instruction, les autorités d’entraide judiciaire et les organes de la police judiciaire des cantons, qui sont chargées de réprimer les infractions à la LStup[^27].
+<sup>1</sup> Sont soumis à l’obligation d’informer conformément à l’art. 10 LOC les autorités de poursuite pénale, notamment les ministères publics, les juges d’instruction, les autorités d’entraide judiciaire et les organes de la police judiciaire des cantons, qui sont chargées de réprimer les infractions à la LStup[^39].
 
 <sup>2</sup> Ces autorités doivent signaler conformément à l’art. 10 LOC toutes les enquêtes ouvertes sur une infraction à la LStup, ainsi que les mesures techniques de surveillance en rapport avec ces enquêtes. Si l’infraction concerne exclusivement la consommation ou le commerce de petites quantités de stupéfiants, le service soumis à l’obligation d’informer est autorisé, tout en invoquant ces circonstances, à ne fournir que de brèves informations.
 
-###### Art. 10a[^28] Aide financière allouée à l’Institut suisse de police
+###### Art. 10a[^40] Aide financière allouée à l’Institut suisse de police
 
 <sup>1</sup> Les prestations de l’Institut suisse de police (ISP) donnant droit à une aide financière de la Confédération sont notamment les cours de formation et de formation continue qui ont trait à la sûreté intérieure et qui sont organisés en faveur des collaborateurs de la Confédération ou des organes de sûreté cantonaux. L’aide financière est fixée forfaitairement sur la base du programme annuel de l’ISP.
 
@@ -195,39 +230,51 @@ Ces autorités doivent fournir des renseignements sur l’ouverture et la suspen
 
 ###### Art. 11 Abrogation du droit en vigueur
 
-L’ordonnance du 19 novembre 1997 sur les Offices centraux de police criminelle près l’Office fédéral de la police[^29] est abrogée.
+L’ordonnance du 19 novembre 1997 sur les Offices centraux de police criminelle près l’Office fédéral de la police[^41] est abrogée.
 
-###### Art. 12[^30] Entrée en vigueur
+###### Art. 12[^42] Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2002.
 
 [^1]: RS 360
 [^2]: RS 361
-[^3]: [RS 3 295; RO 1971 777 III ch. 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 app. ch. 7, 2000 505 ch. I 3 2719 ch. II 3 2725, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205 annexe ch. 10, 2007 6087, 2008 1607 annexe ch. I 4989 annexe 1 ch. 6 5463 annexe ch. 3, 2009 6605 annexe ch. II 3. RO 2010 1881 annexe 1 ch. I 1]. Voir actuellement le code de procédure pénale suisse du 5 oct. 2007 (RS 312.0).
+[^3]: [RS 3 295; RO 1971 777 III ch. 4; 1974 1857 annexe ch. 2; 1978 688 art. 88 ch. 4; 1979 1170; 1992 288 annexe ch. 15, 2465 annexe ch. 2; 1993 1993, 1997 2465 app. ch. 7; 2000 505 ch. I 3, 2719 ch. II 3, 2725; 2001 118 ch. I 3, 3071 ch. II 1, 3096 annexe ch. 2, 3308; 2003 2133 annexe ch. 9; 2004 1633 ch. I 4; 2005 5685 annexe ch. 19; 2006 1205 annexe ch. 10; 2007 6087; 2008 1607 annexe ch. I, 4989 annexe 1 ch. 6, 5463 annexe ch. 3; 2009 6605 annexe ch. II 3. RO 2010 1881 annexe 1 ch. I 1]. Voir actuellement le code de procédure pénale suisse du 5 oct. 2007 (RS 312.0).
 [^4]: Nouvelle teneur selon le ch. I 12 de l’O du 15 oct. 2008 sur les adaptations découlant de la LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
 [^5]: Nouvelle teneur selon le ch. I 12 de l’O du 15 oct. 2008 sur les adaptations découlant de la LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
 [^6]: RS 812.121
 [^7]: RS 0.311.51
-[^8]: RS 0.311.31
-[^9]: RS 0.311.41
-[^10]: RS 351.1
-[^11]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
-[^12]: RS 120
-[^13]: Nouvelle teneur selon le ch. I 12 de l’O du 15 oct. 2008 sur les adaptations découlant de la LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
-[^14]: RS 120
-[^15]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^16]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^17]: RS 120
-[^18]: Nouvelle teneur selon le ch. 4 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-[^19]: RS 956.1
-[^20]: Abrogée par le ch. 4 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-[^21]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^22]: RS 152.1
-[^23]: Nouvelle teneur selon le ch. I 2 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches par des agents de liaison de l’Office fédéral de la police d’une part, par des agents de liaison de l’Administration fédérale des douanes d’autre part , en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
-[^24]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^25]: Introduit par le ch. I 2 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches par des agents de liaison de l’Office fédéral de la police d’une part, par des agents de liaison de l’Administration fédérale des douanes d’autre part , en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
-[^26]: Nouvelle teneur selon le ch. I 2 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches par des agents de liaison de l’Office fédéral de la police d’une part, par des agents de liaison de l’Administration fédérale des douanes d’autre part , en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
-[^27]: RS 812.121
-[^28]: Introduit par le ch. II 5 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
-[^29]: [RO 1998 34, 2000 766 art. 125 ch. 1]
-[^30]: Nouvelle teneur selon le ch. I 12 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
+[^8]: Nouvelle teneur selon le ch. I 8 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^9]: RS 0.311.543
+[^10]: RS 0.311.41
+[^11]: RS 351.1
+[^12]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
+[^13]: Nouvelle teneur selon le ch. I 8 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^14]: Nouvelle teneur selon le ch. I 8 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^15]: Introduit par le ch. I 8 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^16]: RS 120
+[^17]: Nouvelle teneur selon le ch. I 8 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^18]: RS 120
+[^19]: Nouvelle teneur selon le ch. I 12 de l’O du 15 oct. 2008 sur les adaptations découlant de la LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
+[^20]: Introduite par le ch. I 8 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^21]: Introduite par le ch. I 8 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^22]: Introduite par le ch. I 8 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^23]: RS 120
+[^24]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^25]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^26]: RS 120
+[^27]: Nouvelle teneur selon le ch. I 8 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^28]: Nouvelle teneur selon l’annexe 1 ch. 4 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
+[^29]: RS 956.1
+[^30]: Abrogée par l’annexe 1 ch. 4 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
+[^31]: Nouvelle teneur selon le ch. I 8 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^32]: RS 120
+[^33]: Introduite par le ch. I 8 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^34]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^35]: RS 152.1
+[^36]: Nouvelle teneur selon le ch. I 2 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches par des agents de liaison de l’Office fédéral de la police d’une part, par des agents de liaison de l’Administration fédérale des douanes d’autre part , en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
+[^37]: Introduit par le ch. I 2 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches par des agents de liaison de l’Office fédéral de la police d’une part, par des agents de liaison de l’Administration fédérale des douanes d’autre part (RO 2016 4525). Abrogé par le ch. I 8 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, avec effet au 1erer juin 2022 (RO 2022 301).
+[^38]: Nouvelle teneur selon le ch. I 2 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches par des agents de liaison de l’Office fédéral de la police d’une part, par des agents de liaison de l’Administration fédérale des douanes d’autre part , en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
+[^39]: RS 812.121
+[^40]: Introduit par l’annexe 4 ch. II 5 de l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
+[^41]: [RO 1998 34; 2000 766 art. 125 ch. 1]
+[^42]: Nouvelle teneur selon le ch. I 12 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
