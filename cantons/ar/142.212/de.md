@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.212"
 title: "Personalverordnung"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/209015/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/218962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2487"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Personalverordnung
 (PGV)
-vom 20. November 2007 (Stand 1. Oktober 2021)
+vom 20. November 2007 (Stand 1. Juni 2022)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 73 des Personalgesetzes vom 24. Oktober 20051),
@@ -1605,6 +1605,7 @@ Beschluss
 06.12.2016
 06.12.2016
 07.09.2021
+26.04.2022
 
 Inkrafttreten
 01.01.2017
@@ -1623,6 +1624,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.10.2021
+01.06.2022
 
 Element
 Art. 40
@@ -1641,6 +1643,7 @@ Art. 47a
 Anhang 1
 Anhang 2
 Art. 31a
+Anhang 1
 
 Änderung
 aufgehoben
@@ -1659,6 +1662,7 @@ eingefügt
 Inhalt geändert
 aufgehoben
 eingefügt
+Inhalt geändert
 
 142.212
 Lf. Nr. / Abl.
@@ -1678,6 +1682,7 @@ Lf. Nr. / Abl.
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1436 / 10.09.2021
+1464 / 29.04.2022
 
 21
 
@@ -2244,6 +2249,7 @@ Art. 46 Abs. 1
 Art. 47
 Art. 47a
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 3
 
@@ -2266,6 +2272,7 @@ Beschluss
 06.12.2016
 06.12.2016
 06.12.2016
+26.04.2022
 06.12.2016
 09.12.2014
 
@@ -2284,6 +2291,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.06.2022
 01.01.2017
 01.01.2015
 
@@ -2301,6 +2309,7 @@ Titel geändert
 geändert
 Titel geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 aufgehoben
 aufgehoben
@@ -2320,6 +2329,7 @@ Lf. Nr. / Abl.
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
+1464 / 29.04.2022
 1326 / 2016, S. 1621
 1277 / 2014, S. 1356
 
@@ -2336,25 +2346,23 @@ Art. 1
 
 Geltungsbereich
 
-1
+1 Dieser Anhang gilt für alle Angestellten, die der Personalverordnung unter-
 
-Dieser Anhang gilt für alle Angestellten, die der Personalverordnung unterstellt sind, ausgenommen die Fachpersonen der Logopädie und Psychomotorik.
+stellt sind, ausgenommen die Fachpersonen der Logopädie und Psychomotorik.
 Art. 2
 
 Rahmenbedingungen
 
-1
+1 Bei der Einteilung und Abstimmung der Arbeitszeiten sind die betrieblichen
 
-Bei der Einteilung und Abstimmung der Arbeitszeiten sind die betrieblichen
 Bedürfnisse zu berücksichtigen. Die Interessen des Arbeitgebers und der
 Organisationseinheiten haben Vorzug gegenüber den Interessen der Angestellten.
 Art. 3
 
 Erreichbarkeit für die Öffentlichkeit
 
-1
+1 Die Erreichbarkeit für die Öffentlichkeit ist von Montag bis Freitag wie folgt
 
-Die Erreichbarkeit für die Öffentlichkeit ist von Montag bis Freitag wie folgt
 sicherzustellen:
 a)
 b)
@@ -2364,9 +2372,9 @@ von 08.00 bis 11.30 Uhr
 von 14.00 bis 17.00 Uhr
 vor Feiertagen bis 16.00 Uhr
 
-2
+2 Die Departemente und die Kantonskanzlei können für einzelne Organisa-
 
-Die Departemente und die Kantonskanzlei können für einzelne Organisationseinheiten abweichende Öffnungszeiten vorsehen.
+tionseinheiten abweichende Öffnungszeiten vorsehen.
 
 1
 
@@ -2381,56 +2389,47 @@ Art. 4
 
 Rahmenbedingungen
 
-1
+1 Die tägliche Arbeitszeit ist so zu gestalten, dass sie den Vorschriften des
 
-Die tägliche Arbeitszeit ist so zu gestalten, dass sie den Vorschriften des
 Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) in der Regel nicht widerspricht. Zeitlich befristete und in Absprache
 mit den betroffenen Mitarbeitenden festgelegte Ausnahmeregelungen aufgrund von Notsituationen zur Erfüllung des gesetzlichen Leistungsauftrages
 sind durch das zuständige Departement zu genehmigen.
 Art. 5
 
-1
-
 Überstunden
 
-Als Überstunden gelten:
+1 Als Überstunden gelten:
 
 a)
 b)
 c)
 d)
 
-angeordnete Arbeitszeit ausserhalb der Gleitzeit, d.h. vor 07.00 Uhr
-und nach 19.00 Uhr;
+angeordnete Arbeitszeit von Montag bis Freitag vor 07.00 Uhr und
+nach 19.00 Uhr;
 angeordnete Arbeitszeit am Samstag, Sonntag und an Feiertagen;
 angeordnete Arbeitszeit, welche 10 Stunden pro Tag überschreiten;
 bei Angestellten nach Dienstplan gilt jede angeordnete Arbeitszeit
 ausserhalb des Dienstplanes als Überstunde.
 
-2
+2 Sitzungen und Abordnungen mit Behördemitgliedern während diesen Zeiten
 
-Sitzungen und Abordnungen mit Behördemitgliedern während diesen Zeiten
 gelten in jedem Fall als «angeordnet».
-3
+3 Anrechenbare Überstunden sowie die Zeitgutschrift von 20%, sind separat
 
-Anrechenbare Überstunden sowie die Zeitgutschrift von 20%, sind separat
 zu erfassen und auszuweisen. Sie sind mit Freizeit von gleicher Dauer zu
-kompensieren. Die Kompensation während der Blockzeit ist zulässig. Die
-Kompensation kann angeordnet werden. Sofern die Überstunden nicht kompensiert werden können, ist der Bezug im ersten Quartal des Folgejahres
-anzuordnen. In Ausnahmefällen kann die Anstellungsbehörde eine Auszahlung zum ordentlichen Stundenlohn bewilligen.
+kompensieren. Die Kompensation kann angeordnet werden. Sofern die
+Überstunden nicht kompensiert werden können, ist der Bezug im ersten
+Quartal des Folgejahres anzuordnen. In Ausnahmefällen kann die Anstellungsbehörde eine Auszahlung zum ordentlichen Stundenlohn bewilligen.
 Art. 6
 
 Ordentliche und ausserordentliche Arbeitszeit, Pikettdienst
 
-1
+1 Als ordentliche Arbeitszeit gilt diejenige Zeit, während der die Verwaltung
 
-Als ordentliche Arbeitszeit gilt diejenige Zeit, während der die Verwaltung
 in der Regel ihre Aufgaben erfüllt. Sie dauert von Montag bis Freitag von
 07.00 bis 19.00 Uhr.
-
-2
-
-Als ausserordentliche Arbeitszeit gilt:
+2 Als ausserordentliche Arbeitszeit gilt:
 
 a)
 b)
@@ -2440,68 +2439,52 @@ b)
 Montag bis Freitag von 19.00 bis 07.00 Uhr
 Samstag, Sonn- und Feiertag
 
-142.212
-
 Anhang 1
+
+142.212
 
 3
 
 Für Organisationseinheiten, deren Angestellte regelmässig ausserordentliche Arbeitszeit leisten, sind Dienstpläne zu erstellen.
-4
-
-1)
-
-Der Pikettdienst richtet sich nach Art. 61 PG .
+4 Der Pikettdienst richtet sich nach Art. 61 PG1).
 
 Art. 7
 
-Blockzeit
-
-1
-
-Die Blockzeit, während der in der Regel alle Angestellten anwesend sein
-müssen, ist wie folgt festgelegt:
-a)
-b)
-
-von 08.30 bis 11.00 Uhr
-von 14.00 bis 16.00 Uhr
+Aufgehoben
 
 Art. 8
 
 Mittagspause, Arbeitspause
 
-1
+1 Bei einer zusammenhängenden Arbeitszeit von mindestens 4 Stunden wird
 
-Bei einer zusammenhängenden Arbeitszeit von mindestens 4 Stunden wird
 eine bezahlte Pause von 15 Min. gewährt. Täglich sind höchstens zwei solche Pausen möglich. Aus betrieblichen Gründen kann stattdessen eine bezahlte Pause von 30 Min. pro Tag gewährt werden. Die Pause dient der Erholung. Die Pausen dürfen weder kurz nach Arbeitsbeginn noch kurz vor
 Arbeitsende eingeschaltet werden. Können diese Pausen nicht bezogen
 werden, besteht kein Anspruch auf Zeitentschädigung.
+2 Bei einer zusammenhängenden Arbeitszeit von mindestens 7 Stunden ist
 
-2
-
-Bei einer zusammenhängenden Arbeitszeit von mindestens 7 Stunden ist
 eine unbezahlte Pause von mindestens 30 Min. einzulegen. Dienste bei denen keine unbezahlte Pause möglich ist, müssen vom zuständigen Departement genehmigt werden.
 Art. 9
 
 Abwesenheiten
 
-1
+1 Für
 
-Für ganztägige bezahlte Abwesenheiten wird die tägliche Sollarbeitszeit
+ganztägige bezahlte Abwesenheiten wird die tägliche Sollarbeitszeit
 von 8 Stunden 24 Minuten angerechnet. Ist die tatsächliche Arbeitszeit länger, kann diese mit Zustimmung der oder des Vorgesetzten angerechnet
 werden.
+2 Bei Dienstplänen werden bei bezahlten Abwesenheiten die Sollzeiten für
 
-2
-
-Bei Dienstplänen werden bei bezahlten Abwesenheiten die Sollzeiten für
 maximal 2 Wochen der Arbeitsverhinderung gemäss erstelltem Dienstplan
 gutgeschrieben, bei 2 Wochen übersteigenden Absenzen die Arbeitszeit
 gemäss Beschäftigungsgrad.
-3
+3 Bei
 
-Bei planbaren Absenzen und bezahlten Freitagen werden die Stunden
+planbaren Absenzen und bezahlten Freitagen werden die Stunden
 gemäss Beschäftigungsgrad gutgeschrieben.
+4 Private Abwesenheiten gelten nicht als Arbeitszeit. Darunter fallen nament-
+
+lich Zahnarzt-, Arzt-, Physiotherapietermine.
 
 1)
 
@@ -2510,22 +2493,16 @@ bGS 142.21
 3
 
 142.212
+Art. 10
 
 Anhang 1
 
-4
-
-Private Abwesenheiten gelten nicht als Arbeitszeit. Darunter fallen namentlich Zahnarzt-, Arzt-, Physiotherapietermine.
-Art. 10
-1
-
 Arbeitsweg
 
-Der Arbeitsweg zählt nicht zur Arbeitszeit.
+1 Der Arbeitsweg zählt nicht zur Arbeitszeit.
+2 Wird
 
-2
-
-Wird die Arbeit an verschiedenen Standorten geleistet, gilt die Zeit für
+die Arbeit an verschiedenen Standorten geleistet, gilt die Zeit für
 Standortwechsel während eines Dienstes als Arbeitszeit.
 
 III. Arbeitszeitmodelle
@@ -2536,182 +2513,152 @@ Art. 11
 Gleitende Arbeitszeit
 a) Zweck, Grundsatz
 
-1
+1 Die
 
-Die gleitende Arbeitszeit ermöglicht den Angestellten innerhalb bestimmter
-Zeitspannen Beginn und Ende der täglichen Arbeitszeit sowie die Mittagspause frei zu wählen, sofern aus betrieblichen Gründen keine Einschränkungen angeordnet werden.
-Art. 12
-1
-
-b) Gleit- und Blockzeiten
-
-Es gelten folgende Gleit- und Blockzeiten:
-
-Zeit
-
-Gleit- / Blockzeit
-
-07.00 bis 08.30 Uhr
-
-Gleitzeit
-
-08.30 bis 11.00 Uhr
-
-Blockzeit
-
-11.00 bis 14.00 Uhr
-
-Gleitzeit
-
-14.00 bis 16.00 Uhr
-
-Blockzeit
-
-16.00 bis 19.00 Uhr
-
-Gleitzeit
-
+gleitende Arbeitszeit ermöglicht den Angestellten innerhalb der
+ordentlichen Arbeitszeit Beginn und Ende der täglichen Arbeitszeit sowie die
+Mittagspause frei zu wählen, sofern aus betrieblichen Gründen keine
+Einschränkungen angeordnet werden.
+Art. 12 Aufgehoben
 Art. 13
 
 c) Gleitzeitsaldo, anrechenbare Arbeitszeit
 
-1
+1 Aus der Differenz zwischen der täglich anrechenbaren Arbeitszeit abzüg-
 
-Aus der Differenz zwischen der täglich anrechenbaren Arbeitszeit abzüglich der Sollarbeitszeit von 8 Stunden 24 Minuten ergeben sich Zeitguthaben
+lich der Sollarbeitszeit von 8 Stunden 24 Minuten ergeben sich Zeitguthaben
 und Zeitschulden.
-2
+2 Als anrechenbare Arbeitszeit gilt die geleistete Arbeitszeit sowie bezahlte
 
-Als anrechenbare Arbeitszeit gilt die geleistete Arbeitszeit sowie bezahlte
 Abwesenheiten.
+Art. 14
+
+d) Kompensation
+
+1 Zeitguthaben sind zu kompensieren. Halb- oder ganztägige Kompensatio-
+
+nen können nach vorgängiger Absprache mit der oder dem Vorgesetzten
+erfolgen.
+Art. 15
+
+e) Übertragung des Gleitzeitsaldos am Jahresende
+
+1 Ein positiver oder ein negativer Gleitzeitsaldo kann im Umfang von höchs-
+
+tens 100 Stunden auf das Folgejahr übertragen werden. Zeitguthaben, die
+100 Stunden übersteigen, verfallen. Zeitschulden werden durch Lohnabzug
+ausgeglichen, soweit sie 100 Stunden übersteigen.
 
 4
 
 Anhang 1
 
-Art. 14
-
 142.212
 
-d) Kompensation
+2 Bei Teilzeitangestellten bemisst sich der Übertrag eines Gleitzeitsaldos im
 
-1
-
-Zeitguthaben müssen grundsätzlich während der Gleitzeit kompensiert
-werden.
-
-2
-
-Während der Blockzeit ist eine Kompensation höchstens im Rahmen von
-vier Tagen je Monat möglich. Sie bedarf der vorgängigen Zustimmung der
-oder des Vorgesetzen.
-Art. 15
-
-e) Übertragung des Gleitzeitsaldos am Jahresende
-
-1
-
-Ein positiver oder ein negativer Gleitzeitsaldo kann im Umfang von höchstens 100 Stunden auf das Folgejahr übertragen werden. Zeitguthaben, die
-100 Stunden übersteigen, verfallen. Zeitschulden werden durch Lohnabzug
-ausgeglichen, soweit sie 100 Stunden übersteigen.
-
-2
-
-Bei Teilzeitangestellten bemisst sich der Übertrag eines Gleitzeitsaldos im
 Verhältnis zum Beschäftigungsgrad.
 Art. 16
 
 Arbeitszeit nach Dienstplan
 a) Zweck, Grundsatz
 
-1
+1 Aus
 
-Aus organisatorischen oder anderen betrieblichen Gründen können die
+organisatorischen oder anderen betrieblichen Gründen können die
 Departementsvorsteherinnen und -vorsteher sowie die Ratschreiberin oder
 der Ratschreiber Arbeitsbeginn und Arbeitsende pro Bereich oder individuell
 nach Dienstplan festlegen.
-
 2
 
 Vorbehalten bleiben die Arbeitsverhältnisse nach Art. 6 Abs. 3 dieses Anhangs, für die Dienstpläne erstellt werden müssen.
+3 Alle Angestellten haben Anspruch auf mindestens ein freies Wochenende
 
-3
-
-Alle Angestellten haben Anspruch auf mindestens ein freies Wochenende
 pro Monat.
-4
+4 Es
 
-Es dürfen maximal 7 ganze Arbeitstage an aneinanderfolgenden Tagen
+dürfen maximal 7 ganze Arbeitstage an aneinanderfolgenden Tagen
 geplant werden, im Anschluss an 7 ganze Arbeitstage ist eine Ruhezeit von
 mindestens 24 Std. zu gewähren.
+5 Pikettdienste in Form von Präsenz- oder Bereitschaftsdiensten sind höchs-
 
-5
-
-Pikettdienste in Form von Präsenz- oder Bereitschaftsdiensten sind höchstens an 7 aneinanderfolgenden Tagen zu planen.
+tens an 7 aneinanderfolgenden Tagen zu planen.
 Art. 17
 
 b) Zeitsaldo
 
-1
+1 Abweichungen von der geplanten Arbeitszeit werden dem Zeitsaldo ange-
 
-Abweichungen von der geplanten Arbeitszeit werden dem Zeitsaldo angerechnet. Ein positiver Zeitsaldo ist durch Freizeit, ein negativer Zeitsaldo
+rechnet. Ein positiver Zeitsaldo ist durch Freizeit, ein negativer Zeitsaldo
 durch Arbeit gleicher Dauer auszugleichen.
-5
+2 Die Kompensation eines positiven Zeitsaldos kann nach vorgängiger Ab-
 
-142.212
+sprache mit der oder dem Vorgesetzten stundenweise oder zusammenhängend in Form von ganzen oder halben Tagen erfolgen.
+3 Der positive oder negative Zeitsaldo soll Ende Jahr 50 Stunden nicht über-
 
-Anhang 1
-
-2
-
-Die Kompensation eines positiven Zeitsaldos kann nach vorgängiger Absprache mit der oder dem Vorgesetzten stundenweise oder zusammenhängend in Form von ganzen oder halben Tagen erfolgen.
-
-3
-
-Der positive oder negative Zeitsaldo soll Ende Jahr 50 Stunden nicht überschreiten. Überschreitungen zwischen 50 bis 100 Stunden sind begründet
+schreiten. Überschreitungen zwischen 50 bis 100 Stunden sind begründet
 und Überschreitungen über 100 Stunden zusätzlich mit einem Massnahmeplan dem Personalamt zu melden.
 Art. 18
 
 Jahresarbeitszeit
 a) Grundsatz
 
-1
+1 Die vereinbarte Jahresarbeitszeit kann innert weniger als zwölf
 
-Die vereinbarte Jahresarbeitszeit kann innert weniger als zwölf Monaten
+Monaten
 oder mit unterschiedlichen Teilpensen während eines Kalenderjahres erbracht werden.
+5
 
-2
+142.212
 
-Die Verteilung der jährlichen Arbeitszeit wird zwischen der oder dem Angestellten und der oder dem Vorgesetzten im Voraus vereinbart.
-3
+Anhang 1
 
-Die vereinbarte Jahresarbeitszeit muss innerhalb eines Kalenderjahres
+2 Die Verteilung der jährlichen Arbeitszeit wird zwischen der oder dem An-
+
+gestellten und der oder dem Vorgesetzten im Voraus vereinbart.
+3 Die
+
+vereinbarte Jahresarbeitszeit muss innerhalb eines Kalenderjahres
 geleistet werden. Der Übertrag eines Saldos auf das Folgejahr richtet sich
 nach Art. 15 des Anhangs 1.
 Art. 19
 
 b) Besoldung
 
-1
+1 Die Besoldung erfolgt ungeachtet unterschiedlicher monatlicher Arbeitszei-
 
-Die Besoldung erfolgt ungeachtet unterschiedlicher monatlicher Arbeitszeiten in Form von gleichbleibenden Monatsgehältern.
+ten in Form von gleichbleibenden Monatsgehältern.
+2 Der
 
-2
-
-Der für die Besoldung massgebliche Beschäftigungsgrad entspricht dem
-1)
-Verhältnis zwischen der vereinbarten und der nach Art. 60 PG zu leistenden Arbeitszeit.
+für die Besoldung massgebliche Beschäftigungsgrad entspricht dem
+Verhältnis zwischen der vereinbarten und der nach Art. 60 PG 1) zu leistenden Arbeitszeit.
 Art. 20
 
 c) Bezahlte Abwesenheiten
 
-1
+1 Bezahlte
 
-Bezahlte Abwesenheiten werden entsprechend dem für die Besoldung
+Abwesenheiten werden entsprechend dem für die Besoldung
 massgeblichen Beschäftigungsgrad angerechnet. Art. 9 Abs. 1 dieses Anhangs wird angewendet.
-2
+2 Durch bezahlte Abwesenheiten dürfen keine ungerechtfertigten Vor- und
 
-Durch bezahlte Abwesenheiten dürfen keine ungerechtfertigten Vor- und
 Nachteile entstehen.
+Art. 21
+
+Gruppenarbeitszeit
+
+1 Die oder der Vorgesetzte kann mit Gruppen von mindestens zwei Perso-
+
+nen Gruppenarbeitszeiten vereinbaren.
+2 Die Gruppe kann die Einsatzplangestaltung, die Ferieneinteilung und den
+
+kurzfristigen Dienstabtausch frei bestimmen. Die Vorschriften nach Art. 7
+und 9 dieses Anhangs gelten für die Gruppe als Ganzes.
+3 Die oder der Vorgesetzte kann der Gruppe bezüglich Präsenzzeiten Aufla-
+
+gen machen.
+
+Art. 22 Aufgehoben
 
 1)
 
@@ -2721,39 +2668,18 @@ bGS 142.21
 
 Anhang 1
 
-Art. 21
-
-142.212
-
-Gruppenarbeitszeit
-
-1
-
-Die oder der Vorgesetzte kann mit Gruppen von mindestens zwei Personen Gruppenarbeitszeiten vereinbaren.
-2
-
-Die Gruppe kann die Einsatzplangestaltung, die Ferieneinteilung und den
-kurzfristigen Dienstabtausch frei bestimmen. Die Vorschriften nach Art. 7
-und 9 dieses Anhangs gelten für die Gruppe als Ganzes.
-
-3
-
-Die oder der Vorgesetzte kann der Gruppe bezüglich Präsenzzeiten Auflagen machen.
-
-Art. 22 Aufgehoben
-
 IV. Beendigung des Arbeitsverhältnisses
 
+142.212
 (IV.)
 
 Art. 23
-1
+1 Bei
 
-Bei Beendigung des Arbeitsverhältnisses ist der positive oder negative
+Beendigung des Arbeitsverhältnisses ist der positive oder negative
 Stundensaldo innerhalb der Kündigungsfrist auszugleichen. Die Anstellungsbehörde und die oder der Angestellte vereinbaren den Ausgleich der Zeitsaldi.
-2
+2 Ein bei Stellenaustritt noch bestehender positiver Zeitsaldo wird vergütet.
 
-Ein bei Stellenaustritt noch bestehender positiver Zeitsaldo wird vergütet.
 Ein allfälliger negativer Restsaldo führt zu einer anteilsmässigen Besoldungsreduktion, allenfalls zu einer Rückforderung. Eine Verrechnung erfolgt
 nur, wenn der Saldo mehr als plus oder minus 8,4 Stunden beträgt.
 
@@ -2762,22 +2688,15 @@ V. Zeiterfassung, Kontrolle und Verantwortlichkeiten
 (5.)
 
 Art. 24
-1
+1 Die Angestellten erfassen täglich ihre Arbeitszeit, das heisst jeden Arbeits-
 
-Die Angestellten erfassen täglich ihre Arbeitszeit, das heisst jeden Arbeitsbeginn, jedes Arbeitsende, jeden Arbeitsunterbruch, jede Absenz, ausgenommen die bezahlten Pausen gemäss Art. 8 Abs. 1 dieses Anhangs. Ausgenommen sind Angestellte mit Vertrauensarbeitszeit.
+beginn, jedes Arbeitsende, jeden Arbeitsunterbruch, jede Absenz, ausgenommen die bezahlten Pausen gemäss Art. 8 Abs. 1 dieses Anhangs. Ausgenommen sind Angestellte mit Vertrauensarbeitszeit.
+2 Das Personalamt stellt die Instrumente für die Erfassung und Kontrolle der
 
-2
-
-Das Personalamt stellt die Instrumente für die Erfassung und Kontrolle der
 Arbeitszeit zur Verfügung.
+3 …
+4 …
 
-3
-
-…
-
-4
-
-…
 7
 
 Anhang 4
