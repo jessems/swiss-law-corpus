@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "432.10"
 title: "Gesetz über Aktenführung und Archivierung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/432.10/versions/2143/show_as_json"
+version: "2022-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/432.10/versions/2509/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33165"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Aktenführung und Archivierung
 
 (ArchivG)
 
-vom 20.05.2020 (Stand 01.01.2021)
+vom 20.05.2020 (Stand 01.06.2022)
 
 # 1. Allgemeine Bestimmungen
 
@@ -170,13 +170,15 @@ vom 20.05.2020 (Stand 01.01.2021)
 
 ###### § 18 Schutzfristen
 
-<sup>1</sup> Die allgemeine Schutzfrist für Akten beträgt 20 Jahre.
+<sup>1</sup> Die allgemeine Schutzfrist für Akten, die vor dem 20. Mai 2019 erstellt oder empfangen wurden, beträgt 20 Jahre. \*
 
 <sup>2</sup> Die Schutzfrist für Akten mit besonders schützenswerten Personendaten gemäss dem Gesetz über den Datenschutz[^1] beträgt 100 Jahre.
 
 <sup>3</sup> Die Schutzfrist für Akten, die der beruflichen Schweigepflicht im Sinne von Art. 321 des Schweizerischen Strafgesetzbuches[^2] unterstehen, beträgt 100 Jahre.
 
 <sup>4</sup> Die Schutzfrist beginnt mit dem Datum der jüngsten Unterlage der Akte.
+
+<sup>5</sup> Für amtliche Akten im Sinne von § 5 Abs. 1 des Gesetzes über das Öffentlichkeitsprinzip (Öffentlichkeitsgesetz, ÖffG)[^3], die sich bereits im zuständigen Archiv befinden, gelten die Bestimmungen des Öffentlichkeitsgesetzes. Zuständiges öffentliches Organ im Sinne des Öffentlichkeitsgesetzes ist das zuständige Archiv. \*
 
 ###### § 19 Zugang vor Ablauf der Schutzfrist im Allgemeinen
 
@@ -229,6 +231,9 @@ vom 20.05.2020 (Stand 01.01.2021)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 20.05.2020 | 01.01.2021 | Erstfassung | 23/2020 |
+| § 18 Abs. 1 | 16.02.2022 | 01.06.2022 | geändert | 8/2022 |
+| § 18 Abs. 5 | 16.02.2022 | 01.06.2022 | eingefügt | 8/2022 |
 
 [^1]: RB 170.7
 [^2]: SR 311.0
+[^3]: RB 170.6
