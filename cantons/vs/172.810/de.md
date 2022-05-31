@@ -3,906 +3,463 @@ jurisdiction: "VS"
 number: "172.810"
 title: "Allgemeine Ausführungsverordnung zum Gesetz über die Referenzdatenbanken und die Harmonisierung der Register"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/199157/de"
+version: "2022-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.810/versions/3456/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33337"
-format: "pdf"
+format: "lexwork"
 ---
 
 172.810
 
-Allgemeine Ausführungsverordnung zum
-Gesetz über die Referenzdatenbanken und die
-Harmonisierung der Register
+Allgemeine Ausführungsverordnung zum Gesetz über die Referenzdatenbanken und die Harmonisierung der Register
+
 (AVGRDB)
-vom 03.02.2021 (Stand 01.01.2021)
+
+vom 03.02.2021 (Stand 01.06.2022)
 
 Der Staatsrat des Kantons Wallis
-eingesehen Artikel 57 der Kantonsverfassung; eingesehen das Gesetz über
-die Referenzdatenbanken und die Harmonisierung des Personenregisters,
-des Betriebs- und Unternehmensregisters sowie des Gebäude- und Wohnungsregisters vom 12. September 2019 (GRDB);
+
+eingesehen Artikel 57 der Kantonsverfassung; eingesehen das Gesetz über die Referenzdatenbanken und die Harmonisierung des Personenregisters, des Betriebs- und Unternehmensregisters sowie des Gebäude- und Wohnungsregisters vom 12. September 2019 (GRDB);
+
 eingesehen das Bundesstatistikgesetz vom 9. Oktober 1992 (BStatG);
+
 eingesehen das Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung vom 9. Oktober 2008 (GIDA);
+
 eingesehen das Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden vom 11. Februar 2009 (GTar);
+
 auf Antrag des für die Finanzen zuständigen Departements,
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
-Die vorliegende Verordnung legt die allgemeinen Ausführungsbestimmungen zum GRDB fest.
-1
+<sup>1</sup> Die vorliegende Verordnung legt die allgemeinen Ausführungsbestimmungen zum GRDB fest.
 
-Art. 2
-1
+###### Art. 2 Gegenstand
 
-Gegenstand
+<sup>1</sup> Die vorliegende Verordnung regelt:
 
-Die vorliegende Verordnung regelt:
+- a) den Aufbau, die Verwaltung, die Pflege, die Weitergabe und die Archivierung der Daten der Referenzdatenbanken (nachfolgend: RDB) sowie deren Lebenszyklus;
+- b) die Rollen der Koordinationsstellen Verwaltung und Statistik, des Datenschutz- und Öffentlichkeitsbeauftragten (nachfolgend: Datenschutzbeauftragter) sowie der für die Informatik zuständigen Dienststelle;
+- c) die Rechte und Pflichten in Zusammenhang mit den RDB, der Halter der Verwaltungsregister und der Lieferanten der Quelldaten;
+- d) die Governance und die Kontrollbestimmungen in Bezug auf den Zugang, den Unterhalt und die Nutzung der RDB sowie den Zugang zu den Daten der RDB;
+- e) die Verknüpfungen und die Modalitäten zur gemeinsamen Datennutzung unter den RDB;
+- f) die Gebühren für den Zugang zu den Daten der RDB;
+- g) die Organisation, die Arbeitsweise, die Bereitstellung von Ressourcen und das Budget des Kompetenzzentrums RDB.
 
-a)
+<sup>2</sup> Der Inhalt der einzelnen RDB wird in einer spezifischen Verordnung geregelt.
 
-den Aufbau, die Verwaltung, die Pflege, die Weitergabe und die Archivierung der Daten der Referenzdatenbanken (nachfolgend: RDB)
-sowie deren Lebenszyklus;
+###### Art. 3 Geltungsbereich
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Die vorliegende Verordnung gilt für die Referenzdatenbank Natürliche Personen (nachfolgend RDB-NP), die Referenzdatenbank Betriebe und Unternehmen (nachfolgend: RDB-BU), die Referenzdatenbank Gebäude und Wohnungen (nachfolgend: RDB-GW), die Quelldatenbanken sowie die Verwaltungsregister, welche die RDB bilden.
 
-1
+###### Art. 4 Begriffserläuterungen
 
-172.810
-b)
+<sup>1</sup> Es gelten die Begriffserläuterungen im Sinne von Artikel 4 GRDB.
 
-c)
-d)
+<sup>2</sup> Im Sinne der vorliegenden Verordnung versteht man unter:
 
-e)
-f)
-g)
+- a) Gruppenzugang: Zugang, der den Umfang und die Voraussetzungen des Zugangs einer Organisationseinheit oder einer konsumierenden Einheit zu einer RDB definiert;
+- b) Einzelbenutzerzugang: Zugang, der die Einzelzugangsrechte eines Mitarbeitenden einer Einheit festlegt, welche über einen Gruppenzugang verfügt;
+- c) Administratorenzugang: Zugang, der den Zugangsumfang und die Zugangsrechte eines Administrators für eine RDB für eine Einheit mit einem Gruppenzugang festlegt;
+- d) Benutzer: natürliche Person mit Einzelzugangs- oder Administratorenzugangsrechten;
+- e) ergänzende Daten: zusätzliche Daten, die für die administrative oder statistische Datenerhebung unbedingt notwendig sind;
+- f) Registerhalter: Person, die für die Bearbeitung der Daten eines bestimmten Registers, für dessen Vollständigkeit, dessen Aktualität und die Qualität der enthaltenen Daten zuständig ist;
+- g) Protokollierung: Aufzeichnung, welche die Sichtbarkeit, die Nachverfolgbarkeit und den Zeitpunkt eines Ereignisses festhält.
 
-die Rollen der Koordinationsstellen Verwaltung und Statistik, des Datenschutz- und Öffentlichkeitsbeauftragten (nachfolgend: Datenschutzbeauftragter) sowie der für die Informatik zuständigen Dienststelle;
-die Rechte und Pflichten in Zusammenhang mit den RDB, der Halter
-der Verwaltungsregister und der Lieferanten der Quelldaten;
-die Governance und die Kontrollbestimmungen in Bezug auf den Zugang, den Unterhalt und die Nutzung der RDB sowie den Zugang zu
-den Daten der RDB;
-die Verknüpfungen und die Modalitäten zur gemeinsamen Datennutzung unter den RDB;
-die Gebühren für den Zugang zu den Daten der RDB;
-die Organisation, die Arbeitsweise, die Bereitstellung von Ressourcen
-und das Budget des Kompetenzzentrums RDB.
+# 2 Kompetenzzentrum
 
-Der Inhalt der einzelnen RDB wird in einer spezifischen Verordnung geregelt.
-2
+###### Art. 5 Organisation und Struktur
 
-Art. 3
+<sup>1</sup> Die vorliegende Verordnung bildet die Grundlage für das Kompetenzzentrum RDB (nachfolgend: KRDB) gemäss Artikel 8 GRDB.
 
-Geltungsbereich
+<sup>2</sup> Der Staatsrat ernennt die Mitglieder des Direktionsvorstands des KRDB, der sich mindestens aus den Vertretern der verschiedenen Koordinationsstellen Verwaltung zusammensetzt. Er bezeichnet unter den Vorstandsmitgliedern den Präsidenten.
 
-Die vorliegende Verordnung gilt für die Referenzdatenbank Natürliche Personen (nachfolgend RDB-NP), die Referenzdatenbank Betriebe und Unternehmen (nachfolgend: RDB-BU), die Referenzdatenbank Gebäude und
-Wohnungen (nachfolgend: RDB-GW), die Quelldatenbanken sowie die Verwaltungsregister, welche die RDB bilden.
-1
+<sup>3</sup> Das KRDB nutzt die von den Dienststellen delegierten Ressourcen.
 
-Art. 4
+<sup>4</sup> Das KRDB legt gemeinsam mit der Dienststelle, der es administrativ angegliedert ist, die individuellen Ziele fest und evaluiert deren Realisierung.
 
-Begriffserläuterungen
+<sup>5</sup> Das KRDB organisiert sich selbstständig. Es trifft sich mindestens zweimal pro Jahr mit den Vertretern der produzierenden Stellen, den Vertretern der Koordinationsstellen Statistik sowie dem Vertreter der für die Informatik zuständigen Dienststelle. Sobald ein Traktandum zum Management des Lebenszyklus der Daten auf der Tageordnung steht, nimmt der Kantonsarchivar von Rechts wegen an der Sitzung teil.
 
-1
+<sup>6</sup> Das KRDB erstellt ein Budget, richtet ein Monitoring ein und verfasst einen Jahresbericht zu dem ihm anvertrauten Aufgaben.
 
-Es gelten die Begriffserläuterungen im Sinne von Artikel 4 GRDB.
+###### Art. 6 Aufgaben
 
-2
+<sup>1</sup> Das KRDB hat folgende Aufgaben:
 
-Im Sinne der vorliegenden Verordnung versteht man unter:
+- a) die Einrichtung, die Umsetzung und Aufrechterhaltung der Verfahren für den Zugang zu den RDB zu gewährleisten;
+- b) die Pflege der Daten durch die Koordinationsstellen Verwaltung oder Statistik zu überwachen;
+- c) die Auskunftsbegehren zu den RDB entgegenzunehmen und deren Beantwortung zu koordinieren;
+- d) die Verknüpfungen zwischen den RDB zu koordinieren und zu überwachen;
+- e) die Leitung von Projekten in Zusammenhang mit den RDB zu übernehmen;
+- f) die Weiterleitung von Anträgen auf Gruppenzugänge an den Datenschutzbeauftragten sicherzustellen;
+- g) zu gewährleisten, dass dem Datenschutzbeauftragten jedes Jahr die Gruppenzugänge zur Verfügung gestellt werden;
+- h) sicherzustellen, dass die Koordinationsstellen Verwaltung die Liste der Zugänge auf dem aktuellen Stand halten;
+- i) die Budgetverwaltung und -kontrolle sicherzustellen;
+- j) die Gebührenerhebung in Zusammenhang mit den RDB zu kontrollieren;
+- k) die von den an ihn delegierten Ressourcen erfüllten Aufgaben zu koordinieren und an der jährlichen Beurteilung teilzunehmen;
+- l) ein vorschriftsgemässes Management des Lebenszyklus der Daten sicherzustellen.
 
-a)
+# 3 Daten
 
-b)
+###### Art. 7 Umfang der in der RDB enthaltenen Informationen
 
-c)
+<sup>1</sup> Der Umfang der in den RDB enthaltenen Informationen wird im GRDB festgelegt.
 
-2
+<sup>2</sup> Die Typologie der in den RDB enthaltenen Informationen wird in den spezifischen Verordnungen präzisiert.
 
-Gruppenzugang: Zugang, der den Umfang und die Voraussetzungen
-des Zugangs einer Organisationseinheit oder einer konsumierenden
-Einheit zu einer RDB definiert;
-Einzelbenutzerzugang: Zugang, der die Einzelzugangsrechte eines
-Mitarbeitenden einer Einheit festlegt, welche über einen Gruppenzugang verfügt;
-Administratorenzugang: Zugang, der den Zugangsumfang und die Zugangsrechte eines Administrators für eine RDB für eine Einheit mit einem Gruppenzugang festlegt;
+<sup>3</sup> Der Staatsrat kann die Erfassung ergänzender Daten im Sinne von Artikel 7 Absatz 2 und Artikel 10 Absatz 4 GRDB vorschreiben, indem er diese in den spezifischen Verordnungen vorsieht. Die Behörden sind dazu verpflichtet, die ergänzenden Daten an die RDB zu übermitteln.
 
-172.810
-d)
-e)
-f)
+<sup>4</sup> Die Informationen in Bezug auf die Zugriffe und ihre Protokollierung bilden integrierenden Bestandteil der Daten der RDB.
 
-g)
+###### Art. 8 Nachführung der Daten
 
-Benutzer: natürliche Person mit Einzelzugangs- oder Administratorenzugangsrechten;
-ergänzende Daten: zusätzliche Daten, die für die administrative oder
-statistische Datenerhebung unbedingt notwendig sind;
-Registerhalter: Person, die für die Bearbeitung der Daten eines bestimmten Registers, für dessen Vollständigkeit, dessen Aktualität und
-die Qualität der enthaltenen Daten zuständig ist;
-Protokollierung: Aufzeichnung, welche die Sichtbarkeit, die Nachverfolgbarkeit und den Zeitpunkt eines Ereignisses festhält.
+<sup>1</sup> Die produzierenden Stellen leiten die Nachführungen ihrer Daten über eine entsprechende Schnittstelle systematisch an die RDB weiter.
 
-2 Kompetenzzentrum
-Art. 5
+<sup>2</sup> Die Halter von Registern und Quelldatenbanken sind für die Richtigkeit, Vollständigkeit und Aktualität ihrer Daten verantwortlich. Sind Nachführungen nicht möglich, informieren sie unverzüglich die Koordinationsstelle Verwaltung.
 
-Organisation und Struktur
+<sup>3</sup> Die Koordinationsstelle Verwaltung stellt den Erhalt der aus Quelldatenbanken übermittelten Daten, ihre Laufzeit, ihre Aktualität und ihre Konformität in Bezug auf die RDB sicher.
 
-Die vorliegende Verordnung bildet die Grundlage für das Kompetenzzentrum RDB (nachfolgend: KRDB) gemäss Artikel 8 GRDB.
-1
-
-Der Staatsrat ernennt die Mitglieder des Direktionsvorstands des KRDB,
-der sich mindestens aus den Vertretern der verschiedenen Koordinationsstellen Verwaltung zusammensetzt. Er bezeichnet unter den Vorstandsmitgliedern den Präsidenten.
-2
-
-3
-
-Das KRDB nutzt die von den Dienststellen delegierten Ressourcen.
-
-Das KRDB legt gemeinsam mit der Dienststelle, der es administrativ
-angegliedert ist, die individuellen Ziele fest und evaluiert deren Realisierung.
-4
-
-Das KRDB organisiert sich selbstständig. Es trifft sich mindestens zweimal
-pro Jahr mit den Vertretern der produzierenden Stellen, den Vertretern der
-Koordinationsstellen Statistik sowie dem Vertreter der für die Informatik zuständigen Dienststelle. Sobald ein Traktandum zum Management des
-Lebenszyklus der Daten auf der Tageordnung steht, nimmt der Kantonsarchivar von Rechts wegen an der Sitzung teil.
-5
+<sup>4</sup> Die für die Informatik zuständige Dienststelle stellt die technische und sicherheitstechnische Konformität des Dateneingangs sicher.
 
-Das KRDB erstellt ein Budget, richtet ein Monitoring ein und verfasst
-einen Jahresbericht zu dem ihm anvertrauten Aufgaben.
-6
+# 4 Quelldatenbanken
 
-Art. 6
-1
+###### Art. 9 Status der Quelldatenbanken
 
-Aufgaben
+<sup>1</sup> Quelldatenbanken können den Status “aktiv“ oder “passiv“ haben.
 
-Das KRDB hat folgende Aufgaben:
+<sup>2</sup> Sie sind aktiv, wenn die Übermittlung der Daten an die RDB bewilligt wird, und passiv, wenn die Übermittlung der Daten an die RDB abgelehnt wird.
 
-a)
+<sup>3</sup> Die aktiven Quelldatenbanken sind in den spezifischen Verordnungen aufgeführt
 
-die Einrichtung, die Umsetzung und Aufrechterhaltung der Verfahren
-für den Zugang zu den RDB zu gewährleisten;
-3
+<sup>4</sup> Die Koordinationsstelle Verwaltung führt für jede RDB ein aktualisiertes Verzeichnis der aktiven Quelldatenbanken, des Halters bzw. der Halter der verknüpften Register sowie der Typologien und des Umfangs der verwendeten Daten
 
-172.810
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
+###### Art. 10 Aktualität der Nachführungen
 
-die Pflege der Daten durch die Koordinationsstellen Verwaltung oder
-Statistik zu überwachen;
-die Auskunftsbegehren zu den RDB entgegenzunehmen und deren
-Beantwortung zu koordinieren;
-die Verknüpfungen zwischen den RDB zu koordinieren und zu überwachen;
-die Leitung von Projekten in Zusammenhang mit den RDB zu übernehmen;
-die Weiterleitung von Anträgen auf Gruppenzugänge an den Datenschutzbeauftragten sicherzustellen;
-zu gewährleisten, dass dem Datenschutzbeauftragten jedes Jahr die
-Gruppenzugänge zur Verfügung gestellt werden;
-sicherzustellen, dass die Koordinationsstellen Verwaltung die Liste
-der Zugänge auf dem aktuellen Stand halten;
-die Budgetverwaltung und -kontrolle sicherzustellen;
-die Gebührenerhebung in Zusammenhang mit den RDB zu kontrollieren;
-die von den an ihn delegierten Ressourcen erfüllten Aufgaben zu koordinieren und an der jährlichen Beurteilung teilzunehmen;
-ein vorschriftsgemässes Management des Lebenszyklus der Daten
-sicherzustellen.
+<sup>1</sup> Die aktiven Quelldatenbanken übermitteln die Nachführungen ihrer Daten gemäss Artikel 8 mindestens wöchentlich.
 
-3 Daten
-Art. 7
+<sup>2</sup> Andernfalls meldet die für die Informatik zuständige Dienststelle dies dem betreffenden Registerhalter und informiert die Koordinationsstelle Verwaltung.
 
-Umfang der in der RDB enthaltenen Informationen
+###### Art. 10a \* Zulassung von Anwendungen zur Verwaltung der Quelldatenbanken
 
-Der Umfang der in den RDB enthaltenen Informationen wird im GRDB
-festgelegt.
-1
+<sup>1</sup> Der Staatsrat legt die Bedingungen für die Zulassung von Anwendungen und die Fristen für die Nacherfüllung fest. Er hält in den Ausführungsverordnungen fest, welche Anwendungen zertifiziert werden müssen.
 
-Die Typologie der in den RDB enthaltenen Informationen wird in den
-spezifischen Verordnungen präzisiert.
-2
+<sup>2</sup> Das KRDB kann von den Registerhaltern verlangen, ihre Anwendungen zertifizieren zu lassen, wenn die Regelmässigkeit oder Qualität der Übertragungen nicht den erwarteten Standards entspricht.
 
-Der Staatsrat kann die Erfassung ergänzender Daten im Sinne von Artikel
-7 Absatz 2 und Artikel 10 Absatz 4 GRDB vorschreiben, indem er diese in
-den spezifischen Verordnungen vorsieht. Die Behörden sind dazu verpflichtet, die ergänzenden Daten an die RDB zu übermitteln.
-3
+<sup>3</sup> Für die Zertifizierung der Anwendungen ist die für die Informatik zuständige Dienststelle verantwortlich. Sie legt die technologischen und sicherheitstechnischen Standards für die Lieferung der Quelldaten fest.
 
-Die Informationen in Bezug auf die Zugriffe und ihre Protokollierung bilden
-integrierenden Bestandteil der Daten der RDB.
-4
+<sup>4</sup> Anbieter von IT-Lösungen für Quelldaten können die Zulassung ihrer Lösung beantragen, sofern sie die festgelegten Anforderungen erfüllen.
 
-4
+###### Art. 11 Aktivierung einer Quelldatenbank
 
-172.810
-Art. 8
+<sup>1</sup> Der Antrag auf eine nachträgliche Aktivierung einer Quelldatenbank wird dem Departementsvorsteher von der Koordinationsstelle Verwaltung unterbreitet, wobei das KRDB und der Datenschutzbeauftragte ihre Vormeinung abgeben.
 
-Nachführung der Daten
+<sup>2</sup> Der Aktivierungsantrag umfasst:
 
-Die produzierenden Stellen leiten die Nachführungen ihrer Daten über
-eine entsprechende Schnittstelle systematisch an die RDB weiter.
-1
+- a) den Umfang der übermittelten Daten;
+- b) die Übermittlungsart;
+- c) die Datenübermittlungsverfahren;
+- d) den Nachweis, dass die zusätzliche Quelldatenbank für die Funktionsweise der RDB nötig ist.
 
-Die Halter von Registern und Quelldatenbanken sind für die Richtigkeit,
-Vollständigkeit und Aktualität ihrer Daten verantwortlich. Sind Nachführungen nicht möglich, informieren sie unverzüglich die Koordinationsstelle Verwaltung.
-2
+<sup>3</sup> Vor der Inbetriebnahme muss die Aktivierung einer Quelldatenbank einer technischen und sicherheitstechnischen Konformitätsprüfung unterzogen werden.
 
-Die Koordinationsstelle Verwaltung stellt den Erhalt der aus Quelldatenbanken übermittelten Daten, ihre Laufzeit, ihre Aktualität und ihre Konformität in Bezug auf die RDB sicher.
-3
+<sup>4</sup> Im Falle einer Bewilligung werden das KRDB und der Datenschutzbeauftragte über die aktivierte Quelldatenbank informiert.
 
-Die für die Informatik zuständige Dienststelle stellt die technische und sicherheitstechnische Konformität des Dateneingangs sicher.
-4
+# 5 Verwaltung der Zugänge
 
-4 Quelldatenbanken
-Art. 9
-1
+###### Art. 12 Zugangsberechtigungen
 
-Status der Quelldatenbanken
+<sup>1</sup> Zugang zu den Daten wird erteilt an:
 
-Quelldatenbanken können den Status “aktiv“ oder “passiv“ haben.
+- a) die Einheiten;
+- b) die Benutzer.
 
-Sie sind aktiv, wenn die Übermittlung der Daten an die RDB bewilligt wird,
-und passiv, wenn die Übermittlung der Daten an die RDB abgelehnt wird.
-2
+<sup>2</sup> Jeder Zugangsantrag muss einen durch eine Organisationseinheit oder konsumierende Einheit begründeten und dokumentierten Nachweis enthalten.
 
-Die aktiven Quelldatenbanken sind in den spezifischen Verordnungen aufgeführt
-3
+<sup>3</sup> Dem KRDB wird eine aktualisierte Liste der Zugriffe und spezifischen Zugangsanträgen für jede RDB zur Verfügung gestellt.
 
-Die Koordinationsstelle Verwaltung führt für jede RDB ein aktualisiertes
-Verzeichnis der aktiven Quelldatenbanken, des Halters bzw. der Halter der
-verknüpften Register sowie der Typologien und des Umfangs der verwendeten Daten
-4
+<sup>4</sup> Die Benutzer werden über die Protokollierung ihrer Zugriffe informiert.
 
-Art. 10
+<sup>5</sup> Ein bewilligter Zugang erlaubt auch Zugang zu den Quelldatenbanken der jeweiligen RDB gemäss den in der Bewilligung festgelegten Bedingungen.
 
-Aktualität der Nachführungen
+###### Art. 13 Antrag auf einen Gruppenzugang
 
-Die aktiven Quelldatenbanken übermitteln die Nachführungen ihrer Daten
-gemäss Artikel 8 mindestens wöchentlich.
-1
+<sup>1</sup> Der Antrag auf einen Gruppenzugang zu einer RDB und den Daten beinhaltet:
 
-Andernfalls meldet die für die Informatik zuständige Dienststelle dies dem
-betreffenden Registerhalter und informiert die Koordinationsstelle Verwaltung.
-2
+- a) den Umfang;
+- b) die Dauer;
+- c) die Zugriffsart/en;
+- d) die Drittanwendung, welche die Einheit verbinden möchte, den Protokollierungsmodus und den Nachführungsmodus;
+- e) die Gesetzesgrundlage, welche einer Einheit den Zugang erlaubt;
+- f) den Nachweis im Sinne von Artikel 12 Absatz 2.
 
-5
+<sup>2</sup> Der Antrag auf einen Gruppenzugang wird an die Koordinationsstelle Verwaltung der betreffenden RDB gestellt.
 
-172.810
-Art. 11
+<sup>3</sup> Die Bewilligung für einen Gruppenzugang wird vom Vorsteher des für die betreffende Koordinationsstelle Verwaltung zuständigen Departements erteilt und tritt unter Vorbehalt einer negativen Vormeinung des Datenschutzbeauftragten innerhalb von 20 Tagen in Kraft. Bei abweichenden Meinungen entscheidet der Staatsrat.
 
-Aktivierung einer Quelldatenbank
+###### Art. 14 Antrag auf einen Einzelbenutzerzugang
 
-Der Antrag auf eine nachträgliche Aktivierung einer Quelldatenbank wird
-dem Departementsvorsteher von der Koordinationsstelle Verwaltung unterbreitet, wobei das KRDB und der Datenschutzbeauftragte ihre Vormeinung
-abgeben.
-1
+<sup>1</sup> Der Antrag auf einen Einzelbenutzerzugang zu einer RDB und den Daten im Rahmen eines bewilligten Gruppenzugangs beinhaltet:
 
-2
+- a) den Umfang;
+- b) die Dauer;
+- c) die Zugriffsart/en;
+- d) die Identität des Mitarbeitenden;
+- e) den Nachweis im Sinne von Artikel 12 Absatz 2.
 
-Der Aktivierungsantrag umfasst:
+<sup>2</sup> Der Antrag auf einen Einzelbenutzerzugang wird an die Koordinationsstelle Verwaltung der betreffenden RDB gestellt.
 
-a)
-b)
-c)
-d)
+<sup>3</sup> Die Koordinationsstelle Verwaltung erteilt die Bewilligungen für Einzelbenutzerzugänge.
 
-den Umfang der übermittelten Daten;
-die Übermittlungsart;
-die Datenübermittlungsverfahren;
-den Nachweis, dass die zusätzliche Quelldatenbank für die Funktionsweise der RDB nötig ist.
+###### Art. 15 Antrag auf einen Administratorenzugang
 
-Vor der Inbetriebnahme muss die Aktivierung einer Quelldatenbank einer
-technischen und sicherheitstechnischen Konformitätsprüfung unterzogen
-werden.
-3
+<sup>1</sup> Der Antrag auf einen Administratorenzugang zu einer RDB und den Daten im Rahmen eines bewilligten Gruppenzugangs beinhaltet:
 
-Im Falle einer Bewilligung werden das KRDB und der Datenschutzbeauftragte über die aktivierte Quelldatenbank informiert.
-4
+- a) den Umfang;
+- b) die Dauer;
+- c) die Zugriffsart/en und die erweiterten Rechte;
+- d) die Identität des Mitarbeitenden;
+- e) den Nachweis im Sinne von Artikel 12 Absatz 2.
 
-5 Verwaltung der Zugänge
-Art. 12
-1
+<sup>2</sup> Der Antrag auf einen Administratorenzugang wird an die Koordinationsstelle Verwaltung der betreffenden RDB gestellt.
 
-Zugangsberechtigungen
+<sup>3</sup> Die Bewilligung für einen Administratorenzugang wird vom Vorsteher des für die betreffende Koordinationsstelle Verwaltung zuständigen Departements erteilt.
 
-Zugang zu den Daten wird erteilt an:
+# 6 Kontrolle und Widerruf der Zugänge
 
-a)
-b)
+###### Art. 16 Periodische Überprüfung der Zugänge
 
-die Einheiten;
-die Benutzer.
+<sup>1</sup> Die für die Informatik zuständige Dienststelle stellt jährlich die Liste mit den bewilligten Zugängen und das Zugriffsprotokoll zur Verfügung.
 
-Jeder Zugangsantrag muss einen durch eine Organisationseinheit oder
-konsumierende Einheit begründeten und dokumentierten Nachweis enthalten.
-2
+<sup>2</sup> Die Koordinationsstelle Verwaltung führt die jährliche Kontrolle der bewilligten Zugänge und des Zugriffsprotokolls durch.
 
-Dem KRDB wird eine aktualisierte Liste der Zugriffe und spezifischen Zugangsanträgen für jede RDB zur Verfügung gestellt.
-3
+<sup>3</sup> Die Liste mit den Gruppenzugängen wird dem Datenschutzbeauftragten jährlich für eine allfällige Kontrolle zur Verfügung gestellt.
 
-4
+###### Art. 17 Änderung oder Widerruf der Zugänge
 
-Die Benutzer werden über die Protokollierung ihrer Zugriffe informiert.
+<sup>1</sup> Die Bewilligungen für Gruppenzugänge werden widerrufen oder geändert, sobald die Voraussetzungen, die den Zugang gerechtfertigt haben, nicht mehr gegeben sind oder eine missbräuchliche Nutzung vorliegt.
 
-Ein bewilligter Zugang erlaubt auch Zugang zu den Quelldatenbanken der
-jeweiligen RDB gemäss den in der Bewilligung festgelegten Bedingungen.
-5
+<sup>2</sup> Die konsumierende Einheit, die über eine Zugangsberechtigung verfügt, muss der betreffenden Koordinationsstelle Verwaltung unmittelbar jedes Ereignis melden, die ihre Berechtigung für einen Gruppenzugang in Frage stellt.
 
-6
+<sup>3</sup> Die konsumierende Einheit muss der Koordinationsstelle Verwaltung so rasch wie möglich melden, wenn sich die Voraussetzungen für einen Einzelbenutzerzugang geändert haben oder nicht mehr gegeben sind.
 
-172.810
-Art. 13
+# 7 Nutzung der Zugänge
 
-Antrag auf einen Gruppenzugang
+###### Art. 18 Nutzung des Einzelbenutzerzugangs oder des Administratorenzugangs
 
-Der Antrag auf einen Gruppenzugang zu einer RDB und den Daten beinhaltet:
-1
+<sup>1</sup> Sobald der Einzelbenutzerzugang oder der Administratorenzugang gewährt wird, wird der Mitarbeiter zum berechtigten Benutzer.
 
-a)
-b)
-c)
-d)
-e)
-f)
+<sup>2</sup> Der Benutzer verpflichtet sich, einzig im Rahmen der Erfüllung seiner Aufgaben auf die Daten der RDB zuzugreifen.
 
-den Umfang;
-die Dauer;
-die Zugriffsart/en;
-die Drittanwendung, welche die Einheit verbinden möchte, den Protokollierungsmodus und den Nachführungsmodus;
-die Gesetzesgrundlage, welche einer Einheit den Zugang erlaubt;
-den Nachweis im Sinne von Artikel 12 Absatz 2.
+<sup>3</sup> Für jegliche Nutzung der Daten der RDB, die über die Erfüllung der Aufgaben des Benutzers hinausgeht, ist der Benutzer persönlich haftbar. Vorbehalten bleiben die Bestimmungen des Gesetzes über das Personal des Staates Wallis sowie alle anderen anwendbaren kantonalen oder eidgenössischen Bestimmungen.
 
-Der Antrag auf einen Gruppenzugang wird an die Koordinationsstelle Verwaltung der betreffenden RDB gestellt.
-2
+###### Art. 19 Nutzung des Zugangs zu den Daten zu statistischen Zwecken
 
-Die Bewilligung für einen Gruppenzugang wird vom Vorsteher des für die
-betreffende Koordinationsstelle Verwaltung zuständigen Departements erteilt und tritt unter Vorbehalt einer negativen Vormeinung des Datenschutzbeauftragten innerhalb von 20 Tagen in Kraft. Bei abweichenden Meinungen entscheidet der Staatsrat.
-3
+<sup>1</sup> Die für die Statistik zuständige Einheit hat für statistische Zwecke Zugang zu sämtlichen RDB.
 
-Art. 14
+<sup>2</sup> Die für die kantonale Statistik zuständigen, berechtigten Personen erhalten einen Einzelbenutzerzugang für die RDB, sofern dies für die Ausübung ihrer Aufgaben nötig ist.
 
-Antrag auf einen Einzelbenutzerzugang
+<sup>3</sup> Die für die Statistik zuständige Einheit darf Daten abgleichen, sofern sie diese anonymisiert.
 
-Der Antrag auf einen Einzelbenutzerzugang zu einer RDB und den Daten
-im Rahmen eines bewilligten Gruppenzugangs beinhaltet:
-1
+###### Art. 20 Abfrageschnittstelle
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Die Abfrage von Daten der RDB durch den Benutzer erfolgt über ein gesichertes Tool, das die Berechtigungen und Zugangsrechte verwalten kann.
 
-den Umfang;
-die Dauer;
-die Zugriffsart/en;
-die Identität des Mitarbeitenden;
-den Nachweis im Sinne von Artikel 12 Absatz 2.
+<sup>2</sup> Die für die Informatik zuständige Dienststelle stellt ein Abfragetool zur Verfügung, stellt dessen Betrieb sicher und gewährleistet die Einhaltung der technologischen und sicherheitstechnischen Standards des Tools.
 
-Der Antrag auf einen Einzelbenutzerzugang wird an die Koordinationsstelle Verwaltung der betreffenden RDB gestellt.
-2
+<sup>3</sup> Die für die Informatik zuständige Dienststelle stellt die Protokollierung der Zugriffe auf die RDB-Anwendung sicher.
 
-Die Koordinationsstelle Verwaltung erteilt die Bewilligungen für Einzelbenutzerzugänge.
-3
+###### Art. 21 Abfrage der Daten über eine Drittanwendung
 
-7
+<sup>1</sup> Drittanwendungen dürfen sich gemäss dem in der Bewilligung des Gruppenzugangs festgelegten Umfang mit einer RDB verbinden.
 
-172.810
-Art. 15
+<sup>2</sup> Die Drittanwendung muss den für die betreffende RDB erarbeiteten Anforderungen an die Protokollierung und Sicherheit entsprechen.
 
-Antrag auf einen Administratorenzugang
+<sup>3</sup> Die für die Informatik zuständige Dienststelle legt die Modalitäten für die Verbindungen zwischen den Drittanwendungen und der RDB fest.
 
-Der Antrag auf einen Administratorenzugang zu einer RDB und den Daten
-im Rahmen eines bewilligten Gruppenzugangs beinhaltet:
-1
+<sup>4</sup> Die Nachführung der Daten der Drittanwendung kann erfolgen über:
 
-a)
-b)
-c)
-d)
-e)
+- a) ein Abonnieren der RDB-Benachrichtigungen;
+- b) ein Replizieren der Daten in einer internen Datenbank innerhalb der Drittanwendung;
+- c) ein Echtzeitabfragen der RDB-Daten ohne Speicherung dieser Daten.
 
-den Umfang;
-die Dauer;
-die Zugriffsart/en und die erweiterten Rechte;
-die Identität des Mitarbeitenden;
-den Nachweis im Sinne von Artikel 12 Absatz 2.
+<sup>5</sup> Die konsumierende Einheit stellt sicher, dass die im Rahmen ihres Gruppenzugangs bewilligte Drittanwendung jederzeit die Anforderungen von Absatz 2 erfüllt, und muss, im Falle einer Nichterfüllung, umgehend die Koordinationsstelle Verwaltung benachrichtigen.
 
-Der Antrag auf einen Administratorenzugang wird an die Koordinationsstelle Verwaltung der betreffenden RDB gestellt.
-2
+<sup>6</sup> Wenn die Drittanwendung nicht länger die Anforderungen an die Protokollierung und Sicherheit erfüllt, wird die Verbindung zur RDB unverzüglich abgebrochen und die Bewilligung für den Gruppenzugang geändert.
 
-Die Bewilligung für einen Administratorenzugang wird vom Vorsteher des
-für die betreffende Koordinationsstelle Verwaltung zuständigen Departements erteilt.
-3
+<sup>7</sup> Die für die Informatik zuständige Dienststelle führt ein Register der Drittanwendungen mit Zugang zu den RDB, in welchem sie die Verbindungsmodalitäten präzisiert.
 
-6 Kontrolle und Widerruf der Zugänge
-Art. 16
+###### Art. 22 Verwaltung der Einzelbenutzer- oder Administratorenzugänge
 
-Periodische Überprüfung der Zugänge
+<sup>1</sup> Die für die Informatik zuständige Dienststelle erteilt jedem Benutzer einen eindeutigen Benutzernamen, mit dem seine Rechte und Berechtigungen verbunden sind.
 
-Die für die Informatik zuständige Dienststelle stellt jährlich die Liste mit
-den bewilligten Zugängen und das Zugriffsprotokoll zur Verfügung.
-1
+<sup>2</sup> Die Daten der Einzelbenutzer- oder Administratorenzugänge sind persönlich und können nicht abgetreten oder übertragen werden.
 
-Die Koordinationsstelle Verwaltung führt die jährliche Kontrolle der bewilligten Zugänge und des Zugriffsprotokolls durch.
-2
+<sup>3</sup> Die Benutzernamen und die damit verbundenen Rechte und Berechtigungen werden gemäss den durch die Funktion zuständig für die Informationssicherheit des Staates Wallis erlassenen Bestimmungen aufbewahrt.
 
-Die Liste mit den Gruppenzugängen wird dem Datenschutzbeauftragten
-jährlich für eine allfällige Kontrolle zur Verfügung gestellt.
-3
+<sup>4</sup> Die Koordinationsstelle Verwaltung übernimmt die administrative Verwaltung der Benutzernamen der Benutzer der betreffenden RDB.
 
-Art. 17
+# 8 Gemeinsame Nutzung der Daten
 
-Änderung oder Widerruf der Zugänge
+###### Art. 23 Gemeinsame Nutzung der Daten zwischen RDB
 
-Die Bewilligungen für Gruppenzugänge werden widerrufen oder geändert,
-sobald die Voraussetzungen, die den Zugang gerechtfertigt haben, nicht
-mehr gegeben sind oder eine missbräuchliche Nutzung vorliegt.
-1
+<sup>1</sup> Die Daten einer RDB dürfen gemäss den in Artikel 29 GRDB festgelegten Modalitäten mit einer anderen RDB geteilt werden.
 
-Die konsumierende Einheit, die über eine Zugangsberechtigung verfügt,
-muss der betreffenden Koordinationsstelle Verwaltung unmittelbar jedes Ereignis melden, die ihre Berechtigung für einen Gruppenzugang in Frage
-stellt.
-2
+<sup>2</sup> Die Erstellung und Inbetriebnahme einer neuen Verknüpfung zwischen den RDB werden vom Datenschutzbeauftragten bewilligt, nachdem die Koordinationsstelle Verwaltung einen vom für die Koordinationsstellen Verwaltung zuständigen Departementsvorsteher validierten Antrag gestellt und das KRDB eine Vormeinung abgegeben hat.
 
-8
+<sup>3</sup> Der Antrag auf die Erstellung einer Verknüpfung beinhaltet:
 
-172.810
-Die konsumierende Einheit muss der Koordinationsstelle Verwaltung so
-rasch wie möglich melden, wenn sich die Voraussetzungen für einen Einzelbenutzerzugang geändert haben oder nicht mehr gegeben sind.
-3
+- a) die Angabe der zu verknüpfenden RDB;
+- b) den Abgleichmodus;
+- c) die technischen Spezifikationen der Verknüpfung;
+- d) die operativen Kontroll- und Sicherheitsverfahren, welche die Segmentierung der Informationen sicherstellen.
 
-7 Nutzung der Zugänge
-Art. 18
+<sup>4</sup> Die neue bewilligte Verknüpfung wird dem KRDB mitgeteilt.
 
-Nutzung des Einzelbenutzerzugangs oder des Administratorenzugangs
+# 9 Datennutzung
 
-Sobald der Einzelbenutzerzugang oder der Administratorenzugang
-gewährt wird, wird der Mitarbeiter zum berechtigten Benutzer.
-1
+###### Art. 24 Download und Nutzung der Daten
 
-Der Benutzer verpflichtet sich, einzig im Rahmen der Erfüllung seiner Aufgaben auf die Daten der RDB zuzugreifen.
-2
+<sup>1</sup> Die Benutzer dürfen die für die Erfüllung ihrer Aufgaben nötigen Dateien mit Daten der RDB herunterladen, sofern ihnen die Downloadrechte gewährt worden sind.
 
-Für jegliche Nutzung der Daten der RDB, die über die Erfüllung der Aufgaben des Benutzers hinausgeht, ist der Benutzer persönlich haftbar. Vorbehalten bleiben die Bestimmungen des Gesetzes über das Personal des
-Staates Wallis sowie alle anderen anwendbaren kantonalen oder eidgenössischen Bestimmungen.
-3
+<sup>2</sup> Die Nutzung der heruntergeladenen Daten ist ausschliesslich dem Benutzer für die Erfüllung der ihm übertragenen Aufgaben vorbehalten.
 
-Art. 19
+<sup>3</sup> Die Benutzer sorgen dafür, bei der Nutzung der übermittelten Daten besondere Sorgfalt walten zu lassen, und garantieren die Sicherheit und Vertraulichkeit der Daten.
 
-Nutzung des Zugangs zu den Daten zu statistischen Zwecken
+###### Art. 25 Inkohärenz der Daten und Korrekturen
 
-Die für die Statistik zuständige Einheit hat für statistische Zwecke Zugang
-zu sämtlichen RDB.
-1
+<sup>1</sup> Wenn bei der Kontrolle und der Überprüfung der Nachführung der an die betreffende RDB übermittelten Quelldatenbanken Unterschiede festgestellt werden, so müssen diese, wenn möglich, innert kürzester Frist von der Quelldatenbank berücksichtigt werden. Die Nachführung des Registers der Quelldatenbank infolge einer Änderung von Daten der RDB muss vom Halter dieses Registers bewilligt werden.
 
-Die für die kantonale Statistik zuständigen, berechtigten Personen erhalten einen Einzelbenutzerzugang für die RDB, sofern dies für die Ausübung
-ihrer Aufgaben nötig ist.
-2
+<sup>2</sup> Die Benutzer, die Fehler und/oder Unterschiede bei den Daten feststellen, informieren, wenn möglich, die Koordinationsstelle Verwaltung darüber.
 
-Die für die Statistik zuständige Einheit darf Daten abgleichen, sofern sie
-diese anonymisiert.
-3
+<sup>3</sup> Die Koordinationsstelle Verwaltung analysiert, teilt und überwacht die Korrekturen der festgestellten Fehler und/oder Unterschiede.
 
-Art. 20
+# 10 Rollen und Zuständigkeiten
 
-Abfrageschnittstelle
+###### Art. 26 Aufgaben und Zuständigkeiten der Koordinationsstellen Verwaltung
 
-Die Abfrage von Daten der RDB durch den Benutzer erfolgt über ein gesichertes Tool, das die Berechtigungen und Zugangsrechte verwalten kann.
-1
+<sup>1</sup> Die Koordinationsstellen Verwaltung übernehmen für die sie betreffende RDB folgende Aufgaben:
 
-Die für die Informatik zuständige Dienststelle stellt ein Abfragetool zur Verfügung, stellt dessen Betrieb sicher und gewährleistet die Einhaltung der
-technologischen und sicherheitstechnischen Standards des Tools.
-2
+- a) Mitwirkung am KRDB;
+- b) Überprüfung der Datenlieferung durch die Registerhalter;
+- c) Datenpflege, d. h. betreffend die Qualität und die Aktualität der Daten;
+- d) Analyse, Weitergabe und Nachprüfung der Korrekturen der Daten;
+- e) Entgegennahme und Bearbeitung von Zugangsanträgen;
+- f) Erteilung von Bewilligungen für Einzelbenutzerzugänge;
+- g) jährliche Kontrolle der bewilligten Zugriffe und des Zugriffsprotokolls oder des Administrators;
+- h) Überwachung der Änderungen oder Widerrufen von Gruppen-, Einzelbenutzer- oder Administratorenzugängen;
+- i) administrative Verwaltung der Benutzernamen der Benutzer;
+- j) Führung eines aktualisierten Verzeichnisses der aktiven Quelldatenbanken, des Halters bzw. der Halter der verknüpften Register sowie der Typologien und des Umfangs der verwendeten Daten für jede RDB;
+- k) Weiterleitung eines Antrags auf nachträgliche Aktivierung einer Quelldatenbank an den Departementsvorsteher;
+- l) Bearbeitung der Auskunftsbegehren für den sie betreffenden Teil;
+- m) Berichtigung falscher Daten in einer RDB auf Anfrage.
 
-Die für die Informatik zuständige Dienststelle stellt die Protokollierung der
-Zugriffe auf die RDB-Anwendung sicher.
-3
+###### Art. 27 Aufgaben und Zuständigkeiten der Koordinationsstellen Statistik
 
-9
+<sup>1</sup> Die Koordinationsstellen Statistik sind die kantonalen Ansprechpartner des Bundesamts für Statistik für die sie betreffende RDB.
 
-172.810
-Art. 21
+<sup>2</sup> Sie garantiert:
 
-Abfrage der Daten über eine Drittanwendung
+- a) die Koordination der Lieferung von statistischen Daten ans Bundesamt für Statistik;
+- b) die Weitergabe von festgestellten Fehlern an den Registerhalter, sofern diese Informationen nicht vom Bundesamt für Statistik übermittelt werden.
 
-Drittanwendungen dürfen sich gemäss dem in der Bewilligung des Gruppenzugangs festgelegten Umfang mit einer RDB verbinden.
-1
+###### Art. 28 Aufgaben und Zuständigkeiten der für die Informatik zuständigen Dienststelle
 
-Die Drittanwendung muss den für die betreffende RDB erarbeiteten Anforderungen an die Protokollierung und Sicherheit entsprechen.
-2
+<sup>1</sup> Die für die Informatik zuständige Dienststelle ist verantwortlich für:
 
-Die für die Informatik zuständige Dienststelle legt die Modalitäten für die
-Verbindungen zwischen den Drittanwendungen und der RDB fest.
-3
+- a) die Funktionsweise und die technische Sicherheit der RDB zu gewährleisten,
+- b) die technischen Anforderungen für die Verbindung und Übertragung der Daten in Abstimmung mit der Sicherheitsfunktion der Information festzulegen;
+- c) jährlich die Liste mit den bewilligten Zugriffen und das Zugriffsprotokoll bereitzustellen;
+- d) das Abfragetool zur Verfügung zu stellen;
+- e) den Betrieb und die Einhaltung der technologischen und sicherheitstechnischen Standards des Abfragetools gewährleisten;
+- f) die Protokollierung der Zugriffe auf die RDB-Anwendung sicherzustellen;
+- g) die Modalitäten für die Verbindungen zwischen den Drittanwendungen und der RDB festzulegen;
+- h) ein Register mit Drittanwendungen mit Zugriff auf die RDB zu führen und die Verbindungsmodalitäten zu präzisieren;
+- i) jedem Benutzer einen eindeutigen Benutzernamen zuzuteilen, die der dessen Rechte und Berechtigungen verbunden sind;
+- j) die technische und sicherheitstechnische Konformität des Dateneingangs zu gewährleisten;
+- k) die Datenspeicherung gemäss den für die IT geltenden Best Practices sicherzustellen;
+- l) die Koordinationsstelle Verwaltung bei der Ausführung ihrer Aufgaben zu unterstützen.
 
-4
+###### Art. 29 Aufgaben und Zuständigkeiten des Datenschutzbeauftragten
 
-Die Nachführung der Daten der Drittanwendung kann erfolgen über:
+<sup>1</sup> Im Rahmen der vorliegenden Verordnung hat der Datenschutzbeauftragte folgende Aufgaben und Zuständigkeiten:
 
-a)
-b)
-c)
+- a) Vormeinungen abzugeben, wobei er die Anwendung der Bestimmungen zum Datenschutz und Öffentlichkeitsprinzip prüft;
+- b) Verfügungen zu erlassen, wobei er die Anwendung der Bestimmungen zum Datenschutz und Öffentlichkeitsprinzip prüft;
+- c) auf Anfrage die Anwendung der Bestimmungen zum Datenschutz und Öffentlichkeitsprinzip zu kontrollieren.
 
-ein Abonnieren der RDB-Benachrichtigungen;
-ein Replizieren der Daten in einer internen Datenbank innerhalb der
-Drittanwendung;
-ein Echtzeitabfragen der RDB-Daten ohne Speicherung dieser Daten.
+<sup>2</sup> Darüber hinaus wird auf die Bestimmungen zum Datenschutz verwiesen.
 
-Die konsumierende Einheit stellt sicher, dass die im Rahmen ihres Gruppenzugangs bewilligte Drittanwendung jederzeit die Anforderungen von Absatz 2 erfüllt, und muss, im Falle einer Nichterfüllung, umgehend die Koordinationsstelle Verwaltung benachrichtigen.
-5
+# 11 Ergänzende Bestimmungen
 
-Wenn die Drittanwendung nicht länger die Anforderungen an die Protokollierung und Sicherheit erfüllt, wird die Verbindung zur RDB unverzüglich abgebrochen und die Bewilligung für den Gruppenzugang geändert.
-6
+###### Art. 30 Auskünfte
 
-Die für die Informatik zuständige Dienststelle führt ein Register der Drittanwendungen mit Zugang zu den RDB, in welchem sie die Verbindungsmodalitäten präzisiert.
-7
+<sup>1</sup> Jede Person kann für die sie betreffenden Dateien ein Auskunftsbegehren einreichen und die damit zusammenhängenden Daten einsehen.
 
-Art. 22
+<sup>2</sup> Das Auskunftsbegehren beschränkt sich auf den Umfang einer einzigen RDB.
 
-Verwaltung der Einzelbenutzer- oder Administratorenzugänge
+<sup>3</sup> Das Auskunftsbegehren wird an die Koordinationsstelle Verwaltung gerichtet.
 
-Die für die Informatik zuständige Dienststelle erteilt jedem Benutzer einen
-eindeutigen Benutzernamen, mit dem seine Rechte und Berechtigungen
-verbunden sind.
-1
+<sup>4</sup> Die Auskunftsbegehren werden innerhalb der gesetzlichen Fristen bearbeitet.
 
-Die Daten der Einzelbenutzer- oder Administratorenzugänge sind persönlich und können nicht abgetreten oder übertragen werden.
-2
+<sup>5</sup> Die Antwort auf ein Auskunftsbegehren kann gemäss Datenschutzgesetz eingeschränkt werden.
 
-Die Benutzernamen und die damit verbundenen Rechte und Berechtigungen werden gemäss den durch die Funktion zuständig für die Informationssicherheit des Staates Wallis erlassenen Bestimmungen aufbewahrt.
-3
+###### Art. 31 Antrag auf Berichtigung oder Löschung von Daten
 
-Die Koordinationsstelle Verwaltung übernimmt die administrative Verwaltung der Benutzernamen der Benutzer der betreffenden RDB.
-4
+<sup>1</sup> Jede Person, deren Daten in einer RDB erfasst sind, kann von der Koordinationsstelle Verwaltung die Berichtigung falscher Daten verlangen.
 
-10
+<sup>2</sup> Die Koordinationsstelle Verwaltung informiert die Person über die vorgenommenen Korrekturen.
 
-172.810
-8 Gemeinsame Nutzung der Daten
-Art. 23
+###### Art. 32 Löschung von Daten
 
-Gemeinsame Nutzung der Daten zwischen RDB
+<sup>1</sup> Die Löschung veralteter Daten aus den RDB sowie der Zugangsdaten erfolgt mindestens einmal pro Jahr, wobei ein entsprechendes Protokoll erstellt wird.
 
-Die Daten einer RDB dürfen gemäss den in Artikel 29 GRDB festgelegten
-Modalitäten mit einer anderen RDB geteilt werden.
-1
+<sup>2</sup> Daten, die abgeglichen werden oder im Rahmen statistischer Aufgaben die Erstellung von Persönlichkeitsprofilen ermöglichen, werden nach Abschluss der Auswertungsarbeiten gelöscht.
 
-Die Erstellung und Inbetriebnahme einer neuen Verknüpfung zwischen
-den RDB werden vom Datenschutzbeauftragten bewilligt, nachdem die Koordinationsstelle Verwaltung einen vom für die Koordinationsstellen Verwaltung zuständigen Departementsvorsteher validierten Antrag gestellt und
-das KRDB eine Vormeinung abgegeben hat.
-2
+###### Art. 33 Gebühren
 
-3
+<sup>1</sup> Die Höhe der vom KRDB zu erhebenden Gebühren für die Abfrage der Daten der RDB wird in analoger Anwendung des GTar sowie nach dem Volumen der übertragenen Daten festgelegt.
 
-Der Antrag auf die Erstellung einer Verknüpfung beinhaltet:
+<sup>2</sup> Die Grundgebühr ist im Rahmen von Artikel 23 GTar anzusetzen.
 
-a)
-b)
-c)
-d)
-4
+<sup>3</sup> Pro übermittelte Einzeldatei wird eine Zusatzgebühr zwischen 2 und 5 Rappen verrechnet.
 
-die Angabe der zu verknüpfenden RDB;
-den Abgleichmodus;
-die technischen Spezifikationen der Verknüpfung;
-die operativen Kontroll- und Sicherheitsverfahren, welche die Segmentierung der Informationen sicherstellen.
+###### Art. 34 Vollzug von Sanktionen
 
-Die neue bewilligte Verknüpfung wird dem KRDB mitgeteilt.
+<sup>1</sup> Die in Artikel 31 GRDB vorgesehene Busse wird vom Staatsrat verhängt.
 
-9 Datennutzung
-Art. 24
+<sup>2</sup> Vorbehalten bleiben die Sanktionen aufgrund anderer gesetzlicher Bestimmungen.
 
-Download und Nutzung der Daten
+# 12 Rechtsmittel
 
-Die Benutzer dürfen die für die Erfüllung ihrer Aufgaben nötigen Dateien
-mit Daten der RDB herunterladen, sofern ihnen die Downloadrechte
-gewährt worden sind.
-1
+###### Art. 35 Beschwerdeverfahren
 
-Die Nutzung der heruntergeladenen Daten ist ausschliesslich dem Benutzer für die Erfüllung der ihm übertragenen Aufgaben vorbehalten.
-2
+<sup>1</sup> Das Verfahren richtet sich unter Vorbehalt besonderer Bestimmungen nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 
-Die Benutzer sorgen dafür, bei der Nutzung der übermittelten Daten besondere Sorgfalt walten zu lassen, und garantieren die Sicherheit und Vertraulichkeit der Daten.
-3
+# 13 Übergangsbestimmung
 
-11
+###### Art. 36 Übergangsbestimmungen
 
-172.810
-Art. 25
+<sup>1</sup> Die vorliegende Ausführungsverordnung tritt ab ihrem Inkrafttreten an die Stelle der Bestimmungen, die durch sie aufgehoben werden und auf die in der geltenden Gesetzgebung verwiesen wird.
 
-Inkohärenz der Daten und Korrekturen
+<sup>2</sup> Den Behörden wird ab Inkrafttreten der vorliegenden Verordnung eine zweijährige Frist zugestanden, um die Bestimmungen der Verordnungen zum GRDB zu erfüllen. Der Staatsrat kann diese Frist von Jahr zu Jahr verlängern. [^1]
 
-Wenn bei der Kontrolle und der Überprüfung der Nachführung der an die
-betreffende RDB übermittelten Quelldatenbanken Unterschiede festgestellt
-werden, so müssen diese, wenn möglich, innert kürzester Frist von der
-Quelldatenbank berücksichtigt werden. Die Nachführung des Registers der
-Quelldatenbank infolge einer Änderung von Daten der RDB muss vom Halter dieses Registers bewilligt werden.
-1
+CSW RO/AGS 2021-012
 
-Die Benutzer, die Fehler und/oder Unterschiede bei den Daten feststellen,
-informieren, wenn möglich, die Koordinationsstelle Verwaltung darüber.
-2
+# Änderungstabelle - Nach Beschluss
 
-Die Koordinationsstelle Verwaltung analysiert, teilt und überwacht die Korrekturen der festgestellten Fehler und/oder Unterschiede.
-3
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 03.02.2021 | 01.01.2021 | Erlass | Erstfassung | RO/AGS 2021-012 |
+| 18.05.2022 | 01.06.2022 | Art. 10a | eingefügt | RO/AGS 2022-036 |
 
-10 Rollen und Zuständigkeiten
-Art. 26
+# Änderungstabelle - Nach Artikel
 
-Aufgaben und Zuständigkeiten der Koordinationsstellen Verwaltung
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 03.02.2021 | 01.01.2021 | Erstfassung | RO/AGS 2021-012 |
+| Art. 10a | 18.05.2022 | 01.06.2022 | eingefügt | RO/AGS 2022-036 |
 
-Die Koordinationsstellen Verwaltung übernehmen für die sie betreffende
-RDB folgende Aufgaben:
-1
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-
-k)
-l)
-12
-
-Mitwirkung am KRDB;
-Überprüfung der Datenlieferung durch die Registerhalter;
-Datenpflege, d. h. betreffend die Qualität und die Aktualität der Daten;
-Analyse, Weitergabe und Nachprüfung der Korrekturen der Daten;
-Entgegennahme und Bearbeitung von Zugangsanträgen;
-Erteilung von Bewilligungen für Einzelbenutzerzugänge;
-jährliche Kontrolle der bewilligten Zugriffe und des Zugriffsprotokolls
-oder des Administrators;
-Überwachung der Änderungen oder Widerrufen von Gruppen-, Einzelbenutzer- oder Administratorenzugängen;
-administrative Verwaltung der Benutzernamen der Benutzer;
-Führung eines aktualisierten Verzeichnisses der aktiven Quelldatenbanken, des Halters bzw. der Halter der verknüpften Register sowie
-der Typologien und des Umfangs der verwendeten Daten für jede
-RDB;
-Weiterleitung eines Antrags auf nachträgliche Aktivierung einer Quelldatenbank an den Departementsvorsteher;
-Bearbeitung der Auskunftsbegehren für den sie betreffenden Teil;
-
-172.810
-m)
-
-Berichtigung falscher Daten in einer RDB auf Anfrage.
-
-Art. 27
-
-Aufgaben und Zuständigkeiten der Koordinationsstellen Statistik
-
-Die Koordinationsstellen Statistik sind die kantonalen Ansprechpartner des
-Bundesamts für Statistik für die sie betreffende RDB.
-1
-
-2
-
-Sie garantiert:
-
-a)
-b)
-
-die Koordination der Lieferung von statistischen Daten ans Bundesamt für Statistik;
-die Weitergabe von festgestellten Fehlern an den Registerhalter, sofern diese Informationen nicht vom Bundesamt für Statistik übermittelt
-werden.
-
-Art. 28
-1
-
-Die für die Informatik zuständige Dienststelle ist verantwortlich für:
-
-a)
-b)
-
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-
-Aufgaben und Zuständigkeiten der für die Informatik zuständigen Dienststelle
-
-die Funktionsweise und die technische Sicherheit der RDB zu
-gewährleisten,
-die technischen Anforderungen für die Verbindung und Übertragung
-der Daten in Abstimmung mit der Sicherheitsfunktion der Information
-festzulegen;
-jährlich die Liste mit den bewilligten Zugriffen und das Zugriffsprotokoll
-bereitzustellen;
-das Abfragetool zur Verfügung zu stellen;
-den Betrieb und die Einhaltung der technologischen und sicherheitstechnischen Standards des Abfragetools gewährleisten;
-die Protokollierung der Zugriffe auf die RDB-Anwendung sicherzustellen;
-die Modalitäten für die Verbindungen zwischen den Drittanwendungen
-und der RDB festzulegen;
-ein Register mit Drittanwendungen mit Zugriff auf die RDB zu führen
-und die Verbindungsmodalitäten zu präzisieren;
-jedem Benutzer einen eindeutigen Benutzernamen zuzuteilen, die der
-dessen Rechte und Berechtigungen verbunden sind;
-die technische und sicherheitstechnische Konformität des Dateneingangs zu gewährleisten;
-
-13
-
-172.810
-k)
-l)
-
-die Datenspeicherung gemäss den für die IT geltenden Best Practices
-sicherzustellen;
-die Koordinationsstelle Verwaltung bei der Ausführung ihrer Aufgaben
-zu unterstützen.
-
-Art. 29
-
-Aufgaben und Zuständigkeiten des Datenschutzbeauftragten
-
-Im Rahmen der vorliegenden Verordnung hat der Datenschutzbeauftragte
-folgende Aufgaben und Zuständigkeiten:
-1
-
-a)
-b)
-c)
-2
-
-Vormeinungen abzugeben, wobei er die Anwendung der Bestimmungen zum Datenschutz und Öffentlichkeitsprinzip prüft;
-Verfügungen zu erlassen, wobei er die Anwendung der Bestimmungen zum Datenschutz und Öffentlichkeitsprinzip prüft;
-auf Anfrage die Anwendung der Bestimmungen zum Datenschutz und
-Öffentlichkeitsprinzip zu kontrollieren.
-
-Darüber hinaus wird auf die Bestimmungen zum Datenschutz verwiesen.
-
-11 Ergänzende Bestimmungen
-Art. 30
-
-Auskünfte
-
-Jede Person kann für die sie betreffenden Dateien ein Auskunftsbegehren
-einreichen und die damit zusammenhängenden Daten einsehen.
-1
-
-Das Auskunftsbegehren beschränkt sich auf den Umfang einer einzigen
-RDB.
-2
-
-Das Auskunftsbegehren wird an die Koordinationsstelle Verwaltung gerichtet.
-3
-
-Die Auskunftsbegehren werden innerhalb der gesetzlichen Fristen bearbeitet.
-4
-
-Die Antwort auf ein Auskunftsbegehren kann gemäss Datenschutzgesetz
-eingeschränkt werden.
-5
-
-Art. 31
-
-Antrag auf Berichtigung oder Löschung von Daten
-
-Jede Person, deren Daten in einer RDB erfasst sind, kann von der Koordinationsstelle Verwaltung die Berichtigung falscher Daten verlangen.
-1
-
-14
-
-172.810
-Die Koordinationsstelle Verwaltung informiert die Person über die vorgenommenen Korrekturen.
-2
-
-Art. 32
-
-Löschung von Daten
-
-Die Löschung veralteter Daten aus den RDB sowie der Zugangsdaten erfolgt mindestens einmal pro Jahr, wobei ein entsprechendes Protokoll erstellt wird.
-1
-
-Daten, die abgeglichen werden oder im Rahmen statistischer Aufgaben
-die Erstellung von Persönlichkeitsprofilen ermöglichen, werden nach Abschluss der Auswertungsarbeiten gelöscht.
-2
-
-Art. 33
-
-Gebühren
-
-Die Höhe der vom KRDB zu erhebenden Gebühren für die Abfrage der
-Daten der RDB wird in analoger Anwendung des GTar sowie nach dem Volumen der übertragenen Daten festgelegt.
-1
-
-2
-
-Die Grundgebühr ist im Rahmen von Artikel 23 GTar anzusetzen.
-
-Pro übermittelte Einzeldatei wird eine Zusatzgebühr zwischen 2 und 5
-Rappen verrechnet.
-3
-
-Art. 34
-1
-
-Vollzug von Sanktionen
-
-Die in Artikel 31 GRDB vorgesehene Busse wird vom Staatsrat verhängt.
-
-Vorbehalten bleiben die Sanktionen aufgrund anderer gesetzlicher Bestimmungen.
-2
-
-12 Rechtsmittel
-Art. 35
-
-Beschwerdeverfahren
-
-Das Verfahren richtet sich unter Vorbehalt besonderer Bestimmungen
-nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
-1
-
-15
-
-172.810
-13 Übergangsbestimmung
-Art. 36
-
-Übergangsbestimmungen
-
-Die vorliegende Ausführungsverordnung tritt ab ihrem Inkrafttreten an die
-Stelle der Bestimmungen, die durch sie aufgehoben werden und auf die in
-der geltenden Gesetzgebung verwiesen wird.
-1
-
-Den Behörden wird ab Inkrafttreten der vorliegenden Verordnung eine
-zweijährige Frist zugestanden, um die Bestimmungen der Verordnungen
-zum GRDB zu erfüllen. Der Staatsrat kann diese Frist von Jahr zu Jahr verlängern.
-2
-
-16
-
-172.810
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-03.02.2021
-
-Inkrafttreten
-01.01.2021
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 2021-012
-
-17
-
-172.810
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-18
-
-Beschluss
-03.02.2021
-
-Inkrafttreten
-01.01.2021
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 2021-012
+[^1]: vgl. Frist verlängert: https://lex.vs.ch/app/de/change_documents/1380

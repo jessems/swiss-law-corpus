@@ -3,927 +3,465 @@ jurisdiction: "VS"
 number: "172.810"
 title: "Allgemeine Ausführungsverordnung zum Gesetz über die Referenzdatenbanken und die Harmonisierung der Register"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/199157/fr"
+version: "2022-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.810/versions/3456/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33337"
-format: "pdf"
+format: "lexwork"
 ---
 
 172.810
 
-Ordonnance
-d’application générale de la loi sur les bases
-de données référentielles et sur
-l’harmonisation des registres
+Ordonnance<br>d’application générale de la loi sur les bases de données référentielles et sur l’harmonisation des registres
+
 (OgBDR)
-du 03.02.2021 (état 01.01.2021)
+
+du 03.02.2021 (état 01.06.2022)
 
 Le Conseil d’Etat du canton du Valais
+
 vu l’article 57 de la Constitution cantonale;
-vu la loi sur les bases de données référentielles et sur l’harmonisation des
-registres des personnes, des entreprises et établissement ainsi que des
-bâtiments et logements du 12 septembre 2019 (LBDR);
+
+vu la loi sur les bases de données référentielles et sur l’harmonisation des registres des personnes, des entreprises et établissement ainsi que des bâtiments et logements du 12 septembre 2019 (LBDR);
+
 vu la loi fédérale sur la statistique fédérale du 9 octobre 1992 (LSF);
-vu la loi sur l’information du public, la protection des données et l’archivage
-du 9 octobre 2008 (LIPDA);
-vu la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou
-administratives du 11 février 2009 (LTar);
+
+vu la loi sur l’information du public, la protection des données et l’archivage du 9 octobre 2008 (LIPDA);
+
+vu la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives du 11 février 2009 (LTar);
+
 sur la proposition du département en charge des finances,
+
 ordonne:
 
-1 Dispositions générales
-Art. 1
+# 1 Dispositions générales
 
-But
+###### Art. 1 But
 
-La présente ordonnance fixe les dispositions d’application générale de la
-LBDR.
-1
+<sup>1</sup> La présente ordonnance fixe les dispositions d’application générale de la LBDR.
 
-* Tableaux des modifications à la fin du document
+###### Art. 2 Objet
 
-1
+<sup>1</sup> La présente ordonnance règle:
 
-172.810
-Art. 2
-1
+- a) la constitution, l’administration, l’intendance, la distribution et l’archivage des données des bases de données référentielles (ci-après: BDR), ainsi que leur cycle de vie;
+- b) les rôles des services coordinateurs administratifs et statistiques, du préposé à la protection des données et à la transparence (ci-après: préposé), ainsi que du service en charge de l’informatique;
+- c) les droits et obligations en lien avec les BDR, des teneurs des registres administratifs et des fournisseurs de données sources;
+- d) la gouvernance et les modalités de contrôles liées à l’accès, à la maintenance et à l’exploitation des BDR, ainsi qu’à l’accès aux données des BDR;
+- e) les liens et les modalités de partage de données entre les BDR;
+- f) les émoluments relatifs à l’accès aux données des BDR;
+- g) l’organisation, le mode de fonctionnement, la mise à disposition des ressources et le budget du Centre de compétence BDR.
 
-La présente ordonnance règle:
+<sup>2</sup> Une ordonnance spécifique règle le contenu de chaque BDR.
 
-a)
+###### Art. 3 Champ d’application
 
-b)
+<sup>1</sup> La présente ordonnance est applicable à la base de données référentielles personne physique (ci-après: BDR-PP), à la base de données référentielles des entreprises et des établissements (ci-après: BDR-EE), à la base de données référentielles des bâtiments et logements (ci-après: BDR-BL), aux bases de données sources, aux registres administratifs constitutifs des BDR.
 
-c)
-d)
+###### Art. 4 Définitions
 
-e)
-f)
-g)
-2
+<sup>1</sup> Les définitions au sens de l’article 4 LBDR sont applicables.
 
-Objet
+<sup>2</sup> Au sens de la présente ordonnance, on entend par:
 
-la constitution, l’administration, l’intendance, la distribution et l’archivage des données des bases de données référentielles (ci-après:
-BDR), ainsi que leur cycle de vie;
-les rôles des services coordinateurs administratifs et statistiques, du
-préposé à la protection des données et à la transparence (ci-après:
-préposé), ainsi que du service en charge de l’informatique;
-les droits et obligations en lien avec les BDR, des teneurs des registres administratifs et des fournisseurs de données sources;
-la gouvernance et les modalités de contrôles liées à l’accès, à la
-maintenance et à l’exploitation des BDR, ainsi qu’à l’accès aux données des BDR;
-les liens et les modalités de partage de données entre les BDR;
-les émoluments relatifs à l’accès aux données des BDR;
-l’organisation, le mode de fonctionnement, la mise à disposition des
-ressources et le budget du Centre de compétence BDR.
+- a) accès d’unité: accès qui définit le périmètre et les conditions d’accès d’unité d’organisation ou entité consommatrice à une BDR;
+- b) accès individuel: accès qui précise les droits d’accès individuels d’un collaborateur d’une unité au bénéfice d’un accès d’unité;
+- c) accès administrateur: accès qui définit le périmètre et les droits d’accès d’un administrateur à une BDR pour une unité au bénéfice d’un accès d’unité;
+- d) utilisateur: personne physique au bénéfice d’un droit d’accès individuel ou administrateur;
+- e) données complémentaires: données additionnelles, strictement nécessaires à la collecte administrative ou statistique;
+- f) teneur de registre: personne en charge du traitement des données contenues dans un registre déterminé, de sa complétude, de son actualité et de la qualité des données qu’il contient;
+- g) journalisation: enregistrement permettant la visibilité, la traçabilité et la temporalité d’un événement.
 
-Une ordonnance spécifique règle le contenu de chaque BDR.
+# 2 Centre de compétence
 
-Art. 3
+###### Art. 5 Organisation et structure
 
-Champ d’application
+<sup>1</sup> La présente ordonnance établit le Centre de compétence BDR (ci-après: CCBDR) selon les dispositions de l’article 8 LBDR.
 
-La présente ordonnance est applicable à la base de données référentielles personne physique (ci-après: BDR-PP), à la base de données réfé rentielles des entreprises et des établissements (ci-après: BDR-EE), à la
-base de données référentielles des bâtiments et logements (ci-après: BDRBL), aux bases de données sources, aux registres administratifs constitutifs
-des BDR.
-1
+<sup>2</sup> Le Conseil d’Etat nomme les membres du Comité de direction du CCBDR composé à tout le moins des représentants des services coordinateurs administratifs. Il désigne le président parmi ses membres.
 
-Art. 4
+<sup>3</sup> Le CCBDR s’appuie sur les ressources déléguées par les services.
 
-Définitions
+<sup>4</sup> Le CCBDR fixe conjointement avec le service de rattachement administratif les objectifs individuels et évalue leur réalisation.
 
-1
+<sup>5</sup> Le CCBDR s’organise librement. Il se réunit à tout le moins deux fois par année avec les représentants des services producteurs, ceux des services coordinateurs statistiques et celui du service en charge de l’informatique. Dès lors qu’une thématique relative à la gestion du cycle de vie des données est à l’ordre du jour, l’archiviste cantonal participe de plein droit.
 
-Les définitions au sens de l’article 4 LBDR sont applicables.
+<sup>6</sup> Le CCBDR établit un budget, un suivi périodique et un rapport annuel concernant les tâches qui lui sont confiées.
 
-2
+###### Art. 6 Tâches
 
-Au sens de la présente ordonnance, on entend par:
+<sup>1</sup> Le CCBDR a les tâches suivantes:
 
-a)
-b)
+- a) assurer l’établissement, la mise en œuvre et la conservation des procédures d’accès aux bases de données BDR;
+- b) superviser l’intendance des données par les services coordinateurs administratifs ou statistiques;
+- c) recevoir les demandes de renseignements relatifs aux BDR et en coordonner les réponses;
+- d) coordonner et surveiller les relations entre les BDR;
+- e) assurer le pilotage des projets relatifs aux BDR;
+- f) assurer la transmission au préposé des demandes d’accès d’unité;
+- g) assurer la mise à disposition annuelle des accès d’unité au préposé;
+- h) s’assurer de la tenue actualisée de la liste des accès par les services coordinateurs administratifs;
+- i) assurer la gestion et le suivi du budget;
+- j) contrôler la perception des émoluments relatifs aux BDR;
+- k) coordonner les tâches réalisées par les ressources qui lui sont déléguées et participer à l’évaluation annuelle;
+- l) s’assurer de la gestion conforme du cycle de vie des données.
 
-2
+# 3 Données
 
-accès d’unité: accès qui définit le périmètre et les conditions d’accès
-d’unité d’organisation ou entité consommatrice à une BDR;
-accès individuel: accès qui précise les droits d’accès individuels d’un
-collaborateur d’une unité au bénéfice d’un accès d’unité;
+###### Art. 7 Périmètre des informations contenues dans les BDR
 
-172.810
-c)
+<sup>1</sup> Le périmètre des informations contenues dans les BDR est défini dans la LBDR.
 
-d)
-e)
-f)
+<sup>2</sup> La typologie des informations contenues dans les BDR est précisée dans les ordonnances spécifiques.
 
-g)
+<sup>3</sup> Le Conseil d’Etat peut prescrire l’enregistrement de données complémentaires au sens des articles 7 alinéa 2 et 10 alinéa 4 LBDR, par leur ajout dans les ordonnances spécifiques. Les autorités sont tenues de transmettre les données complémentaires à la BDR.
 
-accès administrateur: accès qui définit le périmètre et les droits d’accès d’un administrateur à une BDR pour une unité au bénéfice d’un
-accès d’unité;
-utilisateur: personne physique au bénéfice d’un droit d’accès individuel ou administrateur;
-données complémentaires: données additionnelles, strictement nécessaires à la collecte administrative ou statistique;
-teneur de registre: personne en charge du traitement des données
-contenues dans un registre déterminé, de sa complétude, de son actualité et de la qualité des données qu’il contient;
-journalisation: enregistrement permettant la visibilité, la traçabilité et
-la temporalité d’un événement.
+<sup>4</sup> Les informations relatives aux accès et à leur journalisation font partie intégrante des données des BDR.
 
-2 Centre de compétence
-Art. 5
+###### Art. 8 Actualisation des données
 
-Organisation et structure
-
-La présente ordonnance établit le Centre de compétence BDR (ci-après:
-CCBDR) selon les dispositions de l’article 8 LBDR.
-1
-
-Le Conseil d’Etat nomme les membres du Comité de direction du CCBDR
-composé à tout le moins des représentants des services coordinateurs administratifs. Il désigne le président parmi ses membres.
-2
-
-3
-
-Le CCBDR s’appuie sur les ressources déléguées par les services.
-
-Le CCBDR fixe conjointement avec le service de rattachement administratif les objectifs individuels et évalue leur réalisation.
-4
+<sup>1</sup> Les services producteurs transmettent systématiquement les mises à jour de leurs données aux BDR par une interface ad hoc.
 
-Le CCBDR s’organise librement. Il se réunit à tout le moins deux fois par
-année avec les représentants des services producteurs, ceux des services
-coordinateurs statistiques et celui du service en charge de l’informatique.
-Dès lors qu’une thématique relative à la gestion du cycle de vie des données est à l’ordre du jour, l’archiviste cantonal participe de plein droit.
-5
+<sup>2</sup> Les teneurs des registres et bases de données sources sont responsables de l’exactitude, de la complétude et de l’actualité de leurs données. Si les mises à jour sont impossibles, ils en informent immédiatement le service coordinateur administratif.
 
-Le CCBDR établit un budget, un suivi périodique et un rapport annuel
-concernant les tâches qui lui sont confiées.
-6
+<sup>3</sup> Le service coordinateur administratif s’assure de la réception des données, de leur temporalité, de leur actualité et de leur conformité par la BDR provenant des bases de données sources, telles que transmises.
 
-3
+<sup>4</sup> Le service en charge de l’informatique s’assure de la conformité technique et sécurisée de la réception des données.
 
-172.810
-Art. 6
-1
+# 4 Bases de données sources
 
-Le CCBDR a les tâches suivantes:
+###### Art. 9 Statut des bases de données sources
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
+<sup>1</sup> Les bases de données sources peuvent être en statut “actif“ ou “passif“.
 
-Tâches
+<sup>2</sup> Elles sont actives, lorsque la transmission des données à la BDR est autorisée et sont passives lorsque la transmission des données à la BDR est refusée.
 
-assurer l’établissement, la mise en œuvre et la conservation des procédures d’accès aux bases de données BDR;
-superviser l’intendance des données par les services coordinateurs
-administratifs ou statistiques;
-recevoir les demandes de renseignements relatifs aux BDR et en coordonner les réponses;
-coordonner et surveiller les relations entre les BDR;
-assurer le pilotage des projets relatifs aux BDR;
-assurer la transmission au préposé des demandes d’accès d’unité;
-assurer la mise à disposition annuelle des accès d’unité au préposé;
-s’assurer de la tenue actualisée de la liste des accès par les services
-coordinateurs administratifs;
-assurer la gestion et le suivi du budget;
-contrôler la perception des émoluments relatifs aux BDR;
-coordonner les tâches réalisées par les ressources qui lui sont déléguées et participer à l’évaluation annuelle;
-s’assurer de la gestion conforme du cycle de vie des données.
+<sup>3</sup> Les bases de données sources actives figurent dans les ordonnances spécifiques.
 
-3 Données
-Art. 7
+<sup>4</sup> Le service coordinateur administratif tient pour chaque BDR un inventaire actualisé des bases de données sources actives, le(s) teneur(s) de registres associés ainsi que des typologies et le périmètre des données utilisées.
 
-Périmètre des informations contenues dans les BDR
+###### Art. 10 Actualité des mises à jour
 
-Le périmètre des informations contenues dans les BDR est défini dans la
-LBDR.
-1
+<sup>1</sup> Les bases de données sources actives transmettent les mises à jour de leurs données conformément à l’article 8 au moins de manière hebdomadaire.
 
-La typologie des informations contenues dans les BDR est précisée dans
-les ordonnances spécifiques.
-2
+<sup>2</sup> A défaut, le service en charge de l’informatique l’annonce au teneur de registre concerné et en avise le service coordinateur administratif.
 
-Le Conseil d’Etat peut prescrire l’enregistrement de données complémentaires au sens des articles 7 alinéa 2 et 10 alinéa 4 LBDR, par leur ajout
-dans les ordonnances spécifiques. Les autorités sont tenues de transmettre les données complémentaires à la BDR.
-3
+###### Art. 10a \* Agrément des applications de gestion des bases de données sources
 
-Les informations relatives aux accès et à leur journalisation font partie intégrante des données des BDR.
-4
+<sup>1</sup> Le Conseil d’Etat précise les conditions d’agrément des applications et les délais de mise en conformité. Il fixe dans les ordonnances d'exécution les applications qui doivent être certifiées.
 
-4
+<sup>2</sup> Le CCBDR peut demander aux teneurs de registres de faire certifier leurs applications, dès lors que la régularité ou la qualité des transmissions ne répond pas aux standards attendus.
 
-172.810
-Art. 8
+<sup>3</sup> Le service en charge de l’informatique est compétent pour certifier les applications. Il précise les standards techniques et de sécurité applicables pour la livraison de données sources.
 
-Actualisation des données
+<sup>4</sup> Les éditeurs de solutions informatiques supportant les données sources peuvent demander l’agrément de leur solution sous réserve du respect des exigences fixées.
 
-Les services producteurs transmettent systématiquement les mises à jour
-de leurs données aux BDR par une interface ad hoc.
-1
+###### Art. 11 Activation d’une base de données source
 
-Les teneurs des registres et bases de données sources sont responsables de l’exactitude, de la complétude et de l’actualité de leurs données.
-Si les mises à jour sont impossibles, ils en informent immédiatement le service coordinateur administratif.
-2
+<sup>1</sup> La demande d’activation ultérieure d’une base de données source est soumise par le service coordinateur administratif au chef de département, et sur préavis du CCBDR et du préposé.
 
-Le service coordinateur administratif s’assure de la réception des données, de leur temporalité, de leur actualité et de leur conformité par la BDR
-provenant des bases de données sources, telles que transmises.
-3
+<sup>2</sup> La demande d’activation comprend:
 
-Le service en charge de l’informatique s’assure de la conformité technique
-et sécurisée de la réception des données.
-4
+- a) le périmètre des données transmises;
+- b) le mode de transmission;
+- c) les procédures de transmission des données;
+- d) la justification de la base de données source additionnelle pour le fonctionnement de la BDR.
 
-4 Bases de données sources
-Art. 9
-1
+<sup>3</sup> Avant sa mise en service, l’activation d’une base de données source doit passer un contrôle de conformité technique et sécuritaire.
 
-Statut des bases de données sources
+<sup>4</sup> En cas d’autorisation, la base de données source activée est communiquée au CCBDR et au préposé.
 
-Les bases de données sources peuvent être en statut “actif“ ou “passif“.
+# 5 Gestion des accès
 
-Elles sont actives, lorsque la transmission des données à la BDR est autorisée et sont passives lorsque la transmission des données à la BDR est
-refusée.
-2
+###### Art. 12 Autorisations d'accès
 
-Les bases de données sources actives figurent dans les ordonnances
-spécifiques.
-3
+<sup>1</sup> L’accès aux données est délivré:
 
-Le service coordinateur administratif tient pour chaque BDR un inventaire
-actualisé des bases de données sources actives, le(s) teneur(s) de registres associés ainsi que des typologies et le périmètre des données utilisées.
-4
+- a) aux unités;
+- b) aux utilisateurs.
 
-Art. 10
+<sup>2</sup> Toute demande d’accès nécessite une justification motivée et documentée par l’unité organisationnelle ou l’entité consommatrice.
 
-Actualité des mises à jour
+<sup>3</sup> Une liste actualisée des accès et des demandes d’accès spécifique pour chacune des BDR est mise à disposition du CCBDR.
 
-Les bases de données sources actives transmettent les mises à jour de
-leurs données conformément à l’article 8 au moins de manière hebdomadaire.
-1
+<sup>4</sup> Les utilisateurs sont informés de la journalisation de leurs accès.
 
-A défaut, le service en charge de l’informatique l’annonce au teneur de registre concerné et en avise le service coordinateur administratif.
-2
+<sup>5</sup> Un accès autorisé permet également un accès aux bases de données sources de la BDR correspondante selon les conditions définies dans l’autorisation.
 
-5
+###### Art. 13 Demande d’accès d’unité
 
-172.810
-Art. 11
+<sup>1</sup> La demande d’accès d’unité à la BDR et aux données précise:
 
-Activation d’une base de données source
+- a) le périmètre;
+- b) la durée;
+- c) le ou les types d'accès;
+- d) l’application tierce que l’unité souhaite connecter, le mode de journalisation et le mode de mise à jour;
+- e) la base légale autorisant l’unité à avoir accès;
+- f) la justification au sens de l’article 12 alinéa 2.
 
-La demande d’activation ultérieure d’une base de données source est
-soumise par le service coordinateur administratif au chef de département,
-et sur préavis du CCBDR et du préposé.
-1
+<sup>2</sup> La demande d’accès d’unité est adressée au service coordinateur administratif de la BDR concernée.
 
-2
+<sup>3</sup> L’autorisation d’accès d’unité est délivrée par le chef du département en charge du service coordinateur administratif concerné et entre en force, sous réserve d’un préavis négatif du préposé dans les 20 jours. En cas de divergence, le Conseil d’Etat décide.
 
-La demande d’activation comprend:
+###### Art. 14 Demande d’accès individuel
 
-a)
-b)
-c)
-d)
+<sup>1</sup> La demande d’accès individuel à la BDR et aux données dans le cadre de l’accès d’unité autorisée précise:
 
-le périmètre des données transmises;
-le mode de transmission;
-les procédures de transmission des données;
-la justification de la base de données source additionnelle pour le
-fonctionnement de la BDR.
+- a) le périmètre;
+- b) la durée;
+- c) le ou les types d'accès;
+- d) l’identité du collaborateur;
+- e) la justification au sens de l’article 12 alinéa 2.
 
-Avant sa mise en service, l’activation d’une base de données source doit
-passer un contrôle de conformité technique et sécuritaire.
-3
+<sup>2</sup> La demande d’accès individuel est adressée au service coordinateur administratif de la BDR concernée.
 
-En cas d’autorisation, la base de données source activée est communiquée au CCBDR et au préposé.
-4
+<sup>3</sup> Le service coordinateur administratif délivre les autorisations d’accès individuels.
 
-5 Gestion des accès
-Art. 12
-1
+###### Art. 15 Demande d'accès administrateur
 
-Autorisations d'accès
+<sup>1</sup> La demande d’accès administrateur à la BDR et aux données dans le cadre de l’accès d’unité autorisée précise:
 
-L’accès aux données est délivré:
+- a) le périmètre;
+- b) la durée;
+- c) le ou les types d’accès et les droits étendus;
+- d) l’identité du collaborateur;
+- e) la justification au sens de l’article 12 alinéa 2.
 
-a)
-b)
+<sup>2</sup> La demande d’accès administrateur est adressée au service coordinateur administratif de la BDR concernée.
 
-aux unités;
-aux utilisateurs.
+<sup>3</sup> L’autorisation d’accès administrateur est délivrée par le chef du département en charge du service coordinateur administratif concerné.
 
-Toute demande d’accès nécessite une justification motivée et documentée
-par l’unité organisationnelle ou l’entité consommatrice.
-2
+# 6 Contrôle et révocation des accès
 
-Une liste actualisée des accès et des demandes d’accès spécifique pour
-chacune des BDR est mise à disposition du CCBDR.
-3
+###### Art. 16 Revue périodique des accès
 
-4
+<sup>1</sup> Le service en charge de l’informatique fournit annuellement la liste des accès autorisés et le journal des accès.
 
-Les utilisateurs sont informés de la journalisation de leurs accès.
+<sup>2</sup> Le service coordinateur administratif assure un contrôle annuel des accès autorisés et du journal d’accès.
 
-Un accès autorisé permet également un accès aux bases de données
-sources de la BDR correspondante selon les conditions définies dans l’autorisation.
-5
+<sup>3</sup> La liste des accès d’unité est mise à disposition du préposé annuellement pour un éventuel contrôle.
 
-Art. 13
-1
+###### Art. 17 Modification ou révocation des accès
 
-La demande d’accès d’unité à la BDR et aux données précise:
+<sup>1</sup> Les autorisations d’accès d’unité sont révoquées ou modifiées dès lors que les conditions ayant justifié cet accès ne sont plus réunies ou en cas d’utilisation abusive.
 
-a)
-6
+<sup>2</sup> L’entité consommatrice au bénéfice d’une autorisation d’accès doit annoncer immédiatement au service coordinateur administratif concerné tout événement pouvant remettre en cause son autorisation d’accès d’unité.
 
-Demande d’accès d’unité
+<sup>3</sup> L’entité consommatrice doit annoncer le plus tôt possible au service coordinateur administratif que les conditions d’accès individuels sont modifiées ou ne sont plus réunies.
 
-le périmètre;
+# 7 Utilisation des accès
 
-172.810
-b)
-c)
-d)
-e)
-f)
+###### Art. 18 Utilisation de l’accès individuel ou administrateur
 
-la durée;
-le ou les types d'accès;
-l’application tierce que l’unité souhaite connecter, le mode de journalisation et le mode de mise à jour;
-la base légale autorisant l’unité à avoir accès;
-la justification au sens de l’article 12 alinéa 2.
+<sup>1</sup> Dès l’octroi de l’autorisation d’accès individuel ou administrateur, le collaborateur devient un utilisateur autorisé.
 
-La demande d’accès d’unité est adressée au service coordinateur administratif de la BDR concernée.
-2
+<sup>2</sup> L’utilisateur s’engage à accéder aux données des BDR uniquement dans le cadre de l’accomplissement de ses tâches.
 
-L’autorisation d’accès d’unité est délivrée par le chef du département en
-charge du service coordinateur administratif concerné et entre en force,
-sous réserve d’un préavis négatif du préposé dans les 20 jours. En cas de
-divergence, le Conseil d’Etat décide.
-3
+<sup>3</sup> Toute utilisation des données des BDR qui excède l’accomplissement des tâches de l’utilisateur engage la responsabilité personnelle de l’utilisateur. Demeurent réservées les dispositions de la loi sur le personnel de l’Etat du Valais ainsi que toute autre disposition cantonale ou fédérale applicable.
 
-Art. 14
+###### Art. 19 Utilisation de l’accès aux données à des fins statistiques
 
-Demande d’accès individuel
+<sup>1</sup> L’unité en charge de la statistique a accès à l’ensemble des BDR à des fins statistiques.
 
-La demande d’accès individuel à la BDR et aux données dans le cadre de
-l’accès d’unité autorisée précise:
-1
+<sup>2</sup> Les personnes autorisées en charge de la statistique cantonale ont un accès individuel aux BDR dans la mesure où cela est nécessaire à l’accomplissement de leurs tâches.
 
-a)
-b)
-c)
-d)
-e)
+<sup>3</sup> L’unité en charge de la statistique peut apparier des données à condition de les anonymiser.
 
-le périmètre;
-la durée;
-le ou les types d'accès;
-l’identité du collaborateur;
-la justification au sens de l’article 12 alinéa 2.
+###### Art. 20 Interface de consultation
 
-La demande d’accès individuel est adressée au service coordinateur administratif de la BDR concernée.
-2
+<sup>1</sup> La consultation des données des BDR par l’utilisateur se fait au travers d’un outil sécurisé, capable de gérer les autorisations et les droits d’accès.
 
-Le service coordinateur administratif délivre les autorisations d’accès individuels.
-3
+<sup>2</sup> Le service en charge de l’informatique met à disposition l’outil de consultation, assure son exploitation et s’assure du respect des standards technologiques et sécuritaires de l’outil.
 
-Art. 15
+<sup>3</sup> Le service en charge de l’informatique s’assure de la journalisation des accès de l’application BDR.
 
-Demande d'accès administrateur
+###### Art. 21 Consultation des données à travers une application tierce
 
-La demande d’accès administrateur à la BDR et aux données dans le
-cadre de l’accès d’unité autorisée précise:
-1
+<sup>1</sup> Les applications tierces peuvent se connecter à une BDR conformément au périmètre défini dans l’autorisation d’accès d’unité.
 
-a)
-b)
-c)
-d)
-e)
+<sup>2</sup> L’application tierce doit répondre aux exigences de journalisation et de sécurité établies pour la BDR concernée.
 
-le périmètre;
-la durée;
-le ou les types d’accès et les droits étendus;
-l’identité du collaborateur;
-la justification au sens de l’article 12 alinéa 2.
-7
+<sup>3</sup> Le service en charge de l’informatique établit les modalités de connexion entre les applications tierces et la BDR.
 
-172.810
-La demande d’accès administrateur est adressée au service coordinateur
-administratif de la BDR concernée.
-2
+<sup>4</sup> La mise à jour des données de l’application tierce peut se faire:
 
-L’autorisation d’accès administrateur est délivrée par le chef du département en charge du service coordinateur administratif concerné.
-3
+- a) par abonnement aux notifications des BDR;
+- b) par réplication des données dans une base de données interne à l’application tierce;
+- c) par consultation à la volée des données des BDR sans stockage desdites données.
 
-6 Contrôle et révocation des accès
-Art. 16
+<sup>5</sup> L’entité consommatrice s’assure que l’application tierce autorisée dans le cadre de son accès d’unité respecte en tout temps les exigences de l’alinéa 2 et, en cas de défaillance, doit l’annoncer immédiatement au service coordinateur administratif.
 
-Revue périodique des accès
+<sup>6</sup> Si l’application tierce ne répond plus aux exigences de journalisation et de sécurité la connexion à la BDR est immédiatement interrompue et l’autorisation d’accès d’unité est modifiée.
 
-Le service en charge de l’informatique fournit annuellement la liste des accès autorisés et le journal des accès.
-1
+<sup>7</sup> Le service en charge de l’informatique tient à jour un registre des applications tierces ayant accès aux BDR dans lequel il précise les modalités de connexion.
 
-Le service coordinateur administratif assure un contrôle annuel des accès
-autorisés et du journal d’accès.
-2
+###### Art. 22 Gestion des accès individuels ou administrateur
 
-La liste des accès d’unité est mise à disposition du préposé annuellement
-pour un éventuel contrôle.
-3
+<sup>1</sup> Le service en charge de l’informatique attribue un identifiant unique à chaque utilisateur auquel sont associés ses droits et autorisations.
 
-Art. 17
+<sup>2</sup> Les données d’accès individuels ou administrateur sont personnelles, incessibles, et intransmissibles.
 
-Modification ou révocation des accès
+<sup>3</sup> Les identifiants, les droits et autorisations associés sont conservés conformément aux dispositions édictées par la fonction en charge de la sécurité de l’information de l’Etat du Valais.
 
-Les autorisations d’accès d’unité sont révoquées ou modifiées dès lors
-que les conditions ayant justifié cet accès ne sont plus réunies ou en cas
-d’utilisation abusive.
-1
+<sup>4</sup> Le service coordinateur administratif assure la gestion administrative des identifiants des utilisateurs de la BDR concernée.
 
-L’entité consommatrice au bénéfice d’une autorisation d’accès doit annoncer immédiatement au service coordinateur administratif concerné tout événement pouvant remettre en cause son autorisation d’accès d’unité.
-2
+# 8 Partage de données
 
-L’entité consommatrice doit annoncer le plus tôt possible au service coor dinateur administratif que les conditions d’accès individuels sont modifiées
-ou ne sont plus réunies.
-3
+###### Art. 23 Partage des données entre BDR
 
-7 Utilisation des accès
-Art. 18
+<sup>1</sup> Les données d’une BDR peuvent être partagées avec une autre BDR selon les modalités prévues à l’article 29 de la LBDR.
 
-Utilisation de l’accès individuel ou administrateur
+<sup>2</sup> La création et la mise en exploitation d’un nouveau lien entre les BDR sont autorisées par le préposé suite à la demande du service coordinateur administratif validée par le chef de département des services coordinateurs administratifs et suite au préavis du CCBDR.
 
-Dès l’octroi de l’autorisation d’accès individuel ou administrateur, le collaborateur devient un utilisateur autorisé.
-1
+<sup>3</sup> La demande de création d’un lien comprend:
 
-L’utilisateur s’engage à accéder aux données des BDR uniquement dans
-le cadre de l’accomplissement de ses tâches.
-2
+- a) les indications des BDR reliées;
+- b) le mode d’appariement;
+- c) les spécifications techniques du lien;
+- d) les procédures opérationnelles de contrôle et de sécurité assurant la segmentation des informations.
 
-8
+<sup>4</sup> Le nouveau lien autorisé est communiqué au CCBDR.
 
-172.810
-Toute utilisation des données des BDR qui excède l’accomplissement des
-tâches de l’utilisateur engage la responsabilité personnelle de l’utilisateur.
-Demeurent réservées les dispositions de la loi sur le personnel de l’Etat du
-Valais ainsi que toute autre disposition cantonale ou fédérale applicable.
-3
+# 9 Utilisation des données
 
-Art. 19
+###### Art. 24 Téléchargement et utilisation des données
 
-Utilisation de l’accès aux données à des fins statistiques
+<sup>1</sup> Les utilisateurs peuvent télécharger des fichiers nécessaires à l’accomplissement de leurs tâches contenant les données des BDR pour autant que les droits de téléchargement sont octroyés.
 
-L’unité en charge de la statistique a accès à l’ensemble des BDR à des
-fins statistiques.
-1
+<sup>2</sup> L’utilisation des données téléchargées est strictement réservée à l’utilisateur pour l’accomplissement des tâches qui lui sont confiées.
 
-Les personnes autorisées en charge de la statistique cantonale ont un accès individuel aux BDR dans la mesure où cela est nécessaire à l’accomplissement de leurs tâches.
-2
+<sup>3</sup> Les utilisateurs veillent à garder une diligence particulière quant à l’utilisation des données transmises et s’assurent de leurs sécurité et confidentialité.
 
-L’unité en charge de la statistique peut apparier des données à condition
-de les anonymiser.
-3
+###### Art. 25 Incohérences de données et corrections
 
-Art. 20
+<sup>1</sup> Si des différences sont constatées lors du contrôle et de la vérification de la mise à jour des bases de données source transmises à la BDR concernée, elles devront si possible être prises en compte par la base de données source dans les meilleurs délais. La mise à jour du registre de la base de données source suite à une modification d’une donnée de la BDR doit être autorisée par le teneur de ce registre.
 
-Interface de consultation
+<sup>2</sup> Les utilisateurs qui constatent des erreurs et ou différences dans les données en informent le service coordinateur administratif si possible.
 
-La consultation des données des BDR par l’utilisateur se fait au travers
-d’un outil sécurisé, capable de gérer les autorisations et les droits d’accès.
-1
+<sup>3</sup> Le service coordinateur administratif analyse, partage et suit les corrections des erreurs et ou différences constatées.
 
-Le service en charge de l’informatique met à disposition l’outil de consultation, assure son exploitation et s’assure du respect des standards technologiques et sécuritaires de l’outil.
-2
+# 10 Rôles et responsabilités
 
-Le service en charge de l’informatique s’assure de la journalisation des
-accès de l’application BDR.
-3
+###### Art. 26 Tâches et responsabilités des services coordinateurs administratifs
 
-Art. 21
+<sup>1</sup> Les services coordinateurs administratifs assurent pour la BDR qui les concerne:
 
-Consultation des données à travers une application tierce
+- a) la participation au CCBDR;
+- b) le suivi de la livraison des données par les teneurs de registre;
+- c) l’intendance des données à savoir la qualité et l’actualité des données;
+- d) l’analyse, le partage et le suivi des corrections des données ;
+- e) la réception et le traitement des demandes d’accès;
+- f) la délivrance des autorisations d’accès individuels;
+- g) le contrôle annuel des accès autorisés et du journal d’accès ou administrateur;
+- h) le suivi des modifications ou révocations des accès d’unité, individuels ou administrateur;
+- i) la gestion administrative des identifiants des utilisateurs;
+- j) la tenue pour chaque BDR d’un inventaire actualisé des bases de données sources actives, le(s) teneur(s) de registres associés ainsi que des typologies et le périmètre des données utilisées;
+- k) la transmission d’une demande d’activation ultérieure d’une base de données source au chef de département;
+- l) le traitement des demandes de renseignements pour la partie qui le concerne;
+- m) la rectification des données erronées contenues dans une BDR sur demande.
 
-Les applications tierces peuvent se connecter à une BDR conformément
-au périmètre défini dans l’autorisation d’accès d’unité.
-1
+###### Art. 27 Tâches et responsabilités des services coordinateurs statistiques
 
-L’application tierce doit répondre aux exigences de journalisation et de sécurité établies pour la BDR concernée.
-2
+<sup>1</sup> Les services coordinateurs statistiques sont les répondants cantonaux de l’Office fédéral de la statistique sur la BDR qui les concerne.
 
-Le service en charge de l’informatique établit les modalités de connexion
-entre les applications tierces et la BDR.
-3
+<sup>2</sup> Il assure:
 
-4
+- a) la coordination de la livraison des données statistiques à l’Office fédéral de la statistique;
+- b) la transmission au teneur de registre des erreurs identifiées dans la mesure où elles ne sont pas transmises par l’Office fédéral de la statistique.
 
-La mise à jour des données de l’application tierce peut se faire:
+###### Art. 28 Tâches et responsabilité du service en charge de l’informatique
 
-a)
-b)
+<sup>1</sup> Le service en charge de l’informatique est responsable:
 
-par abonnement aux notifications des BDR;
-par réplication des données dans une base de données interne à l’application tierce;
+- a) d’assurer le fonctionnement et la sécurité technique des BDR;
+- b) de définir les exigences techniques pour la connexion et la transmission des données en coordination avec la fonction de la sécurité de l’information;
+- c) de fournir annuellement la liste des accès autorisés et le journal des accès;
+- d) de mettre à disposition l’outil de consultation;
+- e) d’assurer l’exploitation et le respect des standards technologiques et sécuritaires de l’outil de consultation;
+- f) d'assurer la journalisation des accès de l'application BDR;
+- g) d’établir les modalités de connexion entre les applications tierces et la BDR;
+- h) de tenir à jour un registre des applications tierces ayant accès aux BDR et en préciser les modalités de connexion;
+- i) d’octroyer un identifiant unique à chaque utilisateur auquel sont associés ses droits et autorisations;
+- j) de s’assurer de la conformité technique et sécurisée de la réception des données;
+- k) de la sauvegarde des données d’après les bonnes pratiques informatiques;
+- l) de soutenir le service coordinateur administratif dans l’administration de ses tâches.
 
-9
+###### Art. 29 Tâches et responsabilités du préposé
 
-172.810
-c)
+<sup>1</sup> Le préposé a les tâches et responsabilités suivantes dans le cadre de la présente ordonnance:
 
-par consultation à la volée des données des BDR sans stockage desdites données.
+- a) rendre des préavis en examinant l’application des dispositions sur la protection des données et le principe de transparence;
+- b) rendre des décisions en examinant l’application des dispositions sur la protection des données et le principe de transparence;
+- c) sur demande, contrôler l’application des dispositions sur la protection des données et le principe de transparence.
 
-L’entité consommatrice s’assure que l’application tierce autorisée dans le
-cadre de son accès d’unité respecte en tout temps les exigences de l’alinéa
-2 et, en cas de défaillance, doit l’annoncer immédiatement au service coordinateur administratif.
-5
+<sup>2</sup> Pour le surplus, il est renvoyé aux dispositions sur la protection des données.
 
-Si l’application tierce ne répond plus aux exigences de journalisation et de
-sécurité la connexion à la BDR est immédiatement interrompue et l’autorisation d’accès d’unité est modifiée.
-6
+# 11 Dispositions complémentaires
 
-Le service en charge de l’informatique tient à jour un registre des applications tierces ayant accès aux BDR dans lequel il précise les modalités de
-connexion.
-7
+###### Art. 30 Renseignements
 
-Art. 22
+<sup>1</sup> Toute personne peut faire une demande de renseignements sur les fichiers la concernant et consulter les données qui s’y rapportent.
 
-Gestion des accès individuels ou administrateur
+<sup>2</sup> La demande de renseignements se limite au périmètre d’une seule BDR.
 
-Le service en charge de l’informatique attribue un identifiant unique à
-chaque utilisateur auquel sont associés ses droits et autorisations.
-1
+<sup>3</sup> La demande de renseignements est adressée au service coordinateur administratif.
 
-Les données d’accès individuels ou administrateur sont personnelles, incessibles, et intransmissibles.
-2
+<sup>4</sup> Les demandes de renseignements sont traitées dans les délais légaux.
 
-Les identifiants, les droits et autorisations associés sont conservés conformément aux dispositions édictées par la fonction en charge de la sécurité
-de l’information de l’Etat du Valais.
-3
+<sup>5</sup> La réponse à la demande de renseignements peut être restreinte conformément à la loi sur la protection des données.
 
-Le service coordinateur administratif assure la gestion administrative des
-identifiants des utilisateurs de la BDR concernée.
-4
+###### Art. 31 Demande de rectification ou de destruction des données
 
-8 Partage de données
-Art. 23
+<sup>1</sup> Toute personne dont les données sont contenues dans une BDR, peut exiger du service coordinateur administratif la rectification des données erronées.
 
-Partage des données entre BDR
+<sup>2</sup> Le service coordinateur administratif informe la personne des corrections effectuées.
 
-Les données d’une BDR peuvent être partagées avec une autre BDR selon les modalités prévues à l’article 29 de la LBDR.
-1
+###### Art. 32 Elimination des données
 
-La création et la mise en exploitation d’un nouveau lien entre les BDR
-sont autorisées par le préposé suite à la demande du service coordinateur
-administratif validée par le chef de département des services coordinateurs
-administratifs et suite au préavis du CCBDR.
-2
+<sup>1</sup> L’effacement des données obsolètes des BDR ainsi que des données d’accès est réalisé à tout le moins une fois par année et donne lieu à l’établissement d’un bordereau.
 
-3
+<sup>2</sup> Les données appariées ou permettant d’établir des profils de la personnalité constituées dans le cadre des tâches statistiques sont effacées une fois les travaux d’exploitation terminés.
 
-La demande de création d’un lien comprend:
+###### Art. 33 Emoluments
 
-a)
-10
+<sup>1</sup> Le tarif des émoluments à percevoir par le CCBDR pour recevoir les données des BDR est fixé en application analogue de la LTar ainsi que sur le volume des données transmises.
 
-les indications des BDR reliées;
+<sup>2</sup> L’émolument de base doit être arrêté dans la fourchette de l’article 23 LTar.
 
-172.810
-b)
-c)
-d)
-4
+<sup>3</sup> Un émolument additionnel de 2 à 5 centimes est facturé par donnée individuelle transmise.
 
-le mode d’appariement;
-les spécifications techniques du lien;
-les procédures opérationnelles de contrôle et de sécurité assurant la
-segmentation des informations.
+###### Art. 34 Exécution des sanctions
 
-Le nouveau lien autorisé est communiqué au CCBDR.
+<sup>1</sup> L’amende prévue à l’article 31 de la LBDR est prononcée par le Conseil d’Etat.
 
-9 Utilisation des données
-Art. 24
+<sup>2</sup> Les sanctions fondées sur d’autres dispositions légales demeurent réservées.
 
-Téléchargement et utilisation des données
+# 12 Voies de droit
 
-Les utilisateurs peuvent télécharger des fichiers nécessaires à l’accomplissement de leurs tâches contenant les données des BDR pour autant
-que les droits de téléchargement sont octroyés.
-1
+###### Art. 35 Recours
 
-L’utilisation des données téléchargées est strictement réservée à l’utilisateur pour l’accomplissement des tâches qui lui sont confiées.
-2
+<sup>1</sup> La procédure est régie par la loi sur la procédure et la juridiction administratives, sous réserve de dispositions spéciales.
 
-Les utilisateurs veillent à garder une diligence particulière quant à l’utilisation des données transmises et s’assurent de leurs sécurité et confidentialité.
-3
+# 13 Disposition transitoire
 
-Art. 25
+###### Art. 36 Dispositions transitoires
 
-Incohérences de données et corrections
+<sup>1</sup> La présente ordonnance est applicable dès son entrée en vigueur en lieu et place des dispositions qu’elle abroge et auxquelles la législation en vigueur se réfère.
 
-Si des différences sont constatées lors du contrôle et de la vérification de
-la mise à jour des bases de données source transmises à la BDR concernée, elles devront si possible être prises en compte par la base de données
-source dans les meilleurs délais. La mise à jour du registre de la base de
-données source suite à une modification d’une donnée de la BDR doit être
-autorisée par le teneur de ce registre.
-1
+<sup>2</sup> Les autorités disposent d’un délai de 2 ans dès l’entrée en vigueur de la présente ordonnance pour se conformer aux dispositions des ordonnances relatives à la LBDR. Le Conseil d’Etat peut prolonger ce délai d’année en année. [^1]
 
-Les utilisateurs qui constatent des erreurs et ou différences dans les données en informent le service coordinateur administratif si possible.
-2
+RCV RO/AGS 2021-012
 
-Le service coordinateur administratif analyse, partage et suit les corrections des erreurs et ou différences constatées.
-3
+# Tableau des modifications par date de décision
 
-11
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 03.02.2021 | 01.01.2021 | Acte législatif | première version | RO/AGS 2021-012 |
+| 18.05.2022 | 01.06.2022 | Art. 10a | introduit | RO/AGS 2022-036 |
 
-172.810
-10 Rôles et responsabilités
-Art. 26
+# Tableau des modifications par disposition
 
-Tâches et responsabilités des services coordinateurs administratifs
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 03.02.2021 | 01.01.2021 | première version | RO/AGS 2021-012 |
+| Art. 10a | 18.05.2022 | 01.06.2022 | introduit | RO/AGS 2022-036 |
 
-Les services coordinateurs administratifs assurent pour la BDR qui les
-concerne:
-1
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-
-k)
-l)
-m)
-
-la participation au CCBDR;
-le suivi de la livraison des données par les teneurs de registre;
-l’intendance des données à savoir la qualité et l’actualité des données;
-l’analyse, le partage et le suivi des corrections des données ;
-la réception et le traitement des demandes d’accès;
-la délivrance des autorisations d’accès individuels;
-le contrôle annuel des accès autorisés et du journal d’accès ou administrateur;
-le suivi des modifications ou révocations des accès d’unité, individuels
-ou administrateur;
-la gestion administrative des identifiants des utilisateurs;
-la tenue pour chaque BDR d’un inventaire actualisé des bases de
-données sources actives, le(s) teneur(s) de registres associés ainsi
-que des typologies et le périmètre des données utilisées;
-la transmission d’une demande d’activation ultérieure d’une base de
-données source au chef de département;
-le traitement des demandes de renseignements pour la partie qui le
-concerne;
-la rectification des données erronées contenues dans une BDR sur
-demande.
-
-Art. 27
-
-Tâches et responsabilités des services coordinateurs statistiques
-
-Les services coordinateurs statistiques sont les répondants cantonaux de
-l’Office fédéral de la statistique sur la BDR qui les concerne.
-1
-
-2
-
-Il assure:
-
-a)
-
-12
-
-la coordination de la livraison des données statistiques à l’Office fédéral de la statistique;
-
-172.810
-b)
-
-la transmission au teneur de registre des erreurs identifiées dans la
-mesure où elles ne sont pas transmises par l’Office fédéral de la sta tistique.
-
-Art. 28
-1
-
-Tâches et responsabilité du service en charge de l’informatique
-
-Le service en charge de l’informatique est responsable:
-
-a)
-b)
-
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
-
-d’assurer le fonctionnement et la sécurité technique des BDR;
-de définir les exigences techniques pour la connexion et la transmission des données en coordination avec la fonction de la sécurité de
-l’information;
-de fournir annuellement la liste des accès autorisés et le journal des
-accès;
-de mettre à disposition l’outil de consultation;
-d’assurer l’exploitation et le respect des standards technologiques et
-sécuritaires de l’outil de consultation;
-d'assurer la journalisation des accès de l'application BDR;
-d’établir les modalités de connexion entre les applications tierces et la
-BDR;
-de tenir à jour un registre des applications tierces ayant accès aux
-BDR et en préciser les modalités de connexion;
-d’octroyer un identifiant unique à chaque utilisateur auquel sont associés ses droits et autorisations;
-de s’assurer de la conformité technique et sécurisée de la réception
-des données;
-de la sauvegarde des données d’après les bonnes pratiques informatiques;
-de soutenir le service coordinateur administratif dans l’administration
-de ses tâches.
-
-Art. 29
-
-Tâches et responsabilités du préposé
-
-Le préposé a les tâches et responsabilités suivantes dans le cadre de la
-présente ordonnance:
-1
-
-a)
-b)
-
-rendre des préavis en examinant l’application des dispositions sur la
-protection des données et le principe de transparence;
-rendre des décisions en examinant l’application des dispositions sur
-la protection des données et le principe de transparence;
-
-13
-
-172.810
-c)
-
-sur demande, contrôler l’application des dispositions sur la protection
-des données et le principe de transparence.
-
-Pour le surplus, il est renvoyé aux dispositions sur la protection des données.
-2
-
-11 Dispositions complémentaires
-Art. 30
-
-Renseignements
-
-Toute personne peut faire une demande de renseignements sur les fichiers la concernant et consulter les données qui s’y rapportent.
-1
-
-2
-
-La demande de renseignements se limite au périmètre d’une seule BDR.
-
-La demande de renseignements est adressée au service coordinateur administratif.
-3
-
-4
-
-Les demandes de renseignements sont traitées dans les délais légaux.
-
-La réponse à la demande de renseignements peut être restreinte confor mément à la loi sur la protection des données.
-5
-
-Art. 31
-
-Demande de rectification ou de destruction des données
-
-Toute personne dont les données sont contenues dans une BDR, peut
-exiger du service coordinateur administratif la rectification des données erronées.
-1
-
-Le service coordinateur administratif informe la personne des corrections
-effectuées.
-2
-
-Art. 32
-
-Elimination des données
-
-L’effacement des données obsolètes des BDR ainsi que des données
-d’accès est réalisé à tout le moins une fois par année et donne lieu à l’éta blissement d’un bordereau.
-1
-
-Les données appariées ou permettant d’établir des profils de la personnalité constituées dans le cadre des tâches statistiques sont effacées une fois
-les travaux d’exploitation terminés.
-2
-
-14
-
-172.810
-Art. 33
-
-Emoluments
-
-Le tarif des émoluments à percevoir par le CCBDR pour recevoir les données des BDR est fixé en application analogue de la LTar ainsi que sur le
-volume des données transmises.
-1
-
-L’émolument de base doit être arrêté dans la fourchette de l’article 23
-LTar.
-2
-
-Un émolument additionnel de 2 à 5 centimes est facturé par donnée individuelle transmise.
-3
-
-Art. 34
-
-Exécution des sanctions
-
-L’amende prévue à l’article 31 de la LBDR est prononcée par le Conseil
-d’Etat.
-1
-
-Les sanctions fondées sur d’autres dispositions légales demeurent réservées.
-2
-
-12 Voies de droit
-Art. 35
-
-Recours
-
-La procédure est régie par la loi sur la procédure et la juridiction administratives, sous réserve de dispositions spéciales.
-1
-
-13 Disposition transitoire
-Art. 36
-
-Dispositions transitoires
-
-La présente ordonnance est applicable dès son entrée en vigueur en lieu
-et place des dispositions qu’elle abroge et auxquelles la législation en vigueur se réfère.
-1
-
-Les autorités disposent d’un délai de 2 ans dès l’entrée en vigueur de la
-présente ordonnance pour se conformer aux dispositions des ordonnances
-relatives à la LBDR. Le Conseil d’Etat peut prolonger ce délai d’année en
-année.
-2
-
-15
-
-172.810
-
-Tableau des modifications par date de décision
-Décision
-03.02.2021
-
-16
-
-Entrée en
-vigueur
-01.01.2021
-
-Elément
-
-Modification
-
-Source publication
-
-Acte législatif
-
-première
-version
-
-RO/AGS 2021-012
-
-172.810
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-03.02.2021
-
-Entrée en
-vigueur
-01.01.2021
-
-Modification
-
-Source publication
-
-première
-version
-
-RO/AGS 2021-012
-
-17
+[^1]: cf. délai prolongé: https://lex.vs.ch/app/fr/change_documents/1380
