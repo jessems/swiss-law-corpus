@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.550"
 title: "Loi sur la Caisse de pensions pour la fonction publique du canton de Neuchâtel"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213402/fr"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/226022/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12196"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la Caisse de pensions pour la fonction publique du
 canton de Neuchâtel (LCPFPub)1)
 
 Etat au
-1er janvier 2022
+1er juin 2022
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les préavis du Conseil d’administration de la Caisse de pensions de l’Etat de
@@ -70,7 +70,7 @@ cotisations au sens de l'article 15 de la loi fédérale sur le libre passage da
 
 Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
 FO 2008 No 33
-2) Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
+2) Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1er janvier 2014
 3) Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
 4) RS 831.40
 5) Teneur selon L du 24 mai 2016 (FO 2016 N° 23) avec effet au 1 er juillet 2016, L du 6 décembre
@@ -151,7 +151,7 @@ par une convention dont le contenu est fixé par règlement.
 
 RS 831.42
 Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
-Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014 et L du 20
+Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1er janvier 2014 et L du 20
 février 2018 (FO 2018 N° 10) avec effet au 1er janvier 2019
 
 152.550
@@ -192,6 +192,10 @@ financièrement à une ou plusieurs communes.
 
 La Caisse fixe dans la convention mentionnée à l'article 8 les modalités de mise
 en œuvre des garanties en cas de liquidation partielle et de fin d'affiliation.
+L’Etat et les communes peuvent renoncer au principe de percevoir une
+rémunération pour la garantie prévue respectivement aux alinéas 2 et 4.
+6
+
 Retrait de tout ou
 partie du
 personnel d'un
@@ -220,20 +224,21 @@ conventions de transfert s'agissant d'employeurs qui entrent dans la Caisse en
 capitalisation intégrale pour le cas où ils devaient en ressortir dans un délai de
 cinq ans.
 
-CHAPITRE 3
-Affiliation
-Catégories
-d'assurés
 9)
-10)
 
-Teneur selon L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 er janvier 2015
-Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014 et L du 20
+Teneur selon L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 er janvier 2015 et L
+du 29 mars 2022 (FO 2022 N° 17) avec effet au 1 er juin 2022
+10) Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014 et L du 20
 février 2018 (FO 2018 N° 10) avec effet au 1er janvier 2019
 
 3
 
 152.550
+CHAPITRE 3
+Affiliation
+Catégories
+d'assurés
+
 Art. 1111) 1Sont obligatoirement assurés, dès le 1er janvier qui suit le 17e
 anniversaire, tous les membres du personnel des employeurs au sens de
 l'article 6 qui reçoivent un traitement annuel supérieur au montant fixé à l’article
@@ -293,21 +298,22 @@ la gestion.
 Il remplit les tâches suivantes, qui sont intransmissibles et inaliénables:
 
 a) définir le système de financement;
-b) définir les objectifs en matière de prestations, les plans de prévoyance et les
-principes relatifs à l’affectation des fonds libres;
-c) édicter et modifier les règlements;
+
 11)
 
 Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
 RS 831.441.1
 13) Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
-14) Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1er janvier 2014
+14) Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
 15) Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
 12)
 
 4
 
 152.550
+b) définir les objectifs en matière de prestations, les plans de prévoyance et les
+principes relatifs à l’affectation des fonds libres;
+c) édicter et modifier les règlements;
 d) établir et approuver les comptes annuels;
 e) définir le taux d’intérêt technique et les autres bases techniques;
 f) définir l’organisation;
@@ -353,21 +359,21 @@ au moins. Les Villes de La Chaux-de-Fonds et de Neuchâtel disposent chacune
 d'un siège au moins. Le Conseil d'Etat désigne les représentants de l'Etat, les
 Conseils communaux des Villes de La Chaux-de-Fonds et de Neuchâtel
 désignent leur représentant respectif.
+
+16)
+
+Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1er janvier 2014 et L du 20
+février 2018 (FO 2018 N° 10) avec effet au 1er janvier 2019
+
+5
+
+152.550
 3
 
 Les représentants des assurés sont désignés par les syndicats et associations
 professionnelles, proportionnellement à leurs effectifs d'assurés actifs. Les
 syndicats et associations professionnelles veillent à assurer une représentation
 équitable des différentes catégories de personnel, au sens de l'article 51 LPP.
-
-16)
-
-Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014 et L du 20
-février 2018 (FO 2018 N° 10) avec effet au 1er janvier 2019
-
-5
-
-152.550
 4
 
 Abrogé.
@@ -408,12 +414,11 @@ Art. 32a24) La Caisse fixe dans le règlement d'assurance les dispositions
 (générales et particulières) s'appliquant aux prestations dans le cadre du
 financement fixé par la présente loi.
 Art. 32b à Art. 3325)
-Art. 34 à Art. 4426)
 
 17)
 
 Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
-Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
+Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1er janvier 2014
 19) Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
 20) Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
 21) Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
@@ -421,12 +426,13 @@ Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
 23) Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
 24) Introduit par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
 25) Abrogés par L du 20 février 2018 (FO 2018 N° 10) avec effet au 1 er janvier 2019
-26) Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
 18)
 
 6
 
 152.550
+Art. 34 à Art. 4426)
+
 CHAPITRE 6
 Financement de la Caisse
 Généralités
@@ -481,25 +487,24 @@ CHAPITRE 7
 Gestion financière
 Système financier
 
-Art. 4932) 1Le système financier de la Caisse est un système de capitalisation
-partielle, avec l'approbation de l'Autorité de surveillance, et répondant aux
-exigences des articles 72a, 72b et 72e LPP.
-27)
+26)
 
+Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
 Teneur selon L du 20 février 2018 (FO 2018 N° 10) avec effet au 1er janvier 2019
-Introduit par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
-29) Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1er janvier 2014, L du 20 février
+28) Introduit par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
+29) Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014, L du 20 février
 2018 (FO 2018 N° 10) avec effet au 1er janvier 2019 et L du 28 septembre 2021 (FO 2021 N°
 41) avec effet au 1er janvier 2022
 30) Abrogé par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
 31) Abrogé par L du 20 février 2018 (FO 2018 N° 10) avec effet au 1 er janvier 2019
-32) Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014 et L du 20
-février 2018 (FO 2018 N° 10) avec effet au 1er janvier 2019
-28)
+27)
 
 7
 
 152.550
+Art. 4932) 1Le système financier de la Caisse est un système de capitalisation
+partielle, avec l'approbation de l'Autorité de surveillance, et répondant aux
+exigences des articles 72a, 72b et 72e LPP.
 2
 
 Au 1er janvier 2020, le taux de couverture des engagements totaux devra
@@ -563,18 +568,20 @@ Art. 5034) La fortune de la Caisse est administrée conformément aux
 dispositions de la LPP de manière à garantir la sécurité des placements, un
 rendement raisonnable, une répartition appropriée des risques, la couverture
 des besoins prévisibles de liquidités tout en veillant à préserver l'équilibre des
-investissements dans les différentes régions du canton et en étant attentif aux
-principes de développement durable.
 
-33)
-34)
+32)
+
+Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014 et L du 20
+février 2018 (FO 2018 N° 10) avec effet au 1er janvier 2019
+33) Introduit par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
+34) Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
 
 8
 
-Introduit par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1er janvier 2014
-Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
-
 152.550
+investissements dans les différentes régions du canton et en étant attentif aux
+principes de développement durable.
+
 CHAPITRE 8
 Mesures d’exécution
 Obligation de
@@ -627,6 +634,18 @@ prestations de sorties des assurés et le montant correspondant au taux de
 couverture.
 Art. 56 à 6338)
 
+35)
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011 et L du 26
+juin 2013 (FO 2013 N° 27) avec effet au 1er janvier 2014
+36) RSN 152.130
+37) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) et L du 20 février 2018 (FO 2018 N° 10)
+avec effet au 1er janvier 2019
+38) Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 er janvier 2014
+
+9
+
+152.550
 CHAPITRE 10
 Dispositions finales
 Abrogation et
@@ -636,18 +655,6 @@ droit en vigueur
 Art. 64 L'abrogation et la modification du droit en vigueur sont réglés dans
 l'annexe.
 
-35)
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011 et L du 26
-juin 2013 (FO 2013 N° 27) avec effet au 1er janvier 2014
-36) RSN 152.130
-37) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) et L du 20 février 2018 (FO 2018 N° 10)
-avec effet au 1er janvier 2019
-38) Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1er janvier 2014
-
-9
-
-152.550
 Entrée en vigueur
 
 Art. 6539) La présente loi entre en vigueur le 1er janvier 2010, sous réserve des
@@ -696,14 +703,6 @@ les âges de retraite différents.
 A l'échéance de cette période de cinq ans et à condition que le chemin de
 recapitalisation au sens de l'article 72a LPP et de l'article 49 de la présente loi
 respecte les objectifs fixés, le Conseil d'administration a pour objectif de
-reconduire les mesures transitoires pour la période du 1er janvier 2019 au 31
-décembre 2023.
-3
-
-Le Conseil d'administration expose sa décision sur la reconduction des
-mesures transitoires pour la période 2019-2023 dans le cadre de son rapport
-portant sur la vérification de l'équilibre financier à long terme et sur le respect du
-plan de financement, au sens de l'article 49a de la présente loi.
 
 39)
 
@@ -715,6 +714,14 @@ FO 2008 N°52
 10
 
 152.550
+reconduire les mesures transitoires pour la période du 1er janvier 2019 au 31
+décembre 2023.
+3
+
+Le Conseil d'administration expose sa décision sur la reconduction des
+mesures transitoires pour la période 2019-2023 dans le cadre de son rapport
+portant sur la vérification de l'équilibre financier à long terme et sur le respect du
+plan de financement, au sens de l'article 49a de la présente loi.
 Art. 3 1Au 1er janvier 2014, les employeurs affiliés au sens de l'article 6 versent
 ensemble à la Caisse un montant total de 270 millions de francs pour augmenter
 suffisamment la fortune totale de la Caisse et lui permettre de subvenir aux
@@ -766,21 +773,20 @@ qu'elles résultent des alinéas 1 et 2 de l'article 3 des dispositions transito
 sont pas prises en compte pour la détermination des limites de l'endettement
 défini par la loi sur les finances, du 21 octobre 198043).
 
+42)
+43)
+
+RS 281.1
+RSN 601
+
+11
+
+152.550
 Disposition transitoire à la modification du 1er décembre 201544)
 Le versement des intérêts sur la participation unique d'assainissement de 100
 millions de francs que l'Etat est tenu du verser selon l'article 4, alinéa 4, est
 suspendu pour l'année 2016.
 
-42)
-
-RS 281.1
-RSN 601
-44) FO 2015 N° 50
-43)
-
-11
-
-152.550
 Disposition transitoire à la modification du 24 mai 201645)
 A l'entrée en vigueur de la présente loi, et pour une période de trois ans au
 maximum, l'Etat garantit les prestations dues en vertu de la présente loi aux
@@ -818,6 +824,8 @@ appliqué au capital-épargne de l'assuré au 1er janvier 2019:
 
 Âge
 
+44)
+
 Disp. ordinaires
 (art. 11, al. 1)
 
@@ -851,6 +859,14 @@ particulières
 
 10%
 
+FO 2015 N° 50
+FO 2016 N° 23
+46) FO 2018 N° 10
+45)
+
+12
+
+152.550
 45 ans
 
 9%
@@ -887,16 +903,6 @@ particulières
 
 Pour les assurés actifs plus âgés au jour de l'entrée en vigueur de la présente
 loi, la rente de retraite projetée, selon les termes de l'alinéa 2, est garantie à
-
-45)
-46)
-
-12
-
-FO 2016 N° 23
-FO 2018 N° 10
-
-152.550
 concurrence du pourcentage dégressif suivant, fonction de l'âge de l'assuré (âge
 révolu):
 Âge
@@ -971,6 +977,10 @@ ordinaires dues à la Caisse sont réparties globalement à raison de 59,1% à
 charge de l’employeur et de 40,9% à charge des assurés.
 Art. 5 La provision complémentaire constituée par l’Etat à charge de l’exercice
 2018 selon les principes comptables en vigueur n’est pas prise en compte pour
+
+13
+
+152.550
 la détermination des limites de l’endettement défini par la loi sur les finances de
 l’Etat et des communes (LFinEC), du 24 juin 201447).
 
@@ -986,10 +996,10 @@ du traitement cotisant en dérogation à l’article 46, alinéa 1, de la prése
 47)
 48)
 
+14
+
 RSN 601
 FO 2021 N° 41
-
-13
 
 152.550
 Annexe
@@ -1010,10 +1020,10 @@ sont applicables pour le surplus.
 49)
 50)
 
-14
-
 RLN XV 193
 RSN 162.612
+
+15
 
 152.550
 Loi sur la Caisse de pensions pour la fonction publique du canton
@@ -1104,8 +1114,9 @@ Abrogé
 18
 19
 
-15
+16
 
+152.550
 Abrogé
 ...............................................................................
 Abrogé
@@ -1119,8 +1130,6 @@ Section 4
 Section 5
 
 CHAPITRE 5
-
-16
 
 Bureau du Conseil d'administration
 Abrogé
@@ -1168,8 +1177,6 @@ Abrogé
 ...............................................................................
 Abrogé
 ...............................................................................
-Abrogé
-...............................................................................
 
 20
 21
@@ -1198,9 +1205,11 @@ Abrogé
 36
 37
 38
-39
 
-152.550
+17
+
+Abrogé
+...............................................................................
 Abrogé
 ...............................................................................
 Abrogé
@@ -1218,6 +1227,8 @@ CHAPITRE 7
 CHAPITRE 8
 
 CHAPITRE 9
+
+18
 
 Financement de la caisse
 Généralités
@@ -1262,6 +1273,7 @@ Abrogé
 Abrogé
 ...............................................................................
 
+39
 40
 41
 42
@@ -1291,8 +1303,7 @@ Abrogé
 58
 59
 
-17
-
+152.550
 Abrogé
 ...............................................................................
 Abrogé
@@ -1308,8 +1319,6 @@ Référendum, promulgation et exécution
 ...............................................................................
 ANNEXE
 
-18
-
 60
 61-62
 63
@@ -1317,3 +1326,5 @@ ANNEXE
 64
 65
 66
+
+19
