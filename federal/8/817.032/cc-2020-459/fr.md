@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/459"
 title: "Ordonnance du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels (OPCNP)"
 short: "OPCNP"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-459-20220101-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2020-459-20220601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le plan de contrôle national pluriannuel de la chaîne agroal
 
 (OPCNP)
 
-du 27 mai 2020 (Etat le 1<sup>er</sup> janvier 2022)
+du 27 mai 2020 (Etat le 1<sup>er</sup> juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -229,13 +229,13 @@ Dans le domaine de la protection des animaux, les contrôles effectués sans pr�
 
 <sup>1</sup> Les autorités cantonales chargées des contrôles de la production primaire relevant des ordonnances visées à l’art. 10, al. 1, veillent à ce que les données des contrôles visés aux art. 7 et 8 soient saisies ou transférées dans le système d’information pour les données de contrôle (Acontrol) visé à l’art. 6 de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture[^20].
 
-<sup>2</sup> Le suivi des contrôles dans la production primaire animale est effectué dans le système d’information pour les données d’exécution du service vétérinaire public (ASAN) visé à l’art. 5 de l’ordonnance du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public[^21].
+<sup>2</sup> Le suivi des contrôles dans la production primaire animale est effectué dans le système d’information pour les données d’exécution du service vétérinaire public visé dans l’ordonnance du 27 avril 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire[^21].[^22]
 
 <sup>3</sup> L’OFAG et l’OSAV définissent la nature et la portée des données qui doivent être saisies dans chaque système d’information.
 
 ###### Art. 15 Manquements aux prescriptions d’autres ordonnances
 
-Si une personne chargée d’un contrôle constate un manquement manifeste aux dispositions de l’une des ordonnances visées à l’art. 10, al. 1, de la présente ordonnance ou à l’art. 1, al. 2, OCCEA[^22], ce manquement doit être annoncé aux autorités d’exécution compétentes, même si cette personne n’avait pas pour mandat de contrôler le respect des dispositions concernées.
+Si une personne chargée d’un contrôle constate un manquement manifeste aux dispositions de l’une des ordonnances visées à l’art. 10, al. 1, de la présente ordonnance ou à l’art. 1, al. 2, OCCEA[^23], ce manquement doit être annoncé aux autorités d’exécution compétentes, même si cette personne n’avait pas pour mandat de contrôler le respect des dispositions concernées.
 
 ###### Art. 16 Programme prioritaire en protection des animaux
 
@@ -295,7 +295,7 @@ En se basant sur les contrôles effectués par les autorités d’exécution, l�
 
 ###### Art. 22 Abrogation d’un autre acte
 
-L’ordonnance du 16 décembre 2016 sur le plan de contrôle national de la chaîne alimentaire et des objets usuels[^23] est abrogée.
+L’ordonnance du 16 décembre 2016 sur le plan de contrôle national de la chaîne alimentaire et des objets usuels[^24] est abrogée.
 
 ###### Art. 23 Modification d’autres actes
 
@@ -337,15 +337,15 @@ Annexe 1
 | 2.7 | Station d’insémination et de monte pour les ongulés autres que les chevaux | 0,5 |
 | 2.8 | Centre de collecte de produits agricoles en vrac | 8 |
 | 2.9 | Centre de collecte de lait | 4 |
-| 2.10 | Abattoir, sauf abattoir à volailles, et établissement de faible capacité au sens de l’art. 3, let. m, de l’ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes (OAbCV)[^24] | 1 |
+| 2.10 | Abattoir, sauf abattoir à volailles, et établissement de faible capacité au sens de l’art. 3, let. m, de l’ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes (OAbCV)[^25] | 1 |
 | 2.11 | Abattoir à volailles; abattoirs où les volailles sont abattues, habillées et emballées | 1 |
-| 2.12 | Entreprise traitant des sous-produits animaux au sens de l’art. 5 de l’ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA)[^25] | 1 |
+| 2.12 | Entreprise traitant des sous-produits animaux au sens de l’art. 5 de l’ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA)[^26] | 1 |
 | 2.13 | Entreprise de transformation traitant des sous-produits animaux au sens de l’art. 6 OSPA | 1 |
 | 2.14 | Centre de collecte de sous-produits animaux; stockage intermédiaire | 2 |
 | 2.15 | Commerce de détail ou pharmacie vétérinaire privée qui remet des médicaments pour animaux de rente | 5 |
 | 2.16 | Commerce de détail ou pharmacie vétérinaire privée d’un cabinet vétérinaire pour animaux de compagnie qui ne remet pas des médicaments pour animaux de rente | 10 |
 
-## Liste 3<br>Entreprises soumises au devoir d’annonce selon les art. 20 et 62 <br>de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires <br>et les objets usuels[^26]
+## Liste 3<br>Entreprises soumises au devoir d’annonce selon les art. 20 et 62 <br>de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires <br>et les objets usuels[^27]
 
 | Code | Catégorie d’entreprise | Intervalle entre deux contrôles (nombre d’années au max.) |
 |---|---|---|
@@ -467,13 +467,13 @@ Annexe 2
 
 | Domaine | Ordonnance |
 |---|---|
-| 1.1 Hygiène dans la production primaire végétale | Ordonnance du 23 novembre 2005 <br>sur la production primaire[^27] |
+| 1.1 Hygiène dans la production primaire végétale | Ordonnance du 23 novembre 2005 <br>sur la production primaire[^28] |
 | 1.2 Hygiène dans la production primaire animale (sans production laitière) | Ordonnance du 23 novembre 2005 sur la production primaire |
-| 1.3 Hygiène dans la production laitière | Ordonnance du 23 novembre 2005 sur la production primaire Ordonnance du 20 octobre 2010 sur le contrôle du lait[^28] |
-| 1.4 Médicaments vétérinaires | Ordonnance du 18 août 2004 sur les médicaments vétérinaires[^29] |
-| 1.5 Santé animale et épizooties | Ordonnance du 27 juin 1995 sur les épizooties[^30] |
-| 1.6 Trafic des animaux | Ordonnance du 26 octobre 2011 sur la BDTA[^31] |
-| 1.7 Protection des animaux <br>(y c.en tant que partie des prestations écologiques requises et comme condition pour les contributions pour la préservation de la race des Franches-Montagnes) | Ordonnance du 23 avril 2008 sur la protection des animaux[^32] |
+| 1.3 Hygiène dans la production laitière | Ordonnance du 23 novembre 2005 sur la production primaire Ordonnance du 20 octobre 2010 sur le contrôle du lait[^29] |
+| 1.4 Médicaments vétérinaires | Ordonnance du 18 août 2004 sur les médicaments vétérinaires[^30] |
+| 1.5 Santé animale et épizooties | Ordonnance du 27 juin 1995 sur les épizooties[^31] |
+| 1.6 Trafic des animaux | Ordonnance du 26 octobre 2011 sur la BDTA[^32] |
+| 1.7 Protection des animaux <br>(y c.en tant que partie des prestations écologiques requises et comme condition pour les contributions pour la préservation de la race des Franches-Montagnes) | Ordonnance du 23 avril 2008 sur la protection des animaux[^33] |
 
 Annexe 3
 
@@ -495,7 +495,7 @@ Annexe 4
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^33]
+...[^34]
 
 [^1]: RS 455
 [^2]: RS 812.21
@@ -518,15 +518,16 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^19]: RS 910.15
 [^20]: RS 919.117.71
 [^21]: RS 916.408
-[^22]: RS 910.15
-[^23]: [RO 2017 339, 2018 4171 annexe 2 ch. 2 4209 annexe 8 ch. 5]
-[^24]: RS 817.190
-[^25]: RS 916.441.22
-[^26]: RS 817.02
-[^27]: RS 916.020
-[^28]: RS 916.351.0
-[^29]: RS 812.212.27
-[^30]: RS 916.401
-[^31]: RS 916.404.1
-[^32]: RS 455.1
-[^33]: Les mod. peuvent être consultées au RO 2020 2441.
+[^22]: Nouvelle teneur selon l’annexe 4 ch. II 4 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
+[^23]: RS 910.15
+[^24]: [RO 2017 339, 2018 4171 annexe 2 ch. 2 4209 annexe 8 ch. 5]
+[^25]: RS 817.190
+[^26]: RS 916.441.22
+[^27]: RS 817.02
+[^28]: RS 916.020
+[^29]: RS 916.351.0
+[^30]: RS 812.212.27
+[^31]: RS 916.401
+[^32]: RS 916.404.1
+[^33]: RS 455.1
+[^34]: Les mod. peuvent être consultées au RO 2020 2441.
