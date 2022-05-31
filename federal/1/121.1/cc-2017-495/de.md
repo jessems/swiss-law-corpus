@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/495"
 title: "Verordnung vom 16. August 2017 über den Nachrichtendienst (Nachrichtendienstverordnung, NDV)"
 short: "NDV"
 lang: "de"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/495/20211201/de/xml/fedlex-data-admin-ch-eli-cc-2017-495-20211201-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/495/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2017-495-20220601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Nachrichtendienst
 
 (Nachrichtendienstverordnung, NDV)
 
-vom 16. August 2017 (Stand am 1. Dezember 2021)
+vom 16. August 2017 (Stand am 1. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -733,7 +733,8 @@ Der NDB kann den folgenden inländischen Behörden und Amtsstellen Personendaten
     - 9.3.9 zur Aussprechung von Fernhaltemassnahmen und Ausweisungen
     - 9.3.10 zur Beschlagnahme von Propagandamaterial sowie zur Löschung und Sperrung von Websites nach Artikel 13*e* des Bundesgesetzes vom 21. März 1997[^16] über die Massnahmen zur Wahrung der inneren Sicherheit
     - 9.3.11 für die Sicherheit von Personen im Zeugenschutzprogramm sowie von deren nahestehenden Angehörigen
-    - 9.3.12 für die Sicherheit von Passagieren schweizerischer Luftfahrzeuge;
+    - 9.3.12 für die Sicherheit von Passagieren schweizerischer Luftfahrzeuge
+    - 9.3.13 zur Bearbeitung von Aufgaben nach dem Bundesgesetz vom 21. März 1997[^17] über Massnahmen zur Wahrung der inneren Sicherheit;
 - 10.
   dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport:
   - 10.1
@@ -752,7 +753,7 @@ Der NDB kann den folgenden inländischen Behörden und Amtsstellen Personendaten
   - 10.4
     dem Bundesamt für Bevölkerungsschutz:
     - 10.4.1 dem Geschäftsbereich Bevölkerungsschutzpolitik im Zusammenhang mit dem Schutz kritischer Infrastrukturen
-    - 10.4.2 der Nationalen Alarmzentrale: im Hinblick auf die Beschaffung, Analyse und Verbreitung von Informationen nach der Bevölkerungsschutzverordnung vom 11. November 2020[^17]
+    - 10.4.2 der Nationalen Alarmzentrale: im Hinblick auf die Beschaffung, Analyse und Verbreitung von Informationen nach der Bevölkerungsschutzverordnung vom 11. November 2020[^18]
     - 10.4.3 dem Labor Spiez: im Zusammenhang mit Informationen und Erkenntnissen zur ABC-Sicherheit,
   - 10.5 der Fachstelle für Personensicherheitsprüfungen: zur Durchführung von Personensicherheitsprüfungen;
 - 11.
@@ -771,7 +772,7 @@ Der NDB kann den folgenden inländischen Behörden und Amtsstellen Personendaten
   dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung:
   - 12.1
     dem Staatssekretariat für Wirtschaft:
-    - 12.1.1 zum Vollzug des Kriegsmaterialgesetzes vom 13. Dezember 1996[^18] und des Güterkontrollgesetzes vom 13. Dezember 1996[^19]
+    - 12.1.1 zum Vollzug des Kriegsmaterialgesetzes vom 13. Dezember 1996[^19] und des Güterkontrollgesetzes vom 13. Dezember 1996[^20]
     - 12.1.2 zur Ergreifung von Massnahmen auf dem Gebiet des Aussenwirtschaftsrechts
     - 12.1.3 zur Vorbereitung oder Durchführung eines polizeilichen Ermittlungsverfahrens
     - 12.1.4 zur Beurteilung der wirtschaftlichen und wirtschaftspolitischen Lage in den Interessensgebieten der Schweiz,
@@ -785,7 +786,7 @@ Der NDB kann den folgenden inländischen Behörden und Amtsstellen Personendaten
     dem Bundesamt für Energie:
     - 13.2.1 im Zusammenhang mit dem Vollzug der Kernenergiegesetzgebung
     - 13.2.2 im Rahmen seiner Mitwirkungsrechte auf dem Gebiet des Aussenwirtschaftsrechts,
-  - 13.3 dem Eidgenössischen Nuklearsicherheitsinspektorat: im Zusammenhang mit dem Vollzug der Strahlenschutzgesetzgebung und der Aufgaben nach Artikel 2 Absatz 1 des Bundesgesetzes vom 22. Juni 2007[^20] über das Eidgenössische Nuklearsicherheitsinspektorat,
+  - 13.3 dem Eidgenössischen Nuklearsicherheitsinspektorat: im Zusammenhang mit dem Vollzug der Strahlenschutzgesetzgebung und der Aufgaben nach Artikel 2 Absatz 1 des Bundesgesetzes vom 22. Juni 2007[^21] über das Eidgenössische Nuklearsicherheitsinspektorat,
   - 13.4 dem Bundesamt für Umwelt: im Zusammenhang mit dem Vollzug der Umweltschutzgesetzgebung;
 - 14. Behörden und Amtsstellen des Bundes, der Kantone und der Gemeinden, wenn es zu deren Sicherheit oder zur Abwehr einer unmittelbar drohenden Gefahr notwendig ist.
 
@@ -799,14 +800,14 @@ I
 
 Die folgenden Verordnungen werden aufgehoben:
 
-- 1. BWIS-Abgeltungsverordnung vom 1. Dezember 1999[^21];
-- 2. Verordnung vom 4. Dezember 2009[^22] über den Nachrichtendienst des Bundes.
+- 1. BWIS-Abgeltungsverordnung vom 1. Dezember 1999[^22];
+- 2. Verordnung vom 4. Dezember 2009[^23] über den Nachrichtendienst des Bundes.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^23]
+…[^24]
 
 [^1]: SR 121
 [^2]: SR 172.010
@@ -824,10 +825,11 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^14]: SR 360
 [^15]: [AS 2001 1741; 2007 6657 Anhang Ziff. 1; 2008 4295; 2014 2291; 2017 4151 Anhang 4 Ziff. II 2]. Siehe heute: die V vom 24. Juni 2020 (SR 120.72).
 [^16]: SR 120
-[^17]: SR 520.12
-[^18]: SR 514.51
-[^19]: SR 946.202
-[^20]: SR 732.2
-[^21]: [AS 2000 61; 2001 1369; 2006 5249; 2008 6305 Anhang Ziff. 5; 2009 6937 Anhang 4 Ziff. II 3]
-[^22]: [AS 2009 6937;2010 3865;2012 3767, 5527 Art. 15 Ziff. 2, 6731 Anhang Ziff. 1; 2013 3041 Ziff. I 2; 2014 3231 Art. 46;2016 2577 Anhang Ziff. II 1; 2017 707]
-[^23]: Die Änderungen können unter AS 2017 4151 konsultiert werden.
+[^17]: SR 120
+[^18]: SR 520.12
+[^19]: SR 514.51
+[^20]: SR 946.202
+[^21]: SR 732.2
+[^22]: [AS 2000 61; 2001 1369; 2006 5249; 2008 6305 Anhang Ziff. 5; 2009 6937 Anhang 4 Ziff. II 3]
+[^23]: [AS 2009 6937;2010 3865;2012 3767, 5527 Art. 15 Ziff. 2, 6731 Anhang Ziff. 1; 2013 3041 Ziff. I 2; 2014 3231 Art. 46;2016 2577 Anhang Ziff. II 1; 2017 707]
+[^24]: Die Änderungen können unter AS 2017 4151 konsultiert werden.
