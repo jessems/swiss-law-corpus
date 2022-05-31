@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.1"
 title: "Geschäftsreglement des Regierungsrates"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/201934/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/218982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.1
 
 Geschäftsreglement des Regierungsrates * (GRR)
-vom 19. Dezember 1989 (Stand 1. Juli 2020)
+vom 19. Dezember 1989 (Stand 1. Juni 2022)
 
 1. Regierungsrat
 1.1. Allgemeines
@@ -472,6 +472,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
@@ -502,6 +503,7 @@ Beschluss
 31.03.2015
 23.03.2016
 24.03.2020
+22.02.2022
 10.12.2013
 29.04.2014
 08.12.2015
@@ -528,6 +530,7 @@ Inkrafttreten
 01.06.2015
 01.06.2016
 01.06.2020
+01.06.2022
 01.01.2014
 01.06.2014
 01.01.2016
@@ -559,6 +562,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 Amtsblatt
 ABl. 26/2020
@@ -580,6 +584,7 @@ ABl. 19/2014
 ABl. 14/2015
 ABl. 13/2016
 ABl. 13/2020
+ABl. 8/2022
 ABl. 50/2013
 ABl. 19/2014
 ABl. 50/2015
@@ -592,7 +597,6 @@ GRR
 
 Anhang 1
 Departementsverteilung
-
 Departement für Inneres und Volkswirtschaft (DIV)
 Chef:
 Stellvertreterin:
@@ -609,16 +613,16 @@ Urs Martin
 
 Departement für Justiz und Sicherheit (DJS)
 Chefin:
-Stellvertreterin:
-
-Cornelia Komposch
-Carmen Haag
-
-Departement für Bau und Umwelt (DBU)
-Chefin:
 Stellvertreter:
 
-Carmen Haag
+Cornelia Komposch
+Dominik Diezi
+
+Departement für Bau und Umwelt (DBU)
+Chef:
+Stellvertreter:
+
+Dominik Diezi
 Walter Schönholzer
 
 Departement für Finanzen und Soziales (DFS)
