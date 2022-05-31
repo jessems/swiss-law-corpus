@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/152"
 title: "Ordinanza del 1° marzo 2006 sulla navigazione civile dell'Amministrazione federale (ONCAF)"
 short: "ONCAF"
 lang: "it"
-version: "2016-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/152/20160215/it/xml/fedlex-data-admin-ch-eli-cc-2006-152-20160215-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/152/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2006-152-20220601-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sulla navigazione civile dell’Amministrazione federale
 
 (ONCAF)
 
-del 1° marzo 2006 (Stato 15 febbraio 2016)
+del 1° marzo 2006 (Stato 1° giugno 2022) (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 56 capoverso 1 della legge federale del 3 ottobre 1975[^1] sulla<br>navigazione interna (LNI),
+visto l’articolo 56 capoverso 2<sup>bis</sup> della legge federale del 3 ottobre 1975[^1] sulla navigazione interna (LNI),[^2]
 
 ordina:
 
@@ -30,11 +30,11 @@ ordina:
 
 <sup>1</sup> La presente ordinanza contiene disposizioni esecutive della LNI per la navigazione civile dell’Amministrazione federale.
 
-<sup>2</sup> Essa è applicabile ai battelli acquistati, noleggiati, presi in leasing, presi in prestito o requisiti dall’Amministrazione federale (battelli dell’Amministrazione) per adempiere compiti della Confederazione e ai loro conduttori sulle acque aperte alla navigazione pubblica entro i confini nazionali.[^2]
+<sup>2</sup> Essa è applicabile ai battelli acquistati, noleggiati, presi in leasing, presi in prestito o requisiti dall’Amministrazione federale (battelli dell’Amministrazione) per adempiere compiti della Confederazione e ai loro conduttori sulle acque svizzere, comprese quelle confinarie.[^3]
 
-<sup>3</sup> Sempre che la presente ordinanza o accordi internazionali non dispongano altrimenti, è applicabile l’ordinanza dell’8 novembre 1978[^3] sulla navigazione nelle acque svizzere.
+<sup>3</sup> Sempre che la presente ordinanza o accordi internazionali non dispongano altrimenti, è applicabile l’ordinanza dell’8 novembre 1978[^4] sulla navigazione nelle acque svizzere.
 
-###### Art. 1a[^4] Licenza di condurre natanti federale
+###### Art. 1a[^5] Licenza di condurre natanti federale
 
 È considerata licenza di condurre natanti federale la licenza di condurre natanti cantonale che reca il segno figurativo e verbale ufficiale della Confederazione Svizzera.
 
@@ -54,15 +54,15 @@ l’Ufficio della circolazione e della navigazione dell’esercito (UCNEs) è co
 - a. la sorveglianza dell’applicazione della presente ordinanza nell’Amministrazione federale;
 - b. l’approvazione del tipo, l’ammissione e l’ispezione periodica dei battelli dell’Amministrazione;
 - c. l’ammissione dei conduttori di battelli dell’Amministrazione federale;
-- d.[^5] il rilascio e la revoca della licenza di navigazione federale, della licenza di condurre natanti federale e della licenza federale di perito d’esame;
+- d.[^6] il rilascio e la revoca della licenza di navigazione federale, della licenza di condurre natanti federale e della licenza federale di perito d’esame;
 - e. la rappresentanza della Confederazione, in quanto ufficio della navigazione, in seno all’Associazione dei servizi della navigazione e presso l’Ufficio federale dei trasporti.
 
 <sup>2</sup>
 
-La Formazione d’addestramento del genio/salvataggio è competente per:[^6]
+La Formazione d’addestramento del genio/salvataggio/NBC è competente per:[^7]
 
 - a. la formazione e il perfezionamento dei conduttori di battelli dell’Amministrazione;
-- b.[^7] la messa a disposizione del personale specializzato e dei periti d’esame necessari alla formazione e agli esami, conformemente alle direttive dell’UCNEs.
+- b.[^8] la messa a disposizione del personale specializzato e dei periti d’esame necessari alla formazione e agli esami, conformemente alle direttive dell’UCNEs.
 
 <sup>3</sup>
 
@@ -86,15 +86,15 @@ Armasuisse è competente per:
 
 <sup>2</sup> In casi particolari, l’UCNEs può autorizzare l’impiego di contrassegni militari.
 
-<sup>3</sup> Per i battelli dell’Amministrazione è possibile derogare alle prescrizioni civili concernenti i gas di scarico se l’impiego nelle acque di confine lo richiede.[^8]
+<sup>3</sup> Per i battelli dell’Amministrazione è possibile derogare alle prescrizioni civili concernenti i gas di scarico se l’impiego nelle acque di confine lo richiede.[^9]
 
 ###### Art. 5 Utilizzazione
 
-<sup>1</sup> I battelli dell’Amministrazione possono essere condotti e utilizzati unicamente da impiegati della Confederazione. Tali impiegati devono essere titolari di una licenza di condurre natanti federale della categoria corrispondente.[^9]
+<sup>1</sup> I battelli dell’Amministrazione possono essere condotti e utilizzati unicamente da impiegati della Confederazione. Tali impiegati devono essere titolari di una licenza di condurre natanti federale della categoria corrispondente.[^10]
 
-<sup>1bis</sup> Il personale civile dei cantieri navali può condurre battelli dell’Amministrazione soltanto durante corse di prova o trasferimenti. A tal fine, è sufficiente una licenza di condurre natanti cantonale della categoria corrispondente.[^10]
+<sup>1bis</sup> Il personale civile dei cantieri navali può condurre battelli dell’Amministrazione soltanto durante corse di prova o trasferimenti. A tal fine, è sufficiente una licenza di condurre natanti cantonale della categoria corrispondente.[^11]
 
-<sup>1ter</sup> Nel caso degli agenti di polizia, per le loro attività di servizio è sufficiente una licenza di condurre natanti cantonale della categoria corrispondente. La licenza di condurre militare è rilasciata, per la durata di cinque anni, dal comando della Formazione d’addestramento del genio/salvataggio una volta conclusa l’istruzione complementare.[^11]
+<sup>1ter</sup> Gli agenti di polizia, i pompieri e il personale dei servizi sanitari non necessitano di una licenza di condurre natanti federale se durante la loro attività professionale conducono battelli dell’Amministrazione con una licenza di condurre natanti cantonale della categoria corrispondente. La licenza di condurre battelli dell’Amministrazione è rilasciata, per una durata massima di cinque anni, dal comando della Formazione d’addestramento del genio/salvataggio/NBC una volta conclusa l’istruzione complementare.[^12]
 
 <sup>2</sup> I battelli dell’Amministrazione possono essere utilizzati unicamente per corse di servizio.
 
@@ -108,9 +108,9 @@ I battelli dell’Amministrazione possono essere noleggiati a terzi se:
 
 - a. vi é un nesso oggettivo con l’adempimento di compiti della Confederazione;
 - b. i battelli e il loro equipaggiamento soddisfano le prescrizioni civili e i requisiti tecnici; e
-- c. è stato concluso un contratto scritto.[^12]
+- c. è stato concluso un contratto scritto.[^13]
 
-<sup>2</sup> I battelli dell’Amministrazione noleggiati devono essere condotti da persone in possesso di una licenza[^13] di condurre natanti federale o cantonale della categoria corrispondente.
+<sup>2</sup> I battelli dell’Amministrazione noleggiati devono essere condotti da persone in possesso di una licenza[^14] di condurre natanti federale o cantonale della categoria corrispondente.
 
 <sup>3</sup> Mediante il noleggio dei battelli dell’Amministrazione le unità amministrative non devono concorrenziare in misura eccessiva il settore privato.
 
@@ -118,7 +118,7 @@ I battelli dell’Amministrazione possono essere noleggiati a terzi se:
 
 Le unità amministrative sono responsabili della manutenzione dei loro battelli. Incaricano le aziende specializzate di tutti i lavori di manutenzione. I crediti devono essere iscritti nel preventivo dell’unità amministrativa competente.
 
-###### Art. 8 Mezzi di salvataggio[^14]
+###### Art. 8 Mezzi di salvataggio[^15]
 
 <sup>1</sup>
 
@@ -127,7 +127,7 @@ I giubbotti di salvataggio devono essere indossati:
 - a. a bordo di battelli sprovvisti di ponte e di altri corpi galleggianti;
 - b. a bordo di altri battelli, se si staziona o lavora in luoghi in cui vi è pericolo di cadere in acqua.
 
-<sup>2</sup> Ai mezzi di salvataggio sulle attrezzature nautiche idonee alla competizione si applicano gli articoli 134 e 134*a* dell’ordinanza dell’8 novembre 1978[^15] sulla navigazione interna.[^16]
+<sup>2</sup> Ai mezzi di salvataggio sulle attrezzature nautiche idonee alla competizione si applicano gli articoli 134 e 134*a* dell’ordinanza dell’8 novembre 1978[^16] sulla navigazione interna.[^17]
 
 # Sezione 3: Conduttori
 
@@ -141,7 +141,7 @@ I giubbotti di salvataggio devono essere indossati:
 
 <sup>4</sup> La Confederazione può convenire con le persone da formare una partecipazione alle spese di formazione.
 
-###### Art. 10[^17] Esami
+###### Art. 10[^18] Esami
 
 Gli esami di conduttore sono svolti da periti d’esame militari.
 
@@ -153,7 +153,7 @@ Gli esami di conduttore sono svolti da periti d’esame militari.
 
 <sup>3</sup> L’UCNEs revoca la licenza se sussiste un motivo di revoca ai sensi della LNI oppure se le condizioni mediche o psichiche non sono più adempiute.
 
-<sup>4</sup> Alla fine del rapporto di lavoro l’impiegato deve restituire all’UCNEs la licenza di condurre natanti federale. Su richiesta, tale licenza può essere convertita presso il Cantone di domicilio nella corrispondente licenza di condurre natanti cantonale.[^18]
+<sup>4</sup> Alla fine del rapporto di lavoro l’impiegato deve restituire all’UCNEs la licenza di condurre natanti federale. Su richiesta, tale licenza può essere convertita presso il Cantone di domicilio nella corrispondente licenza di condurre natanti cantonale.[^19]
 
 # Sezione 4: Disposizioni complementari
 
@@ -167,40 +167,131 @@ Gli esami di conduttore sono svolti da periti d’esame militari.
 
 ###### Art. 13 Incidenti e casi di danno
 
-Nel caso d’incidenti e nei casi di danno, il Centro danni del Dipartimento federale della difesa, della protezione della popolazione e dello sport è competente per la liquidazione dei danni e la decisione di prima istanza in merito al regresso e alla partecipazione alle spese per i danni. Del rimanente sono applicabili per analogia gli articoli 19–22 dell’ordinanza del 23 febbraio 2005[^19] concernente i veicoli della Confederazione e i loro conducenti.
+Nel caso d’incidenti e nei casi di danno, il Centro danni del Dipartimento federale della difesa, della protezione della popolazione e dello sport è competente per la liquidazione dei danni e la decisione di prima istanza in merito al regresso e alla partecipazione alle spese per i danni. Del rimanente sono applicabili per analogia gli articoli 19–22 dell’ordinanza del 23 febbraio 2005[^20] concernente i veicoli della Confederazione e i loro conducenti.
+
+###### Art. 13a[^21] Trasporto di merci pericolose
+
+<sup>1</sup> Il trasporto di merci pericolose è disciplinato nell’allegato.
+
+<sup>2</sup> Il Dipartimento federale della difesa, della protezione della popolazione e dello sport può modificare l’allegato con il consenso del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni.
 
 # Sezione 5: Disposizioni finali
 
 ###### Art. 14 Diritto previgente: abrogazione
 
-L’ordinanza del 6 dicembre 1982[^20] su i battelli dell’amministrazione federale e i loro conduttori è abrogata.
+L’ordinanza del 6 dicembre 1982[^22] su i battelli dell’amministrazione federale e i loro conduttori è abrogata.
 
-###### Art. 14a[^21] Disposizioni transitorie
+###### Art. 14a[^23] Disposizioni transitorie
 
 L’istruzione in materia di radar è riconosciuta con effetto retroattivo dal 1° gennaio 1995. Su richiesta, l’UCNEs rilascia un brevetto radar.
 
 ###### Art. 15 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° aprile 2006.
+## La presente ordinanza entra in vigore il 1° aprile 2006
+
+Allegato
+
+(art. 13*a*)
+
+# Prescrizioni per il trasporto di merci pericolose
+
+## Parte 1 Disposizioni generali
+
+### 110 Campo d’applicazione e applicabilità
+
+- 111 Il trasporto di merci pericolose sulle acque svizzere, comprese quelle confinarie, è generalmente vietato. Le deroghe sono stabilite nel presente allegato.
+- 112 I conduttori dei battelli sono responsabili del rispetto delle presenti prescrizioni.
+- 113 L’UCNEs può, con il consenso dell’UFT, autorizzare altre deroghe, segnatamente alle prescrizioni concernenti le modalità di trasporto della merce, i battelli da utilizzare e la marcatura dei colli, dei container, dei battelli e dei gruppi elettrogeni.
+
+### 120 Esenzioni relative alla natura dell’operazione di trasporto
+
+- 121
+  L’allegato non si applica:
+  - a. ai trasporti di macchinari o dispositivi che possono contenere merci pericolose nel loro interno o nei loro circuiti di funzionamento, a condizione che siano adottate misure per impedire fughe del contenuto in condizioni di trasporto normali;
+  - b. ai trasporti di emergenza destinati a salvare vite umane o a proteggere l’ambiente, a condizione che siano adottate tutte le misure necessarie a effettuare questi trasporti in tutta sicurezza;
+  - c. ai trasporti di merci pericolose di cui sono equipaggiate le persone a bordo.
+
+### 130 Esenzioni relative al trasporto di gas
+
+- 131
+  L’allegato non si applica a trasporti di:
+  - a. gas nelle bombole da sub, a condizione che siano adottate tutte le misure necessarie a effettuare questi trasporti in tutta sicurezza;
+  - b. gas negli equipaggiamenti del battello o della sua soprastruttura;
+  - c. gas contenuti nei serbatoi di carburante dei veicoli trasportati.
+
+### 140 Esenzioni relative al trasporto di carburanti liquidi
+
+- 141 L’allegato non si applica ai trasporti di carburante che serve alla propulsione del battello o al funzionamento dei suoi equipaggiamenti, segnatamente in recipienti di carburante di riserva portatili (taniche) fissati agli appositi equipaggiamenti o trasportati in modo sufficientemente sicuro.
+
+### 150 Esenzioni relative ai trasporti di dispositivi per l’accumulo e la generazione di energia elettrica
+
+- 151
+  L’allegato non si applica ai dispositivi per l’accumulo e la generazione di energia elettrica (per es. pile al litio, condensatori elettrici, condensatori asimmetrici, accumulatori all’idruro di metallo, pile a combustibile):
+  - a. installati in un battello che esegue un’operazione di trasporto e destinati alla sua propulsione o al funzionamento di uno dei suoi equipaggiamenti;
+  - b. contenuti, per il suo funzionamento, in un equipaggiamento utilizzato durante il trasporto o destinato a un’utilizzazione durante il trasporto (per es. computer portatile);
+  - c. che servono come batterie di veicoli, macchine da cantiere o altri mezzi di trasporto trasportati come carico e destinate alla loro propulsione o al funzionamento di uno dei loro equipaggiamenti.
+
+## Parte 2 Classificazione
+
+- 210 La classificazione delle merci pericolose (attribuzione del No ONU, dei codici di classificazione e degli eventuali gruppi di imballaggio) si fonda sul RID[^24].
+
+## Parte 3 Lista delle merci pericolose e disposizioni speciali
+
+- *(aperto)*
+
+## Parte 4 Prescrizioni relative all’utilizzazione di imballaggi
+
+- 410 Le merci pericolose possono essere trasportate unicamente in imballaggi omologati quali taniche, fusti, casse, bottiglie o recipienti a pressione. Non è consentito l’impiego di imballaggi non a tenuta stagna o danneggiati.
+
+## Parte 5 Prescrizioni relative alla spedizione
+
+- *(aperto)*
+
+## Parte 6 Prescrizioni relative alla costruzione e alle prove di imballaggi e di cisterne
+
+- *(aperto)*
+
+## Parte 7 Prescrizioni concernenti le condizioni di trasporto, carico, scarico e movimentazione
+
+- 710 Le differenti parti di un carico di merci pericolose devono essere disposte e assicurate con mezzi idonei in maniera tale da evitare qualsiasi spostamento durante il viaggio.
+
+## Parte 8 Prescrizioni relative all’equipaggio, all’equipaggiamento, all’esercizio dei battelli e alla documentazione
+
+### 810 Prescrizioni generali relative ai battelli e al materiale di bordo
+
+- *(aperto)*
+
+### 820 Prescrizioni relative alla formazione dei conduttori di battelli
+
+- *(aperto)*
+
+### 830 Prescrizioni varie da osservare da parte dell’equipaggio del battello
+
+- 831 Durante il trasporto e le operazioni di carico e scarico è vietato fumare o è consentito fumare soltanto in un luogo appositamente designato.
+- 832 Se, in seguito a un incidente, vi sono rischi per le persone o l’ambiente, deve essere sbarrata la zona pericolosa e devono essere avvertiti i servizi di salvataggio civili.
+- 833 L’equipaggio è tenuto a prestare aiuto.
 
 [^1]: RS 747.201
-[^2]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
-[^3]: RS 747.201.1
-[^4]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
-[^5]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
+[^2]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 306).
+[^3]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 306).
+[^4]: RS 747.201.1
+[^5]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
 [^6]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
-[^7]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
-[^8]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
-[^9]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
-[^10]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
+[^7]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 306).
+[^8]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
+[^9]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
+[^10]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
 [^11]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
-[^12]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
-[^13]: Nuova espr.giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409). Di detta mod. è tenuto conto in tutto il presente testo.
-[^14]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
-[^15]: RS 747.201.1
-[^16]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
-[^17]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
+[^12]: Introdotto dal n. I dell’O del 13 gen. 2016 (RU 2016 409). Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 306).
+[^13]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
+[^14]: Nuova espr.giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409). Di detta mod. è tenuto conto in tutto il presente testo.
+[^15]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
+[^16]: RS 747.201.1
+[^17]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
 [^18]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
-[^19]: RS 514.31
-[^20]: [RU 1982 2248]
-[^21]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
+[^19]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
+[^20]: RS 514.31
+[^21]: Introdotto dal n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 306).
+[^22]: [RU 1982 2248]
+[^23]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 409).
+[^24]: Il testo del RID (appendice C della Conv. del 9 mag. 1980 relativa ai trasporti internazionali per ferrovia; COTIF; RS 0.742.403.12) non è pubblicato nella RU. Il testo può essere consultato in francese, tedesco e inglese sul sito Internet dell’Organizzazione intergovernativa per i trasporti internazionali per ferrovia (OTIF) all’indirizzo www.otif.org > Marchandises dangereuses
