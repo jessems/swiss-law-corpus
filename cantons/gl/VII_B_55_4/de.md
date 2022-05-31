@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII B/55/4"
 title: "Verordnung über den Schutz und die Nutzung der Anlagen des Linthwerkes"
 lang: "de"
-version: "2016-05-27"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/55/4/versions/1871/show_as_json"
+version: "2022-06-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/55/4/versions/2341/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7495"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VII B/55/4
 
 Verordnung über den Schutz und die Nutzung der Anlagen des Linthwerkes
 
-Vom 20.11.2003 (Stand 27.05.2016)
+Vom 20.11.2003 (Stand 01.06.2022)
 
 Die Linthkommission,
 
@@ -234,17 +234,17 @@ verordnet:
 
 ###### Art. 29 Einmalige Konzessionsgebühren
 
-<sup>1</sup> Die einmalige Konzessionsgebühr beträgt 1000 bis 200'000 Franken.
+<sup>1</sup> Die einmalige Konzessionsgebühr beträgt 1000 bis 200 000 Franken. Für die Wärme- beziehungsweise Kältegewinnung beträgt die Gebühr 0.2 bis 5 Rappen pro Kubikmeter des während eines Jahres bezogenen Wassers. \*
 
 <sup>2</sup> Mit Zustimmung der Konzessionsbehörde kann die Bezahlung der einmaligen Konzessionsgebühr auf höchstens fünf Jahre aufgeteilt werden. Die so gestundete Summe ist angemessen zu verzinsen.
 
 ###### Art. 30 Wiederkehrende Konzessionsgebühren
 
-<sup>1</sup> Für die konzessionspflichtige Entnahme von Wasser beträgt die Grundgebühr 3 Franken pro Minutenliter. Zusätzlich ist eine Verbrauchsgebühr von 4 Rappen pro Kubikmeter des gemessenen Wasserbezuges zu entrichten. Für Wasserentnahmen zur Wärmegewinnung ist ausschliesslich Absatz 3 dieses Artikels anwendbar.
+<sup>1</sup> Für die konzessionspflichtige Entnahme von Wasser beträgt die Grundgebühr 3 Franken pro Minutenliter. Zusätzlich ist eine Verbrauchsgebühr von 4 Rappen pro Kubikmeter des gemessenen Wasserbezuges zu entrichten. Für Wasserentnahmen zur Wärme- beziehungsweise Kältegewinnung ist ausschliesslich Absatz 3 dieses Artikels anwendbar. \*
 
 <sup>2</sup> Für die Entnahme von Kies, Sand und Steinen wird eine Konzessionsgebühr von 1 bis 22 Franken pro m³ erhoben.
 
-<sup>3</sup> Für die Wärmeentnahme ist eine jährliche Konzessionsgebühr von 5.50 Franken pro kW maximal zulässiger Wärmeentnahme zu entrichten.
+<sup>3</sup> Für die thermische Nutzung beträgt der Wasserzins 0.2 bis 10 Rappen pro Kubikmeter des bezogenen Wassers. \*
 
 <sup>4</sup> Für Bootsstationierungsplätze wird eine jährliche Konzessionsgebühr von 250 bis 600 Franken pro Stationierungsplatz erhoben.
 
@@ -281,6 +281,9 @@ SBE IX/2 48
 | 17.03.2016 | 27.05.2016 | Art. 19 Abs. 3 | geändert | SBE 2016 10 |
 | 17.03.2016 | 27.05.2016 | Art. 21 Abs. 1 | geändert | SBE 2016 10 |
 | 17.03.2016 | 27.05.2016 | Art. 21 Abs. 2 | geändert | SBE 2016 10 |
+| 01.06.2022 | 01.06.2022 | Art. 29 Abs. 1 | geändert | SBE 2022 43 |
+| 01.06.2022 | 01.06.2022 | Art. 30 Abs. 1 | geändert | SBE 2022 43 |
+| 01.06.2022 | 01.06.2022 | Art. 30 Abs. 3 | geändert | SBE 2022 43 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -295,6 +298,9 @@ SBE IX/2 48
 | Art. 19 Abs. 3 | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
 | Art. 21 Abs. 1 | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
 | Art. 21 Abs. 2 | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
+| Art. 29 Abs. 1 | 01.06.2022 | 01.06.2022 | geändert | SBE 2022 43 |
+| Art. 30 Abs. 1 | 01.06.2022 | 01.06.2022 | geändert | SBE 2022 43 |
+| Art. 30 Abs. 3 | 01.06.2022 | 01.06.2022 | geändert | SBE 2022 43 |
 
 [^1]: GS VII B/55/2
 [^2]: GS VII D/41/4
