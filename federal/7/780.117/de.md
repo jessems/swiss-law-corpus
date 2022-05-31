@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/35"
 title: "Verordnung des EJPD vom 15. November 2017 über die Durchführung der Überwachung des Post- und Fernmeldeverkehrs (VD-ÜPF)"
 short: "VD-ÜPF"
 lang: "de"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2018-35-20210201-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2018-35-20220601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EJPD<br>über die Durchführung der Überwachung<br>des Post- und
 
 (VD-ÜPF)
 
-vom 15. November 2017 (Stand am 1. Februar 2021)
+vom 15. November 2017 (Stand am 1. Juni 2022)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
@@ -59,7 +59,7 @@ Bei der Kommunikation zwischen den Mitwirkungspflichtigen und dem Dienst ÜPF si
 
 <sup>3</sup> Sie bezeichnet eine Korrespondenzadresse in der Schweiz, an die insbesondere Mitteilungen, Vorladungen, Überwachungsaufträge und sonstige Verfügungen rechtsgültig zugestellt werden können.
 
-###### Art. 6 Bearbeitungszeiten
+###### Art. 6 Bearbeitungsfristen[^4]
 
 <sup>1</sup> Der Dienst ÜPF und die Anbieterinnen bearbeiten die bei ihnen eingehenden Anordnungen, Gesuche und Aufträge vor Ablauf der in dieser Verordnung vorgesehenen Fristen.
 
@@ -123,7 +123,7 @@ Im Auskunftsgesuch kann angegeben werden, dass die Informationen geliefert werde
 Die buchstabengetreue Suche gemäss Artikel 35, 40, 42 und 43 VÜPF ist so durchzuführen, dass die Suchzeichenkette und die Suchindexe vor Ausführung der Suche zunächst wie folgt zu normalisieren sind und danach nach exakter Übereinstimmung der normalisierten Zeichenketten zu suchen ist:
 
 - a. alle Zeichen, die weder Buchstabe noch Ziffer sind, sind zu entfernen; und
-- b. die verbliebenen Buchstaben, die nicht Teil des aus 26 Buchstaben bestehenden lateinischen Alphabets sind (z. B. Buchstaben mit diakritischen Zeichen), sind umzuwandeln gemäss Spalte Zeichenumwandlung der Umsetzungsliste für Sonderzeichen im Anhang 2 der Weisung des EJPD vom 1. Januar 2012[^4] über die Bestimmung und Schreibweise der Namen von ausländischen Staatsangehörigen; und
+- b. die verbliebenen Buchstaben, die nicht Teil des aus 26 Buchstaben bestehenden lateinischen Alphabets sind (z. B. Buchstaben mit diakritischen Zeichen), sind umzuwandeln gemäss Spalte Zeichenumwandlung der Umsetzungsliste für Sonderzeichen im Anhang 2 der Weisung des EJPD vom 1. Januar 2012[^5] über die Bestimmung und Schreibweise der Namen von ausländischen Staatsangehörigen; und
 - c. alle Kleinbuchstaben sind in Grossbuchstaben umzuwandeln.
 
 <sup>2</sup>
@@ -151,9 +151,7 @@ Die Anbieterinnen von Fernmeldediensten, ausgenommen jene mit reduzierten Überw
 
 ###### Art. 15 Ausführung
 
-<sup>1</sup>
-
-Alle Typen von Echtzeitüberwachung (Art. 54–59 VÜPF), rückwirkender Überwachung (Art. 60–66 VÜPF), Notsuche (Art. 67 VÜPF) und Fahndung (Art. 68 VÜPF) sind wie folgt auszuführen:
+1 Alle Typen von Echtzeitüberwachung (Art. 54–59 VÜPF), rückwirkender Überwachung (Art. 60–66 VÜPF), Notsuche (Art. 67 VÜPF), Fahndung (Art. 68 VÜPF) und Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder (Art. 68a VÜPF) sind wie folgt auszuführen:[^6]
 
 - a. Der Dienst übermittelt den Auftrag an die Anbieterin.
 - b. Die Anbieterin bestätigt dem Dienst ÜPF den Eingang des Auftrags.
@@ -277,15 +275,19 @@ Die technischen Vorschriften zur Durchführung der Überwachung des Fernmeldever
 
 Bis die Anbieterinnen von Fernmeldediensten und die Anbieterinnen abgeleiteter Kommunikationsdienste mit weitergehenden Auskunftspflichten ihre Systeme nach Artikel 74 Absatz 8 VÜPF angepasst haben, gilt für die Bearbeitung der Auskunftsgesuche gemäss den Artikeln 36 und 41 VÜPF eine Frist von höchstens einem Arbeitstag.
 
+###### Art. 27a[^7] Übergangsbestimmung zur Änderung vom 4. Mai 2022 betreffend die Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder
+
+Bis die Anbieterinnen ihre Systeme für die Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder angepasst haben, spätestens aber bis zum Ablauf der Übergangsfrist nach Artikel 74*a* Absatz 2 VÜPF, ist die Bearbeitungsfrist ein Drittel länger.
+
 ###### Art. 28 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2018 in Kraft.
 
 Anhang 1
 
-(Art. 7 Abs. 3 Bst. a und 26)
+(Art. 7 Abs. 3 Bst. a, 26 und 27*a*)
 
-# Technische Vorschriften für die Schnittstellen für die Durchführung der Fernmeldeüberwachung (Ausgabe 2.1)[^5]
+# Technische Vorschriften für die Schnittstellen für die Durchführung der Fernmeldeüberwachung (Ausgabe 2.2)<sup>[^8]</sup>
 
 Anhang 2
 
@@ -296,5 +298,8 @@ Anhang 2
 [^1]: SR 780.1
 [^2]: SR 780.11
 [^3]: SR 311.0
-[^4]: Die Weisung kann im Internet beim Staatssekretariat für Migration unter www.sem.admin.ch > Publikationen & Service > Weisungen und Kreisschreiben > I. Ausländerbereich > 3 Aufenthaltsregelung kostenlos abgerufen werden.
-[^5]: Dieser Anhang wird in der AS nicht veröffentlicht. Er kann kostenlos im Internet unter www.li.admin.ch > Dokumentation > Downloads abgerufen oder beim Dienst ÜPF, Fellerstrasse 15, 3003 Bern, bezogen werden.
+[^4]: Fassung gemäss Ziff. I der V des EJPD vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 302).
+[^5]: Die Weisung kann im Internet beim Staatssekretariat für Migration unter www.sem.admin.ch > Publikationen & Service > Weisungen und Kreisschreiben > I. Ausländerbereich > 3 Aufenthaltsregelung kostenlos abgerufen werden.
+[^6]: Fassung gemäss Ziff. I der V des EJPD vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 302).
+[^7]: Fassung gemäss Ziff. I der V des EJPD vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 302).
+[^8]: Dieser Anhang wird in der AS nicht veröffentlicht. Er kann kostenlos im Internet unter www.li.admin.ch > Dokumentation > Downloads abgerufen oder beim Dienst ÜPF, 3003 Bern bezogen werden.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/35"
 title: "Ordinanza del DFGP del 15 novembre 2017 sull'esecuzione della sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OE-SCPT)"
 short: "OE-SCPT"
 lang: "it"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2018-35-20210201-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2018-35-20220601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFGP<br>sull’esecuzione della sorveglianza della corrispondenza 
 
 (OE-SCPT)
 
-del 15 novembre 2017 (Stato 1° febbraio 2021) (Stato 1° febbraio 2021)
+del 15 novembre 2017 (Stato 1° giugno 2022)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 
@@ -153,7 +153,7 @@ I fornitori di servizi di telecomunicazione, ad eccezione di quelli con obblighi
 
 <sup>1</sup>
 
-Tutti i tipi di sorveglianza in tempo reale (art. 54–59 OSCPT), di sorveglianza retroattiva (art. 60–66 OSCPT), di ricerca d’emergenza (art. 67 OSCPT) e di ricerca di condannati (art. 68 OSCPT) sono eseguiti come segue:
+Tutti i tipi di sorveglianza in tempo reale (art. 54–59 OSCPT), di sorveglianza retroattiva (art. 60–66 OSCPT), di ricerca d’emergenza (art. 67 OSCPT), di ricerca di condannati (art. 68 OSCPT) e di localizzazione di potenziali terroristi tramite telefonia mobile (art. 68*a* OSCPT) sono eseguiti come segue:[^5]
 
 - a. il Servizio SCPT trasmette il mandato al fornitore;
 - b. il fornitore conferma al Servizio SCPT la ricezione del mandato;
@@ -277,15 +277,19 @@ Le prescrizioni tecniche in materia di esecuzione della sorveglianza delle telec
 
 Finché i fornitori di servizi di telecomunicazione e i fornitori di servizi di comunicazione derivati non hanno adeguato i loro sistemi secondo l’articolo 74 capoverso 8 OSCPT, per il trattamento delle domande di informazioni secondo gli articoli 36 e 41 OSCPT vale un termine massimo di un giorno lavorativo.
 
+###### Art. 27a[^6] Disposizione transitoria della modifica del 4 maggio 2022 relativa alla localizzazione di potenziali terroristi tramite telefonia mobile
+
+Finché i fornitori non hanno adeguato i loro sistemi per la localizzazione di potenziali terroristi tramite telefonia mobile, ma al più tardi fino allo scadere del periodo transitorio di cui all’articolo 74*a* capoverso 2 OSCPT, il termine per il trattamento è prorogato di un terzo.
+
 ###### Art. 28 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2018.
 
 Allegato 1
 
-(art. 7 cpv. 3 lett. a e 26)
+(art. 7 cpv. 3 lett. a, 26 e 27*a*)
 
-# Prescrizioni tecniche in materia di interfacce per l’esecuzione della sorveglianza delle telecomunicazioni (versione 2.1)[^5]
+# Prescrizioni tecniche in materia di interfacce per l’esecuzione della sorveglianza delle telecomunicazioni (versione 2.2)<sup>[^7]</sup>
 
 Allegato 2
 
@@ -297,4 +301,6 @@ Allegato 2
 [^2]: RS 780.11
 [^3]: RS 311.0
 [^4]: L’istruzione può essere consultata gratuitamente sul sito Internet della Segreteria di Stato della migrazione all’indirizzo: www.sem.admin.ch > Pubblicazioni & servizi > Istruzioni e circolari > I. Settore degli stranieri > 3 Regolamentazione del soggiorno.
-[^5]: Non è pubblicato nella RU. È reperibile gratuitamente su Internet all’indirizzo www.li.admin.ch > Documentazione > Downloads o presso il Servizio SCPT, Fellerstrasse 15, 3003 Berna.
+[^5]: Nuovo testo giusta il n. I dell’O del DFGP del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 302).
+[^6]: Introdotto dal n. I dell’O del DFGP del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 302).
+[^7]: Il testo dell’all. 1 non è pubblicato nella RU. Può essere consultato gratuitamente in Internet all’indirizzo www.li.admin.ch > Documentazione > Downloads o presso il Servizio SCPT, 3003 Berna.
