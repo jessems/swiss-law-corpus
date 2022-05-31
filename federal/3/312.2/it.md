@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/814"
 title: "Legge federale del 23 dicembre 2011 sulla protezione extraprocessuale dei testimoni (LPTes)"
 short: "LPTes"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/814/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2012-814-20130101-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/814/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2012-814-20220601-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge federale<br>sulla protezione extraprocessuale dei testimoni
 
 (LPTes)
 
-del 23 dicembre 2011 (Stato 1° gennaio 2013)
+del 23 dicembre 2011 (Stato 1° giugno 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 38 capoverso 1, 54 capoverso 1, 57 capoverso 2, 122 capoverso 1 e 123 capoverso 1 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 17 novembre 2010[^2],
+visti gli articoli 38 capoverso 1, 54 capoverso 1, 57 capoverso 2, 122 capoverso 1 e 123 capoverso 1 della Costituzione federale[^1]; <br>visto il messaggio del Consiglio federale del 17 novembre 2010[^2],
 
 decreta:
 
@@ -394,9 +394,9 @@ Il rapporto contiene segnatamente indicazioni riguardanti:
 
 <sup>1</sup> Le spese di sostentamento della persona da proteggere e le spese correnti per le misure di protezione dei testimoni durante programmi di protezione dei testimoni ai sensi della presente legge sono a carico dell’ente richiedente, Confederazione o Cantone.
 
-<sup>2</sup> La Confederazione e i Cantoni si suddividono in parti uguali le spese di gestione del Servizio di protezione dei testimoni.
+<sup>2</sup> ...[^15]
 
-<sup>3</sup> Il Consiglio federale definisce la chiave di ripartizione per l’assunzione delle spese da parte dei Cantoni.
+<sup>3</sup> Il Consiglio federale concorda con i Cantoni la ripartizione delle spese di gestione.[^16]
 
 ###### Art. 35 Prestazioni di consulenza e di sostegno a favore dei Cantoni
 
@@ -410,7 +410,7 @@ Il rapporto contiene segnatamente indicazioni riguardanti:
 
 La modifica del diritto vigente è disciplinata nell’allegato.
 
-Data dell’entrata in vigore: 1° gennaio 2013[^15]
+Data dell’entrata in vigore: 1° gennaio 2013[^17]
 
 Allegato
 
@@ -420,7 +420,7 @@ Allegato
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^16]
+...[^18]
 
 [^1]: RS 101
 [^2]: FF 2011 1
@@ -436,5 +436,7 @@ Le leggi federali qui appresso sono modificate come segue:
 [^12]: RS 311.0
 [^13]: RS 171.10
 [^14]: RS 172.010
-[^15]: DCF del 7 novembre 2012 (RU 2012 6713).
-[^16]: Le modifiche possono essere consultate alla RU 2012 6715.
+[^15]: Abrogato dal n. I 7 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, con effetto dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^16]: Nuovo testo giusta il n. I 7 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^17]: DCF del 7 nov. 2012 (RU 2012 6713).
+[^18]: Le mod. possono essere consultate alla RU 2012 6715.
