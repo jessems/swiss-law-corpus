@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/36"
 title: "Ordonnance du 15 novembre 2017 sur le système de traitement pour la surveillance de la correspondance par poste et télécommunication (OST-SCPT)"
 short: "OST-SCPT"
 lang: "fr"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/36/20180301/fr/xml/fedlex-data-admin-ch-eli-cc-2018-36-20180301-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/36/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2018-36-20220601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le système de traitement pour la surveillance<br>de la corres
 
 (OST-SCPT)
 
-du 15 novembre 2017 (Etat le 1<sup>er</sup> mars 2018)
+du 15 novembre 2017 (Etat le 1<sup>er</sup> juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -188,7 +188,8 @@ Les données des surveillances sont à la disposition des autorités par une pro
 - a. jusqu’à l’entrée en force de la décision qui clôt la procédure pénale concernée;
 - b. jusqu’à six mois après la fin de l’opération du Service de renseignement de la Confédération (SRC);
 - c. jusqu’à six mois après la fin de la recherche en cas d’urgence;
-- d. jusqu’à six mois après la fin de la recherche d’une personne condamnée, ou
+- d. jusqu’à six mois après la fin de la recherche d’une personne condamnée;
+- d<sup>bis</sup>[^9] cent jours après la fin de la localisation par téléphonie mobile de terroristes potentiels en vertu de l’art. 23*q*, al. 3, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^10]; s’il existe, en vertu de l’art. 11, al. 4<sup>ter</sup>, LSCPT, une raison concrète de penser que les données serviront dans une procédure pénale, la let. a est applicable, ou
 - e. jusqu’à l’envoi des supports de données ou documents aux autorités pour transmission à une autorité étrangère dans le cadre d’une procédure d’entraide judiciaire internationale.
 
 <sup>2</sup> Les données restent ensuite disponibles dans le système de traitement pendant une période prolongée, mais avec des fonctions de traitement réduites, jusqu’à la fin de la durée de conservation selon l’art. 11 LSCPT. L’autorité compétente peut demander plus tôt déjà que les données soient conservées de cette façon.
@@ -206,13 +207,13 @@ La dernière autorité à avoir été en charge de la procédure communique au S
 
 <sup>2</sup> Si l’autorité compétente n’est plus identifiable à l’expiration du délai de conservation ou ne donne aucune instruction après avoir été invitée à le faire, le Service SCPT prépare un support de données. Il adresse celui-ci à la plus haute instance judiciaire cantonale ou au Tribunal pénal fédéral. Après que l’instance en question a confirmé la réception et la lisibilité du support, le Service SCPT détruit les données dans le système. Il consigne la procédure dans un fichier de journalisation.
 
-<sup>3</sup> Les données issues de renseignements sont sauvegardées pendant douze mois, puis conservées avec des fonctions de traitement réduites pendant le délai de conservation de l’art. 11 LSCPT, et sont ensuite détruites.[^9]
+<sup>3</sup> Les données issues de renseignements sont sauvegardées pendant douze mois, puis conservées avec des fonctions de traitement réduites pendant le délai de conservation de l’art. 11 LSCPT, et sont ensuite détruites.[^11]
 
 ###### Art. 15 Archivage
 
 <sup>1</sup> Les données de la Confédération à valeur archivistique destinées à être détruites sont proposées pour archivage aux Archives fédérales. Les archives sans valeur archivistique sont détruites.
 
-<sup>2</sup> Les données des cantons destinées à être détruites sont proposées à l’autorité cantonale compétente lorsque le droit du canton en question le prévoit. Conformément à l’art. 4, al. 2, de la loi fédérale du 26 juin 1998 sur l’archivage[^10], l’archivage de données des cantons est de la compétence de ceux-ci.
+<sup>2</sup> Les données des cantons destinées à être détruites sont proposées à l’autorité cantonale compétente lorsque le droit du canton en question le prévoit. Conformément à l’art. 4, al. 2, de la loi fédérale du 26 juin 1998 sur l’archivage[^12], l’archivage de données des cantons est de la compétence de ceux-ci.
 
 # Section 5 Dispositions finales
 
@@ -345,5 +346,7 @@ Annexe
 [^6]: RS 322.1
 [^7]: RS 121
 [^8]: RS 235.1
-[^9]: Erratum du 27 fév. 2018 (RO 2018 937).
-[^10]: RS 152.1
+[^9]: Introduite par le ch. I 14 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^10]: RS 120
+[^11]: Erratum du 27 fév. 2018 (RO 2018 937).
+[^12]: RS 152.1

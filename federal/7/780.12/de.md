@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/36"
 title: "Verordnung vom 15. November 2017 über das Verarbeitungssystem für die Überwachung des Post- und Fernmeldeverkehrs (VVS-ÜPF)"
 short: "VVS-ÜPF"
 lang: "de"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/36/20180301/de/xml/fedlex-data-admin-ch-eli-cc-2018-36-20180301-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/36/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2018-36-20220601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Verarbeitungssystem für die Überwachung<br>des Post- u
 
 (VVS-ÜPF)
 
-vom 15. November 2017 (Stand am 1. März 2018)
+vom 15. November 2017 (Stand am 1. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -188,7 +188,8 @@ Die Überwachungsdaten stehen den Behörden mittels Abrufverfahren mit sämtlich
 - a. dem Eintritt der Rechtskraft des Entscheids, mit dem das betreffende Strafverfahren abgeschlossen wird;
 - b. sechs Monate nach dem Abschluss der Operation des Nachrichtendienstes des Bundes (NDB);
 - c. sechs Monate nach Abschluss der Notsuche;
-- d. sechs Monate nach Abschluss der Fahndung; oder
+- d. sechs Monate nach Abschluss der Fahndung;
+- d<sup>bis</sup>.[^9] 100 Tage nach Abschluss der Mobilfunklokalisierung einer terroristischen Gefährderin oder eines terroristischen Gefährders gemäss Artikel 23*q* Absatz 3 des Bundesgesetzes vom 21. März 1997[^10] über Massnahmen zur Wahrung der inneren Sicherheit; besteht gemäss Artikel 11 Absatz 4<sup>ter</sup> BÜPF ein konkreter Grund zur Annahme, dass die Daten in einem Strafverfahren benötigt werden, so ist Buchstabe a anwendbar; oder
 - e. dem Versand der Datenträger oder Dokumente an die Behörde zur Übermittlung an eine ausländische Behörde im Rahmen eines internationalen Rechtshilfeverfahrens.
 
 <sup>2</sup> Anschliessend werden die Daten mit verminderten Bearbeitungsfunktionen bis zum Ende der Aufbewahrungsdauer nach Artikel 11 BÜPF über einen längeren Zeitraum im Verarbeitungssystem aufbewahrt. Die zuständige Behörde kann anordnen, dass die Daten schon früher in dieser Art gehalten werden.
@@ -206,13 +207,13 @@ Die zuletzt mit dem Verfahren befasste Behörde weist den Dienst ÜPF vor Ablauf
 
 <sup>2</sup> Ist die zuständige Behörde nach Ablauf der Aufbewahrungsfrist nicht mehr eruierbar oder gibt sie trotz Aufforderung keine Instruktion, so erstellt der Dienst ÜPF einen Datenträger. Diesen stellt er der obersten kantonalen gerichtlichen Behörde oder dem Bundesstrafgericht zu. Nachdem diese den Empfang und die Lesbarkeit der Daten bestätigt haben, vernichtet er die Daten im System. Er protokolliert den Vorgang.
 
-<sup>3</sup> Die Daten aus Auskünften werden während zwölf Monaten gespeichert, danach mit verminderten Bearbeitungsfunktionen während der Aufbewahrungsfrist gemäss Artikel 11 BÜPF aufbewahrt und anschliessend vernichtet.[^9]
+<sup>3</sup> Die Daten aus Auskünften werden während zwölf Monaten gespeichert, danach mit verminderten Bearbeitungsfunktionen während der Aufbewahrungsfrist gemäss Artikel 11 BÜPF aufbewahrt und anschliessend vernichtet.[^11]
 
 ###### Art. 15 Archivierung
 
 <sup>1</sup> Zur Vernichtung bestimmte archivwürdige Daten des Bundes werden dem Bundesarchiv zur Archivierung angeboten. Nicht archivwürdige Daten werden vernichtet.
 
-<sup>2</sup> Zur Vernichtung bestimmte Daten der Kantone werden der zuständigen kantonalen Behörde angeboten, sofern das kantonale Recht dies vorsieht. Die Archivierung von Daten der Kantone ist gemäss Artikel 4 Absatz 2 des Archivierungsgesetzes vom 26. Juni 1998[^10] Sache der Kantone.
+<sup>2</sup> Zur Vernichtung bestimmte Daten der Kantone werden der zuständigen kantonalen Behörde angeboten, sofern das kantonale Recht dies vorsieht. Die Archivierung von Daten der Kantone ist gemäss Artikel 4 Absatz 2 des Archivierungsgesetzes vom 26. Juni 1998[^12] Sache der Kantone.
 
 # 5. Abschnitt: Schlussbestimmung
 
@@ -345,5 +346,7 @@ Anhang
 [^6]: SR 322.1
 [^7]: SR 121
 [^8]: SR 235.1
-[^9]: Die Berichtigung vom 27. Febr. 2018 betrifft nur den französischen Text (AS 2018 937).
-[^10]: SR 152.1
+[^9]: Eingefügt durch Ziff. I 14 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^10]: SR 120
+[^11]: Die Berichtigung vom 27. Febr. 2018 betrifft nur den französischen Text (AS 2018 937).
+[^12]: SR 152.1
