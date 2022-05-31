@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.214"
 title: "Verordnung betreffend schutzbedürftige Personen aus der Ukraine"
 lang: "de"
-version: "2022-04-08"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.214/versions/3173/show_as_json"
+version: "2022-06-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.214/versions/3205/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33896"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>betreffend schutzbedürftige Personen aus der Ukraine
 
 (Schutzbedürftigen-Verordnung, SbV)
 
-Vom 06.04.2022 (Stand 08.04.2022)
+Vom 06.04.2022 (Stand 01.06.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -87,6 +87,16 @@ beschliesst:
 
 <sup>1</sup> Für die Bewilligung des Stellenantritts, des Stellen- oder Berufswechsels und für die arbeitsmarktliche Begutachtung von Gesuchen von schutzbedürftigen Personen werden keine Gebühren und Auslagen erhoben.
 
+# 3<sup>bis</sup>. Separative Lernangebote \*
+
+###### § 10a \* Pauschalbeitrag des Kantons an die Infrastruktur, die Lehrmittel und das Schulmaterial
+
+<sup>1</sup> Der Kanton kann den Schulträgern zur Erteilung des Volksschulunterrichts an schutzbedürftige Schülerinnen und Schüler aus der Ukraine bis Ende Schuljahr 2022/23 einen Pauschalbeitrag an die zusätzlich erforderliche Infrastruktur, die zusätzlich erforderlichen Lehrmittel und das zusätzlich erforderliche Schulmaterial bezahlen, sofern ein oder mehrere separative Lernangebote an der jeweiligen Volksschule geführt werden und die kommunalen Verhältnisse eine Beschulung in separaten Räumlichkeiten ausserhalb der schulischen Strukturen vor Ort bedingen.
+
+<sup>2</sup> Der Pauschalbeitrag beträgt pro schutzbedürftige Schülerin beziehungsweise schutzbedürftigen Schüler aus der Ukraine Fr. 500.– pro Monat.
+
+<sup>3</sup> Die Pauschalbeiträge durch den Kanton werden nur für schutzbedürftige Schülerinnen und Schülern aus der Ukraine gesprochen, die den Anteil von 5 Prozent an der Gesamtschülerzahl des jeweiligen Schulträgers übersteigen, wobei in der Regel eine Mindestgrenze von 14 schutzbedürftigen Schülerinnen und Schülern aus der Ukraine erreicht sein muss.
+
 # 4. Schlussbestimmung
 
 ###### § 11 Inkrafttreten und Geltungsdauer
@@ -114,12 +124,16 @@ Filippi
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 06.04.2022 | 08.04.2022 | Erlass | Erstfassung | 2022/09-01 |
+| 18.05.2022 | 01.06.2022 | Titel 3<sup>bis</sup>. | eingefügt | 2022/11-02 |
+| 18.05.2022 | 01.06.2022 | § 10a | eingefügt | 2022/11-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.04.2022 | 08.04.2022 | Erstfassung | 2022/09-01 |
+| Titel 3<sup>bis</sup>. | 18.05.2022 | 01.06.2022 | eingefügt | 2022/11-02 |
+| § 10a | 18.05.2022 | 01.06.2022 | eingefügt | 2022/11-02 |
 
 [^1]: SAR 142.31
 [^2]: SAR 142.20
