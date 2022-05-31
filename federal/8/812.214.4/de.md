@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/702"
 title: "Verordnung vom 31. Oktober 2018 über das Informationssystem Antibiotika in der Veterinärmedizin (ISABV-V)"
 short: "ISABV-V"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2018-702-20220101-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2018-702-20220601-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Informationssystem Antibiotika <br>in der Veterinärmed
 
 (ISABV-V)
 
-vom 31. Oktober 2018 (Stand am 1. Januar 2022)
+vom 31. Oktober 2018 (Stand am 1. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -122,6 +122,8 @@ Das Schweizerische Heilmittelinstitut übermittelt dem BLV:
 
 <sup>3</sup> Die Daten zu den zugelassenen Antibiotika können aus dem elektronischen Verzeichnis nach Artikel 67 Absatz 3 HMG bezogen werden.
 
+<sup>4</sup> Zudem kann das IS ABV Daten beziehen aus dem Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN), dem Informationssystem für Resultate von Kontrollen und Untersuchungen (ARES) und dem Informationssystem für die Ergebnisse der Schlachttier- und Fleischuntersuchungen (Fleko) nach der Verordnung vom 27. April 2022[^9] über Informationssysteme des BLV für die Lebensmittelkette.[^10]
+
 ###### Art. 6 Antibiotikavertriebs- und Verbrauchsstatistik
 
 Das BLV erstellt aus den Daten des IS ABV eine Antibiotikavertriebs- und Verbrauchsstatistik.
@@ -162,7 +164,7 @@ Für den koordinierten Vollzug in den Bereichen Tiergesundheit, Tierschutz, Heil
 
 <sup>2</sup> Auf Gesuch hin kann es die Daten aus dem IS ABV in anonymisierter Form für Forschungszwecke zur Verfügung stellen.
 
-<sup>3</sup> Es berücksichtigt dabei die Anforderungen des Bundesstatistikgesetzes vom 9. Oktober 1992[^9].
+<sup>3</sup> Es berücksichtigt dabei die Anforderungen des Bundesstatistikgesetzes vom 9. Oktober 1992[^11].
 
 ###### Art. 11 Bekanntgabe von Daten an weitere Personen und Organisationen
 
@@ -174,7 +176,7 @@ Das BLV sorgt dafür, dass die Bestimmungen zum Datenschutz eingehalten werden. 
 
 ###### Art. 13 Rechte der betroffenen Personen
 
-<sup>1</sup> Die Rechte der Personen, über die im IS ABV Daten bearbeitet werden, insbesondere das Auskunfts- und das Vernichtungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^10] über den Datenschutz.
+<sup>1</sup> Die Rechte der Personen, über die im IS ABV Daten bearbeitet werden, insbesondere das Auskunfts- und das Vernichtungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^12] über den Datenschutz.
 
 <sup>2</sup> Will eine Person Rechte geltend machen, so muss sie sich über ihre Identität ausweisen und ein schriftliches Gesuch beim BLV einreichen.
 
@@ -188,11 +190,11 @@ Das BLV sorgt dafür, dass die Bestimmungen zum Datenschutz eingehalten werden. 
 
 ###### Art. 15 Informatiksicherheit
 
-Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach den vom Bundesrat gestützt auf Artikel 14 Buchstabe e der Bundesinformatikverordnung vom 9. Dezember 2011[^11] erlassenen Weisungen.
+Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach den vom Bundesrat gestützt auf Artikel 14 Buchstabe e der Bundesinformatikverordnung vom 9. Dezember 2011[^13] erlassenen Weisungen.
 
 ###### Art. 16 Archivierung und Vernichtung der Daten
 
-<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^12].
+<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^14].
 
 <sup>2</sup> Die Vernichtung der Daten erfolgt nach spätestens 30 Jahren.
 
@@ -211,9 +213,9 @@ Das BLV erlässt technische Weisungen namentlich betreffend:
 
 <sup>2</sup> Es stellt für die Meldungen nach Artikel 4 Absätze 1 und 2 elektronische Formularvorlagen zur Verfügung.
 
-###### Art. 18 Bezug von Daten aus dem IS ABV
+###### Art. 18[^15] Bezug von Daten aus dem IS ABV
 
-Das Informationssystem ASAN nach der Verordnung vom 6. Juni 2014[^13] über die Informationssysteme für den öffentlichen Veterinärdienst kann Daten aus dem IS ABV beziehen.
+Die Informationssysteme ASAN, ARES und Fleko können Daten aus dem IS ABV beziehen.
 
 ###### Art. 19 Änderung des Anhangs
 
@@ -221,7 +223,7 @@ Das Eidgenössische Departement des Innern kann nach Anhörung der interessierte
 
 ###### Art. 20 Änderung anderer Erlasse
 
-…[^14]
+…[^16]
 
 ###### Art. 21 Inkrafttreten
 
@@ -386,7 +388,7 @@ Anhang
 - – Zulassungsinhaberin
 - – Handelsname des Präparats
 - – Zulassungsnummer
-- – ATCvet-Code[^15]
+- – ATCvet-Code[^17]
 - – Zieltierart
 - – Galenische Form
 - – Wirkstoffmenge pro Einheit
@@ -412,10 +414,12 @@ Anhang
 [^6]: Fassung gemäss Anhang 3 Ziff. II 4 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
 [^7]: SR 431.031
 [^8]: SR 919.117.71
-[^9]: SR 431.01
-[^10]: SR 235.1
-[^11]: [AS 2011 6093; 2015 4873 Ziff. III 2; 2016 1783, 3445; 2018 1093 Anhang 3 Ziff. II 1; 2020 2107 Anhang Ziff. 1]. Siehe heute: die V vom 25. Nov. 2020 über die Koordination der digitalen Transformation und die IKT-Lenkung in der Bundesverwaltung (SR 172.010.58).
-[^12]: SR 152.1
-[^13]: SR 916.408
-[^14]: Die Änderungen können unter AS 2018 4353 konsultiert werden.
-[^15]: Der ATCvet-Code (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no/ATCvet > ATCvet Index.
+[^9]: SR 916.408
+[^10]: Eingefügt durch Anhang 4 Ziff. II 3 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^11]: SR 431.01
+[^12]: SR 235.1
+[^13]: [AS 2011 6093; 2015 4873 Ziff. III 2; 2016 1783, 3445; 2018 1093 Anhang 3 Ziff. II 1; 2020 2107 Anhang Ziff. 1]. Siehe heute: die V vom 25. Nov. 2020 über die Koordination der digitalen Transformation und die IKT-Lenkung in der Bundesverwaltung (SR 172.010.58).
+[^14]: SR 152.1
+[^15]: Fassung gemäss Anhang 4 Ziff. II 3 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^16]: Die Änderungen können unter AS 2018 4353 konsultiert werden.
+[^17]: Der ATCvet-Code (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no/ATCvet > ATCvet Index.
