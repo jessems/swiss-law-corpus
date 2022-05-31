@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://zh.odat.ch/cc/730.1-091.html"
+version: "2022-06-01"
+source: "https://zh.odat.ch/cc/730.1-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22687"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -39,27 +39,35 @@ Dieses Gesetz bezweckt,
 
 <sup>2</sup> Bei der Festsetzung der Gebühren werden nach Möglichkeit die tatsächlichen Kosten und die Art des Energiebezugs berücksichtigt.
 
-# II. Energieplanung
+# II. Energiestrategie und -planung[^7]
 
-###### § 4[^3] 1. Energieplanung des Kantons – a. Zuständigkeit
+###### § 3a[^8] 1. Energiestrategie und -planung des Kantons – a. Energiestrategie
 
-<sup>1</sup> Die Energieplanung des Kantons[^1] ist Sache des Regierungsrates. Er erstattet darüber alle vier Jahre Bericht. Der Bericht untersteht der Genehmigung durch den Kantonsrat.
+<sup>1</sup> Der Regierungsrat legt dem Kantonsrat alle vier Jahre die Energiestrategie des Kantons zur Genehmigung vor. Diese enthält die Grundsätze der Energieplanung und die Ziele der mittel- und langfristigen Entwicklung der Energieversorgung und -nutzung.
+
+<sup>2</sup> Genehmigt der Kantonsrat die Energiestrategie nicht, unterbreitet ihm der Regierungsrat innert Jahresfrist eine überarbeitete Strategie.
+
+###### § 4 b. Energieplanung
+
+<sup>1</sup> Die Energieplanung des Kantons ist Sache des Regierungsrates. Er erstattet dem Kantonsrat darüber zusammen mit der Energiestrategie Bericht. Der Kantonsrat nimmt den Bericht zur Kenntnis.[^7]
 
 <sup>2</sup> Die Energieplanung ist im Bereich der Energieversorgung und -nutzung Entscheidungsgrundlage für Massnahmen der Raumplanung, Projektierung von Anlagen und Förderungsmassnahmen.
 
 <sup>3</sup> Sie dient den Gemeinden als Grundlage für ihre Energieplanung.
 
-###### § 5 b. Mitwirkung
+###### § 5 c. Mitwirkung von Gemeinden und Unternehmen
 
 Die Gemeinden und die in der Energieversorgung tätigen Unternehmen sind zur Mitwirkung an der Energieplanung verpflichtet. Sie sind rechtzeitig anzuhören und liefern, wie die Verbraucher, dem Kanton[^1] die für die Energieplanung erforderlichen Auskünfte.
 
-###### § 6 c. Inhalt
+###### § 6[^7] d. Inhalt
 
-<sup>1</sup> Die Energieplanung des Kantons[^1] enthält eine Beurteilung des künftigen Bedarfs und Angebots an Energie im Kanton. Sie legt die anzustrebende Entwicklung der Energieversorgung und -nutzung fest und bezeichnet die dazu notwendigen kantonalen[^1] Mittel und Massnahmen. Sie bestimmt, welcher Anteil der Abwärme insbesondere aus Kehrichtverbrennungs- und Abwasserreinigungsanlagen zu nutzen ist.[^7]
+<sup>1</sup> Die Energiestrategie enthält eine Beurteilung des künftigen Bedarfs und Angebots an Energie im Kanton. Sie legt die Ziele der mittel- und langfristigen Entwicklung der Energieversorgung und -nutzung fest.
 
-<sup>2</sup> Die Energieplanung berücksichtigt Energiekonzepte und Sachpläne des Bundes, der Nachbarkantone und der Gemeinden.
+<sup>2</sup> Die Energieplanung bezeichnet die zur Umsetzung der Energiestrategie notwendigen kantonalen Mittel und Massnahmen.
 
-<sup>3</sup> Die Energieplanung wird periodisch überprüft und nötigenfalls den veränderten Verhältnissen angepasst.
+<sup>3</sup> Sie bestimmt, welcher Anteil der Abwärme insbesondere aus Kehrichtverbrennungs- und Abwasserreinigungsanlagen zu nutzen ist.
+
+<sup>4</sup> Die Energieplanung berücksichtigt Energiekonzepte und Sachpläne des Bundes, der Nachbarkantone und der Gemeinden.
 
 ###### § 7[^1] 2. Energieplanung der Gemeinden
 
@@ -69,13 +77,11 @@ Die Gemeinden und die in der Energieversorgung tätigen Unternehmen sind zur Mit
 
 <sup>3</sup> Die kommunale Energieplanung unterliegt der Genehmigung der Direktion.
 
-###### § 8[^8] Effiziente Energieanwendung; Richtlinien
+###### § 8[^9]
 
-Die kantonale[^1] und die kommunale Energieplanung enthalten Richtlinien für eine effiziente Energieanwendung, die für Unternehmen gemäss § 2 Abs. 1 verbindlich sind.
+# II a. Vollzug des Stromversorgungsgesetzes[^10]
 
-# II a. Vollzug des Stromversorgungsgesetzes[^9]
-
-###### § 8a[^9] Zuteilung der Netzgebiete
+###### § 8a[^10] Zuteilung der Netzgebiete
 
 <sup>1</sup> Der Regierungsrat teilt die gesamte Fläche des Kantons in Netzgebiete auf und weist sie den Netzbetreibern zu. Diese betreiben innerhalb ihres Netzgebietes das lokale und das regionale Verteilnetz.
 
@@ -85,7 +91,7 @@ Die kantonale[^1] und die kommunale Energieplanung enthalten Richtlinien für ei
 
 <sup>4</sup> Vor der Bildung und Zuweisung der Netzgebiete werden die Netzbetreiber und die Gemeinden angehört. Die zuständige Direktion des Regierungsrates kann Pläne und weitere Unterlagen einfordern.
 
-###### § 8b[^9] Leistungsauftrag
+###### § 8b[^10] Leistungsauftrag
 
 Der Regierungsrat kann die Netzbetreiber mittels Leistungsaufträgen nach Art. 5 Abs. 1 StromVG[^5] zu Leistungen verpflichten, die folgenden Zwecken dienen:
 
@@ -94,7 +100,7 @@ Der Regierungsrat kann die Netzbetreiber mittels Leistungsaufträgen nach Art. 5
 - c. Effizienzsteigerung der Elektrizitätsverwendung,
 - d. Erbringung von Energiedienstleistungen, insbesondere zur Bereitstellung von Wärme, Kälte, Licht und mechanischer Arbeit.
 
-###### § 8c[^9] Anschlussrecht und Anschlusspflicht
+###### § 8c[^10] Anschlussrecht und Anschlusspflicht
 
 <sup>1</sup> Im zugewiesenen Gebiet ist ausschliesslich der Netzbetreiber berechtigt, Netzanschlüsse für Endverbraucher zu erstellen.
 
@@ -102,11 +108,11 @@ Der Regierungsrat kann die Netzbetreiber mittels Leistungsaufträgen nach Art. 5
 
 <sup>3</sup> Ein Netzbetreiber kann einen Endverbraucher ausserhalb seines Netzgebietes anschliessen, wenn dieser, die betroffenen Netzbetreiber und Gemeinden sowie die zuständige Direktion zustimmen.
 
-###### § 8d[^9] Angleichung unterschiedlicher Netznutzungstarife
+###### § 8d[^10] Angleichung unterschiedlicher Netznutzungstarife
 
 Der Regierungsrat kann Massnahmen gemäss Art. 14 Abs. 4 StromVG[^5] zur Angleichung unverhältnismässiger Unterschiede bei den Netznutzungstarifen beschliessen.
 
-###### § 8e[^9] Rechtsschutz
+###### § 8e[^10] Rechtsschutz
 
 <sup>1</sup> Das Verwaltungsgericht beurteilt im Klageverfahren Streitigkeiten betreffend das Anschlussrecht gemäss § 8 c Abs. 1 und 3.
 
@@ -116,7 +122,7 @@ Der Regierungsrat kann Massnahmen gemäss Art. 14 Abs. 4 StromVG[^5] zur Angleic
 
 ## 1. Energiesparmassnahmen
 
-###### § 9[^10] Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
+###### § 9[^11] Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
 
 <sup>1</sup> Neue Gebäude und Gebäudegruppen mit zentraler Wärmeversorgung für mindestens fünf Nutzeinheiten sind mit Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
 
@@ -126,13 +132,13 @@ Der Regierungsrat kann Massnahmen gemäss Art. 14 Abs. 4 StromVG[^5] zur Angleic
 
 <sup>4</sup> Gebäude und Gebäudegruppen können von der Ausrüstungs- und Abrechnungspflicht befreit werden, wenn besondere Verhältnisse es rechtfertigen.
 
-###### § 10[^11]
+###### § 10[^12]
 
-###### § 10a[^12] Höchstanteil an nichterneuerbaren Energien
+###### § 10a[^13] Höchstanteil an nichterneuerbaren Energien
 
 Neubauten müssen so ausgerüstet werden, dass höchstens 80% des zulässigen Energiebedarfs für Heizung und Warmwasser mit nichterneuerbaren Energien gedeckt werden.
 
-###### § 10b[^10] Ortsfeste elektrische Widerstandsheizungen
+###### § 10b[^11] Ortsfeste elektrische Widerstandsheizungen
 
 <sup>1</sup> Ortsfeste elektrische Widerstandsheizungen zur Gebäudebeheizung dürfen nicht
 
@@ -142,9 +148,9 @@ Neubauten müssen so ausgerüstet werden, dass höchstens 80% des zulässigen En
 
 <sup>2</sup> Notheizungen sind in begrenztem Umfang zulässig.
 
-###### § 11[^13]
+###### § 11[^14]
 
-###### § 12[^10] Heizungen im Freien und Freiluftschwimmbäder
+###### § 12[^11] Heizungen im Freien und Freiluftschwimmbäder
 
 <sup>1</sup> Heizungen im Freien dürfen nur mit erneuerbarer Energie oder nicht anders nutzbarer Abwärme betrieben werden.
 
@@ -154,11 +160,11 @@ Neubauten müssen so ausgerüstet werden, dass höchstens 80% des zulässigen En
 
 <sup>4</sup> Elektrische Wärmepumpen dürfen zur Beheizung von Freiluftbädern eingesetzt werden, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste vorhanden ist.
 
-###### § 12a[^14] Kompostierbare Abfälle
+###### § 12a[^15] Kompostierbare Abfälle
 
 Kompostierbare Abfälle, die nicht dezentral kompostiert werden können, sind unter Ausschöpfung des Energiepotenzials in zentralen Anlagen zu marktfähigen Produkten zu verwerten, soweit dies technisch möglich und wirtschaftlich ist.
 
-###### § 12b[^15] Wärmenutzung bei Elektrizitätserzeugungsanlagen
+###### § 12b[^16] Wärmenutzung bei Elektrizitätserzeugungsanlagen
 
 <sup>1</sup> Anlagen zur Notstromerzeugung dürfen ohne Nutzung der Abwärme betrieben werden. Probeläufe sind während längstens 50 Stunden pro Jahr zulässig.
 
@@ -181,19 +187,19 @@ Kompostierbare Abfälle, die nicht dezentral kompostiert werden können, sind un
 
 <sup>2</sup> Absatz 1 ist nicht anwendbar für Grossverbraucher, die sich verpflichten, individuell oder in einer Gruppe vom Regierungsrat vorgegebene Ziele für die Entwicklung des Energieverbrauchs einzuhalten. Überdies kann sie der Regierungsrat von der Einhaltung näher zu bezeichnender energietechnischer Vorschriften entbinden.
 
-###### § 13b[^15] Gebäudeenergieausweis der Kantone
+###### § 13b[^16] Gebäudeenergieausweis der Kantone
 
 Der Regierungsrat kann für bestimmte Bauten die Erstellung eines Gebäudeenergieausweises der Kantone (GEAK) verlangen.
 
-###### § 14[^16] Rechtsschutz
+###### § 14[^17] Rechtsschutz
 
 <sup>1</sup> Streitigkeiten über die Anwendung der §§ 9–13 a werden in erster Instanz durch das Baurekursgericht entschieden.
 
 <sup>2</sup> Ausgenommen sind Akte des Regierungsrates.
 
-## 2. Stromangebot aus erneuerbaren Energien[^17]
+## 2. Stromangebot aus erneuerbaren Energien[^18]
 
-###### § 14a[^17]
+###### § 14a[^18]
 
 <sup>1</sup> Die Stromlieferanten bieten den Endverbraucherinnen und Endverbrauchern im Kanton Zürich in erster Linie ein Produkt aus erneuerbaren Energien an.
 
@@ -202,17 +208,17 @@ Der Regierungsrat kann für bestimmte Bauten die Erstellung eines Gebäudeenergi
 - a. von Kehrichtverbrennungsanlagen,
 - b. mit Abwärme aus industriellen Prozessen, die nicht hauptsächlich der Energieproduktion dienen.
 
-## 3.[^18] Förderung[^14]
+## 3.[^19] Förderung[^15]
 
 ###### § 15 Gemeinden
 
 Die Gemeinden fördern die Information und die Beratung in Energiefragen.
 
-###### § 16[^8] Kanton
+###### § 16[^20] Kanton
 
 <sup>1</sup> Der Kanton[^1] kann die Energieplanung, Massnahmen zur rationellen Energienutzung und zur Nutzung von Abwärme und erneuerbaren Energien, die Ausarbeitung von Unterlagen für die Energieversorgung sowie die Information und die berufliche Weiterbildung auf den Gebieten der Energieversorgung und -nutzung fördern.
 
-<sup>2</sup> Der Kantonsrat bewilligt einen Rahmenkredit, aus dem der Regierungsrat oder die zuständige Direktion Subventionen gewähren kann[^19]
+<sup>2</sup> Der Kantonsrat bewilligt einen Rahmenkredit, aus dem der Regierungsrat oder die zuständige Direktion Subventionen gewähren kann[^21]
 
 - a. bis zur Hälfte der beitragsberechtigten Ausgaben
   - 1. an die Energieplanung der Gemeinden,
@@ -230,7 +236,7 @@ Die Gemeinden fördern die Information und die Beratung in Energiefragen.
 
 ###### § 18 Strafbestimmung
 
-<sup>1</sup> Wer vorsätzlich den Bestimmungen der §§ 9, 10 a, 10 b, 12, 13 a Abs. 1 und 14 a dieses Gesetzes, der dazugehörigen Ausführungsbestimmungen und sich darauf stützenden Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis Fr. 20 000 bestraft.[^18]
+<sup>1</sup> Wer vorsätzlich den Bestimmungen der §§ 9, 10 a, 10 b, 12, 13 a Abs. 1 und 14 a dieses Gesetzes, der dazugehörigen Ausführungsbestimmungen und sich darauf stützenden Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis Fr. 20 000 bestraft.[^19]
 
 <sup>2</sup> Bei Gewinnsucht kann Busse in unbeschränkter Höhe ausgefällt werden.
 
@@ -242,18 +248,18 @@ Die Gemeinden fördern die Information und die Beratung in Energiefragen.
 
 ###### § 19 Änderung bisherigen Rechts
 
-Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt geändert: . . .[^20]
+Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt geändert: . . .[^22]
 
 ###### § 20 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^21].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^23].
 
-# Übergangsbestimmungen[^22]
+# Übergangsbestimmungen[^24]
 
 - 1.12
-- 2. [^7] Während der Geltungsdauer des Energienutzungsbeschlusses vom 14. Dezember 1990[^23] finden die §§ 12 Abs. 2 und 13 Abs. 2 des Energiegesetzes keine Anwendung.
+- 2. [^25] Während der Geltungsdauer des Energienutzungsbeschlusses vom 14. Dezember 1990[^26] finden die §§ 12 Abs. 2 und 13 Abs. 2 des Energiegesetzes keine Anwendung.
 - 3. Bestehende lüftungstechnische Anlagen sind spätestens fünf Jahre nach Inkrafttreten dieser Gesetzesänderung mit Wärmerückgewinnungseinrichtungen auszurüsten, soweit dies im Einzelfall wirtschaftlich ist.
 
 # Übergangsbestimmung zur Änderung vom 28. Oktober 2013
@@ -268,24 +274,27 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^4]: Fassung gemäss G vom 20. September 2010 (OS 66, 55; ABl 2009, 1706). In Kraft seit 1. März 2011.
 [^5]: SR 734.7.
 [^6]: Fassung gemäss G über selbstständige Gemeindeanstalten vom 25. Oktober 2004 (OS 60, 71). In Kraft seit 1. April 2005 (OS 60, 73).
-[^7]: Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
-[^8]: Fassung gemäss G vom 26. August 2002 (OS 57, 350). In Kraft seit 1. Juni 2003 (OS 58, 115).
-[^9]: Eingefügt durch G vom 20. September 2010 (OS 66, 55; ABl 2009, 1706). In Kraft seit 1. März 2011.
-[^10]: Fassung gemäss G vom 11. Juli 2011 (OS 68, 178; ABl 2010, 371). In Kraft seit 1. Juni 2013.
-[^11]: Aufgehoben durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
-[^12]: Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
-[^13]: Aufgehoben durch G vom 11. Juli 2011 (OS 68, 178; ABl 2010, 371). In Kraft seit 1. Juni 2013.
-[^14]: Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
-[^15]: Eingefügt durch G vom 11. Juli 2011 (OS 68, 178; ABl 2010, 371). In Kraft seit 1. Juni 2013.
-[^16]: Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
-[^17]: Eingefügt durch G vom 20. Januar 2014 (OS 70, 257; ABl 2012, 960). In Kraft seit 1. Januar 2016.
-[^18]: Fassung gemäss G vom 20. Januar 2014 (OS 70, 257; ABl 2012, 960). In Kraft seit 1. Januar 2016.
-[^19]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010; (OS 66, 747ABl 2009, 172). In Kraft seit 1. Januar 2012.
-[^20]: Text siehe OS 48, 757.
-[^21]: In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
-[^22]: Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
-[^23]: Aufgehoben per 1. Januar 1999.
-[^24]: LS 700.1.
-[^25]: Aufgehoben durch G vom 2. Juli 2001 (OS 57, 51). In Kraft seit 1. Mai 2002 (OS 57, 157).
-[^26]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^27]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+[^7]: Fassung gemäss G vom 25. Oktober 2021 (OS 77, 239; ABl 2021-02-05). In Kraft seit 1. Juni 2022.
+[^8]: Eingefügt durch G vom 25. Oktober 2021 (OS 77, 239; ABl 2021-02-05). In Kraft seit 1. Juni 2022.
+[^9]: Aufgehoben durch G vom 25. Oktober 2021 (OS 77, 239; ABl 2021-02-05). In Kraft seit 1. Juni 2022.
+[^10]: Eingefügt durch G vom 20. September 2010 (OS 66, 55; ABl 2009, 1706). In Kraft seit 1. März 2011.
+[^11]: Fassung gemäss G vom 11. Juli 2011 (OS 68, 178; ABl 2010, 371). In Kraft seit 1. Juni 2013.
+[^12]: Aufgehoben durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
+[^13]: Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
+[^14]: Aufgehoben durch G vom 11. Juli 2011 (OS 68, 178; ABl 2010, 371). In Kraft seit 1. Juni 2013.
+[^15]: Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
+[^16]: Eingefügt durch G vom 11. Juli 2011 (OS 68, 178; ABl 2010, 371). In Kraft seit 1. Juni 2013.
+[^17]: Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^18]: Eingefügt durch G vom 20. Januar 2014 (OS 70, 257; ABl 2012, 960). In Kraft seit 1. Januar 2016.
+[^19]: Fassung gemäss G vom 20. Januar 2014 (OS 70, 257; ABl 2012, 960). In Kraft seit 1. Januar 2016.
+[^20]: Fassung gemäss G vom 26. August 2002 (OS 57, 350). In Kraft seit 1. Juni 2003 (OS 58, 115).
+[^21]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010; (OS 66, 747ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^22]: Text siehe OS 48, 757.
+[^23]: In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
+[^24]: Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
+[^25]: Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
+[^26]: Aufgehoben per 1. Januar 1999.
+[^27]: SR 730.
+[^28]: Aufgehoben durch G vom 2. Juli 2001 (OS 57, 51). In Kraft seit 1. Mai 2002 (OS 57, 157).
+[^29]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^30]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
