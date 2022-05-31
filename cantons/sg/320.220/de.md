@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.220"
 title: "Statut des Zentrums für Labormedizin"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.220/versions/1382/show_as_json"
+version: "2022-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.220/versions/3317/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17054"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Statut<br>des Zentrums für Labormedizin
 
 (SZL)
 
-vom 16.02.2011 (Stand 01.01.2011)
+vom 02.12.2021 (Stand 01.06.2022)
 
 Der Verwaltungsrat des Zentrums für Labormedizin
 
@@ -39,230 +39,142 @@ als Statut:[^2]
 
 <sup>1</sup> Der Verwaltungsrat ist das oberste Leitungsorgan des Zentrums.
 
-<sup>2</sup> Dem Verwaltungsrat obliegt neben den gesetzlichen Aufgaben:[^3]
+<sup>2</sup> Im Rahmen der gesetzlichen Zuständigkeiten obliegen dem Verwaltungsrat folgende Aufgabenbereiche:
 
-- a) der Erlass des Organisationsreglementes für die Geschäftsleitung;
-- b) die Verabschiedung und Koordination der strategischen Ausrichtung, der langfristigen Zielsetzungen und der Unternehmenspolitik;
-- c) die Sicherstellung des Leistungsauftrags, der Entscheid über das Leistungsangebot und die Regelung der Forschungsschwerpunkte;
-- d) die Genehmigung der operativen Unternehmenspläne, insbesondere der Finanz-, Investitions-, Personal- und Massnahmenpläne;
-- e) die Oberaufsicht über die Personalentwicklung und -führung, die Aus-, Fort- und Weiterbildung sowie das Betriebsklima;
-- f) [^4];
-- g) die Regelung der Zeichnungsberechtigung;
-- h) der Beschluss über Ausgaben und Investitionen, die gemäss Verordnung über das öffentliche Beschaffungswesen[^5] im offenen oder selektiven Verfahren zu vergeben sind;
-- i) die Wahl der Mitarbeitenden der Geschäftsstelle;
-- j) der Erlass von öffentlich-rechtlichen Verfügungen und der Entscheid über Rechtsmittel gegen Verfügungen einer Geschäftsleitung;
-- k) die Festlegung der Entschädigung der Mitglieder des Verwaltungsrates für individuelle Leistungen und für ihre Mitarbeit in Ausschüssen im Rahmen der von der Regierung festgelegten Höhe;
-- l) der Erlass eines Personalreglementes, das die Regierung genehmigt und der Entscheid über die ihm zugewiesenen Personalgeschäfte.
+- a) Strategie:
+  -  Umsetzung der Eigentümerstrategie und zugehörige Berichterstattung;
+  -  Verabschiedung und Koordination der Strategie des Zentrums;
+  -  Festlegung von Kooperationen zur wirksamen Umsetzung des Leistungsauftrags;
+- b) Leistungserbringung:
+  -  Erfüllung des Leistungsauftrags;
+  -  Erstellung des Leistungsberichts;
+  -  Entscheid über das Leistungsangebot, einschliesslich darauf ausgerichteter Kooperationen;
+  -  Festlegung der Forschungsschwerpunkte;
+  -  Qualitätssicherung;
+- c) Finanzen:
+  -  Regelung der Finanzkompetenzen, des Rechnungswesens, des Planungs- und Budgetprozesses sowie des Controllings;
+  -  Beschluss über das Budget und die Jahresrechnung;
+  -  Genehmigung der Finanz- und Investitionsplanung;
+  -  Beschlüsse über Tarife;
+- d) Personal:
+  -  Wahl Geschäftsleitung;
+  -  Aufsicht Geschäftsleitung;
+- e) Immobilien:
+  -  Regelung Immobilienkompetenzen;
+  -  Ausgestaltung Investitionsprozesse.
 
-###### Art. 3 Beizug von Personen mit beratender Stimme
+###### Art. 3 Präsidium
 
-<sup>1</sup> An der Verwaltungsratssitzung nehmen mit beratender Stimme teil:
+<sup>1</sup> Die oder der Vorsitzende des Verwaltungsrates (Verwaltungsratspräsidentin oder Verwaltungsratspräsident) leitet dessen Tätigkeit sowie dessen Sitzungen.
 
-- a) die oder der Vorsitzende der Geschäftsleitung des Zentrums. Sie oder er kann sich durch weitere Personen aus dem Zentrum begleiten lassen;
-- b) die Leiterin oder der Leiter der Geschäftsstelle des Verwaltungsrates[^6]. Sie oder er führt das Protokoll.
+<sup>2</sup> Sie oder er vertritt den Verwaltungsrat im Rahmen der Kompetenzen des Verwaltungsrates nach aussen, wenn dieser die Vertretung im Einzelfall nicht einem anderen Mitglied übertragen hat.
 
-<sup>2</sup> Der Verwaltungsratspräsident oder die Verwaltungsratspräsidentin kann bei Bedarf weitere Personen beiziehen.
-
-###### Art. 4 Auskunfts- und Einsichtsrechte
-
-<sup>1</sup> Jedes Mitglied kann bei den Sitzungen des Verwaltungsrates Auskunft über alle Angelegenheiten und Einsicht in alle Dokumente des Zentrums verlangen. Die Vorschriften über das Berufsgeheimnis[^7] bleiben vorbehalten.
-
-<sup>2</sup> Wünscht ein Mitglied ausserhalb einer Sitzung Auskunft über einzelne Geschäfte oder Einsichtnahme in Geschäftsdokumente, richtet es dieses Begehren schriftlich an die Verwaltungsratspräsidentin oder den Verwaltungsratspräsidenten. Wird das Begehren abgewiesen, kann das Mitglied das Auskunftsbegehren dem Verwaltungsrat vorlegen. Dieser entscheidet endgültig.
-
-###### Art. 5 Berichterstattung
-
-<sup>1</sup> Die Mitglieder des Verwaltungsrates sind zur Berichterstattung über wichtige Belange des Zentrums oder ausserordentliche Vorkommnisse, die das Zentrum betreffen, verpflichtet.
-
-<sup>2</sup> Die Berichterstattung erfolgt ordentlicherweise im Rahmen der Verwaltungsratssitzungen, in ausserordentlichen Fällen sofort und direkt an die Verwaltungsratspräsidentin oder den Verwaltungsratspräsidenten.
-
-###### Art. 6 Verwaltungsratspräsidium a) Aufgaben
-
-<sup>1</sup> Die Verwaltungsratspräsidentin oder der Verwaltungsratspräsident leitet die Sitzungen des Verwaltungsrates.
-
-<sup>2</sup> Für den Verwaltungsrat zeichnet die Verwaltungsratspräsidentin oder der Verwaltungsratspräsident.
-
-<sup>3</sup> Sie oder er vertritt das Zentrum im Rahmen der Kompetenzen des Verwaltungsrates nach aussen.
-
-###### Art. 7 b) Stellvertretung
+###### Art. 4 Vizepräsidium
 
 <sup>1</sup> Der Verwaltungsrat bezeichnet eine Vizepräsidentin oder einen Vizepräsidenten.
 
-<sup>2</sup> Bei Verhinderung der Präsidentin oder des Präsidenten übernimmt die Vizepräsidentin oder der Vizepräsident dessen Aufgaben.
+<sup>2</sup> Bei Verhinderung der oder des Vorsitzenden übernimmt die Vizepräsidentin oder der Vizepräsident deren oder dessen Aufgaben.
 
 <sup>3</sup> Ist auch die Vizepräsidentin oder der Vizepräsident verhindert, bestimmt der Verwaltungsrat eine befristete Stellvertretung.
 
-###### Art. 8 Ausschüsse
+###### Art. 5 Ausschüsse und Zuständigkeiten einzelner Mitglieder
 
 <sup>1</sup> Der Verwaltungsrat kann die Vorbereitung und die Ausführung seiner Beschlüsse oder die Überwachung von Geschäften Ausschüssen oder einzelnen Mitgliedern zuweisen.
 
-<sup>2</sup> Die Verwaltungsratspräsidentin oder der Verwaltungsratspräsident sorgt für eine angemessene Berichterstattung der Ausschüsse zuhanden des Verwaltungsrates.
+###### Art. 6 Zeichnungsberechtigung
 
-###### Art. 9 Finanzierung
-
-<sup>1</sup> Der Verwaltungsrat regelt die Finanzierung der Aufwendungen aus der Tätigkeit der Organe und der unterstützenden Gremien.
+<sup>1</sup> Für den Verwaltungsrat zeichnet die Verwaltungsratspräsidentin oder der Verwaltungsratspräsident, im Verhinderungsfall die Vizepräsidentin oder der Vizepräsident, kollektiv zu zweien mit einem anderen Mitglied des Verwaltungsrates.
 
 ## (2.2.) 2. Geschäftsleitung
 
-###### Art. 10 Organisationsreglement
+###### Art. 7 Zusammensetzung
 
-<sup>1</sup> Die Zusammensetzung der Geschäftsleitung, ihr Vorsitz und die Stellvertretung der oder des Vorsitzenden sowie der einzelnen Mitglieder werden im Organisationsreglement festgehalten.
+<sup>1</sup> Die Zusammensetzung der Geschäftsleitung, ihr Vorsitz und die Stellvertretung der oder des Vorsitzenden sowie deren einzelnen Mitglieder werden im Geschäfts- und Organisationsreglement festgehalten.
 
-###### Art. 11 Aufgaben
+###### Art. 8 Aufgaben
 
-<sup>1</sup> Der Geschäftsleitung obliegt die operative Führung der Geschäfte und die Vertretung des Zentrums nach aussen im Rahmen ihrer Kompetenzen, unter Vorbehalt der Vertretungsbefugnisse des Verwaltungsrates.
+<sup>1</sup> Der Geschäftsleitung obliegt im Rahmen von Art. 6 GZL und der Vorgaben des Verwaltungsrates die operative Führung der Geschäfte.
 
-<sup>2</sup> Der Geschäftsleitung obliegt neben den gesetzlichen[^8] Aufgaben namentlich:
+<sup>2</sup> Sie hat ein Vorbereitungs- und Antragsrecht bei den dem Verwaltungsrat nach Art. 2 Abs. 2 dieses Erlasses vorbehaltenen Aufgaben.
 
-- a) die Ausarbeitung der Unternehmenspläne, insbesondere der Finanz-, Investitions-, Personal- und Massnahmenpläne zuhanden des Verwaltungsrates;
-- b) die Gewährleistung der Vorgaben des Verwaltungsrates über das interne Controlling und die Qualitätssicherung;
-- c) der Beschluss über neue Ausgaben und Investitionen, die gemäss der Verordnung über das öffentliche Beschaffungswesen[^9] im freihändigen Verfahren oder im Einladungsverfahren vergeben werden können oder nicht der Ausschreibung unterliegen;
-- d) der Erlass eines Datenschutzkonzeptes.
+<sup>3</sup> Die Geschäftsleitung erfüllt nach Art. 6 Bst. d GZL zudem alle weiteren Aufgaben, die nicht dem Verwaltungsrat zugewiesen sind.
 
-###### Art. 12 Zeichnungsberechtigung
+###### Art. 9 Vertragskompetenzen und Vertretungsbefugnisse
+
+<sup>1</sup> Die Geschäftsleitung schliesst nach Massgabe von Art. 5 Bst. k GZL Vereinbarungen mit Dritten ab, welche die Umsetzung von operativen Geschäften im Zuständigkeitsbereich der Geschäftsleitung betreffen. Der Abschluss übriger Vereinbarungen, insbesondere betreffend Tarife oder solcher von strategischer Bedeutung oder politischer Tragweite, bleibt dem Verwaltungsrat vorbehalten.
+
+<sup>2</sup> Die Geschäftsleitung vertritt das Zentrum im Rahmen ihrer Befugnisse nach aussen, unter Vorbehalt der Vertretungsbefugnisse des Verwaltungsrates.
+
+###### Art. 10 Zeichnungsberechtigung
 
 <sup>1</sup> Für die Geschäftsleitung zeichnen die oder der Vorsitzende zusammen mit einem anderen Mitglied der Geschäftsleitung kollektiv zu zweien.
 
 ## (2.3.) 3. Revisionsstelle
 
-###### Art. 13 Kantonale Finanzkontrolle
+###### Art. 11 Kantonale Finanzkontrolle
 
-<sup>1</sup> Revisionsstelle ist die Finanzkontrolle des Kantons St.Gallen.[^10]
+<sup>1</sup> Revisionsstelle ist die Finanzkontrolle des Kantons St.Gallen.[^3]
 
-<sup>2</sup> Sie erfüllt ihre Aufgaben nach den Bestimmungen des Staatsverwaltungsgesetzes vom 16. Juni 1994.[^11]
+# (3.) III. Gemeinsame Bestimmungen
 
-## (2.4.) 4. Gemeinsame Bestimmungen
+###### Art. 12 Geschäfts- und Organisationsreglement
 
-### (2.4.1.) a) Sitzungsordnung[^12]
+<sup>1</sup> Der Verwaltungsrat erlässt für den Verwaltungsrat, seine Ausschüsse und die Geschäftsleitung ein Geschäfts- und Organisationsreglement.
 
-###### Art. 14 Einberufung einer Sitzung
+<sup>2</sup> Es enthält unter Vorbehalt besonderer Bestimmungen dieses Erlasses insbesondere Bestimmungen:
 
-<sup>1</sup> Die Organe werden von ihrer oder ihrem Vorsitzenden einberufen.
+- a) als Geschäftsordnung des Verwaltungsrates über:
+  -  Weisungs-, Auskunfts- und Einsichtsrechte der Mitglieder des Verwaltungsrates;
+  -  den Beizug von Personen mit beratender Stimme und von externen Fachpersonen;
+  -  die Zusammensetzung, Aufgaben und Kompetenzen der Ausschüsse;
+  -  die Organisation einer Geschäftsstelle;
+- b) zur Geschäftsleitung betreffend:
+  -  Zusammensetzung und Wahlverfahren;
+  -  Vorsitz und Stellvertretung;
+  -  Einzelheiten der Aufgaben nach Art. 8 dieses Erlasses;
+- c) für beide Organe und ihre Gremien insbesondere über:
+  -  Information und Kommunikation;
+  -  Sitzungseinberufung, Sitzungsordnung und Protokollierung;
+  -  Beschlussfassung, Präsidialverfügungen und Verfahren für Zirkulationsbeschlüsse.
 
-<sup>2</sup> Jedes Mitglied kann bei der oder dem Vorsitzenden die Einberufung einer Sitzung beantragen.
+###### Art. 13 Ausstand
 
-<sup>3</sup> Verlangen mindestens drei Mitglieder schriftlich und begründet die Einberufung einer Sitzung, wird diese innerhalb von zwei Wochen durchgeführt.
+<sup>1</sup> Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^4] über den Ausstand werden sachgemäss angewendet.
 
-###### Art. 15 Einladungen zur Sitzung
+###### Art. 14 Austritte
 
-<sup>1</sup> Die Einladungen zu einer Sitzung werden mindestens zehn Tage vor dem Sitzungstermin allen Mitgliedern schriftlich bekannt gegeben, unter Angabe von Datum, Zeit und Ort sowie der zur Behandlung kommenden Geschäfte.
-
-<sup>2</sup> Findet eine Sitzung ohne Einhaltung dieser Vorschriften statt, können rechtsgültige Beschlüsse nur gefasst werden, wenn alle Mitglieder schriftlich ihr Einverständnis dazu erklärt haben.
-
-###### Art. 16 Beschlussfassung
-
-<sup>1</sup> Das Organ ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
-
-<sup>2</sup> Beschlüsse der Organe werden mit der Mehrheit der abgegebenen Stimmen gefasst. Bei Stimmengleichheit zählt die Stimme der oder des Vorsitzenden doppelt. Leere und ungültige Stimmen werden bei der Berechnung des Mehrs nicht berücksichtigt.
-
-<sup>3</sup> Das Organ kann auf Anordnung der oder des Vorsitzenden Beschlüsse auf dem Zirkularweg fassen. Verlangt ein Mitglied die Einberufung einer Sitzung, so ist der Beschluss nicht zustande gekommen. Das Geschäft wird in einer Sitzung behandelt.
-
-###### Art. 17 Präsidialverfügung
-
-<sup>1</sup> In Fällen, die keinen Aufschub gestatten und in denen die Gesamtbehörde nicht rechtzeitig einberufen werden kann, verfügt die oder der Vorsitzende an deren Stelle.
-
-<sup>2</sup> Sie oder er hat in der nächsten Sitzung des Organs darüber zu berichten.
-
-###### Art. 18 Ausstand
-
-<sup>1</sup> Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^13] über den Ausstand werden sachgemäss angewendet.
-
-###### Art. 19 Protokoll
-
-<sup>1</sup> Über die Verhandlungen und Beschlüsse wird ein Protokoll geführt.
-
-<sup>2</sup> Das Protokoll wird von der oder dem Vorsitzenden und von der Protokollführerin oder dem Protokollführer unterzeichnet.
-
-###### Art. 20 Austritte
-
-<sup>1</sup> Austretende Mitglieder geben auf das Datum ihres Ausscheidens hin sämtliche sich in ihrem Besitz befindlichen Geschäftsunterlagen dem Zentrum zurück.
+<sup>1</sup> Austretende Mitglieder des Verwaltungsrates und der Geschäftsleitung geben auf das Datum ihres Ausscheidens hin sämtliche sich in ihrem Besitz befindlichen Geschäftsunterlagen dem Zentrum zurück.
 
 <sup>2</sup> Sie bewahren Dritten gegenüber auch nach ihrem Austritt Stillschweigen über die während ihrer Amtsausübung erlangten Kenntnisse.
 
-### (2.4.2.) b) Bekanntmachungen
+###### Art. 15 Amtliche Bekanntmachungen
 
-###### Art. 21 Öffentliche Bekanntmachungen
+<sup>1</sup> Publikationsorgan des Zentrums für amtliche Bekanntmachungen ist das Amtsblatt des Kantons St.Gallen und für öffentliche Beschaffungen soweit vorgeschrieben zusätzlich das Informationssystem über das öffentliche Beschaffungswesen in der Schweiz (SIMAP)[^5].
 
-<sup>1</sup> Publikationsorgan des Zentrums für öffentliche Bekanntmachungen ist das Amtsblatt des Kantons St.Gallen und für öffentliche Beschaffungen soweit vorgeschrieben zusätzlich das SIMAP.[^14]
+###### Art. 16 Weitere Bekanntmachungen
 
-###### Art. 22 Weitere Bekanntmachungen
-
-<sup>1</sup> Auf der Internetseite des Zentrums werden namentlich veröffentlicht:
+<sup>1</sup> Auf der Internetseite des Zentrums werden insbesondere veröffentlicht:
 
 - a) das Statut;
-- b) das Vademecum.
+- b) das Vademecum;
+- c) die weiteren Tarife.
 
-# (3.) III. Unterstützende Gremien
-
-## (3.1.) 1. Geschäftsstelle des Verwaltungsrates
-
-###### Art. 23 Wahl
-
-<sup>1</sup> Der Verwaltungsrat führt eine Geschäftsstelle.
-
-<sup>2</sup> Er wählt für die Geschäftsstelle eine Leiterin oder einen Leiter.
-
-<sup>3</sup> Er wählt die weiteren Mitarbeiter nach Rücksprache mit der Leiterin oder dem Leiter der Geschäftsstelle.
-
-###### Art. 24 Aufgaben
-
-<sup>1</sup> Die Leiterin oder der Leiter der Geschäftsstelle ist Sekretärin oder Sekretär des Verwaltungsrates.
-
-<sup>2</sup> Die Geschäftsstelle:
-
-- a) bereitet die Sitzungen des Verwaltungsrates vor;
-- b) führt das Protokoll bei den Sitzungen;
-- c) sorgt für die interne Kommunikation der Beschlüsse.
-
-<sup>3</sup> Der Verwaltungsrat kann der Geschäftsstelle weitere Aufgaben übertragen.
-
-## (3.2.) 2. Beiräte
-
-###### Art. 25 Wahl
-
-<sup>1</sup> Der Verwaltungsrat kann einen labormedizinischen Beirat sowie weitere Beiräte wählen.
-
-###### Art. 26 Aufgaben
-
-<sup>1</sup> Die Beiräte können vom Verwaltungsrat namentlich für fachliche, technische oder organisatorische Fragestellungen beigezogen werden.
-
-<sup>2</sup> Ihnen kommen keine Entscheidungskompetenzen oder Weisungsbefugnisse zu.
-
-###### Art. 27 Organisation
-
-<sup>1</sup> Der Verwaltungsrat regelt die Organisation der Beiräte durch Reglement.
-
-# (4.) IV. Schlussbestimmung
-
-###### Art. 28 Vollzugsbeginn
-
-<sup>1</sup> Dieses Statut wird nach Genehmigung der Regierung[^15] angewendet.
-
-nGS 47–45
+nGS 2022-002
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 47–45 | 16.02.2011 | 01.01.2011 |
+| Erlass | Grunderlass | 2022-002 | 02.12.2021 | 01.06.2022 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 16.02.2011 | 01.01.2011 | Erlass | Grunderlass | 47–45 |
+| 02.12.2021 | 01.06.2022 | Erlass | Grunderlass | 2022-002 |
 
-[^1]: sGS 320.22.
-[^2]: Abgekürzt SZL. Von der Regierung genehmigt am 29. März 2011; in Vollzug ab 1. Januar 2011.
-[^3]: Art. 5 des G über das Zentrum für Labormedizin, sGS 320.22.
-[^4]: Abweichung zwischen der vom Verwaltungsrat verabschiedeten und der von der Regierung genehmigten Version. Der ursprüngliche Inhalt von Bst. f (die Oberaufsicht über das Betriebsklima) wurde in Bst. e eingefügt.
-[^5]: sGS 841.11.
-[^6]: Siehe Art. 23 dieses Statuts.
-[^7]: Art. 321 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, SR 311.0.
-[^8]: Art. 6 des G über das Zentrum für Labormedizin, sGS 320.22.
-[^9]: sGS 841.11.
-[^10]: Art. 7 des G über das Zentrum für Labormedizin, sGS 320.22.
-[^11]: sGS 140.1.
-[^12]: Auf die Revisionsstelle sind diese Bestimmungen nicht anwendbar.
-[^13]: sGS 951.1.
-[^14]: Art. 17 und 36 der V über das öffentliche Beschaffungswesen, sGS 841.11.
-[^15]: vom 29. März 2011.
+[^1]: sGS 320.22; abgekürzt GZL.
+[^2]: Abgekürzt SZL. In Vollzug ab 1. Juni 2022.
+[^3]: Art. 7 GZL.
+[^4]: sGS 951.1.
+[^5]: Art. 17 und 36 der Verordnung über das öffentliche Beschaffungswesen, sGS 841.11.
