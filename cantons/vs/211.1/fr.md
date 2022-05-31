@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2020-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.1/versions/2661/show_as_json"
+version: "2022-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.1/versions/2962/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18982"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application du code civil suisse
 
 (LACC)
 
-du 24.03.1998 (état 01.07.2020)
+du 24.03.1998 (état 01.06.2022)
 
 Le Grand Conseil du canton du Valais
 
@@ -2078,6 +2078,18 @@ Pour fixer ces parts, le conservateur tiendra compte des parties du bâtiment so
 
 <sup>2</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi simultanément au code de procédure civile.
 
+# T1 Disposition transitoire de la modification du 17.12.2020 \*
+
+###### Art. T1-1 \* Personnel
+
+<sup>1</sup> Les fonctions au sein des autorités de protection cantonales sont pourvues par une mise au concours.
+
+<sup>2</sup> La priorité est donnée au personnel des autorités de protection communales/intercommunales, pour autant que les intéressés satisfassent aux exigences du poste.
+
+<sup>2<sup>bis</sup></sup> Lors du premier engagement, les personnes ne bénéficiant pas de la formation requise peuvent en dérogation aux articles 14 alinéa 1 et 14a alinéa 1 lettre a de la présente loi être engagées en qualité de président de l’autorité jusqu’à l'âge légal de la retraite AVS, pour autant qu’elles bénéficient d’au moins 5 ans d’expérience utile à la fonction.
+
+<sup>3</sup> Le personnel des autorités de protection communales/intercommunales n’a pas un droit à être engagé.
+
 RCV RO/AGS 1998 f 27, 356 | d 28
 
 # Tableau des modifications par date de décision
@@ -2325,6 +2337,8 @@ RCV RO/AGS 1998 f 27, 356 | d 28
 | 12.12.2019 | 01.07.2020 | Art. 112 al. 4, b) | modifié | RO/AGS 2020-041, 2020-042 |
 | 12.12.2019 | 01.07.2020 | Art. 112 al. 4, g) | modifié | RO/AGS 2020-041, 2020-042 |
 | 12.12.2019 | 01.07.2020 | Art. 114 al. 1, a) | modifié | RO/AGS 2020-041, 2020-042 |
+| 17.12.2020 | 01.06.2022 | Titre T1 | introduit | RO/AGS 2021-123, 2021-124 |
+| 17.12.2020 | 01.06.2022 | Art. T1-1 | introduit | RO/AGS 2021-123, 2021-124 |
 
 # Tableau des modifications par disposition
 
@@ -2571,3 +2585,5 @@ RCV RO/AGS 1998 f 27, 356 | d 28
 | Art. 210 al. 3 | 15.09.2011 | 01.01.2012 | introduit | BO/Abl. 38/2011, 52/2011 |
 | Art. 214a | 11.02.2009 | 01.01.2013 | introduit | BO/Abl. 13/2009, 26/2010 |
 | Art. 215 al. 1, a) | 13.11.1998 | 01.10.2000 | modifié | BO/Abl. 5/1999, 39/2000 |
+| Titre T1 | 17.12.2020 | 01.06.2022 | introduit | RO/AGS 2021-123, 2021-124 |
+| Art. T1-1 | 17.12.2020 | 01.06.2022 | introduit | RO/AGS 2021-123, 2021-124 |
