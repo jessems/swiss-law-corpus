@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/150"
 title: "Ordonnance du 1<sup>er</sup> mars 2006 concernant la navigation militaire (ONM)"
 short: "ONM"
 lang: "fr"
-version: "2016-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/150/20160215/fr/xml/fedlex-data-admin-ch-eli-cc-2006-150-20160215-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/150/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2006-150-20220601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>concernant la navigation militaire
 
 (ONM)
 
-du 1<sup>er</sup> mars 2006 (Etat le 15 février 2016)
+du 1<sup>er</sup> mars 2006 (Etat le 1<sup>er</sup> juin 2022)
 
 Le Conseil fédéral suisse,
 
-vu les art. 27, al. 4, et 56, al. 1, de la loi fédérale du 3 octobre 1975 <br>sur la navigation intérieure (LNI)[^1],<br>vu l’art. 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire[^2],
+vu les art. 27, al. 4, et 56, al. 2<sup>bis</sup>, de la loi fédérale du 3 octobre 1975 <br>sur la navigation intérieure (LNI)[^1],<br>vu l’art. 150, al. 1, de la loi du 3 février 1995 sur l’armée[^2],[^3]
 
 arrête:
 
@@ -32,7 +32,7 @@ La présente ordonnance règle pour la navigation militaire les exceptions aux r
 
 ###### Art. 2 Champ d’application
 
-<sup>1</sup> La présente ordonnance s’applique à l’utilisation de bateaux militaires, de véhicules amphibies militaires et d’autres moyens militaires amphibies et d’immersion dans le cadre d’activités militaires de service, prémilitaires et hors du service sur des eaux publiques à l’intérieur des limites territoriales ou du domaine d’exécution suisse.
+<sup>1</sup> La présente ordonnance s’applique à l’utilisation de bateaux militaires, de véhicules amphibies militaires et d’autres moyens militaires amphibies et d’immersion dans le cadre d’activités militaires, prémilitaires et hors du service sur les voies navigables suisses, y compris celles qui sont frontalières.[^4]
 
 <sup>2</sup> Au surplus, les prescriptions concernant la navigation civile sont applicables.
 
@@ -40,9 +40,9 @@ La présente ordonnance règle pour la navigation militaire les exceptions aux r
 
 Au sens de la présente ordonnance, on entend par:
 
-- a.[^3] bateaux militaires: les bateaux qui ont été achetés, loués, pris en leasing, empruntés ou réquisitionnés pour l’armée;
+- a.[^5] bateaux militaires: les bateaux qui ont été achetés, loués, pris en leasing, empruntés ou réquisitionnés pour l’armée;
 - b. conducteurs de bateaux militaires: toute personne possédant un permis militaire pour conducteurs de bateaux qu’elle utilise dans le cadre d’une activité militaire de service ou hors du service;
-- c.[^4] permis de conduire civil pour conducteurs de bateaux: le permis de conduire cantonal ou fédéral pour conducteurs de bateaux.
+- c.[^6] permis de conduire civil pour conducteurs de bateaux: le permis de conduire cantonal ou fédéral pour conducteurs de bateaux.
 
 ###### Art. 4 Compétence
 
@@ -52,17 +52,17 @@ L’Office de la circulation routière et de la navigation de l’armée (OCRNA)
 
 - a. la surveillance de l’application de la présente ordonnance au sein du Département de la défense, la protection de la population et des sports (DDPS);
 - b. la réception par type, l’immatriculation et le contrôle périodique des bateaux militaires;
-- c.[^5] l’admission des conducteurs de bateaux militaires et des experts militaires aux examens;
-- d.[^6] l’octroi et le retrait du permis de navigation militaire, du permis de conduire militaire pour conducteurs de bateaux et du permis pour experts militaires aux examens;
+- c.[^7] l’admission des conducteurs de bateaux militaires et des experts militaires aux examens;
+- d.[^8] l’octroi et le retrait du permis de navigation militaire, du permis de conduire militaire pour conducteurs de bateaux et du permis pour experts militaires aux examens;
 - e. la représentation du DDPS en tant qu’office de la navigation auprès de l’Association des services de la navigation et de l’Office fédéral des transports (OFT);
-- f.[^7] la délivrance des patentes radar officielles et des autorisations officielles de naviguer au radar.
+- f.[^9] la délivrance des patentes radar officielles et des autorisations officielles de naviguer au radar.
 
 <sup>2</sup>
 
-La Formation d’application du génie et du sauvetage de l’armée suisse est compétente pour:[^8]
+La Formation d’application génie/sauvetage/NBC de l’armée est compétente pour:[^10]
 
 - a. la formation et la formation continue des conducteurs de bateaux militaires;
-- b.[^9] la mise à disposition du personnel spécialisé requis pour la formation et l’examen ainsi que des experts aux examens conformément aux directives de l’OCRNA;
+- b.[^11] la mise à disposition du personnel spécialisé requis pour la formation et l’examen ainsi que des experts aux examens conformément aux directives de l’OCRNA;
 - c. les conseils spécialisés et le contrôle dans le cadre des activités prémilitaires et des activités militaires hors du service.
 
 <sup>3</sup>
@@ -81,7 +81,7 @@ L’armasuisse est compétent pour:
 
 <sup>5</sup> Le commandant de troupe responsable garantit l’application de la présente ordonnance et des prescriptions civiles dans le cadre des activités militaires de service.
 
-<sup>5bis</sup> La formation militaire responsable garantit l’application de la présente ordonnance et des prescriptions civiles dans le cadre des activités prémilitaires et des activités militaires hors du service.[^10]
+<sup>5bis</sup> La formation militaire responsable garantit l’application de la présente ordonnance et des prescriptions civiles dans le cadre des activités prémilitaires et des activités militaires hors du service.[^12]
 
 <sup>6</sup>
 
@@ -107,13 +107,13 @@ Sont dispensés de l’obligation d’immatriculer:
 - a. les bacs;
 - b. les éléments de ponts automoteurs;
 - c. les appareils à sonnette sur les plates-formes flottantes;
-- d.[^11] les embarcations propulsées par un moteur qui, sous la surface, tractent une ou plusieurs personnes équipées d’appareils de plongée (scooters de plongée).
+- d.[^13] les embarcations propulsées par un moteur qui, sous la surface, tractent une ou plusieurs personnes équipées d’appareils de plongée (scooters de plongée).
 
 ###### Art. 7 Permis
 
 <sup>1</sup> L’OCRNA peut renoncer à inscrire le numéro de moteur des bateaux motorisés dans le permis de navigation si des raisons logistiques l’exigent.
 
-<sup>1bis</sup> Les nacelles de traversée circulent sans permis de navigation. Ces derniers sont conservés au centre logistique de l’armée compétent.[^12]
+<sup>1bis</sup> Les nacelles de traversée circulent sans permis de navigation. Ces derniers sont conservés au centre logistique de l’armée compétent.[^14]
 
 <sup>2</sup> La limite de charge autorisée des bateaux militaires est fixée en unité de poids ou en nombre de personnes. Une personne équipée équivaut à un poids de 100 kg.
 
@@ -131,52 +131,52 @@ Sont dispensés de l’obligation d’immatriculer:
 
 Les civils ne sont pas autorisés à prendre place à bord de bateaux militaires. Font exception les personnes civiles qui:
 
-- a. participent à un exercice militaire, à une activité de service de la troupe ou à une manifestation militaire hors du service;
-- b. doivent être transportées en qualité de visiteurs lors d’un exercice militaire, d’une journée portes ouvertes, d’une remise de drapeau ou d’étendard, d’une cérémonie de promotion ou d’une manifestation militaire hors du service;
-- c. assistent à des visites guidées militaires ou doivent être transportées dans le cadre d’engagements de la troupe autorisés selon l’ordonnance du 21 août 2013 concernant l’appui d’activités civiles et d’activités hors du service avec des moyens militaires[^13];
+- a.[^15] participent à un exercice militaire, à une activité de service de la troupe, à une manifestation prémilitaire ou à une manifestation militaire hors du service;
+- b.[^16] doivent être transportées en qualité de visiteurs lors d’un exercice militaire, d’une journée portes ouvertes, d’une remise de drapeau ou d’étendard, d’une cérémonie de promotion, d’une manifestation prémilitaire ou d’une manifestation militaire hors du service;
+- c. assistent à des visites guidées militaires ou doivent être transportées dans le cadre d’engagements de la troupe autorisés selon l’ordonnance du 21 août 2013 concernant l’appui d’activités civiles et d’activités hors du service avec des moyens militaires[^17];
 - d. doivent être transportées pour d’autres raisons inhérentes au service ou pour des raisons d’ordre militaire;
-- e. sont transportées en cas d’urgence ou pour porter secours.[^14]
+- e. sont transportées en cas d’urgence ou pour porter secours.[^18]
 
 # Section 3 Conduite de bateaux militaires
 
 ###### Art. 10 Instruction
 
-<sup>1</sup> Les militaires et les jeunes pontonniers auxquels on prévoit de confier la conduite de bateaux militaires sont formés en qualité de conducteurs de bateaux militaires dans des écoles et lors de cours militaires ainsi que durant des cours organisés à l’occasion d’activités préliminaires.
+<sup>1</sup> Les militaires et les participants aux cours de pontonniers auxquels on prévoit de confier la conduite de bateaux militaires sont formés en qualité de conducteurs de bateaux militaires dans des écoles et lors de cours militaires ainsi que durant des cours d’instruction prémilitaire.[^19]
 
 <sup>2</sup> L’enseignement spécialisé leur est dispensé par le personnel spécialisé. Il peut être donné, en partie, de façon collective.
 
 ###### Art. 11 Examen
 
-<sup>1</sup> Les aspirants conducteurs de bateaux militaires passent les examens devant des experts militaires aux examens.[^15]
+<sup>1</sup> Les aspirants conducteurs de bateaux militaires passent les examens devant des experts militaires aux examens.[^20]
 
 <sup>2</sup> Les examens se déroulent selon le règlement applicable aux examens civils. Ils peuvent aussi porter sur certains aspects techniques particuliers des bateaux militaires.
 
-###### Art. 12[^16] Permis
+###### Art. 12[^21] Permis
 
 <sup>1</sup> Toute personne qui conduit des bateaux militaires pendant le service militaire ou lors d’activités militaires hors du service doit être détentrice d’un permis de conduire militaire pour conducteurs de bateaux.
 
-<sup>2</sup> Les militaires obtiennent le permis de conduire militaire pour conducteurs de bateaux s’ils réussissent l’examen et satisfont aux exigences physiques, intellectuelles et militaires leur permettant de conduire un bateau en toute sécurité.
+<sup>2</sup> Les militaires et les personnes qui ont suivi les cours de pontonniers obtiennent le permis de conduire militaire pour conducteurs de bateaux s’ils réussissent l’examen et satisfont aux exigences physiques, intellectuelles et militaires leur permettant de conduire un bateau en toute sécurité.[^22]
 
-<sup>3</sup> Un permis de conduire militaire pour conducteurs de bateaux n’est pas nécessaire pour le personnel militaire et les moniteurs de conduite qui conduisent des bateaux militaires pendant le service militaire ou lors d’activités militaires hors du service avec un permis de conduire civil de la catégorie de permis correspondante.
+<sup>3</sup> Un permis de conduire militaire pour conducteurs de bateaux n’est pas nécessaire pour le personnel militaire et les enseignants spécialisés qui conduisent des bateaux militaires durant le service militaire, pendant leurs activités professionnelles ou lors d’activités militaires hors du service avec un permis de conduire fédéral de la catégorie correspondante.[^23]
 
 <sup>4</sup> Les personnes auxquelles le permis de conduire civil pour conducteurs de bateaux a été retiré ne sont pas autorisées à conduire des bateaux pendant le service militaire ou lors d’activités militaires hors du service.
 
-<sup>5</sup> Pour les membres de la police, le permis de conduire cantonal de la catégorie correspondante est suffisant pour accomplir leurs activités de service. A l’issue de la formation complémentaire, le commandement de la Formation d’application du génie et du sauvetage délivre l’autorisation de conduire pour une durée de cinq ans.
+<sup>5</sup> Les membres de la police, des corps de sapeurs-pompiers et des services sanitaires n’ont pas besoin d’un permis de conduire militaire pour conducteurs de bateaux lorsqu’ils conduisent des bateaux militaires avec un permis de conduire cantonal de la catégorie correspondante pendant leurs activités professionnelles. À l’issue de la formation complémentaire, le commandement de la Formation d’application génie/sauvetage/NBC leur délivre l’autorisation de conduire des bateaux militaires pour une durée de cinq ans au plus.[^24]
 
 ###### Art. 13 Catégories
 
 <sup>1</sup>
 
-Le permis de conduire militaire pour conducteurs de bateaux est délivré pour les catégories suivantes:[^17]
+Le permis de conduire militaire pour conducteurs de bateaux est délivré pour les catégories suivantes:[^25]
 
 - a. Catégorie I: Bateaux avec moteur hors-bord;
 - b. Catégorie II: Bateaux d’une longueur ne dépassant pas 15 m dont le moteur est installé dans un compartiment pour machines;
 - c. Catégorie III: Bateaux d’une longueur supérieure à 15 m dont le moteur est installé dans un compartiment pour machines;
 - d. Catégorie IV: Bacs du génie;
 - e. Catégorie V: Bateau d’un genre de construction particulier;
-- f.[^18] …
+- f.[^26] …
 
-<sup>1bis</sup> La conduite de bateaux au radar suppose l’obtention d’une patente radar officielle. Celle-ci est établie comme un permis de la catégorie VI supplémentaire.[^19]
+<sup>1bis</sup> La conduite de bateaux au radar suppose l’obtention d’une patente radar officielle. Celle-ci est établie comme un permis de la catégorie VI supplémentaire.[^27]
 
 <sup>2</sup> L’OCRNA peut diviser les catégories et élargir ou restreindre l’autorisation de conduire à un type de bateau particulier.
 
@@ -189,21 +189,45 @@ Le permis de conduire militaire pour conducteurs de bateaux est délivré pour l
 Il retire au militaire le permis de conduire militaire pour conducteurs de bateaux:
 
 - a. lorsqu’un motif prévu par les art. 19 à 21 LNI le justifie;
-- b. lorsque l’autorisation de conduire militaire lui a été retirée conformément à l’art. 38 de l’ordonnance du 11 février 2004 sur la circulation militaire (OCM)[^20];
+- b. lorsque l’autorisation de conduire militaire lui a été retirée conformément à l’art. 38 de l’ordonnance du 11 février 2004 sur la circulation militaire (OCM)[^28];
 - c. lorsqu’il ne satisfait plus aux exigences imposées aux conducteurs de bateaux militaires;
 - d. lorsqu’il enfreint les prescriptions militaires relatives à la consommation d’alcool ou de stupéfiants;
 - e. lorsqu’il ne satisfait plus aux exigences ou aux conditions d’octroi du permis de conduire civil ou militaire pour conducteurs de bateaux;
-- f. lorsqu’il ne satisfait plus aux exigences médicales.[^21]
+- f. lorsqu’il ne satisfait plus aux exigences médicales.[^29]
 
-<sup>3</sup> Le permis de conduire militaire pour conducteurs de bateaux est retiré pour toutes les catégories. Le retrait de ce permis peut faire l’objet d’une plainte de service.[^22]
+<sup>3</sup> Le permis de conduire militaire pour conducteurs de bateaux est retiré pour toutes les catégories. Le retrait de ce permis peut faire l’objet d’une plainte de service.[^30]
+
+###### Art. 14a[^31] Aptitude à conduire
+
+<sup>1</sup> Il incombe à toute personne qui conduit un bateau militaire d’être apte à la conduite. Elle est tenue d’informer son supérieur de tout ce qui pourrait entraver ou rendre impossible la conduite. Elle est dans tous les cas réputée inapte à la conduite lorsqu’elle contrevient aux prescriptions de l’art. 14*b*.
+
+<sup>2</sup> Les supérieurs surveillent l’aptitude à conduire des conducteurs de bateaux.
+
+<sup>3</sup> L’aptitude à conduire du personnel militaire et des enseignants spécialisés qui conduisent des bateaux militaires durant leurs activités professionnelles est régie par la législation civile sur la navigation. L’art. 14b ne s’applique pas.
+
+###### Art. 14b[^32] Consommation d’alcool et de stupéfiants
+
+<sup>1</sup> Toute personne qui sait ou qui, compte tenu des circonstances, peut savoir qu’elle devra conduire un bateau militaire durant un service militaire, une activité prémilitaire ou une activité militaire hors du service ne doit consommer aucune boisson alcoolisée pendant les six heures qui précèdent le début de la course.
+
+<sup>2</sup> Elle ne doit en aucun cas conduire un bateau militaire si elle présente une concentration d’alcool dans l’air expiré de 0,05 mg/l ou plus ou un taux d’alcool dans le sang de 0,10 ‰ ou plus, ou si elle a une quantité d’alcool dans l’organisme entraînant ce taux d’alcool dans le sang.
+
+<sup>3</sup> Elle est dans tous les cas réputée inapte à la conduite lorsqu’elle a consommé des stupéfiants.
+
+<sup>4</sup> Le conducteur de bateaux doit immédiatement annoncer au médecin de troupe toute consommation de médicaments ou d’autres substances susceptibles d’entraver l’aptitude à conduire, et informer son supérieur de la diminution de son aptitude à conduire. Dans ce cas, il ne doit pas être engagé pour conduire des bateaux.
+
+###### Art. 14c[^33] Procédure
+
+<sup>1</sup> Les autorités militaires compétentes constatent la violation de l’interdiction de consommer de l’alcool conformément à la législation civile sur la navigation.
+
+<sup>2</sup> Si le contrôle de l’alcool dans l’air expiré est effectué au moyen d’un éthylotest conformément à l’art. 40*c* de l’ordonnance du 8 novembre 1978 sur la navigation intérieure[^34], la violation de l’interdiction de consommer de l’alcool est avérée lorsque le résultat inférieur des deux mesures correspond à une concentration d’alcool dans l’air expiré de 0,05 mg/l ou plus, mais de moins de 0,40 mg/l, et que le conducteur de bateaux reconnaît cette valeur par sa signature.
 
 ###### Art. 15 Permis cantonaux
 
 <sup>1</sup> Sur demande, le canton de domicile délivre au titulaire d’un permis de conduire militaire pour conducteurs de bateaux le permis cantonal correspondant, pour autant que toutes les conditions soient remplies.
 
-<sup>2</sup> Pour les activités prémilitaires et les activités militaires hors du service, le titulaire d’un permis de conduire cantonal pour conducteurs de bateaux de la catégorie A peut demander au commandement de la Formation d’application du génie et du sauvetage de lui délivrer un permis de conduire militaire correspondant pour conducteurs de bateaux. Une formation complémentaire peut être ordonnée.[^23]
+<sup>2</sup> Pour les activités prémilitaires et les activités militaires hors du service, le titulaire d’un permis de conduire cantonal pour conducteurs de bateaux de la catégorie A peut demander au commandement de la Formation d’application génie/sauvetage/NBC de lui délivrer un permis de conduire militaire correspondant pour conducteurs de bateaux. Une formation complémentaire peut être ordonnée.[^35]
 
-###### Art. 16[^24] Experts militaires aux examens
+###### Art. 16[^36] Experts militaires aux examens
 
 <sup>1</sup> La délivrance du permis d’expert militaire aux examens est subordonnée à la détention du permis de conduire fédéral pour conducteurs de bateaux.
 
@@ -215,9 +239,15 @@ Il retire au militaire le permis de conduire militaire pour conducteurs de batea
 
 <sup>1</sup> D’entente avec l’autorité compétente et l’OFT, l’OCRNA peut ordonner des dérogations aux interdictions civiles et des restrictions à des fins militaires.
 
-<sup>2</sup> Les dérogations permanentes touchant aux interdictions civiles de circuler et aux restrictions de circulation sont annoncées au moyen du signal supplémentaire «Navigation militaire autorisée» conformément à l’annexe.
+<sup>2</sup> Les dérogations permanentes touchant aux interdictions civiles de circuler et aux restrictions de circulation sont annoncées au moyen du signal supplémentaire «Navigation militaire autorisée» conformément à l’annexe 1.
 
 <sup>3</sup> Lorsque les besoins militaires l’exigent, le commandant de troupe responsable peut ordonner, durant les exercices, des dérogations temporaires aux prescriptions civiles relatives à l’éclairage, à la vitesse maximale et à la navigation dans les zones riveraines. Il demande au préalable l’accord des autorités compétentes.
+
+###### Art. 17a[^37] Transport de marchandises dangereuses
+
+<sup>1</sup> Le transport de marchandises dangereuses est réglé dans l’annexe 2.
+
+<sup>2</sup> Le DDPS peut modifier l’annexe 2 avec le consentement du Département fédéral de l’environnement, des transports, de l’énergie et de la communication.
 
 ###### Art. 18 Mesures de sécurité
 
@@ -243,11 +273,11 @@ Le DDPS est compétent pour recourir contre les décisions cantonales relatives 
 
 <sup>1</sup> L’armée peut soutenir les sociétés de pionniers, de navigation et de nautisme reconnues en leur prêtant du matériel militaire dans la mesure où ce dernier sert à des activités prémilitaires ou à des activités militaires hors du service.
 
-<sup>2</sup> La remise du matériel est régie par l’OEMC. Les bateaux militaires conservent l’immatriculation militaire.
+<sup>2</sup> La remise du matériel est régie par l’ordonnance du 21 août 2013 concernant l’appui d’activités civiles et d’activités hors du service avec des moyens militaires (OACM)[^38]. Les bateaux militaires conservent l’immatriculation militaire.[^39]
 
-<sup>3</sup> Les utilisateurs répondent des dommages conformément à l’OEMC et doivent conclure une assurance de responsabilité civile pour l’utilisation du matériel militaire hors du service.
+<sup>3</sup> Les utilisateurs répondent des dommages conformément à l’art. 12 OACM et doivent conclure une assurance de responsabilité civile pour l’utilisation du matériel militaire hors du service.[^40]
 
-<sup>4</sup> Les directives relatives à la navigation civile sont applicables.
+<sup>4</sup> …[^41]
 
 <sup>5</sup> Pour les compétitions et les démonstrations qui ont le caractère d’une manifestation nautique, une autorisation de l’autorité civile compétente doit être requise.
 
@@ -267,7 +297,7 @@ Le DDPS est compétent pour recourir contre les décisions cantonales relatives 
 
 <sup>2</sup> La réception, l’engagement et l’indemnité sont régis par la décision de réquisition.
 
-<sup>3</sup> L’Etat-major de conduite de l’armée délivre l’autorisation de réquisition. La BLA édicte la décision de réquisition.
+<sup>3</sup> La BLA délivre l’autorisation de réquisition.[^42]
 
 # Section 7 Accidents et dommages
 
@@ -275,7 +305,7 @@ Le DDPS est compétent pour recourir contre les décisions cantonales relatives 
 
 <sup>1</sup> Le commandant de troupe responsable se charge d’annoncer les accidents de bateaux et les dommages.
 
-<sup>2</sup> Le Centre de dommages du DDPS est compétent pour le règlement des sinistres et la décision de première instance concernant les recours et la participation aux dommages. Par ailleurs, les art. 80, 81, 83, 85 et 87 OCM[^25] sont applicables par analogie.[^26]
+<sup>2</sup> Le Centre de dommages du DDPS est compétent pour le règlement des sinistres et la décision de première instance concernant les recours et la participation aux dommages. Par ailleurs, les art. 80, 81, 83, 85 et 87 OCM[^43] sont applicables par analogie.[^44]
 
 # Section 8 Dispositions pénales et dispositions finales
 
@@ -285,15 +315,15 @@ Les dispositions pénales de la LNI ou du droit pénal militaire sont applicable
 
 ###### Art. 27 Abrogation du droit en vigueur
 
-L’ordonnance du 29 novembre 1995 concernant la navigation militaire[^27] est abrogée.
+L’ordonnance du 29 novembre 1995 concernant la navigation militaire[^45] est abrogée.
 
 ###### Art. 28 Dispositions transitoires
 
 <sup>1</sup> Les bateaux pneumatiques militaires achetés avant le 1<sup>er</sup> janvier 2001 ne doivent pas être immatriculés.
 
-<sup>2</sup> Les bateaux militaires avec moteur hors-bord, bacs, éléments de ponts automoteurs et autres objets flottants semblables achetés avant le 1<sup>er</sup> janvier 2004 ne doivent pas être équipés des signaux visuels conformément à l’ordonnance du 8 novembre 1978 sur la navigation intérieure[^28]. La sécurité et la visibilité sont garanties par les feux de secours militaires.
+<sup>2</sup> Les bateaux militaires avec moteur hors-bord, bacs, éléments de ponts automoteurs et autres objets flottants semblables achetés avant le 1<sup>er</sup> janvier 2004 ne doivent pas être équipés des signaux visuels conformément à l’ordonnance du 8 novembre 1978 sur la navigation intérieure[^46]. La sécurité et la visibilité sont garanties par les feux de secours militaires.
 
-###### Art. 28a[^29] Dispositions transitoires relatives à la modification du 13 janvier 2016
+###### Art. 28a[^47] Dispositions transitoires relatives à la modification du 13 janvier 2016
 
 <sup>1</sup> Sur demande, l’OCRNA délivre une patente radar officielle aux conducteurs de bateaux ayant achevé avec succès une formation à l’utilisation de radars de bateaux au 1<sup>er</sup> janvier 1995 ou ultérieurement.
 
@@ -303,7 +333,7 @@ L’ordonnance du 29 novembre 1995 concernant la navigation militaire[^27] est a
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2006.
 
-Annexe
+Annexe 1
 
 (art. 17)
 
@@ -313,32 +343,168 @@ Annexe
 
 [Bild]
 
+Annexe 2
+
+(art. 17*a*)
+
+# Dispositions sur le transport de marchandises dangereuses
+
+## Partie 1 Dispositions générales
+
+### 110 Champ d’application et applicabilité
+
+- 111 De manière générale, le transport de marchandises dangereuses est interdit sur les voies navigables suisses, y compris celles qui sont frontalières. Les exceptions sont énumérées dans la présente annexe.
+- 112 La responsabilité du respect des présentes dispositions incombe au conducteur du bateau.
+- 113 La classification et le transport de marchandises dangereuses sont en principe réglés dans l’ordonnance du 31 octobre 2012 sur le transport de marchandises dangereuses par chemin de fer et par installations à câbles (RSD)[^48].
+- 114 L’OCRNA peut accorder, avec le consentement de l’OFT, d’autres exceptions, en particulier aux dispositions concernant le mode de transport des marchandises, les bateaux à employer ainsi que le marquage des colis, des conteneurs, des bateaux et des groupes électrogènes.
+
+### 120 Exemptions liées à la nature de l’opération de transport
+
+- 121
+  La présente annexe ne s’applique pas:
+  - a. aux transports de machines ou de matériels qui comportent des marchandises dangereuses dans leur structure ou leur circuit de fonctionnement, à condition que des mesures soient prises pour empêcher toute fuite de contenu dans des conditions normales de transport;
+  - b. aux transports d’urgence destinés à sauver des vies humaines ou à protéger l’environnement, à condition que toutes les mesures soient prises afin que la sécurité de ces transports soit assurée;
+  - c. aux transports de marchandises de la classe 1 faisant partie intégrante du système d’armes d’un bateau et servant à l’utilisation des armes de bord de celui-ci;
+  - d. aux transports de marchandises dangereuses dont sont équipées certaines personnes se trouvant à bord.
+
+### 130 Exemptions liées au transport de gaz
+
+- 131
+  La présente annexe ne s’applique pas au transport:
+  - a. des gaz contenus dans les bouteilles de plongée, à condition que toutes les mesures soient prises pour assurer la sécurité du transport;
+  - b. des gaz contenus dans les pièces ou les superstructures du bateau;
+  - c. des gaz contenus dans les réservoirs à carburant des véhicules transportés.
+
+### 140 Exemptions liées au transport de carburants liquides
+
+- 141
+  La présente annexe ne s’applique pas au transport:
+  - a. du carburant qui sert à la propulsion du bateau ou au fonctionnement de ses équipements, notamment de celui qui se trouve dans des récipients de réserve portatifs (jerricanes) fixés aux installations prévues à cet effet ou emportés en étant arrimés sûrement;
+  - b. du carburant contenu dans les réservoirs de véhicules, de machines de chantier ou d’autres moyens de transport qui sont transportés en tant que chargement, lorsqu’il est destiné à leur propulsion ou au fonctionnement de l’un de leurs équipements, ainsi que du carburant contenu dans des récipients de réserve portatifs, par exemple dans des jerricanes, fixés aux installations prévues à cet effet.
+
+### 150 Exemptions liées au transport de dispositifs de stockage et de production d’énergie électrique
+
+- 151
+  La présente annexe ne s’applique pas aux dispositifs de stockage et de production d’énergie électrique (p. ex. batteries au lithium, condensateurs électriques, condensateurs asymétriques, dispositifs de stockage à hydrure métallique et batteries à combustible):
+  - a. installés dans des bateaux effectuant une opération de transport et qui sont destinés à leur propulsion ou au fonctionnement d’un de leurs équipements;
+  - b. contenus dans un équipement utilisé ou destiné à une utilisation durant le transport et dont le fonctionnement doit être assuré (p. ex. un ordinateur portable);
+  - c. servant de batteries installées dans des véhicules, des machines de chantier ou d’autres moyens de transport transportés en tant que chargement, et destinées à leur propulsion ou au fonctionnement d’un de leurs équipements.
+
+## Partie 2 Classification
+
+- 210 La classification des marchandises dangereuses (p. ex. attribution des numéros ONU, des codes de classification et des éventuels groupes d’emballages) est régie par le RID[^49].
+
+## Partie 3 Liste des marchandises dangereuses et des dispositions spéciales
+
+- *(réservé)*
+
+## Partie 4 Dispositions relatives à l’utilisation des emballages et des citernes
+
+- 410 Les marchandises dangereuses doivent être transportées exclusivement dans les emballages homologués originaux ou d’ordonnance (jerricanes, fûts, caisses, bouteilles, récipients sous pression, etc.) dans lesquels elles ont été livrées ou qui sont mis à disposition à cet effet. Les sacs-poubelles et les sacs à douilles ne sont pas considérés comme des emballages homologués; ils ne peuvent notamment pas être utilisés pour la restitution de munitions non utilisées. Les emballages non étanches ou endommagés ne doivent pas être utilisés.
+- 420 Lorsque des marchandises dangereuses sont transportées en citernes, celles-ci doivent être à double paroi et satisfaire aux dispositions relatives aux marchandises dangereuses.
+
+## Partie 5 Dispositions relatives à l’expédition
+
+- 510 Toute personne qui expédie des marchandises dangereuses est tenue de s’assurer que le transport sera effectué conformément aux prescriptions de la présente ordonnance.
+
+## 520 Signalisation et étiquetage
+
+- 521 La signalisation et l’étiquetage ne sont pas exigés pour le transport de munitions dans leurs emballages d’origine conformément aux sections 5.2.1 et 5.2.2 RSD/RID.
+- 522 En dérogation aux dispositions de la RSD et du RID, les marchandises de la classe 1 peuvent être identifiées dans l’armée par les étiquettes de danger suivantes:
+- 1.1B pour le groupe de compatibilité B des divisions 1.1, 1.2 et 1.4;
+- 1.1E pour les groupes de compatibilité C, D, E et G de la division 1.1;
+- 1.2E pour les groupes de compatibilité C, D, E et G des divisions 1.2 et 1.4, pour les groupes de compatibilité C et G de la division 1.3 ainsi que pour le groupe de compatibilité S de la division 1.4.
+- 523 À l’armée, les marchandises dangereuses de la classe 1 peuvent également être munies d’étiquettes de danger selon le chapitre 5.2 RSD/RID.
+
+## Partie 6 Dispositions relatives à la construction des emballages et des citernes et aux contrôles qu’ils doivent subir
+
+- 610 Les prescriptions de la RSD et du RID relatives à la construction et au contrôle des emballages, des grands récipients pour vrac (GRV), des grands emballages et des citernes sont applicables par analogie. L’Office fédéral de l’armement armasuisse est habilité à procéder au contrôle des emballages. Il peut, en accord avec l’un des organismes d’évaluation de la conformité désignés à l’art. 15 de l’ordonnance du 31 octobre 2012 sur les contenants de marchandises dangereuses[^50], autoriser des dérogations à la RSD et au RID.
+
+## Partie 7 Dispositions concernant le transport, le chargement, le déchargement et la manutention
+
+- 710 Les différentes parties d’un chargement de marchandises dangereuses doivent être disposées et assurées de manière à éviter tout déplacement pendant le trajet.
+
+## Partie 8 Dispositions relatives aux équipages, à l’équipement, à l’exploitation des bateaux et à la documentation
+
+### 810 Dispositions générales relatives aux bateaux et au matériel de bord
+
+- *(réservé)*
+
+### 820 Dispositions relatives à la formation des conducteurs de bateaux
+
+- *(réservé)*
+
+### 830 Dispositions diverses à observer par les équipages
+
+- 831 Il est interdit de fumer pendant le transport, le chargement et le déchargement, sauf à l’endroit désigné à cet effet.
+- 832 En cas d’accident mettant en péril des personnes ou l’environnement, un périmètre de sécurité doit être établi autour de la zone dangereuse, et les services de sauvetage civils doivent être alertés.
+- 833 Les membres d’équipage sont tenus de participer aux opérations de secours.
+- 834 Lors d’activités prémilitaires et d’activités militaires hors du service, aucune marchandise dangereuse ne doit être transportée par bateau. Il n’est permis d’emporter que des articles faisant partie de l’équipement personnel et du carburant pour le bateau.
+
+### 840 Dispositions relatives à la surveillance des bateaux
+
+- 841 Pour les marchandises de la classe 1 soumises à des prescriptions de sûreté renforcées en raison d’un risque de vol ou d’utilisation abusive, on appliquera les dispositions et prescriptions de sûreté plus sévères fixées dans les directives du chef de l’armée.
+
+### 850 Dispositions supplémentaires relatives à des classes ou à des marchandises particulières
+
+- *(réservé)*
+
+### 860 Restrictions imposées aux véhicules routiers transportant des marchandises dangereuses lorsqu’ils empruntent des moyens de franchissement militaires (ponts et bacs)
+
+- 861 Les véhicules routiers chargés de marchandises dangereuses peuvent emprunter les ponts de l’armée et être transportés sur des bacs et des bateaux militaires s’ils satisfont aux exigences fixées dans l’ordonnance du 11 février 2004 sur la circulation militaire[^51].
+
+### 870 Approvisionnement des machines et des engins lors de travaux effectués sur l’eau ou à proximité immédiate de l’eau
+
+- 871 Le carburant destiné à approvisionner des machines et des engins lors de travaux effectués sur l’eau ou à proximité immédiate de l’eau ne peut être transporté par bateau que dans des emballages, des citernes et des grands emballages homologués pour le transport de marchandises dangereuses. Toutes les mesures doivent alors être prises pour éviter un écoulement de carburant.
+
 [^1]: RS 747.201
 [^2]: RS 510.10
-[^3]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^4]: Introduite par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 304).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 304).
 [^5]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^7]: Introduite par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
+[^6]: Introduite par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
 [^8]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^10]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^11]: Introduite par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
+[^9]: Introduite par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 304).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
 [^12]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^13]: RS 513.74
-[^14]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^18]: Abrogée par le ch. I de l’O du 13 janv. 2016, avec effet au 15 fév. 2016 (RO 2016 393).
-[^19]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^20]: RS 510.710
+[^13]: Introduite par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
+[^14]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 304).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 304).
+[^17]: RS 513.74
+[^18]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 304).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
 [^21]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^25]: RS 510.710
-[^26]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
-[^27]: [RO 1996 233]
-[^28]: RS 747.201.1
-[^29]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 304).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 304).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 304).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
+[^26]: Abrogée par le ch. I de l’O du 13 janv. 2016, avec effet au 15 fév. 2016 (RO 2016 393).
+[^27]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
+[^28]: RS 510.710
+[^29]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
+[^31]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 304).
+[^32]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 304).
+[^33]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 304).
+[^34]: RS 747.201.1
+[^35]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 304).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
+[^37]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 304).
+[^38]: RS 513.74
+[^39]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 304).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 304).
+[^41]: Abrogé par le ch. I de l’O du 4 mai 2022, avec effet au 1er juin 2022 (RO 2022 304).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 304).
+[^43]: RS 510.710
+[^44]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
+[^45]: [RO 1996 233]
+[^46]: RS 747.201.1
+[^47]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 393).
+[^48]: RS 742.412
+[^49]: Le texte du RID (appendice C de la Convention du 9 mai 1980 relative aux transports internationaux ferroviaires; COTIF; RS 0.742.403.12) n’est pas publié dans le RS). Il peut être téléchargé sur le site Internet de l’Organisation intergouvernementale pour les transports internationaux ferroviaires (OTIF) à l’adresse www.otif.org > Marchandises dangereuses.
+[^50]: RS 930.111.4
+[^51]: RS 510.710
