@@ -1,21 +1,23 @@
 ---
 jurisdiction: "VD"
 number: "450.11"
-title: "LOI sur la protection de la nature, des monuments et des sites"
+title: "LOI sur la protection de la nature et des sites"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/212780/fr"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/223459/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23025"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2017 (Actuelle)
-Document généré le : 01.01.2022
+Entrée en vigueur dès le 01.06.2022 jusqu'au 31.12.2022 (Actuelle)
+Document généré le : 01.12.2022
 
 LOI
+sur la protection de la nature et des sites
+(LPNS)
+
 450.11
-sur la protection de la nature, des monuments et des sites
-(LPNMS)
+
 du 10 décembre 1969
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu le projet de loi présenté par le Conseil d'Etat
@@ -25,7 +27,7 @@ Chapitre I
 Art. 1
 
 Dispositions générales
-But 14, 16
+But 14, 16, 19
 
 1 La présente loi a pour but, dans l'intérêt de la communauté ou de la science :
 
@@ -37,18 +39,15 @@ naturels caractéristiques ;
 
 b.
 
-de ménager l'aspect caractéristique du paysage et des localités, les sites évocateurs du passé et les
-beautés naturelles ;
+de ménager l'aspect caractéristique du paysage et les beautés naturelles ;
 
 c.
 
-de protéger et conserver les monuments de la préhistoire, de l'histoire, de l'art ou de l'architecture et
-les antiquités immobilières situées ou trouvées dans le canton ;
+...
 
 d.
 
-de promouvoir toutes mesures éducatives en faveur de la protection de la nature, des monuments et
-des sites ;
+de promouvoir toutes mesures éducatives en faveur de la protection de la nature ;
 
 e.
 
@@ -73,11 +72,11 @@ Nature des restrictions à la propriété foncière
 
 1 Les restrictions à la propriété foncière résultant de la présente loi sont de droit public.
 
-14
-16
-
 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
+19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
+14
+16
 
 1
 
@@ -98,17 +97,17 @@ Art. 4
 
 Protection générale de la nature et des sites
 
-Définition 16
+Définition 16, 19
 
-1 Sont protégés conformément à la présente loi tous les objets immobiliers, soit tous les territoires,
+1 Sont protégés conformément à la présente loi tous les territoires et paysages qui méritent d'être
 
-paysages, sites, localités, immeubles qui méritent d'être sauvegardés en raison de l'intérêt général,
-notamment esthétique, historique, scientifique ou éducatif qu'ils présentent.
+sauvegardés en raison de l'intérêt général, notamment esthétique, scientifique ou éducatif qu'ils
+présentent.
 2 Aucune atteinte ne peut leur être portée qui en altère le caractère.
 
 Art. 4a
 
-Protection des biotopes 11, 14
+Protection des biotopes 11, 14, 19
 
 1 Sont protégés les biotopes au sens des articles 18 et suivants de la loi fédérale sur la protection de la
 
@@ -116,8 +115,8 @@ nature [B] .
 
 2 Toute construction ou installation portant atteinte à un biotope doit faire l'objet d'une autorisation
 
-spéciale du Département de la sécurité et de l'environnement.
-
+spéciale du Département en charge de la protection de la nature et des paysages (ci-après : le
+département).
 2bis L'obligation de fournir une mesure de compensation ou de remplacement découlant d'une
 
 autorisation spéciale prise en vertu de l' alinéa 2 fait l'objet d'une mention au registre foncier sur
@@ -134,6 +133,15 @@ de la présente loi.
 [B] Loi fédérale du 01.07.1966 sur la protection de la nature et du paysage (RS 451)
 [C] Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
 
+Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
+Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
+11 Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
+14 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
+16
+19
+
+2
+
 Art. 4b
 
 Recours du département 11
@@ -141,14 +149,6 @@ Recours du département 11
 1 Le département peut recourir dans les délais légaux contre une décision municipale autorisant une
 
 construction portant atteinte à un biotope.
-
-Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
-14 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
-16
-11
-
-2
 
 Art. 5
 
@@ -190,17 +190,12 @@ monuments et des sites (BLV 450.11.1)
 
 Art. 7
 
-Cours d'eau, lacs et marais 8
+Cours d'eau, lacs et marais 8, 19
 
 1 Le cours naturel des cours d'eau, les rives des lacs, les marais et les roselières ne peuvent être
 
-modifiés sans autorisation du Département de la sécurité et de l'environnement [D] . Le Département de
-la sécurité et de l'environnement est compétent pour appliquer les dispositions de la loi cantonale sur
-la police des eaux dépendant du domaine public [E] .
-[D] Mise à jour par la loi du 19.03.2002 modifiant celle du 10.12.1969 sur la protection de la nature,
-
-des monuments et des sites (R 2002 128)
-[E] Loi du 03.12.1957 sur la police des eaux dépendant du domaine public (BLV 721.01)
+modifiés sans autorisation du département. Celui-ci est compétent pour appliquer les dispositions de
+la loi cantonale sur la police des eaux dépendant du domaine public.
 
 Art. 7a
 
@@ -211,17 +206,21 @@ Suivi de la biodiversité 14
 les mesures de préservation à prendre.
 
 2 Les musées cantonaux de botanique, de zoologie et de géologie participent à ce suivi.
+
+Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
+Modifié par la loi du 28.02.1973 entrée en vigueur le 09.03.1973
+8
+Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
+19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
+14 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
+11
+3
+
+3
+
 3 Les autorités compétentes rendent compte au département de la réalisation des mesures de
 
 compensation.
-
-Modifié par la loi du 28.02.1973 entrée en vigueur le 09.03.1973
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-14 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
-3
-8
-
-3
 
 Art. 8
 
@@ -240,34 +239,22 @@ biologiques.
 
 Art. 10
 
-Mesures conservatoires 8
+Mesures conservatoires 8, 19
 
-1 En présence d'un danger imminent, le Département de la sécurité et de l'environnement [D] prend les
-
-mesures de sauvegarde nécessaires.
-
+1 En présence d'un danger imminent, le département prend les mesures de sauvegarde nécessaires.
 2 Les municipalités sont tenues de lui signaler immédiatement de tels dangers.
 3 Il peut notamment ordonner l'arrêt immédiat des travaux qui porteraient atteinte à l'objet, le cas
 
 échéant le rétablissement de son état antérieur.
 
-[D] Mise à jour par la loi du 19.03.2002 modifiant celle du 10.12.1969 sur la protection de la nature,
-
-des monuments et des sites (R 2002 128)
-
 Art. 11
 
-11, 16
+11, 16, 19
 
-1 Si aucune enquête en vue du classement de l'objet au sens des dispositions des chapitres III, section
+1 Si aucune enquête en vue du classement de l'objet n'a été ouverte dans un délai de six mois dès la
 
-II, et V, section II, ci-après n'a été ouverte dans un délai de six mois dès la date des mesures
-conservatoires, celles-ci deviennent caduques. En cas de nécessité, le Département de la sécurité et de
-l'environnement, respectivement le département en charge des monuments, sites et archéologie [F] peut
-prolonger ce délai de six mois au plus.
-[F]
-
-Voir l'organigramme de l'Etat de Vaud
+date des mesures conservatoires, celles-ci deviennent caduques. En cas de nécessité, le département
+peut prolonger ce délai de six mois au plus.
 
 Art. 11bis
 
@@ -277,17 +264,6 @@ Art. 11bis
 
 la présente loi, des arrêtés d'exécution et des décisions de classement et, le cas échéant, de constater
 les contraventions à ces dispositions. Ils peuvent être dotés à cet effet de compétences de police.
-
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
-16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-1
-Modifié par la loi du 21.09.1971 entrée en vigueur le 08.10.1971
-8
-
-11
-
-4
 
 Chapitre III
 
@@ -299,12 +275,26 @@ Inventaire
 
 Art. 12
 
-Inventaire des monuments naturels et des sites 14, 16
+Inventaire des monuments naturels et des sites 14, 16, 19
 
-1 Un inventaire sera dressé des territoires, paysages, monuments naturels, sites, localités, arbres,
+1 Un inventaire sera dressé des territoires, paysages, monuments naturels, sites, arbres, situés dans le
 
-immeubles, situés dans le canton, qui, en raison de l'intérêt général, notamment scientifique, esthétique
-ou éducatif qu'ils présentent, méritent d'être sauvegardés.
+canton, qui, en raison de l'intérêt général, notamment scientifique, esthétique ou éducatif qu'ils
+présentent, méritent d'être sauvegardés.
+
+Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
+Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
+11 Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
+16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
+1
+Modifié par la loi du 21.09.1971 entrée en vigueur le 08.10.1971
+14 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
+8
+
+19
+
+4
+
 1bis Lorsque cela renforce la compréhension des objectifs de sauvegarde ou lorsque les éléments
 
 relèvent de la protection de la nature et des sites, des inventaires spécifiques peuvent être réalisés.
@@ -353,44 +343,35 @@ officiels du Canton de Vaud».
 
 Art. 16
 
-Obligation du propriétaire 8, 16
+Obligation du propriétaire 8, 16, 19
 
 1 Le propriétaire ou autre titulaire d'un droit réel sur un objet ou ses abords figurant à l'inventaire a
 
-l'obligation d'annoncer au Département de la sécurité et de l'environnement, respectivement le
-département en charge des monuments, sites et archéologie [F] , tous travaux qu'il envisage d'y
-apporter.
-[F]
-
-Voir l'organigramme de l'Etat de Vaud
-14
-16
-8
-
-Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
-Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-
-5
+l'obligation d'annoncer au département tous travaux qu'il envisage d'y apporter.
 
 Art. 17
 
-Effet de l'inventaire 8, 16
+Effet de l'inventaire 8, 16, 19
 
-1 Le Département de la sécurité et de l'environnement, respectivement le département en charge des
+1 Le département peut, soit autoriser les travaux annoncés, soit ouvrir une enquête en vue de
 
-monuments, sites et archéologie [F] peut, soit autoriser les travaux annoncés, soit ouvrir une enquête en
-vue de classement.
+classement.
+
 2 Aucune atteinte ne peut être portée à l'objet durant l'enquête.
-
-[F]
-
-Voir l'organigramme de l'Etat de Vaud
 
 Art. 18
 1 L'enquête doit être ouverte dans les trois mois suivant l'annonce des travaux projetés par le
 
 propriétaire. A ce défaut, les travaux sont réputés autorisés.
+
+Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
+Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
+19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
+8
+
+16
+
+5
 
 Art. 19
 
@@ -438,25 +419,11 @@ Plan de classement
 
 1 Le plan de classement délimite l'aire géographique d'application de la décision.
 
-8
-16
-
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-
-6
-
 Art. 23
 
-Effet du classement 8, 16
+Effet du classement 8, 16, 19
 
-1 Aucune atteinte ne peut être portée à un objet classé sans autorisation préalable Département de la
-
-sécurité et de l'environnement, respectivement le département en charge des monuments, sites et
-archéologie [F] .
-[F]
-
-Voir l'organigramme de l'Etat de Vaud
+1 Aucune atteinte ne peut être portée à un objet classé sans autorisation préalable du département.
 
 Art. 24
 
@@ -464,12 +431,28 @@ Procédure d'enquête publique 7, 9, 10, 11
 
 1 Le projet de décision de classement, le cas échéant, le plan de classement sont soumis par le Service
 
-des forêts, de la faune et de la nature [G] à une enquête publique. Ils sont déposés, avec les pièces
+des forêts, de la faune et de la nature [D] à une enquête publique. Ils sont déposés, avec les pièces
 annexées, pendant trente jours au greffe municipal de la commune sur le territoire de laquelle se trouve
-l'objet à classer, où le public peut en prendre connaissance. L'article 73 LATC [H] est applicable par
+l'objet à classer, où le public peut en prendre connaissance. L'article 73 LATC [E] est applicable par
 analogie.
-[G] Direction générale de l'environnement
-[H] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+
+Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
+Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
+19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
+7
+Modifié par la loi du 09.02.1994 entrée en vigueur le 09.02.1994
+9
+Modifié par la loi du 20.02.1996 entrée en vigueur le 30.04.1996
+10 Modifié par la loi du 19.03.2002 entrée en vigueur le 07.06.2002
+11 Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
+8
+
+16
+
+6
+
+[D] Direction générale de l'environnement
+[E] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
 Art. 25
 
@@ -477,39 +460,24 @@ Art. 25
 
 Art. 26
 
-Procédure de décision 7, 9, 10, 13
+Procédure de décision 7, 9, 10, 13, 19
 
-1 Le Département de la sécurité et de l'environnement rend la décision de classement et la publie.
+1 Le département rend la décision de classement et la publie.
 2 Il informe par avis recommandé les propriétaires, les opposants et les communes de sa décision.
-3 Pour le surplus, la loi sur la procédure administrative [I] est applicable à la décision.
+3 Pour le surplus, la loi sur la procédure administrative [F] est applicable à la décision.
 4…
 
-[I] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[F] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Art. 27
 
-Classement 10
+Classement 10, 19
 
 1 La décision de classement a une durée illimitée.
 2 Il ne peut être modifié ou abrogé que pour des motifs impérieux d'intérêt public ou si l'objet qu'il
 
 protège ne présente plus d'intérêt du point de vue de la présente loi. Le préavis de la Commission pour
-la protection de la nature, respectivement la Commission des monuments historiques est nécessaire.
-
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-7
-Modifié par la loi du 09.02.1994 entrée en vigueur le 09.02.1994
-9
-Modifié par la loi du 20.02.1996 entrée en vigueur le 30.04.1996
-10 Modifié par la loi du 19.03.2002 entrée en vigueur le 07.06.2002
-11 Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
-13 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-8
-
-16
-
-7
+la protection de la nature est nécessaire.
 
 Art. 28
 
@@ -523,68 +491,49 @@ Section III
 Art. 29
 
 Entretien des objets classés
-Obligations du propriétaire 8, 13, 16
+Obligations du propriétaire 8, 13, 16, 19
 
 1 Sous réserve des dispositions découlant des articles 32 à 34 ci-après, l'entretien d'un objet classé
 
 incombe à son propriétaire.
 
-2 Si besoin est, Département de la sécurité et de l'environnement, respectivement le département en
+2 Si besoin est, le département lui fixe un délai convenable pour effectuer les travaux d'entretien
 
-charge des monuments, sites et archéologie [F] lui fixe un délai convenable pour effectuer les travaux
-d'entretien nécessaires.
+nécessaires.
 3…
-
-[F]
-
-Voir l'organigramme de l'Etat de Vaud
-
-Art. 30
-
-8, 13, 16
-
-1 Lorsque le propriétaire d'un objet classé lui a porté atteinte sans autorisation, il est tenu de le rétablir
-
-dans son état antérieur. Le Département de la sécurité et de l'environnement, respectivement le
-département en charge des monuments, sites et archéologie [F] lui fixe un délai convenable à cet effet.
-2…
-
-[F]
-
-Voir l'organigramme de l'Etat de Vaud
-
-Art. 31
-
-8, 15, 16
-
-1 S'agissant d'un immeuble, les frais engagés par l'Etat en application des articles 29, alinéa 3 et 30,
-
-alinéa 2, ci-dessus sont garantis par une hypothèque légale, conformément au code de droit privé
-judiciaire vaudois [J] .
-
-2 L'hypothèque d'un montant supérieur à mille francs est inscrite au Registre foncier sur la réquisition
-
-Département de la sécurité et de l'environnement, respectivement le département en charge des
-monuments, sites et archéologie [F] indiquant le nom du débiteur, les immeubles grevés et la durée de la
-garantie. La réquisition est accompagnée d'une copie de l'avis de perception certifiée conforme à
-l'original, ainsi que, le cas échéant, des décisions prises par l'autorité de recours.
 
 Modifié par la loi du 09.02.1994 entrée en vigueur le 09.02.1994
 Modifié par la loi du 20.02.1996 entrée en vigueur le 30.04.1996
+10 Modifié par la loi du 19.03.2002 entrée en vigueur le 07.06.2002
+13 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
 8
 Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-13 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
 16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-15 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
 7
 9
 
-8
+7
 
-[F]
+Art. 30
 
-Voir l'organigramme de l'Etat de Vaud
-[J] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+8, 13, 16, 19
+
+1 Lorsque le propriétaire d'un objet classé lui a porté atteinte sans autorisation, il est tenu de le rétablir
+
+dans son état antérieur. Le Département lui fixe un délai convenable à cet effet.
+2…
+
+Art. 31
+
+8, 15, 16, 19
+
+1 ...
+2 L'hypothèque d'un montant supérieur à mille francs est inscrite au Registre foncier sur la réquisition
+
+Département indiquant le nom du débiteur et les immeubles grevés. La réquisition est accompagnée
+d'une copie de l'avis de perception certifiée conforme à l'original, ainsi que, le cas échéant, des
+décisions prises par l'autorité de recours.
 
 Art. 32
 
@@ -628,6 +577,17 @@ Dispositions spéciales
 
 1 Les dispositions spéciales pouvant figurer à la décision de classement sont réservées.
 
+Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
+19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
+15 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
+8
+
+13
+
+8
+
 Section IV
 Art. 37
 
@@ -640,7 +600,7 @@ des sites, il est créé un «Fonds cantonal pour la protection de la nature».
 
 Art. 38
 
-Financement du fonds 8
+Financement du fonds 8, 19
 
 1 Ce fonds est alimenté:
 
@@ -652,17 +612,7 @@ b.
 
 par des libéralités et autres prestations.
 
-2 Il est géré par le Département de la sécurité et de l'environnement [D] .
-
-8
-
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-
-9
-
-[D] Mise à jour par la loi du 19.03.2002 modifiant celle du 10.12.1969 sur la protection de la nature,
-
-des monuments et des sites (R 2002 128)
+2 Il est géré par le département.
 
 Section V
 Art. 39
@@ -670,9 +620,9 @@ Art. 39
 Dispositions diverses
 Mention du classement au registre foncier
 
-1 Le classement d'un immeuble est mentionné au registre foncier conformément à l'article 962 CCS [K] .
+1 Le classement d'un immeuble est mentionné au registre foncier conformément à l'article 962 CCS [G] .
 
-[K] Code civil suisse du 10 décembre 1907, RS 210
+[G] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 40
 
@@ -698,9 +648,21 @@ Acquisitions par l'Etat 9
 
 réserves naturelles ou pour sauvegarder des sites.
 
-2 La loi cantonale sur l'expropriation [L] est applicable.
+2 La loi cantonale sur l'expropriation [H] est applicable.
 
-[L] Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+[H] Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+
+8
+19
+4
+9
+
+Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
+Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
+Modifié par la loi du 25.11.1974 entrée en vigueur le 01.01.1975
+Modifié par la loi du 20.02.1996 entrée en vigueur le 30.04.1996
+
+9
 
 Art. 45
 
@@ -725,15 +687,6 @@ Art. 45b
 La Venoge 14
 
 1 Les cours, les rives et les abords de la Venoge sont protégés.
-
-Modifié par la loi du 25.11.1974 entrée en vigueur le 01.01.1975
-Modifié par la loi du 20.02.1996 entrée en vigueur le 30.04.1996
-14 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
-4
-9
-
-10
-
 2 Cette protection est assurée par un Plan d'affectation cantonal (PAC) qui en précise l'étendue.
 3 Le Plan d'affectation cantonal et les dispositions accessoires ont notamment pour objectifs :
 
@@ -770,7 +723,7 @@ Procédure d'approbation 17
 1 La procédure d'enquête relative au plan d'affectation cantonal de La Venoge est conduite
 
 conformément à l'article 73, alinéas 1 à 2bis de la loi du 4 décembre 1985 sur l'aménagement du
-territoire et les constructions (LATC) [H] .
+territoire et les constructions (LATC) [E] .
 2 Le Conseil d'Etat soumet au Grand Conseil le projet de plan, les observations et oppositions ainsi que
 
 des propositions de réponses à ces dernières.
@@ -780,6 +733,14 @@ des propositions de réponses à ces dernières.
 
 Canton de Vaud, dans un journal au moins diffusé sur le territoire concerné, et affiché au pilier public
 des communes dont le territoire est en tout ou partie concerné par le plan.
+14
+17
+
+Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
+Modifié par la loi du 11.11.2014 entrée en vigueur le 01.02.2015
+
+10
+
 5 Ces publications et avis comprendront un rappel exprès de la voie et de délai de recours prévus par
 
 l'alinéa 7.
@@ -790,7 +751,7 @@ de recours prévu à l'alinéa 7.
 
 7 Le décret est susceptible de recours au Tribunal cantonal dans les trente jours dès la date des
 
-publications prévues à l'alinéa 4. La loi du 28 octobre 2008 sur la procédure administrative [M] est
+publications prévues à l'alinéa 4. La loi du 28 octobre 2008 sur la procédure administrative [I] est
 applicable pour le surplus à la procédure de recours.
 8 Si le décret a fait l'objet d'une demande de référendum, le vote populaire ne peut avoir lieu avant que
 
@@ -798,14 +759,8 @@ le Tribunal cantonal n'ait statué.
 
 9 Le recours suspend l'entrée en vigueur du décret, sauf décision contraire du Tribunal cantonal.
 
-[H] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[M] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-17
-
-Modifié par la loi du 11.11.2014 entrée en vigueur le 01.02.2015
-
-11
+[E] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[I] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Art. 45e
 
@@ -821,44 +776,34 @@ public.
 Chapitre IV
 Art. 46
 
-Protection générale des monuments historiques et des
-antiquités
+... 19
 
-Définition 16
+... 16, 19
 
-1 Sont protégés conformément à la présente loi tous les monuments de la préhistoire, de l'histoire, de
-
-l'art et de l'architecture et les antiquités immobilières situés dans le canton, qui présentent un intérêt
-archéologique, historique, artistique, scientifique ou éducatif.
-2 Sont également protégés les terrains contenant ces objets et leurs abords.
-3 Aucune atteinte ne peut leur être portée qui en altère le caractère.
+1 ...
+2 ...
+3 ...
 
 Art. 47
 
-Mesures conservatoires 16
+... 16, 19
 
-1 Lorsqu'un danger imminent menace un tel objet, le département en charge des monuments, sites et
-
-archéologie [F] prend les mesures nécessaires à sa sauvegarde.
-2 L'article 10, alinéas 2 et 3, est applicable.
-
-[F]
-
-Voir l'organigramme de l'Etat de Vaud
+1 ...
+2 ...
 
 Art. 48
-1 Si aucune enquête en vue du classement n'a été ouverte dans un délai de trois mois dès la date des
 
-mesures conservatoires, celles-ci deviennent caduques. En cas de nécessité, le Conseil d'Etat peut
-prolonger ce délai de six mois au plus.
+... 19
 
-17
-16
+1 ...
 
 Modifié par la loi du 11.11.2014 entrée en vigueur le 01.02.2015
-Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
+Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
+16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
+17
+19
 
-12
+11
 
 Chapitre V
 
@@ -871,190 +816,156 @@ Inventaire
 
 Art. 49
 
-Inventaire 14, 16
+... 14, 16, 19
 
-1 Un inventaire sera dressé de tous les monuments de la préhistoire, de l'histoire, de l'art et de
-
-l'architecture et des antiquités immobilières situés dans le canton, qui méritent d'être conservés en
-raison de l'intérêt archéologique, historique, artistique, scientifique ou éducatif qu'ils présentent.
-1bis Lorsque cela renforce la compréhension des objectifs de sauvegarde ou lorsque les éléments
-
-relèvent de la protection des monuments historiques et des antiquités, des inventaires spécifiques
-peuvent être réalisés.
-2 Dans tous les cas, la ou les communes concernées seront consultées.
+1 ...
+1bis ...
+2 ...
 
 Art. 50
 
-Contenu de l'inventaire
+... 19
 
-1 L'inventaire comprend:
+1 ...
 
 a.
 
-la désignation de l'objet inscrit, le cas échéant de ses abords, de l'intérêt qu'il présente et des
-dangers qui le menacent;
+...
 
 b.
 
-le cas échéant des photographies et un relevé;
+...
 
 c.
 
-les mesures de protection déjà prises;
+...
 
 d.
 
-les mesures de conservation ou de restauration nécessaires.
+...
 
 Art. 51
 
-Renvoi 11
+... 11, 19
 
-1 Les articles 14 à 19 de la présente loi sont au surplus applicables par analogie, sous réserve de
-
-l'autorité compétente.
+1 ...
 
 Section II
 Art. 52
 
 Classement
-Classement
+... 19
 
-1 Pour assurer la protection d'un monument historique ou d'une antiquité au sens de l'article 46 de la
+1 ...
+2 ...
 
-présente loi, il peut être procédé à son classement par voie de décision assorti au besoin d'un plan de
-classement.
-2 Dans tous les cas, la ou les communes concernées seront consultées.
+Art. 53
+
+... 19
+
+1 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
 
 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
+19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
 11 Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
 14
 16
 
-13
-
-Art. 53
-
-Contenu du classement
-
-1 La décision de classement définit:
-
-a.
-
-l'objet classé, le cas échéant ses abords et l'intérêt qu'il présente;
-
-b.
-
-les mesures de protection déjà prises;
-
-c.
-
-les mesures de conservation ou de restauration nécessaires.
+12
 
 Art. 54
 
-Renvoi 11
+... 11, 19
 
-1 Les articles 22 à 28 de la présente loi sont applicables par analogie, sous réserve de l'autorité
-
-compétente.
+1 ...
 
 Section III
 Art. 55
 
-Entretien et conservation des objets classés
-Dispositions générales 11, 13
+... 19
+... 11, 13, 19
 
-1 Sous réserve des dispositions de l'article 56 ci-après, les monuments historiques et les antiquités
-
-classés doivent être entretenus par leur propriétaire.
-
-2 Les articles 29, alinéa 2, 30 et 31 sont au surplus applicables, sous réserve de l'autorité compétente.
+1 ...
+2 ...
 
 Art. 56
 
-Participation financière de l'Etat
+... 19
 
-1 L'Etat peut participer financièrement aux fouilles ainsi qu'à l'entretien et à la restauration des
-
-monuments historiques et antiquités classés.
+1 ...
 
 Art. 57
 
-16
+... 16, 19
 
-1 Le département en charge des monuments, sites et archéologie [F] peut réduire ou supprimer les
-
-subsides alloués pour des fouilles ou des restaurations lorsque les travaux ont été exécutés de
-manière non conforme aux conditions prescrites.
-[F]
-
-Voir l'organigramme de l'Etat de Vaud
+1 ...
 
 Art. 58
 
-Délégation de compétence
+... 19
 
-1 L'Etat peut confier l'entretien et la restauration d'objets protégés aux communes, à des personnes
-
-physiques ou morales poursuivant les buts définis à l'article premier.
-
-2 Il peut accorder des subventions pour couvrir tout ou partie des frais découlant de cette tâche.
+1 ...
+2 ...
 
 Art. 59
 
-Dispositions spéciales
+... 19
 
-1 Les dispositions spéciales pouvant figurer à la décision de classement sont réservées.
-
-Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-11
-13
-
-14
+1 ...
 
 Section IV
 Art. 60
 
-Fonds cantonal des monuments historiques
-Fonds
+... 19
+... 19
 
-1 Pour assurer le financement des tâches incombant à l'Etat en matière de conservation des
-
-monuments historiques et des antiquités, il est créé un «Fonds cantonal des monuments historiques».
+1 ...
 
 Art. 61
 
-Financement du fonds 16
+... 16, 19
 
-1 Ce fonds est alimenté par:
+1 ...
 
 a.
 
-un crédit annuel prévu au budget de l'Etat;
+...
 
 b.
 
-des libéralités et autres prestations.
+...
 
-2 Il est géré par le département en charge des monuments, sites et archéologie [F] .
+2 ...
 
-[F]
+Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
+Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
+13 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
+11
+19
 
-Voir l'organigramme de l'Etat de Vaud
+13
 
 Section V
 Art. 62
 
-Dispositions diverses
-Mention du classement au registre foncier
+... 19
+... 19
 
-1 Le classement d'un immeuble est mentionné au registre foncier conformément à l'article 962 CCS [K] .
-
-[K] Code civil suisse du 10 décembre 1907, RS 210
+1 ...
 
 Art. 63
 
@@ -1062,33 +973,18 @@ Art. 63
 
 Art. 64
 
-Acquisitions par l'Etat 9
+... 9, 19
 
-1 L'Etat peut procéder par voie contractuelle ou par voie d'expropriation à l'acquisition d'un monument
-
-historique ou d'une antiquité.
-
-2 La loi cantonale sur l'expropriation [L] est applicable.
-
-[L] Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+1 ...
+2 ...
 
 Art. 65
 
-Droit de préemption 16
+... 16, 19
 
-1 L'Etat a un droit de préemption légal sur les monuments historiques classés.
+1 ...
 2…
-3 Ce droit doit s'exercer dans un délai de trois mois.
-
-16
-4
-9
-
-Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-Modifié par la loi du 25.11.1974 entrée en vigueur le 01.01.1975
-Modifié par la loi du 20.02.1996 entrée en vigueur le 30.04.1996
-
-15
+3 ...
 
 Art. 66
 
@@ -1099,32 +995,17 @@ Art. 67
 
 Trouvailles et fouilles
 
-Régions archéologiques 16
+... 16, 19
 
-1 Le département en charge des monuments, sites et archéologie [F] détermine les régions
-
-archéologiques dans lesquelles tous travaux dans le sol ou sous les eaux doivent faire l'objet d'une
-autorisation.
-[F]
-
-Voir l'organigramme de l'Etat de Vaud
+1 ...
 
 Art. 68
 
-Signalement des trouvailles 8, 16
+Signalement des trouvailles 8, 16, 19
 
-1 La découverte de toute construction ancienne ou de tout objet archéologique doit être
+1 Toute découverte de curiosité naturelle doit être immédiatement signalée au département,
 
-immédiatement signalée au département en charge des monuments, sites et archéologie [F] et la
-découverte de toute curiosité naturelle au sens de l'article 724 CCS [K] au Département de la sécurité et
-de l'environnement [D] .
-[D] Mise à jour par la loi du 19.03.2002 modifiant celle du 10.12.1969 sur la protection de la nature,
-
-des monuments et des sites (R 2002 128)
-[F]
-
-Voir l'organigramme de l'Etat de Vaud
-[K] Code civil suisse du 10 décembre 1907, RS 210
+conformément à l'article 27 de la loi du 8 avril 2014 sur le patrimoine mobilier et immatériel (LPMI).
 
 Art. 69
 
@@ -1133,6 +1014,18 @@ Suspension des travaux 8
 1 Des travaux ne peuvent être poursuivis, sur les lieux de la découverte, que moyennant l'accord du
 
 département concerné.
+
+Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
+Modifié par la loi du 25.11.1974 entrée en vigueur le 01.01.1975
+9
+Modifié par la loi du 20.02.1996 entrée en vigueur le 30.04.1996
+16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
+8
+Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
+19
+4
+
+14
 
 Art. 70
 
@@ -1144,32 +1037,21 @@ Art. 71
 
 Art. 72
 
-Fouilles archéologiques 16
+... 16, 19
 
-1 Aucune fouille archéologique ne peut être entreprise sans l'autorisation du département en charge
-
-des monuments, sites et archéologie [F] . L'autorisation d'entreprendre de telles fouilles n'entraîne pas
-de droit sur les objets découverts.
-[F]
-
-Voir l'organigramme de l'Etat de Vaud
-
-16
-8
-
-Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-
-16
+1 ...
 
 Art. 73
-1 Le propriétaire d'un fonds dans lequel se trouvent des curiosités naturelles ou des antiquités offrant
 
-un intérêt scientifique est tenu de permettre les fouilles nécessaires.
+19
 
-2 De telles fouilles peuvent donner droit à une indemnité au sens de l'article 724, al. 2 CCS [K] .
+1 Le propriétaire d'un fonds dans lequel se trouvent des curiosités naturelles ou offrant un intérêt
 
-[K] Code civil suisse du 10 décembre 1907, RS 210
+scientifique est tenu de permettre les fouilles nécessaires.
+
+2 De telles fouilles peuvent donner droit à une indemnité au sens de l'article 724, al. 2 CCS [G] .
+
+[G] Code civil suisse du 10 décembre 1907, RS 210
 
 Chapitre VII
 Art. 74
@@ -1196,15 +1078,13 @@ Conseil d'Etat
 
 Art. 77
 
-Haute surveillance
+Haute surveillance 19
 
-1 Le Conseil d'Etat exerce la haute surveillance en matière de protection de la nature, des monuments
-
-et des sites.
+1 Le Conseil d'Etat exerce la haute surveillance en matière de protection de la nature.
 
 Art. 78
 
-Compétences spéciales 2, 6, 8, 9, 14, 16
+Compétences spéciales 2, 6, 8, 9, 14, 16, 19
 
 1 Indépendamment des autres compétences qui peuvent lui être attribuées par la présente loi ou ses
 
@@ -1221,6 +1101,22 @@ approuve les inventaires ;
 
 ...
 
+Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
+Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
+19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
+2
+Modifié par la loi du 23.02.1972 entrée en vigueur le 01.04.1972
+6
+Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
+9
+Modifié par la loi du 20.02.1996 entrée en vigueur le 30.04.1996
+14 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
+8
+
+16
+
+15
+
 4.
 
 tranche les conflits de compétence que pourrait soulever l'application de la présente loi et de ses
@@ -1229,23 +1125,7 @@ règlements d'application ;
 5.
 
 prend toutes mesures utiles pour assurer la collaboration avec les autorités des autres cantons en
-matière de protection de la nature, des monuments et des sites ;prend toutes mesures utiles pour
-assurer la collaboration avec les autorités des autres cantons en matière de protection de la nature,
-des monuments et des sites ;
-
-Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-Modifié par la loi du 23.02.1972 entrée en vigueur le 01.04.1972
-6
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-8
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-9
-Modifié par la loi du 20.02.1996 entrée en vigueur le 30.04.1996
-14 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
-16
-2
-
-17
+matière de protection de la nature ;
 
 6.
 
@@ -1261,16 +1141,16 @@ Composition 3, 8, 10
 
 le Conseil d'Etat.
 
-2 Présidée par le chef du Département de la sécurité et de l'environnement [D] , elle comprend
+2 Présidée par le chef du Département de la sécurité et de l'environnement [J] , elle comprend
 
 notamment le chef du Service des forêts, de la faune et de la nature , le chef du Service de
-l'aménagement du territoire [N] , le chef du Service des améliorations foncières , le chef du Service des
+l'aménagement du territoire [K] , le chef du Service des améliorations foncières , le chef du Service des
 eaux, sols et assainissement , ainsi que quatre membres au moins d'associations privées poursuivant
 les buts définis à l'article premier.
-[D] Mise à jour par la loi du 19.03.2002 modifiant celle du 10.12.1969 sur la protection de la nature,
+[J] Mise à jour par la loi du 19.03.2002 modifiant celle du 10.12.1969 sur la protection de la nature,
 
 des monuments et des sites (R 2002 128)
-[N] Service du développement territorial
+[K] Service du développement territorial
 
 Art. 80
 
@@ -1313,60 +1193,47 @@ Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
 3
 8
 
-18
+16
 
 Section III
 Art. 82
 
-Commission des monuments historiques
-Composition 10, 16
+... 19
+... 10, 16, 19
 
-1 La Commission des monuments historiques est composée de onze à treize membres, nommés par le
-
-Conseil d'Etat.
-
-2 Elle comprend notamment le conservateur cantonal des monuments et sites, l'archéologue cantonal,
-
-l'architecte cantonal, des professionnels actifs dans le domaine de l'architecture, de l'archéologie, de
-l'histoire régionale et de la formation académique de ces disciplines, ainsi que deux membres au moins
-d'associations privées poursuivant les buts définis par la présente loi.
-3 Un représentant du département en charge du patrimoine culturel mobilier et immatériel [O] participe
-
-aux travaux lorsque ceux-ci portent sur un bien culturel immobilier lié à un élément du patrimoine
-culturel mobilier ou immatériel.
-[O] Voir l'organigramme de l'Etat de Vaud
+1 ...
+2 ...
+3 ...
 
 Art. 83
 
-Compétences
+... 19
 
-1 La commission a un caractère consultatif.
-2 Elle peut proposer toutes mesures propres à concourir aux buts de la présente loi.
-3 Elle peut déléguer ses pouvoirs à des sous-commissions permanentes ou occasionnelles.
+1 ...
+2 ...
+3 ...
 
 Art. 84
 
-11, 16
+... 11, 16, 19
 
-1 Elle donne son préavis notamment :
+1 ...
 
 1.
 
-sur l'inscription à l'inventaire des monuments historiques, des sites bâtis et archéologiques ;
+...
 
 2.
 
-sur les décisions de classement et de déclassement des monuments historiques, des sites bâtis et
-archéologiques ;
+...
 
 3.
 
-sur les achats ou expropriations envisagés ;
+...
 
 4.
 
-sur les projets de travaux affectant des monuments historiques, des sites bâtis et
-archéologiques (art. 47, 54, 58) ;
+...
 
 5.
 
@@ -1374,84 +1241,55 @@ archéologiques (art. 47, 54, 58) ;
 
 6.
 
-sur tout autre point relevant de la protection, de la conservation et de la mise en valeur des
-monuments historiques, des sites bâtis et archéologiques du canton.
-
-Modifié par la loi du 19.03.2002 entrée en vigueur le 07.06.2002
-Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-11 Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
-10
-16
-
-19
+...
 
 Section IV
 Art. 85
 
 Commissions spéciales
-Commissions spéciales
+Commissions spéciales 19
 
 1 Le Conseil d'Etat peut nommer des commissions spéciales pour l'exécution de missions déterminées
 
-relatives à la protection de la nature, des monuments et des sites.
+relatives à la protection de la nature.
 
 Art. 86
-1 La commission pour la protection de la nature et la commission des monuments historiques peuvent
 
-désigner dans les diverses régions du canton des correspondants ayant mission d'informateurs.
+19
+
+1 La commission pour la protection de la nature peut désigner dans les diverses régions du canton des
+
+correspondants ayant mission d'informateurs.
+
+Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
+Modifié par la loi du 19.03.2002 entrée en vigueur le 07.06.2002
+16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
+11 Modifié par la loi du 11.02.2003 entrée en vigueur le 01.01.2004
+19
+10
+
+17
 
 Section V
 Art. 87
 
 Départements
-Compétences 2, 8, 10, 14, 16
+Compétences 2, 8, 10, 14, 16, 19
 
-1 L'exécution de la présente loi relève respectivement du département en charge du patrimoine naturel
-
-et paysager pour la protection de la nature et du paysage [P] , et du département en charge des
-monuments, sites et archéologie pour la protection des monuments historiques et des sites
-archéologiques (ci-après : le département compétent) [F] .
+1 L'exécution de la présente loi relève du département.
 2…
 3…
+4 Le département peut confier à des spécialistes, notamment au conservateur de la nature, certaines
 
-4 Le département compétent peut confier à des spécialistes, notamment à l'archéologue cantonal, au
-
-conservateur cantonal des monuments et des sites et au conservateur de la nature, certaines tâches
-qui lui incombent.
+tâches qui lui incombent.
 5…
-
-[F]
-
-Voir l'organigramme de l'Etat de Vaud
-[P]
-
-Voir l'organigramme de l'Etat de Vaud
 
 Art. 87a
 
-Recours et ordre de remise en état 18
+... 18, 19
 
-1 Le chef du département en charge des monuments, sites et archéologie est compétent pour recourir
-
-au sens de l'article 104a LATC [H] , lorsqu'il invoque des griefs relatifs à la protection du patrimoine bâti.
-
-Modifié par la loi du 23.02.1972 entrée en vigueur le 01.04.1972
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-10 Modifié par la loi du 19.03.2002 entrée en vigueur le 07.06.2002
-14 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
-16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-18 Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
-2
-8
-
-20
-
-2 Il est également compétent pour suspendre et, le cas échéant, supprimer ou modifier, aux frais du
-
-propriétaire, tous travaux qui ne sont pas conformes aux prescriptions légales ou réglementaires en
-matière de protection du patrimoine bâti, conformément à l'article 105 LATC. Il peut déléguer cette
-tâche au service.
-[H] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+1 ...
+2 ...
 
 Art. 88
 
@@ -1471,13 +1309,26 @@ Art. 89
 
 Art. 90
 
-Droit de recours
+Droit de recours 19
 
 1 Outre les propriétaires touchés, les communes, de même que les associations d'importance
 
-cantonale, qui, aux termes de leurs statuts, se vouent à la protection de la nature, des monuments et
-des sites, ont qualité pour recourir contre les décisions prises en application de la présente loi et
-susceptibles de recours.
+cantonale, qui, aux termes de leurs statuts, se vouent à la protection de la nature, ont qualité pour
+recourir contre les décisions prises en application de la présente loi et susceptibles de recours.
+
+Modifié par la loi du 23.02.1972 entrée en vigueur le 01.04.1972
+Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
+10 Modifié par la loi du 19.03.2002 entrée en vigueur le 07.06.2002
+14 Modifié par la loi du 17.12.2008 entrée en vigueur le 01.03.2009
+16 Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
+19 Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
+18 Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
+6
+Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
+2
+8
+
+18
 
 Art. 91
 
@@ -1491,8 +1342,8 @@ Art. 92
 1 Celui qui contrevient à la présente loi ou à ses règlements d'application, ainsi qu'aux mesures prises
 
 en exécution de ces lois et règlements, est passible d'une amende pouvant s'élever jusqu'à vingt mille
-francs. La poursuite a lieu conformément à la loi sur les contraventions [Q] .
-[Q] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+francs. La poursuite a lieu conformément à la loi sur les contraventions [L] .
+[L] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 
 Art. 93
 1 La poursuite a lieu sans préjudice du droit de l'Etat d'exiger, selon les circonstances, la suppression
@@ -1502,16 +1353,6 @@ ou la modification des travaux portant atteinte à l'objet protégé, ainsi que 
 Art. 94
 1 Toutes autres dispositions pénales, tant fédérales que cantonales, demeurent réservées.
 
-16
-8
-6
-
-Modifié par la loi du 08.04.2014 entrée en vigueur le 01.11.2014
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-
-21
-
 Chapitre XI
 
 Dispositions transitoires et finales
@@ -1519,25 +1360,33 @@ Dispositions transitoires et finales
 Art. 95
 1 Tous les plans d'extension cantonaux édictés en application de l'article 53, chiffre 3, et 56 ter de la loi
 
-du 5 février 1941 sur les constructions et l'aménagement du territoire [H] demeurent en vigueur aussi
+du 5 février 1941 sur les constructions et l'aménagement du territoire [E] demeurent en vigueur aussi
 longtemps que leur objet n'aura pas été classé conformément aux articles 20 et suivants de la présente
 loi.
-[H] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[E] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
 Art. 96
-1 Sont et demeurent classés en vertu de la présente loi, les monuments historiques, antiquités, sites ou
 
-curiosités naturelles classés en vertu de la loi du 4 juin 1951 sur la conservation des antiquités et des
-monuments historiques [R] .
+19
+
+1 Sont et demeurent classés en vertu de la présente loi les sites ou curiosités naturelles classés en
+
+vertu de la loi du 4 juin 1951 sur la conservation des antiquités et des monuments historiques.
 2 Sont et demeurent reconnus les musées locaux reconnus en vertu de l'article 26 de ladite loi.
-3 Les régions archéologiques déterminées en application de ladite loi subsistent également.
-
-[R] R 1951 p.83
+3 ...
 
 Art. 97
 1 La loi du 4 juin 1951 sur la conservation des antiquités et des monuments historiques et son arrêté
 
 d'application du 13 juin 1952 sont abrogés.
+
+6
+19
+
+Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
+Modifié par la loi du 30.11.2021 entrée en vigueur le 01.06.2022
+
+19
 
 Art. 98
 
@@ -1559,23 +1408,15 @@ les arbres dont le diamètre est supérieur à 30 cm, les cordons boisés, les b
 régime forestier et les haies vives. Les arbres faisant partie des vergers sont exclus de cette
 protection.
 
-Modifié par la loi du 28.02.1973 entrée en vigueur le 09.03.1973
-Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
-12 Modifié par la loi du 03.05.2005 entrée en vigueur le 01.07.2005
-3
-8
-
-22
-
 Art. 99
 
 5
 
 1 La présente loi est applicable aux plantations ne respectant pas la limite au fonds voisin, sauf
 
-disposition contraire du code rural et foncier [S] .
+disposition contraire du code rural et foncier [M] .
 
-2 Les plantations ne respectant pas les distances prescrites par la législation sur les routes [T] alors
+2 Les plantations ne respectant pas les distances prescrites par la législation sur les routes [N] alors
 
 qu'elles sont classées ou protégées peuvent néanmoins être écimées, le cas échéant abattues, outre
 les cas prévus par la présente loi, si elles présentent un danger pour la circulation.
@@ -1583,32 +1424,38 @@ les cas prévus par la présente loi, si elles présentent un danger pour la cir
 
 abattues, outre les cas prévus par la présente loi, si elles compromettent la stabilité des rives et des
 coteaux bordant un cours d'eau dépendant du domaine public, au sens de la législation sur la police
-des eaux [E] .
+des eaux [O] .
 4 Seules les autorités désignées par ces législations spéciales sont compétentes pour statuer sur
 
 l'écimage ou l'abattage de la plantation classée ou protégée, le code rural et foncier demeurant réservé.
-[E] Loi du 03.12.1957 sur la police des eaux dépendant du domaine public (BLV 721.01)
-[S] Code rural et foncier du 08.12.1987 (BLV 211.41)
-[T] Loi du 10.12.1991 sur les routes (BLV 725.01); Règlement du 19.01.1994 d'application de la loi
+[M] Code rural et foncier du 08.12.1987 (BLV 211.41)
+[N] Loi du 10.12.1991 sur les routes (BLV 725.01); Règlement du 19.01.1994 d'application de la loi
 
 du 10.12.1991 sur les routes (BLV 725.01.1)
+[O] Loi du 03.12.1957 sur la police des eaux dépendant du domaine public (BLV 721.01)
 
 Art. 99a
 
-Dispositions transitoires de la loi du 11.02.2003[U]
+Dispositions transitoires de la loi du 11.02.2003[P]
 
 1 Les modifications liées à la procédure d'adoption des décisions et plans de classement ne sont pas
 
 applicables aux décisions et plans sur lesquels le Département de la sécurité et de l'environnement et
 le Département des infrastructures se sont déjà prononcés au moment de l'entrée en vigueur de la
 présente loi.
-[U] Correspond à l'article 2 de la loi modifiante du 11.02.2003
+[P] Correspond à l'article 2 de la loi modifiante du 11.02.2003
+
+Modifié par la loi du 28.02.1973 entrée en vigueur le 09.03.1973
+Modifié par la loi du 19.06.1995 entrée en vigueur le 29.08.1995
+12 Modifié par la loi du 03.05.2005 entrée en vigueur le 01.07.2005
+5
+Modifié par la loi du 25.11.1987 entrée en vigueur le 01.05.1988
+3
+8
+
+20
 
 Art. 100
 1 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 
-5
-
-Modifié par la loi du 25.11.1987 entrée en vigueur le 01.05.1988
-
-23
+21
