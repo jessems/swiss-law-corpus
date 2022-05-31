@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/32"
 title: "Ordinance of 15 November 2017 on the Surveillance of Post and Telecommunications (SPTO)"
 short: "SPTO"
 lang: "en"
-version: "2019-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20191203/en/xml/fedlex-data-admin-ch-eli-cc-2018-32-20191203-en-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20220601/en/xml/fedlex-data-admin-ch-eli-cc-2018-32-20220601-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Surveillance of Post and Telecommunications
 
 (SPTO)
 
-of 15 November 2017 (Status as of 3 December 2019)
+of 15 November 2017 (Status as of 1 June 2022)
 
 The Swiss Federal Council,
 
@@ -141,6 +141,7 @@ Outside normal working hours and on public holidays, the PTSS shall provide the 
 - b. issuing assignments for the activation of real-time surveillance in accordance with Articles 54–59;
 - c. issuing assignments for the conduct of retrospective urgent surveillance activities in accordance with Articles 60–63, 65 and 66;
 - d. issuing assignments for missing and wanted person searches in accordance with Articles 67 and 68, with the exception of the network coverage analysis in preparation for an antenna search in accordance with Article 64;
+- d<sup>bis</sup>.[^7] issuing assignments for the mobile phone localisation of suspected terrorists in accordance with Article 68*a*;
 - e. the rectification of faults.
 
 <sup>2</sup> The TSPs, with the exception of those with reduced surveillance duties in accordance with Article 51, and providers of derived communication services with more extensive surveillance duties in accordance with Article 52 must be able to support the PTSS so that it may provide the services in accordance with paragraph 1 at any time. The PTSS must be able to contact them at any time.
@@ -159,7 +160,8 @@ The PTSS shall publish statistics every year about the surveillance activities o
 - b. of retroactive surveillance measures;
 - c. of instances in which information was provided;
 - d. of missing person searches;
-- e. of wanted person searches.
+- e. of wanted person searches;
+- f.[^8] of mobile phone localisations of suspected terrorists.
 
 <sup>2</sup>
 
@@ -167,7 +169,7 @@ The statistics in accordance with paragraph 1 shall indicate:
 
 - a. the type of offence;
 - b. the canton of the ordering authority, the ordering federal authority or, in the case of missing person searches, also an authority from the Principality of Liechtenstein, and in the case of information, the competent cantonal or federal authority (Art. 1 para. 2 lets c–f);
-- c. the type of information, surveillance, missing person search or wanted person search;
+- c.[^9] the nature of the information, surveillance, missing person search or wanted person search or mobile phone localisation of suspected terrorists;
 - d. the duration of surveillance, if applicable;
 - e. the fees;
 - f. the compensation.
@@ -228,7 +230,7 @@ The following types of surveillance may be ordered:
 
 ###### Art. 17 Requests for information
 
-<sup>1</sup> Requests for information from the authorities specified in Article 15 SPTA to TSPs, providers of derived communication services and operators of internal telecommunications networks as well as the information returned to the authorities are transmitted in the online request procedure or via the interfaces using the processing system specified in the PSO-PTSS[^7].
+<sup>1</sup> Requests for information from the authorities specified in Article 15 SPTA to TSPs, providers of derived communication services and operators of internal telecommunications networks as well as the information returned to the authorities are transmitted in the online request procedure or via the interfaces using the processing system specified in the PSO-PTSS[^10].
 
 <sup>2</sup> If the online request procedure using the processing system is unavailable for technical reasons, requests for information and the information returned to the authorities may be submitted to the PTSS by post or fax.
 
@@ -258,7 +260,7 @@ The following types of surveillance may be ordered:
 
 ###### Art. 20 Recording personal details in the case of mobile services
 
-<sup>1</sup> In the case of mobile services, TSPs and retailers in accordance with Article 2 letter f SPTA must, on supplying the means of access or on the initial activation of the service, verify the identity of the subscriber by means of a passport, an identity card or a foreign national identity card in accordance with Article 71 and 71*a* of the Ordinance of 24 October 2007[^8] on Admission, Period of Stay and Employment. They must retain an easily legible copy of the identity document.
+<sup>1</sup> In the case of mobile services, TSPs and retailers in accordance with Article 2 letter f SPTA must, on supplying the means of access or on the initial activation of the service, verify the identity of the subscriber by means of a passport, an identity card or a foreign national identity card in accordance with Article 71 and 71*a* of the Ordinance of 24 October 2007[^11] on Admission, Period of Stay and Employment. They must retain an easily legible copy of the identity document.
 
 <sup>2</sup>
 
@@ -276,7 +278,7 @@ In the case of the natural persons, the following details must be recorded:
 In the case of legal entities, the following details must be recorded:
 
 - a. name, registered office and contact details for the legal entity;
-- b. business identification number (UID) in accordance with the Federal Act of 18 June 2010[^9] on the Business Identification Number;
+- b. business identification number (UID) in accordance with the Federal Act of 18 June 2010[^12] on the Business Identification Number;
 - c. if available, the names and forenames of the persons who will use the provider’s services.
 
 <sup>4</sup>
@@ -309,7 +311,7 @@ The PTSS shall declare a provider of derived communication services to be a prov
 - a. 100 requests for information in the past 12 months (effective date: 30 June);
 - b. annual turnover in Switzerland of CHF 100 million in two successive financial years, provided a large part of its business operations provides derived communication services and 5,000 subscribers use the provider’s services.
 
-<sup>2</sup> If a provider controls one or more undertakings required to file financial reports as defined in Article 963 paragraph 2 of the Code of Obligations[^10], the provider and the controlled undertakings must be regarded as a single unit when calculating the values in accordance with paragraph 1.
+<sup>2</sup> If a provider controls one or more undertakings required to file financial reports as defined in Article 963 paragraph 2 of the Code of Obligations[^13], the provider and the controlled undertakings must be regarded as a single unit when calculating the values in accordance with paragraph 1.
 
 <sup>3</sup> Providers that exceed or fail to meet the criteria in paragraph 1 letter b must notify the PTSS of this in writing within three months of the end of their financial year and submit related supporting documents.
 
@@ -392,6 +394,8 @@ The providers concerned must conduct the following types of searches (Art. 68):
 - b. real-time surveillance of content and secondary telecommunications data in the case of network access services or applications (Art. 68 let. b);
 - c. real-time surveillance of secondary telecommunications data in the case of network access services or applications (Art. 68 let. c);
 - d. retroactive surveillance in the case of network access services or applications (Art. 68 let. d).
+
+<sup>5</sup> The providers concerned must conduct the mobile phone localisation of suspected terrorists by means of real-time surveillance of secondary telecommunications data in the case of network access services or applications (Art. 68*a*).[^14]
 
 ## Section 2 Quality Assurance
 
@@ -573,7 +577,7 @@ The request for information shall contain information about the NAT translation 
 - e. if required for identification, the type of transport protocol;
 - f. the date and time.
 
-###### Art. 39[^11] Information Request Type IR_9_NAT: Information on NAT translation procedures
+###### Art. 39[^15] Information Request Type IR_9_NAT: Information on NAT translation procedures
 
 <sup>1</sup>
 
@@ -602,7 +606,7 @@ The request for information shall contain the following information about the NA
 Information Request Type IR_10_TEL comprises the following information about subscribers to telephony and multimedia services:
 
 - a. if available, the unique subscriber identifier (e.g. customer number);
-- b.[^12] in the case of mobile services, details of the natural person or legal entity in accordance with Article 20 and, if known, further contact details and the sex of the natural person;
+- b.[^16] in the case of mobile services, details of the natural person or legal entity in accordance with Article 20 and, if known, further contact details and the sex of the natural person;
 - c. in the case of the other telephony and multimedia services, the identification information specified in Article 19 and, if known, details of the natural person or legal entity, further contact details and the sex of the natural person;
 - d.
   the following information about each telephony and multimedia service obtained by the subscriber from the provider:
@@ -738,7 +742,7 @@ Information Request Type IR_17_PAY comprises the following information about the
 
 <sup>3</sup>
 
-The request for information shall specify the period to which the request relates. It shall contain at least one of the following query criteria:[^13]
+The request for information shall specify the period to which the request relates. It shall contain at least one of the following query criteria:[^17]
 
 - a. the subscriber identifier (e.g. customer number);
 - b. the service identifier (e.g. telephone number, SIP URI, user name);
@@ -903,7 +907,8 @@ Surveillance Type RT_23_NA_CC_IRI involves the real-time surveillance of a netwo
 Surveillance Type RT_24_TEL_IRI comprises the real-time surveillance of a telephony and multimedia service and, if applicable, converging services, in particular SMS, voice mail and RCS. The following secondary telecommunications data of the telecommunication that is sent, processed or received via the services under surveillance must be transmitted in real time:
 
 - a. the date and the time of logging-in and logging-out processes and their result;
-- b. the AAA information used by the services under surveillance and the information on registration and subscription events and the corresponding responses, in particular the subscriber identifier (e.g. SIP URI, IMPI), the IMSI in the case of mobile communications and – if applicable – the customer’s and server’s IP addresses and port numbers as well as details of the protocol used;
+- b.[^18] the AAA information used by the services under surveillance and the information on registration and subscription events and the corresponding responses, in particular the subscriber identifier (e.g. SIP URI, IMPI) and the IMSI in the case of mobile communications;
+- b<sup>bis</sup>.[^19] if applicable, the customer’s and server’s IP addresses and port numbers as well as details of the protocol used;
 - c. the signalling information, in particular on the serving system, on subscriber status and on service quality;
 - d. if applicable, the presence information;
 - e.
@@ -1040,11 +1045,11 @@ The ordering authority shall itself arrange for reference communications to be m
 
 ###### Art. 66 Surveillance Type AS_34: Antenna search
 
-<sup>1</sup> Surveillance Type AS_34 comprises the retroactive surveillance of all communications, communication attempts and instances of network access that have taken place via a specific mobile radio cell or a specific public WLAN access point over a period of up to two hours.[^14]
+<sup>1</sup> Surveillance Type AS_34 comprises the retroactive surveillance of all communications, communication attempts and instances of network access that have taken place via a specific mobile radio cell or a specific public WLAN access point over a period of up to two hours.[^20]
 
 <sup>2</sup> The TSP shall supply the secondary telecommunications data resulting from paragraph 1 relating to previous telecommunications traffic in accordance with Article 60 and 61.
 
-## Section 11 Missing Person and Wanted Person Searches
+## Section 11 Missing Person and Wanted Person Searches and Mobile Phone Localisation of Suspected Terrorists<sup>[^21]</sup>
 
 ###### Art. 67 Types of surveillance EP: Missing person search
 
@@ -1067,6 +1072,16 @@ The following types of surveillance may be ordered for a search for convicted pe
 - b. one of the types of real-time surveillance of secondary telecommunications data of network access services or applications in accordance with Articles 54, 56 or 58;
 - c. one of the types of retroactive surveillance in accordance with Articles 60–63;
 - d. an antenna search in accordance with Article 66 and the corresponding preparations in accordance with Article 64 and 65.
+
+###### Art. 68a[^22] Surveillance Type ML_50_RT: Mobile phone localisation of suspected terrorists in real time
+
+<sup>1</sup> Surveillance Type ML_50_RT may be ordered for the mobile phone localisation of suspected terrorists in accordance with Article 23*q* paragraph 3 of the Federal Act of 21 March 1997[^23] on Measures to Safeguard Internal Security.
+
+<sup>2</sup> It comprises the combination of real-time surveillance of the secondary telecommunications data required for mobile phone localisation in the case of mobile network access services, mobile telephone and multimedia services and, if applicable, convergent mobile services, in particular SMS, Voice Mail and RCS.
+
+<sup>3</sup> In the case of mobile network access services, the secondary telecommunications data from telecommunications traffic in accordance with Article 54 paragraph 2 letters a–c, g and h and paragraph 3 must be transmitted.
+
+<sup>4</sup> In the case of mobile telephone and multimedia services and convergent mobile services, the secondary telecommunications data from telecommunications traffic in accordance with Article 56 paragraph 1 letters a, b, d and e numbers 1 and 9 and paragraph 2 must be transmitted.
 
 ## Section 12 Off-Network Identifiers
 
@@ -1100,13 +1115,13 @@ The PTSS shall provide electronic forms and interfaces to be used by those conce
 
 ###### Art. 72 Repeal of another enactment
 
-The Ordinance of 31 October 2001[^15] on the Surveillance of Post and Telecommunications is repealed.
+The Ordinance of 31 October 2001[^24] on the Surveillance of Post and Telecommunications is repealed.
 
 ###### Art. 73 Amendment of other enactments
 
 The ordinances below are amended as follows:
 
-**1.** and **2.** …[^16]
+…[^25]
 
 ###### Art. 74 Transitional provisions
 
@@ -1129,13 +1144,21 @@ Within 24 months of this Ordinance coming into force:
 
 <sup>7</sup>
 
-Until the new processing system procured under the telecommunications surveillance[^17] programme comes into operation:
+Until the new processing system procured under the telecommunications surveillance[^26] programme comes into operation:
 
 - a. the PTSS may continue to compile statistics (Art. 12) in accordance with the previous law;
 - b. information provision (Art. 35–48) and surveillance activities (Art. 54–68) shall continue to be carried out with the existing system, the previous formats and the corresponding forms. They shall be transmitted using a secure means of transmission authorised by the PTSS, by post or fax; Article 17 paragraphs 1–2 does not apply;
 - c. information provision based on a flexible name search in accordance with Article 27 in conjunction with Articles 35, 40, 42 and 43 is not possible; from the date on which the new system comes into operation, it will only be carried out by TSPs and providers of derived communication services with more extensive duties to provide information in accordance with Article 22 that have modified their systems accordingly.
 
 <sup>8</sup> Within 12 months of the new processing system coming into operation, TSPs and providers of derived communication services with more extensive duties to provide information in accordance with Article 22 shall modify their systems in order to supply the information specified in Articles 35–37 and 40–42 and in Article 27 in conjunction with Articles 35, 40 and 42 automatically via the query interface of the processing system (Art. 18 para. 2) and in order to be able to carry out the flexible name search in accordance with Article 27 in conjunction with Articles 35, 40, 42 and 43.
+
+###### Art. 74a[^27] Transitional provision to the Amendment of 4 May 2022 relating to the mobile phone localisation of suspected terrorists
+
+<sup>1</sup> The PTSS shall adapt its processing system within 12 months of the replacement of the real-time system components of the processing systems in order to be able to conduct the mobile phone localisation of suspected terrorists in a standardised manner and record the same in the statistics.
+
+<sup>2</sup> The TSPs, with the exception of those with reduced surveillance duties (Art. 51), and providers of derived communication services with more extensive surveillance duties (Art. 52) shall adapt their systems within 12 months of the replacement of the real-time system components of the processing systems in order to be able to conduct the mobile phone localisation of suspected terrorists (Art. 68*a*) in a standardised manner.
+
+<sup>3</sup> If the mobile phone localisation of suspected terrorists cannot yet be conducted in a standardised manner in accordance with Article 68*a*, providers shall instead conduct the types of surveillance specified in Article 54 and, if required, Articles 56 and 63. The PTSS shall pass on the data in accordance with Articles 54 and 63 to the authorised authorities. The PTSS shall only pass on the data in accordance with Article 56 to the extent specified in Article 68*a*. If its processing system is unable to guarantee this filtering, it shall not pass on any data. It shall destroy data that it does not pass on. The fees and compensation are determined by the type of surveillance ordered (Art. 54, 56 and 63).
 
 ###### Art. 75 Commencement
 
@@ -1202,14 +1225,24 @@ Annex
 [^4]: SR 121
 [^5]: SR 121.1
 [^6]: SR 780.12
-[^7]: SR 780.12
-[^8]: SR 142.201
-[^9]: SR 431.03
-[^10]: SR 220
-[^11]: The correction of 9 April 2019 relates to the French text only (AS 2019 1201).
-[^12]: The correction of 3 Dec. 2019 relates to the French text only (AS 2019 4085).
-[^13]: The correction of 6 March 2018 relates to the French text only (AS 2018 989).
-[^14]: The correction of 3 July 2018 relates to the Italian text only (AS 2018 2551).
-[^15]: [AS 2001 3111; 2004 1431, 2021 Art. 7, 3383; 2006 4705 No II 77; 2007 4029; 2011 5955; 2016 4337 No II; 2017 4151 Annex 4 No II 11]
-[^16]: The amendments may be consulted under AS 2018 147.
-[^17]: BBl 2015 3033
+[^7]: Inserted by No I 12 of the O of 4 May 2022 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2022 301).
+[^8]: Inserted by No I 12 of the O of 4 May 2022 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2022 301).
+[^9]: Amended by No I 12 of the O of 4 May 2022 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2022 301).
+[^10]: SR 780.12
+[^11]: SR 142.201
+[^12]: SR 431.03
+[^13]: SR 220
+[^14]: Inserted by No I 12 of the O of 4 May 2022 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2022 301).
+[^15]: The correction of 9 April 2019 relates to the French text only (AS 2019 1201).
+[^16]: The correction of 3 Dec. 2019 relates to the French text only (AS 2019 4085).
+[^17]: The correction of 6 March 2018 relates to the French text only (AS 2018 989).
+[^18]: Amended by No I 12 of the O of 4 May 2022 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2022 301).
+[^19]: Inserted by No I 12 of the O of 4 May 2022 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2022 301).
+[^20]: The correction of 3 July 2018 relates to the Italian text only (AS 2018 2551).
+[^21]: Amended by No I 12 of the O of 4 May 2022 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2022 301).
+[^22]: Inserted by No I 12 of the O of 4 May 2022 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2022 301).
+[^23]: SR 120
+[^24]: [AS 2001 3111; 2004 1431, 2021 Art. 7, 3383; 2006 4705 No II 77; 2007 4029; 2011 5955; 2016 4337 No II; 2017 4151 Annex 4 No II 11]
+[^25]: The amendments may be consulted under AS 2018 147.
+[^26]: BBl 2015 3033
+[^27]: Inserted by No I 12 of the O of 4 May 2022 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2022 301).
