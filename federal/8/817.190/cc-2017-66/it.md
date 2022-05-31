@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/66"
 title: "Ordinanza del 16 dicembre 2016 concernente la macellazione e il controllo delle carni (OMCC)"
 short: "OMCC"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-66-20220101-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2017-66-20220601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente la macellazione e il controllo delle carni
 
 (OMCC)
 
-del 16 dicembre 2016 (Stato 1° gennaio 2022)
+del 16 dicembre 2016 (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -867,6 +867,8 @@ Il veterinario ufficiale verifica regolarmente e in funzione dei rischi che i ma
 
 <sup>2</sup> I risultati dei controlli vanno registrati e valutati. Nell’ambito del controllo dell’igiene occorre tener conto dei risultati del controllo autonomo e dei sistemi documentati quali le certificazioni.
 
+<sup>3</sup> I risultati dei controlli devono essere registrati nel sistema d’informazione per i dati sui controlli secondo gli articoli 6–9 dell’ordinanza del 23 ottobre 2013[^59] sui sistemi d’informazione nel campo dell’agricoltura.[^60]
+
 ###### Art. 56 Ulteriori compiti
 
 <sup>1</sup>
@@ -890,7 +892,7 @@ Nel singolo caso, il veterinario cantonale può incaricare il veterinario uffici
 
 <sup>1</sup> Il veterinario ufficiale registra quotidianamente i risultati del controllo degli animali da macello e delle carni nonché degli ulteriori controlli, riassume i relativi dati in una statistica e allestisce ogni anno un rapporto generale d’attività, all’indirizzo del veterinario cantonale.
 
-<sup>2</sup> L’autorità cantonale di esecuzione registra i risultati del controllo degli animali da macello e del controllo delle carni nell’apposito sistema d’informazione Fleko di cui all’ordinanza del 6 giugno 2014[^59] concernente i sistemi d’informazione per il servizio veterinario pubblico (O-SISVet) oppure li fa trasmettere a Fleko dai sistemi informatici dei macelli. Devono essere registrati o comunicati i numeri BDTA dei macelli e i dati di cui all’allegato 2*a* numero 2 O-SISVet.[^60]
+<sup>2</sup> L’autorità cantonale di esecuzione registra i risultati del controllo degli animali da macello e del controllo delle carni nel sistema d’informazione sui risultati del controllo degli animali da macello e del controllo delle carni (Fleko) di cui all’ordinanza del 27 aprile 2022[^61] concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare (O-SIFA) oppure li fa trasmettere a Fleko dai sistemi informatici dei macelli. Devono essere registrati o comunicati i numeri BDTA dei macelli e i dati di cui all’allegato 3 numero 2 O-SIFA.[^62]
 
 <sup>3</sup> La documentazione di cui al capoverso 1 deve essere conservata per tre anni civili.
 
@@ -930,11 +932,11 @@ Il veterinario cantonale mette a disposizione dell’USAV, su richiesta:
 - d. le autorizzazioni di cui all’articolo 6;
 - e. le dichiarazioni sanitarie.
 
-<sup>4</sup> ...[^61]
+<sup>4</sup> ...[^63]
 
 # Capitolo 7: Emolumenti
 
-###### Art. 60[^62] Emolumenti per il controllo degli animali da macello e delle carni
+###### Art. 60[^64] Emolumenti per il controllo degli animali da macello e delle carni
 
 <sup>1</sup> Gli emolumenti per il controllo degli animali da macello e delle carni sono calcolati in funzione del lavoro necessario per il controllo. Possono essere riscossi emolumenti soltanto per i controlli funzionali allo scopo della LDerr.
 
@@ -979,7 +981,7 @@ Indipendentemente dalla specie animale, l’emolumento in funzione del tempo imp
 - a. per le attività dei veterinari ufficiali, da 100 a 160 franchi all’ora;
 - b. per le attività degli assistenti specializzati ufficiali addetti al controllo degli animali da macello e al controllo delle carni, da 60 a 100 franchi all’ora.
 
-###### Art. 61[^63] Altri emolumenti
+###### Art. 61[^65] Altri emolumenti
 
 <sup>1</sup> Per la sorveglianza di un’uccisione in azienda o al pascolo per la produzione di carne da parte dei veterinari ufficiali i Cantoni possono fissare un emolumento da 100 a 160 franchi all’ora.
 
@@ -995,13 +997,13 @@ Indipendentemente dalla specie animale, l’emolumento in funzione del tempo imp
 
 ###### Art. 62 Abrogazione e modifica di altri atti normativi
 
-<sup>1</sup> L’ordinanza del 23 novembre 2005[^64] concernente la macellazione e il controllo delle carni è abrogata.
+<sup>1</sup> L’ordinanza del 23 novembre 2005[^66] concernente la macellazione e il controllo delle carni è abrogata.
 
 <sup>2</sup> Il seguente atto normativo è modificato come segue:
 
-...[^65]
+...[^67]
 
-###### Art. 63[^66] Disposizione transitoria
+###### Art. 63[^68] Disposizione transitoria
 
 Le persone che all’entrata in vigore della presente ordinanza hanno terminato la formazione per cacciatori o la terminano entro il 30 aprile 2018 sono considerate persone esperte ai sensi dell’articolo 21..
 
@@ -1067,11 +1069,13 @@ La presente ordinanza entra in vigore il 1° maggio 2017.
 [^56]: Nuovo testo giusta il n. II 1 dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
 [^57]: Introdotta dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
 [^58]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^59]: RS 916.408
-[^60]: Nuovo testo giusta l’all. n. 1 dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^61]: Abrogato dall’all. n. 1 dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4543).
-[^62]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^63]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^64]: [RU 2005 5493, 2006 4807 4809, 2007 561 all. 2 n. 2 2711 n. II 1, 2008 5169, 2011 2699 all. 8 n. II 2 5453 all. 2 n. II 2, 2013 3041 n. I 8, 2014 1691 all. 3 n. II 6, 2015 3629 5201 all. n. II 3]
-[^65]: La mod. può essere consultata alla RU 2017 411.
-[^66]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 719).
+[^59]: RS 919.117.71
+[^60]: Introdotto dall’all. 4 n. II 6 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^61]: RS 916.408
+[^62]: Nuovo testo giusta l’all. 4 n. II 6 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^63]: Abrogato dall’all. n. 1 dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4543).
+[^64]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^65]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^66]: [RU 2005 5493, 2006 4807 4809, 2007 561 all. 2 n. 2 2711 n. II 1, 2008 5169, 2011 2699 all. 8 n. II 2 5453 all. 2 n. II 2, 2013 3041 n. I 8, 2014 1691 all. 3 n. II 6, 2015 3629 5201 all. n. II 3]
+[^67]: La mod. può essere consultata alla RU 2017 411.
+[^68]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 719).

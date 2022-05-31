@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/66"
 title: "Ordonnance du 16 décembre 2016 concernant l'abattage d'animaux et le contrôle des viandes (OAbCV)"
 short: "OAbCV"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-66-20220101-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-66-20220601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant l’abattage d’animaux et le contrôle des viandes
 
 (OAbCV)
 
-du 16 décembre 2016 (Etat le 1<sup>er</sup> janvier 2022)
+du 16 décembre 2016 (Etat le 1<sup>er</sup> juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -867,6 +867,8 @@ Quant à l’abattoir, le vétérinaire officiel vérifie régulièrement et en 
 
 <sup>2</sup> Les résultats des contrôles doivent être consignés et évalués. Lors du contrôle de l’hygiène, les résultats de l’autocontrôle et des systèmes documentés, tels que les certifications, doivent être pris en considération.
 
+<sup>3</sup> Les résultats des contrôles doivent être saisis dans le système d’information pour les données de contrôle visés aux art. 6 à 9 de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture[^63].[^64]
+
 ###### Art. 56 Autres tâches
 
 <sup>1</sup>
@@ -890,7 +892,7 @@ Dans des cas particuliers, le vétérinaire cantonal peut charger le vétérinai
 
 <sup>1</sup> Le vétérinaire officiel doit consigner chaque jour par écrit les résultats du contrôle des animaux avant l’abattage, ceux du contrôle des viandes et des autres contrôles effectués. Il en fait une statistique et établit chaque année un rapport général des activités à l’attention du vétérinaire cantonal.
 
-<sup>2</sup> L’autorité d’exécution cantonale saisit les résultats du contrôle des animaux avant l’abattage et du contrôle des viandes dans le système d’information Fleko prévu à cet effet, visé dans l’ordonnance du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public (OSIVét)[^63] ou les fait transmettre au Fleko via les systèmes informatiques de l’abattoir. Il faut saisir ou transmettre le numéro BDTA de l’abattoir et les données énumérées dans l’annexe 2*a*, ch. 2, OSIVét.[^64]
+<sup>2</sup> L’autorité d’exécution cantonale saisit les résultats du contrôle des animaux avant l’abattage et du contrôle des viandes dans le système d’information pour les résultats du contrôle des animaux avant l’abattage et du contrôle des viandes (Fleko) visé dans l’ordonnance du 27 avril 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire (O-SICAL)[^65] ou les fait transmettre à Fleko via les systèmes informatiques de l’abattoir. Il faut saisir ou transmettre le numéro BDTA de l’abattoir et les données énumérées dans l’annexe 3, ch. 2, O-SICAL.[^66]
 
 <sup>3</sup> Les pièces mentionnées à l’al. 1 doivent être conservées durant trois années civiles.
 
@@ -930,11 +932,11 @@ Le vétérinaire cantonal met à la disposition de l’OSAV, sur demande:
 - d. les autorisations visées à l’art. 6;
 - e. les déclarations sanitaires.
 
-<sup>4</sup> …[^65]
+<sup>4</sup> …[^67]
 
 # Chapitre 7 Émoluments
 
-###### Art. 60[^66] Émoluments pour le contrôle des animaux avant l’abattage et le contrôle des viandes
+###### Art. 60[^68] Émoluments pour le contrôle des animaux avant l’abattage et le contrôle des viandes
 
 <sup>1</sup> Les émoluments pour le contrôle des animaux avant l’abattage et le contrôle des viandes sont calculés en fonction du travail nécessaire au contrôle. Des émoluments ne peuvent être perçus que dans la mesure où ils servent le but de la LDAl.
 
@@ -978,7 +980,7 @@ L’émolument de contrôle selon le temps consacré s’élève à, indépendam
 - a. 100 à 160 francs l’heure pour les activités des vétérinaires officiels;
 - b. 60 à 100 francs l’heure pour les activités des assistants officiels affectés au contrôle des animaux avant l’abattage et au contrôle des viandes.
 
-###### Art. 61[^67] Autres émoluments
+###### Art. 61[^69] Autres émoluments
 
 <sup>1</sup> Pour la surveillance, par les vétérinaires officiels, des animaux mis à mort à la ferme ou au pré pour la production de viande, les cantons peuvent fixer un émolument de 100 à 160 francs l’heure.
 
@@ -994,13 +996,13 @@ L’émolument de contrôle selon le temps consacré s’élève à, indépendam
 
 ###### Art. 62 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance du 23 novembre 2005 sur l’abattage d’animaux et le contrôle des viandes[^68] est abrogée.
+<sup>1</sup> L’ordonnance du 23 novembre 2005 sur l’abattage d’animaux et le contrôle des viandes[^70] est abrogée.
 
 <sup>2</sup> L’acte mentionné ci-après est modifié comme suit:
 
-…[^69]
+…[^71]
 
-###### Art. 63[^70] Disposition transitoire
+###### Art. 63[^72] Disposition transitoire
 
 Les personnes ayant achevé la formation de chasseur à la date d’entrée en vigueur de la présente ordonnance ou au plus tard le 30 avril 2018 sont considérées comme qualifiées au sens de l’art. 21.
 
@@ -1070,11 +1072,13 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2017.
 [^60]: Nouvelle teneur selon le ch. II 1 de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2069).
 [^61]: Introduite par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
 [^62]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
-[^63]: RS 916.408
-[^64]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 31 oct. 2018 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^65]: Abrogé par l’annexe ch. 1 de l’O du 31 oct. 2018 concernant les systèmes d’information du service vétérinaire public, avec effet au 1er janv. 2019 (RO 2018 4543).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
-[^68]: [RO 2005 5493, 2006 4807 4809, 2007 561 annexe 2 ch. 2 2269 2711 ch. II 1, 2008 5169, 2011 2699 annexe 8 ch. II 2 5453 annexe 2 ch. II 2, 2013 3041 ch. I 8, 2014 1691 annexe 3 ch. II 6, 2015 3629 5201 annexe ch. II 3]
-[^69]: Les mod. peuvent être consultées au RO 2017 411.
-[^70]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 719).
+[^63]: RS 919.117.71
+[^64]: Introduit par l’annexe 4 ch. II 6 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
+[^65]: RS 916.408
+[^66]: Nouvelle teneur selon l’annexe 4 ch. II 6 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
+[^67]: Abrogé par l’annexe ch. 1 de l’O du 31 oct. 2018 concernant les systèmes d’information du service vétérinaire public, avec effet au 1er janv. 2019 (RO 2018 4543).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
+[^69]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2521).
+[^70]: [RO 2005 5493, 2006 4807 4809, 2007 561 annexe 2 ch. 2 2269 2711 ch. II 1, 2008 5169, 2011 2699 annexe 8 ch. II 2 5453 annexe 2 ch. II 2, 2013 3041 ch. I 8, 2014 1691 annexe 3 ch. II 6, 2015 3629 5201 annexe ch. II 3]
+[^71]: Les mod. peuvent être consultées au RO 2017 411.
+[^72]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 719).
