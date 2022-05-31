@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.21"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/128785/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/218971/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22934"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über den Grossen Rat (Grossratsgesetz, GRG)
-vom 04.06.2013 (Stand 01.01.2014)
+vom 04.06.2013 (Stand 01.06.2022)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 74 bis 83 der Kantonsverfassung 1) und gestützt auf
@@ -67,7 +67,7 @@ näheren Ausführung der Bestimmungen dieses Gesetzes.
 1.4 Aufsicht
 Art. 4
 1
-Der Grosse Rat übt die Oberaufsicht über den Regierungsrat, die Geschäftsführung der obersten Gerichte, der Generalstaatsanwaltschaft und der Justizleitung sowie über die Verwaltung und die anderen Träger öffentlicher Aufgaben aus.
+Der Grosse Rat übt die Oberaufsicht über den Regierungsrat, die Geschäftsführung der obersten Gerichte, der Generalstaatsanwaltschaft und der Justizleitung sowie über die Verwaltung und die anderen Träger öffentlicher Aufga ben aus.
 2
 
 Die Oberaufsicht bezweckt die politische Kontrolle der Staatstätigkeit durch
@@ -121,8 +121,7 @@ Der Grosse Rat stellt, gestützt auf den Bericht des Regierungsrates zur Gesamte
 Art. 8
 Vereidigung
 1
-Jedes Ratsmitglied legt nach der amtlichen Feststellung des Wahlergebnisses
-durch den Grossen Rat (Art. 7) den Eid oder das Gelübde ab.
+Jedes Ratsmitglied legt nach der amtlichen Feststellung des Wahlergebnisses durch den Grossen Rat (Art. 7) den Eid oder das Gelübde ab.
 2
 
 Wer sich weigert, den Eid oder das Gelübde zu leisten, verzichtet auf das
@@ -259,8 +258,7 @@ vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 1) nahestehende Person
 Bei Behandlung von Erlassen und allgemein verbindlichen Beschlüssen besteht keine Ausstandspflicht.
 3
 
-Die Ausstandspflicht gilt für die Vorbereitung, Beratung und Beschlussfassung
-im Grossen Rat und in seinen Organen.
+Die Ausstandspflicht gilt für die Vorbereitung, Beratung und Beschlussfassung im Grossen Rat und in seinen Organen.
 4
 
 Im Zweifelsfall entscheidet der Grosse Rat oder das entsprechende Ratsorgan.
@@ -402,7 +400,8 @@ Ständige Kommissionen sind die Aufsichtskommissionen, die Kommission für
 Staatspolitik und Aussenbeziehungen sowie die Sachbereichskommissionen.
 3
 
-Die ständigen Kommissionen nehmen während der ganzen Legislatur die Aufgaben aus ihrem Zuständigkeitsbereich nach Massgabe der Grossratsgesetzgebung wahr.
+Die ständigen Kommissionen nehmen während der ganzen Legislatur die
+Aufgaben aus ihrem Zuständigkeitsbereich nach Massgabe der Grossratsgesetzgebung wahr.
 4
 
 Besondere Kommissionen nehmen die ihnen vom Grossen Rat zugewiesenen Aufgaben wahr.
@@ -503,7 +502,8 @@ Angelegenheiten, die diese besonders betreffen.
 3
 
 Sie hat das Recht, bei Beschlüssen des Grossen Rates, die den Berner Jura
-oder die französischsprachige Bevölkerung des Wahlkreises Biel-Seeland besonders betreffen, eine gesonderte Auszählung der Stimmen zu verlangen (Deputationsabstimmung).
+oder die französischsprachige Bevölkerung des Wahlkreises Biel-Seeland besonders betreffen, eine gesonderte Auszählung der Stimmen zu verlangen
+(Deputationsabstimmung).
 
 3.7 Fraktionen
 Art. 32
@@ -533,7 +533,7 @@ Art. 34
 Grundsatz
 1
 Der Grosse Rat, die Ratsorgane und die Ratsmitglieder haben im Rahmen
-dieses Gesetzes Anspruch auf alle Informationen, die zur Erfüllung ihrer Aufgaben geeignet und erforderlich sind.
+dieses Gesetzes Anspruch auf alle Informationen, die zur Erfüllung ihrer Aufga ben geeignet und erforderlich sind.
 2
 
 Die Informationsrechte richten sich ergänzend nach der Informationsgesetzgebung.
@@ -626,8 +626,7 @@ SR 272
 
 3
 
-Der Regierungsrat kann einer Kommission anstelle der Akteneinsicht oder
--herausgabe einen besonderen Bericht anbieten, wenn dies zur Wahrung des
+Der Regierungsrat kann einer Kommission anstelle der Akteneinsicht oder herausgabe einen besonderen Bericht anbieten, wenn dies zur Wahrung des
 Amtsgeheimnisses unerlässlich erscheint. Die Kommission entscheidet, ob ein
 Bericht erstellt werden soll und innert welcher Frist. Geht der Bericht nicht innert dieser Frist ein, muss der Kommission unverzüglich der volle Informationszugang gewährt werden.
 Art. 39
@@ -1016,8 +1015,8 @@ Die Finanzmotion beauftragt den Regierungsrat oder die Justizleitung, eine finan
 Aufgaben- und Finanzplan zu ergreifen.
 2
 
-Beschliesst der Grosse Rat eine Finanzmotion zum Aufgaben- und Finanzplan, haben Regierungsrat oder Justizleitung mit dem folgenden Aufgaben- und
-Finanzplan zu berichten, wie sie die Motion umgesetzt haben. Weichen sie davon ab, haben sie dies in diesem folgenden Aufgaben- und Finanzplan einlässlich zu begründen.
+Beschliesst der Grosse Rat eine Finanzmotion zum Aufgaben- und Finanzplan, haben Regierungsrat oder Justizleitung mit dem folgenden Aufgabenund Finanzplan zu berichten, wie sie die Motion umgesetzt haben. Weichen sie
+davon ab, haben sie dies in diesem folgenden Aufgaben- und Finanzplan einlässlich zu begründen.
 Art. 65
 Postulat
 1
@@ -1181,6 +1180,76 @@ Wahlen können ausnahmsweise durch Aufstehen erfolgen.
 
 Kein Ratsmitglied ist zur Stimmabgabe verpflichtet.
 
+Art. 77a * Externe Stimmabgabe in Krisensituationen
+1
+Das Büro des Grossen Rates kann für Sessionen mit Zweidrittelsmehrheit der
+Stimmenden abschliessend beschliessen, dass Ratsmitglieder extern abstimmen dürfen, sofern
+a
+b
+
+eine Krisensituation vorliegt und
+die Repräsentativität von Fraktionen oder Wahlkreisen im Grossen Rat
+aus diesem Grund stark gefährdet ist.
+2
+Der Beschluss nach Absatz 1
+a
+b
+
+begründet, inwiefern eine Krisensituation vorliegt (Abs. 1 Bst. a),
+legt die Kriterien bezüglich starker Gefährdung der Repräsentativität von
+Fraktionen oder Wahlkreisen fest (Abs. 1 Bst. b),
+c
+legt abschliessend die technischen Anforderungen an die externe Stimmabgabe fest.
+3
+Stimmen Ratsmitglieder von extern ab,
+a
+b
+
+gelten sie bei Abstimmungen im Sinne von Artikel 76 als anwesend,
+werden sie wie üblich entschädigt.
+4
+Der Beschluss nach Absatz 1 ist
+a
+b
+
+sofort anwendbar,
+für längstens zwei aufeinanderfolgende Sessionen gültig.
+
+151.21
+
+24
+
+Art. 77b * Zirkulationsverfahren in Krisensituationen
+1
+Das Büro des Grossen Rates kann für Sessionsgeschäfte des Grossen Rates
+mit Zweidrittelsmehrheit der Stimmenden abschliessend beschliessen, dass
+über ein Geschäft schriftlich im Zirkulationsverfahren abgestimmt wird, sofern
+a
+b
+
+eine Krisensituation vorliegt,
+die Beratungs- und Beschlussfähigkeit des Grossen Rates (Art. 76) aus
+diesem Grund stark gefährdet ist,
+c
+das Geschäft dringend durch den Grossen Rat zu beschliessen ist und
+d
+sich das Geschäft für eine Beschlussfassung im Zirkulationsverfahren eignet.
+2
+Der Beschluss nach Absatz 1
+a
+b
+
+begründet die Kriterien nach Absatz 1,
+legt abschliessend die technischen Anforderungen an die Stimmabgabe
+fest.
+3
+Wer an einer Abstimmung im Zirkulationsverfahren teilnimmt,
+a
+b
+
+gilt als anwesend im Sinne von Artikel 76,
+wird wie üblich entschädigt.
+
 Art. 78
 Mehrheit
 1
@@ -1202,6 +1271,10 @@ nächsten Sitzung beraten. Für den Beschluss gilt das Mehr nach Artikel 78.
 
 Wahlgeschäfte können nicht in Wiedererwägung gezogen werden.
 
+25
+
+151.21
+
 8 Wahlen durch den Grossen Rat
 8.1 Allgemeine Bestimmungen
 Art. 80
@@ -1213,11 +1286,6 @@ Wahlen durch.
 
 Gewählt ist, wer mehr als die Hälfte der gültigen Stimmen erreicht (absolutes
 Mehr).
-
-151.21
-
-24
-
 3
 
 Erreichen mehr Kandidatinnen und Kandidaten, als zu wählen sind, das absolute Mehr, sind diejenigen mit der höchsten Stimmenzahl gewählt.
@@ -1254,6 +1322,11 @@ Die Wahlen werden schriftlich und geheim durchgeführt.
 
 Kandidieren mehr Personen, als Sitze zu besetzen sind, erfolgt die Wahl mit
 einem Wahlzettel, der gleich viele Linien aufweist, wie Sitze zu besetzen sind.
+
+151.21
+
+26
+
 3
 
 Kandidieren gleich viele oder weniger Personen, als Sitze zu besetzen sind,
@@ -1267,11 +1340,6 @@ Stimmabgabe gelten dann die Bestimmungen von Artikel 84 Absatz 2 Buchstaben b un
 
 Enthält der ausgefüllte Wahlzettel mehr Namen, als Mandate zu vergeben
 sind, werden die überzähligen Namen vom Ende der Liste her gestrichen.
-
-25
-
-151.21
-
 6
 
 Für die Bestimmung des absoluten Mehrs werden leere und ungültige Wahlzettel nicht gezählt. Vorbehalten ist Absatz 4 Satz 2 und 3.
@@ -1308,6 +1376,11 @@ Art. 84
 Wiederwahl
 1
 Die Wahlen werden schriftlich und geheim durchgeführt.
+
+27
+
+151.21
+
 2
 
 Stellt sich eine Person nach Ablauf der Amtsdauer erneut zur Verfügung, findet eine Wiederwahl statt. Die Wiederwahl verläuft wie folgt:
@@ -1325,10 +1398,6 @@ andere Namen aufweisen, werden für die Berechnung des absoluten
 Mehrs mitgezählt.
 Kandidatinnen und Kandidaten, die das absolute Mehr nicht erreichen,
 können an der folgenden Wahl nach Artikel 85 teilnehmen.
-
-151.21
-
-26
 
 Art. 85
 Wahl
@@ -1361,6 +1430,10 @@ Kommt auch mit dem fünften Wahlgang keine Wahl zustande, wird das
 Wahlverfahren vorläufig ausgesetzt. Das Büro des Grossen Rates setzt
 einen neuen Wahltermin fest.
 
+151.21
+
+28
+
 Art. 86
 Ergänzendes Recht
 1
@@ -1375,11 +1448,6 @@ Petitionen an den Grossen Rat werden durch eine seiner Kommissionen behandelt.
 
 Unterstützt die zuständige Kommission das Begehren der Petition, kann sie
 einen parlamentarischen Vorstoss oder eine parlamentarische Initiative einreichen. Lehnt sie das Begehren ab, beantragt sie dem Grossen Rat, von der Pe tition ohne weitere Folge Kenntnis zu nehmen.
-
-27
-
-151.21
-
 3
 
 Für aufsichtsrechtliche Anzeigen an den Grossen Rat gilt das Verfahren der
@@ -1415,6 +1483,10 @@ Beitrag an Deputation und Fraktionen
 Die Deputation und die Fraktionen erhalten jährlich einen Beitrag an die
 Kosten ihrer Sekretariate.
 
+29
+
+151.21
+
 11 Dienstleistungen für den Grossen Rat
 11.1 Parlamentsdienste
 Art. 91
@@ -1431,19 +1503,14 @@ der parlamentarischen Arbeit.
 4
 
 a
-
-Sie erfüllen für den Grossen Rat insbesondere folgende Aufgaben:
-Führung der Sekretariate des Büros und der Sekretariate der Kommissionen des Grossen Rates,
-
-151.21
 b
 c
 d
 e
 f
 
-28
-
+Sie erfüllen für den Grossen Rat insbesondere folgende Aufgaben:
+Führung der Sekretariate des Büros und der Sekretariate der Kommissionen des Grossen Rates,
 Beratung der Ratsorgane und der Ratsmitglieder in Verfahrens-, Rechtsund Sachfragen,
 Beratung des Grossratspräsidiums im Grossen Rat,
 Vorbereitung parlamentseigener Projekte, Vorlagen und Geschäfte,
@@ -1468,12 +1535,16 @@ Rechnung für den Grossen Rat.
 2
 
 Das Personal der Parlamentsdienste untersteht der kantonalen Personalgesetzgebung, sofern die Grossratsgesetzgebung nichts anderes bestimmt.
+
+151.21
+
+30
+
 3
 
 Das Büro des Grossen Rates schafft die erforderlichen Personalstellen zur
 Erbringung der Leistungen der Parlamentsdienste für den Grossen Rat und
-seine Organe und weist nach Anhörung des Personalamtes jede Funktion einer
-Gehaltsklasse zu.
+seine Organe und weist nach Anhörung des Personalamtes jede Funktion einer Gehaltsklasse zu.
 Art. 94
 Informationsrechte
 1
@@ -1482,13 +1553,7 @@ Die Organe des Grossen Rates können der Generalsekretärin oder dem Generalsekr
 11.2 Staatskanzlei
 Art. 95
 1
-Die Staatskanzlei und die Parlamentsdienste treffen gemeinsam die erforderlichen organisatorischen Massnahmen, damit der Grosse Rat und seine Organe
-ihre Aufgaben erfüllen können.
-
-29
-
-151.21
-
+Die Staatskanzlei und die Parlamentsdienste treffen gemeinsam die erforderlichen organisatorischen Massnahmen, damit der Grosse Rat und seine Organe ihre Aufgaben erfüllen können.
 2
 
 Die Staatskanzlei koordiniert die Aufgaben seitens des Regierungsrates mit
@@ -1519,6 +1584,11 @@ Art. 97
 Leistungsvereinbarungen
 1
 Die Leistungserbringung der Parlamentsdienste für den Grossen Rat und seine Organe wird durch Vereinbarung mit dem Büro des Grossen Rates geregelt.
+
+31
+
+151.21
+
 2
 
 Die Leistungserbringung der Staatskanzlei und allenfalls weiterer Organisationseinheiten der Kantonsverwaltung für den Grossen Rat und seine Organe
@@ -1540,11 +1610,6 @@ durch das Büro des Grossen Rates gewählt.
 3
 
 Es ist auf eine angemessene Vertretung der beiden Amtssprachen in der Redaktionskommission zu achten.
-
-151.21
-
-30
-
 Art. 99
 Aufgaben
 1
@@ -1567,6 +1632,15 @@ Bedürfen Vorkommnisse von grosser Tragweite der Klärung, kann der Grosse
 Rat nach Anhören des Regierungsrates, der obersten Gerichte, der Generalstaatsanwaltschaft, der Justizleitung oder der anderen Träger öffentlicher Aufgaben eine parlamentarische Untersuchungskommission (PUK) einsetzen. Der
 Untersuchungskommission obliegt hauptsächlich die politische Wertung der
 Vorkommnisse.
+
+1)
+
+BSG 103.1
+
+151.21
+
+32
+
 2
 
 Die Einsetzung erfolgt durch Grossratsbeschluss. Darin werden der Auftrag,
@@ -1586,16 +1660,6 @@ Die parlamentarische Untersuchungskommission trifft die für ihre Untersuchung e
 2
 
 Für die Ermittlung des Sachverhalts und die Beweiserhebung gelten sinngemäss die Bestimmungen des VRPG, der ZPO und der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) 2).
-1)
-2)
-
-BSG 103.1
-SR 312.0
-
-31
-
-151.21
-
 3
 
 Richtet sich eine Untersuchung ganz oder vorwiegend gegen eine bestimmte
@@ -1606,25 +1670,33 @@ Informationsrechte und Schweigepflicht
 Die parlamentarische Untersuchungskommission verfügt über die gleichen Informationsrechte wie die Aufsichtskommissionen.
 2
 
-Sie kann überdies
-
 a
+b
+c
+d
 
+e
+f
+2)
+
+Sie kann überdies
 die Herausgabe sämtlicher Akten verlangen, die sie zur Erfüllung ihres
 Auftrags benötigt,
-b
 Personen im Dienste des Kantons als Zeuginnen und Zeugen einvernehmen,
-c
 Auskunftspersonen befragen,
-d
 von Personen und Amtsstellen ausserhalb der Kantonsverwaltung mündliche oder schriftliche Auskünfte einholen und Unterlagen anfordern, wobei
 das Recht zur Zeugnisverweigerung nach Artikel 160 ff. ZPO anwendbar
 ist,
-e
 Sachverständige beiziehen,
-f
 Augenscheine vornehmen.
+SR 312.0
+
+33
+
+151.21
+
 3
+
 Personen im Dienste des Kantons (Art. 45) sind der parlamentarischen Untersuchungskommission gegenüber zur Aussage verpflichtet, es sei denn, sie
 werden als Auskunftspersonen befragt.
 4
@@ -1643,11 +1715,6 @@ herausgegebenen Akten und in die Gutachten, Berichte und Einvernahmeprotokolle d
 Die parlamentarische Untersuchungskommission kann dieses Recht
 einschränken oder verweigern, wenn es im Interesse der Untersuchung oder
 zum Schutz anderer Personen unerlässlich ist.
-
-151.21
-
-32
-
 3
 
 Sie darf nur auf Beweismittel abstellen, deren wesentlicher Inhalt den Betroffenen zugänglich gemacht worden ist und zu deren Inhalt die Betroffenen
@@ -1669,6 +1736,11 @@ Absatz 2 Buchstaben b bis f beizuwohnen und Ergänzungsfragen zu stellen sowie i
 Die parlamentarische Untersuchungskommission kann dieses Recht
 einschränken oder verweigern, wenn das Interesse an der Untersuchung oder
 der Schutz betroffener Personen es erfordert. Sie teilt in diesem Fall dem Regierungsrat den wesentlichen Inhalt mündlich oder schriftlich mit.
+
+151.21
+
+34
+
 3
 
 Der Regierungsrat kann sich zunächst vor der parlamentarischen Untersuchungskommission zum Ergebnis der Untersuchung und anschliessend gegenüber dem Grossen Rat mit einem Bericht äussern. Bei einer Untersuchung hinsichtlich anderer Träger öffentlicher Aufgaben kann der Regierungsrat vorgängig eine Stellungnahme der betroffenen Trägerschaft einholen.
@@ -1688,11 +1760,6 @@ Der Bericht der parlamentarischen Untersuchungskommission wird veröffentlicht, 
 
 Die Veröffentlichung umfasst auch den Bericht des Regierungsrates an den
 Grossen Rat.
-
-33
-
-151.21
-
 Art. 106
 Wirkung auf andere Verfahren und Abklärungen
 1
@@ -1716,6 +1783,11 @@ bis 31. Mai 2014 über die Besondere Rechnung des Grossen Rates.
 2
 
 Das Büro des Grossen Rates gemäss bisherigem Recht fasst die für die fristgerechte Umsetzung der neuen Grossratsgesetzgebung nötigen Beschlüsse.
+
+35
+
+151.21
+
 Art. 108
 Änderung von Erlassen
 1
@@ -1726,12 +1798,6 @@ Folgende Erlasse werden geändert:
 4.
 5.
 6.
-1)
-2)
-3)
-4)
-5)
-6)
 
 Gesetz vom 13. September 2004 über das Sonderstatut des Berner Juras
 und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG)1):
@@ -1741,16 +1807,6 @@ und der Verwaltung (Organisationsgesetz, OrG)3):
 Personalgesetz vom 16. September 2004 (PG)4):
 Gesetz vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG)5):
 Gesetz vom 1. Dezember 1999 über die Finanzkontrolle (Kantonales Finanzkontrollgesetz, KFKG)6):
-BSG 102.1
-BSG 107.1
-BSG 152.01
-BSG 153.01
-BSG 620.0
-BSG 622.1
-
-151.21
-
-34
 
 Art. 109
 Aufhebung eines Erlasses
@@ -1767,46 +1823,80 @@ Artikel 107 tritt am 1. Januar 2014 in Kraft.
 
 Bern, 4. Juni 2013
 
+1)
+2)
+3)
+4)
+5)
+6)
+
+BSG 102.1
+BSG 107.1
+BSG 152.01
+BSG 153.01
+BSG 620.0
+BSG 622.1
+
 Im Namen des Grossen Rates
 Der Präsident: Antener
 Der Staatsschreiber: Auer
-
-35
-
-151.21
-
-Änderungstabelle - nach Beschluss
-Beschluss
-04.06.2013
-
-Inkrafttreten
-01.01.2014
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-13-86
 
 151.21
 
 36
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-
+Änderungstabelle - nach Beschluss
 Beschluss
 04.06.2013
+29.11.2021
+29.11.2021
 
 Inkrafttreten
 01.01.2014
+01.06.2022
+01.06.2022
+
+Element
+Erlass
+Art. 77a
+Art. 77b
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 13-86
+22-041
+22-041
+
+37
+
+151.21
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 77a
+Art. 77b
+
+Beschluss
+04.06.2013
+29.11.2021
+29.11.2021
+
+Inkrafttreten
+01.01.2014
+01.06.2022
+01.06.2022
+
+Änderung
+Erstfassung
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+13-86
+22-041
+22-041
