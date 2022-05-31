@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordonnance du 18 août 2004 sur les médicaments vétérinaires (OMédV)"
 short: "OMédv"
 lang: "fr"
-version: "2022-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20220128/fr/xml/fedlex-data-admin-ch-eli-cc-2004-592-20220128-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2004-592-20220601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les médicaments vétérinaires
 
 (OMédV)
 
-du 18 août 2004 (Etat le 28 janvier 2022)
+du 18 août 2004 (Etat le 1<sup>er</sup> juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -511,22 +511,22 @@ Les gérants de pharmacies vétérinaires privées ou de commerces de détail ai
 
 <sup>1</sup>
 
-Outre la saisie des données de contrôle visée à l’art. 31, al. 4, les autorités cantonales compétentes saisissent régulièrement les données de contrôle ci-dessous dans le système d’information pour les données d’exécution du service vétérinaire public (ASAN) visé dans l’ordonnance du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public[^76]:
+Outre la saisie des données de contrôle visée à l’art. 31, les autorités cantonales compétentes saisissent régulièrement les données de contrôle ci-dessous dans le système d’information pour les données d’exécution du service vétérinaire public visé dans l’ordonnance du 27 avril 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire[^76]:[^77]
 
 - a. les mesures administratives ordonnées;
 - b. les plaintes pénales.
 
 <sup>2</sup> L’OSAV évalue ces données et les publie sous une forme appropriée.
 
-###### Art. 34[^77] Exigences auxquelles doivent satisfaire les organes de contrôle
+###### Art. 34[^78] Exigences auxquelles doivent satisfaire les organes de contrôle
 
 <sup>1</sup> Les contrôleurs doivent justifier de qualifications professionnelles adéquates et d’une expérience pratique; ils doivent au surplus suivre régulièrement une formation continue.
 
-<sup>2</sup> Les contrôleurs doivent être indépendants des exploitations qu’ils contrôlent. Ils doivent se récuser dans les cas visés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^78].
+<sup>2</sup> Les contrôleurs doivent être indépendants des exploitations qu’ils contrôlent. Ils doivent se récuser dans les cas visés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^79].
 
 ## Section 2 Exigences relatives au traitement des données de consommation
 
-###### Art. 35[^79] Obligation de communiquer des données
+###### Art. 35[^80] Obligation de communiquer des données
 
 <sup>1</sup>
 
@@ -536,19 +536,19 @@ L’OSAV peut demander:
 - b. que les vétérinaires responsables techniques qui prescrivent des aliments médicamenteux ou des prémélanges pour aliments médicamenteux lui communiquent les données consignées sur le formulaire électronique officiel d’ordonnance;
 - c. que les autorités et organismes concernés lui communiquent les données nécessaires à l’exécution de la présente ordonnance.
 
-<sup>2</sup> …[^80]
+<sup>2</sup> …[^81]
 
 ###### Art. 36 Collections de données
 
-<sup>1</sup> L’OSAV traite les données personnelles visées aux art. 16, 33 et 35.[^81]
+<sup>1</sup> L’OSAV traite les données personnelles visées aux art. 16, 33 et 35.[^82]
 
 <sup>2</sup> Les organes de contrôle compétents en vertu de la présente ordonnance sont autorisés à traiter les données personnelles de leur propre chef.
 
-<sup>3</sup> L’OSAV et l’institut peuvent se transmettre les données collectées et les mettre à la disposition de l’OFSP et de l’OFAG.[^82]
+<sup>3</sup> L’OSAV et l’institut peuvent se transmettre les données collectées et les mettre à la disposition de l’OFSP et de l’OFAG.[^83]
 
 <sup>4</sup> Les données peuvent être publiées sous forme anonymisée.
 
-<sup>5</sup> Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992 sur la protection des données[^83].
+<sup>5</sup> Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992 sur la protection des données[^84].
 
 # Chapitre 6 Dispositions finales
 
@@ -556,23 +556,23 @@ L’OSAV peut demander:
 
 La modification du droit en vigueur est réglée à l’annexe 3.
 
-###### Art. 38[^84] Modification des annexes 2 et 5
+###### Art. 38[^85] Modification des annexes 2 et 5
 
 Le DFI procède au besoin à l’adaptation de l’annexe 2 et, en accord avec le Département fédéral de l’économie, de la formation et de la recherche, à l’adaptation de l’annexe 5, en fonction de l’état des connaissances techniques et scientifiques.
 
 ###### Art. 39 Dispositions transitoires
 
-<sup>1</sup> …[^85]
+<sup>1</sup> …[^86]
 
 <sup>2</sup> Les organes de contrôle doivent satisfaire aux exigences fixées à l’art. 34 dans un délai de cinq ans à compter de l’entrée en vigueur de la présente ordonnance.
 
-<sup>3</sup> …[^86]
+<sup>3</sup> …[^87]
 
 <sup>4</sup> Les prémélanges pour aliments médicamenteux dont l’information n’indique pas si le mélange est adapté au procédé de préparation prévu (art. 19, let. c) peuvent encore être utilisés jusqu’au 1<sup>er</sup> janvier 2007.
 
 <sup>5</sup> Les médicaments conservés après le 1<sup>er</sup> janvier 2005 par une personne n’étant pas habilitée à remettre des médicaments doivent être étiquetés et munis d’instructions d’utilisation conformément aux art. 4 et 5.
 
-###### Art. 39a[^87] Dispositions transitoires relatives à la modification du 11 mars 2016
+###### Art. 39a[^88] Dispositions transitoires relatives à la modification du 11 mars 2016
 
 <sup>1</sup> Les art. 16, 17, al. 1, 35, al. 1, let. b, et 36, al. 1, s’appliquent par analogie au formulaire papier d’ordonnance de l’OSAV jusqu’à ce que le formulaire d’ordonnance électronique soit disponible.
 
@@ -584,7 +584,7 @@ Le DFI procède au besoin à l’adaptation de l’annexe 2 et, en accord avec l
 
 <sup>5</sup> Les médicaments contenant de la phénylbutazone peuvent être administrés jusqu’au 1<sup>er</sup> avril 2018 aux animaux domestiqués de la famille zoologique des *Equidae* visés à l’art. 12, al. 3. Le délai d’attente est de six mois.
 
-###### Art. 39b[^88] Disposition transitoire de la modification du 16 décembre 2016
+###### Art. 39b[^89] Disposition transitoire de la modification du 16 décembre 2016
 
 Les principes actifs qui étaient inscrits dans l’ancien droit aux listes a et b de l’annexe 2 et qui ne peuvent plus, selon le nouveau droit, être utilisés conformément aux exigences de l’ancien droit peuvent encore être administrés au titre de médicaments vétérinaires à des animaux de rente jusqu’au 31 décembre 2020.
 
@@ -643,7 +643,7 @@ Annexe 2
 
 La liste contient des principes actifs qui, dans le respect des domaines d’application et des modes d’administration mentionnés, peuvent être administrés comme médicaments vétérinaires à des animaux de rente sans qu’il soit nécessaire de fixer des délais d’attente.
 
-Les principes actifs figurant dans la présente liste peuvent être utilisés pour la fabrication de médicaments à usage vétérinaire selon l’art. 9, al. 2, let. a à c<sup>bis</sup>, LPTh[^89], destinés à des animaux de rente.
+Les principes actifs figurant dans la présente liste peuvent être utilisés pour la fabrication de médicaments à usage vétérinaire selon l’art. 9, al. 2, let. a à c<sup>bis</sup>, LPTh[^90], destinés à des animaux de rente.
 
 ## 1 Domaine d’application
 
@@ -850,7 +850,7 @@ Annexe 3
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^90]
+…[^91]
 
 Annexe 4
 
@@ -952,17 +952,18 @@ Il est interdit de remettre à titre de stocks des médicaments qui contiennent 
 [^74]: RS 817.032
 [^75]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 961).
 [^76]: RS 916.408
-[^77]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 961).
-[^78]: RS 172.021
-[^79]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 961).
-[^80]: Abrogé par l’art. 20 ch. 1 de l’O du 31 oct. 2018 concernant le système d’information sur les antibiotiques en médecine vétérinaire, avec effet au 1er janv. 2019 (RO 2018 4353).
-[^81]: Nouvelle teneur selon l’art. 20 ch. 1 de l’O du 31 oct. 2018 concernant le système d’information sur les antibiotiques en médecine vétérinaireen vigueur depuis le 1er janv. 2019 (RO 2018 4353).
-[^82]: Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1455).
-[^83]: RS 235.1
-[^84]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 961).
-[^85]: Abrogé par l’annexe 2 ch. II 1 de l’O du 23 nov. 2005 sur les denrées alimentaires et les objets usuels, avec effet au 1er janv. 2006 (RO 2005 5451).
+[^77]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 961).
+[^79]: RS 172.021
+[^80]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 961).
+[^81]: Abrogé par l’art. 20 ch. 1 de l’O du 31 oct. 2018 concernant le système d’information sur les antibiotiques en médecine vétérinaire, avec effet au 1er janv. 2019 (RO 2018 4353).
+[^82]: Nouvelle teneur selon l’art. 20 ch. 1 de l’O du 31 oct. 2018 concernant le système d’information sur les antibiotiques en médecine vétérinaireen vigueur depuis le 1er janv. 2019 (RO 2018 4353).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1455).
+[^84]: RS 235.1
+[^85]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 961).
 [^86]: Abrogé par l’annexe 2 ch. II 1 de l’O du 23 nov. 2005 sur les denrées alimentaires et les objets usuels, avec effet au 1er janv. 2006 (RO 2005 5451).
-[^87]: Introduit par le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 961).
-[^88]: Introduit par l’annexe ch. 2 de l’O du 16 déc. 2016 sur les denrées alimentaires et les objets usuels, en vigueur depuis le 1er mai 2017 (RO 2017 283).
-[^89]: RS 812.21
-[^90]: Les mod. peuvent être consultées au RO 2004 4057.
+[^87]: Abrogé par l’annexe 2 ch. II 1 de l’O du 23 nov. 2005 sur les denrées alimentaires et les objets usuels, avec effet au 1er janv. 2006 (RO 2005 5451).
+[^88]: Introduit par le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 961).
+[^89]: Introduit par l’annexe ch. 2 de l’O du 16 déc. 2016 sur les denrées alimentaires et les objets usuels, en vigueur depuis le 1er mai 2017 (RO 2017 283).
+[^90]: RS 812.21
+[^91]: Les mod. peuvent être consultées au RO 2004 4057.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Verordnung vom 18. August 2004 über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV)"
 short: "TAMV"
 lang: "de"
-version: "2022-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20220128/de/xml/fedlex-data-admin-ch-eli-cc-2004-592-20220128-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2004-592-20220601-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Tierarzneimittel
 
 (Tierarzneimittelverordnung, TAMV)
 
-vom 18. August 2004 (Stand am 28. Januar 2022)
+vom 18. August 2004 (Stand am 1. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -511,22 +511,22 @@ Die Inhaberinnen und Inhaber tierärztlicher Privatapotheken oder anderer Detail
 
 <sup>1</sup>
 
-Ergänzend zur Erfassung der Kontrolldaten nach Artikel 31 Absatz 4 geben die zuständigen kantonalen Behörden regelmässig die folgenden Daten in das Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN) nach der Verordnung vom 6. Juni 2014[^78] über Informationssysteme für den öffentlichen Veterinärdienst ein:
+Ergänzend zur Erfassung der Kontrolldaten nach Artikel 31 geben die zuständigen kantonalen Behörden regelmässig die folgenden Daten in das Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes nach der Verordnung vom 27. April 2022[^78] über Informationssysteme des BLV für die Lebensmittelkette ein:[^79]
 
 - a. die angeordneten Verwaltungsmassnahmen;
 - b. die erfolgten Strafanzeigen.
 
 <sup>2</sup> Das BLV wertet die Daten aus und veröffentlicht sie in geeigneter Form.
 
-###### Art. 34[^79] Anforderungen an die Kontrollorgane
+###### Art. 34[^80] Anforderungen an die Kontrollorgane
 
 <sup>1</sup> Die einzelnen Kontrolleurinnen und Kontrolleure müssen in ihrem Fachgebiet über eine ausreichende Qualifikation sowie über Erfahrung verfügen; darüber hinaus müssen sie sich laufend fortbilden.
 
-<sup>2</sup> Die Kontrolleurinnen und Kontrolleure müssen von den Betrieben, die sie kontrollieren, unabhängig sein. In den Fällen nach Artikel 10 des Bundesgesetzes vom 20. Dezember 1968[^80] über das Verwaltungsverfahren müssen sie in den Ausstand treten.
+<sup>2</sup> Die Kontrolleurinnen und Kontrolleure müssen von den Betrieben, die sie kontrollieren, unabhängig sein. In den Fällen nach Artikel 10 des Bundesgesetzes vom 20. Dezember 1968[^81] über das Verwaltungsverfahren müssen sie in den Ausstand treten.
 
 ## 2. Abschnitt: Anforderungen an die Bearbeitung von Verbrauchsdaten
 
-###### Art. 35[^81] Mitteilungspflicht
+###### Art. 35[^82] Mitteilungspflicht
 
 <sup>1</sup>
 
@@ -536,19 +536,19 @@ Auf Verlangen des BLV haben zur Verfügung zu stellen:
 - b. fachtechnisch verantwortliche Tierärztinnen und Tierärzte, die Fütterungsarzneimittel oder Arzneimittel-Vormischungen verschreiben: die Angaben, die sie im elektronischen Rezeptformular festgehalten haben;
 - c. Behörden und Organisationen: die Daten, die für den Vollzug dieser Verordnung erforderlich sind.
 
-<sup>2</sup> …[^82]
+<sup>2</sup> …[^83]
 
 ###### Art. 36 Datensammlung
 
-<sup>1</sup> Das BLV bearbeitet die Personendaten nach den Artikeln 16, 33 und 35.[^83]
+<sup>1</sup> Das BLV bearbeitet die Personendaten nach den Artikeln 16, 33 und 35.[^84]
 
 <sup>2</sup> Die nach dieser Verordnung zuständigen Kontrollorgane können selbstständig Personendaten bearbeiten.
 
-<sup>3</sup> Das BLV und das Institut können einander sowie dem BAG und dem BLW die erhobenen Daten zur Verfügung stellen.[^84]
+<sup>3</sup> Das BLV und das Institut können einander sowie dem BAG und dem BLW die erhobenen Daten zur Verfügung stellen.[^85]
 
 <sup>4</sup> Daten dürfen anonymisiert veröffentlicht werden.
 
-<sup>5</sup> Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 1992[^85] über den Datenschutz.
+<sup>5</sup> Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 1992[^86] über den Datenschutz.
 
 # 6. Kapitel: Schlussbestimmungen
 
@@ -556,23 +556,23 @@ Auf Verlangen des BLV haben zur Verfügung zu stellen:
 
 Die Änderung bisherigen Rechts wird in Anhang 3 geregelt.
 
-###### Art. 38[^86] Änderung der Anhänge 2 und 5
+###### Art. 38[^87] Änderung der Anhänge 2 und 5
 
 Das EDI passt den Anhang 2 und, in Absprache mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung, den Anhang 5 bei Bedarf dem aktuellen Stand von Technik und Wissenschaft an.
 
 ###### Art. 39 Übergangsbestimmungen
 
-<sup>1</sup> …[^87]
+<sup>1</sup> …[^88]
 
 <sup>2</sup> Die Kontrollorgane haben die Anforderungen nach Artikel 34 bis spätestens fünf Jahre nach Inkrafttreten dieser Verordnung zu erfüllen.
 
-<sup>3</sup> …[^88]
+<sup>3</sup> …[^89]
 
 <sup>4</sup> Arzneimittel-Vormischungen, deren Arzneimittelinformation keine Angaben über die Eignung der Mischung im vorgesehenen Verarbeitungsprozess enthalten (Art. 19 Bst. c), dürfen bis 1. Januar 2007 verwendet werden.
 
 <sup>5</sup> Arzneimittel, die nach dem 1. Januar 2005 von einer nicht abgabeberechtigten Person aufbewahrt werden, müssen nach den Artikeln 4 und 5 etikettiert und mit einer Anwendungsanweisung versehen sein.
 
-###### Art. 39a[^89] Übergangsbestimmungen zur Änderung vom 11. März 2016
+###### Art. 39a[^90] Übergangsbestimmungen zur Änderung vom 11. März 2016
 
 <sup>1</sup> Bis das elektronische Rezept vom BLV zur Verfügung steht, gelten die Artikel 16, 17 Absatz 1, 35 Absatz 1 Buchstabe b und 36 Absatz 1 sinngemäss für das in Papierform verwendete Rezept des BLV.
 
@@ -584,7 +584,7 @@ Das EDI passt den Anhang 2 und, in Absprache mit dem Eidgenössischen Departemen
 
 <sup>5</sup> Arzneimittel mit Phenylbutazon dürfen noch bis zum 1. April 2018 an Equiden nach Artikel 12 Absatz 3 verabreicht werden. Es gilt eine Absetzfrist von 6 Monaten.
 
-###### Art. 39b[^90] Übergangsbestimmung zur Änderung vom 16. Dezember 2016
+###### Art. 39b[^91] Übergangsbestimmung zur Änderung vom 16. Dezember 2016
 
 Wirkstoffe, die nach bisherigem Recht in Liste a oder b von Anhang 2 aufgeführt waren und nach neuem Recht nicht mehr gemäss den Anforderungen des bisherigen Rechts verwendet werden dürfen, können noch bis zum 31. Dezember 2020 als Tierarzneimittel an Nutztiere verabreicht werden.
 
@@ -643,7 +643,7 @@ Anhang 2
 
 Die Liste enthält Wirkstoffe, die unter Einhaltung der aufgeführten Anwendungszwecke und Verabreichungsarten als Tierarzneimittel an Nutztiere verabreicht werden dürfen und keine Festlegung von Absetzfristen erfordern.
 
-Die in dieser Liste aufgeführten Wirkstoffe dürfen zur Herstellung eines Tierarzneimittels nach Artikel 9 Absatz 2 Buchstaben a–c<sup>bis</sup> HMG[^91] für Nutztiere verwendet werden.
+Die in dieser Liste aufgeführten Wirkstoffe dürfen zur Herstellung eines Tierarzneimittels nach Artikel 9 Absatz 2 Buchstaben a–c<sup>bis</sup> HMG[^92] für Nutztiere verwendet werden.
 
 ## 1 Anwendungszweck
 
@@ -850,7 +850,7 @@ Anhang 3
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^92]
+…[^93]
 
 Anhang 4
 
@@ -955,17 +955,18 @@ Arzneimittel, die folgende antimikrobiellen Wirkstoffe enthalten, dürfen nicht 
 [^76]: SR 817.032
 [^77]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
 [^78]: SR 916.408
-[^79]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^80]: SR 172.021
-[^81]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^82]: Aufgehoben durch Art. 20 Ziff. 1 der V vom 31. Okt. 2018 über das Informationssystem Antibiotika in der Veterinärmedizin, mit Wirkung seit 1. Jan. 2019 (AS 2018 4353).
-[^83]: Fassung gemäss Art. 20 Ziff. 1 der V vom 31. Okt. 2018 über das Informationssystem Antibiotika in der Veterinärmedizin, in Kraft seit 1. Jan. 2019 (AS 2018 4353).
-[^84]: Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1455).
-[^85]: SR 235.1
-[^86]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^87]: Aufgehoben durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5451).
+[^79]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^80]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^81]: SR 172.021
+[^82]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^83]: Aufgehoben durch Art. 20 Ziff. 1 der V vom 31. Okt. 2018 über das Informationssystem Antibiotika in der Veterinärmedizin, mit Wirkung seit 1. Jan. 2019 (AS 2018 4353).
+[^84]: Fassung gemäss Art. 20 Ziff. 1 der V vom 31. Okt. 2018 über das Informationssystem Antibiotika in der Veterinärmedizin, in Kraft seit 1. Jan. 2019 (AS 2018 4353).
+[^85]: Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1455).
+[^86]: SR 235.1
+[^87]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
 [^88]: Aufgehoben durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5451).
-[^89]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^90]: Eingefügt durch Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
-[^91]: SR 812.21
-[^92]: Die Änderungen können unter AS 2004 4057 konsultiert werden.
+[^89]: Aufgehoben durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5451).
+[^90]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^91]: Eingefügt durch Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
+[^92]: SR 812.21
+[^93]: Die Änderungen können unter AS 2004 4057 konsultiert werden.
