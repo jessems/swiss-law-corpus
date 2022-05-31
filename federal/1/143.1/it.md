@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/441"
 title: "Legge federale del 22 giugno 2001 sui documenti d'identità dei cittadini svizzeri (Legge sui documenti d'identità, LDI)"
 short: "LDI"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2002-441-20180101-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2002-441-20220601-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sui documenti d’identità dei cittadini svizzeri
 
 (Legge sui documenti d’identità, LDI)
 
-del 22 giugno 2001 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
+del 22 giugno 2001 (Stato 1° giugno 2022) (Stato 1° giugno 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -236,13 +236,14 @@ Per adempiere i compiti spettanti loro per legge, le autorità o i servizi segue
 - c. il Corpo delle guardie di confine, esclusivamente per la verifica dell’identità;
 - d. i servizi di polizia designati dalla Confederazione e dai Cantoni, esclusivamente per la verifica dell’identità;
 - e. i servizi di polizia incaricati dai Cantoni di registrare le comunicazioni concernenti la perdita di documenti d’identità;
-- f. il servizio di polizia della Confederazione designato competente per le richieste di verifica dell’identità provenienti dall’estero, esclusivamente per la verifica dell’identità.
+- f. il servizio di polizia della Confederazione designato competente per le richieste di verifica dell’identità provenienti dall’estero, esclusivamente per la verifica dell’identità;
+- g.[^39] il Servizio delle attività informative della Confederazione, esclusivamente per la verifica dell’identità.
 
 <sup>3</sup> I dati del sistema d’informazione possono essere trasmessi allo scopo di identificare vittime di incidenti, di catastrofi naturali e di atti violenti nonché persone scomparse. La trasmissione di informazioni ad altre autorità è retta dai principi dell’assistenza amministrativa.
 
 <sup>4</sup> Le autorità competenti di cui al capoverso 2 lettere c e d possono anche, mediante procedura di richiamo, consultare i dati del sistema d’informazione basandosi sul nome e sui dati biometrici dell’interessato, sempre che questi non possa esibire un documento d’identità.
 
-###### Art. 13[^39] Obbligo di notifica
+###### Art. 13[^40] Obbligo di notifica
 
 <sup>1</sup>
 
@@ -270,7 +271,7 @@ Il Consiglio federale emana disposizioni esecutive in materia di:
 
 # Sezione 4: Disposizioni finali
 
-###### Art. 16[^40] Esecuzione
+###### Art. 16[^41] Esecuzione
 
 Il Consiglio federale disciplina l’esecuzione della presente legge. Per quanto necessario, tiene conto delle disposizioni dell’Unione europea e delle raccomandazioni e norme dell’Organizzazione dell’aviazione civile internazionale (OACI) concernenti i documenti d’identità.
 
@@ -280,9 +281,9 @@ Il Consiglio federale disciplina l’esecuzione della presente legge. Per quanto
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1<sup>o</sup> ottobre 2002[^41]
+Data dell’entrata in vigore: 1<sup>o</sup> ottobre 2002[^42]
 
-# Disposizione transitoria della modifica del 13 giugno 2008[^42]
+# Disposizione transitoria della modifica del 13 giugno 2008[^43]
 
 Per due anni al massimo dall’entrata in vigore della presente modifica le carte d’identità senza microchip possono ancora essere richieste in Svizzera presso il Comune di domicilio secondo la procedura previgente; i Cantoni stabiliscono la data a partire dalla quale le carte d’identità possono essere richieste soltanto presso le autorità di rilascio.
 
@@ -324,7 +325,8 @@ Per due anni al massimo dall’entrata in vigore della presente modifica le cart
 [^36]: RS 0.191.02
 [^37]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
 [^38]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-[^39]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^39]: Introdotta dal n. I 5 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
 [^40]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
-[^41]: Cpv. 1 dell’O del 20 set. 2002 (RU 2002 3067).
-[^42]: RU 2009 5521; FF 2007 4731
+[^41]: Nuovo testo giusta l’art. 2 n. 1 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° mar. 2010 (RU 2009 5521; FF 2007 4731).
+[^42]: Cpv. 1 dell’O del 20 set. 2002 (RU 2002 3067).
+[^43]: RU 2009 5521; FF 2007 4731

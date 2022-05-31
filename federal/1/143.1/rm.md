@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/441"
 title: "Lescha federala dals 22 da zercladur 2001 davart ils documents d'identitad da las burgaisas e dals burgais svizzers (Lescha davart ils documents d'identitad, LDI)"
 short: "LDI"
 lang: "rm"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20180101/rm/xml/fedlex-data-admin-ch-eli-cc-2002-441-20180101-rm-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20220601/rm/xml/fedlex-data-admin-ch-eli-cc-2002-441-20220601-rm-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala <br>davart ils documents d’identitad dals burgais svizzers
 
 (Lescha davart ils documents d’identitad, LDI)
 
-dals 22 da zercladur 2001 (versiun dal 1. da schaner 2018)
+dals 22 da zercladur 2001 (versiun dal 1. da zercladur 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -238,13 +238,14 @@ Per ademplir lur incumbensas legalas pon las suandantas autoritads u ils suandan
 - c. il Corp da guardias da cunfin, dentant exclusivamain per sclerir l’identitad;
 - d. ils posts da polizia ch’èn vegnids designads da la Confederaziun e dals chantuns, dentant exclusivamain per sclerir l’identitad;
 - e. ils posts da polizia ch’èn vegnids designads dals chantuns per registrar las annunzias da documents d’identitad pers;
-- f. il post da polizia da la Confederaziun ch’è vegnì designà sco cumpetent per tractar quellas dumondas da sclerir l’identitad che vegnan da l’exteriur, dentant exclusivamain per sclerir l’identitad.
+- f. il post da polizia da la Confederaziun ch’è vegnì designà sco cumpetent per tractar quellas dumondas da sclerir l’identitad che vegnan da l’exteriur, dentant exclusivamain per sclerir l’identitad;
+- g.[^41] il Servetsch d’infurmaziun da la Confederaziun, exclusivamain per sclerir l’identitad.
 
 <sup>3</sup> Las datas dal sistem d’infurmaziun dastgan vegnir dadas vinavant per identifitgar victimas d’accidents, da catastrofas da la natira e d’acts da violenza sco er persunas sparidas. Las infurmaziuns ad ulteriuras autoritads sa drizzan tenor ils princips da l’agid uffizial.
 
 <sup>4</sup> Las autoritads ch’èn cumpetentas tenor l’alinea 2 literas c e d pon consultar las datas dal sistem d’infurmaziun er a maun dal num e da las datas biometricas da la persuna respectiva tras la procedura d’invista, sche questa persuna na po betg preschentar in document d’identitad.
 
-###### Art. 13[^41] Obligaziun d’annunzia
+###### Art. 13[^42] Obligaziun d’annunzia
 
 <sup>1</sup>
 
@@ -272,7 +273,7 @@ Il Cussegl federal decretescha disposiziuns executivas davart:
 
 # 4. part Disposiziuns finalas
 
-###### Art. 16[^42] Execuziun
+###### Art. 16[^43] Execuziun
 
 Il Cussegl federal regla l’execuziun da questa lescha. Sche necessari resguarda el las disposiziuns da l’uniun europeica e las recumandaziuns da l’organisaziun da l’aviatica civila internaziunala (OACI) davart ils documents d’identitad.
 
@@ -282,9 +283,9 @@ Il Cussegl federal regla l’execuziun da questa lescha. Sche necessari resguard
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. d’october 2002[^43]
+Data da l’entrada en vigur: 1. d’october 2002[^44]
 
-# Disposiziun transitorica da la midada dals 13 da zercladur 2008<sup>[^44]</sup>
+# Disposiziun transitorica da la midada dals 13 da zercladur 2008<sup>[^45]</sup>
 
 Suenter che la midada da questa lescha è entrada en vigur, pon las cartas d’identitad senza chip da datas vegnir dumandadas en Svizra durant maximalmain 2 onns tar la vischnanca da domicil sco fin ussa; ils chantuns fixeschan la data, a partir da la quala las cartas d’identitad pon vegnir dumandadas mo pli tar las autoritads emettentas.
 
@@ -292,43 +293,44 @@ Suenter che la midada da questa lescha è entrada en vigur, pon las cartas d’i
 [^2]: BBl 2000 4751
 [^3]: SR 0.191.01
 [^4]: SR 0.191.02
-[^5]: Integrà tras l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
-[^6]: Integrà tras l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
-[^7]: La segunda frasa è vegnida agiuntada a basa da la cifra I da la Lescha federala dals 17 da zer. 2011 (dumondas per cartas d’identitad betg biometricas tar la vischnanca da domicil), en vigur dapi il 1. da mars 2012 (AS 2011 5003; BBl 2011 2277 2291).
-[^8]: Integrà tras l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
-[^9]: Versiun tenor l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
+[^5]: Integrà tras l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^6]: Integrà tras l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^7]: La segunda frasa è vegnida agiuntada a basa da la cifra I da la LF dals 17 da zer. 2011 (dumondas per cartas d’identitad betg biometricas tar la vischnanca da domicil), en vigur dapi il 1. da mars 2012 (AS 2011 5003; BBl 2011 2277 2291).
+[^8]: Integrà tras l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^9]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
 [^10]: Designaziun tenor la cifra 2 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e d’uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001). Questa midada è vegnida resguardada en tut la lescha.
 [^11]: Designaziun tenor la cifra 2 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e d’uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001). Questa midada è vegnida resguardada en tut la lescha.
-[^12]: Integrà tras l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
-[^13]: Versiun tenor l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
-[^14]: Versiun tenor l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
-[^15]: Integrà tras la cifra I da la Lescha federala dals 17 da zer. 2011 (dumondas per cartas d’identitad betg biometricas tar la vischnanca da domicil), en vigur dapi il 1. da mars 2012 (AS 2011 5003; BBl 2011 2277 2291).
-[^16]: Versiun tenor l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
+[^12]: Integrà tras l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^13]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^14]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^15]: Integrà tras la cifra I da la LF dals 17 da zer. 2011 (dumondas per cartas d’identitad betg biometricas tar la vischnanca da domicil), en vigur dapi il 1. da mars 2012 (AS 2011 5003; BBl 2011 2277 2291).
+[^16]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
 [^17]: Designaziun tenor la cifra 2 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e d’uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001). Questa midada è vegnida resguardada en tut la lescha.
-[^18]: Versiun tenor la cifra I da la Lescha federala dals 17 da zer. 2011 (dumondas per cartas d’identitad betg biometricas tar la vischnanca da domicil), en vigur dapi il 1. da mars 2012 (AS 2011 5003; BBl 2011 2277 2291).
-[^19]: Integrà tras la cifra I da la Lescha federala dals 17 da zer. 2011 (dumondas per cartas d’identitad betg biometricas tar la vischnanca da domicil), en vigur dapi il 1. da mars 2012 (AS 2011 5003; BBl 2011 2277 2291).
-[^20]: Versiun tenor la cifra I da la Lescha federala dals 17 da zer. 2011 (dumondas per cartas d’identitad betg biometricas tar la vischnanca da domicil), en vigur dapi il 1. da mars 2012 (AS 2011 5003; BBl 2011 2277 2291).
-[^21]: Integrà tras la cifra I da la Lescha federala dals 17 da zer. 2011 (dumondas per cartas d’identitad betg biometricas tar la vischnanca da domicil), en vigur dapi il 1. da mars 2012 (AS 2011 5003; BBl 2011 2277 2291).
-[^22]: Versiun tenor l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
+[^18]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (dumondas per cartas d’identitad betg biometricas tar la vischnanca da domicil), en vigur dapi il 1. da mars 2012 (AS 2011 5003; BBl 2011 2277 2291).
+[^19]: Integrà tras la cifra I da la LF dals 17 da zer. 2011 (dumondas per cartas d’identitad betg biometricas tar la vischnanca da domicil), en vigur dapi il 1. da mars 2012 (AS 2011 5003; BBl 2011 2277 2291).
+[^20]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (dumondas per cartas d’identitad betg biometricas tar la vischnanca da domicil), en vigur dapi il 1. da mars 2012 (AS 2011 5003; BBl 2011 2277 2291).
+[^21]: Integrà tras la cifra I da la LF dals 17 da zer. 2011 (dumondas per cartas d’identitad betg biometricas tar la vischnanca da domicil), en vigur dapi il 1. da mars 2012 (AS 2011 5003; BBl 2011 2277 2291).
+[^22]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
 [^23]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 13 da zer. 2008 davart ils sistems d’infurmaziun polizials da la Confederaziun, en vigur dapi ils 5 da dec. 2008 (SR 361).
-[^24]: Versiun tenor l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
-[^25]: Integrà tras l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
-[^26]: [AS 2002 377, 2005 4571, 2006 4177 art. 13 4705 cifra II 1, 2008 4943 cifra I 3 5747 annexa cifra 2, 2009 6937 annexa 4 cifra II 2. AS 2011 1031 art. 31 al. 1]. Vair oz l’ordinaziun dals 4 da mars 2011 (SR 120.4).
-[^27]: Integrà tras l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
+[^24]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^25]: Integrà tras l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^26]: [AS 2002 377; 2005 4571; 2006 4177 art. 13, 4705 cifra II 1; 2008 4943 cifra I 3, 5747 annexa cifra 2; 2009 6937 annexa 4 cifra II 2. AS 2011 1031 art. 31 al. 1]. Guardar oz O dals 4 da mars 2011 (SR 120.4).
+[^27]: Integrà tras l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
 [^28]: SR 141.0
 [^29]: Integrà tras la cifra II 3 da l’agiunta da la LF dals 20 da zer. 2014 davart il dretg da burgais, en vigur dapi il 1. da schan. 2018 (AS 2016 2561; BBl 2011 2825).
 [^30]: Integrà tras la cifra II 3 da l’agiunta da la LF dals 20 da zer. 2014 davart il dretg da burgais, en vigur dapi il 1. da schan. 2018 (AS 2016 2561; BBl 2011 2825).
 [^31]: Actualmain: Uffizi federal da polizia.
 [^32]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 13 da zer. 2008 davart ils sistems d’infurmaziun polizials da la Confederaziun, en vigur dapi ils 5 da dec. 2008 (SR 361).
-[^33]: Integrà tras l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
+[^33]: Integrà tras l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
 [^34]: SR 235.1
-[^35]: Versiun tenor l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
-[^36]: Versiun tenor l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
+[^35]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^36]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
 [^37]: SR 0.191.01
 [^38]: SR 0.191.02
-[^39]: Versiun tenor l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
-[^40]: Versiun tenor l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
-[^41]: Versiun tenor l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
-[^42]: Versiun tenor l’art. 2 cifra 1 dal conclus federal dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521 5528; BBl 2007 5159).
-[^43]: Al. 1 da l’ordinaziun dals 20 da sett. 2002 (AS 2002 3067)
-[^44]: AS 2009 5521
+[^39]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^40]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^41]: Integrà tras la cifra I 5 da la LF dals 25 da sett. 2020 davart las mesiras polizialas per cumbatter cunter il terrorissem, en vigur dapi il 1. da zer. 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^42]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^43]: Versiun tenor l’art. 2 cifra 1 dal COF dals 13 da zer. 2008 davart l’approvaziun e la realisaziun dal barat da notas tranter la Svizra e la CE davart ils passaports ed ils documents da viadi biometrics, en vigur dapi il 1. da mars 2010 (AS 2009 5521; BBl 2007 5159).
+[^44]: Al. 1 da l’O dals 20 da sett. 2002 (AS 2002 3067)
+[^45]: AS 2009 5521
