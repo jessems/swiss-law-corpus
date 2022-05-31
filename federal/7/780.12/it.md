@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/36"
 title: "Ordinanza del 15 novembre 2017 sul sistema di trattamento per la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OST-SCPT)"
 short: "OST-SCPT"
 lang: "it"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/36/20180301/it/xml/fedlex-data-admin-ch-eli-cc-2018-36-20180301-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/36/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2018-36-20220601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sul sistema di trattamento per la sorveglianza <br>della corrispon
 
 (OST-SCPT)
 
-del 15 novembre 2017 (Stato 1° marzo 2018)
+del 15 novembre 2017 (Stato 1° giugno 2022) (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -188,7 +188,8 @@ I dati delle sorveglianze restano a disposizione delle autorità mediante proced
 - a. al passaggio in giudicato della decisione che conclude il procedimento penale in questione;
 - b. sei mesi dopo la fine dell’operazione del SIC;
 - c. per sei mesi dopo la fine della ricerca d’emergenza;
-- d. per sei mesi dopo la fine della ricerca di condannati; o
+- d. per sei mesi dopo la fine della ricerca di condannati;
+- d<sup>bis</sup>.[^9] a 100 giorni dalla fine della localizzazione di un potenziale terrorista tramite telefonia mobile secondo l’articolo 23*q* capoverso 3 della legge federale del 21 marzo 1997[^10] sulle misure per la salvaguardia della sicurezza interna; se conformemente all’articolo 11 capoverso 4<sup>ter</sup> LSCPT sussiste un motivo concreto per ritenere che tali dati possano servire in un procedimento penale, si applica la lettera a; o
 - e. all’invio dei supporti di dati o dei documenti all’autorità affinché li trasmetta a un’autorità estera nell’ambito di una procedura di assistenza giudiziaria internazionale.
 
 <sup>2</sup> Successivamente i dati vengono conservati nel sistema di trattamento per un periodo prolungato, con funzioni per il trattamento ridotte, sino alla fine del termine di conservazione di cui all’articolo 11 LSCPT. L’autorità competente può ordinare che i dati siano già precedentemente conservati in questo modo.
@@ -206,13 +207,13 @@ Prima della scadenza del termine di conservazione di cui all’articolo 11 LSCPT
 
 <sup>2</sup> Se, alla scadenza del termine di conservazione, non è possibile risalire all’autorità competente o se questa, benché sollecitata, non fornisce istruzioni, il Servizio SCPT crea un supporto di dati. Consegna il supporto alla massima autorità giudiziaria cantonale o al Tribunale penale federale. Dopo aver ricevuto conferma della ricezione e della leggibilità dei dati, distrugge i dati nel sistema. Verbalizza l’operazione.
 
-<sup>3</sup> I dati relativi a informazioni sono memorizzati per 12 mesi, poi sono conservati per la durata del termine di cui all’articolo 11 LSCPT con funzioni di trattamento ridotte e quindi distrutti.[^9]
+<sup>3</sup> I dati relativi a informazioni sono memorizzati per 12 mesi, poi sono conservati per la durata del termine di cui all’articolo 11 LSCPT con funzioni di trattamento ridotte e quindi distrutti.[^11]
 
 ###### Art. 15 Archiviazione
 
 <sup>1</sup> I dati della Confederazione con valore archivistico destinati alla distruzione sono offerti all’Archivio federale svizzero per archiviazione. I dati senza valore archivistico sono distrutti.
 
-<sup>2</sup> Se previsto dal diritto cantonale, i dati dei Cantoni destinati alla distruzione sono offerti all’autorità cantonale competente. Conformemente all’articolo 4 capoverso 2 della legge federale del 26 giugno 1998[^10] sull’archiviazione, l’archiviazione dei dati dei Cantoni è di competenza dei Cantoni medesimi.
+<sup>2</sup> Se previsto dal diritto cantonale, i dati dei Cantoni destinati alla distruzione sono offerti all’autorità cantonale competente. Conformemente all’articolo 4 capoverso 2 della legge federale del 26 giugno 1998[^12] sull’archiviazione, l’archiviazione dei dati dei Cantoni è di competenza dei Cantoni medesimi.
 
 # Sezione 5: Disposizioni finali
 
@@ -345,5 +346,7 @@ Allegato
 [^6]: RS 322.1
 [^7]: RS 121
 [^8]: RS 235.1
-[^9]: La correzione del 27 feb. 2018 concerne soltanto il testo francese (RU 2018 937).
-[^10]: RS 152.1
+[^9]: Introdotta dal n. I 14 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^10]: RS 120
+[^11]: La correzione del 27 feb. 2018 concerne soltanto il testo francese (RU 2018 937).
+[^12]: RS 152.1
