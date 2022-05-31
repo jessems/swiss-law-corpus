@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/214246/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/237261/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18525"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch1)
 (EG ZGB)
-vom 3. Juli 1991 (Stand 1. Januar 2021)
+vom 3. Juli 1991 (Stand 1. Juni 2022)
 
 1. Sachliche Zuständigkeit
 § 1
@@ -181,13 +181,12 @@ Vom Bund genehmigt am 2. Juli 2003.
 3
 
 210.1
-§ 11
 
 EG ZGB
 
+§ 11
 Departemente des Regierungsrates
-
-Das vom Regierungsrat bezeichnete Departement ist zuständig für:
+1 Das vom Regierungsrat bezeichnete Departement ist zuständig für:
 1.
 Aufsicht über die Stiftungen des Privatrechtes, die ihrer Bestimmung nach
 mehreren Gemeinden oder dem Kanton angehören (Art. 84 Abs. 1 ZGB);
@@ -222,8 +221,6 @@ Vollziehung von Schenkungsauflagen (Art. 246 Abs. 2 OR5));
 Bewilligung zur Ausgabe von Warenpapieren (Art. 482 Abs. 1 OR);
 7.
 Genehmigung von Verpfründungsbedingungen (Art. 552 und Art. 524 OR).
-1
-
 § 11a * Weisungsrecht, Leistungsvereinbarungen
 1 Dem zuständigen Departement steht im Rahmen der administrativen Aufsicht über
 die Kindes- und Erwachsenenschutzbehörden das Weisungsrecht zu.
@@ -301,20 +298,17 @@ Vom Bund genehmigt am 13. Juli 1999.
 5
 
 210.1
-§ 13
 
 EG ZGB
 
+§ 13
 Grundbuch- und Notariatsinspektorat
-
-Das kantonale Grundbuch- und Notariatsinspektorat beaufsichtigt für das zuständige Departement:
+1 Das kantonale Grundbuch- und Notariatsinspektorat beaufsichtigt für das zuständige Departement:
 1.
 die Grundbuchämter (Art. 956 Abs. 1 ZGB);
 2.
 die Notariate;
 3. * ...
-1
-
 § 14
 Regierungsrat
 1 Der Regierungsrat ist zuständig für:
@@ -506,19 +500,15 @@ die Urkunde mitzuunterzeichnen und zu bestätigen, dass die Übermittlung des In
 
 10
 
-210.1
-
 EG ZGB
 
+210.1
+
 § 28
-
 Übersetzung
-
-Versteht ein Beteiligter die deutsche Sprache nicht, muss übersetzt werden. Wird
+1 Versteht ein Beteiligter die deutsche Sprache nicht, muss übersetzt werden. Wird
 ein Übersetzer beigezogen, hat dieser die Urkunde ebenfalls zu unterzeichnen und
 zu bestätigen, dass die Übersetzung des Inhaltes der Urkunde richtig erfolgt ist.
-1
-
 § 29
 Einheit des Beurkundungsaktes
 1 Die Beurkundung erfolgt in der Regel ohne Unterbruch bei gleichzeitiger Anwesenheit der Beteiligten in den Amtsräumen der Urkundsperson.
@@ -592,15 +582,13 @@ von § 37 werden als juristische Personen des kantonalen Rechtes anerkannt.
 
 SR 210
 
-210.1
-
 EG ZGB
 
+210.1
+
 § 39
-
 Statuten
-
-Die Statuten müssen Bestimmungen enthalten über:
+1 Die Statuten müssen Bestimmungen enthalten über:
 1.
 Name und Sitz;
 2.
@@ -618,8 +606,6 @@ Auflösung;
 8.
 Ermittlung und Verwendung des Liquidationsergebnisses.
 2 Statuten bedürfen der Genehmigung durch den Regierungsrat.
-1
-
 § 40
 Auflösung
 1 Die Auflösung einer juristischen Person gemäss § 37 bedarf der Genehmigung
@@ -655,8 +641,8 @@ EG ZGB
 
 Zeugeneinvernahmen und Experteninstruktionen (Art. 446 Abs. 2 ZGB), Anordnungen vorsorglicher Massnahmen sowie persönliche Anhörungen (Art. 447 Abs. 1
 ZGB) können vom Präsidenten oder einem von diesem bestimmten Mitglied vorgenommen werden. In besonderen Fällen können persönliche Anhörungen an eine aussenstehende Fachperson delegiert werden.
-3 Die Kindes- und Erwachsenenschutzbehörde kann die Sachverhaltsabklärung an
-eine von ihr beauftragte Person oder Stelle delegieren, in der Regel an die zuständige Berufsbeistandschaft.
+3 Die Kindes- und Erwachsenenschutzbehörde kann die Sachverhaltsabklärung an eine von ihr beauftragte Person oder Stelle delegieren, in der Regel an die zuständige
+Berufsbeistandschaft.
 2
 
 5.1bis. Adoption *
@@ -690,18 +676,15 @@ SR 210
 
 …
 
-210.1
-
 EG ZGB
 
+210.1
+
 § 46 *
-
 Abfindungsvertrag
-
-Mit der Genehmigung eines Abfindungsvertrages (Art. 288 Abs. 2 Ziff. 1 ZGB) ist
+1 Mit der Genehmigung eines Abfindungsvertrages (Art. 288 Abs. 2 Ziff. 1 ZGB) ist
 zu prüfen, ob die periodische Rechnungsstellung und Berichterstattung
 (Art. 318 Abs. 3 ZGB) anzuordnen ist.
-1
 
 5.3. Kindesschutzmassnahmen
 § 47 *
@@ -738,7 +721,7 @@ EG ZGB
 Ernennung des Beistandes
 1 Die Kindes- und Erwachsenenschutzbehörde ernennt als Beistand im Sinne von
 Art. 400 Abs. 1 ZGB einen Berufsbeistand, eine Fachperson eines privaten oder öffentlichen Sozialdienstes oder eine geeignete Privatperson.
-2 Sie weist die von der Massnahme betroffene Person auf ihr Recht hin, eine Ver trauensperson als Beistand vorzuschlagen oder eine bestimmte Person abzulehnen
+2 Sie weist die von der Massnahme betroffene Person auf ihr Recht hin, eine Vertrauensperson als Beistand vorzuschlagen oder eine bestimmte Person abzulehnen
 (Art. 401 Abs. 1 und Abs. 3 ZGB).
 § 51 *
 Entschädigung und Spesen
@@ -771,13 +754,9 @@ SR 210
 EG ZGB
 
 § 59 *
-
 Entschädigung der Vertrauensperson
-
-Einer von der untergebrachten Person beigezogenen Vertrauensperson (Art. 432
+1 Einer von der untergebrachten Person beigezogenen Vertrauensperson (Art. 432
 ZGB) steht für ihre Tätigkeit kein Anspruch auf Entschädigung zu.
-1
-
 § 59a * Nachbetreuung, ambulante Massnahmen
 1 Fehlt die Zustimmung der betroffenen Person, kann die Kindes- und Erwachsenenschutzbehörde die zur Nachbetreuung im Rahmen einer Entlassung (Art. 428 sowie
 Art. 429 Abs. 3 ZGB) oder zur Vermeidung einer fürsorgerischen Unterbringung erforderlichen Massnahmen anordnen, insbesondere:
@@ -814,16 +793,13 @@ Vom Bund genehmigt am 20. Juli 2009.
 17
 
 210.1
-§ 62
 
 EG ZGB
 
+§ 62
 Todesfallmeldung
-
-Jeder Todesfall ist vom Zivilstandsamt am letzten Wohnsitz des Verstorbenen dem
+1 Jeder Todesfall ist vom Zivilstandsamt am letzten Wohnsitz des Verstorbenen dem
 Notariat unverzüglich mitzuteilen.
-1
-
 § 63 *
 Siegelung der Erbschaft1)
 1 Die Siegelung der Erbschaft wird angeordnet, wenn ein Erbe es verlangt oder das
@@ -839,7 +815,7 @@ Erblassers enthalten. In besonderen Fällen können für die Bewertung von Erbsc
 Amtliche Mitwirkung bei der Teilung
 1 Sofern keine gerichtliche Teilungsklage anhängig ist, ist jeder Erbe berechtigt,
 beim Notariat am letzten Wohnsitz des Erblassers schriftlich das Gesuch um amtli che Mitwirkung bei der Erbteilung einzureichen (Art. 609 Abs. 2 ZGB)3). *
-2 Einem solchen Begehren ist stattzugeben, auch wenn es nur von einem Erben ge stellt wird.
+2 Einem solchen Begehren ist stattzugeben, auch wenn es nur von einem Erben gestellt wird.
 3 Erachtet das Notariat eine Einigung als aussichtslos oder wird seinem Teilungsvorschlag nicht innert einer anzusetzenden Frist schriftlich zugestimmt, wird das Verfahren eingestellt4). *
 
 7. Sachenrecht
@@ -883,7 +859,7 @@ betreffenden Grundstück einen engen Zusammenhang aufweist;
 9. * für Beiträge Dritter an die Kosten für den Unterhalt und für Korrektionen gemäss den § 27 und § 28 des Gesetzes über den Wasserbau und den Schutz vor
 gravitativen Naturgefahren5);
 10. * für die dem Kanton oder den Gemeinden anfallenden Kosten der Ersatzvornahme bei feuerpolizeilichen Mängeln.
-2 Das Grundpfandrecht gemäss Abs. 1 Ziff. 1 bis Ziff. 4 umfasst die fälligen Betreffnisse des laufenden sowie der beiden vorangegangenen Jahre 6). *
+2 Das Grundpfandrecht gemäss Abs. 1 Ziff. 1 bis Ziff. 4 umfasst die fälligen Betreffnisse des laufenden sowie der beiden vorangegangenen Jahre6). *
 3 Die gesetzlichen Grundpfandrechte gehen den im Grundbuch eingetragenen Belastungen vor; sie stehen untereinander im gleichen Rang.
 
 1)
@@ -918,41 +894,42 @@ aufzunehmen (Art. 944 Abs. 1 ZGB1)).
 Führung des Grundbuches
 1 Innerhalb des Bezirkes wird das Grundbuch nach Gemeinden geführt. *
 2 Das Grundbuch wird elektronisch geführt (informatisiertes Grundbuch). *
-§ 71a * Veröffentlichung2)
-1 Beim Erwerb von Eigentum an Grundstücken werden die in Art. 970a Abs. 2 ZGB
-vorgeschriebenen Angaben veröffentlicht. Die Veröffentlichung unterbleibt bei kleinen Flächen sowie bei geringfügigen Anteilen oder Wertquoten.
+§ 71a * Veröffentlichung
+1 Beim Erwerb von Eigentum an Grundstücken werden die folgenden Angaben veröffentlicht: *
+1. * das Datum der Handänderung
+2. * bei Liegenschaften die Nummer, die Fläche, die Kulturart, die Art der Gebäude und die Ortsbezeichnung
+3. * bei Stockwerkeigentum die Nummer, die Art der Einheit, die Wertquote und
+die Ortsbezeichnung
+4. * bei Baurechten die Nummer, die Art der Gebäude und die Ortsbezeichnung
+5. * bei Miteigentum der Anteil
+6. * die Namen und der Wohnort oder der Sitz der Personen, die das Eigentum
+veräussern und erwerben
+2 Die Veröffentlichung unterbleibt bei kleinen Flächen, bei geringfügigen Anteilen
+oder Wertquoten sowie bei Handänderungen infolge Güter- und Erbrecht. *
 § 71b * Öffentliches Bereinigungsverfahren
 1 Der Regierungsrat kann das öffentliche Bereinigungsverfahren nach Art. 976c
 ZGB in einem bestimmten Gebiet anordnen. Er regelt das Verfahren durch Verordnung und kann die Bereinigung weiter erleichtern oder vom Bundesrecht abweichende Vorschriften erlassen.
+
+1)
+
+20
+
+SR 210
+
+EG ZGB
+
+210.1
+
 § 72
 Kantonales Grundbuch
 1 Bis zum Inkrafttreten des eidgenössischen Grundbuches gilt das bestehende kantonale Grundbuch.
 2 Die Eintragungen und Löschungen haben in bezug auf Entstehung, Änderung oder
 Untergang von dinglichen Rechten an Grundstücken Grundbuchwirkung.
-3 Die Vorschriften der eidgenössischen Grundbuchverordnung 3) sind auf das kantonale Grundbuch sinngemäss anzuwenden.
-
-1)
-2)
-3)
-
-20
-
-SR 210
-Vom Bund genehmigt am 27. Januar 1994.
-SR 211.432.1
-
-210.1
-
-EG ZGB
-
+3 Die Vorschriften der eidgenössischen Grundbuchverordnung 1) sind auf das kantonale Grundbuch sinngemäss anzuwenden.
 § 73
-
 Einführung des Grundbuches
-
-Nach Abschluss der Grundbuchvermessung ordnet der Regierungsrat die Einführung des Grundbuches gemäss Art. 942 folgende ZGB an. Das Grundbuch kann
+1 Nach Abschluss der Grundbuchvermessung ordnet der Regierungsrat die Einführung des Grundbuches gemäss Art. 942 folgende ZGB an. Das Grundbuch kann
 auch für Teile einer Gemeinde eingeführt werden.
-1
-
 § 74
 Übertragung, nicht eingetragene Rechte
 1 Die im kantonalen Grundbuch eingetragenen Rechtsverhältnisse werden von
@@ -976,29 +953,31 @@ Abschluss der Behandlung der angemeldeten Rechtsverhältnisse;
 Aufforderung an die Grundeigentümer, den Rechtsbeschrieb ihrer Grundstücke innert einer Frist von drei Monaten einzusehen;
 3.
 Recht zur Einsprache innert eines Monats nach Ablauf der Frist zur Einsichtnahme;
+1)
+
+SR 211.432.1
+
+21
+
+210.1
 4.
+
+EG ZGB
+
 Einführung des Grundbuches nach Ablauf der unbenutzten Einsprachefrist
 oder nach Erledigung der Einsprachen.
+
 § 77
 Altrechtliche Pfandtitel
 1 Die unter dem kantonalen Recht errichteten Pfandtitel sind vor der Anlage des
 Grundbuches in Grundpfandrechte des Zivilgesetzbuches umzuschreiben und neu
 auszufertigen.
-
-21
-
-210.1
 § 78
-
-EG ZGB
-
 Inkraftsetzung des Grundbuches, Wirkung
-
-Nach Anlage des Grundbuches durch das Grundbuchamt bestimmt der Regierungsrat den Zeitpunkt des Inkrafttretens.
+1 Nach Anlage des Grundbuches durch das Grundbuchamt bestimmt der Regierungsrat den Zeitpunkt des Inkrafttretens.
 2 Hängige Rechtsstreite über Rechtsverhältnisse an Grundstücken schliessen die Inkraftsetzung nicht aus, sofern eine Sicherung durch vorläufige Eintragung stattgefunden hat.
 3 Zwei Jahre nach Veröffentlichung des Inkrafttretens erlöschen alle im Grundbuch
 nicht eingetragenen dinglichen Rechte.
-1
 
 8. Freiwillige öffentliche Versteigerung
 § 79
@@ -1016,46 +995,39 @@ Protokoll
 Grundstücken sind alle Angebote einzutragen, bei Fahrnis nur dasjenige, für das der
 Zuschlag erfolgt ist.
 
+22
+
+210.1
+
+EG ZGB
+
 9. Übergangs- und Schlussbestimmungen
 § 82
 Hängige Verfahren
 1 Unter Vorbehalt von Art. 14 und Art. 14a des Schlusstitels zum Schweizerischen
 Zivilgesetzbuch1) werden Verfahren, welche vor dem Inkrafttreten dieses Gesetzes
 anhängig gemacht worden sind, nach altem Recht von der nach neuem Recht zuständigen Behörde zu Ende geführt. *
-
-1)
-
-22
-
-SR 210
-
-210.1
-
-EG ZGB
-
 § 83
-
 Ergänzende Anordnungen
-
-Für ergänzende Anordnungen im Sinne von Art. 52 des Schlusstitels zum ZGB ist
-im Zusammenhang mit der Zivilrechtspflege 1) das Obergericht, im übrigen der Regierungsrat zuständig.
-1
-
+1 Für ergänzende Anordnungen im Sinne von Art. 52 des Schlusstitels zum ZGB ist
+im Zusammenhang mit der Zivilrechtspflege2) das Obergericht, im übrigen der Regierungsrat zuständig.
 § 83a–84 *
 § 85
 
 …
 
-...2)
+...3)
 
 § 86
 Inkrafttreten
-1 Dieses Gesetz tritt nach Genehmigung durch den Bundesrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft3).
+1 Dieses Gesetz tritt nach Genehmigung durch den Bundesrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft4).
 
 1)
 2)
 3)
+4)
 
+SR 210
 SR 272
 Änderung bisherigen Rechtes, ABl. 1991, Seiten 1047-1050.
 In Kraft gesetzt auf den 1. Juni 1992, vom Bund genehmigt am 27. August 1991.
@@ -1578,6 +1550,14 @@ Element
 § 71 Abs. 2
 § 71 Abs. 2
 § 71a
+§ 71a Abs. 1
+§ 71a Abs. 1, 1.
+§ 71a Abs. 1, 2.
+§ 71a Abs. 1, 3.
+§ 71a Abs. 1, 4.
+§ 71a Abs. 1, 5.
+§ 71a Abs. 1, 6.
+§ 71a Abs. 2
 § 71b
 § 80 Abs. 1
 § 82 Abs. 1
@@ -1585,9 +1565,6 @@ Element
 § 83a
 § 83b
 § 83b
-§ 84
-§ 84
-Anhang 1
 
 26
 
@@ -1625,15 +1602,20 @@ Beschluss
 15.12.1993
 22.04.2015
 15.12.1993
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
 29.02.2012
 22.04.2015
 29.02.2012
 10.05.2000
 22.04.2015
 05.05.2004
-22.04.2015
-29.02.2012
-22.04.2015
 22.04.2015
 
 Inkrafttreten
@@ -1668,15 +1650,20 @@ Inkrafttreten
 01.01.1994
 01.06.2016
 01.01.1994
+01.06.2022
+01.06.2022
+01.06.2022
+01.06.2022
+01.06.2022
+01.06.2022
+01.06.2022
+01.06.2022
 01.01.2013
 01.06.2016
 01.01.2013
 01.01.2001
 01.06.2016
 01.06.2005
-01.06.2016
-30.06.2012
-01.06.2016
 01.06.2016
 
 Änderung
@@ -1711,15 +1698,20 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
 eingefügt
 aufgehoben
 eingefügt
-aufgehoben
-geändert
-aufgehoben
 aufgehoben
 
 Amtsblatt
@@ -1754,6 +1746,14 @@ ABl. 18/2015
 ABl. 50/1993
 ABl. 18/2015
 ABl. 50/1993
+ABl. 8/2022
+ABl. 8/2022
+ABl. 8/2022
+ABl. 8/2022
+ABl. 8/2022
+ABl. 8/2022
+ABl. 8/2022
+ABl. 8/2022
 ABl. 10/2012
 ABl. 18/2015
 ABl. 10/2012
@@ -1761,6 +1761,34 @@ ABl. 20/2000
 ABl. 18/2015
 ABl. 19/2004
 ABl. 18/2015
+
+210.1
+
+EG ZGB
+
+Element
+§ 84
+§ 84
+Anhang 1
+
+Beschluss
+29.02.2012
+22.04.2015
+22.04.2015
+
+Inkrafttreten
+30.06.2012
+01.06.2016
+01.06.2016
+
+Änderung
+geändert
+aufgehoben
+aufgehoben
+
+Amtsblatt
 ABl. 10/2012
 ABl. 18/2015
 ABl. 18/2015
+
+27
