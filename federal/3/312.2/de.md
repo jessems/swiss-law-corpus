@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/814"
 title: "Bundesgesetz vom 23. Dezember 2011 über den ausserprozessualen Zeugenschutz (ZeugSG)"
 short: "ZeugSG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/814/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2012-814-20130101-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/814/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2012-814-20220601-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz<br>über den ausserprozessualen Zeugenschutz
 
 (ZeugSG)
 
-vom 23. Dezember 2011 (Stand am 1. Januar 2013)
+vom 23. Dezember 2011 (Stand am 1. Juni 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 38 Absatz 1, 54 Absatz 1, 57 Absatz 2, 122 Absatz 1 <br>und 123 Absatz 1 der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 17. November 2010[^2],
+gestützt auf die Artikel 38 Absatz 1, 54 Absatz 1, 57 Absatz 2, 122 Absatz 1 <br>und 123 Absatz 1 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 17. November 2010[^2],
 
 beschliesst:
 
@@ -184,7 +184,7 @@ Die Zeugenschutzstelle stellt sicher, dass:
 
 ###### Art. 16 Mitwirkung in Verfahren
 
-- [tab] <sup>1</sup> Eine zu schützende Person ist in Gerichts- und Verwaltungsverfahren von Bund, Kantonen oder Gemeinden, in welchen ihre neue Identität oder der Wohn- oder Aufenthaltsort nicht bekannt ist, berechtigt, Angaben zu verweigern, die Rückschlüsse auf die neue Identität sowie den Wohn- oder Aufenthaltsort erlauben.
+<sup>1</sup> Eine zu schützende Person ist in Gerichts- und Verwaltungsverfahren von Bund, Kantonen oder Gemeinden, in welchen ihre neue Identität oder der Wohn- oder Aufenthaltsort nicht bekannt ist, berechtigt, Angaben zu verweigern, die Rückschlüsse auf die neue Identität sowie den Wohn- oder Aufenthaltsort erlauben.
 
 <sup>2</sup> Anstelle des Wohn- oder Aufenthaltsorts ist die Zeugenschutzstelle zu benennen.
 
@@ -394,9 +394,9 @@ Die Berichterstattung umfasst namentlich Angaben über:
 
 <sup>1</sup> Die Lebenshaltungskosten der zu schützenden Person sowie die laufenden Kosten für die Zeugenschutzmassnahmen im Rahmen von Zeugenschutzprogrammen nach diesem Gesetz trägt der antragstellende Bund oder Kanton.
 
-<sup>2</sup> Den Betrieb der Zeugenschutzstelle tragen Bund und Kantone zu gleichen Teilen.
+<sup>2</sup> …[^15]
 
-<sup>3</sup> Der Bundesrat bestimmt den Verteilschlüssel für die Kostentragung der Kantone.
+<sup>3</sup> Der Bundesrat vereinbart mit den Kantonen die Aufteilung der Betriebskosten.[^16]
 
 ###### Art. 35 Beratungs- und Unterstützungsleistungen an die Kantone
 
@@ -410,7 +410,7 @@ Die Berichterstattung umfasst namentlich Angaben über:
 
 Die Änderung bisherigen Rechts ist im Anhang geregelt.
 
-Datum des Inkrafttreten: 1. Januar 2013[^15]
+Datum des Inkrafttreten: 1. Januar 2013[^17]
 
 Anhang
 
@@ -420,7 +420,7 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^16]
+…[^18]
 
 [^1]: SR 101
 [^2]: BBl 2011 1
@@ -436,5 +436,7 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^12]: SR 311.0
 [^13]: SR 171.10
 [^14]: SR 172.010
-[^15]: BRB vom 7. Nov. 2012 (AS 2012 6713)
-[^16]: Die Änderungen können unter AS 2012 6715 konsultiert werden.
+[^15]: Aufgehoben durch Ziff. I 7 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^16]: Fassung gemäss Ziff. I 7 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^17]: BRB vom 7. Nov. 2012 (AS 2012 6713)
+[^18]: Die Änderungen können unter AS 2012 6715 konsultiert werden.
