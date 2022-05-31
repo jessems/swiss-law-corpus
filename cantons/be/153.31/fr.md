@@ -3,250 +3,226 @@ jurisdiction: "BE"
 number: "153.31"
 title: "Gesetz über die finanziellen Leistungen an die Mitglieder des Regierungsrates"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/125704/fr"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/253379/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22511"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Loi sur les prestations financières accordées aux membres du gouvernement \* (LPFG)
 
-153.31
-
-Loi
-sur les prestations financières accordées aux membres du gouvernement
-du 27.03.2002 (état au 01.01.2003)
+du 27.03.2002 (état au 01.06.2022)
 
 Le Grand Conseil du canton de Berne,
+
 sur proposition du Conseil-exécutif,
+
 arrête:
 
-1 Dispositions concernant la fonction
-Art. 1
-Traitement et allocations sociales
-1
-Le traitement des membres du gouvernement équivaut à 115 pour cent du
-maximum de la classe de salaire la plus élevée du personnel cantonal.
-2
+# 1 Dispositions concernant la fonction
 
-Les membres du gouvernement ont droit aux allocations sociales
-conformément aux dispositions en vigueur pour le personnel cantonal.
-3
+###### Art. 1 Traitement, allocations familiales et allocations d'entretien \*
 
-Au surplus, la législation générale sur le personnel est applicable par
-analogie.
-Art. 2
-Indemnité de fonction
-1
-Les membres du gouvernement reçoivent une indemnité personnelle de
-fonction d'un montant de 8000 francs par an en compensation des obligations
-financières et dépenses supplémentaires qui leur échoient à titre privé du fait
-de leur fonction.
-2
+<sup>1</sup> Le traitement des membres du gouvernement équivaut à 115 pour cent du maximum de la classe de traitement la plus élevée du personnel cantonal. \*
 
-Le Grand Conseil peut adapter le montant indiqué à l'alinéa 1 au
-renchérissement.
-Art. 3
-Allocation de présidence
-1
-Le président ou la présidente du Conseil-exécutif reçoit un supplément de
-6000 francs par an.
-2
+<sup>2</sup> Les membres du gouvernement ont droit aux allocations familiales et aux allocations d’entretien conformément aux dispositions en vigueur pour le personnel cantonal. \*
 
-Le Grand Conseil peut adapter le montant indiqué à l'alinéa 1 au
-renchérissement.
-Art. 4
-Autres prestations
-1
-Le canton indemnise les frais occasionnés par le service aux membres du
-gouvernement.
-* Tableaux des modifications à la fin du document
-02-65
+<sup>3</sup> Au surplus, la législation générale sur le personnel est applicable par analogie.
 
-153.31
+###### Art. 2 Indemnité de fonction
 
-2
+<sup>1</sup> Les membres du gouvernement reçoivent une indemnité personnelle de fonction d'un montant de 8000 francs par an en compensation des obligations financières et dépenses supplémentaires qui leur échoient à titre privé du fait de leur fonction.
 
-2
+<sup>2</sup> Le Grand Conseil peut adapter le montant indiqué à l'alinéa 1 au renchérissement.
 
-Au surplus, le Conseil-exécutif règle par voie d'ordonnance les détails des
-indemnités de frais et du droit à utiliser les infrastructures du canton à des fins
-de service.
+###### Art. 3 Allocation de présidence
 
-2 Réglementations spéciales relevant du droit de la prévoyance
-Art. 5
-Principe
-1
-La Caisse de pension bernoise (CPB) assure les membres du gouvernement
-contre les conséquences économiques de la vieillesse, du décès et de
-l'invalidité.
-2
+<sup>1</sup> Le président ou la présidente du Conseil-exécutif reçoit un supplément de 6000 francs par an.
 
-Les dispositions applicables au personnel cantonal assuré à la CPB
-s'appliquent également aux membres du gouvernement, pour autant que la
-présente loi ne contienne pas de réglementations spéciales.
-Art. 6
-Rachat lors de l'entrée en fonction
-1
-Lors de l'entrée en fonction, les prestations de sortie consenties par d'autres
-institutions de prévoyance doivent être versées à la CPB. Elles sont affectées
-au rachat.
-Art. 7
-Prestations lors du départ
-1
-Lorsque le membre du gouvernement quitte ses fonctions, la CPB lui verse
-une indemnité en capital ou la rente de retraite. La nature de la prestation ainsi
-que, pour la rente de retraite, son montant sont calculés en fonction de l'âge
-que le membre partant atteint au cours de l'année civile de son départ ainsi
-que du nombre d'années de fonction complètes qu'il a passées au Conseilexécutif au moment de son départ. Le tableau qui se trouve en annexe indique
-des années complètes et s'applique pour le rachat jusqu'à l'âge de 31 ans.
-2
+<sup>2</sup> Le Grand Conseil peut adapter le montant indiqué à l'alinéa 1 au renchérissement.
 
-La rente de retraite est réduite de deux pour cent du gain assuré pour chaque
-année d'assurance n'ayant pas été rachetée jusqu'à l'âge de 31 ans.
-3
+###### Art. 4 Autres prestations
 
-Le montant de l'indemnité en capital correspond à la prestation d'entrée
-versée par le membre du gouvernement, intérêt simple compris, à laquelle
-s'ajoute 200 pour cent des cotisations versées par le membre du
-gouvernement intérêts non compris. L'indemnité en capital équivaut au moins à
-la prestation de sortie en cas de libre passage conformément aux principes
-régissant les prestations de la CPB.
+<sup>1</sup> Le canton indemnise les frais occasionnés par le service aux membres du gouvernement.
 
-3
+<sup>2</sup> Au surplus, le Conseil-exécutif règle par voie d'ordonnance les détails des indemnités de frais et du droit à utiliser les infrastructures du canton à des fins de service.
 
-153.31
+# 2 Prévoyance professionnelle \*
 
-Art. 8
-Rente de raccordement
-1
-Les membres du gouvernement qui bénéficient d'une rente de retraite mais
-ne perçoivent pas encore de rente AVS ou AI ont droit à une rente de
-raccordement au sens des principes régissant les prestations de la CPB pour
-autant qu'ils aient quitté leurs fonctions soit après leur 60e anniversaire, soit
-après leur 56e anniversaire et qu'ils aient été au moins douze ans en fonction
-au Conseil-exécutif.
-Art. 9
-Rente pour enfant
-1
-Les membres du gouvernement qui quittent leurs fonctions ont droit à une
-rente pour enfant équivalant à 5/65 de la rente de retraite conformément aux
-principes régissant les prestations de la CPB.
-Art. 10
-Remboursement des prestations supplémentaires
-1
-Le canton rembourse à la CPB les prestations supplémentaires que celle-ci a
-versées en vertu des réglementations spéciales relevant du droit de la
-prévoyance selon la présente loi.
-2
+###### Art. 5 \*
 
-Sont considérées comme des prestations supplémentaires les cotisations de
-l'employeur et de l'employé fixées par la loi ainsi que l'ensemble des
-prestations de la CPB octroyées en vertu de ces réglementations spéciales
-jusqu'à ce que le membre du gouvernement ait atteint l'âge de 65 ans.
-Art. 11
-Réduction de la rente
-1
-Lorsqu'un membre du gouvernement qui a quitté ses fonctions perçoit avant
-l'âge de 60 ans un revenu qui, ajouté aux prestations dont il bénéficie en vertu
-de la présente loi, excède son ancien revenu global converti au moment de son
-départ, la rente est réduite au montant correspondant aux cotisations qu'il a
-versées.
+<sup>1</sup> La Caisse de pension bernoise (CPB) assure les membres du gouvernement contre les conséquences économiques de la vieillesse, de l'invalidité et du décès. \*
 
-3 Dispositions transitoires et dispositions finales
-Art. 12
-Disposition transitoire
-1
-Les réglementations spéciales relevant du droit de la prévoyance s'appliquent
-à tous les droits acquis après l'entrée en vigueur de la présente loi.
-2
+<sup>2</sup> Les dispositions applicables au personnel cantonal assuré à la CPB s'appliquent également aux membres du gouvernement, pour autant que la présente loi ne contienne pas de réglementations spéciales.
 
-Les prestations de prévoyance déjà accordées sont régies par l'ancienne
-législation.
+###### Art. 6 \*…
 
-153.31
+# 2a Prestations financières \*
 
-4
+###### Art. 7 Principe \*
 
-Art. 13
-Modification d'actes législatifs
-1
-Les actes législatifs suivants sont modifiés:
-1.
-2.
+<sup>1</sup> Lorsque le membre du gouvernement quitte ses fonctions, il a droit \*
 
-Loi du 5 novembre 1992 sur le statut général de la fonction publique (Loi
-sur le personnel)1)
-Loi du 30 juin 1993 sur la Caisse de pension bernoise (LCPB)2)
+- a \* à la poursuite du versement de son traitement;
+- b \* à la poursuite du versement des allocations familiales et des allocations d’entretien, si tant est que les conditions applicables au personnel cantonal sont remplies;
+- c \* à une couverture d'assurance selon l'article 7c.
 
-Art. 14
-Entrée en vigueur
-1
-La présente loi entre en vigueur le 1er janvier 2003.
+<sup>2–3</sup> … \*
 
-Berne, le 27 mars 2002
+<sup>4</sup> Les dispositions du droit du personnel concernant le versement du traitement ainsi que des allocations familiales et des allocations d'entretien s'appliquent par analogie au-delà du moment où le membre du gouvernement quitte ses fonctions. \*
 
-1)
-2)
+###### Art. 7a \* Montant
 
-Au nom du Grand Conseil,
-la présidente: Egger-Jenzer
-le vice-chancelier: Krähenbühl
+<sup>1</sup> Le traitement versé après la cessation des fonctions s'élève à 65 pour cent du traitement du membre du gouvernement au moment où celui-ci quitte ses fonctions calculé selon l'article 1, alinéa 1.
 
-RSB 153.01
-Abrogée par L du 18. 5. 2014 sur les caisses de pension cantonales (LCPC); RSB 153.41
+<sup>2</sup> Les allocations familiales et les allocations d’entretien sont calculées selon un taux d'activité de 100 pour cent.
 
-5
+###### Art. 7b \* Naissance, durée et expiration
 
-153.31
+<sup>1</sup> Le droit à la poursuite du versement du traitement ainsi que des allocations familiales et des allocations d’entretien prend naissance le premier mois après la cessation des fonctions.
+
+<sup>2</sup> Il expire au plus tard 36 mois après sa naissance.
+
+<sup>3</sup> Il expire plus tôt, à la fin du mois concerné,
+
+- a lorsque le membre du gouvernement ayant quitté ses fonctions a atteint l'âge ordinaire de la retraite selon le règlement de la CPB;
+- b lorsqu'il a droit à une rente complète en raison d'une invalidité;
+- c lorsqu'il décède; les dispositions relatives à la poursuite du versement du traitement aux membres de la famille sont réservées (art. 67 de la loi du 16 septembre 2004 sur le personnel [LPers][^1]).
+
+###### Art. 7c \* Couverture d'assurance
+
+<sup>1</sup> Pendant la poursuite du versement du traitement, le membre du gouvernement ayant quitté ses fonctions reste assuré auprès de la CPB contre les conséquences économiques de la vieillesse, de l'invalidité et du décès.
+
+<sup>2</sup> Le traitement déterminant pour l'assurance correspond au traitement versé conformément à l'article 7a, alinéa 1.
+
+<sup>3</sup> Pendant la durée de la poursuite du versement du traitement, le canton verse au membre du gouvernement ayant quitté ses fonctions les prestations complémentaires pour le maintien de sa couverture d'assurance de prévoyance professionnelle dont le montant
+
+- a est fixé dans le Règlement de prévoyance de la CPB et
+- b ne dépasse pas le total de toutes les cotisations d'épargne et de risque se rapportant à la différence entre le traitement au moment où le membre du gouvernement quitte ses fonctions tel que défini à l'article 1, alinéa 1 et le traitement dont le versement se poursuit en vertu de l'article 7a, alinéa 1.
+
+###### Art. 8–10 \*…
+
+###### Art. 11 Conditions d'une réduction et montant de celle-ci \*
+
+<sup>1</sup> Lorsqu'un membre du gouvernement ayant quitté ses fonctions perçoit un revenu d'une activité lucrative, un revenu de substitution ou une rente qui, ajouté au traitement dont le versement se poursuit, excède le traitement calculé selon l'article 1, alinéa 1, le traitement dont le versement se poursuit est minoré de la différence entre les deux montants. \*
+
+<sup>2</sup> Les prestations complémentaires pour le maintien de la couverture d'assurance de la prévoyance professionnelle selon l'article 7c, alinéa 3 est adapté lorsque le membre du gouvernement ayant quitté ses fonctions perçoit un revenu qui dépasse le montant minimal déterminant pour l'obligation de s'assurer selon la législation relative à la prévoyance professionnelle vieillesse, survivants et invalidité. \*
+
+<sup>3</sup> Lorsque le membre du gouvernement ayant quitté ses fonctions perçoit des allocations familiales ou des allocations d'entretien, les allocations dont le versement se poursuit sont minorées des montants correspondants. \*
+
+###### Art. 11a \* Procédure et type de réduction
+
+<sup>1</sup> Le membre du gouvernement ayant quitté ses fonctions informe chaque année par écrit le service compétent de la Chancellerie d'Etat des revenus issus d'une activité lucrative, des revenus de substitution et des rentes qu'il a perçus.
+
+<sup>2</sup> Le service compétent de la Chancellerie d'Etat peut exiger des informations et des documents supplémentaires.
+
+<sup>3</sup> La réduction prend la forme d'une demande de restitution ou d'une compensation avec des versements ultérieurs.
+
+# 3 Dispositions transitoires et dispositions finales
+
+###### Art. 12 Disposition transitoire
+
+<sup>1</sup> Les réglementations spéciales relevant du droit de la prévoyance s'appliquent à tous les droits acquis après l'entrée en vigueur de la présente loi.
+
+<sup>2</sup> Les prestations de prévoyance déjà accordées sont régies par l'ancienne législation.
+
+###### Art. 13 Modification d'actes législatifs
+
+<sup>1</sup> Les actes législatifs suivants sont modifiés:
+
+- 1. Loi du 5 novembre 1992 sur le statut général de la fonction publique (Loi sur le personnel)[^2]
+- 2. Loi du 30 juin 1993 sur la Caisse de pension bernoise (LCPB)[^3]
+
+###### Art. 14 Entrée en vigueur
+
+<sup>1</sup> La présente loi entre en vigueur le 1<sup>er</sup> janvier 2003.
+
+# T1 Dispositions transitoires de la modification du 07.09.2021 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Sous réserve de l'alinéa 2, les membres du gouvernement réélus au moment de l'entrée en vigueur de la présente modification sont soumis à l'ancien droit jusqu’au 31 mai 2026.
+
+<sup>2</sup> En dérogation à l'article 11 de l'ancien droit, le calcul des réductions de rentes tient également compte des revenus issus d'une activité lucrative que le membre du gouvernement ayant quitté ses fonctions perçoit après son 60<sup>e</sup> anniversaire ; dans ce cas, l'article 11a s'applique par analogie.
+
+<sup>3</sup> L'ancien droit reste applicable aux membres du gouvernement ayant quitté leurs fonctions au moment de l'entrée en vigueur de la présente modification.
+
+Berne, le 27 mars 2002 Au nom du Grand Conseil, la présidente: Egger-Jenzer le vice-chancelier: Krähenbühl
 
 Tableau des modifications par date de décision
-Décision
-27.03.2002
 
-Entrée en
-vigueur
-01.01.2003
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-02-65
-
-153.31
-
-6
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 27.03.2002 | 01.01.2003 | Texte législatif | première version | 02-65 |
+| 07.09.2021 | 01.06.2022 | Titre de l'acte législatif | modifié | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 1 | titre modifié | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 1 al. 1 | modifié | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 1 al. 2 | modifié | 22-019 |
+| 07.09.2021 | 01.06.2022 | Titre 2 | modifié | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 5 | titre modifié | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 5 al. 1 | modifié | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 6 | abrogé | 22-019 |
+| 07.09.2021 | 01.06.2022 | Titre 2a | introduit | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 7 | titre modifié | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 7 al. 1 | modifié | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 7 al. 1, a | introduit | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 7 al. 1, b | introduit | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 7 al. 1, c | introduit | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 7 al. 2 | abrogé | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 7 al. 3 | abrogé | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 7 al. 4 | introduit | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 7a | introduit | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 7b | introduit | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 7c | introduit | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 8 | abrogé | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 9 | abrogé | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 10 | abrogé | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 11 | titre modifié | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 11 al. 1 | modifié | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 11 al. 2 | introduit | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 11 al. 3 | introduit | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. 11a | introduit | 22-019 |
+| 07.09.2021 | 01.06.2022 | Titre T1 | introduit | 22-019 |
+| 07.09.2021 | 01.06.2022 | Art. T1-1 | introduit | 22-019 |
+| 07.09.2021 | 01.06.2022 | Annexe 1 | abrogé | 22-019 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 27.03.2002 | 01.01.2003 | première version | 02-65 |
+| Titre de l'acte législatif | 07.09.2021 | 01.06.2022 | modifié | 22-019 |
+| Art. 1 | 07.09.2021 | 01.06.2022 | titre modifié | 22-019 |
+| Art. 1 al. 1 | 07.09.2021 | 01.06.2022 | modifié | 22-019 |
+| Art. 1 al. 2 | 07.09.2021 | 01.06.2022 | modifié | 22-019 |
+| Titre 2 | 07.09.2021 | 01.06.2022 | modifié | 22-019 |
+| Art. 5 | 07.09.2021 | 01.06.2022 | titre modifié | 22-019 |
+| Art. 5 al. 1 | 07.09.2021 | 01.06.2022 | modifié | 22-019 |
+| Art. 6 | 07.09.2021 | 01.06.2022 | abrogé | 22-019 |
+| Titre 2a | 07.09.2021 | 01.06.2022 | introduit | 22-019 |
+| Art. 7 | 07.09.2021 | 01.06.2022 | titre modifié | 22-019 |
+| Art. 7 al. 1 | 07.09.2021 | 01.06.2022 | modifié | 22-019 |
+| Art. 7 al. 1, a | 07.09.2021 | 01.06.2022 | introduit | 22-019 |
+| Art. 7 al. 1, b | 07.09.2021 | 01.06.2022 | introduit | 22-019 |
+| Art. 7 al. 1, c | 07.09.2021 | 01.06.2022 | introduit | 22-019 |
+| Art. 7 al. 2 | 07.09.2021 | 01.06.2022 | abrogé | 22-019 |
+| Art. 7 al. 3 | 07.09.2021 | 01.06.2022 | abrogé | 22-019 |
+| Art. 7 al. 4 | 07.09.2021 | 01.06.2022 | introduit | 22-019 |
+| Art. 7a | 07.09.2021 | 01.06.2022 | introduit | 22-019 |
+| Art. 7b | 07.09.2021 | 01.06.2022 | introduit | 22-019 |
+| Art. 7c | 07.09.2021 | 01.06.2022 | introduit | 22-019 |
+| Art. 8 | 07.09.2021 | 01.06.2022 | abrogé | 22-019 |
+| Art. 9 | 07.09.2021 | 01.06.2022 | abrogé | 22-019 |
+| Art. 10 | 07.09.2021 | 01.06.2022 | abrogé | 22-019 |
+| Art. 11 | 07.09.2021 | 01.06.2022 | titre modifié | 22-019 |
+| Art. 11 al. 1 | 07.09.2021 | 01.06.2022 | modifié | 22-019 |
+| Art. 11 al. 2 | 07.09.2021 | 01.06.2022 | introduit | 22-019 |
+| Art. 11 al. 3 | 07.09.2021 | 01.06.2022 | introduit | 22-019 |
+| Art. 11a | 07.09.2021 | 01.06.2022 | introduit | 22-019 |
+| Titre T1 | 07.09.2021 | 01.06.2022 | introduit | 22-019 |
+| Art. T1-1 | 07.09.2021 | 01.06.2022 | introduit | 22-019 |
+| Annexe 1 | 07.09.2021 | 01.06.2022 | abrogé | 22-019 |
 
-Texte législatif
-
-27.03.2002
-
-Entrée en
-vigueur
-01.01.2003
-
-Modification
-
-Référence ROB
-
-première version
-
-02-65
-
-1
-Annexe 1: Rente de retraite en pourcentage du gain assuré
-(état au 01.01.2003)
-
-153.31-A1
+[^1]: RSB 153.01
+[^2]: RSB 153.01
+[^3]: Abrogée par L du 18. 5. 2014 sur les caisses de pension cantonales (LCPC); RSB 153.41
