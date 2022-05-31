@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Verordnung vom 12. November 1997 über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV)"
 short: "VOCV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20220101-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20220601/de/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20220601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Lenkungsabgabe auf flüchtigen <br>organischen Verbindun
 
 (VOCV)
 
-vom 12. November 1997 (Stand am 1. Januar 2022)
+vom 12. November 1997 (Stand am 1. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -360,7 +360,7 @@ Die Oberzolldirektion kann Personen eine Bewilligung zum Bezug von vorläufig ab
 - a. so zu verwenden oder so zu behandeln, dass sie nicht in die Umwelt gelangen können; oder
 - b. zu exportieren.[^34]
 
-<sup>1</sup> *<sup>a</sup>*...[^35]
+<sup>1</sup> *<sup>a</sup>*…[^35]
 
 <sup>1bis</sup>
 
@@ -382,7 +382,7 @@ Sie kann diese Bewilligung auch Personen erteilen, die einen Stoff nach Anhang 1
 
 <sup>2</sup> Für VOC, die so verwendet werden, dass sie nicht von der Abgabe befreit sind, muss die Abgabe nachbezahlt werden.
 
-<sup>3</sup> ...[^39]
+<sup>3</sup> …[^39]
 
 <sup>4</sup> Die Unterlagen des Verfahrens zum Bezug von vorläufig abgabebefreiten VOC sind während fünf Jahren seit Einreichung der VOC-Bilanz aufzubewahren.[^40]
 
@@ -445,11 +445,11 @@ Jeder Versicherer meldet dem Bundesamt für Gesundheit bis zum 20. März des Ver
 - a. die Anzahl der bei ihm versicherten Personen, die per 1. Januar des Verteilungsjahres die Voraussetzungen nach Artikel 23 Absatz 5 erfüllen;
 - b. die Summe der im Vorjahr tatsächlich verteilten Beträge.
 
-<sup>2</sup> Die Versicherer informieren die versicherten Personen anlässlich der Mitteilung der neuen Prämie für das Verteilungsjahr über die Höhe des zu verteilenden Betrags.
+<sup>2</sup> Die Versicherer informieren die versicherten Personen anlässlich der Mitteilung der neuen Prämie für das Verteilungsjahr über die Höhe des zu verteilenden Betrages. Zusätzlich müssen sie den versicherten Personen ein vom BAFU verfasstes Merkblatt über den Ablauf der Rückverteilung zukommen lassen.[^51]
 
-###### Art. 23c[^51] Entschädigung der Versicherer
+###### Art. 23c[^52] Entschädigung der Versicherer
 
-Für die Entschädigung der Versicherer gilt Artikel 123 der CO<sub>2</sub>-Verordnung vom 30. November 2012[^52].
+Für die Entschädigung der Versicherer gilt Artikel 123 der CO<sub>2</sub>-Verordnung vom 30. November 2012[^53].
 
 # 9. Abschnitt: Schlussbestimmungen
 
@@ -461,9 +461,9 @@ Personen, die VOC herstellen, müssen sich innerhalb von drei Monaten seit Inkra
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-<sup>2</sup> Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.[^53]
+<sup>2</sup> Die Lenkungsabgabe wird erstmals am 1. Januar 2000 erhoben.[^54]
 
-# Übergangsbestimmung der Änderung vom 27. Juni 2012[^54]
+# Übergangsbestimmung der Änderung vom 27. Juni 2012[^55]
 
 Das Gesuch um Genehmigung des Massnahmenplans im Hinblick auf eine Abgabebefreiung im Jahr 2013 ist spätestens am 30. April 2013 einzureichen.
 
@@ -475,11 +475,11 @@ Anhang 1
 
 ## 1 Stoffe
 
-| Zolltarif-Nr.<sup>[^55]</sup> | Stoff(e) | CAS-Nummer |
+| Zolltarif-Nr.<sup>[^56]</sup> | Stoff(e) | CAS-Nummer |
 |---|---|---|
 | 2914.1100 | Aceton | 67-64-1 |
 | 2707.1090 + 2902.2090 | Benzol | 71-43-2 |
-| ex[^56] 2915.3980 | Benzylacetat | 140-11-4 |
+| ex[^57] 2915.3980 | Benzylacetat | 140-11-4 |
 | 2906.2100 | Benzylalkohol (Phenylmethanol) | 100-51-6 |
 | ex 2909.1999 | **Bis(2-ethoxyethyl)ether**(Diethylenglykoldiethylether, Diethyldiglykol) | 112-36-7 |
 | ex 2909.1999 | **Bis(2-methoxyethyl)ether** (Diethylenglykoldimethylether, Dimethyldiglykol) | 111-96-6 |
@@ -561,7 +561,7 @@ Anhang 1
 
 ## 2 Stoffgruppen
 
-| Zolltarif-Nr.<sup>[^57]</sup> | Stoffgruppe(n) | CAS-Nummer |
+| Zolltarif-Nr.<sup>[^58]</sup> | Stoffgruppe(n) | CAS-Nummer |
 |---|---|---|
 | 2707.5090 | **Aromatische KW-Gemische**(u.a. Solvent Naphtha)* | diverse |
 | ex 2909.4999 | Butoxypropanole (Isomerengemische) | diverse |
@@ -580,7 +580,7 @@ Anhang 2
 
 # Produkte-Positivliste (der Abgabe unterstellte flüchtige <br>organische Verbindungen, VOC)
 
-| Zolltarif-Nr.<sup>[^58]</sup> |  | Produkt(e)/Produktegruppe(n) |
+| Zolltarif-Nr.<sup>[^59]</sup> |  | Produkt(e)/Produktegruppe(n) |
 |---|---|---|
 | ex | 2207. | Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von 80 % Vol oder mehr; Ethylalkohol und Branntwein, denaturiert, mit beliebigem Alkoholgehalt; zu anderen als zu Trink- oder Genusszwecken |
 |  | 1000 | [tab]– Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von 80 % Vol<br>oder mehr |
@@ -1134,11 +1134,12 @@ Anforderungen nach diesem Anhang können auf Gesuch durch andere Anforderungen e
 [^48]: Fassung gemäss Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
 [^49]: Eingefügt durch Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
 [^50]: Ursprünglich Art. 23a. Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012 (AS 2011 1951).
-[^51]: Ursprünglich Art. 23b. Eingefügt durch Ziff. I der V vom 11. Mai 2011 (AS 2011 1951). Fassung gemäss Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
-[^52]: SR 641.711
-[^53]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
-[^54]: AS 2012 3785
-[^55]: SR 632.10 Anhang
-[^56]: «ex» bedeutet «daraus», d.h. nur die explizit genannten Stoffe dieser Zolltarif-Nummer unterliegen der VOC-Abgabe.
-[^57]: SR 632.10 Anhang
+[^51]: Fassung gemäss Ziff. III 2 der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^52]: Ursprünglich Art. 23b. Eingefügt durch Ziff. I der V vom 11. Mai 2011 (AS 2011 1951). Fassung gemäss Art. 137 der CO2-Verordnung vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7005).
+[^53]: SR 641.711
+[^54]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 604).
+[^55]: AS 2012 3785
+[^56]: SR 632.10 Anhang
+[^57]: «ex» bedeutet «daraus», d.h. nur die explizit genannten Stoffe dieser Zolltarif-Nummer unterliegen der VOC-Abgabe.
 [^58]: SR 632.10 Anhang
+[^59]: SR 632.10 Anhang

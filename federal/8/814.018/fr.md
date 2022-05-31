@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordonnance du 12 novembre 1997 sur la taxe d'incitation sur les composés organiques volatils (OCOV)"
 short: "OCOV"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20220101-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20220601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la taxe d’incitation sur les composés organiques volatils
 
 (OCOV)
 
-du 12 novembre 1997 (Etat le 1<sup>er</sup> janvier 2022)
+du 12 novembre 1997 (Etat le 1<sup>er</sup> juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -445,11 +445,11 @@ Chaque assureur informe l’Office fédéral de la santé publique jusqu’au 20
 - a. du nombre de ses assurés qui, au 1<sup>er</sup> janvier de l’année de redistribution, remplissent les conditions fixées à l’art. 23, al. 5;
 - b. de la somme des montants effectivement redistribués l’année précédente.
 
-<sup>2</sup> Les assureurs informent leurs assurés du montant qui sera redistribué en même temps qu’ils leur communiquent le montant de la nouvelle prime pour l’année de redistribution.
+<sup>2</sup> Les assureurs informent leurs assurés du montant qui leur sera redistribué en même temps qu’ils leur communiquent le montant de la nouvelle prime pour l’année de redistribution. Ils fournissent en outre aux personnes assurées une fiche sur le déroulement de la redistribution établie par l’OFEV.[^52]
 
-###### Art. 23c[^52] Indemnisation des assureurs
+###### Art. 23c[^53] Indemnisation des assureurs
 
-L’indemnisation des assureurs est régie par l’art. 123 de l’ordonnance du 30 novembre 2012 sur le CO<sub>2</sub>[^53].
+L’indemnisation des assureurs est régie par l’art. 123 de l’ordonnance du 30 novembre 2012 sur le CO<sub>2</sub>[^54].
 
 # Section 9 Dispositions finales
 
@@ -461,9 +461,9 @@ Les personnes qui produisent des COV doivent se faire enregistrer à la DGD dans
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1998.
 
-<sup>2</sup> La taxe d’incitation est perçue pour la première fois le 1<sup>er</sup> janvier 2000.[^54]
+<sup>2</sup> La taxe d’incitation est perçue pour la première fois le 1<sup>er</sup> janvier 2000.[^55]
 
-# Disposition transitoire de la modification du 27 juin 2012[^55]
+# Disposition transitoire de la modification du 27 juin 2012[^56]
 
 La demande d’approbation du plan de mesures en vue d’une exonération de la taxe en 2013 doit être déposée au plus tard le 30 avril 2013.
 
@@ -475,10 +475,10 @@ Annexe 1
 
 ## 1 Substances
 
-| N<sup>o</sup> de tarif<sup>[^56]</sup> | Substance(s) | N<sup>o</sup>CAS |
+| N<sup>o</sup> de tarif<sup>[^57]</sup> | Substance(s) | N<sup>o</sup>CAS |
 |---|---|---|
 | 2915.2100 | **acide acétique** | 64-19-7 |
-| ex[^57] 2915.3980 | **acétate de benzyle** | 140-11-4 |
+| ex[^58] 2915.3980 | acétate de benzyle | 140-11-4 |
 | ex 2915.3980 | **acétate de 2-n-butoxyéthyle** | 112-07-2 |
 | 2915.3100 | **acétate d’éthyle** | 141-78-6 |
 | ex 2915.3980 | **acétate d’isobutyle** | 110-19-0 |
@@ -557,11 +557,11 @@ Annexe 1
 | ex 2902.9099 | **triméthylbenzènes** (1,2,3‑, 1,2,4‑ et 1,3,5‑ triméthylbenzène) | 526-73-8 95-63-6 108-67-8 |
 | 2902.4190 | **o-xylène** | 95-47-6 |
 | 2902.4290 | **m-xylène** | 108-38-3 |
-| 2902.4390 | **p-xylène** | 106-42-3 |
+| 2902.4390 | p-xylène | 106-42-3 |
 
 ## 2 Groupes de substances
 
-| N<sup>o</sup> de tarif[^58] | Groupe(s) de substances | N<sup>o</sup> CAS |
+| N<sup>o</sup> de tarif[^59] | Groupe(s) de substances | N<sup>o</sup> CAS |
 |---|---|---|
 | ex 2909.4999 | **butoxypropanols**(mélanges d’isomères) | divers |
 | 2710.1291 | **éther de pétrole ainsi que essence et ses fractions**(mélanges d’hydrocarbures essentiellement non aromatiques) | divers |
@@ -580,7 +580,7 @@ Annexe 2
 
 # Liste positive des produits (mélanges et objets importés contenant des COV soumis à la taxe)
 
-| N<sup>o</sup> de tarif[^59] | Produit(s)/groupe(s) de produits |
+| N<sup>o</sup> de tarif[^60] | Produit(s)/groupe(s) de produits |
 |---|---|
 | ex 2207. | Alcool éthylique non dénaturé d’un titre alcoométrique volumique de 80 % vol ou plus; alcool éthylique et eaux-de-vie dénaturés de tous titres; |
 |  | non destinés à la consommation |
@@ -1137,11 +1137,12 @@ Sur demande, les exigences de la présente annexe peuvent être remplacées par 
 [^49]: Nouvelle teneur selon l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
 [^50]: Introduit par l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
 [^51]: Anciennement art. 23a. Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 1951).
-[^52]: Anciennement art. 23b. Introduit par le ch. I de l’O du 11 mai 2011 (RO 2011 1951). Nouvelle teneur selon l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
-[^53]: RS 641.711
-[^54]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
-[^55]: RO 2012 3785
-[^56]: RS 632.10, annexe
-[^57]: «ex» signifie «dont»; en d’autres termes, seules les substances expressément mentionnées portant ce numéro de tarif sont soumises à la taxe sur les COV.
-[^58]: RS 632.10, annexe
-[^59]: RS 632.10 annexe
+[^52]: Nouvelle teneur selon le ch. III 2 de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^53]: Anciennement art. 23b. Introduit par le ch. I de l’O du 11 mai 2011 (RO 2011 1951). Nouvelle teneur selon l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
+[^54]: RS 641.711
+[^55]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
+[^56]: RO 2012 3785
+[^57]: RS 632.10, annexe
+[^58]: «ex» signifie «dont»; en d’autres termes, seules les substances expressément mentionnées portant ce numéro de tarif sont soumises à la taxe sur les COV.
+[^59]: RS 632.10, annexe
+[^60]: RS 632.10 annexe
