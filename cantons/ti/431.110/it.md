@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "431.110"
 title: "Regolamento della legge sugli aiuti allo studio"
 lang: "it"
-version: "2021-06-18"
-source: "https://www.lexfind.ch/tolv/206887/it"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/218983/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23220"
 format: "pdf"
 ---
 
 431.110
-
 Regolamento
 della legge sugli aiuti allo studio
 (RLASt)
@@ -212,8 +211,17 @@ Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
 Minimo vitale per il calcolo dell’aiuto al perfezionamento professionale
 Art. 13
 Il minimo vitale e il supplemento d’integrazione sono definiti dalle direttive DSS.
+Scambio individuale di allievi
+Art. 13a12 È riconosciuta la metà della spesa dell’alloggio in base all’importo comunicato dal
+Servizio mobilità e scambi.
+Formazioni terziarie sociosanitarie riconosciute
+Art. 13b13 Le formazioni riconosciute di cui all’art. 32b cpv. 3 della legge sono elencate nell’allegato.
+Criteri di calcolo per l’assegno di formazione terziaria sociosanitaria
+Art. 13c14 Oltre ai parametri di cui all’art. 5 cpv. 1, le spese per l’esercizio professionale
+dell’eventuale coniuge, partner registrato o partner convivente sono quelle definite dalla tassazione
+determinante.
 Capitolo quinto
-Aiuti particolari12
+Aiuti particolari15
 Richiesta
 Art. 14
 La richiesta di aiuto allo studio è presentata mediante l’apposito formulario dal
@@ -231,7 +239,7 @@ realizzata dal Centro sistemi informativi secondo le indicazioni della Divisione
 3Con l’inoltro della richiesta l’ufficio è autorizzato a consultare i dati fiscali necessari a determinare
 il diritto alla prestazione.
 Capitolo sesto
-Procedura13
+Procedura16
 Commissione
 1È istituita la Commissione sugli aiuti allo studio, composta da 5 membri nominati dal
 Art. 16
@@ -243,23 +251,88 @@ c) assicura per quanto possibile le sinergie tra gli aiuti allo studio pubblici 
 2Per il resto l’attività della Commissione è disciplinata dalle norme del regolamento concernente le
 commissioni, i gruppi di lavoro e le rappresentanze presso enti di nomina del Consiglio di Stato del
 6 maggio 2008.
-Capitolo settimo
-Norme finali e transitorie14
+Capitolo settimo17
+Norme finali e transitorie
 Norma abrogativa e transitoria
 Art. 17
 Il regolamento delle borse di studio del 17 aprile 2012 è abrogato. Rimane applicabile
 per il solo anno scolastico 2015/2016 l’art. 34 relativo al prestito speciale di transizione.
+Art. introdotto dal R 11.5.2022; in vigore dal 1.6.2022 - BU 2022, 128.
+Art. introdotto dal R 11.5.2022; in vigore dal 1.6.2022 - BU 2022, 128.
+14 Art. introdotto dal R 11.5.2022; in vigore dal 1.6.2022 - BU 2022, 128.
+15 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+16 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+17 Capitolo introdotto dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+12
+13
+
+4
+
+431.110
 Entrata in vigore
 Art. 18
 Il presente regolamento, insieme al suo allegato di modifica di altri regolamenti, è
 pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° giugno 2015,
 con effetto per l’anno scolastico 2015/2016.
 Pubblicato nel BU 2015, 195.
+Allegato18
+(art. 13b)
+Formazioni riconosciute
+Scuola
 
-Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-14 Capitolo introdotto dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-12
-13
+18
 
-4
+Formazione
+
+1 Scuola specializzata superiore
+in cure infermieristiche
+
+Infermiere/a dipl. SSS
+
+2 Scuola specializzata superiore
+in cure infermieristiche
+
+Soccorritore/trice dipl. SSS
+
+3 Scuola specializzata superiore
+medico-tecnica Lugano
+
+Tecnico dipl. SSS di sala operatoria SSS
+
+4 Scuola specializzata superiore
+medico-tecnica Lugano
+
+Specialista in attivazione dipl. SSS
+
+5 Scuola specializzata superiore
+medico-tecnica Locarno
+
+Tecnico dipl. SSS in analisi biomediche
+
+6 Scuola specializzata superiore
+medico-tecnica Locarno
+
+Tecnico dipl. SSS in radiologia medica
+
+7 Scuola specializzata superiore
+medico-tecnica Lugano
+
+Podologo/a dipl. SSS
+
+8 Scuola universitaria professionale della
+Svizzera italiana
+
+Bachelor in cure infermieristiche
+
+9 Scuola universitaria professionale della
+Svizzera italiana
+
+Bachelor in fisioterapia
+
+10 Scuola universitaria professionale della
+Svizzera italiana
+
+Bachelor in ergoterapia
+
+Allegato introdotto dal R 11.5.2022; in vigore dal 1.6.2022 - BU 2022, 128.
+5
