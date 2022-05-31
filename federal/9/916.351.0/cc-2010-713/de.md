@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Milchprüfungsverordnung vom 20. Oktober 2010 (MiPV)"
 short: "MiPV"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2010-713-20200701-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2010-713-20220601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Milchprüfungsverordnung
 
 (MiPV)
 
-vom 20. Oktober 2010 (Stand am 1. Juli 2020)
+vom 20. Oktober 2010 (Stand am 1. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -69,16 +69,16 @@ Diese Verordnung regelt:
 
 <sup>3</sup>
 
-Sie geben regelmässig die folgenden Daten in das Informationssystem für Labordaten (ALIS) nach der Verordnung vom 6. Juni 2014[^7] über die Informationssysteme für den öffentlichen Veterinärdienst ein:
+Sie geben regelmässig die folgenden Daten ins Informationssystem für Resultate von Kontrollen und Untersuchungen nach der Verordnung vom 27. April 2022[^7] über Informationssysteme des BLV für die Lebensmittelkette ein:[^8]
 
 - a. Herkunft der Proben, die auf meldepflichtige Seuchen und auf Antibiotikaresistenzen untersucht worden sind;
 - b. Ergebnisse dieser Untersuchungen;
 - c. Identifikationsnummern der Tierhaltungen und Tiere, von denen die Proben stammen, oder, wenn keine solche Nummer vorhanden ist, Name und Adresse der Tierhalterin oder des Tierhalters;
-- d. Ergebnisse der Untersuchungen, die im Rahmen dieser Verordnung und der vom EDI gestützt auf Artikel 2 dieser Verordnung erlassenen Bestimmungen über die Hygiene bei der Milchproduktion durchgeführt worden sind.[^8]
+- d. Ergebnisse der Untersuchungen, die im Rahmen dieser Verordnung und der vom EDI gestützt auf Artikel 2 dieser Verordnung erlassenen Bestimmungen über die Hygiene bei der Milchproduktion durchgeführt worden sind.[^9]
 
 ###### Art. 7 Zugriff auf die Prüfungsdaten
 
-<sup>1</sup> Das BLV, das nationale Referenzlaboratorium (Art. 13) und die kantonalen Vollzugsstellen haben über das Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN) nach der Verordnung vom 6. Juni 2014[^9] über die Informationssysteme für den öffentlichen Veterinärdienst Zugriff auf die in ALIS erfassten Prüfungsdaten.[^10]
+<sup>1</sup> Die Bearbeitungs- und Einsichtsrechte des BLV, des BLW und der kantonalen Vollzugsbehörden in Bezug auf die Prüfungsdaten richten sich nach der Verordnung vom 27. April 2022[^10] über Informationssysteme des BLV für die Lebensmittelkette.[^11]
 
 <sup>2</sup> Die Verwerterinnen und Verwerter, die die Milch direkt von den Produzentinnen und Produzenten beziehen (Erstmilchkäuferinnen und Erstmilchkäufer), haben Zugriff auf die für sie relevanten Prüfungsdaten.
 
@@ -96,7 +96,7 @@ Die Produzenten- und Verwerterorganisationen können einheitliche und verbindlic
 
 <sup>4</sup> Die Administrationsstelle ist verantwortlich für das Inkasso und zieht die Beiträge jährlich bei den Erstmilchkäuferinnen und Erstmilchkäufern ein.
 
-###### Art. 10[^11] Mehrjähriger nationaler Kontrollplan
+###### Art. 10[^12] Mehrjähriger nationaler Kontrollplan
 
 Das BLV erstellt gemeinsam mit dem Bundesamt für Landwirtschaft und nach Anhörung der kantonalen Vollzugsbehörden einen mehrjährigen nationalen Kontrollplan.
 
@@ -104,13 +104,13 @@ Das BLV erstellt gemeinsam mit dem Bundesamt für Landwirtschaft und nach Anhör
 
 ###### Art. 11 Prüflaboratorien
 
-<sup>1</sup> Die Produzenten- und Verwerterorganisationen bestimmen im Einvernehmen mit dem BLV[^12] die Prüflaboratorien, die die Milch prüfen.
+<sup>1</sup> Die Produzenten- und Verwerterorganisationen bestimmen im Einvernehmen mit dem BLV[^13] die Prüflaboratorien, die die Milch prüfen.
 
 <sup>2</sup>
 
-Die Prüflaboratorien müssen nach der europäischen Norm EN ISO/IEC 17025 über «Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»[^13] betrieben und bewertet werden sowie:
+Die Prüflaboratorien müssen nach der europäischen Norm EN ISO/IEC 17025 über «Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»[^14] betrieben und bewertet werden sowie:
 
-- a. nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^14] akkreditiert sein;
+- a. nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^15] akkreditiert sein;
 - b. von der Schweiz im Rahmen eines internationalen Abkommens anerkannt sein; oder
 - c. nach schweizerischem Recht anderweitig ermächtigt oder anerkannt sein.
 
@@ -134,7 +134,7 @@ Das nationale Referenzlaboratorium hat folgende Aufgaben:
 - b. Es führt die Eignungsprüfungen für die Prüflaboratorien nach Artikel 11 durch.
 - c. Es sorgt für die Koordination zwischen den Prüflaboratorien und dem Referenzlaboratorium der Europäischen Union.
 
-<sup>3</sup> Für die Durchführung der Eignungsprüfungen wird das Referenzlaboratorium durch die Schweizerische Akkreditierungsstelle nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^15] akkreditiert.
+<sup>3</sup> Für die Durchführung der Eignungsprüfungen wird das Referenzlaboratorium durch die Schweizerische Akkreditierungsstelle nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^16] akkreditiert.
 
 # 4. Abschnitt: Kontrolle der Tierhaltungen und der Tiere
 
@@ -151,11 +151,11 @@ Milchtiere müssen kontrolliert werden; es muss überprüft werden, ob:
 
 <sup>3</sup> Liegt ein Verdacht vor, dass ein Tier den Gesundheits- oder Arzneimittelanforderungen nicht entspricht, so muss es tierärztlich untersucht werden.
 
-<sup>4</sup> …[^16]
+<sup>4</sup> …[^17]
 
-<sup>5</sup> Die Kontrollen richten sich nach der Verordnung vom 27. Mai 2020[^17] über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände.[^18]
+<sup>5</sup> Die Kontrollen richten sich nach der Verordnung vom 27. Mai 2020[^18] über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände.[^19]
 
-<sup>6</sup> ...[^19]
+<sup>6</sup> …[^20]
 
 # 5. Abschnitt: Verwaltungsmassnahmen
 
@@ -179,13 +179,13 @@ Soweit nichts anderes festgelegt ist, vollzieht das BLV diese Verordnung.
 
 ###### Art. 17 Aufhebung bisherigen Rechts
 
-Die Milchqualitätsverordnung vom 23. November 2005[^20] wird aufgehoben.
+Die Milchqualitätsverordnung vom 23. November 2005[^21] wird aufgehoben.
 
 ###### Art. 18 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^21]
+…[^22]
 
 ###### Art. 19 Übergangsbestimmung
 
@@ -197,24 +197,25 @@ Für die Bestimmung der Prüflaboratorien, welche die Milch prüfen, gilt bis zu
 
 <sup>2</sup> Artikel 11 Absätze 1–3 tritt am 1. Januar 2015 in Kraft.
 
-[^1]: [AS 1995 1469, 1996 1725 Anhang Ziff. 3, 1998 3033 Anhang Ziff. 5, 2001 2790 Anhang Ziff. 5, 2002 775, 2003 4803 Anhang Ziff. 6, 2005 971, 2006 2197 Anhang Ziff. 94 2363 Ziff. II, 2008 785, 2011 5227 Ziff. I 2.8, 2013 3095 Anhang 1 Ziff. 3. AS 2017 249 Anhang Ziff. I]. Siehe heute: das BG vom 20. Juni 2014 (SR 817.0).
+[^1]: [AS 1995 1469; 1996 1725 Anhang Ziff. 3; 1998 3033 Anhang Ziff. 5; 2001 2790 Anhang Ziff. 5; 2002 775; 2003 4803 Anhang Ziff. 6; 2005 971; 2006 2197 Anhang Ziff. 94, 2363 Ziff. II; 2008 785; 2011 5227 Ziff. I 2.8; 2013 3095 Anhang 1 Ziff. 3. AS 2017 249 Anhang Ziff. I]. Siehe heute: das BG vom 20. Juni 2014 (SR 817.0).
 [^2]: SR 910.1
 [^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 [^4]: Fassung gemäss Ziff. I 12 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
 [^5]: SR 916.401
 [^6]: Eingefügt durch Ziff. II 2 der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
 [^7]: SR 916.408
-[^8]: Eingefügt durch Ziff. I der V vom 30. Nov. 2012 (AS 2012 6857). Fassung gemäss Anhang 3 Ziff. II 7 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
-[^9]: SR 916.408
-[^10]: Fassung gemäss Anhang 3 Ziff. II 7 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
-[^11]: Fassung gemäss Ziff. I 12 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
-[^12]: Ausdruck gemäss Ziff. I 12 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^13]: Der Text dieser Norm kann beim Bundesamt für Veterinärwesen, 3003 Bern kostenlos eingesehen oder kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^14]: SR 946.512
+[^8]: Fassung gemäss Anhang 4 Ziff. II 7 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^9]: Eingefügt durch Ziff. I der V vom 30. Nov. 2012 (AS 2012 6857). Fassung gemäss Anhang 3 Ziff. II 7 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
+[^10]: SR 916.408
+[^11]: Fassung gemäss Anhang 4 Ziff. II 7 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^12]: Fassung gemäss Ziff. I 12 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+[^13]: Ausdruck gemäss Ziff. I 12 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^14]: Der Text dieser Norm kann beim Bundesamt für Veterinärwesen, 3003 Bern kostenlos eingesehen oder kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^15]: SR 946.512
-[^16]: Aufgehoben durch Anhang 4 Ziff. 7 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
-[^17]: SR 817.032
-[^18]: Fassung gemäss Anhang 4 Ziff. 7 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
-[^19]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 23. Okt. 2013 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (AS 2013 3867). Aufgehoben durch Anhang 4 Ziff. 7 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
-[^20]: [AS 2005 5567, 2006 4863 5217 Anhang Ziff. 5, 2007 6167 Ziff. 2, 2008 565, 2009 559]
-[^21]: Die Änderungen können unter AS 2010 5019 konsultiert werden.
+[^16]: SR 946.512
+[^17]: Aufgehoben durch Anhang 4 Ziff. 7 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
+[^18]: SR 817.032
+[^19]: Fassung gemäss Anhang 4 Ziff. 7 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
+[^20]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 23. Okt. 2013 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (AS 2013 3867). Aufgehoben durch Anhang 4 Ziff. 7 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
+[^21]: [AS 2005 5567; 2006 4863, 5217 Anhang Ziff. 5; 2007 6167 Ziff. 2; 2008 565; 2009 559]
+[^22]: Die Änderungen können unter AS 2010 5019 konsultiert werden.
