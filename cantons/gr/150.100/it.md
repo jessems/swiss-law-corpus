@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "150.100"
 title: "Gesetz über die politischen Rechte im Kanton Graubünden"
 lang: "it"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/208996/it"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/218977/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9525"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 150.100
 
 Legge sui diritti politici nel Cantone dei Grigioni (LDPC)
-del 17 giugno 2005 (stato 1 ottobre 2021)
+del 17 giugno 2005 (stato 1 giugno 2022)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visti l'art. 9 cpv. 3, l'art. 21 cpv. 2 e 3 e l'art. 31 cpv. 1 della Costituzione cantonale2);
@@ -404,6 +404,11 @@ Art. 26
 Qualora sia prevista la votazione alle urne, l'esercizio del diritto di voto si conforma all'articolo 25. *
 2
 In caso contrario l'esercizio del diritto di voto avviene nei comuni. *
+Art. 26b *
+Spese
+1
+In caso di voto per corrispondenza, le spese di rispedizione via posta A all'interno
+della Svizzera vengono assunte dal Cantone.
 Art. 27
 Schede elettorali e di voto
 1
@@ -419,13 +424,14 @@ Votazione alle urne
 1
 Il giorno della votazione o dell'elezione i seggi devono rimanere aperti almeno
 mezz'ora e venire chiusi al più tardi alle ore 12.
-2
-I comuni devono inoltre permettere agli aventi diritto di voto l'esercizio del diritto
-di voto, tramite busta chiusa, nell'urna oppure presso un ufficio durante le ore d'ufficio, almeno in due dei quattro giorni precedenti quello della votazione o dell'elezione.
 
 9
 
 150.100
+2
+
+I comuni devono inoltre permettere agli aventi diritto di voto l'esercizio del diritto
+di voto, tramite busta chiusa, nell'urna oppure presso un ufficio durante le ore d'ufficio, almeno in due dei quattro giorni precedenti quello della votazione o dell'elezione.
 Art. 29
 2. Controllo delle urne
 1
@@ -470,15 +476,16 @@ in caso di votazioni su oggetti: il numero dei sì e dei no, nonché il risultat
 una eventuale domanda sussidiaria;
 e)
 in caso di elezioni: il numero dei suffragi ottenuti da ciascun candidato.
+
+10
+
+150.100
 Art. 33
 3. Schede elettorali o di voto bianche
 1
 Le schede elettorali o di voto sono considerate bianche se non riportano alcun
 nome rispettivamente alcuna risposta alla domanda posta in votazione. Se una scheda di voto contiene più domande, le domande senza risposta sono considerate come
 voti in bianco.
-10
-
-150.100
 Art. 34
 4. Schede elettorali o di voto nulle
 1
@@ -533,22 +540,20 @@ Comunicazione dei risultati
 L'ufficio elettorale comunica immediatamente i risultati comunali: *
 a) * alla Cancelleria dello Stato in caso di elezioni e votazioni federali e cantonali
 nonché in caso di elezioni dei membri del Gran Consiglio;
+11
+
+150.100
 b) * al tribunale regionale in caso di elezioni dei tribunali regionali;
 c) * al comitato regionale in caso di votazioni in affari regionali.
 d) * …
 2
 L'ufficio elettorale redige inoltre per ogni votazione un verbale con le indicazioni
 ai sensi dell'articolo 32 e lo trasmette immediatamente, unitamente alle schede elettorali o di voto, agli uffici competenti.
-11
-
-150.100
 3
-
 …*
+4
 Il giorno seguente all'elezione i tribunali regionali comunicano per iscritto alla
 Cancelleria dello Stato i risultati delle elezioni dei tribunali regionali. *
-4
-
 Art. 37
 Somma dei risultati comunali
 1
@@ -583,6 +588,10 @@ b) Secondo turno elettorale
 1
 Se in un'elezione individuale non viene eletto nessun candidato o se in elezioni col lettive vengono eletti meno candidati rispetto al numero di seggi da occupare, si ef fettua un secondo turno elettorale libero. Vengono eletti quei candidati che hanno
 raccolto il maggior numero di suffragi (maggioranza relativa).
+
+12
+
+150.100
 Art. 41
 c) Sorteggio
 1
@@ -592,12 +601,7 @@ dal Governo in caso di elezioni cantonali;
 b) * dalla commissione amministrativa in caso di elezioni dei tribunali regionali;
 c) * dal comitato regionale in caso di elezioni dei membri del Gran Consiglio.
 d) * …
-
-12
-
-150.100
 2
-
 Per quanto possibile gli interessati vengono invitati al sorteggio. Per il resto l'auto rità competente stabilisce la procedura.
 
 2.6. CONCLUSIONE DELLA PROCEDURA
@@ -630,13 +634,14 @@ Art. 44
 1
 In base ai verbali dei comuni o a un eventuale secondo conteggio i risultati consolidati delle elezioni e delle votazioni cantonali nonché quelli delle elezioni dei membri
 del Gran Consiglio vengono pubblicati dalla Cancelleria dello Stato nel Foglio ufficiale cantonale con l'indicazione relativa al diritto di ricorso. *
-2
-In caso di elezioni dei tribunali regionali e di votazioni a livello regionale la pub blicazione compete al tribunale regionale rispettivamente al comitato regionale nel
-rispettivo organo di pubblicazione. *
 
 13
 
 150.100
+2
+
+In caso di elezioni dei tribunali regionali e di votazioni a livello regionale la pub blicazione compete al tribunale regionale rispettivamente al comitato regionale nel
+rispettivo organo di pubblicazione. *
 Art. 45
 Accertamento
 1
@@ -677,13 +682,14 @@ Procedura
 1
 Il Gran Consiglio avvia d'ufficio o su denuncia una procedura di destituzione se
 viene a conoscenza di un motivo di destituzione.
-2
-L'istruzione del decreto d'avvio, lo svolgimento dell'istruttoria e l'istruzione della
-decisione finale competono alla Commissione di giustizia e sicurezza.
 
 14
 
 150.100
+2
+
+L'istruzione del decreto d'avvio, lo svolgimento dell'istruttoria e l'istruzione della
+decisione finale competono alla Commissione di giustizia e sicurezza.
 Art. 50
 2. Istruttoria
 1
@@ -722,16 +728,16 @@ b)
 il titolo e il testo dell'iniziativa;
 c)
 la data di pubblicazione nel Foglio ufficiale cantonale;
-d)
-una clausola di ritiro incondizionata;
-e)
-il nome e l'indirizzo di almeno sette promotori dell'iniziativa aventi diritto di
-voto (comitato d'iniziativa);
 15
 
 150.100
-f)
+d)
+e)
 
+una clausola di ritiro incondizionata;
+il nome e l'indirizzo di almeno sette promotori dell'iniziativa aventi diritto di
+voto (comitato d'iniziativa);
+f)
 l'avvertenza secondo cui è punibile chiunque, senza diritto, firmi una domanda
 d'iniziativa o alteri il risultato di una raccolta di firme per un'iniziativa popolare (art. 282 CP)1) oppure chiunque si renda colpevole di corruzione attiva o
 passiva nell'ambito della medesima (art. 281 CP);
@@ -773,9 +779,6 @@ Attestazione del diritto di voto
 1
 Le liste delle firme vanno inoltrate in tempo utile prima della decorrenza del termine di raccolta al responsabile del catalogo elettorale del comune in cui i firmatari
 hanno il diritto di voto.
-2
-Il responsabile del catalogo elettorale attesta che i firmatari del comune annotato
-sulla lista delle firme, hanno diritto di voto in affari cantonali e restituisce immedia tamente le liste ai mittenti. I nomi dei firmatari, che non hanno diritto di voto nel comune, vengono precedentemente cancellati dal responsabile del catalogo elettorale.
 1)
 
 16
@@ -783,8 +786,11 @@ sulla lista delle firme, hanno diritto di voto in affari cantonali e restituisce
 RS 311.0
 
 150.100
-3
+2
 
+Il responsabile del catalogo elettorale attesta che i firmatari del comune annotato
+sulla lista delle firme, hanno diritto di voto in affari cantonali e restituisce immedia tamente le liste ai mittenti. I nomi dei firmatari, che non hanno diritto di voto nel comune, vengono precedentemente cancellati dal responsabile del catalogo elettorale.
+3
 L'attestazione deve indicare in parole o cifre il numero delle firme valide, essere
 datata, recare la firma autografa del responsabile del catalogo elettorale ed essere
 contrassegnata dal timbro ufficiale.
@@ -825,17 +831,16 @@ La Cancelleria dello Stato presenta rapporto al Governo sull'esito dell'esame e 
 5
 Il Governo decide sulla riuscita dell'iniziativa. La decisione deve essere pubblicata
 nel Foglio ufficiale cantonale.
+
+17
+
+150.100
 Art. 62
 Ritiro
 1
 Ogni iniziativa può essere ritirata dal comitato d'iniziativa. La dichiarazione di ritiro è vincolante se è firmata dalla maggioranza assoluta dei membri aventi diritto di
 voto del comitato d'iniziativa.
-
-17
-
-150.100
 2
-
 Il ritiro è ammesso fino al momento in cui viene fissata la data della votazione popolare. In caso di iniziativa in forma generica, approvata dal Gran Consiglio, il ritiro
 è ammesso sino all'emanazione del decreto di approvazione.
 3
@@ -875,6 +880,10 @@ Il titolo e il testo dell'iniziativa, nonché il nome del comune responsabile ve
 pubblicati dalla Cancelleria dello Stato nel Foglio ufficiale cantonale.
 3
 Le decisioni comunali prese prima della pubblicazione dell'iniziativa nel Foglio ufficiale cantonale sono nulle.
+
+18
+
+150.100
 Art. 66
 Inoltro e riuscita
 1
@@ -883,12 +892,7 @@ la pubblicazione del testo dell'iniziativa nel Foglio ufficiale cantonale.
 2
 La Cancelleria dello Stato esamina se l'iniziativa è stata inoltrata nei termini e se
 soddisfa le prescrizioni formali.
-
-18
-
-150.100
 3
-
 Essa presenta rapporto al Governo sull'esito dell'esame e presenta l'istanza sulla
 riuscita dell'iniziativa.
 4
@@ -928,12 +932,6 @@ Iniziative in forma generica
 1. Votazione popolare
 1
 Se il Gran Consiglio respinge un'iniziativa in forma generica con o senza controprogetto, si tiene una votazione popolare.
-2
-Se il Gran Consiglio approva un'iniziativa in forma generica e presenta un controprogetto, si tiene una votazione popolare. Nelle spiegazioni viene esposto che il
-Gran Consiglio predilige il controprogetto.
-3
-Se il Gran Consiglio approva un'iniziativa in forma generica senza controprogetto,
-non si tiene una votazione popolare.
 
 1)
 
@@ -942,6 +940,13 @@ CSC 110.100
 19
 
 150.100
+2
+
+Se il Gran Consiglio approva un'iniziativa in forma generica e presenta un controprogetto, si tiene una votazione popolare. Nelle spiegazioni viene esposto che il
+Gran Consiglio predilige il controprogetto.
+3
+Se il Gran Consiglio approva un'iniziativa in forma generica senza controprogetto,
+non si tiene una votazione popolare.
 Art. 71
 2. Esecuzione
 1
@@ -981,6 +986,9 @@ ottiene meno no nella domanda principale se la differenza di voti è uguale.
 5
 Se sia la differenza di voti che il numero dei no sono uguali, decide il sorteggio ef fettuato dal Governo.
 
+20
+
+150.100
 4.2. INIZIATIVA IN AFFARI REGIONALI E COMUNALI *
 Art. 73
 Principio
@@ -988,10 +996,6 @@ Principio
 Le regioni e i comuni garantiscono l'esercizio del diritto d'iniziativa ai sensi delle
 disposizioni seguenti. Essi possono ampliarlo, in particolare riducendo il numero di
 firme necessarie o permettendo l'iniziativa sotto forma di progetto elaborato. *
-
-20
-
-150.100
 Art. 74
 Iniziativa in affari regionali *
 1
@@ -1028,13 +1032,15 @@ Art. 77
 Iniziative non conformi al diritto
 1
 Le iniziative di contenuto non conforme al diritto non vengono sottoposte a vota zione popolare.
-2
-La sovrastanza comunale o il consiglio comunale, qualora il dibattito preliminare
-spetti a quest'ultimo, comunicano per iscritto la loro decisione motivata ai promotori.
 
 21
 
 150.100
+2
+
+La sovrastanza comunale o il consiglio comunale, qualora il dibattito preliminare
+spetti a quest'ultimo, comunicano per iscritto la loro decisione motivata ai promotori.
+
 5. Procedura per il referendum facoltativo in affari cantonali
 5.1. REFERENDUM POPOLARE
 Art. 78
@@ -1075,12 +1081,6 @@ Le liste delle firme devono essere inoltrate in blocco alla Cancelleria dello St
 entro 90 giorni dalla pubblicazione della legge o del decreto nel Foglio ufficiale cantonale. Con l'inoltro si conclude la raccolta delle firme.
 2
 Le liste delle firme inoltrate non vengono restituite e non possono essere consultate.
-3
-Non è ammesso il ritiro di un referendum.
-Art. 82
-Riuscita
-1
-La Cancelleria dello Stato esamina se le liste delle firme sono state inoltrate nei ter mini e soddisfano le prescrizioni formali.
 1)
 
 22
@@ -1088,17 +1088,23 @@ La Cancelleria dello Stato esamina se le liste delle firme sono state inoltrate 
 RS 311.0
 
 150.100
-2
+3
 
+Non è ammesso il ritiro di un referendum.
+
+Art. 82
+Riuscita
+1
+La Cancelleria dello Stato esamina se le liste delle firme sono state inoltrate nei ter mini e soddisfano le prescrizioni formali.
+2
 Essa accerta il numero totale delle firme valide.
+3
 Sono nulle le firme sulle liste che non soddisfano i requisiti di cui all'articolo 58 capoverso 1 in unione con gli articoli 80 o 81, nonché quelle di firmatari il cui diritto
 di voto non è stato attestato o lo è stato invalidamente o a torto.
 4
 La Cancelleria dello Stato presenta rapporto al Governo sull'esito dell'esame e presenta l'istanza sulla riuscita del referendum.
 5
 Il Governo decide sulla riuscita del referendum.
-3
-
 Art. 83
 Votazione popolare
 1
@@ -1123,6 +1129,10 @@ I referendum dei comuni ai sensi dell'articolo 17 della Costituzione cantonale v
 La decisione della sovrastanza comunale deve contenere la legge o il decreto del
 Gran Consiglio contro la quale o il quale viene presentato il referendum, nonché il
 nome del comune responsabile.
+
+23
+
+150.100
 Art. 87
 Inoltro, ritiro
 1
@@ -1131,10 +1141,6 @@ inoltrati dal comune responsabile alla Cancelleria dello Stato entro 90 giorni d
 pubblicazione ufficiale della legge o del decreto del Gran Consiglio.
 2
 Un referendum non può essere ritirato.
-
-23
-
-150.100
 Art. 88
 Riuscita
 1
@@ -1170,14 +1176,15 @@ Se il referendum sulla legge dichiarata urgente riesce, il Governo indice la vot
 Se la legge dichiarata urgente viene respinta dal Popolo, essa viene subito abrogata.
 3
 Una legge dichiarata urgente, non approvata in votazione popolare, non può più essere riproposta.
+
+24
+
+150.100
 Art. 93
 Mancata riuscita
 1
 Se non viene presentato un referendum oppure esso non è valido, la legge dichiarata urgente rimane in vigore ed avviene una pubblicazione ufficiale.
 
-24
-
-150.100
 6. Petizione
 Art. 94
 Petizione
@@ -1728,6 +1735,7 @@ Decisione
 16.02.2021
 16.02.2021
 16.02.2021
+08.12.2021
 
 30
 
@@ -1786,6 +1794,7 @@ Entrata in vigore
 01.10.2021
 01.10.2021
 01.10.2021
+01.06.2022
 
 Elemento
 Art. 105
@@ -1842,6 +1851,7 @@ Art. 44 cpv. 1
 Art. 44 cpv. 2
 Art. 45 cpv. 1
 Art. 46 cpv. 1
+Art. 26b
 
 Cambiamento
 modifica titolo
@@ -1898,6 +1908,7 @@ modifica
 modifica
 modifica
 modifica
+introduzione
 
 Rimando AGS
 2015-005
@@ -1954,6 +1965,7 @@ Rimando AGS
 2021-032
 2021-032
 2021-032
+2022-015
 
 150.100
 
@@ -2264,6 +2276,7 @@ Rimando AGS
 
 150.100
 Elemento
+Art. 26b
 Art. 36 cpv. 1
 Art. 36 cpv. 1, a)
 Art. 36 cpv. 1, b)
@@ -2322,6 +2335,7 @@ Art. 109a
 32
 
 Decisione
+08.12.2021
 13.01.2015
 16.02.2021
 13.01.2015
@@ -2378,6 +2392,7 @@ Decisione
 02.02.2016
 
 Entrata in vigore
+01.06.2022
 01.01.2016
 01.10.2021
 01.01.2016
@@ -2434,6 +2449,7 @@ Entrata in vigore
 01.02.2016
 
 Cambiamento
+introduzione
 modifica
 modifica
 modifica
@@ -2490,6 +2506,7 @@ abrogazione
 introduzione
 
 Rimando AGS
+2022-015
 2015-005
 2021-032
 2015-005

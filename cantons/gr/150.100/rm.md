@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "150.100"
 title: "Gesetz über die politischen Rechte im Kanton Graubünden"
 lang: "rm"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/208996/rm"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/218977/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9525"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart ils dretgs politics en il chantun Grischun
 (LDPC)
-dals 17-06-2005 (versiun dals 01-10-2021)
+dals 17-06-2005 (versiun dals 01-06-2022)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin ils art. 9 al. 3, 21 al. 2 e 3 sco er 31 al. 1 da la constituziun
@@ -468,6 +468,11 @@ Uschenavant che la votaziun a l'urna è previsa, sa drizza la votaziun tenor l'a
 25. *
 2
 Cas cuntrari ha la votaziun lieu en las vischnancas. *
+Art. 26b *
+Custs
+1
+Sch'i vegn votà per correspundenza, surpiglia il chantun ils custs per la respediziun
+cun posta A en Svizra.
 Art. 27
 Cedels da votar e cedels electorals
 1
@@ -1601,12 +1606,12 @@ Referendum ed entrada en vigur
 1
 Questa lescha è suttamessa al referendum facultativ.
 2
-Ella vegn messa en vigur da la regenza 1) suenter l'approvaziun tras la
-confederaziun2).
-
-1)
+Ella vegn messa en vigur da la regenza 2) suenter l'approvaziun tras la
+confederaziun3).
 
 2)
+
+3)
 
 30
 
@@ -1978,6 +1983,7 @@ Conclus
 16-02-2021
 16-02-2021
 16-02-2021
+08-12-2021
 
 32
 
@@ -2036,6 +2042,7 @@ Entrada en vigur
 01-10-2021
 01-10-2021
 01-10-2021
+01-06-2022
 
 Element
 Art. 105
@@ -2092,6 +2099,7 @@ Art. 44 al. 1
 Art. 44 al. 2
 Art. 45 al. 1
 Art. 46 al. 1
+Art. 26b
 
 Modificaziun
 midada dal titel
@@ -2148,6 +2156,7 @@ midada
 midada
 midada
 midada
+integraziun
 
 Publicaziun en la CUL
 2015-005
@@ -2204,6 +2213,7 @@ Publicaziun en la CUL
 2021-032
 2021-032
 2021-032
+2022-015
 
 150.100
 
@@ -2514,6 +2524,7 @@ Publicaziun en la CUL
 
 150.100
 Element
+Art. 26b
 Art. 36 al. 1
 Art. 36 al. 1, a)
 Art. 36 al. 1, b)
@@ -2572,6 +2583,7 @@ Art. 109a
 34
 
 Conclus
+08-12-2021
 13-01-2015
 16-02-2021
 13-01-2015
@@ -2628,6 +2640,7 @@ Conclus
 02-02-2016
 
 Entrada en vigur
+01-06-2022
 01-01-2016
 01-10-2021
 01-01-2016
@@ -2684,6 +2697,7 @@ Entrada en vigur
 01-02-2016
 
 Modificaziun
+integraziun
 midada
 midada
 midada
@@ -2740,6 +2754,7 @@ aboliziun
 integraziun
 
 Publicaziun en la CUL
+2022-015
 2015-005
 2021-032
 2015-005
