@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Tierschutzverordnung vom 23. April 2008 (TSchV)"
 short: "TSchV"
 lang: "de"
-version: "2022-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20220201/de/xml/fedlex-data-admin-ch-eli-cc-2008-416-20220201-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2008-416-20220601-de-xml-15.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Tierschutzverordnung
 
 (TSchV)
 
-vom 23. April 2008 (Stand am 1. Februar 2022)
+vom 23. April 2008 (Stand am 1. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -28,7 +28,7 @@ verordnet:
 
 ###### Art. 1 Gegenstand
 
-Diese Verordnung regelt den Umgang mit Wirbeltieren, Kopffüssern *(Cephalop**o**da)* und Panzerkrebsen *(Reptantia)*, ihre Haltung und Nutzung sowie Eingriffe an ihnen.
+Diese Verordnung regelt den Umgang mit Wirbeltieren, Kopffüssern *(Cephalopoda)* und Panzerkrebsen *(Reptantia)*, ihre Haltung und Nutzung sowie Eingriffe an ihnen.
 
 ###### Art. 2 Begriffe
 
@@ -185,7 +185,7 @@ Tieren soziallebender Arten sind angemessene Sozialkontakte mit Artgenossen zu e
 
 Abweichungen von Vorschriften zur Tierhaltung und zum Umgang mit Tieren sind zulässig, soweit sie aus medizinischen Gründen erforderlich sind oder um die Einhaltung seuchenpolizeilicher Vorschriften sicherzustellen.
 
-## 2. Abschnitt: Ausnahmen von der Pflicht zur Schmerzausschaltung nach <br>Artikel 16 TSchG
+## 2. Abschnitt: Ausnahmen von der Pflicht zur Schmerzausschaltung nach Artikel 16 TSchG
 
 ###### Art. 15
 
@@ -335,7 +335,7 @@ Bei Fischen und Panzerkrebsen sind zudem verboten:
 
 Verboten sind zudem:
 
-- a. das Amputieren der Krallen von Hauskatzen und anderen Katzenartigen *(F**e**lidae)*;
+- a. das Amputieren der Krallen von Hauskatzen und anderen Katzenartigen *(Felidae)*;
 - b. operative Eingriffe zur Erleichterung der Haltung von Heimtieren, wie Zahnresektion, Coupieren der Flügel oder Entfernen von Sekretdrüsen; ausgenommen sind Eingriffe zur Verhütung der Fortpflanzung oder das Entfernen der Afterkrallen;
 - c. die Ständerhaltung von Papageienartigen und die Haltung von Gesangskanarien in Harzerbauern;
 - d. die Verwendung von Sandhülsen als Überzug von Sitzstangen für Vögel;
@@ -993,7 +993,7 @@ Tierärztinnen und Tierärzte, Ärztinnen und Ärzte, Tierheimverantwortliche, H
 
 <sup>3</sup> Ergibt die Überprüfung, dass ein Hund eine Verhaltensauffälligkeit, insbesondere ein übermässiges Aggressionsverhalten, zeigt, so ordnet die zuständige kantonale Stelle die erforderlichen Massnahmen an.
 
-<sup>4</sup> Die zuständige kantonale Stelle erfasst die Meldungen und die angeordneten Massnahmen im Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN) nach der Verordnung vom 6. Juni 2014[^85] über die Informationssysteme für den öffentlichen Veterinärdienst.[^86]
+<sup>4</sup> Die zuständige kantonale Stelle erfasst die Meldungen und die angeordneten Massnahmen im Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN) nach der Verordnung vom 27. April 2022[^85] über Informationssysteme des BLV für die Lebensmittelkette.[^86]
 
 ## 11. Abschnitt: Hauskatzen
 
@@ -1216,7 +1216,7 @@ Die maximale Dauer der Bewilligung beträgt:
 
 ## 4. Abschnitt: Fische und Panzerkrebse
 
-###### Art. 97[^105] Anforderungen an Personen im Umgang mit Fischen und<br>Panzerkrebsen
+###### Art. 97[^105] Anforderungen an Personen im Umgang mit Fischen und Panzerkrebsen
 
 <sup>1</sup> Wer die Berufsfischerei betreibt, muss über eine Ausbildung nach Artikel 196 verfügen.
 
@@ -1304,7 +1304,7 @@ Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden hinsichtlich:
 
 <sup>2</sup> Das Gesuch ist der Behörde im Wohnsitzkanton der Gesuchstellerin oder des Gesuchstellers einzureichen.
 
-###### Art. 102 Personelle Anforderungen für die Betreuung, Pflege,<br>Zucht und Haltung von Tieren
+###### Art. 102 Personelle Anforderungen für die Betreuung, Pflege, Zucht und Haltung von Tieren
 
 <sup>1</sup> In Tierheimen und bei anderer gewerbsmässiger Betreuung von Tieren müssen die Tiere unter der Verantwortung einer Tierpflegerin oder eines Tierpflegers betreut werden.[^115]
 
@@ -1314,7 +1314,7 @@ In den folgenden Fällen genügt es, wenn die für die Tierbetreuung verantwortl
 
 - a. in Tierheimen mit maximal 19 Pflegeplätzen;
 - b.[^116] bei anderer gewerbsmässiger Betreuung von höchstens 19 Tieren;
-- c. und d.[^117] …
+- [tab] c. und d.[^117] …
 
 <sup>3</sup> In Tierheimen mit maximal 5 Pflegeplätzen oder bei anderer gewerbsmässiger Betreuung von höchstens 5 Tieren genügt es, wenn die für die Tierbetreuung verantwortliche Person über die für die Haltung der betreuten Tierarten verlangte Ausbildung verfügt.
 
@@ -1437,7 +1437,7 @@ Die Leiterin oder der Leiter:
 - d. ist für die Meldungen nach den Artikeln 126 und 145 Absatz 1 verantwortlich;
 - e. stellt sicher, dass der verantwortlichen Versuchsleiterin oder dem verantwortlichen Versuchsleiter im Rahmen der Tierhaltung festgestellte Mängel sofort gemeldet werden.
 
-###### Art. 115 Anforderungen an die Leiterinnen und Leiter von <br>Versuchstierhaltungen
+###### Art. 115 Anforderungen an die Leiterinnen und Leiter von Versuchstierhaltungen
 
 <sup>1</sup>
 
@@ -1695,7 +1695,7 @@ Belastende Tierversuche nach Artikel 17 TSchG sind solche, in deren Rahmen:
 
 <sup>2</sup> Das BLV legt für die Beurteilung der Verhältnismässigkeit eines Versuchs Belastungskategorien nach der Schwere der Belastung fest.
 
-###### Art. 137 Kriterien für die Beurteilung des unerlässlichen Masses von <br>belastenden Tierversuchen
+###### Art. 137 Kriterien für die Beurteilung des unerlässlichen Masses von belastenden Tierversuchen
 
 <sup>1</sup>
 
@@ -2237,7 +2237,7 @@ Die Tötung von Wirbeltieren oder Panzerkrebsen ist ohne Betäubung zulässig:
 
 | a. Equiden: | – Bolzen‑ oder Kugelschuss ins Gehirn; |
 |---|---|
-| b. Rinder: | – Bolzen‑ oder Kugelschuss ins Gehirn,– pneumatische Schussapparate, bei denen <br>sichergestellt ist, dass die Druckluft nicht in den Schädel eindringt,– Elektrizität; |
+| b. Rinder: | – Bolzen‑ oder Kugelschuss ins Gehirn,– pneumatische Schussapparate, bei denen sichergestellt ist, dass die Druckluft nicht in den Schädel eindringt,– Elektrizität; |
 | c. Schweine: | – Bolzen‑ oder Kugelschuss ins Gehirn,– Elektrizität,– Kohlendioxid-Gas; |
 | d. Schafe und Ziegen: | – Bolzen‑ oder Kugelschuss ins Gehirn,– Elektrizität; |
 | e. Kaninchen: | – Bolzen‑ oder Kugelschuss ins Gehirn,– stumpfe Schussschlagbetäubung,– Elektrizität; |
@@ -2356,7 +2356,7 @@ Die oder der Tierschutzbeauftragte ist weisungsbefugt. Sie oder er kontrolliert 
 
 <sup>3</sup> Für die amtliche Überwachung des Vollzugs der Tierschutzgesetzgebung im Rahmen des Schlachtens werden keine Gebühren erhoben.
 
-# 9. Kapitel: Kapitel: Aus- und Weiterbildung in der Tierhaltung[^188]
+# 9. Kapitel: Aus- und Weiterbildung in der Tierhaltung[^188]
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
@@ -2530,7 +2530,7 @@ Personen mit einer ausländischen Berufsqualifikation müssen ihren Abschluss vo
 
 <sup>2</sup> Das EDI erlässt die Prüfungsvorschriften.
 
-## 4. Abschnitt: Anforderungen an die Ausbilderinnen und Ausbilder <br>im Bereich Tierhaltung
+## 4. Abschnitt: Anforderungen an die Ausbilderinnen und Ausbilder im Bereich Tierhaltung
 
 ###### Art. 203 Ausbilderinnen und Ausbilder von Tierhalterinnen und Tierhaltern
 
@@ -2546,7 +2546,7 @@ Das BLV anerkennt Kurse für die Ausbildung von Ausbilderinnen und Ausbildern, w
 
 <sup>3</sup> Die Ausbildung muss bei einer Organisation nach Artikel 205 absolviert werden.
 
-###### Art. 204 Ausbilderinnen und Ausbilder für Eingriffe unter <br>Schmerzausschaltung
+###### Art. 204 Ausbilderinnen und Ausbilder für Eingriffe unter Schmerzausschaltung
 
 Wer Tierhalterinnen und Tierhaltern eine Ausbildung nach Artikel 32 zur Vornahme von Eingriffen unter Schmerzausschaltung vermittelt, muss über ein tierärztliches Diplom verfügen.
 
@@ -2603,13 +2603,13 @@ Das BLV beschafft die wissenschaftlichen Grundlagen für die Vorgaben und Empfeh
 
 <sup>1</sup> Das BLV kann Amtsverordnungen technischer Art erlassen.
 
-<sup>2</sup> Es kann die zuständigen kantonalen Behörden verpflichten, die Bewilligungen und Ergebnisse der amtlichen Kontrollen in das Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN) nach der Verordnung vom 6. Juni 2014[^230] über die Informationssysteme für den öffentlichen Veterinärdienst einzugeben.[^231]
+<sup>2</sup> Es kann die zuständigen kantonalen Behörden verpflichten, die Bewilligungen und Ergebnisse der amtlichen Kontrollen in das ASAN einzugeben.[^230]
 
-<sup>3</sup> und <sup>4</sup> …[^232]
+<sup>3</sup> und <sup>4</sup> …[^231]
 
-<sup>5</sup> …[^233]
+<sup>5</sup> …[^232]
 
-###### Art. 209a[^234] Formularvorlagen
+###### Art. 209a[^233] Formularvorlagen
 
 <sup>1</sup> Das BLV erstellt die Vorlagen für die in dieser Verordnung vorgesehenen Formulare.
 
@@ -2641,7 +2641,7 @@ Die Formularvorlage für Bewilligungsgesuche für Betreuungs- und Pflegedienstle
 
 <sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt leitet die kantonale Fachstelle.
 
-<sup>2</sup> Der Kanton setzt die für einen wirksamen Vollzug erforderliche Anzahl Personen ein. Die Anforderungen richten sich nach der Verordnung vom 16. November 2011[^235] über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen.[^236]
+<sup>2</sup> Der Kanton setzt die für einen wirksamen Vollzug erforderliche Anzahl Personen ein. Die Anforderungen richten sich nach der Verordnung vom 16. November 2011[^234] über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen.[^235]
 
 ###### Art. 211 Kaution
 
@@ -2657,37 +2657,37 @@ Die Formularvorlage für Bewilligungsgesuche für Betreuungs- und Pflegedienstle
 
 <sup>3</sup> Vorbehalten bleiben die Massnahmen nach den Artikeln 23 und 24 TSchG.
 
-###### Art. 212a[^237] Tierhalteverbote
+###### Art. 212a[^236] Tierhalteverbote
 
 <sup>1</sup> Zuständig für die Verfügung eines Tierhalteverbots nach Artikel 23 TSchG ist die Behörde des Kantons, in dem die betroffene Person Wohnsitz hat oder in dem die Tiere gehalten oder gezüchtet werden.
 
-<sup>2</sup> Die zuständigen kantonalen Behörden sorgen dafür, dass Tierhalteverbote nach Artikel 23 TSchG in ASAN eingegeben werden.[^238]
+<sup>2</sup> Die zuständigen kantonalen Behörden sorgen dafür, dass Tierhalteverbote nach Artikel 23 TSchG in ASAN eingegeben werden.[^237]
 
-###### Art. 212b[^239] Mitteilung kantonaler Strafentscheide
+###### Art. 212b[^238] Mitteilung kantonaler Strafentscheide
 
 Die kantonalen Behörden teilen dem BLV sämtliche Strafentscheide und Einstellungsverfügungen mit, die nach der Tierschutzgesetzgebung ergangen sind.
 
 ## 3. Abschnitt: Kontrollen
 
-###### Art. 213[^240] Landwirtschaftliche Tierhaltungen
+###### Art. 213[^239] Landwirtschaftliche Tierhaltungen
 
 <sup>1</sup> Die kantonale Fachstelle veranlasst, dass Tierhaltungen, in denen Rinder, Lamas, Alpakas, Equiden, Schweine, Ziegen, Schafe, Kaninchen und Hausgeflügel gehalten werden, kontrolliert werden.
 
-<sup>2</sup> Die Kontrollen richten sich nach der Verordnung vom 27. Mai 2020<sup>[^241]</sup> über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände.[^242]
+<sup>2</sup> Die Kontrollen richten sich nach der Verordnung vom 27. Mai 2020[^240] über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände.[^241]
 
 <sup>3</sup> Die kantonale Fachstelle erstellt jährlich nach Vorgabe des BLV einen Bericht über ihre Kontrolltätigkeit und über die Massnahmen, die sie getroffen hat.
 
-<sup>4</sup> und <sup>5</sup> …[^243]
+<sup>4</sup> und <sup>5</sup> …[^242]
 
-###### Art. 214[^244] Bewilligungspflichtige Wildtierhaltungen
+###### Art. 214[^243] Bewilligungspflichtige Wildtierhaltungen
 
 <sup>1</sup> Die kantonale Fachstelle kontrolliert die bewilligungspflichtigen Wildtierhaltungen mindestens alle zwei Jahre. Haben zwei aufeinander folgende Kontrollen zu keiner Beanstandung geführt, so kann das Kontrollintervall auf höchstens vier Jahre verlängert werden.
 
 <sup>2</sup> In bewilligungspflichtigen Wildtierhaltungen, die der Lebensmittelproduktion dienen, richten sich die Kontrollen nach Artikel 213.
 
-###### Art. 215 Betriebe, die mit Tieren handeln, gewerbsmässige Heimtierhaltungen und -zuchten, Tierheime[^245]
+###### Art. 215 Betriebe, die mit Tieren handeln, gewerbsmässige Heimtierhaltungen und -zuchten, Tierheime[^244]
 
-<sup>1</sup> Die kantonale Behörde kontrolliert Betriebe, die mit Tieren handeln, mindestens einmal jährlich. Haben zwei aufeinander folgende Kontrollen zu keiner Beanstandung geführt, so kann das Kontrollintervall auf höchstens drei Jahre verlängert werden. Tierbörsen, Tierausstellungen und Kleintiermärkte, an denen mit Tieren gehandelt wird, sowie die Verwendung von Tieren in der Werbung sind stichprobenweise zu kontrollieren.[^246]
+<sup>1</sup> Die kantonale Behörde kontrolliert Betriebe, die mit Tieren handeln, mindestens einmal jährlich. Haben zwei aufeinander folgende Kontrollen zu keiner Beanstandung geführt, so kann das Kontrollintervall auf höchstens drei Jahre verlängert werden. Tierbörsen, Tierausstellungen und Kleintiermärkte, an denen mit Tieren gehandelt wird, sowie die Verwendung von Tieren in der Werbung sind stichprobenweise zu kontrollieren.[^245]
 
 <sup>2</sup> Die kantonale Fachstelle veranlasst, dass die gewerbsmässigen Tierhaltungen, Tierzuchten und Tierheime alle zwei Jahre unangemeldet kontrolliert werden. Haben zwei aufeinander folgende Kontrollen zu keiner Beanstandung geführt, so kann das Kontrollintervall auf höchstens fünf Jahre verlängert werden.
 
@@ -2746,7 +2746,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden in Anhang 6 geregelt.
 
 ## 2. Abschnitt: Übergangs- und Ausnahmebestimmungen
 
-###### Art. 221 Übergangsbestimmung der Änderung vom 27. Juni 2001[^247]
+###### Art. 221 Übergangsbestimmung der Änderung vom 27. Juni 2001[^246]
 
 Für die am 1. September 2001 bestehenden Wildtierhaltungen gilt mit Ausnahme von Gehegen für Aras, Kakadus und grossen Leguanen für die bestehenden Gehege und Bassins eine Übergangsfrist bis Ende August 2011 zur Anpassung an die Mindestanforderungen, wenn die Gehege oder Bassins kleiner sind als 90 Prozent der Mindestabmessungen nach Anhang 2 (Wildtiere) oder die Anforderungen an die Einrichtung der Gehege nicht erfüllen.
 
@@ -2754,11 +2754,11 @@ Für die am 1. September 2001 bestehenden Wildtierhaltungen gilt mit Ausnahme vo
 
 <sup>1</sup> Personen, die am 1. September 2008 als Bewirtschafterinnen oder Bewirtschafter eines Landwirtschaftsbetriebs bzw. als Halterin oder Halter von Tieren nach Artikel 31 Absatz 4 erfasst waren, müssen für die Tierhaltung die Ausbildung nach Artikel 31 Absätze 1 und 4 nicht nachholen.
 
-<sup>2</sup> Personen, die am 1. September 2008 nachweislich Leiterinnen oder Leiter eines Betriebs zur gewerbsmässigen Haltung von Equiden waren, müssen den Ausbildungsnachweis nach Artikel 31 Absatz 5 nicht erbringen.[^248]
+<sup>2</sup> Personen, die am 1. September 2008 nachweislich Leiterinnen oder Leiter eines Betriebs zur gewerbsmässigen Haltung von Equiden waren, müssen den Ausbildungsnachweis nach Artikel 31 Absatz 5 nicht erbringen.[^247]
 
 <sup>3</sup> Die Ausbildungsanforderungen nach Artikel 132 an Versuchsleiterinnen oder Versuchsleiter und nach Artikel 134 an Personen, die Tierversuche durchführen, gelten nicht für Personen, die diese Funktion bereits vor dem 1. Juli 1999 ausgeübt haben.
 
-<sup>4</sup> …[^249]
+<sup>4</sup> …[^248]
 
 ###### Art. 223 Übergangsbestimmungen für Tierversuche
 
@@ -2776,7 +2776,7 @@ Für das Kastrieren ohne Schmerzausschaltung von männlichen Ferkeln bis zum Alt
 
 Die weiteren Übergangsbestimmungen finden sich in Anhang 5.
 
-###### Art. 225a[^250] Übergangsbestimmungen zur Änderung vom 23. Oktober 2013
+###### Art. 225a[^249] Übergangsbestimmungen zur Änderung vom 23. Oktober 2013
 
 <sup>1</sup> Für Personen, die nach der bisherigen Fassung von Artikel 101 gemeldet sind, sind Bewilligungen nach dem neuen Artikel 101 ab dem 1. Januar 2017 erforderlich.
 
@@ -2792,9 +2792,9 @@ Bis am 1. Januar 2017 müssen die Anforderungen an die Ausbildung erfüllt sein:
 
 <sup>4</sup> Transportabteile in Aufbauten von Tiertransportfahrzeugen, die am 1. September 2010 in Verkehr waren, müssen den Anforderungen bezüglich der Mindesthöhen nach Anhang 4 ab dem 1. September 2020 entsprechen.
 
-###### Art. 225b[^251] Übergangsbestimmungen zur Änderung vom 10. Januar 2018
+###### Art. 225b[^250] Übergangsbestimmungen zur Änderung vom 10. Januar 2018
 
-<sup>1</sup> Für Tierhaltungen mit Haustauben, die beim Inkrafttreten dieser Änderung bereits bestehen, richten sich die Anforderungen nach Anhang 1 Tabelle 9-3 bis zum 28. Februar 2019 nach bisherigem Recht.
+<sup>1</sup> Für Tierhaltungen mit Haustauben, die beim Inkrafttreten dieser Änderung bereits bestehen, richten sich die Anforderungen nach Anhang 1 Tabelle 9–3 bis zum 28. Februar 2019 nach bisherigem Recht.
 
 <sup>2</sup> Für Tierhaltungen mit Fischen zu Zierzwecken, die beim Inkrafttreten dieser Änderung bereits bestehen, richten sich die Anforderungen nach Anhang 2 Tabelle 8 bis zum 28. Februar 2019 nach bisherigem Recht.
 
@@ -2853,8 +2853,8 @@ Anmerkungen zu Tabelle 1 – Rinder
 | <sup>3</sup> Die Masse für Kühe gelten für Tiere mit einer Widerristhöhe von 120–150 cm. Für grössere Tiere sind die Abmessungen entsprechend zu vergrössern; für kleinere Tiere dürfen sie angemessen reduziert werden. Die Masse für Tiere mit einer Widerristhöhe von 125 cm ± 5 cm und 145 cm ± 5 cm gelten für neu eingerichtete Ställe sowie für Ställe, die eine Übergangsfrist von 5 Jahren zur Anpassung von Anbindeplätzen und Liegeboxen nach Anhang 5 Ziffer 48 beanspruchen können. |
 | <sup>4</sup> Beim Kurzstand muss der Raum über der Krippe den Tieren zum Abliegen, Aufstehen, Ruhen und Fressen jederzeit zur Verfügung stehen. Die Gestaltung der Krippe muss arttypische Bewegungsabläufe und eine ungehinderte Futteraufnahme ermöglichen. |
 | <sup>5</sup> Gilt für am 1. September 2008 bestehende Ställe mit einer bewilligten Anbindevorrichtung und für Ställe mit neu eingerichteten Anbindevorrichtungen sowie für Ställe, die eine Übergangsfrist von 5 Jahren zur Anpassung von Anbindeplätzen und Liegeboxen nach Anhang 5 Ziffer 48 beanspruchen können. Für übrige Ställe gilt eine minimale Standplatzlänge von 165 cm. |
-| <sup>6</sup> Die Buchtenfläche muss im Minimum 2,0 m2 aufweisen. |
-| <sup>7</sup> Je nach Alter und Grösse der Kälber. Die Buchtenfläche muss im Minimum 2,4–3,0 m2 aufweisen. |
+| <sup>6</sup> Die Buchtenfläche muss im Minimum 2,0 m<sup>2</sup> aufweisen. |
+| <sup>7</sup> Je nach Alter und Grösse der Kälber. Die Buchtenfläche muss im Minimum 2,4–3,0 m<sup>2</sup> aufweisen. |
 | <sup>8</sup> Die Liegefläche darf um höchstens 10 Prozent verkleinert werden, wenn den Tieren zusätzlich ein dauernd zugänglicher Bereich zur Verfügung steht, der mindestens so gross ist wie die Liegefläche. |
 | <sup>9</sup> Gilt für neu eingerichtete Fressplätze. |
 | <sup>10</sup> Sofern in einem bestehenden Stall neu ein Laufstall eingerichtet wird, sind maximal 40 cm kleinere Masse möglich, sofern die Boxenabtrennungen nicht bis zur Kotkante reichen, der betreffende Laufgang keine Sackgasse ist und andere Ausweichflächen vorhanden sind. |
@@ -2904,17 +2904,17 @@ Anmerkungen zu Tabelle 3 – Schweine (ausgenommen Minipigs)
 | <sup>4</sup> Höchstens ein Drittel der Kastenstände für Sauen darf auf 60 cm × 180 cm verkleinert sein. Falls die Kastenstände in Abferkelbuchten in der Breite und der Länge nicht verstellbar sind, müssen sie 65 cm × 190 cm aufweisen. |
 | <sup>5</sup> Werden Tiere in Ställen mit Tiefstreu gehalten, so ist die Bodenfläche angemessen zu vergrössern. |
 | <sup>6</sup> Für am 1. September 2008 bestehende Gruppenhaltungen genügen 2 m<sup>2</sup> pro Tier. |
-| <sup>7</sup> Eine Buchtenseite muss mindestens 2 m lang sein. Für einzeln gehaltene Zuchteber von 110–160 kg Gewicht genügen 4 m2, davon muss mindestens die Hälfte als Liegefläche gestaltet sein. |
+| <sup>7</sup> Eine Buchtenseite muss mindestens 2 m lang sein. Für einzeln gehaltene Zuchteber von 110–160 kg Gewicht genügen 4 m<sup>2</sup>, davon muss mindestens die Hälfte als Liegefläche gestaltet sein. |
 | <sup>8</sup> Bei den Anfangsgewichten darf die Liegefläche mit verschiebbaren Wänden verkleinert werden. |
 | <sup>9</sup> Eine Seite der Liegefläche muss bei neu eingerichteten Liegeflächen mindestens 2 m breit sein. |
-| <sup>10</sup> Davon müssen mindestens 1,6 m2 fester Boden im Liegebereich von Sau und Ferkeln sein. |
+| <sup>10</sup> Davon müssen mindestens 1,6 m<sup>2</sup> fester Boden im Liegebereich von Sau und Ferkeln sein. |
 | <sup>11</sup> Davon müssen mindestens 2,25 m<sup>2</sup> dem Liegebereich von Sau und Ferkeln zugeordnet sein. In nach dem 31. Oktober 2005 eingerichteten Abferkelbuchten muss in dem von der Sau begehbaren Bereich eine zusammenhängende Liegefläche von mindestens 1,2 m<sup>2</sup> mit einer Mindestbreite von 65 cm und einer Mindestlänge von 125 cm vorhanden sein. Die Mindestbreite von Abferkelbuchten muss 150 cm betragen. Buchten, die schmaler als 170 cm sind, dürfen in den hinteren 150 cm der Bucht keine Einrichtungen aufweisen. |
 
 Tabelle 4
 
 # Schafe
 
-| Tierkategorie |  | Lämmer | Jungtiere | Schafe<sup>1</sup> | Widder und Schafe<sup>1</sup> ohne Lämmer |  | Schafe<sup>1</sup> mit Lämmern<sup>2</sup> |  |
+| Tierkategorie |  | Lämmer | Jungtiere | Schafe<sup>1</sup> | Widder und Schafe<sup>1</sup> <br>ohne Lämmer |  | Schafe<sup>1</sup> mit Lämmern<sup>2</sup> |  |
 |---|---|---|---|---|---|---|---|---|
 |  |  | bis 20 kg | 20–50 kg | 50–70 kg | 70–90 kg | über 90 kg | 70–90 kg | über 90 kg |
 | 1 Haltung in Einzelboxen |  |  |  |  |  |  |  |  |
@@ -2965,17 +2965,17 @@ Tabelle 6
 
 # Lamas und Alpakas
 
-| Tierkategorie |  | adulte Tiere<sup>1</sup> |  |
-|---|---|---|---|
-| 1 Fläche Gehege |  |  |  |
-| 11 Gruppen bis 6 Tiere | m<sup>2</sup> | 250 |  |
-| 12 Gruppen von mehr als 6 Tieren, zusätzlich: |  |  |  |
-| – für das 7. bis 12. Tier, pro Tier | m<sup>2</sup> | 30 |  |
-| – ab dem 13. Tier, pro Tier | m<sup>2</sup> | 10 |  |
-| 2 Gruppenhaltung |  |  |  |
-| 21 Fläche Unterstand oder Stall, pro Tier | m<sup>2</sup> | 2 |  |
-| 3 Einzelhaltung |  |  |  |
-| 31 Fläche Unterstand oder Stall | m<sup>2</sup> | 4 |  |
+| Tierkategorie |  | adulte Tiere<sup>1</sup> |
+|---|---|---|
+| 1 Fläche Gehege |  |  |
+| 11 Gruppen bis 6 Tiere | m<sup>2</sup> | 250 |
+| 12 Gruppen von mehr als 6 Tieren, zusätzlich: |  |  |
+| – für das 7. bis 12. Tier, pro Tier | m<sup>2</sup> | 30 |
+| – ab dem 13. Tier, pro Tier | m<sup>2</sup> | 10 |
+| 2 Gruppenhaltung |  |  |
+| 21 Fläche Unterstand oder Stall, pro Tier | m<sup>2</sup> | 2 |
+| 3 Einzelhaltung |  |  |
+| 31 Fläche Unterstand oder Stall | m<sup>2</sup> | 4 |
 
 Anmerkungen zu Tabelle 6 – Lamas und Alpakas
 
@@ -3029,38 +3029,38 @@ Tabelle 8
 | 23 Höhe<sup>4</sup> | cm | 40 | 50 | 60 | 60 |
 | 3 zusätzliche Fläche für Nestkammer | cm<sup>2</sup> | 800 | 1000 | 1000 | 1200 |
 
-| Tierkategorie |  | Jungtiere ab Absetzen bis Geschlechtsreife |  |  |  |
-|---|---|---|---|---|---|
-|  |  | Jungtiere von Adulten bis <br>2,3 kg (Zwergkaninchen) |  | Jungtiere von Adulten über 2,3 kg |  |
-| 4 Mindestmasse für Gehege ohne erhöhte Flächen: |  |  |  |  |  |
-| 41 Grundfläche | cm<sup>2</sup> | 3400 |  | 4800 |  |
-| 42 Höhe<sup>4</sup> | cm | 40 |  | 50 |  |
-| 5 Mindestmasse für Gehege mit erhöhten Flächen |  |  |  |  |  |
-| 51 Gesamtfläche (Grundfläche und erhöhte Fläche) | cm<sup>2</sup> | 2800 |  | 4000 |  |
-| 52 davon Grundfläche minimal | cm<sup>2</sup> | 2000 |  | 2800 |  |
-| 53 Höhe<sup>4</sup> | cm | 40 |  | 50 |  |
-| 6 Fläche pro Jungtier bis 1,5 kg Körpergewicht<sup>5</sup>, <sup>6</sup> |  |  |  |  |  |
-| 61 in Gruppen bis 40 Tiere | cm<sup>2</sup> | 1000 |  | 1000 |  |
-| 62 in Gruppen über 40 Tiere | cm<sup>2</sup> | 800 |  | 800 |  |
-| 7 Fläche pro Jungtier über 1,5 kg Körpergewicht<sup>5</sup>, <sup>6</sup> |  |  |  |  |  |
-| 71 in Gruppen bis 40 Tiere | cm<sup>2</sup> | – |  | 1500 |  |
-| 72 in Gruppen über 40 Tiere | cm<sup>2</sup> | – |  | 1200 |  |
+| Tierkategorie |  | Jungtiere ab Absetzen bis Geschlechtsreife |  |
+|---|---|---|---|
+|  |  | Jungtiere von Adulten bis <br>2,3 kg (Zwergkaninchen) | Jungtiere von Adulten über 2,3 kg |
+| 4 Mindestmasse für Gehege ohne erhöhte Flächen: |  |  |  |
+| 41 Grundfläche | cm<sup>2</sup> | 3400 | 4800 |
+| 42 Höhe<sup>4</sup> | cm | 40 | 50 |
+| 5 Mindestmasse für Gehege mit erhöhten Flächen |  |  |  |
+| 51 Gesamtfläche (Grundfläche und erhöhte Fläche) | cm<sup>2</sup> | 2800 | 4000 |
+| 52 davon Grundfläche minimal | cm<sup>2</sup> | 2000 | 2800 |
+| 53 Höhe<sup>4</sup> | cm | 40 | 50 |
+| 6 Fläche pro Jungtier bis 1,5 kg Körpergewicht<sup>5</sup>, <sup>6</sup> |  |  |  |
+| 61 in Gruppen bis 40 Tiere | cm<sup>2</sup> | 1000 | 1000 |
+| 62 in Gruppen über 40 Tiere | cm<sup>2</sup> | 800 | 800 |
+| 7 Fläche pro Jungtier über 1,5 kg Körpergewicht<sup>5</sup>, <sup>6</sup> |  |  |  |
+| 71 in Gruppen bis 40 Tiere | cm<sup>2</sup> | – | 1500 |
+| 72 in Gruppen über 40 Tiere | cm<sup>2</sup> | – | 1200 |
 
 Anmerkungen zu Tabelle 8 – Hauskaninchen
 
-| <sup>1</sup>Zibben mit Jungen bis etwa zum 35. Alterstag, Rammler, Zibben ohne Junge. Auf der doppelten Mindestfläche (Doppelbox) kann die Zibbe mit ihren Jungen bis zu deren 56. Alterstag gehalten werden. |
+| <sup>1</sup> Zibben mit Jungen bis etwa zum 35. Alterstag, Rammler, Zibben ohne Junge. Auf der doppelten Mindestfläche (Doppelbox) kann die Zibbe mit ihren Jungen bis zu deren 56. Alterstag gehalten werden. |
 |---|
-| <sup>2</sup>Nicht angepasst werden müssen Kaninchenkäfige, die vor dem 1. Dezember 1991 gebaut wurden, wenn sie mehr als 85 Prozent der Grundfläche nach Tabelle 8 Ziffer 11 aufweisen. |
-| <sup>3</sup>Auf dieser Fläche dürfen ein oder zwei verträgliche, ausgewachsene Tiere ohne Junge gehalten werden. |
-| <sup>4</sup>Diese Höhe muss auf mindestens 35 Prozent der Gesamtfläche vorhanden sein. |
-| <sup>5</sup>Bei Gruppen von mehr als fünf Tieren muss der Bereich für den Rückzug der Tiere von mehreren Seiten zugänglich sein, und bei Gruppen von mehr als zehn Tieren muss dieser unterteilt werden. |
-| <sup>6</sup>Für die mit der Zibbe vom 36. bzw. vom 57. Alterstag (siehe Anmerkung 1) bis zur Geschlechtsreife gehaltenen Jungtiere gelten die in den Ziffern 6 und 7 aufgeführten Mindestflächen. |
+| <sup>2</sup> Nicht angepasst werden müssen Kaninchenkäfige, die vor dem 1. Dezember 1991 gebaut wurden, wenn sie mehr als 85 Prozent der Grundfläche nach Tabelle 8 Ziffer 11 aufweisen. |
+| <sup>3</sup> Auf dieser Fläche dürfen ein oder zwei verträgliche, ausgewachsene Tiere ohne Junge gehalten werden. |
+| <sup>4</sup> Diese Höhe muss auf mindestens 35 Prozent der Gesamtfläche vorhanden sein. |
+| <sup>5</sup> Bei Gruppen von mehr als fünf Tieren muss der Bereich für den Rückzug der Tiere von mehreren Seiten zugänglich sein, und bei Gruppen von mehr als zehn Tieren muss dieser unterteilt werden. |
+| <sup>6</sup> Für die mit der Zibbe vom 36. bzw. vom 57. Alterstag (siehe Anmerkung 1) bis zur Geschlechtsreife gehaltenen Jungtiere gelten die in den Ziffern 6 und 7 aufgeführten Mindestflächen. |
 
 Tabelle 9
 
 # Hausgeflügel
 
-| **Tab. 9-1 Haushühner** | Tierkategorie | Küken | Jungtiere | Legehennen, Elterntiere | Masttiere |
+| **Tab. 9-1****Haushühner** | Tierkategorie | Küken | Jungtiere | Legehennen, Elterntiere | Masttiere |
 |---|---|---|---|---|---|
 |  | Lebenswoche | bis Ende 10 | ab 11. bis Legebeginn | ab Legebeginn |  |
 | 1 Stalleinrichtungen |  |  |  |  |  |
@@ -3083,7 +3083,7 @@ Tabelle 9
 | 142 Mindestbreite | cm | 30 | 30 | 30 | 30 |
 | 143 maximale Bodenneigung | % | 12 | 12 | 12 | 0 |
 
-| **Tab. 9-1 Haushühner** | Tierkategorie | Küken | Jungtiere | Legehennen, Elterntiere |  | Masttiere |
+| **Tab. 9-1****Haushühner** | Tierkategorie | Küken | Jungtiere | Legehennen, Elterntiere |  | Masttiere |
 |---|---|---|---|---|---|---|
 |  | Lebenswoche | bis Ende 10. | ab 11. bis Legebeginn | bis 2 kg | über 2 kg |  |
 | 2 Begehbare Fläche je Tier<sup>7</sup> in Haltungen mit |  |  |  |  |  |  |
@@ -3098,21 +3098,21 @@ Tabelle 9
 
 Anmerkungen zu Tabelle 9-1 – Haushühner
 
-| <sup>1</sup>Diese Werte gelten für Masttiere mit einem Gewicht über 2 kg. Für kleinere Tiere können sie angemessen reduziert werden. |
+| <sup>1</sup> Diese Werte gelten für Masttiere mit einem Gewicht über 2 kg. Für kleinere Tiere können sie angemessen reduziert werden. |
 |---|
-| <sup>2</sup>Für grössere Cuptränken kann das BLV im Rahmen des Bewilligungsverfahrens für Stalleinrichtungen nach Artikel 82 Absatz 5 höhere Tierzahlen bewilligen |
-| <sup>3</sup>Achsmass. |
-| <sup>4</sup>Pro Gruppennest sind mehrere Nestöffnungen vorzusehen, sofern die Nester nicht mit Vorhängen versehen sind. |
-| <sup>5</sup>Auf begehbaren Flächen darf der Kot nicht offen liegen bleiben. |
-| <sup>6</sup>Für Volierenaufbauten kann das BLV im Rahmen des Bewilligungsverfahrens für Stalleinrichtungen nach Artikel 82 Absatz 5 geringere Höhen bewilligen. |
-| <sup>7</sup>Die kleinste Haltungseinheit im Tierversuch muss mindestens folgende Kriterien erfüllen:<br>Grundfläche 4000 cm<sup>2</sup> für maximal 2 Tiere; Höhe 80 cm; Einstreubereich <sup>1</sup>/<sub>3</sub> der Fläche; erhöhte Sitzstangen. |
-| <sup>8</sup>Werden für Masttiere erhöhte Sitzgelegenheiten angeboten, so kann das BLV die Besatzdichtenregelung angemessen anpassen. |
+| <sup>2</sup> Für grössere Cuptränken kann das BLV im Rahmen des Bewilligungsverfahrens für Stalleinrichtungen nach Artikel 82 Absatz 5 höhere Tierzahlen bewilligen |
+| <sup>3</sup> Achsmass. |
+| <sup>4</sup> Pro Gruppennest sind mehrere Nestöffnungen vorzusehen, sofern die Nester nicht mit Vorhängen versehen sind. |
+| <sup>5</sup> Auf begehbaren Flächen darf der Kot nicht offen liegen bleiben. |
+| <sup>6</sup> Für Volierenaufbauten kann das BLV im Rahmen des Bewilligungsverfahrens für Stalleinrichtungen nach Artikel 82 Absatz 5 geringere Höhen bewilligen. |
+| <sup>7</sup> Die kleinste Haltungseinheit im Tierversuch muss mindestens folgende Kriterien erfüllen:<br>Grundfläche 4000 cm<sup>2</sup> für maximal 2 Tiere; Höhe 80 cm; Einstreubereich <sup>1</sup>/<sub>3</sub> der Fläche; erhöhte Sitzstangen. |
+| <sup>8</sup> Werden für Masttiere erhöhte Sitzgelegenheiten angeboten, so kann das BLV die Besatzdichtenregelung angemessen anpassen. |
 
-| **Tab. 9-2** **Haustruten** | Bis Ende 6. Lebenswoche | Ab 7. Lebenswoche |
+| **Tab. 9-2****Haustruten** | Bis Ende 6. Lebenswoche | Ab 7. Lebenswoche |
 |---|---|---|
 | 1 Besatzdichte | 32 kg pro m<sup>2</sup> | 36,5 kg pro m<sup>2</sup> |
 
-| **Tab. 9-3 Haustauben** |  | Innengehege<sup>a),b)</sup> |  | Offenfrontgehege<sup>a),c)</sup> | Besondere Anforderungen |
+| **Tab. 9-3****Haustauben** |  | Innengehege<sup>a),b)</sup> |  | Offenfrontgehege<sup>a),c)</sup> | Besondere Anforderungen |
 |---|---|---|---|---|---|
 |  | Rassen | Mindestfläche pro Tier (m<sup>2</sup>) | Aussengehege<sup>a),d)</sup> | Mindestfläche pro Tier (m<sup>2</sup>) |  |
 | Tauben während der Brut und Aufzucht, ohne täglichen Freiflug | Kl<sup>e)</sup> Gr<sup>e)</sup> | 0,2 0,25 | zwingend zwingend | 0,35 0,45 | 1) 2) 3) 1) 2) 3) |
@@ -3151,7 +3151,7 @@ Tabelle 10
 
 Anmerkung zu Tabelle 10 – Haushunde
 
-| <sup>1</sup>Soll eine Hündin mit einem Körpergewicht bis 20 kg bzw. zwischen 20 und 45 kg bzw. über 45 kg mit ihrem Wurf im Zwinger gehalten werden, so muss ihr bis zum Absetzen zusätzlich zur Zwingerfläche eine frei zugängliche Boxe von 2 m<sup>2</sup> bzw. 4 m<sup>2</sup> bzw. 5 m<sup>2</sup> angeboten werden. |
+| <sup>1</sup> Soll eine Hündin mit einem Körpergewicht bis 20 kg bzw. zwischen 20 und 45 kg bzw. über 45 kg mit ihrem Wurf im Zwinger gehalten werden, so muss ihr bis zum Absetzen zusätzlich zur Zwingerfläche eine frei zugängliche Boxe von 2 m<sup>2</sup> bzw. 4 m<sup>2</sup> bzw. 5 m<sup>2</sup> angeboten werden. |
 |---|
 
 Tabelle 11
@@ -3162,7 +3162,7 @@ Tabelle 11
 |---|---|---|---|
 |  |  |  | Zusätzliche Anforderungen |
 | 1 Haltungseinheit<sup>1</sup> |  |  |  |
-| 11 Höhe | m | 2,0 | Erhöhte Ruheflächen, Rückzugsmöglichkeiten, geeignete Kletter- und Kratzgelegenheiten, BeschäftigungsmöglichkeitenFür Gruppen bis zu fünf Tieren: eine Kotschale pro Katze. Für Gruppen ab 6 Tieren: für 2 Katzen eine Kotschale, sofern diese mehrmals täglich gereinigt wird oder die Katzen Auslauf ins Freie haben, sonst eine Kotschale pro Katze. |
+| 11 Höhe | m | 2,0 | Erhöhte Ruheflächen, Rückzugsmöglichkeiten, geeignete Kletter- und Kratzgelegenheiten, Beschäftigungsmöglichkeiten. Für Gruppen bis zu fünf Tieren: eine Kotschale pro Katze. Für Gruppen ab 6 Tieren: für 2 Katzen eine Kotschale, sofern diese mehrmals täglich gereinigt wird oder die Katzen Auslauf ins Freie haben, sonst eine Kotschale pro Katze. |
 | 12 Grundfläche<sup>2</sup> für bis zu 4 Katzen | m<sup>2</sup> | 7,0 |  |
 | 13 Grundfläche für jede weitere Katze | m<sup>2</sup> | 1,7 |  |
 | 2 Käfige zur Einzelhaltung während maximal 3 Wochen |  |  |  |
@@ -3203,7 +3203,7 @@ Tabelle 1
 
 # Gehege für Säugetiere
 
-| Gehege für Säugetiere |  | Für Gruppen bis zu n Tieren |  |  |  |  | Für jedes weitere Tier<sup>a)</sup> |  | Besondere Anforderungen |
+| Gehege für Säugetiere |  | Für Gruppen bis zu n Tieren |  |  |  |  | Für jedes weitere Tier<sup>a)</sup> |  | Besondere <br>Anforderungen |
 |---|---|---|---|---|---|---|---|---|---|
 |  |  | Anzahl | Aussengehege<sup>a)</sup> |  | Innengehege<sup>a)</sup> |  | Aussen | Innen |  |
 | Tierarten |  | (n) | Fläche<sup>b)</sup><br>m<sup>2</sup> | Volumen<br>m<sup>3</sup> | Fläche<sup>b)</sup><br>m<sup>2</sup> | Volumen<br>m<sup>3</sup> | <br>m<sup>2</sup> | <br>m<sup>2</sup> |  |
@@ -3268,7 +3268,7 @@ Tabelle 1
 | 59 Bisamratte | c) | 2 | 4 | – | – | – | 1 | – | 1) 3) 18) 19) |
 | 60 Nutria (Wildform) | c) | 2 | 10 | – | – | – | 1 | – | 3) 18) 19) |
 | 61 Coendu, Urson (Baumstachler) | c) | 2 | 10 | 30 | – | – | 4 | – | 2) 8) 19) |
-| 62 Greifschwanzferkelratte, grosse Felsenratte, Zaguti, <br>Baumratte | c) | 2 | – | – | 5 | 10 | – | 1,5 | 1) 2) 3) 6) 19) |
+| 62 Greifschwanzferkelratte, grosse Felsenratte, Zaguti, Baumratte | c) | 2 | – | – | 5 | 10 | – | 1,5 | 1) 2) 3) 6) 19) |
 | 63 Maras | c) | 2 | 40 | – | – | – | 4 | – | 1) 3) 6) 19) |
 | 64 Hasen | c) | 2 | 150 | – | – | – | 4 | – | 3) 6) |
 | 65 Wildkaninchen, Pfeifhasen | c) | 5 | 30 | – | – | – | 3 | – | 1) 6) 49) |
@@ -3341,7 +3341,7 @@ Tabelle 1
 | 132 Riesenducker | c)e) | 2 | 100 | – | 4 je Tier | – | – | – | 4) 6) 52) |
 | 133 Gazellen <br>inkl. Springbock, Hirschziegenantilope, Impala | c)e) | 10 | 500 | – | 4 je Tier | – | 40 | – | 6) 8) 27) 52) |
 | 134 Gerenuk, Dibatag, Gabelbock, <br>Saiga und andere mittelgrosse Antilopen | c)e) | 6 | 500 | – | 5 je Tier | – | 50 | – | 6) 8) 27) 52) |
-| 135 Grosse Antilopen, Moschusochse, Wisent, <br>Bison, andere Wildrinder | c)e) | 5 | 500 | – | 8 je Tier | – | 80 | – | 8) 11) 25) 27) 31) 32) 52) |
+| 135 Grosse Antilopen, Moschusochse, Wisent, Bison, andere Wildrinder | c)e) | 5 | 500 | – | 8 je Tier | – | 80 | – | 8) 11) 25) 27) 31) 32) 52) |
 | 136 Gemse, Goral, Serau, Schneeziege, Takin | c)e) | 4 | 400 | – | 4 je Tier | – | 50 | – | 2) 6) 8) 28) |
 | 137 Mufflon und andere Wildschafe | c) | 10 | 500 | – | 2 je Tier | – | 50 | – | 2) 8) 52) andere Wildschafe: 27) |
 | 138 Wildziegen, Bharal, Mähnenspringer | c) | 10 | 500 | – | 2 je Tier | – | 50 | – | 2) 8) 27) 52) |
@@ -3390,7 +3390,7 @@ Besondere Anforderungen
 | 28) Weicher Boden in Aussenanlage (Rasen, Rindenschnitzel). |
 | 29) Suhle, ausser für Damhirsche und Rentiere. Für Schweine Suhl- und Wühlgelegenheit. |
 | 30) Fegebäume, Äste. |
-| 31) Fläche gilt für teilweise befestigte Anlagen. Bei Anlagen, die nur über Naturboden verfügen, sind die Masse zu verdreifachen und die Gehege müssen<br>unterteilbar sein. |
+| 31) Fläche gilt für teilweise befestigte Anlagen. Bei Anlagen, die nur über Naturboden verfügen, sind die Masse zu verdreifachen und die Gehege müssen unterteilbar sein. |
 | 32) Baumstämme für Moschusochsen zur Beschäftigung. |
 | 33) Zusätzlich Veranda oder Innenauslauf von 80 m<sup>2</sup>. |
 | 34) Monogames Paar mit subadulten, tolerierten Nachkommen. |
@@ -3424,7 +3424,7 @@ Tabelle 2
 |---|---|---|---|---|---|---|---|---|---|
 |  |  | Anzahl | Freigehege | Voliere<sup>b)</sup> |  | Freigehege | Voliere<sup>b)</sup> | je Tier<sup>c)</sup> |  |
 | Tierarten |  | (n) | Fläche<sup>d)</sup><br>m<sup>2</sup> | Fläche<sup>d)</sup><br>m<sup>2</sup> | Volumen<br>m<sup>3</sup> | Fläche<br>m<sup>2</sup> | Fläche<br>m<sup>2</sup> | Fläche<br>m<sup>2</sup> |  |
-| 1 Afrikanischer Strauss | e) | 2<br>3 | 1100<br>1600 | – | – | 200 w,<br>800 m | – | 6 | 1) 3) 24) |
+| 1 Afrikanischer Strauss | e) | 2<br> 3 | 1100<br>1600 | – | – | 200 w,<br>800 m | – | 6 | 1) 3) 24) |
 | 2 Nandus | e) | 6 | 500 | – | – | 50 | – | – | 1) 3) 24) |
 | 3 Kasuare | e) | 2 | 300 | – | – | – | – | 10 | 2) 3) 4) 24) 26) |
 | 4 Emu | e) | 2 | 500 | – | – | 100 | – | – | 1) 3) 24) 25) 26) |
@@ -3445,7 +3445,7 @@ Tabelle 2
 | 19 Grosse Kraniche (Graukraniche) | e) | 2 | 300 | – | – | 150 | – | 6 | 11) 12) 14) |
 | 20 Kleine Kraniche (Jungfernkraniche) | e) | 2 | 200 | – | – | 100 | – | 2 | 11) 12) 14) |
 | 21 Grosse Adler und Geier | e) | 2 | – | 60 | 240 | – | 15 | 4 | 10) 11) 13) 14) 15) |
-| 22 Kleine Adler (Zwergadler), Fischadler, grosse <br>Habichte, Bussarde, Milane, kleine Geier, Weihen | e) | 2 | – | 30 | 90 | – | 10 | 2 | 10) 11) 13) 14) 15) |
+| 22 Kleine Adler (Zwergadler), Fischadler, grosse Habichte, Bussarde, Milane, kleine Geier, Weihen | e) | 2 | – | 30 | 90 | – | 10 | 2 | 10) 11) 13) 14) 15) |
 | 23 Grosse Falken (Wander-, Gerfalke) | e) | 2 | – | 20 | 60 | – | 4 | 2 | 4) 10) 11) 13) 14) 15) |
 | 24 Mittelgrosse Falken (Baumfalke), kleine Habichte (Sperber) | e) | 2 | – | 15 | 40 | – | 2 | 1 | 4) 10) 11) 13) 14) 15) |
 | 25 Zwergfalke | e) | 2 | – | 10 | 20 | – | 0,5 | – | 4) 9) 10) 13) 14) 15) |
@@ -3471,10 +3471,10 @@ Anmerkungen zu Tabelle 2 (Vögel)
 | a) Wenn keine Angaben in der Spalte «Für jedes weitere Tier» stehen, bedeutet dies, dass grundsätzlich nicht mehr als n Tiere gehalten werden dürfen. |
 |---|
 | b) Wo die Gehegeabmessungen durch Mindestmasse für Grundfläche und Volumen bestimmt sind, muss die Höhe mindestens 80 % des Quotienten (Volumen/Grundfläche) betragen, wenn nichts anderes angegeben ist. Bei den Anforderungen für weitere Tiere ist das Volumen im gleichen Verhältnis wie die Grundfläche zu vergrössern. |
-| c) Alle Gehege müssen mindestens 4 m2 Bodenfläche aufweisen. |
+| c) Alle Gehege müssen mindestens 4 m<sup>2</sup> Bodenfläche aufweisen. |
 | d) Wenn in Tabelle 4 Mindestabmessungen für Bassins vorgeschrieben sind, muss diese Fläche zusätzlich zu den in Tabelle 2 angegebenen Flächen zur Verfügung gestellt werden. |
 | e) Für die private Haltung ist eine Bewilligung nach Artikel 89 notwendig. |
-| f) Grosse Aras: *Anodorhynchus hyacinthinus, Anodorhynchus leari, Ara ambigua, Ara ararauna, Ara caninde, Ara chl**o**roptera, Ara macao, Ara militaris, Ara rubrogenys, Cyanopsitta spixii.*Grosse Kakadus: *Cacatua alba, Cacatua galerita, Cacatua moluccensis, Cacatua ophthalmica, Calyptorhynchus funereus, Calyptorhynchus lath**a**mi, Caly**p**tor**hynchus magnificus, Probosciger aterrimus.* |
+| f) Grosse Aras: *Anodorhynchus hyacinthinus, Anodorhynchus leari, Ara ambigua, Ara ararauna, Ara caninde, Ara chloroptera, Ara macao, Ara militaris, Ara rubrogenys, Cyanopsitta spixii.*Grosse Kakadus: *Cacatua alba, Cacatua galerita, Cacatua moluccensis, Cacatua ophthalmica, Calyptorhynchus funereus, Calyptorhynchus lathami,**Calyptorhynchus**magnificus, Probosciger aterrimus.* |
 | g) Diese Mindestmasse gelten für am 1. September 2008 bestehende Haltungen. Bei neu eingerichteten Anlagen sind vorliegende neue Erkenntnisse bei der Festlegung der Mindestmasse einzubeziehen. |
 | h) Für andere Wachtelarten als *Cortunix japonica* gelten je nach Grösse die Mindestanforderungen nach Ziffer 31 oder 32. |
 
@@ -3523,11 +3523,11 @@ Tabelle 3
 | 5 Zwergotter | 2 | 10 | 0,5 | 2 |  |
 | 6 Fingerotter, Fischotter | 2 | 20 | 0,8 | – |  |
 | 7 Seeotter | 2 | 60 | 2 | 25 |  |
-| 8 Grossbären, ausgenommen Malaienbärenb) | 2 | 50 | 1 | 2 |  |
+| 8 Grossbären, ausgenommen Malaienbären<sup>b)</sup> | 2 | 50 | 1 | 2 |  |
 | 9 Eisbär<sup>b)</sup> | 1 | 400 | 2 | 20 |  |
-| 10 Asiatische Nashörnerb) | 2 | 10 | 1 | 5 |  |
-| 11 Zwergflusspferdb) | 2 | 20 | 0,8 | – |  |
-| 12 Flusspferdb) | 2 | 30 | 1,5 | 8 |  |
+| 10 Asiatische Nashörner<sup>b)</sup> | 2 | 10 | 1 | 5 |  |
+| 11 Zwergflusspferd<sup>b)</sup> | 2 | 20 | 0,8 | – |  |
+| 12 Flusspferd<sup>b)</sup> | 2 | 30 | 1,5 | 8 |  |
 | 13 Tapire<sup>b)</sup> | 2 | 10 | 0,8 | – |  |
 | 14 Seekühe<sup>b)</sup> | 2 | 80 | 2 | 20 |  |
 | 15 Seehunde | 5 | 80 | 2 | 10 | 1) |
@@ -3602,28 +3602,28 @@ Tabelle 5
 |  |  | Anzahl | Landteil | Bassin |  | Gehege | Landteil | Bassin |  |
 | Tierarten |  | (n) | Fläche<sup>b)</sup><br>KL | Fläche<sup>b)</sup><br>KL | Tiefe<br>KL | Höhe<br>KL | Fläche<br>KL | Fläche<br>KL |  |
 | Landschildkröten (*Testudinidae*) |  |  |  |  |  |  |  |  |  |
-| 1 Galapagos- und Seychellen-Riesenschildkröten (*Chelonoidis nigra*,*Dipsochelys*spp.) | a) | 2 | 8×4 | – | – | – | 2×2 | – | 1) 2) 3) 5) 6) 7) 12) 26) |
+| 1 Galapagos- und Seychellen-Riesenschildkröten (*Chelonoidis nigra*, *Dipsochelys*spp.) | a) | 2 | 8×4 | – | – | – | 2×2 | – | 1) 2) 3) 5) 6) 7) 12) 26) |
 | 2 Spornschildkröte (*Geochelone* [*Centrochelys*] *sulcata*) | a) | 2 | 8×4 | – | – | – | 2×2 | – | 1) 3) 5) 6) 7) 9) 12) 26) |
-| 3 Tropische und subtropische Landschildkröten (*Astrochelys*spp.,*Chelonoidis carbonaria, C. chilensis, C. denticulata, Chersina angulata, Geochelone elegans, G. platynota, Gopherus*spp.*, Homopus*spp.*, Indotestudo*spp.*, Kinixys*spp.*, Malacochersus tornieri, Manouria*spp.*, Psammobates*spp.*, Pyxis*spp.*, Stigmochelys pardalis, Testudo kleinmanni*) |  | 2 | 8×4 | – | – | – | 2×2 | – | 5) 9) 12) gewisse Arten: 1) 3) 7) 26) |
-| 4 Europäische Landschildkröten<br>(*Testudo graeca, T. hermanni, T. marginata, T. horsfieldii*) |  | 2 | 8×4 | – | – | – | 2×2 | – | 1) 4) 5) 7) 9) 26) |
+| 3 Tropische und subtropische Landschildkröten (*Astrochelys*spp.,*Chelonoidis**carbonaria**, C. chilensis, C. denticulata, Chersina angulata, Geochelone elegans, G. platynota, Gopherus*spp.*, Homopus*spp.*, Indotestudo*spp.*, Kinixys*spp.*,**Malacochersus**tornieri, Manouria*spp.*, Psammobates*spp.*, Pyxis*spp.*,**Stigmochelys**pardalis, Testudo kleinmanni*) |  | 2 | 8×4 | – | – | – | 2×2 | – | 5) 9) 12) gewisse Arten: 1) 3) 7) 26) |
+| 4 Europäische Landschildkröten<br>(*Testudo graeca, T. hermanni,**T. marginata,**T. horsfieldii*) |  | 2 | 8×4 | – | – | – | 2×2 | – | 1) 4) 5) 7) 9) 26) |
 | Alligatorschildkröten (*Chelydridae*) |  |  |  |  |  |  |  |  |  |
 | 5 Geierschildkröte <br>(*Macroclemys temminckii*) | a) | 2 | – | 4×3 | 1 | – | – | 2×2 | 3) 5) 9) 12) 18) 21) |
 | 5a Schnappschildkröten (*Chelydra* spp.) | a) | 2 | 2×2 | 4×3 | 1 | – | – | 2×2 | 3) 5) 9) 12) 18) gewisse Arten: 4) |
 | Weichschildkröten (*Trionychidae*) |  |  |  |  |  |  |  |  |  |
-| 6 Grosse Weichschildkröten<br>(*Amyda cartilaginea*, *Aspideretes nigricans, Chitra* spp., *Pelochelys* spp., *Rafetus* spp., *Trionyx triunguis*) | a) | 2 | 2×2 | 5×3 | 2 | – | – | 2×2 | 3) 5) 7) 9) 18) |
-| 7 Kleine und mittelgrosse Weichschildkröten<br>(*Amydia* spp. [ausgenommen *A. cartilaginea*],*Apalone*spp.,*Cyclanorbis*spp.,*Cycloderma*spp.,*Dogaia subplana, Lissemys*spp.,*Nilssonia*spp.,*Palea steindachneri, Pelodiscus*spp.) |  | 2 | 2×2 | 5×3 | 2 | – | – | 2×2 | 3) 5) 7) 9) 18) gewisse Arten: 4) |
+| 6 Grosse Weichschildkröten<br>(*Amyda cartilaginea*, *Aspideretes**nigricans**, Chitra* spp., *Pelochelys* spp., *Rafetus* spp., *Trionyx triunguis*) | a) | 2 | 2×2 | 5×3 | 2 | – | – | 2×2 | 3) 5) 7) 9) 18) |
+| 7 Kleine und mittelgrosse Weichschildkröten<br>(*Amydia* spp. [ausgenommen *A. cartilaginea*],*Apalone*spp.,*Cyclanorbis*spp., *Cycloderma* spp.,*Dogaia subplana,**Lissemys* spp.,*Nilssonia*spp.,*Palea**steindachneri**, Pelodiscus*spp.) |  | 2 | 2×2 | 5×3 | 2 | – | – | 2×2 | 3) 5) 7) 9) 18) gewisse Arten: 4) |
 | Klappschildkrötenartige <br>(*Kinosternoidea*) |  |  |  |  |  |  |  |  |  |
-| 8 Klapp-, Schlamm- und Moschusschildkröten (*Claudius angustatus, Dermatemys mawii, Kinosternon*spp.,*Staurotypus sarvinii, Sternotherus*spp.) |  | 2 | 2×2 | 4×3 | 1 | – | 1×1 | 2×2 | 3) 5) 9) gewisse Arten: 4) 26) |
+| 8 Klapp-, Schlamm- und Moschusschildkröten (*Claudius angustatus, Dermatemys mawii, Kinosternon*spp.,*Staurotypus**sarvinii**, Sternotherus*spp.) |  | 2 | 2×2 | 4×3 | 1 | – | 1×1 | 2×2 | 3) 5) 9) gewisse Arten: 4) 26) |
 | Asiatische Flussschildkröten <br>(*Geoemydidae*) |  |  |  |  |  |  |  |  |  |
 | 8a Grosse asiatische Flussschildkröten<br>(*Batagur borneensis*, *Orlitia borneensis*) | a) | 2 | 2×2 | 5×3 | 2 | – | 1×1 | 3×1 | 3) 5) 18) |
 | Sumpfschildkröten (*Emydidae*) |  |  |  |  |  |  |  |  |  |
-| 9 Schmuck- und Zierschildkröten<br>(*Actinemys marmorata, Chrysemys*spp.,*Clemmys guttata,**Deirochelys*spp., *Emydoidea blandingii, Emys*spp.,*Glyptemys*spp., *Graptemys*spp.,*Malaclemys terrapin, Pseudemys*spp.,*Trachemys*spp.) |  | 2 | 2×2 | 5×3 | 2 | – | 1×1 | 2×2 | 3) 5) 9) 18) 26) gewisse Arten: 4) |
+| 9 Schmuck- und Zierschildkröten<br>(*Actinemys marmorata, Chrysemys*spp.,*Clemmys guttata,**Deirochelys*spp., *Emydoidea**blandingii, Emys*spp., *Glyptemys* spp., *Graptemys*spp., *Malaclemys**terrapin, Pseudemys*spp.,*Trachemys*spp.) |  | 2 | 2×2 | 5×3 | 2 | – | 1×1 | 2×2 | 3) 5) 9) 18) 26) gewisse Arten: 4) |
 | 9a Dosenschildkröten (*Terrapene* spp.) |  | 2 | 8×4 | – | – | – | 2×2 | – | 1) 4) 5) 7) 9) 26) |
 | Halswenderschildkröten (*Pleurodira*) |  |  |  |  |  |  |  |  |  |
 | 10 Pelomedusenschildkröten (*Pelomedusi**dae*) (*Pelomedusa* spp., *Pelusios*spp.) | a) | 2 | 2×2 | 4×2 | 1 | – | 1×1 | 1×1 | 3) 5) 9) 18) 26) |
-| 11 Schlangenhalsschildkröten (*Chelidae*) (*Acanthochelys*spp.,*Chelodina*spp.,*Chelus fimbriata, Elseya*spp.,*Elusor macrurus, Emydura*spp.,*Hydromedusa*spp.,*Mesoclemmys*spp.,*Myuchelys*spp.,*Phrynops*spp.,*Platemys platycephala, Pseudemydura umbrina, Rheodytes leukops, Rhinemys rufipes*) | a) | 2 | 2×2 | 5×3 | 2 | – | – | 2×2 | 3) 5) 9) 18) 26) |
-| 12 Grosse Schienenschildkröte <br>(*Podocnemi**dae*), Arrauschildkröte <br>(*Podocnemis expansa*) | a) | 2 | 2×2 | 4×2 | 1 | – | – | 1×1 | 3) 5) 9) 18) 26) |
-| 12a Kleine und mittelgrosse Schienenschildkröten (*Podocnemidae*) (*Erymnochelys madagascariensis*, *Peltocephalus dumeriliana*, *Podocnemis* spp. [ausgenommen *P. expansa*]) |  | 2 | 2×2 | 4×2 | 1 | – | – | 1×1 | 3) 5) 9) 26) |
+| 11 Schlangenhalsschildkröten (*Chelidae*) (*Acanthochelys*spp.,*Chelodina*spp., *Chelus**fimbriata, Elseya*spp.,*Elusor macrurus, Emydura*spp.,*Hydromedusa*spp.,*Mesoclemmys*spp.,*Myuchelys*spp.,*Phrynops*spp.,*Platemys platycephala, Pseudemydura umbrina, Rheodytes**leukops**, Rhinemys rufipes*) | a) | 2 | 2×2 | 5×3 | 2 | – | – | 2×2 | 3) 5) 9) 18) 26) |
+| 12 Grosse Schienenschildkröte <br>(*Podocnemidae*), Arrauschildkröte <br>(*Podocnemis expansa*) | a) | 2 | 2×2 | 4×2 | 1 | – | – | 1×1 | 3) 5) 9) 18) 26) |
+| 12a Kleine und mittelgrosse Schienenschildkröten (*Podocnemidae*) (*Erymnochelys**madagascariensis*, *Peltocephalus dumeriliana*, *Podocnemis* spp. [ausgenommen *P. expansa*]) |  | 2 | 2×2 | 4×2 | 1 | – | – | 1×1 | 3) 5) 9) 26) |
 | Chamäleons (*Chamaeleonidae*) |  |  |  |  |  |  |  |  |  |
 | 13 Baumbewohnende Echte Chamäleons<br>(*Bradypodion* spp.*, Chamaeleo*spp. <br>[ausgenommen *C. namaquensis*]*, Calumma*spp.,*Furcifer* spp.,*Kinyongia* spp., *Nadzikambia* spp.) | a) | 1 | 5×3 | – | – | 5 | 2×2 | – | je nach Art: 1) 3) 4) 5) 8) 9) 13) 15) 26) |
 | 14 Bodenbewohnendes Echtes Chamäleon (*Chamaeleo namaquensis*) | a) | 1 | 6×4 | – | – | 3 | 2×2 | – | 1) 3) 4) 5) 9) 13) 15) 26) |
@@ -3653,9 +3653,9 @@ Tabelle 5
 | 28a Kleine und mittelgrosse Bodenskinke (*Eumeces* spp., *Mabouya* spp., *Trachylepis* spp.) |  | 2 | 7×4 | – | – | 3 | 2×2 | – | 3) 5) 7) 9) gewisse Arten: 26) |
 | 29 Wickelschwanzskink (*Corucia zebrata*) |  | 2 | 5×3 | – | – | 5 | 2×2 | – | 3) 5) 8) 9) |
 | Geckos (*Gekkota*) |  |  |  |  |  |  |  |  |  |
-| 30 Nachtaktive kletternde Geckos (*Diplodactylus* spp. [gewisse Arten]*, Hemidactylus*spp.,*Oedura*spp.,*Tarentola*spp., *Uroplates* spp.) |  | 2 | 6×2 | – | – | 8 | 2×2 | – | 3) 5) 8) 9) gewisse Arten: 4) |
+| 30 Nachtaktive kletternde Geckos (*Diplodactylus* spp. [gewisse Arten]*,**Hemidactylus* spp.,*Oedura*spp., *Tarentola*spp., *Uroplates* spp.) |  | 2 | 6×2 | – | – | 8 | 2×2 | – | 3) 5) 8) 9) gewisse Arten: 4) |
 | 31 Nachtaktive bodenbewohnende Geckos (*Coleonyx* spp., *Diplodactylus* spp. [gewisse Arten]*, Eublepharis* spp., *Nephrurus*spp.) |  | 2 | 6×6 | – | – | 2 | 2×2 | – | 3) 5) 9) gewisse Arten: 4) 7) |
-| 32 Tagaktive Geckos (*Gonatodes*spp.,*Lygodactylus* spp., *Phelsuma* spp.) |  | 2 | 6×6 | – | – | 8 | 2×2 | – | 3) 5) 8) 9) 26) |
+| 32 Tagaktive Geckos (*Gonatodes*spp., *Lygodactylus* spp., *Phelsuma* spp.) |  | 2 | 6×6 | – | – | 8 | 2×2 | – | 3) 5) 8) 9) 26) |
 | Gürtelschweife (*Cordylidae*) |  |  |  |  |  |  |  |  |  |
 | 33 Gürtelschweife (*Cordylus* spp., *Hemicordylus* spp., *Pseudocordylus*spp.) |  | 2 | 5×3 | – | – | 4 | 2×2 | – | 3) 5) 9) 26) gewisse Arten: 4) 8) 13) |
 | 33a Plattechsen (*Platysaurus* spp.) |  | 2 | 8×2 | – | – | 5 | 2×1 | – | 3) 8) 9) 26) gewisse Arten: 4) 5) 13) |
@@ -3664,14 +3664,14 @@ Tabelle 5
 | 35 Skorpions–Krustenechse <br>(*Heloderma horridum*) | a) | 2 | 4×3 | – | – | 3 | 2×2 | – | 3) 4) 5) 7) 9) 12) 26) |
 | 35a Gila–Krustenechse <br>(*Heloderma suspectum*) | a) | 2 | 4×3 | – | – | 2 | 2×2 | – | 3) 5) 7) 9) 12) 26) |
 | Warane (*Varanidae*) |  |  |  |  |  |  |  |  |  |
-| 36 Bodenbewohnende Grosswarane aus trockenen Gebieten[^252] | a) | 2 | 5×3 | – | – | 2 | 2×2 | – | 3) 5) 9) 12) 26) gewisse Arten: 4) 6) 7) 8) |
-| 37 Bodenbewohnende Grosswarane aus halbtrockenen bis feuchten Gebieten (*Varanus bengalensis, V. komodoensis, V. nebulosus*) | a) | 2 | 5×3 | – | – | 2 | 2×2 | – | 2) 3) 5) 6) gewisse Arten: 7) 8) 9) 12) 26) |
-| 38 Baumbewohnende Grosswarane aus feuchten Gebieten[^253] | a) | 2 | 5×2 | – | – | 5 | 2×2 | – | 2) 3) 5) 6) 8) 9) 12) 26) |
-| 39 Halbaquatisch lebende Grosswarane[^254] | a) | 2 | 5×3 | 2×2 | 0,5 | 2 | 2×2 | 1×1 | 2) 3) 5) 6) 8) 9) 12) 18) 26) |
+| 36 Bodenbewohnende Grosswarane aus trockenen Gebieten[^251] | a) | 2 | 5×3 | – | – | 2 | 2×2 | – | 3) 5) 9) 12) 26) gewisse Arten: 4) 6) 7) 8) |
+| 37 Bodenbewohnende Grosswarane aus halbtrockenen bis feuchten Gebieten (*Varanus bengalensis**, V. komodoensis, V. nebulosus*) | a) | 2 | 5×3 | – | – | 2 | 2×2 | – | 2) 3) 5) 6) gewisse Arten: 7) 8) 9) 12) 26) |
+| 38 Baumbewohnende Grosswarane aus feuchten Gebieten[^252] | a) | 2 | 5×2 | – | – | 5 | 2×2 | – | 2) 3) 5) 6) 8) 9) 12) 26) |
+| 39 Halbaquatisch lebende Grosswarane[^253] | a) | 2 | 5×3 | 2×2 | 0,5 | 2 | 2×2 | 1×1 | 2) 3) 5) 6) 8) 9) 12) 18) 26) |
 | 40 Wasserwaran (*Varanus mertensi*) | a) | 2 | 2×2 | 3×2 | 0,5 | 2 | 1×1 | 1×1 | 2) 3) 5) 8) 9) 12) 18) 26) |
-| 41 Herbivore Grosswarane (*Varanus mabitang, V. olivaceus*) | a) | 2 | 5×3 | – | – | 5 | 2×2 | – | 2) 3) 5) 6) 8) 9) 12) 25) 26) |
+| 41 Herbivore Grosswarane (*Varanus mabitang**, V. olivaceus*) | a) | 2 | 5×3 | – | – | 5 | 2×2 | – | 2) 3) 5) 6) 8) 9) 12) 25) 26) |
 | Pythons (*Pythonidae*) und Echte Boas (*Boidae*) |  |  |  |  |  |  |  |  |  |
-| 42 Grosse Riesenschlangen[^255] | a) | 2 | 1×0,5 | – | – | 0,75 | 0,2×0,2 | – | 2) 3) 5) 10) 12) gewisse Arten: 4) |
+| 42 Grosse Riesenschlangen[^254] | a) | 2 | 1×0,5 | – | – | 0,75 | 0,2×0,2 | – | 2) 3) 5) 10) 12) gewisse Arten: 4) |
 | 43 Anakondas (*Eunectes*spp.) | a) | 2 | 1×0,5 | 1×0,5 | 0,2 | 0,75 | 0,2×0,2 | 0,1×0,1 | 2) 3) 5) 12) 17) 18) |
 | 43a Kleine und mittelgrosse Pythons und Boas<br>(z. B. *Boa constrictor, Epicrates cenchria, Morelia spilota, Python curtus, P. regius*) |  | 2 | 1×0,5 | – | – | 0,75 | 0,5×0,2 | – | 3) 5) 9) gewisse Arten: 2) 8) |
 | 43b Chondropython und Hundskopfboas<br>(*Morelia viridis*,*Corallus* spp.) |  | 2 | 1×0,5 | – | – | 0,75 | 0,5×0,2 | – | 3) 5) 8) |
@@ -3681,20 +3681,20 @@ Tabelle 5
 | 46 Gefährliche Trugnattern (*Boiga dendro**phila, B. blandingii, Dispholidus typus, Thelotornis*spp*.*) | a) | 2 | 1×0,5 | – | – | 0,7 | 0,5×0,2 | – | 3) 5) 9) 11) 12) gewisse Arten: 8) 23) 26) |
 | Giftnattern (*Elapidae*) |  |  |  |  |  |  |  |  |  |
 | 47 Bodenbewohnende Giftnattern<br>(z. B. *Acanthophis*spp., *Aspidelaps* spp., *Naja* spp., *Pseudechis* spp.) | a) | 2 | 1×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 11) 12) 23) |
-| 48 Baumbewohnende Giftnattern<br>(*Dendroaspis*spp*.*[ausgenommen *D. polylepis*]*, Pseudohaje goldii*) | a) | 2 | 1×0,5 | – | – | 0,7 | 0,5×0,2 | – | 3) 5) 8) 11) 12) 14) 23) |
+| 48 Baumbewohnende Giftnattern<br>(*Dendroaspis*spp*.*[ausgenommen *D. polylepis*]*,**Pseudohaje goldii*) | a) | 2 | 1×0,5 | – | – | 0,7 | 0,5×0,2 | – | 3) 5) 8) 11) 12) 14) 23) |
 | 49 Sehr grosse Giftnattern<br>(*Dendroaspis polylepis, Oxyuranus*spp*.*) | a) | 2 | 1×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 8) 11) 12) 14) 23) |
 | 50 Königskobra (*Ophiophagus hannah*) | a) | 2 | 1×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 9) 11) 12) 14) 23) 25) |
 | 51 Wasserkobra (*Boulengerina annulata*) | a) | 2 | 0,5×0,3 | 1×0,5 | 0,4 | 0,5 | 0,5×0,1 | 0,5×0,1 | 3) 5) 9) 11) 12) 17) 23) |
 | 52 Plattschwänze (Seeschlangen)<br>(*Laticauda*spp.) | a) | 2 | – | 2×1,5 | 0,7 | – | – | 1×1 | 5) 12) 18) 20) 23) gewisse Arten: 21) |
 | 53 Gelbbauch-Seeschlangen (*Pelamis*spp.) | a) | 2 | – | 2×1 | 0,5 | – | – | 1×1 | 5) 12) 18) 19) 20) 22) 23) |
 | Vipern (*Viperidae*) |  |  |  |  |  |  |  |  |  |
-| 54 Erdvipern (*Atractaspididae* spp.,*<br>**Homoroselaps* spp.) | a) | 2 | 1×0,5 | – | – | 0,5 | 0,5×0,2 | – | 5) 7) 9) 12) 23) |
+| 54 Erdvipern (*Atractaspididae* spp., *<br>**Homoroselaps* spp.) | a) | 2 | 1×0,5 | – | – | 0,5 | 0,5×0,2 | – | 5) 7) 9) 12) 23) |
 | 55 Bodenbewohnende Vipern und Grubenottern, ausgenommen seitenwindende Arten | a) | 2 | 1×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 11) 12) 23) gewisse Arten: 4) 13) 26) |
-| 56 Seitenwindende Vipern und Grubenottern[^256] | a) | 2 | 1,5×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 11) 12) 23) 24) gewisse Arten: 4) |
+| 56 Seitenwindende Vipern und Grubenottern[^255] | a) | 2 | 1,5×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 11) 12) 23) 24) gewisse Arten: 4) |
 | 57 Baumbewohnende Vipern und Grubenottern | a) | 2 | 1×0,5 | – | – | 0,7 | 0,5×0,2 | – | 3) 5) 8) 12) 23) gewisse Arten: 13) |
 | 58 Wassermokassinotter <br>(*Agkistrodon piscivorus*) | a) | 2 | 0,5×0,5 | 0,5×0,5 | 0,1 | 0,5 | 0,5×0,1 | 0,5×0,1 | 3) 4) 5) 11) 12) 23) |
 | Krokodile (*Crocodylia*) |  |  |  |  |  |  |  |  |  |
-| 59 Krokodile[^257] | a) | 1 | 4×2 | 4×2 | 0,5 | 0,5 | 2×2 | 2×2 | 2) 3) 5) 6) 12) 18) 26) alle Jungtiere und Adulte gewisser Arten: 11) |
+| 59 Krokodile[^256] | a) | 1 | 4×2 | 4×2 | 0,5 | 0,5 | 2×2 | 2×2 | 2) 3) 5) 6) 12) 18) 26) alle Jungtiere und Adulte gewisser Arten: 11) |
 | Brückenechsen (*Rhynchocephalia*) |  |  |  |  |  |  |  |  |  |
 | 60 Tuatara (*Sphenodon*spp.) | a) | 2 | 4×3 | 2×1 | 0,4 | 0,5 | 4×3 | – | 3) 5) 7) 9) 16) |
 
@@ -3705,8 +3705,33 @@ Anmerkungen zu Tabelle 5 (Reptilien)
 
 Besondere Anforderungen
 
-| 1) Zusätzlicher Auslauf im Freien, solange es die Wetterverhältnisse erlauben. 2) Gewisse Arten müssen in einem heizbaren Bassin oder Becken ausreichender Grösse baden können, auch im Abtrenngehege. 3) Die Temperatur muss den Bedürfnissen der Tiere entsprechen. Ein kleinerer Teil des Geheges muss allenfalls eine höhere Temperatur aufweisen und je nach Art muss für jedes Tier eine Wärmequelle vorhanden sein, damit es sich individuell der Strahlung aussetzen kann, ausser bei Freilandhaltung. 4) Die klimatischen Bedingungen über das Jahr hindurch müssen so gewählt werden, dass eine Winter- oder Kältestarre oder eine Trockenruhe für alle Altersklassen erfolgen kann. 5) Soziale Struktur beachten. Unter Umständen müssen die Tiere einzeln gehalten werden. 6) Für alle Riesenschildkröten, Spornschildkröten, Weichschildkröten, Warane und Krokodile: Werden mehrere Tiere im gleichen Gehege gehalten, so müssen die Gehege unterteilt werden können oder es müssen andere geeignete Abtrenngehege vorhanden sein. 7) Der Boden muss teilweise mit grabfähigem Substrat versehen sein, sodass die Tiere darin graben und, je nach Art, sich zurückziehen können. 8) In allen Gehegen müssen, entsprechend der Art, horizontale oder vertikale Klettermöglichkeiten, z. B. Bäume, körperdicke Äste oder Felswände, vorhanden sein. 9) Versteckmöglichkeiten müssen vorhanden sein. 10) Erhöhte Liegeflächen müssen vorhanden sein. 11) Einsehbare Versteckmöglichkeiten, wie Boden- oder Baumhöhlen, Schlupfkästen, Korkröhren oder Ähnliches, müssen vorhanden sein. 12) Solide Gehegekonstruktion (Terrarium). 13) In der Nacht muss eine deutliche Abkühlung stattfinden. 14) Von aussen bedienbarer Schlupfkasten oder eine andere Abtrennmöglichkeit muss vorhanden sein, auch bei Einzelhaltung. 15) Das Gehege muss gut belüftet sein; mindestens 2 Wände müssen aus Maschendraht bestehen. 16) Kühlanlage muss vorhanden sein, auch für das Bassin. 17) Die Bassintiefe kann auf 0,6 m beschränkt werden, wenn sich rechnerisch ein höherer Wert ergeben würde. 18) Ausreichend dimensionierte Filteranlagen. 19) Aquarium muss abgerundete Ecken aufweisen. Ideal sind kreis- oder oval-zylinderförmige Becken. 20) Aquarium muss eine ausbruchsichere Abdeckung haben. 21) Je nach Art Haltung im Süss-, Brack- oder Meerwasseraquarium, mit kleinem Landteil. 22) Haltung im Meerwasseraquarium ohne Landteil. 23) Falls für die gehaltenen Arten verfügbar, müssen Antivenine (Seren) vorrätig gehalten oder über die Mitgliedschaft in einem Serumverein leicht zu beschaffen sein. 24) Bei gewissen Arten müssen Stellen mit feinem, staubfreiem, losem Sand vorhanden sein, wo sich die Tiere eingraben können. 25) Der Nachweis muss erbracht werden, dass ausreichend artgerechtes Futter beschafft werden kann. 26) Bei gewissen tagaktiven Arten sind helle Lampen (HQL, HQI oder vergleichbare Lampen) zur Bestrahlung lokaler Aufwärmplätze zu verwenden, ausser die Tiere werden im Freiland oder in Gehegen mit direkter Sonneneinstrahlung gehalten. Die ausschliessliche Verwendung von Bodenheizungen oder Infrarotstrahlern ist nicht zulässig. |
+| 1) Zusätzlicher Auslauf im Freien, solange es die Wetterverhältnisse erlauben. |
 |---|
+| 2) Gewisse Arten müssen in einem heizbaren Bassin oder Becken ausreichender Grösse baden können, auch im Abtrenngehege. |
+| 3) Die Temperatur muss den Bedürfnissen der Tiere entsprechen. Ein kleinerer Teil des Geheges muss allenfalls eine höhere Temperatur aufweisen und je nach Art muss für jedes Tier eine Wärmequelle vorhanden sein, damit es sich individuell der Strahlung aussetzen kann, ausser bei Freilandhaltung. |
+| 4) Die klimatischen Bedingungen über das Jahr hindurch müssen so gewählt werden, dass eine Winter- oder Kältestarre oder eine Trockenruhe für alle Altersklassen erfolgen kann. |
+| 5) Soziale Struktur beachten. Unter Umständen müssen die Tiere einzeln gehalten werden. |
+| 6) Für alle Riesenschildkröten, Spornschildkröten, Weichschildkröten, Warane und Krokodile: Werden mehrere Tiere im gleichen Gehege gehalten, so müssen die Gehege unterteilt werden können oder es müssen andere geeignete Abtrenngehege vorhanden sein. |
+| 7) Der Boden muss teilweise mit grabfähigem Substrat versehen sein, sodass die Tiere darin graben und, je nach Art, sich zurückziehen können. |
+| 8) In allen Gehegen müssen, entsprechend der Art, horizontale oder vertikale Klettermöglichkeiten, z. B. Bäume, körperdicke Äste oder Felswände, vorhanden sein. |
+| 9) Versteckmöglichkeiten müssen vorhanden sein. |
+| 10) Erhöhte Liegeflächen müssen vorhanden sein. |
+| 11) Einsehbare Versteckmöglichkeiten, wie Boden- oder Baumhöhlen, Schlupfkästen, Korkröhren oder Ähnliches, müssen vorhanden sein. |
+| 12) Solide Gehegekonstruktion (Terrarium). |
+| 13) In der Nacht muss eine deutliche Abkühlung stattfinden. |
+| 14) Von aussen bedienbarer Schlupfkasten oder eine andere Abtrennmöglichkeit muss vorhanden sein, auch bei Einzelhaltung. |
+| 15) Das Gehege muss gut belüftet sein; mindestens 2 Wände müssen aus Maschendraht bestehen. |
+| 16) Kühlanlage muss vorhanden sein, auch für das Bassin. |
+| 17) Die Bassintiefe kann auf 0,6 m beschränkt werden, wenn sich rechnerisch ein höherer Wert ergeben würde. |
+| 18) Ausreichend dimensionierte Filteranlagen. |
+| 19) Aquarium muss abgerundete Ecken aufweisen. Ideal sind kreis- oder oval-zylinderförmige Becken. |
+| 20) Aquarium muss eine ausbruchsichere Abdeckung haben. |
+| 21) Je nach Art Haltung im Süss-, Brack- oder Meerwasseraquarium, mit kleinem Landteil. |
+| 22) Haltung im Meerwasseraquarium ohne Landteil. |
+| 23) Falls für die gehaltenen Arten verfügbar, müssen Antivenine (Seren) vorrätig gehalten oder über die Mitgliedschaft in einem Serumverein leicht zu beschaffen sein. |
+| 24) Bei gewissen Arten müssen Stellen mit feinem, staubfreiem, losem Sand vorhanden sein, wo sich die Tiere eingraben können. |
+| 25) Der Nachweis muss erbracht werden, dass ausreichend artgerechtes Futter beschafft werden kann. |
+| 26) Bei gewissen tagaktiven Arten sind helle Lampen (HQL, HQI oder vergleichbare Lampen) zur Bestrahlung lokaler Aufwärmplätze zu verwenden, ausser die Tiere werden im Freiland oder in Gehegen mit direkter Sonneneinstrahlung gehalten. Die ausschliessliche Verwendung von Bodenheizungen oder Infrarotstrahlern ist nicht zulässig. |
 
 Tabelle 6
 
@@ -3730,16 +3755,16 @@ Vorbemerkung
 | 2 Nicht bodenbewohnende Frösche aus tropischen und subtropischen Klimazonen (*Agalychnis* spp., *Hyperolius* spp., *Dendropsophus* spp., *Trachycephalus* spp., *Polypedates* spp.) |  | 2 | 10×5 | – | – | 10 | 2×2 | – | 1) 2) 3) gewisse Arten: 5) 7) 9) |
 | 2a Bodenbewohnende Frösche aus tropischen und subtropischen Klimazonen (z. B. *Ceratophrys* spp., *Hypsiboas* spp.) |  | 2 | 10×5 | – | – | 4 | 2×2 | – | 1) 3) 8) gewisse Arten: 7) 9) |
 | Baumsteigerfrösche (*Dendrobatidae*) |  |  |  |  |  |  |  |  |  |
-| 3 Bodenbewohnende Baumsteigerfrösche |  | 2 | 25×15 | –– | –– | 8 | 15×2 | –– | 1) 3) 7) 9) |
-| 4 Baumbewohnende Baumsteigerfrösche |  | 2 | 20×10 | –– | –– | 25 | 10×2 | – | 1) 2) 3) 4) 9) gewisse Arten: 5) 7) |
+| 3 Bodenbewohnende Baumsteigerfrösche |  | 2 | 25×15 | – | – | 8 | 15×2 | – | 1) 3) 7) 9) |
+| 4 Baumbewohnende Baumsteigerfrösche |  | 2 | 20×10 | – | – | 25 | 10×2 | – | 1) 2) 3) 4) 9) gewisse Arten: 5) 7) |
 | Zungenlose Frösche (*Pipidae*) |  |  |  |  |  |  |  |  |  |
 | 5 Krallenfrösche und Wabenkröten tropischer Gewässer (*Pipa* spp., *Xenopus* spp.) |  | 2 | – | 6×4 | 4 | – | – | 2×2 | 1) 10) |
 | 5a Zwergkrallenfrösche (*Hymenochirus* spp.) |  | 2 | – | 12×6 | 8 | – | – | 6×3 | 1) 10) |
 | Echte Frösche (*Ranidae*) |  |  |  |  |  |  |  |  |  |
 | 6 Wasserfrösche<br>(*Lithobates* spp., *Pelophylax* spp.) |  | 2 | 6×4 | 10×5 | 2 | 5 | 2×2 | 2×1 | 1) 3) gewisse Arten: 6) |
 | Kröten (*Bufonidae*) |  |  |  |  |  |  |  |  |  |
-| 7 Kröten aus gemässigten Zonen<br>(z. B. *Bufo bufo, B. viridis, B. calamita*) |  | 2 | 6×4 | –– | –– | 4 | 2×2 | –– | 1) 3) 6) gewisse Arten: 2) 7) |
-| 8 Kröten aus subtropischen und tropischen Zonen (z. B. *Bufo**alvarius, B. guttatus,**B. mauretanicus, B. marinus*, *B. pardalis*) |  | 2 | 6×4 | –– | –– | 4 | 2×2 | –– | 1) 3) 7) gewisse Arten: 8) |
+| 7 Kröten aus gemässigten Zonen<br>(z. B. *Bufo bufo, B. viridis, B. calamita*) |  | 2 | 6×4 | – | – | 4 | 2×2 | – | 1) 3) 6) gewisse Arten: 2) 7) |
+| 8 Kröten aus subtropischen und tropischen Zonen (z. B. *Bufo**alvarius, B. guttatus,* *B. mauretanicus,**B. marinus*, *B. pardalis*) |  | 2 | 6×4 | – | – | 4 | 2×2 | – | 1) 3) 7) gewisse Arten: 8) |
 | 9 Tropische Baumkröten (*Pedostibes* spp.) |  | 2 | 6×4 | – | – | 8 | 2×2 | – | 1) 2) 3) 4) 7) |
 | Echte Salamander (*Salamandridae*) |  |  |  |  |  |  |  |  |  |
 | 10 Landsalamander (*Salamandra*spp*.*) |  | 2 | 10×4 | – | – | 4 | 2×2 | – | 1) 3) gewisse Arten: 6) 7) 9) 11) |
@@ -3843,28 +3868,28 @@ Tabelle 1
 
 Die Werte gelten für belüftete Gehege oder Räume. Ansonsten gelten die Werte aus Anhang 2.
 
-| Tierarten, Gewicht |  | Mindestbodenfläche der Haltungseinheit<br>cm<sup>2</sup> | Bodenfläche pro Tier<br><br>cm<sup>2</sup> | Höhe<br><br>cm | Anmerkungen |
-|---|---|---|---|---|---|
-| Maus, *Mus musculus* |  |  |  |  |  |
-| < 20 g |  | 330 | 60 | 12 | 1) 3) 5) 6) |
-| 20–30 g |  | 330 | 80 | 12 | 1) 3) 5) 6) |
-| > 30 g |  | 330 | 100 | 12 | 1) 3) 5) 6) |
-| Ratte, *Rattus norvegicus* |  |  |  |  |  |
-| < 200 g |  | 800 | 200 | 18 | 1) 3) 5) 6) |
-| 200–300 g |  | 800 | 250 | 18 | 1) 3) 5) 6) |
-| 300–400 g |  | 800 | 350 | 18 | 1) 3) 5) 6) |
-| 400–600 g |  | 1500 | 450 | 20 | 1) 3) 5) 6) |
-| > 600 g |  | 1500 | 600 | 20 | 1) 3) 5) 6) |
-| Hamster, *Mesocricetus sp.; Cricetulus griseus* |  |  |  |  |  |
-| < 60 g |  | 800 | 250 | 18 | 1) 3) 5) 6) |
-| > 60 g |  | 800 | 400 | 18 | 1) 3) 5) 6) |
-| Mongolische Rennmaus, *Meriones*sp. |  |  |  |  |  |
-| < 40 g |  | 1500 | 350 | 20 | 1) 3) 5) 7) |
-| > 40 g |  | 1500 | 450 | 20 | 1) 3) 5) 7) |
-| Meerschweinchen, *Cavia porcellus* |  |  |  |  |  |
-| < 300 g |  | 3800 | 350 | 30 | 1) 2) 3) 4) |
-| 300–700 g |  | 3800 | 700 | 30 | 1) 2) 3) 4) |
-| > 700 g |  | 3800 | 900 | 30 | 1) 2) 3) 4) |
+| Tierarten, Gewicht | Mindestbodenfläche der Haltungseinheit<br>cm<sup>2</sup> | Bodenfläche pro Tier<br><br>cm<sup>2</sup> | Höhe<br><br>cm | Anmerkungen |
+|---|---|---|---|---|
+| Maus, *Mus musculus* |  |  |  |  |
+| < 20 g | 330 | 60 | 12 | 1) 3) 5) 6) |
+| 20–30 g | 330 | 80 | 12 | 1) 3) 5) 6) |
+| > 30 g | 330 | 100 | 12 | 1) 3) 5) 6) |
+| Ratte, *Rattus norvegicus* |  |  |  |  |
+| < 200 g | 800 | 200 | 18 | 1) 3) 5) 6) |
+| 200–300 g | 800 | 250 | 18 | 1) 3) 5) 6) |
+| 300–400 g | 800 | 350 | 18 | 1) 3) 5) 6) |
+| 400–600 g | 1500 | 450 | 20 | 1) 3) 5) 6) |
+| > 600 g | 1500 | 600 | 20 | 1) 3) 5) 6) |
+| Hamster, *Mesocricetus sp.; Cricetulus griseus* |  |  |  |  |
+| < 60 g | 800 | 250 | 18 | 1) 3) 5) 6) |
+| > 60 g | 800 | 400 | 18 | 1) 3) 5) 6) |
+| Mongolische Rennmaus, *Meriones*sp. |  |  |  |  |
+| < 40 g | 1500 | 350 | 20 | 1) 3) 5) 7) |
+| > 40 g | 1500 | 450 | 20 | 1) 3) 5) 7) |
+| Meerschweinchen, *Cavia porcellus* |  |  |  |  |
+| < 300 g | 3800 | 350 | 30 | 1) 2) 3) 4) |
+| 300–700 g | 3800 | 700 | 30 | 1) 2) 3) 4) |
+| > 700 g | 3800 | 900 | 30 | 1) 2) 3) 4) |
 
 Anmerkungen zu Tabelle 1 (Nagetiere, nicht züchtend)
 
@@ -3907,7 +3932,7 @@ Anmerkungen zu Tabelle 2 (Nagetiere, züchtend)
 | 9) | Werden die Jungtiere über das übliche Absetzalter hinaus mit dem Muttertier gehalten, so gilt als Mindestbodenfläche 800 cm<sup>2</sup>. |
 | 10) | Bodenfläche für Muttertier und Jungtiere bis zum Absetzen. Für jedes zusätzliche adulte Tier 400 cm<sup>2</sup>. |
 | 11) | Bodenfläche für Muttertier oder monogames Paar, einschliesslich der Jungtiere bis zum Absetzen. |
-| 12) | Für jedes weitere adulte Tier von weniger als 700 g 1000 cm<sup>2</sup> und für jedes weitere adulte Tier von mehr als 700 g 1500 cm<sup>2</sup>. Werden mehr <br>als 20 Tiere gehalten, so kann die Bodenfläche pro Muttertier auf 900 cm<sup>2</sup> reduziert werden. |
+| 12) | Für jedes weitere adulte Tier von weniger als 700 g 1000 cm<sup>2</sup> und für jedes weitere adulte Tier von mehr als 700 g 1500 cm<sup>2</sup>. Werden mehr als 20 Tiere gehalten, so kann die Bodenfläche pro Muttertier auf 900 cm<sup>2</sup> reduziert werden. |
 
 Tabelle 3
 
@@ -3926,7 +3951,7 @@ Anmerkungen zu Tabelle 3 (Primaten, nicht züchtend)
 
 | 1) | Klettermöglichkeiten, je nach Art Äste oder Kletterfelsen. Die Astdicke muss den Greiforganen der Tiere entsprechen. |
 |---|---|
-| 2) | Schlafboxen. Sie sind der Art entsprechend auf Bodenhöhe oder erhöht anzubringen. Bei zeitweise unverträglichen Arten muss für jedes Tier eine Boxe<br>vorhanden sein. |
+| 2) | Schlafboxen. Sie sind der Art entsprechend auf Bodenhöhe oder erhöht anzubringen. Bei zeitweise unverträglichen Arten muss für jedes Tier eine Boxe vorhanden sein. |
 | 3) | Sichtblenden, Ausweich- und Versteckmöglichkeiten. |
 | 4) | Monogames Paar mit tolerierten Nachkommen. |
 | 5) | Beschäftigung der Tiere durch wechselnde Gegenstände, z.B. Schwingseile, Stroh, Plastikfässer und durch das abwechslungsreiche Verstecken von Nahrung an wechselnden Orten. Die Tiere müssen durch zusätzliche Umweltreize zum Explorieren angeregt werden. |
@@ -3994,7 +4019,7 @@ Tabelle 2
 | 45–60 kg | 0,40 | Widerristhöhe + 30 cm |  | Mittlere Equiden | 1,60 | Widerristhöhe + 40 cm |
 | über 60 kg | 0,50 | Widerristhöhe + 30 cm |  | Schwere Equiden | 1,90 | Widerristhöhe + 40 cm |
 | Mindestraumbedarf für den Transport von Auen in fortgeschrittenem Trächtigkeitsstadium<br>und von Zuchtwiddern |  |  |  |  |  |  |
-|  | Fläche je Tier<br>m2 | Mindesthöhe des Abteils<br>cm |  |  |  |  |
+|  | Fläche je Tier<br>m<sup>2</sup> | Mindesthöhe des Abteils<br>cm |  |  |  |  |
 | Auen | 0,50 | Widerristhöhe + 30 cm |  |  |  |  |
 | Widder | 0,50 | Widerristhöhe + 30 cm |  |  |  |  |
 
@@ -4025,15 +4050,15 @@ Für die nachstehend aufgeführten Artikel gelten die in Spalte C genannten Übe
 
 | Ziffer | A | B | C | D | E |
 |---|---|---|---|---|---|
-|  | Artikel | Inhalt der Bestimmung, zu der eine Übergangsfrist besteht | Übergangsfrist ab Datum des Inkrafttretens | Geltungsbereich der <br>Übergangsbestimmung | Bedingungen während der Übergangsfrist |
+|  | Artikel | Inhalt der Bestimmung, <br>zu der eine Übergangsfrist besteht | Übergangsfrist ab Datum des Inkrafttretens | Geltungsbereich <br>der Übergangsbestimmung | Bedingungen während <br>der Übergangsfrist |
 | 1 | Art. 26 Abs. 1 | Verbot der Anwendung von Reproduktionsmethoden zur Überbrückung eines Mangels im natürlichen Fortpflanzungsverhalten | 5 Jahre |  |  |
 | 2 | Art. 27 | Durchführung von künstlichen Reproduktionsmethoden durch Fachpersonen | 5 Jahre |  |  |
 | 3 | Art. 31 Abs. 1 | landwirtschaftliche Ausbildung bei mehr als 10 Grossvieheinheiten Nutztieren | 5 Jahre |  |  |
-| 4 | Art. 31 Abs. 4 | Sachkundenachweis bei weniger als 10 Grossvieheinheiten Rindern,<br>Schweinen, Schafen, Ziegen, Equiden, Lamas, Alpakas, Kaninchen oder Geflügel | 5 Jahre |  |  |
-| 5 | Art. 31 Abs. 5 | Nachweis von Fachkenntnissen bei<br>gewerbsmässiger Haltung von mehr als <br>11 Equiden | 5 Jahre |  |  |
+| 4 | Art. 31 Abs. 4 | Sachkundenachweis bei weniger als 10 Grossvieheinheiten Rindern, Schweinen, Schafen, Ziegen, Equiden, Lamas, Alpakas, Kaninchen oder Geflügel | 5 Jahre |  |  |
+| 5 | Art. 31 Abs. 5 | Nachweis von Fachkenntnissen bei gewerbsmässiger Haltung von mehr als 11 Equiden | 5 Jahre |  |  |
 | 6 | Art. 32 in Verbindung mit Art. 224 | Kastration von Ferkeln ohne Schmerzausschaltung | bis 31.12.2009 |  |  |
 | 7 | Art. 35 Abs. 3 | Verbot neuer Standplätze mit Elektrobügel | 5 Jahre |  |  |
-| 8 | Art. 35 Abs. 4 Bst. c | Verwendung von bewilligten Netzgeräten | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen | [tab] |
+| 8 | Art. 35 Abs. 4 Bst. c | Verwendung von bewilligten Netzgeräten | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
 | 9 | Art. 37 Abs. 1 | Zugang zu Wasser für Kälber | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
 | 10 | Art. 37 Abs. 4 | Rohfaserversorgung für Mastkälber | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
 | 11 | Art. 39 Abs. 2 in Verbindung mit Anhang 1 Tabelle 2 | Liegebereich für übrige Rinder | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen | Die Bodenfläche muss je Tier <br>bis 200 kg 1,80 m<sup>2</sup>, <br>bis 300 kg 2,0 m<sup>2</sup>, <br>bis 400 kg 2,3 m<sup>2</sup> und <br>mehr als 400 kg 2,5 m<sup>2</sup> betragen. |
@@ -4044,18 +4069,18 @@ Für die nachstehend aufgeführten Artikel gelten die in Spalte C genannten Übe
 | 16 | Art. 41 Abs. 3 | Besonderes Abteil für kalbende Tiere in Laufställen | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
 | 17 | Art. 44 | Beschäftigung für Schweine | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
 | 18 | Art. 45 Abs. 1 | Zugang zu Wasser für Schweine | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
-| 19 | Art. 47 Abs. 1 in Verbindung mit Anhang 1 Tabelle 3 Ziffern 31 und 32 | Gesamtfläche und Liegefläche für <br>Schweine | 10 Jahre | am 1. September 2008 bestehende Tierhaltungen | Für Buchten mit Teil- oder Vollspaltenboden sowie Buchten mit separatem Kotplatz muss die Gesamtfläche pro Tier <br>für abgesetzte Ferkel bis 25 kg 0,30 m<sup>2</sup>, <br>für Schweine von 25 bis 60 kg 0,45 m<sup>2</sup>, <br>für Schweine von 60 bis 110 kg 0,65 m<sup>2</sup> und <br>für Sauen 1,3 m<sup>2</sup> betragen.<br>Ferkelaufzuchtbuchten dürfen nur zu zwei Dritteln mit Spalten- oder Lochböden versehen sein. |
-| 20 | Art. 49 Abs. 2 | Verhinderung des gegenseitigen <br>Vertreibens vom Fressplatz während der Futteraufnahme bei Schweinen | 15 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
+| 19 | Art. 47 Abs. 1 in Verbindung mit Anhang 1 Tabelle 3 Ziffern 31 und 32 | Gesamtfläche und Liegefläche für Schweine | 10 Jahre | am 1. September 2008 bestehende Tierhaltungen | Für Buchten mit Teil- oder Vollspaltenboden sowie Buchten mit separatem Kotplatz muss die Gesamtfläche pro Tier <br>für abgesetzte Ferkel bis 25 kg 0,30 m<sup>2</sup>, <br>für Schweine von 25 bis 60 kg 0,45 m<sup>2</sup>, <br>für Schweine von 60 bis 110 kg 0,65 m<sup>2</sup> und <br>für Sauen 1,3 m<sup>2</sup> betragen.<br>Ferkelaufzuchtbuchten dürfen nur zu zwei Dritteln mit Spalten- oder Lochböden versehen sein. |
+| 20 | Art. 49 Abs. 2 | Verhinderung des gegenseitigen Vertreibens vom Fressplatz während der Futteraufnahme bei Schweinen | 15 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
 | 21 | Art. 52 Abs. 1 | Verbot der Anbindehaltung für Schafe | 10 Jahre | am 1. September 2008 bestehende Tierhaltungen | 1. Schafe, die angebunden gehalten werden, müssen sich regelmässig, mindestens jedoch an 60 Tagen während der Vegetationsperiode und an 30 Tagen während der Winterfütterungsperiode, im Freien bewegen können.2. Sie dürfen nicht länger als zwei Wochen ohne Unterbruch angebunden sein.3. Der Auslauf im Winter muss spätestens ab 1. September 2010 gewährt werden. |
-| 22 | Art. 55 Abs. 1 | Auslauf für angebunden gehaltene Ziegen | 2 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen | [tab] |
+| 22 | Art. 55 Abs. 1 | Auslauf für angebunden gehaltene Ziegen | 2 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
 | 23 | Art. 55 Abs. 3 | eingestreuter Liegebereich für Ziegen | 2 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
 | 24 | Art. 59 Abs. 1 | Verbot der Anbindehaltung für Equiden | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
 | 25 | Art. 59 Abs. 3 | Sozialkontakt bei Equiden | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
-| 26 | Art. 61 Abs. 2 in Verbindung mit Anhang 1 Tabelle 7 | Auslaufflächen für den Auslauf von <br>Equiden | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen | [tab] |
+| 26 | Art. 61 Abs. 2 in Verbindung mit Anhang 1 Tabelle 7 | Auslaufflächen für den Auslauf von Equiden | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
 | 27 | Art. 61 Abs. 4 | Auslauf für Zuchtstuten mit Fohlen, Jungpferde und andere ungenutzte Pferde | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
 | 28 | Art. 61 Abs. 5 | Auslauf für genutzte Equiden | 5 Jahre | am 1. September 2008 bestehende Tierhaltungen | Die kantonale Behörde kann auf Gesuch der Tierhalterin oder des Tierhalters für gewerbsmässige Betriebe, die am 1. Juli 2001 bestanden haben, die Übergangszeit bis spätestens 1. September 2023 verlängern, wenn:1. die notwendige Auslauffläche wegen fehlender Fläche nicht eingerichtet werden kann,2. die Equiden in der Regel täglich genutzt werden,3. der Betrieb mehr als 10 Equiden aufweist, und4. die übrigen Anforderungen der Tierschutzverordnung eingehalten werden. |
 | 29 | Art. 63 | Verbot der Verwendung von Stacheldraht | 2 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
-| 30 | Art. 66 Abs. 2 | Einstreu auf dem Stallboden auf<br>mindestens 20 Prozent der begehbaren Fläche für Hausgeflügel | 2 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
+| 30 | Art. 66 Abs. 2 | Einstreu auf dem Stallboden auf mindestens 20 Prozent der begehbaren Fläche für Hausgeflügel | 2 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
 | 31 | Art. 66 Abs. 3 Bst. c | erhöhte Sitzgelegenheiten für Aufzucht-, Lege- und Elterntiere der Haushühner, für Perlhühner und für Haustauben | 2 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
 | 32 | Art. 66 Abs. 3 Bst. d und e | Schwimmgelegenheit für Enten und Gänse, Badegelegenheit für Haustauben | 2 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
 | 33 | Art. 68 Abs. 1 | Ausbildung vor dem Erwerb eines Hundes | 2 Jahre |  |  |
@@ -4071,22 +4096,22 @@ Für die nachstehend aufgeführten Artikel gelten die in Spalte C genannten Übe
 | 43 | Art. 165 Abs. 1 <br>Bst. h | Abschlussgitter an Transportfahrzeugen und Anhängern | 2 Jahre | am 1. September 2008 <br>bestehende Fahrzeuge und Anhänger |  |
 | 44 | Art. 177 Abs. 2–4 | Aus- und Fortbildung des Schlachthofpersonals | 5 Jahre |  | In Grossbetrieben müssen während der Übergangsfrist jährlich mindestens 20 Prozent des betroffenen Personals ausgebildet werden. |
 | 45 | Art. 203 Abs. 1 | Ausbildung für Ausbilderinnen und Ausbilder | 2 Jahre | Ausbildung für Hundehalterinnen und Hundehalter |  |
-| 46 | Art. 203 Abs. 2 | Anerkennung von Kursen für<br>Ausbilderinnen und Ausbilder | 2 Jahre | Ausbildung für Hundehalterinnen und Hundehalter |  |
+| 46 | Art. 203 Abs. 2 | Anerkennung von Kursen für Ausbilderinnen und Ausbilder | 2 Jahre | Ausbildung für Hundehalterinnen und Hundehalter |  |
 | 47 | Art. 205 Bst. c | Nachweis der externen Qualitätskontrolle für Ausbildungsstätten | 2 Jahre | Ausbildung für Hundehalterinnen und Hundehalter |  |
 | 48 | Anhang 1 Tabelle 1 Ziffern 1 und 32 | Masse (Länge und Breite) für Jungtiere in Anbindehaltung und für Kühe in Anbinde- und Gruppenhaltung | 5 Jahre | am 1. September 2008 bestehende Tierhaltungen, deren Standplätze bzw. Liegeboxen nebenstehende Abmessungen unterschreiten | Für Jungtiere im Kurzstand von 301 bis 400 kg:– Breite von 90 cm und Länge von 145 cm; für Jungtiere im Kurzstand über 400 kg:– Breite von 100 cm und Länge von 155 cm; für Kühe mit Widerristhöhe von über 130 cm:– im Kurzstand:<br>Breite von 110 cm und Länge von 165 cm;– im Mittellangstand:<br>Breite von 110 cm und Länge von 200 cm;– wandständige Liegebox:<br>Breite von 120 cm und Länge von 240 cm;– gegenständige Liegebox:<br>Breite von 120 cm und Länge von 220 cm. |
-| 49 | Anhang 1 Tabelle 3 Ziffer 21 | Masse der Kastenstände für Sauen | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen | Höchstens ein Drittel der Kastenstände darf 55 cm x 170 cm aufweisen. |
+| 49 | Anhang 1 Tabelle 3 Ziffer 21 | Masse der Kastenstände für Sauen | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen | Höchstens ein Drittel der Kastenstände darf 55 cm × 170 cm aufweisen. |
 | 50 | Anhang 1 Tabelle 3 Ziffer 31 und Anmerkung 7 | Fläche für Eber und Länge der Buchtenseite | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
-| 51 | Anhang 1 Tabelle 4 Ziffern 21 und 22 | Fressplatzbreite und Buchtenfläche für Schafe | 10 Jahre | am 1. September 2008 bestehende Tierhaltungen | 1. Für am 1. September 2008 bestehende Buchten in Laufställen muss die begehbare Buchtenfläche für Mastlämmer von 25–50 kg 0,5 m<sup>2</sup>, für Jährlinge von 50–60 kg 0,7 m<sup>2</sup>, für Mutterschafe von <br>60–70 kg ohne Lämmer 1,0 m<sup>2</sup>, <br>für Mutterschafe von 60–70 kg mit Lämmern 1,5 m<sup>2</sup> und <br>für Widder über 70 kg 1,5 m<sup>2</sup> pro Tier betragen.2. Für am 1. September 2008 bestehende Buchten in Laufställen muss die Fressplatzbreite für <br>Mastlämmer von 25–50 kg 20 cm, für Jährlinge von 50–60 kg 30 cm, für Mutterschafe von 60–70 kg ohne Lämmer 40 cm, <br>für Mutterschafe von 60–70 kg mit Lämmern 60 cm und <br>für Widder über 70 kg 50 cm pro Tier betragen. <br>Für Rundraufen darf die Breite um 40 Prozent reduziert werden. |
-| 52 | Anhang 1 Tabelle 5 Ziffern 21, 32 <br>und 33 | Boxenfläche, Buchtenfläche und Anzahl Fressplätze für Ziegen | 10 Jahre | am 1. September 2008 bestehende Tierhaltungen | 1. Für am 1. September 2008 bestehende Einzelboxen muss die Boxenfläche für Ziegen über 12 Monate 2,5 m<sup>2</sup> und für Böcke 3,0 m<sup>2</sup> pro Tier betragen.2. Für am 1. September 2008 bestehende Buchten in Laufställen muss die Buchtenfläche <br>für Zicklein bis 3 Monate 0,4 m<sup>2</sup>, für Jungziegen bis 12 Monate 0,9 m<sup>2</sup>, <br>für Ziegen über 12 Monate 1,0 m<sup>2</sup> und für Böcke 1,5 m<sup>2</sup> pro Tier betragen. Davon müssen mindestens 80 Prozent Liegefläche sein.[tab]3. Für jedes Tier muss mindestens ein Fressplatz vorhanden sein. |
-| 53 | Anhang 1 Tabelle 5 Ziffer 12 <br>Anmerkung 2 | perforierte Standplätze | 2 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen | Höchstens 25 Prozent des Standplatzes dürfen perforiert sein. |
+| 51 | Anhang 1 Tabelle 4 Ziffern 21 und 22 | Fressplatzbreite und Buchtenfläche für Schafe | 10 Jahre | am 1. September 2008 bestehende Tierhaltungen | 1. Für am 1. September 2008 bestehende Buchten in Laufställen muss die begehbare Buchtenfläche für Mastlämmer von 25–50 kg 0,5 m<sup>2</sup>, für Jährlinge von 50–60 kg 0,7 m<sup>2</sup>, für Mutterschafe von 60–70 kg ohne Lämmer 1,0 m<sup>2</sup>, <br>für Mutterschafe von 60–70 kg mit Lämmern 1,5 m<sup>2</sup> und <br>für Widder über 70 kg 1,5 m<sup>2</sup> pro Tier betragen.2. Für am 1. September 2008 bestehende Buchten in Laufställen muss die Fressplatzbreite für Mastlämmer von 25–50 kg 20 cm, für Jährlinge <br>von 50–60 kg 30 cm, für Mutterschafe <br>von 60–70 kg ohne Lämmer 40 cm, <br>für Mutterschafe von 60–70 kg mit Lämmern 60 cm und <br>für Widder über 70 kg 50 cm pro Tier betragen. <br>Für Rundraufen darf die Breite um 40 Prozent reduziert werden. |
+| 52 | Anhang 1 Tabelle 5 Ziffern 21, 32 und 33 | Boxenfläche, Buchtenfläche und Anzahl Fressplätze für Ziegen | 10 Jahre | am 1. September 2008 bestehende Tierhaltungen | 1. Für am 1. September 2008 bestehende Einzelboxen muss die Boxenfläche für Ziegen über 12 Monate 2,5 m<sup>2</sup> und für Böcke 3,0 m<sup>2</sup> pro Tier betragen.2. Für am 1. September 2008 bestehende Buchten in Laufställen muss die Buchtenfläche <br>für Zicklein bis 3 Monate 0,4 m<sup>2</sup>, für Jungziegen bis 12 Monate 0,9 m<sup>2</sup>, <br>für Ziegen über 12 Monate 1,0 m<sup>2</sup> und für Böcke 1,5 m<sup>2</sup> pro Tier betragen. Davon müssen mindestens 80 Prozent Liegefläche sein.3. Für jedes Tier muss mindestens ein Fressplatz vorhanden sein. |
+| 53 | Anhang 1 Tabelle 5 Ziffer 12 Anmerkung 2 | perforierte Standplätze | 2 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen | Höchstens 25 Prozent des Standplatzes dürfen perforiert sein. |
 | 54 | Anhang 1 Tabelle 7 | Fläche für Equiden | 2 Jahre | am 1. September 2008 bestehende Tierhaltungen, wenn die Fläche weniger als 75 Prozent der in der Tabelle aufgeführten Mindestabmessungen aufweist | Arttypisches sich hinlegen, Ruhen und Aufstehen müssen möglich sein. |
 | 55 | Anhang 1 Tabelle 7 | Fläche für Equiden | 5 Jahre | am 1. September 2008 bestehende Tierhaltungen, wenn die Fläche kleiner als die in der Tabelle aufgeführten Mindestabmessungen, jedoch grösser als 75 Prozent der aufgeführten Mindestabmessungen ist |  |
 | 56 | Anhang 1 <br>Tabelle 9-1 Ziffern 121 und 122 | Sitzstangen für Küken und Jungtiere bei Haushühnern | 2 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
 | 57 | Anhang 1 Tabelle 10 Ziffern 12 und 13, 23 und 24 | Flächen bei Gruppenhaltung von Haushunden in Boxen und Zwingern | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
 | 58 | Anhang 1 Tabelle 11 Ziffern 12 und 13 | Flächen für Hauskatzen | 5 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen |  |
-| 59 | Anhang 2 | Gehege für Wildtiere | 10 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen mit Gehegen, für die neue <br>Mindestanforderungen gelten |  |
+| 59 | Anhang 2 | Gehege für Wildtiere | 10 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen mit Gehegen, für die neue Mindestanforderungen gelten |  |
 | 60 | Anhang 3 Tabellen 1 und 2 | Mindestanforderungen für das Halten von Nagetieren in bewilligten Versuchstierhaltungen | 2 Jahre | am 1. September 2008 <br>bestehende Tierhaltungen für Labornagetiere |  |
-| 61 | Anhang 4 Tabellen 1 und 2 | Mindesthöhen der Transportabteile für Rin-der, Schweine, Schafe, Ziegen und Equiden | 5 Jahre |  |  |
+| 61 | Anhang 4 Tabellen 1 und 2 | Mindesthöhen der Transportabteile für Rinder, Schweine, Schafe, Ziegen und Equiden | 5 Jahre |  |  |
 | 62 | Anhang 4 Tabelle 3 | Mindestraumbedarf für den Transport von Geflügel | 5 Jahre |  |  |
 
 Anhang 6
@@ -4097,13 +4122,13 @@ Anhang 6
 
 I
 
-Die Tierschutzverordnung vom 27. Mai 1981[^258] wird aufgehoben.
+Die Tierschutzverordnung vom 27. Mai 1981[^257] wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^259]
+…[^258]
 
 [^1]: SR 455
 [^2]: SR 814.91
@@ -4190,7 +4215,7 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^83]: SR 922.01
 [^84]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3709).
 [^85]: SR 916.408
-[^86]: Eingefügt durch Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
+[^86]: Eingefügt durch Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst (AS 2014 1691). Fassung gemäss Anhang 4 Ziff. II 1 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
 [^87]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 [^88]: Fassung gemäss Ziff. I 6.4 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
 [^89]: Fassung gemäss Ziff. I 6.4 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
@@ -4334,33 +4359,32 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^227]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
 [^228]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 [^229]: Die Berichtigung vom 14. Juli 2020 betrifft nur den französischen Text (AS 2020 2905).
-[^230]: SR 916.408
-[^231]: Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
-[^232]: Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 573).
-[^233]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 573).
-[^234]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^235]: SR 916.402
-[^236]: Fassung gemäss Anhang 2 Ziff. II 2 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
-[^237]: Eingefügt durch Art. 26 der V vom 29. Okt. 2008 über das Informationssystem für den öffentlichen Veterinärdienst (AS 2008 5589). Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-[^238]: Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
-[^239]: Eingefügt durch Ziff. I der V vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5001).
-[^240]: Fassung gemäss Anhang 2 Ziff. 1 der Kontrollkoordinationsverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
-[^241]: SR 817.032
-[^242]: Fassung gemäss Anhang 4 Ziff. 2 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
-[^243]: Aufgehoben durch Anhang 4 Ziff. 2 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
-[^244]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
+[^230]: Fassung gemäss Anhang 4 Ziff. II 1 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^231]: Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 573).
+[^232]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 573).
+[^233]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^234]: SR 916.402
+[^235]: Fassung gemäss Anhang 2 Ziff. II 2 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
+[^236]: Eingefügt durch Art. 26 der V vom 29. Okt. 2008 über das Informationssystem für den öffentlichen Veterinärdienst (AS 2008 5589). Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
+[^237]: Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
+[^238]: Eingefügt durch Ziff. I der V vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5001).
+[^239]: Fassung gemäss Anhang 2 Ziff. 1 der Kontrollkoordinationsverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+[^240]: SR 817.032
+[^241]: Fassung gemäss Anhang 4 Ziff. 2 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
+[^242]: Aufgehoben durch Anhang 4 Ziff. 2 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
+[^243]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
+[^244]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 [^245]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^246]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^247]: AS 2001 2063
-[^248]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 565).
-[^249]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4871).
-[^250]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-[^251]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^252]: Varanus albigularis, V. exanthematicus, V. giganteus, V. gouldii, V. griseus, V. nesterovi, V. panoptes, V. rosenbergi, V. spenceri, V. varius, V. yemenensis.
-[^253]: Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, V. indicus, V. jobiensis, V. juxtindicus, V. macraei, V. melinus, V. obor, V. rudicollis, V. salvadorii, V. spinulosus, V. yuwonoi.
-[^254]: Varanus bangonorum, V. cumingi, V. dalubhasa, V. marmoratus, V. niloticus, V. nuchalis, V. ornatus, V. palawanensis, V. rasmusseni, V. salvator, V. togianus.
-[^255]: Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
-[^256]: Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
-[^257]: Alligator spp., Caiman spp., Crocodylus spp., Gavialis spp., Mecistops spp., Melanosuchus spp., Osteolaemus spp., Paleosuchus spp., Tomistoma spp.
-[^258]: [AS 1981 572; 1986 1408; 1991 2349; 1997 1121; 1998 2303;, 2001 1337 Anhang Ziff. 1, 2063; 2006 1427, 5217 Anhang Ziff. 2; 2007 1847 Anhang 3 Ziff. 1]
-[^259]: Die Änderungen können unter AS 2008 2985 konsultiert werden.
+[^246]: AS 2001 2063
+[^247]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 565).
+[^248]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4871).
+[^249]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
+[^250]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^251]: Varanus albigularis, V. exanthematicus, V. giganteus, V. gouldii, V. griseus, V. nesterovi, V. panoptes, V. rosenbergi, V. spenceri, V. varius, V. yemenensis.
+[^252]: Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, V. indicus, V. jobiensis, V. juxtindicus, V. macraei, V. melinus, V. obor, V. rudicollis, V. salvadorii, V. spinulosus, V. yuwonoi.
+[^253]: Varanus bangonorum, V. cumingi, V. dalubhasa, V. marmoratus, V. niloticus, V. nuchalis, V. ornatus, V. palawanensis, V. rasmusseni, V. salvator, V. togianus.
+[^254]: Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
+[^255]: Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
+[^256]: Alligator spp., Caiman spp., Crocodylus spp., Gavialis spp., Mecistops spp., Melanosuchus spp., Osteolaemus spp., Paleosuchus spp., Tomistoma spp.
+[^257]: [AS 1981 572; 1986 1408; 1991 2349; 1997 1121; 1998 2303; 2001 1337 Anhang Ziff. 1, 2063; 2006 1427, 5217 Anhang Ziff. 2; 2007 1847 Anhang 3 Ziff. 1]
+[^258]: Die Änderungen können unter AS 2008 2985 konsultiert werden.
