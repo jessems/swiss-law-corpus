@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/126983/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/219000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22687"
 format: "pdf"
 ---
@@ -40,14 +40,15 @@ Lieferung ab. Der Verkauf zu Tagespreisen ist zulässig, um überschüssige Ener
 2 Bei der Festsetzung der Gebühren werden nach Möglichkeit die
 tatsächlichen Kosten und die Art des Energiebezugs berücksichtigt.
 
-II. Energieplanung
-§ 4.17 1 Die Energieplanung des Kantons16 ist Sache des Regie- 1. Energierungsrates. Er erstattet darüber alle vier Jahre Bericht. Der Bericht un- planung 16des
+II. Energiestrategie und -planung29
+§ 3 a.28 1 Der Regierungsrat legt dem Kantonsrat alle vier Jahre die 1. EnergieEnergiestrategie des Kantons zur Genehmigung vor. Diese enthält die strategie und
+des
+Grundsätze der Energieplanung und die Ziele der mittel- und langfris- -planung
 Kantons
-tersteht der Genehmigung durch den Kantonsrat.
-
-a. Zuständigkeit
-
-1. 1. 16 - 91
+tigen Entwicklung der Energieversorgung und -nutzung.
+a. Energie2 Genehmigt der Kantonsrat die Energiestrategie nicht, unterbreitet strategie
+ihm der Regierungsrat innert Jahresfrist eine überarbeitete Strategie.
+1. 7. 22 - 117
 
 1
 
@@ -55,29 +56,30 @@ a. Zuständigkeit
 
 Energiegesetz (EnerG)
 
+b. Energieplanung
+
+§ 4. 1 Die Energieplanung des Kantons ist Sache des Regierungsrates. Er erstattet dem Kantonsrat darüber zusammen mit der Energiestrategie Bericht. Der Kantonsrat nimmt den Bericht zur Kenntnis.29
 2 Die Energieplanung ist im Bereich der Energieversorgung und
 -nutzung Entscheidungsgrundlage für Massnahmen der Raumplanung,
 Projektierung von Anlagen und Förderungsmassnahmen.
 3 Sie dient den Gemeinden als Grundlage für ihre Energieplanung.
 
-b. Mitwirkung
+c. Mitwirkung
+von Gemeinden
+und Unternehmen29
 
 § 5. Die Gemeinden und die in der Energieversorgung tätigen
 Unternehmen sind zur Mitwirkung an der Energieplanung verpflichtet. Sie sind rechtzeitig anzuhören und liefern, wie die Verbraucher,
 dem Kanton16 die für die Energieplanung erforderlichen Auskünfte.
 
-c. Inhalt
+d. Inhalt
 
-§ 6. 1 Die Energieplanung des Kantons16 enthält eine Beurteilung
-des künftigen Bedarfs und Angebots an Energie im Kanton. Sie legt
-die anzustrebende Entwicklung der Energieversorgung und -nutzung
-fest und bezeichnet die dazu notwendigen kantonalen16 Mittel und
-Massnahmen. Sie bestimmt, welcher Anteil der Abwärme insbesondere
-aus Kehrichtverbrennungs- und Abwasserreinigungsanlagen zu nutzen
-ist.8
-2 Die Energieplanung berücksichtigt Energiekonzepte und Sachpläne des Bundes, der Nachbarkantone und der Gemeinden.
-3 Die Energieplanung wird periodisch überprüft und nötigenfalls
-den veränderten Verhältnissen angepasst.
+§ 6.29 1 Die Energiestrategie enthält eine Beurteilung des künftigen
+Bedarfs und Angebots an Energie im Kanton. Sie legt die Ziele der mittel- und langfristigen Entwicklung der Energieversorgung und -nutzung
+fest.
+2 Die Energieplanung bezeichnet die zur Umsetzung der Energiestrategie notwendigen kantonalen Mittel und Massnahmen.
+3 Sie bestimmt, welcher Anteil der Abwärme insbesondere aus Kehrichtverbrennungs- und Abwasserreinigungsanlagen zu nutzen ist.
+4 Die Energieplanung berücksichtigt Energiekonzepte und Sachpläne des Bundes, der Nachbarkantone und der Gemeinden.
 
 2. Energieplanung der
 Gemeinden
@@ -89,12 +91,7 @@ einer Energieplanung verpflichten.
 mit leitungsgebundenen Energieträgern Gebietsausscheidungen enthalten, die insbesondere bei Massnahmen der Raumplanung als Entscheidungsgrundlage dienen.
 3 Die kommunale Energieplanung unterliegt der Genehmigung der
 Direktion.
-
-Effiziente
-Energieanwendung;
-Richtlinien
-
-§ 8.13 Die kantonale16 und die kommunale Energieplanung enthalten Richtlinien für eine effiziente Energieanwendung, die für Unternehmen gemäss § 2 Abs. 1 verbindlich sind.
+§ 8.30
 
 II a. Vollzug des Stromversorgungsgesetzes19
 Zuteilung der
@@ -143,7 +140,7 @@ tigkeiten betreffend das Anschlussrecht gemäss § 8 c Abs. 1 und 3.
 2 Der Regierungsrat entscheidet über Rekurse betreffend diejenigen Anteile im Elektrizitätstarif, die Abgaben und Leistungen an das
 Gemeinwesen darstellen.
 
-1. 1. 16 - 91
+1. 7. 22 - 117
 
 3
 
@@ -223,7 +220,7 @@ kann.
 Leistungsgrösse kann mit der Auflage zur Erstellung einer Wärme- Wärmekraftkopplungskraftkopplungsanlage verbunden werden.
 anlagen
 
-1. 1. 16 - 91
+1. 7. 22 - 117
 
 5
 
@@ -299,7 +296,7 @@ der Beteiligten im Sinne von § 5. Ebenso regelt er die Einzelheiten und
 Abschnitt III.
 2 Die Verordnung bedarf der Genehmigung durch den Kantonsrat.
 
-1. 1. 16 - 91
+1. 7. 22 - 117
 
 7
 
@@ -357,7 +354,7 @@ hängige Verfahren Anwendung.
 1
 
 OS 48, 757.
-LS 700.1.
+SR 730.
 3 SR 734.7.
 4 Aufgehoben per 1. Januar 1999.
 5 Text siehe OS 48, 757.
@@ -385,7 +382,7 @@ des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 2010.
 2
 
-1. 1. 16 - 91
+1. 7. 22 - 117
 
 9
 
@@ -417,5 +414,11 @@ ABl 2011, 1119). In Kraft seit 1. Juli 2014.
 seit 1. Januar 2016.
 27 Fassung gemäss G vom 20. Januar 2014 (OS 70, 257; ABl 2012, 960). In Kraft
 seit 1. Januar 2016.
+28 Eingefügt durch G vom 25. Oktober 2021 (OS 77, 239; ABl 2021-02-05). In
+Kraft seit 1. Juni 2022.
+29 Fassung gemäss G vom 25. Oktober 2021 (OS 77, 239; ABl 2021-02-05). In
+Kraft seit 1. Juni 2022.
+30 Aufgehoben durch G vom 25. Oktober 2021 (OS 77, 239; ABl 2021-02-05).
+In Kraft seit 1. Juni 2022.
 
 10
