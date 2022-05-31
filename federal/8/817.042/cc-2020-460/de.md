@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/460"
 title: "Verordnung vom 27. Mai 2020 über den Vollzug der Lebensmittelgesetzgebung (LMVV)"
 short: "LMVV"
 lang: "de"
-version: "2022-01-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20220112/de/xml/fedlex-data-admin-ch-eli-cc-2020-460-20220112-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2020-460-20220601-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Vollzug der Lebensmittelgesetzgebung
 
 (LMVV)
 
-vom 27. Mai 2020 (Stand am 12. Januar 2022)
+vom 27. Mai 2020 (Stand am 1. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -135,11 +135,15 @@ Soweit dies zur Organisation der amtlichen Kontrollen erforderlich ist, können 
 
 ###### Art. 6 Gegenstände der amtlichen Kontrolle
 
+<sup>1</sup>
+
 Die zuständigen Vollzugsbehörden können die folgenden amtlichen Kontrollen durchführen:
 
 - a. Kontrollen von Lebensmitteln und Gebrauchsgegenständen auf allen Produktions-, Verarbeitungs-, Vertriebs- und Verwendungsstufen;
 - b. Kontrollen von Stoffen, Materialien oder anderen Gegenständen, die Auswirkungen auf die Merkmale von Lebensmitteln und Gebrauchsgegenständen haben können, sowie Überprüfung der Einhaltung der Anforderungen auf allen Produktions-, Verarbeitungs-, Vertriebs- und Verwendungsstufen;
 - c. Kontrollen der Tätigkeiten der Betriebe, einschliesslich Kontrollen der Gebäude, der Ausrüstung und der Transportmittel, des Betriebsgeländes und anderer Orte unter ihrer Verantwortung sowie ihrer Umgebung, einschliesslich der Kontrolle der diesbezüglichen Unterlagen.
+
+<sup>2</sup> Sie erfassen die Kontrollergebnisse regelmässig im Informationssystem für Resultate von Kontrollen und Untersuchungen nach der Verordnung vom 27. April 2022[^16] über Informationssysteme des BLV für die Lebensmittelkette. Das BLV bestimmt nach Absprache mit den kantonalen Vollzugsbehörden die Art der Datenerfassung.[^17]
 
 ###### Art. 7 Transparenz der amtlichen Kontrollen
 
@@ -153,7 +157,7 @@ Für die Erfüllung des Auftrags nach Absatz 1 liefern die Vollzugsbehörden dem
 - b. Art und Anzahl der festgestellten Verstösse;
 - c. Art und Anzahl der Fälle, in denen die zuständigen Behörden Massnahmen nach den Artikeln 34–37 LMG ergriffen haben.
 
-<sup>3</sup> Die Informationen nach Absatz 2 können mit dem Jahresbericht nach Artikel 20 MNKPV[^16] veröffentlicht werden.
+<sup>3</sup> Die Informationen nach Absatz 2 können mit dem Jahresbericht nach Artikel 20 MNKPV[^18] veröffentlicht werden.
 
 ###### Art. 8 Verwendung dokumentierter Kontrollverfahren
 
@@ -202,7 +206,7 @@ Gehört ein nicht sicheres Lebensmittel oder ein nicht sicherer Gebrauchsgegenst
 
 ###### Art. 11 Meldepflicht
 
-Die Behörden melden dem BLV umgehend die Beanstandungen sowie die ihnen nach Artikel 84 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^17] (LGV) gemeldeten Fälle, wenn:
+Die Behörden melden dem BLV umgehend die Beanstandungen sowie die ihnen nach Artikel 84 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^19] (LGV) gemeldeten Fälle, wenn:
 
 - a. die gesundheitsschädigenden Lebensmittel oder Gebrauchsgegenstände an eine unbestimmte Zahl von Konsumentinnen und Konsumenten abgegeben worden sind und die Bevölkerung mehrerer Kantone oder im Ausland dadurch gefährdet worden ist oder gefährdet werden könnte; oder
 - b. das Risiko einer Gesundheitsschädigung besteht.
@@ -241,7 +245,7 @@ Methoden und Techniken für amtliche Kontrollen können umfassen:
   - 3. der Reinigungs- und Pflegemittel und -verfahren,
   - 4. der Rückverfolgbarkeit, der Kennzeichnung, der Aufmachung, der Werbung sowie des einschlägigen Verpackungsmaterials, einschliesslich des Materials, das dazu bestimmt ist, mit Lebensmitteln in Berührung zu kommen (Lebensmittelkontaktmaterial);
 - c. Hygienekontrollen auf dem Gelände des Betriebs;
-- d. die Bewertung der Anforderungen und der Verfahren, die mit der Selbstkontrollpflicht nach dem 4. Kapitel der LGV[^18] verbunden sind, namentlich derjenigen, die im Rahmen der guten Herstellungspraxis, der guten Hygienepraxis und der guten landwirtschaftlichen Praxis angewandt werden, sowie der Verfahren, die auf den Grundsätzen der Gefahrenanalyse und Bestimmung kritischer Kontrollpunkte (HACCP[^19]-Grundsätze) beruhen;
+- d. die Bewertung der Anforderungen und der Verfahren, die mit der Selbstkontrollpflicht nach dem 4. Kapitel der LGV[^20] verbunden sind, namentlich derjenigen, die im Rahmen der guten Herstellungspraxis, der guten Hygienepraxis und der guten landwirtschaftlichen Praxis angewandt werden, sowie der Verfahren, die auf den Grundsätzen der Gefahrenanalyse und Bestimmung kritischer Kontrollpunkte (HACCP[^21]-Grundsätze) beruhen;
 - e. die Überprüfung der ordnungsgemässen Anwendung von Branchenleitlinien, wenn ein Lebensmittelbetrieb oder eine verantwortliche Person die Verfahren nach Artikel 80 LGV anwendet, die auf den HACCP-Grundsätzen beruhen, anstatt eigene spezifische Verfahren festzulegen;
 - f. die Prüfung von Dokumenten, Aufzeichnungen zur Rückverfolgbarkeit und anderen Aufzeichnungen, die möglicherweise wichtig sind, um die Einhaltung der Vorschriften der Lebensmittelgesetzgebung zu bewerten, einschliesslich der Begleitdokumente von Lebensmitteln sowie von allen ein- und ausgehenden Stoffen und Materialien;
 - g. Gespräche mit der Leitung und dem Personal des Betriebs;
@@ -291,13 +295,13 @@ Die kantonalen Behörden teilen den Betrieben mit der Bewilligung eine Bewilligu
 
 ###### Art. 19 Listen der gemeldeten und der bewilligten Betriebe
 
-<sup>1</sup> Die kantonalen Behörden führen Listen der nach den Artikeln 20 und 62 LGV[^20] gemeldeten sowie der nach Artikel 21 LGV bewilligten Betriebe und halten sie auf dem neuesten Stand.
+<sup>1</sup> Die kantonalen Behörden führen Listen der nach den Artikeln 20 und 62 LGV[^22] gemeldeten sowie der nach Artikel 21 LGV bewilligten Betriebe und halten sie auf dem neuesten Stand.
 
 <sup>2</sup> Die einem bewilligten Betrieb zugeteilte Nummer (Bewilligungsnummer) kann durch Codes ergänzt werden, die die Art der Erzeugnisse tierischer Herkunft bezeichnen.
 
 <sup>3</sup> Bei Grossbetrieben kann die Bewilligungsnummer durch Unternummern ergänzt werden, die Betriebseinheiten oder Gruppen von Betriebseinheiten bezeichnen, die Erzeugnisse tierischer Herkunft verkaufen oder herstellen.
 
-<sup>4</sup> Die kantonale Behörde gibt die Bewilligungsnummern einschliesslich ergänzender Codes und Unternummern in das Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes nach der Verordnung vom 6. Juni 2014[^21] über die Informationssysteme für den öffentlichen Veterinärdienst ein.
+<sup>4</sup> Die kantonale Behörde gibt die Bewilligungsnummern einschliesslich ergänzender Codes und Unternummern in das Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes nach der Verordnung vom 27. April 2022[^23] über Informationssysteme des BLV für die Lebensmittelkette ein.[^24]
 
 ### 4. Abschnitt: Zusätzliche Kontrolltätigkeiten bei Spielzeug
 
@@ -307,7 +311,7 @@ Die kantonalen Behörden teilen den Betrieben mit der Bewilligung eine Bewilligu
 
 <sup>2</sup> Sie können die Konformitätsbewertungsstelle anweisen, eine Baumusterprüfbescheinigung zu überprüfen.
 
-<sup>3</sup> Stellen die kantonalen Vollzugsbehörden fest, dass ein Spielzeug die allgemeinen Sicherheitsanforderungen nach Artikel 66 Absätze 1–3 LGV[^22] und die vom EDI gestützt auf Artikel 66 Absatz 4 Buchstabe b LGV festgelegten besonderen Sicherheitsanforderungen nicht erfüllt, so können sie die Konformitätsbewertungsstelle anweisen, die Baumusterprüfbescheinigung für dieses Spielzeug zurückzunehmen.
+<sup>3</sup> Stellen die kantonalen Vollzugsbehörden fest, dass ein Spielzeug die allgemeinen Sicherheitsanforderungen nach Artikel 66 Absätze 1–3 LGV[^25] und die vom EDI gestützt auf Artikel 66 Absatz 4 Buchstabe b LGV festgelegten besonderen Sicherheitsanforderungen nicht erfüllt, so können sie die Konformitätsbewertungsstelle anweisen, die Baumusterprüfbescheinigung für dieses Spielzeug zurückzunehmen.
 
 ###### Art. 21 Benachrichtigung der Konformitätsbewertungsstelle über angeordnete Massnahmen
 
@@ -331,7 +335,7 @@ Die kantonalen Vollzugsbehörden übermitteln dem BLV im Falle einer Beanstandun
 
 ###### Art. 23 Vollzugsbehörden
 
-<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^23] führt die amtlichen Kontrollen bei ein-, durch- oder ausgeführten Lebensmitteln, Gebrauchsgegenständen, Rohstoffen, Zwischenprodukten, Halbfabrikaten, Ausgangsprodukten und den zur Lebensmittelproduktion bestimmten Stoffen durch.
+<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^26] führt die amtlichen Kontrollen bei ein-, durch- oder ausgeführten Lebensmitteln, Gebrauchsgegenständen, Rohstoffen, Zwischenprodukten, Halbfabrikaten, Ausgangsprodukten und den zur Lebensmittelproduktion bestimmten Stoffen durch.
 
 <sup>2</sup> Es kann für ihre Tätigkeit die kantonalen Vollzugsbehörden beiziehen.
 
@@ -418,7 +422,7 @@ Werden beanstandete Waren zur näheren Prüfung an die kantonale Vollzugsbehörd
 
 ###### Art. 31 Fehlen von Begleitdokumenten
 
-<sup>1</sup> Das BAZG prüft bei der Zollveranlagung die nach Artikel 86 Absatz 2 LGV[^24] erforderlichen Begleitdokumente.
+<sup>1</sup> Das BAZG prüft bei der Zollveranlagung die nach Artikel 86 Absatz 2 LGV[^27] erforderlichen Begleitdokumente.
 
 <sup>2</sup> Sendungen, denen bei der Einfuhr die nach Artikel 86 Absatz 2 LGV erforderlichen Begleitdokumente fehlen, können entsprechend den Vorgaben nach Artikel 30 Absatz 1 Buchstabe c zurückgewiesen werden.
 
@@ -472,7 +476,7 @@ Sie können auf Anfrage die Bescheinigung nach Absatz 1 Buchstabe a oder b davon
 
 <sup>1</sup> Das BLV führt bei der Einfuhr und Durchfuhr im Luftverkehr über die Grenzkontrollstellen nach Anhang 1 für bestimmte Lebensmittel aus bestimmten Ländern und für zusammengesetzte Lebensmittel, die solche Lebensmittel enthalten, verstärkte Kontrollen nach den Vorgaben und Bedingungen in den Anhängen 2 und 3 durch.
 
-<sup>2</sup> Es entscheidet aufgrund der Voranmeldung mit dem GGED nach Artikel 90 LGV[^25] innerhalb von 24 Stunden, ob die verstärkte Kontrolle sich auf eine Dokumentenprüfung nach Artikel 38 Absatz 1 Buchstabe a beschränkt oder ob eine Prüfung nach Artikel 38 Absatz 1 Buchstabe b erfolgen muss. Der Entscheid wird der für die Sendung verantwortlichen Person umgehend mitgeteilt.
+<sup>2</sup> Es entscheidet aufgrund der Voranmeldung mit dem GGED nach Artikel 90 LGV[^28] innerhalb von 24 Stunden, ob die verstärkte Kontrolle sich auf eine Dokumentenprüfung nach Artikel 38 Absatz 1 Buchstabe a beschränkt oder ob eine Prüfung nach Artikel 38 Absatz 1 Buchstabe b erfolgen muss. Der Entscheid wird der für die Sendung verantwortlichen Person umgehend mitgeteilt.
 
 <sup>3</sup> Nicht der verstärkten Kontrollen unterworfen sind Warenmuster, Laborproben, Ausstellungsstücke und Sendungen für wissenschaftliche Zwecke, sofern das Bruttogewicht weniger als 30 kg beträgt.
 
@@ -490,7 +494,7 @@ Als verstärkte Kontrollen gelten folgende Kontrollen:
   - 1. die Prüfung der Übereinstimmung der Dokumente mit den Waren (Nämlichkeitskontrollen), und
   - 2. Warenuntersuchungen, einschliesslich Probenahme und Laboranalysen.
 
-<sup>2</sup> Das BLV beauftragt die für die Sendung verantwortliche Person, die Probe nach Absatz 1 Buchstabe b Ziffer 2 in einem nach der Norm «SN EN ISO/IEC 17025, 2018, Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»[^26], akkreditierten Laboratorium entsprechend dem Risiko und den analytischen Vorgaben nach den Anhängen 2 und 3 analysieren zu lassen.
+<sup>2</sup> Das BLV beauftragt die für die Sendung verantwortliche Person, die Probe nach Absatz 1 Buchstabe b Ziffer 2 in einem nach der Norm «SN EN ISO/IEC 17025, 2018, Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»[^29], akkreditierten Laboratorium entsprechend dem Risiko und den analytischen Vorgaben nach den Anhängen 2 und 3 analysieren zu lassen.
 
 <sup>3</sup> Die Ergebnisse von Warenuntersuchungen sind den Behörden so schnell wie möglich verfügbar zu machen.
 
@@ -560,11 +564,11 @@ Die Kantone betreiben oder beauftragen Laboratorien als amtliche Laboratorien, d
 - b. über eine ausreichende Zahl angemessen qualifizierter, geschulter und erfahrener Mitarbeiterinnen und Mitarbeiter verfügen;
 - c. gewährleisten, dass sie die ihnen als amtliche Laboratorien übertragenen Aufgaben unparteiisch wahrnehmen, und in Bezug auf die Ausübung ihrer Aufgaben als amtliche Laboratorien frei von jeglichem Interessenkonflikt sind;
 - d. die Ergebnisse der Analysen, Tests oder Diagnosen von den Proben, die im Zuge amtlicher Kontrollen und anderer amtlicher Tätigkeiten entnommen wurden, innerhalb einer angemessenen Frist liefern können; und
-- e. nach der Norm «SN EN ISO/IEC 17025, 2018, Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»[^27] arbeiten und von der Schweizerischen Akkreditierungsstelle nach dieser Norm akkreditiert sind.
+- e. nach der Norm «SN EN ISO/IEC 17025, 2018, Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»[^30] arbeiten und von der Schweizerischen Akkreditierungsstelle nach dieser Norm akkreditiert sind.
 
 <sup>2</sup> Der Umfang der Akkreditierung eines amtlichen Laboratoriums nach Absatz 1 Buchstabe e muss sich auf diejenigen Methoden für Laboranalysen, -tests oder ‑diagnosen erstrecken, die von dem Laboratorium für Analysen, Tests oder Diagnosen verwendet werden, wenn es als amtliches Laboratorium tätig ist. Sie kann eine oder mehrere einzelne Methoden für Laboranalysen, -tests oder -diagnosen oder Methodengruppen umfassen.
 
-<sup>3</sup> Die Akkreditierung und die Bewertung von Prüflaboratorien richtet sich nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^28].
+<sup>3</sup> Die Akkreditierung und die Bewertung von Prüflaboratorien richtet sich nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^31].
 
 ###### Art. 45 Beteiligung an Laborvergleichstests oder Eignungstests
 
@@ -576,7 +580,7 @@ Auf Verlangen des nationalen Referenzlaboratoriums beteiligen sich die amtlichen
 
 <sup>1</sup> Die Methoden, die für Probenahmen, Analysen, Tests und Diagnosen der amtlichen Kontrolle verbindlich sind, sind in Anhang 5 festgelegt.
 
-<sup>2</sup> Ist keine bestimmte Methode festgelegt, so verwenden die amtlichen Laboratorien im Rahmen amtlicher Untersuchungen die einschlägigen Methoden, die von international anerkannten Organisationen wie der *International Organization for Standardization* (ISO)[^29] oder dem *Codex Alimentarius*[^30] veröffentlicht beziehungsweise übernommen werden.
+<sup>2</sup> Ist keine bestimmte Methode festgelegt, so verwenden die amtlichen Laboratorien im Rahmen amtlicher Untersuchungen die einschlägigen Methoden, die von international anerkannten Organisationen wie der *International Organization for Standardization* (ISO)[^32] oder dem *Codex Alimentarius*[^33] veröffentlicht beziehungsweise übernommen werden.
 
 <sup>3</sup>
 
@@ -716,7 +720,7 @@ Die Vollzugsbehörde informiert das Laboratorium über alle Umstände, die für 
 
 <sup>2</sup> Es kann einem nationalen Referenzlaboratorium jederzeit seine Funktion entziehen, wenn dieses eine oder mehrere Aufgaben, Anforderungen oder Pflichten nicht mehr erfüllt.
 
-<sup>3</sup> Es veröffentlicht die Liste der nationalen Referenzlaboratorien im Internet.[^31]
+<sup>3</sup> Es veröffentlicht die Liste der nationalen Referenzlaboratorien im Internet.[^34]
 
 ###### Art. 60 Anforderungen an nationale Referenzlaboratorien
 
@@ -761,7 +765,7 @@ Die nationalen Referenzlaboratorien müssen:
 
 <sup>4</sup> Das BLV und die Oberzolldirektion führen gemeinsam Schulungen für die mit der Kontrolle an der Grenze betrauten Personen durch. Sie sorgen dafür, dass der in diesen Schulungen vermittelte Stoff jeweils dem neuesten Stand von Technik und Wissenschaft entspricht.
 
-<sup>5</sup> Personen, die Zerlegebetriebe mit einer Bewilligung nach Artikel 21 LGV[^32] kontrollieren, müssen über ein Fähigkeitszeugnis als amtliche Tierärztin oder amtlicher Tierarzt nach der Verordnung vom 16. November 2011[^33] über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen verfügen.
+<sup>5</sup> Personen, die Zerlegebetriebe mit einer Bewilligung nach Artikel 21 LGV[^35] kontrollieren, müssen über ein Fähigkeitszeugnis als amtliche Tierärztin oder amtlicher Tierarzt nach der Verordnung vom 16. November 2011[^36] über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen verfügen.
 
 ###### Art. 63 Finanzierung
 
@@ -788,7 +792,7 @@ Wer eine der folgenden Funktionen ausüben will, muss über die entsprechende ab
 
 <sup>1</sup> Es wird eine Prüfungskommission für die amtliche Lebensmittelkontrolle (PK) eingesetzt.
 
-<sup>2</sup> Die PK ist eine ausserparlamentarische Kommission nach der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^34] (RVOV).
+<sup>2</sup> Die PK ist eine ausserparlamentarische Kommission nach der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^37] (RVOV).
 
 ###### Art. 66 Aufgaben und Befugnisse
 
@@ -946,7 +950,7 @@ Sie umfasst die folgenden Bereiche:
 - b. Lebensmittelmikrobiologie, Lebensmittel- und Betriebshygiene;
 - c. Warenkunde und Lebensmitteltechnologie;
 - d. Kennzeichnungen und Anpreisungen von Lebensmitteln und Gebrauchsgegenständen;
-- e. Beurteilung der Selbstkontrolle unter Einschluss der guten Verfahrenspraxis sowie der HACCP-Grundsätze gemäss *Codex Alimentarius*[^35];
+- e. Beurteilung der Selbstkontrolle unter Einschluss der guten Verfahrenspraxis sowie der HACCP-Grundsätze gemäss *Codex Alimentarius*[^38];
 - f. Betriebsinspektionen, Schulung für den Aussendienst, amtliche Probenahme;
 - g. Grundlagen der Analytik.
 
@@ -954,7 +958,7 @@ Sie umfasst die folgenden Bereiche:
 
 <sup>4</sup> Die Anmeldung für die Ausbildung ist ans BLV zu richten.
 
-<sup>5</sup> Die Gebühren für die Ausbildung richten sich nach Anhang 4 Ziffer 4.1.[^36]
+<sup>5</sup> Die Gebühren für die Ausbildung richten sich nach Anhang 4 Ziffer 4.1.[^39]
 
 ### 3. Abschnitt: Prüfung und Diplom
 
@@ -1066,9 +1070,9 @@ Die Tätigkeit als Kantonschemikerin oder Kantonschemiker setzt voraus:
 Der Nachweis der theoretischen Vorbildung kann erbracht werden durch:
 
 - a. ein Bachelor of Science im naturwissenschaftlichen Bereich; oder
-- b. ein Diplom nach dem Medizinalberufegesetz vom 23. Juni 2006[^37].
+- b. ein Diplom nach dem Medizinalberufegesetz vom 23. Juni 2006[^40].
 
-<sup>2</sup> Das Diplom nach Absatz 1 Buchstabe a muss von einer Hochschule nach Artikel 2 Absatz 2 des Hochschulförderungs- und -koordinationsgesetzes vom 30. September 2011[^38] oder von einer staatlich anerkannten oder akkreditierten ausländischen Hochschule stammen.
+<sup>2</sup> Das Diplom nach Absatz 1 Buchstabe a muss von einer Hochschule nach Artikel 2 Absatz 2 des Hochschulförderungs- und -koordinationsgesetzes vom 30. September 2011[^41] oder von einer staatlich anerkannten oder akkreditierten ausländischen Hochschule stammen.
 
 <sup>3</sup> In Ausnahmefällen kann der Nachweis der theoretischen Vorbildung auch durch andere Bachelor-Studienabschlüsse erbracht werden. Über die Anerkennung entscheidet das BLV auf Antrag der PK.
 
@@ -1230,7 +1234,7 @@ Das BLV, das BAZG und die kantonalen Vollzugsbehörden tauschen Personendaten au
 
 Zur Umsetzung der durch die Lebensmittelgesetzgebung vorgegebenen Ziele melden die kantonalen Vollzugsbehörden dem Bundesamt für Landwirtschaft die Täuschungsfälle betreffend:
 
-- a. die geschützten Kennzeichnungen von landwirtschaftlichen Erzeugnissen und deren Verarbeitungsprodukten nach den Artikeln 14–16a und 63 des Landwirtschaftsgesetzes vom 29. April 1998[^39] (LwG);
+- a. die geschützten Kennzeichnungen von landwirtschaftlichen Erzeugnissen und deren Verarbeitungsprodukten nach den Artikeln 14–16a und 63 des Landwirtschaftsgesetzes vom 29. April 1998[^42] (LwG);
 - b. die Kennzeichnung von landwirtschaftlichen Erzeugnissen, die nach einem völkerrechtlichen Vertrag mit der Schweiz geschützt sind;
 - c. die Deklaration von in der Schweiz verbotenen Produktionsmethoden nach Artikel 18 LwG.
 
@@ -1254,7 +1258,7 @@ Die Bundesbehörden, die kantonalen Vollzugsbehörden und die Dritten tauschen P
 - b. ein Betrieb die Anforderungen der Lebensmittelgesetzgebung nicht einhält;
 - c.
   bei den folgenden Kennzeichnungen oder Deklarationen den Anforderungen der entsprechenden Verordnungen oder des entsprechenden völkerrechtlichen Vertrags nicht entsprochen wird:
-  - 1. bei eine geschützten Kennzeichnung von landwirtschaftlichen Erzeugnissen und deren Verarbeitungsprodukten nach den Artikeln 14–16a und 63 LwG[^40],
+  - 1. bei eine geschützten Kennzeichnung von landwirtschaftlichen Erzeugnissen und deren Verarbeitungsprodukten nach den Artikeln 14–16a und 63 LwG[^43],
   - 2. bei einer Kennzeichnung betreffend landwirtschaftliche Erzeugnisse, die nach einem völkerrechtlichen Vertrag mit der Schweiz geschützt ist,
   - 3. bei der Deklaration von in der Schweiz verbotenen Produktions-methoden nach Artikel 18 LwG.
 
@@ -1281,7 +1285,7 @@ Das BLV tauscht mit den zuständigen Behörden anderer Länder oder mit internat
 
 <sup>2</sup> Die Personendaten werden nach zehn Jahren vernichtet, sofern sie nicht mehr zur Erfüllung der gesetzlichen Aufgaben benötigt werden. In jedem Fall werden sie spätestens dreissig Jahre nach ihrer Erhebung vernichtet oder anonymisiert.
 
-<sup>3</sup> Das Archivierungsgesetz vom 26. Juni 1998[^41] sowie die kantonalen Gesetzgebungen über die Archivierung bleiben vorbehalten.
+<sup>3</sup> Das Archivierungsgesetz vom 26. Juni 1998[^44] sowie die kantonalen Gesetzgebungen über die Archivierung bleiben vorbehalten.
 
 ## 2. Kapitel: Bearbeitung von Daten zu Risikoanalysezwecken
 
@@ -1325,7 +1329,7 @@ Die zu Risikoanalysezwecken bearbeiteten anonymisierten Daten dürfen während u
 
 <sup>3</sup> Die Bundesbehörden sowie die Behörden der Kantone und der Gemeinden, sofern sie Gegenrecht halten, müssen keine Gebühren bezahlen, wenn sie Dienstleistungen für sich selbst in Anspruch nehmen.
 
-<sup>4</sup> Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^42].
+<sup>4</sup> Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^45].
 
 ###### Art. 109 Gebührenbemessung
 
@@ -1333,9 +1337,9 @@ Die Gebühren für amtliche Kontrollen und Dienstleistungen sowie für verstärk
 
 ###### Art. 110 Auslagen
 
-Als Auslagen gelten die Kosten, die für die einzelnen Kontrollen oder Dienstleistungen zusätzlich anfallen. Es sind dies über die Kosten nach Artikel 6 Absatz 2 der Allgemeinen Gebührenverordnung vom 8. September 2004[^43] hinaus namentlich:
+Als Auslagen gelten die Kosten, die für die einzelnen Kontrollen oder Dienstleistungen zusätzlich anfallen. Es sind dies über die Kosten nach Artikel 6 Absatz 2 der Allgemeinen Gebührenverordnung vom 8. September 2004[^46] hinaus namentlich:
 
-- a. Honorare nach den Artikeln 8*l–*8*t* RVOV[^44];
+- a. Honorare nach den Artikeln 8*l–*8*t* RVOV[^47];
 - b. Kosten, die durch Beweiserhebung oder besondere Prüfungen verursacht werden.
 
 ###### Art. 111 Inkasso
@@ -1360,7 +1364,7 @@ Sie erheben Gebühren bis zu folgenden Höchstbeträgen:
 
 <sup>4</sup> In besonders leichten Fällen von Beanstandungen wird auf das Erheben der Gebühr verzichtet.
 
-<sup>5</sup> Für die amtliche Kontrolle von Zerlegebetrieben, die einer Bewilligung nach Artikel 21 LGV[^45] bedürfen, erheben die Kantone in jedem Fall Gebühren. Diese werden nach dem Grundsatz von Absatz 3 bemessen.
+<sup>5</sup> Für die amtliche Kontrolle von Zerlegebetrieben, die einer Bewilligung nach Artikel 21 LGV[^48] bedürfen, erheben die Kantone in jedem Fall Gebühren. Diese werden nach dem Grundsatz von Absatz 3 bemessen.
 
 <sup>6</sup> Für besondere Dienstleistungen und Kontrollen, die auf Antrag durchgeführt werden und die mit einem Aufwand verbunden sind, der über die übliche Kontrolltätigkeit hinausgeht, werden die Gebühren nach dem Grundsatz von Absatz 3 bemessen.
 
@@ -1388,13 +1392,13 @@ Das BLV ist die zuständige Behörde für die Erteilung von Bewilligungen an aus
 
 ###### Art. 116 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 16. Dezember 2016[^46] über den Vollzug der Lebensmittelgesetzgebung wird aufgehoben.
+Die Verordnung vom 16. Dezember 2016[^49] über den Vollzug der Lebensmittelgesetzgebung wird aufgehoben.
 
 ###### Art. 117 Änderung anderer Erlasse
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^47]
+…[^50]
 
 ###### Art. 118 Übergangsbestimmungen
 
@@ -1409,7 +1413,7 @@ In Ausnahmefällen darf die Tätigkeit als Lebensmittelinspektorin oder Lebensmi
 - a. Die Person erreicht das ordentliche Pensionsalter spätestens am 30. Juni 2030.
 - b. Die Person ist mindestens seit dem 1. Juli 2010 beruflich im Vollzug der Lebensmittelgesetzgebung tätig.
 
-###### Art. 118a[^48] Übergangsbestimmung zur Änderung vom 10. Januar 2022
+###### Art. 118a[^51] Übergangsbestimmung zur Änderung vom 10. Januar 2022
 
 Sendungen mit den nachfolgenden Lebensmitteln, die zum Zeitpunkt des Inkrafttretens der Änderung vom 10. Januar 2022 bereits versendet wurden, dürfen bis zum 26. Januar 2022 ohne amtliche Bescheinigung sowie ohne Ergebnisse von Probenahmen und Analysen eingeführt werden:
 
@@ -1436,7 +1440,7 @@ Anhang 2
 
 # Lebensmittel nicht tierischer Herkunft aus bestimmten Ländern, die vorübergehend verstärkten amtlichen Kontrollen nach den Artikeln 37−43 unterliegen
 
-- 1. Sämtliche Lebensmittel, die in Anhang I der Durchführungsverordnung (EU 2019/1793[^49] aufgeführt sind.
+- 1. Sämtliche Lebensmittel, die in Anhang I der Durchführungsverordnung (EU 2019/1793[^52] aufgeführt sind.
 - 2. Probenahme und Analytik richtet sich nach Anhang III der Durchführungsverordnung, falls in Anhang I der Durchführungsverordnung darauf verwiesen wird.
 
 Anhang 3
@@ -1445,7 +1449,7 @@ Anhang 3
 
 # Lebensmittel nicht tierischer Herkunft aus bestimmten Ländern, deren Einfuhr wegen des Risikos einer Kontamination durch Mykotoxine, Pestizidrückstände oder einer mikrobiellen Kontamination den verstärkten Kontrollen mit zusätzlichen Bedingungen nach den Artikeln 37−43 unterliegt
 
-- 1. Sämtliche Lebensmittel, die in Anhang II, Tabelle 1 der Durchführungsverordnung (EU) 2019/1793[^50] aufgeführt sind mit Ausnahme von Guarkernmehl aus Indien.
+- 1. Sämtliche Lebensmittel, die in Anhang II, Tabelle 1 der Durchführungsverordnung (EU) 2019/1793[^53] aufgeführt sind mit Ausnahme von Guarkernmehl aus Indien.
 - 2. Zusammengesetzte Lebensmittel nach Anhang II, Tabelle 2 der Durchführungsverordnung, die wegen des Risikos einer Kontamination durch Mykotoxine in Anhang II, Tabelle 1 gelistet sind und mehr als 20 % des betroffenen Lebensmittels in Tabelle 1 enthalten.
 - 3. Probenahme und Analytik richten sich nach Anhang III der Durchführungsverordnung, falls in Anhang II der Durchführungsverordnung darauf verwiesen wird.
 
@@ -1469,7 +1473,7 @@ Anhang 4
 
 |  | Franken |  |  |
 |---|---|---|---|
-| 2.1 | Bewilligungen nach den Artikeln 17, 29, 31, 35, 38 und 50 LGV[^51] |  | 200–50 000 |
+| 2.1 | Bewilligungen nach den Artikeln 17, 29, 31, 35, 38 und 50 LGV[^54] |  | 200–50 000 |
 | 2.2 | Bewilligungen nach den Bestimmungen des EDI über neuartige Lebensmittel |  | 200–50 000 |
 
 ## 3. Prüfungen
@@ -1505,16 +1509,16 @@ Anhang 5
 
 | Analyt (e) | Produkt | Methode |
 |---|---|---|
-| Nitrat | Alle Lebensmittel | Gemäss Anhang Verordnung (EG) Nr. 1882/2006 der Kommission vom 19. Dezember 2006[^52] |
-| Mykotoxine | Alle Lebensmittel | Gemäss Anhänge I und II der Verordnung (EG) 401/2006 der Kommission vom 23. Februar 2006[^53] |
-| Arsen (anorganisch), Blei, Cadmium, Quecksilber und Zinn (anorganisch) | Alle Lebensmittel | Gemäss Anhang der Verordnung (EG) Nr. 333/2007 der Kommission vom 28. März 2007[^54] |
+| Nitrat | Alle Lebensmittel | Gemäss Anhang Verordnung (EG) Nr. 1882/2006 der Kommission vom 19. Dezember 2006[^55] |
+| Mykotoxine | Alle Lebensmittel | Gemäss Anhänge I und II der Verordnung (EG) 401/2006 der Kommission vom 23. Februar 2006[^56] |
+| Arsen (anorganisch), Blei, Cadmium, Quecksilber und Zinn (anorganisch) | Alle Lebensmittel | Gemäss Anhang der Verordnung (EG) Nr. 333/2007 der Kommission vom 28. März 2007[^57] |
 | 3-Monochlorpropan-1,2-diol und Glycidylfettsäureester | Alle Lebensmittel | Gemäss Anhang der Verordnung (EG) Nr. 333/2007 der Kommission vom 28. März 2007 |
-| Dioxine und PCB | Alle Lebensmittel | Gemäss Anhänge I−IV der Verordnung (EU) 2017/644 der Kommission vom 5. April 2017[^55] |
+| Dioxine und PCB | Alle Lebensmittel | Gemäss Anhänge I−IV der Verordnung (EU) 2017/644 der Kommission vom 5. April 2017[^58] |
 | Polyzyklische aromatische Kohlenwasserstoffe | Alle Lebensmittel | Gemäss Anhang der Verordnung (EG) Nr. 333/2007 der Kommission vom 28. März 2007 |
-| Erucasäure | Alle Lebensmittel | Gemäss Anhang der Verordnung (EU) 2015/705 der Kommission vom 30. April 2015[^56] |
+| Erucasäure | Alle Lebensmittel | Gemäss Anhang der Verordnung (EU) 2015/705 der Kommission vom 30. April 2015[^59] |
 | Atropin und Scopolamin | Alle Lebensmittel | Gemäss Anhang I Teil J der Verordnung (EG) Nr. 401/2006 der Kommission vom 23. Februar 2006 |
-| Mikrobielle Toxine gemäss Anhang 9 der VHK | Alle Lebensmittel | Gemäss Anhang III der Verordnung (EG) Nr. 2074/2005 der Kommission vom 5. Dezember 2005[^57] |
-| Verschiedene Kontaminanten | Gelatine und Kollagen | Gemäss dem Europäischen Arzneibuch *Pharmacopoea Europaea*, 10. Ausgabe (Ph. Eur. 10), vom November 2018[^58] |
+| Mikrobielle Toxine gemäss Anhang 9 der VHK | Alle Lebensmittel | Gemäss Anhang III der Verordnung (EG) Nr. 2074/2005 der Kommission vom 5. Dezember 2005[^60] |
+| Verschiedene Kontaminanten | Gelatine und Kollagen | Gemäss dem Europäischen Arzneibuch *Pharmacopoea Europaea*, 10. Ausgabe (Ph. Eur. 10), vom November 2018[^61] |
 
 Anhang 6
 
@@ -1537,7 +1541,7 @@ Anhang 6
   - k. Linearität;
   - l. Messunsicherheit;
   - m. sonstige nach Bedarf ausgewählte Kriterien.
-- 2. Die Präzisionswerte nach Ziffer 1 Buchstabe e werden entweder aus einem Ringversuch bestimmt, der nach einem international anerkannten Protokoll für Ringversuche durchgeführt wurde (z. B. «ISO 5725, Anwendung der Statistik, Genauigkeit (Richtigkeit und Präzision) der Messverfahren und Ergebnisse»)[^59] oder − soweit Leistungskriterien für Analyseverfahren festgelegt wurden − durch Tests zur Feststellung der Einhaltung dieser Kriterien.
+- 2. Die Präzisionswerte nach Ziffer 1 Buchstabe e werden entweder aus einem Ringversuch bestimmt, der nach einem international anerkannten Protokoll für Ringversuche durchgeführt wurde (z. B. «ISO 5725, Anwendung der Statistik, Genauigkeit (Richtigkeit und Präzision) der Messverfahren und Ergebnisse»)[^62] oder − soweit Leistungskriterien für Analyseverfahren festgelegt wurden − durch Tests zur Feststellung der Einhaltung dieser Kriterien.
 - 3. Die Wiederholbarkeits- und Reproduzierbarkeitswerte nach Ziffer 1 Buchstaben f und g sind in international anerkannter Form anzugeben (z. B. 95 % Konfidenzbereiche nach der Norm «ISO 5725, Anwendung der Statistik, Genauigkeit (Richtigkeit und Präzision) der Messverfahren und Ergebnisse»).
 - 4. Die Ergebnisse aus dem Ringversuch werden veröffentlicht oder frei zur Verfügung gestellt.
 - 5. Analysemethoden, die sich einheitlich auf verschiedene Produktgruppen anwenden lassen, sind gegenüber Methoden zu bevorzugen, die nur bei einzelnen Produkten anwendbar sind.
@@ -1582,7 +1586,7 @@ Anhang 8
 - 2. Koordination der Tätigkeiten der amtlichen Laboratorien mit dem Ziel, die Methoden für Laboranalysen, -tests oder -diagnosen und ihre Verwendung zu harmonisieren und zu verbessern;
 - 3. gegebenenfalls Organisation von Laborvergleichstests oder Eignungsprüfungen zwischen amtlichen Laboratorien, Ergreifen angemessener Folgemassnahmen nach solchen Tests sowie Information des BLV über die Ergebnisse solcher Tests und Folgemassnahmen;
 - 4. Gewährleistung der Weiterleitung der vom Referenzlaboratorium der Europäischen Union bereitgestellten Information an das BLV und die amtlichen Laboratorien;
-- 5. wissenschaftliche und technische Unterstützung des BLV innerhalb des Aufgabenbereichs bei der Umsetzung des nationalen Kontrollplans und der nach Artikel 18 MNKPV[^60] angenommenen koordinierten Kontrollprogramme;
+- 5. wissenschaftliche und technische Unterstützung des BLV innerhalb des Aufgabenbereichs bei der Umsetzung des nationalen Kontrollplans und der nach Artikel 18 MNKPV[^63] angenommenen koordinierten Kontrollprogramme;
 - 6. gegebenenfalls Validierung der Reagenzien und der Reagenzienchargen sowie Führung und Aktualisierung der Listen der verfügbaren Referenzsubstanzen und Reagenzien sowie der Herstellerinnen und Lieferantinnen solcher Substanzen und Reagenzien;
 - 7. Durchführung von Erfahrungsaustauschsitzungen sowie erforderlichenfalls Schulungen für das Personal der amtlichen Laboratorien;
 - 8. gegebenenfalls Unterstützung des BLV bei der Diagnostizierung der Ausbrüche von durch Lebensmittel übertragenen Krankheiten und Zoonosen sowie im Falle nicht vorschriftsmässiger Sendungen durch Untersuchung von Erregerisolaten zur Diagnosebestätigung, zur Charakterisierung und taxonomischen Einordnung.
@@ -1617,48 +1621,51 @@ Anhang 9
 [^13]: SR 631.0
 [^14]: SR 817.032
 [^15]: SR 172.021
-[^16]: SR 817.032
-[^17]: SR 817.02
-[^18]: SR 817.02
-[^19]: Hazard analysis critical control points
+[^16]: SR 916.408
+[^17]: Eingefügt durch Anhang 4 Ziff. II 5 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^18]: SR 817.032
+[^19]: SR 817.02
 [^20]: SR 817.02
-[^21]: SR 916.408
+[^21]: Hazard analysis critical control points
 [^22]: SR 817.02
-[^23]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^24]: SR 817.02
+[^23]: SR 916.408
+[^24]: Fassung gemäss Anhang 4 Ziff. II 5 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
 [^25]: SR 817.02
-[^26]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^27]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8400 Winterthur, www.snv.ch.
-[^28]: SR 946.512
-[^29]: www.iso.org
-[^30]: www.fao.org/fao-who-codexalimentarius > Codex Texts > Codes of Practice > CXC 1-1969 General Principles of Food Hygiene, zuletzt geändert 2003 (nur auf Englisch, Französisch, Spanisch, Arabisch und Chinesisch verfügbar).
-[^31]: www.blv.admin.ch > Lebensmittel und Ernährung > Rechts-und Vollzugsgrundlagen > Hilfsmittel und Vollzugsgrundlagen > Untersuchung von Lebensmitteln und Gebrauchsgegenständen > Liste der Referenzlaboratorien in der Schweiz
-[^32]: SR 817.02
-[^33]: SR 916.402
-[^34]: SR 172.010.1
-[^35]: www.fao.org/ fao-who-codexalimentarius > Codex Texts > Codes of Practice > CXC 1-1969 General Principles of Food Hygiene, zuletzt geändert 2003 (nur auf Englisch, Französisch, Spanisch, Arabisch und Chinesisch verfügbar).
-[^36]: Die Berichtigung vom 14. Juli 2020 betrifft nur den italienischen Text (AS 2020 2907).
-[^37]: SR 811.11
-[^38]: SR 414.20
-[^39]: SR 910.1
-[^40]: SR 910.1
-[^41]: SR 152.1
-[^42]: SR 172.041.1
-[^43]: SR 172.041.1
-[^44]: SR 172.010.1
-[^45]: SR 817.02
-[^46]: [AS 2017 359, 2018 1251]
-[^47]: Die Änderungen können unter AS 2020 2465 konsultiert werden.
-[^48]: Eingefügt durch Ziff. I der V des BLV vom 10. Jan. 2022, in Kraft seit 12. Jan. 2022 (AS 2022 4).
-[^49]: Durchführungsverordnung (EU) 2019/1793 vom 22. Oktober 2019 über die vorübergehende Verstärkung der amtlichen Kontrollen und über Sofortmassnahmen beim Eingang bestimmter Waren aus bestimmten Drittländern in die Union zur Durchführung der Verordnungen (EU) 2017/625 und (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 669/2009, (EU) Nr. 884/2014, (EU) 2015/175, (EU) 2017/186 und (EU) 2018/1660 der Kommission, Abl. L 277 vom 29.10.2019, S. 89; zuletzt geändert durch die Durchführungsverordnung (EU) 2021/2246, ABl. L 453 vom 17.12.2021, S. 5.
-[^50]: Siehe Fussnote zu Anhang 2.
-[^51]: SR 817.02
-[^52]: Verordnung (EG) Nr. 1882/2006 der Kommission vom 19. Dezember 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Nitratgehalts von bestimmten Lebensmitteln, ABl. L 364 vom 20.12.2006, S. 25.
-[^53]: Verordnung (EG) Nr. 401/2006 der Kommission vom 23. Februar 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Mykotoxingehalts von Lebensmitteln, L 70 vom 9.3.2006, S. 12, zuletzt geändert durch die Verordnung (EU) Nr. 519/2014 ABl. L 147 vom 17.5.2014, S. 29.
-[^54]: Verordnung (EG) Nr. 333/2007 der Kommission vom 28. März 2007 zur Festlegung der Probenahme- und Analysemethoden für die amtliche Kontrolle des Gehalts an Blei, Cadmium, Quecksilber, anorganischem Zinn, 3-MCPD und Benzo(a)pyren in Lebensmitteln, ABl. L 88 vom 29.3.2007, S. 29, zuletzt geändert durch die Verordnung (EU) 2016/582, ABl. L 101 vom 16.4.2016, S. 3.
-[^55]: Verordnung (EU) 2017/644 der Kommission vom 5. April 2017 zur Festlegung der Probenahmeverfahren und Analysemethoden für die Kontrolle der Gehalte an Dioxinen, dioxinähnlichen PCB und nicht dioxinähnlichen PCB in bestimmten Lebensmitteln sowie zur Aufhebung der Verordnung (EU) Nr. 589/2014, ABl. L 92 vom 6.4.2017, S. 9.
-[^56]: Verordnung (EU) 2015/705 der Kommission vom 30. April 2015 zur Festlegung von Probenahmeverfahren und Leistungskriterien für die Analysemethoden, die für die amtliche Kontrolle des Erucasäuregehalts in Lebensmitteln verwendet werden, und zur Aufhebung der Richtlinie 80/891/EWG der Kommission, ABl. L 113 vom 1.5.2015, S. 29.
-[^57]: Verordnung (EG) Nr. 2074/2005 der Kommission vom 5. Dezember 2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates fallende Erzeugnisse und für die in den Verordnungen (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates vorgesehenen amtlichen Kontrollen, zur Abweichung von der Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und des Rates und zur Änderung der Verordnungen (EG) Nr. 853/2004 und (EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005, S. 27, zuletzt geändert durch Durchführungsverordnung (EU) 2019/1139, ABl. L 180 vom 4.7.2019, S. 12.
-[^58]: Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben. Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch, zu den in der Gebührenverordnung Publikationen vom 19. Nov. 2014 (GebV-Publ; SR 172.041.11) vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts (Swissmedic) bezogen werden.
-[^59]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch».
-[^60]: SR 817.032
+[^26]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^27]: SR 817.02
+[^28]: SR 817.02
+[^29]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^30]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8400 Winterthur, www.snv.ch.
+[^31]: SR 946.512
+[^32]: www.iso.org
+[^33]: www.fao.org/fao-who-codexalimentarius > Codex Texts > Codes of Practice > CXC 1-1969 General Principles of Food Hygiene, zuletzt geändert 2003 (nur auf Englisch, Französisch, Spanisch, Arabisch und Chinesisch verfügbar).
+[^34]: www.blv.admin.ch > Lebensmittel und Ernährung > Rechts-und Vollzugsgrundlagen > Hilfsmittel und Vollzugsgrundlagen > Untersuchung von Lebensmitteln und Gebrauchsgegenständen > Liste der Referenzlaboratorien in der Schweiz
+[^35]: SR 817.02
+[^36]: SR 916.402
+[^37]: SR 172.010.1
+[^38]: www.fao.org/ fao-who-codexalimentarius > Codex Texts > Codes of Practice > CXC 1-1969 General Principles of Food Hygiene, zuletzt geändert 2003 (nur auf Englisch, Französisch, Spanisch, Arabisch und Chinesisch verfügbar).
+[^39]: Die Berichtigung vom 14. Juli 2020 betrifft nur den italienischen Text (AS 2020 2907).
+[^40]: SR 811.11
+[^41]: SR 414.20
+[^42]: SR 910.1
+[^43]: SR 910.1
+[^44]: SR 152.1
+[^45]: SR 172.041.1
+[^46]: SR 172.041.1
+[^47]: SR 172.010.1
+[^48]: SR 817.02
+[^49]: [AS 2017 359; 2018 1251]
+[^50]: Die Änderungen können unter AS 2020 2465 konsultiert werden.
+[^51]: Eingefügt durch Ziff. I der V des BLV vom 10. Jan. 2022, in Kraft seit 12. Jan. 2022 (AS 2022 4).
+[^52]: Durchführungsverordnung (EU) 2019/1793 vom 22. Oktober 2019 über die vorübergehende Verstärkung der amtlichen Kontrollen und über Sofortmassnahmen beim Eingang bestimmter Waren aus bestimmten Drittländern in die Union zur Durchführung der Verordnungen (EU) 2017/625 und (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 669/2009, (EU) Nr. 884/2014, (EU) 2015/175, (EU) 2017/186 und (EU) 2018/1660 der Kommission, Abl. L 277 vom 29.10.2019, S. 89; zuletzt geändert durch die Durchführungsverordnung (EU) 2021/2246, ABl. L 453 vom 17.12.2021, S. 5.
+[^53]: Siehe Fussnote zu Anhang 2.
+[^54]: SR 817.02
+[^55]: Verordnung (EG) Nr. 1882/2006 der Kommission vom 19. Dezember 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Nitratgehalts von bestimmten Lebensmitteln, ABl. L 364 vom 20.12.2006, S. 25.
+[^56]: Verordnung (EG) Nr. 401/2006 der Kommission vom 23. Februar 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Mykotoxingehalts von Lebensmitteln, L 70 vom 9.3.2006, S. 12, zuletzt geändert durch die Verordnung (EU) Nr. 519/2014 ABl. L 147 vom 17.5.2014, S. 29.
+[^57]: Verordnung (EG) Nr. 333/2007 der Kommission vom 28. März 2007 zur Festlegung der Probenahme- und Analysemethoden für die amtliche Kontrolle des Gehalts an Blei, Cadmium, Quecksilber, anorganischem Zinn, 3-MCPD und Benzo(a)pyren in Lebensmitteln, ABl. L 88 vom 29.3.2007, S. 29, zuletzt geändert durch die Verordnung (EU) 2016/582, ABl. L 101 vom 16.4.2016, S. 3.
+[^58]: Verordnung (EU) 2017/644 der Kommission vom 5. April 2017 zur Festlegung der Probenahmeverfahren und Analysemethoden für die Kontrolle der Gehalte an Dioxinen, dioxinähnlichen PCB und nicht dioxinähnlichen PCB in bestimmten Lebensmitteln sowie zur Aufhebung der Verordnung (EU) Nr. 589/2014, ABl. L 92 vom 6.4.2017, S. 9.
+[^59]: Verordnung (EU) 2015/705 der Kommission vom 30. April 2015 zur Festlegung von Probenahmeverfahren und Leistungskriterien für die Analysemethoden, die für die amtliche Kontrolle des Erucasäuregehalts in Lebensmitteln verwendet werden, und zur Aufhebung der Richtlinie 80/891/EWG der Kommission, ABl. L 113 vom 1.5.2015, S. 29.
+[^60]: Verordnung (EG) Nr. 2074/2005 der Kommission vom 5. Dezember 2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates fallende Erzeugnisse und für die in den Verordnungen (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates vorgesehenen amtlichen Kontrollen, zur Abweichung von der Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und des Rates und zur Änderung der Verordnungen (EG) Nr. 853/2004 und (EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005, S. 27, zuletzt geändert durch Durchführungsverordnung (EU) 2019/1139, ABl. L 180 vom 4.7.2019, S. 12.
+[^61]: Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben. Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch, zu den in der Gebührenverordnung Publikationen vom 19. Nov. 2014 (GebV-Publ; SR 172.041.11) vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts (Swissmedic) bezogen werden.
+[^62]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch».
+[^63]: SR 817.032
