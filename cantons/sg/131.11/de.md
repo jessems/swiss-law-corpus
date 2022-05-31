@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "131.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3302/show_as_json"
+version: "2022-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3303/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15413"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement des Kantonsrates\*
 
 (GeschKR)
 
-vom 24.10.1979 (Stand 01.01.2022)
+vom 24.10.1979 (Stand 01.06.2022)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -1340,7 +1340,9 @@ als Reglement:[^7]
 
 <sup>2</sup> Das absolute Mehr wird nach der Zahl der Stimmzettel ermittelt, die wenigstens einen gültigen Namen enthalten.
 
-<sup>3</sup> Überzählige Namen sind von unten nach oben zu streichen. Der gleiche Name wird nur einmal gezählt.
+<sup>3</sup> Der gleiche Name wird nur einmal gezählt.\*
+
+<sup>3<sup>bis</sup></sup> Ungültig sind Stimmzettel, auf denen die Zahl der angekreuzten Namen die Zahl der zu wählenden Personen übersteigt. Bei unterschiedlichen Wahlen, die auf demselben Stimmzettel aufgeführt werden, bezieht sich die Ungültigkeit nur auf die betroffene Wahl.\*
 
 <sup>4</sup> Erreichen mehr Personen, als zu wählen sind, das absolute Mehr, so fällt der Kandidat mit der geringsten Stimmenzahl aus der Wahl. Bei Stimmengleichheit zieht der Präsident das Los.
 
@@ -1885,6 +1887,8 @@ nGS 14–85
 | Art. 141, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 141, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 141, Abs. 3 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 143, Abs. 3 | geändert | 2021-092 | 01.12.2021 | 01.06.2022 |
+| Art. 143, Abs. 3<sup>bis</sup> | eingefügt | 2021-092 | 01.12.2021 | 01.06.2022 |
 | Art. 143<sup>bis</sup> | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Gliederungstitel 3.5. | geändert | 37–1 | 29.11.2001 | *keine Angabe* |
 | Art. 144 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
@@ -2340,6 +2344,8 @@ nGS 14–85
 | 20.05.2020 | 01.06.2020 | Art. 45<sup>bis</sup>, Abs. 2, b) | geändert | 2020-040 |
 | 20.05.2020 | 01.06.2020 | Art. 45<sup>bis</sup>, Abs. 2, c) | geändert | 2020-040 |
 | 01.12.2021 | 01.01.2022 | Art. 49<sup>bis</sup> | eingefügt | 2021-091 |
+| 01.12.2021 | 01.06.2022 | Art. 143, Abs. 3 | geändert | 2021-092 |
+| 01.12.2021 | 01.06.2022 | Art. 143, Abs. 3<sup>bis</sup> | eingefügt | 2021-092 |
 
 [^1]: Nunmehr als Präsidium bezeichnet.
 [^2]: Vgl. Schriftenreihe «Der Kanton St.Gallen heute und morgen» Nr. 6: «Parlamentsreform?», Staatskanzlei St.Gallen 1977.
