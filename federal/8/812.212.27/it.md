@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordinanza del 18 agosto 2004 sui medicamenti per uso veterinario (Ordinanza sui medicamenti veterinari, OMVet)"
 short: "OMvet"
 lang: "it"
-version: "2022-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20220128/it/xml/fedlex-data-admin-ch-eli-cc-2004-592-20220128-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2004-592-20220601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui medicamenti per uso veterinario
 
 (Ordinanza sui medicamenti veterinari, OMVet)
 
-del 18 agosto 2004 (Stato 28 gennaio 2022) (Stato 28 gennaio 2022)
+del 18 agosto 2004 (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -510,22 +510,22 @@ I titolari di farmacie veterinarie private o di altre aziende di commercio al de
 
 <sup>1</sup>
 
-Oltre a registrare i dati relativi ai controlli di cui all’articolo 31 capoverso 4, le competenti autorità cantonali inseriscono regolarmente nel sistema d’informazione per i dati del servizio veterinario pubblico raccolti nell’ambito dell’esecuzione (ASAN) di cui all’ordinanza del 6 giugno 2014[^76] concernente i sistemi dʼinformazione per il servizio veterinario pubblico i seguenti dati:
+Oltre a registrare i dati relativi ai controlli di cui all’articolo 31, le competenti autorità cantonali inseriscono regolarmente i dati seguenti nel sistema d’informazione per i dati del servizio veterinario pubblico raccolti nell’ambito dell’esecuzione di cui all’ordinanza del 27 aprile 2022[^76] concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare:[^77]
 
 - a. le misure amministrative ordinate;
 - b. le denunce penali depositate.
 
 <sup>2</sup> LʼUSAV valuta i dati e li pubblica in forma adeguata.
 
-###### Art. 34[^77] Requisiti posti agli organi di controllo
+###### Art. 34[^78] Requisiti posti agli organi di controllo
 
 <sup>1</sup> I singoli controllori devono disporre, nel loro settore specifico, di una qualifica sufficiente e di esperienza; devono inoltre perfezionarsi costantemente.
 
-<sup>2</sup> I controllori devono essere indipendenti dalle aziende che controllano. Nei casi di cui all’articolo 10 della legge federale del 20 dicembre 1968[^78] sulla procedura amministrativa devono ricusarsi.
+<sup>2</sup> I controllori devono essere indipendenti dalle aziende che controllano. Nei casi di cui all’articolo 10 della legge federale del 20 dicembre 1968[^79] sulla procedura amministrativa devono ricusarsi.
 
 ## Sezione 2: Requisiti in materia di trattamento di dati sul consumo di medicamenti veterinari
 
-###### Art. 35[^79] Obbligo di comunicazione dei dati
+###### Art. 35[^80] Obbligo di comunicazione dei dati
 
 <sup>1</sup>
 
@@ -535,19 +535,19 @@ Su richiesta dell’USAV:
 - b. i veterinari responsabili tecnici che prescrivono foraggi medicinali o premiscele di medicamenti devono mettere a disposizione i dati rilevati sul modulo elettronico della ricetta;
 - c. le competenti autorità e organizzazioni devono mettere a disposizione i dati necessari all’esecuzione della presente ordinanza.
 
-<sup>2</sup> ...[^80]
+<sup>2</sup> ...[^81]
 
 ###### Art. 36 Collezione di dati
 
-<sup>1</sup> L’USAV tratta i dati personali di cui agli articoli 16, 33 e 35.[^81]
+<sup>1</sup> L’USAV tratta i dati personali di cui agli articoli 16, 33 e 35.[^82]
 
 <sup>2</sup> Gli organi di controllo competenti secondo la presente ordinanza possono trattare autonomamente dati personali.
 
-<sup>3</sup> L’USAV e l’Istituto possono scambiarsi e mettere a disposizione dell’UFSP e dell’UFAG i dati rilevati.[^82]
+<sup>3</sup> L’USAV e l’Istituto possono scambiarsi e mettere a disposizione dell’UFSP e dell’UFAG i dati rilevati.[^83]
 
 <sup>4</sup> I dati possono essere pubblicati in forma anonima.
 
-<sup>5</sup> Tutti i trattamenti sottostanno alla legge federale del 19 giugno 1992[^83] sulla protezione dei dati.
+<sup>5</sup> Tutti i trattamenti sottostanno alla legge federale del 19 giugno 1992[^84] sulla protezione dei dati.
 
 # Capitolo 6: Disposizioni finali
 
@@ -555,23 +555,23 @@ Su richiesta dell’USAV:
 
 La modifica del diritto vigente è disciplinata nell’allegato 3.
 
-###### Art. 38[^84] Modifica degli allegati 2 e 5
+###### Art. 38[^85] Modifica degli allegati 2 e 5
 
 All’occorrenza, il DFI adegua allo stato attuale della tecnica e della scienza l’allegato 2 e, d’intesa con il Dipartimento federale dell’economia, della formazione e della ricerca, l’allegato 5.
 
 ###### Art. 39 Disposizione transitoria
 
-<sup>1</sup> …[^85]
+<sup>1</sup> …[^86]
 
 <sup>2</sup> Gli organi di controllo devono soddisfare i requisiti di cui all’articolo 34 al più tardi entro cinque anni dall’entrata in vigore della presente ordinanza.
 
-<sup>3</sup> …[^86]
+<sup>3</sup> …[^87]
 
 <sup>4</sup> Le premiscele di medicamenti, la cui informazione sul medicamento non contiene indicazioni sull’idoneità della miscela nel processo di lavorazione previsto (art. 19 lett. c), possono essere utilizzate sino al 1° gennaio 2007.
 
 <sup>5</sup> I medicamenti conservati dopo il 1° gennaio 2005 da una persona non autorizzata a dispensare medicamenti, devono essere muniti di etichetta e di istruzioni per l’uso conformemente agli articoli 4 e 5.
 
-###### Art. 39a[^87] Disposizioni transitorie della modifica dell’11 marzo 2016
+###### Art. 39a[^88] Disposizioni transitorie della modifica dell’11 marzo 2016
 
 <sup>1</sup> Finché non sarà disponibile la ricetta elettronica, gli articoli 16, 17 capoverso 1, 35 capoverso 1 lettera b e 36 capoverso 1 si applicano per analogia alla ricetta dell’USAV utilizzata in forma cartacea.
 
@@ -583,7 +583,7 @@ All’occorrenza, il DFI adegua allo stato attuale della tecnica e della scienza
 
 <sup>5</sup> I medicamenti contenenti fenilbutazone possono continuare a essere somministrati agli equidi di cui all’articolo 12 capoverso 3 fino al 1° aprile 2018. Vige un termine d’attesa di 6 mesi.
 
-###### Art. 39b[^88] Disposizione transitoria relativa alla modifica del 16 dicembre 2016
+###### Art. 39b[^89] Disposizione transitoria relativa alla modifica del 16 dicembre 2016
 
 Le sostanze attive che figurano negli elenchi a e b dell’allegato 2 secondo il diritto anteriore e che secondo il nuovo diritto non possono più essere utilizzate nel rispetto dei requisiti del diritto anteriore possono ancora essere somministrate ad animali da reddito come medicamenti veterinari fino al 31 dicembre 2020.
 
@@ -642,7 +642,7 @@ Allegato 2
 
 L’elenco contiene le sostanze attive che, rispettando gli scopi di utilizzazione e le modalità di somministrazione indicati, possono essere somministrate agli animali da reddito come medicamenti veterinari e non richiedono che siano fissati termini d’attesa.
 
-Le sostanze attive che figurano nell’elenco possono essere utilizzate per fabbricare un medicamento veterinario di cui all’articolo 9 capoverso 2 lettere a–c<sup>bis</sup> LATer[^89] destinato agli animali da reddito.
+Le sostanze attive che figurano nell’elenco possono essere utilizzate per fabbricare un medicamento veterinario di cui all’articolo 9 capoverso 2 lettere a–c<sup>bis</sup> LATer[^90] destinato agli animali da reddito.
 
 ### 1 Scopo dell’utilizzazione
 
@@ -849,7 +849,7 @@ Allegato 3
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^90]
+...[^91]
 
 Allegato 4
 
@@ -951,17 +951,18 @@ I medicamenti contenenti le seguenti sostanze attive antimicrobiche non possono 
 [^74]: RS 817.032
 [^75]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
 [^76]: RS 916.408
-[^77]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^78]: RS 172.021
-[^79]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^80]: Abrogato dall’art. 20 n. 1 dell’O del 31 ott. 2018 concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria, con effetto dal 1° gen. 2019 (RU 2018 4353).
-[^81]: Nuovo testo giusta l’art. 20 n. 1 dell’O del 31 ott. 2018 concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria, in vigore dal 1° gen. 2019 (RU 2018 4353).
-[^82]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1455).
-[^83]: RS 235.1
-[^84]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^85]: Abrogato dall’all. 2 n. II 1 dell’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d’uso, con effetto al 1° gen. 2006 (RU 2005 5451).
+[^77]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^78]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^79]: RS 172.021
+[^80]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^81]: Abrogato dall’art. 20 n. 1 dell’O del 31 ott. 2018 concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria, con effetto dal 1° gen. 2019 (RU 2018 4353).
+[^82]: Nuovo testo giusta l’art. 20 n. 1 dell’O del 31 ott. 2018 concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria, in vigore dal 1° gen. 2019 (RU 2018 4353).
+[^83]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1455).
+[^84]: RS 235.1
+[^85]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
 [^86]: Abrogato dall’all. 2 n. II 1 dell’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d’uso, con effetto al 1° gen. 2006 (RU 2005 5451).
-[^87]: Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^88]: Introdotto dall’all. n. 2 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
-[^89]: RS 812.21
-[^90]: Le mod. possono essere consultate alla RU 2004 4057.
+[^87]: Abrogato dall’all. 2 n. II 1 dell’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d’uso, con effetto al 1° gen. 2006 (RU 2005 5451).
+[^88]: Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^89]: Introdotto dall’all. n. 2 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
+[^90]: RS 812.21
+[^91]: Le mod. possono essere consultate alla RU 2004 4057.
