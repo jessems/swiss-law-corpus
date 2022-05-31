@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2020-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.1/versions/2661/show_as_json"
+version: "2022-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.1/versions/2962/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18982"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 (EGZGB)
 
-vom 24.03.1998 (Stand 01.07.2020)
+vom 24.03.1998 (Stand 01.06.2022)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -2080,6 +2080,18 @@ Die Verfügungen des gegenwärtigen Abschnittes beeinträchtigen keineswegs das 
 
 <sup>2</sup> Der Staatsrat legt das Datum des Inkrafttretens des vorliegenden Gesetzes gleichzeitig mit jenem der Zivilprozessordnung fest.
 
+# T1 Übergangsbestimmung der Änderung vom 17. Dezember 2020 \*
+
+###### Art. T1-1 \* Personal
+
+<sup>1</sup> Die Stellen innerhalb der kantonalen Schutzbehörden werden durch eine Ausschreibung besetzt.
+
+<sup>2</sup> Vorrang haben Mitarbeiter von kommunalen/interkommunalen Schutzbehörden, sofern sie die Anforderungen der Stelle erfüllen.
+
+<sup>2<sup>bis</sup></sup> Bei der ersten Anstellung können abweichend von Artikel 14 Absatz 1 und Artikel 14a Absatz 1 Buchstabe a des vorliegenden Gesetzes Personen, die nicht über die erforderliche Ausbildung verfügen, bis zum Erreichen des gesetzlichen AHV-Rentenalters zum Präsidenten der Behörde ernannt werden, sofern sie über eine mindestens fünfjährige, für die Funktion relevante Erfahrung verfügen.
+
+<sup>3</sup> Mitarbeiter von kommunalen/interkommunalen Schutzbehörden haben keinen Anspruch auf Anstellung.
+
 CSW RO/AGS 1998 f 27, 356 | d 28
 
 # Änderungstabelle - Nach Beschluss
@@ -2327,6 +2339,8 @@ CSW RO/AGS 1998 f 27, 356 | d 28
 | 12.12.2019 | 01.07.2020 | Art. 112 Abs. 4, b) | geändert | RO/AGS 2020-041, 2020-042 |
 | 12.12.2019 | 01.07.2020 | Art. 112 Abs. 4, g) | geändert | RO/AGS 2020-041, 2020-042 |
 | 12.12.2019 | 01.07.2020 | Art. 114 Abs. 1, a) | geändert | RO/AGS 2020-041, 2020-042 |
+| 17.12.2020 | 01.06.2022 | Titel T1 | eingefügt | RO/AGS 2021-123, 2021-124 |
+| 17.12.2020 | 01.06.2022 | Art. T1-1 | eingefügt | RO/AGS 2021-123, 2021-124 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2573,3 +2587,5 @@ CSW RO/AGS 1998 f 27, 356 | d 28
 | Art. 210 Abs. 3 | 15.09.2011 | 01.01.2012 | eingefügt | BO/Abl. 38/2011, 52/2011 |
 | Art. 214a | 11.02.2009 | 01.01.2013 | eingefügt | BO/Abl. 13/2009, 26/2010 |
 | Art. 215 Abs. 1, a) | 13.11.1998 | 01.10.2000 | geändert | BO/Abl. 5/1999, 39/2000 |
+| Titel T1 | 17.12.2020 | 01.06.2022 | eingefügt | RO/AGS 2021-123, 2021-124 |
+| Art. T1-1 | 17.12.2020 | 01.06.2022 | eingefügt | RO/AGS 2021-123, 2021-124 |
