@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordinance of 12 November 1997 on the Incentive Tax on Volatile Organic Compounds (OVOC)"
 short: "OVOC"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20220101-en-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20220601/en/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20220601-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Incentive Tax on Volatile Organic Compounds
 
 (OVOC)
 
-of 12 November 1997 (Status as of 1 January 2022)
+of 12 November 1997 (Status as of 1 June 2022)
 
 The Swiss Federal Council,
 
@@ -98,7 +98,7 @@ The tax rate amounts to 3 Swiss francs per kilogram of VOCs.
 
 VOCs in the following mixtures and products are exempt from tax:
 
-- a. mixtures and products in which the VOC content does not exceed 3 per cent (% by weight);
+- a. mixtures and products in which the VOC content does not exceed 3 per cent (per cent by weight);
 - b. mixtures and products manufactured in Switzerland that are not on the positive list of products.
 
 <sup>2</sup> If mixtures and products under paragraph 1 letter a are imported, the tax is not levied.
@@ -447,11 +447,11 @@ Each insurer shall report the following to the Federal Office of Public Health b
 - a. the number of persons that it insures that meet the requirements of Article 23 paragraph 5 as of 1 January of the distribution year;
 - b. the sum actually distributed in the previous year.
 
-<sup>2</sup> The insurers shall inform the insured persons of the amount to be distributed when notifying them of the new premium for the distribution year.
+<sup>2</sup> The insurers shall inform the insured persons of the amount to be distributed when notifying them of the new premium for the distribution year. In addition, they must send the insured person a factsheet written by the FOEN on the procedure for redistribution.[^51]
 
-###### Art. 23c[^51] Compensation for the insurers
+###### Art. 23c[^52] Compensation for the insurers
 
-- [tab] Compensation for the insurers is governed by Article 123 of the CO<sub>2</sub>Ordinance of 30 November 2012[^52].
+- [tab] Compensation for the insurers is governed by Article 123 of the CO<sub>2</sub>Ordinance of 30 November 2012[^53].
 
 # Section 9 Final Provisions
 
@@ -463,9 +463,9 @@ Manufacturers of VOCs must report to the Directorate General of Customs within t
 
 <sup>1</sup> This Ordinance comes into force on 1 January 1998.
 
-<sup>2</sup> The incentive tax shall be levied for the first time on 1 January 2000.[^53]
+<sup>2</sup> The incentive tax shall be levied for the first time on 1 January 2000.[^54]
 
-# Transitional Provision to the Amendment of 27 June 2012[^54]
+# Transitional Provision to the Amendment of 27 June 2012[^55]
 
 Applications for the approval of a measures plan with a view to obtaining a tax exemption for 2013 must be submitted by 30 April 2013 at the latest.
 
@@ -475,11 +475,11 @@ Annex 1
 
 # Positive List of Substances (Volatile Organic Compounds (VOCs) subject to the Tax)
 
-| Customs Tariff No<sup>[^55]</sup> | Substance(s) | CAS No |
+| Customs Tariff No<sup>[^56]</sup> | Substance(s) | CAS No |
 |---|---|---|
 | 2914.1100 | acetone | 67-64-1 |
 | 2707.1090 + 2902.2090 | benzene | 71-43-2 |
-| ex[^56] 2915.3980 | benzyl acetate | 140-11-4 |
+| ex[^57] 2915.3980 | benzyl acetate | 140-11-4 |
 | 2906.2100 | benzyl alcohol (phenylmethanol) | 100-51-6 |
 | ex 2909.1999 | **bis(2-ethoxyethyl) ether** (diethylene glycol diethyl ether, diethyl diglycol) | 112-36-7 |
 | ex 2909.1999 | **bis(2-methoxyethyl) ether** (diethylene glycol dimethyl ether, (dimethyl diglycol) | 111-96-6 |
@@ -497,6 +497,9 @@ Annex 1
 | 2902.1190 | cyclohexane | 110-82-7 |
 | ex 2914.2200 | cyclohexanone | 108-94-1 |
 | ex 2902.1999 | cyclopentane | 287-92-3 |
+
+| Customs Tariff No | Substance(s) | CAS No |
+|---|---|---|
 | ex 2902.9099 + ex 3805.9000 | p-cymene | 99-87-6 |
 | 2903.1200 | **dichloromethane**(methylene chloride) | 75-09-2 |
 | ex 2909.1999 | **1****,2-diethoxyethane** (ethylene glycol diethyl ether, diethyl glycol) | 629-14-1 |
@@ -558,7 +561,7 @@ Annex 1
 
 ## 2 Groups of Substances
 
-| Custom Tariff No<sup>[^57]</sup> | Group(s) of Substances | CAS No |
+| Custom Tariff No<sup>[^58]</sup> | Group(s) of Substances | CAS No |
 |---|---|---|
 | 2707.5090 | **aromatic hydrocarbon mixtures** (including solvent naphtha)* | various |
 | ex 2909.4999 | butoxypropanols (mixture of isomers) | various |
@@ -577,7 +580,7 @@ Annex 2
 
 # Positive List of Products (Volatile Organic Compounds (VOCs) subject to the Tax)
 
-| Customs Tariff No<sup>[^58]</sup> | Product(s)/Group(s) of Products |
+| Customs Tariff No<sup>[^59]</sup> | Product(s)/Group(s) of Products |
 |---|---|
 | ex 2207. | Undenatured ethyl alcohol of an alcoholic content of 80 % vol or higher; ethyl alcohol or other spirits, denatured of any strength; not for consumption |
 | 1000 | [tab]– undenatured ethyl alcohol of an alcoholic strength of 80 % vol or higher |
@@ -586,17 +589,20 @@ Annex 2
 |  | [tab]– other: |
 | 9010 | [tab]– – undenatured ethyl alcohol of an alcoholic strength by volume of less than 80 % vol. |
 | ex 2209.0000 | Vinegar and substitutes for vinegar obtained from acetic acid, not for consumption |
-| 2710. | Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70% or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations, other than those that contain biodiesel and other than waste oils: |
+| 2710. | Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70 % or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations, other than those that contain biodiesel and other than waste oils: |
 |  | [tab]– for other uses: |
 | 1994 | [tab]– – mixed mineral oil distillates of which at least 20 % vol distils at under 300°C |
 | 1999 | [tab]– – other distillates and substances |
-|  | Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70% or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations and containing biodiesel, other than waste oils: |
+|  | Petroleum oils and oils obtained from bituminous minerals, other than crude; preparations not elsewhere specified or included, containing by weight 70 % or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations and containing biodiesel, other than waste oils: |
 | 2090 | [tab]– for other uses: |
 | 2711 | Petroleum gases and other gaseous hydrocarbons: |
 |  | [tab]– liquified: |
 |  | [tab]– – other |
 | 1990 | [tab]– – – other |
 | 2715.0000 | Bituminous mixtures based on natural asphalt, on natural bitumen, on petroleum bitumen, on mineral tar or on mineral tar pitch (e.g. asphalt mix, cutback bitumen) |
+
+| Customs Tariff No | Product(s)/Group(s) of Products |
+|---|---|
 | 3201. | Tanning extracts of vegetable origin; tannins and their salts, ether, ester and other derivatives: |
 | 1000 | [tab]– Quebracho extract |
 | 2000 | [tab]– Mimosa extract |
@@ -718,7 +724,7 @@ Annex 2
 | 1100 | [tab]– – for toilet use, incl. medicated products)[tab]– – other: |
 | 1990 | [tab]– – – other (as normal soap) |
 | 3000 | [tab]– organic surface-active products and preparations to wash the skin, as a liquid or cream, and for retail sale, whether or not containing soap |
-| ex 3402. | Organic surface-active agents (other than soap); organic surface-active agents and washing preparations (including auxiliary washing preparations) and cleaning preparations, whether or not containing soap, other than those of heading No 3401; *with the exception of conditioned textile dete**r**gents with the tariff numbers 3402.5000/9000.* |
+| ex 3402. | Organic surface-active agents (other than soap); organic surface-active agents and washing preparations (including auxiliary washing preparations) and cleaning preparations, whether or not containing soap, other than those of heading No 3401; *with the exception of conditioned textile detergents with the tariff numbers 3402.5000/9000.* |
 |  | [tab]– anionic organic surface-active agents, whether or not put up for retail sale: |
 | 3100 | [tab]– – linear alkylbenzene sulfonic acids and their salts |
 | 3900 | [tab]– – other |
@@ -1082,7 +1088,7 @@ The requirements in terms of this Annex may on request be replaced by other requ
 [^3]: The name of this administrative unit was changed on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (AS 2015 3989).
 [^4]: Inserted by No I of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5953).
 [^5]: Amended by No I of the O of 11 May 2011, in force since 1 Jan. 2012 (AS 2011 1951).
-[^6]: Expression in accordance with No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785). This amendment has been made throughout the text.
+[^6]: Expr. in accordance with No I of the O of 27 June 2012, in force 1 Jan. 2013 (AS 2012 3785). This amendment has been made throughout the text.
 [^7]: Amended by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
 [^8]: Amended by No I of the O of 2 April 2008, in force since 1 Jan. 2009 (AS 2008 1765).
 [^9]: Amended by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
@@ -1095,7 +1101,7 @@ The requirements in terms of this Annex may on request be replaced by other requ
 [^16]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
 [^17]: Amended by No I of the DETEC Ordinance of 28 Nov. 2016, in force since 1 Jan. 2017 (AS 2016 4923).
 [^18]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^19]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
+[^19]: Inserted by No I of the O of 27 June 2012 (AS 2012 3785). Amended by No I of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5953).
 [^20]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
 [^21]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
 [^22]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
@@ -1104,18 +1110,18 @@ The requirements in terms of this Annex may on request be replaced by other requ
 [^25]: Inserted by No I of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5953).
 [^26]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
 [^27]: Amended by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^28]: Inserted by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604)
+[^28]: Inserted by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
 [^29]: Amended by No I of the O of 2 April 2008, in force since 1 Jan. 2009 (AS 2008 1765).
 [^30]: Inserted by No I of the O of 2 April 2008, in force since 1 Jan. 2009 (AS 2008 1765).
 [^31]: Amended by No I of the O of 2 April 2008, in force since 1 Jan. 2009 (AS 2008 1765).
-[^32]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604)
-[^33]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604)
-[^34]: Amended by No I of the O of 26 June 2002, in force since 1 Dec. 2002 (AS 2002 3117)
+[^32]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
+[^33]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
+[^34]: Amended by No I of the O of 26 June 2002, in force since 1 Dec. 2002 (AS 2002 3117).
 [^35]: Inserted by No I of the O of 4 Dec. 2000 (AS 2000 3049). Repealed by No I of the O of 27 June 2012, with effect from 1 Jan. 2013 (AS 2012 3785).
 [^36]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
 [^37]: Amended by No I of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5953).
 [^38]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^39]: Repealed by No I of the O of 2 April 2008, in force since 1 June 2008 (AS 2008 1765).
+[^39]: Repealed by No I of the O of 2 April 2008, with effect from 1 June 2008 (AS 2008 1765).
 [^40]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
 [^41]: Inserted by Annex 4 No 43 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
 [^42]: SR 631.0
@@ -1127,11 +1133,12 @@ The requirements in terms of this Annex may on request be replaced by other requ
 [^48]: Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
 [^49]: Inserted by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
 [^50]: Originally Art. 23a. Inserted by No I of the O of 11 May 2011, in force since 1 Jan. 2012 (AS 2011 1951).
-[^51]: Originally Art. 23b. Inserted by No I of the O of 11 May 2011 (AS 2011 1951). Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
-[^52]: SR 641.711
-[^53]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
-[^54]: AS 2012 3785
-[^55]: SR 632.10 Annex
-[^56]: ‘ex’ means ‘from’, i.e. only the substances expressly named under this customs tariff number are liable to the VOC tax.
-[^57]: SR 632.10 Annex
-[^58]: SR 632.10, Annex
+[^51]: Amended by No III 2 of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^52]: Originally Art. 23b. Inserted by No I of the O of 11 May 2011 (AS 2011 1951). Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
+[^53]: SR 641.711
+[^54]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
+[^55]: AS 2012 3785
+[^56]: SR 632.10 Annex
+[^57]: ‘ex’ means ‘from’, i.e. only the substances expressly named under this customs tariff number are liable to the VOC tax.
+[^58]: SR 632.10 Annex
+[^59]: SR 632.10, Annex

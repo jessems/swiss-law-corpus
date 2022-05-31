@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordinanza del 12 novembre 1997 relativa alla tassa d'incentivazione sui composti organici volatili (OCOV)"
 short: "OCOV"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20220101-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20220601/it/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20220601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa alla tassa d’incentivazione sui composti <br>organici vo
 
 (OCOV)
 
-del 12 novembre 1997 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 12 novembre 1997 (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -445,11 +445,11 @@ Ogni assicuratore comunica all’Ufficio federale della sanità pubblica, entro 
 - a. il numero di persone da esso assicurate che il 1° gennaio dell’anno di distribuzione soddisfacevano i presupposti di cui all’articolo 23 capoverso 5;
 - b. la somma degli importi effettivi distribuiti l’anno precedente.
 
-<sup>2</sup> In occasione della comunicazione dei nuovi premi per l’anno di distribuzione gli assicuratori informano le persone assicurate sull’ammontare dell’importo da distribuire.
+<sup>2</sup> Gli assicuratori informano le persone assicurate sull’ammontare dell’importo da distribuire in occasione della comunicazione dei nuovi premi per l’anno di distribuzione. Essi devono inoltre far pervenire alle persone assicurate un promemoria redatto dall’UFAM sulle modalità di esecuzione della ridistribuzione.[^52]
 
-###### Art. 23c[^52] Indennizzo degli assicuratori
+###### Art. 23c[^53] Indennizzo degli assicuratori
 
-L’indennizzo degli assicuratori è disciplinato dall’articolo 123 dell’ordinanza del 30 novembre 2012[^53] sul CO<sub>2</sub>.
+L’indennizzo degli assicuratori è disciplinato dall’articolo 123 dell’ordinanza del 30 novembre 2012[^54] sul CO<sub>2</sub>.
 
 # Sezione 9: Disposizioni finali
 
@@ -461,9 +461,9 @@ Le persone che fabbricano COV devono annunciarsi alla Direzione generale delle d
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 1998.
 
-<sup>2</sup> La tassa d’incentivazione sui composti organici volatili viene riscossa per la prima volta il 1° gennaio 2000.[^54]
+<sup>2</sup> La tassa d’incentivazione sui composti organici volatili viene riscossa per la prima volta il 1° gennaio 2000.[^55]
 
-# Disposizione transitoria del 27 luglio 2012[^55]
+# Disposizione transitoria del 27 luglio 2012[^56]
 
 La domanda di approvazione del piano di provvedimenti ai fini di un’esenzione dalla tassa nel 2013 deve essere presentata entro il 30 aprile 2013.
 
@@ -475,9 +475,9 @@ Allegato 1
 
 ## 1 Sostanze
 
-| N. di tariffa<sup>[^56]</sup> | Sostanze | N.-CAS |
+| N. di tariffa<sup>[^57]</sup> | Sostanze | N.-CAS |
 |---|---|---|
-| ex[^57] 2915.3980 | acetato di benzile | 140-11-4 |
+| ex[^58] 2915.3980 | acetato di benzile | 140-11-4 |
 | 2915.3300 | acetato di n-butile | 123-86-4 |
 | ex 2915.3980 | **acetato di 2-n-butossietile** | 112-07-2 |
 | 2915.3100 | acetato di etile | 141-78-6 |
@@ -561,7 +561,7 @@ Allegato 1
 
 ## 2 Gruppi di sostanze
 
-| N. di tariffa[^58] | Gruppi di sostanze | N.-CAS |
+| N. di tariffa[^59] | Gruppi di sostanze | N.-CAS |
 |---|---|---|
 | ex 2909.4999 | butossipropanolo (miscele di isomeri) | diversi |
 | 2710.1291 | etere di petrolio nonché benzina e sue frazioni (principalmente miscele d’idrocarburi non aromatici) | diversi |
@@ -580,7 +580,7 @@ Allegato 2
 
 # Elenco dei prodotti (composti organici volatili, COV, soggetti alla tassa)
 
-| N. di tariffa<sup>[^59]</sup> | Prodotto(i)/Gruppo(i) di prodotti |
+| N. di tariffa<sup>[^60]</sup> | Prodotto(i)/Gruppo(i) di prodotti |
 |---|---|
 | ex 2207. | Alcole etilico non denaturato con titolo alcolometrico volumico di 80 % vol o più; alcole etilico e acquaviti, denaturati, di qualsiasi titolo; non atti al consumo come bevande o generi voluttuari |
 | 1000 | – alcole etilico non denaturato con titolo alcolometrico volumico di 80 % vol o più |
@@ -1134,11 +1134,12 @@ Su richiesta i requisiti secondo il presente allegato possono essere sostituiti 
 [^49]: Nuovo testo giusta l’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
 [^50]: Introdotto dall’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
 [^51]: Originario art. 23a. Introdotto dal n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 1951).
-[^52]: Originario 23b. Introdotto dal n. I dell’O dell’11 mag. 2011 (RU 2011 1951). Nuovo testo giusta l’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
-[^53]: RS 641.711
-[^54]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
-[^55]: RU 2012 3785
-[^56]: RS 632.10, Allegato
-[^57]: «ex» sta qui per «a» e significa che solo le sostanze esplicitamente menzionate e corrispondenti al numero di tariffa indicato sono soggette alla tassa sui COV.
-[^58]: RS 632.10, Allegato
-[^59]: RS 632.10,Allegato
+[^52]: Nuovo testo giusta il n. III 2 dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^53]: Originario 23b. Introdotto dal n. I dell’O dell’11 mag. 2011 (RU 2011 1951). Nuovo testo giusta l’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
+[^54]: RS 641.711
+[^55]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
+[^56]: RU 2012 3785
+[^57]: RS 632.10, Allegato
+[^58]: «ex» sta qui per «a» e significa che solo le sostanze esplicitamente menzionate e corrispondenti al numero di tariffa indicato sono soggette alla tassa sui COV.
+[^59]: RS 632.10, Allegato
+[^60]: RS 632.10,Allegato
