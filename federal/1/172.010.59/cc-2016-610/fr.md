@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/610"
 title: "Ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d'identification et les services d'annuaires de la Confédération (OIAM)"
 short: "OIAM"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-610-20220101-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2016-610-20220601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les systèmes de gestion des données d’identification et le
 
 (OIAM)
 
-du 19 octobre 2016 (Etat le 1<sup>er</sup> janvier 2022)
+du 19 octobre 2016 (Etat le 1<sup>er</sup> juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -169,13 +169,15 @@ Les données peuvent être transmises de manière automatisée à d’autres sys
 - a. dispose d’une base légale et d’un règlement de traitement au sens de l’art. 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD)[^18], et
 - b. ait été annoncé au Préposé fédéral à la protection des données et à la transparence ou ne doive pas être déclaré en vertu de l’art. 18 OLPD.
 
-<sup>5</sup> Les données nécessaires à la publication de l’Annuaire fédéral au sens de l’art. 5 de l’ordonnance du 29 octobre 2008 sur l’organisation de la Chancellerie fédérale[^19] sont transmises régulièrement à cette dernière.
+<sup>4bis</sup> Le numéro AVS n’est transmis que si son utilisation est annoncée à la Centrale de compensation conformément à l’art. 134<sup>ter</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^19].[^20]
+
+<sup>5</sup> Les données nécessaires à la publication de l’Annuaire fédéral au sens de l’art. 5 de l’ordonnance du 29 octobre 2008 sur l’organisation de la Chancellerie fédérale[^21] sont transmises régulièrement à cette dernière.
 
 ###### Art. 14 Délai de conservation des données personnelles
 
 <sup>1</sup> Lorsqu’une personne n’est plus soumise à la présente ordonnance, ses données figurant dans les systèmes IAM et les services d’annuaires sont détruites au plus tard après deux ans.
 
-<sup>2</sup> Les dispositions de l’art. 2*a* LSIA relatives à la destruction de données biométriques sont réservées.[^20]
+<sup>2</sup> Les dispositions de l’art. 2*a* LSIA relatives à la destruction de données biométriques sont réservées.[^22]
 
 # Section 5 Communication de données inhérente aux systèmes IAM
 
@@ -203,7 +205,7 @@ Le système IAM authentifie les personnes, les machines ou les systèmes qui dem
 
 ###### Art. 18 Exigences concernant la sécurité de l’information
 
-<sup>1</sup> Les exploitants internes et externes d’éléments d’un système IAM doivent avoir des instructions clairement documentées sur la sécurité de l’information et la gestion des risques. En particulier, chaque organe responsable d’un système au sens de la présente ordonnance établit un règlement de traitement conformément à l’art. 21 OLPD[^21].
+<sup>1</sup> Les exploitants internes et externes d’éléments d’un système IAM doivent avoir des instructions clairement documentées sur la sécurité de l’information et la gestion des risques. En particulier, chaque organe responsable d’un système au sens de la présente ordonnance établit un règlement de traitement conformément à l’art. 21 OLPD[^23].
 
 <sup>2</sup> Les systèmes IAM qui ne sont pas gérés par des organes au sens de l’art. 2 ou sur mandat de ces derniers peuvent être raccordés à des systèmes IAM internes à l’administration fédérale uniquement s’ils respectent les exigences minimales prédéfinies concernant la sécurité de l’information.
 
@@ -316,7 +318,7 @@ Le secteur TNI de la ChF édicte les directives administratives et techniques co
 
 ###### Art. 30 Abrogation d’un autre acte
 
-L’ordonnance du 6 décembre 2013 sur les services d’annuaires de la Confédération exploités par l’OFIT[^22] est abrogée.
+L’ordonnance du 6 décembre 2013 sur les services d’annuaires de la Confédération exploités par l’OFIT[^24] est abrogée.
 
 ###### Art. 31 Entrée en vigueur
 
@@ -344,6 +346,7 @@ Remarque préliminaire: pour la signification des astérisques (*), voir l’art
 | 9. Profession* | x | x | x |
 | 10. Langue de correspondance* | x | x | x |
 | 11. Image du visage pour pièces d’identité | x | x |  |
+| 12. Numéro AVS | x | x | x |
 | b. Données relatives au rapport avec l’employeur/le mandant |  |  |  |
 | 1. Rapports de travail (interne/externe)* | x | x |  |
 | 2. Informations relatives à l’unité d’organisation et aux postes de travail* | x | x | x |
@@ -378,7 +381,7 @@ Remarque préliminaire: pour la signification des astérisques (*), voir l’art
 | 1. Degré de contrôle |  | x |  |
 | 2. Date de la prochaine répétition du contrôle |  | x |  |
 | [tab] g. Données qui ne peuvent être traitées que dans le système IAM exploité par la Base d’aide au commandement de l’armée suisse (art. 5, al. 1, let. c) |  |  |  |
-| 1. Numéro AVS (art. 2, al. 1, let. b, LSIA) |  | x | x |
+| 1. ... |  |  |  |
 | 2. Caractéristiques biométriques personnelles particulières: scan de l’iris, scan des veines, empreinte digitale, empreinte de la main, caractéristiques de la forme du visage et profil de la voix (art. 2*a* LSIA) |  | x |  |
 
 [^1]: RS 172.010
@@ -399,7 +402,9 @@ Remarque préliminaire: pour la signification des astérisques (*), voir l’art
 [^16]: Nouvelle teneur selon l’annexe 8 ch. II 1 de l’O du 22 nov. 2017 concernant la protection des données personnelles du personnel de la Confédération, en vigueur depuis le 1er janv. 2018 (RO 2017 7271).
 [^17]: Nouvelle expression selon l’annexe 8 ch. II 1 de l’O du 22 nov. 2017 concernant la protection des données personnelles du personnel de la Confédération, en vigueur depuis le 1er janv. 2018 (RO 2017 7271). Il a été tenu compte de cette mod. dans tout le texte.
 [^18]: RS 235.11
-[^19]: RS 172.210.10
-[^20]: Introduit par le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4739).
-[^21]: RS 235.11
-[^22]: [RO 2013 4553]
+[^19]: RS 831.101
+[^20]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 282).
+[^21]: RS 172.210.10
+[^22]: Introduit par le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4739).
+[^23]: RS 235.11
+[^24]: [RO 2013 4553]

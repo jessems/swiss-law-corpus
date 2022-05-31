@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/610"
 title: "Ordinanza del 19 ottobre 2016 sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM)"
 short: "OIAM"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-610-20220101-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2016-610-20220601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sui sistemi di gestione delle identità e sui servizi di elenchi d
 
 (OIAM)
 
-del 19 ottobre 2016 (Stato 1° gennaio 2022)
+del 19 ottobre 2016 (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -169,13 +169,15 @@ I dati possono essere messi a disposizione automaticamente di altri sistemi d’
 - a. sia dotato di una base legale e di un regolamento per il trattamento secondo l’articolo 21 dell’ordinanza del 14 giugno 1993[^18] relativa alla legge sulla protezione dei dati (OLPD); e
 - b. sia notificato all’Incaricato federale della protezione dei dati e della trasparenza oppure non sottostia all’obbligo di notifica conformemente all’articolo 18 OLPD.
 
-<sup>5</sup> I dati necessari per la pubblicazione nell’Annuario federale secondo l’articolo 5 dell’ordinanza del 29 ottobre 2008[^19] sull’organizzazione della Cancelleria federale sono trasmessi regolarmente alla Cancelleria federale.
+<sup>4bis</sup> Il numero AVS è messo a disposizione a condizione che la sua utilizzazione sia annunciata all’Ufficio centrale di compensazione secondo l’articolo 134<sup>ter</sup> dell’ordinanza del 31 ottobre 1947[^19] sull’assicurazione per la vecchiaia e per i superstiti.[^20]
+
+<sup>5</sup> I dati necessari per la pubblicazione nell’Annuario federale secondo l’articolo 5 dell’ordinanza del 29 ottobre 2008[^21] sull’organizzazione della Cancelleria federale sono trasmessi regolarmente alla Cancelleria federale.
 
 ###### Art. 14 Termine di conservazione di dati personali
 
 <sup>1</sup> Se una persona non rientra più nel campo d’applicazione della presente ordinanza, i suoi dati nei sistemi IAM e nei servizi di elenchi sono distrutti al più tardi dopo due anni.
 
-<sup>2</sup> Sono fatte salve le disposizioni sulla distruzione di dati biometrici secondo l’articolo 2*a* LSIM.[^20]
+<sup>2</sup> Sono fatte salve le disposizioni sulla distruzione di dati biometrici secondo l’articolo 2*a* LSIM.[^22]
 
 # Sezione 5: Comunicazione di dati in relazione ai sistemi IAM
 
@@ -203,7 +205,7 @@ Il sistema IAM autentica persone, macchine o sistemi che richiedono l’accesso 
 
 ###### Art. 18 Requisiti in materia di sicurezza delle informazioni
 
-<sup>1</sup> I gestori interni ed esterni di componenti di un sistema IAM devono disporre di direttive documentate sulla sicurezza delle informazioni e sulla gestione dei rischi. In particolare, ogni organo responsabile di un sistema secondo la presente ordinanza emana un regolamento per il trattamento secondo l’articolo 21 OLPD[^21].
+<sup>1</sup> I gestori interni ed esterni di componenti di un sistema IAM devono disporre di direttive documentate sulla sicurezza delle informazioni e sulla gestione dei rischi. In particolare, ogni organo responsabile di un sistema secondo la presente ordinanza emana un regolamento per il trattamento secondo l’articolo 21 OLPD[^23].
 
 <sup>2</sup> I sistemi IAM che non sono gestiti da servizi secondo l’articolo 2 o su loro mandato, possono essere collegati a sistemi IAM interni alla Confederazione solo se soddisfano i requisiti minimi predefiniti in materia di sicurezza delle informazioni.
 
@@ -316,7 +318,7 @@ Il settore TDT della CaF emana le istruzioni amministrative e tecniche per reali
 
 ###### Art. 30 Abrogazione di un altro atto normativo
 
-L’ordinanza del 6 dicembre 2013[^22] sui servizi di elenchi della Confederazione è abrogata.
+L’ordinanza del 6 dicembre 2013[^24] sui servizi di elenchi della Confederazione è abrogata.
 
 ###### Art. 31 Entrata in vigore
 
@@ -344,6 +346,7 @@ Osservazione preliminare: per il significato degli asterischi (*) si veda l’ar
 | 9. Denominazione della professione* | x | x | x |
 | 10. Lingua per la corrispondenza* | x | x | x |
 | 11. Immagine del viso per documenti d’identificazione | x | x |  |
+| 12. Numero AVS | x | x | x |
 | b. Dati relativi al rapporto con il datore di lavoro/mandante |  |  |  |
 | 1. Rapporto di lavoro (interno / esterno)* | x | x |  |
 | 2. Informazioni concernenti l’organizzazione e i posti in organico* | x | x | x |
@@ -378,7 +381,7 @@ Osservazione preliminare: per il significato degli asterischi (*) si veda l’ar
 | 1. Livello di controllo |  | x |  |
 | 2. Data della prossima ripetizione del controllo di sicurezza |  | x |  |
 | [tab] g. Dati che possono essere trattati soltanto nel sistema IAM gestito dalla Base d’aiuto alla condotta (BAC) dell’Esercito svizzero (art. 5 cpv. 1 lett. c) |  |  |  |
-| 1. Numero AVS (art. 2 cpv. 1 lett. b LSIM) |  | x | x |
+| [tab]... |  |  |  |
 | 2. Particolari caratteristiche biometriche personali: scansione dell’iride, scansione delle vene, impronte digitali, impronta della mano, caratteristiche della forma del viso e profilo vocale (art. 2*a* LSIM) |  | x |  |
 
 [^1]: RS 172.010
@@ -399,7 +402,9 @@ Osservazione preliminare: per il significato degli asterischi (*) si veda l’ar
 [^16]: Nuovo testo giusta il n. II 1 dell’all. 8 all’O del 22 nov. 2017 sulla protezione dei dati personali del personale federale, in vigore dal 1° gen. 2018 (RU 2017 7271).
 [^17]: Nuova espr. giusta il n. II 1 dell’all. 8 all’O del 22 nov. 2017 sulla protezione dei dati personali del personale federale, in vigore dal 1° gen. 2018 (RU 2017 7271). Di detta mod. è tenuto conto in tutto il presente testo.
 [^18]: RS 235.11
-[^19]: RS 172.210.10
-[^20]: Introdotto dal n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4739).
-[^21]: RS 235.11
-[^22]: [RU 2013 4553]
+[^19]: RS 831.101
+[^20]: Introdotto dal n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 282).
+[^21]: RS 172.210.10
+[^22]: Introdotto dal n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4739).
+[^23]: RS 235.11
+[^24]: [RU 2013 4553]
