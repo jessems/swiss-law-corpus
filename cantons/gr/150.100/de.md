@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "150.100"
 title: "Gesetz über die politischen Rechte im Kanton Graubünden"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/208996/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/218977/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9525"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über die politischen Rechte im Kanton Graubünden
 (GPR)
-Vom 17. Juni 2005 (Stand 1. Oktober 2021)
+Vom 17. Juni 2005 (Stand 1. Juni 2022)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 9 Abs. 3, Art. 21 Abs. 2 und 3 sowie Art. 31 Abs. 1 der Kantonsverfassung2),
@@ -406,24 +406,28 @@ Soweit die Urnenabstimmung vorgesehen ist, richtet sich die Stimmabgabe nach
 Artikel 25. *
 2
 Andernfalls erfolgt die Stimmabgabe in den Gemeinden. *
+Art. 26b *
+Kosten
+1
+Die Kosten des Rückversands per A-Post im Inland bei brieflicher Stimmabgabe
+trägt der Kanton.
 Art. 27
 Stimm- und Wahlzettel
 1
 Für die Stimmabgabe müssen die amtlichen Stimm- und Wahlzettel benutzt werden.
 2
 Stimm- und Wahlzettel müssen persönlich und handschriftlich ausgefüllt beziehungsweise geändert werden. Artikel 25 Absatz 2 bleibt vorbehalten.
+
+9
+
+150.100
 Art. 28
 
 Urnenabstimmung
 1. Urnenöffnungszeiten, vorzeitige Stimmabgabe
 1
 Am Abstimmungs- oder Wahltag sind die Urnen mindestens eine halbe Stunde offen zu halten und spätestens um 12.00 Uhr zu schliessen.
-
-9
-
-150.100
 2
-
 Ausserdem haben die Gemeinden den Stimmberechtigten mindestens an zwei der
 vier letzten Tage vor dem Abstimmungs- oder Wahltag die Stimmabgabe an der
 Urne oder bei einer Amtsstelle in verschlossenem Umschlag während den Bürostunden zu ermöglichen.
@@ -465,15 +469,17 @@ a)
 die Zahl der Stimmberechtigten;
 b)
 die Zahl der Stimmenden (der eingegangenen Wahl- oder Stimmzettel);
-c)
-die Zahl der leeren, ungültigen und gültigen Wahl- oder Stimmzettel;
-d)
-bei Sachabstimmungen: die Zahl der Ja-Stimmen und der Nein-Stimmen sowie das Ergebnis einer allfälligen Stichfrage;
-e)
-bei Wahlen: die Zahl der auf jede kandidierende Person entfallenden Stimmen.
 10
 
 150.100
+c)
+d)
+e)
+
+die Zahl der leeren, ungültigen und gültigen Wahl- oder Stimmzettel;
+bei Sachabstimmungen: die Zahl der Ja-Stimmen und der Nein-Stimmen sowie das Ergebnis einer allfälligen Stichfrage;
+bei Wahlen: die Zahl der auf jede kandidierende Person entfallenden Stimmen.
+
 Art. 33
 3. Leere Wahl- oder Stimmzettel
 1
@@ -525,14 +531,15 @@ b)
 auf eine Person lautet, die derselbe Stimmzettel bereits enthält (Kumulation);
 c)
 begründete Zweifel darüber offen lässt, wem sie gilt.
-2
-Enthält ein Wahlzettel mehr gültige Namen, als Personen zu wählen sind, sind die
-überzähligen Stimmen ungültig. Die Namen werden von unten nach oben und von
-rechts nach links gestrichen.
 
 11
 
 150.100
+2
+
+Enthält ein Wahlzettel mehr gültige Namen, als Personen zu wählen sind, sind die
+überzähligen Stimmen ungültig. Die Namen werden von unten nach oben und von
+rechts nach links gestrichen.
 Art. 36
 Meldung der Ergebnisse
 1
@@ -581,7 +588,6 @@ freien Sitze geteilt. Die nächsthöhere ganze Zahl ist das absolute Mehr.
 2
 Haben mehr Personen das absolute Mehr erreicht, als Sitze zu besetzen sind, gelten
 diejenigen mit den höchsten Stimmenzahlen als gewählt.
-
 12
 
 150.100
@@ -1742,6 +1748,7 @@ Beschluss
 16.02.2021
 16.02.2021
 16.02.2021
+08.12.2021
 
 Inkrafttreten
 01.01.2016
@@ -1798,6 +1805,7 @@ Inkrafttreten
 01.10.2021
 01.10.2021
 01.10.2021
+01.06.2022
 
 Element
 Art. 105
@@ -1854,6 +1862,7 @@ Art. 44 Abs. 1
 Art. 44 Abs. 2
 Art. 45 Abs. 1
 Art. 46 Abs. 1
+Art. 26b
 
 Änderung
 Titel geändert
@@ -1910,6 +1919,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 AGS Fundstelle
 2015-005
@@ -1966,6 +1976,7 @@ AGS Fundstelle
 2021-032
 2021-032
 2021-032
+2022-015
 
 31
 
@@ -2278,6 +2289,7 @@ AGS Fundstelle
 
 150.100
 Element
+Art. 26b
 Art. 36 Abs. 1
 Art. 36 Abs. 1, a)
 Art. 36 Abs. 1, b)
@@ -2334,6 +2346,7 @@ Art. 107
 Art. 109a
 
 Beschluss
+08.12.2021
 13.01.2015
 16.02.2021
 13.01.2015
@@ -2390,6 +2403,7 @@ Beschluss
 02.02.2016
 
 Inkrafttreten
+01.06.2022
 01.01.2016
 01.10.2021
 01.01.2016
@@ -2446,6 +2460,7 @@ Inkrafttreten
 01.02.2016
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -2502,6 +2517,7 @@ aufgehoben
 eingefügt
 
 AGS Fundstelle
+2022-015
 2015-005
 2021-032
 2015-005
