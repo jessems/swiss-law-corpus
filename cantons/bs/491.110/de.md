@@ -3,721 +3,448 @@ jurisdiction: "BS"
 number: "491.110"
 title: "Vollziehungsverordnung zum Gesetz betreffend Ausbildungsbeiträge"
 lang: "de"
-version: "2012-02-26"
-source: "https://www.lexfind.ch/tolv/206184/de"
+version: "2022-06-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/491.110/versions/5554/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4317"
-format: "pdf"
+format: "lexwork"
 ---
-
-Ausbildungsbeiträge: Vollziehungsverordnung
 
 491.110
 
 Vollziehungsverordnung zum Gesetz betreffend Ausbildungsbeiträge
-Vom 8. November 2011 (Stand 26. Februar 2012)
+
+(VVAusbBG[^1])
+
+Vom 8. November 2011 (Stand 1. Juni 2022)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-in Ausführung des § 22 des Gesetzes betreffend Ausbildungsbeiträge vom 12. Oktober 1967 1),
+
+in Ausführung des § 22 des Gesetzes betreffend Ausbildungsbeiträge vom 12. Oktober 1967[^2],
+
 beschliesst:
 
-I. Allgemeine Verfahrensbestimmungen
-§ 1
+# I. Allgemeine Verfahrensbestimmungen
 
-Abklärung der Anspruchsberechtigung
+###### § 1 Abklärung der Anspruchsberechtigung
 
-Zur Abklärung der Anspruchsberechtigung wenden sich die Bewerberinnen und Bewerber direkt an
-das Amt für Ausbildungsbeiträge (nachstehend «Amt» genannt).
-2
-Die Bewerberinnen und Bewerber bringen die vollständigen Unterlagen über ihre Eignung gemäss §
-7 Abs. 2 des Gesetzes über Ausbildungsbeiträge sowie über ihre finanziellen Verhältnisse bei.
-1
+<sup>1</sup> Zur Abklärung der Anspruchsberechtigung wenden sich die Bewerberinnen und Bewerber direkt an das Amt für Ausbildungsbeiträge (nachstehend «Amt» genannt).
 
-§ 2
+<sup>2</sup> Die Bewerberinnen und Bewerber bringen die vollständigen Unterlagen über ihre Eignung gemäss § 7 Abs. 2 des Gesetzes über Ausbildungsbeiträge sowie über ihre finanziellen Verhältnisse bei. \*
 
-Amtliche Erkundigung bei den Steuerbehörden
+###### § 2 Amtliche Erkundigung bei den Steuerbehörden
 
-Das Amt ist berechtigt, zur Abklärung der Anspruchsberechtigung Einsicht in das Steuerregister des
-Kantons Basel-Stadt zu nehmen. Die Steuerverwaltung ist verpflichtet, die entsprechenden Auskünfte
-zu erteilen.
-2
-Der Bewerberin oder dem Bewerber bleibt der Nachweis veränderter finanzieller Verhältnisse vorbehalten.
-1
+<sup>1</sup> Das Amt ist berechtigt, zur Abklärung der Anspruchsberechtigung Einsicht in das Steuerregister des Kantons Basel-Stadt zu nehmen. Die Steuerverwaltung ist verpflichtet, die entsprechenden Auskünfte zu erteilen.
 
-§ 3
+<sup>2</sup> Der Bewerberin oder dem Bewerber bleibt der Nachweis veränderter finanzieller Verhältnisse vorbehalten.
 
-Periodisierung und Art der Auszahlung
+###### § 3 Periodisierung und Art der Auszahlung
 
-Die Ausbildungsbeiträge werden in der Regel für die Dauer eines Ausbildungsjahres zugesprochen.
-Die Auszahlung der Beiträge durch das Amt erfolgt in der Regel im Voraus.
-3
-Die jährliche Erneuerung von Ausbildungsbeiträgen erfolgt nach demselben Verfahren wie für erst malige Gesuche.
-1
-2
+<sup>1</sup> Die Ausbildungsbeiträge werden in der Regel für die Dauer eines Ausbildungsjahres zugesprochen.
 
-§ 4
+<sup>2</sup> Die Auszahlung der Beiträge durch das Amt erfolgt in der Regel im Voraus.
 
-Schweigepflicht
+<sup>3</sup> Die jährliche Erneuerung von Ausbildungsbeiträgen erfolgt nach demselben Verfahren wie für erstmalige Gesuche.
 
-Das Amt und die Mitglieder der Kommission für Ausbildungsbeiträge sind verpflichtet, über sämtliche die persönlichen und finanziellen Verhältnisse der Bewerberinnen und Bewerber betreffenden Angaben strengstes Stillschweigen zu bewahren.
-1
+###### § 4 Schweigepflicht
 
-§ 5
+<sup>1</sup> Das Amt und die Mitglieder der Kommission für Ausbildungsbeiträge sind verpflichtet, über sämtliche die persönlichen und finanziellen Verhältnisse der Bewerberinnen und Bewerber betreffenden Angaben strengstes Stillschweigen zu bewahren.
 
-Änderung der Berechnungsgrundlagen
+###### § 5 Änderung der Berechnungsgrundlagen
 
-Änderungen des Steuergesetzes oder der vorliegenden Verordnung, z. B. Änderungen der Kostennormen, Richtzahlen usw., werden erst bei der Berechnung für die folgende Beitragsperiode berücksichtigt.
-1
+<sup>1</sup> Änderungen des Steuergesetzes oder der vorliegenden Verordnung, z. B. Änderungen der Kostennormen, Richtzahlen usw., werden erst bei der Berechnung für die folgende Beitragsperiode berücksichtigt.
 
-II. Beitragsberechtigung
-§ 6
+# II. Beitragsberechtigung
 
-Dauer der Beitragsberechtigung
+###### § 6 Dauer der Beitragsberechtigung
 
-Stipendien und Darlehen werden in der Regel nur während der üblichen Dauer des ursprünglich
-gewählten Ausbildungsganges gewährt.
-1
+<sup>1</sup> Stipendien und Darlehen werden in der Regel nur während der üblichen Dauer des ursprünglich gewählten Ausbildungsganges gewährt.
 
-1)
+<sup>2</sup> Die beitragsberechtigte Ausbildungszeit kann aus zwingenden sozialen, familiären, wirtschaftlichen oder gesundheitlichen Gründen verlängert werden. \*
 
-SG 491.100.
+<sup>3</sup> Die rückwirkende Bewilligung von Ausbildungsbeiträgen ist ausgeschlossen.
 
-1
+###### § 7 Beitragsberechtigte Personen
 
-Ausbildungsbeiträge: Vollziehungsverordnung
+<sup>1</sup> Die Voraussetzung für die Beitragsberechtigung erfüllt, wer die Aufnahme- und Promotionsbestimmungen hinsichtlich des Ausbildungsganges nachweislich erfüllt.
 
-491.110
+<sup>2</sup> Nach dem 40. Lebensjahr bei Ausbildungsbeginn besteht kein Anspruch auf Ausbildungsbeiträge.
 
-Wenn die Ausbildung aus sozialen, familiären oder gesundheitlichen Gründen zwingend als Teilzeitstudium absolviert werden muss, ist die beitragsberechtigte Studienzeit entsprechend zu verlängern.
-3
-Die rückwirkende Bewilligung von Ausbildungsbeiträgen ist ausgeschlossen.
-2
+###### § 8 Beitragsberechtigte Ausbildungen
 
-§ 7
+<sup>1</sup> Als beitragsberechtigte Ausbildungen auf der Sekundarstufe II und auf der Tertiärstufe gelten die Erstausbildung, die Vorbildung mit eingeschlossen, in Schulen und Lehrgängen nach der obligatorischen Schulzeit zur Erreichung eines vom Bund oder vom Kanton anerkannten Berufsziels.
 
-Beitragsberechtigte Personen
+<sup>2</sup> Die Kommission für Ausbildungsbeiträge kann zudem auf der Sekundarstufe II und auf der Tertiärstufe sowie im Weiterbildungsbereich mit Stipendien oder Darlehen fördern: \*
 
-Die Voraussetzung für die Beitragsberechtigung erfüllt, wer die Aufnahme- und Promotionsbestimmungen hinsichtlich des Ausbildungsganges nachweislich erfüllt.
-2
-Nach dem 40. Lebensjahr bei Ausbildungsbeginn besteht kein Anspruch auf Ausbildungsbeiträge.
-1
+- a) \* die Weiterbildung, um eine höhere Stufe im erlernten Berufsfeld zu erreichen, sofern diese Weiterbildung nicht durch andere Institutionen finanziert werden kann;
+- b) \* die Zweitausbildung aus zwingenden sozialen, familiären, wirtschaftlichen oder gesundheitlichen Gründen nach abgeschlossener Erstausbildung;
+- c) die Umschulung, wenn durch besondere Gründe der angestammte Beruf nicht mehr ausgeübt werden kann und die zwingende Umschulung nicht durch andere Institutionen gefördert werden kann.
 
-§ 8
+<sup>3</sup> In der Regel nicht beitragsberechtigt sind Aus- oder Weiterbildungen, wenn daneben eine existenzsichernde Erwerbstätigkeit ausgeübt werden kann. \*
 
-Beitragsberechtigte Ausbildungen
+###### § 9 Anerkannte Ausbildungsstätten
 
-Als beitragsberechtigte Ausbildungen auf der Sekundarstufe II und auf der Tertiärstufe gelten die
-Erstausbildung, die Vorbildung mit eingeschlossen, in Schulen und Lehrgängen nach der obligatorischen Schulzeit zur Erreichung eines vom Bund oder vom Kanton anerkannten Berufsziels.
-2
-Die Kommission für Ausbildungsbeiträge kann zudem auf der Sekundarstufe II und auf der Tertiärstufe mit Stipendien oder Darlehen fördern:
-a)
-die Weiterbildung in anerkannten Ausbildungsstätten und -gängen, um eine höhere Stufe
-im erlernten Berufsfeld zu erreichen, sofern diese Weiterbildung nicht durch andere Institutionen finanziert werden kann;
-b)
-die Zweitausbildung aus wirtschaftlichen, gesundheitlichen oder anderen zwingenden
-Gründen nach abgeschlossener Erstausbildung;
-c)
-die Umschulung, wenn durch besondere Gründe der angestammte Beruf nicht mehr ausgeübt werden kann und die zwingende Umschulung nicht durch andere Institutionen gefördert werden kann.
-1
+<sup>1</sup> Beitragsberechtigt sind Ausbildungsstätten und Ausbildungen in der Schweiz, welche öffentlich-rechtlichen Status besitzen.
 
-Keine Ausbildungsbeiträge werden gewährt, wenn neben der Aus- oder Weiterbildung eine existenzsichernde Erwerbstätigkeit zumutbar ist.
-3
-
-§ 9
-
-Anerkannte Ausbildungsstätten
-
-Beitragsberechtigt sind Ausbildungsstätten und Ausbildungen in der Schweiz, welche öffentlichrechtlichen Status besitzen.
-2
-In staatlichen Institutionen des Kantons Basel-Stadt mögliche Aus- oder Weiterbildungen, die an auswärtigen Ausbildungsstätten absolviert werden, begründen keinen Anspruch auf höhere Beiträge als
-für den Besuch der entsprechenden gleichwertigen Institution im Kanton oder in der Region.
-3
-Die Kommission für Ausbildungsbeiträge kann private und auswärtige Ausbildungsinstitutionen oder
-einzelne Ausbildungsgänge anerkennen.
-4
-Bei Ausbildungen im Ausland wird vorausgesetzt, dass die Person in Ausbildung die Aufnahmebedingungen für eine gleichwertige Ausbildung in der Schweiz auch erfüllen würde.
-1
-
-III. Bemessung der Ausbildungsbeiträge
-1. Grundlagen
-§ 10
-
-Bemessungsgrundsatz
-
-Ausbildungsbeiträge stellen einen Beitrag an die Ausbildungs- und Lebenshaltungskosten der Person
-in Ausbildung dar. Zur Bestimmung der Beiträge wird mit einem Familienbudget und einem Budget
-der gesuchstellenden Person gerechnet.
-2
-Bewerberinnen und Bewerber haben einen Stipendienanspruch, wenn sich aus ihrem Budget ein
-Fehlbetrag ergibt.
-1
-
-2
-
-Ausbildungsbeiträge: Vollziehungsverordnung
-
-§ 11
-
-491.110
-
-Änderung der massgeblichen Verhältnisse
-
-Die anerkannten Ausbildungs- und Lebenshaltungskosten sowie die anrechenbaren Eigen- und
-Fremdleistungen werden aufgrund der zu Beginn der jeweiligen Beitragsperiode bekannten Verhältnisse ermittelt.
-2
-Treten erhebliche Änderungen in den massgeblichen Verhältnissen ein, werden diese auf Gesuch hin
-für das zweite Semester der betreffenden Beitragsperiode berücksichtigt.
-1
-
-§ 12
-
-Stipendienrahmen
-
-Der jährliche Mindestbetrag eines Stipendiums beträgt CHF 1'200 p.a..
-Der jährliche Höchstbetrag eines Stipendiums beträgt ohne Ausbildungskosten und ohne zusätzliche
-Pendelpauschale:
-a)
-für eine bei den Eltern wohnende Person CHF 8'200,
-b)
-für eine in eigenem Haushalt lebende Person CHF 15'700,
-c)
-für eine in eigenem Haushalt in Partnerschaft lebende Person CHF 23'400.
-1
-2
+<sup>2</sup> In staatlichen Institutionen des Kantons Basel-Stadt mögliche Aus- oder Weiterbildungen, die an auswärtigen Ausbildungsstätten absolviert werden, begründen keinen Anspruch auf höhere Beiträge als für den Besuch der entsprechenden gleichwertigen Institution im Kanton oder in der Region.
 
-Für jedes Kind, für das die Person in Ausbildung unterhaltspflichtig ist, werden die Ansätze um CHF
-4'000 angehoben.
-3
+<sup>3</sup> Die Kommission für Ausbildungsbeiträge kann private und auswärtige Ausbildungsinstitutionen oder einzelne Ausbildungsgänge anerkennen.
 
-2. Familienbudget
-§ 13
+<sup>4</sup> Bei Ausbildungen im Ausland wird vorausgesetzt, dass die Person in Ausbildung die Aufnahmebedingungen für eine gleichwertige Ausbildung in der Schweiz auch erfüllen würde.
 
-Allgemeines
+# III. Bemessung der Ausbildungsbeiträge
 
-Im Familienbudget werden die finanziellen Verhältnisse der Eltern und ihrer im gleichen Haushalt
-lebenden Kinder erfasst. Wirtschaftlich selbstständige Kinder werden nicht berücksichtigt.
-2
-Bei Eltern, die getrennt leben, werden separate Budgets erstellt.
-3
-Bei Eltern, die ihrem gesuchstellenden Kind gerichtlich oder behördlich festgelegte Unterhaltsbeiträge zu erbringen haben, wird kein Budget erstellt.
-4
-Einkommen und Vermögen des Stiefelternteils werden angemessen berücksichtigt.
-5
-Zuwendungen Dritter werden ebenfalls berücksichtigt.
-1
+## 1. Grundlagen
 
-§ 14
+###### § 10 Bemessungsgrundsatz
 
-Einkünfte
+<sup>1</sup> Ausbildungsbeiträge stellen einen Beitrag an die Ausbildungs- und Lebenshaltungskosten der Person in Ausbildung dar. Zur Bestimmung der Beiträge wird mit einem Familienbudget und einem Budget der gesuchstellenden Person gerechnet.
 
-Im Familienbudget werden die tatsächlich erzielten und die zumutbarerweise erzielbaren Einkünfte
-angerechnet.
-2
-Als anrechenbares Einkommen wird im Familienbudget das Total der für die rechtskräftige Steuer veranlagung massgeblichen Einkünfte eingesetzt.
-3
-Ist die massgebliche Steuerveranlagung nicht rechtskräftig, wird auf die letzte rechtskräftige Steuerveranlagung abgestellt.
-4
-Fehlt eine Steuerveranlagung oder haben sich die Verhältnisse seither erheblich verändert, wird eine
-entsprechende Berechnung auf der Grundlage der letzten Lohnausweise und anderer Einkommensund Vermögensbelege vorgenommen.
-5
-Vom Total der Einkünfte werden für die im Haushalt lebenden Personen pro Elternteil CHF 2'000
-und pro Kind CHF 1'000 pauschal als Einkommensfreibetrag abgezogen.
-6
-Nicht berücksichtigt für das Total der Einkünfte werden: der Eigenmietwert und die Liegenschaftsunterhaltskosten sowie die Unterhaltsbeiträge, die für die in Ausbildung stehende Person mit eigenem
-Haushalt bestimmt sind.
-7
-Als Abzug vom Total der Einkünfte gelten: für Steuerpflichtige mit selbstständiger Erwerbstätigkeit
-oder Lohnabhängige ohne Pensionskasse Beiträge an die Säule 3a und beim Einkauf von Beitragsjahren für die 2. Säule oder die Pensionskasse gilt ein Freibetrag von maximal CHF 15'000 p.a..
-8
-Ergänzungsleistungen zur AHV und IV sowie kantonale Beihilfen werden zum Einkommen hinzugerechnet.
-1
+<sup>2</sup> Bewerberinnen und Bewerber haben einen Stipendienanspruch, wenn sich aus ihrem Budget ein Fehlbetrag ergibt.
 
-3
+###### § 11 Änderung der massgeblichen Verhältnisse
 
-Ausbildungsbeiträge: Vollziehungsverordnung
+<sup>1</sup> Die anerkannten Ausbildungs- und Lebenshaltungskosten sowie die anrechenbaren Eigen- und Fremdleistungen werden aufgrund der zu Beginn der jeweiligen Beitragsperiode bekannten Verhältnisse ermittelt.
 
-§ 15
+<sup>2</sup> Treten erhebliche Änderungen in den massgeblichen Verhältnissen ein, werden diese auf Gesuch hin für das zweite Semester der betreffenden Beitragsperiode berücksichtigt.
 
-491.110
+###### § 12 Stipendienrahmen
 
-Vermögen
+<sup>1</sup> Der jährliche Mindestbetrag eines Stipendiums beträgt Fr. 500 pro Jahr. \*
 
-Im Familienbudget werden 10% des steuerbaren Reinvermögens gemäss der gültigen rechtskräftigen
-Steuerveranlagung nach Abzug der geltenden Freibeträge (CHF 60'000 pro Elternteil und pro unterstütztes Kind CHF 15'000) als Einkommen angerechnet.
-1
+<sup>2</sup> Der jährliche Höchstbetrag eines Stipendiums beträgt grundsätzlich Fr. 19’000 pro Jahr. \*
 
-§ 16
+- a) \* …
+- b) \* …
+- c) \* …
 
-Anerkannte Lebenshaltungskosten
+<sup>3</sup> Für Personen in Ausbildung mit unterhaltspflichtigen Kindern gelten die Höchstansätze gemäss Art. 15 der Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen vom 18. Juni 2009, sofern diese den Höchstbetrag gemäss Abs. 2 übersteigen. \*
 
-Die anerkannten Lebenshaltungskosten setzen sich zusammen aus dem Grundbedarf für den Lebensunterhalt, den Wohnkosten, der medizinischen Grundversorgung sowie den Steuern und den Berufskosten.
-2
-Als Zuschlag zu den anerkannten Lebenshaltungskosten wird das um 20% erweiterte Total aus
-Grundbetrag und Wohnkosten gemäss Anhang gewährt.
-3
-Weitere unvermeidbare Auslagen können anerkannt werden. Diese müssen jedoch mit Belegen nachgewiesen werden.
-1
+## 2. Familienbudget
 
-§ 17
+###### § 13 Allgemeines
 
-Grundbedarf
+<sup>1</sup> Im Familienbudget werden die finanziellen Verhältnisse der Eltern und ihrer im gleichen Haushalt lebenden Kinder erfasst. Wirtschaftlich selbstständige Kinder werden nicht berücksichtigt.
 
-Der Grundbedarf richtet sich nach der Haushaltsgrösse und den im Anhang aufgeführten Höchstbe trägen.
-1
+<sup>2</sup> Bei Eltern, die getrennt leben, werden separate Budgets erstellt.
 
-§ 18
+<sup>3</sup> Bei Eltern, die ihrem gesuchstellenden Kind gerichtlich oder behördlich festgelegte Unterhaltsbeiträge zu erbringen haben, wird kein Budget erstellt.
 
-Wohnkosten
+<sup>4</sup> Einkommen und Vermögen des Stiefelternteils werden angemessen berücksichtigt.
 
-Als Wohnkosten werden die effektiven Wohnungsmietkosten einschliesslich Nebenkosten oder bei
-Wohneigentum die Summe des Hypothekarzinses und der Liegenschaftsunterhaltskosten angerechnet,
-jedoch limitiert bis zum Maximalsatz für die anerkannten Wohnkosten im Anhang. Die Anrechnung
-des Eigenmietwertes entfällt.
-1
+<sup>5</sup> Zuwendungen Dritter werden ebenfalls berücksichtigt.
 
-§ 19
+###### § 14 Einkünfte
 
-Medizinische Grundgversorgung
+<sup>1</sup> Im Familienbudget werden die tatsächlich erzielten und die zumutbarerweise erzielbaren Einkünfte angerechnet.
 
-Als medizinische Grundversorgungskosten werden die Prämien der obligatorischen Krankenpflegeversicherung (Grundversicherung) und die Kosten jährlicher Zahnkontrollen und Dentalhygiene sowie
-Zahnbehandlungskosten im Rahmen der im Anhang aufgeführten Pauschalen angerechnet.
-1
+<sup>2</sup> Als anrechenbares Einkommen wird im Familienbudget das Total der für die rechtskräftige Steuerveranlagung massgeblichen Einkünfte eingesetzt.
 
-§ 20
+<sup>3</sup> Ist die massgebliche Steuerveranlagung nicht rechtskräftig, wird auf die letzte rechtskräftige Steuerveranlagung abgestellt.
 
-Steuern und Berufskosten
+<sup>4</sup> Fehlt eine Steuerveranlagung oder haben sich die Verhältnisse seither erheblich verändert, wird eine entsprechende Berechnung auf der Grundlage der letzten Lohnausweise und anderer Einkommens- und Vermögensbelege vorgenommen.
 
-Als zusätzliche Ausgaben werden die Gemeinde-, die Kantons- und die Bundessteuern sowie die
-Berufskosten angerechnet.
-2
-Als anerkannte Berufskosten gelten die steuerrechtlich anerkannten Kosten sowie zusätzlich allfällige
-Fahrtkosten zwischen Wohnort- und Arbeitsstätte sowie die notwendigen Mehrkosten für auswärtige
-Verpflegung.
-1
+<sup>5</sup> Vom Total der Einkünfte werden für die im Haushalt lebenden Personen pro Elternteil Fr. 2'000 und pro Kind Fr. 1'000 pauschal als Einkommensfreibetrag abgezogen. \*
 
-§ 21
+<sup>6</sup> Nicht berücksichtigt für das Total der Einkünfte werden: der Eigenmietwert und die Liegenschaftsunterhaltskosten sowie die Unterhaltsbeiträge, die für die in Ausbildung stehende Person mit eigenem Haushalt bestimmt sind.
 
-Anrechnung eines Einnahmenüberschusses
+<sup>7</sup> Als Abzug vom Total der Einkünfte gelten: für Steuerpflichtige mit selbstständiger Erwerbstätigkeit oder Lohnabhängige ohne Pensionskasse Beiträge an die Säule 3a und beim Einkauf von Beitragsjahren für die 2. Säule oder die Pensionskasse gilt ein Freibetrag von maximal Fr. 15'000 p.a.. \*
 
-Ein im Familienbudget ausgewiesener Einnahmeüberschuss wird durch die Anzahl der in nachobligatorischer Ausbildung stehenden Kinder geteilt.
-2
-Das Ergebnis wird als Einnahme im persönlichen Budget angerechnet.
-3
-Bei Personen in Ausbildung gemäss § 28 Abs. 1 werden lediglich 35% des Ergebnisses als Einnahme
-im persönlichen Budget angerechnet.
-1
+<sup>8</sup> Ergänzungsleistungen zur AHV und IV sowie kantonale Beihilfen werden zum Einkommen hinzugerechnet.
 
-§ 22
+###### § 15 Vermögen
 
-Anrechnung eines Fehlbetrages
+<sup>1</sup> Im Familienbudget werden 10 % des steuerbaren Reinvermögens gemäss der gültigen rechtskräftigen Steuerveranlagung nach Abzug der geltenden Freibeträge (Fr. 60'000 pro Elternteil und pro unterstütztes Kind Fr. 15'000) als Einkommen angerechnet. \*
 
-Ein im Familienbudget ausgewiesener Fehlbetrag wird durch die Anzahl der im Familienbudget berücksichtigten Personen geteilt (Pro-Kopf-Anteil).
-2
-Das Ergebnis fliesst als Negativsaldo bei den Lebenshaltungskosten im persönlichen Budget der Person in Ausbildung ein, falls diese im Haushalt der Eltern lebt.
-1
+###### § 16 Anerkannte Lebenshaltungskosten
 
-4
+<sup>1</sup> Die anerkannten Lebenshaltungskosten setzen sich zusammen aus dem Grundbedarf für den Lebensunterhalt, den Wohnkosten, der medizinischen Grundversorgung sowie den Steuern und den Berufskosten.
 
-Ausbildungsbeiträge: Vollziehungsverordnung
+<sup>2</sup> Als Zuschlag zu den anerkannten Lebenshaltungskosten wird das um 20 % erweiterte Total aus Grundbedarf und Wohnkosten gewährt. \*
 
-491.110
+<sup>3</sup> Weitere unvermeidbare Auslagen können anerkannt werden. Diese müssen jedoch mit Belegen nachgewiesen werden.
 
-3. Budget der Person in Ausbildung
-§ 23
+###### § 17 Grundbedarf
 
-Budget der Person in Ausbildung
+<sup>1</sup> Der Grundbedarf richtet sich nach der Haushaltsgrösse und den anrechenbaren Ausgaben für den Lebensunterhalt. \*
 
-Im Budget der gesuchstellenden Person werden ihre Verhältnisse sowie bei Führung eines eigenen
-Haushaltes die Verhältnisse ihrer Partnerin bzw. ihres allfälligen Partners und ihrer Kinder erfasst.
-2
-Als Partnerin oder Partner gelten die Ehegattin oder der Ehegatte, die Partnerin oder der Partner in
-eingetragener Partnerschaft und die Partnerin oder der Partner in stabiler eheähnlicher Beziehung.
-1
+<sup>2</sup> Die Kommission für Ausbildungsbeiträge legt in einer Richtlinie die anrechenbaren Pauschalbeträge fest. \*
 
-§ 24
-1
+###### § 18 Wohnkosten
 
-Einkünfte
+<sup>1</sup> Als Wohnkosten werden die effektiven Wohnungsmietkosten einschliesslich Nebenkosten oder bei Wohneigentum die Summe des Hypothekarzinses und der Liegenschaftsunterhaltskosten angerechnet. \*
 
-Das Budget der Person in Ausbildung setzt sich zusammen aus:
-a)
-der finanziellen Beteiligung der Eltern und anderer unterstützungspflichtiger Personen gemäss § 21;
-b)
-tatsächlich erzielte und zumutbarerweise erzielbare Erwerbseinkünfte (inkl. Erwerbsersatz) der gesuchstellenden Person und ihrer Partnerin oder ihres Partners;
-c)
-weitere Einkünfte wie Unterhaltsbeiträge, Renten und Ergänzungsleistungen; wohnt die
-Person in Ausbildung jedoch bei ihren Eltern, so werden diese Beträge zum Einkommen
-der Eltern hinzugerechnet;
-d)
-Leistungen und Zuwendungen Dritter, namentlich von Privatpersonen, Gemeinden und
-Stiftungen.
+<sup>2</sup> Die Kommission für Ausbildungsbeiträge legt in einer Richtlinie Höchstbeträge für die anrechenbaren Wohnkosten fest. \*
 
-Die Kommission für Ausbildungsbeiträge definiert in einer Richtlinie die Freibeträge für den Ausbildungslohn und den allfälligen Erwerb der Person in Ausbildung sowie ihrer Partnerin oder ihres Part ners.
-2
+###### § 19 Medizinische Grundversorgung \*
 
-§ 25
+<sup>1</sup> Als medizinische Grundversorgungskosten werden die Prämien der obligatorischen Krankenpflegeversicherung (Grundversicherung) und die Zahnbehandlungskosten angerechnet. \*
 
-Anrechnung des Vermögens
+<sup>2</sup> Die Kommission für Ausbildungsbeiträge legt in einer Richtlinie Pauschalen für die anrechenbaren Prämien der Grundversicherung sowie für Zahnbehandlungskosten unter Berücksichtigung der kantonalen Prämienverbilligung fest. \*
 
-Im Budget der gesuchstellenden Person werden 25% des effektiven Vermögens zu Beginn der Beitragsperiode nach Abzug eines Freibetrages von CHF 10'000 angerechnet.
-2
-Das Vermögen der Partnerin oder des Partners wird nach Abzug eines Freibetrages von CHF 20'000
-ebenfalls zu 25% hinzugerechnet.
-3
-Eine zumutbare Vermögensbildung beziehungsweise Vermögenserhaltung wird angerechnet.
-1
+###### § 20 Steuern und Berufskosten
 
-§ 26
+<sup>1</sup> Als zusätzliche Ausgaben werden die Gemeinde-, die Kantons- und die Bundessteuern sowie die Berufskosten angerechnet.
 
-Ausbildungskosten
+<sup>2</sup> Als anerkannte Berufskosten gelten die steuerrechtlich anerkannten Kosten sowie zusätzlich allfällige Fahrtkosten zwischen Wohnort und Arbeitsort und die notwendigen Mehrkosten für auswärtige Verpflegung. \*
 
-Die Kommission für Ausbildungsbeiträge definiert für die häufig gewählten Ausbildungen einheitli che Durchschnittsansätze der reinen Ausbildungskosten. Diese setzen sich zusammen aus Studien- und
-Prüfungsgebühren sowie einem Beitrag an die Material-, Bücher- und Informatikkosten.
-2
-Die Kommission definiert Pauschalen für die anfallenden Pendelkosten zwischen Wohn- und Ausbildungsort.
-3
-Die Kommission ist verpflichtet, die Pauschalen bei wesentlichen Veränderungen der Kostennormen
-den gewandelten Verhältnissen entsprechend neu festzusetzen.
-1
+<sup>3</sup> Die Kommission für Ausbildungsbeiträge legt in einer Richtlinie die Höchstbeträge der anrechenbaren Fahrt- und Verpflegungskosten fest. \*
 
-§ 27
+###### § 21 Anrechnung eines Einnahmenüberschusses
 
-Anrechenbare Lebenshaltungskosten im Haushalt der Eltern
+<sup>1</sup> Ein im Familienbudget ausgewiesener Einnahmeüberschuss wird durch die Anzahl der in nachobligatorischer Ausbildung stehenden Kinder geteilt.
 
-Bei gesuchstellenden Personen, die im Haushalt der Eltern wohnen, wird ein im Familienbudget ausgewiesener Fehlbetrag durch die Anzahl der im Familienbudget berücksichtigten Personen geteilt
-(Pro-Kopf-Anteil) und als Negativsaldo bei den Lebenshaltungskosten angerechnet.
-2
-Die Kommission für Ausbildungsbeiträge definiert für die notwendigen Kosten für Transport und
-auswärtige Verpflegung am Ausbildungsort einheitliche Durchschnittsansätze.
-1
+<sup>2</sup> Das Ergebnis wird als Einnahme im persönlichen Budget angerechnet.
 
-5
+<sup>3</sup> Bei Personen in Ausbildung gemäss § 28 Abs. 1 werden lediglich 35 % des Ergebnisses als Einnahme im persönlichen Budget angerechnet. \*
 
-Ausbildungsbeiträge: Vollziehungsverordnung
+###### § 22 Anrechnung eines Fehlbetrages
 
-§ 28
+<sup>1</sup> Ein im Familienbudget ausgewiesener Fehlbetrag wird durch die Anzahl der im Familienbudget berücksichtigten Personen geteilt (Pro-Kopf-Anteil).
 
-491.110
+<sup>2</sup> Das Ergebnis fliesst als Negativsaldo bei den Lebenshaltungskosten im persönlichen Budget der Person in Ausbildung ein, falls diese im Haushalt der Eltern lebt.
 
-Eigener Haushalt
+## 3. Budget der Person in Ausbildung
 
-Die Kosten eines eigenen Haushalts werden bei der Stipendienberechnung nur berücksichtigt, wenn
-die Bewerberin oder der Bewerber
-a)
-nach Abschluss einer berufsbefähigenden Erstausbildung mindestens zwei Jahre finanziell unabhängig war;
-b)
-mindestens vier Jahre durch eigene Erwerbstätigkeit finanziell unabhängig war;
-c)
-mindestens vier Jahre einen eigenen Haushalt mit Unmündigen oder Pflegebedürftigen
-geführt hat.
-1
+###### § 23 Budget der Person in Ausbildung
 
-Ferner werden die Kosten eines eigenen Haushalts nur berücksichtigt, wenn die Bewerberin oder der
-Bewerber aus zwingenden Gründen nicht bei den Eltern wohnen kann. Als wichtige Gründe gelten
-insbesondere:
-a)
-eine Reisezeit mit öffentlichen Verkehrsmitteln zwischen dem elterlichen Wohnort und
-dem Ausbildungsort von über einer Stunde pro Weg;
-b)
-sehr schwerwiegende soziale, familiäre oder gesundheitliche Probleme;
-c)
-das Führen eines Haushalts mit eigenen Kindern (oder mit der Partnerin oder dem Part ner).
-2
+<sup>1</sup> Im Budget der gesuchstellenden Person werden ihre Verhältnisse sowie bei Führung eines eigenen Haushaltes die Verhältnisse ihrer Partnerin bzw. ihres allfälligen Partners und ihrer Kinder erfasst.
 
-§ 29
+<sup>2</sup> Als Partnerin oder Partner gelten die Ehegattin oder der Ehegatte, die Partnerin oder der Partner in eingetragener Partnerschaft und die Partnerin oder der Partner in stabiler eheähnlicher Beziehung, die mehr als zwei Jahre andauert oder wenn gemeinsame Kinder vorhanden sind. \*
 
-Anerkannte Lebenshaltungskosten im eigenen Haushalt
+###### § 24 Einkünfte
 
-Die anrechenbaren Lebenshaltungskosten für Auszubildende mit eigenem Haushalt richten sich nach
-den §§ 17 bis 20 und den im Anhang aufgeführten Höchstbeträgen für das Budget der Person in Ausbildung.
-1
+<sup>1</sup> Das Budget der Person in Ausbildung setzt sich zusammen aus:
 
-§ 30
+- a) der finanziellen Beteiligung der Eltern und anderer unterstützungspflichtiger Personen gemäss § 21;
+- b) tatsächlich erzielte und zumutbarerweise erzielbare Erwerbseinkünfte (inkl. Erwerbsersatz) der gesuchstellenden Person und ihrer Partnerin oder ihres Partners;
+- c) weitere Einkünfte wie Unterhaltsbeiträge, Renten und Ergänzungsleistungen; wohnt die Person in Ausbildung jedoch bei ihren Eltern, so werden diese Beträge zum Einkommen der Eltern hinzugerechnet;
+- d) Leistungen und Zuwendungen Dritter, namentlich von Privatpersonen, Gemeinden und Stiftungen.
 
-Fehlbetrag
+<sup>2</sup> Die Kommission für Ausbildungsbeiträge definiert in einer Richtlinie die Freibeträge für den Ausbildungslohn und den allfälligen Erwerb der Person in Ausbildung sowie ihrer Partnerin oder ihres Partners.
 
-Bei verheirateten oder in Partnerschaft lebenden Auszubildenden wird ein im persönlichen Budget
-ausgewiesener Fehlbetrag halbiert.
-1
+###### § 25 Anrechnung des Vermögens
 
-IV. Darlehen
-§ 31
+<sup>1</sup> Im Budget der gesuchstellenden Person werden 25 % des effektiven Vermögens zu Beginn der Beitragsperiode nach Abzug eines Freibetrages von Fr. 10'000 angerechnet. \*
 
-Darlehen in Verbindung mit Stipendien
+<sup>2</sup> Das Vermögen der Partnerin oder des Partners wird nach Abzug eines Freibetrages von Fr. 20'000 ebenfalls zu 25 % hinzugerechnet. \*
 
-Das Amt kann Darlehen in Verbindung mit Stipendien gewähren, wenn die Stipendien zur Deckung
-der Ausbildungs- und Lebenskosten der Bewerberin oder des Bewerbers nicht ausreichen.
-2
-Auszahlungen und Rückzahlungen erfolgen beim Amt.
-3
-In der Regel wird die Stellung einer Solidarschuldnerin oder eines Solidarschuldners verlangt.
-1
+<sup>3</sup> Eine zumutbare Vermögensbildung beziehungsweise Vermögenserhaltung wird angerechnet.
 
-§ 32
+###### § 26 Ausbildungskosten
 
-Darlehen für Weiterbildungen, Zweitausbildungen und Umschulungen
+<sup>1</sup> Die Kommission für Ausbildungsbeiträge definiert für die häufig gewählten Ausbildungen einheitliche Durchschnittsansätze der reinen Ausbildungskosten. Diese setzen sich zusammen aus Studien- und Prüfungsgebühren sowie einem Beitrag an die Material-, Bücher- und Informatikkosten.
 
-Darlehen können an Bewerberinnen oder Bewerber für die Absolvierung einer Weiterbildung, einer
-Zweitausbildung oder einer Umschulung zugesprochen werden.
-1
+<sup>2</sup> Die Kommission definiert Pauschalen für die anfallenden Pendelkosten zwischen Wohn- und Ausbildungsort.
 
-§ 33
+<sup>3</sup> Die Kommission ist verpflichtet, die Pauschalen bei wesentlichen Veränderungen der Kostennormen den gewandelten Verhältnissen entsprechend neu festzusetzen.
 
-Darlehen ohne Stipendienanspruch
+###### § 27 Anrechenbare Lebenshaltungskosten im Haushalt der Eltern
 
-Darlehen können an Bewerberinnen und Bewerber zugesprochen werden, welche aus finanziellen
-Gründen keine Stipendien beanspruchen können und deren Ausbildung ohne Ausbildungsbeiträge unmöglich oder erheblich gefährdet wäre.
-1
+<sup>1</sup> Bei gesuchstellenden Personen, die im Haushalt der Eltern wohnen, wird ein im Familienbudget ausgewiesener Fehlbetrag durch die Anzahl der im Familienbudget berücksichtigten Personen geteilt (Pro-Kopf-Anteil) und als Negativsaldo bei den Lebenshaltungskosten angerechnet.
 
-§ 34
+<sup>2</sup> Die Kommission für Ausbildungsbeiträge definiert für die notwendigen Kosten für Transport und auswärtige Verpflegung am Ausbildungsort einheitliche Durchschnittsansätze.
 
-Rückzahlung
+###### § 28 Eigener Haushalt
 
-Das Amt kann auf Rückzahlung des Darlehens während der ersten beiden Jahre nach Ausbildungsab schluss verzichten.
-1
+<sup>1</sup> Die Kosten eines eigenen Haushalts werden bei der Stipendienberechnung nur berücksichtigt, wenn die Bewerberin oder der Bewerber
 
-6
+- a) nach Abschluss einer berufsbefähigenden Erstausbildung mindestens zwei Jahre finanziell unabhängig war;
+- b) mindestens vier Jahre durch eigene Erwerbstätigkeit finanziell unabhängig war;
+- c) mindestens vier Jahre einen eigenen Haushalt mit Unmündigen oder Pflegebedürftigen geführt hat.
 
-Ausbildungsbeiträge: Vollziehungsverordnung
+<sup>2</sup> Ferner werden die Kosten eines eigenen Haushalts nur berücksichtigt, wenn die Bewerberin oder der Bewerber aus zwingenden Gründen nicht bei den Eltern wohnen kann. Als wichtige Gründe gelten insbesondere:
 
-491.110
+- a) eine Reisezeit mit öffentlichen Verkehrsmitteln zwischen dem elterlichen Wohnort und dem Ausbildungsort von über einer Stunde pro Weg;
+- b) sehr schwerwiegende soziale, familiäre oder gesundheitliche Probleme;
+- c) das Führen eines Haushalts mit eigenen Kindern (oder mit der Partnerin oder dem Partner).
 
-Die Rückzahlung erfolgt nach einem auf die ökonomischen Verhältnisse der Darlehensschuldnerin
-bzw. des Darlehensschuldners Rücksicht nehmenden, durch das Amt zu genehmigenden Plan, wobei
-die jährlichen Rückzahlungsraten mindestens ein Zwölftel der Schuld und nicht weniger als CHF
-2'400 betragen sollen.
-3
-Das Amt überwacht die Rückzahlung der Darlehen.
-4
-Kommt ein den gesetzlichen Anforderungen entsprechender Zahlungsplan nicht zustande, wird er
-nicht eingehalten oder ist die Darlehensschuldnerin oder der Darlehensschuldner mit Zinszahlungen
-oder vereinbarten Amortisationen im Rückstand, so kann das Amt die ganze Schuld für fällig erklären.
-2
+###### § 29 Anerkannte Lebenshaltungskosten im eigenen Haushalt
 
-§ 35
+<sup>1</sup> Die anrechenbaren Lebenshaltungskosten für Auszubildende mit eigenem Haushalt richten sich nach den §§ 17 - 20 und den von der Kommission für Ausbildungsbeiträge festgelegten Höchstbeträgen für das Budget der Person in Ausbildung. \*
 
-Verzinsung
+###### § 30 \* …
 
-Darlehen sind nach Abschluss oder Abbruch der Ausbildung ab folgendem Monatsbeginn zu 4% zu
-verzinsen.
-2
-Der Zins wird einmal jährlich fällig. In der Regel kann der Zins nicht gestundet werden.
-3
-Nicht bezahlte Zinsen werden per Ende Kalenderjahr zum Kapital geschlagen und verzinst.
-1
+# IV. Darlehen
 
-§ 36
+###### § 31 Darlehen in Verbindung mit Stipendien
 
-Erlass der Rückzahlung und Fristerstreckung in Härtefällen
+<sup>1</sup> Das Amt kann Darlehen in Verbindung mit Stipendien gewähren, wenn die Stipendien zur Deckung der Ausbildungs- und Lebenskosten der Bewerberin oder des Bewerbers nicht ausreichen.
 
-Gesuche um Fristerstreckung oder Erlass der Rückzahlung sind an das Amt für Ausbildungsbeiträge
-zu richten.
-2
-Die Kommission für Ausbildungsbeiträge entscheidet auf Antrag des Amtes über Gesuche um Erlass
-der Rückzahlung.
-1
+<sup>2</sup> Auszahlungen und Rückzahlungen erfolgen beim Amt.
 
-V. Organisation
-§ 37
+<sup>3</sup> In der Regel wird die Stellung einer Solidarschuldnerin oder eines Solidarschuldners verlangt.
 
-Kommission für Ausbildungsbeiträge
+###### § 32 Darlehen für Weiterbildungen, Zweitausbildungen und Umschulungen
 
-Die Kommission für Ausbildungsbeiträge wird von ihrer Präsidentin oder ihrem Präsidenten einberufen, sooft es die Geschäfte erfordern. Sie ist beschlussfähig bei Anwesenheit von fünf Mitgliedern.
-2
-Sie entscheidet durch offenes Handmehr.
-3
-Sie verabschiedet Budget, Rechnung und Jahresbericht des Amtes für Ausbildungsbeiträge zuhanden
-des Erziehungsdepartements.
-4
-Sie begutachtet oder stellt Anträge auf Änderung des Gesetzes betreffend Ausbildungsbeiträge und
-dessen Vollziehungsverordnung.
-1
+<sup>1</sup> Darlehen können an Bewerberinnen oder Bewerber für die Absolvierung einer Weiterbildung, einer Zweitausbildung oder einer Umschulung zugesprochen werden.
 
-§ 38
+###### § 33 Darlehen ohne Stipendienanspruch
 
-Leiterin oder Leiter des Amtes für Ausbildungsbeiträge
+<sup>1</sup> Darlehen können an Bewerberinnen und Bewerber zugesprochen werden, welche aus finanziellen Gründen keine Stipendien beanspruchen können und deren Ausbildung ohne Ausbildungsbeiträge unmöglich oder erheblich gefährdet wäre.
 
-Die Leiterin oder der Leiter des Amtes wird vom Regierungsrat auf den Vorschlag des Erziehungsdepartements gewählt.
-2
-Sie oder er unterbreitet der Kommission für Ausbildungsbeiträge zuhanden des Erziehungsdepartements das Budget, die Jahresrechnung und den Jahresbericht ihrer resp. seiner Amtsstelle.
-3
-Sie oder er nimmt an den Sitzungen der Kommission mit beratender Stimme teil und führt deren Sekretariat.
-4
-Sie oder er verfügt über die für Ausbildungsbeiträge und Beiträge an die Stipendienfonds freigegebe nen finanziellen Mittel.
-1
+###### § 34 Rückzahlung
 
-§ 39
+<sup>1</sup> Das Amt kann auf Rückzahlung des Darlehens während der ersten beiden Jahre nach Ausbildungsabschluss verzichten.
 
-Kompetenzen Amt-Kommission
+<sup>2</sup> Die Rückzahlung erfolgt nach einem auf die ökonomischen Verhältnisse der Darlehensschuldnerin bzw. des Darlehensschuldners Rücksicht nehmenden, durch das Amt zu genehmigenden Plan, wobei die jährlichen Rückzahlungsraten mindestens ein Zwölftel der Schuld und nicht weniger als Fr. 2'400 betragen sollen. \*
 
-Das Amt entscheidet über die Gewährung von Stipendien in allen jenen Fällen, in welchen nach dem
-Gesetz und nach dieser Vollziehungsverordnung ein Anspruch auf Beiträge besteht.
-2
-In allen übrigen Fällen entscheidet die Kommission auf Antrag des Amtes.
-3
-Die Kommission ergänzt diese Vollziehungsverordnung durch Richtlinien.
-4
-Sie ist befugt, den Entscheid über bestimmte Kategorien von Fällen an das Amt zu delegieren.
-5
-Die Kommission entscheidet über Probleme grundsätzlicher Art, die sich im Zusammenhang mit Gesuchen ergeben, und die ihr vom Amt vorgelegt werden.
-1
+<sup>3</sup> Das Amt überwacht die Rückzahlung der Darlehen.
 
-7
+<sup>4</sup> Kommt ein den gesetzlichen Anforderungen entsprechender Zahlungsplan nicht zustande, wird er nicht eingehalten oder ist die Darlehensschuldnerin oder der Darlehensschuldner mit Zinszahlungen oder vereinbarten Amortisationen im Rückstand, so kann das Amt die ganze Schuld für fällig erklären.
 
-Ausbildungsbeiträge: Vollziehungsverordnung
+###### § 35 Verzinsung
 
-§ 40
-1
+<sup>1</sup> Darlehen sind nach Abschluss oder Abbruch der Ausbildung ab folgendem Monatsbeginn zu 4 % zu verzinsen. \*
 
-491.110
+<sup>2</sup> Der Zins wird einmal jährlich fällig. In der Regel kann der Zins nicht gestundet werden.
 
-Bundesbeiträge
+<sup>3</sup> Nicht bezahlte Zinsen werden per Ende Kalenderjahr zum Kapital geschlagen und verzinst.
 
-Die Abrechnung über die Bundesbeiträge an Stipendien und Darlehen erfolgt durch das Amt.
+###### § 36 Erlass der Rückzahlung und Fristerstreckung in Härtefällen
 
-VI. Übergangs- und Schlussbestimmungen
-§ 41
+<sup>1</sup> Gesuche um Fristerstreckung oder Erlass der Rückzahlung sind an das Amt für Ausbildungsbeiträge zu richten.
 
-Härtefallregelung
+<sup>2</sup> Die Kommission für Ausbildungsbeiträge entscheidet auf Antrag des Amtes über Gesuche um Erlass der Rückzahlung.
 
-Die bei Wirksamkeit dieser Verordnung hängigen Gesuche und Verfahren werden nach neuem Recht
-behandelt. In Härtefällen kann bisherigen Stipendienbezügerinnen und Stipendienbezügern, die durch
-den neuen Berechnungsmodus schlechter gestellt würden, der Besitzstand gewährt werden.
-1
+# V. Organisation
 
-Schlussbestimmung
-Diese Verordnung ist zu publizieren; sie wird gleichzeitig mit der Änderung 2) des Gesetzes über die
-Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz
-Sozialleistungen, SoHaG) wirksam. 3) Auf den gleichen Zeitpunkt wird die Vollziehungsverordnung
-vom 9. Januar 1968 zum Gesetz betreffend Ausbildungsbeiträge vom 12. Oktober 1967 aufgehoben.
+###### § 37 Kommission für Ausbildungsbeiträge
 
-2)
-3)
+<sup>1</sup> Die Kommission für Ausbildungsbeiträge wird von ihrer Präsidentin oder ihrem Präsidenten einberufen, sooft es die Geschäfte erfordern. Sie ist beschlussfähig bei Anwesenheit von fünf Mitgliedern.
 
-Änderung vom 11. 1. 2012.
-Wirksam seit 26. 2. 2012.
+<sup>2</sup> Sie entscheidet durch offenes Handmehr.
 
-8
+<sup>3</sup> Sie verabschiedet den Jahresbericht des Amtes für Ausbildungsbeiträge zuhanden des Erziehungsdepartements sowie das Budget und die Rechnung zuhanden des Regierungsrates. \*
 
-Ausbildungsbeiträge: Vollziehungsverordnung
+<sup>4</sup> Sie begutachtet oder stellt Anträge auf Änderung des Gesetzes betreffend Ausbildungsbeiträge und dessen Vollziehungsverordnung.
 
-Anhang 491.110
+###### § 38 Leiterin oder Leiter des Amtes für Ausbildungsbeiträge
 
-Anhang: Anerkannte stipendienberechtigte Normkosten
-A. Familienbudget
-1. Grundbedarf
-Haushaltsgrösse
+<sup>1</sup> Die Leiterin oder der Leiter des Amtes wird vom Regierungsrat auf den Vorschlag des Erziehungsdepartements gewählt.
 
-pro Jahr
+<sup>2</sup> Sie oder er unterbreitet der Kommission für Ausbildungsbeiträge das Budget, die Jahresrechnung und den Jahresbericht ihrer bzw. seiner Amtsstelle. \*
 
-1-Personenhaushalt
-2-Personenhaushalt
-3-Personenhaushalt
-4-Personenhaushalt
-5-Personenhaushalt
-6-Personenhaushalt
-7-Personenhaushalt
-pro weitere Person
+<sup>3</sup> Sie oder er nimmt an den Sitzungen der Kommission mit beratender Stimme teil und führt deren Sekretariat.
 
-CHF 12’000
-CHF 18’000
-CHF 22’000
-CHF 25’400
-CHF 28’700
-CHF 32’000
-CHF 35’300
-CHF 3’300
+<sup>4</sup> Sie oder er verfügt über die für Ausbildungsbeiträge und Beiträge an die Stipendienfonds freigegebenen finanziellen Mittel.
 
-2. Wohnkosten maximal
-Haushaltsgrösse
+###### § 39 Kompetenzen Amt-Kommission
 
-pro Jahr
+<sup>1</sup> Das Amt entscheidet über die Gewährung von Stipendien in allen jenen Fällen, in welchen nach dem Gesetz und nach dieser Vollziehungsverordnung ein Anspruch auf Beiträge besteht.
 
-1-Personenhaushalt
-2-Personenhaushalt
-3-Personenhaushalt
-4-Personenhaushalt
-5-Personenhaushalt
-6 und mehr Personen
+<sup>2</sup> In allen übrigen Fällen entscheidet die Kommission auf Antrag des Amtes.
 
-CHF 12’000
-CHF 15’600
-CHF 18’000
-CHF 20’400
-CHF 22’800
-CHF 25’000
+<sup>3</sup> Die Kommission ergänzt diese Vollziehungsverordnung durch Richtlinien.
 
-3. Medizinische Grundversorgung
-pro Person
+<sup>4</sup> Sie ist befugt, den Entscheid über bestimmte Kategorien von Fällen an das Amt zu delegieren.
 
-pro Jahr
+<sup>5</sup> Die Kommission entscheidet über Probleme grundsätzlicher Art, die sich im Zusammenhang mit Gesuchen ergeben, und die ihr vom Amt vorgelegt werden.
 
-Kinder (0 - 18 Jahre)
-Junge Erwachsenen (ab 19 Jahren)
-Eltern
+###### § 40 Bundesbeiträge
 
-CHF 1’300
-CHF 3’600
-CHF 5’400
+<sup>1</sup> Die Abrechnung über die Bundesbeiträge an Stipendien und Darlehen erfolgt durch das Amt.
 
-1
+# VI. Übergangs- und Schlussbestimmungen
 
-Ausbildungsbeiträge: Vollziehungsverordnung
+###### § 41 Härtefallregelung
 
-Anhang 491.110
+<sup>1</sup> Die bei Wirksamkeit dieser Verordnung hängigen Gesuche und Verfahren werden nach neuem Recht behandelt. In Härtefällen kann bisherigen Stipendienbezügerinnen und Stipendienbezügern, die durch den neuen Berechnungsmodus schlechter gestellt würden, der Besitzstand gewährt werden.
 
-B. Persönliches Budget / Budget der Person in Ausbildung
-1. Grundbedarf
-Haushaltsgrösse
+*Schlussbestimmung*
 
-pro Jahr
+Diese Verordnung ist zu publizieren; sie wird gleichzeitig mit der Änderung[^3] des Gesetzes über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz Sozialleistungen, SoHaG) wirksam.[^4] Auf den gleichen Zeitpunkt wird die Vollziehungsverordnung vom 9. Januar 1968 zum Gesetz betreffend Ausbildungsbeiträge vom 12. Oktober 1967 aufgehoben.
 
-1-Personenhaushalt
-2-Personenhaushalt
-3-Personenhaushalt
-4-Personenhaushalt
-5-Personenhaushalt
-6-Personenhaushalt
-7-Personenhaushalt
-pro weitere Person
+KB 12.11.2011
 
-CHF 12’000
-CHF 18’000
-CHF 22’000
-CHF 25’400
-CHF 28’700
-CHF 32’000
-CHF 35’300
-CHF 3’300
+# Anhänge
 
-2. Wohnkosten maximal
-Haushaltsgrösse
+- [Anhang 491.110: Anerkannte stipendienberechtigte Normkosten](#)
 
-pro Jahr
+# Änderungstabelle - Nach Beschluss
 
-1-Personenhaushalt
-2-Personenhaushalt
-3-Personenhaushalt
-4-Personenhaushalt
-5-Personenhaushalt
-6-Personenhaushalt
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 08.11.2011 | 26.02.2012 | Erlass | Erstfassung | KB 12.11.2011 |
+| 03.05.2022 | 01.06.2022 | § 1 Abs. 2 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 6 Abs. 2 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 8 Abs. 2 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 8 Abs. 2, lit. a) | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 8 Abs. 2, lit. b) | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 8 Abs. 3 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 12 Abs. 1 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 12 Abs. 2 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 12 Abs. 2, lit. a) | aufgehoben | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 12 Abs. 2, lit. b) | aufgehoben | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 12 Abs. 2, lit. c) | aufgehoben | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 12 Abs. 3 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 14 Abs. 5 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 14 Abs. 7 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 15 Abs. 1 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 16 Abs. 2 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 17 Abs. 1 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 17 Abs. 2 | eingefügt | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 18 Abs. 1 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 18 Abs. 2 | eingefügt | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 19 | Titel geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 19 Abs. 1 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 19 Abs. 2 | eingefügt | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 20 Abs. 2 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 20 Abs. 3 | eingefügt | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 21 Abs. 3 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 23 Abs. 2 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 25 Abs. 1 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 25 Abs. 2 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 29 Abs. 1 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 30 | aufgehoben | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 34 Abs. 2 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 35 Abs. 1 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 37 Abs. 3 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | § 38 Abs. 2 | geändert | KB 07.05.2022 |
+| 03.05.2022 | 01.06.2022 | Anhang 491.110 | aufgehoben | KB 07.05.2022 |
 
-CHF 9’600
-CHF 12’000
-CHF 15’600
-CHF 18’000
-CHF 20’400
-CHF 22’800
+# Änderungstabelle - Nach Artikel
 
-3. Medizinische Grundversorgung
-pro Person
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.11.2011 | 26.02.2012 | Erstfassung | KB 12.11.2011 |
+| § 1 Abs. 2 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 6 Abs. 2 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 8 Abs. 2 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 8 Abs. 2, lit. a) | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 8 Abs. 2, lit. b) | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 8 Abs. 3 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 12 Abs. 1 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 12 Abs. 2 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 12 Abs. 2, lit. a) | 03.05.2022 | 01.06.2022 | aufgehoben | KB 07.05.2022 |
+| § 12 Abs. 2, lit. b) | 03.05.2022 | 01.06.2022 | aufgehoben | KB 07.05.2022 |
+| § 12 Abs. 2, lit. c) | 03.05.2022 | 01.06.2022 | aufgehoben | KB 07.05.2022 |
+| § 12 Abs. 3 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 14 Abs. 5 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 14 Abs. 7 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 15 Abs. 1 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 16 Abs. 2 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 17 Abs. 1 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 17 Abs. 2 | 03.05.2022 | 01.06.2022 | eingefügt | KB 07.05.2022 |
+| § 18 Abs. 1 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 18 Abs. 2 | 03.05.2022 | 01.06.2022 | eingefügt | KB 07.05.2022 |
+| § 19 | 03.05.2022 | 01.06.2022 | Titel geändert | KB 07.05.2022 |
+| § 19 Abs. 1 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 19 Abs. 2 | 03.05.2022 | 01.06.2022 | eingefügt | KB 07.05.2022 |
+| § 20 Abs. 2 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 20 Abs. 3 | 03.05.2022 | 01.06.2022 | eingefügt | KB 07.05.2022 |
+| § 21 Abs. 3 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 23 Abs. 2 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 25 Abs. 1 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 25 Abs. 2 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 29 Abs. 1 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 30 | 03.05.2022 | 01.06.2022 | aufgehoben | KB 07.05.2022 |
+| § 34 Abs. 2 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 35 Abs. 1 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 37 Abs. 3 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| § 38 Abs. 2 | 03.05.2022 | 01.06.2022 | geändert | KB 07.05.2022 |
+| Anhang 491.110 | 03.05.2022 | 01.06.2022 | aufgehoben | KB 07.05.2022 |
 
-pro Jahr
-
-Kinder (0 - 18 Jahre)
-Junge Erwachsenen (ab 19 Jahren)
-Erwachsene (ab 25 Jahren)
-
-CHF 1’000
-CHF 3’000
-CHF 4’000
-
-2
+[^1]: Fassung vom 3. Mai 2022, in Kraft seit 1. Juni 2022 (KB 07.05.2022)
+[^2]: SG 491.100.
+[^3]: Änderung vom 11. 1. 2012.
+[^4]: Wirksam seit 26. 2. 2012.
