@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.1"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2019-06-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/4820/show_as_json"
+version: "2022-06-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/5209/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die wirkungsorientierte Verwaltungsführung
 
 (WoV-G)
 
-Vom 03.09.2003 (Stand 01.06.2019)
+Vom 03.09.2003 (Stand 01.06.2022)
 
 Der Kantonsrat von Solothurn
 
@@ -226,9 +226,14 @@ beschliesst:
 
 <sup>1</sup> Die Mehrheit der Mitglieder des Kantonsrates kann ausnahmsweise im Voranschlag einen Aufwandüberschuss beschliessen.
 
-<sup>2</sup> Ein Verlustvortrag muss innert vier Jahren seit dem erstmaligen Entstehen abgetragen werden.
+<sup>2</sup> Weist das für die Defizitbremse massgebende Kapital einen negativen Saldo aus, muss dieser innert vier Jahren seit dem erstmaligen Entstehen abgetragen werden.\*
 
-<sup>3</sup> Ein Verlustvortrag, der nach Absatz 2 abzutragen ist, liegt vor, wenn die Bilanz ohne Anrechnung der als Folge der Ausfinanzierung der Pensionskasse am 1. Januar 2015 erfolgten Verpflichtung einen Fehlbetrag aufweist.\*
+<sup>3</sup> Das für die Defizitbremse massgebende Kapital setzt sich wie folgt zusammen:\*
+
+- a)\* Aktiven gemäss Bilanz;
+- b)\* abzüglich Fremdkapital gemäss Bilanz;
+- c)\* abzüglich den Spezialfinanzierungen im Eigenkapital;
+- d)\* zuzüglich der verbleibenden Verpflichtung aus der Ausfinanzierung der Pensionskasse Kanton Solothurn, welche über 40 Jahre nach dem 1. Januar 2015 mittels Annuität getilgt wird.
 
 ###### § 24 Geschäftsbericht
 
@@ -958,6 +963,12 @@ GS 98, 185
 | 19.12.2018 | 01.06.2019 | § 79 Abs. 4 | geändert | GS 2018, 36 |
 | 19.12.2018 | 01.06.2019 | § 79 Abs. 5 | eingefügt | GS 2018, 36 |
 | 19.12.2018 | 01.06.2019 | § 81 Abs. 1 | geändert | GS 2018, 36 |
+| 08.12.2021 | 01.06.2022 | § 23<sup>bis</sup> Abs. 2 | geändert | GS 2021, 62 |
+| 08.12.2021 | 01.06.2022 | § 23<sup>bis</sup> Abs. 3 | geändert | GS 2021, 62 |
+| 08.12.2021 | 01.06.2022 | § 23<sup>bis</sup> Abs. 3, a) | eingefügt | GS 2021, 62 |
+| 08.12.2021 | 01.06.2022 | § 23<sup>bis</sup> Abs. 3, b) | eingefügt | GS 2021, 62 |
+| 08.12.2021 | 01.06.2022 | § 23<sup>bis</sup> Abs. 3, c) | eingefügt | GS 2021, 62 |
+| 08.12.2021 | 01.06.2022 | § 23<sup>bis</sup> Abs. 3, d) | eingefügt | GS 2021, 62 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -977,7 +988,13 @@ GS 98, 185
 | § 23 Abs. 2, f) | 20.12.2017 | 01.05.2018 | aufgehoben | GS 2017, 61 |
 | § 23 Abs. 2, g) | 20.12.2017 | 01.05.2018 | aufgehoben | GS 2017, 61 |
 | § 23<sup>bis</sup> | 29.08.2007 | 01.01.2008 | eingefügt | - |
+| § 23<sup>bis</sup> Abs. 2 | 08.12.2021 | 01.06.2022 | geändert | GS 2021, 62 |
 | § 23<sup>bis</sup> Abs. 3 | 28.09.2014 | 01.01.2015 | eingefügt | GS 2014, 47 |
+| § 23<sup>bis</sup> Abs. 3 | 08.12.2021 | 01.06.2022 | geändert | GS 2021, 62 |
+| § 23<sup>bis</sup> Abs. 3, a) | 08.12.2021 | 01.06.2022 | eingefügt | GS 2021, 62 |
+| § 23<sup>bis</sup> Abs. 3, b) | 08.12.2021 | 01.06.2022 | eingefügt | GS 2021, 62 |
+| § 23<sup>bis</sup> Abs. 3, c) | 08.12.2021 | 01.06.2022 | eingefügt | GS 2021, 62 |
+| § 23<sup>bis</sup> Abs. 3, d) | 08.12.2021 | 01.06.2022 | eingefügt | GS 2021, 62 |
 | § 25 Abs. 2, d) | 11.05.2016 | 01.01.2017 | geändert | GS 2016, 17 |
 | § 25 Abs. 2, e) | 11.05.2016 | 01.01.2017 | eingefügt | GS 2016, 17 |
 | § 33<sup>bis</sup> | 30.10.2007 | 01.01.2008 | eingefügt | - |
