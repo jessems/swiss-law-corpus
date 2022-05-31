@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Verordnung vom 26. Oktober 2016 über das automatisierte Polizeifahndungssystem (RIPOL-Verordnung)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-665-20220101-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2016-665-20220601-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das automatisierte Polizeifahndungssystem
 
 (RIPOL-Verordnung)
 
-vom 26. Oktober 2016 (Stand am 1. Januar 2022)
+vom 26. Oktober 2016 (Stand am 1. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -129,7 +129,8 @@ Folgende Behörden können zur Erfüllung ihrer gesetzlichen Aufgaben Daten mitt
 - q. Swissmedic, Abteilung Strafrecht: nach Ausschreibungen von Personen und Ausweisen;
 - r.[^13] die für den Vollzug von Landesverweisungen zuständigen Behörden: nach Ausschreibungen von Personen;
 - s.[^14] das Protokoll EDA nach Ausschreibungen von Personen;
-- t.[^15] die ständige Mission der Schweiz beim Büro der Vereinten Nationen und den anderen internationalen Organisationen in Genf nach Ausschreibungen von Personen.
+- t.[^15] die ständige Mission der Schweiz beim Büro der Vereinten Nationen und den anderen internationalen Organisationen in Genf nach Ausschreibungen von Personen;
+- u.[^16] die Transportpolizei: nach Ausschreibungen von Personen und ungeklärten Straftaten.
 
 <sup>2</sup> Führt die Anfrage zu einem Treffer, so sind der abfragenden Behörde alle Informationen, die mit der Person oder mit der ungeklärten Straftat zusammenhängen, zu übermitteln.
 
@@ -192,9 +193,9 @@ Diese Daten können zwecks Erfüllung ihrer gesetzlichen Aufgaben nach Artikel 1
 
 <sup>3</sup> Fedpol, das BAZG und die Polizeibehörden der Kantone können im Einzelfall Daten aus dem RIPOL schriftlich oder mündlich den Behörden nach Artikel 6 bekanntgeben, soweit diese sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
-<sup>4</sup> Fedpol kann auf Anfrage Daten aus dem RIPOL schriftlich oder mündlich dem Europäischen Polizeiamt (Europol) im Rahmen der Zusammenarbeit bei der Bekämpfung der internationalen Kriminalität in den Kriminalitätsbereichen nach Artikel 3 des Abkommens vom 24. September 2004[^16] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt bekanntgeben.
+<sup>4</sup> Fedpol kann auf Anfrage Daten aus dem RIPOL schriftlich oder mündlich dem Europäischen Polizeiamt (Europol) im Rahmen der Zusammenarbeit bei der Bekämpfung der internationalen Kriminalität in den Kriminalitätsbereichen nach Artikel 3 des Abkommens vom 24. September 2004[^17] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt bekanntgeben.
 
-<sup>5</sup> Die Bekanntgabe von Daten ist mit einem Hinweis zu versehen, wonach die Auskunft intern gemäss der Informationsschutzverordnung vom 4. Juli 2007[^17] zu behandeln ist und nicht an weitere Interessierte weitergegeben werden darf.
+<sup>5</sup> Die Bekanntgabe von Daten ist mit einem Hinweis zu versehen, wonach die Auskunft intern gemäss der Informationsschutzverordnung vom 4. Juli 2007[^18] zu behandeln ist und nicht an weitere Interessierte weitergegeben werden darf.
 
 ###### Art. 10 RIPOL-Offline
 
@@ -209,8 +210,8 @@ Diese Daten können zwecks Erfüllung ihrer gesetzlichen Aufgaben nach Artikel 1
 Aus dem RIPOL können Daten der folgenden Informationssysteme abgefragt werden:
 
 - a. Zentrales Migrationsinformationssystem (ZEMIS);
-- b.[^18] Subsystem IVZ-Fahrzeuge des Informationssystems Verkehrszulassung (IVZ-Fahrzeuge);
-- c.[^19] Subsystem IVZ-Personen des Informationssystems Verkehrszulassung (IVZ-Personen);
+- b.[^19] Subsystem IVZ-Fahrzeuge des Informationssystems Verkehrszulassung (IVZ-Fahrzeuge);
+- c.[^20] Subsystem IVZ-Personen des Informationssystems Verkehrszulassung (IVZ-Personen);
 - d. Datenbank Automated Search Facility von Interpol (ASF);
 - e. nationaler Teil des Schengener Informationssystems (N-SIS);
 - f. Informationssystem für Ausweisschriften (ISA);
@@ -223,8 +224,8 @@ Aus dem RIPOL können Daten der folgenden Informationssysteme abgefragt werden:
 Das RIPOL kann zusätzlich mit folgenden Informationssystemen elektronisch Daten austauschen:
 
 - a. ZEMIS;
-- b.[^20] IVZ-Fahrzeuge;
-- c.[^21] IVZ-Personen;
+- b.[^21] IVZ-Fahrzeuge;
+- c.[^22] IVZ-Personen;
 - d. ASF-Interpol;
 - e. N-SIS;
 - f. ISA;
@@ -232,7 +233,7 @@ Das RIPOL kann zusätzlich mit folgenden Informationssystemen elektronisch Daten
 - h. Infostar;
 - i. Informationssystem eVERA des Eidgenössischen Departements für auswärtige Angelegenheiten;
 - j. kantonale Informationssysteme der Polizei sowie der Strassen- und Schifffahrtsämter;
-- k.[^22] Informationssystem Ordipro des EDA.
+- k.[^23] Informationssystem Ordipro des EDA.
 
 ###### Art. 12 Ausschreibungen
 
@@ -242,7 +243,7 @@ Die Arten der Ausschreibungen sowie deren Prüfung und Verbreitung müssen von f
 
 ###### Art. 13 Rechte der Betroffenen
 
-<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^23] über den Datenschutz.
+<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^24] über den Datenschutz.
 
 <sup>2</sup> Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch bei fedpol oder einer Polizeibehörde des Kantons einzureichen. Umfasst das Gesuch auch Auskünfte über Ausschreibungen auf der Grundlage eines ausländischen Ersuchens, hat das Gesuch eine Zustimmung zur Rücksprache mit der ausländischen Behörde zu enthalten.
 
@@ -256,8 +257,8 @@ Die Arten der Ausschreibungen sowie deren Prüfung und Verbreitung müssen von f
 
 Die Datensicherheit richtet sich nach:
 
-- a. der Verordnung vom 14. Juni 1993[^24] zum Bundesgesetz über den Datenschutz;
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^25].[^26]
+- a. der Verordnung vom 14. Juni 1993[^25] zum Bundesgesetz über den Datenschutz;
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^26].[^27]
 
 <sup>3</sup> Die beteiligten Behörden treffen in ihren Bereichen die gemäss den datenschutzrechtlichen Bestimmungen angemessenen organisatorischen und technischen Massnahmen.
 
@@ -340,206 +341,206 @@ M = Mutation
 
 Abkürzungen:
 
-| BAP fedpol | SM Swissmedic |
+| fedpol Bundesamt für Polizei | SM Schweizerisches Heilmittelinstitut (Swissmedic) |
 |---|---|
 | BA Bundesanwaltschaft | KAPO Polizeibehörden der Kantone |
 | BJ Bundesamt für Justiz | MIGRA Kantonale, regionale und kommunale Ausländerbehörden, Ausländerbehörden des Fürstentums Liechtenstein |
 | SEM Staatssekretariat für Migration | SVA Strassenverkehrsämter |
-| BD Beschwerdedienst des EJPD | SECO/KAA Staatssekretariat für Wirtschaft, Kantonale und kommunale Arbeitsämter |
-| BAZG GWK Bundesamt für Zoll und Grenzsicherheit; Zollfahndung und GWK | GSR Gemeinde-, Stadt- und Regionalpolizei |
-| BAZG ZIV Bundesamt für Zoll und Grenzsicherheit ausser Zollfahndung und GWK | LV Vollzugbehörden von Landesverweisungen |
+| BD EJPD Beschwerdedienst des EJPD | SECO/KAA Staatssekretariat für Wirtschaft, kantonale und kommunale Arbeitsämter |
+| [tab]BAZG ZoG Bundesamt für Zoll und Grenzsicherheit: Zollfahndung und GWK | GSR Gemeinde-, Stadt- und Regionalpolizei |
+| BAZG ZIV Bundesamt für Zoll und Grenzsicherheit ohne Zollfahndung und GWKTPO Transportpolizei | LV Vollzugsbehörden von Landesverweisungen |
 | ZISt Zentrale Inkassostelle der Finanzverwaltung | StraMa Straf- und Massnahmenvollzugsbehörden |
 | ESBK Eidgenössische Spielbankenkommission | EDA Eidgenössisches Departement für auswärtige Angelegenheiten |
 | MJ Militärjustizbehörden | IP Interpolstellen und Generalsekretariat |
-| NDB Nachrichtendienst des Bundes des Eidgenössisches Departements für Verteidigung, Bevölkerungsschutz und Sport | Mil Sich Militärische Sicherheit |
+| NDB Nachrichtendienst des Bundes | Mil Sich Militärische Sicherheit |
 | PPSP für Personensicherheitsprüfungen zuständige Behörden des Bundes | AwGB Ausstellende Behörden gem. Ausweisgesetz |
-| VBZ Vollzugsstelle des Bundes für den Zivildienst[^27] |  |
+| ZIVI Bundesamt für Zivildienst |  |
 
-|  | BAP | BA | BJ | SEM | BD | BAZG GWK | BAZG ZIV | ZISt | ESBK | MJ | NDB | PPSP | VBZ | SM | KAPO | MIGRA | SVA | SECO/KAA | GSR | LV | StraMa | EDA | IP | Mil Sich | AwGB |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1. Personen-Datenbank |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| a. Personendatensatz: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Datenherkunft, Daten von: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Warnung: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Name, Ledigname, Vorname, Geschlecht: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Geburtsdatum, -land, -ort: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Staatsangehörigkeit, Heimatort: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Name Vater, Vorname Vater, Name Mutter, Vorname Mutter: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Zivilstand: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Name Ehepartner, Vorname Ehepartner: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Original- und Aktiver Datenbesitzer: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Erfassung (Erfasser, Eingabedatum und -zeit): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Mutation (Mutierender, Mutationsdatum und -zeit): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| WEB: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Ausweis, -nummer, Ausstellungsland, Herkunft: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A |  | A | M | M | A | A |  |  | A |
-| Identifikationshinweis, Hinweis, Herkunft: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Akte, Aktennummer, Herkunft: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Bild (Foto), -name, Herkunft, Eingabedatum, Dateiname: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| b. Zusatzpersonalie: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Namensart, Status: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Datenherkunft, Daten von: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Original- und Aktiver Datenbesitzer: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Erfassung (Erfasser, Eingabedatum und -zeit): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Mutation (Mutierender, Mutationsdatum und -zeit): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Name, Ledigname, Vorname, Geschlecht: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Geburtsdatum, -land, -ort: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Staatsangehörigkeit, Heimatort: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Name Vater, Vorname Vater, Name Mutter, Vorname Mutter: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Zivilstand: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Name Ehepartner, Vorname Ehepartner | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Ausweis, -nummer, Ausstellungsland, Herkunft: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Identifikationshinweis, Hinweis, Herkunft: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Akte, Aktennummer, Herkunft: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Revokationsdatum, -grund und -hinweis: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| c. Signalement (bekannte Person): |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Signalement (automatisch generierte Nummer): | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A |  | A | A | A | A | A |  |  | A |
-| Erfassung (Erfasser, Eingabedatum und -zeit): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Original- und aktiver Datenbesitzer:: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Mutation (Mutierender, Mutationsdatum und -zeit): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Signalementart: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Grösse, Statur, Alter, Geschlecht, Typ, Hautfarbe: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Gesicht, Bart: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Haarfarbe, -länge, -ton, Frisur, Perücke: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Augenfarbe, Sehhilfe (Brille): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Sprache, gesprochene Worte: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Weitere Details: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Körpermerkmal, Körperteil, Position und Beschreibung: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Revokationsdatum, -grund und -hinweis: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| d. Fahndung: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Fall-Nr. (automatisch generierte Nummer), Version: | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  |  | A |
-| Erfassung (Erfasser, Eingabedatum und -zeit): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Original- und aktiver Datenbesitzer: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Mutation (Mutierender, Mutationsdatum und -zeit): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Typ, Status, Verbreitung, International (Ja/Nein): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Dienststelle: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Fahndungsauftrag, -detail, Kanton, Gebiet: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Gesetzesartikel, Verjährung: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Verfügungsdatum: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Kontroll- und Verfalldatum: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Tatort, -datum: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Massnahmen-, Fahndungs-, Ausschreibungshinweis: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Amtsstelle: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Auftragsbehörde, Telefon, PC-Nr., Referenz, Aktenzeichen: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Gericht: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Urteilsdatum, Kontumazialurteil: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Widerruf-, Rechtskraftdatum: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Strafart, Dauer, Busse, Kosten: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| International (SIS, IP), Datum internationale Ausschreibung: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Entweichdatum, -ort: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Fallverbindung, Verbindungsgrund, Fahndungsart, Herkunft: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Dateiname, Dokumenttyp des Anhangs: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Revokationsdatum, -grund, und -hinweis: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Erfassung des Anhangs (Erfasser, Eingabedatum und ‑zeit), Dateiname und Beschreibung zum Dokument: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Meldung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Gültigkeit der Meldung: | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  |  | A |
-| Meldungstext: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Grund für Aufhebung der Meldung: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Mitteilung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Empfänger, Erfasser: | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  |  | A |
-| Betreff, Mitteilungstext: | M | M | M | M | M | M |  | M | M | M | M | M | M | M | M | M |  |  | M | M | M | M |  |  | M |
-| 2. Ungeklärte Straftaten |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| a. Hauptentität Sachfahndung: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Sachfahndung (automatisch generierte Nummer), Version: | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
-| Erfassung (Erfasser, Eingabedatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Original- und Aktiver Datenbesitzer: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Mutation (Mutierender, Mutationsdatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| WEB: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Anzeigedatum: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Rapportersteller und -datum: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Dienststelle: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Aktenart, -nummer und -besitzer: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Auftragsbehörde: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Tatort und -datum, Strasse, Koordinaten: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Warnung: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Gesetzesartikel, Detail zu kantonaler Rechtsetzung, Verjährung, Ende der Aufbewahrungsfrist: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Modus Operandi, Sachverhalt, Tathilfsmittel, Örtlichkeit, Bemerkung: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Deliktsgut und -betrag, Sachschaden: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Spurart und -beschreibung: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Deliktsart, Tätergruppe, Phänomen: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Erfassung des Anhangs (Erfasser, Eingabedatum und -zeit), Dateiname und Beschreibung zum Dokument: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Fahndung und Verbindungsgrund (Verbindungen zu anderen Fällen), Detail, Besitzer: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Revokationsdatum und -grund: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Teilaufklärungsdatum und -hinweis, -bemerkung: | M |  | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| b. Hauptentität Geschädigter, Zeugen, gesetzlicher Vertreter, Inhaber, Finder: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Geschädigte (automatisch generierte Nummer): | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A |  | A | A |
-| Technischer Schlüssel zu externem System: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Erfassung (Erfasser, Eingabedatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Besitzer: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Mutation (Mutierender, Mutationsdatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Beteiligungsart: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Juristisch (natürliche oder juristische Person): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Name, Vorname, Geschlecht, Firmenname: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Geburtsdatum, Nationalität, Heimatort: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Adressart, Adresse: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Kontaktart, Nummer/Bezeichnung: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| c. Hauptentität Signalement (unbekannte Person): |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Signalement (automatisch generierte Nummer): | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
-| Erfassung (Erfasser, Eingabedatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Mutation (Mutierender, Mutationsdatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Signalementart: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Grösse, Statur, Alter, Geschlecht, Typ, Hautfarbe: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Gesicht, Bart: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Haarfarbe, -länge, -ton, Frisur, Perücke: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Augenfarbe, Sehhilfe (Brille): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Sprache, gesprochene Worte: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Weitere Details: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Körpermerkmal, Körperteil, Position und Beschreibung: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Revokationsdatum und -grund: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Ermittlungsort und -datum: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Foto und -nummer: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Erfassung (Erfasser, Eingabedatum und -zeit), Dateiname Standard und Beschreibung zur Foto: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| d. Hauptentität Sache: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Sache (automatisch generierte Nummer): | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
-| Erfassung (Erfasser, Eingabedatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Mutation (Mutierender, Mutationsdatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Erfassungsgrund: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Ausschreibung SIS, ASF (Status): | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
-| Anzahl, Sachbezeichnung: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Nation, Kanton: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Identifikationsnummer, Nummerart, Serie: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Marke, Modell/Typ: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Gravur/Bezeichnung, Gravurdatum: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Masseinheit, Kaliber, Material, Sachfarbe: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Bargeld (Währung und Betrag): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Beschreibung, Werk von, Sachwert: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Steinanzahl, -art, -farbe, und -beschreibung, Masseinheit: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Datenherkunft: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Foto und -nummer: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Erfassung (Erfasser, Eingabedatum und -zeit), Dateiname, Standard und Beschreibung zur Foto: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Revokationsdatum und -grund: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Ermittlungsort und -datum: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| e. Hauptentität Fahrzeug: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Fahrzeugdatensatz: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Fahrzeug (automatisch generierte Nummer): | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
-| Erfassung (Erfasser, Eingabedatum und –zeit): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Mutation (Mutierender, Mutationsdatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Erfassungsgrund: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Fahrzeugart, Karosserieform, Marke, Typ, Farbe: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| VIN, Stammnummer, Motorennummer: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Typengenehmigung, weitere Details: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Datenherkunft: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Ausschreibung SIS, ASF (Status): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Foto und -nummer: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Erfassung (Erfasser, Eingabedatum und -zeit), Dateiname, Standard und Beschreibung zur Foto: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Revokationsdatum und -grund: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Ermittlungsort und -datum: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Kennzeichendatensatz: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kennzeichen (automatisch generierte Nummer): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Erfassung (Erfasser, Eingabedatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Mutation (Mutierender, Mutationsdatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Erfassungsgrund: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Kennzeichen, Kennzeichenart und -farbe: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Position Kennzeichen, Nation: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Datenherkunft, weitere Details: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Revokationsdatum und -grund: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Ermittlungsort und -datum: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Meldung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Gültigkeit der Meldung: | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A | A | A | A |
-| Meldungstext: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M | M | A | A | A | A | A |
-| Grund für Aufhebung der Meldung: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M | M | A | A | A | A | A |
-| Mitteilung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Empfänger, Erfasser: | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A |  | A | A |
-| Betreff, Mitteilungstext: | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A |  | A | A |
+|  | fedpol | BA | BJ | SEM | BD EJPD | BAZG ZoG | BAZG ZIV | TPO | ZISt | ESBK | MJ | NDB | PPSP | ZIVI | SM | KAPO | MIGRA | SVA | SECO/KAA | GSR | LV | StraMa | EDA | IP | Mil Sich | AwGB |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1. Personen-Datenbank |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| a. Personendatensatz: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Datenherkunft, Daten von: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Warnung: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Name, Ledigname, Vorname, Geschlecht: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Geburtsdatum, -land, -ort: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Staatsangehörigkeit, Heimatort: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Name und Vorname von Mutter und Vater: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Zivilstand: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Name und Vorname der Ehefrau / des Ehemannes: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Original- und aktive/r Datenbesitzer/in: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Erfassung (Erfasser/in, Eingabedatum und -zeit): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Mutation (für die Mutation zuständige Person, Mutationsdatum und -zeit): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| WEB: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Ausweis, -nummer, Ausstellungsland, Herkunft: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A |  | A | M | M | A | A |  |  | A |
+| Identifikationshinweis, Hinweis, Herkunft: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Akte, Aktennummer, Herkunft: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Bild (Foto), -name, Herkunft, Eingabedatum, Dateiname: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| b. Zusatzpersonalie: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Namensart, Status: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Datenherkunft, Daten von: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Original- und aktive/r Datenbesitzer/in: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Erfassung (Erfasser/in, Eingabedatum und -zeit): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Mutation (für die Mutation zuständige Person, Mutationsdatum und -zeit): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Name, Ledigname, Vorname, Geschlecht: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Geburtsdatum, -land, -ort: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Staatsangehörigkeit, Heimatort: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Name und Vorname von Mutter und Vater: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Zivilstand: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Name und Vorname der Ehefrau / des Ehemannes: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Ausweis, -nummer, Ausstellungsland, Herkunft: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Identifikationshinweis, Hinweis, Herkunft: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Akte, Aktennummer, Herkunft: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Revokationsdatum, -grund und -hinweis: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| c. Signalement (bekannte Person): |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Signalement (automatisch generierte Nummer): | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A | A |  |  | A |
+| Erfassung (Erfasser, Eingabedatum und -zeit): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Original- und aktive/r Datenbesitzer/in: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Mutation (für die Mutation zuständige Person, Mutationsdatum und -zeit): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Signalementart: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Körpergrösse, Statur, Alter, Geschlecht, Typ, Hautfarbe: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Gesicht, Bart: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Haarfarbe, -länge, -ton, Frisur, Perücke: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Augenfarbe, Sehhilfe (Brille): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Sprache, gesprochene Worte: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Weitere Details: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Körpermerkmal, Körperteil, Position und Beschreibung: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Revokationsdatum, -grund und -hinweis: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| d. Fahndung: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Fallnr. (automatisch generierte Nummer), Version: | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  |  | A |
+| Erfassung (Erfasser/in, Eingabedatum und -zeit): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Original- und aktive/r Datenbesitzer/in: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Mutation (für die Mutation zuständige Person, Mutationsdatum und -zeit): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Typ, Status, Verbreitung, International (Ja/Nein): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Dienststelle: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Fahndungsauftrag, -detail, Kanton, Gebiet: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Gesetzesartikel, Verjährung: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Verfügungsdatum: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Kontroll- und Verfalldatum: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Tatort, -datum: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Massnahmen-, Fahndungs-, Ausschreibungshinweis: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Amtsstelle: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Auftragsbehörde, Telefon, PC-Nr., Referenz, Aktenzeichen: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Gericht: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Urteilsdatum, Kontumazialurteil: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Widerruf-, Rechtskraftdatum: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Strafart, Dauer, Busse, Kosten: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| International (SIS, IP), Datum internationale Ausschreibung: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Entweichdatum, -ort: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Fallverbindung, Verbindungsgrund, Fahndungsart, Herkunft: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Dateiname, Dokumenttyp des Anhangs: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Revokationsdatum, -grund, und -hinweis: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Erfassung des Anhangs (Erfasser/in, Eingabedatum und ‑zeit), Dateiname und Beschreibung zum Dokument: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Meldung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Gültigkeit der Meldung: | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  |  | A |
+| Meldungstext: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Grund für die Aufhebung der Meldung: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Mitteilung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Empfänger/in, Erfasser/in: | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  |  | A |
+| Betreff, Mitteilungstext: | M | M | M | M | M | M |  | M | M | M | M | M | M | M | M | M | M |  |  | M | M | M | M |  |  | M |
+| 2. Ungeklärte Straftaten |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| a. Hauptentität Sachfahndung: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sachfahndung (automatisch generierte Nummer), Version: | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
+| Erfassung (Erfasser/in, Eingabedatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Original- und aktive/r Datenbesitzer/in: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Mutation (für die Mutation zuständige Person, Mutationsdatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| WEB: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Anzeigedatum: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Rapportersteller/in und -datum: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Dienststelle: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Aktenart, -nummer und -besitzer/in: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Auftragsbehörde: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Tatort und -datum, Strasse, Koordinaten: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Warnung: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Gesetzesartikel, Detail zu kantonaler Rechtsetzung, Verjährung, Ende der Aufbewahrungsfrist: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Modus Operandi, Sachverhalt, Tathilfsmittel, Örtlichkeit, Bemerkung: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Deliktsgut und -betrag, Sachschaden: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Spurart und -beschreibung: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Deliktsart, Tätergruppe, Phänomen: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Erfassung des Anhangs (Erfasser/in, Eingabedatum und -zeit), Dateiname und Beschreibung zum Dokument: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Fahndung und Verbindungsgrund (Verbindungen zu anderen Fällen), Detail, Besitzer/in: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Revokationsdatum und -grund: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Teilaufklärungsdatum und -hinweis, -bemerkung: | M |  | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| b. Hauptentität Geschädigte/r, Zeuginnen/Zeugen, gesetzliche/r Vertreter/in, Inhaber/in, Finder/in: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Geschädigte/r (automatisch generierte Nummer): | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A |  | A | A |
+| Technischer Schlüssel zu externem System: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Erfassung (Erfasser/in, Eingabedatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Besitzer/in: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Mutation (für die Mutation zuständige Person, Mutationsdatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Beteiligungsart: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Juristisch (natürliche oder juristische Person): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Name, Vorname, Geschlecht, Firmenname: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Geburtsdatum, Nationalität, Heimatort: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Adressart, Adresse: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Kontaktart, Nummer/Bezeichnung: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| c. Hauptentität Signalement (unbekannte Person): |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Signalement (automatisch generierte Nummer): | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
+| Erfassung (Erfasser/in, Eingabedatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Mutation (für die Mutation zuständige Person, Mutationsdatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Signalementart: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Körpergrösse, Statur, Alter, Geschlecht, Typ, Hautfarbe: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Gesicht, Bart: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Haarfarbe, -länge, -ton, Frisur, Perücke: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Augenfarbe, Sehhilfe (Brille): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Sprache, gesprochene Worte: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Weitere Details: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Körpermerkmal, Körperteil, Position und Beschreibung: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Revokationsdatum und -grund: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Ermittlungsort und -datum: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Foto und -nummer: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Erfassung (Erfasser/in, Eingabedatum und -zeit), Dateiname Standard und Beschreibung zur Foto: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| d. Hauptentität Sache: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Sache (automatisch generierte Nummer): | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
+| Erfassung (Erfasser/in, Eingabedatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Mutation (für die Mutation zuständige Person, Mutationsdatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Erfassungsgrund: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Ausschreibung SIS, ASF (Status): | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
+| Anzahl, Sachbezeichnung: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Nation, Kanton: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Identifikationsnummer, Nummerart, Serie: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Marke, Modell/Typ: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Gravur/Bezeichnung, Gravurdatum: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Masseinheit, Kaliber, Material, Sachfarbe: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Bargeld (Währung und Betrag): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Beschreibung, Werk von, Sachwert: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Steinanzahl, -art, -farbe, -grösse und -beschreibung, Masseinheit: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Datenherkunft: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Foto und -nummer: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Erfassung (Erfasser/in, Eingabedatum und -zeit), Dateiname, Standard und Beschreibung zur Foto: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Revokationsdatum und -grund: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Ermittlungsort und -datum: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| e. Hauptentität Fahrzeug: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Fahrzeugdatensatz: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Fahrzeug (automatisch generierte Nummer): | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
+| Erfassung (Erfasser/in, Eingabedatum und –zeit): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Mutation (für die Mutation zuständige Person, Mutationsdatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Erfassungsgrund: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Fahrzeugart, Karosserieform, Marke, Typ, Farbe: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| VIN, Stammnummer, Motorennummer: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Typengenehmigung, weitere Details: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Datenherkunft: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Ausschreibung SIS, ASF (Status): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Foto und -nummer: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Erfassung (Erfasser/in, Eingabedatum und -zeit), Dateiname, Standard und Beschreibung zur Foto: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Revokationsdatum und -grund: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Ermittlungsort und -datum: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Kennzeichendatensatz: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Kennzeichen (automatisch generierte Nummer): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Erfassung (Erfasser/in, Eingabedatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Mutation (für die Mutation zuständige Person, Mutationsdatum und -zeit): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Erfassungsgrund: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Kennzeichen, Kennzeichenart und -farbe: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Position Kennzeichen, Nation: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Datenherkunft, weitere Details: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Revokationsdatum und -grund: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Ermittlungsort und -datum: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Meldung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Gültigkeit der Meldung: | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A | A | A | A |
+| Meldungstext: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M | M | A | A | A | A | A |
+| Grund für Aufhebung der Meldung: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M | M | A | A | A | A | A |
+| Mitteilung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Empfänger/in, Erfasser/in: | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A |  | A | A |
+| Betreff, Mitteilungstext: | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A |  | A | A |
 
 Anhang 2
 
@@ -553,7 +554,7 @@ Die RIPOL-Verordnung vom 15. Oktober 2008[^28] wird aufgehoben.
 
 II
 
-...[^29]
+…[^29]
 
 [^1]: SR 361
 [^2]: SR 235.11
@@ -570,17 +571,17 @@ II
 [^13]: Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 [^14]: Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit 1. Mai 2019 (AS 2019 1089).
 [^15]: Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit 1. Mai 2019 (AS 2019 1089).
-[^16]: SR 0.362.2
-[^17]: SR 510.411
-[^18]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^16]: Eingefügt durch Ziff. I 10 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^17]: SR 0.362.2
+[^18]: SR 510.411
 [^19]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
 [^20]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
 [^21]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-[^22]: Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit 1. Mai 2019 (AS 2019 1089).
-[^23]: SR 235.1
-[^24]: SR 235.11
-[^25]: SR 120.73
-[^26]: Fassung gemäss Anhang Ziff. 18 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^27]: Seit 1.1.2019: Bundesamt für Zivildienst.
+[^22]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^23]: Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit 1. Mai 2019 (AS 2019 1089).
+[^24]: SR 235.1
+[^25]: SR 235.11
+[^26]: SR 120.73
+[^27]: Fassung gemäss Anhang Ziff. 18 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
 [^28]: [AS 2008 5013; 2009 6937 Anhang 4 Ziff. II 15; 2011 1031 Anhang 3 Ziff. 4; 2014 3789 Ziff. I 4]
 [^29]: Die Änderung kann unter AS 2016 3931 konsultiert werden.
