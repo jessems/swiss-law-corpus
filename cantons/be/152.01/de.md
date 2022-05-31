@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211449/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/218967/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation des Regierungsrates und der Verwaltung
 (Organisationsgesetz, OrG)
-vom 20.06.1995 (Stand 01.01.2022)
+vom 20.06.1995 (Stand 01.06.2022)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -785,10 +785,10 @@ betriebenen elektronischen Infrastruktur anfallen, gelten die Bestimmungen von
 Artikel 12a bis 12e des Personalgesetzes sinngemäss auch für Daten von Personen, die nicht Angestellte oder Behördenmitglieder des Kantons sind.
 
 4 Schlussbestimmungen
-Art. 49
-Dekret des Grossen Rats
-1
-Der Grosse Rat regelt durch Dekret das Gehalt und die Zulagen der Mitglieder des Regierungsrates und der Staatsschreiberin oder des Staatsschreibers.
+Art. 49 *
+
+…
+
 Art. 50
 Verordnungen des Regierungsrates
 1
@@ -808,12 +808,12 @@ Kantonsvertreterinnen und Kantonsvertretern,
 f * die Einzelheiten der Sprachregelung im Verwaltungskreis Biel/Bienne und
 für die regionalen Behörden im Verwaltungskreis Seeland,
 g * die Grundsätze der Tätigkeit kantonaler Dienststellen am Markt zur Randnutzung des Verwaltungsvermögens,
+h * die Sicherung der Qualität der Verwaltungstätigkeit.
 
 152.01
 
 16
 
-h * die Sicherung der Qualität der Verwaltungstätigkeit.
 Art. 51
 Verhältnis zum bisherigen Recht
 1
@@ -845,7 +845,8 @@ Folgende Erlasse werden aufgehoben:
 1.
 2.
 3.
-
+4.
+5.
 1)
 2)
 3)
@@ -858,6 +859,9 @@ des Anschlussverfahrens des Amtsbezirks Laufen an einen benachbarten
 Kanton
 Gesetz vom 13. Mai 1992 über die Anpassung der Gesetzgebung an die
 neuen Bezeichnungen der Direktionen des Regierungsrates (Anpassungsgesetzgebung)
+Dekret vom 16. November 1939 über die Einteilung des Kantons Bern in
+27 Amtsbezirke
+Dekret vom 1. Februar 1971 über die Organisation des Regierungsrates
 Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01
 BSG 153.02
 Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
@@ -868,11 +872,8 @@ BSG 152.04
 
 152.01
 
-4.
+6.
 
-Dekret vom 16. November 1939 über die Einteilung des Kantons Bern in
-27 Amtsbezirke
-Dekret vom 1. Februar 1971 über die Organisation des Regierungsrates
 Dekret vom 14. März 1853 über Aufhebung der Öffentlichkeit der Sitzungen des Regierungsrates
 Dekret vom 7. November 1989 über die Organisation der Staatskanzlei
 Dekret vom 23. März 1992 über die Organisation der Volkswirtschaftsdirektion
@@ -886,8 +887,6 @@ Dekret vom 17. September 1992 über die Organisation der Bau-, Verkehrs- und Ene
 Dekret vom 26. Februar 1952 betreffend die Amtssprache im Amtsbezirk
 Biel
 
-5.
-6.
 7.
 8.
 9.
@@ -2869,6 +2868,7 @@ Inkrafttreten
 08.06.2021
 08.06.2021
 08.06.2021
+07.09.2021
 20.10.2021
 
 01.03.2021
@@ -2877,6 +2877,7 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.03.2021
+01.06.2022
 01.01.2022
 
 20.10.2021
@@ -2910,6 +2911,7 @@ Art. 5 Abs. 2
 Art. 5 Abs. 4
 Art. 15 Abs. 1
 Art. 15 Abs. 3
+Art. 49
 Art. A1-1 Abs. 1,
 13., a)
 Art. A2-1 Abs. 1,
@@ -2963,6 +2965,7 @@ geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
 geändert
 
 21-103
@@ -2971,6 +2974,7 @@ geändert
 21-103
 21-103
 21-103
+22-019
 21-088
 
 geändert
@@ -3246,9 +3250,9 @@ Art. 48a
 Art. 48b
 Art. 48c
 Art. 48d
+Art. 49
 Art. 50 Abs. 1, f
 Art. 50 Abs. 1, g
-Art. 50 Abs. 1, h
 
 152.01
 Beschluss
@@ -3294,8 +3298,8 @@ Beschluss
 26.03.2002
 26.03.2002
 07.03.2019
+07.09.2021
 11.06.2009
-26.03.2002
 26.03.2002
 
 Inkrafttreten
@@ -3341,8 +3345,8 @@ Inkrafttreten
 01.01.2005
 01.01.2005
 01.01.2020
+01.06.2022
 01.01.2011
-01.01.2005
 01.01.2005
 
 Änderung
@@ -3388,8 +3392,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 geändert
-eingefügt
 eingefügt
 
 BAG-Fundstelle
@@ -3435,12 +3439,13 @@ BAG-Fundstelle
 03-115
 03-115
 19-049
+22-019
 09-147 | 10-44
-03-115
 03-115
 
 152.01
 Element
+Art. 50 Abs. 1, h
 Titel T1
 Art. T1-1
 Art. T1-2
@@ -3485,11 +3490,10 @@ Art. A1-1 Abs. 1,
 11., a)
 Art. A1-1 Abs. 1,
 12.
-Art. A1-1 Abs. 1,
-12., a)
 
 42
 Beschluss
+26.03.2002
 05.06.2019
 05.06.2019
 05.06.2019
@@ -3499,6 +3503,7 @@ Beschluss
 07.11.2012
 
 Inkrafttreten
+01.01.2005
 01.01.2020
 01.01.2020
 01.01.2020
@@ -3511,12 +3516,14 @@ Inkrafttreten
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
 geändert
 
 BAG-Fundstelle
+03-115
 19-071
 19-071
 19-071
@@ -3669,16 +3676,10 @@ geändert
 
 17-062
 
-26.11.2003
-
-01.01.2004
-
-geändert
-
-03-116
-
 43
 Element
+Art. A1-1 Abs. 1,
+12., a)
 Art. A1-1 Abs. 1,
 12., a)
 Art. A1-1 Abs. 1,
@@ -3723,20 +3724,26 @@ Art. A1-1 Abs. 1,
 22., a)
 Art. A1-1 Abs. 1,
 22., a)
-Art. A1-1 Abs. 1,
-22., a)
 
 152.01
 Beschluss
-05.08.2008
+26.11.2003
 
 Inkrafttreten
-01.01.2010
+01.01.2004
 
 Änderung
 geändert
 
 BAG-Fundstelle
+03-116
+
+05.08.2008
+
+01.01.2010
+
+geändert
+
 08-104
 
 07.11.2012
@@ -3907,16 +3914,10 @@ geändert
 
 08-105
 
-14.12.2011
-
-01.01.2012
-
-geändert
-
-12-7
-
 152.01
 Element
+Art. A1-1 Abs. 1,
+22., a)
 Art. A1-1 Abs. 1,
 22., a)
 Art. A1-1 Abs. 1,
@@ -3962,20 +3963,26 @@ Art. A2-1 Abs. 1,
 2., b)
 Art. A2-1 Abs. 1,
 3., a)
-Art. A2-1 Abs. 1,
-3., a)
 
 44
 Beschluss
-06.11.2013
+14.12.2011
 
 Inkrafttreten
-01.01.2014
+01.01.2012
 
 Änderung
 geändert
 
 BAG-Fundstelle
+12-7
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
 13-97
 
 22.11.2017
@@ -4150,14 +4157,6 @@ geändert
 
 07-139
 
-29.04.2008
-
-01.01.2009
-
-geändert
-
-08-59
-
 45
 Element
 Art. A2-1 Abs. 1,
@@ -4175,7 +4174,7 @@ Art. A2-1 Abs. 1,
 Art. A2-1 Abs. 1,
 3., a)
 Art. A2-1 Abs. 1,
-3., b)
+3., a)
 Art. A2-1 Abs. 1,
 3., b)
 Art. A2-1 Abs. 1,
@@ -4191,7 +4190,7 @@ Art. A2-1 Abs. 1,
 Art. A2-1 Abs. 1,
 3., b)
 Art. A2-1 Abs. 1,
-4., a)
+3., b)
 Art. A2-1 Abs. 1,
 4., a)
 Art. A2-1 Abs. 1,
@@ -4209,7 +4208,7 @@ Art. A2-1 Abs. 1,
 
 152.01
 Beschluss
-05.08.2008
+29.04.2008
 
 Inkrafttreten
 01.01.2009
@@ -4218,6 +4217,14 @@ Inkrafttreten
 geändert
 
 BAG-Fundstelle
+08-59
+
+05.08.2008
+
+01.01.2009
+
+geändert
+
 08-105
 
 13.10.2009
@@ -4388,16 +4395,10 @@ geändert
 
 13-97
 
-13.11.2013
-
-01.01.2014
-
-geändert
-
-13-100
-
 152.01
 Element
+Art. A2-1 Abs. 1,
+4., a)
 Art. A2-1 Abs. 1,
 4., a)
 Art. A2-1 Abs. 1,
@@ -4427,15 +4428,23 @@ Art. A2-1 Abs. 1,
 
 46
 Beschluss
-16.11.2016
+13.11.2013
 
 Inkrafttreten
-01.01.2017
+01.01.2014
 
 Änderung
 geändert
 
 BAG-Fundstelle
+13-100
+
+16.11.2016
+
+01.01.2017
+
+geändert
+
 16-081
 
 22.11.2017
