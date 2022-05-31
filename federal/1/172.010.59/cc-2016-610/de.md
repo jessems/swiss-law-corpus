@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/610"
 title: "Verordnung vom 19. Oktober 2016 über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes (IAMV)"
 short: "IAMV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-610-20220101-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2016-610-20220601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bu
 
 (IAMV)
 
-vom 19. Oktober 2016 (Stand am 1. Januar 2022)
+vom 19. Oktober 2016 (Stand am 1. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -169,13 +169,15 @@ Die Daten können weiteren bundesinternen Informationssystemen automatisch zur �
 - a. über eine Rechtsgrundlage und ein Bearbeitungsreglement nach Artikel 21 der Verordnung vom 14. Juni 1993[^18] zum Bundesgesetz über den Datenschutz (VDSG) verfügt; und
 - b. beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten angemeldet ist oder gemäss Artikel 18 VDSG nicht gemeldet werden muss.
 
-<sup>5</sup> Die für die Publikation des Eidgenössischen Staatskalenders nötigen Daten nach Artikel 5 der Organisationsverordnung vom 29. Oktober 2008[^19] für die Bundeskanzlei werden regelmässig an die Bundeskanzlei übermittelt.
+<sup>4bis</sup> Die AHV-Nummer wird nur bereitgestellt, sofern ihre Verwendung der Zentralen Ausgleichsstelle nach Artikel 134<sup>ter</sup> der Verordnung vom 31. Oktober 1947[^19] über die Alters- und Hinterlassenenversicherung gemeldet wird.[^20]
+
+<sup>5</sup> Die für die Publikation des Eidgenössischen Staatskalenders nötigen Daten nach Artikel 5 der Organisationsverordnung vom 29. Oktober 2008[^21] für die Bundeskanzlei werden regelmässig an die Bundeskanzlei übermittelt.
 
 ###### Art. 14 Aufbewahrungsfrist für Personendaten
 
 <sup>1</sup> Ist eine Person aus dem Geltungsbereich dieser Verordnung ausgeschieden, so werden ihre Daten in den IAM-Systemen und den Verzeichnisdiensten spätestens nach zwei Jahren vernichtet.
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen über die Vernichtung von biometrischen Daten nach Artikel 2*a* MIG.[^20]
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen über die Vernichtung von biometrischen Daten nach Artikel 2*a* MIG.[^22]
 
 # 5. Abschnitt: Datenbekanntgaben bei IAM-Systemen
 
@@ -203,7 +205,7 @@ Das IAM-System authentifiziert Personen, Maschinen oder Systeme, die den Zugang 
 
 ###### Art. 18 Anforderungen an die Informationssicherheit
 
-<sup>1</sup> Interne und externe Betreiber von Komponenten eines IAM-Systems müssen über dokumentierte Vorgaben für die Handhabung der Informationssicherheit und der Risiken verfügen. Insbesondere erlässt jedes verantwortliche Organ eines Systems nach dieser Verordnung ein Bearbeitungsreglement nach Artikel 21 VDSG[^21].
+<sup>1</sup> Interne und externe Betreiber von Komponenten eines IAM-Systems müssen über dokumentierte Vorgaben für die Handhabung der Informationssicherheit und der Risiken verfügen. Insbesondere erlässt jedes verantwortliche Organ eines Systems nach dieser Verordnung ein Bearbeitungsreglement nach Artikel 21 VDSG[^23].
 
 <sup>2</sup> IAM-Systeme, die nicht von Stellen nach Artikel 2 oder in deren Auftrag geführt werden, dürfen nur mit bundesinternen IAM-Systemen verbunden werden, wenn sie die vordefinierten Minimalanforderungen bezüglich der Informationssicherheit erfüllen.
 
@@ -316,7 +318,7 @@ Der Bereich DTI der BK erlässt die administrativen und technischen Weisungen zu
 
 ###### Art. 30 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 6. Dezember 2013[^22] über die vom BIT betriebenen Verzeichnisdienste des Bundes wird aufgehoben.
+Die Verordnung vom 6. Dezember 2013[^24] über die vom BIT betriebenen Verzeichnisdienste des Bundes wird aufgehoben.
 
 ###### Art. 31 Inkrafttreten
 
@@ -344,6 +346,7 @@ Vorbemerkung: Zur Bedeutung der Sterne (*) siehe Artikel 11 Absatz 4.
 | 9. Berufsbezeichnung* | x | x | x |
 | 10. Korrespondenzsprache* | x | x | x |
 | 11. Gesichtsbild für Ausweise | x | x |  |
+| 12. AHV-Nummer | x | x | x |
 | b. Angaben zum Verhältnis zum Arbeit-/Auftraggeber |  |  |  |
 | 1. Anstellungsverhältnis (intern/extern)* | x | x |  |
 | 2. Informationen zur Organisation und <br>zu den Planstellen* | x | x | x |
@@ -354,8 +357,8 @@ Vorbemerkung: Zur Bedeutung der Sterne (*) siehe Artikel 11 Absatz 4.
 | 7. Stellenbezeichnung* | x | x |  |
 | 8. Kennung des Personalinformationssystems (Quelle) | x | x |  |
 | 9. Eintritts- und Austrittsdatum | x | x |  |
-| 10. Ausweis- und/oder Badgenummer | x | x | x |
 | [tab] |  |  |  |
+| 10. Ausweis- und/oder Badgenummer | x | x | x |
 | c. Kontaktangaben |  |  |  |
 | 1. Arbeitsort und geschäftliche Postadresse* | x | x | x |
 | 2. Büronummer* | x |  |  |
@@ -379,7 +382,7 @@ Vorbemerkung: Zur Bedeutung der Sterne (*) siehe Artikel 11 Absatz 4.
 | 1. Prüfstufe |  | x |  |
 | 2. Zeitpunkt der nächsten Wiederholung der Personensicherheitsprüfung |  | x |  |
 | [tab] g. Daten, die nur in dem von der Führungsunterstützungsbasis der Schweizer Armee betriebenen IAM-System (Art. 5 Abs. 1 Bst. c) bearbeitet werden dürfen |  |  |  |
-| 1. AHV-Nummer (Art. 2 Abs. 1 Bst. b MIG) |  | x | x |
+| 1. … |  |  |  |
 | 2. besondere biometrische Personenmerkmale: Irisbild, Venenscan, Fingerabdruck, Handabdruck, Gesichtsformmerkmale und Stimmprofil (Art. 2*a* MIG) |  | x |  |
 
 [^1]: SR 172.010
@@ -400,7 +403,9 @@ Vorbemerkung: Zur Bedeutung der Sterne (*) siehe Artikel 11 Absatz 4.
 [^16]: Fassung gemäss Anhang 8 Ziff. II 1 der V vom 22. Nov. 2017 über den Schutz von Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2018 (AS 2017 7271).
 [^17]: Audruck gemäss Anhang 8 Ziff. II 1 der V vom 22. Nov. 2017 über den Schutz von Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2018 (AS 2017 7271). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^18]: SR 235.11
-[^19]: SR 172.210.10
-[^20]: Eingefügt durch Ziff. I der V vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4739).
-[^21]: SR 235.11
-[^22]: [AS 2013 4553]
+[^19]: SR 831.101
+[^20]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 282).
+[^21]: SR 172.210.10
+[^22]: Eingefügt durch Ziff. I der V vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4739).
+[^23]: SR 235.11
+[^24]: [AS 2013 4553]
