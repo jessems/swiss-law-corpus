@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Ordinanza 2 dell' 11 agosto 1999 sull'asilo relativa alle questioni finanziarie (Ordinanza 2 sull'asilo, OAsi 2)"
 short: "OAsi 2"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1999-360-20220101-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20220601/it/xml/fedlex-data-admin-ch-eli-cc-1999-360-20220601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Ordinanza 2 sull’asilo<br>relativa alle questioni finanziarie<br>(Ordinanza 2 sull’asilo, OAsi 2)
 
-dell’11 agosto 1999 (Stato 1° gennaio 2022)
+dell’11 agosto 1999 (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -277,10 +277,10 @@ La Confederazione versa ai Cantoni somme forfettarie globali per rifugiati e apo
 
 - a.[^57] il rifugiato ottiene un permesso di domicilio o sono soddisfatte le condizioni di cui agli articoli 42 capoverso 3 o 4 oppure 43 capoverso 2 o 3 LStrI[^58] per la pretesa al rilascio di un permesso di domicilio, ma al massimo durante cinque anni a contare dalla presentazione della domanda d’asilo in seguito alla quale è stato concesso l’asilo;
 - b.[^59] il rifugiato ammesso provvisoriamente ottiene un permesso di dimora o di domicilio in virtù del diritto in materia di stranieri o sono soddisfatte le condizioni di cui agli articoli 42 capoverso 1 oppure 43 capoverso 1 o 3 LStrI per la pretesa al rilascio di un permesso di dimora, ma al massimo durante sette anni a contare dall’entrata;
-- b<sup>bis</sup>.[^60] un rifugiato oggetto di una decisione d’espulsione ai sensi dell’articolo 66*a**o*66*a*<sup>bis</sup> del Codice penale[^61] o dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^62] (espulsione giudiziaria) passata in giudicato ha lasciato definitivamente la Svizzera o è partito senza essere controllato, ma al più tardi cinque anni dopo la presentazione della domanda d’asilo;
+- b<sup>bis</sup>.[^60] il rifugiato contro cui è stata pronunciata, con sentenza passata in giudicato, un’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> del Codice penale (CP)[^61] o dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^62] (CPM) o, con decisione passata in giudicato, dell’articolo 68 LStrI ha lasciato definitivamente la Svizzera o è partito senza essere controllato, ma al più tardi cinque anni dopo la presentazione della domanda d’asilo;
 - c.[^63] l’apolide ottiene un permesso di domicilio o sono soddisfatte le condizioni di cui agli articoli 42 capoverso 3 o 4 oppure 43 capoverso 2 o 3 LStrI per la pretesa al rilascio di un permesso di domicilio, ma al massimo durante cinque anni a contare dal riconoscimento dello statuto di apolide;
 - d.[^64] l’apolide ammesso provvisoriamente ottiene un permesso di dimora o di domicilio in virtù del diritto in materia di stranieri o sono soddisfatte le condizioni di cui agli articoli 42 capoverso 1 oppure 43 capoverso 1 o 3 LStrI per la pretesa al rilascio di un permesso di dimora, ma al massimo durante sette anni a contare dall’entrata;
-- d<sup>bis</sup>.[^65] un apolide oggetto di una decisione d’espulsione giudiziaria passata in giudicato ha lasciato definitivamente la Svizzera o è partito senza essere controllato, ma al massimo durante cinque anni a contare dal riconoscimento dello statuto di apolide;
+- d<sup>bis</sup>.[^65] l’apolide contro cui è stata pronunciata, con sentenza passata in giudicato, un’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM o, con decisione passata in giudicato, dell’articolo 68 LStrI ha lasciato definitivamente la Svizzera o è partito senza essere controllato, ma al massimo durante cinque anni a contare dal riconoscimento dello statuto di apolide;
 - e. è revocato l’asilo;
 - f.[^66] un rifugiato o un apolide ha lasciato definitivamente la Svizzera o è partito senza essere controllato.
 
@@ -1221,12 +1221,12 @@ Per i centri della Confederazione e i centri speciali della Confederazione tempo
 [^57]: Nuovo testo giusta il n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6173).
 [^58]: RS 142.20
 [^59]: Nuovo testo giusta il n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6173).
-[^60]: Introdotta dal n. I 5 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^60]: Introdotta dal n. I 5 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria (RU 2017 563). Nuovo testo giusta il n. I 3 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
 [^61]: RS 311.0
 [^62]: RS 321.0
 [^63]: Nuovo testo giusta il n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6173).
 [^64]: Nuovo testo giusta il n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6173).
-[^65]: Introdotta dal n. I 5 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria (RU 2017 563). Nuovo testo giusta il n. I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6173).
+[^65]: Introdotta dal n. I 5 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria (RU 2017 563). Nuovo testo giusta il n. I 3 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
 [^66]: Introdotta dal n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5359).
 [^67]: Abrogati dal n. I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2875).
 [^68]: Introdotto dal n. I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2875). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.

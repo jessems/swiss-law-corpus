@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Ordonnance 2 du 11 août 1999 sur l'asile relative au financement (Ordonnance 2 sur l'asile, OA 2)"
 short: "OA 2"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-360-20220101-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-1999-360-20220601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 2 sur l’asile *<br>*relative au financement
 
 (Ordonnance 2 sur l’asile, OA 2)
 
-du 11 août 1999 (Etat le 1<sup>er</sup> janvier 2022)
+du 11 août 1999 (Etat le 1<sup>er</sup> juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -278,10 +278,10 @@ La Confédération verse aux cantons des forfaits globaux pour les réfugiés et
 
 - a.[^58] le réfugié obtient une autorisation d’établissement, ou du mois où un tel droit naît pour l’intéressé conformément à l’art. 42, al. 3 ou 4, ou 43, al. 2 ou 3, LEI[^59], mais au plus pendant cinq ans à compter du dépôt de la demande d’asile qui a mené à l’octroi de l’asile;
 - b.[^60] le réfugié admis à titre provisoire obtient une autorisation de séjour ou d’établissement en vertu du droit des étrangers, ou le mois où un tel droit naît pour l’intéressé conformément à l’art. 42, al. 1, ou 43, al. 1 ou 3, LEI, mais au plus pendant sept ans à compter de l’entrée en Suisse;
-- b<sup>bis</sup>.[^61] le réfugié frappé d’une décision exécutoire d’expulsion pénale, au sens de l’art. 66*a* ou 66*a*<sup>bis</sup> du code pénal[^62] ou 49*a* ou 49*a*<sup>bis</sup> du code pénal militaire du 13 juin 1927[^63], a définitivement quitté la Suisse ou est parti sans annoncer son départ aux autorités compétentes, mais au plus tard 5 ans après le dépôt de sa demande d’asile;
+- [tab] b<sup>bis</sup>.[^61] le réfugié frappé d’une décision exécutoire d’expulsion pénale au sens de l’art. 66*a* ou 66*a*<sup>bis</sup> du code pénal (CP)[^62] ou 49*a* ou 49*a*<sup>bis</sup> du code pénal militaire du 13 juin 1927 (CPM)[^63], ou d’une décision exécutoire d’expulsion au sens de l’art. 68 LEI a définitivement quitté la Suisse ou est parti sans annoncer son départ aux autorités compétentes, mais au plus pendant cinq ans à compter du dépôt de sa demande d’asile;
 - c.[^64] l’apatride obtient une autorisation d’établissement, ou du mois où un tel droit naît pour l’intéressé conformément à l’art. 42, al. 3 ou 4, ou 43, al. 2 ou 3, LEI, mais au plus pendant cinq ans à compter de la reconnaissance de l’apatridie;
 - d.[^65] l’apatride admis à titre provisoire obtient une autorisation de séjour ou d’établissement en vertu du droit des étrangers, ou du mois où un tel droit naît pour l’intéressé conformément à l’art. 42, al. 1, ou 43, al. 1 ou al. 3 LEI, mais au plus pendant sept ans après l’entrée en Suisse;
-- d<sup>bis</sup>.[^66] l’apatride frappé d’une décision exécutoire d’expulsion pénale a définitivement quitté la Suisse ou est parti sans annoncer son départ aux autorités compétentes, mais au plus pendant cinq ans après la reconnaissance de l’apatridie;
+- d<sup>bis</sup>.[^66] l’apatride frappé d’une décision exécutoire d’expulsion pénale au sens de l’art. 66*a* ou 66*a*<sup>bis</sup> CP ou 49*a* ou 49*a*<sup>bis</sup> CPM, ou d’une décision exécutoire d’expulsion au sens de l’art. 68 LEI a définitivement quitté la Suisse ou est parti sans annoncer son départ aux autorités compétentes, mais au plus pendant cinq ans à compter de la reconnaissance de l’apatridie;
 - e. l’asile est révoqué;
 - f.[^67] le réfugié ou l’apatride a quitté définitivement la Suisse ou est parti sans annoncer son départ aux autorités compétentes.
 
@@ -1221,12 +1221,12 @@ Pour les centres de la Confédération et les centres spécifiques de la Conféd
 [^58]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 6173).
 [^59]: RS 142.20
 [^60]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 6173).
-[^61]: Introduite par le ch. I 5 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+[^61]: Introduite par le ch. I 5 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale (RO 2017 563). Nouvelle teneur selon le ch. I 3 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
 [^62]: RS 311.0
 [^63]: RS 321.0
 [^64]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 6173).
 [^65]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 6173).
-[^66]: Introduite par le ch. I 5 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale (RO 2017 563). Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2017 (RO 2017 6173).
+[^66]: Introduite par le ch. I 5 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale (RO 2017 563). Nouvelle teneur selon le ch. I 3 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
 [^67]: Introduite par le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014 (RO 2013 5359).
 [^68]: Abrogés par le ch. I de l’O du 8 juin 2018, avec effet au 1er mars 2019 (RO 2018 2875).
 [^69]: Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2875). Voir aussi les disp. trans. de cette mod. à la fin du texte.
@@ -1258,7 +1258,7 @@ Pour les centres de la Confédération et les centres spécifiques de la Conféd
 [^95]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5869). Voir aussi les disp. trans. de cette mod. à la fin du texte.
 [^96]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5869).
 [^97]: Abrogés par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
-[^98]: Anciennement section 1. Nouvelle teneur selon l’annexe à l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015 (RO 2013 3065).
+[^98]: Anciennement section 1. Nouvelle teneur selon l’annexe de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015 (RO 2013 3065).
 [^99]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2875).
 [^100]: Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
 [^101]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5585).
