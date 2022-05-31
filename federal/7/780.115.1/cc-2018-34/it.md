@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/34"
 title: "Ordinanza del 15 novembre 2017 sugli emolumenti e le indennità per la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OEm-SCPT)"
 short: "OEm-SCPT"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/34/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2018-34-20200701-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/34/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2018-34-20220601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,23 +16,26 @@ Ordinanza<br>sugli emolumenti e le indennità per la sorveglianza <br>della corr
 
 (OEm-SCPT)
 
-del 15 novembre 2017 (Stato 1° luglio 2020)
+del 15 novembre 2017 (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 23 capoverso 3 e 38 capoverso 4 della legge federale del 18 marzo 2016[^1] sulla sorveglianza della corrispondenza postale e del traffico <br>delle telecomunicazioni (LSCPT),[^2]
+visti gli articoli 38 capoverso 4 e 38*a* della legge federale del 18 marzo 2016[^1] sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT),[^2]
 
 ordina:
 
 # Sezione 1: Disposizioni generali
 
-###### Art. 1 Oggetto
+###### Art. 1[^3] Oggetto
 
-La presente ordinanza disciplina gli emolumenti e le indennità nel settore della sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni.
+La presente ordinanza disciplina nel settore della sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni:
+
+- a. la partecipazione ai costi sotto forma di emolumenti da parte delle autorità che hanno disposto la sorveglianza;
+- b. le indennità a favore delle persone obbligate a collaborare.
 
 ###### Art. 2 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^3] sugli emolumenti.
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^4] sugli emolumenti.
 
 ###### Art. 3 Importo degli emolumenti e delle indennità
 
@@ -46,14 +49,14 @@ Per quanto la presente ordinanza non disponga altrimenti, si applicano le dispos
 
 Le tariffe di cui all’allegato si applicano:
 
-- a.[^4] nel caso di indennità per informazioni di cui agli articoli 27, 35, 37, 40, 42 e 43 dell’ordinanza del 15 novembre 2017[^5] sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OSCPT): a ogni pacchetto di dati fornito;
+- a.[^5] nel caso di indennità per informazioni di cui agli articoli 27, 35, 37, 40, 42 e 43 dell’ordinanza del 15 novembre 2017[^6] sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OSCPT): a ogni pacchetto di dati fornito;
 - b. nel caso di emolumenti e indennità per informazioni di cui agli articoli 36, 38, 39, 41 e 44–48 OSCPT: a ogni domanda d’informazioni a una persona obbligata a collaborare;
 - c. nel caso di emolumenti per sorveglianze: a ogni ordine di sorveglianza, per elemento d’indirizzo e tipo di sorveglianza;
 - d. nel caso di indennità per sorveglianze: a ogni mandato di sorveglianza assegnato a una persona obbligata a collaborare, per elemento d’indirizzo e tipo di sorveglianza.
 
-<sup>4bis</sup> Nel caso delle informazioni di cui agli articoli 27, 35, 37, 40, 42 e 43 OSCPT il Servizio Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (Servizio SCPT) non riscuote alcun emolumento complessivo ai sensi dell’articolo 38 capoverso 3 LSCPT.[^6]
+<sup>4bis</sup> Nel caso delle informazioni di cui agli articoli 27, 35, 37, 40, 42 e 43 OSCPT il Servizio Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (Servizio SCPT) non riscuote alcun emolumento complessivo ai sensi dell’articolo 38 capoverso 3 LSCPT.[^7]
 
-<sup>5</sup> Se gli emolumenti e le indennità forfettarie per ricerche per zona di copertura d’antenna ordinate in tempi brevi nel medesimo procedimento penale superano complessivamente i 100 000 franchi, il Servizio SCPT stabilisce gli emolumenti e le indennità in funzione del tempo impiegato conformemente agli articoli 13 e 17.[^7]
+<sup>5</sup> Se gli emolumenti e le indennità forfettarie per ricerche per zona di copertura d’antenna ordinate in tempi brevi nel medesimo procedimento penale superano complessivamente i 100 000 franchi, il Servizio SCPT stabilisce gli emolumenti e le indennità in funzione del tempo impiegato conformemente agli articoli 13 e 17.[^8]
 
 ###### Art. 4 Annullamento
 
@@ -62,6 +65,8 @@ Se il Servizio SCPT può trasmettere tempestivamente l’annullamento di un mand
 ###### Art. 5 Fatturazione
 
 <sup>1</sup> Il Servizio SCPT fattura all’autorità che ha disposto la sorveglianza gli emolumenti e le indennità dopo aver trasmesso il proprio mandato alle persone obbligate a collaborare.
+
+<sup>1bis</sup> Nel caso della localizzazione di un potenziale terrorista tramite telefonia mobile secondo l’articolo 23*q* della legge federale del 21 marzo 1997[^9] sulle misure per la salvaguardia della sicurezza interna, il Servizio SCPT fattura le prestazioni all’autorità che ha presentato la pertinente richiesta all’Ufficio federale di polizia.[^10]
 
 <sup>2</sup> Subito dopo aver confermato l’esecuzione del mandato o aver fornito l’informazione richiesta, le persone obbligate a collaborare sono autorizzate a fatturare al Servizio SCPT le prestazioni fornite.
 
@@ -73,17 +78,17 @@ Se il Servizio SCPT può trasmettere tempestivamente l’annullamento di un mand
 
 ###### Art. 6 Emolumenti e indennità supplementari per prestazioni fornite al di fuori degli orari d’ufficio ordinari
 
-<sup>1</sup> Per le prestazioni fornite al di fuori degli orari d’ufficio ordinari ai sensi dell’articolo 11 OSCPT[^8] sono dovuti emolumenti supplementari per ciascun intervento del Servizio SCPT e indennità supplementari per ciascun intervento di una persona obbligata a collaborare.
+<sup>1</sup> Per le prestazioni fornite al di fuori degli orari d’ufficio ordinari ai sensi dell’articolo 11 OSCPT[^11] sono dovuti emolumenti supplementari per ciascun intervento del Servizio SCPT e indennità supplementari per ciascun intervento di una persona obbligata a collaborare.
 
 <sup>2</sup> Per la riscossione degli emolumenti e delle indennità supplementari è determinante il momento in cui le persone obbligate a collaborare hanno ricevuto il mandato.
 
-###### Art. 7[^9] Emolumenti e indennità supplementari per misure di sorveglianza retroattiva in casi urgenti
+###### Art. 7[^12] Emolumenti e indennità supplementari per misure di sorveglianza retroattiva in casi urgenti
 
 Per ogni sorveglianza retroattiva dichiarata urgente sono dovuti emolumenti supplementari per ciascun intervento del Servizio SCPT e indennità supplementari per ciascun intervento di una persona obbligata a collaborare.
 
 ###### Art. 8 Emolumenti e indennità supplementari per collegamenti test
 
-Per ogni ordine e proroga di un collegamento test, per ogni periodo di 12 mesi, ai sensi dell’articolo 30 capoverso 4 OSCPT[^10] sono dovuti emolumenti; per un ordine sono dovute anche indennità.
+Per ogni ordine e proroga di un collegamento test, per ogni periodo di 12 mesi, ai sensi dell’articolo 30 capoverso 4 OSCPT[^13] sono dovuti emolumenti; per un ordine sono dovute anche indennità.
 
 # Sezione 2: Emolumenti
 
@@ -93,11 +98,11 @@ Per la fornitura di supporti di dati supplementari richiesti, il Servizio SCPT r
 
 ###### Art. 10 Emolumento per la proroga di una sorveglianza in tempo reale
 
-Per ogni proroga di una sorveglianza in tempo reale ai sensi del capitolo 3 sezioni 8 e 9 OSCPT[^11] il Servizio SCPT riscuote un emolumento.
+Per ogni proroga di una sorveglianza in tempo reale ai sensi del capitolo 3 sezioni 8 e 9 OSCPT[^14] il Servizio SCPT riscuote un emolumento.
 
 ###### Art. 11 Emolumento per l’accesso ai dati di una sorveglianza dopo la revoca o l’esecuzione di una sorveglianza
 
-Se, dopo la revoca di una sorveglianza in tempo reale o l’esecuzione di una sorveglianza retroattiva, i dati di una sorveglianza rimangono a disposizione delle autorità per più di 12 mesi con tutte le funzioni per il trattamento (art. 13 dell’ordinanza del 15 novembre 2017[^12] sul sistema di trattamento per la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni), il Servizio SCPT riscuote un emolumento per ogni ulteriore inizio di un periodo di tre mesi.
+Se, dopo la revoca di una sorveglianza in tempo reale o l’esecuzione di una sorveglianza retroattiva, i dati di una sorveglianza rimangono a disposizione delle autorità per più di 12 mesi con tutte le funzioni per il trattamento (art. 13 dell’ordinanza del 15 novembre 2017[^15] sul sistema di trattamento per la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni), il Servizio SCPT riscuote un emolumento per ogni ulteriore inizio di un periodo di tre mesi.
 
 ###### Art. 12 Emolumento per la verifica della disponibilità a informare e sorvegliare
 
@@ -123,13 +128,13 @@ Il Servizio SCPT riscuote, per ogni periodo di 12 mesi, un emolumento forfettari
 
 ###### Art. 15 Diritto all’indennità
 
-Hanno diritto a un’indennità le persone obbligate a collaborare secondo l’articolo 2 lettere a–e LSCPT, a condizione che adempiano i loro obblighi di informazione e sorveglianza secondo la LSCPT e l’OSCPT[^13].
+Hanno diritto a un’indennità le persone obbligate a collaborare secondo l’articolo 2 lettere a–e LSCPT, a condizione che adempiano i loro obblighi di informazione e sorveglianza secondo la LSCPT e l’OSCPT[^16].
 
 ###### Art. 16 Indennità
 
 Alle persone obbligate a collaborare non è versata alcuna indennità per:
 
-- a. i collegamenti test ai sensi dell’articolo 30 capoverso 3 OSCPT[^14] necessari al Servizio SCPT;
+- a. i collegamenti test ai sensi dell’articolo 30 capoverso 3 OSCPT[^17] necessari al Servizio SCPT;
 - b. le informazioni e le sorveglianze di cui si fanno carico il Servizio SCPT o terzi a cui esso ricorre.
 
 ###### Art. 17 Indennità per prestazioni non previste
@@ -146,7 +151,7 @@ Alle persone obbligate a collaborare non è versata alcuna indennità per:
 
 ###### Art. 18 Casi di assunzione delle spese
 
-L’obbligo di assumere le spese in caso di insufficiente collaborazione (art. 34 cpv. 1 LSCPT) incombe ai fornitori di servizi di telecomunicazione e ai fornitori di servizi di comunicazione derivati con obblighi di informazione e di sorveglianza supplementari di cui agli articoli 22 e 52 OSCPT[^15] che non possono adempiere i loro obblighi secondo l’articolo 32 capoversi 1 e 2 OSCPT o non possono farlo senza il sostegno del Servizio SCPT.
+L’obbligo di assumere le spese in caso di insufficiente collaborazione (art. 34 cpv. 1 LSCPT) incombe ai fornitori di servizi di telecomunicazione e ai fornitori di servizi di comunicazione derivati con obblighi di informazione e di sorveglianza supplementari di cui agli articoli 22 e 52 OSCPT[^18] che non possono adempiere i loro obblighi secondo l’articolo 32 capoversi 1 e 2 OSCPT o non possono farlo senza il sostegno del Servizio SCPT.
 
 ###### Art. 19 Determinazione dell’importo
 
@@ -162,7 +167,7 @@ L’obbligo di assumere le spese in caso di insufficiente collaborazione (art. 3
 
 ###### Art. 20 Abrogazione di un altro atto normativo
 
-L’ordinanza del 7 aprile 2004[^16] sugli emolumenti e le indennità per la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni è abrogata.
+L’ordinanza del 7 aprile 2004[^19] sugli emolumenti e le indennità per la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni è abrogata.
 
 ###### Art. 21 Disposizioni transitorie
 
@@ -172,7 +177,7 @@ L’ordinanza del 7 aprile 2004[^16] sugli emolumenti e le indennità per la sor
 
 <sup>3</sup> Fino all’introduzione del nuovo sistema di trattamento, per le informazioni che devono essere trattate manualmente al di fuori degli orari d’ufficio ordinari sono dovuti emolumenti e indennità supplementari per prestazioni fornite al di fuori degli orari d’ufficio ordinari.
 
-<sup>4</sup> Il Servizio SCPT non riscuote alcun emolumento per i supporti di dati creati fino all’introduzione nel sistema di trattamento della conservazione dei dati con funzioni ridotte per un lungo periodo (art. 16 cpv. 2 dell’ordinanza del 15 novembre 2017[^17] sul sistema di trattamento per la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni).
+<sup>4</sup> Il Servizio SCPT non riscuote alcun emolumento per i supporti di dati creati fino all’introduzione nel sistema di trattamento della conservazione dei dati con funzioni ridotte per un lungo periodo (art. 16 cpv. 2 dell’ordinanza del 15 novembre 2017[^20] sul sistema di trattamento per la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni).
 
 ###### Art. 22 Entrata in vigore
 
@@ -228,7 +233,8 @@ Allegato
 | Ricerca d’emergenza | EP_36_RT_CC_IRI | Sorveglianza in tempo reale «contenuto e metadati» | Art. 67 lett. b | 50 fr. | 750 fr. |
 | Ricerca d’emergenza | EP_37_RT_IRI | Sorveglianza in tempo reale «solo metadati» | Art. 67 lett. c | 50 fr. | 750 fr. |
 | Ricerca d’emergenza | EP_38_HD | Sorveglianza retroattiva | Art. 67 lett. d | 50 fr. | 700 fr. |
-| Ricerca di condannati | Gli emolumenti e le indennità per la ricerca di condannati sono fissati secondo le regole del tipo di sorveglianza scelto. |  |  |  |  |
+| Localizzazione di potenziali terroristi tramite telefonia mobile | ML_50_RT | Localizzazione in tempo reale tramite telefonia mobile | Art. 68*a* | 2 000 fr. | 900 fr. |
+| Ricerca di condannati | Gli emolumenti e le indennità per ricerche di condannati sono fissati secondo le regole del tipo di sorveglianza scelto. |  |  |  |  |
 
 | Gruppo di mandato | Tipo di mandato | Caso | OEm-SCPT | Emolumento Servizio SCPT | Indennità per persone obbligate a collaborare |
 |---|---|---|---|---|---|
@@ -245,19 +251,22 @@ Allegato
 | Emolumenti e indennità ulteriori | AC_49 | Indennità per prestazioni non previste | Art. 17 cpv. 1 | – | 160 fr. all’ora |
 
 [^1]: RS 780.1
-[^2]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2061).
-[^3]: RS 172.041.1
-[^4]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2061).
-[^5]: RS 780.11
-[^6]: Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2061).
-[^7]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2061).
-[^8]: RS 780.11
-[^9]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2061).
-[^10]: RS 780.11
+[^2]: Nuovo testo giusta il n. I 13 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^3]: Nuovo testo giusta il n. I 13 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^4]: RS 172.041.1
+[^5]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2061).
+[^6]: RS 780.11
+[^7]: Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2061).
+[^8]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2061).
+[^9]: RS 120
+[^10]: Introdotto dal n. I 13 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
 [^11]: RS 780.11
-[^12]: RS 780.12
+[^12]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2061).
 [^13]: RS 780.11
 [^14]: RS 780.11
-[^15]: RS 780.11
-[^16]: [RU 2004 2021, 2011 5967, 2016 4337]
-[^17]: RS 780.12
+[^15]: RS 780.12
+[^16]: RS 780.11
+[^17]: RS 780.11
+[^18]: RS 780.11
+[^19]: [RU 2004 2021, 2011 5967, 2016 4337]
+[^20]: RS 780.12
