@@ -3,229 +3,161 @@ jurisdiction: "ZH"
 number: "415.408"
 title: "Habilitationsordnung der Theologischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/126589/de"
+version: "2022-06-01"
+source: "https://zh.odat.ch/cc/415.408-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22639"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Habilitationsordnung – Theologische Fakultät
+Habilitationsordnung der Theologischen Fakultät der Universität Zürich (HabilO ThF)
 
-415.408
+(vom 17. Dezember 2021)[^1][^2]
 
-Habilitationsordnung
-der Theologischen Fakultät
-der Universität Zürich
-(vom 25. November 2002)1
-§ 1. Mit der Habilitation werden wissenschaftlich ausgewiesene Bedeutung
-Personen zu Privatdozentinnen oder Privatdozenten ernannt. Sie der Habilitation
-erhalten damit die Lehrbefugnis (Venia Legendi).
-§ 2. Das Habilitationsverfahren dient der Prüfung der Befähi- Ziel des
-gung wissenschaftlich ausgewiesener Personen, ein Fachgebiet der HabilitationsTheologie oder der Religionswissenschaft in Forschung und Lehre verfahrens
-selbstständig an der Universität zu vertreten.
-§ 3. Die Grundlagen für die Habilitation bilden eine Habili- Grundlagen für
-die Habilitation
-tationsschrift und eine Probevorlesung.
-§ 4. Notwendige Voraussetzungen für die Zulassung zur Habili- Voraussetzungen
-tation sind
-1. ein abgeschlossenes Studium der Theologie (für Habilitationen in
-einem theologischen Fachgebiet) bzw. der Religionswissenschaft
-(für Habilitationen in einem religionswissenschaftlichen Fachgebiet),
-2. eine Promotion mit mindestens dem Prädikat magna cum laude,
-3. mindestens 3 wissenschaftliche Publikationen seit der Promotion.
-Vergleichbare Studienabschlüsse können von der Fakultätsversammlung anerkannt werden.
-§ 5. Das Habilitationsgesuch ist schriftlich unter genauer Be- Habilitationszeichnung des Fachgebiets, für welches die Venia Legendi erteilt gesuch
-werden soll, an das Dekanat der Theologischen Fakultät zu richten.
-Als Fachgebiete stehen in der Regel die in den Prüfungsordnungen
-genannten Fächer zur Verfügung.
-Dem Gesuch sind folgende Unterlagen in je fünf Exemplaren
-beizufügen:
-1. die Habilitationsschrift,
-2. der Lebenslauf,
-3. die Nachweise der in § 4 geforderten Voraussetzungen,
-4. das Publikationsverzeichnis,
-5. der Nachweis der bisherigen Lehrtätigkeit,
+Die Fakultätsversammlung,
 
-1. 1. 03 - 39
+gestützt auf § 34 Abs. 3 Ziff. 2 des Universitätsgesetzes (UniG)[^3] vom 15. März 1998 und § 27 Abs. 1 der Rahmenverordnung über die Habilitation (RVO Habil) vom 16. Dezember 2019[^4],
 
-1
+beschliesst:
 
-415.408
+# A. Allgemeine Bestimmungen
 
-Habilitationsordnung – Theologische Fakultät
+###### § 1 Geltungsbereich
 
-6. die Stellungnahme zur Umschreibung der Venia Legendi durch die
-Professorinnen und Professoren der Disziplin, in die das Fachgebiet der angestrebten Habilitation fällt,
-7. drei Themenvorschläge für die Probevorlesung aus dem Fachgebiet, für das die Venia Legendi angestrebt wird.
-Ausserdem ist ein Exemplar sämtlicher Publikationen beizulegen.
-Habilitationsschrift
+<sup>1</sup> Die Habilitationsordnung der Theologischen Fakultät der Universität Zürich (HabilO ThF) regelt das Verfahren der Habilitation an der Theologischen Fakultät der Universität Zürich (ThF).
 
-§ 6. Die Habilitationsschrift ist ein selbstständig erarbeiteter
-wissenschaftlicher Beitrag zu einem Thema aus dem Fachgebiet, für
-das die Venia Legendi erteilt werden soll. Sie besteht aus einer Monografie oder aus einer Reihe wissenschaftlicher Abhandlungen. Der
-wissenschaftliche Beitrag der Habilitationsschrift muss einem internationalen Vergleich standhalten und neue Ergebnisse und Erkenntnisse enthalten, die durch adäquate Methoden erarbeitet worden sind.
-Das Thema der Habilitationsschrift muss sich in der Regel deutlich
-von dem der Dissertation unterscheiden.
-Werden als Habilitationsschrift mehrere bereits publizierte oder
-zur Publikation eingereichte und akzeptierte wissenschaftliche Abhandlungen vorgelegt, müssen sie gesamthaft mindestens den Anforderungen an eine Habilitationsschrift entsprechen. Das bedeutet unter
-anderem, dass sie in einem thematischen Zusammenhang stehen müssen. Dieser Zusammenhang mitsamt der wichtigsten Ergebnisse sollen
-in einer ausführlichen Zusammenfassung dargestellt und diskutiert
-werden. Die konzeptionelle Eigenleistung der Habilitandin oder des
-Habilitanden muss erkenn- und nachweisbar sein.
+<sup>2</sup> Sie stützt sich auf die Rahmenverordnung über die Habilitation an der Universität Zürich vom 16. Dezember 2019 (RVO Habil) und konkretisiert diese nach Massgabe der besonderen Voraussetzungen für die ThF.
 
-Begutachtung
-der Habilitationsschrift
+<sup>3</sup> Soweit die HabilO ThF keine Bestimmungen enthält, gilt unmittelbar die RVO Habil.
 
-§ 7. Die Beurteilung der Habilitationsschrift erfolgt durch die
-Fakultätsversammlung, gestützt auf mindestens zwei eingeholte Gutachten. Aus dem Kreis der Fakultät werden in der Regel zwei, mindestens aber ein Gutachten vorgelegt. Der Fakultätsversammlung steht es
-frei, weitere Gutachten einzuholen.
-Falls das wissenschaftliche Gebiet der Habilitationsschrift in der
-Fakultät nicht von mindestens zwei Personen vertreten ist, muss mindestens ein externes Gutachten eingeholt werden.
-Die Gutachten beurteilen die wissenschaftliche Sorgfalt und die
-Forschungsleistung der Habilitationsschrift.
+###### § 2 Grundlagen
 
-Entscheid der
-Fakultät über
-die Habilitationsschrift
+Die Grundlagen für die Habilitation bilden eine schriftliche und eine mündliche Habilitationsleistung.
 
-§ 8. Liegen die schriftlichen Gutachten vor, werden sie mindestens vier Wochen vor der Sitzung an die Mitglieder der Fakultätsversammlung verschickt, in der über Annahme oder Ablehnung der
-Habilitationsschrift sowie die Zulassung der Kandidatin bzw. des Kandidaten zur Probevorlesung abgestimmt wird.
+# B. Habilitation
 
-2
+###### § 3 Schriftliche Habilitationsleistung
 
-Habilitationsordnung – Theologische Fakultät
+<sup>1</sup> Das Thema der schriftlichen Habilitationsleistung muss sich deutlich von dem der Dissertation unterscheiden.
 
-415.408
+<sup>2</sup> Als Fachgebiete stehen in der Regel die an der Fakultät vertretenen Fächer zur Verfügung.
 
-Bei deutlich voneinander abweichenden Beurteilungen der Habilitationsschrift durch die Gutachterinnen bzw. Gutachter kann die
-Fakultätsversammlung ein weiteres externes Gutachten einholen. Danach befindet die Fakultätsversammlung endgültig über die Habilitationsschrift.
-Wird die Habilitationsschrift abgelehnt, beantragt die Fakultätsversammlung bei der Erweiterten Universitätsleitung die Ablehnung
-des Habilitationsgesuchs. Dann wird keine Probevorlesung gehalten.
-§ 9. Die Fakultätsversammlung kann eine Arbeit einmalig zur Rückgabe der
-Behebung von insgesamt nicht gravierenden Mängeln an die Habili- Habilitationszur
-tandin oder den Habilitanden zur Überarbeitung für eine angemes- schrift
-Überarbeitung
-sene Frist, jedoch nicht länger als zwölf Monate zurückgeben. Eine
-Annahme des Angebots zur Überarbeitung sistiert das Habilitationsverfahren.
-Wird vom Angebot zur Überarbeitung kein Gebrauch gemacht,
-die Überarbeitung nicht innerhalb der Frist eingereicht oder von der
-Fakultätsversammlung als ungenügend bewertet, so stellt die Fakultätsversammlung Antrag auf Ablehnung des Habilitationsgesuchs.
-§ 10. Wird die Habilitationsschrift angenommen, hat die Habili- Probevorlesung
-tandin oder der Habilitand durch eine Probevorlesung und ein daran
-anschliessendes Kolloquium den Nachweis zu erbringen, in der Lage
-zu sein, einen wissenschaftlichen Sachverhalt in didaktisch-methodisch
-fundierter Weise zu vermitteln und das gewählte Fachgebiet kompetent zu vertreten.
-Die Fakultätsversammlung wählt das Thema für die Probevorlesung aus den drei eingereichten Themenvorschlägen aus und teilt es
-der Habilitandin oder dem Habilitanden drei Wochen vor dem Datum
-der Probevorlesung mit. Die Fakultätsversammlung kann die Themenvorschläge auch zurückweisen und drei neue einfordern.
-Die vorgeschlagenen Themen der Probevorlesung dürfen nicht aus
-dem engeren Gebiet der Habilitationsschrift stammen. Die Probevorlesung wird in der Regel in deutscher Sprache gehalten. Sie findet vor
-der Fakultätsversammlung statt und dauert 45 Minuten, gefolgt von
-einem maximal 45-minütigen Kolloquium. Vorlesung und Kolloquium
-dienen dem Nachweis der Befähigung der Habilitandin bzw. des Habilitanden, wissenschaftliche Sachverhalte in didaktisch-methodisch fundierter Weise zu vermitteln und das gewählte Fachgebiet kompetent zu
-vertreten.
+<sup>3</sup> Die schriftliche Habilitationsleistung ist grundsätzlich in Form einer Monografie zu verfassen.
 
-1. 1. 03 - 39
+<sup>4</sup> Werden mehrere wissenschaftliche Abhandlungen als schriftliche Habilitationsleistung eingereicht, gelten folgende Anforderungen:
 
-3
+- a. Der übergeordnete Forschungszusammenhang, in dem die einzelnen Abhandlungen eingebettet sind, ist ausführlich zu beschreiben.
+- b. Allfällige bei einem Publikationsorgan eingereichte, für die Publikation angenommene oder bereits publizierte Abhandlungen sind genau zu bezeichnen.
 
-415.408
+###### § 4 Koautorschaft
 
-Habilitationsordnung – Theologische Fakultät
+Wird eine Habilitationsschrift vorgelegt, die vollständig oder in Teilen in Koautorschaft erarbeitet worden ist, muss der eigene Beitrag ausgewiesen werden.
 
-Ungenügende
-Probevorlesung
+# C. Habilitationsverfahren
 
-§ 11. Werden Probevorlesung und Kolloquium als ungenügend
-beurteilt, erhält die Habilitandin oder der Habilitand die einmalige
-Gelegenheit, im Rahmen des laufenden Habilitationsverfahrens eine
-neue Probevorlesung zu halten. Dazu hat die Habilitandin oder der
-Habilitand wiederum drei Themen vorzuschlagen, wobei das Thema
-der ungenügenden Probevorlesung nicht wieder genannt werden darf.
-Die Fakultätsversammlung wählt das Thema aus den eingereichten
-Themenvorschlägen und teilt es der Kandidatin bzw. dem Kandidaten
-wiederum drei Wochen vor dem Datum der Probevorlesung mit.
-Verzichtet die Habilitandin oder der Habilitand auf die Wiederholungsmöglichkeit, so wird seitens der Fakultätsversammlung Antrag
-auf Ablehnung des Habilitationsgesuches gestellt.
+###### § 5 Zulassung
 
-Umhabilitation
+<sup>1</sup> Für die Zulassung zum Habilitationsverfahren ist grundsätzlich das Doktorat der Theologie oder Religionswissenschaft einer schweizerischen Universität oder ein gleichwertiger Ausweis erforderlich.
 
-§ 12. Wenn sich die Habilitandin oder der Habilitand bereits an
-einer anderen Universität unter vergleichbaren Bedingungen für das
-Fachgebiet habilitiert hat, für welches sie oder er sich an der Universität Zürich bewirbt, kann die Fakultätsversammlung ihr oder ihm das
-Einreichen einer Habilitationsschrift erlassen, nicht aber die Probevorlesung.
+<sup>2</sup> Es ist ein akademischer Bezug zur ThF darzulegen. Als solcher gilt namentlich
 
-Religionswissenschaftliche
-Habilitationsverfahren
+- a. eine Tätigkeit an der ThF innerhalb der letzten fünf Jahre,
+- b. eine Forschungskooperation mit mindestens einer Fachvertreterin oder einem Fachvertreter aus dem Kreis der ordentlichen und ausserordentlichen Professorinnen und Professoren, der Assistenzprofessorinnen und -professoren sowie der Förderungsprofessorinnen und -professoren,
+- c. die Unterstützung des Habilitationsgesuchs durch mindestens zwei Fachvertreterinnen oder Fachvertreter oder fachnahen Vertreterinnen oder Vertretern aus dem Kreis der ordentlichen und ausserordentlichen Professorinnen und Professoren, der Assistenzprofessorinnen und -professoren sowie der Förderungsprofessorinnen und -professoren.
 
-§ 13. Bei religionswissenschaftlichen Habilitationsverfahren haben die aus der philosophischen Fakultät stammenden Mitglieder des
-Koordinationsausschusses für den Studiengang Religionswissenschaft
-Sitz und Stimme in der Fakultätsversammlung.
+<sup>3</sup> Die Fakultätsversammlung kann Promovierte anderer Fachrichtungen und ausländischer Universitäten zulassen.
 
-Antrag auf
-Erteilung der
-Venia Legendi
-oder auf Ablehnung des Habilitationsgesuchs
+###### § 6 Gesuch
 
-§ 14. Unter Berücksichtigung der eingeholten Gutachten über
-die Habilitationsschrift sowie der Bewertung der Probevorlesung stellt
-die Fakultätsversammlung Antrag an die Erweiterte Universitätsleitung auf:
-1. Erteilung der Venia Legendi in einem von der Fakultätsversammlung bezeichneten Fachgebiet oder
-2. Ablehnung des Habilitationsgesuchs.
+<sup>1</sup> Die Habilitationsschrift ist sowohl auf Papier als auch in digitaler Form einzureichen.
 
-Ablehnung oder
-Rückzug des
-Habilitationsgesuchs
+<sup>2</sup> Dem Habilitationsgesuch ist eine Erklärung beizulegen, dass die Habilitationsschrift eigenständig erarbeitet worden ist und dass sämtliche Rechte anderer Autorinnen und Autoren gewahrt werden.
 
-§ 15. Wird die Venia Legendi von der Erweiterten Universitätsleitung nicht erteilt oder erfolgt ein Rückzug des Habilitationsgesuchs
-durch die Habilitandin oder den Habilitanden nach dem Beschluss der
-Fakultätsversammlung auf Ablehnung des Habilitationsgesuchs, so
-kann die eingereichte Habilitationsschrift in einem neuen Habilitationsgesuch nicht mehr verwendet werden.
+<sup>3</sup> Weitere Informationen zur Einreichung der Habilitationsschrift sind der Website der ThF zu entnehmen.
 
-Dauer des
-Habilitationsverfahrens
+###### § 7 Eröffnung
 
-§ 16. Das Habilitationsverfahren in der Fakultät ist in der Regel
-spätestens ein Jahr nach Einreichung des Habilitationsgesuchs abzuschliessen.
+<sup>1</sup> Mit der Einreichung des Habilitationsgesuchs an die Dekanin oder den Dekan der ThF wird das Habilitationsverfahren eröffnet.
 
-4
+<sup>2</sup> Sind die Anforderungen für die Durchführung des Habilitationsverfahrens offensichtlich nicht erfüllt, wird auf das Habilitationsgesuch nicht eingetreten.
 
-Habilitationsordnung – Theologische Fakultät
+<sup>3</sup> Der Entscheid ist zu begründen und der Gesuchstellerin oder dem Gesuchsteller mitzuteilen. Zuständig ist die Dekanin oder der Dekan.
 
-415.408
+###### § 8 Begutachtung der schriftlichen Habilitationsleistung
 
-§ 17. Nach Erteilung der Venia Legendi sind dem Dekanat inner- Veröffenthalb zweier Jahre sieben gedruckte Exemplare der Habilitationsschrift lichung der
-abzuliefern. Diese müssen als Habilitationsschrift der Universität Habilitationsschrift
-Zürich gekennzeichnet sein. Auf Wunsch ist den Fakultätsmitgliedern
-ein Exemplar zuzustellen.
-Wenn die Habilitationsschrift aus einer durch einen einleitenden
-und zusammenfassenden Text ergänzten Reihe wissenschaftlicher Abhandlungen besteht, muss diese mit einer Titelseite versehen und eingebunden sein.
-Die Frist zur Abgabe der gedruckten Pflichtexemplare kann einmal um sechs Monate verlängert werden.
-Der Titel Privatdozent darf erst nach Ablieferung der Pflichtexemplare geführt werden.
-§ 18. Die Privatdozentinnen und Privatdozenten sind zur Durch- Lehrverpflichtung
-führung von Lehrveranstaltungen verpflichtet.
-Von dieser Lehrverpflichtung kann sie die Dekanin oder der
-Dekan semesterweise entbinden.
-§ 19. Die Privatdozentinnen und Privatdozenten sind verpflich- Antrittstet, innerhalb eines Jahres nach Erteilung der Venia Legendi eine vorlesung
-öffentliche Antrittsvorlesung zu halten.
-§ 20. Gesuche um Akteneinsicht sind an die zuständige Instanz Aktenzu richten. Bis zur Antragstellung an die Erweiterte Universitätslei- einsichtsrecht
-tung auf Erteilung oder Nichterteilung der Venia Legendi ist die
-Fakultät, danach die Erweiterte Universitätsleitung zuständig.
-Die Akteneinsicht wird in der Regel erst nach Eröffnung des Entscheides der Erweiterten Universitätsleitung gewährt.
-Die zuständige Instanz kann bei Vorliegen von wichtigen Gründen
-die Akteneinsicht beschränken und die Bekanntgabe der Namen der
-Gutachterinnen und Gutachter verweigern.
-§ 21. Nach Abschluss des Habilitationsverfahrens sind die ein- Aufbewahrungsgereichten Unterlagen und Gutachten während zehn Jahren aufzu- pflicht der Habilitationsschrift
-bewahren.
-Die Habilitandin oder der Habilitand kann die eingereichten
-Exemplare der Habilitationsschrift nach Entscheidungsfällung nicht
-mehr zurückverlangen.
-§ 22. Diese Habilitationsordnung tritt am 1. Januar 2003 in Kraft. Schlussbestimmungen
+<sup>1</sup> Die Beurteilung der schriftlichen Habilitationsleistung erfolgt durch die Fakultätsversammlung gestützt auf eingeholte Gutachten.
 
-1
+<sup>2</sup> Die Fakultätsversammlung bestimmt in der Regel zwei Gutachterinnen oder Gutachter. Mindestens eines der Gutachten ist von einer externen Expertin oder einem externen Experten zu verfassen.
 
-OS 57, 361. Vom Universitätsrat erlassen.
+<sup>3</sup> Es können mehr als zwei Gutachterinnen oder Gutachter bestimmt werden, sei es von Anfang an oder erst nach Vorliegen der ursprünglichen Gutachten.
 
-1. 1. 03 - 39
+<sup>4</sup> Der oder dem Habilitierenden ist es freigestellt, zusammen mit dem Habilitationsgesuch eine unverbindliche Liste mit höchstens fünf möglichen Gutachterinnen und Gutachtern einzureichen. Allfällige Verbindungen zu den Gutachterinnen und Gutachtern sind in der Liste offenzulegen.
 
-5
+<sup>4</sup> Die Gutachterinnen oder Gutachter beurteilen die schriftliche Habilitationsleistung; sie legen in einem schriftlichen Bericht Stärken und Schwächen der Arbeit dar und gewichten diese.
+
+###### § 9 Vorgehen bei Mängeln der Habilitationsschrift
+
+<sup>1</sup> Weist die Habilitationsschrift kleinere Mängel auf, kann die Dekanin oder der Dekan diese in Absprache mit den Gutachterinnen und Gutachtern und unter Ansetzung einer Überarbeitungsfrist zurückgeben. Die Überarbeitung einer Habilitationsschrift mit grösseren Mängeln ist ausgeschlossen.
+
+<sup>2</sup> Die Überarbeitungsfrist dauert in der Regel nicht länger als sechs Monate. Während dieser Zeit wird das Verfahren sistiert.
+
+###### § 10 Fakultätsentscheid über die schriftliche Habilitationsleistung
+
+<sup>1</sup> Die Fakultätsversammlung entscheidet über die Annahme oder Abweisung der schriftlichen Habilitationsleistung, nachdem alle stimmberechtigten Fakultätsmitglieder während mindestens zweier Wochen die Möglichkeit hatten, Einsicht in die schriftliche Habilitationsleistung und die Gutachten zu nehmen.
+
+<sup>2</sup> Eine abgewiesene schriftliche Habilitationsleistung kann nicht nochmals eingereicht werden.
+
+<sup>3</sup> Weist die Fakultätsversammlung eine schriftliche Habilitationsleistung ab, wird der Habilitandin oder dem Habilitanden Gelegenheit gegeben, das Habilitationsgesuch zurückzuziehen; in diesem Fall kann die zurückgezogene schriftliche Habilitationsleistung nicht nochmals eingereicht werden.
+
+###### § 11 Mündliche Habilitationsleistung
+
+<sup>1</sup> Vor der Annahme der schriftlichen Habilitationsleistung fordert die Dekanin oder der Dekan die Habilitandin oder den Habilitanden auf, drei schriftlich kommentierte Themenvorschläge für einen wissenschaftlichen Vortrag einzureichen. Keines der Themen darf aus dem engeren Gebiet der schriftlichen Habilitationsleistung stammen.
+
+<sup>2</sup> Die Fakultätsversammlung wählt aus diesen Vorschlägen ein Thema aus und lädt die Habilitandin oder den Habilitanden zu einem Vortrag ein. Der Habilitandin oder dem Habilitanden wird die Themenwahl drei Wochen vor dem Vortrag durch das Dekanat mitgeteilt. Die Fakultätsversammlung kann die eingereichten Themenvorschläge auch zurückweisen und neue Themenvorschläge einfordern.
+
+<sup>3</sup> Die mündliche Leistung besteht aus einem 25 Minuten dauernden Probevortrag und einem daran anschliessenden rund 25 Minuten dauernden Kolloquium vor der Fakultätsversammlung.
+
+<sup>4</sup> Die Habilitandin oder der Habilitand hat dadurch den Nachweis wissenschaftlicher Kompetenz sowie der Befähigung zur Vermittlung eines wissenschaftlichen Gegenstandes in didaktisch-methodisch fundierter Weise zu erbringen.
+
+<sup>5</sup> Wird die mündliche Habilitationsleistung als ungenügend beurteilt, erhält die Habilitandin oder der Habilitand im Rahmen des laufenden Habilitationsverfahrens einmal Gelegenheit zur Wiederholung. Dabei müssen drei neue Themenvorschläge eingereicht werden.
+
+###### § 12 Publikation
+
+<sup>1</sup> Die Habilitandin oder der Habilitand ist verpflichtet, die Habilitationsschrift nach der Verleihung der Venia Legendi zu publizieren, soweit sie nicht bereits als Ganzes oder in Teilen veröffentlicht ist.
+
+<sup>2</sup> Die Publikation der Habilitationsschrift erfolgt in dem von der Universität Zürich zur Verfügung gestellten Repositorium und gilt als erfolgt, sobald diese im Repositorium aufgenommen worden ist.
+
+<sup>3</sup> Bei einer weiteren Verwertung der Habilitationsschrift darf kein Druckvermerk angefügt werden, der diese als schriftliche Habilitationsleistung an der ThF kenntlich macht.
+
+###### § 13 Sperrfrist
+
+<sup>1</sup> Die Dekanin oder der Dekan kann auf Antrag einer Habilitandin oder eines Habilitanden die partielle oder vollständige Sperrung des Inhalts der Habilitationsschrift in dem von der UZH zur Verfügung gestellten Repositorium für eine Frist von drei Jahren bewilligen.
+
+<sup>2</sup> Der Name der Habilitandin oder des Habilitanden sowie der Titel der Habilitationsschrift können nicht gesperrt werden.
+
+<sup>3</sup> Die Dekanin oder der Dekan kann diese Frist auf begründeten Antrag einmal um weitere drei Jahre verlängern oder ausnahmsweise eine zeitlich unbeschränkte Sperrung bewilligen, sofern ein wichtiger Grund nachgewiesen wird.
+
+<sup>4</sup> Ein wichtiger Grund liegt insbesondere dann vor, wenn ein Verlag die Publikation in dem von der Universität Zürich zur Verfügung gestellten Repositorium nicht erlaubt.
+
+###### § 14 Umhabilitation
+
+<sup>1</sup> Für eine Umhabilitation ist sowohl eine Habilitationsschrift als auch eine mündliche Habilitationsleistung erforderlich.
+
+<sup>2</sup> Die Habilitationsschrift kann bei einer Umhabilitation aus einer Schrift bestehen, die an einer anderen Universität bereits für eine Habilitation angenommen worden ist. Diese kann mit weiteren Schriften ergänzt werden.
+
+<sup>3</sup> Das Verfahren der Umhabilitation entspricht mit Ausnahme von Abs. 2 demjenigen einer Habilitation.
+
+# D. Schlussbestimmungen
+
+###### § 15 Einsichtsrecht
+
+Gesuche um Akteneinsicht sind an die Dekanin oder den Dekan zu richten.
+
+###### § 16 Übergangsbestimmung
+
+Laufende Habilitationsverfahren, die vor dem Inkrafttreten dieser Habilitationsordnung eröffnet wurden, richten sich nach den Bestimmungen der Habilitationsordnung der Theologischen Fakultät der Universität Zürich vom 25. November 2002. Vorbehalten bleibt § 28 RVO Habil.
+
+[^1]: OS 77, 224; Begründung siehe ABl 2022-02-11. Von der Erweiterten Universitätsleitung am 1. Februar 2022 genehmigt.
+[^2]: Inkrafttreten: 1. Juni 2022.
+[^3]: LS 415.11.
+[^4]: LS 415.23.
