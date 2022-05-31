@@ -1,0 +1,73 @@
+---
+jurisdiction: "AG"
+number: "531.214"
+title: "Übergangsverordnung zum Bundesgesetz über polizeiliche Massnahmen zur Bekämpfung von Terrorismus"
+lang: "de"
+version: "2022-06-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.214/versions/3204/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/33925"
+format: "lexwork"
+---
+
+531.214
+
+Übergangsverordnung zum Bundesgesetz über polizeiliche Massnahmen zur Bekämpfung von Terrorismus
+
+Vom 19.01.2022 (Stand 01.06.2022)
+
+Der Regierungsrat des Kantons Aargau,
+
+gestützt auf § 91 Abs. 2<sup>bis</sup> lit. b der Kantonsverfassung,
+
+beschliesst:
+
+###### § 1 Zuständigkeiten
+
+<sup>1</sup> Die Kantonspolizei ist zuständig für
+
+- a) die Antragstellung für Massnahmen zur Verhinderung terroristischer Aktivitäten gemäss Art. 23i Abs. 1 des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) vom 21. März 1997[^1],
+- b) die Erstattung von Stellungnahmen zuhanden des Bundesamts für Polizei (fedpol) gemäss Art. 23j Abs. 1 BWIS,
+- c) den Vollzug und die Kontrolle der Melde- und Gesprächsteilnahmepflichten gemäss Art. 23k BWIS,
+- d) den Vollzug und die Kontrolle der Kontaktverbote gemäss Art. 23l BWIS,
+- e) den Vollzug und die Kontrolle der Ein- und Ausgrenzungen gemäss Art. 23m BWIS,
+- f) den Vollzug und die Kontrolle der Eingrenzungen auf eine Liegenschaft gemäss Art. 23o BWIS,
+- g) den Vollzug und die Kontrolle der Mobilfunklokalisierungen gemäss Art. 23q BWIS,
+- h) den Vollzug und die Kontrolle der elektronischen Überwachungen gemäss Art. 23q BWIS in Zusammenarbeit mit dem Amt für Justizvollzug,
+- i) die Datenbearbeitung im Rahmen von Zuverlässigkeitsüberprüfungen gemäss Art. 108c des Bundesgesetzes über die Luftfahrt (Luftfahrtgesetz, LFG) vom 21. Dezember 1948[^2],
+- j) die Abgabe von Empfehlungen im Rahmen von Zuverlässigkeitsüberprüfungen gemäss Art. 108d LFG.
+
+###### § 2 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt gleichzeitig mit dem Bundesgesetz über polizeiliche Massnahmen zur Bekämpfung von Terrorismus (PMT) vom 25. September 2020[^3] in Kraft und gilt längstens bis zwei Jahre nach ihrem Inkrafttreten.
+
+Aarau, 19. Januar 2022
+
+Regierungsrat Aargau
+
+Landammann
+
+Hürzeler
+
+Staatsschreiberin
+
+Filippi
+
+Inkrafttreten: 1. Juni 2022
+
+2022/11-01
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 19.01.2022 | 01.06.2022 | Erlass | Erstfassung | 2022/11-01 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.01.2022 | 01.06.2022 | Erstfassung | 2022/11-01 |
+
+[^1]: SR 120
+[^2]: SR 748.0
+[^3]: AS 2021 565
