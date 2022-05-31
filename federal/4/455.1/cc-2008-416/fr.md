@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordonnance du 23 avril 2008 sur la protection des animaux (OPAn)"
 short: "OPAn"
 lang: "fr"
-version: "2022-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20220201/fr/xml/fedlex-data-admin-ch-eli-cc-2008-416-20220201-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2008-416-20220601-fr-xml-15.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection des animaux
 
 (OPAn)
 
-du 23 avril 2008 (Etat le 1<sup>er</sup> février 2022)
+du 23 avril 2008 (État le 1<sup>er</sup> juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -79,7 +79,7 @@ Au sens de la présente ordonnance, on entend par:
 - v.[^12] *animaux génétiquement modifiés:* les animaux dont le matériel génétique a été modifié dans les cellules germinales par des techniques de modification génétique au sens de l’annexe 1 de l’ordonnance du 9 mai 2012 sur l’utilisation confinée[^13] d’une manière qui ne se produit pas par croisement dans des conditions naturelles ou par recombinaison naturelle;
 - w.[^14] *décapodes marcheurs:* crustacés du sous-ordre *Pleocyemata*, à l’exception des infra-ordres *Stenopodidea* et *Caridea*.
 
-<sup>4</sup> Les termes *région d’estivage, région de montagne*et *unité de main-d’œuvre sta**n**dard* sont utilisés au sens défini dans la législation sur l’agriculture.
+<sup>4</sup> Les termes *région d’estivage, région de montagne*et *unité de main-d’œuvre standard* sont utilisés au sens défini dans la législation sur l’agriculture.
 
 <sup>5</sup> Sont réputés *nouvellement aménagés*au sens de la présente ordonnance, les constructions nouvelles et les bâtiments existants qui ont connu un changement d’affectation ainsi que les bâtiments annexes qui ont été reconstruits ou agrandis.
 
@@ -724,7 +724,7 @@ Les porcelets sevrés ne doivent pas être détenus dans des cages à plusieurs 
 
 <sup>3</sup> Lorsque les conditions météorologiques ou l’état du sol sont extrêmement défavorables, une surface couverte peut être exceptionnellement utilisée pour la sortie des équidés.
 
-4<sup>4</sup> Les équidés qui ne font l’objet d’aucune utilisation doivent être sortis deux heures au moins chaque jour.[^65]
+<sup>4</sup> Les équidés qui ne font l’objet d’aucune utilisation doivent être sortis deux heures au moins chaque jour.[^65]
 
 <sup>5</sup> Les équidés qui font l’objet d’une utilisation doivent pouvoir bénéficier de sorties au moins deux jours par semaine pendant au moins deux heures par jour.
 
@@ -993,7 +993,7 @@ Les vétérinaires, les médecins, les responsables de refuges ou de pensions po
 
 <sup>3</sup> S’il apparaît, lors de la vérification des faits, que le chien présente un comportement attirant l’attention, notamment un comportement d’agression supérieur à la norme, le service cantonal compétent ordonne les mesures nécessaires.
 
-<sup>4</sup> Le service cantonal compétent saisit les annonces et les mesures ordonnées dans le système d’information pour les données d’exécution du service vétérinaire public (ASAN) visé dans l’ordonnance du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public[^88].[^89]
+<sup>4</sup> Le service cantonal compétent saisit les annonces et les mesures ordonnées dans le système d’information pour les données d’exécution du service vétérinaire public (ASAN) visé dans l’ordonnance du 27 avril 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire[^88].[^89]
 
 ## Section 11 Chats domestiques
 
@@ -1314,7 +1314,7 @@ Dans les cas suivants, il suffit que la personne responsable de la prise en char
 
 - a. dans les pensions et refuges pour animaux d’une capacité maximale de 19 places;
 - b.[^123] dans les autres établissements où sont pris en charge au maximum 19 animaux à titre professionnel;
-- [tab] c. et d.[^124] ...
+- [tab] c. et d.[^124] …
 
 <sup>3</sup> Dans les pensions et refuges pour animaux d’une capacité maximale de 5 places ou dans les autres établissements de prise en charge professionnelle d’animaux d’une capacité maximale de 5 places, il suffit que la personne responsable de la prise en charge des animaux dispose de la formation requise pour la détention de l’espèce animale prise en charge.
 
@@ -1613,7 +1613,7 @@ Le délégué à la protection des animaux s’assure:
 
 <sup>2</sup> Pour être admis à la formation au sens de l’art. 197, il faut avoir suivi la formation d’expérimentateur et avoir trois ans d’expérience pratique en expérimentation animale.
 
-###### Art. 130 Attributions du directeur du domaine de l’expérimentation animale [^152]
+###### Art. 130 Attributions du directeur du domaine de l’expérimentation animale[^152]
 
 Le directeur du domaine de l’expérimentation animale est responsable:[^153]
 
@@ -1955,7 +1955,7 @@ Le chauffeur doit:
 - b. effectuer le transport des animaux avec ménagement et sans retard inutile après les avoir chargés;
 - c. consigner les blessures subies par les animaux durant le transport;
 - d. aviser immédiatement le destinataire de l’arrivée des animaux;
-- e.[^173] consigner par écrit la durée du trajet et la durée du transport au moment de la livraison des animaux à onglons et des animaux conduits à l’abattage..
+- e.[^173] consigner par écrit la durée du trajet et la durée du transport au moment de la livraison des animaux à onglons et des animaux conduits à l’abattage.
 
 <sup>2</sup> Le chauffeur est responsable de l’hébergement et des soins aux animaux dès leur prise en charge et jusqu’à leur livraison au destinataire.
 
@@ -2602,13 +2602,13 @@ L’OSAV procure les connaissances scientifiques nécessaires à l’émission d
 
 <sup>1</sup> L’OSAV peut édicter des ordonnances de l’office à caractère technique.
 
-<sup>2</sup> Il peut obliger les autorités cantonales compétentes à enregistrer les autorisations et les résultats des contrôles officiels dans le système d’information pour les données d’exécution du service vétérinaire public (ASAN) visé dans l’ordonnance du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public[^252].[^253]
+<sup>2</sup> Il peut obliger les autorités cantonales compétentes à enregistrer les autorisations et les résultats des contrôles officiels dans ASAN.[^252]
 
-<sup>3</sup> et<sup>4</sup> …[^254]
+<sup>3</sup> et <sup>4</sup> …[^253]
 
-<sup>5</sup> …[^255]
+<sup>5</sup> …[^254]
 
-###### Art. 209a[^256] Modèles de formulaires
+###### Art. 209a[^255] Modèles de formulaires
 
 <sup>1</sup> L’OSAV élabore les modèles de formulaires prévus dans la présente ordonnance.
 
@@ -2640,7 +2640,7 @@ Le modèle de formulaire de demande d’autorisation pour assurer une prestation
 
 <sup>1</sup> Le vétérinaire cantonal dirige le service cantonal spécialisé.
 
-<sup>2</sup> Le canton institue un nombre suffisant de personnes pour assurer l’efficacité de l’exécution. Les exigences qu’elles doivent remplir sont fixées dans l’ordonnance du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public[^257].[^258]
+<sup>2</sup> Le canton institue un nombre suffisant de personnes pour assurer l’efficacité de l’exécution. Les exigences qu’elles doivent remplir sont fixées dans l’ordonnance du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public[^256].[^257]
 
 ###### Art. 211 Caution
 
@@ -2656,37 +2656,37 @@ Le modèle de formulaire de demande d’autorisation pour assurer une prestation
 
 <sup>3</sup> Les mesures prévues aux art. 23 et 24 LPA sont réservées.
 
-###### Art. 212a[^259] Interdiction de détenir des animaux
+###### Art. 212a[^258] Interdiction de détenir des animaux
 
 <sup>1</sup> L’autorité cantonale compétente pour prononcer une interdiction de détenir des animaux au sens de l’art. 23 LPA est celle du canton de domicile de la personne qui fait l’objet d’une interdiction ou celle du canton dans lequel les animaux sont détenus ou élevés.
 
-<sup>2</sup> Les autorités cantonales compétentes veillent à ce que les interdictions de détenir des animaux au sens de l’art. 23 LPA soient saisies dans ASAN.[^260]
+<sup>2</sup> Les autorités cantonales compétentes veillent à ce que les interdictions de détenir des animaux au sens de l’art. 23 LPA soient saisies dans ASAN.[^259]
 
-###### Art. 212b[^261] Communication des jugements pénaux cantonaux
+###### Art. 212b[^260] Communication des jugements pénaux cantonaux
 
 Les autorités cantonales communiquent à l’OSAV tous les jugements pénaux et les décisions de classement rendus en vertu de la législation sur la protection des animaux.
 
 ## Section 3 Contrôles
 
-###### Art. 213[^262] Contrôles des unités d’élevage dans l’agriculture
+###### Art. 213[^261] Contrôles des unités d’élevage dans l’agriculture
 
 <sup>1</sup> Le service cantonal spécialisé ordonne le contrôle des unités d’élevage détenant des bovins, des lamas, des alpagas, des équidés, des porcs, des chèvres, des moutons, des lapins et de la volaille domestique.
 
-<sup>2</sup> Les contrôles sont régis par l’ordonnance du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels[^263].[^264]
+<sup>2</sup> Les contrôles sont régis par l’ordonnance du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels[^262].[^263]
 
 <sup>3</sup> Chaque année, le service cantonal spécialisé établit un rapport selon le modèle de l’OSAV où il présente ses activités de contrôle et les décisions qu’il a prises.
 
-<sup>4</sup> et <sup>5</sup> ...[^265]
+<sup>4</sup> et <sup>5</sup> ...[^264]
 
-###### Art. 214[^266] Établissements tenus de disposer d’une autorisation de détention des animaux sauvages
+###### Art. 214[^265] Établissements tenus de disposer d’une autorisation de détention des animaux sauvages
 
 <sup>1</sup> Le service cantonal spécialisé contrôle au moins tous les deux ans les établissements tenus de disposer d’une autorisation de détention des animaux sauvages. Si deux contrôles consécutifs n’ont donné lieu à aucune contestation, l’intervalle entre les contrôles peut être prolongé à quatre ans au maximum.
 
 <sup>2</sup> Les contrôles effectués dans les établissements soumis à autorisation qui détiennent des animaux sauvages destinés à la production de denrées alimentaires sont régis par l’art. 213.
 
-###### Art. 215 Établissements qui font du commerce d’animaux, établissements détenant et élevant des animaux de compagnie, refuges et pensions pour animaux[^267]
+###### Art. 215 Établissements qui font du commerce d’animaux, établissements détenant et élevant des animaux de compagnie, refuges et pensions pour animaux[^266]
 
-<sup>1</sup> L’autorité cantonale contrôle les établissements qui font du commerce d’animaux au moins une fois par an. Si deux contrôles consécutifs n’ont donné lieu à aucune contestation, l’intervalle entre les contrôles peut être porté à trois ans au maximum. Les bourses d’animaux, les expositions d’animaux et les marchés aux petits animaux lors desquels il est fait du commerce d’animaux, de même que l’utilisation d’animaux à des fins publicitaires, doivent être contrôlés par sondage.[^268]
+<sup>1</sup> L’autorité cantonale contrôle les établissements qui font du commerce d’animaux au moins une fois par an. Si deux contrôles consécutifs n’ont donné lieu à aucune contestation, l’intervalle entre les contrôles peut être porté à trois ans au maximum. Les bourses d’animaux, les expositions d’animaux et les marchés aux petits animaux lors desquels il est fait du commerce d’animaux, de même que l’utilisation d’animaux à des fins publicitaires, doivent être contrôlés par sondage.[^267]
 
 <sup>2</sup> Le service cantonal spécialisé ordonne des contrôles non annoncés à un rythme bisannuel dans tous les établissements professionnels de détention et d’élevage, et dans les pensions et refuges pour animaux. Si deux contrôles consécutifs n’ont donné lieu à aucune contestation, l’intervalle des contrôles peut être prolongé à cinq ans au maximum.
 
@@ -2745,7 +2745,7 @@ L’abrogation et la modification du droit en vigueur sont réglées à l’anne
 
 ## Section 2 Dispositions transitoires et dérogatoires
 
-###### Art. 221 Dispositions transitoires relatives à la modification du 27 juin 2001[^269]
+###### Art. 221 Dispositions transitoires relatives à la modification du 27 juin 2001[^268]
 
 Les établissements détenant des animaux sauvages qui existaient le 1<sup>er</sup> septembre 2001, exception faite des enclos pour aras, cacatoès et grands iguanes, disposent d’un délai transitoire expirant fin août 2011 pour adapter leurs enclos et bassins si leurs dimensions sont inférieures à 90 % des dimensions minimales prescrites à l’annexe 2 (animaux sauvages) ou s’ils ne satisfont pas aux exigences en matière d’aménagement.
 
@@ -2753,11 +2753,11 @@ Les établissements détenant des animaux sauvages qui existaient le 1<sup>er</s
 
 <sup>1</sup> Les personnes enregistrées le 1<sup>er</sup> septembre 2008 comme gérant d’une exploitation agricole ou comme détenteur d’animaux au sens de l’art. 31, al. 4, ne sont pas tenues de rattraper la formation à la détention d’animaux prévue à l’art. 31, al. 1 et 4.
 
-<sup>2</sup> Les personnes qui peuvent établir qu’elles dirigeaient le 1<sup>er</sup> septembre 2008 un établissement de détention professionnel d’équidés ne sont pas tenues de présenter d’attestation de formation visée à l’art. 31, al. 5. [^270]
+<sup>2</sup> Les personnes qui peuvent établir qu’elles dirigeaient le 1<sup>er</sup> septembre 2008 un établissement de détention professionnel d’équidés ne sont pas tenues de présenter d’attestation de formation visée à l’art. 31, al. 5.[^269]
 
 <sup>3</sup> Les exigences de formation auxquelles doivent satisfaire les directeurs d’expériences sur animaux visés à l’art. 132, et les personnes qui effectuent des expériences en vertu de l’art. 134 ne sont pas applicables aux personnes qui exerçaient déjà cette fonction avant le 1<sup>er</sup> juillet 1999.
 
-<sup>4</sup> …[^271]
+<sup>4</sup> …[^270]
 
 ###### Art. 223 Dispositions transitoires concernant l’expérimentation animale
 
@@ -2775,7 +2775,7 @@ La castration sans anesthésie des porcelets mâles âgés de moins de quatorze 
 
 Les autres dispositions transitoires sont fixées à l’annexe 5.
 
-###### Art. 225a[^272] Dispositions transitoires de la modification du 23 octobre 2013
+###### Art. 225a[^271] Dispositions transitoires de la modification du 23 octobre 2013
 
 <sup>1</sup> Les personnes annoncées conformément à la version actuelle de l’art. 101 devront être titulaires d’une autorisation en vertu du nouvel art. 101 à partir du 1<sup>er</sup> janvier 2017.
 
@@ -2785,13 +2785,13 @@ Doivent remplir les exigences de formation d’ici au 1<sup>er</sup> janvier 201
 
 - a. prennent en charge à titre professionnel des animaux autres que ceux qui sont détenus dans des pensions ou des refuges pour animaux: selon l’art. 102, al. 1 et 2, let. b;
 - b. remettent à des tiers les animaux visés à l’art. 101, let. c: selon l’art. 102, al. 2, let. d;
-- c.[^273] assurent les soins des onglons de bovins ou des sabots d’équidés: selon l’art. 102, al. 5.
+- c.[^272] assurent les soins des onglons de bovins ou des sabots d’équidés: selon l’art. 102, al. 5.
 
 <sup>3</sup> Les exploitations autorisées au moment de l’entrée en vigueur de la présente modification doivent remplir les exigences visées à l’annexe 2, tableau 2, relatives à la détention des autruches africaines dès le 1<sup>er</sup> janvier 2024.
 
 <sup>4</sup> Les compartiments de l’espace de chargement des véhicules de transport d’animaux en circulation le 1<sup>er</sup> septembre 2010 devront avoir la hauteur minimale prévue à l’annexe 4 à partir du 1<sup>er</sup> septembre 2020.
 
-###### Art. 225b[^274] Dispositions transitoires de la modification du 10 janvier 2018
+###### Art. 225b[^273] Dispositions transitoires de la modification du 10 janvier 2018
 
 <sup>1</sup> Les unités d’élevage de pigeons domestiques existant au moment de l’entrée en vigueur de la présente modification resteront soumises aux exigences du droit en vigueur visées à l’annexe 1, tableau 9-3, jusqu’au 28 février 2019.
 
@@ -2807,7 +2807,7 @@ Doivent remplir les exigences de formation d’ici au 1<sup>er</sup> janvier 201
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> septembre 2008, sous réserve de l’al. 2.
 
-<sup>2</sup> Les art. 23, al. 1, let. b à d, et 2, 97, al. 2, 100, al. 2, 194, al. 1, let. a, ainsi que les art. 3, deuxième phrase, 5*b* et 5*d* de l’annexe 6, ch. II/4, entrent en vigueur le 1<sup>er</sup>janvier 2009.
+<sup>2</sup> Les art. 23, al. 1, let. b à d, et 2, 97, al. 2, 100, al. 2, 194, al. 1, let. a, ainsi que les art. 3, deuxième phrase, 5*b* et 5*d* de l’annexe 6, ch. II/4, entrent en vigueur le 1<sup>er</sup> janvier 2009.
 
 Annexe 1
 
@@ -2823,13 +2823,13 @@ Tableau 1
 
 # Bovins
 
-| Catégorie d’animaux |  | Veaux |  |  | Jeunes animaux |  |  |  | Vaches et génisses en état de gestation avancée<sup>1</sup> hauteur au garrot |  |  |
+| Catégorie d’animaux |  | Veaux |  |  | Jeunes animaux |  |  | Vaches et génisses en état de gestation avancée<sup>1</sup> hauteur au garrot |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |  |  | jusqu’à 2 sem. | jusqu’à 3 sem. | 4 semaines à 4 mois | jusqu’à 200 kg | 200–300 kg | 300–400 kg | plus de 400 kg | 125 ±5 cm | 135 ±5 cm | 145 ±5 cm |
 | 1 Stabulation entravée<sup>2</sup> |  |  |  |  |  |  |  |  |  |  |  |
 | 11 Largeur de la couche par animal | cm | – | – | – | 70 | 80 | 90 | 100 | 100<sup>3</sup> | 110<sup>3</sup> | 120<sup>3</sup> |
 | 12 Longueur de la couche |  |  |  |  |  |  |  |  |  |  |  |
-| 121 Couche courte<sup>4</sup> | cm | – | – | – | 120 | 130 | 145 | 155 | 165<sup>3</sup> | 185<sup>3, 5</sup> | 195<sup>3</sup> |
+| 121 Couche courte<sup>4</sup> | cm | – | – | – | 120 | 130 | 145 | 155 | 165<sup>3</sup> | 185<sup>3,</sup><sup>5</sup> | 195<sup>3</sup> |
 | 122 Couche moyenne | cm | – | – | – | – | – | – | – | 180<sup>3</sup> | 200<sup>3</sup> | 240<sup>3</sup> |
 | 2 Détention en box |  |  |  |  |  |  |  |  |  |  |  |
 | 21 Largeur | cm | 85 | – | – | – | – | – | – | – | – | – |
@@ -2846,20 +2846,20 @@ Tableau 1
 
 Notes du tableau 1 – Bovins
 
-| <sup>1</sup>Par *état de gestation avancée* on entend l’état des vaches et des génisses dans les deux derniers mois qui précèdent le vêlage. |
+| <sup>1</sup> Par *état de gestation avancée* on entend l’état des vaches et des génisses dans les deux derniers mois qui précèdent le vêlage. |
 |---|
-| <sup>2</sup>Dans les étables existant le 1<sup>er</sup> septembre 2008 utilisées dans les régions d’estivage, les couches doivent avoir une largeur de 99 cm, les couches courtes une longueur de 152 cm et les couches moyennes une longueur de 185 cm. En règle générale, les animaux ne doivent pas être détenus plus de huit heures par jour dans les étables où ces dérogations sont applicables. |
-| <sup>3</sup>Pour les vaches, les dimensions concernent les animaux d’une hauteur au garrot entre *120 et 150 cm.*Pour les animaux de plus grande taille, ces dimensions doivent être augmentées en conséquence.Pour les animaux plus petits, elles peuvent être réduites de façon appropriée. Les dimensions correspondant aux animaux d’une hauteur au garrot de *125 cm ± 5 cm* et de *145 cm ± 5 cm* sont applicables aux étables nouvellement installées et aux étables dont le propriétaire bénéficie, en vertu de l’annexe 5, ch. 48, d’un délai transitoire de cinq ans pour adapter les places à l’attache et les logettes. |
-| <sup>4</sup>Sur couche courte, l’espace au-dessus de la crèche doit être en permanence à la disposition des animaux pour se coucher, se lever, se reposer et s’alimenter. L’agencement de la crèche doit être tel que l’animal ne soit pas gêné dans la séquence de mouvements caractéristique de son espèce et dans l’accès aux aliments. |
-| <sup>5</sup>Est applicable aux étables existant le 1<sup>er</sup> septembre 2008 avec un système d’attache autorisé, aux étables avec des systèmes d’attache nouvellement installés et aux étables dont le propriétaire bénéficie, en vertu de l’annexe 5, ch. 48, d’un délai transitoire de cinq ans pour adapter les places à l’attache et les logettes. Pour les autres étables, la longueur minimale de la couche est de 165 cm. |
-| <sup>6</sup>La surface de la logette doit être de 2,0 m<sup>2</sup> au minimum. |
-| <sup>7</sup>Suivant l’âge et la taille des veaux. La surface du box doit comporter au minimum 2,4 à 3,0 m<sup>2</sup>. |
-| <sup>8</sup>L’aire de repos peut être réduite de 10 % au maximum, si les animaux disposent également d’une autre aire, au moins égale à l’aire de repos, à laquelle ils ont accès en tout temps. |
-| <sup>9</sup>Est applicable aux places à la mangeoire nouvellement aménagées. |
-| <sup>10</sup>Si une stabulation libre est nouvellement installée dans une étable existante, les dimensions peuvent être inférieures de 40 cm au maximum, à condition que les séparations des logettes ne parviennent pas jusqu’à la poutre arrière, que le couloir concerné n’aboutisse pas à une impasse et que d’autres possibilités d’évitement soient prévues. |
-| <sup>11</sup>Est applicable à la zone de la mangeoire en cas de nouvelle installation. |
-| <sup>12</sup>Est applicable aux couloirs nouvellement aménagés. |
-| <sup>13</sup>Dans ces étables, une tolérance de 1 cm est autorisée dans le cas d’arceaux qui n’ont pas d’appui à l’arrière |
+| <sup>2</sup> Dans les étables existant le 1<sup>er</sup> septembre 2008 utilisées dans les régions d’estivage, les couches doivent avoir une largeur de 99 cm, les couches courtes une longueur de 152 cm et les couches moyennes une longueur de 185 cm. En règle générale, les animaux ne doivent pas être détenus plus de huit heures par jour dans les étables où ces dérogations sont applicables. |
+| <sup>3</sup> Pour les vaches, les dimensions concernent les animaux d’une hauteur au garrot entre *120 et 150 cm.*Pour les animaux de plus grande taille, ces dimensions doivent être augmentées en conséquence.Pour les animaux plus petits, elles peuvent être réduites de façon appropriée. Les dimensions correspondant aux animaux d’une hauteur au garrot de *125 cm ± 5 cm* et de *145 cm ± 5 cm* sont applicables aux étables nouvellement installées et aux étables dont le propriétaire bénéficie, en vertu de l’annexe 5, ch. 48, d’un délai transitoire de cinq ans pour adapter les places à l’attache et les logettes. |
+| <sup>4</sup> Sur couche courte, l’espace au-dessus de la crèche doit être en permanence à la disposition des animaux pour se coucher, se lever, se reposer et s’alimenter. L’agencement de la crèche doit être tel que l’animal ne soit pas gêné dans la séquence de mouvements caractéristique de son espèce et dans l’accès aux aliments. |
+| <sup>5</sup> Est applicable aux étables existant le 1<sup>er</sup> septembre 2008 avec un système d’attache autorisé, aux étables avec des systèmes d’attache nouvellement installés et aux étables dont le propriétaire bénéficie, en vertu de l’annexe 5, ch. 48, d’un délai transitoire de cinq ans pour adapter les places à l’attache et les logettes. Pour les autres étables, la longueur minimale de la couche est de 165 cm. |
+| <sup>6</sup> La surface de la logette doit être de 2,0 m<sup>2</sup> au minimum. |
+| <sup>7</sup> Suivant l’âge et la taille des veaux. La surface du box doit comporter au minimum 2,4 à 3,0 m<sup>2</sup>. |
+| <sup>8</sup> L’aire de repos peut être réduite de 10 % au maximum, si les animaux disposent également d’une autre aire, au moins égale à l’aire de repos, à laquelle ils ont accès en tout temps. |
+| <sup>9</sup> Est applicable aux places à la mangeoire nouvellement aménagées. |
+| <sup>10</sup> Si une stabulation libre est nouvellement installée dans une étable existante, les dimensions peuvent être inférieures de 40 cm au maximum, à condition que les séparations des logettes ne parviennent pas jusqu’à la poutre arrière, que le couloir concerné n’aboutisse pas à une impasse et que d’autres possibilités d’évitement soient prévues. |
+| <sup>11</sup> Est applicable à la zone de la mangeoire en cas de nouvelle installation. |
+| <sup>12</sup> Est applicable aux couloirs nouvellement aménagés. |
+| <sup>13</sup> Dans ces étables, une tolérance de 1 cm est autorisée dans le cas d’arceaux qui n’ont pas d’appui à l’arrière. |
 
 Tableau 2
 
@@ -2896,18 +2896,18 @@ Tableau 3
 
 Notes du tableau 3 – Porcs (minipigs exceptés)
 
-| <sup>1</sup>Ces dimensions concernent les groupes de porcs de même âge uniquement. |
+| <sup>1</sup> Ces dimensions concernent les groupes de porcs de même âge uniquement. |
 |---|
-| <sup>2</sup>Pour les places à la mangeoire existantes au 1<sup>er</sup> septembre 2008, un espace de 40 cm suffit. |
-| <sup>3</sup>Pour les places à la mangeoire nouvellement aménagées, l’espace libre à l’endroit le plus étroit doit être de 45 cm au moins si les séparations utilisées sont saillantes dans le box. |
-| <sup>4</sup>Au maximum un tiers des logettes pour truies peut être réduit à 60 cm × 180 cm. Lorsque les logettes dans les box de mise bas ne sont pas réglables en largeur et en longueur, elles doivent avoir les dimensions de 65 cm × 190 cm. |
-| <sup>5</sup>En cas de détention sur litière profonde, la surface au sol doit être augmentée de manière appropriée. |
-| <sup>6</sup>Une surface de 2 m<sup>2</sup> par animal est admise pour les systèmes de détention en groupe existants au 1<sup>er</sup> septembre 2008. |
-| <sup>7</sup>La longueur de l’un des côtés du box doit être de 2 m au moins. Pour les verrats reproducteurs d’un poids de 110 à 160 kg détenus seuls, il suffit de prévoir une surface de 4 m<sup>2</sup>, dont au moins la moitié doit être aménagée comme aire de repos. |
-| <sup>8</sup>Au début de l’engraissement, les aires de repos peuvent être diminuées par des parois amovibles. |
-| <sup>9</sup>Si l’aire de repos est nouvellement aménagée, la largeur de l’un des côtés d’une aire de repos doit être de 2 m au moins. |
-| <sup>10</sup>Dont au moins 1,6 m<sup>2</sup> de sol en dur dans l’aire de repos de la truie et des porcelets. |
-| <sup>11</sup>Dont au moins 2,25 m<sup>2</sup> pour l’aire de repos de la truie et des porcelets. Dans les box de mise bas installés après le 31 octobre 2005, la truie doit disposer dans la zone où elle se déplace d’une aire de repos d’un seul tenant d’au moins 1,2 m<sup>2</sup>, ayant une largeur et une longueur minimales, respectivement de 65 cm et de 125 cm. La largeur minimale des box de mise bas doit être de 150 cm. Dans les box plus étroits que 170 cm, aucun équipement ne doit occuper l’espace des derniers 150 cm du box. |
+| <sup>2</sup> Pour les places à la mangeoire existantes au 1<sup>er</sup> septembre 2008, un espace de 40 cm suffit. |
+| <sup>3</sup> Pour les places à la mangeoire nouvellement aménagées, l’espace libre à l’endroit le plus étroit doit être de 45 cm au moins si les séparations utilisées sont saillantes dans le box. |
+| <sup>4</sup> Au maximum un tiers des logettes pour truies peut être réduit à 60 cm × 180 cm. Lorsque les logettes dans les box de mise bas ne sont pas réglables en largeur et en longueur, elles doivent avoir les dimensions de 65 cm × 190 cm. |
+| <sup>5</sup> En cas de détention sur litière profonde, la surface au sol doit être augmentée de manière appropriée. |
+| <sup>6</sup> Une surface de 2 m<sup>2</sup> par animal est admise pour les systèmes de détention en groupe existants au 1<sup>er</sup> septembre 2008. |
+| <sup>7</sup> La longueur de l’un des côtés du box doit être de 2 m au moins. Pour les verrats reproducteurs d’un poids de 110 à 160 kg détenus seuls, il suffit de prévoir une surface de 4 m<sup>2</sup>, dont au moins la moitié doit être aménagée comme aire de repos. |
+| <sup>8</sup> Au début de l’engraissement, les aires de repos peuvent être diminuées par des parois amovibles. |
+| <sup>9</sup> Si l’aire de repos est nouvellement aménagée, la largeur de l’un des côtés d’une aire de repos doit être de 2 m au moins. |
+| <sup>10</sup> Dont au moins 1,6 m<sup>2</sup> de sol en dur dans l’aire de repos de la truie et des porcelets. |
+| <sup>11</sup> Dont au moins 2,25 m<sup>2</sup> pour l’aire de repos de la truie et des porcelets. Dans les box de mise bas installés après le 31 octobre 2005, la truie doit disposer dans la zone où elle se déplace d’une aire de repos d’un seul tenant d’au moins 1,2 m<sup>2</sup>, ayant une largeur et une longueur minimales, respectivement de 65 cm et de 125 cm. La largeur minimale des box de mise bas doit être de 150 cm. Dans les box plus étroits que 170 cm, aucun équipement ne doit occuper l’espace des derniers 150 cm du box. |
 
 Tableau 4
 
@@ -2924,12 +2924,12 @@ Tableau 4
 
 Notes du tableau 4 – Moutons
 
-| <sup>1</sup>Pour les brebis, le poids déterminant est celui de la brebis non gestante. |
+| <sup>1</sup> Pour les brebis, le poids déterminant est celui de la brebis non gestante. |
 |---|
-| <sup>2</sup>Les dimensions sont applicables aux brebis avec des agneaux jusqu’à 20 kg. |
-| <sup>3</sup>La largeur peut être réduite de 40 % si les râteliers sont circulaires. |
-| <sup>4</sup>La surface du box doit être de 1 m<sup>2</sup> au moins. |
-| <sup>5</sup>Également applicable aux brebis séparées avec leurs agneaux. |
+| <sup>2</sup> Les dimensions sont applicables aux brebis avec des agneaux jusqu’à 20 kg. |
+| <sup>3</sup> La largeur peut être réduite de 40 % si les râteliers sont circulaires. |
+| <sup>4</sup> La surface du box doit être de 1 m<sup>2</sup> au moins. |
+| <sup>5</sup> Également applicable aux brebis séparées avec leurs agneaux. |
 
 Tableau 5
 
@@ -2954,30 +2954,30 @@ Tableau 5
 
 Annexes du tableau 5 – Chèvres
 
-| <sup>1</sup>Pour les femelles, le poids déterminant est celui de la femelle non gestante. |
+| <sup>1</sup> Pour les femelles, le poids déterminant est celui de la femelle non gestante. |
 |---|
-| <sup>2</sup>La couche ne doit pas être perforée sur la longueur minimale exigée. |
-| <sup>3</sup>Dont au moins 75 % d’aire de repos. Lorsque des niches surélevées sont installées, la surface peut-être comptée comme aire de repos à raison de 80 %. |
-| <sup>4</sup>La surface du box doit être de 1 m<sup>2</sup> au moins. |
+| <sup>2</sup> La couche ne doit pas être perforée sur la longueur minimale exigée. |
+| <sup>3</sup> Dont au moins 75 % d’aire de repos. Lorsque des niches surélevées sont installées, la surface peut-être comptée comme aire de repos à raison de 80 %. |
+| <sup>4</sup> La surface du box doit être de 1 m<sup>2</sup> au moins. |
 
 Tableau 6
 
 # Lamas et alpagas
 
-| Catégorie d’animaux |  | animaux adultes<sup>1</sup> |  |
-|---|---|---|---|
-| 1 Surfaces des enclos |  |  |  |
-| 11 Groupes comptant jusqu’à 6 animaux; | m<sup>2</sup> | 250 |  |
-| 12 Groupes de plus de 6 animaux, en plus: à partir du 7<sup>e</sup> au 12<sup>e</sup> animal, par animal | m<sup>2</sup> | 30 |  |
-| 13 à partir du 13<sup>e</sup> animal, par animal | m<sup>2</sup> | 10 |  |
-| 2 Détention en groupe |  |  |  |
-| 21 Surface de l’abri ou étable par animal | m<sup>2</sup> | 2 |  |
-| 3 Détention individuelle |  |  |  |
-| 31 Surface de l’abri ou étable | m<sup>2</sup> | 4 |  |
+| Catégorie d’animaux |  | animaux adultes<sup>1</sup> |
+|---|---|---|
+| 1 Surfaces des enclos |  |  |
+| 11 Groupes comptant jusqu’à 6 animaux; | m<sup>2</sup> | 250 |
+| 12 Groupes de plus de 6 animaux, en plus: à partir du 7<sup>e</sup> au 12<sup>e</sup> animal, par animal | m<sup>2</sup> | 30 |
+| 13 à partir du 13<sup>e</sup> animal, par animal | m<sup>2</sup> | 10 |
+| 2 Détention en groupe |  |  |
+| 21 Surface de l’abri ou étable par animal | m<sup>2</sup> | 2 |
+| 3 Détention individuelle |  |  |
+| 31 Surface de l’abri ou étable | m<sup>2</sup> | 4 |
 
 Annotation du tableau 6 – Lamas et alpagas
 
-| <sup>1</sup>La détention des descendants dans le même enclos est admise jusqu’à l’âge de 6 mois. |
+| <sup>1</sup> La détention des descendants dans le même enclos est admise jusqu’à l’âge de 6 mois. |
 |---|
 
 Tableau 7
@@ -2988,9 +2988,9 @@ Tableau 7
 |---|---|---|---|---|---|---|---|
 | Hauteur au garrot |  | <120 cm | 120–134 cm | 134–148 cm | 148–162 cm | 162–175 cm | >175 cm |
 | 1 Surface par animal |  |  |  |  |  |  |  |
-| 11 Box individuel<sup>1, 2</sup> ou box pour groupe à un compartiment<sup>1, 3, 4</sup> | m<sup>2</sup> | 5,5 | 7 | 8 | 9 | 10,5 | 12 |
+| 11 Box individuel<sup>1, 2</sup> ou box pour groupe <br>à un compartiment<sup>1, 3, 4</sup> | m<sup>2</sup> | 5,5 | 7 | 8 | 9 | 10,5 | 12 |
 | 12 Valeurs de tolérance<sup>5</sup> | m<sup>2</sup> | – | – | 7 | 8 | 9 | 10,5 |
-| 13 Surface de repos en stabulation libre à plusieurs compartiments<sup>1,</sup> <sup>3, 4, 6</sup> | m<sup>2</sup> | 4 | 4,5 | 5,5 | 6 | 7,5 | 8 |
+| 13 Surface de repos en stabulation libre <br>à plusieurs compartiments<sup>1,</sup> <sup>3, 4, 6</sup> | m<sup>2</sup> | 4 | 4,5 | 5,5 | 6 | 7,5 | 8 |
 | 2 Hauteur du local en m dans le secteur où se tiennent les équidés |  |  |  |  |  |  |  |
 | 21 Hauteur minimale | m | 1,8 | 1,9 | 2,1 | 2,3 | 2,5 | 2,5 |
 | 22 Valeurs de tolérance<sup>5</sup> | m | – | – | 2,0 | 2,2 | 2,2 | 2,2 |
@@ -3001,15 +3001,15 @@ Tableau 7
 
 Notes du tableau 7 (Équidés)
 
-| <sup>1</sup>Si une jument est accompagnée de son poulain âgé de plus de deux mois, la surface doit être augmentée de 30 % au moins. Cette exigence est aussi applicable au box de poulinage. |
+| <sup>1</sup> Si une jument est accompagnée de son poulain âgé de plus de deux mois, la surface doit être augmentée de 30 % au moins. Cette exigence est aussi applicable au box de poulinage. |
 |---|
-| <sup>2</sup>La largeur des box individuels doit être au moins équivalente à 1,5 fois la hauteur au garrot. |
-| <sup>3</sup>Pour cinq équidés ou plus qui s’entendent bien, la surface totale peut être réduite de 20 % au maximum. |
-| <sup>4</sup>Des aménagements permettant aux équidés de s’éviter ou de se retirer doivent être à disposition; de tels aménagements ne sont pas exigés pour les poulains sevrés et les jeunes équidés jusqu’au début de leur utilisation régulière, au plus tard cependant jusqu’à l’âge de 30 mois. |
-| <sup>5</sup>Les écuries existant le 1<sup>er</sup> septembre 2008 ne doivent pas être adaptées si leurs dimensions correspondent aux valeurs de tolérance. Si une écurie doit être adaptée parce que l’une des valeurs de tolérance n’est pas respectée, l’autre valeur de tolérance reste valable. |
-| <sup>6</sup>Les aires de repos et de sortie doivent être en permanence atteignables par un large passage ou deux passages plus étroits. |
-| <sup>7</sup>Pour les groupes de 2 à 5 poulains et jeunes équidés jusqu’au début de leur utilisation régulière, au plus tard jusqu’à l’âge de 30 mois, la surface minimale de l’aire de sortie doit correspondre à celle qui est requise pour 5 d’entre eux. |
-| <sup>8</sup>La surface des aires de sortie à aménagement réversible, utilisables par tous les temps et non attenantes à l’écurie ne doit pas dépasser 800 m<sup>2</sup>, même si plus de cinq équidés y sont détenus. Dans les écuries de groupe avec aire de sortie accessible en permanence, il est recommandé d’ajouter à compter du sixième équidé 75 m<sup>2</sup> par équidé supplémentaire. |
+| <sup>2</sup> La largeur des box individuels doit être au moins équivalente à 1,5 fois la hauteur au garrot. |
+| <sup>3</sup> Pour cinq équidés ou plus qui s’entendent bien, la surface totale peut être réduite de 20 % au maximum. |
+| <sup>4</sup> Des aménagements permettant aux équidés de s’éviter ou de se retirer doivent être à disposition; de tels aménagements ne sont pas exigés pour les poulains sevrés et les jeunes équidés jusqu’au début de leur utilisation régulière, au plus tard cependant jusqu’à l’âge de 30 mois. |
+| <sup>5</sup> Les écuries existant le 1<sup>er</sup> septembre 2008 ne doivent pas être adaptées si leurs dimensions correspondent aux valeurs de tolérance. Si une écurie doit être adaptée parce que l’une des valeurs de tolérance n’est pas respectée, l’autre valeur de tolérance reste valable. |
+| <sup>6</sup> Les aires de repos et de sortie doivent être en permanence atteignables par un large passage ou deux passages plus étroits. |
+| <sup>7</sup> Pour les groupes de 2 à 5 poulains et jeunes équidés jusqu’au début de leur utilisation régulière, au plus tard jusqu’à l’âge de 30 mois, la surface minimale de l’aire de sortie doit correspondre à celle qui est requise pour 5 d’entre eux. |
+| <sup>8</sup> La surface des aires de sortie à aménagement réversible, utilisables par tous les temps et non attenantes à l’écurie ne doit pas dépasser 800 m<sup>2</sup>, même si plus de cinq équidés y sont détenus. Dans les écuries de groupe avec aire de sortie accessible en permanence, il est recommandé d’ajouter à compter du sixième équidé 75 m<sup>2</sup> par équidé supplémentaire. |
 
 Tableau 8
 
@@ -3027,38 +3027,38 @@ Tableau 8
 | 23 Hauteur<sup>4</sup> | cm | 40 | 50 | 60 | 60 |
 | 3 Surface supplémentaire pour le compartiment du nid | cm<sup>2</sup> | 800 | 1000 | 1000 | 1200 |
 
-| Catégorie d’animaux |  | Jeunes animaux depuis le sevrage jusqu’à la maturité sexuelle |  |  |  |
-|---|---|---|---|---|---|
-|  |  | Jeunes animaux d’adultes jusqu’à 2,3 kg (lapins nains) |  | Jeunes animaux d’adultes de plus de 2,3 kg |  |
-| 4 Taille minimale des enclos sans surfaces surélevées: |  |  |  |  |  |
-| 41 Surface de base | cm<sup>2</sup> | 3400 |  | 4800 |  |
-| 42 Hauteur<sup>4</sup> | cm | 40 |  | 50 |  |
-| 5 Enclos avec surfaces surélevées |  |  |  |  |  |
-| 51 Surface totale (surface de base et surface surélevée) | cm<sup>2</sup> | 2800 |  | 4000 |  |
-| 52 Dont surface de base minimale | cm<sup>2</sup> | 2000 |  | 2800 |  |
-| 53 Hauteur<sup>4</sup> | cm | 40 |  | 50 |  |
-| 6 Surface par jeune animal jusqu’à 1,5 kg<sup>5, 6</sup> |  |  |  |  |  |
-| 61 Dans des groupes de moins de 40 animaux | cm<sup>2</sup> | 1000 |  | 1000 |  |
-| 62 Dans des groupes de plus de 40 animaux | cm<sup>2</sup> | 800 |  | 800 |  |
-| 7 Surface par jeune animal de plus de 1,5 kg<sup>5, 6</sup> |  |  |  |  |  |
-| 71 Dans des groupes de moins de 40 animaux | cm<sup>2</sup> | – |  | 1500 |  |
-| 72 Dans des groupes de plus de 40 animaux | cm<sup>2</sup> | – |  | 1200 |  |
+| Catégorie d’animaux |  | Jeunes animaux depuis le sevrage jusqu’à la maturité sexuelle |  |
+|---|---|---|---|
+|  |  | Jeunes animaux d’adultes <br>jusqu’à 2,3 kg (lapins nains) | Jeunes animaux d’adultes <br>de plus de 2,3 kg |
+| 4 Taille minimale des enclos sans surfaces surélevées: |  |  |  |
+| 41 Surface de base | cm<sup>2</sup> | 3400 | 4800 |
+| 42 Hauteur<sup>4</sup> | cm | 40 | 50 |
+| 5 Enclos avec surfaces surélevées |  |  |  |
+| 51 Surface totale (surface de base et surface surélevée) | cm<sup>2</sup> | 2800 | 4000 |
+| 52 Dont surface de base minimale | cm<sup>2</sup> | 2000 | 2800 |
+| 53 Hauteur<sup>4</sup> | cm | 40 | 50 |
+| 6 Surface par jeune animal jusqu’à 1,5 kg<sup>5, 6</sup> |  |  |  |
+| 61 Dans des groupes de moins de 40 animaux | cm<sup>2</sup> | 1000 | 1000 |
+| 62 Dans des groupes de plus de 40 animaux | cm<sup>2</sup> | 800 | 800 |
+| 7 Surface par jeune animal de plus de 1,5 kg<sup>5, 6</sup> |  |  |  |
+| 71 Dans des groupes de moins de 40 animaux | cm<sup>2</sup> | – | 1500 |
+| 72 Dans des groupes de plus de 40 animaux | cm<sup>2</sup> | – | 1200 |
 
 Notes du tableau 8 – Lapins domestiques
 
-| <sup>1</sup>Lapines avec leurs petits jusqu’au 35<sup>e</sup> jour de vie de ceux-ci environ, mâles, lapines sans portée. Si la surface minimale est double (box double), la lapine peut y être détenue avec ses petits jusqu’à leur 56<sup>e</sup> jour de vie. |
+| <sup>1</sup> Lapines avec leurs petits jusqu’au 35<sup>e</sup> jour de vie de ceux-ci environ, mâles, lapines sans portée. Si la surface minimale est double (box double), la lapine peut y être détenue avec ses petits jusqu’à leur 56<sup>e</sup> jour de vie. |
 |---|
-| <sup>2</sup>Les cages à lapins construites avant le 1<sup>er</sup> décembre 1991 ne doivent pas être adaptées si leur surface de base est supérieure à 85 % de la surface de base figurant au tableau 8, ch. 11. |
-| <sup>3</sup>Un ou deux animaux adultes peuvent être détenus sur cette surface, à condition qu’ils s’entendent bien et qu’ils ne soient pas accompagnés de leur jeune. |
-| <sup>4</sup>La cage doit présenter cette hauteur sur au moins 35 % de la surface totale. |
-| <sup>5</sup>Si le groupe comporte plus de cinq animaux, la zone dans laquelle ils peuvent se retirer doit avoir plusieurs accès et si le groupe comporte plus de dix animaux, elle doit être compartimentée. |
-| <sup>6</sup>Les surfaces minimales indiquées aux ch. 6 et 7 sont également applicables aux jeunes qui sont détenus avec la lapine et dont l’âge est compris entre le 36<sup>e</sup> jour ou le 57<sup>e</sup> jour (voir annotation 1) et leur maturité sexuelle. |
+| <sup>2</sup> Les cages à lapins construites avant le 1<sup>er</sup> décembre 1991 ne doivent pas être adaptées si leur surface de base est supérieure à 85 % de la surface de base figurant au tableau 8, ch. 11. |
+| <sup>3</sup> Un ou deux animaux adultes peuvent être détenus sur cette surface, à condition qu’ils s’entendent bien et qu’ils ne soient pas accompagnés de leur jeune. |
+| <sup>4</sup> La cage doit présenter cette hauteur sur au moins 35 % de la surface totale. |
+| <sup>5</sup> Si le groupe comporte plus de cinq animaux, la zone dans laquelle ils peuvent se retirer doit avoir plusieurs accès et si le groupe comporte plus de dix animaux, elle doit être compartimentée. |
+| <sup>6</sup> Les surfaces minimales indiquées aux ch. 6 et 7 sont également applicables aux jeunes qui sont détenus avec la lapine et dont l’âge est compris entre le 36<sup>e</sup> jour ou le 57<sup>e</sup> jour (voir annotation 1) et leur maturité sexuelle. |
 
 Tableau 9
 
 # Volailles domestiques
 
-| **Tableau 9-1 Poules domestiques** | Catégorie d’animaux | Poussins | Jeunes animaux | Pondeuses, parentaux | Volailles de chair |
+| **Tableau 9-1****Poules domestiques** | Catégorie d’animaux | Poussins | Jeunes animaux | Pondeuses, parentaux | Volailles de chair |
 |---|---|---|---|---|---|
 |  | Semaine de vie | jusqu’à la fin de la 10<sup>e</sup> | à partir de la 11<sup>e</sup> jusqu’au début de la ponte | à partir du début de la ponte |  |
 | 1 Équipements de poulailler |  |  |  |  |  |
@@ -3081,13 +3081,13 @@ Tableau 9
 | 142 Largeur minimale | cm | 30 | 30 | 30 | 30 |
 | 143 Déclivité maximale | % | 12 | 12 | 12 | 0 |
 
-| **Tab. 9-1 Poules domestiques** | Catégorie d’animaux | Poussins | Jeunes animaux | Pondeuses, parentaux |  | Volailles de chair |
+| **Tab. 9-1****Poules domestiques** | Catégorie d’animaux | Poussins | Jeunes animaux | Pondeuses, parentaux |  | Volailles de chair |
 |---|---|---|---|---|---|---|
 |  | Semaine de vie | jusqu’à la fin de la 10<sup>e</sup> | à partir de la 11<sup>e</sup> jusqu’au début de la ponte | jusqu’à 2 kg | plus de 2 kg |  |
 | 2 Surfaces sur lesquelles les animaux peuvent se déplacer, par animal<sup>7</sup> dans les unités de détention comportant |  |  |  |  |  |  |
 | 21 à 150 animaux: nbre (n) d’animaux/m<sup>2</sup> | n | 14 | 9,3 | 7 | 6 | – |
 | 22 plus de 150 animaux: nbre (n) d’animaux/m<sup>2</sup> | n | 15 | surface grillagée: 16,4 surface recouverte de litière: 10,3 | surface grillagée: 12,5 surface grillagée: 3,5 |  | – |
-| 3 Surfaces sur lesquelles les animaux peuvent se déplacer, par animal<sup>7</sup> dans les unités de détention8 comportant |  |  |  |  |  |  |
+| 3 Surfaces sur lesquelles les animaux peuvent se déplacer, par animal<sup>7</sup> dans les unités de détention<sup>8</sup> comportant |  |  |  |  |  |  |
 | 31 jusqu’à 20 animaux: poids total/m<sup>2</sup> | kg | – | – | – | – | 15 |
 | 32 21–40 animaux: poids total/m<sup>2</sup> | kg | – | – | – | – | 20 |
 | 33 41-80 animaux: poids total/m<sup>2</sup> | kg | – | – | – | – | 25 |
@@ -3096,17 +3096,17 @@ Tableau 9
 
 Notes du tableau 9-1 – volaille domestique
 
-| <sup>1</sup>Ces valeurs sont applicables aux animaux à l’engrais d’un poids de plus de 2 kg. Pour des animaux plus petits, elles peuvent être réduites de manière appropriée. |
+| <sup>1</sup> Ces valeurs sont applicables aux animaux à l’engrais d’un poids de plus de 2 kg. Pour des animaux plus petits, elles peuvent être réduites de manière appropriée. |
 |---|
-| <sup>2</sup>Pour de plus grands godets, l’OSAV peut autoriser un nombre plus élevé d’animaux dans le cadre de la procédure d’autorisation des systèmes de stabulation visée à l’art. 82, al. 5 |
-| <sup>3</sup>Mesure sur les axes. |
-| <sup>4</sup>Pour chaque nid collectif, il faut prévoir plusieurs ouvertures de nids si les nids ne sont pas munis de rideaux. |
-| <sup>5</sup>Les déjections ne doivent pas joncher les surfaces sur lesquelles les animaux peuvent se déplacer. |
-| <sup>6</sup>Pour les volières, l’OSAV peut autoriser des hauteurs moins élevées dans le cadre de la procédure d’autorisation pour les équipements d’étables visée à l’art. 82, al. 5. |
-| <sup>7</sup>La plus petite unité de détention doit remplir les critères suivants:<br>Surface de base: 4000 cm<sup>2</sup> par 2 animaux; hauteur: 80 cm; zone avec litière: <sup>1</sup>/<sub>3</sub> de la surface; perchoirs surélevés. |
-| <sup>8</sup>Si les animaux à l’engrais peuvent disposer de perchoirs, l’OSAV peut adapter la réglementation de la densité d’occupation de manière appropriée. |
+| <sup>2</sup> Pour de plus grands godets, l’OSAV peut autoriser un nombre plus élevé d’animaux dans le cadre de la procédure d’autorisation des systèmes de stabulation visée à l’art. 82, al. 5. |
+| <sup>3</sup> Mesure sur les axes. |
+| <sup>4</sup> Pour chaque nid collectif, il faut prévoir plusieurs ouvertures de nids si les nids ne sont pas munis de rideaux. |
+| <sup>5</sup> Les déjections ne doivent pas joncher les surfaces sur lesquelles les animaux peuvent se déplacer. |
+| <sup>6</sup> Pour les volières, l’OSAV peut autoriser des hauteurs moins élevées dans le cadre de la procédure d’autorisation pour les équipements d’étables visée à l’art. 82, al. 5. |
+| <sup>7</sup> La plus petite unité de détention doit remplir les critères suivants:<br>Surface de base: 4000 cm<sup>2</sup> par 2 animaux; hauteur: 80 cm; zone avec litière: <sup>1</sup>/<sub>3</sub> de la surface; perchoirs surélevés. |
+| <sup>8</sup> Si les animaux à l’engrais peuvent disposer de perchoirs, l’OSAV peut adapter la réglementation de la densité d’occupation de manière appropriée. |
 
-| **Tableau 9-2 Dindes domestiques** | Jusqu’à la fin de la 6<sup>e</sup> semaine de vie | À partir de la 7<sup>e</sup> semaine de vie |
+| **Tableau 9-2****Dindes domestiques** | Jusqu’à la fin de la 6<sup>e</sup> semaine de vie | À partir de la 7<sup>e</sup> semaine de vie |
 |---|---|---|
 | 1 Densité d’occupation | 32 kg par m<sup>2</sup> | 36,5 kg par m<sup>2</sup> |
 
@@ -3125,7 +3125,7 @@ Notes du tableau 9-3 Pigeons domestiques
 
 Exigences particulières
 
-| 1) Une surface surélevée par pigeon doit être à disposition dans l’enclos intérieur ou dans l’enclos intérieur intégré. Par «surfaces surélevées» on entend notamment des planches disposées en étagères, une surface en hauteur pour un individu, des planches fixées aux parois ou des compartiments dans des étagères. Dans les enclos extérieurs, les surfaces surélevées à différents niveaux peuvent aussi être mises à disposition sous forme de perchoirs.2) Un compartiment avec un nid intégré (coque, p. ex.) est exigé par couple reproducteur.3) La surface minimale des compartiments est de 0,2 m<sup>2</sup> pour les petites races et de 0,3 m<sup>2</sup> pour les grandes races.Les compartiments qui remplissent les conditions en termes de surface minimale peuvent être pris en compte dans le calcul de la densité d’occupation, mais à raison de 100% au plus de la surface de base à disposition sans les compartiments. Un tel compartiment vaut comme surface surélevée pour deux pigeons. Les cellules dont les surfaces sont plus petites ne valent que comme nid et comme surface surélevée. |
+| 1) Une surface surélevée par pigeon doit être à disposition dans l’enclos intérieur ou dans l’enclos intérieur intégré. Par «surfaces surélevées» on entend notamment des planches disposées en étagères, une surface en hauteur pour un individu, des planches fixées aux parois ou des compartiments dans des étagères. Dans les enclos extérieurs, les surfaces surélevées à différents niveaux peuvent aussi être mises à disposition sous forme de perchoirs.2) Un compartiment avec un nid intégré (coque, p. ex.) est exigé par couple reproducteur.3) La surface minimale des compartiments est de 0,2 m<sup>2</sup> pour les petites races et de 0,3 m<sup>2</sup> pour les grandes races.Les compartiments qui remplissent les conditions en termes de surface minimale peuvent être pris en compte dans le calcul de la densité d’occupation, mais à raison de 100 % au plus de la surface de base à disposition sans les compartiments. Un tel compartiment vaut comme surface surélevée pour deux pigeons. Les cellules dont les surfaces sont plus petites ne valent que comme nid et comme surface surélevée. |
 |---|
 
 Tableau 10
@@ -3149,7 +3149,7 @@ Tableau 10
 
 Note du tableau 10 – Chiens domestiques
 
-| <sup>1</sup>Si une chienne est détenue dans un chenil avec sa portée, elle doit disposer jusqu’au sevrage, en plus de la surface du chenil, d’un box toujours accessible d’une surface de 2, 4 ou 5 m<sup>2</sup>, lorsque son poids, respectivement, ne dépasse pas les 20 kg, est compris entre 20 et 45 kg ou est supérieur à 45 kg. |
+| <sup>1</sup> Si une chienne est détenue dans un chenil avec sa portée, elle doit disposer jusqu’au sevrage, en plus de la surface du chenil, d’un box toujours accessible d’une surface de 2, 4 ou 5 m<sup>2</sup>, lorsque son poids, respectivement, ne dépasse pas les 20 kg, est compris entre 20 et 45 kg ou est supérieur à 45 kg. |
 |---|
 
 Tableau 11
@@ -3412,7 +3412,7 @@ Exigences particulières
 | 52) Le sol de l’enclos doit présenter en sa surface des structures favorables à l’état des pieds et, le cas échéant, du pelage. Prévoir pour les félins des installations approriées supplémentaires permettant l’usure des griffes. |
 | 53) Les aliments doivent être présentés de telle manière que l’animal soit incité à fournir un effort pour les obtenir. |
 | 54) Fourrage de structure grossière, tels que du foin ou de la paille, et fourrage riche en vitamine C. |
-| 55) Il est également possible de prévoir des étages, à condition que la surface de base minimale soit respectée. La hauteur de l’espace intérieur utilisable entre le sol et le premier étage doit alors correspondre au moins à la longueur du corps d’un animal adulte (sans la queue).[^275] |
+| 55) Il est également possible de prévoir des étages, à condition que la surface de base minimale soit respectée. La hauteur de l’espace intérieur utilisable entre le sol et le premier étage doit alors correspondre au moins à la longueur du corps d’un animal adulte (sans la queue).[^274] |
 
 Tableau 2
 
@@ -3473,7 +3473,7 @@ Notes du tableau 2 (oiseaux)
 | c) Dans tous les enclos, la surface au sol doit être de 4 m<sup>2</sup> au minimum. |
 | d) Dans les cas où le tableau 4 prévoit des dimensions minimales pour les bassins, la surface exigée doit être ajoutée aux surfaces figurant sur le tableau 2. |
 | e) Une autorisation au sens de l’art. 89 est obligatoire pour détenir ces animaux à titre privé. |
-| f) Les aras de grande taille: *Anodorhynchus hyacinthinus, Anodorhynchus leari, Ara ambigua, Ara ararauna, Ara caninde, Ara chloroptera, Ara macao, Ara militaris, Ara rubrogenys, Cyanopsitta spixii.*Les cacatoès de grande taille: *Cacatua alba, Cacatua galerita, Cacatua moluccensis, Cacatua ophthalmica, Calyptorhynchus funereus, Calyptorhynchus lathami, Calyptorhynchus magnificus, Probosciger aterrimus.* |
+| f) Les aras de grande taille: *Anodorhynchus hyacinthinus, Anodorhynchus leari, Ara ambigua, Ara ararauna, Ara caninde, Ara chloroptera, Ara macao,**Ara militaris,**Ara rubrogenys, Cyanopsitta spixii.*Les cacatoès de grande taille: *Cacatua alba, Cacatua galerita, Cacatua moluccensis, Cacatua ophthalmica, Calyptorhynchus funereus, Calyptorhynchus**lathami**, Calyptorhynchus magnificus, Probosciger aterrimus.* |
 | g) Les présentes dimensions minimales s’appliquent uniquement aux infrastructures existant le 1<sup>er</sup> septembre 2008. Lorsque les installations sont nouvellement aménagées, il y a lieu de tenir compte des dernières connaissances en la matière pour fixer les dimensions minimales. |
 | h) Les exigences minimales selon les chiffres 31 ou 32 doivent être remplies, selon la taille, pour les espèces de cailles autres que la caille de l’espèce *Coturnix Japonica*. |
 
@@ -3599,32 +3599,32 @@ Tableau 5
 | Enclos pour reptiles |  | Pour des groupes jusqu’à n animaux |  |  |  |  | Par animal en plus |  | Exigences particulières |
 |---|---|---|---|---|---|---|---|---|---|
 |  |  | Nombre | Terrain | Bassin |  | Enclos | Terrain | Bassin |  |
-| Espèces animales |  | (n) | Surfaceb)<br>LC | Surfaceb)<br>LC | Profondeur<br>LC | Hauteur<br>LC | Surface<br>LC | Surface<br>LC |  |
+| Espèces animales |  | (n) | Surface<sup>b)</sup><br>LC | Surface<sup>b)</sup><br>LC | Profondeur<br>LC | Hauteur<br>LC | Surface<br>LC | Surface<br>LC |  |
 | Tortues terrestres (Testudinidés *[Testudinidae*]) |  |  |  |  |  |  |  |  |  |
-| 1 Tortues géantes des Galapagos et des Seychelles (*Chelonoidis nigra. Dipsochelys*spp.) | a) | 2 | 8×4 | – | – | – | 2×2 | – | 1) 2) 3) 5) 6) 7) 12) 26) |
-| 2 Tortue sillonnée (*Geochelone*[*Centrochelys*]*sulcata*) | a) | 2 | 8×4 | – | – | – | 2×2 | – | 1) 3) 5) 6) 7) 9) 12) 26) |
-| 3 Tortues terrestres tropicales et subtropicales (*Astrochelys*spp.,*Chelonoidis carbonaria, C. chilensis, C. denticulata, Chersina angulata, Geochelone elegans, G. platynota, Gopherus*spp.*, Homopus*spp.*, Indotestudo*spp.*, Kinixys*spp.*, Malacochersus tornieri, Manouria*spp.*, Psammobates*spp.*, Pyxis*spp.*, Stigmochelys pardalis, Testudo kleinmanni*) |  | 2 | 8×4 | – | – | – | 2×2 | – | 5) 9) 12) certaines espèces: 1) 3) 7) 26) |
-| 4 Tortues terrestres d’Europe (*Testudo graeca, T. hermanni, T. marginata, T. horsfieldii*) |  | 2 | 8×4 | – | – | – | 2×2 | – | 1) 4) 5) 7) 9) 26) |
-| Tortues alligators (Chelydridés,*<br>[Chelydridae]*) |  |  |  |  |  |  |  |  |  |
+| 1 Tortues géantes des Galapagos et des Seychelles (*Chelonoidis nigra.**Dipsochelys* spp.) | a) | 2 | 8×4 | – | – | – | 2×2 | – | 1) 2) 3) 5) 6) 7) 12) 26) |
+| 2 Tortue sillonnée (*Geochelone*[*Centrochelys*] *sulcata*) | a) | 2 | 8×4 | – | – | – | 2×2 | – | 1) 3) 5) 6) 7) 9) 12) 26) |
+| 3 Tortues terrestres tropicales et subtropicales (*Astrochelys*spp.,*Chelonoidis**carbonaria**, C. chilensis, C. denticulata, Chersina**angulata**, Geochelone elegans, G. platynota, Gopherus*spp.*, Homopus*spp.*, Indotestudo*spp.*, Kinixys*spp.*,**Malacochersus**tornieri, Manouria*spp.*, Psammobates*spp.*, Pyxis*spp.*, Stigmochelys pardalis, Testudo**kleinmanni*) |  | 2 | 8×4 | – | – | – | 2×2 | – | 5) 9) 12) certaines espèces: 1) 3) 7) 26) |
+| 4 Tortues terrestres d’Europe (*Testudo graeca, T. hermanni, T. marginata,**T. horsfieldii*) |  | 2 | 8×4 | – | – | – | 2×2 | – | 1) 4) 5) 7) 9) 26) |
+| Tortues alligators (Chelydridés, *<br>[Chelydridae]*) |  |  |  |  |  |  |  |  |  |
 | 5 Tortue alligator (*Macroclemys temminckii*) | a) | 2 | – | 4×3 | 1 | – | – | 2×2 | 3) 5) 9) 12) 18) 21) |
 | 5a Tortue serpentine (*Chelydra* spp.) | a) | 2 | 2×2 | 4×3 | 1 | – | – | 2×2 | 3) 5) 9) 12) 18) certaines espèces 4) |
 | Tortues à carapace molle (Trionychidés*[Trionychidae])* |  |  |  |  |  |  |  |  |  |
 | 6 Tortues à carapace molle de grande taille (*Amyda cartilaginea*, *Aspideretes nigricans, Chitra* spp., *Pelochelys* spp., *Rafetus* spp., *Trionyx triunguis*) | a) | 2 | 2×2 | 5×3 | 2 | – | – | 2×2 | 3) 5) 7) 9) 18) |
-| 7 Tortues à carapace molle de taille moyenne et de petite taille (*Amydia* spp. [sauf *A. cartilaginea*],*Apalone*spp.,*Cyclanorbis*spp.,*Cycloderma*spp.,*Dogaia subplana, Lissemys*spp.,*Nilssonia*spp.,*Palea steindachneri, Pelodiscus*spp.) |  | 2 | 2×2 | 5×3 | 2 | – | – | 2×2 | 3) 5) 7) 9) 18) certaines espèces 4) |
+| 7 Tortues à carapace molle de taille moyenne et de petite taille (*Amydia* spp. [sauf *A. cartilaginea*],*Apalone*spp., *Cyclanorbis* spp.,*Cycloderma*spp., *Dogaia**subplana, Lissemys*spp.,*Nilssonia*spp.,*Palea steindachneri, Pelodiscus*spp.) |  | 2 | 2×2 | 5×3 | 2 | – | – | 2×2 | 3) 5) 7) 9) 18) certaines espèces 4) |
 | *Kinosternoidea* |  |  |  |  |  |  |  |  |  |
-| 8 Kinosternidés (*Kinosternidea*) (*Claudius angustatus, Dermatemys mawii, Kinosternon*spp.,*Staurotypus sarvinii, Sternotherus*spp.) |  | 2 | 2×2 | 4×3 | 1 | – | 1×1 | 2×2 | 3) 5) 9) certaines espèces: 4) 26) |
+| 8 Kinosternidés (*Kinosternidea*) (*Claudius**angustatus**, Dermatemys mawii, Kinosternon*spp.,*Staurotypus sarvinii, Sternotherus*spp.) |  | 2 | 2×2 | 4×3 | 1 | – | 1×1 | 2×2 | 3) 5) 9) certaines espèces: 4) 26) |
 | Tortues d’eau douce Eurasienne (*Geoemydidae*) |  |  |  |  |  |  |  |  |  |
-| 8a Tortues d’eau douce eurasiennes de grande taille (*Batagur borneensis*, *Orlitia borneensis*) | a) | 2 | 2×2 | 5×3 | 2 | – | 1×1 | 3×1 | 3) 5) 18) |
+| 8a Tortues d’eau douce eurasiennes de grande taille (*Batagur borneensis*, *Orlitia**borneensis*) | a) | 2 | 2×2 | 5×3 | 2 | – | 1×1 | 3×1 | 3) 5) 18) |
 | Émydidés (*Emydidae*) |  |  |  |  |  |  |  |  |  |
-| 9 Tortues d’ornement et tortues peintes (*Actinemys marmorata, Chrysemys*spp.,*Clemmys guttata,**Deirochelys*spp., *Emydoidea blandingii, Emys*spp.,*Glyptemys*spp., *Graptemys*spp.,*Malaclemys terrapin, Pseudemys*spp.,*Trachemys*spp.) |  | 2 | 2×2 | 5×3 | 2 | – | 1×1 | 2×2 | 3) 5) 9) 18) 26) certaines espèces: 4) |
+| 9 Tortues d’ornement et tortues peintes (*Actinemys**marmorata, Chrysemys*spp.,*Clemmys guttata,**Deirochelys*spp., *Emydoidea**blandingii, Emys*spp.,*Glyptemys*spp., *Graptemys*spp.,*Malaclemys**terrapin**, Pseudemys*spp.,*Trachemys*spp.) |  | 2 | 2×2 | 5×3 | 2 | – | 1×1 | 2×2 | 3) 5) 9) 18) 26) certaines espèces: 4) |
 | 9a Tortues-boîtes (*Terrapene* spp.) |  | 2 | 8×4 | – | – | – | 2×2 | – | 1) 4) 5) 7) 9) 26) |
 | Pleurodires (*Pleurodira*) |  |  |  |  |  |  |  |  |  |
 | 10 Pélomédusidés (*Pelomedusidae*) <br>(*Pelomedusa* spp., *Pelusios*spp.) | a) | 2 | 2×2 | 4×2 | 1 | – | 1×1 | 1×1 | 3) 5) 9) 18) 26) |
-| 11 Tortues à cou de serpent (*Chelidae*) <br>(*Acanthochelys*spp.,*Chelodina*spp.,*Chelus fimbriata, Elseya*spp.,*Elusor macrurus, Emydura*spp.,*Hydromedusa*spp.,*Mesoclemmys*spp.,*Myuchelys*spp.,*Phrynops*spp.,*Platemys platycephala, Pseudemydura umbrina, Rheodytes leukops, Rhinemys rufipes*) | a) | 2 | 2×2 | 5×3 | 2 | – | – | 2×2 | 3) 5) 9) 18) 26) |
-| 12 Podocnémidés (*Podocnemidae*) de grande taille Podocnémide élargie <br>(*Podocnemis expansa*) | a) | 2 | 2×2 | 4×2 | 1 | – | – | 1×1 | 3) 5) 9) 18) 26) |
-| 12a Podocnémidés (*Podocnemidae*) de taille moyenne et petite (*Erymnochelys mada**gascariensis*, *Peltocephalus dumeriliana*, *Podocnemis* spp. [excepté *P. expansa*]) |  | 2 | 2×2 | 4×2 | 1 | – | – | 1×1 | 3) 5) 9) 26) |
-| Caméléons (Chaméléonidés*[Chamaeleonidae]*) |  |  |  |  |  |  |  |  |  |
-| 13 Caméléons vrais arboricoles (*Brady**podion*spp.*, Chamaeleo*spp. [sauf *C. namaquensis*]*, Calumma* spp.,*Furcifer* spp.,*Kinyongia* spp., *Nadzikambia* spp.) | a) | 1 | 5×3 | – | – | 5 | 2×2 | – | selon l’espèce: 1) 3) 4) 5) 8) 9) 13) 15) 26) |
+| 11 Tortues à cou de serpent (*Chelidae*) <br>(*Acanthochelys*spp.,*Chelodina*spp.,*Chelus fimbriata, Elseya*spp.,*Elusor macrurus, Emydura*spp.,*Hydromedusa*spp.,*Mesoclemmys*spp.,*Myuchelys*spp., *Phrynops* spp.,*Platemys platycephala, Pseudemydura umbrina, Rheodytes leukops, Rhinemys rufipes*) | a) | 2 | 2×2 | 5×3 | 2 | – | – | 2×2 | 3) 5) 9) 18) 26) |
+| 12 Podocnémidés (*Podocnemidae*) de grande taille Podocnémide élargie (*Podocnemis**expansa*) | a) | 2 | 2×2 | 4×2 | 1 | – | – | 1×1 | 3) 5) 9) 18) 26) |
+| 12a Podocnémidés (*Podocnemidae*) de taille moyenne et petite (*Erymnochelys**mada**gascariensis*, *Peltocephalus dumeriliana*, *Podocnemis* spp. [excepté *P. expansa*]) |  | 2 | 2×2 | 4×2 | 1 | – | – | 1×1 | 3) 5) 9) 26) |
+| Caméléons (Chaméléonidés *[Chamaeleonidae]*) |  |  |  |  |  |  |  |  |  |
+| 13 Caméléons vrais arboricoles (*Brady**podion*spp.*, Chamaeleo*spp. [sauf *C. namaquensis*]*, Calumma* spp.,*Furcifer* spp., *Kinyongia* spp., *Nadzikambia* spp.) | a) | 1 | 5×3 | – | – | 5 | 2×2 | – | selon l’espèce: 1) 3) 4) 5) 8) 9) 13) 15) 26) |
 | 14 Caméléon vrai terrestre<br>(*Chamaeleo namaquensis*) | a) | 1 | 6×4 | – | – | 3 | 2×2 | – | 1) 3) 4) 5) 9) 13) 15) 26) |
 | 15 Caméléons terrestres (*Brookesia*spp.*, Rhampholeon*spp.*, Rieppeleon* spp.) | a) | 1 | 6×4 | – | – | 4 | 2×2 | – | 3) 5) 9) 15) |
 | Iguanes (Iguanidés, [*Iguanidae*]) |  |  |  |  |  |  |  |  |  |
@@ -3643,7 +3643,7 @@ Tableau 5
 | Lézards (Lacertidés [*Lacertidae*]) |  |  |  |  |  |  |  |  |  |
 | 24 Lézards des souches, lézards verts, lézards des îles Canaries (*Lacerta* spp., *Gallotia* spp.) |  | 2 | 6×~~4~~ | –– | –– | 4 | 2×2 | – | 3) 5) 9) 26) certaines espèces: 4) 13) |
 | 24a Petits lézards communs (*Podarcis* spp.) |  | 2 | 8×4 | – | – | 6 | 2×2 | – | 5) 8) 9) 26) |
-| 25 Lézards vivipares et *Algyroides*<br>(*Zootoca vivipara, Algyroides* spp.) |  | 2 | 8×4 | – | – | 4 | 2×2 | – | 3) 13) certaines espèces: 1) 4) 5) 9) 26) |
+| 25 Lézards vivipares et *Algyroides*(*Zootoca vivipara,**Algyroides* spp.) |  | 2 | 8×4 | – | – | 4 | 2×2 | – | 3) 13) certaines espèces: 1) 4) 5) 9) 26) |
 | Tégus ou téjus (Teiidés [*Teiidae*]*, Tejus*]) |  |  |  |  |  |  |  |  |  |
 | 26 Dracènes et lézard-caïman<br>(*Dracaena* spp., *Crocodilurus* spp.) | a) | 2 | 3×3 | 2×2 | 0,5 | 3 | 1×1 | – | 3) 5) 8) 9) 12) 18) 25) 26) |
 | 27 Tégus (*Tupinambis*spp.) | a) | 2 | 5×3 | – | – | 3 | 2×2 | – | 3) 5) 7) 9) 12) 26) certaines espèces: 4) |
@@ -3652,7 +3652,7 @@ Tableau 5
 | 28a Scinques terricoles de petite taille et de taille moyenne (*Eumeces* spp., *Mabouya* spp., *Trachylepis* spp.) |  | 2 | 7×4 | – | – | 3 | 2×2 | – | 3) 5) 7) 9) certaines espèces: 26) |
 | 29 Scinque à queue préhensile des Îles Salomon (*Corucia zebrata*) |  | 2 | 5×3 | – | – | 5 | 2×2 | – | 3) 5) 8) 9) |
 | Geckos (*Gekkota*) |  |  |  |  |  |  |  |  |  |
-| 30 Espèces de geckos nocturnes et aériennes (*Diplodactylus* spp. [certaines espèces]*, Hemidactylus*spp.,*Oedura*spp.,*Tarentola*spp., *Uroplates* spp.) |  | 2 | 6×2 | – | – | 8 | 2×2 | – | 3) 5) 8) 9) certaines espèces: 4) |
+| 30 Espèces de geckos nocturnes et aériennes (*Diplodactylus* spp. [certaines espèces]*,**Hemidactylus* spp.,*Oedura*spp., *Tarentola*spp., *Uroplates* spp.) |  | 2 | 6×2 | – | – | 8 | 2×2 | – | 3) 5) 8) 9) certaines espèces: 4) |
 | 31 Espèces de geckos nocturnes et terricoles (*Coleonyx* spp., *Diplodactylus* spp. [certaines espèces]*, Eublepharis* spp., *Nephrurus*spp.) |  | 2 | 6×6 | – | – | 2 | 2×2 | – | 3) 5) 9) certaines espèces: 4) 7) |
 | 32 Espèces diurnes de geckos (*Gonatodes*spp.,*Lygodactylus* spp., *Phelsuma* spp.) |  | 2 | 6×6 | – | – | 8 | 2×2 | – | 3) 5) 8) 9) 26) |
 | Cordyles (Cordylidés [*Cordylidae*]) |  |  |  |  |  |  |  |  |  |
@@ -3663,24 +3663,24 @@ Tableau 5
 | 35 Héloderme granuleux<br>(*Heloderma horridum*) | a) | 2 | 4×3 | – | – | 3 | 2×2 | – | 3) 4) 5) 7) 9) 12) 26) |
 | 35a Lézard perlé (*Heloderma suspectum*) | a) | 2 | 4×3 | – | – | 2 | 2×2 | – | 3) 5) 7) 9) 12) 26) |
 | Varans (Varanidés [*Varanidae*]) |  |  |  |  |  |  |  |  |  |
-| 36 Varans terricoles de grande taille provenant des régions arides[^276] | a) | 2 | 5×3 | – | – | 2 | 2×2 | – | 3) 5) 9) 12) 26) certaines espèces: 4) 6) 7) 8) |
-| 37 Varans terricoles de grande taille provenant des régions semi-arides à humides (*Varanus bengalensis, V. komodoensis, V. nebulosus*) | a) | 2 | 5×3 | – | – | 2 | 2×2 | – | 2) 3) 5) 6) certaines espèces: 7) 8) 9) 12) 26) |
-| 38 Varans arboricoles de grande taille provenant des régions humides[^277] | a) | 2 | 5×2 | – | – | 5 | 2×2 | – | 2) 3) 5) 6) 8) 9) 12) 26) |
-| 39 Varans semi-aquatiques de grande taille[^278] | a) | 2 | 5×3 | 2×2 | 0,5 | 2 | 2×2 | 1×1 | 2) 3) 5) 6) 8) 9) 12) 18) 26) |
+| 36 Varans terricoles de grande taille provenant des régions arides[^275] | a) | 2 | 5×3 | – | – | 2 | 2×2 | – | 3) 5) 9) 12) 26) certaines espèces: 4) 6) 7) 8) |
+| 37 Varans terricoles de grande taille provenant des régions semi-arides à humides (*Varanus beng**alensis, V. komodoensis, V. nebulosus*) | a) | 2 | 5×3 | – | – | 2 | 2×2 | – | 2) 3) 5) 6) certaines espèces: 7) 8) 9) 12) 26) |
+| 38 Varans arboricoles de grande taille provenant des régions humides[^276] | a) | 2 | 5×2 | – | – | 5 | 2×2 | – | 2) 3) 5) 6) 8) 9) 12) 26) |
+| 39 Varans semi-aquatiques de grande taille[^277] | a) | 2 | 5×3 | 2×2 | 0,5 | 2 | 2×2 | 1×1 | 2) 3) 5) 6) 8) 9) 12) 18) 26) |
 | 40 Varan aquatique de Mertens<br>(*Varanus mertensi*) | a) | 2 | 2×2 | 3×2 | 0,5 | 2 | 1×1 | 1×1 | 2) 3) 5) 8) 9) 12) 18) 26) |
 | 41 Varans herbivores de grande taille <br>(*Varanus mabitang, V. olivaceus*) | a) | 2 | 5×3 | – | – | 5 | 2×2 | – | 2) 3) 5) 6) 8) 9) 12) 25) 26) |
 | Pythons (Pythonidés [*Pythonidae*]) et boas (Boïdés [*Boidae*]) |  |  |  |  |  |  |  |  |  |
-| 42 Boïdés de grande taille[^279] | a) | 2 | 1×0,5 | – | – | 0,75 | 0,2×0,2 | – | 2) 3) 5) 10) 12) certaines espèces: 4) |
+| 42 Boïdés de grande taille[^278] | a) | 2 | 1×0,5 | – | – | 0,75 | 0,2×0,2 | – | 2) 3) 5) 10) 12) certaines espèces: 4) |
 | 43 Anacondas (*Eunectes*spp.) | a) | 2 | 1×0,5 | 1×0,5 | 0,2 | 0,75 | 0,2×0,2 | 0,1×0,1 | 2) 3) 5) 12) 17) 18) |
 | 43a Pythons et boas de petite taille et de taille moyenne (p. ex. *Boa constrictor, Epicrates cenchria, Morelia spilota, Python curtus, P. regius*) |  | 2 | 1×0,5 | – | – | 0,75 | 0,5×0,2 | – | 3) 5) 9) certaines espèces: 2) 8) |
 | 43b Python vert arboricole australien et boas (*Morelia viridis*,*Corallus* spp.) |  | 2 | 1×0,5 | – | – | 0,75 | 0,5×0,2 | – | 3) 5) 8) |
 | Couleuvres vraies (Colubridés [*Colubridae*]) |  |  |  |  |  |  |  |  |  |
 | 44 Couleuvres aquatiques d’Asie orientale (*Rhabdophis*spp.) | a) | 2 | 1×0,5 | 0,5×0,5 | 0,2 | 0,5 | 0,5×0,1 | 0,5×0,1 | 3) 5) 8) 11) 12) certaines espèces: 4) |
 | 45 Couleuvres de Ceylan (*Balanophis*spp.) | a) | 2 | 1×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 11) 12) |
-| 46 Colubridés dangereux<br>(*Boiga dendrophila, B. blandingii, Dispholidus typus, Thelotornis*spp*.*) | a) | 2 | 1×0,5 | – | – | 0,7 | 0,5×0,2 | – | 3) 5) 9) 11) 12) certaines espèces: 8) 23) 26) |
+| 46 Colubridés dangereux<br>(*Boiga dendrophila, B. blandingii,**Dispholidus**typus, Thelotornis*spp*.*) | a) | 2 | 1×0,5 | – | – | 0,7 | 0,5×0,2 | – | 3) 5) 9) 11) 12) certaines espèces: 8) 23) 26) |
 | Élapidés (*Elapidae*) |  |  |  |  |  |  |  |  |  |
 | 47 Élapidés terricoles <br>(p. ex. *Acanthophis*spp., *Aspidelaps* spp., *Naja* spp., *Pseudechis* spp.) | a) | 2 | 1×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 11) 12) 23) |
-| 48 Élapidés arboricoles (*Dendroaspis*spp*.*[excepté *D. polylepis*]*, Pseudohaje goldii*) | a) | 2 | 1×0,5 | – | – | 0,7 | 0,5×0,2 | – | 3) 5) 8) 11) 12) 14) 23) |
+| 48 Élapidés arboricoles (*Dendroaspis*spp*.*[excepté *D**. polylepis*]*, Pseudohaje goldii*) | a) | 2 | 1×0,5 | – | – | 0,7 | 0,5×0,2 | – | 3) 5) 8) 11) 12) 14) 23) |
 | 49 Élapidés de très grande taille <br>(*Dendroaspis polylepis, Oxyuranus*spp*.*) | a) | 2 | 1×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 8) 11) 12) 14) 23) |
 | 50 Cobra royal (*Ophiophagus hannah*) | a) | 2 | 1×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 9) 11) 12) 14) 23) 25) |
 | 51 Cobra d’eau (*Boulengerina annulata*) | a) | 2 | 0,5×0,3 | 1×0,5 | 0,4 | 0,5 | 0,5×0,1 | 0,5×0,1 | 3) 5) 9) 11) 12) 17) 23) |
@@ -3689,11 +3689,11 @@ Tableau 5
 | Vipères (Vipéridés [*Viperidae*]) |  |  |  |  |  |  |  |  |  |
 | 54 Vipères fouisseuses (*Atractaspididae* spp.,*Homoroselaps* spp.) | a) | 2 | 1×0,5 | – | – | 0,5 | 0,5×0,2 | – | 5) 7) 9) 12) 23) |
 | 55 Vipéridés et crotalidés terricoles sans les espèces à déplacement par déroulement latéral | a) | 2 | 1×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 11) 12) 23) certaines espèces: 4) 13) 26) |
-| 56 Vipéridés et crotalidés à déplacement par déroulement latéral[^280] | a) | 2 | 1,5×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 11) 12) 23) 24) certaines espèces: 4) |
+| 56 Vipéridés et crotalidés à déplacement par déroulement latéral[^279] | a) | 2 | 1,5×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 11) 12) 23) 24) certaines espèces: 4) |
 | 57 Vipéridés et crotalidés arboricoles | a) | 2 | 1×0,5 | – | – | 0,7 | 0,5×0,2 | – | 3) 5) 8) 12) 23) certaines espèces: 13) |
 | 58 Mocassin d’eau (*Agkistrodon piscivorus*) | a) | 2 | 0,5×0,5 | 0,5×0,5 | 0,1 | 0,5 | 0,5×0,1 | 0,5×0,1 | 3) 4) 5) 11) 12) 23) |
 | Crocodiliens (*Crocodylia*) |  |  |  |  |  |  |  |  |  |
-| 59 Crocodiles[^281] | a) | 1 | 4×2 | 4×2 | 0,5 | 0,5 | 2×2 | 2×2 | 2) 3) 5) 6) 12) 18) 26) tous les jeunes et les adultes de certaines espèces: 11) |
+| 59 Crocodiles[^280] | a) | 1 | 4×2 | 4×2 | 0,5 | 0,5 | 2×2 | 2×2 | 2) 3) 5) 6) 12) 18) 26) tous les jeunes et les adultes de certaines espèces: 11) |
 | Rhynchocéphales (*Rhynchocephalia*) |  |  |  |  |  |  |  |  |  |
 | 60 Sphénodons ou tuataras (*Sphenodon*spp.) | a) | 2 | 4×3 | 2×1 | 0,4 | 0,5 | 4×3 | – | 3) 5) 7) 9) 16) |
 
@@ -3704,8 +3704,33 @@ Notes du tableau 5 (reptiles)
 
 Exigences particulières
 
-| 1) Aménager en plus des possibilités de sorties en plein air pour autant que les conditions météorologiques le permettent. 2) Certaines espèces doivent pouvoir se baigner dans un bassin pouvant être chauffé et ayant une grandeur suffisante; cette exigence est également applicable aux enclos de séparation des animaux. 3) La température doit répondre aux besoins des animaux. Une petite partie de l’enclos doit être maintenue à une température plus élevée et, suivant l’espèce, une source de chaleur doit être à la disposition pour de chaque animal afin qu’il puisse s’exposer individuellement au rayonnement, sauf en cas de détention en plein air. 4) Le climat doit être régulé tout au long de l’année de manière à permettre les périodes de léthargie due à l’hiver ou au froid ou les périodes d’estivation des animaux de toutes les classes d’âge. 5) Les structures sociales doivent être respectées. Dans certaines circonstances, les animaux doivent être détenus individuellement. 6) Pour toutes les tortues géantes, les tortues sillonnées, les tortues à carapace molle, les varans et les crocodiles: si plusieurs animaux sont détenus dans le même enclos, celui-ci doit, en cas de besoin, pouvoir être subdivisé ou des enclos appropriés permettant de séparer les animaux doivent être mis à disposition. 7) Le sol doit être pourvu par endroits d’un substrat qui peut être creusé, permettant aux animaux d’adopter le comportement de fouissage et, suivant l’espèce, de se retirer. 8) Tous les enclos doivent comporter, selon l’espèce, des possibilités de grimper horizontalement et/ou verticalement, tels que des arbres, des branches d’une épaisseur égale à celle du corps de l’animal ou des parois de rocher. 9) Aménager des possibilités de se cacher. 10) Aménager des aires de repos surélevées. 11) Installer des cachettes (terriers, creux d’arbres, caisson avec ouverture, tuyau en liège ou autres) où les animaux peuvent néanmoins être observés. 12) Construction solide de l’enclos (terrarium). 13) Un net rafraîchissement doit être provoqué au cours de la nuit. 14) Un caisson dont l’ouverture peut être actionnée de l’extérieur ou une autre possibilité de séparation doit être à disposition même en cas de détention individuelle. 15) L’enclos doit être bien aéré; il doit comporter au moins deux parois avec du treillis. 16) Une climatisation doit être à disposition, y compris pour le bassin. 17) La profondeur du bassin peut être limitée à 0,6 m quand bien même le résultat purement mathématique donnerait une valeur plus élevée. 18) Installation de filtrage de dimension suffisante. 19) Les coins de l’aquarium doivent être arrondis. Idéalement, le bassin devrait être ovale ou cylindrique. 20) L’aquarium doit être recouvert de manière à empêcher toute fuite. 21) Aquarium d’eau douce, d’eau saumâtre ou d’eau salée, suivant l’espèce, avec une petite partie de terre ferme. 22) Détention dans un aquarium d’eau de mer sans terre ferme. 23) Si un anti-venin (sérum) est disponible pour l’espèce concernée, en garder en réserve ou en garantir l’obtention facile par affiliation à une société stockant des sérums. 24) Les animaux de certaines espèces doivent disposer d’emplacements de sable fin, sans poussière et de consistance meuble dans lequel ils peuvent s’enterrer. 25) La preuve doit être apportée que les animaux peuvent se procurer suffisamment de nourriture conforme à leur espèce. 26) Pour certaines espèces diurnes, il faut utiliser des lampes claires (HQL, HQI ou autres lampes comparables) permettant aux animaux de se réchauffer localement, sauf si les animaux sont détenus en plein air ou dans des enclos avec ensoleillement direct. L’utilisation exclusive de chauffage au sol ou de lampes infra-rouge n’est pas admise. |
+| 1) Aménager en plus des possibilités de sorties en plein air pour autant que les conditions météorologiques le permettent. |
 |---|
+| 2) Certaines espèces doivent pouvoir se baigner dans un bassin pouvant être chauffé et ayant une grandeur suffisante; cette exigence est également applicable aux enclos de séparation des animaux. |
+| 3) La température doit répondre aux besoins des animaux. Une petite partie de l’enclos doit être maintenue à une température plus élevée et, suivant l’espèce, une source de chaleur doit être à la disposition pour de chaque animal afin qu’il puisse s’exposer individuellement au rayonnement, sauf en cas de détention en plein air. |
+| 4) Le climat doit être régulé tout au long de l’année de manière à permettre les périodes de léthargie due à l’hiver ou au froid ou les périodes d’estivation des animaux de toutes les classes d’âge. |
+| 5) Les structures sociales doivent être respectées. Dans certaines circonstances, les animaux doivent être détenus individuellement. |
+| 6) Pour toutes les tortues géantes, les tortues sillonnées, les tortues à carapace molle, les varans et les crocodiles: si plusieurs animaux sont détenus dans le même enclos, celui-ci doit, en cas de besoin, pouvoir être subdivisé ou des enclos appropriés permettant de séparer les animaux doivent être mis à disposition. |
+| 7) Le sol doit être pourvu par endroits d’un substrat qui peut être creusé, permettant aux animaux d’adopter le comportement de fouissage et, suivant l’espèce, de se retirer. |
+| 8) Tous les enclos doivent comporter, selon l’espèce, des possibilités de grimper horizontalement et/ou verticalement, tels que des arbres, des branches d’une épaisseur égale à celle du corps de l’animal ou des parois de rocher. |
+| 9) Aménager des possibilités de se cacher. |
+| 10) Aménager des aires de repos surélevées. |
+| 11) Installer des cachettes (terriers, creux d’arbres, caisson avec ouverture, tuyau en liège ou autres) où les animaux peuvent néanmoins être observés. |
+| 12) Construction solide de l’enclos (terrarium). |
+| 13) Un net rafraîchissement doit être provoqué au cours de la nuit. |
+| 14) Un caisson dont l’ouverture peut être actionnée de l’extérieur ou une autre possibilité de séparation doit être à disposition même en cas de détention individuelle. |
+| 15) L’enclos doit être bien aéré; il doit comporter au moins deux parois avec du treillis. |
+| 16) Une climatisation doit être à disposition, y compris pour le bassin. |
+| 17) La profondeur du bassin peut être limitée à 0,6 m quand bien même le résultat purement mathématique donnerait une valeur plus élevée. |
+| 18) Installation de filtrage de dimension suffisante. |
+| 19) Les coins de l’aquarium doivent être arrondis. Idéalement, le bassin devrait être ovale ou cylindrique. |
+| 20) L’aquarium doit être recouvert de manière à empêcher toute fuite. |
+| 21) Aquarium d’eau douce, d’eau saumâtre ou d’eau salée, suivant l’espèce, avec une petite partie de terre ferme. |
+| 22) Détention dans un aquarium d’eau de mer sans terre ferme. |
+| 23) Si un anti-venin (sérum) est disponible pour l’espèce concernée, en garder en réserve ou en garantir l’obtention facile par affiliation à une société stockant des sérums. |
+| 24) Les animaux de certaines espèces doivent disposer d’emplacements de sable fin, sans poussière et de consistance meuble dans lequel ils peuvent s’enterrer. |
+| 25) La preuve doit être apportée que les animaux peuvent se procurer suffisamment de nourriture conforme à leur espèce. |
+| 26) Pour certaines espèces diurnes, il faut utiliser des lampes claires (HQL, HQI ou autres lampes comparables) permettant aux animaux de se réchauffer localement, sauf si les animaux sont détenus en plein air ou dans des enclos avec ensoleillement direct. L’utilisation exclusive de chauffage au sol ou de lampes infrarouge n’est pas admise. |
 
 Tableau 6
 
@@ -3729,16 +3754,16 @@ Remarques préliminaires
 | 2 Grenouilles non terricoles en provenance de zones tropicales et subptropicales (*Agalychnis* spp., *Hyperolius* spp., *Dendropsophus* spp., *Trachycephalus* spp., *Polypedates* spp.) |  | 2 | 10×5 | – | – | 10 | 2×2 | – | 1) 2) 3) certaines espèces: 5) 7) 9) |
 | 2a Grenouilles terricoles en provenance de zones tropicales et subptropicales (p. ex.. *Ceratophrys* spp., *Hypsiboas* spp.) |  | 2 | 10×5 | – | – | 4 | 2×2 | – | 1) 3) 8) certaines espèces: 7) 9) |
 | Dendrobatidés (*Dendrobatidae*) |  |  |  |  |  |  |  |  |  |
-| 3 Dendrobatidés terricoles |  | 2 | 25×15 | –– | –– | 8 | 15×2 | –– | 1) 3) 7) 9) |
-| 4 Dendrobatidés arboricoles |  | 2 | 20×10 | –– | –– | 25 | 10×2 | – | 1) 2) 3) 4) 9) certaines espèces: 5) 7) |
+| 3 Dendrobatidés terricoles |  | 2 | 25×15 | – | – | 8 | 15×2 | – | 1) 3) 7) 9) |
+| 4 Dendrobatidés arboricoles |  | 2 | 20×10 | – | – | 25 | 10×2 | – | 1) 2) 3) 4) 9) certaines espèces: 5) 7) |
 | Pipidés (*Pipidae*) |  |  |  |  |  |  |  |  |  |
 | 5 Xénopes et pipidés des eaux tropicales (*Pipa*spp., *Xenopus* spp.) |  | 2 | – | 6×4 | 4 | – | – | 2×2 | 1) 10) |
 | 5a Grenouilles naines africaines (*Hymenochirus* spp.) |  | 2 | – | 12×6 | 8 | – | – | 6×3 | 1) 10) |
 | Grenouilles vraies (Ranidés [*Ranidae*]) |  |  |  |  |  |  |  |  |  |
 | 6 Grenouilles d’eau<br>(*Lithobates* spp., *Pelophylax* spp.) |  | 2 | 6×4 | 10×5 | 2 | 5 | 2×2 | 2×1 | 1) 3) certaines espèces: 6) |
 | Crapauds (Bufonidés [*Bufonidae*]) |  |  |  |  |  |  |  |  |  |
-| 7 Crapauds en provenance de zones tempérées (p. ex.. *Bufo bufo, B. viridis, B. calamita*) |  | 2 | 6×4 | –– | –– | 4 | 2×2 | –– | 1) 3) 6) certaines espèces: 2) 7) |
-| 8 Crapauds en provenance de zones tropicales et subtropicales (par ex. *Bufo**alvarius, B. guttatus,**B. mauretanicus, B. marinus*, *B. pardalis*) |  | 2 | 6×4 | –– | –– | 4 | 2×2 | –– | 1) 3) 7) certaines espèces: 8) |
+| 7 Crapauds en provenance de zones tempérées (p. ex.. *Bufo bufo, B. viridis, B. calamita*) |  | 2 | 6×4 | – | – | 4 | 2×2 | – | 1) 3) 6) certaines espèces: 2) 7) |
+| 8 Crapauds en provenance de zones tropicales et subtropicales (par ex. *Bufo**alvarius, B. guttatus,**B. mauretanicus, B. marinus*, *B. pardalis*) |  | 2 | 6×4 | – | – | 4 | 2×2 | – | 1) 3) 7) certaines espèces: 8) |
 | 9 Crapauds arboricoles (*Pedostibes* spp.) |  | 2 | 6×4 | – | – | 8 | 2×2 | – | 1) 2) 3) 4) 7) |
 | Salamandridés (*Salamandridae*) |  |  |  |  |  |  |  |  |  |
 | 10 Salamandre terrestre (*Salamandra*spp*.*) |  | 2 | 10×4 | – | – | 4 | 2×2 | – | 1) 3) certaines espèces: 6) 7) 9) |
@@ -3758,8 +3783,19 @@ Notes du tableau 6 (amphibiens)
 
 Exigences particulières
 
-| 1) Deux animaux peuvent être détenus ensemble; la détention par paire n’est cependant pas nécessaire. Si les animaux sont d’espèces solitaires, deux animaux sociables peuvent être détenus dans un enclos de taille minimale.2) L’enclos doit être pourvu d’éléments permettant à l’animal de grimper, tels que plantes, branches ou bouts d’écorce.3) L’enclos doit présenter des possibilités de se cacher, tels que des cavernes, des fissures ou du feuillage.4) L’enclos doit être pourvu de plantes vertes, sur lesquelles les animaux peuvent se tenir.5) L’enclos doit être pourvu de broméliacées ou de plantes vertes présentant une structure en entonnoir comparable.6) Les animaux doivent pouvoir entrer en léthargie due à l’hiver ou au froid dans un substrat meuble, se prêtant à être creusé.7) Une cuvette, un récipient d’eau, des plantes contenant de l’eau (p. ex. broméliacées) ou un cours d’eau doivent être à disposition.8) Le sol de l’enclos doit être constitué d’un substrat meuble, se prêtant à être creusé, afin que les animaux puissent se retirer pour l’estivation.9) Taux d’humidité élevé de l’air.10) L’enclos doit être muni d’un bac d’eau répondant aux besoins des animaux qui vivent essentiellement dans l’eau et d’une cachette.11) Climat saisonnier avec de grandes variations. Provoquer une forte chute de température durant la nuit.12) Filtre ou arrivée d’eau fraîche. |
+| 1) Deux animaux peuvent être détenus ensemble; la détention par paire n’est cependant pas nécessaire. Si les animaux sont d’espèces solitaires, deux animaux sociables peuvent être détenus dans un enclos de taille minimale. |
 |---|
+| 2) L’enclos doit être pourvu d’éléments permettant à l’animal de grimper, tels que plantes, branches ou bouts d’écorce. |
+| 3) L’enclos doit présenter des possibilités de se cacher, tels que des cavernes, des fissures ou du feuillage. |
+| 4) L’enclos doit être pourvu de plantes vertes, sur lesquelles les animaux peuvent se tenir. |
+| 5) L’enclos doit être pourvu de broméliacées ou de plantes vertes présentant une structure en entonnoir comparable. |
+| 6) Les animaux doivent pouvoir entrer en léthargie due à l’hiver ou au froid dans un substrat meuble, se prêtant à être creusé. |
+| 7) Une cuvette, un récipient d’eau, des plantes contenant de l’eau (p. ex. broméliacées) ou un cours d’eau doivent être à disposition. |
+| 8) Le sol de l’enclos doit être constitué d’un substrat meuble, se prêtant à être creusé, afin que les animaux puissent se retirer pour l’estivation. |
+| 9) Taux d’humidité élevé de l’air. |
+| 10) L’enclos doit être muni d’un bac d’eau répondant aux besoins des animaux qui vivent essentiellement dans l’eau et d’une cachette. |
+| 11) Climat saisonnier avec de grandes variations. Provoquer une forte chute de température durant la nuit. |
+| 12) Filtre ou arrivée d’eau fraîche. |
 
 Tableau 7
 
@@ -3845,21 +3881,21 @@ Les valeurs concernent des enclos ou des locaux ventilés. Sans ventilation, les
 | Espèces animales, poids | Surface minimale du sol de la cage<br>cm<sup>2</sup> | Surface au sol par animal<br><br>cm<sup>2</sup> | Hauteur<br><br>cm | Notes |
 |---|---|---|---|---|
 | Souris *Mus musculus* |  |  |  |  |
-| <20 g | 330 | 60 | 12 | 1) 3) 5) 6) |
+| < 20 g | 330 | 60 | 12 | 1) 3) 5) 6) |
 | 20–30 g | 330 | 80 | 12 | 1) 3) 5) 6) |
-| >30 g | 330 | 100 | 12 | 1) 3) 5) 6) |
+| > 30 g | 330 | 100 | 12 | 1) 3) 5) 6) |
 | Rat *Rattus norvegicus* |  |  |  |  |
-| <200 g | 800 | 200 | 18 | 1) 3) 5) 6) |
+| < 200 g | 800 | 200 | 18 | 1) 3) 5) 6) |
 | 200–300 g | 800 | 250 | 18 | 1) 3) 5) 6) |
 | 300–400 g | 800 | 350 | 18 | 1) 3) 5) 6) |
 | 400–600 g | 1500 | 450 | 20 | 1) 3) 5) 6) |
-| >600 g | 1500 | 600 | 20 | 1) 3) 5) 6) |
+| > 600 g | 1500 | 600 | 20 | 1) 3) 5) 6) |
 | Hamster, *Mesocricetus sp.; Cricetulus griseus* |  |  |  |  |
-| 60 g | 800 | 250 | 18 | 1) 3) 5) 6) |
-| >60 g | 800 | 400 | 18 | 1) 3) 5) 6) |
+| < 60 g | 800 | 250 | 18 | 1) 3) 5) 6) |
+| > 60 g | 800 | 400 | 18 | 1) 3) 5) 6) |
 | Gerbille de Mongolie *Meriones*sp. |  |  |  |  |
-| <40 g | 1500 | 350 | 20 | 1) 3) 5) 7) |
-| >40 g | 1500 | 450 | 20 | 1) 3) 5) 7) |
+| < 40 g | 1500 | 350 | 20 | 1) 3) 5) 7) |
+| > 40 g | 1500 | 450 | 20 | 1) 3) 5) 7) |
 | Cochon d’Inde *Cavia porcellus* |  |  |  |  |
 | < 300 g | 3800 | 350 | 30 | 1) 2) 3) 4) |
 | 300–700 g | 3800 | 700 | 30 | 1) 2) 3) 4) |
@@ -3887,7 +3923,7 @@ Les valeurs concernent des enclos ou des locaux ventilés. Sans ventilation, les
 | Souris *Mus musculus* | 500 | 12 | 1) 3) 5) 6) 8) 9) |
 | Rat *Rattus norvegicus* |  |  |  |
 | 300–400 g | 800 | 18 | 1) 3) 5) 6) 10) |
-| >400 g | 1500 | 20 | 1) 3) 5) 6) 10) |
+| > 400 g | 1500 | 20 | 1) 3) 5) 6) 10) |
 | Hamster *Mesocricetus* sp.; *Cricetulus griseus* | 800 | 18 | 1) 3) 5) 6) 11) |
 | Gerbille de Mongolie *Meriones*sp. | 1500 | 20 | 1) 3) 5) 7) 8) |
 | Cochon d’Inde Cavia porcellus | 3800 | 30 | 1) 2) 3) 4) 8) 12) |
@@ -3944,7 +3980,7 @@ La température de l’eau doit se situer entre 18 °C et 22 °C.
 | Xenopus | <6 cm | 160 | 40 | 6 |
 |  | 6–9 cm | 300 | 75 | 8 |
 |  | 9–12 cm | 600 | 150 | 10 |
-|  | >12 cm | 920 | 230 | 12,5 |
+|  | > 12 cm | 920 | 230 | 12,5 |
 
 Annexe 4
 
@@ -3986,7 +4022,7 @@ Tableau 2
 | 30–45 kg | 0,25 | Hauteur au garrot +25 cm |  | moins de 35 kg | 0,25 | Hauteur au garrot +50 cm |
 | 45–60 kg | 0,33 | Hauteur au garrot +30 cm |  | 35–55 kg | 0,33 | Hauteur au garrot +50 cm |
 | plus de 60 kg | 0,40 | Hauteur au garrot +30 cm |  | plus de 55 kg | 0,50 | Hauteur au garrot +50 cm |
-| Espace minimal requis pour le transport de moutons non tondus |  |  |  | Espace minimal requis pour le transport d'équidés |  |  |
+| Espace minimal requis pour le transport de moutons non tondus |  |  |  | Espace minimal requis pour le transport d’équidés |  |  |
 | Poids<br>kg | Surface par animal<br>m<sup>2</sup> | Hauteur minimale du compartiment<br>cm |  |  | Surface par animal<br>m<sup>2</sup> | Hauteur minimale du compartiment<br>cm |
 | moins de 30 kg | 0,20 | Hauteur au garrot +20 cm |  | Poulains | 0,85 | Hauteur au garrot +40 cm |
 | 30–45 kg | 0,25 | Hauteur au garrot +25 cm |  | Équidés légers | 1,40 | Hauteur au garrot +40 cm |
@@ -4024,11 +4060,11 @@ Les délais transitoires mentionnés dans la colonne C s’appliquent aux articl
 
 | Chiffre | A | B | C | D | E |
 |---|---|---|---|---|---|
-|  | Article | Objet de la disposition comportant un délai transitoire | Délai transitoire à compter de la date de l’entrée en vigueur | Champ d’application de la disposition transitoire | Conditions à remplir durant le délai transitoire |
+|  | Article | Objet de la disposition comportant <br>un délai transitoire | Délai transitoire à compter <br>de la date de l’entrée en vigueur | Champ d’application <br>de la disposition transitoire | Conditions à remplir durant <br>le délai transitoire |
 | 1 | Art. 26, al. 1 | Interdiction d’utiliser des méthodes de reproduction pour remédier à une carence de reproduction naturelle | 5 ans |  |  |
 | 2 | Art. 27 | Méthodes de reproduction artificielles appliquées par des spécialistes | 5 ans |  |  |
 | 3 | Art. 31, al. 1 | Formation agricole pour plus de 10 unités de gros bétail de rente | 5 ans |  |  |
-| 4 | Art. 31, al. 4 | Attestation de compétences pour moins de 10 unités de gros bétail de bovins, de porcs, de moutons, de chèvres, d' équidés, de lamas, d’alpagas, de lapins ou de volaille | 5 ans |  |  |
+| 4 | Art. 31, al. 4 | Attestation de compétences pour moins de 10 unités de gros bétail de bovins, de porcs, de moutons, de chèvres, d’ équidés, de lamas, d’alpagas, de lapins ou de volaille | 5 ans |  |  |
 | 5 | Art. 31, al. 5 | Attestation de compétences en cas de détention de plus de 11 équidés | 5 ans |  |  |
 | 6 | Art. 32 en relation avec Art. 224 | La castration sans anesthésie des porcelets mâles | jusqu’au 31.12.2009 | [tab] | [tab] |
 | 7 | Art. 35, al. 3 | Interdiction des nouvelles couches avec dresse-vaches | 5 ans |  |  |
@@ -4052,7 +4088,7 @@ Les délais transitoires mentionnés dans la colonne C s’appliquent aux articl
 | 25 | Art. 59, al. 3 | Assurer la possibilité de contacts sociaux aux équidés | 5 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 |  |
 | 26 | Art. 61, al. 2, en relation avec l’annexe 1, tableau 7 | Aires de sorties pour les sorties des équidés | 5 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 |  |
 | 27 | Art. 61, al. 4 | Sorties pour les juments d’élevage avec leur poulain, les jeunes chevaux et les chevaux non utilisés | 5 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 |  |
-| 28 | Art. 61, al. 5 | Sorties pour les équidés utilisés | 5 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 | L’autorité cantonale peut sur demande du détenteur d'équidés prolonger le délai transitoire jusqu’au 1<sup>er</sup> septembre 2023 pour les exploitations professionnelles existant le 1<sup>er</sup> juillet 2001:1. si on ne peut aménager la surface de sorties nécessaire en raison d’un manque de place,2. si les équidés sont utilisés en général tous les jours,3. si l’exploitation compte plus de 10 équidés et 4. si les autres conditions de l’ordonnance sur la protection des animaux sont remplies. |
+| 28 | Art. 61, al. 5 | Sorties pour les équidés utilisés | 5 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 | L’autorité cantonale peut sur demande du détenteur d’équidés prolonger le délai transitoire jusqu’au 1<sup>er</sup> septembre 2023 pour les exploitations professionnelles existant le 1<sup>er</sup> juillet 2001:1. si on ne peut aménager la surface de sorties nécessaire en raison d’un manque de place,2. si les équidés sont utilisés en général tous les jours,3. si l’exploitation compte plus de 10 équidés et 4. si les autres conditions de l’ordonnance sur la protection des animaux sont remplies. |
 | 29 | Art. 63 | Interdiction de l’utilisation de fil de fer barbelé | 2 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 |  |
 | 30 | Art. 66, al. 2 | Litière sur 20 % de la surface sur laquelle la volaille domestique peut se déplacer | 2 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 |  |
 | 31 | Art. 66, al. 3, let. c | Perchoirs surélevés pour les poules d’élevage, les pondeuses et les parents des poules ainsi que pour les pintades et les pigeons domestiques | 2 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 |  |
@@ -4073,7 +4109,7 @@ Les délais transitoires mentionnés dans la colonne C s’appliquent aux articl
 | 46 | Art. 203, al. 2 | Reconnaissance des cours pour formateurs | 2 ans | Formation des détenteurs de chiens |  |
 | 47 | Art. 205, let. c | Document attestant qu’un contrôle externe de la qualité de l’institut de formation a été effectué | 2 ans | Formation des détenteurs de chiens |  |
 | 48 | Annexe 1, tableau 1, ch. 1 et 32 | Dimensions (longueur et largeur) pour les jeunes animaux détenus à l’attache et pour les vaches détenues à l’attache ou en groupe | 5 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 dont les couches ou box de repos présentent des dimensions inférieures aux dimensions ci-contre: | Jeunes animaux de 301 à 400 kg – sur couche courte: largeur de 90 cm et longueur de 145 cm Jeunes animaux de plus de 400 kg – sur couche courte: largeur de 100 cm et longueur de 155 cm Vaches ayant une hauteur au garrot de plus de 130 cm – sur couche courte: largeur de plus de 165 cm– sur couche moyenne: largeur de 110 cm et longueur de 200 cm– box de repos adossés à la paroi: largeur de 120 cm et longueur de 240 cm – box de repos opposés: largeur de 120 cm et longueur de 220 cm |
-| 49 | Annexe 1, tableau 3, ch. 21 | Dimensions des logettes pour les truies | 5 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 | Au maximum un tiers des logettes peut avoir les dimensions de 55 cm x 170 cm. |
+| 49 | Annexe 1, tableau 3, ch. 21 | Dimensions des logettes pour les truies | 5 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 | Au maximum un tiers des logettes peut avoir les dimensions de 55 cm × 170 cm. |
 | 50 | Annexe 1, tableau 3, ch. 31 et note 7 | Surface pour les verrats (longueur du côté du box) | 5 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 |  |
 | 51 | Annexe 1, tableau 4, ch. 21 et 22 | Largeur de la place à la mangeoire et surface des box pour les moutons | 10 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 | 1. Concernant les box existant le 1<sup>er</sup> septembre 2008 dans les stabulations libres, la surface des box sur laquelle les animaux peuvent se déplacer doit être, par animal, de 0,5 m<sup>2</sup> pour les agneaux à l’engrais de 25 à 50 kg, de 0,7 m<sup>2</sup> pour les moutons âgés d’un an de 50 à 60 kg, de 1,0 m<sup>2</sup> pour les brebis de 60 à 70 kg sans agneaux de 1,5 m<sup>2</sup> pour les brebis de 60 à 70 kg avec agneaux et de 1,5 m<sup>2</sup> pour les béliers de plus de 70 kg.2. Pour les box existant le 1<sup>er</sup> septembre 2008, dans les stabulations libres, la largeur de la place à la mangeoire pour les agneaux à l’engrais doit être de 20 cm pour les agneaux à l’engrais de 25 à 50 kg, de 30 cm pour les moutons âgés d’un an de 50 à 60 kg, de 40 cm pour les brebis de 60 à 70 kg sans agneaux et de 60 cm pour les brebis de 60 à 70 kg avec agneaux, et de 50 cm pour les béliers de plus de 70 kg. Pour les mangeoires circulaires, la largeur peut être diminuée de 40 %. |
 | 52 | Annexe 1, tableau 5, ch. 21, 32 et 33 | Surface des box et des compartiments, nombre de places à la mangeoire pour les chèvres | 10 ans | Unités d’élevage existant le 1<sup>er</sup> septembre 2008 | 1. Concernant les box individuels existant le 1<sup>er</sup> septembre 2008, la surface du box doit être, par animal, de 2,5 m<sup>2</sup> pour les chèvres de plus de 12 mois et de 3,0 m<sup>2</sup> pour les boucs.2. Pour les compartiments existant le 1<sup>er</sup> septembre 2008, la surface du compartiment dans les stabulations libres doit être, par animal, de 0,4 m<sup>2</sup> pour les cabris âgés de moins de 3 mois, de 0,9 m<sup>2</sup> pour les jeunes cabris de moins de 12 mois, de 1,0 m<sup>2</sup> pour les chèvres de plus de 12 mois et de 1,5 m<sup>2</sup> pour les boucs. Au moins 80 % de cette surface doivent être constitués d’une aire de repos.3. Chaque animal doit disposer d’au moins une place à la mangeoire. |
@@ -4096,13 +4132,13 @@ Annexe 6
 
 I
 
-L’ordonnance du 27 mai 1981 sur la protection des animaux[^282] est abrogée.
+L’ordonnance du 27 mai 1981 sur la protection des animaux[^281] est abrogée.
 
 II
 
 Les ordonnances ci-après sont modifiées comme suit:
 
-…[^283]
+…[^282]
 
 [^1]: RS 455
 [^2]: RS 814.91
@@ -4174,7 +4210,7 @@ Les ordonnances ci-après sont modifiées comme suit:
 [^68]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3709).
 [^69]: Erratum du 9 avr. 2015 (RO 2015 1023).
 [^70]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
-[^71]: Abrogé par le ch. I de l’O du 23 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4871)
+[^71]: Abrogé par le ch. I de l’O du 23 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4871).
 [^72]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3709).
 [^73]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4245).
 [^74]: Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3709).
@@ -4192,7 +4228,7 @@ Les ordonnances ci-après sont modifiées comme suit:
 [^86]: RS 922.01
 [^87]: Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3709).
 [^88]: RS 916.408
-[^89]: Introduit par l’annexe 3 ch. II 2 de l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO 2014 1691).
+[^89]: Introduit par l’annexe 3 ch. II 2 de l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public (RO 2014 1691). Nouvelle teneur selon l’annexe 4 ch. II 1 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
 [^90]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
 [^91]: Nouvelle teneur selon le ch. I 6.4 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
 [^92]: Nouvelle teneur selon le ch. I 6.4 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
@@ -4308,7 +4344,7 @@ Les ordonnances ci-après sont modifiées comme suit:
 [^202]: Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
 [^203]: Abrogés par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 573).
 [^204]: Anciennement Section 4.
-[^205]: [RO 2005 5493, 2006 4807 4809, 2007 561 annexe 2 ch. 2 2711 ch. II 1, 2008 5169, 2011 2699 annexe 8 ch. II 2 5453 annexe 2 ch. II 2, 2013 3041 ch. I 8, 2014 1691 annexe 3 ch. II 6, 2015 3629 5201 annexe ch. II 3. RO 2017 411 art. 62]. Voir actuellement l’O du 16 déc. 2016 (RS 817.190).
+[^205]: [RO 2005 5493; 2006 4807, 4809; 2007 561 annexe 2 ch. 2, 2711 ch. II 1; 2008 5169; 2011 2699 annexe 8 ch. II 2, 5453 annexe 2 ch. II 2; 2013 3041 ch. I 8; 2014 1691 annexe 3 ch. II 6; 2015 3629, 5201 annexe ch. II 3. RO 2017 411 art. 62]. Voir actuellement l’O du 16 déc. 2016 (RS 817.190).
 [^206]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
 [^207]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
 [^208]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
@@ -4355,35 +4391,34 @@ Les ordonnances ci-après sont modifiées comme suit:
 [^249]: Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3709).
 [^250]: Introduite par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
 [^251]: Erratum du 14 juil. 2020 (RO 2020 2905).
-[^252]: RS 916.408
-[^253]: Nouvelle teneur selon l’annexe 3 ch. II 2 de l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO 2014 1691).
-[^254]: Abrogés par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 573).
-[^255]: Introduit par le ch. I de l’O du 23 oct. 2013 (RO 2013 3709). Abrogé par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 573).
-[^256]: Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
-[^257]: RS 916.402
-[^258]: Nouvelle teneur selon l’annexe 2 ch. II 2 de l’O du 16 nov. 2011 (Formation dans le secteur vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
-[^259]: Introduit par l’art. 26 de l’O du 29 oct. 2008 concernant le système d’information du Service vétérinaire public (RO 2008 5589). Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3709).
-[^260]: Nouvelle teneur selon l’annexe 3 ch. II 2 de l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO 2014 1691).
-[^261]: Introduit par le ch. I de l’O du 20 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5001).
-[^262]: Nouvelle teneur selon l’annexe 2 ch. 1 de l’O du 26 oct. 2011 sur la coordination des contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
-[^263]: RS 817.032
-[^264]: Nouvelle teneur selon l’annexe 4 ch. 2 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
-[^265]: Abrogés par l’annexe 4 ch. 2 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, avec effet au 1er juil. 2020 (RO 2020 2441).
-[^266]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3709).
+[^252]: Nouvelle teneur selon l’annexe 4 ch. II 1 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
+[^253]: Abrogés par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 573).
+[^254]: Introduit par le ch. I de l’O du 23 oct. 2013 (RO 2013 3709). Abrogé par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 573).
+[^255]: Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
+[^256]: RS 916.402
+[^257]: Nouvelle teneur selon l’annexe 2 ch. II 2 de l’O du 16 nov. 2011 (Formation dans le secteur vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
+[^258]: Introduit par l’art. 26 de l’O du 29 oct. 2008 concernant le système d’information du Service vétérinaire public (RO 2008 5589). Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3709).
+[^259]: Nouvelle teneur selon l’annexe 3 ch. II 2 de l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO 2014 1691).
+[^260]: Introduit par le ch. I de l’O du 20 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5001).
+[^261]: Nouvelle teneur selon l’annexe 2 ch. 1 de l’O du 26 oct. 2011 sur la coordination des contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
+[^262]: RS 817.032
+[^263]: Nouvelle teneur selon l’annexe 4 ch. 2 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
+[^264]: Abrogés par l’annexe 4 ch. 2 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, avec effet au 1er juil. 2020 (RO 2020 2441).
+[^265]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3709).
+[^266]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
 [^267]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
-[^268]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
-[^269]: RO 2001 2063
-[^270]: Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009 (RO 2009 565).
-[^271]: Abrogé par le ch. I de l’O du 23 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4871)
-[^272]: Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3709).
-[^273]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
-[^274]: Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
-[^275]: Erratum du 27 déc. 2013 (RO 2013 5575).
-[^276]: Varanus albigularis, V. exanthematicus, V. giganteus, V. gouldii, V. griseus, V. nesterovi. V. panoptes, V. rosenbergi, V. spenceri, V. varius, V. yemenensis.
-[^277]: Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, V. indicus, V. jobiensis, V. juxtindicus, V. macraei, V. melinus, V. obor, V. rudicollis, V. salvadorii, V. spinulosus, V. yuwonoi.
-[^278]: Varanus bangonorum,V. cumingi, V. dalubhasa, V. marmoratus, V. niloticus, V. nuchalis, V. ornatus, V. palawanensis, V. rasmusseni, V. salvator, V. togianus.
-[^279]: Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
-[^280]: Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
-[^281]: Alligator spp., Caiman spp., Crocodylus spp., Gavialis spp., Mecistops spp., Melanosuchus spp., Osteolaemus spp., Paleosuchus spp., Tomistoma spp.
-[^282]: [RO 1981 572, 1986 1408, 1991 2349, 1996 208 art. 2 let. c, 1997 1121, 1998 2303, 2001 1337 annexe ch. 1 2063, 2006 1427 5217 annexe ch. 2, 2007 1847 annexe 3 ch. 1]
-[^283]: Les mod. peuvent être consultées au RO 2008 2985.
+[^268]: RO 2001 2063
+[^269]: Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009 (RO 2009 565).
+[^270]: Abrogé par le ch. I de l’O du 23 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4871)
+[^271]: Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3709).
+[^272]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
+[^273]: Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 573).
+[^274]: Erratum du 27 déc. 2013 (RO 2013 5575).
+[^275]: Varanus albigularis, V. exanthematicus, V. giganteus, V. gouldii, V. griseus, V. nesterovi. V. panoptes, V. rosenbergi, V. spenceri, V. varius, V. yemenensis.
+[^276]: Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, V. indicus, V. jobiensis, V. juxtindicus, V. macraei, V. melinus, V. obor, V. rudicollis, V. salvadorii, V. spinulosus, V. yuwonoi.
+[^277]: Varanus bangonorum,V. cumingi, V. dalubhasa, V. marmoratus, V. niloticus, V. nuchalis, V. ornatus, V. palawanensis, V. rasmusseni, V. salvator, V. togianus.
+[^278]: Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
+[^279]: Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
+[^280]: Alligator spp., Caiman spp., Crocodylus spp., Gavialis spp., Mecistops spp., Melanosuchus spp., Osteolaemus spp., Paleosuchus spp., Tomistoma spp.
+[^281]: [RO 1981 572, 1986 1408, 1991 2349, 1996 208 art. 2 let. c, 1997 1121, 1998 2303, 2001 1337 annexe ch. 1 2063, 2006 1427 5217 annexe ch. 2, 2007 1847 annexe 3 ch. 1]
+[^282]: Les mod. peuvent être consultées au RO 2008 2985.
