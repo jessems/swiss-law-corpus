@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.820"
 title: "Verordnung über die Referenzdatenbank der natürlichen Personen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206284/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/244902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33339"
 format: "pdf"
 ---
@@ -15,13 +15,12 @@ Verordnung
 über die Referenzdatenbank der natürlichen
 Personen
 (VRDB-NP)
-vom 03.02.2021 (Stand 01.01.2021)
+vom 03.02.2021 (Stand 01.06.2022)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
 eingesehen das Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister vom 23. Juni 2006 (Registerharmonisierungsgesetz, RHG);
-eingesehen das Gesetz über die Referenzdatenbanken und die Harmonisierung des Personenregisters, des Betriebs- und Unternehmensregisters
-sowie des Gebäude- und Wohnungsregisters vom 12. September 2019
+eingesehen das Gesetz über die Referenzdatenbanken und die Harmonisierung des Personenregisters, des Betriebs- und Unternehmensregisters sowie des Gebäude- und Wohnungsregisters vom 12. September 2019
 (GRDB);
 eingesehen die allgemeine Ausführungsverordnung zum Gesetz über die
 Referenzdatenbanken und die Harmonisierung der Register vom 3. Februar
@@ -34,9 +33,8 @@ Art. 1
 
 Zweck und Geltungsbereich
 
-Die vorliegende Verordnung enthält die Ausführungsbestimmungen zur
-Referenzdatenbank Natürliche Personen (nachfolgend: RDB-NP) gemäss
-Gesetz über die Referenzdatenbanken und die Harmonisierung der Personen-, Betriebs-, Unternehmens-, Gebäude- und Wohnungsregister (GRDB).
+Die vorliegende Verordnung enthält die Ausführungsbestimmungen zur Referenzdatenbank Natürliche Personen (nachfolgend: RDB-NP) gemäss Gesetz über die Referenzdatenbanken und die Harmonisierung der Personen-,
+Betriebs-, Unternehmens-, Gebäude- und Wohnungsregister (GRDB).
 1
 
 2
@@ -66,7 +64,9 @@ Art. 2
 Begriffserläuterungen
 
 Im Sinne der vorliegenden Verordnung versteht man unter «rechtmässigem systematischem Benutzer»: der von der Zentralen Ausgleichsstelle
-(nachfolgend: ZAS) erteilte Status, mit dem die Berechtigung des Benutzers anerkennt wird, die AHV-Nummer (nachfolgend: AHVN13) in Anwendung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung
+(nachfolgend: ZAS) erteilte Status, mit dem die Berechtigung des Benutzers
+anerkennt wird, die AHV-Nummer (nachfolgend: AHVN13) in Anwendung
+des Bundesgesetzes über die Alters- und Hinterlassenenversicherung
 (AHVG) zu nutzen.
 1
 
@@ -112,14 +112,13 @@ b)
 2
 
 Daten mit dem Status “aktiv“ sind in der RDB-NP verfügbar;
-Daten mit dem Status “inaktiv“ werden 10 Jahre lang aufbewahrt;
-nach Ablauf dieser Frist wird ihre Vernichtung in einem Protokoll dokumentiert.
+Daten mit dem Status “inaktiv“ werden 10 Jahre lang aufbewahrt; nach
+Ablauf dieser Frist wird ihre Vernichtung in einem Protokoll dokumentiert.
 
 Die Änderungshistorie von Personendaten wird nicht aufbewahrt.
 
 172.820
-Die Daten der Protokollierung werden 6 Monate lang aufbewahrt; nach
-Ablauf dieser Frist wird ihre Vernichtung in einem Protokoll dokumentiert.
+Die Daten der Protokollierung werden 6 Monate lang aufbewahrt; nach Ablauf dieser Frist wird ihre Vernichtung in einem Protokoll dokumentiert.
 3
 
 Vorbehalten bleiben die datenschutzrechtlichen Bestimmungen in Zusammenhang mit den Rechten der Personen an ihren eigenen Daten.
@@ -153,6 +152,15 @@ In Anhang 2 sind die aktiven Quelldatenbanken sowie die Verantwortlichen
 oder Halter der verknüpften Register aufgeführt.
 2
 
+Art. 5a *
+
+Zertifizierung
+
+Gemäss Artikel 10a AVGRDB müssen die Anwendungen der Gemeinden
+zur Übertragung der von der RDN-NP verwendeten Daten von natürlichen
+Personen zertifiziert sein
+1
+
 4 Verwaltung der Zugänge
 Art. 6
 
@@ -173,9 +181,9 @@ Art. 7
 
 Vertraulichkeit der Daten
 
-Die Dienststellen der Verwaltung, Personen oder andere, die einen Zugang zum kantonalen Informatikportal des Einwohnerregisters erhalten haben, sowie Gemeinden dürfen von der AHVN13 Kenntnis haben und sie
-systematisch und ausschliesslich für die Erfüllung ihrer Aufgaben gemäss
-AHVG nutzen, sofern die Bedingungen des kantonalen und eidgenössischen Rechts erfüllt sind.
+Die Dienststellen der Verwaltung, Personen oder andere, die einen Zugang
+zum kantonalen Informatikportal des Einwohnerregisters erhalten haben, sowie Gemeinden dürfen von der AHVN13 Kenntnis haben und sie systematisch und ausschliesslich für die Erfüllung ihrer Aufgaben gemäss AHVG nutzen, sofern die Bedingungen des kantonalen und eidgenössischen Rechts
+erfüllt sind.
 1
 
 Die Benutzer müssen die Daten der RDB-NP vertraulich und unter Einhaltung des Amtsgeheimnisses behandeln.
@@ -188,13 +196,13 @@ Art. 8
 Der verschlüsselte Datenaustausch zwischen der Gemeinde und dem
 Kanton erfolgt über das System sedex (secure data exchange), das vom
 Bund für den sicheren Datenaustausch eingerichtet worden ist. Das
-Einwohnerregister der Gemeinde muss mit einem sedex-Adapter verbunden sein.
+Einwohnerregister der Gemeinde muss mit einem sedex-Adapter verbunden
+sein.
 1
 
-Für den Aufbau und die Nachführung der RDB-NP muss die Gemeinde
-die im obigem Artikel 3 aufgeführten Daten übermitteln. Die Häufigkeit der
-Datenübermittlung ergibt sich aus den Anforderungen an die Qualität der
-Daten auf der Plattform.
+Für den Aufbau und die Nachführung der RDB-NP muss die Gemeinde die
+im obigem Artikel 3 aufgeführten Daten übermitteln. Die Häufigkeit der Datenübermittlung ergibt sich aus den Anforderungen an die Qualität der Daten
+auf der Plattform.
 2
 
 Die kommunalen Einwohnerregister liefern die in Anhang 3 aufgelisteten
@@ -221,18 +229,23 @@ der geltenden Gesetzgebung verwiesen wird.
 Änderungstabelle - Nach Beschluss
 Beschluss
 03.02.2021
+18.05.2022
 
 Inkrafttreten
 01.01.2021
+01.06.2022
 
 Element
 Erlass
+Art. 5a
 
 Änderung
 Erstfassung
+eingefügt
 
 Quelle Publikation
 RO/AGS 2021-013
+RO/AGS 2022-036
 
 5
 
@@ -241,20 +254,25 @@ RO/AGS 2021-013
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 5a
 
 6
 
 Beschluss
 03.02.2021
+18.05.2022
 
 Inkrafttreten
 01.01.2021
+01.06.2022
 
 Änderung
 Erstfassung
+eingefügt
 
 Quelle Publikation
 RO/AGS 2021-013
+RO/AGS 2022-036
 
 172.820-A1
 
