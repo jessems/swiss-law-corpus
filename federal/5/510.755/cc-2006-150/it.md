@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/150"
 title: "Ordinanza del 1° marzo 2006 sulla navigazione militare (ONM)"
 short: "ONM"
 lang: "it"
-version: "2016-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/150/20160215/it/xml/fedlex-data-admin-ch-eli-cc-2006-150-20160215-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/150/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2006-150-20220601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sulla navigazione militare
 
 (ONM)
 
-del 1° marzo 2006 (Stato 15 febbraio 2016)
+del 1° marzo 2006 (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 27 capoverso 4 e 56 capoverso 1 della legge federale del <br>3 ottobre 1975[^1] sulla navigazione interna (LNI);<br>visto l’articolo 150 capoverso 1 della legge militare del 3 febbraio 1995[^2],
+visti gli articoli 27 capoverso 4 e 56 capoverso 2<sup>bis</sup> della legge federale <br>del 3 ottobre 1975[^1] sulla navigazione interna (LNI); <br>visto l’articolo 150 capoverso 1 della legge militare del 3 febbraio 1995[^2],[^3]
 
 ordina:
 
@@ -32,7 +32,7 @@ La presente ordinanza disciplina, per la navigazione militare, le deroghe a norm
 
 ###### Art. 2 Campo d’applicazione
 
-<sup>1</sup> La presente ordinanza è applicabile all’impiego di natanti militari, veicoli anfibi militari e altri mezzi militari anfibi e d’immersione nell’ambito di attività militari di servizio, attività premilitari e attività militari fuori del servizio sulle acque pubbliche entro i confini nazionali o nel settore attribuito alla Svizzera.
+<sup>1</sup> La presente ordinanza è applicabile all’impiego di natanti militari, veicoli anfibi militari e altri mezzi militari anfibi e d’immersione nell’ambito di attività militari di servizio, attività premilitari e attività militari fuori del servizio sulle acque svizzere, comprese quelle confinarie.[^4]
 
 <sup>2</sup> Del rimanente sono applicabili le prescrizioni in materia di navigazione civile.
 
@@ -40,9 +40,9 @@ La presente ordinanza disciplina, per la navigazione militare, le deroghe a norm
 
 Nella presente ordinanza sono utilizzate le definizioni seguenti:
 
-- a.[^3] natanti militari: natanti acquistati, noleggiati, presi in leasing, presi in prestito o requisiti per l’esercito;
-- b. conduttori di natanti militari: titolari di una licenza[^4] di condurre natanti militare utilizzata in relazione con un’attività militare di servizio o con una attività militare fuori del servizio;
-- c.[^5] licenza di condurre natanti civile: licenza di condurre natanti cantonale o federale.
+- a.[^5] natanti militari: natanti acquistati, noleggiati, presi in leasing, presi in prestito o requisiti per l’esercito;
+- b. conduttori di natanti militari: titolari di una licenza[^6] di condurre natanti militare utilizzata in relazione con un’attività militare di servizio o con una attività militare fuori del servizio;
+- c.[^7] licenza di condurre natanti civile: licenza di condurre natanti cantonale o federale.
 
 ###### Art. 4 Competenze
 
@@ -52,17 +52,17 @@ L’Ufficio della circolazione e della navigazione dell’esercito (UCNEs) è co
 
 - a. la sorveglianza dell’applicazione della presente ordinanza in seno al Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS)
 - b. l’approvazione del tipo, l’ammissione e l’ispezione periodica dei natanti militari;
-- c.[^6] l’ammissione dei conduttori di natanti militari e dei periti d’esame militari;
-- d.[^7] il rilascio e la revoca della licenza di navigazione militare, della licenza di condurre natanti militare e della licenza di perito d’esame militare;
+- c.[^8] l’ammissione dei conduttori di natanti militari e dei periti d’esame militari;
+- d.[^9] il rilascio e la revoca della licenza di navigazione militare, della licenza di condurre natanti militare e della licenza di perito d’esame militare;
 - e. la rappresentanza del DDPS, in quanto ufficio della navigazione, in seno all’Associazione dei servizi cantonali della navigazione e presso l’Ufficio federale dei trasporti (UFT);
-- f.[^8] il rilascio dei brevetti e delle autorizzazioni per la navigazione a mezzo radar ufficiali.
+- f.[^10] il rilascio dei brevetti e delle autorizzazioni per la navigazione a mezzo radar ufficiali.
 
 <sup>2</sup>
 
-La Formazione d’addestramento del genio/del salvataggio è competente per:
+La Formazione d’addestramento del genio/del salvataggio/NBC è competente per:[^11]
 
 - a. l’istruzione e il perfezionamento dei conduttori di natanti militari;
-- b.[^9] la messa a disposizione del personale specializzato e dei periti d’esame necessari all’istruzione e agli esami, conformemente alle direttive dell’UCNEs;
+- b.[^12] la messa a disposizione del personale specializzato e dei periti d’esame necessari all’istruzione e agli esami, conformemente alle direttive dell’UCNEs;
 - c. la consulenza specialistica e il controllo nell’ambito delle attività premilitari e delle attività militari fuori del servizio.
 
 <sup>3</sup>
@@ -81,7 +81,7 @@ Armasuisse è competente per:
 
 <sup>5</sup> Il comandante di truppa responsabile assicura l’applicazione della presente ordinanza e delle prescrizioni civili nell’ambito delle attività militari di servizio.
 
-<sup>5bis</sup> La Formazione d’addestramento responsabile garantisce l’applicazione della presente ordinanza e delle prescrizioni civili nell’ambito delle attività premilitari e delle attività militari fuori del servizio.[^10]
+<sup>5bis</sup> La Formazione d’addestramento responsabile garantisce l’applicazione della presente ordinanza e delle prescrizioni civili nell’ambito delle attività premilitari e delle attività militari fuori del servizio.[^13]
 
 <sup>6</sup>
 
@@ -104,22 +104,22 @@ La costruzione e l’equipaggiamento dei natanti militari possono derogare alle 
 
 Non devono essere immatricolati:
 
-- a. le chiatte da traghetto[^11];
+- a. le chiatte da traghetto[^14];
 - b. le parti di ponti semoventi;
 - c. i battipalo su piattaforme galleggianti;
-- d.[^12] i veicoli galleggianti a motore atti a trainare una o più persone, attrezzate con apparecchi da immersione, sotto la superficie dell’acqua (scooter da immersione).
+- d.[^15] i veicoli galleggianti a motore atti a trainare una o più persone, attrezzate con apparecchi da immersione, sotto la superficie dell’acqua (scooter da immersione).
 
 ###### Art. 7 Licenza
 
 <sup>1</sup> L’UCNEs può, per motivi logistici, rinunciare a iscrivere il numero del motore sulla licenza di navigazione.
 
-<sup>1bis</sup> Le barche da traghetto sono impiegate senza licenza di navigazione. Le loro licenze di navigazione sono conservate presso il Centro logistico dell’esercito competente.[^13]
+<sup>1bis</sup> Le barche da traghetto sono impiegate senza licenza di navigazione. Le loro licenze di navigazione sono conservate presso il Centro logistico dell’esercito competente.[^16]
 
 <sup>2</sup> Il carico ammissibile dei natanti militari è stabilito come carico utile o come numero di persone autorizzato. Una persona, compreso l’equipaggiamento, è equiparata a un carico utile di 100 kg.
 
-###### Art. 8 Fanali[^14] di bordo
+###### Art. 8 Fanali[^17] di bordo
 
-<sup>1</sup> I natanti militari portano fanali per la navigazione, fanali d’ingombro e fanali a luce intermittente o, come minimo, un fanale chiaro visibile per tutto l’orizzonte. I fanali non devono essere fissati in maniera permanente.[^15]
+<sup>1</sup> I natanti militari portano fanali per la navigazione, fanali d’ingombro e fanali a luce intermittente o, come minimo, un fanale chiaro visibile per tutto l’orizzonte. I fanali non devono essere fissati in maniera permanente.[^18]
 
 <sup>2</sup> Il capoverso 1 è applicabile anche alle chiatte da traghetto, alle parti di ponti semoventi e agli oggetti galleggianti analoghi.
 
@@ -131,37 +131,37 @@ Non devono essere immatricolati:
 
 I civili non possono essere presi a bordo di natanti militari. Sono eccettuati i civili che:
 
-- a. partecipano a un’esercitazione militare, a un’attività di servizio della truppa o a manifestazioni militari fuori del servizio;
-- b. devono essere trasportati come visitatori in occasione di esercitazioni militari, giornate delle porte aperte, consegne di bandiere o stendardi, cerimonie di promozione o durante manifestazioni militari fuori del servizio;
-- c. partecipano a visite militari organizzate o devono essere trasportati nel quadro di impieghi della truppa autorizzati secondo l’ordinanza del 21 agosto 2013[^16] concernente l’appoggio a favore di attività civili o attività fuori del servizio mediante mezzi militari;
+- a.[^19] partecipano a un’esercitazione militare, a un’attività di servizio della truppa o a manifestazioni premilitari o a manifestazioni militari fuori del servizio;
+- b.[^20] devono essere trasportati come visitatori in occasione di esercitazioni militari, giornate delle porte aperte, consegne di bandiere o stendardi, cerimonie di promozione o a manifestazioni premilitari o a manifestazioni militari fuori del servizio;
+- c. partecipano a visite militari organizzate o devono essere trasportati nel quadro di impieghi della truppa autorizzati secondo l’ordinanza del 21 agosto 2013[^21] concernente l’appoggio a favore di attività civili o attività fuori del servizio mediante mezzi militari;
 - d. devono essere presi a bordo per altre ragioni di servizio o di ordine militare;
-- e. sono presi a bordo in casi d’emergenza o per prestare soccorso.[^17]
+- e. sono presi a bordo in casi d’emergenza o per prestare soccorso.[^22]
 
 # Sezione 3: Condotta di natanti militari
 
 ###### Art. 10 Istruzione
 
-<sup>1</sup> I militari e i giovani pontonieri previsti per condurre natanti militari sono istruiti come conduttori di natanti militari in scuole e corsi militari, rispettivamente in corsi nell’ambito delle attività premilitari.
+<sup>1</sup> I militari e i partecipanti ai corsi per pontonieri previsti per condurre natanti militari sono istruiti come conduttori di natanti militari in scuole e corsi militari, rispettivamente in corsi nell’ambito delle attività premilitari.[^23]
 
 <sup>2</sup> Le lezioni di guida sono impartite da personale specializzato e possono aver luogo, in parte, collettivamente.
 
 ###### Art. 11 Esami
 
-<sup>1</sup> Gli esami di conduttore militari sono eseguiti da periti d’esame militari.[^18]
+<sup>1</sup> Gli esami di conduttore militari sono eseguiti da periti d’esame militari.[^24]
 
 <sup>2</sup> Per gli esami è applicabile il regolamento per gli esami civili. Nell’esame sono integrate questioni tecniche particolari concernenti i natanti militari.
 
-###### Art. 12[^19] Licenza
+###### Art. 12[^25] Licenza
 
 <sup>1</sup> Chi conduce natanti militari durante il servizio militare o nel quadro di un’attività militare fuori del servizio deve essere titolare di una licenza di condurre natanti militare.
 
-<sup>2</sup> I militari ricevono la licenza di condurre natanti militare se hanno superato l’esame e adempiono le condizioni fisiche, psichiche e militari per condurre in modo sicuro un natante.
+<sup>2</sup> I militari e coloro che assolvono i corsi per pontonieri ricevono la licenza di condurre natanti militare se hanno superato l’esame e adempiono le condizioni fisiche, psichiche e militari per condurre in modo sicuro un natante.[^26]
 
-<sup>3</sup> Il personale militare e gli insegnanti specialisti non necessitano di alcuna licenza di condurre natanti militare quando, in servizio militare o nel quadro di attività militari fuori del servizio, conducono natanti militari con una licenza di condurre natanti civile della categoria corrispondente.
+<sup>3</sup> Il personale militare e gli insegnanti specialisti non necessitano di alcuna licenza di condurre natanti militare quando, in servizio militare, durante la loro attività professionale o nel quadro di attività militari fuori del servizio, conducono natanti militari con una licenza di condurre natanti federale della categoria corrispondente.[^27]
 
 <sup>4</sup> Coloro ai quali è stato revocata la licenza di condurre natanti civile non sono autorizzati a condurre natanti durante il servizio militare o nel quadro di un’attività militare fuori del servizio.
 
-<sup>5</sup> Nel caso di agenti di polizia, per le rispettive attività di servizio è sufficiente la licenza di condurre cantonale della categoria corrispondente. La licenza di condurre militare è rilasciata per cinque anni dal comando della Formazione d’addestramento del genio/del salvataggio una volta conclusa l’istruzione complementare.
+<sup>5</sup> Gli agenti di polizia, i pompieri e il personale dei servizi sanitari non necessitano di una licenza di condurre natanti militare se durante la loro attività professionale conducono natanti militari con una licenza di condurre natanti cantonale della categoria corrispondente. La licenza di condurre natanti militare è rilasciata loro, per una durata massima di cinque anni, dal comando della Formazione d’addestramento del genio/del salvataggio/NBC una volta conclusa l’istruzione complementare.[^28]
 
 ###### Art. 13 Categorie
 
@@ -173,9 +173,9 @@ I civili non possono essere presi a bordo di natanti militari. Sono eccettuati i
 | c. categoria III: | natanti di una lunghezza superiore a 15 metri con motori entrobordo; |
 | d. categoria IV: | chiatte da traghetto del genio; |
 | e. categoria V: | natanti di costruzione particolare. |
-| f.[^20] ... |  |
+| f.[^29] ... |  |
 
-<sup>1bis</sup> Per condurre natanti dotati di impianti di navigazione a mezzo radar è necessario un brevetto radar ufficiale. Tale brevetto viene rilasciato quale categoria supplementare di licenza VI.[^21]
+<sup>1bis</sup> Per condurre natanti dotati di impianti di navigazione a mezzo radar è necessario un brevetto radar ufficiale. Tale brevetto viene rilasciato quale categoria supplementare di licenza VI.[^30]
 
 <sup>2</sup> L’UCNEs può suddividere le categorie ed estendere o limitare l’autorizzazione di condurre a determinati tipi di natanti.
 
@@ -188,21 +188,45 @@ I civili non possono essere presi a bordo di natanti militari. Sono eccettuati i
 Revoca al militare la licenza di condurre natanti militare se:
 
 - a. sussiste un motivo di revoca secondo gli articoli 19–21 LNI;
-- b. gli è stata revocata l’autorizzazione a condurre militare secondo l’articolo 38 dell’ordinanza dell’11 febbraio 2004[^22] sulla circolazione stradale militare;
+- b.[^31] gli è stata revocata l’autorizzazione a condurre militare secondo l’articolo 38 dell’ordinanza dell’11 febbraio 2004[^32] sulla circolazione stradale militare (OCSM);
 - c. non soddisfa più le esigenze poste ai conduttori di natanti militari;
 - d. non osserva le prescrizioni militari in materia di consumo di droga o di alcol;
 - e. non soddisfa più i requisiti e le condizioni per il rilascio della licenza di condurre natanti civile o militare;
-- f. non soddisfa più i requisiti medici.[^23]
+- f. non soddisfa più i requisiti medici.[^33]
 
-<sup>3</sup> La licenza di condurre natanti militare è revocata per tutte le categorie. Contro la decisione di revoca della licenza di condurre natanti militare può essere inoltrato reclamo.[^24]
+<sup>3</sup> La licenza di condurre natanti militare è revocata per tutte le categorie. Contro la decisione di revoca della licenza di condurre natanti militare può essere inoltrato reclamo.[^34]
+
+###### Art. 14a[^35] Idoneità a condurre del conduttore di natanti
+
+<sup>1</sup> La persona che conduce un natante militare risponde della propria idoneità a condurre. La persona interessata è tenuta a comunicare al proprio superiore le ragioni che la rendono parzialmente o totalmente inabile a condurre. L’inidoneità a condurre è considerata in ogni caso provata se il conduttore contravviene alle prescrizioni dell’articolo 14*b*.
+
+<sup>2</sup> I superiori sorvegliano l’idoneità a condurre del conduttore di natanti.
+
+<sup>3</sup> Per quanto concerne l’idoneità a condurre, il personale militare e gli insegnanti specialisti che conducono natanti militari durante la loro attività professionale sottostanno alle disposizioni della legislazione sulla navigazione civile. L’articolo 14*b*non è applicabile.
+
+###### Art. 14b[^36] Consumo di alcol e stupefacenti
+
+<sup>1</sup> La persona che sa o, secondo le circostanze, deve presumere di dover condurre un natante militare durante il servizio militare o durante un’attività premilitare o un’attività militare fuori del servizio, deve astenersi dal consumo di bevande alcoliche nelle sei ore che precedono lo spostamento.
+
+<sup>2</sup> Il conduttore non può condurre un natante militare se presenta una concentrazione di alcol nell’aria espirata pari o superiore a 0,05 mg/l o un tasso alcolemico pari o superiore allo 0,10 per mille, oppure se ha nell’organismo una quantità di alcol tale da determinare una simile concentrazione nel sangue.
+
+<sup>3</sup> L’inidoneità a condurre è considerata in ogni caso provata se il conducente ha consumato stupefacenti.
+
+<sup>4</sup> Il conduttore di natanti comunica immediatamente al medico di truppa il consumo di medicamenti e di altre sostanze che possono pregiudicare l’idoneità a condurre e informa il superiore riguardo alla restrizione all’idoneità alla guida. In tal caso il conduttore di natanti non è autorizzato a mettersi alla guida di un natante.
+
+###### Art. 14c[^37] Procedura
+
+<sup>1</sup> Per stabilire l’inosservanza del divieto di consumare bevande alcoliche si applicano alle autorità militari competenti le disposizioni della legislazione sulla navigazione civile.
+
+<sup>2</sup> Nel caso in cui l’accertamento etilometrico venga effettuato con un etilometro precursore di cui all’articolo 40*c* dell’ordinanza dell’8 novembre 1978<sup>[^38]</sup> sulla navigazione interna, l’inosservanza del divieto di consumare bevande alcoliche è accertata se il valore più basso delle due misurazioni etilometriche corrisponde a una concentrazione di alcol nell’aria espirata pari o superiore a 0,05 ma inferiore a 0,40 mg/l e il conduttore di natanti interessato riconosce questo valore con la propria firma.
 
 ###### Art. 15 Permessi cantonali
 
 <sup>1</sup> Su richiesta, il Cantone di domicilio rilascia al titolare di una licenza di condurre natanti militare la corrispondente licenza cantonale, sempre che siano soddisfatte tutte le condizioni.
 
-<sup>2</sup> Per le attività premilitari e le attività militari fuori del servizio, il titolare di una licenza di condurre natanti cantonale della categoria A può inoltrare al comando della Formazione d’addestramento del genio/del salvataggio una domanda per il rilascio di una pertinente licenza di condurre natanti militare. Tale comando può ordinare un’istruzione complementare.
+<sup>2</sup> Per le attività premilitari e le attività militari fuori del servizio, il titolare di una licenza di condurre natanti cantonale della categoria A può inoltrare al comando della Formazione d’addestramento del genio/del salvataggio/NBC una domanda per il rilascio di una relativa licenza di condurre natanti militare. Tale comando può ordinare un’istruzione complementare.[^39]
 
-###### Art. 16[^25] Periti d’esame
+###### Art. 16[^40] Periti d’esame
 
 <sup>1</sup> La condizione per il rilascio della licenza di perito d’esame militare è il possesso di una licenza di condurre natanti federale.
 
@@ -217,6 +241,12 @@ Revoca al militare la licenza di condurre natanti militare se:
 <sup>2</sup> Deroghe permanenti a divieti e a restrizioni di circolazione civili sono segnalati mediante il segnale complementare «Natanti militari autorizzati» di cui all’allegato.
 
 <sup>3</sup> Se le esigenze militari lo richiedono, durante le esercitazioni il comandante di truppa responsabile può ordinare deroghe temporanee a prescrizioni civili concernenti i fanali di bordo, la velocità massima e la navigazione lungo le rive. Egli deve ottenere preliminarmente il consenso delle autorità competenti.
+
+###### Art. 17a[^41] Trasporto di merci pericolose
+
+<sup>1</sup> Il trasporto di merci pericolose è disciplinato nell’allegato 2.
+
+<sup>2</sup> Il DDPS può modificare l’allegato 2 con il consenso del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni.
 
 ###### Art. 18 Misure di sicurezza
 
@@ -242,11 +272,11 @@ Il DDPS è competente per i ricorsi contro decisioni cantonali concernenti provv
 
 <sup>1</sup> L’esercito può appoggiare con materiale militare le società di pontonieri, di battellieri e nautiche riconosciute, sempre che tale materiale serva ad attività premilitari e attività militari fuori del servizio.
 
-<sup>2</sup> La consegna del materiale avviene conformemente all’OIMC. I natanti militari conservano l’immatricolazione militare.
+<sup>2</sup> La consegna del materiale avviene conformemente all’ordinanza del 21 agosto 2013<sup>[^42]</sup> concernente l’appoggio a favore di attività civili e di attività fuori del servizio mediante mezzi militari (OAAM). I natanti militari conservano l’immatricolazione militare.[^43]
 
-<sup>3</sup> Gli utenti rispondono dei danni conformemente all’OIMC e devono concludere un’assicurazione di responsabilità civile per l’utilizzazione fuori del servizio.
+<sup>3</sup> Gli utenti rispondono dei danni conformemente all’articolo 12 OAAM e devono concludere un’assicurazione di responsabilità civile per l’utilizzazione fuori del servizio del materiale.[^44]
 
-<sup>4</sup> Sono applicabili le prescrizioni in materia di navigazione civile.
+<sup>4</sup> ...[^45]
 
 <sup>5</sup> Per le gare e le dimostrazioni che hanno il carattere di una manifestazione nautica, deve essere ottenuta l’autorizzazione dell’autorità civile competente.
 
@@ -266,7 +296,7 @@ Il DDPS è competente per i ricorsi contro decisioni cantonali concernenti provv
 
 <sup>2</sup> La presa in consegna, l’impiego, la restituzione e l’indennizzo si fondano sulla decisione di requisizione.
 
-<sup>3</sup> Lo Stato maggiore di condotta dell’esercito rilascia l’autorizzazione di requisizione. La BLEs emana la decisione di requisizione.
+<sup>3</sup> La BLEs rilascia l’autorizzazione di requisizione.[^46]
 
 # Sezione 7: Incidenti e casi di danno
 
@@ -274,7 +304,7 @@ Il DDPS è competente per i ricorsi contro decisioni cantonali concernenti provv
 
 <sup>1</sup> Il comandante di truppa responsabile provvede a notificare gli incidenti della navigazione e i casi di danno.
 
-<sup>2</sup> Il Centro danni DDPS è competente per la liquidazione dei danni e per la decisione di prima istanza in merito al regresso e alla partecipazione alle spese per i danni. Del rimanente sono applicabili per analogia gli articoli 80, 81, 83, 85 e 87 dell’ordinanza dell’11 febbraio 2004[^26] sulla circolazione stradale militare.[^27]
+<sup>2</sup> Il Centro danni DDPS è competente per la liquidazione dei danni e per la decisione di prima istanza in merito al regresso e alla partecipazione alle spese per i danni. Per il resto sono applicabili per analogia gli articoli 80, 81, 83, 85 e 87 dell’OCSM[^47].[^48]
 
 # Sezione 8: Disposizioni penali e disposizioni finali
 
@@ -284,15 +314,15 @@ Sono applicabili le disposizioni penali della LNI o del Codice penale militare. 
 
 ###### Art. 27 Diritto previgente: abrogazione
 
-L’ordinanza del 29 novembre 1995[^28] sulla navigazione militare è abrogata.
+L’ordinanza del 29 novembre 1995[^49] sulla navigazione militare è abrogata.
 
 ###### Art. 28 Disposizioni transitorie
 
 <sup>1</sup> I canotti pneumatici militari acquistati prima del 1° gennaio 2001 non devono essere immatricolati.
 
-<sup>2</sup> I natanti militari con motore fuoribordo, la chiatte da traghetto, le parti di ponti semoventi e gli oggetti galleggianti analoghi acquistati prima del 1° gennaio 2004 non devono essere equipaggiati con i segnali a vista di cui all’ordinanza dell’8 novembre 1978[^29] sulla navigazione nelle acque svizzere. La sicurezza e la visibilità sono assicurate mediante fanali di rispetto militari.
+<sup>2</sup> I natanti militari con motore fuoribordo, la chiatte da traghetto, le parti di ponti semoventi e gli oggetti galleggianti analoghi acquistati prima del 1° gennaio 2004 non devono essere equipaggiati con i segnali a vista di cui all’ordinanza dell’8 novembre 1978[^50] sulla navigazione nelle acque svizzere. La sicurezza e la visibilità sono assicurate mediante fanali di rispetto militari.
 
-###### Art. 28a[^30] Disposizioni transitorie della modifica del 13 gennaio 2016
+###### Art. 28a[^51] Disposizioni transitorie della modifica del 13 gennaio 2016
 
 <sup>1</sup> Su richiesta l’UCNEs rilascia un brevetto radar ufficiale ai conduttori di natanti militari che dopo il 1° gennaio 1995 hanno assolto con successo un’istruzione in materia di radar.
 
@@ -302,7 +332,7 @@ L’ordinanza del 29 novembre 1995[^28] sulla navigazione militare è abrogata.
 
 La presente ordinanza entra in vigore il 1° aprile 2006.
 
-Allegato
+Allegato 1
 
 (art. 17)
 
@@ -312,33 +342,173 @@ Allegato
 
 [Bild]
 
+Allegato 2
+
+(art. 17*a*)
+
+# Prescrizioni per il trasporto di merci pericolose
+
+## Parte 1 Disposizioni generali
+
+### 110 Campo d’applicazione e applicabilità
+
+- 111 Il trasporto di merci pericolose sulle acque svizzere, comprese quelle confinarie, è generalmente vietato. Le deroghe sono stabilite nel presente allegato.
+- 112 I conduttori dei natanti sono responsabili del rispetto delle presenti prescrizioni.
+- 113 La classificazione e il trasporto di merci pericolose si fondano in linea di principio sull’ordinanza del 31 ottobre 2012[^52] concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune (RSD).
+- 114 L’UCNEs può, con il consenso dell’UFT, autorizzare altre deroghe, segnatamente alle prescrizioni concernenti le modalità di trasporto della merce, i natanti da utilizzare e la marcatura dei colli, dei container, dei natanti e dei gruppi elettrogeni.
+
+### 120 Esenzioni relative alla natura dell’operazione di trasporto
+
+- 121
+  L’allegato non si applica:
+  - a. ai trasporti di macchinari o dispositivi che possono contenere merci pericolose nel loro interno o nei loro circuiti di funzionamento, a condizione che siano adottate misure per impedire fughe del contenuto in condizioni di trasporto normali;
+  - b. ai trasporti di emergenza destinati a salvare vite umane o a proteggere l’ambiente, a condizione che siano adottate tutte le misure necessarie a effettuare questi trasporti in tutta sicurezza;
+  - c. al trasporto di merci della classe 1 che sono considerate parte integrante del sistema d’arma e che servono all’impiego delle armi di bordo;
+  - d. ai trasporti di merci pericolose di cui sono equipaggiate le persone a bordo.
+
+### 130 Esenzioni relative al trasporto di gas
+
+- 131
+  L’allegato non si applica a trasporti di:
+  - a. gas nelle bombole da sub, a condizione che siano adottate tutte le misure necessarie a effettuare questi trasporti in tutta sicurezza;
+  - b. gas negli equipaggiamenti del natante o della sua soprastruttura;
+  - c. gas contenuti nei serbatoi di carburante dei veicoli trasportati.
+
+### 140 Esenzioni relative al trasporto di carburanti liquidi
+
+- 141
+  L’allegato non si applica a trasporti di:
+  - a. carburante che serve alla propulsione del natante o al funzionamento dei suoi equipaggiamenti, segnatamente in recipienti di carburante di riserva portatili (taniche) fissati agli appositi equipaggiamenti o trasportati in modo sufficientemente sicuro;
+  - b. carburante in serbatoi di veicoli, macchine da cantiere o altri mezzi di trasporto trasportati come carico, se tale carburante è destinato alla loro propulsione o al funzionamento di uno dei loro equipaggiamenti nonché del relativo carburante di riserva in recipienti portatili (quali le taniche) fissati agli appositi equipaggiamenti.
+
+### 150 Esenzioni relative ai trasporti di dispositivi per l’accumulo e la generazione di energia elettrica
+
+- 151
+  L’allegato non si applica ai dispositivi per l’accumulo e la generazione di energia elettrica (per es. pile al litio, condensatori elettrici, condensatori asimmetrici, accumulatori all’idruro di metallo, pile a combustibile):
+  - a. installati in un natante che esegue un’operazione di trasporto e destinati alla sua propulsione o al funzionamento di uno dei suoi equipaggiamenti;
+  - b. contenuti, per il suo funzionamento, in un equipaggiamento utilizzato durante il trasporto o destinato a un’utilizzazione durante il trasporto (per es. computer portatile);
+  - c. che servono come batterie di veicoli, macchine da cantiere o altri mezzi di trasporto trasportati come carico e destinate alla loro propulsione o al funzionamento di uno dei loro equipaggiamenti.
+
+## Parte 2 Classificazione
+
+- 210 La classificazione delle merci pericolose (attribuzione del No ONU, dei codici di classificazione e degli eventuali gruppi di imballaggio) si fonda sul RID[^53].
+
+## Parte 3 Lista delle merci pericolose e disposizioni speciali
+
+- *(aperto)*
+
+## Parte 4 Prescrizioni relative all’utilizzazione di imballaggi e di cisterne
+
+- 410 Le merci pericolose possono essere trasportate unicamente in imballaggi omologati originali o d’ordinanza quali taniche, fusti, casse, bottiglie o recipienti a pressione con cui sono state fornite o messe a disposizione a tal fine. I sacchi della spazzatura o i sacchi per i bossoli non sono considerati imballaggi omologati e segnatamente non possono essere impiegati per la restituzione di munizioni inutilizzate. Non è consentito l’impiego di imballaggi non a tenuta stagna o danneggiati.
+- 420 Se le merci pericolose sono trasportate in cisterne, queste devono essere a doppia parete e conformi alle disposizioni in materia di merci pericolose.
+
+## Parte 5 Prescrizioni relative alla spedizione
+
+- 510 Chi spedisce merci pericolose è tenuto ad assicurarsi che il trasporto sia eseguito conformemente alle condizioni imposte dalla presente ordinanza.
+
+### 520 Marcatura ed etichettatura
+
+- 521 Le munizioni nell’imballaggio originale possono essere trasportate senza recare una marcatura e un’etichettatura ai sensi delle sezioni 5.2.1 e 5.2.2 RSD/RID.
+- 522
+  In deroga alla RSD e al RID, nell’esercito le merci della classe 1 possono essere contrassegnate con le etichette di pericolo seguenti:
+  - 1.1B per il gruppo di compatibilità B delle divisioni 1.1, 1.2 e 1.4;
+  - 1.1E per i gruppi di compatibilità C, D, E, G della divisione 1.1;
+  - 1.2E per i gruppi di compatibilità C, D, E, G delle divisioni 1.2 e 1.4, i gruppi di compatibilità C e G della divisione 1.3 e il gruppo di compatibilità S della divisione 1.4.
+- 523 Le merci pericolose della classe 1 possono recare anche nell’esercito le etichette di pericolo conformemente al capitolo 5.2 RSD/RID.
+
+## Parte 6 Prescrizioni relative alla costruzione e alle prove di imballaggi e di cisterne
+
+- 610 Le prescrizioni relative alla costruzione e alle prove della RSD e del RID per imballaggi, grandi recipienti (IBC), grandi imballaggi e cisterne si applicano per analogia. L’Aggruppamento armasuisse è autorizzato a verificare gli imballaggi. Esso può, con il consenso di un organismo di valutazione della conformità designato secondo l’articolo 15 dell’ordinanza del 31 ottobre 2012<sup>[^54]</sup> sui mezzi di contenimento per merci pericolose, autorizzare deroghe alla RSD e al RSD.
+
+## Parte 7 Prescrizioni concernenti le condizioni di trasporto, carico, scarico e movimentazione
+
+- 710 Le differenti parti di un carico di merci pericolose devono essere disposte e assicurate con mezzi idonei in maniera tale da evitare qualsiasi spostamento durante il viaggio.
+
+## Parte 8 Prescrizioni relative all’equipaggio, all’equipaggiamento, all’esercizio dei natanti e alla documentazione
+
+### 810 Prescrizioni generali relative ai natanti e al materiale di bordo
+
+- *(aperto)*
+
+### 820 Prescrizioni relative alla formazione dei conduttori di natanti
+
+- *(aperto)*
+
+### 830 Prescrizioni varie da osservare da parte dell’equipaggio del natante
+
+- 831 Durante il trasporto e le operazioni di carico e scarico è vietato fumare o è consentito fumare soltanto in un luogo appositamente designato.
+- 832 Se, in seguito a un incidente, vi sono rischi per le persone o l’ambiente, deve essere sbarrata la zona pericolosa e devono essere avvertiti i servizi di salvataggio civili.
+- 833 L’equipaggio è tenuto a prestare aiuto.
+- 834 Nell’ambito di attività premilitari e attività fuori del servizio è vietato trasportare merci pericolose. È unicamente consentito il trasporto di oggetti dell’equipaggiamento personale e del carburante per il funzionamento del natante.
+
+### 840 Prescrizioni relative alla sorveglianza dei natanti
+
+- 841 Per le merci della classe 1 soggette a prescrizioni di sicurezza più restrittive a causa del pericolo di abuso o furto, si applicano le disposizioni/prescrizioni di sicurezza potenziate stabilite nelle pertinenti istruzioni del capo dell’esercito.
+
+### 850 Prescrizioni supplementari relative a classi o a merci particolari
+
+- *(aperto)*
+
+### 860 Restrizioni per veicoli stradali con merci pericolose sui mezzi militari di attraversamento (ponti e traghetti)
+
+- 861 I veicoli stradali che trasportano merci pericolose conformi all’ordinanza dell’11 febbraio 2004[^55] sulla circolazione stradale militare possono viaggiare sui ponti dell’esercito o essere trasportati su traghetti e natanti dell’esercito.
+
+### 870 Rifornimento di macchine e apparecchi nell’ambito di attività in acqua e sull’acqua
+
+- 871 Per il rifornimento di carburante delle macchine e degli apparecchi nell’ambito di attività in acqua e sull’acqua, occorre utilizzare esclusivamente gli imballaggi, i grandi imballaggi e le cisterne per merci pericolose omologati per il trasporto in imbarcazioni. In tale ambito vanno adottate tutte le misure per garantire che non ci siano perdite di carburante.
+
 [^1]: RS 747.201
 [^2]: RS 510.10
-[^3]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
-[^4]: Nuova espr. giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393). Di detta mod. è tenuto conto in tutto il presente testo.
-[^5]: Introdotta dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
-[^6]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
-[^7]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
-[^8]: Introdotta dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
+[^3]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^4]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^5]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
+[^6]: Nuova espr. giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393). Di detta mod. è tenuto conto in tutto il presente testo.
+[^7]: Introdotta dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
+[^8]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
 [^9]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
-[^10]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
-[^11]: Nuova espr. giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393). Di detta mod. è tenuto conto in tutto il presente testo.
-[^12]: Introdotta dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
+[^10]: Introdotta dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
+[^11]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^12]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
 [^13]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
 [^14]: Nuova espr. giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393). Di detta mod. è tenuto conto in tutto il presente testo.
-[^15]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
-[^16]: RS 513.74
-[^17]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
+[^15]: Introdotta dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
+[^16]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
+[^17]: Nuova espr. giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393). Di detta mod. è tenuto conto in tutto il presente testo.
 [^18]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
-[^19]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
-[^20]: Abrogata dal n. I dell’O del 13 gen. 2016, con effetto dal 15 feb. 2016 (RU 2016 393).
-[^21]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
-[^22]: RS 510.710
-[^23]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
+[^19]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^20]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^21]: RS 513.74
+[^22]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
+[^23]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
 [^24]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
 [^25]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
-[^26]: RS 510.710
-[^27]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
-[^28]: [RU 1996 233]
-[^29]: RS 747.201.1
+[^26]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^27]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^28]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^29]: Abrogata dal n. I dell’O del 13 gen. 2016, con effetto dal 15 feb. 2016 (RU 2016 393).
 [^30]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
+[^31]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^32]: RS 510.710
+[^33]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
+[^34]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
+[^35]: Introdotto dal n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^36]: Introdotto dal n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^37]: Introdotto dal n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^38]: RS 747.201.1
+[^39]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^40]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
+[^41]: Introdotto dal n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^42]: RS 513.74
+[^43]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^44]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^45]: Abrogato dal n. I dell’O del 4 mag. 2022, con effetto dal 1° giu. 2022 (RU 2022 304).
+[^46]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^47]: RS 510.710
+[^48]: Nuovo testo giusta il n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 304).
+[^49]: [RU 1996 233]
+[^50]: RS 747.201.1
+[^51]: Introdotto dal n. I dell’O del 13 gen. 2016, in vigore dal 15 feb. 2016 (RU 2016 393).
+[^52]: RS 742.412
+[^53]: Il testo del RID (appendice C della Conv. del 9 mag. 1980 relativa ai trasporti internazionali per ferrovia; COTIF; RS 0.742.403.12) non è pubblicato nella RU. Il testo può essere consultato in francese, tedesco e inglese sul sito Internet dell’Organizzazione intergovernativa per i trasporti internazionali per ferrovia (OTIF) all’indirizzo www.otif.org > Marchandises dangereuses.
+[^54]: RS 930.111.4
+[^55]: RS 510.710
