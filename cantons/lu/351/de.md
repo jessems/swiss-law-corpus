@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2021-11-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/3831/show_as_json"
+version: "2022-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/3928/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Luzerner Polizei \*
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.11.2021)
+vom 06.04.2004 (Stand 01.06.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -39,18 +39,18 @@ beschliesst:
 
 <sup>2</sup> Die Luzerner Polizei ist zuständig für \*
 
-- a. Massnahmen nach dem Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) vom 21. März 1997[^6]; insbesondere kann sie beim zuständigen Bundesamt Ausreisebeschränkungen beantragen,
-- b. Bewilligungen nach Artikel 3a Absatz 1 und Massnahmen nach den Artikeln 3a Absätze 2–4, 3b und 4–9 sowie Meldungen nach Artikel 13 Absatz 3 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007/2. Februar 2012[^7].
+- a. \* Massnahmen nach dem Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) vom 21. März 1997[^6]; insbesondere beantragt sie beim zuständigen Bundesamt Ausreisebeschränkungen und Massnahmen zur Verhinderung terroristischer Aktivitäten gemäss den Artikeln 23k–23q BWIS; für den Antrag auf Massnahmen gemäss den Artikeln 23k–23q BWIS spricht sie sich gegebenenfalls mit dem Amt für Migration und der Staatsanwaltschaft ab; für die elektronischen Überwachungen nach Artikel 23q BWIS kann sie mit der gemäss § 1 der Verordnung über den Vollzug zivilgerichtlicher Anordnungen der elektronischen Überwachung zum Schutz vor Gewalt, Drohungen oder Nachstellungen vom 23. November 2021[^7] zuständigen Dienststelle oder mit der von dieser beauftragten privaten Einrichtung und mit anderen Kantonen Leistungsvereinbarungen abschliessen oder im Einzelfall zusammenarbeiten,
+- b. Bewilligungen nach Artikel 3a Absatz 1 und Massnahmen nach den Artikeln 3a Absätze 2–4, 3b und 4–9 sowie Meldungen nach Artikel 13 Absatz 3 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007/2. Februar 2012[^8].
 
-<sup>3</sup> Die in Anwendung des BWIS und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^8] angefochten werden. Vorbehalten bleiben besondere Bestimmungen über die Anfechtbarkeit im BWIS, im Konkordat oder im Gesetz über die Luzerner Polizei. \*
+<sup>3</sup> Die in Anwendung des BWIS und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^9] angefochten werden. Vorbehalten bleiben besondere Bestimmungen über die Anfechtbarkeit im BWIS, im Konkordat oder im Gesetz über die Luzerner Polizei. \*
 
-<sup>4</sup> Die Luzerner Polizei nimmt die Aufgaben gemäss der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009[^9] wahr, soweit diese Aufgaben nicht anderen Behörden zugewiesen sind. Sie führt insbesondere die ViCLAS-Aussenstelle Zentralschweiz. \*
+<sup>4</sup> Die Luzerner Polizei nimmt die Aufgaben gemäss der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009[^10] wahr, soweit diese Aufgaben nicht anderen Behörden zugewiesen sind. Sie führt insbesondere die ViCLAS-Aussenstelle Zentralschweiz. \*
 
 <sup>5</sup> … \*
 
-<sup>6</sup> Die Luzerner Polizei ist die kantonale Vollzugsbehörde im Sinn von Artikel 9 des Bundesgesetzes über den Nachrichtendienst (NDG) vom 25. September 2015[^10]. \*
+<sup>6</sup> Die Luzerner Polizei ist die kantonale Vollzugsbehörde im Sinn von Artikel 9 des Bundesgesetzes über den Nachrichtendienst (NDG) vom 25. September 2015[^11]. \*
 
-<sup>7</sup> Das Polizeikommando kann die Überwachung des Post- und Fernmeldeverkehrs anordnen, um eine verurteilte Person zu finden (Art. 36 und 37 Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 2016[^11]). Die Anordnung bedarf der Genehmigung des Zwangsmassnahmengerichtes. \*
+<sup>7</sup> Das Polizeikommando kann die Überwachung des Post- und Fernmeldeverkehrs anordnen, um eine verurteilte Person zu finden (Art. 36 und 37 Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 2016[^12]). Die Anordnung bedarf der Genehmigung des Zwangsmassnahmengerichtes. \*
 
 ###### § 2a \* Zusammenarbeit
 
@@ -93,7 +93,7 @@ beschliesst:
 
 ###### § 7 Besoldung
 
-<sup>1</sup> Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^12].
+<sup>1</sup> Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^13].
 
 # 3 Organisation
 
@@ -211,7 +211,7 @@ beschliesst:
 
 ###### § 13 \* Einvernahme von Zeuginnen und Zeugen
 
-<sup>1</sup> Das Polizeikommando bezeichnet die Polizeiangehörigen, die berechtigt sind, im Auftrag der Staatsanwaltschaft Zeuginnen und Zeugen einzuvernehmen (Art. 142 Abs. 2 Schweizerische Strafprozessordnung vom 5. Oktober 2007[^13]; StPO).
+<sup>1</sup> Das Polizeikommando bezeichnet die Polizeiangehörigen, die berechtigt sind, im Auftrag der Staatsanwaltschaft Zeuginnen und Zeugen einzuvernehmen (Art. 142 Abs. 2 Schweizerische Strafprozessordnung vom 5. Oktober 2007[^14]; StPO).
 
 ###### § 13a \* Längere vorläufige Festnahme wegen Übertretung
 
@@ -231,8 +231,8 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 1998[^14],
-- b. Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei vom 16. Dezember 2003[^15].
+- a. Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 1998[^15],
+- b. Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei vom 16. Dezember 2003[^16].
 
 ###### § 16 Inkrafttreten
 
@@ -252,6 +252,7 @@ G 2004 293
 | § 1 Abs. 2 | 21.01.2011 | 01.02.2011 | geändert | G 2011 47 |
 | § 2 | 11.06.2004 | 01.07.2004 | geändert | G 2004 331 |
 | § 2 Abs. 2 | 22.01.2013 | 10.01.2013 | geändert | G 2013 34 |
+| § 2 Abs. 2, a. | 05.07.2022 | 01.06.2022 | geändert | G 2022-037 |
 | § 2 Abs. 3 | 22.01.2013 | 10.01.2013 | eingefügt | G 2013 34 |
 | § 2 Abs. 3 | 04.09.2018 | 01.10.2018 | geändert | G 2018-051 |
 | § 2 Abs. 4 | 21.01.2011 | 01.02.2011 | eingefügt | G 2011 47 |
@@ -365,6 +366,7 @@ G 2004 293
 | 09.12.2020 | 01.01.2021 | § 9 Abs. 1, e., 3. | geändert | G 2020-099 |
 | 09.12.2020 | 01.01.2021 | § 9 Abs. 1, g., 1. | geändert | G 2020-099 |
 | 28.09.2021 | 01.11.2021 | § 5 Abs. 1, b. | geändert | G 2021-067 |
+| 05.07.2022 | 01.06.2022 | § 2 Abs. 2, a. | geändert | G 2022-037 |
 
 [^1]: SRL Nr. 350
 [^2]: SRL Nr. 51
@@ -372,12 +374,13 @@ G 2004 293
 [^4]: SRL Nr. 350. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^5]: SRL Nr. 352
 [^6]: SR 120
-[^7]: SRL Nr. 353
-[^8]: SRL Nr. 40
-[^9]: SRL Nr. 354
-[^10]: SR 121
-[^11]: SR 780.1
-[^12]: SRL Nr. 73a
-[^13]: SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^14]: G 1998 244 (SRL Nr. 351)
-[^15]: G 2003 410 (SRL Nr. 352)
+[^7]: SRL Nr. 203a
+[^8]: SRL Nr. 353
+[^9]: SRL Nr. 40
+[^10]: SRL Nr. 354
+[^11]: SR 121
+[^12]: SR 780.1
+[^13]: SRL Nr. 73a
+[^14]: SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^15]: G 1998 244 (SRL Nr. 351)
+[^16]: G 2003 410 (SRL Nr. 352)
