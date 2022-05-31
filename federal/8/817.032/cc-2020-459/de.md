@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/459"
 title: "Verordnung vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (MNKPV)"
 short: "MNKPV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-459-20220101-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2020-459-20220601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den mehrjährigen nationalen Kontrollplan <br>für die Lebe
 
 (MNKPV)
 
-vom 27. Mai 2020 (Stand am 1. Januar 2022)
+vom 27. Mai 2020 (Stand am 1. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -229,13 +229,13 @@ Im Bereich Tierschutz sind mindestens folgende Anteile der jährlichen Kontrolle
 
 <sup>1</sup> Die kantonalen Behörden, die mit den Kontrollen der Primärproduktion betraut sind, die auf den in Artikel 10 Absatz 1 genannten Verordnungen basieren, sorgen dafür, dass die Ergebnisse der Kontrollen nach den Artikeln 7 und 8 im Informationssystem für Kontrolldaten (Acontrol) nach Artikel 6 der Verordnung vom 23. Oktober 2013[^20] über Informationssysteme im Bereich der Landwirtschaft erfasst oder dahin übermittelt werden.
 
-<sup>2</sup> Die Nachbearbeitung der Kontrollen in der tierischen Primärproduktion erfolgt im Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN) nach Artikel 5 der Verordnung vom 6. Juni 2014[^21] über die Informationssysteme für den öffentlichen Veterinärdienst.
+<sup>2</sup> Die Nachbearbeitung der Kontrollen in der tierischen Primärproduktion erfolgt im Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes nach der Verordnung vom 27. April 2022[^21] über Informationssysteme des BLV für die Lebensmittelkette.[^22]
 
 <sup>3</sup> Das BLW und das BLV legen fest, welche Daten in welchem Umfang in jedem Informationssystem zu erfassen sind.
 
 ###### Art. 15 Nichteinhaltung von Bestimmungen anderer Verordnungen
 
-Stellt eine Kontrollperson einen offensichtlichen Verstoss gegen eine Bestimmung einer Verordnung nach Artikel 10 Absatz 1 dieser Verordnung oder nach Artikel 1 Absatz 2 VKKL[^22] fest, so ist der Verstoss den dafür zuständigen Vollzugsbehörden zu melden, selbst wenn die Kontrollperson nicht den Auftrag hatte, die Einhaltung der betreffenden Bestimmungen zu kontrollieren.
+Stellt eine Kontrollperson einen offensichtlichen Verstoss gegen eine Bestimmung einer Verordnung nach Artikel 10 Absatz 1 dieser Verordnung oder nach Artikel 1 Absatz 2 VKKL[^23] fest, so ist der Verstoss den dafür zuständigen Vollzugsbehörden zu melden, selbst wenn die Kontrollperson nicht den Auftrag hatte, die Einhaltung der betreffenden Bestimmungen zu kontrollieren.
 
 ###### Art. 16 Schwerpunktprogramm im Bereich Tierschutz
 
@@ -295,7 +295,7 @@ Das BLW und das BLV legen in ihren jeweiligen Kompetenzbereichen auf der Grundla
 
 ###### Art. 22 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 16. Dezember 2016[^23] über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände wird aufgehoben.
+Die Verordnung vom 16. Dezember 2016[^24] über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände wird aufgehoben.
 
 ###### Art. 23 Änderung anderer Erlasse
 
@@ -337,15 +337,15 @@ Anhang 1
 | 2.7 | Besamungs- und Deckstation für andere Huftiere als Pferde | 0.5 |
 | 2.8 | Sammelstelle für lose Agrarerzeugnisse | 8 |
 | 2.9 | Milchsammelstelle | 4 |
-| 2.10 | Schlachtbetrieb, ausser Geflügelschlachtbetrieb, und Betrieb mit geringer Kapazität nach Artikel 3 Buchstabe m der Verordnung vom 16. Dezember 2016[^24] über das Schlachten und die Fleischkontrolle (VSFK) | 1 |
+| 2.10 | Schlachtbetrieb, ausser Geflügelschlachtbetrieb, und Betrieb mit geringer Kapazität nach Artikel 3 Buchstabe m der Verordnung vom 16. Dezember 2016[^25] über das Schlachten und die Fleischkontrolle (VSFK) | 1 |
 | 2.11 | Geflügelschlachtbetrieb; Schlachtbetrieb, in dem Geflügel geschlachtet, zugerichtet und verpackt wird | 1 |
-| 2.12 | Betrieb, der tierische Nebenprodukte nach Artikel 5 der Verordnung vom 25. Mai 2011[^25] über tierische Nebenprodukte (VTNP)verarbeitet | 1 |
+| 2.12 | Betrieb, der tierische Nebenprodukte nach Artikel 5 der Verordnung vom 25. Mai 2011[^26] über tierische Nebenprodukte (VTNP)verarbeitet | 1 |
 | 2.13 | Verarbeitungsbetrieb im Bereich tierische Nebenprodukte nach Artikel 6 VTNP | 1 |
 | 2.14 | Sammelstelle von tierischen Nebenprodukten; Zwischenlagerung | 2 |
 | 2.15 | Detailhandelsbetrieb oder tierärztliche Privatapotheke, der <br>oder die Arzneimittel für Nutztiere führt | 5 |
 | 2.16 | Detailhandelsbetrieb oder tierärztliche Privatapotheke von Heimtierarztpraxen, der oder die keine Arzneimittel für Nutztiere führt | 10 |
 
-## Liste 3:<br>Betriebe, die der Meldepflicht nach den Artikeln 20 und 62 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^26] unterstehen
+## Liste 3:<br>Betriebe, die der Meldepflicht nach den Artikeln 20 und 62 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^27] unterstehen
 
 | Code | Betriebskategorie | Zeitspanne zwischen zwei Kontrollen<br>(max. Anzahl Jahre) |
 |---|---|---|
@@ -467,13 +467,13 @@ Anhang 2
 
 | Bereich | Verordnung |
 |---|---|
-| 1.1 Hygiene in der pflanzlichen Primärproduktion | Verordnung vom 23. November 2005[^27] über die Primärproduktion |
+| 1.1 Hygiene in der pflanzlichen Primärproduktion | Verordnung vom 23. November 2005[^28] über die Primärproduktion |
 | 1.2 Hygiene in der tierischen Primärproduktion (ohne Milchproduktion) | Verordnung vom 23. November 2005 über die Primärproduktion |
-| 1.3 Hygiene in der Milchproduktion | Verordnung vom 23. November 2005 über die Primärproduktion Milchprüfungsverordnung vom 20. Oktober 2010[^28] |
-| 1.4 Tierarzneimittel | Tierarzneimittelverordnung vom 18. August 2004[^29] |
-| 1.5 Tiergesundheit und Tierseuchen | Tierseuchenverordnung vom 27. Juni 1995[^30] |
-| 1.6 Tierverkehr | TVD-Verordnung vom 26. Oktober 2011[^31] |
-| 1.7 Tierschutz <br>(auch als Teil des ökologischen Leistungsnach-<br>weises und als Bedingung für Beiträge zur <br>Erhaltung der Freibergerrasse) | Tierschutzverordnung vom 23. April 2008[^32] |
+| 1.3 Hygiene in der Milchproduktion | Verordnung vom 23. November 2005 über die Primärproduktion Milchprüfungsverordnung vom 20. Oktober 2010[^29] |
+| 1.4 Tierarzneimittel | Tierarzneimittelverordnung vom 18. August 2004[^30] |
+| 1.5 Tiergesundheit und Tierseuchen | Tierseuchenverordnung vom 27. Juni 1995[^31] |
+| 1.6 Tierverkehr | TVD-Verordnung vom 26. Oktober 2011[^32] |
+| 1.7 Tierschutz <br>(auch als Teil des ökologischen Leistungsnach-<br>weises und als Bedingung für Beiträge zur <br>Erhaltung der Freibergerrasse) | Tierschutzverordnung vom 23. April 2008[^33] |
 
 Anhang 3
 
@@ -495,7 +495,7 @@ Anhang 4
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^33]
+…[^34]
 
 [^1]: SR 455
 [^2]: SR 812.21
@@ -518,15 +518,16 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^19]: SR 910.15
 [^20]: SR 919.117.71
 [^21]: SR 916.408
-[^22]: SR 910.15
-[^23]: [AS 2017 339; 2018 4171 Anhang 2 Ziff. 2, 4209 Anhang 8 Ziff. 5]
-[^24]: SR 817.190
-[^25]: SR 916.441.22
-[^26]: SR 817.02
-[^27]: SR 916.020
-[^28]: SR 916.351.0
-[^29]: SR 812.212.27
-[^30]: SR 916.401
-[^31]: SR 916.404.1
-[^32]: SR 455.1
-[^33]: Die Änderungen können unter AS 2020 2441 konsultiert werden.
+[^22]: Fassung gemäss Anhang 4 Ziff. II 4 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^23]: SR 910.15
+[^24]: [AS 2017 339; 2018 4171 Anhang 2 Ziff. 2, 4209 Anhang 8 Ziff. 5]
+[^25]: SR 817.190
+[^26]: SR 916.441.22
+[^27]: SR 817.02
+[^28]: SR 916.020
+[^29]: SR 916.351.0
+[^30]: SR 812.212.27
+[^31]: SR 916.401
+[^32]: SR 916.404.1
+[^33]: SR 455.1
+[^34]: Die Änderungen können unter AS 2020 2441 konsultiert werden.

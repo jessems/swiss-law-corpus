@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/459"
 title: "Ordinanza del 27 maggio 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d'uso (OPCNP)"
 short: "OPCNP"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-459-20220101-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2020-459-20220601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul piano di controllo nazionale pluriennale della filiera agroalim
 
 (OPCNP)
 
-del 27 maggio 2020 (Stato 1° gennaio 2022)
+del 27 maggio 2020 (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -229,13 +229,13 @@ Nellʼambito della protezione degli animali, almeno la seguente percentuale dei 
 
 <sup>1</sup> Le autorità cantonali incaricate dei controlli della produzione primaria secondo le ordinanze di cui all’articolo 10 capoverso 1 provvedono affinché i risultati dei controlli di cui agli articoli 7 e 8 siano registrati o trasferiti nel sistema d’informazione per i dati sui controlli (Acontrol) di cui all’articolo 6 dell’ordinanza del 23 ottobre 2013[^20] sui sistemi d’informazione nel campo dell’agricoltura.
 
-<sup>2</sup> Il trattamento successivo dei controlli nella produzione primaria animale avviene nel sistema d’informazione per i dati del servizio veterinario pubblico raccolti nell’ambito dell’esecuzione (ASAN) secondo l’articolo 5 dell’ordinanza del 6 giugno 2014[^21] concernente i sistemi d’informazione per il servizio veterinario pubblico.
+<sup>2</sup> Il trattamento successivo dei controlli nella produzione primaria animale avviene nel sistema d’informazione per i dati del servizio veterinario pubblico raccolti nell’ambito dell’esecuzione secondo l’ordinanza del 27 aprile 2022[^21] concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare.[^22]
 
 <sup>3</sup> L’UFAG e l’USAV stabiliscono la tipo e l’ampiezza dei dati che devono essere registrati in ogni sistema d’informazione.
 
 ###### Art. 15 Inadempienze alle prescrizioni di altre ordinanze
 
-Una persona addetta al controllo che constata una palese violazione di una disposizione di un’ordinanza di cui all’articolo 10 capoverso 1 della presente ordinanza o di cui all’articolo 1 capoverso 2 OCoC[^22], deve segnalarla alle competenti autorità d’esecuzione anche se non aveva il compito di controllare l’osservanza di tale disposizione.
+Una persona addetta al controllo che constata una palese violazione di una disposizione di un’ordinanza di cui all’articolo 10 capoverso 1 della presente ordinanza o di cui all’articolo 1 capoverso 2 OCoC[^23], deve segnalarla alle competenti autorità d’esecuzione anche se non aveva il compito di controllare l’osservanza di tale disposizione.
 
 ###### Art. 16 Programmi prioritari nell’ambito della protezione degli animali
 
@@ -295,7 +295,7 @@ L’UFAG e l’USAV, nei propri ambiti di competenza, pubblicano in base ai cont
 
 ###### Art. 22 Abrogazione di un altro atto normativo
 
-È abrogata l’ordinanza del 16 dicembre 2016[^23] sul piano di controllo nazionale della catena alimentare e degli oggetti d’uso.
+È abrogata l’ordinanza del 16 dicembre 2016[^24] sul piano di controllo nazionale della catena alimentare e degli oggetti d’uso.
 
 ###### Art. 23 Modifica di altri atti normativi
 
@@ -337,15 +337,15 @@ Allegato 1
 | 2.7 | Stazione di monta e di inseminazione per gli ungulati diversi dai cavalli | 0,5 |
 | 2.8 | Centro di raccolta di prodotti agricoli sfusi | 8 |
 | 2.9 | Centro di raccolta del latte | 4 |
-| 2.10 | Macello, tranne macello per pollame, e azienda con un’esigua capacità produttiva di cui all’articolo 3 lettera m dell’ordinanza del 16 dicembre 2016[^24] concernente la macellazione e il controllo delle carni (OMCC) | 1 |
+| 2.10 | Macello, tranne macello per pollame, e azienda con un’esigua capacità produttiva di cui all’articolo 3 lettera m dell’ordinanza del 16 dicembre 2016[^25] concernente la macellazione e il controllo delle carni (OMCC) | 1 |
 | 2.11 | Macello per pollame; gestione di macelli in cui il pollame è abbattuto, preparato e imballato | 1 |
-| 2.12 | Azienda che trasforma sottoprodotti di origine animale di cui all’articolo 5 dell’ordinanza del 25 maggio 2011[^25] concernente i sottoprodotti di origine animale (OSOAn) | 1 |
+| 2.12 | Azienda che trasforma sottoprodotti di origine animale di cui all’articolo 5 dell’ordinanza del 25 maggio 2011[^26] concernente i sottoprodotti di origine animale (OSOAn) | 1 |
 | 2.13 | Impianto di trasformazione che tratta sottoprodotti di origine animale di cui all’articolo 6 OSOAn | 1 |
 | 2.14 | Centro di raccolta di sottoprodotti di origine animale; stoccaggio intermedio | 2 |
 | 2.15 | Commercio al dettaglio e farmacia veterinaria privata che dispensano medicamenti per animali da reddito | 5 |
 | 2.16 | Commercio al dettaglio e farmacia veterinaria privata di ambulatori veterinari per animali da compagnia che non dispensano medicamenti per animali da reddito | 10 |
 
-## Elenco 3<br>Aziende soggette all’obbligo di notifica di cui agli articoli 20 e 62 dell’ordinanza del 16 dicembre 2016<sup>[^26]</sup> sulle derrate alimentari e gli oggetti d’uso
+## Elenco 3<br>Aziende soggette all’obbligo di notifica di cui agli articoli 20 e 62 dell’ordinanza del 16 dicembre 2016<sup>[^27]</sup> sulle derrate alimentari e gli oggetti d’uso
 
 | Codice | Categoria d’azienda | Intervallo tra due controlli (n. max di anni) |
 |---|---|---|
@@ -467,13 +467,13 @@ Allegato 2
 
 | Ambito | Ordinanza |
 |---|---|
-| 1.1 Igiene nella produzione primaria vegetale | Ordinanza del 23 novembre 2005[^27] <br>concernente la produzione primaria |
+| 1.1 Igiene nella produzione primaria vegetale | Ordinanza del 23 novembre 2005[^28] <br>concernente la produzione primaria |
 | 1.2 Igiene nella produzione primaria animale (esclusa la produzione lattiera) | Ordinanza del 23 novembre 2005 concernente la produzione primaria |
-| 1.3 Igiene nella produzione lattiera | Ordinanza del 23 novembre 2005 concernente la produzione primaria Ordinanza del 20 ottobre 2010[^28] sul controllo del latte |
-| 1.4 Medicamenti veterinari | Ordinanza del 18 agosto 2004[^29] sui medicamenti per uso veterinario |
-| 1.5 Salute degli animali ed epizoozie | Ordinanza del 27 giugno 1995[^30] sulle epizoozie |
-| 1.6 Traffico di animali | Ordinanza BDTA del 26 ottobre 2011[^31] |
-| 1.7 Protezione degli animali <br>(anche come parte della prova che le esigenze ecologiche sono rispettate e come condizione relativa ai contributi per la conservazione della razza Franches-Montagnes) | Ordinanza del 23 aprile 2008[^32] sulla protezione degli animali |
+| 1.3 Igiene nella produzione lattiera | Ordinanza del 23 novembre 2005 concernente la produzione primaria Ordinanza del 20 ottobre 2010[^29] sul controllo del latte |
+| 1.4 Medicamenti veterinari | Ordinanza del 18 agosto 2004[^30] sui medicamenti per uso veterinario |
+| 1.5 Salute degli animali ed epizoozie | Ordinanza del 27 giugno 1995[^31] sulle epizoozie |
+| 1.6 Traffico di animali | Ordinanza BDTA del 26 ottobre 2011[^32] |
+| 1.7 Protezione degli animali <br>(anche come parte della prova che le esigenze ecologiche sono rispettate e come condizione relativa ai contributi per la conservazione della razza Franches-Montagnes) | Ordinanza del 23 aprile 2008[^33] sulla protezione degli animali |
 
 Allegato 3
 
@@ -495,7 +495,7 @@ Allegato 4
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^33]
+...[^34]
 
 [^1]: RS 455
 [^2]: RS 812.21
@@ -518,15 +518,16 @@ Le ordinanze qui appresso sono modificate come segue:
 [^19]: RS 910.15
 [^20]: RS 919.117.71
 [^21]: RS 916.408
-[^22]: RS 910.15
-[^23]: [RU 2017 339, 2018 4171 all. 2 n. 2 4209 all. 8 n. 5]
-[^24]: RS 817.190
-[^25]: RS 916.441.22
-[^26]: RS 817.02
-[^27]: RS 916.020
-[^28]: RS 916.351.0
-[^29]: RS 812.212.27
-[^30]: RS 916.401
-[^31]: RS 916.404.1
-[^32]: RS 455.1
-[^33]: Le mod. possono essere consultate alla RU 2020 2441.
+[^22]: Nuovo testo giusta l’all. 4 n. II 4 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^23]: RS 910.15
+[^24]: [RU 2017 339, 2018 4171 all. 2 n. 2 4209 all. 8 n. 5]
+[^25]: RS 817.190
+[^26]: RS 916.441.22
+[^27]: RS 817.02
+[^28]: RS 916.020
+[^29]: RS 916.351.0
+[^30]: RS 812.212.27
+[^31]: RS 916.401
+[^32]: RS 916.404.1
+[^33]: RS 455.1
+[^34]: Le mod. possono essere consultate alla RU 2020 2441.
