@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "107.11"
 title: "Kantonale Statistikverordnung"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/16352/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/221944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3799"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ format: "pdf"
 107.11
 
 Kantonale Statistikverordnung
-Vom 17. Juni 2008 (Stand 1. Mai 2019)
-
+Vom 17. Juni 2008 (Stand 1. Juni 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -53,7 +52,6 @@ Sie werden transparent dargestellt und insbesondere mit Angaben zum Geltungsbere
 Statistikregister
 1
 Das Amt führt als Statistikregister gemäss § 6 des Gesetzes das Bodenpreisregister. *
-
 1) GS 29.276, SGS 100
 2) GS 36.685, SGS 107
 
@@ -120,8 +118,6 @@ GS 36.0691
 
 107.11
 
-2
-
 Der Arbeitsaufwand für statistische Auswertungs-, Analyse-, und Beratungstätigkeiten ist bis zu 1 Stunde kostenlos. *
 3
 Für jede weitere Stunde wird eine Aufwandsentschädigung von CHF 150 in
@@ -131,22 +127,24 @@ Das Amt teilt dem oder der Dritten mit, wenn der Arbeitsaufwand voraussichtlich 
 5
 In Ausnahmefällen, insbesondere zum Zweck der wissenschaftlichen Forschung oder bei öffentlichem Interesse, kann das Amt eine Ermässigung
 gewähren oder von der Erhebung einer Gebühr absehen. *
+2
+
 § 7
 Änderung der Dienstordnung der Finanz- und Kirchendirektion
 1
-Die Dienstordnung vom 21. Dezember 19991) der Finanz- und Kirchendirektion wird wie folgt geändert: ... 2)
+Die Dienstordnung vom 21. Dezember 19993) der Finanz- und Kirchendirektion wird wie folgt geändert: ... 4)
 § 8
 Aufhebung der Dienstordnung des Statistischen Amtes
 1
-Die Dienstordnung vom 12. Oktober 1999 3) des Statistischen Amtes wird aufgehoben.
+Die Dienstordnung vom 12. Oktober 1999 5) des Statistischen Amtes wird aufgehoben.
 § 9
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. September 2008 in Kraft.
 
-1) GS 33.996, SGS 142.11
-2) GS 36.693
-3) GS 33.787, SGS 142.12
+3) GS 33.996, SGS 142.11
+4) GS 36.693
+5) GS 33.787, SGS 142.12
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -156,8 +154,8 @@ GS 36.0691
 
 4
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -486,6 +484,16 @@ GS 2017.006
 geändert
 
 GS 2019.020
+
+10.05.2022
+
+01.06.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.051
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -498,7 +506,7 @@ GS 36.0691
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -826,16 +834,26 @@ eingefügt
 
 GS 2017.006
 
+Anhang 1
+
+10.05.2022
+
+01.06.2022
+
+Inhalt geändert
+
+GS 2022.051
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0691
 
-Anhang 1: Einzelheiten der Statistischen Erhebungen (§ 4)
+SGS 107.11 – Anhang 1
 
-1. Kantonale Statistische Erhebungen (§ 4 Absatz 1)
+Anhang 1: Einzelheiten der Statistischen Erhebungen (§ 4)
+1. Kantonale Statistische Erhebungen (§ 4 Abs. 1)
 a. Steuerstatistik
 Erhebungsgegenstand:
-
 Art der Erhebung:
 Datenbeschaffung bei:
 Auskunftspflicht:
@@ -844,18 +862,18 @@ Periodizität:
 Referenz Kanton
 
 Staatssteuern: Anzahl Steuerpflichtige (natürliche und juristische
-Personen), deren Steuerfaktoren (Einkommen und Vermögen bzw.
-Gewinn und Kapital) sowie die Steuererträge daraus. Separate
-Erfassung der Quellensteuern.
+Personen), deren Steuerfaktoren (Einkommen und Vermögen
+bzw. Gewinn und Kapital) sowie die Steuererträge daraus. Separate Erfassung der Quellensteuern.
 Registererhebung: Kantonales Steuerregister
 Steuerverwaltung, Kanton Basel-Landschaft
 Ja
 Kalenderjahr
 Jährlich
-SGS 107.11: § 4 Absatz 1 Buchstabe a
+SGS 107.11: § 4 Abs. 1 Bst. a
 
 b. Steuerfüsse und -sätze, Gebühren und Ersatzabgaben
-Erhebungsgegenstand: Budgets, Steuern- und Gebührenverzeichnis der Gemeinden
+ErhebungsgegenBudgets, Steuern- und Gebührenverzeichnis der Gemeinden
+stand:
 Art der Erhebung:
 Vollerhebung
 Datenbeschaffung bei: Gemeinden
@@ -866,10 +884,9 @@ Kalenderjahr
 Periodizität:
 Jährlich
 Referenz Kanton
-SGS 107.11: § 4 Absatz 1 Buchstabe b
+SGS 107.11: § 4 Abs. 1 Bst. b
 c. Bodenpreisstatistik
 Erhebungsgegenstand:
-
 Art der Erhebung:
 Datenbeschaffung bei:
 Auskunftspflicht:
@@ -879,7 +896,6 @@ Referenz Kanton
 d. Energiestatistik
 Erhebungsgegenstand:
 Art der Erhebung:
-
 Datenbeschaffung bei:
 Auskunftspflicht:
 Referenzperiode:
@@ -894,20 +910,21 @@ Grundbuchamt, Kanton Basel-Landschaft
 Ja
 Kalenderjahr
 Jährlich
-SGS 107.11: § 4 Absatz 1 Buchstabe c
-
+SGS 107.11: § 4 Abs. 1 Bst. c
 Energieverbrauch, Energieproduktion, Energieträger
-Synthesestatistk, Erhebung: Leitungsgebundene Energieträger
+Synthesestatistik, Erhebung: Leitungsgebundene Energieträger
 (Erdgas, Fernwärme, Elektrizität), Schätzung: Nicht leitungsgebundene Energieträger (Heizöl, Holz, etc.)
 Energieproduzenten, Energieversorger, Grossverbraucher
 Ja
 Kalenderjahr
 2-jährlich
-SGS 490: § 3 Absatz 2 Buchstabe c; SGS 107.11: § 4 Absatz 1
-Buchstabe d
+SGS 490: § 3 Abs. 2 Bst. c; SGS 107.11: § 4 Abs. 1 Bst. d
 
-2
-2. Vom Bund angeordnete Statistiktätigkeiten, erweitert um kantonale Statistische Erhebungen (§ 4 Absatz 2)
+1/5
+
+SGS 107.11 – Anhang 1
+
+2. Vom Bund angeordnete Statistiktätigkeiten, erweitert um kantonale Statistische Erhebungen (§ 4 Abs. 2)
 a. Staatsfinanzstatistik
 Erhebungsgegenstand:
 Art der Erhebung:
@@ -924,11 +941,12 @@ Finanzverwaltung, Kanton Basel-Landschaft
 Ja
 Kalenderjahr
 Jährlich
-SGS 107.11: § 4 Absatz 2 Buchstabe a
+SGS 107.11: § 4 Abs. 2 Bst. a
 SR 431.012.1: Anhang 137
 
 b. Gemeindefinanzstatistik
-Erhebungsgegenstand: Jahresrechnungen und Budgets der Gemeinden
+ErhebungsgegenJahresrechnungen und Budgets der Gemeinden
+stand:
 Art der Erhebung:
 Vollerhebung
 Datenbeschaffung bei: Gemeinden
@@ -939,27 +957,33 @@ Kalenderjahr
 Periodizität:
 Jährlich
 Referenz Kanton
-SGS 107.11: § 4 Absatz 2 Buchstabe b
+SGS 107.11: § 4 Abs. 2 Bst. b
 Referenz Bund
 SR 431.012.1: Anhang 137
 c. Bevölkerungsstatistik
-Erhebungsgegenstand: Bevölkerungsbestand sowie Bevölkerungsbewegungen nach ausgewählten Merkmalen
+Erhebungsgegenstand:
 Art der Erhebung:
-Registererhebung: Kantonales Personenregister arbo
-Datenbeschaffung bei: Statistisches Amt, Fachstelle Kantonales Personenregister arbo,
-Kanton Basel-Landschaft
+Datenbeschaffung bei:
 Auskunftspflicht:
-Ja
 Referenzperiode:
-Stichtag
 Periodizität:
-Quartalsweise
 Referenz Kanton
-SGS 107.11: § 4 Absatz 2 Buchstabe c
 Referenz Bund
+
+Bevölkerungsbestand sowie Bevölkerungsbewegungen nach
+ausgewählten Merkmalen
+Registererhebung: Kantonales Personenregister arbo
+Statistisches Amt, Fachstelle Register, Kanton Basel-Landschaft
+Ja
+Stichtag
+Quartalsweise
+SGS 107.11: § 4 Abs. 2 Bst. c
 SR 431.012.1: Anhang 99
+
 d. Statistik der Lernenden
-Erhebungsgegenstand: Personen in Ausbildungsgängen an Baselbieter Schulen vom Kindergarten bis zur Höheren Berufsbildung nach ausgewählten
+ErhebungsgegenPersonen in Ausbildungsgängen an Baselbieter Schulen vom
+stand:
+Kindergarten bis zur Höheren Berufsbildung nach ausgewählten
 Merkmalen
 Art der Erhebung:
 Vollerhebung
@@ -971,16 +995,18 @@ Stichtag 1. November
 Periodizität:
 Jährlich
 Referenz Kanton
-SGS 107.11: § 4 Absatz 2 Buchstabe d
+SGS 107.11: § 4 Abs. 2 Bst. d
 Referenz Bund
 SR 431.012.1: Anhang 69
 e. Statistik des Schulpersonals
-Erhebungsgegenstand: Schulpersonal nach ausgewählten Merkmalen der Bildungsinstitutionen aller Bildungsstufen vom Kindergarten bis zur Tertiärstufe
-(ohne Hochschulen)
-Art der Erhebung:
-Vollerhebung (Kantonale und kommunale Schulen: Registererhebung, Kantonales Personalamt)
+ErhebungsgegenSchulpersonal nach ausgewählten Merkmalen der Bildungsinstistand:
+tutionen aller Bildungsstufen vom Kindergarten bis zur Tertiärstufe (ohne Hochschulen)
 
-3
+2/5
+
+SGS 107.11 – Anhang 1
+
+Art der Erhebung:
 Datenbeschaffung bei:
 Auskunftspflicht:
 Referenzperiode:
@@ -988,15 +1014,17 @@ Periodizität:
 Referenz Kanton
 Referenz Bund
 
+Vollerhebung (Kantonale und kommunale Schulen: Registererhebung, Kantonales Personalamt)
 Bildungsinstitutionen; Personalamt, Kanton Basel-Landschaft
 Ja
 Stichtag 1. November
 Jährlich
-SGS 107.11: § 4 Absatz 2 Buchstabe e
+SGS 107.11: § 4 Abs. 2 Bst. e
 SR 431.012.1: Anhang 71
 
 f. Gebäude- und Wohnungsstatistik
-Erhebungsgegenstand: Gebäude und Wohnungen nach ausgewählten Merkmalen
+ErhebungsgegenGebäude und Wohnungen nach ausgewählten Merkmalen
+stand:
 Art der Erhebung:
 Vollerhebung; Registererhebung
 Datenbeschaffung bei: Kantonales Gebäude- und Wohnungsregister (GWR)
@@ -1007,15 +1035,16 @@ Stichtag
 Periodizität:
 Jährlich
 Referenz Kanton
-SGS 107.11: § 4 Absatz 2 Buchstabe f
+SGS 107.11: § 4 Abs. 2 Bst. f
 Referenz Bund
 SR 431.012.1: Anhang 100
 g. Bau- und Wohnbaustatistik
-Erhebungsgegenstand: Anzahl, Kosten und Merkmale der geplanten, der im Bau befindlichen sowie der getätigten bewilligungspflichtigen Bauten; öffentliche Bauprojekte und Unterhaltsarbeiten
+ErhebungsgegenAnzahl, Kosten und Merkmale der geplanten, der im Bau befindlistand:
+chen sowie der getätigten bewilligungspflichtigen Bauten; öffentliche Bauprojekte und Unterhaltsarbeiten
 Art der Erhebung:
 Vollerhebung
-Datenbeschaffung bei: Bauherren, Architekten, Immobilienverwaltungen, Amtsstellen und
-Gemeinden
+Datenbeschaffung bei: Bauherren, Architekten, Immobilienverwaltungen, Amtsstellen
+und Gemeinden
 Auskunftspflicht:
 Ja
 Referenzperiode:
@@ -1023,11 +1052,12 @@ Stichtag
 Periodizität:
 Quartalsweise
 Referenz Kanton
-SGS 107.11: § 4 Absatz 2 Buchstabe g
+SGS 107.11: § 4 Abs. 2 Bst. g
 Referenz Bund
 SR 431.012.1: Anhang 41
 h. Statistik der leerstehenden Wohnungen und Geschäftslokale
-Erhebungsgegenstand: Anzahl und Merkmale leerstehender Wohnungen und Einfamilienhäuser
+ErhebungsgegenAnzahl und Merkmale leerstehender Wohnungen und Einfamilistand:
+enhäuser
 Art der Erhebung:
 Vollerhebung
 Datenbeschaffung bei: Eigentümer/-innen, Liegenschaftsverwaltungen
@@ -1038,38 +1068,40 @@ Stichtag 1. Juni
 Periodizität:
 Jährlich
 Referenz Kanton
-SGS 107.11: § 4 Absatz 2 Buchstabe h
+SGS 107.11: § 4 Abs. 2 Bst. h
 Referenz Bund
 SR 431.012.1: Anhang 43
-
-3. Vom Bund angeordnete Statistiktätigkeiten (§ 4 Absatz 3)
+3. Vom Bund angeordnete Statistiktätigkeiten (§ 4 Abs. 3)
 a. Krankenhausstatistik
 Erhebungsgegenstand:
-
 Art der Erhebung:
 Datenbeschaffung bei:
+
+Betriebe nach Rechtsform, Art der Tätigkeit, Einrichtung und Ausstattung, Betten, Pflegetage und Austritte, Anzahl und Struktur
+der Beschäftigten, Finanzbuchhaltung, Kostenrechnung
+Vollerhebung
+Krankenhäuser und Geburtshäuser
+3/5
+
+SGS 107.11 – Anhang 1
+
 Auskunftspflicht:
 Referenzperiode:
 Periodizität:
-
-Betriebe nach Rechtsform, Art der Tätigkeit, Einrichtung und Ausstattung, Betten, Pflegetage und Austritte, Anzahl und Struktur der
-Beschäftigten, Finanzbuchhaltung, Kostenrechnung
-Vollerhebung
-Krankenhäuser und Geburtshäuser
-Ja
-Kalenderjahr
-Jährlich
-
-4
 Referenz Kanton
 Referenz Bund
 
-SGS 107.11: § 4 Absatz 3 Buchstabe a
+Ja
+Kalenderjahr
+Jährlich
+SGS 107.11: § 4 Abs. 3 Bst. a
 SR 431.012.1: Anhang 59
 
 b. Medizinische Statistik
-Erhebungsgegenstand: Soziodemografische Merkmale, Angaben über die Aufenthalte und
-die entsprechenden Kosten, Diagnose- und Operationscodes stationär behandelter Personen
+ErhebungsgegenSoziodemografische Merkmale, Angaben über die Aufenthalte
+stand:
+und die entsprechenden Kosten, Diagnose- und Operationscodes
+stationär behandelter Personen
 Art der Erhebung:
 Vollerhebung
 Datenbeschaffung bei: Krankenhäuser und Geburtshäuser
@@ -1080,13 +1112,12 @@ Kalenderjahr
 Periodizität:
 Jährlich
 Referenz Kanton
-SGS 107.11: § 4 Absatz 3 Buchstabe b
+SGS 107.11: § 4 Abs. 3 Bst. b
 Referenz Bund
 SR 431.012.1: Anhang 62
 c. Statistik der sozialmedizinischen Institutionen
-Erhebungsgegenstand: Betriebe nach Rechtsform, verfügbare Plätze, Anzahl und Struktur
-der Angestellten und der Klient/innen, Betriebsergebnis, Defizitdeckung und Anlagebuchhaltung, Kostenträgerrechnung, Erträge,
-Finanzbuchhaltung
+ErhebungsgegenBetriebe nach Rechtsform, verfügbare Plätze, Anzahl und Strukstand:
+tur der Angestellten und der Klient/innen, Betriebsergebnis, Defizitdeckung und Anlagebuchhaltung, Kostenträgerrechnung, Erträge, Finanzbuchhaltung
 Art der Erhebung:
 Vollerhebung
 Datenbeschaffung bei: Alters- und Pflegeheime, Institutionen zur stationären Betreuung
@@ -1099,7 +1130,7 @@ Kalenderjahr
 Periodizität:
 Jährlich
 Referenz Kanton
-SGS 107.11: § 4 Absatz 3 Buchstabe c
+SGS 107.11: § 4 Abs. 3 Bst. c
 Referenz Bund
 SR 431.012.1: Anhang 58
 d. Spitexstatistik
@@ -1113,24 +1144,19 @@ Referenz Kanton
 Referenz Bund
 e. Sozialhilfestatistik
 Erhebungsgegenstand:
-
 Art der Erhebung:
 Datenbeschaffung bei:
 Auskunftspflicht:
-Referenzperiode:
-Periodizität:
-Referenz Kanton
 
 Rechtsform, Angebot und Tätigkeitsgebiet, Anzahl und Struktur
 der Beschäftigten und der Klient/innen, Betriebsbuchhaltung
 Vollerhebung
-Organisationen, Betriebe und selbstständigerwerbende Pflegefachfrauen und -männer, die Hilfe und Pflege zuhause anbieten
+Organisationen, Betriebe und selbstständig erwerbende Pflegefachfrauen und -männer, die Hilfe und Pflege zuhause anbieten
 Ja
 Kalenderjahr
 Jährlich
-SGS 107.11: § 4 Absatz 3 Buchstabe d
+SGS 107.11: § 4 Abs. 3 Bst. d
 SR 431.012.1: Anhang 60
-
 Zahl der Sozialhilfeempfängerinnen und -empfänger, die Art der
 bezogenen bedarfsabhängigen Sozialleistungen, die Dauer des
 Bezugs sowie die Familienstruktur der Leistungsempfangenden
@@ -1138,18 +1164,22 @@ Vollerhebung
 Gemeinden; Kantonales Sozialamt, Kanton Basel-Landschaft
 (Alimentenbevorschussung)
 Ja
-Kalenderjahr
-Jährlich
-SGS 107.11: § 4 Absatz 3 Buchstabe e
+4/5
 
-5
+SGS 107.11 – Anhang 1
+
+Referenzperiode:
+Periodizität:
+Referenz Kanton
 Referenz Bund
 
+Kalenderjahr
+Jährlich
+SGS 107.11: § 4 Abs. 3 Bst. e
 SR 431.012.1: Anhang 67
 
 f. Statistik der Bildungsabschlüsse
-Erhebungsgegenstand:
-Abschlüsse auf der Sekundarstufe II sowie der höheren Berufsbildung nach soziodemografischen Merkmalen der Kandidierenden und Diplomierten
+Erhebungsgegenstand: Abschlüsse auf der Sekundarstufe II sowie der höheren Berufsbildung nach soziodemografischen Merkmalen der Kandidierenden und Diplomierten
 Art der Erhebung:
 Vollerhebung
 Datenbeschaffung bei:
@@ -1161,6 +1191,8 @@ Kalenderjahr
 Periodizität:
 Jährlich
 Referenz Kanton
-SGS 107.11: § 4 Absatz 3 Buchstabe f
+SGS 107.11: § 4 Abs. 3 Bst. f
 Referenz Bund
 SR 431.012.1: Anhang 70
+
+5/5
