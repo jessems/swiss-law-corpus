@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/152"
 title: "Ordonnance du 1<sup>er</sup> mars 2006 concernant la navigation civile de l'administration fédérale (ONCAF)"
 short: "ONCAF"
 lang: "fr"
-version: "2016-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/152/20160215/fr/xml/fedlex-data-admin-ch-eli-cc-2006-152-20160215-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/152/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2006-152-20220601-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance <br>concernant la navigation civile <br>de l’administration fédér
 
 (ONCAF)
 
-du 1<sup>er</sup> mars 2006 (Etat le 15 février 2016)
+du 1<sup>er</sup> mars 2006 (État le 1<sup>er</sup> juin 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 56, al. 1, de la loi fédérale du 3 octobre 1975 sur la navigation intérieure (LNI) [^1],
+vu l’art. 56, al. 2<sup>bis</sup>, de la loi fédérale du 3 octobre 1975 <br>sur la navigation intérieure (LNI)[^1],[^2]
 
 arrête:
 
@@ -30,11 +30,11 @@ arrête:
 
 <sup>1</sup> La présente ordonnance contient des dispositions complémentaires à la LNI concernant la navigation civile de l’administration fédérale.
 
-<sup>2</sup> Elle s’applique aux bateaux achetés, loués, pris en leasing, empruntés ou réquisitionnés par l’administration fédérale pour les tâches de la Confédération (bateaux de l’administration) et à leurs conducteurs sur les eaux publiques à l’intérieur des frontières nationales.[^2]
+<sup>2</sup> Elle s’applique aux bateaux achetés, loués, pris en leasing, empruntés ou réquisitionnés par l’administration fédérale pour les tâches de la Confédération (bateaux de l’administration) et à leurs conducteurs sur les voies navigables suisses, y compris celles qui sont frontalières.[^3]
 
-<sup>3</sup> Sauf dispositions contraires de la présente ordonnance ou d’accords internationaux, l’ordonnance du 8 novembre 1978 sur la navigation dans les eaux suisses[^3] est applicable.
+<sup>3</sup> Sauf dispositions contraires de la présente ordonnance ou d’accords internationaux, l’ordonnance du 8 novembre 1978 sur la navigation dans les eaux suisses[^4] est applicable.
 
-###### Art. 1a[^4] Permis de conduire fédéral pour conducteurs de bateaux
+###### Art. 1a[^5] Permis de conduire fédéral pour conducteurs de bateaux
 
 Est réputé permis de conduire fédéral pour conducteurs de bateaux un permis de conduire cantonal pour conducteurs de bateaux portant le logo officiel de la Confédération suisse.
 
@@ -54,15 +54,15 @@ L’Office de la circulation routière et de la navigation de l’armée (OCRNA)
 - a. la surveillance de l’application de la présente ordonnance au sein de l’admi-nistration fédérale;
 - b. la réception par type, l’immatriculation et le contrôle périodique des bateaux de l’administration;
 - c. l’admission des conducteurs de bateaux de l’administration fédérale;
-- d.[^5] l’octroi et le retrait du permis fédéral de navigation, du permis de conduire fédéral pour conducteurs de bateaux et du permis fédéral pour experts aux examens;
+- d.[^6] l’octroi et le retrait du permis fédéral de navigation, du permis de conduire fédéral pour conducteurs de bateaux et du permis fédéral pour experts aux examens;
 - e. la représentation de la Confédération en tant qu’office de la navigation auprès de l’Association des services de la navigation et de l’Office fédéral des transports.
 
 <sup>2</sup>
 
-La Formation d’application du génie et du sauvetage de l’armée suisse est compétente pour:[^6]
+La Formation d’application génie/sauvetage/NBC de l’armée est compétente pour:[^7]
 
 - a. la formation et la formation continue des conducteurs de bateaux de l’admi-nistration fédérale;
-- b.[^7] la mise à disposition du personnel spécialisé requis pour la formation et l’examen ainsi que des experts aux examens conformément aux directives de l’OCRNA.
+- b.[^8] la mise à disposition du personnel spécialisé requis pour la formation et l’examen ainsi que des experts aux examens conformément aux directives de l’OCRNA.
 
 <sup>3</sup>
 
@@ -86,15 +86,15 @@ L’armasuisse est compétente pour:
 
 <sup>2</sup> L’OCRNA peut, dans certains cas, autoriser l’utilisation de signes distinctifs mili-taires.
 
-<sup>3</sup> Il est permis de déroger aux prescriptions civiles sur les gaz d’échappement pour les bateaux de l’administration si l’engagement sur les eaux frontalières l’exige.[^8]
+<sup>3</sup> Il est permis de déroger aux prescriptions civiles sur les gaz d’échappement pour les bateaux de l’administration si l’engagement sur les eaux frontalières l’exige.[^9]
 
 ###### Art. 5 Utilisation
 
-<sup>1</sup> Les bateaux de l’administration ne peuvent être conduits et utilisés que par des employés de la Confédération. Ceux-ci doivent être titulaires du permis de conduire fédéral pour conducteurs de bateaux de la catégorie correspondante.[^9]
+<sup>1</sup> Les bateaux de l’administration ne peuvent être conduits et utilisés que par des employés de la Confédération. Ceux-ci doivent être titulaires du permis de conduire fédéral pour conducteurs de bateaux de la catégorie correspondante.[^10]
 
-<sup>1bis</sup> Le personnel civil des chantiers navals ne peut conduire des bateaux de l’administration que pour effectuer des courses de transfert et d’essai. A cette fin, un permis de conduire cantonal de la catégorie correspondante est suffisant.[^10]
+<sup>1bis</sup> Le personnel civil des chantiers navals ne peut conduire des bateaux de l’administration que pour effectuer des courses de transfert et d’essai. A cette fin, un permis de conduire cantonal de la catégorie correspondante est suffisant.[^11]
 
-<sup>1ter</sup> Pour les membres de la police, le permis de conduire cantonal de la catégorie correspondante est suffisant pour accomplir leurs activités de service. A l’issue de la formation complémentaire, le commandement de la Formation d’application du génie et du sauvetage délivre l’autorisation de conduire militaire pour une durée de cinq ans.[^11]
+<sup>1ter</sup> Les membres de la police, des corps de sapeurs-pompiers et des services sanitaires n’ont pas besoin d’un permis de conduire fédéral lorsqu’ils conduisent des bateaux de l’administration avec un permis de conduire cantonal de la catégorie correspondante pendant leurs activités professionnelles. À l’issue de la formation complémentaire, le commandement de la Formation d’application génie/sauvetage/<br>NBC leur délivre l’autorisation de conduire des bateaux de l’administration pour une durée de cinq ans au plus.[^12]
 
 <sup>2</sup> Les bateaux de l’administration ne doivent être utilisés que pour des courses de service.
 
@@ -108,7 +108,7 @@ Les bateaux de l’administration peuvent être loués à des tiers aux conditio
 
 - a. la location est en lien avec l’accomplissement de tâches fédérales;
 - b. les bateaux et leur équipement satisfont aux prescriptions civiles et aux exigences techniques civiles, et
-- c. un contrat a été conclu par écrit.[^12]
+- c. un contrat a été conclu par écrit.[^13]
 
 <sup>2</sup> Les bateaux de l’administration loués doivent être conduits par des personnes qui possèdent le permis de conduire fédéral ou cantonal pour conducteurs de bateaux de la catégorie correspondante.
 
@@ -118,7 +118,7 @@ Les bateaux de l’administration peuvent être loués à des tiers aux conditio
 
 Les unités administratives sont responsables de l’entretien de leurs bateaux. Elles confient les travaux d’entretien à des entreprises spécialisées. Les crédits nécessaires sont inscrits au budget des unités administratives compétentes.
 
-###### Art. 8 Moyens de sauvetage[^13]
+###### Art. 8 Moyens de sauvetage[^14]
 
 <sup>1</sup>
 
@@ -127,7 +127,7 @@ Les gilets de sauvetage sont portés:
 - a. à bord des embarcations ouvertes et des engins flottants;
 - b. à bord d’autres bateaux à l’arrêt et durant le travail, aux endroits où existe le risque de tomber à l’eau.
 
-<sup>2</sup> Les art. 134 et 134*a* de l’ordonnance du 8 novembre 1978 sur la navigation intérieure[^14] s’appliquent aux moyens de sauvetage pour engins de sport nautique de compétition.[^15]
+<sup>2</sup> Les art. 134 et 134*a* de l’ordonnance du 8 novembre 1978 sur la navigation intérieure[^15] s’appliquent aux moyens de sauvetage pour engins de sport nautique de compétition.[^16]
 
 # Section 3 Conducteurs de bateaux
 
@@ -141,7 +141,7 @@ Les gilets de sauvetage sont portés:
 
 <sup>4</sup> La Confédération peut convenir d’une participation aux frais de formation avec la personne à instruire.
 
-###### Art. 10[^16] Examen
+###### Art. 10[^17] Examen
 
 Les aspirants conducteurs de bateaux passent les examens devant des experts militaires.
 
@@ -153,7 +153,7 @@ Les aspirants conducteurs de bateaux passent les examens devant des experts mili
 
 <sup>3</sup> L’OCRNA procède au retrait du permis lorsqu’il y a un motif de retrait conformément à la LNI ou lorsque les conditions d’ordre médical ou caractériel ne sont plus remplies.
 
-<sup>4</sup> A la fin des rapports de travail, la personne employée doit rendre à l’OCRNA son permis de conduire fédéral pour conducteurs de bateaux. Sur demande, le permis fédéral peut être converti par le canton de domicile en un permis de conduire cantonal pour conducteurs de bateaux correspondant.[^17]
+<sup>4</sup> A la fin des rapports de travail, la personne employée doit rendre à l’OCRNA son permis de conduire fédéral pour conducteurs de bateaux. Sur demande, le permis fédéral peut être converti par le canton de domicile en un permis de conduire cantonal pour conducteurs de bateaux correspondant.[^18]
 
 # Section 4 Dispositions complémentaires
 
@@ -167,15 +167,21 @@ Les aspirants conducteurs de bateaux passent les examens devant des experts mili
 
 ###### Art. 13 Accidents, dommages
 
-En cas d’accident ou de dommage, le Centre de dommages du Département fédéral de la défense, de la protection de la population et des sports est compétent pour le règlement des sinistres et la décision de première instance concernant le recours et les participations aux dommages. Par ailleurs, les art. 19 à 22 de l’ordonnance du 23 février 2005 concernant les véhicules automobiles de la Confédération et leurs conducteurs[^18] sont applicables par analogie.
+En cas d’accident ou de dommage, le Centre de dommages du Département fédéral de la défense, de la protection de la population et des sports est compétent pour le règlement des sinistres et la décision de première instance concernant le recours et les participations aux dommages. Par ailleurs, les art. 19 à 22 de l’ordonnance du 23 février 2005 concernant les véhicules automobiles de la Confédération et leurs conducteurs[^19] sont applicables par analogie.
+
+###### Art. 13a[^20] Transport de marchandises dangereuses
+
+<sup>1</sup> Le transport de marchandises dangereuses est réglé dans l’annexe.
+
+<sup>2</sup> Le Département fédéral de la défense, de la protection de la population et des sports peut modifier l’annexe avec le consentement du Département fédéral de l’environnement, des transports, de l’énergie et de la communication.
 
 # Section 5 Dispositions finales
 
 ###### Art. 14 Abrogation du droit en vigueur
 
-L’ordonnance du 6 décembre 1982 sur les bateaux de l’administration fédérale et leurs conducteurs[^19] est abrogée.
+L’ordonnance du 6 décembre 1982 sur les bateaux de l’administration fédérale et leurs conducteurs[^21] est abrogée.
 
-###### Art. 14a[^20] Disposition transitoire
+###### Art. 14a[^22] Disposition transitoire
 
 Les formations à l’utilisation de radars de bateaux sont reconnues avec effet rétroactif au 1<sup>er</sup> janvier 1995. Sur demande, l’OCRNA délivre une patente radar.
 
@@ -183,23 +189,108 @@ Les formations à l’utilisation de radars de bateaux sont reconnues avec effet
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2006.
 
+Annexe
+
+(art. 13*a*)
+
+# Dispositions sur le transport de marchandises dangereuses
+
+## Partie 1 Dispositions générales
+
+### 110 Champ d’application et applicabilité
+
+- 111 De manière générale, le transport de marchandises dangereuses est interdit sur les voies navigables suisses, y compris celles qui sont frontalières. Les exceptions sont énumérées dans la présente annexe.
+- 112 La responsabilité du respect des présentes dispositions incombe au conducteur du bateau.
+- 113 L’OCRNA peut accorder, avec le consentement de l’OFT, d’autres exceptions, en particulier aux dispositions concernant le mode de transport des marchandises, les bateaux à employer ainsi que le marquage des colis, des conteneurs, des bateaux et des groupes électrogènes.
+
+### 120 Exemptions liées à la nature de l’opération de transport
+
+- 121
+  La présente annexe ne s’applique pas:
+  - a. aux transports de machines ou de matériels qui comportent des marchandises dangereuses dans leur structure ou leur circuit de fonctionnement, à condition que des mesures soient prises pour empêcher toute fuite de contenu dans des conditions normales de transport;
+  - b. aux transports d’urgence destinés à sauver des vies humaines ou à protéger l’environnement, à condition que toutes les mesures soient prises afin que la sécurité de ces transports soit assurée;
+  - c. aux transports de marchandises dangereuses dont sont équipées certaines personnes se trouvant à bord.
+
+### 130 Exemptions liées au transport de gaz
+
+- 131
+  La présente annexe ne s’applique pas au transport:
+  - a. des gaz contenus dans les bouteilles de plongée, à condition que toutes les mesures soient prises pour assurer la sécurité du transport;
+  - b. des gaz contenus dans les pièces ou les superstructures du bateau;
+  - c. des gaz contenus dans les réservoirs à carburant des véhicules transportés.
+
+### 140 Exemptions liées au transport de carburants liquides
+
+- 141 La présente annexe ne s’applique pas au transport du carburant qui sert à la propulsion du bateau ou au fonctionnement de ses équipements, notamment de celui qui se trouve dans des récipients de réserve portatifs (jerricanes) fixés aux installations prévues à cet effet ou emportés en étant arrimés sûrement.
+
+### 150 Exemptions liées au transport de dispositifs de stockage et de production d’énergie électrique
+
+- 151
+  La présente annexe ne s’applique pas aux dispositifs de stockage et de production d’énergie électrique (p. ex. batteries au lithium, condensateurs électriques, condensateurs asymétriques, dispositifs de stockage à hydrure métallique et batteries à combustible):
+  - a. installés dans des bateaux effectuant une opération de transport et qui sont destinés à leur propulsion ou au fonctionnement d’un de leurs équipements;
+  - b. contenus dans un équipement utilisé ou destiné à une utilisation durant le transport et dont le fonctionnement doit être assuré (p. ex. un ordinateur portable);
+  - c. servant de batteries installées dans des véhicules, des machines de chantier ou d’autres moyens de transport transportés en tant que chargement, et destinées à leur propulsion ou au fonctionnement d’un de leurs équipements.
+
+## Partie 2 Classification
+
+- 210 La classification des marchandises dangereuses (p. ex. attribution des numéros ONU, des codes de classification et des éventuels groupes d’emballages) est régie par le RID[^23].
+
+## Partie 3 Liste des marchandises dangereuses et des dispositions spéciales
+
+- *(réservé)*
+
+## Partie 4 Dispositions relatives à l’utilisation des emballages
+
+- 410 Les marchandises dangereuses doivent être transportées exclusivement dans les emballages homologués tels que jerricanes, fûts, caisses, bouteilles ou récipients sous pression. Les emballages non étanches ou endommagés ne doivent pas être utilisés.
+
+## Partie 5 Dispositions relatives à l’expédition
+
+- *(réservé)*
+
+## Partie 6 Dispositions relatives à la construction des emballages et des citernes et aux contrôles qu’ils doivent subir
+
+- *(réservé)*
+
+## Partie 7 Dispositions concernant le transport, le chargement, le déchargement et la manutention
+
+- 710 Les différentes parties d’un chargement de marchandises dangereuses doivent être disposées et assurées de manière à éviter tout déplacement pendant le trajet.
+
+## Partie 8 Dispositions relatives aux équipages, à l’équipement, à l’exploitation des bateaux et à la documentation
+
+### 810 Dispositions générales relatives aux bateaux et au matériel de bord
+
+- *(**réservé**)*
+
+### 820 Dispositions relatives à la formation des conducteurs de bateaux
+
+- *(réservé)*
+
+### 830 Dispositions diverses à observer par les équipages
+
+- 831 Il est interdit de fumer pendant le transport, le chargement et le déchargement, sauf à l’endroit désigné à cet effet.
+- 832 En cas d’accident mettant en péril des personnes ou l’environnement, un périmètre de sécurité doit être établi autour de la zone dangereuse, et les services de sauvetage civils doivent être alertés.
+- 833 Les membres d’équipage sont tenus de participer aux opérations de secours.
+
 [^1]: RS 747.201
-[^2]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
-[^3]: RS 747.201.1
-[^4]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
+[^2]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 306).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 306).
+[^4]: RS 747.201.1
+[^5]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
-[^8]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
-[^10]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 306).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
+[^9]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
 [^11]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
+[^12]: Introduit par le ch. I de l’O du 13 janv. 2016 (RO 2016 409). Nouvelle teneur selon le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 306).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
-[^14]: RS 747.201.1
-[^15]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
+[^15]: RS 747.201.1
+[^16]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
-[^18]: RS 514.31
-[^19]: [RO 1982 2248]
-[^20]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
+[^19]: RS 514.31
+[^20]: Introduit par le le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 306).
+[^21]: [RO 1982 2248]
+[^22]: Introduit par le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 15 fév. 2016 (RO 2016 409).
+[^23]: Le texte du RID (appendice C de la Convention du 9 mai 1980 relative aux transports internationaux ferroviaires; COTIF; RS 0.742.403.12) n’est pas publié dans le RS). Il peut être téléchargé sur le site Internet de l’Organisation intergouvernementale pour les transports internationaux ferroviaires (OTIF) à l’adresse www.otif.org > Marchandises dangereuses.
