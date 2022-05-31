@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordinanza del 17 novembre 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia (Org-DFGP)"
 short: "Org-DFGP"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2000-57-20210101-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2000-57-20220601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Dipartimento federale<br>di giustizia e p
 
 (Org-DFGP)
 
-del 17 novembre 1999 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 17 novembre 1999 (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -268,13 +268,15 @@ Fedpol dirige:
 
 <sup>2</sup> Il Consiglio federale concorda con i Cantoni le modalità della collaborazione di cui al capoverso 1, in particolare per quanto concerne l’esecuzione dei compiti, l’organizzazione e il finanziamento.
 
-## Sezione 5:[^68] Segreteria di Stato della migrazione[^69]
+<sup>3</sup> Fedpol può concludere autonomamente convenzioni di natura operativa, tecnica e amministrativa con le autorità cantonali di perseguimento penale al fine di adempiere i suoi compiti legali.[^68]
+
+## Sezione 5:[^69] Segreteria di Stato della migrazione[^70]
 
 ###### Art. 12 Obiettivi e funzioni
 
 <sup>1</sup>
 
-La Segreteria di Stato della migrazione (SEM) è l’autorità competente della Confederazione in materia di immigrazione ed emigrazione, di diritto degli stranieri, di diritto d’asilo e dei rifugiati nonché di cittadinanza svizzera. Essa persegue in particolare gli obiettivi seguenti:[^70]
+La Segreteria di Stato della migrazione (SEM) è l’autorità competente della Confederazione in materia di immigrazione ed emigrazione, di diritto degli stranieri, di diritto d’asilo e dei rifugiati nonché di cittadinanza svizzera. Essa persegue in particolare gli obiettivi seguenti:[^71]
 
 - a.
   garantire una politica degli stranieri coerente, segnatamente per quanto concerne:
@@ -285,7 +287,7 @@ La Segreteria di Stato della migrazione (SEM) è l’autorità competente della 
 
 <sup>2</sup>
 
-Per conseguire gli obiettivi di cui al capoverso 1 nei settori degli stranieri e della cittadinanza svizzera, la SEM[^71] svolge le funzioni seguenti:
+Per conseguire gli obiettivi di cui al capoverso 1 nei settori degli stranieri e della cittadinanza svizzera, la SEM[^72] svolge le funzioni seguenti:
 
 - a. in collaborazione con il DFAE e altri servizi federali interessati, elabora le basi della politica svizzera in materia di visti, sviluppa strategie di lotta contro gli abusi nel settore del diritto degli stranieri tenendo conto della situazione internazionale e attua tali strategie;
 - b. in collaborazione con il DEFR, valuta gli interessi globali dell’economia nel settore della politica degli stranieri;
@@ -310,43 +312,43 @@ Per conseguire gli obiettivi di cui al capoverso 1 nei settori dell’asilo e de
 
 <sup>1</sup> La SEM istruisce i ricorsi interposti al Consiglio federale per violazione di trattati internazionali concernenti la libera circolazione delle persone e il domicilio.
 
-<sup>2</sup> Prepara, d’intesa con il DFAE, trattati internazionali sulla riammissione e il transito, sul versamento di sussidi secondo l’articolo 114 della legge del 26 giugno 1998[^72] sull’asilo, nonché su partenariati in materia di migrazione e li esegue.[^73]
+<sup>2</sup> Prepara, d’intesa con il DFAE, trattati internazionali sulla riammissione e il transito, sul versamento di sussidi secondo l’articolo 114 della legge del 26 giugno 1998[^73] sull’asilo, nonché su partenariati in materia di migrazione e li esegue.[^74]
 
 <sup>3</sup> Rilascia documenti di legittimazione per rifugiati, persone sprovviste di documenti e apolidi.
 
-<sup>4</sup> Gestisce un servizio di informazione e di consulenza per il collocamento di praticanti.[^74]
+<sup>4</sup> Gestisce un servizio di informazione e di consulenza per il collocamento di praticanti.[^75]
 
 ###### Art. 14 Competenze speciali
 
 <sup>1</sup> La SEM è autorizzato a sbrigare autonomamente tutti gli affari concernenti la cittadinanza svizzera.
 
-<sup>2</sup> È autorizzato a interporre ricorso presso il Tribunale federale contro decisioni cantonali di ultima istanza in materia di diritto degli stranieri e di cittadinanza.[^75]
+<sup>2</sup> È autorizzato a interporre ricorso presso il Tribunale federale contro decisioni cantonali di ultima istanza in materia di diritto degli stranieri e di cittadinanza.[^76]
 
 <sup>3</sup> È competente in materia di riconoscimento di apolidi.
 
 ## Sezione 6: ...
 
-###### Art. 15 e 16[^76]
+###### Art. 15 e 16[^77]
 
 ## Sezione 7: ...
 
-###### Art. 17 e 18[^77]
+###### Art. 17 e 18[^78]
 
 ## Sezione 8: ...
 
-###### Art. 19 a 21[^78]
+###### Art. 19 a 21[^79]
 
 ## Sezione 9: ...
 
-###### Art. 22 a 24[^79]
+###### Art. 22 a 24[^80]
 
 # Capitolo 3: Unità dell’Amministrazione federale decentralizzata
 
-## Sezione 1:[^80] Servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
+## Sezione 1:[^81] Servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
 
-###### Art. 25[^81]
+###### Art. 25[^82]
 
-Il servizio incaricato della sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni ai sensi dell’articolo 3 della legge federale del 18 marzo 2016[^82] sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT) è aggregato amministrativamente alla Segreteria generale.
+Il servizio incaricato della sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni ai sensi dell’articolo 3 della legge federale del 18 marzo 2016[^83] sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT) è aggregato amministrativamente alla Segreteria generale.
 
 ###### Art. 26 e 27
 
@@ -358,49 +360,49 @@ Abrogati
 
 <sup>1</sup> Quale centro di documentazione e di ricerca in materia di diritto comparato, di diritto estero e di diritto internazionale, l’Istituto svizzero di diritto comparato (ISDC) rende accessibili ad autorità e privati informazioni sul diritto estero e redige perizie su questioni giuridiche che rientrano nel suo campo d’attività.
 
-<sup>2</sup> Il suo statuto, i suoi compiti e la sua organizzazione sono retti dalla legge federale del 6 ottobre 1978[^83] sull’Istituto svizzero di diritto comparato.
+<sup>2</sup> Il suo statuto, i suoi compiti e la sua organizzazione sono retti dalla legge federale del 6 ottobre 1978[^84] sull’Istituto svizzero di diritto comparato.
 
 ## Sezione 3: Istituto federale della proprietà intellettuale
 
 ###### Art. 29
 
-<sup>1</sup> Conformemente alla legge federale del 24 marzo 1995[^84] sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale (LIPI), l’IPI è l’autorità competente della Confederazione in materia di diritto dei beni immateriali. Esso assolve i suoi compiti conformemente alle leggi e agli accordi internazionali vigenti[^85].
+<sup>1</sup> Conformemente alla legge federale del 24 marzo 1995[^85] sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale (LIPI), l’IPI è l’autorità competente della Confederazione in materia di diritto dei beni immateriali. Esso assolve i suoi compiti conformemente alle leggi e agli accordi internazionali vigenti[^86].
 
 <sup>2</sup> L’IPI assolve i compiti relativi a questioni economiche generali e gli altri compiti affidatigli dal Consiglio federale sotto la vigilanza del Dipartimento.
 
-<sup>3</sup> L’IPI è autorizzato, nella sua sfera di competenze, a presentare ricorso davanti al Tribunale federale.[^86]
+<sup>3</sup> L’IPI è autorizzato, nella sua sfera di competenze, a presentare ricorso davanti al Tribunale federale.[^87]
 
-## Sezione 4:[^87] Autorità federale di sorveglianza dei revisori
+## Sezione 4:[^88] Autorità federale di sorveglianza dei revisori
 
 ###### Art. 29a
 
 <sup>1</sup> L’Autorità federale di sorveglianza dei revisori è l’autorità specializzata della Confederazione per l’abilitazione di persone fisiche e imprese di revisione a fornire servizi di revisione previsti dalla legge, per la sorveglianza degli organi di revisione di società con azioni quotate in borsa e per la concessione dell’assistenza amministrativa e giudiziaria in materia di sorveglianza dei revisori.
 
-<sup>2</sup> Il suo statuto, i suoi compiti e le sue competenze nonché la sua organizzazione si basano sulla legge del 16 dicembre 2005[^88] sui revisori, sull’ordinanza del 22 agosto 2007[^89] sui revisori e sui pertinenti accordi internazionali.
+<sup>2</sup> Il suo statuto, i suoi compiti e le sue competenze nonché la sua organizzazione si basano sulla legge del 16 dicembre 2005[^89] sui revisori, sull’ordinanza del 22 agosto 2007[^90] sui revisori e sui pertinenti accordi internazionali.
 
-## Sezione 5:[^90] Commissione federale delle case da gioco
+## Sezione 5:[^91] Commissione federale delle case da gioco
 
 ###### Art. 29b
 
-<sup>1</sup> L’organizzazione e i compiti della Commissione federale delle case da gioco sono retti dagli articoli 46–53 della legge del 18 dicembre 1998[^91] sulle case da gioco.
+<sup>1</sup> L’organizzazione e i compiti della Commissione federale delle case da gioco sono retti dagli articoli 46–53 della legge del 18 dicembre 1998[^92] sulle case da gioco.
 
 <sup>2</sup> La Commissione federale delle case da gioco e la sua segreteria sono aggregate amministrativamente alla Segreteria generale.
 
-## Sezione 6:[^92] Commissione arbitrale federale per la gestione dei diritti d’autore e dei diritti affini
+## Sezione 6:[^93] Commissione arbitrale federale per la gestione dei diritti d’autore e dei diritti affini
 
 ###### Art. 29c
 
-<sup>1</sup> L’organizzazione e i compiti della Commissione federale per la gestione dei diritti d’autore e dei diritti affini sono retti dagli articoli 55–60 della legge federale del 9 ottobre 1992[^93] sul diritto d’autore e sui diritti di protezione affini.
+<sup>1</sup> L’organizzazione e i compiti della Commissione federale per la gestione dei diritti d’autore e dei diritti affini sono retti dagli articoli 55–60 della legge federale del 9 ottobre 1992[^94] sul diritto d’autore e sui diritti di protezione affini.
 
 <sup>2</sup> La Commissione arbitrale federale per la gestione dei diritti d’autore e dei diritti affini e la sua segreteria sono aggregate amministrativamente alla Segreteria generale.
 
-## Sezione 7:[^94] Istituto federale di metrologia
+## Sezione 7:[^95] Istituto federale di metrologia
 
 ###### Art. 29d
 
 <sup>1</sup> L’Istituto federale di metrologia (METAS) è l’autorità competente della Confederazione in materia di metrologia.
 
-<sup>2</sup> La sua organizzazione e i suoi compiti sono retti dalla legge del 17 giugno 2011[^95] sulla metrologia e dalla legge del 17 giugno 2011[^96] sull’Istituto federale di metrologia.
+<sup>2</sup> La sua organizzazione e i suoi compiti sono retti dalla legge del 17 giugno 2011[^96] sulla metrologia e dalla legge del 17 giugno 2011[^97] sull’Istituto federale di metrologia.
 
 <sup>3</sup> Nella sua sfera di competenze, il METAS ha diritto di ricorrere al Tribunale federale.
 
@@ -424,13 +426,13 @@ I
 
 L’atto normativo seguente è abrogato:
 
-Ordinanza del 7 settembre 1977[^97] sulla rappresentanza del Consiglio federale davanti alla Corte e Commissione europee dei diritti dell’uomo
+Ordinanza del 7 settembre 1977[^98] sulla rappresentanza del Consiglio federale davanti alla Corte e Commissione europee dei diritti dell’uomo
 
 II
 
 Gli atti normativi seguenti sono modificati come segue:
 
-...*[^98]*
+...*[^99]*
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
@@ -499,34 +501,35 @@ Gli atti normativi seguenti sono modificati come segue:
 [^65]: Introdotto dal n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 4787).
 [^66]: Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787). Nuovo testo giusta l’all. 4 n. II 9 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 [^67]: Introdotto dal n. I dell’O del 2 mar. 2018, in vigore dal 15 apr. 2018 (RU 2018 1241).
-[^68]: Nuovo testo giusta il n. I dell’O del 3 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4813).
-[^69]: Nuovo testo giusta il n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4451).
+[^68]: Introdotta dal n. I 6 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^69]: Nuovo testo giusta il n. I dell’O del 3 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4813).
 [^70]: Nuovo testo giusta il n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4451).
-[^71]: Nuova epressione giusta il n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4451). Di detta mod. è tenuto conto in tutto il presente testo.
-[^72]: RS 142.31
-[^73]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020 (RU 2020 4003).
-[^74]: Nuovo testo giusta l’art. 76 n. 2 dell’O del 7 ott. 2015 sugli Svizzeri all’estero, in vigore dal 1° nov. 2015 (RU 2015 3879).
-[^75]: Nuovo testo giusta il n. II 10 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^76]: Abrogati dal n. II 2 dell’O del 25 giu. 2003, con effetto dal 1° lug. 2003 (RU 2003 2122).
-[^77]: Abrogati dal n. I dell’O del 28 giu. 2000, con effetto dal 1° lug. 2000 (RU 2000 1849).
-[^78]: Abrogati dall’all. n. 3 dell’O del 21 nov. 2012 sull’Istituto federale di metrologia, con effetto dal 1° gen. 2013 (RU 2012 6887).
-[^79]: Abrogati dal n. I dell’O del 3 nov. 2004, con effetto dal 1° gen. 2005 (RU 2004 4813).
-[^80]: Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5051).
-[^81]: Nuovo testo giusta l’art. 73 n. 1 dell’O del 15 nov. 2017 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 147).
-[^82]: RS 780.1
-[^83]: [RU 1979 56, 1997 896, 2006 2197 all. n. 40. RU 2019 3199 art. 23 cpv. 1]. Vedi ora la LF del 28 set. 2018 (RS 425.1).
-[^84]: RS 172.010.31
-[^85]: RS 231.1–232.23, 0.231.0-0.232.163
-[^86]: Introdotto dal n. II 10 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^87]: Introdotta dall’all. n. II 2 dell’O del 22 ago. 2007 sui revisori, in vigore dal 1° set. 2007 (RU 2007 3989).
-[^88]: RS 221.302
+[^71]: Nuovo testo giusta il n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4451).
+[^72]: Nuova epressione giusta il n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4451). Di detta mod. è tenuto conto in tutto il presente testo.
+[^73]: RS 142.31
+[^74]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020 (RU 2020 4003).
+[^75]: Nuovo testo giusta l’art. 76 n. 2 dell’O del 7 ott. 2015 sugli Svizzeri all’estero, in vigore dal 1° nov. 2015 (RU 2015 3879).
+[^76]: Nuovo testo giusta il n. II 10 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^77]: Abrogati dal n. II 2 dell’O del 25 giu. 2003, con effetto dal 1° lug. 2003 (RU 2003 2122).
+[^78]: Abrogati dal n. I dell’O del 28 giu. 2000, con effetto dal 1° lug. 2000 (RU 2000 1849).
+[^79]: Abrogati dall’all. n. 3 dell’O del 21 nov. 2012 sull’Istituto federale di metrologia, con effetto dal 1° gen. 2013 (RU 2012 6887).
+[^80]: Abrogati dal n. I dell’O del 3 nov. 2004, con effetto dal 1° gen. 2005 (RU 2004 4813).
+[^81]: Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5051).
+[^82]: Nuovo testo giusta l’art. 73 n. 1 dell’O del 15 nov. 2017 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 147).
+[^83]: RS 780.1
+[^84]: [RU 1979 56, 1997 896, 2006 2197 all. n. 40. RU 2019 3199 art. 23 cpv. 1]. Vedi ora la LF del 28 set. 2018 (RS 425.1).
+[^85]: RS 172.010.31
+[^86]: RS 231.1–232.23, 0.231.0-0.232.163
+[^87]: Introdotto dal n. II 10 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^88]: Introdotta dall’all. n. II 2 dell’O del 22 ago. 2007 sui revisori, in vigore dal 1° set. 2007 (RU 2007 3989).
 [^89]: RS 221.302
-[^90]: Introdotta dal n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5051).
-[^91]: [RU 2000 677, 2006 2197 all. n. 133 5599 I 15. RU 2018 5103 all. n. I 2 ]. Vedi ora la LF del 29 set. 2017 sui giochi in denaro (RS 935.51).
-[^92]: Introdotta dal n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5051).
-[^93]: RS 231.1
-[^94]: Introdotta dall’all. n. 3 dell’O del 21 nov. 2012 sull’Istituto federale di metrologia, in vigore dal 1° gen. 2013 (RU 2012 6887).
-[^95]: RS 941.20
-[^96]: RS 941.27
-[^97]: [RU 1977 1549]
-[^98]: Le mod. possono essere consultate alla RU 2000 291.
+[^90]: RS 221.302
+[^91]: Introdotta dal n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5051).
+[^92]: [RU 2000 677, 2006 2197 all. n. 133 5599 I 15. RU 2018 5103 all. n. I 2 ]. Vedi ora la LF del 29 set. 2017 sui giochi in denaro (RS 935.51).
+[^93]: Introdotta dal n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5051).
+[^94]: RS 231.1
+[^95]: Introdotta dall’all. n. 3 dell’O del 21 nov. 2012 sull’Istituto federale di metrologia, in vigore dal 1° gen. 2013 (RU 2012 6887).
+[^96]: RS 941.20
+[^97]: RS 941.27
+[^98]: [RU 1977 1549]
+[^99]: Le mod. possono essere consultate alla RU 2000 291.
