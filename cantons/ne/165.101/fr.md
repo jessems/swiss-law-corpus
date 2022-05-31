@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "165.101"
 title: "Règlement d'exécution de la loi sur la profession d'avocat ou d'avocate"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208732/fr"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/219717/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10609"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'exécution de la loi sur la profession d'avocat ou
 d'avocate (RLAv)
 
 Etat au
-25 mai 2021
+1er juin 2022
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la libre circulation des avocats (loi sur les avocats, LLCA),
@@ -226,14 +226,14 @@ mars, juin, septembre et novembre.
 2
 
 Selon les besoins, la commission a le choix de fixer une cinquième session
-facultative.
+facultative en janvier.
 
 8)
 
 Teneur selon A du 18 janvier 2012 (FO 2012 N° 3) avec effet au 1er février 2012
 Teneur selon A du 25 juin 2012 (FO 2012 N° 26) avec effet au 1 er juillet 2012
-10) Teneur selon A du 23 août 2006 (FO 2006 N° 64) et A du 25 juin 2012 (FO 2012 N° 26) avec
-effet au 1er juillet 2012
+10) Teneur selon A du 23 août 2006 (FO 2006 N° 64), A du 25 juin 2012 (FO 2012 N° 26) avec
+effet au 1er juillet 2012 et A du 1er juin 2022 (FO 2022 N° 22) avec effet immédiat
 9)
 
 3
@@ -241,8 +241,17 @@ effet au 1er juillet 2012
 165.101
 3
 
-Elle en arrête les dates.
+Abrogé.
 
+4
+
+Faute de minimum cinq candidats et candidates inscrit-e-s à la session de
+janvier, cette dernière est annulée.
+5
+
+Les candidats et candidates inscrit-e-s à la session de janvier doivent
+simultanément s’inscrire à la session de mars dans le cas où la session
+facultative devait être annulée.
 b) formalités
 d'inscription
 
@@ -264,11 +273,17 @@ maîtres ou maîtresses de stage attestant la durée légale.
 c) délai
 d'inscription
 
-Art. 1612) 1La demande est adressée au service deux mois au moins avant le
-début de la session choisie.
+Art. 1612) 1La demande est adressée au service six semaines au moins avant
+le début de la session choisie.
+L’inscription est définitive et faute de motif légitime, le candidat ou la
+candidate qui se retire de l’examen ou qui ne se présente pas est censé-e avoir
+échoué.
+1bis
+
 2
 
-La commission peut limiter à onze le nombre de candidats et candidates admises à la session.
+Le nombre de candidats et candidates admis par session est limité à douze.
+
 3
 
 L'admission est alors opérée en fonction de l'ordre d'inscription.
@@ -280,13 +295,17 @@ b) épreuves
 écrites
 
 Art. 1713) L'examen comporte trois épreuves écrites et une épreuve orale.
-Art. 1814) 1L'examen comporte trois épreuves écrites, soit la rédaction d'un acte
-de procédure, d'un recours et d'une consultation, dans tout domaine du droit
-mais en tous les cas un en droit privé et un en droit public ou pénal.
+Art. 1814) 1La demande est adressée au service six semaines au moins avant
+le début de la session choisie.
+L’inscription est définitive et faute de motif légitime, le candidat ou la
+candidate qui se retire de l’examen ou qui ne se présente pas est censé-e avoir
+échoué.
+1bis
+
 2
 
-La commission taxe chacun des travaux de l'appréciation réussi ou non réussi
-délivrée à la majorité de ses membres.
+Le nombre de candidats et candidates admis par session est limité à douze.
+
 3
 
 Le candidat ou la candidate n'est admis-e à l'épreuve orale que si deux de ses
@@ -299,6 +318,19 @@ disposition que la documentation choisie par la commission.
 
 Les épreuves se déroulent chacune sur une journée, selon un horaire fixé par
 la commission d'examen.
+
+11)
+
+Teneur selon A du 23 août 2006 (FO 2006 N° 64) et A du 3 décembre 2007 (FO 2007 N° 92)
+Teneur selon A du 25 juin 2012 (FO 2012 N° 26) avec effet au 1 er juillet 2012 et A du 1er juin
+2022 (FO 2022 N° 22) avec effet immédiat
+13) Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+14) Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+12)
+
+4
+
+165.101
 c) épreuve orale
 
 Art. 1915) 1L'examen oral débute par une plaidoirie d’une durée maximale de
@@ -310,19 +342,6 @@ L'examen oral comprend en outre une épreuve en trois parties équivalentes
 (réflexion sur une question juridique de tout ordre; règles de procédure civile,
 pénale ou administrative; normes applicables à la profession d'avocat-e) d'une
 durée de 30 minutes au moins.
-
-11)
-
-Teneur selon A du 23 août 2006 (FO 2006 N° 64) et A du 3 décembre 2007 (FO 2007 N° 92)
-Teneur selon A du 25 juin 2012 (FO 2012 N° 26) avec effet au 1 er juillet 2012
-13) Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-14) Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-15) Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-12)
-
-4
-
-165.101
 3
 
 La commission apprécie globalement l'examen oral, qu'elle qualifie de réussi
@@ -391,6 +410,16 @@ Les délais fixés pour s'inscrire ou se réinscrire à l'examen peuvent être
 prolongés par le département pour de justes motifs.
 Intendance
 
+15)
+
+Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+17) Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+16)
+
+5
+
+165.101
 Art. 26 1Après consultation de la commission, le service fournit les locaux, le
 matériel et la documentation nécessaires aux examens.
 2
@@ -401,16 +430,6 @@ ou surveillantes.
 
 Les candidats et les candidates se munissent de la documentation et des
 ouvrages indiqués par la commission.
-
-16)
-17)
-
-Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-
-5
-
-165.101
 
 CHAPITRE 4
 Liste des avocates et des avocats titulaires d'un brevet neuchâtelois
@@ -460,6 +479,10 @@ visé par cette organisation.
 
 L'avocat-e peut être invité-e par le service à fournir d'autres renseignements ou
 à produire d'autres pièces.
+
+6
+
+165.101
 b) pour les avocat- Art. 31 Hormis les pièces justificatives mentionnées à l'article 30, alinéa 1,
 e-s ressortisl'avocat-e ressortissant-e d'un Etat membre de l'UE ou de l'AELE doit déposer
 sant-e-s d'un
@@ -475,10 +498,6 @@ justificatifs nécessaires à la constatation que, durant cette période, il ou 
 a exercé une activité effective et régulière en droit suisse, soit d'une
 attestation de l'autorité de surveillance démontrant qu'il ou elle a passé avec
 succès un entretien de vérification de ses compétences professionnelles.
-
-6
-
-165.101
 Décision
 
 Art. 32
@@ -538,6 +557,9 @@ Compléments
 Art. 37 L'avocat-e peut être invité-e par le service à fournir d'autres
 renseignements ou à produire d'autres pièces.
 
+7
+
+165.101
 Décision
 
 Art. 38
@@ -563,9 +585,6 @@ Publication
 
 Art. 40 L'inscription au tableau public est publiée dans la Feuille officielle.
 
-7
-
-165.101
 CHAPITRE 7
 Epreuve d'aptitude
 Requête
@@ -623,9 +642,11 @@ de l'épreuve et l'intendance.
 Appréciation de
 l'épreuve
 
+8
+
+165.101
 Art. 4818) Les articles 18 et 19 sont applicables par analogie à l'appréciation de
 l'épreuve.
-
 Communication
 des résultats
 
@@ -639,13 +660,6 @@ membre de la commission, est transmise au service.
 
 Une expédition en est remise séance tenante à l'avocat-e.
 
-18)
-
-8
-
-Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-
-165.101
 CHAPITRE 8
 Entretien de vérification des compétences professionnelles
 Requête
@@ -704,6 +718,14 @@ Art. 57 L'entretien est suffisant ou insuffisant.
 Communication du Art. 58 1A la fin de l'entretien, le président ou la présidente de la commission
 résultat
 communique à l'avocat-e par écrit le résultat de l'entretien.
+
+18)
+
+Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+
+9
+
+165.101
 2
 
 Une attestation portant sur le résultat de l'entretien, signée du président ou de
@@ -718,13 +740,6 @@ Couverture exigée
 
 Art. 5919)
 
-19)
-
-Abrogé par A du 3 décembre 2007 (FO 2007 N° 92)
-
-9
-
-165.101
 CHAPITRE 10
 Dispositions finales
 Abrogation du
@@ -757,12 +772,13 @@ gré trois attestations de plaidoiries ou six attestations de participation. Il 
 est au surplus tenu(e) de plaider devant la commission, conformément à l'article
 19, alinéa 1, du présent arrêté.
 
-20)
+19)
 
+Abrogé par A du 3 décembre 2007 (FO 2007 N° 92)
 FO 1999 No 1
-Non publié
+21) Non publié
 22) FO 2007 N° 92
-21)
+20)
 
 10
 
