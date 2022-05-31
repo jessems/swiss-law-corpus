@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Ordinanza del 20 ottobre 2010 sul controllo del latte (OCL)"
 short: "OCL"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2010-713-20200701-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2010-713-20220601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul controllo del latte
 
 (OCL)
 
-del 20 ottobre 2010 (Stato 1° luglio 2020) (Stato 1° luglio 2020)
+del 20 ottobre 2010 (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -69,16 +69,16 @@ La presente ordinanza disciplina:
 
 <sup>3</sup>
 
-Essi registrano regolarmente nel sistema dʼinformazione per i dati di laboratorio (ALIS) di cui allʼordinanza 6 giugno 2014[^6] concernente i sistemi dʼinformazione per il servizio veterinario pubblico i seguenti dati:
+Essi registrano regolarmente nel sistema d’informazione per i risultati dei controlli e delle analisi di cui all’ordinanza del 27 aprile 2022[^6] concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare i seguenti dati:[^7]
 
 - a. la provenienza dei campioni analizzati per la rilevazione delle epizoozie soggette all’obbligo di notifica e delle resistenze agli antibiotici;
 - b. i risultati di queste analisi;
 - c. i numeri di identificazione delle aziende detentrici di animali e degli animali da cui provengono i campioni oppure, se nessuno di questi numeri è disponibile, il nome e lʼindirizzo del detentore degli animali;
-- d. i risultati delle analisi effettuate nellʼambito della presente ordinanza e delle disposizioni emanate dal DFI in virtù dellʼarticolo 2 della presente ordinanza concernenti lʼigiene nella produzione lattiera.[^7]
+- d. i risultati delle analisi effettuate nellʼambito della presente ordinanza e delle disposizioni emanate dal DFI in virtù dellʼarticolo 2 della presente ordinanza concernenti lʼigiene nella produzione lattiera.[^8]
 
 ###### Art. 7 Accesso ai dati relativi al controllo del latte
 
-<sup>1</sup> LʼUSAV, il laboratorio nazionale di riferimento (art. 13) e le autorità cantonali di esecuzione hanno accesso ai dati relativi al controllo del latte registrati in ALIS per il tramite del sistema dʼinformazione per i dati del servizio veterinario pubblico raccolti nell’ambito dellʼesecuzione (ASAN) di cui allʼordinanza del 6 giugno 2014[^8] concernente i sistemi dʼinformazione per il servizio veterinario pubblico.[^9]
+<sup>1</sup> I diritti di trattamento e di consultazione dell’USAV, dell’UFAG e delle autorità cantonali di esecuzione relativi ai dati di controllo sono retti dall’ordinanza del 27 aprile 2022[^9] concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare.[^10]
 
 <sup>2</sup> I valorizzatori che acquistano il latte direttamente presso i produttori (primi acquirenti di latte) hanno accesso ai dati relativi al controllo del latte per loro rilevanti.
 
@@ -96,7 +96,7 @@ Le organizzazioni dei produttori e dei valorizzatori possono stabilire riduzioni
 
 <sup>4</sup> Il servizio di amministrazione è responsabile dell’incasso e riscuote ogni anno i contributi dei primi acquirenti di latte.
 
-###### Art. 10[^10] Piano di controllo nazionale pluriennale
+###### Art. 10[^11] Piano di controllo nazionale pluriennale
 
 LʼUSAV elabora un piano di controllo nazionale pluriennale insieme allʼUfficio federale dellʼagricoltura e dopo aver sentito le autorità cantonali di esecuzione.
 
@@ -104,13 +104,13 @@ LʼUSAV elabora un piano di controllo nazionale pluriennale insieme allʼUfficio
 
 ###### Art. 11 Laboratori di prova
 
-<sup>1</sup> Le organizzazioni dei produttori e dei valorizzatori designano, d’intesa con l’USAV[^11], i laboratori di prova incaricati del controllo del latte.
+<sup>1</sup> Le organizzazioni dei produttori e dei valorizzatori designano, d’intesa con l’USAV[^12], i laboratori di prova incaricati del controllo del latte.
 
 <sup>2</sup>
 
-I laboratori di prova devono essere gestiti e valutati secondo la norma europea EN ISO/IEC 17025 – «Criteri generali per la competenza dei laboratori ad eseguire prove e/o tarature»[^12] nonché:
+I laboratori di prova devono essere gestiti e valutati secondo la norma europea EN ISO/IEC 17025 – «Criteri generali per la competenza dei laboratori ad eseguire prove e/o tarature»[^13] nonché:
 
-- a. essere accreditati secondo l’ordinanza del 17 giugno 1996[^13] sull’accreditamento e sulla designazione;
+- a. essere accreditati secondo l’ordinanza del 17 giugno 1996[^14] sull’accreditamento e sulla designazione;
 - b. essere riconosciuti dalla Svizzera nel quadro di un accordo internazionale; oppure
 - c. essere autorizzati o riconosciuti in altro modo secondo il diritto svizzero.
 
@@ -134,7 +134,7 @@ Il laboratorio nazionale di riferimento ha i seguenti compiti:
 - b. svolge i test di idoneità per i laboratori di prova di cui all’articolo 11;
 - c. assicura il coordinamento tra i laboratori di prova e il laboratorio di riferimento dell'Unione europea.
 
-<sup>3</sup> Per lo svolgimento dei test di idoneità, il laboratorio nazionale di riferimento è accreditato dal Servizio di accreditamento svizzero, conformemente all’ordinanza del 17 giugno 1996[^14] sull’accreditamento e sulla designazione.
+<sup>3</sup> Per lo svolgimento dei test di idoneità, il laboratorio nazionale di riferimento è accreditato dal Servizio di accreditamento svizzero, conformemente all’ordinanza del 17 giugno 1996[^15] sull’accreditamento e sulla designazione.
 
 # Sezione 4: Controllo delle aziende detentrici di animali e degli animali
 
@@ -151,11 +151,11 @@ Il bestiame da latte deve essere controllato per verificare se:
 
 <sup>3</sup> Se vi è il sospetto che un animale non soddisfi le condizioni sanitarie o le esigenze riguardanti i medicamenti, esso deve essere sottoposto ad una visita veterinaria.
 
-<sup>4</sup> ...[^15]
+<sup>4</sup> ...[^16]
 
-<sup>5</sup> I controlli si basano sull’ordinanza del 27 maggio 2020[^16] sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso.[^17]
+<sup>5</sup> I controlli si basano sull’ordinanza del 27 maggio 2020[^17] sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso.[^18]
 
-<sup>6</sup> ...[^18]
+<sup>6</sup> ...[^19]
 
 # Sezione 5: Provvedimenti amministrativi
 
@@ -179,13 +179,13 @@ Salvo disposizioni contrarie, l’esecuzione della presente ordinanza spetta all
 
 ###### Art. 17 Diritto previgente: abrogazione
 
-L’ordinanza del 23 novembre 2005[^19] concernente la qualità del latte è abrogata.
+L’ordinanza del 23 novembre 2005[^20] concernente la qualità del latte è abrogata.
 
 ###### Art. 18 Modifica del diritto vigente
 
 Le seguenti ordinanze sono modificate come segue:
 
-…[^20]
+…[^21]
 
 ###### Art. 19 Disposizione transitoria
 
@@ -203,17 +203,18 @@ Fino al 31 dicembre 2014, per la designazione dei laboratori di prova incaricati
 [^4]: Nuovo testo giusta il n. I 12 dellʼO del 4 set. 2013 (riorganizzazione del settore della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
 [^5]: Introdotto dal n. II 2 dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
 [^6]: RS 916.408
-[^7]: Introdotto dal n. I dell’O del 30 nov. 2012 (RU 2012 6857). Nuovo testo giusta l’all. 3 n. II 7 dell’O del 6 giu. 2014 concernente i sistemi dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014 (RU 2014 1691).
-[^8]: RS 916.408
-[^9]: Nuovo testo giusta l’all. 3 n. II 7 dell’O del 6 giu. 2014 concernente i sistemi dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014 (RU 2014 1691).
-[^10]: Nuovo testo giusta il n. I 12 dellʼO del 4 set. 2013 (riorganizzazione del settore della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
-[^11]: Nuova espr. giusta il n. I 12 dellʼO del 4 set. 2013 (riorganizzazione del settore della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041). Di detta mod. è tenuto conto in tutto il presente testo.
-[^12]: Il testo di questa norma può essere consultato gratuitamente od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^13]: RS 946.512
+[^7]: Nuovo testo giusta l’all. 4 n. II 7 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^8]: Introdotto dal n. I dell’O del 30 nov. 2012 (RU 2012 6857). Nuovo testo giusta l’all. 3 n. II 7 dell’O del 6 giu. 2014 concernente i sistemi dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014 (RU 2014 1691).
+[^9]: RS 916.408
+[^10]: Nuovo testo giusta l’all. 4 n. II 7 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^11]: Nuovo testo giusta il n. I 12 dellʼO del 4 set. 2013 (riorganizzazione del settore della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
+[^12]: Nuova espr. giusta il n. I 12 dellʼO del 4 set. 2013 (riorganizzazione del settore della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041). Di detta mod. è tenuto conto in tutto il presente testo.
+[^13]: Il testo di questa norma può essere consultato gratuitamente od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
 [^14]: RS 946.512
-[^15]: Abrogato dall’all. 4 n. 7 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
-[^16]: RS 817.032
-[^17]: Nuovo testo giusta l’all. 4 n. 7 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
-[^18]: Introdotto dal n. 4 dell’all. 3 all’O del 23 ott. 2013 sul coordinamento dei controlli delle aziende agricole (RU 2013 3867).Abrogato dall’all. 4 n. 7 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
-[^19]: [RU 2005 5567, 2006 4863 5217 all n. 5, 2007 6167 all. n. 2, 2008 565, 2009 559]
-[^20]: Le mod. possono essere consultate alla RU 2010 5019.
+[^15]: RS 946.512
+[^16]: Abrogato dall’all. 4 n. 7 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
+[^17]: RS 817.032
+[^18]: Nuovo testo giusta l’all. 4 n. 7 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
+[^19]: Introdotto dal n. 4 dell’all. 3 all’O del 23 ott. 2013 sul coordinamento dei controlli delle aziende agricole (RU 2013 3867).Abrogato dall’all. 4 n. 7 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
+[^20]: [RU 2005 5567; 2006 4863, 5217 all n. 5; 2007 6167 all. n. 2; 2008 565; 2009 559]
+[^21]: Le mod. possono essere consultate alla RU 2010 5019.
