@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "780.100"
 title: "Umweltschutzgesetz Basel-Stadt"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/209133/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/218973/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4538"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Umweltschutzgesetz
 
 Umweltschutzgesetz Basel-Stadt
 (USG BS)
-Vom 13. März 1991 (Stand 1. Januar 2021)
+Vom 13. März 1991 (Stand 1. Juni 2022)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf das Bundesgesetz über den Umweltschutz vom 7. Oktober 1983 1), auf Antrag seiner
 Kommission,
@@ -452,12 +452,19 @@ Die zuständigen Behörden sorgen dafür, dass die betroffene Bevölkerung bei d
 Massnahmen in geeigneter Weise mitwirken kann.
 4
 
+§ 16a 31)
+
+Lademöglichkeiten für Elektroautos
+
+Der Kanton sorgt dafür, dass eine genügende Anzahl öffentlich zugänglicher Parkplätze mit La demöglichkeiten für Elektroautos ausgerüstet ist. Er kann diese Aufgabe an Dritte übertragen.
+1
+
 § 17
 
-Finanzielle Unterstützung von Autoparkgaragen 31)
+Finanzielle Unterstützung von Autoparkgaragen 32)
 
 Jede finanzielle Unterstützung des Baus und Betriebs von Autoparkgaragen durch den Kanton oder
-die Gemeinden Bettingen oder Riehen ist verboten. 32)
+die Gemeinden Bettingen oder Riehen ist verboten. 33)
 2
 Dieses Verbot gilt nicht für:
 a)
@@ -471,26 +478,19 @@ Der Regierungsrat kann Ausnahmen von der Kompensationspflicht gemäss Abs. 2 lit
 Quartieren bewilligen, in denen der Mangel an Privatparkplätzen ausgewiesen ist.
 3
 
-§ 18
-1
-
-Parkieren von Motorfahrzeugen auf Staatsarealen
-
-Auf Staatsarealen, die nicht der Öffentlichkeit zugänglich sind, dürfen nur parkiert werden:
-a)
-Dienstfahrzeuge;
-
 27)
 28)
 29)
 30)
 31)
 32)
+33)
 
 5. Titel in der Fassung des GRB vom 23. 6. 2010, angenommen in der Volksabstimmung vom 28. 11. 2010 (wirksam seit 29. 11. 2010; Ge schäftsnr. 08.2004).
 Fassung vom 20. September 2017, in Kraft seit 23. August 2018 (KB 15.11.2017)
 Eingefügt am 20. September 2017, in Kraft seit 23. August 2018 (KB 15.11.2017)
 Eingefügt am 20. September 2017, in Kraft seit 23. August 2018 (KB 15.11.2017)
+Eingefügt am 14. April 2021, in Kraft seit 1. Juni 2022 (KB 17.04.2021)
 § 17 Titel in der Fassung von § 23 Ziff. 10 des Staatsbeitragsgesetzes vom 11. 12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
 § 17 Abs. 1 in der Fassung von § 23 Ziff. 10 des Staatsbeitragsgesetzes vom 11. 12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
 
@@ -498,15 +498,24 @@ Eingefügt am 20. September 2017, in Kraft seit 23. August 2018 (KB 15.11.2017)
 
 Umweltschutzgesetz
 
-b)
-c)
-2
+§ 18
 
 780.100
 
+Parkieren von Motorfahrzeugen auf Staatsarealen
+
+1
+
+Auf Staatsarealen, die nicht der Öffentlichkeit zugänglich sind, dürfen nur parkiert werden:
+a)
+Dienstfahrzeuge;
+b)
 Fahrzeuge, deren Benützerinnen und Benützer über eine entsprechende Bewilligung der
 Vorsteherin oder des Vorstehers des zuständigen Departements verfügen;
+c)
 Besucherfahrzeuge auf entsprechend gekennzeichneten Parkplätzen.
+
+2
 
 Eine Bewilligung nach Abs. 1 lit. b kann nur erteilt werden:
 a)
@@ -528,10 +537,10 @@ fraglichen Areal befindet.
 
 Die zuständige Behörde erhebt von den Benützerinnen und Benützern mit Bewilligung gemäss Abs.
 2 lit. e ein Entgelt. Entgelte können ebenfalls erhoben werden von Benützerinnen und Benützern mit
-Bewilligung gemäss Abs. 2 lit. c, d und f. 33)
+Bewilligung gemäss Abs. 2 lit. c, d und f. 34)
 3
 
-§ 19 34)
+§ 19 35)
 
 Park-and-Ride-Anlagen
 
@@ -549,8 +558,20 @@ Mit 80% der Bruttoeinnahmen der Pendlerparkkarten und der Besucherparkkarten wir
 geregelt. Der Grosse Rat kann zusätzliche Mittel für diesen Fonds bewilligen.
 1
 
-IV. Nichtionisierende Strahlung 35)
-§ 19 a 36)
+34)
+35)
+
+§ 18 Abs. 3: Zweiter Satz beigefügt durch GRB vom 7. 6. 1995 (wirksam seit 23. 7. 1995).
+§ 19 in der Fassung des GRB vom 21. 9. 2011 (wirksam seit 1. 1. 2012; Geschäftsnr. 10.0492. Gegenvorschlag zur Volksinitiative "Ja zu regionalen Park-and-Ride-Anlagen").
+
+7
+
+Umweltschutzgesetz
+
+780.100
+
+IV. Nichtionisierende Strahlung 36)
+§ 19 a 37)
 
 Kontrolle von Sendeanlagen
 
@@ -561,23 +582,7 @@ in erster Linie Anlagen, die bei der Abnahmemessung den Anlagegrenzwert zu 80% o
 Die Kosten für die Kontrollen sind vom Inhaber oder von der Inhaberin einer Anlage zu tragen.
 1
 
-33)
-34)
-35)
-36)
-
-§ 18 Abs. 3: Zweiter Satz beigefügt durch GRB vom 7. 6. 1995 (wirksam seit 23. 7. 1995).
-§ 19 in der Fassung des GRB vom 21. 9. 2011 (wirksam seit 1. 1. 2012; Geschäftsnr. 10.0492. Gegenvorschlag zur Volksinitiative "Ja zu regionalen Park-and-Ride-Anlagen").
-Titel IV. eingefügt durch GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010; Ratschlag Nr. 08.1550.01, Kommissionsbericht Nr. 08.1550.02).
-§ 19a eingefügt durch GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010; Ratschlag Nr. 08.1550.01, Kommissionsbericht Nr. 08.1550.02).
-
-7
-
-Umweltschutzgesetz
-
-§ 19 b 37)
-
-780.100
+§ 19 b 38)
 
 Immissionsüberwachung durch den Kanton
 
@@ -585,7 +590,7 @@ Die zuständige Behörde überwacht den Stand und die Entwicklung der Immissione
 Grossen Rat jährlich darüber.
 1
 
-§ 19c 38)
+§ 19c 39)
 
 Gesundheitsschutz
 
@@ -593,7 +598,7 @@ Der Kanton wirkt im Rahmen seiner Möglichkeiten auf eine optimale Koordination 
 1
 
 D. Abfälle
-D.I. Allgemeine Bestimmungen 39)
+D.I. Allgemeine Bestimmungen 40)
 § 20
 
 Grundsätze
@@ -607,38 +612,26 @@ Nicht wiederverwertbare Abfälle müssen umweltverträglich beseitigt werden.
 1
 2
 
-§ 20a 40)
+§ 20a 41)
 
-Sauberkeit und Abfallvermeidung 41)
+Sauberkeit und Abfallvermeidung 42)
 
 Wer im öffentlichen Raum in der Stadt Basel Getränke und Esswaren zum unmittelbaren Verzehr
-verkauft, muss Mehrweggeschirr verwenden. 42)
+verkauft, muss Mehrweggeschirr verwenden. 43)
 1bis
 Wer auf privatem Grund im Rahmen einer öffentlichen Veranstaltung mit mehr als 500 Personen
 über die gesamte Veranstaltungsdauer Getränke und Esswaren zum unmittelbaren Verzehr verkauft,
-muss Mehrweggeschirr verwenden. 43)
+muss Mehrweggeschirr verwenden. 44)
 1ter
 Für die Abgabe von Getränken und Esswaren zum unmittelbaren Verzehr in Gebäuden und auf
 Grundstücken, die im Eigentum des Kantons stehen oder vom Kanton genutzt werden, muss Mehrweggeschirr verwendet werden. Für Gebäude und Grundstücke, die vom Kanton an Private vermietet
-oder verpachtet wurden, gilt Abs. 1bis sinngemäss. 44)
+oder verpachtet wurden, gilt Abs. 1bis sinngemäss. 45)
 2
 Von der Regelung gemäss Abs. 1 ausgenommen sind die drei Fasnachtstage sowie der Verkauf von
-Esswaren an der Herbstmesse. 45)
-2bis
-Der Regierungsrat kann insbesondere in folgenden Fällen Ausnahmen von der Mehrweggeschirrpflicht vorsehen: 46)
-a)
-bei Verwendung von rezyklierbaren Einweggebinden (PET-und Glasflaschen, AluDosen) für Getränke, wenn ein Abfallkonzept vorliegt und ein Pfandsystem oder ein geeignetes Sammelsystem den Rücklauf der Gebinde und die Rückführung der Wertstoffe
-in hohem Masse sicherstellt;
-b)
-bei Getränken oder Esswaren, bei denen eine Abgabe in Mehrweggeschirr unverhältnismässig erscheint;
-c)
-bei Verkäufen an Kleinstveranstaltungen wie z.B. an kleinen Strassenfesten.
+Esswaren an der Herbstmesse. 46)
 1
 
-3
-
-… 47)
-
+36)
 37)
 38)
 39)
@@ -649,8 +642,9 @@ bei Verkäufen an Kleinstveranstaltungen wie z.B. an kleinen Strassenfesten.
 44)
 45)
 46)
-47)
 
+Titel IV. eingefügt durch GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010; Ratschlag Nr. 08.1550.01, Kommissionsbericht Nr. 08.1550.02).
+§ 19a eingefügt durch GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010; Ratschlag Nr. 08.1550.01, Kommissionsbericht Nr. 08.1550.02).
 § 19b eingefügt durch GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010; Ratschlag Nr. 08.1550.01, Kommissionsbericht Nr. 08.1550.02).
 § 19c samt Titel eingefügt durch GRB vom 9. 12. 2009, angenommen in der Volksabstimmung vom 13. 6. 2011 (wirksam seit 1. 7. 2011; Ge schäftsnr. 07.1138).
 Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
@@ -660,8 +654,6 @@ Fassung vom 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
 Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
 Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
 Fassung vom 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-Aufgehoben am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
 
 8
 
@@ -669,10 +661,22 @@ Umweltschutzgesetz
 
 780.100
 
+Der Regierungsrat kann insbesondere in folgenden Fällen Ausnahmen von der Mehrweggeschirrpflicht vorsehen: 47)
+a)
+bei Verwendung von rezyklierbaren Einweggebinden (PET-und Glasflaschen, AluDosen) für Getränke, wenn ein Abfallkonzept vorliegt und ein Pfandsystem oder ein geeignetes Sammelsystem den Rücklauf der Gebinde und die Rückführung der Wertstoffe
+in hohem Masse sicherstellt;
+b)
+bei Getränken oder Esswaren, bei denen eine Abgabe in Mehrweggeschirr unverhältnismässig erscheint;
+c)
+bei Verkäufen an Kleinstveranstaltungen wie z.B. an kleinen Strassenfesten.
+2bis
+
+… 48)
 Wer regelmässig Getränke oder Esswaren in Einwegverpackung zum unmittelbaren Verzehr verkauft, muss während der Öffnungszeiten vor der Verkaufsstelle Abfalleimer aufstellen und die Abfälle
-auf eigene Kosten entsorgen. 48)
+auf eigene Kosten entsorgen. 49)
 5
-Die Einwohnergemeinden erlassen für ihr Gebiet mit Abs. 1 bis Abs. 4 vergleichbare Bestimmungen. 49)
+Die Einwohnergemeinden erlassen für ihr Gebiet mit Abs. 1 bis Abs. 4 vergleichbare Bestimmungen. 50)
+3
 4
 
 § 21
@@ -704,7 +708,7 @@ Gemeinden gesammelt und zu den Abfallanlagen oder zu den vom Kanton bezeichneten
 2
 Kanton und Landgemeinden sorgen dafür, dass wiederverwertbare Abfälle separat gesammelt werden.
 3
-… 50)
+… 51)
 1
 
 § 24
@@ -721,7 +725,25 @@ oder sich daran beteiligen. Sie geben dabei kleineren Anlagen in unmittelbarer N
 1
 2
 
+47)
+48)
+49)
+50)
+51)
+
+Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
+Aufgehoben am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
+Fassung vom 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
+Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
+§ 23 Abs. 3 aufgehoben durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998).
+
+9
+
+Umweltschutzgesetz
+
 § 25
+
+780.100
 
 Beseitigung von Sonderabfällen aus Haushaltungen und aus dem Kleingewerbe
 
@@ -737,21 +759,7 @@ betreiben Kanton und Landgemeinden öffentliche Sammelstellen. Dasselbe gilt auc
 der Verkaufsstelle zurückgegeben werden können.
 1
 
-48)
-49)
-50)
-
-Fassung vom 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-Eingefügt am 10. April 2019, in Kraft seit 1. September 2019 (KB 13.04.2019)
-§ 23 Abs. 3 aufgehoben durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998).
-
-9
-
-Umweltschutzgesetz
-
 § 26
-
-780.100
 
 Abfälle aus Industrie und Gewerbe
 
@@ -789,7 +797,7 @@ D.III. Abfallanlagen
 Bewilligungspflicht
 
 Die Baubewilligung für eine Abfallanlage wird nur erteilt, wenn in der Region ein Bedürfnis für die
-Anlage besteht. 51)
+Anlage besteht. 52)
 2
 Für die folgenden Anlagen ist eine Betriebsbewilligung der zuständigen Behörde nötig:
 a)
@@ -803,6 +811,16 @@ Abfallverbrennungsanlagen;
 e)
 Deponien.
 1
+
+52)
+
+§ 29 Abs. 1: Der BR hat diese Bestimmung am 12. 9. 1991 unter dem Vorbehalt genehmigt, dass der Passus «Bedürfnis in der Region» so ausge legt wird, dass ein solches Bedürfnis auch dann besteht, wenn die zu bewilligende Abfallanlage einem überregionalen oder gesamtschweizeri schen Bedürfnis entspricht und der vorgesehene Standort geeignet ist (KtBl 1991 II 366).
+
+10
+
+Umweltschutzgesetz
+
+780.100
 
 Die Betriebsbewilligung wird erteilt, wenn die Betreiberin oder der Betreiber Gewähr für eine umweltverträgliche Ausführung ihrer Tätigkeiten bieten, d. h. wenn insbesondere
 a)
@@ -822,21 +840,10 @@ Abfälle und über die Auswirkungen der Behandlung auf die Umwelt zu berichten. 
 Abfallverbrennungsanlagen
 
 Der Kanton betreibt Abfallverbrennungsanlagen, um anderweitig nicht wiederverwertbare Siedlungsabfälle umweltgerecht zu entsorgen.
-1
-
-51)
-
-§ 29 Abs. 1: Der BR hat diese Bestimmung am 12. 9. 1991 unter dem Vorbehalt genehmigt, dass der Passus «Bedürfnis in der Region» so ausge legt wird, dass ein solches Bedürfnis auch dann besteht, wenn die zu bewilligende Abfallanlage einem überregionalen oder gesamtschweizeri schen Bedürfnis entspricht und der vorgesehene Standort geeignet ist (KtBl 1991 II 366).
-
-10
-
-Umweltschutzgesetz
-
-780.100
-
+2
 Der Kanton sorgt dafür, dass auf seinem Gebiet eine leistungsfähige Abfallverbrennungsanlage für
 die umweltgerechte Entsorgung von Sonderabfällen aus Industrie, Gewerbe und Haushaltungen errichtet und betrieben werden kann.
-2
+1
 
 § 31
 
@@ -857,7 +864,7 @@ In begründeten Fällen kann die zuständige Behörde anordnen, dass einzelne Ab
 Sonderabfälle, bestimmten Abfallanlagen zugeführt werden müssen.
 3
 
-§ 32 52)
+§ 32 53)
 
 Kosten
 
@@ -869,33 +876,19 @@ Sie kann verlangen, dass die Inhaberin oder der Inhaber der Abfälle in einem Be
 die Entsorgung keine schädlichen oder lästigen Auswirkungen auf die Umwelt hat.
 1
 
-D.V. Finanzierung 53)
-§ 33 a 54)
+D.V. Finanzierung 54)
+§ 33 a 55)
 Kanton und Gemeinden decken ihre Kosten für die Entsorgung von Abfällen durch Gebühren der
 Verursacherinnen und Verursacher.
 2
 Verteilungsmassstab sind die zu entsorgenden Abfallmengen, soweit sie sich leicht feststellen lassen
 und soweit sie die Kosten bestimmen. Der Gebührentarif kann Ausnahmen zulassen. Die übrigen
 Kosten können nach anderen dem Grundsatz der Äquivalenz entsprechenden Massstäben verteilt werden.
-3
-Soweit kostendeckende und verursachergerechte Abgaben die umweltverträgliche Entsorgung der
-Siedlungsabfälle gefährden würden, sind andere Arten der Finanzierung zulässig.
 1
 
-E. Belastungen des Bodens
-§ 34
-
-Grundsatz
-
-Böden sollen so erhalten und bewirtschaftet werden, dass sie langfristig nicht geschädigt oder zerstört
-werden und dass ihre Fruchtbarkeit erhalten bleibt.
-2
-Dünger soll nur in Mengen verwendet werden, die auf Boden, Gewässer und pflanzenbauliche Gege benheiten abgestimmt sind.
-1
-
-52)
 53)
 54)
+55)
 
 § 32 aufgehoben durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998).
 Titel V eingefügt durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998).
@@ -907,6 +900,20 @@ Umweltschutzgesetz
 
 780.100
 
+Soweit kostendeckende und verursachergerechte Abgaben die umweltverträgliche Entsorgung der
+Siedlungsabfälle gefährden würden, sind andere Arten der Finanzierung zulässig.
+3
+
+E. Belastungen des Bodens
+§ 34
+
+Grundsatz
+
+Böden sollen so erhalten und bewirtschaftet werden, dass sie langfristig nicht geschädigt oder zerstört
+werden und dass ihre Fruchtbarkeit erhalten bleibt.
+2
+Dünger soll nur in Mengen verwendet werden, die auf Boden, Gewässer und pflanzenbauliche Gege benheiten abgestimmt sind.
+3
 Insbesondere sind Bodenschädigungen und Beeinträchtigungen der Bodenfruchtbarkeit zu vermeiden, welche entstehen durch:
 a)
 das Einbringen von nicht oder nur schwer abbaubaren Stoffen wie Schwermetallen und
@@ -919,7 +926,7 @@ d)
 die mechanische Verdichtung des Bodens;
 e)
 Bodenerosion und Bodenschwund.
-3
+1
 
 § 35
 
@@ -964,7 +971,13 @@ Schneeräumung, Bekämpfung von Glatteis
 Der Regierungsrat kann Gebiete bezeichnen, in denen die Verwendung von bestimmten Auftaumitteln zur Schneeräumung und zur Bekämpfung von Glatteis im Interesse der Erhaltung der Bodenfruchtbarkeit oder der Vegetation verboten ist.
 1
 
+12
+
+Umweltschutzgesetz
+
 § 39
+
+780.100
 
 Altlasten und Bodensanierung
 
@@ -977,12 +990,6 @@ Die Sanierung ist Aufgabe der Verursacherinnen und Verursacher. Können diese ni
 3
 Die zuständige Behörde führt ein Verzeichnis der Altlasten und wesentlichen Bodenverunreinigungen. Das Verzeichnis ist öffentlich.
 1
-
-12
-
-Umweltschutzgesetz
-
-780.100
 
 F. Organisation, Vollzug und Verfahren
 § 40
@@ -1044,7 +1051,13 @@ den Departementen und zwischen den Verwaltungseinheiten sowie die durchgehende B
 Umweltschutzerlasse in allen öffentlichen Betrieben sicher.
 1
 
-§ 42a 55)
+13
+
+Umweltschutzgesetz
+
+§ 42a 56)
+
+780.100
 
 Polizeiliche Kompetenzen Amt für Umwelt und Energie
 
@@ -1060,24 +1073,13 @@ Information und Beratung
 
 Die zuständigen Behörden informieren regelmässig über Fragen des Umweltschutzes, den Stand der
 Umweltbelastung und die Möglichkeiten zur Verminderung dieser Belastung.
-1
-
-55)
-
-§ 42a eingefügt durch GRB vom 12. 11. 2014 (wirksam seit 28. 12. 2014; Geschäftsnr. 14.0248).
-
-13
-
-Umweltschutzgesetz
-
-780.100
-
+2
 Die zuständigen Behörden führen Beratungen über Massnahmen zur Verhütung, Verminderung und
 Beseitigung von Umweltbelastungen durch. Sie können diese Aufgabe privaten Organisationen übertragen.
 3
 Der Kanton und die Landgemeinden informieren die Bevölkerung und das Gewerbe insbesondere
 über die Abfallvermeidung, die Problematik der Abfallbeseitigung und die getrennten Abfallsammlungen.
-2
+1
 
 § 44
 
@@ -1126,15 +1128,25 @@ Private Organisationen, die ihren Sitz im Kanton Basel-Stadt oder Basel-Landscha
 statutengemäss seit mindestens zehn Jahren dem Umweltschutz widmen, sind bei Verfügungen kantonaler Behörden über die Planung, Errichtung oder Änderung von Anlagen, für die eine Umweltverträglichkeitsprüfung nötig ist, beschwerdeberechtigt.
 1
 
-§ 49 56)
+§ 49 57)
+56)
+57)
 
 Sachverständigenkommission
 
+§ 42a eingefügt durch GRB vom 12. 11. 2014 (wirksam seit 28. 12. 2014; Geschäftsnr. 14.0248).
+§ 49 aufgehoben durch § 7 Ziff. 4 des G betr. die Baurekurskommission vom 7. 6. 2000 (wirksam seit 1. 7. 2001, SG 790.100).
+
+14
+
+Umweltschutzgesetz
+
 § 50
+1
+
+780.100
 
 Selbstverpflichtung des Kantons und der Landgemeinden
-
-1
 
 Der Kanton und die Landgemeinden sowie ihre Anstalten und Betriebe
 a)
@@ -1150,16 +1162,6 @@ e)
 ziehen Produkte aus wiederverwertbaren und wiederverwerteten Stoffen vor;
 f)
 vermeiden unnötige Abfälle.
-
-56)
-
-§ 49 aufgehoben durch § 7 Ziff. 4 des G betr. die Baurekurskommission vom 7. 6. 2000 (wirksam seit 1. 7. 2001, SG 790.100).
-
-14
-
-Umweltschutzgesetz
-
-780.100
 
 Behörden, die Privaten Aufträge erteilen oder Beiträge gewähren, verpflichten diese soweit möglich
 auf die gleichen Grundsätze. Diese Verpflichtung gilt auch für ausserkantonale und ausländische Beauftragte.
@@ -1186,7 +1188,7 @@ die mittel- und langfristigen Ziele der Umweltpolitik.
 Der Regierungsrat berichtet in den Vorlagen an den Grossen Rat jeweils auch über die Bedeutung eines Vorhabens für die Umwelt.
 2
 
-§ 51a 57)
+§ 51a 58)
 
 Strafbestimmungen
 
@@ -1221,41 +1223,41 @@ m)
 vorschriftswidrig Auftaumittel verwendet.
 1
 
+2
+
 Versuch und Gehilfenschaft sind strafbar.
+
+58)
+
+Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
+
+15
+
+Umweltschutzgesetz
+
+780.100
+
 Vorsätzliche Übertretungen werden mit Busse bis zu Fr. 40'000 bestraft, fahrlässige Übertretungen
 mit Busse bis zu Fr. 10'000. Die urteilende Behörde ist nicht an diesen Betrag gebunden, wenn die Täterin oder der Täter aus Gewinnsucht handelt.
 4
 Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht (VStrR) vom 22. März 1974 finden
 auf Übertretungen nach diesem Gesetz sinngemäss Anwendung.
-2
 3
 
 G. Änderung bisherigen Rechts
 § 52
 1
 
-Strafbestimmungen
-
-Das kantonale Übertretungsstrafgesetz vom 15. Juni 1978 58) wird wie folgt geändert:
-
-57)
-58)
-
-Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
-SG 253.100. Diese Änderung wird hier nicht abgedruckt.
-
-15
-
-Umweltschutzgesetz
+Das kantonale Übertretungsstrafgesetz vom 15. Juni 1978 59) wird wie folgt geändert:
 
 § 53
 1
 
-780.100
+Strafbestimmungen
 
 Hochbautengesetz
 
-Das Hochbautengesetz (HBG) vom 11. Mai 1939 59) wird wie folgt geändert:
+Das Hochbautengesetz (HBG) vom 11. Mai 1939 60) wird wie folgt geändert:
 
 H. Schlussbestimmung
 § 54
@@ -1266,12 +1268,14 @@ Dieses Gesetz ist zu publizieren und der Gesamtheit der Stimmberechtigten zum En
 und biologische Verseuchung» nicht zurückgezogen wird. Wird das Initiativbegehren zurückgezogen,
 so ist das Gesetz erneut zu publizieren und unterliegt danach dem fakultativen Referendum.
 2
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes, nachdem der Bundesrat die Bestimmungen genehmigt hat, welche nach Art. 37 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 der Genehmigung unterliegen. 60)
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes, nachdem der Bundesrat die Bestimmungen genehmigt hat, welche nach Art. 37 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 der Genehmigung unterliegen. 61)
 1
 
 59)
 60)
+61)
 
+SG 253.100. Diese Änderung wird hier nicht abgedruckt.
 SG 730.100. Diese Änderungen werden hier nicht abgedruckt.
 § 54 Abs. 2: Vom BR genehmigt am 12. 9. 1991; siehe auch Fussnote 19 zu § 29 Abs. 1. Wirksam seit 1. 1. 1992.
 
