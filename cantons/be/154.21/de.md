@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214848/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/218970/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.02.2022)
+vom 22.02.1995 (Stand 01.06.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -2889,8 +2889,25 @@ BAG-Fundstelle
 22-022
 
 27
+Beschluss
+27.04.2022
 
 154.21
+Inkrafttreten
+01.06.2022
+
+Element
+Anhang 09
+
+Änderung
+Inhalt geändert
+
+BAG-Fundstelle
+22-040
+
+154.21
+
+28
 
 Änderungstabelle - nach Artikel
 Element
@@ -3077,7 +3094,7 @@ geändert
 
 09-57
 
-154.21
+29
 Element
 Art. 24 Abs. 1,
 Tabelle, "129 bis
@@ -3120,7 +3137,7 @@ Art. 25 Abs. 1,
 Tabelle, "41 bis
 56" / "Taxpunkte"
 
-28
+154.21
 Beschluss
 27.05.2009
 
@@ -3237,7 +3254,7 @@ geändert
 
 09-57
 
-29
+154.21
 Element
 Art. 25 Abs. 1,
 Tabelle, "57 bis
@@ -3280,7 +3297,7 @@ Art. T5-1
 Titel T6
 Art. T6-1
 
-154.21
+30
 Beschluss
 27.05.2009
 
@@ -3417,9 +3434,9 @@ eingefügt
 11-134
 11-134
 
-154.21
+31
 
-30
+154.21
 
 Element
 Anhang 01
@@ -3655,9 +3672,9 @@ BAG-Fundstelle
 96-97
 98-2
 
-31
-
 154.21
+
+32
 
 Element
 Anhang 02C
@@ -3892,9 +3909,9 @@ BAG-Fundstelle
 98-2
 98-44
 
-154.21
+33
 
-32
+154.21
 
 Element
 Anhang 03
@@ -4129,9 +4146,9 @@ BAG-Fundstelle
 14-77
 14-77
 
-33
-
 154.21
+
+34
 
 Element
 Anhang 04B
@@ -4364,7 +4381,7 @@ BAG-Fundstelle
 18-036
 19-076
 
-154.21
+35
 Element
 Anhang 05B
 Anhang 05C
@@ -4411,7 +4428,7 @@ Anhang 07
 Anhang 07
 Anhang 07
 
-34
+154.21
 Beschluss
 01.12.2021
 26.02.1997
@@ -4596,9 +4613,9 @@ BAG-Fundstelle
 17-044
 18-059
 
-35
-
 154.21
+
+36
 
 Element
 Anhang 07
@@ -4834,25 +4851,30 @@ BAG-Fundstelle
 17-006
 18-078
 
-154.21
+37
 Element
+Anhang 09
 Anhang 10
 Anhang 10
 
-36
+154.21
 Beschluss
+27.04.2022
 24.10.2012
 15.02.2017
 
 Inkrafttreten
+01.06.2022
 01.01.2013
 01.04.2017
 
 Änderung
+Inhalt geändert
 eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+22-040
 12-97
 17-011
 
@@ -9577,15 +9599,20 @@ nach Zeitaufwand
 154.21-A9
 
 Anhang 9: Gebührentarif für die Regierungsstatthalterämter
-(Stand 01.01.2019)
+(Stand 01.06.2022)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
-angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
+angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden. Die Gebühren bei Rahmentarifen werden gemäss den
+Voraussetzungen in Artikel 7 des allgemeinen Teils festgesetzt. Für besonders
+aufwendige Geschäfte kann eine Gebühr gemäss Artikel 9 des allgemeinen Teils
+angewendet werden.
 Taxpunkte
 1.
+1.1
+1.2
 2.
 2.1
-
 2.2
+2.3
 3. bis
 3.4.3
 4.
@@ -9598,267 +9625,184 @@ Taxpunkte
 4.7
 4.8
 
-1
-2
-3
-
-Landwirtschaftliches Bodenrecht
-Bewilligungen und andere Verfügungen
-Erwerb von Grundstücken durch Personen im Ausland
-Verfügungen (Gutheissung oder Abweisung) gemäss dem Einführungsgesetz vom
-25. September 1988 zum Bundesgesetz vom 16. Dezember 1983 über den Erwerb
-von Grundstücken durch Personen im Ausland 1 sind bei einem Wert des Vertragsgegenstandes zu beziehen
-bis CHF 50’000.–
-von über CHF 50’000.– bis CHF 250’000.–
-von über CHF 250’000.– bis CHF 500’000.–
-von über CHF 500’000.– bis CHF 1’000’000.–
-von über CHF 1’000’000.– bis CHF 2’000’000.–
-von über CHF 2'000’000.–
-Feststellungsverfügungen über die Bewilligungspflicht
-
-50 bis 1000
-
-250
-500
-750
-1000
-1500
-2000
-110 bis 1200
-
-...
-Erbschaftssachen
-Verrichtungen im Zusammenhang mit der Ausschlagung einer Erbschaft (Art. 570,
-574, 575 und 588 ZGB2), pro Person
-Ausschlagungserklärungen von Minderjährigen
-Verlängerung einer Ausschlagungsfrist (Art. 576 ZGB)
-Bewilligung und Anordnung einer amtlichen Liquidation
-Bestellung einer Erbenvertreterin oder eines Erbenvertreters (Art. 602 Abs. 3 ZGB),
-pro Person
-Behördliche Mitwirkung bei der Erbteilung (Art. 609 ZGB)
-Bewilligung eines Rechnungsrufes ausserhalb eines öffentlichen Inventars
-Anordnung eines Steuerinventars (Verordnung vom 18. Oktober 2000 über die
-Errichtung des Inventars3) bei einem Rohvermögen:
-von über CHF 25’000.– bis CHF 200’000.–
-von über CHF 200’000.– bis CHF 500’000.–
-
-BSG 215.126.1
-SR 210
-BSG 214.431.1
-
-30
-gebührenfrei
-50
-100 bis 1000
-70
-400 bis 2000
-50
-
-100
-150
-
-2
-
-154.21-A9
-
 4.9
 
 4.10
-
 4.11
+
+1
+2
+
+Landwirtschaftliches Bodenrecht
+Bewilligungen und andere Verfügungen
+Voranfragen
+Erwerb von Grundstücken durch Personen im Ausland
+Bewilligungen und andere Verfügungen
+Feststellungsverfügungen über die Bewilligungspflicht
+Voranfragen
+
+180 bis 1000
+100 bis 1000
+200 bis 2000
+200 bis 1200
+100 bis 1000
+
+...
+Erbschaftssachen
+Ausschlagungserklärung
+…
+Verlängerung einer Ausschlagungsfrist (Art. 576 des Zivilgesetzbuchs vom 10. Dezember 1907 [ZGB]1)
+Bewilligung und Anordnung einer amtlichen Liquidation
+Bestellung einer Erbenvertreterin oder eines Erbenvertreters (Art. 602 Abs. 3 ZGB)
+Behördliche Mitwirkung bei der Erbteilung (Art. 609 ZGB)
+Bewilligung eines Rechnungsrufes ausserhalb eines öffentlichen Inventars
+Anordnung eines Steuerinventars (Art. 19 der Verordnung vom 18. Oktober 2000
+über die Errichtung des Inventars2)
+Vorbereitungsarbeiten bei der Anordnung eines Erbschaftsinventars (Prüfung der
+Siegelungsakten, Avisierung der erbberechtigten Personen und Übergabe der Akten an die Gemeindebehörden, die Notarin oder den Notar) bei einem Rohvermögen
+bis CHF 25’000.–
+über CHF 25’000.–
+Anordnung des öffentlichen Inventars, Entgegennahme und Kontrolle der Eingaben
+sowie Überweisung der Akten an die Notarin oder den Notar
+Verzicht auf Erstellung eines Inventars bei einem Rohvermögen
+
+SR 210
+BSG 214.431.1
+
+gebührenfrei
+
+50
+200 bis 1000
+200 bis 1000
+400 bis 2000
+50
+200 bis 1000
+
+gebührenfrei
+100 bis 500
+300 bis 1500
+
+2
+
+154.21-A9
 
 5.
 5.1
+5.1.1
+
+5.1.2
 
 5.2
-
-von über CHF 500’000.– bis CHF 1'000’000.–
-von über CHF 1’000’000.– bis CHF 2’000’000.–
-über CHF 2'000’000.–
-Vorbereitungsarbeiten bei der Anordnung eines Erbschaftsinventars (Prüfung der
-Siegelungsakten, Avisierung der erbberechtigten Personen und Übergabe der
-Akten an die Gemeindebehörden, die Notarin oder den Notar) bei einem Rohvermögen
-bis CHF 25’000.–
-von über CHF 25’000.– bis CHF 200’000.–
-von über CHF 200’000.– bis CHF 500’000.–
-von über CHF 500’000.– bis CHF 1’000’000.–
-von über CHF 1'000’000.– bis CHF 2’000’000.–
-von über CHF 2’000’000.–
-Anordnung des öffentlichen Inventars, Entgegennahme und Kontrolle der Eingaben
-sowie die Überweisung der Akten an die Notarin oder den Notar bei einem Rohvermögen
-bis CHF 75’000.–
-von über CHF 75’000.– bis CHF 200’000.–
-von über CHF 200’000.– bis CHF 500’000.–
-von über CHF 500’000.– bis CHF 1’000’000.–
-von über CHF 1’000’000.– bis CHF 2’000’000.–
-von über CHF 2'000’000.–
-Verzicht auf Erstellung eines Inventars bei einem Rohvermögen
-bis CHF 25'000.–
-von CHF 25'000.– bis CHF 100'000.–
-Bausachen
-– ordentliche Baugesuche: 1 Promille der Baukosten
-– generelle Baugesuche: 0,7 Promille der Baukosten
-– ordentliche, der generellen Baubewilligung nachfolgende Baugesuche (Ausführungsprojekt): 0,5 Promille der Baukosten
-Für die Behandlung unerledigter Einsprachen ist zusätzlich zu der Gebühr gemäss
-Ziffer 5.1 eine solche nach Zeitaufwand in Rechnung zu stellen.
-
 5.3
-
-Für die Behandlung von Ausnahmegesuchen pro Gesuch
-
 5.4
-
-Baupolizeiliche Verfügungen
-
 5.5
-
-Bewilligung des vorzeitigen Baubeginns
-
+5.6
+5.7
+5.8
 6.
-
-Gastgewerbe
-Kostendeckende Gebühren für sämtliche Verrichtungen (Art. 36 Abs. 1 Gastgewerbegesetz1)
-...
-Handel und Gewerbe
-
+6.1
+6.2
+6.3
+6.4
+6.5
 7.
 8.
+8.1
+8.2
+8.3
+bis
+8.4
+8.5
+9. bis
+9.2
 
 1
 
+bis CHF 25'000.–
+von CHF 25'000.– bis CHF 100'000.–
+Bausachen
+Baugesuche
+Ordentliche Baugesuche
+Generelle Baugesuche
+Ordentliche, der generellen Baubewilligung nachfolgende Baugesuche (Ausführungsprojekt)
+Besonders aufwendige Geschäfte (Baugesuche mit hohem Bereinigungsaufwand,
+Einsprachen, Ausnahmen, Verhandlungen, Augenscheine, Projektänderungen etc.)
+sowie Gesuche für den vorzeitigen Baubeginn
+...
+…
+Baupolizeiliche Verfügungen
+…
+Amtsberichte zu kantonalen Ausnahmen (Art. 27 Abs. 2 des Baugesetzes vom
+9. Juni 1985 [BauG]1)
+Entscheid über Zuständigkeit bzw. Baubewilligungspflicht (Art. 48 des Dekrets vom
+22. März 1994 über das Baubewilligungsverfahren [Baubewilligungsdekret;
+BewD]2)
+Voranfragen
+Gastgewerbe
+Gastgewerbliche Betriebs- und Handelsbewilligung
+Massnahmen gemäss Artikel 40 des Gastgewerbegesetzes vom 11. November
+1993 (GGG)3, insbesondere Schliessungsverfügung
+Einzelüberzeitbewilligung (pro Bezug)
+Zusatzbewilligung für Striptease und ähnliche Darbietungen
+Gastgewerbliche Einzelbewilligung
+...
+Handel und Gewerbe
+…
+Verfügungen um Erteilung, Verweigerung und Entzug von Bewilligungen sowie
+Verwarnungen von Bewilligungsinhaberinnen und Bewilligungsinhabern im Bereich
+der Prostitution
+
+400 bis 20’000
+400 bis 14’000
+400 bis 10’000
+nach Zeitaufwand
+(zusätzlich zur
+Grundgebühr
+nach Ziff. 5.1.1)
+
+400 bis 2000
+
+100 bis 500
+400 bis 1000
+200 bis 1000
+200 bis 1000
+300 bis 1000
+50
+200 bis 1000
+50 bis 500
+
+200 bis 1000
+
+…
+Bewilligungen im Gebiet von Handel und Gewerbe
+…
+
+BSG 721.0
+BSG 725.1
+3
 BSG 935.11
+2
 
 Taxpunkte
-200
-300
-500
-
 gebührenfrei
 50
-75
-100
-150
-250
 
-100
-150
-225
-300
-450
-750
-gebührenfrei
-50
-100 bis 20’000
-700 bis 14 000
-500 bis 10 000
-
-nach Zeitaufwand,
-mindestens 100
-nach Zeitaufwand,
-mindestens 300
-nach Zeitaufwand,
-mindestens 300
-
-nach Zeitaufwand
+200 bis 1000
 
 3
 
 154.21-A9
 Taxpunkte
-
-8.1
-
-8.2
-8.3
-8.3.1
-8.3.2
-8.3.3
-8.4
-9.
-9.1
-
-9.2
-
 9a.
-
-Automatenbewilligungen je Jahr
-Spritzenautomaten für Drogenkonsumentinnen und Drogenkonsumenten sind
-gebührenfrei (Verordnung über den Betrieb von Waren- und Dienstleistungsautomaten)
-Verfügungen um Erteilung, Verweigerung und Entzug von Bewilligungen sowie
-Verwarnungen von Bewilligungsinhaberinnen und Bewilligungsinhabern im Bereich
-der Prostitution
-Spielsalons und Jetonsapparat in Gastgewerbebetrieben
-Einrichtungsbewilligung
-Betriebsbewilligung für einen Spielsalon oder den Jetonsapparat in einem Gastgewerbebetrieb
-Jährliche Gebühr für jeden bewilligungspflichtigen, aufgestellten Spielapparat,
-inklusive Jetonsapparate
-...
-Passation der Rechnungen von Burgergemeinden
-Bei der Berechnung der Passationsgebühr ist auf das Gesamtreinvermögen inkl.
-Spezialfinanzierungen (Forstreservefonds und dergleichen) abzustellen. Dagegen
-ist das eigentliche Fürsorgegut von der Gebührenpflicht ausgenommen.
-Passationen von Rechnungen von Burgergemeinden, burgerlichen Korporationen
-(Zünfte, Gesellschaften) und gemischten Gemeinden (Vermögen zu burgerlichen
-Zwecken) bei einem reinen Vermögen
-bis CHF 50'000.–
-von über CHF 50’000.– bis CHF 100’000.–
-von über CHF 100’000.– bis CHF 200’000.–
-von über CHF 200’000.– bis CHF 300’000.–
-von über CHF 300’000.– bis CHF 400’000.–
-von über CHF 400’000.– bis CHF 500’000.–
-von über CHF 500’000.– bis CHF 600’000.–
-von über CHF 600’000.– bis CHF 700’000.–
-von über CHF 700’000.– bis CHF 800’000.–
-von über CHF 800’000.– bis CHF 900’000.–
-von über CHF 900’000.– bis CHF 1’000’000.–
-für jede weitere Million Franken, wobei Bruchteile von mehr als CHF 500’000 als
-ganze Million gerechnet werden,
-jedoch höchstens
-Exmissionen
-Gebühr für die Verrichtungen des Regierungsstatthalteramtes
-
 10.
-10.1
-10.2
-10.3
-10.4
-10.5
+bis
 10.6
 
-Verschiedenes
-...
-Für die Bewilligung eines Leichentransportes
-Auskunfterteilung und Zurverfügungstellen der Akten an die Versicherungsgesellschaften
-...
-...
-...
+Exmissionen
+Gebühr für die Verrichtungen des Regierungsstatthalteramtes
+…
 
-20 bis 400
-
-200 bis 1000
-
-200 bis 400
-150 bis 500
-100 bis 300
-
-gebührenfrei
-80
-135
-190
-245
-270
-325
-380
-430
-485
-540
-150
-1500
-nach Zeitaufwand,
-mindestens 300
-
-40
-40
+300 bis 5000
 
 1
 

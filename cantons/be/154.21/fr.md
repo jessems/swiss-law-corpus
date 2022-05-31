@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214848/fr"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/218970/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.02.2022)
+du 22.02.1995 (état au 01.06.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -2864,16 +2864,19 @@ Annexe 05A
 01.12.2021
 01.12.2021
 02.03.2022
+27.04.2022
 
 01.01.2022
 01.01.2022
 01.01.2022
 01.02.2022
+01.06.2022
 
 Annexe 05B
 Annexe 05C
 Annexe 06
 Annexe 06
+Annexe 09
 
 Titre et contenu
 modifiés
@@ -2915,6 +2918,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 
 19-062
 19-062
@@ -2946,6 +2950,7 @@ Contenu modifié
 21-127
 21-127
 22-022
+22-040
 
 154.21
 
@@ -4746,6 +4751,7 @@ Annexe 09
 Annexe 09
 Annexe 09
 Annexe 09
+Annexe 09
 Annexe 10
 Annexe 10
 
@@ -4787,6 +4793,7 @@ Annexe 10
 05.12.2012
 08.02.2017
 14.11.2018
+27.04.2022
 24.10.2012
 15.02.2017
 
@@ -4829,6 +4836,7 @@ Entrée en vigueur
 01.04.2013
 01.04.2017
 01.01.2019
+01.06.2022
 01.01.2013
 01.04.2017
 
@@ -4864,6 +4872,7 @@ Titre modifié
 Contenu modifié
 abrogé
 introduit
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4915,6 +4924,7 @@ Contenu modifié
 13-7
 17-006
 18-078
+22-040
 12-97
 17-011
 
@@ -10173,307 +10183,202 @@ selon le temps requis
 154.21-A9
 
 Annexe 9: Emoluments des préfectures
-(état au 01.01.2019)
-Les émoluments suivants sont exprimés en points. Leur équivalent en francs
-est obtenu en multipliant le nombre de points par la valeur du point indiquée à
-l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
-régis par l'article 8 de la partie générale.
+(état au 01.06.2022)
+Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
+obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
+régis par l'article 8 de la partie générale. Les émoluments auxquels s'applique le
+barème cadre sont régis par l'article 7 de la partie générale. Pour les opérations
+exigeant un nombre considérable d'heures de travail, un émolument défini conformément à l'article 9 de la partie générale peut être perçu.
 Points
 1.
-
-Droit foncier rural
-Autorisations et autres décisions
-Acquisition d'immeubles par des personnes domiciliées à l'étran2.
-ger
-L'émolument dû pour des décisions (admission ou rejet) rendues en
-application de la loi du 25 septembre 1988 portant introduction de la loi
+1.1
+1.2
+2.
 2.1
-fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des
-1
-personnes à l'étranger est fonction de la valeur de l'objet figurant sur le
-contrat conformément au barème suivant:
-jusqu'à CHF 50’000.de plus de CHF 50’000 à 250’000
-de plus de CHF 250’000 à 500’000
-de plus de CHF 500’000 à 1'000’000
-de plus de CHF 1'000’000 à 2’000’000
-de plus de CHF 2'000’000
 2.2
-Décision constatant l'obligation de requérir une autorisation
-3.
-...
-3.1 à 3.4.3 ...
+2.3
+3. à 3.4.3
 4.
-Successions
-Opérations ayant trait à la répudiation d'une succession (art. 570, 574,
 4.1
-575 et 588 CCS2), par personne
 4.2
-Déclarations de répudiation faites par des personnes mineures
 4.3
-Prolongation d'un délai de répudiation (art. 576 CCS)
-Autorisation d'une liquidation officielle et décision ordonnant une telle
 4.4
-mesure
-Désignation du représentant ou de la représentante d'une communauté
 4.5
-héréditaire (art. 602, 3e al. CCS), par personne
 4.6
-Concours de l'autorité au partage de la succession (art. 609 CCS)
-Autorisation d'un appel aux créanciers indépendamment de tout inven4.7
-taire officiel
-
-1
-2
-
-RSB 215.126.1
-RS 210
-
-50 à 100
-
-250
-500
-750
-1000
-1500
-2000
-110 à 1200
-
-30
-gratuit
-50
-100 à 1000
-70
-400 à 2000
-50
-
-2
-
-154.21-A9
-
+4.7
 4.8
 
 4.9
 
-4.10
+3
+2
 
+Droit foncier rural
+Autorisations et autres décisions
+Demandes préalables
+Acquisition d'immeubles par des personnes domiciliées à l'étranger
+Autorisations et autres décisions
+Décision constatant l'obligation de requérir une autorisation
+Demandes préalables
+...
+Successions
+Déclaration de répudiation
+…
+Prolongation d'un délai de répudiation (art. 576 du Code civil suisse du
+10 décembre 1907 [CC]1)
+Autorisation d'une liquidation officielle et décision ordonnant une telle
+mesure
+Désignation de la représentante ou du représentant d'une communauté
+héréditaire (art. 602, al. 3 CC)
+Concours de l'autorité au partage de la succession (art. 609 CC)
+Autorisation d'un appel aux créanciers indépendamment de tout inventaire officiel
+Décision ordonnant un inventaire fiscal (art. 19 de l’ordonnance du
+18 octobre 2000 sur l'établissement d'inventaires 2)
+Travaux préparatoires en vue d'un inventaire successoral (contrôle des
+procès-verbaux de scellés, avis aux héritières et héritiers et remise du
+dossier aux autorités communales, à la ou au notaire) pour une fortune
+brute
+jusqu'à CHF 25’000
+de plus de CHF 25’000
+
+RS 210
+RSB 214.431.1
+
+180 à 1000
+100 à 1000
+
+200 à 2000
+200 à 1200
+100 à 1000
+
+gratuit
+
+50
+200 à 1000
+200 à 1000
+400 à 2000
+50
+200 à 1000
+
+gratuit
+100 à 500
+
+2
+
+154.21-A9
+4.10
 4.11
 
 5.
 5.1
+5.1.1
+
+5.1.2
 
 5.2
 5.3
 5.4
+5.5
+5.6
+
+5.7
+5.8
+6.
+6.1
+6.2
+6.3
+6.4
+6.5
+7.
+8.
+8.1
+8.2
+8.3 à 8.4
+8.5
 
 1
+2
+3
 
-Décision ordonnant un inventaire fiscal (ordonnance du 18 octobre 2000
-1
-sur l'établissement d'inventaires ) pour une fortune brute
-de plus de CHF 25’000 à 200’000
-de plus de CHF 200’000 à 500’000
-de plus de CHF 500’000 à 1’000’000
-de plus de CHF 1'000’000 à 2’000’000
-de plus de CHF 2’000’000
-Travaux préparatoires en vue d'un inventaire successoral (contrôle des
-procès-verbaux de scellés, avis aux héritiers et remise du dossier aux
-autorités communales, au ou à la notaire) pour une fortune brute
-jusqu'à CHF 25’000
-de plus de CHF 25’000 à 200’000
-de plus de CHF 200’000 à 500’000
-de plus de CHF 500’000 à 1’000’000
-de plus de CHF 1'000’000 à 2’000’000
-de plus de CHF 2’000’000
 Décision ordonnant un inventaire officiel, réception et contrôle des
-écrits, transmission des dossiers au ou à la notaire pour une fortune
-brute
-jusqu'à CHF 75’000
-de plus de CHF 75’000 à 200’000
-de plus de CHF 200’000 à 500’000
-de plus de CHF 500’000 à 1’000’000
-de plus de CHF 1’000’000 à 2’000’000
-de plus de CHF 2’000’000
+écrits, transmission des dossiers à la ou au notaire
 Renonciation à l'établissement d'un inventaire pour une fortune brute
 jusqu'à CHF 25’000
 de plus de CHF 25’000 à 100’000
 Constructions
-– Demande de permis de construire ordinaire: un pour mille des frais de
-construction
-– Demande de permis de construire générale: 0,7 pour mille des frais
-de construction
-– Demande de permis de construire ordinaire (projet d'exécution),
-consécutive à l'octroi d'un permis général: 0,5 pour mille des frais de
-construction
-En présence d'oppositions non vidées, il convient de facturer un émolument calculé en fonction du temps employé, en plus de l'émolument dû
-en vertu du chiffre 5.1.
-Emolument perçu pour statuer sur les demandes de dérogation, par
-demande
+Demandes de permis de construire
+Demande de permis de construire ordinaire
+Demande de permis de construire générale
+Demande de permis de construire ordinaire (projet d'exécution), consécutive à l'octroi d'un permis général
+Opérations exigeant un nombre considérable d'heures de travail (demandes de permis de construire requérant un nombre élevé de corrections, oppositions, dérogations, pourparlers, inspection des lieux, modifications du projet, etc.) et demandes portant sur le début anticipé des
+travaux
+…
+…
 Décisions de police des constructions
+…
+Rapports officiels en cas de demandes de dérogation aux prescriptions
+cantonales (art. 27, al. 2 de la loi du 9 juin 1985 sur les constructions
+[LC]1)
+Décision relevant de la compétence préfectorale, concernant la nécessité d'un permis de construire (art. 48 du décret du 22 mars 1994 concernant la procédure d'octroi du permis de construire [DPC]2)
+Demandes préalables
+Hôtellerie et restauration
+Autorisation d'exploiter et autorisation de commerce
+Mesures au sens de l'article 40 de la loi du 11 novembre 1993 sur l'hôtellerie et la restauration (LHR)3, décision de fermeture
+Autorisation individuelle de dépassement d'horaire (par retrait)
+Autorisation supplémentaire pour le striptease et les représentations
+analogues
+Autorisation unique en matière d'hôtellerie et de restauration
+...
+Commerce et artisanat
+…
+Décisions d'octroi, de refus et de retrait d'autorisations, et avertissement
+de personnes titulaires d'une autorisation dans le domaine de la prostitution
+…
+Autorisations dans le domaine du commerce et de l’artisanat
 
-RSB 214.431.1
+RSB 721.0
+RSB 725.1
+RSB 935.11
 
-100
-150
-200
-300
-500
+300 à 1500
 
 gratuit
 50
-75
-100
-150
-250
 
-100
-150
-225
-300
-450
-750
-gratuit
+400 à 20’000
+400 à 14’000
+400 à 10’000
+selon le temps requis
+(en sus de l'émolument de base du
+ch. 5.1.1)
+
+400 à 2000
+
+100 à 500
+
+400 à 1000
+200 à 1000
+200 à 1000
+300 à 1000
 50
+200 à 1000
+50 à 500
 
-100 à 20’000
-700 à 14’000
-500 à 10’000
+200 à 1000
 
-selon le temps requis,
-100 au minimum
-selon le temps requis,
-300 au minimum
+200 à 1000
 
 3
 
 154.21-A9
-
-5.5
-
-Autorisation de commencer à construire de façon anticipée
-
-6.
-
-Hôtellerie et restauration
-Emoluments couvrant les frais des opérations accomplies par les préfets et les préfètes (art. 36, 1er al. de la loi sur l'hôtellerie et la restaura1
-tion )
-...
-Emoluments couvrant les frais des opérations accomplies par les préer
-2
-fets et les préfètes (art. 29, 1 al. de la loi sur les loteries )
-Commerce et artisanat
-Autorisations d'exploiter des distributeurs automatiques, par an
-Aucun émolument n'est prélevé pour les distributeurs de seringues
-destinés aux toxicomanes (ordonnance sur l'exploitation de distributeurs
-automatiques de marchandises et de prestations de services)
-Décisions d'octroi, de refus et de retrait d'autorisations, et avertissement
-de personnes titulaires d'une autorisation dans le domaine de la prostitution
-Salons de jeu et machines à sous à jetons installées dans des établissements d'hôtellerie et de restauration
-Autorisation d'installer
-Autorisation d'exploiter un salon de jeu ou une machine à sous à jetons
-dans un établissement d'hôtellerie et de restauration
-Emolument annuel pour tout appareil de jeu installé soumis à autorisation, y compris machines à sous à jetons
-...
-Apurement des comptes des communes bourgeoises
-L'émolument d'apurement est calculé sur la base de la fortune nette
-totale, y compris les financements spéciaux (fonds de réserve forestiers,
-etc.). L'apurement du compte du fonds des œuvres sociales est toutefois exempté d'émoluments.
-Apurement des comptes des communes bourgeoises, des corporations
-bourgeoises (abbayes, sociétés bourgeoises) ou des communes mixtes
-(fortunes à destination bourgeoise) pour une fortune nette jusqu'à
-CHF 50’000
-de plus de CHF 50’000 à 100’000
-de plus de CHF 100’000 à 200’000
-de plus de CHF 200’000 à 300’000
-de plus de CHF 300’000 à 400’000
-de plus de CHF 400’000 à 500’000
-de plus de CHF 500’000 à 600’000
-de plus de CHF 600’000 à 700’000
-de plus de CHF 700’000 à 800’000
-de plus de CHF 800’000 à 900’000
-de plus de CHF 900’000 à 1’000’000
-
-7.
-
-8.
-8.1
-
-8.2
-8.3
-8.3.1
-8.3.2
-8.3.3
-8.4
-9.
-9.1
-
-9.2
-
-1
-2
-
-RSB 935.11
-RSB 935.52
-
-selon le temps requis,
-300 au minimum
-
-selon le temps requis
-
-selon le temps requis
-
-20 à 400
-
-200 à 1000
-
-200 à 400
-150 à 500
-100 à 300
-
-gratuit
-80
-135
-190
-245
-270
-325
-380
-430
-485
-540
-
-4
-
-9a.
-
-154.21-A9
-Un équivalent de 150 points est en outre dû par tranche supplémentaire
-d'un million de francs, mais au maximum de 1500 points, toute fraction
-supérieure à CHF 500’000 étant comptée pour un million de francs.
+…
 Expulsions
 Emolument pour les opérations des préfectures
+10. à 10.6 ...
+9. à 9.2
+9a.
 
-10.
-10.1
-10.2
-10.3
-10.4
-10.5
-10.6
-
-Divers
-...
-Autorisation de transport de cadavre
-Octroi de renseignements et mise à disposition de dossiers en faveur de
-sociétés d'assurance
-...
-...
-...
-
-selon le temps requis,
-300 au minimum
-
-40
-40
+300 à 5000
 
 1
 
