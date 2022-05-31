@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Asylverordnung 2 vom 11. August 1999 über Finanzierungsfragen (Asylverordnung 2, AsylV 2)"
 short: "AsylV 2"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1999-360-20220101-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20220601/de/xml/fedlex-data-admin-ch-eli-cc-1999-360-20220601-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 2<br>über Finanzierungsfragen
 
 (Asylverordnung 2, AsylV 2)
 
-vom 11. August 1999 (Stand am 1. Januar 2022)
+vom 11. August 1999 (Stand am 1. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -278,10 +278,10 @@ Der Bund vergütet den Kantonen Globalpauschalen für Flüchtlinge und Staatenlo
 
 - a.[^57] ein Flüchtling eine Niederlassungsbewilligung erhält oder nach Artikel 42 Absatz 3 oder 4 oder Artikel 43 Absatz 2 oder 3 AIG[^58] ein Anspruch darauf besteht, längstens aber 5 Jahre seit dem Zeitpunkt der Einreichung des Asylgesuches, welches zur Asylgewährung geführt hat;
 - b.[^59] ein vorläufig aufgenommener Flüchtling eine ausländerrechtliche Aufenthalts- oder Niederlassungsbewilligung erhält oder nach Artikel 42 Absatz 1 oder Artikel 43 Absatz 1 oder 3 AIG ein Anspruch darauf besteht, längstens aber sieben Jahre seit der Einreise;
-- b<sup>bis</sup>.[^60] ein Flüchtling mit einer rechtskräftigen Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> des Strafgesetzbuchs[^61] oder Artikel 49*a* oder 49*a*<sup>bis</sup> des Militärstrafgesetzes vom 13. Juni 1927[^62] die Schweiz definitiv verlassen hat oder unkontrolliert abgereist ist, längstens aber fünf Jahre seit dem Zeitpunkt der Einreichung des Asylgesuches;
+- b<sup>bis</sup>.[^60] ein Flüchtling mit einer rechtskräftigen Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> des Strafgesetzbuchs (StGB)[^61] oder Artikel 49*a* oder 49*a*<sup>bis</sup> des Militärstrafgesetzes vom 13. Juni 1927[^62] (MStG) oder mit einer rechtskräftigen Ausweisung nach Artikel 68 AIG die Schweiz definitiv verlassen hat oder unkontrolliert abgereist ist, längstens aber fünf Jahre seit dem Zeitpunkt der Einreichung des Asylgesuches;
 - c.[^63] ein Staatenloser eine Niederlassungsbewilligung erhält oder nach Artikel 42 Absatz 3 oder 4 oder Artikel 43 Absatz 2 oder 3 AIG ein Anspruch darauf besteht, längstens aber 5 Jahre seit der Anerkennung der Staatenlosigkeit;
 - d.[^64] ein vorläufig aufgenommener Staatenloser eine ausländerrechtliche Aufenthalts‑ oder Niederlassungsbewilligung erhält oder nach Artikel 42 Absatz 1 oder Artikel 43 Absatz 1 oder 3 AIG ein Anspruch darauf besteht, längstens aber sieben Jahre seit der Einreise;
-- d<sup>bis</sup>.[^65] ein Staatenloser mit einer rechtskräftigen Landesverweisung die Schweiz definitiv verlassen hat oder unkontrolliert abgereist ist, längstens aber 5 Jahre seit der Anerkennung der Staatenlosigkeit;
+- d<sup>bis</sup>.[^65] ein Staatenloser mit einer rechtskräftigen Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB oder Artikel 49*a* oder 49*a*<sup>bis</sup> MStG oder mit einer rechtskräftigen Ausweisung nach Artikel 68 AIG die Schweiz definitiv verlassen hat oder unkontrolliert abgereist ist, längstens aber fünf Jahre seit der Anerkennung der Staatenlosigkeit;
 - e. das Asyl widerrufen wird;
 - f.[^66] ein Flüchtling oder ein Staatenloser die Schweiz definitiv verlassen hat oder unkontrolliert abgereist ist.
 
@@ -1230,12 +1230,12 @@ Für die im Jahre 2019 vorübergehend stillgelegten Zentren des Bundes und beson
 [^57]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014 (AS 2013 5359).
 [^58]: SR 142.20
 [^59]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014 (AS 2013 5359).
-[^60]: Eingefügt durch Ziff. I 5 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^60]: Eingefügt durch Ziff. I 5 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung (AS 2017 563). Fassung gemäss Ziff. I 3 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
 [^61]: SR 311.0
 [^62]: SR 321.0
 [^63]: Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6173).
 [^64]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014 (AS 2013 5359).
-[^65]: Eingefügt durch Ziff. I 5 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung (AS 2017 563). Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6173).
+[^65]: Eingefügt durch Ziff. I 5 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung (AS 2017 563). Fassung gemäss Ziff. I 3 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
 [^66]: Eingefügt durch Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014 (AS 2013 5359).
 [^67]: Aufgehoben durch Ziff. I der V vom 8. Juni 2018, mit Wirkung seit 1. März 2019 (AS 2018 2875).
 [^68]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2875). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
@@ -1362,12 +1362,12 @@ Für die im Jahre 2019 vorübergehend stillgelegten Zentren des Bundes und beson
 [^189]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2875).
 [^190]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2875).
 [^191]: Aufgehoben durch Ziff. I der V vom 8. Juni 2018, mit Wirkung seit 1. März 2019 (AS 2018 2875).
-[^192]: [AS 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253]
+[^192]: [AS 1991 1166; 1993 3281; 1994 2494; 1995 5045; 1996 3253]
 [^193]: Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015 (AS 2015 2053).
 [^194]: AS 2013 3065
 [^195]: Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015 (AS 2015 2053).
 [^196]: AS 2004 1657
-[^197]: [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362 Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Ziff. IV 2, 2002 685 Ziff. I 1 701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2, 2004 1633 Ziff. I 1 4655 Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931 Art. 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das Ausländer- und Integrationsgesetz vom 16. Dez. 2005 (SR 142.20).
+[^197]: [BS 1 121; AS 1949 221; 1987 1665; 1988 332; 1990 1587 Art. 3 Abs. 2; 1991 362 Ziff. II 11, 1034 Ziff. III; 1995 146; 1999 1111, 2262 Anhang Ziff. 1; 2000 1891 Ziff. IV 2; 2002 685 Ziff. I 1, 701 Ziff. I 1, 3988 Anhang Ziff. 3; 2003 4557 Anhang Ziff. II 2; 2004 1633 Ziff. I 1, 4655 Ziff. I 1; 2005 5685 Anhang Ziff. 2; 2006 979 Art. 2 Ziff. 1, 1931 Art. 18 Ziff. 1, 2197 Anhang Ziff. 3, 3459 Anhang Ziff. 1, 4745 Anhang Ziff. 1; 2007 359 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das Ausländer- und Integrationsgesetz vom 16. Dez. 2005 (SR 142.20).
 [^198]: AS 2004 5007
 [^199]: AS 2007 5585
 [^200]: AS 1999 2318
