@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Ordonnance du 26 octobre 2016 sur le système de recherches informatisées de police (Ordonnance RIPOL)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-665-20220101-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2016-665-20220601-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système de recherches informatisées de police
 
 (Ordonnance RIPOL)
 
-du 26 octobre 2016 (Etat le 1<sup>er</sup> janvier 2022)
+du 26 octobre 2016 (Etat le 1<sup>er</sup> juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -61,7 +61,7 @@ Dans RIPOL, les champs de données indiqués ci-dessous ont pour contenu:
 - b. *document d’identité:* les documents d’identification et de légitimation de tous genres;
 - c. *véhicule:* les moyens de locomotion motorisés ou non du trafic routier, aérien, fluvial ou ferroviaire ainsi que les plaques d’immatriculation;
 - d. *données d’une affaire:* les références relatives aux dossiers et au service ou à la personne ayant procédé à l’inscription du signalement;
-- e. *personnes concernées:* les personnes concernées par le cas, telles que les victimes, les représentants légaux, les témoins ou d’autres personnes tierces, détenteurs de véhicules ou auteurs de la découverte d’objets suspects;
+- e. *personnes conc**ernées:* les personnes concernées par le cas, telles que les victimes, les représentants légaux, les témoins ou d’autres personnes tierces, détenteurs de véhicules ou auteurs de la découverte d’objets suspects;
 - f. *personnes:*les personnes faisant l’objet d’un signalement dans le RIPOL conformément à l’art. 15, al. 1, LSIP;
 - g. *objets:* les choses mobilières à l’exception des véhicules et des documents d’identité;
 - h. *infractions non élucidées:* elles contiennent la recherche d’objets, les objets, les véhicules, les personnes concernées et le signalement de l’auteur de l’infraction inconnu;
@@ -129,7 +129,8 @@ Dans l’accomplissement de leurs tâches légales, les autorités suivantes peu
 - q. Swissmedic, Division pénale, en ce qui concerne les signalements de personnes et de documents d’identité;
 - r.[^14] les autorités chargées de l’exécution des expulsions pénales: en ce qui concerne les signalements de personnes;
 - s.[^15] le Protocole du DFAE, en ce qui concerne les signalements de personnes;
-- t.[^16] la Mission permanente de la Suisse auprès de l’Office des Nations Unies et des autres organisations internationales à Genève, en ce qui concerne les signalements de personnes.
+- t.[^16] la Mission permanente de la Suisse auprès de l’Office des Nations Unies et des autres organisations internationales à Genève, en ce qui concerne les signalements de personnes;
+- u.[^17] la police des transports, en ce qui concerne les signalements de personnes et d’infractions non élucidées.
 
 <sup>2</sup> Si l’autorité procédant à une interrogation obtient un résultat positif, elle obtient toutes les informations qui sont en rapport avec la personne ou les infractions non élucidées.
 
@@ -148,7 +149,6 @@ Dans l’accomplissement de leurs tâches légales, les autorités suivantes peu
 Les mises en garde suivantes sont applicables à tous les signalements:
 
 - a. T pour terroriste;
-
 - b. W pour individu armé;
 - c. G pour individu violent;
 - d. N pour substance dangereuse;
@@ -193,9 +193,9 @@ Ces données peuvent être remises aux autorités suivantes en vue de l’accomp
 
 <sup>3</sup> Fedpol, l’Office fédéral de la douane et de la sécurité des frontières et les autorités cantonales de police peuvent, dans les cas d’espèce, communiquer par écrit ou oralement des données figurant dans le RIPOL aux autorités mentionnées à l’art. 6, dans la mesure où celles-ci en ont besoin pour accomplir leurs tâches légales.
 
-<sup>4</sup> Fedpol peut, sur demande, communiquer par écrit ou oralement des données figurant dans le RIPOL à l’Office européen de police (Europol) dans le cadre de la coopération en matière de lutte contre la criminalité internationale dans les domaines de la criminalité visés à l’art. 3 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^17].
+<sup>4</sup> Fedpol peut, sur demande, communiquer par écrit ou oralement des données figurant dans le RIPOL à l’Office européen de police (Europol) dans le cadre de la coopération en matière de lutte contre la criminalité internationale dans les domaines de la criminalité visés à l’art. 3 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^18].
 
-<sup>5</sup> La communication de données doit être assortie d’une remarque précisant que les renseignements doivent être traités de manière interne conformément à l’ordonnance du 4 juillet 2007 concernant la protection des informations de la Confédération[^18] et qu’ils ne peuvent être transmis à d’autres intéressés.
+<sup>5</sup> La communication de données doit être assortie d’une remarque précisant que les renseignements doivent être traités de manière interne conformément à l’ordonnance du 4 juillet 2007 concernant la protection des informations de la Confédération[^19] et qu’ils ne peuvent être transmis à d’autres intéressés.
 
 ###### Art. 10 RIPOL-Offline
 
@@ -210,8 +210,8 @@ Ces données peuvent être remises aux autorités suivantes en vue de l’accomp
 Le RIPOL permet de consulter des données des systèmes d’information suivants:
 
 - a. le système d’information central sur la migration (SYMIC);
-- b.[^19] le sous-système SIAC-Véhicules du système d’information relatif à l’admission à la circulation (SIAC-Véhicules);
-- c.[^20] le sous-système SIAC-Personnes du système d’information relatif à l’admission à la circulation (SIAC-Personnes);
+- b.[^20] le sous-système SIAC-Véhicules du système d’information relatif à l’admission à la circulation (SIAC-Véhicules);
+- c.[^21] le sous-système SIAC-Personnes du système d’information relatif à l’admission à la circulation (SIAC-Personnes);
 - d. la banque de données Automated Search Facility d’Interpol (ASF);
 - e. la partie nationale du Système d’information Schengen (N-SIS);
 - f. le système d’information relatif aux documents d’identité (ISA);
@@ -224,8 +224,8 @@ Le RIPOL permet de consulter des données des systèmes d’information suivants
 Le RIPOL peut au surplus échanger électroniquement des données avec les systèmes d’information suivants:
 
 - a. SYMIC;
-- b.[^21] SIAC-Véhicules;
-- c.[^22] SIAC-Personnes;
+- b.[^22] SIAC-Véhicules;
+- c.[^23] SIAC-Personnes;
 - d. ASF-Interpol;
 - e. N-SIS;
 - f. ISA;
@@ -233,7 +233,7 @@ Le RIPOL peut au surplus échanger électroniquement des données avec les syst�
 - h. Infostar;
 - i. le système d’informations eVERA du Département fédéral des affaires étrangères;
 - j. les systèmes d’information de police ainsi que des offices de la circulation et de la navigation;
-- k.[^23] le système d’information Ordipro du DFAE.
+- k.[^24] le système d’information Ordipro du DFAE.
 
 ###### Art. 12 Signalements
 
@@ -243,7 +243,7 @@ Fedpol règle dans son règlement de traitement les sortes de signalements ainsi
 
 ###### Art. 13 Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes concernées, notamment le droit à la consultation, à la rectification et à la suppression de données, sont régis par les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^24].
+<sup>1</sup> Les droits des personnes concernées, notamment le droit à la consultation, à la rectification et à la suppression de données, sont régis par les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^25].
 
 <sup>2</sup> Pour faire valoir ses droits, la personne concernée doit justifier de son identité et présenter une demande écrite à fedpol ou à une autorité cantonale de police. Si la requête concerne également des renseignements sur des inscriptions émanant d’une autorité étrangère, elle doit contenir un accord de consultation de l’autorité étrangère concernée.
 
@@ -257,8 +257,8 @@ Fedpol règle dans son règlement de traitement les sortes de signalements ainsi
 
 La sécurité des données est régie par:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^25];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^26].[^27]
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^26];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^27].[^28]
 
 <sup>3</sup> Les autorités concernées adoptent, dans leur domaine, les mesures organisationnelles et techniques qui s’imposent conformément aux dispositions légales sur la protection des données.
 
@@ -341,206 +341,206 @@ M = mutation
 
 Abréviations:
 
-| OFP fedpol | SM Swissmedic |
+| fedpol Office fédéral de la police | SM Institut suisse des produits thérapeutiques (Swissmedic) |
 |---|---|
-| MPC Ministère public de la Confédération | POCA autorités cantonales de police |
-| OFJ Office fédéral de la justice | MIGRA autorités cantonales, régionales et communales compétentes en matière d’étrangers et Autorités liechtensteinoises compétentes en matière d’étrangers |
-| SEM Secrétariat d’État aux migrations | OCR offices de la circulation routière |
-| SR Service des recours du DFJP | SECO/OCT Secrétariat d’État aux migrations, offices cantonaux et communaux du travail |
-| OFDF Cgfr Office fédéral de la douane et de la sécurité des frontières: Office central antifraude douanière et Cgfr | PMCR polices communales, municipales et régionales |
-| OFDF civ Office fédéral de la douane et de la sécurité des frontières à l’exception de l’Office central antifraude douanière et Cgfr | AEE Autorités chargées de l’exécution des expulsions pénales |
-| OCE Office central d’encaissement de l’Administration des finances | EPM autorités chargées de l’exécution des peines et mesures |
+| MPC Ministère public de la Confédération | POCA Autorités cantonales de police |
+| OFJ Office fédéral de la justice | MIGRA Autorités cantonales, régionales et communales compétentes en matière d’étrangers et Autorités liechtensteinoises compétentes en matière d’étrangers |
+| SEM Secrétariat d’État aux migrations | OCR Offices de la circulation routière |
+| SR DFJP Service des recours du DFJP | SECO/OCT Secrétariat d’État à l’économie, offices cantonaux et communaux du travail |
+| OFDF AD+Cgfr Office fédéral de la douane et de la sécurité des frontières: Antifraude douanière et Cgfr | PMCR Polices communales, municipales et régionales |
+| OFDF civ Office fédéral de la douane et de la sécurité des frontières à l’exception de l’Antifraude douanière et du CgfrTPO Police des transports | AEE Autorités chargées de l’exécution des expulsions pénales |
+| OCE Office central d’encaissement de l’Administration des finances | EPM Autorités chargées de l’exécution des peines et mesures |
 | CFMJ Commission fédérale des maisons de jeu | DFAE Département fédéral des affaires étrangères |
 | JM Autorités de la justice militaire | IP Service d’Interpol et Secrétariat général |
-| SRC Département fédéral de la défense, de la protection de la population et des sports, Service de renseignement de la Confédération | SéMi Sécurité militaire |
-| SCSP Service contrôles de sécurité relatifs aux personnes | AEDI Autorités d’établissement des documents d’identités |
-| OESC Organe d’exécution du service civil[^28] | [tab] |
+| SRC Service de renseignement de la Confédération | SéMi Sécurité militaire |
+| SCSP Service contrôles de sécurité relatifs aux personnes | AEDI Autorités d’établissement des documents d’identité |
+| CIVI Office fédéral du service civil |  |
 
-|  | OFP | MPC | OFJ | SEM | SR | OFDF Cgfr | OFDF civ | OCE | CFMJ | JM | SRC | SCSP | OESC | SM | POCA | MIGRA | OCR | SECO/OCT | PMCR | AEE | EPM | DFAE | IP | SéMi | AEDI |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1. Banque de données concernant des personnes |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| a. Schéma de données de personnes: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Provenance des données, données de: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Alarme: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Nom, nom de célibataire, prénom, sexe: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Date de naissance, pays de naissance, lieu de naissance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Nationalité, lieu d’origine: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Nom du père, prénom du père, nom de la mère, prénom de la mère: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| État civil: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Nom du conjoint, prénom du conjoint: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Détenteur original et détenteur actif des données: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| WEB: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Document, n<sup>o</sup> du document, pays émetteur, provenance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Indice d’identification, indice, provenance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Dossier, numéro du dossier, provenance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Image (photo), nom de l’image, provenance, date de la saisie, nom du fichier: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| b. Identité complémentaire: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Genre de nom, statut: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Provenance des données, données de: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Détenteur original et détenteur actif des données: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Nom, nom de célibataire, prénom, sexe: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Date de naissance, pays de naissance, lieu de naissance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Nationalité, lieu d’origine: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Nom du père, prénom du père, nom de la mère, prénom de la mère: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| État civil: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Nom du conjoint, prénom du conjoint: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Document, n<sup>o</sup> du document, pays émetteur, provenance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Indice d’identification, indice, provenance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Dossier, numéro du dossier, provenance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Date, motif et indice de la révocation: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| c. Entité principale signalement (personne connue): |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Signalement (n<sup>o</sup> attribué automatiquement): | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A |  | A | A | M | A | A |  |  | A |
-| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Détenteur original et détenteur actif des données: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Genre du signalement: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Taille, corpulence, âge, sexe, type, couleur de peau: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Visage, barbe: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Couleur cheveux, longueur cheveux, teinte cheveux, coiffure, perruque: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Couleur yeux, aide pour la vue (lunettes): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Langue, mots prononcés: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Autres détails: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Signe particulier, partie du corps, position et description: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| Date, motif et indice de la révocation: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
-| d. Recherche: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| N<sup>o</sup> événement (n<sup>o</sup> attribué automatiquement), version: | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  |  | A |
-| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Détenteur original et détenteur actif des données: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Type, statut, diffusion du message, international (oui/non): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Service: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Ordre de recherche, détail de la recherche, canton, territoire: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Article de loi, prescription: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Date de décision: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Date de contrôle et date d’échéance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Lieu du délit, date du délit: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Indice de la mesure, indice de la recherche, indice de la publication: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Autorité: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Autorité requérante, téléphone, n<sup>o</sup> CCP., référence, n<sup>o</sup> du dossier: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Tribunal: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Date du jugement, jugement par contumace: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Date de révocation du sursis, date d’entrée en force: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Genre de peine, durée, amende, frais: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| International (SIS, IP), date de la publication au plan international: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Date d’évasion, lieu d’évasion: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Liaison d’événement, motif de liaison, genre recherche, provenance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Nom, type de document de l’annexe: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Date, motif et indice de la révocation: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Saisie de l’annexe (auteur, date et heure de la saisie), nom du fichier et description concernant le document: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Message |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Validité du message: | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  |  | A |
-| Texte du message de recherche: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Motif pour la levée du message: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
-| Notification |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Destinataire, responsable de la saisie: | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  |  | A |
-| Concerne, texte de la notification: | M | M | M | M | M | M |  | M | M | M | M | M | M | M | M | A |  |  | M | M | M | M |  |  | M |
-| 2. Infractions non élucidées |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| a. Entité principale recherche d’objet: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Recherche d’objet (n<sup>o</sup> attribué automatiquement), version: | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
-| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Détenteur original et détenteur actif des données: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| WEB: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Date de la plainte: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Auteur et date du rapport: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Service: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Genre de dossier, n<sup>o</sup> du dossier, détenteur du dossier: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Autorité requérante: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Lieu et date du délit, rue, coordonnées: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Alarme: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Article de loi, détail du droit cantonal, prescription, fin du délai de conservation: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Modus operandi, description des faits, moyen utilisé, endroit, remarque: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Butin et montant du délit, dégâts: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Genre et description de la trace: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Genre de délit, groupe d’auteurs, phénomène: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Saisie de l’annexe (auteur, date et heure de la saisie), nom du fichier et description concernant le document: | M | A | M | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Recherche et motif de liaison (liens avec d’autres événements), détail, détenteur: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Date et motif de la révocation: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Date, indice et remarque d’élucidation partielle: | M |  | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| b. Entité principale lésé, témoins, représentant légal, détenteur, auteur de la découverte: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Lésés (n<sup>o</sup> attribué automatiquement): | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A |  | A | A |
-| Clé technique pour le système externe: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Détenteur: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Mutation (date, heure et responsable de la mutation): | M |  | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Genre d’implication: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Juridique (personne physique ou morale): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Nom, prénom, sexe, nom de l’entreprise: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Date de naissance, nationalité, lieu d’origine: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Genre d’adresse, adresse: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Genre de contact, numéro/désignation: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| c. Entité principale signalement (personne inconnue): |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Signalement (n<sup>o</sup> attribué automatiquement): | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
-| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Genre du signalement: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Taille, corpulence, âge, sexe, type, couleur de peau: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Visage, barbe: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Couleur cheveux, longueur cheveux, teinte cheveux, coiffure, perruque: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Couleur yeux, aide pour la vue (lunettes): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Langue, mots prononcés: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Autres détails: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Signe particulier, partie du corps, position et description: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Date et motif de la révocation: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Lieu et date de la découverte: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Photo et n<sup>o</sup> photo: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Saisie (date, heure et auteur de la saisie), nom du fichier, standard et description de la photo: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| d. Entité principale objet: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Objet (n<sup>o</sup> attribué automatiquement): | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
-| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Motif de la saisie: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Publication SIS, ASF (statut): | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
-| Nombre, désignation objet: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Nation, canton: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| N<sup>o</sup> d’identification, genre de n<sup>o</sup>, série: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Marque, modèle/type: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Gravure/désignation, date (gravure): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Unité de mesure, calibre, matière, couleur de l’objet: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Espèces (monnaie et montant): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Description, œuvre de, valeur de l’objet: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Nombre de pierres, genre de pierre, couleur et grosseur de la pierre, description, unité de mesure: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Provenance des données: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Photo et n<sup>o</sup> photo: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Saisie de l’annexe (auteur, date et heure de la saisie), nom du fichier, standard et description de la photo: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Date et motif de la révocation: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Lieu et date de la découverte: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| e. Entité principale véhicule: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Données de véhicule: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Véhicule (n<sup>o</sup> attribué automatiquement): | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
-| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Motif de la saisie: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Genre véhicule, forme de carrosserie, marque, type, couleur: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| VIN, n<sup>o</sup> de matricule, n<sup>o</sup> du moteur: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Réception par type, autres détails: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Provenance des données: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Publication SIS, ASF (statut): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Photo et n<sup>o</sup> photo: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Saisie (auteur, date et heure de la saisie), nom du fichier, standard et description de la photo: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
-| Date et motif de la révocation: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Lieu et date de la découverte: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
-| Données de plaque: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Plaque (n<sup>o</sup> attribué automatiquement): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Motif de la saisie: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Plaque, genre de plaque et couleur de la plaque: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Position plaque, nation: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Provenance des données, autres détails: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Date et motif de la révocation: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Lieu et date de la découverte: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
-| Message |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Validité du message: | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A | A | A | A |
-| Texte du message de recherche: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M | M | A | A | A | A | A |
-| Motif pour la levée du message: | M | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M | M | A | A |  | A | A |
-| Notification |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Destinataire, responsable de la saisie: | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A |  | A | A |
-| Concerne, texte de la notification: | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A |  | A | A |
+|  | fedpol | MPC | OFJ | SEM | SR DFJP | OFDF AD+Cgfr | OFDF civ | TPO | OCE | CFMJ | JM | SRC | SCSP | CIVI | SM | POCA | MIGRA | OCR | SECO/OCT | PMCR | AEE | EPM | DFAE | IP | SéMi | AEDI |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1. Banque de données concernant des personnes |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| a. Schéma de données de personnes: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Provenance des données, données de: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Alarme: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Nom, nom de célibataire, prénom, sexe: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Date de naissance, pays de naissance, lieu de naissance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Nationalité, lieu d’origine: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Nom et prénom de la mère et du père: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| État civil: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Nom et prénom du conjoint: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Détenteur original et détenteur actif des données: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| WEB: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Document, n<sup>o</sup> du document, pays émetteur, provenance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A |  | A | M | M | A | A |  |  | A |
+| Indice d’identification, indice, provenance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Dossier, numéro du dossier, provenance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Image (photo), nom de l’image, provenance, date de la saisie, nom du fichier: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| b. Identité complémentaire: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Genre de nom, statut: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Provenance des données, données de: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Détenteur original et détenteur actif des données: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Nom, nom de célibataire, prénom, sexe: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Date de naissance, pays de naissance, lieu de naissance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Nationalité, lieu d’origine: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Nom et prénom de la mère et du père: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| État civil: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Nom et prénom du conjoint: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Document, n<sup>o</sup> du document, pays émetteur, provenance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Indice d’identification, indice, provenance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Dossier, numéro du dossier, provenance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Date, motif et indice de la révocation: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| c. Entité principale signalement (personne connue): |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Signalement (n<sup>o</sup> attribué automatiquement): | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A | A |  |  | A |
+| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Détenteur original et détenteur actif des données: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Genre du signalement: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Taille, corpulence, âge, sexe, type, couleur de peau: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Visage, barbe: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Couleur cheveux, longueur cheveux, teinte cheveux, coiffure, perruque: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Couleur yeux, aide pour la vue (lunettes): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Langue, mots prononcés: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Autres détails: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Signe particulier, partie du corps, position et description: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| Date, motif et indice de la révocation: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  | A | M | M | A | A |  |  | A |
+| d. Recherche: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| N<sup>o</sup> événement (n<sup>o</sup> attribué automatiquement), version: | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  |  | A |
+| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Détenteur original et détenteur actif des données: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Type, statut, diffusion du message, international (oui/non): | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Service: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Ordre de recherche, détail de la recherche, canton, territoire: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Article de loi, prescription: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Date de décision: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Date de contrôle et date d’échéance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Lieu du délit, date du délit: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Indice de la mesure, indice de la recherche, indice de la publication: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Autorité: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Autorité requérante, téléphone, n<sup>o</sup> CCP., référence, n<sup>o</sup> du dossier: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Tribunal: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Date du jugement, jugement par contumace: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Date de révocation du sursis, date d’entrée en force: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Genre de peine, durée, amende, frais: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| International (SIS, IP), date de la publication au plan international: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Date d’évasion, lieu d’évasion: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Liaison d’événement, motif de liaison, genre recherche, provenance: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Nom, type de document de l’annexe: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Date, motif et indice de la révocation: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Saisie de l’annexe (auteur, date et heure de la saisie), nom du fichier et description concernant le document: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Message |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Validité du message: | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  |  | A |
+| Texte du message de recherche: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Motif pour la levée du message: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | M | M | A | A |  |  | A |
+| Notification |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Destinataire, responsable de la saisie: | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  |  | A |
+| Concerne, texte de la notification: | M | M | M | M | M | M |  | M | M | M | M | M | M | M | M | M | M |  |  | M | M | M | M |  |  | M |
+| 2. Infractions non élucidées |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| a. Entité principale recherche d’objet: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Recherche d’objet (n<sup>o</sup> attribué automatiquement), version: | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
+| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Détenteur original et détenteur actif des données: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| WEB: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Date de la plainte: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Auteur et date du rapport: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Service: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Genre de dossier, n<sup>o</sup> du dossier, détenteur du dossier: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Autorité requérante: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Lieu et date du délit, rue, coordonnées: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Alarme: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Article de loi, détail du droit cantonal, prescription, fin du délai de conservation: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Modus operandi, description des faits, moyen utilisé, endroit, remarque: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Butin et montant du délit, dégâts: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Genre et description de la trace: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Genre de délit, groupe d’auteurs, phénomène: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Saisie de l’annexe (auteur, date et heure de la saisie), nom du fichier et description concernant le document: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Recherche et motif de liaison (liens avec d’autres événements), détail, détenteur: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Date et motif de la révocation: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Date, indice et remarque d’élucidation partielle: | M |  | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| b. Entité principale lésé, témoins, représentant légal, détenteur, auteur de la découverte: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Lésé (n<sup>o</sup> attribué automatiquement): | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A |  | A | A |
+| Clé technique pour le système externe: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Détenteur: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Genre d’implication: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Juridique (personne physique ou morale): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Nom, prénom, sexe, nom de l’entreprise: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Date de naissance, nationalité, lieu d’origine: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Genre d’adresse, adresse: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| Genre de contact, numéro/désignation: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A |  | A | A |
+| c. Entité principale signalement <br>(personne inconnue): |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Signalement (n<sup>o</sup> attribué automatiquement): | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
+| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Genre du signalement: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Taille, corpulence, âge, sexe, type, couleur de peau: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Visage, barbe: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Couleur cheveux, longueur cheveux, teinte cheveux, coiffure, perruque: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Couleur yeux, aide pour la vue (lunettes): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Langue, mots prononcés: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Autres détails: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Signe particulier, partie du corps, position et description: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Date et motif de la révocation: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Lieu et date de la découverte: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Photo et n<sup>o</sup> photo: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Saisie (date, heure et auteur de la saisie), nom du fichier, standard et description de la photo: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| d. Entité principale objet: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Objet (n<sup>o</sup> attribué automatiquement): | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
+| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Motif de la saisie: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Publication SIS, ASF (statut): | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
+| Nombre, désignation objet: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Nation, canton: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| N<sup>o</sup> d’identification, genre de n<sup>o</sup>, série: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Marque, modèle/type: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Gravure/désignation, date (gravure): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Unité de mesure, calibre, matière, couleur de l’objet: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Espèces (monnaie et montant): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Description, œuvre de, valeur de l’objet: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Nombre de pierres, genre de pierre, couleur et grosseur de la pierre, description, unité de mesure: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Provenance des données: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Photo et n<sup>o</sup> photo: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Saisie (auteur, date et heure de la saisie), nom du fichier, standard et description de la photo: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Date et motif de la révocation: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Lieu et date de la découverte: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| e. Entité principale véhicule: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Données de véhicule: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Véhicule (n<sup>o</sup> attribué automatiquement): | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A | A |
+| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Motif de la saisie: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Genre véhicule, forme de carrosserie, marque, type, couleur: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| VIN, n<sup>o</sup> de matricule, n<sup>o</sup> du moteur: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Réception par type, autres détails: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Provenance des données: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Publication SIS, ASF (statut): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Photo et n<sup>o</sup> photo: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Saisie (auteur, date et heure de la saisie), nom du fichier, standard et description de la photo: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Date et motif de la révocation: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Lieu et date de la découverte: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M |  | A | A | A | A | A |
+| Données de plaque: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Plaque (n<sup>o</sup> attribué automatiquement): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Saisie (date, heure et auteur de la saisie): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Mutation (date, heure et responsable de la mutation): | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Motif de la saisie: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Plaque, genre de plaque et couleur de la plaque: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Position plaque, nation: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Provenance des données, autres détails: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Date et motif de la révocation: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Lieu et date de la découverte: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | M |  | A | A | A | A | A |
+| Message |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Validité du message: | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A | A | A | A |
+| Texte du message de recherche: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M | M | A | A | A | A | A |
+| Motif pour la levée du message: | M | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | M | M | A | A | A | A | A |
+| Notification |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Destinataire, responsable de la saisie: | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A |  | A | A |
+| Concerne, texte de la notification: | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A |  | A | A |
 
 Annexe 2
 
@@ -572,17 +572,17 @@ II
 [^14]: Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 [^15]: Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
 [^16]: Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
-[^17]: RS 0.362.2
-[^18]: RS 510.411
-[^19]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
+[^17]: Introduite par le ch. I 10 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^18]: RS 0.362.2
+[^19]: RS 510.411
 [^20]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
 [^21]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
 [^22]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
-[^23]: Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
-[^24]: RS 235.1
-[^25]: RS 235.11
-[^26]: RS 120.73
-[^27]: Nouvelle teneur selon l’annexe ch. 18 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^28]: Depuis le 1er janv. 2019 : Office fédéral du service civil.
-[^29]: [RO 2008 5013, 2009 6937 annexe 4 ch. II 15, 2014 3789 ch. I 4]
+[^23]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
+[^24]: Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
+[^25]: RS 235.1
+[^26]: RS 235.11
+[^27]: RS 120.73
+[^28]: Nouvelle teneur selon l’annexe ch. 18 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^29]: [RO 2008 5013; 2009 6937 annexe 4 ch. II 15; 2014 3789 ch. I 4]
 [^30]: La mod. peut être consultée au RO 2016 3931.
