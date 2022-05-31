@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/316"
 title: "Verordnung vom 10. Mai 2017 über die Organisation zur Sicherstellung der wirtschaftlichen Landesversorgung im Bereich der Elektrizitätswirtschaft (VOEW)"
 short: "VOEW"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/316/20170601/de/xml/fedlex-data-admin-ch-eli-cc-2017-316-20170601-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/316/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2017-316-20220601-de-xml-2.xml"
 format: "akn"
 ---
 
 531.35
 
-Verordnung<br>über die Organisation zur Sicherstellung<br>der wirtschaftlichen Landesversorgung im Bereich<br>der Elektrizitätswirtschaft
+Verordnung <br>über die Organisation zur Sicherstellung <br>der wirtschaftlichen Landesversorgung im Bereich <br>der Elektrizitätswirtschaft
 
 (VOEW)
 
-vom 10. Mai 2017 (Stand am 1. Juni 2017)
+vom 10. Mai 2017 (Stand am 1. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 57 Absatz 1 und 60 Absatz 1 des Landesversorgungsgesetzes vom 17. Juni 2016[^1] <br>und auf Artikel 15 Absatz 4 des Stromversorgungsgesetzes vom 23. März 2007[^2] (StromVG),
+gestützt auf die Artikel 57 Absatz 1 und 60 Absatz 1 des Landesversorgungsgesetzes vom 17. Juni 2016[^1] (LVG) <br>und auf Artikel 15 Absatz 4 des Stromversorgungsgesetzes vom 23. März 2007[^2] (StromVG),[^3]
 
 verordnet:
 
@@ -34,11 +34,31 @@ verordnet:
 
 <sup>4</sup> Bildet der VSE zur Sicherstellung der Versorgung des Landes mit Elektrizität eine besondere Organisation, so können sich Nichtmitglieder des VSE dieser Organisation freiwillig unterstellen.
 
-###### Art. 2 Aufgabe des Fachbereichs Energie
+###### Art. 1a[^4] Monitoringsystem: Betrieb und Zugriff
 
-<sup>1</sup> Der Fachbereich Energie bestimmt Art und Umfang der Vorbereitungsmassnahmen.
+<sup>1</sup> Die nationale Netzgesellschaft betreibt ein Monitoringsystem zur Beobachtung der Versorgungslage und von deren Entwicklung im Bereich der Elektrizitätswirtschaft.
 
-<sup>2</sup> Er überwacht die Vorbereitungsarbeiten des VSE und erteilt ihm Weisungen.
+<sup>2</sup> Sie gewährt dem Fachbereich Energie im Abrufverfahren Zugriff auf das Monitoringsystem und erstattet ihm periodisch Bericht über die aktuelle Versorgungslage.
+
+###### Art. 1b[^5] Monitoringsystem: Datenbearbeitung
+
+<sup>1</sup> Das Monitoringsystem enthält insbesondere Daten über die Produktion und den Verbrauch elektrischer Energie, die Import- und Exportkapazitäten sowie die Eigenversorgungsfähigkeit der Schweiz.
+
+<sup>2</sup> Die Daten stehen dem Fachbereich Energie ab dem Zeitpunkt der Erfassung während zwanzig Jahren zur Verfügung.
+
+<sup>3</sup> Die nationale Netzgesellschaft stellt mit organisatorischen und technischen Massnahmen sicher, dass die Datenbearbeitung automatisch protokolliert und unbefugte Datenbearbeitung verhindert wird. Sie hält die Massnahmen in einem Datenbearbeitungsreglement fest.
+
+<sup>4</sup> Die Weitergabe von Daten ist nicht zulässig. Ausgenommen ist die Weitergabe durch den Fachbereich Energie an die ElCom, an das Bundesamt für Energie, an weitere Behörden des Bundes oder eines Kantons sowie an den VSE oder an seine Organisation zur Sicherstellung der Versorgung des Landes mit Elektrizität (Art. 1 Abs. 4), wenn diese Stellen die Daten zur Erfüllung ihres gesetzlichen Auftrags benötigen.
+
+<sup>5</sup> Die Empfänger der Daten stellen mit organisatorischen und technischen Massnahmen sicher, dass die Daten ausschliesslich für den angegebenen Zweck verwendet werden.
+
+<sup>6</sup> Die nationale Netzgesellschaft, der Fachbereich Energie und der VSE unterstehen hinsichtlich der Beobachtung der Elektrizitätsversorgungslage sowie der damit zusammenhängenden Informationen der Verschwiegenheitspflicht (Art. 63 LVG). Sie dürfen die Daten aus dem Monitoringsystem ausschliesslich für die Zwecke der wirtschaftlichen Landesversorgung verwenden.
+
+###### Art. 2[^6] Aufgaben des Fachbereichs Energie
+
+<sup>1</sup> Der Fachbereich Energie bestimmt Art und Umfang der Vorbereitungsmassnahmen und legt die Anforderungen an das Monitoringsystem fest.
+
+<sup>2</sup> Er überwacht die Vorbereitungsarbeiten des VSE sowie den Betrieb des Monitoringsystems und ist befugt, dem VSE und der nationalen Netzgesellschaft diesbezüglich Weisungen zu erteilen.
 
 ###### Art. 3 Zusammenarbeit
 
@@ -46,7 +66,7 @@ Der Fachbereich Energie und der VSE arbeiten im Fall einer schweren Mangellage m
 
 ###### Art. 4 Entschädigung
 
-<sup>1</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung legt die Entschädigung des VSE fest.
+<sup>1</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung legt im Rahmen der bewilligten Mittel die Entschädigung des VSE und der nationalen Netzgesellschaft für die Erfüllung der Aufgaben nach den Artikeln 1–1*b* fest.[^7]
 
 <sup>2</sup> Die Kosten der einzelnen Unternehmen zur Vorbereitung und zum Vollzug von Massnahmen nach Artikel 1 gelten im Sinne von Artikel 15 StromVG als anrechenbare Netzkosten.
 
@@ -58,7 +78,7 @@ Der Fachbereich Energie vollzieht diese Verordnung.
 
 ###### Art. 6 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 10. Dezember 2010[^3] über die Vollzugsorganisation der wirtschaftlichen Landesversorgung im Bereiche der Elektrizitätswirtschaft wird aufgehoben.
+Die Verordnung vom 10. Dezember 2010[^8] über die Vollzugsorganisation der wirtschaftlichen Landesversorgung im Bereiche der Elektrizitätswirtschaft wird aufgehoben.
 
 ###### Art. 7 Inkrafttreten
 
@@ -66,4 +86,9 @@ Diese Verordnung tritt am 1. Juni 2017 in Kraft.
 
 [^1]: SR 531
 [^2]: SR 734.7
-[^3]: [AS 2011 3]
+[^3]: Fassung gemäss Ziff. I der vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 285).
+[^4]: Eingefügt durch Ziff. I der vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 285).
+[^5]: Eingefügt durch Ziff. I der vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 285).
+[^6]: Fassung gemäss Ziff. I der vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 285).
+[^7]: Fassung gemäss Ziff. I der vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 285).
+[^8]: [AS 2011 3]
