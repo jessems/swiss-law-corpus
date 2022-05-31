@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V A/11/2"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/2/versions/2027/show_as_json"
+version: "2022-06-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/2/versions/2296/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6812"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ V A/11/2
 
 Polizeiverordnung
 
-Vom 29.04.2008 (Stand 01.01.2019)
+Vom 29.04.2008 (Stand 01.06.2022)
 
 Der Regierungsrat,
 
@@ -226,7 +226,7 @@ verordnet:
 
 ###### Art. 29 Massnahmen zur Wahrung der inneren Sicherheit
 
-<sup>1</sup> Zuständig für polizeiliche Massnahmen gemäss Artikel 24b (Rayonverbot), 24d (Meldeauflage) und 24e (Polizeigewahrsam) des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit ist die Kantonspolizei.
+<sup>1</sup> Die Kantonspolizei ist vorbehältlich anderweitiger gesetzlicher Regelung zuständig für den Vollzug des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit[^5]. \*
 
 ###### Art. 30 Überwachung des Fernmeldeverkehrs bei einer Notsuche
 
@@ -302,7 +302,7 @@ verordnet:
 
 ###### Art. 37 Organisation, Aufsicht
 
-<sup>1</sup> Für die Datensicherheit gelten die allgemeinen kantonalen Vorschriften.[^5], und [^6],
+<sup>1</sup> Für die Datensicherheit gelten die allgemeinen kantonalen Vorschriften.[^6], und [^7],
 
 <sup>2</sup> Die Kantonspolizei ist verantwortlich für die Datenerhaltung und Datenpflege. Sie trifft die notwendigen Massnahmen zum Schutz der Daten vor unberechtigtem Zugriff und Verlust.
 
@@ -325,7 +325,7 @@ verordnet:
 
 <sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 2008[^7]
+Datum des Inkrafttretens: 1. Mai 2008[^8]
 
 SBE X/7 458
 
@@ -350,6 +350,7 @@ SBE X/7 458
 | 19.06.2018 | 01.01.2019 | Art. 24 Abs. 1 | geändert | SBE 2018 16 |
 | 19.06.2018 | 01.01.2019 | Art. 25 Abs. 1 | aufgehoben | SBE 2018 16 |
 | 19.06.2018 | 01.01.2019 | Art. 25 Abs. 2 | geändert | SBE 2018 16 |
+| 03.05.2022 | 01.06.2022 | Art. 29 Abs. 1 | geändert | SBE 2022 17 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -366,6 +367,7 @@ SBE X/7 458
 | Art. 24 Abs. 1 | 19.06.2018 | 01.01.2019 | geändert | SBE 2018 16 |
 | Art. 25 Abs. 1 | 19.06.2018 | 01.01.2019 | aufgehoben | SBE 2018 16 |
 | Art. 25 Abs. 2 | 19.06.2018 | 01.01.2019 | geändert | SBE 2018 16 |
+| Art. 29 Abs. 1 | 03.05.2022 | 01.06.2022 | geändert | SBE 2022 17 |
 | Art. 30 Abs. 2 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 57 |
 | Art. 31a | 03.07.2014 | 01.09.2014 | eingefügt | SBE 2014 57 |
 | Art. 31b | 03.07.2014 | 01.09.2014 | eingefügt | SBE 2014 57 |
@@ -377,6 +379,7 @@ SBE X/7 458
 [^2]: Die in dieser Verordnung verwendeten Personen- und Funktionsbezeichnungen beziehen sich auf beide Geschlechter.
 [^3]: GS II C/1/1
 [^4]: GS II A/6/2
-[^5]: GS I F/1
-[^6]: GS I F/2
-[^7]: B des RR vom 29. April 2008
+[^5]: SR 120
+[^6]: GS I F/1
+[^7]: GS I F/2
+[^8]: B des RR vom 29. April 2008
