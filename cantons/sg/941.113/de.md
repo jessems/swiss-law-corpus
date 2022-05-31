@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.113"
 title: "Verordnung über die Organisation der Verwaltungsrekurskommission"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.113/versions/3258/show_as_json"
+version: "2022-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.113/versions/3361/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15049"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Organisation der Verwaltungsrekurskommission
 
-vom 02.12.2010 (Stand 01.10.2021)
+vom 02.12.2010 (Stand 01.06.2022)
 
 Das Verwaltungsgericht des Kantons St.Gallen
 
@@ -29,7 +29,9 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die Verwaltungsrekurskommission setzt sich zusammen aus drei hauptamtlichen und sechs nebenamtlichen Richterinnen oder Richtern sowie 32 bis 42 Fachrichterinnen oder Fachrichtern.\*
 
-<sup>2</sup> Die hauptamtlichen Richterinnen oder Richter sind Abteilungspräsidentinnen oder Abteilungspräsidenten sowie Einzelrichterinnen oder Einzelrichter.
+<sup>2</sup> Die hauptamtlichen Richterinnen oder Richter sind Abteilungspräsidentinnen oder Abteilungspräsidenten sowie Einzelrichterinnen oder Einzelrichter und können ersatzweise in allen Abteilungen eingesetzt werden. Sie vertreten sich gegenseitig. Soweit dies nicht möglich ist, kann eine nebenamtliche Richterin oder ein nebenamtlicher Richter die Vertretung übernehmen.\*
+
+<sup>2<sup>bis</sup></sup> Die nebenamtlichen Richterinnen und Richter werden für die Beurteilung von Streitigkeiten, die in die Zuständigkeit der Abteilungen I, III und IV fallen, eingesetzt und amtieren ersatzweise in den Abteilungen V und VI.\*
 
 <sup>3</sup> Die Fachrichterinnen und Fachrichter werden für die Beurteilung von Streitigkeiten, die in die Zuständigkeit der Abteilungen II und V fallen, eingesetzt.\*
 
@@ -40,7 +42,7 @@ als Verordnung:[^2]
 <sup>2</sup> Der Verwaltungsausschuss:
 
 - a) unterbreitet der Konstituierungsversammlung je einen Vorschlag für die Zuteilung des Vorsitzes an die hauptamtlichen Richterinnen oder Richter sowie für die Zuteilung der nebenamtlichen Richterinnen oder Richter an die Abteilungen und Kammern;
-- b) bestimmt den Turnus für das Präsidium des Gesamtgerichtes und regelt die Stellvertretung im Vorsitz;
+- b)\* bestimmt den Turnus für das Präsidium des Gesamtgerichtes, regelt die Stellvertretung im Vorsitz und bestimmt die prozentuale Aufteilung der Geschäftslast auf die Abteilungspräsidien;
 - c)\* wählt die Gerichtsschreiberinnen oder Gerichtsschreiber sowie die Auditorinnen oder Auditoren und regelt deren Einsatz;
 - d) wählt die Gesamtgerichtsschreiberin oder den Gesamtgerichtsschreiber;
 - e) wählt das Kanzleipersonal;
@@ -65,8 +67,8 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die Gesamtgerichtsschreiberin oder der Gesamtgerichtsschreiber:
 
-- a) leitet die Gerichtskanzlei;
-- b) ist für das Rechnungswesen verantwortlich;
+- a)\* leitet die Gerichtskanzlei in administrativer Hinsicht;
+- b)\* ist für das Rechnungswesen und die administrativen Belange verantwortlich;
 - c) hat im Verwaltungsausschuss beratende Stimme und führt das Protokoll;
 - d) vollzieht die vom Verwaltungsausschuss übertragenen Aufgaben.
 
@@ -95,16 +97,11 @@ als Verordnung:[^2]
 
 ###### Art. 9 Fachrichterinnen oder Fachrichter
 
-<sup>1</sup> Die Fachrichterinnen oder Fachrichter nehmen Einsitz in die Abteilungen, in die sie gewählt sind.
+<sup>1</sup> …\*
 
-###### Art. 10 Ersatzrichterinnen oder Ersatzrichter
+<sup>2</sup> Die in die Abteilung V gewählten ärztlichen Fachrichterinnen und Fachrichter können als Sachverständige eingesetzt werden, soweit sie in der gleichen Angelegenheit nicht Einsitz im Spruchkörper nehmen.\*
 
-<sup>1</sup> Ersatzrichterinnen oder Ersatzrichter sind:
-
-- a)\* die nebenamtlichen Richterinnen oder Richter sowie die Fachrichterinnen oder Fachrichter der übrigen Abteilungen und Kammern;
-- b) die Mitglieder des Versicherungsgerichtes.
-
-<sup>2</sup> Vorbehalten bleibt die Ernennung ausserordentlicher Ersatzrichterinnen oder Ersatzrichter durch die Regierung.
+###### Art. 10\* …
 
 # (3.) III. Abteilungen und Kammern
 
@@ -121,7 +118,7 @@ als Verordnung:[^2]
 - e) Abteilung V, Kindes- und Erwachsenenschutz;
 - f) Abteilung VI, Zwangsmassnahmen im Ausländerrecht.
 
-<sup>2</sup> Die Abteilungen I und II sind in Kammern gegliedert.
+<sup>2</sup> Die Abteilungen I, II und III sind in Kammern gegliedert.\*
 
 ###### Art. 12 Abteilungspräsidentin oder Abteilungspräsident
 
@@ -135,7 +132,7 @@ als Verordnung:[^2]
 
 ###### Art. 13 Besetzung
 
-<sup>1</sup> Abteilungen und Kammern sprechen Recht in der Besetzung von drei Richterinnen oder Richtern.\*
+<sup>1</sup> Abteilungen und Kammern sprechen Recht in der Besetzung von drei Richterinnen oder Richtern unter dem Vorsitz einer hauptamtlichen Richterin oder eines hauptamtlichen Richters als Abteilungspräsidentin oder Abteilungspräsident.\*
 
 <sup>2</sup> Vorbehalten sind Einzelrichter- und Präsidialentscheide in den gesetzlich vorgesehenen Fällen.
 
@@ -147,22 +144,17 @@ als Verordnung:[^2]
 
 <sup>2</sup> …\*
 
-## (3.2.) 2. Zusammensetzung und Zuständigkeit
+## (3.2.) 2. Zuständigkeit\*
 
 ### (3.2.1.) a) Abteilung I
 
-###### Art. 15 Zusammensetzung
+###### Art. 15\* …
 
-<sup>1</sup> Die Abteilung I umfasst zwei Kammern mit:
-
-- a) je einer hauptamtlichen Richterin oder einem hauptamtlichen Richter;
-- b) je zwei nebenamtlichen Richterinnen oder Richtern.
-
-###### Art. 16 Zuständigkeit a) Erste Kammer
+###### Art. 16 Erste Kammer\*
 
 <sup>1</sup> Die erste Kammer entscheidet über Rekurse und Beschwerden gegen Verfügungen und Einspracheentscheide der Veranlagungsbehörden betreffend die direkte Bundessteuer und die im ersten bis vierten Abschnitt des zweiten Teils des Steuergesetzes vom 9. April 1998 geregelten Steuern einschliesslich der entsprechenden Nachsteuern, Revisionen, Steuerstrafen und Steuerausscheidungen.
 
-###### Art. 17 b) Zweite Kammer
+###### Art. 17 Zweite Kammer\*
 
 <sup>1</sup> Die zweite Kammer entscheidet über Rekurse und Beschwerden gegen:
 
@@ -181,14 +173,9 @@ als Verordnung:[^2]
 
 ### (3.2.2.) b) Abteilung II
 
-###### Art. 18 Zusammensetzung
+###### Art. 18\* …
 
-<sup>1</sup> Die Abteilung II umfasst drei Kammern mit:
-
-- a) je einer hauptamtlichen Richterin oder einem hauptamtlichen Richter;
-- b) insgesamt acht bis zwölf Fachrichterinnen oder Fachrichtern.
-
-###### Art. 19 Zuständigkeit a) Erste Kammer
+###### Art. 19 Erste Kammer\*
 
 <sup>1</sup> Die erste Kammer beurteilt Streitigkeiten in den Bereichen Landwirtschaft und landwirtschaftliche Schätzungen.\*
 
@@ -204,7 +191,7 @@ als Verordnung:[^2]
 - h) Verfügungen und Entscheide der Schätzungskommission nach dem Gesetz über die Melioration der Rheinebene und die Errichtung eines Arbeitsbeschaffungskontos vom 21. Dezember 1941;
 - i)\* …
 
-###### Art. 20 b) Zweite Kammer
+###### Art. 20 Zweite Kammer\*
 
 <sup>1</sup> Die zweite Kammer beurteilt Streitigkeiten betreffend Schätzungen im nichtlandwirtschaftlichen Bereich.
 
@@ -213,7 +200,7 @@ als Verordnung:[^2]
 - a) Einspracheentscheide des kantonalen Steueramtes betreffend besondere Verfügungen über Grundstückwerte nach Art. 178bis Abs. 1 des Steuergesetzes vom 9. April 1998, soweit es sich nicht um Grundstücke nach Art. 58 des Steuergesetzes vom 9. April 1998 handelt;
 - b)\* Verfügungen und Entscheide der Schätzungskommission bei Landumlegung und Grenzbereinigung nach Art. 51 Abs. 2 Bst. b und Art. 52 des Planungs- und Baugesetzes vom 5. Juli 2016[^3].
 
-###### Art. 21 c) Dritte Kammer
+###### Art. 21 Dritte Kammer\*
 
 <sup>1</sup> Die dritte Kammer beurteilt Streitigkeiten betreffend Schätzungen nach dem Strassengesetz vom 12. Juni 1988 und nach dem Wasserbaugesetz vom 17. Mai 2009.
 
@@ -224,14 +211,9 @@ als Verordnung:[^2]
 
 ### (3.2.3.) c) Abteilung III
 
-###### Art. 22 Zusammensetzung
+###### Art. 22\* …
 
-<sup>1</sup> Die Abteilung III umfasst drei Kammern mit:\*
-
-- a)\* je einer hauptamtlichen Richterin oder einem hauptamtlichen Richter;
-- b)\* je zwei nebenamtlichen Richterinnen oder Richtern.
-
-###### Art. 23 Zuständigkeit a) Erste Kammer\*
+###### Art. 23 Erste Kammer\*
 
 <sup>1</sup> Die erste Kammer beurteilt Streitigkeiten betreffend Arbeitnehmerschutz, Berufsbildung, Berufsausübung und Berufszulassung.\*
 
@@ -243,7 +225,7 @@ als Verordnung:[^2]
 - c<sup>bis</sup>)\* Verfügungen der Departemente betreffend Erteilung und Verweigerung von Bewilligungen zur Berufsausübung;
 - d)\* …
 
-###### Art. 23a\* b) Zweite Kammer
+###### Art. 23a\* Zweite Kammer\*
 
 <sup>1</sup> Die zweite Kammer beurteilt Streitigkeiten im Bereich des öffentlich-rechtlichen Personalrechts.
 
@@ -252,7 +234,7 @@ als Verordnung:[^2]
 - a) Klagen nach Art. 79 und 80 des Personalgesetzes vom 25. Januar 2011;
 - b) Klagen aus öffentlich-rechtlichen Anstellungsverträgen von öffentlich-rechtlichen Körperschaften und selbständigen öffentlich-rechtlichen Anstalten sowie von Kirchgemeinden und Konfessionsteilen.
 
-###### Art. 23b\* c) Dritte Kammer
+###### Art. 23b\* Dritte Kammer\*
 
 <sup>1</sup> Die dritte Kammer beurteilt Streitigkeiten im Bereich Öffentlichkeit und Information der Verwaltung, Klagen, die nicht auf Personalrecht beruhen, und Disziplinarmassnahmen gegen Medizinalpersonen.
 
@@ -268,12 +250,7 @@ als Verordnung:[^2]
 
 ### (3.2.4.) d) Abteilung IV
 
-###### Art. 24 Zusammensetzung
-
-<sup>1</sup> Die Abteilung IV setzt sich zusammen aus:
-
-- a) einer hauptamtlichen Richterin oder einem hauptamtlichen Richter;
-- b) zwei nebenamtlichen Richterinnen oder Richtern.
+###### Art. 24\* …
 
 ###### Art. 25 Zuständigkeit
 
@@ -286,12 +263,7 @@ als Verordnung:[^2]
 
 ### (3.2.5.) e) Abteilung V
 
-###### Art. 26\* Zusammensetzung
-
-<sup>1</sup> Die Abteilung V setzt sich zusammen aus:
-
-- a) zwei hauptamtlichen Richterinnen oder Richtern;
-- b)\* 24 bis 30 Fachrichterinnen oder Fachrichtern.
+###### Art. 26\* …
 
 ###### Art. 27\* Zuständigkeit
 
@@ -299,19 +271,15 @@ als Verordnung:[^2]
 
 <sup>2</sup> Sie entscheidet über Anfechtungen von:
 
-- a) Kindesschutzmassnahmen (ausserhalb eines Eheschutz- oder Scheidungsverfahrens) nach Art. 131 bis 325 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907;
-- b) Erwachsenenschutzmassnahmen nach Art. 360 bis 456 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907;
-- c) fürsorgerischen Unterbringungen von Kindern und Erwachsenen nach Art. 314 b und 426 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907;
+- a)\* Kindesschutzmassnahmen (ausserhalb eines Eheschutz- oder Scheidungsverfahrens);
+- b)\* Erwachsenenschutzmassnahmen;
+- c)\* fürsorgerischen Unterbringungen von Kindern und Erwachsenen;
 - d) Zustimmungen zur Entnahme regenerierbarer Gewebe oder Zellen bei urteilsunfähigen oder minderjährigen Personen nach dem eidgenössischen Transplantationsgesetz vom 8. Oktober 2004;
 - e) Zustimmungen zur Sterilisation unter umfassender Beistandschaft stehender oder dauernd urteilsunfähiger Personen nach dem eidgenössischen Sterilisationsgesetz vom 17. Dezember 2004.
 
 ### (3.2.6.) f) Abteilung VI
 
-###### Art. 28 Zusammensetzung
-
-<sup>1</sup> Die Abteilung VI setzt sich aus drei hauptamtlichen Richterinnen oder Richtern zusammen.
-
-<sup>2</sup> Die nebenamtlichen Richterinnen und Richter sind Ersatzrichterinnen und Ersatzrichter.\*
+###### Art. 28\* …
 
 ###### Art. 29 Zuständigkeit
 
@@ -337,42 +305,70 @@ nGS 46–41
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–41 | 02.12.2010 | 01.01.2011 |
 | Art. 1, Abs. 1 | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
+| Art. 1, Abs. 2 | geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
+| Art. 1, Abs. 2<sup>bis</sup> | eingefügt | 2022-036 | 24.05.2022 | 01.06.2022 |
 | Art. 1, Abs. 3 | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
+| Art. 2, Abs. 2, b) | geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
 | Art. 2, Abs. 2, c) | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 2, Abs. 2, j) | aufgehoben | 2017-028 | 04.04.2017 | 01.06.2017 |
+| Art. 4, Abs. 1, a) | geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
+| Art. 4, Abs. 1, b) | geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
 | Art. 6, Abs. 2 | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 7, Abs. 1 | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 8, Abs. 1 | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
+| Art. 9, Abs. 1 | aufgehoben | 2022-036 | 24.05.2022 | 01.06.2022 |
+| Art. 9, Abs. 2 | eingefügt | 2022-036 | 24.05.2022 | 01.06.2022 |
+| Art. 10 | aufgehoben | 2022-036 | 24.05.2022 | 01.06.2022 |
 | Art. 10, Abs. 1, a) | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 11 | geändert | 47–150 | 29.08.2012 | 01.01.2013 |
 | Art. 11, Abs. 1, b) | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 11, Abs. 1, c) | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
+| Art. 11, Abs. 2 | geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
 | Art. 12, Abs. 1, d) | aufgehoben | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 13, Abs. 1 | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
+| Art. 13, Abs. 1 | geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
 | Art. 14 | Artikeltitel geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 14, Abs. 1 | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 14, Abs. 2 | aufgehoben | 2017-028 | 04.04.2017 | 01.06.2017 |
+| Gliederungstitel 3.2. | geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
+| Art. 15 | aufgehoben | 2022-036 | 24.05.2022 | 01.06.2022 |
+| Art. 16 | Artikeltitel geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
+| Art. 17 | Artikeltitel geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
 | Art. 17, Abs. 1, i) | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 17, Abs. 1, j) | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 17, Abs. 1, k) | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
+| Art. 18 | aufgehoben | 2022-036 | 24.05.2022 | 01.06.2022 |
+| Art. 19 | Artikeltitel geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
 | Art. 19, Abs. 1 | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 19, Abs. 2, d) | aufgehoben | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 19, Abs. 2, i) | aufgehoben | 2017-028 | 04.04.2017 | 01.06.2017 |
+| Art. 20 | Artikeltitel geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
 | Art. 20, Abs. 2, b) | geändert | 2017-050 | 27.06.2017 | 01.10.2017 |
+| Art. 21 | Artikeltitel geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
 | Art. 21, Abs. 2, a) | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 21, Abs. 2, b) | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
+| Art. 22 | aufgehoben | 2022-036 | 24.05.2022 | 01.06.2022 |
 | Art. 22, Abs. 1 | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 22, Abs. 1, a) | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 22, Abs. 1, b) | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 23 | Artikeltitel geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
+| Art. 23 | Artikeltitel geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
 | Art. 23, Abs. 1 | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 23, Abs. 2, c<sup>bis</sup>) | eingefügt | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 23, Abs. 2, d) | aufgehoben | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 23a | eingefügt | 2017-028 | 04.04.2017 | 01.06.2017 |
+| Art. 23a | Artikeltitel geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
 | Art. 23b | eingefügt | 2017-028 | 04.04.2017 | 01.06.2017 |
+| Art. 23b | Artikeltitel geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
+| Art. 24 | aufgehoben | 2022-036 | 24.05.2022 | 01.06.2022 |
 | Art. 26 | geändert | 47–150 | 29.08.2012 | 01.01.2013 |
+| Art. 26 | aufgehoben | 2022-036 | 24.05.2022 | 01.06.2022 |
 | Art. 26, Abs. 1, b) | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 27 | geändert | 47–150 | 29.08.2012 | 01.01.2013 |
+| Art. 27, Abs. 2, a) | geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
+| Art. 27, Abs. 2, b) | geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
+| Art. 27, Abs. 2, c) | geändert | 2022-036 | 24.05.2022 | 01.06.2022 |
+| Art. 28 | aufgehoben | 2022-036 | 24.05.2022 | 01.06.2022 |
 | Art. 28, Abs. 2 | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Gliederungstitel 3.2.7. | eingefügt | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 29a | eingefügt | 2017-028 | 04.04.2017 | 01.06.2017 |
@@ -422,6 +418,34 @@ nGS 46–41
 | 04.04.2017 | 01.06.2017 | Art. 29a | eingefügt | 2017-028 |
 | 27.06.2017 | 01.10.2017 | Art. 20, Abs. 2, b) | geändert | 2017-050 |
 | 29.06.2021 | 01.10.2021 | Art. 17, Abs. 1, k) | geändert | 2021-066 |
+| 24.05.2022 | 01.06.2022 | Art. 1, Abs. 2 | geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 1, Abs. 2<sup>bis</sup> | eingefügt | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 2, Abs. 2, b) | geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 4, Abs. 1, a) | geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 4, Abs. 1, b) | geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 9, Abs. 1 | aufgehoben | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 9, Abs. 2 | eingefügt | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 10 | aufgehoben | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 11, Abs. 2 | geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 13, Abs. 1 | geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Gliederungstitel 3.2. | geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 15 | aufgehoben | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 16 | Artikeltitel geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 17 | Artikeltitel geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 18 | aufgehoben | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 19 | Artikeltitel geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 20 | Artikeltitel geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 21 | Artikeltitel geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 22 | aufgehoben | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 23 | Artikeltitel geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 23a | Artikeltitel geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 23b | Artikeltitel geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 24 | aufgehoben | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 26 | aufgehoben | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 27, Abs. 2, a) | geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 27, Abs. 2, b) | geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 27, Abs. 2, c) | geändert | 2022-036 |
+| 24.05.2022 | 01.06.2022 | Art. 28 | aufgehoben | 2022-036 |
 
 [^1]: sGS 941.1.
 [^2]: Im Amtsblatt veröffentlicht am 20. Dezember 2010, ABl 2010, 3958 ff.; in Vollzug ab 1. Januar 2011.
