@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/210.1/versions/2073/show_as_json"
+version: "2022-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/210.1/versions/2541/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18525"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch[^1]
 
 (EG ZGB)
 
-vom 03.07.1991 (Stand 01.01.2021)
+vom 03.07.1991 (Stand 01.06.2022)
 
 # 1. Sachliche Zuständigkeit
 
@@ -585,9 +585,18 @@ vom 03.07.1991 (Stand 01.01.2021)
 
 <sup>2</sup> Das Grundbuch wird elektronisch geführt (informatisiertes Grundbuch). \*
 
-###### § 71a \* Veröffentlichung[^44]
+###### § 71a \* Veröffentlichung
 
-<sup>1</sup> Beim Erwerb von Eigentum an Grundstücken werden die in Art. 970a Abs. 2 ZGB vorgeschriebenen Angaben veröffentlicht. Die Veröffentlichung unterbleibt bei kleinen Flächen sowie bei geringfügigen Anteilen oder Wertquoten.
+<sup>1</sup> Beim Erwerb von Eigentum an Grundstücken werden die folgenden Angaben veröffentlicht: \*
+
+- 1. \* das Datum der Handänderung
+- 2. \* bei Liegenschaften die Nummer, die Fläche, die Kulturart, die Art der Gebäude und die Ortsbezeichnung
+- 3. \* bei Stockwerkeigentum die Nummer, die Art der Einheit, die Wertquote und die Ortsbezeichnung
+- 4. \* bei Baurechten die Nummer, die Art der Gebäude und die Ortsbezeichnung
+- 5. \* bei Miteigentum der Anteil
+- 6. \* die Namen und der Wohnort oder der Sitz der Personen, die das Eigentum veräussern und erwerben
+
+<sup>2</sup> Die Veröffentlichung unterbleibt bei kleinen Flächen, bei geringfügigen Anteilen oder Wertquoten sowie bei Handänderungen infolge Güter- und Erbrecht. \*
 
 ###### § 71b \* Öffentliches Bereinigungsverfahren
 
@@ -599,7 +608,7 @@ vom 03.07.1991 (Stand 01.01.2021)
 
 <sup>2</sup> Die Eintragungen und Löschungen haben in bezug auf Entstehung, Änderung oder Untergang von dinglichen Rechten an Grundstücken Grundbuchwirkung.
 
-<sup>3</sup> Die Vorschriften der eidgenössischen Grundbuchverordnung[^45] sind auf das kantonale Grundbuch sinngemäss anzuwenden.
+<sup>3</sup> Die Vorschriften der eidgenössischen Grundbuchverordnung[^44] sind auf das kantonale Grundbuch sinngemäss anzuwenden.
 
 ###### § 73 Einführung des Grundbuches
 
@@ -658,19 +667,19 @@ vom 03.07.1991 (Stand 01.01.2021)
 
 ###### § 82 Hängige Verfahren
 
-<sup>1</sup> Unter Vorbehalt von Art. 14 und Art. 14a des Schlusstitels zum Schweizerischen Zivilgesetzbuch[^46] werden Verfahren, welche vor dem Inkrafttreten dieses Gesetzes anhängig gemacht worden sind, nach altem Recht von der nach neuem Recht zuständigen Behörde zu Ende geführt. \*
+<sup>1</sup> Unter Vorbehalt von Art. 14 und Art. 14a des Schlusstitels zum Schweizerischen Zivilgesetzbuch[^45] werden Verfahren, welche vor dem Inkrafttreten dieses Gesetzes anhängig gemacht worden sind, nach altem Recht von der nach neuem Recht zuständigen Behörde zu Ende geführt. \*
 
 ###### § 83 Ergänzende Anordnungen
 
-<sup>1</sup> Für ergänzende Anordnungen im Sinne von Art. 52 des Schlusstitels zum ZGB ist im Zusammenhang mit der Zivilrechtspflege[^47] das Obergericht, im übrigen der Regierungsrat zuständig.
+<sup>1</sup> Für ergänzende Anordnungen im Sinne von Art. 52 des Schlusstitels zum ZGB ist im Zusammenhang mit der Zivilrechtspflege[^46] das Obergericht, im übrigen der Regierungsrat zuständig.
 
 ###### § 83a–84 \* …
 
-###### § 85 ...[^48]
+###### § 85 ...[^47]
 
 ###### § 86 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach Genehmigung durch den Bundesrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^49].
+<sup>1</sup> Dieses Gesetz tritt nach Genehmigung durch den Bundesrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^48].
 
 ABl. 7/1992
 
@@ -803,6 +812,14 @@ ABl. 7/1992
 | § 71 Abs. 2 | 15.12.1993 | 01.01.1994 | eingefügt | ABl. 50/1993 |
 | § 71 Abs. 2 | 22.04.2015 | 01.06.2016 | geändert | ABl. 18/2015 |
 | § 71a | 15.12.1993 | 01.01.1994 | eingefügt | ABl. 50/1993 |
+| § 71a Abs. 1 | 16.02.2022 | 01.06.2022 | geändert | ABl. 8/2022 |
+| § 71a Abs. 1, 1. | 16.02.2022 | 01.06.2022 | eingefügt | ABl. 8/2022 |
+| § 71a Abs. 1, 2. | 16.02.2022 | 01.06.2022 | eingefügt | ABl. 8/2022 |
+| § 71a Abs. 1, 3. | 16.02.2022 | 01.06.2022 | eingefügt | ABl. 8/2022 |
+| § 71a Abs. 1, 4. | 16.02.2022 | 01.06.2022 | eingefügt | ABl. 8/2022 |
+| § 71a Abs. 1, 5. | 16.02.2022 | 01.06.2022 | eingefügt | ABl. 8/2022 |
+| § 71a Abs. 1, 6. | 16.02.2022 | 01.06.2022 | eingefügt | ABl. 8/2022 |
+| § 71a Abs. 2 | 16.02.2022 | 01.06.2022 | eingefügt | ABl. 8/2022 |
 | § 71b | 29.02.2012 | 01.01.2013 | eingefügt | ABl. 10/2012 |
 | § 80 Abs. 1 | 22.04.2015 | 01.06.2016 | geändert | ABl. 18/2015 |
 | § 82 Abs. 1 | 29.02.2012 | 01.01.2013 | geändert | ABl. 10/2012 |
@@ -857,9 +874,8 @@ ABl. 7/1992
 [^41]: RB 721.1
 [^42]: Vom Bund genehmigt am 27. Januar 1994.
 [^43]: SR 210
-[^44]: Vom Bund genehmigt am 27. Januar 1994.
-[^45]: SR 211.432.1
-[^46]: SR 210
-[^47]: SR 272
-[^48]: Änderung bisherigen Rechtes, ABl. 1991, Seiten 1047-1050.
-[^49]: In Kraft gesetzt auf den 1. Juni 1992, vom Bund genehmigt am 27. August 1991.
+[^44]: SR 211.432.1
+[^45]: SR 210
+[^46]: SR 272
+[^47]: Änderung bisherigen Rechtes, ABl. 1991, Seiten 1047-1050.
+[^48]: In Kraft gesetzt auf den 1. Juni 1992, vom Bund genehmigt am 27. August 1991.
