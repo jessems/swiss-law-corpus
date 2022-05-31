@@ -4,8 +4,8 @@ sr: "360.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/29"
 title: "Verordnung vom 30. November 2001 über die Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-29-20220101-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2002-29-20220601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über die Wahrnehmung kriminalpolizeilicher <br>Aufgaben im Bundesamt für Polizei
 
-vom 30. November 2001 (Stand am 1. Januar 2022)
+vom 30. November 2001 (Stand am 1. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -29,8 +29,8 @@ Die Bundeskriminalpolizei im Bundesamt für Polizei (fedpol) erfüllt Aufgaben:[
 - b. als Zentralstelle zur Bekämpfung des organisierten Verbrechens nach Artikel 7 ZentG;
 - c. als Zentralstelle für die Bekämpfung des unerlaubten Betäubungsmittelverkehrs nach Artikel 9 ZentG und Artikel 29 des Betäubungsmittelgesetzes vom 3. Oktober 1951[^6];
 - d. als Zentralstelle für die Bekämpfung der Falschmünzerei nach Artikel 12 des Internationalen Abkommens vom 20. April 1929[^7] zur Bekämpfung der Falschmünzerei;
-- e. als Zentralstelle für die Bekämpfung des Mädchenhandels nach Artikel 1 des Internationalen Übereinkommens vom 18. Mai 1904[^8] zur Gewährleistung eines wirksamen Schutzes gegen das unter dem Namen «Mädchenhandel» bekannte verbrecherische Treiben;
-- f. als Zentralstelle für die Bekämpfung der Verbreitung unzüchtiger Veröffentlichungen nach Artikel 1 des Internationalen Übereinkommens vom 4. Mai 1910[^9] zur Bekämpfung der Verbreitung unzüchtiger Veröffentlichungen.
+- e.[^8] als Zentralstelle für die Bekämpfung des Menschenhandels nach Artikel 5 Absatz 1 des Übereinkommens vom 16. Mai 2005[^9] zur Bekämpfung des Menschenhandels;
+- f. als Zentralstelle für die Bekämpfung der Verbreitung unzüchtiger Veröffentlichungen nach Artikel 1 des Internationalen Übereinkommens vom 4. Mai 1910[^10] zur Bekämpfung der Verbreitung unzüchtiger Veröffentlichungen.
 
 ###### Art. 2 Aufgaben als Gerichtspolizei
 
@@ -38,11 +38,11 @@ Die Bundeskriminalpolizei im Bundesamt für Polizei (fedpol) erfüllt Aufgaben:[
 
 <sup>2</sup> Im Rahmen ihrer gerichtspolizeilichen Tätigkeit führt die Bundeskriminalpolizei operative Analysen durch, die der laufenden Begleitung und Unterstützung der Bearbeitung komplexer Fälle dienen.
 
-<sup>3</sup> Die Weitergabe von Daten aus gerichtspolizeilichen Ermittlungsverfahren richtet sich nach den Vorschriften des Bundesgesetzes vom 15. Juni 1934 über die Bundesstrafrechtspflege sowie dem Rechtshilfegesetz vom 20. März 1981[^10].
+<sup>3</sup> Die Weitergabe von Daten aus gerichtspolizeilichen Ermittlungsverfahren richtet sich nach den Vorschriften des Bundesgesetzes vom 15. Juni 1934 über die Bundesstrafrechtspflege sowie dem Rechtshilfegesetz vom 20. März 1981[^11].
 
-###### Art. 3[^11] Aufgaben als kriminalpolizeiliche Zentralstelle
+###### Art. 3[^12] Aufgaben als kriminalpolizeiliche Zentralstelle
 
-<sup>1</sup> Als Zentralstelle zur Bekämpfung des organisierten und international tätigen Verbrechens nimmt die Bundeskriminalpolizei in Zusammenarbeit mit der Hauptabteilung Internationale Polizeikooperation des Bundesamtes die in Artikel 2 Buchstaben a, b, d und e ZentG vorgesehenen Informations- und Koordinationsaufgaben wahr.
+<sup>1</sup> Als Zentralstelle zur Bekämpfung des organisierten und international tätigen Verbrechens nimmt die Bundeskriminalpolizei in Zusammenarbeit mit der Hauptabteilung Internationale Polizeikooperation von fedpol die Aufgaben nach Artikel 2*a*Buchstaben a, b, d, e und f ZentG wahr.[^13]
 
 <sup>2</sup>
 
@@ -54,7 +54,38 @@ Im Rahmen ihrer Koordinationstätigkeit stellt die Bundeskriminalpolizei sicher:
 
 <sup>2bis</sup> Die Hauptabteilung Internationale Polizeikooperation stellt die Betreuung der ausländischen Polizeiverbindungsleute in der Schweiz sicher.
 
-<sup>3</sup> Die strategische Analysetätigkeit im Sinne von Artikel 2 Buchstabe c ZentG wird von der Abteilung Analyse des Bundesamtes ausgeführt. Zu dieser Aufgabe gehört die Analyse von Daten in Bezug auf Tätergruppen, insbesondere deren Herkunft, Zusammensetzung, Delinquenz und Eigenart, sowie hinsichtlich Deliktsarten und Verbrechensbegehungsmethoden, ferner Lageberichte, welche zuhanden des Eidgenössischen Justiz- und Polizeidepartements und der Strafverfolgungsbehörden des Bundes und der Kantone erstellt werden. Sie können in anonymisierter Form auch weiteren Behörden und Organisationen zugänglich gemacht werden, soweit es für deren Aufgabenerfüllung erforderlich ist. Auf eine Anonymisierung kann verzichtet werden, wenn die Öffentlichkeit über die Identität der betroffenen Personen und die sie betreffenden Sachverhalte bereits durch eine Strafverfolgungsbehörde informiert ist. Die Weitergabe von Personendaten nach den Artikeln 5–7 bleibt vorbehalten.
+<sup>3</sup> Für die Aufgabe nach Artikel 2*a* Buchstabe c ZentG ist die Bundeskriminalpolizei zuständig. Zu dieser Aufgabe gehört die Analyse von Daten in Bezug auf Tätergruppen, insbesondere deren Herkunft, Zusammensetzung, Delinquenz und Eigenart, sowie hinsichtlich Deliktsarten und Verbrechensbegehungsmethoden, ferner Lageberichte, welche zuhanden des Eidgenössischen Justiz- und Polizeidepartements und der Strafverfolgungsbehörden des Bundes und der Kantone erstellt werden. Sie können in anonymisierter Form auch weiteren Behörden und Organisationen zugänglich gemacht werden, soweit es für deren Aufgabenerfüllung erforderlich ist. Auf eine Anonymisierung kann verzichtet werden, wenn die Öffentlichkeit über die Identität der betroffenen Personen und die sie betreffenden Sachverhalte bereits durch eine Strafverfolgungsbehörde informiert ist. Die Weitergabe von Personendaten nach den Artikeln 5–7 bleibt vorbehalten.[^14]
+
+###### Art. 3a[^15] Ersatznachweis
+
+<sup>1</sup>
+
+Der Ersatznachweis nach Artikel 23*n* Absatz 8 des Bundesgesetzes vom 21. März 1997[^16] über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) muss folgende Daten enthalten:
+
+- a.
+  über die Person, deren Reisedokument beschlagnahmt oder sichergestellt worden ist:
+  - 1. Foto,
+  - 2. Namen und Vornamen,
+  - 3. Geschlecht,
+  - 4. Geburtsort,
+  - 5. Geburtsdatum,
+  - 6. Heimatorte,
+  - 7. Staatsangehörigkeiten,
+  - 8. Körpergrösse,
+  - 9. Unterschrift;
+- b.
+  über das beschlagnahmte oder sichergestellte Reisedokument, falls vorhanden:
+  - 1. Kategorie,
+  - 2. Nummer,
+  - 3. Ausstellungsdatum,
+  - 4. Gültigkeitsdauer;
+- c. einen Vermerk, dass die Person nicht aus der Schweiz ausreisen darf.
+
+<sup>2</sup> Handelt es sich bei der Person um eine Ausländerin oder einen Ausländer, so enthält der Ersatznachweis keine Daten zum Heimatort und zur Staatsangehörigkeit.
+
+<sup>3</sup> Wird ein ausländisches Reisedokument sichergestellt (Art. 23*n* Abs. 2 Bst. b BWIS), so informiert fedpol die für Reisedokumente zuständige Stelle des Staatssekretariats für Migration.
+
+<sup>4</sup> Beschlagnahmte oder sichergestellte Reisedokumente werden der Person zurückgegeben, sobald die Gründe für die Beschlagnahmung oder Sicherstellung nicht mehr gegeben sind.
 
 ###### Art. 4 Zusammenarbeit mit Behörden
 
@@ -63,12 +94,15 @@ Im Rahmen ihrer Koordinationstätigkeit stellt die Bundeskriminalpolizei sicher:
 Folgende Behörden sind auf Ersuchen der Bundeskriminalpolizei zur Zusammenarbeit und Erteilung von Auskünften im Sinne von Artikel 4 ZentG verpflichtet:
 
 - a. Strafverfolgungsbehörden; insbesondere die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden und die Organe der gerichtlichen Polizei des Bundes und der Kantone;
-- b. Polizeistellen; insbesondere Organe der Sicherheits- und Verwaltungspolizei des Bundes und der Kantone sowie die mit dem Vollzug des Bundesgesetzes vom 21. März 1997[^12] über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) betrauten Behörden des Bundes;
+- b.[^17] Polizeistellen; insbesondere Organe der Sicherheits- und Verwaltungspolizei des Bundes und der Kantone sowie die mit dem Vollzug des BWIS[^18] betrauten Behörden des Bundes;
 - c. Grenzwacht- und Zollorgane;
-- d.[^13] Behörden des Bundes und der Kantone, die ausländerrechtliche Aufgaben wahrnehmen, für die Einreise und den Aufenthalt von Ausländern und Ausländerinnen, für die Gewährung von Asyl oder für die Anordnung der vorläufigen Aufnahme zuständig sind;
+- d.[^19] Behörden des Bundes und der Kantone, die ausländerrechtliche Aufgaben wahrnehmen, für die Einreise und den Aufenthalt von Ausländern und Ausländerinnen, für die Gewährung von Asyl oder für die Anordnung der vorläufigen Aufnahme zuständig sind;
 - e. Einwohnerkontrollen und öffentliche Register; insbesondere Handelsregister, Zivilstandsregister, Steuerregister, Strassenverkehrsregister, das Grundbuch und das Zivilluftfahrtsregister;
 - f. Behörden, die für den diplomatischen und konsularischen Verkehr zuständig sind;
-- g. Behörden, die für Bewilligungen im Zusammenhang mit dem Verkehr mit bestimmten Gütern zuständig sind.
+- g. Behörden, die für Bewilligungen im Zusammenhang mit dem Verkehr mit bestimmten Gütern zuständig sind;
+- h.[^20] das Bundesamt für Umwelt;
+- i.[^21] das Staatssekretariat für Wirtschaft;
+- j.[^22] Behörden, die öffentliche Aufträge vergeben.
 
 <sup>2</sup> Die Behörden nach Absatz 1 sind zur Auskunft verpflichtet, soweit die angeforderten Personendaten für die Erfüllung der gesetzlichen Aufgaben der Bundeskriminalpolizei unentbehrlich sind. Daneben erteilen die Behörden nach Absatz 1 der Bundeskriminalpolizei alle nicht personenbezogenen Auskünfte, welche diese zur Erfüllung ihres gesetzlichen Auftrages benötigt und gewähren ihr logistische Unterstützung.
 
@@ -92,7 +126,7 @@ Unter die Auskünfte nach Absatz 2 fallen namentlich:
 Darüber hinaus kann die Bundeskriminalpolizei Personendaten folgenden Behörden zur Unterstützung deren gesetzlicher Aufgaben unaufgefordert weitergeben:
 
 - a. Behörden nach Artikel 4 Absatz 1 Buchstabe a für deren Strafverfahren, gerichtspolizeiliche Ermittlungs- und Rechtshilfeverfahren;
-- b. Behörden nach Artikel 4 Absatz 1 Buchstaben b und c für deren gerichtspolizeiliche Ermittlungsverfahren sowie für die Aufgabenerfüllung im Sinne vom BWIS[^14];
+- b. Behörden nach Artikel 4 Absatz 1 Buchstaben b und c für deren gerichtspolizeiliche Ermittlungsverfahren sowie für die Aufgabenerfüllung im Sinne vom BWIS[^23];
 - c. Behörden nach Artikel 4 Absatz 1 Buchstabe d für die Wahrnehmung fremdenpolizeilicher Aufgaben sowie zur Verhinderung oder Verfolgung von Missbräuchen der Einreise- und Aufenthaltsbestimmungen und der Asylgesetzgebung.
 
 ###### Art. 6 Weitergabe von Personendaten an weitere Empfänger
@@ -107,11 +141,11 @@ Die Bundeskriminalpolizei kann, soweit dies zur Erlangung der von ihr benötigte
 - d. den Internationalen Organisationen, welche Strafverfolgungs- und Polizeiaufgaben wahrnehmen (namentlich EUROPOL und INTERPOL), sofern die Voraussetzungen nach Artikel 13 Absatz 2 ZentG erfüllt sind;
 - e. den Finanzbehörden des Bundes und der Kantone;
 - f. der Eidgenössischen Finanzverwaltung;
-- g. der Eidgenössischen Finanzmarktaufsicht[^15];
+- g. der Eidgenössischen Finanzmarktaufsicht[^24];
 - h. der Eidgenössischen Spielbankenkommission;
-- i. der Eidgenössischen Finanzmarktaufsicht[^16];
+- i. der Eidgenössischen Finanzmarktaufsicht[^25];
 - j. dem Staatssekretariat für Wirtschaft;
-- k. Bundesbehörden, die mit Personensicherheitsüberprüfungen und mit Schutzmassnahmen im Sinne von Artikel 2 Absatz 4 Buchstaben c und d BWIS[^17] betraut sind;
+- k. Bundesbehörden, die mit Personensicherheitsüberprüfungen und mit Schutzmassnahmen im Sinne von Artikel 2 Absatz 4 Buchstaben c und d BWIS[^26] betraut sind;
 - l. dem Bundesamt für Zivilluftfahrt;
 - m. den Behörden, welche zuständig sind für den Erwerb von Grundstücken durch Personen im Ausland;
 - n. nichtstaatlichen Organisationen, namentlich solchen, die sich für die Bekämpfung der kommerziellen sexuellen Ausbeutung einsetzen, soweit es um die Verhinderung und Aufdeckung spezieller Kriminalitätsformen geht;
@@ -119,7 +153,7 @@ Die Bundeskriminalpolizei kann, soweit dies zur Erlangung der von ihr benötigte
 
 <sup>2</sup>
 
-Darüber hinaus kann die Bundeskriminalpolizei Personendaten folgenden Behörden zur Unterstützung deren gesetzlicher Aufgaben unaufgefordert weitergeben:
+Darüber hinaus kann die Bundeskriminalpolizei Personendaten folgenden Behörden unaufgefordert weitergeben, damit diese ihre gesetzlichen Aufgaben wahrnehmen können:[^27]
 
 - a. den anderen Stellen von fedpol;
 - b. den Behörden anderer Länder, welche Strafverfolgungsfunktionen wahrnehmen, für deren gerichtspolizeilichen Ermittlungen, sofern die Voraussetzungen nach Artikel 13 Absatz 2 ZentG erfüllt sind;
@@ -127,15 +161,16 @@ Darüber hinaus kann die Bundeskriminalpolizei Personendaten folgenden Behörden
 - d. den Finanzbehörden des Bundes und der Kantone für deren gerichtspolizeilichen Ermittlungen im Fiskalbereich;
 - e. der Eidgenössischen Finanzverwaltung für deren verwaltungsstrafrechtlichen Verfahren;
 
-f.[^18] der Eidgenössischen Finanzmarktaufsicht zur Unterstützung von deren Aufsichtstätigkeit im Rahmen der Finanzmarktgesetze gemäss Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^19], soweit es sich um gesicherte Informationen handelt, die für ein Verfahren benötigt werden oder ein solches in Gang setzen können;
+f.[^28] der Eidgenössischen Finanzmarktaufsicht zur Unterstützung von deren Aufsichtstätigkeit im Rahmen der Finanzmarktgesetze gemäss Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^29], soweit es sich um gesicherte Informationen handelt, die für ein Verfahren benötigt werden oder ein solches in Gang setzen können;
 
 - g. der Eidgenössischen Spielbankenkommission zur Unterstützung ihrer Aufsichtstätigkeit im Rahmen der Glücksspielgesetzgebung;
-- h.[^20] ...
-- i. den mit Personensicherheitsüberprüfungen und mit Schutzmassnahmen im Sinne von Artikel 2 Absatz 4 Buchstaben c und d BWIS betrauten Bundesbehörden für deren Abklärungen, soweit es sich um gesicherte Informationen handelt.
+- h.[^30] …
+- i.[^31] den mit Personensicherheitsüberprüfungen und Schutzmassnahmen im Sinne von Artikel 2 Absatz 2 Buchstaben a und b BWIS[^32] betrauten Bundesbehörden für deren Abklärungen, soweit es sich um gesicherte Informationen handelt;
+- j.[^33] der zuständigen kantonalen Polizeistelle für Zuverlässigkeitsprüfungen nach den Artikeln 108*b*–108*e*des Luftfahrtgesetzes vom 21. Dezember 1948[^34] zur Abklärung des Sicherheitsrisikos, soweit es sich um gesicherte Informationen handelt.
 
-<sup>3</sup> Zur Erfüllung ihrer Kontrollfunktionen werden den Aufsichtsbehörden des Bundes und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten[^21] auf Verlangen alle Personendaten bekannt gegeben.
+<sup>3</sup> Zur Erfüllung ihrer Kontrollfunktionen werden den Aufsichtsbehörden des Bundes und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten[^35] auf Verlangen alle Personendaten bekannt gegeben.
 
-<sup>4</sup> Sämtliche von der Bundeskriminalpolizei nicht mehr ständig benötigten Unterlagen werden gemäss Bundesgesetz vom 26. Juni 1998[^22] über die Archivierung dem Bundesarchiv zur Übernahme angeboten.
+<sup>4</sup> Sämtliche von der Bundeskriminalpolizei nicht mehr ständig benötigten Unterlagen werden gemäss Bundesgesetz vom 26. Juni 1998[^36] über die Archivierung dem Bundesarchiv zur Übernahme angeboten.
 
 ###### Art. 7 Beschränkungen der Datenweitergabe
 
@@ -149,7 +184,7 @@ f.[^18] der Eidgenössischen Finanzmarktaufsicht zur Unterstützung von deren Au
 
 ###### Art. 8 Polizeiverbindungsleute
 
-<sup>1</sup> Die Polizeiverbindungsleute werden im Empfangsstaat als diplomatische Attachés der Schweizer Botschaft angemeldet. Fachlich werden sie durch die Hauptabteilung Internationale Polizeikooperation geführt.[^23]
+<sup>1</sup> Die Polizeiverbindungsleute werden im Empfangsstaat als diplomatische Attachés der Schweizer Botschaft angemeldet. Fachlich werden sie durch die Hauptabteilung Internationale Polizeikooperation geführt.[^37]
 
 <sup>2</sup>
 
@@ -164,9 +199,9 @@ Sie haben insbesondere folgende Aufgaben:
 
 <sup>3</sup> Zur Erfüllung ihrer Aufgaben arbeiten sie im Rahmen von Artikel 13 Absatz 2 ZentG und Artikel 6 Absatz 2 Buchstaben a und b dieser Verordnung mit ausländischen Behörden zusammen. Für die Zusammenarbeit mit inländischen Behörden gelten die Artikel 4–7.
 
-<sup>3bis</sup> Fedpol kann im Einvernehmen mit dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^24] Aufgaben der Polizeiverbindungsleute an die Verbindungsleute des BAZG delegieren. Die Verbindungleute des BAZG sind im Rahmen der von fedpol übertragenen Aufgaben den Polizeiverbindungsleuten bezüglich des Zugriffs auf Informationssysteme und der Berechtigung zur Datenbearbeitung gleichgestellt, soweit dies für die Aufgabenerfüllung erforderlich ist.[^25]
+<sup>3bis</sup> …[^38]
 
-<sup>4</sup> Das Eidgenössische Justiz- und Polizeidepartement ist zuständig für den Abschluss von Vereinbarungen mit dem Ausland über die Stationierung von Polizeiverbindungsleuten.[^26]
+<sup>4</sup> Das Eidgenössische Justiz- und Polizeidepartement ist zuständig für den Abschluss von Vereinbarungen mit dem Ausland über die Stationierung von Polizeiverbindungsleuten.[^39]
 
 ###### Art. 9 Meldepflicht im Bereich des organisierten Verbrechens
 
@@ -185,11 +220,11 @@ Zu melden sind die Eröffnung und Einstellung von Ermittlungsverfahren sowie kri
 
 ###### Art. 10 Meldepflicht im Bereich des unerlaubten Betäubungsmittelverkehrs
 
-<sup>1</sup> Meldepflichtig nach Artikel 10 ZentG sind die Strafverfolgungsbehörden, insbesondere die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden sowie die Organe der gerichtlichen Polizei der Kantone, die mit der Verfolgung von Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 1951[^27] befasst sind.
+<sup>1</sup> Meldepflichtig nach Artikel 10 ZentG sind die Strafverfolgungsbehörden, insbesondere die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden sowie die Organe der gerichtlichen Polizei der Kantone, die mit der Verfolgung von Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 1951[^40] befasst sind.
 
 <sup>2</sup> Zu melden sind nach Artikel 10 ZentG alle wegen Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 1951 eingeleiteten Ermittlungsverfahren und die damit verbundenen technischen Überwachungsmassnahmen. Besteht die Widerhandlung ausschliesslich im Konsum oder Handel mit geringfügigen Mengen von Betäubungsmitteln, so kann sich die meldende Stelle unter Hinweis auf diesen Umstand auf Kurzangaben beschränken.
 
-###### Art. 10a[^28] Finanzhilfe an das Schweizerische Polizeiinstitut
+###### Art. 10a[^41] Finanzhilfe an das Schweizerische Polizeiinstitut
 
 <sup>1</sup> Als Leistungen, für die der Bund dem Schweizerischen Polizeiinstitut (SPI) Finanzhilfen gewährt, gelten namentlich Aus- und Weiterbildungskurse zur inneren Sicherheit, die für Mitarbeiterinnen und Mitarbeiter des Bundes oder kantonaler Sicherheitsorgane durchgeführt werden. Die Finanzhilfe wird aufgrund des Jahresprogramms des SPI pauschal festgelegt.
 
@@ -197,39 +232,52 @@ Zu melden sind die Eröffnung und Einstellung von Ermittlungsverfahren sowie kri
 
 ###### Art. 11 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. November 1997[^29] über kriminalpolizeiliche Zentralstellen im Bundesamt für Polizeiwesen wird aufgehoben.
+Die Verordnung vom 19. November 1997[^42] über kriminalpolizeiliche Zentralstellen im Bundesamt für Polizeiwesen wird aufgehoben.
 
-###### Art. 12[^30] Inkrafttreten
+###### Art. 12[^43] Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
 [^1]: SR 360
 [^2]: SR 361
-[^3]: [BS 3 303; AS 1971 777 Ziff. III 4, 1974 1857 Anhang Ziff. 2, 1978 688 Art. 88 Ziff. 4, 1979 1170, 1992 288 Anhang Ziff. 15 2465 Anhang Ziff. 2, 1993 1993, 1997 2465 Anhang Ziff. 7, 2000 505 Ziff. I 3 2719 Ziff. II 3 2725 Ziff. II, 2001 118 Ziff. I 3 3071 Ziff. II 1 3096 Anhang Ziff. 2 3308, 2003 2133 Anhang Ziff. 9, 2004 1633 Ziff. I 4, 2005 5685 Anhang Ziff. 19, 2006 1205 Anhang Ziff. 10, 2007 6087, 2008 1607 Anhang Ziff. 1 4989 Anhang 1 Ziff. 6 5463 Anhang Ziff. 3, 2009 6605 Anhang Ziff. II 3. AS 2010 1881 Anhang 1 Ziff. I 1]. Siehe heute: die Strafprozessordnung vom 5. Okt. 2007 (SR 312.0).
+[^3]: [BS 3 303; AS 1971 777 Ziff. III 4; 1974 1857 Anhang Ziff. 2; 1978 688 Art. 88 Ziff. 4; 1979 1170; 1992 288 Anhang Ziff. 15, 2465 Anhang Ziff. 2; 1993 1993; 1997 2465 Anhang Ziff. 7; 2000 505 Ziff. I 3, 2719 Ziff. II 3, 2725 Ziff. II; 2001 118 Ziff. I 3, 3071 Ziff. II 1, 3096 Anhang Ziff. 2, 3308; 2003 2133 Anhang Ziff. 9; 2004 1633 Ziff. I 4; 2005 5685 Anhang Ziff. 19; 2006 1205 Anhang Ziff. 10; 2007 6087; 2008 1607 Anhang Ziff. 1, 4989 Anhang 1 Ziff. 6, 5463 Anhang Ziff. 3; 2009 6605 Anhang Ziff. II 3. AS 2010 1881 Anhang 1 Ziff. I 1]. Siehe heute: die Strafprozessordnung vom 5. Okt. 2007 (SR 312.0).
 [^4]: Fassung gemäss Ziff. I 12 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
 [^5]: Fassung gemäss Ziff. I 12 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
 [^6]: SR 812.121
 [^7]: SR 0.311.51
-[^8]: SR 0.311.31
-[^9]: SR 0.311.41
-[^10]: SR 351.1
-[^11]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
-[^12]: SR 120
-[^13]: Fassung gemäss Ziff. I 12 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
-[^14]: SR 120
-[^15]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^17]: SR 120
-[^18]: Fassung gemäss Anhang 1 Ziff. 4 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-[^19]: SR 956.1
-[^20]: Aufgehoben durch Anhang 1 Ziff. 4 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-[^21]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^22]: SR 152.1
-[^23]: Fassung gemäss Ziff. I 2 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
-[^24]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^25]: Eingefügt durch Ziff. I 2 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
-[^26]: Fassung gemäss Ziff. I 1 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
-[^27]: SR 812.121
-[^28]: Eingefügt durch Anhang 4 Ziff. II 5 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
-[^29]: [AS 1998 34; 2000 766 Art. 125 Ziff. 1]
-[^30]: Fassung gemäss Ziff. I 12 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^8]: Fassung gemäss Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^9]: SR 0.311.543
+[^10]: SR 0.311.41
+[^11]: SR 351.1
+[^12]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
+[^13]: Fassung gemäss Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^14]: Fassung gemäss Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^15]: Eingefügt durch Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^16]: SR 120
+[^17]: Fassung gemäss Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^18]: SR 120
+[^19]: Fassung gemäss Ziff. I 12 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^20]: Eingefügt durch Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^21]: Eingefügt durch Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^22]: Eingefügt durch Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^23]: SR 120
+[^24]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^25]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^26]: SR 120
+[^27]: Fassung gemäss Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^28]: Fassung gemäss Anhang 1 Ziff. 4 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+[^29]: SR 956.1
+[^30]: Aufgehoben durch Anhang 1 Ziff. 4 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
+[^31]: Fassung gemäss Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^32]: SR 120
+[^33]: Eingefügt durch Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^34]: SR 748.0
+[^35]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^36]: SR 152.1
+[^37]: Fassung gemäss Ziff. I 2 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
+[^38]: Eingefügt durch Ziff. I 2 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung (AS 2016 4525). Aufgehoben durch Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2022 301).
+[^39]: Fassung gemäss Ziff. I 1 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
+[^40]: SR 812.121
+[^41]: Eingefügt durch Anhang 4 Ziff. II 5 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+[^42]: [AS 1998 34; 2000 766 Art. 125 Ziff. 1]
+[^43]: Fassung gemäss Ziff. I 12 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
