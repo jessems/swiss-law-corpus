@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "131.1"
 title: "Gesetz über die Gemeinden"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/214330/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/219614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18063"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 131.1
 
 Gesetz über die Gemeinden (GemG)
-vom 5. Mai 1999 (Stand 1. Januar 2021)
+vom 5. Mai 1999 (Stand 1. Juni 2022)
 
 1. Geltungsbereich
 § 1
@@ -182,15 +182,16 @@ Mitgliederzahl
 2 Das Minimum sind fünf Mitglieder.
 § 18
 Beginn der Amtsdauer
-1 Der Regierungsrat regelt den Beginn der Amtsdauer 2)
-
+1 Der Regierungsrat regelt den Beginn der Amtsdauer. 2)
 1)
 2)
 
 4
 
 RB 101
-ABl. 1999, Seite 1867.
+Beginn Amtsdauer Politische Gemeinden und Bürgergemeinden: 1. Juni (erstmals 2003),
+Beginn Amtsdauer Schulgemeinden: 1. August (erstmals 2001), vgl. RRB Nr. 728 vom
+7. September 1999, ABl. Nr. 36/1999 S. 1867
 
 131.1
 
@@ -316,7 +317,7 @@ Beschlüsse, bei Abstimmungen und Wahlen auch das Ergebnis;
 7.
 bei Gemeindeversammlungen und Parlamentssitzungen den Verhandlungsablauf in summarischer Form sowie die Anträge und Namen der Antragstellenden.
 3 Die Protokolle der Gemeindeversammlung und der öffentlichen Sitzungen des
-Gemeindeparlamentes stehen den Stimmberechtigten zur Einsicht offen.
+Gemeindeparlamentes sind öffentlich. *
 § 36
 Archiv
 1 Die Gemeinde führt ein Archiv.
@@ -588,6 +589,7 @@ Erlass
 § 7 Abs. 1
 § 12 Abs. 2
 § 25
+§ 35 Abs. 3
 § 36 Abs. 2
 § 58 Abs. 1
 § 58 Abs. 2
@@ -602,6 +604,7 @@ Beschluss
 03.12.2014
 12.02.2014
 31.08.2005
+16.02.2022
 20.05.2020
 07.05.2003
 07.05.2003
@@ -614,6 +617,7 @@ Inkrafttreten
 01.06.2015
 01.08.2014
 01.01.2006
+01.06.2022
 01.01.2021
 01.01.2004
 01.01.2004
@@ -626,6 +630,7 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+geändert
 aufgehoben
 geändert
 geändert
@@ -638,27 +643,25 @@ ABl. 1/2001
 ABl. 50/2014
 ABl. 8/2014
 ABl. 36/2005
+ABl. 8/2022
 ABl. 23/2020
 ABl. 19/2003
 ABl. 19/2003
 ABl. 19/2003
 
-GemG
-
 131.1
 
-Anhang1)
+GemG
 
-Politische Gemeinden gemäss § 1a
-
-Bezirk Arbon
-Politische Gemeinden:
+Anhang: Politische Gemeinden gemäss § 1a
+Bezirk Arbon:
 Amriswil
 Arbon
 Dozwil
 Egnach
 Hefenhofen
 Horn
+
 Kesswil
 Roggwil
 Romanshorn
@@ -666,16 +669,7 @@ Salmsach
 Sommeri
 Uttwil
 
-1)
-
-Fassung gemäss GemG vom 17. Juni 2009, in Kraft gesetzt auf den 1. Januar 2011.
-
-1
-
-131.1
-
-Bezirk Frauenfeld
-Politische Gemeinden:
+Bezirk Frauenfeld:
 Basadingen-Schlattingen
 Berlingen
 Diessenhofen
@@ -688,6 +682,7 @@ Homburg
 Hüttlingen
 Hüttwilen
 Mammern
+
 Matzingen
 Müllheim
 Neunforn
@@ -700,16 +695,7 @@ Uesslingen-Buch
 Wagenhausen
 Warth-Weiningen
 
-2
-
-GemG
-
-GemG
-
-131.1
-
-Bezirk Kreuzlingen
-Politische Gemeinden:
+Bezirk Kreuzlingen:
 Altnau
 Bottighofen
 Ermatingen
@@ -717,6 +703,7 @@ Gottlieben
 Güttingen
 Kemmental
 Kreuzlingen
+
 Langrickenbach
 Lengwil
 Münsterlingen
@@ -725,8 +712,13 @@ Salenstein
 Tägerwilen
 Wäldi
 
-Bezirk Münchwilen
-Politische Gemeinden:
+1
+
+131.1
+
+GemG
+
+Bezirk Münchwilen:
 Aadorf
 Bettwiesen
 Bichelsee-Balterswil
@@ -734,6 +726,7 @@ Braunau
 Eschlikon
 Fischingen
 Lommis
+
 Münchwilen
 Rickenbach
 Sirnach
@@ -741,12 +734,7 @@ Tobel-Tägerschen
 Wängi
 Wilen
 
-3
-
-131.1
-
-Bezirk Weinfelden
-Politische Gemeinden:
+Bezirk Weinfelden:
 Affeltrangen
 Amlikon-Bissegg
 Berg
@@ -756,6 +744,9 @@ Bürglen
 Bussnang
 Erlen
 Hauptwil-Gottshaus
+
+2
+
 Hohentannen
 Kradolf-Schönenberg
 Märstetten
@@ -765,7 +756,3 @@ Weinfelden
 Wigoltingen
 Wuppenau
 Zihlschlacht-Sitterdorf
-
-4
-
-GemG
