@@ -1,284 +1,322 @@
 ---
 jurisdiction: "ZH"
 number: "415.33"
-title: "Disziplinarordnung der Universität Zürich"
+title: "Disziplinarverordnung der Universität Zürich"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/120612/de"
+version: "2022-06-01"
+source: "https://zh.odat.ch/cc/415.33-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21833"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Disziplinarordnung der Universität Zürich
+Disziplinarverordnung der Universität Zürich
 
-415.33
+(vom 25. Mai 2020)[^1][^2]
 
-Disziplinarordnung
-der Universität Zürich
-(vom 17. Februar 1976)1
-I. Geltungsbereich
-§ 1. Diese Disziplinarordnung gilt für die immatrikulierten Studierenden, die Auditoren, Doktoranden und übrigen Prüfungskandidaten.
-§ 2. 1 Die Disziplinargewalt steht allein den in dieser Disziplinarordnung genannten Instanzen zu. Fakultäten und Institute sind nicht
-befugt, Disziplinarmassnahmen zu treffen. Dagegen sind die Fakultäten berechtigt, Prüfungsausweise nachträglich zu annullieren, wenn sich
-ergibt, dass bei deren Erwerb unerlaubte Mittel angewendet wurden.
-2 Vorbehalten bleiben die Bestimmungen über ausseruniversitäre
-Prüfungen.
+Der Universitätsrat beschliesst:
 
-II. Organe der Disziplinarrechtspflege
-§ 3. Organe der Disziplinarrechtspflege sind:
-a. der Universitätsanwalt,
-b. der Disziplinarausschuss,
-c.5 die Erziehungsdirektion.
-§ 4. 1 Der Universitätsanwalt und seine Stellvertreter werden
-vom Senat aus dem Kreise der Dozenten der Rechts- und staatswissenschaftlichen Fakultät auf eine Amtsdauer von zwei Jahren gewählt. Sie
-dürfen dem Disziplinarausschuss nicht angehören. Wiederwahl ist
-zulässig.
-2 Der Universitätsanwalt zieht für seine Untersuchungshandlungen
-einen Protokollführer aus dem Kreise der Assistenten oder der Zentralverwaltung der Universität bei.
-§ 5. 1 Der Disziplinarausschuss besteht aus fünf6 Mitgliedern,
-nämlich
-a. einem dem Senat angehörenden Dozenten als Vorsitzendem,
-b. einem6 weiteren Dozenten,
-c. einem Assistenten,
-d. einem6 Studierenden,
-e. einem Angehörigen des Personals.
-1. 1. 11 - 71
+# I. Grundsätze
 
-1
+###### § 1 Ziel
 
-415.33
+Die Disziplinarverordnung bezweckt die Sicherstellung eines geordneten Forschungs- und Lehrbetriebs an der Universität.
 
-Disziplinarordnung der Universität Zürich
+###### § 2 Geltungsbereich
 
-2 Die Dozenten werden vom Senat, der Assistent von der Mitgliederversammlung der Assistentenvereinigung, der Studierende vom
-Erweiterten Grossen Studentenrat, der Vertreter des Personals durch
-die Angehörigen der Universitätsverwaltung in geheimer Wahl bestimmt, wobei für jedes Mitglied gleichzeitig ein Ersatzmitglied zu
-wählen ist. Wählbar als Studentenvertreter sind alle in den Senat wählbaren Studierenden.6
-3 Die Amtsdauer für die Dozenten und die Angehörigen des Personals beträgt vier Jahre, für die Assistenten und die Studierenden ein
-Jahr. Wiederwahl ist zulässig.
-4 Der Disziplinarausschuss wählt einen Sekretär und nötigenfalls
-einen Stellvertreter.
+<sup>1</sup> Die Disziplinarverordnung gilt für alle immatrikulierten Personen sowie weiteren Personen, die an der Universität Leistungsnachweise erbringen. Massgebend ist der Zeitpunkt des Disziplinarverstosses.
 
-§ 6. 1 Unterlässt es ein Wahlkörper, seine Vertreter im Disziplinarausschuss innert einer von der Erziehungsdirektion anzusetzenden
-Frist zu wählen, oder bleiben die Gewählten den Sitzungen fern, so ist
-diese Instanz trotzdem beschlussfähig, wenn die Mehrheit ihrer Mitglieder oder Ersatzmitglieder anwesend ist.
-2 Jedes mitwirkende Mitglied oder Ersatzmitglied ist verpflichtet,
-seine Stimme abzugeben. Bei Stimmengleichheit zählt die Stimme des
-Vorsitzenden doppelt.
+<sup>2</sup> Vorbehalten bleiben das Reglement zum Schutz vor sexueller Belästigung an der Universität Zürich vom 1. März 2007[^3] und die Verordnung über den Umgang mit wissenschaftlichem Fehlverhalten an der Universität Zürich vom 25. Mai 2020[^4].
 
-III. Disziplinarfehler und Disziplinarmassnahmen
-§ 7. Eines Disziplinarfehlers macht sich schuldig
-a. wer sich bei der Ausarbeitung einer Dissertation oder anderer
-schriftlicher Arbeiten, bei Abschluss- oder Zwischenprüfungen unerlaubter Mittel bedient, insbesondere eine nicht von ihm selbst
-verfasste Arbeit einreicht,
-b.6 wer Veranstaltungen der Universität, bewilligte Veranstaltungen
-Dritter an der Universität oder den geordneten Betrieb auf dem
-Areal der Universität stört,
-c. wer Organe der Universität, Mitglieder des Lehrkörpers, Assistenten, Studierende oder Personal in ihrer Tätigkeit behindert,
-d. wer gegen die für die Universität oder deren Institute oder anderen
-Hilfseinrichtungen geltenden Vorschriften oder gestützt darauf
-ergangene Anordnungen verstösst,
-e. wer eine Ausweisschrift oder eine Vergünstigung, die ihm aufgrund
-seiner Zugehörigkeit zur Universität zukommt, missbraucht,
+###### § 3 Studienangebote unter Beteiligung mehrerer Hochschulen
 
-2
+Auf Studierende, die an Studienangeboten teilnehmen, an denen mehrere Hochschulen beteiligt sind wie insbesondere Joint Degree, Double Degree, Minor- und Modulmobilität, ist die Disziplinarverordnung nur anwendbar, wenn die Partnerhochschule keine Disziplinarhoheit über die Studierende oder den Studierenden beansprucht. Die Anwendung der Disziplinarverordnung steht in diesen Fällen im Ermessen der Organe der Disziplinarrechtspflege.
 
-Disziplinarordnung der Universität Zürich
+# II. Organe der Disziplinarrechtspflege
 
-415.33
+###### § 4 Befugnis zur Disziplinargewalt
 
-f.6 wer wegen schwerwiegender Straftaten, durch welche die Interessen der Universität beeinträchtigt oder gefährdet werden, zu einer
-Freiheitsstrafe verurteilt wurde.
-§ 8. 1 Disziplinarmassnahmen sind:
-a. der schriftliche Verweis,
-b. der Ausschluss von Lehrveranstaltungen oder von der Benützung
-einzelner Universitätseinrichtungen für die Dauer von höchstens
-einem Semester, wobei diese Massnahmen miteinander verbunden
-werden können,
-c.6 der Ausschluss vom Studium oder von Prüfungen oder von beidem
-für die Dauer von einem bis zu sechs Semestern. Bei Verfehlungen
-gemäss § 7 lit. f kann auch ein Ausschluss für die Dauer der Strafverbüssung ausgesprochen werden.
-2 Der Vollzug einer Massnahme gemäss lit. b und c kann bedingt
-aufgeschoben werden, wenn die gesamten Umstände erwarten lassen,
-dass sich der Angeschuldigte künftig wohlverhalten wird. Der Aufschub ist nicht zulässig, wenn gegen den Angeschuldigten bereits einmal wegen eines Disziplinarfehlers eine Disziplinarmassnahme gemäss
-lit. b und c ausgesprochen werden musste. Es wird eine Probezeit von
-mindestens einem Jahr und von höchstens zwei Jahren angesetzt.6
-3 Wer während der Probezeit erneut einen Disziplinarfehler begeht,
-wird, unabhängig der Anordnung weiterer Disziplinarmassnahmen,
-im Sinne des ersten Entscheids ausgeschlossen. In leichten Fällen kann
-der Disziplinarausschuss bzw. die Erziehungsdirektion nur die Probezeit verlängern.6
-§ 9. Art und Dauer der Massnahme richten sich nach der Bedeutung der beeinträchtigten oder gefährdeten Hochschulinteressen sowie nach dem Verschulden, den Beweggründen und dem bisherigen
-Verhalten des Angeschuldigten.
-§ 10. 1 Disziplinarfehler verjähren innert sechs Monaten, vom Zeitpunkt ihrer Begehung an gerechnet. Die Verjährung wird unterbrochen
-durch jede Untersuchungshandlung im Disziplinarverfahren oder in
-einem Strafverfahren wegen des nämlichen Tatbestandes.
-2 Im Falle des Disziplinarfehlers gemäss § 7 lit. a beginnt die Verjährungsfrist in dem Zeitpunkt, da die Verwendung unerlaubter Mittel
-durch ein Mitglied der betroffenen Fakultät festgestellt wird.
+Die Disziplinargewalt steht allein den in dieser Disziplinarverordnung genannten Organen zu. Fakultäten und Institute sind nicht befugt, Disziplinarmassnahmen zu treffen.
 
-1. 1. 11 - 71
+###### § 5 Disziplinarorgane
 
-3
+Organe der Disziplinarrechtspflege sind
 
-415.33
+- a. die Universitätsanwältin oder der Universitätsanwalt,
+- b. die Disziplinarkommission.
 
-Disziplinarordnung der Universität Zürich
+###### § 6 Wahl der Universitätsanwältin oder des Universitätsanwalts und Beizug der protokollierenden Person
 
-3 Im Falle des Disziplinarfehlers gemäss § 7 lit. f beginnt die Verjährungsfrist in dem Zeitpunkt, in dem der Rektor von der rechtskräftigen Verurteilung Kenntnis erhält. Nach der Strafverbüssung bzw.
-nach dem Ablauf der Probezeit kann kein Disziplinarverfahren mehr
-eingeleitet werden.6
-4 Exmatrikuliert sich ein Studierender nach Begehen eines Disziplinarfehlers oder wird er im Sinne von § 16 Abs. 2 für ein Semester vom
-Studium und von den Prüfungen ausgeschlossen, so ruht die Verjährung bis zur Wiederimmatrikulation.6
-5 Disziplinarmassnahmen sind, mit Ausnahme des Vollzuges eines
-bedingt aufgeschobenen Ausschlusses, in jedem Falle nach Ablauf von
-drei Jahren seit dem erstmaligen Beginn der Verjährungsfrist nicht
-mehr zulässig.6
+<sup>1</sup> Die Universitätsanwältin oder der Universitätsanwalt sowie deren oder dessen Stellvertreterin oder Stellvertreter werden von der Erweiterten Universitätsleitung aus dem Kreise der Professorinnen und Professoren der Rechtswissenschaftlichen Fakultät für eine Amtsdauer von zwei Jahren gewählt. Sie dürfen der Disziplinarkommission nicht angehören.
 
-§ 11. Soweit die folgenden Bestimmungen nichts anderes vorsehen, finden die Vorschriften des Gesetzes über den Rechtsschutz in
-Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 19592
-auf das Disziplinarverfahren Anwendung.
+<sup>2</sup> Wiederwahl ist zulässig.
 
-IV. Verfahren
-§ 12. 1 Der Rektor überweist die ihm gemeldeten Disziplinarfälle
-dem Universitätsanwalt oder einem seiner Stellvertreter zur Untersuchung.
-2 Er teilt dem Angeschuldigten die Einleitung des Verfahrens mit
-und macht ihn auf seine Rechte und Pflichten gemäss dieser Disziplinarordnung aufmerksam.
-§ 13. 1 Stört oder gefährdet der Angeschuldigte den Universitätsbetrieb oder verstösst er in grober Weise gegen geltende Vorschriften,
-so kann ihm der Rektor oder, nach Überweisung des Falles, der Universitätsanwalt den Besuch von Veranstaltungen, die Benützung von
-Universitätseinrichtungen oder das Betreten von Räumlichkeiten der
-Universität mit sofortiger Wirkung untersagen. Wenn der Rektor die
-Massnahme anordnet, hat er den Fall unverzüglich dem Universitätsanwalt zu überweisen.
-2 Ist das Disziplinarverfahren beim Disziplinarausschuss anhängig,
-so befindet dessen Vorsitzender über die Aufhebung bestehender oder
-den Erlass vorsorglicher Massnahmen.
-3 Der Angeschuldigte, der darum ersucht, ist nach dem Erlass einer
-Massnahme innert 5 Tagen anzuhören.
+<sup>3</sup> Die Universitätsanwältin oder der Universitätsanwalt zieht für ihre oder seine Untersuchungshandlungen eine Protokollführerin oder einen Protokollführer bei.
 
-4
+###### § 7 Zusammensetzung und Wahl der Disziplinarkommission, Sekretariat der Disziplinarkommission
 
-Disziplinarordnung der Universität Zürich
+<sup>1</sup> Die Disziplinarkommission besteht aus sechs Mitgliedern, nämlich
 
-415.33
+- a. zwei Vertreterinnen oder Vertretern aus der Professorenschaft gemäss § 8 a des Universitätsgesetzes vom 15. März 1998 (UniG)[^5],
+- b. je einer Vertreterin oder einem Vertreter der Stände der Studierenden, des wissenschaftlichen Nachwuchses, der fortgeschrittenen Forschenden und Lehrenden sowie des administrativen und technischen Personals.
 
-§ 14. Im Falle der Einleitung eines Disziplinarverfahrens sind die
-im Bereich der Universität, ihrer Institute und Seminarien befindlichen Beweisgegenstände wie Plakate, Schriften, Bilder usw. vom Rektor oder vom Universitätsanwalt sicherzustellen. Für diese Sicherstellung gilt § 13 sinngemäss. In dem gemäss § 22 zu fällenden Entscheid
-ist endgültig über die sichergestellten Gegenstände zu befinden.
-§ 15. 1 Das Disziplinarverfahren ist so rasch als möglich durchzuführen; namentlich Untersuchungshandlungen sind auch in den Ferien
-vorzunehmen.
-2 Im Falle der Eröffnung eines Strafverfahrens wegen einer schwerwiegenden Straftat, die wahrscheinlich eine Freiheitsstrafe nach sich
-ziehen wird (§ 7 lit. f), kann das Disziplinarverfahren schon vor dem
-Vorliegen eines rechtskräftigen Urteils eingeleitet werden.5
-§ 16. 1 Der Universitätsanwalt hat den Sachverhalt zu ermitteln.
-Er lädt den Angeschuldigten vor und nimmt alle weiteren zur Abklärung der Sache erforderlichen Untersuchungshandlungen vor, wie
-namentlich Beizug von Akten und Berichten und Befragen von Auskunftspersonen. Organe der Universität, Angehörige des Lehrkörpers,
-Studierende, Auditoren und Angestellte sind zur Aussage verpflichtet.
-Hinsichtlich des Aussageverweigerungsrechtes ist das Gesetz betreffend den Strafprozess vom 4. Mai 19193 sinngemäss anwendbar.
-2 Der Angeschuldigte wird allein einvernommen. Er ist verpflichtet, auf Vorladung hin zur Einvernahme vor dem Universitätsanwalt
-zu erscheinen. Bei unentschuldigtem oder nicht genügend entschuldigtem Fernbleiben auferlegt ihm der Universitätsanwalt eine Busse von
-Fr. 200; im Wiederholungsfall wird er auf Antrag des Universitätsanwaltes durch den Disziplinarausschuss für ein Semester vom Studium
-und den Prüfungen ausgeschlossen. Einem Rekurs kommt aufschiebende Wirkung nur zu, wenn der Vorsitzende des Disziplinarausschusses bzw. die Erziehungsdirektion dies verfügen. Das Disziplinarverfahren
-gegen den Angeschuldigten wird auf den Zeitpunkt des Ausschlusses
-eingestellt, bei Wiederimmatrikulation aber wieder aufgenommen.
-Zur Beweissicherung können noch die notwendigen Einvernahmen
-von Auskunftspersonen vorgenommen werden.
-3 In der Vorladung wird auf die Säumnisfolgen hingewiesen.
-§ 17. Der Angeschuldigte hat das Recht, der Befragung von Auskunftspersonen beizuwohnen, sofern nicht zwingende Gründe entgegenstehen. Er hat nach Abschluss der Einvernahme aller am Verfahren beteiligten Angeschuldigten das Recht auf Akteneinsicht.
+<sup>2</sup> Gewählt werden
 
-1. 1. 11 - 71
+- a. die Vertreterinnen oder Vertreter aus der Professorenschaft gemäss § 8 a UniG von der Erweiterten Universitätsleitung,
+- b. die Vertreterinnen oder Vertreter der Studierenden vom Verband der Studierenden der Universität Zürich (VSUZH)[^6],
+- c. die Delegierten der Stände des wissenschaftlichen Nachwuchses, der fortgeschrittenen Forschenden und Lehrenden sowie des administrativen und technischen Personals jeweils von den Angehörigen ihres Standes.
 
-5
+<sup>3</sup> Für jedes Mitglied ist gleichzeitig ein Ersatzmitglied zu wählen.
 
-415.33
+<sup>4</sup> Eine Vertreterin oder ein Vertreter aus der Professorenschaft führt den Vorsitz.
 
-Disziplinarordnung der Universität Zürich
+<sup>5</sup> Die oder der Vorsitzende bestimmt eine Sekretärin oder einen Sekretär der Disziplinarkommission und nötigenfalls deren oder dessen Stellvertretung.
 
-§ 18. 1 Der Angeschuldigte hat vom gleichen Zeitpunkt an, in
-dem ihm Akteneinsicht zusteht, das Recht, einen Beistand zuzuziehen.
-2 Durch die Verbeiständung darf jedoch das Verfahren nicht ungebührlich verzögert werden.
-§ 19. 1 Nach Abschluss der Untersuchung erstattet der Universitätsanwalt dem Disziplinarausschuss schriftlich Bericht und Antrag,
-sofern er den Fall nicht in eigener Zuständigkeit erledigt.
-2 Der Vorsitzende des Disziplinarausschusses kann die Abnahme
-weiterer Beweise anordnen.
-§ 20.6 Es sind zuständig:
-a. der Universitätsanwalt
-zur Untersuchung sämtlicher ihm vom Rektor überwiesenen Disziplinarfälle; zur Einstellung des Verfahrens; zur Verhängung von
-Verweisen im Sinne von § 8 Abs. 1 lit. a;
-b. der Disziplinarausschuss
-in erster Instanz zum Ausschluss und zum Widerruf eines bedingt
-aufgeschobenen Ausschlusses gemäss § 8 Abs. 1 lit. b sowie zum
-bedingt aufgeschobenen Ausschluss gemäss § 8 Abs. 1 lit. c,
-zur Antragstellung an die Erziehungsdirektion auf Ausschluss im
-Sinne von § 8 Abs. 1 lit. c; Rückweisung an den Universitätsanwalt
-zur Einstellung des Verfahrens oder zur Verhängung eines Verweises erfolgt nicht,
-als Rekursinstanz zur Überprüfung der vom Universitätsanwalt
-verfügten Einstellungen und der von ihm getroffenen Disziplinarmassnahmen;
-c. die Erziehungsdirektion
-auf Antrag des Disziplinarausschusses zum Ausschluss und zum
-Widerruf eines bedingt aufgeschobenen Ausschlusses gemäss § 8
-Abs. 1 lit. c; Rückweisung an den Universitätsanwalt oder den Disziplinarausschuss zur Einstellung des Verfahrens oder zur Anordnung einer milderen Disziplinarmassnahme erfolgt nicht,
-als Rekursinstanz zur Überprüfung der vom Disziplinarausschuss
-verfügten Einstellungen und der von ihm getroffenen Disziplinarmassnahmen.
+###### § 8 Amtsdauer und Wiederwahl
 
-6
+<sup>1</sup> Die Amtsdauer der Vertretung der Professorenschaft und des Standes des technischen und administrativen Personals beträgt vier, jene der Delegierten der Studierenden, des wissenschaftlichen Nachwuchses und der fortgeschrittenen Forschenden und Lehrenden zwei Jahre.
 
-Disziplinarordnung der Universität Zürich
+<sup>2</sup> Wiederwahl ist zulässig.
 
-415.33
+###### § 9 Beschlussfassung
 
-§ 21. 1 Im Verfahren vor dem Disziplinarausschuss wird zunächst
-der Angeschuldigte zur Sache und zur Person befragt. Alsdann begründet der Universitätsanwalt seine Anträge, wobei er die den Angeschuldigten belastenden und entlastenden Tatsachen gleichermassen berücksichtigt. Der Angeschuldigte und sein Beistand haben das Recht, zu
-den Ausführungen des Universitätsanwaltes Stellung zu nehmen. Der
-Disziplinarausschuss kann ergänzende Erhebungen durchführen oder
-den Universitätsanwalt damit beauftragen.
-2 Erscheint der Angeschuldigte trotz Vorladung nicht vor dem Disziplinarausschuss, so wird das Verfahren nach einer halbstündigen
-Wartefrist gleichwohl durchgeführt.
-3 Das Verfahren ist nicht öffentlich.
-4 An den Beratungen des Disziplinarausschusses nehmen der Universitätsanwalt, der Angeschuldigte und sein Beistand nicht teil.
-§ 22.6 Jeder Entscheid eines Organs der Disziplinarrechtspflege,
-durch den ein Disziplinarverfahren eingestellt oder eine Disziplinarmassnahme erlassen wird, ist dem Angeschuldigten, dem Rektor und
-gegebenenfalls der Erziehungsdirektion und dem Universitätsanwalt
-schriftlich mit einer kurzen Begründung mitzuteilen. Im Entscheid ist
-auf die Rekursfrist und die Rekursinstanz hinzuweisen.
-§ 23. 1 Der Angeschuldigte, der Senatsausschuss, der Rektor oder
-der Universitätsanwalt können innert 30 Tagen7, von der Zustellung an
-gerechnet, Rekurs erheben. Ein Rekurs an die Erziehungsdirektion
-mit dem Antrag auf Ausschluss bzw. Widerruf im Sinne von § 8 Abs. 1
-lit. c kann nur vom Senatsausschuss auf Antrag des Rektors oder des
-Universitätsanwaltes erhoben werden.6
-2 Der Rekurs ist der Rekursinstanz schriftlich einzureichen und
-muss einen Antrag und dessen Begründung enthalten. Der angefochtene Entscheid ist beizulegen.
-3 Der Rekurs hat aufschiebende Wirkung, sofern der Vorsitzende
-der Rekursinstanz bzw. die Erziehungsdirektion ihm diese nicht entzieht.
-§ 24.8 Für die Organe der Disziplinarrechtspflege und ihre Mitglieder gelten die Ausstandsgründe nach § 5 a des Verwaltungsrechtspflegegesetzes vom 24. Mai 19592.
-§ 25. Bezüglich der Kosten gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes vom 24. Mai 19592, insbesondere §§ 13 ff.
+<sup>1</sup> Die Disziplinarkommission ist beschlussfähig, wenn die Mehrheit ihrer Mitglieder anwesend ist.
 
-1. 1. 11 - 71
+<sup>2</sup> Jedes anwesende Mitglied ist verpflichtet, seine Stimme abzugeben. Bei Stimmengleichheit zählt die Stimme der oder des Vorsitzenden doppelt.
 
-7
+# III. Disziplinarverstösse und Disziplinarmassnahmen
 
-415.33
+###### § 10 Disziplinarverstösse
 
-Disziplinarordnung der Universität Zürich
+<sup>1</sup> Eines Disziplinarverstosses macht sich schuldig, wer vorsätzlich oder fahrlässig
 
-V. Schluss- und Übergangsbestimmungen
-§ 26. Die vorliegende Disziplinarordnung ersetzt diejenige vom
-21. November 1972, genehmigt vom Regierungsrat am 13. Dezember
-1972, und tritt nach Genehmigung4 durch den Regierungsrat an dem
-auf die Veröffentlichung im kantonalen Amtsblatt folgenden Tage in
-Kraft.
-§ 27. Disziplinarfehler, die vor dem Inkrafttreten dieser Disziplinarordnung begangen worden sind, jedoch erst nach deren Inkrafttreten zur Beurteilung gelangen, unterstehen dem neuen Recht, sofern
-das bisherige nicht als das mildere erscheint.
+- a. sich bei der Ausarbeitung schriftlicher Arbeiten oder bei anderen Leistungsnachweisen unerlaubter Mittel bedient,
+- b. fremde Forschungsergebnisse und -erkenntnisse oder fremde Texte als eigene ausgibt (Plagiat),
+- c. Straftaten gegen die Organe der Universität, Angehörige der Universität im Sinne des UniG sowie Gäste der Universität verübt,
+- d. gegen die für die Universität oder deren Institute oder andere Einrichtungen geltenden wesentlichen Vorschriften oder gestützt darauf ergangenen Anordnungen in grober Weise verstösst,
 
-1
+<sup>2</sup> Eines Disziplinarverstosses macht sich darüber hinaus schuldig, wer vorsätzlich
 
-OS 46, 58 und GS III, 421. Vom Erziehungsrat erlassen.
-LS 175.2.
-3 Heute: Art. 168 ff. der Schweizerischen StPO (SR 312.0).
-4 Mit RRB 4681/1986 hat der Regierungsrat auf die Genehmigung von Änderungen und Neuerlassen der Disziplinarordnung verzichtet.
-5 Eingefügt durch ERB vom 9. Dezember 1986 (OS 50, 76).
-6 Fassung gemäss ERB vom 9. Dezember 1986 (OS 50, 76).
-7 Fassung gemäss RRB vom 22. April 1998 (OS 54, 553).
-8 Fassung gemäss RRB vom 3. November 2010 (OS 65, 799; ABl 2010, 2429). In
-Kraft seit 1. Januar 2011.
-2
+- a. Organe der Universität, Angehörige der Universität im Sinne des UniG sowie Gäste oder Besucherinnen und Besucher bedroht, belästigt oder in ihrer Tätigkeit an der Universität wesentlich behindert,
+- b. eine Ausweisschrift oder eine Vergünstigung, die ihr oder ihm aufgrund ihrer oder seiner Zugehörigkeit zur Universität zukommt, weitergibt oder missbraucht,
+- c. falsche, verfälschte oder ihr oder ihm nicht gehörende Urkunden wie Zeugnisse oder Ausweisschriften gegenüber der Universität verwendet,
+- d. gegen wesentliche Meldepflichten verstösst, insbesondere bei Verletzung der Meldepflicht bei der Immatrikulation sowie bei der Vergabe universitärer Stipendien, Darlehen oder anderer Unterstützungsleitungen,
+- e. Veranstaltungen an der Universität oder den geordneten Betrieb der Universität in grober Weise stört,
+- f. Straftaten gegen Besucherinnen und Besucher der Universität verübt,
+- g. ohne Einwilligung der oder des Dozierenden Veranstaltungen der Universität aufzeichnet oder Aufzeichnungen weiterverbreitet.
 
-8
+<sup>3</sup> Ein Disziplinarverfahren wegen eines Disziplinarverstosses nach Abs. 1 lit. a oder b darf nur durchgeführt werden, wenn der damit in Zusammenhang stehende Leistungsnachweis aberkannt worden ist. Von der Einleitung des Disziplinarverfahrens nach Abs. 1 lit. a oder b kann abgesehen werden, wenn die Tat bereits hinreichend durch die Aberkennung des damit im Zusammenhang stehenden Leistungsnachweises geahndet worden ist.
+
+###### § 11 Disziplinarmassnahmen
+
+<sup>1</sup> Disziplinarmassnahmen sind:
+
+- a. der schriftliche Verweis,
+- b. gemeinnützige Arbeit bis zu 40 Stunden zugunsten der Universität, sofern die angeschuldigte Person zustimmt,
+- c. [^7]
+- d. der vorübergehende Ausschluss vom Studium an der Universität bzw. von Lehrveranstaltungen und Programmen der universitären Weiterbildung, die von der Universität Zürich durchgeführt werden oder an der Universität Zürich stattfinden, für die Dauer von bis zu sechs Semestern,
+- e. bei schweren oder wiederholten Verstössen der Ausschluss von der Universität.
+
+<sup>2</sup> Die verschiedenen Disziplinarmassnahmen können miteinander verbunden werden.
+
+<sup>3</sup> ...[^7]
+
+<sup>4</sup> ...[^7]
+
+###### § 12 Bedingter Vollzug
+
+<sup>1</sup> Der Vollzug einer Disziplinarmassnahme nach § 11 Abs. 1 lit. d und e kann bedingt aufgeschoben werden, wenn die gesamten Umstände erwarten lassen, dass sich die angeschuldigte Person künftig wohlverhalten wird. Es wird eine Probezeit von mindestens einem Semester und höchstens sechs Semestern angesetzt.
+
+<sup>2</sup> Der bedingte Aufschub ist nicht zulässig, wenn gegen die angeschuldigte Person bereits einmal wegen eines Disziplinarverstosses eine Disziplinarmassnahme nach § 11 ausgesprochen wurde.
+
+<sup>3</sup> Begeht die angeschuldigte Person während der Probezeit erneut einen Disziplinarverstoss, wird die Disziplinarmassnahme, ungeachtet der Anordnung weiterer Disziplinarmassnahmen, im Sinne der ersten Anordnung vollzogen. In leichten Fällen kann die Disziplinarkommission stattdessen die Probezeit verlängern.
+
+###### § 13 Sanktionszumessung
+
+<sup>1</sup> Art und Dauer der Disziplinarmassnahme richten sich insbesondere nach der Bedeutung der beeinträchtigten oder gefährdeten Hochschulinteressen sowie nach dem Verschulden, den Beweggründen und dem bisherigen Verhalten der angeschuldigten Person.
+
+<sup>2</sup> Von einer Disziplinarmassnahme kann abgesehen und das Verfahren eingestellt werden:
+
+- a. in leichten Fällen,
+- b. wenn das Verhalten der angeschuldigten Person bereits anderweitig geahndet worden ist.
+
+###### § 14 Verjährung
+
+<sup>1</sup> Disziplinarverstösse verjähren innert zweier Jahre vom Zeitpunkt ihrer Begehung angerechnet.
+
+<sup>2</sup> Im Falle eines Disziplinarverstosses nach § 10 Abs. 1 lit. a und b beginnt die Verjährungsfrist in dem Zeitpunkt, da ein Mitglied der betroffenen Fakultät von den Umständen, die den Disziplinarverstoss begründen, Kenntnis erlangt.
+
+<sup>3</sup> Verjährungsunterbrechend ist jede Handlung eines Disziplinarorgans.
+
+<sup>4</sup> Disziplinarmassnahmen können, mit Ausnahme des Vollzugs eines bedingten Aufschubs nach § 12 Abs. 3, nach Ablauf von fünf Jahren seit dem Beginn der Verjährungsfrist nach Abs. 1 und 2 nicht mehr vollstreckt werden.
+
+# IV. Allgemeine Bestimmungen zum Disziplinarverfahren
+
+###### § 15 Anwendbarkeit des Verwaltungsrechtspflegegesetzes
+
+Soweit die folgenden Bestimmungen nichts anderes vorsehen, finden die Vorschriften des 2. und 4. Abschnittes des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959 (VRG)[^8] auf das Disziplinarverfahren Anwendung.
+
+###### § 16 Zuständigkeit der Disziplinarorgane
+
+<sup>1</sup> Die Universitätsanwältin oder der Universitätsanwalt
+
+- a. untersucht sämtliche ihr oder ihm gemeldeten Disziplinarfälle,
+- b. stellt das Verfahren ein oder verhängt Disziplinarmassnahmen im Sinne von § 11 Abs. 1 lit. a und b sowie Geldleistungen gemäss § 11 Abs. 1 lit. c bis zu Fr. 1000,
+- c. verhängt den Ausschluss vom Studium oder von Lehrveranstaltungen und Programmen der universitären Weiterbildung nach § 11 Abs. 1 lit. d bis zu einem Semester, sofern der Ausschluss bedingt ausgesprochen wird.
+
+<sup>2</sup> Für die übrigen Disziplinarmassnahmen ist die Disziplinarkommission zuständig.
+
+###### § 17 Einleitung des Verfahrens
+
+Die betroffenen Fakultäten oder Organisationseinheiten prüfen, ob ein Disziplinarverstoss angezeigt wird. Eine entsprechende Anzeige ist an die Universitätsanwältin oder den Universitätsanwalt zu richten. Diese oder dieser eröffnet das Verfahren und informiert die angeschuldigte Person, das Rektorat sowie die betroffene Fakultät oder Organisationseinheit.
+
+###### § 18 Verbeiständung
+
+<sup>1</sup> Die angeschuldigte Person hat das Recht, einen Beistand auf eigene Kosten beizuziehen.
+
+<sup>2</sup> Durch die Verbeiständung darf das Verfahren nicht ungebührlich verzögert werden.
+
+<sup>3</sup> Die Universitätsanwältin oder der Universitätsanwalt oder die oder der Vorsitzende der Disziplinarkommission kann der nicht verbeiständeten angeschuldigten Person einen Beistand von Amtes wegen bestellen, wenn diese nicht in der Lage ist, ihre Verteidigungsinteressen ausreichend zu wahren.
+
+###### § 19[^7]
+
+###### § 20 Vorsorgliche Massnahmen
+
+<sup>1</sup> Die Universitätsanwältin oder der Universitätsanwalt ist für den Entscheid über vorsorgliche Massnahmen zuständig. Nach Überweisung der Akten an die Disziplinarkommission ist deren Vorsitzende oder Vorsitzender zuständig.
+
+<sup>2</sup> Stört oder gefährdet die angeschuldigte Person den Universitätsbetrieb oder verstösst sie in grober Weise gegen geltende Vorschriften, kann die Rektorin oder der Rektor die Benutzung von Universitätseinrichtungen oder das Betreten von Räumlichkeiten der Universität mit sofortiger Wirkung untersagen. Ordnet die Rektorin oder der Rektor die Massnahme an, hat sie oder er den Fall unverzüglich der Universitätsanwältin oder dem Universitätsanwalt zu überweisen.
+
+<sup>3</sup> Ersucht die angeschuldigte Person darum, ist sie nach dem Erlass der vorsorglichen Massnahme innert sieben Tagen anzuhören.
+
+###### § 21 Sicherstellung von Beweisgegenständen
+
+<sup>1</sup> Im Falle der Einleitung eines Disziplinarverfahrens sind die im Bereich der Universität befindlichen Beweisgegenstände von der Universitätsanwältin oder dem Universitätsanwalt sicherzustellen. Für die Sicherstellung gilt § 20 sinngemäss.
+
+<sup>2</sup> In der Anordnung gemäss § 32 ist endgültig über die sichergestellten Gegenstände zu befinden.
+
+###### § 22 Beschleunigungs-grundsatz
+
+Das Disziplinarverfahren ist so rasch als möglich durchzuführen. Untersuchungshandlungen und nach Möglichkeit Verhandlungen sind auch in der vorlesungsfreien Zeit vorzunehmen.
+
+# V. Verfahren vor der Universitätsanwältin oder dem Universitätsanwalt
+
+###### § 23 Ermittlungsgrundsatz
+
+<sup>1</sup> Die Universitätsanwältin oder der Universitätsanwalt hat den Sachverhalt zu ermitteln. Sie oder er kann die betroffene Fakultät um Mitwirkung bei der Aufklärung des Sachverhalts oder um Übermittlung von Akten oder Beweisgegenständen ersuchen.
+
+<sup>2</sup> Die Universitätsanwältin oder der Universitätsanwalt nimmt alle weiteren zur Abklärung der Sache erforderlichen Untersuchungshandlungen vor, namentlich die Befragung der angeschuldigten Person, den Beizug von Akten und Berichten und die Befragung von Auskunftspersonen.
+
+###### § 24 Vorladung der angeschuldigten Person
+
+<sup>1</sup> Die Universitätsanwältin oder der Universitätsanwalt lädt die angeschuldigte Person zur Befragung vor.
+
+<sup>2</sup> Die angeschuldigte Person ist verpflichtet, auf schriftliche Vorladung hin zur Befragung vor der Universitätsanwältin oder dem Universitätsanwalt persönlich zu erscheinen.
+
+<sup>3</sup> Erscheint die angeschuldigte Person nach Vorladung ohne genügende Entschuldigung nicht zur Befragung, kann die Universitätsanwältin oder der Universitätsanwalt das Verfahren ohne Befragung der angeschuldigten Person fortführen. In der Vorladung ist auf die Säumnisfolgen hinzuweisen.
+
+<sup>4</sup> Die Busse bei jedem Verstoss gegen Abs. 2 beträgt Fr. 200.
+
+###### § 25 Befragung der angeschuldigten Person
+
+<sup>1</sup> Die angeschuldigte Person wird grundsätzlich allein befragt. An der Befragung kann ein Beistand der angeschuldigten Person teilnehmen.
+
+<sup>2</sup> Zusätzlich zum Beistand gemäss Abs. 1 ist auf Verlangen der angeschuldigten Person eine Vertreterin oder ein Vertreter des VSUZH beizuziehen. Diese Vertreterin oder dieser Vertreter des VSUZH darf nicht mit der Vertreterin oder dem Vertreter gemäss § 7 Abs. 2 lit. b identisch sein.
+
+<sup>3</sup> Die Befragung wird protokolliert. Nach Abschluss der Befragung wird der angeschuldigten Person das Protokoll vorgelegt. Sie hat das Protokoll nach Kenntnisnahme zu unterzeichnen. Lehnt sie es ab, das Protokoll durchzulesen und/oder zu unterzeichnen, werden die Weigerung und die dafür angegebenen Gründe im Protokoll vermerkt.
+
+<sup>4</sup> Die angeschuldigte Person ist zu Beginn der Befragung über den disziplinarrechtlichen Vorwurf zu orientieren und auf ihr Recht zu schweigen sowie auf ihre Rechte nach §§ 18, 19 und 27 hinzuweisen.
+
+<sup>5</sup> In begründeten Fällen ist die Teilnahme einer Vertreterin oder eines Vertreters der betroffenen Fakultät oder Organisationseinheit an der Befragung zu bewilligen.
+
+###### § 26 Befragung von Auskunftspersonen
+
+<sup>1</sup> Organe sowie Angehörige der Universität sind zur Aussage verpflichtet, sofern sie nicht angeschuldigt sind.
+
+<sup>2</sup> Hinsichtlich des Aussageverweigerungsrechts sind die Vorschriften über die Zeugnisverweigerungsrechte in der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO)[^9] sinngemäss anwendbar.
+
+###### § 27 Konfrontationsrecht
+
+<sup>1</sup> Die angeschuldigte Person hat das Recht, an der Befragung von Auskunftspersonen teilzunehmen, sofern nicht zwingende Gründe entgegenstehen.
+
+<sup>2</sup> Sie kann Fragen an die Auskunftspersonen richten.
+
+###### § 28 Abschluss der Untersuchung
+
+Nach Abschluss der Untersuchung erstattet die Universitätsanwältin oder der Universitätsanwalt der Disziplinarkommission schriftlich Bericht und Antrag, sofern sie oder er den Fall nicht in eigener Zuständigkeit erledigt.
+
+# VI. Verfahren vor der Disziplinarkommission
+
+###### § 29 Verhandlung vor der Disziplinarkommission
+
+<sup>1</sup> Die Disziplinarkommission führt eine mündliche Verhandlung durch.
+
+<sup>2</sup> Für die Vorladung der angeschuldigten Person gilt § 24 sinngemäss.
+
+<sup>3</sup> Die Disziplinarkommission kann ergänzende Erhebungen durchführen oder die Universitätsanwältin oder den Universitätsanwalt mit deren oder dessen Einvernehmen damit beauftragen.
+
+###### § 30 Verhandlung vor der Disziplinarkommission
+
+<sup>1</sup> Im Verfahren vor der Disziplinarkommission wird die angeschuldigte Person zur Person und zur Sache befragt. Danach vertritt die Universitätsanwältin oder der Universitätsanwalt mündlich die Anträge.
+
+<sup>2</sup> Die angeschuldigte Person und ihr Beistand haben das Recht, zu den Ausführungen der Universitätsanwältin oder des Universitätsanwaltes Stellung zu nehmen.
+
+<sup>3</sup> Das Verfahren ist nicht öffentlich.
+
+<sup>4</sup> An den Beratungen der Disziplinarkommission nehmen die Universitätsanwältin oder der Universitätsanwalt, die angeschuldigte Person und ihr Beistand nicht teil.
+
+# VII. Kosten des Verfahrens
+
+###### § 31 Kosten
+
+<sup>1</sup> Zu den Verfahrenskosten gehören die Staatsgebühr sowie die Schreibgebühren, Barauslagen und Zustellkosten gemäss § 7 der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^10].
+
+<sup>2</sup> Die Staatsgebühr beträgt abhängig vom Zeitaufwand sowie von der finanziellen und rechtlichen Tragweite, die der Anordnung im Einzelfall zukommt, Fr. 200 bis Fr. 1000.
+
+<sup>3</sup> In besonders aufwendigen Verfahren kann die Staatsgebühr unter Angabe der Gründe bis auf das Doppelte des in Abs. 2 vorgesehenen Höchstansatzes erhöht werden.
+
+<sup>4</sup> Wird das Verfahren eingestellt, werden keine Kosten erhoben.
+
+<sup>5</sup> Die Universitätsanwältin oder der Universitätsanwalt oder die oder der Vorsitzende der Disziplinarkommission entscheidet in ihrem oder seinem Zuständigkeitsbereich über die Kosten des Verfahrens und die Gewährung unentgeltlicher Rechtspflege.
+
+# VIII. Bekanntmachungen und Mitteilungen
+
+###### § 32 Anordnungen der Disziplinarorgane, Rechtsmittelbelehrung
+
+<sup>1</sup> Jede Entscheidung eines Organs der Disziplinarrechtspflege ist der angeschuldigten Person, der Rektorin oder dem Rektor und gegebenenfalls der Universitätsanwältin oder dem Universitätsanwalt in Form einer schriftlichen Anordnung mitzuteilen.
+
+<sup>2</sup> Die Organe der Disziplinarrechtspflege entscheiden über die Zustellung einer Abschrift an das Dekanat der betreffenden Fakultät. Der Abteilung Studierende ist das Ergebnis des Disziplinarverfahrens mitzuteilen.
+
+<sup>3</sup> Die Organe der Disziplinarrechtspflege können anonymisierte Anordnungen öffentlich zugänglich machen.
+
+# IX. Rekurs
+
+###### § 33 Zuständigkeit
+
+Anordnungen gestützt auf diese Verordnung können gemäss § 46 UniG und §§ 19 ff. VRG mit Rekurs bei der Rekurskommission der Zürcher Hochschulen angefochten werden.
+
+###### § 34 Frist
+
+Innert 30 Tagen, von der Zustellung an gerechnet, können Rekurs erheben:
+
+- a. die angeschuldigte Person sowie die Rektorin oder der Rektor gegen Anordnungen der Universitätsanwältin oder des Universitätsanwalts,
+- b. die Berechtigten nach lit. a sowie die Universitätsanwältin oder der Universitätsanwalt gegen Anordnungen der Disziplinarkommission.
+
+# X. Übergangsbestimmung
+
+###### § 35
+
+<sup>1</sup> Disziplinarverstösse, die vor dem Inkrafttreten dieser Disziplinarverordnung begangen worden sind, jedoch erst nach deren Inkrafttreten zur Beurteilung gelangen, unterstehen dem neuen Recht, sofern nicht das bisherige milder ist.
+
+<sup>2</sup> Für die Amtszeit der Standesangehörigen gilt § 19 des Reglements für die Wahl der Delegierten der Stände in die Organe und weitere Gremien der Universität Zürich vom 3. Dezember 2019 (Wahlreglement)[^11]. Für die Amtszeit der Professorinnen und Professoren sowie der oder des Studierenden gilt § 19 Wahlreglement analog.
+
+[^1]: OS 77, 176; Begründung siehe ABl 2020-06-12.
+[^2]: Inkrafttreten: 1. Juni 2022.
+[^3]: LS 415.116.
+[^4]: LS 415.27.
+[^5]: LS 415.11.
+[^6]: LS 415.34.
+[^7]: Aufgehoben durch Urteil des Verwaltungsgerichts vom 8. Juli 2021 (AN.2020. 00007).
+[^8]: LS 175.2.
+[^9]: SR 312.0.
+[^10]: LS 682.
+[^11]: LS 415.111.2.
