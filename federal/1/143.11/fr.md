@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Ordonnance du 20 septembre 2002 sur les documents d'identité des ressortissants suisses (Ordonnance sur les documents d'identité, OLDI)"
 short: "OLDI"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-468-20220101-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2002-468-20220601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les documents d’identité des ressortissants suisses
 
 (Ordonnance sur les documents d’identité, OLDI)
 
-du 20 septembre 2002 (Etat le 1<sup>er</sup> janvier 2022)
+du 20 septembre 2002 (Etat le 1<sup>er</sup> juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -722,83 +722,95 @@ Annexe 1
 
 A = Consultation; E = Entrée et consultation
 
-| Nom du champ de données | Confédération |  |  |  |  |  | Cantons |  | Tiers |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | Fedpol Doc. id | Fedpol Pol | DFAE Ext A. ét. | DFAE Int A. ét. | DFAE Int Doc suppl. | Cgfr | Cant. A. ét. | APP | A. pol. Vérif. Id. | A. pol. Perte doc. | C. co. |
-| Enregistrement documents d’identité + banque de données |  |  |  |  |  |  |  |  |  |  |  |
-| I. Données relatives aux documents d’identité |  |  |  |  |  |  |  |  |  |  |  |
-| Nom selon art. 2, al. 1, let. a, LDI, ou nom d’alliance | E | A | E | E | A | A | E | E | A | A |  |
-| Prénom(s), let. b | E | A | E | E | A | A | E | E | A | A |  |
-| Sexe, let. c | E | A | E | E | A | A | E | E | A | A |  |
-| Date de naissance, let. d | E | A | E | E | A | A | E | E | A | A |  |
-| Lieu d’origine, let. e | E | A | E | E | A | A | E | E | A | A |  |
-| Nationalité, let. f | E | A | E | E | A | A | E | E | A | A | E |
-| Taille, let. g | E | A | E | E | A | A | E | E | A | A |  |
-| Signature, let. h | E | A | E | E | A | A | E | E | A | A |  |
-| Photographie, let. i/photographie numérique, art. 14*a*, al. 1, let. b, OLDI | E | A | E | E | A | A | E | E | A | A | E |
-| Empreintes digitales, art. 14*a*, al. 1, let. c, OLDI | E | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> |  | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> | A<sup>1</sup> |  |  |
-| Autorité d’établissement, let. j LDI | E | A | E | E | A | A | E | E | A | A |  |
-| Date d’établissement, let. k | E | A | E | E | A | A | E | E | A | A | E |
-| Date d’expiration, let. l | E | A | E | E | A | A | E | E | A | A | E |
-| Numéro du document, let. m | E | A | E | E | A | A | E | E | A | A | E |
-| Type de document, let. m | E | A | E | E | A | A | E | E | A | A |  |
-| Zone de lecture automatisée, art. 2, al. 2, LDI | E | A | E | E | A | A | E | E | A | A | E |
-| Restrictions de validité, al. 3 | E | A | E | E | A | A | E | E | A | A |  |
-| Inscriptions sur demande du requérant, al. 4 | E | A | E | E | A | A | E | E | A | A |  |
-| Représentation légale des mineurs, <br>al. 5 | E | A | E | E | A | A | E | E | A | A |  |
-| II. Données supplémentaires de la banque de données |  |  |  |  |  |  |  |  |  |  |  |
-| Autorité qui transmet la demande d’établissement, art. 11, al. 1, let. a, LDI | E | A | E | E | A | A | E | E | A | A |  |
-| Numéro de la demande | E | A | E | E | A | A | E | E | A | A |  |
-| Date de la demande | E | A | E | E | A | A | E | E | A | A |  |
-| Numéro de l’objet | E |  | E | E | A |  | E | E |  |  |  |
-| Numéro du dossier | E |  | E | E | A |  | E | E |  |  |  |
-| Type de la demande | E |  | E | E | A |  | E | E |  |  |  |
-| Motif de la demande | E |  | E | E | A |  | E | E |  |  |  |
-| Remarques concernant la demande | E |  | E | E | A |  | E | E |  |  |  |
-| Documents relatifs à la demande | E |  | E | E | A |  | E | E |  |  |  |
-| Documents de voyage supplétifs | E |  | E |  | A | A | A | A | A |  |  |
-| Date de la saisie | E |  | E | E | A |  | E | E |  |  |  |
-| Unité de production | E |  | E | E | A |  | E | E |  |  | E |
-| État de la production | E | A | E | E | A | A | E | E | A | A | E |
-| Numéro d’envoi | E |  | E | E | A |  | E | A |  |  | E |
-| Code de langue | E | A | E | E | A | A | E | E | A | A |  |
-| Date de prise en charge | E |  | E | E | A | A | E |  |  |  | E |
-| Type d’émoluments | E |  | E | E | A | A | E | E |  |  |  |
-| Confirmation de production | E |  | E | E | A |  | E |  |  |  | E |
-| Date d’envoi | E |  | E | E | A |  | E |  |  |  | E |
-| Adresse du domicile | E |  | E | E | A |  | E | E |  |  |  |
-| Données de contact | E |  | E | E | A |  | E | E |  |  |  |
-| Adresse d’envoi | E |  | E | E | A |  | E | E |  |  |  |
-| Lieu de naissance, art. 11, al. 1, let. b, LDI | E | A | E | E | A | A | E | E | A | A |  |
-| Noms et prénoms des parents, let. d | E | A | E | E | A | A | E | E | A | A |  |
-| Numéro AVS | A |  |  |  |  |  |  |  |  |  |  |
-| Date du premier et du nouvel établissement, let. e | E | A | E | E | A | A | E | E | A | A |  |
-| Modifications des mentions figurant dans le document d’identité | E | A | E | E | A | A | E | E | A | A |  |
-| Inscriptions concernant la saisie de documents d’identité, let. f | E |  | E | E | A |  | E | A |  |  |  |
-| Dépôt de documents d’identité | E | A | E | E | A | A | E | A | A | A |  |
-| Refus de documents d’identité | E | A | E | E | A |  | E | A |  |  |  |
-| Avis de perte/révocation | E |  | E | E | A |  | E | A |  | E |  |
-| Retrait | E | A | E | E | A | A | E | A | A | A |  |
-| Mesures de protection des mineurs et des interdits, let. g | E |  | E | E | A |  | E | A |  |  |  |
-| Signature des représentants légaux pour les documents d’identité des mineurs, let. h | E |  | E | E | A |  | E | E |  |  |  |
-| Perte et révocation de la nationalité, let. i | E |  | E | E | A |  | E | A |  |  |  |
-| Particularités des documents d’identité diplomatiques et consulaires, let. j (champ particulier) | A |  |  | E |  |  |  |  |  |  |  |
-| Statut du document d’identité | E | A | E | E | A | A | E | A | A | A |  |
-| <sup>1</sup> Seulement à titre de comparaison, pas d’affichage à l’écran et pas de possibilité d’exporter des données. |  |  |  |  |  |  |  |  |  |  |  |
+| Nom du champ de données | Confédération |  |  |  |  |  |  | Cantons |  | Tiers |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | Fedpol Doc. id | Fedpol Pol | DFAE Ext A. ét. | DFAE Int A. ét. | DFAE Int Doc suppl. | Cgfr | SRC | Cant. A. ét. | APP | A. pol. Vérif. Id. | A. pol. Perte doc. | C. co. |
+| Enregistrement documents d’identité et banque de données |  |  |  |  |  |  |  |  |  |  |  |  |
+| I. Données relatives aux documents d’identité |  |  |  |  |  |  |  |  |  |  |  |  |
+| Nom selon art. 2, al. 1, let. a, LDI ou nom d’alliance | E | A | E | E | A | A | A | E | E | A | A |  |
+| Prénom(s), let. b | E | A | E | E | A | A | A | E | E | A | A |  |
+| Sexe, let. c | E | A | E | E | A | A | A | E | E | A | A |  |
+| Date de naissance, let. d | E | A | E | E | A | A | A | E | E | A | A |  |
+| Lieu d’origine, let. e | E | A | E | E | A | A | A | E | E | A | A |  |
+| Nationalité, let. f | E | A | E | E | A | A | A | E | E | A | A | E |
+| Taille, let. g | E | A | E | E | A | A | A | E | E | A | A |  |
+| Signature, let. h | E | A | E | E | A | A | A | E | E | A | A |  |
+| Photographie, let. i / photographie numérique, art. 14*a*, al. 1, let. b, OLDI | E | A | E | E | A | A | A | E | E | A | A | E |
+| Empreintes digitales, art. 14*a*, al. 1, let. c, OLDI | E | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> |  | A<sup>1</sup> | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> | A<sup>1</sup> |  |  |
+| Autorité d’établissement, let. j LDI | E | A | E | E | A | A | A | E | E | A | A |  |
+| Date d’établissement, let. k | E | A | E | E | A | A | A | E | E | A | A | E |
+| Date d’expiration, let. l | E | A | E | E | A | A | A | E | E | A | A | E |
+| Numéro du document, let. m | E | A | E | E | A | A | A | E | E | A | A | E |
+| Type de document, let. m | E | A | E | E | A | A | A | E | E | A | A |  |
+| <sup>1</sup> Seulement à titre de comparaison, pas d’affichage à l’écran et pas de possibilité d’exporter des données |  |  |  |  |  |  |  |  |  |  |  |  |
+| Zone de lecture automatisée, art. 2, al. 2, LDI | E | A | E | E | A | A | A | E | E | A | A | E |
+| Restrictions de validité, al. 3 | E | A | E | E | A | A | A | E | E | A | A |  |
+| Inscriptions sur demande du requérant, al. 4 | E | A | E | E | A | A | A | E | E | A | A |  |
+| Représentation légale des mineurs, al. 5 | E | A | E | E | A | A | A | E | E | A | A |  |
+| II. Données supplémentaires <br>de la banque de données |  |  |  |  |  |  |  |  |  |  |  |  |
+| Autorité qui transmet la demande d’établissement, art. 11, al. 1, let. a, LDI | E | A | E | E | A | A | A | E | E | A | A |  |
+| Numéro de la demande | E | A | E | E | A | A | A | E | E | A | A |  |
+| Date de la demande | E | A | E | E | A | A | A | E | E | A | A |  |
+| Numéro de l’objet | E |  | E | E | A |  |  | E | E |  |  |  |
+| Numéro du dossier | E |  | E | E | A |  |  | E | E |  |  |  |
+| Type de la demande | E |  | E | E | A |  |  | E | E |  |  |  |
+| Motif de la demande | E |  | E | E | A |  |  | E | E |  |  |  |
+| Remarques concernant la demande | E |  | E | E | A |  |  | E | E |  |  |  |
+| Documents relatifs à la demande | E |  | E | E | A |  |  | E | E |  |  |  |
+| Documents de voyage supplétifs | E |  | E |  | A | A | A | A | A | A |  |  |
+| Date de la saisie | E |  | E | E | A |  |  | E | E |  |  |  |
+| Unité de production | E |  | E | E | A |  |  | E | E |  |  | E |
+| État de la production | E | A | E | E | A | A | A | E | E | A | A | E |
+| Numéro d’envoi | E |  | E | E | A |  |  | E | A |  |  | E |
+| Code de langue | E | A | E | E | A | A | A | E | E | A | A |  |
+| Date de prise en charge | E |  | E | E | A |  |  | E |  |  |  | E |
+| Type d’émoluments | E |  | E | E | A |  |  | E | E |  |  |  |
+| Confirmation de production | E |  | E | E | A |  |  | E |  |  |  | E |
+| Date d’envoi | E |  | E | E | A |  |  | E |  |  |  | E |
+| Adresse du domicile | E |  | E | E | A |  |  | E | E |  |  |  |
+| Données de contact | E |  | E | E | A |  |  | E | E |  |  |  |
+| Adresse d’envoi | E |  | E | E | A |  |  | E | E |  |  |  |
+| Lieu de naissance, art. 11, al. 1, let. b, LDI | E | A | E | E | A | A | A | E | E | A | A |  |
+| Noms et prénoms des parents, let. d | E | A | E | E | A | A | A | E | E | A | A |  |
+| Numéro d’assuré AVS | A |  |  |  |  |  |  |  |  |  |  |  |
+| Date du premier et du nouvel établissement, let. e | E | A | E | E | A | A | A | E | E | A | A |  |
+| Modifications des mentions figurant dans le document d’identité | E | A | E | E | A | A | A | E | E | A | A |  |
+| Inscriptions concernant la saisie de documents d’identité, let. f | E |  | E | E | A |  |  | E | A |  |  |  |
+| Dépôt de documents d’identité | E | A | E | E | A | A | A | E | A | A | A |  |
+| Refus de documents d’identité | E | A | E | E | A |  |  | E | A |  |  |  |
+| Avis de perte/révocation | E |  | E | E | A |  |  | E | A |  | E |  |
+| Retrait | E | A | E | E | A | A | A | E | A | A | A |  |
+| Mesures de protection des mineurs et des interdits, let. g | E |  | E | E | A |  |  | E | A |  |  |  |
+| Signature des représentants légaux pour les documents d’identité des mineurs, let. h | E |  | E | E | A |  |  | E | E |  |  |  |
+| Perte et révocation de la nationalité, let. i | E |  | E | E | A |  |  | E | A |  |  |  |
+| Particularités des documents d’identité diplomatiques et consulaires, let. j <br>(champ particulier) | A |  |  | E |  |  |  |  |  |  |  |  |
+| Statut du document d’identité | E | A | E | E | A | A | A | E | A | A | A |  |
 
 Abréviations:
 
-- Fedpol Doc. Id.: Section Documents d’identité de l’Office fédéral de la police (service compétent de la Confédération, art. 12, al. 1, let. a, LDI)
-- Fedpol Pol: Office fédéral de la police en tant que service de police compétent de la Confédération (art. 12, al. 2, let. d et f, et art. 12, al. 3, LDI)
-- DFAE Ext A. ét.: Autorité d’établissement externe du DFAE pour les documents d’identité, les passeports provisoires et les passeports biométriques (art. 12, al. 1, let. b, LDI) = représentation suisse à l’étranger
-- DFAE Int A. ét.: Autorité d’établissement interne du DFAE pour les passeports diplomatiques biométriques, les passeports de service biométriques et les passeports provisoires (art. 12, al. 1, let. b, LDI)
-- DFAE Int Doc suppl.: Autorité d’établissement interne au DFAE pour les documents de voyage supplétifs
-- Cgfr: Corps des gardes-frontière (art. 12, al. 2, let. c, LDI)
-- Cant. A. ét.: Autorité d’établissement cantonale (art. 12, al. 1, let. b, LDI)
-- APP: Autorité d’établissement pour les passeports provisoires (art. 12, al. 1, let. b, LDI)
-- A. pol. Vérif. Id.: Autorités de police désignées par les cantons pour vérifier l’identité (art. 12, al. 2, let. d, LDI)
-- A. pol. Perte doc.: Autorités de police désignées par les cantons pour enregistrer les annonces de perte (art. 12, al. 2, let. e, LDI)
-- C. co.: Centre chargé de produire les documents d’identité ordinaires (art. 12, al. 1, let. c, LDI)
+Fedpol Doc. Id.: Section Documents d’identité de l’Office fédéral de la police <br>(service compétent de la Confédération, art. 12, al. 1, let. a, LDI)
+
+Fedpol Pol: Office fédéral de la police en tant que service de police compétent <br>de la Confédération (art. 12, al. 2, let. d et f, et art. 12, al. 3, LDI)
+
+DFAE Ext A. ét.: Autorité d’établissement externe du DFAE pour les documents <br>d’identité, les passeports provisoires et les passeports <br>biométriques (art. 12, al. 1, let. b, LDI) = représentation suisse à <br>l’étranger
+
+DFAE Int A. ét.: Autorité d’établissement interne du DFAE pour les passeports <br>diplomatiques biométriques, les passeports de service <br>biométriques et les passeports provisoires (art. 12, al. 1, let. b, <br>LDI)
+
+DFAE Int Doc suppl.: Autorité d’établissement interne au DFAE pour les <br>documents de voyage supplétifs
+
+Cgfr: Corps des gardes-frontière (art. 12, al. 2, let. c, LDI)
+
+SRC: Service de renseignement de la Confédération (art. 12, al. 2, <br>let. g, LDI)
+
+Cant. A. ét.: Autorité d’établissement cantonale (art. 12, al. 1, let. b, LDI)
+
+APP: Autorité d’établissement pour les passeports provisoires (art. 12, <br>al. 1, let. b, LDI)
+
+A. pol. Vérif. Id.: Autorités de police désignées par les cantons pour vérifier <br>l’identité (art. 12, al. 2, let. d, LDI)
+
+A. pol. Perte doc.: Autorités de police désignées par les cantons pour enregistrer les <br>annonces de perte (art. 12, al. 2, let. e, LDI)
+
+C. co.: Centre chargé de produire les documents d’identité ordinaires <br>(art. 12, al. 1, let. c, LDI)
 
 Annexe 2
 
