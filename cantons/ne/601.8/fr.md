@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.8"
 title: "Loi sur les subventions"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214833/fr"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/219707/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11242"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur les subventions (LSub)1)
 
 Etat au
-1er janvier 2022
+1er juin 2022
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 7 décembre 1998,
@@ -74,7 +74,7 @@ Inventaire
 
 1)
 
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 FO 1999 No 12
 2) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011 et L du 7
 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
@@ -325,8 +325,9 @@ Il règle au surplus notamment les points suivants:
 
 4
 
-Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
 Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022 et L du 29
+mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
 
 601.8
 a) le terme prévu pour le versement de la subvention et, le cas échéant, la durée
@@ -336,6 +337,12 @@ c) les conséquences de l'absence de budget ou d'un budget insuffisant octroyé
 par le Grand Conseil;
 d) les exigences en matière d'information et de contrôle;
 e) des conditions en matière de gestion financière.
+Lorsqu’une subvention concerne un ou plusieurs exercices postérieurs à son
+octroi et qu’elle ne fait pas l’objet d’un crédit d’engagement, la décision d’octroi
+ou le contrat de prestations doit préciser que le versement est conditionné par
+les disponibilités budgétaires votées par le Grand Conseil.
+4
+
 Décisions
 
 Art. 228) Les dispositions de l'article 21 sont applicables par analogie aux
@@ -380,6 +387,16 @@ subventionnées.
 Selon les circonstances, le Conseil d'Etat peut fixer des règles de gestion,
 prescrire l'application d'un plan comptable ou soumettre à son approbation le
 tarif des prestations offertes.
+
+8)
+9)
+
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+
+5
+
+601.8
 3
 
 Abrogé.
@@ -387,15 +404,6 @@ Abrogé.
 Couverture de
 déficit
 
-8)
-9)
-
-Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
-Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
-
-5
-
-601.8
 Art. 24a10) 1Sous réserve de l'alinéa 2 et des dispositions légales et
 concordataires contraires, les subventions ne prennent pas la forme d'une
 couverture de déficit.
@@ -454,30 +462,30 @@ déficits d'exploitation sont subventionnés par le canton doivent être gérée
 les principes de l'utilisation économe et efficace des fonds.
 2
 
-Elles sont tenues de faire réviser leurs comptes par un organe compétent.
-Selon l'importance de la subvention, le département concerné peut édicter des
-normes de révision.
+Elles sont tenues de faire réviser leurs comptes par un organe compétent. Le
+Conseil d’Etat peut déterminer le type de contrôle qui doit être effectué, édicter
+des normes de révision et exempter les institutions qui perçoivent des
+subventions de faible importance de tout contrôle externe.
 3
 
 Abrogé.
-
-2. audit
-
-Art. 29a14) 1Toute subvention excédant un certain montant doit faire l'objet d'un
-audit périodique spécifique de l'utilisation de la subvention.
 
 10)
 
 Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
 Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
 12) Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
-13) Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
-14) Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+13) Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022 et L du 29
+mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
 11)
 
 6
 
 601.8
+2. audit
+
+Art. 29a14) 1Toute subvention excédant un certain montant doit faire l'objet d'un
+audit périodique spécifique de l'utilisation de la subvention.
 2
 
 Le Conseil d'Etat arrête par voie de règlement:
@@ -546,20 +554,22 @@ c) si la présentation inexacte ou incomplète des faits ne lui est pas imputabl
 d) si la résiliation du contrat devait avoir des conséquences graves sur la
 réalisation de tâches prescrites par le droit cantonal ou de tâches de droit
 public déléguées par l'Etat.
-3
 
-Abrogé.
-
-2. révocation de la
-décision
+14)
 15)
 
-Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
 
 7
 
 601.8
-Art. 3316) Les décisions sont révoquées aux mêmes conditions et avec les
+3
+
+Abrogé.
+
+2. révocation de la Art. 3316) Les décisions sont révoquées aux mêmes conditions et avec les
+décision
 mêmes conséquences.
 Intérêt moratoire
 
@@ -621,22 +631,22 @@ déficit restent valables jusqu'à leur échéance. Leur éventuel renouvellemen
 être conçu de manière à ce qu'aucune subvention garantissant un déficit de
 manière non conforme à la présente loi ne soit versée dès la sixième année
 après l'entrée en vigueur de la présente loi.
-2
-
-Les dispositions légales cantonales prévoyant la couverture de déficit doivent
-être adaptées à la présente loi. Dans un délai de 2 ans, le Conseil d’Etat dresse
 16)
 
 Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
 Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 18) RSN 152.130
 19) RSN 152.100
-20) Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+20) Introduit par L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
 17)
 
 8
 
 601.8
+2
+
+Les dispositions légales cantonales prévoyant la couverture de déficit doivent
+être adaptées à la présente loi. Dans un délai de 2 ans, le Conseil d’Etat dresse
 un inventaire des dispositions prévoyant une couverture de déficit. Dans un délai
 maximum de 5 ans, il soumet au Grand Conseil des propositions visant à leur
 maintien ou à leur abrogation.
