@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "132.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/132.11-115.html"
+version: "2022-06-01"
+source: "https://zh.odat.ch/cc/132.11-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23030"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -406,9 +406,7 @@ Die Zahlung der vorläufigen Beiträge erfolgt Mitte des Ausgleichsjahres.
 
 Bei einer Kürzung des Beitrags erfolgt die Rückzahlung der Gemeinde 30 Tage nach Eintritt der Rechtskraft der entsprechenden Verfügung.
 
-###### § 43 Beitrag Strassenfonds
-
-Der Beitrag gemäss § 29 des Strassengesetzes vom 27. September 1981[^12] in den geografisch-topografischen Sonderlastenausgleich entspricht 3% der jährlichen Einlagen in den Strassenfonds.
+###### § 43[^12]
 
 ## B. Übrige Bestimmungen
 
@@ -540,4 +538,5 @@ S<sub>i;t–2</sub>
 [^9]: SR 211.432.21.
 [^10]: LS 614.
 [^11]: LS 177.111.
-[^12]: LS 722.1.
+[^12]: Aufgehoben durch RRB vom 9. März 2022 (OS 77, 237; ABl 2022-03-25). In Kraft seit 1. Juni 2022.
+[^13]: LS 722.1.
