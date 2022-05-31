@@ -1,0 +1,197 @@
+---
+jurisdiction: "GL"
+number: "VIII E/21/5"
+title: "Verordnung über die Bemessung der wirtschaftlichen Sozialhilfe und der Hilfe in Notlagen in Ausnahme der Richtlinien der Schweizerischen Konferenz für Sozialhilfe"
+lang: "de"
+version: "2022-06-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/21/5/versions/2299/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/33931"
+format: "lexwork"
+---
+
+VIII E/21/5
+
+Verordnung über die Bemessung der wirtschaftlichen Sozialhilfe und der Hilfe in Notlagen in Ausnahme der Richtlinien der Schweizerischen Konferenz für Sozialhilfe
+
+(Sozialhilfeverordnung, SHV)
+
+Vom 19.05.2022 (Stand 01.06.2022)
+
+Das Departement Volkswirtschaft und Inneres des Kantons Glarus,
+
+gestützt auf Artikel 23 Absatz 3 des Sozialhilfegesetzes[^1],
+
+erlässt:
+
+# 1. Allgemeine Bestimmungen
+
+###### Art. 1 Gegenstand
+
+<sup>1</sup> Diese Verordnung regelt ergänzend zu und abweichend von den Richtlinien der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) die Bemessung der wirtschaftlichen Sozialhilfe und der Hilfe in Notlagen im Kanton Glarus.
+
+# 2. Wirtschaftliche Sozialhilfe
+
+###### Art. 2 Ein- und Austrittsschwelle
+
+<sup>1</sup> Bei der Berechnung der Eintrittsschwelle sind situationsbedingte Leistungen zu berücksichtigen, sofern sie sich auf wiederkehrende Auslagen beziehen. Nicht berücksichtigt werden Integrationszulagen und Einkommensfreibeträge.
+
+<sup>2</sup> Die Austrittsschwelle entspricht der Eintrittsschwelle zuzüglich der Hälfte des anrechenbaren Einkommensfreibetrags.
+
+<sup>3</sup> Schwankt das Einkommen:
+
+- a. sind erzielte Überschüsse jeweils dem nächsten Monat anzurechnen; und
+- b. muss dieses die Austrittschwelle während einer Dauer von längstens sechs Monaten erreichen.
+
+###### Art. 3 Jugendliche und junge Erwachsene
+
+<sup>1</sup> Jugendliche unter 18 Jahren, die keinen eigenen Haushalt führen, sind im Budget der Eltern zu berücksichtigen.
+
+<sup>2</sup> Für junge Erwachsene ist ein eigenes Dossier zu führen.
+
+###### Art. 4 Grundbedarf
+
+<sup>1</sup> Jugendliche und junge Erwachsene erhalten nach Abschluss der obligatorischen Schulzeit zur Deckung ihres Lebensunterhaltes maximal anteilmässig den Grundbedarf auf der Basis eines Dreipersonenhaushalts.
+
+<sup>2</sup> Betreuen Jugendliche und junge Erwachsene eigene Kinder, so berechnet sich ihr Grundbedarf regulär.
+
+<sup>3</sup> Personen in stationären Einrichtungen wird der Grundbedarf in Form einer Pauschale von zehn Franken pro Tag ausgerichtet. Bei Bedarf können darüber hinaus persönliche Auslagen, namentlich für den öffentlichen Verkehr, vergütet werden.
+
+<sup>4</sup> Verbringt eine Person einzelne Tage ausserhalb der stationären Einrichtung, namentlich für Ferien oder Besuche zu Hause, wird ihr für diese Zeit eine Pauschale von 15 Franken pro Tag ausgerichtet.
+
+<sup>5</sup> Personen in Untersuchungshaft oder im Strafvollzug, die keine Möglichkeit haben, ein Arbeitsentgelt inner- oder ausserhalb der Einrichtung zu erzielen, kann auf Gesuch hin eine Pauschale von fünf Franken pro Tag ausgerichtet werden.
+
+<sup>6</sup> Bewohnen unterstützte Personen eine Kollektivunterkunft des Kantons, werden vom Grundbedarf 70 Franken pro Person für die Wohnnebenkosten abgezogen.
+
+###### Art. 5 Wohnkosten
+
+<sup>1</sup> An das Unterstützungsbudget sind höchstens folgende Mietzinsen anrechenbar:
+
+| Haushaltgrösse | Nettomiete | Bruttomiete |
+|---|---|---|
+| 1 | 600 Fr. | 690 Fr. |
+| 2 | 868 Fr. | 988 Fr. |
+| 3 | 1108 Fr. | 1249 Fr. |
+| 4 | 1238 Fr. | 1410 Fr. |
+| 5 | 1364 Fr. | 1553 Fr. |
+| 6 | 1490 Fr. | 1696 Fr. |
+
+<sup>2</sup> Die Maximalbeträge erhöhen sich um jeweils 50 Franken für jede weitere, im entsprechenden Haushalt lebende Person.
+
+<sup>3</sup> Sie gelten sinngemäss auch für Wohnkosten bei Wohneigentum. Amortisationen für Schulden in diesem Zusammenhang sind nicht anrechenbar.
+
+<sup>4</sup> Überhöhte Wohnkosten werden bis zum nächsten Kündigungstermin angerechnet, längstens jedoch während sechs Monaten. Danach ist die Differenz zum Maximalbetrag aus dem Grundbedarf zu finanzieren.
+
+<sup>5</sup> Zieht eine bereits von der Sozialhilfe unterstütze Person aus einem anderen Kanton zu, gelten die Maximalbeträge ab dem Zuzugsdatum.
+
+<sup>6</sup> In begründeten Fällen kann von diesen Grundsätzen abgewichen werden. Über Ausnahmen entscheidet die Abteilung Soziale Dienste.
+
+###### Art. 6 Integrationszulagen
+
+<sup>1</sup> Als anerkannte Leistungen für die Ausrichtung von Integrationszulagen in Bezug auf die berufliche Integration gelten namentlich:
+
+- a. die Teilnahme an Beschäftigungs- oder Qualifikationsprogrammen ohne Erwerbseinkommen;
+- b. die Teilnahme an Motivationssemestern, berufs- oder ausbildungsvorbereitenden Massnahmen;
+- c. die Absolvierung von Praktika, Aus- und Weiterbildungen.
+
+<sup>2</sup> Als anerkannte Leistungen für die Ausrichtung von Integrationszulagen in Bezug auf die soziale Integration gelten namentlich:
+
+- a. die Teilnahme an organisierter Freiwilligenarbeit für das Gemeinwohl;
+- b. die verbindliche Pflegetätigkeit von Angehörigen;
+- c. die verbindliche unentgeltliche Betreuungstätigkeit von fremden Kindern.
+
+<sup>3</sup> Die Integrationszulage beträgt 300 Franken pro Monat und vollzeitlicher Integrationsaktivität.
+
+<sup>4</sup> Bei Jugendlichen und jungen Erwachsenen wird für die Teilnahme an Integrationsprogrammen eine halbe und bei Schulbesuch auf Sekundarstufe II, Studium oder berufsvorbereitenden Praktika und Berufslehren im ersten Lehrjahr eine ganze Integrationszulage gewährt.
+
+###### Art. 7 Situationsbedingte Leistungen
+
+<sup>1</sup> Situationsbedingte Leistungen sind separat zu beantragen.
+
+<sup>2</sup> Keine situationsbedingten Leistungen werden gewährt für amtliche Gebühren, namentlich für Aufenthaltsbewilligungen und Ausländerausweise.
+
+<sup>3</sup> Sofern eine krankheits- oder berufsbedingte Notwendigkeit für die Benützung eines Fahrzeugs besteht, wird eine Kilometerentschädigung für entsprechende Fahrten ausgerichtet. Diese beträgt für:
+
+- a. Personenwagen
+- b. Motorräder
+- c. Mofas
+
+<sup>4</sup> Mehrkosten für Hauptmahlzeiten auswärts werden mit zehn Franken pro Tag, maximal jedoch 200 Franken pro Monat vergütet.
+
+###### Art. 8 Einkommensfreibeträge
+
+<sup>1</sup> Der Einkommensfreibetrag umfasst maximal 400 Franken pro Monat und Vollzeitstelle.
+
+<sup>2</sup> Personen in Berufslehren wird ab dem zweiten Lehrjahr der volle Einkommensfreibetrag gewährt.
+
+<sup>3</sup> Für eine Person können nicht gleichzeitig Integrationszulagen und Einkommensfreibeträge gewährt werden.
+
+###### Art. 9 Motorfahrzeuge
+
+<sup>1</sup> Die Abteilung Soziale Dienste kann die Verwertung des Motorfahrzeugs innert sechs Monaten anordnen, wenn keine berufs- oder krankheitsbedingte Notwendigkeit für die Benützung eines solchen besteht und dessen Eurotax-Wert den Vermögensfreibetrag übersteigt.
+
+<sup>2</sup> Ist eine solche Notwendigkeit ausgewiesen, beträgt der Eurotax-Wert des Fahrzeuges jedoch mehr als 25 000 Franken, ist dieses innert sechs Monaten zu veräussern. Es kann ein Ersatzfahrzeug im Wert von höchstens 4000 Franken angeschafft werden.
+
+<sup>3</sup> Erfolgt der Fahrzeugwechsel oder -verkauf nicht innert Frist aus Gründen, die im Verantwortungsbereich der verpflichteten Person liegen, gilt die Differenz zwischen dem ermittelten Wert und dem Vermögensfreibetrag als verwertbares Vermögen. Dieses wird bis zur Tilgung als Vermögensverzehr angerechnet.
+
+<sup>4</sup> Es können längere Verkaufsfristen eingeräumt werden, sofern die Dauer der Unterstützungsbedürftigkeit absehbar erscheint.
+
+###### Art. 10 Rückforderung
+
+<sup>1</sup> Rückforderungen können zeitlich unbegrenzt geltend gemacht werden.
+
+<sup>2</sup> Werden bevorschusste Leistungen zurückgefordert, umfasst dies auch:
+
+- a. Einkommensfreibeträge;
+- b. Integrationszulagen;
+- c. Kosten für Bildungs- oder Integrationsmassnahmen und Beschäftigungsprogramme;
+- d. Erwerbsunkosten;
+- e. Kosten und Massnahmen zur Vereinbarkeit von Beruf und Familie;
+- f. Unterstützungsleistungen zur Deckung der Krankenversicherungsprämie in Ergänzung zur IPV.
+
+# 3. Hilfe in Notlagen
+
+###### Art. 11 Anspruchsberechtigung
+
+<sup>1</sup> Anspruch auf Hilfe in Notlagen haben namentlich Personen:
+
+- a. deren Sozialhilfeleistungen eingestellt wurden, ohne über die Möglichkeit für ein Einkommen zu verfügen;
+- b. die ihren Aufenthalt im Kanton nicht innert nützlicher Frist regeln können, namentlich flottante Personen, Touristen sowie Durchreisende;
+- c. die gemäss Entscheid der Abteilung Migration und Passbüro ausreisen müssen, deren Ausreise sich aber verzögert;
+- d. mit einer Kurzaufenthaltsbewilligung (Ausweis L).
+
+###### Art. 12 Bemessung der Nothilfe
+
+<sup>1</sup> Für die Nothilfe gelten folgende Ansätze:
+
+| Nothilfeleistungen | Form und Umfang |
+|---|---|
+| Unterstützung | zehn Franken pro Tag und Person |
+| Kleidung | Sachleistung, bei ausgewiesenem Bedarf |
+| Miete | Grundsätzlich die Kosten für die Notunterkunft des Kantons, ausnahmsweise effektive Kosten unter Berücksichtigung der Mietzinsmaxima. Bei Zimmern in Wohnungen oder Wohngemeinschaften ist eine verhältnismässige Kürzung vorzunehmen. |
+| Krankenkasse | medizinische Grundversorgung |
+| Gesundheitsleistungen | bei ausgewiesenem Bedarf effektiv und auf Antrag |
+| Selbstbehalte / Franchise | effektiv |
+
+<sup>2</sup> Für Personen ohne dauernden Aufenthalt im Kanton Glarus beinhaltet die Nothilfe in erster Linie die Kosten für die Rückkehr an den Wohnort oder in den Heimatstaat. Sie wird in Form von Fahrtengutscheinen ausgerichtet.
+
+# 4. Schluss- und Übergangsbestimmungen
+
+###### Art. 13 Aufhebung der Sozial- und Nothilferichtlinie
+
+<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden die Sozial- und Nothilferichtlinien vom 1. Dezember 2020 aufgehoben.
+
+SBE 2022 20
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 19.05.2022 | 01.06.2022 | Erlass | Erstfassung | SBE 2022 20 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.05.2022 | 01.06.2022 | Erstfassung | SBE 2022 20 |
+
+[^1]: GS VIII E/21/3
