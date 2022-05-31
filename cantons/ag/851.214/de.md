@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.214"
 title: "Verordnung betreffend schutzbedürftige Personen aus der Ukraine"
 lang: "de"
-version: "2022-04-08"
-source: "https://www.lexfind.ch/tolv/215284/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/218961/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33896"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 betreffend schutzbedürftige Personen aus der Ukraine
 (Schutzbedürftigen-Verordnung, SbV)
-Vom 6. April 2022 (Stand 8. April 2022)
+Vom 6. April 2022 (Stand 1. Juni 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die Art. 80a, 81, 82 Abs. 1, 3 und 3 bis, 82a sowie 85 Abs. 4 des Asylgesetzes (AsylG) vom 26. Juni 1998 1), Art. 30 Abs. 1 lit. l des Bundesgesetzes über
@@ -112,8 +112,8 @@ Wertgegenstände und andere persönliche Effekten werden in den ersten sechs Mon
 § 7
 Einkommensfreibetrag, Integrationszulage
 1
-Schutzbedürftige Personen erhalten im Rahmen der Massnahmen zur wirtschaftlichen Verselbstständigung, sofern die Voraussetzungen erfüllt sind, einen Einkommensfreibetrag beziehungsweise eine Integrationszulage gemäss den Ansätzen
-der §§ 20a–20c SPV.
+Schutzbedürftige Personen erhalten im Rahmen der Massnahmen zur wirtschaftlichen Verselbstständigung, sofern die Voraussetzungen erfüllt sind, einen Einkommensfreibetrag beziehungsweise eine Integrationszulage gemäss den Ansätzen der
+§§ 20a–20c SPV.
 § 8
 Entschädigung der Gemeinden
 1
@@ -133,17 +133,31 @@ Für die Bewilligung des Stellenantritts, des Stellen- oder Berufswechsels und f
 die arbeitsmarktliche Begutachtung von Gesuchen von schutzbedürftigen Personen
 werden keine Gebühren und Auslagen erhoben.
 
+3
+
+851.214
+3bis. Separative Lernangebote *
+§ 10a * Pauschalbeitrag des Kantons an die Infrastruktur, die Lehrmittel und das
+Schulmaterial
+1
+Der Kanton kann den Schulträgern zur Erteilung des Volksschulunterrichts an
+schutzbedürftige Schülerinnen und Schüler aus der Ukraine bis Ende Schuljahr
+2022/23 einen Pauschalbeitrag an die zusätzlich erforderliche Infrastruktur, die zusätzlich erforderlichen Lehrmittel und das zusätzlich erforderliche Schulmaterial bezahlen, sofern ein oder mehrere separative Lernangebote an der jeweiligen Volksschule geführt werden und die kommunalen Verhältnisse eine Beschulung in separaten Räumlichkeiten ausserhalb der schulischen Strukturen vor Ort bedingen.
+2
+Der Pauschalbeitrag beträgt pro schutzbedürftige Schülerin beziehungsweise
+schutzbedürftigen Schüler aus der Ukraine Fr. 500.– pro Monat.
+3
+Die Pauschalbeiträge durch den Kanton werden nur für schutzbedürftige Schülerinnen und Schülern aus der Ukraine gesprochen, die den Anteil von 5 Prozent an der
+Gesamtschülerzahl des jeweiligen Schulträgers übersteigen, wobei in der Regel eine
+Mindestgrenze von 14 schutzbedürftigen Schülerinnen und Schülern aus der Ukraine
+erreicht sein muss.
+
 4. Schlussbestimmung
 § 11
 Inkrafttreten und Geltungsdauer
 1
 Diese Verordnung tritt am 8. April 2022 in Kraft.
-
-3
-
-851.214
 2
-
 Sie gilt für die Dauer von längstens zwei Jahren ab Inkrafttreten. Der Regierungsrat
 hebt sie ganz oder teilweise auf, sobald die Bestimmungen nicht mehr nötig sind.
 
@@ -156,3 +170,53 @@ Staatsschreiberin
 FILIPPI
 
 4
+
+851.214
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+18.05.2022
+18.05.2022
+
+Inkrafttreten
+01.06.2022
+01.06.2022
+
+Element
+Titel 3bis.
+§ 10a
+
+Änderung
+eingefügt
+eingefügt
+
+AGS Fundstelle
+2022/11-02
+2022/11-02
+
+5
+
+851.214
+
+Änderungstabelle - Nach Paragraph
+Element
+Titel 3bis.
+§ 10a
+
+6
+
+Beschluss
+18.05.2022
+18.05.2022
+
+Inkrafttreten
+01.06.2022
+01.06.2022
+
+Änderung
+eingefügt
+eingefügt
+
+AGS Fundstelle
+2022/11-02
+2022/11-02
