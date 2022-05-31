@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211953/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/219004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "pdf"
 ---
@@ -681,6 +681,8 @@ Kraft seit 1. Januar 2021.
 seit 1. Januar 2022.
 25 Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 654; ABl 2021-10-29). In
 Kraft seit 1. Januar 2022.
+26 Fassung gemäss RRB vom 9. März 2022 (OS 77, 238; ABl 2022-03-25). In Kraft
+seit 1. Juni 2022.
 1. 1. 22 - 115
 
 15
@@ -902,11 +904,13 @@ LS 440.2
 
 SR 613.2
 
-LS 722.1
+LS 722.126
 
 SR 742.101
 
 LS 832.0121
+
+SR 836.1
 
 1. 1. 22 - 115
 
@@ -918,8 +922,6 @@ der Verordnung über den Finanz- und
 Lastenausgleich [FiLaV])
 – Härteausgleich (i. V. m. Anhang 18 FiLaV)
 Strassengesetz
-– Beitrag an den geografisch-topografischen
-Sonderlastenausgleich (i. V. m. § 43 Finanzausgleichsverordnung)
 – Staatsbeiträge an die Städte Zürich und
 Winterthur für den Bau und Unterhalt von
 Strassen mit überkommunaler Bedeutung
@@ -934,6 +936,10 @@ Bezügerinnen und Bezüger von Ergänzungsleistungen
 Personen unter dem Existenzminimum
 – Entschädigung für Verlustscheine
 aufgrund unbezahlter Prämien und Kostenbeteiligungen
+Bundesgesetz über die Familienzulagen
+in der Landwirtschaft
+– Beitrag an den Bund für Familienzulagen
+in der Landwirtschaft
 
 Bestimmungen
 
@@ -944,8 +950,6 @@ Bestimmungen
 Art. 4
 
 Art. 19
-§ 29
-
 §§ 46 und 47
 
 Art. 57
@@ -954,6 +958,8 @@ Art. 57
 
 § 15 Abs. 1
 § 27 Abs. 1
+
+Art. 21
 
 19
 
@@ -964,17 +970,6 @@ Finanzcontrollingverordnung (FCV)
 Nr.
 
 Erlass
-
-SR 836.1
-
-Bundesgesetz über die Familienzulagen
-in der Landwirtschaft
-– Beitrag an den Bund für Familienzulagen
-in der Landwirtschaft
-
-Bestimmungen
-
-Art. 21
 
 SR 837.0
 
@@ -1006,6 +1001,8 @@ Leistungen von ausserkantonalen Einrichtungen (i. V. m. Art. 19 Interkantonale
 Vereinbarung für soziale Einrichtungen)
 
 20
+
+Bestimmungen
 
 § 44
 
