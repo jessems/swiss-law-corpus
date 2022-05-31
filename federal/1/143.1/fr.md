@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/441"
 title: "Loi fédérale du 22 juin 2001 sur les documents d'identité des ressortissants suisses (Loi sur les documents d'identité, LDI)"
 short: "LDI"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-441-20180101-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2002-441-20220601-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur les documents d’identité des ressortissants suisses
 
 (Loi sur les documents d’identité, LDI)
 
-du 22 juin 2001 (Etat le 1<sup>er</sup> janvier 2018)
+du 22 juin 2001 (Etat le 1<sup>er</sup> juin 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -72,7 +72,7 @@ Chaque document d’identité doit comporter les données suivantes:
 
 <sup>1</sup> La puce doit être protégée contre les falsifications et la lecture non autorisée. Le Conseil fédéral fixe les exigences techniques.
 
-<sup>2</sup> Le Conseil fédéral est autorisé à conclure des traités avec d’autres Etats concernant la lecture des empreintes digitales enregistrées dans la puce, pour autant que les Etats concernés disposent d’une protection des données analogue à celle appliquée par la Suisse.
+<sup>2</sup> Le Conseil fédéral est autorisé à conclure des traités avec d’autres États concernant la lecture des empreintes digitales enregistrées dans la puce, pour autant que les États concernés disposent d’une protection des données analogue à celle appliquée par la Suisse.
 
 <sup>3</sup> Il peut autoriser les compagnies de transport, les exploitants d’aéroports et d’autres services adéquats qui doivent vérifier l’identité de personnes à lire les empreintes digitales enregistrées dans la puce.
 
@@ -80,13 +80,13 @@ Chaque document d’identité doit comporter les données suivantes:
 
 La durée de validité des documents d’identité est limitée. Elle est fixée par le Conseil fédéral.
 
-# Section 2 Etablissement, production, retrait et perte des documents d’identité[^12]
+# Section 2 Établissement, production, retrait et perte des documents d’identité[^12]
 
 ###### Art. 4 Autorité d’établissement
 
 <sup>1</sup> Les documents d’identité sont établis en Suisse par les services désignés par les cantons. Le Conseil fédéral peut désigner d’autres services. Si un canton dispose de plusieurs autorités habilitées à établir des documents d’identité, il désigne un service responsable.[^13]
 
-<sup>2</sup> A l’étranger, les documents d’identité sont établis par les services désignés par le Conseil fédéral.
+<sup>2</sup> À l’étranger, les documents d’identité sont établis par les services désignés par le Conseil fédéral.
 
 <sup>3</sup> Le Conseil fédéral règle les compétences à raison du lieu et de la matière.
 
@@ -128,7 +128,7 @@ L’établissement d’un document d’identité est refusé:
 
 <sup>4</sup> L’établissement d’un document d’identité est refusé en accord avec l’autorité compétente lorsque le requérant fait l’objet d’un mandat d’arrêt pour un crime ou un délit signalé dans le système de recherches informatisées de police (RIPOL).
 
-<sup>5</sup> L’établissement d’un document d’identité est refusé lorsque le requérant dépose sa demande dans un Etat étranger et qu’il est poursuivi ou a été condamné dans un Etat étranger pour une infraction qui constitue un crime ou un délit selon le droit suisse et qu’il y a lieu de craindre qu’il veuille se soustraire à la poursuite pénale ou à l’exécution de la peine. L’établissement du document d’identité n’est pas refusé lorsque les conséquences de la peine prévue sont incompatibles avec l’ordre public suisse.[^22]
+<sup>5</sup> L’établissement d’un document d’identité est refusé lorsque le requérant dépose sa demande dans un État étranger et qu’il est poursuivi ou a été condamné dans un État étranger pour une infraction qui constitue un crime ou un délit selon le droit suisse et qu’il y a lieu de craindre qu’il veuille se soustraire à la poursuite pénale ou à l’exécution de la peine. L’établissement du document d’identité n’est pas refusé lorsque les conséquences de la peine prévue sont incompatibles avec l’ordre public suisse.[^22]
 
 ###### Art. 6a[^23] Centres chargés de produire les documents d’identité, entreprises générales, prestataires de services et fournisseurs
 
@@ -175,7 +175,7 @@ Un document d’identité est retiré:
 
 <sup>1bis</sup> L’autorité qui prononce l’annulation d’une naturalisation ou d’une réintégration en vertu de l’art. 36 de la loi du 20 juin 2014 sur la nationalité suisse[^26] ordonne simultanément le retrait des documents d’identité.[^27]
 
-<sup>1ter</sup> Les documents d’identité retirés sont à restituer dans un délai de 30 jours à l’autorité compétente qui les a émis. A l’échéance de ce délai, les documents d’identité retirés mais non restitués sont réputés perdus et signalés comme tels dans le système de recherche informatisé de police (RIPOL).[^28]
+<sup>1ter</sup> Les documents d’identité retirés sont à restituer dans un délai de 30 jours à l’autorité compétente qui les a émis. À l’échéance de ce délai, les documents d’identité retirés mais non restitués sont réputés perdus et signalés comme tels dans le système de recherche informatisé de police (RIPOL).[^28]
 
 <sup>2</sup>
 
@@ -188,7 +188,7 @@ Le service compétent de la Confédération[^29] peut, après avoir consulté l�
 
 Toute perte d’un document d’identité doit être signalée à la police. Celle-ci enregistre la perte dans le RIPOL. Le RIPOL transmet automatiquement l’avis de perte au système d’information selon l’art. 11.
 
-###### Art. 9 Emoluments
+###### Art. 9 Émoluments
 
 <sup>1</sup> Le Conseil fédéral règle l’assujettissement et fixe le montant des émoluments.
 
@@ -238,13 +238,14 @@ Pour accomplir les tâches qui leur incombent de par la loi, les autorités et o
 - c. le Corps des gardes-frontière, exclusivement pour les vérifications d’identité;
 - d. les services de police désignés par la Confédération et les cantons, exclusivement pour les vérifications d’identité;
 - e. les services de police chargés par les cantons d’enregistrer les déclarations de perte de documents d’identité;
-- f. le service de police de la Confédération désigné pour le traitement des demandes de vérification d’identité émanant de l’étranger, exclusivement pour les vérifications d’identité.
+- f. le service de police de la Confédération désigné pour le traitement des demandes de vérification d’identité émanant de l’étranger, exclusivement pour les vérifications d’identité;
+- g.[^38] le Service de renseignement de la Confédération, exclusivement pour les vérifications d’identité.
 
 <sup>3</sup> Les données du système d’information peuvent être transmises à des fins d’identification de victimes d’accidents, de catastrophes naturelles et d’actes de violence ainsi que de personnes disparues. La transmission de renseignements à d’autres autorités se fonde sur les principes de l’assistance administrative.
 
 <sup>4</sup> Les autorités désignées à l’al. 2, let. c et d, peuvent également consulter en ligne les données du système d’information sur la base du nom et des données biométriques de la personne concernée lorsque celle-ci ne peut présenter de document d’identité.
 
-###### Art. 13[^38] Obligation d’annoncer
+###### Art. 13[^39] Obligation d’annoncer
 
 <sup>1</sup>
 
@@ -272,7 +273,7 @@ Le Conseil fédéral édicte des dispositions d’exécution concernant:
 
 # Section 4 Dispositions finales
 
-###### Art. 16[^39] Exécution
+###### Art. 16[^40] Exécution
 
 Le Conseil fédéral règle l’exécution de la présente loi. Au besoin, il prend en considération les dispositions de l’Union européenne et les recommandations et standards de l’Organisation internationale de l’aviation civile (OACI) applicables aux documents d’identité.
 
@@ -282,9 +283,9 @@ Le Conseil fédéral règle l’exécution de la présente loi. Au besoin, il pr
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2002[^40]
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2002[^41]
 
-# Disposition transitoire de la modification du 13 juin 2008[^41]
+# Disposition transitoire de la modification du 13 juin 2008[^42]
 
 Les cartes d’identité sans puce peuvent encore être commandées en Suisse selon l’ancienne procédure auprès de la commune de domicile dans un délai de deux ans au plus à compter de l’entrée en vigueur de la présente modification; les cantons fixent la date à partir de laquelle elles ne pourront plus être commandées qu’aux autorités d’établissement des documents d’identité.
 
@@ -303,7 +304,7 @@ Les cartes d’identité sans puce peuvent encore être commandées en Suisse se
 [^13]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
 [^14]: Introduit par le ch. I de la LF du 17 juin 2011 (Demande de cartes d’identité non biométriques auprès de la commune de domicile), en vigueur depuis le 1er mars 2012 (RO 2011 5003; FF 2011 2137 2151).
 [^15]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
-[^16]: Nouvelle expression selon le ch. 2 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635). Il a été tenu compte de cette mod. dans tout le texte.
+[^16]: Nouvelle expression selon l’annexe ch. 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635). Il a été tenu compte de cette mod. dans tout le texte.
 [^17]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Demande de cartes d’identité non biométriques auprès de la commune de domicile), en vigueur depuis le 1er mars 2012 (RO 2011 5003; FF 2011 2137 2151).
 [^18]: Introduite par le ch. I de la LF du 17 juin 2011 (Demande de cartes d’identité non biométriques auprès de la commune de domicile), en vigueur depuis le 1er mars 2012 (RO 2011 5003; FF 2011 2137 2151).
 [^19]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Demande de cartes d’identité non biométriques auprès de la commune de domicile), en vigueur depuis le 1er mars 2012 (RO 2011 5003; FF 2011 2137 2151).
@@ -314,8 +315,8 @@ Les cartes d’identité sans puce peuvent encore être commandées en Suisse se
 [^24]: [RO 2002 377, 2005 4571, 2006 4177 art. 13 4705 ch. II 1, 2008 4943 ch. I 3 5747 annexe ch. 2, 2009 6937 annexe 4 ch. II 2. RO 2011 1031 art. 31 al. 1]. Voir actuellement l’O du 4 mars 2011 (RS 120.4)
 [^25]: Introduit par l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
 [^26]: RS 141.0
-[^27]: Introduit par le ch. II 3 de l’annexe à la L du 20 juin 2014 sur la nationalité suisse, en vigueur depuis le 1er janv. 2018 (RO 2016 2561; FF 2011 2639).
-[^28]: Introduit par le ch. II 3 de l’annexe à la L du 20 juin 2014 sur la nationalité suisse, en vigueur depuis le 1er janv. 2018 (RO 2016 2561; FF 2011 2639).
+[^27]: Introduit par l’annexe ch. II 3 de la L du 20 juin 2014 sur la nationalité suisse, en vigueur depuis le 1er janv. 2018 (RO 2016 2561; FF 2011 2639).
+[^28]: Introduit par l’annexe ch. II 3 de la L du 20 juin 2014 sur la nationalité suisse, en vigueur depuis le 1er janv. 2018 (RO 2016 2561; FF 2011 2639).
 [^29]: Office fédéral de la police
 [^30]: Introduit par l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
 [^31]: RS 235.1
@@ -325,7 +326,8 @@ Les cartes d’identité sans puce peuvent encore être commandées en Suisse se
 [^35]: RS 0.191.02
 [^36]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
 [^37]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
-[^38]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
+[^38]: Introduite par le ch. I 5 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
 [^39]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
-[^40]: Al. 1 de l’O du 20 sept. 2002 (RO 2002 3067)
-[^41]: RO 2009 5521; FF 2007 4893
+[^40]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521; FF 2007 4893).
+[^41]: Al. 1 de l’O du 20 sept. 2002 (RO 2002 3067)
+[^42]: RO 2009 5521; FF 2007 4893
