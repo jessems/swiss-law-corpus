@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
 title: "Bundesgesetz vom 20. März 2008 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes (Zwangsanwendungsgesetz, ZAG)"
 short: "ZAG"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2008-759-20180101-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2008-759-20220601-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Anwendung polizeilichen Zwangs <br>und polizeilicher 
 
 (Zwangsanwendungsgesetz, ZAG)
 
-vom 20. März 2008 (Stand am 1. Januar 2018)
+vom 20. März 2008 (Stand am 1. Juni 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -67,8 +67,9 @@ Als polizeilicher Zwang gilt der gegen Personen gerichtete Einsatz von:
 Als polizeiliche Massnahmen gelten:
 
 - a. das kurzfristige Festhalten von Personen;
+- a<sup>bis</sup>.[^5] die Wegweisung und das Fernhalten von Personen;
 - b. die Durchsuchung von Personen und ihrer persönlichen Effekten;
-- c. die Durchsuchung von Räumen und Fahrzeugen;
+- c.[^6] die Durchsuchung von Räumen, Gegenständen und Fahrzeugen;
 - d. die Beschlagnahme von Gegenständen.
 
 ###### Art. 7 Zur Anwendung polizeilichen Zwangs und polizeilicher<br>Massnahmen berechtigte Behörden
@@ -181,6 +182,10 @@ Wird eine Person kurzfristig festgehalten, so muss sie:
 
 <sup>2</sup> Eine Person darf nur solange festgehalten werden, als die Umstände dies erfordern, höchstens aber 24 Stunden.
 
+###### Art. 19a[^7] Wegweisung und Fernhaltung
+
+Personen können von einem Ort vorübergehend weggewiesen oder ferngehalten werden, wenn dies für den Vollzug einer polizeilichen Massnahme erforderlich ist.
+
 ###### Art. 20 Durchsuchen und Abtasten von Personen sowie Untersuchungen <br>im Intimbereich
 
 <sup>1</sup> Eine Durchsuchung, die mit Körperkontakten verbunden ist, darf nur von Personen vorgenommen werden, die das gleiche Geschlecht wie die durchsuchte Person haben.
@@ -191,9 +196,17 @@ Wird eine Person kurzfristig festgehalten, so muss sie:
 
 <sup>4</sup> Untersuchungen im Intimbereich von Personen dürfen nur von einem Arzt oder einer Ärztin vorgenommen werden.
 
+###### Art. 20a[^8] Durchsuchung von Räumen, Gegenständen und Fahrzeugen
+
+<sup>1</sup> Räume, Gegenstände und Fahrzeuge können durchsucht werden, wenn sie von einer Person genutzt werden, die die Voraussetzungen einer Durchsuchung erfüllt.
+
+<sup>2</sup> Die Durchsuchung erfolgt nach Möglichkeit in Gegenwart der Person, welche die Sachherrschaft innehat.
+
+<sup>3</sup> Erfolgt sie in Abwesenheit dieser Person, so wird die Durchsuchung dokumentiert.
+
 ###### Art. 21 Beschlagnahme von Gegenständen
 
-Soweit für die Beschlagnahme von Gegenständen keine spezialgesetzliche Regelung gilt, ist Artikel 47 des Bundesgesetzes vom 22. März 1974[^5] über das Verwaltungsstrafrecht anwendbar.
+Soweit für die Beschlagnahme von Gegenständen keine spezialgesetzliche Regelung gilt, ist Artikel 47 des Bundesgesetzes vom 22. März 1974[^9] über das Verwaltungsstrafrecht anwendbar.
 
 # 5. Abschnitt: Medizinische Versorgung und Einsatz von Arzneimitteln
 
@@ -252,7 +265,7 @@ Eine betroffene Person ist vor Beginn des Transportes ärztlich zu untersuchen, 
 
 <sup>2</sup> Während des Fluges unterstehen die rückzuführenden Personen und die Begleitpersonen der Bordgewalt des Kommandanten oder der Kommandantin des Luftfahrzeugs.
 
-# 7. Abschnitt: Aus- und Weiterbildung[^6]
+# 7. Abschnitt: Aus- und Weiterbildung[^10]
 
 ###### Art. 29 Programme und Koordination
 
@@ -280,7 +293,7 @@ In der Aus- und Weiterbildung werden insbesondere folgende Themen behandelt:
 
 <sup>1</sup>
 
-Der Bund haftet nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^7] für Schäden, die:
+Der Bund haftet nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^11] für Schäden, die:
 
 - a. Organe des Bundes beim Vollzug dieses Gesetzes widerrechtlich verursacht haben;
 - b. Organe der Kantone oder Private, die unmittelbar im Auftrag oder unter Leitung der Bundesbehörden tätig gewesen sind, widerrechtlich verursacht haben.
@@ -299,7 +312,7 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2009[^8]
+Datum des Inkrafttretens: 1. Januar 2009[^12]
 
 Anhang
 
@@ -309,14 +322,18 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wir folgt geändert:
 
-…[^9]
+…[^13]
 
 [^1]: SR 101
 [^2]: BBl 2006 2489
 [^3]: Fassung gemäss Anhang Ziff. II 11 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^4]: Fassung gemäss Anhang Ziff. 5 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^5]: SR 313.0
-[^6]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den italienischen Text (AS 2016 689; BBl 2013 3729).
-[^7]: SR 170.32
-[^8]: BRB vom 12. Nov. 2008
-[^9]: Die Änderungen können unter AS 2008 5463 konsultiert werden.
+[^5]: Eingefügt durch Ziff. I 10 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^6]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^7]: Eingefügt durch Ziff. I 10 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^8]: Eingefügt durch Ziff. I 10 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^9]: SR 313.0
+[^10]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den italienischen Text (AS 2016 689; BBl 2013 3729).
+[^11]: SR 170.32
+[^12]: BRB vom 12. Nov. 2008
+[^13]: Die Änderungen können unter AS 2008 5463 konsultiert werden.
