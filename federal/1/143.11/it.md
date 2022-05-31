@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Ordinanza del 20 settembre 2002 sui documenti d'identità dei cittadini svizzeri (Ordinanza sui documenti d'identità, ODI)"
 short: "ODI"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-468-20220101-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2002-468-20220601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui documenti d’identità dei cittadini svizzeri
 
 (Ordinanza sui documenti d’identità, ODI)
 
-del 20 settembre 2002 (Stato 1° gennaio 2022)
+del 20 settembre 2002 (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -722,73 +722,73 @@ Allegato 1
 
 # Autorizzazione per l’elaborazione o la consultazione dei dati registrati in ISA
 
-A = consultazione; E = entrata e consultazione
+A = consultazione; E = registrazione e consultazione
 
-| Nome del campo dei dati | Confederazione | Cantoni | Terzi |  |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | Fedpol Doc. id. | Fedpol Pol | DFAE A. est. rilascio | DFAE A. int. rilascio | DFAE A. int. rilascio sost. | Cgcf | Cant. A. rilascio | Cant. UFP | Uff. pol. CID chiarimenti | Uff. pol. perdita | S. allestimento[^86] |
-| **Record doc. d’id. + banca dati** |  |  |  |  |  |  |  |  |  |  |  |
-| **I. Dati del documento d’identità** |  |  |  |  |  |  |  |  |  |  |  |
-| Cognome ufficiale secondo l’art. 2 cpv. 1 lett. a LDI o cognome d’affinità | E | A | E | E | A | A | E | E | A | A |  |
-| Nome(i), lett. b | E | A | E | E | A | A | E | E | A | A |  |
-| Sesso, lett. c | E | A | E | E | A | A | E | E | A | A |  |
-| Data di nascita, lett. d | E | A | E | E | A | A | E | E | A | A |  |
-| Luogo d’origine, lett. e | E | A | E | E | A | A | E | E | A | A |  |
-| Cittadinanza, lett. f | E | A | E | E | A | A | E | E | A | A | E |
-| Statura, lett. g | E | A | E | E | A | A | E | E | A | A |  |
-| Firma, lett. h | E | A | E | E | A | A | E | E | A | A |  |
-| Fotografia, lett. i / fotografia digitale, art. 14*a* cpv. 1 lett. b ODI | E | A | E | E | A | A | E | E | A | A | E |
-| Impronte digitali, art. 14*a* cpv. 1 lett. c ODI | E | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> |  | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> | A<sup>1</sup> |  |  |
-| Autorità di rilascio, lett. j LDI | E | A | E | E | A | A | E | E | A | A |  |
-| Data di rilascio, lett. k | E | A | E | E | A | A | E | E | A | A | E |
-| Data di scadenza della validità, lett. l | E | A | E | E | A | A | E | E | A | A | E |
-| Numero del documento, lett. m | E | A | E | E | A | A | E | E | A | A | E |
-| Tipo di documento, lett. m | E | A | E | E | A | A | E | E | A | A |  |
-| <sup>1</sup> Solo confronto, non si possono visualizzare sullo schermo e non si possono esportare i dati. |  |  |  |  |  |  |  |  |  |  |  |
-| Zona leggibile elettronicamente, art. 2 cpv. 2 LDI | E | A | E | E | A | A | E | E | A | A | E |
-| Limitazione della validità, cpv. 3 | E | A | E | E | A | A | E | E | A | A |  |
-| Registrazione su domanda del richiedente, cpv. 4 | E | A | E | E | A | A | E | E | A | A |  |
-| Rappresentanti legali dei minorenni, <br>cpv. 5 | E | A | E | E | A | A | E | E | A | A |  |
-| II. Dati supplementari nella banca dati |  |  |  |  |  |  |  |  |  |  |  |
-| Autorità richiedente, art. 11 cpv. 1 <br>lett. a LDI | E | A | E | E | A | A | E | E | A | A |  |
-| Numero della richiesta | E | A | E | E | A | A | E | E | A | A |  |
-| Data della richiesta | E | A | E | E | A | A | E | E | A | A |  |
-| Numero di pratica | E |  | E | E | A |  | E | E |  |  |  |
-| Numero di fascicolo | E |  | E | E | A |  | E | E |  |  |  |
-| Tipo di richiesta | E |  | E | E | A |  | E | E |  |  |  |
-| Motivo della richiesta | E |  | E | E | A |  | E | E |  |  |  |
-| Osservazioni sulla richiesta | E |  | E | E | A |  | E | E |  |  |  |
-| Documenti relativi alla richiesta | E |  | E | E | A |  | E | E |  |  |  |
-| Documenti di viaggio sostitutivi | E |  | E |  | A | A | A | A | A |  |  |
-| Data della registrazione | E |  | E | E | A |  | E | E |  |  |  |
-| Servizio di produzione | E |  | E | E | A |  | E | E |  |  | E |
-| Stato della produzione | E | A | E | E | A | A | E | E | A | A | E |
-| Numero dell’invio | E |  | E | E | A |  | E | A |  |  | E |
-| Codice della lingua | E | A | E | E | A | A | E | E | A | A |  |
-| Data dell’incarico | E |  | E | E | A |  | E |  |  |  | E |
-| Tipo di emolumento | E |  | E | E | A |  | E | E |  |  |  |
-| Conferma della produzione | E |  | E | E | A |  | E |  |  |  | E |
-| Data dell’invio | E |  | E | E | A |  | E |  |  |  | E |
-| Indirizzo del domicilio | E |  | E | E | A |  | E | E |  |  |  |
-| Recapito | E |  | E | E | A |  | E | E |  |  |  |
-| Indirizzo dell’invio | E |  | E | E | A |  | E | E |  |  |  |
-| Luogo di nascita, art. 11 cpv. 1 lett. b LDI | E | A | E | E | A | A | E | E | A | A |  |
-| Cognomi e nomi dei genitori, lett. d | E | A | E | E | A | A | E | E | A | A |  |
-| Numero AVS | A |  |  |  |  |  |  |  |  |  |  |
-| Data del primo e del nuovo rilascio, <br>lett. e | E | A | E | E | A | A | E | E | A | A |  |
-| Modifica dei dati contenuti nel documento | E | A | E | E | A | A | E | E | A | A |  |
-| Iscrizioni inerenti al blocco, lett. f | E |  | E | E | A |  | E | A |  |  |  |
-| Deposito di un documento | E | A | E | E | A | A | E | A | A | A |  |
-| Rifiuto | E | A | E | E | A |  | E | A |  |  |  |
-| Notifica o revoca della perdita | E |  | E | E | A |  | E | A |  | E |  |
-| Ritiro | E | A | E | E | A | A | E | A | A | A |  |
-| Misure di protezione di minorenni o interdetti, lett. g | E |  | E | E | A |  | E | A |  |  |  |
-| Firma/e del/i rappresentante/i legale/i per documenti intestati a minorenni, lett. h | E |  | E | E | A |  | E | E |  |  |  |
-| Perdita e revoca della cittadinanza, lett. i | E |  | E | E | A |  | E | A |  |  |  |
-| Particolarità dei documenti d’identità diplomatici e consolari, lett. j <br>(campo particolare) | A |  |  | E |  |  |  |  |  |  |  |
-| Stato del documento | E | A | E | E | A | A | E | A | A | A |  |
+| Nome del campo dei dati | Confederazione |  |  |  |  |  |  | Cantoni |  | Terzi |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | Fedpol Doc. id. | Fedpol Pol. | DFAE A. est. rialscio | DFAE A. int. rilascio | DFAE A. int. rilascio sost. | Cgcf | SIC | Cant. A. rilascio | Cant. UFP | Uff. Pol. CID chiarimenti | Uff. Pol perdita | S. allestimento |
+| Record doc. d’id. e banca dati |  |  |  |  |  |  |  |  |  |  |  |  |
+| I. Dati del documento d’identità |  |  |  |  |  |  |  |  |  |  |  |  |
+| Cognome ufficiale secondo l’art. 2 cpv. 1 lett. a LDI o cognome d’affinità | E | A | E | E | A | A | A | E | E | A | A |  |
+| Nome(i), lett. b | E | A | E | E | A | A | A | E | E | A | A |  |
+| Sesso, lett. c | E | A | E | E | A | A | A | E | E | A | A |  |
+| Data di nascita, lett. d | E | A | E | E | A | A | A | E | E | A | A |  |
+| Luogo d’origine, lett. e | E | A | E | E | A | A | A | E | E | A | A |  |
+| Cittadinanza, lett. f | E | A | E | E | A | A | A | E | E | A | A | E |
+| Statura, lett. g | E | A | E | E | A | A | A | E | E | A | A |  |
+| Firma, lett. h | E | A | E | E | A | A | A | E | E | A | A |  |
+| Fotografia, lett. i / fotografia digitale, art. 14*a* cpv. 1 lett. b ODI | E | A | E | E | A | A | A | E | E | A | A | E |
+| Impronte digitali, art. 14*a* cpv. 1 lett. c ODI | E | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> |  | A<sup>1</sup> | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> | A<sup>1</sup> |  |  |
+| Autorità di rilascio, lett. j LDI | E | A | E | E | A | A | A | E | E | A | A |  |
+| Data di rilascio, lett. k | E | A | E | E | A | A | A | E | E | A | A | E |
+| Data di scadenza della validità, lett. l | E | A | E | E | A | A | A | E | E | A | A | E |
+| <sup>1</sup> Solo confronto, non si possono visualizzare sullo schermo e non si possono esportare i dati. |  |  |  |  |  |  |  |  |  |  |  |  |
+| Numero del documento, lett. m | E | A | E | E | A | A | A | E | E | A | A | E |
+| Tipo di documento, lett. m | E | A | E | E | A | A | A | E | E | A | A |  |
+| Zona leggibile elettronicamente, art. 2 cpv. 2 LDI | E | A | E | E | A | A | A | E | E | A | A | E |
+| Limitazione della validità, cpv. 3 | E | A | E | E | A | A | A | E | E | A | A |  |
+| Registrazione su domanda del richiedente, cpv. 4 | E | A | E | E | A | A | A | E | E | A | A |  |
+| Rappresentanti legali dei minorenni, <br>cpv. 5 | E | A | E | E | A | A | A | E | E | A | A |  |
+| II. Dati supplementari nella banca dati |  |  |  |  |  |  |  |  |  |  |  |  |
+| Autorità richiedente, art. 11 cpv. 1 <br>lett. a LDI | E | A | E | E | A | A | A | E | E | A | A |  |
+| Numero della richiesta | E | A | E | E | A | A | A | E | E | A | A |  |
+| Data della richiesta | E | A | E | E | A | A | A | E | E | A | A |  |
+| Numero di pratica | E |  | E | E | A |  |  | E | E |  |  |  |
+| Numero di fascicolo | E |  | E | E | A |  |  | E | E |  |  |  |
+| Tipo di richiesta | E |  | E | E | A |  |  | E | E |  |  |  |
+| Motivo della richiesta | E |  | E | E | A |  |  | E | E |  |  |  |
+| Osservazioni sulla richiesta | E |  | E | E | A |  |  | E | E |  |  |  |
+| Documenti relativi alla richiesta | E |  | E | E | A |  |  | E | E |  |  |  |
+| Documenti di viaggio sostitutivi | E |  | E |  | A | A | A | A | A | A |  |  |
+| Data della registrazione | E |  | E | E | A |  |  | E | E |  |  |  |
+| Servizio di produzione | E |  | E | E | A |  |  | E | E |  |  | E |
+| Stato della produzione | E | A | E | E | A | A | A | E | E | A | A | E |
+| Numero dell’invio | E |  | E | E | A |  |  | E | A |  |  | E |
+| Codice della lingua | E | A | E | E | A | A | A | E | E | A | A |  |
+| Data dell’incarico | E |  | E | E | A |  |  | E |  |  |  | E |
+| Tipo di emolumento | E |  | E | E | A |  |  | E | E |  |  |  |
+| Conferma della produzione | E |  | E | E | A |  |  | E |  |  |  | E |
+| Data dell’invio | E |  | E | E | A |  |  | E |  |  |  | E |
+| Indirizzo del domicilio | E |  | E | E | A |  |  | E | E |  |  |  |
+| Recapito | E |  | E | E | A |  |  | E | E |  |  |  |
+| Indirizzo dell’invio | E |  | E | E | A |  |  | E | E |  |  |  |
+| Luogo di nascita, art. 11 cpv. 1 lett. b LDI | E | A | E | E | A | A | A | E | E | A | A |  |
+| Cognomi e nomi dei genitori, lett. d | E | A | E | E | A | A | A | E | E | A | A |  |
+| Numero AVS | A |  |  |  |  |  |  |  |  |  |  |  |
+| Data del primo e del nuovo rilascio, <br>lett. e | E | A | E | E | A | A | A | E | E | A | A |  |
+| Modifica dei dati contenuti nel documento | E | A | E | E | A | A | A | E | E | A | A |  |
+| Iscrizioni inerenti al blocco, lett. f | E |  | E | E | A |  |  | E | A |  |  |  |
+| Deposito di un documento | E | A | E | E | A | A | A | E | A | A | A |  |
+| Rifiuto | E | A | E | E | A |  |  | E | A |  |  |  |
+| Notifica o revoca della perdita | E |  | E | E | A |  |  | E | A |  | E |  |
+| Ritiro | E | A | E | E | A | A | A | E | A | A | A |  |
+| Misure di protezione di minorenni o interdetti, lett. g | E |  | E | E | A |  |  | E | A |  |  |  |
+| Firma/e del/i rappresentante/i legale/i per documenti intestati a minorenni, lett. h | E |  | E | E | A |  |  | E | E |  |  |  |
+| Perdita e revoca della cittadinanza, lett. i | E |  | E | E | A |  |  | E | A |  |  |  |
+| Particolarità dei documenti d’identità diplomatici e consolari, lett. j <br>(campo particolare) | A |  |  | E |  |  |  |  |  |  |  |  |
+| Stato del documento | E | A | E | E | A | A | A | E | A | A | A |  |
 
-Abbreviazioni:Fedpol Doc. id.:Ufficio federale di polizia, sezione Documenti d’identità<br>(art. 12 cpv. 1 lett. a LDI)Fedpol Pol:Ufficio federale di polizia come servizio di polizia competente della Confederazione (art. 12 cpv. 2 lett. d e f nonché cpv. 3 LDI)DFAE A. est. rilascio:Autorità di rilascio esterne del DFAE per i documenti d’identità, <br>i passaporti provvisori e i passaporti biometrici (art. 12 cpv. 1 lett. b LDI) = rappresentanze estereDFAE A. int. rilascio:Autorità di rilascio interne del DFAE per passaporti diplomatici biometrici, passaporti di servizio biometrici e passaporti provvisori (art. 12 cpv. 1 lett. b LDI)DFAE A. int. rilascio sost.:Autorità di rilascio interna del DFAE per documenti di viaggio sostitutiviCgcf:Corpo delle guardie di confine (art. 12 cpv. 2 lett. c LDI)Cant. A. rilascio:Autorità cantonale di rilascio (art. 12 cpv. 1 lett. b LDI)Cant. UPP:Autorità cantonale di rilascio per passaporti provvisori<br>(art. 12 cpv. 1 lett. b LDI)Uff. pol. CID chiarimenti:Uffici di polizia designati dai Cantoni per la verifica dell’identità (art. 12 cpv. 2 lett. d LDI)Uff. pol. perdita:Uffici di polizia designati dai Cantoni per la registrazione delle comunicazioni concernenti la perdita (art. 12 cpv. 2 lett. e LDI)S. allestimento:servizio preposto all’allestimento dei documenti d’identità ordinari (art. 12 cpv. 1 lett. c LDI)
+Abbreviazioni:Fedpol Doc. id.:Ufficio federale di polizia, sezione Documenti d’identità<br>(art. 12 cpv. 1 lett. a LDI)Fedpol Pol:Ufficio federale di polizia come servizio di polizia competente della Confederazione (art. 12 cpv. 2 lett. d e f nonché cpv. 3 LDI)DFAE A. est. rilascio:Autorità di rilascio esterne del DFAE per i documenti d’identità, <br>i passaporti provvisori e i passaporti biometrici (art. 12 cpv. 1 lett. b LDI) = rappresentanze estereDFAE A. int. rilascio:Autorità di rilascio interne del DFAE per passaporti diplomatici biometrici, passaporti di servizio biometrici e passaporti provvisori (art. 12 cpv. 1 lett. b LDI)DFAE A. int. rilascio sost.:Autorità di rilascio interna del DFAE per documenti di viaggio sostitutiviCgcf:Corpo delle guardie di confine (art. 12 cpv. 2 lett. c LDI)SIC:Servizio delle attività informative della Confederazione (art. 12 cpv. 2 lett. g LDI)Cant. A. rilascio:Autorità cantonale di rilascio (art. 12 cpv. 1 lett. b LDI)Cant. UPP:Autorità cantonale di rilascio per passaporti provvisori<br>(art. 12 cpv. 1 lett. b LDI)Uff. pol. CID chiarimenti:Uffici di polizia designati dai Cantoni per la verifica dell’identità (art. 12 cpv. 2 lett. d LDI)Uff. pol. perdita:Uffici di polizia designati dai Cantoni per la registrazione delle comunicazioni concernenti la perdita (art. 12 cpv. 2 lett. e LDI)S. allestimento:servizio preposto all’allestimento dei documenti d’identità ordinari (art. 12 cpv. 1 lett. c LDI)
 
 Allegato 2
 
@@ -922,4 +922,3 @@ Allegato 3
 [^83]: Introdotto dal n. I dell’O del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 455).
 [^84]: Introdotto dal n. I dell’O del 2 lug. 2003, in vigore dal 1° ago. 2003 (RU 2003 2195).
 [^85]: Introdotti dal n. I dell’O del 21 ott. 2009 (RU 2009 5535). Abrogati dal n. I dell’O del 1° feb. 2012, con effetto dal 1° mar. 2012 (RU 2012 779).
-[^86]: Nuova espr.

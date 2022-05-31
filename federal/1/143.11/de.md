@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Verordnung vom 20. September 2002 über die Ausweise für Schweizer Staatsangehörige (Ausweisverordnung, VAwG)"
 short: "VAwG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-468-20220101-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2002-468-20220601-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ausweise für Schweizer Staatsangehörige
 
 (Ausweisverordnung, VAwG)
 
-vom 20. September 2002 (Stand am 1. Januar 2022)
+vom 20. September 2002 (Stand am 1. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -724,69 +724,69 @@ Anhang 1
 
 A = Abfrage; E = Eingabe und Abfrage
 
-| Datenfeldname | Bund | Kantone | Dritte |  |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | Fedpol Aw | Fedpol Pol | EDA Ext AsB | EDA Int AsB | EDA Int Red | GWK | Kant. AsB | Kant. PPS | Pol St ID-Abkl | Pol St Verlust | Asf St |
-| Datensatz Ausweis + Datenbank |  |  |  |  |  |  |  |  |  |  |  |
-| I. Ausweisdaten |  |  |  |  |  |  |  |  |  |  |  |
-| Amtlicher Name nach Art. 2 Abs. 1 <br>Bst. a AwG, oder Allianzname | E | A | E | E | A | A | E | E | A | A |  |
-| Vorname(n), Bst. b | E | A | E | E | A | A | E | E | A | A |  |
-| Geschlecht, Bst. c | E | A | E | E | A | A | E | E | A | A |  |
-| Geburtsdatum, Bst. d | E | A | E | E | A | A | E | E | A | A |  |
-| Heimatort, Bst. e | E | A | E | E | A | A | E | E | A | A |  |
-| Nationalität, Bst. f | E | A | E | E | A | A | E | E | A | A | E |
-| Grösse, Bst. g | E | A | E | E | A | A | E | E | A | A |  |
-| Unterschrift, Bst. h | E | A | E | E | A | A | E | E | A | A |  |
-| Fotografie, Bst. i/digitalisierte Fotografie, Art. 14*a* Abs. 1 Bst. b VAwG | E | A | E | E | A | A | E | E | A | A | E |
-| Fingerabdrücke, Art. 14*a* Abs. 1 Bst. c VAwG | E | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> |  | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> | A<sup>1</sup> |  |  |
-| Ausstellende Behörde, Bst. j AwG | E | A | E | E | A | A | E | E | A | A |  |
-| Datum der Ausstellung, Bst. k | E | A | E | E | A | A | E | E | A | A | E |
-| Datum Gültigkeitsablauf, Bst. l | E | A | E | E | A | A | E | E | A | A | E |
-| Ausweisnummer, Bst. m | E | A | E | E | A | A | E | E | A | A | E |
-| Ausweisart, Bst. m | E | A | E | E | A | A | E | E | A | A |  |
-| <sup>1</sup> Nur Vergleich, keine Anzeige auf dem Bildschirm und kein Datenexport möglich. |  |  |  |  |  |  |  |  |  |  |  |
-| Maschinenlesbare Zone,<br>Art. 2 Abs. 2 AwG | E | A | E | E | A | A | E | E | A | A | E |
-| Einschränkung Geltungsbereich, Abs. 3 | E | A | E | E | A | A | E | E | A | A |  |
-| Vom/n AntragstellerIn verlangte Eintragungen, Abs. 4 | E | A | E | E | A | A | E | E | A | A |  |
-| Gesetzliche Vertretung <br>von Minderjährigen, Abs. 5 | E | A | E | E | A | A | E | E | A | A |  |
-| II. Zusatzdaten in Datenbank |  |  |  |  |  |  |  |  |  |  |  |
-| Antragstellende Behörde, <br>Art. 11 Abs. 1 Bst. a AwG | E | A | E | E | A | A | E | E | A | A |  |
-| Antragsnummer | E | A | E | E | A | A | E | E | A | A |  |
-| Antragsdatum | E | A | E | E | A | A | E | E | A | A |  |
-| Geschäftsnummer | E |  | E | E | A |  | E | E |  |  |  |
-| Dossiernummer | E |  | E | E | A |  | E | E |  |  |  |
-| Antragsart | E |  | E | E | A |  | E | E |  |  |  |
-| Antragsgrund | E |  | E | E | A |  | E | E |  |  |  |
-| Bemerkungen zum Antrag | E |  | E | E | A |  | E | E |  |  |  |
-| Akten zum Antrag | E |  | E | E | A |  | E | E |  |  |  |
-| Reiseersatzdokumente | E |  | E |  | A | A | A | A | A |  |  |
-| Eingabedatum | E |  | E | E | A |  | E | E |  |  |  |
-| Produktionsstätte | E |  | E | E | A |  | E | E |  |  | E |
-| Produktionszustand | E | A | E | E | A | A | E | E | A | A | E |
-| Versandnummer | E |  | E | E | A |  | E | A |  |  | E |
-| Sprachcode | E | A | E | E | A | A | E | E | A | A |  |
-| Zustelldatum Produzent | E |  | E | E | A |  | E |  |  |  | E |
-| Verrechnungsart | E |  | E | E | A |  | E | E |  |  |  |
-| Produktionsbestätigung | E |  | E | E | A |  | E |  |  |  | E |
-| Versanddatum | E |  | E | E | A |  | E |  |  |  | E |
-| Wohnadresse | E |  | E | E | A |  | E | E |  |  |  |
-| Kontaktdaten | E |  | E | E | A |  | E | E |  |  |  |
-| Versandadresse | E |  | E | E | A |  | E | E |  |  |  |
-| Geburtsort, Art. 11 Abs. 1 Bst. b AwG | E | A | E | E | A | A | E | E | A | A |  |
-| Namen und Vornamen der Eltern, <br>Bst. d | E | A | E | E | A | A | E | E | A | A |  |
-| AHV-Nummer | A |  |  |  |  |  |  |  |  |  |  |
-| Datum der Erst- und der <br>Neuausstellung, Bst. e | E | A | E | E | A | A | E | E | A | A |  |
-| Änderungen der im Ausweis<br>aufgeführten Daten | E | A | E | E | A | A | E | E | A | A |  |
-| Einträge über Schriftensperre, Bst. f | E |  | E | E | A |  | E | A |  |  |  |
-| Ausweishinterlegung | E | A | E | E | A | A | E | A | A | A |  |
-| Verweigerung | E | A | E | E | A |  | E | A |  |  |  |
-| Verlustanzeige/-revokation | E |  | E | E | A |  | E | A |  | E |  |
-| Entzug | E | A | E | E | A | A | E | A | A | A |  |
-| Schutzmassnahmen für Minderjährige/<br>Entmündigte, Bst. g | E |  | E | E | A |  | E | A |  |  |  |
-| Unterschrift/en der gesetzlichen <br>Vertretung bei Ausweisen <br>für Minderjährige, Bst. h | E |  | E | E | A |  | E | E |  |  |  |
-| Verlust und Widerruf des Bürgerrechts, Bst. i | E |  | E | E | A |  | E | A |  |  |  |
-| Besonderheiten diplomatische <br>und konsularische Ausweise, Bst. j <br>(besonderes Feld) | A |  |  | E |  |  |  |  |  |  |  |
-| Ausweiszustand | E | A | E | E | A | A | E | A | A | A |  |
+| Datenfeldname | Bund |  |  |  |  |  |  | Kantone |  | Dritte |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | Fedpol Aw | Fedpol Pol | EDA Ext AsB | EDA Int AsB | EDA Int Red | GWK | NDB | Kant. AsB | Kant. PPS | Pol St ID-Abkl | Pol St Verlust | Asf St |
+| Datensatz Ausweis und Datenbank |  |  |  |  |  |  |  |  |  |  |  |  |
+| I. Ausweisdaten |  |  |  |  |  |  |  |  |  |  |  |  |
+| Amtlicher Name nach Art. 2 Abs. 1 <br>Bst. a AwG oder Allianzname | E | A | E | E | A | A | A | E | E | A | A |  |
+| Vorname(n), Bst. b | E | A | E | E | A | A | A | E | E | A | A |  |
+| Geschlecht, Bst. c | E | A | E | E | A | A | A | E | E | A | A |  |
+| Geburtsdatum, Bst. d | E | A | E | E | A | A | A | E | E | A | A |  |
+| Heimatort, Bst. e | E | A | E | E | A | A | A | E | E | A | A |  |
+| Nationalität, Bst. f | E | A | E | E | A | A | A | E | E | A | A | E |
+| Grösse, Bst. g | E | A | E | E | A | A | A | E | E | A | A |  |
+| Unterschrift, Bst. h | E | A | E | E | A | A | A | E | E | A | A |  |
+| Fotografie, Bst. i / digitalisierte Fotografie, Art. 14*a* Abs. 1 Bst. b VAwG | E | A | E | E | A | A | A | E | E | A | A | E |
+| Fingerabdrücke, Art. 14*a* Abs. 1 Bst. c VAwG | E | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> |  | A<sup>1</sup> | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> | A<sup>1</sup> |  |  |
+| Ausstellende Behörde, Bst. j AwG | E | A | E | E | A | A | A | E | E | A | A |  |
+| Datum der Ausstellung, Bst. k | E | A | E | E | A | A | A | E | E | A | A | E |
+| Datum Gültigkeitsablauf, Bst. l | E | A | E | E | A | A | A | E | E | A | A | E |
+| Ausweisnummer, Bst. m | E | A | E | E | A | A | A | E | E | A | A | E |
+| Ausweisart, Bst. m | E | A | E | E | A | A | A | E | E | A | A |  |
+| <sup>1</sup> Nur Vergleich, keine Anzeige auf dem Bildschirm und kein Datenexport möglich. |  |  |  |  |  |  |  |  |  |  |  |  |
+| Maschinenlesbare Zone,<br>Art. 2 Abs. 2 AwG | E | A | E | E | A | A | A | E | E | A | A | E |
+| Einschränkung Geltungsbereich, Abs. 3 | E | A | E | E | A | A | A | E | E | A | A |  |
+| Von der Antragstellerin / vom Antragsteller verlangte Eintragungen, Abs. 4 | E | A | E | E | A | A | A | E | E | A | A |  |
+| Gesetzliche Vertretung <br>von Minderjährigen, Abs. 5 | E | A | E | E | A | A | A | E | E | A | A |  |
+| II. Zusatzdaten in Datenbank |  |  |  |  |  |  |  |  |  |  |  |  |
+| Antragstellende Behörde, <br>Art. 11 Abs. 1 Bst. a AwG | E | A | E | E | A | A | A | E | E | A | A |  |
+| Antragsnummer | E | A | E | E | A | A | A | E | E | A | A |  |
+| Antragsdatum | E | A | E | E | A | A | A | E | E | A | A |  |
+| Geschäftsnummer | E |  | E | E | A |  |  | E | E |  |  |  |
+| Dossiernummer | E |  | E | E | A |  |  | E | E |  |  |  |
+| Antragsart | E |  | E | E | A |  |  | E | E |  |  |  |
+| Antragsgrund | E |  | E | E | A |  |  | E | E |  |  |  |
+| Bemerkungen zum Antrag | E |  | E | E | A |  |  | E | E |  |  |  |
+| Akten zum Antrag | E |  | E | E | A |  |  | E | E |  |  |  |
+| Reiseersatzdokumente | E |  | E |  | A | A | A | A | A | A |  |  |
+| Eingabedatum | E |  | E | E | A |  |  | E | E |  |  |  |
+| Produktionsstätte | E |  | E | E | A |  |  | E | E |  |  | E |
+| Produktionszustand | E | A | E | E | A | A | A | E | E | A | A | E |
+| Versandnummer | E |  | E | E | A |  |  | E | A |  |  | E |
+| Sprachcode | E | A | E | E | A | A | A | E | E | A | A |  |
+| Zustelldatum Produzent | E |  | E | E | A |  |  | E |  |  |  | E |
+| Verrechnungsart | E |  | E | E | A |  |  | E | E |  |  |  |
+| Produktionsbestätigung | E |  | E | E | A |  |  | E |  |  |  | E |
+| Versanddatum | E |  | E | E | A |  |  | E |  |  |  | E |
+| Wohnadresse | E |  | E | E | A |  |  | E | E |  |  |  |
+| Kontaktdaten | E |  | E | E | A |  |  | E | E |  |  |  |
+| Versandadresse | E |  | E | E | A |  |  | E | E |  |  |  |
+| Geburtsort, Art. 11 Abs. 1 Bst. b AwG | E | A | E | E | A | A | A | E | E | A | A |  |
+| Namen und Vornamen der Eltern, <br>Bst. d | E | A | E | E | A | A | A | E | E | A | A |  |
+| AHV-Versichertennummer | A |  |  |  |  |  |  |  |  |  |  |  |
+| Datum der Erst- und der <br>Neuausstellung, Bst. e | E | A | E | E | A | A | A | E | E | A | A |  |
+| Änderungen der im Ausweis<br>aufgeführten Daten | E | A | E | E | A | A | A | E | E | A | A |  |
+| Einträge über Schriftensperre, Bst. f | E |  | E | E | A |  |  | E | A |  |  |  |
+| Ausweishinterlegung | E | A | E | E | A | A | A | E | A | A | A |  |
+| Verweigerung | E | A | E | E | A |  |  | E | A |  |  |  |
+| Verlustanzeige/-revokation | E |  | E | E | A |  |  | E | A |  | E |  |
+| Entzug | E | A | E | E | A | A | A | E | A | A | A |  |
+| Schutzmassnahmen für Minderjährige/<br>Entmündigte, Bst. g | E |  | E | E | A |  |  | E | A |  |  |  |
+| Unterschrift/en der gesetzlichen <br>Vertretung bei Ausweisen <br>für Minderjährige, Bst. h | E |  | E | E | A |  |  | E | E |  |  |  |
+| Verlust und Widerruf des Bürgerrechts, Bst. i | E |  | E | E | A |  |  | E | A |  |  |  |
+| Besonderheiten diplomatische <br>und konsularische Ausweise, Bst. j <br>(besonderes Feld) | A |  |  | E |  |  |  |  |  |  |  |  |
+| Ausweiszustand | E | A | E | E | A | A | A | E | A | A | A |  |
 
 Abkürzungen:
 
@@ -798,9 +798,11 @@ EDA Ext AsB: EDA-externe ausstellende Behörde für Ausweise, provisorische Päs
 
 EDA Int AsB: EDA-interne ausstellende Behörde für biometrische Diplomaten- und Dienstpässe und provisorische Pässe <br>(Art. 12 Abs. 1 Bst. b AwG)
 
-EDA Int Red: EDA-interne Behörde zur Ausstellung von Reiseersatz dokumenten
+EDA Int Red: EDA-interne Behörde zur Ausstellung von <br>Reiseersatzdokumenten
 
 GWK: Grenzwachtkorps (Art. 12 Abs. 2 Bst. c AwG)
+
+NDB: Nachrichtendienst des Bundes (Art. 12 Abs. 2 Bst. g AwG)
 
 Kant. AsB: kantonale ausstellende Behörde (Art. 12 Abs. 1 Bst. b AwG)
 
@@ -943,7 +945,7 @@ Anhang 3
 [^78]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
 [^79]: Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
 [^80]: Eingefügt durch Ziff. I der V vom 17. März 2006 (AS 2006 2611). Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
-[^81]: [AS 1959 581, 1969 77 Ziff. II Bst. C Ziff. 1]
+[^81]: [AS 1959 581; 1969 77 Ziff. II Bst. C Ziff. 1]
 [^82]: [AS 1994 1412]
 [^83]: Die Änderungen können unter AS 2002 3151 konsultiert werden.
 [^84]: Eingefügt durch Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 455).
