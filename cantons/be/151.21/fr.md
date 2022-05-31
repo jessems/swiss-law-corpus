@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.21"
 title: "Gesetz über den Grossen Rat"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/128785/fr"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/218971/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22934"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur le Grand Conseil (LGC)
-du 04.06.2013 (état au 01.01.2014)
+du 04.06.2013 (état au 01.06.2022)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 74 à 83 de la Constitution du canton de Berne 1) et vu
@@ -170,7 +170,7 @@ Les séances plénières sont en principe publiques.
 
 Le Grand Conseil prend les dispositions nécessaires pour protéger les droits
 de la personnalité de tiers. Pour assurer la défense d’intérêts publics importants ou la protection de la personnalité, il peut décider à la majorité des deux
-tiers des votants de traiter une affaire à huis clos. La délibération de la proposition de traitement à huis clos a lieu elle aussi à huis clos.
+tiers des votants de traiter une affaire à huis clos. La délibération de la proposi tion de traitement à huis clos a lieu elle aussi à huis clos.
 3
 
 Pour assurer la protection de la personnalité, les recours en grâce non anonymisés sont traités à huis clos.
@@ -505,9 +505,9 @@ francophone du cercle électoral de Bienne-Seeland dans les affaires qui les
 concernent spécifiquement.
 3
 
-Elle a le droit de demander le vote séparé au sujet des affaires qui concernent
-spécifiquement le Jura bernois ou la population francophone du cercle électoral
-de Bienne-Seeland.
+Elle a le droit de demander le vote séparé au sujet des affaires qui
+concernent spécifiquement le Jura bernois ou la population francophone du
+cercle électoral de Bienne-Seeland.
 
 3.7 Groupes
 Art. 32
@@ -1138,7 +1138,7 @@ analogie aux organes du Grand Conseil, sauf disposition contraire de la législa
 Art. 72
 Ambiguïté
 1
-En cas d’ambiguïté, le président ou la présidente propose la manière de pro céder et met cette proposition aux voix.
+En cas d’ambiguïté, le président ou la présidente propose la manière de procéder et met cette proposition aux voix.
 2
 
 Les délibérations peuvent être interrompues le temps de régler les questions
@@ -1203,6 +1203,77 @@ Aucun membre du Grand Conseil ne peut être tenu de participer à un vote.
 
 151.21
 
+Art. 77a * Vote à distance en situation de crise
+1
+Le Bureau du Grand Conseil est seul compétent pour décider à la majorité
+des deux tiers des votants et votantes d’autoriser les membres du Grand
+Conseil à voter à distance lors des sessions, si les conditions suivantes sont
+réunies:
+a
+b
+
+une situation de crise se présente;
+la représentativité des groupes ou des cercles électoraux au sein du
+Grand Conseil est fortement menacée par cette situation.
+2
+La décision au sens de l’alinéa 1
+a
+b
+
+justifie en quoi il s’agit d’une situation de crise (al.1, lit. a);
+fixe les critères déterminant une forte menace pesant sur la représentativité des groupes ou des cercles électoraux (al. 1, lit. b);
+c
+fixe de manière exhaustive les exigences techniques relatives au vote à
+distance.
+3
+Les membres du Grand Conseil votant à distance
+a
+b
+
+sont considérés comme présents au vote au sens de l'article 76;
+touchent des indemnités comme d’ordinaire.
+4
+La décision au sens de l’alinéa 1
+a
+b
+
+est applicable immédiatement;
+vaut pour deux sessions consécutives au maximum.
+
+Art. 77b * Décision par voie de circulation en situation de crise
+1
+Le Bureau du Grand Conseil est seul compétent pour décider à la majorité
+des deux tiers des votants et votantes qu’une affaire de la session peut faire
+l’objet d’un vote par voie de circulation si les conditions suivantes sont réunies:
+a
+b
+
+une situation de crise se présente;
+la validité des délibérations et des décisions du Grand Conseil (art. 76)
+est fortement menacée par cette situation;
+c
+le Grand Conseil doit d’urgence statuer sur l’affaire;
+d
+l’affaire se prête à une décision par voie de circulation.
+2
+La décision au sens de l’alinéa 1
+a
+b
+
+justifie les critères fixés à l'alinéa 1;
+fixe de manière exhaustive les exigences techniques relatives au vote.
+3
+Les membres prenant part à un vote par voie de circulation
+a
+b
+
+sont considérés comme présents au vote au sens de l’article 76;
+touchent des indemnités comme d’ordinaire.
+
+151.21
+
+24
+
 Art. 78
 Majorité
 1
@@ -1234,7 +1305,7 @@ Le Grand Conseil procède aux élections que lui délèguent la Constitution et 
 loi.
 2
 
-Sont élues les personnes qui recueillent plus de la moitié des suffrages valables (majorité absolue).
+Sont élues les personnes qui recueillent plus de la moitié des suffrages va lables (majorité absolue).
 3
 
 Lorsque le nombre de candidats et candidates ayant obtenu la majorité absolue dépasse celui des sièges à pourvoir, sont élus ceux et celles qui ont obtenu
@@ -1256,9 +1327,9 @@ les répétitions sont biffées.
 Lorsque le nombre de bulletins rentrés dépasse celui des bulletins distribués,
 le scrutin est invalidé et doit être répété.
 
-151.21
+25
 
-24
+151.21
 
 5
 
@@ -1291,8 +1362,8 @@ Dans ces cas, l’article 84, alinéa 2, lettres b et c s’applique par analogi
 vote.
 5
 
-Lorsque le bulletin comporte plus de noms que de sièges à pourvoir, les noms
-surnuméraires sont biffés à partir du bas de la liste.
+Lorsque le bulletin comporte plus de noms que de sièges à pourvoir, les
+noms surnuméraires sont biffés à partir du bas de la liste.
 6
 
 Les bulletins blancs et les bulletins nuls ne sont pas pris en compte dans le
@@ -1314,15 +1385,16 @@ Vote par assis et levé
 1
 Dans les cas ne suscitant aucune contestation, l’élection peut avoir lieu par
 assis et levé, sur proposition du Bureau.
+
+151.21
+
+26
+
 2
 
 L’élection a quand même lieu à bulletin secret si un député ou une députée le
 demande.
-
-25
 3
-
-151.21
 
 Celui ou celle qui vote pour un candidat ou une candidate se lève.
 
@@ -1343,7 +1415,7 @@ d
 Une liste des candidats et candidates sortants, par ordre alphabétique,
 tient lieu de bulletin.
 Les membres du Grand Conseil peuvent biffer les noms de certains candidats et candidates. Les noms ajoutés ne sont pas pris en compte.
-Les bulletins sur lesquels tous les noms ont été biffés ou qui ne com portent que des noms ajoutés entrent dans le calcul de la majorité absolue.
+Les bulletins sur lesquels tous les noms ont été biffés ou qui ne comportent que des noms ajoutés entrent dans le calcul de la majorité absolue.
 Les candidats et candidates qui n’obtiennent pas la majorité absolue
 peuvent se présenter à l’élection au sens de l’article 85.
 
@@ -1359,7 +1431,6 @@ c
 d
 e
 f
-g
 
 Lorsque le nombre de candidats et candidates dépasse celui des sièges à
 pourvoir, le bulletin comporte autant de lignes vierges que de sièges à
@@ -1374,18 +1445,21 @@ Les bulletins blancs et les bulletins nuls ne sont pas pris en compte dans
 le calcul de la majorité absolue.
 Les candidats et candidates qui obtiennent moins de dix voix à partir du
 troisième tour de scrutin sont éliminés.
+
+27
+
+151.21
+
+g
+
 A partir du quatrième tour restent en lice les candidats ou candidates
 ayant obtenu le plus de voix, leur nombre étant égal au double au plus de
 celui des postes à pourvoir. Si pour le dernier poste, il y a égalité de suffrages entre plusieurs candidats ou candidates, tous restent en lice.
-
-151.21
-h
-
-26
-
 Si à l’issue du cinquième tour, aucun candidat ni aucune candidate n’est
 élue, la procédure est suspendue. Le Bureau fixe la date du prochain
 scrutin.
+
+h
 
 Art. 86
 Droit supplétif
@@ -1423,7 +1497,11 @@ Le Grand Conseil adopte les messages accompagnant les objets soumis à la
 votation populaire.
 2
 
-Il peut déléguer cette compétence à un de ses organes. Ce dernier est habilité à édicter des dispositions sur la forme des messages, la procédure d’élaboration et les compétences.
+Il peut déléguer cette compétence à un de ses organes. Ce dernier est habilité à édicter des dispositions sur la forme des messages, la procédure d’élabo ration et les compétences.
+
+151.21
+
+28
 
 10 Ressources financières du Grand Conseil
 Art. 89
@@ -1433,10 +1511,6 @@ Le Grand Conseil dispose de ses propres ressources inscrites au budget cantonal 
 2
 
 Il tient un compte spécial.
-
-27
-
-151.21
 
 Art. 90
 Subvention à la Députation et aux groupes
@@ -1483,6 +1557,11 @@ Les Services parlementaires sont placés sous la surveillance du Bureau.
 
 Le secrétaire général ou la secrétaire générale du Grand Conseil est élue par
 le Grand Conseil sur proposition du Bureau. Il ou elle dirige les Services parlementaires.
+
+29
+
+151.21
+
 Art. 93
 Finances et personnel
 1
@@ -1494,11 +1573,6 @@ compte spécial du Grand Conseil.
 
 Le personnel des Services parlementaires est soumis à la législation cantonale sur le personnel, sauf disposition contraire de la législation sur le Grand
 Conseil.
-
-151.21
-
-28
-
 3
 
 Le Bureau crée les postes nécessaires à l’accomplissement des tâches des
@@ -1533,6 +1607,11 @@ Art. 96
 Administration cantonale
 1
 Le Grand Conseil, ses organes et les Services parlementaires par eux mandatés peuvent recourir aux services de l’administration cantonale pour accomplir leurs tâches.
+
+151.21
+
+30
+
 2
 
 En cas de désaccord, le Bureau tranche après avoir entendu le Conseil-exécutif.
@@ -1550,11 +1629,7 @@ Les prestations fournies par les Services parlementaires au Grand Conseil et
 Les prestations fournies par la Chancellerie d’Etat et, le cas échéant, d’autres
 services de l’administration cantonale au Grand Conseil et à ses organes font
 l’objet d’une convention passée entre le Bureau et le Conseil-exécutif.
-
-29
 3
-
-151.21
 
 Les frais et les prestations ne sont pas facturés.
 
@@ -1587,6 +1662,14 @@ modifications à la commission compétente.
 Elle procède aux rectifications conformément aux dispositions de la loi du 18
 janvier 1993 sur les publications officielles (LPO)1).
 
+1)
+
+RSB 103.1
+
+31
+
+151.21
+
 12 Commission d’enquête parlementaire
 Art. 100
 Attributions, institution et organisation
@@ -1608,15 +1691,6 @@ la présidente.
 
 La commission d’enquête parlementaire établit les faits et réunit des moyens
 d’appréciation. Elle présente un rapport et une proposition au Grand Conseil.
-
-1)
-
-RSB 103.1
-
-151.21
-
-30
-
 Art. 101
 Procédure
 1
@@ -1625,7 +1699,7 @@ de fonction.
 2
 
 Les dispositions de la LPJA, du CPC et du Code de procédure pénale suisse
-du 5 octobre 2007 (Code de procédure pénale, CPP) 1) sont applicables par
+du 5 octobre 2007 (Code de procédure pénale, CPP) 2) sont applicables par
 analogie à la constatation des faits et à l’administration des preuves.
 3
 
@@ -1637,17 +1711,24 @@ Droit à l’information et secret de fonction
 La commission d’enquête parlementaire dispose du même droit à l’information que les commissions de surveillance.
 2
 
-Elle est en outre habilitée à
-
 a
+b
+c
+2)
 
+Elle est en outre habilitée à
 exiger la production de tous les dossiers nécessaires à l’accomplissement
 de son mandat;
-b
 entendre comme témoins des personnes au service du canton;
-c
 interroger des personnes appelées à donner des renseignements;
+RS 312.0
+
+151.21
+
+32
+
 d
+
 exiger de personnes et de services officiels hors de l’administration cantonale des renseignements écrits ou oraux et la production de documents,
 le droit de refuser de collaborer au sens des articles 160 ss CPC étant applicable;
 e
@@ -1660,15 +1741,6 @@ Les personnes au service du canton (art. 45) sont tenues de témoigner de vant l
 
 Elles sont tenues au secret de fonction au sujet des faits portés à leur
 connaissance dans le cadre des investigations. Ces faits doivent être tenus secrets même après la fin des investigations ou des rapports de service.
-
-1)
-
-RS 312.0
-
-31
-
-151.21
-
 Art. 103
 Droits des personnes concernées
 1
@@ -1697,7 +1769,12 @@ Droits du Conseil-exécutif, de la Direction de la magistrature et
 d’autres organisations chargées de tâches publiques
 1
 Le Conseil-exécutif a également le droit d’assister à l’administration des
-preuves au sens de l’article 102, alinéa 2, lettres b à f et de poser des questions complémentaires, ainsi que de consulter les dossiers, expertises, rapports et procès-verbaux d’audition de la commission d’enquête.
+preuves au sens de l’article 102, alinéa 2, lettres b à f et de poser des ques tions complémentaires, ainsi que de consulter les dossiers, expertises, rapports et procès-verbaux d’audition de la commission d’enquête.
+
+33
+
+151.21
+
 2
 
 La commission d’enquête parlementaire peut restreindre ce droit ou le refuser
@@ -1719,11 +1796,6 @@ l’alinéa 1.
 
 Les présentes dispositions sont applicables par analogie à la Direction de la
 magistrature.
-
-151.21
-
-32
-
 Art. 105
 Publication
 1
@@ -1751,6 +1823,11 @@ Dispositions transitoires
 1
 Les finances du Secrétariat du parlement sont gérées par compte spécial du
 Grand Conseil du 1er janvier au 31 mai 2014.
+
+151.21
+
+34
+
 2
 
 Le Bureau selon l’ancien droit prend les décisions nécessaires à la mise en
@@ -1763,10 +1840,8 @@ Les actes législatifs suivants sont modifiés:
 2.
 3.
 4.
-1)
-2)
-3)
-4)
+5.
+6.
 
 Loi du 13 septembre 2004 sur le statut particulier du Jura bernois et sur la
 minorité francophone du district bilingue de Bienne (Loi sur le statut particulier, LStP)1):
@@ -1774,23 +1849,10 @@ Loi du 2 novembre 1993 sur l’information du public (Loi sur l’information;
 LIn)2):
 Loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (Loi d’organisation, LOCA)3):
 Loi du 16 septembre 2004 sur le personnel (LPers)4):
-RSB 102.1
-RSB 107.1
-RSB 152.01
-RSB 153.01
-
-33
-
-151.21
-
-5.
-
 Loi du 26 mars 2002 sur le pilotage des finances et des prestations
-(LFP)1):
+(LFP)5):
 Loi cantonale du 1er décembre 1999 sur le Contrôle des finances
-(LCCF)2):
-
-6.
+(LCCF)6):
 
 Art. 109
 Abrogation d’un acte législatif
@@ -1808,7 +1870,15 @@ Berne, le 4 juin 2013
 
 1)
 2)
+3)
+4)
+5)
+6)
 
+RSB 102.1
+RSB 107.1
+RSB 152.01
+RSB 153.01
 RSB 620.0
 622.1
 
@@ -1816,16 +1886,20 @@ Au nom du Grand Conseil,
 le président: Antener
 le chancelier: Auer
 
-151.21
+35
 
-34
+151.21
 
 Tableau des modifications par date de décision
 Décision
 04.06.2013
+29.11.2021
+29.11.2021
 
 Entrée en vigueur
 01.01.2014
+01.06.2022
+01.06.2022
 
 Elément
 
@@ -1834,14 +1908,20 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 77a
+Art. 77b
 
 première version
+introduit
+introduit
 
 13-86
-
-35
+22-041
+22-041
 
 151.21
+
+36
 
 Tableau des modifications par disposition
 Elément
@@ -1849,16 +1929,26 @@ Elément
 Décision
 
 Texte législatif
+Art. 77a
+Art. 77b
 
 04.06.2013
+29.11.2021
+29.11.2021
 
 Entrée en vigueur
 01.01.2014
+01.06.2022
+01.06.2022
 
 Modification
 
 Référence ROB
 
 première version
+introduit
+introduit
 
 13-86
+22-041
+22-041
