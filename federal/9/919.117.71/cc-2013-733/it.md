@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/733"
 title: "Ordinanza del 23 ottobre 2013 sui sistemi d'informazione nel campo dell'agricoltura (OSIAgr)"
 short: "OSIAgr"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/733/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2013-733-20220101-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/733/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2013-733-20220601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sui sistemi d’informazione nel campo dell’agricoltura
 
 (OSIAgr)
 
-del 23 ottobre 2013 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 23 ottobre 2013 (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -103,7 +103,10 @@ I dati di cui all’articolo 2 possono essere comunicati ai servizi di seguito e
 
 ###### Art. 5a[^5] Collegamento con altri sistemi d’informazione
 
-Il sistema d’informazione sugli antibiotici nella medicina veterinaria secondo l’ordinanza del 31 ottobre 2018[^6] concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria può accedere ai dati sulle aziende e sugli animali contenuti in AGIS.
+I seguenti sistemi d’informazione possono accedere ai dati sulle aziende e sugli animali contenuti in AGIS:
+
+- a. il sistema d’informazione sugli antibiotici nella medicina veterinaria secondo l’ordinanza del 31 ottobre 2018[^6] concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria;
+- b. i sistemi d’informazione per i dati del servizio veterinario pubblico raccolti nell’ambito dell’esecuzione (ASAN), per i risultati di controlli e analisi (ARES) e sui risultati del controllo degli animali da macello e del controllo delle carni (Fleko) secondo l’ordinanza del 27 aprile 2022[^7] concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare (O-SIFA).
 
 # Sezione 3: Sistema d’informazione per i dati sui controlli
 
@@ -115,16 +118,16 @@ Il sistema d’informazione per i dati sui controlli (Acontrol) contiene i segue
 - b. i dati strutturali di cui all’allegato 1 numero 2;
 - c. i dati sulla notifica per tipi di pagamenti diretti di cui all’allegato 1 numero 3.1;
 - d. i dati di base relativi ai controlli e i risultati dei controlli di cui all’allegato 2 numeri 1 e 2;
-- e.[^7] le informazioni sulle misure amministrative e sulle procedure penali di cui all’allegato 2 numero 3;
-- f.[^8] ...
+- e.[^8] le informazioni sulle misure amministrative e sulle procedure penali di cui all’allegato 2 numero 3;
+- f.[^9] ...
 
 ###### Art. 7 Acquisizione dei dati
 
-<sup>1</sup> I Cantoni rilevano i dati di cui all’articolo 6 lettere d ed e sulla base dei controlli svolti.[^9]
+<sup>1</sup> I Cantoni rilevano i dati di cui all’articolo 6 lettere d ed e sulla base dei controlli svolti.[^10]
 
 <sup>2</sup> Essi registrano i dati in Acontrol direttamente o trasferendoli dal proprio sistema informatico.
 
-<sup>3</sup> Essi possono delegare l’acquisizione dei dati ai servizi ai quali hanno affidato lo svolgimento dei controlli secondo l’articolo 7 dell’ordinanza del 31 ottobre 2018[^10] sul coordinamento dei controlli delle aziende agricole (OCoC).[^11]
+<sup>3</sup> Essi possono delegare l’acquisizione dei dati ai servizi ai quali hanno affidato lo svolgimento dei controlli secondo l’articolo 7 dell’ordinanza del 31 ottobre 2018[^11] sul coordinamento dei controlli delle aziende agricole (OCoC).[^12]
 
 ###### Art. 8 Termini per la registrazione dei dati
 
@@ -137,13 +140,17 @@ I Cantoni registrano i dati entro i seguenti termini:
   - 1. in caso di rilevanti o gravi lacune: entro 5 giorni lavorativi dal controllo,
   - 2. in assenza di lacune o con lievi lacune: entro un mese dal controllo;
 - b. dati di cui all’articolo 6 lettera d nei settori dell’ambiente, dei pagamenti diretti e di altri contributi: entro un mese dal controllo;
-- c.[^12] dati di cui all’articolo 6 lettera e: entro un mese dalla loro disponibilità.
+- c.[^13] dati di cui all’articolo 6 lettera e: entro un mese dalla loro disponibilità.
 
-<sup>2</sup> Essi completano tutti i dati di un anno civile di cui all’articolo 6 lettere d ed e entro il 31 gennaio dell’anno seguente.[^13]
+<sup>2</sup> Essi completano tutti i dati di un anno civile di cui all’articolo 6 lettere d ed e entro il 31 gennaio dell’anno seguente.[^14]
 
-###### Art. 9 Collegamento ad altri sistemi d’informazione
+###### Art. 9[^15] Collegamento ad altri sistemi d’informazione
 
-I dati di cui all’articolo 6 lettere a–c possono essere acquisiti da AGIS.
+<sup>1</sup> Acontrol può accedere ai dati di AGIS di cui all’articolo 6 lettere a–c.
+
+<sup>2</sup> Esso può accedere ai dati contenuti nei sistemi d’informazione ASAN, ARES e Fleko secondo l’O-SIFA[^16].
+
+<sup>3</sup> I sistemi d’informazione ASAN, ARES e Fleko possono accedere ai dati di Acontrol.
 
 # Sezione 4: Sistema d’informazione geografica
 
@@ -169,11 +176,13 @@ Il sistema d’informazione geografica (SIG) contiene i seguenti geodati:
 
 <sup>2</sup> Essi forniscono i geodati definitivi all’UFAG entro il 31 dicembre dell’anno di contribuzione.
 
-<sup>3</sup> La trasmissione dei dati avviene secondo i modelli di geodati validi e le prescrizioni tecniche dell’UFAG.[^14]
+<sup>3</sup> La trasmissione dei dati avviene secondo i modelli di geodati validi e le prescrizioni tecniche dell’UFAG.[^17]
 
 ###### Art. 13 Collegamento ad altri sistemi d’informazione
 
-I dati nel SIG dell’UFAG possono essere collegati con i dati di cui all’allegato 1 numeri 1 e 2.
+<sup>1</sup> I dati nel SIG dell’UFAG possono essere collegati con i dati di cui all’allegato 1 numeri 1 e 2.
+
+<sup>2</sup> I sistemi d’informazione ASAN, ARES e Fleko possono accedere ai dati di GIS secondo l’O-SIFA[^18].[^19]
 
 # Sezione 5: Sistema d’informazione centrale sui trasferimenti di sostanze nutritive
 
@@ -184,7 +193,7 @@ Il sistema d’informazione centrale sui trasferimenti di sostanze nutritive (HO
 - a. le informazioni sul gestore e quelle sull’azienda di cui all’allegato 1 numeri 1.1 e 1.2;
 - b. i contratti sui trasferimenti di sostanze nutritive tra le aziende;
 - c. i dati sui prodotti e sui quantitativi di sostanze nutritive trasferiti;
-- d.[^15] l’indicazione se esiste un accordo tra un Cantone e un gestore per l’utilizzo di alimenti per animali a tenore ridotto di azoto e fosforo.
+- d.[^20] l’indicazione se esiste un accordo tra un Cantone e un gestore per l’utilizzo di alimenti per animali a tenore ridotto di azoto e fosforo.
 
 ###### Art. 15 Trattamento dei dati
 
@@ -220,26 +229,26 @@ EMapis contiene:
 
 Per la verifica dei dati di cui all’articolo 17 capoverso 2 lettere a e b possono essere utilizzati dati provenienti da AGIS.
 
-###### Art. 20[^16] Portale Internet Agate
+###### Art. 20[^21] Portale Internet Agate
 
 L’UFAG gestisce il portale Internet Agate. Questo mette a disposizione dei suoi utenti un accesso centralizzato ai sistemi d’informazione di diritto pubblico per l’amministrazione dei dati agricoli, al settore veterinario e a garanzia della sicurezza alimentare (sistemi collegati).
 
-###### Art. 20a[^17] Sistema di gestione delle identità del portale Internet Agate
+###### Art. 20a[^22] Sistema di gestione delle identità del portale Internet Agate
 
-<sup>1</sup> Il sistema di gestione delle identità (sistema IAM[^18]) del portale Internet Agate effettua l’autenticazione e l’autorizzazione preliminare di persone, macchine e sistemi per il portale Internet Agate e per i sistemi collegati.
+<sup>1</sup> Il sistema di gestione delle identità (sistema IAM[^23]) del portale Internet Agate effettua l’autenticazione e l’autorizzazione preliminare di persone, macchine e sistemi per il portale Internet Agate e per i sistemi collegati.
 
 <sup>2</sup>
 
 Esso tratta i dati delle seguenti persone:
 
-- a. gestori ai sensi dell’ordinanza del 7 dicembre 1998[^19] sulla terminologia agricola;
-- b. detentori di animali ai sensi dell’ordinanza del 27 giugno 1995[^20] sulle epizoozie;
+- a. gestori ai sensi dell’ordinanza del 7 dicembre 1998[^24] sulla terminologia agricola;
+- b. detentori di animali ai sensi dell’ordinanza del 27 giugno 1995[^25] sulle epizoozie;
 - c. proprietari di equidi ai sensi dell’ordinanza sulle epizoozie;
 - d. persone, oltre a quelle di cui alle lettere a–c, assoggettate all’obbligo di notifica nei settori dell’amministrazione dei dati agricoli e della sicurezza alimentare;
 - e. collaboratori dell’amministrazione pubblica nonché persone, imprese od organizzazioni che operano su mandato di diritto pubblico;
 - f. altre persone, segnatamente consulenti, che su mandato delle persone di cui alle lettere a–c sono autorizzate ad accedere a determinati settori.
 
-<sup>3</sup> Il trattamento dei dati è retto dall’ordinanza del 19 ottobre 2016[^21] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione ed è limitato agli attributi dell’utente secondo l’allegato 4.
+<sup>3</sup> Il trattamento dei dati è retto dall’ordinanza del 19 ottobre 2016[^26] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione ed è limitato agli attributi dell’utente secondo l’allegato 4.
 
 <sup>4</sup>
 
@@ -250,13 +259,13 @@ L’UFAG, su richiesta, può autorizzare il gestore di un sistema d’informazio
 
 <sup>5</sup> Per sistemi d’informazione esterni nel sistema IAM sono registrati nuovi utenti se sono necessari alla sua gestione tecnica.
 
-###### Art. 21[^22] Acquisizione dei dati per il sistema IAM del portale Internet Agate
+###### Art. 21[^27] Acquisizione dei dati per il sistema IAM del portale Internet Agate
 
 <sup>1</sup> Il sistema IAM acquisisce i dati delle persone di cui all’articolo 20*a* capoverso 2 lettere a e b da AGIS.
 
 <sup>2</sup> L’UFAG rileva i dati di altre persone. Questi dati possono essere registrati direttamente dalle persone interessate o possono essere forniti all’UFAG dai responsabili di un sistema collegato.
 
-###### Art. 22[^23] Trasmissione di dati dal sistema IAM del portale Internet Agate
+###### Art. 22[^28] Trasmissione di dati dal sistema IAM del portale Internet Agate
 
 <sup>1</sup> L’UFAG può trasmettere dati personali dal sistema IAM del portale Internet Agate alle competenti autorità cantonali, se ciò permette di sostenere l’esecuzione.
 
@@ -264,7 +273,7 @@ L’UFAG, su richiesta, può autorizzare il gestore di un sistema d’informazio
 
 <sup>3</sup> Può trasmettere dati personali dal sistema IAM a un sistema d’informazione esterno ai sensi dell’articolo 20*a* capoverso 4, a condizione che la persona interessata abbia dato il suo consenso.
 
-###### Art. 22a[^24]
+###### Art. 22a[^29]
 
 ###### Art. 23 Sistema di supporto decisionale
 
@@ -305,32 +314,32 @@ L’UFAG emana, d’intesa con gli uffici federali coinvolti, istruzioni su:
 
 <sup>1</sup> La Confederazione sviluppa, in collaborazione con i Cantoni, i sistemi d’informazione di cui all’articolo 1 e ne assume la responsabilità dal profilo tecnico.
 
-<sup>2</sup> Il fornitore di prestazioni informatiche del Dipartimento federale dell’economia, della formazione e della ricerca, l’Ufficio federale dell’informatica e delle telecomunicazioni e l’Ufficio federale di topografia prestano assistenza tecnica all’UFAG e all’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) nello sviluppo dei sistemi. Essi mettono a disposizione le necessarie infrastrutture e sono responsabili del funzionamento sicuro dei sistemi d’informazione e del Servizio di calcolo dei contributi (SCC) di cui all’articolo 114 dell’ordinanza del 23 ottobre 2013[^25] sui pagamenti diretti (OPD).
+<sup>2</sup> Il fornitore di prestazioni informatiche del Dipartimento federale dell’economia, della formazione e della ricerca, l’Ufficio federale dell’informatica e delle telecomunicazioni e l’Ufficio federale di topografia prestano assistenza tecnica all’UFAG e all’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) nello sviluppo dei sistemi. Essi mettono a disposizione le necessarie infrastrutture e sono responsabili del funzionamento sicuro dei sistemi d’informazione e del Servizio di calcolo dei contributi (SCC) di cui all’articolo 114 dell’ordinanza del 23 ottobre 2013[^30] sui pagamenti diretti (OPD).
 
 ###### Art. 27 Pubblicazione di dati
 
 <sup>1</sup> L’UFAG può rendere accessibili al pubblico o comunicare dati anonimizzati.
 
-<sup>2</sup> A scopo di ricerca e studio nonché di monitoraggio e valutazione secondo l’articolo 185 capoversi 1<sup>bis</sup> e 1<sup>ter</sup> LAgr, l’UFAG può comunicare i dati di cui agli articoli 2, 6 lettere a–d, 10 e 14 della presente ordinanza alle scuole universitarie sul territorio nazionale e ai rispettivi istituti di ricerca. La comunicazione a terzi è possibile se questi operano su mandato dell’UFAG.[^26]
+<sup>2</sup> A scopo di ricerca e studio nonché di monitoraggio e valutazione secondo l’articolo 185 capoversi 1<sup>bis</sup> e 1<sup>ter</sup> LAgr, l’UFAG può comunicare i dati di cui agli articoli 2, 6 lettere a–d, 10 e 14 della presente ordinanza alle scuole universitarie sul territorio nazionale e ai rispettivi istituti di ricerca. La comunicazione a terzi è possibile se questi operano su mandato dell’UFAG.[^31]
 
-<sup>3</sup> ...[^27]
+<sup>3</sup> ...[^32]
 
-<sup>4</sup> ...[^28]
+<sup>4</sup> ...[^33]
 
 <sup>5</sup> L’UFAG e l’USAV possono, con il consenso del gestore, mettere a disposizione per controlli di diritto privato i dati aziendali e strutturali di cui all’allegato 1 numeri 1 e 2, i dati sui controlli di cui all’allegato 2 numeri 2.1, 2.2 e 2.4 e i geodati di cui all’allegato 3.
 
-<sup>6</sup> Le autorità che nell’ambito dei loro compiti legali trattano dati provenienti dai sistemi d’informazione nel campo dell’agricoltura di cui all’articolo 1 capoverso 1 lettere a–d possono rendere accessibili o comunicare dati non particolarmente degni di protezione solo se previsto dal diritto federale o da un accordo internazionale.[^29]
+<sup>6</sup> Le autorità che nell’ambito dei loro compiti legali trattano dati provenienti dai sistemi d’informazione nel campo dell’agricoltura di cui all’articolo 1 capoverso 1 lettere a–d possono rendere accessibili o comunicare dati non particolarmente degni di protezione solo se previsto dal diritto federale o da un accordo internazionale.[^34]
 
-<sup>7</sup> Per la pubblicazione dei dati sui controlli di cui all’articolo 6 lettera d provenienti dai settori della sicurezza alimentare, della salute degli animali e della protezione degli animali, di competenza dell’USAV, si applicano gli articoli 22–24 dell’ordinanza del 6 giugno 2014[^30] concernente i sistemi d’informazione per il servizio veterinario pubblico.[^31]
+<sup>7</sup> Per la pubblicazione dei dati sui controlli di cui all’articolo 6 lettera d provenienti dai settori della sicurezza alimentare, della salute degli animali e della protezione degli animali, di competenza dell’USAV, si applicano le disposizioni di cui alla sezione 3 dell’O-SIFA[^35].[^36]
 
-<sup>8</sup> L’UFAG può rendere opportunamente accessibili l’indirizzo del gestore, i numeri d’identificazione e l’appartenenza territoriale agli enti incaricati dell’esecuzione dell’ordinanza del 25 maggio 2011[^32] sulle designazioni «montagna» e «alpe», in particolare agli enti di certificazione secondo l’ordinanza del 17 giugno 1996[^33] sull’accreditamento e sulla designazione.[^34]
+<sup>8</sup> L’UFAG può rendere opportunamente accessibili l’indirizzo del gestore, i numeri d’identificazione e l’appartenenza territoriale agli enti incaricati dell’esecuzione dell’ordinanza del 25 maggio 2011[^37] sulle designazioni «montagna» e «alpe», in particolare agli enti di certificazione secondo l’ordinanza del 17 giugno 1996[^38] sull’accreditamento e sulla designazione.[^39]
 
 <sup>9</sup>
 
 Su richiesta, può rendere accessibili online a terzi, come indicato di seguito, i dati secondo gli articoli 2, 6 – tranne i dati di cui all’articolo 6 lettera e – nonché 14 se vi è il consenso della persona interessata:
 
 - a. persone, organizzazioni o imprese che sostengono il gestore o il detentore di animali nella creazione di un valore aggiunto per i suoi prodotti;
-- b. gestori di altri sistemi d’informazione non raggiungibili tramite il portale Internet Agate che consentono un accesso elettronico ai propri dati al gestore o al detentore di animali e così facendo gli forniscono un sostegno nella gestione dell’azienda o nella detenzione di animali.[^35]
+- b. gestori di altri sistemi d’informazione non raggiungibili tramite il portale Internet Agate che consentono un accesso elettronico ai propri dati al gestore o al detentore di animali e così facendo gli forniscono un sostegno nella gestione dell’azienda o nella detenzione di animali.[^40]
 
 ###### Art. 28 Conservazione e distruzione dei dati
 
@@ -353,17 +362,17 @@ Essi possono essere conservati al massimo per la durata sottoindicata:
 
 ###### Art. 29 Abrogazione di un altro atto normativo
 
-L’ordinanza del 7 dicembre 1998[^36] sui dati agricoli è abrogata.
+L’ordinanza del 7 dicembre 1998[^41] sui dati agricoli è abrogata.
 
 ###### Art. 30 Modifica di altri atti normativi
 
-...[^37]
+...[^42]
 
 ###### Art. 31 Disposizioni transitorie
 
 <sup>1</sup> Per il 2014 il termine per la fornitura dei dati di cui all’articolo 4 lettera b numero 1 è il 30 settembre 2014.
 
-<sup>2</sup> I dati di cui all’articolo 11 capoversi 2 e 3 devono essere acquisiti dal momento della realizzazione dei modelli di geodati da parte del rispettivo Cantone conformemente all’ordinanza del 21 maggio 2008 (OGI)[^38] sulla geoinformazione, ma al più tardi entro il 1° giugno 2017.
+<sup>2</sup> I dati di cui all’articolo 11 capoversi 2 e 3 devono essere acquisiti dal momento della realizzazione dei modelli di geodati da parte del rispettivo Cantone conformemente all’ordinanza del 21 maggio 2008 (OGI)[^43] sulla geoinformazione, ma al più tardi entro il 1° giugno 2017.
 
 ###### Art. 32 Entrata in vigore
 
@@ -411,7 +420,7 @@ Allegato 1
 
 ## 2.2 Informazioni sugli animali
 
-- 2.2.1 Animali tenuti per categoria di animali (per classe di età o di peso), inclusi api e animali acquatici (effettivo medio ed effettivi del giorno di riferimento secondo l’articolo 108 dell’OPD[^39])
+- 2.2.1 Animali tenuti per categoria di animali (per classe di età o di peso), inclusi api e animali acquatici (effettivo medio ed effettivi del giorno di riferimento secondo l’articolo 108 dell’OPD[^44])
 - 2.2.2 Tipo di detenzione/forma di produzione
 - 2.2.3 Numero e categorie degli animali estivati, durata dell’estivazione
 
@@ -445,7 +454,7 @@ Allegato 2
 
 # Dati sui controlli
 
-## 1 Dati di base del controllo nel campo d’applicazione dell’OCoC[^40] e delle ordinanze di cui all’art. 2 cpv. 4 dell’ordinanza del 16 dicembre 2016[^41] sul piano di controllo nazionale della catena alimentare e degli oggetti d’uso (OPCN)
+## 1 Dati di base del controllo nel campo d’applicazione dell’OCoC[^45] e delle ordinanze di cui all’art. 2 cpv. 4 dell’ordinanza del 16 dicembre 2016[^46] sul piano di controllo nazionale della catena alimentare e degli oggetti d’uso (OPCN)
 
 - 1.1 Identificazione dell’unità aziendale controllata
 - 1.2 Contenuto del controllo (una o più rubriche di controllo)
@@ -460,7 +469,7 @@ Allegato 2
 - 2.1 Lacune riscontrate con descrizione e informazioni complementari (entità/ portata, recidiva e gravità
 - 2.2 Elementi di una rubrica di controllo non controllati e inesatti
 
-## 3 Informazioni concernenti misure amministrative e procedure penali nel campo d’applicazione dell’OCoC e la produzione primaria vegetale secondo l’ordinanza del 23 novembre 2005[^42] concernente la produzione primaria
+## 3 Informazioni concernenti misure amministrative e procedure penali nel campo d’applicazione dell’OCoC e la produzione primaria vegetale secondo l’ordinanza del 23 novembre 2005[^47] concernente la produzione primaria
 
 - 3.1 Misure amministrative generali
 - 3.2 Riduzioni di contributi in franchi o in punti nonché restituzioni di contributi in franchi
@@ -471,9 +480,9 @@ Allegato 3
 
 # Geodati
 
-## 1 Geodati sui limiti delle zone agricole e sulle zone declive secondo l’allegato 1 dell’OGI[^43]
+## 1 Geodati sui limiti delle zone agricole e sulle zone declive secondo l’allegato 1 dell’OGI[^48]
 
-- 1.1 Limiti delle zone agricole di cui all’ordinanza del 7 dicembre 1998[^44] sulle zone agricole (149.1)
+- 1.1 Limiti delle zone agricole di cui all’ordinanza del 7 dicembre 1998[^49] sulle zone agricole (149.1)
 - 1.2 Zone declive (152.1)
 - 1.3 Vigneti in zone declive (152.2)
 
@@ -532,43 +541,48 @@ Allegato 4
 [^2]: RS 431.01
 [^3]: RS 916.40
 [^4]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^5]: Introdotto dall’art. 20 n. 4 dell’O del 31 ott. 2018 concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria, in vigore dal 1° gen. 2019 (RU 2018 4353).
+[^5]: Introdotto dall’art. 20 n. 4 dell’O del 31 ott. 2018 concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria (RU 2018 4353). Nuovo testo giusta l’all. 4 n. II 11 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
 [^6]: RS 812.214.4
-[^7]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6157).
-[^8]: Abrogata dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6157).
-[^9]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6157).
-[^10]: RS 910.15
-[^11]: Nuovo testo giusta l’all. 2 n. 9 dell’O del 31 ott. 2018 sul coordinamento dei controlli delle aziende agricole, in vigore dal 1° gen. 2020 (RU 2018 4171).
-[^12]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6157).
+[^7]: RS 916.408
+[^8]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6157).
+[^9]: Abrogata dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6157).
+[^10]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6157).
+[^11]: RS 910.15
+[^12]: Nuovo testo giusta l’all. 2 n. 9 dell’O del 31 ott. 2018 sul coordinamento dei controlli delle aziende agricole, in vigore dal 1° gen. 2020 (RU 2018 4171).
 [^13]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6157).
-[^14]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4581).
-[^15]: Introdotta dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4279).
-[^16]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4279).
-[^17]: Introdotto dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4279).
-[^18]: IAM = Identity and Access Management
-[^19]: RS 910.91
-[^20]: RS 916.401
-[^21]: RS 172.010.59
-[^22]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4279).
-[^23]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4279).
-[^24]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 6157). Abrogato dal n. I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4279).
-[^25]: RS 910.13
-[^26]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5759).
-[^27]: Abrogato dal n. I dell’O dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5759).
-[^28]: Abrogato dal n. I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4279).
-[^29]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4581).
-[^30]: RS 916.408
-[^31]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6157).
-[^32]: RS 910.19
-[^33]: RS 946.512
-[^34]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6157).
-[^35]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6157).
-[^36]: [RU 1999 540; 2000 1492; 2001 3554; 2003 3687 all. n. II 5, 4963; 2006 897; 2007 141 art. 12, 6443, 2008 3857; 2010 2551, 5885; 2011 5297 all. 2 n. 9, 5453 all. 2 n. II 5; 2012 6859 all. n. 3]
-[^37]: Le mod. possono essere consultate alla RU 2013 4009.
-[^38]: RS 510.620
-[^39]: RS 910.13
-[^40]: RS 910.15
-[^41]: RS 817.032
-[^42]: RS 916.020
+[^14]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6157).
+[^15]: Nuovo testo giusta l’all. 4 n. II 11 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^16]: RS 916.408
+[^17]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4581).
+[^18]: RS 916.408
+[^19]: Introdotto dall’all. 4 n. II 11 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^20]: Introdotta dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4279).
+[^21]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4279).
+[^22]: Introdotto dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4279).
+[^23]: IAM = Identity and Access Management
+[^24]: RS 910.91
+[^25]: RS 916.401
+[^26]: RS 172.010.59
+[^27]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4279).
+[^28]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4279).
+[^29]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 6157). Abrogato dal n. I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4279).
+[^30]: RS 910.13
+[^31]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5759).
+[^32]: Abrogato dal n. I dell’O dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5759).
+[^33]: Abrogato dal n. I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4279).
+[^34]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4581).
+[^35]: RS 916.408
+[^36]: Nuovo testo giusta l’all. 4 n. II 11 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^37]: RS 910.19
+[^38]: RS 946.512
+[^39]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6157).
+[^40]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6157).
+[^41]: [RU 1999 540; 2000 1492; 2001 3554; 2003 3687 all. n. II 5, 4963; 2006 897; 2007 141 art. 12, 6443, 2008 3857; 2010 2551, 5885; 2011 5297 all. 2 n. 9, 5453 all. 2 n. II 5; 2012 6859 all. n. 3]
+[^42]: Le mod. possono essere consultate alla RU 2013 4009.
 [^43]: RS 510.620
-[^44]: RS 912.1
+[^44]: RS 910.13
+[^45]: RS 910.15
+[^46]: RS 817.032
+[^47]: RS 916.020
+[^48]: RS 510.620
+[^49]: RS 912.1
