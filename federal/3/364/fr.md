@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
 title: "Loi du 20 mars 2008 sur l'usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération (Loi sur l'usage de la contrainte, LUsC)"
 short: "LUsC"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-759-20180101-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2008-759-20220601-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Loi <br>sur l’usage de la contrainte et de mesures policières dans les domain
 
 (Loi sur l’usage de la contrainte, LUsC)
 
-du 20 mars 2008 (Etat le 1<sup>er</sup> janvier 2018)
+du 20 mars 2008 (État le 1<sup>er</sup> juin 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 57, al. 2, 121 et 123, al. 1, de la Constitution[^1],<br>vu le message du Conseil fédéral du 18 janvier 2006[^2],
+vu les art. 57, al. 2, 121 et 123, al. 1, de la Constitution[^1], <br>vu le message du Conseil fédéral du 18 janvier 2006[^2],
 
 arrête:
 
@@ -67,8 +67,9 @@ Par contrainte policière, on entend l’usage à l’encontre de personnes:
 Par mesures policières, on entend:
 
 - a. la rétention de personnes pour une courte durée;
+- a<sup>bis</sup>.[^5] le renvoi et l’éloignement de personnes;
 - b. la fouille de personnes et de leurs effets personnels;
-- c. la fouille de locaux et de véhicules;
+- c.[^6] la fouille de locaux, d’objets et de véhicules;
 - d. le séquestre de biens.
 
 ###### Art. 7 Autorités habilitées à faire usage de la contrainte et des mesures policières
@@ -155,7 +156,7 @@ Les armes suivantes sont autorisées:
 
 Le Conseil fédéral établit la liste des moyens auxiliaires et des armes qui peuvent être utilisés en fonction des tâches à effectuer.
 
-###### Art. 17 Equipement
+###### Art. 17 Équipement
 
 <sup>1</sup> Le Conseil fédéral peut définir les spécifications techniques des armes et des moyens auxiliaires (équipement) des organes de police de la Confédération.
 
@@ -181,6 +182,10 @@ Lorsqu’une personne est retenue pour une courte durée, elle doit:
 
 <sup>2</sup> La rétention peut durer qu’aussi longtemps que les circonstances l’exigent; elle ne peut pas excéder 24 heures.
 
+###### Art. 19a[^7] Renvoi et éloignement
+
+Une personne peut être renvoyée ou éloignée temporairement d’un lieu si cela est nécessaire à l’exécution d’une mesure policière.
+
 ###### Art. 20 Fouille, palpation et fouille des parties intimes
 
 <sup>1</sup> La fouille impliquant un contact corporel ne peut être effectuée que par un agent de même sexe que la personne fouillée.
@@ -191,9 +196,17 @@ Lorsqu’une personne est retenue pour une courte durée, elle doit:
 
 <sup>4</sup> La fouille des parties intimes d’une personne ne peut être effectuée que par un médecin.
 
+###### Art. 20a[^8] Fouille de locaux, d’objets et de véhicules
+
+<sup>1</sup> Un local, un objet ou un véhicule peut être fouillé lorsqu’il est utilisé par une personne remplissant les conditions de la fouille.
+
+<sup>2</sup> La fouille a lieu si possible en présence de la personne qui a la maîtrise sur la chose.
+
+<sup>3</sup> La fouille est documentée si elle a lieu en l’absence de cette personne.
+
 ###### Art. 21 Séquestre d’objets
 
-Lorsque le séquestre d’objets n’est pas régi par des dispositions spéciales, l’art. 47 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^5] est applicable.
+Lorsque le séquestre d’objets n’est pas régi par des dispositions spéciales, l’art. 47 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^9] est applicable.
 
 # Section 5 Assistance médicale et médicaments
 
@@ -280,7 +293,7 @@ La formation et la formation continue doivent en particulier porter sur les poin
 
 <sup>1</sup>
 
-La Confédération répond selon la loi du 14 mars 1958 sur la responsabilité[^6] des dommages:
+La Confédération répond selon la loi du 14 mars 1958 sur la responsabilité[^10] des dommages:
 
 - a. causés de manière illicite par ses organes lors de l’application de la présente loi;
 - b. causés de manière illicite par des organes cantonaux ou des particuliers agissant directement sur mandat ou sous la direction d’une autorité fédérale.
@@ -299,7 +312,7 @@ La modification du droit en vigueur est réglée en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2009[^7]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2009[^11]
 
 Annexe
 
@@ -309,13 +322,17 @@ Annexe
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^8]
+…[^12]
 
 [^1]: RS 101
 [^2]: FF 2006 2429
-[^3]: Nouvelle teneur selon le ch. II 11 de l’annexe à la L du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
+[^3]: Nouvelle teneur selon l’annexe ch. II 11 de la L du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
 [^4]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^5]: RS 313.0
-[^6]: RS 170.32
-[^7]: ACF du 12 nov. 2008
-[^8]: Les mod. peuvent être consultées au RO 2008 5463.
+[^5]: Introduite par le ch. I 10 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^6]: Nouvelle teneur selon le ch. I 10 de la LF du 25 sept. 2020 sur les mesures poli-cières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^7]: Introduit par le ch. I 10 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^8]: Introduit par le ch. I 10 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^9]: RS 313.0
+[^10]: RS 170.32
+[^11]: ACF du 12 nov. 2008
+[^12]: Les mod. peuvent être consultées au RO 2008 5463.
