@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/847"
 title: "Ordinanza del 4 dicembre 2009 sulle misure di polizia amministrativa dell'Ufficio federale di polizia e sul sistema d'informazione HOOGAN (OMPAH)"
 short: "OMPAH"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2009-847-20220101-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2009-847-20220601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza <br>sulle misure di polizia amministrativa dell’Ufficio federale di polizia e sul sistema d’informazione HOOGAN
 
-(OMPAH)**[^1]**
+(OMPAH)[^1]
 
-del 4 dicembre 2009 (Stato 1° gennaio 2022)
+del 4 dicembre 2009 (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -93,13 +93,13 @@ Inoltre i Cantoni comunicano a fedpol:
 - a.
   le decisioni, le revoche e le modifiche delle misure seguenti:
   - 1. il divieto di accedere a stadi,
-  - 2. il divieto di accedere a un’area[^16],
-  - 3. l’obbligo di presentarsi alla polizia,
+  - 2.[^16] il divieto di accedere a un’area determinata,
+  - 3.[^17] l’obbligo di presentarsi,
   - 4. il fermo preventivo di polizia<sup>;</sup>
 - b. le violazioni delle misure di cui alla lettera a;
-- c. le aree da loro interdette, allegando le relative piantine.
+- c.[^18] le aree da loro vietate, allegando le relative piantine.
 
-<sup>3</sup> Fedpol stabilisce la scala delle piantine di cui al capoverso 2 lettera c.[^17]
+<sup>3</sup> Fedpol stabilisce la scala delle piantine di cui al capoverso 2 lettera c.[^19]
 
 ###### Art. 7 Divieto limitato di lasciare la Svizzera
 
@@ -121,27 +121,27 @@ Si deve presumere che una persona parteciperà ad atti violenti in occasione di 
 
 <sup>6</sup>
 
-Elementi concreti e attuali tali da giustificare un divieto limitato di lasciare la Svizzera, non preceduto da un divieto di accedere a un’area per aver commesso atti di violenza in occasione di manifestazioni sportive, sussistono se una persona:
+Elementi concreti e attuali tali da giustificare un divieto limitato di lasciare la Svizzera, non preceduto né da un divieto di accedere a un’area determinata né da un obbligo di presentarsi per aver commesso atti di violenza in occasione di manifestazioni sportive, sussistono se una persona:[^20]
 
 - a. secondo le informazioni fornite da servizi di polizia stranieri ha commesso atti violenti all’estero;
 - b. è membro di un gruppo che ha già più volte partecipato ad atti violenti in Svizzera o all’estero; e
 - c. risulta certo che essa o il gruppo sono intenzionati a recarsi all’estero per seguire una determinata manifestazione sportiva.
 
-<sup>7</sup> Il divieto limitato di lasciare la Svizzera, oltre a essere registrato nel sistema di ricerca informatizzato di polizia (RIPOL), è comunicato alle autorità di confine nonché alle competenti autorità doganali e di polizia straniere.
+<sup>7</sup> Il divieto limitato di lasciare la Svizzera, oltre a essere registrato nel sistema di ricerca informatizzato di polizia (RIPOL), è comunicato all’UDSC, alle autorità di polizia dei Cantoni nonché alle competenti autorità doganali e di polizia straniere.[^21]
 
-###### Art. 7a[^18] Divieto di accedere agli stadi, divieto di accedere a un’area e obbligo di presentarsi alla polizia
+###### Art. 7a[^22] Divieto di accedere agli stadi, divieto di accedere a un’area determinata e obbligo di presentarsi[^23]
 
 <sup>1</sup> Fedpol può raccomandare agli organizzatori di manifestazioni sportive di pronunciare divieti di accedere agli stadi contro persone che hanno dimostrato un comportamento violento all’interno o all’esterno dello stadio in occasione di una manifestazione sportiva. Le raccomandazioni sono rilasciate indicando i dati necessari di cui all’articolo 24*a* capoverso 3 LMSI.
 
-<sup>2</sup> Può chiedere alle autorità di polizia dei Cantoni di pronunciare un divieto di accedere a un’area o obblighi di presentarsi alla polizia.
+<sup>2</sup> Può chiedere alle autorità di polizia dei Cantoni di pronunciare un divieto di accedere a un’area determinata o un obbligo di presentarsi.[^24]
 
 # Sezione 4: Sistema d’informazione HOOGAN
 
 ###### Art. 8 Dati
 
-<sup>1</sup> Nel sistema d’informazione elettronico HOOGAN sono registrati i dati delle persone che hanno avuto un comportamento violento in occasione di manifestazioni sportive in Svizzera o all’estero e contro cui è stata pronunciata una misura di cui all’articolo 6 capoverso 2 lettera a oppure un divieto limitato di lasciare la Svizzera di cui all’articolo 7.[^19]
+<sup>1</sup> Nel sistema d’informazione elettronico HOOGAN sono registrati i dati delle persone che hanno avuto un comportamento violento in occasione di manifestazioni sportive in Svizzera o all’estero e contro cui è stata pronunciata una misura di cui all’articolo 6 capoverso 2 lettera a oppure un divieto limitato di lasciare la Svizzera di cui all’articolo 7.[^25]
 
-<sup>2</sup> In HOOGAN sono inoltre registrate le manifestazioni sportive, come pure gli avvenimenti a esse collegati e le aree interdette dai Cantoni.
+<sup>2</sup> In HOOGAN sono inoltre registrate le manifestazioni sportive, come pure gli avvenimenti a esse collegati e le aree vietate dai Cantoni.[^26]
 
 ###### Art. 9 Diritti d’accesso
 
@@ -151,23 +151,22 @@ Le seguenti autorità possono accedere a HOOGAN esclusivamente per gli scopi seg
 
 - a.
   i servizi seguenti di fedpol:
-  - 1.[^20] la sezione Tifoseria violenta: per gestire HOOGAN, per pronunciare divieti limitati di lasciare la Svizzera, per scambiare informazioni come previsto dalla legge nonché per analizzare e valutare la situazione,
+  - 1.[^27] il settore Tifoseria violenta: per gestire HOOGAN, per pronunciare divieti limitati di lasciare la Svizzera, per scambiare informazioni come previsto dalla legge nonché per analizzare e valutare la situazione,
   - 2. la Centrale operativa di fedpol: per identificare le persone in relazione alla violenza in occasione di manifestazioni sportive,
   - 3. l’Incaricato della protezione dei dati e della protezione delle informazioni di fedpol: per trattare le richieste d’informazione e di cancellazione dei dati registrati in HOOGAN;
-- b. i collaboratori delle autorità di polizia dei Cantoni responsabili di prevenire la violenza in occasione di manifestazioni sportive: per pronunciare interdizioni di accedere a un’area, obblighi di presentarsi alla polizia e fermi preventivi di polizia, per analizzare e valutare la situazione e per trasmettere dati personali agli organizzatori di manifestazioni sportive in Svizzera;
+- b.[^28] i collaboratori delle autorità di polizia dei Cantoni responsabili di prevenire la violenza in occasione di manifestazioni sportive: per pronunciare divieti di accedere a un’area determinata, obblighi di presentarsi e fermi preventivi di polizia, per analizzare e valutare la situazione e per trasmettere dati personali agli organizzatori di manifestazioni sportive in Svizzera;
 - c. i servizi delle autorità di polizia dei Cantoni: per identificare le persone in relazione alla violenza in occasione di manifestazioni sportive;
-- d. i servizi del Corpo delle guardie di confine (Cgcf) dell’UDSC: per applicare i divieti limitati di lasciare la Svizzera e i divieti di entrata;
-- e. le unità del Servizio centrale svizzero in materia di tifoseria violenta (Servizio centrale): per eseguire una prima valutazione delle comunicazioni pervenute in materia di divieti di accedere a stadi e dei rapporti sulle manifestazioni sportive redatti dagli organizzatori delle medesime, nonché per richiedere di pronunciare divieti limitati di lasciare la Svizzera, interdizioni di accedere a un’area e obblighi di presentarsi alla polizia.
+- d.[^29] i collaboratori dell’UDSC impiegati per il controllo delle persone: per applicare i divieti limitati di lasciare la Svizzera e i divieti di entrata;
+- e.[^30] ...
 
-<sup>2</sup> Per accedere a HOOGAN può essere concesso un diritto d’accesso integrale o limitato. L’accesso integrale consente di leggere, inserire, modificare e cancellare i dati. L’accesso limitato consente unicamente di leggere i dati attivi al momento della consultazione concernenti un caso concreto.[^21]
+<sup>2</sup> Per accedere a HOOGAN può essere concesso un diritto d’accesso integrale o limitato. L’accesso integrale consente di leggere, inserire, modificare e cancellare i dati. L’accesso limitato consente unicamente di leggere i dati attivi al momento della consultazione concernenti un caso concreto.[^31]
 
 <sup>3</sup>
 
 Beneficiano dell’accesso integrale:
 
-- a.[^22] la sezione Tifoseria violenta;
-- b. il Servizio centrale;
-- c. i collaboratori delle autorità di polizia dei Cantoni e del Cgcf responsabili di prevenire la violenza in occasione di manifestazioni sportive.
+- a. il settore Tifoseria violenta;
+- b. i collaboratori delle autorità di polizia dei Cantoni e dei Comuni responsabili di prevenire la violenza in occasione di manifestazioni sportive nonché i collaboratori dell’UDSC impiegati per il controllo delle persone.[^32]
 
 <sup>4</sup>
 
@@ -176,17 +175,17 @@ Beneficiano dell’accesso limitato:
 - a. la Centrale operativa di fedpol;
 - b. l’Incaricato della protezione dei dati e della protezione delle informazioni di fedpol;
 - c. le autorità di polizia dei Cantoni;
-- d. il Cgcf.
+- d.[^33] i collaboratori dell’UDSC impiegati per il controllo delle persone.
 
-<sup>5</sup> L’accesso limitato delle autorità di polizia dei Cantoni e del Cgcf funziona per mezzo di un’interfaccia nel sistema d’informazione RIPOL.
+<sup>5</sup> L’accesso limitato delle autorità di polizia dei Cantoni e dell’UDSC funziona per mezzo di un’interfaccia in RIPOL.[^34]
 
-<sup>6</sup> I campi di dati e i diritti di trattamento sono elencati nell’allegato.[^23]
+<sup>6</sup> I campi di dati e i diritti di trattamento sono elencati nell’allegato.[^35]
 
-<sup>7</sup> Le autorità di cui al capoverso 1 garantiscono il rispetto delle disposizioni applicabili in materia di protezione dei dati e di sicurezza informatica.[^24]
+<sup>7</sup> Le autorità di cui al capoverso 1 garantiscono il rispetto delle disposizioni applicabili in materia di protezione dei dati e di sicurezza informatica.[^36]
 
-<sup>8</sup> Il capo della sezione Tifoseria violenta di fedpol o il suo supplente decide in merito alle richieste d’accesso individuali delle autorità di cui al capoverso 1.[^25]
+<sup>8</sup> Il capo del settore Tifoseria violenta di fedpol o il suo supplente decide in merito alle richieste d’accesso individuali delle autorità di cui al capoverso 1.[^37]
 
-<sup>9</sup> La responsabilità per HOOGAN è assunta dalla sezione Tifoseria violenta.[^26]
+<sup>9</sup> La responsabilità per HOOGAN è assunta dal settore Tifoseria violenta.[^38]
 
 ###### Art. 10 Utilizzazione e trasmissione dei dati da parte di organizzatori di manifestazioni sportive
 
@@ -227,8 +226,8 @@ Fedpol avverte il destinatario che:
 
 La sicurezza dei dati è retta:
 
-- a. dall’articolo 20 dell’ordinanza del 14 giugno 1993[^27] relativa alla legge federale sulla protezione dei dati (OLPD);
-- b.[^28] dall’ordinanza del 27 maggio 2020[^29] sui ciber-rischi.
+- a. dall’articolo 20 dell’ordinanza del 14 giugno 1993[^39] relativa alla legge federale sulla protezione dei dati (OLPD);
+- b.[^40] dall’ordinanza del 27 maggio 2020[^41] sui ciber-rischi.
 
 <sup>2</sup>
 
@@ -240,7 +239,7 @@ Fedpol disciplina in un regolamento sul trattamento dei dati:
 
 # Sezione 5: ...
 
-###### Art. 14 a28[^30]
+###### Art. 14 a28[^42]
 
 # Sezione 6: Entrata in vigore
 
@@ -254,50 +253,39 @@ Allegato
 
 # Campi di dati e diritti di trattamento
 
-L = leggere
+- L = leggere
+- A = aggiornare
+- E = eliminare
+- R-attivo = soltanto le persone e le sottocategorie di oggetti contro cui è pendente una misura al momento della consultazione
+- H = Settore Tifoseria violenta
+- CSI = Centro servizi informatici DFGP
+- UDSC = Ufficio federale della dogana e della sicurezza dei confini
+- E = Polizia municipale
+- F = Posti di confine
+- R = Polizia cantonale
 
-A = aggiornare
-
-E = eliminare
-
-R-attivo = soltanto le persone e le sottocategorie di oggetti contro cui è pendente una misura al momento della consultazione
-
-STF = Sezione Tifoseria violenta
-
-CSI = Centro servizi informatici DFGP
-
-UDSC = Ufficio federale della dogana e della sicurezza dei confini
-
-SCTF = Servizio centrale svizzero in materia di tifoseria violenta
-
-E = Polizia municipale
-
-F = Posti di confine
-
-R = Polizia cantonale
-
-|  |  |  |  | **Accesso integrale - HOOGAN Sistema operativo** | **Accesso limitato a HOOGAN via RIPOL** |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  | **Servizio** | fedpol STF | fedpol STF | UDSC, Cantoni, SCTF | fedpol STF | fedpol STF, CSI | Cantoni, SCTF | SCTF | Unità <br> organizzative<br> E, F, R |  |
-|  |  |  | **Scopo trattamento** | fedpol Analisi <br> preliminare − −> | fedpol Garanzia della qualità − −> | Utente − −> | Amminis tratore − −> | Amministra tore tecnico − −> | Collaboratore<br> responsabile − −> | Collaboratore <br> responsabile <br> SCTF − −> | Utente via RIPOL | Amministratore utenti RIPOL |
-| **Settore dei dati** | **Campi di dati** | **Diritti di trattamento** |  |  |  |  |  |  |  |  |  |  |
-| Persona | Generalità, indirizzo, misure, violazioni delle misure, evento legato alla persona, relazione | inserire provvisoriamente | LAE | - | - | - | - | LAE | LAE | - | - |  |
-|  |  | verificare | - | LA | - | - | - | - | LA | - | - |  |
-|  |  | inserire | - | LA | - | - | - | - | - | - | - |  |
-|  |  | rifiutare | - | LA | - | - | - | - | LA | - | - |  |
-|  |  | eliminare | - | LAE | - | - | - | - | - | - | - |  |
-|  |  | archiviare | - | LAE | - | LAE | - | - | - | - | - |  |
-| Manifestazioni | Evento | inserire | LAE | LAE | - | - | - | LAE | LAE | - | - |  |
-|  |  | eliminare | - | LAE | - | - | - | - | - | - | - |  |
-|  | Rapporto concernente una manifestazione sportiva | inserire provvisoriamente | - | - | - | - | - | LAE | LAE | - | - |  |
-|  |  | verificare | - | LA | - | - | - | - | LA | - | - |  |
-|  |  | inserire | - | LA | - | - | - | - | LA | - | - |  |
-|  |  | rifiutare | - | LA | - | - | - | - | LA | - | - |  |
-|  |  | eliminare | - | LAE | - | LAE | - | - | - | - | - |  |
-| Persona/Manifestazione | Tutti i campi di dati | Dati operativi | L | LA | L | L | - | L | L | R-attivo | - |  |
-|  |  | Funzione |  |  |  |  |  |  |  |  |  |  |
-|  | Gestione dei dati di base | - | - | - | LAE | LAE | - | - | - | - |  |  |
-|  | Amministrazione utenti | - | - | - | - | - | - | - | - | LAE |  |  |
+|  |  |  |  | **Accesso integrale - HOOGAN Sistema operativo** |  |  |  |  |  | **Accesso limitato a HOOGAN via RIPOL** |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  | **Servizio** | fedpol H | fedpol H | UDSC, Cantoni | fedpol H | fedpol H, CSI | Cantoni | Unità <br> organizzative <br> E, F, R |  |
+|  |  |  | **Scopo trattamento** | fedpol Analisi<br> preliminare − −> | fedpol Garanzia <br> della qualità − −> | Utente − −> | Amministratore<br> − −> | Amministratore<br> tecnico − −> | Collaboratore<br> responsabile − −> | Utente via RIPOL | Amministratore<br> utenti RIPOL |
+| **Settore dei dati** | **Campi di dati** | **Diritti di trattamento** |  |  |  |  |  |  |  |  |  |
+| Persona | Generalità, indirizzo, <br>misure, violazioni delle <br>misure, evento legato alla <br>persona, relazione | inserire provvisoriamente | LAE | - | - | - | - | LAE | - | - |  |
+|  |  | verificare | - | LA | - | - | - | - | - | - |  |
+|  |  | inserire | - | LA | - | - | - | - | - | - |  |
+|  |  | rifiutare | - | LA | - | - | - | - | - | - |  |
+|  |  | eliminare | - | LAE | - | - | - | - | - | - |  |
+|  |  | archiviare | - | LAE | - | LAE | - | - | - | - |  |
+| Manifestazioni | Evento | inserire | LAE | LAE | - | - | - | LAE | - | - |  |
+|  |  | eliminare | - | LAE | - | - | - | - | - | - |  |
+|  | Rapporto concernente una <br>manifestazione sportiva | inserire provvisoriamente | - | - | - | - | - | LAE | - | - |  |
+|  |  | verificare | - | LA | - | - | - | - | - | - |  |
+|  |  | inserire | - | LA | - | - | - | - | - | - |  |
+|  |  | rifiutare | - | LA | - | - | - | - | - | - |  |
+|  |  | eliminare | - | LAE | - | LAE | - | - | - | - |  |
+| Persona / Manifestazione | Tutti i campi di dati | Dati operativi | L | LA | L | L | - | L | R-attivo | - |  |
+|  |  | Funzione |  |  |  |  |  |  |  |  |  |
+|  | Gestione dei dati di base | - | - | - | LAE | LAE | - | - | - |  |  |
+|  | Amministrazione utenti | - | - | - | - | - | - | - | LAE |  |  |
 
 [^1]: Nuovo testo giusta l’appendice 2 n. 1 dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
 [^2]: RS 120
@@ -314,18 +302,30 @@ R = Polizia cantonale
 [^13]: Introdotta dal n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
 [^14]: Introdotta dal n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
 [^15]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^16]: Nuova espr. giusta n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1). Di detta mod. é tenuto conto in tutto il presente testo.
-[^17]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
-[^18]: Introdotto dal n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^16]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^17]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^18]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
 [^19]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
-[^20]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
-[^21]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
-[^22]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
-[^23]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
-[^24]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^20]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^21]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^22]: Introdotto dal n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^23]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^24]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
 [^25]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
-[^26]: Introdotto dal n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
-[^27]: RS 235.11
-[^28]: Nuovo testo giusta l’all. n. 1 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^29]: RS 120.73
-[^30]: Abrogati dall’appendice 2 n. 1 dell’O del 21 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6781).
+[^26]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^27]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^28]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^29]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^30]: Abrogata dal n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, con effetto dal 1° giu. 2022 (RU 2022 301).
+[^31]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^32]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^33]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^34]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^35]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^36]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^37]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^38]: Introdotto dal n. I dell’O del 14 dic. 2012 (RU 2013 1). Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^39]: RS 235.11
+[^40]: Nuovo testo giusta l’all. n. 1 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^41]: RS 120.73
+[^42]: Abrogati dall’appendice 2 n. 1 dell’O del 21 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6781).
