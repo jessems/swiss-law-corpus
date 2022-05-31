@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192567/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/221870/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "pdf"
 ---
@@ -14,312 +14,248 @@ format: "pdf"
 142.11
 
 Dienstordnung
-der Finanz- und Kirchendirektion
-Vom 21. Dezember 1999 (Stand 1. Januar 2021)
-
+der Finanz- und Kirchendirektion (Do FKD)
+Vom 10. Mai 2022 (Stand 1. Juni 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 20 Abs. 4 und § 24 des Gesetzes vom 28. September 20171)
-über die Organisation des Regierungsrats und der Verwaltung des Kantons
-Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz BaselLandschaft, RVOG BL), *
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und auf das Gesetz über die Organisation des Regierungsrats
+und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL) vom 28. September 20172),
 beschliesst:
 
 1 Allgemeine Bestimmungen
 § 1
+Geltungsbereich
+1
+Diese Dienstordnung regelt die Organisation der Dienststellen und Fachstellen der Finanz- und Kirchendirektion (kurz: Direktion).
+§ 2
 Aufgabenkreis
 1
-In den Aufgabenkreis der Finanz- und Kirchendirektion (kurz: Direktion) fallen
-namentlich:
-a. * im Bereich des Finanz- und Rechnungswesens:
-1.
-Erarbeitung der Grundsätze für die Finanzpolitik,
-2.
-Steuerung und Koordination des kantonalen Finanzhaushaltes,
-3.
-Steuerung und Weiterentwicklung der Führungsinstrumente und
-Prozesse in Zusammenarbeit mit den Direktionen,
-4.
-Vollzug des Steuerwesens,
-5.
-Beratung der kantonalen Verwaltung in Organisationsfragen,
-6.
-Steuerung und Koordination des Versicherungswesen,
-7.
-Verwaltung der Handschin-Stiftung,
-8. * Zentrale Bewirtschaftung von Verlustscheinen;
-b. * Steuerung des Vollzugs der Krankenkassenprämienverbilligung;
+Die Direktion übt ihre Kernkompetenzen in folgenden Handlungsfeldern aus:
+a.
+Finanzen;
+b.
+Steuern;
 c.
-im Bereich des Personalwesens:
-1.
-Erarbeitung der Grundsätze für die Personalpolitik,
-2.
-Durchführung des zentralen Personalwesens;
+Personal;
 d.
-im Bereich der Gleichstellung von Frau und Mann:
-1.
-Erarbeitung der Grundsätze für die Gleichstellungspolitik,
-1) SGS 140
+Gleichstellung für Frauen und Männer;
+e.
+Informatik;
+f.
+Gemeinden;
+g.
+Statistik;
+h.
+Sozialhilfe;
+i.
+Kirchen;
+j.
+Medienpolitik;
+k.
+Beteiligungen;
+l.
+Registerwesen.
+1) SGS 100
+2) SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 33.0996
-
-142.11
+GS 2022.051
 
 2
-2. *
-
-e. *
-
-f.
-
-g. *
-
-h. *
-
-i.
-
-k. *
-l. *
-
-m. *
-n. *
-
-Beratung und Unterstützung der Direktionen, der Gerichte und Dritten beim Vollzug,
-3. * Koordination und Monitoring,
-4. * Entwicklung von Programmen und Massnahmen zur Förderung der
-Gleichstellung durch Dritte;
-im Bereich der Informatik:
-1.
-Erarbeitung der Grundsätze für den Einsatz der Informatik,
-2.
-Koordination des Einsatzes und der Beschaffung der Informatik-Mittel,
-3.
-Koordination der Informatik-Ausbildung,
-4.
-Erbringen von Querschnittsdienstleistungen in Zusammenarbeit mit
-den Direktionen (insbesondere Betrieb des Kantonsnetzes, des
-Mailsystems usw.);
-im Bereich des Gemeindewesens:
-1.
-Erarbeitung der Grundsätze für das Verhältnis zu den Gemeinden,
-2.
-Aufsicht über die Gemeinden,
-3.
-Durchführung des Finanzausgleichs unter den Gemeinden;
-im Bereich der Statistik:
-1.
-Vollzug der kantonalen Statistikaufgaben,
-2.
-Vollzug von Bundesstatistiken;
-im Bereich der Sozialhilfe:
-1.
-Erarbeitung der Grundsätze für die Sozialhilfepolitik,
-2.
-Aufsicht über die kommunalen Sozialhilfebehörden,
-3.
-Vollzug der kantonalen Sozialhilfeaufgaben;
-im Bereich des Kirchenwesens:
-1.
-Wahrnehmung der rechtlichen und repräsentativen Aufgaben bei
-den Kirchen,
-2.
-Ausrichtung der Kirchensteuern und der Beiträge an die Landeskirchen,
-3.
-Vermittlung zwischen den Landeskirchen,
-4.
-Mitwirkung bei der Verwaltung der Stiftung «Kirchen- und Schulgut»;
-...
-im Bereich der Medienpolitik:
-1.
-Erarbeitung der Grundsätze für die Medienpolitik,
-2.
-Koordination und Unterstützung der Medienpolitik;
-...
-im Bereich der Beteiligungen:
-1.
-Steuerung und Koordination des Beteiligungsportfolio,
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0996
 
 142.11
 
-3
-2.
-o. *
-p. *
-
-Beratung und Unterstützung des Regierungsrates und der Fachdirektionen;
-
-…
-im Bereich des Registerwesens:
-1.
-Aufsicht über die Einwohnerregister,
-2.
-Betrieb des kantonalen Personenregisters.
-
-§ 2
+§ 3
 Gliederung
 1
-Die Gliederung der Direktion in Dienststellen richtet sich nach § 9 der Verordnung vom 19. Dezember 20171) zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft. *
-a. * …
-b. * …
-c. * …
-d. * …
-e. * …
-f. * …
-g. * …
-h. * …
+Die Gliederung der Direktion in Dienststellen richtet sich nach § 9 der Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft
+(Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft,
+RVOV BL) vom 19. Dezember 20173).
 2
-Die Direktion umfasst folgende Fachstellen: *
-a. * Unter dem Namen «Gleichstellung für Frauen und Männer Kanton BaselLandschaft» die Fachstelle für Gleichstellung von Frau und Mann;
-*
-b.
-...
-3
-... *
-4
-Der Direktion sind zugeordnet: *
-a.
-die Sozialversicherungsanstalt Basel-Landschaft,
-b.
-die Basellandschaftliche Pensionskasse,
-c.
-die Basellandschaftliche Gebäudeversicherung,
-d.
-die Basellandschaftliche Kantonalbank.
-§ 3
+Die Finanz- und Kirchendirektion führt die Fachstelle «Gleichstellung für Frauen und Männer Kanton Basel-Landschaft».
+§ 4
 Führung
 1
 Die Direktionsvorsteherin oder der Direktionsvorsteher führt die Direktion mit
-Hilfe von Leistungsaufträgen.
+Hilfe von Leistungsaufträgen sowie weiteren Führungsinstrumenten.
 2
-Sie bzw. er kann Pflichtenhefte für die Dienstellenleiterinnen und Dienststellenleiter erlassen und den Aufgabenkreis der Dienststellen umschreiben.
-
-1) SGS 140.11
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0996
-
-4
-
-142.11
-
-3
-
-Die Dienststellenleiterinnen und Dienststellenleiter können Pflichtenhefte für
-die Leiterinnen und Leiter der Einheiten erlassen und den Aufgabenkreis der
-Einheiten umschreiben. Pflichtenhefte und Umschreibungen des Aufgabenkreises bedürfen der Genehmigung der Direktion.
-4
 Die Stellvertretung der Direktionsvorsteherin oder des Direktionsvorstehers in
-Verwaltungsbelangen wird von der Generalsekretärin oder dem Generalsekretär wahrgenommen. *
-§ 4
+Verwaltungsbelangen wird von der Generalsekretärin oder dem Generalsekretär wahrgenommen.
+§ 5
 Verfügungskompetenz
 1
 Die Dienstellenleiterin oder der Dienststellenleiter ist zur Unterzeichnung der
 Verfügungen zuständig, die im Rahmen des Aufgabenbereichs der Dienststelle
 zu erlassen sind.
 2
-Sie bzw. er kann in bestimmten Aufgabenbereichen die Verfügungskompetenz an Einheiten delegieren. Die Delegation bedarf der Genehmigung der Direktion.
-§ 5*
+Sie bzw. er kann in bestimmten Aufgabenbereichen die Verfügungskompetenz an Einheiten delegieren. Die Delegation bedarf der Genehmigung der Direktionsvorsteherin oder des Direktionsvorstehers.
+3
+Die jeweils fachlich zuständige Juristin oder der jeweils fachlich zuständige
+Jurist ist zur Unterzeichnung von verfahrensleitenden Verfügungen befugt.
+4
+Die Dienststelle, welche die Verfügung erlassen hat, stellt auf Verlangen die
+Rechtskraftbescheinigung gemäss Verwaltungsverfahrensgesetzgebung aus.
+§ 6
 Grundsätze zur Einnahmen- und Ausgabenkompetenz
 1
-Die Kostenstellen- resp. Projektverantwortlichen sind für die in ihrem Bereich
-eingestellten Einnahmen und Ausgaben der Finanz- und Betriebsbuchhaltung
-sowie der Investitionsrechnung zuständig.
+Die Dienststellenleiterin oder der Dienststellenleiter ist verantwortlich für die
+Kosten- und Leistungsrechnung gemäss § 31 des Finanzhaushaltsgesetzes
+(FHG) vom 1. Juni 20174).
 2
-Die Direktionsvorsteherin bzw. der Direktionsvorsteher regelt die Kompetenzen beim Abschluss von Verträgen.
-§ 6
-Anstellungsbehörden *
-1
-Anstellungsbehörden gemäss § 2 Abs. 4 der Verordnung vom 19. Dezember 20001) zum Personalgesetz sind: *
-a.
-für die Mitarbeitenden der 2. Führungsstufe: die Generalsekretärin oder
-der Generalsekretär und die Dienststellenleiterin oder der Dienststellenleiter;
-b.
-für die Mitarbeitenden des Generalsekretariats: die Direktionsvorsteherin
-oder der Direktionsvorsteher und die Generalsekretärin oder der Generalsekretär;
-c.
-für die übrigen Mitarbeitenden: die Generalsekretärin oder der Generalsekretär und die Dienststellenleiterin oder der Dienststellenleiter oder eine
-von ihr bzw. ihm bestimmte Person der 2. Führungsstufe der Dienststelle;
-d. * für die Mitarbeitenden an integrativen Arbeitsplätzen: die Dienstellenleiterin oder der Dienststellenleiter des Personalamtes und die Leiterin oder
-der Leiter des Aufgabenbereichs integrative Arbeitsplätze;
+Die Zuständigkeit für Ausgabenbewilligungen richtet sich nach dem Reglement über die Zuständigkeit für Ausgabenbewilligungen in der Finanz- und Kirchendirektion vom 1. Februar 20185).
+3
+Die Direktionsvorsteherin oder der Direktionsvorsteher regelt die Kompetenzen beim Abschluss von Verträgen in einem Reglement.
 
-1) SGS 150.11
+3) SGS 140.11
+4) SGS 310
+5) SGS 142.111
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 33.0996
+GS 2022.051
+
+3
+
+142.11
+
+§ 7
+Anstellungsbehörden
+1
+Anstellungsbehörden der Dienststellenleitungen sowie der Leitung der Fachstelle für Gleichstellung von Frauen und Männern ist gemäss § 2 Abs. 1 der
+Verordnung zum Personalgesetz (Personalverordnung) vom 19. Dezember 20006) der Regierungsrat. Die Direktionsvorsteherin oder der Direktionsvorsteher übt die Aufgaben der Anstellungsbehörde aus, sofern kein formeller Beschluss erforderlich ist.
+2
+Für juristische Volontärinnen und Volontäre gilt § 2 Abs. 2 der Personalverordnung.
+3
+Anstellungsbehörde für die Mitarbeitenden an integrativen Arbeitsplätzen ist
+gemäss § 2 Abs. 3 Personalverordnung die Dienstellenleiterin oder der Dienststellenleiter des Personalamts mit der Leiterin oder dem Leiter des Aufgabenbereichs integrative Arbeitsplätze.
+4
+Anstellungsbehörden gemäss § 2 Abs. 4 Personalverordnung sind:
+a.
+für die Mitarbeitenden des Generalsekretariats: die Direktionsvorsteherin
+oder der Direktionsvorsteher und die Generalsekretärin oder der Generalsekretär;
+b.
+für Personen mit Lehrverträgen: die Dienststellenleiterin oder der Dienststellenleiter und die oder der Berufsbildungsverantwortliche;
+c.
+für die übrigen Mitarbeitenden: die Generalsekretärin oder der Generalsekretär und die Dienststellenleiterin oder der Dienststellenleiter.
+5
+Für Personen mit Praktikumsverträgen gilt die Regelung gemäss Abs. 4 lit. a
+und c.
+
+2 Organisation der Dienststellen
+2.1 Generalsekretariat
+§ 8
+Organisation
+1
+Das Generalsekretariat ist wie folgt gegliedert:
+a.
+Stabsaufgaben;
+b.
+HR-Beratung;
+c.
+Stabsstelle Gemeinden.
+§ 9
+Aufgaben
+1
+Das Generalsekretariat hat folgende Aufgaben:
+a.
+umfassende Führungsunterstützung der Direktionsvorsteherin oder des
+Direktionsvorstehers;
+6) SGS 150.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.051
+
+4
+
+142.11
+
+b.
+c.
+d.
+e.
+
+Beratung und Unterstützung der Dienststellen;
+Erlass von Fachweisungen gegenüber den Dienststellen;
+Planung, Koordination und Qualitätssicherung innerhalb der Direktion;
+Kompetenzzentrum für allgemeine Gemeindefragen und Aufsicht über die
+Gemeinden (exklusive Gemeindefinanzen);
+Wahrnehmung der Aufgaben im Zusammenhang mit den Landeskirchen
+und Religionsgemeinschaften sowie der Aufsicht über die «Stiftung Kirchengut» im Auftrag des Regierungsrats;
+Kompetenzzentrum für Kommunikation und Medienpolitik.
+
+f.
+g.
+
+2.2 Fachstelle Gleichstellung für Frauen und Männer
+§ 10
+Organisation
+1
+Die Fachstelle Gleichstellung für Frauen und Männer ist dem Generalsekretariat administrativ unterstellt.
+2
+Die Fachstelle tritt unter dem Namen «Gleichstellung für Frauen und Männer
+Kanton Basel-Landschaft», abgekürzt «Gleichstellung BL» oder «GfFM BL»,
+auf.
+§ 11
+Aufgaben
+1
+Die Fachstelle hat insbesondere folgende Aufgaben:
+a.
+Erarbeitung der Grundsätze für die Gleichstellungspolitik;
+b.
+Beratung und Unterstützung der Direktionen, der Gerichte und Dritter
+beim Vollzug;
+c.
+Entwicklung von Programmen und Massnahmen zur Förderung der
+Gleichstellung durch Dritte;
+d.
+Koordination und Monitoring.
+2.3 Finanzverwaltung
+§ 12
+Organisation
+1
+Die Finanzverwaltung ist wie folgt gegliedert:
+a.
+Regierungscontrolling;
+b.
+Finanz- und Volkswirtschaft;
+c.
+Finanzen und Tresorerie;
+d.
+Stabsaufgaben;
+e.
+Versicherungsmanagement.
+2
+Die Finanzverwaltung übt die Funktionen der Koordinationsstelle Beteiligungen aus.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.051
 
 5
 
 142.11
 
-e.
-
-für Personen mit Lehrverträgen: die Leiterin oder der Leiter und eine Mitarbeiterin oder ein Mitarbeiter des Aufgabenbereichs Berufsbildung im
-Generalsekretariat;
-f.
-für die Personen mit Praktikumsverträgen gilt Regelung gemäss Buchstaben b und c.
-2
-Zur 2. Führungsstufe gehören diejenigen Mitarbeitenden, die direkt einer Person unterstellt sind, deren Anstellungsbehörde der Regierungsrat ist. *
-3
-Anstellungsverträge werden in der Regel zuerst durch die Mitarbeiterin oder
-den Mitarbeiter unterzeichnet.
-
-2 Organisation der Dienststellen
-§ 7*
-Generalsekretariat
+§ 13
+Aufgaben
 1
-Das Generalsekretariat ist in folgende Einheiten gegliedert:
+Die Finanzverwaltung hat folgende Aufgaben:
 a.
-Stabsaufgaben,
-b. * …
-c. * …
-d.
-HR-Beratung,
-e.
-Stabsstelle Gemeinden.
-§ 7a *
-Fachstelle für Gleichstellung von Frau und Mann
-1
-Die Fachstelle für Gleichstellung von Frau und Mann ist dem Generalsekreta riat administrativ unterstellt. *
-2
-Die Aufgaben der Fachstelle richten sich nach dem Einführungsgesetz vom
-27. November 19971) zum Gleichstellungsgesetz (EG GlG) sowie nach den dazugehörigen Verordnungen. *
-3
-Die Fachstelle tritt unter dem Namen «Gleichstellung für Frauen und Männer
-Kanton Basel-Landschaft», abgekürzt «Gleichstellung BL» oder «GfFM BL»,
-auf. *
-§ 8*
-Finanzverwaltung
-1
-Die Finanzverwaltung ist wie folgt gegliedert:
-a.
-Zentrales Finanz- und Rechnungswesen,
+übergeordnete Planung und Steuerung des Staatshaushalts zur Sicherstellung des Finanzhaushaltsgleichgewichts;
 b.
-Finanzplanung und Controlling,
-*
+Umsetzung und Weiterentwicklung des Finanzrechts;
 c.
-Finanz- und Volkswirtschaft.
-2
-Die Finanzverwaltung übt die Funktionen der Koordinationsstelle Beteiligungen aus. *
-1) SGS 108
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0996
-
-6
-
-142.11
-
-§ 9
-Steuerverwaltung
+Organisation des Rechnungswesens und fachliche Führung im Bereich
+Rechnungslegung;
+d.
+Steuerung der Prämienverbilligungen und Übernahme von Verlustscheinen aus der obligatorischen Krankenversicherung;
+e.
+fachliche Führung bzw. Koordination in den Bereichen Risikomanagement und Internes Kontrollsystem (IKS), Beteiligungsmanagement, Versicherungen sowie Gesetzgebung Motorfahrzeugsteuer.
+2.4 Steuerverwaltung
+§ 14
+Organisation
 1
-Die Steuerverwaltung ist wie folgt gegliedert: *
+Die Steuerverwaltung ist wie folgt gegliedert:
 a.
 Natürliche Personen 1:
 1.
@@ -327,25 +263,33 @@ Selbständigerwerbende I,
 2.
 Selbständigerwerbende II,
 3.
-Unselbständigerwerbende,
-*
+Unselbständigerwerbende I,
 4.
-Unselbständigerwerbende/Selbständigerwerbende;
-b. * Natürliche Personen 2 (inkl. Verrechnungssteuer);
+Unselbständigerwerbende II,
+5.
+Unselbständigerwerbende / Selbständigerwerbende;
+b.
+Natürliche Personen 2 (inkl. Verrechnungssteuer);
 c.
 Gemeinden und Einsprachen (inkl. Nach- und Strafsteuern);
 d.
 Juristische Personen;
 e.
 Revisorat;
-f. * Logistik und Projekte;
-1. * …
-2. * …
-3. * …
-4. * …
+f.
+Logistik und Projekte:
+1.
+Kanzlei,
+2.
+Registratur,
+3.
+Stammdatenbewirtschaftung,
+4.
+Fachbereich NEST;
 g.
 Spezialsteuern;
-h. * Steuerbezug:
+h.
+Steuerbezug:
 1.
 Service Center,
 2.
@@ -354,131 +298,205 @@ Inkasso,
 Buchhaltung,
 4.
 Verlustscheinbewirtschaftung,
-*
 5.
 Erlasswesen;
-i.
-Quellensteuer.
-2
-Der Geschäftsleitung sind ein Stab der Geschäftsleitung und der Rechtsdienst als Stabsstellen unterstellt. *
-3
-... *
-§ 10 *
-Personalamt
-1
-Das Personalamt ist wie folgt gegliedert:
-a.
-Dienstleistungszentrum,
-b.
-Personalcontrolling,
-c.
-Personalentwicklung,
-d.
-Personalhonorierung,
-e.
-Personalmanagement,
-f.
-Personalrecht,
-g.
-Personalsysteme.
 * Änderungstabellen am Schluss des Erlasses
 
-GS 33.0996
+GS 2022.051
+
+6
 
 142.11
 
-7
-§ 11 *
+i.
 
-…
+Quellensteuer.
+Der Geschäftsleitung sind ein Stab der Geschäftsleitung und der Rechtsdienst als Stabsstellen unterstellt.
+2
 
-§ 12 *
-Statistisches Amt
+§ 15
+Aufgaben
 1
-Das Statistische Amt ist wie folgt gegliedert:
+Die Steuerverwaltung hat folgende Aufgaben:
 a.
-Statistik:
+Vollzug der eidgenössischen und kantonalen Steuergesetze;
+b.
+Prüfen der Steuererklärungen und Veranlagen von natürlichen und juristischen Personen;
+c.
+Veranlagen der Grundstückgewinn- und Handänderungssteuer sowie der
+Erbschafts- und Schenkungssteuer (Spezialsteuern);
+d.
+Bezug der Staatssteuer, der direkten Bundessteuer, der Spezialsteuern
+sowie der Gemeindesteuer im Auftrag von Gemeinden;
+e.
+zentrale Bewirtschaftung der Verlustscheine für alle Dienststellen des
+Kantons;
+f.
+Bearbeiten und Bezug der Quellensteuer;
+g.
+Bearbeiten des Meldewesens und Verkehr mit Amtsstellen sowie mit der
+Eidgenössischen Steuerverwaltung;
+h.
+Weiterentwicklung und Anpassung der Steuergesetze;
+i.
+Betreuen und Unterstützen der Gemeindesteuerämter;
+j.
+Ausbau und Weiterentwicklung der Dienstleistungen mit Fokus auf Digitalisierung des Angebots und der Prozesse.
+2.5 Personalamt
+§ 16
+Organisation
+1
+Das Personalamt ist wie folgt gegliedert:
+a.
+Dienstleistungszentrum:
 1.
-Fachbereiche,
+HR-Administration,
 2.
-Projekt-Management,
+Lohn- und Sozialversicherungen,
 3.
-Informatik,
+HR-Support,
 4.
-Informations-Management;
+Zentrale Dienste;
 b.
-Gemeindefinanzen:
+Kompetenzzentrum:
 1.
-Passation von Voranschlägen und Rechnungen,
+Fachbereich Honorierung,
 2.
-Berechnung und Durchführung des Finanzausgleichs,
+Fachbereich Personalrecht,
 3.
-Vollzug des Ausgleichsfonds;
-c.
-Registerwesen: Fachstelle kantonales Personenregister.
-§ 13 *
-Kantonales Sozialamt
-1
-Das Kantonale Sozialamt ist in folgende Abteilungen gegliedert:
-a. * Sozialhilfe,
-b. * Unterhaltsbeiträge,
-c.
-Koordination Asyl,
-d.
-Rechtsdienst,
-e.
-Finanz- und Rechnungswesen.
-§ 13a * Zentrale Informatik
-1
-Die Zentrale Informatik ist wie folgt gegliedert:
-a.
-Leitung,
-b.
-Informatikplanung und -koordination (IPK),
-c.
-Application Management,
-d.
-Infrastructure Management,
-e.
-Customer Services.
+Fachbereich Personal- und Organisationsentwicklung.
+2
+Der Leitung des Personalamts sind die Stabstellen Controlling sowie Kommunikation und Projekte unterstellt.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 33.0996
+GS 2022.051
+
+7
+
+142.11
+
+§ 17
+Aufgaben
+1
+Das Personalamt hat folgende Aufgaben:
+a.
+strategische Beratung des Regierungsrats in der Weiterentwicklung der
+Personalpolitik sowie der Personalmanagementstrategie;
+b.
+Erarbeitung der Grundsätze und Umsetzung der Personalpolitik sowie der
+Personalmanagementstrategie in Zusammenarbeit mit den Direktionen
+sowie den Besonderen Behörden;
+c.
+Bereitstellen, Koordination und Monitoring der kantonalen Personalinstrumente und -prozesse;
+d.
+Weiterentwicklung, Anpassung und Vollzug des Personalrechts;
+e.
+Beratung der kantonalen Verwaltung, der Gemeinden und der öffentlichrechtlichen Institutionen;
+f.
+Durchführung der administrativen HR-Prozesse und des Lohnlaufs.
+2.6 Statistisches Amt
+§ 18
+Organisation
+1
+Das Statistische Amt ist wie folgt gegliedert:
+a.
+Stabsaufgaben;
+b.
+Statistik;
+c.
+Aufsicht über die Gemeindefinanzen und Finanzausgleich;
+d.
+Fachstelle Register.
+§ 19
+Aufgaben
+1
+Das Statistische Amt hat folgende Aufgaben:
+a.
+Vollzug der kantonalen Statistikaufgaben;
+b.
+Vollzug von Bundesstatistiken;
+c.
+Aufsicht über die Gemeindefinanzen, insbesondere über die Budgets und
+die Jahresrechnungen;
+d.
+Berechnung und Durchführung des Finanzausgleichs unter den Gemeinden;
+e.
+Vollzug des Ausgleichsfonds;
+f.
+Aufgaben der Fachstelle Register gemäss Anmeldungs- und Registergesetz (ARG) vom 19. Juni 20087) sowie dazugehörigen Verordnungen.
+
+7) SGS 111
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.051
 
 8
 
 142.11
 
-3 Schlussbestimmungen
-§ 14
-Änderung bisherigen Rechts
+2.7 Kantonales Sozialamt
+§ 20
+Organisation
 1
-Die Verordnung vom 17. Januar 1989 1) über die verfahrensleitenden Instanzen im Beschwerdeverfahren wird wie folgt geändert: ... 2)
-§ 15
-Aufhebung bisherigen Rechts
+Das Kantonale Sozialamt ist wie folgt gegliedert:
+a.
+Sozialhilfe und Asyl;
+b.
+Unterhaltsbeiträge und Inkasso;
+c.
+Projekte;
+d.
+Stabsstelle.
+§ 21
+Aufgaben
 1
-Die Dienstordnung vom 23. Oktober 1984 3) der Finanz- und Kirchendirektion
-wird aufgehoben.
-§ 16
-Inkrafttreten
+Das Kantonale Sozialamt hat folgende Aufgaben:
+a.
+Erarbeitung der Grundsätze für die Sozialhilfepolitik;
+b.
+Aufsicht über die kommunalen Sozialhilfebehörden;
+c.
+Vollzug der kantonalen Aufgaben in den Bereichen Sozialhilfe, Bevorschussung und Vollstreckung für Unterhaltsbeiträge und Asyl- und Flüchtlingswesen.
+2.8 Zentrale Informatik
+§ 22
+Organisation
 1
-Dieses Dienstordnung tritt am 1. Januar 2000 in Kraft.
+Die Zentrale Informatik ist wie folgt gegliedert:
+a.
+Leitung;
+b.
+IT Management Services;
+c.
+Digitale Transformation;
+d.
+IT-Arbeitsplatz;
+e.
+IT-Infrastruktur.
+§ 23
+Aufgaben
+1
+Die Aufgaben der Zentralen Informatik sind in der Verordnung über die Informatik (Informatikverordnung) vom 24. Januar 20178), in der Verordnung zum
+Gesetz über die elektronische Geschäftsabwicklung und Kommunikation (EGovernment-Verordnung, Vo E-GovG) vom 14. Dezember 20219), in der Verordnung über die Informationssicherheit (VIS) vom 11. März 200810) sowie in
+der Verordnung zum Projekt- und Projektportfolio-Management (VPPM) vom
+24. Januar 201711) geregelt.
 
-1) GS 30.6, SGS 175.15
-2) GS 33.1001
-3) GS 28.718, SGS 142.11
+8) SGS 140.51
+9) SGS 164.11
+10) SGS 162.51
+11) SGS 140.15
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 33.0996
+GS 2022.051
 
 142.11
 
 9
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -488,765 +506,28 @@ Wirkung
 
 Publiziert mit
 
-21.12.1999
+10.05.2022
 
-01.01.2000
+01.06.2022
 
 Erlass
 
 Erstfassung
 
-GS 33.0996
-
-25.09.2001
-
-01.01.2002
-
-§ 1 Abs. 1, lit. h.
-
-geändert
-
-GS 34.271
-
-25.09.2001
-
-01.01.2002
-
-§ 2 Abs. 1, lit. g.
-
-geändert
-
-GS 34.271
-
-25.09.2001
-
-01.01.2002
-
-§ 13
-
-totalrevidiert
-
-GS 34.271
-
-30.10.2001
-
-01.01.2002
-
-§ 3 Abs. 4
-
-geändert
-
-GS 34.313
-
-20.08.2002
-
-01.10.2002
-
-§ 2 Abs. 1, lit. a.
-
-geändert
-
-GS 34.587
-
-20.08.2002
-
-01.10.2002
-
-§ 2 Abs. 1, lit. e.
-
-aufgehoben
-
-GS 34.587
-
-20.08.2002
-
-01.10.2002
-
-§ 11
-
-aufgehoben
-
-GS 34.587
-
-11.04.2006
-
-01.04.2006
-
-§ 1 Abs. 1, lit. a.
-
-geändert
-
-GS 35.920
-
-11.04.2006
-
-01.04.2006
-
-§ 1 Abs. 1, lit. b.
-
-geändert
-
-GS 35.920
-
-11.04.2006
-
-01.04.2006
-
-§ 1 Abs. 1, lit. e.
-
-geändert
-
-GS 35.920
-
-11.04.2006
-
-01.04.2006
-
-§ 1 Abs. 1, lit. l.
-
-eingefügt
-
-GS 35.920
-
-11.04.2006
-
-01.04.2006
-
-§ 2 Abs. 2
-
-geändert
-
-GS 35.920
-
-11.04.2006
-
-01.04.2006
-
-§ 2 Abs. 4
-
-eingefügt
-
-GS 35.920
-
-11.04.2006
-
-01.04.2006
-
-§ 9 Abs. 1
-
-geändert
-
-GS 35.920
-
-17.06.2008
-
-01.09.2008
-
-§ 1 Abs. 1, lit. g.
-
-geändert
-
-GS 36.693
-
-17.06.2008
-
-01.09.2008
-
-§ 12
-
-totalrevidiert
-
-GS 36.693
-
-23.09.2008
-
-01.07.2008
-
-§ 1 Abs. 1, lit. k.
-
-aufgehoben
-
-GS 36.781
-
-23.09.2008
-
-01.07.2008
-
-§ 2 Abs. 2, lit. b.
-
-aufgehoben
-
-GS 36.781
-
-23.09.2008
-
-01.07.2008
-
-§8
-
-totalrevidiert
-
-GS 36.781
-
-02.06.2009
-
-01.07.2009
-
-§ 1 Abs. 1, lit. n.
-
-eingefügt
-
-GS 36.1140
-
-02.06.2009
-
-01.07.2009
-
-§ 8 Abs. 2
-
-eingefügt
-
-GS 36.1140
-
-02.11.2010
-
-01.12.2010
-
-§ 1 Abs. 1, lit. a., 8.
-
-eingefügt
-
-GS 37.238
-
-02.11.2010
-
-01.12.2010
-
-§ 1 Abs. 1, lit. o.
-
-geändert
-
-GS 37.238
-
-02.11.2010
-
-01.12.2010
-
-§5
-
-totalrevidiert
-
-GS 37.238
-
-02.11.2010
-
-01.12.2010
-
-§6
-
-Titel geändert
-
-GS 37.238
-
-02.11.2010
-
-01.12.2010
-
-§ 6 Abs. 2
-
-geändert
-
-GS 37.238
-
-02.11.2010
-
-01.12.2010
-
-§ 9 Abs. 1, lit. h.
-
-geändert
-
-GS 37.238
-
-02.11.2010
-
-01.12.2010
-
-§ 9 Abs. 3
-
-aufgehoben
-
-GS 37.238
-
-02.11.2010
-
-01.12.2010
-
-§ 13 Abs. 1, lit. a.
-
-geändert
-
-GS 37.238
-
-02.11.2010
-
-01.12.2010
-
-§ 13 Abs. 1, lit. b.
-
-geändert
-
-GS 37.238
-
-19.06.2012
-
-01.07.2012
-
-§ 1 Abs. 1, lit. d., 2.
-
-geändert
-
-GS 37.969
-
-19.06.2012
-
-01.07.2012
-
-§ 1 Abs. 1, lit. d., 3.
-
-eingefügt
-
-GS 37.969
-
-19.06.2012
-
-01.07.2012
-
-§ 1 Abs. 1, lit. d., 4.
-
-eingefügt
-
-GS 37.969
-
-19.06.2012
-
-01.07.2012
-
-§ 1 Abs. 1, lit. m.
-
-aufgehoben
-
-GS 37.969
-
-19.06.2012
-
-01.07.2012
-
-§ 1 Abs. 1, lit. p.
-
-eingefügt
-
-GS 37.969
-
-19.06.2012
-
-01.07.2012
-
-§ 2 Abs. 3
-
-aufgehoben
-
-GS 37.969
-
-19.06.2012
-
-01.07.2012
-
-§ 7a
-
-eingefügt
-
-GS 37.969
+GS 2022.051
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 33.0996
+GS 2022.051
 
 142.11
 
 10
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-19.06.2012
-
-01.07.2012
-
-§ 8 Abs. 1, lit. c.
-
-eingefügt
-
-GS 37.969
-
-19.06.2012
-
-01.07.2012
-
-§ 9 Abs. 1, lit. a., 4.
-
-eingefügt
-
-GS 37.969
-
-19.06.2012
-
-01.07.2012
-
-§ 9 Abs. 1, lit. b.
-
-geändert
-
-GS 37.969
-
-19.06.2012
-
-01.07.2012
-
-§ 9 Abs. 2
-
-geändert
-
-GS 37.969
-
-05.11.2013
-
-01.01.2014
-
-§ 6 Abs. 1
-
-geändert
-
-GS 38.295
-
-05.11.2013
-
-01.01.2014
-
-§ 6 Abs. 1, lit. d.
-
-geändert
-
-GS 38.295
-
-05.11.2013
-
-01.01.2014
-
-§7
-
-totalrevidiert
-
-GS 38.295
-
-05.11.2013
-
-01.01.2014
-
-§ 9 Abs. 1, lit. f., 4.
-
-geändert
-
-GS 38.295
-
-05.11.2013
-
-01.01.2014
-
-§ 9 Abs. 1, lit. h., 5.
-
-eingefügt
-
-GS 38.295
-
-05.11.2013
-
-01.01.2014
-
-§ 10
-
-totalrevidiert
-
-GS 38.295
-
-16.12.2014
-
-01.01.2015
-
-§ 2 Abs. 2, lit. a.
-
-geändert
-
-GS 2014.125
-
-16.12.2014
-
-01.01.2015
-
-§ 7a Abs. 1
-
-geändert
-
-GS 2014.125
-
-16.12.2014
-
-01.01.2015
-
-§ 7a Abs. 2
-
-eingefügt
-
-GS 2014.125
-
-16.12.2014
-
-01.01.2015
-
-§ 7a Abs. 3
-
-eingefügt
-
-GS 2014.125
-
-15.09.2015
-
-01.10.2015
-
-§ 2 Abs. 1, lit. g.
-
-geändert
-
-GS 2015.055
-
-15.09.2015
-
-01.10.2015
-
-§ 2 Abs. 1, lit. h.
-
-eingefügt
-
-GS 2015.055
-
-15.09.2015
-
-01.10.2015
-
-§ 7 Abs. 1, lit. b.
-
-aufgehoben
-
-GS 2015.055
-
-15.09.2015
-
-01.10.2015
-
-§ 7 Abs. 1, lit. c.
-
-aufgehoben
-
-GS 2015.055
-
-15.09.2015
-
-01.10.2015
-
-§ 9 Abs. 1, lit. f.
-
-geändert
-
-GS 2015.055
-
-15.09.2015
-
-01.10.2015
-
-§ 9 Abs. 1, lit. f., 1.
-
-aufgehoben
-
-GS 2015.055
-
-15.09.2015
-
-01.10.2015
-
-§ 9 Abs. 1, lit. f., 2.
-
-aufgehoben
-
-GS 2015.055
-
-15.09.2015
-
-01.10.2015
-
-§ 9 Abs. 1, lit. f., 3.
-
-aufgehoben
-
-GS 2015.055
-
-15.09.2015
-
-01.10.2015
-
-§ 9 Abs. 1, lit. f., 4.
-
-aufgehoben
-
-GS 2015.055
-
-15.09.2015
-
-01.10.2015
-
-§ 13a
-
-eingefügt
-
-GS 2015.055
-
-19.12.2017
-
-01.01.2018
-
-Ingress
-
-geändert
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1
-
-geändert
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. a.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. b.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. c.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. d.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. e.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. f.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. g.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. h.
-
-aufgehoben
-
-GS 2017.086
-
-15.12.2020
-
-01.01.2021
-
-§ 1 Abs. 1, lit. o.
-
-aufgehoben
-
-GS 2020.119
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0996
-
-142.11
-
-11
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1256,751 +537,14 @@ Publiziert mit
 
 Erlass
 
-21.12.1999
+10.05.2022
 
-01.01.2000
+01.06.2022
 
 Erstfassung
 
-GS 33.0996
-
-Ingress
-
-19.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.086
-
-§ 1 Abs. 1, lit. a.
-
-11.04.2006
-
-01.04.2006
-
-geändert
-
-GS 35.920
-
-§ 1 Abs. 1, lit. a., 8.
-
-02.11.2010
-
-01.12.2010
-
-eingefügt
-
-GS 37.238
-
-§ 1 Abs. 1, lit. b.
-
-11.04.2006
-
-01.04.2006
-
-geändert
-
-GS 35.920
-
-§ 1 Abs. 1, lit. d., 2.
-
-19.06.2012
-
-01.07.2012
-
-geändert
-
-GS 37.969
-
-§ 1 Abs. 1, lit. d., 3.
-
-19.06.2012
-
-01.07.2012
-
-eingefügt
-
-GS 37.969
-
-§ 1 Abs. 1, lit. d., 4.
-
-19.06.2012
-
-01.07.2012
-
-eingefügt
-
-GS 37.969
-
-§ 1 Abs. 1, lit. e.
-
-11.04.2006
-
-01.04.2006
-
-geändert
-
-GS 35.920
-
-§ 1 Abs. 1, lit. g.
-
-17.06.2008
-
-01.09.2008
-
-geändert
-
-GS 36.693
-
-§ 1 Abs. 1, lit. h.
-
-25.09.2001
-
-01.01.2002
-
-geändert
-
-GS 34.271
-
-§ 1 Abs. 1, lit. k.
-
-23.09.2008
-
-01.07.2008
-
-aufgehoben
-
-GS 36.781
-
-§ 1 Abs. 1, lit. l.
-
-11.04.2006
-
-01.04.2006
-
-eingefügt
-
-GS 35.920
-
-§ 1 Abs. 1, lit. m.
-
-19.06.2012
-
-01.07.2012
-
-aufgehoben
-
-GS 37.969
-
-§ 1 Abs. 1, lit. n.
-
-02.06.2009
-
-01.07.2009
-
-eingefügt
-
-GS 36.1140
-
-§ 1 Abs. 1, lit. o.
-
-02.11.2010
-
-01.12.2010
-
-geändert
-
-GS 37.238
-
-§ 1 Abs. 1, lit. o.
-
-15.12.2020
-
-01.01.2021
-
-aufgehoben
-
-GS 2020.119
-
-§ 1 Abs. 1, lit. p.
-
-19.06.2012
-
-01.07.2012
-
-eingefügt
-
-GS 37.969
-
-§ 2 Abs. 1
-
-19.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. a.
-
-20.08.2002
-
-01.10.2002
-
-geändert
-
-GS 34.587
-
-§ 2 Abs. 1, lit. a.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. b.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. c.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. d.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. e.
-
-20.08.2002
-
-01.10.2002
-
-aufgehoben
-
-GS 34.587
-
-§ 2 Abs. 1, lit. e.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. f.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. g.
-
-25.09.2001
-
-01.01.2002
-
-geändert
-
-GS 34.271
-
-§ 2 Abs. 1, lit. g.
-
-15.09.2015
-
-01.10.2015
-
-geändert
-
-GS 2015.055
-
-§ 2 Abs. 1, lit. g.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. h.
-
-15.09.2015
-
-01.10.2015
-
-eingefügt
-
-GS 2015.055
-
-§ 2 Abs. 1, lit. h.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 2
-
-11.04.2006
-
-01.04.2006
-
-geändert
-
-GS 35.920
-
-§ 2 Abs. 2, lit. a.
-
-16.12.2014
-
-01.01.2015
-
-geändert
-
-GS 2014.125
-
-§ 2 Abs. 2, lit. b.
-
-23.09.2008
-
-01.07.2008
-
-aufgehoben
-
-GS 36.781
-
-§ 2 Abs. 3
-
-19.06.2012
-
-01.07.2012
-
-aufgehoben
-
-GS 37.969
-
-§ 2 Abs. 4
-
-11.04.2006
-
-01.04.2006
-
-eingefügt
-
-GS 35.920
-
-§ 3 Abs. 4
-
-30.10.2001
-
-01.01.2002
-
-geändert
-
-GS 34.313
+GS 2022.051
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 33.0996
-
-142.11
-
-12
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§5
-
-02.11.2010
-
-01.12.2010
-
-totalrevidiert
-
-GS 37.238
-
-§6
-
-02.11.2010
-
-01.12.2010
-
-Titel geändert
-
-GS 37.238
-
-§ 6 Abs. 1
-
-05.11.2013
-
-01.01.2014
-
-geändert
-
-GS 38.295
-
-§ 6 Abs. 1, lit. d.
-
-05.11.2013
-
-01.01.2014
-
-geändert
-
-GS 38.295
-
-§ 6 Abs. 2
-
-02.11.2010
-
-01.12.2010
-
-geändert
-
-GS 37.238
-
-§7
-
-05.11.2013
-
-01.01.2014
-
-totalrevidiert
-
-GS 38.295
-
-§ 7 Abs. 1, lit. b.
-
-15.09.2015
-
-01.10.2015
-
-aufgehoben
-
-GS 2015.055
-
-§ 7 Abs. 1, lit. c.
-
-15.09.2015
-
-01.10.2015
-
-aufgehoben
-
-GS 2015.055
-
-§ 7a
-
-19.06.2012
-
-01.07.2012
-
-eingefügt
-
-GS 37.969
-
-§ 7a Abs. 1
-
-16.12.2014
-
-01.01.2015
-
-geändert
-
-GS 2014.125
-
-§ 7a Abs. 2
-
-16.12.2014
-
-01.01.2015
-
-eingefügt
-
-GS 2014.125
-
-§ 7a Abs. 3
-
-16.12.2014
-
-01.01.2015
-
-eingefügt
-
-GS 2014.125
-
-§8
-
-23.09.2008
-
-01.07.2008
-
-totalrevidiert
-
-GS 36.781
-
-§ 8 Abs. 1, lit. c.
-
-19.06.2012
-
-01.07.2012
-
-eingefügt
-
-GS 37.969
-
-§ 8 Abs. 2
-
-02.06.2009
-
-01.07.2009
-
-eingefügt
-
-GS 36.1140
-
-§ 9 Abs. 1
-
-11.04.2006
-
-01.04.2006
-
-geändert
-
-GS 35.920
-
-§ 9 Abs. 1, lit. a., 4.
-
-19.06.2012
-
-01.07.2012
-
-eingefügt
-
-GS 37.969
-
-§ 9 Abs. 1, lit. b.
-
-19.06.2012
-
-01.07.2012
-
-geändert
-
-GS 37.969
-
-§ 9 Abs. 1, lit. f.
-
-15.09.2015
-
-01.10.2015
-
-geändert
-
-GS 2015.055
-
-§ 9 Abs. 1, lit. f., 1.
-
-15.09.2015
-
-01.10.2015
-
-aufgehoben
-
-GS 2015.055
-
-§ 9 Abs. 1, lit. f., 2.
-
-15.09.2015
-
-01.10.2015
-
-aufgehoben
-
-GS 2015.055
-
-§ 9 Abs. 1, lit. f., 3.
-
-15.09.2015
-
-01.10.2015
-
-aufgehoben
-
-GS 2015.055
-
-§ 9 Abs. 1, lit. f., 4.
-
-05.11.2013
-
-01.01.2014
-
-geändert
-
-GS 38.295
-
-§ 9 Abs. 1, lit. f., 4.
-
-15.09.2015
-
-01.10.2015
-
-aufgehoben
-
-GS 2015.055
-
-§ 9 Abs. 1, lit. h.
-
-02.11.2010
-
-01.12.2010
-
-geändert
-
-GS 37.238
-
-§ 9 Abs. 1, lit. h., 5.
-
-05.11.2013
-
-01.01.2014
-
-eingefügt
-
-GS 38.295
-
-§ 9 Abs. 2
-
-19.06.2012
-
-01.07.2012
-
-geändert
-
-GS 37.969
-
-§ 9 Abs. 3
-
-02.11.2010
-
-01.12.2010
-
-aufgehoben
-
-GS 37.238
-
-§ 10
-
-05.11.2013
-
-01.01.2014
-
-totalrevidiert
-
-GS 38.295
-
-§ 11
-
-20.08.2002
-
-01.10.2002
-
-aufgehoben
-
-GS 34.587
-
-§ 12
-
-17.06.2008
-
-01.09.2008
-
-totalrevidiert
-
-GS 36.693
-
-§ 13
-
-25.09.2001
-
-01.01.2002
-
-totalrevidiert
-
-GS 34.271
-
-§ 13 Abs. 1, lit. a.
-
-02.11.2010
-
-01.12.2010
-
-geändert
-
-GS 37.238
-
-§ 13 Abs. 1, lit. b.
-
-02.11.2010
-
-01.12.2010
-
-geändert
-
-GS 37.238
-
-§ 13a
-
-15.09.2015
-
-01.10.2015
-
-eingefügt
-
-GS 2015.055
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0996
+GS 2022.051
