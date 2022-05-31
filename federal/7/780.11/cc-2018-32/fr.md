@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/32"
 title: "Ordonnance du 15 novembre 2017 sur la surveillance de la correspondance par poste et télécommunication (OSCPT)"
 short: "OSCPT"
 lang: "fr"
-version: "2019-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20191203/fr/xml/fedlex-data-admin-ch-eli-cc-2018-32-20191203-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2018-32-20220601-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la surveillance de la correspondance <br>par poste et téléco
 
 (OSCPT)
 
-du 15 novembre 2017 (Etat le 3 décembre 2019)
+du 15 novembre 2017 (Etat le 1<sup>er</sup> juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -138,6 +138,7 @@ En dehors des heures normales de travail et les jours fériés, le Service SCPT 
 - b. la transmission des mandats d’activation des surveillances en temps réel selon les art. 54 à 59;
 - c. la transmission des mandats d’exécution des surveillances rétroactives selon les art. 60 à 63, 65 et 66 qui ont été déclarées urgentes;
 - d. la transmission des mandats d’exécution de recherches en cas d’urgence et de recherches de personnes condamnées selon les art. 67 et 68, excepté l'analyse de la couverture réseau préalablement à une recherche par champ d’antennes selon l'art. 64;
+- d<sup>bis</sup>.[^7] la transmission des mandats de localisation par téléphonie mobile de terroristes potentiels selon l’art. 68*a*;
 - e. la levée de dérangements.
 
 <sup>2</sup> Les FST, à l’exception de ceux ayant des obligations restreintes en matière de surveillance visés à l’art. 51, et les fournisseurs de services de communication dérivés ayant des obligations étendues en matière de surveillance visés à l’art. 52 doivent être en mesure d’apporter un soutien au Service SCPT pour lui permettre de fournir en tout temps les prestations mentionnées à l’al. 1. Le Service SCPT doit pouvoir les joindre en tout temps.
@@ -156,7 +157,8 @@ Le Service SCPT publie chaque année une statistique des surveillances ordonnée
 - b. le nombre de mesures de surveillance rétroactive;
 - c. le nombre de renseignements;
 - d. le nombre de recherches en cas d’urgence;
-- e. le nombre de recherches de personnes condamnées.
+- e. le nombre de recherches de personnes condamnées;
+- f.[^8] le nombre de localisations par téléphonie mobile de terroristes potentiels.
 
 <sup>2</sup>
 
@@ -164,7 +166,7 @@ La statistique selon l’al. 1 indique:
 
 - a. le type d’infraction;
 - b. le canton dont relève l’autorité qui a ordonné la mesure ou la désignation de l’autorité de la Confédération dont il s’agit; pour des recherches en cas d’urgence, il peut aussi s’agir d’une autorité de la Principauté de Liechtenstein; dans le cas d’une demande de renseignements, l’autorité cantonale ou fédérale ayant fait la demande (art. 1, al. 2, let. c à f);
-- c. le type de renseignements, de surveillance, de recherche d’urgence ou de recherche de personnes condamnées;
+- c.[^9] le type de renseignements, de surveillance, de recherche en cas d’urgence, de recherche de personnes condamnées ou de localisation par téléphonie mobile de terroristes potentiels;
 - d. le cas échéant, la durée de la surveillance;
 - e. les émoluments;
 - f. les indemnités.
@@ -225,7 +227,7 @@ Les types de surveillance qui peuvent être ordonnés sont les suivants:
 
 ###### Art. 17 Demandes de renseignements
 
-<sup>1</sup> Les demandes de renseignement des autorités visées à l’art. 15 LSCPT aux FST, aux fournisseurs de services de communication dérivés et aux exploitants de réseaux de télécommunication internes, ainsi que les renseignements fournis en retour à ces autorités, sont transmis par le biais du système de traitement, conformément à l’OST-SCPT[^7], via une procédure d’appel en ligne ou via les interfaces prévues.
+<sup>1</sup> Les demandes de renseignement des autorités visées à l’art. 15 LSCPT aux FST, aux fournisseurs de services de communication dérivés et aux exploitants de réseaux de télécommunication internes, ainsi que les renseignements fournis en retour à ces autorités, sont transmis par le biais du système de traitement, conformément à l’OST-SCPT[^10], via une procédure d’appel en ligne ou via les interfaces prévues.
 
 <sup>2</sup> Dans le cas où la transmission en ligne via le système de traitement n’est pas possible pour des raisons techniques, les demandes de renseignements et les réponses correspondantes peuvent être transmises au Service SCPT par poste ou télécopie.
 
@@ -255,7 +257,7 @@ Les types de surveillance qui peuvent être ordonnés sont les suivants:
 
 ###### Art. 20 Saisie d’indications relatives aux personnes dans le cas de services de communication mobile
 
-<sup>1</sup> Pour les services de communication mobile, les FST et les revendeurs visés à l’art. 2, let. f, LSCPT vérifient, lors de la remise du moyen d’accès ou de la première activation du service, l’identité de l’usager au moyen d’un passeport, d’une carte d’identité ou d’un titre de séjour au sens des art. 71 et 71*a* de l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour et à l’exercice d’une activité lucrative[^8]. Une copie lisible du document d’identité doit être conservée.
+<sup>1</sup> Pour les services de communication mobile, les FST et les revendeurs visés à l’art. 2, let. f, LSCPT vérifient, lors de la remise du moyen d’accès ou de la première activation du service, l’identité de l’usager au moyen d’un passeport, d’une carte d’identité ou d’un titre de séjour au sens des art. 71 et 71*a* de l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour et à l’exercice d’une activité lucrative[^11]. Une copie lisible du document d’identité doit être conservée.
 
 <sup>2</sup>
 
@@ -273,7 +275,7 @@ S’agissant des personnes physiques, les indications ci-après sont saisies:
 S’agissant des personnes morales, les indications ci-après sont saisies:
 
 - a. le nom, le siège et les coordonnées;
-- b. le numéro d’identification de l’entreprise (IDE) en application de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises[^9];
+- b. le numéro d’identification de l’entreprise (IDE) en application de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises[^12];
 - c. si ces données sont disponibles: les nom et prénom des usagers des services du fournisseur.
 
 <sup>4</sup>
@@ -305,7 +307,7 @@ Le Service SCPT déclare un fournisseur de services de communication dérivés c
 - a. 100 demandes de renseignements au cours des douze derniers mois (date de référence: 30 juin);
 - b. un chiffre d’affaires annuel en Suisse de 100 millions de francs pendant deux exercices consécutifs, une grande partie de l’activité commerciale devant consister dans la fourniture de services de communication dérivés, et 5000 usagers.
 
-<sup>2</sup> Si un fournisseur contrôle, au sens de l’art. 963, al. 2, du code des obligations[^10], une ou plusieurs entreprises tenues d’établir des comptes, le fournisseur et les entreprises contrôlées sont considérés comme une unité pour le calcul des valeurs selon l’al. 1.
+<sup>2</sup> Si un fournisseur contrôle, au sens de l’art. 963, al. 2, du code des obligations[^13], une ou plusieurs entreprises tenues d’établir des comptes, le fournisseur et les entreprises contrôlées sont considérés comme une unité pour le calcul des valeurs selon l’al. 1.
 
 <sup>3</sup> Les fournisseurs qui dépassent ou n’atteignent plus les valeurs selon l’al. 1, let. b, le communiquent par écrit au Service SCPT, pièces justificatives à l’appui, dans les trois mois suivant la fin de l’exercice.
 
@@ -388,6 +390,8 @@ Les types de recherche de personnes condamnées (art. 68) que les fournisseurs c
 - b surveillance en temps réel du contenu et des données secondaires de services d’accès au réseau ou d’applications (art. 68, let. b);
 - c. surveillance en temps réel des données secondaires de services d’accès au réseau ou d’applications (art. 68, let. c);
 - d. surveillance rétroactive des données secondaires de services d’accès au réseau ou d’applications (art. 68, let. d).
+
+<sup>5</sup> Les fournisseurs concernés doivent exécuter la localisation par téléphonie mobile de terroristes potentiels au moyen de la surveillance en temps réel des données secondaires de services d’accès au réseau et d’applications (art. 68*a*).[^14]
 
 ## Section 2 Assurance de la qualité
 
@@ -574,15 +578,15 @@ La demande de renseignements contient, à des fins d’identification, les indic
 
 Le type de renseignements IR_9_NAT a pour objet les indications ci-après en lien avec des procédures de traduction d’adresses de réseau, si nécessaire pour l’identification:
 
-- a.[^11] l’adresse IP source avant ou après la traduction;
-- b.[^12] le numéro de port source avant ou après la traduction.
+- a.[^15] l’adresse IP source avant ou après la traduction;
+- b.[^16] le numéro de port source avant ou après la traduction.
 
 <sup>2</sup>
 
 La demande de renseignements contient les indications ci-après concernant la procédure de traduction d’adresses de réseau:
 
-- a.[^13] l’adresse IP source avant ou après la traduction;
-- b.[^14] le numéro de port source avant ou après la traduction;
+- a.[^17] l’adresse IP source avant ou après la traduction;
+- b.[^18] le numéro de port source avant ou après la traduction;
 - c. si nécessaire pour l’identification, l’adresse IP publique de destination;
 - d. si nécessaire pour l’identification, le numéro de port de destination;
 - e. le type de protocole de transport;
@@ -597,7 +601,7 @@ La demande de renseignements contient les indications ci-après concernant la pr
 Le type de renseignements IR_10_TEL a pour objet les indications ci-après sur les usagers de services de téléphonie et multimédia:
 
 - a. si disponible, l’identifiant de l’usager (par ex. numéro de client);
-- b.[^15] pour les services de communication mobile, les indications relatives à la personne physique ou morale selon l’art. 20 et, si ces données sont connues, d’autres coordonnées et le sexe de la personne physique;
+- b.[^19] pour les services de communication mobile, les indications relatives à la personne physique ou morale selon l’art. 20 et, si ces données sont connues, d’autres coordonnées et le sexe de la personne physique;
 - c. pour les autres services de téléphonie et multimédia, les données d’identification selon l’art. 19 et, si ces données sont connues, les indications relatives à la personne physique ou morale, d’autres coordonnées et le sexe de la personne physique;
 - d.
   les indications ci-après sur chacun des services de téléphonie et multimédia du fournisseur utilisés par l’usager:
@@ -733,7 +737,7 @@ Le type de renseignements IR_17_PAY a pour objet les indications ci-après sur l
 
 <sup>3</sup>
 
-La demande de renseignements précise la période sur laquelle porte la requête. Elle contient au moins un des critères de recherche suivants:[^16]
+La demande de renseignements précise la période sur laquelle porte la requête. Elle contient au moins un des critères de recherche suivants:[^20]
 
 - a. l’identifiant de l’usager (par ex. numéro de client);
 - b. l’identifiant du service (par ex. numéro de téléphone, SIP URI, nom d’utilisateur);
@@ -893,10 +897,13 @@ Le type de surveillance RT_23_NA_CC_IRI a pour objet la surveillance en temps r�
 
 ###### Art. 56 Type de surveillance RT_24_TEL_IRI: surveillance en temps réel des données secondaires de services de téléphonie et multimédia
 
-Le type de surveillance RT_24_TEL_IRI a pour objet la surveillance en temps réel d’un service de téléphonie ou multimédia, y compris, le cas échéant, des services convergents, en particulier les SMS, la messagerie vocale et les services de communication riches. Doivent être transmises en temps réel les données secondaires ci-après des communications émises, traitées ou reçues via le service surveillé:
+<sup>1</sup>
+
+Le type de surveillance RT_24_TEL_IRI a pour objet la surveillance en temps réel d’un service de téléphonie et multimédia, y compris, le cas échéant, des services convergents, en particulier les SMS, la messagerie vocale et les services de communication riches. Doivent être transmises en temps réel les données secondaires ci-après des communications émises, traitées ou reçues via les services surveillés:[^21]
 
 - a. la date et l’heure des procédures de connexion et de déconnexion, ainsi que leur résultat;
-- b. les données d’authentification, d’autorisation et de comptabilité (informations AAA) du service surveillé et les informations relatives aux événements d’enregistrement et de souscription ainsi que les réponses correspondantes, en particulier l’identifiant d’usager (par ex. SIP URI, IMPI), et, dans le cas de la téléphonie mobile, l’IMSI, ainsi que, le cas échéant, les adresses IP et les numéros de port du client et du serveur et les indications concernant le protocole utilisé;
+- b.[^22] les données d’authentification, d’autorisation et de comptabilité (informations AAA) des services surveillés et les informations relatives aux événements d’enregistrement et de souscription ainsi que les réponses correspondantes, en particulier l’identifiant d’usager (par ex. SIP URI, IMPI) et, dans le cas de la téléphonie mobile, l’IMSI;
+- b<sup>bis</sup>.[^23] le cas échéant, les adresses IP et les numéros de port du client et du serveur ainsi que les indications concernant le protocole utilisé;
 - c. les informations de signalisation, en particulier celles relatives au système serveur, au statut de l’usager et à la qualité du service;
 - d. le cas échéant, les informations de présence;
 - e.
@@ -1032,11 +1039,11 @@ L’autorité qui ordonne la surveillance fait effectuer, de manière autonome, 
 
 ###### Art. 66 Type de surveillance AS_34: recherche par champ d’antennes
 
-<sup>1</sup> Le type de surveillance AS_34 a pour objet la surveillance rétroactive de toutes les communications, tentatives d’établissement de communications et de tous les accès au réseau effectués via une cellule de téléphonie mobile ou un point d’accès public déterminé au réseau WLAN pendant une période pouvant aller jusqu’à deux heures.[^17]
+<sup>1</sup> Le type de surveillance AS_34 a pour objet la surveillance rétroactive de toutes les communications, tentatives d’établissement de communications et de tous les accès au réseau effectués via une cellule de téléphonie mobile ou un point d’accès public déterminé au réseau WLAN pendant une période pouvant aller jusqu’à deux heures.[^24]
 
 <sup>2</sup> Le FST livre les données secondaires selon les art. 60 et 61 des communications au sens de l’al. 1.
 
-## Section 11 Recherche en cas d’urgence et recherche de personnes condamnées
+## Section 11 Recherche en cas d’urgence, recherche de personnes condamnées et localisation par téléphonie mobile de terroristes potentiels[^25]
 
 ###### Art. 67 Types de surveillance EP: recherche en cas d’urgence
 
@@ -1059,6 +1066,16 @@ Les types de surveillance pouvant être ordonnés pour la recherche de personnes
 - b. un des types de surveillance en temps réel des données secondaires de services d’accès au réseau ou d’applications selon les art. 54, 56 ou 58;
 - c. un des types de surveillance rétroactive des données secondaires de services d’accès au réseau ou d’applications selon les art. 60 à 63;
 - d. une recherche par champ d’antennes selon l’art. 66 et les mesures préalables s’y rapportant selon les art. 64 et 65.
+
+###### Art. 68a[^26] Type de surveillance ML_50_RT: localisation par téléphonie mobile en temps réel de terroristes potentiels
+
+<sup>1</sup> Le type de surveillance qui peut être ordonné pour la localisation par téléphonie mobile de terroristes potentiels en vertu de l’art. 23*q*, al. 3, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^27] est ML_50_RT.
+
+<sup>2</sup> Ce type de surveillance a pour objet la combinaison de la surveillance en temps réel, à des fins de localisation par téléphonie mobile, des données secondaires de services d’accès au réseau mobile, de services mobiles de téléphonie et multimédia et, le cas échéant, de services mobiles convergents, en particulier les SMS, la messagerie vocale et les services de communication riches.
+
+<sup>3</sup> S’agissant des services d’accès au réseau mobile, les données secondaires des communications doivent être transmises conformément à l’art. 54, al. 2, let. a à c, g et h, et al. 3.
+
+<sup>4</sup> S’agissant des services mobiles de téléphonie et multimédia et des services mobiles convergents, les données secondaires des communications doivent être transmises conformément à l’art. 56, al. 1, let. a, b, d et e, ch. 1 et 9, et al. 2.
 
 ## Section 12 Identifiants externes au réseau
 
@@ -1092,13 +1109,13 @@ Le Service SCPT met à disposition des formulaires et des interfaces électroniq
 
 ###### Art. 72 Abrogation d’un autre acte
 
-L’ordonnance du 31 octobre 2001 sur la surveillance de la correspondance par poste et télécommunication[^18] est abrogée.
+L’ordonnance du 31 octobre 2001 sur la surveillance de la correspondance par poste et télécommunication[^28] est abrogée.
 
 ###### Art. 73 Modification d’autres actes
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^19]
+…[^29]
 
 ###### Art. 74 Dispositions transitoires
 
@@ -1121,13 +1138,21 @@ Au plus tard 24 mois après l’entrée en vigueur de la présente ordonnance:
 
 <sup>7</sup>
 
-Jusqu’à la mise en service du nouveau système de traitement dont l’acquisition est prévue avec le programme «Surveillance des télécommunications»[^20]:
+Jusqu’à la mise en service du nouveau système de traitement dont l’acquisition est prévue avec le programme «Surveillance des télécommunications»[^30]:
 
 - a. le Service SCPT peut établir les statistiques (art. 12) selon l’ancien droit;
 - b. les demandes de renseignements (art. 35 à 48) et les surveillances (art. 54 à 68) continuent d’être traitées avec le système, les formats et les formulaires existants; les données sont transmises par un mode de transmission sûr autorisé par le Service SCPT, par poste ou par télécopie; l’art. 17, al. 1 et 2, n’est pas applicable;
 - c. la fourniture de renseignements fondés sur une recherche flexible de nom selon l’art. 27 en relation avec les art. 35, 40, 42 et 43 n’est pas possible; une fois le nouveau système de traitement en service, seuls les FST et les fournisseurs de services de communication dérivés ayant des obligations étendues en matière de renseignements visés à l’art. 22 qui auront adapté leurs systèmes seront en mesure de les livrer.
 
 <sup>8</sup> Au plus tard 12 mois après la mise en service du nouveau système de traitement, les FST et les fournisseurs de services de communication dérivés ayant des obligations étendues en matière de renseignements visés à l’art. 22 adaptent leurs systèmes pour être en mesure de livrer les renseignements selon les art. 35 à 37 et 40 à 42, ainsi que l’art. 27 en relation avec les art. 35, 40 et 42 de manière automatisée, via l’interface de consultation du système de traitement (art. 18, al. 2), et d’exécuter les recherches flexibles de nom selon l’art. 27 en relation avec les art. 35, 40, 42 et 43.
+
+###### Art. 74a[^31] Disposition transitoire relative à la modification du 4 mai 2022 concernant la localisation par téléphonie mobile de terroristes potentiels
+
+<sup>1</sup> Le Service SCPT adapte son système de traitement dans les douze mois qui suivent le renouvellement de ses composants en temps réel afin de pouvoir exécuter les localisations par téléphonie mobile de terroristes potentiels de manière standardisée et les saisir dans la statistique.
+
+<sup>2</sup> Les FST, à l’exception de ceux ayant des obligations restreintes en matière de surveillance (art. 51), et les fournisseurs de services de communication dérivés ayant des obligations étendues en matière de surveillance (art. 52) adaptent leurs systèmes dans les douze mois qui suivent le renouvellement des composants en temps réel du système de traitement afin d’exécuter les localisations par téléphonie mobile de terroristes potentiels (art. 68*a*) de manière standardisée.
+
+<sup>3</sup> Tant que les localisations par téléphonie mobile de terroristes potentiels ne peuvent être exécutées de manière standardisée conformément à l’art. 68*a*, les fournisseurs exécutent en lieu et place les types de surveillance prévus à l’art. 54 et, au besoin, aux art. 56 et 63. Le Service SCPT transmet aux autorités habilitées les données visées aux art. 54 et 63. Il ne transmet les données visées à l’art. 56 que dans les limites de l’art. 68*a*. Si son système de traitement ne peut pas assurer ce tri, il ne transmet aucune donnée. Il détruit les données qui ne sont pas transmises. Les émoluments et les indemnités sont calculés en fonction des types de surveillance ordonnés (art. 54, 56 et 63).
 
 ###### Art. 75 Entrée en vigueur
 
@@ -1194,17 +1219,28 @@ Annexe
 [^4]: RS 121
 [^5]: RS 121.1
 [^6]: RS 780.12
-[^7]: RS 780.12
-[^8]: RS 142.201
-[^9]: RS 431.03
-[^10]: RS 220
-[^11]: Erratum du 9 avr. 2019 (RO 2019 1201).
-[^12]: Erratum du 9 avr. 2019 (RO 2019 1201).
-[^13]: Erratum du 9 avr. 2019 (RO 2019 1201).
-[^14]: Erratum du 9 avr. 2019 (RO 2019 1201).
-[^15]: Erratum du 3 déc. 2019 (RO 2019 4085).
-[^16]: Erratum du 6 mars 2018 (RO 2018 989).
-[^17]: Erratum du 3 juil. 2018, ne concerne que le texte italien (RO 2018 2551).
-[^18]: [RO 2001 3111, 2004 1431 2021 art. 7 3383, 2006 4705 ch. II 77, 2007 4029, 2011 5955, 2016 4337 ch. II, 2017 4151 annexe 4 ch. II 11]
-[^19]: Les mod. peuvent être cosultées au RO 2018 147.
-[^20]: FF 2015 2809
+[^7]: Introduite par le ch. I 12 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
+[^8]: Introduite par le ch. I 12 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
+[^9]: Nouvelle teneur selon le ch. I 12 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
+[^10]: RS 780.12
+[^11]: RS 142.201
+[^12]: RS 431.03
+[^13]: RS 220
+[^14]: Introduit par le ch. I 12 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
+[^15]: Erratum du 9 avr. 2019 (RO 2019 1201).
+[^16]: Erratum du 9 avr. 2019 (RO 2019 1201).
+[^17]: Erratum du 9 avr. 2019 (RO 2019 1201).
+[^18]: Erratum du 9 avr. 2019 (RO 2019 1201).
+[^19]: Erratum du 3 déc. 2019 (RO 2019 4085).
+[^20]: Erratum du 6 mars 2018 (RO 2018 989).
+[^21]: Nouvelle teneur selon le ch. I 12 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
+[^22]: Nouvelle teneur selon le ch. I 12 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
+[^23]: Introduite par le ch. I 12 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
+[^24]: Erratum du 3 juil. 2018, ne concerne que le texte italien (RO 2018 2551).
+[^25]: Nouvelle teneur selon le ch. I 12 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
+[^26]: Introduit par le ch. I 12 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).
+[^27]: RS 120
+[^28]: [RO 2001 3111, 2004 1431 2021 art. 7 3383, 2006 4705 ch. II 77, 2007 4029, 2011 5955, 2016 4337 ch. II, 2017 4151 annexe 4 ch. II 11]
+[^29]: Les mod. peuvent être consultées au RO 2018 147.
+[^30]: FF 2015 2809
+[^31]: Introduit par le ch. I 12 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2022 301).

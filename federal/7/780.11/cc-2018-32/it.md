@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/32"
 title: "Ordinanza del 15 novembre 2017 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OSCPT)"
 short: "OSCPT"
 lang: "it"
-version: "2019-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20191203/it/xml/fedlex-data-admin-ch-eli-cc-2018-32-20191203-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2018-32-20220601-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla sorveglianza della corrispondenza postale <br>e del traffico 
 
 (OSCPT)
 
-del 15 novembre 2017 (Stato 3 dicembre 2019)
+del 15 novembre 2017 (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -139,6 +139,7 @@ Al di fuori degli orari d’ufficio ordinari e nei giorni festivi il Servizio SC
 - b. la trasmissione dei mandati di sorveglianza in tempo reale secondo gli articoli 54–59;
 - c. la trasmissione degli incarichi di esecuzione della sorveglianza retroattiva dichiarata urgente secondo gli articoli 60–63, 65 e 66;
 - d. la trasmissione degli incarichi di ricerca d’emergenza e ricerca di condannati secondo gli articoli 67 e 68, eccettuata l’analisi della copertura di rete in vista di una ricerca per zona di copertura dell’antenna secondo l’articolo 64;
+- d<sup>bis</sup>.[^7] la trasmissione dei mandati di localizzazione di potenziali terroristi tramite telefonia mobile secondo l’articolo 68*a*;
 - e. la riparazione di guasti.
 
 <sup>2</sup> I FST, esclusi quelli con obblighi di sorveglianza ridotti ai sensi dell’articolo 51, e i fornitori di servizi di comunicazione derivati con obblighi di sorveglianza supplementari ai sensi dell’articolo 52 devono essere in grado di assistere il Servizio SCPT in modo tale da permettergli di eseguire in qualsiasi momento le prestazioni di cui al capoverso 1. Devono essere raggiungibili in qualsiasi momento per il Servizio SCPT.
@@ -157,7 +158,8 @@ Il Servizio SCPT pubblica annualmente una statistica delle sorveglianze ordinate
 - b. misure di sorveglianza retroattiva;
 - c. informazioni;
 - d. ricerche d’emergenza;
-- e. ricerche di condannati.
+- e. ricerche di condannati;
+- f.[^8] localizzazioni di potenziali terroristi tramite telefonia mobile.
 
 <sup>2</sup>
 
@@ -165,7 +167,7 @@ La statistica di cui al capoverso 1 indica:
 
 - a. il tipo di reato;
 - b. il Cantone di provenienza dell’autorità che dispone la sorveglianza o l’autorità federale che dispone la sorveglianza oppure, nel caso delle ricerche d’emergenza, anche un’autorità del Principato del Liechtenstein, oppure, per le informazioni, l’autorità cantonale o federale competente (art. 1 cpv. 1 lett. c–f);
-- c. il tipo di informazione, di sorveglianza, di ricerca d’emergenza e di ricerca di condannati;
+- c.[^9] il tipo di informazione, di sorveglianza, di ricerca d’emergenza, di ricerca di condannati e di localizzazione di potenziali terroristi tramite telefonia mobile;
 - d. la durata della sorveglianza, se del caso;
 - e. gli emolumenti;
 - f. le indennità.
@@ -226,7 +228,7 @@ Possono essere ordinati i tipi di sorveglianza seguenti:
 
 ###### Art. 17 Domande di informazioni
 
-<sup>1</sup> Le domande di informazioni delle autorità di cui all’articolo 15 LSCPT rivolte ai FST, ai fornitori di servizi di comunicazione derivati e ai gestori di reti di telecomunicazione interne, nonché le informazioni fornite da questi alle autorità sono trasmesse con procedura di richiamo o mediante le interfacce tramite il sistema di trattamento secondo l’OST-SCPT[^7].
+<sup>1</sup> Le domande di informazioni delle autorità di cui all’articolo 15 LSCPT rivolte ai FST, ai fornitori di servizi di comunicazione derivati e ai gestori di reti di telecomunicazione interne, nonché le informazioni fornite da questi alle autorità sono trasmesse con procedura di richiamo o mediante le interfacce tramite il sistema di trattamento secondo l’OST-SCPT[^10].
 
 <sup>2</sup> Se la procedura di richiamo tramite il sistema di trattamento non è disponibile per motivi tecnici, le domande di informazioni e le informazioni fornite alle autorità possono essere inoltrate al Servizio SCPT per posta o telefax.
 
@@ -256,7 +258,7 @@ Possono essere ordinati i tipi di sorveglianza seguenti:
 
 ###### Art. 20 Registrazione dei dati degli utenti dei servizi di telefonia mobile
 
-<sup>1</sup> Alla consegna dei mezzi di accesso o alla prima attivazione del servizio, i FST e i rivenditori di cui all’articolo 2 lettera f LSCPT devono verificare l’identità degli utenti dei servizi di telefonia mobile sulla scorta di un passaporto, di una carta d’identità o di una carta di soggiorno ai sensi degli articoli 71 e 71*a* dell’ordinanza del 24 ottobre 2007[^8] sull’ammissione, il soggiorno e l’attività lucrativa. Una copia ben leggibile del documento d’identità deve essere conservata.
+<sup>1</sup> Alla consegna dei mezzi di accesso o alla prima attivazione del servizio, i FST e i rivenditori di cui all’articolo 2 lettera f LSCPT devono verificare l’identità degli utenti dei servizi di telefonia mobile sulla scorta di un passaporto, di una carta d’identità o di una carta di soggiorno ai sensi degli articoli 71 e 71*a* dell’ordinanza del 24 ottobre 2007[^11] sull’ammissione, il soggiorno e l’attività lucrativa. Una copia ben leggibile del documento d’identità deve essere conservata.
 
 <sup>2</sup>
 
@@ -274,7 +276,7 @@ Per le persone fisiche devono essere rilevate le seguenti indicazioni:
 Per le persone giuridiche devono essere rilevate le seguenti indicazioni:
 
 - a. il nome, la sede e i dati di contatto;
-- b. il numero d’identificazione delle imprese (IDI) secondo la legge federale del 18 giugno 2010[^9] sul numero d’identificazione delle imprese;
+- b. il numero d’identificazione delle imprese (IDI) secondo la legge federale del 18 giugno 2010[^12] sul numero d’identificazione delle imprese;
 - c. se disponibili, i cognomi e i nomi degli utenti dei servizi del fornitore.
 
 <sup>4</sup>
@@ -307,7 +309,7 @@ Il servizio SCPT dichiara che un fornitore di servizi di comunicazione derivati 
 - a. 100 domande di informazioni negli ultimi 12 mesi (data di riferimento: 30 giugno);
 - b. un fatturato annuo in Svizzera di 100 milioni di franchi per due esercizi consecutivi, se gran parte dell’attività commerciale consiste nel fornire servizi di comunicazione derivati, e 5000 utenti che utilizzano i servizi del fornitore.
 
-<sup>2</sup> Se un fornitore controlla ai sensi dell’articolo 963 capoverso 2 del Codice delle obbligazioni[^10] una o più imprese soggette all’obbligo di presentare i conti, per il calcolo dei valori di cui al capoverso 1 il fornitore e le imprese controllate sono considerati come un’unità.
+<sup>2</sup> Se un fornitore controlla ai sensi dell’articolo 963 capoverso 2 del Codice delle obbligazioni[^13] una o più imprese soggette all’obbligo di presentare i conti, per il calcolo dei valori di cui al capoverso 1 il fornitore e le imprese controllate sono considerati come un’unità.
 
 <sup>3</sup> I fornitori che superano o non raggiungono i valori di cui al capoverso 1 lettera b devono comunicarlo per scritto al Servizio SCPT entro tre mesi dalla chiusura dell’esercizio annuale e consegnare i giustificativi corrispondenti.
 
@@ -390,6 +392,8 @@ I fornitori interessati devono eseguire i seguenti tipi di ricerche di condannat
 - b. la sorveglianza in tempo reale dei contenuti e dei metadati per i servizi di accesso alla rete o per le applicazioni (art. 68 lett. b);
 - c. la sorveglianza in tempo reale dei metadati per i servizi di accesso alla rete o per le applicazioni (art. 68 lett. c);
 - d. la sorveglianza retroattiva dei metadati per i servizi di accesso alla rete o per le applicazioni (art. 68 lett. d).
+
+<sup>5</sup> I fornitori interessati devono eseguire la localizzazione di potenziali terroristi tramite telefonia mobile mediante la sorveglianza in tempo reale dei metadati per i servizi di accesso alla rete o per le applicazioni (art. 68*a*).[^14]
 
 ## Sezione 2: Garanzia della qualità
 
@@ -571,7 +575,7 @@ La domanda di informazioni contiene indicazioni sulla procedura di traduzione NA
 - e. se necessario per l’identificazione, il tipo di protocollo di trasporto;
 - f. il momento a cui si riferisce, con data e ora.
 
-###### Art. 39[^11] Tipo di informazione IR_9_NAT: informazioni su procedure di traduzione NAT
+###### Art. 39[^15] Tipo di informazione IR_9_NAT: informazioni su procedure di traduzione NAT
 
 <sup>1</sup>
 
@@ -600,7 +604,7 @@ La domanda di informazioni contiene le seguenti informazioni sulla procedura di 
 Il tipo di informazione IR_10_TEL comprende le seguenti indicazioni sugli utenti di servizi di telefonia e multimedia:
 
 - a. se disponibile, l’identificativo univoco dell’utente (p. es. il numero cliente);
-- b.[^12] per i servizi di telefonia mobile, le indicazioni relative alla persona fisica o giuridica secondo l’articolo 20 e, se noti, ulteriori dati di contatto e il sesso della persona fisica;
+- b.[^16] per i servizi di telefonia mobile, le indicazioni relative alla persona fisica o giuridica secondo l’articolo 20 e, se noti, ulteriori dati di contatto e il sesso della persona fisica;
 - c. per gli altri servizi di telefonia e multimedia, i dati identificativi di cui all’articolo 19 e, se noti, i dati sulla persona fisica o giuridica, ulteriori dati di contatto e il sesso della persona fisica;
 - d.
   le seguenti indicazioni per ogni servizio di telefonia e multimedia acquistato dall’utente presso il fornitore:
@@ -736,7 +740,7 @@ Il tipo di informazione IR_17_PAY comprende le seguenti informazioni sulle modal
 
 <sup>3</sup>
 
-La domanda di informazioni precisa il periodo a cui si riferisce la richiesta. Contiene almeno uno dei seguenti criteri di ricerca:[^13]
+La domanda di informazioni precisa il periodo a cui si riferisce la richiesta. Contiene almeno uno dei seguenti criteri di ricerca:[^17]
 
 - a. l’identificativo dell’utente (p. es. il numero cliente);
 - b. l’identificativo del servizio (p. es. numero di telefono, SIP URI, nome utente);
@@ -901,7 +905,8 @@ Il tipo di sorveglianza RT_23_NA_CC_IRI comprende la sorveglianza in tempo reale
 Il tipo di sorveglianza RT_24_TEL_IRI comprende la sorveglianza in tempo reale di un servizio di telefonia e multimedia e, se del caso, dei servizi convergenti, in particolare SMS, segreteria vocale e RCS. Devono essere trasmessi in tempo reale i seguenti metadati del traffico delle telecomunicazioni inviato, trattato o ricevuto tramite i servizi sorvegliati:
 
 - a. la data e l’ora delle procedure di login e di logout e il loro risultato;
-- b. le informazioni AAA dei servizi sorvegliati e le informazioni sugli eventi di registrazione e sottoscrizione nonché le relative risposte, in particolare l’identificativo dell’utente (p. es. SIP URI, IMPI) e, per le reti mobili, l’IMSI nonché, se del caso, gli indirizzi IP e i numeri di porta del client e del server e i dati sul protocollo usato;
+- b.[^18] le informazioni AAA dei servizi sorvegliati e le informazioni sugli eventi di registrazione e sottoscrizione nonché le relative risposte, in particolare l’identificativo dell’utente (p. es. SIP URI, IMPI) e, per le reti mobili, l’IMSI;
+- b<sup>bis</sup>.[^19] se del caso, gli indirizzi IP e i numeri di porta del client e del server e i dati sul protocollo usato;
 - c. le informazioni di segnalazione, in particolare quelle relative al sistema di servizio, allo stato dei partecipanti e alla qualità del servizio;
 - d. se del caso, le informazioni di presenza;
 - e.
@@ -1038,11 +1043,11 @@ L’autorità che dispone la sorveglianza fa eseguire di sua iniziativa comunica
 
 ###### Art. 66 Tipo di sorveglianza AS_34: ricerca per zona di copertura dell’antenna
 
-<sup>1</sup> Il tipo di sorveglianza AS_34 comprende la sorveglianza retroattiva di tutte le comunicazioni, i tentativi di comunicazione e gli accessi alla rete che hanno avuto luogo in un periodo di al massimo due ore mediante una determinata cella radio o un determinato punto di accesso WLAN pubblico.[^14]
+<sup>1</sup> Il tipo di sorveglianza AS_34 comprende la sorveglianza retroattiva di tutte le comunicazioni, i tentativi di comunicazione e gli accessi alla rete che hanno avuto luogo in un periodo di al massimo due ore mediante una determinata cella radio o un determinato punto di accesso WLAN pubblico.[^20]
 
 <sup>2</sup> Il FST trasmette i metadati del traffico delle telecomunicazioni secondo gli articoli 60 e 61 risultanti dal capoverso 1.
 
-## Sezione 11: Ricerca d’emergenza e ricerca di condannati
+## Sezione 11: Ricerca d’emergenza, ricerca di condannati e localizzazione di potenziali terroristi tramite telefonia mobile[^21]
 
 ###### Art. 67 Tipo di sorveglianza EP: ricerca d’emergenza
 
@@ -1065,6 +1070,16 @@ Per la ricerca di condannati secondo l’articolo 36 LSCPT possono essere ordina
 - b. uno dei tipi di sorveglianza in tempo reale dei metadati per i servizi di accesso alla rete o per le applicazioni di cui agli articoli 54, 56 o 58;
 - c. uno dei tipi di sorveglianza retroattiva dei metadati per i servizi di accesso alla rete o per le applicazioni di cui agli articoli 60–63;
 - d. la ricerca per zona di copertura dell’antenna di cui all’articolo 66 e i pertinenti preparativi di cui agli articoli 64 e 65.
+
+###### Art. 68a[^22] Tipo di sorveglianza ML_50_RT: localizzazione in tempo reale di potenziali terroristi tramite telefonia mobile
+
+<sup>1</sup> Per la localizzazione di potenziali terroristi tramite telefonia mobile secondo l’articolo 23*q* capoverso 3 della legge federale del 21 marzo 1997[^23] sulle misure per la salvaguardia della sicurezza interna può essere ordinato il tipo di sorveglianza ML_50_RT.
+
+<sup>2</sup> Questo tipo di sorveglianza comprende la combinazione della sorveglianza in tempo reale, ai fini della localizzazione tramite telefonia mobile, dei metadati per i servizi di accesso alla rete, per i servizi di telefonia e multimedia e, se del caso, per i servizi convergenti, in particolare SMS, segreteria vocale e RCS.
+
+<sup>3</sup> Per i servizi di accesso alla rete devono essere trasmessi i metadati del traffico delle telecomunicazioni secondo l’articolo 54 capoverso 2 lettere a–c, g e h nonché capoverso 3.
+
+<sup>4</sup> Per i servizi di telefonia e multimedia nonché per i servizi convergenti devono essere trasmessi i metadati del traffico delle telecomunicazioni secondo l’articolo 56 capoverso 1 lettere a, b, d ed e numeri 1 e 9, nonché capoverso 2.
 
 ## Sezione 12: Identificativi esterni alla rete
 
@@ -1098,13 +1113,13 @@ Il Servizio SCPT mette a disposizione i moduli e le interfacce che il servizio i
 
 ###### Art. 72 Abrogazione di un altro atto normativo
 
-L’ordinanza del 31 ottobre 2001<sup>[^15]</sup> sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni è abrogata.
+L’ordinanza del 31 ottobre 2001<sup>[^24]</sup> sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni è abrogata.
 
 ###### Art. 73 Modifica di altri atti normativi
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^16]
+...[^25]
 
 ###### Art. 74 Disposizioni transitorie
 
@@ -1127,13 +1142,21 @@ Al più tardi 24 mesi dopo l’entrata in vigore della presente ordinanza:
 
 <sup>7</sup>
 
-Fino alla messa in esercizio del nuovo sistema di trattamento, acquistato con il programma STC[^17]:
+Fino alla messa in esercizio del nuovo sistema di trattamento, acquistato con il programma STC[^26]:
 
 - a. il Servizio SCPT può allestire le statistiche (art. 12) secondo il diritto anteriore;
 - b. le informazioni (art. 35–48) e sorveglianze (art. 54–68) si svolgono ancora con il sistema esistente, i precedenti formati e i relativi moduli. Sono trasmesse con un mezzo di trasmissione sicuro autorizzato dal Servizio SCPT, per posta o telefax; l’articolo 17 capoversi 1 e 2 non è applicabile;
 - c. le informazioni con ricerca flessibile di nomi secondo l’articolo 27 in combinato disposto con gli articoli 35, 40, 42 e 43 non sono possibili; dalla messa in esercizio del nuovo sistema di trattamento sono eseguite soltanto con gli FST e i fornitori di servizi di telecomunicazione derivati con obblighi di informazione supplementari secondo l’articolo 22 che hanno debitamente adeguato i loro sistemi.
 
 <sup>8</sup> Al più tardi entro 12 mesi dalla messa in esercizio del nuovo sistema di trattamento, gli FST e i fornitori di servizi di comunicazione derivati con obblighi di informazione supplementari secondo l’articolo 22 adeguano i propri sistemi per poter fornire le informazioni di cui agli articoli 35–37 e 40–42 nonché articolo 27 in combinato disposto con gli articoli 35, 40, 42 in modo automatizzato tramite l’interfaccia di consultazione del sistema di trattamento (art. 18 cpv. 2) e per poter eseguire la ricerca flessibile dei nomi secondo l’articolo 27 in combinato disposto con gli articoli 35, 40, 42 e 43.
+
+###### Art. 74a[^27] Disposizione transitoria della modifica del 4 maggio 2022 relativa alla localizzazione di potenziali terroristi tramite telefonia mobile
+
+<sup>1</sup> Il Servizio SCPT adegua il suo sistema di trattamento entro 12 mesi dal rinnovo del componente di sistema per la sorveglianza in tempo reale al fine di poter eseguire le localizzazioni di potenziali terroristi tramite telefonia mobile in modo standardizzato e registrarle nella statistica.
+
+<sup>2</sup> I FST, eccetto quelli con obblighi di sorveglianza ridotti (art. 51), e i fornitori di servizi di comunicazione derivati con obblighi di sorveglianza supplementari (art. 52) adeguano i loro sistemi entro 12 mesi dal rinnovo del componente di sistema per la sorveglianza in tempo reale al fine di poter eseguire le localizzazioni di potenziali terroristi tramite telefonia mobile (art. 68*a*) in modo standardizzato.
+
+<sup>3</sup> Finché le localizzazioni di potenziali terroristi tramite telefonia mobile non possono essere eseguite in modo standardizzato secondo l’articolo 68*a*, i fornitori eseguono i tipi di sorveglianza secondo l’articolo 54 e, all’occorrenza, secondo gli articoli 56 e 63. Il Servizio SCPT trasmette alle autorità legittimate i dati di cui agli articoli 54 e 63. Trasmette i dati di cui all’articolo 56 soltanto nella misura prevista dall’articolo 68*a*. Se il suo sistema di trattamento non può garantire questa cernita, il Servizio SCPT non trasmette alcun dato. Distrugge i dati non trasmessi. Gli emolumenti e le indennità sono calcolati in funzione dei tipi di sorveglianza ordinati (art. 54, 56 e 63).
 
 ###### Art. 75 Entrata in vigore
 
@@ -1200,14 +1223,24 @@ Allegato
 [^4]: RS 121
 [^5]: RS 121.1
 [^6]: RS 780.11
-[^7]: RS 780.11
-[^8]: RS 142.201
-[^9]: RS 431.03
-[^10]: RS 220
-[^11]: La correzione del 9 apr. 2019 concerne soltanto il testo francese (RU 2019 1201).
-[^12]: La correzione del 3 dic. 2019 concerne soltanto il testo francese (RU 2019 4085).
-[^13]: La correzione del 6 mar. 2018 concerne soltanto il testo francese (RU 2018 989).
-[^14]: Correzione del 3 lug. 2018 (RU 2018 2551).
-[^15]: [RU 2001 3111, 2004 1431 2021 art. 7 3383, 2006 4705 n. II 77, 2007 4029, 2011 5955, 2016 4337 n. II, 2017 4151 all. 4 n. II 11]
-[^16]: Le mod. possono essere consultate alla RU 2018 147.
-[^17]: FF 2015 2543
+[^7]: Introdotta dal n. I 12 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^8]: Introdotta dal n. I 12 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^9]: Nuovo testo giusta il n. I 12 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^10]: RS 780.11
+[^11]: RS 142.201
+[^12]: RS 431.03
+[^13]: RS 220
+[^14]: Introdotto dal n. I 12 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^15]: La correzione del 9 apr. 2019 concerne soltanto il testo francese (RU 2019 1201).
+[^16]: La correzione del 3 dic. 2019 concerne soltanto il testo francese (RU 2019 4085).
+[^17]: La correzione del 6 mar. 2018 concerne soltanto il testo francese (RU 2018 989).
+[^18]: Nuovo testo giusta il n. I 12 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^19]: Introdotta dal n. I 12 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^20]: Correzione del 3 lug. 2018 (RU 2018 2551).
+[^21]: Nuovo testo giusta il n. I 12 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^22]: Introdotto dal n. I 12 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^23]: RS 120
+[^24]: [RU 2001 3111; 2004 1431, 2021 art. 7, 3383; 2006 4705 n. II 77; 2007 4029; 2011 5955; 2016 4337 n. II; 2017 4151 all. 4 n. II 11]
+[^25]: Le mod. possono essere consultate alla RU 2018 147.
+[^26]: FF 2015 2543
+[^27]: Introdotto dal n. I 12 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
