@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "780.100"
 title: "Umweltschutzgesetz Basel-Stadt"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/780.100/versions/5344/show_as_json"
+version: "2022-06-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/780.100/versions/5542/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4538"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Umweltschutzgesetz Basel-Stadt
 
 (USG BS)
 
-Vom 13. März 1991 (Stand 1. Januar 2021)
+Vom 13. März 1991 (Stand 1. Juni 2022)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -241,6 +241,10 @@ beschliesst:
 - d) der Strassenunterhalt nicht übermässig erschwert wird.
 
 <sup>4</sup> Die zuständigen Behörden sorgen dafür, dass die betroffene Bevölkerung bei der Planung solcher Massnahmen in geeigneter Weise mitwirken kann.
+
+###### § 16a \* Lademöglichkeiten für Elektroautos
+
+<sup>1</sup> Der Kanton sorgt dafür, dass eine genügende Anzahl öffentlich zugänglicher Parkplätze mit Lademöglichkeiten für Elektroautos ausgerüstet ist. Er kann diese Aufgabe an Dritte übertragen.
 
 ###### § 17 Finanzielle Unterstützung von Autoparkgaragen \*
 
@@ -707,6 +711,7 @@ KB 23.03.1991
 | 18.09.2019 | 01.01.2021 | § 13 Abs. 9 | eingefügt | KB 21.09.2019 |
 | 18.09.2019 | 01.01.2021 | § 13 a | aufgehoben | KB 21.09.2019 |
 | 18.09.2019 | 01.01.2021 | § 13 b | aufgehoben | KB 21.09.2019 |
+| 14.04.2021 | 01.06.2022 | § 16a | eingefügt | KB 17.04.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -744,6 +749,7 @@ KB 23.03.1991
 | § 16 Abs. 1 | 20.09.2017 | 23.08.2018 | geändert | KB 15.11.2017 |
 | § 16 Abs. 1<sup>bis</sup> | 20.09.2017 | 23.08.2018 | eingefügt | KB 15.11.2017 |
 | § 16 Abs. 1<sup>ter</sup> | 20.09.2017 | 23.08.2018 | eingefügt | KB 15.11.2017 |
+| § 16a | 14.04.2021 | 01.06.2022 | eingefügt | KB 17.04.2021 |
 | § 17 | 11.12.2013 | 26.01.2014 | Titel geändert | - |
 | § 17 Abs. 1 | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 18 Abs. 3 | 07.06.1995 | 23.07.1995 | eingefügt | - |
