@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.70"
 title: "Règlement relatif à l’école de culture générale"
 lang: "fr"
-version: "2021-04-21"
-source: "https://www.lexfind.ch/tolv/218297/fr"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/219063/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31404"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 21 avril 2021
+Dernières modifications au 1er juin 2022
 
 Règlement relatif à l’école de
 culture générale
@@ -43,7 +43,7 @@ l’admission et la promotion des élèves ainsi que les conditions d’examens 
 3 L’école de culture générale est une école du degré secondaire II qui :
 a) dispense une formation générale approfondie;
 b) offre des disciplines en relation avec les domaines professionnels suivants : arts et design, communication
-et information, musique, pédagogie, santé, théâtre et travail social; (1)
+et information, musique, pédagogie, santé, théâtre et travail social;(1)
 c) accompagne l'élève dans l'élaboration d'un projet professionnel.
 4 Les écoles de culture générale délivrent un certificat d'école de culture générale donnant accès à certaines
 filières d’études du degré tertiaire B ainsi qu’un certificat de maturité spécialisée donnant accès à certains
@@ -73,12 +73,15 @@ Ecole de culture générale à plein temps
 Chapitre I
 
 Organisation des formations
+
+Art. 4
+
+Durée des formations
 Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
-Art. 4
-Durée des formations
 1 La formation à l’école de culture générale fait suite à la 11 e année de la scolarité obligatoire et dure 3 ans
+
 jusqu’à l’obtention du certificat de culture générale.
 2 La formation menant au certificat de maturité spécialisée dure, en fonction des orientations, de 20 à 40
 semaines. Celle-ci s'accomplit après l'obtention du certificat de culture générale.
@@ -144,13 +147,13 @@ qui enseignent à cet élève à la fin de la période.
 4 La période d'essai peut exceptionnellement être prolongée d'un semestre. En cas de non-promotion au terme
 de cette seconde période d'essai, l'élève ne peut pas prétendre à l'octroi d'une dérogation ou d'un
 redoublement.
-Source SILGENEVE PUBLIC, 2
-
-rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 
 Chapitre IV
 
 Conditions de promotion
+Source SILGENEVE PUBLIC, 2
+
+rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 
 Art. 15
 Notes
@@ -211,15 +214,15 @@ a) une moyenne générale égale ou supérieure à 4,0 pour les disciplines déc
 b) au maximum 2 notes inférieures à 4,0 parmi les disciplines décrites à l'article 18;
 c) la somme des écarts à 4,0 des notes insuffisantes, parmi les notes de disciplines décrites à l'article 18 ne
 doit pas dépasser 1,5.
+3 Restent réservées les dispositions concernant la promotion par dérogation, définies à l'article 30 du règlement
+de l’enseignement secondaire II et tertiaire B, du 29 juin 2016.
 Source SILGENEVE PUBLIC, 3
 
 rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
-3 Restent réservées les dispositions concernant la promotion par dérogation, définies à l'article 30 du règlement
 
-de l’enseignement secondaire II et tertiaire B, du 29 juin 2016.
 Art. 21
 Disciplines communes d’enseignement en 2e année
-1 Les disciplines fondamentales communes à toutes les options spécifiques préprofessionnelles en 2 e année
+1 Les disciplines fondamentales communes à toutes les options spécifiques préprofessionnelles en 2e année
 sont les suivantes :
 a) français;
 b) mathématiques;
@@ -227,6 +230,8 @@ c) langue seconde 1 : allemand ou italien ou anglais;
 d) langue seconde 2 : allemand, italien ou anglais;
 e) sport.
 2 L'élève choisit, de plus, une discipline à option en lien avec son domaine d'étude.
+Art. 22
+
 Disciplines d’enseignement relatives aux options spécifiques préprofessionnelles arts et
 design, arts-musique et arts-théâtre(1)
 1 Les disciplines fondamentales supplémentaires sont les suivantes :
@@ -238,7 +243,7 @@ d) civisme et économie.
 a) histoire de l'art, histoire de la musique ou histoire du théâtre;(1)
 b) atelier 1;
 c) atelier 2.
-Art. 22
+Art. 23
 
 Disciplines d’enseignement relatives à l’option spécifique préprofessionnelle
 communication et information
@@ -251,8 +256,6 @@ e) arts.
 2 Les disciplines spécifiques préprofessionnelles sont les suivantes :
 a) système d'information I (informatique et web);
 b) économie I (économie et marketing).
-Art. 23
-
 Art. 24
 Disciplines d’enseignement relatives à l’option spécifique préprofessionnelle santé
 1 Les disciplines fondamentales supplémentaires sont les suivantes :
@@ -263,6 +266,8 @@ c) arts.
 a) physique;
 b) chimie;
 c) biologie.
+Art. 25
+
 Disciplines d’enseignement relatives à l’option spécifique préprofessionnelle socioéducative
 1 Les disciplines fondamentales supplémentaires sont les suivantes :
 a) sciences expérimentales 1 : chimie, physique, biologie ou science et environnement;
@@ -272,17 +277,15 @@ c) arts.
 a) sciences humaines et sociales Ia (géographie);
 b) sciences humaines et sociales Ib (histoire);
 c) éléments juridiques et politiques I (droit).
-Art. 25
-
 Art. 26
 Disciplines faisant l'objet d'une épreuve de fin d'année
 1 Les disciplines faisant l'objet d'une épreuve écrite ou orale de fin d'année en 2 e année sont les suivantes :
 a) français;
+b) mathématiques;
+c) langue seconde 1 : allemand, italien ou anglais;
 Source SILGENEVE PUBLIC, 4
 
 rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
-b) mathématiques;
-c) langue seconde 1 : allemand, italien ou anglais;
 d) langue seconde 2 : allemand, italien ou anglais;
 e) chaque discipline de l'option spécifique préprofessionnelle.
 2 Seuls les élèves qui ont suivi régulièrement les cours de l'année sont admis aux épreuves de fin d'année.
@@ -308,6 +311,8 @@ Chapitre V
 Examens finaux et obtention du certificat de l’école de culture
 générale
 
+Art. 29
+
 Disciplines ou travaux communs d'enseignement comptant pour le certificat de l’école de
 culture générale
 Les disciplines dont les notes comptent pour le certificat de l’école de culture générale sont les suivantes :
@@ -318,8 +323,6 @@ d) philosophie;
 e) sport;
 f) travail personnel;
 g) discipline à option en lien avec un domaine d'étude.
-Art. 29
-
 Art. 30
 
 Disciplines d'enseignement relatives aux options spécifiques préprofessionnelles arts et
@@ -337,6 +340,8 @@ b) atelier 2;
 c) histoire de l'art, histoire de la musique ou histoire du théâtre;(1)
 d) atelier interdisciplinaire;
 e) approfondissement artistique.
+Art. 31
+
 Disciplines d'enseignement relatives à l’option spécifique préprofessionnelle
 communication et information comptant pour le certificat de l'école de culture générale
 1 Les disciplines générales dont les notes comptent pour le certificat de l’école de culture générale sont les
@@ -346,16 +351,16 @@ b) sciences expérimentales (note moyenne de 2e);
 c) arts (note de 2e).
 2 Les disciplines spécifiques dont les notes comptent pour le certificat de l'école de culture générale sont les
 suivantes :
-Art. 31
-
+a) économie II (gestion et comptabilité);
+b) langue seconde 2 : allemand, italien ou anglais;
 Source SILGENEVE PUBLIC, 5
 
 rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
-a) économie II (gestion et comptabilité);
-b) langue seconde 2 : allemand, italien ou anglais;
 c) atelier langue seconde 2 : allemand, italien ou anglais;
 d) système d'information II (multimédia);
 e) sociologie des médias.
+Art. 32
+
 Disciplines d'enseignement relatives à l’option spécifique préprofessionnelle santé
 comptant pour le certificat de l’école de culture générale
 1 Les disciplines générales dont les notes comptent pour le certificat de l’école de culture générale sont les
@@ -369,7 +374,7 @@ a) biologie;
 b) chimie;
 c) physique;
 d) psychologie ou santé.
-Art. 32
+Art. 33
 
 Disciplines d'enseignement relatives à l’option spécifique préprofessionnelle socioéducative comptant pour le certificat de l'école de culture générale
 1 Les disciplines générales dont les notes comptent pour le certificat de l’école de culture générale sont les
@@ -384,8 +389,6 @@ b) éléments juridiques et politiques II (politique et citoyenneté);
 c) économie politique;
 d) sociologie;
 e) psychologie.
-Art. 33
-
 Art. 34
 Disciplines faisant l’objet d’un examen final
 1 Le certificat de l'école de culture générale est obtenu dans l'une des options spécifiques préprofessionnelles
@@ -400,7 +403,7 @@ d) philosophie (oral).
 Options spécifiques préprofessionnelles arts et design, arts-musique et arts-théâtre(1)
 a) atelier 1 (pratique);
 b) atelier 2 (écrit ou oral);
-c) histoire de l’art, histoire de la musique ou histoire du théâtre (écrit).(1)
+c) histoire de l’art, histoire de la musique ou histoire du théâtre (écrit). (1)
 Option spécifique préprofessionnelle communication et information
 a) langue seconde 2 (oral);
 b) économie II : gestion et comptabilité (écrit);
@@ -413,12 +416,12 @@ Option spécifique préprofessionnelle socio-éducative
 a) économie politique (écrit);
 b) géographie ou histoire (écrit);
 c) psychologie (écrit).
+4 Les directives internes précisent les modalités des examens, en particulier en définissant leur date, leur nature,
+leur forme, leur durée et leur objet, ainsi que le rôle des jurés d’examens.
 Source SILGENEVE PUBLIC, 6
 
 rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
-4 Les directives internes précisent les modalités des examens, en particulier en définissant leur date, leur nature,
 
-leur forme, leur durée et leur objet, ainsi que le rôle des jurés d’examens.
 Art. 34A(1) Fraude ou plagiat dans le cadre du travail personnel
 1 Toute fraude ou tentative de fraude, tout plagiat ou tentative de plagiat entraîne l'annulation du travail
 personnel.
@@ -475,13 +478,13 @@ certificats de l’école de culture générale.
 2 Participent à la conférence les maîtres qui ont attribué une note prise en compte pour l'obtention du certificat
 de l’école de culture générale.
 3 Le certificat de l'école de culture générale ne peut être délivré par dérogation.
-Source SILGENEVE PUBLIC, 7
-
-rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 
 Titre III
 
 Maturité spécialisée
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 
 Chapitre I
 
@@ -527,12 +530,17 @@ Maturité spécialisée arts et design
 2 Pour être admis en maturité spécialisée arts et design l’élève doit préalablement avoir réussi le concours
 d’admission en année passerelle arts et design, organisé par le centre de formation professionnelle arts.
 Maturité spécialisée communication et information
-3 Pour être admis en maturité spécialisée communication et information, l’élève doit préalablement avoir atteint
-un niveau B1 certifié selon le cadre européen commun de référence (CECR) :
-a) en anglais pour l'informatique de gestion;
-b) en allemand, anglais ou italien pour l'information documentaire;
-c) en allemand et en anglais pour l'orientation tourisme. La seconde certification peut être remplacée, pour
-l'une des langues, par l'obtention de la note de 4,0 à l'examen écrit et à l'examen oral de certificat. (1)
+3 Pour être admis en maturité spécialisée communication et information, l’élève doit préalablement :
+a) avoir atteint un niveau B1 certifié selon le cadre européen commun de référence (CECR) dans les deux
+langues étudiées pendant le certificat d'école de culture générale :
+1° en anglais et allemand ou italien pour la filière informatique de gestion,
+2° en allemand, anglais ou italien pour la filière information documentaire,
+3° en allemand et en anglais pour la filière tourisme;
+b) avoir effectué après l'obtention du certificat d'école de culture générale un séjour linguistique de 5 semaines
+dans une région linguistique correspondant à l'une des deux langues étudiées au certificat d’école de
+culture générale. Le séjour linguistique est validé par l’école de culture générale sur la base d’un document
+officiel attestant du lieu et de la durée du séjour;
+c) pour les filières information documentaire et tourisme : avoir signé les contrats des stages professionnels.(6)
 Maturité spécialisée musique
 4 Pour être admis en maturité spécialisée musique, l’élève doit préalablement :
 a) attester d’une pratique musicale de 5 à 10 ans;
@@ -544,11 +552,11 @@ a) avoir atteint une moyenne annuelle égale ou supérieure à 4,0 dans chacune 
 – français,
 – mathématiques,
 – travail personnel,
-– allemand et anglais, ou avoir attesté un niveau B1 certifié selon le cadre européen commun de référence
-(CECR);(1)
 Source SILGENEVE PUBLIC, 8
 
 rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
+– allemand et anglais, ou avoir attesté un niveau B1 certifié selon le cadre européen commun de référence
+(CECR);(1)
 b) avoir validé un séjour linguistique dans un pays germanophone d'une durée d'au moins 6 semaines
 consécutives. Le séjour est obligatoirement effectué après l'obtention du certificat de l'école de culture
 générale;(4)
@@ -611,11 +619,11 @@ semaines, réparti comme suit :
 – français,
 – allemand,
 – mathématiques,
-– sciences expérimentales (biologie, chimie, physique),
-– sciences humaines (histoire, géographie);
 Source SILGENEVE PUBLIC, 9
 
 rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
+– sciences expérimentales (biologie, chimie, physique),
+– sciences humaines (histoire, géographie);
 b) un cours d'anglais inclus dans le cours préparatoire à titre de discipline cantonale;
 c) pour le 25% du temps d'étude hebdomadaire, des activités d'autoapprentissage, le 25% restant étant
 consacré au travail à domicile.
@@ -637,7 +645,7 @@ Maturité spécialisée travail social
 7 Les prestations complémentaires comprennent des stages d'une durée totale de 32 semaines dont :
 a) 20 semaines de stage spécifique accompli dans le domaine social, placé sous la responsabilité de l'école
 de culture générale, encadré par l'école de culture générale et la Haute école de travail social;
-b) 12 semaines d'activité professionnelle dans le monde du travail. (1)
+b) 12 semaines d'activité professionnelle dans le monde du travail.(1)
 Art. 47
 Participation aux prestations complémentaires
 1 La participation aux prestations complémentaires est obligatoire.
@@ -651,7 +659,7 @@ document écrit et/ou une démonstration pratique et est défendu oralement.
 3 Les modalités de réalisation du travail de maturité spécialisée sont spécifiques à chaque orientation de
 maturité spécialisée et précisées dans les plaquettes annuelles de présentation de chacune des orientations
 de maturité spécialisée : arts et design, communication et information (information documentaire, informatique
-de gestion ou tourisme), musique, pédagogie, santé, théâtre et travail social. (1)
+de gestion ou tourisme), musique, pédagogie, santé, théâtre et travail social.(1)
 Art. 49
 Fraude ou plagiat dans le cadre du travail de maturité spécialisée
 1 Toute fraude ou tentative de fraude, tout plagiat ou tentative de plagiat est passible d'une sanction qui va de
@@ -675,10 +683,10 @@ Art. 50(4) Validation des prestations complémentaires
 Maturité spécialisée arts et design
 a) le centre de formation professionnelle arts en collaboration avec la filière correspondante de la Haute école
 d'art et de design de Genève;
-Maturité spécialisée communication et information
 Source SILGENEVE PUBLIC, 10
 
 rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
+Maturité spécialisée communication et information
 b) l'école de culture générale, en collaboration avec la filière correspondante de la Haute école de gestion de
 Genève, pour la filière information documentaire;
 c) l'école supérieure d'informatique de gestion et la filière correspondante de la Haute école de gestion de
@@ -737,14 +745,12 @@ Maturité spécialisée travail social
 8 Les prestations complémentaires sont réussies si l'élève remplit les conditions suivantes :
 a) validation du stage de 40 semaines;
 b) validation des cours de méthodologie.
-Art. 51
-
-Le travail de maturité spécialisée
 Source SILGENEVE PUBLIC, 11
 
 rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
+Art. 51
+Le travail de maturité spécialisée
 1 Le travail de maturité spécialisée est évalué par l'école de culture générale, en collaboration avec la haute
-
 école correspondante.
 2 Un référent de la haute école du domaine d'orientation de la maturité spécialisée est membre du jury
 d'évaluation du travail de maturité spécialisée.
@@ -806,7 +812,6 @@ Dispositions finales et transitoires
 Art. 58
 
 Règlement de l'enseignement secondaire II et tertiaire B
-
 Source SILGENEVE PUBLIC, 12
 
 rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
@@ -846,6 +851,7 @@ a. : 51/4 (d. : 51/5-6 >> 51/4-5)
 5. n.t. : chap. II du titre II, 8, 16/c, 16/d,
 17/2d;
 a. : 9, 10, 11, 12, 13
+6. n.t. : 45/3
 
 Date
 d'adoption
@@ -874,5 +880,9 @@ vigueur
 14.04.2021
 
 21.04.2021
+
+25.05.2022
+
+01.06.2022
 
 Source SILGENEVE PUBLIC, 13
