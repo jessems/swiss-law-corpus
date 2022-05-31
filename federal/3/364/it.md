@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
 title: "Legge federale del 20 marzo 2008 sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione (Legge sulla coercizione, LCoe)"
 short: "LCoe"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2008-759-20180101-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/759/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2008-759-20220601-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge federale<br>sulla coercizione di polizia e le misure di polizia<br>negli a
 
 (Legge sulla coercizione, LCoe)
 
-del 20 marzo 2008 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
+del 20 marzo 2008 (Stato 1° giugno 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 57 capoverso 2, 121 e 123 capoverso 1 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 18 gennaio 2006[^2],
+visti gli articoli 57 capoverso 2, 121 e 123 capoverso 1 della Costituzione federale[^1]; <br>visto il messaggio del Consiglio federale del 18 gennaio 2006[^2],
 
 decreta:
 
@@ -67,8 +67,9 @@ Per coercizione di polizia s’intende l’uso nei confronti di persone:
 Per misure di polizia s’intendono:
 
 - a. il fermo di breve durata di persone;
+- a<sup>bis</sup>.[^5] l’allontanamento e la tenuta a distanza di persone;
 - b. la perquisizione di persone e dei loro effetti personali;
-- c. la perquisizione di locali e veicoli;
+- c.[^6] la perquisizione di locali, oggetti e veicoli;
 - d. il sequestro di oggetti.
 
 ###### Art. 7 Autorità abilitate a far ricorso alla coercizione di polizia e alle misure di polizia
@@ -181,6 +182,10 @@ Una persona fermata per un breve periodo deve:
 
 <sup>2</sup> Il fermo può durare solo fintanto che le circostanze lo esigono, ma al massimo 24 ore.
 
+###### Art. 19a[^7] Allontanamento e tenuta a distanza
+
+Le persone possono essere temporaneamente allontanate o tenute a distanza da un luogo se ciò è necessario per l’esecuzione di una misura di polizia.
+
 ###### Art. 20 Perquisizione e tastamento di persone, visita delle zone intime
 
 <sup>1</sup> Una perquisizione che implica un contatto fisico può essere effettuata soltanto da persone del medesimo sesso della persona perquisita.
@@ -191,9 +196,17 @@ Una persona fermata per un breve periodo deve:
 
 <sup>4</sup> La visita delle zone intime personali può essere effettuata soltanto da un medico.
 
+###### Art. 20a[^8] Perquisizione di locali, oggetti e veicoli
+
+<sup>1</sup> I locali, gli oggetti e i veicoli possono essere perquisiti se sono utilizzati da una persona che adempie i presupposti per una perquisizione.
+
+<sup>2</sup> Per quanto possibile, la perquisizione è eseguita in presenza del possessore della cosa.
+
+<sup>3</sup> Se è eseguita in assenza di tale persona, la perquisizione è documentata.
+
 ###### Art. 21 Sequestro di oggetti
 
-Qualora il sequestro di oggetti non sia retto da disposizioni di una legge speciale, si applica l’articolo 47 della legge federale del 22 marzo 1974[^5] sul diritto penale amministrativo.
+Qualora il sequestro di oggetti non sia retto da disposizioni di una legge speciale, si applica l’articolo 47 della legge federale del 22 marzo 1974[^9] sul diritto penale amministrativo.
 
 # Sezione 5: Assistenza medica e impiego di medicamenti
 
@@ -252,19 +265,19 @@ L’interessato deve essere esaminato da un medico prima della partenza se:
 
 <sup>2</sup> Durante il volo, le persone rinviate e la scorta soggiacciono all’autorità del comandante dell’aeromobile.
 
-# Sezione 7: Formazione e formazione continua[^6]
+# Sezione 7: Formazione e formazione continua[^10]
 
 ###### Art. 29 Programmi e coordinamento
 
-<sup>1</sup> Il Consiglio federale disciplina i programmi di formazione e di formazione continua delle persone alle quali sono conferiti compiti che possono includere la coercizione di polizia e misure di polizia nel campo d’applicazione della presente legge.[^7] Consulta in merito i Cantoni e provvede al coordinamento necessario tra i servizi federali interessati e le autorità cantonali.
+<sup>1</sup> Il Consiglio federale disciplina i programmi di formazione e di formazione continua delle persone alle quali sono conferiti compiti che possono includere la coercizione di polizia e misure di polizia nel campo d’applicazione della presente legge.[^11] Consulta in merito i Cantoni e provvede al coordinamento necessario tra i servizi federali interessati e le autorità cantonali.
 
 <sup>2</sup> Il Consiglio federale tiene conto dell’evoluzione della scienza e della tecnica.
 
-<sup>3</sup> La Confederazione sostiene i programmi specifici di formazione e di formazione continua delle persone incaricate del rinvio coatto per via aerea.[^8]
+<sup>3</sup> La Confederazione sostiene i programmi specifici di formazione e di formazione continua delle persone incaricate del rinvio coatto per via aerea.[^12]
 
 ###### Art. 30 Contenuto
 
-La formazione e la formazione continua devono in particolare trattare i temi seguenti:[^9]
+La formazione e la formazione continua devono in particolare trattare i temi seguenti:[^13]
 
 - a. comportamento con le persone che oppongono resistenza e tendono a far uso della violenza;
 - b. uso della forza fisica;
@@ -280,7 +293,7 @@ La formazione e la formazione continua devono in particolare trattare i temi seg
 
 <sup>1</sup>
 
-La Confederazione risponde conformemente alla legge del 14 marzo 1958[^10] sulla responsabilità per i danni causati illecitamente da:
+La Confederazione risponde conformemente alla legge del 14 marzo 1958[^14] sulla responsabilità per i danni causati illecitamente da:
 
 - a. organi federali nell’esecuzione della presente legge;
 - b. organi cantonali o persone private che hanno agito direttamente su mandato o sotto la direzione delle autorità federali.
@@ -299,7 +312,7 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2009[^11]
+Data dell’entrata in vigore: 1° gennaio 2009[^15]
 
 Allegato
 
@@ -309,17 +322,21 @@ Allegato
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^12]
+...[^16]
 
 [^1]: RS 101
 [^2]: FF 2006 2327
 [^3]: Nuovo testo giusta il n. II 11 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
 [^4]: Nuovo testo giusta il n. 5 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2016 4277, 2017 2297; FF 2014 5939).
-[^5]: RS 313.0
-[^6]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^7]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^8]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^9]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^10]: RS 170.32
-[^11]: DCF del 12 nov. 2008.
-[^12]: Le mod. possono essere consultate alla RU 2008 5463.
+[^5]: Introdotta dal n. I 10 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^6]: Nuovo testo giusta il n. I 10 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^7]: Introdotto dal n. I 10 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^8]: Introdotto dal n. I 10 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^9]: RS 313.0
+[^10]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^11]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^12]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^13]: Nuovo testo giusta il n. 12 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^14]: RS 170.32
+[^15]: DCF del 12 nov. 2008.
+[^16]: Le mod. possono essere consultate alla RU 2008 5463.
