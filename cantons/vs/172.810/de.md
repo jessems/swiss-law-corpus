@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.810"
 title: "Allgemeine Ausführungsverordnung zum Gesetz über die Referenzdatenbanken und die Harmonisierung der Register"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.810/versions/2847/show_as_json"
+version: "2022-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.810/versions/3456/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33337"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Allgemeine Ausführungsverordnung zum Gesetz über die Referenzdatenbanken und d
 
 (AVGRDB)
 
-vom 03.02.2021 (Stand 01.01.2021)
+vom 03.02.2021 (Stand 01.06.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -141,6 +141,16 @@ verordnet:
 <sup>1</sup> Die aktiven Quelldatenbanken übermitteln die Nachführungen ihrer Daten gemäss Artikel 8 mindestens wöchentlich.
 
 <sup>2</sup> Andernfalls meldet die für die Informatik zuständige Dienststelle dies dem betreffenden Registerhalter und informiert die Koordinationsstelle Verwaltung.
+
+###### Art. 10a \* Zulassung von Anwendungen zur Verwaltung der Quelldatenbanken
+
+<sup>1</sup> Der Staatsrat legt die Bedingungen für die Zulassung von Anwendungen und die Fristen für die Nacherfüllung fest. Er hält in den Ausführungsverordnungen fest, welche Anwendungen zertifiziert werden müssen.
+
+<sup>2</sup> Das KRDB kann von den Registerhaltern verlangen, ihre Anwendungen zertifizieren zu lassen, wenn die Regelmässigkeit oder Qualität der Übertragungen nicht den erwarteten Standards entspricht.
+
+<sup>3</sup> Für die Zertifizierung der Anwendungen ist die für die Informatik zuständige Dienststelle verantwortlich. Sie legt die technologischen und sicherheitstechnischen Standards für die Lieferung der Quelldaten fest.
+
+<sup>4</sup> Anbieter von IT-Lösungen für Quelldaten können die Zulassung ihrer Lösung beantragen, sofern sie die festgelegten Anforderungen erfüllen.
 
 ###### Art. 11 Aktivierung einer Quelldatenbank
 
@@ -434,7 +444,7 @@ verordnet:
 
 <sup>1</sup> Die vorliegende Ausführungsverordnung tritt ab ihrem Inkrafttreten an die Stelle der Bestimmungen, die durch sie aufgehoben werden und auf die in der geltenden Gesetzgebung verwiesen wird.
 
-<sup>2</sup> Den Behörden wird ab Inkrafttreten der vorliegenden Verordnung eine zweijährige Frist zugestanden, um die Bestimmungen der Verordnungen zum GRDB zu erfüllen. Der Staatsrat kann diese Frist von Jahr zu Jahr verlängern.
+<sup>2</sup> Den Behörden wird ab Inkrafttreten der vorliegenden Verordnung eine zweijährige Frist zugestanden, um die Bestimmungen der Verordnungen zum GRDB zu erfüllen. Der Staatsrat kann diese Frist von Jahr zu Jahr verlängern. [^1]
 
 CSW RO/AGS 2021-012
 
@@ -443,9 +453,13 @@ CSW RO/AGS 2021-012
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 03.02.2021 | 01.01.2021 | Erlass | Erstfassung | RO/AGS 2021-012 |
+| 18.05.2022 | 01.06.2022 | Art. 10a | eingefügt | RO/AGS 2022-036 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 03.02.2021 | 01.01.2021 | Erstfassung | RO/AGS 2021-012 |
+| Art. 10a | 18.05.2022 | 01.06.2022 | eingefügt | RO/AGS 2022-036 |
+
+[^1]: vgl. Frist verlängert: https://lex.vs.ch/app/de/change_documents/1380
