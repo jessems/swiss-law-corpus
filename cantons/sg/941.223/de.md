@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.223"
 title: "Reglement über den Geschäftsgang der Verwaltungsrekurskommission"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.223/versions/2206/show_as_json"
+version: "2022-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.223/versions/3362/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15277"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über den Geschäftsgang der Verwaltungsrekurskommission
 
-vom 27.05.1987 (Stand 01.06.2017)
+vom 27.05.1987 (Stand 01.06.2022)
 
 Das Verwaltungsgericht des Kantons St.Gallen
 
@@ -64,9 +64,13 @@ als Reglement:[^2]
 
 ###### Art. 6\* c) Anfechtungen der fürsorgerischen Unterbringung\*
 
-<sup>1</sup> Bei Anfechtungen der fürsorgerischen Unterbringung wirkt ein ärztlicher Fachrichter als Sachverständiger mit. Er befragt die betroffene Person während der Gerichtsverhandlung und gibt seine gutachterliche Stellungnahme mündlich ab. Der ärztliche Fachrichter wirkt bei der Urteilsfällung nicht mit.\*
+<sup>1</sup> …\*
 
 <sup>2</sup> …\*
+
+<sup>3</sup> Im Beschwerdeverfahren gegen die fürsorgerische Unterbringung wird eine ärztliche Fachperson aus einer öffentlichen Liste von Sachverständigen beigezogen.\*
+
+<sup>4</sup> Hat die Kindes- und Erwachsenenschutzbehörde bereits ein Gutachten einer unabhängigen Gutachterin oder eines unabhängigen Gutachters eingereicht, so kann die Verwaltungsrekurskommission darauf abstellen und auf den Beizug einer ärztlichen Fachperson verzichten.\*
 
 ###### Art. 7\* Verständigungsversuch
 
@@ -176,7 +180,10 @@ nGS 22–53
 | Art. 6 | geändert | 46–44 | 02.12.2010 | *keine Angabe* |
 | Art. 6 | Artikeltitel geändert | 2017-030 | 04.04.2017 | 01.06.2017 |
 | Art. 6, Abs. 1 | geändert | 2017-030 | 04.04.2017 | 01.06.2017 |
+| Art. 6, Abs. 1 | aufgehoben | 2022-037 | 24.05.2022 | 01.06.2022 |
 | Art. 6, Abs. 2 | aufgehoben | 2017-030 | 04.04.2017 | 01.06.2017 |
+| Art. 6, Abs. 3 | eingefügt | 2022-037 | 24.05.2022 | 01.06.2022 |
+| Art. 6, Abs. 4 | eingefügt | 2022-037 | 24.05.2022 | 01.06.2022 |
 | Art. 7 | geändert | 36–28 | 30.11.2000 | *keine Angabe* |
 | Art. 8 | geändert | 32–26 | 19.12.1996 | *keine Angabe* |
 | Art. 8<sup>bis</sup> | eingefügt | 32–26 | 19.12.1996 | *keine Angabe* |
@@ -216,6 +223,9 @@ nGS 22–53
 | 04.04.2017 | 01.06.2017 | Art. 10, Abs. 2 | geändert | 2017-030 |
 | 04.04.2017 | 01.06.2017 | Art. 13, Abs. 1, c) | geändert | 2017-030 |
 | 04.04.2017 | 01.06.2017 | Art. 13<sup>bis</sup>, Abs. 1 | geändert | 2017-030 |
+| 24.05.2022 | 01.06.2022 | Art. 6, Abs. 1 | aufgehoben | 2022-037 |
+| 24.05.2022 | 01.06.2022 | Art. 6, Abs. 3 | eingefügt | 2022-037 |
+| 24.05.2022 | 01.06.2022 | Art. 6, Abs. 4 | eingefügt | 2022-037 |
 
 [^1]: sGS 941.1.
 [^2]: nGS 22–53; nGS 26–116. In Vollzug ab 1. Juli 1987.
