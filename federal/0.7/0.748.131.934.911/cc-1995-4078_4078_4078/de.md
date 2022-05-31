@@ -4,8 +4,8 @@ sr: "0.748.131.934.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4078_4078_4078"
 title: "Notenaustausch vom 19. Dezember 1994 zwischen der Schweiz und Frankreich über die Errichtung nebeneinander liegender Grenzabfertigungsstellen auf dem Flughafen Genf-Cointrin"
 lang: "de"
-version: "1994-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4078_4078_4078/19941219/de/xml/fedlex-data-admin-ch-eli-cc-1995-4078_4078_4078-19941219-de-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4078_4078_4078/20220601/de/xml/fedlex-data-admin-ch-eli-cc-1995-4078_4078_4078-20220601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,9 @@ Notenaustausch vom 19. Dezember 1994<br>zwischen der Schweiz und Frankreich übe
 
 In Kraft getreten am 19. Dezember 1994
 
-Übersetzung*[^1]*
+(Stand am 1. Juni 2022)
+
+Übersetzung
 
 | Ministerium | Paris, den 19. Dezember 1994 |
 |---|---|
@@ -27,74 +29,81 @@ In Kraft getreten am 19. Dezember 1994
 
 Das Ministerium für auswärtige Angelegenheiten bezeugt der Schweizerischen Botschaft seine Hochachtung und beehrt sich, den Empfang ihrer Note vom 19. Dezember 1994, die folgenden Wortlaut hat, zu bestätigen.
 
-- «Die Schweizerische Botschaft bezeugt dem Ministerium für auswärtige Angelegenheiten ihre Hochachtung und beehrt sich, unter Bezugnahme auf Artikel 1 Absatz 4 des Abkommens zwischen der Schweiz und Frankreich vom 28. September 1960[^2] über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen und die Grenzabfertigung während der Fahrt, ihm folgendes mitzuteilen:
+- «Die Schweizerische Botschaft bezeugt dem Ministerium für auswärtige Angelegenheiten ihre Hochachtung und beehrt sich, unter Bezugnahme auf Artikel 1 Absatz 4 des Abkommens zwischen der Schweiz und Frankreich vom 28. September 1960[^1] über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen und die Grenzabfertigung während der Fahrt, ihm folgendes mitzuteilen:
 - Der Schweizerische Bundesrat hat von der Vereinbarung über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen auf dem Flughafen Genf-Cointrin Kenntnis genommen.
-- Diese Vereinbarung ersetzt diejenige betreffend die Errichtung nebeneinanderliegender Grenzabfertigungsstellen im Flughafen Genf-Cointrin, die durch Notenaustausch vom 29. August 1983[^3] bestätigt wurde. Sie wurde am 2. September 1992 vom Generaldirektor der schweizerischen Zollverwaltung und am 30. März 1993 vom Generaldirektor der französischen Zollverwaltung und der Indirekten Steuern unterzeichnet und hat folgenden Wortlaut:
-- Gestützt auf das Abkommen vom 25. April 1956[^4] zwischen der Schweiz und Frankreich betreffend den Ausbau des Flughafens Genf-Cointrin und die Errichtung von nebeneinanderliegenden Kontrollbüros der beiden Staaten in Ferney-Voltaire und in Genf-Cointrin.
-- gestützt auf Artikel 1 Absatz 3 des Abkommens zwischen der Schweiz und Frankreich vom 28. September 1960[^5] über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen und die Grenzabfertigung während der Fahrt, wird folgendes vereinbart:
+- Diese Vereinbarung ersetzt diejenige betreffend die Errichtung nebeneinanderliegender Grenzabfertigungsstellen im Flughafen Genf-Cointrin, die durch Notenaustausch vom 29. August 1983[^2] bestätigt wurde. Sie wurde am 2. September 1992 vom Generaldirektor der schweizerischen Zollverwaltung und am 30. März 1993 vom Generaldirektor der französischen Zollverwaltung und der Indirekten Steuern unterzeichnet und hat folgenden Wortlaut:
+- Gestützt auf das Abkommen vom 25. April 1956[^3] zwischen der Schweiz und Frankreich betreffend den Ausbau des Flughafens Genf-Cointrin und die Errichtung von nebeneinanderliegenden Kontrollbüros der beiden Staaten in Ferney-Voltaire und in Genf-Cointrin.
+- gestützt auf Artikel 1 Absatz 3 des Abkommens zwischen der Schweiz und Frankreich vom 28. September 1960[^4] über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen und die Grenzabfertigung während der Fahrt, wird folgendes vereinbart:
 
 ###### Art. 1
 
 <sup>1.</sup> Auf dem Flughafen Genf-Cointrin werden auf schweizerischem Hoheitsgebiet im Hauptflughof, im Zentrum für die allgemeine Luftfahrt (auch C 2 genannt), im Gebäude (C 3 genannt) und in der Frachthalle nebeneinanderliegende Grenzabfertigungsstellen für die Abfertigung von Reisenden und Waren aus der Schweiz mit Bestimmungsort in Frankreich oder umgekehrt errichtet.
 
-<sup>2.</sup> Die französischen Zoll- und Polizeibehörden nehmen dort unter den im Abkommen vom 28. September 1960[^6] festgelegten Bedingungen auch die Abfertigung von Reisenden und Waren aus andern Ländern als der Schweiz mit Bestimmungsort in Frankreich oder umgekehrt vor.
+<sup>2.</sup> Die französischen Zoll- und Polizeibehörden nehmen dort unter den im Abkommen vom 28. September 1960[^5] festgelegten Bedingungen auch die Abfertigung von Reisenden und Waren aus andern Ländern als der Schweiz mit Bestimmungsort in Frankreich oder umgekehrt vor.
 
 <sup>3.</sup> Die schweizerische und die französische Ein- und Ausgangsabfertigung im Zentrum für die allgemeine Luftfahrt (C 2) und im Gebäude (C 3) ist auf Personen sowie ihr Gepäck und die von ihnen mitgeführten Privatwaren beschränkt. Die in der Frachthalle vorzunehmenden Kontrollen beschränken sich auf Waren.
 
-###### Art. 2
+###### Art. 2[^6]
 
-Die Zone im Hauptflughof ist in zwei Sektoren eingeteilt:
+A. Die Zone im Hauptflughof ist in zwei Sektoren eingeteilt:
 
 - 1.
-  einen von den Bediensteten beider Staaten gemeinsam benützten Sektor, umfassend:
+  Einen von den Bediensteten beider Staaten gemeinsam benützten Sektor, umfassend:
   - a.
-    auf der Verkehrsfläche gemäss beigefügtem Plan Nr. 1[^7]:
-    - – den für die Abstellplätze Nr. 8, 11 und 12 bestimmten Teil, der vorrangig Flugzeugen vorbehalten ist, die den französischen Eingangs- oder Ausgangsformalitäten und -kontrollen unterstehen. Dieser Sektor hat eine Länge von 225 m und eine Breite von 100 m. Die Länge wird vom Winkel der Südwestfassade des Pavillons «gros porteur» und der Galerie für Reisende, die den Zutritt dorthin erlaubt, gemessen.
-    - – die Abstellplätze Nr. 14, 15 und 16 sowie die entsprechenden Wege, wenn ein «gros porteur» den französischen Eingangs- oder Ausgangsformalitäten und -kontrollen unterworfen wird. Dieser Sektor hat eine Länge von 225 m und eine Breite von 100 m. Die Länge wird vom Winkel der Nordostfassade des Pavillons «gros porteur» und der Galerie für Reisende, die den Zutritt dorthin erlaubt, gemessen.
-  - b. im Innern des Flughofes den Gang, in dem das Gepäck herein- und hinausgeführt wird bis auf die Höhe der Stützpfeiler im Zentrum der Umschlagshalle für Gepäck, einschliesslich der drei Flächen, die die Verbindung zum französischen Sektor herstellen. Er ist auf dem beiliegenden Plan Nr. 2[^8] ersichtlich.
+    auf der Verkehrsfläche gemäss Plan Nr. 1, der dem Notenwechsel vom 19. Dezember 1994 beigefügt ist[^7]:
+    - – Den für die Abstellplätze Nr. 8, 11 und 12 bestimmten Teil, der vorrangig Flugzeugen vorbehalten ist, die den französischen Eingangs- oder Ausgangsformalitäten und -kontrollen unterstehen. Dieser Sektor hat eine Länge von 225 m und eine Breite von 100 m. Die Länge wird vom Winkel der Südwestfassade des Pavillons «gros porteur» und der Galerie für Reisende, die den Zutritt dorthin erlaubt, gemessen.
+    - – Die Abstellplätze Nr. 14, 15 und 16 sowie die entsprechenden Wege, wenn ein «gros porteur» den französischen Eingangs- oder Ausgangsformalitäten und -kontrollen unterworfen wird. Dieser Sektor hat eine Länge von 225 m und eine Breite von 100 m. Die Länge wird vom Winkel der Nordostfassade des Pavillons «gros porteur» und der Galerie für Reisende, die den Zutritt dorthin erlaubt, gemessen.
+  - b. Im Innern des Flughofes den Gang, in dem das Gepäck herein- und hinausgeführt wird bis auf die Höhe der Stützpfeiler im Zentrum der Umschlagshalle für Gepäck, einschliesslich der drei Flächen, die die Verbindung zum französischen Sektor herstellen. Er ist aus den Plänen Nr. 2.1, 2.2, 2.3, 2.4 und 2.5 ersichtlich, die die Pläne Nr. 2 und 3 im Anhang zum Notenwechsel vom 19. Dezember 1994 ersetzen[^8].
 - 2.
-  einen den französischen Bediensteten vorbehaltenen Sektor, umfassend:
+  Einen den französischen Bediensteten vorbehaltenen Sektor, umfassend:
   - a.
     auf der Höhe der Piste:
-    - – den Innenraum des Nordostflügels des Gebäudes, der gemäss dem beiliegenden Plan Nr. 2[^9] begrenzt wird;
+    - – den Innenraum des Nordostflügels des Gebäudes, der gemäss dem beiliegenden Plan Nr. 2.1 begrenzt wird, der den Plan Nr. 2 im Anhang des Notenwechsels vom 19. Dezember 1994 ersetzt[^9],
     - – den Hof und die Zollstrasse bis zur Landesgrenze;
-  - b.
-    auf der Höhe der «Ankunft»:
-    - – die Treppe, die es den Reisenden erlaubt, den Ort der französischen Ausgangsabfertigung «sortie de France» zu verlassen, einschliesslich des Durchgangs am Fuss der Treppe bis zur zentralen Säule, die in der Verlängerung der südöstlichen Wand der vom Pavillon Nr. 12 herführenden Galerie für Reisende steht und durch eine Markierung am Boden erkennbar ist.
+  - b. auf der Höhe der «Ankunft» im Obergeschoss des Hauptflughofs:
+  - die Treppe, die es den Reisenden erlaubt, den Ort der französischen Ausgangsabfertigung «sortie de France» zu verlassen, einschliesslich des Durchgangs am Fuss der Treppe bis zur zentralen Säule, die in der Verlängerung der südöstlichen Wand der vom Pavillon Nr. 12 herführenden Galerie für Reisende steht und durch eine Markierung am Boden erkennbar ist.
+
+B. Die Reisende nutzen die folgenden Strecken:
+
+- 1. Reisende, die aus dem schweizerischen Hoheitsgebiet kommen, um ein Flugzeug nach Frankreich zu besteigen, haben Zugang zum französischen Sektor, gemäss Artikel 11 Absatz 2 (erster Gedankenstrich) des Abkommen von 25. April 1956[^10] betreffend den Ausbau des Flughafens Genf‑Cointrin und die Errichtung von nebeneinander liegenden Kontrollbüros der beiden Staaten in Ferney-Voltaire und in Genf-Cointrin, durch eine automatische Türe (oder ein gleichwertiges System), die sich auf der Höhe der Piste vom Hauptflughof befindet. Diese Reisenden unterliegen den Kontrollen der französischen Verwaltung.
+- 2. Ein sekundärer nur in eine Richtung zugänglicher Eingang zum Sektor, der den französischen Dienststellen zugewiesen ist gemäss Artikel 11 Absatz 2 (erster Gedankenstrich) des Abkommen von 25. April 1956, auf der Höhe der Ankunft im Obergeschoss des Hauptflughofs, wird gemäss festgelegtem Bedarf geöffnet. Dieser Zugang, der unter der Kontrolle des französischen Zolls steht, wird für bestimmte Flugstrecken genutzt. Der Bedarf wird zweimal pro Jahr in Absprache mit dem Schweizer Zoll und dem Betreiber des Flughafens Genf-Cointrin festgelegt.
+- 3. Reisende, die aus dem französischen Hoheitsgebiet über die in Artikel 13 des Abkommens vom 25. April 1956 vorgesehene Zollstrasse ankommen, um ein nicht nach Frankreich fliegendes Flugzeug zu besteigen, erhalten Zugang zum den schweizerischen Dienststellen zugewiesen Sektor gemäss Artikel 11 Absatz 2 (zweiter Gedankenstrich) des Abkommens, durch eine automatische Türe (oder ein gleichwertiges System), das sich auf der Höhe der Piste des den französischen Dienststellen zugewiesen Sektors befindet.
 
 ###### Art. 3
 
 Die Zone im Zentrum für die allgemeine Luftfahrt (C 2) ist in zwei Sektoren eingeteilt:
 
-- 1. einen von den Bediensteten beider Staaten gemeinsam benützten Sektor, der die ganze Verkehrsfläche, die auf dem beigefügten Plan Nr. 1[^10] bezeichnet ist, umfasst;
+- 1. einen von den Bediensteten beider Staaten gemeinsam benützten Sektor, der die ganze Verkehrsfläche, die auf dem beigefügten Plan Nr. 1[^11] bezeichnet ist, umfasst;
 - 2. einen den französischen Bediensteten vorbehaltenen Sektor, der das in der westlichsten Ecke des Verwaltungsgebäudes im Erdgeschoss gelegene Lokal umfasst.
 
 ###### Art. 4
 
 Die Zone im Gebäude (C 3) ist in zwei Sektoren eingeteilt:
 
-- 1. einen von den Bediensteten beider Staaten gemeinsam benützten Sektor, der die ganze Verkehrsfläche, die auf dem beigefügten Plan Nr. 1[^11] bezeichnet ist, umfasst:
+- 1. einen von den Bediensteten beider Staaten gemeinsam benützten Sektor, der die ganze Verkehrsfläche, die auf dem beigefügten Plan Nr. 1[^12] bezeichnet ist, umfasst:
 - 2. einen den französischen Bediensteten vorbehaltenen Sektor, der das Lokal rechts von der Eingangstüre (Seite Jura), neben dem Lokal, das den schweizerischen Bediensteten vorbehalten ist, umfasst.
 
 ###### Art. 5
 
 Die Zone in der Frachthalle ist in zwei Sektoren eingeteilt:
 
-- 1. einen von den Bediensteten beider Staaten gemeinsam benützten Sektor im Innern der Frachthalle, die durch die SWISSAIR betrieben wird, auf der Seite des Frachthofs, zwischen den Punkten E. 14–G. 0 und 3.4–4.0 gemäss dem beiliegenden Plan Nr. 3[^12];
+- 1. einen von den Bediensteten beider Staaten gemeinsam benützten Sektor im Innern der Frachthalle, die durch die SWISSAIR betrieben wird, auf der Seite des Frachthofs, zwischen den Punkten E. 14–G. 0 und 3.4–4.0 gemäss dem beiliegenden Plan Nr. 3[^13];
 - 2.
   einen den französischen Beamten vorbehaltenen Sektor, umfassend:
-  - – das Büro und das Magazin, die sich im Nordosten der Frachthalle befinden, zwischen den Säulen I–J und 3–4, sowie die Büros, die sich im Zwischengeschoss befinden gemäss dem beiliegenden Plan Nr. 3[^13];
+  - – das Büro und das Magazin, die sich im Nordosten der Frachthalle befinden, zwischen den Säulen I–J und 3–4, sowie die Büros, die sich im Zwischengeschoss befinden gemäss dem beiliegenden Plan Nr. 3[^14];
 - 3. den Hof und die Zollstrasse bis an die Landesgrenze.
 
 ###### Art. 6
 
-Drei Pläne[^14] der Zone, die mit 1, 2 und 3 numeriert sind, bilden einen integrierenden Bestandteil der Vereinbarung.
+Drei Pläne[^15] der Zone, die mit 1, 2 und 3 numeriert sind, bilden einen integrierenden Bestandteil der Vereinbarung.
 
 Sollte ein den französischen Eingangs- und Ausgangskontrollen und -formalitäten unterstehendes Flugzeug ausnahmsweise ausserhalb der in den Artikeln 2, 3 und 4 bezeichneten Fläche abgestellt werden, so werden die vom Flugzeug belegte Fläche sowie der Weg vom und zum Sektor, der den französischen Bediensteten zugewiesen ist, für die Zeit der Stationierung als Teil der Zone betrachtet.
 
+Das im Hauptflughofs aufgegebene Gepäck von Reisenden, die den sekundären Zugang zum französischen Sektor gemäss Artikel 2, Buchstabe B, dieser Vereinbarung benutzen, werden in einen hierfür festgelegten Bereich der Gepäcksortieranlage im den französischen Dienststellen zugewiesenen Sektor geleitet. Sollte das Gepäck ausnahmsweise ausserhalb des hierfür bestimmten Bereichs geleitet werden, so gilt dieser Bereich sowie die Strecke, die vom Sektor der französischen Dienststellen ausgeht oder zu diesem führt, für die Dauer der Kontrollen als Teil des den französischen Dienststellen zugewiesenen Sektors im Sinne von Artikel 11 Absatz 2 (erster Gedankenstrich) des Abkommens vom 25. April 1956[^16].[^17]
+
 ###### Art. 7
 
-Die Bediensteten des Schweizer Zolls dürfen sich im Einverständnis mit dem französischen Zoll in den Zollhof des französischen Sektors begeben und dort die notwendigen Massnahmen gegen den Schmuggel bei dem in Artikel 22 des Abkommens vom 25. April 1956[^15] vorgesehenen Transitverkehr ergreifen.
+Die Bediensteten des Schweizer Zolls dürfen sich im Einverständnis mit dem französischen Zoll in den Zollhof des französischen Sektors begeben und dort die notwendigen Massnahmen gegen den Schmuggel bei dem in Artikel 22 des Abkommens vom 25. April 1956[^18] vorgesehenen Transitverkehr ergreifen.
 
 ###### Art. 8
 
@@ -106,7 +115,7 @@ Für das Zentrum der allgemeinen Luftfahrt (C 2) und das Gebäude (C 3) gilt:
 
 ###### Art. 9
 
-Die Aufteilung der Unterhaltskosten für die Bauten sowie der Kosten für die Heizung, Klimatisierung, Beleuchtung und Reinigung der Räume und Einrichtungen erfolgt auf der Grundlage von Artikel 26 des französisch-schweizerischen Abkommens vom 25. April 1956[^16] über den Ausbau des Flughafens Genf-Cointrin.
+Die Aufteilung der Unterhaltskosten für die Bauten sowie der Kosten für die Heizung, Klimatisierung, Beleuchtung und Reinigung der Räume und Einrichtungen erfolgt auf der Grundlage von Artikel 26 des französisch-schweizerischen Abkommens vom 25. April 1956[^19] über den Ausbau des Flughafens Genf-Cointrin.
 
 ###### Art. 10
 
@@ -116,13 +125,13 @@ Die diensttuenden verantwortlichen Beamten der beteiligten örtlichen Verwaltung
 
 ###### Art. 11
 
-Durch diese Vereinbarung wird jene vom 29. August 1983[^17] über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen im Flughafen Genf-Cointrin aufgehoben.
+Durch diese Vereinbarung wird jene vom 29. August 1983[^20] über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen im Flughafen Genf-Cointrin aufgehoben.
 
 Diese Vereinbarung kann von jeder der beiden Regierungen unter Einhaltung einer Frist von sechs Monaten gekündigt werden. Die Kündigung wird am ersten Tag des auf den Fristablauf folgenden Monats wirksam.»
 
 Der Schweizerische Bundesrat hat den Bestimmungen dieser Vereinbarung zugestimmt.
 
-Die Botschaft schlägt daher vor, dass die vorliegende Note und diejenige, welche das Ministerium für auswärtige Angelegenheiten ihr als Antwort zustellen wird, das Einvernehmen beider Regierungen nach Artikel 1 Absatz 4 des obenbezeichneten Abkommens vom 28. September 1960[^18] zur Bestätigung der Vereinbarung über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen auf dem Flughafen Genf-Cointrin bilden. Sie schlägt vor, dass diese Vereinbarung am 19. Dezember 1994 in Kraft tritt.
+Die Botschaft schlägt daher vor, dass die vorliegende Note und diejenige, welche das Ministerium für auswärtige Angelegenheiten ihr als Antwort zustellen wird, das Einvernehmen beider Regierungen nach Artikel 1 Absatz 4 des obenbezeichneten Abkommens vom 28. September 1960[^21] zur Bestätigung der Vereinbarung über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen auf dem Flughafen Genf-Cointrin bilden. Sie schlägt vor, dass diese Vereinbarung am 19. Dezember 1994 in Kraft tritt.
 
 Die Schweizerische Botschaft benützt auch diesen Anlass, um das Ministerium für auswärtige Angelegenheiten ihrer ausgezeichneten Hochachtung zu versichern.
 
@@ -130,21 +139,24 @@ Das Ministerium für auswärtige Angelegenheiten beehrt sich, der Schweizerische
 
 Das Ministerium für auswärtige Angelegenheiten benützt auch diesen Anlass, um die Schweizerische Botschaft seiner ausgezeichneten Hochachtung zu versichern.
 
-[^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^2]: SR 0.631.252.934.95
-[^3]: [AS 1983 1472]
-[^4]: SR 0.748.131.934.91
+[^1]: SR 0.631.252.934.95
+[^2]: [AS 1983 1472]
+[^3]: SR 0.748.131.934.91
+[^4]: SR 0.631.252.934.95
 [^5]: SR 0.631.252.934.95
-[^6]: SR 0.631.252.934.95
+[^6]: Fassung gemäss Art. 1 des Abk. in Form eines Notenwechsels vom 29. Juli/2. Aug. 2021, in Kraft seit 1. Juni 2022 (AS 2022 288).
 [^7]: In der AS nicht veröffentlicht.
-[^8]: SR 0.631.252.934.95
+[^8]: In der AS nicht veröffentlicht.
 [^9]: In der AS nicht veröffentlicht.
-[^10]: In der AS nicht veröffentlicht.
+[^10]: SR 0.748.131.934.91
 [^11]: In der AS nicht veröffentlicht.
 [^12]: In der AS nicht veröffentlicht.
 [^13]: In der AS nicht veröffentlicht.
 [^14]: In der AS nicht veröffentlicht.
-[^15]: SR 0.748.131.934.91
+[^15]: In der AS nicht veröffentlicht.
 [^16]: SR 0.748.131.934.91
-[^17]: [AS 1983 1472]
-[^18]: SR 0.631.252.934.95
+[^17]: Absatz eingefügt durch Art. 2 des Abk. in Form eines Notenwechsels vom 29. Juli/ 2. Aug. 2021, in Kraft seit 1. Juni 2022 (AS 2022 288).
+[^18]: SR 0.748.131.934.91
+[^19]: SR 0.748.131.934.91
+[^20]: [AS 1983 1472]
+[^21]: SR 0.631.252.934.95
