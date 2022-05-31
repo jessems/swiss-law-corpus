@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Ordinanza del 15 ottobre 2008 sul sistema nazionale di indagine (Ordinanza SNI)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-697-20220101-it-xml-2.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2008-697-20220601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema d’informazione della Polizia giudiziaria federale
 
 (Ordinanza JANUS)
 
-del 15 ottobre 2008 (Stato 1° gennaio 2022)
+del 15 ottobre 2008 (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -68,24 +68,25 @@ Il sistema di trattamento dei dati relativi ai reati federali serve a facilitare
 
 <sup>1</sup>
 
-Nel sistema JANUS sono trattati i dati necessari all’adempimento dei compiti della Polizia giudiziaria federale nella sua funzione di Ufficio centrale ai sensi dell’articolo 2 LUC per:
+Nel sistema JANUS sono trattati i dati necessari all’adempimento dei compiti della Polizia giudiziaria federale nella sua funzione di Ufficio centrale ai sensi dell’articolo 2*a* LUC per:[^9]
 
-- a. la prevenzione e la lotta contro il traffico illegale di stupefacenti secondo l’articolo 29 della legge federale del 3 ottobre 1951[^9] sugli stupefacenti e sulle sostanze psicotrope, nonché gli articoli 9 e 10 LUC;
-- b. l’individuazione e la lotta contro la criminalità organizzata secondo gli articoli 7 e 8 LUC e l’articolo 337 capoverso 1 del Codice penale[^10] (CP);
-- c. la lotta contro la falsificazione di monete secondo la Convenzione internazionale del 20 aprile 1929[^11] per la lotta contro la falsificazione delle monete;
-- d. la lotta contro la tratta di esseri umani secondo l’Accordo internazionale del 18 maggio 1904[^12] inteso a garantire una protezione efficace contro il traffico criminale conosciuto sotto il nome di tratta delle bianche, la Convenzione internazionale del 4 maggio 1910[^13] per la repressione della tratta delle bianche, la Convenzione internazionale del 30 settembre 1921[^14] per la repressione della tratta delle donne e dei fanciullie la Convenzione dell’11 ottobre 1933[^15] concernente la repressione della tratta delle donne maggiorenni;
-- e. la lotta contro la diffusione di pubblicazioni oscene secondo l’Accordo internazionale del 4 maggio 1910[^16] per reprimere la diffusione delle pubblicazioni oscene e la Convenzione internazionale del 12 settembre 1923[^17] per la repressione della circolazione e del traffico delle pubblicazioni oscene;
-- f. la lotta contro la criminalità economica secondo l’articolo 337 capoverso 2 CP e gli articoli 7 e 8 LUC;
-- g. la lotta contro il riciclaggio di denaro secondo l’articolo 337 capoverso 1 CP e gli articoli 7 e 8 LUC;
-- h. la lotta contro i reati di corruzione secondo l’articolo 337 capoverso 1 CP e gli articoli 7 e 8 LUC.
+- a. la prevenzione e la lotta contro il traffico illegale di stupefacenti secondo l’articolo 29 della legge federale del 3 ottobre 1951[^10] sugli stupefacenti e sulle sostanze psicotrope, nonché gli articoli 9 e 10 LUC;
+- b.[^11] l’individuazione e la lotta contro la criminalità organizzata secondo gli articoli 7 e 8 LUC e 24 capoverso 1 del Codice di procedura penale (CPP)[^12];
+- c. la lotta contro la falsificazione di monete secondo la Convenzione internazionale del 20 aprile 1929[^13] per la lotta contro la falsificazione delle monete;
+- d. la lotta contro la tratta di esseri umani secondo l’Accordo internazionale del 18 maggio 1904[^14] inteso a garantire una protezione efficace contro il traffico criminale conosciuto sotto il nome di tratta delle bianche, la Convenzione internazionale del 4 maggio 1910[^15] per la repressione della tratta delle bianche, la Convenzione internazionale del 30 settembre 1921[^16] per la repressione della tratta delle donne e dei fanciullie la Convenzione dell’11 ottobre 1933[^17] concernente la repressione della tratta delle donne maggiorenni;
+- e. la lotta contro la diffusione di pubblicazioni oscene secondo l’Accordo internazionale del 4 maggio 1910[^18] per reprimere la diffusione delle pubblicazioni oscene e la Convenzione internazionale del 12 settembre 1923[^19] per la repressione della circolazione e del traffico delle pubblicazioni oscene;
+- f.[^20] la lotta contro la criminalità economica secondo l’articolo 24 capoverso 2 CPP nonché gli articoli 7 e 8 LUC;
+- g.[^21] la lotta contro il riciclaggio di denaro secondo l’articolo 24 capoverso 1 CPP nonché gli articoli 7 e 8 LUC;
+- h.[^22] la lotta contro i reati di corruzione secondo l’articolo 24 capoverso 1 CPP nonché gli articoli 7 e 8 LUC;
+- i.[^23] lo smascheramento e la lotta contro crimini e gravi delitti secondo l’articolo 3*a* LUC.
 
-<sup>2</sup> Nel sistema JANUS sono altresì trattati i dati necessari all’adempimento dei compiti della Polizia giudiziaria federale nella lotta e nel perseguimento penale degli altri reati sottoposti alla giurisdizione federale secondo l’articolo 336 CP, nella misura in cui i dati sono di competenza della Confederazione e sono trattati prima della pendenza del procedimento penale. Questi dati sono trattati separatamente da quelli di cui ai capoversi 1 e 5.
+<sup>2</sup> Nel sistema JANUS sono altresì trattati i dati necessari all’adempimento dei compiti della Polizia giudiziaria federale nella lotta e nel perseguimento penale degli altri reati sottoposti alla giurisdizione federale secondo l’articolo 23 CPP, nella misura in cui i dati sono di competenza della Confederazione e sono trattati prima della pendenza del procedimento penale. Questi dati sono trattati separatamente da quelli di cui ai capoversi 1 e 5.[^24]
 
-<sup>3</sup> Nel sistema JANUS sono altresì trattati i dati trasmessi dall’Ufficio europeo di polizia (Europol). Il trattamento di questi dati è retto dall’Accordo del 24 settembre 2004[^18] tra la Confederazione svizzera e l’Ufficio europeo di polizia.
+<sup>3</sup> Nel sistema JANUS sono altresì trattati i dati trasmessi dall’Ufficio europeo di polizia (Europol). Il trattamento di questi dati è retto dall’Accordo del 24 settembre 2004[^25] tra la Confederazione svizzera e l’Ufficio europeo di polizia.
 
-<sup>4</sup> Nel sistema JANUS sono altresì trattati i dati trasmessi nell’ambito della cooperazione con altri Stati Schengen. La registrazione e il trattamento di questi dati sono retti dall’ordinanza N-SIS del 7 maggio 2008[^19].
+<sup>4</sup> Nel sistema JANUS sono altresì trattati i dati trasmessi nell’ambito della cooperazione con altri Stati Schengen. La registrazione e il trattamento di questi dati sono retti dall’ordinanza N-SIS del 7 maggio 2008[^26].
 
-<sup>5</sup> Le autorità di perseguimento penale e i servizi di polizia giudiziaria dei Cantoni possono trattare nelle sottocategorie «Giornale» e «Persone e precedenti» di JANUS i dati volti alla lotta contro i reati per i quali non vi è alcuna giurisdizione penale federale e che non rientrano nel campo d’applicazione del Codice di procedura penale[^20], della LUC, della LMSI[^21] e della LAIn. Questi dati sono trattati separatamente da quelli di cui ai capoversi 1–4. Il trattamento di questi dati è retto dalle disposizioni cantonali.[^22]
+<sup>5</sup> Le autorità di perseguimento penale e i servizi di polizia giudiziaria dei Cantoni possono trattare nelle sottocategorie «Giornale» e «Persone e precedenti» di JANUS i dati volti alla lotta contro i reati per i quali non vi è alcuna giurisdizione penale federale e che non rientrano nel campo d’applicazione del Codice di procedura penale[^27], della LUC, della LMSI[^28] e della LAIn. Questi dati sono trattati separatamente da quelli di cui ai capoversi 1–4. Il trattamento di questi dati è retto dalle disposizioni cantonali.[^29]
 
 ###### Art. 4 Autorità responsabile
 
@@ -155,7 +156,7 @@ Dà accesso:
 
 Per la lotta contro la criminalità organizzata sono trattati i dati concernenti:
 
-- a. organizzazioni contro le quali sussistono sospetti sufficientemente fondati che si tratti di associazioni criminali ai sensi dell’articolo 260<sup>ter</sup> CP[^23];
+- a.[^30] organizzazioni contro le quali sussistono sospetti sufficientemente fondati che si tratti di associazioni criminali ai sensi dell’articolo 260<sup>ter</sup> del Codice penale[^31];
 - b. persone contro le quali sussistono sospetti sufficientemente fondati che preparino, commettano o sostengano reati per i quali si presume la partecipazione di un’organizzazione ai sensi della lettera a;
 - c. persone contro le quali sussistono sospetti sufficientemente fondati che facciano parte di un’organizzazione ai sensi della lettera a o che la sostengano.
 
@@ -169,7 +170,7 @@ Per la lotta contro la criminalità organizzata sono trattati i dati concernenti
 
 <sup>7</sup> Soltanto i dati elencati nel catalogo (allegato 1) possono essere trattati in JANUS.
 
-<sup>8</sup> I dati relativi al coordinamento di indagini internazionali o intercantonali ai sensi dell’articolo 2 lettera b LUC possono essere trattati temporaneamente in JANUS. Questi dati sono trattati in una categoria separata. Il servizio di controllo li verifica al più tardi tre anni dopo la registrazione e li cancella se non possono essere trattati conformemente ai capoversi 1–7.
+<sup>8</sup> I dati relativi al coordinamento di indagini internazionali o intercantonali ai sensi dell’articolo 2*a* lettera b LUC possono essere trattati temporaneamente in JANUS. Questi dati sono trattati in una categoria separata. Il servizio di controllo li verifica al più tardi tre anni dopo la registrazione e li cancella se non possono essere trattati conformemente ai capoversi 1–7.[^32]
 
 ###### Art. 9 Provenienza dei dati
 
@@ -178,7 +179,7 @@ I dati registrati in JANUS provengono da:
 - a. indagini di polizia della Confederazione e dei Cantoni effettuate prima dell’apertura di una procedura d’indagine di polizia giudiziaria;
 - b. indagini di polizia giudiziaria condotte da autorità cantonali di perseguimento penale e di polizia;
 - c. indagini di polizia giudiziaria condotte da autorità federali di perseguimento penale e di polizia;
-- d.[^24] organi di sicurezza della Confederazione secondo la LMSI[^25] e la LAIn;
+- d.[^33] organi di sicurezza della Confederazione secondo la LMSI[^34] e la LAIn;
 - e. comunicazioni conformemente agli articoli 2 lettere b–d, 4, 8 capoverso 1 e 10 LUC;
 - f. verifiche effettuate nell’ambito di procedure d’assistenza giudiziaria per l’assunzione di prove;
 - g. fonti accessibili al pubblico.
@@ -212,16 +213,17 @@ Fedpol mette a disposizione JANUS Intranet alle seguenti cerchie di utenti:
 
 Hanno accesso a JANUS, mediante una procedura di richiamo (accesso online), nella misura in cui sia necessario all’adempimento dei loro compiti legali:
 
-- a.[^26] la Polizia giudiziaria federale, la divisione Centrale operativa e la divisione Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia nonché la sezione Sistemi di polizia in seno alla divisione principale Servizi;
+- a.[^35] la Polizia giudiziaria federale, la divisione Centrale operativa e la divisione Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia nonché la sezione Sistemi di polizia in seno alla divisione principale Servizi;
 - b. il Ministero pubblico della Confederazione;
-- c.[^27] i servizi di polizia giudiziaria dei Cantoni che, nell’ambito delle loro competenze, collaborano con la Polizia giudiziaria federale e con la divisione Analisi dell’ufficio federale e la divisione Analisi del Servizio delle attività informative della Confederazione (SIC) (art. 10 cpv. 4 lett. c e 11 cpv. 5 lett. c LSIP);
-- d.[^28] la divisione Analisi dell’ufficio federale nonché il SIC per allestire analisi nel quadro della rispettiva attività secondo la LAIn;
-- e.[^29] il SIC per l’esame delle misure di respingimento per la salvaguardia della sicurezza interna ed esterna della Svizzera conformemente agli articoli 67 capoverso 2 e 68 della legge federale del 16 dicembre 2005[^30] sugli stranieri e la loro integrazione (LStrI);
+- c.[^36] i servizi di polizia giudiziaria dei Cantoni che, nell’ambito delle loro competenze, collaborano con la Polizia giudiziaria federale e con la divisione Analisi dell’ufficio federale e la divisione Analisi del Servizio delle attività informative della Confederazione (SIC) (art. 10 cpv. 4 lett. c e 11 cpv. 5 lett. c LSIP);
+- d.[^37] la divisione Analisi dell’ufficio federale nonché il SIC per allestire analisi nel quadro della rispettiva attività secondo la LAIn;
+- e.[^38] il SIC per l’esame delle misure di respingimento per la salvaguardia della sicurezza interna ed esterna della Svizzera conformemente agli articoli 67 capoverso 2 e 68 della legge federale del 16 dicembre 2005[^39] sugli stranieri e la loro integrazione (LStrI);
 - f. il Servizio giuridico di fedpol per pronunciare misure di respingimento per la salvaguardia della sicurezza interna ed esterna della Svizzera conformemente agli articoli 67 capoverso 2 e 68 LStr;
 - g. il Servizio di controllo;
-- h.[^31] i consulenti per la protezione dei dati dell’ufficio federale e del SIC;
+- h.[^40] i consulenti per la protezione dei dati dell’ufficio federale e del SIC;
 - i. il responsabile di progetto e gli amministratori del sistema;
-- j. l’ambito direzionale Assistenza giudiziaria internazionale dell’Ufficio federale di giustizia, esclusivamente in riferimento a procedure di assistenza giudiziaria internazionale secondo la legge federale del 20 marzo 1981[^32] sull’assistenza in materia penale.[^33]
+- j. l’ambito direzionale Assistenza giudiziaria internazionale dell’Ufficio federale di giustizia, esclusivamente in riferimento a procedure di assistenza giudiziaria internazionale secondo la legge federale del 20 marzo 1981[^41] sull’assistenza in materia penale;
+- k.[^42] i collaboratori dell’Ufficio federale della dogana e della sicurezza dei confini impiegati per il perseguimento penale, per l’analisi dei rischi nonché per il controllo delle persone alla frontiera e in Svizzera.[^43]
 
 <sup>2</sup> Ai servizi di fedpol che non svolgono compiti di perseguimento penale ma a cui compete il vaglio e la gestione degli incarti, può essere concesso, limitatamente alle loro necessità, un accesso online a JANUS per l’adempimento dei loro compiti legali.
 
@@ -247,7 +249,7 @@ Hanno accesso a JANUS, mediante una procedura di richiamo (accesso online), nell
 
 <sup>1</sup> La Polizia giudiziaria federale e i servizi cantonali di polizia giudiziaria coinvolti introducono essi stessi in JANUS i dati che hanno raccolto. Determinano le categorie dei precedenti e li qualificano come attendibili o poco attendibili a seconda della loro provenienza, del modo di acquisizione, del loro contenuto e dei dati già disponibili.
 
-<sup>2</sup> Ad eccezione dei dati di cui all’articolo 3 capoverso 5, i dati destinati alla sottocategoria «Persone e precedenti» sono rilevati provvisoriamente sino al loro esame da parte del Servizio di controllo.[^34]
+<sup>2</sup> Ad eccezione dei dati di cui all’articolo 3 capoverso 5, i dati destinati alla sottocategoria «Persone e precedenti» sono rilevati provvisoriamente sino al loro esame da parte del Servizio di controllo.[^44]
 
 ###### Art. 14 Attualità e integralità dei dati
 
@@ -295,7 +297,7 @@ Esamina in particolare se:
 Nella misura in cui sia indispensabile per ottenere le informazioni di cui necessita e per motivare le sue domande d’assistenza amministrativa, la Polizia giudiziaria federale può comunicare i dati personali registrati in JANUS alle seguenti autorità tenute a collaborare secondo l’articolo 4 LUC:
 
 - a. autorità di perseguimento penale, segnatamente pubblici ministeri, giudici istruttori, autorità preposte all’assistenza giudiziaria e organi di polizia giudiziaria della Confederazione e dei Cantoni;
-- b.[^35] servizi di polizia, segnatamente organi di polizia di sicurezza e amministrativa della Confederazione e dei Cantoni nonché autorità della Confederazione incaricate dell’esecuzione della LMSI[^36];
+- b.[^45] servizi di polizia, segnatamente organi di polizia di sicurezza e amministrativa della Confederazione e dei Cantoni nonché autorità della Confederazione incaricate dell’esecuzione della LMSI[^46];
 - c. organi delle guardie di confine e delle dogane;
 - d. autorità della Confederazione e dei Cantoni che svolgono compiti in materia di diritto degli stranieri e sono competenti in materia d’entrata e soggiorno degli stranieri nonché di concessione dell’asilo e di ammissione provvisoria;
 - e. controlli degli abitanti e autorità competenti per la tenuta dei registri di commercio, di stato civile, fiscale, della circolazione stradale, dell’aviazione civile nonché del registro fondiario;
@@ -310,7 +312,7 @@ La Polizia giudiziaria federale può inoltre comunicare previa richiesta i dati 
 - b. autorità di cui al capoverso 1 lettere b e c, per le loro indagini di polizia giudiziaria e per l’adempimento dei compiti secondo la LMSI;
 - c. autorità di cui al capoverso 1 lettera d, per l’adempimento di compiti in materia di diritto degli stranieri nonché per la prevenzione e il perseguimento degli abusi contro le disposizioni in materia d’entrata e di soggiorno e contro la legislazione sull’asilo.
 
-<sup>3</sup> Le condizioni per la comunicazione di informazioni da parte delle autorità di cui al capoverso 2 risultano per analogia dall’articolo 4 capoversi 220134 dell’ordinanza del 30 novembre 2001[^37] sull’adempimento di compiti di polizia giudiziaria in seno all’Ufficio federale di polizia.
+<sup>3</sup> Le condizioni per la comunicazione di informazioni da parte delle autorità di cui al capoverso 2 risultano per analogia dall’articolo 4 capoversi 220134 dell’ordinanza del 30 novembre 2001[^47] sull’adempimento di compiti di polizia giudiziaria in seno all’Ufficio federale di polizia.
 
 ###### Art. 19 Comunicazione di dati ad altri destinatari
 
@@ -322,11 +324,11 @@ Nella misura in cui sia indispensabile per ottenere le informazioni di cui neces
 - b. tribunali e organizzazioni internazionali che svolgono compiti in materia di perseguimento penale e di polizia (segnatamente Europol e Interpol), nella misura in cui siano adempiute le condizioni di cui all’articolo 13 capoverso 2 LUC;
 - c. autorità federali e cantonali competenti in materia finanziaria;
 - d. Amministrazione federale delle finanze;
-- e. Autorità federale di vigilanza sui mercati finanziari[^38];
-- f. Autorità federale di vigilanza sui mercati finanziari [^39];
+- e. Autorità federale di vigilanza sui mercati finanziari[^48];
+- f. Autorità federale di vigilanza sui mercati finanziari [^49];
 - g. Commissione federale delle case da gioco;
 - h. Segreteria di Stato dell’economia;
-- i.[^40] autorità federali incaricate dei controlli di sicurezza relativi alle persone e di misure atte a tutelare la sicurezza ai sensi dell’articolo 2 capoverso 4 lettere c e d LMSI[^41];
+- i.[^50] autorità federali incaricate dei controlli di sicurezza relativi alle persone e di misure atte a tutelare la sicurezza ai sensi dell’articolo 2 capoverso 2 lettere a e b LMSI[^51];
 - j. Ufficio federale dell’aviazione civile;
 - k. autorità competenti in materia di acquisto di fondi da parte di persone residenti all’estero;
 - l. organizzazioni non governative, segnatamente quelle che operano in favore della lotta contro lo sfruttamento sessuale a fini commerciali, nella misura in cui si tratti di impedire e d’individuare forme particolari di criminalità;
@@ -340,10 +342,10 @@ La Polizia giudiziaria federale può inoltre comunicare previa richiesta i dati 
 - b. tribunali e organizzazioni internazionali che svolgono compiti in materia di perseguimento penale e di polizia (segnatamente Europol e Interpol), per il trattamento di casi concreti, nella misura in cui siano adempiute le condizioni di cui all’articolo 13 capoverso 2 LUC;
 - c. autorità federali e cantonali competenti in materia finanziaria, per le loro indagini di polizia giudiziaria nell’ambito fiscale;
 - d. Amministrazione federale delle finanze, per i suoi procedimenti di diritto penale amministrativo;
-- e.[^42] Autorità federale di vigilanza sui mercati finanziari, a sostegno dell’attività di vigilanza svolta nell’ambito delle leggi sui mercati finanziari ai sensi dell’articolo 1 capoverso 1 della legge federale del 22 giugno 2007[^43] sulla vigilanza dei mercati finanziari, sempreché si tratti di informazioni attendibili, necessarie in sede di procedimento o atte ad avviare un procedimento;
-- f.[^44] ...
+- e.[^52] Autorità federale di vigilanza sui mercati finanziari, a sostegno dell’attività di vigilanza svolta nell’ambito delle leggi sui mercati finanziari ai sensi dell’articolo 1 capoverso 1 della legge federale del 22 giugno 2007[^53] sulla vigilanza dei mercati finanziari, sempreché si tratti di informazioni attendibili, necessarie in sede di procedimento o atte ad avviare un procedimento;
+- f.[^54] ...
 - g. Commissione federale delle case da gioco, a sostegno della sua attività di vigilanza nell’ambito della legislazione sui giochi d’azzardo;
-- h. autorità federali incaricate dei controlli di sicurezza relativi alle persone e di misure atte a tutelare la sicurezza ai sensi dell’articolo 2 capoverso 4 lettere c e d della LMSI, per i loro accertamenti, nella misura in cui si tratti di informazioni attendibili.
+- h.[^55] autorità federali incaricate dei controlli di sicurezza relativi alle persone e di misure atte a tutelare la sicurezza ai sensi dell’articolo 2 capoverso 2 lettere a e b LMSI, per i loro accertamenti, nella misura in cui si tratti di informazioni attendibili.
 
 <sup>3</sup> Tutti i dati personali sono comunicati, su richiesta, alle autorità di vigilanza della Confederazione e dei Cantoni, nonché all’Incaricato federale della protezione dei dati e della trasparenza per l’adempimento delle loro funzioni di controllo.
 
@@ -380,9 +382,9 @@ I dati di JANUS possono essere copiati e trattati in un sistema d’analisi este
 
 <sup>3</sup> È fatta salva la cancellazione secondo gli articoli 15 e 16.
 
-<sup>4</sup> I dati delle sottocategorie connessi alla cooperazione con Europol sono cancellati conformemente all’articolo 9 paragrafo 8 dell’Accordo del 24 settembre 2004[^45] tra la Confederazione svizzera e l’Ufficio europeo di polizia.
+<sup>4</sup> I dati delle sottocategorie connessi alla cooperazione con Europol sono cancellati conformemente all’articolo 9 paragrafo 8 dell’Accordo del 24 settembre 2004[^56] tra la Confederazione svizzera e l’Ufficio europeo di polizia.
 
-<sup>5</sup> I dati delle sottocategorie che sono trasmessi come informazioni complementari nell’ambito della cooperazione con altri Stati Schengen sono cancellati conformemente all’articolo 45 dell’ordinanza N-SIS del 7 maggio 2008[^46].
+<sup>5</sup> I dati delle sottocategorie che sono trasmessi come informazioni complementari nell’ambito della cooperazione con altri Stati Schengen sono cancellati conformemente all’articolo 45 dell’ordinanza N-SIS del 7 maggio 2008[^57].
 
 <sup>6</sup> I dati delle sottocategorie «Gestione delle pratiche e degli atti» e «Sistema dei rapporti di polizia» non connessi ad altri sottosistemi o sottocategorie sono cancellati tre anni dopo la registrazione.
 
@@ -394,7 +396,7 @@ Se i dati di JANUS, eccetto i dati concernenti terzi (art. 16 cpv. 3), sono canc
 
 ###### Art. 24 Archiviazione
 
-<sup>1</sup> In virtù dell’articolo 21 della legge federale del 19 giugno 1992[^47] sulla protezione dei dati, la consegna all’Archivio federale di dati contenuti nel sistema d’informazione è retta dalla legge federale del 26 giugno 1998[^48] sull’archiviazione.
+<sup>1</sup> In virtù dell’articolo 21 della legge federale del 19 giugno 1992[^58] sulla protezione dei dati, la consegna all’Archivio federale di dati contenuti nel sistema d’informazione è retta dalla legge federale del 26 giugno 1998[^59] sull’archiviazione.
 
 <sup>2</sup> Al più tardi in occasione della cancellazione di un intero blocco di dati, la Polizia giudiziaria federale offre all’Archivio federale i relativi dati e documenti.
 
@@ -407,16 +409,16 @@ Se i dati di JANUS, eccetto i dati concernenti terzi (art. 16 cpv. 3), sono canc
 Le domande d’informazione concernenti JANUS sono rette:
 
 - a. dall’articolo 8 LSIP per i dati registrati secondo l’articolo 3 capoverso 1;
-- b. dall’articolo 8 LSIP per i dati registrati secondo l’articolo 3 capoverso 3. La consultazione della parte che trasmette le informazioni richiesta dall’articolo 7 paragrafo 5 dell’Accordo del 24 settembre 2004[^49] tra la Confederazione svizzera e l’Ufficio europeo di polizia è eseguita nell’ambito della verifica di cui all’articolo 8 capoverso 1 lettera a LSIP;
+- b. dall’articolo 8 LSIP per i dati registrati secondo l’articolo 3 capoverso 3. La consultazione della parte che trasmette le informazioni richiesta dall’articolo 7 paragrafo 5 dell’Accordo del 24 settembre 2004[^60] tra la Confederazione svizzera e l’Ufficio europeo di polizia è eseguita nell’ambito della verifica di cui all’articolo 8 capoverso 1 lettera a LSIP;
 - c. dall’articolo 7 capoverso 4 LSIP per i dati registrati secondo l’articolo 3 capoverso 2;
 - d. dal diritto cantonale per i dati registrati secondo l’articolo 3 capoverso 5.
 
-###### Art. 26[^50] Sicurezza dei dati
+###### Art. 26[^61] Sicurezza dei dati
 
 Per garantire la sicurezza dei dati si applicano:
 
-- a. l’ordinanza del 14 giugno 1993[^51] relativa alla legge sulla protezione dei dati;
-- b. l’ordinanza del 27 maggio 2020[^52] sui ciber-rischi.
+- a. l’ordinanza del 14 giugno 1993[^62] relativa alla legge sulla protezione dei dati;
+- b. l’ordinanza del 27 maggio 2020[^63] sui ciber-rischi.
 
 ###### Art. 27 Verbalizzazione
 
@@ -441,7 +443,7 @@ I Cantoni assumono le spese:
 
 <sup>2</sup> Fedpol definisce i particolari nel regolamento sul trattamento dei dati.
 
-# Sezione 5a:[^53] Piattaforme di valutazione
+# Sezione 5a:[^64] Piattaforme di valutazione
 
 ###### Art. 29a Immissione di dati
 
@@ -475,7 +477,7 @@ Oltre alle piattaforme di valutazione non possono essere utilizzati altri mezzi 
 
 Nella misura in cui sia necessario all’adempimento dei loro compiti legali, i seguenti servizi hanno accesso online ai dati trattati da loro o su loro incarico nelle piattaforme di valutazione generale e dettagliata:
 
-- a. i servizi competenti di fedpol, per adempiere i compiti loro assegnati dalla legge federale del 7 ottobre 1994[^54] sugli Uffici centrali dei polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati, dal Codice di procedura penale (CPP)[^55], dalla legge del 20 marzo 1981[^56] sull’assistenza in materia penale e dall’ordinanza del 17 novembre 1999[^57] sull’organizzazione del Dipartimento federale di giustizia e polizia;
+- a. i servizi competenti di fedpol, per adempiere i compiti loro assegnati dalla legge federale del 7 ottobre 1994[^65] sugli Uffici centrali dei polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati, dal Codice di procedura penale (CPP)[^66], dalla legge del 20 marzo 1981[^67] sull’assistenza in materia penale e dall’ordinanza del 17 novembre 1999[^68] sull’organizzazione del Dipartimento federale di giustizia e polizia;
 - b. i servizi competenti dell’Ufficio federale di giustizia, per adempiere i compiti loro assegnati dalla legge sull’assistenza in materia penale e dall’ordinanza sull’organizzazione del Dipartimento federale di giustizia e polizia;
 - c. i servizi competenti del Ministero pubblico della Confederazione, per adempiere i compiti loro assegnati dal CPP;
 - d. i servizi di fedpol incaricati di compiti in materia di protezione dei dati, per adempiere tali compiti;
@@ -511,94 +513,26 @@ I dati personali salvati nelle piattaforme di valutazione possono essere comunic
 Se sono stati acquisiti agli atti di un procedimento penale, i dati sono cancellati nelle piattaforme di valutazione:
 
 - a. al momento della ricezione della sentenza passata in giudicato;
-- b. al momento dell’abbandono del procedimento, qualora l’abbandono non sia avvenuto in applicazione dell’articolo 319 capoverso 1 lettera a o c CPP[^58];
+- b. al momento dell’abbandono del procedimento, qualora l’abbandono non sia avvenuto in applicazione dell’articolo 319 capoverso 1 lettera a o c CPP[^69];
 - c. dopo la scadenza del termine di prescrizione dell’azione penale.
 
 <sup>3</sup> Se sono stati acquisiti agli atti di una procedura di assistenza giudiziaria internazionale, i dati delle piattaforme di valutazione sono cancellati automaticamente cinque anni dopo il passaggio in giudicato di una decisione finale, sempreché l’autorità di sorveglianza o di esecuzione non vi si sia opposta. L’autorità di sorveglianza o di esecuzione può prorogare il termine di cancellazione d’intesa con lo Stato richiedente l’assistenza giudiziaria, tuttavia al massimo fino al termine di prescrizione dell’azione penale.
 
 ###### Art. 29k Esame degli atti
 
-Chi dirige il procedimento oppure l’autorità di sorveglianza o di esecuzione fornisce, su richiesta, informazioni concernenti i dati trattati e conservati nelle piattaforme di valutazione per il sistema di sostegno alle indagini di polizia giudiziaria della Confederazione di cui all’articolo 10 LSIP. Le restrizioni sono rette dal CPP[^59].
+Chi dirige il procedimento oppure l’autorità di sorveglianza o di esecuzione fornisce, su richiesta, informazioni concernenti i dati trattati e conservati nelle piattaforme di valutazione per il sistema di sostegno alle indagini di polizia giudiziaria della Confederazione di cui all’articolo 10 LSIP. Le restrizioni sono rette dal CPP[^70].
 
 ###### Art. 29l Diritto d’accesso
 
-<sup>1</sup> Su richiesta, fedpol fornisce informazioni concernenti i dati trattati nel sistema di trattamento dei dati relativi ai reati federali di cui all’articolo 11 LSIP. Le restrizioni sono rette dall’articolo 9 della legge federale del 19 giugno 1992[^60] sulla protezione dei dati (LPD).
+<sup>1</sup> Su richiesta, fedpol fornisce informazioni concernenti i dati trattati nel sistema di trattamento dei dati relativi ai reati federali di cui all’articolo 11 LSIP. Le restrizioni sono rette dall’articolo 9 della legge federale del 19 giugno 1992[^71] sulla protezione dei dati (LPD).
 
 <sup>2</sup> Per motivi di sicurezza delle informazioni non è accordato il diritto di consultare sul posto i dati delle piattaforme di valutazione.
 
 ###### Art. 29m Archiviazione dei dati
 
-Quando non sono più necessari o prima che debbano essere cancellati, i dati trattati nelle piattaforme di valutazione in virtù dell’articolo 10 LSIP sono offerti all’Archivio federale per l’archiviazione conformemente alla legge del 26 giugno 1998[^61] sull’archiviazione.
+Quando non sono più necessari o prima che debbano essere cancellati, i dati trattati nelle piattaforme di valutazione in virtù dell’articolo 10 LSIP sono offerti all’Archivio federale per l’archiviazione conformemente alla legge del 26 giugno 1998[^72] sull’archiviazione.
 
 ###### Art. 29n Sicurezza dei dati
-
-<sup>1</sup>
-
-Per garantire la sicurezza dei dati si applicano:
-
-- a. l’ordinanza del 14 giugno 1993[^62] relativa alla legge sulla protezione dei dati;
-- b. l’ordinanza del 27 maggio 2020[^63] sui ciber-rischi.[^64]
-
-<sup>2</sup> Fedpol adotta le ulteriori misure necessarie per impedire che persone non autorizzate accedano ai dati.
-
-# Sezione 5b:[^65] Strumento di confronto dei dati sul terrorismo
-
-###### Art. 29o Autorità responsabile
-
-Fedpol è responsabile della gestione tecnica, della manutenzione e dello sviluppo dello strumento di confronto dei dati sul terrorismo.
-
-###### Art. 29p Scopo dello strumento di confronto dei dati sul terrorismo
-
-Lo strumento di confronto dei dati sul terrorismo serve a confrontare i dati ai quali si applicano le due condizioni seguenti:
-
-- a. i dati riguardano persone coinvolte o sospettate di essere coinvolte in attività punibili correlate al terrorismo;
-- b. i dati sono trasmessi a fedpol sulla base dell’articolo 351 del Codice penale[^66], del trattato del 25 maggio 1973[^67] tra la Confederazione Svizzera e gli Stati Uniti d’America sull’assistenza giudiziaria in materia penale, della legge federale del 3 ottobre 1975[^68] relativa al Trattato conchiuso con gli Stati Uniti d’America sull’assistenza giudiziaria in materia penale e dell’articolo 75*a* della legge del 20 marzo 1981[^69] sull’assistenza in materia penale.
-
-###### Art. 29q Restrizione dei mezzi informatici
-
-Oltre allo strumento di confronto dei dati sul terrorismo non possono essere utilizzati altri mezzi informatici per gli scopi di cui all’articolo 29*p*.
-
-###### Art. 29r Utilizzo e accesso nel singolo caso
-
-<sup>1</sup> Lo strumento di confronto dei dati sul terrorismo è utilizzato dai servizi di fedpol incaricati della gestione dell’Ufficio centrale nazionale Interpol per adempiere i compiti loro assegnati dall’ordinanza del 21 giugno 2013[^70] sull’Ufficio centrale nazionale Interpol Berna.
-
-<sup>2</sup>
-
-Possono inoltre accedervi:
-
-- a. i servizi di fedpol incaricati di compiti in materia di protezione dei dati, per adempiere tali compiti;
-- b. i servizi dell’Amministrazione federale incaricati di compiti tecnici, per adempiere tali compiti.
-
-###### Art. 29s Comunicazione di dati nel singolo caso
-
-<sup>1</sup> Fedpol può comunicare ad autorità estere i dati confrontati nello strumento di confronto dei dati sul terrorismo per adempiere i suoi compiti in qualità di Ufficio centrale nazionale Interpol.
-
-<sup>2</sup>
-
-Le informazioni confrontate nello strumento di confronto dei dati sul terrorismo sono comunicate, spontaneamente o su richiesta, alle seguenti autorità nazionali:
-
-- a. al Ministero pubblico della Confederazione, per adempiere i compiti che gli sono assegnati dal CPP[^71];
-- b. al Servizio delle attività informative della Confederazione, alle autorità delle guardie di confine, alle autorità di polizia cantonali, qualora ne abbiano bisogno per adempiere i loro compiti legali.
-
-<sup>3</sup> La comunicazione dei dati deve essere registrata nel sistema conformemente all’articolo 12 LSIP.
-
-###### Art. 29t Verbalizzazione delle consultazioni
-
-<sup>1</sup> L’utilizzo dello strumento di confronto dei dati sul terrorismo deve essere verbalizzato.
-
-<sup>2</sup> I verbali sono conservati per un anno.
-
-###### Art. 29u Aggiornamento dei dati
-
-I dati registrati nello strumento di confronto dei dati sul terrorismo sono sovrascritti durante ogni aggiornamento.
-
-###### Art. 29v Diritto d’accesso
-
-<sup>1</sup> Su richiesta, fedpol fornisce informazioni concernenti i dati confrontati nello strumento di confronto dei dati sul terrorismo. Le restrizioni sono rette dall’articolo 9 LPD[^72].
-
-<sup>2</sup> Per motivi di sicurezza delle informazioni non è accordato il diritto di consultare sul posto i dati dello strumento di confronto dei dati sul terrorismo.
-
-###### Art. 29w Sicurezza dei dati
 
 <sup>1</sup>
 
@@ -609,11 +543,63 @@ Per garantire la sicurezza dei dati si applicano:
 
 <sup>2</sup> Fedpol adotta le ulteriori misure necessarie per impedire che persone non autorizzate accedano ai dati.
 
+# Sezione 5b:[^76] Registro dei dati sul terrorismo[^77]
+
+###### Art. 29o Autorità responsabile
+
+Fedpol è responsabile della gestione tecnica, della manutenzione e dello sviluppo del registro dei dati sul terrorismo.
+
+###### Art. 29p[^78]
+
+###### Art. 29q[^79] Confronto di informazioni
+
+Per il confronto di informazioni secondo l’articolo 17*a* capoverso 2 LSIP, fedpol impiega tecnologie conformi allo stato della tecnica. Provvede affinché nessun dato personale venga trattato in modo illecito.
+
+###### Art. 29r Utilizzo e accesso nel singolo caso
+
+<sup>1</sup> Il registro dei dati sul terrorismo è utilizzato dai servizi di fedpol incaricati della gestione dell’Ufficio centrale nazionale Interpol per adempiere i compiti loro assegnati dall’ordinanza del 21 giugno 2013[^80] sull’Ufficio centrale nazionale Interpol Berna.
+
+<sup>2</sup>
+
+Possono inoltre accedervi:
+
+- a. i servizi di fedpol incaricati di compiti in materia di protezione dei dati, per adempiere tali compiti;
+- b. i servizi dell’Amministrazione federale incaricati di compiti tecnici, per adempiere tali compiti.
+
+###### Art. 29s[^81]
+
+###### Art. 29t Verbalizzazione delle consultazioni
+
+<sup>1</sup> L’utilizzo del registro dei dati sul terrorismo deve essere verbalizzato.
+
+<sup>2</sup> I verbali sono conservati per un anno.
+
+###### Art. 29u Aggiornamento dei dati
+
+I dati registrati nel registro dei dati sul terrorismo sono sovrascritti durante ogni aggiornamento.
+
+###### Art. 29v Diritto d’accesso
+
+<sup>1</sup> Su richiesta, fedpol fornisce informazioni concernenti i dati confrontati nel registro dei dati sul terrorismo. Le restrizioni sono rette dall’articolo 9 LPD[^82].
+
+<sup>2</sup> Non è accordato il diritto di consultare sul posto il registro dei dati sul terrorismo.[^83]
+
+###### Art. 29w Sicurezza dei dati
+
+<sup>1</sup>
+
+Per garantire la sicurezza dei dati si applicano:
+
+- a. l’ordinanza del 14 giugno 1993[^84] relativa alla legge sulla protezione dei dati;
+- b. l’ordinanza del 27 maggio 2020[^85] sui ciber-rischi.[^86]
+
+<sup>2</sup> Fedpol adotta le ulteriori misure necessarie per impedire che persone non autorizzate accedano ai dati.
+
 # Sezione 6: Disposizioni finali
 
 ###### Art. 30 Diritto previgente: abrogazione
 
-L’ordinanza JANUS del 30 novembre 2001[^76] è abrogata.
+L’ordinanza JANUS del 30 novembre 2001[^87] è abrogata.
 
 ###### Art. 31 Entrata in vigore
 
@@ -735,7 +721,7 @@ Allegato 2
 | Giudice istruttore + procuratore cantonali | P | – | G | G | – | – | – | – | – | A | G | – |
 | Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni SCPT (CSI-DFGP) | – | – | – | – | – | – | – | – | – | A | – | – |
 | Ufficio federale di giustizia UFG, Ambito direzionale Assistenza giudiziaria internazionale | – | – | – | – | – | – | – | – | A* | A | – | – |
-| **Ufficio federale della dogana e della sicurezza dei confini****[^77]** |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Ufficio federale della dogana e della sicurezza dei confini****[^88]** |  |  |  |  |  |  |  |  |  |  |  |  |
 | Ambito di comando Operazioni, Cdo CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
 | Centrali d’intervento, cdi reg CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
 | Pianificazione e impiego, cdi reg CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
@@ -897,14 +883,20 @@ Allegato 2
 | Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni SCPT (CSI-DFGP) | – | – | – | – | – | – | – | – | – | A | – | – |
 | Ufficio federale di giustizia UFG, Ambito direzionale Assistenza giudiziaria internazionale | – | – | – | – | – | – | – | – | A* | A | – | – |
 | **Ufficio federale della dogana e della sicurezza dei confini** |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ambito di comando Operazioni, Cdo CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
-| Centrali d’intervento, cdi reg CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
-| Pianificazione e impiego, cdi reg CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
-| Uffici di collegamento/CCPD, CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
-| Responsabili delle applicazioni e dei processi, Cdo CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
-| Antifrode doganale | P | – | – | – | – | – | – | – | – | A | G | – |
-| Redattore web CGCF | – | – | – | – | – | – | – | – | – | A | D* | – |
-| Collab. | – | – | – | – | – | – | – | – | – | A | G | – |
+| Responsabili specialistici delle applicazioni per i sistemi di controllo al confine | – | – | – | – | – | – | – | – | – | A | G | – |
+| Responsabili tecnici delle applicazioni per i sistemi di controllo al confine | – | – | – | – | – | – | – | – | – | A | G | – |
+| **Ambito direzionale Perseguimento penale** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Collab. Inchieste preliminari e Antifrode doganale | G | G | – | G | G | – | – | – | – | A | G | – |
+| **Ambito direzionale Analisi dei dati e dei rischi** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Capo ambito direzionale | G | G | – | G | G | – | – | – | – | A | G | – |
+| Divisione Analisi dei rischi (capo e collab.) | G | G | – | G | G | G | – | – | – | A | G | – |
+| Divisione Informazione e situazione (capo e collab.) | G | G | – | G | G | G | – | – | – | A | G | – |
+| Sezione Sistema di rete d’informazione (capo e collab.) | G | G | – | G | G | G | – | – | – | A | G | – |
+| **Ambito direzionale Operazioni** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Centrali d’intervento (capo e collab.) | G | G | – | G | G | – | – | – | – | A | G | – |
+| Uffici di collegamento e CCPD (capo e collab.) | G | G | – | G | G | – | – | – | – | A | G | – |
+| **Autorità cantonali** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Polizia degli stranieri della città di Berna (PolStr Berna) | G | G | G | G | G | – | – | – | – | A | G | – |
 
 | *Legenda:* |  |  |  |  |  |
 |---|---|---|---|---|---|
@@ -1222,7 +1214,7 @@ Allegato 2
 
 * = soltanto i dati registrati dalla stessa unità organizzativa
 
-# 4. Diritto d’accesso allo strumento di confronto dei dati sul terrorismo
+# 4. Diritto d’accesso al registro dei dati sul terrorismo
 
 ## 4.1 Sistema di trattamento dei dati relativi alla cooperazione di polizia internazionale e intercantonale (art. 12 LSIP)
 
@@ -1262,7 +1254,7 @@ Allegato 2
 | D* (Delete) | = | consultare | registrare | modificare* | cancellare* |
 | P (Registro nazionale di polizia) | = | consultare tramite Registro nazionale di polizia, accesso limitato alla categoria Persone PV |  |  |  |
 
-* = soltanto i dati registrati dalla stessa unità organizzativa
+*
 
 [^1]: RS 360
 [^2]: RS 361
@@ -1272,72 +1264,83 @@ Allegato 2
 [^6]: RS 312.0
 [^7]: RS 120
 [^8]: Nuovo testo giusta l’all. 4 n. II 6 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^9]: RS 812.121
-[^10]: RS 311.0
-[^11]: RS 0.311.51
-[^12]: RS 0.311.31
-[^13]: RS 0.311.32
-[^14]: RS 0.311.33
-[^15]: RS 0.311.34
-[^16]: RS 0.311.41
-[^17]: RS 0.311.42
-[^18]: RS 0.362.2
-[^19]: RS 362.0
-[^20]: RS 312.0
-[^21]: RS 120
-[^22]: Nuovo testo giusta l’all. 4 n. II 6 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^23]: RS 311.0
-[^24]: Nuovo testo giusta l’all. 4 n. II 6 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^25]: RS 120
-[^26]: Nuovo testo giusta l’all. 4 n. II 14 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^27]: Nuovo testo giusta l’all. 4 n. II 14 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^28]: Nuovo testo giusta l’all. 4 n. II 6 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^29]: Nuovo testo giusta l’all. 4 n. II 14 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^30]: RS 142.20
-[^31]: Nuovo testo giusta l’all. 4 n. II 14 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^32]: RS 351.1
-[^33]: Nuovo testo giusta l’all. n. 15 dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
-[^34]: Nuovo testo giusta l’all. 4 n. II 14 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^35]: Nuovo testo giusta l’all. 4 n. II 6 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^36]: RS 120
-[^37]: RS 360.1
-[^38]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo. Precedentemente: Commissione federale delle banche.
-[^39]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo. Precedentemente: Servizio di controllo in materia di riciclaggio di denaro.
-[^40]: Nuovo testo giusta l’all. 4 n. II 6 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^41]: RS 120
-[^42]: Nuovo testo giusta l’all. 1 n. 5 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
-[^43]: RS 956.1
-[^44]: Abrogata l’all. 1 n. 5 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5413).
-[^45]: RS 0.362.2
-[^46]: RS 362.0
-[^47]: RS 235.1
-[^48]: RS 152.1
-[^49]: RS 0.362.2
-[^50]: Nuovo testo giusta l’all. n. 17 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^51]: RS 235.11
-[^52]: RS 120.73
-[^53]: Introdotta dal n. I dell’O del 17 dic. 2004, in vigore dal 1° feb. 2015 (RU 2015 269).
-[^54]: RS 360
-[^55]: RS 312.0
-[^56]: RS 351.1
-[^57]: RS 172.213.1
-[^58]: RS 312.0
-[^59]: RS 312.0
-[^60]: RS 235.1
-[^61]: RS 152.1
+[^9]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^10]: RS 812.121
+[^11]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^12]: RS 312.0
+[^13]: RS 0.311.51
+[^14]: RS 0.311.31
+[^15]: RS 0.311.32
+[^16]: RS 0.311.33
+[^17]: RS 0.311.34
+[^18]: RS 0.311.41
+[^19]: RS 0.311.42
+[^20]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^21]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^22]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^23]: Introdotta dal n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^24]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^25]: RS 0.362.2
+[^26]: RS 362.0
+[^27]: RS 312.0
+[^28]: RS 120
+[^29]: Nuovo testo giusta l’all. 4 n. II 6 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
+[^30]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^31]: RS 311.0
+[^32]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^33]: Nuovo testo giusta l’all. 4 n. II 6 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
+[^34]: RS 120
+[^35]: Nuovo testo giusta l’all. 4 n. II 14 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^36]: Nuovo testo giusta l’all. 4 n. II 14 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^37]: Nuovo testo giusta l’all. 4 n. II 6 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
+[^38]: Nuovo testo giusta l’all. 4 n. II 14 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^39]: RS 142.20
+[^40]: Nuovo testo giusta l’all. 4 n. II 14 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^41]: RS 351.1
+[^42]: Introdotta dal n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^43]: Nuovo testo giusta l’all. n. 15 dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
+[^44]: Nuovo testo giusta l’all. 4 n. II 14 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^45]: Nuovo testo giusta l’all. 4 n. II 6 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
+[^46]: RS 120
+[^47]: RS 360.1
+[^48]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo. Precedentemente: Commissione federale delle banche.
+[^49]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo. Precedentemente: Servizio di controllo in materia di riciclaggio di denaro.
+[^50]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^51]: RS 120
+[^52]: Nuovo testo giusta l’all. 1 n. 5 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
+[^53]: RS 956.1
+[^54]: Abrogata l’all. 1 n. 5 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5413).
+[^55]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^56]: RS 0.362.2
+[^57]: RS 362.0
+[^58]: RS 235.1
+[^59]: RS 152.1
+[^60]: RS 0.362.2
+[^61]: Nuovo testo giusta l’all. n. 17 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
 [^62]: RS 235.11
 [^63]: RS 120.73
-[^64]: Nuovo testo giusta l’all. n. 17 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^65]: Introdotta dal n. I dell’O del 17 dic. 2004, in vigore dal 1° feb. 2015 (RU 2015 269).
-[^66]: RS 311.0
-[^67]: RS 0.351.933.6
-[^68]: RS 351.93
-[^69]: RS 351.1
-[^70]: RS 366.1
-[^71]: RS 312.0
-[^72]: RS 235.1
+[^64]: Introdotta dal n. I dell’O del 17 dic. 2004, in vigore dal 1° feb. 2015 (RU 2015 269).
+[^65]: RS 360
+[^66]: RS 312.0
+[^67]: RS 351.1
+[^68]: RS 172.213.1
+[^69]: RS 312.0
+[^70]: RS 312.0
+[^71]: RS 235.1
+[^72]: RS 152.1
 [^73]: RS 235.11
 [^74]: RS 120.73
 [^75]: Nuovo testo giusta l’all. n. 17 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^76]: [RU 2002 96, 2006 941, 2007 6707]
-[^77]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta modi. è tenuto conto in tutto il presente testo.
+[^76]: Introdotta dal n. I dell’O del 17 dic. 2004, in vigore dal 1° feb. 2015 (RU 2015 269).
+[^77]: Nuova espr. giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301). Di detta mod. è tenuto conto in tutto il presente testo.
+[^78]: Abrogato dal n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, con effetto dal 1° giu. 2022 (RU 2022 301).
+[^79]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^80]: RS 366.1
+[^81]: Abrogato dal n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, con effetto dal 1° giu. 2022 (RU 2022 301).
+[^82]: RS 235.1
+[^83]: Nuovo testo giusta il n. I 9 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^84]: RS 235.11
+[^85]: RS 120.73
+[^86]: Nuovo testo giusta l’all. n. 17 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^87]: [RU 2002 96, 2006 941, 2007 6707]
+[^88]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
