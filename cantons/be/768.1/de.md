@@ -3,420 +3,166 @@ jurisdiction: "BE"
 number: "768.1"
 title: "Kantonale Luftfahrtverordnung"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189560/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/253537/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20198"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
-
-768.1
-
 Kantonale Luftfahrtverordnung (KLFV)
-vom 01.12.1999 (Stand 01.08.2020)
+
+vom 01.12.1999 (Stand 01.06.2022)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf das Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt 1)
-(Luftfahrtgesetz, LFG),
+
+gestützt auf das Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt[^1] (Luftfahrtgesetz, LFG),
+
 auf Antrag der Bau-, Verkehrs- und Energiedirektion,
+
 beschliesst:
-Art. 1
-Zweck
-1
-Diese Verordnung regelt die kantonalen Zuständigkeiten und Aufgaben in der
-Luftfahrt.
-Art. 2
 
-Zuständigkeiten zum Vollzug des Luftfahrtrechts des Bundes
-1. Regierungsrat
-1
-Der Regierungsrat ist zuständig für Stellungnahmen zu
-a
-b
-c
+###### Art. 1 Zweck
 
-Vorschriften des Bundesrates zur Verhinderung von Anschlägen auf Flugplätzen (Art. 12 Abs. 3 LFG2)),
-Gesuchen für die Plangenehmigung für einen neuen Flugplatz (Art. 37d
-Abs. 1 LFG),
-Konzepten und Sachplänen des Bundes.
+<sup>1</sup> Diese Verordnung regelt die kantonalen Zuständigkeiten und Aufgaben in der Luftfahrt.
 
-Art. 3
-2. Bau- und Verkehrsdirektion *
-1
-Die Bau- und Verkehrsdirektion ist unter Vorbehalt der Zuständigkeit des Regierungsrates nach Absatz 2 zuständig für *
-a
-b*
+###### Art. 2 Zuständigkeiten zum Vollzug des Luftfahrtrechts des Bundes 1. Regierungsrat
 
-1)
+<sup>1</sup> Der Regierungsrat ist zuständig für Stellungnahmen zu
 
-den Antrag auf Ernennung der Vertretung in der eidgenössischen Luftfahrtkommission (Art. 5 LFG3)),
-die Stellungnahme zu Sicherheits- und Lärmzonen (Art. 42 Abs. 3 LFG)
-und für das Weiterleiten von Einsprachen gegen solche Zonen (Art. 43
-Abs. 2 LFG) sowie für die Stellungnahme zu Projektierungszonen (Art.
-37n Abs. 1 LFG) und zu Baulinien (Art. 37q Abs. 1 LFG),
+- a Vorschriften des Bundesrates zur Verhinderung von Anschlägen auf Flugplätzen (Art. 12 Abs. 3 LFG[^2]),
+- b Gesuchen für die Plangenehmigung für einen neuen Flugplatz (Art. 37d Abs. 1 LFG),
+- c Konzepten und Sachplänen des Bundes.
 
-SR 748.0
-SR 748.0
-3)
-SR 748.0
-* Änderungstabellen am Schluss des Erlasses
-00-7
-2)
+###### Art. 3 2. Bau- und Verkehrsdirektion \*
 
-768.1
+<sup>1</sup> Die Bau- und Verkehrsdirektion ist unter Vorbehalt der Zuständigkeit des Regierungsrates gemäss Absatz 2 zuständig für \*
 
-2
+- a \*…
+- b \* die Stellungnahme zu Sicherheitszonen (Art. 42 Abs. 3 LFG), das Weiterleiten von Einsprachen gegen solche Zonen (Art. 43 Abs. 2 LFG) sowie die Stellungnahme zu Projektierungszonen (Art. 37n Abs. 1 LFG) und Baulinien (Art. 37q Abs. 1 LFG),
+- c die Stellungnahme zu Plangenehmigungsgesuchen, auf die das ordentliche Verfahren angewendet wird (Art. 37d Abs. 1 LFG),
+- d die Stellungnahme zu Flugräumen und Flugwegen (Art. 8 Abs. 7 LFG),
+- e die Stellungnahme zu Streckenkonzessionen (Art. 28 Abs. 6 LFG) für den ganzjährigen Linienverkehr,
+- f \* die Stellungnahme zu Gesuchen für Änderungen des Betriebsreglements, die wesentliche Auswirkungen auf die Fluglärmbelastung haben (Art. 36d Abs. 1 LFG),
+- g \* die Stellungnahme zu Betriebsreglementen für die häufige zivile Mitbenützung von Militärflugplätzen (Art. 30b Abs. 3 der Verordnung des Bundesrates vom 23. November 1994 über die Infrastruktur der Luftfahrt [VIL][^3]).
 
-c
+<sup>2</sup> In wichtigen Einzelfällen kann der Regierungsrat die Zuständigkeit der Bau- und Verkehrsdirektion gemäss den Buchstaben c und f des Absatzes 1 an sich ziehen. \*
 
-die Stellungnahme zu Plangenehmigungsgesuchen, auf die das ordentliche Verfahren angewendet wird (Art. 37d Abs. 1 LFG),
-d
-die Stellungnahme zu Flugräumen und Flugwegen (Art. 8 Abs. 7 LFG),
-e
-die Stellungnahme zu Streckenkonzessionen (Art. 28 Abs. 6 LFG) für den
-ganzjährigen Linienverkehr,
-f
-die Stellungnahme zu Gesuchen für Änderungen des Betriebsreglements,
-die wesentliche Auswirkungen auf die Fluglärmbelastung haben (LFG 36d
-Abs. 1),
-g
-die Stellungnahme zu Betriebsreglementen für die zivile Benützung von
-Militärflugplätzen (Art. 30 Abs. 3 der Verordnung des Bundesrates vom
-23. November 1994 über die Infrastruktur der Luftfahrt, VIL 1)).
-2
-In wichtigen Einzelfällen kann der Regierungsrat die Zuständigkeit der Bauund Verkehrsdirektion gemäss den Buchstaben c und f des Absatzes 1 an sich
-ziehen. *
-Art. 4
-3. Das Amt für öffentlichen Verkehr und Verkehrskoordination *
-1
-Das Amt für öffentlichen Verkehr und Verkehrskoordination ist zuständig für *
-a
+###### Art. 4 3. Das Amt für öffentlichen Verkehr und Verkehrskoordination \*
 
-die Stellungnahme zu allen übrigen Geschäften, zu denen der Kanton
-vom Bund angehört wird,
-b
-alle übrigen Massnahmen im Rahmen des Vollzugs des Luftfahrtrechts
-des Bundes.
-2
-Das Amt für öffentlichen Verkehr und Verkehrskoordination ist als Fachstelle
-für Fluglärm zuständig für die Behandlung von Fluglärmklagen aus der Bevölkerung. *
-Art. 5
-Anhörung
-1
-Die zuständige Behörde hört betroffene Körperschaften und Vereinigungen
-wie Gemeinden, Umwelt- Wirtschafts- und Tourismusvereinigungen insbesondere zu folgenden Geschäften an:
-a
-b
-c
-d
-e
-1)
+<sup>1</sup> Das Amt für öffentlichen Verkehr und Verkehrskoordination ist zuständig für \*
 
-Plangenehmigungsverfahren, auf die das ordentliche Verfahren angewendet wird,
-Streckenkonzessionsgesuche für den ganzjährigen Linienverkehr,
-Flugräume und Flugwege,
-Änderungen des Betriebsreglementes, die wesentliche Auswirkungen auf
-die Fluglärmbelastung haben,
-Erlass oder Änderung von Betriebsreglementen für die zivile Benützung
-von Militärflugplätzen.
-SR 748.131.1
+- a die Stellungnahme zu allen übrigen Geschäften, zu denen der Kanton vom Bund angehört wird,
+- b alle übrigen Massnahmen im Rahmen des Vollzugs des Luftfahrtrechts des Bundes.
 
-3
+<sup>2</sup> Das Amt für öffentlichen Verkehr und Verkehrskoordination ist als Fachstelle für Fluglärm zuständig für die Behandlung von Fluglärmklagen aus der Bevölkerung. \*
 
-768.1
+###### Art. 5 Anhörung
 
-Art. 6
-Gemeindevorschriften
-1
-Die Gemeinden sind ermächtigt, für unbemannte Luftfahrzeuge mit einem
-Gewicht von weniger als 30 Kilogramm, insbesondere für Modellluftfahrzeuge,
-Vorschriften zur Verminderung der Umweltbelastung und der Gefährdung von
-Personen und Sachen auf der Erde (im Sinne von Art. 2a Abs. 2 der Verord nung des Bundesrates vom 14. November 1973 über die Luftfahrt, Luftfahrtverordnung, LFV1) und Art. 19 der Verordnung des EVED vom 24. November 1994
-über Luftfahrzeuge besonderer Kategorien, VLK2)) zu erlassen.
-Art. 7 *
+<sup>1</sup> Die zuständige Behörde hört betroffene Körperschaften und Vereinigungen wie Gemeinden, Umwelt-, Wirtschafts- und Tourismusvereinigungen insbesondere zu folgenden Geschäften an: \*
 
-…
+- a Plangenehmigungsverfahren, auf die das ordentliche Verfahren angewendet wird,
+- b Streckenkonzessionsgesuche für den ganzjährigen Linienverkehr,
+- c Flugräume und Flugwege,
+- d \* Änderungen des Betriebsreglements, die wesentliche Auswirkungen auf die Fluglärmbelastung haben,
+- e \* Erlass oder Änderung von Betriebsreglementen für die häufige zivile Mitbenützung von Militärflugplätzen.
 
-Art. 8
-Flugunfalluntersuchungen
-1
-Zuständig zum Stellen von Anträgen auf Untersuchungshandlungen (Art. 16
-der Verordnung des Bundesrates vom 23. November 1994 über die Untersuchung von Flugunfällen und schweren Vorfällen, VFU 3)) ist die Regierungsstatthalterin oder der Regierungsstatthalter am Ort des Geschehens.
-Art. 9
-Leitbild
-1
-Der Regierungsrat legt in einem Leitbild die Grundsätze zur bernischen Luftverkehrspolitik fest, insbesondere zum Flughafen Bern-Belp, zu den Flugfeldern, zu den Helikopterflugfeldern, zu den Gebirgslandeplätzen und zu den
-nichtmotorisierten Fluggeräten (Leitbild Luftverkehr).
-2
+###### Art. 6 Gemeindevorschriften
 
-Die Bau- und Verkehrsdirektion erstattet dem Regierungsrat periodisch Bericht über die Realisierung der im Leitbild vorgesehenen Massnahmen. Sie informiert ihn dabei über die Meinung der Luftfahrtkommission und setzt sich damit auseinander. *
-Art. 10
+<sup>1</sup> Die Gemeinden sind ermächtigt, für unbemannte Luftfahrzeuge mit einem Gewicht von weniger als 30 Kilogramm, insbesondere für Modellluftfahrzeuge, Vorschriften zur Verminderung der Umweltbelastung und der Gefährdung von Personen und Sachen auf der Erde im Sinne von Artikel 2a Absatz 2 der Verordnung des Bundesrates vom 14. November 1973 über die Luftfahrt (Luftfahrtverordnung, LFV)[^4] und Artikel 19 der Verordnung des UVEK vom 24. November 1994 über Luftfahrzeuge besonderer Kategorien (VLK)[^5] zu erlassen. \*
 
-Luftfahrtkommission
-1. Aufgaben
-1
-Die Luftfahrtkommission dient dem Meinungsaustausch ihrer Mitglieder über
-Fragen der den Kanton Bern betreffenden Luftfahrt.
-2
+###### Art. 7 \*…
 
-Sie berät die Bau- und Verkehrsdirektion bei der Umsetzung und Weiterentwicklung des Leitbildes Luftverkehr. *
+###### Art. 8 Flugunfalluntersuchungen
 
-1)
-2)
-3)
+<sup>1</sup> Zuständig zum Stellen von Anträgen auf Untersuchungshandlungen im Sinne von Artikel 39 der Verordnung des Bundesrates vom 17. Dezember 2014 über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen (VSZV)[^6] ist die Regierungsstatthalterin oder der Regierungsstatthalter am Ort des Geschehens. \*
 
-SR 748.01
-SR 748.941
-SR 748.126.3
+###### Art. 9–12 \*…
 
-768.1
+###### Art. 13 Aufheben von Erlassen
 
-4
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-3
+- a die Verordnung vom 3. Oktober 1950 betreffend Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen,
+- b die Verordnung vom 26. Januar 1951 zum Bundesgesetz über die Luftfahrt vom 21. Dezember 1948 und
+- c die Verordnung vom 17. Juni 1987 über die kantonale Fluglärmkommission.
 
-Die Direktion beruft die Kommission zweimal im Jahr ein. Das Amt für öffentlichen Verkehr und Verkehrskoordination und bei Bedarf weitere kantonale
-Fachstellen orientieren über die aktuellen Luftfahrtgeschäfte. *
-Art. 11
-2. Zusammensetzung
-1
-Die Kommission ist wie folgt zusammengesetzt:
-a
-b
-c
-d
-e
-f
-g
+###### Art. 14 Inkrafttreten
 
-eine Person der Flughafenkommission Bern-Belp,
-zwei bis vier Personen der Umweltorganisationen,
-eine Person der kantonalen Wirtschaftsverbände,
-eine Person der kantonalen Tourismusverbände,
-eine Person des Betriebs des Flughafens Bern-Belp,
-eine Person des Linienflugverkehrs des Flughafens Bern-Belp,
-eine Person der general-aviation.
-2
-Die Bau- und Verkehrsdirektion präsidiert die Kommission. *
-3
+<sup>1</sup> Diese Verordnung tritt am 1. März 2000 in Kraft.
 
-Die Kommissionsmitglieder werden von der Bau- und Verkehrsdirektion für
-eine Legislaturperiode ernannt. *
-4
-
-Das Amt für öffentlichen Verkehr und Verkehrskoordination besorgt das Sekretariat. *
-Art. 12
-3. Teilnehmende ohne Stimmrecht
-1
-Die Kommission lädt in der Regel je eine Vertretung des Bundesamtes für Zivilluftfahrt (BAZL), des Bundesamtes für Umwelt, Wald und Landschaft (BUWAL) und der Dienste, die den Flughafen im Bundesinteresse benützen, zu ihren Sitzungen ein. Sie kann zur Erläuterung bestimmter Kommissionsgeschäfte
-weitere Sachver-ständige des Bundes oder des Kantons oder Dritte an die Sitzungen einladen.
-2
-
-Zur Information und Kommunikation unter Betroffenen und Beteiligten der bernischen Luftfahrt kann sie weitere Dritte und Betroffene einladen.
-Art. 13
-Aufheben von Erlassen
-1
-Folgende Erlasse werden aufgehoben:
-a
-b
-c
-
-die Verordnung vom 3. Oktober 1950 betreffend Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen,
-die Verordnung vom 26. Januar 1951 zum Bundesgesetz über die Luftfahrt vom 21. Dezember 1948 und
-die Verordnung vom 17. Juni 1987 über die kantonale Fluglärmkommission.
-
-5
-
-768.1
-
-Art. 14
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. März 2000 in Kraft.
-
-Bern, 1. Dezember 1999
-
-Im Namen des Regierungsrates
-Der Präsident: Bhend
-Der Staatsschreiber: Nuspliger
-
-768.1
-
-6
+Bern, 1. Dezember 1999 Im Namen des Regierungsrates Der Präsident: Bhend Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-01.12.1999
-27.10.2010
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-24.06.2020
-24.06.2020
-24.06.2020
-24.06.2020
-24.06.2020
-24.06.2020
-24.06.2020
-24.06.2020
 
-Inkrafttreten
-01.03.2000
-01.01.2011
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-
-Element
-Erlass
-Art. 7
-Art. 4
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 10 Abs. 3
-Art. 11 Abs. 4
-Art. 3
-Art. 3 Abs. 1
-Art. 3 Abs. 1, b
-Art. 3 Abs. 2
-Art. 9 Abs. 2
-Art. 10 Abs. 2
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-
-Änderung
-Erstfassung
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-00-7
-10-108
-14-100
-14-100
-14-100
-14-100
-14-100
-20-065
-20-065
-20-065
-20-065
-20-065
-20-065
-20-065
-20-065
-
-7
-
-768.1
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 01.12.1999 | 01.03.2000 | Erlass | Erstfassung | 00-7 |
+| 27.10.2010 | 01.01.2011 | Art. 7 | aufgehoben | 10-108 |
+| 29.10.2014 | 01.01.2015 | Art. 4 | Titel geändert | 14-100 |
+| 29.10.2014 | 01.01.2015 | Art. 4 Abs. 1 | geändert | 14-100 |
+| 29.10.2014 | 01.01.2015 | Art. 4 Abs. 2 | geändert | 14-100 |
+| 29.10.2014 | 01.01.2015 | Art. 10 Abs. 3 | geändert | 14-100 |
+| 29.10.2014 | 01.01.2015 | Art. 11 Abs. 4 | geändert | 14-100 |
+| 24.06.2020 | 01.08.2020 | Art. 3 | Titel geändert | 20-065 |
+| 24.06.2020 | 01.08.2020 | Art. 3 Abs. 1 | geändert | 20-065 |
+| 24.06.2020 | 01.08.2020 | Art. 3 Abs. 1, b | geändert | 20-065 |
+| 24.06.2020 | 01.08.2020 | Art. 3 Abs. 2 | geändert | 20-065 |
+| 24.06.2020 | 01.08.2020 | Art. 9 Abs. 2 | geändert | 20-065 |
+| 24.06.2020 | 01.08.2020 | Art. 10 Abs. 2 | geändert | 20-065 |
+| 24.06.2020 | 01.08.2020 | Art. 11 Abs. 2 | geändert | 20-065 |
+| 24.06.2020 | 01.08.2020 | Art. 11 Abs. 3 | geändert | 20-065 |
+| 06.04.2022 | 01.06.2022 | Art. 3 Abs. 1 | geändert | 22-038 |
+| 06.04.2022 | 01.06.2022 | Art. 3 Abs. 1, a | aufgehoben | 22-038 |
+| 06.04.2022 | 01.06.2022 | Art. 3 Abs. 1, b | geändert | 22-038 |
+| 06.04.2022 | 01.06.2022 | Art. 3 Abs. 1, f | geändert | 22-038 |
+| 06.04.2022 | 01.06.2022 | Art. 3 Abs. 1, g | geändert | 22-038 |
+| 06.04.2022 | 01.06.2022 | Art. 5 Abs. 1 | geändert | 22-038 |
+| 06.04.2022 | 01.06.2022 | Art. 5 Abs. 1, d | geändert | 22-038 |
+| 06.04.2022 | 01.06.2022 | Art. 5 Abs. 1, e | geändert | 22-038 |
+| 06.04.2022 | 01.06.2022 | Art. 6 Abs. 1 | geändert | 22-038 |
+| 06.04.2022 | 01.06.2022 | Art. 8 Abs. 1 | geändert | 22-038 |
+| 06.04.2022 | 01.06.2022 | Art. 9 | aufgehoben | 22-038 |
+| 06.04.2022 | 01.06.2022 | Art. 10 | aufgehoben | 22-038 |
+| 06.04.2022 | 01.06.2022 | Art. 11 | aufgehoben | 22-038 |
+| 06.04.2022 | 01.06.2022 | Art. 12 | aufgehoben | 22-038 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 3
-Art. 3 Abs. 1
-Art. 3 Abs. 1, b
-Art. 3 Abs. 2
-Art. 4
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 7
-Art. 9 Abs. 2
-Art. 10 Abs. 2
-Art. 10 Abs. 3
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11 Abs. 4
 
-Beschluss
-01.12.1999
-24.06.2020
-24.06.2020
-24.06.2020
-24.06.2020
-29.10.2014
-29.10.2014
-29.10.2014
-27.10.2010
-24.06.2020
-24.06.2020
-29.10.2014
-24.06.2020
-24.06.2020
-29.10.2014
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.12.1999 | 01.03.2000 | Erstfassung | 00-7 |
+| Art. 3 | 24.06.2020 | 01.08.2020 | Titel geändert | 20-065 |
+| Art. 3 Abs. 1 | 24.06.2020 | 01.08.2020 | geändert | 20-065 |
+| Art. 3 Abs. 1 | 06.04.2022 | 01.06.2022 | geändert | 22-038 |
+| Art. 3 Abs. 1, a | 06.04.2022 | 01.06.2022 | aufgehoben | 22-038 |
+| Art. 3 Abs. 1, b | 24.06.2020 | 01.08.2020 | geändert | 20-065 |
+| Art. 3 Abs. 1, b | 06.04.2022 | 01.06.2022 | geändert | 22-038 |
+| Art. 3 Abs. 1, f | 06.04.2022 | 01.06.2022 | geändert | 22-038 |
+| Art. 3 Abs. 1, g | 06.04.2022 | 01.06.2022 | geändert | 22-038 |
+| Art. 3 Abs. 2 | 24.06.2020 | 01.08.2020 | geändert | 20-065 |
+| Art. 4 | 29.10.2014 | 01.01.2015 | Titel geändert | 14-100 |
+| Art. 4 Abs. 1 | 29.10.2014 | 01.01.2015 | geändert | 14-100 |
+| Art. 4 Abs. 2 | 29.10.2014 | 01.01.2015 | geändert | 14-100 |
+| Art. 5 Abs. 1 | 06.04.2022 | 01.06.2022 | geändert | 22-038 |
+| Art. 5 Abs. 1, d | 06.04.2022 | 01.06.2022 | geändert | 22-038 |
+| Art. 5 Abs. 1, e | 06.04.2022 | 01.06.2022 | geändert | 22-038 |
+| Art. 6 Abs. 1 | 06.04.2022 | 01.06.2022 | geändert | 22-038 |
+| Art. 7 | 27.10.2010 | 01.01.2011 | aufgehoben | 10-108 |
+| Art. 8 Abs. 1 | 06.04.2022 | 01.06.2022 | geändert | 22-038 |
+| Art. 9 | 06.04.2022 | 01.06.2022 | aufgehoben | 22-038 |
+| Art. 9 Abs. 2 | 24.06.2020 | 01.08.2020 | geändert | 20-065 |
+| Art. 10 | 06.04.2022 | 01.06.2022 | aufgehoben | 22-038 |
+| Art. 10 Abs. 2 | 24.06.2020 | 01.08.2020 | geändert | 20-065 |
+| Art. 10 Abs. 3 | 29.10.2014 | 01.01.2015 | geändert | 14-100 |
+| Art. 11 | 06.04.2022 | 01.06.2022 | aufgehoben | 22-038 |
+| Art. 11 Abs. 2 | 24.06.2020 | 01.08.2020 | geändert | 20-065 |
+| Art. 11 Abs. 3 | 24.06.2020 | 01.08.2020 | geändert | 20-065 |
+| Art. 11 Abs. 4 | 29.10.2014 | 01.01.2015 | geändert | 14-100 |
+| Art. 12 | 06.04.2022 | 01.06.2022 | aufgehoben | 22-038 |
 
-Inkrafttreten
-01.03.2000
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2011
-01.08.2020
-01.08.2020
-01.01.2015
-01.08.2020
-01.08.2020
-01.01.2015
-
-Änderung
-Erstfassung
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-00-7
-20-065
-20-065
-20-065
-20-065
-14-100
-14-100
-14-100
-10-108
-20-065
-20-065
-14-100
-20-065
-20-065
-14-100
+[^1]: SR 748.0
+[^2]: SR 748.0
+[^3]: SR 748.131.1
+[^4]: SR 748.01
+[^5]: SR 748.941
+[^6]: SR 742.161
