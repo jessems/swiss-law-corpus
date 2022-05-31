@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/34"
 title: "Ordonnance du 15 novembre 2017 sur les émoluments et les indemnités en matière de surveillance de la correspondance par poste et télécommunication (OEI-SCPT)"
 short: "OEI-SCPT"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/34/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2018-34-20200701-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/34/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2018-34-20220601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,23 +16,26 @@ Ordonnance<br>sur les émoluments et les indemnités en matière<br>de surveilla
 
 (OEI-SCPT)
 
-du 15 novembre 2017 (Etat le 1<sup>er</sup> juillet 2020)
+du 15 novembre 2017 (Etat le 1<sup>er</sup> juin 2022)
 
 Le Conseil fédéral suisse,
 
-vu les art. 23, al. 3, et 38, al. 4, de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^1],[^2]
+vu les art. 38, al. 4, et 38*a* de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^1],[^2]
 
 arrête:
 
 # Section 1 Dispositions générales
 
-###### Art. 1 Objet
+###### Art. 1[^3] Objet
 
-La présente ordonnance règle les émoluments et les indemnités en matière de surveillance de la correspondance par poste et télécommunication.
+La présente ordonnance règle en matière de surveillance de la correspondance par poste et télécommunication:
+
+- a. la participation aux coûts des autorités habilitées à ordonner une surveillance sous la forme d’émoluments;
+- b. les indemnités en faveur des personnes obligées de collaborer.
 
 ###### Art. 2 Applicabilité de l’ordonnance générale sur les émoluments
 
-Dans les cas où la présente ordonnance ne prévoit pas de réglementation particulière, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^3] s’appliquent.
+Dans les cas où la présente ordonnance ne prévoit pas de réglementation particulière, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^4] s’appliquent.
 
 ###### Art. 3 Montant des émoluments et des indemnités
 
@@ -46,14 +49,14 @@ Dans les cas où la présente ordonnance ne prévoit pas de réglementation part
 
 Les montants listés en annexe s’appliquent:
 
-- a.[^4] dans le cas des indemnités pour des demandes de renseignements selon les art. 27, 35, 37, 40, 42 et 43 de l’ordonnance du 15 novembre 2017 sur la surveillance de la correspondance par poste et télécommunication (OSCPT)[^5]: à chaque enregistrement livré;
+- a.[^5] dans le cas des indemnités pour des demandes de renseignements selon les art. 27, 35, 37, 40, 42 et 43 de l’ordonnance du 15 novembre 2017 sur la surveillance de la correspondance par poste et télécommunication (OSCPT)[^6]: à chaque enregistrement livré;
 - b. dans le cas des émoluments et des indemnités pour des demandes de renseignements selon les art. 36, 38, 39, 41 et 44 à 48 OSCPT: à chaque demande de renseignements transmise à une personne obligée de collaborer;
 - c. dans le cas des émoluments de surveillance: à chaque ordre de surveillance, pour chaque ressource d’adressage et chaque type de surveillance;
 - d. dans le cas des indemnités de surveillance: à chaque mandat transmis à une personne obligée de collaborer, pour chaque ressource d’adressage et chaque type de surveillance.
 
-<sup>4bis</sup> Pour les demandes de renseignements selon les art. 27, 35, 37, 40, 42 et 43 OSCPT, le Service Surveillance de la correspondance par poste et télécommunication (Service SCPT) ne perçoit pas d’émolument global au sens de l’art. 38, al. 3, LSCPT.[^6]
+<sup>4bis</sup> Pour les demandes de renseignements selon les art. 27, 35, 37, 40, 42 et 43 OSCPT, le Service Surveillance de la correspondance par poste et télécommunication (Service SCPT) ne perçoit pas d’émolument global au sens de l’art. 38, al. 3, LSCPT.[^7]
 
-<sup>5</sup> Si le total des émoluments et des indemnités forfaitaires pour des recherches par champ d’antennes ordonnées à intervalles rapprochés pour les besoins d’une même procédure pénale dépasse 100 000 francs, le Service SCPT fixe les montants dus en fonction du temps investi, conformément aux art. 13 et 17.[^7]
+<sup>5</sup> Si le total des émoluments et des indemnités forfaitaires pour des recherches par champ d’antennes ordonnées à intervalles rapprochés pour les besoins d’une même procédure pénale dépasse 100 000 francs, le Service SCPT fixe les montants dus en fonction du temps investi, conformément aux art. 13 et 17.[^8]
 
 ###### Art. 4 Annulation
 
@@ -62,6 +65,8 @@ Si le Service SCPT parvient à annuler à temps, conformément aux prescriptions
 ###### Art. 5 Facturation
 
 <sup>1</sup> Après avoir transmis son mandat aux personnes obligées de collaborer, le Service SCPT facture à l’autorité ayant ordonné la surveillance les émoluments et les indemnités dus.
+
+<sup>1bis</sup> En cas de localisation d’un terroriste potentiel par téléphonie mobile en vertu de l’art. 23*q* de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^9], le service SCPT facture ses prestations à l’autorité qui en a fait la demande auprès de l’Office fédéral de la police.[^10]
 
 <sup>2</sup> Les personnes obligées de collaborer sont autorisées à facturer leurs prestations au Service SCPT aussitôt qu’elles lui ont confirmé que le mandat a été exécuté ou qu’elles ont livré le renseignement demandé.
 
@@ -73,17 +78,17 @@ Si le Service SCPT parvient à annuler à temps, conformément aux prescriptions
 
 ###### Art. 6 Émoluments et indemnités supplémentaires pour des prestations en dehors des heures normales de travail
 
-<sup>1</sup> Pour les prestations fournies en dehors des heures normales de travail selon l’art. 11 OSCPT[^8], des émoluments supplémentaires sont perçus pour chaque intervention du Service SCPT et des indemnités supplémentaires sont dues pour chaque intervention d’une personne obligée de collaborer.
+<sup>1</sup> Pour les prestations fournies en dehors des heures normales de travail selon l’art. 11 OSCPT[^11], des émoluments supplémentaires sont perçus pour chaque intervention du Service SCPT et des indemnités supplémentaires sont dues pour chaque intervention d’une personne obligée de collaborer.
 
 <sup>2</sup> Le moment où le mandat est réceptionné par les personnes obligées de collaborer est déterminant pour la perception des émoluments et des indemnités supplémentaires.
 
-###### Art. 7[^9] Émoluments et indemnités supplémentaires pour des mesures de surveillance rétroactive en cas d’urgence
+###### Art. 7[^12] Émoluments et indemnités supplémentaires pour des mesures de surveillance rétroactive en cas d’urgence
 
 Pour les mesures de surveillance rétroactive déclarées urgentes, des émoluments supplémentaires sont perçus pour chaque intervention du Service SCPT, et des indemnités supplémentaires sont dues pour chaque intervention d’une personne obligée de collaborer.
 
 ###### Art. 8 Émoluments et indemnités pour des branchements de test
 
-Des émoluments sont dus pour la mise en place et la prolongation, par période de douze mois, d’un branchement de test selon l’art. 30, al. 4, OSCPT[^10]; des indemnités sont aussi dues pour la mise en place.
+Des émoluments sont dus pour la mise en place et la prolongation, par période de douze mois, d’un branchement de test selon l’art. 30, al. 4, OSCPT[^13]; des indemnités sont aussi dues pour la mise en place.
 
 # Section 2 Émoluments
 
@@ -93,11 +98,11 @@ Le Service SCPT perçoit un émolument par mesure de surveillance pour des suppo
 
 ###### Art. 10 Émolument pour la prolongation d’une surveillance en temps réel
 
-Le Service SCPT perçoit un émolument pour chaque prolongation d’une surveillance en temps réel selon le chapitre 3, sections 8 et 9, OSCPT[^11].
+Le Service SCPT perçoit un émolument pour chaque prolongation d’une surveillance en temps réel selon le chapitre 3, sections 8 et 9, OSCPT[^14].
 
 ###### Art. 11 Émolument pour l’accès aux données issues d’une surveillance après la levée ou l’exécution de la mesure
 
-Si les données issues d’une surveillance sont à la disposition des autorités avec toutes les fonctions de traitement (art. 13 de l’ordonnance du 15 novembre 2017 sur le système de traitement pour la surveillance de la correspondance par poste et télécommunication[^12]) pendant plus de douze mois à compter de la levée d’une surveillance en temps réel ou de l’exécution d’une surveillance rétroactive, le Service SCPT perçoit un émolument pour chaque nouvelle période de trois mois entamée.
+Si les données issues d’une surveillance sont à la disposition des autorités avec toutes les fonctions de traitement (art. 13 de l’ordonnance du 15 novembre 2017 sur le système de traitement pour la surveillance de la correspondance par poste et télécommunication[^15]) pendant plus de douze mois à compter de la levée d’une surveillance en temps réel ou de l’exécution d’une surveillance rétroactive, le Service SCPT perçoit un émolument pour chaque nouvelle période de trois mois entamée.
 
 ###### Art. 12 Émolument pour le contrôle de la disponibilité à renseigner et à surveiller
 
@@ -123,13 +128,13 @@ Le Service SCPT perçoit un émolument forfaitaire par période de douze mois po
 
 ###### Art. 15 Droit à l’indemnité
 
-Ont droit à une indemnité les personnes obligées de collaborer visées à l’art. 2, let. a à e, LSCPT, dès lors qu’elles remplissent leurs obligations en matière de surveillance et de fourniture de renseignements selon la LSCPT et l’OSCPT[^13].
+Ont droit à une indemnité les personnes obligées de collaborer visées à l’art. 2, let. a à e, LSCPT, dès lors qu’elles remplissent leurs obligations en matière de surveillance et de fourniture de renseignements selon la LSCPT et l’OSCPT[^16].
 
 ###### Art. 16 Indemnités
 
 Aucune indemnité n’est versée aux personnes obligées de collaborer:
 
-- a. pour des branchements de test selon l’art. 30, al. 3, OSCPT[^14] dont le Service SCPT a besoin;
+- a. pour des branchements de test selon l’art. 30, al. 3, OSCPT[^17] dont le Service SCPT a besoin;
 - b. pour les demandes de renseignements et les surveillances que le Service SCPT exécute lui-même ou fait exécuter par des tiers.
 
 ###### Art. 17 Indemnités pour des prestations non répertoriées
@@ -146,7 +151,7 @@ Aucune indemnité n’est versée aux personnes obligées de collaborer:
 
 ###### Art. 18 Cas de prise en charge des coûts
 
-L’obligation de supporter les coûts en cas de manquement à la collaboration (art. 34, al. 1, LSCPT) incombe aux fournisseurs de services de télécommunication et aux fournisseurs de services de communication dérivés ayant des obligations étendues en matière de fourniture de renseignements et de surveillance visés aux art. 22 et 52 OSCPT[^15], s’ils ne sont pas en mesure de remplir leurs obligations selon l’art. 32, al. 1 ou 2, LSCPT ou s’ils ne peuvent remplir ces obligations qu’avec le soutien du Service SCPT.
+L’obligation de supporter les coûts en cas de manquement à la collaboration (art. 34, al. 1, LSCPT) incombe aux fournisseurs de services de télécommunication et aux fournisseurs de services de communication dérivés ayant des obligations étendues en matière de fourniture de renseignements et de surveillance visés aux art. 22 et 52 OSCPT[^18], s’ils ne sont pas en mesure de remplir leurs obligations selon l’art. 32, al. 1 ou 2, LSCPT ou s’ils ne peuvent remplir ces obligations qu’avec le soutien du Service SCPT.
 
 ###### Art. 19 Fixation du montant
 
@@ -162,7 +167,7 @@ L’obligation de supporter les coûts en cas de manquement à la collaboration 
 
 ###### Art. 20 Abrogation d’un autre acte
 
-L’ordonnance du 7 avril 2004 sur les émoluments et les indemnités en matière de surveillance de la correspondance par poste et télécommunication[^16] est abrogée.
+L’ordonnance du 7 avril 2004 sur les émoluments et les indemnités en matière de surveillance de la correspondance par poste et télécommunication[^19] est abrogée.
 
 ###### Art. 21 Dispositions transitoires
 
@@ -172,7 +177,7 @@ L’ordonnance du 7 avril 2004 sur les émoluments et les indemnités en matièr
 
 <sup>3</sup> Des émoluments et des indemnités supplémentaires sont dus pour les demandes de renseignements transmises en dehors des heures normales de travail qui doivent être traitées manuellement jusqu’à l’introduction du nouveau système de traitement.
 
-<sup>4</sup> Le Service SCPT ne prélève pas d’émolument pour les supports de données qu’il établit jusqu’à l’introduction dans le système de traitement de la conservation de longue durée des données avec des fonctions de traitement restreintes (art. 16, al. 2, de l’ordonnance du 15 novembre 2017 sur le système de traitement pour la surveillance de la correspondance par poste et télécommunication[^17]).
+<sup>4</sup> Le Service SCPT ne prélève pas d’émolument pour les supports de données qu’il établit jusqu’à l’introduction dans le système de traitement de la conservation de longue durée des données avec des fonctions de traitement restreintes (art. 16, al. 2, de l’ordonnance du 15 novembre 2017 sur le système de traitement pour la surveillance de la correspondance par poste et télécommunication[^20]).
 
 ###### Art. 22 Entrée en vigueur
 
@@ -228,6 +233,7 @@ Annexe
 | Recherche en cas d’urgence | EP_36_RT_CC_IRI | Surveillance en temps réel du contenu et des données secondaires | Art. 67, let. b | Fr. 50 | Fr. 750 |
 | Recherche en cas d’urgence | EP_37_RT_IRI | Surveillance en temps réel des données secondaires uniquement | Art. 67, let. c | Fr. 50 | Fr. 750 |
 | Recherche en cas d’urgence | EP_38_HD | Surveillance rétroactive | Art. 67, let. d | Fr. 50 | Fr. 700 |
+| Localisation par téléphonie mobile de terroristes potentiels | ML_50_RT | Localisation par téléphonie mobile en temps réel | Art. 68*a* | Fr. 2000 | Fr. 900 |
 | Recherche de personnes condamnées | Les émoluments et les indemnités applicables sont fonction du type de mesures de surveillance mises en œuvre. |  |  |  |  |
 
 | Groupe d’ordres | Type de mandat | Détail de la mesure | OEI-SCPT | Émolument du service SCPT | Indemnité des personnes obligées de collaborer |
@@ -245,19 +251,22 @@ Annexe
 | Autres émoluments et indemnités | AC_49 | Indemnités pour des prestations non répertoriées | Art. 17, al. 1 | – | Fr. 160/h |
 
 [^1]: RS 780.1
-[^2]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2061).
-[^3]: RS 172.041.1
-[^4]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2061).
-[^5]: RS 780.11
-[^6]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2061).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2061).
-[^8]: RS 780.11
-[^9]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2061).
-[^10]: RS 780.11
+[^2]: Nouvelle teneur selon le ch. I 13 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^3]: Nouvelle teneur selon le ch. I 13 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^4]: RS 172.041.1
+[^5]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2061).
+[^6]: RS 780.11
+[^7]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2061).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2061).
+[^9]: RS 120
+[^10]: Introduit par le ch. I 13 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
 [^11]: RS 780.11
-[^12]: RS 780.12
+[^12]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2061).
 [^13]: RS 780.11
 [^14]: RS 780.11
-[^15]: RS 780.11
-[^16]: [RO 2004 2021, 2011 5967, 2016 4337]
-[^17]: RS 780.12
+[^15]: RS 780.12
+[^16]: RS 780.11
+[^17]: RS 780.11
+[^18]: RS 780.11
+[^19]: [RO 2004 2021, 2011 5967, 2016 4337]
+[^20]: RS 780.12
