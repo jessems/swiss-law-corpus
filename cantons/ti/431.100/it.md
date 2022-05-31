@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "431.100"
 title: "Legge sugli aiuti allo studio"
 lang: "it"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206708/it"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/218988/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21909"
 format: "pdf"
 ---
 
 431.100
-
 Legge
 sugli aiuti allo studio
 (LASt)
@@ -71,6 +70,8 @@ possiede una prima qualifica professionale.
 431.100
 4È aiuto al perfezionamento linguistico il prestito o l’assegno che può essere concesso per
 l’apprendimento di una lingua seconda.1
+5È assegno di formazione terziaria sociosanitaria il contributo che può essere concesso per la
+frequenza di scuole ticinesi di grado terziario del settore sociosanitario e delle cure infermieristiche.2
 
 Beneficiari
 1Possono beneficiare degli aiuti allo studio, a condizione che il domicilio determinante si
@@ -96,7 +97,7 @@ Calcolo dell’aiuto
 1L’aiuto allo studio corrisponde alla differenza tra i costi di formazione e la quota di
 Art. 6
 partecipazione personale, dei genitori, dell’eventuale coniuge, partner registrato o partner
-convivente, ritenuto un massimo annuo di fr. 20’000.-.2
+convivente, ritenuto un massimo annuo di fr. 20’000.-.3
 2Per ogni figlio a carico della persona in formazione l’importo è aumentato di fr. 4’000.–.
 3L’aiuto è versato solo se risulta di almeno fr. 1’000.– per formazioni di grado secondario II e di
 almeno fr. 1’500.– per formazioni di grado terziario.
@@ -125,19 +126,18 @@ considerata quale importo a disposizione della famiglia per il finanziamento del
 secondo i seguenti parametri progressivi:
 a) tra il 20% e il 40% sui primi fr. 30’000.–;
 b) tra il 40% e il 60% sui successivi fr. 50’000.–;
-c) tra il 60% e l’80% sul rimanente.
-3Il regolamento determina la percentuale dell’importo di cui al cpv. 2 che il genitore che non vive
-con il richiedente può destinare ad esso.
+Cpv. modificato dalla L 24.2.2021; in vigore dal 1.6.2021 - BU 2021, 147.
+Cpv. introdotto dalla L 23.2.2022; in vigore dal 1.6.2022 - BU 2022, 116.
+3 Cpv. modificato dalla L 25.6.2019; in vigore dal 1.9.2019 - BU 2019, 311.
 1
 2
 
 2
 
-Cpv. modificato dalla L 24.2.2021; in vigore dal 1.6.2021 - BU 2021, 147.
-Cpv. modificato dalla L 25.6.2019; in vigore dal 1.9.2019 - BU 2019, 311.
-
 431.100
-
+c) tra il 60% e l’80% sul rimanente.
+3Il regolamento determina la percentuale dell’importo di cui al cpv. 2 che il genitore che non vive
+con il richiedente può destinare ad esso.
 Reddito disponibile di riferimento
 1Il reddito disponibile di riferimento (RD) è calcolato sull’unità di riferimento (UR),
 Art. 9
@@ -195,13 +195,12 @@ previsti per l’assegno di riqualificazione professionale.
 2In questi casi, se può essere ragionevolmente pretesa un’attività lavorativa, è computato un reddito
 netto annuo secondo modalità definite dal regolamento.
 Capitolo terzo
-Sostegni allo studio
-Sezione 1
-In generale
 3
 
 431.100
-
+Sostegni allo studio
+Sezione 1
+In generale
 Principi
 1I sostegni allo studio sono concessi anno per anno e per la durata minima del ciclo di
 Art. 13
@@ -228,7 +227,7 @@ Art. 14
 d’inizio della formazione per la quale è richiesto il sostegno allo studio, non hanno ancora compiuto
 o non compiono il quarantesimo anno d’età.
 2Le borse di studio per i richiedenti che seguono un master sono convertite in prestiti almeno in
-misura di un quarto ma fino a un massimo di un terzo. 3
+misura di un quarto ma fino a un massimo di un terzo. 4
 Condizioni particolari
 Art. 15
 Per le formazioni di grado terziario, il salario netto del richiedente che eccede fr. 6’000.–
@@ -256,26 +255,25 @@ Condizioni
 Art. 17
 per l’intero ciclo di formazione, ritenuto che un determinato anno può essere ripetuto o comportare
 una formazione di pari grado una sola volta.
-2Il prestito di studio è concesso da un importo minimo di fr. 1’000.– annuali fino ad un massimo di
-fr. 50’000.– per l’assolvimento dell’intera formazione. Di regola l’importo annuo non supera i fr.
-10’000.–.
-3
+4
 
 4
 
 Cpv. modificato dalla L 25.6.2019; in vigore dal 1.6.2020 - BU 2019, 311.
 
 431.100
+2Il prestito di studio è concesso da un importo minimo di fr. 1’000.– annuali fino ad un massimo di
+fr. 50’000.– per l’assolvimento dell’intera formazione. Di regola l’importo annuo non supera i fr.
+10’000.–.
 3Previo rimborso totale del credito ottenuto, è possibile ottenere un ulteriore prestito di studio per
-
 una nuova formazione.
 4Nel caso in cui un richiedente abbia beneficiato di una trasformazione di un prestito di studio in
-
 borsa di studio ai sensi della presente legge, è esclusa la concessione di un ulteriore prestito di
 studio.
 5Il prestito di studio è subordinato all’impegno di restituzione da parte del richiedente, approvato dai
 genitori se il richiedente è minorenne e dal coniuge, partner registrato o partner convivente negli
 altri casi, senza che ciò costituisca per loro un impegno solidale.
+
 Restituzione
 1A contare dalla conclusione o dall’interruzione degli studi, di regola entro un anno,
 Art. 18
@@ -286,7 +284,7 @@ sette anni, prorogabili fino a dieci per motivi giustificati, la restituzione de
 3A contare dal 1° gennaio dell’anno successivo alla conclusione o all’interruzione degli studi:
 a) i primi due anni sono esenti da interesse;
 b) dal terzo anno viene conteggiato un interesse sull’importo ancora scoperto al tasso d’interesse
-di ritardo per l’ammontare delle imposte ancora scoperte definito dal Consiglio di Stato.4
+di ritardo per l’ammontare delle imposte ancora scoperte definito dal Consiglio di Stato.5
 4Un periodo di tre anni consecutivi fuori corso viene considerato al pari di un’interruzione degli studi.
 5Il reddito percepito durante la formazione può comportare l’inizio del rimborso del prestito di studio.
 6Nel caso di oggettive difficoltà economiche, il prestito di studio può essere trasformato in borsa di
@@ -319,17 +317,18 @@ ai costi dello studio.
 Sezione 3
 Assegno di riqualificazione professionale
 Principi
-1L’assegno di riqualificazione è concesso annualmente ai richiedenti che hanno maturato
-Art. 22
-almeno due anni di esperienza lavorativa prima dell’inizio della nuova formazione.
-2Quattro anni d’attività professionale possono essere considerati al pari di un primo attestato
-federale di capacità.
-4
+
+5
 
 Lett. modificata dalla L 13.12.2018; in vigore dal 5.2.2019 - BU 2019, 36.
 5
 
 431.100
+1L’assegno di riqualificazione è concesso annualmente ai richiedenti che hanno maturato
+Art. 22
+almeno due anni di esperienza lavorativa prima dell’inizio della nuova formazione.
+2Quattro anni d’attività professionale possono essere considerati al pari di un primo attestato
+federale di capacità.
 
 Condizioni particolari
 1L’assegno di riqualificazione può essere concesso sino alla copertura dei costi generali
@@ -387,19 +386,19 @@ criteri previsti al capitolo secondo.
 ai costi dello studio.
 Sezione 3
 Aiuto al perfezionamento professionale
+6
+
+431.100
+
 Principi
 1L’aiuto al perfezionamento professionale può essere concesso per una qualifica
 Art. 28
 supplementare volta a rinnovare, approfondire e ampliare le qualifiche professionali e di regola si
 conclude con l’ottenimento di un certificato d’esame.
-6
-
-431.100
 2L’aiuto è concesso una volta per l’intero programma di formazione e versato in una o più rate,
 secondo la durata.
 3L’aiuto è concesso, di regola, anno per anno. Nel caso in cui la formazione si estende su più anni
 la decisione è resa in forma provvisoria, secondo modalità definite dal regolamento.
-
 Condizioni particolari
 1L’importo massimo dell’aiuto corrisponde alla sola tassa del corso, ma non supera in
 Art. 29
@@ -450,21 +449,54 @@ Condizioni particolari
 Art. 32
 unico costo nel calcolo, considerando tuttavia il limite della spesa media previsto per un corso
 equivalente.
-2Della possibilità di contributo dei genitori, del coniuge, del partner registrato o del partner
+
+7
+
+431.100
+2Della
+
+possibilità di contributo dei genitori, del coniuge, del partner registrato o del partner
 convivente, si tiene conto in misura analoga a quanto previsto al capitolo secondo.
 3Il prestito è concesso in ragione di un importo minimo di fr. 1’000.– fino ad un massimo di fr.
 15’000.– per l’assolvimento di uno o più corsi linguistici.
 4Il prestito concesso a un richiedente minorenne deve essere approvato dai genitori e comporta per
 essi un impegno solidale di restituzione.
-7
-
-431.100
-
 Scambio individuale di allievi
-Art. 32a5 L’allievo che partecipa ad uno scambio individuale di allievi tra Cantoni per
+Art. 32a6 L’allievo che partecipa ad uno scambio individuale di allievi tra Cantoni per
 l’apprendimento del tedesco o del francese organizzato dal servizio di cui all’art. 71 della legge della
 scuola del 1° febbraio 1990 ha diritto alla copertura della metà dei costi di alloggio alle condizioni
 definite dal regolamento.
+Sezione 57
+Assegno di formazione terziaria sociosanitaria
+Principi
+Art. 32b8 1L’assegno di formazione terziaria sociosanitaria è concesso annualmente per
+consentire la frequenza scolastica nelle scuole del settore sociosanitario e delle cure
+infermieristiche.
+2È applicabile per analogia l’art. 13.
+3L’elenco delle formazioni riconosciute è stabilito dal Consiglio di Stato.
+Limite d’età
+Art. 32c9 L’assegno di formazione terziaria sociosanitaria può essere concesso a richiedenti che
+nel corso dell’anno civile d’inizio della formazione non hanno ancora compiuto o non compiono il
+sessantaduesimo anno d’età.
+Condizioni particolari
+Art. 32d10 1L’assegno di formazione terziaria sociosanitaria può essere concesso sino alla
+copertura dei costi generali e dei costi della formazione, calcolati secondo i seguenti criteri in deroga
+a quanto disposto dal capitolo secondo:
+a) minimo vitale, secondo modalità definite dal regolamento;
+b) spesa per l’alloggio, secondo modalità definite dal regolamento;
+c) assicurazione malattia obbligatoria, al netto delle riduzioni di premio;
+d) spese per l’esercizio professionale dell’eventuale coniuge, partner registrato o partner
+convivente, secondo modalità definite dal regolamento;
+e) contributi di mantenimento e spese per l’istruzione dei figli;
+f) spese di formazione del richiedente;
+g) salario netto dell’eventuale coniuge, partner registrato o partner convivente;
+h) salario netto del richiedente;
+i)
+eventuali alimenti percepiti;
+l)
+altre entrate percepite.
+2Della possibilità di contributo dei genitori, del coniuge, del partner registrato o del partner
+convivente, si tiene conto in misura analoga a quanto previsto nel capitolo secondo.
 Capitolo sesto
 Procedura
 Dipartimento competente
@@ -474,7 +506,19 @@ studio, abbandono di crediti, accertamento e modalità di rimborso, competono al
 designato dal Consiglio di Stato.
 2Una commissione consultiva nominata dal Dipartimento assiste le istanze competenti nell’esame
 di casi particolari ed esercita il controllo generale sulle finalità e sull’efficacia degli aiuti allo studio.
+Art. introdotto dalla L 24.2.2021; in vigore dal 1.6.2021 - BU 2021, 147.
+Sezione introdotta dalla L 23.2.2022; in vigore dal 1.6.2022 - BU 2022, 116.
+8 Art. introdotto dalla L 23.2.2022; in vigore dal 1.6.2022 - BU 2022, 116.
+9 Art. introdotto dalla L 23.2.2022; in vigore dal 1.6.2022 - BU 2022, 116.
+10 Art. introdotto dalla L 23.2.2022; in vigore dal 1.6.2022 - BU 2022, 116.
+6
+7
+
+8
+
+431.100
 3Le unità amministrative cantonali competenti, gli istituti e gli organi scolastici collaborano per
+
 informare i possibili richiedenti e le loro famiglie.
 Richiesta
 1La richiesta di aiuto allo studio è presentata mediante un formulario secondo modalità
@@ -516,19 +560,11 @@ Art. 37
 definite in una specifica convenzione d’accesso ai dati fiscali.
 2È riservata la legge sulla protezione dei dati personali del 9 marzo 1987.
 Diritto applicabile
-5
-
-8
-
-Art. introdotto dalla L 24.2.2021; in vigore dal 1.6.2021 - BU 2021, 147.
-
-431.100
 1Le decisioni inerenti agli aiuti allo studio sono fondate sul diritto in vigore al momento
 Art. 38
 della decisione.
 2A titolo sussidiario sono applicabili le disposizioni della legge sui sussidi cantonali del 22 giugno
 1994.
-
 Rimedi di diritto
 1Contro la decisione in prima istanza è dato reclamo all’autorità che l’ha emanata entro
 Art. 39
@@ -542,6 +578,9 @@ Una decisione anteriore cresciuta in giudicato è sottoposta a riesame qualora i
 richiedente sia venuto a conoscenza di fatti nuovi rilevanti che non potevano essere prodotti in
 precedenza.
 Capitolo settimo
+9
+
+431.100
 Disposizioni finali
 Disposizioni esecutive
 Art. 41
@@ -555,10 +594,11 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata
 Art. 43
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa l’entrata in vigore.6
+2Il Consiglio di Stato ne fissa l’entrata in vigore.11
 Pubblicata nel BU 2015, 184.
 
-6
+11
+
+10
 
 Entrata in vigore: 1° giugno 2015 - BU 2015, 184.
-9
