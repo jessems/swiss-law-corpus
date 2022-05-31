@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.820"
 title: "Verordnung über die Referenzdatenbank der natürlichen Personen"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206284/fr"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/244902/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33339"
 format: "pdf"
 ---
@@ -15,16 +15,14 @@ Ordonnance
 sur la base de données référentielles des
 personnes physiques
 (OBDR-PP)
-du 03.02.2021 (état 01.01.2021)
+du 03.02.2021 (état 01.06.2022)
 
 Le Conseil d’Etat du canton du Valais
 vu l’article 57 de la Constitution cantonale;
 vu la loi fédérale sur l’harmonisation des registres et d’autres registres officiels de personnes du 23 juin 2006 (LHR);
 vu la loi sur les bases de données référentielles et sur l’harmonisation des
-registres des personnes, des entreprises et établissement ainsi que des
-bâtiments et logements du 12 septembre 2019 (LBDR);
-vu l’ordonnance d’application générale de la loi sur les bases de données
-référentielles et sur l’harmonisation des registres du 3 février 2021 (OgBDR);
+registres des personnes, des entreprises et établissement ainsi que des bâtiments et logements du 12 septembre 2019 (LBDR);
+vu l’ordonnance d’application générale de la loi sur les bases de données référentielles et sur l’harmonisation des registres du 3 février 2021 (OgBDR);
 sur la proposition du Département en charge des finances,
 ordonne:
 
@@ -34,10 +32,9 @@ Art. 1
 But et champ d’application
 
 La présente ordonnance fixe les dispositions d'exécution de la base de
-données référentielles personnes physiques (ci-après: BDR-PP) de la loi
-sur les bases de données référentielles et sur l’harmonisation des registres,
-des personnes, des entreprises et établissements ainsi que des bâtiments
-et logements (LBDR).
+données référentielles personnes physiques (ci-après: BDR-PP) de la loi sur
+les bases de données référentielles et sur l’harmonisation des registres, des
+personnes, des entreprises et établissements ainsi que des bâtiments et logements (LBDR).
 1
 
 2
@@ -47,27 +44,27 @@ La présente ordonnance est applicable:
 a)
 b)
 c)
+3
 
 à la BDR-PP et aux données qu’elle contient;
 aux bases de données sources de la BDR-PP;
 aux liens entre la BDR-PP et les autres BDR.
+
+Les dispositions fédérales demeurent réservées.
 
 * Tableaux des modifications à la fin du document
 
 1
 
 172.820
-3
-
-Les dispositions fédérales demeurent réservées.
-
 Art. 2
 
 Définitions
 
-Au sens de la présente ordonnance, on entend par utilisateur systéma tique légitime: le statut délivré par la Centrale de compensation (ci-après:
-CdC) qui reconnaît la capacité à un utilisateur de faire usage du numéro
-AVS (ci-après: NAVS13) en application de la loi fédérale sur l’assurancevieillesse et survivants (LAVS).
+Au sens de la présente ordonnance, on entend par utilisateur systématique
+légitime: le statut délivré par la Centrale de compensation (ci-après: CdC)
+qui reconnaît la capacité à un utilisateur de faire usage du numéro AVS (ciaprès: NAVS13) en application de la loi fédérale sur l’assurance-vieillesse et
+survivants (LAVS).
 1
 
 2 Données
@@ -118,17 +115,16 @@ L’historique des modifications des données des personnes n’est pas
 conservé.
 2
 
-Les données de journalisation sont conservées 6 mois. Au terme de ce
-délai, leur élimination est documentée au travers d’un bordereau.
+Les données de journalisation sont conservées 6 mois. Au terme de ce délai, leur élimination est documentée au travers d’un bordereau.
 3
 
-2
-
-172.820
 Sont réservées les dispositions sur la protection des données en lien avec
 les droits des personnes sur leurs propres données.
 4
 
+2
+
+172.820
 3 Base de données sources
 Art. 5
 
@@ -156,6 +152,14 @@ L’annexe 2 présente les bases de données sources actives ainsi que les
 responsables ou teneurs de registres associés.
 2
 
+Art. 5a *
+
+Certification
+
+Conformément à l'article 10a OgBDR, les applications communales assurant la transmission des données des personnes physiques utilisées par la
+BDR-PP doivent être certifiées.
+1
+
 4 Gestion des accès
 Art. 6
 
@@ -178,13 +182,11 @@ Confidentialité des données
 
 Les services de l'administration, les personnes ou autres qui se sont vus
 attribuer un accès à la plateforme informatique des habitants, ainsi que les
-communes peuvent avoir connaissance du NAVS13 et l'utiliser systématiquement pour l'accomplissement de leurs tâches en application exclusive
-de la LAVS et dans la mesure où les conditions du droit cantonal et du droit
-fédéral sont remplies.
+communes peuvent avoir connaissance du NAVS13 et l'utiliser systématiquement pour l'accomplissement de leurs tâches en application exclusive de
+la LAVS et dans la mesure où les conditions du droit cantonal et du droit fé déral sont remplies.
 1
 
-Les utilisateurs doivent traiter les données de la BDR-PP de manière
-confidentielle, de surcroît dans le respect du secret de fonction.
+Les utilisateurs doivent traiter les données de la BDR-PP de manière confidentielle, de surcroît dans le respect du secret de fonction.
 2
 
 Art. 8
@@ -222,25 +224,25 @@ et place des dispositions qu’elle abroge et auxquelles la législation en vigu
 172.820
 
 Tableau des modifications par date de décision
-Décision
+Adoption
 03.02.2021
+18.05.2022
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2021
+01.06.2022
 
 Elément
+Acte législatif
+Art. 5a
 
 Modification
+première version
+introduit
 
 Source publication
-
-Acte législatif
-
-première
-version
-
 RO/AGS 2021-013
+RO/AGS 2022-036
 
 5
 
@@ -248,27 +250,26 @@ RO/AGS 2021-013
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
 Acte législatif
-
-03.02.2021
+Art. 5a
 
 6
 
-Entrée en
-vigueur
+Adoption
+03.02.2021
+18.05.2022
+
+Entrée en vigueur
 01.01.2021
+01.06.2022
 
 Modification
+première version
+introduit
 
 Source publication
-
-première
-version
-
 RO/AGS 2021-013
+RO/AGS 2022-036
 
 172.820-A1
 
