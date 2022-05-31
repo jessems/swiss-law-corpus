@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/41/4"
 title: "Verordnung über die Schifffahrt auf dem Linthkanal"
 lang: "de"
-version: "2016-05-27"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/41/4/versions/1873/show_as_json"
+version: "2022-06-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/41/4/versions/2300/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6986"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VII D/41/4
 
 Verordnung über die Schifffahrt auf dem Linthkanal
 
-Vom 20.11.2003 (Stand 27.05.2016)
+Vom 20.11.2003 (Stand 01.06.2022)
 
 Die Linthkommission,
 
@@ -49,7 +49,7 @@ verordnet:
 
 <sup>1</sup> Der Linthingenieur erteilt die Bewilligung.
 
-<sup>2</sup> Bewilligungen werden nur für die Monate März, April, Juli, August und September erteilt, wenn Gewähr besteht, dass die Anlagen des Linthwerkes durch die Fahrten nicht beeinträchtigt werden.
+<sup>2</sup> Bewilligungen für Motorschiffe werden nur für die Monate März, April, Juli, August und September erteilt, wenn Gewähr besteht, dass die Anlagen des Linthwerkes durch die Fahrten nicht beeinträchtigt werden. \*
 
 <sup>3</sup> Für einen bestimmten Tag werden höchstens zehn Bewilligungen erteilt.
 
@@ -68,9 +68,11 @@ verordnet:
 - a. für Fahrten bergwärts: 15 Kilometer/Stunde;
 - b. für Fahrten talwärts: 22 Kilometer/Stunde.
 
-###### Art. 7 Nachtfahrverbot
+###### Art. 7 Nachtfahrverbot und Fahrzeiteinschränkungen \*
 
 <sup>1</sup> Zwischen 21 Uhr und 6 Uhr darf der Linthkanal nicht befahren werden.
+
+<sup>1a</sup> Zusätzlich darf der Linthkanal in den Monaten Juli und August zwischen 9 und 18 Uhr nicht befahren werden. \*
 
 <sup>2</sup> Der Linthingenieur kann Ausnahmen erlauben.
 
@@ -120,13 +122,19 @@ SBE IX/2 56
 | 17.03.2016 | 27.05.2016 | Titel 3. | geändert | SBE 2016 10 |
 | 17.03.2016 | 27.05.2016 | Art. 12 Abs. 2 | geändert | SBE 2016 10 |
 | 17.03.2016 | 27.05.2016 | Art. 12 Abs. 3 | eingefügt | SBE 2016 10 |
+| 25.03.2022 | 01.06.2022 | Art. 4 Abs. 2 | geändert | SBE 2022 21 |
+| 25.03.2022 | 01.06.2022 | Art. 7 | Sachüberschrift geänd. | SBE 2022 21 |
+| 25.03.2022 | 01.06.2022 | Art. 7 Abs. 1a | eingefügt | SBE 2022 21 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.11.2003 | 01.01.2004 | Erstfassung | SBE IX/2 56 |
+| Art. 4 Abs. 2 | 25.03.2022 | 01.06.2022 | geändert | SBE 2022 21 |
 | Titel 3. | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
+| Art. 7 | 25.03.2022 | 01.06.2022 | Sachüberschrift geänd. | SBE 2022 21 |
+| Art. 7 Abs. 1a | 25.03.2022 | 01.06.2022 | eingefügt | SBE 2022 21 |
 | Art. 12 Abs. 2 | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
 | Art. 12 Abs. 3 | 17.03.2016 | 27.05.2016 | eingefügt | SBE 2016 10 |
 
