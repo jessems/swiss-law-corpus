@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211449/fr"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/218967/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 sur l'organisation du Conseil-exécutif et de l'administration (Loi
 d'organisation, LOCA)
-du 20.06.1995 (état au 01.01.2022)
+du 20.06.1995 (état au 01.06.2022)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -822,11 +822,10 @@ Le traitement de données personnelles résultant de l'utilisation de l’infras
 le personnel, y compris pour les données de personnes qui ne sont ni employées du canton ni membres d’autorités cantonales.
 
 4 Dispositions finales
-Art. 49
-Décret du Grand Conseil
-1
-Le Grand Conseil règle par voie de décret les traitements et les allocations
-des membres du Conseil-exécutif et du chancelier ou de la chancelière.
+Art. 49 *
+
+…
+
 Art. 50
 Ordonnances du Conseil-exécutif
 1
@@ -2807,6 +2806,7 @@ Entrée en vigueur
 08.06.2021
 08.06.2021
 08.06.2021
+07.09.2021
 20.10.2021
 
 01.03.2021
@@ -2815,6 +2815,7 @@ Entrée en vigueur
 01.03.2021
 01.03.2021
 01.03.2021
+01.06.2022
 01.01.2022
 
 20.10.2021
@@ -2855,6 +2856,7 @@ Art. 5 al. 2
 Art. 5 al. 4
 Art. 15 al. 1
 Art. 15 al. 3
+Art. 49
 Art. A1-1 al. 1,
 13., a)
 Art. A2-1 al. 1, 4.,
@@ -2910,6 +2912,7 @@ modifié
 abrogé
 modifié
 modifié
+abrogé
 modifié
 
 21-103
@@ -2918,6 +2921,7 @@ modifié
 21-103
 21-103
 21-103
+22-019
 21-088
 
 modifié
@@ -3199,7 +3203,7 @@ Art. 48a
 Art. 48b
 Art. 48c
 Art. 48d
-Art. 50 al. 1, f
+Art. 49
 
 25.03.2013
 05.06.2019
@@ -3244,7 +3248,7 @@ Art. 50 al. 1, f
 26.03.2002
 26.03.2002
 07.03.2019
-11.06.2009
+07.09.2021
 
 Entrée en vigueur
 01.01.2015
@@ -3290,7 +3294,7 @@ Entrée en vigueur
 01.01.2005
 01.01.2005
 01.01.2020
-01.01.2011
+01.06.2022
 
 Modification
 
@@ -3339,7 +3343,7 @@ introduit
 introduit
 introduit
 introduit
-modifié
+abrogé
 
 14-80
 19-071
@@ -3384,7 +3388,7 @@ modifié
 03-115
 03-115
 19-049
-09-147 | 10-44
+22-019
 
 43
 
@@ -3398,6 +3402,7 @@ Modification
 
 Référence ROB
 
+11.06.2009
 26.03.2002
 26.03.2002
 05.06.2019
@@ -3409,6 +3414,7 @@ Référence ROB
 07.11.2012
 
 Entrée en vigueur
+01.01.2011
 01.01.2005
 01.01.2005
 01.01.2020
@@ -3419,6 +3425,7 @@ Entrée en vigueur
 01.01.2016
 01.01.2013
 
+Art. 50 al. 1, f
 Art. 50 al. 1, g
 Art. 50 al. 1, h
 Titre T1
@@ -3463,8 +3470,8 @@ Art. A1-1 al. 1,
 10., a)
 Art. A1-1 al. 1,
 11., a)
-Art. A1-1 al. 1, 12.
 
+modifié
 introduit
 introduit
 introduit
@@ -3475,6 +3482,7 @@ modifié
 modifié
 modifié
 
+09-147 | 10-44
 03-115
 03-115
 19-071
@@ -3621,14 +3629,6 @@ modifié
 
 01-54
 
-22.11.2017
-
-01.01.2018
-
-modifié
-
-17-062
-
 152.01
 
 44
@@ -3641,11 +3641,14 @@ Modification
 
 Référence ROB
 
+22.11.2017
 26.11.2003
 
 Entrée en vigueur
+01.01.2018
 01.01.2004
 
+Art. A1-1 al. 1, 12.
 Art. A1-1 al. 1,
 12., a)
 Art. A1-1 al. 1,
@@ -3690,11 +3693,11 @@ Art. A1-1 al. 1,
 22., a)
 Art. A1-1 al. 1,
 22., a)
-Art. A1-1 al. 1,
-22., a)
 
 modifié
+modifié
 
+17-062
 03-116
 
 05.08.2008
@@ -3865,14 +3868,6 @@ modifié
 
 03-116
 
-05.08.2008
-
-01.01.2009
-
-modifié
-
-08-105
-
 45
 
 152.01
@@ -3885,11 +3880,13 @@ Modification
 
 Référence ROB
 
-14.12.2011
+05.08.2008
 
 Entrée en vigueur
-01.01.2012
+01.01.2009
 
+Art. A1-1 al. 1,
+22., a)
 Art. A1-1 al. 1,
 22., a)
 Art. A1-1 al. 1,
@@ -3933,8 +3930,14 @@ Art. A2-1 al. 1, 2.,
 b)
 Art. A2-1 al. 1, 2.,
 b)
-Art. A2-1 al. 1, 2.,
-b)
+
+modifié
+
+08-105
+
+14.12.2011
+
+01.01.2012
 
 modifié
 
@@ -4104,14 +4107,6 @@ modifié
 
 12-103
 
-28.10.2015
-
-01.01.2016
-
-modifié
-
-15-88
-
 152.01
 
 46
@@ -4124,11 +4119,13 @@ Modification
 
 Référence ROB
 
-16.10.2007
+28.10.2015
 
 Entrée en vigueur
-01.01.2009
+01.01.2016
 
+Art. A2-1 al. 1, 2.,
+b)
 Art. A2-1 al. 1, 3.,
 a)
 Art. A2-1 al. 1, 3.,
@@ -4173,8 +4170,14 @@ Art. A2-1 al. 1, 4.,
 a)
 Art. A2-1 al. 1, 4.,
 a)
-Art. A2-1 al. 1, 4.,
-a)
+
+modifié
+
+15-88
+
+16.10.2007
+
+01.01.2009
 
 modifié
 
@@ -4348,14 +4351,6 @@ modifié
 
 12-7
 
-07.11.2012
-
-01.01.2013
-
-modifié
-
-12-103
-
 47
 
 152.01
@@ -4368,11 +4363,13 @@ Modification
 
 Référence ROB
 
-06.11.2013
+07.11.2012
 
 Entrée en vigueur
-01.01.2014
+01.01.2013
 
+Art. A2-1 al. 1, 4.,
+a)
 Art. A2-1 al. 1, 4.,
 a)
 Art. A2-1 al. 1, 4.,
@@ -4403,6 +4400,14 @@ Art. A2-1 al. 1, 5.,
 d)
 Art. A2-1 al. 1, 5.,
 d)
+
+modifié
+
+12-103
+
+06.11.2013
+
+01.01.2014
 
 modifié
 
