@@ -4,8 +4,8 @@ sr: "121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/495"
 title: "Ordinanza del 16 agosto 2017 sulle attività informative (OAIn)"
 lang: "it"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/495/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2017-495-20211201-it-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/495/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2017-495-20220601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulle attività informative
 
 (OAIn)
 
-del 16 agosto 2017 (Stato 1° dicembre 2021)
+del 16 agosto 2017 (Stato 1° giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -692,11 +692,11 @@ Il SIC comunica dati personali alle autorità di perseguimento penale svizzere a
 
 Il SIC può comunicare dati personali alle autorità e ai servizi svizzeri seguenti alle condizioni menzionate all’articolo 60 LAIn e per gli scopi menzionati qui appresso:
 
-- 1. autorità di vigilanza regolamentatrici quali la Commissione federale dell’energia elettrica e la Commissione federale delle comunicazioni: per la protezione in caso di attacchi a infrastrutture critiche;
-- 2. organi della condotta in materia di politica di sicurezza del Consiglio federale: per la salvaguardia della sicurezza interna o esterna;
-- 3. stati maggiori di crisi e speciali della Confederazione: per la gestione di situazioni particolari;
-- 4. autorità d’esecuzione cantonali: per l’applicazione della LAIn;
-- 5. autorità cantonali di polizia: per l’adozione di misure di sicurezza cantonali al di fuori del perseguimento penale;
+- 1. Autorità di vigilanza regolamentatrici quali la Commissione federale dell’energia elettrica e la Commissione federale delle comunicazioni: per la protezione in caso di attacchi a infrastrutture critiche;
+- 2. Organi della condotta in materia di politica di sicurezza del Consiglio federale: per la salvaguardia della sicurezza interna o esterna;
+- 3. Stati maggiori di crisi e speciali della Confederazione: per la gestione di situazioni particolari;
+- 4. Autorità d’esecuzione cantonali: per l’applicazione della LAIn;
+- 5. Autorità cantonali di polizia: per l’adozione di misure di sicurezza cantonali al di fuori del perseguimento penale;
 - 6. Servizio specializzato nei controlli di sicurezza relativi alle persone della Cancelleria federale: per l’esecuzione di controlli di sicurezza relativi alle persone;
 - 7.
   Dipartimento federale degli affari esteri:
@@ -732,7 +732,8 @@ Il SIC può comunicare dati personali alle autorità e ai servizi svizzeri segue
     - 9.3.9 per la pronuncia di misure di respingimento ed espulsioni,
     - 9.3.10 per il sequestro di materiale di propaganda nonché per la cancellazione e il blocco di siti Internet secondo l’articolo 13*e* della legge federale del 21 marzo 1997[^16] sulle misure per la salvaguardia della sicurezza interna,
     - 9.3.11 per la sicurezza delle persone ammesse a un programma di protezione dei testimoni e delle persone ad esse vicine,
-    - 9.3.12 per la sicurezza di passeggeri di aeromobili svizzeri;
+    - 9.3.12 per la sicurezza di passeggeri di aeromobili svizzeri,
+    - 9.3.13 per il disbrigo di compiti secondo la legge federale del 21 marzo 1997[^17] sulle misure per la salvaguardia della sicurezza interna;
 - 10.
   Dipartimento federale della difesa, della protezione della popolazione e dello sport:
   - 10.1
@@ -751,7 +752,7 @@ Il SIC può comunicare dati personali alle autorità e ai servizi svizzeri segue
   - 10.4
     Ufficio federale della protezione della popolazione:
     - 10.4.1 Divisione Politica di protezione della popolazione: in relazione con la protezione di infrastrutture critiche,
-    - 10.4.2 Centrale nazionale d’allarme: in vista dell’acquisizione, dell’analisi e della diffusione di informazioni secondo l’ordinanza dell’11 novembre 2020[^17] sulla protezione della popolazione,
+    - 10.4.2 Centrale nazionale d’allarme: in vista dell’acquisizione, dell’analisi e della diffusione di informazioni secondo l’ordinanza dell’11 novembre 2020[^18] sulla protezione della popolazione,
     - 10.4.3 Laboratorio di Spiez: in relazione a informazioni riguardanti la sicurezza NBC,
   - 10.5 servizio specializzato per i controlli di sicurezza relativi alle persone: per l’esecuzione di controlli di sicurezza relativi alle persone;
 - 11.
@@ -770,7 +771,7 @@ Il SIC può comunicare dati personali alle autorità e ai servizi svizzeri segue
   Dipartimento federale dell’economia, della formazione e della ricerca:
   - 12.1
     Segreteria di Stato dell’economia:
-    - 12.1.1 per l’esecuzione della legge del 13 dicembre 1996[^18] sul materiale bellico e della legge del 13 dicembre 1996[^19] sul controllo dei beni a duplice impiego,
+    - 12.1.1 per l’esecuzione della legge del 13 dicembre 1996[^19] sul materiale bellico e della legge del 13 dicembre 1996[^20] sul controllo dei beni a duplice impiego,
     - 12.1.2 per l’adozione di misure nel settore del diritto riguardante l’economia esterna,
     - 12.1.3 per la preparazione o l’esecuzione di un’indagine di polizia,
     - 12.1.4 per la valutazione della situazione economica e in materia di politica economica nelle aree di interesse per la Svizzera,
@@ -784,9 +785,9 @@ Il SIC può comunicare dati personali alle autorità e ai servizi svizzeri segue
     Ufficio federale dell’energia:
     - 13.2.1 per l’applicazione della legislazione sull’energia nucleare,
     - 13.2.2 per l’esercizio dei suoi diritti di partecipazione nel settore del diritto riguardante l’economia esterna,
-  - 13.3 Ispettorato federale della sicurezza nucleare: per l’esecuzione della legislazione sulla radioprotezione e dei compiti secondo l’articolo 2 capoverso 1 della legge federale del 22 giugno 2007[^20] sull’Ispettorato federale della sicurezza nucleare,
+  - 13.3 Ispettorato federale della sicurezza nucleare: per l’esecuzione della legislazione sulla radioprotezione e dei compiti secondo l’articolo 2 capoverso 1 della legge federale del 22 giugno 2007[^21] sull’Ispettorato federale della sicurezza nucleare,
   - 13.4 Ufficio federale dell’ambiente: in relazione all’esecuzione della legislazione sulla protezione dell’ambiente;
-- 14. autorità e servizi della Confederazione, dei Cantoni e dei Comuni: se necessario per la loro sicurezza o per sventare una minaccia incombente.
+- 14. Autorità e servizi della Confederazione, dei Cantoni e dei Comuni: se necessario per la loro sicurezza o per sventare una minaccia incombente.
 
 Allegato 4
 
@@ -798,14 +799,14 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza LMSI del 1° dicembre 1999<sup>[^21]</sup> sulle prestazioni finanziarie;
-- 2. l’ordinanza del 4 dicembre 2009<sup>[^22]</sup> sul Servizio delle attività informative della Confederazione.
+- 1. l’ordinanza LMSI del 1° dicembre 1999<sup>[^22]</sup> sulle prestazioni finanziarie;
+- 2. l’ordinanza del 4 dicembre 2009<sup>[^23]</sup> sul Servizio delle attività informative della Confederazione.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^23]
+…[^24]
 
 [^1]: RS 121
 [^2]: RS 172.010
@@ -823,10 +824,11 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^14]: RS 360
 [^15]: [RU 2001 1741; 2007 6657 all. n. 1; 2008 4295; 2014 2291; 2017 4151 all. 4 n. II 2. RU 2020 2929 art. 54]. Vedi ora l’O del 27 giu. 2001 sulla protezione di persone ed edifici di competenza federale (RS 120.72).
 [^16]: RS 120
-[^17]: RS 520.12
-[^18]: RS 514.51
-[^19]: RS 946.202
-[^20]: RS 732.2
-[^21]: [RU 2000 61, 2001 1369, 2006 5249, 2008 6305 all. n. 5, 2009 6937 all. 4 n. II 3]
-[^22]: [RU 2009 6937; 2010 3865; 2012 3767, 5527 art. 15 n. 2, 6731 all. n. 1; 2013 3041 n. I 2; 2014 3231 art. 46; 2016 2577 all. n. II 1; 2017 707]
-[^23]: Le mod. possono essere consultate alla RU 2017 4151.
+[^17]: RS 120
+[^18]: RS 520.12
+[^19]: RS 514.51
+[^20]: RS 946.202
+[^21]: RS 732.2
+[^22]: [RU 2000 61, 2001 1369, 2006 5249, 2008 6305 all. n. 5, 2009 6937 all. 4 n. II 3]
+[^23]: [RU 2009 6937; 2010 3865; 2012 3767, 5527 art. 15 n. 2, 6731 all. n. 1; 2013 3041 n. I 2; 2014 3231 art. 46; 2016 2577 all. n. II 1; 2017 707]
+[^24]: Le mod. possono essere consultate alla RU 2017 4151.
