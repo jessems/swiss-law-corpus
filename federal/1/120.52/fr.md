@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/847"
 title: "Ordonnance du 4 décembre 2009 sur les mesures de police administrative de l'Office fédéral de la police et sur le système d'information HOOGAN (OMAH)"
 short: "OMAH"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-847-20220101-fr-xml-1.xml"
+version: "2022-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2009-847-20220601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance<br>sur les mesures de police administrative de l’Office fédéral de la police et sur le système d’information HOOGAN
 
-(OMAH)**[^1]**
+(OMAH)[^1]
 
-du 4 décembre 2009 (Etat le 1<sup>er</sup> janvier 2022)
+du 4 décembre 2009 (Etat le 1<sup>er</sup> juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -94,12 +94,12 @@ Les cantons informent en outre fedpol:
   <sup>d</sup>es mesures qu’ils ont prononcées, levées ou modifiées concernant:
   - 1. une interdiction de stade,
   - 2. une interdiction de périmètre,
-  - 3. une obligation de se présenter à la police,
+  - 3.[^16] une obligation de se présenter,
   - 4. une garde à vue<sup>;</sup>
 - b. des infractions aux mesures visées à la let. a;
 - c. des périmètres qu’ils ont délimités, ainsi que des plans correspondants.
 
-<sup>3</sup> Fedpol détermine l’échelle des plans visés à l’al. 2, let. c.[^16]
+<sup>3</sup> Fedpol détermine l’échelle des plans visés à l’al. 2, let. c.[^17]
 
 ###### Art. 7 Interdiction de se rendre dans un pays donné
 
@@ -121,25 +121,25 @@ Il y a lieu de croire qu’une personne participera à des actes de violence lor
 
 <sup>6</sup>
 
-Il y a des éléments concrets et actuels pouvant motiver une interdiction de se rendre dans un pays donné, sans qu’une interdiction de périmètre en raison de violences commises lors de manifestations sportives ait été prononcée par une autorité cantonale, lorsqu’une personne:
+Il y a des éléments concrets et actuels pouvant motiver une interdiction de se rendre dans un pays donné, sans qu’une interdiction de périmètre ou une obligation de se présenter en raison de violences commises lors de manifestations sportives ait été prononcée, lorsqu’une personne:[^18]
 
 - a. a, selon les informations de services de police étrangers, commis des actes de violence à l’étranger;
 - b. est membre d’un groupe qui a déjà participé à plusieurs reprises à des actes de violence en Suisse ou à l’étranger, et
 - c. a certainement l’intention de se rendre à l’étranger, seule ou en groupe, pour assister à un événement sportif déterminé.
 
-<sup>7</sup> L’interdiction de se rendre dans un pays donné doit être consignée dans le système de recherches informatisées de la police (RIPOL) et communiquée aux autorités douanières suisses et aux autorités policières et douanières étrangères compétentes.
+<sup>7</sup> L’interdiction de se rendre dans un pays donné doit être consignée dans le système de recherches informatisées de la police (RIPOL) et communiquée à l’OFDF, aux autorités cantonales de police et aux autorités policières et douanières étrangères compétentes.[^19]
 
-###### Art. 7a[^17] Interdiction de stade, interdiction de périmètre et obligation de se présenter à la police
+###### Art. 7a[^20] Interdiction de stade, interdiction de périmètre <br>et obligation de se présenter[^21]
 
 <sup>1</sup> Fedpol peut émettre à l’intention des organisateurs de manifestations sportives la recommandation de prononcer une interdiction de stade contre une personne qui a commis un acte de violence à l’intérieur ou à l’extérieur du stade lors d’une manifestation sportive. La recommandation est assortie des données nécessaires au sens de l’art. 24*a*, al. 3, LMSI.
 
-<sup>2</sup> Il peut aussi demander aux autorités cantonales de police de prononcer une interdiction de périmètre ou une obligation de se présenter à la police.
+<sup>2</sup> Il peut aussi demander aux autorités cantonales de police de prononcer une interdiction de périmètre ou une obligation de se présenter.[^22]
 
 # Section 4 Système d’information HOOGAN
 
 ###### Art. 8 Données
 
-<sup>1</sup> Le système électronique d’information HOOGAN permet la saisie de données relatives aux personnes qui ont commis des actes de violence lors d’une manifestation sportive en Suisse ou à l’étranger et contre lesquelles une mesure selon l’art. 6, al. 2, let. a, ou une interdiction de se rendre dans un pays donné selon l’art. 7 a été décidée.[^18]
+<sup>1</sup> Le système électronique d’information HOOGAN permet la saisie de données relatives aux personnes qui ont commis des actes de violence lors d’une manifestation sportive en Suisse ou à l’étranger et contre lesquelles une mesure selon l’art. 6, al. 2, let. a, ou une interdiction de se rendre dans un pays donné selon l’art. 7 a été décidée.[^23]
 
 <sup>2</sup> Les manifestations sportives et les événements qui y sont liés ainsi que les périmètres délimités par les cantons sont saisis dans HOOGAN.
 
@@ -151,23 +151,22 @@ Les autorités ci-après ont accès à HOOGAN exclusivement aux fins suivantes:
 
 - a.
   les services de fedpol suivants:
-  - 1.[^19] la Section Hooliganisme: pour l’exploitation de HOOGAN, les décisions d’interdiction de se rendre dans un pays donné, l’échange d’informations prévu par la loi, ainsi que l’évaluation de l’analyse et l’appréciation de la situation,
+  - 1.[^24] le Domaine Hooliganisme: pour l’exploitation de HOOGAN, les décisions d’interdiction de se rendre dans un pays donné, l’échange d’informations prévu par la loi, ainsi que l’évaluation de l’analyse et l’appréciation de la situation,
   - 2. la centrale d’engagement de fedpol: pour l’identification des personnes en cas de violence lors de manifestations sportives,
   - 3. le préposé de fedpol à la protection des données et à la protection des informations: pour le traitement des demandes de renseignement et d’effacement liées à HOOGAN;
-- b. les collaborateurs des autorités cantonales de police chargés d’empêcher la violence lors de manifestations sportives: pour les interdictions de périmètre, les obligations de se présenter à la police et les gardes à vue, pour l’évaluation de l’analyse et l’appréciation de la situation, ainsi que pour la communication de données personnelles aux organisateurs de manifestations sportives en Suisse;
+- b.[^25] les collaborateurs des autorités cantonales de police chargés d’empêcher la violence lors de manifestations sportives: pour les interdictions de périmètre, les obligations de se présenter et les gardes à vue, pour l’évaluation de l’analyse et l’appréciation de la situation, ainsi que pour la communication de données personnelles aux organisateurs de manifestations sportives en Suisse;
 - c. les services des autorités cantonales de police: pour l’identification des personnes en cas de violence lors de manifestations sportives;
-- d. les services du Corps des gardes-frontière (Cgfr) de l’OFDF pour l’exécution des interdictions de se rendre dans un pays donné et d’entrer sur le territoire suisse;
-- e. les services de l’Observatoire suisse du hooliganisme: pour l’examen préalable des communications reçues concernant les interdictions de stade et les rapports relatifs aux manifestations sportives des organisateurs de manifestations sportives, ainsi que pour les demandes d’interdiction de se rendre dans un pays donné, d’interdiction de périmètre et d’obligation de se présenter à la police.
+- d.[^26] les collaborateurs de l’OFDF affectés au contrôle des personnes: pour l’exécution des interdictions de se rendre dans un pays donné et d’entrer sur le territoire suisse;
+- e.[^27] ...
 
-<sup>2</sup> Un accès complet ou un accès partiel à HOOGAN peut être autorisé. L’accès complet permet la lecture, la saisie, la modification et l’effacement de données. L’accès partiel ne permet que la lecture des données actives dans un cas concret.[^20]
+<sup>2</sup> Un accès complet ou un accès partiel à HOOGAN peut être autorisé. L’accès complet permet la lecture, la saisie, la modification et l’effacement de données. L’accès partiel ne permet que la lecture des données actives dans un cas concret.[^28]
 
 <sup>3</sup>
 
 Disposent d’un accès complet:
 
-- a.[^21] la Section Hooliganisme;
-- b. l’Observatoire suisse du hooliganisme;
-- c. les collaborateurs des autorités cantonales de police et du Cgfr chargés d’empêcher la violence lors de manifestations sportives.
+- a. le Domaine Hooliganisme;
+- b. les collaborateurs des autorités cantonales et communales de police chargés d’empêcher la violence lors de manifestations sportives et les collaborateurs de l’OFDF affectés au contrôle des personnes.[^29]
 
 <sup>4</sup>
 
@@ -176,17 +175,17 @@ Disposent d’un accès partiel:
 - a. la centrale d’engagement de fedpol;
 - b. le préposé de fedpol à la protection des données et à la protection des informations;
 - c. les autorités cantonales de police;
-- d. le Cgfr.
+- d.[^30] les collaborateurs de l’OFDF affectés au contrôle des personnes.
 
-<sup>5</sup> L’accès partiel des autorités cantonales de police et du Cgfr passe par l’interface du système d’information RIPOL.
+<sup>5</sup> L’accès partiel des autorités cantonales de police et de l’OFDF passe par l’interface du RIPOL.[^31]
 
-<sup>6</sup> Les champs de données et les droits de traitement sont mentionnés dans l’annexe.[^22]
+<sup>6</sup> Les champs de données et les droits de traitement sont mentionnés dans l’annexe.[^32]
 
-<sup>7</sup> Les autorités mentionnées à l’al. 1 veillent au respect des dispositions relatives à la protection des données et à la sécurité informatique.[^23]
+<sup>7</sup> Les autorités mentionnées à l’al. 1 veillent au respect des dispositions relatives à la protection des données et à la sécurité informatique.[^33]
 
-<sup>8</sup> Le chef de la Section Hooliganisme de fedpol, ou son suppléant, statue sur les demandes d’accès individuelles des autorités visées à l’al. 1.[^24]
+<sup>8</sup> Le chef du Domaine Hooliganisme de fedpol, ou son suppléant, statue sur les demandes d’accès individuelles des autorités visées à l’al. 1.[^34]
 
-<sup>9</sup> La responsabilité du système HOOGAN incombe à la Section Hooliganisme.[^25]
+<sup>9</sup> La responsabilité du système HOOGAN incombe au Domaine Hooliganisme.[^35]
 
 ###### Art. 10 Utilisation et communication des données par les organisateurs <br>de manifestations sportives
 
@@ -227,8 +226,8 @@ Il signale au destinataire que:
 
 Pour garantir la sécurité des données, sont applicables:
 
-- a. l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD)[^26];
-- b.[^27] l’ordonnance du 27 mai 2020 sur les cyberrisques.
+- a. l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD)[^36];
+- b.[^37] l’ordonnance du 27 mai 2020 sur les cyberrisques.
 
 <sup>2</sup>
 
@@ -240,7 +239,7 @@ Fedpol précise dans un règlement de traitement:
 
 # Section 5 ...
 
-###### Art. 14 à 28[^28]
+###### Art. 14 à 28[^38]
 
 # Section 6 Entrée en vigueur
 
@@ -254,56 +253,46 @@ Annexe
 
 # Champs de données et droits de traitement
 
-L = Lecture
+| L | = | Lecture |
+|---|---|---|
+| M | = | Mise à jour |
+| S | = | Suppression |
+| R-actif | = | seulement les personnes et les sous-catégories d’objets faisant l’objet d’une mesure au moment de la requête |
+| H | = | Domaine Hooliganisme |
+| CSI | = | Centre de services informatiques du DFJP |
+| OFDF | = | Office fédéral de la douane et de la sécurité des frontières |
+| E | = | Police municipale |
+| F | = | Postes frontière |
+| R | = | Police cantonale |
 
-M = Mise à jour
+|  |  |  |  | **Accès complet à HOOGAN dans le domaine de la production** |  |  |  |  |  | **Accès partiel à HOOGAN via le RIPOL** |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  | **Service** | fedpol H | fedpol H | OFDF, cantons | fedpol H | fedpol H, CSI | Cantons | Unités<br> organisationnelles<br> E, F, R |  |
+|  |  |  | **Rôle** | Analyse<br> préliminaire<br> fedpol − −> | Assurance<br> qualité fedpol − −> | Utilisateur − −> | Administrateur<br> − −> | Administrateur<br> technique − −> | Collaborateur<br> spécialisé − −> | Utilisateur via<br> le RIPOL | Administrateur<br> des utilisateurs<br> du RIPOL |
+| **Domaines de données** | **Champs de données** | **Droits de traitement** |  |  |  |  |  |  |  |  |  |
+| Personne | Données personnelles, adresse, mesures, violations de mesures, événement lié à une personne, lien | présaisir | LMS | - | - | - | - | LMS | - | - |  |
+|  |  | vérifier | - | LM | - | - | - | - | - | - |  |
+|  |  | saisir | - | LM | - | - | - | - | - | - |  |
+|  |  | renvoyer | - | LM | - | - | - | - | - | - |  |
+|  |  | effacer | - | LMS | - | - | - | - | - | - |  |
+|  |  | archiver | - | LMS | - | LMS | - | - | - | - |  |
+| Manifestations | Événement | saisir | LMS | LMS | - | - | - | LMS | - | - |  |
+|  |  | effacer | - | LMS | - | - | - | - | - | - |  |
+|  | Rapport relatif à une manifestation sportive | présaisir | - | - | - | - | - | LMS | - | - |  |
+|  |  | vérifier | - | LM | - | - | - | - | - | - |  |
+|  |  | saisir | - | LM | - | - | - | - | - | - |  |
+|  |  | renvoyer | - | LM | - | - | - | - | - | - |  |
+|  |  | effacer | - | LMS | - | LMS | - | - | - | - |  |
+| Personne/manifestation | Tous les champs de données | Données opérationnelles | L | LM | L | L | - | L | R-actif | - |  |
+|  |  | Fonction |  |  |  |  |  |  |  |  |  |
+|  | Gestion des données de base | - | - | - | LMS | LMS | - | - | - |  |  |
+|  | Gestion des utilisateurs | - | - | - | - | - | - | - | LMS |  |  |
 
-S = Suppression
-
-R-actif = seulement les personnes et les sous-catégories d’objets faisant l’objet d'une mesure au moment de la requête
-
-SH = Section Hooliganisme
-
-CSI = Centre de services informatiques du DFJP
-
-OFDF = Office fédéral de la douane et de la sécurité des frontières
-
-Observatoire = Observatoire suisse du hooliganisme
-
-E = Police municipale
-
-F = Postes frontière
-
-R = Police cantonale
-
-|  |  |  |  | **Accès complet à HOOGAN dans le domaine de la production** | **Accès partiel à HOOGAN via le RIPOL** |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  | **Service** | SH | SH | OFDF, cantons, Observatoire | SH | SH, CSI | cantons,<br> Observatoire | Observatoire | Unités <br> organisationnelles<br> E, F, R |  |
-|  |  |  | **Rôle** | Analyse <br> préliminaire <br> fedpol − −> | Assurance qualité<br> fedpol − −> | Utilisateur − −> | Administrateur − −> | Administrateur <br> technique − −> | Collaborateur <br> spécialisé − −> | Collaborateur <br> spécialisé <br> Observatoire − −> | Utilisateur via le <br> RIPOL − −> | Administrateur des utilisateurs du<br> RIPOL |
-| **Domaines de données** | **Champs de données** | **Droits de traitement** |  |  |  |  |  |  |  |  |  |  |
-| Personne | Données personnelles, adresse, mesures, <br>violations de mesures, événement lié à une personne, lien | présaisir | LMS | - | - | - | - | LMS | LMS | - | - |  |
-|  |  | vérifier | - | LM | - | - | - | - | LM | - | - |  |
-|  |  | saisir | - | LM | - | - | - | - | - | - | - |  |
-|  |  | renvoyer | - | LM | - | - | - | - | LM | - | - |  |
-|  |  | effacer | - | LMS | - | - | - | - | - | - | - |  |
-|  |  | archiver | - | LMS | - | LMS | - | - | - | - | - |  |
-| Manifestations | Événement | saisir | LMS | LMS | - | - | - | LMS | LMS | - | - |  |
-|  |  | effacer | - | LMS | - | - | - | - | - | - | - |  |
-|  | Rapport relatif à une manifestation sportive | présaisir | - | - | - | - | - | LMS | LMS | - | - |  |
-|  |  | vérifier | - | LM | - | - | - | - | LM | - | - |  |
-|  |  | saisir | - | LM | - | - | - | - | LM | - | - |  |
-|  |  | renvoyer | - | LM | - | - | - | - | LM | - | - |  |
-|  |  | effacer | - | LMS | - | LMS | - | - | - | - | - |  |
-| Personne / manifestation | Tous les champs de données | données opérationnelles | L | LM | L | L | - | L | L | R-actif | - |  |
-|  |  | Fonction |  |  |  |  |  |  |  |  |  |  |
-|  | Gestion des données de base | - | - | - | LMS | LMS | - | - | - | - |  |  |
-|  | Gestion des utilisateurs | - | - | - | - | - | - | - | - | LMS |  |  |
-
-[^1]: Nouvelle teneur selon le ch. 1 de l’appendice 2 à l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
+[^1]: Nouvelle teneur selon l’appendice 2 ch. 1 de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
 [^2]: RS 120
 [^3]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
-[^4]: Abrogée par le ch. 1 de l’appendice 2 à l’O du 21 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6781).
-[^5]: Abrogé par le ch. 1 de l’appendice 2 à l’O du 21 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6781).
+[^4]: Abrogée par l’appendice 2 ch. 1 de l’O du 21 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6781).
+[^5]: Abrogé par l’appendice 2 ch. 1 de l’O du 21 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6781).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
 [^8]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
@@ -314,16 +303,26 @@ R = Police cantonale
 [^13]: Introduite par le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
 [^14]: Introduite par le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
 [^15]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^16]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
-[^17]: Introduit par le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
+[^16]: Nouvelle teneur selon le ch. I 1 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
+[^18]: Nouvelle teneur selon le ch. I 1 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^19]: Nouvelle teneur selon le ch. I 1 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^20]: Introduit par le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
+[^21]: Nouvelle teneur selon le ch. I 1 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^22]: Nouvelle teneur selon le ch. I 1 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
-[^25]: Introduit par le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
-[^26]: RS 235.11
-[^27]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^28]: Abrogé par le ch. 1 de l’appendice 2 à l’O du 21 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6781).
+[^24]: Nouvelle teneur selon le ch. I 1 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^25]: Nouvelle teneur selon le ch. I 1 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^26]: Nouvelle teneur selon le ch. I 1 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^27]: Abrogée par le ch. I 1 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, avec effet au 1erer juin 2022 (RO 2022 301).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
+[^29]: Nouvelle teneur selon le ch. I 1 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^30]: Nouvelle teneur selon le ch. I 1 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^31]: Nouvelle teneur selon le ch. I 1 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
+[^34]: Nouvelle teneur selon le ch. I 1 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^35]: Introduit par le ch. I de l’O du 14 déc. 2012 (RO 2013 1). Nouvelle teneur selon le ch. I 1 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^36]: RS 235.11
+[^37]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^38]: Abrogé par l’appendice 2 ch. 1 de l’O du 21 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6781).
