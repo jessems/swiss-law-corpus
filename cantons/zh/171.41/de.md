@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.41"
 title: "Verordnung über das kantonale Jugendparlament"
 lang: "de"
-version: "2019-04-01"
-source: "https://zh.odat.ch/cc/171.41-104.html"
+version: "2022-06-01"
+source: "https://zh.odat.ch/cc/171.41-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24044"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,7 +16,7 @@ Verordnung über das kantonale Jugendparlament (VJP)
 
 Der Regierungsrat,
 
-gestützt auf § 38 a Abs. 2 des Kantonsratsgesetzes vom 5. April 1981 (KRG)[^3],
+gestützt auf § 140 Abs. 2 des Kantonsratsgesetzes vom 25. März 2019 (KRG)[^3][^4]
 
 beschliesst:
 
@@ -59,7 +59,7 @@ beschliesst:
 
 <sup>1</sup> Das Jugendparlament führt jährlich mindestens zwei Sitzungen durch. Die Sitzungen sind öffentlich.
 
-<sup>2</sup> Es fällt die ihm gemäss Vereinsstatuten und Organisationsreglement zustehenden Beschlüsse und kann diese in Form einer Petition gemäss Art. 16 KV[^4] beim Kantonsrat einreichen (§ 38 b KRG[^3]).
+<sup>2</sup> Es fällt die ihm gemäss Vereinsstatuten und Organisationsreglement zustehenden Beschlüsse und kann diese in Form einer Petition gemäss Art. 16 KV[^5] beim Kantonsrat einreichen (§ 141 KRG[^3]).[^4]
 
 <sup>3</sup> Es ist beschlussfähig, wenn mehr als ein Viertel seiner Mitglieder, mindestens aber 15 Mitglieder, anwesend sind. Die Anwesenheit der Mitglieder wird protokolliert.
 
@@ -79,10 +79,10 @@ Das Jugendparlament ist berechtigt, mindestens zweimal jährlich den grossen Rat
 
 ###### § 8 c. finanzielle Unterstützung
 
-<sup>1</sup> Die Direktion kann dem Jugendparlament Subventionen ausrichten:[^5]
+<sup>1</sup> Die Direktion kann dem Jugendparlament Subventionen ausrichten:[^4]
 
-- a. für Projekte des Jugendparlaments bis Fr. 10 000,
-- b. für ein Sekretariat zur administrativen Unterstützung bis Fr. 15 000.
+- a. für Projekte des Jugendparlaments bis Fr. 25 000,
+- b. für ein Sekretariat zur administrativen Unterstützung bis Fr. 25 000.
 
 <sup>2</sup> Das Jugendparlament erstattet der Direktion Bericht über die Verwendung der Subventionen.
 
@@ -99,5 +99,5 @@ Betreffen Rechtsänderungen die Anliegen von Jugendlichen im besonderen Mass, wi
 [^1]: OS 72, 174; Begründung siehe ABl 2017-02-03.
 [^2]: Inkrafttreten: 1. Mai 2017.
 [^3]: LS 171.1.
-[^4]: LS 101.
-[^5]: Fassung gemäss RRB vom 19. Dezember 2018 (OS 74, 89; ABl 2019-01-11). In Kraft seit 1. April 2019.
+[^4]: Fassung gemäss RRB vom 16. März 2022 (OS 77, 201; ABl 2022-03-25). In Kraft seit 1. Juni 2022.
+[^5]: LS 101.
