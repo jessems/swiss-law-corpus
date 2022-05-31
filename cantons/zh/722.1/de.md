@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "722.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2021-07-01"
-source: "https://zh.odat.ch/cc/722.1-113.html"
+version: "2022-06-01"
+source: "https://zh.odat.ch/cc/722.1-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22137"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -254,15 +254,21 @@ Bis zur Verwirklichung des Radwegnetzes auf der Grundlage der regionalen Richtpl
 
 ## 2. Staatsbeiträge an Gemeinden
 
-###### § 29[^22] Sonderlastenausgleich
+###### § 29 Unterhalt von Gemeindestrassen
 
-Aus dem Strassenfonds wird jährlich ein Beitrag in den geografisch-topografischen Sonderlastenausgleich ausgerichtet. Die Höhe des Beitrags richtet sich nach einem Prozentsatz der Einlagen in den Strassenfonds. Der Regierungsrat bestimmt diesen Prozentsatz in einer Verordnung.
+<sup>1</sup> Der Kanton leistet den Gemeinden einen Kostenanteil für den Unterhalt der Gemeindestrassen. Massgebend sind die Kilometer Gemeindestrassen, die vom motorisierten Individualverkehr befahren werden können.[^22]
 
-###### § 30[^22] Aussergewöhnliche Aufwendungen
+<sup>2</sup> Aus dem Strassenfonds wird jährlich ein Beitrag in den geografisch-topografischen Sonderlastenausgleich ausgerichtet. Die Höhe des Beitrags richtet sich nach einem Prozentsatz der Einlagen in den Strassenfonds. Der Regierungsrat bestimmt diesen Prozentsatz in einer Verordnung.
+
+###### § 30[^23] Aussergewöhnliche Aufwendungen
 
 Der Kanton kann Gemeinden, denen wegen besonderer Vorkommnisse, wie Elementarschäden, aussergewöhnliche Aufwendungen erwachsen, Beiträge bis zur Hälfte der Wiederherstellungskosten gewähren.
 
-§§ 31 und 32.[^23]
+###### § 31[^24][^22] Finanzierung
+
+Für die Kostenanteile und Beiträge gemäss §§ 29 f. wird mindestens 20% der jährlichen Einlage in den Strassenfonds verwendet.
+
+###### § 32[^24]
 
 ## 3. Leistungen Dritter
 
@@ -316,13 +322,13 @@ Projektierung, Bau und Unterhalt werden, soweit die fachgerechte Betreuung und �
 
 <sup>2</sup> Die Statthalter üben die erstinstanzliche Aufsicht über das Strassenwesen der Gemeinden aus.
 
-###### § 41[^16][^24] Rechtsschutz – a. Rekursinstanz
+###### § 41[^16][^25] Rechtsschutz – a. Rekursinstanz
 
 <sup>1</sup> Anordnungen, die in Anwendung dieses Gesetzes ergehen, können unter Vorbehalt von § 45 Abs. 2 mit Rekurs beim Baurekursgericht angefochten werden.
 
 <sup>2</sup> Ausgenommen sind Akte des Regierungsrates.
 
-###### § 41a[^24] b. Behördenbeschwerde
+###### § 41a[^25] b. Behördenbeschwerde
 
 Gegen Rekursentscheide, welche die Anordnung einer kantonalen Instanz ganz oder teilweise aufheben, kann die zuständige Direktion zur Wahrung öffentlicher Interessen Beschwerde erheben.
 
@@ -340,7 +346,7 @@ Die Widerhandlung gegen § 27 Abs. 1 dieses Gesetzes wird mit Busse bestraft.
 
 <sup>2</sup> Überkommunale Bedeutung haben die Strassen des kantonalen und regionalen Verkehrsplans.
 
-###### § 44[^25] Bauprogramme
+###### § 44[^26] Bauprogramme
 
 Die Stadträte erstatten dem Regierungsrat jährlich bis Ende Oktober des Vorjahres Bericht über das Bauprogramm der nächsten drei Jahre für die Strassen mit überkommunaler Bedeutung auf ihrem Gebiet.
 
@@ -352,7 +358,7 @@ Die Stadträte erstatten dem Regierungsrat jährlich bis Ende Oktober des Vorjah
 
 <sup>3</sup> Die bereinigten Projekte bedürfen der Genehmigung durch den Regierungsrat. Mit dem Genehmigungsgesuch ist darzulegen, ob und in welcher Weise den Begehren gemäss Abs. 1 Rechnung getragen werden konnte. Mit der Genehmigung ist das Enteignungsrecht erteilt.
 
-###### § 46[^25] Finanzierung – 1. Bau
+###### § 46[^26] Finanzierung – 1. Bau
 
 <sup>1</sup> Für die Erstellung, den Ausbau und die Erneuerung der Strassen mit überkommunaler Bedeutung auf dem Gebiet der Städte Zürich und Winterthur leistet der Staat jährlich einen pauschalen Betrag.
 
@@ -364,7 +370,7 @@ Die Stadträte erstatten dem Regierungsrat jährlich bis Ende Oktober des Vorjah
 
 <sup>5</sup> Nationalstrassen fallen bei der Berechnung ausser Betracht. Autobahnähnliche Strassen werden doppelt, Einbahnstrassensysteme in beiden Richtungen angerechnet.
 
-###### § 47[^25] 2. Unterhalt
+###### § 47[^26] 2. Unterhalt
 
 <sup>1</sup> Für den Unterhalt der Strassen mit überkommunaler Bedeutung auf dem Gebiet der beiden Städte leistet der Staat jährlich einen pauschalen Betrag.
 
@@ -374,13 +380,13 @@ Die Stadträte erstatten dem Regierungsrat jährlich bis Ende Oktober des Vorjah
 
 <sup>4</sup> Nationalstrassen fallen bei der Berechnung der Beträge ausser Betracht. Autobahnähnlich ausgebaute Strassen werden doppelt, Einbahnstrassensysteme in beiden Richtungen angerechnet.
 
-###### § 48[^25] 3. Berichterstattung
+###### § 48[^26] 3. Berichterstattung
 
 <sup>1</sup> Über die Verwendung der mit den Pauschalbeträgen zur Verfügung gestellten Mittel und den Stand der Reservestellungen bzw. Fehldeckungen erstatten die Stadträte dem Regierungsrat jährlich bis Ende März für das in diesem Zeitpunkt abgeschlossene Rechnungsjahr Bericht.
 
 <sup>2</sup> Fehldeckungen sind durch die Städte mittelfristig auszugleichen.
 
-###### § 49[^26]
+###### § 49[^27]
 
 ###### § 50 Staatlicher Bau – 1. Umfang
 
@@ -473,24 +479,24 @@ Nachstehende Bestimmungen des Strassengesetzes vom 20. August 1893 gelten mit fo
 - a. (§ 17 a) Private, welche Grundeigentum zu öffentlichen Strassen, Plätzen und Trottoiren abtreten müssen, haben Anspruch auf vollen Ersatz aller Vermögensnachteile gemäss der kantonalen Enteignungsgesetzgebung[^14].
 - b. (§ 17 b) Die Grundeigentümer, deren Liegenschaften durch den Bau oder die Verbesserung einer Strasse oder eines Platzes eine Wertvermehrung erfahren, leisten dem baupflichtigen Gemeinwesen Beiträge an die Kosten. Bei Strassenverbreiterungen, die vorwiegend mit Rücksicht auf den durchgehenden Verkehr erfolgen, sind Beiträge nur für Liegenschaften zu leisten, bei denen die veränderten Verkehrsverhältnisse die Wertvermehrung bewirken.
 - c. (§ 17 c) Der Beitrag des einzelnen Grundeigentümers soll sich auf die Hälfte der Wertvermehrung seiner Liegenschaft belaufen, doch darf die Summe aller Beiträge drei Viertel der vollen Kosten mit Einschluss des Landerwerbs nach Abzug allfälliger Bundes- und Staatsbeiträge nicht übersteigen.
-- d. (§ 17 d) Die Eigentümer der an Strassen und Plätze anstossenden Liegenschaften, die in bebauten oder in baulicher Entwicklung befindlichen Gebieten liegen, haben an die Kosten der erstmaligen Erstellung von Trottoiren angemessene Beiträge zu leisten. Die Summe der Anstösserbeiträge darf die Hälfte der vollen Kosten mit Einschluss des Landerwerbs, jedoch nach Abzug allfälliger Bundes- und Staatsbeiträge, nicht übersteigen. Wo nur ein Trottoir erstellt wird, dürfen die Eigentümer der gegenüberliegenden Grundstücke höchstens mit einem Drittel der Summe der Anstösserbeiträge belastet werden. Wird später auch das gegenüberliegende Trottoir erstellt, sind die Beiträge entsprechend der Aufteilung beim Bau des ersten Trottoirs auf die beidseitigen Anstösser zu verlegen. Bei Trottoirbauten, die vorwiegend mit Rücksicht auf den durchgehenden Verkehr erfolgen, sind Beiträge nur für Liegenschaften zu leisten, bei denen die veränderten Verkehrsverhältnisse die Wertvermehrung bewirken. Der Regierungsrat regelt durch Verordnung die Beiträge für Trottoire, welche der Staat anlegt[^27] oder an welche er den Gemeinden Beiträge leistet. Im Übrigen regeln die Gemeinden die Beiträge durch Verordnungen, die der Genehmigung durch den Regierungsrat bedürfen.
+- d. (§ 17 d) Die Eigentümer der an Strassen und Plätze anstossenden Liegenschaften, die in bebauten oder in baulicher Entwicklung befindlichen Gebieten liegen, haben an die Kosten der erstmaligen Erstellung von Trottoiren angemessene Beiträge zu leisten. Die Summe der Anstösserbeiträge darf die Hälfte der vollen Kosten mit Einschluss des Landerwerbs, jedoch nach Abzug allfälliger Bundes- und Staatsbeiträge, nicht übersteigen. Wo nur ein Trottoir erstellt wird, dürfen die Eigentümer der gegenüberliegenden Grundstücke höchstens mit einem Drittel der Summe der Anstösserbeiträge belastet werden. Wird später auch das gegenüberliegende Trottoir erstellt, sind die Beiträge entsprechend der Aufteilung beim Bau des ersten Trottoirs auf die beidseitigen Anstösser zu verlegen. Bei Trottoirbauten, die vorwiegend mit Rücksicht auf den durchgehenden Verkehr erfolgen, sind Beiträge nur für Liegenschaften zu leisten, bei denen die veränderten Verkehrsverhältnisse die Wertvermehrung bewirken. Der Regierungsrat regelt durch Verordnung die Beiträge für Trottoire, welche der Staat anlegt[^28] oder an welche er den Gemeinden Beiträge leistet. Im Übrigen regeln die Gemeinden die Beiträge durch Verordnungen, die der Genehmigung durch den Regierungsrat bedürfen.
 - e. (§ 17 e) Die Strassen- und Trottoirbeiträge sind in dem für den Bezug von Mehrwertbeiträgen gemäss der kantonalen Enteignungsgesetzgebung[^14] vorgeschriebenen Verfahren zu erheben. Hat der Grundeigentümer für den Strassen- und Trottoirbau Rechte abzutreten, wird die vom baupflichtigen Gemeinwesen zu leistende Abtretungsentschädigung mit dem Mehrwertbeitrag verrechnet. Schuldner des Beitrags bleibt, wer im Zeitpunkt der Vollendung der Anlage Eigentümer des Grundstücks ist, für welches die Beitragspflicht besteht.
 - f. (§ 17 f) Die Beiträge sind, soweit sie nicht verrechnet werden, in der Regel innert sechs Monaten seit der rechtskräftigen Feststellung von Bestand und Umfang der Beitragspflicht und der allfälligen Abtretungsentschädigung für das betreffende Grundstück, frühestens jedoch sechs Monate nach der Bauvollendung, zu bezahlen. Die Zahlungsfrist kann ausnahmsweise, wenn die Verhältnisse des Beitragspflichtigen es rechtfertigen, bis auf fünf Jahre erstreckt werden. Die Beitragssumme ist in diesem Fall vom Zeitpunkt des Ablaufs der ordentlichen Zahlungsfrist an zum Zinsfuss der Zürcher Kantonalbank für erste Hypotheken zu verzinsen. Fallen die Gründe für die Erstreckung der Zahlungsfrist dahin, wird die Stundung widerrufen.
 - g. (§ 17 g) Bedarf es besonderer Massnahmen, um aus der durch den Bau oder die Verbesserung einer Strasse oder eines Platzes für ein Grundstück entstandenen Wertvermehrung Nutzen zu ziehen, ist auf begründetes Gesuch des Grundeigentümers hin von der Geltendmachung der Beitragsforderung vorläufig abzusehen. Bleibt die Wertvermehrung während 15 Jahren ungenützt, erlischt die Zahlungspflicht. Wird ein Grundstück vor Ablauf von 15 Jahren wirtschaftlich vermehrt ausgenützt, wird der Beitrag im Zeitpunkt der vermehrten Ausnützung, im Falle der Überbauung der Liegenschaft mit der Eindeckung des Gebäudes, zur Zahlung fällig. Wird die Liegenschaft parzelliert, verfällt der Beitrag anteilmässig für die überbauten oder zur Überbauung veräusserten Parzellen. Bei Handänderungen ohne Realisierung der Wertvermehrung geht die Zahlungspflicht auf den Erwerber über.
 - h. (§ 17 h) Über Gesuche um Erstreckung der Zahlungsfrist, deren Widerruf sowie um vorläufigen Verzicht auf die Geltendmachung der Beitragsforderung und deren nachträgliche Geltendmachung entscheidet die Baudirektion oder bei Bauten der Gemeinden die zuständige Gemeindebehörde.
-- i. (§ 17 i) Für die nicht verrechneten Beitragsforderungen besteht am betreffenden Grundstück zugunsten der beitragsberechtigten Gemeinwesen ein gesetzliches Pfandrecht gemäss § 194 lit. f des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^28].
+- i. (§ 17 i) Für die nicht verrechneten Beitragsforderungen besteht am betreffenden Grundstück zugunsten der beitragsberechtigten Gemeinwesen ein gesetzliches Pfandrecht gemäss § 194 lit. f des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^29].
 - k. (§ 17 k) Das Gemeinwesen kann innert 60 Tagen, nachdem der letzte Entscheid über die Abtretungsentschädigung und die Beiträge in Rechtskraft erwachsen ist, auf die Ausführung des Unternehmens oder auf die Abtretung im einzelnen Fall verzichten, sofern nicht die sofortige Abtretung von Rechten gemäss der kantonalen Enteignungsgesetzgebung[^14] erfolgt ist. Das Gemeinwesen hat dem Grundeigentümer den aus einem Verzicht entstehenden Schaden zu ersetzen. Der Ersatzanspruch ist bei der Schätzungskommission oder, wenn ein Weiterzug erfolgt ist, unmittelbar bei der obern Instanz geltend zu machen; er verjährt zwölf Monate nach der Verzichterklärung.
 - l. (§ 17 l) Der Grundeigentümer kann sich der Bezahlung des von ihm verlangten Beitrags dadurch entziehen, dass er dem Gemeinwesen die Liegenschaft, für welche er beitragspflichtig erklärt worden ist, bis spätestens 60 Tage nach der Rechtskraft des Entscheids anbietet. In diesem Fall hat das Gemeinwesen, wenn es nicht gemäss § 17 k auf die Ausführung des Projekts verzichtet, den bisherigen Wert der Liegenschaft ohne Rücksicht auf die entstehende Wertvermehrung zu vergüten. Können sich Gemeinwesen und Grundeigentümer über den Wert der Liegenschaft nicht einigen, entscheidet auf Begehren des Grundeigentümers die Schätzungskommission; ist ein Weiterzug erfolgt, ist die Klage unmittelbar bei der obern Instanz anzubringen.
 
-###### § 63[^26]
+###### § 63[^27]
 
 ###### § 64 Änderung bisherigen Rechts
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911: . . .[^29]
-- b. das Einführungsgesetz zum Nationalstrassengesetz vom 24. März 1963: . . .[^29]
-- c. das Gesetz über die Verkehrsabgaben und den Vollzug des Strassenverkehrsrechts des Bundes (Verkehrsabgabengesetz) vom 11. September 1966: . . .[^29]
+- a. das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911: . . .[^30]
+- b. das Einführungsgesetz zum Nationalstrassengesetz vom 24. März 1963: . . .[^30]
+- c. das Gesetz über die Verkehrsabgaben und den Vollzug des Strassenverkehrsrechts des Bundes (Verkehrsabgabengesetz) vom 11. September 1966: . . .[^30]
 
 ###### § 65 Aufhebung bisherigen Rechts
 
@@ -500,7 +506,7 @@ Das Gesetz betreffend das Strassenwesen vom 20. August 1893 wird aufgehoben.
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^30].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^31].
 
 # Übergangsbestimmung zur Änderung vom 28. Oktober 2013
 
@@ -535,18 +541,19 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^19]: Eingefügt durch G vom 25. November 2013 (OS 71, 98; ABl 2012-11-30). In Kraft seit 1. April 2016.
 [^20]: Aufgehoben durch Urteil des Bundesgerichts vom 4. November 2015 (1C_157/ 2014).
 [^21]: Eingefügt durch G vom 18. Juni 2018 (OS 74, 73; ABl 2017-12-22). In Kraft seit 1. Februar 2019.
-[^22]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
-[^23]: Aufgehoben durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
-[^24]: Eingefügt durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
-[^25]: Fassung gemäss G vom 1. April 1990 (OS 51, 101). In Kraft seit 1. Januar 1991 (OS 51, 200).
-[^26]: Aufgehoben durch G vom 1. April 1990 (OS 51, 101). In Kraft seit 1. Januar 1991 (OS 51, 200).
-[^27]: Gemäss Ziffer III des RRB über die Inkraftsetzung des Strassengesetzes (OS 48, 618) sind die von den Grundeigentümern zu leistenden Anstösserbeiträge an die Kosten der erstmaligen Erstellung von Trottoiren an Staatsstrassen in bebauten oder in baulicher Entwicklung befindlichen Gebieten auf 25% der gesamten Kosten einschliesslich Landerwerb festgesetzt.
-[^28]: LS 230.
-[^29]: Text siehe OS 48, 273.
-[^30]: In Kraft seit 1. Januar 1983 (OS 48, 618).
-[^31]: LS 131.1.
-[^32]: LS 175.2.
-[^33]: LS 331.
-[^34]: Eingefügt durch G vom 28. September 1986 (OS 49, 807). In Kraft seit 1. Dezember 1986 (OS 49, 809).
-[^35]: Fassung gemäss G vom 28. September 1986 (OS 49, 807). In Kraft seit 1. Dezember 1986 (OS 49, 809).
-[^36]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^22]: Eingefügt durch G vom 18. November 2019 (OS 77, 232; ABl 2018-12-07). In Kraft seit 1. Juni 2022.
+[^23]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^24]: Aufgehoben durch Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^25]: Eingefügt durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
+[^26]: Fassung gemäss G vom 1. April 1990 (OS 51, 101). In Kraft seit 1. Januar 1991 (OS 51, 200).
+[^27]: Aufgehoben durch G vom 1. April 1990 (OS 51, 101). In Kraft seit 1. Januar 1991 (OS 51, 200).
+[^28]: Gemäss Ziffer III des RRB über die Inkraftsetzung des Strassengesetzes (OS 48, 618) sind die von den Grundeigentümern zu leistenden Anstösserbeiträge an die Kosten der erstmaligen Erstellung von Trottoiren an Staatsstrassen in bebauten oder in baulicher Entwicklung befindlichen Gebieten auf 25% der gesamten Kosten einschliesslich Landerwerb festgesetzt.
+[^29]: LS 230.
+[^30]: Text siehe OS 48, 273.
+[^31]: In Kraft seit 1. Januar 1983 (OS 48, 618).
+[^32]: LS 131.1.
+[^33]: LS 175.2.
+[^34]: LS 331.
+[^35]: Eingefügt durch G vom 28. September 1986 (OS 49, 807). In Kraft seit 1. Dezember 1986 (OS 49, 809).
+[^36]: Fassung gemäss G vom 28. September 1986 (OS 49, 807). In Kraft seit 1. Dezember 1986 (OS 49, 809).
+[^37]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
