@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "132.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211951/de"
+version: "2022-06-01"
+source: "https://www.lexfind.ch/tolv/218997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23030"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Steuerzahlenden mit der absoluten Steuerkraft der jeweiligen Gruppe
 multipliziert; die Summe dieser Produkte wird durch die Summe der
 absoluten Steuerkraft der Gruppen geteilt. Massgebend ist die Formel 7 im Anhang zu dieser Verordnung.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 1
 
@@ -134,7 +134,7 @@ wirken.
 § 13. 1 Das ARE ermittelt die Fläche der Gemeinden (Gemeinde- ARE an Statisgebiet) und das Neigungsgebiet der Gemeinden gemäss §§ 24 und 25. tisches Amt
 2 Das ARE meldet die entsprechenden Werte bis 31. März dem Statistischen Amt.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 3
 
@@ -219,7 +219,7 @@ Schüler gemäss § 14 Abs. 1 lit. o.
 mittelfrist die Ausgleichsfaktoren gemäss § 16 Abs. 1 umgehend elektronisch auf seiner Website. Es gibt an, welche der Ausgleichsfaktoren
 strittig sind.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 5
 
@@ -303,7 +303,7 @@ des Bundesamtes für Landestopografie swisstopo unter Anwendung des
 geglätteten 25-Meter-Rasters.
 3 Massgebend ist die Formel 13 im Anhang zu dieser Verordnung.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 7
 
@@ -388,7 +388,7 @@ Beitrags
 3 Die endgültige Festlegung des Beitrags erfolgt bis spätestens Ende
 Oktober des Nachjahres.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 9
 
@@ -485,7 +485,7 @@ Vorjahres dem Gemeindeamt ein. Sie legen die Budgetentwürfe und Festlegung des
 Vorjahresrechnungen von politischer Gemeinde und Schulgemeinden Beitrags
 mit allen weiteren zur Prüfung erforderlichen Unterlagen bei.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 11
 
@@ -522,12 +522,7 @@ der Gemeinde
 § 42. Bei einer Kürzung des Beitrags erfolgt die Rückzahlung der
 Gemeinde 30 Tage nach Eintritt der Rechtskraft der entsprechenden
 Verfügung.
-
-Beitrag
-Strassenfonds
-
-§ 43. Der Beitrag gemäss § 29 des Strassengesetzes vom 27. September 19817 in den geografisch-topografischen Sonderlastenausgleich
-entspricht 3% der jährlichen Einlagen in den Strassenfonds.
+§ 43.13
 
 B. Übrige Bestimmungen
 Berechnung
@@ -551,15 +546,14 @@ die Ausgleichsfaktoren bekannt oder in Rechtskraft erwachsen sind.
 Zwischenbericht
 
 § 46. 1 Die Direktion erstellt über die ersten beiden Jahre des Vollzugs des Finanzausgleichsgesetzes einen Zwischenbericht.
-
+2 Der Bericht enthält Angaben über die Höhe der Ausgleichsbeiträge, die Entwicklung der Gemeindesteuerfüsse und der Steuerkraft
+der letzten vier Jahre.
 12
 
 Finanzausgleichsverordnung (FAV)
 
 132.11
 
-2 Der Bericht enthält Angaben über die Höhe der Ausgleichsbeiträge, die Entwicklung der Gemeindesteuerfüsse und der Steuerkraft
-der letzten vier Jahre.
 3 Der Bericht enthält insbesondere Angaben über die Gruppen von
 Gemeinden mit folgenden Einwohnerzahlen:
 a. unter 2000 Einwohnerinnen und Einwohner,
@@ -585,9 +579,11 @@ Kraft seit 1. August 2017.
 Kraft seit 1. Januar 2019.
 12 Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 653; ABl 2021-10-29). In
 Kraft seit 1. Januar 2022.
+13 Aufgehoben durch RRB vom 9. März 2022 (OS 77, 237; ABl 2022-03-25). In
+Kraft seit 1. Juni 2022.
 2
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 13
 
@@ -685,7 +681,7 @@ Ei;t–2
 SKAi;t–2
 SKRi;t–2
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 = SKAi;t–2 / Ei;t–2
 
@@ -758,7 +754,7 @@ Ni,35+;t–2
 
 Si;t–2
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 = (Ni,35+,i,t–2 / ARi;t–2)
 
