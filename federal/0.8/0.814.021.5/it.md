@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 15 ottobre 2016"
 lang: "it"
-version: "2022-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20220131/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20220131-it-xml-1.xml"
+version: "2022-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20220602/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20220602-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Emendamento al Protocollo di Montreal<br>sulle sostanze che impoveriscono lo str
 
 Adottato dalla 28<sup>a</sup> riunione delle Parti a Kigali il 15 ottobre 2016<br>Ratificato con strumento depositato dalla Svizzera il 7 novembre 2018<br>Entrato in vigore per la Svizzera il 1° gennaio 2019
 
-(Stato 31 gennaio 2022)
+(Stato 2 giugno 2022)
 
 Traduzione
 
@@ -317,7 +317,7 @@ Ogni Parte può, in qualsiasi momento prima che il presente emendamento entri in
 
 (Seguono le firme)
 
-Campo d’applicazione il 31 gennaio 2022
+Campo d’applicazione il 2 giugno 2022
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -380,6 +380,8 @@ Campo d’applicazione il 31 gennaio 2022
 | Irlanda | 12 marzo | 2018 | 1° gennaio | 2019 |
 | Islanda | 25 gennaio | 2021 | 25 aprile | 2021 |
 | Isole Marshall | 15 maggio | 2017 | 1° gennaio | 2019 |
+| Isole Salomone | 23 maggio | 2022 | 21 agosto | 2022 |
+| Italia | 25 maggio | 2022 | 23 agosto | 2022 |
 | Kirghizistan | 8 settembre | 2020 | 7 dicembre | 2020 |
 | Kiribati | 26 ottobre | 2018 | 1° gennaio | 2019 |
 | Laos | 16 novembre | 2017 | 1° gennaio | 2019 |
@@ -395,6 +397,7 @@ Campo d’applicazione il 31 gennaio 2022
 | Malaysia | 21 ottobre | 2020 | 19 gennaio | 2021 |
 | Maldive | 13 novembre | 2017 | 1° gennaio | 2019 |
 | Mali | 31 marzo | 2017 | 1° gennaio | 2019 |
+| Marocco | 22 aprile | 2022 | 21 luglio | 2022 |
 | Maurizio | 1° ottobre | 2019 | 30 dicembre | 2019 |
 | Messico | 25 settembre | 2018 | 1° gennaio | 2019 |
 | Micronesia | 12 maggio | 2017 | 1° gennaio | 2019 |
@@ -430,6 +433,7 @@ Campo d’applicazione il 31 gennaio 2022
 | Senegal | 31 agosto | 2018 | 1° gennaio | 2019 |
 | Serbia | 8 ottobre | 2021 | 6 gennaio | 2022 |
 | Sierra Leone | 15 giugno | 2020 | 13 settembre | 2020 |
+| Singapore | 1° giugno | 2022 | 30 agosto | 2022 |
 | Siria | 5 aprile | 2021 | 4 luglio | 2021 |
 | Slovacchia | 16 novembre | 2017 | 1° gennaio | 2019 |
 | Slovenia | 7 dicembre | 2018 | 1° gennaio | 2019 |
@@ -437,6 +441,7 @@ Campo d’applicazione il 31 gennaio 2022
 | Sudafrica | 1° agosto | 2019 | 30 ottobre | 2019 |
 | Svezia | 17 novembre | 2017 | 1° gennaio | 2019 |
 | Svizzera | 7 novembre | 2018 | 1° gennaio | 2019 |
+| Tanzania | 25 marzo | 2022 | 23 giugno | 2022 |
 | Togo | 8 marzo | 2018 | 1° gennaio | 2019 |
 | Tonga | 17 settembre | 2018 | 1° gennaio | 2019 |
 | Trinidad e Tobago | 17 novembre | 2017 | 1° gennaio | 2019 |
