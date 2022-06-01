@@ -3,844 +3,1434 @@ jurisdiction: "NW"
 number: "653.111"
 title: "Reglement über Bau und Betrieb der nicht eidgenössisch konzessionierten Seilbahnen und Skilifte"
 lang: "de"
-version: "1972-11-27"
-source: "https://www.lexfind.ch/tolv/64784/de"
+version: "2022-06-02"
+source: "https://www.lexfind.ch/tolv/250332/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12482"
 format: "pdf"
 ---
 
-653.111 Reglement über Bau und Betrieb der nicht eidgenössisch konzessionierten
-Seilbahnen und Skilifte
-vom 18. Oktober 1954 1
-In Ausführung von Art. 9 Absatz 3 Ziff. 1 des Konkordates vom 15. Oktober 1951 über die nicht eidgenössisch
-konzessionierten Luftseilbahnen und Skilifte erlässt die Konferenz folgendes Reglement:
+653.111
+Reglement
+über Bau und Betrieb der nicht eidgenössisch
+konzessionierten Seilbahnen und Skilifte
+(Reglement IKSS)
+vom 2. Juni 2022 (Stand 2. Juni 2022)
+
 I.
-
-BEWILLIGUNGSVERFAHREN
-
+Teil I: Allgemeine Bestimmungen
 Art. 1
 
-Gesuch für die Baubewilligung
+Zweck und Gegenstand
 
-1 Die Baubewilligung wird nur auf schriftliches Gesuch hin erteilt. Dieses ist in genügender Anzahl, datiert und vom
-Gesuchsteller unterschrieben der zuständigen kantonalen Behörde einzureichen. Dem Gesuch sind beizulegen:
+Mit dem Reglement werden Vorschriften für den Bau und Betrieb der
+unter das Konkordat fallenden Anlagen erlassen sowie die Ausbildungsanforderungen an technische Leiter und Leiterinnen festgelegt.
+1
 
-a)
+Unter Anwendung von Art. 4 Abs. 4 der Seilbahnverordnung (SebV)
+werden ergänzende und abweichende Bestimmungen erlassen.
+2
 
-Beschreibung der Anlage mit technischem Bericht;
-
-b)
-
-Kostenvoranschlag, Finanzierungsplan und Rentabilitätsberechnung;
-
-c)
-
-Übersichtsplan (Landeskarte der Schweiz 1:25 000 oder 1:50 000) mit eingezeichnetem Trassee der
-Transportanlage sowie ein Längenprofil im Massstab 1:1000 oder 1:500 in siebenfacher Ausfertigung;
-
-d)
-
-Skizzen von Wagen, Antrieb und Zwischenstützen.
-
-2 Weitere Unterlagen, sämtliche Details und Ausführungspläne sowie Berechnungen sind auf Verlangen der
-zuständigen Behörde jederzeit nachzuliefern.
-
-Art. 2
-
-Auflage- und Einspracheverfahren
-
-1 In denjenigen Kantonen, in welchen Auflage- und Einspracheverfahren nicht geregelt sind, finden die
-Bestimmungen der folgenden Absätze Anwendung.
-2 Das Gesuch ist in den Gemeinden, auf deren Gebiet die Anlage errichtet und betrieben werden soll, unter Beilage
-der Pläne während 14 Tagen zur öffentlichen Einsicht aufzulegen. Diese Auflegung ist im Amtsblatt zu veröffentlichen.
-Einsprachen gegen das Projekt sind innert 4 Wochen seit Beginn der Auflagefrist bei der im Amtsblatt bezeichneten
-Behörde anzubringen.
+Das Reglement legt zudem die Verfahrensschritte und Prozesse für
+die Zusammenarbeit der Kontrollstelle IKSS mit den kantonalen Aufsichtsbehörden sowie den Anlagebetreibern fest.
 3
 
-Die Einsprachen werden endgültig von der zuständigen kantonalen Behörde erledigt.
+Art. 2
+1
+
+Begriffe
+
+Allgemeine Begriffe sind in Art. 3 SebV definiert.
+
+Weitere für das IKSS relevante Begriffe:
+a)
+Förderbänder sind Transportanlagen, welche im Gelände für die
+Beförderung von Personen eingesetzt werden.
+b)
+Die Baubewilligung ist die baurechtliche Bewilligung nach kantonalem Recht.
+c)
+Als Aufsichtsbehörde gilt die von den Kantonen für die Behandlung der Geschäfte betreffend die Anlagen dieses Reglements
+bezeichnete Behörde.
+d)
+Die technische Genehmigung ist die Zustimmung der Kontrollstelle zum technischen Dossier einer Anlage.
+e)
+Die Betriebsbewilligung ist die Zustimmung der kantonalen Aufsichtsbehörde zum Betrieb der Anlage.
+2
+
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+653.111
+f)
+g)
+
+Im Betriebskonzept wird durch den Anlagebetreiber die Organisation des Betriebs einer Anlage festgelegt.
+Mit den Betriebs- und Instandhaltungsvorschriften legt der Anlagebetreiber verbindlich fest, welche Vorgaben einzuhalten sind,
+um die Sicherheit beim Betrieb und bei der Instandhaltung der
+Anlage jederzeit zu gewährleisten.
+
+Die Gewerbsmässigkeit ist in Art. 3 Abs. 2 der Seilbahnverordnung
+(SebV) bzw. Art. 2 Abs. 1 Bst. b des Personenbeförderungsgesetzes
+(PBG) definiert.
+3
 
 Art. 3
 
-Erstellerfirmen
+Geltungsbereich (Anlagesystematik)
 
-Luftseilbahnen mit Personenbeförderung und Skilifte dürfen nur von solchen Firmen erstellt werden, die für fachgemässe
-Projektierung und Ausführung volle Gewähr bieten.
-Art. 4
-1
-
-Baubeginn
-
-Mit dem Bau der Anlagen darf erst begonnen werden, wenn die kantonale Baubewilligung erteilt ist.
-
-2 Diese setzt die Genehmigung der Baupläne voraus sowie den Nachweis, dass die wichtigsten Anlageteile den
-vorgeschriebenen Sicherheiten entsprechen und dass die erforderlichen Durchleitungsrechte erteilt wurden.
-
-Art. 5
-1
-
-Betriebsbeginn
-
-Die Anlage darf erst in Betrieb genommen werden, wenn der zuständige Kanton die Betriebsbewilligung erteilt hat.
-
-2 Diese setzt einen Bericht der technischen Kontrollstelle über die Betriebsbereitschaft der Anlage und den vom
-Betriebsinhaber zu erbringenden Nachweis über den Abschluss einer Versicherung gemäss
-Art. 40 voraus.
-
-Art. 5b is
-
-Beseitigung stillstehender Anlagen
-
-Wird eine Anlage stillgelegt oder wird sie während drei aufeinanderfolgender Jahre nicht betrieben und der Betrieb, trotz
-Mahnung, innerhalb einer festgelegten Frist nicht aufgenommen, so ist die Anlage auf Kosten des letzten
-Bewilligungsnehmers zu beseitigen.
-Art. 6
-
-Allgemeine Bauvorschriften
-
-Für die baulichen Anlagen gelten die einschlägigen Vorschriften des Bundes 2 und der Kantone, sofern im
-folgenden nichts anderes bestimmt ist.
-1
-
-2
-
-Wird für die Anlage eine Bundessubvention verlangt, so finden die besonderen Erlasse des Bundes 3 Anwendung.
-
-II.
-
-BAUTECHNISCHE VORSCHRIFTEN FÜR LUFTSEILBAHNEN
-
-Art. 7
-
-Bauarten
-
-Als Luftseilbahnen gelten Zweiseilbahnen mit Trag- und Zugseil oder Einseilbahnen, bei welchen das Tragseil zugleich
-Zugseil (sog. Förderseil) ist.
-Art. 8
-
-Überfahrungen
-
-1 Bewohnte Gebäude, öffentliche Plätze und Strassen sind durch die Anlagen wenn irgend möglich nicht zu
-überfahren; andernfalls müssen geeignete Schutzvorrichtungen angebracht werden.
-2 Beim Kreuzen oder Parallelführen mit Stark- und Schwachstromleitungen sind die einschlägigen gesetzlichen
-Vorschriften des Bundes zu beachten 4 .
-
-Art. 9
-
-Drahtseile
-Allgemeines
-
-Für die Drahtseile sind die einschlägigen Vorschriften des Bundes massgebend 5 , sofern im folgenden nichts
-anderes bestimmt ist.
-1
-
-2
-
-Verankerungen und Verbindungen müssen jederzeit kontrollierbar sein.
-
-3 Die Seile sind durch Vergusskopf oder profilierte Klemmbacken zu befestigen. Die Verwendung von sogenannten
-Backenzähnen ist nicht gestattet.
-4
-
-Die Seilanlagen sind gegen Blitzschlag zu erden 6 .
-
-Art. 10
-
-Tragseile
-
-1 Als Tragseile werden nur verschlossene Spiral- und Litzenseile mit Stahlseele zugelassen. Sie sollen in der Regel
-aus einem Stück bestehen und weder Muffen noch Spleissungen aufweisen.
-2 Die grösste im normalen Betrieb auftretende Radlast des Wagens darf zahlenmässig an keiner Stelle der Fahrbahn
-grösser sein als 1/50 der dortigen Seilspannung. Es muss die Möglichkeit bestehen, die Auflagestelle der Tragseile auf
-den Stützen durch Längsverschiebung zu wechseln.
-3 Die Tragseile sollen wenn möglich mit Spanngewichten versehen sein. Sie können direkt mit ihnen verbunden
-werden, sofern sie über Tragschuhe oder Rollenbatterien geführt werden, deren Krümmungsradius wenigstens 300mal
-grösser als der Seildurchmesser sein muss. Werden Abspannscheiben verwendet, so sind besonders biegsame
-Spannseile oder Gelenkketten einzuschalten.
-4
-
-Sind die Tragseile fest verankert, so soll deren Spannung verändert werden können.
-
-Art. 11
-
-Zug- und Gegenseile
-
-1 Für die Zug- und Gegenseile sind in der Regel Litzenseile mit Faserseele zu verwenden. Sie sollen aus einem
-Stück bestehen. Spleissungen jeder Art dürfen nur mit ausdrücklicher Zustimmung der zuständigen kantonalen Behörde
-vorgenommen werden.
-2
-
-Gegenseile sind mit Spanngewichten zu versehen.
-
-Art. 12
-
-Förderseile
-
-Als Förderseile sind Litzenseile mit Faserseele zulässig.
-Art. 13
-
-Festigkeit
-
-1 Der Nachweis der erforderlichen Festigkeitseigenschaften der Drahtseile ist durch Untersuchungen an der
-eidgenössischen Materialprüfungs- und Versuchsanstalt (EMPA) in Zürich, der Materialprüfungsanstalt der Universität
-Lausanne oder durch Werkatteste zu erbringen.
-2 Die Untersuchung erstreckt sich auf eine Zerreissprobe mit ganzem Seil und Zerreiss- und Umschlag-Biegeproben
-mit allen Drähten einer Litze oder mit mindestens 1/6 der Drahtzahl des Seiles.
-
-Art. 14
-
-Seilführung
-
-1 Der Durchmesser der Trieb-, Umlenk- und Ablenkscheiben soll mindestens 800mal grösser als der Durchmesser
-des dicksten Drahtes und zugleich mindestens 80mal grösser als der Seildurchmesser sein.
-2
-
-Bei Kreuzschlagseilen sind diese Werte auf 1000 bzw. auf 100 zu erhöhen.
-
-Art. 15
-
-Tragrollen
-
-1
-
-Die Auflagerlast des Zug- und Gegenseiles darf je Tragrolle rechnerisch höchstens 200 kg betragen.
-
-2
-
-In der Regel soll der Durchmesser der Tragrollen 15mal grösser sein als der Zugseildurchmesser.
-
-3
-
-Rollenbatterien sind so anzuordnen, dass alle Rollen gleichmässig belastet werden.
-
-Art. 16
-
-Zwischenstützen
-
-1 Zwischenstützen sind aus Eisen, Holz oder sonst geeignetem Material zu erstellen und müssen mindestens eine
-3,5fache Sicherheit aufweisen, unter Berücksichtigung aller möglichen Einflüsse, wie Wind, Schnee usw. Bei
-Verwendung von Rundholz ist dieses zu entrinden. Eiserne Stützen sind in gemauerten oder betonierten Sockeln oder in
-Felsboden zu verankern.
-2 Die Höhe der Stützen ist so zu wählen, dass sich das Tragseil auch dann nicht abhebt, wenn die Seilspannung um
-30% über der normalen Betriebsspannung liegt. Ist dies nicht möglich, so ist das Seil durch Niederhaltevorrichtung, die
-seine Längsbewegungen nicht hemmt, zu sichern.
-3 Der Auflagerschuh muss derart ausgebildet sein, dass ein seitliches Herausfallen des Seiles ausgeschlossen ist.
-Sein Krümmungsradius soll wenigstens 300mal grösser als der Seildurchmesser sein.
-4
-
-Die Stützen müssen zur Vornahme der Kontrolle besteigbar sein. Sie sind fortlaufend zu numerieren.
-
-Art. 17
-
-Lichtraumprofil
-
-1 Bei Pendelbetrieb (ein Wagen fährt bergwärts, ein zweiter gleichzeitig talwärts) muss der Abstand der Tragseile an
-der Kreuzungsstelle der Wagen so gross sein, dass zwischen den um 15 Grad nach innen pendelnden Wagen, unter
-Berücksichtigung eventuell vorstehender Lasten, ein Mindestabstand von 50 cm verbleibt. Bei Spannweiten von über
-300 m, in der Luftlinie gemessen, ist dieser Abstand um mindestens 20 cm für je 100 m Mehrlänge zu vergrössern.
-2 Bei einspurigen Bahnen mit endlosem Zugseil muss der horizontale Abstand zwischen dem um 15 Grad
-auspendelnden Wagen, unter Berücksichtigung eventuell vorstehender Lasten, und dem gegenseitigen Zugseil bei
-Spannweiten bis zu 300 m mindestens 1 m betragen, bei grösseren Spannweiten für je 100 m Mehrlänge mindestens 20
-cm mehr. Diese Vorschrift gilt auch für Anlagen mit zwei Fahrbahnen für die Spannweiten ausserhalb der
-Kreuzungsstelle.
-3 Die Bauart der Stützen muss ein seitliches Auspendeln des Wagens, unter Berücksichtigung eventuell
-vorstehender Lasten, um je 15 Grad nach beiden Seiten zulassen, falls nicht Wagenführungen vorhanden sind.
-4 Zwischen dem überfahrenen Gelände, inbegriffen allfälligen Hindernissen wie Schnee, Bäume usw., und der
-Wagenunterkante oder den Seilen muss ausserhalb der Stationen auch im ungünstigsten Falle ein Abstand von 1,5 m
-vorhanden sein. An allen Stellen, wo dieser Abstand weniger als 5 m beträgt, muss das überfahrene Gelände auf eine
-das massgebende Lichtraumprofil um je 2 m übersteigende Breite durch eine Einzäunung gegen unbefugtes Betreten
-geschützt werden.
-
-Art. 18
-
-Wagen
-
-1 Das Wagengewicht soll möglichst gleichmässig auf alle Laufrollen verteilt sein. Diese dürfen nicht unter der
-Wirkung des Zug- oder Gegenseiles entlastet werden.
-2
-
-Das Laufwerk muss mit Sicherheitsbügeln versehen sein, damit der Wagen beim Entgleisen nicht abstürzt.
-
-3 Die Kantone können verlangen, dass die Wagen mit einer Fangbremse ausgerüstet werden, die bei Bruch des Zugoder Gegenseiles selbsttätig ausgelöst wird. Sie muss so kräftig gebaut sein, dass sie den Wagen unter allen
-Umständen aufzuhalten vermag.
-4 Der Transportbehälter muss stets lotrecht hängen. Er ist derart zu bemessen, dass nicht mehr als die bewilligte,
-höchstens aber die nach den Vorschriften des Bundes zulässige Zahl von Personen darin Platz finden kann.
-5 Die Türen müssen gegen zufälliges Öffnen gesichert sein. Bei offenen Behältern muss dafür gesorgt werden, dass
-die mitfahrenden Personen gegen das Herausfallen hinreichend gesichert sind und das Laufwerk nicht berühren können.
-6
-
-Die zulässige Personenzahl und die Gesamtbelastung müssen an gut sichtbarer Stelle angeschrieben werden.
-
-Art. 19
-
-Fahrgeschwindigkeit
-
-1 Die Fahrgeschwindigkeit darf höchstens 4 m/sec. betragen; bei Einseilbahnen und Übergewichtsbahnen darf sie 3
-m/sec. nicht überschreiten, sofern Stützen vorhanden sind.
-
-2
-
-Zur Vornahme der Seilkontrolle muss die Fahrgeschwindigkeit auf zirka 0,3 m/sec. herabgesetzt werden können.
-
-Art. 20
-1
-
-Antrieb
-
-In der Regel sollen die Luftseilbahnen motorischen Antrieb besitzen.
-
-2 Die im Verkehrsbereich liegenden gefährlichen Teile der Antriebs- und Umlenkstationen (wie Riemen,
-Riemenscheiben, Transmissionen, Zahnrad- und Kettengetriebe, Einlaufseiten von Drahtseilen usw.) sind durch
-Verschalungen oder Abschrankungen gegen zufällige Berührung zu sichern.
-3 Anlagen, die mit Übergewicht betrieben werden, sind nur zulässig, wo die Verhältnisse es gestatten. Sie müssen
-mit einer zuverlässigen Geschwindigkeitsregulierung ausgerüstet und mit einer Sicherheitseinrichtung versehen sein, die
-ein Überschreiten der zulässigen Höchstgeschwindigkeit von 3 m/sec. verunmöglicht.
-4 Der Antrieb muss zwei unabhängige Bremsen aufweisen, und zwar eine auf die Antriebsscheibe wirkende
-Handbremse und eine selbsttätige Bremse, die auf die Motor- oder Vorgelegewelle wirkt. Jede Bremse muss so kräftig
-gebaut sein, dass sie die Bahn unter allen Umständen rechtzeitig und sicher anzuhalten vermag. Die selbsttätige
-Bremse, die auch von Hand auslösbar sein soll, muss wirksam werden:
-
+Das Reglement bezieht sich auf folgende Anlagen:
 a)
-
-wenn die normale Fahrgeschwindigkeit um 20 % überschritten wird;
-
+Klasse A: Gestützt auf Art. 4 SebV
+1.
+Kleinseilbahnen: Luftseilbahnen; Standseilbahnen.
+2.
+Skilifte: Skilifte mit hoher Seilführung; Skilifte mit niederer
+Seilführung (Kleinskilifte).
+3.
+Andere Seilbahnen, insbesondere: Werkseilbahnen mit
+Personentransport (Luft- und Standseilbahnen); stationäre
+oder mobile schräg-geführte Schacht- und Rohrbefahrungsanlagen.
 b)
-
-bei Spannungsausfall und bei Überlastung;
-
+Klasse B: Gestützt auf das Konkordat
+1.
+Förderbänder (Einsatz analog Skilift).
+2.
+Bestehende mit Seil oder Kette angetriebene Schrägaufzüge, die weder der Aufzugsverordnung (AufzV; SR 930.112)
+noch der harmonisierten europäischen Norm SN EN-81-22
+entsprechen.
+3.
+Materialseilbahnen bei Gefährdung des öffentlichen Verkehrs oder öffentlicher Anlagen.
 c)
-
-wenn die Wagenendstellung überfahren wird.
-
-5 Beim Versagen des motorischen Antriebes sollen die Wagen von Hand weiterbefördert werden können, sofern
-nicht ein Reserveantrieb mit unabhängiger Kraftquelle vorhanden ist.
-6 Der Führerstand ist derart anzuordnen, dass der Maschinist eine möglichst grosse Ein- und Ausfahrtsstrecke
-überblicken und alle für den Betrieb nötigen Schaltbewegungen ausführen kann, ohne sich umwenden oder seinen
-Standort verlassen zu müssen. Zur Überwachung des Betriebes sind ein Geschwindigkeitsmesser und ein
-Wagenstandanzeiger anzubringen, ferner die für den Motor notwendigen Messinstrumente sowie Einfahrtssicherungen.
-7 Unbearbeitete Verzahnungen sind beim Antrieb nicht zulässig. Treib- und Umlenkscheiben sind mit Rillenkratzern
-zu versehen.
-
-Art. 21
-
-Berechnung
-
-Bei der Bemessung aller mit dem Betrieb in Verbindung stehenden Teile ist auf alle äusseren und inneren Einflüsse, wie
-Temperaturschwankungen, Wind, Schnee, Reibung, Bremskraft usw. Rücksicht zu nehmen.
-Art. 22
-
-Stationen
-
-1 Die Stationsgebäude sollen möglichst aus feuerfestem Baustoff errichtet werden. Holzbauten sind mit einem
-Brandschutz zu imprägnieren.
-2 Die Gebäude sollen wenn möglich und soweit notwendig Aufenthaltsräume für Personal und Reisende aufweisen.
-Die Stationsanlagen sind hinreichend zu beleuchten.
-
-Art. 23
-
-Telefon
-
-Die Stationen und Zwischenhaltestellen müssen telefonisch miteinander verbunden sein.
-III.
-
-BAUTECHNISCHE VORSCHRIFTEN FÜR SKILIFTE
-
-Art. 24
-
-Begriff
-
-Skilifte im Sinne des Konkordates und dieses Reglementes sind Einrichtungen, die mittels eines umlaufenden Seiles die
-auf Skiern stehenden Fahrgäste bergwärts schleppen. Sie werden nach Antriebsleistung in Kategorien eingeteilt:
-Kat. 1 Motorleistung bis
-
-9 PS
-
-Kat. 2 Motorleistung von
-
-10 - 29 PS
-
-Kat. 3 Motorleistung von
-
-30 - 59 PS
-
-Kat. 4 Motorleistung von
-
-60 - 119 PS
-
-Kat. 5 Motorleistung mehr als
-Art. 25
-
-Achse Fahrbahn
-
-120 PS
-
-1 Die Achse eines Skiliftes muss in der Regel gradlinig verlaufen. Unvermeidliche seitliche Seilablenkungen sind
-zweckmässig auszubilden und sind nur mit Bewilligung der Aufsichtsbehörde zulässig.
-2
-
-Die grösste Steigung am Seil und auf der Fahrbahn darf 90% nicht übersteigen.
-
-3 Steigungen über 70% müssen nach spätestens 3 Klemmendistanzen oder nach maximal 100 m effektiver
-Fahrbahnlänge durch eine flachere Partie unterbrochen werden. Gegengefälle sind nicht zulässig.
-4
-
-Die Fahrbahn muss so ausgebaut und unterhalten sein, dass keine nennenswerten Quergefälle auftreten.
-
-5 Bei Geschwindigkeiten ab 3 m/sec. muss der minimale Ausrundungsradius der Fahrbahn im Längenprofil 10 m
-betragen.
-6 Die Aufsichtsbehörde kann zulasten des Bauherrn eine Begutachtung durch das Eidg. Institut für Schnee- und
-Lawinenforschung verlangen.
-
-Art. 26
-
-Lichtraum
-
-1 Portal- und Zentralmasten, Hochbauten und andere feste Hindernisse müssen von der Seilachse im Bereich der
-Fahrgäste mindestens
-1,8 m entfernt sein. Lässt sich dieser Abstand nicht einhalten, so muss die Fahrbahn entsprechend ausbiegen. Der
-seitliche Abstand der Fahrbahnachse von der Seilachse darf in diesem Falle 0,8 m nicht übersteigen.
-2 Die Breite der Fahrbahn darf auf Dämmen und in Einschnitten 1,5 m, bei paarweisem Schleppen 2,5 m, nicht
-unterschreiten. Auf Brücken muss die Fahrbahn mindestens 2.0 m, bei paarweisem Schleppen 3,0 m breit sein.
-3 Brücken mit einer Fahrbahnhöhe von mehr als 2 m über Boden sind auf der ganzen Länge mit Leitwänden von 1 m
-Höhe abzuschranken.
-4 Die Neigung der Böschung von Fahrbahneinschnitten darf 1:1 nicht überschreiten, sonst muss entsprechend mehr
-Abstand vorhanden sein.
-5 Das Förderseil muss so hoch geführt werden, dass die eingezogenen Schlepporgane mindestens 2 m über der
-höchsten Schneeoberfläche bleiben (mit Ausnahme des Startplatzes).
-
-Art. 27
+Klasse C:
+1.
+Bei Anlagen, die gemäss Personenbeförderungsgesetz
+(PBG; SR 745.1) und Verordnung über die Personenbeförderung (VPB; SR 745.11) eine kantonale Bewilligung zur
+Personenbeförderung erfordern und nicht der Klasse A
+oder B zugehören, kann die Bewilligungsbehörde verfügen,
+die Anlage unter die Aufsicht des Kantons und die Kontrolle
+durch die Kontrollstelle zu stellen. Dazu gehören: Schrägaufzüge mit Konformitätserklärung gemäss Aufzugsverordnung (AufzV; SR 930.112); Kleinbahnen; andere Bahnen.
 1
 
-Schlepporgane
-
-Die Schlepporgane haben einen zeitlichen Minimalabstand einzuhalten, er beträgt für die Kategorien
-
-1 und 2:
-
-5,0 sec. bei einfachem,
-
-10
-
-sec. bei paarweisem Schleppen
-
-3 bis 5:
-
-3,5 sec. bei einfachem
-
-7
-
-sec. bei paarweisem Schleppen
-
-Vorbehalten bleibt Art. 30
-2 Die Schleppgeschwindigkeit darf im Umlaufsystem 4 m/sec. nicht übersteigen. Geschwindigkeiten grösser als 2,8
-m/sec. sind nur zulässig, wenn ein stossfreies Anfahren gewährleistet ist und das Gelände es erlaubt.
-3 Die festen Klemmen sind so zu konstruieren, dass beim Festklemmen der wirkliche Widerstand gegen Gleiten bei
-einfachem Schleppen zwischen 150 und 300 kg, bei paarweisem Schleppen zwischen 300 und 500 kg liegt.
-4 Die Schlepporgane sind mit einem festen Anschlag zu versehen, welcher die Längspendelung talseitig auf
-höchstens 150% beschränkt.
-5
-
-Die festen Gehängeklemmen sind am Seil mindestens nach jeder Saison zu entfernen. Sie sind zu numerieren.
-
-6
-
-Ohne Abweisbügel ist im Bereich fester Anlageteile die Querpendelung der Gehänge mit ± 20% anzunehmen.
-
-7 Das Weiterschleppen des Fahrgastes nach einem Sturz, das Abheben vom Boden sowie körperliche Verletzungen
-beim Start, während der Fahrt und am Ziel müssen bei richtigem Verhalten der Benützer ausgeschlossen sein.
-
-Art. 28
-
-Seile und Seilverbindungen
-
-1 Als Förder- und Spannseile sind Stahl-Litzenseile in drallarmer Machart mit einer Faserstoff- oder einer Eisenseele
-zu verwenden. Hanfseile sind nur für Anlagen der Kat. 1 zulässig.
 2
 
-Die wirkliche Bruchlast der Förderseile muss in neuem Zustand mindestens 4,5mal und diejenige der Spannseile
-
-5,0mal so gross sein wie die in normalem Betrieb auftretende grösste Zugkraft. Die Seile müssen ganz oder teilweise
-abgelegt werden, wenn der tragende Seilquerschnitt infolge von Drahtbrüchen sowie Abnützung oder Verrostung
-innerhalb einer Länge von 40mal Seildurchmesser um 15% für Förderseile und um 10% für Spannseile abgenommen
-hat.
-3 Der Nachweis der erforderlichen Festigkeitseigenschaften ist in der Regel durch einen Attest der Lieferfirma zu
-erbringen.
-4 Als Seilverbindungen sind nur Spleissungen zulässig, welche durch zuverlässiges Fachpersonal auszuführen sind.
-Die Länge einer Spleissstelle muss mindestens dem 1200fachen Seildurchmesser entsprechen. Für Förderseile der Kat.
-1 und 2 können auch einfachere Seilverbindungen angewendet werden. Einfache Bügelklemmen sind jedoch nicht
-zulässig.
-5
-
-Für Spannseilbefestigungen sind nur anerkannte Bauarten zulässig.
-
-Art. 29
-
-Spannvorrichtung
-
-1 Die Förderseile sind im Prinzip mit einem Spanngewicht zu versehen. Feste Abspannung ist nur für die Kat. 1, 2
-und 3 zulässig, dabei muss die Spannung des Förderseiles aber jederzeit reguliert werden können. Bei Anlagen der Kat.
-3 muss eine Messvorrichtung vorhanden sein.
-2 Der Durchmesser der Spannseilscheiben muss mindestens 600mal dem Drahtdurchmesser oder 30mal dem
-Seildurchmesser entsprechen, sofern ein Spanngewicht vorhanden ist. Bei fester Abspannung sind die Mindestwerte
-400 bzw. 20. Bei ungefütterten Scheiben sind die Durchmesser um mindestens 30 Prozent zu erhöhen.
-3 Der Weg des Spannwagens ist beidseitig und derjenige des Spanngewichtes nach oben durch elastische
-Anschläge zu begrenzen.
-4 Sofern eine Spannwinde vorhanden ist, muss das Spiel des Spanngewichtes mindestens einem Weg am
-Spannwagen in Metern von 0,3mal Bahnlänge in Kilometern entsprechen, bei Gewichtabspannung in der Gegenstation
-das Doppelte. Ohne Spannwinde sind die angegebenen Zahlen zu verdoppeln.
-5 Die Spanngewichte müssen jederzeit funktionieren können (Schnee, Frost usw.). Die Spannwinden sind zu
-sichern, sofern sie nicht selbsthemmend sind. In freistehenden Stationen ist die Kurbel mittels Anhängerschloss zu
-sichern oder zu entfernen.
-6 Tirforts sind als Spannwinden nur zulässig, wenn sie vor Schnee und Regen geschützt sind und ihr freies Seilende
-mit dem gespannten Seil durch Seilklemmen verbunden, d.h. gesichert ist.
-
-Art. 30
-
-Start- und Zielplatz
-
-1 Beide Plätze sind verkehrstechnisch richtig und unfallsicher zu gestalten. Die Einrichtungen zur Führung der
-Fahrgäste haben der Förderleistung zu entsprechen. Zusammenstösse mit unbesetzten und rückläufigen Bügeln
-müssen ausgeschlossen sein.
-2
-
-Für den Zielplatz gilt insbesondere:
-
-1.
-
-Das vorzeitige Verlassen wie das Überfahren muss durch zweckentsprechende Massnahmen verunmöglicht
-werden (Abschrankungen, Prellwände usw.). Die Abbügelart ist gut verständlich anzuschreiben.
-
+653.111
 2.
-
-Der Abstand vom Zielplatz zum Umlenkrad in Metern muss betragen:
 
 3.
 
+Art. 4
+
+Andere Transportanlagen können durch die Gemeinde,
+den Kanton oder den Bund der Kontrolle durch die Kontrollstelle unterstellt werden. Dafür ist eine Rechtsgrundlage erforderlich. Dazu gehören Anlagen wie: Sommerrodelbahnen; Wasserskilifte; Bootstransportanlagen.
+Betreiber von Anlagen, die nicht der kantonalen Aufsicht
+unterstellt sind, können diese auch freiwillig durch die
+Kontrollstelle prüfen lassen.
+Anwendbare Bestimmungen
+
+Für das Baubewilligungsverfahren einer Anlage sind die Bestimmungen der Kantone massgebend.
+1
+
+Für die seilbahntechnische Ausgestaltung, den Betrieb und die Instandhaltung von Anlagen der Klasse A gelten die folgenden Bestimmungen:
 a)
-
-Bei Bügelabwurf mindestens 12mal die Geschwindigkeit in m/sec.
-
+Seilbahngesetz (SebG; SR 743.01);
 b)
+Seilbahnverordnung (SebV; SR 743.011);
+c)
+Seilverordnung (SeilV; SR 743.011.11);
+d)
+Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte vom 15. Oktober 1951 (SR 743.22);
+e)
+die von der Konkordatskonferenz erlassenen Vorschriften;
+f)
+die für kantonale Anlagen anwendbaren Richtlinien des BAV.
+2
 
-Bei Totpunktausstieg genau die Länge des Schleppseiles, wobei die Wegfahrt in der Regel auf die Seite des
-Steigseiles zu erfolgen hat. Doppelbügel sind durch eine Bedienungsperson einzeln abzunehmen, wenn die
-Geschwindigkeit 2,8 m/sec. oder die Förderleistung 700 P/h überschreitet. Totpunktausstieg ist jedoch nur
-zulässig bei Geschwindigkeiten bis zu 3,2 m/sec. Das Umlenkrad muss in jedem Fall frei auskragend
-angeordnet werden.
+Für die technische Ausgestaltung, den Betrieb und die Instandhaltung
+von Anlagen der Klassen B und C gelten die anlagenspezifischen harmonisierten technischen Normen. Vorbehalten sind die Bestimmungen
+für bestehende Anlagen von Art. 5.
+3
 
-Die Zielplätze sind zu beaufsichtigen. Die Aufsichtsbehörde kann unter gewissen Bedingungen Ausnahmen
-bewilligen.
+Art. 5
 
-3 Bei allen Endstationen ist eine zuverlässige Überfahrsicherung anzubringen, welche die Anlage stillegt, falls ein
-Schlepporgan nicht einzieht und falls bei Bügelabwurf der Zielplatz überfahren wird.
-4 Kleinskilifte (Förderseil auf Körperhöhe) sind ebenfalls mit einer zuverlässigen elektrischen Überfahrsicherung zu
-versehen.
+Bestehende Anlagen
 
-Art. 31
+Allein aufgrund des Inkrafttretens dieses Reglements müssen keine
+bestehenden Anlagen oder Anlagenteile umgebaut oder erneuert werden.
 1
 
-Antrieb
+Davon ausgenommen sind Sicherheitsdefizite, die nur mit technischen
+Massnahmen behoben werden können. Die betroffenen Anlageteile
+müssen erneuert werden.
+2
 
-Das Anfahren muss, unabhängig von der Belastung, stossfrei erfolgen.
+Werden bestehende Anlagen erneuert, gelten dieselben technischen
+Anforderungen wie für neue Anlagen.
+3
 
-2 Zur Berechnung der erforderlichen Antriebsleistung und der Seilzüge ist das Gewicht einer Person mit 75 kg, die
-Reibung auf dem Schnee mit «m» = 0,1 anzunehmen. Der Widerstand von gefütterten Seilrollen ist mindestens mit 3%,
-von ungefütterten Seilrollen mit mindestens 1% des Rollendruckes anzunehmen, sofern die Rollen mit Wälzlagern
-ausgerüstet sind.
-3 Am Antriebsrad sind die höchstzulässigen Reibungskoeffizienten im statischen Zustand mit 0,2 anzunehmen. Bei
-Anlagen, die zufolge ihrer Konstruktion (keine festen Klemmen) unempfindlich auf Seildrall sind, kann bis auf 0,3
-gegangen werden.
+Für den Umbau oder die Erneuerung von bestehenden Seilbahnen gilt
+die BAV-Richtlinie 4 «Instandhaltung und Umbau».
 4
-
-Die Anlage ist mit einer Bremse oder einer automatischen Rücklaufsperre auszurüsten.
-
-5 Stationen und Förderseile von permanenten Anlagen sind gegen Blitzschlag zu erden. Die Antriebsstation ist mit
-einem Feuerlöscher auszurüsten, welcher auch für elektrische Anlagen verwendet werden kann.
-6 Die im Verkehrsbereich liegenden gefährlichen Teile der Antriebs- und Umlenkstationen (wie Zahnrad- und
-Kettengetriebe, Ein- und Auslaufseiten des Förderseiles usw.) sind durch Verschalung oder Abschrankung im Interesse
-der Unfallverhütung zu sichern.
-
-Art. 32
-1
-
-Übrige mechanische Einrichtungen
-
-Für Treib-, Umlenk- und Ablenkscheiben des Förderseiles sind folgende Durchmesser erforderlich:
-
-für ungefütterte Scheiben: 800mal grösster Drahtdurchmesser und zugleich 80mal Seildurchmesser,
-für gefütterte Scheiben sind die entsprechenden Zahlen: 600 und 60. Jede Scheibe muss mit einem massiven
-Niederhaltering und einem zweckmässigen Entgleisungsschutz ausgerüstet sein. Die maximale Neigung von Antriebsund Umlenkrad darf 15% nicht überschreiten. Es sind Rillenkratzer anzubringen.
-2 Der Rollendurchmesser der Trag- oder Druckrollen muss für Seile bis 12 mm Durchmesser mindestens 150 mm
-betragen, für solche bis
-17 mm mindestens 200 und für dickere Seile mindestens 250 mm.
-3 Der maximale Rollendruck darf nicht grösser sein als P in kg = 4xDxd in cm (D = Rollendurchmesser, d =
-Seildurchmesser).
-4 Die Seilablenkung pro Rolle darf 5% (3°) nicht überschreiten. Für Anlagen der Kat. 1 und 2 sind 8% (4°30’)
-zulässig. Die Rollenbatterien sind so zu konstruieren, dass eine gleichmässige Druckverteilung gewährleistet ist. Der
-minimale Auflagedruck pro Stütze darf für Anlagen nach Kat. 4 und 5 sowie für alle Niederhaltestützen 200 kg nicht
-unterschreiten, für die übrigen Anlagen soll der mindeste Auflagedruck 100 kg nicht unterschreiten. Batterien mit
-unvermeidlichem Wechseldruck sind so zu gestalten, dass das Förderseil ununterbrochen mit mindestens
-50 kg belastet bleibt.
-5 Mit Ausnahme der Drahtseile müssen alle Konstruktionsteile nach SIA-Norm Nr. 161, Bauwerksklasse II berechnet
-werden, wobei die ungünstigsten statischen Belastungsfälle angenommen werden müssen. Schraubenverbindungen
-sind zweckmässig zu sichern. Bei dem Wetter ausgesetzten Rohrkonstruktionen sind alle Hohlräume am Fuss durch
-eine Bohrung vor Wasseransammlungen zu schützen.
-6 Die Stationseinrichtungen und die Stützen müssen im Interesse der Wartung einfach besteigbar sein. Die Stützen
-sind in Fahrtrichtung fortlaufend zu numerieren.
-7 Die Zwischenstützen sind neben den Auflage- und Windkräften (maximal 50 kg/m2) auf eine einfache Längskraft zu
-rechnen, Angriffspunkt an der Rollenbatterie längs des Seiles, in der 1½fachen Grösse der maximalen Abziehkraft (300
-bzw. 500 kg).
-8 Gegen das Herausfallen des Förderseiles aus den Rollen und Scheiben sind die Batterien auf der Innenseite mit
-Seilführungen und aussen mit Seilfangschuhen auszurüsten, wobei jedoch auf die Klemmkonstruktionen zu achten ist.
-Sofern der innere Rollenrand im Durchmesser um mindestens 4 mal den Seildurchmesser grösser ist als der
-Rillengrund, kann auf die Seilführung verzichtet werden. Der Ausfallwinkel (gemessen am Seil zwischen Rollenebene
-und der Aussenkante Fangschuh) muss mindestens 60% betragen.
-9 Niederhaltestützen, mit Ausnahme von Portalstützen, sind mit Einrichtungen auszurüsten, die das Hochschnellen
-entgleister Seile begrenzen.
-10 Für die Berechnung und Erstellung von Stationsgebäuden und Fundamenten sind die Vorschriften des SIA
-massgebend unter Berücksichtigung aller während des Betriebes auftretenden Belastungen.
-
-Art. 33
-
-Elektrische Installationen
-
-Die elektrischen Installationen sind gemäss den geltenden Fachvorschriften zu erstellen und zu erden.
-
-1
-
-Signalleitung
-2 Die über die Stützen geführte Signalleitung kann eindrähtig erstellt werden, wenn die Abschaltsicherheit
-gewährleistet ist. Andernfalls ist ein metallischer Rückleiter erforderlich.
-
-Blitzschutz
-Die Signalleitungen sind in den Stationen mit einer genügenden Blitzschutzeinrichtung zu versehen.
 
 3
 
-Telefon und Notabstellung
-4 Alle Anlagen der Kat. 2-5 müssen mit einer Start und Ziel verbindenden Telefoneinrichtung ausgerüstet werden
-sowie mit Nothaltetasten bei der Anbügelstelle, beim Zielplatz und an den kritischen Stellen auf der Strecke (bei Kurven,
-am Fusse von Steilhängen usw.).
+653.111
+Art. 6
 
-Nothaltetasten sind mit roter Farbe zu kennzeichnen und mit einer gut sichtbaren Anschrift zu versehen.
+Vollzugshilfen
+
+Die Anwendung der Vorschriften kann mit Vollzugshilfen in Form von
+Merkblättern erläutert werden. Die Merkblätter werden durch die Geschäftsleitung IKSS erlassen. Die Branche ist dabei anzuhören.
+1
+
+Teil II: Verfahren
+Art. 7
+
+Baubewilligung
+
+Die Baubewilligungsverfahren richten sich nach dem kantonalen
+Recht. Die Aufsichtsbehörde zieht die Kontrollstelle für die technische
+Prüfung bei.
+1
+
+Art. 8
+
+Technische Genehmigung
+
+Sowohl die kantonale Aufsichtsbehörde als auch die Kontrollstelle können für das technische Dossier weitere Unterlagen, namentlich Detailund Ausführungspläne sowie Berechnungen, verlangen. Der Detaillierungsgrad des technischen Dossiers richtet sich nach der Grösse und
+Komplexität der Anlage. Die Inhalte orientieren sich an den Anhängen 1
+und 3 der Seilbahnverordnung.
+1
+
+Die Aufsichtsbehörde kann zulassen, dass gewisse Unterlagen nachgereicht werden.
+2
+
+Mit der technischen Genehmigung durch die kantonale Aufsichtsbehörde sind die Voraussetzungen gegeben, dass bei fachgerechter Ausführung und korrekter Inbetriebnahme die kantonale Betriebsbewilligung
+mit der Abnahme der Anlage erteilt werden kann.
+3
+
+Art. 9
+
+Baubeginn
+
+Mit dem Bau darf erst begonnen werden, wenn die baurechtliche Bewilligung und die technische Genehmigung der Anlage erteilt und
+rechtskräftig geworden sind.
+1
+
+Art. 10
+
+Abnahme
+
+Die Abnahme der Anlage erfolgt durch die Kontrollstelle. Die kantonale
+Behörde entscheidet über eine Teilnahme. Die Kontrolle der Anlage erfolgt risikoorientiert und mittels Stichproben. Sind die Voraussetzungen
+für einen korrekten Betrieb erfüllt, stellt die Kontrollstelle Antrag auf Erteilung der Betriebsbewilligung an die Aufsichtsbehörde.
+1
+
+4
+
+653.111
+Die Kontrollstelle kann mit Zustimmung der Aufsichtsbehörde einen
+provisorischen Betrieb bis zur schriftlichen Erteilung der Betriebsbewilligung freigeben.
+2
+
+Art. 11
+
+Betriebsbewilligung
+
+Für den Betrieb ist eine kantonale Betriebsbewilligung nötig. Das Verfahren richtet sich nach dem kantonalen Recht.
+1
+
+Eine dem Betrieb entsprechende Betriebshaftpflichtversicherung ist
+nachzuweisen.
+2
+
+Die Betriebsbewilligung setzt eine Abnahme der Anlage vor Ort gemäss Art. 10 voraus.
+3
+
+Mit der Betriebsbewilligung wird, unter Beachtung des Betriebskonzepts und den Auflagen der technischen Genehmigung der Kontrollstelle, insbesondere Folgendes festgelegt:
+a)
+Anlagenkategorie gemäss Art. 14;
+b)
+Gültigkeitsdauer der Betriebsbewilligung;
+c)
+Betriebsnummer.
+4
+
+Die Aufsichtsbehörde kann weitere anlage- oder betriebsspezifische
+Besonderheiten in die Betriebsbewilligung aufnehmen.
+5
+
+Art. 12
+
+Umbauten oder Änderungen des Betriebskonzepts
+
+Umbauten von Seilbahnen mit kantonaler Betriebsbewilligung erfordern eine Zustimmung der Aufsichtsbehörde nach Richtlinie 4.
+1
+
+Änderungen des Betriebskonzepts von Seilbahnanlagen mit kantonaler Betriebsbewilligung müssen der Aufsichtsbehörde vorgelegt werden.
+Diese entscheidet, ob die Betriebsbewilligung gemäss Art. 36 und Art.
+36a SebV angepasst werden muss.
+2
+
+Bei Umbauten von bestehenden Schrägaufzügen sind die Vorgaben
+der SN EN 81-22 möglichst umzusetzen. Ein Umbau zur Standseilbahn
+unter Anwendung der Vorgaben der Seilbahngesetzgebung ist gegebenenfalls möglich.
+3
+
+Art. 13
+
+Betriebseinstellung
+
+Wird der Betrieb befristet eingestellt, kann die Betriebsbewilligung sistiert werden.
+1
+
+Solange die ursprüngliche Betriebsbewilligung noch andauern würde,
+erfordert die Reaktivierung einer sistierten Betriebsbewilligung:
+a)
+eine Inspektion und nach drei Jahren einen Zustandsbericht;
+2
 
 5
 
-Seilüberwachungsschalter
-Alle Anlagen der Kat. 3, 4 und 5 sind auf den Stützen mit Seilüberwachungsschaltern auszurüsten.
+653.111
+b)
+c)
+
+eine Dokumentation der Instandhaltungsarbeiten;
+eine Aktualisierung des Betriebs- und Bergekonzeptes, wenn nötig.
+
+Für Anlagen mit sistierter Betriebsbewilligung kann die Aufsichtsbehörde besondere Anforderungen an die Instandhaltung festlegen.
+3
+
+Wird die Anlage länger als 5 Jahre nicht betrieben, erlischt die
+Betriebsbewilligung. Es ist ein neues vollständiges Gesuch zur Wiedererlangung einer Betriebsbewilligung erforderlich.
+4
+
+Art. 14
+
+Anlagekategorien
+
+Die Seilbahnanlagen werden nach ihrer Grösse und Ausrüstung in Kategorien eingeteilt. Aufgrund der Kategorien werden Inspektionsintervalle sowie die Kosten der Betriebsaufsicht definiert. Die Zuteilung erfolgt
+in diejenige Kategorie, in welcher keines der Kriterien überschritten wird.
+1
+
+2
+
+Klasse A: Gestützt auf Art. 4 SebV:
+
+Luftseil- Kat. 1
+bahnen
+bis 8
+Personen pro
+Fahrtric
+htung
+
+Kat. 2
+
+Kat. 3
+
+Kat. 4
+
+Kat. 5
+
+Kat. 6
+
+zulässi- 2
+ge Personenzahl pro
+Richtung
+
+4
+
+4
+
+4
+
+8
+
+8
+
+gewerbs- mässige
+Personenbeförderung
+
+-
+
+-
+
+ja
+
+ja
+
+ja
 
 6
 
-7 Die Seilüberwachungsanlage hat das Seil auf sämtlichen Rollenbatterien der Bergseilseite und auf der Talseite auf
-denjenigen mit erhöhter Gefährdung (Niederhalte- und Kurvenstützen, windexponierte Stellen usw.) unter Kontrolle zu
-halten.
+653.111
+Luftseil- Kat. 1
+bahnen
+bis 8
+Personen pro
+Fahrtric
+htung
+
+Kat. 2
+
+Kat. 3
+
+Kat. 4
+
+Kat. 5
+
+Kat. 6
+
+ohne
+ja
+gewerbsmässige
+Personenbeförderung
+
+ja
+
+ja
+
+-
+
+ja
+
+ja
+
+zulässi- bis 1.5
+ge Fahr- m/s
+geschwindigkeit
+
+bis 2.5
+m/s
+
+bis 4.0
+m/s
+
+bis 4.0
+m/s
+
+bis 5.0
+m/s
+
+bis 5.0
+m/s
+
+2a
+
+Luftseilbahnen über 8 Personen Kat. 4
+pro Fahrtrichtung
+
+Kat. 5
+
+Kat. 6
+
+zulässige Personenzahl pro Richtung
+
+10
+
+15
+
+>15
+
+Traglast pro Fahrzeug
+
+1500 kg
+
+3000 kg
+
+> 3000 kg
+
+Motorenleistung
+
+bis 79 kW bis 149 kW > 149 kW
+
+zulässige Fahrgeschwindigkeit
+
+bis 2.5 m/s bis 4.0 m/s > 4.0 m/s
+
+2b
+
+Stand- Kat. 1
+seilbahnen
+
+Kat. 2
+
+Kat. 3
+
+Kat. 4
+
+Kat. 5
+
+Kat. 6
+
+zulässi- 2
+ge Personenzahl pro
+Richtung
+
+4
+
+6
+
 8
 
-Bei Rollenbatterien sind die Apparate stets auf der Seileinlaufseite anzubringen.
+12
+
+> 12
+
+7
+
+653.111
+Stand- Kat. 1
+seilbahnen
+
+Kat. 2
+
+Kat. 3
+
+Kat. 4
+
+Kat. 5
+
+Kat. 6
+
+Traglast 300 kg
+pro Fahrzeug
+
+600 kg
+
+900 kg
+
+1200 kg
+
+2000 kg
+
+> 2000
+kg
+
+Motoren- bis 10
+leistung kW
+
+bis 19
+kW
+
+bis 39
+kW
+
+bis 79
+kW
+
+bis 149
+kW
+
+> 149
+kW
+
+zulässi- bis 0.4
+ge Fahr- m/s
+geschwindigkeit
+
+bis 0.6
+m/s
+
+bis 1.2
+m/s
+
+bis 2.5
+m/s
+
+bis 4.0
+m/s
+
+> 4.0 m/
+
+Skilifte Kat. 1
+mit hoher Seilführung
+
+Kat. 2
+
+Kat. 3
+
+Kat. 4
+
+Kat. 5
+
+Kat. 6
+
+Motoren- bis 10
+leistung kW
+
+bis 19
+kW
+
+bis 39
+kW
+
+bis 79
+kW
+
+bis 149
+kW
+
+> 149
+kW
+
+2c
+
+2d
+
+Skilifte mit niederer Seilführung (Kleinskilifte); Einheitskategorie
+
+2e
+
+Schachtstandseilbahnen: Einheitskategorie
+
+3
+
+Klasse B: gestützt auf das Konkordat:
+
+Förderbänder: Einheitskategorie
+3a
+
+Schräg- Kat. 1
+aufzüge
+
+Kat. 2
+
+Kat. 3
+
+Kat. 4
+
+Kat. 5
+
+zulässige Personenzahl
+
+2
+
+2; mit
+Kabine:
+4
+
+8
+
+12
+
+> 12
+
+Fahrzeug
+
+Sitz oder Sitz,
+Kabine
+Plattform Plattform
+oder Kabine
+
+Kabine
+
+Kabine
+
+8
+
+Kat. 6
+
+Kabine
+
+653.111
+Schräg- Kat. 1
+aufzüge
+
+Kat. 2
+
+Kat. 3
+
+Kat. 4
+
+Kat. 5
+
+Kat. 6
+
+zulässi- bis 0.6
+ge Fahr- m/s
+geschwindigkeit
+
+bis 0.8
+m/s
+
+bis 1.2
+m/s
+
+bis 2.5
+m/s
+
+bis 2.5
+m/s
+
+bis 2.5
+m/s
+
+gewerbs- nein
+mässige
+Personenbeförderung
+
+nein
+
+nein
+
+nein
+
+nein
+
+ja
+
+Zwinicht zu- mit Sitz zulässig zulässig zulässig zulässig
+schenlässig
+oder
+stationen
+Plattform
+zulässig,
+mit Kabine nicht
+zulässig
+3b
+
+Materialseilbahnen: Einheitskategorie
+
+Für Anlagen der Klasse C werden die Leistungen anlagenspezifisch
+vereinbart.
+4
+
+Art. 15
+1
+
+Häufigkeit der Inspektionen
+
+Es gelten folgende Fristen:
+
+Art der Anlage
+
+Zeitpunkt
+
+Ausnahmen
+
+Luft- und Standseilbahnen
+
+jährlich
+
+Für Luft- und Standseilbahnen mit weniger
+als 40 Betriebsstunden
+pro Jahr können die
+Intervalle auf zweijährlich erstreckt werden.
+
+Skilifte mit hoher Seilführung
+
+zweijährlich
+
+bei Sommer- und Winterbetrieb jährlich
+
+Skilifte mit niederer
+Seilführung
+
+vierjährlich
 
 9
 
-Die Schalter dürfen nach dem Ansprechen nicht von selbst in die Ruhelage zurückgehen.
-Sicherheitsstromkreis
+653.111
+Art der Anlage
 
-10 Der Sicherheitsstromkreis, der vom Kommandokasten über die Freileitung, die Stützenschalter, die Nothaltetasten,
-den Endwiderstand usw. führt, muss durch einen Ruhestrom überwacht sein. Die Anlage muss selbstständig abstellen,
-wenn dieser Stromkreis unterbrochen oder der Endwiderstand kurzgeschlossen wird.
+Zeitpunkt
 
-Maximale Spannung
-11 Im Sicherheitsstromkreis ist an den Seilen eine Spannung von höchstens 90 Volt zulässig. Bei Spannungen über
-50 Volt darf die Leistung im Kurzschlussfall höchstens 10 Watt betragen.
+Ausnahmen
 
-Kommandokasten
-12
+Schachtstandseilbah- vor jedem Einsatz
+nen für Druckleitungen max. einmal pro Jahr
+von Wasserkraftwerken
 
-Am Kommandokasten der Sicherheitsanlage müssen mindestens folgende 3 Zustände angezeigt werden:
+bei mehrjährigem
+Betrieb jährlich
 
-a)
+Förderbänder
 
-Fahrbereitschaft, Sicherheitsanlage in Ordnung;
+bei Sommer- und Winterbetrieb zweijährlich
 
-b)
+vierjährlich
 
-Unterbruch im Sicherheitsstromkreis;
-
-c)
-
-Kurz- resp. Erdschluss im Sicherheitsstromkreis.
-Unterbruch und Kurzschluss
-
-13 Bei Relaisanlagen muss die Betätigung der Stützenschalter und der Nothaltetasten den Sicherheitsstromkreis
-sowohl unterbrechen wie auch gegen Erde (oder metallischen Rückleiter) kurzschliessen. Wird ausnahmsweise nicht
-unterbrochen, so sind zwei unabhängige Kontakte gegen den zweiten überwachten Leiter zu schalten.
-
-Unterbruch allein
-14
-
-Unterbruch allein im Sicherheitsstromkreis kann unter den nachfolgenden Bedingungen erfolgen:
-
-a)
-
-Die Betätigungselemente der Schalter müssen derart robust erstellt werden, dass das Öffnen der Kontakte bei einer
-Seilentgleisung in jedem Falle garantiert ist. Die übrigen Elemente (Widerstände, Kondensatoren usw.) müssen
-entsprechend dimensioniert und wetterbeständig installiert sein. Durch Betätigen jedes einzelnen Schalters sind
-diese jeweils vor Saisonbeginn auf allfällige Blitzschäden zu prüfen.
-
-b)
-
-Der Sicherheitsstromkreis muss im Ruhestrom funktionieren und sowohl auf Stromerhöhung als auch auf
-Stromverminderung ansprechen. Der Alarm muss ausgelöst werden, wenn
-
-1.
-
-Der Leitungswiderstand gegen Erde unter 2000 Ohm sinkt.
-
-2.
-
-Der Seriewiderstand grösser als 20 000 Ohm wird (ca. 5facher Endwiderstand).
-
-Die Minimalstromüberwachung muss im Doppel vorhanden sein.
-Telefonverbindung
-15 Die Telefonverbindung führt im Prinzip über die Sicherheitsanlage und muss auch nach Ansprechen von 2
-Stützenschaltern noch funktionieren.
-16 Fernmelde- und Signaleinrichtungen dürfen das Funktionieren des elektrischen Sicherheitsstromkreises nicht
-beeinträchtigen.
-
-Art. 34
-
-Allgemein
-
-1 Die Abfahrtspisten sind in einem der Förderleistung entsprechenden guten Zustand zu halten und gemäss den
-Richtlinien der SKUS (Schweizerische Kommission für Unfallverhütung auf Skipisten) zu sig-nalisieren.
-2 Kreuzungen von Abfahrtspisten mit Skiliftfahrbahnen sind grundsätzlich zu vermeiden. Wo die Aufsichtsbehörde
-solche zulässt, sind die Kreuzungsstellen zweckmässig zu signalisieren.
-3 In unmittelbarer Nähe aller Anlagen muss Rettungsmaterial vorhanden sein mit instruiertem Personal. Bei Anlagen
-der Kat. 3-5 sind in der Regel ein heizbarer Aufenthaltsraum sowie Toilettenanlagen einzurichten.
-4 Der Personentransport über Boden für Revisionen und Konrollen mit einem Spezialgehänge bedarf einer
-besonderen Bewilligung der Aufsichtsbehörde.
-5 Der Betriebsinhaber ist verpflichtet, auf Verlangen der Aufsichtsbehörde jederzeit weitere, über diese Vorschriften
-hinausgehende Sicherheitsmassnahmen zu treffen.
-
-Inkrafttreten
-6
-
-Diese Vorschriften treten nach Genehmigung durch die Konkordatskantone am 10. Juni 1970 in Kraft.
-
-7 Alle mit diesen Bestimmungen in Widerspruch stehenden Vorschriften sind aufgehoben, insbesondere die
-bautechnischen Vorschriften für Skilifte vom 18.10.1954 aus dem «Konkordat» und die provisorischen Vorschriften vom
-April 1968.
-
-IV.
-
-BETRIEB UND UNTERHALT DER ANLAGEN
-
-Art. 35
-1
-
-Anschläge
-
-In den Stationen sind, für die Benützer gut sichtbar, folgende Anschläge anzubringen:
-
-a)
-
-eine Tafel mit folgendem Inhalt: «Luftseilbahn für Warentransport (bzw. für Waren- und Personentransport bzw.
-Skilift)..........(Name der Anlage), vom Kanton..........bewilligt»;
-
-b)
-
-eine Tafel mit Verhaltensregeln für Skifahrer gemäss den Richtlinien des Komitees des Internationalen
-Skiverbandes (FIS);
-
-c)
-
-eine kurze Anleitung über die Benützung der Anlage und das Verhalten während der Fahrt.
-
-2 Ferner sind zuhanden des Bedienungspersonals in den Stationen die von der zuständigen kantonalen Behörde
-genehmigten Betriebsvorschriften mit den Weisungen für Bedienung und Unterhalt der Anlage gut sichtbar
-anzuschlagen. Diese Vorschriften sind vom Personal strikte einzuhalten.
-
-Art. 36
-
-Personal
-
-1 Die Anlage darf nur durch zuverlässige und mit der Handhabung des Betriebes vertaute Personen bedient werden.
-Diese können durch die technische Kontrollstelle auf ihre Eignung geprüft werden.
+Abweichende Inspektionsintervalle können auf Antrag des Betreibers
+oder der Kontrollstelle durch die Aufsichtsbehörde verfügt werden. Die
+Abweichung ist zu begründen.
 2
 
-Die Beschäftigung Jugendlicher unter 18 Jahren als Maschinisten ist nicht gestattet.
+Die Häufigkeit der Inspektionen für Materialseilbahnen und Anlagen
+der Kategorie C werden anlagenspezifisch festgelegt.
+3
+
+Art. 16
+
+Anlagenummerierungen
+
+Die Kontrollstelle führt eine systematische Nummerierung der Anlagen.
+Die Nummern werden pro Anlage und Standort vergeben.
+1
+
+Ersatzanlagen erhalten eine neue Nummer, auch bei identischem
+Standort.
+2
+
+Art. 17
+
+Bearbeitungsfristen der Kontrollstelle
+
+Die Kontrollstelle muss bestrebt sein, die Projekte in kürzester Zeit, mit
+so wenig Aufwand wie möglich, beziehungsweise so viel Aufwand wie
+erforderlich, zu bearbeiten.
+1
+
+Der Gesuchsteller ist für eine frühzeitige Kontaktaufnahme mit der
+Kontrollstelle zur Einplanung der Bearbeitungszeiten verantwortlich.
+2
+
+Die Bearbeitungszeit hängt von der Qualität und Vollständigkeit der
+Eingabedokumente, der Komplexität des Projektes und der Auslastung
+der Kontrollstelle ab.
+3
+
+Damit die Betreiber und Hersteller für die Planung ihre Vorhaben eine
+Basis haben, gelten in der Regel die folgenden Richtwerte:
+a)
+Vorprüfung von Projekten im Rahmen der Baubewilligung: Bearbeitungszeit 1 Monat;
+b)
+technische Genehmigung: Bearbeitungszeit 3 Monate; Prüfung
+der Unterlagen zu einem Betriebsbewilligungsgesuch: Bearbeitungszeit 1 Monat;
+c)
+Prüfung der Unterlagen zu einem Umbauvorhaben: Bearbeitungszeit 3 Monate;
+4
+
+10
+
+653.111
+d)
+
+technische Genehmigung von Kleinskiliften und Förderbändern:
+Eingabe spätestens zwei Monate vor Saisonbeginn.
+
+Die Bearbeitungszeiten der kantonalen Behörden für Bewilligungsgesuche richten sich nach den kantonalen Verfahren.
+5
+
+Bearbeitungszeiten können sich überlagern. Es besteht kein Anspruch
+auf deren Einhaltung.
+6
+
+Bei rechtzeitiger Ankündigung können mit der Kontrollstelle kürzere
+Bearbeitungszeiten vereinbart werden.
+7
+
+Teil III: Abweichende und ergänzende Bestimmungen
+Art. 18
+
+Nachweis der Erfüllung der grundlegenden Anforderungen
+
+Der Nachweis der Erfüllung der grundlegenden Anforderungen des
+Seilbahngesetzes wird grundsätzlich gemäss Seilbahnverordnung mittels Konformitätsbescheinigung einer benannten Stelle erbracht.
+1
+
+Für Förderbänder und Materialseilbahnen gelten die grundlegenden
+Sicherheitsanforderungen der Maschinenrichtlinie. Der Nachweis der
+Erfüllung erfolgt mittels Konformitätserklärung des Herstellers.
+2
+
+Art. 19
+
+Betriebsorganisation
+
+Der sichere Betrieb und die Instandhaltung der Anlage richtet sich
+nach den Vorgaben des Seilbahngesetzes und der Seilbahnverordnung.
+Dabei kommen grundsätzlich die anlagenspezifischen Betriebs- und Instandhaltungsvorschriften des Herstellers zur Anwendung.
+1
+
+Betrieb und Instandhaltung sind in geeigneter Form zu dokumentieren.
+Der Aufsichtsbehörde ist jederzeit Einsicht in diese Dokumente zu
+gewähren.
+2
+
+Für bestehende Anlagen ohne anlagenspezifische Betriebs- und Instandhaltungsvorschriften sind die Vorgaben im Teil III des vorliegenden
+Reglements, in Merkblättern und im Betriebsbuch verbindlich.
+3
+
+Art. 20
+
+Betriebsbuch
+
+Die Kontrollstelle stellt den Inhabern einer Betriebsbewilligung jährlich
+ein Betriebsbuch zur Verfügung.
+1
+
+11
+
+653.111
+Teil III.1: Abweichende und ergänzende Bestimmungen für
+Luftseilbahnen und Standseilbahnen1),2)
+Art. 21
+
+Seil und Seilverbindungen
+
+Keilendklemmen sind nach spätestens folgenden Zeitabständen zu
+kontrollieren oder zu erneuern:
+1
+
+Seiltyp, Befestigung
+Zugseil; Keilendklemme
+
+Zustandskontrolle
+
+Zugseil; Keilendklemme
+
+1 Monat, Beweglichkeit prüfen,
+gegebenenfalls
+Entfernung der
+Schutzhülse
+
+Kontrolle durch Versetzen
+Zerlegen
+3 Jahre
+
+Das Verschiebeintervall von Tragseilen beträgt grundsätzlich 12 Jahre
+für Seilbahnen mit mehr als 100’000 Überrollungen pro Jahr und normgerechten Ablenkradien. Überrollungen pro Jahr entspricht der Anzahl
+Laufwerkrollen pro Seil multipliziert mit der Anzahl Fahrten pro Jahr.
+Das Intervall kann bei einer Unterschreitung der jährlichen Überrollungen auf maximal 18 Jahre verlängert werden.
+2
+
+Art. 22
+
+Notantrieb
+
+Für Luftseilbahnen kann auf eine Notantriebseinrichtung verzichtet
+werden, wenn eine Bergung gemäss Art. 44 SebV gewährleistet ist.
+1
+
+Die nachstehend aufgeführten ergänzenden und abweichenden Bestimmungen (Art. 4
+Abs. 4 SebV) entsprechen der Praxis des IKSS. Sie entbinden den Gesuchsteller nicht
+von der Pflicht, eine diesbezügliche Sicherheitsanalyse, abgestimmt auf die konkreten
+Verhältnisse, durchzuführen.
+2)
+Für fangbremslose Kleinseilbahnen werden keine eigenen technischen Bestimmungen
+vorgegeben. Die Kontrollstelle IKSS schliesst aber Abweichungen von den diesbezüglichen Normen, wie beispielsweise die Ausführung mit offener Zugseilschlaufe und die
+Unterschreitung des minimalen Zugseildurchmessers, nicht grundsätzlich aus. Hersteller, benannte Stellen und die Kontrollstelle IKSS können sich bei der Beurteilung von
+solchen Normabweichungen im Sinne von Art. 6a SebV «Abweichungen von technischen Normen» auf die langjährigen Betriebserfahrungen mit fangbremslosen Kleinseilbahnen gebaut nach dem alten IKSS-Reglement abstützen.
+1)
+
+12
+
+653.111
+Art. 23
+
+Selbstbedienungsbetrieb von gewerbsmässig betriebenen Luftseilbahnen
+
+Eine Betriebsführung mit unbesetzten Stationen ist zulässig, wenn
+mindestens nachstehende Bedingungen erfüllt und Einrichtungen vorhanden sind:
+a)
+Eine Fahrgeschwindigkeit von höchstens 4.0 m/s über die Stützen und im Seilfeld bis 6 m/s.
+b)
+Eine normengerechte Einfahrtsüberwachung.
+c)
+Eine Fehllageüberwachung des Zugseiles.
+d)
+Eine Abfahrtstaste, soweit in der Sicherheitsanalyse gefordert, die
+im oder vom Fahrzeug aus betätigt werden kann, und eine
+Sprechverbindung zur Antriebsstation.
+e)
+Ein akustisches und optisches Abfahrtssignal in den Stationen,
+das auf die bevorstehende Abfahrt aufmerksam macht, wobei diese Signale über eine angemessene Zeit bis zur Abfahrt aktiv sein
+müssen.
+f)
+Eine Nothaltvorrichtung in den Stationen und in den Fahrzeugen.
+g)
+Eine zuverlässige, möglichst selbsttätig wirkende Alarmeinrichtung, mit der eine Störungsbehebung oder Bergung veranlasst
+werden kann.
+h)
+Eine Überwachung der Windgeschwindigkeit, die selbsttätig bis
+zur Beendigung der begonnenen Fahrt die Fahrgeschwindigkeit
+auf höchstens 2.0 m/s reduziert und für eine angemessene Zeit
+ein neues Anfahren verhindert. Dazu sind an geeigneten Stellen
+Windmesser zu installieren.
+i)
+Es ist sicherzustellen, dass die Fahrzeuge nicht überladen werden. Dazu sind die Fahrzeuge vorzugsweise mit einer Überlastüberwachung auszurüsten. Diese Überlastüberwachung muss in
+den Stationen aktiv sein und eine Abfahrt verhindern. Bei fehlender Überlastüberwachung ist die Bahn mit Nutzlastreserve auszulegen. Alternative Lösungen wie Beladungsbeschränkung über
+Kabinengrundfläche (< 0.25 m²/Person), Zugang über Drehkreuz,
+Bereitstellung einer Personenwaage usw. sind nur in Verbindung
+mit Instruktionen in Form von Piktogrammen zulässig.
+j)
+Die Fahrzeuge sind mit einer Querpendelüberwachung auszurüsten.
+k)
+Materialtransport ausserhalb der Kabine ist im Selbstbedienungsbetrieb nicht zulässig.
+l)
+Die Geschlossenstellung der Türen ist mindestens in den Stationen zu überwachen.
+m)
+Videoaufzeichnung in den Stationen mit einer fernbedienten Gegensprechanlage mit Lautsprecher.
+1
+
+13
+
+653.111
+n)
+
+Installation von Brand- und Rauchmeldern in den Stationen mit
+automatischer Übertragung gemäss Brandschutzgutachten.
+
+Zusätzliche betriebliche Risiken beim Selbstbedienungsbetrieb mit unbesetzten Stationen sind in der Sicherheitsanalyse (z.B. Perrontüren)
+explizit abzuhandeln und in einem Sachverständigenbericht zu dokumentieren. Besonders die Brandgefahren sind dabei zu beachten.
+2
+
+Art. 24
+
+Bergung
+
+Bei Luftseilbahnen mit gewerbsmässigem Betrieb ist einmal jährlich
+und bei den übrigen Anlagen alle 2 Jahre eine Bergungsübung durchzuführen.
+1
+
+Wo sich mehrere Seilbahnunternehmen für die Bergung zusammenschliessen, genügt eine jährliche Bergungsübung auf einer Seilbahn.
+2
+
+Wo das Rettungswesen auf kantonaler Ebene geregelt ist, gelten die
+diesbezüglichen Vorschriften und Bestimmungen.
+3
+
+Art. 25
+1
+
+Besondere überjährliche Arbeiten
+
+Es gilt die Betriebsanleitung des Herstellers.
+
+Sofern darin nichts anderes festgelegt ist, ist Folgendes zu beachten:
+a)
+Revision und Kontrolle der Laufwerke in zerlegtem Zustand, inklusive Gehänge, des Antriebs sowie der Betriebs- und Sicherheitsbremse nach jeweils 18’000 Betriebsstunden oder mindestens alle 12 Jahre.
+b)
+Revision und Kontrolle der beweglichen Tragseilsättel in zerlegtem Zustand, inklusive Tragachse und Aufhängung nach 18’000
+Betriebsstunden oder mindestens alle 12 Jahre.
+c)
+Es sind Rissfreiprüfungen an den tragenden Teilen der Laufwerke
+und der beweglichen Tragseilsättel durchzuführen.
+2
+
+Es ist den Betreibern jedoch freigestellt, durch einen Seilbahnhersteller
+oder durch eine qualifizierte Fachfirma eine auf die konkreten Anlagenverhältnisse zugeschnittene Instandhaltungsvorschrift nachträglich erstellen zu lassen.
+3
+
+Das Instandhaltungs- und Kontrollintervall sowie der Prüfungsumfang
+können unter Einwilligung des Herstellers oder einer qualifizierten Fachfirma erhöht werden, wenn der bei der Revision angetroffene Zustand
+und Verschleiss dies zulassen. Voraussetzung ist, dass die Nutzung inklusive Betriebsdauer im gleichen Rahmen wie bis anhin erfolgen wird.
+4
+
+14
+
+653.111
+Auf Basis der Erfahrungen und Erkenntnisse aus dem Betrieb und der
+durchgeführten Kontroll- und Instandhaltungsarbeiten ist durch den Betreiber oder, wenn dieser nicht über das erforderliche Fachwissen verfügt, durch den Hersteller oder eine qualifizierte Fachfirma zu bestimmen, welche Komponenten wie weit zerlegt und revidiert werden müssen.
+5
+
+Für die Überprüfung der Rissfreiheit ist ein Prüfverfahren zu wählen,
+mit dem die Unversehrtheit der geprüften Teile zweifelsfrei sichergestellt
+werden kann; Sichtprüfungen und weitere zerstörungsfreie Prüfungen
+sind durch dazu qualifizierte Personen durchzuführen.
+6
+
+Teil III.2: Abweichende und ergänzende Bestimmungen für Skilifte
+(3.2)
+Art. 26
+
+Teilsystem 1: Seile
+
+Wenn die normgerechte visuelle Seilinspektion für die Förderseilprüfung für Skilifte mit kuppelbaren Klemmeinrichtungen nicht umgesetzt
+werden kann, sind Ersatzmassnahmen zu ergreifen. Das können sein:
+a)
+Abheben des Seiles und am Boden im Stillstand prüfen;
+b)
+oder Durchführung einer magnetinduktiven Seilprüfung;
+c)
+oder Prüfung mit einer optischen Seilprüfeinrichtung.
+1
+
+Art. 27
+
+Teilsystem 5: Elektrotechnische Einrichtungen
+
+Stromkreise von Nebenanlagen wie Beleuchtung, Steckdosen usw.
+müssen vom Stromkreis der bahntechnischen elektrischen Anlagen vollständig getrennt und durch eigene FI-Schalter geschützt sein.
+1
+
+2
+
+Nachtbetrieb muss von der kantonalen Behörde genehmigt werden.
+
+Art. 28
+
+Betrieb in Dunkelheit
+
+Bei Nachtbetrieb muss die Sicht auf der Schleppspur und bei den Stationen ausreichend sein. Der Nachtbetrieb muss im Betriebs- und Bergungskonzept erwähnt werden.
+1
+
+Art. 29
+
+Trendsportgeräte
+
+Die Anlagen müssen für die zu transportierenden Sportgeräten geeignet und das Betriebspersonal entsprechend instruiert sein. Im Betriebskonzept sind diese Betriebsart und die speziellen Anforderungen zu erwähnen.
+1
+
+15
+
+653.111
+Transport von Trendsportgeräten muss von der kantonalen Behörde
+genehmigt werden.
+2
+
+Art. 30
+
+Indirekte Überwachung
+
+Das Betriebspersonal muss in der Lage sein, die unbediente Station
+innerhalb von 5 Minuten zu erreichen.
+1
+
+2
+
+Es muss ein normgerechter Aussteigebereich vorliegen.
+
+Die Fernüberwachung darf nur bei einfachen Betriebsbedingungen erfolgen. Bei erschwerten Bedingungen wie ungünstigen Witterungsbedingungen, schlechter Sicht, Sturmgefahr oder überwiegender Benutzung
+durch Anfänger ist rechtzeitig ein Betriebsbediensteter an der unbedienten Station einzusetzen.
+3
+
+Die unbediente Station ist mit einer Video- und Audioüberwachung
+auszurüsten. Wenn die Bergstation unbedient ist, ist das Blickfeld der
+Überwachungskamera auf die Ausstiegsstelle und Umlenkstation zu
+richten.
+4
+
+Die Audioüberwachung soll sich pegelabhängig einschalten. Die Audioanlage muss über eine Lautsprechverbindung zur Information der
+Nutzer ab der Leitstelle und eine Sprechverbindung verfügen.
+5
+
+Bei Überwachung ab der bedienten Station muss der Monitor (Bildschirm > 12") in der Station so positioniert sein, damit der Beobachter
+die Ein- und Ausstiegsstelle immer gemeinsam betrachten kann.
+6
+
+Die Umstellung von direkter auf indirekte Überwachung bedarf einer
+Bewilligung der Aufsichtsbehörde. Es ist ein entsprechendes Gesuch
+gemäss Richtlinie 4 «Umbau und Instandhaltung» einzureichen.
+7
+
+Für Stangenschlepplifte wird eine Audio-Video-Überwachung nicht vorgeschrieben.
+8
+
+Art. 31
+
+Bügelüberschlagsüberwachung
+
+Ist die Installation einer Bügelüberschlagsüberwachung nicht möglich,
+sind angepasste Massnahmen vorzusehen, die einen Bügelüberschlag
+verhindern.
+1
+
+Ist die Installation einer Bügelüberschlagsüberwachung nicht möglich,
+sind angepasste Massnahmen vorzusehen, die einen Bügelüberschlag
+verhindern.
+2
+
+16
+
+653.111
+Art. 32
+
+Instandhaltungsfahrzeuge
+
+Für Fahrten mit einem Instandhaltungsfahrzeug zur Ausführung von
+Instandhaltungsarbeiten an Skiliften gelten folgende Anforderungen:
+a)
+Instandhaltungsfahrzeuge werden nur an Skiliften mit einem Förderseilnenndurchmesser von mindestens 18 mm zugelassen.
+b)
+Die Benützungsvorschriften sind am Instandhaltungsfahrzeug anzubringen und einzuhalten. c) Der Skilift muss ein beschränktes
+Rückwärtsfahren erlauben und mit einer Betriebsbremse ausgerüstet sein. d) Der Skilift muss einen drehzahlgeregelten Antrieb
+aufweisen; andernfalls muss ein Revisionsgang oder ein Revisionsantrieb vorhanden sein. e) Das Instandhaltungsfahrzeug muss
+mit einer Federspeicherklemme ausgerüstet sein.
+c)
+Der Skilift muss ein beschränktes Rückwärtsfahren erlauben und
+mit einer Betriebsbremse ausgerüstet sein.
+d)
+Der Skilift muss einen drehzahlgeregelten Antrieb aufweisen;
+andernfalls muss ein Revisionsgang oder ein Revisionsantrieb
+vorhanden sein.
+e)
+Das Instandhaltungsfahrzeug muss mit einer Federspeicherklemme ausgerüstet sein.
+1
+
+Für solche Fahrten ist eine Funkverbindung erforderlich und die Fahrgeschwindigkeit darf 1.5 m/s nicht überschreiten.
+2
+
+Wegen Entgleisungsgefahr infolge Seildrall ist vor und nach dem Instandhaltungsfahrzeug je mindestens eine Schleppvorrichtung zu montieren. Bei Anlagen mit einem Förderseildurchmesser von 25 mm und
+mehr sind alle Schleppvorrichtungen zu montieren.
+3
+
+Art. 33
+1
+
+Besondere überjährliche Arbeiten
+
+Es gilt die Betriebsanleitung des Herstellers.
+
+Sofern darin nichts anderes festgelegt ist, sind Revision und Kontrolle
+der Rollenbatterien in zerlegtem Zustand nach jeweils 18'000 Betriebsstunden oder mindestens alle 12 Jahre durchzuführen.
+2
+
+Es ist den Betreibern jedoch freigestellt, durch einen Skilifthersteller
+oder eine qualifizierte Fachfirma eine auf die konkreten Anlagenverhältnisse zugeschnittene Instandhaltungsvorschrift nachträglich erstellen zu
+lassen.
+3
+
+17
+
+653.111
+Das Instandhaltungs- und Kontrollintervall sowie der Prüfungsumfang
+können unter Einwilligung des Herstellers oder einer qualifizierten Fachfirma erhöht oder reduziert werden, wenn der bei der Revision angetroffene Zustand und Verschleiss dies anzeigen; Voraussetzung ist, dass
+die Nutzung inklusive Betriebsdauer im gleichen Rahmen wie bis anhin
+erfolgen wird.
+4
+
+Die tragenden Teile sind mindestens visuell auf deren Rissfreiheit zu
+überprüfen.
+5
+
+Die Revisionsarbeiten, inklusive der Resultate der Rissfreiprüfungen,
+sind in einem Bericht zu belegen. Der Bericht ist mit aussagekräftigen
+Fotos zu komplettieren.
+6
+
+Teil III.3: Bestimmungen für Skilifte mit niederer Seilführung und
+Förderbänder (3.3)
+Art. 34
+
+Abweichende und ergänzende Bestimmungen für Skilifte mit niederer Seilführung und Förderbänder
+
+Die Anlage muss von der Überwachungsstelle in maximal 2 Minuten
+erreichbar sein.
+1
+
+Werden mehrere Anlagen von einer Stelle direkt überwacht, so sind
+die Anlagen mit Drehleuchte oder akustischem Signal auszurüsten, welche sich beim Ansprechen einer Sicherheitseinrichtung selbsttätig einschalten.
+2
+
+Für eine indirekte Beaufsichtigung des Betriebes mit Video- und Audioüberwachung gilt zudem:
+a)
+Die Fernüberwachung darf nur bei einfachen Betriebsbedingungen erfolgen. Bei erschwerten Bedingungen wie ungünstigen Witterungsbedingungen, schlechter Sicht, Sturmgefahr oder überwiegender Benutzung durch Anfänger ist rechtzeitig ein Betriebsbediensteter an der Anlage einzusetzen.
+b)
+Die Audioüberwachung soll sich pegelabhängig einschalten.
+c)
+Die Audioanlage muss über eine Lautsprechverbindung zur Information der Nutzer ab der Leitstelle und eine Sprechverbindung
+verfügen.
+d)
+Bei der Überwachungsstelle muss ein Monitor (Bildschirm > 12")
+vorhanden sein.
+e)
+Die Videoüberwachung muss einen vollständigen Überblick über
+die Anlage sicherstellen, bei Skiliften mit niederer Seilführung
+auch auf die Schleppspur.
+3
+
+18
+
+653.111
+f)
+
+Bei Bandförderern muss die Videoüberwachung ermöglichen, eine Kugel von 10 cm Durchmesser an der Sicherheitsklappe zu erkennen. Dies gilt auch für überdachte Bandförderer.
+
+Art. 35
+
+Zusätzlich bei Skiliften mit niederer Seilführung
+
+Es gelten die folgenden zusätzlichen Bestimmungen:
+a)
+Führungsrollen in beiden Stationen zur Vermeidung von Drall im
+Seil bei Anlagen ohne Halte- oder Schubbügel sind zwingend.
+b)
+Vollständiges Abdecken oder Umzäunen von Seilscheiben, Seilrollen usw.
+c)
+Anbringen von Abstelleinrichtungen so weit vom Seileinlauf in
+Tal- und Bergstation entfernt, wie der Anhalteweg des unbesetzten Förderseils beträgt.
+d)
+Bodenkontakt für den Benützer bis zum Stillstand der Anlage
+nach dem Ansprechen der Überfahrsicherung.
+3)
+Anlagen ohne Halte- und Schubbügel sollen anstelle der Überfahrsicherung mit einer Faltenbalg-Abschalteinrichtung ausgestattet sein.
+1
+
+Teil III.4 Bestimmungen für Seilbahnen (Seilwinden) in
+Rohrleitungen und Schächten (3.4)
+Art. 36
+
+Allgemeine Bestimmungen
+
+Seilbahnen (Seilwinden) in Rohrleitungen und Schächten werden unter
+dem Begriff «Schachtbefahrungsanlagen» zusammengefasst.
+1
+
+Schachtbefahrungsanlagen sind Seilbahnen in schrägen Stollen,
+Schächten und Rohrleitungen zur Erstellung, Kontrolle und Sanierung
+von Rohrleitungen und Schächten.
+2
+
+Die Begriffe Schachttransportanlage, Schachtförderanlage, Schachtstandseilbahn, Rohrbefahrungsanlage, Schachtbahn sind Synonyme
+zur Bezeichnung «Schachtbefahrungsanlage».
+3
+
+Bahnen für die Erstellung dieser schrägen Schächte wie beispielsweise Versorgungsfahrzeuge für Tunnelbohrmaschinen, Schweissplattformen, Rohrinstallationsfahrzeuge oder Fahrzeuge zur Einbetonierung
+der Röhren sind eben-falls «Schachtbefahrungsanlagen», vorausgesetzt, es werden dabei Personen mittransportiert. Sie fallen nicht unter
+den Ausschluss aus dem SebG von «Seilbahnen, die im Bergbau eingesetzt werden».
+4
+
+19
+
+653.111
+Schachtbefahrungsanlagen bedürfen in der Regel keiner baurechtlichen Bewilligung. Sie gelten dennoch als ortsfest im Sinne des SebG.
+Sie gelten auch als ortsfest, wenn die Winde «mobil» ist und an verschiedenen Orten zum Einsatz kommt. «Mobil» bedeutet in diesem Zusammenhang «versetzbar».
+5
+
+Das SUVA-Dokument «Schachttransportanlagen» gilt für Anlagen in
+schrägen Schachten ergänzend mit.
+6
 
 Art. 37
 
-Pflichten des Betriebsinhabers
+Technische Bestimmungen
 
-1 Der Betriebsinhaber der Anlage ist für ihren dauernd guten Zustand und sicheren Betrieb verantwortlich. Er ist
-verpflichtet, die sich zeigenden Mängel und Störungen sowie Unfälle, die darauf zurückzuführen sind, sofort der
-Bewilligungsbehörde zu melden und die Mängel im Einvernehmen mit der technischen Kontrollstelle so rasch als
-möglich zu beheben.
+Die abweichenden und ergänzenden technischen Bestimmungen sind
+in einem IKSS-Merkblatt zusammengestellt.
+1
 
-2 Die zuständige kantonale Behörde kann vorschreiben, dass der Betriebsinhaber periodische technische Kontrollen
-vorzunehmen, ein Betriebsbuch zu führen und Rapporte abzuliefern hat. Der Betriebsinhaber und das
-Bedienungspersonal sind verpflichtet, den Aufsichtsorganen jederzeit Auskunft zu erteilen und sie bei den Kontrollen zu
-unterstützen.
-3
-
-Technische Untersuchungen gehen zulasten des Betriebsinhabers.
-
+Teil IV: Ausbildungsanforderungen an technische Leiter und
+Leiterinnen (4.)
 Art. 38
 
-Sicherheitsvorrichtungen
+Anforderungen an technische Leiter und Leiterinnen
 
-1 Der Betriebsinhaber ist verpflichtet, auf Verlangen der zuständigen kantonalen Behörden jederzeit
-Sicherheitsvorrichtungen anzubringen, die über die Vorschriften der Abschnitte II und III dieses Reglementes
-hinausgehen.
-2 Luftseilbahnen, deren Kabinen nicht höher als 20 m über dem Boden sind, müssen zur Bergung der Reisenden
-zum mindesten mit einer Abseilvorrichtung versehen sein, die auch das Aufsteigen des Personals zur Kabine ermöglicht.
-In allen übrigen Fällen muss eine zusätzliche Rettungsvorrichtung vorhanden sein.
+Technische Leiter und Leiterinnen von kantonal bewilligten Seilbahnen
+müs-sen seilbahnspezifische Betriebserfahrung aufweisen und
+a)
+eine Berufslehre als Seilbahn-Mechatroniker oder SeilbahnMechatronikerin oder eine Berufslehre im elektromechanischen
+Bereich erfolgreich abgeschlossen haben oder
+b)
+über eine anlagentypspezifische Ausbildung verfügen.
+1
+
+Die Aufsichtsbehörde kann technische Leiter und Leiterinnen von Förderbändern, Skiliften mit niederer Seilführung und Bahnen zu Landwirtschaftszwecken, die die Ausbildungsanforderungen gemäss Bst. a und
+b nicht erfüllen, aber über eine vierjährige seilbahnspezifische
+Betriebserfahrung verfügen, zulassen.
+2
 
 Art. 39
 
-Umbauten
+Anforderungen an stellvertretende technische Leiter
+und Leiterinnen
 
-Werden bestehende Anlagen abgeändert oder umgebaut, so ist der Bewilligungsbehörde hievon vor Baubeginn Kenntnis
-zu geben. Die zuständigen Organe und die technische Kontrollstelle können die gleichen Unterlagen verlangen wie für
-neue Anlagen (Art. 1).
-V.
-
-VERSICHERUNG UND SCHLUSSBESTIMMUNG
-
-Art. 40
+Stellvertretende technische Leiter und Leiterinnen von kantonal bewilligten Seilbahnen müssen:
+a)
+eine Berufslehre als Seilbahn-Mechatroniker oder SeilbahnMechatronikerin oder eine Berufslehre im elektromechanischen
+Bereich erfolgreich abgeschlossen haben oder
+b)
+über eine vierjährige seilbahnspezifische Betriebserfahrung aufweisen.
 1
 
-Versicherung
+20
 
-Der Betriebsinhaber ist verpflichtet, vor der Betriebsaufnahme ausreichende Versicherungen abzuschliessen
+653.111
+Art. 40
 
+Anlagentypspezifische Ausbildung
+
+Über die anlagentypspezifische Ausbildung verfügt, wer mindestens
+die Prüfung des vom Verband Seilbahnen Schweiz (SBS) angebotenen
+Fachkurses bestanden hat:
 a)
-
-zur Deckung der den Fahrgästen und Drittpersonen durch den Betrieb der Anlagen zugefügten Personen- und
-Sachschäden (Haftpflichtversicherung),
-
+für Seilbahnen die Prüfung des Fachkurses «Technische Leiter/in
+von Klein- und Werkseilbahnen»;
 b)
-
-zur Deckung der Folgen von Betriebsunfällen des eigenen Personals (Unfallversicherung), sofern das Personal
-nicht der obligatorischen Unfallversicherung durch die SUVA untersteht,
-
+für Skilifte die Prüfung des Skiliftfachkurses;
 c)
+für Kleinskilifte und Förderbänder die Absolvierung des Fachkurses «Kleinskilifte und Förderbänder».
+1
 
-bei Skiliften zur Deckung der Folgen von Personen- und Sachschäden von Drittpersonen auf markierten und
-hergerichteten oder überwachten Skipisten (Haftpflichtversicherung).
-
-2 Die Kantone bestimmen je nach Umfang und Bedeutung der Anlage die minimale Höhe der zu versichernden
-Leistungen. Die Bewilligung zur Betriebsaufnahme wird erst erteilt, wenn der Betriebsinhaber sich über den Bestand der
-Versicherung bei der zuständigen Behörde ausgewiesen hat (Art. 5).
-3 Der Versicherer ist durch den Versicherungsnehmer zu verpflichten, das Aussetzen oder Aufhören der
-Versicherung der zuständigen kantonalen Behörde zu melden. Im Versicherungsvertrag ist ferner zu bestimmen, dass
-das Aussetzen oder Aufhören frühestens vierzehn Tage nach Eingang dieser Meldung rechtskräftig wird.
+Die Aufsichtsbehörde kann im Einzelfall eine im Ausland erworbene
+oder eine andere geeignete seilbahnspezifische Ausbildung nach Anhörung der Kontroll-stelle als gleichwertig anerkennen.
+2
 
 Art. 41
 
-Erleichterungen für besondere Verhältnisse
+Seilbahnspezifische Betriebserfahrung
 
-Die Kantone können den Betriebsinhabern in Abweichung von den vorstehenden Bestimmungen ausnahmsweise
-besondere Erleichterungen gewähren, wenn es sich um kleine oder sonstwie nicht bedeutende Anlagen handelt, so z.B.
-für Luftseilbahnen, die einem eng begrenzten Personenkreis ohne Entgelt oder nur der Bewirtschaftung einzelner
-Heimwesen oder Alpen dienen, für transportable Materialbahnen, für kurze Skilifte (sog. Trainerlifte), für Baubahnen
-usw.
+Seilbahnspezifische Betriebserfahrung hat, wer über eine mindestens
+einjährige beziehungsweise bei Anlagen mit Saisonbetrieb zwei Saisons
+dauernde Berufspraxis im Betrieb und in der Instandhaltung einer kantonal bewilligten Seilbahn oder eines Unternehmens mit vergleichbaren
+Anlagen verfügt. Die Lehrzeit als Seilbahn-Mechatroniker oder Seilbahn-Mechatronikerin EFZ wird als Berufspraxis anerkannt.
+1
+
+Teil V: Schlussbestimmungen (5.)
+Art. 42
+
+Inkrafttreten
+
+Dieses Reglement tritt mit Genehmigung durch die Konferenz am 2.
+Juni 2022 in Kraft und ersetzt das bisherige Reglement über Bau und
+Betrieb der nicht eidgenössisch konzessionierten Seilbahnen, Skilifte
+und Schrägaufzüge von 1954 (mit Anpassungen 1970, 1972, 1991,
+1995, 1999, 2006).
+1
+
+Die Anwendung der geänderten Kategorien gemäss Art. 14 erfolgt
+nach Vorliegen der neuen Gebührenordnung.
+2
+
+21
+
+653.111
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+02.06.2022
+
+02.06.2022
+
+Erlass
+
+Erstfassung
+
+CNG 2022-0232
+
+22
+
+653.111
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+02.06.2022
+
+02.06.2022
+
+Erstfassung
+
+CNG 2022-0232
+
+23
