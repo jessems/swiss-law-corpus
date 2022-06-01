@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2022-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20220131/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20220131-de-xml-1.xml"
+version: "2022-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20220602/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20220602-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 31. Januar 2022)
+(Stand am 2. Juni 2022)
 
 Übersetzung
 
@@ -318,7 +318,7 @@ Jede Vertragspartei kann jederzeit vor Inkrafttreten dieser Änderung für sie e
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 31. Januar 2022
+Geltungsbereich am 2. Juni 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten <br> |  |
 |---|---|---|---|---|
@@ -368,6 +368,7 @@ Geltungsbereich am 31. Januar 2022
 | Indien | 27. September | 2021 | 26. Dezember | 2021 |
 | Irland | 12. März | 2018 | 1. Januar | 2019 |
 | Island | 25. Januar | 2021 | 25. April | 2021 |
+| Italien | 25. Mai | 2022 | 23. August | 2022 |
 | Japan | 18. Dezember | 2018 | 1. Januar | 2019 |
 | Jordanien | 16. Oktober | 2019 | 14. Januar | 2020 |
 | Kambodscha | 8. April | 2021 | 7. Juli | 2021 |
@@ -393,6 +394,7 @@ Geltungsbereich am 31. Januar 2022
 | Malaysia | 21. Oktober | 2020 | 19. Januar | 2021 |
 | Malediven | 13. November | 2017 | 1. Januar | 2019 |
 | Mali | 31. März | 2017 | 1. Januar | 2019 |
+| Marokko | 22. April | 2022 | 21. Juli | 2022 |
 | Marshallinseln | 15. Mai | 2017 | 1. Januar | 2019 |
 | Mauritius | 1. Oktober | 2019 | 30. Dezember | 2019 |
 | Mexiko | 25. September | 2018 | 1. Januar | 2019 |
@@ -418,6 +420,7 @@ Geltungsbereich am 31. Januar 2022
 | Ruanda | 23. Mai | 2017 | 1. Januar | 2019 |
 | Rumänien | 1. Juli | 2020 | 29. September | 2020 |
 | Russland | 3. Oktober | 2020 | 1. Januar | 2021 |
+| Salomoninseln | 23. Mai | 2022 | 21. August | 2022 |
 | Sambia | 15. März | 2021 | 13. Juni | 2021 |
 | Samoa | 23. März | 2018 | 1. Januar | 2019 |
 | San Marino | 20. Oktober | 2020 | 18. Januar | 2021 |
@@ -428,12 +431,14 @@ Geltungsbereich am 31. Januar 2022
 | Serbien | 8. Oktober | 2021 | 6. Januar | 2022 |
 | Seychellen | 20. August | 2019 | 18. November | 2019 |
 | Sierra Leone | 15. Juni | 2020 | 13. September | 2020 |
+| Singapur | 1. Juni | 2022 | 30. August | 2022 |
 | Slowakei | 16. November | 2017 | 1. Januar | 2019 |
 | Slowenien | 7. Dezember | 2018 | 1. Januar | 2019 |
 | Sri Lanka | 28. September | 2018 | 1. Januar | 2019 |
 | St. Lucia | 2. November | 2021 | 31. Januar | 2022 |
 | Südafrika | 1. August | 2019 | 30. Oktober | 2019 |
 | Syrien | 5. April | 2021 | 4. Juli | 2021 |
+| Tansania | 25. März | 2022 | 23. Juni | 2022 |
 | Togo | 8. März | 2018 | 1. Januar | 2019 |
 | Tonga | 17. September | 2018 | 1. Januar | 2019 |
 | Trinidad und Tobago | 17. November | 2017 | 1. Januar | 2019 |
