@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 15 octobre 2016"
 lang: "fr"
-version: "2022-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20220131/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20220131-fr-xml-1.xml"
+version: "2022-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20220602/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20220602-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Instrument de ratification déposé par la Suisse le 7 novembre 2018
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 2019
 
-(Etat le 31 janvier 2022)
+(Etat le 2 juin 2022)
 
 Texte original
 
@@ -319,7 +319,7 @@ Toute Partie peut, à tout moment avant l’entrée en vigueur du présent Amend
 
 (Suivent les signatures)
 
-Champ d’application le 31 janvier 2022
+Champ d’application le 2 juin 2022
 
 | états parties | Ratification <br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -377,9 +377,11 @@ Champ d’application le 31 janvier 2022
 | Honduras | 28 janvier | 2019 | 28 avril | 2019 |
 | Îles Cook | 22 août | 2019 | 20 novembre | 2019 |
 | Îles Marshall | 15 mai | 2017 | 1<sup>er</sup> janvier | 2019 |
+| Îles Salomon | 23 mai | 2022 | 21 août | 2022 |
 | Inde | 27 septembre | 2021 | 26 décembre | 2021 |
 | Irlande | 12 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Islande | 25 janvier | 2021 | 25 avril | 2021 |
+| Italie | 25 mai | 2022 | 23 août | 2022 |
 | Japon | 18 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Jordanie | 16 octobre | 2019 | 14 janvier | 2020 |
 | Kirghizistan | 8 septembre | 2020 | 7 décembre | 2020 |
@@ -397,6 +399,7 @@ Champ d’application le 31 janvier 2022
 | Malawi | 21 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Maldives | 13 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Mali | 31 mars | 2017 | 1<sup>er</sup> janvier | 2019 |
+| Maroc | 22 avril | 2022 | 21 juillet | 2022 |
 | Maurice | 1<sup>er</sup> octobre | 2019 | 30 décembre | 2019 |
 | Mexique | 25 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Micronésie | 12 mai | 2017 | 1<sup>er</sup> janvier | 2019 |
@@ -434,12 +437,14 @@ Champ d’application le 31 janvier 2022
 | Serbie | 8 octobre | 2021 | 6 janvier | 2022 |
 | Seychelles | 20 août | 2019 | 18 novembre | 2019 |
 | Sierra Leone | 15 juin | 2020 | 13 septembre | 2020 |
+| Singapour | 1<sup>er</sup> juin | 2022 | 30 août | 2022 |
 | Slovaquie | 16 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Slovénie | 7 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Sri Lanka | 28 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Suisse | 7 novembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Suède | 17 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Syrie | 5 avril | 2021 | 4 juillet | 2021 |
+| Tanzanie | 25 mars | 2022 | 23 juin | 2022 |
 | Tchad | 26 mars | 2019 | 24 juin | 2019 |
 | Togo | 8 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Tonga | 17 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
