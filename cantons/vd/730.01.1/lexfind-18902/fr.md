@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "730.01.1"
 title: "RÈGLEMENT d'application de la loi du 16 mai 2006 sur l'énergie"
 lang: "fr"
-version: "2021-11-15"
-source: "https://www.lexfind.ch/tolv/219060/fr"
+version: "2022-06-03"
+source: "https://www.lexfind.ch/tolv/231623/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18902"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 15.11.2021 (Actuelle)
-Document généré le : 31.05.2022
+Entrée en vigueur dès le 03.06.2022 (Actuelle)
+Document généré le : 21.08.2023
 
 RÈGLEMENT
 d'application de la loi du 16 mai 2006 sur l'énergie
@@ -803,7 +803,7 @@ la consommation annuelle d'électricité pour la ventilation et la climatisation
 
 Art. 24
 
-Exemplarité de l'Etat 1, 2
+Exemplarité de l'Etat 1, 2, 4
 
 1 Les nouvelles constructions et les bâtiments à rénover dont l'Etat de Vaud est propriétaire ou dans
 
@@ -812,6 +812,7 @@ et du règlement, aux contraintes suivantes :
 
 1
 2
+4
 
 a.
 
@@ -826,6 +827,7 @@ performance équivalente.
 
 Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
 Modifié par le règlement du 25.03.2020 entré en vigueur le 31.03.2020
+Modifié par le règlement du 25.05.2022 entré en vigueur le 03.06.2022
 
 11
 
@@ -839,6 +841,11 @@ surmontables.
 
 partenaire tiers, soit par le crédit d'ouvrage.
 
+4 Pour les nouvelles constructions et les bâtiments à rénover dont l'Etat de Vaud est propriétaire ou
+
+dans lesquels il a une participation financière majoritaire, les surfaces productrices d'électricité solaire
+sont maximisées en faisant usage des toitures plates et en pente, ainsi que des façades. Sont
+réservées les contraintes patrimoniales et architecturales.
 [A] Loi du 16.05.2006 sur l'énergie (BLV 730.01)
 
 Chapitre II
@@ -882,6 +889,12 @@ exclusivement au séjour de personnes.
 
 [A] Loi du 16.05.2006 sur l'énergie (BLV 730.01)
 
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+12
+
 Art. 28
 
 Production d'énergie solaire pour les besoins en eau chaude sanitaire et en
@@ -890,13 +903,6 @@ Production d'énergie solaire pour les besoins en eau chaude sanitaire et en
 1 Les capteurs solaires pris en compte pour la production d'énergie au sens des articles 28a
 
 alinéa 1 et 28b alinéas 1 et 2 de la loi[A] doivent prioritairement être situés en toiture ou en façade.
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-12
-
 2 Doivent être prises en compte les surfaces de capteurs orientées de manière à ce que le rayonnement
 
 global annuel représente au moins 65% du rayonnement global d'une surface orientée de manière à
@@ -951,6 +957,12 @@ la prise en compte, dans le concept énergétique, des bâtiments projetés. Ces
 toutefois être construits dans un délai de trois ans dès la validation du concept.
 [D] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+13
+
 Art. 28b
 
 Zones soumises à immissions excessives (art. 28a al. 1 let. c LVLEne) 1
@@ -963,12 +975,6 @@ plusieurs valeurs limites figurant à l'annexe 7 de l'ordonnance fédérale sur 
 
 service cantonal et l'Office fédéral de l'environnement et à partir des émissions de polluants
 atmosphériques existantes ou projetées.
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-13
 
 3 Le service établit une directive déterminant les zones soumises à immissions excessives et les
 
@@ -1013,6 +1019,12 @@ du traitement des eaux usées.
 
 [I] Ordonnance du 16.12.1985 sur la protection de l’air (RS 814.318.142.1)
 
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+14
+
 Art. 29a
 
 Remplacement des chauffages au gaz, au mazout ou au charbon (art. 30b al. 4 et
@@ -1029,12 +1041,6 @@ gaz, au mazout ou au charbon.
 3 Les bâtiments atteignant une classe énergétique F de l'enveloppe doivent effectuer une analyse des
 
 possibilités d'assainissement (CECB-Plus).
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-14
 
 [A] Loi du 16.05.2006 sur l'énergie (BLV 730.01)
 
@@ -1073,6 +1079,8 @@ Distribution de chaleur et d'eau chaude sanitaire 1
 isolées contre les pertes thermiques conformément aux exigences fixées à l'annexe 4.
 2 Ceci s'applique à la robinetterie et aux pompes, ainsi qu'aux conduites :
 
+1
+
 a.
 
 de distribution de chaleur dans des locaux non chauffés ou à l'extérieur ;
@@ -1090,6 +1098,10 @@ dans des locaux chauffés ;
 d.
 
 d'eau chaude sanitaire allant de l'accumulateur à la nourrice (nourrice incluse).
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+15
 
 3 L'épaisseur de l'isolation thermique peut être réduite dans les cas où cela se justifie, comme par
 
@@ -1109,13 +1121,6 @@ la robinetterie et les pompes.
 4 Les épaisseurs indiquées sont valables pour des températures d'exploitation allant jusqu'à 90°C. En
 
 cas de températures d'exploitation plus élevées, l'isolation thermique est augmentée en conséquence.
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-15
-
 5 Lors du remplacement d'une chaudière ou d'un chauffe-eau, les conduites existantes non-isolées et
 
 accessibles doivent être isolées conformément aux exigences indiquées dans l'annexe 4, dans la
@@ -1165,6 +1170,12 @@ limite est fixée à 2‰.
 
 meilleur résultat possible sera recherché en fonction de l'état de la technique.
 
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+16
+
 Art. 34
 
 Entretien des installations de chaleur et d'eau chaude sanitaire 1
@@ -1178,12 +1189,6 @@ obligatoire des installations de chauffage à combustion [J] est applicable.
 [J] Règlement du 13.08.2001 sur le contrôle obligatoire des installations de chauffage à
 
 combustion (BLV 814.05.1)
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-16
 
 Art. 35
 
@@ -1225,6 +1230,9 @@ Vitesse de l'air des installations techniques de ventilation 1
 1 La vitesse de l'air, rapportée à la section nette, doit être inférieure à 2 m/s dans les appareils et ne
 
 dépasse pas les valeurs suivantes dans les gaines de distribution :
+
+1
+
 a.
 
 jusqu'à 1'000 m3/h : 3 m/s ;
@@ -1236,6 +1244,10 @@ jusqu'à 2'000 m3/h : 4 m/s ;
 c.
 
 jusqu'à 4'000 m3/h : 5 m/s ;
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+17
 
 d.
 
@@ -1250,12 +1262,6 @@ au-dessus de 10'000 m3/h : 7 m/s.
 énergétique permet de prouver que ce dépassement n'entraîne pas, globalement, de consommation
 supplémentaire ou si elles sont inévitables du fait de conditions spécifiques aux locaux ou si
 l'installation fonctionne moins de 1000 heures par année.
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-17
 
 Art. 35b
 
@@ -1303,6 +1309,12 @@ dimensionner et à exploiter conformément à la norme SIA 382/1, édition 2007.
 
 être dimensionnée et exploitée conformément à la norme SIA 382/1, édition 2007.
 
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+18
+
 Art. 37
 
 …1
@@ -1322,13 +1334,6 @@ Chauffage électrique fixe à résistance pour les bâtiments 1
 
 1 ...
 2 ...
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-18
-
 3 Des autorisations exceptionnelles pour le montage et le renouvellement de chauffages électriques
 
 fixes à résistance peuvent être accordées pour :
@@ -1388,8 +1393,13 @@ Chauffage électrique pour l'eau chaude sanitaire (art. 30a al. 2 LVLEne) 1
 
 fixes à résistance pour la production d'eau chaude sanitaire peuvent être accordées pour :
 a.
+1
 
 des installations provisoires pour une durée de trois ans au plus ;
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+19
 
 b.
 
@@ -1400,8 +1410,6 @@ c.
 des installations où le recours à un autre système de chauffage est impossible ou disproportionné ;
 
 2 L'interdiction d'un chauffe-eau électrique direct est notamment considérée comme disproportionnée :
-
-1
 
 a.
 
@@ -1417,10 +1425,6 @@ c.
 
 lorsque cela concerne des petits chauffe-eau décentralisés, dans des bâtiments dont la
 consommation d'eau chaude sanitaire est inférieure à 3 kWh/m2.
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-19
 
 3 Un appoint électrique pour assurer production d'eau chaude sanitaire en cas de panne du producteur
 
@@ -1466,6 +1470,12 @@ inférieur à 0,7 W/m2K.
 construire, les systèmes de distribution de chaleur doivent être conçus de manière à pouvoir être
 équipés ultérieurement d'appareils d'enregistrement des consommations.
 
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+20
+
 Art. 42
 
 Equipement des bâtiments existants 1
@@ -1482,12 +1492,6 @@ garantir automatiquement.
 
 pour l'établissement du décompte des frais de chauffage par bâtiment doivent être installés lorsque
 plus de 75 % de l'enveloppe d'un ou de plusieurs bâtiments est rénovée.
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-20
 
 Art. 43
 
@@ -1537,6 +1541,12 @@ conformément aux normes SIA.
 
 le détail de son calcul.
 
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+21
+
 Titre IV
 
 Mesures diverses visant à l'efficacité énergétique
@@ -1556,12 +1566,6 @@ pour y parvenir.
 2 Ils tiennent compte des lois et règlements fédéraux et cantonaux, des plans d'aménagement, ainsi
 
 que des conditions prévalant dans les communes, cantons et pays limitrophes.
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-21
 
 3 Ils sont actualisés périodiquement et sont transmis au service pour information.
 4 Les citoyens des communes concernées sont informés des objectifs et du contenu des concepts
@@ -1615,6 +1619,15 @@ des mesures pour atteindre les objectifs prévus sous lettre e.
 
 2 ...
 3 ...
+
+1
+3
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+Modifié par le règlement du 10.11.2021 entré en vigueur le 15.11.2021
+
+22
+
 4 Le service publie un guide pour l'élaboration de l'étude de planification énergétique et sa transcription
 
 dans les plans d'aménagement du territoire.
@@ -1624,9 +1637,6 @@ Art. 46b
 Contenu du plan directeur intercommunal (art. 16e LVLEne) 3
 
 1 Le plan directeur intercommunal visé par l'article 16e, alinéa 1 LVLEne contient au minimum :
-
-1
-3
 
 a.
 
@@ -1640,11 +1650,6 @@ les objectifs au sens de l'article 46a, alinéa 1, lettre e, retenus ;
 c.
 
 les mesures au sens de l'article 46a, alinéa 1, lettre f, retenues.
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-Modifié par le règlement du 10.11.2021 entré en vigueur le 15.11.2021
-
-22
 
 Art. 47
 
@@ -1689,6 +1694,14 @@ température ambiante doivent pouvoir être réglés à distance par appartement
 d'une rénovation des installations de distribution de chauffage ou dans les habitations individuelles
 lors du changement du producteur de chaleur.
 
+3
+1
+
+Modifié par le règlement du 10.11.2021 entré en vigueur le 15.11.2021
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+23
+
 Chapitre II
 Art. 49
 
@@ -1711,15 +1724,6 @@ transmission de ces données.
 5 Les grands consommateurs sont dispensés de réaliser les mesures prévues s'ils justifient être dans
 
 l'incapacité d'établir un plan de financement. Cette dispense fait l'objet d'une réévaluation périodique.
-
-3
-1
-
-Modifié par le règlement du 10.11.2021 entré en vigueur le 15.11.2021
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-23
-
 6 Le département établit une directive réglant les modalités d'exécution des dispositions relatives aux
 
 grands consommateurs. Les milieux concernés sont consultés.
@@ -1754,6 +1758,12 @@ Art. 50
 
 1 ...
 
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+24
+
 Art. 50a
 
 Sites de consommation existants – principes (art. 28e LVLEne) 1
@@ -1786,13 +1796,6 @@ la loi fédérale sur la réduction des émissions de CO2et qui en apportent la 
 délai imparti, peuvent, sur demande dûment motivée, être exemptés des dispositions prévues à
 l'alinéa 1. L'exemption peut être assortie de conditions et de charges et est accordée par le service pour
 une durée déterminée.
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-24
-
 4 Dix ans après avoir signé une convention ou réalisé une analyse de leur consommation, les grands
 
 consommateurs devront à nouveau choisir parmi les trois options de l'alinéa 1.
@@ -1826,6 +1829,13 @@ plus de deux années consécutives et, dans l'ensemble, pendant plus de la moiti
 service peut également requérir que les mesures qui contribuent à hauteur de 10% et plus à l'objectif
 d'évolution de la consommation d'énergie fassent l'objet de mesures et de vérifications de leur
 efficacité.
+
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+25
+
 5 Sur la durée de la convention, ces consommateurs peuvent être dispensés de se conformer aux
 
 dispositions prévues aux articles 12 et 23 du présent règlement.
@@ -1851,13 +1861,6 @@ la loi[A].
 
 l'investissement au sens de l'article 28c alinéa 2 lettre b) de la loi, si son retour sur investissement est
 inférieur à quatre ans.
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-25
-
 4 Par mesure d'optimisation, on entend des actions de performance énergétique qui peuvent être
 
 entreprises en procédant au réglage des installations et procédés ou à des travaux.
@@ -1885,6 +1888,12 @@ exploitent leurs bâtiments et installations selon un standard reconnu par le se
 2 Par contrat à la performance énergétique, on entend un contrat passé entre le maître d'ouvrage et une
 
 société de services énergétiques dans lequel un objectif d'efficacité est fixé.
+
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+26
 
 Chapitre III
 Art. 51
@@ -1927,12 +1936,6 @@ Eclairages publics et semi-publics 1
 
 à minimiser la consommation d'énergies non renouvelables.
 
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-26
-
 2 L'éclairage des routes et des rues est conçu et renouvelé de manière à réduire au maximum la
 
 consommation spécifique d'énergie, en se basant notamment sur la recommandation 450a/2008 de
@@ -1962,6 +1965,12 @@ Principes 1
 soit la contenance, ainsi que le renouvellement et la transformation importante des installations
 techniques qui les chauffent sont soumis à autorisation du service au sens de l'article 120 LATC.
 2…
+
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+27
 
 Art. 55
 
@@ -1993,12 +2002,6 @@ l'entier de la saison estivale.
 
 d'une couverture contre les déperditions thermiques.
 
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-27
-
 Art. 57
 
 Piscines intérieures
@@ -2025,6 +2028,14 @@ LVLEne.
 
 alinéa 2 LVLEne ne modifie pas les devoirs de vérification de la municipalité.
 
+1
+3
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+Modifié par le règlement du 10.11.2021 entré en vigueur le 15.11.2021
+
+28
+
 Titre VI
 Art. 58
 
@@ -2049,7 +2060,7 @@ Annexes 1
 Modifié par le règlement du 10.11.2021 entré en vigueur le 15.11.2021
 Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
 
-28
+29
 
 ANNEXE 1
 
