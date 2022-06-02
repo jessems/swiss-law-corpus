@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "822.201"
-title: "Reglement betreffend die Ladenöffnung"
+title: "Reglement über die Ladenöffnung"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193053/fr"
+version: "2022-06-03"
+source: "https://www.lexfind.ch/tolv/219074/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18739"
 format: "pdf"
 ---
@@ -12,15 +12,14 @@ format: "pdf"
 822.201
 
 Règlement
-concernant l'ouverture des magasins
-du 23.10.2002 (état 01.01.2021)
+concernant l'ouverture des magasins *
+du 23.10.2002 (état 03.06.2022)
 
 Le Conseil d'Etat du Canton du Valais
-vu l'article 17 de la loi concernant l'ouverture des magasins du 22 mars
-2002 (LOM);
-sur la proposition du Département de l'économie, des institutions et de la
-sécurité,
-arrête:
+vu l'article 17 de la loi concernant l'ouverture des magasins du 22 mars 2002
+(LOM);
+sur la proposition du département en charge de l'économie, *
+ordonne:
 Art. 1
 
 Autorité cantonale compétente
@@ -42,9 +41,10 @@ Art. 3
 Heures d'ouverture prolongées
 
 Les communes sont tenues de communiquer au Service de l'industrie, du
-commerce et du travail jusqu'au 30 novembre, et ceci pour les douze mois
-à venir, le jour de l'ouverture hebdomadaire prolongée, le jour de la dérogation concernant l'ouverture des dimanches et jours fériés ainsi que les trois
-jours ouvrables avec ouverture prolongée durant la période de Noël.
+commerce et du travail jusqu'au 30 novembre, et ceci pour les douze mois à
+venir, le jour de l'ouverture hebdomadaire prolongée, le jour de la dérogation
+concernant l'ouverture des dimanches et jours fériés ainsi que les trois jours
+ouvrables avec ouverture prolongée durant la période de Noël.
 1
 
 Art. 4
@@ -86,10 +86,9 @@ Art. A1-1
 
 Lieux touristiques
 
-Lieux dans lesquels le tourisme joue un rôle prépondérant tout en étant
-sujet à de fortes variations saisonnières qui nécessitent des heures d’ouverture prolongées selon l’article 12 de la loi pour répondre aux besoins
-touristiques ainsi que les localités au passage frontière direct avec la
-France ou l’Italie.
+Lieux dans lesquels le tourisme joue un rôle prépondérant tout en étant sujet à de fortes variations saisonnières qui nécessitent des heures d’ouverture
+prolongées selon l’article 12 de la loi pour répondre aux besoins touristiques
+ainsi que les localités au passage frontière direct avec la France ou l’Italie.
 1
 
 2
@@ -120,10 +119,10 @@ Obergoms.
 District de Rarogne oriental:
 
 a) * Bettmeralp;
+b) * Riederalp.
 2
 
 822.201
-b) * Riederalp.
 c) * …
 d) * …
 4
@@ -192,16 +191,18 @@ b) *
 c) *
 d) *
 e) *
+f) *
 
 Chalais: Vercorin;
 Icogne: Haut-Plateau de Crans-Montana;
 Lens: Haut-Plateau de Crans-Montana;
 Crans-Montana: Haut-Plateau de Crans-Montana;
 Anniviers.
+…
+
 3
 
 822.201
-f) *
 g) *
 h) *
 i) *
@@ -210,7 +211,6 @@ k) *
 l) *
 9
 
-…
 …
 …
 …
@@ -227,15 +227,17 @@ d) *
 e) *
 f) *
 g) *
+h) *
 10
 
 Ayent: Anzère;
 Evolène;
 Hérémence: Les Masses;
 Mont-Noble;
-Vex.
+Vex;
 …
 …
+St-Martin.
 
 District de Sion: *
 
@@ -417,9 +419,27 @@ RO/AGS 2020-056
 
 13.07.2020
 07.10.2020
+25.05.2022
 
 17.07.2020
 01.01.2021
+03.06.2022
+
+introduit
+modifié
+modifié
+
+RO/AGS 2020-056
+RO/AGS 2020-077
+RO/AGS 2022-040
+
+25.05.2022
+25.05.2022
+25.05.2022
+
+03.06.2022
+03.06.2022
+03.06.2022
 
 Art. A1-1 al. 2, d)
 Art. A1-1 al. 2, e)
@@ -462,6 +482,11 @@ Art. A1-1 al. 13, c),
 2.
 Art. A1-1 al. 13, d)
 Art. A1-1 al. 13, a)
+Titre de l'acte
+législatif
+Préambule
+Art. A1-1 al. 9, e)
+Art. A1-1 al. 9, h)
 
 première
 version
@@ -502,11 +527,13 @@ modifié
 modifié
 abrogé
 
-introduit
 modifié
+modifié
+introduit
 
-RO/AGS 2020-056
-RO/AGS 2020-077
+RO/AGS 2022-040
+RO/AGS 2022-040
+RO/AGS 2022-040
 
 6
 
@@ -567,84 +594,15 @@ Modification
 Source publication
 BO/Abl. 19/2002
 
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-17.07.2020
-01.01.2021
-17.07.2020
-17.07.2020
+03.06.2022
 
 première
 version
 modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-abrogé
 
+Titre de l'acte
+législatif
+Préambule
 Art. A1-1 al. 2, d)
 Art. A1-1 al. 2, e)
 Art. A1-1 al. 2, f)
@@ -673,8 +631,10 @@ Art. A1-1 al. 9, b)
 Art. A1-1 al. 9, c)
 Art. A1-1 al. 9, d)
 Art. A1-1 al. 9, e)
+Art. A1-1 al. 9, e)
 Art. A1-1 al. 9, f)
 Art. A1-1 al. 9, g)
+Art. A1-1 al. 9, h)
 Art. A1-1 al. 10
 Art. A1-1 al. 10, a)
 Art. A1-1 al. 10, b)
@@ -687,6 +647,8 @@ Art. A1-1 al. 13, c),
 2.
 Art. A1-1 al. 13, d)
 
+25.05.2022
+25.05.2022
 13.07.2020
 13.07.2020
 13.07.2020
@@ -715,8 +677,10 @@ Art. A1-1 al. 13, d)
 13.07.2020
 13.07.2020
 13.07.2020
+25.05.2022
 13.07.2020
 13.07.2020
+25.05.2022
 13.07.2020
 13.07.2020
 13.07.2020
@@ -724,6 +688,130 @@ Art. A1-1 al. 13, d)
 07.10.2020
 13.07.2020
 13.07.2020
+
+03.06.2022
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+03.06.2022
+17.07.2020
+17.07.2020
+03.06.2022
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+01.01.2021
+17.07.2020
+17.07.2020
+
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+abrogé
+
+RO/AGS 2022-040
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2022-040
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2022-040
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-077
+RO/AGS 2020-056
+RO/AGS 2020-056
+
 13.07.2020
 
 17.07.2020
@@ -740,42 +828,6 @@ introduit
 
 RO/AGS 2020-056
 
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-056
-RO/AGS 2020-077
-RO/AGS 2020-056
-RO/AGS 2020-056
+RO/AGS 2022-040
 
 7
