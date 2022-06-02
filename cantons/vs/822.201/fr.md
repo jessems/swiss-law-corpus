@@ -1,27 +1,27 @@
 ---
 jurisdiction: "VS"
 number: "822.201"
-title: "Reglement betreffend die Ladenöffnung"
+title: "Reglement über die Ladenöffnung"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/822.201/versions/2715/show_as_json"
+version: "2022-06-03"
+source: "https://lex.vs.ch/api/fr/texts_of_law/822.201/versions/3037/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18739"
 format: "lexwork"
 ---
 
 822.201
 
-Règlement<br>concernant l'ouverture des magasins
+Règlement<br>concernant l'ouverture des magasins \*
 
-du 23.10.2002 (état 01.01.2021)
+du 23.10.2002 (état 03.06.2022)
 
 Le Conseil d'Etat du Canton du Valais
 
 vu l'article 17 de la loi concernant l'ouverture des magasins du 22 mars 2002 (LOM);
 
-sur la proposition du Département de l'économie, des institutions et de la sécurité,
+sur la proposition du département en charge de l'économie, \*
 
-arrête:
+ordonne:
 
 ###### Art. 1 Autorité cantonale compétente
 
@@ -124,9 +124,10 @@ arrête:
 - b) \* Evolène;
 - c) \* Hérémence: Les Masses;
 - d) \* Mont-Noble;
-- e) \* Vex.
+- e) \* Vex;
 - f) \* …
 - g) \* …
+- h) \* St-Martin.
 
 <sup>10</sup> District de Sion: \*
 
@@ -219,12 +220,18 @@ RCV BO/Abl. 19/2002
 | 13.07.2020 | 17.07.2020 | Art. A1-1 al. 13, c), 2. | abrogé | RO/AGS 2020-056 |
 | 13.07.2020 | 17.07.2020 | Art. A1-1 al. 13, d) | introduit | RO/AGS 2020-056 |
 | 07.10.2020 | 01.01.2021 | Art. A1-1 al. 13, a) | modifié | RO/AGS 2020-077 |
+| 25.05.2022 | 03.06.2022 | Titre de l'acte législatif | modifié | RO/AGS 2022-040 |
+| 25.05.2022 | 03.06.2022 | Préambule | modifié | RO/AGS 2022-040 |
+| 25.05.2022 | 03.06.2022 | Art. A1-1 al. 9, e) | modifié | RO/AGS 2022-040 |
+| 25.05.2022 | 03.06.2022 | Art. A1-1 al. 9, h) | introduit | RO/AGS 2022-040 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 23.10.2002 | 01.11.2002 | première version | BO/Abl. 19/2002 |
+| Titre de l'acte législatif | 25.05.2022 | 03.06.2022 | modifié | RO/AGS 2022-040 |
+| Préambule | 25.05.2022 | 03.06.2022 | modifié | RO/AGS 2022-040 |
 | Art. A1-1 al. 2, d) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
 | Art. A1-1 al. 2, e) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
 | Art. A1-1 al. 2, f) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
@@ -253,8 +260,10 @@ RCV BO/Abl. 19/2002
 | Art. A1-1 al. 9, c) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
 | Art. A1-1 al. 9, d) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
 | Art. A1-1 al. 9, e) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 9, e) | 25.05.2022 | 03.06.2022 | modifié | RO/AGS 2022-040 |
 | Art. A1-1 al. 9, f) | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
 | Art. A1-1 al. 9, g) | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
+| Art. A1-1 al. 9, h) | 25.05.2022 | 03.06.2022 | introduit | RO/AGS 2022-040 |
 | Art. A1-1 al. 10 | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
 | Art. A1-1 al. 10, a) | 13.07.2020 | 17.07.2020 | introduit | RO/AGS 2020-056 |
 | Art. A1-1 al. 10, b) | 13.07.2020 | 17.07.2020 | introduit | RO/AGS 2020-056 |

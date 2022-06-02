@@ -1,27 +1,27 @@
 ---
 jurisdiction: "VS"
 number: "822.201"
-title: "Reglement betreffend die Ladenöffnung"
+title: "Reglement über die Ladenöffnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/822.201/versions/2715/show_as_json"
+version: "2022-06-03"
+source: "https://lex.vs.ch/api/fr/texts_of_law/822.201/versions/3037/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18739"
 format: "lexwork"
 ---
 
 822.201
 
-Reglement<br>betreffend die Ladenöffnung
+Reglement<br>über die Ladenöffnung \*
 
-vom 23.10.2002 (Stand 01.01.2021)
+vom 23.10.2002 (Stand 03.06.2022)
 
 Der Staatsrat des Kantons Wallis
 
 eingesehen Artikel 17 des Gesetzes betreffend die Ladenöffnung vom 22. März 2002 (LöG);
 
-auf Antrag des Departements für Volkswirtschaft, Institutionen und Sicherheit,
+auf Antrag des für die Volkswirtschaft zuständigen Departements, \*
 
-beschliesst:
+verordnet:
 
 ###### Art. 1 Zuständige kantonale Behörde
 
@@ -124,9 +124,10 @@ beschliesst:
 - b) \* Evolène;
 - c) \* Hérémence: Les Masses;
 - d) \* Mont-Noble;
-- e) \* Vex.
+- e) \* Vex;
 - f) \* …
 - g) \* …
+- h) \* St-Martin.
 
 <sup>10</sup> Bezirk Sitten: \*
 
@@ -219,12 +220,18 @@ CSW BO/Abl. 19/2002
 | 13.07.2020 | 17.07.2020 | Art. A1-1 Abs. 13, c), 2. | aufgehoben | RO/AGS 2020-056 |
 | 13.07.2020 | 17.07.2020 | Art. A1-1 Abs. 13, d) | eingefügt | RO/AGS 2020-056 |
 | 07.10.2020 | 01.01.2021 | Art. A1-1 Abs. 13, a) | geändert | RO/AGS 2020-077 |
+| 25.05.2022 | 03.06.2022 | Erlasstitel | geändert | RO/AGS 2022-040 |
+| 25.05.2022 | 03.06.2022 | Ingress | geändert | RO/AGS 2022-040 |
+| 25.05.2022 | 03.06.2022 | Art. A1-1 Abs. 9, e) | geändert | RO/AGS 2022-040 |
+| 25.05.2022 | 03.06.2022 | Art. A1-1 Abs. 9, h) | eingefügt | RO/AGS 2022-040 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 23.10.2002 | 01.11.2002 | Erstfassung | BO/Abl. 19/2002 |
+| Erlasstitel | 25.05.2022 | 03.06.2022 | geändert | RO/AGS 2022-040 |
+| Ingress | 25.05.2022 | 03.06.2022 | geändert | RO/AGS 2022-040 |
 | Art. A1-1 Abs. 2, d) | 13.07.2020 | 17.07.2020 | geändert | RO/AGS 2020-056 |
 | Art. A1-1 Abs. 2, e) | 13.07.2020 | 17.07.2020 | geändert | RO/AGS 2020-056 |
 | Art. A1-1 Abs. 2, f) | 13.07.2020 | 17.07.2020 | geändert | RO/AGS 2020-056 |
@@ -253,8 +260,10 @@ CSW BO/Abl. 19/2002
 | Art. A1-1 Abs. 9, c) | 13.07.2020 | 17.07.2020 | geändert | RO/AGS 2020-056 |
 | Art. A1-1 Abs. 9, d) | 13.07.2020 | 17.07.2020 | geändert | RO/AGS 2020-056 |
 | Art. A1-1 Abs. 9, e) | 13.07.2020 | 17.07.2020 | geändert | RO/AGS 2020-056 |
+| Art. A1-1 Abs. 9, e) | 25.05.2022 | 03.06.2022 | geändert | RO/AGS 2022-040 |
 | Art. A1-1 Abs. 9, f) | 13.07.2020 | 17.07.2020 | aufgehoben | RO/AGS 2020-056 |
 | Art. A1-1 Abs. 9, g) | 13.07.2020 | 17.07.2020 | aufgehoben | RO/AGS 2020-056 |
+| Art. A1-1 Abs. 9, h) | 25.05.2022 | 03.06.2022 | eingefügt | RO/AGS 2022-040 |
 | Art. A1-1 Abs. 10 | 13.07.2020 | 17.07.2020 | geändert | RO/AGS 2020-056 |
 | Art. A1-1 Abs. 10, a) | 13.07.2020 | 17.07.2020 | eingefügt | RO/AGS 2020-056 |
 | Art. A1-1 Abs. 10, b) | 13.07.2020 | 17.07.2020 | eingefügt | RO/AGS 2020-056 |
