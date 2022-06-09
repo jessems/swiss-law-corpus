@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2022-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220529/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220529-it-xml-1.xml"
+version: "2022-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220610/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220610-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 29 maggio 2022)
+del 4 marzo 2022 (Stato 10 giugno 2022) (Stato 10 giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -1611,19 +1611,21 @@ Allegato 20
 |---|---|---|
 |  | 0306 | Crostacei, anche sgusciati, vivi, freschi, refrigerati, congelati, secchi, salati o in salamoia; crostacei affumicati, anche sgusciati, anche cotti prima o durante l’affumicatura; crostacei non sgusciati, cotti in acqua o al vapore, anche refrigerati, congelati, secchi, salati o in salamoia |
 |  | 1604 31 | Caviale |
-|  | 1604 32 | Succedanei di caviale |
+|  | 1604 32 | Succedanei del caviale |
+|  | 2208 | Alcole etilico, non denaturato con titolo alcolometrico volumico inferiore a 80 % vol; acquaviti, liquori e altre bevande contenenti alcole di distillazione |
+|  | 2303 | Residui della fabbricazione degli amidi e residui simili, polpe di barbabietole, cascami di canne da zucchero ed altri cascami della fabbricazione dello zucchero, avanzi della fabbricazione della birra o della distillazione degli alcoli, anche agglomerati in forma di pellets |
 |  | 2523 | Cementi idraulici (compresi i cementi non polverizzati detti «clinkers»), anche colorati |
 | ex | 2825 | Idrazina e idrossilammina e loro sali inorganici; altre basi inorganiche; altri ossidi, idrossidi e perossidi di metalli, a eccezione delle voci 2825 20 e 2825 30 |
 | ex | 2835 | Fosfinati (ipofosfiti), fosfonati (fosfiti) e fosfati; polifosfati, di costituzione chimica definita o no, a eccezione della voce 2835 26 |
-| ex | 2901 | Idrocarburi aciclici diversi da dalla voce 2901 10 |
+| ex | 2901 | Idrocarburi aciclici, diversi da dalla voce 2901 10 |
 |  | 2902 | Idrocarburi ciclici |
 | ex | 2905 | Alcoli aciclici e loro derivati alogenati, solfonati, nitrati o nitrosi, a eccezione della voce 2905 11 |
 |  | 2907 | Fenoli; fenoli-alcoli |
-|  | 2909 | Eteri, alcoli eteri, fenoli eteri, alcoli fenoli eteri, perossidi di alcool, perossidi di etere, perossidi di acetale e perossidi di emiacetale, perossidi di chetoni (chimicamente definiti o meno), e loro derivati alogenati, solfonati, nitrati o nitrosi: |
+|  | 2909 | Eteri, eteri-alcoli, eteri-fenoli, eteri-alcoli-fenoli, perossidi di alcoli, perossidi di eteri, perossidi di acetali ed emiacetali, perossidi di chetoni (di costituzione chimica definita o no) e loro derivati alogenati, solfonati, nitrati o nitrosi |
 |  | 3104 20 | Cloruro di potassio |
 |  | 3105 20 | Concimi minerali o chimici contenenti i tre elementi fertilizzanti: azoto, fosforo e potassio |
 |  | 3105 60 | Concimi minerali o chimici contenenti i due elementi fertilizzanti fosforo e potassio |
-| ex | 3105 90 | Altri concimi contenenti cloruro di potassio |
+| ex | 310590 | Altri concimi contenenti cloruro di potassio |
 |  | 3902 | Polimeri di propilene o di altre olefine, in forme primarie |
 |  | 4011 | Pneumatici nuovi, di gomma |
 |  | 44 | Legno, carbone di legna e lavori di legno |
@@ -1632,16 +1634,16 @@ Allegato 20
 |  | 6810 | Lavori di cemento, di calcestruzzo o di pietra artificiale, anche armati |
 |  | 7005 | Vetro flottato e levigato o smerigliato su una o entrambe le facce, in lastre o in fogli, anche con strato assorbente, riflettente o non riflettente, ma non altrimenti lavorato |
 |  | 7007 | Vetro di sicurezza, costituito da vetri temperati o formati da fogli aderenti fra loro |
-|  | 7010 | Damigiane, bottiglie, boccette, barattoli, vasi, imballaggi tubolari, ampolle e altri recipienti per il trasporto o l’imballaggio, di vetro; barattoli per conserve, di vetro; tappi, coperchi e altri dispositivi di chiusura, di vetro |
-|  | 7019 | Fibre di vetro (compresa la lana di vetro) e lavori di queste materie (per esempio: filati, filati accoppiati in parallelo senza torsione (rovings), tessuti): |
-|  | 7106 | Argento (compreso l’argento dorato e l’argento platinato), greggio o semilavorato, o in polvere |
+|  | 7010 | Damigiane, bottiglie, boccette, barattoli, vasi, imballaggi tubolari, ampolle ed altri recipienti per il trasporto o l’imballaggio, di vetro; barattoli per conserve, di vetro; tappi, coperchi e altri dispositivi di chiusura, di vetro |
+|  | 7019 | Fibre di vetro (compresa la lana di vetro) e lavori di queste materie (per esempio: filati, filati accoppiati in parallelo senza torsione (rovings), tessuti) |
+|  | 7106 | Argento (compreso l’argento dorato e l’argento platinato) greggio o semilavorato, o in polvere |
 |  | 7606 | Lamiere e nastri di alluminio, di spessore superiore a 0,2 mm |
 |  | 7801 | Piombo greggio |
-| ex | 8411 | Turboreattori, turbopropulsori e altre turbine a gas, escluse le parti per turboreattori o turbopropulsori della voce 8411 91 |
-|  | 8431 | Parti riconoscibili come destinate, esclusivamente o principalmente, alle macchine o apparecchi delle voci da 8425 a 8430 |
+| ex | 8411 | Turboreattori, turbopropulsori e altre turbine a gas, esclusi pezzi di turboreattori o di turboeliche della voce 8411 91 |
+|  | 8431 | Parti riconoscibili come destinate esclusivamente o principalmente alle macchine o apparecchi delle voci da 8425 a 8430 |
 |  | 8901 | Piroscafi, navi da crociera, navi traghetto, navi mercantili, maone e navi simili per il trasporto di persone o di merci |
 |  | 8904 | Rimorchiatori e spintori |
-|  | 8905 | Navi-faro, navi-pompa, draghe, pontoni-gru e altri natanti la cui navigazione ha carattere soltanto accessorio rispetto alla loro funzione principale; bacini galleggianti; piattaforme di perforazione o di sfruttamento, galleggianti o sommergibili |
+|  | 8905 | Navi-faro, navi-pompa, draghe, pontoni-gru ed altri natanti la cui navigazione ha carattere soltanto accessorio rispetto alla loro funzione principale; bacini galleggianti; piattaforme di perforazione o di sfruttamento, galleggianti o sommergibili |
 |  | 9403 | Altri mobili e loro parti |
 
 Allegato 21
@@ -1781,14 +1783,14 @@ Allegato 23
 [^101]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
 [^102]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
 [^103]: Introdotto dal n. I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^104]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
-[^105]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
-[^106]: L’all. non è pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
-[^107]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
-[^108]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
-[^109]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
-[^110]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
-[^111]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
-[^112]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
-[^113]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi.
-[^114]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi.
+[^104]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
+[^105]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
+[^106]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
+[^107]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
+[^108]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
+[^109]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
+[^110]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
+[^111]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
+[^112]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
+[^113]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
+[^114]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
