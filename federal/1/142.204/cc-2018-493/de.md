@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Verordnung vom 15. August 2018 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2022-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20220501/de/xml/fedlex-data-admin-ch-eli-cc-2018-493-20220501-de-xml-2.xml"
+version: "2022-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20220610/de/xml/fedlex-data-admin-ch-eli-cc-2018-493-20220610-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Einreise und die Visumerteilung
 
 (VEV)
 
-vom 15. August 2018 (Stand am 1. Mai 2022)
+vom 15. August 2018 (Stand am 10. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -172,7 +172,7 @@ In Abweichung von Absatz 1 sind folgende Personen von der Visumpflicht für kurz
 - g.[^40] Inhaberinnen und Inhaber eines gültigen Reiseausweises für Staatenlose, der von einem EU- oder EFTA-Mitgliedstaat oder vom Vereinigten Königreich nach dem Übereinkommen vom 28. September 1954[^41] über die Rechtsstellung der Staatenlosen ausgestellt wurde, sofern sie sich in diesem Staat aufhalten;
 - h.[^42] Angehörige von Streitkräften, die im Rahmen der Nordatlantikvertrags-Organisation (NATO) oder der Partnerschaft für den Frieden reisen und Inhaberinnen oder Inhaber der Ausweispapiere und Einsatzbefehle sind, die im NATO-Truppenstatut vom 19. Juni 1951[^43] vorgesehen sind.
 
-<sup>3</sup> Angehörige von Staaten und anderen Gebietskörperschaften, die in Anhang II der Verordnung (EU) 2018/1806 aufgeführt sind, unterstehen nicht der Visumpflicht für kurzfristige Aufenthalte.[^44]
+<sup>3</sup> Angehörige von Staaten und anderen Gebietskörperschaften, die in Anhang II der Verordnung (EU) 2018/1806 aufgeführt sind, unterstehen nicht der Visumpflicht für kurzfristige Aufenthalte. Vorbehalten bleiben die Durchführungsrechtsakte und delegierten Rechtsakte der Europäischen Kommission zur vorübergehenden Aussetzung der Befreiung von der Visumpflicht für den kurzfristigen Aufenthalt, die gestützt auf die Verordnung (EU) 2018/1806 erlassen wurden. Diese sind in Anhang 5 aufgeführt.[^44]
 
 <sup>4</sup>
 
@@ -964,6 +964,14 @@ Syrien
 
 Türkei
 
+Anhang 5
+
+(Art. 8 Abs. 3)
+
+# Durchführungsrechtsakte und delegierte Rechtsakte der Europäischen Kommission zur vorübergehenden Aussetzung der Befreiung von der Visumpflicht für den kurzfristigen Aufenthalt, die gestützt auf die Verordnung (EU) 2018/1806 erlassen wurden
+
+Durchführungsverordnung (EU) 2022/693 der Kommission vom 27. April 2022 über die vorübergehende Aussetzung der Befreiung von der Visumpflicht für Staatsangehörige Vanuatus, ABl. L 129 vom 3.5.2022, S. 18
+
 [^1]: SR 142.20
 [^2]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 [^3]: Verordnung (EU) Nr. 514/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 zur Festlegung allgemeiner Bestimmungen für den Asyl-, Migrations- und Integrationsfonds und das Instrument für die finanzielle Unterstützung der polizeilichen Zusammenarbeit, der Kriminalprävention und Kriminalitätsbekämpfung und des Krisenmanagements, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 112.
@@ -1007,7 +1015,7 @@ Türkei
 [^41]: SR 0.142.40
 [^42]: Eingefügt durch Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Mai 2022 (AS 2021 733).
 [^43]: SR 0.510.1, Anhang
-[^44]: Fassung gemäss Ziff. I der V vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6415).
+[^44]: Fassung gemäss Ziff. I der V vom 10. Juni 2022, in Kraft seit 10. Juni 2022 um 18 Uhr (AS 2022 344).
 [^45]: Fassung gemäss Ziff. I der V vom 16. Jan. 2019, in Kraft seit 15. Febr. 2019 (AS 2019 431).
 [^46]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Mai 2022 (AS 2021 733).
 [^47]: Fassung gemäss Ziff. I der V vom 1. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 602).

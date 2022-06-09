@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordonnance du 15 août 2018 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2022-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20220501/fr/xml/fedlex-data-admin-ch-eli-cc-2018-493-20220501-fr-xml-2.xml"
+version: "2022-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20220610/fr/xml/fedlex-data-admin-ch-eli-cc-2018-493-20220610-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’entrée et l’octroi de visas
 
 (OEV)
 
-du 15 août 2018 (Etat le 1<sup>er</sup> mai 2022)
+du 15 août 2018 (Etat le 10 juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -172,7 +172,7 @@ Sont libérées de l’obligation de visa de court séjour, en dérogation à l�
 - g.[^40] les titulaires d’un titre de voyage pour apatrides valable délivré par un État membre de l’UE ou de l’AELE ou par le Royaume-Uni, pour autant qu’ils séjournent dans cet État, conformément à la Convention du 28 septembre 1954 relative au statut des apatrides[^41];
 - h.[^42] les membres de forces armées qui voyagent dans le cadre de l’Organisation du Traité de l’Atlantique Nord (OTAN) ou du Partenariat pour la paix et qui sont titulaires de documents d’identité et d’ordres d’engagement prévus par le Statut des forces de l’OTAN du 19 juin 1951[^43].
 
-<sup>3</sup> Les ressortissants des États et des autres entités territoriales énumérés à l’annexe II du règlement (UE) 2018/1806 ne sont pas soumis à l’obligation de visa de court séjour.[^44]
+<sup>3</sup> Les ressortissants des États et des autres entités territoriales énumérés à l’annexe II du règlement (UE) 2018/1806 ne sont pas soumis à l’obligation de visa de court séjour. Les actes d’exécution et actes délégués de la Commission visant à suspendre temporairement l’obligation de visas de court séjour fondés sur le règlement (UE) 2010/1806 sont réservés. Ils sont mentionnés à l’annexe 5.[^44]
 
 <sup>4</sup>
 
@@ -956,6 +956,14 @@ Syrie
 
 Turquie
 
+Annexe 5
+
+(art. 8, al. 3)
+
+# Actes d’exécution et actes délégués de la Commission européenne portant suspension temporaire de l’exemption de visa pour les séjours de courte durée fondés sur le règlement (UE) 2018/1806
+
+Règlement d’exécution (UE) 2022/693 de la Commission du 27 avril 2022 relatif à la suspension temporaire de l’exemption de l’obligation de visa à l’égard des ressortissants du Vanuatu, JO L 129 du 3.5.2022, p. 18
+
 [^1]: RS 142.20.Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
 [^2]: Nouvelle teneur selon le ch. I de l’O du 13 mai 2020, en vigueur depuis le 15 juin 2020 (RO 2020 1837).
 [^3]: Règlement (UE) no 514/2014 du Parlement européen et du Conseil du 16 avril 2014 portant dispositions générales applicables au Fonds «Asile, migration et intégration» et à l’instrument de soutien financier à la coopération policière, à la prévention et à la répression de la criminalité, ainsi qu’à la gestion des crises, version du JO L 150 du 20.5.2014, p. 112.
@@ -999,7 +1007,7 @@ Turquie
 [^41]: RS 0.142.40
 [^42]: Introduite par le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er mai 2022 (RO 2021 733).
 [^43]: RS 0.510.1, annexe
-[^44]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6415).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 10 juin 2022, en vigueur depuis le 10 juin 2022 à 18 h 00 (RO 2022 344).
 [^45]: Nouvelle teneur selon le ch. I de l’O du 16 janv. 2019, en vigueur depuis le 15 fév. 2019 (RO 2019 431).
 [^46]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er mai 2022 (RO 2021 733).
 [^47]: Nouvelle teneur selon le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 602).
