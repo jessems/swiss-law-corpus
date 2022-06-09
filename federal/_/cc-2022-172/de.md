@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/172"
 title: "Verordnung vom 16. März 2022 über Massnahmen gegenüber Belarus"
 lang: "de"
-version: "2022-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20220427/de/xml/fedlex-data-admin-ch-eli-cc-2022-172-20220427-de-xml-1.xml"
+version: "2022-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20220610/de/xml/fedlex-data-admin-ch-eli-cc-2022-172-20220610-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Belarus
 
-vom 16. März 2022 (Stand am 27. April 2022)
+vom 16. März 2022 (Stand am 10. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
