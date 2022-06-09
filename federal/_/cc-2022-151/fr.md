@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordonnance du 4 mars 2022 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2022-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220529/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220529-fr-xml-1.xml"
+version: "2022-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220610/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220610-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures en lien avec la situation <br>en Ukraine
 
-du 4 mars 2022 (Etat le 29 mai 2022)
+du 4 mars 2022 (Etat le 10 juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1619,14 +1619,16 @@ Annexe 20
 |  | 0306 | Crustacés, même décortiqués, vivants, frais, réfrigérés, congelés, séchés, salés ou en saumure; crustacés, même décortiqués, fumés, même cuits avant ou pendant le fumage; crustacés non décortiqués, cuits à l’eau ou à la vapeur, même réfrigérés, congelés, séchés, salés ou en saumure |
 |  | 1604 31 | Caviar |
 |  | 1604 32 | Succédanés de caviar |
+|  | 2208 | Alcool éthylique non dénaturé d’un titre alcoométrique volumique de moins de 80 % vol; eaux-de-vie, liqueurs et autres boissons spiritueuses: |
+|  | 2303 | Résidus d’amidonnerie et résidus similaires, pulpes de betteraves, bagasses de cannes à sucre et autres déchets de sucrerie, drêches et déchets de brasserie ou de distillerie, même agglomérés sous forme de pellets |
 |  | 2523 | Ciments hydrauliques (y compris les ciments non pulvérisés dits «clinkers»), même colorés |
-| ex | 2825 | Hydrazine et hydroxylamine et leurs sels inorganiques; autres bases inorganiques; autres oxydes, hydroxydes et peroxydes de métaux, à l’exclusion des ceux des n<sup>os</sup> 2825 20 et 2825 30 |
+| ex | 2825 | Hydrazine et hydroxylamine et leurs sels inorganiques; autres bases inorganiques; autres oxydes, hydroxydes et peroxydes de métaux, à l’exclusion de ceux des n<sup>os</sup> 2825 20 et 2825 30 |
 | ex | 2835 | Phosphinates (hypophosphites), phosphonates (phosphites) et phosphates; polyphosphates, de constitution chimique définie ou non, à l’exclusion des phosphates du n<sup>o</sup> 2835 26 |
-| ex | 2901 | Hydrocarbures acycliques, à l’exclusion des hydrocarbures du no 2901 10 |
+| ex | 2901 | Hydrocarbures acycliques, à l’exclusion du n<sup>o</sup> 2901 10 |
 |  | 2902 | Hydrocarbures cycliques |
-|  | ex 2905 | Alcools acycliques et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés, à l’exclusion de ceux du n<sup>o</sup> 2905 11 |
+| ex | 2905 | Alcools acycliques et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés, à l’exclusion de ceux du n<sup>o</sup> 2905 11 |
 |  | 2907 | Phénols; phénols-alcools |
-|  | 2909 | Éthers, éthers-alcools, éthers-phénols, éthers-alcools-phénols, peroxydes d’alcools, peroxydes d’éthers, peroxydes d’acétals et d’hémi-acétals, peroxydes de cétones (de constitution chimique définie ou non), et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés |
+|  | 2909 | Éthers, éthers-alcools, éthers-phénols, éthers-alcools-phénols, peroxydes d’alcools, peroxydes d’éthers, peroxydes d’acétals et d’hémi-acétals, peroxydes de cétones (de constitution chimique définie ou non) et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés |
 |  | 3104 20 | Chlorure de potassium |
 |  | 3105 20 | Engrais minéraux ou chimiques contenant les trois éléments fertilisants: azote, phosphore et potassium |
 |  | 3105 60 | Engrais minéraux ou chimiques contenant les deux éléments fertilisants: phosphore et potassium |
@@ -1635,7 +1637,7 @@ Annexe 20
 |  | 4011 | Pneumatiques neufs, en caoutchouc |
 |  | 44 | Bois, charbon de bois et ouvrages en bois |
 |  | 4705 | Pâtes de bois obtenues par la combinaison d’un traitement mécanique et d’un traitement chimique |
-|  | 4804 | Papiers et cartons Kraft, non couchés ni enduits, en rouleaux ou en feuilles, autres que ceux des n<sup>os</sup> 4802 ou 4803 |
+|  | 4804 | Papiers et cartons kraft, non couchés ni enduits, en rouleaux ou en feuilles, autres que ceux du n<sup>o</sup> 4802 ou 4803 |
 |  | 6810 | Ouvrages en ciment, en béton ou en pierre artificielle, même armés |
 |  | 7005 | Glace (verre flotté et verre douci ou poli sur une ou deux faces) en plaques ou en feuilles, même à couche absorbante, réfléchissante ou non réfléchissante, mais non autrement travaillée |
 |  | 7007 | Verre de sécurité, consistant en verres trempés ou formés de feuilles contre-collées |
@@ -1644,7 +1646,7 @@ Annexe 20
 |  | 7106 | Argent (y compris l’argent doré ou vermeil et l’argent platiné), sous formes brutes ou mi-ouvrées, ou en poudre |
 |  | 7606 | Tôles et bandes en aluminium, d’une épaisseur excédant 0,2 mm |
 |  | 7801 | Plomb sous forme brute |
-| ex | 8411 | Turboréacteurs, turbopropulseurs et autres turbines à gaz, à l’exception des parties destinées aux turboréacteurs et turbopropulseurs du n<sup>o</sup> 8411 91 |
+| ex | 8411 | Turboréacteurs, turbopropulseurs et autres turbines à gaz, à l’exception des pièces de turboréacteurs ou de turbopropulseurs du n<sup>o</sup> 8411 91 |
 |  | 8431 | Parties reconnaissables comme étant exclusivement ou principalement destinées aux machines ou appareils des n<sup>os</sup> 8425 à 8430 |
 |  | 8901 | Paquebots, bateaux de croisières, transbordeurs, cargos, péniches et bateaux similaires pour le transport de personnes ou de marchandises |
 |  | 8904 | Remorqueurs et bateaux-pousseurs |
@@ -1789,14 +1791,14 @@ Annexe 23
 [^102]: Introduit par le ch. I de l’O du 27 avr. 2022 , en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 260).
 [^103]: Introduit par le ch. I de l’O du 27 avr. 2022 , en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 260).
 [^104]: Introduit par le ch. I de l’O du 27 avr. 2022 , en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 260).
-[^105]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
-[^106]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
-[^107]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
+[^105]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
+[^106]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
+[^107]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
 [^108]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
-[^109]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
-[^110]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
-[^111]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
-[^112]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
-[^113]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
-[^114]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
-[^115]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
+[^109]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
+[^110]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
+[^111]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
+[^112]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
+[^113]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
+[^114]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
+[^115]: L’annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Économie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
