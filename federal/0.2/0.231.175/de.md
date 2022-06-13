@@ -4,8 +4,8 @@ sr: "0.231.175"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/186"
 title: "Vertrag von Marrakesch vom 27. Juni 2013 über die Erleichterung des Zugangs zu veröffentlichten Werken für blinde, sehbehinderte oder sonst lesebehinderte Menschen (mit vereinbarten Erklärungen)"
 lang: "de"
-version: "2021-06-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20210628/de/xml/fedlex-data-admin-ch-eli-cc-2020-186-20210628-de-xml-1.xml"
+version: "2022-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20220614/de/xml/fedlex-data-admin-ch-eli-cc-2020-186-20220614-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. Februar 2020
 
 In Kraft getreten für die Schweiz am 11. Mai 2020
 
-(Stand am 28. Juni 2021)
+(Stand am 14. Juni 2022)
 
 Die Vertragsparteien,
 
@@ -290,7 +290,7 @@ Vereinbarte Erklärung zu Artikel 10 Absatz 2
 
 In Bezug auf Werke, die Werke im Sinne von Artikel 2 Buchstabe a) dieses Vertrags bilden, einschliesslich Werke in Audioformat, gelten die in diesem Vertrag vorgesehenen Beschränkungen und Ausnahmen *mutatis mutandis* und sofern für die Erstellung, Verbreitung und Bereitstellung des Werkexemplars in einer zugänglichen Form an die Begünstigten notwendig auch für die verwandten Schutzrechte.
 
-Geltungsbereich am 28. Juni 2021
+Geltungsbereich am 14. Juni 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -307,6 +307,8 @@ Geltungsbereich am 28. Juni 2021
 | Brasilien | 11. Dezember | 2015 | 30. September | 2016 |
 | Burkina Faso | 31. Juli | 2017 | 31. Oktober | 2017 |
 | Chile | 10. Mai | 2016 | 30. September | 2016 |
+| China* <sup>a</sup> | 5. Februar | 2022 | 5. Mai | 2022 |
+| Hongkong* | 5. Februar | 2022 | 5. Mai | 2022 |
 | Cook-Inseln | 19. März | 2019 B | 19. Juni | 2019 |
 | Costa Rica | 9. Oktober | 2017 | 9. Januar | 2018 |
 | Côte d’Ivoire | 17. September | 2020 | 17. Dezember | 2020 |
@@ -318,10 +320,12 @@ Geltungsbereich am 28. Juni 2021
 | Guatemala | 29. Juni | 2016 | 30. September | 2016 |
 | Honduras | 29. März | 2017 B | 29. Juni | 2017 |
 | Indien | 24. Juni | 2014 | 30. September | 2016 |
-| Indonesien | 28. Januar | 2020 | 28. April | 2021 |
+| Indonesien | 28. Januar | 2020 | 28. April | 2020 |
+| Island | 9. Dezember | 2021 B | 9. März | 2022 |
 | Israel | 21. März | 2016 B | 30. September | 2016 |
 | Japan* | 1. Oktober | 2018 B | 1. Januar | 2019 |
 | Jordanien | 26. Juni | 2018 | 26. September | 2018 |
+| Kamerun | 5. Oktober | 2021 | 5. Januar | 2022 |
 | Kanada* | 30. Juni | 2016 B | 30. September | 2016 |
 | Kap Verde | 22. Februar | 2019 B | 22. Mai | 2019 |
 | Katar | 24. Oktober | 2018 B | 24. Januar | 2019 |
@@ -333,6 +337,8 @@ Geltungsbereich am 28. Juni 2021
 | Korea (Süd-) | 8. Oktober | 2015 | 30. September | 2016 |
 | Lesotho | 30. April | 2018 B | 30. Juli | 2018 |
 | Liberia | 6. Oktober | 2016 B | 6. Januar | 2017 |
+| Liechtenstein | 22. September | 2021 B | 22. Dezember | 2021 |
+| Malaysia | 31. März | 2022 B | 30. Juni | 2022 |
 | Malawi | 14. Juli | 2017 B | 14. Oktober | 2017 |
 | Mali | 16. Dezember | 2014 | 30. September | 2016 |
 | Marokko* | 15. Mai | 2019 | 15. August | 2019 |
@@ -341,14 +347,17 @@ Geltungsbereich am 28. Juni 2021
 | Mexiko | 29. Juli | 2015 | 30. September | 2016 |
 | Moldau | 19. Februar | 2018 | 19. Mai | 2018 |
 | Mongolei | 23. September | 2015 | 30. September | 2016 |
+| Montenegro | 8. März | 2022 B | 8. Juni | 2022 |
 | Neuseeland | 4. Oktober | 2019 B | 4. Januar | 2020 |
 | Tokelau | 4. Oktober | 2019 B | 4. Januar | 2020 |
 | Nicaragua | 16. Januar | 2020 B | 16. April | 2020 |
 | Nigeria | 4. Oktober | 2017 | 4. Januar | 2018 |
+| Norwegen | 31. August | 2021 | 30. November | 2021 |
 | Panama | 10. Februar | 2017 | 10. Mai | 2017 |
 | Paraguay | 20. Januar | 2015 | 30. September | 2016 |
 | Peru | 2. Februar | 2016 | 30. September | 2016 |
 | Philippinen | 18. Dezember | 2018 B | 18. März | 2019 |
+| Ruanda | 25. Oktober | 2021 B | 25. Januar | 2022 |
 | Russland | 8. Februar | 2018 B | 8. Mai | 2018 |
 | San Marino | 2. Juni | 2020 | 2. September | 2020 |
 | São Tomé und Príncipe | 15. Oktober | 2020 | 15. Januar | 2021 |
@@ -358,7 +367,7 @@ Geltungsbereich am 28. Juni 2021
 | Simbabwe | 12. September | 2019 | 12. Dezember | 2019 |
 | Singapur | 30. März | 2015 B | 30. September | 2016 |
 | Sri Lanka | 5. Oktober | 2016 B | 5. Januar | 2017 |
-| St. Lucia | 11. Juni | 2020 | 11. September | 2020 |
+| St. Lucia | 11. Juni | 2020 B | 11. September | 2020 |
 | St. Vincent und die Grenadinen | 5. September | 2016 B | 5. Dezember | 2016 |
 | Tadschikistan | 27. Februar | 2019 B | 27. Mai | 2019 |
 | Tansania | 8. April | 2020 | 8. Juli | 2020 |
@@ -368,7 +377,8 @@ Geltungsbereich am 28. Juni 2021
 | Turkmenistan | 15. Oktober | 2020 B | 15. Januar | 2021 |
 | Uganda | 23. April | 2018 | 23. Juli | 2018 |
 | Uruguay | 1. Dezember | 2014 | 30. September | 2016 |
-| Vanuatu | 6. Mai | 2020 | 6. August | 2020 |
+| Usbekistan | 7. März | 2022 B | 7. Juni | 2022 |
+| Vanuatu | 6. Mai | 2020 B | 6. August | 2020 |
 | Venezuela | 2. Oktober | 2019 B | 2. Januar | 2020 |
 | Vereinigte Arabische Emirate | 15. Oktober | 2014 B | 30. September | 2016 |
 | Vereinigtes Königreich | 1. Oktober | 2020 | 1. Januar | 2021 |
@@ -378,7 +388,7 @@ Geltungsbereich am 28. Juni 2021
 | Jersey | 1. Oktober | 2020 | 1. Januar | 2021 |
 | Vereinigte Staaten | 8. Februar | 2019 | 8. Mai | 2019 |
 | Zentralafrikanische Republik | 19. August | 2020 | 19. November | 2020 |
-| * Vorbehalte und ErklärungenDie Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen <br>oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Der Vertrag von Marrakesch gilt nicht für Macao. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 des BB vom 21. Juni 2019 (AS 2020 1013).
 [^2]: SR 0.109
