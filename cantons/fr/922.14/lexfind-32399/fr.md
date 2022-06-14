@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Verordnung über die Jagd auf das Wildschwein"
 lang: "fr"
-version: "2021-06-15"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.14/versions/6851/show_as_json"
+version: "2022-06-15"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.14/versions/7485/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32399"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Ordonnance concernant la chasse du sanglier
 
-du 01.06.2021 (version entrée en vigueur le 15.06.2021)
+du 24.05.2022 (version entrée en vigueur le 15.06.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
-Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammifères et oiseaux sauvages (LChP) ainsi que son ordonnance du 29 février 1988 (OChP);
+Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammifères et oiseaux sauvages (LChP), ainsi que son ordonnance du 29 février 1988 (OChP);
 
 Vu l'ordonnance fédérale du 21 janvier 1991 sur les réserves d'oiseaux d'eau et de migrateurs d'importance internationale et nationale (OROEM);
 
@@ -31,13 +31,13 @@ Arrête:
 
 ###### Art. 1 But et champ d'application
 
-<sup>1</sup> La présente ordonnance a pour but d'ouvrir la période de chasse du sanglier aux mois de juillet et août 2021, afin de réduire les dommages causés dans le domaine agricole.
+<sup>1</sup> La présente ordonnance a pour but d'ouvrir la période de chasse du sanglier aux mois de juillet et août 2022, afin de réduire les dommages causés dans le domaine agricole.
 
 <sup>2</sup> Pour le reste, les législations fédérale et cantonale sur la chasse sont applicables.
 
 ###### Art. 2 Lieux
 
-<sup>1</sup> La chasse du sanglier a lieu en plaine et en montagne dans les secteurs suivants: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 1001, 1002, 1004, 1005, 1101, 1103, 1301, 1302, 1303, 1305, 1306, 1401, 1405, 1406, 1501, 1502 et 1503.
+<sup>1</sup> La chasse du sanglier a lieu en plaine et en montagne dans les secteurs suivants: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0804, 0903, 0904, 0905, 1001, 1002, 1004, 1005, 1101, 1103, 1301, 1302, 1303, 1305, 1306, 1401, 1405, 1406, 1501, 1502 et 1503.
 
 [Bild]
 
@@ -65,7 +65,7 @@ Arrête:
 
 <sup>1</sup> La participation à la chasse d'été du sanglier est subordonnée à l'acquisition du permis de base ainsi que d'un permis spécial, moyennant paiement d'une taxe de 50 francs.
 
-<sup>2</sup> Le permis spécial doit être retiré auprès de la préfecture du 15 au 30 juin 2021.
+<sup>2</sup> Le permis spécial doit être retiré auprès de la préfecture du 15 au 30 juin 2022.
 
 ###### Art. 7 Annonce et contrôle des animaux abattus
 
@@ -77,16 +77,16 @@ Arrête:
 
 <sup>1</sup> Constituent des contraventions, au sens de l'article 54 al. 1 let. b et al. 3 LCha, les infractions aux articles 2 à 7 de la présente ordonnance.
 
-2021_064
+2022_058
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 01.06.2021 | Acte | acte de base | 15.06.2021 | 2021_064 |
+| 24.05.2022 | Acte | acte de base | 15.06.2022 | 2022_058 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 01.06.2021 | 15.06.2021 | 2021_064 |
+| Acte | acte de base | 24.05.2022 | 15.06.2022 | 2022_058 |
