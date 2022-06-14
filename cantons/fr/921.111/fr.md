@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.111"
 title: "Verordnung ILFD über die Festlegung der Forstkreise"
 lang: "fr"
-version: "2017-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.111/versions/5707/show_as_json"
+version: "2022-06-15"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.111/versions/7486/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6639"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DIAF fixant la délimitation des arrondissements forestiers
 
-du 08.01.2016 (version entrée en vigueur le 01.04.2017)
+du 08.01.2016 (version entrée en vigueur le 15.06.2022)
 
 La Direction des institutions, de l'agriculture et des forêts
 
@@ -37,7 +37,7 @@ Adopte ce qui suit:
 <sup>1</sup> Le II<sup>e</sup> arrondissement forestier «Singine–Lac, communes des corporations forestières Galm et Lac de Morat» est composé des territoires suivants:
 
 - a) pour le district de la Singine, toutes les communes du district;
-- b) pour le district du Lac, la forêt domaniale du Galm ainsi que les communes de Fräschels, Galmiz, Gempenach, Greng, Gurmels, Kerzers, Kleinbösingen, Mont-Vully, Morat, Muntelier, Ried bei Kerzers et Ulmiz.
+- b) pour le district du Lac, la forêt domaniale du Galm ainsi que les communes de Fräschels, Greng, Gurmels, Kerzers, Kleinbösingen, Mont-Vully, Morat, Muntelier, Ried bei Kerzers et Ulmiz.
 
 ###### Art. 3
 
@@ -59,6 +59,7 @@ Adopte ce qui suit:
 |---|---|---|---|---|
 | 08.01.2016 | Acte | acte de base | 01.03.2016 | 2016_005 |
 | 24.03.2017 | Art. 1 | modifié | 01.04.2017 | 2017_025 |
+| 31.05.2022 | Art. 2 al. 1, b) | modifié | 15.06.2022 | 2022_060 |
 
 # Tableau des modifications – Par article
 
@@ -66,3 +67,4 @@ Adopte ce qui suit:
 |---|---|---|---|---|
 | Acte | acte de base | 08.01.2016 | 01.03.2016 | 2016_005 |
 | Art. 1 | modifié | 24.03.2017 | 01.04.2017 | 2017_025 |
+| Art. 2 al. 1, b) | modifié | 31.05.2022 | 15.06.2022 | 2022_060 |

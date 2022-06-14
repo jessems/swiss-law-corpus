@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.111"
 title: "Verordnung ILFD über die Festlegung der Forstkreise"
 lang: "de"
-version: "2017-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.111/versions/5707/show_as_json"
+version: "2022-06-15"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.111/versions/7486/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6639"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung ILFD über die Festlegung der Forstkreise
 
-vom 08.01.2016 (Fassung in Kraft getreten am 01.04.2017)
+vom 08.01.2016 (Fassung in Kraft getreten am 15.06.2022)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
@@ -37,7 +37,7 @@ beschliesst:
 <sup>1</sup> Der 2. Kreis «Sense–See, Gemeinden der Revierkörperschaften Galm und Murtensee» besteht aus den folgenden Gebieten:
 
 - a) für den Sensebezirk, alle Gemeinden des Bezirks;
-- b) für den Seebezirk, der Staatswald Galm und die Gemeinden Fräschels, Galmiz, Gempenach, Greng, Gurmels, Kerzers, Kleinbösingen, Mont-Vully, Muntelier, Murten, Ried bei Kerzers und Ulmiz.
+- b) für den Seebezirk, der Staatswald Galm und die Gemeinden Fräschels, Greng, Gurmels, Kerzers, Kleinbösingen, Mont-Vully, Muntelier, Murten, Ried bei Kerzers und Ulmiz.
 
 ###### Art. 3
 
@@ -59,6 +59,7 @@ beschliesst:
 |---|---|---|---|---|
 | 08.01.2016 | Erlass | Grunderlass | 01.03.2016 | 2016_005 |
 | 24.03.2017 | Art. 1 | geändert | 01.04.2017 | 2017_025 |
+| 31.05.2022 | Art. 2 Abs. 1, b) | geändert | 15.06.2022 | 2022_060 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -66,3 +67,4 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 08.01.2016 | 01.03.2016 | 2016_005 |
 | Art. 1 | geändert | 24.03.2017 | 01.04.2017 | 2017_025 |
+| Art. 2 Abs. 1, b) | geändert | 31.05.2022 | 15.06.2022 | 2022_060 |
