@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170.1"
 title: "Dekret zum Gesetz über die Organisation der Gerichte"
 lang: "de"
-version: "2021-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/170.1/versions/2960/show_as_json"
+version: "2022-06-16"
+source: "https://bl.clex.ch/api/de/texts_of_law/170.1/versions/3350/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2992"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>zum Gesetz über die Organisation der Gerichte \*
 
 (Gerichtsorganisationsdekret, GOD)
 
-Vom 22.02.2001 (Stand 01.01.2021)
+Vom 22.02.2001 (Stand 16.06.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -74,7 +74,7 @@ beschliesst:
 
 ###### § 4 \* Strafgericht
 
-<sup>1</sup> Das Strafgericht besteht aus 6 vollamtlichen Präsidien und insgesamt 20 Richterinnen und Richtern. \*
+<sup>1</sup> Das Strafgericht besteht aus 5 vollamtlichen und 2 teilamtlichen Präsidien, letztere je mit einem 50-%-Pensum, und insgesamt 20 Richterinnen und Richtern. \*
 
 <sup>2</sup> Das Strafgericht ergänzt sich aus den Richterinnen und Richtern des Jugendgerichts. \*
 
@@ -108,7 +108,7 @@ beschliesst:
 
 <sup>2</sup> Er teilt den Präsidien mit der Wahl das individuelle Pensum zu.
 
-<sup>3</sup> Der Landrat ist weder bei einer Gesamterneuerungswahl für eine Amtsperiode noch bei einer Ersatzwahl während der Amtsperiode an gerichtsinterne Pensenänderungen gebunden.
+<sup>3</sup> Das gemäss Abs. 2 mit der Wahl zugeteilte individuelle Pensum kann bei einer Wiederwahl nicht gegen den Willen des betroffenen Präsidiums anders zugeteilt werden. Hingegen ist der Landrat weder bei einer Gesamterneuerungswahl für eine Amtsperiode noch bei einer Ersatzwahl während einer Amtsperiode an gerichtsinterne Pensenänderungen gebunden. \*
 
 # 3 Schlussbestimmungen
 
@@ -128,7 +128,7 @@ GS 34.0216
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9014)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/13208)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -176,6 +176,9 @@ GS 34.0216
 | 17.05.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | GS 2018.069 |
 | 11.03.2021 | 01.01.2021 | § 2 Abs. 2<sup>bis</sup> | geändert | GS 2021.026 |
 | 11.03.2021 | 01.01.2021 | Anhang 1 | Inhalt geändert | GS 2021.026 |
+| 16.06.2022 | 16.06.2022 | § 4 Abs. 1 | geändert | GS 2022.061 |
+| 16.06.2022 | 16.06.2022 | § 7b Abs. 3 | geändert | GS 2022.061 |
+| 16.06.2022 | 16.06.2022 | Anhang 1 | Inhalt geändert | GS 2022.061 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -206,6 +209,7 @@ GS 34.0216
 | § 3 Abs. 3 | 17.10.2013 | 01.04.2014 | aufgehoben | GS 38.267 |
 | § 4 | 12.03.2009 | 12.03.2009 | totalrevidiert | GS 36.1043 |
 | § 4 Abs. 1 | 12.11.2009 | 01.01.2011 | geändert | GS 36.1233 |
+| § 4 Abs. 1 | 16.06.2022 | 16.06.2022 | geändert | GS 2022.061 |
 | § 4 Abs. 2 | 12.11.2009 | 01.04.2010 | eingefügt | GS 36.1233 |
 | § 5 | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.102 |
 | § 6 | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.102 |
@@ -218,11 +222,13 @@ GS 34.0216
 | § 7a | 17.10.2013 | 01.04.2014 | eingefügt | GS 38.267 |
 | Titel 2a | 17.05.2018 | 01.01.2019 | eingefügt | GS 2018.069 |
 | § 7b | 17.05.2018 | 01.01.2019 | eingefügt | GS 2018.069 |
+| § 7b Abs. 3 | 16.06.2022 | 16.06.2022 | geändert | GS 2022.061 |
 | § 8a | 12.03.2009 | 01.01.2011 | eingefügt | GS 37.102 |
 | Anhang 1 | 04.09.2014 | 01.01.2015 | Inhalt geändert | GS 2014.090 |
 | Anhang 1 | 11.12.2014 | 01.01.2015 | Inhalt geändert | GS 2014.116 |
 | Anhang 1 | 17.05.2018 | 01.01.2019 | Inhalt geändert | GS 2018.069 |
 | Anhang 1 | 11.03.2021 | 01.01.2021 | Inhalt geändert | GS 2021.026 |
+| Anhang 1 | 16.06.2022 | 16.06.2022 | Inhalt geändert | GS 2022.061 |
 
 [^1]: SGS 170
 [^2]: GS 32.820, SGS 170.5
