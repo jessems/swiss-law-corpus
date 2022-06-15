@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170.1"
 title: "Dekret zum Gesetz über die Organisation der Gerichte"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/200661/de"
+version: "2022-06-16"
+source: "https://www.lexfind.ch/tolv/252863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2992"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Dekret
 zum Gesetz über die Organisation der Gerichte *
 (Gerichtsorganisationsdekret, GOD)
-Vom 22. Februar 2001 (Stand 1. Januar 2021)
-
+Vom 22. Februar 2001 (Stand 16. Juni 2022)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 4 Abs. 3, § 9 Abs. 4, § 31 Abs. 5 und § 56 des Gerichtsorganisationsgesetzes vom 22. Februar 20011), *
 beschliesst:
@@ -40,7 +39,7 @@ Die Abteilung Verfassungs- und Verwaltungsrecht gliedert sich in die Fünferkamm
 3
 Die Abteilung Zivilrecht gliedert sich jeweils in die Dreierkammer und das Präsidium. *
 3bis
-Die Abteilung Strafrecht gliedert sich jeweils in die Fünferkammer, die Drei erkammer und die Präsidien. *
+Die Abteilung Strafrecht gliedert sich jeweils in die Fünferkammer, die Dreierkammer und die Präsidien. *
 4
 Die Abteilung Sozialversicherungsrecht gliedert sich in die Dreierkammer und
 das Präsidium.
@@ -96,8 +95,8 @@ Das Zivilkreisgericht Basel-Landschaft West mit Sitz in Arlesheim verfügt über
 § 4*
 Strafgericht
 1
-Das Strafgericht besteht aus 6 vollamtlichen Präsidien und insgesamt
-20 Richterinnen und Richtern. *
+Das Strafgericht besteht aus 5 vollamtlichen und 2 teilamtlichen Präsidien,
+letztere je mit einem 50-%-Pensum, und insgesamt 20 Richterinnen und Richtern. *
 2
 Das Strafgericht ergänzt sich aus den Richterinnen und Richtern des Jugendgerichts. *
 § 5*
@@ -108,11 +107,6 @@ Das Strafgericht ergänzt sich aus den Richterinnen und Richtern des Jugendgeric
 
 …
 
-§ 6a *
-Jugendgericht
-1
-Das Jugendgericht besteht aus 1 Gerichtskammer mit 1 Präsidium und
-4 Richterinnen und Richtern.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0216
@@ -121,8 +115,12 @@ GS 34.0216
 
 170.1
 
+§ 6a *
+Jugendgericht
+1
+Das Jugendgericht besteht aus 1 Gerichtskammer mit 1 Präsidium und
+4 Richterinnen und Richtern.
 2
-
 Das Präsidium des Jugendgerichts wird den Strafgerichtspräsidien übertragen; diese Funktion wird als zur Aufgabe gehörend bezeichnet.
 § 7
 Steuer- und Enteignungsgericht
@@ -150,42 +148,44 @@ Der Landrat wählt die Mitglieder der Gerichte in die Amtspositionen nach diesem
 2
 Er teilt den Präsidien mit der Wahl das individuelle Pensum zu.
 3
-Der Landrat ist weder bei einer Gesamterneuerungswahl für eine Amtsperiode noch bei einer Ersatzwahl während der Amtsperiode an gerichtsinterne
-Pensenänderungen gebunden.
-
-3 Schlussbestimmungen
-§ 8
-Aufhebung bisherigen Rechts
-1
-Das Dekret vom 15. Mai 19971) betreffend die Zahl der Gerichtskammern und
-der Gerichtsmitglieder wird aufgehoben.
-
-1) GS 32.820, SGS 170.5
+Das gemäss Abs. 2 mit der Wahl zugeteilte individuelle Pensum kann bei einer Wiederwahl nicht gegen den Willen des betroffenen Präsidiums anders zugeteilt werden. Hingegen ist der Landrat weder bei einer Gesamterneuerungswahl für eine Amtsperiode noch bei einer Ersatzwahl während einer Amtsperiode an gerichtsinterne Pensenänderungen gebunden. *
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0216
 
-4
-
 170.1
 
+4
+3 Schlussbestimmungen
+
+§ 8
+Aufhebung bisherigen Rechts
+1
+Das Dekret vom 15. Mai 19972) betreffend die Zahl der Gerichtskammern und
+der Gerichtsmitglieder wird aufgehoben.
 § 8a *
 
-Übergangsregelung im Hinblick auf die Schweizerische Strafprozessordnung2)
+Übergangsregelung im Hinblick auf die Schweizerische Strafprozessordnung3)
 1
 Das Verfahrensgericht in Strafsachen besteht bis zu seiner Auflösung (§ 157
-der Kantonsverfassung3)) aus 1 Gerichtskammer mit 1 teilamtlichen Präsidium
+der Kantonsverfassung4)) aus 1 Gerichtskammer mit 1 teilamtlichen Präsidium
 mit einem Pensum von höchstens 20 % eines Vollamts und 4 Richterinnen und
 Richtern.
 § 9
 Inkrafttreten
 1
-Der Regierungsrat beschliesst das Inkrafttreten. 4)
+Der Regierungsrat beschliesst das Inkrafttreten.5)
 
-2) SR 312.0
-3) SGS 100
-4) Vom Regierungsrat am 26. Juni 2001 auf den 1. April 2002 in Kraft gesetzt.
+2)
+3)
+4)
+5)
+
+GS 32.820, SGS 170.5
+SR 312.0
+SGS 100
+Vom Regierungsrat am 26. Juni 2001 auf den 1. April 2002 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -195,8 +195,8 @@ GS 34.0216
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -593,7 +593,7 @@ GS 34.0216
 170.1
 
 6
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -643,6 +643,36 @@ Inhalt geändert
 
 GS 2021.026
 
+16.06.2022
+
+16.06.2022
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2022.061
+
+16.06.2022
+
+16.06.2022
+
+§ 7b Abs. 3
+
+geändert
+
+GS 2022.061
+
+16.06.2022
+
+16.06.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.061
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0216
@@ -651,10 +681,10 @@ GS 34.0216
 
 7
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -912,6 +942,16 @@ geändert
 
 GS 36.1233
 
+§ 4 Abs. 1
+
+16.06.2022
+
+16.06.2022
+
+geändert
+
+GS 2022.061
+
 § 4 Abs. 2
 
 12.11.2009
@@ -1032,16 +1072,6 @@ eingefügt
 
 GS 2018.069
 
-§ 8a
-
-12.03.2009
-
-01.01.2011
-
-eingefügt
-
-GS 37.102
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0216
@@ -1051,13 +1081,33 @@ GS 34.0216
 8
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 7b Abs. 3
+
+16.06.2022
+
+16.06.2022
+
+geändert
+
+GS 2022.061
+
+§ 8a
+
+12.03.2009
+
+01.01.2011
+
+eingefügt
+
+GS 37.102
 
 Anhang 1
 
@@ -1099,9 +1149,21 @@ Inhalt geändert
 
 GS 2021.026
 
+Anhang 1
+
+16.06.2022
+
+16.06.2022
+
+Inhalt geändert
+
+GS 2022.061
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0216
+
+Vademecum SGS 170.1
 
 Erlasstitel
 
@@ -1120,7 +1182,7 @@ In Kraft seit
 
 01.04.2002
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
+> Übersicht Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
 weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
 den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
@@ -1131,11 +1193,18 @@ GS-Nr.
 
 In Kraft seit Bemerkungen
 
+16.06.2022
+
+2022.061
+
+16.06.2022 2022/285, Anpassung GOD – Teilzeitpensen
+Strafgerichtspräsidien
+
 11.03.2021
 
 2021.026
 
-01.01.2021 2020/614, Erhöhung Gesamtpensum
+01.01.2021 2020/614, Erhöhung Gesamtpensum Abt.
 Strafrecht Kantonsgericht auf 200 %
 
 17.05.2018
@@ -1185,33 +1254,33 @@ Strafrecht Kantonsgericht auf 200 %
 36.1233
 
 01.04.2010 2009/219, Anpassung der Präsidialpensen
-
-Abt.
-
 01.01.2011
+
 12.03.2009
-08.05.2008
 
 36.1043
-
-12.03.2009 2008/148, EG StPO und Verfassungsänderung
-
 37.103
 
+12.03.2009 2008/148, EG StPO und Verfassungsänderung
 01.01.2011
+1/2
+
+Vademecum SGS 170.1
+
+08.05.2008
 
 36.654
 
-08.05.2008 2008/034, Anpassung der Präsidialpensen und
-01.01.2009
+08.05.2008 2008/034, Anpassung der Präsidialpensen
+und Wahl von 2 a.o. RichterInnen am Kan01.01.2009
+tonsgericht
 
-Wahl von 2 a.o. RichterInnen am Kantonsgericht
 22.09.2005
 
 35.663
 
-01.04.2006 2005/203, Anpassung der Präsidialpensen und
-der Zahl der nebenamtlichen Gerichtsmitglieder
+01.04.2006 2005/203, Anpassung der Präsidialpensen
+und der Zahl der nebenamtlichen Gerichtsmitglieder
 
 08.12.2004
 
@@ -1219,3 +1288,5 @@ der Zahl der nebenamtlichen Gerichtsmitglieder
 
 01.01.2005 2004/255, Befristete Weiterführung a.o. Strafgerichtspräsidium mit 100-%-Pensum bis
 31.03.2006
+
+2/2
