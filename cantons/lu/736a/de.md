@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2022-05-31"
-source: "https://www.lexfind.ch/tolv/219061/de"
+version: "2022-06-17"
+source: "https://www.lexfind.ch/tolv/219207/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 31. Mai 2022)
+vom 4. Juli 2017 (Stand 17. Juni 2022)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
@@ -94,6 +94,7 @@ Buchrain *
 Römerswil *
 Ettiswil *
 Buttisholz *
+Dierikon *
 
 4. März 2018
 9. März 2018
@@ -110,6 +111,7 @@ Buttisholz *
 13. Juni 2021
 12. Oktober 2021
 13. Juni 2021
+13. Dezember 2021
 
 3. Juli 2018
 19. März 2019
@@ -126,6 +128,7 @@ Buttisholz *
 14. Dezember 2021
 8. Februar 2022
 31. Mai 2022
+17. Juni 2022
 
 Nr. 736a
 
@@ -176,6 +179,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Ettiswil"
 Ziff. 1 Abs. 1, Tabelle,
 "Buttisholz"
+Ziff. 1 Abs. 1, Tabelle,
+"Dierikon"
 
 21.11.2017
 
@@ -306,6 +311,14 @@ G 2022-010
 eingefügt
 
 G 2022-033
+
+17.06.2022
+
+17.06.2022
+
+eingefügt
+
+G 2022-036
 
 4
 
@@ -446,6 +459,14 @@ G 2022-010
 
 31.05.2022
 
+eingefügt
+
+G 2022-033
+
+17.06.2022
+
+17.06.2022
+
 Ziff. 1 Abs. 1, Tabelle,
 "Menznau"
 Ziff. 1 Abs. 1, Tabelle,
@@ -478,6 +499,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Ettiswil"
 Ziff. 1 Abs. 1, Tabelle,
 "Buttisholz"
+Ziff. 1 Abs. 1, Tabelle,
+"Dierikon"
 
 Fundstelle G
 K 2017 1947 | G 2017084
@@ -485,4 +508,4 @@ G 2017-103
 
 eingefügt
 
-G 2022-033
+G 2022-036
