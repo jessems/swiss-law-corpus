@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "941.110"
 title: "Regolamento della legge sul turismo"
 lang: "it"
-version: "2022-05-06"
-source: "https://www.lexfind.ch/tolv/215560/it"
+version: "2022-06-17"
+source: "https://www.lexfind.ch/tolv/219196/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21945"
 format: "pdf"
 ---
@@ -43,11 +43,11 @@ misure ai sensi della legge;5
 c) sottoscrivere i contratti di mutuo;
 d) monitorare e, se necessario, istruire le pratiche per la restituzione dei sussidi concessi ai sensi
 dell’art. 34 LTur;
-e) comminare ai sensi dell’art. 36 LTur le sanzioni previste per infrazioni agli art. 20, 21 cpv. 3, 5
-e 6 e art. 23 LTur, dopo l’istruzione delle procedure da parte delle OTR.
+e) comminare ai sensi dell’art. 36 LTur le sanzioni previste per infrazioni agli art. 20, 21, 21a e 23
+LTur, dopo l’istruzione delle procedure da parte delle OTR.6
 Competenze Dipartimento delle istituzioni
 (art. 13 lett. i LTur)
-Art. 36
+Art. 37
 Il Dipartimento delle istituzioni, Polizia cantonale, Servizi generali, Servizio
 autorizzazioni, commercio e giochi, è l’autorità competente per il prelevamento e il riversamento alle
 OTR della tassa di promozione negli esercizi di cui all’art. 6 cpv. 1 lett. b e c della legge sugli esercizi
@@ -57,25 +57,26 @@ Competenze SF
 1La Sezione delle finanze (SF) è l’autorità competente per il riversamento all’ATT della
 Art. 4
 quota parte della tassa cantonale sulle case da gioco, pari allo 0.9% del prodotto lordo.
-2Il versamento è effettuato quattro volte all’anno sulla base dei dati finanziari intimati al Cantone
-dalla Commissione federale delle case da gioco.7
+
 Art. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 212.
 Lett. modificata dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
 3 Nota marginale modificata dal R 4.5.2022; in vigore dal 6.5.2022 - BU 2022, 120.
 4 Art. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 212.
 5 Lett. modificata dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
-6 Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442.
-7 Cpv. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 90.
+6 Lett. modificata dal R 15.6.2022; in vigore dal 17.6.2022 - BU 2022, 161.
+7 Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 442.
 1
 2
 
 1
 
 941.110
+2Il versamento è effettuato quattro volte all’anno sulla base dei dati finanziari intimati al Cantone
 
+dalla Commissione federale delle case da gioco.8
 Competenze OTR
 (art. 36 LTur)
-Art. 58
+Art. 59
 Le OTR sono le autorità competenti per l’istruzione delle procedure contravvenzionali
 previste per infrazioni agli art. 20, 21, 21a e 23 LTur.
 Capitolo secondo
@@ -101,7 +102,7 @@ Notifica dei pernottamenti
 Obblighi per i datori di lavoro
 (art. 20 segg. LTur)
 1I gestori professionali di stabilimenti di alloggio sono tenuti a trasmettere alle OTR il
-Art. 99
+Art. 910
 conteggio elettronico di tutti i pernottamenti segnalando in modo esplicito i pernottamenti non
 assoggettati alla tassa di soggiorno, entro il 5 di ogni mese.
 2I datori di alloggio che affittano privatamente camere, appartamenti o case date in locazione ad
@@ -126,17 +127,17 @@ c) fornire ai datori d’alloggio che lo necessitano il materiale necessario all
 pernottamenti e al versamento delle tasse turistiche.
 Piattaforma online
 a) catalogo dei dati
-Art. 10a10 1La piattaforma online dell’ATT di cui all’art. 15 cpv. 2 lett. m LTur contiene i seguenti
-dati e documenti:
+Cpv. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 90.
 Art. modificato dal R 4.5.2022; in vigore dal 6.5.2022 - BU 2022, 120.
-Art. modificato dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
-10 Art. introdotto dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
+10 Art. modificato dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
 8
 9
 
 2
 
 941.110
+Art. 10a11 1La piattaforma online dell’ATT di cui all’art. 15 cpv. 2 lett. m LTur contiene i seguenti
+dati e documenti:
 a) numero identificativo della struttura;
 b) nome della struttura/insegna;
 c) informazioni di contatto;
@@ -148,15 +149,15 @@ g) autorizzazione.
 a) numero identificativo generato da ATT;
 b) dati necessari al rilascio del numero identificativo della struttura/attività.
 b) diritto di accesso
-Art. 10b11 L’ATT garantisce il diritto di accesso conformemente alla legge sulla protezione dei dati
+Art. 10b12 L’ATT garantisce il diritto di accesso conformemente alla legge sulla protezione dei dati
 personali del 9 marzo 1987 (LPDP) e può trasmettere, su richiesta scritta, previa presentazione di
 un documento d’identità, le informazioni contenute nella piattaforma online relative al richiedente.
 c) durata di conservazione
-Art. 10c12 I dati di cui all’art. 10a cpv. 1 sono conservati per 10 anni a decorrere dalla scadenza
+Art. 10c13 I dati di cui all’art. 10a cpv. 1 sono conservati per 10 anni a decorrere dalla scadenza
 dell’autorizzazione; possono essere conservati dall’organo responsabile in forma anonima per scopi
 statistici.
 d) misure di sicurezza
-Art. 10d13 Per la sicurezza della piattaforma online dell’ATT vengono adottate le opportune misure
+Art. 10d14 Per la sicurezza della piattaforma online dell’ATT vengono adottate le opportune misure
 tecniche.
 Capitolo quarto
 Tasse per il turismo
@@ -167,12 +168,12 @@ Le categorie di alloggio per la definizione delle aliquote delle tasse turistich
 a) gli esercizi alberghieri o alloggi turistici simili, classificati con quattro o cinque stelle o con una
 qualità dell’offerta equivalente;
 b) gli esercizi alberghieri o alloggi turistici simili, classificati da una a tre stelle o non classificati;
-c) le camere, gli appartamenti, le case date in locazione ad uso turistico o alloggi turistici simili;14
+c) le camere, gli appartamenti, le case date in locazione ad uso turistico o alloggi turistici simili;15
 d) i campeggi, i «motorhomes» o alloggi turistici simili;
 e) gli ostelli della gioventù o alloggi turistici simili;
 f) le capanne, gli alloggi collettivi o alloggi turistici simili;
-g) gli stabilimenti d’alloggio che vengono offerti mediante portali online a incasso diretto.15
-Tassa di soggiorno16
+g) gli stabilimenti d’alloggio che vengono offerti mediante portali online a incasso diretto.16
+Tassa di soggiorno17
 (art. 21 cpv. 5 LTur)
 Art. 12
 I datori d’alloggio sono tenuti a:
@@ -180,27 +181,29 @@ a) addebitare la tassa di soggiorno all’ospite separatamente da ogni prestazio
 b) incassare la tassa di soggiorno presso l’ospite e riversarne l’importo alle OTR secondo le
 modalità definite dalle OTR.
 Importo annuale fisso obbligatorio
-(art. 21 cpv. 6 LTur)17
-1Nella fissazione dell’importo annuale fisso della tassa di soggiorno, le OTR applicano
-Art. 13
-criteri uniformi d’imposizione nel loro comprensorio o in zone particolari dello stesso, tenuto conto
-delle condizioni di cui all’art. 21 cpv. 5 LTur.
-2Il proprietario e l’ospite di appartamenti e di case di vacanze sottoposti all’importo annuale fisso
-sono tenuti a versare la tassa all’OTR entro il 30 aprile dell’anno di tassazione.
+(art. 21 cpv. 6 LTur)18
+
 Art. introdotto dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
 Art. introdotto dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
 13 Art. introdotto dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
-14 Lett. modificata dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
-15 Lett. introdotta dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
-16 Nota marginale modificata dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
-17 Nota marginale modificata dal R 4.5.2022; in vigore dal 6.5.2022 - BU 2022, 120.
+14 Art. introdotto dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
+15 Lett. modificata dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
+16 Lett. introdotta dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
+17 Nota marginale modificata dal R 15.12.2021; in vigore dal 1.2.2022 - BU 2021, 383.
+18 Nota marginale modificata dal R 4.5.2022; in vigore dal 6.5.2022 - BU 2022, 120.
 11
 12
 
 3
 
 941.110
-3…18
+1Nella fissazione dell’importo annuale fisso della tassa di soggiorno, le OTR applicano
+Art. 13
+criteri uniformi d’imposizione nel loro comprensorio o in zone particolari dello stesso, tenuto conto
+delle condizioni di cui all’art. 21 cpv. 5 LTur.
+2Il proprietario e l’ospite di appartamenti e di case di vacanze sottoposti all’importo annuale fisso
+sono tenuti a versare la tassa all’OTR entro il 30 aprile dell’anno di tassazione.
+3…19
 
 Tassa di promozione
 (art. 14 cpv. 2 lett. l LTur)
@@ -252,15 +255,9 @@ e dell’istanza preposta al collaudo.
 2L’UAC può autorizzare il versamento di acconti in funzione dello stato di avanzamento dei lavori,
 sino a un ammontare massimo pari all’80% dell’importo del sussidio concesso; in casi particolari,
 segnatamente in mancanza di mezzi propri da parte del destinatario, l’acconto può raggiungere il
-90% del sussidio concesso.19
-3Il diritto al versamento del sussidio si prescrive in 5 anni dalla data della decisione dell’USE.
-Obbligo d’informazione
-(art. 32 LTur)
-Art. 20
-I beneficiari dei sussidi sono tenuti ad informare immediatamente l’USE di ogni eventuale
-cambiamento del progetto e a trasmettergli tutte le informazioni richieste.
-18
+90% del sussidio concesso.20
 19
+20
 
 4
 
@@ -268,7 +265,13 @@ Cpv. abrogato dal R 4.5.2022; in vigore dal 6.5.2022 - BU 2022, 120.
 Cpv. modificato dal R 4.5.2022; in vigore dal 6.5.2022 - BU 2022, 120.
 
 941.110
+3Il diritto al versamento del sussidio si prescrive in 5 anni dalla data della decisione dell’USE.
 
+Obbligo d’informazione
+(art. 32 LTur)
+Art. 20
+I beneficiari dei sussidi sono tenuti ad informare immediatamente l’USE di ogni eventuale
+cambiamento del progetto e a trasmettergli tutte le informazioni richieste.
 Garanzia di restituzione
 (art. 32 LTur)
 1I beneficiari di mutui agevolati sono tenuti a trasmettere all’UAC un titolo al portatore, a
