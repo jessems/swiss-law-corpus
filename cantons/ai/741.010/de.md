@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "741.010"
 title: "Verordnung zum Einführungsgesetz zum Strassenverkehrsgesetz"
 lang: "de"
-version: "2014-12-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/741.010/versions/1850/show_as_json"
+version: "2022-06-20"
+source: "https://ai.clex.ch/api/de/texts_of_law/741.010/versions/2090/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1194"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Einführungsgesetz zum Strassenverkehrsgesetz \*
 
 (VEG SVG)
 
-vom 22.06.1992 (Stand 01.12.2014)
+vom 22.06.1992 (Stand 20.06.2022)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -91,13 +91,7 @@ beschliesst:
 
 # IV. Verfahren bei der Erhebung von Ordnungsbussen im Strassenverkehr
 
-###### Art. 12 Erhebung von Ordnungsbussen
-
-<sup>1</sup> Die bundesrechtlichen Ordnungsbussen im Strassenverkehr fallen dem Kanton zu. \*
-
-<sup>2</sup> Wird das ordentliche Strafverfahren durchgeführt, so gelten für die Ordnungsbussen im Strassenverkehr die Vorschriften der Strafprozessgesetzgebung. \*
-
-<sup>3</sup> Sofern die Polizeiorgane aufgrund eines entsprechenden Beschlusses der Standeskommission im Sinne von Art. 4 Abs. 2 des Ordnungsbussengesetzes vom 24. Juni 1970 (OBG) zur Bussenerhebung keine Dienstuniform tragen müssen, haben sie einen Dienstausweis mitzuführen und diesen auf Verlangen vorzuweisen. \*
+###### Art. 12 \* …
 
 # V. Strassenverkehrssteuer und Gebühren
 
@@ -245,6 +239,7 @@ cGS -
 | 20.11.2006 | 01.01.2007 | Art. 2 | geändert | - |
 | 20.11.2006 | 01.01.2007 | Art. 8 Abs. 4 | geändert | - |
 | 01.12.2014 | 01.12.2014 | Art. 12 Abs. 2 | geändert | - |
+| 20.06.2022 | 20.06.2022 | Art. 12 | aufgehoben | 2022-28 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -260,6 +255,7 @@ cGS -
 | Art. 8 Abs. 2 | 25.10.2004 | 25.10.2004 | geändert | - |
 | Art. 8 Abs. 4 | 20.11.2006 | 01.01.2007 | geändert | - |
 | Art. 11 | 16.02.1998 | 01.01.1998 | aufgehoben | - |
+| Art. 12 | 20.06.2022 | 20.06.2022 | aufgehoben | 2022-28 |
 | Art. 12 Abs. 1 | 28.10.1996 | 01.01.1997 | geändert | - |
 | Art. 12 Abs. 2 | 01.12.2014 | 01.12.2014 | geändert | - |
 | Art. 12 Abs. 3 | 25.10.2004 | 25.10.2004 | geändert | - |
