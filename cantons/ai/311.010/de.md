@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "311.010"
 title: "Verordnung über die Ordnungsbussen"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/200028/de"
+version: "2022-06-20"
+source: "https://www.lexfind.ch/tolv/227166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1501"
 format: "pdf"
 ---
@@ -15,133 +15,97 @@ Kanton Appenzell Innerrhoden
 
 Verordnung über die Ordnungsbussen
 (VOB)
-vom 15. Juni 2009 (Stand 1. November 2020)
-Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 4 Abs. 2 des Übertretungsstrafgesetzes (UeStG) vom
-30. April 2006, *
+vom 20. Juni 2022 (Stand 20. Juni 2022)
+Der Grosse Rat des Kantons Appenzell I.Rh.,
+gestützt auf Art. 2 des Ordnungsbussengesetzes vom 18. März 2016 (OBG)
+sowie Art. 4 Abs. 2 des Übertretungsstrafgesetzes vom 30. April 2006
+(UeStG),
 beschliesst:
 Art. 1
 
-Ordnungsbussen
+Grundsatz
 
-Die Angehörigen der Kantonspolizei können für Übertretungen gemäss Anhang Ordnungsbussen in der dort aufgeführten Höhe direkt ausstellen und
-einkassieren.
+Diese Verordnung regelt die Erhebung von Ordnungsbussen bei Übertretungen von bundesrechtlichen und kantonalen Vorschriften.
 1
-
-Ordnungsbussen dürfen nur ausgestellt werden, wenn der Sachverhalt
-rechtlich und sachlich klar liegt und die fehlbare Person mit der direkten Erhebung der Ordnungsbusse einverstanden ist.
-2
-
-Die Kantonspolizei ist verpflichtet, die fehlbare Person auf die Möglichkeit
-der Ablehnung der Ordnungsbusse und die daraus resultierenden Konsequenzen aufmerksam zu machen.
-3
 
 Art. 2
+
+Kantonalrechtliche Übertretungen
+
+Übertretungen von Vorschriften des kantonalen Rechts gemäss Anhang 1
+dieser Verordnung werden im Ordnungsbussenverfahren abgewickelt, soweit nicht ein ordentliches Verfahren durchzuführen ist.
 1
-
-Ausschluss
-
-Die direkte Erhebung von Ordnungsbussen ist ausgeschlossen:
-
-a)
-b)
-c)
 
 Art. 3
 
-bei Widerhandlungen, durch welche ein Schaden verursacht oder
-Personen verletzt oder gefährdet wurden;
-bei Widerhandlungen durch Kinder, die das 15. Altersjahr noch nicht
-vollendet haben;
-wenn der fehlbaren Person zusätzlich eine Widerhandlung vorgeworfen wird, die nicht im Bussenkatalog aufgeführt ist.
-Zusammentreffen mehrerer Übertretungen
+Anwendbares Recht
 
-Erfüllt die fehlbare Person durch eine oder mehrere zusammenhängende
-Handlungen oder Unterlassungen mehrere Übertretungen gemäss Anhang,
-so werden die Bussen zusammengezählt.
+Für das kantonale Ordnungsbussenverfahren gelten die Vorschriften des
+Ordnungsbussengesetzes vom 18. März 2016 (OBG) in der jeweiligen Fassung sinngemäss.
 1
-
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
-
-311.010
-
-Kanton Appenzell Innerrhoden
-
-Übersteigt jedoch die Bussensumme Fr. 300.--, ist für alle verübten Übertretungen das Ordnungsbussenverfahren ausgeschlossen.
-2
 
 Art. 4
 
-Bezahlung
+Zuständigkeit
 
-Die Bezahlung der Ordnungsbusse hat unmittelbar vor Ort oder mittels Einzahlungsschein innert 30 Tagen zu erfolgen.
+Die Kantonspolizei kann in allen Bereichen bundes- und kantonalrechtliche
+Ordnungsbussen erheben.
 1
 
-Bei direkter Bezahlung der Busse vor Ort wird eine Quittung mit Angabe
-von Ort, Zeit und Datum sowie der geahndeten Übertretung, mit der Unterschrift der büssenden Person und einem Hinweis auf die Bestimmung über
-die Rechtskraft (Art. 6 dieser Verordnung) ausgestellt.
+Die Bezirke können Ordnungsbussen im ruhenden Verkehr nach Anhang 1
+Ziffer 2 der Ordnungsbussenverordnung vom 16. Januar 2019 (OBV) erheben. Sie können hierfür Hilfskräfte anstellen oder Dritte beauftragen.
 2
 
-Wird eine Zahlungsfrist verlangt, sind zusätzlich die Personendaten aufzunehmen.
-3
+* vgl. Änderungstabelle am Schluss des Erlasses
 
-Art. 5
 1
-
-Gebühren
-
-Im Ordnungsbussenverfahren werden keine Gebühren erhoben.
-
-Art. 6
-
-Rechtskraft
-
-Mit der Bezahlung wird die Busse unter Vorbehalt von Art. 7 Abs. 3
-rechtskräftig.
-1
-
-2
-
-Die rechtskräftige Ordnungsbusse ist einem Strafurteil gleichgestellt.
-
-Art. 7
-
-Ordentliches Verfahren
-
-Lehnt die fehlbare Person die direkte Erhebung der Busse für eine oder
-mehrere Übertretungen ab, wird für alle Übertretungen das ordentliche Verfahren durchgeführt.
-1
-
-Wird die Busse innert Zahlungsfrist nicht bezahlt, ist ohne weitere Mahnung das ordentliche Verfahren einzuleiten.
-2
-
-Wird durch ein Gericht, die Strafverfolgungsbehörden oder auf eine innert
-20 Tagen erstattete Anzeige der fehlbaren, einer geschädigten oder einer
-zur Strafklage berechtigten Person hin festgestellt, dass trotz Vorliegens eines Ausschlussgrundes gemäss Art. 2 oder Art. 3 Abs. 2 dieser Verordnung
-direkt eine Busse ausgestellt wurde, so wird die Busse aufgehoben und das
-ordentliche Verfahren durchgeführt, sofern die Verfolgung noch möglich ist.
-3
-
-2
-
-Kanton Appenzell Innerrhoden
 
 311.010
 
-Bei der nachträglichen Einleitung des ordentlichen Verfahrens wird eine
-bereits bezahlte Busse an die im ordentlichen Verfahren ausgefällte Strafe
-angerechnet oder im Falle der Straflosigkeit zurückerstattet.
-4
+Kanton Appenzell Innerrhoden
+
+Kontrollbehörden gemäss Anhang 2 dieser Verordnung können bundesund kantonalrechtliche Ordnungsbussen im Bereich der dort aufgeführten
+Erlasse erheben.
+3
+
+Art. 5
+
+Anforderungen
+
+Die für die Erhebung von Ordnungsbussen eingesetzten Personen benötigen eine Bewilligung des Justiz-, Polizei- und Militärdepartements. Ausgenommen sind Polizistinnen und Polizisten, die über den eidgenössischen
+Fachausweis verfügen.
+1
+
+Die Kantonspolizei sorgt für eine zweckmässige Ausbildung für den Ordnungsbusseneinsatz.
+2
+
+Art. 6
+1
+
+Ordnungsbusseneinnahmen
+
+Ordnungsbusseneinnahmen fallen grundsätzlich dem Kanton zu.
+
+Ordnungsbussen, die durch Hilfskräfte, Angestellte oder Beauftragte der
+Bezirke erhoben werden, fallen dem jeweiligen Bezirk zu.
+2
+
+Art. 7
+
+Übergangsbestimmungen
+
+Die nach bisherigem Recht erteilten Bewilligungen des Justiz-, Polizei- und
+Militärdepartements behalten ihre Gültigkeit.
+1
 
 Art. 8
 1
 
+2
+
 Inkrafttreten
 
 Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
-
-3
 
 311.010
 
@@ -158,47 +122,17 @@ Element
 
 cGS Publikation
 
-15.06.2009
+20.06.2022
 
-15.06.2009
+20.06.2022
 
 Erlass
 
 Erstfassung
 
--
+2022-28
 
-14.06.2010
-
-14.06.2010
-
-Anhang 1
-
-Inhalt geändert
-
--
-
-01.12.2014
-
-01.12.2014
-
-Ingress
-
-geändert
-
--
-
-19.10.2020
-
-01.11.2020
-
-Anhang 1
-
-Inhalt geändert
-
-2020-37
-
-4
+3
 
 311.010
 
@@ -217,57 +151,29 @@ cGS Publikation
 
 Erlass
 
-15.06.2009
+20.06.2022
 
-15.06.2009
+20.06.2022
 
 Erstfassung
 
--
+2022-28
 
-Ingress
-
-01.12.2014
-
-01.12.2014
-
-geändert
-
--
-
-Anhang 1
-
-14.06.2010
-
-14.06.2010
-
-Inhalt geändert
-
--
-
-Anhang 1
-
-19.10.2020
-
-01.11.2020
-
-Inhalt geändert
-
-2020-37
-
-5
+4
 
 Kanton Appenzell Innerrhoden
 
 311.010
 
 Anhang 1: Ordnungsbussen
-(Stand 19. Oktober 2020)
+(Stand 20. Juni 2022)
+Nr.
+
 Busse in Fr.
 
 1.
 
-Übertretungsstrafgesetz (UeStG)
+Übertretungsstrafgesetz (UeStG, GS 311.000)
 
 1.1.
 
@@ -332,90 +238,164 @@ Nacktes Aufhalten in der Öffentlichkeit (Art. 15 UeStG)
 
 2.
 
-Umwelt und Natur
+Verordnung über den Natur- und Heimatschutz
+(VNH, GS 450.010)
 
 2.1.
 
-Verbotenes Verbrennen von Abfall im Freien (Art. 30c Abs. 2 Bundesgesetz über den Umweltschutz i.V.m. Art. 26b Luftreinhalte-Verordnung)
-
-150.--
-
-2.2.
-
-Verbotenes Verbrennen von Wald-, Feld- und Gartenabfällen (Art. 30c
-Abs. 2 Bundesgesetz über den Umweltschutz i.V.m. Art. 26b Luftreinhalte-Verordnung)
-
-150.--
-
-2.3
-
-Sammeln von zu vielen Pilzen, pro Kilo (Art. 25 Verordnung über den
-Natur- und Heimatschutz)
+Sammeln von mehr als 2kg Pilzen pro Person und Tag (Art. 25 i.V.m.
+Art. 45 Abs. 1 VNH)
 
 100.--
 
-2.4.
+2.2
 
-Nichtmitführen von Fischereipatent oder Fangstatistik (Art. 4 Fischereiverordnung)
+Pflücken von geschützten Pflanzen gemäss Anhang der VNH (Art. 21
+i.V.m. Art. 45 Abs. 1 VNH)
 
-50.--
+100.--
 
-2.5.
+2.3
 
-Verbotener Betrieb eines unbemannten Luftfahrzeugs wie einer Drohne
-(Art. 37 Abs. 2a Verordnung zum Jagdgesetz)
+Pflücken von mehr als drei Blühtrieben, Fruchttrieben oder Zweigen von
+teilweise geschützten Pflanzen gemäss Anhang der VNH (Art. 21 i.V.m.
+Art. 45 Abs. 1 VNH)
 
-150.--
+100.--
 
 1
 
 311.010
 
 Kanton Appenzell Innerrhoden
+
+Nr.
+
 Busse in Fr.
 
-3.
+3
 
-Hundegesetz (HuG)
+Einführungsgesetz zum Bundesgesetz über den
+Wald (EG WaG, GS 921.000)
 
 3.1.
 
-Verstoss gegen den Leinenzwang oder das Betretungsverbot (Art. 6
-HuG)
-
-50.--
-
-3.2.
-
-Verstoss gegen die Pflicht zur Beseitigung von Verunreinigungen (Art. 7
-HuG)
-
-100.--
+Verbotenes nichtmotorisiertes Befahren, Bereiten und verbotener Viehtrieb abseits von bewilligten, befestigten oder besonders signalisierten
+Wegen (Art. 11 Abs. 3 i.V.m. Art. 27 Abs. 1 EG WaG)
 
 4.
 
-Gastgewerbegesetz (GaG)
+Verordnung zum Jagdgesetz (JaV, GS 922.010)
 
 4.1.
 
-Nichtbefolgen der Weisungen des Patent- oder Bewilligungsinhabers oder dessen Personals zur Ruhe und Ordnung oder zum Verlassen des
+Verbotener Betrieb eines unbemannten Luftfahrzeugs wie einer Drohne
+(Art. 37 Abs. 2a i.V.m. Art. 57 JaV)
+
+5.
+
+Fischereiverordnung (FischV, GS 923.010)
+
+5.1.
+
+Nichtmitführen von Fischereipatent oder Fangstatistik (Art. 4 FischV
+i.V.m. Art. 6 FischG)
+
+6.
+
+Hundegesetz (HuG, GS 560.100)
+
+6.1.
+
+Verstoss gegen den Leinenzwang oder das Betretungsverbot (Art. 6
+i.V.m. Art. 18 HuG)
+
+50.--
+
+6.2.
+
+Verstoss gegen die Pflicht zur Beseitigung von Verunreinigungen (Art. 7
+i.V.m. Art. 18 HuG)
+
+100.--
+
+7.
+
+Gastgewerbegesetz (GaG, GS 935.300)
+
+7.1.
+
+Nichtbefolgen der Weisungen des Patent- oder Bewilligungsinhabers
+oder dessen Personals zur Ruhe und Ordnung oder zum Verlassen des
 Lokals durch den Gast (Art. 54 Abs. 2 GaG)
 
-4.2.
+7.2.
 
 Widersetzen gegen Beherbergungskontrolle oder falsche Angaben durch
 den Gast (Art. 54 Abs. 2 GaG)
 
-5.
-
-Gesundheitsgesetzgebung
-
-5.1
-
-Rauchen in einem Raum, für den ein Rauchverbot gemäss Bundesgesetz zum Schutz vor Passivrauchen gilt (Art. 8a Verordnung zum Gesundheitsgesetz)
-
 2
+
+100.--
+
+150.--
+
+50.--
 
 80.-100.--
 
-40.--
+Pilzkontrollstelle
+Bundesgesetz über den Wald vom 4. Oktober
+1991 (WaG, SR 921)
+Einführungsgesetz zum Bundesgesetz über den
+Wald vom 26. April 1998 (EG WaG, GS 921.000)
+
+X
+X
+X
+X
+
+Wildhüterin oder Wildhüter,
+freiwillige Jagdaufseherinnen und -aufseher
+X
+X
+
+Verordnung zum Jagdgesetz vom 13. Juni 1989
+(JaV, GS 922.010)
+
+Fischereiverordnung vom 28. Oktober 1996
+(FischV, GS 923.010)
+
+X
+
+Bundesgesetz über die Fischerei vom 21. Juni
+1991 (BGF, SR 923.0)
+
+Freiwillige Fischereiaufseherinnen und -aufseher
+Bundesgesetz über die Jagd und den Schutz
+wildlebender Säugetiere und Vögel vom
+20. Juni 1986 (JSG, SR 922.0)
+
+Verordnung über den Natur- und Heimatschutz
+vom 13. März 1989 (VNH, GS 450.010)
+
+Kantonales Forstpersonal,
+Revierförsterinnen und
+-förster
+Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966 (NHG, SR 451)
+
+Kanton Appenzell Innerrhoden
+
+311.010
+
+Anhang 2: Weitere Organe
+
+(Stand 20. Juni 2022)
+
+X
+
+X
+
+X
+
+1
