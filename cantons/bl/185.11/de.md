@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185546/de"
+version: "2022-06-21"
+source: "https://www.lexfind.ch/tolv/221954/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2938"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ format: "pdf"
 1
 
 Finanzausgleichsverordnung (FAV)
-Vom 15. März 2016 (Stand 1. April 2020)
-
+Vom 15. März 2016 (Stand 21. Juni 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841)
@@ -71,19 +70,19 @@ d.
 e. *
 
 die Übergangsbeiträge,
-die Beiträge der Einwohnergemeinden gemäss § 13 des Ergänzungsleistungsgesetzes zur AHV und IV vom 15. Februar 19731),
+die Beiträge der Einwohnergemeinden gemäss § 13 des Ergänzungsleistungsgesetzes zur AHV und IV vom 15. Februar 19734),
 *
 f.
 die Kompensationsleistungen,
 g. * die Solidaritätsbeiträge,
 h. * die Kosten der Spitalbeschulung von Kindergärtnern und Primarschülern
-gemäss den §§ 10a bzw. 16a der Verordnung vom 13. Mai 20032) für den
+gemäss den §§ 10a bzw. 16a der Verordnung vom 13. Mai 20035) für den
 Kindergarten und die Primarschule,
 i. * die Kosten für die Mitglieder der Vorstände der Schulleitungskonferenzen
-Primarstufe und Musikschulen gemäss den §§ 11 bzw. 18a der Verordnung vom 13. Mai 20033) für die Schulleitungen und die Schulsekretariate,
+Primarstufe und Musikschulen gemäss den §§ 11 bzw. 18a der Verordnung vom 13. Mai 20036) für die Schulleitungen und die Schulsekretariate,
 j. * die Beiträge der Einwohnergemeinden gemäss den §§ 7e Abs. 3 und 4
 sowie § 30 Abs. 2 der Anmeldungs- und Registerverordnung vom
-13. Mai 20144).
+13. Mai 20147).
 2
 Die Beiträge werden den Einwohnergemeinden Anfang August ausgerichtet
 bzw. belastet.
@@ -91,7 +90,7 @@ bzw. belastet.
 Bemessungsgrundlagen für EL-Beiträge der Gemeinden
 1
 Der gemäss § 13 des Ergänzungsleistungsgesetzes zur AHV und IV vom
-15. Februar 19735) auf die Einwohnergemeinden entfallende Anteil an die Aufwendungen für die Ergänzungsleistungen richtet sich nach der Staatsrechnung
+15. Februar 19738) auf die Einwohnergemeinden entfallende Anteil an die Aufwendungen für die Ergänzungsleistungen richtet sich nach der Staatsrechnung
 des Rechnungsjahres.
 2
 Die Einwohnerzahl richtet sich nach der mittleren Wohnbevölkerung gemäss
@@ -108,11 +107,11 @@ Entwurf der Jahresrechnung in elektronischer Form. Zudem reicht sie diesen
 sowie eine Zusammenstellung der Daten für die Finanzausgleichsberechnung
 in Papierform ein. Erfolgt die Einreichung nicht fristgerecht, schätzt das Amt die
 Steuererträge ein.
-1)
-2)
-3)
 4)
 5)
+6)
+7)
+8)
 
 SGS 833
 SGS 641.11
@@ -128,10 +127,8 @@ GS 2016.007
 
 185.11
 
-3
-
 Nimmt eine Gemeinde die Steuerabgrenzung gemäss § 15 Abs. 2 der
-Gemeinderechnungsverordnung vom 14. Februar 20121) nicht korrekt vor, korrigiert das Amt nach Rücksprache mit der Gemeinde die Steuererträge entsprechend.
+Gemeinderechnungsverordnung vom 14. Februar 20129) nicht korrekt vor, korrigiert das Amt nach Rücksprache mit der Gemeinde die Steuererträge entsprechend.
 4
 Besteht zwischen dem gemeinderätlichen Entwurf der Jahresrechnung und
 der Jahresrechnung eine erhebliche Differenz bei den für die Steuerkraft
@@ -143,10 +140,12 @@ der kantonalen Bevölkerungsstatistik im Rechnungsjahr.
 6
 Eine von der Gemeinde vorgenommene Anrechnung der Ertragssteuer an die
 Kapitalsteuer wird zurückgerechnet. Die Gemeinde reicht dem Amt die notwendigen Angaben unaufgefordert ein. Das Amt bestimmt das Mass der Zurückrechnung.
+3
+
 § 7
 Ausgleichsniveau
 1
-Das Ausgleichsniveau für die Jahre 2019–2021 beträgt CHF 2‘650.–. *
+Das Ausgleichsniveau für die Jahre 2022–2024 beträgt CHF 2‘660.–. *
 2
 Es kann während seiner Dauer bei erhöhter Steuerkraft rückwirkend angepasst werden. *
 
@@ -174,11 +173,11 @@ Das Gesuch wird hinsichtlich folgender Kriterien geprüft:
 a.
 Notwendigkeit und Angemessenheit des Bedarfs,
 b.
-Einhaltung der Gemeinderechnungsverordnung vom 14. Februar 20122),
+Einhaltung der Gemeinderechnungsverordnung vom 14. Februar 201210),
 c.
 Ursachen eines allfälligen Haushaltsungleichgewichts,
-1) SGS 180.10
-2) SGS 180.10
+9) SGS 180.10
+10) SGS 180.10
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -211,7 +210,7 @@ festgelegt.
 Die nicht-deutschsprachigen Schülerinnen und Schüler werden 1,5-fach
 gewichtet, die deutschsprachigen einfach.
 3
-Berechnungsgrundlagen für die gewichtete Kindergarten- und Primarschülerzahl gemäss § 11 Abs. 2 Bst. a FAG1) sind die Lernendenstatistik des Kantons
+Berechnungsgrundlagen für die gewichtete Kindergarten- und Primarschülerzahl gemäss § 11 Abs. 2 Bst. a FAG11) sind die Lernendenstatistik des Kantons
 Basel-Landschaft sowie die Einwohnerzahl am Ende des Rechnungsjahres gemäss der kantonalen Bevölkerungsstatistik.
 4
 Die betroffenen Einwohnergemeinden erhalten pro gewichteter Schülerin
@@ -227,8 +226,10 @@ für
 die
 Bevölkerungsdichte
 gemäss
-§ 11 Abs. 2 Bst. b FAG2) sind die mittlere Wohnbevölkerung gemäss der kantonalen Bevölkerungsstatistik sowie die Gesamtgemeindefläche gemäss der Arealstatistik des Kantons Basel-Landschaft. Die Bevölkerungsdichte wird bis zu
-80 % des kantonalen Durchschnitts berücksichtigt und zu 80 % gewichtet.
+§ 11 Abs. 2 Bst. b FAG12) sind die mittlere Wohnbevölkerung gemäss der
+kantonalen Bevölkerungsstatistik sowie die Gesamtgemeindefläche gemäss
+der Arealstatistik des Kantons Basel-Landschaft. Die Bevölkerungsdichte wird
+bis zu 80 % des kantonalen Durchschnitts berücksichtigt und zu 80 % gewichtet.
 3
 Berechnungsgrundlagen
 für
@@ -236,15 +237,13 @@ die
 geographische
 Lage
 gemäss
-§ 11 Abs. 2 Bst. b FAG3) sind die Fahrdistanzen zwischen den Ortszentren und
-den Sekundarschulstandorten der einzelnen Gemeinden. Die Distanz zur Sekundarschule wird ab dem kantonalen Durchschnitt berücksichtigt und zu 20 %
-gewichtet.
-4
-Die Lastabgeltung wird hälftig nach der Einwohnerzahl und hälftig nach der
-Gesamtfläche der betroffenen Einwohnergemeinden ausgerichtet.
-1) SGS 185
-2) SGS 185
-3) SGS 185
+§ 11 Abs. 2 Bst. b FAG13) sind die Fahrdistanzen zwischen den Ortszentren
+und den Sekundarschulstandorten der einzelnen Gemeinden. Die Distanz zur
+Sekundarschule wird ab dem kantonalen Durchschnitt berücksichtigt und zu
+20 % gewichtet.
+11) SGS 185
+12) SGS 185
+13) SGS 185
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -253,6 +252,10 @@ GS 2016.007
 5
 
 185.11
+
+Die Lastabgeltung wird hälftig nach der Einwohnerzahl und hälftig nach der
+Gesamtfläche der betroffenen Einwohnergemeinden ausgerichtet.
+4
 
 § 13
 Sozialhilfe
@@ -292,13 +295,12 @@ Die betroffenen Einwohnergemeinden erhalten pro Hektar Nicht-Siedlungsfläche ü
 
 Gemeindeanteil an der Kompensationsleistung für die Ergänzungsleistungen
 1
-Als hochbetagt im Sinne von § 15c Abs. 2 des Finanzausgleichsgesetzes 1)
+Als hochbetagt im Sinne von § 15c Abs. 2 des Finanzausgleichsgesetzes14)
 gelten die Einwohner und Einwohnerinnen ab Alter 80.
 2
-Als wirtschaftliche Verhältnisse im Sinne von § 15c Abs. 2 des Finanzausgleichsgesetzes2) gelten das steuerbare Einkommen zuzüglich 10 % des steuerbaren Vermögens.
-
-1) SGS 185
-2) SGS 185
+Als wirtschaftliche Verhältnisse im Sinne von § 15c Abs. 2 des Finanzausgleichsgesetzes15) gelten das steuerbare Einkommen zuzüglich 10 % des steuerbaren Vermögens.
+14) SGS 185
+15) SGS 185
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -307,8 +309,6 @@ GS 2016.007
 6
 
 185.11
-
-3
 
 Einwohnergemeinden mit einem überdurchschnittlichen Anteil hochbetagter
 Einwohner und Einwohnerinnen in wirtschaftlichen Verhältnissen unter
@@ -324,6 +324,7 @@ gesenkt.
 5
 Die Einwohnergemeinden erhalten pro einkommensgewichtete hochbetagte
 Einwohnerin oder einkommensgewichteten hochbetagten Einwohner den gleichen Betrag.
+3
 
 5 Weitere Bestimmungen
 § 15
@@ -340,7 +341,7 @@ Mittel werden an den Verband Basellandschaftlicher Gemeinden übertragen. *
 § 16
 Differenzbeträge
 1
-Gestützt auf § 21 Abs. 2 FAG3) ergeben sich bei den folgenden Einwohnergemeinden folgende Differenzbeträge (in CHF):
+Gestützt auf § 21 Abs. 2 FAG16) ergeben sich bei den folgenden Einwohnergemeinden folgende Differenzbeträge (in CHF):
 1.
 Aesch
 549 986
@@ -374,7 +375,7 @@ Bubendorf
 27 780
 12. Buus
 9 340
-3) SGS 185
+16) SGS 185
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -541,8 +542,8 @@ GS 2016.007
 
 9
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -772,6 +773,16 @@ eingefügt
 
 GS 2020.030
 
+21.06.2022
+
+21.06.2022
+
+§ 7 Abs. 1
+
+geändert
+
+GS 2022.066
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.007
@@ -783,7 +794,7 @@ GS 2016.007
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -930,6 +941,16 @@ GS 2017.054
 geändert
 
 GS 2019.029
+
+§ 7 Abs. 1
+
+21.06.2022
+
+21.06.2022
+
+geändert
+
+GS 2022.066
 
 § 7 Abs. 2
 
