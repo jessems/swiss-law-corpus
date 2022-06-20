@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/883"
 title: "Ordinanza del 30 novembre 2012 sulla liquidità delle banche e delle società di intermediazione mobiliare (Ordinanza sulla liquidità, OLiq)"
 short: "OLiq"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2012-883-20210701-it-xml-2.xml"
+version: "2022-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20220621/it/xml/fedlex-data-admin-ch-eli-cc-2012-883-20220621-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>sulla liquidità delle banche e delle società di intermediazione mobiliare
 
-(Ordinanza sulla liquidità, OLiq)<sup>[^1]</sup>
+(Ordinanza sulla liquidità, OLiq)**<sup>[^1]</sup>**
 
-del 30 novembre 2012 (Stato 1° luglio 2021)
+del 30 novembre 2012 (Stato 21 giugno 2022) (Stato 21 giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -758,7 +758,7 @@ Le banche senza rilevanza sistemica soddisfano il requisito LCR ai sensi dell’
 
 <sup>2</sup> Per il 2015, le banche senza rilevanza sistemica inoltrano alla BNS la documentazione sulla liquidità conformemente all’articolo 17*c*per la prima volta il 2 marzo e per gli altri mesi dell’anno al più tardi il giorno 30 del mese seguente.
 
-###### Art. 31b[^71] Disposizione transitoria concernente la modifica dell’11 settembre 2020
+**Art. 31**b*[^71]* Disposizione transitoria concernente la modifica dell’11 settembre 2020
 
 Il Dipartimento federale delle finanze esaminerà gli articoli 17*h* capoverso 3, 17*p* capoverso 2 lettera b e i fattori RSF secondo l’allegato 5 numeri 2 e 3.4 nell’ottica della loro comparabilità e del loro grado di attuazione negli ordinamenti giuridici delle principali piazze finanziarie estere. Non appena avrà acquisito solide conoscenze in merito, ma al più tardi a giugno 2022, presenterà un rapporto al Consiglio federale e indicherà l’eventuale necessità di adeguamento normativo.
 
@@ -817,12 +817,12 @@ Allegato 2
 
 | Categorie di deflusso | Tasso di deflusso (percentuale) |
 |---|---|
-| 1. Depositi di clienti privati |  |
+| **1. Depositi di clienti privati** |  |
 | 1.1 I depositi di clienti privati comprendono tutti i depositi a vista e a termine con una durata residua o un termine di disdetta fino a 30 giorni di calendario. Depositi a termine con una durata residua superiore a 30 giorni di calendario non sono presi in considerazione. |  |
 | 1.1.1 depositi stabili | 5 |
 | 1.1.2 depositi meno stabili | 10 |
 | 1.2 Depositi di clienti privati che ammontano a più di 1,5 milioni di franchi svizzeri. Sono compresi tutti i depositia vista e a termine con una durata residua o un termine di disdetta fino a 30 giorni di calendario. | 20 |
-| 2. Mezzi finanziari non garantiti, messi a disposizione da clienti commerciali o da grandi clienti |  |
+| **2. Mezzi finanziari non garantiti, messi a disposizione da clienti commerciali o da grandi clienti** |  |
 | 2.1 Depositi a vista e a termine di piccole imprese con una durata residua o un termine di disdetta fino a 30 giorni di calendario |  |
 | 2.1.1 depositi stabili | 5 |
 | 2.1.2 depositi meno stabili | 10 |
@@ -837,7 +837,7 @@ Allegato 2
 | 2.5 Depositi a vista e a termine di istituti finanziari ai sensi dell’allegato 1 comprese le società ad essi correlate, di tutte le altre persone giuridiche e dei clienti commerciali quali le casse pensioni, con una durata residua o un termine di disdetta fino a 30 giorni di calendario | 100 |
 | 2.6 Titoli di credito non garantiti | 100 |
 | 2.7 Ulteriori apporti necessari alle riserve delle banche centrali | 100 |
-| 3. Transazioni garantite e collateral swap che scadono entro 30 giorni di calendario e le cui garanzie non sono utilizzate per la copertura di short position |  |
+| **3. Transazioni garantite e collateral swap che scadono entro 30 giorni di calendario e le cui garanzie non sono utilizzate per la copertura di short position** |  |
 | 3.1 Operazioni di finanziamento garantite attuate con la BNS e garantite mediante attivi della categoria 2*b* o attivi non considerati HQLA («attivi non HQLA») e collateral swap che comprendono lo scambio di attivi della stessa categoria e non sono pareggiati | 0 |
 | 3.2 Operazioni di finanziamento garantite tramite attivi della categoria 2b o attivi non HQLA e la cui controparte è: |  |
 | – il proprio Governo centrale o banche multilaterali di sviluppo; o |  |
@@ -847,14 +847,14 @@ Allegato 2
 | 3.5 Collateral swap che comprendono lo scambio di attivi della categoria 2b con attivi della categoria 1 oppure di attivi non HQLA con attivi della categoria 2b | 50 |
 | 3.6 Collateral swap che comprendono lo scambio di attivi non HQLA con attivi della categoria 2a | 85 |
 | 3.7 Tutte le restanti operazioni di finanziamento garantite mediante attivi non HQLA e tutti i collateral swap che comprendono lo scambio di attivi non HQLA con attivi della categoria 1 | 100 |
-| 4. Collateral swap, se le garanzie sono utilizzate per coprire short position |  |
+| **4.****Collateral swap, se le garanzie sono utilizzate per coprire short position** |  |
 | 4.1 Collateral swap che comprendono lo scambio di attivi della stessa categoria | 0 |
 | 4.2 Collateral swap che comprendono lo scambio di attivi della categoria 2a con attivi della categoria 1 | 15 |
 | 4.3 Collateral swap che comprendono lo scambio di attivi della categoria 2b con attivi della categoria 2a | 35 |
 | 4.4 Collateral swap che comprendono lo scambio di attivi della categoria 2b con attivi della categoria 1 oppure di attivi non HQLA con attivi della categoria 2b | 50 |
 | 4.5 Collateral swap che comprendono lo scambio di attivi non HQLA con attivi della categoria 2a | 85 |
 | 4.6 Collateral swap che comprendono lo scambio di attivi non HQLA con attivi della categoria 1 | 100 |
-| 5. Derivati e altre transazioni |  |
+| **5.****Derivati e altre transazioni** |  |
 | 5.1 Deflusso netto di fondi provenienti da operazioni su derivati | 100 |
 | 5.2 Maggiore fabbisogno di liquidità in relazione a valori soglia di rating inerenti a operazioni finanziarie e su derivati e altre transazioni | 100 |
 | 5.3 Maggiore fabbisogno di liquidità dovuto a garanzie eccedentarie detenute da una banca in relazione a operazioni su derivati e altre transazioni e contrattualmente revocabili in ogni momento dalla controparte | 100 |
@@ -862,12 +862,12 @@ Allegato 2
 | 5.5 Maggiore fabbisogno di liquidità in relazione a operazioni su derivati e altre transazioni che permettono alla controparte di sostituire le garanzie con attivi non HQLA | 100 |
 | 5.6 Maggiore fabbisogno dovuto a variazioni del valore di mercato di operazioni su derivati e altre transazioni | 100 % del valore più alto in termini assoluti del deflusso netto di garanzie nell’arco di 30 giorni di calendario durante gli ultimi 24 mesi o 100 % sulla base di un modello interno |
 | 5.7 Maggiore fabbisogno di liquidità dovuto a variazioni di valutazione di garanzie a copertura di operazioni su derivati e altre transazioni e che non rappresentano attivi della categoria 1 | 20 |
-| 6. Perdita di possibilità di finanziamento in caso di titoli garantiti da attivi *(asset-backed securities, ABS)*, titoli di credito garantiti e altri strumenti di finanziamento strutturati (questo vale per tutti gli importi che giungono a scadenza e i valori patrimoniali restituiti entro 30 giorni di calendario) | 100 |
-| 7 Perdita di possibilità di finanziamento derivante da titoli del mercato monetario garantiti da attivi *(asset-backed commercial papers, ABCP)*, società veicolo *(conduit),*veicoli di finanziamento su titoli *(securities investment vehicle)* e altre linee di finanziamento simili |  |
+| **6.****Perdita di possibilità di finanziamento in caso di titoli garantiti da attivi*****(asset-backed securities, ABS)*****, titoli di credito garantiti e altri strumenti di finanziamento strutturati**(questo vale per tutti gli importi che giungono a scadenza e i valori patrimoniali restituiti entro 30 giorni di calendario) | 100 |
+| **7****Perdita di possibilità di finanziamento derivante da titoli del mercato monetario garantiti da attivi*****(asset-backed commercial papers, ABCP)*****, società veicolo*****(conduit),*****veicoli di finanziamento su titoli*****(securities investment vehicle)*****e altre linee di finanziamento simili** |  |
 | 7.1 Importi che scadono entro 30 giorni | 100 |
 | 7.2 Altre possibili perdite di possibilità di finanziamento | 100 |
 | 7.3 Opzioni inserite in convenzioni di finanziamento che prevedono la restituzione di crediti o un potenziale sostegno alla liquidità entro 30 giorni | 100 |
-| 8. Linee di credito e di liquidità |  |
+| **8.****Linee di credito e di liquidità** |  |
 | 8.1 Parte inutilizzata di linee di credito e di liquidità revocabili con riserva o irrevocabili nonché transazioni con titoli sintetici equiparabili, nei confronti di: |  |
 | 8.1.1 clienti privati e piccole imprese | 5 |
 | 8.1.2 istituti non finanziari, Governi centrali, banche centrali, enti territoriali subordinati e altri enti di diritto pubblico e banche multilaterali di sviluppo |  |
@@ -880,7 +880,7 @@ Allegato 2
 | 8.1.5 il sistema svizzero di garanzia dei depositi | 50 |
 | 8.1.6 tutte le altre persone giuridiche e i clienti commerciali comprese le società correlate a istituti finanziari | 100 |
 | 8.2 Obblighi derivanti da linee di credito e di liquidità revocabili senza condizioni, inutilizzate e non confermate | 0 |
-| 9. Altri impegni eventuali volti allo stanziamento di fondi, quali garanzie e crediti documentari |  |
+| **9.****Altri impegni eventuali volti allo stanziamento di fondi, quali garanzie e crediti documentari** |  |
 | 9.1 Finanziamento di operazioni commerciali (approccio retrospettivo) | 100 per cento del deflusso netto medio sull’intero portafoglio nell’arco di 30 giorni di calendario durante gli ultimi 24 mesi oppure 5 per cento del valore nominale dell’importo non ancora versato |
 | 9.2 Garanzie e crediti documentari non correlati a finanziamenti di operazioni commerciali (approccio retrospettivo) | 100 per cento del deflusso netto medio sull’intero portafoglio nell’arco di 30 giorni di calendario durante gli ultimi 24 mesi oppure 5 per cento del valore nominale dell’importo non ancora versato |
 | 9.3 Obblighi non contrattuali quali: |  |
@@ -890,14 +890,14 @@ Allegato 2
 | 9.3.4 prodotti strutturati e titoli sintetici equiparabili aventi particolari requisiti in materia di liquidità, in particolare prodotti per i quali la banca assicura una buona negoziabilità. Sono esclusi i prodotti che non generano alcun funding della banca e che possono essere ridotti senza incidere sulla liquidità | 5 per cento del volume di emissione |
 | 9.3.5 fondi del mercato monetario amministrati e gestiti allo scopo di mantenere un valore stabile, come i fondi constant-net-asset-value del mercato monetario | 5 per cento del volume di emissione |
 | 9.3.6 altri obblighi non contrattuali | 0 |
-| 10. Potenziale richiesta di riacquisto di titoli di credito della stessa banca con durata (residua) superiore a 30 giorni tramite commercianti di valori mobiliari o market makers ad essa correlati | 0 |
-| 11. Short position di clienti, coperte da garanzie di altri clienti non considerate HQLA | 50 |
-| 12. Short position della banca coperte da operazioni di finanziamento garantite | 0 |
-| 13. Altri deflussi di fondi contrattuali entro 30 giorni (ad es. deflussi a copertura di finanziamenti di titoli non assicurati, short position non coperte, dividendi o versamenti contrattuali di interessi) | 100 |
-| 14. Obblighi contrattuali di rinnovare concessioni di credito *(«rollover»),* se tali obblighi non sono già stati considerati in altre categorie di deflusso: |  |
+| **10.****Potenziale richiesta di riacquisto di titoli di credito della stessa banca con durata (residua) superiore a 30 giorni tramite commercianti di valori mob****i****liari o market makers ad essa correlati** | 0 |
+| **11.****Short position di clienti, coperte da garanzie di altri clienti non considerate****HQLA** | 50 |
+| **12. Short position della banca coperte da operazioni di finanziamento garantite** | 0 |
+| **13. Altri deflussi di fondi contrattuali entro 30 giorni (ad es. deflussi a copertura di finanziamenti di titoli non assicurati, short position non coperte, dividendi o versamenti contrattuali di interessi)** | 100 |
+| **14. Obblighi contrattuali di rinnovare concessioni di credito*****(«rollover»),*****se tali obblighi non sono già stati considerati in altre categorie di deflusso:** |  |
 | 14.1 nei confronti di clienti privati, piccole imprese, imprese non finanziarie e altre persone giuridiche comprese società collegate a istituti finanziari | 100 per cento, se la differenza tra i deflussi ai sensi del numero 14.1 e la metà degli afflussi contrattuali ai sensi dell’allegato 3, numeri 5.1 e 5.2 risulta positiva 0 per cento, se la differenza tra i deflussi ai sensi del numero 14.1 e la metà degli afflussi contrattuali ai sensi dell’allegato 3, numeri 5.1 e 5.2 risulta negativa |
 | 14.2 nei confronti di istituti finanziari | 100 |
-| 15. Deflussi di fondi interni al gruppo (solo per il singolo istituto) | 100 |
+| **15. Deflussi di fondi interni al gruppo (solo per il sing****o****lo istituto)** | 100 |
 
 Allegato 3
 
@@ -907,17 +907,17 @@ Allegato 3
 
 | Categorie di afflusso | Tasso di afflusso (percentuale) |
 |---|---|
-| 1. Operazioni di finanziamento garantite che scadono entro 30 giorni di calendario e sono coperte dalle garanzie elencate ai numeri da 1.1 a 1.6 e collateral swap, se le loro garanzie non sono utilizzate per coprire short position |  |
+| **1.****Operazioni di finanziamento garantite che scadono entro 30 giorni di calendario e sono coperte dalle garanzie ele****n****cate ai numeri da 1.1 a 1.6 e collateral swap, se le loro garanzie non sono utilizzate per coprire short position** |  |
 | 1.1 Collateral swap che comprendono lo scambio di attivi della stessa categoria e non sono pareggiati | 0 |
 | 1.2 Collateral swap che comprendono lo scambio di attivi della categoria 2a con attivi della categoria 2b | 35 |
 | 1.3 Operazioni di finanziamento garantite mediante attivi della categoria 2b e collateral swap che comprendono lo scambio di attivi della categoria 1 con attivi della categoria 2b o lo scambio di attivi della categoria 2b con attivi non HQLA | 50 |
 | 1.4 Prestiti marginali coperti da garanzie considerate attivi non HQLA | 50 |
 | 1.5 Collateral swap che comprendono lo scambio di attivi della categoria 2a con attivi non HQLA | 85 |
 | 1.6 Tutte le restanti operazioni di finanziamento garantite mediante attivi non HQLA, e collateral swap che comprendono lo scambio di attivi della categoria 1 con attivi non HQLA | 100 |
-| 2. Operazioni di finanziamento, prestiti marginali e collateral swap che scadono entro 30 giorni di calendario e garantiti, se le garanzie sono utilizzate per coprire short position | 0 |
-| 3. Linee di credito e di liquidità concesse alla banca dichiarante | 0 |
-| 4. Depositi operativi presso altri istituti finanziari (compresi i depositi presso l’istituto centrale di un sistema finanziario) | 0 |
-| 5. Altri afflussi, suddivisi secondo la controparte, entro 30 giorni di calendario |  |
+| **2.****Operazioni di finanziamento, prestiti marginali e collat****e****ral swap che scadono entro 30 giorni di calendario e g****a****rantiti, se le garanzie sono utilizzate per coprire short position** | 0 |
+| **3.****Linee di credito e di liquidità concesse alla banca dichiara****n****te** | 0 |
+| **4.****Depositi operativi presso altri istituti finanziari (compresi i depositi presso l’istituto centrale di un sistema finanziario)** | 0 |
+| **5. Altri afflussi, suddivisi secondo la controparte, entro 30 giorni di calendario** |  |
 | 5.1 Crediti contrattuali nei confronti di clienti privati e piccole imprese | 50 |
 | 5.2 Crediti contrattuali nei confronti di istituti non finanziari e di tutte le altre persone giuridiche derivanti da operazioni non menzionate nelle categorie di afflusso precedenti | 50 |
 | 5.3 Crediti contrattuali nei confronti di istituti finanziari e banche centrali derivanti da operazioni non menzionate nelle categorie di afflusso precedenti | 100 |
@@ -925,7 +925,7 @@ Allegato 3
 | 6.1 Afflusso netto di fondi provenienti da operazioni su derivati | 100 |
 | 6.2 Afflussi contrattuali provenienti da titoli che scadono entro 30 giorni di calendario, che non sono considerati HQLA e che non sono già stati presi in considerazione altrove | 100 |
 | 6.3 Afflussi di fondi irrevocabili conclusi contrattualmente che non sono già presi in considerazione altrove entro i 30 giorni di calendario seguenti | 100 |
-| 7. Afflussi di fondi infragruppo entro 30 giorni di calendario (solo per il singolo istituto) | 100 |
+| **7. Afflussi di fondi infragruppo entro 30 giorni di calendario (solo per il singolo istituto)** | 100 |
 
 Allegato 4
 
