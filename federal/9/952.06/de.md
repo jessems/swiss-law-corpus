@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/883"
 title: "Verordnung vom 30. November 2012 über die Liquidität der Banken und Wertpapierhäuser (Liquiditätsverordnung, LiqV)"
 short: "LiqV"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2012-883-20210701-de-xml-2.xml"
+version: "2022-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20220621/de/xml/fedlex-data-admin-ch-eli-cc-2012-883-20220621-de-xml-2.xml"
 format: "akn"
 ---
 
 952.06
 
-Verordnung<br>über die Liquidität der Banken und Wertpapierhäuser[^1]
+Verordnung<br>über die Liquidität der Banken und Wertpapierhäuser**[^1]**
 
 (Liquiditätsverordnung, LiqV)
 
-vom 30. November 2012 (Stand am 1. Juli 2021)
+vom 30. November 2012 (Stand am 21. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 4 Absatz 2, 10 Absatz 4 Buchstabe a und 56 <br>des Bankengesetzes vom 8. November 1934[^2] (BankG)<br>und auf die Artikel 46 Absatz 3 und 72 des Finanzinstitutsgesetzes <br>vom 15. Juni 2018[^3] (FINIG),[^4]
+gestützt auf die Artikel 4 Absatz 2, 10 Absatz 4 Buchstabe a und 56 <br>des Bankengesetzes vom 8. November 1934[^2] (BankG) <br>und auf die Artikel 46 Absatz 3 und 72 des Finanzinstitutsgesetzes <br>vom 15. Juni 2018[^3] (FINIG),[^4]
 
 verordnet:
 
@@ -804,12 +804,12 @@ Anhang 2
 
 | Abflusskategorien |  | Abflussrate<br>(in Prozent) |
 |---|---|---|
-| 1. Einlagen von Privatkundinnen und Privatkunden |  |  |
+| **1. Einlagen von Privatkundinnen und Pr****i****vatkunden** |  |  |
 | 1.1 Einlagen von Privatkundinnen und Privatkunden <br>umfassen alle Sicht- und Termineinlagen mit einer<br> Restlaufzeit oder Kündigungsfrist von bis zu 30 <br>Kalendertagen. Termineinlagen mit einer Restlaufzeit von mehr als 30 Kalendertagen sind nicht zu <br>berücksichtigen |  |  |
 | 1.1.1 Stabile Einlagen |  | 5 |
 | 1.1.2 Weniger stabile Einlagen |  | 10 |
 | 1.2 Einlagen von Privatkundinnen und Privatkunden grösser als 1.5 Mio. Schweizerfranken. Diese umfassen alle Sicht- und Termineinlagen mit einer Restlaufzeit oder Kündigungsfrist von bis zu 30 Kalendertagen |  | 20 |
-| 2. Unbesicherte, von Geschäfts- oder Grosskunden bereitgestellte Finanzmittel |  |  |
+| **2. Unbesicherte, von Geschäfts- oder Grosskunden berei****t****gestellte Finanzmittel** |  |  |
 | 2.1 Sicht- und Termineinlagen von Kleinunternehmen mit einer Restlaufzeit oder Kündigungsfrist von bis zu <br>30 Kalendertagen |  |  |
 | 2.1.1 Stabile Einlagen |  | 5 |
 | 2.1.2 Weniger stabile Einlagen | [tab] | 10 |
@@ -824,7 +824,7 @@ Anhang 2
 | 2.5 Sicht- und Termineinlagen von Finanzinstituten gemäss Anhang 1 einschliesslich von mit ihnen verbundener Gesellschaften, von allen anderen juristischen Personen und Geschäftskunden wie Pensionskassen mit einer Restlaufzeit oder Kündigungsfrist von bis zu <br>30 Kalendertagen |  | 100 |
 | 2.6 Unbesicherte Schuldverschreibungen |  | 100 |
 | 2.7 Zusätzliche notwendige Einlagen in Zentralbankreserven |  | 100 |
-| 3. Besicherte Transaktionen und Sicherheitenswaps, die innert 30 Kalendertagen fällig werden, und bei denen die Sicherheiten nicht zur Deckung von Short-Positionen verwendet werden |  |  |
+| **3. Besicherte Transaktionen und Sicherhe****i****tenswaps, die innert 30 Kalendertagen fällig werden, und bei denen die Sicherheiten nicht zur D****e****ckung von Short-Positionen verwendet we****r****den** |  |  |
 | 3.1 Besicherte Finanzierungsgeschäfte mit der SNB, die durch Aktiva der Kategorie 2*b* oder Aktiva, die nicht HQLA sind («Nicht-HQLA»), besichert sind, und Sicherheitenswaps, die den Austausch von Aktiva der gleichen Kategorie beinhalten und nicht glattgestellt werden |  | 0 |
 | 3.2 Besicherte Finanzierungsgeschäfte, die durch Aktiva der Kategorie 2b oder Nicht-HQLA besichert sind und deren Gegenpartei: |  |  |
 | – die eigene Zentralregierung oder multilaterale Entwicklungsbanken sind; oder |  |  |
@@ -834,14 +834,14 @@ Anhang 2
 | 3.5 Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2b gegen Aktiva der Kategorie 1 respektive Nicht-HQLA gegen Aktiva der Kategorie 2b beinhalten |  | 50 |
 | 3.6 Sicherheitenswaps, die den Austausch von Nicht-HQLA gegen Aktiva der Kategorie 2a beinhalten |  | 85 |
 | 3.7 Alle übrigen besicherten Finanzierungsgeschäfte, die durch Nicht-HQLA besichert sind und Sicherheitenswaps, die den Austausch von Nicht-HQLA gegen Aktiva der Kategorie 1 beinhalten |  | 100 |
-| 4. Sicherheitenswaps, wenn die Sicherheiten zur <br>Deckung von Short-Positionen verwendet werden |  |  |
+| **4. Sicherheitenswaps, wenn die Sicherheiten zur <br>Deckung von Short-Positionen verwendet we****r****den** |  |  |
 | 4.1 Sicherheitenswaps, die den Austausch von Aktiva der gleichen Kategorie beinhalten |  | 0 |
 | 4.2 Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2a gegen Aktiva der Kategorie 1 beinhalten |  | 15 |
 | 4.3 Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2b gegen Aktiva der Kategorie 2a beinhalten |  | 35 |
 | 4.4 Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2b gegen Aktiva der Kategorie 1 oder Nicht-HQLA gegen Aktiva der Kategorie 2b beinhalten |  | 50 |
 | 4.5 Sicherheitenswaps, die den Austausch von Nicht-HQLA gegen Aktiva der Kategorie 2a beinhalten |  | 85 |
 | 4.6 Sicherheitenswaps, die den Austausch von Nicht-HQLA gegen Aktiva der Kategorie 1 beinhalten |  | 100 |
-| 5. Derivatgeschäfte und andere Transaktionen |  |  |
+| **5. Derivatgeschäfte und andere Transakt****i****onen** |  |  |
 | 5.1 Nettomittelabfluss aus Derivatgeschäften |  | 100 |
 | 5.2 Erhöhter Liquiditätsbedarf im Zusammenhang mit Rating-Schwellenwerten in Finanzierungs- und Derivatgeschäften und anderen Transaktionen |  | 100 |
 | 5.3 Erhöhter Liquiditätsbedarf aufgrund überschüssiger Sicherheiten, die von einer Bank im Zusammenhang mit Derivatgeschäften und anderen Transaktionen gehalten werden und die von der Gegenpartei vertraglich jederzeit zurückgerufen werden können |  | 100 |
@@ -849,12 +849,12 @@ Anhang 2
 | 5.5 Erhöhter Liquiditätsbedarf im Zusammenhang mit Derivatgeschäften und anderen Transaktionen, die eine Substitution der Sicherheiten durch die Gegenpartei mit Aktiva erlauben, die Nicht-HQLA sind |  | 100 |
 | 5.6 Erhöhter Liquiditätsbedarf aufgrund von Marktwertveränderungen bei Derivatgeschäften und anderen Transaktionen |  | 100 % des grössten absoluten Nettomittelflusses von Sicherheiten innert 30 Kalendertagen der letzten 24 Monate oder 100 % nach internem Modellansatz |
 | 5.7 Erhöhter Liquiditätsbedarf aufgrund von Bewertungsänderungen auf für Derivatgeschäfte und andere Transaktionen gestellte Sicherheiten, welche nicht Aktiva der Kategorie 1 sind |  | 20 |
-| 6. Verlust von Finanzierungsmöglichkeiten bei <br>forderungsunterlegten Wertpapieren *(Asset-Backed Securities, ABS),* gedeckten Schuldverschreibungen und sonstigen strukturierten Finanzierungsinstrumenten (dies gilt für alle innert 30 Kalendertagen fällig werden den Beträge und zurückgegebenen <br>Vermögenswerte) |  | 100 |
-| 7. Verlust von Finanzierungsmöglichkeiten aus <br>forderungsbesicherten Geldmarktpapieren *(Asset Backed Commercial Papers, ABCP),* Zweckgesellschaften *(Conduits),* Wertpapierfinanzierungs-vehikeln *(Securities Investment Vehicles)* und anderen <br>ähnlichen Finanzierungsfazilitäten |  |  |
+| **6. Verlust von Finanzierungsmöglichkeiten bei <br>forderungsunterlegten Wertpapieren*****(Asset-Backed Securities, ABS),*****gedeckten Schuldverschreibungen und sonstigen strukturierten Finanzierungsinstr****u****menten**(dies gilt für alle innert 30 Kalendertagen fällig werden den Beträge und zurückgegebenen <br>Vermögenswerte) |  | 100 |
+| **7. Verlust von Finanzierungsmöglichkeiten aus <br>forderungsbesicherten Geldmarktpapieren*****(Asset Backed Commercial Papers, ABCP),*****Zweckgesel****l****schaften*****(Conduits),*****Wertpapierfinanzierungs****-vehikeln*****(Securities Investment Vehicles)*****und and****e****ren <br>ähnlichen Finanzierungsfazilit****ä****ten** |  |  |
 | 7.1 Innert 30 Kalendertagen fällig werdende Beträge |  | 100 |
 | 7.2 Andere mögliche Verluste der Finanzierungsmöglichkeit |  | 100 |
 | 7.3 Eingebettete Optionen in Finanzierungsvereinbarungen, die die Rückgabe von Forderungen oder eine potenzielle Liquiditätsunterstützung innert 30 Tagen vorsehen |  | 100 |
-| 8. Kredit- und Liquiditätsfazilitäten |  |  |
+| **8. Kredit- und Liquiditätsfazilit****ä****ten** |  |  |
 | 8.1 Nicht beanspruchter Teil bedingt widerruflicher und unwiderruflicher Kredit- und Liquiditätsfazilitäten sowie synthetisch konstruierter, vergleichbarer Transaktionen: |  |  |
 | 8.1.1 gegenüber Privatkundinnen und Privatkunden und Kleinunternehmen |  | 5 |
 | 8.1.2 gegenüber Nicht-Finanzinstituten, Zentralregierungen, Zentralbanken, untergeordneten Gebietskörperschaften und sonstigen öffentlich-rechtlichen Körperschaften und multilateralen Entwicklungsbanken |  |  |
@@ -867,7 +867,7 @@ Anhang 2
 | 8.1.5 gegenüber der schweizerischen Einlagensicherung |  | 50 |
 | 8.1.6 gegenüber allen anderen juristischen Personen und Geschäftskunden einschliesslich mit Finanzinstituten verbundener Gesellschaften |  | 100 |
 | 8.2 Verbindlichkeiten aus unbedingt widerrufbaren, nicht beanspruchten und nicht fest zugesagten Kredit- und <br>Liquiditätsfazilitäten |  | 0 |
-| 9. Sonstige Eventualverpflichtungen zur Mittelbereitstellung wie Garantien und Akkreditive |  |  |
+| **9. Sonstige Eventualverpflichtungen zur Mittelbereit****stellung wie Garantien und Akkreditive** |  |  |
 | 9.1 Handelsfinanzierung (vergangenheitsbezogener Ansatz) |  | 100 Prozent des durchschnittlichen Nettomittelabflusses über das gesamte Portfolio innert 30 Kalendertagen der letzten 24 Monate oder 5 Prozent des ausstehenden Nominalbetrags |
 | 9.2 Garantien und Akkreditive, die nicht mit Handelsfinanzierungen zusammenhängen (vergangenheitsbezogener Ansatz) |  | 100 Prozent des durchschnittlichen Nettomittelabflusses über das gesamte Portfolio innert 30 Kalendertagen der letzten 24 Monate oder 5 Prozent des ausstehenden Nominalbetrags |
 | 9.3 Nicht vertragliche Verpflichtungen wie: |  |  |
@@ -877,14 +877,15 @@ Anhang 2
 | 9.3.4 Strukturierte Produkte sowie synthetisch konstruierte, vergleichbare Produkte mit besonderen Liquiditätsanforderungen, insbesondere Produkte, für die die Bank zusagt, für gute Marktgängigkeit zu sorgen. Ausgeschlossen sind Produkte, die kein Funding der Bank generieren und liquiditätsneutral reduziert werden können |  | 5 Prozent des Emissionsvolumens |
 | 9.3.5 Verwaltete Geldmarktfonds, die mit dem Ziel bewirtschaftet werden, einen stabilen Wert beizubehalten, wie Constant-Net-Asset-Value-Geldmarktfonds |  | 5 Prozent des Emissionsvolumens |
 | 9.3.6 Andere nicht vertragliche Verpflichtungen |  | 0 |
-| 10. Potenzielles Ersuchen um Rückkauf von emittierten Schuldtiteln der Bank selbst mit (Rest-)Laufzeiten von mehr als 30 Tagen über verbundene Wertpapierhändler oder Market Maker |  | 0 |
-| 11. Short-Positionen von Kundinnen und Kunden, gedeckt durch Sicherheiten anderer Kundinnen und Kunden, die nicht HQLA sind |  | 50 |
-| 12. Short-Positionen der Bank gedeckt durch besicherte Finanzierungsgeschäfte |  | 0 |
-| 13. Sonstige vertragliche Mittelabflüsse innert 30 Tagen (wie Abflüsse zur Deckung von ungedeckten Wertpapierfinanzierungen, ungedeckten Short-Positionen, Dividenden oder vertraglichen Zinszahlungen) |  | 100 |
-| 14. Vertragliche Verpflichtungen, Kreditausleihungen zu erneuern *(**«*Rollover*»**),*wenn diese vertraglichen Verpflichtungen nicht bereits in anderen Abflusskategorien erfasst sind: |  |  |
+| **10. Potenzielles Ersuchen um Rückkauf von emittie****r****ten Schuldtiteln der Bank selbst mit (Rest-)Laufzeiten von mehr als 30 Tagen über verbundene Wertp****a****pierhändler oder Market Maker** |  | **0** |
+| **11. Short-Positionen von Kundinnen und Kunden, gedeckt durch Sicherheiten anderer Kundinnen und Kunden, die nicht HQLA sind** |  | 50 |
+| **12. Short-Positionen der Bank gedeckt durch bes****i****cherte Fina****n****zierungsgeschäfte** |  | 0 |
+| **13. Sonstige vertragliche Mittelabflüsse innert 30 T****a****gen (wie Abflüsse zur Deckung von ungedeckten Wert****p****a****pierfinanzierungen, ungedeckten Short-Positionen, Dividenden oder vertraglichen Zinsza****h****lungen)** |  | 100 |
+| **14. Vertragliche Verpflichtungen, Kreditausleihu****n****gen zu erneuern*****(****«***Rollover***»****),*****wenn diese vertraglichen Verpflichtungen nicht bereits in anderen Abflussk****a****tegorien erfasst sind:** |  |  |
+| [tab] |  |  |
 | 14.1 gegenüber Privatkundinnen und Privatkunden, Kleinunternehmen, Nichtfinanzunternehmen und anderen juristischen Personen einschliesslich mit Finanzinstituten verbundener Gesellschaften |  | 100 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 und 5.2. positiv ist. 0 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 und 5.2. negativ ist. |
 | 14.2 gegenüber Finanzinstituten |  | 100 |
-| 15. Gruppeninterne Mittelabflüsse <br>(nur für Einzelinstitut) |  | <br>100 |
+| **15. Gruppeninterne Mittelabflüsse <br>(nur für Einzelinst****i****tut)** |  | <br>100 |
 
 Anhang 3
 
@@ -894,25 +895,25 @@ Anhang 3
 
 | Zuflusskategorien |  | Zuflussrate<br>(in Prozent) |
 |---|---|---|
-| 1. Innert 30 Kalendertagen fällig werdende besicherte <br>Finanzierungsgeschäfte, die durch Sicherheiten nach den <br>Ziffern 1.1−1.6 gedeckt sind, und Sicherheitenswaps, wenn <br>deren Sicherheiten nicht zur Deckung von Short-Positionen verwendet werden |  |  |
+| **1****. Innert 30 Kalendertagen fällig werdende besicherte <br>Finanzierungsgeschäfte, die durch Sicherheiten nach den <br>Ziffern 1.1****−****1.6 gedeckt sind, und Sicherheitenswaps, wenn <br>deren Sicherheiten nicht zur Deckung von Short-Positionen verwendet we****r****den** |  |  |
 | 1.1 Sicherheitenswaps, die den Austausch von Aktiva der gleichen Kategorie beinhalten und nicht glattgestellt werden |  | 0 |
 | 1.2 Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2a gegen Aktiva der Kategorie 2b beinhalten |  | 35 |
 | 1.3 Besicherte Finanzierungsgeschäfte, die durch Aktiva der Kategorie 2b besichert sind, und Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 1 gegen Aktiva der Kategorie 2b oder den Austausch von Aktiva der Kategorie 2b gegen Nicht-HQLA beinhalten |  | 50 |
 | 1.4 Durch Sicherheiten, die Nicht-HQLA sind, gedeckte Margenkredite |  | 50 |
 | 1.5 Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2a gegen Nicht-HQLA beinhalten |  | 85 |
 | 1.6 Alle übrigen besicherten Finanzierungsgeschäfte, die durch Nicht-HQLA besichert sind, und Sicherheitenswaps, die den Austausch von Kategorie 1 Aktiva gegen Nicht-HQLA beinhalten |  | 100 |
-| 2. Innert 30 Kalendertagen fällig werdende, besicherte Finanzierungsgeschäfte, Margenkredite und Sicherheitenswaps, wenn die Sicherheiten zur Deckung von Short Positionen verwendet werden |  | 0 |
-| 3. Der berichtenden Bank gewährte Kredit- und Liquiditätsfazilitäten |  | 0 |
-| 4. Operative Einlagen bei anderen Finanzinstituten (einschliesslich Einlagen beim Zentralinstitut eines Finanzverbundes) |  | 0 |
-| 5. Sonstige Zuflüsse nach Gegenpartei |  |  |
+| **2. Innert 30 Kalendertagen fällig werdende, besicherte Fina****n****zierungsgeschäfte, Margenkredite und Sicherheitenswaps, wenn die Sicherheiten zur Deckung von Short Positionen verwendet we****r****den** |  | 0 |
+| **3. Der berichtenden Bank gewährte Kredit- und Liquiditäts****faz****i****litäten** |  | 0 |
+| **4. Operative Einlagen bei anderen Finanzinstituten (einschlies****s****lich Einlagen beim Zentralinstitut eines Finanzve****r****bundes)** |  | 0 |
+| **5. Sonstige Zuflüsse nach Gegenpartei** |  |  |
 | 5.1 Vertragliche Forderungen gegenüber Privatkundinnen und Privatkunden und Kleinunternehmen |  | 50 |
 | 5.2 Vertragliche Forderungen gegenüber Nicht-Finanzinstituten und allen anderen juristischen Personen aus anderen Geschäften als den in den obigen Zuflusskategorien aufgeführten |  | 50 |
 | 5.3 Vertragliche Forderungen gegenüber Finanzinstituten und Zentralbanken aus anderen Geschäften als den in den obigen Zuflusskategorien aufgeführten |  | 100 |
-| 6. Sonstige vertragliche Mittelzuflüsse innert 30 Kalendertagen |  |  |
+| **6. Sonstige vertragliche Mittelzuflüsse innert 30 Kalendertagen** |  |  |
 | 6.1 Nettomittelzufluss aus Derivatgeschäften |  | 100 |
 | 6.2 Vertragliche Zuflüsse aus innert 30 Kalendertagen fällig werdenden Wertpapieren, die nicht HQLA sind und die an keiner anderen Stelle bereits berücksichtigt wurden |  | 100 |
 | 6.3 Vertraglich vereinbarte, unwiderrufliche und nicht bereits an anderer Stelle berücksichtigte Mittelzuflüsse innert der nächsten 30 Tage |  | 100 |
-| 7. Gruppeninterne Mittelzuflüsse innert 30 Kalendertagen (nur für Einzelinstitut) |  | 100 |
+| **7. Gruppeninterne Mittelzuflüsse innert 30 Kalendertagen (nur für Einzelinstitut)** |  | 100 |
 
 Anhang 4
 
