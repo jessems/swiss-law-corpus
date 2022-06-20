@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2020-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/185.11/versions/2629/show_as_json"
+version: "2022-06-21"
+source: "https://bl.clex.ch/api/de/texts_of_law/185.11/versions/3356/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2938"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzausgleichsverordnung
 
 (FAV)
 
-Vom 15.03.2016 (Stand 01.04.2020)
+Vom 15.03.2016 (Stand 21.06.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -82,7 +82,7 @@ beschliesst:
 
 ###### § 7 Ausgleichsniveau
 
-<sup>1</sup> Das Ausgleichsniveau für die Jahre 2019–2021 beträgt CHF 2‘650.–. \*
+<sup>1</sup> Das Ausgleichsniveau für die Jahre 2022–2024 beträgt CHF 2‘660.–. \*
 
 <sup>2</sup> Es kann während seiner Dauer bei erhöhter Steuerkraft rückwirkend angepasst werden. \*
 
@@ -278,6 +278,7 @@ GS 2016.007
 | 28.01.2020 | 01.08.2019 | § 4 Abs. 1, Bst. i. | eingefügt | GS 2020.012 |
 | 31.03.2020 | 01.04.2020 | § 4 Abs. 1, Bst. i. | geändert | GS 2020.030 |
 | 31.03.2020 | 01.04.2020 | § 4 Abs. 1, Bst. j. | eingefügt | GS 2020.030 |
+| 21.06.2022 | 21.06.2022 | § 7 Abs. 1 | geändert | GS 2022.066 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -297,6 +298,7 @@ GS 2016.007
 | § 4 Abs. 1, Bst. j. | 31.03.2020 | 01.04.2020 | eingefügt | GS 2020.030 |
 | § 7 Abs. 1 | 24.10.2017 | 01.01.2016 | geändert | GS 2017.054 |
 | § 7 Abs. 1 | 18.06.2019 | 01.01.2019 | geändert | GS 2019.029 |
+| § 7 Abs. 1 | 21.06.2022 | 21.06.2022 | geändert | GS 2022.066 |
 | § 7 Abs. 2 | 24.10.2017 | 01.01.2016 | eingefügt | GS 2017.054 |
 | Titel 4a | 29.08.2017 | 01.01.2018 | eingefügt | GS 2017.047 |
 | § 14a | 29.08.2017 | 01.01.2018 | eingefügt | GS 2017.047 |
