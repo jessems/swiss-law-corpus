@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordonnance du 15 août 2018 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2022-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20220610/fr/xml/fedlex-data-admin-ch-eli-cc-2018-493-20220610-fr-xml-4.xml"
+version: "2022-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20220622/fr/xml/fedlex-data-admin-ch-eli-cc-2018-493-20220622-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’entrée et l’octroi de visas
 
 (OEV)
 
-du 15 août 2018 (Etat le 10 juin 2022)
+du 15 août 2018 (Etat le 22 juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -951,6 +951,8 @@ Annexe 4
 (art. 10, al. 2, let. b)
 
 # États pour lesquels le DFJP a introduit une obligation de visa de transit aéroportuaire en raison d’un grand nombre d’entrées clandestines en Suisse de passagers d’aéronefs en transit (art. 3, par. 2, du code des visas)
+
+Cuba
 
 Syrie
 
