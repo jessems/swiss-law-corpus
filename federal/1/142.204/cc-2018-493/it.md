@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordinanza del 15 agosto 2018 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2022-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20220610/it/xml/fedlex-data-admin-ch-eli-cc-2018-493-20220610-it-xml-4.xml"
+version: "2022-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20220622/it/xml/fedlex-data-admin-ch-eli-cc-2018-493-20220622-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’entrata e il rilascio del visto
 
 (OEV)
 
-del 15 agosto 2018 (Stato 10 giugno 2022) (Stato 10 giugno 2022)
+del 15 agosto 2018 (Stato 22 giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -950,7 +950,9 @@ Allegato 4
 
 (art. 10 cpv. 2 lett. b)
 
-# Stati per i quali il DFGP ha introdotto un obbligo di visto di transito aeroportuale a causa di un forte numero di entrate illegali in Svizzera di passeggeri di aeromobili in transito (art. 3 par. 2 del codice dei visti)
+# Stati per i quali il DFGP ha introdotto un obbligo di visto di transito aeroportuale a causa di un forte numero di entrate illegali in Svizzera di passeggeri di aeromobili in transito <br>(art. 3 par. 2 del codice dei visti)
+
+Cuba
 
 Siria
 
