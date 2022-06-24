@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.22"
 title: "Verordnung über die Festlegung des Wohnsitzrayons für Mitarbeitende der Polizei"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/512.22/versions/724/show_as_json"
+version: "2022-06-25"
+source: "https://bgs.zg.ch/api/de/texts_of_law/512.22/versions/2348/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21136"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Festlegung des Wohnsitzrayons für Mitarbeitende der Pol
 
 (Rayon-Verordnung)
 
-Vom 18. Dezember 2007 (Stand 1. Januar 2008)
+Vom 18. Dezember 2007 (Stand 25. Juni 2022)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -25,15 +25,13 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Diese Verordnung bestimmt den Rayonmittelpunkt und den Rayon für Mitarbeitende der Polizei.
+<sup>1</sup> Diese Verordnung bestimmt den Rayon für Mitarbeitende der Polizei. \*
 
-###### § 2 Rayonmittelpunkt
-
-<sup>1</sup> Rayonmittelpunkt ist das Polizeihauptgebäude der Polizei in Zug.
+###### § 2 \* …
 
 ###### § 3 Rayon
 
-<sup>1</sup> Der Rayon bildet jenes Gebiet, von dem aus der Rayonmittelpunkt innert 33 Minuten gemäss Standardsoftwareprogramm der Polizei für die Verkehrsroutenplanung erreicht wird.
+<sup>1</sup> Der Rayon umfasst die in der Liste aufgeführten politischen Gemeinden gemäss Anhang zu dieser Verordnung[^3]. \*
 
 ###### § 4 Aufhebung bisherigen Rechts
 
@@ -50,12 +48,19 @@ GS 29, 611
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 18.12.2007 | 01.01.2008 | Erlass | Erstfassung | GS 29, 611 |
+| 21.06.2022 | 25.06.2022 | § 1 Abs. 1 | geändert | GS 2022/036 |
+| 21.06.2022 | 25.06.2022 | § 2 | aufgehoben | GS 2022/036 |
+| 21.06.2022 | 25.06.2022 | § 3 Abs. 1 | geändert | GS 2022/036 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.12.2007 | 01.01.2008 | Erstfassung | GS 29, 611 |
+| § 1 Abs. 1 | 21.06.2022 | 25.06.2022 | geändert | GS 2022/036 |
+| § 2 | 21.06.2022 | 25.06.2022 | aufgehoben | GS 2022/036 |
+| § 3 Abs. 1 | 21.06.2022 | 25.06.2022 | geändert | GS 2022/036 |
 
 [^1]: BGS 111.1
 [^2]: BGS 512.2
+[^3]: BGS 512.22-A1
