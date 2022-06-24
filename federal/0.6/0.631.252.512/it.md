@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convenzione doganale del 14 novembre 1975 concernente il trasporto internazionale di merci con libretti TIR (Convenzione TIR) (con allegati)"
 lang: "it"
-version: "2022-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20220204/it/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20220204-it-xml-1.xml"
+version: "2022-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20220625/it/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20220625-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Convenzione doganale<br>concernente il trasporto internazionale di merci con lib
 
 Conchiusa a Ginevra il 14 novembre 1975<br>Approvata dall’Assemblea federale il 27 settembre 1977[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 3 febbraio 1978<br>Entrata in vigore per la Svizzera il 3 agosto 1978
 
-(Stato 4 febbraio 2022)
+(Stato 25 giugno 2022)
 
 Le Parti Contraenti,
 
@@ -206,7 +206,9 @@ I veicoli stradali o gli autotreni impiegati per effettuare trasporti TIR devono
 
 ###### Art. 18[^44]
 
-Un trasporto TIR può comprendere diversi uffici doganali di partenza e di destinazione, ma il numero totale degli uffici doganali di partenza e di destinazione non dev’essere superiore a quattro. Il libretto TIR può essere presentato agli uffici doganali di destinazione soltanto se è stato approvato da tutti gli uffici doganali di partenza.
+<sup>1.</sup> Un trasporto TIR può comprendere diversi uffici doganali di partenza e di destinazione, ma il numero totale degli uffici doganali di partenza e di destinazione non dev’essere superiore a otto[^45]. Il libretto TIR può essere presentato agli uffici doganali di destinazione soltanto se è stato approvato da tutti gli uffici doganali di partenza.
+
+<sup>2.</sup> Le autorità doganali possono limitare il numero massimo di uffici doganali di partenza (o di destinazione) sul loro territorio a meno di sette, ma non meno di tre.[^46]
 
 ###### Art. 19
 
@@ -214,7 +216,7 @@ Le merci e il veicolo stradale, l’autotreno o il contenitore vanno presentati 
 
 ###### Art. 20
 
-Le autorità doganali competenti possono fissare un termine per il trasporto attraverso il territorio di una Parte contraente o di più Parti contraenti che formano un’unione doganale o economica ed esigere che il veicolo stradale, l’autotreno o il contenitore segua un itinerario prestabilito.[^45]
+Le autorità doganali competenti possono fissare un termine per il trasporto attraverso il territorio di una Parte contraente o di più Parti contraenti che formano un’unione doganale o economica ed esigere che il veicolo stradale, l’autotreno o il contenitore segua un itinerario prestabilito.[^47]
 
 ###### Art. 21
 
@@ -243,7 +245,7 @@ Se, in casi diversi da quelli menzionati agli articoli 24 e 35, una chiusura dog
 
 ###### Art. 26
 
-<sup>1.</sup> Se un trasporto effettuato sulla scorta di un libretto TIR attraversa, su una parte del percorso, il territorio di uno Stato che non è Parte contraente della presente Convenzione, il trasporto TIR è sospeso durante detto tragitto. In tal caso le autorità doganali della Parte contraente sul cui territorio il trasporto è quindi proseguito accetteranno il libretto TIR, per la ripresa del trasporto TIR, sempreché le chiusure doganali e/o i segni di riconoscimento siano rimasti intatti. Se le chiusure doganali non sono più intatte, le autorità doganali possono accettare il libretto TIR per la ripresa del trasporto TIR conformemente alle disposizioni dell’articolo 25.[^46]
+<sup>1.</sup> Se un trasporto effettuato sulla scorta di un libretto TIR attraversa, su una parte del percorso, il territorio di uno Stato che non è Parte contraente della presente Convenzione, il trasporto TIR è sospeso durante detto tragitto. In tal caso le autorità doganali della Parte contraente sul cui territorio il trasporto è quindi proseguito accetteranno il libretto TIR, per la ripresa del trasporto TIR, sempreché le chiusure doganali e/o i segni di riconoscimento siano rimasti intatti. Se le chiusure doganali non sono più intatte, le autorità doganali possono accettare il libretto TIR per la ripresa del trasporto TIR conformemente alle disposizioni dell’articolo 25.[^48]
 
 <sup>2.</sup> Ciò vale anche per la parte del tragitto durante la quale il libretto TIR non è utilizzato dal titolare del libretto, sul territorio di una Parte contraente, perché può usufruire di procedure doganali di transito più semplici o quando per il transito non è richiesta una procedura doganale.
 
@@ -253,7 +255,7 @@ Se, in casi diversi da quelli menzionati agli articoli 24 e 35, una chiusura dog
 
 Verso riserva delle disposizioni della presente Convenzione, segnatamente dell’articolo 18, l’ufficio doganale di destinazione inizialmente designato può essere sostituito con un altro ufficio doganale di destinazione.
 
-###### Art. 28[^47]
+###### Art. 28[^49]
 
 <sup>1.</sup> La fine di un’operazione TIR deve essere attestata senza ritardo dalle autorità doganali. Esse possono farlo con o senza riserve; qualora vengano formulate, eventuali riserve devono essere basate su fatti legati all’operazione TIR stessa. Questi fatti devono essere chiaramente annotati nel libretto TIR.
 
@@ -263,7 +265,7 @@ Verso riserva delle disposizioni della presente Convenzione, segnatamente dell�
 
 ###### Art. 29
 
-<sup>1.</sup> Le disposizioni della presente sezione sono applicabili unicamente ai trasporti di merci ponderose o voluminose definite all’articolo 1 lettera p)[^48] della presente Convenzione.
+<sup>1.</sup> Le disposizioni della presente sezione sono applicabili unicamente ai trasporti di merci ponderose o voluminose definite all’articolo 1 lettera p)[^50] della presente Convenzione.
 
 <sup>2.</sup> Allorché le disposizioni della presente sezione sono applicabili, spetta alle autorità dell’ufficio doganale di partenza decidere se il trasporto di merci ponderose o voluminose può essere effettuato con veicoli o contenitori non piombati.
 
@@ -305,9 +307,9 @@ Allorché non è possibile stabilire dove un’irregolarità è stata commessa, 
 
 ###### Art. 38
 
-<sup>1.</sup> Ciascuna Parte contraente ha il diritto di escludere, temporaneamente o definitivamente, dalle agevolazioni della presente convenzione chiunque abbia commesso una grave e ripetuta infrazione alle leggi o ai regolamenti doganali applicabili ai trasporti internazionali di merci. Le condizioni alle quali l’infrazione alle leggi o ai regolamenti doganali è considerata grave sono stabilite dalla Parte contraente.[^49]
+<sup>1.</sup> Ciascuna Parte contraente ha il diritto di escludere, temporaneamente o definitivamente, dalle agevolazioni della presente convenzione chiunque abbia commesso una grave e ripetuta infrazione alle leggi o ai regolamenti doganali applicabili ai trasporti internazionali di merci. Le condizioni alle quali l’infrazione alle leggi o ai regolamenti doganali è considerata grave sono stabilite dalla Parte contraente.[^51]
 
-<sup>2.</sup> Detta esclusione sarà notificata senza indugio alle autorità competenti della Parte contraente sul cui territorio il contravventore risiede o è domiciliato, alla (alle) associazione(i) del Paese o del territorio doganale nel quale l’infrazione è stata commessa e alla Commissione di controllo TIR.[^50]
+<sup>2.</sup> Detta esclusione sarà notificata senza indugio alle autorità competenti della Parte contraente sul cui territorio il contravventore risiede o è domiciliato, alla (alle) associazione(i) del Paese o del territorio doganale nel quale l’infrazione è stata commessa e alla Commissione di controllo TIR.[^52]
 
 ###### Art. 39
 
@@ -329,11 +331,11 @@ Allorché è accertato, a soddisfazione delle autorità doganali, che le merci m
 
 Verso domanda motivata di una Parte contraente, le autorità competenti delle Parti contraenti interessate ad un trasporto TIR comunicheranno alla stessa tutte le informazioni disponibili, necessarie per l’applicazione degli articoli 39, 40 e 41 che precedono.
 
-###### Art. 42a[^51]
+###### Art. 42a[^53]
 
 Le autorità competenti, in stretta collaborazione con le associazioni, adottano tutte le misure atte a garantire una corretta utilizzazione dei libretti TIR. All’uopo dette autorità possono prendere adeguate misure di controllo nazionali e internazionali. Le misure di controllo nazionali adottate in questo contesto dalle autorità competenti sono immediatamente comunicate alla Commissione di controllo TIR che verificherà la loro conformità con le disposizioni della Convenzione. Le misure di controllo internazionali sono adottate dal Comitato di gestione.
 
-###### Art. 42b[^52]
+###### Art. 42b[^54]
 
 <sup>1.</sup> Se del caso, le autorità competenti delle Parti contraenti forniscono alle associazioni autorizzate le informazioni di cui esse necessitano per poter soddisfare i loro impegni conformemente al paragrafo 1 lettera f) iii) della parte prima dell’Allegato 9.
 
@@ -341,7 +343,7 @@ Le autorità competenti, in stretta collaborazione con le associazioni, adottano
 
 # Capo V Note esplicative
 
-###### Art. 43[^53]
+###### Art. 43[^55]
 
 Le note esplicative dell’Allegato 6, dell’Allegato 7, Parte III, e dell’Allegato 11, Parte II, contengono l’interpretazione di certe disposizioni della presente Convenzione e dei suoi Allegati. Esse menzionano parimenti certe pratiche raccomandate.
 
@@ -428,7 +430,7 @@ Se, dopo l’entrata in vigore della presente Convenzione, il numero degli Stati
 
 ###### Art. 56 Abrogazione della Convenzione TIR (1959)
 
-<sup>1.</sup> All’atto della sua entrata in vigore la presente Convenzione abrogherà e sostituirà, agli effetti delle relazioni tra le Parti contraenti della presente Convenzione, la Convenzione TIR (1959)[^54].
+<sup>1.</sup> All’atto della sua entrata in vigore la presente Convenzione abrogherà e sostituirà, agli effetti delle relazioni tra le Parti contraenti della presente Convenzione, la Convenzione TIR (1959)[^56].
 
 <sup>2.</sup> I certificati di nullaosta rilasciati per i veicoli stradali e i contenitori secondo le condizioni della Convenzione TIR (1959) saranno accettati dalle Parti contraenti alla presente Convenzione, per il trasporto di merci sotto chiusura doganale, nell’ambito del loro periodo di validità o verso riserva di rinnovo, sempreché tali veicoli e contenitori adempiano ancora le condizioni che avevano inizialmente giustificato la loro ammissione.
 
@@ -454,15 +456,15 @@ Se, dopo l’entrata in vigore della presente Convenzione, il numero degli Stati
 
 <sup>3.</sup> Tranne le riserve previste al paragrafo 1 del presente articolo, nessuna riserva è ammessa alla presente Convenzione.
 
-###### Art. 58a[^55] Comitato di gestione
+###### Art. 58a[^57] Comitato di gestione
 
 È istituito un Comitato di gestione composto di tutte le Parti contraenti. La sua composizione, le sue funzioni e il suo regolamento interno sono definiti nell’Allegato 8.
 
-###### Art. 58b[^56] Commissione di controllo TIR
+###### Art. 58b[^58] Commissione di controllo TIR
 
 Il Comitato di gestione istituisce una Commissione di controllo TIR che fungerà da organo sussidiario e adempirà in suo nome i compiti che le sono trasmessi nell’ambito della Convenzione. La sua composizione, le sue funzioni e il suo regolamento interno sono definiti nell’Allegato 8.
 
-###### Art. 59[^57] Procedura d’emendamento della presente Convenzione
+###### Art. 59[^59] Procedura d’emendamento della presente Convenzione
 
 <sup>1.</sup> La presente Convenzione, compresi i suoi Allegati, potrà essere modificata su proposta di una Parte contraente, conformemente alla procedura prevista nel presente articolo.
 
@@ -472,13 +474,13 @@ Il Comitato di gestione istituisce una Commissione di controllo TIR che fungerà
 
 <sup>4.</sup> Se un’obiezione all’emendamento proposto è stata notificata conformemente alle disposizioni del paragrafo 3 del presente articolo, l’emendamento è reputato non accettato e non avrà alcun effetto.
 
-###### Art. 60 Procedura speciale d’emendamento degli Allegati 1, 2, 3, 4, 5, 6, 7, 8, 9 e 10[^58]
+###### Art. 60 Procedura speciale d’emendamento degli Allegati 1, 2, 3, 4, 5, 6, 7, 8, 9 e 10[^60]
 
-<sup>1.</sup> Ogni proposta di emendamento degli Allegati 1, 2, 3, 4, 5, 6, 7, 8, 9 e 10 esaminata conformemente[^59] alle disposizioni dei paragrafi 1 e 2 dell’articolo 59, entrerà in vigore ad una data che sarà fissata dal Comitato di gestione all’atto della sua accettazione, tranne se a una data anteriore, che il Comitato di gestione fisserà simultaneamente, un quinto degli Stati che sono Parti contraenti o cinque Stati che sono Parti contraenti, qualora detto numero sia inferiore, avranno notificato al Segretario generale dell’Organizzazione delle Nazioni Unite che essi sollevano obiezioni contro l’emendamento[^60]. Le date menzionate nel presente paragrafo saranno fissate dal Comitato di gestione alla maggioranza di due terzi dei suoi membri presenti e votanti.
+<sup>1.</sup> Ogni proposta di emendamento degli Allegati 1, 2, 3, 4, 5, 6, 7, 8, 9 e 10 esaminata conformemente[^61] alle disposizioni dei paragrafi 1 e 2 dell’articolo 59, entrerà in vigore ad una data che sarà fissata dal Comitato di gestione all’atto della sua accettazione, tranne se a una data anteriore, che il Comitato di gestione fisserà simultaneamente, un quinto degli Stati che sono Parti contraenti o cinque Stati che sono Parti contraenti, qualora detto numero sia inferiore, avranno notificato al Segretario generale dell’Organizzazione delle Nazioni Unite che essi sollevano obiezioni contro l’emendamento[^62]. Le date menzionate nel presente paragrafo saranno fissate dal Comitato di gestione alla maggioranza di due terzi dei suoi membri presenti e votanti.
 
 <sup>2.</sup> All’atto della sua entrata in vigore, un emendamento adottato conformemente alla procedura prevista al paragrafo 1 che precede sostituirà, per tutte le Parti contraenti, qualsiasi disposizione anteriore cui esso si riferisce.
 
-###### Art. 60a[^61] Procedura speciale per l’entrata in vigore dell’Allegato 11 e dei relativi emendamenti
+###### Art. 60a[^63] Procedura speciale per l’entrata in vigore dell’Allegato 11 e dei relativi emendamenti
 
 <sup>1.</sup> L’Allegato 11, esaminato conformemente all’articolo 59, paragrafi 1 e 2, entra in vigore per tutte le Parti contraenti tre mesi dopo la scadenza di un periodo di dodici mesi a contare dalla data alla quale è stato comunicato dal Segretario generale dell’Organizzazione delle Nazioni Unite alle Parti contraenti, ad eccezione delle Parti contraenti che hanno notificato per iscritto al Segretario generale, entro il suddetto termine di tre mesi, la loro non accettazione dell’Allegato 11. L’Allegato 11 entra in vigore per le Parti contraenti che ritirano la loro notifica di non accettazione sei mesi dopo la data in cui il depositario ha ricevuto comunicazione del ritiro di tale notifica.
 
@@ -492,7 +494,7 @@ Il Comitato di gestione istituisce una Commissione di controllo TIR che fungerà
 
 <sup>6.</sup> All’atto della sua entrata in vigore, un emendamento adottato conformemente alle procedure previste ai paragrafi da 2 a 5 del presente articolo annulla e sostituisce, per tutte le Parti contraenti vincolate dall’Allegato 11, qualsiasi disposizione anteriore cui esso si riferisce.
 
-###### Art. 61[^62] Domande, comunicazioni e obiezioni
+###### Art. 61[^64] Domande, comunicazioni e obiezioni
 
 Il Segretario generale dell’Organizzazione delle Nazioni Unite notificherà a tutte le Parti contraenti e a tutti gli Stati menzionati al paragrafo 1 dell’articolo 52 della presente Convenzione ogni domanda, comunicazione o obiezione presentata in virtù dei succitati articoli 59, 60 e 60*a*, nonché la data dell’entrata in vigore di un emendamento.
 
@@ -528,7 +530,7 @@ Fatto a Ginevra, il quattordici novembre millenovecentosettantacinque in un solo
 
 Allegato 1
 
-# Modello del libretto TIR<sup>[^63]</sup>
+# Modello del libretto TIR<sup>[^65]</sup>
 
 ## Versione 1
 
@@ -817,7 +819,7 @@ Procedura per l’apposizione di annotazioni nel certificato d’ammissione
 
 Allegato 4
 
-# Modello del certificato d’ammissione d’un veicolo stradale[^64]
+# Modello del certificato d’ammissione d’un veicolo stradale[^66]
 
 Allegato 5
 
@@ -946,6 +948,10 @@ La rinuncia al documento doganale d’importazione temporanea può far sorgere c
 1. Le merci devono essere caricate in modo che la partita di merci destinata ad essere scaricata al primo luogo di scarico possa essere ritirata dal veicolo o dal contenitore senza dover scaricare l’altra partita o le altre partite di merci destinate ad essere scaricate negli altri luoghi di scarico.
 
 2. Trattandosi di un trasporto comprendente lo scarico presso più uffici, è necessario, non appena sia stato effettuato uno scarico parziale, apporre un’adeguata annotazione nella casella 12 di tutti i rimanenti manifesti del libretto TIR, specificando nel tempo stesso nei tagliandi rimanenti e nelle matrici corrispondenti che sono state applicate nuove chiusure.
+
+0.18.3
+
+Le Parti contraenti devono mettere le informazioni concernenti tali limitazioni a disposizione del pubblico e informare la Commissione di controllo TIR, segnatamente utilizzando in maniera appropriata le applicazioni elettroniche sviluppate a tal fine dal Segretariato TIR con la supervisione della Commissione di controllo TIR.
 
 ### 0.19 Articolo 19
 
@@ -1496,7 +1502,7 @@ Modello n. II
 
 | Certificato d’ammissione secondo il tipo di costruzione |  |  |
 |---|---|---|
-| 1. | Numero del certificato[^65] |  |
+| 1. | Numero del certificato[^67] |  |
 | 2. | Si attesta che il tipo di contenitore descritto qui appresso è stato ammesso e che i contenitori costruiti secondo detto tipo possono essere ammessi per il trasporto di merci sotto chiusura doganale. |  |
 | 3. | Genere del contenitore |  |
 | 4. | Numero o lettere di riconoscimento del tipo di costruzione |  |
@@ -1531,7 +1537,7 @@ Modello n. III
 
 | Certificato d’ammissione rilasciato ad uno stadio successivo a quello della fabbricazione |  |  |
 |---|---|---|
-| 1. | Numero del certificato[^66] |  |
+| 1. | Numero del certificato[^68] |  |
 | 2. | Si attesta che il (i) contenitore (i) designato (i) qui appresso è (sono) stato (i) ammesso (i) per il trasporto di merci sotto chiusura doganale. |  |
 | 3. | Genere del (dei) contenitore (i) |  |
 | 4. | Numero progressivo di fabbricazione del (dei) contenitore (i) |  |
@@ -2094,25 +2100,27 @@ In conformità all’articolo 60a paragrafo 1 della Convenzione TIR, la Svizzera
 [^42]: RS 0.631.250.112
 [^43]: Nuovo testo giusta la mod. approvata dal CF l’8 mar. 2002, in vigore dal 12 mag. 2002 (RU 2003 915).
 [^44]: Nuovo testo giusta la mod. approvata dal CF il 20 giu. 1988, in vigore dal 1° ago. 1988 (RU 1988 1304).
-[^45]: Aggiornato dalla mod. del 15 ott. 2020, in vigore per la Svizzera dal 4 feb. 2022 (RU 2021 752).
-[^46]: Per. introdotto dalla mod. approvata dal CF il 26 mag. 2004, in vigore dal 19 set. 2004 (RU 2005 703).
-[^47]: Nuove testo giusta la mod. approvata dal CF l’8 mar. 2002, in vigore dal 12 mag. 2002 (RU 2003 915).
-[^48]: Nuove parole giusta la mod. approvata dal CF l’8 mar. 2002, in vigore dal 12 mag. 2002 (RU 2003 915).
-[^49]: Nuovo testo giusta la mod. del 12 ott. 2017, in vigore per la Svizzera dal 3 feb. 2019 (RU 2019 375).
-[^50]: Nuovo testo giusta la mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998 (RU 2003 664 663; FF 1998 3293). Aggiornato dalla mod. del 15 ott. 2020, in vigore per la Svizzera dal 4 feb. 2022 (RU 2021 752).
-[^51]: Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998, in vigore dal 17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
-[^52]: Introdotto dalla mod. approvata dal CF il 3 mag. 2006, in vigore dal 12 ago. 2006 (RU 2007 1187).
-[^53]: Nuovo testo giusta la mod. del 6 feb. 2020, in vigore per la Svizzera dal 25 mag. 2021 (RU 2021 328).
-[^54]: RS 0.631.252.511
-[^55]: Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998, in vigore dal 17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
-[^56]: Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998, in vigore dal 17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
-[^57]: Nuovo testo giusta la mod. del 6 feb. 2020, in vigore per la Svizzera dal 25 mag. 2021 (RU 2021 328).
-[^58]: Nuovo testo giusta la mod. approvata dal CF il 3 mag. 2006, in vigore dal 12 ago. 2006 (RU 2007 1187).
-[^59]: Nuovo testo di parte del per. giusta la mod. approvata dal CF il 3 mag. 2006, in vigore dal 12 ago. 2006 (RU 2007 1187).
-[^60]: Nuovo testo giusta la mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998, in vigore dal 17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
-[^61]: Introdotto dalla mod. del 6 feb. 2020, in vigore per la Svizzera dal 25 mag. 2021 (RU 2021 328).
-[^62]: Nuovo testo giusta la mod. del 6 feb. 2020, in vigore per la Svizzera dal 25 mag. 2021 (RU 2021 328).
-[^63]: Il modello non è pubblicato nella RS, per lo stato attuale vedi le modifiche qui avanti. Può essere ottenuto presso la Direzione generale delle dogane, Sezione Franchigia doganale e transiti, 3003 Berna.
-[^64]: Il modello non è pubblicato nella RS, vedi RU 1997 881. Può essere ottenuto presso la Direzione generale delle dogane, Sezione Franchigia doganale e transiti, 3003 Berna.
-[^65]: Iscrivere qui le lettere e le cifre che dovranno essere apposte sulla targa d’ammissione (v. lettera b) del para. 5 della Parte II dell’all. 7 alla Convenzione doganale concernente il trasporto internazionale di merci con libretti TIR, 1975).
-[^66]: Iscrivere qui le lettere e le cifre che dovranno essere apposte sulla targa d’ammissione (v. lettera b) del par. 5 della Parte II dell’all. 7 alla Convenzione doganale concernente il trasporto internazionale di merci con libretti TIR, 1975).
+[^45]: Nuova termine giusta la mod. dell’11 feb. 2021, in vigore per la Svizzera dal 25 giu. 2022 (RU 2022 244).
+[^46]: Introdotto dalla mod. dell’11 feb. 2021, in vigore per la Svizzera dal 25 giu. 2022 (RU 2022 244).
+[^47]: Aggiornato dalla mod. del 15 ott. 2020, in vigore per la Svizzera dal 4 feb. 2022 (RU 2021 752).
+[^48]: Per. introdotto dalla mod. approvata dal CF il 26 mag. 2004, in vigore dal 19 set. 2004 (RU 2005 703).
+[^49]: Nuove testo giusta la mod. approvata dal CF l’8 mar. 2002, in vigore dal 12 mag. 2002 (RU 2003 915).
+[^50]: Nuove parole giusta la mod. approvata dal CF l’8 mar. 2002, in vigore dal 12 mag. 2002 (RU 2003 915).
+[^51]: Nuovo testo giusta la mod. del 12 ott. 2017, in vigore per la Svizzera dal 3 feb. 2019 (RU 2019 375).
+[^52]: Nuovo testo giusta la mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998 (RU 2003 664 663; FF 1998 3293). Aggiornato dalla mod. del 15 ott. 2020, in vigore per la Svizzera dal 4 feb. 2022 (RU 2021 752).
+[^53]: Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998, in vigore dal 17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
+[^54]: Introdotto dalla mod. approvata dal CF il 3 mag. 2006, in vigore dal 12 ago. 2006 (RU 2007 1187).
+[^55]: Nuovo testo giusta la mod. del 6 feb. 2020, in vigore per la Svizzera dal 25 mag. 2021 (RU 2021 328).
+[^56]: RS 0.631.252.511
+[^57]: Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998, in vigore dal 17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
+[^58]: Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998, in vigore dal 17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
+[^59]: Nuovo testo giusta la mod. del 6 feb. 2020, in vigore per la Svizzera dal 25 mag. 2021 (RU 2021 328).
+[^60]: Nuovo testo giusta la mod. approvata dal CF il 3 mag. 2006, in vigore dal 12 ago. 2006 (RU 2007 1187).
+[^61]: Nuovo testo di parte del per. giusta la mod. approvata dal CF il 3 mag. 2006, in vigore dal 12 ago. 2006 (RU 2007 1187).
+[^62]: Nuovo testo giusta la mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998, in vigore dal 17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
+[^63]: Introdotto dalla mod. del 6 feb. 2020, in vigore per la Svizzera dal 25 mag. 2021 (RU 2021 328).
+[^64]: Nuovo testo giusta la mod. del 6 feb. 2020, in vigore per la Svizzera dal 25 mag. 2021 (RU 2021 328).
+[^65]: Il modello non è pubblicato nella RS, per lo stato attuale vedi le modifiche qui avanti. Può essere ottenuto presso la Direzione generale delle dogane, Sezione Franchigia doganale e transiti, 3003 Berna.
+[^66]: Il modello non è pubblicato nella RS, vedi RU 1997 881. Può essere ottenuto presso la Direzione generale delle dogane, Sezione Franchigia doganale e transiti, 3003 Berna.
+[^67]: Iscrivere qui le lettere e le cifre che dovranno essere apposte sulla targa d’ammissione (v. lettera b) del para. 5 della Parte II dell’all. 7 alla Convenzione doganale concernente il trasporto internazionale di merci con libretti TIR, 1975).
+[^68]: Iscrivere qui le lettere e le cifre che dovranno essere apposte sulla targa d’ammissione (v. lettera b) del par. 5 della Parte II dell’all. 7 alla Convenzione doganale concernente il trasporto internazionale di merci con libretti TIR, 1975).

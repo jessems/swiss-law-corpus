@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convention douanière du 14 novembre 1975 relative au transport international de marchandises sous le couvert de carnets TIR (Convention TIR) (avec annexes)"
 lang: "fr"
-version: "2022-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20220204/fr/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20220204-fr-xml-1.xml"
+version: "2022-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20220625/fr/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20220625-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Instrument de ratification déposé par la Suisse le 3 février 1978
 
 Entrée en vigueur pour la Suisse le 3 août 1978
 
-(Etat le 4 février 2022)
+(Etat le 25 juin 2022)
 
 Les Parties contractantes,
 
@@ -61,7 +61,7 @@ Aux fins de la présente Convention, on entend
   - ii) ayant un caractère permanent et étant, de ce fait, suffisamment résistant pour permettre son usage répété;
   - iii) spécialement conçu pour faciliter le transport de marchandises, sans rupture de charge, par un ou plusieurs modes de transport;
   - iv) conçu de manière à être aisément manipulé, notamment lors de son transbordement d’un mode de transport à un autre;
-  - v) conçu de façon à être facile à remplir et à vider; et
+  - v) conçu de façon à être facile à remplir et à vider, et
   - vi) d’un volume intérieur d’au moins un mètre cube;
 - Les «carrosseries amovibles» sont assimilées aux conteneurs;
 - k)[^12] par «bureau de douane de départ», tout bureau de douane d’une Partie contractante où commence, pour tout ou partie du chargement, le transport TIR;
@@ -86,8 +86,8 @@ Afin d’appliquer les dispositions de la présente Convention:
 
 - a)
   les transports doivent être effectués:
-  - i) par des véhicules routiers, des ensembles de véhicules ou des conteneurs préalablement agréés dans les conditions énoncées au chap. III a); ou
-  - ii) par d’autres véhicules routiers, d’autres ensembles de véhicules ou d’autres conteneurs s’ils se font conformément aux conditions énoncées au chap. III c); ou
+  - i) par des véhicules routiers, des ensembles de véhicules ou des conteneurs préalablement agréés dans les conditions énoncées au chap. III a), ou
+  - ii) par d’autres véhicules routiers, d’autres ensembles de véhicules ou d’autres conteneurs s’ils se font conformément aux conditions énoncées au chap. III c), ou
   - iii) par des véhicules routiers ou des véhicules spéciaux tels que autocars, grues, balayeuses, bétonnières, etc., exportés et donc eux-mêmes assimilés à des marchandises se déplaçant par leurs propres moyens d’un bureau de douane de départ à un bureau de douane de destination, dans les conditions énoncées au chap. III c). Lorsque ces véhicules transportent d’autres marchandises, les conditions visées aux al. i) ou ii) ci‑dessus s’appliquent en conséquence;
 - b)[^24] Les transports doivent avoir lieu sous la garantie d’associations agréées conformément aux dispositions de l’art. 6 et doivent être effectués sous le couvert d’un carnet TIR conforme au modèle reproduit à l’annexe 1 de la présente Convention, ou au moyen de la procédure eTIR.
 
@@ -212,7 +212,9 @@ Lorsqu’un transport TIR sera effectué par un véhicule routier ou par un ense
 
 ###### Art. 18[^45]
 
-Un transport TIR pourra comporter plusieurs bureaux de douane de départ et de destination, mais le nombre total des bureaux de douane de départ et de destination ne pourra dépasser quatre. Le carnet TIR ne pourra être présenté aux bureaux de douane de destination que si tous les bureaux de douane de départ l’ont pris en charge.
+<sup>1.</sup> Un transport TIR pourra comporter plusieurs bureaux de douane de départ et de destination, mais le nombre total des bureaux de douane de départ et de destination ne pourra dépasser huit[^46]. Le carnet TIR ne pourra être présenté aux bureaux de douane de destination que si tous les bureaux de douane de départ l’ont pris en charge.
+
+<sup>2.</sup> Les autorités douanières peuvent limiter le nombre maximal de bureaux de douane de départ (ou de destination) sur leur territoire à moins de sept, mais pas moins de trois.[^47]
 
 ###### Art. 19
 
@@ -220,7 +222,7 @@ Les marchandises et le véhicule routier, l’ensemble de véhicules ou le conte
 
 ###### Art. 20
 
-Pour le parcours sur le territoire d’une Partie contractante ou de plusieurs Parties contractantes qui forment une union douanière ou économique, les autorités doua-nières compétentes pourront fixer un délai et exiger que le véhicule routier, l’ensemble de véhicules ou le conteneur suivent un itinéraire déterminé.[^46]
+Pour le parcours sur le territoire d’une Partie contractante ou de plusieurs Parties contractantes qui forment une union douanière ou économique, les autorités doua-nières compétentes pourront fixer un délai et exiger que le véhicule routier, l’ensemble de véhicules ou le conteneur suivent un itinéraire déterminé.[^48]
 
 ###### Art. 21
 
@@ -249,17 +251,17 @@ Si un scellement douanier est rompu en cours de route, dans des cas autres que c
 
 ###### Art. 26
 
-<sup>1.</sup> Lorsque le transport effectué sous carnet TIR emprunte sur une partie de trajet le territoire d’un État qui n’est pas Partie contractante à la présente Convention, le transport TIR sera suspendu durant cette traversée. Dans ce cas les autorités douanières de la Partie contractante dont le territoire est ensuite emprunté accepteront le carnet TIR pour la reprise du transport TIR sous réserve que les scellements douaniers et/ou marques d’identification soient demeurés intacts. Lorsque les scellements douaniers ne sont plus intacts, les autorités douanières peuvent accepter le carnet TIR pour la reprise de l’opération de transport conformément aux dispositions de l’art. 25.[^47]
+<sup>1.</sup> Lorsque le transport effectué sous carnet TIR emprunte sur une partie de trajet le territoire d’un État qui n’est pas Partie contractante à la présente Convention, le transport TIR sera suspendu durant cette traversée. Dans ce cas les autorités douanières de la Partie contractante dont le territoire est ensuite emprunté accepteront le carnet TIR pour la reprise du transport TIR sous réserve que les scellements douaniers et/ou marques d’identification soient demeurés intacts. Lorsque les scellements douaniers ne sont plus intacts, les autorités douanières peuvent accepter le carnet TIR pour la reprise de l’opération de transport conformément aux dispositions de l’art. 25.[^49]
 
 <sup>2.</sup> Il en sera de même pour la partie du trajet au cours de laquelle le carnet TIR n’est pas utilisé par le titulaire du carnet sur le territoire d’une Partie contractante en raison de l’existence de procédures plus simples de transit douanier ou lorsque l’utilisation d’un régime de transit douanier n’est pas nécessaire.
 
-<sup>3.</sup> Dans ces cas, les bureaux de douane ou le transport TIR est interrompu ou reprend seront considérés respectivement comme bureaux de passage à la sortie ou à l’entrée.[^48]
+<sup>3.</sup> Dans ces cas, les bureaux de douane ou le transport TIR est interrompu ou reprend seront considérés respectivement comme bureaux de passage à la sortie ou à l’entrée.[^50]
 
 ###### Art. 27
 
 Sous réserve des dispositions de la présente Convention, et en particulier de l’art. 18, un autre bureau de douane de destination pourra être substitué à un bureau de douane de destination initialement désigné.
 
-###### Art. 28[^49]
+###### Art. 28[^51]
 
 <sup>1.</sup> La fin d’une opération TIR doit être certifiée sans retard par les autorités douanières. Elles peuvent le faire avec ou sans réserves; lorsque des réserves sont émises, elles doivent être fondées sur des faits liés à l’opération TIR elle‑même. Ces faits doivent être clairement notés dans le carnet TIR.
 
@@ -269,7 +271,7 @@ Sous réserve des dispositions de la présente Convention, et en particulier de 
 
 ###### Art. 29
 
-<sup>1.</sup> Les dispositions de la présente section ne seront applicables qu’aux transports de marchandises pondéreuses ou volumineuses telles qu’elles sont définies à l’al. p) de l’art. 1[^50] de la présente Convention.
+<sup>1.</sup> Les dispositions de la présente section ne seront applicables qu’aux transports de marchandises pondéreuses ou volumineuses telles qu’elles sont définies à l’al. p) de l’art. 1[^52] de la présente Convention.
 
 <sup>2.</sup> Lorsque les dispositions de la présente section sont applicables, le transport de marchandises pondéreuses ou volumineuses peut, selon ce que les autorités du bureau de douane de départ décident, s’effectuer avec des véhicules ou des conteneurs non scellés.
 
@@ -311,9 +313,9 @@ Lorsqu’il n’est pas possible de déterminer le territoire sur lequel une irr
 
 ###### Art. 38
 
-<sup>1.</sup> Chaque Partie contractante aura le droit d’exclure, temporairement ou à titre définitif, du bénéfice des dispositions de la présente Convention, toute personne coupable d’infraction grave ou répétée aux lois ou règlements de douane applicables aux transports internationaux de marchandises. C’est à la Partie contractante de déterminer les critères sur la base desquels une violation des lois et règles douanières est considérée comme étant grave.[^51]
+<sup>1.</sup> Chaque Partie contractante aura le droit d’exclure, temporairement ou à titre définitif, du bénéfice des dispositions de la présente Convention, toute personne coupable d’infraction grave ou répétée aux lois ou règlements de douane applicables aux transports internationaux de marchandises. C’est à la Partie contractante de déterminer les critères sur la base desquels une violation des lois et règles douanières est considérée comme étant grave.[^53]
 
-<sup>2.</sup> Cette exclusion sera notifiée sans délai aux autorités compétentes de la Partie contractante sur le territoire de laquelle la personne en cause est établie ou domiciliée, à l’association (aux associations) du pays ou du territoire douanier dans lequel l’infraction aura été commise et à la Commission de contrôle TIR.[^52]
+<sup>2.</sup> Cette exclusion sera notifiée sans délai aux autorités compétentes de la Partie contractante sur le territoire de laquelle la personne en cause est établie ou domiciliée, à l’association (aux associations) du pays ou du territoire douanier dans lequel l’infraction aura été commise et à la Commission de contrôle TIR.[^54]
 
 ###### Art. 39
 
@@ -335,11 +337,11 @@ Lorsqu’il est établi à la satisfaction des autorités douanières que les ma
 
 Sur demande motivée d’une Partie contractante, les autorités compétentes des Parties contractantes intéressées par un transport TIR accepteront de communiquer à celle‑ ci toutes les informations disponibles qui seraient nécessaires pour l’application des dispositions des art. 39, 40 et 41 ci‑dessus.
 
-###### Art. 42a[^53]
+###### Art. 42a[^55]
 
 En étroite coopération avec les associations, les autorités compétentes prendront toutes les mesures nécessaires afin d’assurer une utilisation correcte des carnets TIR. Elles peuvent à cette fin prendre les mesures de contrôle nationales et internationales appropriées. Les mesures de contrôle nationales prises dans ce contexte par les auto-rités compétentes seront communiquées immédiatement à la Commission de contrôle TIR qui vérifiera qu’elles sont conformes aux dispositions de la Convention. Les mesures de contrôle internationales seront adoptées par le Comité de gestion.
 
-###### Art. 42b[^54]
+###### Art. 42b[^56]
 
 <sup>1.</sup> S’il y a lieu, les autorités compétentes des Parties contractantes fournissent aux associations agréées les informations dont elles ont besoin pour s’acquitter de leurs engagements conformément au par. 1 f) iii) de la première partie de l’annexe 9.
 
@@ -347,7 +349,7 @@ En étroite coopération avec les associations, les autorités compétentes pren
 
 # Chapitre V Notes explicatives
 
-###### Art. 43[^55]
+###### Art. 43[^57]
 
 Les notes explicatives figurant aux annexes 6, 7, troisième partie et 11, deuxième partie donnent l’interprétation de certaines dispositions de la présente Convention et de ses annexes. Elles reprennent également certaines pratiques recommandées.
 
@@ -357,7 +359,7 @@ Les notes explicatives figurant aux annexes 6, 7, troisième partie et 11, deuxi
 
 Chaque Partie contractante octroiera des facilités aux associations garantes intéressées en ce qui concerne:
 
-- a) le transfert des devises nécessaires au règlement des sommes réclamées par les autorités des Parties contractantes en vertu des dispositions reprises à l’art. 8 de la présente Convention; et
+- a) le transfert des devises nécessaires au règlement des sommes réclamées par les autorités des Parties contractantes en vertu des dispositions reprises à l’art. 8 de la présente Convention, et
 - b) le transfert des devises nécessaires au paiement des formules de carnet TIR envoyées aux associations garantes par les associations étrangères correspondantes ou par les organisations internationales.
 
 ###### Art. 45
@@ -401,7 +403,7 @@ Les annexes à la présente Convention font partie intégrante de la Convention.
 Tous les États Membres de l’Organisation des Nations Unies ou membres de l’une de ses institutions spécialisées ou de l’Agence internationale de l’énergie atomique, Parties au statut de la Cour internationale de Justice, et tout autre État invité par l’Assemblée générale de l’Organisation des Nations Unies, peuvent devenir Parties contractantes à la présente Convention:
 
 - a) en la signant, sans réserve de ratification, d’acceptation ou d’approbation;
-- b) en déposant un instrument de ratification, d’acceptation ou d’approbation après l’avoir signée sous réserve de ratification, d’acceptation ou d’approbation; ou
+- b) en déposant un instrument de ratification, d’acceptation ou d’approbation après l’avoir signée sous réserve de ratification, d’acceptation ou d’approbation, ou
 - c) en déposant un instrument d’adhésion.
 
 <sup>2.</sup> La présente Convention sera ouverte du 1<sup>er</sup> janvier 1976 jusqu’au 31 décembre 1976 inclus, à l’Office des Nations Unies à Genève, à la signature des États visés au paragraphe 1 du présent article. Après cette date, elle sera ouverte à leur adhésion.
@@ -434,7 +436,7 @@ Si, après l’entrée en vigueur de la présente Convention, le nombre des Éta
 
 ###### Art. 56 Abrogation de la Convention TIR (1959)
 
-<sup>1.</sup> À son entrée en vigueur, la présente Convention abrogera et remplacera, dans les relations entre les Parties contractantes à la présente Convention, la Convention TIR (1959)[^56].
+<sup>1.</sup> À son entrée en vigueur, la présente Convention abrogera et remplacera, dans les relations entre les Parties contractantes à la présente Convention, la Convention TIR (1959)[^58].
 
 <sup>2.</sup> Les certificats d’agrément délivrés pour les véhicules routiers et les conteneurs selon les conditions de la Convention TIR (1959) seront acceptés, dans la limite de leur délai de validité, ou sous réserve de renouvellement, pour le transport de marchandises sous scellement douanier par les Parties contractantes à la présente Convention, pourvu que ces véhicules et ces conteneurs continuent de remplir les conditions selon lesquelles ils avaient été agréés à l’origine.
 
@@ -460,19 +462,19 @@ Si, après l’entrée en vigueur de la présente Convention, le nombre des Éta
 
 <sup>3.</sup> À l’exception des réserves prévues au par. 1 du présent article, aucune réserve à la présente Convention ne sera admise.
 
-###### Art. 58a[^57] Comité de gestion
+###### Art. 58a[^59] Comité de gestion
 
 Un Comité de gestion composé de toutes les Parties contractantes sera créé. Sa composition, ses fonctions et son règlement intérieur sont indiqués à l’annexe 8.»
 
-###### Art. 58b[^58] Commission de contrôle TIR
+###### Art. 58b[^60] Commission de contrôle TIR
 
 Le Comité de gestion créera une Commission de contrôle TIR en tant qu’organe subsidiaire qui, en son nom, exécutera les tâches qui lui sont confiées au titre de la Convention et par le Comité. Sa composition, ses fonctions et son règlement intérieur sont indiqués à l’annexe 8.
 
-###### Art. 58c[^59] Organe de mise en œuvre technique
+###### Art. 58c[^61] Organe de mise en œuvre technique
 
 Un organe de mise en œuvre technique doit être établi. Sa composition, ses fonctions et son règlement intérieur sont précisés à l’annexe 11.
 
-###### Art. 59[^60] Procédure d’amendement de la présente Convention
+###### Art. 59[^62] Procédure d’amendement de la présente Convention
 
 <sup>1.</sup> La présente Convention y compris ses annexes pourra être modifiée sur proposition d’une Partie contractante suivant la procédure prévue dans le présent article.
 
@@ -482,13 +484,13 @@ Un organe de mise en œuvre technique doit être établi. Sa composition, ses fo
 
 <sup>4.</sup> Si une objection à l’amendement proposé a été notifiée conformément aux dispositions du paragraphe 3 du présent article, l’amendement sera réputé ne pas avoir été accepté et n’aura aucun effet.
 
-###### Art. 60 Procédure spéciale d’amendement des annexes 1, 2, 3, 4, 5, 6, 7, 8, 9 et 10[^61]
+###### Art. 60 Procédure spéciale d’amendement des annexes 1, 2, 3, 4, 5, 6, 7, 8, 9 et 10[^63]
 
-<sup>1.</sup> Tout amendement proposé aux annexes 1, 2, 3, 4, 5, 6, 7, 8, 9 et 10[^62] examiné conformément aux dispositions des par. 1 et 2 de l’art. 59, entrera en vigueur à une date qui sera fixée par le Comité de gestion au moment de son adoption, à moins qu’à une date antérieure, que fixera le Comité de gestion au même moment, un cinquième des États qui sont Parties contractantes ou cinq États qui sont Parties contractantes, si ce chiffre est inférieur, aient notifié au Secrétaire général de l’Organisation des Nations Unies qu’ils élèvent des objections contre l’amendement.[^63] Les dates visées au présent paragraphe seront fixées par le Comité de gestion à la majorité des deux tiers de ses membres présents et votants.
+<sup>1.</sup> Tout amendement proposé aux annexes 1, 2, 3, 4, 5, 6, 7, 8, 9 et 10[^64] examiné conformément aux dispositions des par. 1 et 2 de l’art. 59, entrera en vigueur à une date qui sera fixée par le Comité de gestion au moment de son adoption, à moins qu’à une date antérieure, que fixera le Comité de gestion au même moment, un cinquième des États qui sont Parties contractantes ou cinq États qui sont Parties contractantes, si ce chiffre est inférieur, aient notifié au Secrétaire général de l’Organisation des Nations Unies qu’ils élèvent des objections contre l’amendement.[^65] Les dates visées au présent paragraphe seront fixées par le Comité de gestion à la majorité des deux tiers de ses membres présents et votants.
 
 <sup>2.</sup> À son entrée en vigueur, un amendement adopté conformément à la procédure prévue au par. 1 ci‑dessus remplacera, pour toutes les Parties contractantes, toute disposition précédente à laquelle il se rapporte.
 
-###### Art. 60a[^64] Procédure spéciale aux fins de l’entrée en vigueur <br>de l’annexe 11 et des amendements y relatifs
+###### Art. 60a[^66] Procédure spéciale aux fins de l’entrée en vigueur <br>de l’annexe 11 et des amendements y relatifs
 
 <sup>1.</sup> L’annexe 11, considérée conformément aux dispositions des par. 1 et 2 de l’art. 59, entrera en vigueur pour toutes les Parties contractantes trois mois après l’expiration d’une période de douze mois suivant la date de la communication faite par le Secrétaire général de l’Organisation des Nations Unies aux Parties contractantes, sauf pour les Parties contractantes qui, pendant cette période de trois mois, auront notifié par écrit au Secrétaire général qu’elles n’acceptaient pas ladite annexe. En ce qui concerne les Parties qui auront retiré cette notification de non-acceptation, l’annexe 11 entrera en vigueur six mois après la date de réception par le dépositaire de la notification dudit retrait.
 
@@ -502,7 +504,7 @@ Un organe de mise en œuvre technique doit être établi. Sa composition, ses fo
 
 <sup>6.</sup> À son entrée en vigueur, un amendement adopté conformément à la procédure prévue aux par. 2 à 5 du présent article remplacera, pour toutes les Parties contractantes liées par les dispositions de l’annexe 11, toute disposition précédente à laquelle il se rapporte.
 
-###### Art. 61[^65] Demandes, communications et objections
+###### Art. 61[^67] Demandes, communications et objections
 
 Le Secrétaire général de l’Organisation des Nations Unies informera toutes les Parties contractantes et tous les États visés au premier paragraphe de l’art. 52 de la présente Convention de toute demande, communication ou objection faite en vertu des art. 59, 60 et 60*a* ainsi que de la date d’entrée en vigueur d’un amendement.
 
@@ -538,7 +540,7 @@ Fait à Genève, le quatorze novembre mil neuf cent soixante‑quinze en un seul
 
 Annexe 1
 
-# Modèle du carnet TIR<sup>[^66]</sup>
+# Modèle du carnet TIR<sup>[^68]</sup>
 
 ## Version 1
 
@@ -577,7 +579,7 @@ Pour répondre aux prescriptions de l’article 1 du présent Règlement:
 
 Nonobstant les dispositions de l’art. 1, al. c) du présent Règlement, les éléments constitutifs du compartiment réservé au chargement qui, pour des raisons pratiques, doivent comporter des espaces vides (par exemple, entre les cloisons d’une paroi double), seront admis. Afin que ces espaces ne puissent être utilisés pour y dissimuler des marchandises:
 
-- i) si le revêtement intérieur du compartiment recouvre la paroi sur toute sa hauteur du plancher au toit ou, dans d’autres cas, si l’espace existant entre ce revêtement et la paroi extérieure est entièrement clos, ledit revêtement devra être posé de telle sorte qu’il ne puisse pas être démonté et remis en place sans laisser de traces visibles; et
+- i) si le revêtement intérieur du compartiment recouvre la paroi sur toute sa hauteur du plancher au toit ou, dans d’autres cas, si l’espace existant entre ce revêtement et la paroi extérieure est entièrement clos, ledit revêtement devra être posé de telle sorte qu’il ne puisse pas être démonté et remis en place sans laisser de traces visibles, et
 - ii) si le revêtement ne recouvre pas la paroi sur toute sa hauteur et si les espaces qui le séparent de la paroi extérieure ne sont pas entièrement clos, et dans tous les autres cas où la construction engendre les espaces, le nombre desdits espaces devra être réduit au minimum et ces espaces devront être aisément accessibles pour les visites douanières.
 
 <sup>3.</sup> Les lucarnes seront autorisées à condition qu’elles soient faites de matériaux suffisamment résistants et qu’elles ne puissent être enlevées et remises en place de l’extérieur sans laisser de traces visibles. Toutefois le verre pourra être admis, mais si l’on utilise un verre autre que du verre de sécurité, les lucarnes seront pourvues d’un grillage métallique fixe ne pouvant être enlevé de l’extérieur; la dimension des mailles du grillage ne dépassera pas 10 mm.
@@ -603,7 +605,7 @@ Les systèmes suivants pourront être utilisés:
 - a)
   La bâche pourra être attachée par:
   - i) des anneaux métalliques fixés sur le véhicule;
-  - ii) des œillets introduits dans le bord de la bâche; et
+  - ii) des œillets introduits dans le bord de la bâche, et
   - iii) un lien de fermeture passant dans les anneaux par‑dessus la bâche et restant visible à l’extérieur sur toute sa longueur.
 - La bâche recouvrira les éléments solides du véhicule sur une distance d’au moins 250 mm, mesurée à partir du centre des anneaux de fixation, sauf dans le cas où le système de construction du véhicule empêche par lui‑même tout accès au compartiment réservé au chargement.
 - b) Lorsque le bord d’une bâche doit être attaché de manière permanente au véhicule, l’assemblage sera continu et réalisé au moyen de dispositifs solides.
@@ -617,9 +619,9 @@ Les systèmes suivants pourront être utilisés:
 
 Seront utilisés comme liens de fermeture:
 
-- a) des câbles d’acier d’un diamètre d’au moins 3 mm; ou
-- b) des cordes de chanvre ou de sisal d’un diamètre d’au moins 8 mm entourées d’une gaine en matière plastique transparente non extensible; ou
-- c) des câbles constitués d’un certain nombre de fibres optiques incorporées dans une gaine en acier torsadé, elle-même entourée d’une gaine en matière plastique transparente non extensible; ou
+- a) des câbles d’acier d’un diamètre d’au moins 3 mm, ou
+- b) des cordes de chanvre ou de sisal d’un diamètre d’au moins 8 mm entourées d’une gaine en matière plastique transparente non extensible, ou
+- c) des câbles constitués d’un certain nombre de fibres optiques incorporées dans une gaine en acier torsadé, elle-même entourée d’une gaine en matière plastique transparente non extensible, ou
 - d) des câbles constitués par une âme en matière textile entourée d’au moins quatre torons constitués uniquement de fils d’acier et recouvrant entièrement l’âme, à condition que le diamètre de ces câbles soit d’au moins 3 mm (sans tenir compte, s’il y en a une, de la gaine transparente).
 
 Les câbles conformes aux dispositions des al. a) ou d) du par. 9 du présent article pourront être entourés d’une gaine en matière plastique transparente non extensible.
@@ -635,7 +637,7 @@ Aux ouvertures servant au chargement et au déchargement pratiquées dans la bâ
 - a)
   Les deux bords de la bâche se chevaucheront de façon suffisante. En outre, leur fermeture sera assurée par:
   - i) un rabat cousu ou soudé conformément aux par. 3 et 4 du présent article;
-  - ii) des anneaux et des œillets satisfaisant aux conditions du par. 8 du présent article; ces anneaux devront être fabriqués en métal; et
+  - ii) des anneaux et des œillets satisfaisant aux conditions du par. 8 du présent article; ces anneaux devront être fabriqués en métal, et
   - iii) une lanière) faite d’une matière appropriée, d’une seule pièce et non extensible, d’au moins 20 mm de largeur et 3 mm d’épaisseur, passant dans les anneaux et retenant ensemble les deux bords de la bâche ainsi que le rabat; cette courroie sera fixée à l’intérieur de la bâche et pourvue;
     - – soit d’un œillet pour recevoir le câble ou la corde visé au par. 9 du présent article,
     - – soit d’un œillet qui puisse être appliqué sur l’anneau métallique visé au par. 6 du présent article et fixé par le câble ou la corde visé au par. 9 du présent article.
@@ -885,7 +887,7 @@ Annexe 3
 
 Annexe 4
 
-# Modèle du certificat d’agrément d’un véhicule routier<sup>[^67]</sup>
+# Modèle du certificat d’agrément d’un véhicule routier<sup>[^69]</sup>
 
 Annexe 5
 
@@ -992,6 +994,7 @@ Annexe 6
 - [tab] 0.18.2
 - 1. Les marchandises doivent être chargées de telle façon que le lot de marchandises destiné à être déchargé au premier lieu de déchargement puisse être retiré du véhicule ou du conteneur sans qu’il soit nécessaire de décharger l’autre lot ou les autres lots de marchandises destinés à être déchargés aux autres lieux de déchargement.
 - 2. Dans le cas d’un transport comportant déchargement dans plusieurs bureaux, il est nécessaire, dès qu’un déchargement partiel a eu lieu, d’en faire mention sur tous les manifestes restants du carnet TIR dans la case 12 et d’y préciser en même temps sur les volets restants et sur les souches correspondantes que de nouveaux scellements ont été apposés.
+- 0.18.3 Les Parties contractantes doivent mettre les informations concernant ces limitations à la disposition du public et informer la Commission de contrôle TIR, notamment en utilisant de manière appropriée les applications électroniques mises au point à cette fin par le secrétariat TIR sous la supervision de la Commission de contrôle TIR.
 
 ### 0.19 Art. 19
 
@@ -1054,12 +1057,12 @@ Annexe 6
 - 2.2.1 b) Al. 1 b) – *Portes et autres systèmes de fermeture*
   - a)
     Le dispositif permettant l’apposition du scellement douanier doit:
-    - i) être fixé par soudure ou à l’aide d’au moins deux dispositifs d’assemblage conformes à l’al. a) de la note explicative 2.2. 1 a); ou
+    - i) être fixé par soudure ou à l’aide d’au moins deux dispositifs d’assemblage conformes à l’al. a) de la note explicative 2.2. 1 a), ou
     - ii) être conçu de telle manière qu’il ne puisse, une fois le compartiment réservé au chargement fermé et scellé, être enlevé sans laisser de traces visibles.
     - [tab] Il doit aussi:
     - iii) comporter des trous d’au moins 11 mm de diamètre ou des fentes d’au moins 11 mm de long sur 3 mm de large, et
     - iv) présenter une sûreté égale quel que soit le type de scellement utilisé.
-  - b) Les charnières, pentures, gonds et autres dispositifs d’attache des portes, etc. devront être fixés conformément aux prescriptions de l’al. a) i) et ii) de la présente note. De plus, les différentes parties constitutives des dispositifs d’attache (axes ou tiges des charnières ou des gonds, par exemple), pour autant qu’elles soient indispensables pour garantir la sécurité douanière du compartiment réservé au chargement, seront agencées de manière à ne pas pouvoir être enlevées ou démontées sans laisser de traces visibles lorsque le compartiment réservé au chargement est fermé et scellé.[^68] Toutefois, lorsque le dispositif d’attache n’est pas accessible de l’extérieur, il suffira que la porte, etc., une fois fermée et scellée, ne puisse être retirée de ce dispositif sans laisser de traces visibles. Lorsque la porte ou le système de fermeture comporte plus de deux gonds, seuls les deux gonds qui sont les plus proches des extrémités de la porte doivent être fixés conformément aux prescriptions de l’al. a) i) et ii) ci‑dessus.
+  - b) Les charnières, pentures, gonds et autres dispositifs d’attache des portes, etc. devront être fixés conformément aux prescriptions de l’al. a) i) et ii) de la présente note. De plus, les différentes parties constitutives des dispositifs d’attache (axes ou tiges des charnières ou des gonds, par exemple), pour autant qu’elles soient indispensables pour garantir la sécurité douanière du compartiment réservé au chargement, seront agencées de manière à ne pas pouvoir être enlevées ou démontées sans laisser de traces visibles lorsque le compartiment réservé au chargement est fermé et scellé.[^70] Toutefois, lorsque le dispositif d’attache n’est pas accessible de l’extérieur, il suffira que la porte, etc., une fois fermée et scellée, ne puisse être retirée de ce dispositif sans laisser de traces visibles. Lorsque la porte ou le système de fermeture comporte plus de deux gonds, seuls les deux gonds qui sont les plus proches des extrémités de la porte doivent être fixés conformément aux prescriptions de l’al. a) i) et ii) ci‑dessus.
   - c)
     Exceptionnellement, dans le cas des véhicules munis de compartiments calorifugés réservés au chargement, le dispositif de scellement douanier, les charnières et les autres pièces dont l’enlèvement permettrait d’accéder à l’intérieur du compartiment réservé au chargement ou à des espaces dans lesquels des marchandises pourraient être cachées, peuvent être fixés aux portes de ce compartiment réservé au chargement au moyen des systèmes suivants:
     - i)
@@ -1114,7 +1117,7 @@ Annexe 6
 - 2.3.11 a)-l Al. 11 a) – *Rabat de tension des bâches*
 -
   Sur de nombreux véhicules, la bâche est munie à l’extérieur d’un rabat horizontal percé d’œillets s’étendant le long de la paroi latérale du véhicule. Ces rabats, appelés rabats de tension, sont destinés à permettre de tendre la bâche à l’aide de cordes ou de dispositifs semblables. Ces rabats ont été utilisés pour cacher des entailles horizontales pratiquées dans les bâches, qui permettaient d’accéder de manière illicite aux marchandises transportées dans le véhicule. C’est pourquoi il est recommandé de ne pas autoriser l’utilisation de rabats de ce type. Ils peuvent être remplacés par les dispositifs suivants:
-  - a) rabats de tension d’un type semblable, fixés à l’intérieur de la bâche; ou
+  - a) rabats de tension d’un type semblable, fixés à l’intérieur de la bâche, ou
   - b) petits rabats individuels percés chacun d’un œillet, fixés sur la face extérieure de la bâche et répartis à des intervalles tels qu’ils permettent de tendre la bâche de manière satisfaisante.
 - Une autre solution, possible dans certains cas, consiste à éviter l’utilisation des rabats de tension sur les bâches.
 - 2.3.11 a)-2 Al. 11 a) – *Lanière des bâches*
@@ -1272,9 +1275,9 @@ La bâche sera fixée au conteneur de façon à répondre strictement aux condit
 
 Seront utilisés comme liens de fermeture:
 
-- a) des câbles d’acier d’un diamètre d’au moins 3 mm; ou
-- b) des cordes de chanvre ou de sisal d’un diamètre d’au moins 8 mm entourées d’une gaine en matière plastique transparente non extensible; ou
-- c) des câbles constitués d’un certain nombre de fibres optiques incorporées dans une gaine en acier torsadé, elle-même entourée d’une gaine en matière plastique transparente non extensible; ou
+- a) des câbles d’acier d’un diamètre d’au moins 3 mm, ou
+- b) des cordes de chanvre ou de sisal d’un diamètre d’au moins 8 mm entourées d’une gaine en matière plastique transparente non extensible, ou
+- c) des câbles constitués d’un certain nombre de fibres optiques incorporées dans une gaine en acier torsadé, elle-même entourée d’une gaine en matière plastique transparente non extensible, ou
 - d) des câbles constitués par une âme en matière textile entourée d’au moins quatre torons constitués uniquement de fils d’acier et recouvrant entièrement l’âme, à condition que le diamètre de ces câbles soit d’au moins 3 mm (sans tenir compte, s’il y en a une, de la gaine transparente).
 
 Les câbles conformes aux dispositions des al. a) ou d) du par. 9 du présent article pourront être entourés d’une gaine en matière plastique transparente non extensible.
@@ -1290,7 +1293,7 @@ Aux ouvertures servant au chargement et au déchargement pratiquées dans la bâ
 - a)
   Les deux bords de la bâche se chevaucheront de façon suffisante. En outre, leur fermeture sera assurée par:
   - i) un rabat cousu ou soudé conformément aux par. 3 et 4 du présent article;
-  - ii) des anneaux et des œillets satisfaisant aux conditions du par. 8 du présent article; ces anneaux devront être fabriqués en métal; et
+  - ii) des anneaux et des œillets satisfaisant aux conditions du par. 8 du présent article; ces anneaux devront être fabriqués en métal, et
   - iii)
     une lanière faite d’une matière appropriée, d’une seule pièce et non extensible, d’au moins 20 mm de largeur et 3 mm d’épaisseur, passant dans les anneaux et retenant ensemble les deux bords de la bâche ainsi que le rabat; cette courroie sera fixée à l’intérieur de la bâche et pourvue:
     - – soit d’un œillet pour recevoir le câble ou la corde visé au par. 9 du présent article,
@@ -1549,7 +1552,7 @@ Modèle N<sup>o</sup> II
 
 | Certificat d’agrément par type de construction |  |  |  |
 |---|---|---|---|
-| 1. | Numéro du certificat[^69] |  |  |
+| 1. | Numéro du certificat[^71] |  |  |
 | 2. | Il est certifié que le type de conteneur décrit ci-après a été agréé et que les conteneurs construits d’après ce type peuvent être admis pour le transport des marchandises sous scellement douanier. |  |  |
 | 3. | Genre du conteneur |  |  |
 | 4. | Numéro ou lettres d’identification du type de construction |  |  |
@@ -1584,7 +1587,7 @@ Modèle N<sup>o</sup> III
 
 | Certificat d’agrément accordé à un stade postérieur à la fabrication |  |  |
 |---|---|---|
-| 1. | Numéro du certificat[^70] |  |
+| 1. | Numéro du certificat[^72] |  |
 | 2. | Il est certifié que le(s) conteneur(s) ci-après a (ont) été agréé(s) pour le transport de marchandises sous scellement douanier. |  |
 | 3. | Genre du (des) conteneur(s) |  |
 | 4. | Numéro d’ordre attribué au(x) conteneur(s) par le constructeur |  |
@@ -1790,7 +1793,7 @@ Annexe 9
 
 - a) Le numéro d’identification individuel et unique attribué à la personne par l’association garante en coopération avec l’organisation internationale à la-quelle cette association est affiliée conformément au modèle harmonisé tel que défini par le Comité de gestion.
 - b) Le(s) nom(s) et l(es)’adresse(s) de la (des) personne(s) ou de l’entreprise. Pour les associations commerciales, fournir aussi le nom des dirigeants res-ponsables.
-- c) Les coordonnées complètes de la personne à contacter; et
+- c) Les coordonnées complètes de la personne à contacter, et
 - d) Le numéro d’immatriculation commerciale ou de permis de transports interna-tionaux ou un autre (si disponible).
 
 (5) Dès qu’elles en ont connaissance, les associations doivent notifier sans délai aux autorités compétentes et à la Commission de contrôle TIR toute modification des données concernant les personnes habilitées.
@@ -2095,8 +2098,7 @@ Champ d’application le 8 janvier 2019
 | Union européenne<br> (CE/UE/CEE)** | 20 décembre | 1982 | 20 juin | 1983 |
 | Ukraine | 11 octobre | 1994 S | 12 septembre | 1991 |
 | Uruguay | 24 décembre | 1980 A | 24 juin | 1981 |
-| * Réserves et déclarations.** ObjectionsLes réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> La Convention ne s’applique pas à Hong Kong et Macao. |  |  |  |  |
+| * Réserves et déclarations.** ObjectionsLes réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas à Hong Kong et Macao. |  |  |  |  |
 
 Déclaration
 
@@ -2149,28 +2151,30 @@ Conformément à l’art. 60*a* paragraphe 1 de la Convention TIR, la Suisse dé
 [^43]: Nouvelle teneur selon la mod. approuvée par le CF le 14 mars 1994, en vigueur depuis le 24 juin 1994 (RO 1994 1161).
 [^44]: Nouvelle teneur selon la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le 12 mai 2002 (RO 2003 915).
 [^45]: Nouvelle teneur selon la mod. approuvée par le CF le 20 juin 1988, en vigueur depuis le 1er août 1988 (RO 1988 1304).
-[^46]: Mise à jour par la mod. du 15 oct. 2020, en vigueur pour la Suisse depuis le 4 fév. 2022 (RO 2021 752).
-[^47]: Phrase introduite par la mod. approuvée par le CF le 26 mai 2004, en vigueur depuis le 19 sept. 2004 (RO 2005 703).
-[^48]: Nouvelle teneur selon la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le 12 mai 2002 (RO 2003 915).
-[^49]: Nouvelle teneur selon la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le 12 mai 2002 (RO 2003 915).
-[^50]: Nouvelle référence selon la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le 12 mai 2002 (RO 2003 915).
-[^51]: Nouvelle teneur selon la mod. du 12 octobre 2017, en vigueur pour la Suisse depuis le 3 fév. 2019 (RO 2019 375).
-[^52]: Nouvelle teneur selon la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998 (RO 2003 664 663; FF 1998 3293). Mise à jour par la mod. du 15 oct. 2020, en vigueur pour la Suisse depuis le 4 fév. 2022 (RO 2021 752).
-[^53]: Introduit par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998, en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
-[^54]: Introduit par la mod., approuvée par le CF le 3 mai 2006, en vigueur depuis le 12 août 2006 (RO 2007 1187).
-[^55]: Nouvelle teneur selon la mod. du 6 fév. 2020, en vigueur pour la Suisse depuis le 25 mai 2021 (RO 2021 328).
-[^56]: RS 0.631.252.511
-[^57]: Introduit par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998, en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
-[^58]: Introduit par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998, en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
-[^59]: Introduit par la mod. du 6 fév. 2020, en vigueur pour la Suisse depuis le 25 mai 2021 (RO 2021 328).
-[^60]: Nouvelle teneur selon la mod. du 6 fév. 2020, en vigueur pour la Suisse depuis le 25 mai 2021 (RO 2021 328).
-[^61]: Nouvelle teneur selon la mod., approuvée par le CF le 3 mai 2006, en vigueur depuis le 12 août 2006 (RO 2007 1187).
-[^62]: Nouvelle teneur de la partie de phrase selon la mod., approuvée par le CF le 3 mai 2006, en vigueur depuis le 12 août 2006 (RO 2007 1187).
-[^63]: Nouvelle teneur selon la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998, en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
-[^64]: Introduit par la mod. du 6 fév. 2020, en vigueur pour la Suisse depuis le 25 mai 2021 (RO 2021 328).
-[^65]: Nouvelle teneur selon la mod. du 6 fév. 2020, en vigueur pour la Suisse depuis le 25 mai 2021 (RO 2021 328).
-[^66]: Non publié au RS. Pour sa teneur, voir les publications du RO mentionnées à la note ci‑dessus. Le modèle peut être obtenu auprès de la Direction générale des douanes, Section Franchises douanières et transits, 3003 Berne.
-[^67]: Ce modèle, publié au RO 1997 881, n’est pas reproduit dans le présent recueil. Il peut être obtenu auprès de la Direction générale des douanes, Section Franchises douanières et transits, 3003 Berne.
-[^68]: Voir croquis no 1 a joint à cette annexe.
-[^69]: Indiquer les lettres et les chiffres qui seront apposés sur la plaque d’agrément (voir alinéa b) du paragraphe 5 de la deuxième partie de l’annexe 7 à la Convention douanière relative au transport international de marchandises sous le couvert de carnets TIR, 1975).
-[^70]: Indiquer les lettres et les chiffres qui seront apposés sur la plaque d’agrément (voir alinéa b) du paragraphe 5 de la deuxième partie de l’annexe 7 à la Convention douanière relative au transport international de marchandises sous le couvert de carnets TIR, 1975).
+[^46]: Nouveau terme selon la mod. du 11 fév. 2021, en vigueur pour la Suisse depuis le 25 juin 2022 (RO 2022 244).
+[^47]: Introduit par la mod. du 11 fév. 2021, en vigueur pour la Suisse depuis le 25 juin 2022 (RO 2022 244).
+[^48]: Mise à jour par la mod. du 15 oct. 2020, en vigueur pour la Suisse depuis le 4 fév. 2022 (RO 2021 752).
+[^49]: Phrase introduite par la mod. approuvée par le CF le 26 mai 2004, en vigueur depuis le 19 sept. 2004 (RO 2005 703).
+[^50]: Nouvelle teneur selon la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le 12 mai 2002 (RO 2003 915).
+[^51]: Nouvelle teneur selon la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le 12 mai 2002 (RO 2003 915).
+[^52]: Nouvelle référence selon la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le 12 mai 2002 (RO 2003 915).
+[^53]: Nouvelle teneur selon la mod. du 12 octobre 2017, en vigueur pour la Suisse depuis le 3 fév. 2019 (RO 2019 375).
+[^54]: Nouvelle teneur selon la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998 (RO 2003 664 663; FF 1998 3293). Mise à jour par la mod. du 15 oct. 2020, en vigueur pour la Suisse depuis le 4 fév. 2022 (RO 2021 752).
+[^55]: Introduit par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998, en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
+[^56]: Introduit par la mod., approuvée par le CF le 3 mai 2006, en vigueur depuis le 12 août 2006 (RO 2007 1187).
+[^57]: Nouvelle teneur selon la mod. du 6 fév. 2020, en vigueur pour la Suisse depuis le 25 mai 2021 (RO 2021 328).
+[^58]: RS 0.631.252.511
+[^59]: Introduit par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998, en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
+[^60]: Introduit par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998, en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
+[^61]: Introduit par la mod. du 6 fév. 2020, en vigueur pour la Suisse depuis le 25 mai 2021 (RO 2021 328).
+[^62]: Nouvelle teneur selon la mod. du 6 fév. 2020, en vigueur pour la Suisse depuis le 25 mai 2021 (RO 2021 328).
+[^63]: Nouvelle teneur selon la mod., approuvée par le CF le 3 mai 2006, en vigueur depuis le 12 août 2006 (RO 2007 1187).
+[^64]: Nouvelle teneur de la partie de phrase selon la mod., approuvée par le CF le 3 mai 2006, en vigueur depuis le 12 août 2006 (RO 2007 1187).
+[^65]: Nouvelle teneur selon la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998, en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
+[^66]: Introduit par la mod. du 6 fév. 2020, en vigueur pour la Suisse depuis le 25 mai 2021 (RO 2021 328).
+[^67]: Nouvelle teneur selon la mod. du 6 fév. 2020, en vigueur pour la Suisse depuis le 25 mai 2021 (RO 2021 328).
+[^68]: Non publié au RS. Pour sa teneur, voir les publications du RO mentionnées à la note ci‑dessus. Le modèle peut être obtenu auprès de la Direction générale des douanes, Section Franchises douanières et transits, 3003 Berne.
+[^69]: Ce modèle, publié au RO 1997 881, n’est pas reproduit dans le présent recueil. Il peut être obtenu auprès de la Direction générale des douanes, Section Franchises douanières et transits, 3003 Berne.
+[^70]: Voir croquis no 1 a joint à cette annexe.
+[^71]: Indiquer les lettres et les chiffres qui seront apposés sur la plaque d’agrément (voir alinéa b) du paragraphe 5 de la deuxième partie de l’annexe 7 à la Convention douanière relative au transport international de marchandises sous le couvert de carnets TIR, 1975).
+[^72]: Indiquer les lettres et les chiffres qui seront apposés sur la plaque d’agrément (voir alinéa b) du paragraphe 5 de la deuxième partie de l’annexe 7 à la Convention douanière relative au transport international de marchandises sous le couvert de carnets TIR, 1975).
