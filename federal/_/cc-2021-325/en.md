@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinance of 4 June 2021 on Certificates to Prove COVID-19 Vaccination, COVID-19 Recovery or a COVID-19 Test Result (COVID-19 Certificates Ordinance)"
 lang: "en"
-version: "2022-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220502/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220502-en-xml-1.xml"
+version: "2022-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220627/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220627-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Certificates to Prove COVID-19 Vaccination, <br>COVID-19 Recove
 
 (COVID-19 Certificates Ordinance)
 
-of 4 June 2021 (Status as of 2 May 2022)
+of 4 June 2021 (Status as of 27 June 2022)
 
 The Swiss Federal Council,
 
@@ -168,6 +168,21 @@ The cantons shall ensure that in the following cases requests for a COVID-19 tes
 
 <sup>5</sup> The cantons shall ensure that the requesting person may also submit the request in hard copy or in any other suitable form.
 
+###### Art. 8a[^22] Automated procedure for converting COVID-19 certificates
+
+<sup>1</sup>
+
+The Confederation may allow the cantons to issue new certificates using an automated procedure on the basis of existing certificates in order to fulfil their duties pursuant to Article 7 if:
+
+- a. the existing certificate can no longer be used for technical reasons or if its continued use is placed in doubt; or
+- b. the existing certificate issued on the basis of an earlier version of this Ordinance certifies a vaccination or recovery that also entitles the holder to a certificate in accordance with the applicable law.
+
+<sup>2</sup> Only Swiss COVID-19 certificates that have not been revoked may be exchanged.
+
+<sup>3</sup> The application for the automated issuing of a new certificate shall be submitted via the storage app (Art. 28).
+
+<sup>4</sup> If the existing certificate meets the requirements of paragraphs 1 and 2, the system for issuing COVID-19-certificates (Art. 26) shall generate a new certificate for the same vaccination or recovery and send the same to the storage app.
+
 ###### Art. 9 Form of the COVID-19 certificates
 
 <sup>1</sup> The requesting person may choose to have the COVID-19 certificate issued in hard copy or electronic format.
@@ -207,9 +222,9 @@ A revocation request must contain the following:
 Issuers, the FOITT and the competent cantonal authorities shall document the revocation of certificates with the following information:
 
 - a. the unique certificate identifier;
-- b. information that makes it clear why the decision to revoke the certificate was made.[^22]
+- b. information that makes it clear why the decision to revoke the certificate was made.[^23]
 
-###### Art. 11[^23] Free of charge
+###### Art. 11[^24] Free of charge
 
 <sup>1</sup> The requesting person shall not be charged for the issuance or revocation of COVID-19 certificates other than in the cases specified in paragraph 2.
 
@@ -232,9 +247,9 @@ All COVID-19 certificates shall contain the following information in accordance 
 
 - a. details of the identity of the holder;
 - b. details of the electronic seal issuer;
-- c.[^24] ...
+- c.[^25] ...
 
-<sup>2</sup> COVID-19 certificates in human-readable form shall also contain a general statement on the meaning of the certificate in accordance with Annex 1 number 3.[^25]
+<sup>2</sup> COVID-19 certificates in human-readable form shall also contain a general statement on the meaning of the certificate in accordance with Annex 1 number 3.[^26]
 
 # Section 4 COVID-19 Vaccination Certificates
 
@@ -245,10 +260,10 @@ All COVID-19 certificates shall contain the following information in accordance 
 A COVID-19 vaccination certificate shall be issued for vaccines that:
 
 - a. are authorised in Switzerland;
-- b. are authorised by the European Medicines Agency for the EU in accordance with Regulation (EC) No 726/2004[^26];
+- b. are authorised by the European Medicines Agency for the EU in accordance with Regulation (EC) No 726/2004[^27];
 - c. are authorised in accordance with the WHO Emergency Use Listing; or
 
-d. can be shown to have the same composition as a vaccine authorised in accordance with letters a, b or c, but which is marketed by the licence holder under another name (licensed products).[^27]
+d. can be shown to have the same composition as a vaccine authorised in accordance with letters a, b or c, but which is marketed by the licence holder under another name (licensed products).[^28]
 
 <sup>2</sup>
 
@@ -258,18 +273,18 @@ A COVID-19 vaccination certificate shall be issued for each dose:
 - b. subsequent to the vaccination if the administration of the vaccine, including the information in accordance with Article 14, is evident from the medical history or primary documentation that the issuer has on the person requesting the certificate;
 - c.
   subsequent to the vaccination if no medical history or primary documentation is available and the administration of the vaccine, including the information in accordance with Article 14, can be reliably established from one of the following supporting documents:
-  - 1. an international certificate of vaccination in accordance with the model in Annex 6 to the International Health Regulations (2005) of 23 May 2005<sup>[^28]</sup>, indicating the vaccine administered and bearing the signature and stamp of the body responsible,
+  - 1. an international certificate of vaccination in accordance with the model in Annex 6 to the International Health Regulations (2005) of 23 May 2005<sup>[^29]</sup>, indicating the vaccine administered and bearing the signature and stamp of the body responsible,
   - 2. confirmation of vaccination issued by a cantonal vaccination centre,
   - 3. a vaccination record indicating the vaccine administered and bearing the signature or stamp of the body responsible in Switzerland,
   - 4. any other Swiss or foreign document equivalent to one of the documents mentioned in numbers 1 to 3.
 
-<sup>2bis</sup> ...[^29]
+<sup>2bis</sup> ...[^30]
 
-<sup>2ter</sup> In the case of vaccines and their licensed products that are neither authorised for Switzerland nor for the EU but which are permitted under the WHO Emergency Use Listing, a certificate may be issued provided the person concerned attends in person at the issuer's office.[^30]
+<sup>2ter</sup> In the case of vaccines and their licensed products that are neither authorised for Switzerland nor for the EU but which are permitted under the WHO Emergency Use Listing, a certificate may be issued provided the person concerned attends in person at the issuer's office.[^31]
 
-<sup>3</sup> COVID-19 certificates in accordance with paragraph 2 letter c may only be issued by the issuers specified in Article 7 if the person concerned has been vaccinated in full in accordance with Annex 2 number 3.[^31]
+<sup>3</sup> COVID-19 certificates in accordance with paragraph 2 letter c may only be issued by the issuers specified in Article 7 if the person concerned has been vaccinated in full in accordance with Annex 2 number 3.[^32]
 
-###### Art. 14[^32] Content
+###### Art. 14[^33] Content
 
 In addition to the general content of all COVID-19 certificates, COVID-19 vaccination certificates shall contain the details in accordance with Annex 2 on the COVID-19 vaccination carried out, and in particular whether the vaccine has been administered in full.
 
@@ -277,13 +292,13 @@ In addition to the general content of all COVID-19 certificates, COVID-19 vaccin
 
 <sup>1</sup> The start and duration of the validity of COVID-19 vaccination certificates are governed by Annex 2.
 
-<sup>2</sup> The period of validity begins at the earliest on the day on which the final dose is administered, provided the vaccine is administered in full in accordance with the requirements of Annex 2.[^33]
+<sup>2</sup> The period of validity begins at the earliest on the day on which the final dose is administered, provided the vaccine is administered in full in accordance with the requirements of Annex 2.[^34]
 
-<sup>3</sup> ...[^34]
+<sup>3</sup> ...[^35]
 
 # Section 5 COVID-19 Recovery Certificates
 
-###### Art. 16[^35] Requirements
+###### Art. 16[^36] Requirements
 
 <sup>1</sup>
 
@@ -291,19 +306,19 @@ A COVID-19 recovery certificate shall be issued when a person has been infected 
 
 - a. a molecular-biological analysis for Sars-CoV-2;
 - b.
-  a Sars-CoV-2 rapid test for specialist use pursuant to Article 24*a* paragraph 1 of the COVID-19 Ordinance 3 of 19 June 2020[^36], provided:
+  a Sars-CoV-2 rapid test for specialist use pursuant to Article 24*a* paragraph 1 of the COVID-19 Ordinance 3 of 19 June 2020[^37], provided:
   - 1. the sample was taken on or after 1 October 2021 in Switzerland by a facility specified in Annex 6 number 1.4.3 letter a of the COVID-19 Ordinance 3, and
   - 2. the test is not based on a sample taken solely from the nasal cavity or on a saliva sample;
 - c.
   a laboratory immunological analysis for Sars-CoV-2 antigens, provided:
-  - 1. the analysis was carried out by a laboratory licensed under Article 16 of the Epidemics Act of 28 September 2012[^37],
+  - 1. the analysis was carried out by a laboratory licensed under Article 16 of the Epidemics Act of 28 September 2012[^38],
   - 2. the analysis is authorised in the EU for issuing an EU digital COVID certificate,
   - 3. the sample was taken on or after 1 October 2021 in Switzerland by a facility specified in Annex 6 number 1.4.3 letter a of the COVID-19 Ordinance 3, and
-  - 4. the analysis is not based on a sample taken solely from the nasal cavity or on a saliva sample.[^38]
+  - 4. the analysis is not based on a sample taken solely from the nasal cavity or on a saliva sample.[^39]
 
 <sup>2</sup>
 
-A request to be issued with a COVID-19 recovery certificate for an infection from which the person concerned has recovered while abroad must be based on a positive molecular-biological analysis for Sars-CoV-2 and be accompanied by the following documents:[^39]
+A request to be issued with a COVID-19 recovery certificate for an infection from which the person concerned has recovered while abroad must be based on a positive molecular-biological analysis for Sars-CoV-2 and be accompanied by the following documents:[^40]
 
 - a.
   proof of a positive molecular-biological analysis for Sars-CoV-2 in accordance with paragraph 1 that includes the following information:
@@ -312,7 +327,7 @@ A request to be issued with a COVID-19 recovery certificate for an infection fro
   - 3. the name and address of the test centre or the institution where the test was carried out;
 - b. confirmation of termination of isolation or a medical certificate confirming recovery from a competent authority with official duties, including the name and address of this authority.
 
-###### Art. 17[^40] Content
+###### Art. 17[^41] Content
 
 In addition to the general content of all COVID-19 certificates, COVID-19 recovery certificates shall specify that the holder contracted COVID-19 or tested positive for COVID-19 antibodies, as well as the dates on which the samples were taken and the analyses in accordance with Annex 3 number 2 were carried out.
 
@@ -320,11 +335,11 @@ In addition to the general content of all COVID-19 certificates, COVID-19 recove
 
 <sup>1</sup> The start and duration of the validity of COVID-19 recovery certificates are governed by Annex 3.
 
-<sup>2</sup> A COVID-19 recovery certificate pursuant to Article 16 paragraph 1 shall be valid at the earliest from the eleventh day after infection was confirmed.[^41]
+<sup>2</sup> A COVID-19 recovery certificate pursuant to Article 16 paragraph 1 shall be valid at the earliest from the eleventh day after infection was confirmed.[^42]
 
-<sup>3</sup> and<sup>4</sup> …[^42]
+<sup>3</sup> and<sup>4</sup> …[^43]
 
-<sup>5</sup> COVID-19 recovery certificates pursuant to Article 16 paragraph 1 shall contain an expiry date that is compatible with the requirements of Regulation (EU) 2021/953[^43]. Under Annex 3 number 1.2 letter a, they may remain valid beyond the date specified.[^44]
+<sup>5</sup> COVID-19 recovery certificates pursuant to Article 16 paragraph 1 shall contain an expiry date that is compatible with the requirements of Regulation (EU) 2021/953[^44]. Under Annex 3 number 1.2 letter a, they may remain valid beyond the date specified.[^45]
 
 # Section 6 COVID-19 Test Certificates
 
@@ -335,15 +350,15 @@ In addition to the general content of all COVID-19 certificates, COVID-19 recove
 A COVID-19 test certificate shall be issued in the event of a negative result of:
 
 - a. a molecular-biological analysis for Sars-CoV-2;
-- b.[^45] a Sars-CoV-2 rapid test for specialist use in accordance with Article 24*a* of the COVID-19 Ordinance 3 of 19 June 2020[^46], unless it is based on a sample taken only from the nasal cavity or on a saliva sample.
-- c.[^47]
+- b.[^46] a Sars-CoV-2 rapid test for specialist use in accordance with Article 24*a* of the COVID-19 Ordinance 3 of 19 June 2020[^47], unless it is based on a sample taken only from the nasal cavity or on a saliva sample.
+- c.[^48]
   a laboratory immunological analysis for Sars-CoV-2 antigens, provided:
-  - 1. the analysis was carried out by a laboratory licensed under Article 16 of the Epidemics Act of 28 September 2012[^48],
+  - 1. the analysis was carried out by a laboratory licensed under Article 16 of the Epidemics Act of 28 September 2012[^49],
   - 2. the test is authorised in the EU for issuing an EU digital COVID certificate,
   - 3. the sample was taken by a facility specified in Annex 6 number 1.4.3 letter a of the COVID-19 Ordinance 3, and
   - 4. the test is not based on a sample taken solely from the nasal cavity or on a saliva sample.
 
-<sup>1bis</sup> The FOPH shall maintain an updated list of Sars-CoV-2 rapid tests in accordance with paragraph 1 letter b of laboratory immunological analyses for Sars-CoV-2 antigens in accordance with paragraph 1 letter c, and publish it on its website.[^49]
+<sup>1bis</sup> The FOPH shall maintain an updated list of Sars-CoV-2 rapid tests in accordance with paragraph 1 letter b of laboratory immunological analyses for Sars-CoV-2 antigens in accordance with paragraph 1 letter c, and publish it on its website.[^50]
 
 <sup>1ter</sup>
 
@@ -356,7 +371,7 @@ COVID-19 test certificates may not be issued for analyses for Sars-CoV-2 in the 
   - 2. a person whose infection with Sars-VoV-2 has been confirmed but who is asymptomatic: in the 48 hours prior to the sample being taken and until the person went into isolation;
 - c. in an outbreak investigation and control ordered by a doctor;
 - d. to persons who have been notified by the SwissCOVID app that they have potentially had close contact with a person who has been infected with Sars-CoV-2;
-- e. to persons who have tested positive in a Sars-CoV-2 rapid test for specialist use or in a Sars-CoV-2 self-test.[^50]
+- e. to persons who have tested positive in a Sars-CoV-2 rapid test for specialist use or in a Sars-CoV-2 self-test.[^51]
 
 <sup>2</sup> Requests for test certificates may be submitted at the latest when the sample is taken.
 
@@ -374,7 +389,7 @@ In addition to the general content of all COVID-19 certificates, COVID-19 test c
 
 # Section 6a …
 
-###### Art. 21a–21c[^51]
+###### Art. 21a–21c[^52]
 
 # Section 7 Foreign Certificates
 
@@ -382,19 +397,19 @@ In addition to the general content of all COVID-19 certificates, COVID-19 test c
 
 <sup>1</sup> The recognised vaccination, recovery and test certificates issued by a member state of the European Union (EU) or a state of the European Free Trade Association (EFTA) are listed in Annex 5.
 
-<sup>2</sup> The Federal Department of Home Affairs (FDHA) shall update Annex 5 continuously in consultation with the Federal Department of Finance (FDF) and the Federal Department of Foreign Affairs (FDFA).[^52]
+<sup>2</sup> The Federal Department of Home Affairs (FDHA) shall update Annex 5 continuously in consultation with the Federal Department of Finance (FDF) and the Federal Department of Foreign Affairs (FDFA).[^53]
 
-<sup>3</sup> It shall include in the Annex certificates that were issued in accordance with the provisions applicable in the EU and whose states of origin grant reciprocal rights. However, it may decide not to include certificates for vaccines that are not authorised for the EU by the European Medicines Agency in accordance with Regulation (EC) No. 726/2004[^53].
+<sup>3</sup> It shall include in the Annex certificates that were issued in accordance with the provisions applicable in the EU and whose states of origin grant reciprocal rights. However, it may decide not to include certificates for vaccines that are not authorised for the EU by the European Medicines Agency in accordance with Regulation (EC) No. 726/2004[^54].
 
 ###### Art. 23 Recognition of other foreign certificates
 
 <sup>1</sup> The recognised foreign certificates attesting vaccination, recovery or testing that have not been issued by an EU or EFTA member state are listed in Annex 5.
 
-<sup>2</sup> As soon as the European Commission makes a decision regarding the equivalence of one or more interoperable certificates from a state or region, the FDHA shall update Annex 5 accordingly. However, it shall only accept certificates from the states and regions listed in Annex 5 that grant Switzerland reciprocal rights.[^54]
+<sup>2</sup> As soon as the European Commission makes a decision regarding the equivalence of one or more interoperable certificates from a state or region, the FDHA shall update Annex 5 accordingly. However, it shall only accept certificates from the states and regions listed in Annex 5 that grant Switzerland reciprocal rights.[^55]
 
 <sup>3</sup>
 
-It may include certificates from other states or regions provided the following requirements are met:[^55]
+It may include certificates from other states or regions provided the following requirements are met:[^56]
 
 - a. The foreign certificate contains the information specified in Article 12 and in Articles 14, 17 or 20 in conjunction with the relevant annexes.
 - b. The information under letter a can be checked electronically for authenticity, integrity and validity.
@@ -417,7 +432,7 @@ The FOITT shall operate an information system that is used to do the following w
 - a exchange them with corresponding foreign systems, particularly within the framework of the EU Digital COVID Certificate system of the European Union;
 - b make them available to the apps that are used to store and verify certificates.
 
-<sup>2</sup> ...[^56]
+<sup>2</sup> ...[^57]
 
 ###### Art. 26 System for issuing COVID-19 certificates
 
@@ -427,7 +442,7 @@ The FOITT shall operate an information system that is used to do the following w
 
 <sup>3</sup> In order to detect and prevent misuse and for the purpose of any subsequent revocation of certificates, the system shall log which issuer retrieved which certificates and when.
 
-###### Art. 26a[^57] System for requesting COVID-19 certificates for vaccination or recovery abroad
+###### Art. 26a[^58] System for requesting COVID-19 certificates for vaccination or recovery abroad
 
 <sup>1</sup> The FOITT shall operate a system that can be used to submit requests under Article 7 paragraph 1 letter b and by issuers to process these requests.
 
@@ -437,9 +452,9 @@ The system shall allocate the requests for the issuance of a certificate to a pe
 
 - a. in the case of persons resident in Switzerland: to the canton of residence;
 - b. in the case of Swiss citizens living abroad, to the last canton of residence, or, if the person has never been resident in Switzerland, the canton in which the place of origin is located;
-- c. in all other cases: to the canton in which the person was last habitually resident.[^58]
+- c. in all other cases: to the canton in which the person was last habitually resident.[^59]
 
-<sup>3</sup> ...[^59]
+<sup>3</sup> ...[^60]
 
 <sup>4</sup> The requests, the documents submitted and the unique certificate identifier shall be retained for 30 days and then deleted from the system.
 
@@ -449,7 +464,7 @@ The system shall allocate the requests for the issuance of a certificate to a pe
 
 <sup>2</sup> The list of revoked certificate identifiers shall be made available to apps used for checking and storing COVID-19 certificates.
 
-###### Art. 28 Storage app: General[^60]
+###### Art. 28 Storage app: General[^61]
 
 <sup>1</sup> The FOITT shall provide software that the holders of COVID-19 certificates can install on their mobile telephones or similar devices and use for the secure transmission and electronic storage of the certificates.
 
@@ -461,9 +476,9 @@ The following principles apply to the software:
 - b. The contents of certificates must be protected against unauthorised access by means of appropriate measures.
 - c. The FOITT shall publish the source code and technical specifications for the software it makes available.
 
-<sup>3</sup> The software shall indicate to the holder the access categories in accordance with Annex 6 numbers 1–3 with which their certificate complies.[^61]
+<sup>3</sup> The software shall indicate to the holder the access categories in accordance with Annex 6 numbers 1–3 with which their certificate complies.[^62]
 
-###### Art. 28a[^62] Storage app: Retrieval of certificates with data minimisation
+###### Art. 28a[^63] Storage app: Retrieval of certificates with data minimisation
 
 <sup>1</sup> The app for storing COVID-19 certificates shall enable holders to obtain a certificate with data minimisation for use in Switzerland.
 
@@ -481,7 +496,7 @@ The certificate with data minimisation contains:
 
 ###### Art. 29 Verification app
 
-<sup>1</sup> The FOITT shall provide one or more software programs that can be installed on mobile telephones or similar devices and used for the electronic verification of the authenticity, integrity, validity and compliance with the access categories in accordance with Annex 6 of COVID-19 certificates, including certificates with data minimisation, and corresponding foreign certificates.[^63]
+<sup>1</sup> The FOITT shall provide one or more software programs that can be installed on mobile telephones or similar devices and used for the electronic verification of the authenticity, integrity, validity and compliance with the access categories in accordance with Annex 6 of COVID-19 certificates, including certificates with data minimisation, and corresponding foreign certificates.[^64]
 
 <sup>2</sup>
 
@@ -491,17 +506,17 @@ The following principles apply to the software programs:
 - b. They shall verify foreign certificates according to the rules applicable to COVID-19 certificates.
 - c.
   They shall issue the result of the verification solely in the following form:
-  - 1.[^64] an indication that verification was successful (green background) or unsuccessful (red background) or not possible (orange background) and, if applicable, information on the reasons for the failure of verification;
+  - 1.[^65] an indication that verification was successful (green background) or unsuccessful (red background) or not possible (orange background) and, if applicable, information on the reasons for the failure of verification;
   - 2. information in accordance with Annex 1 that allows the certificate to be assigned to the holder;
-  - 3.[^65] information on the compliance of the certificate with the access categories in accordance with Annex 6.
+  - 3.[^66] information on the compliance of the certificate with the access categories in accordance with Annex 6.
 - d. They can verify the authenticity, integrity and validity of the certificates without being connected to the internet at the time of verification; however, the verification of validity requires an updated list from the system for retrieving revoked certificates, which requires an internet connection.
 - e. The FOITT shall publish the source code and technical specifications for the software programs it makes available.
 
-<sup>3</sup> Any person who is shown a certificate for verification may not retain it or the information read from it or use it for any purpose other than verification. The foregoing does not apply to storing information on the period of validity of certificates at facilities that may only be accessed by persons who have personal authorisation for repeated access. The data subject must be appropriately informed about the nature and extent of the data processing and must expressly consent to that processing.[^66]
+<sup>3</sup> Any person who is shown a certificate for verification may not retain it or the information read from it or use it for any purpose other than verification. The foregoing does not apply to storing information on the period of validity of certificates at facilities that may only be accessed by persons who have personal authorisation for repeated access. The data subject must be appropriately informed about the nature and extent of the data processing and must expressly consent to that processing.[^67]
 
 ###### Art. 30 Access to the systems for issuing COVID-19 certificates and for retrieving revoked COVID-19 certificates
 
-<sup>1</sup> Users shall log on to the system for issuing COVID-19 certificates via the Federal Administration's central access and authorisation system for web applications. The provisions of the Ordinance of 19 October 2016[^67] on Federal Identity Management Systems and Directory Services (IAMO) apply.
+<sup>1</sup> Users shall log on to the system for issuing COVID-19 certificates via the Federal Administration's central access and authorisation system for web applications. The provisions of the Ordinance of 19 October 2016[^68] on Federal Identity Management Systems and Directory Services (IAMO) apply.
 
 <sup>2</sup> The FOITT may go beyond Article 21 of the IAMO and connect other external IAM systems to the Confederation's IAM systems, provided these allow for secure identification.
 
@@ -514,7 +529,7 @@ The FOITT is the federal body responsible under the data protection legislation 
 - a. the implementation of the necessary technical and organisational measures for the systems it operates;
 - b. the apps it makes available.
 
-###### Art. 32 Costs of information systems and apps[^68]
+###### Art. 32 Costs of information systems and apps[^69]
 
 <sup>1</sup> The Confederation shall bear the costs of the procurement and operation of the information systems, and of the provision of the apps.
 
@@ -522,7 +537,7 @@ The FOITT is the federal body responsible under the data protection legislation 
 
 # Section 9 Final Provisions
 
-###### Art. 33[^69] Updating Annexes 1 to 4
+###### Art. 33[^70] Updating Annexes 1 to 4
 
 In consultation with the FDF and the FDFA, the FDHA shall update Annexes 1 to 4 in accordance with the internationally harmonised standards in order to achieve interoperability with the certificates of as many states and regions as possible and international recognition of the certificates issued in accordance with this Ordinance.
 
@@ -530,16 +545,16 @@ In consultation with the FDF and the FDFA, the FDHA shall update Annexes 1 to 4 
 
 The FDHA shall be responsible for concluding international treaties for the adoption of delegated and implementing acts issued by the European Commission for the development and technical implementation of the EU Digital COVID Certificate.
 
-###### Art. 34a[^70] Transitional provision to the Amendment of 16 February 2022
+###### Art. 34a[^71] Transitional provision to the Amendment of 16 February 2022
 
 <sup>1</sup>
 
 The following certificates retain their current validity:
 
-- a. COVID-19 vaccination certificates under Article 15 paragraph 3 in its version of 3 November 2021[^71];
-- b.[^72] COVID-19 recovery certificates under Article 16 paragraph 1 letter b in its version of 19 January 2022[^73];
-- c. COVID-19 recovery certificates under Article 16 paragraph 3 in its version of 3 November 2021[^74];
-- d. COVID-19 exemption certificates under Article 21*a* in its version of <br> 3 November 2021[^75].
+- a. COVID-19 vaccination certificates under Article 15 paragraph 3 in its version of 3 November 2021[^72];
+- b.[^73] COVID-19 recovery certificates under Article 16 paragraph 1 letter b in its version of 19 January 2022[^74];
+- c. COVID-19 recovery certificates under Article 16 paragraph 3 in its version of 3 November 2021[^75];
+- d. COVID-19 exemption certificates under Article 21*a* in its version of <br> 3 November 2021[^76].
 
 <sup>2</sup> No electronically signed certificates shall be delivered to foreign systems under Article 25 letter a for COVID-19-certificates in accordance with paragraph 1; they shall contain a reference to their related limited validity.
 
@@ -612,7 +627,7 @@ Annex 2
   - a.
     Proof of infection must be based on one of the following tests:
     - 1. the positive result of a molecular-biological analysis for Sars-CoV‑2;
-    - 2. the positive result of a Sars-CoV-2 rapid test for specialist use pursuant to Article 24*a* paragraph 1 of the COVID-19 Ordinance 3 of 19 June 2020[^76];
+    - 2. the positive result of a Sars-CoV-2 rapid test for specialist use pursuant to Article 24*a* paragraph 1 of the COVID-19 Ordinance 3 of 19 June 2020[^77];
     - 3. a positive analysis for Sars-CoV-2 antibodies.
   - b. In the cases specified in letter a numbers 1 and 2, at least 28 days must have elapsed between taking the sample and administering the vaccine.
 - 3.1.3 Vaccine doses also count as booster vaccinations if they are administered to immunosuppressed persons outside the vaccination programmes in accordance with this Ordinance in order to achieve effective basic immunisation.
@@ -672,7 +687,7 @@ Annex 2
 - 3.4.2 Indication of level of vaccination if supplemented with a vaccine authorised in Switzerland: “1/1”.
 - 3.4.3 Indication of level of vaccination if a further dose is administered following a supplement in accordance with Number 3.4.2: “2/1” (for further doses: “[2+X]/1”).
 - 3.5 Combinations of vaccines (heterologous vaccinations)
-- 3.5.1 Vaccines that are authorised in Switzerland or are authorised by the European Medicines Agency for the EU in accordance with Regulation (EC) No 726/2004[^77] may be combined freely with each other for the purpose of basic immunisation.
+- 3.5.1 Vaccines that are authorised in Switzerland or are authorised by the European Medicines Agency for the EU in accordance with Regulation (EC) No 726/2004[^78] may be combined freely with each other for the purpose of basic immunisation.
 - 3.5.2 The vaccines in accordance with numbers 3.2 and 3.3 may be combined with any basic immunisation as a booster vaccination. This also applies to combinations with vaccination supplemented in accordance with Number 3.4.
 - 3.6 Recognised licensed products
 
@@ -739,7 +754,7 @@ Annex 5
 
 ## 1 Recognised certificates issued by an EU member state or an EFTA state
 
-- 1.1 Vaccination, recovery and test certificates issued by an EU member state or EFTA state in accordance with Regulation (EU) 2021/953[^78] and the EU legislative acts adopted on the basis thereof are recognised.
+- 1.1 Vaccination, recovery and test certificates issued by an EU member state or EFTA state in accordance with Regulation (EU) 2021/953[^79] and the EU legislative acts adopted on the basis thereof are recognised.
 - 1.2
   Vaccination certificates are recognised only if they have been issued for vaccinations with a vaccine that:
   - a. has authorisation for the EU from the European Medicines Agency;
@@ -768,11 +783,13 @@ Annex 5
 - – Panama
 - – San Marino
 - – Serbia
+- – Seychelles
 - – Thailand
 - – Turkey
 - – Ukraine
 - – United Kingdom
 - – Uruguay
+- – Vietnam
 
 - 2.2
   Vaccination and test certificates that are interoperable in accordance with Regulation (EU) 2021/953 and have been issued by the following states and regions are recognised:
@@ -785,6 +802,7 @@ Annex 5
 - 2.3
   Vaccination certificates that are interoperable in accordance with Regulation (EU) 2021/953 and have been issued by the following states and regions are recognised:
   - – Colombia
+  - – Indonesia
   - – Jordan
   - – Lebanon
   - – Tunisia
@@ -796,15 +814,16 @@ Annex 6
 
 # Access categories
 
-- 1. “3G”: Access for persons with a vaccination, recovery or test certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^79].
-- 2. “2G”: Access for persons with a vaccination or recovery certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^80].
+- 1. “3G”: Access for persons with a vaccination, recovery or test certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^80].
+- 2. “2G”: Access for persons with a vaccination or recovery certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^81].
 - 3.
   “2G+”: Access for persons with:
   - a. both a vaccination or recovery certificate and a test certificate;
   - b. a vaccination certificate, the period of validity of which did not begin more than 120 days previously;
-  - c. a recovery certificate, the period of validity of which did not begin more than 120 days previously and which was not issued on the basis of an antibody test under Article 16 paragraph 3 in its version of 3 November 2021[^81]; or
-  - d. an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^82].
-- 4. “Test certificate”: Access for persons with a test certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^83].
+  - c. a recovery certificate, the period of validity of which did not begin more than 120 days previously and which was not issued on the basis of an antibody test under Article 16 paragraph 3 in its version of 3 November 2021[^82]; or
+  - d. an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^83].
+- 4. “Test certificate”: Access for persons with a test certificate or with an exemption certificate under Article 1 letter a number 4 in its version of 3 November 2021[^84].
+- [tab]
 
 [^1]: SR 818.102
 [^2]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Repealed by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), with effect from 17 Feb. 2022 (AS 2022 99).
@@ -827,65 +846,66 @@ Annex 6
 [^19]: Inserted by Annex No 3 of the O of 17 Dec. 2021, in force since 17 Jan. 2022 (AS 2021 881).
 [^20]: SR 818.101
 [^21]: Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
-[^22]: Inserted by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 564).
-[^23]: Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
-[^24]: Repealed by No I of the O of 3 Nov. 2021, with effect from 16 Nov. 2021 (AS 2021 653).
-[^25]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
-[^26]: Regulation (EC) No 726/2004 of the European Parliament and of the Council of 31 March laying down Community procedures for the authorisation and supervision of medicinal products for human and veterinary use and establishing a European Medicines Agency, OJ L 136, 30.4.2004, p. 1; last amended by Regulation (EU) No 2019/5, OJ L 4, 7.1.2018, p. 24.
-[^27]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 564).
-[^28]: SR 0.818.103
-[^29]: Inserted by No I of the O of 17 Sept. 2021 (AS 2021 564). Repealed by No I of the O of 3 Nov. 2021, with effect from 16 Nov. 2021 (AS 2021 653).
-[^30]: Inserted by No I of the O of 17 Sept. 2021 (AS 2021 564). Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
-[^31]: Amended by No I of the O of 3 Nov. 2021, in force since 16 Nov. 2021 (AS 2021 653).
-[^32]: Amended by No I of the O of 30 June 2021, in force since 3 July 2021 (AS 2021 410).
+[^22]: Inserted by No I of the O of 10 June 2022, in force since 27 June 2022 (AS 2022 374).
+[^23]: Inserted by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 564).
+[^24]: Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
+[^25]: Repealed by No I of the O of 3 Nov. 2021, with effect from 16 Nov. 2021 (AS 2021 653).
+[^26]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
+[^27]: Regulation (EC) No 726/2004 of the European Parliament and of the Council of 31 March laying down Community procedures for the authorisation and supervision of medicinal products for human and veterinary use and establishing a European Medicines Agency, OJ L 136, 30.4.2004, p. 1; last amended by Regulation (EU) No 2019/5, OJ L 4, 7.1.2018, p. 24.
+[^28]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 564).
+[^29]: SR 0.818.103
+[^30]: Inserted by No I of the O of 17 Sept. 2021 (AS 2021 564). Repealed by No I of the O of 3 Nov. 2021, with effect from 16 Nov. 2021 (AS 2021 653).
+[^31]: Inserted by No I of the O of 17 Sept. 2021 (AS 2021 564). Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
+[^32]: Amended by No I of the O of 3 Nov. 2021, in force since 16 Nov. 2021 (AS 2021 653).
 [^33]: Amended by No I of the O of 30 June 2021, in force since 3 July 2021 (AS 2021 410).
-[^34]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Repealed by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), with effect from 17 Feb. 2022 (AS 2022 99).
-[^35]: Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
-[^36]: SR 818.101.24
-[^37]: SR 818.101
-[^38]: Amended by No I of the O of 27 April 2022 (EU Compatible COVID-19 Recovery Certificates for Rapid Antigen Tests), in force since 2 May 2022 (AS 2022 258).
+[^34]: Amended by No I of the O of 30 June 2021, in force since 3 July 2021 (AS 2021 410).
+[^35]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Repealed by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), with effect from 17 Feb. 2022 (AS 2022 99).
+[^36]: Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
+[^37]: SR 818.101.24
+[^38]: SR 818.101
 [^39]: Amended by No I of the O of 27 April 2022 (EU Compatible COVID-19 Recovery Certificates for Rapid Antigen Tests), in force since 2 May 2022 (AS 2022 258).
-[^40]: Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
-[^41]: Amended by No I of the O of 19 Jan. 2022 (COVID Recovery Certificates for Rapid Antigen Tests), in force since 24 Jan. 2022 (AS 2022 20).
-[^42]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Repealed by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), with effect from 17 Feb. 2022 (AS 2022 99).
-[^43]: Regulation (EU) 2021/953 of the European Parliament and of the Council of 14 June 2021 on a framework for the issuance, verification and acceptance of interoperable COVID-19 vaccination, test and recovery certificates (EU Digital COVID Certificate) to facilitate free movement during the COVID-19 pandemic. Last amended by OJ L 211 of 15.6.2021, p. 1.
-[^44]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
-[^45]: Amended by No I of the O of 3 Nov. 2021, in force since 16 Nov. 2021 (AS 2021 653).
-[^46]: SR 818.101.24
-[^47]: Inserted by Annex No 3 of the O of 17 Dec. 2021, in force since 18 Dec. 2021 (AS 2021 881).
-[^48]: SR 818.101
-[^49]: Inserted by No I of the O of 30 June 2021 (AS 2021 410). Amended by Annex No 3 of the O of 17 Dec. 2021, in force since 18 Dec. 2021 (AS 2021 881).
-[^50]: Inserted by No IV of the O of 25 Aug. 2021 (AS 2021 507). Amended by Annex No 2 of the O of 16 Feb. 2022, in force since 17 Feb. 2022 (AS 2022 96).
-[^51]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Repealed by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), with effect from 17 Feb. 2022 (AS 2022 99).
-[^52]: Amended by No I of the O of 1 Sept. 2021, in force since 7 Sept. 2021 (AS 2021 522).
-[^53]: Regulation (EC) No. 726/2004 of the European Parliament and of the Council of 31 March 2004 laying down Community procedures for the authorisation and supervision of medicinal products for human and veterinary use and establishing a European Medicines Agency, OJ L 136 of 30.04.2004, p. 1; last amended by Regulation (EC) No. 2019/5, OJ L 4 of 7.1.2018, p. 24.
-[^54]: Amended by No I of the O of 19 Jan. 2022 (COVID Recovery Certificates for Rapid Antigen Tests), in force since 24 Jan. 2022 (AS 2022 20).
+[^40]: Amended by No I of the O of 27 April 2022 (EU Compatible COVID-19 Recovery Certificates for Rapid Antigen Tests), in force since 2 May 2022 (AS 2022 258).
+[^41]: Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
+[^42]: Amended by No I of the O of 19 Jan. 2022 (COVID Recovery Certificates for Rapid Antigen Tests), in force since 24 Jan. 2022 (AS 2022 20).
+[^43]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Repealed by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), with effect from 17 Feb. 2022 (AS 2022 99).
+[^44]: Regulation (EU) 2021/953 of the European Parliament and of the Council of 14 June 2021 on a framework for the issuance, verification and acceptance of interoperable COVID-19 vaccination, test and recovery certificates (EU Digital COVID Certificate) to facilitate free movement during the COVID-19 pandemic. Last amended by OJ L 211 of 15.6.2021, p. 1.
+[^45]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
+[^46]: Amended by No I of the O of 3 Nov. 2021, in force since 16 Nov. 2021 (AS 2021 653).
+[^47]: SR 818.101.24
+[^48]: Inserted by Annex No 3 of the O of 17 Dec. 2021, in force since 18 Dec. 2021 (AS 2021 881).
+[^49]: SR 818.101
+[^50]: Inserted by No I of the O of 30 June 2021 (AS 2021 410). Amended by Annex No 3 of the O of 17 Dec. 2021, in force since 18 Dec. 2021 (AS 2021 881).
+[^51]: Inserted by No IV of the O of 25 Aug. 2021 (AS 2021 507). Amended by Annex No 2 of the O of 16 Feb. 2022, in force since 17 Feb. 2022 (AS 2022 96).
+[^52]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Repealed by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), with effect from 17 Feb. 2022 (AS 2022 99).
+[^53]: Amended by No I of the O of 1 Sept. 2021, in force since 7 Sept. 2021 (AS 2021 522).
+[^54]: Regulation (EC) No. 726/2004 of the European Parliament and of the Council of 31 March 2004 laying down Community procedures for the authorisation and supervision of medicinal products for human and veterinary use and establishing a European Medicines Agency, OJ L 136 of 30.04.2004, p. 1; last amended by Regulation (EC) No. 2019/5, OJ L 4 of 7.1.2018, p. 24.
 [^55]: Amended by No I of the O of 19 Jan. 2022 (COVID Recovery Certificates for Rapid Antigen Tests), in force since 24 Jan. 2022 (AS 2022 20).
-[^56]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Repealed by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), with effect from 17 Feb. 2022 (AS 2022 99).
-[^57]: Inserted by No I of the O of 1 Oct. 2021, in force since 11 Oct. 2021 (AS 2021 592).
-[^58]: Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
-[^59]: Repealed by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), with effect from 17 Feb. 2022 (AS 2022 99).
-[^60]: Amended by No I of the O of 30 June 2021, in force since 12 July 2021 (AS 2021 410).
-[^61]: Inserted by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
-[^62]: Inserted by No I of the O of 30 June 2021, in force since 12 July 2021 (AS 2021 410).
-[^63]: Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
+[^56]: Amended by No I of the O of 19 Jan. 2022 (COVID Recovery Certificates for Rapid Antigen Tests), in force since 24 Jan. 2022 (AS 2022 20).
+[^57]: Inserted by No I of the O of 3 Nov. 2021 (AS 2021 653). Repealed by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), with effect from 17 Feb. 2022 (AS 2022 99).
+[^58]: Inserted by No I of the O of 1 Oct. 2021, in force since 11 Oct. 2021 (AS 2021 592).
+[^59]: Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
+[^60]: Repealed by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), with effect from 17 Feb. 2022 (AS 2022 99).
+[^61]: Amended by No I of the O of 30 June 2021, in force since 12 July 2021 (AS 2021 410).
+[^62]: Inserted by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
+[^63]: Inserted by No I of the O of 30 June 2021, in force since 12 July 2021 (AS 2021 410).
 [^64]: Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
-[^65]: Inserted by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
-[^66]: Amended by No I of the O of 3 Nov. 2021, in force since 16 Nov. 2021 (AS 2021 653).
-[^67]: SR 172.010.59
-[^68]: Amended by No I of the O of 1 Oct. 2021, in force since 11 Oct. 2021 (AS 2021 592).
-[^69]: Amended by No I of the O of 19 Jan. 2022 (COVID Recovery Certificates for Rapid Antigen Tests), in force since 24 Jan. 2022 (AS 2022 20).
-[^70]: Inserted by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
-[^71]: AS 2021 653
-[^72]: Correction of 14 Apr. 2022 (AS 2022 239).
-[^73]: AS 2022 20
-[^74]: AS 2021 653
-[^75]: AS 2021 653, 813
-[^76]: SR 818.101.24
-[^77]: Regulation (EC) No 726/2004 of the European Parliament and of the Council of 31 March laying down Community procedures for the authorisation and supervision of medicinal products for human and veterinary use and establishing a European Medicines Agency, OJ L 136, 30.4.2004, p. 1; last amended by Regulation (EU) No 2019/5, OJ L 4, 7.1.2019, p. 24.
-[^78]: Regulation (EU) 2021/953 of the European Parliament and of the Council of 14 June 2021 on a framework for the issuance, verification and acceptance of interoperable COVID-19 vaccination, test and recovery certificates (EU Digital COVID Certificate) to facilitate free movement during the COVID-19 pandemic, as amended by OJ L 211, 15.6.2021, p. 1.
-[^79]: AS 2021 653, 813
+[^65]: Amended by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
+[^66]: Inserted by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
+[^67]: Amended by No I of the O of 3 Nov. 2021, in force since 16 Nov. 2021 (AS 2021 653).
+[^68]: SR 172.010.59
+[^69]: Amended by No I of the O of 1 Oct. 2021, in force since 11 Oct. 2021 (AS 2021 592).
+[^70]: Amended by No I of the O of 19 Jan. 2022 (COVID Recovery Certificates for Rapid Antigen Tests), in force since 24 Jan. 2022 (AS 2022 20).
+[^71]: Inserted by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
+[^72]: AS 2021 653
+[^73]: Correction of 14 Apr. 2022 (AS 2022 239).
+[^74]: AS 2022 20
+[^75]: AS 2021 653
+[^76]: AS 2021 653, 813
+[^77]: SR 818.101.24
+[^78]: Regulation (EC) No 726/2004 of the European Parliament and of the Council of 31 March laying down Community procedures for the authorisation and supervision of medicinal products for human and veterinary use and establishing a European Medicines Agency, OJ L 136, 30.4.2004, p. 1; last amended by Regulation (EU) No 2019/5, OJ L 4, 7.1.2019, p. 24.
+[^79]: Regulation (EU) 2021/953 of the European Parliament and of the Council of 14 June 2021 on a framework for the issuance, verification and acceptance of interoperable COVID-19 vaccination, test and recovery certificates (EU Digital COVID Certificate) to facilitate free movement during the COVID-19 pandemic, as amended by OJ L 211, 15.6.2021, p. 1.
 [^80]: AS 2021 653, 813
-[^81]: AS 2021 653
-[^82]: AS 2021 653, 813
+[^81]: AS 2021 653, 813
+[^82]: AS 2021 653
 [^83]: AS 2021 653, 813
+[^84]: AS 2021 653, 813
