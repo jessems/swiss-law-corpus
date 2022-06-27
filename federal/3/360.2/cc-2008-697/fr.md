@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Ordonnance du 15 octobre 2008 sur le Système national d’enquête (Ordonnance SNE)"
 lang: "fr"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2008-697-20220601-fr-xml-2.xml"
+version: "2022-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20220628/fr/xml/fedlex-data-admin-ch-eli-cc-2008-697-20220628-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système informatisé de la Police judiciaire fédérale
 
 (Ordonnance JANUS)
 
-du 15 octobre 2008 (Etat le 1<sup>er</sup> juin 2022)
+du 15 octobre 2008 (Etat le 28 juin 2022)
 
 Le Conseil fédéral suisse,
 
@@ -723,15 +723,19 @@ Annexe 2
 | Juge d’instruction + Ministères publics cantonaux | P | – | G | G | – | – | – | – | – | A | G | – |
 | Surveillance de la correspondance par poste et télécommunication SCPT (CSI-DFJP) | – | – | – | – | – | – | – | – | – | A | – | – |
 | Office fédéral de la justice (OFJ), Domaine de direction Entraide judiciaire internationale | – | – | – | – | – | – | – | – | A* | A | – | – |
-| **Office fédéral de la douane et de la sécurité des frontières****[^87]** |  |  |  |  |  |  |  |  |  |  |  |  |
-| Domaine de commandement Opérations, cdmt Cgfr | P | – | – | – | – | – | – | – | – | A | G | – |
-| Centrales d’engagement, cdmts rég. Cgfr | P | – | – | – | – | – | – | – | – | A | G | – |
-| Planification et engagement, cdmt rég. Cgfr | P | – | – | – | – | – | – | – | – | A | G | – |
-| Bureau de liaison / CCPD, Cgfr | P | – | – | – | – | – | – | – | – | A | G | – |
-| Resp. applications et processus, cdmt Cgfr | P | – | – | – | – | – | – | – | – | A | G | – |
-| Antifraude douanière | P | – | – | – | – | – | – | – | – | A | G | – |
-| Rédacteur web Cgfr | – | – | – | – | – | – | – | – | – | A | D* | – |
-| Collab. | – | – | – | – | – | – | – | – | – | A | G | – |
+| **Office fédéral de la douane et de la sécurité des frontières** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Responsables spécialisés des applications (RSA) Systèmes de contrôle aux frontières | – | – | – | – | – | – | – | – | – | A | G | – |
+| Responsables techniques des applications (RTA) Systèmes de contrôle aux frontières | – | – | – | – | – | – | – | – | – | A | G | – |
+| **DD Poursuites pénales** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Collaborateurs Enquête préliminaire et Antifraude douanière | G | G | – | G | G | – | – | – | -– | A | G | – |
+| **DD Analyse des données et des risques** |  |  |  |  |  |  |  |  |  |  |  |  |
+| C Domaine de direction | G | G | – | G | G | – | – | – | – | A | G | – |
+| Division Analyse des risques et statistique (C et collaborateurs) | G | G | – | G | G | G | – | – | – | A | G | – |
+| Division Information et situation (C et collaborateurs) | G | G | – | G | G | G | – | – | – | A | G | – |
+| Section Réseau d’informations (C et collaborateurs) | G | G | – | G | G | G | – | – | – | A | G | – |
+| **DD Opérations** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Centrales d’engagement (C et collaborateurs) | G | G | – | G | G | – | – | – | – | A | G | – |
+| Bureaux de liaison et CCPD (C et collaborateurs) | G | G | – | G | G | – | – | – | – | A | G | – |
 | **Ministère public de la Confédération** |  |  |  |  |  |  |  |  |  |  |  |  |
 | Division Protection de l’État, délits spéciaux et crime organisé | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
 | Divisions Criminalité économique I + II | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
@@ -1043,14 +1047,18 @@ Annexe 2
 | Surveillance de la correspondance par poste et télécommunication SCPT (CSI-DFJP) | – | – | – | – | – | – | A | – |
 | Office fédéral de la justice (OFJ), Domaine de direction Entraide judiciaire internationale | – | – | – | – | – | – | A | – |
 | **Office fédéral de la douane et de la sécurité des frontières** |  |  |  |  |  |  |  |  |
-| Domaine de commandement Opérations, cdmt Cgfr | P | – | – | – | – | – | A | G |
-| Centrales d’engagement, cdmts rég. Cgfr | P | – | – | – | – | – | A | G |
-| Planification et engagement, cdmt rég. Cgfr | P | – | – | – | – | – | A | G |
-| Bureau de liaison / CCPD, Cgfr | P | – | – | – | – | – | A | G |
-| Resp. applications et processus, cdmt Cgfr | P | – | – | – | – | – | A | G |
-| Antifraude douanière | P | – | – | – | – | – | A | G |
-| Rédacteur web Cgfr | – | – | – | – | – | – | A | D* |
-| Collab. | – | – | – | – | – | – | A | G |
+| Responsables spécialisés des applications (RSA) Systèmes de contrôle aux frontières | – | – | – | – | – | – | A | G |
+| Responsables techniques des applications (RTA) Systèmes de contrôle aux frontières | – | – | – | – | – | – | A | G |
+| **DD Poursuites pénales** |  |  |  |  |  |  |  |  |
+| Collaborateurs Enquête préliminaire et Antifraude douanière | G | G | – | G | G | – | A | G |
+| **DD Analyse des données et des risques** |  |  |  |  |  |  |  |  |
+| C Domaine de direction | G | G | – | G | G | – | A | G |
+| Division Analyse des risques et statistique (C et collaborateurs) | G | G | – | G | G | G | A | G |
+| Division Information et situation (C et collaborateurs) | G | G | – | G | G | G | A | G |
+| Section Réseau d’informations (C et collaborateurs) | G | G | – | G | G | G | A | G |
+| **DD Opérations** |  |  |  |  |  |  |  |  |
+| Centrales d’engagement (C et collaborateurs) | G | G | – | G | G | – | A | G |
+| Bureaux de liaison et CCPD (C et collaborateurs) | G | G | – | G | G | – | A | G |
 
 | *Légende:* |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|
@@ -1344,4 +1352,3 @@ Annexe 2
 [^84]: RS 120.73
 [^85]: Nouvelle teneur selon l’annexe ch. 17 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
 [^86]: [RO 2002 96; 2006 941; 2007 6707]
-[^87]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
