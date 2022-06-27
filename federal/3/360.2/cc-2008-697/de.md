@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Verordnung vom 15. Oktober 2008 über das Nationale Ermittlungssystem (NES-Verordnung)"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2008-697-20220601-de-xml-2.xml"
+version: "2022-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20220628/de/xml/fedlex-data-admin-ch-eli-cc-2008-697-20220628-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Informationssystem der Bundeskriminalpolizei
 
 (JANUS-Verordnung)
 
-vom 15. Oktober 2008 (Stand am 1. Juni 2022)
+vom 15. Oktober 2008 (Stand am 28. Juni 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -721,15 +721,19 @@ Anhang 2
 | UR + Stawa Kantone | P | – | G | G | – | – | – | – | – | A | G | – |
 | Überwachung Post- und Fernmeldeverkehr ÜPF (ISC-EJPD) | – | – | – | – | – | – | – | – | – | A | – | – |
 | Bundesamt für Justiz BJ, Direktionsbereich Intern. Rechtshilfe | – | – | – | – | – | – | – | – | A* | A | – | – |
-| **Bundesamt für Zoll und Grenzsicherheit****[^87]** |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kommandobereich Operationen, Kdo GWK | P | – | – | – | – | – | – | – | – | A | G | – |
-| Einsatzzentralen, Reg. Kdos GWK | P | – | – | – | – | – | – | – | – | A | G | – |
-| Planung und Einsatz, Reg Kdo GWK | P | – | – | – | – | – | – | – | – | A | G | – |
-| Verbindungsbüro/CCPD, GWK | P | – | – | – | – | – | – | – | – | A | G | – |
-| Appl.- u. Prozessverantw. Kdo GWK | P | – | – | – | – | – | – | – | – | A | G | – |
-| Zollfahndung | P | – | – | – | – | – | – | – | – | A | G | – |
-| WebredaktorIn GWK | – | – | – | – | – | – | – | – | – | A | D* | – |
-| MitarbeiterIn | – | – | – | – | – | – | – | – | – | A | G | – |
+| **Bundesamt für Zoll und Grenzsicherheit** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Fachliche Anwendungsverantwortliche (FAV) Grenzkontrollsysteme | – | – | – | – | – | – | – | – | – | A | G | – |
+| Technische Anwendungsverantwortliche (TAV) Grenzkontrollsysteme | – | – | – | – | – | – | – | – | – | A | G | – |
+| **DB Strafverfolgung** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Mitarbeitende Vorermittlung und Zollfahndung | G | G | – | G | G | – | – | – | – | A | G | – |
+| **DB Risikoanalyse** |  |  |  |  |  |  |  |  |  |  |  |  |
+| C Direktionsbereich | G | G | – | G | G | – | – | – | – | A | G | – |
+| Abteilung Risikoanalyse (C und Mitarbeitende) | G | G | – | G | G | G | – | – | – | A | G | – |
+| Abteilung Information und Lage (C und Mitarbeitende) | G | G | – | G | G | G | – | – | – | A | G | – |
+| Sektion Nachrichtennetzwerk (C und Mitarbeitende) | G | G | – | G | G | G | – | – | – | A | G | – |
+| **DB Operationen** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Einsatzzentralen (C und Mitarbeitende) | G | G | – | G | G | – | – | – | – | A | G | – |
+| Verbindungsbüros und CCPD (C und Mitarbeitende) | G | G | – | G | G | – | – | – | – | A | G | – |
 | **Bundesanwaltschaft** |  |  |  |  |  |  |  |  |  |  |  |  |
 | Abteilung Staatsschutz und Spezialtatbestände / organisierte Kriminalität | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
 | Abteilung Wirtschaftskriminalität I + II | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
@@ -1041,14 +1045,18 @@ Anhang 2
 | Überwachung Post- und Fernmeldeverkehr ÜPF (ISC-EJPD) | – | – | – | – | – | – | A | – |
 | Bundesamt für Justiz BJ, Direktionsbereich Intern. Rechtshilfe | – | – | – | – | – | – | A | – |
 | **Bundesamt für Zoll und Grenzsicherheit** |  |  |  |  |  |  |  |  |
-| Kommandobereich Operationen, Kdo GWK | P | – | – | – | – | – | A | G |
-| Einsatzzentralen, Reg. Kdos GWK | P | – | – | – | – | – | A | G |
-| Planung und Einsatz, Reg Kdo GWK | P | – | – | – | – | – | A | G |
-| Verbindungsbüro/CCPD, GWK | P | – | – | – | – | – | A | G |
-| Appl.- u. Prozessverantw. Kdo GWK | P | – | – | – | – | – | A | G |
-| Zollfahndung | P | – | – | – | – | – | A | G |
-| WebredaktorIn GWK | – | – | – | – | – | – | A | D* |
-| MitarbeiterIn | – | – | – | – | – | – | A | G |
+| Fachliche Anwendungsverantwortliche (FAV) Grenzkontrollsysteme | – | – | – | – | – | – | A | G |
+| Technische Anwendungsverantwortliche (TAV) Grenzkontrollsysteme | – | – | – | – | – | – | A | G |
+| **DB Strafverfolgung** |  |  |  |  |  |  |  |  |
+| Mitarbeitende Vorermittlung und Zollfahndung | G | G | – | G | G | – | A | G |
+| **DB Risikoanalyse** |  |  |  |  |  |  |  |  |
+| C Direktionsbereich | G | G | – | G | G | – | A | G |
+| Abteilung Risikoanalyse (C und Mitarbeitende) | G | G | – | G | G | G | A | G |
+| Abteilung Information und Lage (C und Mitarbeitende) | G | G | – | G | G | G | A | G |
+| Sektion Nachrichtennetzwerk (C und Mitarbeitende) | G | G | – | G | G | G | A | G |
+| **DB Operationen** |  |  |  |  |  |  |  |  |
+| Einsatzzentralen (C und Mitarbeitende) | G | G | – | G | G | – | A | G |
+| Verbindungsbüros und CCPD (C und Mitarbeitende) | G | G | – | G | G | – | A | G |
 
 | *Legende:* |  |  |  |  |  |
 |---|---|---|---|---|---|
@@ -1342,4 +1350,3 @@ Anhang 2
 [^84]: SR 120.73
 [^85]: Fassung gemäss Anhang Ziff. 17 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
 [^86]: [AS 2002 96; 2006 941; 2007 6707]
-[^87]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.

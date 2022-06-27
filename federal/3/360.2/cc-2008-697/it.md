@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Ordinanza del 15 ottobre 2008 sul sistema nazionale di indagine (Ordinanza SNI)"
 lang: "it"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2008-697-20220601-it-xml-2.xml"
+version: "2022-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20220628/it/xml/fedlex-data-admin-ch-eli-cc-2008-697-20220628-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema d’informazione della Polizia giudiziaria federale
 
 (Ordinanza JANUS)
 
-del 15 ottobre 2008 (Stato 1° giugno 2022)
+del 15 ottobre 2008 (Stato 28 giugno 2022) (Stato 28 giugno 2022)
 
 Il Consiglio federale svizzero,
 
@@ -721,15 +721,19 @@ Allegato 2
 | Giudice istruttore + procuratore cantonali | P | – | G | G | – | – | – | – | – | A | G | – |
 | Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni SCPT (CSI-DFGP) | – | – | – | – | – | – | – | – | – | A | – | – |
 | Ufficio federale di giustizia UFG, Ambito direzionale Assistenza giudiziaria internazionale | – | – | – | – | – | – | – | – | A* | A | – | – |
-| **Ufficio federale della dogana e della sicurezza dei confini****[^88]** |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ambito di comando Operazioni, Cdo CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
-| Centrali d’intervento, cdi reg CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
-| Pianificazione e impiego, cdi reg CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
-| Uffici di collegamento/CCPD, CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
-| Responsabili delle applicazioni e dei processi, Cdo CGCF | P | – | – | – | – | – | – | – | – | A | G | – |
-| Antifrode doganale | P | – | – | – | – | – | – | – | – | A | G | – |
-| Redattore web CGCF | – | – | – | – | – | – | – | – | – | A | D* | – |
-| Collab. | – | – | – | – | – | – | – | – | – | A | G | – |
+| **Ufficio federale della dogana e della sicurezza dei confini** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Responsabili specialistici delle applicazioni per i sistemi di controllo al confine | – | – | – | – | – | – | – | – | – | A | G | – |
+| Responsabili tecnici delle applicazioni per i sistemi di controllo al confine | – | – | – | – | – | – | – | – | – | A | G | – |
+| **Ambito direzionale Perseguimento penale** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Collab. Inchieste preliminari e Antifrode doganale | G | G | – | G | G | – | – | – | – | A | G | – |
+| **Ambito direzionale Analisi dei dati e dei rischi** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Capo ambito direzionale | G | G | – | G | G | – | – | – | – | A | G | – |
+| Divisione Analisi dei rischi (capo e collab.) | G | G | – | G | G | G | – | – | – | A | G | – |
+| Divisione Informazione e situazione (capo e collab.) | G | G | – | G | G | G | – | – | – | A | G | – |
+| Sezione Sistema di rete d’informazione (capo e collab.) | G | G | – | G | G | G | – | – | – | A | G | – |
+| **Ambito direzionale Operazioni** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Centrali d’intervento (capo e collab.) | G | G | – | G | G | – | – | – | – | A | G | – |
+| Uffici di collegamento e CCPD (capo e collab.) | G | G | – | G | G | – | – | – | – | A | G | – |
 | **Ministero pubblico della Confederazione** |  |  |  |  |  |  |  |  |  |  |  |  |
 | Divisione Protezione dello Stato, reati speciali e criminalità organizzata | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
 | Divisione Criminalità economica 1 + 2 | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
@@ -737,15 +741,13 @@ Allegato 2
 | Centro di competenze per l’assistenza giudiziaria | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
 | Centri di competenze terrorismo e Diritto penale internazionale | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
 | Sedi distaccate di Losanna, Lugano e Zurigo | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** | D** |
-
-| *Legenda:* |  |  |  |  |  |
-|---|---|---|---|---|---|
-| G (Get) | = | consultare |  |  |  |
-| A (Add) | = | consultare | registrare | modificare |  |
-| A* (Add) | = | consultare | registrare | modificare* |  |
-| D (Delete) | = | consultare | registrare | modificare | cancellare |
-| D* (Delete) | = | consultare | registrare | modificare* | cancellare* |
-| P (Registro nazionale di polizia) | = | consultare tramite Registro nazionale di polizia, accesso limitato alla categoria Persone PV |  |  |  |
+| *Legenda:* |  |  |  |  |  |  |  |  |  |  |  |  |
+| G (Get) | = | consultare |  |  |  |  |  |  |  |  |  |  |
+| A (Add) | = | consultare | registrare | modificare |  |  |  |  |  |  |  |  |
+| A* (Add) | = | consultare | registrare | modificare* |  |  |  |  |  |  |  |  |
+| D (Delete) | = | consultare | registrare | modificare | cancellare |  |  |  |  |  |  |  |
+| D* (Delete) | = | consultare | registrare | modificare* | cancellare* |  |  |  |  |  |  |  |
+| P (Registro nazionale di polizia) | = | consultare tramite Registro nazionale di polizia, accesso limitato alla categoria Persone PV |  |  |  |  |  |  |  |  |  |  |
 
 * = soltanto i dati registrati dalla stessa unità organizzativa
 
@@ -1041,14 +1043,18 @@ Allegato 2
 | Sorveglianza della corrispondenza postale e del traffico delle <br>telecomunicazioni SCPT (CSI-DFGP) | – | – | – | – | – | – | A | – |
 | Ufficio federale di giustizia UFG, Ambito direzionale Assistenza giudiziaria internazionale | – | – | – | – | – | – | A | – |
 | **Ufficio federale della dogana e della sicurezza dei confini** |  |  |  |  |  |  |  |  |
-| Ambito di comando Operazioni, Cdo CGCF | P | – | – | – | – | – | A | G |
-| Centrali d’intervento, cdi reg CGCF | P | – | – | – | – | – | A | G |
-| Pianificazione e impiego, cdi reg CGCF | P | – | – | – | – | – | A | G |
-| Uffici di collegamento/CCPD, CGCF | P | – | – | – | – | – | A | G |
-| Responsabili delle applicazioni e dei processi, Cdo CGCF | P | – | – | – | – | – | A | G |
-| Antifrode doganale | P | – | – | – | – | – | A | G |
-| Redattore web CGCF | – | – | – | – | – | – | A | D* |
-| Collab. | – | – | – | – | – | – | A | G |
+| Responsabili specialistici delle applicazioni per i sistemi di controllo al confine | – | – | – | – | – | – | A | G |
+| Responsabili tecnici delle applicazioni per i sistemi di controllo al confine | – | – | – | – | – | – | A | G |
+| **Ambito direzionale Perseguimento penale** |  |  |  |  |  |  |  |  |
+| Collab. Inchieste preliminari e Antifrode doganale | G | G | – | G | G | – | A | G |
+| **Ambito direzionale Analisi dei dati e dei rischi** |  |  |  |  |  |  |  |  |
+| Capo ambito direzionale | G | G | – | G | G | – | A | G |
+| Divisione Analisi dei rischi (capo e collab.) | G | G | – | G | G | G | A | G |
+| Divisione Informazione e situazione (capo e collab.) | G | G | – | G | G | G | A | G |
+| Sezione Sistema di rete d’informazione (capo e collab.) | G | G | – | G | G | G | A | G |
+| **Ambito direzionale Operazioni** |  |  |  |  |  |  |  |  |
+| Centrali d’intervento (capo e collab.) | G | G | – | G | G | – | A | G |
+| Uffici di collegamento e CCPD (capo e collab.) | G | G | – | G | G | – | A | G |
 
 | *Legenda:* |  |  |  |  |  |
 |---|---|---|---|---|---|
@@ -1343,4 +1349,3 @@ Allegato 2
 [^85]: RS 120.73
 [^86]: Nuovo testo giusta l’all. n. 17 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
 [^87]: [RU 2002 96, 2006 941, 2007 6707]
-[^88]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
