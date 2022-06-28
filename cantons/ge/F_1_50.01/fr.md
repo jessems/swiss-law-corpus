@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.01"
 title: "Règlement sur l'organisation des établissements et le statut du personnel pénitentiaires"
 lang: "fr"
-version: "2021-05-05"
-source: "https://www.lexfind.ch/tolv/218521/fr"
+version: "2022-06-29"
+source: "https://www.lexfind.ch/tolv/219285/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31492"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut d
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 5 mai 2021
+Dernières modifications au 29 juin 2022
 
 Règlement sur l'organisation des
 établissements et le statut du
@@ -72,11 +72,12 @@ n’est composé ni d’agents de détention, ni du directeur de l’établissem
 Source SILGENEVE PUBLIC, 1
 
 rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
+2 Le
+
 personnel actif dans les établissements, mais non rattaché à ceux-ci, n’est pas visé par le présent
 règlement.
 3 Le personnel administratif respecte les directives de sécurité déterminées par la direction de l'établissement
 et les obligations y afférentes.
-2 Le
 
 Chapitre II
 
@@ -171,6 +172,8 @@ Communication interne
 5 Les établissements sont responsables d'entreprendre les actions nécessaires de communication interne à
 leur entité. La direction générale vérifie que chaque membre du personnel pénitentiaire ait accès aux
 communications internes.
+Art. 12
+
 Protection des données personnelles et droits d’accès informatiques
 Protection des données personnelles
 1 La direction générale et les établissements veillent au respect des principes généraux de protection des
@@ -181,8 +184,6 @@ personnelles, en adéquation avec les tâches exercées par les membres du perso
 Droits d’accès informatiques
 3 La direction générale définit, en collaboration avec les établissements, les règles en matière de droit d’accès
 du personnel pénitentiaire aux applications et aux services informatiques.
-Art. 12
-
 Art. 13
 Publication de statistiques ou d’indicateurs
 Toute publication ou diffusion de données statistiques ou d'indicateurs à destination d'une entité externe à
@@ -213,6 +214,8 @@ rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut d
 2 Il soumet sa proposition à la direction générale, accompagnée d’un organigramme et de tout autre document
 
 définissant l’organisation de l’établissement, pour validation.
+Art. 17
+
 Compétences de la direction de l’établissement
 Compétences du directeur de l’établissement
 1 Le directeur de l’établissement est chargé de la direction et de l'administration de l’établissement,
@@ -229,8 +232,6 @@ e) requiert, en cas d’événement grave, l’assistance de la police et des se
 Compétences du suppléant du directeur de l’établissement
 3 Le suppléant du directeur de l’établissement assiste ce dernier dans toutes les tâches qui lui incombent et le
 remplace en cas d’absence ou à sa demande.
-Art. 17
-
 Art. 18
 Composition et tâches du conseil de direction de l’établissement
 1 Tout établissement se dote d’un conseil de direction adapté à sa taille, dont la composition est déterminée par
@@ -727,13 +728,11 @@ congé maternité.
 Art. 54
 
 Indemnité pour utilisation du téléphone portable privé
-
 Source SILGENEVE PUBLIC, 11
 
 rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
-1 Les membres du personnel pénitentiaire qui sont astreints au service de piquet reçoivent à cette fin
+1 Les membres du personnel pénitentiaire qui sont astreints au service de piquet reçoivent à cette fin une
 
-une
 indemnité pour l’utilisation de leur téléphone portable privé, dont le montant est déterminé par le Conseil d'Etat.
 2 La liste des bénéficiaires de cette indemnité est approuvée par la direction générale. La liste est revue au
 minimum une fois par année civile.
@@ -904,6 +903,11 @@ s’applique pas aux heures supplémentaires cumulées avant l’entrée en vigu
 réception du décompte établi par la CP et de la simulation effectuée par la CPEG à cet effet, mais au plus tard
 1 an après l'entrée en vigueur du présent règlement. En l’absence de choix dans ce délai, le changement de
 caisse n’est plus possible.
+Modification du 22 juin 2022
+9 Les membres du personnel pénitentiaire affiliés à la Caisse de prévoyance de l’Etat de Genève (CPEG) qui
+souhaitent s’affilier à la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires
+(CP) doivent faire valoir leur choix au sens de l’article 36, alinéa 9, de la loi jusqu'au 30 juin 2022. En l’absence
+de choix dans ce délai, le changement de caisse n’est plus possible. (6)
 
 RSG
 
@@ -920,6 +924,7 @@ Modifications :
 n.t. : 30, 51, 56 (note), 56/1;
 a. : 57, 58/4 (d. : 58/5 >> 58/4)
 5. n. : 27A, 27B; n.t. : 19/1, 50
+6. n. : 67/9
 
 Date
 d'adoption
@@ -942,7 +947,9 @@ vigueur
 24.07.2019
 
 28.04.2021
+22.06.2022
 
 05.05.2021
+29.06.2022
 
 Source SILGENEVE PUBLIC, 14
