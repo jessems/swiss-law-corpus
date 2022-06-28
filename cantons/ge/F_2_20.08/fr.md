@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "F 2 20.08"
 title: "Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la perception de diverses taxes, par l'office cantonal de la population et des migrations et les communes"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218542/fr"
+version: "2022-06-29"
+source: "https://www.lexfind.ch/tolv/219286/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30871"
 format: "pdf"
 ---
 
-rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ...
+rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 29 juin 2022
 
 Règlement relatif à la délivrance
 de renseignements et de
@@ -73,9 +73,10 @@ l’adresse du travailleur frontalier.(26)
 Art. 4(23)
 
 Communication de données personnelles au bailleur et sous-bailleur
+
 Source SILGENEVE PUBLIC, 1
 
-rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ...
+rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la ...
 1 L'office est autorisé à fournir au bailleur, contre paiement d'une taxe et sur présentation du contrat de bail,
 
 l'adresse et l'état civil du locataire, ainsi que les nom, prénom et adresse de son conjoint ou de son partenaire
@@ -110,9 +111,10 @@ adresse est justifiée.
 
 Chapitre III
 
-(23)
+(32)
 
-Liste de données personnelles
+Liste de données personnelles et accès au registre cantonal des
+habitants
 
 Art. 8(23) Communication de listes de données personnelles et d'autres renseignements
 1 L'office est autorisé à transmettre aux services de l'Etat, de la Confédération, des autres cantons, aux
@@ -134,12 +136,25 @@ campagne de votation ou d'élection.
 Art. 9A(27) Liste des personnes décédées
 1 L'office est autorisé à transmettre à la Chambre des notaires de Genève des listes de données personnelles
 contenant des informations sur le nom, le prénom, la date et le lieu de naissance, l'état civil, le sexe, le canton
-d'origine (Suisses) ou la nationalité (étrangers), l'adresse, la date et le lieu de décès, nécessaires à
-l'accomplissement des tâches légales des notaires.
 Source SILGENEVE PUBLIC, 2
 
-rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ...
+rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la ...
+d'origine (Suisses) ou la nationalité (étrangers), l'adresse, la date et le lieu de décès, nécessaires à
+l'accomplissement des tâches légales des notaires.
 2 Ces données sont à l'usage exclusif des notaires et leur divulgation à des tiers est interdite.
+Art. 9B(32) Accès au registre cantonal des habitants pour les notaires exerçant dans le canton de
+Genève
+1 Pour faciliter l'accomplissement de ses tâches légales, le notaire accède aux données suivantes du registre
+cantonal des habitants : nom, nom de célibataire, prénom usuel, date et lieu de naissance, sexe ainsi que les
+données figurant sous les onglets filiation, situation familiale, enfants, liste des noms, alias, nationalité, adresses
+et livret.
+2 L'office conclut une convention avec chaque notaire souhaitant disposer d'un tel accès. Celle-ci comporte
+notamment les conditions d'octroi de l'accès, notamment sa finalité, l'interdiction d'utiliser les données
+consultées à d'autres fins que celles de l'accomplissement des tâches du notaire, l'engagement du notaire à
+demander la levée de son secret professionnel à la commission de surveillance des notaires en cas de
+contrôles, les sanctions envisageables et le coût.
+3 L'office et le secrétariat général du département chargé de la surveillance des notaires peuvent effectuer des
+contrôles afin de vérifier si la consultation des données par le notaire est justifiée au regard des dossiers traités.
 
 Chapitre IV
 
@@ -170,14 +185,12 @@ b) rappel par courrier recommandé
 60 fr.
 c) enquête
 100 fr.
-4 Pour un changement d'adresse annoncé tardivement,
-100 fr.(30)
-il est perçu une taxe de :
 Art. 12(26) Taxes pour communication de données personnelles
 1 La communication de données personnelles au sens des articles 3, alinéa 1, et 4 (par personne trouvée ou
 non) est soumise à une taxe de 20 francs.
 2 La communication de données personnelles excédant le cadre fixé aux articles 3, alinéa 1, et 4 est soumise
 à une taxe de 30 francs.
+3 Les informations obtenues sur la base de l'article 9B sont facturées 20 francs par consultation.(32)
 Art. 13(23) Taxe pour délivrance d'une attestation
 1 La délivrance d'une attestation est soumise à une taxe de 25 francs.
 2 La délivrance d'une attestation relative à une personne à la charge de l'Hospice général est gratuite.
@@ -185,28 +198,30 @@ Art. 14(23) Taxes pour les Confédérés
 L'autorité communale du lieu de résidence ou l'office sont autorisés à percevoir les taxes suivantes pour :
 a) la délivrance d'un certificat de domicile (la taxe n'est
 pas perçue lors d'une naissance ou d'un changement
-50 fr.
 d'adresse)
+50 fr.
+Source SILGENEVE PUBLIC, 3
+
+rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la ...
 b) la délivrance d'un certificat de séjour ou professionnel
 (la taxe n'est pas perçue lors d'une naissance ou d'un
-50 fr.
 changement d'adresse)
 c) une déclaration destinée à légitimer le séjour hors du
 canton (déclaration de domicile)
-25 fr.
 d) l'établissement d'un duplicata des certificats
 mentionnés
 aux lettres a et b
+
 50 fr.
+25 fr.
+
+50 fr.
+
 Art. 15(23) Taxes pour les étrangers prévues par le droit fédéral
 1 L'office perçoit les taxes cantonales suivantes conformément à l'ordonnance fédérale pour :
 a) l’autorisation habilitant à délivrer un visa ou pour
-l’assurance d’une autorisation
 95 fr.
-
-Source SILGENEVE PUBLIC, 3
-
-rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ...
+l’assurance d’une autorisation
 b) l’autorisation de séjour de courte durée, l’autorisation
 de séjour, ou pour de l'autorisation frontalière, ou son
 renouvellement
@@ -215,41 +230,41 @@ c) l’autorisation de prise d’emploi
 95 fr.
 d) la prolongation de l'autorisation de séjour de courte
 durée, de l'autorisation de séjour ou de l'autorisation
-frontalière
 75 fr.
+frontalière
 e) l'autorisation d'établissement
 95 fr.
 f) la prolongation de la validité du livret pour étrangers
-65 fr.
 établis
+65 fr.
 g) la prolongation du délai pendant lequel l'autorisation
 d'établissement d'un étranger séjournant hors de
-Suisse demeure valable
 65 fr.
+Suisse demeure valable
 h) l'examen de toute modification ou le remplacement
-(duplicata) d'un titre de séjour
 40 fr.
+(duplicata) d'un titre de séjour
 i) tout changement dans le système d'information
 central sur la migration (SYMIC) qui n'implique pas de
 remplacement du titre de séjour, excepté les
-changements d'adresse
 30 fr.(30)
+changements d'adresse
 j) la prolongation de l'admission provisoire
 40 fr.(30)
 k) les confirmations d'annonce des travailleurs
 25 fr.(30)
 2 Les tarifs des émoluments liés à l'établissement et à la production de titres de séjour s'élèvent à :
 a) pour l'établissement, le remplacement et toute autre
-modification d'un titre de séjour biométrique
 22 fr.
+modification d'un titre de séjour biométrique
 b) pour l'établissement, le remplacement et toute autre
 modification d'un titre de séjour non biométrique,
-excepté pour les changements d'adresse
 10 fr.(30)
+excepté pour les changements d'adresse
 3 Les tarifs des émoluments liés au relevé et à la saisie des données pour les titres de séjour s'élèvent à :
 a) pour le relevé et la saisie des données biométriques
-nécessaires au titre de séjour biométrique
 20 fr.
+nécessaires au titre de séjour biométrique
 b) pour le relevé et la saisie de la photographie et de la
 signature destinées au titre de séjour non biométrique 15 fr.(30)
 4 Les ressortissants d’un Etat partie à l’accord entre la Confédération suisse, d’une part, et la Communauté
@@ -264,7 +279,11 @@ b.(26)
 une durée supérieure à 90 jours ouvrables sur une année civile par une entreprise établie dans un Etat membre
 de l’AELE ou un Etat partie à l’ALCP produit une assurance d’autorisation (al. 1, lettre a), il n’est pas prélevé
 d’émolument supplémentaire.(26)
+Source SILGENEVE PUBLIC, 4
+
+rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la ...
 6 Les personnes célibataires de moins de 18 ans bénéficient d'une réduction de 50% pour les prestations visées
+
 à l'alinéa 1, lettres a à j. Il n'est pas perçu de taxe pour une naissance. (30)
 7 S'ils sont célibataires, et s'ils ont moins de 18 ans, les ressortissants d'un Etat partie à l'ALCP ou d'un Etat
 membre de l'AELE, ainsi que les travailleurs détachés pour une durée supérieure à 90 jours ouvrables sur une
@@ -277,9 +296,6 @@ ressortissant d’un Etat partie à l’ALCP ou d’un Etat membre de l’AELE, 
 sens de l’annexe I, article 4, de l’ALCP ou de l’annexe K, appendice 1, article 4, de la convention instituant
 l’Association européenne de libre-échange, du 4 janvier 1960, paient un émolument de 65 francs au maximum
 pour l’ensemble des prestations liées, d’une part, à la procédure d’autorisation en vertu de l’alinéa 1, lettres a
-Source SILGENEVE PUBLIC, 4
-
-rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ...
 à g, et, d’autre part, à l’établissement et à la production du titre de séjour visés à l’alinéa 2, lettre a, et à l’alinéa
 3.(26)
 9 Les ressortissants d’un Etat qui n’est ni partie à l’ALCP ni membre de l’AELE, membres de la famille d’un
@@ -331,12 +347,16 @@ b) de 10% dès 25 000 administrés;
 c) de 15% dès 50 000 administrés.(26)
 Réduction pour services publics
 4 Les services des autres cantons, de la Confédération, les communes et les établissements de droit public
-bénéficient d’une réduction de 50% sur les taxes prévues par le présent règlement.(26)
+bénéficient d’une réduction de 50% sur les taxes prévues par le présent règlement. (26)
 Gratuité
 5 La communication de listes d'adresses à la Fédération suisse des parlements des jeunes et aux communes
-genevoises, dans le cadre du programme easyvote, est effectuée à titre gratuit.(30)
+genevoises, dans le cadre du programme easyvote, est effectuée à titre gratuit. (30)
 Autres réductions
+Source SILGENEVE PUBLIC, 5
+
+rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la ...
 6 Est réservée la communication de listes de données personnelles dont les taxes ou la gratuité sont prévues
+
 par une loi, un règlement, une convention spéciale ou des directives du département de la sécurité, de la
 population et de la santé(31).
 7 Les réductions ne sont pas cumulables. Elles ne s’appliquent pas aux taxes perçues en vertu de l’article 19,
@@ -346,11 +366,6 @@ Les tarifs sont les suivants pour :
 a) tarif de base :
 1° listes jusqu’à 500 administrés et par tranche de
 500
-
-500 fr.
-Source SILGENEVE PUBLIC, 5
-
-rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ...
 2° listes en application de l’article 9, dans les 3
 mois précédant une opération électorale
 3° listes en application de l'article 9A
@@ -363,6 +378,7 @@ Chapitre V
 
 (23)
 
+500 fr.
 100 fr.(26)
 50 fr.(27)
 
@@ -408,16 +424,6 @@ Modifications :
 12. n.t. : intitulé du règlement, 1/1-3, 1/5, 2,
 3/l, 4/a, 5/1 phr. 1, 6/1
 13. n.t. : 4/d, 7
-14. n.t. : 5, 7
-15. n.t. : 5, 6/1; a. : 7/a, 7/f
-16. n.t. : 1/3
-17. n.t. : rectification selon 7C/1, B 2 05 (1)
-18. n.t. : 4, 5, 6
-19. n.t. : 1°cons., 2°cons., 1/4, 6, 7/b, 7A;
-a. : 7/c
-20. n. : (d. : 4/3 >> 4/4) 4/3, 6/1n;
-n.t. : intitulé du règlement, 1, 2, 3, 4/1
-phr. 1, 4/1a, 4/1b, 4/2, 5, 6/1 phr. 1, 6/1c
 
 Date
 d'adoption
@@ -458,28 +464,21 @@ vigueur
 11.05.1995
 
 17.01.1996
-20.08.2002
-11.12.2002
-26.05.2004
-28.02.2006
-13.12.2006
-06.02.2008
 
 25.01.1996
-01.06.2002
-01.01.2003
-03.06.2004
-28.02.2006
-01.01.2007
-14.02.2008
-
-18.08.2009
-
-27.08.2009
-
 Source SILGENEVE PUBLIC, 6
 
-rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ...
+rsGE F 2 20.08: Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la ...
+14. n.t. : 5, 7
+15. n.t. : 5, 6/1; a. : 7/a, 7/f
+16. n.t. : 1/3
+17. n.t. : rectification selon 7C/1, B 2 05 (1)
+18. n.t. : 4, 5, 6
+19. n.t. : 1°cons., 2°cons., 1/4, 6, 7/b, 7A;
+a. : 7/c
+20. n. : (d. : 4/3 >> 4/4) 4/3, 6/1n;
+n.t. : intitulé du règlement, 1, 2, 3, 4/1
+phr. 1, 4/1a, 4/1b, 4/2, 5, 6/1 phr. 1, 6/1c
 21. n.t. : rectification selon 7C/1, B 2 05 (1/5)
 22. n. : 6/1d, 6/4, 6/5, 6/6, 6/7, 6/8, 6/9, 7/a;
 n.t. : 6/1h, 6/1k, 6/2, 6/3;
@@ -512,6 +511,25 @@ a. : 15/1j (d. : 15/1k-l >> 15/1j-k), 15/11,
 19/b 1° (d. : 19/b 2°-3° >> 19/b 1°-2°)
 31. n.t. : rectification selon 7C/1, B 2 05
 (18/6)
+32. n. : 9B, 12/3; n.t. : chap. III; a. : 11/4
+
+20.08.2002
+11.12.2002
+26.05.2004
+28.02.2006
+13.12.2006
+06.02.2008
+
+01.06.2002
+01.01.2003
+03.06.2004
+28.02.2006
+01.01.2007
+14.02.2008
+
+18.08.2009
+
+27.08.2009
 
 18.05.2010
 19.01.2011
@@ -552,5 +570,9 @@ a. : 15/1j (d. : 15/1k-l >> 15/1j-k), 15/11,
 31.08.2021
 
 31.08.2021
+
+22.06.2022
+
+29.06.2022
 
 Source SILGENEVE PUBLIC, 7
