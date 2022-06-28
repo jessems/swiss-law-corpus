@@ -1,19 +1,19 @@
 ---
 jurisdiction: "NW"
 number: "841.111"
-title: "Jagdbetriebsvorschriften 2021"
+title: "Jagdbetriebsvorschriften 2022"
 lang: "de"
-version: "2021-06-24"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/841.111/versions/883/show_as_json"
+version: "2022-06-29"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/841.111/versions/1035/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12135"
 format: "lexwork"
 ---
 
 841.111
 
-Jagdbetriebsvorschriften 2021
+Jagdbetriebsvorschriften 2022
 
-vom 15.06.2021 (Stand 24.06.2021)
+vom 21.06.2022 (Stand 29.06.2022)
 
 Der Regierungsrat von Nidwalden,
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### § 3 2. Anmeldung
 
-<sup>1</sup> Anmeldungen zur Jagdprüfung haben bis spätestens am 31. Dezember 2021 mit dem amtlichen Formular beim Amt zu erfolgen. Ihnen ist die Bestätigung über den absolvierten Jagdlehrgang beizulegen.
+<sup>1</sup> Anmeldungen zur Jagdprüfung haben bis spätestens am 31 Dezember 2022 mit dem amtlichen Formular beim Amt zu erfolgen. Ihnen ist die Bestätigung über den absolvierten Jagdlehrgang beizulegen.
 
 <sup>2</sup> Eine Anmeldung gilt nur dann als fristgerecht eingereicht, wenn die Gebühr spätestens bei Ablauf der Anmeldefrist dem Amt überwiesen worden ist.
 
@@ -77,7 +77,7 @@ beschliesst:
 
 <sup>1</sup> Zur Beruhigung des Jagdbetriebes wird die Zahl der Hochjagdpatente beschränkt.
 
-<sup>2</sup> Im Jahr 2021 erhalten nur Gesuchstellerinnen und Gesuchsteller mit einem ungeraden Geburtsjahr das Hochjagdpatent.
+<sup>2</sup> Im Jahr 2022 erhalten nur Gesuchstellerinnen und Gesuchsteller mit einem geraden Geburtsjahr das Hochjagdpatent.
 
 ###### § 9 Patentgebühren
 
@@ -106,7 +106,6 @@ beschliesst:
 
 - 1. bei der Fahrzeughalle beim Strasseninspektorat, Kreuzstrasse 6, 6370 Stans:
   -  Bieri Fabian, Buochserstrasse 90, 6375 Beckenried;
-  -  Hermann Hans Jost, Rotzbergstrasse 20, 6362 Stansstad;
   -  Kaufmann Matthias, Riedenstrasse 13A, 6370 Oberdorf NW;
   -  May Luca, Seestrasse 4, 6375 Beckenried;
   -  Scheuber Thade, Dürrlacher, 6372 Ennetmoos;
@@ -116,17 +115,15 @@ beschliesst:
   -  Virchow Peter Florian, Am Schützengraben 16, 6374 Buochs;
 - 2. beim Stall Hostatt, Oberdorf in Beckenried:
   -  Gander Adolf, Nidertistrasse 16, 6375 Beckenried;
-- 3. beim Gemeindewerkhof, Werkhofstrasse 4 in Hergiswil:
-  -  Mathis Robert, Idyllweg 2, 6052 Hergiswil;
-- 4. beim Vorderfell 1 in Oberrickenbach:
+- 3. beim Vorderfell 1 in Oberrickenbach:
   -  Mathis Alois, Vorderfell 1, 6387 Oberrickenbach (079 426 28 41);
   -  Mathis René, Allmendstr. 13, 6387 Oberrickenbach (079 435 57 79).
 
-<sup>2</sup> Bei Abwesenheit der Wildkontrolleure bei den Kontrollstellen Oberrickenbach, Hergiswil oder Beckenried ist eine andere amtliche Kontrollstelle aufzusuchen.
+<sup>2</sup> Bei Abwesenheit der Wildkontrolleure bei den Kontrollstellen Oberrickenbach oder Beckenried ist eine andere amtliche Kontrollstelle aufzusuchen.
 
-<sup>3</sup> Auf der Hochjagd sind vom 1.–4. September nur die Kontrollstellen Stans und Oberrickenbach geöffnet. Ab dem 6. September ist nur noch die Kontrollstelle Stans geöffnet.
+<sup>3</sup> Auf der Hochjagd sind vom 1.–10. September nur die Kontrollstellen Stans und Oberrickenbach geöffnet. Ab dem 12. September ist nur noch die Kontrollstelle Stans geöffnet.
 
-<sup>4</sup> Auf der Niederjagd sind ab dem 21. Oktober nur die Kontrollstellen Stans und Oberrickenbach geöffnet. Ab dem 25. Oktober ist nur noch die Kontrollstelle Stans geöffnet.
+<sup>4</sup> Auf der Niederjagd sind ab dem 20. Oktober nur die Kontrollstellen Stans und Oberrickenbach geöffnet. Ab dem 24. Oktober ist nur noch die Kontrollstelle Stans geöffnet.
 
 ###### § 11 Kontrollzeiten
 
@@ -169,7 +166,7 @@ beschliesst:
 
 <sup>1</sup> Der Treffsicherheitsnachweis kann auf einem bewilligten Jagd-Feldschiessplatz in der Schweiz absolviert werden, wie insbesondere:
 
-- 1. Stans, Studenhütte;
+- 1. Stans, Gnappiried;
 - 2. Lungern, Brünig Indoor;
 - 3. Engelberg, Jagdschiessanlage;
 - 4. Muotathal, Selgis Shooting;
@@ -207,8 +204,8 @@ beschliesst:
   -  Fuchs:
   -  weitere jagdbare Tiere gemäss § 17:
 - 4. Schusszeiten sind wie folgt begrenzt:
-  -  Hochjagd (1. bis 20. September):
-  -  Hochjagd (21. bis 22. September):
+  -  Hochjagd (01.-20.09.
+  -  Hochjagd (21./22.09.
   -  Niederjagd (Sommerzeit):
   -  Niederjagd (Winterzeit):
   -  Winterjagd:
@@ -232,7 +229,7 @@ beschliesst:
 
 ###### § 18 Schontag
 
-<sup>1</sup> Während der Niederjagd vom 15. Oktober bis 3. November ist jeweils mittwochs Schontag mit gänzlichem Jagdverbot.
+<sup>1</sup> Während der Niederjagd vom 15. Oktober bis 4. November ist jeweils mittwochs Schontag mit gänzlichem Jagdverbot.
 
 ###### § 19 Fahrverbot
 
@@ -255,13 +252,12 @@ beschliesst:
 
 ###### § 21 Abschussregelungen 1. Rothirsch
 
-<sup>1</sup> Auf der Hoch‑, Hege- und Regulationsjagd im Wintereinstand sind 87 Stück Rothirsche zum Abschuss frei, davon 23 Stück Stiere (inklusive Spiesser) sowie 64 Stück Kahlwild (inkl. Kälber beider Geschlechter).
+<sup>1</sup> Auf der Hoch‑, Hege- und Regulationsjagd im Wintereinstand sind 83 Stück Rothirsche zum Abschuss frei, davon 23 Stück Stiere (inklusive Spiesser) sowie 60 Stück Kahlwild (inkl. Kälber beider Geschlechter).
 
 <sup>2</sup> Jagdberechtigte, denen der Abschuss von Rothirschen während der Hochjagd zusteht, haben die Jagd nach den folgenden Vorgaben auszuführen:
 
 - 1. 1.–2. September: Nur Ansitzjagd auf Hirschkuh, Kalb und Schmaltier unter Vorbehalt von Abs. 3–7;
 - 2. 3.–6. September: Nur Ansitzjagd auf Stier, Spiesser, Hirschkuh, Kalb und Schmaltier unter Vorbehalt von Abs. 3–7;
-- 3. 18.–22. September: Hirschkuh, Kalb und Schmaltier unter Vorbehalt von Abs. 3–7.
 
 <sup>3</sup> Am 1.–6. September ist nur die Ansitzjagd auf den Rothirsch gestattet. An den übrigen Tagen im September ist sowohl die Ansitz- als auch die Drückjagd gestattet.
 
@@ -271,7 +267,7 @@ beschliesst:
 
 <sup>6</sup> Ist die Jagd auf Hirsch, Spiesser, Hirschkuh, Schmaltier sowie Kalb erlaubt, darf diese uneingeschränkt ausgeübt werden, selbst wenn die Höchstzahl an diesem Tag überschritten werden könnte.
 
-<sup>7</sup> Die Justiz- und Sicherheitsdirektion entscheidet über die Durchführung einer Hege- und Regulationsjagd im Wintereinstand. Diese wird im Amtsblatt vom Mittwoch, 13. Oktober 2021 publiziert.
+<sup>7</sup> Die Justiz- und Sicherheitsdirektion entscheidet über die Durchführung einer Hege- und Regulationsjagd im Wintereinstand. Diese wird im Amtsblatt vom Mittwoch, 19. Oktober 2022 publiziert.
 
 ###### § 22 2. Gämse
 
@@ -283,7 +279,7 @@ beschliesst:
 
 <sup>4</sup> Die milchtragende, führende Gämsgeiss ist geschützt und nicht jagdbar.
 
-<sup>5</sup> Wer die Jagd auf Gämswild ausüben will, hat sich ab dem 4. September täglich vor Jagdbeginn über die Telefonnummer 041 618 44 98 (Telefonbeantworter) über das noch zur Verfügung stehende Abschusskontingent pro Kategorie (Bock, Galtgeiss und Jährlinge) zu informieren.
+<sup>5</sup> Wer die Jagd auf Gämswild ausüben will, hat sich ab dem 5. September täglich vor Jagdbeginn über die Telefonnummer 041 618 44 98 (Telefonbeantworter) über das noch zur Verfügung stehende Abschusskontingent pro Kategorie (Bock, Galtgeiss und Jährlinge) zu informieren.
 
 <sup>6</sup> Ist die Jagd auf die Gämsböcke, die Galtgeiss und die Gämsjährlinge (beider Geschlechter) erlaubt, darf diese uneingeschränkt ausgeübt werden, selbst wenn die Höchstzahl an diesem Tag überschritten werden könnte.
 
@@ -309,7 +305,7 @@ beschliesst:
 
 ###### § 25 5. Murmeltier
 
-<sup>1</sup> Im Sinne einer Hegemassnahme werden vom 1.–22. September Murmeltiere zum Abschuss frei gegeben; davon ausgenommen sind die eidgenössischen Jagdbanngebiete Huetstock und Bannalp-Walenstöcke sowie das kantonale Wildasyl Schwalmis.
+<sup>1</sup> Im Sinne einer Hegemassnahme werden vom 1.–22. September Murmeltiere zum Abschuss freigegeben; davon ausgenommen sind die eidgenössischen Jagdbanngebiete Huetstock und Bannalp-Walenstöcke sowie das kantonale Wildasyl Schwalmis.
 
 <sup>2</sup> Als Regulierungsmassnahme sind auf dem Alpwiesland der Mattalp im kantonalen Wildasyl Schwalmis Murmeltiere zum Abschuss frei gegeben.
 
@@ -334,7 +330,7 @@ beschliesst:
 
 <sup>2</sup> Kritische Abgrenzungen im Gelände sind gelb markiert.
 
-<sup>3</sup> Die Wanderwege zwischen Firnhütt / Eggeligrat und Brunniswald dürfen mit entladener Waffe begangen werden.
+<sup>3</sup> Die Wanderwege zwischen Firnhütt/Eggeligrat und Brunniswald dürfen mit entladener Waffe begangen werden.
 
 ###### § 28 Jagdgebiet Trüebsee/Jochpass
 
@@ -350,7 +346,9 @@ beschliesst:
 
 <sup>1</sup> Zur Nachsuche zugelassen sind einzig Schweisshundeführerinnen oder Schweisshundeführer, welche die Bewilligung gemäss § 33a kJSV[^7] erhalten haben.
 
-<sup>2</sup> Die Nachsuchegruppe des Patentjägervereins Nidwalden führt eine Pikettliste, auf der die zur Verfügung stehenden Schweisshundeführerinnen oder Schweisshundeführer mit Telefonnummer und den zur Verfügung stehenden Piketttagen aufgeführt sind.
+<sup>2</sup> Die Nachsuchegruppe des Patentjägervereins Nidwalden führt eine Pikettliste, auf der die zur Verfügung stehenden Schweisshundeführerinnen oder Schweisshundeführer mit Telefonnummer und den zur Verfügung stehenden Piketttagen aufgeführt sind. Sie wird dem Patent beigelegt und wird im Jafidata-App hinterlegt.
+
+<sup>3</sup> Die Schweisshundeführerinnen und Schweisshundeführer sind auch über die zentrale Telefonnummer 041 618 40 30 erreichbar.
 
 ###### § 31 Ansitzeinrichtungen
 
@@ -369,7 +367,7 @@ beschliesst:
 
 <sup>1</sup> Als Irrtumsabschuss gilt das folgende, irrtümlich erlegte Wild:
 
-- 1. auf der Hochjagd der Abschuss:
+- 1. auf der Hochjagd insbesondere der Abschuss:
   -  einer milchtragenden Hirschkuh (ohne Kalb);
   -  eines Stieres mit mehreren Enden anstelle einer Hirschkuh, eines Kalbes oder eines Schmaltieres;
   -  eines Spiessers anstelle einer Hirschkuh, eines Kalbes oder eines Schmaltieres;
@@ -377,7 +375,7 @@ beschliesst:
   -  einer milchtragenden Gämsgeiss;
   -  eines Gämskitzes;
   -  einer milchtragenden Bache;
-- 2. auf der Niederjagd der Abschuss:
+- 2. auf der Niederjagd insbesondere der Abschuss:
   -  eines Rehbocks anstelle einer Rehgeiss oder eines Rehkitzes;
   -  einer Rehgeiss anstelle eines Rehkitzes;
   -  Abschuss eines zweiten Rehbocks;
@@ -386,7 +384,7 @@ beschliesst:
   -  eines Iltis anstelle eines Marders;
   -  einer Schwimm- oder Tauchente, die gemäss § 17 nicht jagdbar ist;
   -  einer milchtragenden Bache;
-- 3. auf der Winterjagd der Abschuss:
+- 3. auf der Winterjagd insbesondere der Abschuss:
   -  eines Iltis anstelle eines Marders;
   -  eines Dachses;
   -  einer Schwimm- oder Tauchente, die gemäss § 17 nicht jagdbar ist;
@@ -447,10 +445,6 @@ beschliesst:
 
 <sup>1</sup> Widerhandlungen gegen die Bestimmungen dieser Jagdbetriebsvorschriften werden nach Art. 40 ff. kJSG[^9] bestraft.
 
-###### § 37 Inkrafttreten
-
-<sup>1</sup> Diese Jagdbetriebsvorschriften treten mit der Veröffentlichung im Amtsblatt in Kraft und gelten bis zum Inkrafttreten der Jagdbetriebsvorschriften 2022.
-
 # A1 Anhang: Jagdbanngebiete
 
 ###### § A1-1
@@ -467,19 +461,19 @@ beschliesst:
 
 [Bild]
 
-A 2021, 1190
+2022-022
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 15.06.2021 | 24.06.2021 | Erlass | Erstfassung | A 2021, 1190 |
+| 21.06.2022 | 29.06.2022 | Erlass | Erstfassung | 2022-022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 15.06.2021 | 24.06.2021 | Erstfassung | A 2021, 1190 |
+| Erlass | 21.06.2022 | 29.06.2022 | Erstfassung | 2022-022 |
 
 [^1]: NG 841.1
 [^2]: NG 841.1
