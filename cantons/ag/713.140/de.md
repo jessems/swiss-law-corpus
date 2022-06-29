@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.140"
 title: "Grossratsbeschluss über den kantonalen Richtplan"
 lang: "de"
-version: "2022-02-28"
-source: "https://www.lexfind.ch/tolv/214391/de"
+version: "2022-06-30"
+source: "https://www.lexfind.ch/tolv/219291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1544"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 713.140
 
 Grossratsbeschluss über den kantonalen Richtplan
-Vom 20. September 2011 (Stand 28. Februar 2022)
+Vom 20. September 2011 (Stand 30. Juni 2022)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 79 der Kantonsverfassung sowie § 9 Abs. 4 des Gesetzes über Raum entwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 1),
@@ -117,6 +117,7 @@ Beschluss
 24.08.2021
 24.08.2021
 09.11.2021
+26.04.2022
 
 Inkrafttreten
 27.02.2012
@@ -163,10 +164,12 @@ Inkrafttreten
 30.10.2021
 30.10.2021
 28.02.2022
+30.06.2022
 
 Element
 Anhang 01
 Anhang 01
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -255,6 +258,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2012/1-02
@@ -301,6 +305,7 @@ AGS Fundstelle
 2021/12-22
 2021/12-23
 2022/05-01
+2022/12-03
 
 3
 
@@ -310,6 +315,7 @@ AGS Fundstelle
 Element
 Anhang 01
 Anhang 01
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -400,6 +406,7 @@ Beschluss
 24.08.2021
 24.08.2021
 09.11.2021
+26.04.2022
 
 Inkrafttreten
 27.02.2012
@@ -446,11 +453,13 @@ Inkrafttreten
 30.10.2021
 30.10.2021
 28.02.2022
+30.06.2022
 
 Änderung
 eingefügt
 aufgehoben
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -538,9 +547,10 @@ AGS Fundstelle
 2021/12-22
 2021/12-23
 2022/05-01
+2022/12-03
 
 713.140
-Anhang 1) (Stand 28. Februar 2022)
+Anhang 1) (Stand 30. Juni 2022)
 
 Anpassungen des kantonalen Richtplans
 AGS 2012/1-2
@@ -588,6 +598,7 @@ AGS 2021/07-05
 AGS 2021/12-22
 AGS 2021/12-23
 AGS 2022/05-01
+AGS 2022/12-03
 
 Anhang zum Grossratsbeschluss über den kantonalen Richtplan vom 20. September 2011
 (SAR 713.140)
