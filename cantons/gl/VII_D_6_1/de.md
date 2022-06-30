@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/6/1"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/6/1/versions/1133/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/6/1/versions/2304/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6972"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den öffentlichen Verkehr
 
 (öV-Gesetz)
 
-Vom 05.05.1996 (Stand 01.01.2011)
+Vom 05.05.1996 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1996)
 
@@ -31,7 +31,7 @@ Vom 05.05.1996 (Stand 01.01.2011)
 
 ###### Art. 3 Massnahmen
 
-<sup>1</sup> Der Kanton und die Gemeinden gewährleisten zusammen mit dem Bund auf der Basis des Eisenbahngesetzes (EBG) den öffentlichen Regionalverkehr durch Abgeltung der ungedeckten Kosten des Verkehrsangebotes an die Transportunternehmungen (Art. 49 ff. EBG) und durch Finanzhilfen und Darlehen an technische Verbesserungen und Betriebsumstellungen (Art. 56, 57 und 60 EBG).
+<sup>1</sup> Der Kanton und die Gemeinden gewährleisten zusammen mit dem Bund auf der Basis des Personenbeförderungsgesetzes (PBG)[^1] den öffentlichen Regionalverkehr durch Abgeltung der ungedeckten Kosten des Verkehrsangebotes an die Transportunternehmungen (Art. 28 ff. PBG) und durch Finanzhilfen und Darlehen an technische Verbesserungen und Betriebsumstellungen. \*
 
 <sup>2</sup> Im weiteren gestaltet und fördert der Kanton zusammen mit den Gemeinden unter Vorbehalt der Bundesvorschriften den öffentlichen Verkehr durch eine aktive Verkehrspolitik sowie durch die Ausrichtung von Beiträgen.
 
@@ -39,7 +39,7 @@ Vom 05.05.1996 (Stand 01.01.2011)
 
 - a. Sicherstellung leistungsfähiger Verkehrsverbindungen im ganzen Kanton, wobei grundsätzlich ein Stundentakt vorzusehen ist;
 - b. Verbesserung der Anschlüsse von und zu den angrenzenden regionalen und übergeordneten Verkehrsnetzen, insbesondere beim Knotenbahnhof Ziegelbrücke, und rasche Erreichbarkeit ausserkantonaler zentraler Orte, insbesondere Zürich;
-- c. Gewährung möglichst gleicher Entwicklungschancen für alle Gemeinden unter Berücksichtigung volks- und betriebswirtschaftlicher Gesichtspunkte;
+- c. \* Erschliessung aller Ortschaften mit dem öffentlichen Verkehr;
 - d. Verbesserung der Nahtstellen zwischen dem öffentlichen und privaten Verkehr;
 - e. Schaffung finanzieller und anderer Anreize zur vermehrten Benützung der öffentlichen Verkehrsmittel.
 
@@ -139,14 +139,20 @@ SBE VI/3 244
 | 03.05.2009 | 01.01.2011 | Art. 9 Abs. 2 | geändert | SBE XI/3 210 |
 | 03.05.2009 | 01.01.2011 | Art. 9 Abs. 3 | aufgehoben | SBE XI/3 210 |
 | 02.05.2010 | 01.01.2011 | Art. 7 Abs. 2 | geändert | SBE XI/5 340 |
+| 05.09.2021 | 01.07.2022 | Art. 3 Abs. 1 | geändert | SBE 2022 23 |
+| 05.09.2021 | 01.07.2022 | Art. 3 Abs. 3, c. | geändert | SBE 2022 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.05.1996 | 01.01.1997 | Erstfassung | SBE VI/3 244 |
+| Art. 3 Abs. 1 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 23 |
+| Art. 3 Abs. 3, c. | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 23 |
 | Art. 7 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 340 |
 | Art. 8 | 03.05.2009 | 01.01.2011 | totalrevidiert | SBE XI/3 210 |
 | Art. 9 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 330 |
 | Art. 9 Abs. 2 | 03.05.2009 | 01.01.2011 | geändert | SBE XI/3 210 |
 | Art. 9 Abs. 3 | 03.05.2009 | 01.01.2011 | aufgehoben | SBE XI/3 210 |
+
+[^1]: SR 745.1
