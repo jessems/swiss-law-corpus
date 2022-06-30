@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/883"
 title: "Ordinanza del 30 novembre 2012 sulla liquidità delle banche e delle società di intermediazione mobiliare (Ordinanza sulla liquidità, OLiq)"
 short: "OLiq"
 lang: "it"
-version: "2022-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20220621/it/xml/fedlex-data-admin-ch-eli-cc-2012-883-20220621-it-xml-2.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2012-883-20220701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla liquidità delle banche e delle società di intermediazione m
 
 (Ordinanza sulla liquidità, OLiq)**<sup>[^1]</sup>**
 
-del 30 novembre 2012 (Stato 21 giugno 2022) (Stato 21 giugno 2022)
+del 30 novembre 2012 (Stato 1° luglio 2022) (Stato 1° luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -274,19 +274,21 @@ Gli attivi delle categorie 1 e 2 che rappresentano titoli, prestiti o titoli di 
 
 <sup>7</sup> Gli attivi possono essere conteggiati come HQLA per 30 giorni a partire dal momento in cui non sono più considerati tali.
 
+<sup>8</sup> Non sono computate nel volume di HQLA della banca le HQLA che una succursale o un’unità consolidata detiene per soddisfare le esigenze locali in materia di liquidità e che superano il contributo di tale succursale o unità al deflusso netto di fondi della banca secondo l’articolo 16.[^28]
+
 ###### Art. 15d HQLA: Altri requisiti
 
 La FINMA definisce:
 
 - a. le caratteristiche delle HQLA da considerare determinanti affinché sia possibile acquisire liquidità in modo affidabile nell’orizzonte temporale di 30 giorni anche conformemente allo scenario di stress;
 - b. i requisiti operativi che la gestione delle HQLA deve adempiere affinché sia possibile acquisire liquidità in modo affidabile nell’orizzonte temporale di 30 giorni anche conformemente allo scenario di stress;
-- c.[^28] le modalità per un’adeguata diversificazione delle HQLA.
+- c.[^29] le modalità per un’adeguata diversificazione delle HQLA.
 
 ###### Art. 15e HQLA: Pareggio
 
 <sup>1</sup> Le operazioni di finanziamento garantite vengono pareggiate se comprendono lo scambio di HQLA e scadono entro 30 giorni di calendario.
 
-<sup>2</sup> Sono considerate operazioni di finanziamento garantite i collateral swap e i finanziamenti di titoli come le operazioni di pronti contro termine, le operazioni di prestito di titoli e i crediti garantiti da titoli.[^29]
+<sup>2</sup> Sono considerate operazioni di finanziamento garantite i collateral swap e i finanziamenti di titoli come le operazioni di pronti contro termine, le operazioni di prestito di titoli e i crediti garantiti da titoli.[^30]
 
 <sup>3</sup> Le operazioni della BNS che diminuiscono la liquidità vengono pareggiate indipendentemente dal tipo di garanzia se scadono entro 30 giorni di calendario. Le operazioni della BNS che aumentano la liquidità vengono pareggiate solo se sono garantite da HQLA e scadono entro 30 giorni di calendario.
 
@@ -294,13 +296,13 @@ La FINMA definisce:
 
 <sup>5</sup> Per le operazioni effettuate con la BNS che prevedono contrattualmente la possibilità di disdetta, il termine di disdetta è determinante per calcolare la durata residua.
 
-<sup>6</sup> La FINMA emana disposizioni tecniche di esecuzione per le operazioni di finanziamento garantite effettuate nelle valute estere nelle quali la banca non possiede alcun conto presso la corrispondente banca centrale estera.[^30]
+<sup>6</sup> La FINMA emana disposizioni tecniche di esecuzione per le operazioni di finanziamento garantite effettuate nelle valute estere nelle quali la banca non possiede alcun conto presso la corrispondente banca centrale estera.[^31]
 
 ###### Art. 16 Deflusso netto di fondi
 
 <sup>1</sup> Il deflusso netto di fondi è calcolato sottraendo gli afflussi complessivi prospettati nell’orizzonte temporale di 30 giorni conformemente allo scenario di stress dai deflussi complessivi prospettati per lo stesso periodo.
 
-<sup>2</sup> Nel computo gli afflussi di fondi prospettati possono essere presi in considerazione per un importo massimo pari al 75 per cento dei deflussi di fondi prospettati. Su richiesta, la FINMA può esentare le società di intermediazione mobiliare senza conto presso la Banca centrale da questa limitazione.[^31]
+<sup>2</sup> Nel computo gli afflussi di fondi prospettati possono essere presi in considerazione per un importo massimo pari al 75 per cento dei deflussi di fondi prospettati. Su richiesta, la FINMA può esentare le società di intermediazione mobiliare senza conto presso la Banca centrale da questa limitazione.[^32]
 
 <sup>3</sup> I deflussi di fondi sono calcolati ponderando le posizioni di bilancio e fuori bilancio conformemente alla rispettiva categoria di deflusso con i tassi di deflusso determinanti ai sensi dell’allegato 2.
 
@@ -358,9 +360,9 @@ La FINMA disciplina:
 
 <sup>5</sup> La FINMA può esigere dalle banche che non raggiungono il grado di adempimento richiesto di fornire nel corso del mese informazioni a scadenze ravvicinate riguardanti il requisito LCR; può inoltre richiedere ulteriori informazioni inerenti alla liquidità, adeguate alla durata e all’entità del mancato raggiungimento del requisito LCR.
 
-###### Art. 17c[^32] Documentazione sulla liquidità
+###### Art. 17c[^33] Documentazione sulla liquidità
 
-<sup>1</sup> La FINMA stabilisce la forma e il contenuto dei formulari per comprovare l’adempimento del requisito LCR (documentazione sulla liquidità). Può prevedere agevolazioni per banche delle categorie 4 e 5 secondo l’allegato 3 OBCR[^33].
+<sup>1</sup> La FINMA stabilisce la forma e il contenuto dei formulari per comprovare l’adempimento del requisito LCR (documentazione sulla liquidità). Può prevedere agevolazioni per banche delle categorie 4 e 5 secondo l’allegato 3 OBCR[^34].
 
 <sup>2</sup> Ai fini della valutazione delle posizioni menzionate nella documentazione sulla liquidità, le banche si fondano sulla chiusura allestita conformemente alle prescrizioni contabili.
 
@@ -383,7 +385,7 @@ Per i deflussi e gli afflussi di fondi tra una società madre e le filiali dello
 
 ###### Art. 17e Pubblicazione
 
-<sup>1</sup> Le banche informano regolarmente e in modo adeguato il pubblico in merito alla loro liquidità e al loro requisito LCR.[^34]
+<sup>1</sup> Le banche informano regolarmente e in modo adeguato il pubblico in merito alla loro liquidità e al loro requisito LCR.[^35]
 
 <sup>2</sup> Le banche di rilevanza sistemica sono tenute a indicare il requisito LCR sotto forma di media giornaliera degli ultimi 90 giorni. Se sussiste solo un obbligo di pubblicazione semestrale, vanno utilizzati i dati giornalieri degli ultimi 180 giorni.
 
@@ -391,22 +393,22 @@ Per i deflussi e gli afflussi di fondi tra una società madre e le filiali dello
 
 <sup>4</sup> La FINMA disciplina i particolari della pubblicazione. In particolare definisce quali informazioni supplementari e rilevanti per il requisito LCR vanno pubblicate.
 
-## Sezione 2a: Esigenze quantitative: quota di finanziamento[^35]
+## Sezione 2a: Esigenze quantitative: quota di finanziamento[^36]
 
-###### Art. 17f[^36] Quota di finanziamento
+###### Art. 17f[^37] Quota di finanziamento
 
 <sup>1</sup> La quota di finanziamento (*Net Stable Funding Ratio*, NSFR) consente di garantire in modo costante il finanziamento stabile di una banca su un orizzonte temporale di un anno.
 
 <sup>2</sup> Il finanziamento è stabile se gli attivi e le posizioni fuori bilancio elencate nell’allegato 5 numeri 8, 9.1 e 9.2 sono finanziati in modo durevole e sostenibile.
 
-###### Art. 17g[^37] Calcolo dell’indicatore NSFR
+###### Art. 17g[^38] Calcolo dell’indicatore NSFR
 
 La NSFR corrisponde al quoziente fra:
 
 - a. l’ammontare di provvista stabile disponibile (*Available Stable Funding*, ASF) al numeratore;
 - b. l’ammontare di provvista stabile obbligatoria (*Required Stable Funding*, RSF) al denominatore.
 
-###### Art. 17h[^38] Adempimento del requisito NSFR
+###### Art. 17h[^39] Adempimento del requisito NSFR
 
 <sup>1</sup> La banca soddisfa il requisito NSFR quando il quoziente calcolato conformemente all’articolo 17*g* risulta almeno pari a 1.
 
@@ -425,7 +427,7 @@ Per singoli istituti appartenenti a un gruppo finanziario la FINMA può ammetter
 
 <sup>6</sup> È applicabile per analogia l’articolo 14 capoversi 3–6.
 
-###### Art. 17i[^39] Calcolo delle operazioni di finanziamento garantite
+###### Art. 17i[^40] Calcolo delle operazioni di finanziamento garantite
 
 <sup>1</sup> I titoli che la banca riceve nel quadro di operazioni di pronti contro termine attivi e collateral swap devono essere rilevati come attivi soltanto se la banca rimane proprietaria dei diritti correlati ai titoli e se si assume il rischio di mercato dei titoli.
 
@@ -436,7 +438,7 @@ Per singoli istituti appartenenti a un gruppo finanziario la FINMA può ammetter
 I crediti e gli impegni possono essere compensati tra loro soltanto se:
 
 - a. si tratta di un’operazione di finanziamento garantita effettuata con la medesima controparte; e
-- b. le condizioni di cui al paragrafo 33 (i) della normativa di Basilea sull’indice di leva finanziaria (*Leverage Ratio*)[^40] sono soddisfatte.
+- b. le condizioni di cui al paragrafo 33 (i) della normativa di Basilea sull’indice di leva finanziaria (*Leverage Ratio*)[^41] sono soddisfatte.
 
 <sup>4</sup>
 
@@ -446,19 +448,19 @@ La FINMA emana disposizioni di esecuzione per il calcolo:
 - b. di operazioni di finanziamento parzialmente garantite;
 - c. di operazioni di finanziamento garantite senza limitazione della durata.
 
-###### Art. 17j[^41] Calcolo di impegni e crediti da operazioni su derivati
+###### Art. 17j[^42] Calcolo di impegni e crediti da operazioni su derivati
 
 <sup>1</sup> Gli impegni da operazioni su derivati si calcolano in base ai valori di sostituzione negativi dei contratti in essere al prezzo di mercato.
 
 <sup>2</sup> I crediti da operazioni su derivati si calcolano in base ai valori di sostituzione positivi dei contratti in essere al prezzo di mercato.
 
-<sup>3</sup> Se sussistono accordi di compensazione tra la banca e la rispettiva controparte che soddisfano le condizioni di cui ai paragrafi 8 e 9 dell’allegato della normativa di Basilea sul *Leverage Ratio*[^42], per le operazioni su derivati contemplate da questi accordi sono determinanti i valori di sostituzione netti.
+<sup>3</sup> Se sussistono accordi di compensazione tra la banca e la rispettiva controparte che soddisfano le condizioni di cui ai paragrafi 8 e 9 dell’allegato della normativa di Basilea sul *Leverage Ratio*[^43], per le operazioni su derivati contemplate da questi accordi sono determinanti i valori di sostituzione netti.
 
 <sup>4</sup> Nel calcolo degli impegni da operazioni su derivati le garanzie depositate sotto forma di margini di variazione devono essere dedotte dall’importo del valore di sostituzione negativo a prescindere dal tipo di garanzia.
 
 <sup>5</sup> Nel calcolo dei crediti da operazioni su derivati le garanzie ricevute non possono essere dedotte dall’importo del valore di sostituzione positivo, salvo se la banca ha ricevuto garanzie da margini di variazione sotto forma di attivi della categoria 1 secondo l’articolo 15*a* e le altre condizioni di cui al paragrafo 25 della normativa di Basilea sul *Leverage Ratio* sono soddisfatte.
 
-###### Art. 17k[^43] Calcolo dell’ASF
+###### Art. 17k[^44] Calcolo dell’ASF
 
 <sup>1</sup>
 
@@ -467,9 +469,9 @@ L’importo dell’ASF si calcola:
 - a. assegnando i valori contabili degli impegni e del capitale proprio alle categorie ASF secondo l’allegato 4 e ponderandoli mediante moltiplicazione per il rispettivo fattore ASF; e
 - b. sommando i valori contabili ponderati secondo la lettera a per tutte le categorie ASF.
 
-<sup>2</sup> Il valore contabile degli strumenti di capitale proprio e degli impegni che sono fondi propri computabili secondo gli articoli 21–30 OFoP[^44] è determinato dal valore prima di applicare le correzioni secondo gli articoli 31–40 OFoP.
+<sup>2</sup> Il valore contabile degli strumenti di capitale proprio e degli impegni che sono fondi propri computabili secondo gli articoli 21–30 OFoP[^45] è determinato dal valore prima di applicare le correzioni secondo gli articoli 31–40 OFoP.
 
-###### Art. 17l[^45] Determinazione della durata residua degli strumenti di capitale proprio e degli impegni
+###### Art. 17l[^46] Determinazione della durata residua degli strumenti di capitale proprio e degli impegni
 
 <sup>1</sup> Se gli investitori o i creditori possono esercitare le opzioni di disdetta, di riacquisto anticipato o di liquidazione sugli strumenti di capitale proprio e sugli impegni, per determinare la durata residua si presuppone che le opzioni siano esercitate alla prima data possibile.
 
@@ -481,7 +483,7 @@ L’importo dell’ASF si calcola:
 
 <sup>5</sup> Se uno strumento di capitale proprio o un impegno può essere assegnato a più categorie ASF, è determinante la categoria che presenta il fattore ASF più basso.
 
-###### Art. 17m[^46] Calcolo del RSF
+###### Art. 17m[^47] Calcolo del RSF
 
 <sup>1</sup>
 
@@ -490,9 +492,9 @@ L’importo del RSF si calcola:
 - a. assegnando i valori contabili degli attivi e delle posizioni fuori bilancio alle categorie RSF secondo l’allegato 5 e ponderandoli mediante moltiplicazione per il rispettivo fattore RSF; e
 - b. sommando i valori contabili ponderati secondo la lettera *a* per tutte le categorie RSF.
 
-<sup>2</sup> Il valore contabile degli attivi e delle posizioni fuori bilancio è calcolato secondo il valore esposto nella chiusura. Le correzioni di valore devono essere prese in considerazione secondo il paragrafo 52 del metodo standard secondo Basilea II e del paragrafo 12 della normativa di Basilea sul *Leverage Ratio*[^47].
+<sup>2</sup> Il valore contabile degli attivi e delle posizioni fuori bilancio è calcolato secondo il valore esposto nella chiusura. Le correzioni di valore devono essere prese in considerazione secondo il paragrafo 52 del metodo standard secondo Basilea II e del paragrafo 12 della normativa di Basilea sul *Leverage Ratio*[^48].
 
-<sup>3</sup> Nel calcolo del valore contabile di crediti ipotecari su immobili non gravati secondo l’allegato 5 numero 5.1 devono essere dedotti tutti gli attivi costituiti in pegno quali garanzie per mutui in obbligazioni fondiarie secondo la LOF[^48].
+<sup>3</sup> Nel calcolo del valore contabile di crediti ipotecari su immobili non gravati secondo l’allegato 5 numero 5.1 devono essere dedotti tutti gli attivi costituiti in pegno quali garanzie per mutui in obbligazioni fondiarie secondo la LOF[^49].
 
 <sup>4</sup> Nel calcolo del valore contabile di crediti ipotecari gravati e della durata per i quali tali crediti sono gravati occorre partire dal valore contabile e dalla durata residua dei mutui in obbligazioni fondiarie da porre in garanzia.
 
@@ -500,7 +502,7 @@ L’importo del RSF si calcola:
 
 <sup>6</sup> Su richiesta della BNS, la FINMA può ridurre temporaneamente i fattori RSF di determinate operazioni se ciò permette di contrastare gravi difficoltà di attuazione della politica monetaria.
 
-###### Art. 17n[^49] Determinazione della durata residua degli attivi e delle posizioni fuori bilancio
+###### Art. 17n[^50] Determinazione della durata residua degli attivi e delle posizioni fuori bilancio
 
 <sup>1</sup> Per stabilire la durata residua degli attivi e delle posizioni fuori bilancio è determinante la durata fissata contrattualmente.
 
@@ -514,7 +516,7 @@ L’importo del RSF si calcola:
 
 <sup>6</sup> Se degli attivi o delle posizioni fuori bilancio sono assegnati a più categorie RSF, è determinante la categoria che presenta il fattore RSF più alto.
 
-###### Art. 17o[^50] Calcolo del giorno di riferimento
+###### Art. 17o[^51] Calcolo del giorno di riferimento
 
 <sup>1</sup> Il giorno di riferimento determinante per calcolare l’indicatore NSFR risulta dalle prescrizioni contabili determinanti per la banca.
 
@@ -522,7 +524,7 @@ L’importo del RSF si calcola:
 
 <sup>3</sup> Il fattore ASF per gli impegni che derivano dal principio del giorno di chiusura risulta dall’allegato 4 numero 6.4, il fattore RSF per i crediti che ne derivano risulta dall’allegato 5 numero 1.4.
 
-###### Art. 17p[^51] Determinazione di impegni e crediti interdipendenti
+###### Art. 17p[^52] Determinazione di impegni e crediti interdipendenti
 
 <sup>1</sup> La FINMA stabilisce gli impegni e i crediti interdipendenti ai quali è possibile applicare un fattore ASF e un fattore RSF dello 0 per cento. A tal fine tiene conto degli sviluppi internazionali.
 
@@ -535,9 +537,9 @@ L’applicazione di un fattore ASF e un fattore RSF dello 0 per cento è ammessa
 - c. l’impegno risultante dal finanziamento ricevuto corrisponde al relativo credito; e
 - d. la controparte di un credito e la controparte di un impegno differiscono.
 
-###### Art. 17q[^52] Documentazione sul finanziamento
+###### Art. 17q[^53] Documentazione sul finanziamento
 
-<sup>1</sup> La FINMA stabilisce la forma e il contenuto dei formulari per comprovare l’adempimento del requisito NSFR (documentazione sul finanziamento). Può prevedere agevolazioni per le banche delle categorie 4 e 5 secondo l’allegato 3 OBCR[^53].
+<sup>1</sup> La FINMA stabilisce la forma e il contenuto dei formulari per comprovare l’adempimento del requisito NSFR (documentazione sul finanziamento). Può prevedere agevolazioni per le banche delle categorie 4 e 5 secondo l’allegato 3 OBCR[^54].
 
 <sup>2</sup> Ai fini della valutazione delle posizioni menzionate nella documentazione sul finanziamento, le banche si fondano sulla chiusura allestita conformemente alle prescrizioni contabili.
 
@@ -547,7 +549,7 @@ L’applicazione di un fattore ASF e un fattore RSF dello 0 per cento è ammessa
 
 <sup>5</sup> La FINMA definisce speciali obblighi di notifica per le banche che si finanziano <br>in misura significativa tramite succursali all’estero conformemente all’articolo 14 capoverso 5.
 
-###### Art. 17r[^54] Finanziamenti all’interno del gruppo
+###### Art. 17r[^55] Finanziamenti all’interno del gruppo
 
 Per finanziamenti interni allo stesso gruppo finanziario, la FINMA può stabilire fattori ASF e RSF che si scostano da quelli previsti negli allegati 4 e 5, segnatamente se:
 
@@ -555,27 +557,27 @@ Per finanziamenti interni allo stesso gruppo finanziario, la FINMA può stabilir
 - b. ciò consente di compensare gli effetti negativi di finanziamenti interni allo stesso gruppo finanziario attraverso il trattamento asimmetrico di transazioni con una durata massima di sei mesi; o
 - c. si tratta di impegni eventuali all’interno del gruppo derivanti da garanzie conformemente all’allegato 5 numero 9.2.
 
-###### Art. 17s[^55] Pubblicazione
+###### Art. 17s[^56] Pubblicazione
 
 <sup>1</sup> Le banche informano regolarmente e in modo adeguato il pubblico in merito alla loro situazione di finanziamento e al loro requisito NSFR.
 
 <sup>2</sup> La FINMA disciplina i particolari della pubblicazione. Definisce segnatamente quali informazioni supplementari e rilevanti per il requisito NSFR devono essere pubblicate.
 
-## Sezione 2b:[^56] Semplificazioni per banche particolarmente liquide e ben capitalizzate delle categorie 4 e 5
+## Sezione 2b:[^57] Semplificazioni per banche particolarmente liquide e ben capitalizzate delle categorie 4 e 5
 
 ###### Art.17t
 
-Le banche delle categorie 4 e 5 secondo l’allegato 3 OBCR[^57] che in virtù dell’arti-colo 47*a* OFoP[^58] sono esonerate dall’osservanza delle disposizioni relative ai fondi propri sono anche esonerate dall’osservanza delle disposizioni sulla quota di finanziamento secondo gli articoli 17*f*–17*s*.
+Le banche delle categorie 4 e 5 secondo l’allegato 3 OBCR[^58] che in virtù dell’arti-colo 47*a* OFoP[^59] sono esonerate dall’osservanza delle disposizioni relative ai fondi propri sono anche esonerate dall’osservanza delle disposizioni sulla quota di finanziamento secondo gli articoli 17*f*–17*s*.
 
 ## Sezione 3: Esigenze quantitative per depositi privilegiati
 
-###### Art. 18[^59]
+###### Art. 18[^60]
 
 <sup>1</sup>
 
 Le banche comunicano alla FINMA, nell’ambito delle procedure generali di notifica, la somma di:
 
-- a.[^60] depositi iscritti alla chiusura dell’esercizio nelle posizioni di bilancio di cui all’allegato 1 numeri 2.3 e 2.7 OBCR[^61];
+- a.[^61] depositi iscritti alla chiusura dell’esercizio nelle posizioni di bilancio di cui all’allegato 1 numeri 2.3 e 2.7 OBCR[^62];
 - b. depositi ai sensi della lettera a, considerati privilegiati conformemente all’articolo 37*a* LBCR;
 - c. depositi ai sensi della lettera b, considerati garantiti conformemente all’articolo 37*h* LBCR.
 
@@ -585,13 +587,13 @@ Le banche comunicano alla FINMA, nell’ambito delle procedure generali di notif
 
 <sup>4</sup> La FINMA può eccezionalmente esigere che singole banche pubblichino in maniera appropriata la somma da comunicare secondo il capoverso 1 lettera c, se tale misura appare necessaria per tutelare i creditori non privilegiati.
 
-## Sezione 4:[^62] Indicatori di osservazione
+## Sezione 4:[^63] Indicatori di osservazione
 
 ###### Art. 18a
 
 Oltre alle informazioni relative agli indicatori LCR e NSFR, la FINMA può raccogliere informazioni su altri indicatori di osservazione a livello di gruppo finanziario e di singolo istituto, tenendo conto delle dimensioni nonché del genere, dell’entità, della complessità e del contenuto di rischio delle attività di una banca, purché siano necessarie all’attuazione della presente ordinanza.
 
-## Sezione 5:[^63] Compiti della società di audit
+## Sezione 5:[^64] Compiti della società di audit
 
 ###### Art. 18b
 
@@ -608,124 +610,152 @@ Conformemente alle prescrizioni previste dal sistema di verifica, la società di
 
 ## Sezione 1: In generale
 
-###### Art. 19 Scopo
+###### Art. 19[^65] Esigenze particolari in materia di liquidità
 
-<sup>1</sup> Le banche di rilevanza sistemica devono essere in grado di rispettare i propri obblighi di pagamento anche in una situazione eccezionalmente difficile.
-
-<sup>2</sup> Oltre alle esigenze applicabili a tutte le banche, esse devono soddisfare le particolari esigenze quantitative in materia di liquidità conformemente al presente capitolo.[^64]
-
-###### Art. 20 Cerchia di consolidamento
-
-Le banche di rilevanza sistemica soddisfano le esigenze a livello di gruppo finanziario e di singolo istituto comprese tutte le succursali.
-
-## Sezione 2: Esigenze quantitative
-
-###### Art. 21 Esigenze particolari in materia di liquidità
-
-<sup>1</sup> Le banche di rilevanza sistemica devono essere in grado durante almeno 30 giorni di coprire in ogni momento i deflussi di liquidità complessivi che possono essere attesi al verificarsi dello scenario di stress conformemente all’articolo 22.
-
-<sup>2</sup> In un orizzonte temporale di 7 giorni nonché di 30 giorni esse non possono presentare in alcun momento una mancanza di liquidità.
-
-###### Art. 22 Scenario di stress
-
-<sup>1</sup> Lo scenario di stress deve fondarsi contemporaneamente su un evento di crisi specifico alla banca e su un evento di crisi comune all’intero mercato.
+<sup>1</sup> Oltre alle esigenze del capitolo 3 le banche di rilevanza sistemica devono soddisfare esigenze particolari in materia di liquidità per coprire i rischi di liquidità che il requisito LCR non copre o non copre a sufficienza.
 
 <sup>2</sup>
 
-Lo scenario di stress deve basarsi sull’ipotesi che:
+Le esigenze particolari in materia di liquidità comprendono:
 
-- a. la banca perda l’accesso al finanziamento garantito e non garantito sul mercato monetario e dei capitali; e
-- b. vengano prelevate ingenti quantità di depositi.
+- a. le esigenze di base;
+- b. le esigenze aggiuntive della FINMA specifiche all’istituto.
 
-<sup>3</sup> La FINMA concretizza lo scenario di stress.
-
-###### Art. 23 Mancanza di liquidità
+###### Art. 20[^66] Perimetro di consolidamento
 
 <sup>1</sup>
 
-In un orizzonte temporale di 7 giorni si è in presenza di una mancanza di liquidità se i deflussi di liquidità di cui all’articolo 24 capoverso 2 superano l’importo delle seguenti posizioni:
+Le esigenze particolari in materia di liquidità devono essere soddisfatte a livello di gruppo finanziario, a livello di ogni singolo istituto autorizzato conformemente alla LBCR e a livello di ogni società di intermediazione mobiliare autorizzata conformemente alla LIsFi da:
 
-- a. afflussi di liquidità secondo l’articolo 24 capoverso 1;
-- b. valore che potrebbe essere conseguito tramite l’alienazione dei valori patrimoniali del cuscinetto di liquidità (art. 25);
-- c. facilitazioni esistenti nelle banche centrali fino ai limiti convenuti ancora aperti.
+- a. le unità che esercitano funzioni di rilevanza sistemica;
+- b. l’unità suprema di un gruppo finanziario, se il perimetro di consolidamento di quest’ultimo comprende un’unità di cui alla lettera a;
+- c. le unità ai vertici di importanti gruppi finanziari subordinati, se il perimetro di consolidamento di questi ultimi comprende un’unità di cui alla lettera a; e
+- d. le unità che, in virtù della loro funzione centrale e della loro dimensione relativa, sono importanti per il gruppo finanziario.
 
-<sup>2</sup> Per coprire i deflussi di liquidità in un orizzonte temporale di 30 giorni, oltre alle tre posizioni menzionate al capoverso 1, la banca può ricorrere alle facilitazioni di liquidità straordinarie della BNS fino all’importo ancora disponibile convenuto per i preparativi.
+<sup>2</sup> In singoli casi, la FINMA può escludere le unità la cui partecipazione diretta alle funzioni di rilevanza sistemica in Svizzera del gruppo finanziario non supera globalmente la quota del 5 per cento o la cui importanza per il mantenimento delle funzioni di rilevanza sistemica in Svizzera del gruppo finanziario è altrimenti esigua.
 
-###### Art. 24 Afflussi e deflussi di liquidità
+###### Art. 20a[^67] Valori patrimoniali computabili
 
-<sup>1</sup> In uno scenario di stress gli afflussi di liquidità vengono calcolati moltiplicando diverse categorie di crediti di bilancio per i rispettivi tassi di afflusso. Non devono essere calcolati come afflussi di liquidità i titoli che confluiscono nel portafoglio titoli del cuscinetto di liquidità conformemente all’articolo 25.
+<sup>1</sup>
 
-<sup>2</sup> I deflussi di liquidità vengono calcolati moltiplicando diverse categorie di impegni di bilancio o fuori bilancio per i rispettivi tassi di prelievo.
+Per soddisfare le esigenze particolari in materia di liquidità sono computabili le HQLA:
 
-<sup>3</sup> La FINMA stabilisce la classificazione dei crediti e degli impegni nonché i tassi minimi di prelievo e i tassi massimi di afflusso.
+- a. che non sono comprese nel volume di HQLA necessario a soddisfare il requisito LCR; e
+- b. di cui la banca può disporre in ogni momento su un orizzonte temporale di 90 giorni di calendario (orizzonte temporale di 90 giorni).
 
-<sup>4</sup> I tassi di prelievo e di afflusso che non vengono prescritti dalla FINMA devono essere fissati dalle banche in funzione dello scenario di stress di cui all’articolo 22.
-
-###### Art. 25 Cuscinetto di liquidità regolamentare
-
-<sup>1</sup> Le banche di rilevanza sistemica detengono un cuscinetto di liquidità costituito da titoli liquidi, non gravati, liberamente disponibili e immediatamente convertibili al verificarsi dello scenario di stress. Il cuscinetto si compone di una parte primaria e di una parte secondaria.
-
-<sup>2</sup>
-
-La parte primaria comprende:
-
-- a. titoli di debito di Stati o di banche centrali nonché della Banca dei regolamenti internazionali, del Fondo monetario internazionale o delle banche multilaterali di sviluppo, alle quali è attribuita una ponderazione di rischio dello 0 per cento conformemente alle prescrizioni sui fondi propri;
-- b. prestiti ipotecari svizzeri emessi dalla Centrale d’emissione di obbligazioni fondiarie delle banche cantonali o dalla Banca di obbligazioni fondiarie degli Istituti ipotecari svizzeri;
-- c. averi in giroconto presso le banche centrali e denaro contante.
+<sup>2</sup> Per la computabilità degli attivi delle categorie 2a e 2b valgono i limiti massimi secondo l’articolo 15*c* capoverso 1 lettere b e c. Nel singolo caso la FINMA può stabilire che tali attivi possano essere computati anche al di là di questi limiti massimi. Nella sua decisione tiene conto del conseguente rischio che questi attivi non siano alienabili immediatamente.
 
 <sup>3</sup>
 
-La parte secondaria può comprendere i seguenti titoli facilmente negoziabili:
+Un’esplicita garanzia dello Stato rilasciata da un Cantone o un meccanismo analogo sono computabili, se la garanzia o il meccanismo:
 
-- a. prestiti di imprese a elevata solvibilità;
-- b. prestiti del settore pubblico diversi da quelli considerati al capoverso 2 lettera a;
-- c. titoli di partecipazioni quotati in borsa;
-- d. titoli del mercato monetario;
-- e.[^65] titoli garantiti da attivi.
+- a. sono considerati secondo l’articolo 132*a* OFoP[^68] per l’adempimento delle esigenze relative ai fondi supplementari in grado di assorbire le perdite; e
+- b. qualora utilizzati in caso di crisi, conducessero in tempi brevi a un afflusso di liquidità computabile; la FINMA decide nel singolo caso se questa condizione è soddisfatta.
 
-<sup>4</sup> La FINMA può ampliare o ridurre l’elenco dei titoli da calcolare nella parte primaria e secondaria del cuscinetto di liquidità.
+<sup>4</sup>
 
-<sup>5</sup> Per i titoli della parte primaria e secondaria del cuscinetto di liquidità la FINMA stabilisce tassi di sconto minimi per il calcolo del valore di alienazione. Questi tassi si applicano a un portafoglio diversificato di titoli.
+Il 30 per cento dell’importo ottenuto dal seguente calcolo, se positivo, è computabile come valore patrimoniale:
 
-<sup>6</sup> In un orizzonte temporale di 7 giorni la liquidità generata tramite l’alienazione di titoli del cuscinetto di liquidità deve essere composta per almeno il 75 per cento da titoli della parte primaria.
+- a. crediti ipotecari su immobili, che la banca tiene a disposizione quali garanzie per l’ottenimento di un sostegno straordinario di liquidità della BNS e che soddisfano i requisiti posti dalla BNS a tali garanzie;
+- b. dedotte le riduzioni del valore previste dalla BNS per i crediti ipotecari su immobili di cui alla lettera a;
+- c. dedotto il cinque per cento dell’esposizione totale della banca secondo l’articolo 46 capoverso 2 OFoP.
 
-<sup>7</sup> In un orizzonte temporale di 30 giorni tale liquidità deve essere composta per almeno il 50 per cento da titoli della parte primaria.
+<sup>5</sup> Le HQLA che conformemente all’articolo 15*c* capoverso 8 non sono computate e altre HQLA secondo i capoversi 1 e 2 del presente articolo che una succursale o un’unità consolidata detiene per soddisfare le esigenze locali in materia di liquidità possono essere computate nel volume dei valori patrimoniali computabili della banca nella misura in cui tale succursale o unità contribuisce al fabbisogno di liquidità della banca, risultante dalle esigenze particolari in materia di liquidità.
 
-## Sezione 3: Ulteriori disposizioni
+<sup>6</sup> I valori patrimoniali computabili non possono essere computati nello stesso tempo come afflussi di fondi.
 
-###### Art. 26 Agevolazioni temporanee
-
-<sup>1</sup> In caso di shock di liquidità è possibile derogare provvisoriamente alle esigenze previste all’articolo 21.
-
-<sup>2</sup> Una deroga alle esigenze previste all’articolo 21 o una deroga prevedibile in ragione di deflussi straordinari di liquidità sono da comunicare immediatamente alla FINMA e alla BNS.
-
-<sup>3</sup> Dopo la comunicazione la FINMA stabilisce un termine entro il quale la banca deve presentare, per autorizzazione, un piano per colmare le mancanze di liquidità.
-
-<sup>4</sup> Se il piano è insufficiente, la FINMA adotta misure adeguate.
-
-###### Art. 27 Gestione insufficiente del rischio di liquidità
-
-Se le banche non applicano le prescrizioni previste agli articoli 5–10, la FINMA riscuote sui deflussi di liquidità delle posizioni di bilancio e fuori bilancio delle banche di rilevanza sistemica un supplemento che corrisponde al mancato grado di applicazione, tuttavia al massimo al 10 per cento di tali deflussi.
-
-###### Art. 28 Obblighi di rendiconto
+###### Art. 20b[^69] Adempimento delle esigenze particolari in materia di liquidità
 
 <sup>1</sup>
 
-Le banche di rilevanza sistemica presentano mensilmente la loro situazione in merito alla liquidità conformemente agli articoli 23–25. Entro l’ultimo giorno del mese successivo esse inoltrano alla FINMA e alla BNS informazioni concernenti:
+La banca soddisfa le esigenze conformemente al presente capitolo, se:
 
-- a. la liquidità a livello di gruppo finanziario nello scenario di stress prestabilito;
-- b. la liquidità a livello di singolo istituto comprese tutte le succursali nello scenario di stress prestabilito;
-- c. la liquidità a livello di singolo istituto senza le succursali situate all’estero nello scenario di stress prestabilito;
-- d. la suddivisione dei titoli liquidi non gravati e liberamente disponibili secondo il numero internazionale di identificazione dei titoli per Paese ISIN a livello di singolo istituto senza le succursali situate all’estero;
-- e.[^66] la liquidità conformemente alle lettere a–c in uno scenario di stress che permette di continuare a effettuare finanziamenti sicuri sul mercato pronti contro termine.
+- a. la media giornaliera dei valori patrimoniali computabili del periodo mobile di tre mesi che termina nella data di riferimento corrisponde in ogni momento almeno alla media giornaliera del fabbisogno di liquidità di tale periodo, risultante dalle esigenze particolari in materia di liquidità; e
+- b. i valori patrimoniali computabili corrispondono in ogni momento almeno all’80 per cento del fabbisogno di liquidità, risultante dalle esigenze particolari in materia di liquidità.
 
-<sup>2</sup> Le banche di rilevanza sistemica presentano inoltre mensilmente alla FINMA e alla BNS, al più tardi l’ultimo giorno del mese successivo, un rapporto che descrive le modifiche più importanti intervenute in merito alla liquidità rispetto al mese precedente e che ne indica i motivi.
+<sup>2</sup> La banca deve soddisfare le esigenze in tutte le valute, convertite in franchi svizzeri.
 
-<sup>3</sup> La FINMA determina la forma del rendiconto.
+## Sezione 2:[^70] Esigenze di base
 
-###### Art. 28a[^67] Liquidità infragiornaliera
+###### Art. 21 Esigenze
 
-La FINMA può raccogliere informazioni sulla liquidità infragiornaliera.
+Le esigenze di base comprendono le esigenze poste al fabbisogno di liquidità dovuto a:
+
+- a. rischi derivanti dal rinnovo di crediti;
+- b. rischi derivanti da un accumulo di deflussi di fondi immediatamente a partire dal 31° giorno di calendario (rischi di soglia) e uno scenario di stress per un orizzonte temporale di 90 giorni.
+
+###### Art. 22 Fabbisogno di liquidità dovuto a rischi derivanti dal rinnovo di crediti
+
+Le banche di rilevanza sistemica devono detenere sufficienti valori patrimoniali computabili per i primi 30 giorni di calendario dell’orizzonte temporale di 90 giorni, per coprire il fabbisogno di liquidità dovuto a rischi derivanti dal rinnovo di crediti. Per il calcolo del fabbisogno di liquidità il tasso di afflusso secondo i numeri 5.1 e 5.2 dell’allegato 3 viene ridotto al 25 per cento.
+
+###### Art. 23 Fabbisogno di liquidità dovuto a rischi di soglia e a uno scenario di stress per un orizzonte temporale di 90 giorni
+
+<sup>1</sup>
+
+Le banche di rilevanza sistemica devono detenere sufficienti valori patrimoniali computabili per coprire i deflussi netti di fondi prevedibili per le posizioni seguenti:
+
+- a. depositi a vista e a termine con una durata residua o un termine di disdetta fino a 30 giorni di calendario, che non sono ritirati nei primi 30 giorni di calendario;
+- b. posizioni con una durata residua o un termine di disdetta compreso tra 31 e 90 giorni di calendario.
+
+<sup>2</sup>
+
+Per le posizioni di cui al capoverso 1 lettera a i deflussi di fondi per i giorni di calendario 31–90 sono calcolati come segue:
+
+- a. per le categorie di deflusso 1.1, 1.2 e 2.1 secondo l’allegato 2 deve essere calcolato un deflusso supplementare pari al 5 per cento del volume calcolato per il requisito LCR;
+- b. per le categorie di deflusso 2.2 e 2.4 secondo l’allegato 2 deve essere calcolato un deflusso supplementare pari al 17 per cento del volume calcolato per il requisito LCR.
+
+<sup>3</sup> Per le posizioni di cui al capoverso 1 lettera b deve essere calcolato il deflusso netto di fondi per i giorni di calendario 31–90. A tal fine le posizioni devono essere ponderate conformemente alla rispettiva categoria di deflusso o di afflusso con i tassi di deflusso e di afflusso determinanti secondo gli allegati 6 e 7.
+
+###### Art. 24 Considerazione di misure che generano liquidità
+
+Per l’adempimento delle esigenze secondo l’articolo 23 i titoli menzionati nell’allegato 8, se negoziabili e liberamente disponibili, possono essere computati al valore attuale di mercato, al netto della rispettiva riduzione del valore. Il computo è possibile fino a un limite massimo del 30 per cento della somma dei deflussi netti di fondi di cui all’articolo 23 capoversi 2 e 3.
+
+## Sezione 2a: Esigenze aggiuntive specifiche all’istituto[^71]
+
+###### Art. 25[^72] Supplementi e riduzioni
+
+<sup>1</sup>
+
+Per i rischi di liquidità che non sono coperti o non sono coperti a sufficienza dalle disposizioni del capitolo 3 o degli articoli 21–23, la FINMA può stabilire, in funzione dei rischi in questione, supplementi delle esigenze quantificate in materia di liquidità specifici all’istituto. Ciò vale in particolare per i rischi di liquidità risultanti dalle seguenti circostanze:
+
+- a. fabbisogno di liquidità infragiornaliera;
+- b. margini iniziali (*initial margins*);
+- c. requisiti di margine per le operazioni di finanziamento di titoli negoziate fuori borsa e regolate per il tramite di controparti centrali;
+- d. riacquisto di propri strumenti di debito (*debt buy-back*);
+- e. finanziamento rilevante di una società del gruppo da parte di filiali;
+- f. ripartizione della liquidità all’interno del gruppo finanziario non proporzionale ai rischi;
+- g. fabbisogno di liquidità per un eventuale risanamento o un’eventuale liquidazione;
+- h. gestione insufficiente del rischio di liquidità.
+
+<sup>2</sup> Le banche di rilevanza sistemica possono chiedere alla FINMA che, oltre alle misure menzionate all’articolo 24, vengano computate altre misure che generano liquidità e che la liquidità da esse ottenuta sia computata sotto forma di riduzioni.
+
+<sup>3</sup> Le riduzioni non possono eccedere i supplementi. Non possono essere applicate ai rischi di liquidità di cui al capoverso 1 lettera a.
+
+###### Art. 25a[^73] Procedura per determinare i supplementi e le riduzioni
+
+<sup>1</sup> Nel determinare i supplementi la FINMA tiene conto delle stime delle banche di rilevanza sistemica sui rischi di liquidità di cui all’articolo 25 capoverso 1.
+
+<sup>2</sup> Le banche che chiedono riduzioni alla FINMA devono comprovare la fattibilità delle misure che generano liquidità, in particolare per il caso di una crisi che può portare una banca a un rischio d’insolvenza secondo l’articolo 25 LBCR.
+
+<sup>3</sup> Le banche inoltrano alla FINMA regolarmente la documentazione necessaria alla valutazione dei rischi di liquidità di cui all’articolo 25 capoverso 1. La FINMA stabilisce la frequenza dell’inoltro. Gli aggiornamenti sono inoltrati al di fuori della frequenza stabilita se eventuali cambiamenti rendono necessaria una rielaborazione o se la FINMA lo richiede.
+
+## Sezione 3: Ulteriori disposizioni
+
+###### Art. 26[^74] Mancato adempimento delle esigenze particolari in materia di liquidità
+
+<sup>1</sup> Il mancato adempimento delle esigenze particolari in materia di liquidità è ammesso in circostanze straordinarie. Le banche devono comunicare senza indugio alla FINMA se si verifica o si profila un mancato adempimento.
+
+### <sup>2</sup> In caso di mancato adempimento la banca deve indicare con quali misure ed entro quale termine le esigenze particolari in materia di liquidità saranno di nuovo soddisfatte. La FINMA approva il termine. Se alla scadenza del termine le esigenze particolari in materia di liquidità non sono soddisfatte, la FINMA può ordinare le misure necessarie.
+
+###### Art. 27[^75]
+
+###### Art. 28[^76] Obblighi di rendiconto
+
+<sup>1</sup> Le banche di rilevanza sistemica devono presentare mensilmente la loro situazione in merito alla liquidità secondo il presente capitolo. A tal fine inoltrano alla BNS, entro 15 giorni di calendario dall’ultimo giorno del mese, informazioni concernenti la situazione in merito alla liquidità delle unità di cui all’articolo 20.
+
+<sup>2</sup> La FINMA disciplina i particolari del rendiconto.
+
+###### Art. 28a[^77]
 
 ###### Art. 29 Compiti della società di audit
 
@@ -739,32 +769,25 @@ Nell’ambito dell’esecuzione della presente ordinanza, la FINMA consulta la B
 
 # Capitolo 6: Disposizioni transitorie e finali
 
-###### Art. 31 Disposizioni transitorie
+###### Art. 31[^78]
 
-<sup>1</sup> Durante i periodi di osservazione previsti dal Comitato di Basilea, la FINMA può esigere da tutte le banche il relativo rendiconto.
+###### Art. 31a[^79]
 
-<sup>2</sup> Il periodo di osservazione termina conformemente alle indicazioni del Comitato di Basilea[^68], al più tardi tuttavia con l’introduzione dell’indicatore NSFR.[^69]
-
-###### Art. 31a[^70] Disposizioni transitorie della modifica del 25 giugno 2014
-
-<sup>1</sup>
-
-Le banche senza rilevanza sistemica soddisfano il requisito LCR ai sensi dell’articolo 14 capoversi 1 e 2:
-
-- a. almeno al 60 per cento per l’anno 2015;
-- b. almeno al 70 per cento per l’anno 2016;
-- c. almeno all’80 per cento per l’anno 2017;
-- d. almeno al 90 per cento per l’anno 2018.
-
-<sup>2</sup> Per il 2015, le banche senza rilevanza sistemica inoltrano alla BNS la documentazione sulla liquidità conformemente all’articolo 17*c*per la prima volta il 2 marzo e per gli altri mesi dell’anno al più tardi il giorno 30 del mese seguente.
-
-**Art. 31**b*[^71]* Disposizione transitoria concernente la modifica dell’11 settembre 2020
+**Art. 31**b*[^80]* Disposizione transitoria concernente la modifica dell’11 settembre 2020
 
 Il Dipartimento federale delle finanze esaminerà gli articoli 17*h* capoverso 3, 17*p* capoverso 2 lettera b e i fattori RSF secondo l’allegato 5 numeri 2 e 3.4 nell’ottica della loro comparabilità e del loro grado di attuazione negli ordinamenti giuridici delle principali piazze finanziarie estere. Non appena avrà acquisito solide conoscenze in merito, ma al più tardi a giugno 2022, presenterà un rapporto al Consiglio federale e indicherà l’eventuale necessità di adeguamento normativo.
 
+###### Art. 31c[^81] Disposizioni transitorie della modifica del 3 giugno 2022
+
+<sup>1</sup> Le esigenze secondo il capitolo 4 nella versione della modifica del 3 giugno 2022 sono da soddisfare al più tardi entro 18 mesi dopo l’entrata in vigore della modifica del 3 giugno 2022. Fino al momento in cui queste esigenze sono soddisfatte, sono determinanti le esigenze in materia di liquidità emanate dalla FINMA nell’ambito della vigilanza.
+
+<sup>2</sup> L’obbligo di rendiconto secondo l’articolo 28 inizia tre mesi dopo l’entrata in vigore della modifica del 3 giugno 2022.
+
+<sup>3</sup> Il Dipartimento federale delle finanze verifica al più tardi tre anni dopo la scadenza del periodo transitorio secondo il capoverso 1 se le disposizioni della modifica del 3 giugno 2022 rispondono allo scopo secondo l’articolo 7 capoverso 2 LBCR e alle esigenze particolari secondo l’articolo 9 LBCR. In merito presenterà un rapporto al Consiglio federale e indicherà l’eventuale necessità di adeguamento normativo.
+
 ###### Art. 32 Modifica del diritto vigente
 
-...[^72]
+...[^82]
 
 ###### Art. 33 Entrata in vigore
 
@@ -935,7 +958,7 @@ Allegato 4
 
 | Categorie ASF | Fattore di ponderazione<br>(percentuale) |
 |---|---|
-| 1.1 Ammontare complessivo dei fondi propri di base di qualità primaria e dei fondi propri di base supplementari nonché dei fondi propri complementari conformemente ai fondi propri computabili secondo gli articoli 21–30 OFoP[^73], prima di applicare le correzioni secondo gli articoli 31–40 OFoP e senza applicare la parte di strumenti di capitale dei fondi propri complementari con una durata residua inferiore a un anno | 100 |
+| 1.1 Ammontare complessivo dei fondi propri di base di qualità primaria e dei fondi propri di base supplementari nonché dei fondi propri complementari conformemente ai fondi propri computabili secondo gli articoli 21–30 OFoP[^83], prima di applicare le correzioni secondo gli articoli 31–40 OFoP e senza applicare la parte di strumenti di capitale dei fondi propri complementari con una durata residua inferiore a un anno | 100 |
 | 1.2 Strumenti di capitale proprio non rientranti nella categoria ASF 1.1 che, conformemente alle disposizioni dell’articolo 17*l*, hanno una durata residua effettiva pari o superiore a un anno | 100 |
 | 1.3 Impegni, compresi i depositi a termine, nonché la raccolta di fondi garantiti e non garantiti con una durata residua effettiva pari o superiore a un anno | 100 |
 | 1.4 Impegni fiscali differiti (*Deferred Tax Liabilities*), se la prima data possibile in cui un impegno simile potrebbe giungere a scadenza è almeno tra un anno | 100 |
@@ -997,7 +1020,7 @@ Allegato 5
 | 5.3 Attivi gravati per un periodo inferiore a un anno che, se non fossero gravati, rientrerebbero nelle categorie RSF 5.1 e 5.2 | 65 |
 | 6.1 Margini iniziali per operazioni su derivati pagati in contanti, mediante titoli o altri attivi e contributi pagati in contanti o mediante altri attivi al fondo di garanzia di una controparte centrale, salvo se ai margini iniziali per operazioni su derivati pagati in contanti o mediante altri attivi è assegnato un fattore RSF più elevato; in tal caso si applica il fattore RSF più elevato | 85 |
 | 6.2 Altri depositi e prestiti non gravati né in sofferenza con una ponderazione del rischio superiore al 35 % secondo il metodo standard di Basilea II per i rischi di credito e con una durata residua pari o superiore a un anno, senza i depositi presso istituti finanziari e i prestiti concessi a questi ultimi | 85 |
-| 6.3 Titoli non gravati né annullati con una durata residua di almeno un anno che non sono ammessi come HQLA, comprese le azioni negoziate in borsa non rientranti nella categoria RSF 5.1 | 85 |
+| 6.3 Titoli non gravati né annullati con una durata residua di almeno un anno che non sono ammessi come HQLA, comprese le azioni negoziate in borsa non rientranti nella categoria RSF 4.1 | 85 |
 | 6.4 Materie prime fisiche negoziate, compresi i metalli preziosi | 85 |
 | 6.5 Attivi gravati per un periodo inferiore a un anno che, se non fossero gravati, rientrerebbero nelle categorie RSF 6.1–6.4 | 85 |
 | 6.6 Prestiti di banche appartenenti a un gruppo finanziario cooperativo concessi al loro istituto centrale e risultanti dal comune adempimento dei compiti e da condizioni legali, statutarie o contrattuali | 85 |
@@ -1008,8 +1031,71 @@ Allegato 5
 | a. i depositi in sofferenza;b. i depositi presso istituti finanziari nonché i prestiti concessi a questi ultimi con una durata residua pari o superiore a un anno;c. le azioni non negoziate in borsa;d. gli investimenti materiali;e. le posizioni che devono essere dedotte dai fondi propri computabili;f. i crediti trattenuti;g. gli asset assicurativi (*Insurance Assets*);h. le partecipazioni in filiali;i. i titoli annullati. |  |
 | 7.5 Attivi gravati per un periodo inferiore a un anno che, se non fossero gravati, rientrerebbero nelle categorie RSF 7.1–7.4 | 100 |
 | 8. Linee di credito e di liquidità revocabili con riserva e irrevocabili, per tutti i clienti | 5 % della parte non utilizzata |
-| 9.1 Impegni eventuali correlati a finanziamenti di operazioni commerciali | 5 % del valore nominale in sospeso |
-| 9.2 Impegni eventuali da garanzie e crediti documentari non correlati a finanziamenti di operazioni commerciali |  |
+| 9.1 Impegni eventuali correlati a finanziamenti di operazioni commerciali | 0 % del valore <br>nominale in sospeso |
+| 9.2 Impegni eventuali da garanzie e crediti documentari non correlati a finanziamenti di operazioni commerciali | 5 % del valore <br>nominale in sospeso |
+
+Allegato 6
+
+(art. 23 cpv. 3)
+
+# Deflussi di fondi e tassi di deflusso per le banche di rilevanza sistemica nel periodo dal 31° al 90° giorno di calendario
+
+| Categorie di deflusso | Tasso di deflusso<br>(percentuale) |
+|---|---|
+| 1. Depositi di clienti privati e di piccole imprese: |  |
+| – con una durata residua o un termine di disdetta da 31 a 60 giorni di calendario | 5 |
+| – con una durata residua o un termine di disdetta da 61 a 90 giorni di calendario | 2,5 |
+| 2. Depositi di istituti non finanziari, Governi centrali, banche centrali, enti territoriali subordinati e altri enti di diritto pubblico e banche multilaterali di sviluppo: |  |
+| – con una durata residua o un termine di disdetta da 31 a 60 giorni di calendario | 20 |
+| – con una durata residua o un termine di disdetta da 61 a 90 giorni di calendario | 10 |
+| 3. Depositi di istituti finanziari ai sensi dell’allegato 1 comprese le società ad essi correlate, di tutte le altre persone giuridiche e dei clienti commerciali quali le casse pensioni: |  |
+| – con una durata residua o un termine di disdetta da 31 a 60 giorni di calendario | 75 |
+| – con una durata residua o un termine di disdetta da 61 a 90 giorni di calendario | 50 |
+| 4. Titoli di credito non garantiti: |  |
+| – con una durata residua o un termine di disdetta da 31 a 60 giorni di calendario | 100 |
+| – con una durata residua o un termine di disdetta da 61 a 90 giorni di calendario | 50 |
+| 5. Operazioni di finanziamento garantite mediante attivi non HQLA e *collateral swap* che comprendono lo scambio di attivi non HQLA con attivi della categoria 1, ad eccezione delle operazioni con la BNS: |  |
+| – con una durata residua o un termine di disdetta da 31 a 60 giorni di calendario | 100 |
+| – con una durata residua o un termine di disdetta da 61 a 90 giorni di calendario | 50 |
+
+Allegato 7
+
+(art. 23 cpv. 3)
+
+# Afflussi di fondi e tassi di afflusso per le banche di rilevanza sistemica nel periodo dal 31° al 90° giorno di calendario
+
+| Categorie di afflusso | Tasso di afflusso<br>(percentuale) |
+|---|---|
+| 1. Operazioni di finanziamento garantite mediante attivi non HQLA e collateral swap che comprendono lo scambio di attivi della categoria 1 con attivi non HQLA: |  |
+| – con una durata residua o un termine di disdetta da 31 a 60 giorni di calendario | 100 |
+| – con una durata residua o un termine di disdetta da 61 a 90 giorni di calendario | 50 |
+| 2. Crediti nei confronti di istituti finanziari ai sensi dell’allegato 1 e di banche centrali: |  |
+| – con una durata residua o un termine di disdetta da 31 a 60 giorni di calendario | 75 |
+| – con una durata residua o un termine di disdetta da 61 a 90 giorni di calendario | 50 |
+| 3. Attivi della categoria 1, costituiti in pegno e a loro volta ricostituiti in pegno, esclusi dalle HQLA, la cui durata di ricostituzione del pegno presenta una durata residua: |  |
+| – da 31 a 60 giorni di calendario | 100 |
+| – da 61 a 90 giorni di calendario | 50 |
+
+Allegato 8
+
+(art. 24)
+
+# Titoli computabili per le banche di rilevanza sistemica
+
+| Titoli | Riduzione del valore<br>(percentuale) |
+|---|---|
+| 1. Titoli che rappresentano crediti nei confronti di un Governo centrale, di una banca centrale, di un ente territoriale subordinato dotato di autonomia di bilancio e del diritto di riscuotere imposte o di un altro ente di diritto pubblico, della Banca dei regolamenti internazionali, del Fondo monetario internazionale, della Banca centrale europea, dell’Unione europea o di banche multilaterali di sviluppo, se tali titoli: |  |
+| – in virtù dell’articolo 15*d* non possono essere computati come HQLA | 25 |
+| – per altri motivi non possono essere computati come HQLA | 60 |
+| 2. Prestiti di imprese compresi i titoli del mercato monetario, se sono emessi da società che né singolarmente né in correlazione ad altre sono considerate quale istituto finanziario ai sensi dell’allegato 1, se tali strumenti: |  |
+| – in virtù dell’articolo 15*d* non possono essere computati come HQLA | 25 |
+| – per altri motivi non possono essere computati come HQLA | 60 |
+| 3. Titoli di credito coperti che non sono stati emessi dalla banca stessa o da un altro istituto finanziario ai sensi dell’allegato 1 ad essa correlato, se tali titoli di credito: |  |
+| – in virtù dell’articolo 15*d* non possono essere computati come HQLA | 25 |
+| – per altri motivi non possono essere computati come HQLA | 60 |
+| 4. Azioni, se: |  |
+| – in virtù dell’articolo 15*d* non possono essere computate come HQLA | 60 |
+| – per altri motivi non possono essere computate come HQLA | 70 |
 
 [^1]: Nuovo testo giusta l’all. 1 n. II 11 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
 [^2]: RS 952.0
@@ -1038,49 +1124,59 @@ Allegato 5
 [^25]: RS 952.03
 [^26]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
 [^27]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
-[^28]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
+[^28]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
 [^29]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
-[^30]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
-[^31]: Nuovo testo giusta l’all. 1 n. II 11 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^32]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
-[^33]: RS 952.02
-[^34]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
-[^35]: Introdotta dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
-[^36]: Introdotto dal n. I dell’O del 25 giu. 2014 (RU 2014 2321). Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
-[^37]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
+[^30]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
+[^31]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
+[^32]: Nuovo testo giusta l’all. 1 n. II 11 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^33]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
+[^34]: RS 952.02
+[^35]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
+[^36]: Introdotta dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
+[^37]: Introdotto dal n. I dell’O del 25 giu. 2014 (RU 2014 2321). Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
 [^38]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
 [^39]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
-[^40]: Comitato di Basilea per la vigilanza bancaria – Basilea III: L’indice di leva finanziaria e i requisiti di informativa pubblica, gennaio 2014, consultabile al sito www.bis.org > Committees & associations > Basel Committee on Banking Supervision > Publications
-[^41]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
-[^42]: Comitato di Basilea per la vigilanza bancaria – Basilea III: L’indice di leva finanziaria e i requisiti di informativa pubblica, gennaio 2014, consultabile al sito www.bis.org > Committees & associations > Basel Committee on Banking Supervision > Publications
-[^43]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
-[^44]: RS 952.03
-[^45]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
+[^40]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
+[^41]: Comitato di Basilea per la vigilanza bancaria – Basilea III: L’indice di leva finanziaria e i requisiti di informativa pubblica, gennaio 2014, consultabile al sito www.bis.org > Committees & associations > Basel Committee on Banking Supervision > Publications
+[^42]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
+[^43]: Comitato di Basilea per la vigilanza bancaria – Basilea III: L’indice di leva finanziaria e i requisiti di informativa pubblica, gennaio 2014, consultabile al sito www.bis.org > Committees & associations > Basel Committee on Banking Supervision > Publications
+[^44]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
+[^45]: RS 952.03
 [^46]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
-[^47]: Comitato di Basilea per la vigilanza bancaria – Basilea III: L’indice di leva finanziaria e i requisiti di informativa pubblica, gennaio 2014, consultabile al sito www.bis.org > Committees & associations > Basel Committee on Banking Supervision > Publications
-[^48]: RS 211.423.4
-[^49]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
+[^47]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
+[^48]: Comitato di Basilea per la vigilanza bancaria – Basilea III: L’indice di leva finanziaria e i requisiti di informativa pubblica, gennaio 2014, consultabile al sito www.bis.org > Committees & associations > Basel Committee on Banking Supervision > Publications
+[^49]: RS 211.423.4
 [^50]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
 [^51]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
 [^52]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
-[^53]: RS 952.02
-[^54]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
+[^53]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
+[^54]: RS 952.02
 [^55]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
-[^56]: Introdotta dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
-[^57]: RS 952.02
-[^58]: RS 952.03
-[^59]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2321).
-[^60]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
-[^61]: RS 952.02
-[^62]: Introdotta dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
+[^56]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
+[^57]: Introdotta dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
+[^58]: RS 952.02
+[^59]: RS 952.03
+[^60]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2321).
+[^61]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
+[^62]: RS 952.02
 [^63]: Introdotta dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
-[^64]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2321).
-[^65]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
-[^66]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
-[^67]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7635).
-[^68]: Comitato di Basilea per la vigilanza bancaria - Basilea III: The Liquidity Coverage Ratio and liquidity risk monitoring tools; consultabile al sito: www.bis.org > Monetary & financial stability > Basel Committee on Banking Supervision > Basel III > Basel III: Liquidity (January 2013).
-[^69]: Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2321).
-[^70]: Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2321).
-[^71]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
-[^72]: La mod. può essere consultata alla RU 2012 7251.
-[^73]: RS 952.03
+[^64]: Introdotta dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
+[^65]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^66]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^67]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^68]: RS 952.03
+[^69]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^70]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^71]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^72]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^73]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^74]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^75]: Abrogato dal n. I dell’O del 3 giu. 2022, con effetto dal 1° lug. 2022 (RU 2022 359).
+[^76]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^77]: Introdotto dal n. I dell’O del 22 nov. 2017 (RU 2017 7635). Abrogato dal n. I dell’O del 3 giu. 2022, con effetto dal 1° lug. 2022 (RU 2022 359).
+[^78]: Abrogato dal n. I dell’O del 3 giu. 2022, con effetto dal 1° lug. 2022 (RU 2022 359).
+[^79]: Introdotto dal n. I dell’O del 25 giu. 2014 (RU 2014 2321). Abrogato dal n. I dell’O del 3 giu. 2022, con effetto dal 1° lug. 2022 (RU 2022 359).
+[^80]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 1° lug. 2021 (RU 2020 3921).
+[^81]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 359).
+[^82]: La mod. può essere consultata alla RU 2012 7251.
+[^83]: RS 952.03
