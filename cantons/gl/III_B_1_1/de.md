@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/1/1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/1/versions/2270/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/1/1/versions/2281/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6952"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Gla
 
 (Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)
 
-Vom 07.05.1911 (Stand 01.01.2022)
+Vom 07.05.1911 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1911)
 
@@ -249,7 +249,7 @@ Vom 07.05.1911 (Stand 01.01.2022)
 
 <sup>1</sup> Beschlüsse einer Korporation, welche über den Bereich ihres Zweckes hinausgehen oder in statutenwidriger Form geschehen oder in wohlerworbene Rechte einzelner Mitglieder eingreifen, können von der Minderheit bestritten werden.
 
-<sup>2</sup> Eine derartige Bestreitung ist innerhalb Monatsfrist bei der Kantonalen Schlichtungsbehörde oder, falls dafür in den Statuten ein Schiedsgericht vorgesehen ist, durch Einreichung des Rechtsbegehrens beim Schiedsgericht beziehungsweise durch Zustellung des Rechtsbegehrens an die Gegenpartei mit der Aufforderung zum Abschluss des Schiedsvertrages, gemäss den Bestimmungen der Zivilprozessordnung, anhängig zu machen.[^9] \*
+<sup>2</sup> Eine derartige Bestreitung ist innerhalb Monatsfrist bei der Schlichtungsbehörde oder, falls dafür in den Statuten ein Schiedsgericht vorgesehen ist, durch Einreichung des Rechtsbegehrens beim Schiedsgericht beziehungsweise durch Zustellung des Rechtsbegehrens an die Gegenpartei mit der Aufforderung zum Abschluss des Schiedsvertrages, gemäss den Bestimmungen der Zivilprozessordnung, anhängig zu machen. \*
 
 ###### Art. 39
 
@@ -532,7 +532,7 @@ Vom 07.05.1911 (Stand 01.01.2022)
 
 <sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde erhebt für ihre Amtshandlungen Gebühren. \*
 
-<sup>2</sup> Der Landrat erlässt einen Gebührentarif[^10]. Die Höhe der Gebühren richtet sich nach dem Umfang und dem Schwierigkeitsgrad der Verrichtung.
+<sup>2</sup> Der Landrat erlässt einen Gebührentarif[^9]. Die Höhe der Gebühren richtet sich nach dem Umfang und dem Schwierigkeitsgrad der Verrichtung.
 
 ###### Art. 93–94 \* …
 
@@ -606,15 +606,15 @@ Vom 07.05.1911 (Stand 01.01.2022)
 
 ###### Art. 111 \*
 
-<sup>1</sup> Die Ausschlagung einer Erbschaft ist beim Kantonsgerichtspräsidenten zu erklären.
+<sup>1</sup> Die Ausschlagung einer Erbschaft ist beim Kantonsgericht zu erklären. \*
 
-<sup>2</sup> Der Kantonsgerichtspräsident führt das in Artikel 570 ZGB vorgeschriebene Protokoll.
+<sup>2</sup> Das Kantonsgericht führt das in Artikel 570 ZGB vorgeschriebene Protokoll. \*
 
 ###### Art. 112
 
-<sup>1</sup> Jede Person, welche eine Erbschaft auszuschlagen beabsichtigt, hat dem Kantonsgerichtspräsidenten den Nachweis darüber zu leisten, dass sie erbberechtigt ist. \*
+<sup>1</sup> Jede Person, welche eine Erbschaft auszuschlagen beabsichtigt, hat dem Kantonsgericht den Nachweis darüber zu leisten, dass sie erbberechtigt ist. \*
 
-<sup>2</sup> Für die gesetzlichen Erben erfolgt dieser Nachweis durch zivilstandsamtliche Akten, für die eingesetzten Erben durch Vorlage der Verfügungen des Erblassers.[^11]
+<sup>2</sup> Für die gesetzlichen Erben erfolgt dieser Nachweis durch zivilstandsamtliche Akten, für die eingesetzten Erben durch Vorlage der Verfügungen des Erblassers.[^10]
 
 <sup>3</sup> … \*
 
@@ -622,7 +622,7 @@ Vom 07.05.1911 (Stand 01.01.2022)
 
 ###### Art. 113 \*
 
-<sup>1</sup> Das Begehren um ein öffentliches Inventar (Art. 580 ZGB) ist beim Kantonsgerichtspräsidenten einzureichen, welcher der Kindes- und Erwachsenenschutzbehörde hievon Anzeige macht. \*
+<sup>1</sup> Das Begehren um ein öffentliches Inventar (Art. 580 ZGB) ist beim Kantonsgericht einzureichen, welches der Kindes- und Erwachsenenschutzbehörde hiervon Anzeige macht. \*
 
 ###### Art. 114 \*
 
@@ -640,7 +640,7 @@ Vom 07.05.1911 (Stand 01.01.2022)
 
 ###### Art. 116
 
-<sup>1</sup> Über Fristverlängerungsgesuche im Sinne von Artikel 587 ZGB entscheidet der Kantonsgerichtspräsident. \*
+<sup>1</sup> Über Fristverlängerungsgesuche im Sinne von Artikel 587 ZGB entscheidet das Kantonsgericht. \*
 
 <sup>2</sup> Die Fristverlängerung kommt den säumigen Gläubigern nicht zustatten.
 
@@ -674,7 +674,7 @@ Vom 07.05.1911 (Stand 01.01.2022)
 
 ## 2.5. Sachenrecht
 
-### 2.5.1. Bestandteile und Zugehör, herrenlose Sachen[^12] (Vgl. Art. 642–645 und 664 ZGB)
+### 2.5.1. Bestandteile und Zugehör, herrenlose Sachen[^11] (Vgl. Art. 642–645 und 664 ZGB)
 
 ###### Art. 120
 
@@ -745,7 +745,7 @@ Vom 07.05.1911 (Stand 01.01.2022)
 
 ###### Art. 132
 
-<sup>1</sup> In Bezug auf die Kantonsstrassen bleiben die Bestimmungen der Artikel 79 und 80 des Strassengesetzes[^13] vorbehalten[^14].
+<sup>1</sup> In Bezug auf die Kantonsstrassen bleiben die Bestimmungen der Artikel 79 und 80 des Strassengesetzes[^12] vorbehalten[^13].
 
 ###### Art. 133
 
@@ -765,7 +765,7 @@ Vom 07.05.1911 (Stand 01.01.2022)
 
 <sup>3</sup> Einzig wenn ein Fruchtbaum auf eine Strasse, ein Gewässer, eine Allmeind oder ein Saatengut einer Gemeinde hinüberragt, so gehören alle Früchte dem Eigentümer des Grundstückes, auf welchem der Baum steht.
 
-#### 2.5.2.3. Wegrechte (Art. 694–696 ZGB)[^15]
+#### 2.5.2.3. Wegrechte (Art. 694–696 ZGB)[^14]
 
 ###### Art. 136
 
@@ -848,13 +848,13 @@ Vom 07.05.1911 (Stand 01.01.2022)
 
 <sup>2</sup> Wald- und Weidegebiete, auch solche, die nicht im Eigentum einer Gemeinde oder Korporation stehen, dürfen zur Ausübung des Skisportes betreten und befahren werden. \*
 
-<sup>3</sup> Wer zum Schutze der Kulturen ein Verbot erlassen will, hat sich an den Kantonsgerichtspräsidenten zu wenden, welcher das Verbot mit Bussenbestimmung feststellt und die Auskündung im Amtsblatt anordnet.[^16] \*
+<sup>3</sup> Wer zum Schutze der Kulturen ein Verbot erlassen will, hat sich an das Kantonsgericht zu wenden, welches das Verbot mit Bussenbestimmung feststellt und die Auskündung im Amtsblatt anordnet. \*
 
 ###### Art. 147 \*
 
 <sup>1</sup> Das Betreten fremden Wies- und Weidelandes sowie des Waldes ist zur Ausübung der Jagd gestattet, soweit dies ohne nennenswerte Schädigung des Grundeigentümers geschehen kann. Für entstandenen Schaden ist Ersatz zu leisten.
 
-### 2.5.4. Enteignung[^17]
+### 2.5.4. Enteignung[^15]
 
 ###### Art. 148
 
@@ -869,7 +869,7 @@ Vom 07.05.1911 (Stand 01.01.2022)
 - g. zur Sicherung gegen Feuer- und Wasserschaden;
 - h. \* zur Anlage neuer oder zur Erweiterung bestehender Turnplätze für den Schulbetrieb;
 - i. \* zur Erstellung und zum Betrieb von Luftseilbahnen und Skiliften sowie zur Sicherung von Skipisten, Skiabfahrten und Ski-Übungsgelände vor Überbauung;
-- k. \* für Massnahmen im Interesse des Natur- und Heimatschutzes.[^18]
+- k. \* für Massnahmen im Interesse des Natur- und Heimatschutzes.[^16]
 
 ###### Art. 149
 
@@ -883,7 +883,7 @@ Vom 07.05.1911 (Stand 01.01.2022)
 
 <sup>2</sup> Für die Enteignung im Sinne der Artikel 163 und 180 sowie anderweitiger Spezialbestimmungen dieses Gesetzes regeln sich die Befugnisse nach den dort enthaltenen nähern Vorschriften.
 
-<sup>3</sup> Vorbehalten bleibt das Enteignungsrecht des Bundes.[^19]
+<sup>3</sup> Vorbehalten bleibt das Enteignungsrecht des Bundes.[^17]
 
 ###### Art. 151
 
@@ -984,7 +984,7 @@ Vom 07.05.1911 (Stand 01.01.2022)
 - c. wenn der Wasserstand oder Wasserlauf eines Baches oder Flusses in erheblicher Weise nachteilig beeinflusst würde;
 - d. wenn die Ableitung über die Kantonsgrenze erfolgen soll.
 
-<sup>2</sup> Die Bewilligung kann an sichernde Bedingungen geknüpft werden; die Energie- und Gewässerschutzgesetzgebung[^20] bleiben vorbehalten. \*
+<sup>2</sup> Die Bewilligung kann an sichernde Bedingungen geknüpft werden; die Energie- und Gewässerschutzgesetzgebung[^18] bleiben vorbehalten. \*
 
 ###### Art. 168
 
@@ -1048,7 +1048,7 @@ Vom 07.05.1911 (Stand 01.01.2022)
 
 ###### Art. 179
 
-<sup>1</sup> Die Entscheidung, ob der Kanton von der Enteignung (Art. 177 Bst. a) für sich Gebrauch machen will oder nicht, fällt in die Kompetenz der Landsgemeinde.[^21]
+<sup>1</sup> Die Entscheidung, ob der Kanton von der Enteignung (Art. 177 Bst. a) für sich Gebrauch machen will oder nicht, fällt in die Kompetenz der Landsgemeinde.[^19]
 
 ###### Art. 180 \*
 
@@ -1146,7 +1146,7 @@ Vom 07.05.1911 (Stand 01.01.2022)
 
 <sup>2</sup> An der Linth sind die Wuhrungen bei Neubauten und Umbauten nach dem genehmigten Linthplan zu erstellen.
 
-<sup>3</sup> [^22]
+<sup>3</sup> [^20]
 
 <sup>4–5</sup> … \*
 
@@ -1211,7 +1211,7 @@ Vom 07.05.1911 (Stand 01.01.2022)
 
 ###### Art. 203 \*
 
-<sup>1</sup> An die Kosten der in den Artikeln 189, 196 und 197 dieses Gesetzes geforderten Sicherungsarbeiten, sofern sie das Mass des gewöhnlichen Unterhaltes erheblich übersteigen, kann die gemäss dem Finanzhaushaltgesetz[^23] zuständige Behörde einen den Verhältnissen entsprechenden Beitrag leisten.
+<sup>1</sup> An die Kosten der in den Artikeln 189, 196 und 197 dieses Gesetzes geforderten Sicherungsarbeiten, sofern sie das Mass des gewöhnlichen Unterhaltes erheblich übersteigen, kann die gemäss dem Finanzhaushaltgesetz[^21] zuständige Behörde einen den Verhältnissen entsprechenden Beitrag leisten.
 
 ###### Art. 204 \*
 
@@ -1295,7 +1295,7 @@ Vom 07.05.1911 (Stand 01.01.2022)
 
 <sup>2</sup> Wo die Winterwege über Gräben und Runsen führen, sind die belasteten Eigentümer pflichtig, sichere Brücken darüber zu erstellen, und wo zwei Eigentümer an Gräben oder Runsen zusammenstossen, muss die Brücke von beiden gemeinsam gemacht werden.
 
-<sup>3</sup> Wenn bei gelinder Witterung der Boden weder gefroren noch mit Schnee bedeckt ist und die Eigentümer der belasteten Güter durch Wagenfuhren beträchtlich geschädigt würden, ist der Kantonsgerichtspräsident befugt, während dieser gelinden Witterung die Winterwege schliessen zu lassen; jedoch soll auch in diesem Falle jeder Gutbewerber mit Heu, Stroh, Dünger und Holz für seinen Gebrauch ab der Landstrasse auf sein Gut fahren können. \*
+<sup>3</sup> Wenn bei gelinder Witterung der Boden weder gefroren noch mit Schnee bedeckt ist und die Eigentümer der belasteten Güter durch Wagenfuhren beträchtlich geschädigt würden, ist das Kantonsgericht befugt, während dieser gelinden Witterung die Winterwege schliessen zu lassen; jedoch soll auch in diesem Falle jeder Gutbewerber mit Heu, Stroh, Dünger und Holz für seinen Gebrauch ab der Landstrasse auf sein Gut fahren können. \*
 
 ###### Art. 219
 
@@ -1567,7 +1567,7 @@ I. Insbesondere werden vollständig aufgehoben:
 - 1. Gesetz über die obligatorische Bildung von Korporationen zum Schutze gegen Flinsen, Erdrutschungen, Runsen, Wild- und Waldbäche vom 4. Mai 1890;
 - 2. Gesetz betreffend die polizeiliche Aufsicht über die öffentlichen Gewässer und den Uferschutz vom 4. Mai 1890;
 - 3. Verordnung betreffend die Wegnahme von Sand am Walensee vom 9. August 1859;
-- 4. vom Gesetz über Forderungen und Verträge die §§ 7 und 8[^24];
+- 4. vom Gesetz über Forderungen und Verträge die §§ 7 und 8[^22];
 - 5. Kantonales Einführungsgesetz zum Bundesgesetz betreffend Feststellung und Beurkundung des Zivilstandes und die Ehe vom 29. September 1875;
 - 6. Bürgerliches Gesetzbuch des Kantons Glarus mit allen Änderungen, vorbehältlich des Artikels 245 des Einführungsgesetzes;
 - 7. Gesetz über Handänderung von Liegenschaften durch Kauf oder Tausch vom 3. Mai 1885;
@@ -1587,7 +1587,7 @@ I. Insbesondere werden vollständig aufgehoben:
 
 - 1. Artikel 19 Absatz 2 der Kantonsverfassung, gemäss den Artikeln 328-330 ZGB;
 - 2. Artikel 21 der Verordnung über die Organisation und Geschäftsführung des Regierungsrates und seiner Direktionen vom 15. Juni 1887 (Art. 15 Ziff. 15 dieses Gesetzes);
-- 3. Artikel 29 des Strassengesetzes vom 6. Mai 1883; er wird ersetzt durch Artikel 122 dieses Gesetzes[^25];
+- 3. Artikel 29 des Strassengesetzes vom 6. Mai 1883; er wird ersetzt durch Artikel 122 dieses Gesetzes[^23];
 - 4. einzelne Bestimmungen der Zivilprozessordnung vom 5. Mai 1895. Solange eine Revision der Zivilprozessordnung nicht stattfindet und soweit dieses Gesetz keine Regelung enthält, finden für das in Artikel 6 dieses Gesetzes vorgesehene Verfahren bei Partei-Verhandlungen vor dem Zivilgerichtspräsidenten die Artikel 265-269 der Zivilprozessordnung entsprechende Anwendung.
 - 5. Artikel 3 des Gesetzes betreffend das Armenwesen vom 3. Mai 1903, gemäss Artikel 328-330 ZGB und die Artikel 4 des genannten Armengesetzes nach Artikel 12 Ziffer 4 dieses Gesetzes.
 
@@ -2409,6 +2409,14 @@ LB 4 1
 | 05.05.2019 | 01.07.2019 | Art. 114 Abs. 1 | geändert | SBE 2019 16 |
 | 05.05.2019 | 01.07.2019 | Art. 118 Abs. 1 | geändert | SBE 2019 16 |
 | 05.05.2019 | 01.01.2020 | Art. 227 Abs. 1, 2. | geändert | SBE 2019 20 |
+| 05.09.2021 | 01.07.2022 | Art. 38 Abs. 2 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 111 Abs. 1 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 111 Abs. 2 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 112 Abs. 1 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 113 Abs. 1 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 116 Abs. 1 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 146 Abs. 3 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 218 Abs. 3 | geändert | SBE 2022 10 |
 | 26.01.2022 | 01.01.2022 | Art. 15d | eingefügt | SBE 2022 03 |
 
 # Änderungstabelle - Nach Artikel
@@ -2622,6 +2630,7 @@ LB 4 1
 | Art. 35 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
 | Art. 36 | 21.05.1978 | 01.01.1979 | aufgehoben | SBE I/5 122 |
 | Art. 38 Abs. 2 | 07.05.2017 | 01.07.2018 | geändert | SBE 2017 16 |
+| Art. 38 Abs. 2 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
 | Art. 42 | 03.05.1987 | 01.01.1988 | totalrevidiert | SBE III/3 241 |
 | Art. 43 Abs. 1 | 07.05.1995 | 01.01.1996 | geändert | SBE VI/1 75 |
 | Art. 43 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
@@ -2958,8 +2967,11 @@ LB 4 1
 | Art. 110 | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 268 |
 | Titel 2.4.5. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
 | Art. 111 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 24 |
+| Art. 111 Abs. 1 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
+| Art. 111 Abs. 2 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
 | Art. 112 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
 | Art. 112 Abs. 1 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
+| Art. 112 Abs. 1 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
 | Art. 112 Abs. 3 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
 | Art. 112 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
 | Art. 112 Abs. 3 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
@@ -2967,11 +2979,13 @@ LB 4 1
 | Titel 2.4.6. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
 | Art. 113 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
 | Art. 113 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 268 |
+| Art. 113 Abs. 1 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
 | Art. 114 | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 268 |
 | Art. 114 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 300 |
 | Art. 114 Abs. 1 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
 | Art. 115 Abs. 4 | 06.05.2012 | 01.01.2012 | geändert | SBE XII/4 268 |
 | Art. 116 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
+| Art. 116 Abs. 1 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
 | Art. 117 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 300 |
 | Art. 117 | 06.05.2012 | 01.01.2013 | aufgehoben | SBE XII/4 268 |
 | Art. 118 Abs. 1 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 16 |
@@ -3021,6 +3035,7 @@ LB 4 1
 | Art. 146 Abs. 1 | 07.05.1995 | 01.07.1995 | aufgehoben | SBE VI/1 97 |
 | Art. 146 Abs. 2 | 02.05.1971 | 01.07.1971 | eingefügt | N 35 2588 |
 | Art. 146 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
+| Art. 146 Abs. 3 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
 | Art. 147 | 01.05.1977 | 01.01.1978 | totalrevidiert | SBE I/2 34 |
 | Art. 148 Abs. 1, a. | 08.05.1938 | 08.05.1938 | geändert | N 2 74, 77 |
 | Art. 148 Abs. 1, e. | 02.05.1976 | 01.07.1976 | geändert | N 40 3015 |
@@ -3107,6 +3122,7 @@ LB 4 1
 | Art. 213 | 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 196 |
 | Titel 2.5.9. | 06.05.2012 | 01.01.2012 | geändert | SBE XII/4 233 |
 | Art. 218 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 24 |
+| Art. 218 Abs. 3 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
 | Art. 219 Abs. 2 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
 | Art. 226 Abs. 2 | 03.05.1987 | 01.10.1987 | geändert | SBE III/3 196 |
 | Art. 227 | 10.05.1970 | 10.05.1970 | totalrevidiert | N 34 2312 |
@@ -3193,20 +3209,18 @@ LB 4 1
 [^6]: GS III B/4/2/1
 [^7]: GS III G/1
 [^8]: GS III D/1
-[^9]: Bereinigt durch LBK
-[^10]: GS III B/7/1
-[^11]: Bereinigt durch LBK
-[^12]: Überschrift bereinigt durch LBK
-[^13]: GS VII C/11/1
+[^9]: GS III B/7/1
+[^10]: Bereinigt durch LBK
+[^11]: Überschrift bereinigt durch LBK
+[^12]: GS VII C/11/1
+[^13]: Bereinigt durch LBK
 [^14]: Bereinigt durch LBK
-[^15]: Bereinigt durch LBK
-[^16]: Bisheriger Art. 146 Abs. 3 weggelassen durch LBK, da nach Art. 5 StPO (GS III F/1) heute der Einzelrichter in Strafsachen zuständig ist.
-[^17]: Die Verweisung auf Art. 702 ZGB, die in Klammern unter dem Titel «D. Enteignung» stand, wurde als unzutreffend von der LBK weggelassen.
-[^18]: Die Aufzählung ist nicht abschliessend. Weitere Enteignungsbestimmungen befinden sich z.B. im Baugesetz und im Strassenverkehrsgesetz sowie in weiteren Gesetzen.
-[^19]: Bereinigt durch die LBK
-[^20]: GS VII E; VIII B/2
-[^21]: Vgl. dazu LG vom 5. Mai 1918 über Verwertung von Wasserkräften im Kanton Glarus (GS VII B/531/1).
-[^22]: Abs. 3 von der LBK weggelassen (vgl. Memorial 1951 S. 61 Kommentar zu §§ 194<sup>bis</sup>,199, 212 und dazu den Text von Art. 194<sup>bis</sup>).
-[^23]: GS VI A/1/2
-[^24]: Durch Art. 43 EG OR wurde das erwähnte G vollständig aufgehoben.
-[^25]: Art. 122 aufgehoben (LG 3. Mai 1925)
+[^15]: Die Verweisung auf Art. 702 ZGB, die in Klammern unter dem Titel «D. Enteignung» stand, wurde als unzutreffend von der LBK weggelassen.
+[^16]: Die Aufzählung ist nicht abschliessend. Weitere Enteignungsbestimmungen befinden sich z.B. im Baugesetz und im Strassenverkehrsgesetz sowie in weiteren Gesetzen.
+[^17]: Bereinigt durch die LBK
+[^18]: GS VII E; VIII B/2
+[^19]: Vgl. dazu LG vom 5. Mai 1918 über Verwertung von Wasserkräften im Kanton Glarus (GS VII B/531/1).
+[^20]: Abs. 3 von der LBK weggelassen (vgl. Memorial 1951 S. 61 Kommentar zu §§ 194<sup>bis</sup>,199, 212 und dazu den Text von Art. 194<sup>bis</sup>).
+[^21]: GS VI A/1/2
+[^22]: Durch Art. 43 EG OR wurde das erwähnte G vollständig aufgehoben.
+[^23]: Art. 122 aufgehoben (LG 3. Mai 1925)
