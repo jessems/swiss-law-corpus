@@ -3,24 +3,20 @@ jurisdiction: "SZ"
 number: "120.100"
 title: "Wahl- und Abstimmungsgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/83417/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/225401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16883"
 format: "pdf"
 ---
 
 120.100
-Wahl- und Abstimmungsgesetz (WAG)
-
-1
-
+Wahl- und Abstimmungsgesetz (WAG) 1
 (Vom 15. Oktober 1970) 2
 
 Der Kantonsrat des Kantons Schwyz,
 auf den Antrag des Regierungsrates,
 
 beschliesst:
-
 1. Allgemeine Bestimmungen
 §13
 
@@ -37,11 +33,10 @@ Wahlen und Abstimmungen an Bezirksgemeinden und Gemeindeversammlungen
 überdies §§ 37 Abs. 1 Bst. b-g und 49 Abs. 1.
 3
 Für die Anfechtung von Wahlen und Abstimmungen gelten die Bestimmungen
-des Verwaltungsrechtspflegegesetzes (VRP) vom 6. Juni 19744 und des Justizgesetzes (JG) vom 18. November 20095, soweit dieses Gesetz nichts Abweichendes regelt.
+des Verwaltungsrechtspflegegesetzes (VRP) vom 6. Juni 1974 4 und des Justizgesetzes (JG) vom 18. November 2009 5, soweit dieses Gesetz nichts Abweichendes regelt.
 1
 
 §26
-
 2. Das Stimmrecht
 §3
 
@@ -64,11 +59,12 @@ in der Gemeinde, wo die stimmberechtigte Person wohnt und angemeldet ist.
 Fahrende stimmen in ihrer Heimatgemeinde.
 1
 
-SRSZ 1.2.2019
+SRSZ 1.2.2023
 
 1
 
 120.100
+2
 Hinterlegt eine stimmberechtigte Person in einer Gemeinde statt des Heimatscheines einen Heimatausweis, erwirbt sie nur politischen Wohnsitz, wenn sie
 nachweist, dass sie am Ort, wo der Heimatschein liegt, nicht im Stimmregister
 eingetragen ist.
@@ -77,7 +73,6 @@ Wechselt eine stimmberechtigte Person während der letzten vier Wochen vor
 einem Urnengang den politischen Wohnsitz, erhält sie am neuen Wohnsitz das
 Stimmmaterial für diesen Urnengang nur gegen den Nachweis, dass sie das
 Stimmrecht nicht bereits am bisherigen politischen Wohnsitz ausgeübt hat.
-2
 
 §69
 
@@ -96,7 +91,7 @@ gewählt haben.
 5. Wählbarkeit
 
 Als Mitglied des Ständerates, einer kantonalen Behörde sowie einer Behörde
-eines Bezirks oder einer Gemeinde ist grundsätzlich jede im Kanton stimmberechtigte Person wählbar.
+eines Bezirks oder einer Gemeinde ist grundsätzlich jede im Kanton stimmberechtigte Person wählbar, die gültig vorgeschlagen worden ist.
 2
 Vorbehalten bleiben besondere Wählbarkeitsvoraussetzungen, namentlich für
 die Wahl in den Regierungsrat und für Mitglieder der Gerichte.
@@ -114,21 +109,21 @@ Ehegatten, Personen in eingetragener Partnerschaft oder Personen, die in gerader
 1. Stimmregister
 a) Inhalt und Führung
 
+1
 Die Gemeinde führt ein aktuelles Verzeichnis aller in Angelegenheiten des
 Bundes, des Kantons, des Bezirks und der Gemeinde stimmberechtigten Personen. Der Gemeinderat bezeichnet eine amtliche Stelle, die das Stimmregister
 führt.
 2
 Vor einer Wahl oder Abstimmung sind Eintragungen bis zum fünften Vortag des
 Wahl- und Abstimmungstages vorzunehmen, wenn feststeht, dass die Voraussetzungen zur Teilnahme am Abstimmungstag erfüllt sind.
-1
+3
+Der Regierungsrat kann Vorschriften über die einheitliche Führung der Stimmregister erlassen; er kann überdies die Führung des Stimmregisters der stimmbe-
 
 2
 
 120.100
-Der Regierungsrat kann Vorschriften über die einheitliche Führung der Stimmregister erlassen; er kann überdies die Führung des Stimmregisters der stimmberechtigten Auslandschweizer der Gemeinde Schwyz übertragen oder es zentral
+rechtigten Auslandschweizer der Gemeinde Schwyz übertragen oder es zentral
 durch die Kantonsverwaltung führen lassen.
-3
-
 § 10
 
 b) Einsicht
@@ -148,13 +143,13 @@ Derartige Beschwerden sind beim Gemeinderat anzubringen.
 
 d) Weitergabe der Daten
 
+1
 Die politischen Parteien und öffentlich-rechtlichen Körperschaften im Sinne
 von § 75 der Kantonsverfassung können von den Gemeinden verlangen, dass sie
 ihnen einmal jährlich Name, Adresse und Jahrgang der Stimmberechtigten zur
 Verfügung stellen.
 2
 Die Verwendung dieser Daten zu kommerziellen Zwecken ist untersagt.
-1
 
 § 13 15
 
@@ -174,18 +169,17 @@ aa) für eidgenössische und kantonale Urnengänge
 
 Der Regierungsrat bezeichnet die Termine für die Erneuerungswahlen in den
 Ständerat, in den Kantonsrat und den Regierungsrat, ebenso die Termine für
-
-1
-
-SRSZ 1.2.2019
-
-3
-
-120.100
 Ersatzwahlen in diese Behörden und in den Nationalrat während einer Amtsdauer.
 2
 Der Regierungsrat setzt die Volksabstimmungen über kantonale Sachvorlagen
 fest.
+1
+
+SRSZ 1.2.2023
+
+3
+
+120.100
 § 17 18
 
 bb) für andere Urnengänge
@@ -225,26 +219,28 @@ Nachwahl
 b) die Behörden, die zu bestellen oder zu vervollständigen und die Sitze, die zu
 besetzen sind
 c) die Frist für die Einreichung von Wahlvorschlägen für den ersten Wahlgang
-und für eine allfällige Nachwahl.
+und für eine allfällige Nachwahl;
+d) den Hinweis auf die Pflicht zur Offenlegung der Finanzierung und der Interessenbindungen gemäss Transparenzgesetz vom 6. Februar 2019 21.
 3
 Die Veröffentlichung für Abstimmungen muss enthalten:
 a) das Datum der Abstimmung
-b) den Gegenstand bzw. die Gegenstände der Abstimmung.
+b) den Gegenstand bzw. die Gegenstände der Abstimmung;
+c) den Hinweis auf die Pflicht zur Offenlegung der Finanzierung gemäss Transparenzgesetz vom 6. Februar 2019 22.
 1
 
-§ 20 21
+§ 20 23
 
 2. Vorbereitung
 a) Material
 
 Der Kanton stellt den Gemeinden für die vom Regierungsrat angeordneten
 Wahlen und Abstimmungen alle erforderlichen Drucksachen (Vorlagen, Kuverts,
-1
+Wahl- und Stimmzettel, Protokolle) zur Verfügung. Ausgenommen sind die Wahlzettel für die Kantonsratswahlen und für die Erneuerungswahlen der Bezirks1
 
 4
 
 120.100
-Wahl- und Stimmzettel, Protokolle) zur Verfügung. Ausgenommen sind die Wahlzettel für die Kantonsratswahlen und für die Erneuerungswahlen der Bezirksund Gemeindebehörden. Für andere Wahlen und Abstimmungen beschafft die
+und Gemeindebehörden. Für andere Wahlen und Abstimmungen beschafft die
 Behörde, die sie anordnet, das Material.
 2
 Die Staatskanzlei erstellt vor jeder kantonalen Gesamterneuerungswahl eine
@@ -255,7 +251,7 @@ so, dass alle Stimmberechtigten sie erhalten:
 a) bei Abstimmungen spätestens drei und frühestens vier Wochen vor dem
 Abstimmungstag;
 b) bei Wahlen spätestens zehn Tage vor dem Wahltag.
-§ 21 22
+§ 21 24
 
 b) Lokale
 
@@ -275,7 +271,7 @@ c) Urnen
 
 Jede Gemeinde beschafft für jedes Stimmlokal eine solide, verschliessbare Urne,
 deren Einwurf so beschaffen ist, dass aus der verschlossenen Urne nichts entnommen werden kann.
-§ 23 23
+§ 23 25
 
 d) Wahl- und Abstimmungsbüro (Kommission)
 
@@ -293,19 +289,17 @@ des Gemeinderates Ersatzmitglieder.
 Der Gemeinderat kann das Wahl- und Abstimmungsbüro durch weitere Personen ergänzen. Die Vorstände politischer Parteien oder je 20 Stimmberechtigte
 sind zudem befugt, spätestens zehn Tage vor dem Wahl- und Abstimmungssonntag je ein Mitglied des Wahl- und Abstimmungsbüros zu bezeichnen, die in
 gleicher Weise wie die anderen Stimmenzähler bei der Ermittlung des Ergebnisses mitwirken.
+4
+Die Mitglieder des Wahl- und Abstimmungsbüros unterliegen dem Wahl- und
+Abstimmungsgeheimnis.
 1
 
-SRSZ 1.2.2019
+SRSZ 1.2.2023
 
 5
 
 120.100
-Die Mitglieder des Wahl- und Abstimmungsbüros unterliegen dem Wahl- und
-Abstimmungsgeheimnis.
-
-4
-
-§ 23a 24
+§ 23a 26
 
 3. Anmeldeverfahren bei Majorzwahlen;
 a) Wahlvorschläge
@@ -324,7 +318,7 @@ Jeder Wahlvorschlag muss eine Bezeichnung tragen, die ihn eindeutig von
 andern Wahlvorschlägen unterscheidet.
 1
 
-§ 23b 25
+§ 23b 27
 
 b) Unterzeichnung, Vertretung
 
@@ -341,10 +335,11 @@ Die unterzeichnenden Stimmberechtigten haben eine Vertretung des Wahlvorschlags 
 erstunterzeichnende Person als Vertretung, die zweitunterzeichnende als Stellvertretung.
 1
 
-§ 23c 26
+§ 23c 28
 
 c) Überprüfung, Bereinigung
 
+1
 Die Einreichungsstelle überprüft die Erfüllung der Anforderungen und versieht
 jeden Wahlvorschlag mit einer Ordnungsnummer.
 2
@@ -353,30 +348,29 @@ Bei Mängeln wird der Vertretung des Wahlvorschlags eine kurze Frist zur Behebun
 Wird ein Mangel nicht fristgemäss behoben, so ist der Wahlvorschlag ungültig.
 Betrifft der Mangel nur eine vorgeschlagene Person, so wird lediglich deren
 Name gestrichen.
-1
 
-§ 23d 27
+§ 23d 29
 
 d) Veröffentlichung, Herstellung, Zusendung
 
 Das nach § 20 zuständige Gemeinwesen veröffentlicht die bereinigten Wahlvorschläge im Amtsblatt oder in ortsüblicher Weise.
-
+2
+Es erstellt Wahlzettel, auf denen die Bezeichnung, die Ordnungsnummer sowie
+mindestens Name, Vorname und Adresse der vorgeschlagenen Personen vorgedruckt sind. Es stellt zusätzlich der Vertretung des Wahlvorschlags auf ihren
+Wunsch solche Wahlzettel zur Verfügung, wobei die Selbstkosten in Rechnung
+gestellt werden können.
 1
 
 6
 
 120.100
-Es erstellt Wahlzettel, auf denen die Bezeichnung, die Ordnungsnummer sowie
-mindestens Name, Vorname und Adresse der vorgeschlagenen Personen vorgedruckt sind. Es stellt zusätzlich der Vertretung des Wahlvorschlags auf ihren
-Wunsch solche Wahlzettel zur Verfügung, wobei die Selbstkosten in Rechnung
-gestellt werden können.
-3
 Die Gemeinden lassen den Stimmberechtigten bis spätestens zehn Tage vor
 dem Wahltag die amtlichen Wahlzettel, das heisst einen leeren Wahlzettel und
 einen vollständigen Satz der Wahlzettel mit den im Vorverfahren vorgeschlagenen Personen, zustellen.
-2
 
-§ 23e 28
+3
+
+§ 23e 30
 
 e) Zweiter Wahlgang
 
@@ -388,7 +382,7 @@ die Einreichung von Wahlvorschlägen schriftlich zurückgezogen.
 1
 2
 
-§ 23f 29
+§ 23f 31
 
 4. Gemeinsamer Wahlkreis
 
@@ -397,7 +391,7 @@ gemeinsam für die Anordnung und Vorbereitung der Wahl zuständig. Sie können
 diese Befugnis auch der Behörde eines beteiligten Gemeinwesens übertragen.
 
 5. Gemeinsame Vorschriften für die Durchführung von Wahlen und Abstimmungen
-§ 24 30
+§ 24 32
 
 1. Sicherungsvorkehren
 a) Aufstellung und Aufbewahrung der Urnen
@@ -410,7 +404,7 @@ ist.
 Urnen, die mehrmals gebraucht werden, sind so zu verwahren, dass ihr Inhalt
 auch in der Zwischenzeit weder kontrolliert noch verändert werden kann.
 
-§ 25 31
+§ 25 33
 
 b) Überwachung der Urne und Ordnung im Stimmlokal
 
@@ -421,27 +415,29 @@ Diese sorgen dafür, dass niemand an der freien Ausübung seines Stimmrechts
 oder an der Wahrung des Geheimnisses gestört wird.
 1
 
-SRSZ 1.2.2019
-
-7
-
-120.100
-§ 26 32
+§ 26 34
 
 2. Zeit der Wahlen und Abstimmungen
 a) Sonntag
 
 Die Haupturne wird am Sonntag zwischen 10 Uhr und 11 Uhr zur Benützung
 durch die Stimmberechtigten im Stimmlokal aufgestellt.
-2
+
+1
+
+SRSZ 1.2.2023
+
+7
+
+120.100
 Für Filialurnen setzt der Gemeinderat die Abstimmungszeiten fest, jedoch
 längstens bis Sonntag 11 Uhr.
 3
 Am Sonntag nach 11 Uhr abgegebene oder eingehende Stimmen werden nicht
 berücksichtigt.
-1
+2
 
-§ 27 33
+§ 27 35
 
 b) vorausgehende Werktage
 
@@ -453,10 +449,11 @@ auf oder bieten den Stimmberechtigten die Gelegenheit, das Stimmrecht in
 Form der brieflichen Stimmabgabe auf der Gemeindekanzlei auszuüben.
 1
 
-§ 28 34
+§ 28 36
 
 3. Wahl- und Abstimmungsvorgang
 
+1
 Die Stimmberechtigten können ihr Stimmrecht entweder durch persönliche
 Abgabe der Wahl- oder Stimmzettel an der Urne oder brieflich ausüben.
 2
@@ -469,9 +466,8 @@ Er kann die Stimmabgabe auf elektronischem Weg ermöglichen, sofern die
 technischen und organisatorischen Voraussetzungen für die korrekte Erfassung
 aller Stimmen und für die Wahrung des Stimmgeheimnisses erfüllt sind und
 Missbräuche ausgeschlossen werden können.
-1
 
-§ 29 35
+§ 29 37
 
 4. Ermittlung des Ergebnisses
 a) Aufgabe des Wahl- und Abstimmungsbüros
@@ -485,20 +481,18 @@ dürfen bei der Ermittlung des Ergebnisses dieser Wahl nicht mitwirken.
 3
 Der Ausschuss des Wahl- und Abstimmungsbüro entscheidet über die Gültigkeit oder Ungültigkeit der Stimmabgabe sowie über die Gültigkeit oder Ungültigkeit der eingereichten Wahl- und Abstimmungszettel. Der entsprechende Ungültigkeitsgrund wird auf den Unterlagen oder den Wahl- und Abstimmungszetteln
 vermerkt.
+4
+Vorbehalten bleiben Entscheide der Rechtsmittelinstanz und der Behörde,
+welche das Wahl- und Abstimmungsergebnis erwahrt.
 1
+
+§ 30 38
 
 8
 
-120.100
-Vorbehalten bleiben Entscheide der Rechtsmittelinstanz und der Behörde,
-welche das Wahl- und Abstimmungsergebnis erwahrt.
-
-4
-
-§ 30 36
-
 b) Vorbereitung der Auszählung und Öffnung der Urnen
 
+120.100
 Eine mindestens drei Mitglieder umfassende Delegation des Wahl- und Abstimmungsbüros kann beauftragt werden, die eingegangenen Briefstimmen vor
 Urnenschluss für die Auszählung vorzubereiten.
 2
@@ -509,7 +503,7 @@ geöffnet.
 Die Inhalte der verschiedenen Urnen werden vor der Auszählung vermischt.
 1
 
-§ 30a 37
+§ 30a 39
 
 c) Ungültige Stimmabgabe
 
@@ -524,7 +518,7 @@ e) sich im Rücksendekuvert mehr Stimmkuverts als unterschriebene Stimmrechtsaus
 Ebenfalls ungültig sind in die Urne gelegte ungestempelte Stimmkuverts.
 1
 
-§ 31 38
+§ 31 40
 
 d) Entscheid in Streitfällen
 
@@ -534,7 +528,7 @@ Präsident den Stichentscheid.
 Entscheide können nur zusammen mit dem Endergebnis der Wahl oder Abstimmung angefochten werden.
 1
 
-§ 32 39
+§ 32 41
 
 e) Protokoll
 
@@ -547,32 +541,32 @@ die Zahl der gültigen und der leeren Stimmen bei Wahlen sowie das Ergebnis
 der Wahl oder Abstimmung;
 e) die Unterschriften des Präsidenten und von mindestens einem weiteren
 Mitglied des Wahl- und Abstimmungsbüros.
-
-SRSZ 1.2.2019
-
-9
-
-120.100
-§ 33 40
+§ 33 42
 
 f) erste Meldung
 
 Das Wahl- und Abstimmungsbüro meldet die Ergebnisse aller eidgenössischen
 und kantonalen Wahlen und Abstimmungen unmittelbar nach der Ermittlung an
 die Staatskanzlei.
-§ 34 41
+
+SRSZ 1.2.2023
+
+9
+
+120.100
+§ 34 43
 
 g) Material
 aa) Zustellung und Aufbewahrung
 
+1
 Die Gemeinden haben der Staatskanzlei spätestens am Tag nach dem Abstimmungssonntag das Protokoll über das Ergebnis der Auszählung von eidgenössischen und kantonalen Urnengängen zuzustellen.
 2
 Die gebrauchten Rücksendekuverts, Stimmkuverts, Stimm- und Wahlzettel
 sowie Stimmrechtsausweise sind in der durch das Auszählverfahren bewirkten
 Sortierung von der Gemeinde zu verpacken und verschlossen aufzubewahren.
-1
 
-§ 35 42
+§ 35 44
 
 bb) Vernichtung und Archivierung
 
@@ -586,17 +580,16 @@ Wahl oder Abstimmung vernichtet.
 Die Protokoll-Doppel sind im Gemeindearchiv aufzubewahren.
 
 6. Wahlen
-§ 36 43
+§ 36 45
 
 1. Grundsatz
 
-Bei Majorzwahlen kann mit einem amtlichen Wahlzettel oder mit einem andern
-Wahlzettel gültig gestimmt werden.
+1
+Bei Majorzwahlen kann nur mit einem amtlichen gedruckten oder leeren Wahlzettel gültig gewählt werden. Das Abändern und das Ausfüllen haben handschriftlich zu erfolgen.
 2
 Im Stimmlokal dürfen keine Wahlzettel zur freien Bedienung aufgelegt werden.
-1
 
-§ 37 44
+§ 37 46
 
 2. Ungültige und leere Wahlzettel
 
@@ -606,26 +599,22 @@ b) Wahlzettel, die anders als handschriftlich ausgefüllt oder geändert sind;
 c) Wahlzettel, die ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten;
 d) Wahlzettel, die unleserlich sind oder aus anderen Gründen nicht erkennen
 lassen, wen der Wähler wählen will;
-e) gedruckte oder sonst wie vervielfältigte Wahlzettel, die ohne Berücksichtigung handschriftlicher Zusätze mehr Namen enthalten, als Mandate zu besetzen sind.
+e) andere als amtliche Wahlzettel.
 2
-Bei Proporzwahlen sind überdies gedruckte oder sonst wie vervielfältigte Wahlzettel ungültig, die nicht mit einem amtlich veröffentlichten Wahlvorschlag
-übereinstimmen.
+Befinden sich für dieselbe Wahl mehrere mit Namenangaben versehene Wahlzettel im gleichen Stimmkuvert, sind alle ungültig.
+3
+Leere Wahlzettel werden gesondert beiseite gelegt und zählen nicht zu den
+gültigen Wahlzetteln.
 1
+
+§ 37a 47
+§ 38 48
 
 10
 
-120.100
-Befinden sich für dieselbe Wahl mehrere mit Namenangaben versehene Wahlzettel im gleichen Stimmkuvert, sind alle ungültig.
-4
-Leere Wahlzettel werden gesondert beiseite gelegt und zählen nicht zu den
-gültigen Wahlzetteln.
-3
-
-§ 37a 45
-§ 38 46
-
 3. Zu bereinigende Wahlzettel
 
+120.100
 Die Namen von nicht wählbaren Personen sind auf den Wahlzetteln zu streichen.
 2
 Ebenso werden die überzähligen Namen wählbarer Personen gestrichen, wenn
@@ -636,7 +625,7 @@ sind, so sind die letzten überzähligen Namen von rechts nach links und von
 unten nach oben zu streichen.
 1
 
-§ 39 47
+§ 39 49
 
 4. Entscheid über Streichung von Namen
 
@@ -647,7 +636,7 @@ Vorbehalten bleibt der Entscheid der Rechtsmittelinstanz oder der Behörde,
 welche die Wahlergebnisse erwahrt.
 1
 
-§ 40 48
+§ 40 50
 
 5. Besondere Vorschriften für Majorzwahlen
 a) Grundsatz
@@ -658,8 +647,10 @@ Rechtssatz das Verhältniswahlverfahren vorschreibt.
 2
 Bei diesem Verfahren kann für dieselbe Person nicht mehr als eine Stimme
 abgeben werden.
+3
+Die Stimme kann nur für Personen abgegeben werden, die im Anmeldeverfahren gültig zur Wahl vorgeschlagen worden sind.
 
-§ 41 49
+§ 41 51
 
 b) Erster Wahlgang
 aa) Absolutes Mehr
@@ -672,31 +663,33 @@ die doppelte Anzahl der zu vergebenden Sitze geteilt. Die erste über diesem
 Teilungsergebnis liegende ganze Zahl ist das absolute Mehr.
 1
 
-§ 42 50
+§ 42 52
 
 bb) Ergebnis bei überzähligen Kandidaten
 
 Wenn bei der Wahl einer Kollegialbehörde mehr Personen das absolute Mehr
 erreichen, als Sitze zu besetzen sind, so sind die Personen mit den höchsten
 Stimmenzahlen gewählt.
-
-SRSZ 1.2.2019
-
-11
-
-120.100
-§ 43 51
+§ 43 53
 
 c) Zweiter Wahlgang
 
 Wenn bei einer Einzelwahl niemand oder bei der Wahl einer Kollegialbehörde
 weniger Personen das absolute Mehr erreichen, als Sitze zu vergeben sind, so
 wird ein zweiter Wahlgang angeordnet.
-2
-Dabei ist gewählt, wer die meisten Stimmen erhalten hat.
+
 1
 
-§ 44 52
+SRSZ 1.2.2023
+
+11
+
+120.100
+2
+
+Dabei ist gewählt, wer die meisten Stimmen erhalten hat.
+
+§ 44 54
 
 d) Los bei Stimmengleichheit
 
@@ -712,10 +705,11 @@ Es wird Protokoll geführt.
 1
 2
 
-§ 44a 53
+§ 44a 55
 
 e) Stille Wahl
 
+1
 Sind bis zum Ablauf der Anmeldefrist (§ 23a Abs. 1) für den zweiten Wahlgang
 nicht mehr Personen gültig zur Wahl vorgeschlagen worden, als Sitze zu vergeben sind, werden die Vorgeschlagenen als in stiller Wahl gewählt erklärt. Für
 diese Erklärung ist der Regierungsrat zuständig, wenn der Kanton den Wahlkreis
@@ -723,36 +717,36 @@ bildet, der Bezirksrat, wenn der Bezirk den Wahlkreis bildet und der Gemeinderat
 2
 Gleichzeitig macht die nach Abs. 1 zuständige Behörde bekannt, dass kein
 Wahlgang oder nur ein Wahlgang für die unbesetzt gebliebenen Sitze stattfindet.
-1
 
 7. Abstimmungen
-§ 45 54
+§ 45 56
 
 1. Eidgenössische Abstimmungen
 
 Bei eidgenössischen Abstimmungen üben die Stimmberechtigten ihr Stimmrecht
 mit den von der Bundeskanzlei gelieferten Stimmzetteln aus.
-§ 46 55
+§ 46 57
 
 2. Kantonale Abstimmungen
 a) im Allgemeinen
 
+1
 Für jede kantonale Volksabstimmung beschafft die Staatskanzlei einen Stimmzettel, auf dem die Stimmberechtigten gefragt werden, ob sie die Vorlage oder
 das Volksbegehren, worüber abzustimmen ist, annehmen wollen.
 2
 Wer für die Annahme stimmt, schreibt ja, wer für die Verwerfung stimmt, nein.
+
+§ 46a 58
+
+b) bei Initiative und Gegenvorschlag
+
+Stellt der Kantonsrat einer Initiative einen Gegenvorschlag gegenüber, so werden den Stimmberechtigten auf demselben Stimmzettel folgende Fragen vorgelegt:
+1. Wollen Sie die Initiative «...(Titel)...» annehmen?
 1
 
 12
 
 120.100
-§ 46a 56
-
-b) bei Initiative und Gegenvorschlag
-
-1
-Stellt der Kantonsrat einer Initiative einen Gegenvorschlag gegenüber, so werden den Stimmberechtigten auf demselben Stimmzettel folgende Fragen vorgelegt:
-1. Wollen Sie die Initiative «...(Titel)...» annehmen?
 2. Wollen Sie den Gegenvorschlag des Kantonsrates «...(Titel) vom...» annehmen?
 3. Falls sowohl die Initiative als auch der Gegenvorschlag des Kantonsrates
 angenommen werden: Soll die Initiative (1) oder der Gegenvorschlag (2) in
@@ -770,18 +764,16 @@ Werden sowohl Initiative als auch Gegenvorschlag angenommen, entscheidet
 das Ergebnis der dritten Frage. In Kraft tritt die Vorlage, die bei dieser Frage
 mehr Stimmen erzielt; bei gleicher Stimmenzahl tritt jene Vorlage in Kraft, die
 mehr Ja-Stimmen erzielt hat.
-
-§ 47 57
+§ 47 59
 
 3. Bezirks- und Gemeindeabstimmungen
 
 Die für kantonale Abstimmungen geltenden Vorschriften sind sinngemäss auch
 für die Abstimmungen über Sachgeschäfte der Gemeinden und Bezirke anwendbar.
-§ 48 58
+§ 48 60
 
 4. Zusammentreffen verschiedener Abstimmungen
 
-1
 Finden am gleichen Tag mehrere kantonale Volksabstimmungen statt, so werden die Stimmzettel auf einem perforierten Papier aneinander gefügt.
 2
 Die Zahl der in Betracht fallenden Stimmen und die Ergebnisse werden für
@@ -791,8 +783,9 @@ Diese Vorschriften gelten auch beim Zusammentreffen mehrerer Bezirks- und
 Gemeindeabstimmungen.
 4
 Der Regierungsrat kann auch andere zweckmässige Verfahren bewilligen.
+1
 
-§ 49 59
+§ 49 61
 
 5. Ungültige und leere Stimmzettel
 
@@ -802,42 +795,40 @@ b) Stimmzettel, die unleserlich sind oder aus anderen Gründen nicht erkennen
 lassen, was der Stimmende will;
 c) Stimmzettel mit ehrverletzendem oder beleidigendem Inhalt;
 d) Stimmzettel, die mit Maschinenschrift ausgefüllt sind.
-
-1
-
-SRSZ 1.2.2019
-
-13
-
-120.100
+2
 Befinden sich für dieselbe Abstimmung mehrere Stimmzettel im gleichen
 Stimmkuvert, sind alle ungültig.
 3
 Leere Stimmzettel werden gesondert beiseite gelegt und zählen nicht zu den
 gültigen Stimmzetteln.
-2
+1
 
-§ 49a 60
+§ 49a 62
 
+SRSZ 1.2.2023
+
+13
+
+120.100
 8. Veröffentlichung, Anfechtung und Erwahrung der Ergebnisse
 § 50
 
 1. Eidgenössische Wahlen und Abstimmungen
 
-1
 Die Ergebnisse der Nationalratswahlen und der eidgenössischen Volksabstimmungen sind im Amtsblatt zu veröffentlichen und dem Bundesrat zu melden.
 2
 Hiefür sowie für die Anfechtung und die Erwahrung dieser Ergebnisse gelten
 die Vorschriften des Bundesrechts.
+1
 
-§ 51 61
+§ 51 63
 
 2. Kantonale Wahlen und Abstimmungen
 a) Veröffentlichung
 
 Die Ergebnisse aller kantonalen Volkswahlen und Volksabstimmungen sind im
 Amtsblatt zu veröffentlichen.
-§ 52 62
+§ 52 64
 
 b) Prüfung von Amtes wegen
 
@@ -852,7 +843,7 @@ Präsident des Wahl- und Abstimmungsbüros, dessen Meldung überprüft wird,
 einzuladen.
 1
 
-§ 52a 63
+§ 52a 65
 
 c) Erwahrung
 
@@ -865,17 +856,18 @@ Der Regierungsrat sowie die Bezirks- und Gemeinderäte stellen das Ergebnis
 von Wahlen oder Abstimmungen amtlich fest, sobald feststeht, dass keine Einsprachen oder Beschwerden eingegangen sind, oder sobald über diese rechtskräftig entschieden worden ist.
 1
 
-14
-
-120.100
-§ 53 64
+§ 53 66
 
 d) Einsprachen bei Kantons- und Regierungsratswahlen
 
 Einsprachen gegen Unregelmässigkeiten bei der Vorbereitung oder das Ergebnis von Kantons- und Regierungsratswahlen sind innert drei Tagen beim Regierungsrat einzureichen. Die Frist für Einsprachen gegen Unregelmässigkeiten bei
 der Vorbereitung beginnt mit Entdeckung des Einsprachegrundes und gegen das
 Ergebnis mit dessen Veröffentlichung.
-2
+1
+
+14
+
+120.100
 Der Regierungsrat entscheidet über Einsprachen gegen Unregelmässigkeiten
 bei der Vorbereitung der Wahlen endgültig. Kann ein Entscheid erst nach dem
 Wahltag erfolgen, geht die Zuständigkeit an den Kantonsrat gemäss Abs. 3 über.
@@ -883,9 +875,9 @@ Wahltag erfolgen, geht die Zuständigkeit an den Kantonsrat gemäss Abs. 3 über
 Einsprachen gegen die Ergebnisse der Wahlen übermittelt der Regierungsrat
 mit Bericht und Antrag dem Kantonsrat, der gleichzeitig mit der Erwahrung
 endgültig entscheidet. Vorbehalten bleibt die Beschwerde ans Bundesgericht.
-1
+2
 
-§ 53a 65
+§ 53a 67
 
 e) Einsprachen bei Ständeratswahlen
 
@@ -898,7 +890,7 @@ endgültig.
 Vorbehalten bleibt die Beschwerde ans Bundesgericht.
 1
 
-§ 53b 66
+§ 53b 68
 
 f) Beschwerde in anderen Fällen
 
@@ -916,35 +908,35 @@ Die Beschwerdefrist beträgt zehn Tage. Sie wird eröffnet mit der Zustellung de
 Verfügung, wenn eine solche Anfechtungsgegenstand ist, sonst mit der Entdeckung des Beschwerdegrundes, spätestens aber mit dem Versammlungs-, Wahloder Abstimmungstag.
 1
 
-§ 54 67
+§ 54 69
 
 3. Kassationsgründe
 
 Es darf kein Ergebnis einer Wahl oder Abstimmung anerkannt werden, das den
 Willen der Stimmenden nicht zuverlässig und unverfälscht wiedergibt.
-
-1
-
-SRSZ 1.2.2019
-
-15
-
-120.100
+2
 Die zuständigen Instanzen weisen Einsprachen und Beschwerden ohne nähere
 Prüfung ab oder erwahren das Ergebnis, wenn die gerügten Unregelmässigkeiten
 weder nach ihrer Art noch nach ihrem Umfang dazu geeignet sind, das Ergebnis
 der Wahl oder Abstimmung wesentlich zu beeinflussen.
+1
 
-2
-
-§ 54a 68
+§ 54a 70
 
 4. Amtsantritt Ständerat
 
 Nach Erneuerungswahlen nehmen neu Gewählte erst dann Einsitz im Ständerat, wenn beide Mitglieder rechtskräftig gewählt sind.
-2
-Für die Mitglieder des Ständerates beginnt die Amtsdauer mit ihrer Vereidigung und endet mit dem Amtsantritt der neuen Mitglieder.
+
 1
+
+SRSZ 1.2.2023
+
+15
+
+120.100
+Für die Mitglieder des Ständerates beginnt die Amtsdauer mit ihrer Vereidigung und endet mit dem Amtsantritt der neuen Mitglieder.
+
+2
 
 9. Strafbestimmungen
 § 55
@@ -953,7 +945,7 @@ Für die Mitglieder des Ständerates beginnt die Amtsdauer mit ihrer Vereidigung
 
 Die Hinderung und Störung von Wahlen und Abstimmungen und andere Vergehen gegen den Volkswillen werden nach den Vorschriften des Bundesstrafrechts
 geahndet.
-§ 56 69
+§ 56 71
 
 2. Kantonales Strafrecht
 
@@ -961,12 +953,12 @@ Das planmässige Einsammeln, Ausfüllen oder Abändern von Wahlzetteln und das
 Verteilen so ausgefüllter oder abgeänderter Wahlzettel wird mit Busse bestraft.
 
 10. Schlussbestimmungen
-§ 57 70
+§ 57 72
 
 1. Abänderung bisherigen Rechts
 
 Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden und
-Bezirke 71 wird wie folgt geändert:
+Bezirke 73 wird wie folgt geändert:
 
 § 18
 1
@@ -978,21 +970,21 @@ von Ort, Zeit und Geschäftsverzeichnis. Der Einladung sind die Beratungsunterla
 Die vollständigen Unterlagen zu den Geschäften der Gemeindeversammlung
 sind, soweit sie nicht der Geheimhaltung unterliegen, vom Versand der Einladung an zur Einsichtnahme der Stimmberechtigten auf der Gemeindekanzlei
 öffentlich aufzulegen.
-
-16
-
-120.100
-
 § 19 und Überschrift: Vorbereitung
 Abs. 2 wird aufgehoben.
 § 32 Abs. 1 und 3 (neu)
-1
 Als Gemeinderat ist jede im Kanton stimmberechtigte Person wählbar.
 3
 Sind bei einer Erneuerungswahl gleichzeitig Gemeinderatssitze mit vier- und
 zweijähriger Amtsdauer zu besetzen, gilt für die Gewählten jene Amtsdauer, für
 die sie sich mit der Unterzeichnung ihres Wahlvorschlags zur Verfügung gestellt
 haben. Reichen die Sitze mit entsprechender Amtsdauer hiefür nicht aus, ist die
+1
+
+16
+
+120.100
+
 höhere Stimmenzahl unter diesen Gewählten massgebend; verbleiben hingegen
 Sitze für beide Amtsdauern, werden unter den weitern Gewählten solche mit
 vierjähriger Amtsdauer in der Reihenfolge ihrer Stimmenzahl verteilt. Bei Stimmengleichheit entscheidet das Los.
@@ -1004,16 +996,16 @@ sechs Monate vor den allgemeinen Erneuerungswahlen eintritt.
 2. Aufhebung früheren Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse aufgehoben, namentlich:
-a) die Abstimmungsverordnung vom 27. Juni 1922 mit allen seitherigen Abänderungen,72
+a) die Abstimmungsverordnung vom 27. Juni 1922 mit allen seitherigen Abänderungen, 74
 b) der Regierungsratsbeschluss vom 17. März 1934 betreffend den Ausschluss
-vom Stimmrecht gemäss § 70 Buchstabe h der Kantonsverfassung.73
-§ 59 74
+vom Stimmrecht gemäss § 70 Buchstabe h der Kantonsverfassung. 75
+§ 59 76
 
 3. Referendum, Publikation, Inkrafttreten
 
 Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten75 in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten 77 in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
 des Inkrafttretens.
@@ -1025,56 +1017,43 @@ GS 15-797 mit Änderungen vom 6. Juni 1974 (GS 16-472), vom 27. Januar 1993 (GS 
 2005 (GS 21-25), vom 23. November 2005 (GS 21-39), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61i), vom 13. Dezember 2006 (GOG, GS 21-120a), vom 14. September 2011
 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14b), vom 25. September 2013
 (KRB Anpassung an neue Kantonsverfassung, GS 23-80b), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. März 2015 (GS 24-29), vom 25. Oktober
-2017 (GOG, GS 25-10b) und vom 14. März 2018 (KRB betr. die Zusammenarbeit der Justizbehörden der Gemeinden und Bezirke, GS 25-25a).
+2017 (GOG, GS 25-10b), vom 14. März 2018 (KRB betr. die Zusammenarbeit der Justizbehörden
+der Gemeinden und Bezirke, GS 25-25a) und vom 6. Februar 2019 (TPG, GS 25-45a).
 2
 Angenommen in der Volksabstimmung vom 6. Juni 1971 mit 7 152 Ja gegen 3 973 Nein (Abl
 1971 526). Änderungen vom 27. Januar 1993 angenommen in der Volksabstimmung vom 6. Juni
+1993 mit 16 967 Ja gegen 14 826 Nein (AbI 1993 735), vom 10. Februar 1999 angenommen in
+der Volksabstimmung vom 18. April 1999 mit 17 996 Ja gegen 14 403 Nein (Abl 1999 621),
+vom 25. Mai 2005 angenommen in der Volksabstimmung vom 25. September 2005 mit 31 371
+Ja gegen 15 643 Nein (Abl 2005 1556), vom 23. November 2005 angenommen in der Volksabstimmung vom 12. Februar 2006 mit 24 402 Ja gegen 8 263 Nein (Abl 2006 274), vom 25.
+März 2015 angenommen in der Volksabstimmung vom 5. Juni 2016 mit 29 195 Ja gegen 14 788
+Nein (Abl 2016 1336) und vom 6. Februar 2019 angenommen in der Volksabstimmung vom 19.
+Mai 2019 mit 24 713 Ja gegen 20 687 Nein (Abl 2019 1204).
+3
+Abs. 2 in der Fassung vom 13. Dezember 2006; Abs. 3 neu eingefügt am 25. März 2015.
+4
+SRSZ 234.110.
+5
+SRSZ 231.110.
+6
+Aufgehoben am 10. Februar 1999.
 
-SRSZ 1.2.2019
+SRSZ 1.2.2023
 
 17
 
 120.100
-1993 mit 16 967 Ja gegen 14 826 Nein (AbI 1993 735), vom 10. Februar 1999 angenommen in
-der Volksabstimmung vom 18. April 1999 mit 17 996 Ja gegen 14 403 Nein (Abl 1999 621),
-vom 25. Mai 2005 angenommen in der Volksabstimmung vom 25. September 2005 mit 31 371
-Ja gegen 15 643 Nein (Abl 2005 1556), vom 23. November 2005 angenommen in der Volksabstimmung vom 12. Februar 2006 mit 24 402 Ja gegen 8 263 Nein (Abl 2006 274) und vom 25.
-März 2015 angenommen in der Volksabstimmung vom 5. Juni 2016 mit 29 195 Ja gegen 14 788
-Nein (Abl 2016 1336).
-3
-Abs. 2 in der Fassung vom 13. Dezember 2006; Abs. 3 neu eingefügt am 25. März 2015.
-4
-
-SRSZ 234.110.
-
-5
-
-SRSZ 231.110.
-
-6
-
-Aufgehoben am 10. Februar 1999.
-
 7
 
 Fassung vom 14. September 2011.
 Fassung vom 10. Februar 1999.
-
-8
 9
-
 Fassung vom 10. Februar 1999; Überschrift und Abs. 1 in der Fassung vom 25. März 2015.
-
 10
-
-Fassung vom 10. Februar 1999.
-
+Abs. 2 in der Fassung vom 10. Februar 1999; Abs. 1 in der Fassung vom 6. Februar 2019.
 11
-
 Neu eingefügt am 25. September 2013.
-
 12
-
 Abs. 1 Fassung vom 10. Februar 1999; Abs. 3 Fassung vom 27. Januar 1993 und Abs. 4
 Fassung vom 23. November 2005; Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 25.
 März 2015, bisherige Abs. 3 und 4 werden zu Abs. 2 und 3.
@@ -1086,240 +1065,152 @@ Randtitel und Abs. 2 (neu) in der Fassung vom 27. Januar 1993; Abs. 1 in der Fas
 15
 Fassung vom 10. Februar 1999; Abs. 2 aufgehoben.
 16
-
 Aufgehoben am 27. Januar 1993.
-
 17
-
 Aufgehoben am 10. Februar 1999.
-
 18
-
 Abs. 1 in der Fassung vom 27. Januar 1993.
-
 19
-
 Abs. 1 in der Fassung vom 23. November 2005; Abs. 2 Fassung in der vom 10. Februar 1999;
 Abs. 3 in der Fassung vom 25. März 2015.
 20
-Abs. 1, 2 und 3 (neu) sowie Überschrift Fassung vom 10. Februar 1999.
+Abs. 1, 2 und 3 (neu) sowie Überschrift Fassung vom 10. Februar 1999; Abs. 2 Bst. d und
+Abs. 3 Bst. c neu eingefügt am 6. Februar 2019.
 21
-
-Fassung vom 10. Februar 1999.
-
+SRSZ 140.700.
 22
-
-Abs. 2 Fassung vom 10. Februar 1999; Abs. 3 Fassung vom 27. Januar 1993.
-
+SRSZ 140.700.
 23
-
-Überschrift, Abs. 1, 2, 3 und 4 in der Fassung vom 25. März 2015.
-
+Fassung vom 10. Februar 1999.
 24
-
-Neu eingefügt am 10. Februar 1999.
-
+Abs. 2 Fassung vom 10. Februar 1999; Abs. 3 Fassung vom 27. Januar 1993.
 25
-
-Neu eingefügt am 10. Februar 1999; Abs. 2 neu eingefügt am 25. März 2015, bisheriger Abs.
-2 wird zu Abs. 3.
+Überschrift, Abs. 1, 2, 3 und 4 in der Fassung vom 25. März 2015.
 26
 Neu eingefügt am 10. Februar 1999.
 27
-
-Neu eingefügt am 10. Februar 1999.
-
+Neu eingefügt am 10. Februar 1999; Abs. 2 neu eingefügt am 25. März 2015, bisheriger Abs.
+2 wird zu Abs. 3.
 28
-
 Neu eingefügt am 10. Februar 1999.
-
 29
-
-Neu eingefügt am 14. März 2018.
-
+Neu eingefügt am 10. Februar 1999.
 30
-
-Abs. 1 in der Fassung vom 25. März 2015.
-
+Neu eingefügt am 10. Februar 1999.
 31
-
-Abs. 1 in der Fassung vom 25. März 2015.
-
+Neu eingefügt am 14. März 2018.
 32
-
-Abs. 1 und 2 in der Fassung vom und Abs. 3 neu eingefügt am 25. März 2015.
-
+Abs. 1 in der Fassung vom 25. März 2015.
 33
-
+Abs. 1 in der Fassung vom 25. März 2015.
+34
+Abs. 1 und 2 in der Fassung vom und Abs. 3 neu eingefügt am 25. März 2015.
+35
 Abs. 1 Fassung vom 27. Januar 1993; Abs 2 Fassung vom und Abs. 3 aufgehoben am 10.
 Februar 1999.
-34
+36
 Abs. 1 und 3 in der Fassung vom 10. Februar 1999; Abs. 4 neu eingefügt am 23. November
 2006; Abs. 2 in der Fassung vom 25. März 2015.
-35
+37
 Überschrift, Abs. 1, 2 und 3 in der Fassung vom und Abs. 4 neu eingefügt am 25. März 2015.
-36
+38
 Überschrift in der Fassung vom 10. Februar 1999; Abs. 1 und 2 in der Fassung vom 25. März
 2015.
-37
+39
 Neu eingefügt am 25. März 2015.
+40
+Überschrift und Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 25. März 2015.
+41
+Fassung vom 25. März 2015.
+42
+Fassung vom 25. März 2015.
+43
+Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 23. November 2005; Überschrift
+(Aufzählung) in der Fassung vom 25. März 2015.
+44
+Überschrift sowie Abs. 2 und 3 Fassung vom 23. November 2005.
+45
+Abs. 2 in der Fassung vom 10. Februar 1999; Abs. 1 in der Fassung vom 6. Februar 2019.
+8
 
 18
 
 120.100
-38
-
-Überschrift und Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 25. März 2015.
-
-39
-
-Fassung vom 25. März 2015.
-
-40
-
-Fassung vom 25. März 2015.
-
-41
-
-Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 23. November 2005; Überschrift
-(Aufzählung) in der Fassung vom 25. März 2015.
-42
-Überschrift sowie Abs. 2 und 3 Fassung vom 23. November 2005.
-43
-
-Fassung vom 10. Februar 1999.
-
-44
-
-Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 und 4 neu eingefügt am 25. März 2015.
-
-45
-
-Aufgehoben am 25. März 2015.
-
 46
 
-Fassung vom 10. Februar 1999.
-
+Überschrift, Abs. 1 und 2 in der Fassung vom 25. März 2015; Abs. 1 Bst. e in der Fassung
+vom, Abs. 2 aufgehoben am 6. Februar 2019, Abs. 3 und 4 werden zu Abs. 2 und 3.
 47
-
-Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 25. März 2015.
-
+Aufgehoben am 25. März 2015.
 48
-
-Abs. 2 Fassung vom 10. Februar 1999.
-
+Fassung vom 10. Februar 1999.
 49
-
-Abs. 2 Fassung vom 23. November 2005.
-
+Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 aufgehoben am 25. März 2015.
 50
-
-Fassung vom 10. Februar 1999.
-
+Abs. 2 Fassung vom 10. Februar 1999; Abs. 3 neu eingefügt am 6. Februar 2019.
 51
-
-Abs. 1 Fassung vom 10. Februar 1999.
-
+Abs. 2 Fassung vom 23. November 2005.
 52
-
-Abs. 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. März 2015.
-
+Fassung vom 10. Februar 1999.
 53
-
-Neu eingefügt am 23. November 2005.
-
+Abs. 1 Fassung vom 10. Februar 1999.
 54
-
-Fassung vom 10. Februar 1999.
-
+Abs. 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. März 2015.
 55
-
-Überschrift Fassung vom 27. Januar 1993 und Abs. 1 Fassung vom 10. Februar 1999.
-
+Neu eingefügt am 23. November 2005.
 56
-
-Neu eingefügt am 27. Januar 1993.
-
-57
-
-Fassung vom 25. Oktober 2017.
-
-58
-
-Abs. 3 in der Fassung vom 25. März 2015.
-
-59
-
-Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. März 2015.
-Aufgehoben am 25. September 2013.
-
-60
-61
-
-Fassung vom 25. März 2015.
-
-62
-
-Abs. 1, 2 und 3 in der Fassung vom, Abs. 4 aufgehoben am 25. März 2015.
-
-63
-
-Neu eingefügt am 25. März 2015.
-
-64
-
-Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. März 2015.
-
-65
-
-Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. März 2015.
-
-66
-
-Neu eingefügt am 25. März 2015.
-
-67
-
-Abs. 1 und 2 in der Fassung vom, Abs. 3 und 4 aufgehoben am 25. März 2015.
-
-68
-
-Neu eingefügt am 25. März 2015.
-
-69
-
-Fassung vom 15. Februar 2006.
-
-70
-
 Fassung vom 10. Februar 1999.
-
+57
+Überschrift Fassung vom 27. Januar 1993 und Abs. 1 Fassung vom 10. Februar 1999.
+58
+Neu eingefügt am 27. Januar 1993.
+59
+Fassung vom 25. Oktober 2017.
+60
+Abs. 3 in der Fassung vom 25. März 2015.
+61
+Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. März 2015.
+62
+Aufgehoben am 25. September 2013.
+63
+Fassung vom 25. März 2015.
+64
+Abs. 1, 2 und 3 in der Fassung vom, Abs. 4 aufgehoben am 25. März 2015.
+65
+Neu eingefügt am 25. März 2015.
+66
+Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. März 2015.
+67
+Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 25. März 2015.
+68
+Neu eingefügt am 25. März 2015.
+69
+Abs. 1 und 2 in der Fassung vom, Abs. 3 und 4 aufgehoben am 25. März 2015.
+70
+Neu eingefügt am 25. März 2015.
 71
-
-SRSZ 152.100.
-GS 10-30.
-
+Fassung vom 15. Februar 2006.
 72
+Fassung vom 10. Februar 1999.
 73
-
-GS 11-241.
-
+SRSZ 152.100.
 74
-
-Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
-
+GS 10-30.
 75
-
+GS 11-241.
+76
+Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+77
 1. Juli 1971 (GS 15-807); Änderungen vom 10. Februar 1999 am 1. Januar 2000 (Abl 1999
 1580), vom 25. Mai 2005 am 1. Januar 2006 (Abl 2005 2075), vom 23. November 2005 am 1.
 April 2006 (Abl 2006 466), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom
 13. Dezember 2006 am 1. Juli 2008 (Abl 2008 802), vom 14. September 2011 am 1. Januar
 2013 (Abl 2012 2962), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17.
 Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. März 2015 am 1. Januar 2017
-(Abl 2016 2674), vom 28. Oktober 2017 am 1. Juli 2018 (Abl 2018 498) und vom 14. März
-2018 am 1. Januar 2019 (Abl 2018 2836) in Kraft getreten.
+(Abl 2016 2674), vom 28. Oktober 2017 am 1. Juli 2018 (Abl 2018 498), vom 14. März 2018
+am 1. Januar 2019 (Abl 2018 2836) und vom 6. Februar 2019 am 1. Juli 2022 (Abl 2022
+1366) in Kraft getreten.
 
-SRSZ 1.2.2019
+SRSZ 1.2.2023
 
 19
