@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.73.61"
 title: "Reglement über den Sozialfonds"
 lang: "fr"
-version: "2014-08-19"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.73.61/versions/5042/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.73.61/versions/8398/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4746"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement relatif au Fonds d'entraide sociale
 
-du 13.12.1988 (version entrée en vigueur le 19.08.2014)
+du 13.12.1988 (version entrée en vigueur le 01.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -27,7 +27,7 @@ Arrête:
 
 ###### Art. 1 Fondation du Fonds d'entraide sociale
 
-<sup>1</sup> Le Fonds d'entraide sociale est une fondation de droit public, bénéficiant de la réserve de l'article 59 du code civil suisse.
+<sup>1</sup> Le Fonds d'entraide sociale est une fondation de droit public, bénéficiant de la réserve de l'article 59 du code civil suisse[^1].
 
 ###### Art. 2 Constitution et alimentation du Fonds
 
@@ -49,7 +49,7 @@ Arrête:
 
 <sup>2</sup> Le Comité de gestion est composé de trois membres, dont le conseiller d'Etat-Directeur des finances qui le préside, le chef du Service du personnel et d'organisation et un représentant du personnel.
 
-<sup>3</sup> Les membres du Comité sont nommés pour la durée de la période administrative par le Conseil d'Etat. Ils sont rééligibles. Le représentant du personnel est nommé sur proposition de la Fédération des associations du personnel de l'Etat.
+<sup>3</sup> Les membres du Comité sont nommés pour la durée de la période administrative par le Conseil d'Etat. Ils sont rééligibles. La personne représentant le personnel est choisie d'entente entre les partenaires reconnus. A défaut d'entente, le Conseil d'Etat tranche sur recommandation de la Délégation du Conseil d'Etat pour les questions du personnel.
 
 ###### Art. 5 Comité de gestion – Tâches
 
@@ -142,6 +142,7 @@ BL/AGS 1988 f 397 / d 403
 | 07.11.2006 | Art. 3 | modifié | 01.01.2007 | 2006_140 |
 | 10.03.2009 | Art. 6 | modifié | 01.04.2009 | 2009_026 |
 | 19.08.2014 | Art. 6 | modifié | 19.08.2014 | 2014_066 |
+| 24.05.2022 | Art. 4 al. 3 | modifié | 01.07.2022 | 2022_063 |
 
 # Tableau des modifications – Par article
 
@@ -152,6 +153,7 @@ BL/AGS 1988 f 397 / d 403
 | Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | modifié | 07.11.2006 | 01.01.2007 | 2006_140 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4 al. 3 | modifié | 24.05.2022 | 01.07.2022 | 2022_063 |
 | Art. 6 | modifié | 24.01.2006 | 01.03.2006 | 2006_007 |
 | Art. 6 | modifié | 10.03.2009 | 01.04.2009 | 2009_026 |
 | Art. 6 | modifié | 19.08.2014 | 19.08.2014 | 2014_066 |
@@ -160,3 +162,5 @@ BL/AGS 1988 f 397 / d 403
 | Art. 11 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 11 | modifié | 24.01.2006 | 01.03.2006 | 2006_007 |
 | Art. 12 | modifié | 09.12.1998 | 01.01.1999 | BL/AGS 1998 f 623 / d 632 |
+
+[^1]: RS 210
