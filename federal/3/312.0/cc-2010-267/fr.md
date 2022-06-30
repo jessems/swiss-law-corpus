@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Code de procédure pénale suisse du 5 octobre 2007 (Code de procédure pénale, CPP)"
 short: "CPP"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-267-20210701-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-267-20220701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Code de procédure pénale suisse
 
 (Code de procédure pénale, CPP)
 
-du 5 octobre 2007 (Etat le 1<sup>er</sup> juillet 2021)
+du 5 octobre 2007 (Etat le 1<sup>er</sup> juillet 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -743,7 +743,7 @@ Les procès-verbaux de procédure relatent tous les actes essentiels de procédu
 
 <sup>4</sup> La direction de la procédure peut autoriser la personne entendue à dicter elle-même sa déposition.
 
-<sup>5</sup> A l’issue de l’audition, le procès-verbal est lu ou remis pour lecture à la personne entendue. Après en avoir pris connaissance, la personne entendue appose sa signature au bas du procès-verbal et en paraphe chaque page. Si elle refuse de lire intégralement ou de signer le procès-verbal, le refus et les motifs invoqués sont consignés au procès-verbal.
+<sup>5</sup> À l’issue de l’audition, le procès-verbal est lu ou remis pour lecture à la personne entendue. Après en avoir pris connaissance, la personne entendue appose sa signature au bas du procès-verbal et en paraphe chaque page. Si elle refuse de lire intégralement ou de signer le procès-verbal, le refus et les motifs invoqués sont consignés au procès-verbal.
 
 <sup>5bis</sup> Si, durant les débats, une audition est enregistrée par des moyens techniques, le tribunal peut renoncer à lire le procès-verbal à la personne entendue ou à le lui remettre pour lecture et à le lui faire signer. Les enregistrements doivent être versés au dossier.[^22]
 
@@ -1544,7 +1544,7 @@ Lorsque l’administration de preuves a lieu à l’étranger par commission rog
 
 <sup>2</sup>
 
-A cette fin, la direction de la procédure peut limiter de façon appropriée les droits de procédure des parties et notamment:
+À cette fin, la direction de la procédure peut limiter de façon appropriée les droits de procédure des parties et notamment:
 
 - a. assurer l’anonymat de la personne à protéger;
 - b. procéder à des auditions en l’absence des parties ou à huis clos;
@@ -2358,7 +2358,7 @@ Dans sa décision, il peut:
 
 ###### Art. 227 Demande de prolongation de la détention provisoire
 
-<sup>1</sup> A l’expiration de la durée de la détention provisoire fixée par le tribunal des mesures de contrainte, le ministère public peut demander la prolongation de la détention. Si la durée de la détention n’est pas limitée, la demande doit être présentée dans les trois mois suivant le début de la détention.
+<sup>1</sup> À l’expiration de la durée de la détention provisoire fixée par le tribunal des mesures de contrainte, le ministère public peut demander la prolongation de la détention. Si la durée de la détention n’est pas limitée, la demande doit être présentée dans les trois mois suivant le début de la détention.
 
 <sup>2</sup> Le ministère public transmet au tribunal des mesures de contrainte la demande de prolongation écrite et motivée, au plus tard quatre jours avant la fin de la période de détention, et y joint les pièces essentielles du dossier.
 
@@ -2506,7 +2506,7 @@ Les sûretés sont libérées dès que:
 - b. la procédure pénale est close par une ordonnance de classement ou un acquittement entré en force;
 - c. le prévenu a commencé l’exécution de la sanction privative de liberté.
 
-<sup>2</sup> Les sûretés fournies par le prévenu qui ont été libérés peuvent être utilisées pour payer les peines pécuniaires, les amendes, les frais et les indemnités mis à sa charge.
+<sup>2</sup> Les sûretés fournies par le prévenu qui ont été libérées peuvent être utilisées pour payer les peines pécuniaires, les amendes, les frais et les indemnités mis à sa charge.
 
 <sup>3</sup> L’autorité saisie de la cause ou qui en a été saisie en dernier statue sur la libération des sûretés.
 
@@ -3055,7 +3055,7 @@ La communication est différée ou il y est renoncé aux conditions suivantes:
 
 ###### Art. 284 Principe
 
-A la demande du ministère public, le tribunal des mesures de contrainte peut autoriser la surveillance des relations entre une banque ou un établissement similaire et un prévenu, dans le but d’élucider des crimes ou des délits.
+À la demande du ministère public, le tribunal des mesures de contrainte peut autoriser la surveillance des relations entre une banque ou un établissement similaire et un prévenu, dans le but d’élucider des crimes ou des délits.
 
 ###### Art. 285 Exécution
 
@@ -3197,7 +3197,7 @@ L’agent infiltré qui agit dans le cadre d’une investigation secrète dûmen
 
 ###### Art. 295 Montants nécessaires à la conclusion d’un marché fictif
 
-<sup>1</sup> A la demande du ministère public, la Confédération peut, par l’intermédiaire de la Banque nationale, mettre à la disposition de l’agent infiltré les montants dont il a besoin pour conclure des marchés fictifs et pour démontrer sa capacité économique, sous la forme et la quantité requise.
+<sup>1</sup> À la demande du ministère public, la Confédération peut, par l’intermédiaire de la Banque nationale, mettre à la disposition de l’agent infiltré les montants dont il a besoin pour conclure des marchés fictifs et pour démontrer sa capacité économique, sous la forme et la quantité requise.
 
 <sup>2</sup> La demande accompagnée d’une brève description du cas doit être adressée à l’Office fédéral de la police.
 
@@ -3511,7 +3511,7 @@ Le ministère public ordonne le classement de tout ou partie de la procédure:
 
 <sup>2</sup>
 
-A titre exceptionnel, le ministère public peut également classer la procédure aux conditions suivantes:
+À titre exceptionnel, le ministère public peut également classer la procédure aux conditions suivantes:
 
 - a. l’intérêt d’une victime qui était âgée de moins de 18 ans à la date de commission de l’infraction l’exige impérieusement et le classement l’emporte manifestement sur l’intérêt de l’État à la poursuite pénale;
 - b. la victime ou, si elle n’est pas capable de discernement, son représentant légal a consenti au classement.
@@ -3729,7 +3729,7 @@ Le prévenu doit participer en personne aux débats dans les cas suivants:
 
 ###### Art. 338 Partie plaignante et tiers
 
-<sup>1</sup> A la demande de la partie plaignante, la direction de la procédure peut la dispenser de comparaître personnellement, lorsque sa présence n’est pas nécessaire.
+<sup>1</sup> À la demande de la partie plaignante, la direction de la procédure peut la dispenser de comparaître personnellement, lorsque sa présence n’est pas nécessaire.
 
 <sup>2</sup> Le tiers concerné par une mesure de confiscation a le droit de ne pas comparaître personnellement.
 
@@ -4105,7 +4105,7 @@ La procédure par défaut ne peut être engagée qu’aux conditions suivantes:
 
 <sup>2</sup> Le tribunal statue sur la base des preuves administrées durant la procédure préliminaire et lors des débats.
 
-<sup>3</sup> A l’issue des plaidoiries, le tribunal peut rendre un jugement ou suspendre la procédure jusqu’à ce que le prévenu comparaisse à la barre.
+<sup>3</sup> À l’issue des plaidoiries, le tribunal peut rendre un jugement ou suspendre la procédure jusqu’à ce que le prévenu comparaisse à la barre.
 
 <sup>4</sup> Au surplus, la procédure par défaut est régie par les dispositions applicables à la procédure de première instance.
 
@@ -4579,7 +4579,7 @@ Toute personne lésée par un jugement entré en force, une ordonnance pénale, 
 
 La révision pour violation de la Convention du 4 novembre 1950 de sauvegarde des droits de l’homme et des libertés fondamentales (CEDH)[^168] peut être demandée aux conditions suivantes:
 
-- a. la Cour européenne des droits de l’homme a constaté dans un arrêt définitif une violation de la CEDH ou de ses protocoles;
+- a.[^169] la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif (art. 44 CEDH), une violation de la CEDH ou de ses protocoles, ou a conclu le cas par un règlement amiable (art. 39 CEDH);
 - b. une indemnité n’est pas de nature à remédier aux effets de la violation;
 - c. la révision est nécessaire pour remédier aux effets de la violation.
 
@@ -4696,7 +4696,7 @@ On entend notamment par débours:
 
 <sup>1</sup> Les frais de procédure sont mis à la charge de la Confédération ou du canton qui a conduit la procédure; les dispositions contraires du présent code sont réservées.
 
-<sup>2</sup> et <sup>3</sup> ... [^169]
+<sup>2</sup> et <sup>3</sup> ... [^170]
 
 ###### Art. 424 Calcul et émoluments
 
@@ -4877,7 +4877,7 @@ Les jugements et les autres décisions de clôture contre lesquels un moyen de r
 
 ###### Art. 439 Exécution des peines et des mesures
 
-<sup>1</sup> La Confédération et les cantons désignent les autorités compétentes pour l’exécution des peines et des mesures et règlent la procédure; les réglementations spéciales prévues par le présent code et par le CP[^170] sont réservées.
+<sup>1</sup> La Confédération et les cantons désignent les autorités compétentes pour l’exécution des peines et des mesures et règlent la procédure; les réglementations spéciales prévues par le présent code et par le CP[^171] sont réservées.
 
 <sup>2</sup> L’autorité d’exécution édicte un ordre d’exécution de peine.
 
@@ -4916,7 +4916,7 @@ Elle défère le cas dans les cinq jours à compter de la mise en détention:
 
 ###### Art. 442 Exécution des décisions sur le sort des frais de procédure et des autres prestations financières
 
-<sup>1</sup> Le recouvrement des frais de procédure, des peines pécuniaires, des amendes et des autres prestations financières découlant d’une procédure pénale est régi par les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^171].
+<sup>1</sup> Le recouvrement des frais de procédure, des peines pécuniaires, des amendes et des autres prestations financières découlant d’une procédure pénale est régi par les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^172].
 
 <sup>2</sup> Les créances portant sur les frais de procédure se prescrivent par dix ans à compter du jour où la décision sur les frais est entrée en force. L’intérêt moratoire se monte à 5 %.
 
@@ -4926,7 +4926,7 @@ Elle défère le cas dans les cinq jours à compter de la mise en détention:
 
 ###### Art. 443 Exécution des décisions portant sur des prétentions civiles
 
-Dans la mesure où le jugement porte sur des conclusions civiles, il est exécuté conformément au droit de procédure civile applicable au lieu de l’exécution et à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^172].
+Dans la mesure où le jugement porte sur des conclusions civiles, il est exécuté conformément au droit de procédure civile applicable au lieu de l’exécution et à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^173].
 
 ###### Art. 444 Publications officielles
 
@@ -4946,7 +4946,7 @@ Le Conseil fédéral et, dans la mesure où ils sont compétents, les cantons é
 
 <sup>1</sup> L’abrogation et la modification du droit en vigueur sont réglées dans l’annexe 1.
 
-<sup>2</sup> L’Assemblée fédérale peut adapter par voie d’ordonnance les dispositions de lois fédérales qui, bien que contraires au présent code qui n’ont pas été formellement modifiées par celui-ci.
+<sup>2</sup> L’Assemblée fédérale peut adapter par voie d’ordonnance les dispositions de lois fédérales qui, bien que contraires au présent code, n’ont pas été formellement modifiées par celui-ci.
 
 ###### Art. 447 Dispositions de coordination
 
@@ -5010,7 +5010,7 @@ L’art. 453 est applicable par analogie aux oppositions contre les ordonnancesp
 
 Lorsque des procédures introduites par la partie plaignante selon l’ancien droit cantonal étaient pendantes devant un tribunal de première instance avant l’entrée en vigueur du présent code, elles se poursuivent jusqu’à la clôture de la procédure de première instance selon l’ancien droit, devant le tribunal compétent jusqu’alors.
 
-### Section 5[^173] Disposition transitoire de la modification du 28 septembre 2012
+### Section 5[^174] Disposition transitoire de la modification du 28 septembre 2012
 
 ###### Art. 456a
 
@@ -5024,7 +5024,7 @@ Les auditions accomplies dans le cadre des procédures en cours après l’entr�
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2011[^174]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2011[^175]
 
 Annexe 1
 
@@ -5036,14 +5036,14 @@ I
 
 Sont abrogées:
 
-- 1. la loi fédérale du 15 juin 1934 sur la procédure pénale fédérale[^175];
-- 2. la loi fédérale du 20 juin 2003 sur l’investigation secrète[^176].
+- 1. la loi fédérale du 15 juin 1934 sur la procédure pénale fédérale[^176];
+- 2. la loi fédérale du 20 juin 2003 sur l’investigation secrète[^177].
 
 II
 
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 
-...[^177]
+...[^178]
 
 Annexe 2
 
@@ -5053,7 +5053,7 @@ Annexe 2
 
 ## 1. C Coordination de l’art. 305, al. 2, let. b, CPP avec la nouvelle LAVI
 
-Quel que soit l’ordre dans lequel le code de procédure pénale du 5 octobre 2007 (CPP) et la loi du 23 mars 2007 sur l’aide aux victimes (nouvelle LAVI)*[^178]* entrent en vigueur*[^179]*, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, l’art. 305, al. 2, let. b, CPP est modifié comme suit:
+Quel que soit l’ordre dans lequel le code de procédure pénale du 5 octobre 2007 (CPP) et la loi du 23 mars 2007 sur l’aide aux victimes (nouvelle LAVI)*[^179]* entrent en vigueur*[^180]*, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, l’art. 305, al. 2, let. b, CPP est modifié comme suit:
 
 ...
 
@@ -5061,7 +5061,7 @@ Quel que soit l’ordre dans lequel le code de procédure pénale du 5 octobre 2
 
 Quel que soit l’ordre dans lequel le CPP et la nouvelle LAVI entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le ch. 9 de l’annexe 1 du CPP devient caduc et la nouvelle LAVI est modifiée conformément au ch. 10 de l’annexe 1 du CPP.
 
-## 3. C Coordination de la procédure pénale militaire du 23 mars 1979[^180] (annexe 1, ch. 12, CPP) avec la nouvelle LAVI
+## 3. C Coordination de la procédure pénale militaire du 23 mars 1979[^181] (annexe 1, ch. 12, CPP) avec la nouvelle LAVI
 
 Quel que soit l’ordre dans lequel le CPP et la nouvelle LAVI entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, les art. 84a, 104, al. 3, et 118, al. 2 du ch. 12 de l’annexe 1 du CPP ont la teneur suivante:
 
@@ -5101,11 +5101,11 @@ Quel que soit l’ordre dans lequel le CPP et la nouvelle LAVI entrent en vigueu
 [^30]: RS 120
 [^31]: RS 361
 [^32]: RS 360
-[^33]: Nouvelle teneur selon le ch. I 1 let. a de l’annexe 2 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 1er janv. 2011 (RO 2008 4989; FF 2006 4819).
+[^33]: Nouvelle teneur selon l’annexe 2 ch. I 1 let. a de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 1er janv. 2011 (RO 2008 4989; FF 2006 4819).
 [^34]: Nouvelle teneur selon le ch. II 3 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
 [^35]: RS 361
 [^36]: RS 360
-[^37]: Nouvelle teneur selon le ch. I 1 let. a de l’annexe 2 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 1er janv. 2011 (RO 2008 4989; FF 2006 4819).
+[^37]: Nouvelle teneur selon l’annexe 2 ch. I 1 let. a de la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, en vigueur depuis le 1er janv. 2011 (RO 2008 4989; FF 2006 4819).
 [^38]: RS 943.03
 [^39]: Nouvelle teneur selon l’annexe ch. II 7 de la L du 18 mars 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4651; FF 2014 957).
 [^40]: RS 311.0
@@ -5237,15 +5237,16 @@ Quel que soit l’ordre dans lequel le CPP et la nouvelle LAVI entrent en vigueu
 [^166]: RS 311.0
 [^167]: RS 311.0
 [^168]: RS 0.101
-[^169]: Abrogés par l’annexe ch. II 7 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, avec effet au 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
-[^170]: RS 311.0
-[^171]: RS 281.1
+[^169]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 1er oct. 2021, en vigueur depuis le 1er juil. 2022 (RO 2022 289; FF 2021 300, 889).
+[^170]: Abrogés par l’annexe ch. II 7 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, avec effet au 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
+[^171]: RS 311.0
 [^172]: RS 281.1
-[^173]: Introduite par le ch. I 2 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
-[^174]: ACF du 31 mars 2010
-[^175]: [RS 3 295; RO 1971 777 ch. III 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 app. ch. 7, 2000 505 ch. I 3 2719 ch. II 3 2725 ch. II, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205 anexe ch. 10, 2007 6087, 2008 1607 annexe ch. 1 4989 annexe 1 ch. 6 5463 annexe ch. 3, 2009 6605 annexe ch. II 3]
-[^176]: [RO 2004 1409, 2006 2197 annexe ch. 29 5437 art. 2 ch. 2, 2007 5437 annexe ch. II 6]
-[^177]: Les mod. peuvent être consultées au RO 2010 1881.
-[^178]: RS 312.5
-[^179]: La nouvelle LAVI est entrée en vigueur le 1er janv. 2009.
-[^180]: RS 322.1
+[^173]: RS 281.1
+[^174]: Introduite par le ch. I 2 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
+[^175]: ACF du 31 mars 2010
+[^176]: [RS 3 295; RO 1971 777 ch. III 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 app. ch. 7, 2000 505 ch. I 3 2719 ch. II 3 2725 ch. II, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205 anexe ch. 10, 2007 6087, 2008 1607 annexe ch. 1 4989 annexe 1 ch. 6 5463 annexe ch. 3, 2009 6605 annexe ch. II 3]
+[^177]: [RO 2004 1409, 2006 2197 annexe ch. 29 5437 art. 2 ch. 2, 2007 5437 annexe ch. II 6]
+[^178]: Les mod. peuvent être consultées au RO 2010 1881.
+[^179]: RS 312.5
+[^180]: La nouvelle LAVI est entrée en vigueur le 1er janv. 2009.
+[^181]: RS 322.1

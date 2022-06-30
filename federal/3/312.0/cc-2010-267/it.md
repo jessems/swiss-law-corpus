@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura penale, CPP)"
 short: "CPP"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2010-267-20210701-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2010-267-20220701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Codice di diritto processuale penale svizzero
 
 (Codice di procedura penale, CPP)
 
-del 5 ottobre 2007 (Stato 1° luglio 2021)
+del 5 ottobre 2007 (Stato 1° luglio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -4579,7 +4579,7 @@ Chi è aggravato da una sentenza passata in giudicato, da un decreto d’accusa,
 
 La revisione per violazione della Convenzione europea del 4 novembre 1950[^171] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) può essere chiesta se:
 
-- a. la Corte europea dei diritti dell’uomo ha accertato con sentenza definitiva che la CEDU o i suoi Protocolli sono stati violati;
+- a.[^172] la Corte europea dei diritti dell’uomo ha accertato con sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi Protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
 - b. un’indennità non è atta a compensare le conseguenze della violazione; e
 - c. la revisione è necessaria per porre fine alla violazione.
 
@@ -4696,7 +4696,7 @@ Sono ritenute disborsi in particolare le spese per:
 
 <sup>1</sup> Le spese procedurali sono sostenute dalla Confederazione o dal Cantone che ha condotto il procedimento; sono fatte salve disposizioni derogatorie del presente Codice.
 
-<sup>2</sup> e<sup>3</sup> …[^172]
+<sup>2</sup> e<sup>3</sup> …[^173]
 
 ###### Art. 424 Calcolo ed emolumenti
 
@@ -4877,7 +4877,7 @@ Le sentenze e le altre decisioni che concludono il procedimento contro le quali 
 
 ###### Art. 439 Esecuzione delle pene e delle misure
 
-<sup>1</sup> La Confederazione e i Cantoni designano le autorità competenti per l’esecuzione delle pene e delle misure e stabiliscono la relativa procedura; sono fatte salve le norme speciali previste nel presente Codice e nel CP[^173].
+<sup>1</sup> La Confederazione e i Cantoni designano le autorità competenti per l’esecuzione delle pene e delle misure e stabiliscono la relativa procedura; sono fatte salve le norme speciali previste nel presente Codice e nel CP[^174].
 
 <sup>2</sup> L’autorità d’esecuzione emette un ordine d’esecuzione.
 
@@ -4916,7 +4916,7 @@ Entro cinque giorni dall’incarcerazione, l’autorità d’esecuzione sottopon
 
 ###### Art. 442 Esecuzione delle decisioni concernenti le spese procedurali e le altre prestazioni finanziarie
 
-<sup>1</sup> Le spese procedurali, le pene pecuniarie, le multe e le altre prestazioni finanziarie da fornire nell’ambito del procedimento penale sono riscosse conformemente alle disposizioni della legge federale dell’11 aprile 1889[^174] sull’esecuzione e sul fallimento.
+<sup>1</sup> Le spese procedurali, le pene pecuniarie, le multe e le altre prestazioni finanziarie da fornire nell’ambito del procedimento penale sono riscosse conformemente alle disposizioni della legge federale dell’11 aprile 1889[^175] sull’esecuzione e sul fallimento.
 
 <sup>2</sup> Le pretese per spese procedurali si prescrivono in dieci anni a decorrere dal giudicato della decisione sulle spese. L’interesse moratorio è del 5 per cento.
 
@@ -4926,7 +4926,7 @@ Entro cinque giorni dall’incarcerazione, l’autorità d’esecuzione sottopon
 
 ###### Art. 443 Esecuzione delle sentenze penali quanto agli aspetti civili
 
-Nella misura in cui concernono pretese civili, le sentenze sono eseguite conformemente alla procedura civile vigente nel luogo dell’esecuzione e alla legge federale dell’11 aprile 1889[^175] sull’esecuzione e sul fallimento.
+Nella misura in cui concernono pretese civili, le sentenze sono eseguite conformemente alla procedura civile vigente nel luogo dell’esecuzione e alla legge federale dell’11 aprile 1889[^176] sull’esecuzione e sul fallimento.
 
 ###### Art. 444 Pubblicazioni ufficiali
 
@@ -5010,7 +5010,7 @@ All’opposizione contro i decreti d’accusa si applica per analogia l’artico
 
 Sino alla chiusura del procedimento di primo grado, i procedimenti su azione penale privata secondo il diritto cantonale anteriore pendenti dinanzi a un giudice di primo grado al momento dell’entrata in vigore del presente Codice sono continuati secondo il diritto anteriore dal medesimo giudice.
 
-### Sezione 5:[^176] Disposizione transitoria della modifica del 28 settembre 2012
+### Sezione 5:[^177] Disposizione transitoria della modifica del 28 settembre 2012
 
 ###### Art. 456a
 
@@ -5024,7 +5024,7 @@ Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^177] 1° gennaio 2011
+Data dell’entrata in vigore:[^178] 1° gennaio 2011
 
 Allegato 1
 
@@ -5036,14 +5036,14 @@ I
 
 Sono abrogate:
 
-- 1. la legge federale del 15 giugno 1934[^178] sulla procedura penale;
-- 2. la legge federale del 20 giugno 2003[^179] sull’inchiesta mascherata.
+- 1. la legge federale del 15 giugno 1934[^179] sulla procedura penale;
+- 2. la legge federale del 20 giugno 2003[^180] sull’inchiesta mascherata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^180]
+…[^181]
 
 Allegato 2
 
@@ -5051,9 +5051,9 @@ Allegato 2
 
 # Disposizioni di coordinamento con altri nuovi atti normativi
 
-## 1. Coordinamento dell’art. 305 cpv. 2 lett. b del Codice di procedura penale con la nuova legge concernente l’aiuto alle vittime di reati[^181]
+## 1. Coordinamento dell’art. 305 cpv. 2 lett. b del Codice di procedura penale con la nuova legge concernente l’aiuto alle vittime di reati[^182]
 
-*Indipendentemente dal fatto che entri prima in vigore la legge federale del 23 marzo 2007*[^182]*concernente l’aiuto alle vittime di reati (nuova LAV) o il Codice di proced**u**ra penale del 5 ottobre 2007* *(CPP), alla seconda di queste entrate in vigore o in caso di entr**a**ta in vigore simultanea delle due leggi, l’ar**ticolo 305 capoverso 2 lettera b del prese**n**te Codice avrà il seguente tenore:*
+*Indipendentemente dal fatto che entri prima in vigore la legge federale del 23 marzo 2007*[^183]*concernente l’aiuto alle vittime di reati (nuova LAV) o il Codice di proced**u**ra penale del 5 ottobre 2007* *(CPP), alla seconda di queste entrate in vigore o in caso di entr**a**ta in vigore simultanea delle due leggi, l’ar**ticolo 305 capoverso 2 lettera b del prese**n**te Codice avrà il seguente tenore:*
 
 …
 
@@ -5063,13 +5063,13 @@ Allegato 2
 
 ## 3. Coordinamento della procedura penale militare (allegato 1 n. 12 CPP) con la nuova LAV
 
-*Indipendentemente dal fatto che entri prima in vigore la nuova LAV o il CPP, alla seconda di queste entrate in vigore o in caso di entrata in vigore simu**l**tanea delle due leggi, gli ar**ticoli 84a, 104 capoverso 3 e 118 capoverso 2 della procedura penale militare del 23 marzo 1979*[^183]*nel tenore del numero 12 dell’allegato 1 CPP risulteranno modificate come segue:*
+*Indipendentemente dal fatto che entri prima in vigore la nuova LAV o il CPP, alla seconda di queste entrate in vigore o in caso di entrata in vigore simu**l**tanea delle due leggi, gli ar**ticoli 84a, 104 capoverso 3 e 118 capoverso 2 della procedura penale militare del 23 marzo 1979*[^184]*nel tenore del numero 12 dell’allegato 1 CPP risulteranno modificate come segue:*
 
 …
 
 ## Coordinamento della presente modifica del Codice di procedura penale con il decreto federale del 18 dicembre 2015 che approva e traspone nel diritto svizzero la Convenzione internazionale per la protezione di tutte le persone dalla sparizione forzata, allegato 2 numero 2 (Codice di procedura penale)
 
-*Indipendentemente dal fatto che entri prima in vigore la presente modifica del Codice di procedura penale o la modifica del 18 dicembre 2015*[^184]*, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due modi**fiche l’articolo 269 capoverso 2 lettera a del Codice di procedura penale avrà il tenore seguente:*
+*Indipendentemente dal fatto che entri prima in vigore la presente modifica del Codice di procedura penale o la modifica del 18 dicembre 2015*[^185]*, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due modi**fiche l’articolo 269 capoverso 2 lettera a del Codice di procedura penale avrà il tenore seguente:*
 
 *...*
 
@@ -5244,16 +5244,17 @@ Allegato 2
 [^169]: RS 311.0
 [^170]: RS 311.0
 [^171]: RS 0.101
-[^172]: Abrogati dall’all. n. II 7 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, con effetto dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
-[^173]: RS 311.0
-[^174]: RS 281.1
+[^172]: Nuovo testo giusta l’all. n. 3 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
+[^173]: Abrogati dall’all. n. II 7 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, con effetto dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
+[^174]: RS 311.0
 [^175]: RS 281.1
-[^176]: Introdotta dal n. I 2 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
-[^177]: DCF del 31 mar. 2010.
-[^178]: [CS 3 286; RU 1971 777n. III 4, 1974 1857 all. n. 2, 1978 688 art. 88 n. 4, 1979 1170, 1992 288 all. n. 15 2465 all. n. 2, 1993 1993, 1997 2465 all. n. 7, 2000 505 n. I 3 2719 n. II 3 2725n. II, 2001 118 n. I 3 3071 n. II 1 3096 all. n. 2 3308, 2003 2133 all. n. 9, 2004 1633 n. I 4, 2005 5685 all. n. 19, 2006 1205 all. n. 10, 2007 6087, 2008 1607 all. n. 1 4989 all. 1 n. 6 5463 all. n. 3, 2009 6605 all. n. II 3]
-[^179]: [RU 2004 1409, 2006 2197 all. n. 29 5437 art. 2 n. 2, 2007 5437 all. n. II 6]
-[^180]: Le mod. possono essere consultate alla RU 2010 1881.
-[^181]: La nuova LAV è entrata in vigore il 1° gen. 2009.
-[^182]: RS 312.5
-[^183]: RS 322.0
-[^184]: RU 2016 4687
+[^176]: RS 281.1
+[^177]: Introdotta dal n. I 2 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
+[^178]: DCF del 31 mar. 2010.
+[^179]: [CS 3 286; RU 1971 777n. III 4, 1974 1857 all. n. 2, 1978 688 art. 88 n. 4, 1979 1170, 1992 288 all. n. 15 2465 all. n. 2, 1993 1993, 1997 2465 all. n. 7, 2000 505 n. I 3 2719 n. II 3 2725n. II, 2001 118 n. I 3 3071 n. II 1 3096 all. n. 2 3308, 2003 2133 all. n. 9, 2004 1633 n. I 4, 2005 5685 all. n. 19, 2006 1205 all. n. 10, 2007 6087, 2008 1607 all. n. 1 4989 all. 1 n. 6 5463 all. n. 3, 2009 6605 all. n. II 3]
+[^180]: [RU 2004 1409, 2006 2197 all. n. 29 5437 art. 2 n. 2, 2007 5437 all. n. II 6]
+[^181]: Le mod. possono essere consultate alla RU 2010 1881.
+[^182]: La nuova LAV è entrata in vigore il 1° gen. 2009.
+[^183]: RS 312.5
+[^184]: RS 322.0
+[^185]: RU 2016 4687
