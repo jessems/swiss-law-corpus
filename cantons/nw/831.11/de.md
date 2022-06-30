@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "831.11"
 title: "Vollzugsverordnung zum kantonalen Waldgesetz"
 lang: "de"
-version: "2020-11-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/831.11/versions/693/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/831.11/versions/1053/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32105"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum kantonalen Waldgesetz \*
 
 (Kantonale Waldverordnung, kWaV)
 
-vom 25.05.1999 (Stand 01.11.2020)
+vom 25.05.1999 (Stand 01.07.2022)
 
 Der Regierungsrat von Nidwalden,
 
@@ -129,7 +129,7 @@ beschliesst:
 
 ###### § 10 \* Fachkommission Naturgefahren 1. Zusammensetzung
 
-<sup>1</sup> Die Fachkommission Naturgefahren setzt sich zusammen aus je einer Vertretung des Amtes für Wald und Energie, des Amtes für Gefahrenmanagement, des Amtes für Raumentwicklung und der Nidwaldner Sachversicherung.
+<sup>1</sup> Die Fachkommission Naturgefahren setzt sich zusammen aus je einer Vertretung des Amtes für Wald und Energie, des Amtes für Naturgefahren, des Amtes für Raumentwicklung und der Nidwaldner Sachversicherung. \*
 
 <sup>2</sup> Der Regierungsrat wählt die Mitglieder der kantonalen Ämter. Die Nidwaldner Sachversicherung bezeichnet ihre Vertretung.
 
@@ -275,6 +275,7 @@ A 1999, 713
 | 13.10.2020 | 01.11.2020 | § 11 Abs. 2, 5. | geändert | A 2020, 2031 |
 | 13.10.2020 | 01.11.2020 | § 11 Abs. 2, 6. | geändert | A 2020, 2031 |
 | 13.10.2020 | 01.11.2020 | § 11 Abs. 2, 8. | geändert | A 2020, 2031 |
+| 21.06.2022 | 01.07.2022 | § 10 Abs. 1 | geändert | 2022-023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -287,6 +288,7 @@ A 1999, 713
 | § 9 Abs. 3 | 25.11.2014 | 01.01.2015 | geändert | A 2014, 2144 |
 | § 10 | 10.12.2019 | 01.01.2020 | totalrevidiert | A 2019, 2233 |
 | § 10 | 13.10.2020 | 01.11.2020 | totalrevidiert | A 2020, 2031 |
+| § 10 Abs. 1 | 21.06.2022 | 01.07.2022 | geändert | 2022-023 |
 | § 11 Abs. 2, 3. | 13.10.2020 | 01.11.2020 | geändert | A 2020, 2031 |
 | § 11 Abs. 2, 5. | 13.10.2020 | 01.11.2020 | geändert | A 2020, 2031 |
 | § 11 Abs. 2, 6. | 13.10.2020 | 01.11.2020 | geändert | A 2020, 2031 |
