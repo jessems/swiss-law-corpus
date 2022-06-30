@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/712_712_712"
 title: "Ordinanza del 24 maggio 1978 sui diritti politici (ODP)"
 short: "ODP"
 lang: "it"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20190701/it/xml/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20190701-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20220701/it/xml/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20220701-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>sui diritti politici
 
-(ODP)**[^1]**
+(ODP)[^1]
 
-del 24 maggio 1978 (Stato 1° luglio 2019)
+del 24 maggio 1978 (Stato 1° luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -119,37 +119,37 @@ Il Governo cantonale emana le disposizioni necessarie per l’organizzazione e l
 
 ###### Art. 8a[^15] Termine per la presentazione delle proposte
 
-<sup>1</sup> Ogni Cantone comunica alla Cancelleria federale, entro il 1° marzo dell’anno delle elezioni, il lunedì che ha designato, tra il 1° agosto e il 30 settembre, come termine per la presentazione delle proposte di candidatura e se ha limitato a sette oppure a 14 giorni il termine per le modifiche.
+<sup>1</sup> Ogni Cantone comunica alla Cancelleria federale, entro il 1° marzo dell’anno delle elezioni, il lunedì che ha designato come termine per la presentazione delle proposte di candidatura e se ha limitato a sette oppure a 14 giorni il termine per le modifiche.[^16]
 
-<sup>2</sup> I Cantoni che hanno diritto a un solo seggio al Consiglio nazionale e i cui ordinamenti non contemplano elezioni tacite non sono tenuti a effettuare alcuna comunicazione.[^16]
+<sup>2</sup> I Cantoni che hanno diritto a un solo seggio al Consiglio nazionale e i cui ordinamenti non contemplano elezioni tacite non sono tenuti a effettuare alcuna comunicazione.[^17]
 
-###### Art. 8b[^17] Contenuto e firma della proposta di candidatura
+###### Art. 8b[^18] Contenuto e firma della proposta di candidatura
 
 <sup>1</sup> Le proposte di candidatura devono almeno contenere le indicazioni corrispondenti a quelle del modulo modello (allegato 3*a*).
 
 <sup>2</sup> Firmando la proposta di candidatura (art. 24 cpv. 1 LDP), i candidati aventi domicilio politico nel circondario elettorale dichiarano di accettare la proposta (art. 22 cpv. 3 LDP).
 
-<sup>3</sup> Il Cantone stralcia senza indugio da tutte le proposte il nome dell’elettore che ha firmato più di una proposta.[^18]
+<sup>3</sup> Il Cantone stralcia senza indugio da tutte le proposte il nome dell’elettore che ha firmato più di una proposta.[^19]
 
-###### Art. 8c[^19] Liste omonime
+###### Art. 8c[^20] Liste omonime
 
 <sup>1</sup> Un gruppo può inoltrare, sotto denominazione uguale, parecchie proposte che devono unicamente differenziarsi mediante un’aggiunta.
 
 <sup>2</sup> Le liste di un medesimo gruppo possono formare sotto-congiunzioni soltanto quando l’aggiunta differenziatrice è intesa a specificare il sesso, l’età, l’appartenenza di un gruppo o la regione dei candidati.
 
-<sup>3</sup> Per quanto l’aggiunta differenziatrice non fa riferimento a una delimitazione regionale delle liste, il gruppo designa una delle proposte come lista privilegiata. …[^20]
+<sup>3</sup> Per quanto l’aggiunta differenziatrice non fa riferimento a una delimitazione regionale delle liste, il gruppo designa una delle proposte come lista privilegiata. …[^21]
 
-###### Art. 8d[^21] Appuramento delle proposte
+###### Art. 8d[^22] Appuramento delle proposte
 
-<sup>1</sup> Gli uffici competenti dei Cantoni soggetti all’obbligo di comunicazione inviano alla Cancelleria federale un esemplare di ogni proposta, al più tardi il giorno successivo al termine per la loro presentazione.[^22]
+<sup>1</sup> Gli uffici competenti dei Cantoni soggetti all’obbligo di comunicazione inviano alla Cancelleria federale un esemplare di ogni proposta, al più tardi il giorno successivo al termine per la loro presentazione.[^23]
 
-<sup>2</sup> Nel caso di candidature plurime, la Cancelleria federale considera quella della prima proposta ricevuta. …[^23]
+<sup>2</sup> Nel caso di candidature plurime, la Cancelleria federale considera quella della prima proposta ricevuta. …[^24]
 
-<sup>3</sup> La Cancelleria federale notifica gli stralci al Cantone, per via elettronica o mediante telefax, entro 72 ore dal recapito delle proposte.[^24]
+<sup>3</sup> La Cancelleria federale notifica gli stralci al Cantone, per via elettronica, entro 72 ore dal recapito delle proposte.[^25]
 
 <sup>4</sup> Il Cantone trasmette alla Cancelleria federale una copia di ciascuna lista, entro 24 ore dalla scadenza del termine di appuramento. Specifica che la lista è appurata.
 
-###### Art. 8e[^25] Dichiarazioni concernenti congiunzioni e sotto-congiunzioni di liste
+###### Art. 8e[^26] Dichiarazioni concernenti congiunzioni e sotto-congiunzioni di liste
 
 <sup>1</sup> Le dichiarazioni concernenti congiunzioni e sotto-congiunzioni di liste devono contenere almeno le indicazioni di cui nel modulo modello (allegato 3*b*).
 
@@ -181,25 +181,25 @@ Se vi è sospetto riguardo all’esattezza del risultato di un Comune, l’uffic
 
 <sup>2</sup> Esso informa per scritto gli eletti e il Consiglio federale sui risultati provvisori dell’elezione.
 
-<sup>3</sup> Esso invia senza indugio alla Cancelleria federale una copia non firmata del processo verbale dell’elezione.[^26]
+<sup>3</sup> Esso invia senza indugio alla Cancelleria federale una copia non firmata del processo verbale dell’elezione.[^27]
 
 ###### Art. 14 Trasmissione del processo verbale al Consiglio federale
 
 <sup>1</sup> Decorso il termine di ricorso, il Governo cantonale trasmette al Consiglio federale il processo verbale dell’ufficio elettorale del Cantone, unitamente al Foglio ufficiale e a eventuali ricorsi corredati del suo parere.
 
-<sup>2</sup> Entro dieci giorni dalla scadenza del termine di ricorso, esso trasmette all’Ufficio federale di statistica, i moduli 1 a 4 dell’allegato 2 e tutte le schede.[^27] Queste vanno imballate separatamente per Comune.
+<sup>2</sup> Entro dieci giorni dalla scadenza del termine di ricorso, esso trasmette all’Ufficio federale di statistica, i moduli 1 a 4 dell’allegato 2 e tutte le schede.[^28] Queste vanno imballate separatamente per Comune.
 
-###### Art. 15[^28] Dimissioni e subentro
+###### Art. 15[^29] Dimissioni e subentro
 
 <sup>1</sup> La Segreteria generale dell’Assemblea federale informa i Governi cantonali delle dichiarazioni di dimissioni.
 
 <sup>2</sup> Il Governo cantonale comunica senza indugio alla Cancelleria federale nonché alla Segreteria generale dell’Assemblea federale, all’attenzione del presidente del Consiglio nazionale, i nomi dei subentranti dichiarati eletti e li pubblica nel Foglio ufficiale del Cantone.
 
-###### Art. 16[^29] Elezione complementare
+###### Art. 16[^30] Elezione complementare
 
 Nel caso di elezioni complementari (art. 56 cpv. 1 della LDP), il Governo cantonale invita il rappresentante dei firmatari della lista a presentare entro trenta giorni una proposta di candidatura. A tal fine, gli consegna una copia della proposta di candidatura iniziale con il nome e l’indirizzo di tutti i firmatari.
 
-###### Art. 17[^30] Istruzioni completive
+###### Art. 17[^31] Istruzioni completive
 
 Prima di ogni rinnovazione integrale, il Consiglio federale emana mediante circolare istruzioni completive, in particolare sulle comunicazioni, la disposizione, lo spoglio e il controllo delle schede, la compilazione dei moduli e la determinazione dei risultati per Comune.
 
@@ -209,7 +209,7 @@ Prima di ogni rinnovazione integrale, il Consiglio federale emana mediante circo
 
 I modelli per le liste delle firme possono essere ottenuti gratuitamente, in ogni lingua ufficiale, dalla Cancelleria federale.
 
-###### Art. 18a[^31] Firma per gli aventi diritto di voto incapaci di scrivere
+###### Art. 18a[^32] Firma per gli aventi diritto di voto incapaci di scrivere
 
 L’avente diritto di voto che firma una domanda di referendum in nome di un avente diritto di voto incapace di scrivere ne iscrive le generalità complete nella lista delle firme. Nella colonna «firma autografa», iscrive in stampatello il proprio nome con l’indicazione «per ordine/p.o.» e appone la propria firma.
 
@@ -227,16 +227,16 @@ Il servizio, se nega l’attestazione, deve indicarne il motivo con una delle fo
 - d. di stessa mano;
 - e. non manoscritta;
 - f. non figura nel catalogo;
-- g.[^32] manca la firma autografa;
-- h.[^33] data di nascita errata.
+- g.[^33] manca la firma autografa;
+- h.[^34] data di nascita errata.
 
 <sup>3</sup> Il servizio indica su ogni lista o nell’attestazione collettiva il numero delle firme valide e di quelle non valide.
 
-<sup>4</sup> …[^34]
+<sup>4</sup> …[^35]
 
 <sup>5</sup> La Cancelleria federale emana istruzioni sull’attestazione collettiva, giusta l’articolo 62 capoverso 4 della LDP.
 
-<sup>6</sup> Il servizio tutela la segretezza del voto.[^35]
+<sup>6</sup> Il servizio tutela la segretezza del voto.[^36]
 
 ###### Art. 20 Deposito
 
@@ -248,7 +248,7 @@ Il servizio, se nega l’attestazione, deve indicarne il motivo con una delle fo
 
 Per accertare la riuscita, la Cancelleria federale esamina segnatamente se le liste delle firme depositate soddisfano le esigenze legali e se il diritto di voto è stato attestato in buona e debita forma.
 
-###### Art. 22[^36]
+###### Art. 22[^37]
 
 # Sezione 5: Iniziativa popolare
 
@@ -258,28 +258,28 @@ Per accertare la riuscita, la Cancelleria federale esamina segnatamente se le li
 
 <sup>2</sup> Se presentano il testo dell’iniziativa in un’unica lingua ufficiale, la Cancelleria federale provvede alla traduzione non appena i promotori l’hanno dichiarato definitivo.
 
-<sup>3</sup> Tutti i promotori dell’iniziativa certificano con firma autografa alla Cancelleria federale la loro appartenenza al comitato d’iniziativa. I relativi moduli possono essere ottenuti gratuitamente presso la Cancelleria federale.[^37]
+<sup>3</sup> Tutti i promotori dell’iniziativa certificano con firma autografa alla Cancelleria federale la loro appartenenza al comitato d’iniziativa. I relativi moduli possono essere ottenuti gratuitamente presso la Cancelleria federale.[^38]
 
-<sup>3bis</sup> Se il progetto di lista delle firme contiene un numero di nomi superiore a quello dei membri che può comprendere il comitato, la Cancelleria federale stralcia gli ultimi nominativi.[^38]
+<sup>3bis</sup> Se il progetto di lista delle firme contiene un numero di nomi superiore a quello dei membri che può comprendere il comitato, la Cancelleria federale stralcia gli ultimi nominativi.[^39]
 
-<sup>4</sup> La Cancelleria federale pubblica nel Foglio federale la decisione inerente all’esame preliminare, indicando anche il nome e l’indirizzo di tutti i promotori dell’iniziativa. Se i promotori desiderano che l’iniziativa sia tradotta in lingua romancia, tale versione è pubblicata nell’edizione tedesca del Foglio federale.[^39] [^40]
+<sup>4</sup> La Cancelleria federale pubblica nel Foglio federale la decisione inerente all’esame preliminare, indicando anche il nome e l’indirizzo di tutti i promotori dell’iniziativa. Se i promotori desiderano che l’iniziativa sia tradotta in lingua romancia, tale versione è pubblicata nell’edizione tedesca del Foglio federale.[^40] [^41]
 
-###### Art. 24[^41]
+###### Art. 24[^42]
 
-###### Art. 25[^42] Ritiro
+###### Art. 25[^43] Ritiro
 
-<sup>1</sup> Prima che il Consiglio federale stabilisca la votazione popolare, la Cancelleria federale invia al comitato d’iniziativa un modulo contenente un progetto di dichiarazione di ritiro e una colonna per le firme.[^43]
+<sup>1</sup> Prima che il Consiglio federale stabilisca la votazione popolare, la Cancelleria federale invia al comitato d’iniziativa un modulo contenente un progetto di dichiarazione di ritiro e una colonna per le firme.[^44]
 
 <sup>1bis</sup>
 
 Il modulo corrisponde:
 
 - a. all’allegato 4*a*, per il ritiro incondizionato nel caso in cui non sia stato adottato alcun controprogetto indiretto;
-- b. all’allegato 4*b*, per il ritiro condizionato o incondizionato nel caso in cui sia stato adottato un controprogetto indiretto.[^44]
+- b. all’allegato 4*b*, per il ritiro condizionato o incondizionato nel caso in cui sia stato adottato un controprogetto indiretto.[^45]
 
-<sup>1ter</sup> La Cancelleria federale invita il comitato d’iniziativa a decidere su un eventuale ritiro, impartendogli un termine di dieci giorni per raccogliere le firme necessarie dei suoi membri.[^45]
+<sup>1ter</sup> La Cancelleria federale invita il comitato d’iniziativa a decidere su un eventuale ritiro, impartendogli un termine di dieci giorni per raccogliere le firme necessarie dei suoi membri.[^46]
 
-<sup>1quater</sup> È nulla la dichiarazione di ritiro che pone altre condizioni oltre al ritiro a favore del controprogetto indiretto.[^46]
+<sup>1quater</sup> È nulla la dichiarazione di ritiro che pone altre condizioni oltre al ritiro a favore del controprogetto indiretto.[^47]
 
 <sup>2</sup> La dichiarazione di ritiro e le firme vanno trasmesse alla Cancelleria federale nel termine prescritto.
 
@@ -291,11 +291,11 @@ La sezione 4 della presente ordinanza si applica per analogia all’iniziativa p
 
 # Sezione 6: …
 
-###### Art. 27[^47]
+###### Art. 27[^48]
 
-# Sezione 6a:[^48] Prove[^49] del voto elettronico
+# Sezione 6a:[^49] Prove[^50] del voto elettronico
 
-###### Art. 27a[^50] Autorizzazione di principio del Consiglio federale
+###### Art. 27a[^51] Autorizzazione di principio del Consiglio federale
 
 <sup>1</sup> Le prove del voto elettronico nell’ambito di votazioni popolari federali necessitano dell’autorizzazione di principio del Consiglio federale.
 
@@ -307,7 +307,7 @@ La sezione 4 della presente ordinanza si applica per analogia all’iniziativa p
 
 <sup>5</sup> Se il Consiglio federale ha accordato l’autorizzazione di principio, può essere derogato per quanto necessario alle disposizioni della legge concernenti il voto alle urne e il voto per corrispondenza.
 
-###### Art. 27b[^51] Condizioni
+###### Art. 27b[^52] Condizioni
 
 L’autorizzazione di principio è accordata se:
 
@@ -318,9 +318,9 @@ L’autorizzazione di principio è accordata se:
   - 3. terzi non possano intercettare, modificare o deviare in modo sistematico ed efficace voti espressi per via elettronica (garanzia dell’espressione fedele e sicura della volontà popolare),
   - 4. terzi non possano venire a conoscenza del contenuto di voti espressi per via elettronica (segreto del voto),
   - 5. possa essere escluso qualsiasi abuso sistematico (scrutinio conforme alle norme);
-- b. la Cancelleria federale ha appurato, sulla base dei documenti o dei certificati prodotti, che il sistema di voto elettronico prescelto dal Cantone permette di svolgere le prove conformemente al diritto federale.
+- b.[^53] la Cancelleria federale ha appurato che sono soddisfatte le condizioni per la concessione del nulla osta secondo l’articolo 27*e* capoverso 1<sup>bis</sup>.
 
-###### Art. 27c[^52] Domanda
+###### Art. 27c[^54] Domanda
 
 <sup>1</sup>
 
@@ -332,21 +332,23 @@ La domanda di rilascio dell’autorizzazione di principio deve contenere:
 - d. la percentuale massima dell’elettorato che sarà coinvolto nelle prove;
 - e. se sono previste più prove, il numero di scrutini o la durata massima per cui è richiesta l’autorizzazione di principio.
 
-<sup>2</sup> La Cancelleria federale stabilisce quali documenti o certificati devono essere allegati alla domanda.
+<sup>2</sup> ...[^55]
 
-###### Art. 27d[^53] Contenuto dell’autorizzazione di principio
+###### Art. 27d[^56] Contenuto dell’autorizzazione di principio
 
 Il Consiglio federale stabilisce nell’autorizzazione di principio:
 
 - a. per quali scrutini federali o per quale durata massima è ammesso il voto elettronico;
 - b. in quale periodo è consentito il voto elettronico;
-- c. il territorio in cui i risultati degli scrutini svolti nell’ambito della prova hanno effetto giuridicamente vincolante.
+- c.[^57] il territorio e la percentuale dell’elettorato per i quali è ammesso il voto elettronico.
 
-###### Art. 27e[^54] Nulla osta della Cancelleria federale
+###### Art. 27e[^58] Nulla osta della Cancelleria federale
 
-<sup>1</sup> Il Cantone cui è stata accordata l’autorizzazione di principio deve ottenere il nulla osta della Cancelleria federale per ogni scrutinio svolto con il voto elettronico. La Cancelleria federale stabilisce le condizioni cui è subordinata la concessione del nulla osta e il contenuto delle relative domande.
+<sup>1</sup> Il Cantone cui è stata accordata l’autorizzazione di principio deve ottenere il nulla osta della Cancelleria federale per ogni scrutinio svolto con il voto elettronico.[^59]
 
-<sup>2</sup> Il nulla osta è concesso se il sistema scelto dal Cantone e le modalità d’esercizio soddisfano le condizioni stabilite dalla Cancelleria federale.
+<sup>1bis</sup> La Cancelleria federale stabilisce le condizioni cui è subordinata la concessione del nulla osta e in particolare i requisiti che il sistema di voto elettronico e il suo esercizio devono soddisfare.[^60]
+
+<sup>2</sup> Il nulla osta è concesso se le condizioni di cui al capoverso 1<sup>bis</sup> sono soddisfatte.[^61]
 
 <sup>3</sup> Se, esaminata una domanda, la Cancelleria federale giunge alla conclusione che le condizioni non sono soddisfatte, lo comunica al Cantone interessato motivando le proprie valutazioni.
 
@@ -354,51 +356,47 @@ Il Consiglio federale stabilisce nell’autorizzazione di principio:
 
 <sup>5</sup> Il voto elettronico nell’ambito di scrutini federali è ammesso soltanto in quanto nel territorio stabilito sia reso possibile per tutti gli oggetti e le elezioni previsti dallo scrutinio in questione.
 
-###### Art. 27e<sup>bis</sup>[^55]
+###### Art. 27e<sup>bis</sup>[^62]
 
-###### Art. 27f[^56] Limiti
+###### Art. 27f[^63] Limiti
 
-<sup>1</sup>
+<sup>1</sup> Il 30 per cento al massimo dell’elettorato cantonale è ammesso a votare per via elettronica. Non può tuttavia essere superato il limite del 10 per cento dell’elettorato svizzero.
 
-La Cancelleria federale stabilisce i requisiti che il sistema di voto elettronico e il suo esercizio devono soddisfare affinché:
+<sup>2</sup> La Cancelleria federale verifica periodicamente se l’entità dei limiti di cui al capoverso 1 va adeguata in considerazione degli sviluppi intervenuti nell’ambito del voto elettronico.
 
-- a. il 30 per cento al massimo dell’elettorato cantonale possa essere ammesso a votare per via elettronica; non può tuttavia essere superato il limite del 10 per cento dell’elettorato svizzero;
-- b. il 50 per cento al massimo dell’elettorato cantonale possa essere ammesso a votare per via elettronica; non può tuttavia essere superato il limite del 30 per cento dell’elettorato svizzero;
-- c. l’intero elettorato cantonale possa essere ammesso a votare per via elettronica.
+<sup>3</sup> Nel verificare il rispetto dei limiti non si tiene conto degli Svizzeri all’estero aventi diritto di voto né degli aventi diritto di voto che a causa della loro disabilità non possono esprimere il proprio voto autonomamente.
 
-<sup>2</sup> Nel verificare il rispetto dei limiti non si tiene conto degli Svizzeri all’estero aventi diritto di voto.
-
-###### Art. 27g[^57] Aventi diritto di voto con disabilità
+###### Art. 27g[^64] Aventi diritto di voto con disabilità
 
 <sup>1</sup> La procedura di voto elettronico dev’essere concepita in modo tale da tenere conto delle esigenze degli aventi diritto di voto che a causa della loro disabilità non possono esprimere il proprio voto autonomamente.
 
 <sup>2</sup> Nel definire i requisiti del voto elettronico la Cancelleria federale può autorizzare agevolazioni per questi aventi diritto di voto, sempreché la sicurezza non ne risulti sostanzialmente penalizzata.
 
-###### Art. 27h[^58] Protezione dalle manipolazioni
+###### Art. 27h[^65] Protezione dalle manipolazioni
 
 <sup>1</sup> I sistemi di voto elettronico devono essere concepiti e gestiti in modo tale da impedire qualsivoglia manipolazione della volontà dei votanti. Durante l’operazione di voto devono in particolare poter essere escluse sovrimpressioni manipolatrici di tipo sistematico nell’apparecchio utilizzato per votare.
 
 <sup>2</sup> Il voto per rappresentanza è vietato.
 
-###### Art. 27i[^59] Controllo della plausibilità e verificabilità del voto elettronico
+###### Art. 27i[^66] Verificabilità e controllo della plausibilità del voto elettronico[^67]
 
-<sup>1</sup> I Cantoni che coinvolgono soltanto una parte dell’elettorato in una prova devono poter controllare la plausibilità dei risultati.
+<sup>1</sup> I Cantoni provvedono affinché siano verificati la corretta elaborazione dei voti e la correttezza del risultato del voto elettronico.[^68]
 
-<sup>2</sup> I Cantoni che coinvolgono l’intero elettorato in una prova devono garantire che il regolare svolgimento del voto per via elettronica e la correttezza del suo risultato possano essere verificati.
+<sup>2</sup> I Cantoni controllano la plausibilità dei risultati del voto elettronico.[^69]
 
 <sup>3</sup> La Cancelleria federale disciplina la verificabilità e il controllo della plausibilità del voto.
 
 <sup>4</sup> Se in sede di verifica o di controllo della plausibilità si rilevano irregolarità, deve essere possibile determinare il numero dei voti viziati o quantomeno stimare l’incidenza di tali irregolarità sul risultato del voto.
 
-###### Art. 27j[^60] Affidabilità del voto elettronico
+###### Art. 27j[^70] Affidabilità del voto elettronico
 
 <sup>1</sup> I Cantoni devono prendere tutte le misure efficaci e adeguate volte a garantire che lo scrutinio possa svolgersi e concludersi correttamente.
 
 <sup>2</sup> Devono garantire in particolare che nessun voto vada irrimediabilmente perso sino al momento dell’omologazione del risultato dello scrutinio.
 
-###### Art. 27k [^61]
+###### Art. 27k [^71]
 
-###### Art. 27k<sup>bis</sup>[^62] Impiego di un sistema gestito da terzi
+###### Art. 27k<sup>bis</sup>[^72] Impiego di un sistema gestito da terzi
 
 <sup>1</sup>
 
@@ -407,70 +405,108 @@ Un Cantone privo di un proprio sistema di voto elettronico può:
 - a. consentire al proprio elettorato di partecipare per via elettronica alle votazioni e alle elezioni tramite un sistema gestito da un altro Cantone;
 - b. far capo a un’impresa privata per lo svolgimento del voto elettronico.
 
-<sup>2</sup> In tali casi i Cantoni interessati, la Cancelleria federale ed eventualmente l’impresa in questione disciplinano i dettagli in un contratto.
+<sup>2</sup> ...[^73]
 
-###### Art. 27l[^63] Valutazione dei sistemi e delle modalità d’esercizio
+###### Art. 27l[^74] Verifica dei sistemi e delle modalità d’esercizio
 
 <sup>1</sup>
 
-Un ente esterno indipendente, riconosciuto dalla Cancelleria federale, deve:
+Una verifica del sistema e delle modalità d’esercizio è necessaria:
 
-- a. confermare che i requisiti in materia di sicurezza della Cancelleria federale sono soddisfatti;
-- b. verificare che le misure di sicurezza e il sistema di voto elettronico siano conformi allo stato della tecnica.
+- a. prima dell’impiego di un nuovo sistema;
+- b. a ogni modifica sostanziale del sistema o delle modalità d’esercizio;
+- c. a scadenze regolari.
 
-<sup>2</sup> Ogni modifica sostanziale del sistema o delle modalità d’esercizio va sottoposta alla medesima procedura.
+<sup>2</sup>
 
-<sup>3</sup> La Cancelleria federale stabilisce le condizioni per il riconoscimento e disciplina i dettagli della valutazione.
+La verifica è eseguita da enti indipendenti. Questi verificano che:
 
-###### Art. 27m[^64] Informazione degli aventi diritto di voto
+- a. i requisiti della Cancelleria federale siano soddisfatti;
+- b. le misure di sicurezza e il sistema di voto elettronico siano conformi allo stato della tecnica.
+
+<sup>3</sup> La Cancelleria federale disciplina le scadenze e i dettagli della verifica e i requisiti posti agli enti indipendenti.
+
+<sup>4</sup> Stabilisce per quali verifiche è competente la Cancelleria federale e per quali il Cantone.
+
+###### Art. 27l<sup>bis</sup>[^75] Pubblicità delle informazioni sul sistema e il suo esercizio
+
+<sup>1</sup> I Cantoni che svolgono prove rendono pubblici il funzionamento e le caratteristiche di sicurezza del sistema di voto elettronico e i suoi principali processi operativi.
+
+<sup>2</sup>
+
+Essi provvedono affinché le seguenti informazioni siano rese pubbliche:
+
+- a. la documentazione concernente il sistema e il suo esercizio;
+- b. il codice sorgente del software;
+- c. la documentazione del processo di sviluppo;
+- d. una prova che i programmi leggibili da una macchina siano stati elaborati a partire dal codice sorgente del software pubblicato.
+
+<sup>3</sup> Sono fatte salve disposizioni del diritto in materia di trasparenza e di protezione dei dati.
+
+###### Art. 27l<sup>ter</sup>[^76] Coinvolgimento del pubblico
+
+<sup>1</sup> La Cancelleria federale e i Cantoni che svolgono prove provvedono a coinvolgere il pubblico e le cerchie di specialisti.
+
+<sup>2</sup> In particolare i Cantoni definiscono incentivi per la partecipazione del pubblico e delle cerchie di specialisti al miglioramento di sistemi di voto elettronico.
+
+###### Art. 27m[^77] Informazione degli aventi diritto di voto e pubblicazione dei risultati del voto elettronico
 
 <sup>1</sup> I Cantoni che svolgono prove informano in modo comprensibile gli aventi diritto di voto sull’organizzazione, la tecnica e la procedura del voto elettronico. Spiegano come affrontare eventuali problemi e come è assicurata la verificabilità.
 
-<sup>2</sup> Tutti gli atti importanti compiuti dalle autorità in relazione al voto elettronico e la relativa documentazione devono essere accessibili a rappresentanti degli aventi diritto di voto. È fatto salvo l’articolo 7 della legge del 17 dicembre 2004[^65] sulla trasparenza.
+<sup>2</sup> Tutti gli atti importanti compiuti dalle autorità nello svolgimento di uno scrutinio con il voto elettronico e la relativa documentazione devono essere accessibili a rappresentanti degli aventi diritto di voto.
 
-###### Art. 27n[^66]
+<sup>3</sup> In occasione di elezioni e votazioni federali i Cantoni pubblicano i risultati dei voti espressi per via elettronica. La pubblicazione avviene in modo tale che il segreto del voto sia tutelato.
 
-###### Art. 27n<sup>bis</sup>[^67]
+###### Art. 27n[^78]
 
-###### Art. 27o[^68] Consulenza scientifica
+###### Art. 27n<sup>bis</sup>[^79]
 
-<sup>1</sup> La Cancelleria federale può rilevare dati concernenti l’utilizzazione del voto elettronico o farli rilevare dai Cantoni e disporre che talune prove siano sorrette da una consulenza scientifica.
+###### Art. 27o[^80] Ricorso a specialisti indipendenti e accompagnamento scientifico
 
-<sup>2</sup> La Cancelleria federale provvede in particolare a verificare l’efficacia delle prove del voto elettronico, segnatamente l’evoluzione della partecipazione al voto e l’incidenza sulle abitudini di voto, e assicura la coerenza delle verifiche.
+<sup>1</sup> La Cancelleria federale e i Cantoni ricorrono a specialisti indipendenti che li sostengono nell’adempimento delle loro attività, per quanto sia opportuno e contribuisca in particolare a rafforzare la fiducia nel voto elettronico e la sua sicurezza.
 
-<sup>3</sup> Dopo ogni prova, il Cantone trasmette alla Cancelleria federale dati statistici anonimi concernenti l’utilizzazione del voto elettronico. Se rileva ulteriori dati, informa la Cancelleria federale sulle risultanze di tali dati.
+<sup>2</sup>
 
-###### Art. 27p[^69]
+La Cancelleria federale provvede a un accompagnamento scientifico relativo alle prove e può a tal fine:
 
-###### Art. 27q[^70] Firma per via elettronica di domande di referendum e iniziative popolari federali
+- a commissionare lavori di ricerca, segnatamente nei settori delle scienze sociali e della tecnica;
+- b. rilevare dati concernenti l’utilizzazione del voto elettronico o farli rilevare dai Cantoni.
+
+<sup>3</sup> La Cancelleria federale provvede affinché siano analizzate le ripercussioni delle prove del voto elettronico, segnatamente sull’evoluzione della partecipazione al voto e sulle abitudini di voto.
+
+<sup>4</sup> Dopo ogni prova, il Cantone trasmette alla Cancelleria federale dati statistici anonimi concernenti l’utilizzazione del voto elettronico. Se rileva ulteriori dati, informa la Cancelleria federale sulle risultanze di tali dati.
+
+###### Art. 27p[^81]
+
+###### Art. 27q[^82] Firma per via elettronica di domande di referendum e iniziative popolari federali
 
 Il Consiglio federale può autorizzare prove di firma per via elettronica di domande di referendum e iniziative popolari federali se sono state prese tutte le misure efficaci e adeguate volte a garantire il controllo della legittimazione al voto, il segreto del voto e la corretta attribuzione di tutte le firme nonché a escludere il pericolo di abusi mirati o sistematici.
 
 # Sezione 7: Disposizioni finali
 
-###### Art. 28[^71] Approvazione delle disposizioni esecutive cantonali
+###### Art. 28[^83] Approvazione delle disposizioni esecutive cantonali
 
 <sup>1</sup> Le disposizioni esecutive cantonali della legislazione federale soggette a referendum vengono inoltrate alla Cancelleria federale dopo una votazione popolare o dopo la scadenza del termine di referendum; quelle che non sono soggette a referendum, dopo la loro accettazione da parte dell’autorità cantonale competente.
 
 <sup>2</sup> Nei casi non contenziosi esse sono approvate dalla Cancelleria federale.
 
-###### Art. 28a[^72] Modificazione
+###### Art. 28a[^84] Modificazione
 
-…[^73]
+…[^85]
 
 ###### Art. 29 Abrogazione
 
 Sono abrogati:
 
-- 1. Il regolamento del 2 maggio 1879[^74] per le domande di votazione popolare su le leggi e le risoluzioni federali e di revisione della Costituzione federale;
-- 2. L’ordinanza d’esecuzione dell’8 luglio 1919[^75] della legge federale circa l’elezione del Consiglio nazionale;
-- 3. Il decreto del Consiglio federale del 10 dicembre 1945[^76] concernente la partecipazione dei militari alle votazioni ed elezioni federali, cantonali e comunali.
+- 1. Il regolamento del 2 maggio 1879[^86] per le domande di votazione popolare su le leggi e le risoluzioni federali e di revisione della Costituzione federale;
+- 2. L’ordinanza d’esecuzione dell’8 luglio 1919[^87] della legge federale circa l’elezione del Consiglio nazionale;
+- 3. Il decreto del Consiglio federale del 10 dicembre 1945[^88] concernente la partecipazione dei militari alle votazioni ed elezioni federali, cantonali e comunali.
 
 ###### Art. 30 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1978.
 
-# Disposizioni finali della modifica del 27 febbraio 1997[^77]
+# Disposizioni finali della modifica del 27 febbraio 1997[^89]
 
 Allegato 1a
 
@@ -522,6 +558,8 @@ Oggetto
 
 Allegato 2
 
+(art. 8 cpv. 1, 12 cpv. 1 e 14 cpv. 2)
+
 | Formular | **1** | Gemeinde | Wahlkreis, Kanton | Wahltag |
 |---|---|---|---|---|
 | Formule |  | Commune | Arrondissement électoral, canton | Jour du scrutin |
@@ -563,7 +601,7 @@ Formular 1 rechter Teil / Formule 1 moitié droite / Modulo 1 parte destra
 | Bezeichnung<br>Dénomination<br>Denominazione | 8 | 9 |  |  |  |  | <br><br>90 |
 |  | 10 | 16 | 17 | 23 | 24 | 30 | 31-32 |
 
-**Kandidaten- und Parteistimmen/Suffrages nominatifs et de parti/<br>Suffragi personali e di partito**
+**Kandidaten- und Parteistimmen/Suffrages nominatifs et de parti/****<br>Suffragi personali e di partito**
 
 | Kandidaten – Candidats – Candidati<br> Art der Stimmen - Genre de suffrages –<br>Genere dei suffragi | Stimmen von den unveränderten Wahlzetteln<br>Suffrages des bulletins non<br>modifiés<br>Suffragi delle<br>schede invariate | Stimmen von den veränderten<br>Wahlzetteln und Wahlzetteln ohne Parteibezeichnung<br>Suffrages des bulletins modifiés et des bulletins sans dénomination de parti<br>Suffragi delle<br>schede variate e delle schede senza intestazione<br>(Form. 3b) | Total<br>Totale |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -619,7 +657,7 @@ Formular 2 Rückseite / Formule 2 verso / Modulo 2 retro
 | Formule |  | Commune | Arrondissement électoral, canton | Jour du scrutin |
 | Modulo |  | Comune | Circondario elettorale, cantone | Giorno dell’elezione |
 
-| Zählbogen Nr.<br>Feuille de dépouillement N<sup>o<br></sup>Foglio di conteggio N. |  |  | **Erneuerungswahl von<br>Election pour le renouvellement de<br>Elezione per il rinnovo dei** | **<br><br>** | **Mitgliedern des Nationalrates<br>membres du Conseil national<br>membri del Consiglio nazionale** | **Liste Nr./N****<sup>o<br></sup>****Lista N.** |  |
+| Zählbogen Nr.<br>Feuille de dépouillement N<sup>o</sup><sup><br></sup>Foglio di conteggio N. |  |  | **Erneuerungswahl von****<br>Election pour le renouvellement de****<br>Elezione per il rinnovo dei** | **<br>****<br>** | **Mitgliedern des Nationalrates****<br>membres du Conseil national****<br>membri del Consiglio nazionale** | **Liste Nr./N****<sup>o</sup>****<sup><br></sup>****Lista N.** |  |
 |---|---|---|---|---|---|---|---|
 
 | Stimmen haben erhalten<br>Ont obtenu des suffrages<br>Hanno ottenuto voti | vom veränderten Wahlzettel Nr./du bulletin modifié N<sup>o</sup>/della scheda variata N. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -645,7 +683,7 @@ Die Richtigkeit der Auszählung bezeugen die Stimmenzähler:<br>Les scrutateurs 
 | Formule |  | Commune | Canton | Jour du scrutin |
 | Modulo |  | Comune | Cantone | Giorno dell’elezione |
 
-| Zusammenzug der Zählbogen<br>Récapitulation des feuilles de dépouillement<sup><br></sup>Prospetto riassuntivo dei fogli di conteggio | **Erneuerungswahl von<br>Election pour le renouvellement de<br>Elezione per il rinnovo dei** |  | **Mitgliedern des Nationalrates<br>membres du Conseil national<br>membri del Consiglio nazionale** | **Liste Nr./N****<sup>o<br></sup>****Lista N.** |  |
+| Zusammenzug der Zählbogen<br>Récapitulation des feuilles de dépouillement<sup><br></sup>Prospetto riassuntivo dei fogli di conteggio | **Erneuerungswahl von****<br>Election pour le renouvellement de****<br>Elezione per il rinnovo dei** |  | **Mitgliedern des Nationalrates****<br>membres du Conseil national****<br>membri del Consiglio nazionale** | **Liste Nr./N****<sup>o</sup>****<sup><br></sup>****Lista N.** |  |
 |---|---|---|---|---|---|
 
 | Stimmen haben erhalten<br>Ont obtenu des suffrages<br>Hanno ottenuto voti | vom Zählbogen/de la feuille de dépouillement/dal foglio di conteggio |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -710,7 +748,7 @@ Die Richtigkeit der Auszählung bezeugen die Stimmenzähler:<br>Les scrutateurs 
 | Formule |  | Commune | Canton | Jour du scrutin |
 | Modulo |  | Comune | Cantone | Giorno dell’elezione |
 
-| Zusammenzug aller Listen.<br>Récapitulation de toutes les listes<sup><br></sup>Prospetto riassuntivo di tutte le liste | **Erneuerungswahl von<br>Election pour le renouvellement de<br>Elezione per il rinnovo dei** |  | **Mitgliedern des Nationalrates<br>membres du Conseil national<br>membri del Consiglio nazionale** | Alle Listen<br>Ensemble des listes<br>Tutte le liste |
+| Zusammenzug aller Listen.<br>Récapitulation de toutes les listes<sup><br></sup>Prospetto riassuntivo di tutte le liste | **Erneuerungswahl von****<br>Election pour le renouvellement de****<br>Elezione per il rinnovo dei** |  | **Mitgliedern des Nationalrates****<br>membres du Conseil national****<br>membri del Consiglio nazionale** | Alle Listen<br>Ensemble des listes<br>Tutte le liste |
 |---|---|---|---|---|
 
 | Stimmen haben erhalten<br>Ont obtenu des suffrages<br>Hanno ottenuto voti | von *veränderten* Wahlzetteln der Liste/des bulletins *modifiés* de la liste/dalle schede *variate* della lista |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -775,7 +813,7 @@ Die Richtigkeit der Auszählung bezeugen die Stimmenzähler:<br>Les scrutateurs 
 
 Wahlkreis, Kanton<br>Arrondissement électoral, canton<br>Circondario elettorale, cantone
 
-**Protokoll<br>Procès-verbal<br>Processo verbale**
+**Protokoll****<br>Procès-verbal****<br>Processo verbale**
 
 | über die Erneuerungswahl von<br>de l’élection pour le renouvellement de<br>dell’elezione per il rinnovo dei |  | Mitgliedern des Nationalrates<br>membres du Conseil national<br>membri del Consiglio nazionale |
 |---|---|---|
@@ -993,7 +1031,7 @@ Bemerkungen/Remarques/Osservazioni
 | Certificano l’esattezza del presente processo verbale | Per l’Ufficio elettorale cantonale: |  |  |  |
 | Formular Formule Modulo | **5a** |  | Einlagebogen<br>Feuille intercalaire<br>Foglio intercalare | **I** |
 
-**B.<br>Verteilung der Sitze auf die einzelnen Listen oder Listengruppen bei verbundenen Listen**
+**B.****<br>Verteilung der Sitze auf die einzelnen Listen oder Listengruppen bei verbundenen Listen**
 
 **Répartition des sièges entre les différentes listes ou groupes de listes, s’il s’agit de listes conjointes**
 
@@ -1117,7 +1155,7 @@ La lista no ......, il gruppo di liste ......, ha il quoziente maggiore; essa/o 
 
 *Formular 5a Seite 3 oben / Formule 5a page 3 en haut / Modulo 5a pagina 3 in alto*
 
-**C.<br>Verteilung der Sitze innerhalb der verbundenen Listen**
+**C.****<br>Verteilung der Sitze innerhalb der verbundenen Listen**
 
 **Répartition des sièges entre les listes conjointes**
 
@@ -1441,42 +1479,48 @@ Bemerkungen/Remarques/Osservazioni:
 
 Allegato 3a
 
-| Kanton/Canton/Cantone |  |  | Anzahl Nationalratssitze/Nombre de sièges au Conseil national/Numero dei seggi |  |
+(art. 8*b* cpv. 1)
+
+| Kanton/Canton/Cantone |  |  | Anzahl Nationalratssitze/Nombre de sièges au Conseil national/<br>Numero dei seggi nel Consiglio nazionale |  |
 |---|---|---|---|---|
 | Gesamterneuerungswahl des Nationalrates vom/Renouvellement intégral du Conseil national du/Rinnovo integrale del Consiglio nazionale del |  |  |  |  |
-| **A** | 1. | Bezeichnung des Wahlvorschlags/Dénomination de la liste de candidats/Designazione della proposta: |  |  |
-|  | 2. | Evtl. **Präzisierung** nach Alter, Geschlecht, Region oder Parteiflügel: <br>Le cas échéant, **adjonction** de l’âge, du sexe, de la région ou de l’aile d’appartenance: <br>Ev. **specificazione** di sesso, appartenenza di un gruppo, regione o età: |  |  |
+| A | 1. | Bezeichnung des Wahlvorschlags/Dénomination de la liste de candidats/Designazione della proposta di candidatura: |  |  |
+|  | 2. | Evtl. **Präzisierung** nach Alter, Geschlecht, Region oder Parteiflügel: <br>Le cas échéant, **adjonction** de l’âge, du sexe, de la région ou de l’aile d’appartenance: <br>Ev. **specificazione** di età, sesso, regione o appartenenza di un gruppo: |  |  |
 |  | 3. | **Listennummer** (wird vom Kanton zugeteilt)/**Numéro de la liste** (attribué par le canton)/**Numero della lista** (assegnato dal Cantone): |  |  |
 | B | Kandidaturen/Candidatures/Candidatura |  |  |  |
 
-| Nr. N° No. | Name Nom Cognome | Vorname Prénom Nome | Ge-<br>schlecht Sexe Sesso | Geburtsdatum (Tag/Monat/Jahr) | Beruf Profession Professione | Strasse Rue Via | Nr. N° No. | PLZ NPA NPA | Wohnort Lieu de domicile Domicilio | PLZ NPA NPA | Heimatort Lieu d’origine Luogo di <br>attinenza | Unterschrift Signature Firma | Bemerkungen * Remarques * Osservazioni * | Kontrolle (leer lassen) |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  |  | Date de naissance (jour/mois/année) |  |  |  |  |  |  |  |  |  | Contrôle (laisser en blanc) |
-|  |  |  |  | Data di nascita <br>(giorno/mese/anno) |  |  |  |  |  |  |  |  |  | Controllo (lasciare in bianco) |
+| Nr. | Amtli-che(r) Name(n) | Amtliche(r) Vorname(n) | Name, unter dem die Person politisch oder im Alltag bekannt ist | Vorname, unter dem die Person politisch oder im Alltag bekannt ist | Geschlecht | Geburtsdatum (Tag/Monat/ Jahr) | Beruf | Strasse | Nr. | PLZ | Wohnort | Heimatorte inkl. Kanton | Unterschrift | Bemerkungen* | Kontrolle (leer lassen) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| N<sup>o</sup> | Nom(s) officiel(s) | Prénom(s) officiel(s) | Nom usuel | Prénom usuel | Sexe | Date de naissance (jour/<br>mois/ année) | Profession | Rue | N<sup>o</sup> | NPA | Lieu de domicile | Lieux d’origine, y compris canton | Signature | Observations* | Contrôle (laisser en blanc) |
+| N. | Cognome/i <br>ufficiale/i | Nome/i <br>ufficiale/i | Cognome, con il quale la persona à politicamente o comunemente conosciuta | Nome, con il quale la persona è politicamente o comunemente conosciuta | Sesso | Data di nascita (giorno/mese/<br>anno) | Professione | Via | N. | NPA | Domicilio | Luoghi d’origine, incluso Cantone | Firma | Osservazioni* | Controllo (lasciare in bianco) |
 
-…
+...
 
-| * Unter dieser Rubrik sind eine Person, die den Wahlvorschlag vertritt, sowie deren Stellvertretung zu bezeichnen. Diese sind gegenüber den zuständigen Amtsstellen von Kanton und Bund berechtigt und verpflichtet, allenfalls nötige Erklärungen zur Bereinigung von Anständen oder Unklarheiten im Namen aller Unterzeichnenden rechtsverbindlich abzugeben (BPR Art. 25 Abs. 2). Wo eine klare Bezeichnung fehlt, kommt diese Aufgabe der erst- und der zweitunterzeichnenden Person zu. |
+| * Unter dieser Rubrik sind eine Person, die den Wahlvorschlag vertritt, sowie deren Stellvertretung zu bezeichnen. Diese sind gegenüber den zuständigen Amtsstellen von Kanton und Bund berechtigt und verpflichtet, allenfalls nötige Erklärungen zur Bereinigung von Anständen oder Unklarheiten im Namen aller Unterzeichnenden rechtsverbindlich abzugeben <br>(BPR Art. 25 Abs. 2). Wo eine klare Bezeichnung fehlt, kommt diese Aufgabe der erst- und der zweitunterzeichnenden Person zu. |
 |---|
-| * Mentionner sous cette rubrique le nom du mandataire des signataires et celui de son suppléant. Ces deux personnes ont, vis-à-vis de l’office cantonal compétent et de la Confédération, le droit et l’obligation de donner s’il le faut, au nom des signataires de la liste et de manière à les lier juridiquement, toutes les indications permettant d’éliminer les difficultés qui pourraient se produire (art. 25, 2e al., LDP). Si ces mentions font défaut, cette tâche incombe au premier et au deuxième signataires. |
-| * In questa rubrica devono essere designati il rappresentante e il suo sostituto che davanti agli uffici cantonali e federali competenti hanno il diritto e il dovere di fare validamente, in nome dei firmatari, le dichiarazioni necessarie a togliere le difficoltà che potessero sorgere (art. 25 cpv. 2 LDP). In caso di non chiara indicazione, per legge si riterrà rappresentante il primo firmatario e sostituto il secondo. |
+| * Mentionner sous cette rubrique le nom du mandataire des signataires et celui de son suppléant. Ces deux personnes ont, vis-à-vis de l’office cantonal compétent et de la Confédération, <br>le droit et l’obligation de donner s’il le faut, au nom des signataires de la liste et de manière à les lier juridiquement, toutes les indications permettant d’éliminer les difficultés qui pourraient se produire (art. 25, 2*e* al., LDP). Si ces mentions font défaut, cette tâche incombe au premier et au deuxième signataires. |
+| * In questa rubrica devono essere designati il rappresentante e il suo sostituto che davanti agli uffici cantonali e federali competenti hanno il diritto e il dovere di fare validamente, <br>in nome dei firmatari, le dichiarazioni necessarie a togliere le difficoltà che potessero sorgere (art. 25 cpv. 2 LDP). In caso di non chiara indicazione, per legge si riterrà rappresentante il primo firmatario e sostituto il secondo. |
 
-*Anhang 3a Rückseite / Annexe 3a verso / Allegato 3a retro*
+Anhang 3a Rückseite / Annexe 3a verso / Allegato 3a retro
 
-| **C**[^78] | (Weitere) **Unterzeichnerinnen und Unterzeichner des Wahlvorschlags** [tab](Autres) **signataires de la liste** (Altri) **firmatari della proposta** |
+| C | (Weitere) **Unterzeichnerinnen und Unterzeichner des Wahlvorschlags** (Autres) **signataires de la liste de candidats** (Altri) **firmatari della proposta di candidature** |
 |---|---|
 
-| Nr. | Name | Vorname | Geburtsdatum (Tag/Monat/Jahr) | Strasse | Nr. | PLZ | Wohnort | Unterschrift | Bemerkungen * | Kontrolle (leer lassen) |
+| Nr. | Name | Vorname | Geburtsdatum (Tag/Monat/Jahr) | Strasse | Nr. | PLZ | Wohnort | Unterschrift | Bemerkungen* | Kontrolle (leer lassen) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| N° | Nom | Prénom | Date de naissance (jour/mois/année) | Rue | N° | NPA | Lieu de domicile | Signature | Remarques * | Contrôle (laisser en blanc) |
-| No. | Cognome | Nome | Data di nascita (giorno/mese/anno) | Via | No. | NPA | Domicilio | Firma | Osservazioni * | Controllo (lasciare in bianco) |
+| N<sup>o</sup> | Nom | Prénom | Date de naissance (jour/mois/année) | Rue | N<sup>o</sup> | NPA | Lieu de domicile | Signature | Observations* | Contrôle (laisser en blanc) |
+| N. | Cognome | Nome | Data di nascita (giorno/mese/anno) | Via | N. | NPA | Domicilio | Firma | Osservazioni* | Controllo (lasciare in bianco) |
 
-| * Falls sich die Partei im Parteiregister der Bundeskanzlei hat eintragen lassen, ist unter der Rubrik «Bemerkungen» zur Überprüfung die präzise Fundstelle im Internet anzugeben. Falls die Partei im Kanton einen einzigen Wahlvorschlag einreicht, genügen in diesem Falle die Unterschriften jener Personen, <br>welche das Präsidium und das Sekretariat der Kantonalpartei ausüben; das kantonale Unterschriftenquorum entfällt. |
+...
+
+| * Falls sich die Partei im Parteiregister der Bundeskanzlei hat eintragen lassen, ist unter der Rubrik «Bemerkungen» zur Überprüfung die präzise Fundstelle im Internet anzugeben. |
 |---|
-| * Le parti politique qui s’est fait enregistrer dans le registre des partis de la Chancellerie fédérale indiquera ici son adresse Internet précise pour vérification. <br>Si le parti ne dépose qu’une seule liste de candidats dans le canton, les signatures du président et du secrétaire du parti cantonal suffiront. Le quorum cantonal sera donc sans objet. |
-| * Se il partito si è fatto iscrivere nel registro dei partiti della Cancelleria federale, nella rubrica «Osservazioni» deve essere indicato per verifica il suo indirizzo Internet esatto. Se il partito presenta inoltre una sola proposta nel Cantone, basta la firma delle persone preposte alla presidenza e alla segreteria del partito cantonale; l’obbligo di far firmare la proposta da un numero minimo di elettori con domicilio politico nel circondario elettorale decade. |
+| * Le parti politique qui s’est fait enregistrer dans le registre des partis de la Chancellerie fédérale indiquera ici son adresse Internet précise pour vérification. |
+| * Se il partito si è fatto iscrivere nel registro dei partiti della Cancelleria federale, nella rubrica «Osservazioni» deve essere indicato per verifica il suo indirizzo Internet esatto. |
 
 Allegato 3b
+
+(art. 8*e*cpv. 1)
 
 | Kanton Canton Cantone |  |  | Anzahl Nationalratssitze Nombre de sièges au Conseil national Numero dei seggi |  |
 |---|---|---|---|---|
@@ -1504,8 +1548,8 @@ I rappresentanti sottoscritti dichiarano congiunte le seguenti liste per l’ele
 
 | * Gegebenenfalls ist unter dieser Rubrik zu vermerken, mit welcher oder welchen anderen<br>Liste(n) die eigene Liste unterverbunden ist. Eine solche Unterlistenverbindung ist nur möglich unter Listen *gleichen Namens*, die sich einzig durch eine Präzisierung hinsichtlich Region, Geschlecht, Alter oder Flügel einer Gruppierung voneinander unterscheiden. |
 |---|
-| * Le cas échéant, mentionner sous cette rubrique avec quelle(s) autre(s) liste(s) la présente liste est sous-apparentée. Le sous-apparentement n’est possible qu’entre listes *de même<br>**dénomination* qui ne se différencient les unes des autres que par l’adjonction de la région, du sexe, de l’âge ou de l’aile d’appartenance du groupement. |
-| * All’occorrenza, in questa rubrica, vanno indicate eventuali sotto-congiunzioni della presente lista. La sotto-congiunzione è permessa soltanto fra liste di *uguale denomin**a**zione*,<br>differenziate unicamente da aggiunte intese a specificare il sesso, l’appartenenza ad un gruppo, la regione o l’età dei candidati. |
+| * Le cas échéant, mentionner sous cette rubrique avec quelle(s) autre(s) liste(s) la présente liste est sous-apparentée. Le sous-apparentement n’est possible qu’entre listes *de même**<br>**dénomination* qui ne se différencient les unes des autres que par l’adjonction de la région, du sexe, de l’âge ou de l’aile d’appartenance du groupement. |
+| * All’occorrenza, in questa rubrica, vanno indicate eventuali sotto-congiunzioni della presente lista. La sotto-congiunzione è permessa soltanto fra liste di *uguale denominazione*,<br>differenziate unicamente da aggiunte intese a specificare il sesso, l’appartenenza ad un gruppo, la regione o l’età dei candidati. |
 
 Allegato 4a
 
@@ -1546,8 +1590,8 @@ Eidgenössische Volksinitiative «…»/Initiative populaire fédérale «…»/
 
 Erklärung/Déclaration/Dichiarazione
 
-- **a.** **des bedingten Rückzugs zugunsten des indirekten Gegenvorschlags gemäss dem Bundesgesetz vom … über …/de retrait conditionnel en faveur du co****n****tre-projet indirect élaboré sous la forme de la loi fédérale du … sur …/di ritiro condizionato a favore del controprogetto indiretto secondo la legge federale del … …;****o****der/ou/o**
-- **b.** **des unb****e****dingten Rückzugs/de retrait inconditionnel/di ritiro incondizionato**
+- **a.** **des bedingten Rückzugs zugunsten des indirekten Gegenvorschlags gemäss dem Bundesgesetz vom … über …/de retrait conditionnel en faveur du contre-projet indirect élaboré sous la forme de la loi fédérale du … sur …/di ritiro condizionato a favore del controprogetto indiretto secondo la legge federale del … …; oder/ou/o**
+- **b.** **des unbedingten Rückzugs/de retrait inconditionnel/di ritiro incondizionato**
 
 Die unterzeichneten stimmberechtigten Schweizer Bürgerinnen und Bürger sind Mitglieder des rückzugsberechtigten Urheberkomitees der eidgenössischen Volks-initiative «…» (vgl. BBl …) und haben davon Kenntnis genommen, dass die eidgenössischen Räte als indirekten Gegenvorschlag zur genannten Volksinitiative das Bundesgesetz vom … über … verabschiedet haben (vgl. BBl …). Sie erklären gestützt auf die Artikel 68 Absatz 1 Buchstaben c und e sowie 73 und 73*a* des Bun-desgesetzes vom 17. Dezember 1976 über die politischen Rechte (SR *161.1*) mit ihrer Unterschrift, dass sie die eidgenössische Volksinitiative «…» rechtsgültig, unwiderruflich und ohne jeden weiteren Vorbehalt wie folgt zurückziehen:
 
@@ -1587,66 +1631,77 @@ Da rispedire con le firme originali, al più tardi entro il ………… a: Canc
 [^13]: Originario art. 7.
 [^14]: Nuovo testo giusta il n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
 [^15]: Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
-[^16]: Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-[^17]: Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
-[^18]: Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3200).
-[^19]: Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
-[^20]: Per. abrogato dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^21]: Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
-[^22]: Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-[^23]: Per. abrogato dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^24]: Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3200).
-[^25]: Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
+[^16]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 335).
+[^17]: Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+[^18]: Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
+[^19]: Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3200).
+[^20]: Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
+[^21]: Per. abrogato dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^22]: Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
+[^23]: Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+[^24]: Per. abrogato dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^25]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 335).
 [^26]: Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
-[^27]: Nuovo testo giusta il n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
-[^28]: Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+[^27]: Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
+[^28]: Nuovo testo giusta il n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
 [^29]: Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
 [^30]: Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-[^31]: Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-[^32]: Introdotta dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+[^31]: Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+[^32]: Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
 [^33]: Introdotta dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-[^34]: Abrogato dal n. I dell’O del 26 feb. 1997, con effetto dal 1° apr. 1997 (RU 1997 761).
-[^35]: Introdotto dal n. I dell’O del 2 set. 1987, in vigore dal 15 set. 1987 (RU 1987 1126).
-[^36]: Abrogato dal n. I dell’O del 26 feb. 1997, con effetto dal 1° apr. 1997 (RU 1997 761).
-[^37]: Introdotto dal n. I dell’O del 27 set. 1982, in vigore dal 15 ott. 1982 (RU 1982 1787).
-[^38]: Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-[^39]: Per. introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-[^40]: Introdotto dal n. I dell’O del 27 set. 1982, in vigore dal 15 ott. 1982 (RU 1982 1787).
-[^41]: Abrogato dal n. I dell’O del 26 feb. 1997, con effetto dal 1° apr. 1997 (RU 1997 761).
-[^42]: Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-[^43]: Nuovo testo giusta il n. I dell’O del 13 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 275).
-[^44]: Introdotto dal n. I dell’O del 13 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 275).
+[^34]: Introdotta dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+[^35]: Abrogato dal n. I dell’O del 26 feb. 1997, con effetto dal 1° apr. 1997 (RU 1997 761).
+[^36]: Introdotto dal n. I dell’O del 2 set. 1987, in vigore dal 15 set. 1987 (RU 1987 1126).
+[^37]: Abrogato dal n. I dell’O del 26 feb. 1997, con effetto dal 1° apr. 1997 (RU 1997 761).
+[^38]: Introdotto dal n. I dell’O del 27 set. 1982, in vigore dal 15 ott. 1982 (RU 1982 1787).
+[^39]: Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+[^40]: Per. introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+[^41]: Introdotto dal n. I dell’O del 27 set. 1982, in vigore dal 15 ott. 1982 (RU 1982 1787).
+[^42]: Abrogato dal n. I dell’O del 26 feb. 1997, con effetto dal 1° apr. 1997 (RU 1997 761).
+[^43]: Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+[^44]: Nuovo testo giusta il n. I dell’O del 13 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 275).
 [^45]: Introdotto dal n. I dell’O del 13 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 275).
 [^46]: Introdotto dal n. I dell’O del 13 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 275).
-[^47]: Abrogato dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^48]: Introdotta dal n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3200).
-[^49]: Nuova espr. giusta il n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477). Di detta mod. é tenuto conto in tutto il presente testo.
-[^50]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
+[^47]: Introdotto dal n. I dell’O del 13 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 275).
+[^48]: Abrogato dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^49]: Introdotta dal n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3200).
+[^50]: Nuova espr. giusta il n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477). Di detta mod. é tenuto conto in tutto il presente testo.
 [^51]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
 [^52]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
-[^53]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
+[^53]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 335).
 [^54]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
-[^55]: Introdotto dal n. I dell’O del 21 set. 2007 (RU 2007 4639). Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 15 gen. 2014 (RU 2013 5365).
+[^55]: Abrogato dal n. I dell’O del 25 mag. 2022, con effetto dal 1° lug. 2022 (RU 2022 335).
 [^56]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
-[^57]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
+[^57]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 335).
 [^58]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
-[^59]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
-[^60]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
-[^61]: Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 15 gen. 2014 (RU 2013 5365).
-[^62]: Introdotto dal n. I dell’O del 13 gen. 2010 (RU 2010 275). Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
-[^63]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
+[^59]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 335).
+[^60]: Introdotto dal n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 335).
+[^61]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 335).
+[^62]: Introdotto dal n. I dell’O del 21 set. 2007 (RU 2007 4639). Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 15 gen. 2014 (RU 2013 5365).
+[^63]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 335).
 [^64]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
-[^65]: RS 152.3
-[^66]: Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 15 gen. 2014 (RU 2013 5365).
-[^67]: Introdotto dal n. I dell’O del 21 set. 2007 (RU 2007 4639). Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 15 gen. 2014 (RU 2013 5365).
-[^68]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
-[^69]: Abrogato dal n. I dell’O del 21 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 4639).
+[^65]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
+[^66]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
+[^67]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 335).
+[^68]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 335).
+[^69]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 335).
 [^70]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
-[^71]: Introdotto dal n. I dell’O del 26 feb. 1997 (RU 1997 761). Nuovo testo giusta il n. III dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
-[^72]: Originario art. 28.
-[^73]: La mod. può essere consultata alla RU 1978 712.
-[^74]: [CS 1 171]
-[^75]: [CS 1 181; RU 1971 912, 1975 901 1297]
-[^76]: [CS 1 160; RU 1976 1809 art. 16]
-[^77]: RU 1997 761. Abrogate dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^78]: RU 2003 234
+[^71]: Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 15 gen. 2014 (RU 2013 5365).
+[^72]: Introdotto dal n. I dell’O del 13 gen. 2010 (RU 2010 275). Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
+[^73]: Abrogato dal n. I dell’O del 25 mag. 2022, con effetto dal 1° lug. 2022 (RU 2022 335).
+[^74]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 335).
+[^75]: Introdotto dal n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 335).
+[^76]: Introdotto dal n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 335).
+[^77]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 335).
+[^78]: Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 15 gen. 2014 (RU 2013 5365).
+[^79]: Introdotto dal n. I dell’O del 21 set. 2007 (RU 2007 4639). Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 15 gen. 2014 (RU 2013 5365).
+[^80]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
+[^81]: Abrogato dal n. I dell’O del 21 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 4639).
+[^82]: Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
+[^83]: Introdotto dal n. I dell’O del 26 feb. 1997 (RU 1997 761). Nuovo testo giusta il n. III dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
+[^84]: Originario art. 28.
+[^85]: La mod. può essere consultata alla RU 1978 712.
+[^86]: [CS 1 171]
+[^87]: [CS 1 181; RU 1971 912; 1975 901, 1297]
+[^88]: [CS 1 160; RU 1976 1809 art. 16]
+[^89]: RU 1997 761. Abrogate dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
