@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "212.315"
 title: "Ausführungsbestimmungen der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) über die berufliche Vorsorge"
 lang: "de"
-version: "2019-09-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/212.315/versions/2004/show_as_json"
+version: "2022-07-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/212.315/versions/2347/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19880"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) über die berufliche Vorsorge
 
-Vom 16. September 2005 (Stand 1. September 2019)
+Vom 16. September 2005 (Stand 1. Juli 2022)
 
 Der Konkordatsrat der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA),
 
@@ -151,7 +151,7 @@ beschliesst:
 
 ###### § 17 Jährliche Aufsichtsgebühr
 
-<sup>1</sup> Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr von 300 Franken zuzüglich 0,2 Promille des Bruttovermögens, abgerundet auf den nächsten vollen Franken, höchstens aber von 6300 Franken erhoben.
+<sup>1</sup> Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr von 300 Franken zuzüglich 0,2 Promille des Bruttovermögens, abgerundet auf den nächsten vollen Franken, höchstens aber von 7300 Franken erhoben. \*
 
 <sup>2</sup> Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf die Gebühr auf maximal den doppelten Betrag erhöht werden.
 
@@ -210,6 +210,7 @@ GS 28, 511
 | 03.06.2019 | 01.09.2019 | § 14 Abs. 1 | geändert | GS 2019/050 |
 | 03.06.2019 | 01.09.2019 | § 16 Abs. 3 | geändert | GS 2019/050 |
 | 03.06.2019 | 01.09.2019 | § 17a | eingefügt | GS 2019/050 |
+| 23.05.2022 | 01.07.2022 | § 17 Abs. 1 | geändert | GS 2022/035 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -253,6 +254,7 @@ GS 28, 511
 | § 14 Abs. 1 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/050 |
 | § 16 Abs. 3 | 17.05.2013 | 01.07.2013 | geändert | GS 2013/072 |
 | § 16 Abs. 3 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/050 |
+| § 17 Abs. 1 | 23.05.2022 | 01.07.2022 | geändert | GS 2022/035 |
 | § 17a | 03.06.2019 | 01.09.2019 | eingefügt | GS 2019/050 |
 
 [^1]: SR 831.40
