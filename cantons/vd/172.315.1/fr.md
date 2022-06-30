@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.315.1"
 title: "RÈGLEMENT relatif à la classification des fonctions"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/214061/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/223567/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24199"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2021 (Actuelle)
-Document généré le : 24.02.2022
+Entrée en vigueur dès le 01.07.2022 jusqu'au 31.01.2023 (Actuelle)
+Document généré le : 20.12.2022
 
 RÈGLEMENT
 relatif à la classification des fonctions
@@ -45,7 +45,7 @@ Entrée en vigueur
 
 règlement qui entre en vigueur le 1er décembre 2008.
 
-Annexes 1, 2, 3, 4
+Annexes 1, 2, 3, 4, 5
 1. Fonctions hors périmètre
 2. Grille des fonctions
 
@@ -53,11 +53,13 @@ Annexes 1, 2, 3, 4
 2
 3
 4
+5
 
 Modifié par le règlement du 19.05.2010 entré en vigueur le 01.01.2011
 Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
 Modifié par le règlement du 04.07.2018 entré en vigueur le 01.07.2018
 Modifié par le règlement du 15.09.2021 entré en vigueur le 01.07.2021
+Modifié par le règlement du 15.06.2022 entré en vigueur le 01.07.2022
 
 1
 
@@ -125,7 +127,7 @@ u
 C pe
 h
 
-DIRH / SPEV
+DCIRH / SPEV
 
 2
 
@@ -227,7 +229,7 @@ Encadrement de détenus
 
 2 Conduite
 
-Version 09.2021
+Version 07.2022
 
 Secteur
 
@@ -256,7 +258,7 @@ u
 C pe
 h
 
-DIRH / SPEV
+DCIRH / SPEV
 
 2
 
@@ -359,7 +361,7 @@ Procureur général adjoint
 
 Préfet
 
-Version 09.2021
+Version 07.2022
 
 139
 
@@ -382,7 +384,7 @@ u
 C pe
 h
 
-DIRH / SPEV
+DCIRH / SPEV
 
 2
 
@@ -503,7 +505,7 @@ Constitution de fond documentaire
 
 2 Conduite
 
-Version 09.2021
+Version 07.2022
 
 Equipe
 
@@ -536,7 +538,7 @@ u
 C pe
 h
 
-DIRH / SPEV
+DCIRH / SPEV
 
 2
 
@@ -641,7 +643,7 @@ Conseil
 
 Secteur
 
-Version 09.2021
+Version 07.2022
 
 212
 
@@ -664,7 +666,7 @@ u
 C pe
 h
 
-DIRH / SPEV
+DCIRH / SPEV
 
 2
 
@@ -786,7 +788,7 @@ Profil expert
 
 4 Conduite
 
-Version 09.2021
+Version 07.2022
 
 Equipe
 
@@ -822,7 +824,7 @@ u
 C pe
 h
 
-DIRH / SPEV
+DCIRH / SPEV
 
 2
 
@@ -935,7 +937,7 @@ Profil expert
 
 3 Conduite
 
-Version 09.2021
+Version 07.2022
 
 Domaine
 
@@ -964,7 +966,7 @@ u
 C pe
 h
 
-DIRH / SPEV
+DCIRH / SPEV
 
 2
 
@@ -1101,7 +1103,7 @@ Traitement
 
 2
 
-Version 09.2021
+Version 07.2022
 
 Secteur
 
@@ -1128,7 +1130,7 @@ u
 C pe
 h
 
-DIRH / SPEV
+DCIRH / SPEV
 
 2
 
@@ -1209,7 +1211,7 @@ Conciergerie
 
 6 Conduite
 
-Version 09.2021
+Version 07.2022
 
 Equipe
 
@@ -1242,7 +1244,7 @@ u
 C pe
 h
 
-DIRH / SPEV
+DCIRH / SPEV
 
 2
 
@@ -1341,7 +1343,7 @@ Domaine
 2 Communication
 1 Médias
 
-Version 09.2021
+Version 07.2022
 
 Travaux techniques
 
@@ -1374,7 +1376,7 @@ u
 C pe
 h
 
-DIRH / SPEV
+DCIRH / SPEV
 
 2
 
@@ -1483,7 +1485,7 @@ Profil expert
 
 Domaine
 
-Version 09.2021
+Version 07.2022
 
 363
 
@@ -1506,7 +1508,7 @@ u
 C pe
 h
 
-DIRH / SPEV
+DCIRH / SPEV
 
 2
 
@@ -1553,7 +1555,7 @@ ne
 1 Direction générale
 1 Management
 
-Version 09.2021
+Version 07.2022
 
 Profil cadre de direction
 
