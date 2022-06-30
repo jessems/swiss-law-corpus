@@ -4,8 +4,8 @@ sr: "173.320.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/323"
 title: "Informationsreglement vom 21. Februar 2008 für das Bundesverwaltungsgericht"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/323/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2008-323-20220101-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/323/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2008-323-20220701-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Informationsreglement<br>für das Bundesverwaltungsgericht
 
-vom 21. Februar 2008 (Stand am 1. Januar 2022)
+vom 21. Februar 2008 (Stand am 1. Juli 2022)
 
 Das Bundesverwaltungsgericht,
 
@@ -67,11 +67,18 @@ Das Bundesverwaltungsgericht verfügt über eine Medienstelle im Generalsekretar
 
 <sup>1</sup>
 
-In der amtlichen Entscheidsammlung werden rechtskräftige Entscheide veröffentlicht, die für die Rechtsfortbildung oder aus anderen Gründen eine wichtige Bedeutung haben. Folgende Grundsätze sind zu beachten:
+In der amtlichen Entscheidsammlung werden rechtskräftige Entscheide veröffentlicht, die:
 
-- a. Den Entscheiden sind Leitsätze (Regesten) in den drei Amtssprachen voranzustellen; bei Entscheiden in rätoromanischer Sprache sind die Leitsätze zusätzlich in Rätoromanisch zu publizieren.
-- b. Die für das Verständnis der rechtlichen Erwägungen notwendigen Sachverhaltselemente sind in einer auf das Wesentliche reduzierten Form darzustellen.
-- c. Die rechtlichen Erwägungen sind soweit nötig zu kürzen oder nur teilweise zu veröffentlichen.
+- a. Rechtsfragen betreffen, über die im Verfahren nach Artikel 25 VGG entschieden wurde; oder
+- b. für die Rechtsfortbildung oder aus anderen Gründen eine wichtige Bedeutung haben.[^7]
+
+<sup>1bis</sup>
+
+Dabei werden die folgenden Grundsätze beachtet:
+
+- a. Den Entscheiden werden Leitsätze (Regesten) in den drei Amtssprechen vorangestellt; bei Entscheiden in rätoromanischer Sprache werden die Leitsätze zusätzlich in Rätoromanisch veröffentlicht.
+- b. Die für das Verständnis der rechtlichen Erwägungen notwendigen Sachverhaltselemente werden in einer auf das Wesentliche reduzierten Form dargestellt.
+- c. Die rechtlichen Erwägungen werden soweit nötig gekürzt oder nur teilweise veröffentlicht.[^8]
 
 <sup>2</sup> Der Zugang zur amtlichen Entscheidsammlung in Papierform ist kostenpflichtig. Für den Zugang zur amtlichen Entscheidsammlung in elektronischer Form können Gebühren erhoben werden.
 
@@ -87,11 +94,19 @@ In der amtlichen Entscheidsammlung werden rechtskräftige Entscheide veröffentl
 
 <sup>1</sup> Zur Gewährleistung der Einheitlichkeit der amtlichen Entscheidsammlung bestellt die Präsidentenkonferenz eine Redaktionskommission. Diese setzt sich aus je einem Vertreter oder einer Vertreterin der Abteilungen zusammen. Die Präsidentenkonferenz wählt die Vertreter und Vertreterinnen auf Antrag der Abteilungen für zwei Jahre. Es ist auf eine ausgewogene Vertretung der Sprachen zu achten. Die Redaktionskommission konstituiert sich selbst.
 
-<sup>2</sup> Urteile zu Rechtsfragen, über die im Verfahren nach Artikel 25 VGG entschieden wurde, sind der Redaktionskommission zur Publikation vorzulegen. In allen übrigen Fällen entscheidet die Redaktionskommission auf Antrag der zuständigen Abteilung über die Aufnahme eines Entscheids in die amtliche Entscheidsammlung. Sie kann von sich aus anregen, einen bestimmten Entscheid zu publizieren.
+<sup>2</sup> …[^9]
 
-<sup>3</sup> Die Redaktionskommission stellt sicher, dass die von den Abteilungen zur Veröffentlichung vorgeschlagenen Entscheide koordiniert und in einheitlicher Form publiziert werden. Sie erlässt dazu Richtlinien, die sie vorgängig der Präsidentenkonferenz zur Stellungnahme vorlegt.
+<sup>3</sup> Die Redaktionskommission stellt sicher, dass die Entscheide koordiniert und in einheitlicher Form veröffentlicht werden. Sie erlässt dazu Richtlinien, die sie der Präsidentenkonferenz zur Genehmigung unterbreitet.[^10]
 
 <sup>4</sup> Die Mitglieder der Redaktionskommission werden im Umfang, in dem sie für die Redaktionskommission arbeiten, von der Mitwirkung bei der Rechtsprechung entlastet.
+
+###### Art. 9a[^11] Zuständigkeiten und Verfahren für die Veröffentlichung in der amtlichen Entscheidsammlung
+
+<sup>1</sup> Entscheide zu Rechtsfragen, über die im Verfahren nach Artikel 25 VGG entschieden wurde, sind der Redaktionskommission zur Veröffentlichung vorzulegen. In den übrigen Fällen entscheiden die Abteilungen darüber, ob sie der Redaktionskommission einen Entscheid zur Veröffentlichung vorlegen. Die Redaktionskommission kann von sich aus anregen, einen bestimmten Entscheid zu veröffentlichen.
+
+<sup>2</sup> Die Redaktionskommission prüft die Entscheide auf ihre formelle Richtigkeit. Stellt sie dabei Widersprüche zu früheren Entscheiden oder einen Koordinationsbedarf im Sinne von Artikel 25 VGG fest, so lädt sie die zuständige Abteilung zur Stellungnahme ein. Die Redaktionskommission kann der zuständigen Abteilung Änderungen vorschlagen, insbesondere Änderungen der Regesten oder die Streichung von Erwägungen.
+
+<sup>3</sup> Die Redaktionskommission räumt Meinungsverschiedenheiten zwischen ihr und der zuständigen Abteilung bezüglich der Veröffentlichung eines Entscheids nach Möglichkeit in gegenseitigem Einvernehmen aus. Kommt keine einvernehmliche Lösung zustande, so entscheidet die Redaktionskommission. Ist die zuständige Abteilung nicht mit dem Entscheid einverstanden, so kann sie diesen der Präsidentenkonferenz zur Neubeurteilung unterbreiten. Die Präsidentenkonferenz entscheidet endgültig.
 
 # 3. Abschnitt: Information auf Anfrage
 
@@ -101,15 +116,15 @@ Wünscht eine Person eine Auskunft, so kann sie eine Anfrage an die Medienstelle
 
 ###### Art. 11 Zugang zu amtlichen Dokumenten
 
-<sup>1</sup> Das für ein amtliches Dokument zuständige Organ kann für dieses Dokument Zugang im Sinne des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^7] gewähren. In der Regel werden mündliche Gesuche mündlich, schriftliche Gesuche schriftlich beantwortet.
+<sup>1</sup> Das für ein amtliches Dokument zuständige Organ kann für dieses Dokument Zugang im Sinne des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^12] gewähren. In der Regel werden mündliche Gesuche mündlich, schriftliche Gesuche schriftlich beantwortet.
 
 <sup>2</sup> Soll der Zugang beschränkt, aufgeschoben oder verweigert werden, so wird das Gesuch der Verwaltungskommission übermittelt. Es wird kein Schlichtungsverfahren durchgeführt.
 
-<sup>3</sup> Die Verwaltungskommission beantwortet schriftliche Gesuche in Form einer Verfügung nach Artikel 5 des Bundesgesetzes vom 20. Dezember 1968[^8] über das Verwaltungsverfahren.
+<sup>3</sup> Die Verwaltungskommission beantwortet schriftliche Gesuche in Form einer Verfügung nach Artikel 5 des Bundesgesetzes vom 20. Dezember 1968[^13] über das Verwaltungsverfahren.
 
-<sup>4</sup> Beratungs- und Anlaufstelle im Sinne von Artikel 20 der Öffentlichkeitsverordnung vom 24. Mai 2006[^9] ist der oder die Datenschutzbeauftragte des Bundesverwaltungsgerichts. Er oder sie ist auch für die Berichterstattung im Sinne von Artikel 19 des Öffentlichkeitsgesetzes vom 17. Dezember 2004 zuständig.
+<sup>4</sup> Beratungs- und Anlaufstelle im Sinne von Artikel 20 der Öffentlichkeitsverordnung vom 24. Mai 2006[^14] ist der oder die Datenschutzbeauftragte des Bundesverwaltungsgerichts. Er oder sie ist auch für die Berichterstattung im Sinne von Artikel 19 des Öffentlichkeitsgesetzes vom 17. Dezember 2004 zuständig.
 
-<sup>5</sup> Für die Gebührenerhebung gelten die Bestimmungen des Reglements vom 21. Februar 2008[^10] über die Verwaltungsgebühren des Bundesverwaltungsgerichts. Soweit dieses keine Bestimmungen enthält, richten sich die Gebühren nach dem Gebührentarif im Anhang zur Öffentlichkeitsverordnung vom 24. Mai 2006.
+<sup>5</sup> Für die Gebührenerhebung gelten die Bestimmungen des Reglements vom 21. Februar 2008[^15] über die Verwaltungsgebühren des Bundesverwaltungsgerichts. Soweit dieses keine Bestimmungen enthält, richten sich die Gebühren nach dem Gebührentarif im Anhang zur Öffentlichkeitsverordnung vom 24. Mai 2006.
 
 <sup>6</sup> Im Übrigen gilt die Öffentlichkeitsverordnung vom 24. Mai 2006 sinngemäss.
 
@@ -181,7 +196,7 @@ Die akkreditierten Journalisten und Journalistinnen erhalten vom Bundesverwaltun
 
 ###### Art. 19 Aufhebung bisherigen Rechts
 
-Das Informationsreglement vom 11. Dezember 2006[^11] für das Bundesverwaltungsgericht wird aufgehoben.
+Das Informationsreglement vom 11. Dezember 2006[^16] für das Bundesverwaltungsgericht wird aufgehoben.
 
 ###### Art. 20 Inkrafttreten
 
@@ -193,8 +208,13 @@ Dieses Reglement tritt am 1. Juni 2008 in Kraft.
 [^4]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 21. März 2017, in Kraft seit 1. Sept. 2017 (AS 2017 3809).
 [^5]: SR 830.1
 [^6]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 2. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 677).
-[^7]: SR 152.3
-[^8]: SR 172.021
-[^9]: SR 152.31
-[^10]: SR 173.320.3
-[^11]: [AS 2006 5315]
+[^7]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 22. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 360).
+[^8]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 22. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 360).
+[^9]: Aufgehoben durch Ziff. I des Beschlusses des BVGer vom 22. März 2022, mit Wirkung seit 1. Juli 2022 (AS 2022 360).
+[^10]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 22. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 360).
+[^11]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 22. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 360).
+[^12]: SR 152.3
+[^13]: SR 172.021
+[^14]: SR 152.31
+[^15]: SR 173.320.3
+[^16]: [AS 2006 5315]
