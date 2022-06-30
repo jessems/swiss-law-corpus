@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/771"
 title: "Ordinance of 14 November 2012 on the Federal Administration Language Services (Language Services Ordinance, LangSO)"
 short: "LangSO"
 lang: "en"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/771/20141001/en/xml/fedlex-data-admin-ch-eli-cc-2012-771-20141001-en-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/771/20220701/en/xml/fedlex-data-admin-ch-eli-cc-2012-771-20220701-en-xml-9.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Ordinance<br>on the Federal Administration Language Services
 
 (Language Services Ordinance, LangSO)
 
-of 14 November 2012 (Status as of 1 October 2014)
+of 14 November 2012 (Status as of 1 July 2022)
 
 The Swiss Federal Council,
 
-on the basis of Articles 43 paragraph 2 and 47 paragraph 2 of the Government and Administration Organisation Act of 21 March 1997[^1], and<br>in implementation of the Languages Act of 5 October 2007[^2],
+on the basis of Articles 43 paragraph 2 and 47 paragraph 2 of the Government and Administration Organisation Act of 21 March 1997[^1], and <br>in implementation of the Languages Act of 5 October 2007[^2],
 
 ordains:
 
@@ -42,7 +42,7 @@ This Ordinance regulates:
 
 It therefore regulates how the language services contribute:
 
-- a. to guaranteeing the high quality of the form and content of publications governed by the legislation on official publications and of other federal texts;
+- a.[^3] to guaranteeing the high quality of the form and content of the federal texts that are published;
 - b. to the activities of the Confederation in providing information and in communicating in several languages;
 - c. to promoting multilingualism and to the internal functioning of the Federal Administration as a multilingual organisation.
 
@@ -94,7 +94,7 @@ Linguistic services include in particular:
 
 <sup>1</sup> The linguistic services shall meet quality standards that in particular contribute to making texts precise, coherent, simple, understandable and gender-neutral.
 
-<sup>2</sup> The quality standards are set out in the directives mentioned in Article 2 paragraph 2 of the Languages Ordinance of 4 June 2010[^3].[^4]
+<sup>2</sup> The quality standards are set out in the directives mentioned in Article 2 paragraph 2 of the Languages Ordinance of 4 June 2010[^4].[^5]
 
 ###### Art. 8 Languages
 
@@ -104,9 +104,12 @@ Linguistic services include in particular:
 
 <sup>3</sup> The Federal Chancellery shall set out the details in directives.
 
-###### Art. 9 Joint planning
+###### Art. 9[^6] Joint planning
 
-The Federal Administration language services and their clients shall jointly determine in their planning process the time required for individual linguistic services; they shall fix deadlines so that quality assurance can be carried out and, in the case of official publications, so that they can be published in all the official languages at the same time.
+The Federal Administration language services and their clients shall jointly determine in their planning process the time required for individual linguistic services. They shall fix deadlines so that:
+
+- a. quality assurance can be carried out; and
+- b. when texts are published in more than one language, they can be published in all the required languages at the same time.
 
 ###### Art. 10 Provision of linguistic services
 
@@ -120,7 +123,7 @@ The units that provide linguistic services in the Federal Chancellery are normal
 
 - a. translating and revising Federal Chancellery texts;
 - b. translating and revising texts relating to the duties of the President of the Swiss Confederation;
-- c. the final linguistic revision of texts published under the legislation on official publications.
+- c.[^7] the final linguistic revision of texts published under the legislation on official publications, with the exception in particular of the texts to be published by reference and explanatory reports on ordinances.
 
 ###### Art. 11 External assignments
 
@@ -146,7 +149,7 @@ The units that provide linguistic services in the Federal Chancellery are normal
 
 <sup>1</sup> The Romansh unit in the Federal Chancellery coordinates the translation of documents into Romansh.
 
-<sup>2</sup> The publication of Romansh texts is governed by Article 3 of the Languages Ordinance of 4 June 2010[^5].
+<sup>2</sup> The publication of Romansh texts is governed by Article 3 of the Languages Ordinance of 4 June 2010[^8].
 
 ###### Art. 14 English
 
@@ -166,11 +169,11 @@ The units that provide linguistic services in the Federal Chancellery are normal
 
 ###### Art. 16 Repeal of current legislation
 
-The Ordinance of 19 June 1995[^6] on Translation Work in the General Federal Administration is repealed.
+The Ordinance of 19 June 1995[^9] on Translation Work in the General Federal Administration is repealed.
 
 ###### Art. 17 Amendment of Current Legislation
 
-…[^7]
+…[^10]
 
 ###### Art. 18 Commencement
 
@@ -178,8 +181,11 @@ This Ordinance comes into force on 1 January 2013.
 
 [^1]: SR 172.010
 [^2]: SR 441.1
-[^3]: SR 441.11
-[^4]: Amended by No II 1 of the O of 27 Aug. 2014, in force since 1 Oct. 2014 (AS 2014 2987).
-[^5]: SR 441.11
-[^6]: [AS 1995 3632, 2008 5153 Annex No 3, 2010 2653 Annex No II 2]
-[^7]: The amendment may be consulted under AS 2012 6457.
+[^3]: Amended by Annex No 1 of the O of 10 Nov. 2021, in force since 1 July 2022 (AS 2021 692).
+[^4]: SR 441.11
+[^5]: Amended by No II 1 of the O of 27 Aug. 2014, in force since 1 Oct. 2014 (AS 2014 2987).
+[^6]: Amended by Annex No 1 of the O of 10 Nov. 2021, in force since 1 July 2022 (AS 2021 692).
+[^7]: Amended by Annex No 1 of the O of 10 Nov. 2021, in force since 1 July 2022 (AS 2021 692).
+[^8]: SR 441.11
+[^9]: [AS 1995 3632, 2008 5153 Annex No 3, 2010 2653 Annex No II 2]
+[^10]: The amendment may be consulted under AS 2012 6457.
