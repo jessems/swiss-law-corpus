@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.22"
 title: "Reglement über das Verfahren zur Bewertung und Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2015-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.22/versions/6398/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.22/versions/7501/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5439"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement relatif à la procédure d'évaluation et de classification des fonct
 
 (RECF)
 
-du 11.06.1991 (version entrée en vigueur le 01.06.2015)
+du 11.06.1991 (version entrée en vigueur le 01.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -39,15 +39,11 @@ Arrête:
 
 ###### Art. 2 Composition
 
-<sup>1</sup> La Commission est composée de sept membres, dont le chef du Service du personnel et d'organisation qui la préside, trois représentants du personnel et trois autres personnes choisies par le Conseil d'Etat.
+<sup>1</sup> La Commission est composée de neuf membres, dont le ou la chef-fe du Service du personnel et d'organisation qui la préside, quatre personnes représentant le personnel et quatre autres personnes choisies par le Conseil d'Etat.
 
-<sup>2</sup> Les trois représentants du personnel, dont deux au moins doivent être membres du personnel de l'Etat, soit choisis respectivement par:
+<sup>2</sup> Les quatre personnes représentant le personnel, dont trois au moins doivent être membres du personnel de l'Etat, sont choisies d'entente entre les partenaires reconnus. A défaut d'entente, le Conseil d'Etat tranche sur recommandation de la Délégation du Conseil d'Etat pour les questions du personnel.
 
-- a) la Commission consultative permanente pour les questions de personnel, parmi les six membres de cette dernière qui représentent le personnel;
-- b) la Fédération des associations du personnel des services publics de l'Etat de Fribourg;
-- c) l'Association des cadres supérieurs et magistrats, magistrates de l'Etat de Fribourg.
-
-<sup>3</sup> Parmi les trois personnes choisies par le Conseil d'Etat, deux au moins doivent être membres du personnel de l'Etat.
+<sup>3</sup> Parmi les quatre personnes choisies par le Conseil d'Etat, trois au moins doivent être membres du personnel de l'Etat.
 
 <sup>4</sup> Le secrétariat de la Commission est assuré par le Service du personnel et d'organisation.
 
@@ -146,6 +142,9 @@ BL/AGS 1991 f 302 / d 308
 | 14.11.2002 | Art. 2 | modifié | 01.01.2003 | 2002_120 |
 | 08.01.2008 | Art. 9 | modifié | 01.01.2008 | 2008_001 |
 | 10.07.2015 | Art. 2 | modifié | 01.06.2015 | 2015_076 |
+| 24.05.2022 | Art. 2 al. 1 | modifié | 01.07.2022 | 2022_063 |
+| 24.05.2022 | Art. 2 al. 2 | révisé totalement | 01.07.2022 | 2022_063 |
+| 24.05.2022 | Art. 2 al. 3 | modifié | 01.07.2022 | 2022_063 |
 
 # Tableau des modifications – Par article
 
@@ -155,6 +154,9 @@ BL/AGS 1991 f 302 / d 308
 | Art. 2 | modifié | 29.03.1994 | 29.03.1994 | BL/AGS 1994 f 215 / d 219 |
 | Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 2 | modifié | 10.07.2015 | 01.06.2015 | 2015_076 |
+| Art. 2 al. 1 | modifié | 24.05.2022 | 01.07.2022 | 2022_063 |
+| Art. 2 al. 2 | révisé totalement | 24.05.2022 | 01.07.2022 | 2022_063 |
+| Art. 2 al. 3 | modifié | 24.05.2022 | 01.07.2022 | 2022_063 |
 | Art. 3a | introduit | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
 | Art. 4 | modifié | 29.03.1994 | 29.03.1994 | BL/AGS 1994 f 215 / d 219 |
 | Art. 4 | modifié | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |

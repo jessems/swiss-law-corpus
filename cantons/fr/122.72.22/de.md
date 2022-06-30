@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.22"
 title: "Reglement über das Verfahren zur Bewertung und Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2015-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.22/versions/6398/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.22/versions/7501/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5439"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über das Verfahren zur Bewertung und Einreihung der Funktionen des St
 
 (BEFR)
 
-vom 11.06.1991 (Fassung in Kraft getreten am 01.06.2015)
+vom 11.06.1991 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -39,15 +39,11 @@ beschliesst:
 
 ###### Art. 2 Zusammensetzung
 
-<sup>1</sup> Die Kommission setzt sich aus sieben Mitgliedern zusammen, und zwar dem Chef des Amtes für Personal und Organisation als Präsidenten, drei Personalvertretern und drei weiteren Personen, die vom Staatsrat bezeichnet werden.
+<sup>1</sup> Die Kommission setzt sich aus neun Mitgliedern zusammen, und zwar dem Chef des Amtes für Personal und Organisation als Präsidenten, vier Personalvertretern und vier weiteren Personen, die vom Staatsrat bezeichnet werden.
 
-<sup>2</sup> Die drei Personalvertreter, von denen mindestens zwei Staatsangestellte sein müssen, werden ausgewählt:
+<sup>2</sup> Die vier Personalvertreter, von denen mindestens drei Staatsangestellte sein müssen, werden im Einvernehmen zwischen den anerkannten Sozialpartnern ausgewählt. Kommt keine Einigung zustande, so entscheidet der Staatsrat auf Empfehlung seiner Delegation für das Personalwesen.
 
-- a) von der ständigen beratenden Kommission für Personalfragen unter den sechs Mitgliedern, die in dieser Kommission das Personal vertreten;
-- b) vom Dachverband des Personals öffentlicher Dienste des Kantons Freiburg, und
-- c) von der Vereinigung der höheren Kader und Magistratspersonen des Staates Freiburg Freiburg.
-
-<sup>3</sup> Von den drei vom Staatsrat bezeichneten Personen müssen mindestens zwei Staatsangestellte sein.
+<sup>3</sup> Von den vier vom Staatsrat bezeichneten Personen müssen mindestens zwei Staatsangestellte sein.
 
 <sup>4</sup> Das Amt für Personal und Organisation führt das Sekretariat der Kommission.
 
@@ -146,6 +142,9 @@ BL/AGS 1991 f 302 / d 308
 | 14.11.2002 | Art. 2 | geändert | 01.01.2003 | 2002_120 |
 | 08.01.2008 | Art. 9 | geändert | 01.01.2008 | 2008_001 |
 | 10.07.2015 | Art. 2 | geändert | 01.06.2015 | 2015_076 |
+| 24.05.2022 | Art. 2 Abs. 1 | geändert | 01.07.2022 | 2022_063 |
+| 24.05.2022 | Art. 2 Abs. 2 | totalrevidiert | 01.07.2022 | 2022_063 |
+| 24.05.2022 | Art. 2 Abs. 3 | geändert | 01.07.2022 | 2022_063 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -155,6 +154,9 @@ BL/AGS 1991 f 302 / d 308
 | Art. 2 | geändert | 29.03.1994 | 29.03.1994 | BL/AGS 1994 f 215 / d 219 |
 | Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 2 | geändert | 10.07.2015 | 01.06.2015 | 2015_076 |
+| Art. 2 Abs. 1 | geändert | 24.05.2022 | 01.07.2022 | 2022_063 |
+| Art. 2 Abs. 2 | totalrevidiert | 24.05.2022 | 01.07.2022 | 2022_063 |
+| Art. 2 Abs. 3 | geändert | 24.05.2022 | 01.07.2022 | 2022_063 |
 | Art. 3a | eingefügt | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
 | Art. 4 | geändert | 29.03.1994 | 29.03.1994 | BL/AGS 1994 f 215 / d 219 |
 | Art. 4 | geändert | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
