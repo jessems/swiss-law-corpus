@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 lang: "de"
-version: "2021-06-03"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/21/1/versions/2247/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/21/1/versions/2339/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6749"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV A/21/1
 
 Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus
 
-Vom 24.01.1991 (Stand 03.06.2021)
+Vom 24.01.1991 (Stand 01.07.2022)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -286,7 +286,7 @@ Vom 24.01.1991 (Stand 03.06.2021)
 
 <sup>1</sup> Voraussetzungen zur kirchlichen Trauung sind:
 
-- a. ein Gespräch der Pfarrperson mit dem Brautpaar;
+- a. \* ein Gespräch der Pfarrperson mit dem Hochzeitspaar;
 - b. die Vorlage eines Ehescheines.
 
 ###### Art. 46 Form
@@ -297,7 +297,7 @@ Vom 24.01.1991 (Stand 03.06.2021)
 
 ###### Art. 47 Besondere Fälle
 
-<sup>1</sup> Eine kirchliche Trauung ist nur nach erfolgter Ziviltrauung gesetzlich gestattet. Sofern keine Ziviltrauung vorliegt, kann in besonderen Fällen auf persönlichen Wunsch eine Segnung in privatem Rahmen geschehen.
+<sup>1</sup> Eine kirchliche Trauung ist nur nach erfolgter Ziviltrauung gesetzlich gestattet. Für Paare, die sich nicht zivilrechtlich getraut haben, kann auf Wunsch eine Segnung im privaten Rahmen geschehen. \*
 
 ###### Art. 48 Trauregister
 
@@ -1953,6 +1953,8 @@ SBE IV/6 415
 | 03.06.2021 | 03.06.2021 | Art. 222 Abs. 1 | geändert | SBE 2021 23 |
 | 03.06.2021 | 03.06.2021 | Art. 222 Abs. 2 | eingefügt | SBE 2021 23 |
 | 03.06.2021 | 03.06.2021 | Art. 223 | aufgehoben | SBE 2021 23 |
+| 09.06.2022 | 01.07.2022 | Art. 45 Abs. 1, a. | geändert | SBE 2022 42 |
+| 09.06.2022 | 01.07.2022 | Art. 47 Abs. 1 | geändert | SBE 2022 42 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1977,7 +1979,9 @@ SBE IV/6 415
 | Art. 35 Abs. 2 | 17.11.2016 | 17.11.2016 | geändert | SBE 2017 02 |
 | Art. 41 Abs. 2 | 12.11.2009 | 12.11.2009 | aufgehoben | - |
 | Art. 44 Abs. 1 | 17.11.2016 | 17.11.2016 | geändert | SBE 2017 02 |
+| Art. 45 Abs. 1, a. | 09.06.2022 | 01.07.2022 | geändert | SBE 2022 42 |
 | Art. 46 Abs. 1 | 17.11.2016 | 17.11.2016 | geändert | SBE 2017 02 |
+| Art. 47 Abs. 1 | 09.06.2022 | 01.07.2022 | geändert | SBE 2022 42 |
 | Art. 50 Abs. 2 | 17.11.2016 | 17.11.2016 | aufgehoben | SBE 2017 02 |
 | Art. 53 Abs. 1 | 17.11.2016 | 17.11.2016 | geändert | SBE 2017 02 |
 | Art. 54 Abs. 2 | 12.11.2009 | 12.11.2009 | aufgehoben | - |
