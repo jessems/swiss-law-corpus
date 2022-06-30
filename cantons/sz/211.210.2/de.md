@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "211.210.2"
 title: "Ausführungsbestimmungen über die berufliche Vorsorge"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/188173/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/230378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16838"
 format: "pdf-layout"
 ---
@@ -54,7 +54,7 @@ Die Aufsichtsbehörde prüft die Tätigkeitsberichte und Jahresrechnungen der Vo
 
 Stellt die Aufsichtsbehörde Mängel fest, trifft sie die zur Behebung erforderlichen Massnahmen. Zu diesem Zweck stehen ihr insbesondere folgende Aufsichtsmittel zur Verfügung:
 
-- a) die Erteilung von verbindlichen Weisungen an die Organe der Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, sowie an die Revisionsstellen und die Experten für berufliche Vorsorge,10
+- a) die Erteilung von verbindlichen Weisungen an die Organe der Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, sowie an die Revisionsstellen und die Experten für berufliche Vorsorge,
 - b) die Ermahnung, die Verwarnung und die Abberufung von Organen,
 - c) die Einsetzung einer amtlichen Verwaltung,
 - d) die Einsetzung einer ausserordentlichen Revisionsstelle,
@@ -145,13 +145,13 @@ Die Erledigung von Streitigkeiten und Verantwortlichkeitsansprüchen richtet sic
 
 <sup>3</sup> Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens und die Gebühren für Verfügungen und Dienstleistungen werden nach effektivem Aufwand bemessen und den Vorsorgeeinrichtungen und den Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, oder den Gesuchstellern in Rechnung gestellt.
 
-###### § 17 Jährliche Aufsichtsgebühr
+###### § 17[^20] Jährliche Aufsichtsgebühr
 
-<sup>1</sup> Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr von 300 Franken zuzüglich 0,2 Promille des Bruttovermögens, abgerundet auf den nächsten vollen Franken, höchstens aber von 6 300 Franken erhoben.
+<sup>1</sup> Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr von 300 Franken zuzüglich 0,2 Promille des Bruttovermögens, abgerundet auf den nächsten vollen Franken, höchstens aber von 7300 Franken erhoben.
 
 <sup>2</sup> Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf die Gebühr auf maximal den doppelten Betrag erhöht werden.
 
-###### § 17a[^20] Weiterbelastung der von der Oberaufsicht erhobenen Aufsichtsabgabe
+###### § 17a[^21] Weiterbelastung der von der Oberaufsicht erhobenen Aufsichtsabgabe
 
 Die Aufsichtsbehörde überwälzt die nach Art. 64c Abs. 2 lit. a BVG der Oberaufsicht geschuldete Abgabe auf die von ihr beaufsichtigten Vorsorgeeinrichtungen.
 
@@ -159,9 +159,9 @@ Die Aufsichtsbehörde überwälzt die nach Art. 64c Abs. 2 lit. a BVG der Oberau
 
 ###### § 18 Inkrafttreten
 
-Diese Ausführungsbestimmungen über die berufliche Vorsorge treten am 1. Januar 2006 in Kraft. Sie sind in den Publikationsorganen der Konkordatskantone zu veröffentlichen.[^21]
+Diese Ausführungsbestimmungen über die berufliche Vorsorge treten am 1. Januar 2006 in Kraft. Sie sind in den Publikationsorganen der Konkordatskantone zu veröffentlichen.[^22]
 
-[^1]: GS 21-35 mit Änderungen vom 28. November 2011 (GS 23-101), vom 17. Mai 2013 (GS 23-102) und vom 3. Juni 2019 (GS 25-57).
+[^1]: GS 21-35 mit Änderungen vom 28. November 2011 (GS 23-101), vom 17. Mai 2013 (GS 23-102), vom 3. Juni 2019 (GS 25-57) und vom 23. Mai 2022 (GS 26-82).
 [^2]: SR 831.40.
 [^3]: SRSZ 211.210.1.
 [^4]: Abs. 1 Bst. b in der Fassung vom 3. Juni 2019; Abs. 1 Bst. a, c, d und Abs. 2 in der Fassung vom 17. Mai 2013.
@@ -180,5 +180,6 @@ Diese Ausführungsbestimmungen über die berufliche Vorsorge treten am 1. Januar
 [^17]: Abs. 1 in der Fassung vom 17. Mai 2013.
 [^18]: Fassung vom 3. Juni 2019.
 [^19]: Abs. 3 in der Fassung vom 3. Juni 2019.
-[^20]: Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 3. Juni 2019.
-[^21]: Abl 2005 1684; Änderungen vom 28. November 2011 am 1. Januar 2012 (Abl 2014 2696), vom 17. Mai 2013 am 1. Juli 2013 (Abl 2014 2699) und vom 3. Juni 2019 am 1. September 2019 (Abl 2019 1923) in Kraft getreten.
+[^20]: Abs. 1 in der Fassung vom 23. Mai 2022.
+[^21]: Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 3. Juni 2019.
+[^22]: Abl 2005 1684; Änderungen vom 28. November 2011 am 1. Januar 2012 (Abl 2014 2696), vom 17. Mai 2013 am 1. Juli 2013 (Abl 2014 2699), vom 3. Juni 2019 am 1. September 2019 (Abl 2019 1923) und vom 23. Mai 2022 am 1. Juli 2022 (Abl 2022 1507) in Kraft getreten.
