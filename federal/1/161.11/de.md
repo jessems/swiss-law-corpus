@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/712_712_712"
 title: "Verordnung vom 24. Mai 1978 über die politischen Rechte (VPR)"
 short: "VPR"
 lang: "de"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20190701/de/xml/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20190701-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20220701/de/xml/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20220701-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Verordnung <br>über die politischen Rechte
 
-(VPR)**[^1]**
+(VPR)[^1]
 
-vom 24. Mai 1978 (Stand am 1. Juli 2019)
+vom 24. Mai 1978 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -119,37 +119,37 @@ Die Kantonsregierung erlässt die zur Anordnung und Durchführung der Nationalra
 
 ###### Art. 8a[^15] Wahlanmeldeschluss
 
-<sup>1</sup> Jeder Kanton teilt der Bundeskanzlei bis zum 1. März des Wahljahres mit, welchen Montag zwischen dem 1. August und dem 30. September er als Termin für den Wahlanmeldeschluss bestimmt hat und ob er die Bereinigungsfrist auf sieben oder auf 14 Tage festgelegt hat.
+<sup>1</sup> Jeder Kanton teilt der Bundeskanzlei bis zum 1. März des Wahljahres mit, welchen Montag er als Termin für den Wahlanmeldeschluss bestimmt hat und ob er die Bereinigungsfrist auf sieben oder auf vierzehn Tage festgelegt hat.[^16]
 
-<sup>2</sup> Keine Meldung zu machen haben Kantone mit nur einem Nationalratssitz, die keine stillen Wahlen kennen.[^16]
+<sup>2</sup> Keine Meldung zu machen haben Kantone mit nur einem Nationalratssitz, die keine stillen Wahlen kennen.[^17]
 
-###### Art. 8b[^17] Inhalt und Unterzeichnung des Wahlvorschlags
+###### Art. 8b[^18] Inhalt und Unterzeichnung des Wahlvorschlags
 
 <sup>1</sup> Die Wahlvorschläge müssen mindestens die Angaben nach dem Musterformular (Anhang 3*a*) enthalten.
 
 <sup>2</sup> Mit der Unterzeichnung des Wahlvorschlags (Art. 24 Abs. 1 BPR) erklären die Kandidaten, die ihren politischen Wohnsitz im Wahlkreis haben, zugleich die Zustimmung zur eigenen Kandidatur (Art. 22 Abs. 3 BPR).
 
-<sup>3</sup> Der Name eines Stimmberechtigten, der mehrere Wahlvorschläge unterzeichnet hat, wird vom Kanton unverzüglich auf allen Wahlvorschlägen gestrichen.[^18]
+<sup>3</sup> Der Name eines Stimmberechtigten, der mehrere Wahlvorschläge unterzeichnet hat, wird vom Kanton unverzüglich auf allen Wahlvorschlägen gestrichen.[^19]
 
-###### Art. 8c[^19] Mehrere Listen gleichen Namens
+###### Art. 8c[^20] Mehrere Listen gleichen Namens
 
 <sup>1</sup> Eine Gruppierung kann unter dem gleichen Namen mehrere Wahlvorschläge einreichen, die sich voneinander durch einen Zusatz unterscheiden müssen.
 
 <sup>2</sup> Listen der gleichen Gruppierung können miteinander nur Unterlistenverbindungen eingehen, wenn sich der unterscheidende Zusatz auf das Geschlecht, auf das Alter, auf die Flügel der Gruppierung oder auf die Region bezieht.
 
-<sup>3</sup> Soweit sich das unterscheidende Merkmal nicht auf die regionale Abgrenzung der Listen bezieht, bezeichnet die Gruppierung einen Wahlvorschlag als Stammliste. …[^20]
+<sup>3</sup> Soweit sich das unterscheidende Merkmal nicht auf die regionale Abgrenzung der Listen bezieht, bezeichnet die Gruppierung einen Wahlvorschlag als Stammliste. …[^21]
 
-###### Art. 8d[^21] Bereinigungsverfahren für Wahlvorschläge
+###### Art. 8d[^22] Bereinigungsverfahren für Wahlvorschläge
 
-<sup>1</sup> Die zuständigen Amtsstellen der meldepflichtigen Kantone stellen der Bundeskanzlei spätestens am Tag nach dem Wahlanmeldeschluss je ein Exemplar aller Wahlvorschläge zu.[^22]
+<sup>1</sup> Die zuständigen Amtsstellen der meldepflichtigen Kantone stellen der Bundeskanzlei spätestens am Tag nach dem Wahlanmeldeschluss je ein Exemplar aller Wahlvorschläge zu.[^23]
 
-<sup>2</sup> Die Bundeskanzlei belässt mehrfach Vorgeschlagene auf dem Wahlvorschlag, der als erster bei ihr eintrifft. …[^23]
+<sup>2</sup> Die Bundeskanzlei belässt mehrfach Vorgeschlagene auf dem Wahlvorschlag, der als erster bei ihr eintrifft. …[^24]
 
-<sup>3</sup> Die Bundeskanzlei meldet dem Kanton innerhalb von 72 Stunden ab Eintreffen seines Wahlvorschlages Streichungen elektronisch oder per Telefax.[^24]
+<sup>3</sup> Sie meldet dem Kanton innerhalb von 72 Stunden ab Eintreffen seines Wahlvorschlages die Streichungen auf elektronischem Weg.[^25]
 
 <sup>4</sup> Der Kanton übermittelt der Bundeskanzlei spätestens innerhalb von 24 Stunden nach Ablauf der Bereinigungsfrist eine Kopie jeder Liste. Er bezeichnet dabei die Liste als bereinigt.
 
-###### Art. 8e[^25] Erklärungen über Listen- und Unterlistenverbindungen
+###### Art. 8e[^26] Erklärungen über Listen- und Unterlistenverbindungen
 
 <sup>1</sup> Erklärungen über Listen- und Unterlistenverbindungen müssen mindestens die Angaben nach dem Musterformular (Anhang 3*b*) enthalten.
 
@@ -181,25 +181,25 @@ Besteht der Verdacht, dass ein Gemeindeergebnis unrichtig ist, so zählt das kan
 
 <sup>2</sup> Sie benachrichtigt die Gewählten und den Bundesrat schriftlich über die vorläufigen Wahlergebnisse.
 
-<sup>3</sup> Sie stellt der Bundeskanzlei umgehend eine nicht unterschriebene Kopie des Wahlprotokolls zu.[^26]
+<sup>3</sup> Sie stellt der Bundeskanzlei umgehend eine nicht unterschriebene Kopie des Wahlprotokolls zu.[^27]
 
 ###### Art. 14 Übermittlung des Wahlprotokolls an den Bundesrat
 
 <sup>1</sup> Nach Ablauf der Beschwerdefrist übermittelt die Kantonsregierung das Protokoll des kantonalen Wahlbüros samt Amtsblatt und allfälligen Beschwerden sowie ihrer Stellungnahme dem Bundesrat.
 
-<sup>2</sup> Sie stellt innerhalb von zehn Tagen nach Ablauf der Beschwerdefrist die Formulare 1–4 nach Anhang 2 sowie alle Wahlzettel dem Bundesamt für Statistik zu.[^27] Die Wahlzettel sind nach Gemeinden getrennt zu verpacken.
+<sup>2</sup> Sie stellt innerhalb von zehn Tagen nach Ablauf der Beschwerdefrist die Formulare 1–4 nach Anhang 2 sowie alle Wahlzettel dem Bundesamt für Statistik zu.[^28] Die Wahlzettel sind nach Gemeinden getrennt zu verpacken.
 
-###### Art. 15[^28] Rücktritt und Nachrücken
+###### Art. 15[^29] Rücktritt und Nachrücken
 
 <sup>1</sup> Das Generalsekretariat der Bundesversammlung benachrichtigt die Kantonsregierung über Rücktrittserklärungen.
 
 <sup>2</sup> Die Kantonsregierung teilt die Namen der als gewählt erklärten Ersatzleute ohne Verzug der Bundeskanzlei sowie dem Generalsekretariat der Bundesversammlung zuhanden des Präsidenten des Nationalrates mit und veröffentlicht sie im kantonalen Amtsblatt.
 
-###### Art. 16[^29] Ergänzungswahl
+###### Art. 16[^30] Ergänzungswahl
 
 Bei Ergänzungswahlen (Art. 56 Abs. 1 BPR) lädt die Kantonsregierung den Vertreter der vorschlagsberechtigten Liste unter Ansetzung einer 30tägigen Frist zur Einreichung eines Wahlvorschlages ein. Zu diesem Zweck händigt sie ihm eine Kopie des ursprünglichen Wahlvorschlages samt Namen und Adressen aller Unterzeichner aus.
 
-###### Art. 17[^30] Ergänzende Weisungen
+###### Art. 17[^31] Ergänzende Weisungen
 
 Der Bundesrat erlässt vor jeder Gesamterneuerungswahl in einem Kreisschreiben ergänzende Weisungen, insbesondere über das Meldewesen, das Gestalten, Sortieren und Bereinigen der Wahlzettel, das Ausfüllen der Formulare und das gemeindeweise Ermitteln der Ergebnisse.
 
@@ -209,7 +209,7 @@ Der Bundesrat erlässt vor jeder Gesamterneuerungswahl in einem Kreisschreiben e
 
 Bei der Bundeskanzlei können Muster einer Unterschriftenliste in jeder Amtssprache unentgeltlich bezogen werden.
 
-###### Art. 18a[^31] Unterzeichnung für schreibunfähige Stimmberechtigte
+###### Art. 18a[^32] Unterzeichnung für schreibunfähige Stimmberechtigte
 
 Stimmberechtigte, die ein Referendum für andere, schreibunfähige Stimmberechtigte unterzeichnen, tragen deren Personalien vollständig in die Unterschriftenliste ein. In der Rubrik «eigenhändige Unterschrift» tragen sie in Blockschrift samt dem Hinweis «im Auftrag/i.A.» ihren eigenen Namen ein und fügen ihre eigene Unterschrift bei.
 
@@ -227,16 +227,16 @@ Verweigert die Amtsstelle die Stimmrechtsbescheinigung, so begründet sie dies d
 - d. von gleicher Hand;
 - e. nicht handschriftlich;
 - f. nicht im Stimmregister;
-- g.[^32] eigenhändige Unterschrift fehlt;
-- h.[^33] falsches Geburtsdatum.
+- g.[^33] eigenhändige Unterschrift fehlt;
+- h.[^34] falsches Geburtsdatum.
 
 <sup>3</sup> Die Amtsstelle gibt auf jeder Liste oder in der Gesamtbescheinigung die Anzahl der gültigen und der ungültigen Unterschriften an.
 
-<sup>4</sup> …[^34]
+<sup>4</sup> …[^35]
 
 <sup>5</sup> Die Bundeskanzlei erlässt Weisungen über die Gesamtbescheinigung nach Artikel 62 Absatz 4 BPR.
 
-<sup>6</sup> Die Amtsstelle wahrt das Stimmgeheimnis.[^35]
+<sup>6</sup> Die Amtsstelle wahrt das Stimmgeheimnis.[^36]
 
 ###### Art. 20 Einreichung
 
@@ -248,7 +248,7 @@ Verweigert die Amtsstelle die Stimmrechtsbescheinigung, so begründet sie dies d
 
 Für die Feststellung des Zustandekommens prüft die Bundeskanzlei namentlich, ob die eingereichten Unterschriftenlisten den gesetzlichen Anforderungen entsprechen und ob die Stimmrechtsbescheinigung ordnungsgemäss vorliegt.
 
-###### Art. 22[^36]
+###### Art. 22[^37]
 
 # 5. Abschnitt: Volksinitiative
 
@@ -258,28 +258,28 @@ Für die Feststellung des Zustandekommens prüft die Bundeskanzlei namentlich, o
 
 <sup>2</sup> Reichen sie den Initiativtext in nur einer Amtssprache ein, so übersetzt ihn die Bundeskanzlei, sobald die Initianten den Text als endgültig bezeichnet haben.
 
-<sup>3</sup> Sämtliche Urheber der Initiative bestätigen gegenüber der Bundeskanzlei durch eigenhändige Unterschrift ihre Mitgliedschaft im Initiativkomitee. Entsprechende Formulare können bei der Bundeskanzlei unentgeltlich bezogen werden.[^37]
+<sup>3</sup> Sämtliche Urheber der Initiative bestätigen gegenüber der Bundeskanzlei durch eigenhändige Unterschrift ihre Mitgliedschaft im Initiativkomitee. Entsprechende Formulare können bei der Bundeskanzlei unentgeltlich bezogen werden.[^38]
 
-<sup>3bis</sup> Enthält der Entwurf der Unterschriftenliste mehr Namen, als das Initiativkomitee umfassen darf, so streicht die Bundeskanzlei die letzten Namen.[^38]
+<sup>3bis</sup> Enthält der Entwurf der Unterschriftenliste mehr Namen, als das Initiativkomitee umfassen darf, so streicht die Bundeskanzlei die letzten Namen.[^39]
 
-<sup>4</sup> Die Bundeskanzlei veröffentlicht in der Vorprüfungsverfügung auch die Namen und Adressen aller Urheber der Initiative im Bundesblatt. Wünschen die Urheber eine Übersetzung der Initiative ins Romanische, so wird diese Fassung im deutschsprachigen Bundesblatt veröffentlicht.[^39] [^40]
+<sup>4</sup> Die Bundeskanzlei veröffentlicht in der Vorprüfungsverfügung auch die Namen und Adressen aller Urheber der Initiative im Bundesblatt. Wünschen die Urheber eine Übersetzung der Initiative ins Romanische, so wird diese Fassung im deutschsprachigen Bundesblatt veröffentlicht.[^40] [^41]
 
-###### Art. 24[^41]
+###### Art. 24[^42]
 
-###### Art. 25[^42] Rückzug
+###### Art. 25[^43] Rückzug
 
-<sup>1</sup> Bevor der Bundesrat die Volksabstimmung festsetzt, stellt die Bundeskanzlei dem Initiativkomitee ein Formular mit dem Entwurf einer Rückzugserklärung samt Unterschriftentalon zu.[^43]
+<sup>1</sup> Bevor der Bundesrat die Volksabstimmung festsetzt, stellt die Bundeskanzlei dem Initiativkomitee ein Formular mit dem Entwurf einer Rückzugserklärung samt Unterschriftentalon zu.[^44]
 
 <sup>1bis</sup>
 
 Das Formular entspricht:
 
 - a. Anhang 4*a* für den unbedingten Rückzug, wenn zur Volksinitiative kein indirekter Gegenvorschlag verabschiedet wurde;
-- b. Anhang 4*b* für den bedingten oder den unbedingten Rückzug, wenn zur Volksinitiative ein indirekter Gegenvorschlag verabschiedet wurde.[^44]
+- b. Anhang 4*b* für den bedingten oder den unbedingten Rückzug, wenn zur Volksinitiative ein indirekter Gegenvorschlag verabschiedet wurde.[^45]
 
-<sup>1ter</sup> Die Bundeskanzlei räumt dem Initiativkomitee mit der Einladung zum Entscheid über einen Rückzug eine Frist von zehn Tagen zur Einreichung aller nötigen Unterschriften seiner Mitglieder ein.[^45]
+<sup>1ter</sup> Die Bundeskanzlei räumt dem Initiativkomitee mit der Einladung zum Entscheid über einen Rückzug eine Frist von zehn Tagen zur Einreichung aller nötigen Unterschriften seiner Mitglieder ein.[^46]
 
-<sup>1quater</sup> Werden in einer einzelnen Rückzugserklärung andere Bedingungen als der Rückzug zugunsten des indirekten Gegenvorschlags geltend gemacht, so ist die betreffende Rückzugserklärung ungültig.[^46]
+<sup>1quater</sup> Werden in einer einzelnen Rückzugserklärung andere Bedingungen als der Rückzug zugunsten des indirekten Gegenvorschlags geltend gemacht, so ist die betreffende Rückzugserklärung ungültig.[^47]
 
 <sup>2</sup> Die Rückzugserklärung und die Unterschriften sind fristgerecht der Bundeskanzlei zuzustellen.
 
@@ -291,11 +291,11 @@ Der 4. Abschnitt dieser Verordnung gilt für die Volksinitiative sinngemäss.
 
 # 6. Abschnitt: …
 
-###### Art. 27[^47]
+###### Art. 27[^48]
 
-# 6a. Abschnitt:[^48] Versuche[^49] mit elektronischer Stimmabgabe
+# 6a. Abschnitt:[^49] Versuche[^50] mit elektronischer Stimmabgabe
 
-###### Art. 27a[^50] Grundbewilligung des Bundesrates
+###### Art. 27a[^51] Grundbewilligung des Bundesrates
 
 <sup>1</sup> Versuche zur elektronischen Stimmabgabe bei eidgenössischen Volksabstimmungen bedürfen einer Grundbewilligung des Bundesrates.
 
@@ -307,7 +307,7 @@ Der 4. Abschnitt dieser Verordnung gilt für die Volksinitiative sinngemäss.
 
 <sup>5</sup> Hat der Bundesrat eine Grundbewilligung erteilt, so darf so weit dafür nötig von den Vorschriften des Gesetzes über die Stimmabgabe an der Urne und die briefliche Stimmabgabe abgewichen werden.
 
-###### Art. 27b[^51] Voraussetzungen
+###### Art. 27b[^52] Voraussetzungen
 
 Die Grundbewilligung wird erteilt, wenn:
 
@@ -318,9 +318,9 @@ Die Grundbewilligung wird erteilt, wenn:
   - 3. Dritte elektronisch abgegebene Stimmen nicht systematisch und wirkungsvoll abfangen, verändern oder umleiten können (zuverlässige Wiedergabe unverfälschter Willenskundgabe),
   - 4. Dritte vom Inhalt elektronisch abgegebener Stimmen keine Kenntnis erhalten können (Stimmgeheimnis),
   - 5. jeglicher systematische Missbrauch ausgeschlossen werden kann (Regelkonformität des Urnengangs);
-- b. die Bundeskanzlei gestützt auf die eingereichten Belege oder Zertifikate festgestellt hat, dass sich das vom Kanton gewählte System der elektronischen Stimmabgabe dazu eignet, die Versuche bundesrechtskonform durchzuführen.
+- b.[^53] die Bundeskanzlei festgestellt hat, dass die Voraussetzungen für die Erteilung einer Zulassung nach Artikel 27*e* Absatz 1<sup>bis</sup> erfüllt sind.
 
-###### Art. 27c[^52] Gesuch
+###### Art. 27c[^54] Gesuch
 
 <sup>1</sup>
 
@@ -332,21 +332,23 @@ Das Gesuch um Erteilung der Grundbewilligung muss enthalten:
 - d. den maximalen Anteil des kantonalen Elektorats, der in die Versuche einbezogen werden soll;
 - e. bei mehreren Versuchen die Anzahl der Urnengänge oder die Höchstdauer, für welche die Grundbewilligung erteilt werden soll.
 
-<sup>2</sup> Die Bundeskanzlei legt fest, welche Belege oder Zertifikate dem Gesuch beizulegen sind.
+<sup>2</sup> …[^55]
 
-###### Art. 27d[^53] Inhalt der Grundbewilligung
+###### Art. 27d[^56] Inhalt der Grundbewilligung
 
 Der Bundesrat legt in der Grundbewilligung fest:
 
 - a. für welche Urnengänge des Bundes oder für welche Höchstdauer die elektronische Stimmabgabe bewilligt wird;
 - b. in welchem Zeitraum die elektronische Stimmabgabe ermöglicht werden darf;
-- c. für welches Gebiet die aus den Versuchen hervorgehenden Ergebnisse der Urnengänge rechtlich verbindliche Wirkungen zeitigen.
+- c.[^57] für welches Gebiet und für welchen Anteil des Elektorats die elektronische Stimmabgabe bewilligt wird.
 
-###### Art. 27e[^54] Zulassung durch die Bundeskanzlei
+###### Art. 27e[^58] Zulassung durch die Bundeskanzlei
 
-<sup>1</sup> Der Kanton, der eine Grundbewilligung erhalten hat, muss für die elektronische Stimmabgabe pro Urnengang bei der Bundeskanzlei um eine Zulassung ersuchen. Die Bundeskanzlei legt die Voraussetzungen für die Erteilung der Zulassung und den Inhalt der Gesuche fest.
+<sup>1</sup> Der Kanton, der eine Grundbewilligung erhalten hat, muss pro Urnengang bei der Bundeskanzlei um eine Zulassung für die elektronische Stimmabgabe ersuchen.[^59]
 
-<sup>2</sup> Die Zulassung wird erteilt, wenn das vom Kanton gewählte System und die Betriebsmodalitäten die von der Bundeskanzlei festgelegten Voraussetzungen erfüllen.
+<sup>1bis</sup> Die Bundeskanzlei legt die Voraussetzungen für die Erteilung der Zulassung und insbesondere die Anforderungen an das System der elektronischen Stimmabgabe und dessen Betrieb fest.[^60]
+
+<sup>2</sup> Die Zulassung wird erteilt, wenn die Voraussetzungen nach Absatz 1<sup>bis</sup> erfüllt sind.[^61]
 
 <sup>3</sup> Gelangt die Bundeskanzlei nach der Prüfung eines Gesuchs um Zulassung zum Schluss, dass die Voraussetzungen nicht erfüllt sind, so teilt sie dies dem betreffenden Kanton mit und begründet ihre Beurteilung.
 
@@ -354,51 +356,47 @@ Der Bundesrat legt in der Grundbewilligung fest:
 
 <sup>5</sup> Die elektronische Stimmabgabe bei eidgenössischen Urnengängen ist nur zulässig, soweit sie in den dafür bestimmten Gebieten für alle Abstimmungsvorlagen und Wahlen des betreffenden Urnengangs ermöglicht wird.
 
-###### Art. 27e<sup>bis</sup> [^55]
+###### Art. 27e<sup>bis</sup> [^62]
 
-###### Art. 27f[^56] Limiten
+###### Art. 27f[^63] Limiten
 
-<sup>1</sup>
+<sup>1</sup> Es werden höchstens 30 Prozent des kantonalen Elektorats zur elektronischen Stimmabgabe zugelassen. Dabei darf die Limite von 10 Prozent des gesamtschweizerischen Elektorats nicht überschritten werden.
 
-Die Bundeskanzlei legt fest, welche Anforderungen ein System der elektronischen Stimmabgabe sowie der Betrieb erfüllen müssen, damit:
+<sup>2</sup> Die Bundeskanzlei überprüft regelmässig, ob die Höhe der Limiten nach Absatz 1 unter Berücksichtigung der Entwicklungen im Bereich der elektronischen Stimmabgabe anzupassen ist.
 
-- a. höchstens 30 Prozent des kantonalen Elektorats zur elektronischen Stimmabgabe zugelassen werden kann; dabei darf die Limite von 10 Prozent des gesamtschweizerischen Elektorats nicht überschritten werden;
-- b. höchstens 50 Prozent des kantonalen Elektorats zur elektronischen Stimmabgabe zugelassen werden kann; dabei darf die Limite von 30 Prozent des gesamtschweizerischen Elektorats nicht überschritten werden;
-- c. das gesamte kantonale Elektorat zur elektronischen Stimmabgabe zugelassen werden kann.
+<sup>3</sup> Die stimmberechtigten Auslandschweizerinnen und -schweizer sowie Stimmberechtigte, die aufgrund einer Behinderung ihre Stimme nicht autonom abgeben können, werden bei der Berechnung der Limiten nicht mitgezählt.
 
-<sup>2</sup> Die stimmberechtigten Auslandschweizer werden bei der Berechnung der Limiten nicht mitgezählt.
-
-###### Art. 27g[^57] Stimmberechtigte mit einer Behinderung
+###### Art. 27g[^64] Stimmberechtigte mit einer Behinderung
 
 <sup>1</sup> Der Prozess der elektronischen Stimmabgabe ist so auszugestalten, dass die Bedürfnisse von Stimmberechtigten, die aufgrund einer Behinderung ihre Stimme nicht autonom abgeben können, berücksichtigt werden.
 
 <sup>2</sup> Die Bundeskanzlei kann bei der Umsetzung der Anforderungen an die elektronische Stimmabgabe Erleichterungen für diese Stimmberechtigten zulassen, sofern die Sicherheit dadurch nicht wesentlich eingeschränkt wird.
 
-###### Art. 27h[^58] Schutz vor Manipulationen
+###### Art. 27h[^65] Schutz vor Manipulationen
 
 <sup>1</sup> Die Systeme der elektronischen Stimmabgabe sind so auszugestalten und zu betreiben, dass eine Manipulation der Meinungsbildung bei der Stimmabgabe ausgeschlossen ist. Insbesondere müssen manipulative Einblendungen systematischer Art auf dem zur Stimmabgabe verwendeten Gerät während des Stimmvorgangs ausgeschlossen werden können.
 
 <sup>2</sup> Stimmabgabe durch Stellvertretung ist untersagt.
 
-###### Art. 27i[^59] Plausibilisierung und Verifizierbarkeit der elektronischen <br>Stimmabgabe
+###### Art. 27i[^66] Verifizierbarkeit und Plausibilisierung der elektronischen Stimmabgabe[^67]
 
-<sup>1</sup> Kantone, die lediglich einen Teil ihres Elektorats in einen Versuch einbeziehen, müssen die Ergebnisse plausibilisieren können.
+<sup>1</sup> Die Kantone stellen sicher, dass die korrekte Verarbeitung der Stimmen und die Korrektheit des Ergebnisses der elektronischen Stimmabgabe verifiziert werden.[^68]
 
-<sup>2</sup> Kantone, die das ganze Elektorat in einen Versuch einbeziehen, müssen sicherstellen, dass der korrekte Ablauf der elektronischen Stimmabgabe und die Korrektheit des Ergebnisses dieses Stimmkanals verifiziert werden können.
+<sup>2</sup> Sie plausibilisieren die Ergebnisse der elektronischen Stimmabgabe.[^69]
 
 <sup>3</sup> Die Bundeskanzlei regelt die Verifizierbarkeit und die Plausibilisierung.
 
 <sup>4</sup> Werden bei der Verifizierung oder der Plausibilisierung Unregelmässigkeiten festgestellt, so muss die Anzahl fehlerhafter Stimmen erhoben oder zumindest das Ausmass der Auswirkungen auf das Auszählungsergebnis abgeschätzt werden können.
 
-###### Art. 27j[^60] Zuverlässigkeit der elektronischen Stimmabgabe
+###### Art. 27j[^70] Zuverlässigkeit der elektronischen Stimmabgabe
 
 <sup>1</sup> Die Kantone müssen alle wirksamen und angemessenen Massnahmen ergreifen, um zu gewährleisten, dass der Urnengang korrekt durchgeführt und abgeschlossen werden kann.
 
 <sup>2</sup> Sie müssen insbesondere sicherstellen, dass bis zum Zeitpunkt der Erwahrung des Resultats keine Stimmen unwiederbringlich verloren gehen.
 
-###### Art. 27k[^61]
+###### Art. 27k[^71]
 
-###### Art. 27k<sup>bis</sup>[^62] Verwendung eines extern betriebenen Systems
+###### Art. 27k<sup>bis</sup>[^72] Verwendung eines extern betriebenen Systems
 
 <sup>1</sup>
 
@@ -407,70 +405,108 @@ Ein Kanton ohne eigenes System kann:
 - a. seinen Stimmberechtigten ermöglichen, über ein durch einen andern Kanton betriebenes System elektronisch abzustimmen und zu wählen;
 - b. für die Durchführung der elektronischen Stimmabgabe ein privates Unternehmen beiziehen.
 
-<sup>2</sup> In diesen Fällen werden die Einzelheiten zwischen den beteiligten Kantonen, der Bundeskanzlei und gegebenenfalls dem privaten Unternehmen vertraglich geregelt.
+<sup>2</sup> …[^73]
 
-###### Art. 27l[^63] Evaluation der Systeme und der Betriebsmodalitäten
+###### Art. 27l[^74] Überprüfung der Systeme und der Betriebsmodalitäten
 
 <sup>1</sup>
 
-Eine unabhängige, von der Bundeskanzlei anerkannte externe Stelle muss:
+Eine Überprüfung des Systems und der Betriebsmodalitäten ist erforderlich:
 
-- a. bestätigen, dass die Sicherheitsanforderungen der Bundeskanzlei erfüllt sind;
-- b. überprüfen, ob die Sicherheitsvorkehrungen und das System der elektronischen Stimmabgabe auf dem neuesten Stand sind.
+- a. vor dem Einsatz eines neuen Systems;
+- b. bei jeder wesentlichen Änderung des Systems oder der Betriebsmodalitäten;
+- c. in regelmässigen zeitlichen Abständen.
 
-<sup>2</sup> Auf dieselbe Weise ist bei jeder wesentlichen Änderung des Systems oder der Betriebsmodalitäten zu verfahren.
+<sup>2</sup>
 
-<sup>3</sup> Die Bundeskanzlei legt die Voraussetzungen für die Anerkennung fest und regelt die Einzelheiten der Evaluation.
+Die Überprüfung erfolgt durch unabhängige Stellen. Diese überprüfen, ob:
 
-###### Art. 27m[^64] Information der Stimmberechtigten
+- a. die Anforderungen der Bundeskanzlei erfüllt sind;
+- b. die Sicherheitsvorkehrungen und das System der elektronischen Stimmabgabe auf dem neuesten Stand sind.
 
-<sup>1</sup> Die Kantone, die Versuche durchführen, informieren die Stimmberechtigten allgemein verständlich über Organisation, Technik und Verfahren der elektronischen Stimmabgabe. Sie zeigen, wie beim Auftreten von Problemen vorzugehen ist, und erklären, wie die Verifizierbarkeit funktioniert.
+<sup>3</sup> Die Bundeskanzlei regelt die zeitlichen Abstände und die Einzelheiten der Überprüfung sowie die Anforderungen an die unabhängigen Stellen.
 
-<sup>2</sup> Alle wichtigen behördlichen Vorgänge rund um die elektronische Stimmabgabe und die entsprechende Dokumentation müssen einer Vertretung der Stimmberechtigten zugänglich sein. Artikel 7 des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^65] bleibt vorbehalten.
+<sup>4</sup> Sie legt fest, für welche Überprüfungen die Bundeskanzlei und für welche der Kanton zuständig ist.
 
-###### Art. 27n[^66]
+###### Art. 27l<sup>bis</sup>[^75] Öffentlichkeit der Informationen zum System und dessen Betrieb
 
-###### Art. 27n<sup>bis</sup> [^67]
+<sup>1</sup> Die Kantone, die Versuche durchführen, machen die Funktionsweise und die Sicherheitseigenschaften des Systems der elektronischen Stimmabgabe sowie die wesentlichen betrieblichen Abläufe öffentlich bekannt.
 
-###### Art. 27o[^68] Wissenschaftliche Begleitung
+<sup>2</sup>
 
-<sup>1</sup> Die Bundeskanzlei kann Daten zur Benützung der elektronischen Stimmabgabe erheben oder durch die Kantone erheben lassen und Versuche wissenschaftlich begleiten lassen.
+Sie stellen sicher, dass die folgenden Informationen offengelegt werden:
 
-<sup>2</sup> Sie sorgt insbesondere dafür, dass Versuche mit elektronischer Stimmabgabe auf ihre Wirksamkeit, namentlich die Entwicklung der Stimmbeteiligung und die Auswirkungen auf die Stimmgewohnheiten, untersucht werden, und gewährleistet die Kohärenz der Untersuchungen.
+- a. die Dokumentation zum System und dessen Betrieb;
+- b. der Quellcode der Software;
+- c. die Dokumentation des Entwicklungsprozesses;
+- d. ein Nachweis, dass die maschinenlesbaren Programme aus dem publizierten Quellcode der Software erstellt worden sind.
 
-<sup>3</sup> Die Kantone übermitteln der Bundeskanzlei nach jedem Versuch anonyme statistische Angaben zur Verwendung der elektronischen Stimmabgabe. Führen sie weitergehende Begleiterhebungen durch, so informieren sie die Bundeskanzlei über diese Ergebnisse.
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Öffentlichkeits- und des Datenschutzrechts.
 
-###### Art. 27p[^69]
+###### Art. 27l<sup>ter</sup>[^76] Einbezug der Öffentlichkeit
 
-###### Art. 27q[^70] Versuche zur Unterzeichnung eidgenössischer Volksbegehren auf <br>elektronischem Wege
+<sup>1</sup> Die Bundeskanzlei und die Kantone, die Versuche durchführen, sorgen für den Einbezug der Öffentlichkeit und der Fachkreise.
+
+<sup>2</sup> Insbesondere setzen die Kantone Anreize für die Mitwirkung der Öffentlichkeit und der Fachkreise bei der Verbesserung von Systemen der elektronischen Stimmabgabe.
+
+###### Art. 27m[^77] Information der Stimmberechtigten und Veröffentlichung der Ergebnisse der elektronischen Stimmabgabe
+
+<sup>1</sup> Die Kantone, die Versuche durchführen, informieren die Stimmberechtigten allgemein verständlich über die Organisation, die Technik und das Verfahren der elektronischen Stimmabgabe. Sie zeigen, wie beim Auftreten von Problemen vorzugehen ist, und erklären, wie die Verifizierbarkeit funktioniert.
+
+<sup>2</sup> Alle wichtigen behördlichen Vorgänge bei der Abwicklung eines Urnengangs mit der elektronischen Stimmabgabe und die entsprechende Dokumentation müssen einer Vertretung der Stimmberechtigten zugänglich sein.
+
+<sup>3</sup> Die Kantone veröffentlichen bei eidgenössischen Wahlen und Abstimmungen die Ergebnisse der über den elektronischen Stimmkanal abgegebenen Stimmen. Die Publikation hat so zu erfolgen, dass das Stimmgeheimnis gewahrt bleibt.
+
+###### Art. 27n[^78]
+
+###### Art. 27n<sup>bis</sup> [^79]
+
+###### Art. 27o[^80] Beizug unabhängiger Fachpersonen und wissenschaftliche Begleitung
+
+<sup>1</sup> Die Bundeskanzlei und die Kantone ziehen unabhängige Fachpersonen bei, die sie bei der Erfüllung ihrer Arbeiten unterstützen, soweit dies zweckmässig ist und insbesondere zur Stärkung des Vertrauens in die elektronische Stimmabgabe und der Sicherheit des elektronischen Stimmkanals beiträgt.
+
+<sup>2</sup>
+
+Die Bundeskanzlei sorgt für eine wissenschaftliche Begleitung der Versuche und kann dazu:
+
+- a Forschungsarbeiten in Auftrag geben, namentlich in sozialwissenschaftlichen und technischen Bereichen;
+- b. Daten zur Benützung der elektronischen Stimmabgabe erheben oder durch die Kantone erheben lassen.
+
+<sup>3</sup> Sie sorgt dafür, dass Versuche mit der elektronischen Stimmabgabe auf ihre Auswirkungen, namentlich auf die Entwicklung der Stimmbeteiligung und die Stimmgewohnheiten, untersucht werden.
+
+<sup>4</sup> Die Kantone übermitteln der Bundeskanzlei nach jedem Versuch anonyme statistische Angaben zur Verwendung der elektronischen Stimmabgabe. Führen sie weitergehende Begleiterhebungen durch, so informieren sie die Bundeskanzlei über diese Ergebnisse.
+
+###### Art. 27p[^81]
+
+###### Art. 27q[^82] Versuche zur Unterzeichnung eidgenössischer Volksbegehren auf <br>elektronischem Wege
 
 Der Bundesrat kann die Genehmigung für Versuche zur Unterzeichnung eidgenössischer Volksbegehren auf elektronischem Wege unter der Voraussetzung erteilen, dass alle wirksamen und angemessenen Massnahmen ergriffen werden, um die Kontrolle der Stimmberechtigung, das Stimmgeheimnis und die korrekte Zuordnung aller Unterschriften zu gewährleisten und um die Gefahr gezielten oder systematischen Missbrauchs ausschliessen zu können.
 
 # 7. Abschnitt: Schlussbestimmungen
 
-###### Art. 28[^71] Genehmigung kantonaler Ausführungsbestimmungen
+###### Art. 28[^83] Genehmigung kantonaler Ausführungsbestimmungen
 
 <sup>1</sup> Referendumspflichtige kantonale Ausführungsbestimmungen zur Bundesgesetzgebung sind nach der Durchführung einer Volksabstimmung oder dem unbenützten Ablauf einer Referendumsfrist bei der Bundeskanzlei einzureichen, nicht referendumspflichtige Bestimmungen nach ihrer Annahme durch die zuständige kantonale Behörde.
 
 <sup>2</sup> In nichtstreitigen Fällen werden sie von der Bundeskanzlei genehmigt.
 
-###### Art. 28a[^72] Änderung bisherigen Rechts
+###### Art. 28a[^84] Änderung bisherigen Rechts
 
-…[^73]
+…[^85]
 
 ###### Art. 29 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-- 1. die Verordnung vom 2. Mai 1879[^74] betreffend Begehren um Volksabstimmung über Bundesgesetze und Bundesbeschlüsse und um Revision der Bundesverfassung;
-- 2. die Vollziehungsverordnung vom 8. Juli 1919[^75] betreffend die Wahl des Nationalrates;
-- 3. der Bundesratsbeschluss vom 10. Dezember 1945[^76] betreffend die Beteiligung der Wehrmänner an eidgenössischen, kantonalen und kommunalen Wahlen und Abstimmungen.
+- 1. die Verordnung vom 2. Mai 1879[^86] betreffend Begehren um Volksabstimmung über Bundesgesetze und Bundesbeschlüsse und um Revision der Bundesverfassung;
+- 2. die Vollziehungsverordnung vom 8. Juli 1919[^87] betreffend die Wahl des Nationalrates;
+- 3. der Bundesratsbeschluss vom 10. Dezember 1945[^88] betreffend die Beteiligung der Wehrmänner an eidgenössischen, kantonalen und kommunalen Wahlen und Abstimmungen.
 
 ###### Art. 30 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1978 in Kraft
 
-# Schlussbestimmungen der Änderung vom 26. Februar 1997[^77]
+# Schlussbestimmungen der Änderung vom 26. Februar 1997[^89]
 
 Anhang 1a
 
@@ -522,6 +558,8 @@ Oggetto
 
 Anhang 2
 
+(Art. 8 Abs. 1, 12 Abs. 1 und 14 Abs. 2)
+
 | Formular | **1** | Gemeinde | Wahlkreis, Kanton | Wahltag |
 |---|---|---|---|---|
 | Formule |  | Commune | Arrondissement électoral, canton | Jour du scrutin |
@@ -561,7 +599,7 @@ Formular 1 rechter Teil / Formule 1 moitié droite / Modulo 1 parte destra
 | Bezeichnung <br>Dénomination <br>Denominazione | 8 | 9 |  |  |  |  | <br><br>90 |
 |  | 10 | 16 | 17 | 23 | 24 | 30 | 31-32 |
 
-**Kandidaten- und Parteistimmen/Suffrages nominatifs et de parti/<br>Suffragi personali e di partito**
+**Kandidaten- und Parteistimmen/Suffrages nominatifs et de parti/****<br>Suffragi personali e di partito**
 
 | Kandidaten – Candidats – Candidati <br> Art der Stimmen – Genre de suffrages – Genere dei suffragi | Stimmen von den unveränderten Wahlzetteln <br>Suffrages des bulletins non <br>modifiés <br>Suffragi delle <br>schede invariate | Stimmen von den veränderten <br>Wahlzetteln und Wahlzetteln ohne Parteibezeichnung <br>Suffrages des bulletins modifiés et des bulletins sans dénomination de parti <br>Suffragi delle <br>schede variate e delle schede senza intestazione <br>(Form. 3b) | Total <br>Totale |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -617,7 +655,7 @@ Formular 2 Rückseite / Formule 2 verso / Modulo 2 retro
 | Formule |  | Commune | Arrondissement électoral, canton | Jour du scrutin |
 | Modulo |  | Comune | Circondario elettorale, cantone | Giorno dell’elezione |
 
-| Zählbogen Nr. <br>Feuille de dépouillement N<sup>o <br></sup>Foglio di conteggio N. |  |  | **Erneuerungswahl von<br>Election pour le renouvellement de<br>Elezione per il rinnovo dei** | **<br> <br>** | **Mitgliedern des Nationalrates <br>membres du Conseil national <br>membri del Consiglio nazionale** | **Liste Nr./N****<sup>o <br></sup>****Lista N.** |  |
+| Zählbogen Nr. <br>Feuille de dépouillement N<sup>o</sup><sup><br></sup>Foglio di conteggio N. |  |  | **Erneuerungswahl von****<br>Election pour le renouvellement de****<br>Elezione per il rinnovo dei** | **<br>****<br>** | **Mitgliedern des Nationalrates****<br>membres du Conseil national****<br>membri del Consiglio nazionale** | **Liste Nr./N****<sup>o</sup>****<sup><br></sup>****Lista N.** |  |
 |---|---|---|---|---|---|---|---|
 
 | Stimmen haben erhalten <br>Ont obtenu des suffrages <br>Hanno ottenuto voti | vom veränderten Wahlzettel Nr./du bulletin modifié N<sup>o</sup>/della scheda variata N. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -643,7 +681,7 @@ Die Richtigkeit der Auszählung bezeugen die Stimmenzähler: <br>Les scrutateurs
 | Formule |  | Commune | Canton | Jour du scrutin |
 | Modulo |  | Comune | Cantone | Giorno dell’elezione |
 
-| Zusammenzug der Zählbogen <br>Récapitulation des feuilles de dépouillement <sup><br></sup>Prospetto riassuntivo dei fogli di conteggio | **Erneuerungswahl von<br>Election pour le renouvellement de<br>Elezione per il rinnovo dei** |  | **Mitgliedern des Nationalrates <br>membres du Conseil national <br>membri del Consiglio nazionale** | **Liste Nr./N****<sup>o <br></sup>****Lista N.** |  |
+| Zusammenzug der Zählbogen <br>Récapitulation des feuilles de dépouillement <sup><br></sup>Prospetto riassuntivo dei fogli di conteggio | **Erneuerungswahl von****<br>Election pour le renouvellement de****<br>Elezione per il rinnovo dei** |  | **Mitgliedern des Nationalrates****<br>membres du Conseil national****<br>membri del Consiglio nazionale** | **Liste Nr./N****<sup>o</sup>****<sup><br></sup>****Lista N.** |  |
 |---|---|---|---|---|---|
 
 | Stimmen haben erhalten <br>Ont obtenu des suffrages <br>Hanno ottenuto voti | vom Zählbogen/de la feuille de dépouillement/dal foglio di conteggio |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -707,7 +745,7 @@ Die Richtigkeit der Auszählung bezeugen die Stimmenzähler: <br>Les scrutateurs
 | Formule |  | Commune | Canton | Jour du scrutin |
 | Modulo |  | Comune | Cantone | Giorno dell’elezione |
 
-| Zusammenzug aller Listen. <br>Récapitulation de toutes les listes <sup><br></sup>Prospetto riassuntivo di tutte le liste | **Erneuerungswahl von<br>Election pour le renouvellement de<br>Elezione per il rinnovo dei** |  | **Mitgliedern des Nationalrates <br>membres du Conseil national <br>membri del Consiglio nazionale** | Alle Listen<br>Ensemble des listes<br>Tutte le liste |
+| Zusammenzug aller Listen. <br>Récapitulation de toutes les listes <sup><br></sup>Prospetto riassuntivo di tutte le liste | **Erneuerungswahl von****<br>Election pour le renouvellement de****<br>Elezione per il rinnovo dei** |  | **Mitgliedern des Nationalrates****<br>membres du Conseil national****<br>membri del Consiglio nazionale** | Alle Listen<br>Ensemble des listes<br>Tutte le liste |
 |---|---|---|---|---|
 
 | Stimmen haben erhalten <br>Ont obtenu des suffrages <br>Hanno ottenuto voti | von *veränderten* Wahlzetteln der Liste/des bulletins *modifiés* de la liste/dalle schede *variate* della lista |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -773,7 +811,7 @@ Die Richtigkeit der Auszählung bezeugen die Stimmenzähler: <br>Les scrutateurs
 
 Wahlkreis, Kanton <br>Arrondissement électoral, canton <br>Circondario elettorale, cantone
 
-**Protokoll <br>Procès-verbal <br>Processo verbale**
+**Protokoll****<br>Procès-verbal****<br>Processo verbale**
 
 | über die Erneuerungswahl von <br>de l’élection pour le renouvellement de <br>dell’elezione per il rinnovo dei |  | Mitgliedern des Nationalrates <br>membres du Conseil national <br>membri del Consiglio nazionale |
 |---|---|---|
@@ -991,7 +1029,7 @@ Bemerkungen/Remarques/Osservazioni
 | Certificano l’esattezza del presente processo verbale | Per l’Ufficio elettorale cantonale: |  |  |  |
 | Formular Formule Modulo | **5a** |  | Einlagebogen <br>Feuille intercalaire <br>Foglio intercalare | **I** |
 
-**B. <br>Verteilung der Sitze auf die einzelnen Listen oder Listengruppen bei verbundenen Listen**
+**B.****<br>Verteilung der Sitze auf die einzelnen Listen oder Listengruppen bei verbundenen Listen**
 
 **Répartition des sièges entre les différentes listes ou groupes de listes, s’il s’agit de listes conjointes**
 
@@ -1115,7 +1153,7 @@ La lista no ……, il gruppo di liste ……, ha il quoziente maggiore; essa/o 
 
 *Formular 5a Seite 3 oben / Formule 5a page 3 en haut / Modulo 5a pagina 3 in alto*
 
-**C. <br>Verteilung der Sitze innerhalb der verbundenen Listen**
+**C.****<br>Verteilung der Sitze innerhalb der verbundenen Listen**
 
 **Répartition des sièges entre les listes conjointes**
 
@@ -1440,46 +1478,48 @@ Bemerkungen/Remarques/Osservazioni:
 
 Anhang 3a
 
-| Kanton/Canton/Cantone |  |  | Anzahl Nationalratssitze/Nombre de sièges au Conseil national/Numero dei seggi |  |
+(Art. 8*b* Abs. 1)
+
+| Kanton/Canton/Cantone |  |  | Anzahl Nationalratssitze/Nombre de sièges au Conseil national/<br>Numero dei seggi nel Consiglio nazionale |  |
 |---|---|---|---|---|
 | Gesamterneuerungswahl des Nationalrates vom/Renouvellement intégral du Conseil national du/Rinnovo integrale del Consiglio nazionale del |  |  |  |  |
+| A | 1. | Bezeichnung des Wahlvorschlags/Dénomination de la liste de candidats/Designazione della proposta di candidatura: |  |  |
+|  | 2. | Evtl. **Präzisierung** nach Alter, Geschlecht, Region oder Parteiflügel: <br>Le cas échéant, **adjonction** de l’âge, du sexe, de la région ou de l’aile d’appartenance: <br>Ev. **specificazione** di età, sesso, regione o appartenenza di un gruppo: |  |  |
+|  | 3. | **Listennummer** (wird vom Kanton zugeteilt)/**Numéro de la liste** (attribué par le canton)/**Numero della lista** (assegnato dal Cantone): |  |  |
+| B | Kandidaturen/Candidatures/Candidatura |  |  |  |
 
-| **A** | 1. | Bezeichnung des Wahlvorschlags/Dénomination de la liste de candidats/Designazione della proposta: |  |
-|---|---|---|---|
-|  | 2. | Evtl. **Präzisierung** nach Alter, Geschlecht, Region oder Parteiflügel: <br>Le cas échéant, **adjonction** de l’âge, du sexe, de la région ou de l’aile d’appartenance: <br>Ev. **specificazione** di sesso, appartenenza di un gruppo, regione o età: |  |
-|  | 3. | **Listennummer** (wird vom Kanton zugeteilt)/**Numéro de la liste** (attribué par le canton)/**Numero della lista** (assegnato dal Cantone): |  |
-| B | Kandidaturen/Candidatures/Candidatura |  |  |
+| Nr. | Amtli-che(r) Name(n) | Amtliche(r) Vorname(n) | Name, unter dem die Person politisch oder im Alltag bekannt ist | Vorname, unter dem die Person politisch oder im Alltag bekannt ist | Geschlecht | Geburtsdatum (Tag/Monat/ Jahr) | Beruf | Strasse | Nr. | PLZ | Wohnort | Heimatorte inkl. Kanton | Unterschrift | Bemerkungen* | Kontrolle (leer lassen) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| N<sup>o</sup> | Nom(s) officiel(s) | Prénom(s) officiel(s) | Nom usuel | Prénom usuel | Sexe | Date de naissance (jour/<br>mois/ année) | Profession | Rue | N<sup>o</sup> | NPA | Lieu de domicile | Lieux d’origine, y compris canton | Signature | Observations* | Contrôle (laisser en blanc) |
+| N. | Cognome/i <br>ufficiale/i | Nome/i <br>ufficiale/i | Cognome, con il quale la persona à politicamente o comunemente conosciuta | Nome, con il quale la persona è politicamente o comunemente conosciuta | Sesso | Data di nascita (giorno/mese/<br>anno) | Professione | Via | N. | NPA | Domicilio | Luoghi d’origine, incluso Cantone | Firma | Osservazioni* | Controllo (lasciare in bianco) |
 
-| Nr. N° No. | Name Nom Cognome | Vorname Prénom Nome | Ge-<br>schlecht Sexe Sesso | Geburtsdatum (Tag/Monat/Jahr) | Beruf Profession Professione | Strasse Rue Via | Nr. N° No. | PLZ NPA NPA | Wohnort Lieu de domicile Domicilio | PLZ NPA NPA | Heimatort Lieu d’origine Luogo di <br>attinenza | Unterschrift Signature Firma | Bemerkungen * Remarques * Osservazioni * | Kontrolle (leer lassen) |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  |  | Date de naissance (jour/mois/année) |  |  |  |  |  |  |  |  |  | Contrôle (laisser en blanc) |
-|  |  |  |  | Data di nascita <br>(giorno/mese/anno) |  |  |  |  |  |  |  |  |  | Controllo (lasciare in bianco) |
+...
 
-…
+| * Unter dieser Rubrik sind eine Person, die den Wahlvorschlag vertritt, sowie deren Stellvertretung zu bezeichnen. Diese sind gegenüber den zuständigen Amtsstellen von Kanton und Bund berechtigt und verpflichtet, allenfalls nötige Erklärungen zur Bereinigung von Anständen oder Unklarheiten im Namen aller Unterzeichnenden rechtsverbindlich abzugeben <br>(BPR Art. 25 Abs. 2). Wo eine klare Bezeichnung fehlt, kommt diese Aufgabe der erst- und der zweitunterzeichnenden Person zu. |
+|---|
+| * Mentionner sous cette rubrique le nom du mandataire des signataires et celui de son suppléant. Ces deux personnes ont, vis-à-vis de l’office cantonal compétent et de la Confédération, <br>le droit et l’obligation de donner s’il le faut, au nom des signataires de la liste et de manière à les lier juridiquement, toutes les indications permettant d’éliminer les difficultés qui pourraient se produire (art. 25, 2*e* al., LDP). Si ces mentions font défaut, cette tâche incombe au premier et au deuxième signataires. |
+| * In questa rubrica devono essere designati il rappresentante e il suo sostituto che davanti agli uffici cantonali e federali competenti hanno il diritto e il dovere di fare validamente, <br>in nome dei firmatari, le dichiarazioni necessarie a togliere le difficoltà che potessero sorgere (art. 25 cpv. 2 LDP). In caso di non chiara indicazione, per legge si riterrà rappresentante il primo firmatario e sostituto il secondo. |
 
-| * | Unter dieser Rubrik sind eine Person, die den Wahlvorschlag vertritt, sowie deren Stellvertretung zu bezeichnen. Diese sind gegenüber den zuständigen Amtsstellen von Kanton und Bund berechtigt und verpflichtet, allenfalls nötige Erklärungen zur Bereinigung von Anständen oder Unklarheiten im Namen aller Unterzeichnenden rechtsverbindlich abzugeben <br>(BPR Art. 25 Abs. 2). Wo eine klare Bezeichnung fehlt, kommt diese Aufgabe der erst- und der zweitunterzeichnenden Person zu. |
-|---|---|
-| * | Mentionner sous cette rubrique le nom du mandataire des signataires et celui de son suppléant. Ces deux personnes ont, vis-à-vis de l’office cantonal compétent et de la Confédération, <br>le droit et l’obligation de donner s’il le faut, au nom des signataires de la liste et de manière à les lier juridiquement, toutes les indications permettant d’éliminer les difficultés qui pourraient se produire (art. 25, 2e al., LDP). Si ces mentions font défaut, cette tâche incombe au premier et au deuxième signataires. |
-| * | In questa rubrica devono essere designati il rappresentante e il suo sostituto che davanti agli uffici cantonali e federali competenti hanno il diritto e il dovere di fare validamente, <br>in nome dei firmatari, le dichiarazioni necessarie a togliere le difficoltà che potessero sorgere (art. 25 cpv. 2 LDP). In caso di non chiara indicazione, per legge si riterrà rappresentante il primo firmatario e sostituto il secondo. |
+Anhang 3a Rückseite / Annexe 3a verso / Allegato 3a retro
 
-*Anhang 3a Rückseite / Annexe 3a verso / Allegato 3a retro*
-
-| **C** | (Weitere) **Unterzeichnerinnen und Unterzeichner des Wahlvorschlags** (Autres) **signataires de la liste** (Altri) **firmatari della proposta** |
+| C | (Weitere) **Unterzeichnerinnen und Unterzeichner des Wahlvorschlags** (Autres) **signataires de la liste de candidats** (Altri) **firmatari della proposta di candidature** |
 |---|---|
 
-| Nr. | Name | Vorname | Geburtsdatum (Tag/Monat/Jahr) | Strasse | Nr. | PLZ | Wohnort | Unterschrift | Bemerkungen * | Kontrolle (leer lassen) |
+| Nr. | Name | Vorname | Geburtsdatum (Tag/Monat/Jahr) | Strasse | Nr. | PLZ | Wohnort | Unterschrift | Bemerkungen* | Kontrolle (leer lassen) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| N° | Nom | Prénom | Date de naissance (jour/mois/année) | Rue | N° | NPA | Lieu de domicile | Signature | Remarques * | Contrôle (laisser en blanc) |
-| No. | Cognome | Nome | Data di nascita (giorno/mese/anno) | Via | No. | NPA | Domicilio | Firma | Osservazioni * | Controllo (lasciare in bianco) |
+| N<sup>o</sup> | Nom | Prénom | Date de naissance (jour/mois/année) | Rue | N<sup>o</sup> | NPA | Lieu de domicile | Signature | Observations* | Contrôle (laisser en blanc) |
+| N. | Cognome | Nome | Data di nascita (giorno/mese/anno) | Via | N. | NPA | Domicilio | Firma | Osservazioni* | Controllo (lasciare in bianco) |
 
-…
+...
 
-| * | Falls sich die Partei im Parteiregister der Bundeskanzlei hat eintragen lassen, ist unter der Rubrik «Bemerkungen» zur Überprüfung die präzise Fundstelle im Internet anzugeben. Falls die Partei im Kanton einen einzigen Wahlvorschlag einreicht, genügen in diesem Falle die Unterschriften jener Personen, <br>welche das Präsidium und das Sekretariat der Kantonalpartei ausüben; das kantonale Unterschriftenquorum entfällt. |
-|---|---|
-| * | Le parti politique qui s’est fait enregistrer dans le registre des partis de la Chancellerie fédérale indiquera ici son adresse Internet précise pour vérification. <br>Si le parti ne dépose qu’une seule liste de candidats dans le canton, les signatures du président et du secrétaire du parti cantonal suffiront. Le quorum cantonal sera donc sans objet. |
-| * | Se il partito si è fatto iscrivere nel registro dei partiti della Cancelleria federale, nella rubrica «Osservazioni» deve essere indicato per verifica il suo indirizzo Internet esatto. Se il partito presenta inoltre una sola proposta nel Cantone, basta la firma delle persone preposte alla presidenza e alla segreteria del partito cantonale; l’obbligo di far firmare la proposta da un numero minimo di elettori con domicilio politico nel circondario elettorale decade. |
+| * Falls sich die Partei im Parteiregister der Bundeskanzlei hat eintragen lassen, ist unter der Rubrik «Bemerkungen» zur Überprüfung die präzise Fundstelle im Internet anzugeben. |
+|---|
+| * Le parti politique qui s’est fait enregistrer dans le registre des partis de la Chancellerie fédérale indiquera ici son adresse Internet précise pour vérification. |
+| * Se il partito si è fatto iscrivere nel registro dei partiti della Cancelleria federale, nella rubrica «Osservazioni» deve essere indicato per verifica il suo indirizzo Internet esatto. |
 
 Anhang 3b
+
+(Art. 8*e*Abs. 1)
 
 | Kanton Canton Cantone |  |  | Anzahl Nationalratssitze Nombre de sièges au Conseil national Numero dei seggi |  |
 |---|---|---|---|---|
@@ -1507,8 +1547,8 @@ I rappresentanti sottoscritti dichiarano congiunte le seguenti liste per l’ele
 
 | * | Gegebenenfalls ist unter dieser Rubrik zu vermerken, mit welcher oder welchen anderen <br>Liste(n) die eigene Liste unterverbunden ist. Eine solche Unterlistenverbindung ist nur möglich unter Listen *gleichen Namens*, die sich einzig durch eine Präzisierung hinsichtlich Region, Geschlecht, Alter oder Flügel einer Gruppierung voneinander unterscheiden. |
 |---|---|
-| * | Le cas échéant, mentionner sous cette rubrique avec quelle(s) autre(s) liste(s) la présente liste est sous-apparentée. Le sous-apparentement n’est possible qu’entre listes *de même <br>dénomination* qui ne se différencient les unes des autres que par l’adjonction de la région, <br>du sexe, de l’âge ou de l’aile d’appartenance du groupement. |
-| * | All’occorrenza, in questa rubrica, vanno indicate eventuali sotto-congiunzioni della presente lista. La sotto-congiunzione è permessa soltanto fra liste di *uguale denominaz**i**one*, <br>differenziate unicamente da aggiunte intese a specificare il sesso, l’appartenenza ad un gruppo, la regione o l’età dei candidati. |
+| * | Le cas échéant, mentionner sous cette rubrique avec quelle(s) autre(s) liste(s) la présente liste est sous-apparentée. Le sous-apparentement n’est possible qu’entre listes *de même**<br>dénomination* qui ne se différencient les unes des autres que par l’adjonction de la région, <br>du sexe, de l’âge ou de l’aile d’appartenance du groupement. |
+| * | All’occorrenza, in questa rubrica, vanno indicate eventuali sotto-congiunzioni della presente lista. La sotto-congiunzione è permessa soltanto fra liste di *uguale denominazione*, <br>differenziate unicamente da aggiunte intese a specificare il sesso, l’appartenenza ad un gruppo, la regione o l’età dei candidati. |
 
 Anhang 4a
 
@@ -1549,8 +1589,8 @@ Eidgenössische Volksinitiative «…»/Initiative populaire fédérale «…»/
 
 Erklärung/Déclaration/Dichiarazione
 
-- **a.** **des bedingten Rückzugs zugunsten des indirekten Gegenvorschlags gemäss dem Bundesgesetz vom … über …/de retrait conditionnel en faveur du contre-projet ind****i****rect élaboré sous la forme de la loi fédérale du … sur …/di ritiro condizionato a favore del controprogetto indiretto secondo la legge federale del … …;****o****der/ou/o**
-- **b.** **des unb****e****dingten Rückzugs/de retrait inconditionnel/di ritiro incondizionato**
+- **a.** **des bedingten Rückzugs zugunsten des indirekten Gegenvorschlags gemäss dem Bundesgesetz vom … über …/de retrait conditionnel en faveur du contre-projet indirect élaboré sous la forme de la loi fédérale du … sur …/di ritiro condizionato a favore del controprogetto indiretto secondo la legge federale del … …; oder/ou/o**
+- **b.** **des unbedingten Rückzugs/de retrait inconditionnel/di ritiro incondizionato**
 
 Die unterzeichneten stimmberechtigten Schweizer Bürgerinnen und Bürger sind Mitglieder des rückzugsberechtigten Urheberkomitees der eidgenössischen Volks-initiative «…» (vgl. BBl …) und haben davon Kenntnis genommen, dass die eidgenössischen Räte als indirekten Gegenvorschlag zur genannten Volksinitiative das Bundesgesetz vom … über … verabschiedet haben (vgl. BBl …). Sie erklären gestützt auf die Artikel 68 Absatz 1 Buchstaben c und e sowie 73 und 73*a* des Bun-desgesetzes vom 17. Dezember 1976 über die politischen Rechte (SR *161.1*) mit ihrer Unterschrift, dass sie die eidgenössische Volksinitiative «…» rechtsgültig, unwiderruflich und ohne jeden weiteren Vorbehalt wie folgt zurückziehen:
 
@@ -1590,65 +1630,77 @@ Da rispedire con le firme originali, al più tardi entro il ………… a: Canc
 [^13]: Ursprünglich Art. 7.
 [^14]: Fassung gemäss Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
 [^15]: Eingefügt durch Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2423).
-[^16]: Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
-[^17]: Eingefügt durch Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2423).
-[^18]: Fassung gemäss Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3200).
-[^19]: Eingefügt durch Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2423).
-[^20]: Zweiter Satz aufgehoben durch Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^21]: Eingefügt durch Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2423).
-[^22]: Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
-[^23]: Zweiter Satz aufgehoben durch Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^24]: Fassung gemäss Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3200).
-[^25]: Eingefügt durch Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2423).
+[^16]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 335).
+[^17]: Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
+[^18]: Eingefügt durch Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2423).
+[^19]: Fassung gemäss Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3200).
+[^20]: Eingefügt durch Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2423).
+[^21]: Zweiter Satz aufgehoben durch Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^22]: Eingefügt durch Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2423).
+[^23]: Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
+[^24]: Zweiter Satz aufgehoben durch Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^25]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 335).
 [^26]: Eingefügt durch Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2423).
-[^27]: Fassung gemäss Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2423).
-[^28]: Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
+[^27]: Eingefügt durch Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2423).
+[^28]: Fassung gemäss Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994 (AS 1994 2423).
 [^29]: Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
 [^30]: Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
-[^31]: Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
+[^31]: Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
 [^32]: Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
 [^33]: Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
-[^34]: Aufgehoben durch Ziff. I der V vom 26. Febr. 1997, mit Wirkung seit 1. April 1997 (AS 1997 761).
-[^35]: Eingefügt durch Ziff. I der V vom 2. Sept. 1987, in Kraft seit 15. Sept. 1987 (AS 1987 1126).
-[^36]: Aufgehoben durch Ziff. I der V vom 26. Febr. 1997, mit Wirkung seit 1. April 1997 (AS 1997 761).
-[^37]: Eingefügt durch Ziff. I der V vom 27. Sept. 1982, in Kraft seit 15. Okt. 1982 (AS 1982 1787).
-[^38]: Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
-[^39]: Zweiter Satz eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
-[^40]: Eingefügt durch Ziff. I der V vom 27. Sept. 1982, in Kraft seit 15. Okt. 1982 (AS 1982 1787).
-[^41]: Aufgehoben durch Ziff. I der V vom 26. Febr. 1997, mit Wirkung seit 1. April 1997 (AS 1997 761).
-[^42]: Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
-[^43]: Fassung gemäss Ziff. I der V vom 13. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 275).
-[^44]: Eingefügt durch Ziff. I der V vom 13. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 275).
+[^34]: Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
+[^35]: Aufgehoben durch Ziff. I der V vom 26. Febr. 1997, mit Wirkung seit 1. April 1997 (AS 1997 761).
+[^36]: Eingefügt durch Ziff. I der V vom 2. Sept. 1987, in Kraft seit 15. Sept. 1987 (AS 1987 1126).
+[^37]: Aufgehoben durch Ziff. I der V vom 26. Febr. 1997, mit Wirkung seit 1. April 1997 (AS 1997 761).
+[^38]: Eingefügt durch Ziff. I der V vom 27. Sept. 1982, in Kraft seit 15. Okt. 1982 (AS 1982 1787).
+[^39]: Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
+[^40]: Zweiter Satz eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
+[^41]: Eingefügt durch Ziff. I der V vom 27. Sept. 1982, in Kraft seit 15. Okt. 1982 (AS 1982 1787).
+[^42]: Aufgehoben durch Ziff. I der V vom 26. Febr. 1997, mit Wirkung seit 1. April 1997 (AS 1997 761).
+[^43]: Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
+[^44]: Fassung gemäss Ziff. I der V vom 13. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 275).
 [^45]: Eingefügt durch Ziff. I der V vom 13. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 275).
 [^46]: Eingefügt durch Ziff. I der V vom 13. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 275).
-[^47]: Aufgehoben durch Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^48]: Eingefügt durch Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3200).
-[^49]: Ausdruck gemäss Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477). Die Anpassung wurde im ganzen Text vorgenommen.
-[^50]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
+[^47]: Eingefügt durch Ziff. I der V vom 13. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 275).
+[^48]: Aufgehoben durch Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^49]: Eingefügt durch Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3200).
+[^50]: Ausdruck gemäss Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477). Die Anpassung wurde im ganzen Text vorgenommen.
 [^51]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
 [^52]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
-[^53]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
+[^53]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 335).
 [^54]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
-[^55]: Eingefügt durch Ziff. I der V vom 21. Sept. 2007 (AS 2007 4639). Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 15. Jan. 2014 (AS 2013 5365).
+[^55]: Aufgehoben durch Ziff. I der V vom 25. Mai 2022, mit Wirkung seit 1. Juli 2022 (AS 2022 335).
 [^56]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
-[^57]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
+[^57]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 335).
 [^58]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
-[^59]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
-[^60]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
-[^61]: Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 15. Jan. 2014 (AS 2013 5365).
-[^62]: Eingefügt durch Ziff. I der V vom 13. Jan. 2010 (AS 2010 275). Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
-[^63]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
+[^59]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 335).
+[^60]: Eingefügt durch Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 335).
+[^61]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 335).
+[^62]: Eingefügt durch Ziff. I der V vom 21. Sept. 2007 (AS 2007 4639). Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 15. Jan. 2014 (AS 2013 5365).
+[^63]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 335).
 [^64]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
-[^65]: SR 152.3
-[^66]: Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 15. Jan. 2014 (AS 2013 5365).
-[^67]: Eingefügt durch Ziff. I der V vom 21. Sept. 2007 (AS 2007 4639). Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 15. Jan. 2014 (AS 2013 5365).
-[^68]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
-[^69]: Aufgehoben durch Ziff. I der V vom 21. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 4639).
+[^65]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
+[^66]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
+[^67]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 335).
+[^68]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 335).
+[^69]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 335).
 [^70]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
-[^71]: Eingefügt durch Ziff. I der V vom 26. Febr. 1997 (AS 1997 761). Fassung gemäss Ziff. III der V vom 5. April 2006, in Kraft seit 1. Juni 2006 (AS 2006 1269).
-[^72]: Ursprünglich Art. 28.
-[^73]: Die Änderung kann unter AS 1978 712 konsultiert werden.
-[^74]: [BS 1 177]
-[^75]: [BS 1 188; AS 1971 912, 1975 901]
-[^76]: [BS 1 165; AS 1976 1809 Art. 16]
-[^77]: AS 1997 761. Aufgehoben durch Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^71]: Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 15. Jan. 2014 (AS 2013 5365).
+[^72]: Eingefügt durch Ziff. I der V vom 13. Jan. 2010 (AS 2010 275). Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
+[^73]: Aufgehoben durch Ziff. I der V vom 25. Mai 2022, mit Wirkung seit 1. Juli 2022 (AS 2022 335).
+[^74]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 335).
+[^75]: Eingefügt durch Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 335).
+[^76]: Eingefügt durch Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 335).
+[^77]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 335).
+[^78]: Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 15. Jan. 2014 (AS 2013 5365).
+[^79]: Eingefügt durch Ziff. I der V vom 21. Sept. 2007 (AS 2007 4639). Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 15. Jan. 2014 (AS 2013 5365).
+[^80]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 335).
+[^81]: Aufgehoben durch Ziff. I der V vom 21. Sept. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 4639).
+[^82]: Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
+[^83]: Eingefügt durch Ziff. I der V vom 26. Febr. 1997 (AS 1997 761). Fassung gemäss Ziff. III der V vom 5. April 2006, in Kraft seit 1. Juni 2006 (AS 2006 1269).
+[^84]: Ursprünglich Art. 28.
+[^85]: Die Änderung kann unter AS 1978 712 konsultiert werden.
+[^86]: [BS 1 177]
+[^87]: [BS 1 188; AS 1971 912; 1975 901]
+[^88]: [BS 1 165; AS 1976 1809 Art. 16]
+[^89]: AS 1997 761. Aufgehoben durch Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
