@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.2.16"
 title: "Verordnung über die Gebühren für die Erteilung von Arbeitsbewilligungen an Ausländer"
 lang: "fr"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.2.16/versions/7443/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.2.16/versions/7645/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5976"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant les émoluments pour l'octroi d'autorisations de travail à des étrangers
 
-du 10.12.2007 (version entrée en vigueur le 01.07.2019)
+du 10.12.2007 (version entrée en vigueur le 01.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -75,11 +75,11 @@ Arrête:
 
 ###### Art. 5a
 
-<sup>1</sup> Les émoluments perçus pour les décisions concernant les requérants d'asile, les réfugiés reconnus et les personnes admises provisoirement sont les suivants:
+<sup>1</sup> Les émoluments perçus pour les décisions concernant les requérants d'asile et les personnes à protéger sont les suivants:
 
 - a) Autorisation initiale pour les requérants d'asile:
 - b) Autorisation de changement d'emploi pour les requérants d'asile:
-- c) Autorisation de travail pour les réfugiés reconnus ou les personnes admises provisoirement:
+- c) Autorisation de travail et autorisation de changement d'emploi pour les personnes à protéger:
 
 ###### Art. 6
 
@@ -113,6 +113,8 @@ Arrête:
 | 19.02.2013 | Art. 6a | introduit | 01.03.2013 | 2013_008 |
 | 26.06.2019 | Préambule | modifié | 01.07.2019 | 2019_055 |
 | 26.06.2019 | Art. 5 al. 1 | modifié | 01.07.2019 | 2019_055 |
+| 22.11.2022 | Art. 5a al. 1 | modifié | 01.07.2022 | 2022_121 |
+| 22.11.2022 | Art. 5a al. 1, c) | modifié | 01.07.2022 | 2022_121 |
 
 # Tableau des modifications – Par article
 
@@ -125,4 +127,6 @@ Arrête:
 | Art. 5 | modifié | 19.02.2013 | 01.03.2013 | 2013_008 |
 | Art. 5 al. 1 | modifié | 26.06.2019 | 01.07.2019 | 2019_055 |
 | Art. 5a | introduit | 19.02.2013 | 01.03.2013 | 2013_008 |
+| Art. 5a al. 1 | modifié | 22.11.2022 | 01.07.2022 | 2022_121 |
+| Art. 5a al. 1, c) | modifié | 22.11.2022 | 01.07.2022 | 2022_121 |
 | Art. 6a | introduit | 19.02.2013 | 01.03.2013 | 2013_008 |
