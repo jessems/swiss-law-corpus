@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Ordonnance du 27 novembre 2009 régissant la taxe sur la valeur ajoutée (OTVA)"
 short: "OTVA"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-828-20220101-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2009-828-20220701-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>régissant la taxe sur la valeur ajoutée[^1]*
 
 (OTVA)
 
-du 27 novembre 2009 (Etat le 1<sup>er</sup> janvier 2022)
+du 27 novembre 2009 (Etat le 1<sup>er</sup> juillet 2022)
 
 Le Conseil fédéral suisse,
 
@@ -589,7 +589,7 @@ Sont réputés médicaments:
 - a. les médicaments prêts à l’emploi et les prémélanges pour aliments médicamenteux à usage vétérinaire autorisés conformément à l’art. 9, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^55], ainsi que les produits correspondants sous leur forme galénique finale;
 - b.[^56] les médicaments prêts à l’emploi dispensés de l’autorisation conformément à l’art. 9, al. 2 et 2<sup>ter</sup>, LPTh, à l’exception du sang complet humain ou animal;
 - c.[^57] les médicaments prêts à l’emploi ayant reçu une autorisation pour une durée limitée conformément à l’art. 9*a* ou 9*b* LPTh;
-- d.[^58] les médicaments prêts à l’emploi non autorisés visés aux art. 48 et 49, al. 1 à 4, de l’ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments[^59] et 7 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires[^60].
+- d.[^58] les médicaments prêts à l’emploi non autorisés visés aux art. 48 et 49, al. 1 à 4, de l’ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments[^59] et 7 à 7*c* de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires[^60].
 
 ###### Art. 50 Journaux et revues sans caractère publicitaire (art. 25, al. 2, let. a, ch. 9, LTVA)
 
@@ -1779,7 +1779,7 @@ En cas de livraison sur le territoire suisse de biens en provenance de l’étra
 [^55]: RS 812.21
 [^56]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 911).
 [^57]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 911).
-[^58]: Nouvelle teneur selon l’annexe 8 ch. II 1 de l’O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
+[^58]: Nouvelle teneur selon le ch. III 1 de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 349).
 [^59]: RS 812.212.1
 [^60]: RS 812.212.27
 [^61]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).

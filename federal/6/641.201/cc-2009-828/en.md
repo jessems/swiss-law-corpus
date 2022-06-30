@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Ordinance of 27 November 2009 on Value Added Tax (Value Added Tax Ordinance, VAT Ordinance)"
 short: "VAT Ordinance"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2009-828-20220101-en-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20220701/en/xml/fedlex-data-admin-ch-eli-cc-2009-828-20220701-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Value Added Tax
 
 (Value Added Tax Ordinance, VAT Ordinance)
 
-of 27 November 2009 (Status as of 1 January 2022)
+of 27 November 2009 (Status as of 1 July 2022)
 
 The Swiss Federal Council,
 
@@ -591,7 +591,7 @@ Medication is defined as:
 - a. authorised ready-to-use medicinal products and premixed veterinary medicinal products in accordance with Article 9 paragraph 1 of the Therapeutic Products Act of 15 December 2000[^43] (TPA) and the related finished Galenic products;
 - b.[^44] ready-to-use medicinal products that do not require authorisation under Article 9 paragraphs 2 and 2<sup>ter</sup> TPA, with the exception of human and animal whole blood;
 - c. [^45] ready-to-use medicinal products that have been temporarily authorised under Article 9*a* TPA or temporarily licensed under Article 9*b* TPA;
-- d.[^46] non-authorised ready-to-use medicinal products under Articles 48 and 49 paragraphs 1–4 of the Medicinal Products Licensing Ordinance of 14 November 2018[^47] and Article 7 of the Veterinary Medicinal Products Ordinance of 18 August 2004[^48].
+- d.[^46] non-authorised ready-to-use medicinal products under Articles 48 and 49 paragraphs 1–4 of the Medicinal Products Licensing Ordinance of 14 November 2018[^47] and Article 7–7*c* of the Veterinary Medicinal Products Ordinance of 18 August 2004[^48].
 
 ###### Art. 50 Newspapers and magazines without advertising character (Art. 25 para. 2 let. a no. 9 VAT Act)
 
@@ -1770,7 +1770,7 @@ Where goods supplied from abroad onto Swiss territory are exempt from import tax
 [^43]: SR 812.21
 [^44]: Amended by No I of the O of 8 March 2019, in force since 1 April 2019 (AS 2019 911).
 [^45]: Amended by No I of the O of 8 March 2019, in force since 1 April 2019 (AS 2019 911).
-[^46]: Amended by Annex 8 No II 1 of the Medicinal Products Licensing Ordinance of 14 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 5029).
+[^46]: Amended by No III 1 of the O of 3 June 2022, in force since 1 July 2022 (AS 2022 349).
 [^47]: SR 812.212.1
 [^48]: SR 812.212.27
 [^49]: Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
