@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "III I/1"
 title: "Anwaltsgesetz des Kantons Glarus"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/193964/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6828"
 format: "pdf"
 ---
 
 III I/1
 Anwaltsgesetz des Kantons Glarus
-Vom 5. Mai 2002 (Stand 1. Januar 2011)
+Vom 5. Mai 2002 (Stand 1. Juli 2022)
 
 Die Landsgemeinde,
 gestützt auf das Bundesgesetz vom 23. Juni 2000 über die Freizügigkeit der
@@ -135,10 +135,8 @@ entbindet Anwältinnen und Anwälte vom Berufsgeheimnis;
 i.
 entscheidet darüber, ob eine Bewerberin oder ein Bewerber zur
 Anwaltsprüfung zugelassen wird;
-k.
-legt den Tarif für die Entschädigungen im Rahmen der amtlichen
-Pflichtverteidigungen und unentgeltlichen Rechtspflege (Art. 12
-BGFA) fest, welcher der Genehmigung durch den Landrat unterliegt.
+k. *
+……
 1
 
 Art. 8
@@ -530,6 +528,16 @@ aufgehoben
 
 SBE XI/6 421
 
+05.09.2021
+
+01.07.2022
+
+Art. 7 Abs. 1, k.
+
+aufgehoben
+
+SBE 2022 10
+
 9
 
 III I/1
@@ -594,6 +602,16 @@ Art. 7 Abs. 1, f.
 geändert
 
 SBE IX/2 101
+
+Art. 7 Abs. 1, k.
+
+05.09.2021
+
+01.07.2022
+
+aufgehoben
+
+SBE 2022 10
 
 Art. 8 Abs. 1
 
