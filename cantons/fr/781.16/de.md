@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "781.16"
 title: "Beschluss über die Strassenverkehrsgebühren"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/215249/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/220494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6091"
 format: "pdf"
 ---
 
 781.16
 Beschluss über die Strassenverkehrsgebühren
-vom 12.07.1991 (Fassung in Kraft getreten am 01.01.2018)
+vom 12.07.1991 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr;
@@ -90,22 +90,19 @@ entrichten.
 Art. 3
 Führerausweis – Besondere Prüfungen
 1
-Für die folgenden besonderen Examen wird, je nach Arbeitsaufwand, eine
+Für die folgenden besonderen Prüfungen wird, je nach Arbeitsaufwand, eine
 Gebühr zwischen 50 und 400 Franken erhoben:
 a) theoretische und/oder praktische Führerprüfung nach einem Entscheid
-der Kommission für Administrativmassnahmen im Strassenverkehr
-oder nach der Aufhebung oder Beifügung von Beschränkungen oder
-Auflagen;
+des ASS oder nach der Aufhebung oder Auferlegung von Beschränkungen oder Auflagen;
+b) Prüfung für das Fahren auf dem Betriebsgelände;
 2
 
 781.16
 
 Strassenverkehrsgebühren – B
 
-b)
 c)
 
-Prüfung für das Fahren auf dem Betriebsgelände;
 Prüfung für das Führen eines Fahrzeuges, das für Behinderte eingerichtet wurde;
 Kontrollfahrten;
 Eignungstest;
@@ -155,6 +152,16 @@ Fr. 20
 
 Strassenverkehrsgebühren – B
 
+Art. 4a
+Verfahrenskosten
+1
+Die zuständige Behörde auferlegt der Person, gegen die eine Massnahme
+ausgesprochen wird, die Verfahrenskosten, bestehend aus:
+a) einer Gebühr von 50 bis 500 Franken;
+b) den Auslagen, die sich insbesondere aus den Expertenhonoraren, den
+Zeugenentschädigungen und allen übrigen durch die Instruktion verursachten Kosten zusammensetzen.
+2
+Endet das Verfahren mit einer Ermahnung zur Vorsicht, so beträgt die Gebühr, einschliesslich der Auslagen, 30 bis 70 Franken.
 Art. 5
 
 Fahrlehrer und Fahrschulen, Organisatoren von Weiterbildungskursen, Kursmoderatoren und Lastwagenführer-Lehrlinge
@@ -189,37 +196,43 @@ a) für das Ausstellen eines Fahrzeugausweises:
 für Motorfahrräder:
 2.
 für die übrigen Fahrzeuge:
-3.
-nach einem Wechsel des Zivilstands, des Namens oder des Versicherers:
-b) für das Ausstellen eines Duplikats:
-c) für die Wiedereinlösung eines vorübergehend hinterlegten Ausweises:
-d) für das Ausstellen eines Ausweises für ein Ersatzfahrzeug, gültig bis zu 30 Tagen:
-e) für das Ausstellen eines generellen Ausweises für ein
-Ersatzfahrzeug, gültig 1 Jahr:
-f)
-…
+
 4
 
 Fr. 20
 Fr. 40
-Fr. 25
-Fr. 20
-Fr. 25
-Fr. 40
-Fr. 200
 
 781.16
 
 Strassenverkehrsgebühren – B
 
+3.
+b)
+c)
+d)
+e)
+f)
 g)
 h)
 i)
 
+nach einem Wechsel des Zivilstands, des Namens oder des Versicherers:
+für das Ausstellen eines Duplikats:
+für die Wiedereinlösung eines vorübergehend hinterlegten Ausweises:
+für das Ausstellen eines Ausweises für ein Ersatzfahrzeug, gültig bis zu 30 Tagen:
+für das Ausstellen eines generellen Ausweises für ein
+Ersatzfahrzeug, gültig 1 Jahr:
+…
 für den Entzug des Fahrzeugausweises und der
 Kontrollschilder:
 …
 …
+
+Fr. 25
+Fr. 20
+Fr. 25
+Fr. 40
+Fr. 200
 
 Fr. 30–250
 
@@ -251,20 +264,22 @@ Fr. 15
 leichte Motorwagen:
 Fr. 30
 m) …
-n) …
-o) für die Registrierung einer in einem anderen Kanton
-durchgeführten Prüfung:
-Fr. 20
-2
-Diese Gebühr wird auch bei Nichterscheinen zur Prüfung geschuldet, sofern
-dem Amt nicht mindestens 48 Stunden im Voraus entsprechend Meldung erstattet wurde.
-
 5
 
 781.16
 
 Strassenverkehrsgebühren – B
 
+n)
+o)
+
+…
+für die Registrierung einer in einem anderen Kanton
+durchgeführten Prüfung:
+Fr. 20
+2
+Diese Gebühr wird auch bei Nichterscheinen zur Prüfung geschuldet, sofern
+dem Amt nicht mindestens 48 Stunden im Voraus entsprechend Meldung erstattet wurde.
 Art. 8
 Kontrollschilder
 1
@@ -318,6 +333,13 @@ Die Versicherungsprämie wird zusätzlich in Rechnung gestellt.
 3
 Bei der Aushändigung eines Tagesausweises ist eine Garantie von 100 bis
 200 Franken zu hinterlegen. Dieser Betrag wird bei Rückgabe der Kontrollschilder wieder zurückerstattet.
+
+6
+
+781.16
+
+Strassenverkehrsgebühren – B
+
 Art. 10
 Sonderbewilligungen
 1
@@ -344,28 +366,9 @@ Fr. 100 Fr. 150
 
 Fr. 200
 
-6
-
-781.16
-
-Strassenverkehrsgebühren – B
-Bewilligung
-
-1 Tag
-
-1 Mt
-
-12 Mte
-
-24 Mte
-
-36 Mte
-
 b) für die Benützung eines nicht bewilligten Fahrzeuges auf Strassen,
 die für Fahrzeuge mit mehr als 2,30
 m Breite gesperrt sind
-
-Fr. 30
 
 Fr. 80
 
@@ -392,6 +395,8 @@ Fr. 80
 Fr. 100 Fr. 150
 
 Fr. 200
+
+Fr. 30
 
 e) für Ausnahmetransporte, deren
 Masse und/oder Gewichte die gesetzlichen Grenzen unter Einhaltung
@@ -430,11 +435,6 @@ Tonnen
 
 Fr. 100 Fr. 190 Fr. 720 Fr. 1190 Fr. 1600
 
-g) für das Schleppen von fahrbaren
-Transportbehältern durch ein Zugfahrzeug auf einer bestimmten Strecke
-
-Fr. 30
-
 f) für Ausnahmetransporte, deren
 Masse und/oder Gewichte die Vorschriften der VRV übersteigen, pro
 Fahrzeug oder Lastenzug, für jede
@@ -444,12 +444,6 @@ oder auf diesem endet, je nach
 Arbeitsaufwand, aber höchstens:
 
 7
-
-Fr. 80
-
-Fr. 100 Fr. 150
-
-Fr. 200
 
 781.16
 
@@ -465,6 +459,17 @@ Bewilligung
 24 Mte
 
 36 Mte
+
+g) für das Schleppen von fahrbaren
+Transportbehältern durch ein Zugfahrzeug auf einer bestimmten Strecke
+
+Fr. 30
+
+Fr. 80
+
+Fr. 100 Fr. 150
+
+Fr. 200
 
 – landwirtschaftlichen SpezialmaFr. 10
 schinen oder Spezialanhängern, immatrikuliert oder nicht, pro Fahrzeug
@@ -524,23 +529,20 @@ Fr. 5–10
 g) für administrative und technische Arbeiten für die
 Aushändigung von Händlerschildern, je nach Arbeitsaufwand:
 Fr. 50–250
-h) für die Sendung eines Telefaxes, je nach Bestimmungsort, pro Seite:
-Fr. 2–10
-
 8
 
 781.16
 
 Strassenverkehrsgebühren – B
 
+h)
 i)
 j)
-
 k)
 l)
-
 m)
 
+für die Sendung eines Telefaxes, je nach Bestimmungsort, pro Seite:
 für die Rückzahlung eines Steuerkredites mittels eines
 Checks:
 für Arbeiten, die durch einen Informatik-Spezialisten
@@ -551,13 +553,11 @@ für die vom Personal des Amtes ausgeführten Aufgaben und Arbeiten, deren Gebü
 für alle vom Amt gefällten Entscheide, deren Gebühr
 durch keine Bestimmung des vorliegenden Beschlusses geregelt wird:
 
+Fr. 2–10
 Fr. 5–20
-
 Fr. 100–250
 Fr. 200–800
-
 Fr. 40–100
-
 Fr. 50–500
 
 Art. 13
@@ -847,20 +847,121 @@ Strassenverkehrsgebühren – B
 Beschluss
 22.08.2017
 22.08.2017
+03.05.2022
+03.05.2022
+03.05.2022
 
 Berührtes Element
 Art. 9
 Art. 12
+Art. 3 Abs. 1
+Art. 3 Abs. 1, a)
+Art. 4a
 
 Änderungstyp
 geändert
 geändert
+geändert
+geändert
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2018
-2017_069
 01.01.2018
+01.07.2022
+01.07.2022
+01.07.2022
+
+Quelle (ASF seit 2002)
 2017_069
+2017_069
+2022_049
+2022_049
+2022_049
+
+Inkrafttreten
+01.10.1991
+01.03.1993
+01.02.1994
+01.05.1997
+01.02.2000
+01.01.2003
+01.04.2003
+01.01.2008
+01.02.1994
+01.02.2000
+01.05.1997
+01.02.2000
+01.04.2003
+01.07.2022
+01.07.2022
+01.02.1994
+01.05.1997
+01.02.2000
+01.04.2003
+01.01.2008
+01.01.2018
+01.07.2022
+01.05.1997
+01.02.2000
+01.01.2006
+01.01.2011
+01.01.2018
+01.02.1994
+01.05.1997
+01.02.2000
+01.07.2001
+01.01.2008
+01.01.2018
+01.02.1994
+01.05.1997
+01.02.2000
+01.01.2006
+01.01.2008
+01.01.2018
+01.05.1997
+
+Quelle (ASF seit 2002)
+BL/AGS 1991 f 335 / d 341
+BL/AGS 1993 f 80 / d 80
+BL/AGS 1994 f 39 / f 40
+BL/AGS 1997 f 187 / d 190
+BL/AGS 1999 f 267 / d 271
+2002_120
+2003_038
+2007_103
+BL/AGS 1994 f 39 / f 40
+BL/AGS 1999 f 267 / d 271
+BL/AGS 1997 f 187 / d 190
+BL/AGS 1999 f 267 / d 271
+2003_038
+2022_049
+2022_049
+BL/AGS 1994 f 39 / f 40
+BL/AGS 1997 f 187 / d 190
+BL/AGS 1999 f 267 / d 271
+2003_038
+2007_103
+2017_069
+2022_049
+BL/AGS 1997 f 187 / d 190
+BL/AGS 1999 f 267 / d 271
+2005_128
+2011_002
+2017_069
+BL/AGS 1994 f 39 / f 40
+BL/AGS 1997 f 187 / d 190
+BL/AGS 1999 f 267 / d 271
+BL/AGS 2001 f 255 / d 258
+2007_103
+2017_069
+BL/AGS 1994 f 39 / f 40
+BL/AGS 1997 f 187 / d 190
+BL/AGS 1999 f 267 / d 271
+2005_128
+2007_103
+2017_069
+BL/AGS 1997 f 187 / d 190
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -877,12 +978,15 @@ Art. 2
 Art. 3
 Art. 3
 Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 1, a)
 Art. 4
 Art. 4
 Art. 4
 Art. 4
 Art. 4
 Art. 4
+Art. 4a
 Art. 5
 Art. 5
 Art. 5
@@ -901,12 +1005,6 @@ Art. 7
 Art. 7
 Art. 7
 Art. 8
-Art. 8
-Art. 9
-Art. 9
-Art. 9
-Art. 9
-Art. 10
 
 Änderungstyp
 Grunderlass
@@ -930,10 +1028,7 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -967,12 +1062,15 @@ Beschluss
 22.04.1997
 24.08.1999
 10.02.2003
+03.05.2022
+03.05.2022
 10.01.1994
 22.04.1997
 24.08.1999
 10.02.2003
 06.11.2007
 22.08.2017
+03.05.2022
 22.04.1997
 24.08.1999
 06.12.2005
@@ -991,109 +1089,19 @@ Beschluss
 06.11.2007
 22.08.2017
 22.04.1997
-24.08.1999
-10.01.1994
-22.04.1997
-24.08.1999
-22.08.2017
-10.01.1994
 
 11
-
-Inkrafttreten
-01.10.1991
-01.03.1993
-01.02.1994
-01.05.1997
-01.02.2000
-01.01.2003
-01.04.2003
-01.01.2008
-01.02.1994
-01.02.2000
-01.05.1997
-01.02.2000
-01.04.2003
-01.02.1994
-01.05.1997
-01.02.2000
-01.04.2003
-01.01.2008
-01.01.2018
-01.05.1997
-01.02.2000
-01.01.2006
-01.01.2011
-01.01.2018
-01.02.1994
-01.05.1997
-01.02.2000
-01.07.2001
-01.01.2008
-01.01.2018
-01.02.1994
-01.05.1997
-01.02.2000
-01.01.2006
-01.01.2008
-01.01.2018
-01.05.1997
-01.02.2000
-01.02.1994
-01.05.1997
-01.02.2000
-01.01.2018
-01.02.1994
-
-Quelle (ASF seit 2002)
-BL/AGS 1991 f 335 / d 341
-BL/AGS 1993 f 80 / d 80
-BL/AGS 1994 f 39 / f 40
-BL/AGS 1997 f 187 / d 190
-BL/AGS 1999 f 267 / d 271
-2002_120
-2003_038
-2007_103
-BL/AGS 1994 f 39 / f 40
-BL/AGS 1999 f 267 / d 271
-BL/AGS 1997 f 187 / d 190
-BL/AGS 1999 f 267 / d 271
-2003_038
-BL/AGS 1994 f 39 / f 40
-BL/AGS 1997 f 187 / d 190
-BL/AGS 1999 f 267 / d 271
-2003_038
-2007_103
-2017_069
-BL/AGS 1997 f 187 / d 190
-BL/AGS 1999 f 267 / d 271
-2005_128
-2011_002
-2017_069
-BL/AGS 1994 f 39 / f 40
-BL/AGS 1997 f 187 / d 190
-BL/AGS 1999 f 267 / d 271
-BL/AGS 2001 f 255 / d 258
-2007_103
-2017_069
-BL/AGS 1994 f 39 / f 40
-BL/AGS 1997 f 187 / d 190
-BL/AGS 1999 f 267 / d 271
-2005_128
-2007_103
-2017_069
-BL/AGS 1997 f 187 / d 190
-BL/AGS 1999 f 267 / d 271
-BL/AGS 1994 f 39 / f 40
-BL/AGS 1997 f 187 / d 190
-BL/AGS 1999 f 267 / d 271
-2017_069
-BL/AGS 1994 f 39 / f 40
 
 781.16
 
 Strassenverkehrsgebühren – B
 Berührtes Element
+Art. 8
+Art. 9
+Art. 9
+Art. 9
+Art. 9
+Art. 10
 Art. 10
 Art. 10
 Art. 11
@@ -1114,8 +1122,20 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Beschluss
+24.08.1999
+10.01.1994
+22.04.1997
+24.08.1999
+22.08.2017
+10.01.1994
 15.07.1994
 24.08.1999
 24.08.1999
@@ -1129,6 +1149,12 @@ Beschluss
 12
 
 Inkrafttreten
+01.02.2000
+01.02.1994
+01.05.1997
+01.02.2000
+01.01.2018
+01.02.1994
 01.04.1994
 01.02.2000
 01.02.2000
@@ -1140,6 +1166,12 @@ Inkrafttreten
 01.01.2018
 
 Quelle (ASF seit 2002)
+BL/AGS 1999 f 267 / d 271
+BL/AGS 1994 f 39 / f 40
+BL/AGS 1997 f 187 / d 190
+BL/AGS 1999 f 267 / d 271
+2017_069
+BL/AGS 1994 f 39 / f 40
 BL/AGS 1994 f 397 / d 401
 BL/AGS 1999 f 267 / d 271
 BL/AGS 1999 f 267 / d 271

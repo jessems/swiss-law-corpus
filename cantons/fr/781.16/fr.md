@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.16"
 title: "Beschluss über die Strassenverkehrsgebühren"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/215249/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/220494/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6091"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 781.16
 Arrêté fixant les émoluments en matière de circulation
 routière
-du 12.07.1991 (version entrée en vigueur le 01.01.2018)
+du 12.07.1991 (version entrée en vigueur le 01.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 19 décembre 1958 sur la circulation routière;
@@ -93,18 +93,17 @@ Permis de conduire – Examens particuliers
 1
 Pour les examens particuliers suivants, un émolument fixé entre 50 et 400
 francs est perçu, selon l'importance de la prestation:
-a) examen de contrôle théorique et/ou pratique à la suite d'une décision de
-la Commission des mesures administratives en matière de circulation
-routière, à la suite de la suppression ou de l'adjonction de restrictions ou
+a) examen de contrôle théorique et/ou pratique à la suite d'une mesure de
+l'OCN, à la suite de la suppression ou de l'adjonction de restrictions ou
 de conditions spéciales;
 b) examen pour le trafic interne d'entreprise;
+c) examen de conduite d'un véhicule adapté à un handicap;
 2
 
 781.16
 
 Circulation routière, émoluments – A
 
-c) examen de conduite d'un véhicule adapté à un handicap;
 d) course de contrôle;
 e) test d'aptitude;
 f)
@@ -157,6 +156,16 @@ Fr. 20
 
 Circulation routière, émoluments – A
 
+Art. 4a
+Frais de procédure
+1
+Lorsqu'une mesure est prononcée, l'autorité compétente met à la charge de
+la personne concernée les frais de procédure comprenant:
+a) un émolument de 50 à 500 francs;
+b) les débours, comprenant notamment les honoraires des experts, les indemnités versées aux témoins et les autres frais occasionnés par l'instruction.
+2
+Lorsque la procédure se termine par un rappel à la prudence, l'émolument
+est de 30 à 70 francs, débours compris.
 Art. 5
 
 Moniteurs et écoles de conduite, organisateurs de cours de perfectionnement, animateurs de cours et apprentis conducteurs de
@@ -190,39 +199,44 @@ a) pour l'établissement d'un permis de circulation:
 1.
 pour cyclomoteurs:
 Fr. 20
-2.
-pour les autres véhicules:
-Fr. 40
-3.
-à la suite d'un changement d'état civil, de nom
-ou d'assurance:
-Fr. 25
-b) pour l'établissement d'un duplicata:
-Fr. 20
-c) pour la reprise du permis après une annulation temporaire:
-Fr. 25
-d) pour l'établissement d'un permis pour véhicule de
-remplacement valable jusqu'à trente jours:
-Fr. 40
-e) pour l'établissement d'un permis général pour véhicule
-de remplacement, valable une année:
-Fr. 200
 4
 
 781.16
 
 Circulation routière, émoluments – A
 
+2.
+3.
+b)
+c)
+d)
+e)
 f)
 g)
 h)
 i)
 
+pour les autres véhicules:
+à la suite d'un changement d'état civil, de nom
+ou d'assurance:
+pour l'établissement d'un duplicata:
+pour la reprise du permis après une annulation temporaire:
+pour l'établissement d'un permis pour véhicule de
+remplacement valable jusqu'à trente jours:
+pour l'établissement d'un permis général pour véhicule
+de remplacement, valable une année:
 …
 pour le retrait du permis de circulation et des plaques
 de contrôle:
 …
 …
+
+Fr. 40
+Fr. 25
+Fr. 20
+Fr. 25
+Fr. 40
+Fr. 200
 
 Fr. 30 à 250
 
@@ -255,20 +269,22 @@ Fr. 15
 pour véhicules automobiles légers:
 Fr. 30
 m) …
-n) …
-o) pour l'enregistrement d'un contrôle technique effectué
-dans un autre canton:
-Fr. 20
-2
-L'émolument prévu pour le contrôle reste dû en cas d'absence à celui-ci sans
-avis parvenu à l'OCN au moins 48 heures à l'avance.
-
 5
 
 781.16
 
 Circulation routière, émoluments – A
 
+n)
+o)
+
+…
+pour l'enregistrement d'un contrôle technique effectué
+dans un autre canton:
+Fr. 20
+2
+L'émolument prévu pour le contrôle reste dû en cas d'absence à celui-ci sans
+avis parvenu à l'OCN au moins 48 heures à l'avance.
 Art. 8
 Plaques de contrôle
 1
@@ -324,6 +340,11 @@ Art. 10
 Autorisations spéciales
 1
 Les émoluments concernant les autorisations spéciales sont les suivants:
+6
+
+781.16
+
+Circulation routière, émoluments – A
 Autorisation
 
 1 jour
@@ -344,21 +365,6 @@ Fr. 80
 Fr. 100 Fr. 150
 
 Fr. 200
-
-6
-
-781.16
-
-Circulation routière, émoluments – A
-Autorisation
-
-1 jour
-
-1 mois
-
-12 mois 24 mois
-
-36 mois
 
 b) pour l'utilisation d'un véhicule
 non autorisé sur les routes interdites
@@ -434,11 +440,6 @@ tonnes
 
 Fr. 100 Fr. 190 Fr. 720 Fr. 1190 Fr. 1600
 
-g) pour le remorquage de containers
-par un véhicule tracteur sur un parcours déterminé
-
-Fr. 30
-
 f) pour les transports exceptionnels
 dont le poids et les dimensions excèdent les normes fixées par l'OCR,
 par véhicule ou train routier, pour
@@ -446,15 +447,7 @@ chaque course qui débute, transite
 ou se termine sur le territoire du canton de Fribourg, selon l'importance
 du travail, mais au maximum:
 
-h) pour le transfert ou l'emploi:
-
 7
-
-Fr. 80
-
-Fr. 100 Fr. 150
-
-Fr. 200
 
 781.16
 
@@ -468,6 +461,17 @@ Autorisation
 12 mois 24 mois
 
 36 mois
+
+g) pour le remorquage de containers
+par un véhicule tracteur sur un parcours déterminé
+
+Fr. 30
+
+Fr. 80
+
+Fr. 100 Fr. 150
+
+Fr. 200
 
 – de machines ou de remorques agri- Fr. 10
 coles spéciales, immatriculées ou
@@ -489,6 +493,8 @@ Fr. 50
 Fr. 140 Fr. 180
 
 Fr. 200
+
+h) pour le transfert ou l'emploi:
 
 Fr. 20
 
@@ -529,24 +535,22 @@ g) pour les tâches administratives et techniques en vue
 de la délivrance des plaques professionnelles, selon
 l'importance du travail:
 Fr. 50 à 250
-h) pour l'envoi d'un téléfax, en fonction de la destination,
-par page:
-Fr. 2 à 10
-
 8
 
 781.16
 
 Circulation routière, émoluments – A
 
+h)
 i)
 j)
-
 k)
 l)
 
 m)
 
+pour l'envoi d'un téléfax, en fonction de la destination,
+par page:
 pour le remboursement par chèque d'un crédit d'impôt:
 pour les travaux effectués par du personnel spécialisé
 en informatique, y compris les frais d'utilisation de
@@ -559,13 +563,12 @@ pour toute décision, prise par l'OCN, qui ne fait pas
 l'objet d'un émolument selon une autre disposition du
 présent arrêté:
 
+Fr. 2 à 10
 Fr. 5 à 20
-
 Fr. 100 à 250
 Fr. 200 à 800
 
 Fr. 40 à 100
-
 Fr. 50 à 500
 
 Art. 13
@@ -856,22 +859,34 @@ Elément touché
 22.08.2017
 22.08.2017
 22.08.2017
+03.05.2022
+03.05.2022
+03.05.2022
 
 Art. 7
 Art. 9
 Art. 12
+Art. 3 al. 1
+Art. 3 al. 1, a)
+Art. 4a
 
 Type de
 modification
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
 
 Entrée en
 vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.07.2022
+01.07.2022
+01.07.2022
 
 Source (ROF depuis 2002)
 
@@ -890,12 +905,15 @@ vigueur
 01.05.1997
 01.02.2000
 01.04.2003
+01.07.2022
+01.07.2022
 01.02.1994
 01.05.1997
 01.02.2000
 01.04.2003
 01.01.2008
 01.01.2018
+01.07.2022
 01.05.1997
 01.02.2000
 01.01.2006
@@ -911,18 +929,15 @@ vigueur
 01.05.1997
 01.02.2000
 01.01.2006
-01.01.2008
-01.01.2018
-01.05.1997
-01.02.2000
-01.02.1994
-01.05.1997
 
 Source (ROF depuis 2002)
 
 2017_069
 2017_069
 2017_069
+2022_049
+2022_049
+2022_049
 
 Tableau des modifications – Par article
 Elément touché
@@ -939,12 +954,15 @@ Art. 2
 Art. 3
 Art. 3
 Art. 3
+Art. 3 al. 1
+Art. 3 al. 1, a)
 Art. 4
 Art. 4
 Art. 4
 Art. 4
 Art. 4
 Art. 4
+Art. 4a
 Art. 5
 Art. 5
 Art. 5
@@ -960,12 +978,6 @@ Art. 7
 Art. 7
 Art. 7
 Art. 7
-Art. 7
-Art. 7
-Art. 8
-Art. 8
-Art. 9
-Art. 9
 
 Type de
 modification
@@ -990,10 +1002,7 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
+introduit
 modifié
 modifié
 modifié
@@ -1024,12 +1033,15 @@ Adoption
 22.04.1997
 24.08.1999
 10.02.2003
+03.05.2022
+03.05.2022
 10.01.1994
 22.04.1997
 24.08.1999
 10.02.2003
 06.11.2007
 22.08.2017
+03.05.2022
 22.04.1997
 24.08.1999
 06.12.2005
@@ -1045,12 +1057,6 @@ Adoption
 22.04.1997
 24.08.1999
 06.12.2005
-06.11.2007
-22.08.2017
-22.04.1997
-24.08.1999
-10.01.1994
-22.04.1997
 
 11
 
@@ -1067,12 +1073,15 @@ BL/AGS 1999 f 267 / d 271
 BL/AGS 1997 f 187 / d 190
 BL/AGS 1999 f 267 / d 271
 2003_038
+2022_049
+2022_049
 BL/AGS 1994 f 39 / f 40
 BL/AGS 1997 f 187 / d 190
 BL/AGS 1999 f 267 / d 271
 2003_038
 2007_103
 2017_069
+2022_049
 BL/AGS 1997 f 187 / d 190
 BL/AGS 1999 f 267 / d 271
 2005_128
@@ -1088,17 +1097,17 @@ BL/AGS 1994 f 39 / f 40
 BL/AGS 1997 f 187 / d 190
 BL/AGS 1999 f 267 / d 271
 2005_128
-2007_103
-2017_069
-BL/AGS 1997 f 187 / d 190
-BL/AGS 1999 f 267 / d 271
-BL/AGS 1994 f 39 / f 40
-BL/AGS 1997 f 187 / d 190
 
 781.16
 
 Circulation routière, émoluments – A
 Elément touché
+Art. 7
+Art. 7
+Art. 8
+Art. 8
+Art. 9
+Art. 9
 Art. 9
 Art. 9
 Art. 10
@@ -1126,8 +1135,20 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Adoption
+06.11.2007
+22.08.2017
+22.04.1997
+24.08.1999
+10.01.1994
+22.04.1997
 24.08.1999
 22.08.2017
 10.01.1994
@@ -1145,6 +1166,12 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2008
+01.01.2018
+01.05.1997
+01.02.2000
+01.02.1994
+01.05.1997
 01.02.2000
 01.01.2018
 01.02.1994
@@ -1159,6 +1186,12 @@ vigueur
 01.01.2018
 
 Source (ROF depuis 2002)
+2007_103
+2017_069
+BL/AGS 1997 f 187 / d 190
+BL/AGS 1999 f 267 / d 271
+BL/AGS 1994 f 39 / f 40
+BL/AGS 1997 f 187 / d 190
 BL/AGS 1999 f 267 / d 271
 2017_069
 BL/AGS 1994 f 39 / f 40
