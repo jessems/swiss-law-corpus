@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Organisationsverordnung vom 29. Oktober 2008 für die Bundeskanzlei (OV-BK)"
 short: "OV-BK"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2008-719-20210101-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2008-719-20220701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Organisationsverordnung <br>für die Bundeskanzlei
 
 (OV-BK)
 
-vom 29. Oktober 2008 (Stand am 1. Januar 2021)
+vom 29. Oktober 2008 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -64,7 +64,9 @@ Neben den allgemeinen Grundsätzen der Verwaltungsführung (Art. 11 und 12 RVOV)
 
 <sup>1</sup> Die Bundeskanzlei setzt sich für die Mehrsprachigkeit in der Bundesverwaltung ein und achtet auf die Gleichbehandlung der Amtssprachen.
 
-<sup>2</sup> Sie sorgt für die Qualität der zur Veröffentlichung bestimmten Texte und weiterer wichtiger Texte in den Amtssprachen.
+<sup>2</sup> Sie sorgt für die Qualität der Texte nach Artikel 10 Absatz 3 der Sprachdiensteverordnung vom 14. November 2012[^7].[^8]
+
+<sup>3</sup> Sie stellt zur Gewährleistung der redaktionellen und formalen Qualität der Texte des Bundes die erforderlichen Hilfsmittel zur Verfügung (Art. 2 Abs. 2 Sprachenverordnung vom 4. Juni 2010[^9]).[^10]
 
 ###### Art. 4 Rechtsetzungsbegleitung und betreute Rechtsbereiche
 
@@ -86,9 +88,9 @@ Sie bereitet in den folgenden Rechtsbereichen die Erlasse auf Gesetzes- und Vero
 
 <sup>3</sup> Sie ist innerhalb der Bundesverwaltung für Fragen des Parlamentsrechts zuständig. Insbesondere bereitet sie in diesem Bereich die Stellungnahmen des Bundesrates vor.
 
-###### Art. 4a[^7] Digitale Transformation und IKT-Lenkung
+###### Art. 4a[^11] Digitale Transformation und IKT-Lenkung
 
-Die Bundeskanzlei erfüllt die Aufgaben nach der Verordnung vom 25. November 2020[^8] über die digitale Transformation und die Informatik.
+Die Bundeskanzlei erfüllt die Aufgaben nach der Verordnung vom 25. November 2020[^12] über die digitale Transformation und die Informatik.
 
 ###### Art. 5 Veröffentlichung von Verzeichnissen und Personendaten
 
@@ -105,13 +107,13 @@ Die Bundeskanzlei veröffentlicht den Eidgenössischen Staatskalender. Dieser en
 
 <sup>3</sup> Sie kann Organigramme und weitere Verzeichnisse veröffentlichen oder die Veröffentlichung andern Verwaltungseinheiten übertragen.
 
-<sup>4</sup> ...[^9]
+<sup>4</sup> …[^13]
 
 <sup>5</sup> Sie gewährt verwaltungsextern einen Online-Zugang auf die Personendaten derjenigen Angestellten der Bundesverwaltung, die als Ansprechpersonen gegenüber Dritten gelten, in dem Umfang, in dem diese Funktion es erfordert.
 
 <sup>6</sup> Sie kann auf Anregung der betroffenen Person weitere mit deren Funktion unmittelbar zusammenhängende Personendaten online zugänglich machen. Die betroffene Person ist auf die Risiken dieser Zugänglichkeit aufmerksam zu machen. Sie kann ihr Einverständnis zur erweiterten Veröffentlichung ihrer Daten jederzeit widerrufen.
 
-###### Art. 5a[^10] Geschäftsdatenbank EXE-BRC
+###### Art. 5a[^14] Geschäftsdatenbank EXE-BRC
 
 <sup>1</sup> Die Bundeskanzlei betreibt für die Verwaltung, die Kontrolle und die Koordination der Bundesratsgeschäfte die Geschäftsdatenbank EXE-BRC.
 
@@ -129,19 +131,19 @@ Die Generalsekretärenkonferenz entscheidet auf Antrag der Bundeskanzlei darübe
 - a. in jedem Departement und in der Bundeskanzlei;
 - b. in der Finanz- und in der Geschäftsprüfungsdelegation der eidgenössischen Räte;
 - c. beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten;
-- d. in der Eidgenössischen Finanzkontrolle.[^11]
+- d. in der Eidgenössischen Finanzkontrolle.[^15]
 
-<sup>4</sup> Die Bundeskanzlei erteilt die Zugriffsrechte denjenigen Personen, die diese für die Erfüllung ihrer Aufgaben benötigen, und in dem Umfang, in dem sie diese Rechte benötigen.[^12]
+<sup>4</sup> Die Bundeskanzlei erteilt die Zugriffsrechte denjenigen Personen, die diese für die Erfüllung ihrer Aufgaben benötigen, und in dem Umfang, in dem sie diese Rechte benötigen.[^16]
 
-###### Art. 6[^13] Veröffentlichung von externen Studien, Evaluationen und Berichten
+###### Art. 6[^17] Veröffentlichung von externen Studien, Evaluationen und Berichten
 
-<sup>1</sup> Die Bundeskanzlei bietet im Internet eine Plattform an, auf der bundesverwaltungsextern erstellte Studien, Evaluationen und Berichte veröffentlicht werden können.[^14]
+<sup>1</sup> Die Bundeskanzlei bietet im Internet eine Plattform an, auf der bundesverwaltungsextern erstellte Studien, Evaluationen und Berichte veröffentlicht werden können.[^18]
 
 <sup>2</sup> Die Veröffentlichung erfolgt zusammen mit Angaben insbesondere über die auftraggebende Stelle, die Auftragnehmerin oder den Auftragnehmer, die Kosten und das belastete Budget.
 
 <sup>3</sup> Sie erfolgt dezentral durch die Departemente und die Bundesämter.
 
-###### Art. 6a[^15] Elektronisches Behördenportal
+###### Art. 6a[^19] Elektronisches Behördenportal
 
 Die Bundeskanzlei kann der Öffentlichkeit auf elektronischem Weg das Informationsangebot und die Dienstleistungen von Behörden des Bundes, der Kantone und der Gemeinden sowie von weiteren Organisationen, die staatliche Aufgaben wahrnehmen, erschliessen. Die Zusammenarbeit zwischen Bund und Kantonen und die finanzielle Beteiligung der Kantone werden mit öffentlich-rechtlichen Vereinbarungen geregelt.
 
@@ -153,7 +155,7 @@ Die Bundeskanzlei kann der Öffentlichkeit auf elektronischem Weg das Informatio
 
 <sup>3</sup> Sie betreibt das Medienzentrum Bundeshaus.
 
-<sup>4</sup> ...[^16]
+<sup>4</sup> …[^20]
 
 <sup>5</sup> Sie vertritt die Interessen der Departemente bei der Parlamentsbibliothek.
 
@@ -162,13 +164,13 @@ Die Bundeskanzlei kann der Öffentlichkeit auf elektronischem Weg das Informatio
 Die Bundeskanzlei ist im Bereich der Legalisation zuständig für:
 
 - a. die Beglaubigung der letzten auf einem Schriftstück stehenden Unterschrift von Verwaltungseinheiten der Bundesverwaltung, einschliesslich der schweizerischen Botschaften und Konsulate, der ausländischen diplomatischen Missionen und Konsulate in der Schweiz sowie der kantonalen Staatskanzleien und der Organisationen, die öffentliche Aufgaben im Interesse des ganzen Landes wahrnehmen;
-- b. die Ausstellung der Apostille nach Artikel 2 des Haager Übereinkommens vom 5. Oktober 1961[^17] zur Befreiung ausländischer öffentlicher Urkunden von der Beglaubigung und nach dem Bundesbeschlusses vom 27. April 1972[^18] betreffend die Genehmigung des genannten Übereinkommens.
+- b. die Ausstellung der Apostille nach Artikel 2 des Haager Übereinkommens vom 5. Oktober 1961[^21] zur Befreiung ausländischer öffentlicher Urkunden von der Beglaubigung und nach dem Bundesbeschlusses vom 27. April 1972[^22] betreffend die Genehmigung des genannten Übereinkommens.
 
 ###### Art. 9 Besondere und ausserordentliche Lagen
 
 <sup>1</sup> Die Bundeskanzlei sorgt für die Krisenmanagementausbildung der Bundesverwaltung.
 
-<sup>1bis</sup> In überdepartementalen besonderen oder ausserordentlichen Lagen berät und unterstützt sie die Departemente in logistischer und methodischer Hinsicht.[^19]
+<sup>1bis</sup> In überdepartementalen besonderen oder ausserordentlichen Lagen berät und unterstützt sie die Departemente in logistischer und methodischer Hinsicht.[^23]
 
 <sup>2</sup> Sie organisiert die Alarmierung der Mitglieder des Bundesrates sowie der Bundeskanzlerin oder des Bundeskanzlers im Ereignisfall.
 
@@ -186,7 +188,7 @@ Die Bundeskanzlei ist im Bereich der Legalisation zuständig für:
 
 ###### Art. 11 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 5. Mai 1999[^20] für die Bundeskanzlei wird aufgehoben.
+Die Organisationsverordnung vom 5. Mai 1999[^24] für die Bundeskanzlei wird aufgehoben.
 
 ###### Art. 12 Änderung bisherigen Rechts
 
@@ -202,7 +204,7 @@ Anhang
 
 # Änderung bisherigen Rechts
 
-...[^21]
+…[^25]
 
 [^1]: SR 172.010
 [^2]: SR 172.010.1
@@ -210,18 +212,22 @@ Anhang
 [^4]: SR 101
 [^5]: Fassung gemäss Art. 17 der Sprachdiensteverordnung vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6457).
 [^6]: SR 172.081
-[^7]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5893).
-[^8]: SR 172.010.58
-[^9]: Aufgehoben durch Art. 13 der V vom 6. Dez. 2013 über die vom BIT betriebenen Verzeichnisdienste des Bundes, mit Wirkung seit 1. Jan. 2014 (AS 2013 4553).
-[^10]: Eingefügt durch Ziff. I der V vom 17. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2311).
-[^11]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5765).
-[^12]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5765).
-[^13]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5765).
-[^14]: Abrufbar unter www.admin.ch > Dokumentation > Studien.
-[^15]: Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6177).
-[^16]: Aufgehoben durch Ziff. I der V vom 11. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5765).
-[^17]: SR 0.172.030.4
-[^18]: AS 1973 347
-[^19]: Eingefügt durch Anhang Ziff. 2 der Organisationsverordnung vom 29. Nov. 2013 für den Bundesrat, in Kraft seit 1. Jan. 2014 (AS 2013 4561).
-[^20]: [AS 1999 1757, 2002 2827 Ziff. III, 2004 4521, 2007 349 4477 Ziff. IV 7]
-[^21]: Die Änderungen können unter AS 2008 5153 konsultiert werden.
+[^7]: SR 172.081
+[^8]: Fassung gemäss Anhang Ziff. 2 der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^9]: SR 441.11
+[^10]: Eingefügt durch Anhang Ziff. 2 der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^11]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5893).
+[^12]: SR 172.010.58
+[^13]: Aufgehoben durch Art. 13 der V vom 6. Dez. 2013 über die vom BIT betriebenen Verzeichnisdienste des Bundes, mit Wirkung seit 1. Jan. 2014 (AS 2013 4553).
+[^14]: Eingefügt durch Ziff. I der V vom 17. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2311).
+[^15]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5765).
+[^16]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5765).
+[^17]: Fassung gemäss Ziff. I der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5765).
+[^18]: Abrufbar unter www.admin.ch > Dokumentation > Studien.
+[^19]: Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6177).
+[^20]: Aufgehoben durch Ziff. I der V vom 11. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5765).
+[^21]: SR 0.172.030.4
+[^22]: AS 1973 347
+[^23]: Eingefügt durch Anhang Ziff. 2 der Organisationsverordnung vom 29. Nov. 2013 für den Bundesrat, in Kraft seit 1. Jan. 2014 (AS 2013 4561).
+[^24]: [AS 1999 1757; 2002 2827 Ziff. III; 2004 4521; 2007 349, 4477 Ziff. IV 7]
+[^25]: Die Änderungen können unter AS 2008 5153 konsultiert werden.

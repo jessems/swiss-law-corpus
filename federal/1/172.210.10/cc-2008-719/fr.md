@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Ordonnance du 29 octobre 2008 sur l'organisation de la Chancellerie fédérale (Org ChF)"
 short: "Org ChF"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-719-20210101-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2008-719-20220701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation de la Chancellerie fédérale
 
 (Org ChF)
 
-du 29 octobre 2008 (Etat le 1<sup>er</sup> janvier 2021)
+du 29 octobre 2008 (Etat le 1<sup>er</sup> juillet 2022)
 
 Le Conseil fédéral suisse,
 
@@ -64,7 +64,9 @@ La Chancellerie fédérale observe les principes généraux régissant l’activ
 
 <sup>1</sup> La Chancellerie fédérale s’engage en faveur du plurilinguisme au sein de l’administration fédérale et veille au respect de l’égalité de traitement des langues officielles.
 
-<sup>2</sup> Dans les langues officielles, elle veille à la qualité des textes destinés à la publication et à celle d’autres textes importants.
+<sup>2</sup> Elle veille à la qualité des textes visés à l’art. 10, al. 3, de l’ordonnance du <br>14 novembre 2012 sur les services linguistiques[^7].[^8]
+
+<sup>3</sup> Elle fournit les outils permettant d’assurer la qualité rédactionnelle et formelle des textes publiés par la Confédération (art. 2, al. 2, de l’ordonnance du 4 juin 2010 sur les langues[^9]).[^10]
 
 ###### Art. 4 Accompagnement législatif et domaines du droit
 
@@ -86,9 +88,9 @@ Elle prépare et exécute les lois et les ordonnances relevant:
 
 <sup>3</sup> Au sein de l’administration fédérale, elle est responsable des questions relatives au droit parlementaire. Elle prépare notamment les avis du Conseil fédéral concernant ce domaine.
 
-###### Art. 4a[^7] Transformation numérique et gouvernance de l’informatique
+###### Art. 4a[^11] Transformation numérique et gouvernance de l’informatique
 
-La Chancellerie fédérale accomplit les tâches que lui assigne l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^8].
+La Chancellerie fédérale accomplit les tâches que lui assigne l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^12].
 
 ###### Art. 5 Publication de répertoires et de données personnelles
 
@@ -105,13 +107,13 @@ La Chancellerie fédérale publie l’Annuaire fédéral. Celui-ci contient:
 
 <sup>3</sup> Elle peut publier des organigrammes et d’autres répertoires ou en déléguer la publication à d’autres unités administratives.
 
-<sup>4</sup> …[^9]
+<sup>4</sup> …[^13]
 
 <sup>5</sup> Elle accorde aux personnes extérieures à l’administration un accès en ligne aux données personnelles des employés de l’administration fédérale qui sont les interlocuteurs directs de tiers, dans la mesure où cette fonction l’exige.
 
 <sup>6</sup> Sur proposition de la personne concernée, elle peut rendre accessibles en ligne d’autres données personnelles en rapport direct avec la fonction de cette personne. La personne concernée doit être avisée des risques inhérents à cette accessibilité. Elle peut révoquer à tout moment son consentement à la publication élargie des données la concernant.
 
-###### Art. 5a[^10] Banque de données EXE-BRC
+###### Art. 5a[^14] Banque de données EXE-BRC
 
 <sup>1</sup> La Chancellerie fédérale exploite la banque de données EXE-BRC dans le but d’assurer la gestion, le contrôle et la coordination des affaires du Conseil fédéral.
 
@@ -129,19 +131,19 @@ La Conférence des secrétaires généraux décide, sur proposition de la Chance
 - a. dans chaque département et à la Chancellerie fédérale;
 - b. au sein de la Délégation des finances et de la Délégation de gestion des Chambres fédérales;
 - c. au sein des services du Préposé fédéral à la protection des données et à la transparence;
-- d. au sein du Contrôle fédéral des finances.[^11]
+- d. au sein du Contrôle fédéral des finances.[^15]
 
-<sup>4</sup> La Chancellerie fédérale accorde les droits d’accès aux personnes concernées, dans la mesure où elles en ont besoin pour accomplir leurs tâches.[^12]
+<sup>4</sup> La Chancellerie fédérale accorde les droits d’accès aux personnes concernées, dans la mesure où elles en ont besoin pour accomplir leurs tâches.[^16]
 
-###### Art. 6[^13] Publication de rapports, d’études et d’évaluations externes
+###### Art. 6[^17] Publication de rapports, d’études et d’évaluations externes
 
-<sup>1</sup> La Chancellerie fédérale propose une plate-forme en ligne[^14] sur laquelle peuvent être publiés des rapports, des études et des évaluations établis à l’extérieur de l’administration fédérale.
+<sup>1</sup> La Chancellerie fédérale propose une plate-forme en ligne[^18] sur laquelle peuvent être publiés des rapports, des études et des évaluations établis à l’extérieur de l’administration fédérale.
 
 <sup>2</sup> La publication s’accompagne d’indications, notamment sur le donneur d’ouvrage, le mandataire, les coûts et le budget auquel ces derniers sont imputés.
 
 <sup>3</sup> Elle a lieu de façon décentralisée et relève des départements et des offices.
 
-###### Art. 6a[^15] Portail des autorités
+###### Art. 6a[^19] Portail des autorités
 
 La Chancellerie fédérale peut mettre en ligne, à la disposition du public, l’ensemble des informations et des prestations offertes par les autorités fédérales, cantonales et communales, de même que par d’autres organisations qui accomplissent des tâches étatiques. La collaboration entre la Confédération et les cantons et la participation financière de ceux-ci sont réglées dans des conventions de droit public.
 
@@ -153,7 +155,7 @@ La Chancellerie fédérale peut mettre en ligne, à la disposition du public, l�
 
 <sup>3</sup> Elle gère le Centre de presse du Palais fédéral.
 
-<sup>4</sup> …[^16]
+<sup>4</sup> …[^20]
 
 <sup>5</sup> Elle représente les intérêts des départements auprès de la bibliothèque du Parlement.
 
@@ -162,13 +164,13 @@ La Chancellerie fédérale peut mettre en ligne, à la disposition du public, l�
 Sont du ressort de la Chancellerie fédérale:
 
 - a. la légalisation des signatures définitives apposées sur un document par les unités de l’administration fédérale, ambassades et consulats suisses y compris, par les consulats et missions diplomatiques étrangers en Suisse, par les chancelleries d’État des cantons et par les organisations qui assument des tâches publiques dans l’intérêt du pays tout entier;
-- b. l’établissement des apostilles conformément à l’art. 2 de la convention internationale de La Haye du 5 octobre 1961 supprimant l’exigence de la légalisation des actes publics étrangers[^17] et de l’arrêté fédéral du 27 avril 1972[^18] approuvant ladite convention.
+- b. l’établissement des apostilles conformément à l’art. 2 de la convention internationale de La Haye du 5 octobre 1961 supprimant l’exigence de la légalisation des actes publics étrangers[^21] et de l’arrêté fédéral du 27 avril 1972[^22] approuvant ladite convention.
 
 ###### Art. 9 Situations particulières ou extraordinaires
 
 <sup>1</sup> La Chancellerie fédérale assure la formation à la gestion des crises par l’administration fédérale.
 
-<sup>1bis</sup> Elle conseille et soutient les départements d’un point de vue logistique et méthodologique dans les situations particulières ou extraordinaires qui concernent plus d’un département.[^19]
+<sup>1bis</sup> Elle conseille et soutient les départements d’un point de vue logistique et méthodologique dans les situations particulières ou extraordinaires qui concernent plus d’un département.[^23]
 
 <sup>2</sup> Elle organise l’alerte des membres du Conseil fédéral et du chancelier de la Confédération en cas d’événement grave.
 
@@ -186,7 +188,7 @@ Sont du ressort de la Chancellerie fédérale:
 
 ###### Art. 11 Abrogation du droit en vigueur
 
-L’ordonnance du 5 mai 1999 sur l’organisation de la Chancellerie fédérale[^20] est abrogée.
+L’ordonnance du 5 mai 1999 sur l’organisation de la Chancellerie fédérale[^24] est abrogée.
 
 ###### Art. 12 Modification du droit en vigueur
 
@@ -202,7 +204,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^21]
+…[^25]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
@@ -210,18 +212,22 @@ Annexe
 [^4]: RS 101
 [^5]: Nouvelle teneur selon l’art. 17 de l’O du 14 nov. 2012 sur les services linguistiques, en vigueur depuis le 1er janv. 2013 (RO 2012 6457).
 [^6]: RS 172.081
-[^7]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5893).
-[^8]: RS 172.010.58
-[^9]: Abrogé par l’art. 13 de l’O du 6 déc. 2013 sur les services d’annuaires de la Confédération exploités par l’OFIT, avec effet au 1er janv. 2014 (RO 2013 4553).
-[^10]: Introduit par le ch. I de l’O du 17 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2311).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5765).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5765).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5765).
-[^14]: Accessible sous www.admin.ch > Documentation > Études
-[^15]: Introduit par le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6177).
-[^16]: Abrogé par le ch. I de l’O du 11 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 5765).
-[^17]: RS 0.172.030.4
-[^18]: RO 1973 346
-[^19]: Introduit par l’annexe ch. 2 de l’O du 29 nov. 2013 sur l’organisation du CF, en vigueur depuis le 1er janv. 2014 (RO 2013 4561).
-[^20]: [RO 1999 1757, 2002 2827 ch. III, 2004 4521, 2007 349 4477 ch. IV 7]
-[^21]: Les mod. peuvent être consultées au RO 2008 5153.
+[^7]: RS 172.081
+[^8]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 10 nov. 2021, en vigueur depuis le 1er juil. 2022 (RO 2021 692).
+[^9]: RS 441.11
+[^10]: Introduit par l’annexe ch. 2 de l’O du 10 nov. 2021, en vigueur depuis le 1er juil. 2022 (RO 2021 692).
+[^11]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5893).
+[^12]: RS 172.010.58
+[^13]: Abrogé par l’art. 13 de l’O du 6 déc. 2013 sur les services d’annuaires de la Confédération exploités par l’OFIT, avec effet au 1er janv. 2014 (RO 2013 4553).
+[^14]: Introduit par le ch. I de l’O du 17 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2311).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5765).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5765).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5765).
+[^18]: Accessible sous www.admin.ch > Documentation > Études
+[^19]: Introduit par le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6177).
+[^20]: Abrogé par le ch. I de l’O du 11 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 5765).
+[^21]: RS 0.172.030.4
+[^22]: RO 1973 346
+[^23]: Introduit par l’annexe ch. 2 de l’O du 29 nov. 2013 sur l’organisation du CF, en vigueur depuis le 1er janv. 2014 (RO 2013 4561).
+[^24]: [RO 1999 1757; 2002 2827 ch. III; 2004 4521; 2007 349, 4477 ch. IV 7]
+[^25]: Les mod. peuvent être consultées au RO 2008 5153.
