@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.13"
 title: "Verordnung über den E-Government-Schalter des Staates"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.13/versions/7110/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.13/versions/7513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33325"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur le guichet de cyberadministration de l'Etat
 
 (OGCyb)
 
-du 15.05.2017 (version entrée en vigueur le 01.01.2022)
+du 15.05.2017 (version entrée en vigueur le 01.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,7 +29,7 @@ Arrête:
 
 ###### Art. 1 Organe de gestion (art. 14 et 15 al. 1 LCyb)
 
-<sup>1</sup> L'organe chargé de la gestion du guichet est la Chancellerie d'Etat. Il bénéficie de l'appui technique du Service de l'informatique et des télécommunications.
+<sup>1</sup> L'organe chargé de la gestion du guichet est la Chancellerie d'Etat. Il bénéficie de l'appui technique du Service de l'informatique et des télécommunications (ci-après: SITel).
 
 ###### Art. 2 Moyens d'identification et de signature (art. 14 LCyb)
 
@@ -62,7 +62,12 @@ Arrête:
 
 <sup>3</sup> En cas de nécessité, notamment s'il y a lieu de craindre des abus, l'organe de gestion du guichet prend des mesures provisionnelles, par exemple en faisant bloquer temporairement l'autorisation d'accès.
 
-<sup>4</sup> Un compte électronique inactif depuis plus de trente-six mois est supprimé après un avertissement.
+<sup>4</sup> Un compte électronique peut être supprimé après un préavis de deux mois si:
+
+- a) le compte est inactif depuis plus de trente-six mois;
+- b) le compte ne répond plus aux exigences techniques requises.
+
+<sup>5</sup> L'usager ou l'usagère qui annonce la clôture de son compte ou qui reçoit un préavis de clôture de son compte est informé-e que ses données seront définitivement supprimées au terme du délai imparti. Il lui appartient de prendre les mesures utiles pour conserver les données qui lui sont nécessaires et/ou pour poursuivre les procédures qui sont encore en cours.
 
 ###### Art. 6 Avantages (art. 6 al. 5 LCyb)
 
@@ -105,7 +110,7 @@ Arrête:
 
 <sup>1</sup> Si le droit d'accès à certaines prestations est soumis à des exigences particulières, sa gestion incombe à l'unité administrative concernée.
 
-<sup>2</sup> La mention du numéro AVS ne peut être exigée que si une base légale fédérale ou cantonale autorise ou prescrit son usage. La communication volontaire de cette information par l'usager ou l'usagère demeure réservée.
+<sup>2</sup> …
 
 ###### Art. 11 Représentation des personnes physiques (art. 15 LCyb)
 
@@ -134,6 +139,12 @@ Arrête:
 ###### Art. 13 Assistance
 
 <sup>1</sup> Les usagers et usagères bénéficient d'une aide en ligne et d'une assistance par voie de télécommunication dans les deux langues officielles. L'assistance par voie de télécommunication peut être limitée aux horaires de travail de l'administration cantonale.
+
+###### Art. 13a Moyen d'identification électronique (art. 34 LCyb)
+
+<sup>1</sup> Le ou les moyens d'identification électroniques reconnus pour se connecter au guichet virtuel sont déterminés par le Conseil d'Etat sur la proposition commune de la Chancellerie d'Etat et du SITel. En fonction des besoins et des solutions disponibles, ils peuvent reposer soit sur une solution développée par les pouvoirs publics, soit sur une solution proposée par un prestataire privé.
+
+<sup>2</sup> En cas de changement de moyen d'identification électronique, la Chancellerie d'Etat est compétente pour organiser la migration vers le ou les nouveaux moyens retenus. Elle peut impartir un délai aux personnes concernées pour procéder à la migration. L'article 5 al. 4 let. b est applicable.
 
 ###### Art. 14 Attributions de la Chancellerie d'Etat
 
@@ -174,6 +185,13 @@ Arrête:
 | 09.02.2021 | Art. 12 | titre modifié | 01.03.2021 | 2021_017 |
 | 09.02.2021 | Art. 15 | titre modifié | 01.03.2021 | 2021_017 |
 | 31.01.2022 | Art. 3 al. 1 | modifié | 01.01.2022 | 2022_010 |
+| 28.06.2022 | Art. 1 al. 1 | modifié | 01.07.2022 | 2022_081 |
+| 28.06.2022 | Art. 5 al. 4 | modifié | 01.07.2022 | 2022_081 |
+| 28.06.2022 | Art. 5 al. 4, a) | introduit | 01.07.2022 | 2022_081 |
+| 28.06.2022 | Art. 5 al. 4, b) | introduit | 01.07.2022 | 2022_081 |
+| 28.06.2022 | Art. 5 al. 5 | introduit | 01.07.2022 | 2022_081 |
+| 28.06.2022 | Art. 10 al. 2 | abrogé | 01.07.2022 | 2022_081 |
+| 28.06.2022 | Art. 13a | introduit | 01.07.2022 | 2022_081 |
 
 # Tableau des modifications – Par article
 
@@ -182,17 +200,24 @@ Arrête:
 | Acte | acte de base | 15.05.2017 | 01.06.2017 | 2017_041 |
 | Préambule | modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 1 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
+| Art. 1 al. 1 | modifié | 28.06.2022 | 01.07.2022 | 2022_081 |
 | Art. 2 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 3 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 3 al. 1 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 4 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 5 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
+| Art. 5 al. 4 | modifié | 28.06.2022 | 01.07.2022 | 2022_081 |
+| Art. 5 al. 4, a) | introduit | 28.06.2022 | 01.07.2022 | 2022_081 |
+| Art. 5 al. 4, b) | introduit | 28.06.2022 | 01.07.2022 | 2022_081 |
+| Art. 5 al. 5 | introduit | 28.06.2022 | 01.07.2022 | 2022_081 |
 | Art. 6 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 7 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 8 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 9 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 9 al. 1 | modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 10 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
+| Art. 10 al. 2 | abrogé | 28.06.2022 | 01.07.2022 | 2022_081 |
 | Art. 11 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 12 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
+| Art. 13a | introduit | 28.06.2022 | 01.07.2022 | 2022_081 |
 | Art. 15 | titre modifié | 09.02.2021 | 01.03.2021 | 2021_017 |
