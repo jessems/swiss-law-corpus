@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/702"
 title: "Ordonnance du 31 octobre 2018 concernant le système d'information sur les antibiotiques en médecine vétérinaire (O-SI ABV)"
 short: "O-SI ABV"
 lang: "fr"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2018-702-20220601-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2018-702-20220701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance <br>concernant le système d’information sur les antibiotiques en m
 
 (O-SI ABV)
 
-du 31 octobre 2018 (Etat le 1<sup>er</sup> juin 2022)
+du 31 octobre 2018 (Etat le 1<sup>er</sup> juillet 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 64*f* de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^1],<br>vu l’art. 62, al. 6, de la loi du 20 juin 2014 sur les denrées alimentaires[^2],<br>vu l’art. 165*g* de la loi du 29 avril 1998 sur l’agriculture[^3],<br>vu l’art. 54*a*, al. 7, de la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^4],
+vu l’art. 64*f*de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^1], <br>vu l’art. 62, al. 6, de la loi du 20 juin 2014 sur les denrées alimentaires[^2], <br>vu l’art. 165*g*de la loi du 29 avril 1998 sur l’agriculture[^3], <br>vu les art. 45*c*, al. 1, et 53, al. 1, de la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^4],[^5]
 
 arrête:
 
@@ -44,7 +44,7 @@ Le SI ABV contient les données suivantes:
 
 - a.
   les données sur la distribution de médicaments contenant un principe actif antimicrobien (antibiotiques):
-  - 1. les données sur le titulaire de l’autorisation de mise sur le marché des antibiotiques (AMM),
+  - 1.[^6] les données sur les établissements titulaires d’une autorisation de fabrication ou de commerce de gros, conformément au chapitre 2 de l’ordonnance du 14 novembre 2018 sur les autorisation dans le domaine des médicaments[^7] (établissements titulaires d’une autorisation de fabrication ou de commerce de gros),
   - 2. les données sur le cabinet ou la clinique vétérinaire, sur le moulin fourrager ou sur l’entreprise de commerce de détail auquel ou à laquelle les antibiotiques ont été distribués,
   - 3. les données sur les antibiotiques distribués;
 - b.
@@ -83,17 +83,17 @@ Les services et les personnes suivants peuvent consulter en ligne les données d
 - a. l’Office fédéral de l’agriculture (OFAG): les données relatives à la distribution et à l’utilisation;
 - b. les autorités d’exécution cantonales et les tiers mandatés par ces dernières: les données sur la distribution et sur l’utilisation dans leur domaine de compétence respectif;
 - c. les vétérinaires; les données sur l’utilisation relatives à leur cabinet ou clinique vétérinaire;
-- d. les titulaires de l’AMM: les données sur la distribution qui les concernent.
+- d.[^8] les établissements titulaires d’une autorisation de fabrication ou de commerce de gros: les données sur la distribution qui les concernent.
 
-<sup>3</sup> Les détenteurs d’animaux de rente peuvent consulter en ligne les données visées à l’art. 2, al. 1, let. b, ch.1, relatives à leur utilisation d’antibiotiques via la banque de données sur le trafic des animaux (BDTA) au sens de l’ordonnance du 3 novembre 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux[^5]. S’ils n’ont pas un accès en ligne à la BDTA, ils peuvent demander obtenir les données à l’OSAV.[^6]
+<sup>3</sup> Les détenteurs d’animaux de rente peuvent consulter en ligne les données visées à l’art. 2, al. 1, let. b, ch.1, relatives à leur utilisation d’antibiotiques via la banque de données sur le trafic des animaux (BDTA) au sens de l’ordonnance du 3 novembre 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux[^9]. S’ils n’ont pas un accès en ligne à la BDTA, ils peuvent demander obtenir les données à l’OSAV.[^10]
 
 ###### Art. 4 Obligations de déclarer
 
-<sup>1</sup> Les titulaires de l’AMM doivent déclarer périodiquement à l’OSAV mais au moins une fois par an, pour le 30 janvier de chaque année, les données sur la distribution visées au ch. 1 de l’annexe.
+<sup>1</sup> Les établissements titulaires d’une autorisation de fabrication ou de commerce de gros doivent déclarer périodiquement à l’OSAV mais au moins une fois par an, pour le 30 janvier de chaque année, les données sur la distribution visées au ch. 1 de l’annexe.[^11]
 
 <sup>2</sup>
 
-Les vétérinaires doivent déclarer périodiquement à l’OSAV mais au moins une fois par mois, pour le 20 du mois suivant, les données sur l’utilisation d’antibiotiques visées aux ch. 2.1.1 à 2.1.6 et 2.2 de l’annexe. Ils déclarent les données relatives aux antibiotiques non topiques administrés:
+Les vétérinaires doivent déclarer périodiquement à l’OSAV mais au moins une fois par mois, pour le 20 du mois suivant, les données sur l’utilisation d’antibiotiques visées aux ch. 2.1.1 à 2.1.6 et 2.2 de l’annexe. Le nombre de consultations visé au ch. 2.2.1.5 de l’annexe doit être déclaré au plus tard le 20 février de l’année suivante. Les vétérinaires déclarent les données relatives aux antibiotiques non topiques administrés:[^12]
 
 - a.
   pour les animaux de rente, à l’exclusion des équidés dans le cadre:
@@ -105,7 +105,7 @@ Les vétérinaires doivent déclarer périodiquement à l’OSAV mais au moins u
 
 <sup>3</sup> Les déclarations visées aux al. 1 et 2 doivent être transmises par voie électronique en utilisant le formulaire mis à disposition par l’OSAV. Les vétérinaires peuvent transmettre les données sur l’utilisation visées à l’al. 2, let. a, ch. 3 et 4, et b, à l’OSAV depuis le logiciel de leur cabinet, à condition que la déclaration soit compatible quant à la structure et à la forme avec le SI ABV, et que la transmission soit sûre.
 
-<sup>4</sup> Les titulaires d’une AMM et les vétérinaires doivent, sur demande,pouvoir remettre en tout temps à l’OSAV les données visées aux al. 1 et 2.
+<sup>4</sup> Les établissements titulaires d’une autorisation de fabrication ou de commerce de gros et les vétérinaires doivent, sur demande, pouvoir remettre en tout temps à l’OSAV les données visées aux al. 1 et 2.[^13]
 
 <sup>5</sup>
 
@@ -116,13 +116,15 @@ L’Institut suisse des produits thérapeutiques transmet à l’OSAV:
 
 ###### Art. 5 Données tirées d’autres systèmes d’information
 
-<sup>1</sup> Les données sur le titulaire de l’AMM et celles sur le cabinet ou la clinique vétérinaire peuvent être tirées du registre IDE visé dans l’ordonnance du 26 janvier 2011 sur le numéro d’identification des entreprises[^7].
+<sup>1</sup> Les données sur les établissements titulaires d’une autorisation de fabrication ou de commerce de gros peuvent être tirées du registre IDE visé dans l’ordonnance du 26 janvier 2011 sur le numéro d’identification des entreprises[^14], et celles sur le cabinet ou la clinique vétérinaire, du registre IDE et du Registre des entreprises et des établissements (REE) visé dans l’ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements[^15].[^16]
 
-<sup>2</sup> Les données sur les unités d’élevage d’animaux de rente auxquels des antibiotiques ont été remis et sur les animaux à qui des antibiotiques ont été administrés peuvent être tirées de la BDTA. Si ces données ne sont pas contenues dans la BDTA, elles peuvent être tirées du système d’information sur les données relatives aux exploitations, aux structures et aux contributions visé dans l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture[^8].
+<sup>2</sup> Les données sur les unités d’élevage d’animaux de rente auxquels des antibiotiques ont été remis et sur les animaux à qui des antibiotiques ont été administrés peuvent être tirées de la BDTA. Si ces données ne sont pas contenues dans la BDTA, elles peuvent être tirées du système d’information sur les données relatives aux exploitations, aux structures et aux contributions visé dans l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture[^17].
 
 <sup>3</sup> Les données sur les antibiotiques autorisés peuvent être tirées de la liste électronique visée à l’art. 67, al. 3, LPTh.
 
-<sup>4</sup> En outre, le SI ABV peut tirer des données du système d’information pour les données d’exécution du service vétérinaire public (ASAN), du système d’information pour les résultats de contrôles et d’analyses (ARES) et du système d’information pour les résultats du contrôle des animaux avant l’abattage et du contrôle des viandes (Fleko) visés dans l’ordonnance du 27 avril 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire[^9].[^10]
+<sup>4</sup> En outre, le SI ABV peut tirer des données du système d’information pour les données d’exécution du service vétérinaire public (ASAN), du système d’information pour les résultats de contrôles et d’analyses (ARES) et du système d’information pour les résultats du contrôle des animaux avant l’abattage et du contrôle des viandes (Fleko) visés dans l’ordonnance du 27 avril 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire[^18].[^19]
+
+<sup>5</sup> Pour la vérification électronique par recoupement des données, le SI ABV peut être connecté avec le registre des professions médicales visé dans l’ordonnance du 5 avril 2017 concernant le registre LPMéd[^20]. La vérification électronique par recoupement des données permet de vérifier si les autorisations requises pour la prescription, la remise ou l’utilisation d’antibiotiques et, le cas échéant, le certificat de formation continue de «vétérinaire responsable technique» sont disponibles.[^21]
 
 ###### Art. 6 Statistique de la distribution et de l’utilisation d’antibiotiques
 
@@ -164,7 +166,7 @@ Les données non sensibles concernant les tâches d’exécution coordonnées da
 
 <sup>2</sup> Il peut, sur demande, communiquer les données du SI ABV sous forme anonymisée à des fins de recherche.
 
-<sup>3</sup> Il communique les données en respectant les conditions fixées par la loi du 9 octobre 1992 sur la statistique fédérale[^11].
+<sup>3</sup> Il communique les données en respectant les conditions fixées par la loi du 9 octobre 1992 sur la statistique fédérale[^22].
 
 ###### Art. 11 Communication des données à d’autres personnes et à des organisations
 
@@ -176,13 +178,13 @@ L’OSAV veille au respect des dispositions sur la protection des données. Il f
 
 ###### Art. 13 Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes dont les données sont traitées dans le SI ABV, notamment les droits d’accès et de destruction sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^12].
+<sup>1</sup> Les droits des personnes dont les données sont traitées dans le SI ABV, notamment les droits d’accès et de destruction sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^23].
 
 <sup>2</sup> Si une personne veut faire valoir ses droits, elle doit prouver son identité et déposer une demande écrite à l’OSAV.
 
 ###### Art. 14 Rectification des données
 
-<sup>1</sup> Les titulaires d’AMM et les vétérinaires sont responsables de la rectification des déclarations erronées.
+<sup>1</sup> Les établissements titulaires d’une autorisation de fabrication ou de commerce de gros et les vétérinaires sont responsables de la rectification des déclarations erronées.[^24]
 
 <sup>2</sup> S’ils constatent qu’ils ont déclaré des données erronées, ils transmettent une déclaration rectificative à l’OSAV.
 
@@ -190,11 +192,11 @@ L’OSAV veille au respect des dispositions sur la protection des données. Il f
 
 ###### Art. 15 Sécurité informatique
 
-Les mesures pour garantir la sécurité informatique sont définies dans les directives édictées par le Conseil fédéral sur la base de l’art. 14, let. e, de l’ordonnance du 9 décembre 2011 sur l’informatique de l’administration fédérale[^13].
+Les mesures pour garantir la sécurité informatique sont définies dans les directives édictées par le Conseil fédéral sur la base de l’art. 14, let. e, de l’ordonnance du 9 décembre 2011 sur l’informatique de l’administration fédérale[^25].
 
 ###### Art. 16 Archivage et destruction des données
 
-<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^14].
+<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^26].
 
 <sup>2</sup> Les données sont détruites au plus tard 30 ans après leur saisie.
 
@@ -213,9 +215,11 @@ L’OSAV édicte des directives techniques concernant notamment:
 
 <sup>2</sup> Il met à disposition des formulaires électroniques pour les déclarations visées à l’art. 4, al. 1 et 2.
 
-###### Art. 18[^15] Obtention de données du SI ABV
+###### Art. 18[^27] Obtention de données du SI ABV
 
-Les systèmes d’information ASAN, ARES et Fleko peuvent tirer des données du SI ABV.
+<sup>1</sup> Les systèmes d’information ASAN, ARES et Fleko peuvent tirer des données du SI ABV.
+
+<sup>2</sup> Les données du SI ABV relatives aux cabinets et cliniques vétérinaires peuvent être utilisées dans le cadre d’une déclaration ou d’une demande d’autorisation pour la comparaison électronique avec les données annoncées conformément aux art. 7 à 7*b* de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires<sup>[^28]</sup>.[^29]
 
 ###### Art. 19 Modification de l’annexe
 
@@ -223,7 +227,7 @@ Le Département fédéral de l’intérieur peut apporter des modifications tech
 
 ###### Art. 20 Modification d’autres actes
 
-…[^16]
+…[^30]
 
 ###### Art. 21 Entrée en vigueur
 
@@ -233,193 +237,214 @@ Le Département fédéral de l’intérieur peut apporter des modifications tech
 
 Annexe
 
-(art. 2, al. 2, 4, al. 1 et 2 et 19)
+(art. 2, al. 2, 4, al. 1 et 2, et 19)
 
 # Liste des données
 
 ## 1 Données sur la distribution
 
-### 1.1 Titulaire de l’autorisation de mise sur le marché (AMM)
+### 1.1 Établissements titulaires d’une autorisation de fabrication ou de commerce de gros
 
-- – Nom de l’entreprise
-- – Adresse
+- 1. Nom de l’entreprise
+- 2. Adresse
 
 ### 1.2 Cabinet ou clinique vétérinaire, moulin fourrager ou entreprise de commerce de détail auquel ou à laquelle l’antibiotique a été distribué
 
-- – Nom
-- – Global Location Number GLN ou, à défaut, le numéro de client
+- 1. Nom
+- 2. Global Location Number (GLN) ou, à défaut, numéro de client
+- 3. Numéro REE
 
-### 1.3 Préparation
+### 1.3 Médicament (préparation)
 
-- – Nom commercial
-- – Numéro de l’AMM:
-- – Contenance des emballages
+- 1. Dénomination de la préparation
+- 2. Numéro de l’AMM
+- 3. Contenance des emballages
 
 ### 1.4 Quantité vendue
 
-- – Nombre d’emballages par préparation et contenance de l’emballage par cabinet ou clinique vétérinaire, moulin fourrager ou entreprise de commerce de détail
+- 1. Nombre d’emballages par préparation et contenance de l’emballage par cabinet ou clinique vétérinaire, moulin fourrager ou entreprise de commerce de détail
 
 ## 2 Données sur l’utilisation d’antibiotiques non topiques
 
 ### 2.1 Animaux de rente à l’exclusion des équidés
 
-#### 2.1.1 Cabinet ou clinique vétérinaire qui a prescrit, remis ou utilisé l’antibiotique
+#### 2.1.1 Cabinet ou clinique vétérinaire qui prescrit, remet ou utilise l’antibiotique
 
-- – Nom et adresse du cabinet ou de la clinique vétérinaire
-- – Numéro d’identification (IDE) du cabinet ou de la clinique vétérinaire
+- 1. Nom et adresse
+- 2. Numéro d’identification des entreprises (IDE)
+- 3. Numéro REE et, le cas échéant, nom du service de la clinique vétérinaire
+- 4. Autorisation de pratiquer, autorisation cantonale de remettre des médicaments, certificat de formation continue de vétérinaire responsable technique: oui ou non
+- 5. Optionnel: nom de la personne qui prescrit, remet ou utilise l’antibiotique
 
 #### 2.1.2 Unité d’élevage d’animaux de rente à laquelle l’antibiotique a été remis ou dans laquelle l’antibiotique a été administré aux animaux
 
-- – Nom et adresse de l’unité d’élevage d’animaux de rente
-- – Numéro BDTA de l’unité d’élevage d’animaux de rente ou, à défaut, le numéro SI ABV
+- 1. Nom et adresse
+- 2 Numéro BDTA ou, à défaut, numéro SI ABV
 
 #### 2.1.3 Traitement d’un groupe d’animaux par voie orale
 
 ##### 2.1.3.1 Animaux auxquels l’antibiotique est administré
 
-- – Type d’utilisation de l’animal
-- – Identification du groupe
+- 1. Catégorie d’utilisation
+- 2. Identification du groupe
 
 ##### 2.1.3.2 Données sur la prescription, la remise et l’utilisation de l’antibiotique
 
-- – Numéro exact de l’ordonnance
-- – Date de la consultation
-- – Nombre d’animaux à traiter par prescription
-- – Poids moyen par animal
-- – Gain de poids par jour en engraissement
-- – Indication
-- – Nom de la préparation
-- – Type d’affouragement
-- – Nombre de jours de traitement
-- – Dosage par animal et par jour
-- – Mode d’administration
-- – Aliment par animal ou par troupeau par jour
-- – En cas d’utilisation d’aliments médicamenteux: le type d’aliment, le fabricant, l’aliment ainsi que la quantité commandée
-- – En cas d’utilisation de prémélanges pour aliments médicamenteux: la quantité remise
-- – Instructions d’utilisation transmises et remarques faites à l’éleveur
+- 1. Numéro unique de l’ordonnance
+- 2. Date de la consultation
+- 3. Nombre d’animaux à traiter par prescription
+- 4. Poids moyen par animal
+- 5. Gain de poids par jours en engraissement
+- 6. Indication
+- 7. Dénomination de la préparation
+- 8. Type d’alimentation
+- 9. Nombre de jours de traitement.
+- 10. Dosage par animal et par jour
+- 11. Fréquence d’administration
+- 12. Aliment par animal ou par troupeau par jour
+- 13. En cas d’utilisation d’aliments médicamenteux: le type d’aliment, le fabricant, l’aliment ainsi que la quantité commandée
+- 14. En cas d’utilisation de prémélanges pour aliments médicamenteux: la quantité remise
+- 15. Instructions d’utilisation transmises et remarques faites au détenteur d’animaux
 
 #### 2.1.4 Traitement d’un groupe d’animaux par voie non orale
 
 ##### 2.1.4.1 Animaux auxquels l’antibiotique est administré
 
-- – Type d’utilisation de l’animal
+- 1. Catégorie d’utilisation
 
 ##### 2.1.4.2 Données sur la prescription, la remise et l’utilisation de l’antibiotique
 
-- – Numéro exact de l’ordonnance
-- – Date de la consultation
-- – Date de remise
-- – Nombre d’animaux à traiter par prescription
-- – Poids moyen par animal
-- – Indication
-- – Nom de la préparation
-- – Nombre de jours de traitement
-- – Quantité appliquée par animal et par administration
-- – Mode d’administration
-- – Quantité administrée
+- 1. Numéro unique de l’ordonnance
+- 2. Date de la consultation
+- 3. Date de remise
+- 4. Nombre d’animaux à traiter par prescription
+- 5. Poids moyen par animal
+- 6. Indication
+- 7. Dénomination de la préparation
+- 8. Nombre de jours de traitement
+- 9. Quantité appliquée par animal et par administration
+- 10. Fréquence d’administration
+- 11. Quantité remise
 
-#### 2.1.5 Traitement individuel d’un animal
+#### 2.1.5 Traitement d’un animal individuel
 
 ##### 2.1.5.1 Animal auquel l’antibiotique est administré
 
-- – Animal de rente
-- – Espèce animale et type d’utilisation de l’animal
+- 1. Animal de rente
+- 2. Espèce animale et catégorie d’utilisation
 
 ##### 2.1.5.2 Données sur la prescription, la remise et l’utilisation de l’antibiotique
 
-- – Numéro exact de l’ordonnance
-- – Date de la consultation
-- – Date de remise
-- – Indication
-- – Nom de la préparation
-- – Nombre de jours de traitement
-- – Quantité appliquée par administration
-- – Mode d’administration
-- – Quantité totale de préparation nécessaire
-- – Quantité administrée
+- 1. Numéro unique de l’ordonnance
+- 2. Date de la consultation
+- 3. Date de remise
+- 4. Indication
+- 5. Dénomination de la préparation
+- 6. Nombre de jours de traitement
+- 7. Quantité appliquée par administration
+- 8. Fréquence d’administration
+- 9. Quantité totale de préparation nécessaire
+- 10. Quantité remise
 
 #### 2.1.6 Remise à titre de stocks
 
 ##### 2.1.6.1 Animal auquel l’antibiotique sera administré
 
-- – Espèce animale
+- 1. Espèce animale
 
 ##### 2.1.6.2 Données sur la prescription, la remise et l’utilisation de l’antibiotique
 
-- – Numéro exact de l’ordonnance
-- – Date de remise
-- – Nom de la préparation
-- – Quantité remise
+- 1. Numéro unique de l’ordonnance
+- 2. Date de remise
+- 3. Dénomination de la préparation
+- 4. Quantité remise
 
 #### 2.1.7 Données comparatives
 
-- **2.1.7.1** Données sur la prescription, la remise et l’utilisation d’antibiotiques par cabinet ou clinique vétérinaire en comparaison avec la moyenne nationale pour les cabinets ou cliniques vétérinaires.
-- **2.1.7.2** Données sur la prescription, la remise et l’utilisation d’antibiotiques par unité d’élevage d’animaux de rente, selon l’espèce animale, la classe d’âge et le type d’utilisation des animaux en comparaison avec la moyenne nationale pour les animaux de rente de même classe d’âge et de même catégorie.
+- **2.1.7.1** Données sur la prescription, la remise et l’utilisation d’antibiotiques par cabinet ou clinique vétérinaire en comparaison avec la moyenne nationale pour les cabinets ou cliniques vétérinaires
+- **2.1.7.2** Données sur la prescription, la remise et l’utilisation d’antibiotiques par unité d’élevage d’animaux de rente, selon l’espèce animale, la classe d’âge et la catégorie d’utilisation en comparaison avec la moyenne nationale pour les animaux de rente de même classe d’âge et de même catégorie
 
 ### 2.2 Animaux de compagnie et équidés de rente
 
-#### 2.2.1 Données sur le cabinet ou la clinique vétérinaire qui a prescrit, remis ou utilisé l’antibiotique
+#### 2.2.1 Données sur le cabinet ou la clinique vétérinaire qui prescrit, remet ou utilise l’antibiotique
 
-- – Nom et adresse du cabinet ou de la clinique vétérinaire
-- – Numéro d’identification (IDE) du cabinet ou de la clinique vétérinaire
-- – Nombre de consultations par espèce animale par an
+- 1. Nom et adresse
+- 2. IDE
+- 3. Numéro REE et, le cas échéant, nom du service de la clinique vétérinaire
+- 4. Autorisation de pratiquer, autorisation cantonale de remettre des médicaments, certificat de formation continue de vétérinaire responsable technique: oui ou non
+- 5. Nombre de consultations par espèce animale par an
+- 6. Optionnel: nom de la personne qui prescrit, remet ou utilise l’antibiotique
 
 #### 2.2.2 Animal auquel l’antibiotique est administré
 
-- – Animal de compagnie ou équidé de rente
-- – Espèce animale
+- 1. Animal de compagnie ou équidé de rente
+- 2. Espèce animale
 
 #### 2.2.3 Données sur la prescription, la remise et l’utilisation de l’antibiotique
 
-- – Numéro exact de l’ordonnance
-- – Date de la consultation
-- – Date de remise
-- – Poids de l’animal
-- – Indication
-- – Nom de la préparation
-- – Nombre de jours de traitement
-- – Quantité appliquée par administration
-- – Mode d’administration
-- – Quantité totale de préparation nécessaire
-- – Quantité remise
+- 1. Numéro unique de l’ordonnance
+- 2. Date de la consultation
+- 3. Date de remise
+- 4. Poids de l’animal
+- 5. Indication
+- 6. Dénomination de la préparation
+- 7. Nombre de jours de traitement
+- 8. Quantité appliquée par administration
+- 9. Fréquence d’administration
+- 10. Quantité totale de préparation nécessaire
+- 11. Quantité remise
 
 ## 3 Données relatives à l’autorisation de mise sur le marché (AMM) de l’antibiotique
 
-- – Titulaire de l’AMM
-- – Nom commercial de la préparation
-- – Numéro de l’AMM
-- – Code ATC-vet[^17]
-- – Espèce animale cible
-- – Forme galénique
-- – Quantité de principe actif par unité
-- – Contenance des emballages
-- – Dosage recommandé
-- – Délai d’attente
+- 1. Titulaire de l’AMM
+- 2. Dénomination de la préparation
+- 3. Numéro de l’AMM
+- 4. Code ATCvet[^31]
+- 5. Espèce animale cible
+- 6. Forme galénique
+- 7. Quantité de principe actif par unité
+- 8. Contenance des emballages
+- 9. Dosage recommandé
+- 10. Délai d’attente
 
 ## 4 Données système
 
-- – Informations sur la déclaration reçue en cas de transmission électronique
-- – Fichiers d’identification du système
+- 1. Informations sur la déclaration reçue en cas de transmission électronique
+- 2. Fichiers journal du système
 
 ## 5 Données utilisateurs
 
-- – Identification de l’utilisateur
-- – Rôle de l’utilisateur
+- 1. Identification de l’utilisateur
+- 2. Rôle de l’utilisateur
 
 [^1]: RS 812.21
 [^2]: RS 817.0
 [^3]: RS 910.1
 [^4]: RS 916.40
-[^5]: RS 916.404.1
-[^6]: Nouvelle teneur selon l’annexe 3 ch. II 4 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
-[^7]: RS 431.031
-[^8]: RS 919.117.71
-[^9]: RS 916.408
-[^10]: Introduit par l’annexe 4 ch. II 3 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
-[^11]: RS 431.01
-[^12]: RS 235.1
-[^13]: [RO 2011 6093; 2015 4873 ch. III 2; 2016 1783, 3445; 2018 1093 annexe 3 ch. II 1; 2020 2107 annexe ch. 1. RO 2020 5871 art. 35 al. 1]. Voir actuellement l’O du 25 nov. 2020 sur la transformation numérique et l’informatique (RS 172.010.58).
-[^14]: RS 152.1
-[^15]: Nouvelle teneur selon l’annexe 4 ch. II 3 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
-[^16]: Les mod. peuvent être consultées au RO 2018 4353.
-[^17]: Le code ATCvet-Code (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) peut être consulté en anglais (version officielle) sur le site Internet du WHO Collaborating Centre for Drug Statistics Methodology à l’adresse suivante: www.whocc.no/ATCvet > ATCvet Index.
+[^5]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 350).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 350).
+[^7]: RS 812.212.1
+[^8]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 350).
+[^9]: RS 916.404.1
+[^10]: Nouvelle teneur selon l’annexe 3 ch. II 4 de l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux, en vigueur depuis le 1er janv. 2022 (RO 2021 751).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 350).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 350).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 350).
+[^14]: RS 431.031
+[^15]: RS 431.903
+[^16]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 350).
+[^17]: RS 919.117.71
+[^18]: RS 916.408
+[^19]: Introduit par l’annexe 4 ch. II 3 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
+[^20]: RS 811.117.3
+[^21]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 350).
+[^22]: RS 431.01
+[^23]: RS 235.1
+[^24]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 350).
+[^25]: [RO 2011 6093; 2015 4873 ch. III 2; 2016 1783, 3445; 2018 1093 annexe 3 ch. II 1; 2020 2107 annexe ch. 1. RO 2020 5871 art. 35 al. 1]. Voir actuellement l’O du 25 nov. 2020 sur la transformation numérique et l’informatique (RS 172.010.58).
+[^26]: RS 152.1
+[^27]: Nouvelle teneur selon l’annexe 4 ch. II 3 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
+[^28]: RS 812.212.27
+[^29]: Introduit par le ch. III 3 de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 349).
+[^30]: Les mod. peuvent être consultées au RO 2018 4353.
+[^31]: Le code ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) peut être consulté en anglais (version officielle) sur le site Internet du WHO Collaborating Centre for Drug Statistics Methodology à l’adresse suivante: www.whocc.no/ATCvet > ATCvet Index.
