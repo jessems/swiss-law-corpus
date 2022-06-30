@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I E/1/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann"
 lang: "de"
-version: "2018-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20E/1/1/versions/1946/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20E/1/1/versions/2337/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7257"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann
 
 (Kantonales Gleichstellungsgesetz)
 
-Vom 05.05.1996 (Stand 01.07.2018)
+Vom 05.05.1996 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1996)
 
@@ -51,7 +51,7 @@ Vom 05.05.1996 (Stand 01.07.2018)
 
 ###### Art. 6 Streitigkeiten über privatrechtliche Arbeitsverhältnisse
 
-<sup>1</sup> Schlichtungsbehörde für Streitigkeiten nach dem eidgenössischen Gleichstellungsgesetz ist die Kantonale Schlichtungsbehörde. \*
+<sup>1</sup> Die Schlichtungsbehörde schlichtet Streitigkeiten nach dem eidgenössischen Gleichstellungsgesetz. \*
 
 <sup>2</sup> … \*
 
@@ -69,7 +69,7 @@ Vom 05.05.1996 (Stand 01.07.2018)
 
 <sup>1</sup> Der Landrat erlässt die Ausführungsbestimmungen[^4].
 
-<sup>2</sup> Er regelt namentlich die Befugnisse der Gleichstellungskommission gegenüber der kantonalen Verwaltung, die allfällige Befristung der Tätigkeit der Gleichstellungskommission sowie die Entschädigung der Gleichstellungskommission und der Schlichtungsbehörde. \*
+<sup>2</sup> Er regelt insbesondere die Befugnisse der Gleichstellungskommission gegenüber der kantonalen Verwaltung, die allfällige Befristung der Tätigkeit der Gleichstellungskommission sowie die Entschädigung der Gleichstellungskommission. \*
 
 ###### Art. 9 Änderung bisherigen Rechts
 
@@ -99,6 +99,8 @@ SBE VI/3 248
 | 04.05.2014 | 01.09.2014 | Art. 6 Abs. 2 | aufgehoben | SBE 2014 36 |
 | 04.05.2014 | 01.09.2014 | Art. 8 Abs. 2 | geändert | SBE 2014 36 |
 | 07.05.2017 | 01.07.2018 | Art. 6 Abs. 1 | geändert | SBE 2017 16 |
+| 05.09.2021 | 01.07.2022 | Art. 6 Abs. 1 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 8 Abs. 2 | geändert | SBE 2022 10 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -110,14 +112,16 @@ SBE VI/3 248
 | Art. 6 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 21 |
 | Art. 6 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 36 |
 | Art. 6 Abs. 1 | 07.05.2017 | 01.07.2018 | geändert | SBE 2017 16 |
+| Art. 6 Abs. 1 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
 | Art. 6 Abs. 2 | 06.05.2001 | 01.01.2002 | geändert | SBE VIII/1 85 |
 | Art. 6 Abs. 2 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 36 |
 | Art. 7 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 21 |
 | Art. 8 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 36 |
+| Art. 8 Abs. 2 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
 | Art. 9 Abs. 1, a) | 06.05.2001 | 01.01.2002 | aufgehoben | SBE VIII/1 85 |
 
 [^1]: SR 151.1
-[^2]: Das Sekretariat ist der Staatskanzlei angegliedert (Regierungs- und Verwaltungsorganisationsverordnung, GS II A/3/3, Anhang I Ziff. 1 Bst. k)
+[^2]: Das Sekretariat ist dem Departement Bildung und Kultur angegliedert (Regierungs- und Verwaltungsorganisationsverordnung, GS II A/3/3, Anhang I Art. A1-3 Bst. r)
 [^3]: GS III G/1
 [^4]: GS I E/1/2
 [^5]: Die Änderung wurde im betreffenden Erlass eingefügt
