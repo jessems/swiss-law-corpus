@@ -4,16 +4,16 @@ sr: "811.112.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/541"
 title: "Ordonnance du DFI du 20 août 2007 concernant l'accréditation des filières de formations postgrades des professions médicales universitaires"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/541/20110701/fr/xml/fedlex-data-admin-ch-eli-cc-2007-541-20110701-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/541/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2007-541-20220701-fr-xml-6.xml"
 format: "akn"
 ---
 
 811.112.03
 
-Ordonnance du DFI<br>concernant l’accréditation des filières de formations postgrades des professions médicales universitaires
+Ordonnance du DFI <br>concernant l’accréditation des filières de formations postgrades des professions médicales universitaires
 
-du 20 août 2007 (Etat le 1<sup>er</sup> juillet 2011)
+du 20 août 2007 (État le 1<sup>er</sup> juillet 2022)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -42,6 +42,10 @@ Seront accréditées les filières de formation postgrade aboutissant à un titr
 
 <sup>3</sup> Les standards de qualité visés en annexe sont applicables.
 
+###### Art. 3a[^4] Disposition transitoire relative à la modification du 16 mai 2022
+
+Concernant les filières de formation postgrade accréditées avec succès au moment de l’entrée en vigueur de la présente modification du 16 mai 2022, les standards de qualité en vigueur en vertu de l’ancien droit[^5] s’appliquent pour la durée totale de validité de l’accréditation.
+
 ###### Art. 4 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> septembre 2007.
@@ -50,9 +54,11 @@ Annexe
 
 (art. 3, al. 3)
 
-# Standards de qualité pour l’accréditation des filières de formation postgrade en médecine humaine, en médecine dentaire, en chiropratique et en pharmacie[^4]
+# Standards de qualité pour l’accréditation des filières de formation postgrade en médecine humaine, en médecine dentaire, en chiropratique et en pharmacie[^6]
 
 [^1]: RS 811.112.0
 [^2]: Introduite par le ch. I de l’O du DFI du 1er juin 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2915).
 [^3]: RS 811.11
-[^4]: Ces standards ne sont publiés au RO. Consultation: Office fédéral de la santé publique, unité de direction politique de la santé, 3003 Berne. Téléchargement: www.bag.admin.ch.
+[^4]: Introduit par le ch. I de l’O du DFI du 16 mai 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 339).
+[^5]: Les standards de qualité sont disponibles à l’adresse suivante: www.ofsp.admin.ch > Professions de la santé > Accréditation (des professions de la santé) > Accréditation des filières de formation postgrade des professions médicales.
+[^6]: Les standards de qualité ne sont publiés ni dans le Recueil officiel (RO) ni dans le Recueil systématique (RS). Ils sont disponibles à l’adresse suivante: www.ofsp.admin.ch > Professions de la santé > Accréditation (des professions de la santé) > Accréditation des filières de formation postgrade des professions médicales.
