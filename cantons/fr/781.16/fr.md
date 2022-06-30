@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.16"
 title: "Beschluss über die Strassenverkehrsgebühren"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.16/versions/7431/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.16/versions/7492/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6091"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté fixant les émoluments en matière de circulation routière
 
-du 12.07.1991 (version entrée en vigueur le 01.01.2018)
+du 12.07.1991 (version entrée en vigueur le 01.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -67,7 +67,7 @@ Arrête:
 
 <sup>1</sup> Pour les examens particuliers suivants, un émolument fixé entre 50 et 400 francs est perçu, selon l'importance de la prestation:
 
-- a) examen de contrôle théorique et/ou pratique à la suite d'une décision de la Commission des mesures administratives en matière de circulation routière, à la suite de la suppression ou de l'adjonction de restrictions ou de conditions spéciales;
+- a) examen de contrôle théorique et/ou pratique à la suite d'une mesure de l'OCN, à la suite de la suppression ou de l'adjonction de restrictions ou de conditions spéciales;
 - b) examen pour le trafic interne d'entreprise;
 - c) examen de conduite d'un véhicule adapté à un handicap;
 - d) course de contrôle;
@@ -92,6 +92,15 @@ Arrête:
 - h) pour l'établissement d'un permis de conduire international ou le renouvellement de ce permis:
 - i) …
 - j) pour l'autorisation de passer le permis dans un autre canton:
+
+###### Art. 4a Frais de procédure
+
+<sup>1</sup> Lorsqu'une mesure est prononcée, l'autorité compétente met à la charge de la personne concernée les frais de procédure comprenant:
+
+- a) un émolument de 50 à 500 francs;
+- b) les débours, comprenant notamment les honoraires des experts, les indemnités versées aux témoins et les autres frais occasionnés par l'instruction.
+
+<sup>2</sup> Lorsque la procédure se termine par un rappel à la prudence, l'émolument est de 30 à 70 francs, débours compris.
 
 ###### Art. 5 Moniteurs et écoles de conduite, organisateurs de cours de perfectionnement, animateurs de cours et apprentis conducteurs de camions
 
@@ -291,6 +300,9 @@ BL/AGS 1991 f 335 / d 341
 | 22.08.2017 | Art. 7 | modifié | 01.01.2018 | 2017_069 |
 | 22.08.2017 | Art. 9 | modifié | 01.01.2018 | 2017_069 |
 | 22.08.2017 | Art. 12 | modifié | 01.01.2018 | 2017_069 |
+| 03.05.2022 | Art. 3 al. 1 | modifié | 01.07.2022 | 2022_049 |
+| 03.05.2022 | Art. 3 al. 1, a) | modifié | 01.07.2022 | 2022_049 |
+| 03.05.2022 | Art. 4a | introduit | 01.07.2022 | 2022_049 |
 
 # Tableau des modifications – Par article
 
@@ -309,12 +321,15 @@ BL/AGS 1991 f 335 / d 341
 | Art. 3 | modifié | 22.04.1997 | 01.05.1997 | BL/AGS 1997 f 187 / d 190 |
 | Art. 3 | modifié | 24.08.1999 | 01.02.2000 | BL/AGS 1999 f 267 / d 271 |
 | Art. 3 | modifié | 10.02.2003 | 01.04.2003 | 2003_038 |
+| Art. 3 al. 1 | modifié | 03.05.2022 | 01.07.2022 | 2022_049 |
+| Art. 3 al. 1, a) | modifié | 03.05.2022 | 01.07.2022 | 2022_049 |
 | Art. 4 | modifié | 10.01.1994 | 01.02.1994 | BL/AGS 1994 f 39 / f 40 |
 | Art. 4 | modifié | 22.04.1997 | 01.05.1997 | BL/AGS 1997 f 187 / d 190 |
 | Art. 4 | modifié | 24.08.1999 | 01.02.2000 | BL/AGS 1999 f 267 / d 271 |
 | Art. 4 | modifié | 10.02.2003 | 01.04.2003 | 2003_038 |
 | Art. 4 | modifié | 06.11.2007 | 01.01.2008 | 2007_103 |
 | Art. 4 | modifié | 22.08.2017 | 01.01.2018 | 2017_069 |
+| Art. 4a | introduit | 03.05.2022 | 01.07.2022 | 2022_049 |
 | Art. 5 | modifié | 22.04.1997 | 01.05.1997 | BL/AGS 1997 f 187 / d 190 |
 | Art. 5 | modifié | 24.08.1999 | 01.02.2000 | BL/AGS 1999 f 267 / d 271 |
 | Art. 5 | modifié | 06.12.2005 | 01.01.2006 | 2005_128 |

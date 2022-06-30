@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.16"
 title: "Beschluss über die Strassenverkehrsgebühren"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.16/versions/7431/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.16/versions/7492/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6091"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Strassenverkehrsgebühren
 
-vom 12.07.1991 (Fassung in Kraft getreten am 01.01.2018)
+vom 12.07.1991 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -65,9 +65,9 @@ beschliesst:
 
 ###### Art. 3 Führerausweis – Besondere Prüfungen
 
-<sup>1</sup> Für die folgenden besonderen Examen wird, je nach Arbeitsaufwand, eine Gebühr zwischen 50 und 400 Franken erhoben:
+<sup>1</sup> Für die folgenden besonderen Prüfungen wird, je nach Arbeitsaufwand, eine Gebühr zwischen 50 und 400 Franken erhoben:
 
-- a) theoretische und/oder praktische Führerprüfung nach einem Entscheid der Kommission für Administrativmassnahmen im Strassenverkehr oder nach der Aufhebung oder Beifügung von Beschränkungen oder Auflagen;
+- a) theoretische und/oder praktische Führerprüfung nach einem Entscheid des ASS oder nach der Aufhebung oder Auferlegung von Beschränkungen oder Auflagen;
 - b) Prüfung für das Fahren auf dem Betriebsgelände;
 - c) Prüfung für das Führen eines Fahrzeuges, das für Behinderte eingerichtet wurde;
 - d) Kontrollfahrten;
@@ -92,6 +92,15 @@ beschliesst:
 - h) für das Ausstellen oder die Erneuerung eines ausländischen Führerausweises:
 - i) …
 - j) für die Bewilligung, den Führerausweis in einem anderen Kanton zu Erlangen:
+
+###### Art. 4a Verfahrenskosten
+
+<sup>1</sup> Die zuständige Behörde auferlegt der Person, gegen die eine Massnahme ausgesprochen wird, die Verfahrenskosten, bestehend aus:
+
+- a) einer Gebühr von 50 bis 500 Franken;
+- b) den Auslagen, die sich insbesondere aus den Expertenhonoraren, den Zeugenentschädigungen und allen übrigen durch die Instruktion verursachten Kosten zusammensetzen.
+
+<sup>2</sup> Endet das Verfahren mit einer Ermahnung zur Vorsicht, so beträgt die Gebühr, einschliesslich der Auslagen, 30 bis 70 Franken.
 
 ###### Art. 5 Fahrlehrer und Fahrschulen, Organisatoren von Weiterbildungskursen, Kursmoderatoren und Lastwagenführer-Lehrlinge
 
@@ -291,6 +300,9 @@ BL/AGS 1991 f 335 / d 341
 | 22.08.2017 | Art. 7 | geändert | 01.01.2018 | 2017_069 |
 | 22.08.2017 | Art. 9 | geändert | 01.01.2018 | 2017_069 |
 | 22.08.2017 | Art. 12 | geändert | 01.01.2018 | 2017_069 |
+| 03.05.2022 | Art. 3 Abs. 1 | geändert | 01.07.2022 | 2022_049 |
+| 03.05.2022 | Art. 3 Abs. 1, a) | geändert | 01.07.2022 | 2022_049 |
+| 03.05.2022 | Art. 4a | eingefügt | 01.07.2022 | 2022_049 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -309,12 +321,15 @@ BL/AGS 1991 f 335 / d 341
 | Art. 3 | geändert | 22.04.1997 | 01.05.1997 | BL/AGS 1997 f 187 / d 190 |
 | Art. 3 | geändert | 24.08.1999 | 01.02.2000 | BL/AGS 1999 f 267 / d 271 |
 | Art. 3 | geändert | 10.02.2003 | 01.04.2003 | 2003_038 |
+| Art. 3 Abs. 1 | geändert | 03.05.2022 | 01.07.2022 | 2022_049 |
+| Art. 3 Abs. 1, a) | geändert | 03.05.2022 | 01.07.2022 | 2022_049 |
 | Art. 4 | geändert | 10.01.1994 | 01.02.1994 | BL/AGS 1994 f 39 / f 40 |
 | Art. 4 | geändert | 22.04.1997 | 01.05.1997 | BL/AGS 1997 f 187 / d 190 |
 | Art. 4 | geändert | 24.08.1999 | 01.02.2000 | BL/AGS 1999 f 267 / d 271 |
 | Art. 4 | geändert | 10.02.2003 | 01.04.2003 | 2003_038 |
 | Art. 4 | geändert | 06.11.2007 | 01.01.2008 | 2007_103 |
 | Art. 4 | geändert | 22.08.2017 | 01.01.2018 | 2017_069 |
+| Art. 4a | eingefügt | 03.05.2022 | 01.07.2022 | 2022_049 |
 | Art. 5 | geändert | 22.04.1997 | 01.05.1997 | BL/AGS 1997 f 187 / d 190 |
 | Art. 5 | geändert | 24.08.1999 | 01.02.2000 | BL/AGS 1999 f 267 / d 271 |
 | Art. 5 | geändert | 06.12.2005 | 01.01.2006 | 2005_128 |
