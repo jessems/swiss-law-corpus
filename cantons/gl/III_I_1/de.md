@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III I/1"
 title: "Anwaltsgesetz des Kantons Glarus"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20I/1/versions/699/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20I/1/versions/2287/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6828"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ III I/1
 
 Anwaltsgesetz des Kantons Glarus
 
-Vom 05.05.2002 (Stand 01.01.2011)
+Vom 05.05.2002 (Stand 01.07.2022)
 
 Die Landsgemeinde,
 
@@ -74,7 +74,7 @@ beschliesst:
 - g. führt die Eignungsprüfung oder das Gespräch zur Prüfung der beruflichen Fähigkeiten durch (Art. 30 BGFA);
 - h. entbindet Anwältinnen und Anwälte vom Berufsgeheimnis;
 - i. entscheidet darüber, ob eine Bewerberin oder ein Bewerber zur Anwaltsprüfung zugelassen wird;
-- k. legt den Tarif für die Entschädigungen im Rahmen der amtlichen Pflichtverteidigungen und unentgeltlichen Rechtspflege (Art. 12 BGFA) fest, welcher der Genehmigung durch den Landrat unterliegt.
+- k. \* …
 
 ###### Art. 8 Kompetenzdelegation
 
@@ -230,6 +230,7 @@ SBE VIII/4 227
 | 01.05.2005 | 01.05.2005 | Art. 6 Abs. 4 | eingefügt | SBE IX/4 216 |
 | 02.05.2010 | 01.01.2011 | Art. 3 Abs. 1 | geändert | SBE XI/6 404 |
 | 02.05.2010 | 01.01.2011 | Art. 18 | aufgehoben | SBE XI/6 421 |
+| 05.09.2021 | 01.07.2022 | Art. 7 Abs. 1, k. | aufgehoben | SBE 2022 10 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -241,6 +242,7 @@ SBE VIII/4 227
 | Art. 6 Abs. 4 | 01.05.2005 | 01.05.2005 | eingefügt | SBE IX/4 216 |
 | Art. 7 Abs. 1, e. | 02.05.2004 | 02.05.2004 | geändert | SBE IX/2 101 |
 | Art. 7 Abs. 1, f. | 02.05.2004 | 02.05.2004 | geändert | SBE IX/2 101 |
+| Art. 7 Abs. 1, k. | 05.09.2021 | 01.07.2022 | aufgehoben | SBE 2022 10 |
 | Art. 8 Abs. 1 | 02.05.2004 | 02.05.2004 | geändert | SBE IX/2 101 |
 | Art. 11 Abs. 2 | 02.05.2004 | 02.05.2004 | geändert | SBE IX/2 101 |
 | Art. 18 | 02.05.2010 | 01.01.2011 | aufgehoben | SBE XI/6 421 |
