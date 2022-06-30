@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Verordnung vom 18. August 2004 über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV)"
 short: "TAMV"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2004-592-20220601-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2004-592-20220701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über die Tierarzneimittel
 
 (Tierarzneimittelverordnung, TAMV)
 
-vom 18. August 2004 (Stand am 1. Juni 2022)
+vom 18. August 2004 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 5 Absatz 2 Buchstabe b, 42 Absatz 3, 42*a*, 44 und 82 Absatz 2 des Heilmittelgesetzes vom 15. Dezember 2000[^1] (HMG) <br>sowie auf Artikel 20 des Lebensmittelgesetzes vom 20. Juni 2014[^2],[^3]
+gestützt auf die Artikel 5 Absatz 2 Buchstabe b, 20 Absatz 2 Buchstabe b, <br>42 Absatz 3, 42*a*, 44 und 82 Absatz 2 des Heilmittelgesetzes <br>vom 15. Dezember 2000[^1] (HMG)<br>sowie auf die Artikel 10 Absatz 3 und 20 Absatz 1 des Lebensmittelgesetzes <br>vom 20. Juni 2014[^2],[^3]
 
 verordnet:
 
@@ -52,17 +52,21 @@ Diese Verordnung regelt:
 
 Im Sinne dieser Verordnung gelten als:
 
-- a.[^5] *Nutztiere:*Tiere von Arten, die nach der Lebensmittelgesetzgebung zur Lebensmittelgewinnung verwendet werden dürfen, sowie Bienen;
+- a.[^5] *Nutztiere:* Tiere von Arten, die nach der Lebensmittelgesetzgebung zur Lebensmittelgewinnung oder nach der Tierseuchengesetzgebung zur Futtermittelproduktion verwendet werden dürfen, sowie Bienen;
 - b.[^6]
-  *Heimtiere*:
-  - 1. Tiere von Arten, die nicht für die Lebensmittelproduktion zugelassen sind,
-  - 2. Tiere der folgenden Arten, wenn sie nicht der Lebensmittelgewinnung dienen werden, sondern aus Interesse am Tier oder als Gefährte im Haushalt gehalten werden oder für eine solche Haltung vorgesehen sind: Equiden, Hausgeflügel, Hauskaninchen, in Gehegen gehaltenes Wild, Frösche, Zuchtreptilien, Fische, Krebstiere, Weichtiere und Stachelhäuter;
+  *Heimtiere:*
+  - 1. Tiere von Arten, die nicht für die Lebensmittelgewinnung oder Futtermittelproduktion zugelassen sind,
+  - 2. Tiere der folgenden Arten, wenn sie nicht der Lebensmittelgewinnung oder Futtermittelproduktion dienen, sondern aus Interesse am Tier oder als Gefährte im Haushalt gehalten werden oder für eine solche Haltung vorgesehen sind: Equiden, Hausgeflügel, Hauskaninchen, in Gehegen gehaltenes Wild, Frösche, Zuchtreptilien, Fische, Krebstiere, Weichtiere, Stachelhäuter und Insekten ausser Bienen;
 - c.[^7] …
 - d.[^8]
-  *orale Gruppentherapie:* Behandlung einer Tiergruppe mit einer Arzneimittel-Vormischung über das Futter oder mit einem Fütterungsarzneimittel. Als Richtwert für eine Gruppe gilt:
-  - 1. bei Kälbern: mindestens 10 Tiere,
-  - 2. bei Schweinen: mindestens 20 Tiere,
-  - 3. bei Hühnern: mindestens 50 Tiere;
+  *orale Gruppentherapie:*Behandlung einer Tiergruppe mit einer Arzneimittel-Vormischung über das Futter oder mit einem Fütterungsarzneimittel, wobei als Tiergruppe die folgende Anzahl Tiere gilt:
+  - 1. Schweine: ab 20 Tieren,
+  - 2. Klauentiere ohne Schweine: ab 10 Tieren,
+  - 3. Geflügel: ab 50 Tieren,
+  - 4. Kaninchen: ab 50 Tieren,
+  - 5. Fische: ab 10 Tieren,
+  - 6. Bienen: ab 10 Völkern,
+  - 7. andere: ab 10 Tieren;
 - e.[^9] *Prophylaxe:* Behandlung eines Tieres oder einer Tiergruppe, bevor klinische Anzeichen einer Krankheit auftreten, mit der Absicht, das Auftreten dieser Krankheit zu verhindern.
 
 <sup>2</sup> Im Weiteren richten sich die Begriffe nach Artikel 2 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^10] (AMBV).
@@ -73,7 +77,7 @@ Im Sinne dieser Verordnung gelten als:
 
 ###### Art. 4 Zusätzliche Etikette
 
-Wer Arzneimittel abgibt, über die Buch (Art. 26) geführt werden muss, hat bei der Abgabe auf jeder Einzelpackung des Tierarzneimittels neben der Originaletikette eine zusätzliche Etikette mit mindestens folgenden Angaben anzubringen:
+Wer Arzneimittel abgibt, über die nach Artikel 26 Buchstaben a–e Buch geführt werden muss, hat bei der Abgabe auf jeder Einzelpackung des Arzneimittels neben der Originaletikette eine zusätzliche Etikette mit mindestens folgenden Angaben anzubringen:[^11]
 
 - a. Name und Adresse der abgebenden Person, Praxis oder Apotheke;
 - b. Abgabedatum;
@@ -83,7 +87,7 @@ Wer Arzneimittel abgibt, über die Buch (Art. 26) geführt werden muss, hat bei 
 
 <sup>1</sup>
 
-Die Tierärztin oder der Tierarzt hat zu jedem verschriebenen oder abgegebenen Tierarzneimittel nach Artikel 26 eine Anwendungsanweisung zu formulieren. Diese umfasst:
+Wer Arzneimittel abgibt, über die nach Artikel 26 Buchstaben a–e Buch geführt werden muss, hat bei der Abgabe eine Anwendungsanweisung zu formulieren. Diese umfasst:[^12]
 
 - a. die Bezeichnung des zu behandelnden Tiers oder der zu behandelnden Tiergruppe;
 - b. die Indikation;
@@ -98,14 +102,22 @@ Die Tierärztin oder der Tierarzt hat zu jedem verschriebenen oder abgegebenen T
 
 ###### Art. 6 Umwidmung zugelassener Arzneimittel
 
-<sup>1</sup> Ist für die Behandlung einer Krankheit kein Tierarzneimittel zugelassen, so ist die Tierärztin oder der Tierarzt befugt, ein Tierarzneimittel, das für die gleiche Zieltierart, jedoch für eine andere Indikation zugelassen ist, in gleicher Dosierung zu verschreiben, abzugeben oder anzuwenden wie für die zugelassene Indikation.[^11]
+<sup>1</sup>
+
+Die Tierärztin oder der Tierarzt darf ein Tierarzneimittel, das für die gleiche Zieltierart, jedoch für eine andere Indikation zugelassen ist, in gleicher Dosierung verschreiben, abgeben oder anwenden wie für die zugelassene Indikation (Umwidmung), wenn:
+
+- a. für die Behandlung einer Krankheit kein Tierarzneimittel zugelassen und verfügbar ist;
+- b. die Anwendung des zugelassenen Tierarzneimittels im Einzelfall aufgrund seiner Zusammensetzung oder seiner Darreichungsform (Galenik) nicht möglich ist; oder
+- c. Bedenken bestehen bezüglich der Entwicklung von Resistenzen.[^13]
 
 <sup>2</sup>
 
 Ist auch kein solches Tierarzneimittel verfügbar, so darf sie oder er in der folgenden Reihenfolge verschreiben, abgeben oder anwenden:
 
-- a. ein vom Schweizerischen Heilmittelinstitut (Institut) für eine andere Zieltierart zugelassenes Tierarzneimittel;
-- b. ein vom Institut zugelassenes Humanarzneimittel.[^12]
+- a. ein vom Schweizerischen Heilmittelinstitut (Swissmedic[^14]) für eine andere Zieltierart zugelassenes Tierarzneimittel;
+- b. ein von Swissmedic zugelassenes Humanarzneimittel.[^15]
+
+<sup>2bis</sup> Ist eine Umwidmung nach Absatz 1 im Einzelfall aufgrund der Galenik nicht möglich oder bestehen Bedenken bezüglich der Entwicklung von Resistenzen, so darf das nächste Arzneimittel gemäss der Reihenfolge nach Absatz 2 verschrieben, abgegeben oder angewendet werden.[^16]
 
 <sup>3</sup> Zugelassene homöopathische, anthroposophische und phytotherapeutische Arzneimittel dürfen auch umgewidmet werden, wenn für die zu behandelnde Indikation oder Zieltierart ein Arzneimittel zugelassen ist.
 
@@ -113,64 +125,169 @@ Ist auch kein solches Tierarzneimittel verfügbar, so darf sie oder er in der fo
 
 <sup>5</sup> Artikel 12 bleibt vorbehalten.
 
-<sup>6</sup> Das Eidgenössische Departement des Innern (EDI) kann aus Gründen der Arzneimittel- oder Lebensmittelsicherheit vereinfacht zugelassene Arzneimittel oder einzelne Wirkstoffe von einer Umwidmung ausschliessen.[^13]
+<sup>6</sup> Das Eidgenössische Departement des Innern (EDI) kann aus Gründen der Arzneimittel- oder Lebensmittelsicherheit vereinfacht zugelassene Arzneimittel oder einzelne Wirkstoffe von einer Umwidmung ausschliessen.[^17]
 
-###### Art. 7 Einfuhr von Tierarzneimitteln durch Medizinalpersonen
+###### Art. 7[^18] Einfuhr von Arzneimitteln mit Zulassung in einem Land mit vergleichbarer Arzneimittelkontrolle
 
 <sup>1</sup>
 
-Eine Medizinalperson darf verwendungsfertige Arzneimittel für Tiere, die in der Schweiz nicht zugelassen sind, nur mit Bewilligung des Instituts einführen. Die Bewilligung umfasst höchstens die Menge eines Jahresbedarfs für die Versorgung der eigenen Kundschaft und wird nur erteilt, sofern:
+Tierärztinnen und Tierärzte, die über eine Bewilligung des zuständigen Kantons zur Abgabe von Arzneimitteln verfügen, dürfen verwendungsfertige Nutztierarzneimittel und Heimtierarzneimittel mit einer Zulassung in einem Land mit vergleichbarer Nutztier- beziehungsweise Heimtierarzneimittelkontrolle höchstens in der Menge eines Jahresbedarfs für die Versorgung der Tiere der eigenen Kundschaft einführen, wenn:
 
-- a. kein alternativ einsetzbares oder medizinisch gleichwertiges Arzneimittel zugelassen und verfügbar ist;
-- b. das Arzneimittel von einem Staat mit einem vom Institut als gleichwertig anerkannten Zulassungssystem zugelassen ist;
-- c. diese Zulassung sich auf die entsprechende Indikation bezieht; und
-- d. das Institut keine begründeten wesentlichen Bedenken hinsichtlich der Sicherheit des Arzneimittels sowie, bei Arzneimitteln für Nutztiere, hinsichtlich der Lebensmittelsicherheit hat.[^14]
+- a. in der Schweiz kein alternativ einsetzbares Tierarzneimittel zugelassen und verfügbar ist; und
+- b. die Zulassung sich auf die entsprechende Zieltierart und Indikation bezieht.
 
-<sup>2</sup> Für die Behandlung eines bestimmten Heimtiers oder einer bestimmten Heimtiergruppe darf eine Medizinalperson, die über eine Detailhandelsbewilligung des zuständigen Kantons verfügt, ohne Bewilligung Arzneimittel in kleinen Mengen einführen, die in einem Land mit vergleichbarer Arzneimittelkontrolle zugelassen sind, sofern in der Schweiz kein alternativ einsetzbares Arzneimittel zugelassen ist. Die einführende Medizinalperson führt darüber Buch.
+<sup>2</sup>
 
-<sup>3</sup> Die Einfuhr immunologischer Arzneimittel mit Ausnahme der Allergene bedarf einer Bewilligung des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (BLV).[^15]
+Sie melden dem Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) vor der Einfuhr der Tierarzneimittel Folgendes:
 
-<sup>4</sup> Die Einfuhr nicht zugelassener Arzneimittel, die gentechnisch veränderte Organismen enthalten, ist verboten.
+- a. Name und Kontaktangaben der Tierarztpraxis oder -klinik sowie Name der bestellenden Person;
+- b. Bezeichnung, Packungsgrösse und Hauptindikation des Tierarzneimittels;
+- c. Menge des eingeführten Tierarzneimittels;
+- d. Land, in dem das Tierarzneimittel zugelassen ist, sowie entsprechende Zulassungsnummer;
+- e. Begründung für die Einfuhr;
+- f. schweizerische Zulassungsnummer bei Nichtverfügbarkeit des Tierarzneimittels in der Schweiz;
+- g. Zieltierart: Heimtier oder Nutztier.
 
-<sup>5</sup> Eine Medizinalperson, die gestützt auf staatsvertragliche Regelungen in der Schweiz tätig ist, darf Arzneimittel nur im Rahmen dieser Verordnung anwenden oder abgeben. Soweit sie staatsvertraglich[^16] dazu befugt ist, darf sie nur Arzneimittel, die in ihrem Herkunftsland oder in der Schweiz zugelassen sind, und nur im Rahmen eines Bestandesbesuchs (Art. 10 Abs. 1) anwenden oder abgeben.
+<sup>3</sup> Wird ein betäubungsmittelhaltiges Tierarzneimittel eingeführt, so ist der Meldung die Einfuhrbewilligung nach der Betäubungsmittelgesetzgebung beizulegen.
 
-###### Art. 8 Abgabeeinschränkungen
+<sup>4</sup>
+
+In Abweichung von den Absätzen 1 und 2 benötigen Tierärztinnen und Tierärzte für die Einfuhr der folgenden Arzneimittel mit einer Zulassung in einem Land mit vergleichbarer Nutztier- beziehungsweise Heimtierarzneimittelkontrolle eine Bewilligung des BLV:
+
+- a. Tierarzneimittel, die Wirkstoffe nach Anhang 5 enthalten;
+- b. Tierarzneimittel, die antimikrobielle Wirkstoffe enthalten, die in der Schweiz nicht in zugelassenen Tierarzneimitteln enthalten sind;
+- c. immunologische Tierarzneimittel, mit Ausnahme der Allergene;
+- d. Arzneimittel für Bienen.
+
+<sup>5</sup>
+
+Die Bewilligung wird erteilt, wenn:
+
+- a. in der Schweiz kein alternativ einsetzbares Tierarzneimittel zugelassen und verfügbar ist;
+- b. die Zulassung sich auf die entsprechende Zieltierart und Indikation bezieht;
+- c. eine besondere medizinische Notwendigkeit vorliegt; und
+- d. keine wesentlichen Bedenken hinsichtlich der Sicherheit für Mensch, Tier und Umwelt sowie, bei Tierarzneimitteln für Nutztiere, hinsichtlich der Lebensmittelsicherheit bestehen.
+
+###### Art. 7a[^19] Einfuhr von Arzneimitteln mit Zulassung in einem Land ohne vergleichbare Arzneimittelkontrolle
+
+<sup>1</sup> Tierärztinnen und Tierärzte benötigen für die Einfuhr von verwendungsfertigen Nutztierarzneimitteln und Heimtierarzneimitteln mit einer Zulassung in einem Land ohne vergleichbare Nutztier- beziehungsweise Heimtierarzneimittelkontrolle eine Bewilligung des BLV.
+
+<sup>2</sup>
+
+Die Bewilligung wird erteilt, wenn:
+
+- a. in der Schweiz kein alternativ einsetzbares Tierarzneimittel zugelassen und verfügbar ist;
+- b. kein Tierarzneimittel nach Artikel 7 eingeführt werden kann;
+- c. die Zulassung sich auf die entsprechende Zieltierart und Indikation bezieht;
+- d. eine besondere medizinische Notwendigkeit vorliegt; und
+- e. keine wesentlichen Bedenken hinsichtlich der Sicherheit für Mensch, Tier und Umwelt sowie, bei Tierarzneimitteln für Nutztiere, hinsichtlich der Lebensmittelsicherheit bestehen.
+
+<sup>3</sup> Die Einfuhr von Nutztierarzneimitteln und Heimtierarzneimitteln mit einer Zulassung in einem Land ohne vergleichbare Nutztier- beziehungsweise Heimtierarzneimittelkontrolle, die Wirkstoffe nach Anhang 5 enthalten, ist verboten.
+
+###### Art. 7b[^20] Umwidmung eingeführter Arzneimittel
+
+<sup>1</sup> Tierärztinnen und Tierärzte benötigen für die Einfuhr von Arzneimitteln zur Umwidmung eine Bewilligung des BLV.
+
+<sup>2</sup>
+
+Die Bewilligung wird erteilt, wenn:
+
+- a. die Voraussetzungen nach Artikel 7*a* Absatz 2 Buchstaben a, b, d und e erfüllt sind;
+- b. die Umwidmung eines in der Schweiz zugelassenen Arzneimittels nicht möglich ist; und
+- c. sinngemäss die Anforderungen an die Umwidmung nach Artikel 6 und, bei Arzneimitteln für Nutztiere, nach Artikel 12 eingehalten werden.
+
+###### Art. 7c[^21] Einfuhr und Abgabe von Arzneimitteln durch Tierärztinnen und Tierärzte aus dem Ausland
+
+<sup>1</sup> Tierärztinnen und Tierärzte aus dem Ausland, die gestützt auf staatsvertragliche Regelungen<sup>[^22]</sup> in der Schweiz tätig sind, dürfen, soweit sie staatsvertraglich dazu befugt sind, im Rahmen dieser Verordnung neben Arzneimitteln, die in der Schweiz zugelassen sind, auch Arzneimittel, die in ihrem Herkunftsland zugelassen sind, anwenden oder abgeben. Die Einfuhr dieser Arzneimittel richtet sich nach Artikel 20 AMBV[^23].
+
+<sup>2</sup> Im Rahmen einer TAM-Vereinbarung dürfen in der Schweiz zugelassene Arzneimittel auf Vorrat abgegeben werden.
+
+<sup>3</sup> Im Herkunftsland zugelassene Arzneimittel dürfen nur auf Vorrat abgegeben werden, wenn sie mit einer Meldung oder einer Bewilligung nach den Artikeln 7‒7*b* eingeführt werden.
+
+###### Art. 7d[^24] Verbot der Einfuhr von Arzneimitteln
+
+Die Einfuhr nicht zugelassener Arzneimittel, die gentechnisch veränderte Organismen enthalten, ist verboten.
+
+###### Art. 7e[^25] Meldungen und Bewilligungen zur Einfuhr von Arzneimitteln
+
+<sup>1</sup> Das BLV stellt für die Meldung der Einfuhr von Arzneimitteln und für die Bewilligungsgesuche für die Einfuhr von Arzneimitteln eine elektronische Formularvorlage zur Verfügung.
+
+<sup>2</sup> Die Daten zur Tierarztpraxis oder -klinik werden mit den Daten aus dem Informationssystem Antibiotika in der Veterinärmedizin (IS ABV) nach der Verordnung vom 31. Oktober 2018<sup>[^26]</sup> über das Informationssystem Antibiotika in der Veterinärmedizin (ISABV-V) elektronisch abgeglichen.
+
+<sup>3</sup> Die Meldungen und Bewilligungen werden im Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN) nach der Verordnung vom 27. April 2022[^27] über Informationssysteme des BLV für die Lebensmittelkette erfasst.
+
+<sup>4</sup> Das BLV stellt der Swissmedic und dem Bundesamt für Zoll und Grenzsicherheit (BAZG) die zur Erfüllung ihrer Aufgaben notwendigen Daten der Meldungen und Bewilligungen zur Verfügung.
+
+<sup>5</sup> Stellen das BAZG an der Grenze oder die Kantone im Rahmen der Kontrollen im Inland fest, dass Arzneimittel ohne Meldung oder ohne Bewilligung des BLV eingeführt wurden, so informieren sie die Swissmedic.
+
+###### Art. 8 Anwendungs- und Abgabeeinschränkungen[^28]
 
 <sup>1</sup> Für Impfungen, die durch ein tierärztliches Zeugnis zu bestätigen sind, dürfen Impfstoffe ausschliesslich in Anwesenheit der Tierärztin oder des Tierarztes angewendet werden.
 
-<sup>2</sup> Tierarzneimittel zur Schmerzausschaltung bei der Enthornung oder der Kastration dürfen nur an Tierhalterinnen und Tierhalter abgegeben werden, die einen Sachkundenachweis nach Artikel 32 Absatz 2 der Tierschutzverordnung vom 23. April 2008[^17] erbringen.[^18]
+<sup>2</sup> Tierarzneimittel zur Schmerzausschaltung bei der Enthornung oder der Kastration dürfen nur an Tierhalterinnen und Tierhalter abgegeben werden, die einen Sachkundenachweis nach Artikel 32 Absatz 2 der Tierschutzverordnung vom 23. April 2008[^29] erbringen.[^30]
 
-<sup>3</sup> Arzneimittel, die als Betäubungsmittel gelten, dürfen nicht für Nutztiere abgegeben werden.[^19] Vorbehalten bleiben Tierarzneimittel, die vom Institut spezifisch für die unter Absatz 2 erwähnten Indikationen zugelassen sind.
+<sup>3</sup> Arzneimittel, die als Betäubungsmittel gelten, dürfen nicht für Nutztiere abgegeben werden. Ausgenommen davon ist die Abgabe für eine unmittelbar vorgesehene Distanzimmobilisation von in Gehegen gehaltenem und freilebendem Wild.[^31]
+
+<sup>4</sup> Antibiotika dürfen nicht routinemässig verschrieben, abgegeben oder angewendet werden, um mangelhafte Hygiene, unzulängliche Haltungsbedingungen oder Pflege oder unzureichende Betriebsführung auszugleichen.[^32]
+
+###### Art. 8a[^33] Unterkonfektionierung
+
+<sup>1</sup> Arzneimittel, die nur in Packungen zugelassen sind, die für eine bestimmte Behandlung zu gross sind, dürfen von der Tierärztin oder vom Tierarzt in kleinere Einheiten aufgeteilt und unmittelbar abgegeben werden, wenn die Stabilität des Arzneimittels dies zulässt.
+
+<sup>2</sup>
+
+Auf den abgegebenen Einheiten ist eine Etikette mit folgenden Angaben anzubringen:
+
+- a. Bezeichnung des Arzneimittels, gefolgt von der Dosisstärke;
+- b. Bezeichnung des zu behandelnden Tiers oder der zu behandelnden Tiergruppe;
+- c. Applikationsweg;
+- d. Verfalldatum der Teilpackung nach der ersten Entnahme;
+- e. Chargennummer;
+- f. Lagerungsvorschriften;
+- g. Hinweise für die Sicherheit oder den Gesundheitsschutz einschliesslich besonderer Vorsichtsmassnahmen bei der Verwendung und anderer Warnungen.
+
+<sup>3</sup>
+
+Bei buchführungspflichtigen Arzneimitteln sind auf der Etikette zusätzlich folgende Angaben anzubringen:
+
+- a. Name und Adresse der abgebenden Person, Praxis oder Apotheke;
+- b. Abgabedatum;
+- c. Name der Tierhalterin oder des Tierhalters;
+- d. Indikation;
+- e. Dosierung und Dauer der Anwendung;
+- f. Absetzfristen.
+
+<sup>4</sup> Bei Arzneimitteln mit einer schriftlichen Anwendungsanweisung kann auf die dort angebrachten Angaben verzichtet werden.
 
 ###### Art. 9 Abgabe von Arzneimitteln in Zoo- und Imkerfachgeschäften
 
-<sup>1</sup> Wer in einem Zoofachgeschäft lebende Tiere halten und verkaufen darf, darf gestützt auf eine kantonale Bewilligung nach Artikel 30 des Heilmittelgesetzes vom 15. Dezember 2000[^20] Arzneimittel für Zierfische, Sing- und Ziervögel, Brieftauben, Reptilien, Amphibien und Kleinsäuger abgeben, wenn sie oder er eine vom BLV[^21] genehmigte Ausbildung absolviert hat.[^22]
+<sup>1</sup> Wer in einem Zoofachgeschäft lebende Tiere halten und verkaufen darf, darf gestützt auf eine kantonale Bewilligung nach Artikel 30 des Heilmittelgesetzes vom 15. Dezember 2000[^34] Arzneimittel für Zierfische, Sing- und Ziervögel, Brieftauben, Reptilien, Amphibien und Kleinsäuger abgeben, wenn sie oder er eine vom BLV[^35] genehmigte Ausbildung absolviert hat.[^36]
 
 <sup>2</sup> Wer Imkerinnen und Imkern Arzneimittel für Bienen abgeben will, benötigt eine kantonale Detailhandelsbewilligung. Diese kann erteilt werden, wenn die Gesuchstellerin oder der Gesuchsteller einen vom BLV genehmigten Kurs absolviert hat und sich regelmässig weiterbildet. Die Bewilligung berechtigt die Inhaberin oder den Inhaber auch, ohne Rezept Arzneimittel zur Parasitenbekämpfung bei Bienen an Imkerinnen und Imker zu versenden.
 
 <sup>3</sup> Abgabeberechtigt sind auch die kantonalen Bieneninspektorate.
 
-<sup>4</sup> Das Institut legt die Arzneimittel fest, die abgegeben werden dürfen. …[^23]
+<sup>4</sup> Swissmedic legt die Arzneimittel fest, die abgegeben werden dürfen. …[^37]
 
 ## 2. Abschnitt: Verschreibung und Abgabe von Tierarzneimitteln für Nutztiere
 
 ###### Art. 10 Beurteilung des Gesundheitszustandes, TAM-Vereinbarung
 
-<sup>1</sup> Tierärztinnen und Tierärzte müssen vor der Verschreibung oder der Abgabe eines Tierarzneimittels, über das Buch geführt werden muss (Art. 26), den Gesundheitszustand des zu behandelnden Nutztieres oder der zu behandelnden Nutztiergruppe persönlich beurteilen (Bestandesbesuch).
+<sup>1</sup> Tierärztinnen und Tierärzte müssen vor der Verschreibung oder der Abgabe eines Arzneimittels, über das nach Artikel 26 Buchstaben a–e Buch geführt werden muss, den Gesundheitszustand des zu behandelnden Nutztieres oder der zu behandelnden Nutztiergruppe persönlich beurteilen (Bestandesbesuch).[^38]
 
 <sup>2</sup> Tierärztinnen, Tierärzte sowie Tierarztpraxen können mit der Tierhalterin oder dem Tierhalter eine schriftliche Vereinbarung über regelmässige Betriebsbesuche und den korrekten Umgang mit Tierarzneimitteln (TAM-Vereinbarung) abschliessen. In diesem Fall können sie Tierarzneimittel auch ohne vorgängigen Bestandesbesuch verschreiben oder abgeben.
 
-<sup>3</sup> Für eine Nutztierart darf jeweils nur eine TAM-Vereinbarung abgeschlossen werden.[^24]
+<sup>3</sup> Für eine Nutztierart darf jeweils nur eine TAM-Vereinbarung abgeschlossen werden.[^39]
 
 <sup>4</sup> Die Beurteilungskriterien, die Besuchsfrequenzen und der Inhalt der TAM-Vereinbarung richten sich nach Anhang 1.
 
-###### Art. 10a[^25] Voraussetzungen für den Abschluss einer TAM-Vereinbarung
+###### Art. 10a[^40] Voraussetzungen für den Abschluss einer TAM-Vereinbarung
 
 <sup>1</sup> Eine TAM-Vereinbarung darf nur von Tierärztinnen und Tierärzten abgeschlossen werden, welche die Anforderungen an eine fachtechnisch verantwortliche Tierärztin oder einen fachtechnisch verantwortlichen Tierarzt nach Artikel 20 erfüllen.
 
 <sup>2</sup> Schliesst eine Tierarztpraxis eine TAM-Vereinbarung ab, so muss in dieser Praxis mindestens eine fachtechnisch verantwortliche Tierärztin oder ein fachtechnisch verantwortlicher Tierarzt tätig sein.
 
-###### Art. 10b[^26] Aufgaben der Tierärztin und des Tierarztes im Rahmen der TAM‑Vereinbarung
+###### Art. 10b[^41] Aufgaben der Tierärztin und des Tierarztes im Rahmen der TAM‑Vereinbarung
 
 <sup>1</sup> Die Tierärztin oder der Tierarzt, die oder der eine TAM-Vereinbarung abschliesst, übt die unmittelbare fachliche Aufsicht über die veterinärmedizinischen Belange im Zusammenhang mit der jeweiligen Tierart aus. Sie oder er gewährleistet die Voraussetzungen für den sachgemässen Umgang mit Arzneimitteln.
 
@@ -180,12 +297,12 @@ Eine Medizinalperson darf verwendungsfertige Arzneimittel für Tiere, die in der
 
 <sup>4</sup> Vorbehalten bleibt Artikel 11 Absatz 3.
 
-###### Art. 10c[^27] Verbotene Stoffe und Zubereitungen
+###### Art. 10c[^42] Verbotene Stoffe und Zubereitungen
 
 Die Verabreichung folgender Stoffe und Zubereitungen an Nutztiere ist untersagt:
 
 - a. Stoffe und Zubereitungen nach Anhang 4;
-- b. vom EDI gestützt auf Artikel 10 Absatz 4 Buchstabe e der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^28] (LGV) verbotene pharmakologisch wirksame Stoffe.
+- b. vom EDI gestützt auf Artikel 10 Absatz 4 Buchstabe e der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^43] (LGV) verbotene pharmakologisch wirksame Stoffe.
 
 ###### Art. 11 Menge der verschriebenen oder abgegebenen Tierarzneimittel
 
@@ -195,32 +312,32 @@ Die Verabreichung folgender Stoffe und Zubereitungen an Nutztiere ist untersagt:
 
 Besteht eine TAM-Vereinbarung, so darf die Tierärztin oder der Tierarzt für eine bezeichnete Indikation Tierarzneimittel im Verhältnis zur Bestandesgrösse auch auf Vorrat verschreiben oder abgeben:
 
-- a.[^29] zur Prophylaxe: den Bedarf für maximal vier Monate; ausgenommen sind Arzneimittel mit antimikrobiellen Wirkstoffen;
-- b.[^30] zur Behandlung von einzelnen Tieren: den Bedarf für maximal 3 Monate; ausgenommen sind Arzneimittel mit antimikrobiellen Wirkstoffen nach Anhang 5;
+- a.[^44] zur Prophylaxe: den Bedarf für maximal vier Monate; ausgenommen sind Arzneimittel mit antimikrobiellen Wirkstoffen;
+- b.[^45] zur Behandlung von Tieren: den Bedarf für maximal drei Monate; ausgenommen sind Arzneimittel mit antimikrobiellen Wirkstoffen nach Anhang 5;
 - c. zur Schmerzausschaltung bei der Enthornung in den ersten Wochen oder bei der Frühkastration: den Bedarf für maximal drei Monate;
 - d. zur Bekämpfung von Parasiten: den Bedarf für maximal zwölf Monate.
 
 <sup>3</sup> Wer die Person oder die Praxis vertritt, die eine TAM-Vereinbarung abgeschlossen hat, darf Tierarzneimittel nur für die aktuelle Indikation, die gewählte Behandlung und Nachbehandlung sowie die Anzahl der aktuell zu behandelnden Tiere verschreiben oder abgeben.
 
-###### Art. 12[^31] Umwidmung zugelassener Arzneimittel
+###### Art. 12[^46] Umwidmung zugelassener Arzneimittel
 
 <sup>1</sup>
 
 Für Nutztiere dürfen nur Arzneimittel umgewidmet werden:
 
-- a.[^32] die ausschliesslich Wirkstoffe enthalten, für die das EDI gestützt auf Artikel 10 Absatz 4 Buchstabe e LGV[^33] eine zulässige Höchstkonzentration für Rückstände pharmakologisch wirksamer Stoffe festgelegt oder eine Festlegung von Höchstkonzentrationen nicht für erforderlich erachtet hat; oder
-- b.[^34] …
+- a.[^47] die ausschliesslich Wirkstoffe enthalten, für die das EDI gestützt auf Artikel 10 Absatz 4 Buchstabe e LGV[^48] eine zulässige Höchstkonzentration für Rückstände pharmakologisch wirksamer Stoffe festgelegt oder eine Festlegung von Höchstkonzentrationen nicht für erforderlich erachtet hat; oder
+- b.[^49] …
 - c. deren Wirkstoffe, im Falle von homöopathischen und anthroposophischen Arzneimitteln, in einer Potenzierung von D6 oder höher vorliegen.
 
 <sup>2</sup> Verbotene Stoffe und Zubereitungen (Art. 10*c*) sind von einer Umwidmung ausgeschlossen.
 
-<sup>3</sup> Für domestizierte Tiere der zoologischen Familie der *Equidae*, die zur Lebensmittelgewinnung bestimmt sind, dürfen zusätzlich zu den Arzneimitteln mit Wirkstoffen nach Absatz 1 auch Arzneimittel mit Wirkstoffen, die im Anhang der Verordnung (EU) Nr. 122/2013[^35] aufgeführt sind, verschrieben oder abgegeben werden.
+<sup>3</sup> Für domestizierte Tiere der zoologischen Familie der *Equidae*, die zur Lebensmittelgewinnung bestimmt sind, dürfen zusätzlich zu den Arzneimitteln mit Wirkstoffen nach Absatz 1 auch Arzneimittel mit Wirkstoffen, die im Anhang der Verordnung (EU) Nr. 122/2013[^50] aufgeführt sind, verschrieben oder abgegeben werden.
 
 <sup>4</sup> Wird die Verordnung (EU) Nr. 122/2013 geändert, so kann das EDI den Verweis darauf bei Bedarf anpassen.
 
 <sup>5</sup> Für domestizierte Tiere der zoologischen Familie der*Camelidae* und für in Gehegen gehaltenes Wild, das zur Lebensmittelgewinnung zugelassen ist, dürfen auch Arzneimittel mit Wirkstoffen, die den Anforderungen von Absatz 1 nicht entsprechen, verschrieben oder abgegeben werden.
 
-<sup>6</sup> Für Bienen dürfen keine Arzneimittel umgewidmet werden.
+<sup>6</sup> Für Bienen sowie Insekten, die zur Lebensmittelgewinnung oder Futtermittelproduktion bestimmt sind, dürfen keine Arzneimittel umgewidmet werden.[^51]
 
 ###### Art. 13 Absetzfristen für umgewidmete Arzneimittel
 
@@ -230,9 +347,9 @@ Für Nutztiere dürfen nur Arzneimittel umgewidmet werden:
 
 Tierarzneimittel, die für eine andere Zieltierart zugelassen sind, sowie Humanarzneimittel dürfen nur gemäss Zulassung appliziert werden. Für diese Arzneimittel gelten folgende Absetzfristen:
 
-- a.[^36] Wenn die im Arzneimittel enthaltenen Wirkstoffe in Anhang 2 aufgeführt sind, ist keine Absetzfrist notwendig.
-- b.[^37] Für ein Arzneimittel, welches Wirkstoffe enthält, für die das EDI keine Höchstkonzentration gestützt auf Artikel 10 Absatz 4 Buchstabe e LGV[^38] festgelegt oder eine Festlegung von Höchstkonzentrationen nicht für erforderlich erachtet hat, und das einem Tier verabreicht wird, das zur gleichen zoologischen Klasse gehört wie das Tier, für das es zugelassen ist, gilt die längste für diese Klasse geltende Absetzfrist, multipliziert mit dem Faktor 1,5; vorbehalten bleibt Buchstabe a.
-- c.[^39]
+- a.[^52] Wenn die im Arzneimittel enthaltenen Wirkstoffe in Anhang 2 aufgeführt sind, ist keine Absetzfrist notwendig.
+- b.[^53] Für ein Arzneimittel, welches Wirkstoffe enthält, für die das EDI keine Höchstkonzentration gestützt auf Artikel 10 Absatz 4 Buchstabe e LGV[^54] festgelegt oder eine Festlegung von Höchstkonzentrationen nicht für erforderlich erachtet hat, und das einem Tier verabreicht wird, das zur gleichen zoologischen Klasse gehört wie das Tier, für das es zugelassen ist, gilt die längste für diese Klasse geltende Absetzfrist, multipliziert mit dem Faktor 1,5; vorbehalten bleibt Buchstabe a.
+- c.[^55]
   Wenn für Wirkstoffe eines Arzneimittels in der Lebensmittelgesetzgebung Höchstkonzentrationen vorgesehen sind, das Arzneimittel nicht für der Lebensmittelgewinnung dienende Tiere zugelassen ist oder das Arzneimittel Tieren einer zoologischen Klasse verabreicht wird, für die es nicht zugelassen ist, sind für jedes einzelne vom Tier gewonnene Lebensmittel folgende Absetzfristen einzuhalten:
   - 1. 7 Tage für Milch;
   - 2. 10 Tage für Eier;
@@ -241,40 +358,42 @@ Tierarzneimittel, die für eine andere Zieltierart zugelassen sind, sowie Humana
 
 <sup>3</sup> Bestehen Hinweise, dass die Höchstkonzentrationen durch die Absetzfristen nach Absatz 2 nicht eingehalten werden können, so hat die verschreibende Tierärztin oder der verschreibende Tierarzt die Absetzfrist zu verlängern.
 
-<sup>4</sup> Für die Arzneimittel, die nach Artikel 12 Absätze 3 und 5 umgewidmet werden, beträgt die Absetzfrist 6 Monate.[^40]
+<sup>4</sup> Für die Arzneimittel, die nach Artikel 12 Absätze 3 und 5 umgewidmet werden, beträgt die Absetzfrist 6 Monate.[^56]
 
 <sup>5</sup>
 
 Bei zugelassenen homöopathischen, anthroposophischen und phytotherapeutischen Arzneimitteln kann auf Absetzfristen verzichtet werden, wenn die Arzneimittel ausschliesslich Wirkstoffe enthalten:
 
 - a. für die das EDI eine Festlegung von Höchstkonzentrationen nicht für erforderlich erachtet hat; oder
-- b. die in einer Potenzierung von D6 oder höher vorliegen.[^41]
+- b. die in einer Potenzierung von D6 oder höher vorliegen.[^57]
 
-###### Art. 14[^42] Arzneimittel nach Artikel 9 Absatz 2 Buchstaben a–c<sup>bis</sup> HMG
+###### Art. 14[^58] Arzneimittel nach Artikel 9 Absatz 2 Buchstaben a–c<sup>bis</sup> HMG
 
-<sup>1</sup> Arzneimittel nach Artikel 9 Absatz 2 Buchstaben a–c<sup>bis</sup> HMG dürfen für Nutztiere nur verschrieben oder abgegeben beziehungsweise an ihnen angewendet werden, wenn kein Arzneimittel zugelassen ist und kein zugelassenes Arzneimittel umgewidmet werden kann.
+<sup>1</sup> Arzneimittel nach Artikel 9 Absatz 2 Buchstaben a–c<sup>bis</sup> HMG dürfen für Nutztiere nur verschrieben, abgegeben oder an ihnen angewendet werden, wenn kein Arzneimittel zugelassen ist und kein zugelassenes Arzneimittel umgewidmet werden kann.
 
-<sup>2</sup> Zur Herstellung eines solchen Arzneimittels dürfen nur Wirkstoffe verschrieben und verwendet werden, die in Anhang 2 aufgeführt sind oder die in einer Potenzierung von D6 oder höher vorliegen. Artikel 12 Absatz 3 bleibt vorbehalten.[^43]
+<sup>2</sup> Zur Herstellung eines solchen Arzneimittels dürfen nur Wirkstoffe verschrieben und verwendet werden, die in Anhang 2 aufgeführt sind oder die in einer Potenzierung von D6 oder höher vorliegen.
 
-<sup>3</sup> Zur Behandlung von Bienen dürfen keine Arzneimittel nach Artikel 9 Absatz 2 Buchstabe a–c<sup>bis</sup> HMG verschrieben, abgegeben oder angewendet werden.
+<sup>3</sup> Für die Verschreibung und die Verwendung von Wirkstoffen für domestizierte Tiere der zoologischen Familien der Equidae und Camelidae sowie für in Gehegen gehaltenes Wild gilt sinngemäss Artikel 12 Absätze 3 und 5. Die Absetzfrist für diese Arzneimittel beträgt sechs Monate.
 
-###### Art. 15[^44] Sonderbestimmungen für Tiere der Pferdegattung
+<sup>4</sup> Zur Behandlung von Bienen sowie Insekten, die zur Lebensmittelgewinnung oder Futtermittelproduktion bestimmt sind, dürfen Arzneimittel nach Artikel 9 Absatz 2 Buchstaben a–c<sup>bis</sup> HMG weder verschrieben, abgegeben noch angewendet werden.
+
+###### Art. 15[^59] Sonderbestimmungen für Tiere der Pferdegattung
 
 <sup>1</sup> Ein Tier der zoologischen Familie der *Equidae*gilt ab Geburt als Nutztier.
 
 <sup>2</sup> Soll es nicht der Lebensmittelgewinnung dienen, so muss es als Heimtier bezeichnet werden. Dieser Verwendungszweck kann nicht mehr geändert werden.
 
-<sup>3</sup> Der Verwendungszweck ist in der Tierverkehrsdatenbank und im Equidenpass nach Artikel 15*c* der Tierseuchenverordnung vom 27. Juni 1995[^45] einzutragen.[^46]
+<sup>3</sup> Der Verwendungszweck ist in der Tierverkehrsdatenbank und im Equidenpass nach Artikel 15*c* der Tierseuchenverordnung vom 27. Juni 1995[^60] einzutragen.[^61]
 
-<sup>4</sup> Unterscheiden sich die Angaben im Equidenpass von denjenigen in der Tierverkehrsdatenbank, so gehen die Angaben der Tierverkehrsdatenbank vor.[^47]
+<sup>4</sup> Unterscheiden sich die Angaben im Equidenpass von denjenigen in der Tierverkehrsdatenbank, so gehen die Angaben der Tierverkehrsdatenbank vor.[^62]
 
 ## 3. Abschnitt: Herstellung von Fütterungsarzneimitteln sowie <br>Verschreibung und Verabreichung von Fütterungsarzneimitteln <br>und Arzneimittel-Vormischungen
 
-###### Art. 15a[^48] Voraussetzung für die Verschreibung
+###### Art. 15a[^63] Voraussetzung für die Verschreibung
 
 Fütterungsarzneimittel und Arzneimittel-Vormischungen für die orale Gruppentherapie dürfen ausschliesslich durch eine fachtechnisch verantwortliche Tierärztin oder einen fachtechnisch verantwortlichen Tierarzt nach Artikel 20 verschrieben werden.
 
-###### Art. 16[^49] Verschreibung und Anwendungsanweisung
+###### Art. 16[^64] Verschreibung und Anwendungsanweisung
 
 <sup>1</sup>
 
@@ -288,19 +407,21 @@ Verschreibt eine fachtechnisch verantwortliche Tierärztin oder ein fachtechnisc
 - f. Name und Adresse der fachtechnisch verantwortlichen Tierärztin oder des fachtechnisch verantwortlichen Tierarztes oder der Praxis;
 - g. Datum der Verschreibung.
 
+<sup>1bis</sup> Die Verschreibung von Fütterungsarzneimitteln oder Arzneimittel-Vormischungen mit antimikrobiellen Wirkstoffen für die orale Gruppentherapie ist mit dem elektronischen Rezeptformular im IS ABV nach der ISABV-V<sup>[^65]</sup> vorzunehmen. Für Verschreibungen von Fütterungsarzneimitteln oder Arzneimittelvormischungen ohne antimikrobielle Wirkstoffe kann ebenfalls das elektronische Rezeptformular im IS ABV verwendet werden. In diesen Fällen werden die Daten nicht im IS ABV gespeichert.[^66]
+
 <sup>2</sup> Die Anwendungsanweisung für die orale Gruppentherapie muss auf dem elektronischen Rezeptformular festgehalten werden.
 
-<sup>3</sup> Die fachtechnisch verantwortliche Tierärztin oder der fachtechnisch verantwortliche Tierarzt stellt das Rezept dem Herstellungsbetrieb und der Tierhalterin oder dem Tierhalter zu und bewahrt ein Exemplar in der Krankengeschichte auf.[^50]
+<sup>3</sup> Die fachtechnisch verantwortliche Tierärztin oder der fachtechnisch verantwortliche Tierarzt stellt das Rezept dem Herstellungsbetrieb und der Tierhalterin oder dem Tierhalter zu und bewahrt ein Exemplar in der Krankengeschichte auf.[^67]
 
 ###### Art. 17 Rezept
 
-<sup>1</sup> Herstellungsbetriebe dürfen Fütterungsarzneimittel erst abgeben, wenn das Rezept auf dem elektronischen Rezeptformular vorliegt. Die nachträgliche Ausstellung eines Rezepts ist verboten.[^51]
+<sup>1</sup> Herstellungsbetriebe dürfen Fütterungsarzneimittel erst abgeben, wenn das Rezept auf dem elektronischen Rezeptformular vorliegt. Die nachträgliche Ausstellung eines Rezepts ist verboten.[^68]
 
 <sup>2</sup> Rezepte dürfen nur einmal ausgeführt werden.
 
-###### Art. 18 Beimischung von Tierarzneimitteln auf betriebseigenen Anlagen
+###### Art. 18 Beimischung von Tierarzneimitteln in Landwirtschaftsbetrieben[^69]
 
-<sup>1</sup> Wer in Landwirtschaftsbetrieben auf betriebseigenen technischen Anlagen Futtermitteln Arzneimittel beimischt, benötigt eine Herstellungsbewilligung des Instituts gemäss den Bestimmungen der AMBV[^52].[^53]
+<sup>1</sup> Wer in Landwirtschaftsbetrieben auf technischen Anlagen Futtermitteln Arzneimittel beimischt, benötigt eine Herstellungsbewilligung der Swissmedic gemäss den Bestimmungen der AMBV[^70].[^71]
 
 <sup>2</sup>
 
@@ -309,17 +430,24 @@ Keine Herstellungsbewilligung braucht, wer für den eigenen Tierbestand:
 - a. höchstens eine Tagesration für die zu behandelnden Tiere herstellt;
 - b. Tierarzneimittel manuell im Trog der Ration beimischt.
 
-###### Art. 19[^54] Betriebliche Anforderungen für die Beimischung und Verabreichung
+###### Art. 19[^72] Betriebliche Anforderungen und Vereinbarung für die Beimischung und Verabreichung
 
-Ein Landwirtschaftsbetrieb, der auf betriebseigenen technischen Anlagen Futtermitteln Arzneimittel beimischt oder Fütterungsarzneimittel verabreicht, muss folgende Anforderungen erfüllen:
+<sup>1</sup>
 
-- a. Er muss einen schriftlichen Vertrag mit einer fachtechnisch verantwortlichen Tierärztin oder einem fachtechnisch verantwortlichen Tierarzt abschliessen.
+Ein Landwirtschaftsbetrieb, in dem auf technischen Anlagen Futtermitteln Arzneimittel beigemischt oder Fütterungsarzneimittel verabreicht werden, muss folgende Anforderungen erfüllen:
+
+- a. Er muss mit einer fachtechnisch verantwortlichen Tierärztin oder einem fachtechnisch verantwortlichen Tierarzt oder einer Tierarztpraxis eine schriftliche Vereinbarung abschliessen.
 - b. Er muss über geeignete Anlagen verfügen.
 - c. Er darf nur eine Arzneimittel-Vormischung verwenden, die nach der Tierarzneimittelinformation zur Mischung im vorgesehenen Verarbeitungsprozess geeignet ist.
 - d. Er muss in einem Dokumentationssystem die Arbeitsanweisungen, Verfahrensbeschreibungen und Protokolle über die relevanten Vorgänge erfassen.
 - e. Er muss die Funktionalität und die Hygiene der betriebseigenen technischen Anlagen vor und nach jeder Verabreichung von Arzneimittel-Vormischungen oder Fütterungsarzneimitteln zur oralen Gruppentherapie sicherstellen.
+- f. Er muss dafür sorgen, dass die technischen Anlagen einwandfrei funktionieren und dass von einer Fachperson regelmässige Wartungen gemäss den Angaben des Herstellers durchgeführt und dokumentiert werden.
 
-###### Art. 20[^55] Anforderungen an die fachtechnisch verantwortliche Tierärztin und den fachtechnisch verantwortlichen Tierarzt
+<sup>2</sup> Schliesst ein Landwirtschaftsbetrieb die Vereinbarung mit einer Tierarztpraxis ab, so muss in der Praxis mindestens eine fachtechnisch verantwortliche Tierärztin oder ein fachtechnisch verantwortlicher Tierarzt tätig sein. Die Tierärztin oder der Tierarzt, die oder der Aufgaben im Rahmen dieser Vereinbarung wahrnimmt, muss die Anforderungen nach Artikel 20 erfüllen.
+
+<sup>3</sup> Die Vereinbarung kann im Rahmen einer TAM-Vereinbarung abgeschlossen werden.
+
+###### Art. 20[^73] Anforderungen an die fachtechnisch verantwortliche Tierärztin und den fachtechnisch verantwortlichen Tierarzt
 
 <sup>1</sup> Die fachtechnisch verantwortliche Tierärztin und der fachtechnisch verantwortliche Tierarzt müssen über einen veterinärmedizinischen Hochschulabschluss und die notwendige Sachkenntnis sowie über eine vom BLV genehmigte Weiterbildung verfügen.
 
@@ -331,15 +459,15 @@ Ein Landwirtschaftsbetrieb, der auf betriebseigenen technischen Anlagen Futtermi
 
 <sup>5</sup> Die Weiterbildung nach Absatz 1 ist innerhalb von 12 Monaten nach der Aufnahme einer Tätigkeit, die eine solche Weiterbildung voraussetzt, zu absolvieren.
 
-###### Art. 20a[^56] Aufgaben der fachtechnisch verantwortlichen Tierärztin und des fachtechnisch verantwortlichen Tierarztes
+###### Art. 20a[^74] Aufgaben der fachtechnisch verantwortlichen Tierärztin und des fachtechnisch verantwortlichen Tierarztes
 
 <sup>1</sup>
 
-Die fachtechnisch verantwortliche Tierärztin oder der fachtechnisch verantwortliche Tierarzt erfüllt folgende Aufgaben:
+Die fachtechnisch verantwortliche Tierärztin oder der fachtechnisch verantwortliche Tierarzt muss im Rahmen der Vereinbarung folgende Aufgaben erfüllen:[^75]
 
-- a. Sie oder er übt die unmittelbare fachliche Aufsicht in dem ihr oder ihm gemäss Vertrag nach Artikel 19 Buchstabe a zugeordneten Betriebsbereich aus und gewährleistet insbesondere die Voraussetzungen für den sachgemässen Umgang mit Arzneimitteln.
+- a.[^76] Sie oder er übt die unmittelbare fachliche Aufsicht in dem ihr oder ihm gemäss Vereinbarung zugeordneten Betriebsbereich aus und gewährleistet insbesondere die Voraussetzungen für den sachgemässen Umgang mit Arzneimitteln und den hygienischen Umgang mit den technischen Anlagen.
 - b. Sie oder er ist verantwortlich für die Qualität und die korrekte Verabreichung der im Betrieb für den jeweiligen Betriebsbereich hergestellten Fütterungsarzneimittel sowie für die korrekte Verabreichung von Arzneimittel-Vormischungen durch manuelle Beimischung direkt im Futtertrog (Top-Dressing).
-- c. Sie oder er überprüft im Rahmen der Betriebsbesuche nach Artikel 10 Absatz 2, ob die Anforderungen nach Artikel 19 Buchstabe e erfüllt sind.
+- c.[^77] Sie oder er überprüft, ob die Anforderungen nach Artikel 19 Absatz 1 Buchstaben e und f erfüllt sind.
 
 <sup>2</sup> Sie oder er ist im Aufgabenbereich nach Absatz 1 weisungsbefugt. Insbesondere veranlasst sie oder er, dass alle notwendigen Korrekturmassnahmen getroffen werden.
 
@@ -359,13 +487,15 @@ Die auf einem Landwirtschaftsbetrieb zur Mischung von Futtermitteln mit Arzneimi
 
 <sup>2</sup> Der Hersteller, sein in der Schweiz niedergelassener Vertreter oder der Importeur nimmt die Anlage vor der Inbetriebnahme ab und instruiert die Nutztierhalterin oder den Nutztierhalter über die korrekte Verwendung.
 
-<sup>3</sup> Vorbehalten bleiben die Voraussetzungen für das Inverkehrbringen nach den Bestimmungen des Bundesgesetzes vom 12. Juni 2009[^57] über die Produktesicherheit (PrSG).[^58]
+<sup>3</sup> Vorbehalten bleiben die Voraussetzungen für das Inverkehrbringen nach den Bestimmungen des Bundesgesetzes vom 12. Juni 2009[^78] über die Produktesicherheit (PrSG).[^79]
 
 # 3. Kapitel: Sorgfalts- und Mitteilungspflichten der Nutztierhalterinnen und Nutztierhalter
 
-###### Art. 22 Sorgfaltspflicht
+###### Art. 22[^80] Sorgfaltspflichten
 
-Wer Nutztiere hält, ist verpflichtet, die auf dem Betrieb vorhandenen Tierarzneimittel nach den in der Tierarzneimittelinformation und der Anwendungsanweisung festgehaltenen Aufbewahrungs- und Lagerungsvorschriften hygienisch einwandfrei, sicher und geordnet aufzubewahren. Die schriftlichen Anwendungsanweisungen sind so lange aufzubewahren, wie sich das Tierarzneimittel auf dem Betrieb befindet.
+<sup>1</sup> Nutztierhalterinnen und Nutztierhalter müssen Tierarzneimittel nach den Anweisungen der verschreibenden oder abgebenden Person einsetzen.
+
+<sup>2</sup> Sie sind verpflichtet, die auf dem Betrieb vorhandenen Tierarzneimittel nach den in der Tierarzneimittelinformation und der Anwendungsanweisung festgehaltenen Aufbewahrungs- und Lagerungsvorschriften hygienisch einwandfrei, sicher und geordnet aufzubewahren. Die schriftlichen Anwendungsanweisungen sind so lange aufzubewahren, wie sich das Tierarzneimittel auf dem Betrieb befindet.
 
 ###### Art. 23 Mitteilungspflicht bei Halterwechsel
 
@@ -382,23 +512,23 @@ Nutztierhalterinnen und Nutztierhalter, die ein domestiziertes Tier der zoologis
 
 Diese Angaben sind wie folgt zu machen:
 
-- a. für Klauentiere: im Begleitdokument nach Artikel 12 der Tierseuchenverordnung vom 27. Juni 1995[^59];
+- a. für Klauentiere: im Begleitdokument nach Artikel 12 der Tierseuchenverordnung vom 27. Juni 1995[^81];
 - b.
   für Equiden, die als Nutztiere gelten:
   - 1. im Equidenpass,
-  - 2. in der Aufnahmebestätigung nach Artikel 27 Absatz 2 der Verordnung vom 3. November 2021[^60] über die Identitas AG und die Tierverkehrsdatenbank für Equiden, die vor dem 31. Dezember ihres Geburtsjahres geschlachtet werden.[^61]
+  - 2. in der Aufnahmebestätigung nach Artikel 27 Absatz 2 der Verordnung vom 3. November 2021[^82] über die Identitas AG und die Tierverkehrsdatenbank für Equiden, die vor dem 31. Dezember ihres Geburtsjahres geschlachtet werden.[^83]
 
-###### Art. 24 Besondere Sorgfaltspflichten beim Gewinnen von Lebensmitteln
+###### Art. 24[^84] Besondere Sorgfaltspflichten beim Gewinnen von Lebensmitteln
 
-<sup>1</sup> Fleisch, Milch, Eier und Honig sowie daraus gewonnene Erzeugnisse dürfen nicht als Lebensmittel verwendet werden, solange bei den entsprechenden Tieren die Absetzfrist des eingesetzten Tierarzneimittels nicht abgelaufen ist. Vorbehalten bleiben die Bestimmungen von Artikel 10 Absatz 2 der Verordnung vom 23. November 2005[^62] über das Schlachten und die Fleischkontrolle.[^63]
+<sup>1</sup> Fleisch, Milch, Eier und Honig sowie daraus gewonnene Erzeugnisse dürfen nicht als Lebensmittel verwendet werden, solange bei den entsprechenden Tieren die Absetzfrist des eingesetzten Tierarzneimittels nicht abgelaufen ist. Vorbehalten bleiben die Bestimmungen von Artikel 8 Absatz 2 der Verordnung vom 16. Dezember 2016[^85] über das Schlachten und die Fleischkontrolle.
 
-<sup>2</sup> Milch, die vor Ablauf der Absetzfrist gewonnen wird, darf als Futtermittel für Nutztiere verwendet werden. Jede Verwendung ist bei den getränkten Tieren wie ein Arzneimitteleinsatz zu dokumentieren. Es sind die Absetzfristen einzuhalten, die für das entsprechende Arzneimittel gelten.
+<sup>2</sup> Milch, die vor Ablauf der Absetzfrist gewonnen wird, darf an die Nutztiere in der gleichen Tierhaltung verfüttert werden. Jede Verwendung ist bei den getränkten Tieren wie ein Arzneimitteleinsatz zu dokumentieren und es sind die Absetzfristen einzuhalten, die für das entsprechende Arzneimittel gelten.
 
 # 4. Kapitel: Buchführungs- und Aufzeichnungspflicht
 
-###### Art. 25 Buchführungspflichtige Personen
+###### Art. 25[^86] Buchführungspflichtige Personen
 
-Buch führen muss, wer nach Artikel 24 HMG Arzneimittel an Nutztiere abgeben darf (abgabeberechtigte Person) und wer Nutztiere hält.
+Buch führen muss, wer nach Artikel 24 HMG oder nach Artikel 9 Absätze 2 und 3 Arzneimittel an Nutztiere abgeben darf (abgabeberechtigte Person) und wer Nutztiere hält.
 
 ###### Art. 26 Gegenstand der Buchführung
 
@@ -406,9 +536,10 @@ Buch geführt werden muss über:
 
 - a. verschreibungspflichtige Tierarzneimittel;
 - b. Tierarzneimittel, für die eine Absetzfrist eingehalten werden muss;
-- c.[^64] Arzneimittel, die nach den Artikeln 6 und 12 angewendet werden, ausgenommen diejenigen nach Artikel 13 Absatz 5;
+- c.[^87] Arzneimittel, die nach den Artikeln 6 und 12 angewendet werden, ausgenommen diejenigen nach Artikel 13 Absatz 5;
 - d. nicht zulassungspflichtige Tierarzneimittel (Art. 9 Abs. 2 HMG);
-- e. Arzneimittel, die nach Artikel 7 eingeführt wurden.
+- e.[^88] Arzneimittel, die nach den Artikeln 7−7*c* eingeführt worden sind;
+- f.[^89] Arzneimittel für Bienen.
 
 ###### Art. 27 Abgabeberechtigte Person
 
@@ -427,11 +558,11 @@ Bei jeder Abgabe von Arzneimitteln für Nutztiere muss die abgabeberechtigte Per
 
 <sup>4</sup> Wer Arzneimittel nach Artikel 26 abgibt, muss die Lieferscheine für alle bezogenen Arzneimittel sowie die Belege über jede Rückgabe oder Vernichtung von Arzneimitteln chronologisch geordnet aufbewahren. Sie müssen auch die Anwendungsanweisungen entsprechend dokumentieren.
 
-###### Art. 28 Nutztierhalterinnen und Nutztierhalter, Tierärztinnen und Tierärzte[^65]
+###### Art. 28 Nutztierhalterinnen und Nutztierhalter, Tierärztinnen und Tierärzte[^90]
 
 <sup>1</sup>
 
-Nutztierhalterinnen und Nutztierhalter sorgen dafür, dass Personen, welche ein Tierarzneimittel nach Artikel 26 anwenden, folgende Aufzeichnungen in einem Behandlungsjournal festhalten:[^66]
+Nutztierhalterinnen und Nutztierhalter sorgen dafür, dass Personen, welche ein Tierarzneimittel nach Artikel 26 anwenden, folgende Aufzeichnungen in einem Behandlungsjournal festhalten:[^91]
 
 - a. das Datum der ersten und letzten Anwendung;
 - b. die Kennzeichnung der behandelten Tiere oder Tiergruppe wie beispielsweise die Ohrmarke;
@@ -451,11 +582,11 @@ Sie sind verpflichtet, zu jedem Eingang auf Vorrat und jeder Rückgabe oder Vern
 - c. die Menge in Konfektionseinheiten;
 - d. die Bezugsquelle, resp. die Person, welche die Arzneimittel zurücknimmt.
 
-<sup>3</sup> Die Tierärztin oder der Tierarzt hat der Nutztierhalterin oder dem Nutztierhalter bei Bedarf die für die Aufzeichnungen notwendigen Angaben nach Absatz 1 zur Verfügung zu stellen.[^67]
+<sup>3</sup> Die Tierärztin oder der Tierarzt hat der Nutztierhalterin oder dem Nutztierhalter bei Bedarf die für die Aufzeichnungen notwendigen Angaben nach Absatz 1 zur Verfügung zu stellen.[^92]
 
 ###### Art. 29 Aufbewahrungsdauer
 
-<sup>1</sup> Die Unterlagen nach den Artikeln 10, 19 und 26–28 sowie das Original und die Kopien der Verschreibung von Fütterungsarzneimitteln und Arzneimittelvormischungen sind während drei Jahren aufzubewahren, mindestens aber bis zum Abschluss eines laufenden Verfahrens.[^68]
+<sup>1</sup> Die Unterlagen nach den Artikeln 10, 19 und 26–28 sowie das Original und die Kopien der Verschreibung von Fütterungsarzneimitteln und Arzneimittelvormischungen sind während drei Jahren aufzubewahren, mindestens aber bis zum Abschluss eines laufenden Verfahrens.[^93]
 
 <sup>2</sup> Längere Aufbewahrungsfristen nach anderen Erlassen bleiben vorbehalten.
 
@@ -467,32 +598,32 @@ Sie sind verpflichtet, zu jedem Eingang auf Vorrat und jeder Rückgabe oder Vern
 
 <sup>1</sup>
 
-Die Kantonstierärztinnen und Kantonstierärzte sind verantwortlich für die Kontrollen und den Vollzug der Heilmittelgesetzgebung in:[^69]
+Die Kantonstierärztinnen und Kantonstierärzte sind verantwortlich für die Kontrollen und den Vollzug der Heilmittelgesetzgebung in:[^94]
 
 - a. tierärztlichen Privatapotheken;
 - b. anderen Detailhandelsbetrieben, deren Arzneimittelsortiment zu einem überwiegenden Teil aus Tierarzneimitteln besteht;
-- c.[^70] Betrieben, die nach Artikel 3 Absatz 3 der Verordnung vom 23. November 2005[^71] über die Primärproduktion registriert sind.
+- c.[^95] Betrieben, die nach Artikel 3 Absatz 3 der Verordnung vom 23. November 2005[^96] über die Primärproduktion registriert sind.
 
 <sup>2</sup>
 
-Sie dürfen insbesondere:
+Die Kontrollorgane dürfen insbesondere:[^97]
 
 - a. zu den üblichen Geschäftszeiten ohne Voranmeldung sämtliche Räume betreten sowie die Fahrzeuge besichtigen, in denen Tierarzneimittel oder Futtermittel aufbewahrt, verarbeitet oder angewendet werden;
 - b. in sämtliche Unterlagen und Dokumente, die gestützt auf diese Verordnung geführt oder aufbewahrt werden müssen, sowie in Buchhaltungen Einsicht nehmen und diese sicherstellen;
-- c.[^72] im Einzelfall zusätzliche Betriebsbesuche zu den in der TAM-Vereinbarung festgelegten vorschreiben, wenn bei Kontrollen Mängel festgestellt werden, welche die Lebensmittelsicherheit oder die Tiergesundheit gefährden;
+- c.[^98] im Einzelfall zusätzliche Betriebsbesuche zu den in der TAM-Vereinbarung festgelegten vorschreiben, wenn bei Kontrollen Mängel festgestellt werden, welche die Lebensmittelsicherheit oder die Tiergesundheit gefährden;
 - d. bei lebenden oder geschlachteten Tieren sowie bei Arzneimitteln und Futtermitteln Proben entnehmen;
 - e. gesundheitsgefährdende, verbotene, nicht den Vorschriften der Heilmittelgesetzgebung entsprechende oder unrechtmässig erworbene Tierarzneimittel zuhanden der zuständigen Behörde sicherstellen, beschlagnahmen, amtlich verwahren oder vernichten;
 - f. Betriebe und Personen überprüfen, die Nutztierhalterinnen und Nutztierhalter mit Produkten zur Behandlung und Pflege von Tieren beliefern.
 
 <sup>3</sup> Inhaberinnen und Inhaber von Herstellungs- und Grosshandelsbewilligungen liefern auf Verlangen den Kantontierärztinnen oder Kantonstierärzten die Angaben zu den Mengen von Tierarzneimitteln, die die einzelnen Bezügerinnen und Bezüger in ihrem Kontrollgebiet bezogen haben.
 
-<sup>4</sup> Das BLV legt nach Anhörung des Bundesamtes für Landwirtschaft (BLW), des Bundesamtes für Gesundheit (BAG), der schweizerischen Akkreditierungsstelle (SAS) und der Kontrollorgane in technischen Weisungen Form und Inhalt der Kontrollen fest. Es ist zusammen mit diesen Stellen dafür besorgt, dass die Kontrollen nach dieser Verordnung mit den Kontrollen im Aufgabenbereich dieser Stellen koordiniert werden.[^73]
+<sup>4</sup> Das BLV legt nach Anhörung der Kontrollorgane in technischen Weisungen Form und Inhalt der Kontrollen fest. Es ist zusammen mit dem Bundesamt für Landwirtschaft (BLW) dafür besorgt, dass die Kontrollen nach dieser Verordnung mit anderen Kontrollen im Aufgabenbereich dieser Stellen koordiniert werden.[^99]
 
-<sup>5</sup> Es sorgt für einen einheitlichen Vollzug dieser Verordnung durch die Kantone.[^74]
+<sup>5</sup> Es sorgt für einen einheitlichen Vollzug dieser Verordnung durch die Kantone.[^100]
 
-###### Art. 31[^75] Zeitspannen zwischen den Kontrollen
+###### Art. 31[^101] Zeitspannen zwischen den Kontrollen
 
-Die Kontrollen richten sich nach der Verordnung vom 27. Mai 2020[^76] über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände.
+Die Kontrollen richten sich nach der Verordnung vom 27. Mai 2020[^102] über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände.
 
 ###### Art. 32 Mitwirkungspflichten
 
@@ -507,26 +638,26 @@ Die Inhaberinnen und Inhaber tierärztlicher Privatapotheken oder anderer Detail
 
 <sup>2</sup> Die Mitwirkung bei der Kontrolle wird nicht entschädigt.
 
-###### Art. 33[^77] Berichterstattung
+###### Art. 33[^103] Berichterstattung
 
 <sup>1</sup>
 
-Ergänzend zur Erfassung der Kontrolldaten nach Artikel 31 geben die zuständigen kantonalen Behörden regelmässig die folgenden Daten in das Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes nach der Verordnung vom 27. April 2022[^78] über Informationssysteme des BLV für die Lebensmittelkette ein:[^79]
+Ergänzend zur Erfassung der Kontrolldaten nach Artikel 31 geben die zuständigen kantonalen Behörden regelmässig die folgenden Daten in das Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes nach der Verordnung vom 27. April 2022[^104] über Informationssysteme des BLV für die Lebensmittelkette ein:[^105]
 
 - a. die angeordneten Verwaltungsmassnahmen;
 - b. die erfolgten Strafanzeigen.
 
 <sup>2</sup> Das BLV wertet die Daten aus und veröffentlicht sie in geeigneter Form.
 
-###### Art. 34[^80] Anforderungen an die Kontrollorgane
+###### Art. 34[^106] Anforderungen an die Kontrollorgane
 
 <sup>1</sup> Die einzelnen Kontrolleurinnen und Kontrolleure müssen in ihrem Fachgebiet über eine ausreichende Qualifikation sowie über Erfahrung verfügen; darüber hinaus müssen sie sich laufend fortbilden.
 
-<sup>2</sup> Die Kontrolleurinnen und Kontrolleure müssen von den Betrieben, die sie kontrollieren, unabhängig sein. In den Fällen nach Artikel 10 des Bundesgesetzes vom 20. Dezember 1968[^81] über das Verwaltungsverfahren müssen sie in den Ausstand treten.
+<sup>2</sup> Die Kontrolleurinnen und Kontrolleure müssen von den Betrieben, die sie kontrollieren, unabhängig sein. In den Fällen nach Artikel 10 des Bundesgesetzes vom 20. Dezember 1968[^107] über das Verwaltungsverfahren müssen sie in den Ausstand treten.
 
 ## 2. Abschnitt: Anforderungen an die Bearbeitung von Verbrauchsdaten
 
-###### Art. 35[^82] Mitteilungspflicht
+###### Art. 35[^108] Mitteilungspflicht
 
 <sup>1</sup>
 
@@ -536,19 +667,72 @@ Auf Verlangen des BLV haben zur Verfügung zu stellen:
 - b. fachtechnisch verantwortliche Tierärztinnen und Tierärzte, die Fütterungsarzneimittel oder Arzneimittel-Vormischungen verschreiben: die Angaben, die sie im elektronischen Rezeptformular festgehalten haben;
 - c. Behörden und Organisationen: die Daten, die für den Vollzug dieser Verordnung erforderlich sind.
 
-<sup>2</sup> …[^83]
+<sup>2</sup> Die Tierärztinnen und Tierärzte müssen dem BLV die Verschreibung, Abgabe und Anwendung von nicht topischen Antibiotika über das IS ABV nach der ISABV-V[^109] melden.[^110]
 
 ###### Art. 36 Datensammlung
 
-<sup>1</sup> Das BLV bearbeitet die Personendaten nach den Artikeln 16, 33 und 35.[^84]
+<sup>1</sup> Das BLV bearbeitet die Personendaten nach den Artikeln 7‒7*b*, 16, 33 und 35.[^111]
 
 <sup>2</sup> Die nach dieser Verordnung zuständigen Kontrollorgane können selbstständig Personendaten bearbeiten.
 
-<sup>3</sup> Das BLV und das Institut können einander sowie dem BAG und dem BLW die erhobenen Daten zur Verfügung stellen.[^85]
+<sup>2bis</sup> Die zuständigen kantonalen Behörden können sich die im Rahmen des Vollzugs dieser Verordnung erhobenen Daten zur Erfüllung ihrer gesetzlichen Aufgaben gegenseitig zur Verfügung stellen.[^112]
+
+<sup>3</sup> Das BLV und Swissmedic können einander sowie dem BAG und dem BLW die erhobenen Daten zur Verfügung stellen.[^113]
 
 <sup>4</sup> Daten dürfen anonymisiert veröffentlicht werden.
 
-<sup>5</sup> Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 1992[^86] über den Datenschutz.
+<sup>5</sup> Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 1992[^114] über den Datenschutz.
+
+<sup>6</sup> Für die Bearbeitung der Daten zu Verschreibung, Abgabe und Anwendung von nicht topischen Antibiotika gelten die Bestimmungen der ISABV-V<sup>[^115]</sup>.[^116]
+
+## 3. Abschnitt:[^117] Massnahmen bei erhöhtem Antibiotikaverbrauch
+
+###### Art. 36a Auswertung der Antibiotikaverbrauchsdaten
+
+<sup>1</sup> Das BLV berechnet jährlich für jede Nutztierhaltung und für jede Tierarztpraxis und -klinik aus den nach Artikel 4 Absatz 2 ISABV-V[^118] gemeldeten Daten die Vergleichsdaten gemäss Artikel 2 Absatz 1 Buchstabe b Ziffer 1 ISABV-V.
+
+<sup>2</sup> Gestützt auf die Vergleichsdaten legt es Signal- und Aktionswerte fest. Der Signalwert definiert die Grenze zwischen Normalverbrauch und erhöhtem Verbrauch. Der Aktionswert definiert die Grenze zwischen erhöhtem Verbrauch und übermässigem Verbrauch.
+
+<sup>3</sup> Das BLV erlässt technische Weisungen zur Berechnung der Vergleichsdaten sowie zur Festlegung der Aktions- und der Signalwerte.
+
+###### Art. 36b Überprüfung durch die kantonalen Behörden und erste Massnahmen
+
+<sup>1</sup> Die zuständige kantonale Behörde überprüft den Antibiotikaverbrauch der Nutztierhalterinnen und Nutztierhalter sowie der Tierarztpraxen und -kliniken anhand der vom BLV zur Verfügung gestellten Signal- und Aktionswerte.
+
+<sup>2</sup> Sie informiert diejenigen Nutztierhalterinnen und Nutztierhalter oder Tierarztpraxen und -kliniken, deren Vergleichsdaten über dem Signalwert liegen.
+
+###### Art. 36c Massnahmen bei wiederholtem Überschreiten des Aktionswerts
+
+<sup>1</sup>
+
+Nutztierhalterinnen und Nutztierhalter oder Tierarztpraxen und -kliniken, deren Vergleichsdaten innerhalb von drei Jahren zweimal über dem Aktionswert liegen, werden von der zuständigen kantonalen Behörde darüber informiert und müssen auf eigene Kosten:
+
+- a. die Ursachen des erhöhten Antibiotikaverbrauchs abklären; und
+- b. einen schriftlichen Massnahmenplan zur Reduktion des Antibiotikaverbrauchs erstellen und umsetzen.
+
+<sup>2</sup> Nutztierhalterinnen und Nutztierhalter ziehen dazu eine Tierärztin, einen Tierarzt oder einen Tiergesundheitsdienst bei.
+
+<sup>3</sup> Die zuständige kantonale Behörde kann in begründeten Fällen, insbesondere bei Tierarztpraxen und -kliniken mit Spezialisierung auf anfällige Haltungsarten oder bei besonderen betrieblichen Gegebenheiten in den betroffenen Nutztierhaltungen, den Zeitraum von drei Jahren verlängern.
+
+###### Art. 36d Weitere Massnahmen
+
+<sup>1</sup>
+
+Liegen nach der Durchführung der Massnahmen nach Artikel 36*c* innerhalb der darauffolgenden zwei Jahre die Vergleichsdaten wieder über dem Aktionswert, so ordnet die zuständige kantonale Behörde auf Kosten der Adressatin oder des Adressaten die erforderlichen Massnahmen zur Reduktion des Antibiotikaverbrauchs an, insbesondere:
+
+- a.
+  gegenüber Nutztierhalterinnen und Nutztierhaltern:
+  - 1. das Beiziehen einer bestimmten Tierärztin, eines bestimmten Tierarztes oder eines Tiergesundheitsdienstes, insbesondere zur Beurteilung und Begleitung der Umsetzung des Massnahmenplans nach Artikel 36*c* Absatz 1 Buchstabe b,
+  - 2. Auflagen für die Haltung der Nutztiere, insbesondere zu Fütterung, Hygiene, Mast, Besatzdichte, Ausstattung der Ställe und deren Einrichtung sowie weitere prophylaktische Massnahmen,
+  - 3. die Auflage, dass Antibiotika für eine bestimmte Dauer nur durch eine Tierärztin oder einen Tierarzt angewendet werden dürfen,
+  - 4. den Besuch von Weiterbildungskursen;
+- b.
+  gegenüber Tierarztpraxen und -kliniken:
+  - 1. das Beiziehen einer Expertin oder eines Experten, insbesondere zur Beurteilung und Begleitung der Umsetzung des Massnahmenplans nach Artikel 36*c* Absatz 1 Buchstabe b,
+  - 2. den Besuch von Weiterbildungskursen,
+  - 3. die Einschränkung des Bezugs und der Abgabe von Antibiotika.
+
+<sup>2</sup> Die zuständige kantonale Behörde kann in begründeten Fällen, insbesondere bei Tierarztpraxen und -kliniken mit Spezialisierung auf anfällige Haltungsarten oder bei besonderen betrieblichen Gegebenheiten in den betroffenen Nutztierhaltungen, den Zeitraum von zwei Jahren verlängern.
 
 # 6. Kapitel: Schlussbestimmungen
 
@@ -556,23 +740,23 @@ Auf Verlangen des BLV haben zur Verfügung zu stellen:
 
 Die Änderung bisherigen Rechts wird in Anhang 3 geregelt.
 
-###### Art. 38[^87] Änderung der Anhänge 2 und 5
+###### Art. 38[^119] Änderung der Anhänge 2 und 5
 
 Das EDI passt den Anhang 2 und, in Absprache mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung, den Anhang 5 bei Bedarf dem aktuellen Stand von Technik und Wissenschaft an.
 
 ###### Art. 39 Übergangsbestimmungen
 
-<sup>1</sup> …[^88]
+<sup>1</sup> …[^120]
 
 <sup>2</sup> Die Kontrollorgane haben die Anforderungen nach Artikel 34 bis spätestens fünf Jahre nach Inkrafttreten dieser Verordnung zu erfüllen.
 
-<sup>3</sup> …[^89]
+<sup>3</sup> …[^121]
 
 <sup>4</sup> Arzneimittel-Vormischungen, deren Arzneimittelinformation keine Angaben über die Eignung der Mischung im vorgesehenen Verarbeitungsprozess enthalten (Art. 19 Bst. c), dürfen bis 1. Januar 2007 verwendet werden.
 
 <sup>5</sup> Arzneimittel, die nach dem 1. Januar 2005 von einer nicht abgabeberechtigten Person aufbewahrt werden, müssen nach den Artikeln 4 und 5 etikettiert und mit einer Anwendungsanweisung versehen sein.
 
-###### Art. 39a[^90] Übergangsbestimmungen zur Änderung vom 11. März 2016
+###### Art. 39a[^122] Übergangsbestimmungen zur Änderung vom 11. März 2016
 
 <sup>1</sup> Bis das elektronische Rezept vom BLV zur Verfügung steht, gelten die Artikel 16, 17 Absatz 1, 35 Absatz 1 Buchstabe b und 36 Absatz 1 sinngemäss für das in Papierform verwendete Rezept des BLV.
 
@@ -584,9 +768,17 @@ Das EDI passt den Anhang 2 und, in Absprache mit dem Eidgenössischen Departemen
 
 <sup>5</sup> Arzneimittel mit Phenylbutazon dürfen noch bis zum 1. April 2018 an Equiden nach Artikel 12 Absatz 3 verabreicht werden. Es gilt eine Absetzfrist von 6 Monaten.
 
-###### Art. 39b[^91] Übergangsbestimmung zur Änderung vom 16. Dezember 2016
+###### Art. 39b[^123] Übergangsbestimmung zur Änderung vom 16. Dezember 2016
 
 Wirkstoffe, die nach bisherigem Recht in Liste a oder b von Anhang 2 aufgeführt waren und nach neuem Recht nicht mehr gemäss den Anforderungen des bisherigen Rechts verwendet werden dürfen, können noch bis zum 31. Dezember 2020 als Tierarzneimittel an Nutztiere verabreicht werden.
+
+###### Art. 39c[^124] Übergangsbestimmungen zur Änderung vom 3. Juni 2022
+
+<sup>1</sup> Bewilligungen für die Einfuhr von Arzneimitteln, die die Swissmedic vor Inkrafttreten der Änderung vom 3. Juni 2022 erteilt hat, gelten bis zum Ablauf ihrer Gültigkeit.
+
+<sup>2</sup> Bewilligungsgesuche für die Einfuhr von Arzneimitteln, die bis am 31. August 2022 bei der Swissmedic eingereicht werden, werden nach bisherigem Recht beurteilt.
+
+<sup>3</sup> Die Signal- und Aktionswerte nach Artikel 36*a* Absatz 2 werden erstmals für das Jahr 2023, gestützt auf die Vergleichsdaten nach Artikel 36*a* Absatz 1 aus dem Jahr 2022, festgelegt.
 
 ###### Art. 40 Inkrafttreten
 
@@ -600,24 +792,42 @@ Wirkstoffe, die nach bisherigem Recht in Liste a oder b von Anhang 2 aufgeführt
 
 Anhang 1
 
-(Art. 10 Abs. 2)
+(Art. 10 Abs. 4)
 
-# Voraussetzung für eine Abgabe von Tierarzneimitteln <br>im Rahmen einer TAM-Vereinbarung
+# Beurteilungskriterien, Besuchsfrequenzen und <br>Inhalt der TAM-Vereinbarung
 
 ## 1 Beurteilungskriterien
 
-Die Tierärztin oder der Tierarzt, die oder der eine TAM-Vereinbarung abgeschlossen hat, muss anlässlich des Betriebsbesuchs für jede Tierart Folgendes überprüfen und schriftlich dokumentieren:
+<sup>1</sup> Die Tierärztin oder der Tierarzt, die oder der im Rahmen einer TAM-Vereinbarung einen Betriebsbesuch durchführt, muss bei jedem Besuch für jede Tierart Folgendes überprüfen und schriftlich dokumentieren:
 
 - a. die aktuelle Gesundheitssituation im Bestand;
 - b. die seit dem letzten Besuch festgestellten gesundheitlichen Probleme sowie die erfolgten Behandlungen und Nachkontrollen;
 - c. die seit dem letzten Besuch gestellten Indikationen für Prophylaxemassnahmen und Therapien;
-- d. die Aufzeichnungen zum Tierarzneimitteleinsatz sowie die Tierarzneimittelablage im Stall.
+- d. die Aufzeichnungen zum Tierarzneimitteleinsatz sowie die Ablagen der Tierarzneimittel, die im Rahmen der TAM-Vereinbarung abgegeben werden.
+
+<sup>2</sup> Mindestens alle zwei Jahre muss sie oder er die fachgerechte Anwendung, insbesondere die Qualität der Schmerzausschaltung und die Anwendungssicherheit, von Arzneimitteln nach Artikel 8 Absatz 2 überprüfen, wenn solche zur Kastration von Ferkeln abgegeben werden.
 
 ## 2 Minimale Besuchsfrequenzen für Betriebsbesuche
 
-<sup>1</sup> Jeder Betrieb ist je nach Risiko ein bis vier Mal pro Jahr zu besuchen.
+<sup>1</sup> Die Bestandestierärztin oder der Bestandestierarzt führt entsprechend der Betriebskategorie die folgende Anzahl Betriebsbesuche pro Jahr durch:
 
-<sup>2</sup> Das BLV legt Risikokategorien nach einheitlichen Kriterien verbindlich fest. Die zuständige Tierärztin bzw. der zuständige Tierarzt teilt den Betrieb beim Abschluss einer TAM-Vereinbarung in die entsprechende Kategorie ein.
+| Tierart/-kategorie | Produktionsart | Anzahl Plätze | Einstall- prophylaxe mit Antibiotika | Anzahl Besuche |
+|---|---|---|---|---|
+| **Schweine** | Ferkelaufzucht | ≥ 200 |  | mind. 2 Besuche/Jahr |
+|  | Mutterschweine | ≥ 50 |  | mind. 2 Besuche/Jahr |
+|  |  | ≥ 100 | nein | möglichst bei jeder Einstallung, mind. 2 Besuche/Jahr |
+|  | Mastschweine | ≥ 100 | ja | möglichst bei jeder Einstallung,<br>ab > 4 Einstallungen/Jahr mind. 4 Besuche bei verschiedenen Einstallgruppen übers Jahr verteilt |
+| **Kälber** | Kälbermast | ≥ 25 | nein | möglichst bei jeder Einstallung, mind. 2 Besuche/Jahr |
+|  |  | ≥ 25 | ja | möglichst bei jeder Einstallung, ab > 4 Einstallungen/Jahr mind. 4 Besuche bei verschiedenen Einstallgruppen übers Jahr verteilt |
+| **Übrige****Rinder****und Schweine** |  |  |  | mind. 1 Besuch/Jahr |
+| **Geflügel<br>**(Mastpoulets, Legehennen) |  |  |  | mind. 1 Besuch/Jahr |
+| **Kleine****Wiederkäuer** |  |  |  | mind. 1 Besuch/Jahr |
+| **Wildtiere** |  |  |  | mind. 1 Besuch/Jahr |
+| **Fische** |  |  |  | mind. 1 Besuch/Jahr |
+| **Kaninchen** |  |  |  | mind. 1 Besuch/Jahr |
+| **Andere** |  |  |  | mind. 1 Besuch/Jahr |
+
+<sup>2</sup> …
 
 <sup>3</sup> Die Betriebsbesuche sind angemessen auf das Jahr zu verteilen. Sie werden grundsätzlich zusammen mit einem Bestandesbesuch vorgenommen, der sich aus medizinischen Gründen als notwendig erweist. In Mastbetrieben mit Rein-Raus-Verfahren müssen die Besuche auf die verschiedenen Mastumtriebe verteilt werden.
 
@@ -626,6 +836,8 @@ Die Tierärztin oder der Tierarzt, die oder der eine TAM-Vereinbarung abgeschlos
 <sup>1</sup> Die TAM-Vereinbarung muss für die Dauer von mindestens einem Jahr abgeschlossen werden.
 
 <sup>2</sup> Die Tierärztin oder der Tierarzt sorgt dafür, dass ein lückenloser Notfalldienst gewährleistet ist, und hat ihren oder seinen Sitz in der Regel in der Region der Nutztierhalterin oder des Nutztierhalters.
+
+<sup>3</sup> In der TAM-Vereinbarung muss die Kategorie des Betriebs in Bezug auf die Besuchsfrequenzen festgehalten werden.
 
 ## 4 Aufbewahrungspflicht
 
@@ -643,7 +855,7 @@ Anhang 2
 
 Die Liste enthält Wirkstoffe, die unter Einhaltung der aufgeführten Anwendungszwecke und Verabreichungsarten als Tierarzneimittel an Nutztiere verabreicht werden dürfen und keine Festlegung von Absetzfristen erfordern.
 
-Die in dieser Liste aufgeführten Wirkstoffe dürfen zur Herstellung eines Tierarzneimittels nach Artikel 9 Absatz 2 Buchstaben a–c<sup>bis</sup> HMG[^92] für Nutztiere verwendet werden.
+Die in dieser Liste aufgeführten Wirkstoffe dürfen zur Herstellung eines Tierarzneimittels nach Artikel 9 Absatz 2 Buchstaben a–c<sup>bis</sup> HMG[^125] für Nutztiere verwendet werden.
 
 ## 1 Anwendungszweck
 
@@ -850,7 +1062,7 @@ Anhang 3
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^93]
+…[^126]
 
 Anhang 4
 
@@ -879,94 +1091,127 @@ Arzneimittel, die folgende antimikrobiellen Wirkstoffe enthalten, dürfen nicht 
 
 [^1]: SR 812.21
 [^2]: SR 817.0
-[^3]: Fassung gemäss Ziff. I 3 der V vom 12. Jan. 2022 über Anpassungen an das neue Tierarzneimittelrecht der EU, in Kraft seit 28. Jan. 2022 (AS 2022 16).
+[^3]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
 [^4]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^5]: Fassung gemäss Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5451).
-[^6]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011 (AS 2010 2311).
+[^5]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^6]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
 [^7]: Eingefügt durch Ziff. I der V vom 11. März 2016 (AS 2016 961). Aufgehoben durch Art. 20 Ziff. 1 der V vom 31. Okt. 2018 über das Informationssystem Antibiotika in der Veterinärmedizin, mit Wirkung seit 1. Jan. 2019 (AS 2018 4353).
-[^8]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^8]: Eingefügt durch Ziff. I der V vom 11. März 2016 (AS 2016 961). Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
 [^9]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
 [^10]: SR 812.212.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
-[^11]: Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010 (AS 2010 1299).
-[^12]: Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010 (AS 2010 1299).
-[^13]: Eingefügt durch Ziff. I der V vom 24. März 2010 (AS 2010 1299). Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^14]: Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010 (AS 2010 1299).
-[^15]: Fassung gemäss Anhang 8 Ziff. II 4 der Arzneimittel-Bewilligungsverordnung vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5029).
-[^16]: SR 0.811.119.136, SR 0.811.119.163, SR 0.811.119.349, SR 0.811.119.454.1
-[^17]: SR 455.1
-[^18]: Fassung gemäss Anhang 6 Ziff. II 5 der Tierschutzverordnung vom 23. April 2008, in Kraft seit 1. Sept. 2008 (AS 2008 2985).
-[^19]: Fassung gemäss Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5451).
-[^20]: SR 812.21
-[^21]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^22]: Fassung gemäss Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5451).
-[^23]: Aufgehoben durch Anhang 8 Ziff. II 4 der Arzneimittel-Bewilligungsverordnung vom 14. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 5029).
-[^24]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^25]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^26]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^27]: Ursprünglich: Art. 10a. Eingefügt durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005 (AS 2005 5451). Fassung gemäss Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
-[^28]: SR 817.02
-[^29]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^30]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^31]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^32]: Fassung gemäss Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
-[^33]: SR 817.02
-[^34]: Aufgehoben durch Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, mit Wirkung seit 1. Mai 2017 (AS 2017 283).
-[^35]: Verordnung (EU) Nr. 122/2013 der Kommission vom 12. Februar 2013 zur Änderung der Verordnung (EG) Nr. 1950/2006 zur Erstellung eines Verzeichnisses von für die Behandlung von Equiden wesentlichen Stoffen gemäss der Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel, ABl. L 42 vom 13.2.2013, S. 1.
-[^36]: Fassung gemäss Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
-[^37]: Fassung gemäss Ziff. I 3 der V vom 12. Jan. 2022 über Anpassungen an das neue Tierarzneimittelrecht der EU, in Kraft seit 28. Jan. 2022 (AS 2022 16).
-[^38]: SR 817.02
-[^39]: Fassung gemäss Ziff. I 3 der V vom 12. Jan. 2022 über Anpassungen an das neue Tierarzneimittelrecht der EU, in Kraft seit 28. Jan. 2022 (AS 2022 16).
+[^11]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^12]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^13]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^14]: Ausdruck gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349). Die Anpassung wurde im ganzen Text vorgenommen.
+[^15]: Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010 (AS 2010 1299).
+[^16]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^17]: Eingefügt durch Ziff. I der V vom 24. März 2010 (AS 2010 1299). Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^18]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^19]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^20]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^21]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^22]: SR 0.811.119.136, 0.811.119.163, 0.811.119.349, 0.811.119.454.1, 0.142.112.681
+[^23]: SR 812.212.1
+[^24]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^25]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^26]: SR 812.214.4
+[^27]: SR 916.408
+[^28]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^29]: SR 455.1
+[^30]: Fassung gemäss Anhang 6 Ziff. II 5 der Tierschutzverordnung vom 23. April 2008, in Kraft seit 1. Sept. 2008 (AS 2008 2985).
+[^31]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^32]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^33]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^34]: SR 812.21
+[^35]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^36]: Fassung gemäss Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5451).
+[^37]: Aufgehoben durch Anhang 8 Ziff. II 4 der Arzneimittel-Bewilligungsverordnung vom 14. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 5029).
+[^38]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^39]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
 [^40]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^41]: Fassung gemäss Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
-[^42]: Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010 (AS 2010 1299).
-[^43]: Fassung gemäss Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
-[^44]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011 (AS 2010 2311).
-[^45]: SR 916.401
-[^46]: Fassung gemäss Anhang 2 Ziff. II 1 der TVD-Verordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5453).
-[^47]: Fassung gemäss Anhang 2 Ziff. II 1 der TVD-Verordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5453).
-[^48]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^49]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^50]: Fassung gemäss Art. 20 Ziff. 1 der V vom 31. Okt. 2018 über das Informationssystem Antibiotika in der Veterinärmedizin, in Kraft seit 1. Jan. 2019 (AS 2018 4353).
-[^51]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^52]: SR 812.212.1
-[^53]: Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010 (AS 2010 1299).
-[^54]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^55]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^56]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^57]: SR 930.11
-[^58]: Fassung gemäss Anhang 4 Ziff. II 3 der V über die Produktesicherheit vom 19. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2583).
-[^59]: SR 916.401
-[^60]: SR 916.404.1
-[^61]: Fassung gemäss Anhang 3 Ziff. II 3 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
-[^62]: [AS 2005 5493; 2006 4807, 4809; 2007 561 Anhang 2 Ziff. 2, 2711 Ziff. II 1; 2008 5169; 2011 2699 Anhang 8 Ziff. II 2, 5453 Anhang 2 Ziff. II 2; 2013 3041 Ziff. I 8; 2014 1691 Anhang 3 Ziff. II 6; 2015 3629, 5201 Anhang Ziff. II 3. AS 2017 411 Art. 62 Abs. 1]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.190).
-[^63]: Fassung gemäss Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5451).
-[^64]: Fassung gemäss Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5451).
-[^65]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^66]: Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010 (AS 2010 1299).
-[^67]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^68]: Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010 (AS 2010 1299).
-[^69]: Fassung gemäss Anhang 2 Ziff. 2 der Kontrollkoordinationsverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
-[^70]: Fassung gemäss Anhang Ziff. 4 der Inspektionskoordinationsverordnung vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6167).
-[^71]: SR 916.020
-[^72]: Fassung gemäss Anhang 2 Ziff. 2 der Kontrollkoordinationsverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
-[^73]: Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1455).
-[^74]: Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1455).
-[^75]: Fassung gemäss Anhang 4 Ziff. 3 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
-[^76]: SR 817.032
-[^77]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^78]: SR 916.408
-[^79]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
-[^80]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^81]: SR 172.021
-[^82]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^83]: Aufgehoben durch Art. 20 Ziff. 1 der V vom 31. Okt. 2018 über das Informationssystem Antibiotika in der Veterinärmedizin, mit Wirkung seit 1. Jan. 2019 (AS 2018 4353).
-[^84]: Fassung gemäss Art. 20 Ziff. 1 der V vom 31. Okt. 2018 über das Informationssystem Antibiotika in der Veterinärmedizin, in Kraft seit 1. Jan. 2019 (AS 2018 4353).
-[^85]: Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1455).
-[^86]: SR 235.1
-[^87]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^88]: Aufgehoben durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5451).
-[^89]: Aufgehoben durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5451).
-[^90]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
-[^91]: Eingefügt durch Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
-[^92]: SR 812.21
-[^93]: Die Änderungen können unter AS 2004 4057 konsultiert werden.
+[^41]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^42]: Ursprünglich: Art. 10a. Eingefügt durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005 (AS 2005 5451). Fassung gemäss Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
+[^43]: SR 817.02
+[^44]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^45]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^46]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^47]: Fassung gemäss Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
+[^48]: SR 817.02
+[^49]: Aufgehoben durch Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, mit Wirkung seit 1. Mai 2017 (AS 2017 283).
+[^50]: Verordnung (EU) Nr. 122/2013 der Kommission vom 12. Februar 2013 zur Änderung der Verordnung (EG) Nr. 1950/2006 zur Erstellung eines Verzeichnisses von für die Behandlung von Equiden wesentlichen Stoffen gemäss der Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel, ABl. L 42 vom 13.2.2013, S. 1.
+[^51]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^52]: Fassung gemäss Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
+[^53]: Fassung gemäss Ziff. I 3 der V vom 12. Jan. 2022 über Anpassungen an das neue Tierarzneimittelrecht der EU, in Kraft seit 28. Jan. 2022 (AS 2022 16).
+[^54]: SR 817.02
+[^55]: Fassung gemäss Ziff. I 3 der V vom 12. Jan. 2022 über Anpassungen an das neue Tierarzneimittelrecht der EU, in Kraft seit 28. Jan. 2022 (AS 2022 16).
+[^56]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^57]: Fassung gemäss Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
+[^58]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^59]: Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011 (AS 2010 2311).
+[^60]: SR 916.401
+[^61]: Fassung gemäss Anhang 2 Ziff. II 1 der TVD-Verordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5453).
+[^62]: Fassung gemäss Anhang 2 Ziff. II 1 der TVD-Verordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5453).
+[^63]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^64]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^65]: SR 812.214.4
+[^66]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^67]: Fassung gemäss Art. 20 Ziff. 1 der V vom 31. Okt. 2018 über das Informationssystem Antibiotika in der Veterinärmedizin, in Kraft seit 1. Jan. 2019 (AS 2018 4353).
+[^68]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^69]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^70]: SR 812.212.1
+[^71]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^72]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^73]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^74]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^75]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^76]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^77]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^78]: SR 930.11
+[^79]: Fassung gemäss Anhang 4 Ziff. II 3 der V über die Produktesicherheit vom 19. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2583).
+[^80]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^81]: SR 916.401
+[^82]: SR 916.404.1
+[^83]: Fassung gemäss Anhang 3 Ziff. II 3 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^84]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^85]: SR 817.190
+[^86]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^87]: Fassung gemäss Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5451).
+[^88]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^89]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^90]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^91]: Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010 (AS 2010 1299).
+[^92]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^93]: Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010 (AS 2010 1299).
+[^94]: Fassung gemäss Anhang 2 Ziff. 2 der Kontrollkoordinationsverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+[^95]: Fassung gemäss Anhang Ziff. 4 der Inspektionskoordinationsverordnung vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6167).
+[^96]: SR 916.020
+[^97]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^98]: Fassung gemäss Anhang 2 Ziff. 2 der Kontrollkoordinationsverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+[^99]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^100]: Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1455).
+[^101]: Fassung gemäss Anhang 4 Ziff. 3 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
+[^102]: SR 817.032
+[^103]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^104]: SR 916.408
+[^105]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^106]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^107]: SR 172.021
+[^108]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^109]: SR 812.214.4
+[^110]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^111]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^112]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^113]: Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1455).
+[^114]: SR 235.1
+[^115]: SR 812.214.4
+[^116]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^117]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^118]: SR 812.214.4
+[^119]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^120]: Aufgehoben durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5451).
+[^121]: Aufgehoben durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5451).
+[^122]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+[^123]: Eingefügt durch Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
+[^124]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^125]: SR 812.21
+[^126]: Die Änderungen können unter AS 2004 4057 konsultiert werden.
