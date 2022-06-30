@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.81"
 title: "Verordnung über die Sicherheit und den Gesundheitsschutz am Arbeitsplatz in der Kantonsverwaltung"
 lang: "de"
-version: "2015-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.81/versions/5004/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.81/versions/7499/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6263"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Sicherheit und den Gesundheitsschutz am Arbeitsplatz in der Kantonsverwaltung
 
-vom 24.04.2007 (Fassung in Kraft getreten am 01.06.2015)
+vom 24.04.2007 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -76,12 +76,12 @@ beschliesst:
 
 - a) der Chefin oder dem Chef der Fachstelle nach Artikel 10; diese Person führt den Vorsitz;
 - b) der Kantonsärztin oder dem Kantonsarzt;
-- c) der Kantonsarchitektin oder dem Kantonsarchitekten;
+- c) der Chefin oder dem Chef des Hochbauamtes;
 - d) der Kantonschemikerin oder dem Kantonschemiker;
-- e) der für die Schulbauten verantwortliche Person;
-- f) zwei Personalvertreterinnen oder Personalvertretern.
+- e) der Kantonsingenieurin oder dem Kantonsingenieur;
+- f) drei Personalvertreterinnen oder Personalvertretern.
 
-<sup>2</sup> Die Personalvertreterinnen und -vertreter müssen Staatsangestellte sein; sie werden vom Dachverband des Personals öffentlicher Dienste des Kantons Freiburg oder der Vereinigung der höheren Kader und Magistratspersonen des Staates Freiburg ausgewählt.
+<sup>2</sup> Die drei Personalvertreterinnen und -vertreter, von denen mindestens zwei Staatsangestellte sein müssen, werden im Einvernehmen zwischen den anerkannten Sozialpartnern ausgewählt. Kommt keine Einigung zustande, so entscheidet der Staatsrat auf Empfehlung seiner Delegation für das Personalwesen.
 
 <sup>3</sup> Die SGA-Kommission kann als Mitglieder mit beratender Stimme bezeichnen:
 
@@ -210,6 +210,10 @@ beschliesst:
 |---|---|---|---|---|
 | 24.04.2007 | Erlass | Grunderlass | 01.05.2007 | 2007_050 |
 | 10.07.2015 | Art. 7 | geändert | 01.06.2015 | 2015_076 |
+| 24.05.2022 | Art. 7 Abs. 1, c) | geändert | 01.07.2022 | 2022_063 |
+| 24.05.2022 | Art. 7 Abs. 1, e) | geändert | 01.07.2022 | 2022_063 |
+| 24.05.2022 | Art. 7 Abs. 1, f) | geändert | 01.07.2022 | 2022_063 |
+| 24.05.2022 | Art. 7 Abs. 2 | geändert | 01.07.2022 | 2022_063 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -217,3 +221,7 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 24.04.2007 | 01.05.2007 | 2007_050 |
 | Art. 7 | geändert | 10.07.2015 | 01.06.2015 | 2015_076 |
+| Art. 7 Abs. 1, c) | geändert | 24.05.2022 | 01.07.2022 | 2022_063 |
+| Art. 7 Abs. 1, e) | geändert | 24.05.2022 | 01.07.2022 | 2022_063 |
+| Art. 7 Abs. 1, f) | geändert | 24.05.2022 | 01.07.2022 | 2022_063 |
+| Art. 7 Abs. 2 | geändert | 24.05.2022 | 01.07.2022 | 2022_063 |
