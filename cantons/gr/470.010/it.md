@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "470.010"
 title: "Verordnung über die Förderung von Sport und Bewegung"
 lang: "it"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/207256/it"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/245163/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9896"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sulla promozione dello sport e dell'attività fisica
 (Ordinanza sulla promozione dello sport)
-del 7 luglio 2015 (stato 1 agosto 2015)
+del 7 luglio 2015 (stato 1 luglio 2022)
 
 emanata dal Governo il 7 luglio 2015
 visto l'art. 45 della Costituzione cantonale1)
@@ -33,10 +33,10 @@ Principi di promozione
 Il Cantone promuove in particolare le offerte di sport e movimento senza scopo di
 lucro proposte da federazioni, associazioni e istituzioni.
 2
-Esso promuove offerte di sport e movimento indipendenti da associazioni se tali offerte sono di ampio impatto, nonché offerte per bambini, adolescenti e persone disa bili.
+Esso promuove offerte di sport e movimento indipendenti da associazioni se tali
+offerte sono di ampio impatto, nonché offerte per bambini, adolescenti e persone disabili.
 3
-Viene data particolare attenzione alla regolarità delle attività sportive e all'iniziativa
-personale.
+Viene data particolare attenzione alla regolarità delle attività sportive e all'iniziati va personale.
 
 1)
 
@@ -64,7 +64,7 @@ b)
 definire punti chiave concreti per la promozione dello sport e illustrare misure
 per il raggiungimento di questi punti chiave;
 c)
-tenere conto della collaborazione tra Cantone, comuni e privati, dei programmi e dei progetti per la promozione dello sport e del movimento, degli impian ti sportivi, dello sport di massa, dello sport di competizione, nonché degli
+tenere conto della collaborazione tra Cantone, comuni e privati, dei programmi e dei progetti per la promozione dello sport e del movimento, degli impianti sportivi, dello sport di massa, dello sport di competizione, nonché degli
 eventi sportivi;
 d)
 considerare l'attuazione della legislazione sullo sport della Confederazione e
@@ -121,7 +121,7 @@ contributi superiori a 50 000 franchi.
 Art. 11
 Impiego dei mezzi, settori di promozione
 1
-I mezzi del finanziamento speciale sport vengono utilizzati per la promozione di at tività sportive e per la creazione di presupposti favorevoli alle attività sportive con
+I mezzi del finanziamento speciale sport vengono utilizzati per la promozione di attività sportive e per la creazione di presupposti favorevoli alle attività sportive con
 riferimento al Cantone dei Grigioni.
 Art. 12
 Aventi diritto a contributi
@@ -141,13 +141,13 @@ comuni del Cantone dei Grigioni.
 Art. 13
 Contributi forfetari
 1
-Contributi forfetari conformemente all'articolo 6 lettera a della legge sulla promozione dello sport1) possono essere assegnati alle organizzazioni sportive seguenti:
+Contributi forfetari conformemente all'articolo 6 lettera a della legge sulla promozione dello sport2) possono essere assegnati alle organizzazioni sportive seguenti:
 a)
 federazioni sportive cantonali;
 b)
 associazioni sportive, qualora non esista una federazione sportiva cantonale
 per questa specialità.
-1)
+2)
 
 CSC 470.000
 
@@ -217,7 +217,7 @@ Esso promuove gli effetti integrativi dello sport.
 Art. 19
 Responsabilità
 1
-Lo sport scolastico facoltativo viene svolto sotto la responsabilità degli enti scolastici. Il Cantone può realizzare proprie offerte nel quadro dello sport scolastico fa coltativo.
+Lo sport scolastico facoltativo viene svolto sotto la responsabilità degli enti scolastici. Il Cantone può realizzare proprie offerte nel quadro dello sport scolastico facoltativo.
 Art. 20
 Contributi
 1
@@ -241,6 +241,58 @@ Centri di prestazioni
 Il Cantone promuove lo sport di competizione in particolare tramite contributi a
 centri di prestazioni nazionali o regionali nel Cantone dei Grigioni.
 
+7a. Reti locali di sport e movimento *
+Art. 21a *
+Ente responsabile e scopo
+1
+L'ente responsabile di una rete locale di sport e movimento è un comune, una corporazione di comuni o una regione.
+2
+Le reti locali di sport e movimento servono in particolare:
+a)
+alla messa in rete e al coordinamento di tutti gli attori del settore sportivo nel
+comprensorio di un ente responsabile;
+5
+
+470.010
+b)
+c)
+
+alla creazione di buone condizioni quadro per lo sport e il movimento;
+alla promozione del movimento e dello sport per tutta la popolazione.
+
+Art. 21b *
+Presupposti per i contributi
+1
+Nel comprensorio dell'ente responsabile vivono almeno 750 persone. Per il calcolo
+è determinante l'attuale statistica della popolazione dell'Ufficio federale di statistica
+al momento della sottoscrizione dell'accordo di prestazioni.
+2
+L'ente responsabile decide in merito alla costituzione o allo sviluppo di un servizio
+per il coordinamento dello sport con la creazione di un impiego in misura di almeno
+il dieci per cento.
+3
+È disponibile un accordo di prestazioni sottoscritto dall'ente responsabile e dal Dipartimento, comprendente una copia del contratto di lavoro.
+4
+La costituzione e lo sviluppo della rete locale di sport e movimento non serve né
+all'adempimento di impegni di diritto pubblico né a scopi prevalentemente turistici e
+commerciali.
+Art. 21c *
+Ammontare e durata dei contributi, computabilità
+1
+A partire dal momento dell'entrata in carica del coordinatore sportivo, il Cantone
+versa contributi a favore della costituzione e dello sviluppo di reti locali di sport e
+movimento sotto forma di una forfetaria pari al massimo a 13 000 franchi all'anno
+per ogni dieci per cento di impiego e per la durata massima di quattro anni.
+L'ammontare della forfetaria dipende dalla massa salariale lorda effettiva (arrotondata per eccesso a fr. 1000) e viene stabilito nell'accordo di prestazioni.
+2
+Per i contributi sono computabili:
+a)
+al massimo un dieci per cento di impiego ogni 1000 abitanti (numero di abitanti arrotondato a 500);
+b)
+al massimo il 50 per cento del volume di lavoro impiegato per il coordinamento sportivo in conformità all'articolo 21a capoverso 2.
+3
+Non sono computabili le percentuali di impiego del coordinatore sportivo in conformità all'articolo 21b capoverso 4.
+
 8. Premi
 Art. 22
 Soggetti premiati
@@ -248,7 +300,7 @@ Soggetti premiati
 A persone singole, squadre od organizzazioni possono essere assegnati il Premio
 grigionese per lo sport e altri premi, se hanno fornito prestazioni d'eccellenza in ambito sportivo e se hanno un legame particolare con il Cantone dei Grigioni.
 
-5
+6
 
 470.010
 Art. 23
@@ -256,7 +308,7 @@ Art. 23
 Premio grigionese per lo sport e altri premi
 1. Montepremi
 1
-Il Premio grigionese per lo sport ammonta a 10 000 franchi. La dotazione degli al tri premi viene fissata dal Governo dietro raccomandazione della Commissione per
+Il Premio grigionese per lo sport ammonta a 10 000 franchi. La dotazione degli altri premi viene fissata dal Governo dietro raccomandazione della Commissione per
 la promozione dello sport.
 Art. 24
 2. Procedura di selezione
@@ -295,7 +347,7 @@ a)
 consiglia il Dipartimento e il Governo in questioni relative alla promozione
 dello sport, in particolare nell'elaborazione e nel riesame della strategia per la
 promozione dello sport;
-6
+7
 
 470.010
 b)
@@ -309,8 +361,8 @@ Indennizzo
 1
 I membri della Commissione per la promozione dello sport sono considerati collaboratori a titolo accessorio e vengono indennizzati con i mezzi del finanziamento
 speciale sport conformemente alla classe 4 dell'articolo 70 capoverso 1 della legge
-sul personale1). Fa inoltre stato l'ordinanza per i collaboratori a titolo accessorio del
-Cantone dei Grigioni2).
+sul personale3). Fa inoltre stato l'ordinanza per i collaboratori a titolo accessorio del
+Cantone dei Grigioni4).
 
 11. Disposizioni finali
 Art. 31
@@ -336,50 +388,90 @@ allo sport per bambini in età prescolare;
 c)
 ai contributi a favore dello sport scolastico facoltativo.
 
-1)
-2)
+3)
+4)
+
+8
 
 CSC 170.400
 CSC 170.420
-
-7
 
 470.010
 
 Tabella modifiche - Secondo decisione
 Decisione
 07.07.2015
-
-8
+07.06.2022
+07.06.2022
+07.06.2022
+07.06.2022
 
 Entrata in vigore
 01.08.2015
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 
 Elemento
 atto normativo
+Titolo 7a.
+Art. 21a
+Art. 21b
+Art. 21c
 
 Cambiamento
 prima versione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2015-031
+2022-024
+2022-024
+2022-024
+2022-024
+
+9
 
 470.010
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Titolo 7a.
+Art. 21a
+Art. 21b
+Art. 21c
+
+10
 
 Decisione
 07.07.2015
+07.06.2022
+07.06.2022
+07.06.2022
+07.06.2022
 
 Entrata in vigore
 01.08.2015
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 
 Cambiamento
 prima versione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2015-031
-
-9
+2022-024
+2022-024
+2022-024
+2022-024
