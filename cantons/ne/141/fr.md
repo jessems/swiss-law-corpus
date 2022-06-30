@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "141"
 title: "Loi sur les droits politiques"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208713/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219710/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11869"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur les droits politiques (LDP)
 
 Etat au
-1er septembre 2021
+1er juillet 2022
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission
@@ -65,7 +65,7 @@ Art. 33) Sont électrices et électeurs en matière communale, s'ils sont âgés
 a) les Suissesses et les Suisses domiciliés dans la commune;
 
 RLN XI 90
-1) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002, L du 4
+1) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002, L du 4
 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003 et L du 3 novembre 2009 (FO
 2009 N° 45) avec effet au 1er mai 2011
 2) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
@@ -223,8 +223,8 @@ Délai d'envoi
 
 9)
 
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et modifié
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003 et modifié
 par L du 25 mars 2003 (FO 2003 No 27)
 Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
 
@@ -382,8 +382,8 @@ convoque les électrices et électeurs par arrêté publié dans la Feuille offi
 sur le site Internet de l'Etat.
 15)
 
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, modifié par
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003, modifié par
 L du 4 septembre 2007 (FO 2007 N° 68) et L du 23 juin 2015 (FO 2015 N° 27) avec effet au
 1er novembre 2015
 17) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003 et L du 30
@@ -1356,7 +1356,7 @@ par la Chancellerie de la Confédération, le 26 juin 2014 et L du 21 février 2
 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021,
 respectivement à l’élection des Conseils généraux de 2020
 63) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003, L du 30
-avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie
+avril 2014 (FO 2014 N° 20) avec effet au 1 er septembre 2014, approuvée par la Chancellerie
 de la Confédération, le 26 juin 2014 et L du 21 février 2017 (FO 2017 N° 14); s’applique pour
 la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection
 des Conseils généraux de 2020
@@ -1879,7 +1879,7 @@ législature:
 83)
 
 Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011
-Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011 et L du 23
+Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011 et L du 23
 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015
 85) Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011
 86) Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 er mai 2011 et modifié par
@@ -2465,14 +2465,14 @@ Saisi d'une proposition générale, le Grand Conseil peut:
 a) l'approuver et y donner suite. Il rédige alors un projet qui est soumis au vote
 du peuple;
 b) la soumettre directement au vote du peuple accompagnée ou non d'une
-proposition de rejet et, le cas échéant, d'un contre-projet. En cas
-d'acceptation par le peuple, il lui soumet un projet rédigé dans un délai de
-deux ans.
+proposition de rejet et, le cas échéant, d'un contre-projet au sens de l’article
+111a. En cas d'acceptation par le peuple, il lui soumet un projet rédigé dans
+un délai de deux ans.
 3
 
 Saisi d'un projet rédigé, le Grand Conseil décide s'il l'approuve ou non. Le projet
 est alors soumis au vote du peuple accompagné ou non d'une proposition de
-rejet et, le cas échéant, d'un contre-projet.
+rejet et, le cas échéant, d'un contre-projet au sens de l’article 111a.
 4
 
 La partie révisée de la Constitution est soumise à la sanction populaire dans un
@@ -2492,24 +2492,25 @@ Saisi d'une proposition générale, le Grand Conseil peut:
 a) l'approuver et y donner suite. Il rédige alors un texte qu'il adopte dans une loi
 ou un décret;
 b) la soumettre directement au vote du peuple accompagnée ou non d'une
-proposition de rejet et, le cas échéant, d'un contre-projet. En cas
-d'acceptation par le peuple, il rédige dans un délai de deux ans un texte qu'il
-adopte dans une loi ou un décret.
+proposition de rejet et, le cas échéant, d'un contre-projet au sens de l’article
+111a. En cas d'acceptation par le peuple, il rédige dans un délai de deux ans
+un texte qu'il adopte dans une loi ou un décret.
 3
 
 Saisi d'un projet rédigé, le Grand Conseil peut:
 
 a) l'approuver par une loi ou un décret;
 b) ne pas l'approuver. Le projet est alors soumis au vote du peuple accompagné
-ou non d'une proposition de rejet et, le cas échéant, d'un contre-projet.
+ou non d'une proposition de rejet et, le cas échéant, d'un contre-projet au
+sens de l’article 111a.
 4
 
-En cas de retrait de l'initiative, le contre-projet est soumis au référendum
-facultatif.
+Abrogé.
+
+Les projets et contre-projets au sens de l’article 111a soumis au vote populaire
+le sont au plus tard six mois après la décision du Grand Conseil.
 5
 
-Les projets et contre-projets soumis au vote populaire le sont au plus tard six
-mois après la décision du Grand Conseil.
 Retrait d'une
 initiative
 
@@ -2524,8 +2525,12 @@ Le retrait est décidé par le comité d'initiative.
 
 La déclaration de retrait doit être signée par la majorité des membres du comité.
 
-113) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
-114) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+113) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et L du 24 mai
+
+2022 (FO 2022 N° 21) avec effet au 1er juillet 2022
+114) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et L du 24 mai
+
+2022 (FO 2022 N° 21) avec effet au 1er juillet 2022
 
 31
 
@@ -2534,10 +2539,28 @@ La déclaration de retrait doit être signée par la majorité des membres du co
 
 Elle est communiquée à la chancellerie d'Etat et fait l'objet d'une publication
 dans la Feuille officielle.
+Contre-projet
+
+Art. 111a115) 1Dans la présente loi, on entend par contre-projet un contre-projet
+direct, à savoir celui soumis au vote du peuple en même temps que l’initiative.
+2
+
+Le contre-projet sous forme de proposition générale ou de projet rédigé peutêtre de rang législatif, constitutionnel ou sous forme de décret.
+En cas de retrait d’une initiative accompagnée:
+
+3
+
+a) d’un contre-projet sous forme de proposition générale, le Grand Conseil
+rédige, dans un délai de deux ans, un texte qu’il adopte dans une loi ou un
+décret;
+b) d’un contre-projet sous forme de projet rédigé, le contre-projet est, cas
+échéant publié dans la feuille officielle et soumis aux règles habituelles
+concernant le référendum (art. 42 et 44 Cst.NE116)), mais au minimum au
+référendum facultatif.
 Mesures de
 publicité
 
-Art. 112115) 1Le Conseil d'Etat assure à l'initiative et, le cas échéant, au contreprojet une publicité objective suffisante. L'avis du comité d'initiative doit être
+Art. 112117) 1Le Conseil d'Etat assure à l'initiative et, le cas échéant, au contreprojet une publicité objective suffisante. L'avis du comité d'initiative doit être
 exposé.
 2
 
@@ -2573,7 +2596,16 @@ CHAPITRE 2
 Initiative populaire en matière communale
 Principe et objet
 
-Art. 115116) 1Dix pour-cent des électeurs ou des électrices de la commune
+115) Introduit par L du 24 mai 2022 (FO 2022 N° 21) avec effet au 1 er juillet 2022
+116) RSN 101
+117) Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991, L du 4 novembre
+
+2003 (FO 2003 N° 87) et L du 4 septembre 2007 (FO 2007 N° 68)
+
+32
+
+141
+Art. 115118) 1Dix pour-cent des électeurs ou des électrices de la commune
 peuvent demander l'adoption, la modification ou l'abrogation d'un règlement
 communal, d'une décision du Conseil général (à l'exclusion des nominations) ou
 d'un projet quelconque intéressant la commune.
@@ -2587,25 +2619,13 @@ Abrogé.
 
 Exercice du droit
 
-Art. 116117) 1Toute initiative doit être annoncée par écrit au Conseil communal,
+Art. 116119) 1Toute initiative doit être annoncée par écrit au Conseil communal,
 accompagnée d'un exemplaire des listes de signatures.
 2
 
 Si la liste satisfait aux conditions légales, le Conseil communal publie sans
 retard dans la Feuille officielle le titre et le texte de l'initiative, ainsi que la liste
 des membres du comité d'initiative.
-
-115) Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991, L du 4 novembre
-
-2003 (FO 2003 N° 87) et L du 4 septembre 2007 (FO 2007 N° 68)
-116) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et L du 28 mars
-
-2006 (FO 2006 N° 26)
-117) Teneur selon L du 28 mars 2006 (FO 2006 N° 26) et L du 30 mai 2006 (FO 2006 N° 42)
-
-32
-
-141
 3
 
 Les listes de signatures doivent être déposées en une seule fois au Conseil
@@ -2621,7 +2641,7 @@ Le Conseil communal contrôle si l'initiative a recueilli dans le délai le nomb
 de signatures valables; le Conseil général décide de sa recevabilité matérielle.
 Renvoi
 
-Art. 117118) 1Les dispositions sur l'initiative législative en matière cantonale
+Art. 117120) 1Les dispositions sur l'initiative législative en matière cantonale
 sont applicables par analogie.
 2
 
@@ -2632,11 +2652,11 @@ résultats et lorsque l'initiative revêt la forme d'une proposition générale 
 est soumise au vote du peuple, le Conseil général a un an pour y satisfaire si
 elle est acceptée.
 
-CHAPITRE 3119)
+CHAPITRE 3121)
 Motion populaire cantonale
 Principe et objet
 
-Art. 117a120) 1Cent électrices ou électeurs peuvent adresser une motion
+Art. 117a122) 1Cent électrices ou électeurs peuvent adresser une motion
 populaire au Grand Conseil.
 2
 
@@ -2650,35 +2670,39 @@ Elle peut demander l'urgence.
 Listes de
 signatures
 
-Art. 117b121) Les listes de signatures de la motion populaire doivent indiquer:
+Art. 117b123) Les listes de signatures de la motion populaire doivent indiquer:
+118) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et L du 28 mars
+
+2006 (FO 2006 N° 26)
+119) Teneur selon L du 28 mars 2006 (FO 2006 N° 26) et L du 30 mai 2006 (FO 2006 N° 42)
+120) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
+121) Teneur selon L du 18 février 2014(FO 2014 N° 11) avec effet au 1 er avril 2015
+122) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002; modifié par L
+
+du 28 mars 2006 (FO 2006 N° 26) et L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec
+effet au 28 mai 2013
+123) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+
+33
+
+141
 a) la commune politique où les signataires sont inscrits au registre des
 électeurs;
 b) le texte de la motion avec une brève motivation;
 c) les nom, prénom et adresse du premier signataire;
 d) le texte de l'article 101 de la présente loi adapté à la motion populaire.
-
 Renvoi
 
-Art. 117c122) Les dispositions relatives à l'initiative populaire et concernant la
+Art. 117c124) Les dispositions relatives à l'initiative populaire et concernant la
 manière de signer, l'attestation officielle et les causes de nullité, prévues aux
 articles 101 à 104 et 106 de la présente loi, sont applicables par analogie à la
 motion populaire.
 
-Dépôt et validation
+Dépôt et validation Art. 117d125)
 
-118) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 er mars 2003
-119) Teneur selon L du 18 février 2014(FO 2014 N° 11) avec effet au 1 er avril 2015
-120) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002; modifié par L
+1
 
-du 28 mars 2006 (FO 2006 N° 26) et L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec
-effet au 28 mai 2013
-121) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-122) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
-
-33
-
-141
-Art. 117d123) 1Les listes de signatures attestées par le Conseil communal sont
+Les listes de signatures attestées par le Conseil communal sont
 déposées au secrétariat général du Grand Conseil.
 2
 
@@ -2696,20 +2720,20 @@ Si la motion a recueilli le nombre prescrit de signatures valables, la chancelle
 d'Etat la transmet au secrétariat général du Grand Conseil.
 Traitement
 
-Art. 117e124) Le Grand Conseil traite la motion populaire conformément aux
+Art. 117e126) Le Grand Conseil traite la motion populaire conformément aux
 articles 248 à 253 OGC.
 
 Retrait
 
-Art. 117f125) La motion populaire peut être retirée par sa première ou son
+Art. 117f127) La motion populaire peut être retirée par sa première ou son
 premier signataire jusqu'à l'ouverture des débats au Grand Conseil par une
 déclaration écrite remise au secrétariat général du Grand Conseil.
 
-CHAPITRE 4126)
+CHAPITRE 4128)
 Motion populaire communale
 Principe et objet
 
-Art. 117g127) 1Un nombre d'électrices ou d'électeurs de la commune au moins
+Art. 117g129) 1Un nombre d'électrices ou d'électeurs de la commune au moins
 égal au nombre de sièges au Conseil général peut adresser une motion
 populaire au Conseil général.
 La motion populaire est la demande faite au Conseil général d’enjoindre le
@@ -2717,44 +2741,42 @@ Conseil communal de lui adresser un rapport d'information ou un rapport
 accompagné d'un projet de règlement ou d'arrêté.
 2
 
+124) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+125) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et modifié par L
+
+du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+126) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et modifié par L
+
+du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+127) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L
+
+du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+128) Introduit par L du 18 février 2014(FO 2014 N° 11) avec effet au 1 er avril 2015
+129) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
+
+34
+
+141
 Listes de
 signatures
 
-Art. 117h128) Les listes de signatures de la motion populaire doivent indiquer:
+Art. 117h130) Les listes de signatures de la motion populaire doivent indiquer:
 a) le texte de la motion avec une brève motivation;
 b) les nom, prénom et adresse de la première personne signataire;
 c) le texte de l'article 101 de la présente loi adapté à la motion populaire.
 
 Manière de signer
 
-Art. 117i129) Les dispositions relatives à l'initiative populaire en matière
+Art. 117i131) Les dispositions relatives à l'initiative populaire en matière
 cantonale concernant la manière de signer, prévues à l'article 101 de la présente
 loi, sont applicables par analogie à la motion populaire.
 
-Dépôt et validation Art. 117j130)
+Dépôt et validation Art. 117j132)
 
 1
 
 Les listes de signatures sont adressées au Conseil communal.
 
-123) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et modifié par L
-
-du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-124) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et modifié par L
-
-du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-125) Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L
-
-du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-126) Introduit par L du 18 février 2014(FO 2014 N° 11) avec effet au 1 er avril 2015
-127) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
-128) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
-129) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
-130) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
-
-34
-
-141
 2
 
 Le Conseil communal détermine si la motion populaire a recueilli le nombre
@@ -2773,7 +2795,7 @@ communal la transmet au Conseil général pour inscription à l'ordre du jour de
 prochaine séance.
 Traitement
 
-Art. 117k131)
+Art. 117k133)
 
 1
 
@@ -2797,7 +2819,7 @@ En cas d'acceptation de la motion populaire, le Conseil communal y donne suite
 dans un délai d'une année.
 Retrait
 
-Art. 117l132) La motion populaire peut être retirée par la première personne
+Art. 117l134) La motion populaire peut être retirée par la première personne
 signataire jusqu'à l'ouverture des débats au Conseil général par une déclaration
 écrite adressée à la présidente ou au président.
 
@@ -2808,29 +2830,26 @@ Référendum en matière cantonale
 Section 1: Référendum obligatoire
 Délai
 
-Art. 118133) Le Conseil d'Etat ordonne dans les six mois dès leur adoption par
+130) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
+131) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
+132) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
+133) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
+134) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
+
+35
+
+141
+Art. 118135) Le Conseil d'Etat ordonne dans les six mois dès leur adoption par
 le Grand Conseil la votation sur les actes soumis au référendum populaire
 obligatoire (art. 44, al. 1, lettres a, b et c, et 104 de la Constitution).
 
 Section 2: Référendum facultatif
 Principe et objet
 
-Art. 119134) Quatre mille cinq cents électrices ou électeurs peuvent demander
+Art. 119136) Quatre mille cinq cents électrices ou électeurs peuvent demander
 que soient soumis au vote du peuple:
 a) une loi;
 b) un décret qui entraîne une dépense;
-
-131) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
-132) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er avril 2015
-133) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-134) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et L du 21
-
-février 2017 (FO 2017 N° 14); s’applique pour la première fois dès l’ouverture de la législature
-2021-2025
-
-35
-
-141
 c) un décret par lequel le Grand Conseil adresse une initiative à l'Assemblée
 fédérale;
 d) un avis que le Grand Conseil donne à l'autorité fédérale au sujet de
@@ -2841,7 +2860,8 @@ article;
 f) un décret d'approbation d'un concordat conclu avec une Eglise ou une autre
 communauté religieuse reconnue;
 g) d'autres actes du Grand Conseil si trente de ses membres en ont décidé ainsi.
-Annonce préalable Art. 119a135)
+
+Annonce préalable Art. 119a137)
 
 1
 
@@ -2857,7 +2877,7 @@ a été déposée.
 
 L'article 120, alinéa 3, est applicable par analogie au dépôt de l'annonce à la
 chancellerie d'Etat.
-Promulgation de la Art. 119b136)
+Promulgation de la Art. 119b138)
 loi ou du décret
 
 Si aucune demande de référendum n'a été annoncée dans le
@@ -2869,13 +2889,27 @@ Délai pour la
 demande de
 référendum
 
-Art. 120137) 1La demande doit être déposée dans les nonante jours qui suivent
+Art. 120139) 1La demande doit être déposée dans les nonante jours qui suivent
 la publication de l'acte dans la Feuille officielle.
 2
 
 La demande doit être déposée dans le même délai lorsque le texte de l'acte
 n'est pas susceptible d'une publication intégrale. Dans cette éventualité, seul
 l'intitulé est publié dans la Feuille officielle, accompagné de la mention indiquant
+
+135) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+136) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002 et L du 21
+
+février 2017 (FO 2017 N° 14); s’applique pour la première fois dès l’ouverture de la législature
+2021-2025
+137) Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
+138) Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
+139) Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991 et L du 20 février
+2007 (FO 2007 N° 18) avec effet au 15 août 2007
+
+36
+
+141
 que des exemplaires déposés à la chancellerie d'Etat sont gratuitement à la
 disposition des électeurs.
 3
@@ -2893,18 +2927,9 @@ a) la commune politique où les signataires sont inscrits au registre des
 électeurs;
 b) la désignation de l'acte contesté avec le titre et la date à laquelle il a été
 adopté par le Grand Conseil;
-
-135) Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
-136) Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
-137) Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991 et L du 20 février
-
-2007 (FO 2007 N° 18) avec effet au 15 août 2007
-
-36
-
-141
 c) l'échéance du délai pour le dépôt des listes;
 d) le texte de l'article 101 de la loi.
+
 Renvoi
 
 Art. 122 Les dispositions relatives à l'initiative populaire et concernant la
@@ -2938,7 +2963,7 @@ délai référendaire.
 Mesures de
 publicité
 
-Art. 126138) 1Le Conseil d'Etat assure à l'acte soumis au vote populaire une
+Art. 126140) 1Le Conseil d'Etat assure à l'acte soumis au vote populaire une
 publicité objective suffisante. L'avis du comité référendaire doit être exposé.
 2
 
@@ -2952,28 +2977,26 @@ Délai
 
 Art. 127 Le Conseil communal soumet obligatoirement au vote du peuple toute
 contribution spéciale autorisée par le Conseil d'Etat en application de l'article 41
+140) Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991, L du 4 novembre
+
+2003 (FO 2003 N° 87) et L du 4 septembre 2007 (FO 2007 N° 68)
+
+37
+
+141
 de la loi sur les communes, du 21 décembre 1964, dans les six mois dès
 l'adoption par le Conseil général.
 
 Section 2: Référendum facultatif
 Principe et objet
 
-Art. 128139) 1Dix pour-cent des électeurs ou des électrices de la commune
+Art. 128141) 1Dix pour-cent des électeurs ou des électrices de la commune
 peuvent demander que soit soumis au vote populaire:
 a) tout arrêté ou règlement d'un Conseil général contenant des dispositions
 générales et intéressant la commune dans son ensemble;
 b) toute décision du Conseil général ayant pour effet de créer un nouvel
 engagement financier ou une nouvelle dépense à la charge du budget
 communal.
-
-138) Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991, L du 4 novembre
-
-2003 (FO 2003 N° 87) et L du 4 septembre 2007 (FO 2007 N° 68)
-139) Teneur selon L du 28 mars 2006 (FO 2006 N o 26)
-
-37
-
-141
 2
 
 Ne peuvent pas faire l'objet d'une demande de référendum:
@@ -2992,7 +3015,7 @@ publication officielle par le Conseil communal.
 Si le texte n'est pas susceptible d'une publication intégrale, il suffit d'en publier
 l'intitulé, accompagné de la mention que le texte intégral peut être consulté au
 bureau communal.
-Annonce préalable Art. 129a140)
+Annonce préalable Art. 129a142)
 
 1
 
@@ -3013,7 +3036,7 @@ Délai pour la
 demande de
 référendum
 
-Art. 130141) 1La demande de référendum doit être déposée auprès du Conseil
+Art. 130143) 1La demande de référendum doit être déposée auprès du Conseil
 communal dans les quarante jours qui suivent la publication de l'acte contesté
 dans la Feuille officielle.
 2
@@ -3025,11 +3048,18 @@ Renvoi
 Art. 131 Pour le surplus, les dispositions relatives au référendum facultatif
 cantonal sont applicables par analogie.
 
+141) Teneur selon L du 28 mars 2006 (FO 2006 N o 26)
+142) Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017
+143) Teneur selon L du 28 mars 2006 (FO 2006 N o 26)
+
+38
+
+141
 CHAPITRE 3
 Référendum en matière intercommunale
 Principe et objet
 
-Art. 132142) 1Dix pour-cent des électeurs communaux de l'ensemble des
+Art. 132144) 1Dix pour-cent des électeurs communaux de l'ensemble des
 communes membres d'un syndicat intercommunal peuvent demander qu'une
 décision du Conseil intercommunal soit soumise au vote populaire. En aucun
 cas, le nombre d'électeurs requis ne peut dépasser celui de l'article 119.
@@ -3043,17 +3073,9 @@ Dans les syndicats régionaux et pour une décision relative à une tâche
 secondaire, la demande de référendum doit être formulée par dix pour-cent des
 électeurs communaux de l'ensemble des communes membres participant à ladite
 tâche.
-
-140) Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 er janvier 2017
-141) Teneur selon L du 28 mars 2006 (FO 2006 N o 26)
-142) Teneur selon L du 24 juin 1996 (FO 1996 N o 49)
-
-38
-
-141
 Renvoi
 
-Art. 133143) 1Les dispositions relatives au référendum facultatif cantonal sont
+Art. 133145) 1Les dispositions relatives au référendum facultatif cantonal sont
 applicables par analogie sous réserve des dispositions suivantes:
 a) toute décision susceptible de référendum, au plus tard quatorze jours après
 son adoption, doit être publiée dans la Feuille officielle par le comité du
@@ -3071,16 +3093,16 @@ Dans les syndicats régionaux et pour une décision relative à une tâche
 secondaire, les règles figurant sous lettres b et c ci-devant ne s'adressent qu'aux
 communes membres participant à ladite tâche.
 
-TITRE IV A144)
+TITRE IV A146)
 Transparence du financement des partis politiques, des campagnes
 électorales et des votations
-CHAPITRE PREMIER145)
+CHAPITRE PREMIER147)
 Partis représentés au Grand Conseil – Publicité des comptes et
 soutien de l'Etat
 Publicité des
 comptes
 
-Art. 133a146) 1Les partis représentés au Grand Conseil sont tenus de publier
+Art. 133a148) 1Les partis représentés au Grand Conseil sont tenus de publier
 chaque année dans la Feuille officielle de la République et Canton de Neuchâtel
 (ci-après: la Feuille officielle) leurs comptes de bilan et de profits et pertes, ou
 de les déposer à la chancellerie d'Etat.
@@ -3088,6 +3110,16 @@ de les déposer à la chancellerie d'Etat.
 
 La publication ou le dépôt des comptes intervient dans la forme où ils ont été
 approuvés par l'organe statutaire compétent.
+
+144) Teneur selon L du 24 juin 1996 (FO 1996 N o 49)
+145) Teneur selon L du 24 juin 1996 (FO 1996 N o 49)
+146) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+147) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+148) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+39
+
+141
 3
 
 La chancellerie d'Etat détermine le plan comptable uniforme selon lequel
@@ -3097,21 +3129,28 @@ partis:
 1. Indemnité
 annuelle
 
-Art. 133b147) Chaque parti représenté au Grand Conseil reçoit une indemnité
+Art. 133b149) Chaque parti représenté au Grand Conseil reçoit une indemnité
 de 3.000 francs par siège au Grand Conseil.
 
 2. Versement et
 droit à
 l'indemnité
 
-Art. 133c148)
+Art. 133c150)
 
 3. Conditions de
 versement de
 l'indemnité
 
-Art. 133d149) Le droit à l'indemnité est subordonné à la publication ou au dépôt
+Art. 133d151) Le droit à l'indemnité est subordonné à la publication ou au dépôt
 préalable des comptes du parti pour l'année civile écoulée.
+
+4. Nature de
+l'indemnité
+
+Art. 133e152) L'indemnité annuelle entre dans la catégorie des indemnités,
+telles que définies à l'article 3, alinéa 1, lettre a, de la loi sur les subventions
+(LSub), du 1er février 1999153).
 
 1
 
@@ -3122,30 +3161,12 @@ L'indemnité est due pour chaque année de législature.
 Elle est versée d'avance chaque année après la session du Grand Conseil du
 mois de mai.
 
-143) Teneur selon L du 24 juin 1996 (FO 1996 N o 49)
-144) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-145) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-146) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-147) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-148) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-149) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-
-39
-
-141
-4. Nature de
-l'indemnité
-
-Art. 133e150) L'indemnité annuelle entre dans la catégorie des indemnités,
-telles que définies à l'article 3, alinéa 1, lettre a, de la loi sur les subventions
-(LSub), du 1er février 1999151).
-
-CHAPITRE 2152)
+CHAPITRE 2154)
 Transparence du financement des partis politiques
 Principe et
 définition
 
-Art. 133f153) 1Tout parti politique qui dépose des listes de candidats pour des
+Art. 133f155) 1Tout parti politique qui dépose des listes de candidats pour des
 élections cantonales ou communales peut recevoir des dons.
 Il en est de même du parti politique qui prend position publiquement lors d’une
 votation cantonale ou communale.
@@ -3158,7 +3179,7 @@ morale en vue d'accorder un avantage, de nature économique ou financière.
 Don anonyme ou
 sous pseudonyme
 
-Art. 133g154) 1Un parti politique qui agit comme dit à l'article 133f, alinéas 1 et
+Art. 133g156) 1Un parti politique qui agit comme dit à l'article 133f, alinéas 1 et
 2, ne peut accepter des dons anonymes ou sous pseudonymes.
 2
 
@@ -3173,13 +3194,27 @@ politique:
 1. Principe de
 l'annonce
 
-Art. 133h155) 1Un parti politique qui agit comme dit à l'article 133f, alinéas 1 et
+Art. 133h157) 1Un parti politique qui agit comme dit à l'article 133f, alinéas 1 et
 2, doit annoncer à la chancellerie d'Etat les dons ou les promesses de dons de
 5.000 francs et plus qu'il reçoit.
 2
 
 Cette annonce revêt la forme d'une liste qui indique les noms, prénoms et
 adresses des donateurs et donatrices ainsi que les montants donnés ou promisdonnés.
+
+149) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+150) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+151) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+152) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+153) RSN 601.8
+154) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+155) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+156) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+157) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+40
+
+141
 3
 
 Le parti politique peut renoncer à indiquer nominativement sur cette liste la
@@ -3191,35 +3226,19 @@ Il doit alors indiquer la somme globale ainsi reçue et promise.
 2. Cumul des
 dons
 
-Art. 133i156) 1Les dons faits par un même donateur ou une même donatrice à
+Art. 133i158) 1Les dons faits par un même donateur ou une même donatrice à
 un parti politique sont cumulés.
 2
 
 Si les dons ainsi cumulés atteignent 5.000 francs et plus, cette personne doit
 figurer sur la liste des donateurs et donatrices.
-3. Délai d'annonce Art. 133j157)
+3. Délai d'annonce Art. 133j159) 1L'annonce des dons doit intervenir pour chaque élection ou
 et publication
-
-1
-
-L'annonce des dons doit intervenir pour chaque élection ou
 votation au plus tard trois semaines avant le jour de l'élection ou de la votation.
 2
 
 La chancellerie d'Etat informe du dépôt des listes dans la Feuille officielle au
 moins 9 jours avant le jour de l'élection ou de la votation.
-150) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-151) RSN 601.8
-152) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-153) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-154) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-155) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-156) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-157) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-
-40
-
-141
 3
 
 Les frais de la publication sont à la charge de l'Etat.
@@ -3228,13 +3247,13 @@ Les frais de la publication sont à la charge de l'Etat.
 
 Les listes peuvent être consultées auprès de la chancellerie d'Etat.
 
-CHAPITRE 3158)
+CHAPITRE 3160)
 Transparence du financement des autres structures agissantes en
 matière d'élection et de votation
 Principe et
 définition
 
-Art. 133k159) 1Tout groupement de personnes, quelle que soit sa structure
+Art. 133k161) 1Tout groupement de personnes, quelle que soit sa structure
 juridique, qui dépose des listes de candidats pour des élections cantonales ou
 communales peut recevoir des dons.
 2
@@ -3246,10 +3265,10 @@ Droit applicable à
 ces groupements
 de personnes
 
-Art. 133l160) Les articles 133f à 133j sont applicables à ces groupements de
+Art. 133l162) Les articles 133f à 133j sont applicables à ces groupements de
 personnes.
 
-CHAPITRE 4161)
+CHAPITRE 4163)
 Transparence du financement des candidates et des candidats à une
 élection, des comités d'initiative et des référendaires
 Dons à un
@@ -3259,7 +3278,7 @@ candidate à une
 1. Principe de
 l'annonce
 
-Art. 133m162) 1Chaque candidate ou candidat à une élection cantonale ou
+Art. 133m164) 1Chaque candidate ou candidat à une élection cantonale ou
 communale doit annoncer à la chancellerie d'Etat les dons ou les promesses de
 dons de 5000 francs et plus qu'il ou elle reçoit pour financer sa campagne
 électorale.
@@ -3268,6 +3287,18 @@ dons de 5000 francs et plus qu'il ou elle reçoit pour financer sa campagne
 Cette annonce revêt la forme d'une liste qui indique les noms, prénoms et
 adresses des donateurs et des donatrices ainsi que les montants donnés ou
 promis-donnés.
+
+158) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+159) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+160) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+161) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+162) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+163) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+164) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+41
+
+141
 3
 
 La candidate ou le candidat peut renoncer à indiquer nominativement sur cette
@@ -3280,12 +3311,8 @@ Il doit alors indiquer la somme globale ainsi reçue et promise.
 
 L'article 133i est au surplus applicable.
 
-2. Délai d'annonce Art. 133n163)
+2. Délai d'annonce Art. 133n165) 1L'annonce des dons doit intervenir au plus tard trois semaines
 et publication
-
-1
-
-L'annonce des dons doit intervenir au plus tard trois semaines
 avant le jour de l'élection.
 2
 
@@ -3299,23 +3326,13 @@ Les frais de la publication sont à la charge de l'Etat.
 
 Les listes peuvent être consultées auprès de la chancellerie d'Etat.
 
-158) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-159) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-160) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-161) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-162) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-163) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-
-41
-
-141
 Dons à des
 comités d'initiative
 et à des référendaires:
 1. Principe de
 l'annonce
 
-Art. 133o164) 1Les comités d'initiative et les référendaires doivent annoncer à la
+Art. 133o166) 1Les comités d'initiative et les référendaires doivent annoncer à la
 chancellerie d'Etat les dons ou les promesses de dons de 5.000 francs et plus
 qu'ils reçoivent pour financer les campagnes de récolte de signatures et les
 campagnes précédant les votations.
@@ -3337,7 +3354,7 @@ Ils doivent alors indiquer la somme globale ainsi reçue ou promise.
 
 L'article 133i est au surplus applicable.
 
-2. Délai d'annonce Art. 133p165)
+2. Délai d'annonce Art. 133p167)
 et publication
 
 1
@@ -3360,12 +3377,21 @@ TITRE V
 Voies de droit
 Objet et autorités
 
-Art. 134166) 1Toutes contestations relatives à l'organisation du scrutin, aux
+Art. 134168) 1Toutes contestations relatives à l'organisation du scrutin, aux
 élections et votations populaires, ainsi qu'aux initiatives populaires et aux
 demandes de référendum dans le canton et les communes, peuvent être portées
 devant la chancellerie d'Etat:
 – par la voie de la réclamation lorsque les griefs invoqués concernent la
 chancellerie d'Etat;
+
+165) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+166) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+167) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+168) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+
+42
+
+141
 – par la voie du recours dans les autres cas.
 2
 
@@ -3380,7 +3406,7 @@ recourir ou
 déposer une
 réclamation
 
-Art. 135167)
+Art. 135169)
 électorale.
 
 1
@@ -3399,18 +3425,10 @@ participé à la procédure de première instance.
 
 Le droit de déposer une réclamation obéit à la règle de l'alinéa 1.
 
-164) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-165) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-166) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-167) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-
-42
-
-141
 Délai de recours
 ou de réclamation
 
-Art. 136168) 1Le recours ou la réclamation à la chancellerie d'Etat doivent être
+Art. 136170) 1Le recours ou la réclamation à la chancellerie d'Etat doivent être
 interjetés dans les six jours qui suivent la découverte des motifs du recours ou
 de la réclamation mais au plus tard six jours après la publication des résultats
 de la votation ou de l'élection.
@@ -3443,12 +3461,12 @@ TITRE VI
 Dispositions pénales
 Renvoi
 
-Art. 138169) Sont applicables les articles 279 à 283 du code pénal suisse et 53
+Art. 138171) Sont applicables les articles 279 à 283 du code pénal suisse et 53
 à 55 du code pénal neuchâtelois.
 
 Contraventions
 
-Art. 138a170)
+Art. 138a172)
 notamment:
 
 1La
@@ -3459,6 +3477,17 @@ a) aura accepté des dons anonymes ou sous pseudonymes;
 b) n'aura pas annoncé à la chancellerie d'Etat les dons ou les promesses de
 dons;
 c) n'aura pas respecté le délai d'annonce des dons;
+
+169) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+170) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+171) Teneur selon L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1 er janvier 2015
+172) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015 et modifié
+
+par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er septembre 2021
+
+43
+
+141
 d) aura organisé ou fait organiser une récolte de signatures contre rémunération
 pour une initiative ou un référendum communal, cantonal ou fédéral;
 e) ou aura, de n’importe quelle manière, contrevenu aux dispositions du Titre IV
@@ -3468,24 +3497,11 @@ sera passible de l'amende jusqu'à 40.000 francs.
 
 Confiscation
 
-Art. 138b171) La confiscation au profit de l'Etat des dons qui n'auront pas été
+Art. 138b173) La confiscation au profit de l'Etat des dons qui n'auront pas été
 annoncés à la chancellerie d'Etat et des gains provenant de contrats visés par
 l’article 138a, alinéa 1, lettre d, est régie par le code de procédure pénale suisse
-(CPP), du 5 octobre 2007172).
+(CPP), du 5 octobre 2007174).
 
-168) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-169) Teneur selon L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1 er janvier 2015
-170) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015 et modifié
-
-par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er septembre 2021
-171) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015 et modifié
-
-par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er septembre 2021
-172) RS 312.0
-
-43
-
-141
 TITRE VII
 Dispositions finales
 CHAPITRE PREMIER
@@ -3493,50 +3509,51 @@ Modification du droit antérieur
 Code pénal
 neuchâtelois
 
-Art. 139 Le code pénal neuchâtelois, du 20 novembre 1940173), est modifié
+Art. 139 Le code pénal neuchâtelois, du 20 novembre 1940175), est modifié
 comme il suit:
-Art. 53174)
-Art. 140175)
-Art. 141176)
+Art. 53176)
+Art. 140177)
+Art. 141178)
 
 Loi sur les
 communes
 
-Art. 142 La loi sur les communes, du 21 décembre 1964177), est modifiée
+Art. 142 La loi sur les communes, du 21 décembre 1964179), est modifiée
 comme il suit:
-Art. 17, al. 2178)
+Art. 17, al. 2180)
 Art. 20 – Abrogé.
 Art. 21 – Abrogé.
-Art. 143179)
-Art. 144180)
+Art. 143181)
+Art. 144182)
 
+173) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015 et modifié
+
+par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er septembre 2021
+174) RS 312.0
+175) RSN 312.0
+176) Texte inséré dans ledit code
+177) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1er janvier 2011
+178) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
+179) RSN 171.1
+180) Texte inséré dans ladite loi
+181) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
+182) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
+
+44
+
+141
 CHAPITRE 2
 Abrogation du droit antérieur
 Art. 145 Sont abrogées toutes les dispositions contraires à la présente loi,
-notamment la loi sur l'exercice des droits politiques, du 21 novembre 1944181),
-et la loi sur l'organisation du Conseil d'Etat, du 23 juin 1924182).
+notamment la loi sur l'exercice des droits politiques, du 21 novembre 1944183),
+et la loi sur l'organisation du Conseil d'Etat, du 23 juin 1924184).
 
 CHAPITRE 3
 Entrée en vigueur
 Art. 146 1La présente loi ne peut être publiée dans la Feuille officielle et entrer
 en vigueur qu'après l'adoption par le peuple des décrets du 19 décembre
-
-173) RSN 312.0
-174) Texte inséré dans ledit code
-175) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
-176) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
-177) RSN 171.1
-178) Texte inséré dans ladite loi
-179) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
-180) Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
-181) RLN I 862
-182) RLN I 453
-
-44
-
-141
-1984183) portant révision des articles 30, 31 et 33 de la Constitution cantonale,
-du 21 novembre 1858184).
+1984185) portant révision des articles 30, 31 et 33 de la Constitution cantonale,
+du 21 novembre 1858186).
 2
 
 Le Conseil d'Etat fixe la date de son entrée en vigueur.
@@ -3556,28 +3573,33 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 Loi promulguée par arrêté du 15 mai 1985.
 L'entrée en vigueur est fixée avec effet au 1er octobre 1985.
 Loi approuvée par le Conseil fédéral le 2 août 1985.
-Disposition transitoire à la modification du 1er octobre 2013185)
+Disposition transitoire à la modification du 1er octobre 2013187)
 Pour l'année de législature 2013-2014, l'indemnité annuelle prévue à l'article
 133b est de 2.000 francs par siège au Grand Conseil.
 
-Disposition transitoire à la modification législative du 21 février 2017186)
+Disposition transitoire à la modification législative du 21 février 2017188)
 Les modifications du 21 février 2017 s’appliquent pour la première fois à
 l’élection générale du Grand Conseil de 2021, respectivement à l’élection
 générale des conseils généraux de 2020.
 
-Dispositions transitoires à la modification du 1er décembre 2020187)
+Dispositions transitoires à la modification du 1er décembre 2020189)
 La modification de l’article 44a s’applique pour la première fois à l’élection
 générale du Grand Conseil de 2021.
+183) RLN I 862
+184) RLN I 453
+185) RLN XI 34, 35, 36
+186) RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
+187) FO 2013 N° 42
+188) FO 2017 N° 14
+189) FO 2020 N° 51
+
+45
+
+141
 Les causes pendantes devant le Tribunal régional des Montagnes et du Val-deRuz au 1er janvier 2021 restent de sa compétence à raison du lieu, et ce jusqu’à
 la clôture de l’instance.
 
-183) RLN XI 34, 35, 36
-184) RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
-185) FO 2013 N° 42
-186) FO 2017 N° 14
-187) FO 2020 N° 51
-
-45
+46
 
 141
 Annexe
@@ -3585,7 +3607,7 @@ Annexe
 
 Liste des fonctions de l'administration cantonale incompatibles
 avec la qualité de député-e ou de député-e suppléant-e du Grand
-Conseil188)
+Conseil190)
 1.
 
 Les chef-fe-s de service, les chef-fe-s d'office, leurs adjoint-e-s, ainsi que
@@ -3631,11 +3653,11 @@ Le personnel de direction des établissements de détention.
 
 10. Les juristes du service juridique.
 
-188) Teneur selon L du 3 octobre 2006 (FO 2006 N° 79) et L du 20 février 2007 (RSN 561.1) avec
+190) Teneur selon L du 3 octobre 2006 (FO 2006 N° 79) et L du 20 février 2007 (RSN 561.1) avec
 
 effet au 1er septembre 2007
 
-46
+47
 
 141
 LOI SUR LES DROITS POLITIQUES
@@ -3668,14 +3690,6 @@ Votation communale
 
 CHAPITRE 2
 
-6a
-6b
-6c
-6d
-6e
-6f
-6g
-
 7
 8
 9
@@ -3688,6 +3702,31 @@ CHAPITRE 2
 14
 15
 16
+
+17
+18
+19
+20
+21
+22
+23
+24
+25
+
+Résultats
+
+Bulletins blancs et bulletins nuls
+Non-prise en compte d'un vote
+1. En général
+48
+
+6a
+6b
+6c
+6d
+6e
+6f
+6g
 
 Exercice du droit de vote
 
@@ -3728,25 +3767,8 @@ CHAPITRE 3
 
 1
 
-17
-18
-19
-20
-21
-22
-23
-24
-25
-
-Résultats
-
-Bulletins blancs et bulletins nuls
-Non-prise en compte d'un vote
-1. En général
-
 26
 26a
-47
 
 141
 2. Dans le vote par correspondance
@@ -3780,6 +3802,12 @@ Tirage au sort
 Affichage
 
 CHAPITRE 2
+
+26b
+26c
+27
+28
+29
 
 30
 31
@@ -3826,13 +3854,6 @@ Sièges en surnombre
 Élection des député-e-s suppléant-e-s
 1. Principe
 2. Désignation des député-e-s suppléant-e-s
-48
-
-26b
-26c
-27
-28
-29
 
 43
 44
@@ -3861,6 +3882,7 @@ Sièges en surnombre
 63
 63a
 63b
+49
 
 141
 3. Renonciation
@@ -3896,6 +3918,32 @@ Election tacite
 Vacance de siège pendant la période législative
 
 CHAPITRE 4
+
+87
+88
+88a
+88b
+88c
+88d
+88e
+88f
+88g
+89
+
+Élections communales
+
+Composition du Conseil général
+Système électoral
+Système de la représentation proportionnelle
+Système majoritaire à un tour
+Dispositions communes
+Suppléants
+Election du Conseil communal
+Système de la représentation proportionnelle
+Système majoritaire à deux tours
+Dispositions communes
+
+50
 
 67
 68
@@ -3940,30 +3988,6 @@ CHAPITRE 5
 65
 66
 
-87
-88
-88a
-88b
-88c
-88d
-88e
-88f
-88g
-89
-
-Élections communales
-
-Composition du Conseil général
-Système électoral
-Système de la représentation proportionnelle
-Système majoritaire à un tour
-Dispositions communes
-Suppléants
-Election du Conseil communal
-Système de la représentation proportionnelle
-Système majoritaire à deux tours
-Dispositions communes
-
 90
 91
 92
@@ -3974,8 +3998,6 @@ Dispositions communes
 95b
 95c
 95d
-
-49
 
 141
 CHAPITRE 6
@@ -4045,6 +4067,8 @@ Traitement de l'initiative législative
 110
 Retrait d'une initiative
 111
+Contre-projet
+111a
 Mesures de publicité
 112
 Votation sur une initiative et un contre-projet
@@ -4073,17 +4097,19 @@ Liste de signatures
 Renvoi
 Dépôt et validation
 Traitement
-Retrait
-50
 
 117a
 117b
 117c
 117d
 117e
-117f
+51
 
 141
+Retrait
+
+117f
+
 CHAPITRE 4 Motion populaire communale
 Principe et objet
 Listes de signatures
@@ -4153,12 +4179,6 @@ Renvoi
 
 CHAPITRE 3
 
-128
-129
-129a
-130
-131
-
 Référendum en matière intercommunale
 
 Principe et objet
@@ -4180,18 +4200,24 @@ comptes et soutien de l'Etat
 Publicité des comptes
 Financement des partis
 1. Indemnité annuelle
-2. Versement et droit à l'indemnité
+
+52
+
+128
+129
+129a
+130
+131
 
 133a
 133b
-133c
-
-51
 
 141
+2. Versement et droit à l'indemnité
 3. Conditions de versement de l'indemnité
 4. Nature de l'indemnité
 
+133c
 133d
 133e
 
@@ -4229,23 +4255,10 @@ Dons à des comités d'initiative et à des référendaires
 
 TITRE V
 
-133o
-133p
-134
-135
-136
-137
-
-Dispositions pénales
-
-Renvoi
-Contraventions
-Confiscation
-
-52
-
 133m
 133n
+133o
+133p
 
 Voies de droit
 
@@ -4258,6 +4271,17 @@ TITRE VI
 
 133k
 133l
+
+134
+135
+136
+137
+
+Dispositions pénales
+
+Renvoi
+Contraventions
+Confiscation
 
 138
 138a
@@ -4301,3 +4325,5 @@ Liste des fonctions de l'administration
 cantonale incompatibles avec la qualité de
 député-e ou de député-e suppléant-e du
 Grand Conseil (art. 33, al. 3)
+
+53
