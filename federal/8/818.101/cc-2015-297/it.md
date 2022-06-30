@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Legge federale del 28 settembre 2012 sulla lotta contro le malattie trasmissibili dell'essere umano (Legge sulle epidemie, LEp)"
 short: "LEp"
 lang: "it"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20211218/it/xml/fedlex-data-admin-ch-eli-cc-2015-297-20211218-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2015-297-20220701-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla lotta contro le malattie trasmissibili<br>dell’essere 
 
 (Legge sulle epidemie, LEp)
 
-del 28 settembre 2012 (Stato 18 dicembre 2021)
+del 28 settembre 2012 (Stato 1° luglio 2022) (Stato 1° luglio 2022)
 
 *L’Assemblea federale della Confederazione Svizzera,*
 
@@ -956,16 +956,16 @@ Data dell’entrata in vigore: 1° gennaio 2016[^25]
 [^7]: RS 0.818.103
 [^8]: RS 531
 [^9]: RS 235.1
-[^10]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 25 giu. 2020 fino al 31 dic. 2022 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515).
-[^11]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 25 giu. 2020 fino al 31 dic. 2022 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515).
+[^10]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 25 giu. 2020 al 30 giu. 2022, prorogato al 31 dic. 2022 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515).
+[^11]: Introdotto dal n. I della LF del 19 giu. 2020, in vigore dal 25 giu. 2020 al 30 giu. 2022, prorogato al 31 dic. 2022 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515).
 [^12]: RS 220
 [^13]: RS 832.10
 [^14]: RS 832.20
 [^15]: RS 833.1
-[^16]: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 25 giu. 2020 fino al 31 dic. 2022 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515).
+[^16]: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 25 giu. 2020 al 30 giu. 2022, prorogata al 31 dic. 2022 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515).
 [^17]: RS 0.818.103
 [^18]: RS 311.0
-[^19]: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 25 giu. 2020 fino al 31 dic. 2022 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515).
+[^19]: Introdotta dal n. I della LF del 19 giu. 2020, in vigore dal 25 giu. 2020 al 30 giu. 2022, prorogata al 31 dic. 2022 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515).
 [^20]: RS 313.0
 [^21]: [RU 1974 1071, 1985 1992 n. I 2, 1991 362 n. II 405, 1997 1155 all. n. 5, 2000 1891 n. III 2, 2001 2790 all. n. 6, 2003 4803 all. n. 7, 2004 4763 all. n. II 3, 2005 2293, 2006 2197 all. n. 95 4137, 2008 3437 n. II 34, 2012 7281]
 [^22]: [CS 4 367; RU 1964 981 n. IV lett. a, 1974 1071 art. 37, 1985 1992 n. I 3, 1991 362 n. II 406, 2006 2197 all. n. 96]
