@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.11"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/219072/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219351/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14917"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 614.11
 Gesetz über die Staats- und
 Gemeindesteuern (Steuergesetz)
-Vom 1. Dezember 1985 (Stand 1. Januar 2022)
+Vom 1. Dezember 1985 (Stand 1. Juli 2022)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 62 der Kantonsverfassung vom 23. Oktober 1887 1) nach
@@ -3083,6 +3083,10 @@ Tatsachen geeignet sind.
 § 136 3. Eröffnung
 1
 Verfügungen und Entscheide werden dem Steuerpflichtigen schriftlich eröffnet und müssen eine Rechtsmittelbelehrung enthalten.
+1bis
+Die Zustellung von Verfügungen und Entscheiden, für welche ein Zustellnachweis erbracht werden soll, erfolgt grundsätzlich durch eingeschriebene Postsendung oder auf andere Weise gegen Empfangsbestätigung. Der Regierungsrat kann durch Verordnung Ausnahmen vorsehen
+und die Einzelheiten, namentlich unter welchen Voraussetzungen eine
+Form der Zustellung zulässig ist, regeln.*
 2
 Ist der Aufenthalt eines Steuerpflichtigen unbekannt oder befindet er
 sich im Ausland, ohne in der Schweiz einen Vertreter zu haben, so kann
@@ -3116,7 +3120,10 @@ solange die Steuerforderung sichergestellt oder gestundet ist;
 c)
 solange weder der Steuerpflichtige noch der Mithaftende in der
 Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt haben.
-3
+
+57
+
+614.11
 Die Verjährung beginnt neu zu laufen mit*
 a)
 jeder auf Feststellung oder Geltendmachung der Steuer gerichteten
@@ -3124,16 +3131,14 @@ Amtshandlung, die einem Steuerpflichtigen oder Mithaftenden zur
 Kenntnis gebracht wird;
 b)
 jeder ausdrücklichen Anerkennung der Steuer durch den Steuerpflichtigen oder den Mithaftenden;
-57
-
-614.11
 c)
-d)
-
 der Einreichung eines Erlassgesuches;
+d)
 durch die Einleitung einer Strafverfolgung wegen vollendeter Steuerhinterziehung oder wegen Steuervergehens.
 4
 Das Recht eine Steuer zu veranlagen, ist 15 Jahre nach Ablauf der Steuerperiode auf jeden Fall verjährt.*
+3
+
 § 139 2. Bezugsverjährung
 1
 Veranlagte Steuern verjähren 5 Jahre nach Eintritt der Rechtskraft.
@@ -3171,11 +3176,6 @@ Der Steuerpflichtige muss die in Papierform eingereichte Steuererklärung
 unterzeichnen.
 3
 Der Regierungsrat legt in einer Verordnung die Einzelheiten für das elektronische Einreichen der Steuererklärung fest.
-§ 141 b) Beilagen zur Steuererklärung
-1
-Natürliche Personen müssen der Steuererklärung insbesondere beilegen
-a)
-Lohnausweise über alle Einkünfte aus unselbständiger Erwerbstätigkeit;
 1)
 
 58
@@ -3183,8 +3183,12 @@ Lohnausweise über alle Einkünfte aus unselbständiger Erwerbstätigkeit;
 SR 281.1.
 
 614.11
+§ 141 b) Beilagen zur Steuererklärung
+1
+Natürliche Personen müssen der Steuererklärung insbesondere beilegen
+a)
+Lohnausweise über alle Einkünfte aus unselbständiger Erwerbstätigkeit;
 b)
-
 Ausweise über Bezüge als Mitglied der Verwaltung oder eines anderen Organs einer juristischen Person;
 c)
 Verzeichnisse über sämtliche Wertschriften, Forderungen und Schulden.
@@ -3220,10 +3224,6 @@ Arbeitgeber über ihre Leistungen an Arbeitnehmer;
 b)* …
 c)
 Gläubiger und Schuldner über Bestand, Höhe, Verzinsung und Sicherstellung von Forderungen;
-d)
-Versicherer über den Rückkaufswert von Versicherungen und über
-die aus dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen;
-
 1)
 2)
 
@@ -3233,8 +3233,11 @@ SR 220.
 59
 
 614.11
-e)
+d)
 
+Versicherer über den Rückkaufswert von Versicherungen und über
+die aus dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen;
+e)
 Treuhänder, Vermögensverwalter, Pfandgläubiger, Beauftragte und
 andere Personen, die Vermögen des Steuerpflichtigen in Besitz oder
 in Verwaltung haben oder hatten, über dieses Vermögen und seine
@@ -3274,6 +3277,10 @@ f)*
 Arbeitgeber, die ihren Angestellten Mitarbeiterbeteiligungen einräumen, über alle für deren Veranlagung notwendigen Angaben.
 2
 Dem Steuerpflichtigen ist ein Doppel der Bescheinigung zuzustellen.
+
+60
+
+614.11
 § 146
 
 II. Veranlagung
@@ -3284,9 +3291,7 @@ deren Fehlen nach der wirtschaftlichen Zugehörigkeit des Steuerpflichtigen am E
 wirtschaftlicher Zugehörigkeit zu mehreren solothurnischen Gemeinden ist
 Veranlagungsort jener Ort, an dem sich am Ende der Steuerperiode oder
 der Steuerpflicht im Kanton der grössere Teil der steuerbaren Werte befindet.*
-60
-
-614.11
+1bis
 Bei Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben,
 jedoch in zwei solothurnischen Gemeinden je einen selbstständigen Wohnsitz begründen, ist der Wohnsitz des Ehemannes Veranlagungsort.*
 1ter
@@ -3295,8 +3300,6 @@ Wohnsitz des älteren Partners oder der älteren Partnerin Veranlagungsort.*
 2
 Der Veranlagungsort wird im Streitfall durch das Kantonale Steueramt
 bestimmt. Gegen ihren Entscheid können der Steuerpflichtige und die beteiligten Gemeinden Einsprache und gegen den Einspracheentscheid Rekurs beim Kantonalen Steuergericht erheben.
-1bis
-
 § 147 2. Durchführung; Ermessensveranlagung
 1
 Die Veranlagungsbehörde prüft die Steuererklärung und nimmt die erforderlichen Untersuchungen vor.
@@ -3328,7 +3331,10 @@ III. Einsprache
 Gegen die Veranlagungsverfügung können der Steuerpflichtige, das Finanzdepartement und die beteiligte Gemeinde, gegen Verfügungen über
 Fristerstreckungen und Beweisauflagen kann der Steuerpflichtige bei der
 verfügenden Behörde schriftlich Einsprache erheben.*
-2
+
+61
+
+614.11
 Die Einsprache gegen die Veranlagungsverfügung ist innert 30 Tagen, die
 Einsprache gegen die Verfügung über eine Fristerstreckung oder Beweisauflage innert 10 Tagen, von der Zustellung an gerechnet, einzureichen.
 3
@@ -3337,12 +3343,9 @@ des Einsprechers und der übrigen Antragsteller als Rekurs an das Kantonale Steu
 4
 Eine Veranlagung nach pflichtgemässem Ermessen kann der Steuerpflichtige nur wegen offensichtlicher Unrichtigkeit anfechten. Die Einsprache ist
 zu begründen und allfällige Beweismittel sind zu nennen. Genügt sie die sen Anforderungen nicht, wird darauf nicht eingetreten.*
-61
-
-614.11
 5
-
 …*
+2
 
 § 150 2. Verfahren
 1
@@ -3371,6 +3374,10 @@ kann allein oder mit der Hauptsache mit Rekurs angefochten werden.
 1
 Für die Veranlagung der Quellensteuer (§§ 114-117) kann der Regierungsrat besondere Veranlagungskreise bilden; er bezeichnet die Behörden für
 Veranlagung und Bezug.
+
+62
+
+614.11
 § 153
 
 II. Pflichten
@@ -3385,12 +3392,7 @@ bei anderen Leistungen (insbesondere Naturalleistungen und Trinkgeldern) die ges
 b)
 dem Steuerpflichtigen eine Aufstellung oder Bestätigung über den
 Steuerabzug sowie auf Verlangen einen Lohnausweis auszustellen;
-
-62
-
-614.11
 c)
-
 die Steuern periodisch dem Kantonalen Steueramt abzuliefern, mit
 ihr darüber abzurechnen, ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren und ihr auf Verlangen mündlich oder schriftlich Auskunft zu erteilen;
 d)* Steuerpflichtige, die der nachträglichen Veranlagung (§ 114quinquies
@@ -3425,7 +3427,10 @@ a)*
 mit dem Quellensteuerabzug gemäss Bescheinigung nach § 153
 nicht einverstanden ist; oder
 b)* die Bescheinigung nach § 153 vom Arbeitgeber nicht erhalten hat.
-1bis
+
+63
+
+614.11
 Der Schuldner der steuerbaren Leistung kann von der Veranlagungsbehörde bis am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen.*
 2
 Der Schuldner der steuerbaren Leistung bleibt bis zum rechtskräftigen
@@ -3435,10 +3440,8 @@ Verfügungen über Quellensteuern stehen Veranlagungsverfügungen
 gleich. Der Steuerpflichtige, der Schuldner der steuerbaren Leistung, das
 Finanzdepartement oder die beteiligte Gemeinde können dagegen bei der
 Veranlagungsbehörde Einsprache, gegen deren Einspracheentscheid Rekurs beim Kantonalen Steuergericht erheben.
+1bis
 
-63
-
-614.11
 § 156 IV. Nachforderung und Rückerstattung
 1
 Hat der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder
@@ -3483,7 +3486,10 @@ Ist der Arbeitnehmer nach § 115-115 nonies Wochenaufenthalter, so gilt Absatz 1
 3
 Der Schuldner der steuerbaren Leistung überweist die Quellensteuer an
 den nach Absatz 1 zuständigen Kanton.*
-4
+
+64
+
+614.11
 Für die nachträgliche ordentliche Veranlagung ist zuständig:*
 a)
 für Arbeitnehmer nach Absatz 1 Buchstabe a: der Kanton, in dem
@@ -3495,10 +3501,8 @@ steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht erwerbs
 c)
 für Arbeitnehmer nach Absatz 2: der Kanton, in dem die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht
 Wochenaufenthalt hatte.
+4
 
-64
-
-614.11
 § 158 2. Innerkantonales Verhältnis*
 1
 Der Regierungsrat bestimmt, in welchem Verhältnis die Quellensteuer
@@ -3530,7 +3534,10 @@ zu.
 Gegen den Einspracheentscheid über die Veranlagung können der Steuerpflichtige, das Finanzdepartement und die beteiligte Gemeinde, gegen
 den Einspracheentscheid über eine Verfahrensverfügung nach § 149 Absatz 1 kann der Steuerpflichtige beim Kantonalen Steuergericht schriftlich
 Rekurs erheben.
-2
+
+65
+
+614.11
 Der Rekurs gegen den Einspracheentscheid über die Veranlagung ist innert 30 Tagen, der Rekurs gegen den Einspracheentscheid über eine Verfahrensverfügung nach § 149 Absatz 1 innert 10 Tagen, von der Zustellung
 an gerechnet, einzureichen.
 3
@@ -3540,10 +3547,8 @@ Nichteintretens eine angemessene Frist zur Verbesserung angesetzt.
 4
 Mit dem Rekurs können alle Mängel des angefochtenen Entscheides und
 des vorangegangenen Verfahrens gerügt werden.
+2
 
-65
-
-614.11
 § 161 II. Verfahren
 1
 Das Kantonale Steuergericht übermittelt die bei ihm eingereichten Rekurse mit den Beilagen an die Vorinstanz zur schriftlichen Vernehmlassung.
@@ -3577,6 +3582,10 @@ Wenn besondere Verhältnisse es rechtfertigen, kann von einer Kostenauflage abge
 4
 In besonderen Fällen kann das Kantonale Steuergericht der obsiegenden
 Partei eine Parteientschädigung zusprechen.
+
+66
+
+614.11
 § 164 V. Ordnungsbussen
 1
 Die Parteien und Parteivertreter, welche im Verfahren vor dem Kantonalen Steuergericht sich ungebührlich betragen, die Gegenpartei beleidigen
@@ -3589,15 +3598,11 @@ Gegen Entscheide des Kantonalen Steuergerichtes können der Steuerpflichtige, da
 1bis
 Die Einwohnergemeinden sind zur Beschwerde berechtigt, wenn sie am
 Verfahren vor dem Kantonalen Steuergericht teilgenommen haben.*
-66
-
-614.11
+2
 Im Verfahren betreffend Quellensteuer steht das Beschwerderecht auch
 dem Schuldner der steuerbaren Leistung zu.
 3
 Im Übrigen gilt für das Beschwerdeverfahren das Bundesrecht.*
-2
-
 2.5.6. Änderung rechtskräftiger Verfügungen und Entscheide
 § 165
 
@@ -3621,6 +3626,10 @@ nach Rechtskraft der Veranlagung erfüllt werden.
 2
 Die Revision ist ausgeschlossen, wenn der Antragsteller das, was er als Revisionsgrund vorbringt, bei der ihm zumutbaren Sorgfalt schon im ordentlichen Verfahren hätte geltend machen können, im Falle von Absatz 1
 Buchstabe e ausserdem, wenn die Doppelbesteuerung Folge einer Gewinnverschiebung ist, die der Antragsteller absichtlich oder fahrlässig selbst veranlasst hat.*
+
+67
+
+614.11
 § 166* 2. Frist
 1
 Das Revisionsbegehren muss innert 90 Tagen seit Entdeckung des Revisionsgrundes, spätestens aber innert 10 Jahren seit Eröffnung der Verfügung oder des Entscheides eingereicht werden.
@@ -3635,14 +3644,10 @@ a)
 die genaue Bezeichnung des Revisionsgrundes;
 b)
 einen Antrag, in welchem Umfang der frühere Entscheid aufzuheben und wie neu zu entscheiden sei.
-67
-
-614.11
+2
 Die Beweismittel für den Revisionsgrund sollen dem Revisionsbegehren
 beigelegt oder, sofern dies nicht möglich ist, genau bezeichnet werden.
 Ferner ist glaubhaft zu machen, dass seit der Entdeckung des Revisions grundes noch nicht 90 Tage verflossen sind.
-2
-
 § 168 4. Verfahren und Entscheid
 1
 Zur Behandlung des Revisionsbegehrens ist die Behörde zuständig, welche die frühere Verfügung oder den früheren Entscheid erlassen hat.
@@ -3662,6 +3667,10 @@ von Amtes wegen von der Behörde berichtigt werden, der sie unterlaufen
 sind.
 2
 Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie gegen die Verfügung oder den Entscheid ergriffen werden.
+
+68
+
+614.11
 2.5.7. Nachsteuern
 § 170 I. Ordentliche Nachsteuer*
 1
@@ -3678,19 +3687,14 @@ nicht aus. Die Änderung der Auffassung der Steuerbehörden In Rechtsund in Erme
 4
 Hat der Steuerpflichtige die Steuerfaktoren in seiner Steuererklärung
 vollständig und genau angegeben und haben die Steuerbehörden die Bewertung anerkannt, so kann keine Nachsteuer wegen ungenügender Bewertung erhoben werden.
-§ 170bis*Ibis. Besondere Fälle
+§ 170bis* Ibis. Besondere Fälle
 1
 Eine Nachsteuer ohne Zins wird von natürlichen Personen erhoben, wenn
 a)*
 …
-68
-
-614.11
 b)
-
 bei einer internationalen Steuerausscheidung Verluste aus einer ausländischen Betriebsstätte mit inländischen Einkünften verrechnet
 wurden und die Betriebsstätte in den sieben folgenden Geschäftsjahren wieder Gewinne erzielt.
-
 § 171 II. Verwirkung
 1
 Das Recht, das Nachsteuerverfahren einzuleiten, erlischt für die direkten
@@ -3711,7 +3715,10 @@ das Rekursverfahren gelten sinngemäss.
 2
 Die Einleitung eines Nachsteuerverfahrens wird dem Steuerpflichtigen
 schriftlich mitgeteilt.
-2bis
+
+69
+
+614.11
 Wenn bei Einleitung eines Nachsteuerverfahrens ein Strafverfahren wegen Steuerhinterziehung weder eingeleitet wird, noch hängig ist, noch
 von vornherein ausgeschlossen werden kann, wird der Steuerpflichtige auf
 die Möglichkeit der späteren Einleitung eines solchen Strafverfahrens aufmerksam gemacht.*
@@ -3719,7 +3726,9 @@ die Möglichkeit der späteren Einleitung eines solchen Strafverfahrens aufmerks
 Das Verfahren, das beim Tod des Steuerpflichtigen noch nicht eingeleitet
 oder noch nicht abgeschlossen ist, wird gegenüber den Erben eingeleitet
 oder fortgesetzt.
-§ 172bis* IV. Vereinfachte Nachbesteuerung von Erben
+2bis
+
+§ 172bis*IV. Vereinfachte Nachbesteuerung von Erben
 1
 Alle Erben haben unabhängig voneinander Anspruch auf eine vereinfachte Nachbesteuerung der vom Erblasser hinterzogenen Bestandteile von
 Vermögen und Einkommen, wenn
@@ -3739,10 +3748,6 @@ amtlich oder konkursamtlich liquidiert wird.
 4
 Auch der Willensvollstrecker oder der Erbschaftsverwalter kann um eine
 vereinfachte Nachbesteuerung ersuchen.
-
-69
-
-614.11
 2.5.8. Erbschaftsinventar
 § 173 I. Inventarpflicht
 1
@@ -3761,12 +3766,16 @@ ungetrennter Ehe lebenden Ehegatten und der minderjährigen Kinder, für
 die er bis zum Tod die elterliche Sorge ausübte und für die er einen Kin derabzug gemäss § 43 Absatz 1 Buchstabe a beanspruchen konnte, mit Bestand am Todestag aufzunehmen.*
 2
 Tatsachen, die für die Steuerveranlagung von Bedeutung sind, sollen festgestellt und im Inventar vorgemerkt werden.
+
+70
+
+614.11
 § 175
 
 III. Verfahren
 1. Sicherung der lnventaraufnahme
 1
-Die Erben und die mit der Verwaltung oder Verwahrung von Nachlassver mögen betrauten Personen dürfen vor Aufnahme des Inventars ohne Zustimmung des Inventurbeamten nicht über das inventarpflichtige Vermögen verfügen. Auf Verlangen des Kantonalen Steueramtes ist der Inventurbeamte zur sofortigen Siegelung verpflichtet.
+Die Erben und die mit der Verwaltung oder Verwahrung von Nachlassvermögen betrauten Personen dürfen vor Aufnahme des Inventars ohne Zustimmung des Inventurbeamten nicht über das inventarpflichtige Vermögen verfügen. Auf Verlangen des Kantonalen Steueramtes ist der Inventurbeamte zur sofortigen Siegelung verpflichtet.
 § 176 2. Mitwirkungs- und Bescheinigungspflicht
 1
 Die Erben und die gesetzlichen Vertreter von Erben sind verpflichtet, alle
@@ -3782,10 +3791,6 @@ Für die Bescheinigungs- und Auskunftspflicht Dritter gegenüber den Erben gelte
 4
 Erhält ein Erbe oder ein gesetzlicher Vertreter von Erben nach Aufnahme
 des Inventars Kenntnis von Gegenständen des Nachlasses, die nicht im Inventar verzeichnet sind, so muss er diese innert 30 Tagen der Amtschreiberei bekannt geben.
-
-70
-
-614.11
 2.5.9. Bezug und Sicherung der Steuer
 § 177* I. Fälligkeit
 1
@@ -3821,10 +3826,14 @@ d)
 bei der Konkurseröffnung über den Steuerpflichtigen;
 e)
 beim Tode des Steuerpflichtigen.
-6
+71
+
+614.11
 Die Fälligkeit der Steuer tritt auch dann ein und bleibt unverändert,
 wenn dem Steuerpflichtigen lediglich eine provisorische Rechnung zugestellt worden ist oder wenn der Steuerpflichtige gegen die Veranlagung
 Einsprache oder Rekurs erhoben hat.
+6
+
 § 178
 
 II. Steuerbezug
@@ -3842,10 +3851,6 @@ sind sinngemäss anwendbar.*
 4
 Zu wenig bezahlte Beträge werden nachgefordert, zuviel bezahlte Beträge zurückerstattet. Der Regierungsrat bestimmt, inwieweit diese Beträge
 verzinst werden.
-
-71
-
-614.11
 § 179 2. Zahlung und Zinspflicht
 1
 Die Steuer muss bis zum Verfalltag entrichtet werden oder, wenn ein Fälligkeitstermin bestimmt ist, innert 30 Tagen seit der Fälligkeit.*
@@ -3873,6 +3878,14 @@ dem Vollzug dieses Gesetzes betrauten Behörden stehen vollstreckbaren
 Gerichtsurteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs1) gleich.
 4
 Eine Eingabe der Steuerforderung in öffentliche Inventare und auf Rechnungsrufe ist nicht erforderlich.
+
+1)
+
+72
+
+SR 281.1.
+
+614.11
 § 181 4. Zahlungserleichterungen
 1
 Ist die Zahlung der Steuer, Zinsen und Kosten oder einer Busse innert der
@@ -3896,13 +3909,7 @@ Todesfall, Unglück, Krankheit, Arbeitslosigkeit, geschäftliche Rückschläge
 und dergleichen in seiner Zahlungsfähigkeit stark beeinträchtigt oder befindet er sich sonst in einer Lage, in der die Bezahlung der Steuer, eines
 Zinses oder einer Busse zur grossen Härte würde, können die geschuldeten
 Beträge ganz oder teilweise erlassen werden.*
-1)
-
-72
-
-SR 281.1.
-
-614.11
+2
 Das Erlassgesuch ist mit schriftlicher Begründung und unter Beilage der
 nötigen Beweismittel dem Finanzdepartement einzureichen. Der Steuerpflichtige kann gegen den Entscheid innert 30 Tagen Rekurs beim Kantonalen Steuergericht erheben.
 3
@@ -3920,8 +3927,6 @@ Die Veranlagungsbehörde entscheidet endgültig. Vorbehalten bleiben die
 Absätze 1 und 2.
 4
 Über den Erlass von Quellensteuern entscheidet das Kantonale Steueramt.*
-2
-
 § 183 IV. Rückerstattung bezahlter Steuern
 1
 Zuviel bezahlte, nicht geschuldete Steuern und Bussen werden von Amtes
@@ -3930,7 +3935,10 @@ wegen zurückerstattet. Rechtskräftig festgesetzte Beträge gelten als geschuld
 Unterbleibt die Rückerstattung von Amtes wegen, so kann der Steuerpflichtige beim Kantonalen Steueramt einen Rückerstattungsantrag stellen. Gegen die Abweisung eines Rückerstattungsantrages sind die gleichen
 Rechtsmittel gegeben wie gegen eine Veranlagungsverfügung. Der Anspruch erlischt 5 Jahre nach Ablauf des Jahres, in dem die Zahlung geleistet
 worden ist.
-3
+
+73
+
+614.11
 Werden Steuern an Ehegatten zurückerstattet, die in tatsächlich und
 rechtlich ungetrennter Ehe leben, kann die Zahlung an jeden der beiden
 Ehegatten erfolgen.*
@@ -3941,17 +3949,15 @@ diese der zuständigen Bezugsbehörde bekanntgegeben haben.*
 5
 Weist ein Ehegatte nach, dass er nach der Scheidung, rechtlichen oder
 tatsächlichen Trennung Steuerbeträge für beide Ehegatten gemeinsam geleistet hat, werden sie an ihn zurückerstattet.*
-§ 183bis* IVbis. Zins- und Gebührenrechnungen
+3
+
+§ 183bis*IVbis. Zins- und Gebührenrechnungen
 1
 Gegen die Berechnung von Zinsen und Gebühren kann der Steuerpflichtige bei der Behörde, die sie in Rechnung gestellt hat, innert 30 Tagen
 schriftlich Einsprache erheben. Diese entscheidet aufgrund der Akten über
 die Einsprache.
 2
 Der Einspracheentscheid kann innert 30 Tagen mit Rekurs beim Kantonalen Steuergericht angefochten werden.
-
-73
-
-614.11
 § 184
 
 V. Steuersicherung
@@ -3977,6 +3983,18 @@ Die Einsprache gegen den Arrestbefehl nach Artikel 278 des Bundesgesetzes über 
 1
 Im Handelsregister eingetragene juristische Personen sowie Zweigniederlassungen ausländischer Unternehmungen dürfen nur mit Zustimmung des
 Kantonalen Steueramtes gelöscht werden.
+
+1)
+2)
+3)
+
+74
+
+SR 281.1.
+SR 281.1.
+SR 281.1.
+
+614.11
 § 186 3. Eintrag im Grundbuch
 1
 Veräussert eine in der Schweiz ausschliesslich aufgrund von Grundbesitz
@@ -3990,18 +4008,6 @@ Steuern bezahlt oder sichergestellt sind oder wenn feststeht, dass keine
 Steuer geschuldet ist oder der Veräusserer hinreichend Gewähr für die Erfüllung der Steuerpflicht bietet.
 3
 Verweigert die Veranlagungsbehörde die Bescheinigung, so kann dagegen innert 30 Tagen Rekurs an das Kantonale Steuergericht erhoben werden.*
-
-1)
-2)
-3)
-
-74
-
-SR 281.1.
-SR 281.1.
-SR 281.1.
-
-614.11
 2.5.10. Kosten des Veranlagungs- und Bezugsverfahrens
 § 187 Kostentragung
 1
@@ -4035,7 +4041,12 @@ a)
 die Steuererklärung oder die dazu verlangten Beilagen nicht einreicht;
 b)
 eine Bescheinigungs-, Auskunfts- oder Meldepflicht nicht erfüllt;
+
+75
+
+614.11
 c)
+
 Pflichten verletzt, die ihm als Erben oder Dritten im Inventarverfahren obliegen,
 wird mit Busse bestraft.
 2
@@ -4054,9 +4065,7 @@ Steuerabzug an der Quelle nicht oder nicht vollständig vornimmt,
 wer vorsätzlich oder fahrlässig eine unrechtmässige Rückerstattung oder
 einen ungerechtfertigten Erlass erwirkt,
 wird mit Busse bestraft.*
-75
-
-614.11
+2
 Die Busse beträgt in der Regel das Einfache der hinterzogenen Steuer. Sie
 kann bei leichtem Verschulden bis auf einen Drittel ermässigt, bei schwerem Verschulden bis auf das Dreifache erhöht werden.*
 3
@@ -4070,8 +4079,6 @@ c)
 er sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht.
 4
 Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen nach Absatz 3 auf einen Fünftel der hinterzogenen Steuer ermässigt.*
-2
-
 § 190* b) Versuchte Begehung
 1
 Wer vorsätzlich eine Steuerhinterziehung im Sinne von § 189 zu begehen
@@ -4090,6 +4097,10 @@ Rückfall bis zu 50’000 Franken.
 3
 Zeigt sich eine Person nach Absatz 1 erstmals selbst an und sind die Voraussetzungen nach § 189 Absatz 3 Buchstaben a und b erfüllt, so wird von
 einer Strafverfolgung abgesehen und die Solidarhaftung entfällt.*
+
+76
+
+614.11
 § 192
 
 d) Verheimlichung oder Beiseiteschaffung von Nachlasswerten im
@@ -4108,14 +4119,8 @@ Strafverfolgung wegen Verheimlichung oder Beiseiteschaffung von Nachlasswerten i
 Zusammenhang begangener Straftaten abgesehen (straflose Selbstanzeige), wenn*
 a)
 die Widerhandlung keiner Steuerbehörde bekannt ist und
-
-76
-
-614.11
 b)
-
 die Person die Verwaltung bei der Berichtigung des Inventars vorbehaltlos unterstützt.
-
 § 193
 
 3. Juristische Personen
@@ -4143,7 +4148,12 @@ sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht.
 Die straflose Selbstanzeige kann auch eingereicht werden:
 a)
 nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz,
+
+77
+
+614.11
 b)
+
 nach einer Umwandlung nach den Artikeln 53–68 des Fusionsgesetzes (FusG) vom 3. Oktober 2003 1) (FusG) durch die neue juristische
 Person für die vor der Umwandlung begangenen Steuerhinterziehungen,
 c)
@@ -4159,17 +4169,9 @@ von einer Strafverfolgung der juristischen Person, sämtlicher aktueller und
 ausgeschiedener Mitglieder der Organe und sämtlicher aktueller und ausgeschiedener Vertreter abgesehen. Ihre Solidarhaftung entfällt.
 5
 Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen nach Absatz 1 auf einen Fünftel der hinterzogenen Steuer ermässigt.
-1)
-
-SR 221.301.
-
-77
-
-614.11
+6
 Nach Beendigung der Steuerpflicht einer juristischen Person in der
 Schweiz kann keine Selbstanzeige mehr eingereicht werden.
-6
-
 § 194* …
 § 194bis*4bis. Ehegatten
 1
@@ -4192,6 +4194,14 @@ Betroffenen, die Strafverfügung auch den beteiligten Gemeinden schriftlich erö
 3
 Im übrigen gelten die Vorschriften über die Verfahrensgrundsätze, das
 Veranlagungs- und das Rechtsmittelverfahren sinngemäss.
+
+1)
+
+78
+
+SR 221.301.
+
+614.11
 § 196 b) Bei Steuerhinterziehung
 1
 Die Einleitung eines Strafverfahrens wegen Steuerhinterziehung wird
@@ -4215,11 +4225,7 @@ a)*
 bei Verletzung von Verfahrenspflichten 3 Jahre und bei versuchter
 Steuerhinterziehung 6 Jahre nach dem rechtskräftigen Abschluss des
 Verfahrens, in dem die Verfahrenspflichten verletzt oder die versuchte Steuerhinterziehung begangen wurden;
-78
-
-614.11
 b)
-
 bei vollendeter Steuerhinterziehung 10 Jahre nach dem Ablauf der
 Steuerperiode, für die der Steuerpflichtige nicht oder unvollständig
 veranlagt wurde oder der Steuerabzug an der Quelle nicht gesetzmässig erfolgte oder 10 Jahre nach Ablauf des Kalenderjahres, in
@@ -4242,10 +4248,15 @@ inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen o
 Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu 10‘000 Franken verbunden werden.*
 2
 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
-3
+
+79
+
+614.11
 Liegt eine Selbstanzeige nach § 189 Absatz 3 oder § 193 bis Absatz 1 vor, so
 wird von einer Strafverfolgung wegen allen anderen Straftaten abgesehen, die zum Zweck dieser Steuerhinterziehung begangen wurden. Diese
 Bestimmung ist auch in den Fällen nach den § 191 Absatz 3 und § 193bis Absätze 3 und 4 anwendbar.*
+3
+
 § 201 2. Veruntreuung an der Quelle bezogener Steuern
 1
 Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene
@@ -4267,10 +4278,6 @@ zu erstatten.*
 2
 Letztinstanzliche Entscheide unterliegen der Beschwerde in Strafsachen
 an das Bundesgericht.*
-
-79
-
-614.11
 § 203 4. Verjährung der Strafverfolgung
 1
 Die Strafverfolgung der Steuervergehen verjährt 15 Jahre, nachdem der
@@ -4285,6 +4292,13 @@ sind anwendbar, soweit dieses Gesetz nichts anderes vorschreibt.
 2
 Artikel 49 des Strafgesetzbuches ist nur auf die Freiheitsstrafe anwendbar.*
 
+1)
+
+80
+
+SR 311.0.
+
+614.11
 3. Die Nebensteuern des Staates
 3.1. Die Handänderungssteuer
 § 205 I. Gegenstand
@@ -4293,10 +4307,10 @@ Der Handänderungssteuer unterliegen Handänderungen an Grundstücken.
 2
 Als Grundstücke gelten
 a)
-die Grundstücke im Sinne von Artikel 655 ZGB2);
+die Grundstücke im Sinne von Artikel 655 ZGB 1);
 b)
 Rechtsameanteile im Sinne von § 45 des Einführungsgesetzes zum
-ZGB vom 4. April 19543);
+ZGB vom 4. April 19542);
 c)
 Bauten auf fremdem Boden, ausgenommen Fahrnisbauten.
 3
@@ -4320,17 +4334,6 @@ d)
 durch Übertragung von Beteiligungsrechten an Immobiliengesellschaften.
 2
 Die Steuerpflicht wird ferner begründet durch die Änderung im Personenbestand von Gesamthandverhältnissen, durch die Veränderung der Anteilsrechte sowie die Aufhebung des Gesamteigentums an einem Grundstück.
-1)
-2)
-3)
-
-80
-
-SR 311.0.
-SR 210.
-BGS 211.1.
-
-614.11
 § 207 2. Steuerfreie Handänderungen
 1
 Steuerfrei sind
@@ -4340,19 +4343,35 @@ b)* die Handänderung zufolge Begründung, Änderung oder Aufhebung
 des ehelichen Güterstandes oder der vermögensrechtlichen Regelung von Personen in eingetragener Partnerschaft;
 c)
 die Umwandlung von Gesamteigentum an einem Grundstück in Miteigentum und umgekehrt sowie körperliche Teilung von Gesamtoder Miteigentum im Verhältnis der am einzelnen Grundstück bestehenden Eigentumsquoten;
-d)* Handänderungen zufolge Umstrukturierungen von Personenunternehmen und von juristischen Personen, welche die Voraussetzungen
+
+1)
+2)
+
+SR 210.
+BGS 211.1.
+
+81
+
+614.11
+d)*
+
+Handänderungen zufolge Umstrukturierungen von Personenunternehmen und von juristischen Personen, welche die Voraussetzungen
 von § 25 Absatz 1, § 50 Absatz 1 Buchstabe g oder § 94 Absatz 1 und
 3 erfüllen; bei Verletzung der Sperrfristen gemäss § 25 Absatz 2 oder
 § 94 Absatz 2 und 4 wird die Steuer nacherhoben;
-e)*
 der Erwerb von landwirtschaftlichen Grundstücken unter amtlicher
 Mitwirkung.
-f)*
 die Handänderung zufolge amtlicher Baulandumlegung und Grenzbereinigung gemäss Planungs- und Baugesetz sowie diesen gleichgestellte private Unternehmen.
-g)* der Erwerb von Grundstücken als dauernd und ausschliesslich selbst
+der Erwerb von Grundstücken als dauernd und ausschliesslich selbst
 genutztes Wohneigentum
+
+e)*
+f)*
+g)*
 2
+
 …*
+
 § 208
 
 III. Steuersubjekt
@@ -4376,11 +4395,7 @@ den im Range vorgehenden Grundpfandschulden sowie den Verwaltungsund Verwertungs
 IV. Bemessung
 1. Im allgemeinen
 1
-Die Steuer wird vom Verkehrswert des Grundstückes zur Zeit der Handänderung erhoben.
-
-81
-
-614.11
+Die Steuer wird vom Verkehrswert des Grundstückes zur Zeit der Handän derung erhoben.
 § 211* 2. Landwirtschaftliche Grundstücke
 1
 Beim Erwerb von landwirtschaftlichen Grundstücken, auf die das Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991 1) anwendbar
@@ -4388,6 +4403,14 @@ ist, ist der Übernahmepreis, mindestens aber der Ertragswert, massgebend.
 § 212* V. Steuerberechnung
 1
 Der Steuersatz beträgt 2,2 %, bei Erwerb unter Ehegatten, unter Personen in eingetragener Partnerschaft und durch Nachkommen die Hälfte.
+
+1)
+
+82
+
+SR 211.412.11.
+
+614.11
 § 213
 
 VI. Behörden und Verfahren
@@ -4405,7 +4428,7 @@ Unterlagen beizubringen.
 1
 Gegen die Veranlagung können der Steuerpflichtige und das Finanzdepartement beim Kantonalen Steueramt schriftlich Einsprache erheben.
 2
-Ist der Verkehrswert streitig, so holt die Veranlagungsbehörde im Einspracheverfahren ein Gutachten ein; die Kosten werden nach dem Ausgang des Verfahrens auferlegt; § 38 Absatz 1 des Verwaltungsrechtspflegegesetzes2) ist anwendbar.*
+Ist der Verkehrswert streitig, so holt die Veranlagungsbehörde im Einspracheverfahren ein Gutachten ein; die Kosten werden nach dem Ausgang des Verfahrens auferlegt; § 38 Absatz 1 des Verwaltungsrechtspflegegesetzes1) ist anwendbar.*
 3
 Gegen den Einspracheentscheid können der Steuerpflichtige und das Finanzdepartement Rekurs beim Kantonalen Steuergericht erheben.
 § 215 3. Fälligkeit, Bezug und Steuersicherung
@@ -4428,15 +4451,6 @@ Handänderung.
 Soweit in den vorstehenden §§ 205-215 nichts anderes bestimmt ist, sind
 bezüglich Behörden und Verfahren sowie Steuerstrafen die §§ 118-204 anwendbar.
 
-1)
-2)
-
-82
-
-SR 211.412.11.
-BGS 124.11.
-
-614.11
 3.2. Erbschafts- und Schenkungssteuer
 3.2.1. Nachlasstaxe
 § 217 I. Gegenstand
@@ -4445,6 +4459,13 @@ Der Nachlasstaxe unterliegt der reine Rücklass.
 2
 Die Nachlasstaxe wird ferner erhoben auf Kapitalleistungen aus Versicherungen, die zufolge Todes fällig werden und nicht als Einkommen
 steuerbar sind.*
+1)
+
+BGS 124.11.
+
+83
+
+614.11
 § 218 II. Abgabepflicht
 1
 Abgabepflichtig sind die Erben, im Fall von § 217 Absatz 2 die Empfänger.*
@@ -4487,18 +4508,9 @@ die Schulden des Erblassers;
 b)
 die Todesfallkosten sowie die Kosten der Willensvollstreckung und
 der amtlichen Erbschaftsverwaltung;
-
-1)
-
-SR 211.412.11.
-
-83
-
-614.11
 c)
-d)
-
 die Ansprüche der Hausgenossen nach Artikel 606 ZGB2);
+d)
 Vorausbezüge für noch nicht erzogene und gebrechliche Nachkommen nach Artikel 631 Absatz 2 ZGB;
 e)
 Entschädigungen an Kinder und Grosskinder nach Artikel 334 und
@@ -4509,6 +4521,15 @@ Ist der Rücklass mit einer Nutzniessung oder mit der Pflicht zu einer wiederkeh
 Bei teilweiser Abgabepflicht werden die Passiven nach den Regeln zur
 Vermeidung der interkantonalen oder internationalen Doppelbesteuerung
 angerechnet.
+1)
+2)
+
+84
+
+SR 211.412.11.
+SR 210.
+
+614.11
 § 222 IV. Berechnung
 1
 Die Nachlasstaxe beträgt
@@ -4551,14 +4572,6 @@ solothurnische Grundstücke oder Rechte an solchen übergehen.
 4
 Im internationalen Verhältnis besteht die Steuerpflicht auch, wenn im
 Kanton gelegenes bewegliches Vermögen übergeht.
-
-2)
-
-84
-
-SR 210.
-
-614.11
 § 225 2. Ausnahmen
 1
 Von der Steuerpflicht sind befreit
@@ -4574,6 +4587,10 @@ diese nicht wirtschaftliche Zwecke verfolgen.
 2
 Körperschaften im Sinne von Absatz 1 Buchstabe d, die ihren Sitz im Ausland haben, sind von der Steuerpflicht befreit, soweit Gegenrecht gehalten
 wird.*
+
+85
+
+614.11
 § 226 III. Steueranspruch
 1
 Der Steueranspruch entsteht
@@ -4614,15 +4631,10 @@ b)
 die Aufwendungen, die der Steuerpflichtige für die Zuwendung gemacht hat, soweit diese bei der Einkommenssteuer nicht berücksichtigt wurden;
 c)
 die Hälfte des Wertes von Kunstgegenständen, wenn der Steuerpflichtige die Werke im Kanton öffentlich zugänglich macht;
-85
-
-614.11
 d)
-
 nachgewiesene freiwillige und unentgeltliche Zuwendungen, die
 der Steuerpflichtige aus dem empfangenen Vermögenswert an steuerfreie Gemeinwesen, Anstalten oder juristische Personen (§ 225
 Abs. 1 Buchst. d) ausrichtet.
-
 § 230 2. Steuerklassen
 1
 Die Steuerpflichtigen werden in folgende Klassen eingeteilt
@@ -4637,6 +4649,10 @@ d)
 Klasse 4: Onkel und Tanten, Neffen und Nichten;
 e)
 Klasse 5: alle weiteren Steuerpflichtigen.
+
+86
+
+614.11
 § 231 3. Sonderfälle
 1
 Für die Bestimmung der Klasse werden Verschwägerte gleich behandelt
@@ -4665,7 +4681,6 @@ nächsten
 84'593 Franken
 ab 155‘087 5%
 Franken
-2
 
 2
 
@@ -4707,13 +4722,11 @@ Franken
 
 30%
 
+2
+
 Ist ein Empfänger nur für einen Teil des Vermögensüberganges im
 Kanton steuerpflichtig, so bestimmt sich die Steuer nach dem Steuersatz
 für den gesamten Übergang.
-
-86
-
-614.11
 3.2.3. Schenkungssteuer
 § 233
 
@@ -4733,6 +4746,10 @@ a)
 Leistungen in Erfüllung einer sittlichen Pflicht;
 b)
 Zuwendungen an bedürftige Personen.
+
+87
+
+614.11
 § 235
 
 II. Steuerpflicht
@@ -4754,11 +4771,13 @@ Von der Steuerpflicht sind befreit
 a)*
 der Ehegatte und der eingetragene Partner oder die eingetragene
 Partnerin;
-b)* die Nachkommen, die Adoptivkinder und ihre Nachkommen sowie
+b)*
+die Nachkommen, die Adoptivkinder und ihre Nachkommen sowie
 die Eltern und Adoptiveltern;
 c)
 Stiftungen, deren Destinatäre ausschliesslich Nachkommen, Adoptivkinder und ihre Nachkommen sind;
-d)* die in § 90 Absatz 1 Buchstaben a-k genannten Gemeinwesen, Anstalten und juristischen Personen mit Sitz in der Schweiz, die Vereine, soweit sie ideelle Zwecke verfolgen, sowie andere Kantone, ausserkantonale Gemeinden und ihre Anstalten, sofern diese nicht
+d)*
+die in § 90 Absatz 1 Buchstaben a-k genannten Gemeinwesen, Anstalten und juristischen Personen mit Sitz in der Schweiz, die Vereine, soweit sie ideelle Zwecke verfolgen, sowie andere Kantone, ausserkantonale Gemeinden und ihre Anstalten, sofern diese nicht
 wirtschaftliche Zwecke verfolgen.
 e)
 Unternehmensstiftungen für Zuwendungen von Beteiligungen.
@@ -4770,10 +4789,6 @@ Der Steueranspruch entsteht im Zeitpunkt des Vollzugs der Schenkung,
 bei Schenkung unter aufschiebender Bedingung im Zeitpunkt des Eintritts
 der Bedingung, bei Versicherungsansprüchen im Zeitpunkt der Fälligkeit
 der Versicherungsleistung.
-
-87
-
-614.11
 § 238 IV. Bemessung
 1
 Für die Bewertung der Aktiven und Passiven ist der Zeitpunkt massgebend, in dem der Steueranspruch entsteht.
@@ -4790,6 +4805,10 @@ Schenker während des Kalenderjahres mehrere Zuwendungen an den gleichen Empfän
 1
 Der Regierungsrat passt bei jedem Anstieg der Teuerung um 7% seit Inkrafttreten dieses Gesetzes oder seit der letzten Anpassung die Tarifstufen
 in § 232 Absatz 1 und den Abzug in § 239 Absatz 2 dem Stand des Landes indexes der Konsumentenpreise an.
+
+88
+
+614.11
 3.2.4. Gemeinsame Bestimmungen
 § 241
 
@@ -4822,13 +4841,7 @@ Die Nachlasstaxe und die Erbschaftssteuer werden mit der Zustellung der
 Veranlagungsverfügung fällig. Mit der Eröffnung des Erbganges werden
 sie fällig, wenn der Steuerpflichtige die Anzeigepflicht nach § 241 Absatz 2
 verletzt hat.
-1)
-
-88
-
-BGS 124.11.
-
-614.11
+2
 Ist die Veranlagungsverfügung 6 Monate nach Eröffnung des Erbganges
 noch nicht eröffnet, so werden die Nachlasstaxe und die Erbschaftssteuer
 provisorisch nach Massgabe des mutmasslich geschuldeten Betrages erhoben; die provisorisch festgesetzten Beträge werden mit Zustellung der
@@ -4847,8 +4860,14 @@ Steuerpflichtige im Ausland, haftet für die Steuer auch der Schenker.
 Werden die veranlagten oder provisorisch festgesetzten Beträge innert
 30 Tagen seit der Fälligkeit nicht entrichtet, so sind sie vom Ablauf dieser
 Frist an zu den vom Regierungsrat festzusetzenden Bedingungen verzinslich.
-2
 
+1)
+
+BGS 124.11.
+
+89
+
+614.11
 § 244 II. Veranlagungsverjährung
 1
 Das Recht, eine Veranlagung vorzunehmen, erlischt, 10 Jahre nachdem
@@ -4880,9 +4899,7 @@ Die direkte Gemeindesteuer wird auf Grundlage der Veranlagung der direkten Staat
 1
 Der Einwohnergemeinde gegenüber sind die natürlichen und juristischen
 Personen steuerpflichtig, für welche eine steuerliche Zugehörigkeit im Sinne der §§ 8-10 und § 85 zu der Gemeinde besteht.
-89
-
-614.11
+2
 Wer in einer solothurnischen Gemeinde steuerrechtlichen Wohnsitz oder
 Aufenthalt hat, begründet durch die Niederlassung in einem Alters- oder
 Pflegeheim im Kanton keinen steuerrechtlichen Wohnsitz oder Aufenthalt.
@@ -4897,8 +4914,10 @@ für Betriebe mit wirtschaftlichen Zwecken, die einen Gewinn abwerfen.
 …*
 5
 …*
-2
 
+90
+
+614.11
 § 248 3. Bürgergemeinden
 1
 Der Bürgergemeinde gegenüber sind die Ortsbürger und Ortsbürgerinnen steuerpflichtig, die im Gebiet der Heimatgemeinde steuerrechtlichen
@@ -4935,11 +4954,7 @@ angehören, und umgekehrt;
 c)
 einen Drittel der ganzen Steuer zahlt ein Ehegatte, wenn der andere
 Ehegatte und die Kinder einer andern oder keiner Konfession angehören;
-90
-
-614.11
 d)
-
 ein Drittel der ganzen Steuer ist für Kinder unter 16 Jahren zu bezahlen, wenn nur sie der Konfession angehören.
 4
 Gehören die Kinder verschiedenen Konfessionen an, so wird deren Anteil
@@ -4952,7 +4967,11 @@ a beanspruchen kann*
 5
 Von der Kirchensteuer ist befreit, wer beim Kirchgemeinderat schriftlich
 erklärt, dass er der betreffenden Konfession nicht oder nicht mehr angehöre.
-§ 249bis* 5. Beginn und Ende der Steuerpflicht
+
+91
+
+614.11
+§ 249bis*5. Beginn und Ende der Steuerpflicht
 1
 Für die Folgen des Beginns, der Änderung und des Endes der Steuerpflicht aufgrund persönlicher oder wirtschaftlicher Zugehörigkeit im Verhältnis zwischen den Gemeinden werden das Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und Gemeinden 1) und die
 Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung sinngemäss angewendet.
@@ -4979,7 +4998,8 @@ Wohnsitzgemeinde steuerbar, wenn sich der Geschäftssitz in einer
 andern Gemeinde befindet. Befindet sich in der Wohnsitzgemeinde
 noch eine Betriebsstätte, so fallen 30% des gesamten Geschäftsertrages vorweg der Wohnsitzgemeinde zu; 70% werden verhältnismässig ausgeschieden. Der Anteil der Wohnsitzgemeinde beträgt in
 jedem Falle mindestens 50%;
-b)* …
+b)*
+…
 c)*
 …
 d)
@@ -4987,13 +5007,6 @@ Vermögenswerte unter einem vom Regierungsrat festzulegenden
 Betrag sowie der Ertrag daraus werden nicht ausgeschieden.
 3
 Zur Erhebung der Personalsteuer ist nur die Gemeinde des steuerrechtlichen Wohnsitzes oder Aufenthaltes berechtigt.
-1)
-
-SR 642.14.
-
-91
-
-614.11
 § 251 2. Verfahren
 1
 Gemeinden, die erstmals die persönliche Zugehörigkeit eines Steuerpflichtigen gegenüber einer andern solothurnischen Gemeinde geltend
@@ -5003,10 +5016,18 @@ Gemeinde der persönlichen Zugehörigkeit.*
 2
 Während der Steuerperiode neu entstandene Ansprüche auf Steuerausscheidungen sind von den Gemeinden bei den zuständigen kantonalen
 Steuerbehörden und bei der anderen Gemeinde bis drei Monate nach Ablauf der Steuerperiode geltend zu machen.*
-3
+1)
+
+92
+
+SR 642.14.
+
+614.11
 Die kantonalen Steuerbehörden nehmen die Steuerausscheidung vor. Gegen ihre Entscheide können der Steuerpflichtige und die beteiligten
 Gemeinden Einsprache, gegen den Einspracheentscheid Rekurs beim
 Kantonalen Steuergericht erheben.*
+3
+
 § 252 3. Gemeindeautonomie
 1
 Die Gemeinden haben das Recht, die ihnen entrichteten Gemeindesteuern von Wirtschaftsunternehmen mit regionaler Bedeutung und von
@@ -5038,10 +5059,6 @@ von Steuern verlangen.
 3
 Aus den in §§ 181 und 182 genannten Gründen kann die Gemeinde eine
 Steuer, einen Zins oder eine Busse ganz oder teilweise erlassen oder Zahlungserleichterungen gewähren. Gegen den Entscheid kann der Steuerpflichtige Rekurs beim Kantonalen Steuergericht erheben.*
-
-92
-
-614.11
 § 256 VI. Behörden und Verfahren
 1
 Gegen die Gemeindesteuerberechnung kann der Steuerpflichtige bei der
@@ -5051,9 +5068,14 @@ Auf das Gemeindesteuerregister ist § 131 anwendbar.
 § 256bis* VIbis . Einheitsbezug
 1
 Der Regierungsrat kann im Einverständnis mit den betroffenen Gemeinden anordnen, dass die Steuern des Staates, der Einwohner- und der Kirchgemeinde gemeinsam bezogen werden.
-2
+
+93
+
+614.11
 Er bezeichnet die zuständige Bezugsstelle und Erlassbehörde und erlässt
 die notwendigen Bestimmungen zur Vereinheitlichung des Bezugs-, Erlassund Abrechnungsverfahrens sowie über die Kostentragung.
+2
+
 § 257 VII. Steuerreglement
 1
 Die nach diesem Gesetz zulässigen oder erforderlichen Gemeindesteuerbestimmungen sind in einem Steuerreglement niederzulegen, das der Genehmigung durch das Finanzdepartement unterliegt.
@@ -5082,35 +5104,36 @@ das Gesetz über Sparmassnahmen des Staates vom 12. Februar
 19334);
 d)
 das Gesetz über Handänderungsgebühren von Erbschaften und Käufen vom 9. Mai 18355);
+e)
+die Abänderung des Gesetzes für den Bezug der Handänderungsgebühren von Erbschaften vom 13. Dezember 18486).
+§ 260 II. Änderung bisherigen Rechts
+1
+Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
+
 1)
 2)
 3)
 4)
 5)
+6)
+
+94
 
 GS 82, 9.
 GS 89, 584.
 GS 67,53.
 GS 72, 528.
 GS 33, 49.
-
-93
+GS 46,107.
 
 614.11
-e)
-
-die Abänderung des Gesetzes für den Bezug der Handänderungsgebühren von Erbschaften vom 13. Dezember 18481).
-
-§ 260 II. Änderung bisherigen Rechts
-1
-Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
 § 261
 
 III. Übergangsbestimmungen
 1. Anwendung alten Rechts
 1
 Ausserordentliche, nicht periodisch fliessende Einkünfte, die im letzten
-Jahr vor Inkrafttreten dieses Gesetzes erzielt werden und nach diesem Gesetz nicht für ein ganzes Steuerjahr der Steuer unterliegen, werden mit einer vollen Jahressteuer für das letzte Jahr vor dem Inkrafttreten dieses Gesetzes erfasst. § 54 des Gesetzes über die direkte Staats- und Gemeindesteuer vom 29. Januar 1961 2) ist anwendbar. Ausgenommen sind Kapitalgewinne auf beweglichem Privatvermögen.
+Jahr vor Inkrafttreten dieses Gesetzes erzielt werden und nach diesem Gesetz nicht für ein ganzes Steuerjahr der Steuer unterliegen, werden mit einer vollen Jahressteuer für das letzte Jahr vor dem Inkrafttreten dieses Gesetzes erfasst. § 54 des Gesetzes über die direkte Staats- und Gemeindesteuer vom 29. Januar 1961 1) ist anwendbar. Ausgenommen sind Kapitalgewinne auf beweglichem Privatvermögen.
 2
 Bürger- und Kirchgemeinden, die bisher auf die im Vorjahr ermittelten
 Staatssteuerfaktoren abgestellt haben, erfassen die im zweitletzten Jahr
@@ -5126,7 +5149,7 @@ Die Gemeinden haben auf den Zeitpunkt des Inkrafttretens dieses Gesetzes ihre St
 § 264 IV. Inkrafttreten und Vollzug
 1
 Dieses Gesetz tritt nach Annahme durch das Volk und Publikation im
-Amtsblatt, § 260 Absätze 1 und 2 nach Genehmigung durch den Bundesrat3), am 1. Januar 1986 in Kraft.
+Amtsblatt, § 260 Absätze 1 und 2 nach Genehmigung durch den Bundesrat2), am 1. Januar 1986 in Kraft.
 2
 Der Regierungsrat erlässt die erforderlichen Vollzugsbestimmungen.
 3
@@ -5134,31 +5157,32 @@ Der Kantonsrat bewilligt die zum Vollzug des Gesetzes erforderlichen
 personellen und technischen Mittel.
 4
 Solange Artikel 62 Absatz 3 der Kantonsverfassung vom 23. Oktober 1887
-in der Fassung vom 29. Januar 1961 4) in Kraft steht, werden die Kapitalleistungen, Kapitalzahlungen und Liquidationsgewinne mit Vorsorgecharakter (§ 47) und die Grundstückgewinne (§§ 48-59) zusammen mit den übrigen Einkünften besteuert.
+in der Fassung vom 29. Januar 1961 3) in Kraft steht, werden die Kapitalleistungen, Kapitalzahlungen und Liquidationsgewinne mit Vorsorgecharakter (§ 47) und die Grundstückgewinne (§§ 48-59) zusammen mit den übrigen Einkünften besteuert.
 
-1)
-2)
-3)
-4)
-
-94
-
-GS 46,107.
-GS 82, 9.
-Keine Genehmigung durch Bundesrat nötig.
-GS 82, 9.
-
-614.11
 6. Übergangs- und Schlussbestimmungen zur
 Teilrevision 1994*
 § 265 I. Änderung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieser Gesetzesänderung sind alle ihr widersprechenden Bestimmungen aufgehoben, insbesondere
+
+1)
+2)
+3)
+
+GS 82, 9.
+Keine Genehmigung durch Bundesrat nötig.
+GS 82, 9.
+
+95
+
+614.11
 a)
+
 § 7 des Gesetzes über die Solothurner Kantonalbank vom 11. Juni
 19221);
-b)
 § 303 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 19542).
+
+b)
 § 266
 
 II. Übergangsbestimmungen
@@ -5190,27 +5214,26 @@ Jahressteuer nach § 112 Absatz 3 des bisherigen Rechts erfasst.
 3
 Als ausserordentliche Erträge gelten realisierte stille Reserven wie Kapital- und Aufwertungsgewinne, die Auflösung von Rückstellungen und die
 Unterlassung geschäftsmässig begründeter Abschreibungen und Rückstellungen. § 91 Absatz 1 Buchstabe c letzter Satz bleibt vorbehalten.
-
-1)
-2)
-
-GS 68, 359 (BGS 617.1).
-GS 79, 269 (BGS 211.1).
-
-95
-
-614.11
+4
 Soweit das im ersten Kalenderjahr nach Inkrafttreten dieser Gesetzesänderung abgeschlossene Geschäftsjahr in das vorhergehende Kalenderjahr
 zurück reicht, wird die Steuer, die für diesen Zeitraum nach altem Recht
 geschuldet ist, auf die Steuer angerechnet, die sich für den gleichen Zeitraum nach Absatz 1 ergibt. Ein Überschuss wird nicht zurückerstattet.
-4
-
 § 270 5. Rechtsmittelverfahren
 1
 Für das Einspracheverfahren ist das neue Recht auf alle bei Inkrafttreten
 der Gesetzesänderung hängigen Fälle anwendbar.
-2
+1)
+2)
+
+96
+
+GS 68, 359 (BGS 617.1).
+GS 79, 269 (BGS 211.1).
+
+614.11
 Die Verwaltungsgerichtsbeschwerde an das Bundesgericht gegen Entscheide des Kantonalen Steuergerichts, welche Steuerjahre vor dem Inkrafttreten dieser Gesetzesänderung betreffen, ist ausgeschlossen.
+2
+
 § 271 6. Steuerstrafrecht
 1
 Steuerstraftatbestände, die sich auf Steuerjahre vor dem Inkrafttreten
@@ -5241,14 +5264,6 @@ a) Grundsatz
 1
 Die Einkommens- und Vermögenssteuer der natürlichen Personen werden
 in der Steuerperiode 2001 nach dem neuen Recht veranlagt.
-
-1)
-
-96
-
-GS 92, 325 (BGS 131.1).
-
-614.11
 § 276 b) Ausserordentliche Einkünfte
 1
 Ausserordentliche Einkünfte, die im Jahr 2000 oder in einem in diesem
@@ -5257,7 +5272,14 @@ Jahr einer vollen Jahressteuer. Aufwendungen, die mit der Erzielung der
 ausserordentlichen Einkünfte unmittelbar zusammenhängen, können abgezogen werden.
 2
 Für die Bestimmung des Steuersatzes wird zu diesen Einkünften das steuerbare Einkommen, das der Veranlagung des Steuerjahres 2000 zugrundegelegt ist, hinzugerechnet. § 47 bleibt vorbehalten.
-3
+
+1)
+
+GS 92, 325 (BGS 131.1).
+
+97
+
+614.11
 Als ausserordentliche Einkünfte gelten insbesondere
 a)
 Kapital-, Liquidations- und Aufwertungsgewinne auf Geschäftsvermögen inkl. Auflösung von Rückstellungen und Rücklagen sowie
@@ -5276,6 +5298,8 @@ f)
 Bestandteile des Einkommens aus unselbständiger Erwerbstätigkeit,
 die nicht regelmässig ausgerichtet werden und den Betrag von zwei
 Monatsgehältern übersteigen.
+3
+
 § 277 c) Ausserordentliche Aufwendungen
 1
 Die im Jahr 2000 angefallenen ausserordentlichen Aufwendungen werden zusätzlich vom steuerbaren Einkommen abgezogen, das der Veranlagung des Steuerjahres 2000 zugrundegelegt ist, sofern am 1. Januar 2001
@@ -5300,10 +5324,6 @@ d)
 Weiterbildungs- und Umschulungskosten gemäss § 33 Absatz 1
 Buchstabe d, soweit sie die bereits berücksichtigten Aufwendungen
 übersteigen.
-
-97
-
-614.11
 § 278 d) Geschäftsverluste
 1
 Geschäftsverluste, die in einem im Jahr 2000 abgeschlossenen Geschäftsjahr erlitten werden, können von den ausserordentlichen Einkünften gemäss § 276 abgezogen werden.
@@ -5312,7 +5332,10 @@ Verlustüberschüsse des Jahres 2000 werden mit dem übrigen ordentlichen
 Einkommen des Jahres 2000 verrechnet. Ausserordentliche Aufwendungen
 des Jahres 2000, die gemäss § 277 in der Veranlagung des Steuerjahres
 2000 berücksichtigt werden, sind nicht in die Berechnung des übrigen Einkommens des Jahres 2000 einzubeziehen.
-3
+
+98
+
+614.11
 Geschäftsverluste, die in einem im Jahr 2000 abgeschlossenen Geschäftsjahr erlitten werden und die weder von ausserordentlichen Einkünften gemäss § 276 abgezogen noch mit übrigem Einkommen verrechnet werden
 können, können mit den Einkünften der Steuerperiode 2001 verrechnet
 werden.
@@ -5321,6 +5344,8 @@ Geschäftsverluste aus den Bemessungsjahren 1993 bis 1999, soweit sie bei
 der Berechnung des steuerbaren Einkommens der Vorjahre nicht berücksichtigt werden konnten, sind in erster Linie von den ausserordentlichen
 Einkünften gemäss § 276 abzuziehen; verbleibende Geschäftsverluste werden mit dem ordentlichen Einkommen des Jahres 2000 verrechnet. Verbleibende Verlustvorträge aus den Bemessungsjahren 1994 bis 1999 können in
 die Steuerperiode 2001 vorgetragen werden.
+3
+
 § 279 e) Verfahren
 1
 Im ersten Jahr nach dem Inkrafttreten dieser Gesetzesänderung (2001) ist
@@ -5331,22 +5356,21 @@ von § 277 Absatz 1.
 Kapitalgewinne auf Beteiligungen sowie der Erlös aus dem Verkauf von
 zugehörigen Bezugsrechten werden bei der Berechnung des Nettoertrages
 gemäss § 98 nicht berücksichtigt, wenn die betreffenden Beteiligungen
-schon vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaft oder Genossenschaft waren und die erwähnten Gewinne vor dem 1. Januar 2007
+schon vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaft oder Ge nossenschaft waren und die erwähnten Gewinne vor dem 1. Januar 2007
 erzielt werden.
 2
 Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalge sellschaft oder Genossenschaft waren, gelten die Gewinnsteuerwerte zu
 Beginn des Geschäftsjahres, das im Kalenderjahr endete, als Gestehungskosten (§§ 92bis und 98 Absatz 5 Buchstabe a).
-
-98
-
-614.11
+3
 Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung
 von mindestens 20% am Grund- oder Stammkapital anderer Gesellschaften, die vor dem 1. Januar 1997 in ihrem Besitz waren, auf eine ausländi sche Konzerngesellschaft, so wird die Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung zum steuerbaren Reingewinn gerechnet. In diesem Fall gehören die betreffenden Beteiligungen
 weiterhin zum Bestand der vor dem 1. Januar 1997 gehaltenen Beteiligungen. Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz eine unbesteuerte Reserve zu bilden. Diese Reserve wird steuerwirksam aufgelöst, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in einem wesentlichen Umfang veräussert oder wenn sie liquidiert
 wird. Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis der Beteiligungen beizulegen, für die eine unbesteuerte Reserve im Sinne dieser Bestimmung besteht. Am 31. Dezember 2006
 wird die unbesteuerte Reserve steuerneutral aufgelöst.
-3
 
+99
+
+614.11
 8. Übergangs- und Schlussbestimmungen zur
 Teilrevision 2004*
 § 281 1. Abzüge für natürliche Personen
@@ -5387,12 +5411,8 @@ von den nächsten 52'903 Franken
 von den nächsten 395'717 Franken
 
 Für Einkommen ab 601'898 Franken beträgt die Steuer 11,55% vom gesamten Einkommen.
-99
-
-614.11
-In der ersten Steuerperiode nach dem Inkrafttreten dieser Gesetzesänderung beträgt die Einkommenssteuer für die andern Steuerpflichtigen gemäss§ 44 Absatz 2 (Tarif B)
 2
-
+In der ersten Steuerperiode nach dem Inkrafttreten dieser Gesetzesänderung beträgt die Einkommenssteuer für die andern Steuerpflichtigen gemäss§ 44 Absatz 2 (Tarif B)
 Steuer
 0.00%
 2.76%
@@ -5405,7 +5425,7 @@ Steuer
 10.25%
 11.35%
 12.05%
-13.70%
+100
 
 Einkommen
 von den ersten 6'884 Franken
@@ -5419,6 +5439,12 @@ von den nächsten 12'954 Franken
 von den nächsten 14'250 Franken
 von den nächsten 27'528 Franken
 von den nächsten 94'601 Franken
+
+614.11
+Steuer
+13.70%
+
+Einkommen
 von den nächsten 100'718 Franken
 
 3
@@ -5449,9 +5475,6 @@ der betroffenen Person gelöscht.
 § 172bis ist auf Erbgänge, die vor dem 1. Januar 2010 eröffnet wurden,
 nicht anwendbar.
 
-100
-
-614.11
 10. Übergangsbestimmungen zur Teilrevision
 2016*
 § 287* 1. Besteuerung nach dem Aufwand
@@ -5463,6 +5486,9 @@ Jahren weiterhin § 20 des bisherigen Rechts.
 Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten der Änderung der §§ 198, 200, 201 und 203 begangen wurden, ist das
 neue Recht anwendbar, sofern dieses milder ist als das in jenen Steuerperi oden geltende Recht.
 
+101
+
+614.11
 11. Übergangsbestimmungen zur Teilrevision
 2020*
 § 289* 1. Sondersteuer auf aufgedeckten stillen Reserven
@@ -5495,7 +5521,8 @@ Verfahren nach §§ 170 – 172 nachträglich besteuert.
 1
 Abweichend von § 97 beträgt die Gewinnsteuer im ersten Jahr nach dem
 Inkrafttreten 5% und im zweiten Jahr 4,7% des steuerbaren Reingewinns.
-101
+
+102
 
 614.11
 * Änderungstabelle - Nach Beschluss
@@ -5549,10 +5576,10 @@ Beschluss
 12.06.1994
 12.06.1994
 12.06.1994
-
-102
+12.06.1994
 
 Inkrafttreten
+01.01.1995
 01.01.1995
 01.01.1995
 01.01.1995
@@ -5653,6 +5680,7 @@ Titel 2.5.4.
 § 211
 § 220 Abs. 3
 § 244 Abs. 1
+§ 251 Abs. 3
 
 Änderung
 geändert
@@ -5704,13 +5732,15 @@ aufgehoben
 totalrevidiert
 geändert
 geändert
+geändert
 
 GS Fundstelle
 -
 
+103
+
 614.11
 Beschluss
-12.06.1994
 12.06.1994
 12.06.1994
 29.01.1995
@@ -5765,8 +5795,9 @@ Beschluss
 30.06.1999
 30.06.1999
 
+104
+
 Inkrafttreten
-01.01.1995
 01.01.1995
 01.01.1995
 01.01.1996
@@ -5822,7 +5853,6 @@ Inkrafttreten
 01.01.2001
 
 Element
-§ 251 Abs. 3
 § 256bis
 Titel 6.
 § 247 Abs. 4
@@ -5878,7 +5908,6 @@ Titel 6.
 § 82
 
 Änderung
-geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -5936,8 +5965,6 @@ aufgehoben
 GS Fundstelle
 -
 
-103
-
 614.11
 Beschluss
 30.06.1999
@@ -6023,6 +6050,7 @@ Inkrafttreten
 30.06.1999
 30.06.1999
 30.06.1999
+30.06.1999
 
 01.01.2001
 01.01.2001
@@ -6048,8 +6076,7 @@ Inkrafttreten
 01.01.2001
 01.01.2001
 01.01.2001
-
-104
+01.01.2001
 
 Element
 § 83
@@ -6105,6 +6132,7 @@ Abs. 1
 § 189 Abs. 1
 § 189 Abs. 2
 § 190
+§ 191 Abs. 1
 
 Änderung
 aufgehoben
@@ -6165,12 +6193,14 @@ geändert
 geändert
 geändert
 totalrevidiert
+geändert
 
 -
 
+105
+
 614.11
 Beschluss
-30.06.1999
 30.06.1999
 30.06.1999
 30.06.1999
@@ -6181,10 +6211,8 @@ Inkrafttreten
 01.01.2001
 01.01.2001
 01.01.2001
-01.01.2001
 
 Element
-§ 191 Abs. 1
 § 193 Abs. 1
 § 198 Abs. 2
 § 199
@@ -6337,8 +6365,9 @@ Titel 7.
 § 55 Abs. 1
 § 57 Abs. 3, c)
 
+106
+
 Änderung
-geändert
 geändert
 geändert
 totalrevidiert
@@ -6395,8 +6424,6 @@ geändert
 
 GS Fundstelle
 -
-
-105
 
 614.11
 Beschluss
@@ -6476,6 +6503,7 @@ Inkrafttreten
 04.05.2005
 04.05.2005
 04.05.2005
+04.05.2005
 
 01.01.2004
 01.01.2004
@@ -6508,8 +6536,7 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.2006
-
-106
+01.01.2006
 
 Element
 § 58 Abs. 3
@@ -6612,18 +6639,20 @@ geändert
 § 92 Abs. 1, d) geändert
 § 94
 totalrevidiert
+§ 100bis
+totalrevidiert
 
 GS Fundstelle
 -
+
+107
 
 614.11
 Beschluss
 04.05.2005
 04.05.2005
-04.05.2005
 
 Inkrafttreten
-01.01.2006
 01.01.2006
 01.01.2006
 
@@ -6719,8 +6748,9 @@ Inkrafttreten
 
 01.01.2012
 
+108
+
 Element
-§ 100bis
 § 107 Abs. 2
 § 115quinquies
 Abs. 2
@@ -6751,7 +6781,6 @@ Titel 9.
 § 11bis
 
 Änderung
-totalrevidiert
 geändert
 geändert
 
@@ -6786,8 +6815,7 @@ geändert
 geändert
 Sachüberschrift
 geändert
-bis
-§ 11 Abs. 1
+§ 11bis Abs. 1
 aufgehoben
 § 26 Abs. 2
 geändert
@@ -6802,7 +6830,8 @@ totalrevidiert
 geändert
 § 45 Abs. 2
 geändert
-§ 47bis
+bis
+§ 47
 eingefügt
 § 48 Abs. 1, e) geändert
 § 58 Abs. 1
@@ -6825,8 +6854,6 @@ GS 102, 221
 GS 102, 221
 
 GS 102, 221
-
-107
 
 614.11
 Beschluss
@@ -6903,6 +6930,7 @@ Inkrafttreten
 17.03.2010
 17.03.2010
 17.03.2010
+17.03.2010
 
 01.01.2008
 01.01.2008
@@ -6936,8 +6964,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
-
-108
+01.01.2011
 
 Element
 § 72 Abs. 1, Tabelle, "1,25
@@ -7005,7 +7032,8 @@ geändert
 geändert
 § 215 Abs. 4
 geändert
-§ 249 Abs. 4bis
+bis
+§ 249 Abs. 4
 eingefügt
 § 250 Abs. 2, b) aufgehoben
 § 250 Abs. 2, c) aufgehoben
@@ -7036,12 +7064,16 @@ aufgehoben
 geändert
 § 41 Abs. 1, a) geändert
 § 41 Abs. 1, d) geändert
+§ 41 Abs. 1, l)
+geändert
 
 GS Fundstelle
 GS 102, 221
 
 GS 102, 221
 -
+
+109
 
 614.11
 Beschluss
@@ -7055,10 +7087,8 @@ Beschluss
 17.03.2010
 17.03.2010
 17.03.2010
-17.03.2010
 
 Inkrafttreten
-01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -7156,8 +7186,9 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 
+110
+
 Element
-§ 41 Abs. 1, l)
 § 41 Abs. 1, n)
 § 43 Abs. 1, a)
 § 44 Abs. 3
@@ -7170,7 +7201,6 @@ Element
 § 67
 
 Änderung
-geändert
 eingefügt
 geändert
 aufgehoben
@@ -7220,8 +7250,7 @@ Sachüberschrift
 geändert
 § 172 Abs. 2bis
 eingefügt
-bis
-§ 172
+§ 172bis
 eingefügt
 § 181 Abs. 4
 eingefügt
@@ -7263,8 +7292,6 @@ eingefügt
 GS Fundstelle
 GS 105, 72
 -
-
-109
 
 614.11
 Beschluss
@@ -7363,10 +7390,12 @@ Element
 23.06.2015
 23.06.2015
 23.06.2015
+23.06.2015
 
 01.01.2013
 01.01.2013
 01.01.2015
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -7431,8 +7460,7 @@ a)
 § 20 Abs. 4, c)
 § 20 Abs. 5
 § 20 Abs. 6
-
-110
+§ 20 Abs. 7
 
 Änderung
 geändert
@@ -7502,6 +7530,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 
 GS 2012, 51
 GS 2012, 51
@@ -7525,6 +7554,7 @@ GS 2015, 27
 GS 2015, 27
 GS 2015, 27
 GS 2015, 27
+GS 2015, 27
 
 GS 2012, 51
 GS 2012, 51
@@ -7538,10 +7568,11 @@ GS 2012, 51
 GS 2012, 51
 GS 2012, 51
 GS 2012, 51
+
+111
 
 614.11
 Beschluss
-23.06.2015
 23.06.2015
 23.06.2015
 23.06.2015
@@ -7576,10 +7607,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
 
 Element
-§ 20 Abs. 7
 § 20 Abs. 8
 § 22 Abs. 1bis
 § 31 Abs. 1, e)
@@ -7708,8 +7737,9 @@ Titel 10.
 § 32 Abs. 1, o)
 § 32 Abs. 1, p)
 
+112
+
 Änderung
-eingefügt
 eingefügt
 eingefügt
 geändert
@@ -7750,7 +7780,6 @@ GS 2015, 27
 GS 2015, 27
 GS 2015, 27
 GS 2015, 27
-GS 2015, 27
 
 geändert
 
@@ -7819,8 +7848,6 @@ GS 2015, 27
 GS 2015, 27
 GS 2015, 27
 GS 2015, 27
-
-111
 
 614.11
 Beschluss
@@ -7914,8 +7941,6 @@ Inkrafttreten
 09.02.2020
 
 01.01.2020
-
-112
 
 Element
 § 39 Abs. 3
@@ -8015,7 +8040,8 @@ geändert
 geändert
 § 35 Abs. 4
 eingefügt
-§ 35bis
+bis
+§ 35
 eingefügt
 § 35ter
 eingefügt
@@ -8050,6 +8076,8 @@ GS 2020, 5
 GS 2020, 5
 
 GS 2020, 5
+
+113
 
 614.11
 Beschluss
@@ -8170,9 +8198,7 @@ Element
 09.02.2020
 09.02.2020
 09.02.2020
-09.02.2020
 
-01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
@@ -8186,7 +8212,8 @@ Element
 § 92quater
 § 93 Abs. 2
 § 94 Abs. 3
-§ 94 Abs. 3, a)
+
+114
 
 Änderung
 geändert
@@ -8259,7 +8286,6 @@ eingefügt
 eingefügt
 aufgehoben
 geändert
-aufgehoben
 
 GS 2020, 5
 GS 2020, 5
@@ -8276,12 +8302,10 @@ GS 2020, 5
 GS 2020, 5
 GS 2020, 5
 GS 2020, 5
-GS 2020, 5
-
-113
 
 614.11
 Beschluss
+09.02.2020
 09.02.2020
 09.02.2020
 09.02.2020
@@ -8298,8 +8322,10 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2020
 
 Element
+§ 94 Abs. 3, a)
 § 94 Abs. 3, b)
 § 94 Abs. 5
 § 94bis
@@ -8433,9 +8459,8 @@ Titel 11.
 § 72 Abs. 1, Tabelle, "1,0 Promille"
 § 72 Abs. 1, Tabelle, "1,0 Promille"
 
-114
-
 Änderung
+aufgehoben
 aufgehoben
 geändert
 eingefügt
@@ -8471,6 +8496,7 @@ GS 2020, 5
 GS 2020, 5
 GS 2020, 5
 GS 2020, 5
+GS 2020, 5
 
 geändert
 eingefügt
@@ -8535,6 +8561,8 @@ GS 2020, 5
 GS 2020, 5
 GS 2020, 5
 GS 2020, 5
+
+115
 
 614.11
 Beschluss
@@ -8637,6 +8665,8 @@ Inkrafttreten
 
 01.01.2021
 
+116
+
 Element
 § 72 Abs. 1, Tabelle, "1,4 Promille"
 § 72 Abs. 1, Tabelle, "1,4 Promille" / "Vermögen"
@@ -8653,9 +8683,7 @@ b)
 § 114bis Abs. 2,
 c)
 § 114ter
-ter
-
-§ 114 Abs. 1
+§ 114ter Abs. 1
 § 114ter Abs. 2
 § 114quater Abs.
 1
@@ -8666,7 +8694,9 @@ ter
 § 114quater Abs.
 3
 § 114quinquies
-§ 114quinquies
+quinquies
+
+§ 114
 Abs. 1
 § 114quinquies
 Abs. 1, a)
@@ -8776,8 +8806,6 @@ Sachüberschrift GS 2020, 46
 geändert
 geändert
 GS 2020, 46
-
-115
 
 614.11
 Beschluss
@@ -8940,12 +8968,13 @@ Abs. 2
 § 159
 
 02.09.2020
+02.09.2020
 
+01.01.2021
 01.01.2021
 
 § 159 Abs. 1
-
-116
+§ 159 Abs. 2
 
 Änderung
 geändert
@@ -9022,6 +9051,7 @@ geändert
 Sachüberschrift
 geändert
 geändert
+geändert
 
 GS 2020, 46
 GS 2020, 46
@@ -9052,11 +9082,14 @@ GS 2020, 46
 GS 2020, 46
 GS 2020, 46
 GS 2020, 46
+GS 2020, 46
+
+117
 
 614.11
 Beschluss
 02.09.2020
-02.09.2020
+06.07.2021
 26.01.2022
 26.01.2022
 26.01.2022
@@ -9075,9 +9108,11 @@ Beschluss
 26.01.2022
 26.01.2022
 
+118
+
 Inkrafttreten
 01.01.2021
-01.01.2021
+01.07.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -9097,8 +9132,8 @@ Inkrafttreten
 01.01.2022
 
 Element
-§ 159 Abs. 2
 § 159 Abs. 3
+§ 136 Abs. 1bis
 § 32 Abs. 1, q)
 § 34 Abs. 1, f)
 § 34 Abs. 2
@@ -9118,8 +9153,8 @@ Element
 § 92 Abs. 4
 
 Änderung
-geändert
 aufgehoben
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -9140,7 +9175,7 @@ eingefügt
 
 GS Fundstelle
 GS 2020, 46
-GS 2020, 46
+GS 2021, 27
 GS 2022, 2
 GS 2022, 2
 GS 2022, 2
@@ -9158,8 +9193,6 @@ GS 2022, 2
 GS 2022, 2
 GS 2022, 2
 GS 2022, 2
-
-117
 
 614.11
 * Änderungstabelle - Nach Artikel
@@ -9253,6 +9286,7 @@ Inkrafttreten
 § 20 Abs. 3, c)
 § 20 Abs. 3, d)
 § 20 Abs. 3, e)
+§ 20 Abs. 4
 
 21.10.2007
 22.05.2002
@@ -9284,6 +9318,7 @@ Inkrafttreten
 23.06.2015
 23.06.2015
 23.06.2015
+23.06.2015
 
 01.01.2008
 01.01.2004
@@ -9315,8 +9350,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
-
-118
+01.01.2016
 
 Änderung
 geändert
@@ -9368,6 +9402,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 2019, 4
@@ -9388,10 +9423,12 @@ GS 2015, 27
 GS 2015, 27
 GS 2015, 27
 GS 2015, 27
+GS 2015, 27
+
+119
 
 614.11
 Element
-§ 20 Abs. 4
 § 20 Abs. 4, a)
 § 20 Abs. 4, b)
 § 20 Abs. 4, c)
@@ -9409,7 +9446,6 @@ Beschluss
 23.06.2015
 23.06.2015
 23.06.2015
-23.06.2015
 28.08.2012
 
 Inkrafttreten
@@ -9420,96 +9456,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
 01.01.2013
-
-GS Fundstelle
-GS 2015, 27
-GS 2015, 27
-GS 2015, 27
-GS 2015, 27
-GS 2015, 27
-GS 2015, 27
-GS 2015, 27
-GS 2015, 27
-GS 2012, 51
-
-01.01.2013
-01.01.2016
-01.01.2001
-01.01.2001
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2001
-01.01.2001
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2001
-01.01.2011
-01.01.2021
-01.01.2020
-01.01.2006
-01.01.2011
-01.01.1995
-01.01.2001
-01.01.2011
-01.01.2021
-01.01.2008
-01.01.2011
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2008
-01.01.2020
-
-Änderung
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
 
 § 22 Abs. 1
 § 22 Abs. 1bis
@@ -9600,6 +9547,94 @@ b)
 12.06.1994
 30.06.1999
 
+120
+
+GS Fundstelle
+GS 2015, 27
+GS 2015, 27
+GS 2015, 27
+GS 2015, 27
+GS 2015, 27
+GS 2015, 27
+GS 2015, 27
+GS 2012, 51
+
+01.01.2013
+01.01.2016
+01.01.2001
+01.01.2001
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2001
+01.01.2001
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2001
+01.01.2011
+01.01.2021
+01.01.2020
+01.01.2006
+01.01.2011
+01.01.1995
+01.01.2001
+01.01.2011
+01.01.2021
+01.01.2008
+01.01.2011
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2008
+01.01.2020
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
 01.01.2004
 01.01.1995
 01.01.2001
@@ -9643,8 +9678,6 @@ GS 2020, 5
 GS 2020, 5
 GS 2020, 5
 GS 2020, 5
-
-119
 
 614.11
 Element
@@ -9761,6 +9794,7 @@ Inkrafttreten
 § 39 Abs. 3, e)
 § 39 Abs. 3, f)
 § 39 Abs. 3bis
+§ 39 Abs. 4
 
 09.02.2020
 09.02.2020
@@ -9786,6 +9820,7 @@ Inkrafttreten
 03.09.2019
 03.09.2019
 03.09.2019
+04.05.2005
 
 01.01.2020
 01.01.2020
@@ -9811,8 +9846,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
-
-120
+01.01.2006
 
 Änderung
 geändert
@@ -9868,6 +9902,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
 GS 2012, 51
@@ -9907,10 +9942,12 @@ GS 2019, 30
 GS 2019, 30
 GS 2019, 30
 GS 2019, 30
+-
+
+121
 
 614.11
 Element
-§ 39 Abs. 4
 § 39 Abs. 5
 § 40
 § 41
@@ -9957,8 +9994,9 @@ obis)
 § 44 Abs. 1, Tabelle,
 "7.00%" / "Einkommen"
 
+122
+
 Beschluss
-04.05.2005
 12.06.1994
 04.05.2005
 12.06.1994
@@ -9973,7 +10011,6 @@ Beschluss
 02.09.2020
 
 Inkrafttreten
-01.01.2006
 01.01.1995
 01.01.2006
 01.01.1995
@@ -9988,7 +10025,6 @@ Inkrafttreten
 01.01.2021
 
 Änderung
-geändert
 aufgehoben
 aufgehoben
 totalrevidiert
@@ -10120,8 +10156,6 @@ geändert
 
 GS 2020, 5
 
-121
-
 614.11
 Element
 § 44 Abs. 1, Tabelle,
@@ -10222,6 +10256,7 @@ GS 2015, 27
 § 52 Abs. 2
 § 52 Abs. 3
 § 52 Abs. 4
+§ 53 Abs. 2
 
 17.03.2010
 22.05.2002
@@ -10254,6 +10289,7 @@ GS 2015, 27
 22.05.2002
 22.05.2002
 12.06.1994
+22.05.2002
 
 01.01.2011
 01.01.2004
@@ -10286,6 +10322,7 @@ GS 2015, 27
 01.01.2004
 01.01.2004
 01.01.1995
+01.01.2004
 
 aufgehoben
 geändert
@@ -10328,8 +10365,7 @@ aufgehoben
 geändert
 geändert
 geändert
-
-122
+geändert
 
 GS 2015, 27
 GS 2012, 51
@@ -10341,9 +10377,10 @@ GS 2020, 47
 GS 2020, 48
 -
 
+123
+
 614.11
 Element
-§ 53 Abs. 2
 § 53 Abs. 3
 § 53 Abs. 4
 § 54 Abs. 3
@@ -10370,7 +10407,6 @@ Beschluss
 22.05.2002
 22.05.2002
 22.05.2002
-22.05.2002
 09.02.2020
 22.05.2002
 31.01.2018
@@ -10394,7 +10430,6 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2004
-01.01.2004
 01.01.2020
 01.01.2004
 01.07.2018
@@ -10413,70 +10448,6 @@ Inkrafttreten
 01.01.2011
 01.01.2008
 01.01.2011
-
-GS Fundstelle
-GS 2020, 5
-GS 2018, 3
-GS 2018, 3
-GS 2012, 51
-GS 2011, 19
--
-
-01.01.2013
-01.01.2013
-01.01.2001
-01.01.2008
-01.01.2006
-01.01.1995
-01.01.2001
-01.01.2001
-01.01.2013
-01.01.2016
-01.01.2001
-01.01.2008
-01.01.2012
-01.01.2021
-01.01.2012
-
-Änderung
-geändert
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-Sachüberschrift
-geändert
-eingefügt
-eingefügt
-wieder in Kraft
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-umbenannt
 
 § 67 Abs. 2bis
 § 67 Abs. 2ter
@@ -10516,6 +10487,71 @@ Promille"
 09.02.2020
 21.10.2007
 
+124
+
+GS Fundstelle
+GS 2020, 5
+GS 2018, 3
+GS 2018, 3
+GS 2012, 51
+GS 2011, 19
+-
+
+01.01.2013
+01.01.2013
+01.01.2001
+01.01.2008
+01.01.2006
+01.01.1995
+01.01.2001
+01.01.2001
+01.01.2013
+01.01.2016
+01.01.2001
+01.01.2008
+01.01.2012
+01.01.2021
+01.01.2012
+
+Änderung
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+eingefügt
+eingefügt
+wieder in Kraft
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+umbenannt
+
 21.10.2007
 
 01.01.2012
@@ -10555,8 +10591,6 @@ GS 2015, 27
 GS 102, 221
 GS 2020, 5
 GS 102, 221
-
-123
 
 614.11
 Element
@@ -10691,6 +10725,7 @@ GS 2020, 5
 § 90 Abs. 1, g)
 § 90 Abs. 1, h)
 § 90 Abs. 1, i)
+§ 90 Abs. 1, ibis)
 
 21.10.2007
 09.02.2020
@@ -10709,6 +10744,7 @@ GS 2020, 5
 30.06.1999
 30.06.1999
 12.06.1994
+12.06.1994
 
 01.01.2008
 01.01.2020
@@ -10726,6 +10762,7 @@ GS 2020, 5
 01.01.2011
 01.01.2001
 01.01.2001
+01.01.1995
 01.01.1995
 
 totalrevidiert
@@ -10765,8 +10802,7 @@ geändert
 aufgehoben
 aufgehoben
 geändert
-
-124
+eingefügt
 
 GS 2020, 5
 GS 2020, 5
@@ -10778,9 +10814,10 @@ GS 2020, 47
 GS 2020, 47
 -
 
+125
+
 614.11
 Element
-§ 90 Abs. 1, ibis)
 § 90 Abs. 1, k)
 § 90 Abs. 1, l)
 § 90 Abs. 2
@@ -10796,7 +10833,6 @@ Element
 § 92
 
 Beschluss
-12.06.1994
 17.03.2010
 21.10.2007
 22.05.2002
@@ -10805,7 +10841,6 @@ Beschluss
 09.02.2020
 
 Inkrafttreten
-01.01.1995
 01.01.2011
 01.01.2008
 01.01.2004
@@ -10814,7 +10849,6 @@ Inkrafttreten
 01.01.2020
 
 Änderung
-eingefügt
 geändert
 geändert
 eingefügt
@@ -11007,35 +11041,35 @@ geändert
 eingefügt
 eingefügt
 
-GS 2022, 2
-GS 2020, 5
-GS 2020, 5
-GS 2020, 5
-GS 2015, 27
-GS 2015, 27
-GS 2022, 2
-GS 2022, 2
-GS 2020, 5
-GS 2022, 2
-GS 2022, 2
-GS 2022, 2
-GS 2022, 2
-GS 2022, 2
-GS 2022, 2
-GS 2020, 5
-GS 2020, 5
-GS 2020, 5
-GS 2020, 5
-GS 2020, 5
-GS 2020, 5
-GS 2020, 5
-GS 2020, 5
-GS 2020, 5
-GS 2020, 5
-GS 2020, 5
-GS 2020, 5
+126
 
-125
+GS 2022, 2
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2015, 27
+GS 2015, 27
+GS 2022, 2
+GS 2022, 2
+GS 2020, 5
+GS 2022, 2
+GS 2022, 2
+GS 2022, 2
+GS 2022, 2
+GS 2022, 2
+GS 2022, 2
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
+GS 2020, 5
 
 614.11
 Element
@@ -11186,6 +11220,7 @@ Inkrafttreten
 § 107 Abs. 3
 § 108
 § 108
+§ 108 Abs. 1
 
 17.03.2010
 09.02.2020
@@ -11194,6 +11229,7 @@ Inkrafttreten
 17.03.2010
 22.05.2002
 09.02.2020
+21.10.2007
 
 01.01.2011
 01.01.2020
@@ -11202,8 +11238,7 @@ Inkrafttreten
 01.01.2011
 01.01.2004
 01.01.2020
-
-126
+01.01.2008
 
 Änderung
 Sachüberschrift
@@ -11259,6 +11294,7 @@ geändert
 eingefügt
 totalrevidiert
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 2020, 5
@@ -11283,10 +11319,12 @@ GS 2020, 5
 GS 2020, 5
 GS 2020, 5
 GS 2020, 5
+-
+
+127
 
 614.11
 Element
-§ 108 Abs. 1
 § 108 Abs. 3
 § 109 Abs. 1
 § 109 Abs. 2
@@ -11295,7 +11333,6 @@ Element
 § 111
 
 Beschluss
-21.10.2007
 17.03.2010
 19.03.2019
 30.06.1999
@@ -11304,7 +11341,6 @@ Beschluss
 22.05.2002
 
 Inkrafttreten
-01.01.2008
 01.01.2011
 01.01.2020
 01.01.2001
@@ -11332,7 +11368,6 @@ GS 2019, 4
 01.01.2013
 
 Änderung
-geändert
 eingefügt
 geändert
 geändert
@@ -11413,15 +11448,13 @@ eingefügt
 
 GS 2020, 46
 
-ter
-
 02.09.2020
 
 01.01.2021
 
 GS 2020, 46
 
-§ 114 Abs. 1
+§ 114ter Abs. 1
 § 114ter Abs. 2
 § 114quater Abs.
 1
@@ -11537,6 +11570,8 @@ eingefügt
 
 GS 2020, 46
 
+128
+
 GS 2020, 5
 GS 2020, 5
 GS 2020, 46
@@ -11546,8 +11581,6 @@ GS 2012, 51
 GS 2020, 46
 GS 2020, 46
 GS 2020, 46
-
-127
 
 614.11
 Element
@@ -11803,9 +11836,12 @@ GS 2012, 51
 GS 2020, 46
 
 § 117 Abs. 1
+§ 117 Abs. 2
 
 02.09.2020
+02.09.2020
 
+01.01.2021
 01.01.2021
 
 eingefügt
@@ -11817,14 +11853,15 @@ geändert
 Sachüberschrift
 geändert
 geändert
-
-128
+eingefügt
 
 GS 2020, 46
+GS 2020, 46
+
+129
 
 614.11
 Element
-§ 117 Abs. 2
 § 117 Abs. 3
 § 119 Abs. 2
 § 121 Abs. 2
@@ -11840,6 +11877,7 @@ Element
 § 133 Abs. 1
 § 133 Abs. 1
 § 133 Abs. 3
+§ 136 Abs. 1bis
 § 138 Abs. 1
 § 138 Abs. 2
 § 138 Abs. 3
@@ -11877,10 +11915,10 @@ Element
 § 150 Abs. 3
 Titel 2.5.4.
 § 153 Abs. 1, d)
-§ 153 Abs. 1, e)
+
+130
 
 Beschluss
-02.09.2020
 02.09.2020
 12.06.1994
 23.06.2015
@@ -11896,6 +11934,7 @@ Beschluss
 30.06.1999
 23.06.2015
 12.06.1994
+06.07.2021
 04.05.2005
 22.05.2002
 22.05.2002
@@ -11933,10 +11972,8 @@ Beschluss
 12.06.1994
 12.06.1994
 02.09.2020
-28.08.2012
 
 Inkrafttreten
-01.01.2021
 01.01.2021
 01.01.1995
 01.01.2016
@@ -11952,6 +11989,7 @@ Inkrafttreten
 01.01.2001
 01.01.2016
 01.01.1995
+01.07.2022
 01.01.2006
 01.01.2004
 01.01.2004
@@ -11989,11 +12027,9 @@ Inkrafttreten
 01.01.1995
 01.01.1995
 01.01.2021
-01.01.2013
 
 Änderung
 eingefügt
-eingefügt
 geändert
 geändert
 geändert
@@ -12008,6 +12044,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -12045,15 +12082,14 @@ geändert
 aufgehoben
 geändert
 geändert
-eingefügt
 
 GS Fundstelle
 GS 2020, 46
-GS 2020, 46
 GS 2015, 27
 GS 2015, 27
 GS 2015, 27
 GS 2015, 27
+GS 2021, 27
 GS 2019, 30
 GS 2019, 30
 GS 2019, 30
@@ -12065,12 +12101,10 @@ GS 2012, 51
 GS 105, 72
 GS 2012, 51
 GS 2020, 46
-GS 2012, 51
-
-129
 
 614.11
 Element
+§ 153 Abs. 1, e)
 § 153 Abs. 2
 § 153 Abs. 3
 § 153 Abs. 4
@@ -12083,6 +12117,7 @@ Element
 § 157
 
 Beschluss
+28.08.2012
 02.09.2020
 21.10.2007
 02.09.2020
@@ -12095,6 +12130,7 @@ Beschluss
 02.09.2020
 
 Inkrafttreten
+01.01.2013
 01.01.2021
 01.01.2008
 01.01.2021
@@ -12105,6 +12141,52 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2012, 51
+GS 2020, 46
+GS 2020, 46
+GS 2020, 46
+GS 2020, 46
+GS 2020, 46
+GS 2020, 46
+GS 2020, 46
+GS 2020, 46
+GS 2020, 46
 
 § 157 Abs. 1
 § 157 Abs. 1, a)
@@ -12199,6 +12281,24 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 
+-
+
+01.01.2004
+01.01.2013
+
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+totalrevidiert
+eingefügt
+Sachüberschrift
+geändert
+eingefügt
+aufgehoben
+
 § 170bis
 § 170bis Abs. 1,
 a)
@@ -12221,70 +12321,6 @@ a)
 30.06.1999
 30.06.1999
 30.06.1999
-
-130
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-Sachüberschrift
-geändert
-geändert
-eingefügt
-
-GS Fundstelle
-GS 2020, 46
-GS 2020, 46
-GS 2020, 46
-GS 2020, 46
-GS 2020, 46
-GS 2020, 46
-GS 2020, 46
-GS 2020, 46
-GS 2020, 46
-
--
-
-01.01.2004
-01.01.2013
-
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-totalrevidiert
-eingefügt
-Sachüberschrift
-geändert
-eingefügt
-aufgehoben
 
 01.01.2004
 01.01.2001
@@ -12322,6 +12358,8 @@ GS 2020, 46
 GS 2015, 27
 
 GS 2012, 51
+
+131
 
 614.11
 Element
@@ -12447,7 +12485,6 @@ Inkrafttreten
 § 201 Abs. 1
 § 201 Abs. 2
 § 201 Abs. 3
-§ 202
 
 30.06.1999
 17.03.2010
@@ -12467,7 +12504,6 @@ Inkrafttreten
 23.06.2015
 22.05.2002
 17.03.2010
-30.06.1999
 
 01.01.2001
 01.01.2011
@@ -12487,7 +12523,8 @@ Inkrafttreten
 01.01.2017
 01.01.2004
 01.01.2011
-01.01.2001
+
+132
 
 Änderung
 geändert
@@ -12542,8 +12579,6 @@ geändert
 geändert
 eingefügt
 eingefügt
-Sachüberschrift
-geändert
 
 GS Fundstelle
 GS 2015, 27
@@ -12552,10 +12587,16 @@ GS 2015, 27
 GS 2015, 27
 -
 
-131
-
 614.11
 Element
+§ 202
+
+Beschluss
+30.06.1999
+
+Inkrafttreten
+01.01.2001
+
 § 202 Abs. 1
 § 202 Abs. 1
 § 202 Abs. 2
@@ -12608,11 +12649,7 @@ Element
 § 251 Abs. 3
 § 253 Abs. 2
 § 253 Abs. 4
-§ 253 Abs. 4
 
-132
-
-Beschluss
 22.05.2002
 10.03.2010
 21.10.2007
@@ -12665,9 +12702,7 @@ Beschluss
 12.06.1994
 09.02.2020
 04.05.2005
-09.02.2020
 
-Inkrafttreten
 01.01.2004
 01.01.2011
 01.01.2008
@@ -12720,9 +12755,10 @@ Inkrafttreten
 01.01.1995
 01.01.2020
 01.01.2006
-01.01.2020
 
 Änderung
+Sachüberschrift
+geändert
 geändert
 geändert
 geändert
@@ -12775,7 +12811,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 
 GS Fundstelle
 GS 2015, 27
@@ -12785,10 +12820,13 @@ GS 2015, 27
 GS 2012, 51
 GS 2020, 5
 GS 2020, 5
-GS 2020, 5
+-
+
+133
 
 614.11
 Element
+§ 253 Abs. 4
 § 254
 § 255 Abs. 3
 § 256bis
@@ -12806,7 +12844,10 @@ Titel 11.
 § 290
 § 291
 
+134
+
 Beschluss
+09.02.2020
 30.06.1999
 21.10.2007
 12.06.1994
@@ -12825,6 +12866,7 @@ Beschluss
 09.02.2020
 
 Inkrafttreten
+01.01.2020
 01.01.2001
 01.01.2008
 01.01.1995
@@ -12843,6 +12885,7 @@ Inkrafttreten
 01.01.2020
 
 Änderung
+aufgehoben
 totalrevidiert
 geändert
 eingefügt
@@ -12861,6 +12904,7 @@ eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2020, 5
 GS 2015, 27
 GS 2015, 27
 GS 2015, 27
@@ -12868,5 +12912,3 @@ GS 2020, 5
 GS 2020, 5
 GS 2020, 5
 GS 2020, 5
-
-133
