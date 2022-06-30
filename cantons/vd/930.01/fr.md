@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "930.01"
 title: "LOI sur l'exercice des activités économiques"
 lang: "fr"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/219213/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/241726/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20623"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2020 jusqu'au 30.06.2022 (Actuelle)
-Document généré le : 17.06.2022
+Entrée en vigueur dès le 01.07.2022 jusqu'au 14.07.2024 (Actuelle)
+Document généré le : 08.07.2024
 
 LOI
 sur l'exercice des activités économiques
@@ -68,11 +68,11 @@ entreprises.
 
 Art. 2
 
-Principe
+Principe 9
 
 1 Toute activité économique peut être exercée librement, pour autant qu'elle ne soit pas expressément
 
-restreinte par l'article 4 ou par la législation spéciale.
+restreinte par les articles 4 et 4a ou par la législation spéciale.
 
 2 La raison de commerce doit figurer de manière visible sur les locaux commerciaux servant à recevoir
 
@@ -90,9 +90,11 @@ Champ d'application 5, 6
 2…
 
 6
+9
 5
 
 Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+Modifié par la loi du 15.03.2022 entrée en vigueur le 01.07.2022
 Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
 
 2
@@ -165,6 +167,26 @@ transport de personnes à titre professionnel au sens du droit fédéral.
 
 risques (RS 935.91)
 
+Art. 4a
+
+Activités soumises à annonce 9
+
+1 La loi soumet à annonce les activités suivantes :
+
+a.
+
+5
+7
+9
+
+La location ou la sous-location d'un hébergement pour une brève durée.
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
+Modifié par la loi du 15.03.2022 entrée en vigueur le 01.07.2022
+
+3
+
 Art. 5
 
 Activités économiques présentant un danger pour la sécurité et l'ordre publics
@@ -173,14 +195,6 @@ Activités économiques présentant un danger pour la sécurité et l'ordre publ
 
 non mentionnées à l'article 4 de la présente loi, si elles présentent un danger pour la sécurité et l'ordre
 publics.
-
-5
-7
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
-
-3
 
 Art. 6
 
@@ -247,13 +261,13 @@ d.
 les entreprises propriétaires d'un immeuble sis dans le canton, ou titulaires d'un droit réel restreint
 sur un tel immeuble.
 
-e.
-
-les établissements des entreprises visées aux lettres a à d ci-dessus.
-
 Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
 
 4
+
+e.
+
+les établissements des entreprises visées aux lettres a à d ci-dessus.
 
 Art. 7b
 
@@ -333,13 +347,14 @@ j.
 l'identité des personnes exploitant une raison individuelle et des associés de sociétés de personnes.
 
 2…
-3 La législation sur la protection des données[N] est réservée.
 
 6
 
 Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
 
 5
+
+3 La législation sur la protection des données[N] est réservée.
 
 [L] Loi fédérale du 18.06.2010 sur le numéro d'identification des entreprises (RS 431.03)
 [N] Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
@@ -417,14 +432,14 @@ d.
 de l'autorisation de pratiquer une profession de la santé à titre indépendant (chapitre VII de la loi
 du 29 mai 1985 sur la santé publique[V] ) ;
 
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+
+6
+
 e.
 
 de l'autorisation d'exploiter pour les établissements sanitaires (chapitre VIII de la loi
 du 29 mai 1985 sur la santé publique) ;
-
-Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
-
-6
 
 f.
 
@@ -1834,10 +1849,10 @@ Vente de tabac 5
 
 Art. 74
 
-…5
-
 Section III
 Art. 74a
+
+…5
 
 TRANSPORT DE PERSONNES À TITRE PROFESSIONNEL 7
 Principe 7
@@ -1881,6 +1896,108 @@ prélevée.
 l'enseigne " taxi ". Seuls les taxis peuvent prétendre au droit de sillonner les rues à la recherche de
 clients et de prendre en charge ceux qui les hèlent si le règlement communal le prévoit.
 
+5
+7
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
+
+26
+
+Titre IIIbis
+
+Activités économiques soumises à annonce 9
+
+Chapitre I
+
+Location ou sous-location d'hébergement de brève durée 9
+
+Art. 74b
+
+Définition 9
+
+1 Constitue une location ou une sous-location d'un hébergement, au sens de l'article 4a, alinéa 1 et du
+
+présent chapitre, la mise à disposition de tout ou partie d'un logement contre rémunération, à compter
+d'une nuitée au minimum.
+2 La location ou la sous-location est de brève durée lorsqu'elle porte sur une période pour laquelle l'hôte
+
+résidant n'est pas soumis à l'obligation de déclarer son arrivée à la commune concernée en application
+de la législation sur le contrôle des habitants.
+
+Art. 74c
+
+Obligations du loueur 9
+
+1 La personne physique ou morale qui met en location ou en sous-location un hébergement s'annonce
+
+au moins dix jours avant la première nuitée auprès de la commune du lieu de situation du logement et
+lui communique les données nécessaires à la tenue du Registre des loueurs.
+2 En particulier, le loueur fournira l'avis donné au bailleur et prescrit par l'article 262 CO[AW], ainsi que
+
+toute information utile sur le respect du délai et des exigences posées par l'article 15, alinéa 2
+RLPPL[AX].
+
+3 Le loueur tient un registre permettant le contrôle des personnes hébergées (copie d'une pièce
+
+d'identité ou d'un passeport) et mentionnant les périodes précises d'hébergement (dates d'arrivée et de
+départ).
+4 Le loueur remet chaque mois une copie du registre prévu à l'alinéa 3 à l'autorité communale
+
+compétente. Pour le surplus, le règlement fixe les modalités.
+[AW] Code des obligations du 30 mars 1911, RS 220
+
+[AX] Règlement du 25.10.2017 d'application de la loi du 10 mai 2016 sur la préservation et la
+
+promotion du parc locatif (BLV 840.15.1)
+
+Art. 74d
+
+Registre des loueurs 9
+
+1 Les communes tiennent un registre répertoriant les personnes physiques ou morales mettant en
+
+location ou en sous-location un hébergement situé sur leur territoire, sous réserve des exceptions
+définies à l'article 74e.
+2 Pour chaque loueur, le registre contient les données suivantes :
+
+9
+
+a.
+
+si le loueur est une personne physique, son nom, prénom, date de naissance et adresse du domicile
+principal ;
+
+b.
+
+si le loueur est une personne morale, sa raison de commerce et son siège social ;
+
+c.
+
+l'adresse et la localisation précises des hébergements ;
+
+Modifié par la loi du 15.03.2022 entrée en vigueur le 01.07.2022
+
+27
+
+d.
+
+la capacité d'accueil du logement loué ou sous-loué.
+
+3 Les données enregistrées sont accessibles aux autorités communales et cantonales à des fins de
+
+contrôles de police ou fiscaux.
+
+4 Les règles applicables en matière de protection des données sont réservées.
+
+Art. 74e
+
+Exception 9
+
+1 Les établissements soumis à licence en application de la législation sur les auberges et débits de
+
+boissons ne sont pas soumis aux obligations définies par les articles 74c et 74d.
+
 Titre IV
 
 Autres activités économiques
@@ -1896,14 +2013,6 @@ Champ d'application des règles cantonales
 1 Les articles 76 à 83 ne s'appliquent pas aux contrats régis par la loi fédérale sur le crédit à la
 
 consommation [F] .
-
-5
-7
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
-
-26
 
 2 Ils ne s'appliquent pas non plus lorsque l'emprunteur ou le bénéficiaire du crédit est assujetti à
 
@@ -1947,6 +2056,12 @@ client avant tout engagement sous peine de contravention à la présente loi. El
 rédigées en des termes facilement compréhensibles, même par des personnes qui n'ont pas
 l'expérience des affaires.
 
+9
+
+Modifié par la loi du 15.03.2022 entrée en vigueur le 01.07.2022
+
+28
+
 Art. 78
 
 Publicité
@@ -1979,8 +2094,6 @@ Art. 80
 Interdiction de la publicité
 
 1 La publicité pour le petit crédit à la consommation est interdite.
-
-27
 
 Art. 81
 
@@ -2021,6 +2134,8 @@ présente loi, est nulle et de nul effet alors qu'un premier crédit n'est pas e
 conclusion de ce nouvel engagement doit provoquer le surendettement de l'emprunteur, soit que
 l'addition de ses engagements excéderait la part saisissable de ses revenus et de sa fortune.
 
+29
+
 Section II
 Art. 84
 
@@ -2050,13 +2165,7 @@ Tâches communales 5
 
 a.
 
-5
-
 veiller à l'observation des dispositions de l'OIP [I] sur leur territoire ;
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-28
 
 b.
 
@@ -2090,6 +2199,8 @@ Tâches communales
 
 1 Les communes sont chargées de :
 
+5
+
 a.
 
 veiller à l'observation des dispositions légales mentionnées à l'article 86;
@@ -2102,6 +2213,10 @@ transmission de leurs rapports;
 c.
 
 procurer au département tous les renseignements nécessaires à l'accomplissement de sa tâche.
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+30
 
 Section IV
 Art. 88
@@ -2124,12 +2239,6 @@ Protection des mineurs 5
 2 Le personnel de vente contrôle l'âge de la clientèle. Il peut à cet effet exiger la présentation d'une
 
 pièce d'identité.
-
-5
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-29
 
 3 Celui qui met à disposition du public des appareils de bronzage (solariums) est tenu d'apposer, en
 
@@ -2162,6 +2271,8 @@ Tâches communales 5
 
 1 Les communes sont chargées de :
 
+5
+
 a.
 
 veiller à l'observation des dispositions légales mentionnées aux articles 88a à 88c de la présente loi ;
@@ -2173,6 +2284,10 @@ adresser des avertissements aux contrevenants ;
 c.
 
 dénoncer toute infraction à l'interdiction de mettre des solariums à dispositions des mineurs.
+
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+31
 
 Titre IVbis
 Art. 88e
@@ -2191,10 +2306,6 @@ profils de personnalité.
 
 suivantes, y compris sensibles, uniquement dans la mesure utile à l'accomplissement des tâches qui
 leur incombent selon la présente loi :
-
-5
-8
-
 a.
 
 données se rapportant aux poursuites, ainsi qu'aux sanctions pénales et administratives ;
@@ -2206,11 +2317,6 @@ copies de pièces d'identité, de titres de séjour ou de visas ;
 c.
 
 copies de permis de conduire ;
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
-
-30
 
 d.
 
@@ -2247,6 +2353,9 @@ Dispositions d'exécution 8
 1 Le règlement d'application[AT] de la présente loi fixe des dispositions d'exécution. Il définit en
 
 particulier :
+
+8
+
 a.
 
 les catégories de données personnelles traitées ;
@@ -2254,6 +2363,10 @@ les catégories de données personnelles traitées ;
 b.
 
 les droits d'accès ;
+
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+
+32
 
 c.
 
@@ -2276,12 +2389,6 @@ l'archivage et l'effacement des données.
 
 (BLV 930.01.1)
 
-8
-
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
-
-31
-
 Titre V
 
 Surveillance et voies de droit
@@ -2292,9 +2399,12 @@ En général
 
 Art. 89
 
-Principe
+Principe 9
 
-1 La police des activités économiques soumises à autorisation est exercée par la commune.
+1 La police des activités économiques soumises à autorisation ou à annonce est exercée par la
+
+commune.
+
 2 Le règlement[AT] fixe les modalités d'application.
 3 Le département est l'autorité de surveillance.
 
@@ -2320,11 +2430,17 @@ relatifs au travail de l'autorité, occasionné pour la surveillance des activit
 2 Les communes peuvent percevoir selon leurs règlements des émoluments permettant de couvrir les
 
 frais effectifs relatifs au travail administratif engendré par la surveillance, le contrôle, les
-avertissements, les rapports et les dénonciations concernant les activité régies par la loi.
+avertissements, les rapports et les dénonciations concernant les activités régies par la loi.
 
 [AJ] Règlement du 17.12.2014 d’application de la loi du 31.05.2005 sur l’exercice des activités
 
 économiques (BLV 930.01.1)
+
+9
+
+Modifié par la loi du 15.03.2022 entrée en vigueur le 01.07.2022
+
+33
 
 Art. 92
 
@@ -2332,21 +2448,11 @@ Recours 1, 2, 5
 
 1 Les décisions cantonales et communales prises en application de la présente loi peuvent faire l'objet
 
-de recours auprès du Tribunal cantonal, conformément à la loi sur la procédure administrative[AW].
+de recours auprès du Tribunal cantonal, conformément à la loi sur la procédure administrative[AY].
 2…
 3…
 
-[AW] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-1
-2
-5
-
-Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-32
+[AY] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Section II
 Art. 93
@@ -2385,9 +2491,21 @@ Art. 97
 
 Gains illicites
 
-1 Au surplus, les dispositions du Code pénal [AX] sur la confiscation sont applicables au gain illicite.
+1 Au surplus, les dispositions du Code pénal [AZ] sur la confiscation sont applicables au gain illicite.
 
-[AX] Code pénal suisse du 21.12.1937, RS 311.0
+[AZ] Code pénal suisse du 21.12.1937, RS 311.0
+
+1
+2
+5
+3
+
+Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+
+34
 
 Art. 98
 
@@ -2402,10 +2520,6 @@ Principe 5
 1 Des achats tests peuvent être organisés par les autorités cantonales et communales chargées de
 
 vérifier le respect de l'âge légal de remise ou d'accès à une prestation ou un service, notamment pour :
-
-3
-5
-
 a.
 
 le tabac ;
@@ -2417,11 +2531,6 @@ les solariums ;
 c.
 
 les films ou les jeux-vidéos.
-
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-33
 
 Art. 98b
 
@@ -2483,6 +2592,14 @@ la communication des résultats aux points de vente concernés.
 
 il a arrêté la composition.
 
+3
+5
+
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+35
+
 Titre VI
 Art. 99
 
@@ -2500,12 +2617,6 @@ Fr. 20'000.-, conformément à la loi sur les contraventions.
 compter du moment de l'infraction.
 
 3 La complicité et la négligence sont punissables.
-
-5
-
-Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
-
-34
 
 [AT] Règlement du 31.03.1967 d'exécution de la loi du 18 novembre 1935 sur la police du commerce
 
@@ -2539,6 +2650,8 @@ Dispositions transitoires
 
 1 Restent valables jusqu'à leur échéance les patentes et autorisations délivrées en application de :
 
+5
+
 -
 
 la loi du 18 novembre 1935 sur la police du commerce;
@@ -2564,6 +2677,9 @@ la loi du 26 septembre 1989 sur les maîtres de ski;
 
 l'arrêté du 15 décembre 1947 sur les collectes, ventes et manifestations destinées à des oeuvres de
 bienfaisance ou d'utilité publique.
+Modifié par la loi du 03.06.2014 entrée en vigueur le 01.11.2014
+
+36
 
 2 Un délai de deux ans dès l'entrée en vigueur de la présente loi est prévu pour la mise en oeuvre des
 
@@ -2583,12 +2699,6 @@ lesquelles aucune décision d'autorisation n'a encore été rendue, sont soumise
 demandes d'autorisation de transport de personnes à titre professionnel au sens de l'article 12a, alinéa
 1 qui sont pendantes au moment de l'entrée en vigueur de la loi du 12 mars 2019 sont soumises au
 nouveau droit. Les autorités communales les transmettent sans délai au département.
-7
-
-Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
-
-35
-
 3 Les communes adaptent leur réglementation dans un délai d'un an dès l'entrée en vigueur de la loi du
 
 12 mars 2019.
@@ -2606,6 +2716,8 @@ Art. 102
 Abrogation
 
 1 Sont abrogés dès l'entrée en vigueur de la présente loi :
+
+7
 
 -
 
@@ -2651,6 +2763,10 @@ le règlement du 11 juillet 1979 concernant la surveillance des prix;
 l'arrêté du 8 janvier 2003 d'exécution dans le Canton de Vaud de la loi fédérale du 23 mars 2001 sur
 le commerce itinérant;
 
+Modifié par la loi du 12.03.2019 entrée en vigueur le 01.01.2020
+
+37
+
 -
 
 l'arrêté du 18 février 2004 d'exécution dans le Canton de Vaud de la loi fédérale du 23 mars 2001 sur
@@ -2665,4 +2781,4 @@ Entrée en vigueur
 l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
 
-36
+38
