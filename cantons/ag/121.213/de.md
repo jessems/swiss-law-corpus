@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "121.213"
 title: "Verordnung über das Kantons- und das Gemeindebürgerrecht"
 lang: "de"
-version: "2020-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.213/versions/2837/show_as_json"
+version: "2022-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.213/versions/3206/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1726"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Kantons- und das Gemeindebürgerrecht
 
 (KBüV)
 
-Vom 16.12.2015 (Stand 01.07.2020)
+Vom 16.12.2015 (Stand 01.07.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -83,9 +83,9 @@ beschliesst:
 
 ###### § 7 Gesuchsbeilagen im Allgemeinen
 
-<sup>1</sup> Die Gesuchsbeilagen gemäss den §§ 8, 9 und 10 dürfen bei Gesuchseinreichung auf Gemeindeebene nicht älter als drei Monate sein.
+<sup>1</sup> … \*
 
-<sup>2</sup> Sie müssen für alle in das Gesuch einbezogenen Personen und, wenn nichts anderes festgelegt ist, im Original eingereicht werden.
+<sup>2</sup> Gesuchsbeilagen müssen für alle in das Gesuch einbezogenen Personen und, wenn nichts anderes festgelegt ist, im Original eingereicht werden. \*
 
 ###### § 8 Gesuchsbeilagen für alle Einbürgerungsgesuche
 
@@ -97,20 +97,24 @@ beschliesst:
 - d) Betreibungsregisterauszug für die letzten fünf Jahre (ab Volljährigkeit),
 - e) Bescheinigung der Finanzverwaltung der Wohngemeinde über die Bezahlung aller fälligen Steuern (ab Steuerpflicht).
 
+<sup>2</sup> Bei Gesuchseinreichung dürfen die Beilagen gemäss Absatz 1 lit. a und c–e nicht älter als drei Monate, jene gemäss Absatz 1 lit. b nicht älter als sechs Monate sein. \*
+
 ###### § 9 Zusätzliche Gesuchsbeilagen von Ausländerinnen und Ausländern
 
 <sup>1</sup> Einbürgerungsgesuchen von Ausländerinnen und Ausländern sind zusätzlich beizulegen:
 
-- a) Kopie des Ausländerausweises,
-- b) Passkopie,
+- a) \* Kopie des gültigen Ausländerausweises,
+- b) \* Kopie des gültigen Passes,
 - c) Aufstellung aller bisherigen Wohnorte, Schulorte und Arbeitsstellen auf kantonalem Formular,
 - d) bei Arbeitnehmenden: Bestätigung der aktuellen Arbeitgeberin beziehungsweise des aktuellen Arbeitgebers,
-- e) bei Lernenden: Bestätigung des Lehrbetriebs,
-- f) bei Studierenden: Immatrikulationsbestätigung,
+- e) \* bei Lernenden: Bestätigung des aktuellen Lehrbetriebs,
+- f) \* bei Studierenden: Immatrikulationsbestätigung der aktuellen Studieneinrichtung,
 - g) \* bei Schülerinnen und Schülern: Bestätigung der aktuellen Schule,
 - h) \* Kopie des Sprachdiploms oder Nachweis eines mindestens 5 Jahre dauernden Besuchs der obligatorischen Schule in Deutsch oder einer Ausbildung auf Sekundarstufe II oder Tertiärstufe in Deutsch, sofern die Muttersprache nicht Deutsch ist,
 - i) \* Bestätigung des bestandenen Tests der staatsbürgerlichen Kenntnisse,
-- j) \* Bestätigung betreffend Bezug von Sozialhilfe.
+- j) \* Bestätigungen betreffend Bezug von Sozialhilfe für die letzten 10 Jahre vor Gesuchseinreichung.
+
+<sup>1<sup>bis</sup></sup> Bei Gesuchseinreichung dürfen die Beilagen gemäss Absatz 1 lit. d–g und j nicht älter als drei Monate, jene gemäss Absatz 1 lit. i nicht älter als sechs Monate sein. \*
 
 <sup>2</sup> Bei Bedarf können die für die Erhebungen zuständigen kommunalen und kantonalen Stellen bei der gesuchstellenden Person oder bei Drittpersonen weitere relevante Unterlagen verlangen.
 
@@ -118,8 +122,8 @@ beschliesst:
 
 <sup>1</sup> Gesuchen um Bürgerrechtsentlassung sind beizulegen:
 
-- a) Aktuelle Wohnsitzbestätigung,
-- b) Zivilstandsdokumente aus dem schweizerischen Personenstandsregister.
+- a) \* …
+- b) \* Zivilstandsdokumente aus dem schweizerischen Personenstandsregister, die bei Gesuchseinreichung nicht älter als sechs Monate sind.
 
 ###### § 11 Einbürgerungsgespräch
 
@@ -353,6 +357,17 @@ Grünenfelder
 | 26.02.2020 | 01.07.2020 | § 9 Abs. 1, lit. i) | eingefügt | 2020/5-07 |
 | 26.02.2020 | 01.07.2020 | § 9 Abs. 1, lit. j) | eingefügt | 2020/5-07 |
 | 26.02.2020 | 01.07.2020 | § 17a | eingefügt | 2020/5-07 |
+| 16.02.2022 | 01.07.2022 | § 7 Abs. 1 | aufgehoben | 2022/12-02 |
+| 16.02.2022 | 01.07.2022 | § 7 Abs. 2 | geändert | 2022/12-02 |
+| 16.02.2022 | 01.07.2022 | § 8 Abs. 2 | eingefügt | 2022/12-02 |
+| 16.02.2022 | 01.07.2022 | § 9 Abs. 1, lit. a) | geändert | 2022/12-02 |
+| 16.02.2022 | 01.07.2022 | § 9 Abs. 1, lit. b) | geändert | 2022/12-02 |
+| 16.02.2022 | 01.07.2022 | § 9 Abs. 1, lit. e) | geändert | 2022/12-02 |
+| 16.02.2022 | 01.07.2022 | § 9 Abs. 1, lit. f) | geändert | 2022/12-02 |
+| 16.02.2022 | 01.07.2022 | § 9 Abs. 1, lit. j) | geändert | 2022/12-02 |
+| 16.02.2022 | 01.07.2022 | § 9 Abs. 1<sup>bis</sup> | eingefügt | 2022/12-02 |
+| 16.02.2022 | 01.07.2022 | § 10 Abs. 1, lit. a) | aufgehoben | 2022/12-02 |
+| 16.02.2022 | 01.07.2022 | § 10 Abs. 1, lit. b) | geändert | 2022/12-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -367,11 +382,22 @@ Grünenfelder
 | § 3 Abs. 1<sup>ter</sup> | 26.02.2020 | 01.07.2020 | eingefügt | 2020/5-07 |
 | § 3 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
 | § 3 Abs. 3 | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-14 |
+| § 7 Abs. 1 | 16.02.2022 | 01.07.2022 | aufgehoben | 2022/12-02 |
+| § 7 Abs. 2 | 16.02.2022 | 01.07.2022 | geändert | 2022/12-02 |
+| § 8 Abs. 2 | 16.02.2022 | 01.07.2022 | eingefügt | 2022/12-02 |
+| § 9 Abs. 1, lit. a) | 16.02.2022 | 01.07.2022 | geändert | 2022/12-02 |
+| § 9 Abs. 1, lit. b) | 16.02.2022 | 01.07.2022 | geändert | 2022/12-02 |
+| § 9 Abs. 1, lit. e) | 16.02.2022 | 01.07.2022 | geändert | 2022/12-02 |
+| § 9 Abs. 1, lit. f) | 16.02.2022 | 01.07.2022 | geändert | 2022/12-02 |
 | § 9 Abs. 1, lit. g) | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
 | § 9 Abs. 1, lit. h) | 27.09.2017 | 01.01.2018 | eingefügt | 2017/9-14 |
 | § 9 Abs. 1, lit. h) | 26.02.2020 | 01.07.2020 | geändert | 2020/5-07 |
 | § 9 Abs. 1, lit. i) | 26.02.2020 | 01.07.2020 | eingefügt | 2020/5-07 |
 | § 9 Abs. 1, lit. j) | 26.02.2020 | 01.07.2020 | eingefügt | 2020/5-07 |
+| § 9 Abs. 1, lit. j) | 16.02.2022 | 01.07.2022 | geändert | 2022/12-02 |
+| § 9 Abs. 1<sup>bis</sup> | 16.02.2022 | 01.07.2022 | eingefügt | 2022/12-02 |
+| § 10 Abs. 1, lit. a) | 16.02.2022 | 01.07.2022 | aufgehoben | 2022/12-02 |
+| § 10 Abs. 1, lit. b) | 16.02.2022 | 01.07.2022 | geändert | 2022/12-02 |
 | § 12 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
 | § 15 Abs. 1, lit. g) | 27.09.2017 | 01.01.2018 | eingefügt | 2017/9-14 |
 | § 15 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
