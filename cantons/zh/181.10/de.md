@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.10"
 title: "Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211928/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219388/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23713"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Zürich besteht aufgrund des Wortes Gottes, das im Evangelium von
 Jesus Christus Gestalt gefunden hat.
 2 Sie führt die von Huldrych Zwingli und Heinrich Bullinger begonnene Reformation weiter.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 1
 
@@ -144,7 +144,7 @@ namentlich mit mission 21.
 3 Sie unterstützt insbesondere das Hilfswerk der Evangelischen
 Kirchen Schweiz HEKS sowie Brot für alle BFA als Werke des Schweizerischen Evangelischen Kirchenbundes.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 3
 
@@ -248,7 +248,7 @@ Information und den Datenschutz8 besteht oder wenn eine besondere
 Vorschrift dies vorsieht.26
 2 Diese Verpflichtung bleibt nach Beendigung des Amts- und Dienstverhältnisses sowie der freiwilligen Mitarbeit bestehen.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 5
 
@@ -335,7 +335,7 @@ Art. 28 Der Kirchenrat fördert Bestrebungen zur Gewinnung Gewinnung
 von Mitgliedern
 von Mitgliedern der Landeskirche.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 7
 
@@ -422,7 +422,7 @@ gliedern
 Gestaltung des Gottesdienstes ab.
 3 Sie beziehen bei der Gestaltung von Gottesdiensten nach Möglichkeit Gemeindeglieder mit ein.
 4 Pfarrerinnen und Pfarrer tragen in der Regel den Talar.
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 9
 
@@ -524,7 +524,7 @@ gefeiert.
 Sie feiert im Abendmahl die Gemeinschaft mit Jesus Christus und
 erfährt die Kraft der Versöhnung mit Gott und untereinander.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 11
 
@@ -620,7 +620,7 @@ behilflich bei der Suche einer Vertretung.
 3 Pfarrerinnen und Pfarrer, die auswärts eine Trauung übernehmen,
 verständigen sich im Voraus mit dem Pfarramt am Ort der Trauung.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 13
 
@@ -708,7 +708,7 @@ den Pfarrerinnen und Pfarrern.
 4 Der Kirchenrat setzt sich für den Zugang der Kirchgemeinden zu
 fachlichem diakonischem Handeln ein.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 15
 
@@ -789,7 +789,7 @@ Art. 73 1 Kirchgemeinden und Landeskirche fördern die Zusam- Unterstützung
 menarbeit zwischen Kirche und Schule.
 2 Sie setzen sich für den schulischen Religionsunterricht ein.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 17
 
@@ -879,7 +879,7 @@ Art. 85 1 Die Landeskirche fördert die Herausgabe und Verbrei- Theologischer
 tung der Zürcher Bibel und von Publikationen insbesondere aus den Verlag Zürich
 Bereichen Theologie, Kirchengeschichte, Religionspädagogik, Spiritualität und Lebensgestaltung.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 19
 
@@ -966,7 +966,7 @@ Grundsatz
 führen Archive. Die Kirchensynode und ihre Kommissionen sowie die
 Rekurskommission übergeben ihre Akten dem Kirchenrat zur Archivierung.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 21
 
@@ -1056,7 +1056,7 @@ Art. 105 1 Der Kirchenrat sorgt für Aus- und Weiterbildungsmög- Angestellte
 lichkeiten für die Angestellten der Kirchgemeinden und der Landeskirche.
 2 Er fördert die Zusammenarbeit mit privaten und staatlichen Ausbildungsinstitutionen zur Aus- und Weiterbildung kirchlicher Angestellter.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 23
 
@@ -1137,7 +1137,7 @@ Aufgaben und Pflichten:
 a. Gottesdienst, Abendmahl, Taufe und Konfirmation,
 b. Trauungen und Abdankungen,
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 25
 
@@ -1220,7 +1220,7 @@ gelten die Bestimmungen über das Gemeindepfarramt.
 Art. 12026 1 Jede Kirchgemeinde teilt die ihr gemäss Art. 117 zuge- Aufteilung
 wiesenen Stellenprozente so auf, dass die Stellenpensen der Pfarrerin- von Pfarrstellen
 nen und Pfarrer in der Regel mindestens je 30% betragen.
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 27
 
@@ -1306,7 +1306,7 @@ der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre
 Zulassung zum Kirchendienst13 das Wahlfähigkeitszeugnis erhalten
 hat und ordiniert worden ist oder
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 29
 
@@ -1398,7 +1398,7 @@ der Kirchgemeinde in der Aufgabenerfüllung und nehmen die durch Kirchgemeindesc
 die Kirchenpflege übertragenen Aufgaben wahr.
 Art. 138 Sekretariatsangestellte übernehmen administrative Auf- Sekretariatsgaben in der Kirchgemeinde. Sie besorgen die Kirchgemeindeverwal- angestellte
 tung.
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 31
 
@@ -1481,7 +1481,7 @@ wenn sie Pflichtverletzungen oder Missstände feststellen. Liegen diese
 ausserhalb ihrer Zuständigkeit, so erstatten sie der zuständigen Stelle
 Meldung.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 33
 
@@ -1564,7 +1564,7 @@ den Stimmberechtigten an der Urne beschlossen, sofern nicht
 a. die Kirchgemeindeordnung die Abstimmung in der Kirchgemeindeversammlung vorsieht,
 b. in Kirchgemeinden mit einem Kirchgemeindeparlament dieses
 unter Vorbehalt des fakultativen Referendums entscheidet.
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 35
 
@@ -1653,7 +1653,7 @@ Art. 158 a25 1 Die Kirchgemeinden können anstelle der Kirchge- Bestand
 meindeversammlung ein Kirchgemeindeparlament einführen.
 2 Die Kirchgemeindeordnung legt die Zahl der Mitglieder fest.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 37
 
@@ -1742,7 +1742,7 @@ Kirchgemeindeversammlung vorsieht.
 a. bei der Wahl an der Urne nach den Bestimmungen des Gesetzes
 über die politischen Rechte7 über Mehrheitswahlen an der Urne,
 b. bei der Wahl durch die Kirchgemeindeversammlung nach den Bestimmungen des Gemeindegesetzes6 und der Kirchenordnung.
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 39
 
@@ -1838,7 +1838,7 @@ Art. 166 1 Die Rechnungsprüfungskommission ist zuständig für Funktion und
 Zusammendie Kontrolle des Finanzhaushaltes der Kirchgemeinde.
 setzung
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 41
 
@@ -1922,7 +1922,7 @@ e. Wahlvorschlag für die Konventsleitung zuhanden der Kirchenpflege.
 5 Im Rahmen seiner Aufgaben kann der Gemeindekonvent der
 Kirchenpflege oder dem Pfarrkonvent Anträge unterbreiten.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 43
 
@@ -2013,7 +2013,7 @@ setzung
 2 Sie besteht aus mindestens fünf Mitgliedern, einschliesslich der
 Präsidentin oder des Präsidenten. Der Kirchenrat setzt die Mitgliederzahl der Bezirkskirchenpflegen fest.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 45
 
@@ -2100,7 +2100,7 @@ glieder des Ministeriums mit Wohnsitz im Bezirk.
 2 Mitglieder des Ministeriums mit Wohnsitz im Bezirk, die im
 Dienst der Landeskirche oder einer mit dieser verbundenen Institution stehen und ihren Tätigkeitsschwerpunkt ausserhalb des Bezirkes
 haben, nehmen dort Einsitz in das Pfarrkapitel. Über Ausnahmen entscheidet der Kirchenrat.
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 47
 
@@ -2199,7 +2199,7 @@ dem Präsidenten und mindestens zwei weiteren Mitgliedern.26
 Art. 19626 1 Das Diakonatskapitel versammelt sich auf Einladung Versammlungen
 der Präsidentin oder des Präsidenten oder auf Begehren von einem
 Fünftel der stimmberechtigten Mitglieder.
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 49
 
@@ -2290,7 +2290,7 @@ A. Gesamtheit der Stimmberechtigten
 Art. 202 1 Die Gesamtheit der Stimmberechtigten wählt in den Funktion und
 Synodalwahlkreisen die Mitglieder der Kirchensynode und entschei- Zusammendet über die ihr gemäss Kirchenordnung zu unterbreitenden Vorlagen. setzung
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 51
 
@@ -2383,7 +2383,7 @@ Erfüllung ihres Auftrages zu dienen und so die Sache Jesu Christi
 nach Kräften mit Gottes Hilfe zu fördern.»
 2 Die Mitglieder der Kirchensynode bestätigen das Amtsgelübde
 mit den Worten «Ich gelobe es».
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 53
 
@@ -2471,7 +2471,7 @@ gemäss Art. 171 Abs. 1 eines Kirchgemeindeverbandes,
 c. der Mitgliedschaft in einer Bezirkskirchenpflege und im Vorstand
 eines Kapitels gemäss Art. 181 Abs. 2,
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 55
 
@@ -2552,7 +2552,7 @@ im Einzelnen bewilligten Betrages.
 Abs. 1 lit. c und d bis zu einem jährlichen Höchstbetrag von insgesamt
 2 Mio. Franken bewilligen.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 57
 
@@ -2643,7 +2643,7 @@ das Beschwerdeverfahren vor Verwaltungsgericht.
 2 Die Vernehmlassungsfrist im Rahmen eines Rekurses ist in der
 Regel gleich lang wie die Rekursfrist. Sie kann in begründeten Fällen
 erstreckt werden.25
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 59
 
@@ -2747,7 +2747,7 @@ a. Beiträge an die Kirchgemeinden,
 b. die Löhne der Pfarrerinnen und Pfarrer,
 c. Dienste, Institutionen und Aufgaben der Landeskirche,
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 Mittelverwendung
 
@@ -2846,7 +2846,7 @@ die Bestimmungen dieser Kirchenordnung sowie abweichende Beschlüsse von Kirchen
 Art. 250 1 Kirchgemeindeordnungen sowie weitere Erlasse und b. KirchgemeinAnordnungen der Kirchgemeinden, Kirchgemeindeverbände und Kirch- den und Kirchgemeinschaften bleiben anwendbar, soweit sie nicht dieser Kirchen- gemeinschaften
 ordnung und ihren Ausführungsbestimmungen widersprechen.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 63
 
@@ -2932,7 +2932,7 @@ a. Art. 151 a Abs. 2, wenn der Vertrag über den Zusammenschluss
 von den Stimmberechtigten bereits beschlossen ist,
 b. Art. 151 a Abs. 3, wenn die Kirchgemeindeordnung der zusammengeschlossenen Kirchgemeinde von den Stimmberechtigten oder
 vom Kirchgemeindeparlament bereits beschlossen ist.
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 65
 
@@ -3010,7 +3010,9 @@ seit 1. Januar 2020.
 seit 1. Januar 2022.
 30 Fassung gemäss B vom 28. September 2021 (OS 76, 546; ABl 2021-11-19). In
 Kraft seit 1. Januar 2022.
-1. 1. 22 - 115
+31 Fassung gemäss B vom 29. März 2022 (OS 77, 261; ABl 2022-04-01). In Kraft
+seit 1. Juli 2022.
+1. 7. 22 - 117
 
 67
 
@@ -3101,11 +3103,10 @@ Bauma-Sternenberg14
 Fehraltorf
 Hittnau
 
-Illnau-Effretikon
-Kyburg
+Illnau-Effretikon31
 Pfäffikon
-
 Russikon
+
 Weisslingen
 Wildberg
 
@@ -3174,7 +3175,7 @@ Steinmaur-Neerach
 Wehntal15
 Weiach
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 69
 
