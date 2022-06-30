@@ -1,456 +1,282 @@
 ---
 jurisdiction: "FR"
 number: "431.5.6"
-title: "Interkantonale Universitätsvereinbarung"
+title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/32178/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/220639/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6602"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-431.5.6
-Accord intercantonal universitaire 1)
-du 20.02.1997 (version entrée en vigueur le 01.01.1999)
-1) Adopté par la Conférence suisse des Directeurs cantonaux de l'instruction
-
-publique et la Conférence suisse des Directeurs cantonaux des finances.
-Acte classé sous 435.6 jusqu’au 31.12.2015.
-
-I. Dispositions générales
-Art. 1
-
-But
+Accord intercantonal sur les contributions aux coûts de formation des hautes écoles universitaires (accord intercantonal universitaire, AIU)
 
-1 L’accord règle l’accès intercantonal aux universités en respect du principe
+du 27.06.2019
 
-de l’égalité de traitement et fixe la compensation à verser par les cantons
-aux cantons universitaires.
-2 Il favorise ainsi la mise en œuvre d’une politique universitaire suisse
-coordonnée.
-Art. 2
+# I Dispositions générales
 
-Notions
+###### Art. 1 But
 
-1 Est réputé canton signataire un canton qui a adhéré à l’accord. Est réputé
+1 L’accord règle l’accès intercantonal aux hautes écoles universitaires cantonales et aux institutions du domaine universitaire en respect du principe de l’égalité de traitement et fixe la compensation versée par les cantons aux cantons responsables.
 
-canton débiteur un canton signataire qui doit payer des contributions pour
-ses ressortissants.
-2 Est réputé canton universitaire un canton signataire ayant la charge d’une
-université reconnue ou d’une institution universitaire d’enseignement, au
-niveau de la formation de base, reconnue par la Confédération comme
-ayant droit aux subventions.
-Art. 3
-
-Principes
-
-1 Les cantons débiteurs versent aux cantons universitaires une contribution
-
-annuelle aux coûts de formation de leurs ressortissants.
-
-2 Les cantons universitaires garantissent aux étudiants et aux candidats aux
-
-études de tous les cantons signataires le même traitement que celui dont
-jouissent leurs propres étudiants et candidats aux études.
-Art. 4
-
-Politique universitaire
-cantons universitaires coordonnent leur politique universitaire. Ils
-associent les cantons non universitaires de manière appropriée à leurs
-travaux et décisions et leur garantissent une représentation au sein des
-organes communs.
-
-1 Les
-
-1
-
-Accord intercantonal universitaire
-
-431.5.6
-
-2 Les cantons universitaires collaborent avec la Confédération et accordent
-
-leur politique à celle de l’ensemble des cantons et de la Confédération en
-matière de hautes écoles spécialisées.
-3 Les concordats de portée nationale que les cantons universitaires signent
-entre eux en exécution de l’alinéa 1 doivent être soumis préalablement à la
-Conférence des directeurs cantonaux de l’instruction publique (CDIP) pour
-avis.
-4 Les cantons universitaires informent la Commission de l’accord
-intercantonal universitaire (art. 16) et la CDIP à intervalles réguliers.
-Art. 5
-Principauté de Liechtenstein
-La Principauté de Liechtenstein peut adhérer au présent accord. Elle jouit
-alors des mêmes droits et doit s’acquitter des mêmes devoirs que les
-cantons signataires.
-Art. 6
-Cantons participant au financement d’universités
-Les cantons signataires qui participent au financement d’une université ne
-sont pas tenus de verser au canton universitaire concerné des contributions
-selon le présent accord, pour autant que leur prestation financière atteigne
-ou excède les contributions selon la section IV du présent accord.
-Art. 7
-Canton débiteur
-1 Est réputé canton débiteur le canton signataire du domicile légal de
-l’étudiant au moment de l’obtention du certificat donnant accès aux études
-(art. 23 à 26 CCS).
-2 Les étudiants qui, après avoir obtenu un premier diplôme universitaire
-(licence, diplôme ou certificat similaire), commencent de nouvelles études
-engendrent une obligation de payer pour le canton signataire de leur
-domicile légal au moment du début des nouvelles études (début du
-semestre).
-II. Etudiants
-Art. 8
-
-Notion de l’étudiant
-
-Sont réputées étudiants au sens du présent accord les personnes
-immatriculées à une université ou à une autre institution d’un canton
-signataire, laquelle est reconnue selon l’article 2.
+2 Il favorise ainsi l’équilibre des charges entre les cantons et la libre circulation estudiantine et s’inscrit dans la coordination de la politique des hautes écoles en Suisse.
 
-1
+###### Art. 2 Subsidiarité par rapport aux accords de coresponsabilité et de cofinancement
 
-2 Les niveaux d’études suivants donnent lieu à des contributions :
+Les accords intercantonaux qui règlent la coresponsabilité et le cofinancement d’une ou de plusieurs hautes écoles universitaires et d’institutions du domaine universitaire priment le présent accord, à condition qu’ils n’enfreignent pas les principes prévus à l’article 3.
 
-a) niveau jusqu’au premier diplôme : études vers la licence, un diplôme ou
-un titre non académique ;
-2
+###### Art. 3 Principes
 
-Accord intercantonal universitaire
+1 Les cantons débiteurs versent aux cantons responsables des hautes écoles universitaires des contributions aux coûts de formation de leurs étudiantes et étudiants.
 
-431.5.6
+2 Les cantons responsables des hautes écoles universitaires sont tenus de fournir pour leurs propres étudiantes et étudiants des prestations appréciables en argent au moins équivalentes à celles prévues par le présent accord.
 
-b) niveau doctorat : études vers le doctorat.
-3 Les étudiants en congé n’engendrent pas d’obligation de payer.
+3 Ils accordent les mêmes droits aux étudiantes et étudiants de tous les cantons membres de l’accord.
 
-Art. 9
-Etablissement des effectifs d’étudiants
-Les effectifs d’étudiants sont établis d’après les critères du système
-d’information universitaire suisse de l’Office fédéral de la statistique.
-1
+# II Droit aux contributions
 
-2 Les étudiants sont rangés dans l’un des trois groupes de facultés suivants :
+###### Art. 4 Offres d’études donnant droit à des contributions
 
-a) groupe de facultés I :
-étudiants en sciences humaines et en sciences sociales ;
-b) groupe de facultés II :
-étudiants en sciences exactes et en sciences naturelles, étudiants en
-sciences techniques, en pharmacie, en sciences de l’ingénieur, étudiants
-en médecine humaine, médecine dentaire et médecine vétérinaire en
-formation préclinique (première et deuxième années d’études) ;
-c) groupe de facultés III :
-étudiants effectuant leur formation clinique en médecine humaine,
-médecine dentaire et médecine vétérinaire dès la troisième année
-d’études.
-3 En cas de doute, la Commission de l’accord intercantonal universitaire
-décide de l’attribution de filières d’études à un groupe de facultés.
-4 Le canton signataire a le droit de consulter les listes nominatives des
-étudiants pour lesquels il paie des contributions.
-III. Accès aux universités et égalité de traitement
-Art. 10
+1 Donnent droit à des contributions les offres d’études proposées par les hautes écoles publiques cantonales qui sont au bénéfice d’une accréditation d’institution et par les institutions publiques cantonales du domaine universitaire qui sont accréditées.
 
-Egalité de traitement en cas de limitation de l’admission aux
-études
-1 En cas de limitation de l’accès aux études, les étudiants et candidats aux
-études de tous les cantons signataires bénéficient des mêmes droits que
-ceux du canton universitaire.
-2 Tout canton universitaire qui édicte des limitations de l’accès aux études
-requiert au préalable l’avis de la Commission de l’accord intercantonal
-universitaire.
-3 Si les capacités en places d’études pour une discipline sont épuisées dans
-une ou plusieurs universités, des candidats aux études et des étudiants
-peuvent être transférés dans d’autres universités, dans la mesure où elles
-ont des places disponibles. La Commission de l’accord intercantonal
-universitaire désigne le service compétent pour les transferts.
-3
+2 La Conférence des cantons membres de l’accord peut reconnaître le droit à des contributions pour les hautes écoles universitaires et les institutions du domaine universitaire qui sont en cours de procédure d’accréditation. Elle définit les critères déterminants dans des directives. L’article 26 demeure réservé.
 
-431.5.6
+3 Les offres d’études débouchant sur un diplôme qui permet d’accéder à une profession réglementée donnent droit à des contributions si elles respectent les conditions de reconnaissance supplémentaires formulées dans le droit applicable.
 
-Accord intercantonal universitaire
+4 Sont considérées comme offres d’études au sens des alinéas 1 à 3
 
-Art. 11
-Traitement des étudiants de cantons non signataires
-1 Les étudiants provenant de cantons qui n’ont pas adhéré au présent accord
-ne peuvent se prévaloir des mêmes droits que les autres étudiants.
-2 Ils ne peuvent être admis à une université que lorsque les étudiants des
-cantons signataires ont obtenu une place d’études.
-3 Ils se verront imposer des taxes supplémentaires correspondant au moins
-aux montants des contributions selon l’article 12.
-IV. Contributions
-Art. 12
+a) les études de niveau bachelor ou master,
 
-Montants
+b) les études de niveau doctorat, en tenant compte de l’article 11,
 
-1 Les montants forfaitaires par étudiant sont les suivants :
+c) d’autres offres d’études désignées par la Conférence des cantons membres de l’accord.
 
-Groupe de facultés I
+5 Les cours préparatoires et les offres de formation continue ne donnent pas droit à des contributions.
 
-Groupe de facultés II
+###### Art. 5 Offres d’institutions privées donnant droit à des contributions
 
-Groupe de facultés III
+1 Les offres d’études des hautes écoles qui sont au bénéfice d’une accréditation d’institution et celles des institutions du domaine universitaire privées accréditées peuvent se voir reconnaître le droit à des contributions par la Conférence des cantons membres de l’accord, à condition que le canton siège
 
-Fr.
+a) participe au financement de la haute école privée,
 
-Fr.
+b) lui fournisse pour ses propres étudiantes et étudiants des prestations appréciables en argent au moins équivalentes à celles prévues par le présent accord,
 
-Fr.
+c) garantisse qu’elle accorde les mêmes droits aux étudiantes et étudiants de tous les cantons membres de l’accord, et
 
-1999
+d) soit représenté dans l’instance responsable de ladite haute école ou participe sous une autre forme à la conduite stratégique de celle-ci.
 
-9 500
+2 L’article 4, al. 3 à 5, et l’article 6 s’appliquent également aux institutions privées.
 
-17 700
+###### Art. 6 Base de données des filières d’études donnant droit à des contributions
 
-22 700
+1 Les filières d’études donnant droit à des contributions sont recensées par domaines d’études dans une base de données.
 
-2000
+2 Si les caractéristiques du système de formation ne permettent pas de déterminer à quel domaine d’études appartient une offre ou en cas de controverse, la question est tranchée par la Commission AIU.
 
-9 500
+###### Art. 7 Étudiantes et étudiants
 
-19 467
+1 Sont réputées étudiantes et étudiants donnant lieu à des contributions au titre du présent accord les personnes qui sont immatriculées pour une offre d’études donnant droit à des contributions.
 
-30 467
+2 Les étudiantes et étudiants ne capitalisant pas d’unités de cours ne donnent pas lieu à des contributions.
 
-2001
+3 Les effectifs estudiantins sont établis sur la base des statistiques de l’Office fédéral de la statistique (OFS).
 
-9 500
+# III Calcul des contributions et obligation de paiement
 
-21 233
+###### Art. 8 Assiette des contributions
 
-38 233
+1 Les contributions intercantonales sont fixées pour chaque groupe de coûts sous la forme d’un montant forfaitaire annuel par étudiant ou étudiante.
 
-2002
+2 Elles sont facturées aux cantons débiteurs sur la base des effectifs estudiantins recensés aux semestres d’automne et de printemps. La Commission AIU décide des modalités de la facturation.
 
-9 500
+###### Art. 9 Bases servant à fixer le montant des contributions intercantonales
 
-23 000
+1 Le calcul des contributions intercantonales se base sur le coût standardisé de chaque domaine d’études. Ce coût s’obtient en prenant en compte
 
-46 000
+a) le solde du coût d’exploitation de l’enseignement après déduction des fonds de tiers alloués à l’enseignement, à 100 %, et
 
-2003
+b) le solde du coût d’exploitation de la recherche à la charge du canton responsable de la haute école universitaire après déduction des fonds de tiers alloués à la recherche, à 85 %.
 
-9 500
+Ce coût est déterminé sur la base de la statistique financière des hautes écoles de l’Office fédéral de la statistique (OFS). Le coût des infrastructures n’est pas crédité.
 
-23 000
+2 Les domaines d’études et leur rattachement aux groupes de coûts sont définis dans l’annexe de l’accord.
 
-46 000
+3 En cas de modifications importantes des bases de calcul définies à l’alinéa 1, la Conférence des cantons membres de l’accord est habilitée à changer le groupe de coûts auquel un domaine d’études est rattaché, à créer des groupes de coûts supplémentaires et/ou à subdiviser un groupe de coûts existant. Elle peut en outre plafonner le coût d’exploitation de la recherche pris en compte lorsque cela s’avère justifié.
 
-2 Une moitié des contributions susmentionnées est due pour les étudiants du
+###### Art. 10 Hauteur des contributions intercantonales
 
-semestre d’hiver et une autre moitié pour les étudiants du semestre d’été.
-Art. 13
+1 Pour chaque groupe de coûts est calculée la moyenne des coûts standardisés des domaines d’études. De ce coût moyen est déduit un montant correspondant à la moyenne des taxes de cours ainsi qu’aux contributions fédérales effectives ou forfaitaires. Les contributions correspondent à 85 % du montant ainsi obtenu.
 
-Réduction pour pertes migratoires élevées
+2 La hauteur des contributions intercantonales pour le groupe de coûts III ne dépasse pas le double de la moyenne des coûts de l’enseignement calculés conformément à l’article 9, al. 1, let. a, pour les domaines d’études appartenant à ce groupe. La Conférence des cantons membres de l’accord est habilitée à augmenter la hauteur des contributions pour le groupe de coûts III au-delà du maximum fixé lorsque cela s’avère justifié. L’article 26, al. 3, demeure réservé.
 
-1 Les contributions dues par les cantons d’Uri, du Valais et du Jura sont
+3 La Conférence des cantons membres de l’accord a compétence pour fixer la hauteur et la durée de validité des contributions.
 
-réduites de 10 % ; celles des cantons de Glaris, des Grisons et du Tessin le
-sont de 5 %.
-2 La réduction pour pertes migratoires est à la charge des cantons
-universitaires. Est déterminant le pourcentage des contributions qu’ils
-reçoivent pour des étudiants extracantonaux.
-Art. 14
+###### Art. 11 Durée de l’obligation de payer les contributions
 
-Durée de l’obligation de payer
+1 Les contributions intercantonales au sens du présent accord doivent être versées pour le premier et, le cas échéant, pour un second cursus. Ces cursus peuvent comprendre le cycle de bachelor, le cycle de master et éventuellement le cycle doctoral. Un second cursus ne peut être financé qu’après l’obtention d’un premier titre universitaire du niveau master.
 
-1 L’obligation de payer est limitée dans le temps
+2 La durée de l’obligation de payer est limitée à 12 semestres pour le premier cursus et à 12 semestres supplémentaires pour le second cursus. Pour les cursus de médecine, l’obligation de payer est prolongée à 16 semestres.
 
-a) à douze semestres pour les étudiants immatriculés dans des disciplines
-des groupes de facultés I et II ;
-b) à seize semestres pour les étudiants immatriculés dans des disciplines
-du groupe de facultés III.
-4
+3 La Conférence des cantons membres de l’accord fixe la durée maximale donnant droit à des contributions pour les offres d’études visées par l’article 4, al. 4, let. c.
 
-Accord intercantonal universitaire
+###### Art. 12 Canton débiteur
 
-431.5.6
+1 Est canton débiteur le canton membre de l’accord dans lequel l’étudiant ou l’étudiante avait son domicile légal (art. 23 ss CC) au moment de l’obtention du certificat donnant accès aux études universitaires.
 
-2 Est
+2 En cas de second cursus, le canton débiteur est celui où se trouve le domicile légal de l’étudiant ou de l’étudiante au moment du début de ses secondes études (début du semestre).
 
-prise en considération toute la durée d’immatriculation à une ou
-plusieurs universités et institutions d’enseignement universitaire de Suisse.
-3 Pour les étudiants qui commencent de nouvelles études après avoir obtenu
-un diplôme ou une licence universitaire (art. 7 al. 2), le calcul du nombre de
-semestres repart à zéro. Le doctorat dans la même discipline que le premier
-diplôme ou licence n’est pas considéré comme des nouvelles études.
-Art. 15
-Réduction en cas de taxes d’études élevées
-Les cantons universitaires peuvent percevoir des taxes d’études
-individuelles équitables. Si ces taxes dépassent un seuil maximal fixé par la
-Commission de l’accord intercantonal universitaire, les contributions
-ancrées à l’article 12 destinées au canton universitaire concerné sont
-réduites du montant du dépassement.
-V. Exécution
-Art. 16
+###### Art. 13 Taxes de cours
 
-Commission de l’accord intercantonal universitaire
+Les cantons responsables des hautes écoles universitaires peuvent percevoir des taxes de cours individuelles appropriées. Si la somme desdites taxes et des contributions prévues à l’article 10 dépasse le coût standardisé ayant servi au calcul des contributions pour le groupe de coûts concerné selon l’annexe, le montant de celles-ci est réduit en conséquence.
 
-La Commission de l’accord intercantonal universitaire surveille
-l’exécution du présent accord.
-2 Elle est élue de manière paritaire par la Conférence des directeurs
-cantonaux de l’instruction publique (CDIP) et par la Conférence des
-directeurs cantonaux des finances (CDF) ; elle est composée de quatre
-représentants gouvernementaux de cantons universitaires et de quatre
-représentants gouvernementaux de cantons non universitaires.
-3 Un représentant de la Confédération prend part aux séances avec voix
-consultative.
-4 La Commission de l’accord intercantonal universitaire a en particulier les
-attributions suivantes :
-1
+# IV Accès aux hautes écoles et égalité de traitement
 
-a) elle surveille l’activité du secrétariat de l’accord ;
-b) elle prend les décisions courantes nécessaires à l’exécution de l’accord ;
-c) elle soumet des propositions aux Gouvernements des cantons
-signataires de l’accord pour les questions importantes ; en règle
-générale, elle consulte au préalable le comité de la CDIP et celui de la
-CDF.
-Art. 17
-Secrétariat
-Le secrétariat de l’accord est assuré par le secrétariat de la CDIP. Il traite
-les affaires courantes de l’accord.
+###### Art. 14 Égalité de traitement lors de l’admission
 
-5
+Les candidates et candidats aux études ainsi que les étudiantes et étudiants de tous les cantons membres de l’accord bénéficient des mêmes droits d’accès que ceux du ou des canton(s) responsable(s) de la haute école universitaire, y compris en cas de limitations de l’accès aux études.
 
-Accord intercantonal universitaire
+###### Art. 15 Traitement des étudiantes et étudiants des cantons non membres de l’accord
 
-431.5.6
+1 Les étudiantes et étudiants provenant de cantons qui n’ont pas adhéré au présent accord ne peuvent se prévaloir des mêmes droits que les autres étudiantes et étudiants.
 
-Art. 18
-Délai de paiement
-1 La Commission de l’accord intercantonal universitaire fixe les délais de
-paiement et de virement des contributions.
-2 Elle peut fixer un intérêt moratoire pour les paiements tardifs. Cet intérêt
-moratoire ne doit pas être plus élevé que celui qui est perçu dans le cadre
-de l’impôt fédéral direct.
-Art. 19
-Compensation
-Les contributions à verser par un canton signataire sont réglées par
-compensation avec ses créances en vertu du présent accord.
-Art. 20
+2 Ils ne sont admis à une filière d’études donnant droit à des contributions selon le présent accord qu’une fois que les étudiantes et étudiants des cantons membres de l’accord y ont obtenu une place d’études.
 
-Produit des intérêts des contributions
+3 Ils doivent s’acquitter, pour les cursus suivis, de contributions d’un montant correspondant au moins à celui des contributions prévues à l’art. 10.
 
-1 Les frais liés à l’exécution du présent accord sont financés par imputation
+# V Exécution
 
-au produit des intérêts de l’accord.
-La Commission de l’accord intercantonal universitaire peut décider
-d’utiliser le produit des intérêts pour financer d’autres tâches découlant de
-l’exécution de l’accord.
+###### Art. 16 Conférence des cantons membres de l’accord
 
-2
+1 La Conférence des cantons membres de l’accord se compose des représentantes et représentants des gouvernements des cantons qui ont adhéré à l’accord, à raison d’un conseiller ou d’une conseillère d’État par canton.
 
-VI. Juridiction
-Art. 21
+2 Ses tâches sont les suivantes :
 
-Instance d’arbitrage
+a) fixer la hauteur et la durée de validité des contributions intercantonales pour chaque groupe de coûts et définir le montant de la déduction correspondant aux contributions fédérales (art. 10),
 
-Une instance d’arbitrage désignée par la Commission de l’accord
-intercantonal universitaire statue en dernier ressort sur les questions
-litigieuses concernant les effectifs d’étudiants, l’attribution de chaque
-étudiant à l’un des trois groupes de facultés et l’obligation de payer
-incombant à un canton.
-Art. 22
+b) définir les domaines d’études et les rattacher à un groupe de coûts (art. 9, al. 2),
 
-Tribunal fédéral
+c) changer le groupe de coûts auquel un domaine d’études est rattaché, créer des groupes de coûts supplémentaires et/ou subdiviser un groupe de coûts existant ainsi qu’adapter l’annexe de l’accord en conséquence (art. 9, al. 3),
 
-Les litiges qui pourraient surgir entre les cantons en raison du présent
-accord seront soumis, par voie de réclamation de droit public, au Tribunal
-fédéral, conformément à l’article 83 al. 1 let. b de la loi fédérale du 16
-décembre 1943 d’organisation judiciaire. L’article 21 demeure réservé.
-VII. Dispositions finales
-Art. 23
+d) plafonner le coût d’exploitation de la recherche pris en compte lorsque cela s’avère justifié (art. 9, al. 3),
 
-Adhésion
+e) augmenter la hauteur des contributions pour le groupe de coûts III au-delà du maximum fixé (art. 10, al. 2),
 
-L’adhésion au présent accord est communiquée au secrétariat général de la
-CDIP.
+f) désigner les autres offres d’études assimilées (art. 4, al. 4, let. c) et fixer leur durée ordinaire (art. 11, al. 3),
 
-6
+g) réduire le cas échéant les contributions (art. 13),
 
-Accord intercantonal universitaire
+h) reconnaître ou non le droit à des contributions pour les offres d’études des hautes écoles en cours de procédure d’accréditation (art. 4, al. 2), pour celles débouchant sur un diplôme qui permet d’accéder à une profession réglementée (art. 4, al. 3) ainsi que pour celles des hautes écoles privées (art. 5),
 
-431.5.6
+i) approuver le budget et les comptes relatifs à l’exécution de l’accord (art. 19),
 
-Art. 24
-Prorogation et résiliation
-1 Le présent accord peut être résilié avec effet à la fin d’une année civile, le
-délai de résiliation étant de deux ans.
-2 le premier délai de résiliation échoit le 31 décembre 2003.
-3 Si l’accord n’est pas résilié, il est réputé prorogé d’année en année.
+k) élire les membres de la Commission AIU ainsi que son président ou sa présidente (art. 17), et
 
-Art. 25
-Nombre minimal de cantons signataires
-Le présent accord n’est valable que si au moins la moitié des cantons
-universitaires, d’une part, et la moitié des cantons non universitaires,
-d’autre part, en sont parties, et aussi longtemps qu’ils le sont.
-Art. 26
+l) fixer l’année comptable à partir de laquelle les contributions pour le groupe de coûts III sont calculées sur la base des coûts validés.
 
-Adaptation des contributions et des réductions
+3 Les décisions relevant de l’alinéa 2, let. a à g ainsi que l, requièrent la majorité des deux tiers des membres de la Conférence dont la moitié au moins des cantons universitaires au sens du concordat sur les hautes écoles. Les autres décisions se prennent à la majorité simple des membres présents.
 
-1 La Commission de l’accord intercantonal universitaire peut :
+###### Art. 17 Commission AIU
 
-a) adapter le montant des contributions en fonction de l’évolution des
-coûts de la formation, la première fois avec effet au 1er janvier 2004 ;
-b) modifier le montant des réductions pour pertes migratoires élevées,
-dans la mesure où la situation se modifie de manière importante, la
-première fois avec effet au 1er janvier 2004.
-2 L’adaptation des montants des contributions ne doit pas dépasser le
-montant du renchérissement calculé en fonction de l’indice national des
-prix à la consommation.
-3 La décision doit être approuvée par au moins cinq membres de la
-Commission.
-4 La Commission informe de sa décision au moins deux ans et demi avant
-l’entrée en vigueur de celle-ci.
-Art. 27
+1 En vue de l’exécution du présent accord, la Conférence des cantons membres de l’accord institue une Commission AIU. Ses membres sont nommés pour une période de quatre ans.
 
-Durée des obligations en cas de résiliation
+2 La Commission AIU se compose de huit conseillères et conseillers d’État issus de cantons membres de l’accord. Quatre représentent un canton responsable d’une haute école universitaire et quatre, un canton qui ne l’est pas.
 
-Si un canton résilie l’accord, il garde ses obligations en vertu du présent
-accord pour ses étudiants immatriculés au moment de sa sortie.
-Adhésion par décret du 16.5.1997
-Entrée en vigueur pour le canton de Fribourg : 1.1.1999
+3 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI) et l’Office fédéral de la statistique (OFS) sont représentés à raison d’une personne chacun, qui prend part aux séances avec voix consultative.
 
-7
+4 Les tâches de la Commission AIU sont notamment les suivantes :
 
-431.5.6
+a) superviser l’exécution de l’accord, et en particulier le secrétariat,
 
-Accord intercantonal universitaire
+b) déterminer le groupe de coûts en cas de controverse conformément à l’article 6, al. 2,
+
+c) formuler des propositions à l’attention de la Conférence des cantons membres de l’accord pour les décisions relevant de l’article 16, al. 2, let. a à g et l, et
+
+d) réglementer les modalités concernant la facturation, le paiement des contributions, les échéances, les jours de référence et la procédure concernant les éventuels intérêts moratoires.
+
+###### Art. 18 Secrétariat
+
+1 Le Secrétariat général de la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP) assume les fonctions de secrétariat de l’accord.
+
+2 Il procède à l’encaissement centralisé des contributions.
+
+###### Art. 19 Frais liés à l’exécution de l’accord
+
+Les frais liés à l’exécution du présent accord sont à la charge des cantons qui en sont membres, au prorata de leurs effectifs estudiantins. Ils sont facturés annuellement.
+
+###### Art. 20 Règlement des litiges
+
+1 Le règlement des litiges qui pourraient survenir entre cantons membres de l’accord dans le cadre de l’application de celui-ci intervient selon la procédure définie dans l’ACI.
+
+2 Les litiges ne pouvant être réglés par cette voie sont tranchés par voie d’action auprès du Tribunal fédéral en application de l’article 120, al. 1, let. b, LTF.
+
+# VI Dispositions finales
+
+###### Art. 21 Adhésion
+
+1 L’adhésion au présent accord se déclare auprès du Comité de la Conférence suisse des directeurs cantonaux de l’instruction publique.
+
+2 En même temps qu’ils déclarent leur adhésion au présent accord, les cantons se retirent de l’accord intercantonal universitaire du 20 février 1997.
+
+###### Art. 22 Entrée en vigueur
+
+1 Le Comité de la Conférence suisse des directeurs cantonaux de l’instruction publique fait entrer le présent accord en vigueur dès que celui-ci a reçu l’adhésion de 18 cantons.
+
+2 L’entrée en vigueur de l’accord est communiquée à la Confédération.
+
+###### Art. 23 Dénonciation
+
+L’accord peut être dénoncé au 31 décembre de chaque année, par déclaration écrite adressée à la Conférence des cantons membres de l’accord et moyennant un préavis de deux ans.
+
+###### Art. 24 Persistance des obligations en cas de dénonciation de l’accord
+
+En cas de dénonciation du présent accord par un canton, ce dernier conserve les obligations qu’il a contractées dans le cadre de l’accord pour les étudiantes et étudiants se trouvant en formation à la date de son retrait, et ce, jusqu’à la fin de leurs études.
+
+###### Art. 25 Principauté du Liechtenstein
+
+1 La principauté du Liechtenstein peut adhérer au présent accord sur la base de sa propre législation. Elle a alors les mêmes droits et les mêmes obligations que les cantons membres de l’accord.
+
+###### Art. 26 Dispositions transitoires
+
+1 Le droit à des contributions fondé sur l’accord intercantonal universitaire du 20 février 1997 reste acquis jusqu’à l’octroi de l’accréditation d’institution (art. 4, al. 2, et art. 5, al. 1) conformément à la LEHE et/ou jusqu’au constat du respect des conditions de reconnaissance supplémentaires conformément à l’article 4, al. 3, et à l’article 5, al. 2, mais au plus durant les huit ans qui suivent l’entrée en vigueur de la LEHE.
+
+2 L’indemnisation des cantons n’ayant pas ou pas encore adhéré au présent accord s’effectue sur la base de l’accord intercantonal universitaire du 20 février 1997, mais au plus durant les deux ans qui suivent l’entrée en vigueur du présent accord. Une fois ce délai échu, l’article 15 s’applique à tous les cantons non membres de l’accord.
+
+3 Tant que les coûts validés des études de médecine humaine, dentaire et vétérinaire ne seront pas disponibles, les contributions intercantonales pour le groupe de coûts III s’élèveront au double des contributions pour le groupe de coûts II. La Conférence des cantons membres de l’accord décide à partir de quelle année comptable les contributions pour le groupe de coûts III sont versées sur la base des coûts validés.
+
+###### Art. 27 Calcul des contributions lors du passage de l’AIU 1997 à l’AIU 2019
+
+1 Le calcul des contributions cantonales est aménagé comme suit pendant une période transitoire de trois ans après l’entrée en vigueur de l’AIU 2019 :
+
+a) multiplication de la différence entre les contributions selon l’AIU 2019 et selon l’AIU 1997 par le facteur 0,25 pour la première année de facturation, par le facteur 0,5 pour la deuxième année de facturation puis par le facteur 0,75 pour la troisième année de facturation et détermination du rectificatif correspondant pour chaque canton,
+
+b) calcul des contributions effectives par canton sur la base des contributions selon l’AIU 1997 et de l’ajout du rectificatif calculé selon lettre a.
+
+2 Après cette phase de transition de trois ans, les contributions cantonales sont calculées uniquement sur la base de l’AIU 2019.
+
+Annexe
+
+Définition des groupes de coûts et rattachement des domaines d’études selon l’article 9, al. 2, de l’accord
+
+Les groupes de coûts mentionnés à l’article 9, al. 2, sont définis de la manière suivante :
+
+Groupe de coûts I ; sciences humaines et sociales, économie et droit
+
+Groupe de coûts II : sciences exactes, naturelles et techniques, pharmacie, première et deuxième années d’études de médecine humaine, dentaire et vétérinaire
+
+Groupe de coûts III : médecine humaine, dentaire et vétérinaire à partir de la troisième année d’études
+
+Adhésion par loi du 25.03.2022
+
+Entrée en vigueur pour le canton de Fribourg: 01.07.2022
+
 Tableau des modifications – Par date d'adoption
-Adoption
 
-Elément touché
-
-Type de modification
-
-20.02.1997
-
-Acte
-
-acte de base
-
-Entrée en
-vigueur
-01.01.1999
-
-Source (ROF depuis 2002)
-BL/AGS 1997 f 230 / d 232
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 27.06.2019 | Acte | acte de base | 01.07.2022 | 2022_039 |
 
 Tableau des modifications – Par article
-Elément touché
 
-Type de modification Adoption
-
-Acte
-
-acte de base
-
-20.02.1997
-
-Entrée en
-vigueur
-01.01.1999
-
-Source (ROF depuis 2002)
-BL/AGS 1997 f 230 / d 232
-
-8
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 27.06.2019 | 01.07.2022 | 2022_039 |
