@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Loi fédérale du 18 juin 2004 sur les recueils du droit fédéral et la Feuille fédérale (Loi sur les publications officielles, LPubl)"
 short: "LPubl"
 lang: "fr"
-version: "2018-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20181126/fr/xml/fedlex-data-admin-ch-eli-cc-2004-745-20181126-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2004-745-20220701-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur les recueils du droit fédéral et la Feuille fédérale
 
 (Loi sur les publications officielles, LPubl)
 
-du 18 juin 2004 (Etat le 26 novembre 2018)
+du 18 juin 2004 (Etat le 1<sup>er</sup> juillet 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -38,7 +38,7 @@ La présente loi régit la publication par la Chancellerie fédérale:[^5]
 
 <sup>1</sup> La publication au sens de la présente loi est effectuée de manière centralisée sur une plate-forme en ligne accessible au public (plate-forme).
 
-<sup>2</sup> …[^8]
+<sup>2</sup> La publication permet en principe la consultation des versions successives du texte, sous une forme également lisible par ordinateur. Le Conseil fédéral fixe les exceptions.
 
 # Section 2 Recueil officiel du droit fédéral
 
@@ -55,49 +55,49 @@ Sont publiés dans le RO:
 - g. les arrêtés fédéraux portant approbation de traités internationaux;
 - h. les arrêtés fédéraux simples, si l’Assemblée fédérale le décide.
 
-###### Art. 3 Traités et décisions de droit international[^9]
+###### Art. 3 Traités et décisions de droit international[^8]
 
 <sup>1</sup>
 
 Sont publiés dans le RO, pour autant qu’ils lient la Suisse:
 
 - a. les traités et décisions de droit international qui sont soumis au référendum en vertu de l’art. 140, al. 1, let. b, Cst., ou qui sont sujets au référendum en vertu de l’art. 141, al. 1, let. d, Cst.;
-- b. les autres traités et décisions de droit international qui contiennent des règles de droit ou qui autorisent à en édicter.[^10]
+- b. les autres traités et décisions de droit international qui contiennent des règles de droit ou qui autorisent à en édicter.[^9]
 
 <sup>2</sup> Le Conseil fédéral peut décider qu’un traité ou une décision qui ne contiennent pas de règles de droit sont publiés dans le RO.
 
-<sup>3</sup> Le Conseil fédéral détermine les conditions auxquelles les traités et décisions de portée mineure ou dont la durée de validité ne dépasse pas six mois ne sont pas publiés dans le RO.[^11]
+<sup>3</sup> Le Conseil fédéral détermine les conditions auxquelles les traités et décisions de portée mineure ou dont la durée de validité ne dépasse pas six mois ne sont pas publiés dans le RO.[^10]
 
-###### Art. 4 Conventions entre Confédération et cantons et conventions intercantonales[^12]
+###### Art. 4 Conventions entre Confédération et cantons et conventions intercantonales[^11]
 
 Sont publiées dans le RO:
 
 - a. les conventions entre la Confédération et les cantons, qui contiennent des règles de droit ou autorisent à en édicter;
 - b. d’autres conventions entre la Confédération et les cantons, si le Conseil fédéral le décide;
-- c.[^13] les conventions intercantonales auxquelles la Confédération a donné force obligatoire générale (art. 48*a* Cst.).
+- c.[^12] les conventions intercantonales auxquelles la Confédération a donné force obligatoire générale (art. 48*a* Cst.).
 
-###### Art. 5[^14] Publication sous la forme d’un renvoi
+###### Art. 5[^13] Publication sous la forme d’un renvoi
 
 <sup>1</sup>
 
-Les textes visés aux art. 2 à 4 qui, en raison de leur caractère particulier, ne se prêtent pas à la publication dans le RO n’y sont mentionnés que par leur titre et par l’adjonction d’une référence ou du nom de l’organisme auprès duquel ils peuvent être obtenus, notamment:
+Les textes visés aux art. 2 à 4 qui, en raison de leur caractère particulier, ne se prêtent pas à la publication dans le RO, y sont mentionnés uniquement par leur titre et par la référence à leur emplacement sur la plate-forme, notamment:
 
 - a. s’ils ne touchent qu’un nombre restreint de personnes;
 - b. s’ils ont un caractère technique et ne s’adressent qu’à des spécialistes;
-- c. s’ils doivent être publiés dans un format qui n’est pas adapté à une publication dans le RO; ou
+- c. s’ils doivent être publiés dans un format qui n’est pas adapté à une publication dans le RO, ou
 - d. s’ils doivent être publiés ailleurs que dans le RO en vertu d’une loi fédérale ou d’une ordonnance de l’Assemblée fédérale.
 
 <sup>2</sup> Les textes visés aux art. 2 à 4 qui sont publiés dans un autre organe de publication accessible gratuitement en Suisse sont mentionnés dans le RO uniquement par leur titre et par une référence à cet organe ou par le nom de l’organisme auprès duquel ils peuvent être obtenus.
 
 <sup>3</sup> Les art. 6 à 10 et 14 sont applicables.
 
-###### Art. 6[^15] Dérogation au principe de la publication obligatoire
+###### Art. 6[^14] Dérogation au principe de la publication obligatoire
 
 <sup>1</sup> Ne sont pas publiés dans le RO les actes de la Confédération ainsi que les traités et décisions de droit international qui doivent être tenus secrets pour préserver la sécurité intérieure ou extérieure de la Suisse ou en raison d’obligations internationales.
 
 <sup>2</sup> Dans la mesure où les textes visés à l’al. 1 contiennent des obligations individuelles, les dispositions les concernant ne lient que les personnes auxquelles elles ont été communiquées.
 
-###### Art. 7[^16] Publication ordinaire, urgente et extraordinaire
+###### Art. 7[^15] Publication ordinaire, urgente et extraordinaire
 
 <sup>1</sup> Les textes visés aux art. 2 à 4 sont publiés dans le RO au moins cinq jours avant leur entrée en vigueur.
 
@@ -115,7 +115,7 @@ Les textes visés aux art. 2 à 4 qui, en raison de leur caractère particulier,
 
 <sup>3</sup> Si un acte est publié selon la procédure extraordinaire, la personne concernée est en droit de prouver qu’elle n’avait pas connaissance de l’acte considéré et qu’elle ne pouvait pas en avoir connaissance malgré le devoir de diligence qui lui incombait.
 
-###### Art. 9[^17]
+###### Art. 9[^16]
 
 ###### Art. 10 Corrections formelles
 
@@ -124,15 +124,15 @@ Les textes visés aux art. 2 à 4 qui, en raison de leur caractère particulier,
 La Chancellerie fédérale corrige dans le RO les erreurs qui entraînent un changement de sens ainsi que les formulations qui ne correspondent pas aux décisions prises par l’autorité:
 
 - a. lorsqu’elles concernent un acte de la Confédération, pour autant qu’il ne s’agisse pas d’un acte de l’Assemblée fédérale: sous sa propre responsabilité;
-- b. lorsqu’elles concernent un traité ou une décision de droit international: avec l’accord des autres parties contractantes.[^18]
+- b. lorsqu’elles concernent un traité ou une décision de droit international: avec l’accord des autres parties contractantes.[^17]
 
-<sup>2</sup> La correction des erreurs figurant dans les actes édictés par l’Assemblée fédérale est régie par les art. 57, al. 1<sup>bis</sup>, et 58 de la loi du 13 décembre 2002 sur le Parlement[^19].[^20]
+<sup>2</sup> La correction des erreurs figurant dans les actes édictés par l’Assemblée fédérale est régie par les art. 57, al. 1<sup>bis</sup>, et 58 de la loi du 13 décembre 2002 sur le Parlement[^18].[^19]
 
-<sup>3</sup> La Chancellerie fédérale corrige dans le RO, avec l’accord de la Commission de rédaction de l’Assemblée fédérale, les erreurs qui sont survenues dans un acte de l’Assemblée fédérale pendant le processus de publication.[^21]
+<sup>3</sup> La Chancellerie fédérale corrige dans le RO, avec l’accord de la Commission de rédaction de l’Assemblée fédérale, les erreurs qui sont survenues dans un acte de l’Assemblée fédérale pendant le processus de publication.[^20]
 
 # Section 3 Recueil systématique du droit fédéral
 
-###### Art. 11[^22] Contenu
+###### Art. 11[^21] Contenu
 
 Le RS est une collection consolidée, classée par matières et mise à jour en permanence, comprenant:
 
@@ -145,7 +145,7 @@ Le RS est une collection consolidée, classée par matières et mise à jour en 
 
 <sup>2</sup> Elle adapte dans le RS, sans procédure formelle, les indications telles que les dénominations des unités administratives, les renvois, les références et les abréviations.
 
-<sup>3</sup> La correction des erreurs figurant dans les actes édictés par l’Assemblée fédérale est régie par l’art. 58 de la loi du 13 décembre 2002 sur le Parlement[^23].
+<sup>3</sup> La correction des erreurs figurant dans les actes édictés par l’Assemblée fédérale est régie par l’art. 58 de la loi du 13 décembre 2002 sur le Parlement[^22].
 
 # Section 4 Feuille fédérale
 
@@ -156,12 +156,12 @@ Le RS est une collection consolidée, classée par matières et mise à jour en 
 Sont publiés dans la Feuille fédérale:
 
 - a. les messages et les projets du Conseil fédéral concernant les actes de l’Assemblée fédérale;
-- b.[^24] les rapports et les projets des commissions de l’Assemblée fédérale concernant les actes de l’Assemblée fédérale, et les avis afférents du Conseil fédéral;
-- c.[^25] …
+- b.[^23] les rapports et les projets des commissions de l’Assemblée fédérale concernant les actes de l’Assemblée fédérale, et les avis afférents du Conseil fédéral;
+- c.[^24] …
 - d. les arrêtés fédéraux relatifs aux modifications constitutionnelles et les arrêtés fédéraux portant approbation des traités internationaux visés à l’art. 140, al. 1, let. b, Cst.;
 - e. les lois fédérales ainsi que les arrêtés fédéraux sujets au référendum;
 - f. les arrêtés fédéraux simples qui ne sont pas publiés dans le RO en vertu de l’art. 2, let. h;
-- f<sup>bis</sup>.[^26] les instructions du Conseil fédéral;
+- f<sup>bis</sup>.[^25] les instructions du Conseil fédéral;
 - g. les autres textes qui doivent être publiés en vertu de la législation fédérale.
 
 <sup>2</sup>
@@ -170,13 +170,13 @@ Peuvent en outre être publiés dans la Feuille fédérale:
 
 - a. les rapports, avis ou conventions du Conseil fédéral, des commissions de l’Assemblée fédérale ou des tribunaux fédéraux qui ne sont pas publiés en vertu de l’al. 1;
 - b. les décisions et communications du Conseil fédéral;
-- c. les décisions, instructions et communications de l’administration fédérale ainsi que d’organisations ou de personnes de droit public ou privé qui sont chargées de tâches administratives mais ne font pas partie de l’administration fédérale.[^27]
+- c. les décisions, instructions et communications de l’administration fédérale ainsi que d’organisations ou de personnes de droit public ou privé qui sont chargées de tâches administratives mais ne font pas partie de l’administration fédérale.[^26]
 
 <sup>3</sup> Dans les cas appropriés, la publication d’un texte peut se limiter à la mention du titre et à l’adjonction d’une référence ou de l’organisme auprès duquel il peut être obtenu (art. 5).
 
 <sup>4</sup> L’art. 10 s’applique par analogie à la correction des textes.
 
-# Section 4a[^28] Autres textes publiés sur la plate-forme
+# Section 4a[^27] Autres textes publiés sur la plate-forme
 
 ###### Art. 13a
 
@@ -184,8 +184,8 @@ Peuvent en outre être publiés dans la Feuille fédérale:
 
 Sont également publiés sur la plate-forme les textes suivants:
 
-- a.[^29] …
-- b.[^30] les documents relatifs aux procédures de consultation au sens de la loi du 18 mars 2005 sur la consultation[^31];
+- a. la version intégrale des textes publiés sous forme de renvoi en vertu des art. 5, al. 1, et 13, al. 3;
+- b.[^28] les documents relatifs aux procédures de consultation au sens de la loi du 18 mars 2005 sur la consultation[^29];
 - c. les versions antérieures du droit fédéral;
 - d. les traductions des publications officielles, en particulier en langues romanche ou anglaise.
 
@@ -193,32 +193,32 @@ Sont également publiés sur la plate-forme les textes suivants:
 
 # Section 5 Dispositions communes
 
-###### Art. 14 Langues de publication[^32]
+###### Art. 14 Langues de publication[^30]
 
 <sup>1</sup> La publication a lieu simultanément dans les langues officielles que sont l’allemand, le français et l’italien. Dans le cas des actes, les trois versions font foi.
 
 <sup>2</sup>
 
-Le Conseil fédéral peut décider que les textes dont la publication se limite à la mention du titre et à l’adjonction d’une référence ou du nom de l’organisme auprès duquel ils peuvent être obtenus, ne seront pas publiés dans les trois langues officielles ou ne seront pas traduits dans les langues officielles, à condition que:
+Le Conseil fédéral peut prévoir que les textes publiés par renvoi en vertu de l’art. 13*a*, al. 1, let. a, et les autres textes visés à l’art. 13*a*, al. 2, ne seront pas publiés dans les trois langues officielles, voire ne seront publiés dans aucune d’entre elles, à condition que:[^31]
 
-- a. les dispositions contenues dans ces textes n’imposent pas directement des obligations aux personnes concernées; ou
+- a. les dispositions contenues dans ces textes n’imposent pas directement des obligations aux personnes concernées, ou
 - b. les personnes concernées utilisent ces textes uniquement dans la langue originale.
 
 <sup>3</sup> La Chancellerie fédérale peut décider que les décisions ou communications émanant soit de l’administration fédérale soit d’une organisation ou d’une personne de droit public ou de droit privé (art. 13, al. 2) ne seront publiées que dans la langue officielle de la région linguistique concernée, pour autant qu’elles revêtent une importance exclusivement locale.
 
-<sup>4</sup> La traduction des documents relatifs aux procédures de consultation est régie par la législation sur la procédure de consultation[^33].[^34]
+<sup>4</sup> La traduction des documents relatifs aux procédures de consultation est régie par la législation sur la procédure de consultation[^32].[^33]
 
-<sup>5</sup> La publication des textes en langue romanche est régie par l’art. 11 de la loi du 5 octobre 2007 sur les langues[^35].[^36]
+<sup>5</sup> La publication des textes en langue romanche est régie par l’art. 11 de la loi du 5 octobre 2007 sur les langues[^34].[^35]
 
-<sup>6</sup> Les textes publiés sur la plate-forme qui sont de portée majeure ou d’intérêt international peuvent être publiés dans d’autres langues, en particulier en anglais.[^37]
+<sup>6</sup> Les textes publiés sur la plate-forme qui sont de portée majeure ou d’intérêt international peuvent être publiés dans d’autres langues, en particulier en anglais.[^36]
 
-###### Art. 14a[^38] Actes de l’Assemblée fédérale
+###### Art. 14a[^37] Actes de l’Assemblée fédérale
 
 <sup>1</sup> La Chancellerie fédérale publie, dans la FF et le RO, les actes de l’Assemblée fédérale dans les trois langues officielles, conformément à la version définitive adoptée par les conseils.
 
 <sup>2</sup> Elle est uniquement habilitée à y ajouter les informations relatives au délai référendaire, à l’échéance du délai référendaire et à l’entrée en vigueur, à compléter les renvois manquants au RO, à la FF et au RS, ainsi qu’à procéder à des modifications purement formelles.
 
-###### Art. 15[^39] Version faisant foi
+###### Art. 15[^38] Version faisant foi
 
 <sup>1</sup> Pour les actes de la Confédération, pour les conventions entre la Confédération et les cantons et pour les conventions intercantonales (art. 2 et 4), la version publiée dans le RO fait foi. Si un texte est publié sous forme de renvoi, la version à laquelle il est renvoyé fait foi.
 
@@ -226,7 +226,7 @@ Le Conseil fédéral peut décider que les textes dont la publication se limite 
 
 <sup>3</sup> Les traités et décisions de droit international précisent quelle version fait foi.
 
-###### Art. 16[^40] Version imprimée
+###### Art. 16[^39] Version imprimée
 
 <sup>1</sup> Les textes publiés sur la plate-forme peuvent être obtenus sous forme imprimée.
 
@@ -234,40 +234,40 @@ Le Conseil fédéral peut décider que les textes dont la publication se limite 
 
 <sup>3</sup> Le Conseil fédéral détermine le nombre minimal d’exemplaires imprimés des textes publiés dans le RO et dans la FF qu’il y a lieu d’établir, et leurs dépositaires.
 
-###### Art. 16a[^41] Sécurité des données
+###### Art. 16a[^40] Sécurité des données
 
 Le Conseil fédéral arrête les mesures garantissant l’authenticité, l’intégrité et la conservation des textes publiés sur la plate-forme ainsi que le bon fonctionnement de celle-ci, en tenant compte de l’état de la technique.
 
-###### Art. 16b[^42] Protection des données
+###### Art. 16b[^41] Protection des données
 
-<sup>1</sup> Les publications au sens de la présente loi peuvent contenir des données personnelles; elles peuvent contenir en particulier des données sensibles au sens de l’art. 3, let. c, de la loi fédérale du 19 juin 1992 sur la protection des données[^43], lorsque cela est nécessaire en vertu d’une obligation de publication prévue par une loi fédérale.
+<sup>1</sup> Les publications au sens de la présente loi peuvent contenir des données personnelles; elles peuvent contenir en particulier des données sensibles au sens de l’art. 3, let. c, de la loi fédérale du 19 juin 1992 sur la protection des données[^42], lorsque cela est nécessaire en vertu d’une obligation de publication prévue par une loi fédérale.
 
 <sup>2</sup> Les textes contenant des données sensibles ne doivent pas rester accessibles en ligne au public plus longtemps ni contenir davantage d’informations que cela n’est nécessaire au regard de leur finalité.
 
 <sup>3</sup> Le Conseil fédéral arrête les autres mesures qui sont nécessaires pour garantir la protection des données sensibles qui font l’objet d’une publication en ligne, en tenant compte de l’état de la technique.
 
-###### Art. 17[^44]
+###### Art. 17[^43]
 
-###### Art. 18[^45] Consultation
+###### Art. 18[^44] Consultation
 
 Peuvent être consultés dans les bureaux de la Chancellerie fédérale et dans ceux des services désignés par les cantons:
 
 - a. le contenu de la plate-forme;
 - b. les textes faisant l’objet d’une publication extraordinaire (art. 7, al. 4), qui ne sont pas encore publiés dans le RO.
 
-###### Art. 19[^46] Emoluments
+###### Art. 19[^45] Émoluments
 
 <sup>1</sup> La consultation de la plate-forme et la consultation au sens de l’art. 18 sont gratuites.
 
 <sup>2</sup> Le Conseil fédéral fixe les émoluments exigibles pour la remise des textes imprimés et des données électroniques visées par la présente loi.
 
-###### Art. 19a[^47] Tiers diffuseurs
+###### Art. 19a[^46] Tiers diffuseurs
 
 Le Conseil fédéral peut prévoir des conditions spéciales applicables aux tiers diffuseurs, en particulier des obligations liées à l’utilisation des données.
 
 # Section 6 Dispositions finales
 
-###### Art. 19b[^48] Exécution
+###### Art. 19b[^47] Exécution
 
 <sup>1</sup> La Chancellerie fédérale gère la plate-forme.
 
@@ -275,13 +275,13 @@ Le Conseil fédéral peut prévoir des conditions spéciales applicables aux tie
 
 ###### Art. 20 Abrogation du droit en vigueur
 
-La loi du 21 mars 1986 sur les publications officielles[^49] est abrogée.
+La loi du 21 mars 1986 sur les publications officielles[^48] est abrogée.
 
 ###### Art. 21 Modification du droit en vigueur
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^50]
+…[^49]
 
 ###### Art. 22 Référendum et entrée en vigueur
 
@@ -289,7 +289,7 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2005[^51]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2005[^50]
 
 [^1]: RS 101
 [^2]: FF 2003 7047
@@ -297,48 +297,47 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2005[^51]
 [^4]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^5]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^6]: Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^7]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^8]: Entre en vigueur ultérieurement.
+[^7]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016, sauf l’al. 2, en vigueur depuis le 1er juil. 2022 (RO 2015 3977; 2021 693; FF 2013 6325).
+[^8]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^9]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^10]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^11]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^12]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^13]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^14]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016, sauf la ph. introductive de l’al. 1 (RO 2015 3977; FF 2013 6325).
+[^12]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^13]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016, sauf la phrase introductive de l’al. 1, en vigueur depuis le 1er juil. 2022 (RO 2015 3977; 2021 693; FF 2013 6325).
+[^14]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^15]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^16]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^17]: Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^18]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^19]: RS 171.10
-[^20]: Nouvelle teneur selon le ch. II de la LF du 15 juin 2018 (Modifications diverses du droit parlementaire), en vigueur depuis le 26 nov. 2018 (RO 2018 3461; FF 2017 6425 6493).
-[^21]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^22]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^23]: RS 171.10
-[^24]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^25]: Abrogée par le ch. I de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^26]: Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^27]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^28]: Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^29]: Entre en vigueur ultérieurement.
-[^30]: Nouvelle teneur selon le ch. III de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2015 3977, 2016 925; FF 2013 6325 7957).
-[^31]: RS 172.061
-[^32]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^33]: RS 172.061 et 172.061.1
-[^34]: Introduit par le ch. III de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2015 3977, 2016 925; FF 2013 6325 7957).
-[^35]: RS 441.1
+[^16]: Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^17]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^18]: RS 171.10
+[^19]: Nouvelle teneur selon le ch. II de la LF du 15 juin 2018 (Modifications diverses du droit parlementaire), en vigueur depuis le 26 nov. 2018 (RO 2018 3461; FF 2017 6425 6493).
+[^20]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^21]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^22]: RS 171.10
+[^23]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^24]: Abrogée par le ch. I de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^25]: Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^26]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^27]: Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016, sauf l’art. 13a, al. 1, let. a, en vigueur depuis le 1er juil. 2022 (RO 2015 3977; 2021 693; FF 2013 6325).
+[^28]: Nouvelle teneur selon le ch. III de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2015 3977, 2016 925; FF 2013 6325 7957).
+[^29]: RS 172.061
+[^30]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^31]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2022 (RO 2015 3977; 2021 693; FF 2013 6325).
+[^32]: RS 172.061 et 172.061.1
+[^33]: Introduit par le ch. III de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016 (RO 2015 3977, 2016 925; FF 2013 6325 7957).
+[^34]: RS 441.1
+[^35]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^36]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^37]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^38]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^38]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^39]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^40]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^40]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^41]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^42]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^43]: RS 235.1
-[^44]: Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^42]: RS 235.1
+[^43]: Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^44]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^45]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^46]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^46]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^47]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^48]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^49]: [RO 1987 600]
-[^50]: Les mod. peuvent être consultées au RO 2004 4929.
-[^51]: ACF du 17 nov. 2004
+[^48]: [RO 1987 600]
+[^49]: Les mod. peuvent être consultées au RO 2004 4929.
+[^50]: ACF du 17 nov. 2004
