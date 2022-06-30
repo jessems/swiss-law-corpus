@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.21"
 title: "Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/79165/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219356/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15932"
 format: "pdf"
 ---
@@ -15,8 +15,9 @@ Gemeinden, der öffentlich-rechtlichen
 Körperschaften und Anstalten und die
 Verantwortlichkeit der Behörden,
 Beamten und öffentlichen Angestellten
-und Arbeiter (Verantwortlichkeitsgesetz)
-Vom 26. Juni 1966 (Stand 1. Oktober 2017)
+und Arbeiter
+(Verantwortlichkeitsgesetz)
+Vom 26. Juni 1966 (Stand 1. Juli 2022)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 7 der Kantonsverfassung
@@ -34,9 +35,10 @@ die Behörden, Beamten, Angestellten und Arbeiter;
 b)
 alle übrigen Arbeitskräfte, auch wenn sie nur nebenamtlich, provisorisch oder obligationenrechtlich angestellt sind.
 2
-Soweit dieses Gesetz nicht besondere Vorschriften enthält, gelten die Bestimmungen über die Beamten auch für alle übrigen in Absatz 1 genannten öffentlichen Funktionäre.
+Soweit dieses Gesetz nicht besondere Vorschriften enthält, gelten die
+Bestimmungen über die Beamten auch für alle übrigen in Absatz 1 genannten öffentlichen Funktionäre.
 3
-Die Bestimmungen für den Staat gelten auch für die in Absatz 1 genann ten Gemeinwesen, Körperschaften und Anstalten sowie für das kantonale
+Die Bestimmungen für den Staat gelten auch für die in Absatz 1 genannten Gemeinwesen, Körperschaften und Anstalten sowie für das kantonale
 Spital.*
 
 2. Haftung des Staates, der Gemeinden, der
@@ -47,69 +49,84 @@ Haftung des Gemeinwesens
 1
 Der Staat haftet für den Schaden, den ein Beamter in Ausübung seiner
 amtlichen Tätigkeit Dritten widerrechtlich mit oder ohne Verschulden zufügt.
-2
-Der Geschädigte kann Beamte nicht unmittelbar belangen.
 GS 83, 299
 
 1
 
 124.21
+2
+
+Der Geschädigte kann Beamte nicht unmittelbar belangen.
+
 § 3
 Ausschluss der Überprüfung
-1
 Die Rechtmässigkeit formell rechtskräftiger Verfügungen, Entscheide und
 Urteile kann nicht in einem Verantwortlichkeitsverfahren überprüft werden.
+
+1
+
 § 4
 Vorbehalt des Zivilrechts
-1
 Soweit der Staat als Subjekt des Zivilrechts auftritt, haftet er nach dessen
 Bestimmungen.
+1
+
 § 5
-Vorbehalt des Bundesrechts
+Vorbehalt des Bundesrechts und des interkantonalen Rechts*
 1
 Dieses Gesetz findet keine Anwendung auf Tatbestände, welche unter
-das Bundesgesetz über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten vom 14. März 1958 oder unter die Haftpflichtbestimmungen anderer Erlasse des Bundes fallen.
+das Bundesgesetz über die Verantwortlichkeit des Bundes sowie seiner
+Behördemitglieder und Beamten vom 14. März 1958 oder unter die Haftpflichtbestimmungen anderer Erlasse des Bundes oder des interkantonalen
+Rechts fallen.*
 § 6
 OR als ergänzendes Recht
-1
 Soweit dieses Gesetz keine eigene Regelung trifft, sind die Vorschriften
 des Schweizerischen Obligationenrechtes als ergänzendes Recht anzuwenden.
+1
+
 § 7
 Herabsetzungsgründe
 1
 Hat der Geschädigte in die schädigende Handlung eingewilligt oder haben Umstände, für die er einstehen muss, auf die Entstehung oder Verschlimmerung des Schadens eingewirkt, so kann der Richter die Ersatzpflicht ermässigen oder gänzlich von ihr entbinden.
 § 8
 Schadenersatz bei Tötung und Körperverletzung
-1
 Im Falle der Tötung eines Menschen sind die entstandenen Kosten, insbesondere diejenigen der Bestattung, zu ersetzen.
 2
-Ist der Tod nicht sofort eingetreten, so muss namentlich auch für die
-Kosten der versuchten Heilung und für die Nachteile der Arbeitsunfähigkeit Ersatz geleistet werden. Haben andere Personen durch die Tötung ihren Versorger verloren, so ist auch für diesen Schaden Ersatz zu leisten.
+Ist der Tod nicht sofort eingetreten, so muss namentlich auch für die Kosten der versuchten Heilung und für die Nachteile der Arbeitsunfähigkeit
+Ersatz geleistet werden. Haben andere Personen durch die Tötung ihren
+Versorger verloren, so ist auch für diesen Schaden Ersatz zu leisten.
 3
-Körperverletzung gibt dem Verletzten Anspruch auf Ersatz der Kosten sowie auf Entschädigung für die Nachteile gänzlicher oder teilweiser Arbeitsunfähigkeit, unter Berücksichtigung der Erschwerung des wirtschaftlichen
-Fortkommens.
+Körperverletzung gibt dem Verletzten Anspruch auf Ersatz der Kosten
+sowie auf Entschädigung für die Nachteile gänzlicher oder teilweiser Arbeitsunfähigkeit, unter Berücksichtigung der Erschwerung des wirtschaftlichen Fortkommens.
 4
 Sind im Zeitpunkt der Urteilsfällung die Folgen der Verletzung nicht mit
 hinreichender Sicherheit festzustellen, so kann der Richter bis auf 2 Jahre,
 vom Tag des Urteils an gerechnet, dessen Abänderung vorbehalten.
+1
+
 § 9
 Leistung von Genugtuung
+Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdigung der besonderen Umstände dem Verletzten oder den Angehörigen des Getöteten eine angemessene Geldsumme als Genugtuung
+zusprechen, sofern den Beamten ein Verschulden trifft.
+
 1
-Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter
-Würdigung der besonderen Umstände dem Verletzten oder den Angehörigen des Getöteten eine angemessene Geldsumme als Genugtuung zusprechen, sofern den Beamten ein Verschulden trifft.
+
 2
+
+124.21
+
 Wer in seinen persönlichen Verhältnissen verletzt wird, hat Anspruch auf
 Schadenersatz und, wo die besondere Schwere der Verletzung und des
 Verschuldens des Beamten es rechtfertigt, auch auf Genugtuung.
 
 2
 
-124.21
 § 10
 Haftung bei rechtmässigen polizeilichen Massnahmen
+Wer durch eine rechtmässige polizeiliche Massnahme einen ausserordentlichen Schaden erleidet, hat Anspruch auf Ersatz, wenn und soweit es
+die Billigkeit erfordert. Besondere gesetzliche Vorschriften bleiben vorbehalten.
 1
-Wer durch eine rechtmässige polizeiliche Massnahme einen ausserordentlichen Schaden erleidet, hat Anspruch auf Ersatz, wenn und soweit es die
-Billigkeit erfordert. Besondere gesetzliche Vorschriften bleiben vorbehalten.
+
 § 11
 Schadenersatzbegehren Verfahren
 1
@@ -131,12 +148,12 @@ Vorbehalten bleiben abweichende Bestimmungen zum Verfahren nach
 der Spezialgesetzgebung.*
 § 12
 Versicherung gegen Folgen der Haftung
-1
 Der Regierungsrat kann die Gemeinden und die öffentlich-rechtlichen
 Körperschaften und Anstalten verpflichten, für die Haftungsfolge dieses
 Gesetzes Rückstellungen vorzunehmen oder sich dagegen zu versichern.
 2
 Der Regierungsrat ist befugt, für den Staat eine eigene öffentliche Versicherungskasse zu errichten und Rückversicherungsverträge abzuschliessen.
+1
 
 3. Verantwortlichkeit der Behörden, Beamten
 und öffentlichen Angestellten und Arbeiter
@@ -146,9 +163,6 @@ Haftung gegenüber dem Staat
 1
 Die Beamten sind für den Schaden verantwortlich, den sie dem Staat
 durch vorsätzliche oder grobfahrlässige Verletzung der Dienstpflicht zufügen.
-2
-Obligationenrechtlich angestellte oder beauftragte Personen haften nach
-Privatrecht.
 
 1)
 
@@ -157,15 +171,19 @@ SR 272.
 3
 
 124.21
+2
+Obligationenrechtlich angestellte oder beauftragte Personen haften nach
+Privatrecht.
+
 § 14
 Rückgriff bei Haftung gegenüber Dritten
 1
-Dem Staate, der nach diesem Gesetz oder nach anderen Vorschriften
-Ersatz geleistet hat, steht der Rückgriff auf die Beamten zu, die den Schaden vorsätzlich oder grobfahrlässig verursacht haben.
+Dem Staate, der nach diesem Gesetz oder nach anderen Vorschriften Ersatz geleistet hat, steht der Rückgriff auf die Beamten zu, die den Schaden
+vorsätzlich oder grobfahrlässig verursacht haben.
 2
 Der Staat hat den Beamten, die von einer Rückgriffsklage bedroht sind,
 von einem Schadenersatzbegehren unverzüglich Kenntnis zu geben und
-im Sinne der Schweizerischen Zivilprozessordnung 1) den Streit zu verkünden.*
+im Sinne der Schweizerischen Zivilprozessordnung1) den Streit zu verkünden.*
 3
 Bei obligationenrechtlich angestellten oder beauftragten Personen richtet sich der Rückgriff nach Privatrecht.
 § 15
@@ -185,42 +203,43 @@ oder der rechtskräftigen Feststellung der Schadenersatzpflicht.*
 § 16
 Geltendmachung und Verfahren
 1
-Über streitige Ansprüche des Staates gegenüber Beamten urteilt das Verwaltungsgericht als einzige Instanz im Sinne von § 50 2) Absatz 1 Ziffer 1 des
-Gesetzes über die Gerichtsorganisation. Vorbehalten bleibt § 11 Absatz 4.
+Über streitige Ansprüche des Staates gegenüber Beamten urteilt das
+Verwaltungsgericht als einzige Instanz im Sinne von § 502) Absatz 1 Ziffer 1
+des Gesetzes über die Gerichtsorganisation. Vorbehalten bleibt § 11 Absatz 4.
 § 17*
 
 …
 
 § 18
 Instanzen
-1
 Schadenersatz- oder Rückgriffsansprüche des Staates werden vom Regierungsrat erhoben.
 2
-Gegenüber Mitgliedern des Regierungsrates, des Obergerichtes, des
-Schwurgerichtes, des Kassationsgerichtes, des Verwaltungsgerichtes, des
-Versicherungsgerichtes und des Kantonalen Steuergerichtes steht die Geltendmachung des Anspruches dem Kantonsrat zu.*
+Gegenüber Mitgliedern des Regierungsrates, des Obergerichtes, des Verwaltungsgerichtes, des Versicherungsgerichtes und des Kantonalen Steuergerichtes steht die Geltendmachung des Anspruches dem Kantonsrat
+zu.*
 3
 Gegenüber Beamten der Gemeinde steht die Geltendmachung des Anspruches dem Gemeinderat, gegenüber den Mitgliedern des Gemeinderates der Gemeindeversammlung zu.
-4
-Gegenüber dem Personal der Pensionskasse Kanton Solothurn (PKSO)
-steht die Geltendmachung des Anspruches dem obersten Organ der PKSO
-zu. Die Kompetenz kann im Rahmen des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni
-19823) delegiert werden.*
+1
 
 1)
 2)
-3)
 
 4
 
 SR 272.
 Aufgehoben. Es gilt § 48 Buchstabe a GO vom 13. März 1977; BGS 125.12.
-SR 831.40.
-
-3.2. Die strafrechtliche Verantwortlichkeit
 
 124.21
 
+Gegenüber dem Personal der Pensionskasse Kanton Solothurn (PKSO)
+steht die Geltendmachung des Anspruches dem obersten Organ der PKSO
+zu. Die Kompetenz kann im Rahmen des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni
+19821) delegiert werden.*
+5
+Gegenüber dem Personal von anderen Körperschaften, Anstalten und
+juristischen Personen steht die Geltendmachung des Anspruches dem geschäftsleitenden Organ zu.*
+4
+
+3.2. Die strafrechtliche Verantwortlichkeit
 § 19
 Grundsatz
 1
@@ -235,8 +254,9 @@ strafrechtlich nicht verfolgt werden, so ist nur die vermögensrechtliche und
 disziplinarische Verantwortlichkeit gegeben.
 § 21
 Verjährung
+Die Verjährung der strafrechtlichen Verfolgung richtet sich nach den
+Bestimmungen des Strafrechtes.
 1
-Die Verjährung der strafrechtlichen Verfolgung richtet sich nach den Bestimmungen des Strafrechtes.
 
 3.3. Die disziplinarische Verantwortlichkeit
 § 22
@@ -254,9 +274,17 @@ Die Haftung für Schaden und die strafrechtliche Verantwortlichkeit werden durch
 2
 Wird wegen der nämlichen Tatsache ein Strafverfahren durchgeführt, so
 ist in der Regel der Entscheid über die disziplinarische Bestrafung bis nach
-Beendigung des Strafverfahrens auszusetzen. Die Urteile der Straf- oder Zivilgerichte sind für die Disziplinarbehörde nicht verbindlich.
+Beendigung des Strafverfahrens auszusetzen. Die Urteile der Straf- oder
+Zivilgerichte sind für die Disziplinarbehörde nicht verbindlich.
+
+1)
+
+SR 831.40.
+
+5
+
+124.21
 § 24* Disziplinarbehörden
-1
 Disziplinarbehörden sind:
 a)*
 der Kantonsrat gegenüber den Mitgliedern des Regierungsrates und
@@ -267,23 +295,20 @@ werden.
 abis* die Gerichtsverwaltungskommission gegenüber den Mitgliedern der
 Amtsgerichte und der unterinstanzlichen kantonalen Gerichte. Gegen Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim
 Verwaltungsgericht Beschwerde eingereicht werden.
-
-5
-
-124.21
 b)*
-
-c)*
-
-d)*
-
 der Regierungsrat gegenüber den übrigen Mitgliedern staatlicher
 Behörden und dem diesem Gesetz unterstellten Staatspersonal. Gegen Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim
 Verwaltungsgericht Beschwerde eingereicht werden.
-die in den §§ 70, 92 und 97 des Gemeindegesetzes bezeichneten Behörden gegenüber den diesem Gesetz unterstellten Personen. Gegen Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim
-zuständigen Departement Beschwerde eingereicht werden. Der Entscheid des Departementes kann innert 10 Tagen an das Verwaltungsgericht weitergezogen werden.
+c)*
+die in den §§ 70, 92 und 97 des Gemeindegesetzes bezeichneten
+Behörden gegenüber den diesem Gesetz unterstellten Personen.
+Gegen Disziplinarentscheide kann innert 10 Tagen seit Eröffnung
+beim zuständigen Departement Beschwerde eingereicht werden.
+Der Entscheid des Departementes kann innert 10 Tagen an das Verwaltungsgericht weitergezogen werden.
+d)*
 die Wahlbehörde gegenüber den diesem Gesetz unterstellten übrigen Behörden und dem Personal der öffentlich-rechtlichen Körperschaften und Anstalten. Ist der Kantonsrat Wahlbehörde, so amtet
 der Regierungsrat als Disziplinarbehörde. Gegen Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim Verwaltungsgericht Beschwerde eingereicht werden.
+1
 
 § 25
 Disziplinarstrafen
@@ -310,16 +335,6 @@ disziplinarische Entlassung.
 Ausnahmsweise können 2 Disziplinarstrafen miteinander verbunden werden.
 3
 Art und Mass der Strafe richten sich nach dem Verschulden, den Beweggründen, dem bisherigen Verhalten, der dienstlichen Stellung und Verantwortlichkeit des Beamten sowie nach Umfang und Wichtigkeit der verletzten oder gefährdeten Dienstinteressen.
-4
-Bei geringfügiger Verletzung der Dienstpflicht ist von einer Disziplinarstrafe Umgang zu nehmen, wenn Belehrung, Mahnung oder Warnung
-durch den Vorgesetzten ausreichen.
-5
-Liegt es im Interesse der Untersuchung oder des geordneten Dienstbetriebes kann die zuständige Disziplinarbehörde die vorläufige Amtseinstellung
-ohne Gehaltsentzug anordnen. In schweren Fällen kann sie den Gehaltsentzug verfügen. Gegen ihren Entscheid ist die Verwaltungsgerichtsbeschwerde zulässig.*
-§ 26
-Einleitung des Verfahrens
-1
-Disziplinarstrafen dürfen erst nach vorausgegangener Untersuchung ausgesprochen werden.
 
 1)
 
@@ -328,8 +343,17 @@ Disziplinarstrafen dürfen erst nach vorausgegangener Untersuchung ausgesprochen
 Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
 
 124.21
-2
 
+Bei geringfügiger Verletzung der Dienstpflicht ist von einer Disziplinarstrafe Umgang zu nehmen, wenn Belehrung, Mahnung oder Warnung
+durch den Vorgesetzten ausreichen.
+5
+Liegt es im Interesse der Untersuchung oder des geordneten Dienstbetriebes kann die zuständige Disziplinarbehörde die vorläufige Amtseinstellung ohne Gehaltsentzug anordnen. In schweren Fällen kann sie den Gehaltsentzug verfügen. Gegen ihren Entscheid ist die Verwaltungsgerichtsbeschwerde zulässig.*
+4
+
+§ 26
+Einleitung des Verfahrens
+Disziplinarstrafen dürfen erst nach vorausgegangener Untersuchung ausgesprochen werden.
+2
 Das Verfahren wird auf eine Anzeige hin, auf eigenes Begehren oder von
 Amtes wegen durch einen formellen Beschluss der Disziplinarbehörde eröffnet.*
 3
@@ -340,18 +364,22 @@ Gelegenheit zu geben, sich zu den Vorhalten mündlich oder schriftlich zu
 In der Regel wird mit der Untersuchung eine dreigliedrige Kommission
 betraut. Nach Abschluss der Untersuchung hat die Kommission der Disziplinarbehörde über das Ergebnis zu berichten und Antrag zu stellen.
 5
-Bei geringfügiger Verletzung der Dienstpflicht kann auf die Einleitung eines Verfahrens verzichtet werden.
+Bei geringfügiger Verletzung der Dienstpflicht kann auf die Einleitung
+eines Verfahrens verzichtet werden.
+1
+
 § 27
 Gewährung rechtlichen Gehörs
-1
 Dem Beamten ist von der Untersuchungskommission von der gegen ihn
 erhobenen Anschuldigung Kenntnis zu geben. Er soll in ausreichendem
 Masse Gelegenheit zur Äusserung, zur Ergänzung der Untersuchung und
-zur Verteidigung erhalten. Der Beizug eines bevollmächtigten Vertreters ist
-zulässig.
+zur Verteidigung erhalten. Der Beizug eines bevollmächtigten Vertreters
+ist zulässig.
+
+1
+
 § 28
 Grundsätze des Verfahrens
-1
 Gegenstand der Untersuchung und Beurteilung ist die Amtspflichtverletzung nicht nur nach dem Inhalt der Anzeige, sondern in ihrer wirklichen
 Beschaffenheit, auch wenn sie auf Umständen beruht, die in der Anzeige
 gar nicht geltend gemacht worden sind. Die Untersuchungskommission ist
@@ -363,7 +391,13 @@ Recht der Zeugenabhörung zu. Die Schweizerische Strafprozessordnung
 findet sinngemäss Anwendung.*
 3
 Vom Abschluss der Untersuchung wird dem Beschuldigten Kenntnis gegeben und ihm mitgeteilt, wo er oder sein Vertreter die Akten einsehen
-kann, auf welche der Kommissionsbericht gestützt werden soll. Für die Einsichtnahme ist eine ausreichende Frist anzusetzen.
+kann, auf welche der Kommissionsbericht gestützt werden soll. Für die
+Einsichtnahme ist eine ausreichende Frist anzusetzen.
+1
+
+7
+
+124.21
 4
 Innert der angesetzten Frist kann sich der Beschuldigte zum Tatbestand
 und zur Schuldfrage äussern sowie eine Ergänzung der Untersuchung beantragen. Stimmt die Untersuchungskommission dem Antrag zu, so ist vom
@@ -374,6 +408,7 @@ nur auf die neuen Akten beziehen.
 5
 Die Untersuchungskommission erstattet ihren Bericht der Disziplinarbehörde aufgrund des Ergebnisses der Untersuchung. Sie würdigt auch die
 vom Beschuldigten oder seinem Vertreter geltend gemachten Entlastungsgründe.
+
 § 29
 Entscheid
 1
@@ -381,16 +416,14 @@ Der Entscheid der Disziplinarbehörde enthält den Sachverhalt, die Entscheidgr�
 2
 Die Untersuchungskosten können im Falle einer Bestrafung ganz oder
 teilweise dem Beschuldigten auferlegt werden. Widerrechtliche Bereicherungen verfallen dem Staat beziehungsweise der Gemeinde.
-7
-
-124.21
 § 30
 Verjährung
-1
 Disziplinarvergehen verjähren innert 5 Jahren seit ihrer Begehung. Sieht
-das Strafrecht eine längere Verjährung vor, so gilt diese auch für das Diszi plinarrecht.
+das Strafrecht eine längere Verjährung vor, so gilt diese auch für das Disziplinarrecht.
 2
-Für die Dauer einer strafrechtlichen Untersuchung ruht die disziplinarrechtliche Verjährung. Im übrigen sind Artikel 71 und 72 des Schweizeri schen Strafgesetzbuches vom 21. Dezember 1937 1) (Beginn, Ruhen und Unterbrechung der Verjährung) sinngemäss anzuwenden.
+Für die Dauer einer strafrechtlichen Untersuchung ruht die disziplinarrechtliche Verjährung. Im übrigen sind Artikel 71 und 72 des Schweizerischen Strafgesetzbuches vom 21. Dezember 19371) (Beginn, Ruhen und
+Unterbrechung der Verjährung) sinngemäss anzuwenden.
+1
 
 4. Übergangs- und Schlussbestimmungen
 § 31
@@ -407,19 +440,6 @@ die §§ 29-32 der Vollzugsverordnung zum Gemeindegesetz vom
 13. September 19494).
 2
 …*
-§ 32
-Übergangsrecht
-1
-Auf die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Verfahren und die zu ergreifenden Rechtsmittel findet dieses Gesetz keine Anwendung.
-2
-Die Haftung des Staates nach den §§ 2 ff. und der Beamten nach den
-§§ 13 ff. besteht auch für den Schaden, der vor Inkrafttreten dieses Gesetzes entstanden ist, sofern weder Verjährung nach Verwirkung nach § 11
-beziehungsweise § 17 eingetreten ist.
-3
-Wurde eine Dienstpflichtverletzung vor Inkrafttreten dieses Gesetzes verübt, das Disziplinarverfahren aber erst nachher eingeleitet, so wird dasjenige Recht angewendet, das für den Betroffenen das mildere ist.
-4
-Anstände über die Anwendung alten oder neuen Rechtes entscheidet das
-Verwaltungsgericht in Fünferbesetzung.
 
 1)
 2)
@@ -434,6 +454,21 @@ GS 78,21 (BGS 131.1).
 GS 78, 50.
 
 124.21
+
+§ 32
+Übergangsrecht
+1
+Auf die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Verfahren und die zu ergreifenden Rechtsmittel findet dieses Gesetz keine Anwendung.
+2
+Die Haftung des Staates nach den §§ 2 ff. und der Beamten nach den
+§§ 13 ff. besteht auch für den Schaden, der vor Inkrafttreten dieses Gesetzes entstanden ist, sofern weder Verjährung nach Verwirkung nach § 11
+beziehungsweise § 17 eingetreten ist.
+3
+Wurde eine Dienstpflichtverletzung vor Inkrafttreten dieses Gesetzes
+verübt, das Disziplinarverfahren aber erst nachher eingeleitet, so wird dasjenige Recht angewendet, das für den Betroffenen das mildere ist.
+4
+Anstände über die Anwendung alten oder neuen Rechtes entscheidet das
+Verwaltungsgericht in Fünferbesetzung.
 § 32bis* Übergangsbestimmung zur Gesetzesänderung vom 29. August
 2012
 1
@@ -442,11 +477,10 @@ neue Recht anwendbar. Für Staatshaftungsverfahren, bei welchen die Klagefrist n
 Recht. Ist die Verwirkung nach dem bisherigen Recht bereits eingetreten,
 so ist sie weiterhin beachtlich.
 2
-Vorbehalten bleibt das Übergangsrecht für den Bereich der medizinischen
-Staatshaftung gemäss Spezialgesetzgebung.
+Vorbehalten bleibt das Übergangsrecht für den Bereich der medizinischen Staatshaftung gemäss Spezialgesetzgebung.
 3
-Auf Schadenersatz- und Rückgriffsklagen gegen Beamte, die nach Inkrafttreten des geänderten § 15 anhängig gemacht werden, ist das neue Recht
-anwendbar.
+Auf Schadenersatz- und Rückgriffsklagen gegen Beamte, die nach Inkrafttreten des geänderten § 15 anhängig gemacht werden, ist das neue
+Recht anwendbar.
 § 33
 Inkrafttreten
 1
@@ -534,16 +568,31 @@ Element
 29.08.2012
 29.08.2012
 09.05.2017
+31.08.2021
 
 01.01.2013
 01.01.2013
 01.01.2013
 01.10.2017
+01.07.2022
 
 § 15 Abs. 3
 § 17
 § 32bis
 § 18 Abs. 4
+§5
+
+31.08.2021
+31.08.2021
+31.08.2021
+
+01.07.2022
+01.07.2022
+01.07.2022
+
+§ 5 Abs. 1
+§ 18 Abs. 2
+§ 18 Abs. 5
 
 10
 
@@ -575,6 +624,11 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2012, 52
@@ -586,11 +640,26 @@ GS 2012, 52
 GS 2012, 52
 GS 2012, 52
 GS 2017, 19
+GS 2021, 38
+GS 2021, 38
+GS 2021, 38
+GS 2021, 38
 
 124.21
 * Änderungstabelle - Nach Artikel
 Element
 § 1 Abs. 3
+§5
+
+Beschluss
+12.05.2004
+31.08.2021
+
+Inkrafttreten
+01.01.2006
+01.07.2022
+
+§ 5 Abs. 1
 § 11 Abs. 1
 § 11 Abs. 2
 § 11 Abs. 3
@@ -599,8 +668,7 @@ Element
 § 14 Abs. 2
 § 15
 
-Beschluss
-12.05.2004
+31.08.2021
 29.08.2012
 29.08.2012
 29.08.2012
@@ -609,8 +677,7 @@ Beschluss
 10.03.2010
 29.08.2012
 
-Inkrafttreten
-01.01.2006
+01.07.2022
 01.01.2013
 01.01.2013
 01.01.2013
@@ -622,7 +689,9 @@ Inkrafttreten
 § 15 Abs. 3
 § 17
 § 18 Abs. 2
+§ 18 Abs. 2
 § 18 Abs. 4
+§ 18 Abs. 5
 § 22 Abs. 1
 § 24
 § 24 Abs. 1, a)
@@ -641,7 +710,9 @@ Inkrafttreten
 29.08.2012
 29.08.2012
 01.12.1985
+31.08.2021
 09.05.2017
+31.08.2021
 08.11.2000
 05.04.1981
 27.09.1982
@@ -660,7 +731,9 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.1986
+01.07.2022
 01.10.2017
+01.07.2022
 01.08.2001
 01.01.1982
 01.08.1993
@@ -678,6 +751,9 @@ Inkrafttreten
 
 Änderung
 geändert
+Sachüberschrift
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -689,6 +765,8 @@ geändert
 eingefügt
 aufgehoben
 geändert
+geändert
+eingefügt
 eingefügt
 geändert
 totalrevidiert
@@ -706,6 +784,8 @@ aufgehoben
 eingefügt
 
 GS Fundstelle
+GS 2021, 38
+GS 2021, 38
 GS 2012, 52
 GS 2012, 52
 GS 2012, 52
@@ -713,7 +793,9 @@ GS 2012, 52
 GS 2012, 52
 GS 2012, 52
 GS 2012, 52
+GS 2021, 38
 GS 2017, 19
+GS 2021, 38
 GS 2012, 52
 
 11
