@@ -4,8 +4,8 @@ sr: "837.033"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/169"
 title: "Verordnung vom 20. März 2020 über Massnahmen im Bereich der Arbeitslosenversicherung im Zusammenhang mit dem Coronavirus (Covid-19) (Covid-19-Verordnung Arbeitslosenversicherung)"
 lang: "de"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2020-169-20220401-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2020-169-20220701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Verordnung <br>über Massnahmen im Bereich der Arbeitslosenversicherung im Zusammenhang <br>mit dem Coronavirus (Covid-19)
 
-(Covid-19-Verordnung Arbeitslosenversicherung)**[^1]**
+(Covid-19-Verordnung Arbeitslosenversicherung)[^1]
 
-vom 20. März 2020 (Stand am 1. April 2022)
+vom 20. März 2020 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -70,8 +70,6 @@ verordnet:
 <sup>4</sup> Soweit der Betrieb Kurzarbeitsentschädigung für die nicht für die Ausbildung von Lernenden aufgewendete Arbeitszeit beantragt, ist der Nachweis eines anrechenbaren Arbeitsausfalls zu erbringen.
 
 ###### Art. 8k[^22]
-
-Die Höchstdauer der Kurzarbeitsentschädigung wird um zwölf Abrechnungsperioden verlängert.
 
 ###### Art. 9[^23]
 
@@ -132,7 +130,7 @@ Die Höchstdauer der Kurzarbeitsentschädigung wird um zwölf Abrechnungsperiode
 [^19]: Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung (AS 2020 1201). Aufgehoben durch Ziff. I der V vom 12. Aug. 2020, mit Wirkung seit 1. Sept. 2020 (AS 2020 3569).
 [^20]: Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung (AS 2020 1201). In Kraft bis 31. März 2022 (Art. 9 Abs. 10).
 [^21]: Eingefügt durch Ziff. I der V vom 12. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3569).
-[^22]: Eingefügt durch Ziff. I der V vom 23. Juni 2021 (Erhöhung der Höchstdauer für den Bezug von Kurzarbeitsentschädigung und Verlängerung der Geltungsdauer weiterer Massnahmen), in Kraft seit 1. Juli 2021 (AS 2021 382).
+[^22]: Eingefügt durch Ziff. I der V vom 23. Juni 2021 (Erhöhung der Höchstdauer für den Bezug von Kurzarbeitsentschädigung und Verlängerung der Geltungsdauer weiterer Massnahmen) (AS 2021 382). In Kraft bis 30. Juni 2022 (Art. 9 Abs. 8 und 9).
 [^23]: Fassung gemäss Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung, in Kraft vom 9. April 2020 (AS 2020 1201).
 [^24]: AS 2020 877 1075 1201
 [^25]: Eingefügt durch Ziff. I der V vom 12. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3569).
