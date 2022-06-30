@@ -3,395 +3,151 @@ jurisdiction: "OW"
 number: "419.311"
 title: "Reglement über den Kathriner-Egger-Fonds"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213332/de"
+version: "2022-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/419.311/versions/1590/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13630"
-format: "pdf"
+format: "lexwork"
 ---
 
 419.311
-Reglement
-über den Kathriner-Egger-Fonds
-vom 6. Februar 2007 (Stand 1. Januar 2022)
+
+Reglement<br>über den Kathriner-Egger-Fonds
+
+vom 06.02.2007 (Stand 01.07.2022)
+
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 76 Absatz 2 Ziffer 9 der Kantonsverfassung vom 19.
-Mai 19681),
+
+gestützt auf Artikel 76 Absatz 2 Ziffer 9 der Kantonsverfassung vom 19. Mai 1968[^1],
+
 beschliesst:
-Art. 1
 
-Name und Herkunft
+###### Art. 1 Name und Herkunft
 
-1
+<sup>1</sup> Der „Kathriner-Egger-Fonds“ beruht auf einer Vergabung von Bertha Kathriner-Egger, 1895 bis 1960, Sursee, zugunsten des Kantons laut letztwilliger Verfügung vom 16. März 1960.
 
-Der „Kathriner-Egger-Fonds“ beruht auf einer Vergabung von Bertha Kathriner-Egger, 1895 bis 1960, Sursee, zugunsten des Kantons laut letztwilliger Verfügung vom 16. März 1960.
-2
+<sup>2</sup> Die Bestände folgender Fonds, insgesamt Fr. 175 826.35, wurden per 31. Januar 2006 dem Kathriner-Egger-Fonds überführt: Ausbildungsfonds für die berufliche Ausbildung von körperlich und geistig Behinderten, Bannerherr Spichtig-Stiftung, Hauptmann Fanger-Stiftung, Landammann Franz Wirz-Stiftung.
 
-Die Bestände folgender Fonds, insgesamt Fr. 175 826.35, wurden per
-31. Januar 2006 dem Kathriner-Egger-Fonds überführt: Ausbildungsfonds
-für die berufliche Ausbildung von körperlich und geistig Behinderten, Bannerherr Spichtig-Stiftung, Hauptmann Fanger-Stiftung, Landammann
-Franz Wirz-Stiftung.
-Art. 2
+###### Art. 2 Zweck
 
-Zweck
+<sup>1</sup> Der Fonds bezweckt die Unterstützung von Personen in Ausbildung und Familien mit Kindern in Ausbildung, für welche keine oder ungenügende kantonale Ausbildungsbeiträge gesprochen werden können und die finanziell schlecht gestellt sind. \*
 
-1
+<sup>2</sup> Die Unterstützung erfolgt in Form von jährlichen Beiträgen, welche auf schriftliches Gesuch hin zugesprochen werden können. Es besteht kein Anspruch auf einen Beitrag. \*
 
-Der Fonds bezweckt die Unterstützung von Personen in Ausbildung und
-Familien mit Kindern in Ausbildung, für welche keine oder ungenügende
-kantonale Ausbildungsbeiträge gesprochen werden können und die finanziell schlecht gestellt sind. *
-2
+###### Art. 3 Voraussetzungen
 
-Die Unterstützung erfolgt in Form von jährlichen Beiträgen, welche auf
-schriftliches Gesuch hin zugesprochen werden können. Es besteht kein
-Anspruch auf einen Beitrag. *
-Art. 3
-1
+<sup>1</sup> Beiträge im Sinne dieses Reglements werden nur Personen zugesprochen, die zivilrechtlichen Wohnsitz im Kanton haben. \*
 
-Voraussetzungen
+<sup>2</sup> Personen, die gesetzlich verpflichtet sind, die Ausbildungskosten zu tragen oder sich daran zu beteiligen, wird eine den Verhältnissen entsprechende Eigenleistung zugemutet.
 
-Beiträge im Sinne dieses Reglements werden nur Personen zugesprochen, die zivilrechtlichen Wohnsitz im Kanton haben. *
-1)
+<sup>3</sup> Gesuchstellende müssen den Nachweis erbringen, dass andere Möglichkeiten der Mitfinanzierung der entsprechenden Ausbildung ausgeschöpft sind (kantonaler Stipendienentscheid, Beitragsentscheide von Fonds und/oder Stiftungen, Empfehlungen eines Sozialamtes usw.).
 
-GDB 101.0
+###### Art. 4 Mittelverwendung
 
-OGS 2007, 7
+<sup>1</sup> Für eine Periode von fünf Jahren dürfen dem Fonds höchstens Fr. 150 000.– entnommen werden. Pro Jahr können somit durchschnittlich Fr. 30 000.– an Beiträgen ausgeschüttet werden. \*
 
-419.311
-2
+<sup>2</sup> Die in einem Kalenderjahr anfallenden Zinsen werden dem Fondsvermögen zugeschlagen. Negativzinsen werden nicht dem Fondsvermögen belastet. \*
 
-Personen, die gesetzlich verpflichtet sind, die Ausbildungskosten zu tragen oder sich daran zu beteiligen, wird eine den Verhältnissen entspre chende Eigenleistung zugemutet.
-3
+<sup>3</sup> Über die Mittelverwendung für die nächste Fünfjahres-Periode wird im letzten Jahr der laufenden Periode entschieden. \*
 
-Gesuchstellende müssen den Nachweis erbringen, dass andere Möglichkeiten der Mitfinanzierung der entsprechenden Ausbildung ausgeschöpft sind (kantonaler Stipendienentscheid, Beitragsentscheide von
-Fonds und/oder Stiftungen, Empfehlungen eines Sozialamtes usw.).
-Art. 4
+###### Art. 5 \* Beiträge \*
 
-Mittelverwendung
+<sup>1</sup> Über die Zusprechung von Beiträgen wird laufend entschieden. Pro Gesuch werden höchstens Fr. 5 000.– gesprochen. Die Gesuche werden in der Reihenfolge des Eingangs bearbeitet. \*
 
-1
+###### Art. 6 Verwaltung
 
-Für eine Periode von fünf Jahren dürfen dem Fonds höchstens
-Fr. 150 000.– entnommen werden. Pro Jahr können somit durchschnittlich
-Fr. 30 000.– an Beiträgen ausgeschüttet werden. *
-2
+<sup>1</sup> Das Bildungs- und Kulturdepartement hat folgende Aufgaben:
 
-Die in einem Kalenderjahr anfallenden Zinsen werden dem Fondsvermögen zugeschlagen.
-3
+- a. Information der Öffentlichkeit über den Kathriner-Egger-Fonds;
+- b. Prüfung der Beitragsgesuche im Sinne von Art. 2 und 3 dieses Reglements;
+- c. \* Zusprechung der Beiträge im Sinne von Art. 4 und 5 dieses Reglements gestützt auf die Anträge der Fachstelle für Ausbildungsbeiträge;
+- d. \* Veranlassung der Auszahlung der zugesprochenen Beiträge.
 
-Über die Mittelverwendung für die nächste Fünfjahres-Periode wird im
-letzten Jahr der laufenden Periode entschieden. *
-Art. 5 *
+<sup>2</sup> Die Finanzverwaltung hat folgende Aufgaben:
 
-Beiträge *
+- a. \* Auszahlung der zugesprochenen Beiträge;
+- b. \* Rechnungsführung des Fonds;
+- c. Anlage des Fondsvermögens.
 
-1
+<sup>3</sup> Der Fonds wird in der Staatsrechnung gesondert ausgewiesen.
 
-Über die Zusprechung von Beiträgen wird laufend entschieden. Pro Gesuch werden höchstens Fr. 5 000.– gesprochen. Die Gesuche werden in
-der Reihenfolge des Eingangs bearbeitet. *
-Art. 6
+###### Art. 7 Aufsicht und Evaluation
 
-Verwaltung
+<sup>1</sup> Der Kathriner-Egger-Fonds untersteht der Aufsicht des Regierungsrats.
 
-1
+<sup>2</sup> Das Bildungs- und Kulturdepartement hat dem Regierungsrat alle fünf Jahre Bericht zu erstatten. \*
 
-Das Bildungs- und Kulturdepartement hat folgende Aufgaben:
-a.
-Information der Öffentlichkeit über den Kathriner-Egger-Fonds;
-b.
-Prüfung der Beitragsgesuche im Sinne von Art. 2 und 3 dieses Reglements;
-c. * Zusprechung der Beiträge im Sinne von Art. 4 und 5 dieses Reglements gestützt auf die Anträge der Fachstelle für Ausbildungsbeiträge;
-d. * Veranlassung der Auszahlung der zugesprochenen Beiträge.
-2
+###### Art. 8 Aufhebung des bisherigen Reglements
 
-Die Finanzverwaltung hat folgende Aufgaben:
-a. * Auszahlung der zugesprochenen Beiträge;
-b. * Rechnungsführung des Fonds;
-c.
-Anlage des Fondsvermögens.
-3
+<sup>1</sup> Das Reglement über den Kathriner-Egger-Fonds vom 12. April 1983[^2] wird aufgehoben.
 
-2
+###### Art. 9 Inkrafttreten
 
-Der Fonds wird in der Staatsrechnung gesondert ausgewiesen.
+<sup>1</sup> Das Reglement tritt rückwirkend auf den 1. Februar 2007 in Kraft.
 
-419.311
-Art. 7
-1
+**Informationen zum Erlass**
 
-Aufsicht und Evaluation
-
-Der Kathriner-Egger-Fonds untersteht der Aufsicht des Regierungsrats.
-
-2
-
-Das Bildungs- und Kulturdepartement hat dem Regierungsrat alle fünf
-Jahre Bericht zu erstatten. *
-Art. 8
-
-Aufhebung des bisherigen Reglements
-
-1
-
-Das Reglement über den Kathriner-Egger-Fonds vom 12. April 1983 2)
-wird aufgehoben.
-Art. 9
-1
-
-Inkrafttreten
-
-Das Reglement tritt rückwirkend auf den 1. Februar 2007 in Kraft.
-
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2007, 7
+
 geändert durch
-- Nachtrag vom 29. November 2011, in Kraft seit 1. Januar 2012 (OGS
-2011, 71),
-- Nachtrag vom 13. Dezember 2016, in Kraft seit 1. Januar 2017 (OGS
-2016, 87),
-- Nachtrag vom 21. Dezember 2021, in Kraft seit 1. Januar 2022 (OGS
-2021, 58)
 
-2)
-
-Nicht veröffentlicht
-3
-
-419.311
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-06.02.2007
-29.11.2011
-29.11.2011
-29.11.2011
-29.11.2011
-13.12.2016
-13.12.2016
-13.12.2016
-21.12.2021
-21.12.2021
-21.12.2021
-21.12.2021
-21.12.2021
-21.12.2021
-21.12.2021
-21.12.2021
-21.12.2021
-21.12.2021
-21.12.2021
-21.12.2021
-
-01.02.2007
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-
-Erlass
-Art. 4 Abs. 1
-Art. 4 Abs. 3
-Art. 5
-Art. 7 Abs. 2
-Art. 4 Abs. 1
-Art. 4 Abs. 3
-Art. 7 Abs. 2
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-Art. 3 Abs. 1
-Art. 4 Abs. 1
-Art. 4 Abs. 3
-Art. 5
-Art. 5 Abs. 1
-Art. 6 Abs. 1, c.
-Art. 6 Abs. 1, d.
-Art. 6 Abs. 2, a.
-Art. 6 Abs. 2, b.
-Art. 7 Abs. 2
-
-Erstfassung
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+- Nachtrag vom 29. November 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 71),
+- Nachtrag vom 13. Dezember 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 87),
+- Nachtrag vom 21. Dezember 2021, in Kraft seit 1. Januar 2022 (OGS 2021, 58),
+- Nachtrag vom 13. Juni 2022, in Kraft seit 1. Juli 2022 (OGS 2022, 19)
 
 OGS 2007, 7
-OGS 2011, 71
-OGS 2011, 71
-OGS 2011, 71
-OGS 2011, 71
-OGS 2016, 87
-OGS 2016, 87
-OGS 2016, 87
-OGS 2021, 58
-OGS 2021, 58
-OGS 2021, 58
-OGS 2021, 58
-OGS 2021, 58
-OGS 2021, 58
-OGS 2021, 58
-OGS 2021, 58
-OGS 2021, 58
-OGS 2021, 58
-OGS 2021, 58
-OGS 2021, 58
 
-4
+# Änderungstabelle - Nach Beschluss
 
-419.311
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 06.02.2007 | 01.02.2007 | Erlass | Erstfassung | OGS 2007, 7 |
+| 29.11.2011 | 01.01.2012 | Art. 4 Abs. 1 | geändert | OGS 2011, 71 |
+| 29.11.2011 | 01.01.2012 | Art. 4 Abs. 3 | geändert | OGS 2011, 71 |
+| 29.11.2011 | 01.01.2012 | Art. 5 | totalrevidiert | OGS 2011, 71 |
+| 29.11.2011 | 01.01.2012 | Art. 7 Abs. 2 | geändert | OGS 2011, 71 |
+| 13.12.2016 | 01.01.2017 | Art. 4 Abs. 1 | geändert | OGS 2016, 87 |
+| 13.12.2016 | 01.01.2017 | Art. 4 Abs. 3 | geändert | OGS 2016, 87 |
+| 13.12.2016 | 01.01.2017 | Art. 7 Abs. 2 | geändert | OGS 2016, 87 |
+| 21.12.2021 | 01.01.2022 | Art. 2 Abs. 1 | geändert | OGS 2021, 58 |
+| 21.12.2021 | 01.01.2022 | Art. 2 Abs. 2 | geändert | OGS 2021, 58 |
+| 21.12.2021 | 01.01.2022 | Art. 3 Abs. 1 | geändert | OGS 2021, 58 |
+| 21.12.2021 | 01.01.2022 | Art. 4 Abs. 1 | geändert | OGS 2021, 58 |
+| 21.12.2021 | 01.01.2022 | Art. 4 Abs. 3 | geändert | OGS 2021, 58 |
+| 21.12.2021 | 01.01.2022 | Art. 5 | Titel geändert | OGS 2021, 58 |
+| 21.12.2021 | 01.01.2022 | Art. 5 Abs. 1 | geändert | OGS 2021, 58 |
+| 21.12.2021 | 01.01.2022 | Art. 6 Abs. 1, c. | geändert | OGS 2021, 58 |
+| 21.12.2021 | 01.01.2022 | Art. 6 Abs. 1, d. | geändert | OGS 2021, 58 |
+| 21.12.2021 | 01.01.2022 | Art. 6 Abs. 2, a. | geändert | OGS 2021, 58 |
+| 21.12.2021 | 01.01.2022 | Art. 6 Abs. 2, b. | geändert | OGS 2021, 58 |
+| 21.12.2021 | 01.01.2022 | Art. 7 Abs. 2 | geändert | OGS 2021, 58 |
+| 13.06.2022 | 01.07.2022 | Art. 4 Abs. 2 | geändert | OGS 2022, 19 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.02.2007 | 01.02.2007 | Erstfassung | OGS 2007, 7 |
+| Art. 2 Abs. 1 | 21.12.2021 | 01.01.2022 | geändert | OGS 2021, 58 |
+| Art. 2 Abs. 2 | 21.12.2021 | 01.01.2022 | geändert | OGS 2021, 58 |
+| Art. 3 Abs. 1 | 21.12.2021 | 01.01.2022 | geändert | OGS 2021, 58 |
+| Art. 4 Abs. 1 | 29.11.2011 | 01.01.2012 | geändert | OGS 2011, 71 |
+| Art. 4 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | OGS 2016, 87 |
+| Art. 4 Abs. 1 | 21.12.2021 | 01.01.2022 | geändert | OGS 2021, 58 |
+| Art. 4 Abs. 2 | 13.06.2022 | 01.07.2022 | geändert | OGS 2022, 19 |
+| Art. 4 Abs. 3 | 29.11.2011 | 01.01.2012 | geändert | OGS 2011, 71 |
+| Art. 4 Abs. 3 | 13.12.2016 | 01.01.2017 | geändert | OGS 2016, 87 |
+| Art. 4 Abs. 3 | 21.12.2021 | 01.01.2022 | geändert | OGS 2021, 58 |
+| Art. 5 | 29.11.2011 | 01.01.2012 | totalrevidiert | OGS 2011, 71 |
+| Art. 5 | 21.12.2021 | 01.01.2022 | Titel geändert | OGS 2021, 58 |
+| Art. 5 Abs. 1 | 21.12.2021 | 01.01.2022 | geändert | OGS 2021, 58 |
+| Art. 6 Abs. 1, c. | 21.12.2021 | 01.01.2022 | geändert | OGS 2021, 58 |
+| Art. 6 Abs. 1, d. | 21.12.2021 | 01.01.2022 | geändert | OGS 2021, 58 |
+| Art. 6 Abs. 2, a. | 21.12.2021 | 01.01.2022 | geändert | OGS 2021, 58 |
+| Art. 6 Abs. 2, b. | 21.12.2021 | 01.01.2022 | geändert | OGS 2021, 58 |
+| Art. 7 Abs. 2 | 29.11.2011 | 01.01.2012 | geändert | OGS 2011, 71 |
+| Art. 7 Abs. 2 | 13.12.2016 | 01.01.2017 | geändert | OGS 2016, 87 |
+| Art. 7 Abs. 2 | 21.12.2021 | 01.01.2022 | geändert | OGS 2021, 58 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Art. 2 Abs. 1
-Art. 2 Abs. 2
-Art. 3 Abs. 1
-Art. 4 Abs. 1
-Art. 4 Abs. 1
-Art. 4 Abs. 1
-Art. 4 Abs. 3
-Art. 4 Abs. 3
-Art. 4 Abs. 3
-Art. 5
-Art. 5
-Art. 5 Abs. 1
-Art. 6 Abs. 1, c.
-Art. 6 Abs. 1, d.
-Art. 6 Abs. 2, a.
-Art. 6 Abs. 2, b.
-Art. 7 Abs. 2
-Art. 7 Abs. 2
-Art. 7 Abs. 2
-
-06.02.2007
-21.12.2021
-21.12.2021
-21.12.2021
-29.11.2011
-13.12.2016
-21.12.2021
-29.11.2011
-13.12.2016
-21.12.2021
-29.11.2011
-21.12.2021
-21.12.2021
-21.12.2021
-21.12.2021
-21.12.2021
-21.12.2021
-29.11.2011
-13.12.2016
-21.12.2021
-
-01.02.2007
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2012
-01.01.2017
-01.01.2022
-01.01.2012
-01.01.2017
-01.01.2022
-01.01.2012
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2012
-01.01.2017
-01.01.2022
-
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-OGS 2007, 7
-OGS 2021, 58
-OGS 2021, 58
-OGS 2021, 58
-OGS 2011, 71
-OGS 2016, 87
-OGS 2021, 58
-OGS 2011, 71
-OGS 2016, 87
-OGS 2021, 58
-OGS 2011, 71
-OGS 2021, 58
-OGS 2021, 58
-OGS 2021, 58
-OGS 2021, 58
-OGS 2021, 58
-OGS 2021, 58
-OGS 2011, 71
-OGS 2016, 87
-OGS 2021, 58
-
-5
+[^1]: GDB 101.0
+[^2]: Nicht veröffentlicht
