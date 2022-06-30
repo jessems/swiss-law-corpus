@@ -3,19 +3,19 @@ jurisdiction: "BS"
 number: "257.110"
 title: "Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen"
 lang: "de"
-version: "2022-05-28"
-source: "https://www.lexfind.ch/tolv/218132/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/231591/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3060"
 format: "pdf"
 ---
 
-Ermittlungsverfahren: Verordnung
+Strafprozess / Rechtshilfe / Opferhilfe
 
 257.110
 
 Verordnung über die Durchführung des polizeilichen
 Ermittlungsverfahrens bei Vergehen und Übertretungen
-Vom 21. Dezember 2010 (Stand 28. Mai 2022)
+Vom 21. Dezember 2010 (Stand 1. Juli 2022)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 14 Abs. 4 und Art. 17 Abs. 1 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007 1) sowie §§ 7, 12, 19 und 28 des Gesetzes über die Einführung der Schweizerischen Strafprozessordnung (EG StPO) vom 13. Oktober 2010 2),
 beschliesst:
@@ -40,10 +40,10 @@ führen das polizeiliche Ermittlungsverfahren bei den ihnen im Anhang 2 zugewies
 Übertretungen, die nicht in den Aufgabenbereich der Staatsanwaltschaft oder einer Verwaltungsbehörde mit Ermittlungsbefugnis fallen, werden von der Kantonspolizei verfolgt.
 3
 Die Vorsteherinnen und die Vorsteher der Departemente legen in einem Reglement 3) fest, welche
-Verwaltungsbehörden mit Ermittlungsbefugnis ihres Departements welche Übertretungen verfolgen.
+Verwaltungsbehörden mit Ermittlungsbefugnis ihres Departements welche Übertretungen verfolgen. 4)
 1
 
-§ 2a 4)
+§ 2a 5)
 
 Zuständigkeit zur Durchführung des polizeilichen Ermittlungsverfahrens bei von Jugendlichen begangenen Vergehen und Übertretungen
 
@@ -66,17 +66,25 @@ nach den Bestimmungen der Art. 306 und 307 StPO.
 3)
 
 4)
+5)
 
 SR 312.0.
 SG 257.100.
 Justiz- und Sicherheitsdepartement: Weisung über die Zuständigkeit betreffend die Ermittlungsverfahren bei Übertretungen (Reglement) vom
-1. 10. 2021. Diese Weisung kann eingesehen werden unter: https://my.intranet.bs.ch/jsd/departement/Shared%20Documents/Weisungen/
-211001_Verfahrensweisung.pdf
+1. Oktober 2021.
+Diese
+Weisung
+kann
+eingesehen
+werden
+unter
+https://www.jsd.bs.ch/dam/jcr:f9c86fe6-25e7-4369-9e433f5da8951949/211001_Verfahrensweisung.pdf
+Fassung vom 12. April 2022, in Kraft seit 1. Juli 2022 (KB 16.04.2022)
 Eingefügt am 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
 
 1
 
-Ermittlungsverfahren: Verordnung
+Strafprozess / Rechtshilfe / Opferhilfe
 
 257.110
 
@@ -335,7 +343,7 @@ Heimatschutz (SR 451)
 
 JSD, BVD
 
-Fassung vom 26. 04. 2022, in Kraft seit 28. 05. 2022 (KB 30.04.2022)
+Fassung vom 12. April 2022, in Kraft seit 1. Juli 2022 (KB 16.04.2022)
 
 1
 
@@ -997,6 +1005,12 @@ Ladenöffnung (SG 811.100)
 
 WSU
 
+Gesetz über den kantonalen MindestLohn (MiloG) (SG 812.200)
+
+6
+
+WSU
+
 Wohnraumfördergesetz (SG 861.500)
 
 20
@@ -1042,30 +1056,28 @@ chen Raumes (SG 724.100)
 
 Interkantonale Vereinbarungen (Konkordate)
 Interkantonale Vereinbarung über die
-Anerkennung von Ausbildungsabschlüssen (SG 419.900)
+Anerkennung von Ausbildungsab-
 
 11
 
 ED, GD
 
-Rheinhafen-Vertrag (SG 955.400)
-
-35
-
-Schweizerische Rheinhä6
+6
 
 Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
 
 Erlass
 
-Artikel / §
-
 Anhang 2 257.110
 
-Zuständige Behörde
-fen (SRH)
+Artikel / §
 
-Kommunale Erlasse
+Zuständige Behörde
+
+35
+
+Schweizerische Rheinhäfen (SRH)
+
 Ordnung betreffend Gartenarbeiten mit
 motorisch betriebenen Geräten
 (BeE 253.150)
@@ -1126,6 +1138,11 @@ Abfallordnung (RiE 786.100)
 25
 
 Gemeinde Riehen
+
+schlüssen (SG 419.900)
+Rheinhafen-Vertrag (SG 955.400)
+
+Kommunale Erlasse
 
 Abkürzungen:
 BeE Gesetzessammlung der Einwohnergemeinde Bettingen
