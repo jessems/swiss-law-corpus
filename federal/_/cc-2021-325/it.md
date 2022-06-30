@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2022-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220627/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220627-it-xml-3.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220701-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 27 giugno 2022) (Stato 27 giugno 2022)
+del 4 giugno 2021 (Stato 1° luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -334,7 +334,7 @@ Oltre al contenuto generale di tutti i certificati COVID-19, i certificati di gu
 
 <sup>3 e 4</sup> ...[^45]
 
-<sup>5</sup> I certificati di guarigione dalla COVID 19 di cui all’articolo 16 capoverso 1 contengono una data di scadenza compatibile con i requisiti del regolamento (UE) 2021/953[^46]. Possono essere validi oltre la data iscritta secondo l’allegato 3 numero 1.2 lettera a.[^47]
+<sup>5</sup> I certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1 contengono una data di scadenza compatibile con i requisiti del regolamento (UE) 2021/953[^46]. Possono essere validi oltre la data iscritta secondo l’allegato 3 numero 1.2 lettera a.[^47]
 
 # Sezione 6: Certificati di test COVID-19
 
@@ -863,8 +863,8 @@ Allegato 6
 [^43]: Nuovo testo giusta n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
 [^44]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Certificati di guarigione dalla COVID-19 per i test antigenici rapidi), in vigore dal 24 gen. 2022 (RU 2022 20).
 [^45]: Introdotti dal n. I dell’O del 3 nov. 2021 (RU 2021 653). Abrogati dal n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), con effetto dal 17 feb. 2022 (RU 2022 99).
-[^46]: Regolamento (UE) 2021/953 del Parlamento europeo e del Consiglio, del 14 giugno 2021, su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19, versione GU L 211 del 15.6.2021, pag. 1.
-[^47]: Introdotto dal n. I dell’O del 3 nov. 2021 (RU 2021 653). Nuovo testo giusta n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
+[^46]: Regolamento (UE) 2021/953 del Parlamento europeo e del Consiglio, del 14 giugno 2021, su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19, versione GU L 211 del 15.6.2021, pag. 1; modificato da ultimo dal regolamento (UE) 2022/1034, GU L 173 del 30.06.2022, pag. 37.
+[^47]: Introdotto dal n. I dell’O del 3 nov. 2021 (RU 2021 653). Nuovo testo giusta il n. I dell’O del 10 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 374, 382).
 [^48]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
 [^49]: RS 818.101.24
 [^50]: Introdotta dall’all. n. 3 dell’O del 17 dic. 2021, in vigore dal 18 dic. 2021 (RU 2021 881).
@@ -899,7 +899,7 @@ Allegato 6
 [^79]: RU 2021 653, 813
 [^80]: RS 818.101.24
 [^81]: Regolamento (CE) n. 726/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.4.2004, pag. 1; modificato da ultimo dal Regolamento (UE) n. 2019/5, GU L 4 del 7.1.2019, pag. 24.
-[^82]: Regolamento (UE) 2021/953 del Parlamento europeo e del Consiglio, del 14 giugno 2021, su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19, versione della GU L 211 del 15.6.2021, pag. 1.
+[^82]: Regolamento (UE) 2021/953 del Parlamento europeo e del Consiglio, del 14 giugno 2021, su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19, versione della GU L 211 del 15.6.2021, pag. 1; modificato da ultimo dal regolamento (UE) 2022/1034, GU L 173 del 30.06.2022, pag. 37.
 [^83]: RU 2021 653, 813
 [^84]: RU 2021 653, 813
 [^85]: RU 2021 653
