@@ -4,8 +4,8 @@ sr: "172.220.111.342.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/151"
 title: "Verordnung des VBS vom 15. Februar 2019 über die Zulagen im Flug- und Fallschirmsprungdienst des VBS (Flugzulagenverordnung VBS)"
 lang: "de"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/151/20190401/de/xml/fedlex-data-admin-ch-eli-cc-2019-151-20190401-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/151/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2019-151-20220701-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des VBS<br>über die Zulagen im Flug- und Fallschirmsprungdienst<br>d
 
 (Flugzulagenverordnung VBS)
 
-vom 15. Februar 2019 (Stand am 1. April 2019)
+vom 15. Februar 2019 (Stand am 1. Juli 2022)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS),<br>im Einvernehmen mit dem Eidgenössischen Finanzdepartement,
 
@@ -27,24 +27,26 @@ verordnet:
 
 ###### Art. 1
 
-Diese Verordnung regelt die Zulagen für folgende Personalkategorien im VBS:
+Diese Verordnung regelt die Zulagen für folgende Angestellte im VBS:[^2]
 
 - a. Berufsmilitärpiloten und -pilotinnen;
 - b. Berufsbordoperateure und -operateurinnen;
 - c. Berufs-FLIR-Operateure und -Operateurinnen;
-- d. Berufsfallschirmaufklärer und -aufklärerinnen;
-- e. Berufsbordfotografen und -fotografinnen;
+- d.[^3] Berufsbordfotografen und -fotografinnen;
+- e.[^4] Berufsfallschirmaufklärer und -aufklärerinnen;
+- e<sup>bis</sup>.[^5] Angehörige des Armee-Aufklärungsdetachements 10 (AAD 10) mit militärischer Freifallausbildung;
+- e<sup>ter</sup>.[^6] Fachlehrer und -lehrerinnen mit Fallschirminstruktor-Lizenz im Fachdienst Fallschirm;
 - f. Besatzungsmitglieder, die an Bord des Luftfahrzeugs zur Erfüllung des Flugauftrages beitragen;
 - g. zivile Transportpiloten und -pilotinnen des Lufttransportdienstes des Bundes (zivile Transportpiloten und -pilotinnen LTDB);
 - h. Testpiloten und -pilotinnen;
 - i. Flugversuchsingenieure und -ingenieurinnen;
-- j. Bordoperateure und -operateurinnen des Bundesamts für Landestopographie (Bordoperateure und -operateurinnen L+T).
+- j.[^7] Ingenieure und Ingenieurinnen des Flugdienstes des Bundesamts für Landestopografie (Swisstopo).
 
 # 2. Abschnitt: Angehörige des militärischen Flugdienstes
 
 ###### Art. 2 Zulagen
 
-<sup>1</sup> Berufsmilitärpiloten und -pilotinnen, zivile Transportpiloten und -pilotinnen des Lufttransportdienstes des Bundes, Berufsbordoperateure und -operateurinnen, Berufs-FLIR-Operateure und -Operateurinnen, Berufsfallschirmaufklärer und ‑aufklärerinnen sowie Berufsbordfotografen und -fotografinnen erhalten eine Zulage nach Anhang 1 für besondere Beanspruchung, für den vermehrten Einsatz im Flugdienst und für das erhöhte Risiko.
+<sup>1</sup> Berufsmilitärpiloten und -pilotinnen, zivile Transportpiloten und -pilotinnen LTDB, Berufsbordoperateure und -operateurinnen, Berufs-FLIR-Operateure und -Operateurinnen, Berufsbordfotografen und -fotografinnen, Berufsfallschirmaufklärer und -aufklärerinnen, Angehörige des AAD 10 mit militärischer Freifallausbildung sowie Fachlehrer und -lehrerinnen mit Fallschirminstruktor-Lizenz im Fachdienst Fallschirmerhalten eine Zulage nach Anhang 1 für besondere Beanspruchung, für den vermehrten Einsatz im Flugdienst und für das erhöhte Risiko.[^8]
 
 <sup>2</sup>
 
@@ -60,11 +62,19 @@ Die Zulage der Berufsmilitärpiloten und –pilotinnen nach Anhang 1 wird wie fo
 
 ###### Art. 3 Dauer des Anspruchs auf Zulage
 
-<sup>1</sup> Anspruch auf eine Zulage nach Anhang 1 haben Berufsmilitärpiloten und ‑pilotinnen nach erfolgreichem Abschluss der Pilotenschule der Luftwaffe, zivile Transportpiloten und -pilotinnen LTDB mit Beginn der entsprechenden Anstellung, Berufsfallschirmaufklärer und -aufklärerinnen nach Ablauf der Probezeit und die übrigen Berechtigten nach der Brevetierung.
+<sup>1</sup>
+
+Anspruch auf eine Zulage nach Anhang 1 haben:
+
+- a. Berufsmilitärpiloten und -pilotinnen nach erfolgreichem Abschluss der Pilotenschule der Luftwaffe;
+- b. zivile Transportpiloten und -pilotinnen LTDB mit Beginn der entsprechenden Anstellung;
+- c. Berufsfallschirmaufklärer und -aufklärerinnen nach Ablauf der Probezeit;
+- d. Angehörige des AAD 10 mit militärischer Freifallausbildung sowie Fachlehrer und Fachlehrerinnen mit Fallschirminstruktor-Lizenz im Fachdienst Fallschirm ab dem Monat, in dem das Sprungobligatorium begründet wird;
+- e. die übrigen Berechtigten nach der Brevetierung.[^9]
 
 <sup>2</sup> Die Zulage wird als Bestandteil der Lohnfortzahlung im Vorruhestand nach Artikel 34*a* BPV weiterhin ausgerichtet.
 
-# 3. Abschnitt: Personal der armasuisse
+# 3. Abschnitt: Personal des Bundesamts für Rüstung (Armasuisse) und der Swisstopo[^10]
 
 ###### Art. 4 Testpilotenzulage
 
@@ -74,9 +84,9 @@ Die Testpiloten und -pilotinnen erhalten für die mit dem Flugdienst verbundene 
 
 Flugversuchsingenieure und -ingenieurinnen sowie übrige Besatzungsmitglieder nach Artikel 1 Buchstaben i und f erhalten eine nach den Anforderungen abgestufte Zulage pro Flugminute nach Anhang 3.
 
-###### Art. 6 Zulage für Bordoperateure und -operateurinnen L+T
+###### Art. 6[^11] Zulage für Ingenieure und Ingenieurinnen des Flugdienstes der Swisstopo
 
-Bordoperateure und -operateurinnen L+T erhalten für die mit dem Flugdienst verbundene besondere Beanspruchung eine Zulage nach Anhang 1.
+Ingenieure und Ingenieurinnen des Flugdienstes der Swisstopo erhalten für die mit dem Flugdienst verbundene besondere Beanspruchung eine Zulage nach Anhang 1.
 
 # 4. Abschnitt: Gemeinsame Bestimmungen
 
@@ -84,25 +94,35 @@ Bordoperateure und -operateurinnen L+T erhalten für die mit dem Flugdienst verb
 
 Die Versicherbarkeit der Zulagen richtet sich nach Artikel 88*a* Absatz 1 BPV.
 
-###### Art. 8 Einstellung im Flugdienst
+###### Art. 8[^12] Einstellung im Flugdienst
 
-<sup>1</sup> Wer aus fliegermedizinischen Gründen vorübergehend im Flugdienst eingestellt wird, den Dienst wegen Krankheit, Unfall oder Mutterschaftsurlaub aussetzt oder endgültig aus fliegermedizinischen Gründen oder wegen herabgesetzter körperlicher oder geistiger Leistungsfähigkeit im Flugdienst eingestellt wird, jedoch weiterhin bei der Bundesverwaltung beschäftigt ist, hat ebenso lange Anspruch auf die Zulage nach Artikel 2 Absatz 1 und den Artikeln 4 und 6, wie ein Anspruch auf Leistung der Arbeitgeber an die Angestellten bei Arbeitsverhinderung nach Artikel 29 Absatz 1 des Bundespersonalgesetzes vom 24. März 2000[^2] besteht.
+<sup>1</sup> Wer aus fliegermedizinischen Gründen vorübergehend im Flugdienst eingestellt wird, den Dienst wegen Krankheit, Unfall oder Mutterschaftsurlaub aussetzt oder endgültig aus fliegermedizinischen Gründen oder wegen herabgesetzter körperlicher oder geistiger Leistungsfähigkeit im Flugdienst eingestellt wird, jedoch weiterhin bei der Bundesverwaltung beschäftigt ist, hat ebenso lange Anspruch auf die Zulage nach Artikel 2 Absatz 1 und den Artikeln 4 und 6, wie ein Anspruch auf Leistung der Arbeitgeber an die Angestellten bei Arbeitsverhinderung nach Artikel 29 Absatz 1 des Bundespersonalgesetzes vom 24. März 2000[^13] besteht.
 
-<sup>2</sup> Wer aus fliegermedizinischen Gründen endgültig im Flugdienst eingestellt wird und keinen Anspruch auf eine Rente der Invalidenversicherung besitzt, hat bei einer festgestellten ganzen oder teilweisen Berufsinvalidität nach Artikel 88*e* BPV unabhängig vom Alter Anspruch auf eine Berufsinvalidenrente der PUBLICA.
+<sup>2</sup> Werden Angestellte nach Artikel 1 Buchstaben a–g, i und j nach vollendetem 55. Altersjahr aus fliegermedizinischen Gründen endgültig im Flugdienst eingestellt, so werden nach Ablauf der Frist nach Absatz 1 60 Prozent der Zulage nach Anhang 1 ausgerichtet, solange diese Personen in der Bundesverwaltung angestellt bleiben. Die Zulage ist jedoch vom Teuerungsausgleich und von Reallohnerhöhungen ausgenommen.
 
-<sup>3</sup> Werden Testpiloten und -pilotinnen nach vollendetem 58. Altersjahr aus fliegermedizinischen Gründen endgültig im Flugdienst eingestellt, so wird die Zulage nach Anhang 2 ausgerichtet, solange sie in der Bundesverwaltung beschäftigt bleiben. Die Zulage ist jedoch vom Teuerungsausgleich und von Reallohnerhöhungen ausgenommen.
+<sup>3</sup> Werden Testpiloten und Testpilotinnen nach vollendetem 55. Altersjahr aus fliegermedizinischen Gründen endgültig im Flugdienst eingestellt, so werden nach Ablauf der Frist nach Absatz 1 60 Prozent der Zulage nach Anhang 2 ausgerichtet, solange diese Personen in der Bundesverwaltung angestellt bleiben. Die Zulage ist jedoch vom Teuerungsausgleich und von Reallohnerhöhungen ausgenommen.
+
+<sup>4</sup> Die Zulagen nach den Absätzen 2 und 3 werden um die Höhe allfälliger Leistungen der Militärversicherung, der Schweizerischen Unfallversicherungsanstalt, der Invalidenversicherung oder einer anderen obligatorischen Unfallversicherung gekürzt. Die Angestellten melden ihre Berechtigung zu solchen Leistungen unverzüglich schriftlich dem Arbeitgeber und der Gruppe Verteidigung, der Armasuisse oder der Swisstopo.
+
+###### Art. 8a[^14] Kostentragung
+
+Die Gruppe Verteidigung, die Armasuisse und die Swisstopo tragen die Kosten der von ihren ausgerichteten Zulagen.
 
 # 5. Abschnitt: Schlussbestimmungen
 
 ###### Art. 9 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 15. Mai 2003[^3] über die Zulagen im Flug- und Fallschirmsprungdienst des VBS wird aufgehoben.
+Die Verordnung vom 15. Mai 2003[^15] über die Zulagen im Flug- und Fallschirmsprungdienst des VBS wird aufgehoben.
 
 ###### Art. 10 Übergangsbestimmungen
 
-<sup>1</sup> Bei einer allfälligen Reduktion des Gesamtlohnes inklusive Zulagen wird während zwei Jahren der nominelle Besitzstand gewahrt. Nicht als Zulagen gelten die bisherigen Entschädigungen nach Artikel 22 der Verordnung vom 5. Dezember 1994[^4] über den militärischen Flugdienst.
+<sup>1</sup> Bei einer allfälligen Reduktion des Gesamtlohnes inklusive Zulagen wird während zwei Jahren der nominelle Besitzstand gewahrt. Nicht als Zulagen gelten die bisherigen Entschädigungen nach Artikel 22 der Verordnung vom 5. Dezember 1994[^16] über den militärischen Flugdienst.
 
 <sup>2</sup> Bei Angestellten, die im Zeitpunkt des Ablaufs der Besitzstandwahrung nach Absatz 1 das 57. Altersjahr vollendet haben, wird die Reduktion des Gesamtlohnes inklusive Zulagen nicht vollzogen.
+
+###### Art. 10a[^17] Übergangsbestimmung zur Änderung vom 21. März 2022
+
+Artikel 8 Absätze 2 und 3 der Änderung vom 21. März 2022 gilt auch für Angestellte nach Artikel 1 Buchstaben a–e und f–j, die zwischen dem 1. Januar 2020 und dem Inkrafttreten dieser Änderung endgültig im Flugdienst eingestellt wurden.
 
 ###### Art. 11 Inkrafttreten
 
@@ -112,7 +132,7 @@ Anhang 1
 
 (Art. 2, 3 und 6)
 
-# Zulagen für Personal der Luftwaffe und der L+T
+# Zulagen für Angehörige des militärischen Flugdienstes und für Ingenieure und Ingenieurinnen des Flugdienstes der Swisstopo
 
 Die Zulage nach Artikel 2 Absatz 1 und Artikel 6 beträgt jährlich:
 
@@ -126,9 +146,11 @@ Die Zulage nach Artikel 2 Absatz 1 und Artikel 6 beträgt jährlich:
 | [tab] | b. vom vierten bis sechsten Jahr | 37 244 |
 | [tab] | c. ab dem siebten Jahr | 48 657 |
 | 3. Berufs-FLIR-Operateure/<br>‑Operateurinnen |  | 23 772 |
-| 4. Bordoperateure/<br>‑operateurinnen L+T |  | 20 053 |
-| 5. Berufsfallschirmaufklärer/<br>‑aufklärerinnen |  | 13 755 |
-| 6. Berufsbordfotografen/<br>‑fotografinnen |  | 12 297 |
+| 4. Ingenieure/Ingenieurinnen des Flugdienstes der Swisstopo |  | 20 053 |
+| 5. Berufsbordfotografen/<br>-fotografinnen |  | 12 297 |
+| 6. Berufsfallschirmaufklärer/<br>-aufklärerinnen |  | 13 755 |
+| [tab]6<sup>bis</sup>. Angehörige des AAD 10 <br>mit militärischer Freifallausbildung |  | 13 755 |
+| [tab]6<sup>ter</sup>. Fachlehrer/-lehrerinnen mit Fallschirminstruktor-Lizenz im Fachdienst Fallschirm |  | 13 755 |
 | 7. Zivile Transportpiloten/<br>-pilotinnen LTDB | a. vom ersten bis dritten Jahr | 15 511 |
 | [tab] | b. vom vierten bis sechsten Jahr | 21 044 |
 | [tab] | c. ab dem siebten Jahr | 40 216 |
@@ -163,6 +185,19 @@ Die Zulage pro Flugminute beträgt für die Flugversuchsingenieure und ‑ingeni
 | 2. | 0.75 | für Flüge mit ordentlich zugelassenen Luftfahrzeugen:a. im Rahmen von Versuchen oder fliegerischen Aufgaben der armasuisse, inklusive Überflügen zwecks Bereitstellung und Betrieb von Luftfahrzeugen auf Aussenplätzen,b. im Rahmen des Flugbetriebs der Luftwaffe, wie zum Beispiel als Besatzungsmitglied in der Funktion eines Begleitmechanikers. |
 
 [^1]: SR 172.220.111.3
-[^2]: SR 172.220.1
-[^3]: [AS 2003 1271, 2004 5009, 2008 2741]
-[^4]: AS 1995 98, 2002 1
+[^2]: Fassung gemäss Anhang Ziff. I der V des VBS vom 21. März 2022 über die Angehörigen des militärischen Flugdienstes, in Kraft seit 1. Juli 2022 (AS 2022 214).
+[^3]: Fassung gemäss Anhang Ziff. I der V des VBS vom 21. März 2022 über die Angehörigen des militärischen Flugdienstes, in Kraft seit 1. Juli 2022 (AS 2022 214).
+[^4]: Fassung gemäss Anhang Ziff. I der V des VBS vom 21. März 2022 über die Angehörigen des militärischen Flugdienstes, in Kraft seit 1. Juli 2022 (AS 2022 214).
+[^5]: Eingefügt durch Anhang Ziff. I der V des VBS vom 21. März 2022 über die Angehörigen des militärischen Flugdienstes, in Kraft seit 1. Juli 2022 (AS 2022 214).
+[^6]: Eingefügt durch Anhang Ziff. I der V des VBS vom 21. März 2022 über die Angehörigen des militärischen Flugdienstes, in Kraft seit 1. Juli 2022 (AS 2022 214).
+[^7]: Fassung gemäss Anhang Ziff. I der V des VBS vom 21. März 2022 über die Angehörigen des militärischen Flugdienstes, in Kraft seit 1. Juli 2022 (AS 2022 214).
+[^8]: Fassung gemäss Anhang Ziff. I der V des VBS vom 21. März 2022 über die Angehörigen des militärischen Flugdienstes, in Kraft seit 1. Juli 2022 (AS 2022 214).
+[^9]: Fassung gemäss Anhang Ziff. I der V des VBS vom 21. März 2022 über die Angehörigen des militärischen Flugdienstes, in Kraft seit 1. Juli 2022 (AS 2022 214).
+[^10]: Fassung gemäss Anhang Ziff. I der V des VBS vom 21. März 2022 über die Angehörigen des militärischen Flugdienstes, in Kraft seit 1. Juli 2022 (AS 2022 214).
+[^11]: Fassung gemäss Anhang Ziff. I der V des VBS vom 21. März 2022 über die Angehörigen des militärischen Flugdienstes, in Kraft seit 1. Juli 2022 (AS 2022 214).
+[^12]: Fassung gemäss Anhang Ziff. I der V des VBS vom 21. März 2022 über die Angehörigen des militärischen Flugdienstes, in Kraft seit 1. Juli 2022 (AS 2022 214).
+[^13]: SR 172.220.1
+[^14]: Eingefügt durch Anhang Ziff. I der V des VBS vom 21. März 2022 über die Angehörigen des militärischen Flugdienstes, in Kraft seit 1. Juli 2022 (AS 2022 214).
+[^15]: [AS 2003 1271; 2004 5009; 2008 2741]
+[^16]: AS 1995 98, 2002 1
+[^17]: Eingefügt durch Anhang Ziff. I der V des VBS vom 21. März 2022 über die Angehörigen des militärischen Flugdienstes, in Kraft seit 1. Juli 2022 (AS 2022 214).
