@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 sur les exigences relatives à l'autorisation de mise sur le marché des médicaments (Ordonnance sur les exigences relatives aux médicaments, OEMéd)"
 short: "OEMéd"
 lang: "fr"
-version: "2022-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20220128/fr/xml/fedlex-data-admin-ch-eli-cc-2001-517-20220128-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2001-517-20220701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>de l’Institut suisse des produits thérapeutiques <br>sur les e
 
 (Ordonnance sur les exigences relatives aux médicaments, OEMéd)
 
-du 9 novembre 2001 (Etat le 28 janvier 2022)
+du 9 novembre 2001 (Etat le 1<sup>er</sup> juillet 2022)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’institut),
 
@@ -443,8 +443,7 @@ Annexe 1
 
 - a. s’il s’agit de médicaments complémentaires et de phytomédicaments;
 - b. si l’approvisionnement en médicaments importants est menacé; ou
-
-c. si cela s’impose pour des motifs de lisibilité.
+- c. si cela s’impose pour des motifs de lisibilité.
 
 ## 3 Étiquetage de la catégorie de remise
 
