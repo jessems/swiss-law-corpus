@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800b"
 title: "Verordnung zum Spitalgesetz"
 lang: "de"
-version: "2021-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/800b/versions/3761/show_as_json"
+version: "2022-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/800b/versions/3929/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11631"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Spitalgesetz
 
-vom 22.11.2011 (Stand 01.07.2021)
+vom 22.11.2011 (Stand 01.07.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -27,7 +27,9 @@ beschliesst:
 
 ###### § 1 Dienststelle Gesundheit und Sport[^2]
 
-<sup>1</sup> Die Dienststelle Gesundheit und Sport erteilt die Bewilligung zur medizinisch begründeten Inanspruchnahme eines Spitals oder Geburtshauses gemäss Artikel 41 Absatz 3 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^3].
+<sup>1</sup> Die Dienststelle Gesundheit und Sport entscheidet über die Abgeltung der stationären Leistungen von Spitälern und Geburtshäusern durch den Kanton gemäss Artikel 49a Absatz 1 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^3]. \*
+
+<sup>2</sup> Sie erteilt die Bewilligung zur medizinisch begründeten Inanspruchnahme eines Spitals oder Geburtshauses gemäss Artikel 41 Absatz 3 KVG. \*
 
 # 2 Spitalplanung und -finanzierung
 
@@ -110,35 +112,13 @@ beschliesst:
 
 # 3 Kantonale Spitäler
 
-## 3.1 Spitalrat der Luzerner Psychiatrie \*
+## 3.1 … \*
 
-###### § 13 Wahl und Abberufung
+###### § 13 \* …
 
-<sup>1</sup> Der Regierungsrat wählt für die Luzerner Psychiatrie einen Spitalrat und aus dessen Mitte den Präsidenten oder die Präsidentin. Im Übrigen konstituiert sich der Spitalrat selbst. \*
+###### § 14 \* …
 
-<sup>2</sup> Aus wichtigen Gründen kann der Regierungsrat einzelne Mitglieder oder den ganzen Spitalrat vorzeitig abberufen.
-
-###### § 14 Amtsdauer
-
-<sup>1</sup> Die Amtsdauer beträgt zwei Jahre. Die Wiederwahl ist möglich.
-
-<sup>2</sup> Die Amtsdauer endet mit deren Ablauf, mit dem Rücktritt, der Abberufung, dem Verlust der Handlungsfähigkeit oder mit dem Tod.
-
-###### § 15 Entschädigung
-
-<sup>1</sup> Die jährliche Grundentschädigung beträgt: \*
-
-- a. \* für Mitglieder 8500 bis 20 000 Franken;
-- b. \* für den Präsidenten oder die Präsidentin 20 000 bis 50 000 Franken zuzüglich einer pauschalen Entschädigung für Reisespesen bis maximal 3000 Franken.
-- c. \* …
-
-Die Höhe der Grundentschädigung wird im Wahlakt festgelegt.
-
-<sup>2</sup> Den Mitgliedern des Spitalrates werden zusätzlich ausgerichtet: \*
-
-- a. \* ein Sitzungsgeld von 600 Franken für Sitzungen des Spitalrates;
-- b. \* eine Entschädigung von 100 bis 200 Franken pro Stunde für Sitzungen der Ausschüsse oder für Zusatzleistungen;
-- c. \* eine Entschädigung der Spesen nach Aufwand oder maximal 150 Franken als Pauschale pro Tag.
+###### § 15 \* …
 
 ## 3.2 Investitionsplanung
 
@@ -175,11 +155,17 @@ G 2011 340
 |---|---|---|---|---|
 | Erlass | 22.11.2011 | 01.01.2012 | Erstfassung | G 2011 340 |
 | Ingress | 09.01.2018 | 01.01.2018 | geändert | G 2018-007 |
+| § 1 Abs. 1 | 05.07.2022 | 01.07.2022 | geändert | G 2022-039 |
+| § 1 Abs. 2 | 05.07.2022 | 01.07.2022 | eingefügt | G 2022-039 |
 | Titel 2.3 | 09.01.2018 | 01.01.2018 | eingefügt | G 2018-007 |
 | § 12a | 09.01.2018 | 01.01.2018 | eingefügt | G 2018-007 |
 | § 12a Abs. 2 | 06.11.2018 | 01.01.2019 | geändert | G 2018-065 |
 | Titel 3.1 | 15.06.2021 | 01.07.2021 | geändert | G 2021-041 |
+| Titel 3.1 | 05.07.2022 | 01.07.2022 | aufgehoben | G 2022-039 |
+| § 13 | 05.07.2022 | 01.07.2022 | aufgehoben | G 2022-039 |
 | § 13 Abs. 1 | 15.06.2021 | 01.07.2021 | geändert | G 2021-041 |
+| § 14 | 05.07.2022 | 01.07.2022 | aufgehoben | G 2022-039 |
+| § 15 | 05.07.2022 | 01.07.2022 | aufgehoben | G 2022-039 |
 | § 15 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | G 2015 371 |
 | § 15 Abs. 1, a. | 15.12.2015 | 01.01.2016 | eingefügt | G 2015 371 |
 | § 15 Abs. 1, b. | 15.12.2015 | 01.01.2016 | eingefügt | G 2015 371 |
@@ -212,6 +198,12 @@ G 2011 340
 | 15.06.2021 | 01.07.2021 | § 13 Abs. 1 | geändert | G 2021-041 |
 | 15.06.2021 | 01.07.2021 | § 15 Abs. 1, b. | geändert | G 2021-041 |
 | 15.06.2021 | 01.07.2021 | § 15 Abs. 1, c. | aufgehoben | G 2021-041 |
+| 05.07.2022 | 01.07.2022 | § 1 Abs. 1 | geändert | G 2022-039 |
+| 05.07.2022 | 01.07.2022 | § 1 Abs. 2 | eingefügt | G 2022-039 |
+| 05.07.2022 | 01.07.2022 | Titel 3.1 | aufgehoben | G 2022-039 |
+| 05.07.2022 | 01.07.2022 | § 13 | aufgehoben | G 2022-039 |
+| 05.07.2022 | 01.07.2022 | § 14 | aufgehoben | G 2022-039 |
+| 05.07.2022 | 01.07.2022 | § 15 | aufgehoben | G 2022-039 |
 
 [^1]: SRL Nr. 800a
 [^2]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 1, 6 und 12 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
