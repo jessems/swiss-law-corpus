@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII E/1/1"
 title: "Energiegesetz"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/194172/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219412/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6761"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VII E/1/1
 Energiegesetz *
 (EnG)
-Vom 7. Mai 2000 (Stand 1. Juli 2016)
+Vom 7. Mai 2000 (Stand 1. Juli 2022)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -572,16 +572,22 @@ Finanzierung
 Der Energiefonds wird als Spezialfinanzierung gemäss der Gesetzgebung
 über den Finanzhaushalt 1) geführt.
 2
-Der Energiefonds wird mit einer Entnahme aus den Steuerreserven von
-9 Millionen Franken dotiert.
+Der Energiefonds wird 2023 mit 12 Millionen Franken und in den Jahren
+2024–2035 jährlich mit 1 Million Franken dotiert. *
+2a
+Der Regierungsrat kann Ertragsüberschüsse in der Jahresrechnung für die
+Einlage in den Energiefonds verwenden. Wird durch solche Einlagen das
+Gesamttotal von 24 Millionen Franken früher erreicht, entfällt die jährliche
+Einlage. *
 3
-Der Landrat dotiert den Fonds jährlich mit einem Beitrag.
+…… *
 4
 Sämtliche in diesem Zusammenhang stehenden Einnahmen und Ausgaben
 werden über die Erfolgsrechnung abgewickelt. Der Energiefonds gleicht den
 Nettoaufwand aus.
 5
-Das Kapital des Fonds wird gemäss den Vorgaben der Verordnung zum Finanzhaushaltgesetz2) verzinst.
+Das Kapital des Fonds wird gemäss den Vorgaben der Verordnung zum
+Finanzhaushaltgesetz2) verzinst.
 1
 
 Art. 37
@@ -1107,6 +1113,36 @@ eingefügt
 
 SBE 2016 13
 
+01.05.2022
+
+01.07.2022
+
+Art. 36 Abs. 2
+
+geändert
+
+SBE 2022 33
+
+01.05.2022
+
+01.07.2022
+
+Art. 36 Abs. 2a
+
+eingefügt
+
+SBE 2022 33
+
+01.05.2022
+
+01.07.2022
+
+Art. 36 Abs. 3
+
+aufgehoben
+
+SBE 2022 33
+
 18
 
 VII E/1/1
@@ -1191,6 +1227,36 @@ Art. 7 Abs. 4a
 eingefügt
 
 SBE 2016 13
+
+Art. 36 Abs. 2
+
+01.05.2022
+
+01.07.2022
+
+geändert
+
+SBE 2022 33
+
+Art. 36 Abs. 2a
+
+01.05.2022
+
+01.07.2022
+
+eingefügt
+
+SBE 2022 33
+
+Art. 36 Abs. 3
+
+01.05.2022
+
+01.07.2022
+
+aufgehoben
+
+SBE 2022 33
 
 Art. 56
 
