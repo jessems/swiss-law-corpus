@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.11"
 title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/6114/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/7514/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement zum Gesetz über die obligatorische Schule
 
 (SchR)
 
-vom 19.04.2016 (Fassung in Kraft getreten am 01.01.2020)
+vom 19.04.2016 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>1</sup> Wechselt eine Schülerin oder ein Schüler den Wohnsitz oder ständigen Aufenthaltsort, so benachrichtigen die Eltern unverzüglich die Gemeinde des neuen Wohnsitzes oder des neuen ständigen Aufenthaltsortes.
 
-<sup>2</sup> Wollen die Eltern ihr Kind in eine Privatschule einschulen oder es zuhause unterrichten oder aber einen privaten Unterricht beenden, so setzen sie unverzüglich die Gemeinde des Wohnsitzes oder des ständigen Aufenthaltsortes ihres Kindes davon in Kenntnis. Sie legen der Gemeinde jedes Jahr eine Bestätigung der Privatschule oder die Bewilligung der Direktion für Erziehung, Kultur und Sport (die Direktion) für den Unterricht zuhause vor.
+<sup>2</sup> Wollen die Eltern ihr Kind in eine Privatschule einschulen oder es zuhause unterrichten oder aber einen privaten Unterricht beenden, so setzen sie unverzüglich die Gemeinde des Wohnsitzes oder des ständigen Aufenthaltsortes ihres Kindes davon in Kenntnis. Sie legen der Gemeinde jedes Jahr eine Bestätigung der Privatschule oder die Bewilligung der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) für den Unterricht zuhause vor.
 
 <sup>3</sup> Die Gemeinden informieren die betreffenden Schulen über den Zu- oder Wegzug von Schülerinnen und Schülern.
 
@@ -1023,9 +1023,9 @@ beschliesst:
 
 <sup>2</sup> Diese Massnahme kann in der Regel während der obligatorischen Schulzeit nur einmal bewilligt werden.
 
-###### Art. 93 Zum Förderprogramm «Sport-Kunst-Ausbildung» zugelassene Schülerinnen und Schüler Stundenplananpassungen und -erleichterungen
+###### Art. 93 Zum Förderprogramm «Sport-Kunst-Ausbildung» zugelassene Schülerinnen und Schüler – Stundenplananpassungen und -erleichterungen
 
-<sup>1</sup> Der Schülerin oder dem Schüler, die oder der gemäss der Sportgesetzgebung ins Förderprogramm «Sport-Kunst-Ausbildung» aufgenommenen wird, kann eine Anpassung des wöchentlichen Stundenplans oder eine Dispensation gewährt werden.
+<sup>1</sup> Der Schülerin oder dem Schüler, die oder der gemäss der Gesetzgebung über den Sport und die kulturellen Angelegenheiten ins Förderprogramm «Sport-Kunst-Ausbildung» aufgenommenen wurde, wird eine Anpassung des wöchentlichen Stundenplans oder eine Dispensation gewährt. Die Schulleitung informiert das Amt für Sport.
 
 <sup>2</sup> Nach den Vorgaben des Förderprogramms «Sport-Kunst-Ausbildung» kann die Schülerin oder der Schüler vollständig oder teilweise von bestimmten Fächern, für eine befristete Dauer oder ein Schuljahr, dispensiert werden. Ebenso können ihr oder ihm Sonderurlaube für die Vorbereitung von wichtigen sportlichen oder kulturellen Anlässen und die Teilnahme daran bewilligt werden.
 
@@ -1033,7 +1033,7 @@ beschliesst:
 
 <sup>4</sup> Die Eltern verpflichten sich, dass ihr Kind die von der Schulleitung festgelegten Regeln einhält, und melden ihr alle Umstände, die zu Schwierigkeiten führen könnten.
 
-<sup>5</sup> Falls die Schülerin oder der Schüler ungenügende Schulleistungen erbringt oder ein unbefriedigendes Verhalten zeigt, informiert die Schulleitung die Eltern. Hat diese Ermahnung keinerlei Wirkung, so kann die Schulleitung, nach Anhörung der betroffenen Personen, die Massnahmen vorübergehend oder endgültig aufheben.
+<sup>5</sup> Falls die Schülerin oder der Schüler ungenügende Schulleistungen erbringt oder ein unbefriedigendes Verhalten zeigt, informiert die Schulleitung die Eltern. Hat diese Ermahnung keinerlei Wirkung, so kann die Schulleitung, nach Anhörung der betroffenen Personen, die Massnahmen vorübergehend oder endgültig aufheben. Sie informiert das Amt für Sport.
 
 <sup>6</sup> Die Schülerin oder der Schüler nimmt soweit als möglich an den schulischen Aktivitäten nach Artikel 33 teil.
 
@@ -1657,12 +1657,17 @@ beschliesst:
 | 24.09.2019 | Art. 133 Abs. 5 | geändert | 01.01.2020 | 2019_075 |
 | 24.09.2019 | Art. 139 Abs. 1 | geändert | 01.08.2019 | 2019_075 |
 | 24.09.2019 | Art. 139 Abs. 1, a) | geändert | 01.08.2019 | 2019_075 |
+| 04.07.2022 | Art. 3 Abs. 2 | geändert | 01.07.2022 | 2022_087 |
+| 04.07.2022 | Art. 93 | Titel geändert | 01.07.2022 | 2022_087 |
+| 04.07.2022 | Art. 93 Abs. 1 | geändert | 01.07.2022 | 2022_087 |
+| 04.07.2022 | Art. 93 Abs. 5 | geändert | 01.07.2022 | 2022_087 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 19.04.2016 | 01.08.2016 | 2016_061 |
+| Art. 3 Abs. 2 | geändert | 04.07.2022 | 01.07.2022 | 2022_087 |
 | Art. 5 Abs. 2 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 6 | Titel geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 6 Abs. 1 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
@@ -1721,6 +1726,9 @@ beschliesst:
 | Art. 90 | Titel geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 90 Abs. 1 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 90 Abs. 2 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
+| Art. 93 | Titel geändert | 04.07.2022 | 01.07.2022 | 2022_087 |
+| Art. 93 Abs. 1 | geändert | 04.07.2022 | 01.07.2022 | 2022_087 |
+| Art. 93 Abs. 5 | geändert | 04.07.2022 | 01.07.2022 | 2022_087 |
 | Art. 97 Abs. 3 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 97 Abs. 4 | geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
 | Art. 98 | Titel geändert | 24.09.2019 | 01.08.2019 | 2019_075 |
