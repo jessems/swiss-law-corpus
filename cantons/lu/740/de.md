@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "740"
 title: "Gesetz über den Feuerschutz"
 lang: "de"
-version: "2019-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/740/versions/3413/show_as_json"
+version: "2022-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/740/versions/3918/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11350"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Feuerschutz
 
 (FSG)
 
-vom 05.11.1957 (Stand 01.07.2019)
+vom 05.11.1957 (Stand 01.07.2022)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -453,7 +453,9 @@ beschliesst:
 
 ###### § 95 Organisation
 
-<sup>1</sup> Die Gemeinde hat dafür zu sorgen, dass die Gebäude nach Möglichkeit entweder durch eine leistungsfähige Hydrantenanlage oder durch Motorspritzen mit den erforderlichen Wasserbezugsorten geschützt werden.
+<sup>1</sup> Die Gemeinde hat dafür zu sorgen, dass die Gebäude nach Möglichkeit mit leistungsfähigen Hydrantenanlagen oder anderen geeigneten Wasserbezugsorten geschützt werden. \*
+
+<sup>1a</sup> Sie kann diese Aufgabe selber erfüllen oder einem Wasserversorgungsträger übertragen. Für die Aufgabenübertragung gilt § 40 des Wassernutzungs- und Wasserversorgungsgesetzes[^8] sinngemäss. \*
 
 <sup>2</sup> Eigentümer von besonders feuergefährlichen Betrieben und von grösseren Bauten wie Fabriken, Hotels, Anstalten können durch die Gemeinde oder die Gebäudeversicherung verpflichtet werden, auf eigene Kosten für die zur ersten Bekämpfung eines Brandes nötigen Rettungs- und Löscheinrichtungen zu sorgen.
 
@@ -464,17 +466,31 @@ beschliesst:
 - a. dass sich die Hydranten und deren Zubehör in gutem, leistungsfähigem Zustand befinden;
 - b. dass die Löschreserve der Reservoire jederzeit zur Verfügung steht.
 
-###### § 97 Perimeter
+###### § 97 \* …
 
-<sup>1</sup> An die Kosten der Neuerstellung und Erweiterung von Hydrantenanlagen können von den Eigentümern der im Hydrantenbereich (100 m) liegenden Gebäude Beiträge verlangt werden.
+###### § 98 Andere Wasserbezugsorte \*
 
-###### § 98 Wasserbezugsorte
+<sup>1</sup> Wo die Erstellung von Hydrantenanlagen nicht zweckmässig ist, sind nach Möglichkeit geeignete andere Wasserbezugsorte anzulegen und zweckmässig zu unterhalten. \*
 
-<sup>1</sup> Eigentümer von Wasserbezugsorten wie Weiher, Brunnen, Wasserbehälter sind verpflichtet, diese im Übungs- und Brandfalle unentgeltlich zur Verfügung zu stellen. Im Brandfalle dürfen auch Jauchebehälter ohne Entschädigung benutzt werden.
+<sup>2</sup> Wasserbezugsorte zu Löschzwecken sind neben Hydrantenanlagen insbesondere Löschweiher, Löschwasserbehälter, fixe Stauvorrichtungen an Fliessgewässern und bauliche Massnahmen an natürlichen stehenden Gewässern. \*
 
-<sup>2</sup> In abgelegenen Gebieten und wo die Erstellung von Hydrantenanlagen nicht möglich ist, sind besondere Feuerweiher oder Stauvorrichtungen anzulegen und zweckentsprechend zu unterhalten.
+<sup>3</sup> Eigentümer von Wasserbezugsorten sind verpflichtet, diese im Übungs- und Brandfall unentgeltlich zur Verfügung zu stellen. Im Brandfall dürfen zusätzlich auch Wasserbehälter wie Retentionsbecken und Schwimmbecken ohne Entschädigung benutzt werden. \*
 
-<sup>3</sup> Die Feuerwehr hat das Zugangsrecht zu den Übungs- und Brandplätzen sowie zu den Wasserbezugsorten.
+<sup>4</sup> Der Feuerwehr ist jederzeit der freie Zugang zu den Übungs- und Brandplätzen sowie zu den Wasserbezugsorten zu gewähren. \*
+
+###### § 98a \* Beiträge von Gebäudeeigentümern
+
+<sup>1</sup> An die Kosten der Neuerstellung und Erweiterung sowie an den betrieblichen Unterhalt von Hydrantenanlagen und anderen Wasserbezugsorten können von den Eigentümern der im Schutzbereich (Radius von 400 m) liegenden Gebäude Beiträge verlangt werden. Der Schutzbereich kann sich auch über mehrere Gemeinden hinweg erstrecken.
+
+<sup>2</sup> Der von den Eigentümern zu tragende Kostenanteil wird nach Massgabe der einzelnen Gebäudeversicherungswerte aufgeteilt, wobei nur die Gebäude berücksichtigt werden, die durch den entsprechenden Wasserbezugsort zweckmässig mit Löschwasser versorgt werden können.
+
+<sup>3</sup> Der Beitrag des einzelnen Eigentümers beträgt höchstens ein Prozent des Gebäudeversicherungswertes.
+
+###### § 98b \* Rechtsmittel
+
+<sup>1</sup> Gegen die Verfügung von Beiträgen nach § 98a dieses Gesetzes kann der Beitragspflichtige innert 30 Tagen seit Zustellung beim Gemeinderat Einsprache erheben.
+
+<sup>2</sup> Gegen den Einspracheentscheid des Gemeinderates ist innert 30 Tagen seit Zustellung des Entscheids die Verwaltungsgerichtsbeschwerde an das Kantonsgericht zulässig. Dem Kantonsgericht steht auch die Ermessenskontrolle zu.
 
 ###### § 99 Feuerwehrlokale
 
@@ -557,7 +573,7 @@ beschliesst:
 
 <sup>2</sup> Ist die Person mit dem vorgenommenen Abzug der Ersatzabgabe an der Quelle nicht einverstanden, kann sie unter Verwirkungsfolge bis Ende März des folgenden Kalenderjahres bei der Gemeinde eine ordentliche Veranlagung der Ersatzabgabe verlangen. Hat die Gemeinde Kenntnis von einer fehlenden Abgabepflicht, erstattet sie die an der Quelle erhobene Ersatzabgabe im folgenden Kalenderjahr von Amtes wegen zurück.
 
-<sup>3</sup> Im Übrigen gelten die Bestimmungen des Steuergesetzes[^8] sinngemäss.
+<sup>3</sup> Im Übrigen gelten die Bestimmungen des Steuergesetzes[^9] sinngemäss.
 
 ###### § 106 \* Befreiung von der Ersatzabgabe
 
@@ -567,7 +583,7 @@ beschliesst:
 
 <sup>3</sup> Die Befreiung von der Ersatzabgabe erfolgt auf Gesuch hin. Das Gesuch um Befreiung von der Ersatzabgabe ist schriftlich und begründet bei der Veranlagungsbehörde einzureichen. Allfällige Beweismittel sind dem Gesuch beizulegen.
 
-<sup>4</sup> Zu befreiende Personen haben auf Verlangen der Veranlagungsbehörde alle Stellen und Personen, namentlich die IV-Stelle Luzern und die im Kanton Luzern ansässigen Träger der obligatorischen Unfallversicherung nach dem Bundesgesetz über die Unfallversicherung vom 20. März 1981[^9], im Einzelfall schriftlich zu denjenigen Auskünften zu ermächtigen, welche für die Abklärung der Befreiung von der Ersatzabgabe erforderlich sind.
+<sup>4</sup> Zu befreiende Personen haben auf Verlangen der Veranlagungsbehörde alle Stellen und Personen, namentlich die IV-Stelle Luzern und die im Kanton Luzern ansässigen Träger der obligatorischen Unfallversicherung nach dem Bundesgesetz über die Unfallversicherung vom 20. März 1981[^10], im Einzelfall schriftlich zu denjenigen Auskünften zu ermächtigen, welche für die Abklärung der Befreiung von der Ersatzabgabe erforderlich sind.
 
 <sup>5</sup> Werden die erforderlichen Beweismittel nach Absatz 3 nicht eingereicht oder die erforderlichen Ermächtigungen nach Absatz 4 nicht erteilt, ist der Anspruch auf Befreiung von der Ersatzabgabe verwirkt. Die Veranlagungsbehörde hat auf die eintretende Verwirkung des Anspruchs hinzuweisen.
 
@@ -575,7 +591,7 @@ beschliesst:
 
 <sup>1</sup> Gegen die Veranlagung der Ersatzabgabe kann der Ersatzpflichtige innert 30 Tagen seit Zustellung der Veranlagungsverfügung beim Gemeinderat Einsprache erheben. \*
 
-<sup>2</sup> Gegen den Einspracheentscheid des Gemeinderates ist innert 30 Tagen seit Zustellung des Entscheids die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht[^10] steht auch die Ermessenskontrolle zu. \*
+<sup>2</sup> Gegen den Einspracheentscheid des Gemeinderates ist innert 30 Tagen seit Zustellung des Entscheids die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht[^11] steht auch die Ermessenskontrolle zu. \*
 
 ###### § 108 \* Besoldung
 
@@ -675,17 +691,17 @@ beschliesst:
 
 ###### § 127 Vollstreckbarkeit
 
-<sup>1</sup> Die auf Grund dieses Gesetzes über Bussen, Kosten, Gebühren und andere Geldleistungen getroffenen rechtskräftigen Verfügungen und Entscheide stehen vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs[^11] gleich.
+<sup>1</sup> Die auf Grund dieses Gesetzes über Bussen, Kosten, Gebühren und andere Geldleistungen getroffenen rechtskräftigen Verfügungen und Entscheide stehen vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs[^12] gleich.
 
 # 12 Übergangs- und Schlussbestimmungen
 
 ###### § 128 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 1958 in Kraft.[^12]
+<sup>1</sup> Das Gesetz tritt am 1. Januar 1958 in Kraft.[^13]
 
 ###### § 129 Aufhebung von Gesetz und Erlassen
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz betreffend die Feuerpolizei vom 4. Dezember 1903[^13] sowie die §§ 8, 13 und 18–41 des Baugesetzes des Kantons Luzern vom 25. Mai 1931[^14] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz betreffend die Feuerpolizei vom 4. Dezember 1903[^14] sowie die §§ 8, 13 und 18–41 des Baugesetzes des Kantons Luzern vom 25. Mai 1931[^15] aufgehoben.
 
 ###### § 130 Vollzug
 
@@ -839,6 +855,16 @@ G XV 328
 | § 94a | 20.10.1992 | 01.01.1993 | eingefügt | G 1993 8 |
 | § 94a Abs. 3 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 94a Abs. 4 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 95 Abs. 1 | 25.10.2021 | 01.07.2022 | geändert | G 2022-005 |
+| § 95 Abs. 1a | 25.10.2021 | 01.07.2022 | eingefügt | G 2022-005 |
+| § 97 | 25.10.2021 | 01.07.2022 | aufgehoben | G 2022-005 |
+| § 98 | 25.10.2021 | 01.07.2022 | Titel geändert | G 2022-005 |
+| § 98 Abs. 1 | 25.10.2021 | 01.07.2022 | geändert | G 2022-005 |
+| § 98 Abs. 2 | 25.10.2021 | 01.07.2022 | geändert | G 2022-005 |
+| § 98 Abs. 3 | 25.10.2021 | 01.07.2022 | geändert | G 2022-005 |
+| § 98 Abs. 4 | 25.10.2021 | 01.07.2022 | eingefügt | G 2022-005 |
+| § 98a | 25.10.2021 | 01.07.2022 | eingefügt | G 2022-005 |
+| § 98b | 25.10.2021 | 01.07.2022 | eingefügt | G 2022-005 |
 | § 100 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
 | § 101 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 und G 1993 145 |
 | § 101a | 20.10.1992 | 01.01.1993 | eingefügt | G 1993 8 und G 1993 145 |
@@ -1062,6 +1088,16 @@ G XV 328
 | 10.09.2018 | 01.01.2019 | § 105a | eingefügt | G 2018-062 |
 | 10.09.2018 | 01.01.2019 | § 106 Abs. 1 | geändert | G 2018-062 |
 | 10.09.2018 | 01.07.2019 | § 124 Abs. 1 | geändert | G 2018-061 |
+| 25.10.2021 | 01.07.2022 | § 95 Abs. 1 | geändert | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 95 Abs. 1a | eingefügt | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 97 | aufgehoben | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 98 | Titel geändert | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 98 Abs. 1 | geändert | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 98 Abs. 2 | geändert | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 98 Abs. 3 | geändert | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 98 Abs. 4 | eingefügt | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 98a | eingefügt | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 98b | eingefügt | G 2022-005 |
 
 [^1]: GR 1956 102
 [^2]: vgl. http://bsvonline.vkf.ch
@@ -1070,10 +1106,11 @@ G XV 328
 [^5]: Gemäss § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977, wurde der Ausdruck «Aufsichtskommission der Brandversicherungsanstalt» durch «Verwaltungskommission der Gebäudeversicherung» ersetzt.
 [^6]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
 [^7]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^8]: SRL Nr. 620
-[^9]: SR 832.20
-[^10]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^11]: SR 281.1
-[^12]: Das Gesetz über den Feuerschutz wurde am 9. November 1957 (K 1957 1225) veröffentlicht. Die Referendumsfrist lief am 19. Dezember 1957 unbenützt ab (K 1957 1422).
-[^13]: G VIII 380
-[^14]: G XI 296
+[^8]: SRL Nr. 770
+[^9]: SRL Nr. 620
+[^10]: SR 832.20
+[^11]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+[^12]: SR 281.1
+[^13]: Das Gesetz über den Feuerschutz wurde am 9. November 1957 (K 1957 1225) veröffentlicht. Die Referendumsfrist lief am 19. Dezember 1957 unbenützt ab (K 1957 1422).
+[^14]: G VIII 380
+[^15]: G XI 296
