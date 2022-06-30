@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "419.311"
 title: "Reglement über den Kathriner-Egger-Fonds"
 lang: "de"
-version: "2022-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/419.311/versions/1564/show_as_json"
+version: "2022-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/419.311/versions/1590/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13630"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über den Kathriner-Egger-Fonds
 
-vom 06.02.2007 (Stand 01.01.2022)
+vom 06.02.2007 (Stand 01.07.2022)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>1</sup> Für eine Periode von fünf Jahren dürfen dem Fonds höchstens Fr. 150 000.– entnommen werden. Pro Jahr können somit durchschnittlich Fr. 30 000.– an Beiträgen ausgeschüttet werden. \*
 
-<sup>2</sup> Die in einem Kalenderjahr anfallenden Zinsen werden dem Fondsvermögen zugeschlagen.
+<sup>2</sup> Die in einem Kalenderjahr anfallenden Zinsen werden dem Fondsvermögen zugeschlagen. Negativzinsen werden nicht dem Fondsvermögen belastet. \*
 
 <sup>3</sup> Über die Mittelverwendung für die nächste Fünfjahres-Periode wird im letzten Jahr der laufenden Periode entschieden. \*
 
@@ -92,7 +92,8 @@ geändert durch
 
 - Nachtrag vom 29. November 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 71),
 - Nachtrag vom 13. Dezember 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 87),
-- Nachtrag vom 21. Dezember 2021, in Kraft seit 1. Januar 2022 (OGS 2021, 58)
+- Nachtrag vom 21. Dezember 2021, in Kraft seit 1. Januar 2022 (OGS 2021, 58),
+- Nachtrag vom 13. Juni 2022, in Kraft seit 1. Juli 2022 (OGS 2022, 19)
 
 OGS 2007, 7
 
@@ -120,6 +121,7 @@ OGS 2007, 7
 | 21.12.2021 | 01.01.2022 | Art. 6 Abs. 2, a. | geändert | OGS 2021, 58 |
 | 21.12.2021 | 01.01.2022 | Art. 6 Abs. 2, b. | geändert | OGS 2021, 58 |
 | 21.12.2021 | 01.01.2022 | Art. 7 Abs. 2 | geändert | OGS 2021, 58 |
+| 13.06.2022 | 01.07.2022 | Art. 4 Abs. 2 | geändert | OGS 2022, 19 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -132,6 +134,7 @@ OGS 2007, 7
 | Art. 4 Abs. 1 | 29.11.2011 | 01.01.2012 | geändert | OGS 2011, 71 |
 | Art. 4 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | OGS 2016, 87 |
 | Art. 4 Abs. 1 | 21.12.2021 | 01.01.2022 | geändert | OGS 2021, 58 |
+| Art. 4 Abs. 2 | 13.06.2022 | 01.07.2022 | geändert | OGS 2022, 19 |
 | Art. 4 Abs. 3 | 29.11.2011 | 01.01.2012 | geändert | OGS 2011, 71 |
 | Art. 4 Abs. 3 | 13.12.2016 | 01.01.2017 | geändert | OGS 2016, 87 |
 | Art. 4 Abs. 3 | 21.12.2021 | 01.01.2022 | geändert | OGS 2021, 58 |
