@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/741"
 title: "Verordnung vom 23. November 2016 zum Hochschulförderungs- und -koordinationsgesetz (V-HFKG)"
 short: "V-HFKG"
 lang: "de"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20200401/de/xml/fedlex-data-admin-ch-eli-cc-2016-741-20200401-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2016-741-20220701-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>zum Hochschulförderungs- und -koordinationsgesetz
 
 (V-HFKG)
 
-vom 23. November 2016 (Stand am 1. April 2020)
+vom 23. November 2016 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -213,7 +213,7 @@ Sie werden in drei Tranchen ausgerichtet:
 - b. 40 Prozent Mitte des Jahres, errechnet auf der Basis der Grundbeiträge des Vorjahres;
 - c. der Restbetrag nach Eintritt der Rechtskraft der Verfügung über die Verteilung der Grundbeiträge, errechnet auf der Basis der Grundbeiträge des laufenden Jahres.
 
-<sup>3</sup> Werden keine Grundbeiträge mehr gewährt und ist einem Kanton ein Beitrag nach Artikel 14 des Universitätsförderungsgesetzes vom 8. Oktober 1999[^5] und den zugehörigen Ausführungsvorschriften entgangen, so wird ihm ein letzter Beitrag nach den genannten Vorschriften teuerungsbereinigt ausgerichtet.
+<sup>3</sup> …[^5]
 
 ## 4. Abschnitt:[^6] Anpassung der Grundbeiträge bei einer Abweichung von den Teuerungsprognosen
 
@@ -775,7 +775,7 @@ Die Kohäsionsbeiträge betragen von den Mitteln, die für die Ausrichtung der G
 [^2]: Ausdruck gemäss Anhang Ziff. 3 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
 [^3]: Ausdruck gemäss Anhang Ziff. 3 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^4]: SR 414.205.5
-[^5]: [AS 2000 948]
+[^5]: Aufgehoben durch Ziff. I der V vom 3. Juni 2022, mit Wirkung seit 1. Juli 2022 (AS 2022 340).
 [^6]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4913).
 [^7]: Der aktuelle Baupreisindex einschliesslich Mehrwertsteuer kann eingesehen werden beim Bundesamt für Statistik unter www.bfs.admin.ch > Statistiken finden > 05 Preise > Baupreise > Baupreisindex.
 [^8]: Der aktuelle Referenzzinssatz kann eingesehen werden unter www.bwo.admin.ch > Mietrecht > Referenzzinssatz.
@@ -788,7 +788,7 @@ Die Kohäsionsbeiträge betragen von den Mitteln, die für die Ausrichtung der G
 [^15]: SR 412.109.3
 [^16]: [AS 2014 4137]
 [^17]: Die Änd. kann unter AS 2016 4569 konsultiert werden.
-[^18]: AS 2000 948, 2003 187, 2004 2013, 2007 5779, 2008 307 3437, 2011 5871, 2012 3655
-[^19]: AS 1996 2588, 2002 953, 2005 4635, 2006 2197, 2012 3655
-[^20]: AS 1996 2588, 2002 953, 2005 4635, 2006 2197, 2012 3655
+[^18]: AS 2000 948; 2003 187; 2004 2013; 2007 5779; 2008 307, 3437; 2011 5871; 2012 3655
+[^19]: AS 1996 2588; 2002 953; 2005 4635; 2006 2197; 2012 3655
+[^20]: AS 1996 2588; 2002 953; 2005 4635; 2006 2197; 2012 3655
 [^21]: Eingefügt durch Ziff. I der V vom 26. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 711).
