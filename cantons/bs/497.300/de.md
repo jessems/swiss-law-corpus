@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "497.300"
 title: "Denkmalverzeichnis"
 lang: "de"
-version: "2022-06-30"
-source: "https://www.lexfind.ch/tolv/221319/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/222657/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3216"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Denkmalverzeichnis
 497.300
 
 Denkmalverzeichnis
-Vom 23. Juni 1981 (Stand 30. Juni 2022)
+Vom 23. Juni 1981 (Stand 1. Juli 2022)
 Der Regierungsrat des Kantons Basel-Stadt,
 Der Regierungsrat veröffentlicht, gestützt auf die §§ 14 und 15 des Denkmalschutzgesetzes vom
 20. März 1980 1), erlässt folgendes Denkmalverzeichnis: 2)
@@ -1655,22 +1655,21 @@ Baselstrasse 34
 Baselstrasse 61, 65
 Bettingerstrasse 97 9)
 Bettingerstrasse 121
-Dinkelbergstrasse 20 10)
-Erlensträsschen 9 11)
-Grendelgasse 77 12)
-Hackbergstrasse 29 13)
+Burgstrasse 165 10)
+Dinkelbergstrasse 20 11)
+Erlensträsschen 9 12)
+Grendelgasse 77 13)
+Hackbergstrasse 29 14)
 Hellring 3 - 9 (vormals: Bettingerstrasse 127, 129)
-Inzlingerstrasse 301 14)
-Kirchplatz 5, 7 / Kirchstrasse 20 15)
+Inzlingerstrasse 301 15)
+Kirchplatz 5, 7 / Kirchstrasse 20 16)
 Kirchstrasse 1
 Kirchstrasse 8
 Kirchstrasse 13
-Kirchstrasse 20 / Kirchplatz 5, 7 16)
-Mohrhaldenstrasse 133 17)
-Mooshaldeweg 5 18)
-Oberdorfstrasse 4 19)
-Oberdorfstrasse 10
-Oberdorfstrasse 20, 22
+Kirchstrasse 20 / Kirchplatz 5, 7 17)
+Mohrhaldenstrasse 133 18)
+Mooshaldeweg 5 19)
+Oberdorfstrasse 4 20)
 
 Cagliostro-Pavillon des Glöcklihofs
 Bäumlihof oder Klein-Riehen
@@ -1681,6 +1680,7 @@ Wettsteinhaus (Spielzeug- und Dorfmuseum)
 De Barysches Landgut
 Haus «Zum Tschäck»
 Wenkenhof
+
 Meierhof
 Mattenhof
 Kleiner Wenkenhof
@@ -1690,102 +1690,87 @@ Klösterli
 Landvogtei
 Meierhof
 
-Diakonissenanstalt, Stamm- und Mutterhaus
-
 1)
 
 Doppeladressen sind unter beiden Strassennamen aufgeführt.
 Kirchen: Bezüglich der Subventionierung der Kirchengebäude als geschichtliche Kunstdenkmäler gemäss Kirchengesetz siehe Kirchenverordnung
-vom 13. 12. 1994 (SG 190.110).
-3)
-RRB vom 5. 3. 1996 (wirksam seit 10. 3. 1996).
-4)
-Infolge Umnummerierung gilt heute anstelle der Adresse Äussere Baselstrasse 1 die Adresse Äussere Baselstrasse 13.
-5)
-Hauptgebäude aufgenommen durch RRB vom 11. 10. 1983 (wirksam seit 19. 10. 1983).
-6)
-Schutzumfang gemäss Vertrag vom 13. 9. 2021 (einsehbar bei der Kantonalen Denkmalpflege).
-7)
-RRB vom 30. 11 2021 (rechtskräftig seit 14. 12. 2021).
-8) RRB vom 22. 2. 2011 (wirksam seit 27. 2. 2011).
-9)
-RRB vom 3. 12. 1991 (wirksam seit 19. 12. 1991).
-10)
-RRB vom 12. 6. 2007 (wirksam seit 21. 6. 2007).
-11)
-Infolge Umnummerierung gelten heute anstelle der Adresse Erlensträsschen 9 die Adressen Kirchstrasse 20/Kirchplatz 5, 7.
-12)
-RRB vom 16. 2. 1993 (wirksam seit 21. 2. 1993).
-13)
-RRB vom 21. 12. 1993 (wirksam seit 30. 12. 1993).
-14) Gestützt auf § 41 der Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch sind die beiden zum Baudenkmal gehörenden
+vom 13.12.1994 (SG 190.110).
+3) RRB vom 5. 3.1996 (wirksam seit 10. 3.1996).
+4) Infolge Umnummerierung gilt heute anstelle der Adresse Äussere Baselstrasse 1 die Adresse Äussere Baselstrasse 13.
+5) Hauptgebäude aufgenommen durch RRB vom 11.10.1983 (wirksam seit 19.10.1983).
+6) Schutzumfang gemäss Vertrag vom 13. 9.2021 (einsehbar bei der Kantonalen Denkmalpflege).
+7) RRB vom 30.11. 2021 (rechtskräftig seit 14.12.2021).
+8) RRB vom 22. 2.2011 (wirksam seit 27. 2.2011).
+9) RRB vom 3.12.1991 (wirksam seit 19.12.1991).
+10) RRB vom 12. 1.2021 (KB 16. 1.2021); Schutzumfang gemäss Vertrag vom 22. 1.2020 (einsehbar bei der Kantonalen Denkmalpflege).
+11) RRB vom 12. 6.2007 (wirksam seit 21. 6.2007).
+12) Infolge Umnummerierung gelten heute anstelle der Adresse Erlensträsschen 9 die Adressen Kirchstrasse 20/Kirchplatz 5, 7.
+13) RRB vom 16. 2.1993 (wirksam seit 21. 2.1993).
+14) RRB vom 21.12.1993 (wirksam seit 30.12.1993).
+15) Gestützt auf § 41 der Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch sind die beiden zum Baudenkmal gehörenden
 Linden ausdrücklich geschützt. Diese sind zu erhalten und vor jeder Beschädigung zu schützen. Allfällige Massnahmen, welche den Bestand, die
 Gesundheit oder das Wachstum der beiden geschützten Bäume beeinträchtigen können, unterliegen der Bewilligung des Regierungsrates (Fussnote
 ist Bestandteil des Erlasses).
-15)
-Infolge Umnummerierung gelten heute anstelle der Adresse Erlensträsschen 9 die Adressen Kirchstrasse 20/Kirchplatz 5, 7.
-16)
-Infolge Umnummerierung gelten heute anstelle der Adresse Erlensträsschen 9 die Adressen Kirchstrasse 20/Kirchplatz 5, 7.
-17) RRB vom 15. 10. 2019 (in Kraft seit 24.10.2019).
-18)
-RRB vom 12. 6. 2007 (wirksam seit 21. 6. 2007).
-19)
-RRB vom 23. 8. 1983 (wirksam seit 28. 8. 1983).
+16) Infolge Umnummerierung gelten heute anstelle der Adresse Erlensträsschen 9 die Adressen Kirchstrasse 20/Kirchplatz 5, 7.
+17) Infolge Umnummerierung gelten heute anstelle der Adresse Erlensträsschen 9 die Adressen Kirchstrasse 20/Kirchplatz 5, 7.
+18) RRB vom 15.10.2019 (in Kraft seit 24.10.2019).
+19) RRB vom 12. 6.2007 (wirksam seit 21. 6.2007).
+20) RRB vom 23. 8.1983 (wirksam seit 28. 8.1983).
 2)
 
 1
 
 Denkmalverzeichnis: Riehen
+Oberdorfstrasse 10
+Oberdorfstrasse 20, 22
+(heute auch: Schützengasse 51)
+Obere Wenkenhofstrasse 29 21)
+Rössligasse 7 22)
+Rössligasse 19 23)
+Rössligasse 20 24)
+Rössligasse 67
+Sandreuterweg 44 25)
+Schlipfweg 22 26)
+Schlossgasse 2327)
+Schnitterweg 40 28)
+Schützengasse 51 (vormals:
+Oberdorfstrasse 20, 22)
+Vierjuchartenweg 24 29)
+Waltersgrabenweg 21 30)
+Wenkenstrasse 39 31)
+Wenkenstrasse 81 32)
 
 Anhang 2
 
 497.300
 
-(heute auch: Schützengasse 51)
-Obere Wenkenhofstrasse 29 20)
-Rössligasse 7 21)
-Rössligasse 19 22)
-Rössligasse 20 23)
-Rössligasse 67
-Sandreuterweg 44 24)
-Schlipfweg 22 25)
-Schnitterweg 40 26)
-Schützengasse 51 (vormals:
-Oberdorfstrasse 20, 22)
-Vierjuchartenweg 24 27)
-Waltersgrabenweg 21 28)
-Wenkenstrasse 39 29)
-Wenkenstrasse 81 30)
+Diakonissenanstalt, Stamm- und Mutterhaus
 
 (Vorder-, Hinter-, Seitenfassaden, Dach)
-Le Grandsches Landgut
+Le Grand’sches Landgut
 (einschliesslich der in Naturstein ausgeführten Gartenstützmauern, Gartentreppen und Gartenwege)
+
 Diakonissenanstalt, Stamm- und Mutterhaus
 
 Mohrhalde
 
-20)
-
-RRB vom 28. 11. 1989 (wirksam seit 3. 12. 1989).
-RRB vom 18. 10 2005 (wirksam seit 27. 10. 2005).
-22)
-RRB vom 20. 3. 1990 (wirksam seit 25. 3. 1990).
-23)
-RRB vom 21. 10. 1986 (wirksam seit 26. 10. 1986).
-24) RRB vom 12. 7. 2005. Mit Appellationsgerichtsurteil vom 13. 6. 2006 wurde die Fussnote («Schutz des Äusseren und des Inneren mit der Massgabe,
-dass die Liegenschaft aus Sicht des Denkmalschutzes gemäss Baugesuch Nr. 9006629 vom 2. Juli 2004 des Bauinspektorats des Kantons BaselStadt erweitert werden darf») aufgehoben.
-25)
-RRB vom 8. 1. 2002 (wirksam seit 24. 1. 2002).
-26)
-RRB vom 12. 6. 2007 (wirksam seit 21. 6. 2007).
-27)
-RRB vom 20. 1. 2009 (wirksam seit 29. 1. 2009).
-28) RRB vom 12. 6. 2007 (wirksam seit 21. 6. 2007).
-29)
-RRB vom 11. 9. 1984 (rechtskräftig mit Appellationsgerichtsurteil vom 31. 5. 1985).
-30)
-RRB vom 12. 6. 2007 (wirksam seit 21. 6. 2007).
 21)
+
+RRB vom 28.11.1989 (wirksam seit 3.12.1989).
+RRB vom 18.10.2005 (wirksam seit 27.10.2005).
+RRB vom 20. 3.1990 (wirksam seit 25. 3.1990).
+24) RRB vom 21.10.1986 (wirksam seit 26.10.1986).
+25) RRB vom 12. 7.2005. Mit Appellationsgerichtsurteil vom 13. 6.2006 wurde die Fussnote («Schutz des Äusseren und des Inneren mit der Massgabe,
+dass die Liegenschaft aus Sicht des Denkmalschutzes gemäss Baugesuch Nr. 9006629 vom 2. Juli 2004 des Bauinspektorats des Kantons BaselStadt erweitert werden darf.») aufgehoben.
+26) RRB vom 8. 1.2002 (wirksam seit 24. 1.2002).
+27) RRB vom 30. 3.2021 (KB 3. 4.2021); Schutzumfang gemäss Vertrag vom 29. 1.2021 (einsehbar bei der Kantonalen Denkmalpflege).
+28) RRB vom 12. 6.2007 (wirksam seit 21. 6.2007).
+29) RRB vom 20. 1.2009 (wirksam seit 29. 1.2009).
+30) RRB vom 12. 6.2007 (wirksam seit 21. 6.2007).
+31) RRB vom 11. 9.1984 (rechtskräftig mit Appellationsgerichtsurteil vom 31. 5.1985).
+32) RRB vom 12. 6.2007 (wirksam seit 21. 6.2007).
+22)
+23)
 
 2
 
