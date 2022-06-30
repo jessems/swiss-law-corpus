@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.11"
 title: "Kantonsratsreglement"
 lang: "de"
-version: "2020-05-01"
-source: "https://zh.odat.ch/cc/171.11-108.html"
+version: "2022-07-01"
+source: "https://zh.odat.ch/cc/171.11-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22463"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -75,7 +75,7 @@ Die konstituierende Sitzung hat folgenden Ablauf:
 
 ###### § 6 Information der Öffentlichkeit
 
-<sup>1</sup> Der Kantonsrat und seine Organe informieren die Öffentlichkeit mittels Medienkonferenzen und Mitteilungen auf der digitalen Plattform des Kantonsrates.
+<sup>1</sup> Der Kantonsrat und seine Organe informieren die Öffentlichkeit mittels Medienkonferenzen sowie Mitteilungen und übertragen die Kantonsratsdebatten in Bild und Ton. Sie nutzen dafür die digitalen Plattformen des Kantonsrates.[^3]
 
 <sup>2</sup> Die Einladungen zu den Kantonsratssitzungen werden zusätzlich im Amtsblatt des Kantons Zürich veröffentlicht.
 
@@ -109,7 +109,7 @@ Die konstituierende Sitzung hat folgenden Ablauf:
 
 <sup>1</sup> Wird ein Antrag auf Ausschluss der Öffentlichkeit gemäss § 7 Abs. 3 KRG gestellt, hat nur Zutritt zum Rathaus, wer eine Funktion im Ratsbetrieb innehat.
 
-<sup>2</sup> Im Zusammenhang mit Massnahmen betreffend die Zürcher Kantonalbank gemäss Art. 109 KV[^3] kann die Geschäftsleitung die Einladung und Beratung des Kantonsrates als geheim erklären.
+<sup>2</sup> Im Zusammenhang mit Massnahmen betreffend die Zürcher Kantonalbank gemäss Art. 109 KV[^4] kann die Geschäftsleitung die Einladung und Beratung des Kantonsrates als geheim erklären.
 
 # 2. Teil: Organe
 
@@ -134,7 +134,7 @@ Die Geschäftsleitung nimmt die Aufgaben gemäss Kantonsratsgesetz wahr und
 
 ###### § 13 Rechnungslegung
 
-Die Geschäftsleitung wendet bezüglich Rechnungslegung das Gesetz über Controlling und Rechnungslegung vom 9. Januar 2006[^4] und die entsprechenden Ausführungserlasse des Regierungsrates an.
+Die Geschäftsleitung wendet bezüglich Rechnungslegung das Gesetz über Controlling und Rechnungslegung vom 9. Januar 2006[^5] und die entsprechenden Ausführungserlasse des Regierungsrates an.
 
 ###### § 14 Unterzeichnung der Schriftstücke
 
@@ -281,7 +281,7 @@ Jede Aufsichtskommission zählt elf Mitglieder, einschliesslich der Kommissionsp
 - a. zur Festlegung des Budgets,
 - b. zur Bewilligung von Nachtragskreditbegehren,
 - c. zur Genehmigung der Jahresrechnung und der konsolidierten Rechnung,
-- d. zu Anträgen des Regierungsrates, die dem mittelfristigen Ausgleich der Rechnung im Sinne von Art. 56 Abs. 3 KV[^3] dienen,
+- d. zu Anträgen des Regierungsrates, die dem mittelfristigen Ausgleich der Rechnung im Sinne von Art. 56 Abs. 3 KV[^4] dienen,
 - e. zur Festsetzung des Steuerfusses,
 - f. zur Genehmigung des Tätigkeitsberichts der Finanzkontrolle,
 - g. zu Geschäften betreffend den Lotteriefonds.
@@ -304,7 +304,7 @@ Jede Aufsichtskommission zählt elf Mitglieder, einschliesslich der Kommissionsp
 
 <sup>2</sup> Die Sachkommissionen und die Justizkommission setzen die Vorgaben der Finanzkommission um und stellen ihr spätestens bis am Montag der zehnten Woche nach Überweisung des Budgetentwurfs Antrag.
 
-<sup>3</sup> Stimmen die Anträge der Sachkommissionen und der Justizkommission nicht mit denjenigen der Finanzkommission überein, lädt die Finanzkommission eine Delegation der Sachkommission oder der Justizkommission und das zuständige Mitglied des Regierungsrates oder des obersten Gerichts zur mündlichen Stellungnahme und Differenzbereinigung ein.
+<sup>3</sup> Stimmen die Anträge der Sachkommissionen oder der Justizkommission nicht mit denjenigen der Finanzkommission überein, lädt die Finanzkommission das zuständige Mitglied des Regierungsrates oder des obersten Gerichts zur mündlichen Stellungnahme ein. Sie kann dazu eine Delegation der Sachkommission oder der Justizkommission anhören.[^6]
 
 <sup>4</sup> Folgt die Finanzkommission dem Antrag der zuständigen Sachkommission oder der Justizkommission nicht, ergänzt sie ihren Antrag mit dem Antrag der Sachkommission oder der Justizkommission.
 
@@ -319,7 +319,7 @@ Will der Regierungsrat einen Indikator eines Leistungsgruppenbudgets neu schaffe
 - a. den Regierungsrat und seine Verwaltung,
 - b. die Beauftragte oder den Beauftragten für den Datenschutz, die Ombudsperson und deren Verwaltung,
 - c. die anerkannten kirchlichen Körperschaften und die anerkannten Religionsgemeinschaften,
-- d. die anderen Träger öffentlicher Aufgaben gemäss Art. 57 KV[^3], soweit sie nicht einer anderen Aufsichtskommission zugewiesen sind.
+- d. die anderen Träger öffentlicher Aufgaben gemäss Art. 57 KV[^4], soweit sie nicht einer anderen Aufsichtskommission zugewiesen sind.
 
 <sup>2</sup> Sie stellt dem Kantonsrat Antrag zu Motionen und Postulaten, die mit dem Geschäftsbericht des Regierungsrates zur Abschreibung beantragt werden.
 
@@ -388,7 +388,7 @@ Die Redaktionskommission prüft nach dem Abschluss der ersten Lesung im Kantonsr
 
 <sup>2</sup> Die Fraktionen bezeichnen die entsprechenden Mitarbeitenden und melden diese der Verwaltungsdelegation.
 
-<sup>3</sup> Die Bestimmungen über das Amtsgeheimnis gemäss § 51 des Personalgesetzes vom 27. September 1998[^5] für die Mitarbeitenden der Parlamentsdienste gelten sinngemäss für die Mitarbeitenden der Fraktionssekretariate.
+<sup>3</sup> Die Bestimmungen über das Amtsgeheimnis gemäss § 51 des Personalgesetzes vom 27. September 1998[^7] für die Mitarbeitenden der Parlamentsdienste gelten sinngemäss für die Mitarbeitenden der Fraktionssekretariate.
 
 <sup>4</sup> Wird die Einhaltung des Amtsgeheimnisses nicht gewährleistet, kann die Geschäftsleitung die Zustellung der Kommissionsunterlagen an die Mitarbeitenden der Fraktionssekretariate verweigern.
 
@@ -471,6 +471,8 @@ Der Schriftverkehr zwischen dem Kantonsrat, seinen Organen und den kantonalen Be
 <sup>1</sup> Anträge, die das Verfahren, die Ordnung oder die Traktandenliste betreffen, können mündlich gestellt werden und werden in der Regel sofort behandelt.
 
 <sup>2</sup> Die Kantonsratspräsidentin oder der Kantonsratspräsident kann das Rederecht auf das antragstellende Kantonsratsmitglied und je ein Mitglied jeder Fraktion beschränken.
+
+<sup>3</sup> Der Kantonsrat kann bis zum Ende der Behandlung eines Beratungsgegenstandes auf seine Beschlüsse zurückkommen, wenn mindestens 20 Kantonsratsmitglieder den Antrag unterstützen.[^8]
 
 ## 4. Abschnitt: Redeordnung
 
@@ -704,11 +706,14 @@ Das Geschäftsreglement des Kantonsrates vom 15. März 1999 wird aufgehoben.
 
 ###### § 82 Inkrafttreten
 
-Dieses Reglement tritt zusammen mit dem Kantonsratsgesetz vom 25. März 2019 in Kraft[^6].
+Dieses Reglement tritt zusammen mit dem Kantonsratsgesetz vom 25. März 2019 in Kraft[^9].
 
 [^1]: OS 74, 423; Begründung siehe ABl 2019-05-24.
 [^2]: LS 171.1.
-[^3]: LS 101.
-[^4]: LS 611.
-[^5]: LS 177.10.
-[^6]: Inkrafttreten: 1. Mai 2020.
+[^3]: Fassung gemäss KRB vom 14. März 2022 (OS 77, 257; ABl 2021-07-09). In Kraft seit 1. Juli 2022.
+[^4]: LS 101.
+[^5]: LS 611.
+[^6]: Fassung gemäss KRB vom 14. März 2022 (OS 77, 255; ABl 2021-06-11). In Kraft seit 1. Juli 2022.
+[^7]: LS 177.10.
+[^8]: Eingefügt durch KRB vom 14. März 2022 (OS 77, 257; ABl 2021-07-09). In Kraft seit 1. Juli 2022.
+[^9]: Inkrafttreten: 1. Mai 2020.
