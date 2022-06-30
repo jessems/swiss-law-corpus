@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/670"
 title: "Verordnung vom 7. Oktober 2015 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsverordnung, PublV)"
 short: "PublV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/670/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2015-670-20180101-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/670/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2015-670-20220701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung*<br>*über die Sammlungen des Bundesrechts<br>und das Bundesblatt
 
 (Publikationsverordnung, PublV)
 
-vom 7. Oktober 2015 (Stand am 1. Januar 2018)
+vom 7. Oktober 2015 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -37,15 +37,15 @@ verordnet:
 Bei folgenden Kategorien von völkerrechtlichen Verträgen kann die federführende Behörde davon ausgehen, dass sie weder Recht setzen noch zur Rechtsetzung ermächtigen (Art. 3 Abs. 1 Bst. b PublG):
 
 - a. internationale Vereinbarungen im Sinne von Artikel 10 des Bundesgesetzes vom 19. März 1976[^3] über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe, wenn sie ausschliesslich konkrete Projekte oder bestimmte Beiträge betreffen;
-- b. völkerrechtliche Verträge im Sinne von Artikel 13 Absatz 2 des Bundesgesetzes vom 24. März 2006[^4] über die Zusammenarbeit mit den Staaten Osteuropas;
-- c. völkerrechtliche Verträge im Sinne von Artikel 8 des Bundesgesetzes vom 19. Dezember 2003[^5] über Massnahmen zur zivilen Friedensförderung und Stärkung der Menschenrechte;
-- d. Vollzugsabkommen zu internationalen Abkommen im Sinne von Artikel 48*a* Absatz 1 des Militärgesetzes vom 3. Februar 1995[^6] (MG) über die Ausbildung im Ausland oder mit ausländischen Truppen;
+- b.[^4] völkerrechtliche Verträge im Sinne von Artikel 12 Absatz 2 des Bundesgesetzes vom 30. September 2016[^5] über die Zusammenarbeit mit den Staaten Osteuropas;
+- c. völkerrechtliche Verträge im Sinne von Artikel 8 des Bundesgesetzes vom 19. Dezember 2003[^6] über Massnahmen zur zivilen Friedensförderung und Stärkung der Menschenrechte;
+- d. Vollzugsabkommen zu internationalen Abkommen im Sinne von Artikel 48*a* Absatz 1 des Militärgesetzes vom 3. Februar 1995[^7] (MG) über die Ausbildung im Ausland oder mit ausländischen Truppen;
 - e. internationale Abkommen im Sinne von Artikel 66*b* Absatz 2 MG über die Durchführung von Friedensförderungseinsätzen;
 - f. internationale Abkommen im Sinne von Artikel 109*b* MG über Rüstungskooperationen.
 
 ###### Art. 2 Völkerrechtliche Verträge und Beschlüsse von beschränkter Tragweite
 
-Völkerrechtliche Verträge und Beschlüsse des internationalen Rechts von beschränkter Tragweite (Art. 7*a* Abs. 2 und 3 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^7], RVOG) werden in der Amtlichen Sammlung des Bundesrechts (AS) nicht veröffentlicht (Art. 3 Abs. 3 PublG), ausser:
+Völkerrechtliche Verträge und Beschlüsse des internationalen Rechts von beschränkter Tragweite (Art. 7*a* Abs. 2 und 3 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^8], RVOG) werden in der Amtlichen Sammlung des Bundesrechts (AS) nicht veröffentlicht (Art. 3 Abs. 3 PublG), ausser:
 
 - a. sie betreffen Rechte und Pflichten von Privaten; oder
 - b. die Veröffentlichung ist aus Gründen der Rechtssicherheit oder der Transparenz erforderlich.
@@ -77,7 +77,7 @@ Ein Anhang eines in der AS veröffentlichten Textes wird in jedem Fall in der AS
 In Form einer Mitteilung werden in der AS namentlich angezeigt:
 
 - a. offensichtlich gegenstandslos gewordene Texte der AS, die nicht formell aufgehoben wurden;
-- b. Verordnungen, die nach Artikel 7*c* Absatz 3 oder 4 oder nach Artikel 7*d* Absatz 2 oder 3 RVOG[^8] ausser Kraft getreten sind;
+- b. Verordnungen, die nach Artikel 7*c* Absatz 3 oder 4 oder nach Artikel 7*d* Absatz 2 oder 3 RVOG[^9] ausser Kraft getreten sind;
 - c. aus der Systematischen Sammlung des Bundesrechts (SR) zu entfernende Texte, die mangels Publikationspflicht nicht weiter in der AS veröffentlicht und in der SR nicht mehr nachgeführt werden;
 - d. Kündigungen und Suspendierungen von völkerrechtlichen Verträgen und von Beschlüssen des internationalen Rechts.
 
@@ -97,7 +97,7 @@ Sinnverändernde Fehler nach Artikel 10 Absatz 1 PublG sind namentlich:
 
 ## 2. Abschnitt: …
 
-###### Art. 9[^9]
+###### Art. 9[^10]
 
 ## 3. Abschnitt: Ordentliche Veröffentlichung
 
@@ -105,7 +105,7 @@ Sinnverändernde Fehler nach Artikel 10 Absatz 1 PublG sind namentlich:
 
 <sup>1</sup> Die in Artikel 7 Absatz 1 PublG festgelegte Frist umfasst weder den Tag der Veröffentlichung in der AS noch den Tag des Inkrafttretens.
 
-<sup>2</sup> Sind der Erlass und seine Auswirkungen von grosser Tragweite oder erfordert er den Erlass von Ausführungsbestimmungen, so sorgt die federführende Behörde in Zusammenarbeit mit der BK dafür, dass die Veröffentlichung ausreichend früh erfolgt.
+<sup>2</sup> Sind der Erlass und seine Auswirkungen von grosser Tragweite oder erfordert er den Erlass von Ausführungsbestimmungen, so sorgt die federführende Behörde in Zusammenarbeit mit der Bundeskanzlei (BK) dafür, dass die Veröffentlichung ausreichend früh erfolgt.[^11]
 
 ###### Art. 11 Nichteinhaltung der Frist
 
@@ -150,21 +150,33 @@ Die Bezugsquelle von Texten nach Artikel 5 Absatz 2 PublG wird mit den folgenden
 - b. der federführenden Behörde oder allenfalls anderen Stellen, bei welchen der Text unentgeltlich eingesehen werden kann;
 - c. der Postadresse, bei welcher der Text bezogen werden kann, wenn die betreffende Stelle über keine Internetadresse verfügt.
 
+<sup>4</sup> Texte, die durch Verweis veröffentlicht werden, können ausnahmsweise an einem anderen Ort als auf der Publikationsplattform online veröffentlicht werden, wenn sie sich für eine Veröffentlichung auf der Publikationsplattform aus technischen Gründen nicht eignen.[^12]
+
 ###### Art. 15 Änderungen, Berichtigungen und Aufhebungen
 
 Wird der durch Verweis veröffentlichte Text geändert, berichtigt oder aufgehoben, so wird auch dies in der AS angezeigt.
 
-###### Art. 16 Pflichten der federführenden Behörde
+###### Art. 16[^13] Pflichten der federführenden Behörde
 
 <sup>1</sup>
 
-Bei der Veröffentlichung durch Verweis muss die federführende Behörde:
+Bei der Veröffentlichung durch Verweis nach Artikel 5 Absatz 1 PublG liefert die federführende Behörde der BK rechtzeitig vor der Veröffentlichung:
 
-- a. dafür sorgen, dass bei Änderungen von Texten nach Artikel 5 Absatz 1 PublG ab dem Datum des Inkrafttretens der Änderung konsolidierte Fassungen dieser Texte verfügbar sind;
-- b. der BK Texte nach Artikel 5 Absatz 1 PublG zur ausnahmsweisen Erstellung von Einzelausgaben (Art. 36) in elektronischer und druckfertiger Form liefern;
-- c. dafür sorgen, dass die Texte nach Artikel 5 Absatz 2 PublG ab dem Datum der Veröffentlichung des Verweises in der AS jederzeit in den erforderlichen Amtssprachen verfügbar sind und eine allfällige Online-Version zugänglich ist.
+- a. den in der AS durch Verweis zu veröffentlichenden Text;
+- b.
+  bei Teilrevisionen:
+  - 1. den zu veröffentlichenden konsolidierten Text, und
+  - 2. soweit dies zur Herstellung der Transparenz über die Änderungen gegenüber der vorhergehenden Version erforderlich ist, weitere Dokumente zur Veröffentlichung auf der Publikationsplattform.
 
-<sup>2</sup> Sie gewährleistet die inhaltliche Richtigkeit der Konsolidierung von Texten nach Artikel 5 Absatz 1 PublG.
+<sup>2</sup>
+
+Bei der Veröffentlichung durch Verweis nach Artikel 5 Absatz 2 PublG stellt die federführende Behörde sicher, dass:
+
+- a.
+  der in der AS durch Verweis zu veröffentlichende Text ab der Veröffentlichung des Verweises:
+  - 1. jederzeit in den erforderlichen Amtssprachen verfügbar ist, und
+  - 2. wenn es ein von einer privaten Organisation herausgegebener Text ist, bei der federführenden Behörde und allenfalls bei der betreffenden Organisation kostenlos eingesehen und zum persönlichen Gebrauch kopiert werden kann;
+- b. bei Änderungen von durch Verweis veröffentlichten Texten die Änderungen gegenüber der vorhergehenden Version erkennbar sind.
 
 ## 6. Abschnitt: Ausserordentliche Veröffentlichung
 
@@ -202,7 +214,7 @@ Die ausserordentliche Veröffentlichung gibt den ganzen Text oder dessen wesentl
 
 <sup>1</sup> Nicht sinnverändernde Fehler, die nach Artikel 12 Absatz 1 PublG formlos berichtigt werden, sind namentlich Grammatik-, Rechtschreib- und Darstellungsfehler, die inhaltlich bedeutungslos sind.
 
-<sup>2</sup> Formlos angepasst werden Bezeichnungen von Verwaltungseinheiten, die sich aufgrund von Organisationsentscheiden des Bundesrates, der Departemente und der Ämter nach Artikel 8 Absatz 1 RVOG[^10] ändern. Die Departemente melden anzupassende Bezeichnungen der BK.
+<sup>2</sup> Formlos angepasst werden Bezeichnungen von Verwaltungseinheiten, die sich aufgrund von Organisationsentscheiden des Bundesrates, der Departemente und der Ämter nach Artikel 8 Absatz 1 RVOG[^14] ändern. Die Departemente melden anzupassende Bezeichnungen der BK.
 
 # 3. Kapitel: Bundesblatt
 
@@ -226,6 +238,7 @@ Nur mit Titel sowie Fundstelle oder Bezugsquelle (Art. 13 Abs. 3 PublG) werden n
 
 - a. die Botschaft zum Voranschlag der Schweizerischen Eidgenossenschaft und zu dessen Nachträgen;
 - b. die Botschaft zur Staatsrechnung der Schweizerischen Eidgenossenschaft;
+- b<sup>bis</sup>.[^15] die Botschaft zur Legislaturplanung;
 - c. der Geschäftsbericht des Bundesrates.
 
 ## 2. Abschnitt: Hinweise
@@ -242,9 +255,14 @@ Erlasse der Bundesversammlung werden im BBl vorerst nur mit Titel und Verabschie
 
 # 4. Kapitel: Weitere auf der Publikationsplattform veröffentlichte Texte
 
-###### Art. 26[^11]
+###### Art. 26[^16]
 
-Zusätzlich zu den Texten nach Artikel 13*a*Absatz 1 PublG wird auf der Publikationsplattform die Datenbank der BK zu den ausserparlamentarischen Kommissionen veröffentlicht.
+Zusätzlich zu den Texten nach Artikel 13*a* PublG werden auf der Publikationsplattform veröffentlicht:
+
+- a. Erläuterungen zu Verordnungen, zu denen eine Vernehmlassung durchgeführt wurde;
+- b. Erläuterungen zu weiteren Verordnungen, wenn die erlassende Behörde beschliesst, dass die Erläuterungen veröffentlicht werden;
+- c. Informationen der Direktion für Völkerrecht des Eidgenössischen Departements für auswärtige Angelegenheiten über völkerrechtliche Verträge und Beschlüsse des internationalen Rechts, die für die Schweiz in Kraft sind oder von der Schweiz unterzeichnet wurden;
+- d. noch nicht in Kraft getretene Fassungen des Bundesrechts, soweit es in der AS bereits veröffentlicht ist.
 
 # 5. Kapitel: Gemeinsame Bestimmungen
 
@@ -271,17 +289,19 @@ Auf der Publikationsplattform sind die Texte namentlich durch folgende Hilfsmitt
 
 <sup>1</sup> Die Texte auf der Publikationsplattform werden im Format PDF veröffentlicht. Die technischen Anforderungen sind in Ziffer 1 des Anhangs festgelegt.
 
-<sup>2</sup> Die BK kann die Texte in weiteren Formaten veröffentlichen.
+<sup>2</sup> Ziffer 3 des Anhangs legt fest, welche Texte in welchen zusätzlichen Formaten veröffentlicht werden.[^17]
 
 <sup>3</sup> Die Dokumente im Format PDF enthalten die massgebliche Fassung der Texte.
 
-<sup>4</sup> Die Texte der AS, der SR und des BBl weisen eine einheitliche Darstellung auf.
+<sup>4</sup> Die Texte der AS, der SR und des BBl, nicht aber die durch Verweis veröffentlichten Texte, weisen eine einheitliche Darstellung auf.[^18]
 
 ###### Art. 30 Elektronische Signatur
 
-<sup>1</sup> Auf der Publikationsplattform veröffentlichte Texte der AS und des BBl im Format PDF tragen eine elektronische Signatur der BK. Die technischen Anforderungen sind in Ziffer 2 des Anhangs festgelegt.
+<sup>1</sup> Auf der Publikationsplattform im Format PDF veröffentlichte Texte der AS und des BBl, einschliesslich der Texte, die nach den Artikeln 5 Absatz 1 und 13 Absatz 3 PublG durch Verweis veröffentlicht werden, tragen eine elektronische Signatur der BK. Die technischen Anforderungen sind in Ziffer 2 des Anhangs festgelegt.[^19]
 
 <sup>2</sup> Die BK sorgt dafür, dass die elektronischen Signaturen jederzeit über ein Validatorsystem online geprüft werden können.
+
+<sup>3</sup> In dringenden Fällen kann bei technischen Problemen vorübergehend auf die elektronische Signatur verzichtet werden.[^20]
 
 ## 3. Abschnitt: Amtssprachen
 
@@ -297,15 +317,19 @@ Die Benutzerführung ist mindestens in den Amtssprachen anzubieten.
 
 <sup>1</sup> Die BK entscheidet im Einvernehmen mit der federführenden Behörde über die Ausnahme von der Veröffentlichung in allen Amtssprachen im Sinne von Artikel 14 Absatz 2 PublG.
 
-<sup>2</sup> Die Texte der VPB werden nur in der Originalsprache des Dokuments mit einer Zusammenfassung in den anderen Amtssprachen veröffentlicht.
+<sup>2</sup> Bei Erläuterungen zu Verordnungen, zu denen eine Vernehmlassung durchgeführt wurde, ist eine Ausnahme von der Veröffentlichung in allen Amtssprachen nur zulässig, wenn die Vernehmlassung freiwillig durchgeführt wurde (Art. 3 Abs. 2 Vernehmlassungsgesetz vom 18. März 2005[^21]) und das Vorhaben ausschliesslich von lokaler oder regionaler Bedeutung ist.[^22]
+
+###### Art. 33a[^23] Veröffentlichung in weiteren Sprachen
+
+Die BK entscheidet im Einvernehmen mit der federführenden Behörde über die Veröffentlichung in weiteren Sprachen im Sinne von Artikel 14 Absatz 6 PublG.
 
 ## 4. Abschnitt: Erscheinungsweise
 
 ###### Art. 34
 
-<sup>1</sup> Die Internetadresse der Publikationsplattform ist www.bundesrecht.admin.ch. Jede Ausgabe der AS und des BBl weist auf diese Adresse hin.
+<sup>1</sup> ...[^24]
 
-<sup>2</sup> Die AS erscheint einmal wöchentlich, gleichzeitig mit dem BBl. Erfordern es dringliche Veröffentlichungen, so erscheinen zusätzliche Ausgaben. Die AS erscheint nur an Arbeitstagen.
+<sup>2</sup> Die AS und das BBl erscheinen in der Regel an jedem Arbeitstag.[^25]
 
 <sup>3</sup> Die Online-Version der SR wird laufend nachgeführt.
 
@@ -325,11 +349,13 @@ Gedruckt erfolgt die Veröffentlichung in einem von der BK aufgrund der Nachfrag
 
 <sup>3</sup> Die gedruckte Ausgabe der SR ist als ganze Sammlung oder nach einzelnen Teilen getrennt erhältlich. Die Abonnentinnen und Abonnenten erhalten auch die Nachträge.
 
-###### Art. 36 Einzelausgaben
+<sup>4</sup> Die Absätze 1–3 gelten nicht für die Texte der AS, der SR und des BBl, die durch Verweis nach den Artikeln 5 Absatz 1 und 13 Absatz 3 PublG veröffentlicht werden.[^26]
 
-<sup>1</sup> Die BK stellt sicher, dass Texte der AS, der SR und des BBl, einschliesslich der Texte, die nach Artikel 5 Absatz 1 PublG durch Verweis veröffentlicht werden, in Form von Einzelausgaben bezogen werden können.
+###### Art. 36[^27] Einzelausgaben
 
-<sup>2</sup> Die BK gibt nach Massgabe der voraussichtlichen Nachfrage Zusammenstellungen von Texten der AS, der SR und des BBl heraus.
+<sup>1</sup> Die BK stellt sicher, dass Texte der AS, der SR und des BBl, einschliesslich der Texte, die nach den Artikeln 5 Absatz 1 und 13 Absatz 3 PublG durch Verweis veröffentlicht werden, in Form von Einzelausgaben bezogen werden können.
+
+<sup>2</sup> Sie gibt nach Massgabe der voraussichtlichen Nachfrage Zusammenstellungen von Texten der AS, der SR und des BBl, einschliesslich der Texte, die nach den Artikeln 5 Absatz 1 und 13 Absatz 3 PublG durch Verweis veröffentlicht werden, heraus.
 
 ###### Art. 37 Mindestanzahl an gedruckten Exemplaren
 
@@ -345,17 +371,17 @@ Die Veröffentlichungen nach dem PublG sind beim Bundesamt für Bauten und Logis
 
 <sup>1</sup> Die BK stellt die rechtzeitige Veröffentlichung der dem PublG unterliegenden Texte sicher.
 
-<sup>2</sup> Die zur Veröffentlichung bestimmten Texte müssen der BK rechtzeitig in elektronischer Form geliefert werden, und zwar in ihrer definitiven Fassung sowie in den erforderlichen Amtssprachen.
+<sup>2</sup> Die federführende Behörde muss der BK die auf der Publikationsplattform zu veröffentlichenden Texte rechtzeitig liefern. Die Form der zu liefernden Texte richtet sich nach Ziffer 4 des Anhangs. Die Texte sind in ihrer definitiven Fassung und in den erforderlichen Sprachen zu liefern.[^28]
 
 <sup>3</sup> Völkerrechtliche Verträge und Beschlüsse des internationalen Rechts müssen zudem der Direktion für Völkerrecht des Eidgenössischen Departements für auswärtige Angelegenheiten rechtzeitig vor ihrem Inkrafttreten in der Originalsprache sowie in elektronischer Form in den erforderlichen Amtssprachen geliefert werden.
 
-<sup>4</sup> Ist die rechtzeitige Veröffentlichung von Botschaften und Berichten nach Artikel 149 des Parlamentsgesetzes vom 13. Dezember 2002[^12] nicht möglich, so ist die federführende Behörde für die Zustellung dieser Texte an die Parlamentsdienste verantwortlich.
+<sup>4</sup> Ist die rechtzeitige Veröffentlichung von Botschaften und Berichten nach Artikel 149 des Parlamentsgesetzes vom 13. Dezember 2002[^29] nicht möglich, so ist die federführende Behörde für die Zustellung dieser Texte an die Parlamentsdienste verantwortlich.
 
 ###### Art. 40 Texte des Landesrechts
 
 Die federführende Behörde muss der BK die folgenden Sprachfassungen der zu verabschiedenden Texte des Landesrechts spätestens in folgenden Zeitpunkten liefern:
 
-- a. die deutsche und französische Fassung von Erlassentwürfen, zu denen eine Vernehmlassung durchgeführt oder eine Botschaft ausgearbeitet wird: im Zeitpunkt der Ämterkonsultation (Art. 4 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. Nov. 1998[^13], RVOV);
+- a. die deutsche und französische Fassung von Erlassentwürfen, zu denen eine Vernehmlassung durchgeführt oder eine Botschaft ausgearbeitet wird: im Zeitpunkt der Ämterkonsultation (Art. 4 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. Nov. 1998[^30], RVOV);
 - b. die deutsche und französische Fassung der übrigen Erlassentwürfe und der übrigen nach dem PublG zu veröffentlichenden Texte: im Zeitpunkt der Eröffnung der definitiven sprachlichen und rechtlichen Bereinigung (E‑Circuit);
 - c. die italienische Fassung der Texte in der Zuständigkeit des Bundesrates: am Tag der Beschlussfassung;
 - d. die italienische Fassung der Texte in der Zuständigkeit anderer Behörden: im Einvernehmen mit der BK.
@@ -364,7 +390,7 @@ Die federführende Behörde muss der BK die folgenden Sprachfassungen der zu ver
 
 Die federführende Behörde muss der BK die folgenden Sprachfassungen spätestens in folgenden Zeitpunkten liefern:
 
-- a. die deutsche und französische Fassung der Texte von völkerrechtlichen Verträgen und Beschlüssen des internationalen Rechts, die der Bundesrat selbstständig abschliessen kann: im Zeitpunkt der Eröffnung des Mitberichtsverfahrens (Art. 5 RVOV[^14]) zur Genehmigung des Vertrages oder des Beschlusses;
+- a. die deutsche und französische Fassung der Texte von völkerrechtlichen Verträgen und Beschlüssen des internationalen Rechts, die der Bundesrat selbstständig abschliessen kann: im Zeitpunkt der Eröffnung des Mitberichtsverfahrens (Art. 5 RVOV[^31]) zur Genehmigung des Vertrages oder des Beschlusses;
 - b. die deutsche und französische Fassung der Texte von völkerrechtlichen Verträgen und Beschlüssen des internationalen Rechts, die vorläufig angewendet werden sollen: vor dem Datum der vorläufigen Anwendung;
 - c. die deutsche und französische Fassung der Texte von völkerrechtlichen Verträgen und Beschlüssen des internationalen Rechts, zu denen eine Botschaft zu erstellen ist: im Zeitpunkt der Eröffnung des Mitberichtsverfahrens (Art. 5 RVOV) zur Verabschiedung der Botschaft;
 - d. die italienische Fassung der Texte nach den Buchstaben a–c: im Einvernehmen mit der BK.
@@ -373,7 +399,7 @@ Die federführende Behörde muss der BK die folgenden Sprachfassungen spätesten
 
 ###### Art. 42
 
-<sup>1</sup> Änderungen der Bundesverfassung[^15] werden nach der Annahme durch Volk und Stände zur gleichen Zeit in der AS veröffentlicht wie der Erwahrungsbeschluss im BBl.
+<sup>1</sup> Änderungen der Bundesverfassung[^32] werden nach der Annahme durch Volk und Stände zur gleichen Zeit in der AS veröffentlicht wie der Erwahrungsbeschluss im BBl.
 
 <sup>2</sup> Bundesgesetze und referendumspflichtige Bundesbeschlüsse werden nach Ablauf der unbenützten Referendumsfrist oder nach der Annahme durch das Volk in der AS veröffentlicht.
 
@@ -402,7 +428,7 @@ Im Sinne von Artikel 16*a* PublG bedeuten:
 
 Die Aufbewahrung der auf der Publikationsplattform veröffentlichten Texte sowie deren Authentizität und Integrität werden namentlich durch folgende Massnahmen sichergestellt:
 
-- a. Von den auf der Publikationsplattform veröffentlichten Texten werden alle Daten aufbewahrt, die notwendig sind, um den Zustand der Texte wiederherzustellen, in dem sie erstmals auf der Publikationsplattform veröffentlicht worden sind (abgeschlossene Daten); die abgeschlossenen Daten werden ausserhalb der öffentlich zugänglichen Kommunikationsnetze an räumlich getrennten Standorten aufbewahrt; mindestens einer der Standorte ist vor Katastrophen geschützt.
+- a.[^33] Von den auf der Publikationsplattform veröffentlichten Texten werden alle Daten aufbewahrt, die notwendig sind, um den Zustand der Texte wiederherzustellen, in dem sie erstmals auf der Publikationsplattform veröffentlicht worden sind (abgeschlossene Daten); die abgeschlossenen Daten werden ausserhalb der öffentlich zugänglichen Kommunikationsnetze an räumlich getrennten Standorten aufbewahrt.
 - b. Wird eine Abweichung zwischen den abgeschlossenen Daten und dem auf der Publikationsplattform veröffentlichten Text festgestellt, so wird dieser Text innert eines Tages wieder in den Zustand versetzt, in dem er erstmals auf der Publikationsplattform veröffentlicht worden ist; davon ausgenommen sind anonymisierte Daten im Sinne von Artikel 44 Absatz 2.
 - c. Die Daten werden so übermittelt, dass die Empfängerseite die Publikationsplattform als Absenderin sicher identifizieren kann.
 
@@ -421,9 +447,9 @@ Eine Person, über die besonders schützenswerte Personendaten in einem online z
 - a. die betroffene Person bestätigt, dass sie von der Veröffentlichung Kenntnis genommen hat; und
 - b. die Anonymisierung nicht die Rechte von Dritten verletzt.
 
-###### Art. 45 Besonders schützenswerte Personendaten in Texten der AS und der SR
+###### Art. 45[^34] Besonders schützenswerte Personendaten <br>in Texten der AS und der SR
 
-Besonders schützenswerte Personendaten in Texten der AS und der SR, einschliesslich in Texten, die nach Artikel 5 Absatz 1 PublG dort durch Verweis veröffentlicht wurden, werden entfernt, wenn die federführende Behörde dies anordnet.
+Besonders schützenswerte Personendaten in Texten der AS und der SR, einschliesslich in Texten, die nach Artikel 5 Absatz 1 PublG durch Verweis veröffentlicht werden, werden entfernt, wenn die federführende Behörde dies anordnet.
 
 ###### Art. 46 Besonders schützenswerte Personendaten in den gedruckten Ausgaben und in den abgeschlossenen Daten
 
@@ -435,29 +461,24 @@ In den gedruckten Ausgaben bleiben die Fassungen mit Personendaten und in den ab
 
 Die unentgeltliche Konsultation der Publikationsplattform nach Artikel 19 Absatz 1 PublG umfasst auch das Herunterladen der Texte zum Eigengebrauch. Als Eigengebrauch gilt auch die Zitierung oder Kommentierung der Texte in wissenschaftlichen Arbeiten oder Veröffentlichungen.
 
-###### Art. 48 Bezug von Daten zu Verwertungszwecken
-
-<sup>1</sup> Die BK stellt die Texte der AS, der SR und des BBl, nicht aber die durch Verweis veröffentlichten Texte, in strukturierter Form elektronisch zur Verfügung. Auf eine Aufbereitung der Daten für besondere Bedürfnisse besteht kein Anspruch.
-
-<sup>2</sup> Das Herunterladen von Daten zu Verwertungszwecken ist unentgeltlich. Für Datenlieferungen werden Gebühren erhoben.
+###### Art. 48[^35]
 
 ###### Art. 49 Auflagen für die Verwertung von Daten
 
 <sup>1</sup>
 
-Für die Verwertung von Daten nach Artikel 48 gelten die folgenden Bestimmungen:
+Für die Verwertung von auf der Publikationsplattform verfügbaren Daten gelten die folgenden Bestimmungen:[^36]
 
 - a. Die Daten dürfen inhaltlich nicht verändert werden.
 - b. Sie sind so darzustellen, dass sie sich optisch deutlich von Kommentaren oder weiteren Zusätzen unterscheiden.
 - c. Sie sind mit folgendem Hinweis zu versehen: «Dies ist keine amtliche Veröffentlichung. Massgebend ist allein die Veröffentlichung durch die Bundeskanzlei.»
-- d. Angaben, welche die BK zur Qualität der gelieferten Daten macht, sind ebenfalls zu veröffentlichen.
+- d. [^37] ...
 - e. Weder in der Werbung noch auf der Verpackung, dem Datenträger oder dem elektronischen Medium darf der Eindruck erweckt werden, es handle sich um eine amtliche Veröffentlichung.
-- f. Besonders schützenswerte Personendaten in Texten der AS und der SR, einschliesslich in Texten, die nach Artikel 5 Absatz 1 PublG dort durch Verweis veröffentlicht wurden, müssen entfernt werden, sobald die BK diese nicht mehr oder nur noch in einer anonymisierten Fassung veröffentlicht.
+- f.[^38] Besonders schützenswerte Personendaten in Texten der AS und der SR, einschliesslich in Texten, die nach Artikel 5 Absatz 1 PublG durch Verweis veröffentlicht werden, müssen entfernt werden, sobald die BK diese nicht mehr oder nur noch in einer anonymisierten Fassung veröffentlicht.
 - g. Besonders schützenswerte Personendaten in anderen Texten als jenen nach Buchstabe f dürfen nicht verwertet oder weiterverbreitet werden.
+- h.[^39] Sie dürfen nur in veredelter Form gegen Entgelt weiterverbreitet oder zugänglich gemacht werden.
 
-<sup>2</sup> Wer Daten nach Artikel 48 bezogen hat, darf diese nur in veredelter Form gegen Entgelt weiterverbreiten oder zugänglich machen.
-
-<sup>3</sup> Bei Widerhandlungen gegen die Auflagen kann die BK künftige Datenlieferungen verweigern.
+<sup>2 und <sup>3</sup></sup> ... [^40]
 
 ## 10. Abschnitt: Einsichtnahme und Bezug
 
@@ -469,11 +490,13 @@ Für die Verwertung von Daten nach Artikel 48 gelten die folgenden Bestimmungen:
 
 <sup>3</sup> Bei den Einsichtnahmestellen können auch die ihnen zugestellten ausserordentlichen Veröffentlichungen nach Artikel 7 Absatz 4 PublG eingesehen werden.
 
-<sup>4</sup> Fällt die Publikationsplattform vorübergehend aus, so übermittelt die BK auf Anfrage Texte der AS und des BBl.
+<sup>4</sup> Fällt die Publikationsplattform vorübergehend aus, so übermittelt die BK auf Anfrage Texte der AS und des BBl, einschliesslich der Texte, die nach den Artikeln 5 Absatz 1 und 13 Absatz 3 PublG durch Verweis veröffentlicht werden.[^41]
 
-###### Art. 51 Gebühren
+###### Art. 51[^42] Gebühren
 
-Die Gebühren für den Bezug von elektronischen Daten nach Artikel 48 sowie von gedruckten Produkten nach den Artikeln 35 und 36 richten sich nach der Gebührenverordnung Publikationen vom 19. November 2014[^16].
+<sup>1</sup> Die Gebühren für den Bezug von gedruckten Produkten nach den Artikeln 35 und 36 richten sich nach der Gebührenverordnung Publikationen vom 19. November 2014[^43].
+
+<sup>2</sup> Für den Abruf von elektronischen Daten werden keine Gebühren erhoben.
 
 # 6. Kapitel: Schlussbestimmungen
 
@@ -498,9 +521,9 @@ Sie betreibt Fachapplikationen im Bereich der Veröffentlichungen nach dem PublG
 
 ###### Art. 53 Aufhebung und Änderung anderer Erlasse
 
-<sup>1</sup> Die Publikationsverordnung vom 17. November 2004[^17] wird aufgehoben.
+<sup>1</sup> Die Publikationsverordnung vom 17. November 2004[^44] wird aufgehoben.
 
-<sup>2</sup> …[^18]
+<sup>2</sup> …[^45]
 
 ###### Art. 54 Inkrafttreten
 
@@ -508,38 +531,77 @@ Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
 Anhang
 
-(Art. 29 Abs. 1, 30 Abs. 1 und 52 Abs. 3)
+(Art. 29 Abs. 1 und 2, 30 Abs. 1, 39 Abs. 2 und 52 Abs. 3)
 
 # Technische Anforderungen
 
-## 1 Format PDF
+## 1. Format PDF
 
-Das Format PDF im Sinne von Artikel 29 Absatz 1 ist in der Version A-1a einzusetzen.
+Als Format PDF im Sinne von Artikel 29 Absatz 1 gelten die Versionen A-1a und <br>A-2.
 
-## 2 Elektronische Signatur
+## 2. Elektronische Signatur
 
-- 2.1 Die elektronische Signatur gemäss Artikel 30 ist ein geregeltes elektronisches Siegel nach Artikel 2 Buchstabe d des Bundesgesetzes vom 18. März 2016[^19] über die elektronische Signatur (ZertES).
+- 2.1 Die elektronische Signatur gemäss Artikel 30 ist ein geregeltes elektronisches Siegel nach Artikel 2 Buchstabe d des Bundesgesetzes vom 18. März 2016[^46] über die elektronische Signatur (ZertES).
 - 2.2 Die Gültigkeit des Zertifikats muss beim Anbringen des Siegels geprüft werden.
 - 2.3 Dem Siegel muss ein qualifizierter elektronischer Zeitstempel nach Artikel 2 Buchstabe j ZertES beigefügt werden.
-- 2.4 Bis die technischen Voraussetzungen für das Anbringen des Siegels geschaffen sind, werden die Texte nach bisherigem Recht[^20] signiert.
+
+## 3. Zusätzliche Formate
+
+- 3.1
+  Die Texte der AS, der SR und des BBl werden zusätzlich zum Format PDF in folgenden Formaten veröffentlicht (Art. 29 Abs. 2):
+  - a. Word;
+  - b. XML;
+  - c. HTML.
+- 3.2. Die BK veröffentlicht die Spezifikation des Formats XML.
+
+## 4. Form der Texte für die Lieferung an die BK
+
+- 4.1 Die Texte, die in der AS oder im BBl zu veröffentlichen sind, werden der BK als Word-Datei, Format DOCX, unter Verwendung der von der BK zur Verfügung gestellten Dokumentenvorlagen geliefert.
+- 4.2 Die konsolidierten Fassungen der Texte, die nach den Artikeln 5 Absatz 1 und 13 Absatz 3 PublG durch Verweis zu veröffentlichen sind, die Unterlagen zu Vernehmlassungen sowie die Erläuterungen zu Verordnungen werden der BK in der Regel im Format PDF A-2 geliefert.
 
 [^1]: SR 170.512
 [^2]: SR 171.10
 [^3]: SR 974.0
-[^4]: SR 974.1
-[^5]: SR 193.9
-[^6]: SR 510.10
-[^7]: SR 172.010
+[^4]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^5]: SR 974.1
+[^6]: SR 193.9
+[^7]: SR 510.10
 [^8]: SR 172.010
-[^9]: Aufgehoben durch Ziff. II der V vom 17. Mai 2017, mit Wirkung seit 1. Juli 2017 (AS 2017 3275).
-[^10]: SR 172.010
-[^11]: Fassung gemäss Ziff. II der V vom 11. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5765).
-[^12]: SR 171.10
-[^13]: SR 172.010.1
-[^14]: SR 172.010.1
-[^15]: SR 101
-[^16]: SR 172.041.11
-[^17]: [AS 2004 4937, 2005 5433 Art. 8 Abs. 2, 2008 5153 Anhang Ziff. 1, 2010 2645]
-[^18]: Die Änderung kann unter AS 2015 3989 konsultiert werden.
-[^19]: SR 943.03
-[^20]: AS 2015 3989
+[^9]: SR 172.010
+[^10]: Aufgehoben durch Ziff. II der V vom 17. Mai 2017, mit Wirkung seit 1. Juli 2017 (AS 2017 3275).
+[^11]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^12]: Eingefügt durch Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^13]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^14]: SR 172.010
+[^15]: Eingefügt durch Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^16]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^17]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^18]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^19]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^20]: Eingefügt durch Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^21]: SR 172.061
+[^22]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^23]: Eingefügt durch Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^24]: Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Juli 2022 (AS 2021 692).
+[^25]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^26]: Eingefügt durch Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^27]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^28]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^29]: SR 171.10
+[^30]: SR 172.010.1
+[^31]: SR 172.010.1
+[^32]: SR 101
+[^33]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^34]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^35]: Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Juli 2022 (AS 2021 692).
+[^36]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^37]: Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Juli 2022 (AS 2021 692).
+[^38]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^39]: Eingefügt durch Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^40]: Aufgehoben durch Ziff. I der V vom 10. Nov. 2021, mit Wirkung seit 1. Juli 2022 (AS 2021 692).
+[^41]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^42]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^43]: SR 172.041.11
+[^44]: [AS 2004 4937, 2005 5433 Art. 8 Abs. 2, 2008 5153 Anhang Ziff. 1, 2010 2645]
+[^45]: Die Änderung kann unter AS 2015 3989 konsultiert werden.
+[^46]: SR 943.03
