@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/161"
 title: "Ordonnance du DFI du 16 décembre 2016 sur l'adjonction de vitamines, de sels minéraux et de certaines autres substances aux denrées alimentaires (OASM)"
 short: "OASM"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-161-20200701-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-161-20220701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur l’adjonction de vitamines, de sels minéraux et de ce
 
 (OASM)
 
-du 16 décembre 2016 (Etat le 1<sup>er</sup> juillet 2020)
+du 16 décembre 2016 (Etat le 1<sup>er</sup> juillet 2022)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -40,7 +40,7 @@ La présente ordonnance fixe les règles relatives à l’adjonction aux denrée
 La présente ordonnance ne s’applique pas:
 
 - a. aux compléments alimentaires selon l’ordonnance du DFI du 16 décembre 2016 sur les compléments alimentaires[^3];
-- b.[^4] aux denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers selon l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers[^5].
+- b.[^4] aux denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers selon l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers (OBNP)[^5].
 
 <sup>4</sup> Les dispositions spécifiques s’appliquant aux diverses catégories de denrées alimentaires sont réservées.
 
@@ -79,21 +79,23 @@ L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires
 
 <sup>2</sup> Les composés selon l’annexe 5 sont autorisés. Pour les substances énumérées à l’annexe 5, les critères de pureté spécifiques pour les additifs, définis dans l’annexe du règlement (UE) n° 231/2012[^9], sont applicables. Les critères de pureté généralement admis, recommandés par des organismes internationaux tels que l’Organisation des Nations Unies pour l’alimentation et l’agriculture ou l’Organisation mondiale de la santé et par les pharmacopées internationales s’appliquent aux substances énumérées à l’annexe 5 pour lesquelles les critères de pureté n’ont pas été définis.
 
+<sup>2bis</sup> Par dérogation à l’al. 2, les composés autorisés pour la catégorie de denrées alimentaires «Substitut de la ration journalière totale pour contrôle du poids» de l’annexe 1 de l’OBNP[^10] sont autorisés pour les denrées alimentaires accompagnées d’une allégation de santé pour la catégorie de denrées alimentaires «Substitut de repas pour contrôle du poids» de l’annexe 14 de l’ordonnance du DFI du 16 décembre 2016 concernant l’information sur les denrées alimentaires (OIDAl)[^11].[^12]
+
 <sup>3</sup> Les exigences fixées à l’annexe 6 s’appliquent à l’utilisation des cultures de bactéries vivantes.
 
-###### Art. 4[^10] Quantités minimales et quantités maximales
+###### Art. 4[^13] Quantités minimales et quantités maximales
 
-<sup>1</sup> L’adjonction de vitamines, de sels minéraux ou d’autres substances doit être calculée de telle manière que la ration journalière contienne une quantité significative de ces substances. La quantité est considérée comme significative si elle est conforme aux exigences fixées à l’annexe 10, partie A, ch. 2, de l’ordonnance du DFI du 16 décembre 2016 concernant l’information sur les denrées alimentaires (OIDAl)[^11].
+<sup>1</sup> L’adjonction de vitamines, de sels minéraux ou d’autres substances doit être calculée de telle manière que la ration journalière contienne une quantité significative de ces substances. La quantité est considérée comme significative si elle est conforme aux exigences fixées à l’annexe 10, partie A, ch. 2, OIDAl[^14].[^15]
 
-<sup>2</sup> Les quantités maximales de vitamines et de sels minéraux pouvant être ajoutées aux denrées alimentaires par ration journalière définie à l’annexe 7 sont fixées à l’annexe 1.
+<sup>2</sup> Les quantités maximales de vitamines et de sels minéraux pouvant être ajoutées aux denrées alimentaires pour chaque ration journalière définie à l’annexe 7 sont fixées à l’annexe 1. Il est possible de déroger à ces quantités maximales lorsque la quantité minimale est utilisée et n’est pas dépassée, conformément aux conditions d’utilisation définies à l’annexe 14 OIDAl concernant l’allégation de santé pour la catégorie de denrées alimentaires «Substitut de repas pour contrôle du poids».[^16]
 
 <sup>3</sup> Les quantités maximales d’autres substances ayant un effet nutritionnel ou physiologique pouvant être ajoutées aux denrées alimentaires par ration journalière définie à l’annexe 7 sont fixées à l’annexe 2.
 
 <sup>4</sup> Afin de compenser les pertes en vitamines survenant lors de l’entreposage des denrées alimentaires, la teneur initiale de chaque vitamine dans la denrée alimentaire doit être calculée de telle manière que la quantité déclarée de vitamines au moment de la remise aux consommateurs puisse être garantie.
 
-<sup>5</sup> En cas d’adjonction de cultures de bactéries vivantes, la ration journalière fixée à l’annexe 7 doit contenir au moins 10<sup>8</sup> UFC[^12].
+<sup>5</sup> En cas d’adjonction de cultures de bactéries vivantes, la ration journalière fixée à l’annexe 7 doit contenir au moins 10<sup>8</sup> UFC[^17].
 
-###### <sup>Art. 5</sup> Adjonction de substances au sel comestible
+###### Art. 5 Adjonction de substances au sel comestible
 
 <sup>1</sup> L’adjonction de fluorure, d’iodure ou d’iodate au sel comestible est admise pour autant qu’elle se justifie sur le plan de la santé publique.
 
@@ -107,10 +109,10 @@ L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires
 
 L’ajout de cultures bactériennes vivantes à une denrée alimentaire doit être mentionné dans la liste des ingrédients et dans la dénomination spécifique comme suit:
 
-- a. par leur nom scientifique spécifique selon les règles du Comité international de la systématique des procaryotes[^13], ou
-- b. avec la mention «avec des ferments lactiques».[^14]
+- a. par leur nom scientifique spécifique selon les règles du Comité international de la systématique des procaryotes[^18], ou
+- b. avec la mention «avec des ferments lactiques».[^19]
 
-<sup>2</sup> La déclaration nutritionnelle au sens de l’art. 22 OIDAl[^15] ne s’applique pas au sel comestible, au sel de cuisine ou au sel iodé ou fluoré remis comme tel.
+<sup>2</sup> La déclaration nutritionnelle au sens de l’art. 22 OIDAl[^20] ne s’applique pas au sel comestible, au sel de cuisine ou au sel iodé ou fluoré remis comme tel.
 
 <sup>3</sup> Le sel comestible, le sel de cuisine ou le sel iodé doit être désigné par la mention «sel comestible iodé», «sel de cuisine iodé» ou «sel iodé».
 
@@ -125,15 +127,15 @@ Pour le sel comestible, les mentions suivantes sont admises:
 
 ###### Art. 7 Actualisation des annexes
 
-<sup>1</sup> L’OSAV adapte régulièrement les annexes selon l’évolution des connaissances scientifiques et techniques ainsi que des législations des principaux partenaires commerciaux de la Suisse. Ce faisant, il tient compte notamment des avis de l’Autorité européenne de sécurité des aliments (EFSA[^16]).
+<sup>1</sup> L’OSAV adapte régulièrement les annexes selon l’évolution des connaissances scientifiques et techniques ainsi que des législations des principaux partenaires commerciaux de la Suisse. Ce faisant, il tient compte notamment des avis de l’Autorité européenne de sécurité des aliments (EFSA[^21]).
 
 <sup>2</sup> Il peut édicter des dispositions transitoires.
 
 ###### Art. 8 Abrogation d’un autre acte
 
-L’ordonnance du DFI du 23 novembre 2005 sur l’addition de substances essentielles ou physiologiquement utiles aux denrées alimentaires[^17] est abrogée.
+L’ordonnance du DFI du 23 novembre 2005 sur l’addition de substances essentielles ou physiologiquement utiles aux denrées alimentaires[^22] est abrogée.
 
-###### Art. 8a[^18] Disposition transitoire de la modification du 27 mai 2020
+###### Art. 8a[^23] Disposition transitoire de la modification du 27 mai 2020
 
 Les denrées alimentaires non conformes à la modification du 27 mai 2020 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 30 juin 2022 et remises au consommateur jusqu’à épuisement des stocks.
 
@@ -149,8 +151,8 @@ Annexe 1
 
 | Substance | Quantité maximale par ration journalière | Conditions d’utilisation |
 |---|---|---|
-| 1 Vitamines |  |  |
-| Vitamine A | 450 µg[^19] (correspond à 2,7 mg de bêta-carotène) | Uniquement sous forme de bêta-carotène |
+| **1 Vitamines** |  |  |
+| Vitamine A | 450 µg[^24] (correspond à 2,7 mg de bêta-carotène) | Uniquement sous forme de bêta-carotène |
 | Vitamine D | 23 µg |  |
 | Vitamine E | 68 mg |  |
 | Vitamine C | 250 mg |  |
@@ -163,7 +165,7 @@ Annexe 1
 | Vitamine B12 | Aucune |  |
 | Biotine | Aucune |  |
 | Acide pantothénique | Aucune |  |
-| 2 Sels minéraux |  |  |
+| **2 Sels minéraux** |  |  |
 | Calcium | 250 mg |  |
 |  | 700 mg | Uniquement dans les succédanés du lait ou de produits laitiers |
 | Phosphore | Uniquement sous forme d’ions d’accompagnement |  |
@@ -263,7 +265,7 @@ L-Ascorbyl-6-palmitate
 
 Phylloquinone ou phytoménadione
 
-Ménaquinone[^20]
+Ménaquinone[^25]
 
 **1.6 Vitamine B****<sub>1</sub>**
 
@@ -343,7 +345,7 @@ Sulfate de calcium
 
 Oligosaccharides phosphorylés de calcium
 
-Algues rouges calcaires ou maërl[^21]
+Algues rouges calcaires ou maërl[^26]
 
 **2.2 Fer**
 
@@ -433,7 +435,7 @@ Iodate de sodium
 
 **2.6 Sélénium**
 
-Levure enrichie au sélénium[^22]
+Levure enrichie au sélénium[^27]
 
 Sélénate de sodium
 
@@ -525,7 +527,7 @@ Annexe 7
 
 # Rations quotidiennes
 
-| Denrées alimentaires | Ration quotidienne en g<sup>[^23]</sup> |
+| Denrées alimentaires | Ration quotidienne en g<sup>[^28]</sup> |
 |---|---|
 | Lait et boissons laitières de toutes les catégories de teneur <br>en matière grasse | 500 |
 | Laits acidulés, toutes catégories | 250 |
@@ -557,23 +559,28 @@ Annexe 8
 [^1]: RS 817.02
 [^2]: RS 817.022.31
 [^3]: RS 817.022.14
-[^4]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
+[^4]: Nouvelle teneur selon le ch. I de l’O du DFI du 31 mai 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 337).
 [^5]: RS 817.022.104
 [^6]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
 [^7]: 5 RS 817.022.2
 [^8]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
 [^9]: Règlement (UE) n° 231/2012 du 9 mars 2012 établissant les spécifications des additifs alimentaires énumérés aux annexes II et III du règlement (CE) n° 1333/2008 du Parlement européen et du Conseil, JO L 83 du 22.3.2012, p. 1, modifié en dernier lieu par le règlement (UE) 2015/1739, JO L 253 du 30.09.2015, p. 3.
-[^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
+[^10]: RS 817.022.104
 [^11]: RS 817.022.16
-[^12]: UFC = unités formant colonie
-[^13]: ICSP; www.the-icsp.org
-[^14]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
-[^15]: RS 817.022.16
-[^16]: EFSA = European Food Safety Authority
-[^17]: [RO 2005 6345, 2008 1049, 2009 2305, 2010 4659, 2013 5285]
-[^18]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
-[^19]: Équivalents de rétinol, facteur de conversion: bêta-carotène = 6 × équivalents de rétinol
-[^20]: On trouve la ménaquinone principalement sous forme de ménaquinone-7 et dans une moindre mesure sous forme de ménaquinone-6.
-[^21]: Algues calcifiées des genres Lithothamnium corallioides et Phymatolithon calcareum ou leurs mélanges
-[^22]: Espèces de levures obtenues par culture en présence de sélénite de sodium comme source de sélénium et qui ne contient pas plus de 2,5 mg Se/g sous la forme séchée vendue dans le commerce. L’espèce prédominante de sélénium organique présente dans la levure est la sélénométhionine, qui constitue entre 60 et 85 % de la totalité du sélénium extrait dans le produit. La teneur en d’autres composés contenant du sélénium organique, notamment la sélénocystéine, ne peut dépasser 10 % du total du sélénium extrait. Les teneurs en sélénium inorganique ne peuvent généralement dépasser 1 % du total du sélénium extrait.
-[^23]: Des écarts sont possibles si le fabricant peut les justifier sous l’angle nutritionnel et physiologique.
+[^12]: Introduit par le ch. I de l’O du DFI du 31 mai 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 337).
+[^13]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
+[^14]: RS 817.022.16
+[^15]: Nouvelle teneur selon le ch. I de l’O du DFI du 31 mai 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 337).
+[^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 31 mai 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 337).
+[^17]: UFC = unités formant colonie
+[^18]: ICSP; www.the-icsp.org
+[^19]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
+[^20]: RS 817.022.16
+[^21]: EFSA = European Food Safety Authority
+[^22]: [RO 2005 6345, 2008 1049, 2009 2305, 2010 4659, 2013 5285]
+[^23]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2389).
+[^24]: Équivalents de rétinol, facteur de conversion: bêta-carotène = 6 × équivalents de rétinol
+[^25]: On trouve la ménaquinone principalement sous forme de ménaquinone-7 et dans une moindre mesure sous forme de ménaquinone-6.
+[^26]: Algues calcifiées des genres Lithothamnium corallioides et Phymatolithon calcareum ou leurs mélanges
+[^27]: Espèces de levures obtenues par culture en présence de sélénite de sodium comme source de sélénium et qui ne contient pas plus de 2,5 mg Se/g sous la forme séchée vendue dans le commerce. L’espèce prédominante de sélénium organique présente dans la levure est la sélénométhionine, qui constitue entre 60 et 85 % de la totalité du sélénium extrait dans le produit. La teneur en d’autres composés contenant du sélénium organique, notamment la sélénocystéine, ne peut dépasser 10 % du total du sélénium extrait. Les teneurs en sélénium inorganique ne peuvent généralement dépasser 1 % du total du sélénium extrait.
+[^28]: Des écarts sont possibles si le fabricant peut les justifier sous l’angle nutritionnel et physiologique.
