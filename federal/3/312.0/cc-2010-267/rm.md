@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Cudesch da procedura penala svizzer dals 5 d'october 2007 (Cudesch da procedura penala, CPP)"
 short: "CPP"
 lang: "rm"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20210701/rm/xml/fedlex-data-admin-ch-eli-cc-2010-267-20210701-rm-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20220701/rm/xml/fedlex-data-admin-ch-eli-cc-2010-267-20220701-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Cudesch da procedura penala svizzer
 
 (Cudesch da procedura penala, CPP)
 
-dals 5 d’october 2007 (versiun dal 1. da fanadur 2021)
+dals 5 d’october 2007 (versiun dal 1. da fanadur 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -4581,7 +4581,7 @@ Tgi ch’è engrevgià tras ina sentenzia legalmain valaivla, tras in mandat pen
 
 La revisiun pervia da la violaziun da la Convenziun dals 4 da november 1950[^169] per la protecziun dals dretgs umans e da las libertads fundamentalas (CEDU) po vegnir pretendida, sche:
 
-- a. la curt europeica dals dretgs umans ha constatà en ina sentenzia definitiva che la CEDU u ch’ils protocols latiers sajan vegnids violads;
+- a.[^170] il Tribunal europeic dals dretgs umans ha constatà en ina sentenzia definitiva (art. 44 CEDU) che la CEDU u ils protocols latiers sajan vegnids violads, u ha terminà il cas tras ina cunvegna amicabla (art. 39 CEDU);
 - b. ina indemnisaziun n’è betg adattada per cumpensar las consequenzas da la violaziun; e
 - c. la revisiun è necessaria per eliminar la violaziun.
 
@@ -4698,7 +4698,7 @@ Spesas èn particularmain:
 
 <sup>1</sup> Ils custs da procedura vegnan surpigliads da la Confederaziun u dal chantun che ha manà la procedura; disposiziuns divergentas da questa lescha restan resalvadas.
 
-<sup>2</sup> e <sup>3</sup> ...[^170]
+<sup>2</sup> e <sup>3</sup> ...[^171]
 
 ###### Art. 424 Calculaziun e taxas
 
@@ -4879,7 +4879,7 @@ Sentenzias ed autras decisiuns che mainan a fin la procedura, cunter las qualas 
 
 ###### Art. 439 Execuziun da chastis e da mesiras
 
-<sup>1</sup> La Confederaziun ed ils chantuns determineschan las autoritads ch’èn cumpetentas per l’execuziun da chastis e da mesiras sco er da la procedura correspundenta; regulaziuns spezialas en questa lescha ed en il CP[^171] restan resalvadas.
+<sup>1</sup> La Confederaziun ed ils chantuns determineschan las autoritads ch’èn cumpetentas per l’execuziun da chastis e da mesiras sco er da la procedura correspundenta; regulaziuns spezialas en questa lescha ed en il CP[^172] restan resalvadas.
 
 <sup>2</sup> L’autoritad executiva decretescha in cumond d’execuziun.
 
@@ -4918,7 +4918,7 @@ Ella suttametta il cas entaifer 5 dis dapi l’arrestaziun:
 
 ###### Art. 442 Execuziun da decisiuns davart ils custs da procedura e davart ulteriuras prestaziuns finanzialas
 
-<sup>1</sup> Custs da procedura, chastis pecuniars, multas ed ulteriuras prestaziuns finanzialas che ston vegnir furnidas en connex cun ina procedura penala vegnan incassadas tenor las disposiziuns da la LSC[^172].
+<sup>1</sup> Custs da procedura, chastis pecuniars, multas ed ulteriuras prestaziuns finanzialas che ston vegnir furnidas en connex cun ina procedura penala vegnan incassadas tenor las disposiziuns da la LSC[^173].
 
 <sup>2</sup> Pretensiuns che resultan da custs da procedura suranneschan 10 onns suenter l’entrada en vigur da la decisiun da custs. Il tschains da retard importa 5 pertschient.
 
@@ -4928,7 +4928,7 @@ Ella suttametta il cas entaifer 5 dis dapi l’arrestaziun:
 
 ###### Art. 443 Execuziun da las sentenzias penalas davart l’aspect civil
 
-Uschenavant che la sentenzia pertutga pretensiuns civilas, vegn ella exequida tenor il dretg da procedura civila che vala al lieu da l’execuziun sco er tenor la LSC[^173].
+Uschenavant che la sentenzia pertutga pretensiuns civilas, vegn ella exequida tenor il dretg da procedura civila che vala al lieu da l’execuziun sco er tenor la LSC[^174].
 
 ###### Art. 444 Publicaziuns uffizialas
 
@@ -5012,7 +5012,7 @@ Per protestas cunter mandats penals vala l’artitgel 453 confurm al senn.
 
 Proceduras da plant penal privatas tenor il dretg chantunal vertent, ch’èn pendentas tar ina dretgira d’emprima instanza il mument da l’entrada en vigur da questa lescha, vegnan cuntinuadas tenor il dretg vertent tras la dretgira ch’è stada cumpetenta fin ussa, fin che la procedura d’emprima instanza è terminada.
 
-### 5. secziun[^174] Disposiziun transitorica da la midada dals 28 da settember 2012
+### 5. secziun[^175] Disposiziun transitorica da la midada dals 28 da settember 2012
 
 ###### Art. 456a
 
@@ -5026,7 +5026,7 @@ En proceduras ch’èn pendentas il mument che la midada dals 28 da settember 20
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Entrada en vigur: 1. da schaner 2011[^175]
+Entrada en vigur: 1. da schaner 2011[^176]
 
 Agiunta 1
 
@@ -5038,14 +5038,14 @@ I
 
 Las leschas federalas qua sutvart vegnan abolidas:
 
-- 1. Lescha federala dals 15 da zercladur 1934[^176] davart la procedura penala
-- 2. Lescha federala dals 20 da zercladur 2003[^177] davart l’investigaziun secreta
+- 1. Lescha federala dals 15 da zercladur 1934[^177] davart la procedura penala
+- 2. Lescha federala dals 20 da zercladur 2003[^178] davart l’investigaziun secreta
 
 II
 
 Las leschas federalas qua sutvart vegnan midadas sco suonda:
 
-…[^178]
+…[^179]
 
 Agiunta 2
 
@@ -5053,9 +5053,9 @@ Agiunta 2
 
 # Disposiziuns da coordinaziun
 
-## 1. Coordinaziun da l’artitgel 305 alinea 2 litera b dal Cudesch da procedura penala svizzer cun la nova Lescha federala davart l’agid a victimas da delicts[^179]
+## 1. Coordinaziun da l’artitgel 305 alinea 2 litera b dal Cudesch da procedura penala svizzer cun la nova Lescha federala davart l’agid a victimas da delicts[^180]
 
-Independentamain dal fatg, sche la nova Lescha federala dals 23 da mars 2007*[^180]* davart l’agid a victimas da delicts (nova LAVi) u sch’il Cudesch da procedura penala svizzer dals 5 d’october 2007 (CPP) entra en vigur sco emprim, vegn midà l’artitgel 305 alinea 2 litera b CPP – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – sco suonda:
+Independentamain dal fatg, sche la nova Lescha federala dals 23 da mars 2007*[^181]* davart l’agid a victimas da delicts (nova LAVi) u sch’il Cudesch da procedura penala svizzer dals 5 d’october 2007 (CPP) entra en vigur sco emprim, vegn midà l’artitgel 305 alinea 2 litera b CPP – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – sco suonda:
 
 …
 
@@ -5063,7 +5063,7 @@ Independentamain dal fatg, sche la nova Lescha federala dals 23 da mars 2007*[^1
 
 Independentamain dal fatg, sche la nova LAVi u sch’il CPP entra en vigur sco emprim, daventa obsoleta la cifra 9 da l’agiunta 1 dal CPP – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – e la nova LAVi vegn midada tenor la cifra 10 da l’agiunta 1 dal CPP.
 
-## 3. Coordinaziun da la Procedura penala militara dals 23 da mars 1979<sup>[^181]</sup> (agiunta 1 cifra 12) cun la nova LAVi
+## 3. Coordinaziun da la Procedura penala militara dals 23 da mars 1979<sup>[^182]</sup> (agiunta 1 cifra 12) cun la nova LAVi
 
 Independentamain dal fatg, sche la nova LAVi u sch’il CPP entra en vigur sco emprim, vegnan midads ils artitgels 84a, 104 alinea 3 e 118 alinea 2 tenor la cifra 12 da l’agiunta 1 dal CPP – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – sco suonda:
 
@@ -5071,7 +5071,7 @@ Independentamain dal fatg, sche la nova LAVi u sch’il CPP entra en vigur sco e
 
 ## 4. Coordinaziun da l’art. 269 al. 2 lit. a cun il COF dals 18 da december 2015 davart l’approvaziun e la realisaziun da la Convenziun internaziunala per la protecziun da tut las persunas cunter spariziuns sfurzadas
 
-Independentamain dal fatg, sche la midada qua avant maun dal Cudesch da procedura penala u sche la midada dals 18 da december 2015*[^182]* entra en vigur sco emprim, sa cloma – cun l’entrada en vigur da la lescha ch’entra en vigur pli tard sco er en cas ch’ellas entran en vigur il medem mument – la suandanta disposiziun sco suonda:
+Independentamain dal fatg, sche la midada qua avant maun dal Cudesch da procedura penala u sche la midada dals 18 da december 2015*[^183]* entra en vigur sco emprim, sa cloma – cun l’entrada en vigur da la lescha ch’entra en vigur pli tard sco er en cas ch’ellas entran en vigur il medem mument – la suandanta disposiziun sco suonda:
 
 …
 
@@ -5244,16 +5244,17 @@ Independentamain dal fatg, sche la midada qua avant maun dal Cudesch da procedur
 [^167]: SR 311.0
 [^168]: SR 311.0
 [^169]: SR 0.101
-[^170]: Abolì tras la cifra II 7 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, cun effect dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^171]: SR 311.0
-[^172]: SR 281.1
+[^170]: Versiun tenor la cifra 3 da l’agiunta da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da fan. 2022 (AS 2022 289; BBl 2021 300, 889).
+[^171]: Abolì tras la cifra II 7 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, cun effect dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^172]: SR 311.0
 [^173]: SR 281.1
-[^174]: Integrà tras la cifra I 2 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719).
-[^175]: COCF dals 31 da mars 2010.
-[^176]: [BS 3 303; AS 1971 777 cifra III 4, 1974 1857 agiunta cifra 2, 1978 688 art. 88 cifra 4, 1979 1170, 1992 288 agiunta cifra 15 2465 agiunta cifra 2, 1993 1993, 1997 2465 agiunta cifra 7, 2000 505 cifra I 3 2719 cifra II 3 2725 cifra II, 2001 118 cifra I 3 3071 cifra II 1 3096 agiunta cifra 2 3308, 2003 2133 agiunta cifra 9, 2004 1633 cifra I 4, 2005 5685 agiunta cifra 19, 2006 1205 agiunta cifra 10, 2007 6087, 2008 1607 agiunta cifra 1 4989 agiunta 1 cifra 6 5463 agiunta cifra 3, 2009 6605 agiunta cifra II 3]
-[^177]: [AS 2004 1409, 2006 2197 agiunta cifra 29, 2007 5437 agiunta cifra II 6, 2006 5437 art. 2 cifra 2. AS 2010 1881 agiunta 1 cifra I 2]
-[^178]: Las midadas pon vegnir consultadas sut AS 2010 1881.
-[^179]: La nova LAVi è entrada en vigur il 1. da schan. 2009.
-[^180]: SR 312.5
-[^181]: SR 322.1
-[^182]: AS 2016 4687
+[^174]: SR 281.1
+[^175]: Integrà tras la cifra I 2 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719).
+[^176]: COCF dals 31 da mars 2010.
+[^177]: [BS 3 303; AS 1971 777 cifra III 4; 1974 1857 agiunta cifra 2; 1978 688 art. 88 cifra 4; 1979 1170; 1992 288 agiunta cifra 15, 2465 agiunta cifra 2; 1993 1993; 1997 2465 agiunta cifra 7; 2000 505 cifra I 3, 2719 cifra II 3, 2725 cifra II; 2001 118 cifra I 3, 3071 cifra II 1, 3096 agiunta cifra 2, 3308; 2003 2133 agiunta cifra 9; 2004 1633 cifra I 4; 2005 5685 agiunta cifra 19; 2006 1205 agiunta cifra 10; 2007 6087; 2008 1607 agiunta cifra 1, 4989 agiunta 1 cifra 6, 5463 agiunta cifra 3; 2009 6605 agiunta cifra II 3]
+[^178]: [AS 2004 1409; 2006 2197 agiunta cifra 29; 2007 5437 agiunta cifra II 6; 2006 5437 art. 2 cifra 2. AS 2010 1881 agiunta 1 cifra I 2]
+[^179]: Las midadas pon vegnir consultadas sut AS 2010 1881.
+[^180]: La nova LAVi è entrada en vigur il 1. da schan. 2009.
+[^181]: SR 312.5
+[^182]: SR 322.1
+[^183]: AS 2016 4687
