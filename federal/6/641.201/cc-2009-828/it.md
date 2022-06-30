@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Ordinanza del 27 novembre 2009 concernente l'imposta sul valore aggiunto (Ordinanza sull'IVA, OIVA)"
 short: "OIVA"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2009-828-20220101-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2009-828-20220701-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’imposta sul valore aggiunto
 
 (Ordinanza sull’IVA, OIVA)
 
-del 27 novembre 2009 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 27 novembre 2009 (Stato 1° luglio 2022) (Stato 1° luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -589,7 +589,7 @@ Sono considerati medicinali:
 - a. i medicamenti pronti per l’uso e le premiscele per foraggi medicinali a uso veterinario omologati secondo l’articolo 9 capoverso 1 della legge del 15 dicembre 2000[^51] sugli agenti terapeutici (LATer), come pure i relativi prodotti galenici finiti;
 - b.[^52] i medicamenti pronti per l’uso che ai sensi dell’articolo 9 capoversi 2 e 2<sup>ter</sup> LATer non sono soggetti all’obbligo di omologazione, ad eccezione del sangue umano e animale completo;
 - c.[^53] i medicamenti pronti per l’uso che hanno ottenuto un’omologazione temporanea ai sensi dell’articolo 9*a* LATer o un’autorizzazione temporanea ai sensi dell’articolo 9*b* LATer;
-- d.[^54] i medicamenti pronti per l’uso non omologati ai sensi degli articoli 48 e 49 capoversi 1–4 dell’ordinanza del 14 novembre 2018[^55] sull’autorizzazione dei medicamenti come pure ai sensi dell’articolo 7 dell’ordinanza del 18 agosto 2004[^56] sui medicamenti veterinari.
+- d.[^54] i medicamenti pronti per l’uso non omologati ai sensi degli articoli 48 e 49 capoversi 1–4 dell’ordinanza del 14 novembre 2018[^55] sull’autorizzazione dei medicamenti come pure ai sensi degli articoli 7–7*c* dell’ordinanza del 18 agosto 2004[^56] sui medicamenti veterinari.
 
 ###### Art. 50 Giornali e riviste senza carattere pubblicitario (art. 25 cpv. 2 lett. a n. 9 LIVA)
 
@@ -1789,7 +1789,7 @@ Se vengono forniti dall’estero in territorio svizzero beni che in ragione dell
 [^51]: RS 812.21
 [^52]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2019, in vigore dal 1° apr. 2019 (RU 2019 911).
 [^53]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2019, in vigore dal 1° apr. 2019 (RU 2019 911).
-[^54]: Nuovo testo giusta il n. II 1 dell’all. 8 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
+[^54]: Nuovo testo giusta il n. III 1 dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
 [^55]: RS 812.212.1
 [^56]: RS 812.212.27
 [^57]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
@@ -1892,7 +1892,7 @@ Se vengono forniti dall’estero in territorio svizzero beni che in ragione dell
 [^154]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^155]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^156]: www.estv.admin.ch > Imposta sul valore aggiunto > Informazioni specifiche > Organo consultivo.
-[^157]: [RU 2000 1347, 2001 3294 ch. II 4, 2004 5387, 2006 23534705 n. II 45, 2007 1469 all. 4 n. 246657 all. n. 9].
+[^157]: [RU 2000 1347; 2001 3294 ch. II 4; 2004 5387; 2006 2353,4705 n. II 45; 2007 1469 all. 4 n. 24,6657 all. n. 9].
 [^158]: Nuovo testo giusta il n. I dell’O del 18 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 2833).
 [^159]: [RU 2000 1300]
 [^160]: Nuovo testo giusta il n. I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2013 (RU 2013 3839).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Mehrwertsteuerverordnung vom 27. November 2009 (MWSTV)"
 short: "MWSTV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2009-828-20220101-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2009-828-20220701-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Mehrwertsteuerverordnung
 
 (MWSTV)
 
-vom 27. November 2009 (Stand am 1. Januar 2022)
+vom 27. November 2009 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -589,7 +589,7 @@ Als Medikamente gelten:
 - a. nach Artikel 9 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 2000[^43] (HMG) zugelassene verwendungsfertige Arzneimittel und Tierarzneimittel-Vormischungen sowie die entsprechenden galenisch fertigen Produkte;
 - b.[^44] verwendungsfertige Arzneimittel, die nach Artikel 9 Absätze 2 und 2<sup>ter</sup> HMG keiner Zulassung bedürfen, mit Ausnahme von menschlichem und tierischem Vollblut;
 - c.[^45] verwendungsfertige Arzneimittel, die nach Artikel 9*a* HMG eine befristete Zulassung oder nach Artikel 9*b* HMG eine befristete Bewilligung erhalten haben;
-- d.[^46] nicht zugelassene verwendungsfertige Arzneimittel nach den Artikeln 48 und 49 Absätze 1–4 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^47] sowie nach Artikel 7 der Tierarzneimittelverordnung vom 18. August 2004[^48].
+- d.[^46] nicht zugelassene verwendungsfertige Arzneimittel nach den Artikeln 48 und 49 Absätze 1–4 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^47] sowie nach den Artikeln 7–7*c* der Tierarzneimittelverordnung vom 18. August 2004[^48].
 
 ###### Art. 50 Zeitungen und Zeitschriften ohne Reklamecharakter (Art. 25 Abs. 2 Bst. a Ziff. 9 MWSTG)
 
@@ -1165,7 +1165,7 @@ Beim Wechsel von der Abrechnung nach vereinbarten Entgelten zur Abrechnung nach 
 
 <sup>2</sup> Beim Wechsel von der Abrechnung nach vereinbarten Entgelten zur Abrechnung nach vereinnahmten Entgelten muss die steuerpflichtige Person in der auf den Wechsel folgenden Abrechnungsperiode die im Zeitpunkt des Wechsels bestehenden Debitorenposten von den in dieser Abrechnungsperiode vereinnahmten Entgelten abziehen.
 
-3 Wird gleichzeitig mit dem Wechsel der Abrechnungsart auch die Abrechnungsmethode geändert, so gilt Artikel 79 Absatz 4 beziehungsweise Artikel 81 Absatz 6.
+<sup>3</sup> Wird gleichzeitig mit dem Wechsel der Abrechnungsart auch die Abrechnungsmethode geändert, so gilt Artikel 79 Absatz 4 beziehungsweise Artikel 81 Absatz 6.
 
 ###### Art. 108 Abtretung und Verpfändung der Steuerforderung (Art. 44 Abs. 2 MWSTG)
 
@@ -1779,7 +1779,7 @@ Werden Gegenstände aus dem Ausland ins Inland geliefert, die aufgrund des gerin
 [^43]: SR 812.21
 [^44]: Fassung gemäss Ziff. I der V vom 8. März 2019, in Kraft seit 1. April 2019 (AS 2019 911).
 [^45]: Fassung gemäss Ziff. I der V vom 8. März 2019, in Kraft seit 1. April 2019 (AS 2019 911).
-[^46]: Fassung gemäss Anhang 8 Ziff. II 1 der Arzneimittel-Bewilligungsverordnung vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5029).
+[^46]: Fassung gemäss Ziff. III 1 der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
 [^47]: SR 812.212.1
 [^48]: SR 812.212.27
 [^49]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
