@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.21"
 title: "Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter"
 lang: "de"
-version: "2017-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/124.21/versions/4628/show_as_json"
+version: "2022-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/124.21/versions/5185/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15932"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen
 
 (Verantwortlichkeitsgesetz)
 
-Vom 26.06.1966 (Stand 01.10.2017)
+Vom 26.06.1966 (Stand 01.07.2022)
 
 Der Kantonsrat von Solothurn
 
@@ -52,9 +52,9 @@ beschliesst:
 
 <sup>1</sup> Soweit der Staat als Subjekt des Zivilrechts auftritt, haftet er nach dessen Bestimmungen.
 
-###### § 5 Vorbehalt des Bundesrechts
+###### § 5 Vorbehalt des Bundesrechts und des interkantonalen Rechts\*
 
-<sup>1</sup> Dieses Gesetz findet keine Anwendung auf Tatbestände, welche unter das Bundesgesetz über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten vom 14. März 1958 oder unter die Haftpflichtbestimmungen anderer Erlasse des Bundes fallen.
+<sup>1</sup> Dieses Gesetz findet keine Anwendung auf Tatbestände, welche unter das Bundesgesetz über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten vom 14. März 1958 oder unter die Haftpflichtbestimmungen anderer Erlasse des Bundes oder des interkantonalen Rechts fallen.\*
 
 ###### § 6 OR als ergänzendes Recht
 
@@ -138,11 +138,13 @@ beschliesst:
 
 <sup>1</sup> Schadenersatz- oder Rückgriffsansprüche des Staates werden vom Regierungsrat erhoben.
 
-<sup>2</sup> Gegenüber Mitgliedern des Regierungsrates, des Obergerichtes, des Schwurgerichtes, des Kassationsgerichtes, des Verwaltungsgerichtes, des Versicherungsgerichtes und des Kantonalen Steuergerichtes steht die Geltendmachung des Anspruches dem Kantonsrat zu.\*
+<sup>2</sup> Gegenüber Mitgliedern des Regierungsrates, des Obergerichtes, des Verwaltungsgerichtes, des Versicherungsgerichtes und des Kantonalen Steuergerichtes steht die Geltendmachung des Anspruches dem Kantonsrat zu.\*
 
 <sup>3</sup> Gegenüber Beamten der Gemeinde steht die Geltendmachung des Anspruches dem Gemeinderat, gegenüber den Mitgliedern des Gemeinderates der Gemeindeversammlung zu.
 
 <sup>4</sup> Gegenüber dem Personal der Pensionskasse Kanton Solothurn (PKSO) steht die Geltendmachung des Anspruches dem obersten Organ der PKSO zu. Die Kompetenz kann im Rahmen des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^4] delegiert werden.\*
+
+<sup>5</sup> Gegenüber dem Personal von anderen Körperschaften, Anstalten und juristischen Personen steht die Geltendmachung des Anspruches dem geschäftsleitenden Organ zu.\*
 
 ## 3.2. Die strafrechtliche Verantwortlichkeit
 
@@ -312,6 +314,10 @@ GS 83, 299
 | 29.08.2012 | 01.01.2013 | § 17 | aufgehoben | GS 2012, 52 |
 | 29.08.2012 | 01.01.2013 | § 32<sup>bis</sup> | eingefügt | GS 2012, 52 |
 | 09.05.2017 | 01.10.2017 | § 18 Abs. 4 | eingefügt | GS 2017, 19 |
+| 31.08.2021 | 01.07.2022 | § 5 | Sachüberschrift geändert | GS 2021, 38 |
+| 31.08.2021 | 01.07.2022 | § 5 Abs. 1 | geändert | GS 2021, 38 |
+| 31.08.2021 | 01.07.2022 | § 18 Abs. 2 | geändert | GS 2021, 38 |
+| 31.08.2021 | 01.07.2022 | § 18 Abs. 5 | eingefügt | GS 2021, 38 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -319,6 +325,8 @@ GS 83, 299
 |---|---|---|---|---|
 | Erlass | 26.06.1966 | 01.07.1966 | Erstfassung | GS 83, 299 |
 | § 1 Abs. 3 | 12.05.2004 | 01.01.2006 | geändert | - |
+| § 5 | 31.08.2021 | 01.07.2022 | Sachüberschrift geändert | GS 2021, 38 |
+| § 5 Abs. 1 | 31.08.2021 | 01.07.2022 | geändert | GS 2021, 38 |
 | § 11 Abs. 1 | 29.08.2012 | 01.01.2013 | geändert | GS 2012, 52 |
 | § 11 Abs. 2 | 29.08.2012 | 01.01.2013 | geändert | GS 2012, 52 |
 | § 11 Abs. 3 | 29.08.2012 | 01.01.2013 | geändert | GS 2012, 52 |
@@ -329,7 +337,9 @@ GS 83, 299
 | § 15 Abs. 3 | 29.08.2012 | 01.01.2013 | eingefügt | GS 2012, 52 |
 | § 17 | 29.08.2012 | 01.01.2013 | aufgehoben | GS 2012, 52 |
 | § 18 Abs. 2 | 01.12.1985 | 01.01.1986 | geändert | - |
+| § 18 Abs. 2 | 31.08.2021 | 01.07.2022 | geändert | GS 2021, 38 |
 | § 18 Abs. 4 | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
+| § 18 Abs. 5 | 31.08.2021 | 01.07.2022 | eingefügt | GS 2021, 38 |
 | § 22 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
 | § 24 | 05.04.1981 | 01.01.1982 | totalrevidiert | - |
 | § 24 Abs. 1, a) | 27.09.1982 | 01.08.1993 | geändert | - |
