@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220601-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. Juni 2022)
+vom 26. Oktober 2011 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -1647,7 +1647,7 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 0708.9010 | Gruppe 1 | 40.00 | [14-6] |
 | 0709.9991 | Gruppe 3 | 37.00 | [14-6] |
 | 0712.9070 | Gruppe 3 | 37.00 | [14-6] |
-| 0713.1011 | 39.00 | 39.00 | [14-1.1] [14-6] |
+| **0713.1011** | **39.00** | **39.00** | **[14-1.1] [14-6]** |
 | 0713.1012 | Gruppe 1 |  | keine GEB-Pflicht |
 | 0713.1091 | Gruppe 1 | 39.00 | [14-6] |
 | 0713.2011 | Gruppe 1 | 39.00 | [14-6] |
@@ -1716,11 +1716,11 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 1002.9031 | Gruppe 3 |  | [14-5] [14-6] |
 | 1002.9039 | Gruppe 3 | 37.00 | [14-6] |
 | 1002.9040 | Gruppe 3 |  | keine GEB-Pflicht |
-| 1003.1000 | 78.00 | 78.00 | [14 1.2] zur Aussaat, keine GEB-Pflicht |
+| **1003.1000** | **78.00** | **78.00** | **[14 1.2] zur Aussaat, keine GEB-Pflicht** |
 | 1003.9020 | Gruppe 3 |  | [14-6] |
 | 1003.9030 | Gruppe 3 |  | keine GEB-Pflicht |
 | 1003.9051 | Gruppe 3 |  | [14-5] [14-6] |
-| 1003.9059 | 36.00 | 36.00 | [14-1.3] [14-6] |
+| **1003.9059** | **36.00** | **36.00** | **[14-1.3] [14-6]** |
 | 1003.9060 | Gruppe 3 |  | keine GEB-Pflicht |
 | 1004.1000 | Gruppe 2 | 86.00 | zur Aussaat, <br>keine GEB-Pflicht |
 | 1004.9031 | Gruppe 3 |  | [14-5] [14-6] |
@@ -1810,7 +1810,7 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 1108.1912 | Gruppe 11 | 41.00 | [14-6] |
 | 1108.1992 | Gruppe 11 | 41.00 | [14-6] |
 | 1108.2020 | Gruppe 11 | 36.00 | [14-6] |
-| 1201.9010 | 50.00 | 50.00 | [14-1.4] [14-6] |
+| **1201.9010** | **50.00** | **50.00** | **[14-1.4]****[14-6]** |
 | 1201.9021 | Gruppe 4 |  | [14-6] |
 | 1201.9023 | Gruppe 4 |  | [14-6] |
 | 1201.9024 | Gruppe 4 |  | [14-6] |
@@ -1953,11 +1953,11 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 1212.9920 | Gruppe 5 | 40.00 | [14-6] |
 | 1213.0091 | Gruppe 5 | 10.00 | keine GEB-Pflicht |
 | 1213.0099 | Gruppe 5 | 14.00 | [14-6] |
-| 1214.1010 | 32.00 | 32.00 | [14-1.5] [14-6] |
+| **1214.1010** | **32.00** | **32.00** | **[14-1.5]****[14-6]** |
 | 1214.9011 | Gruppe 5 | 25.00 | keine GEB-Pflicht |
 | 1214.9019 | Gruppe 5 | 33.00 | [14-6] |
 | 1404.9010 | Gruppe 5 | 35.00 | [14-6] |
-| 1501.1011 | 60.00 | 60.00 | [14-1.6] [14-6] |
+| **1501.1011** | **60.00** | **60.00** | **[14-1.6]****[14-6]** |
 | 1501.1019 | Gruppe 6 | 60.00 | [14-6] |
 | 1501.2011 | Gruppe 6 | 60.00 | [14-6] |
 | 1501.2019 | Gruppe 6 | 60.00 | [14-6] |
@@ -2027,7 +2027,7 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 1518.0011 | Gruppe 6 | 62.00 | [14-6] |
 | 1518.0081 | Gruppe 6 | 56.00 | [14-6] |
 | 1518.0093 | Gruppe 6 | 61.00 | [14-6] |
-| 1702.3021 | 40.00 | 40.00 | [14-1.7] [14-6] |
+| **1702.3021** | **40.00** | **40.00** | **[14-1.7] [14-6]** |
 | 1702.3033 | Gruppe 7 | 40.00 | [14-6] |
 | 1702.4011 | Gruppe 7 | 40.00 | [14-6] |
 | 1702.6022 | Gruppe 7 | 34.00 | [14-6] |
@@ -2036,7 +2036,7 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 1802.0010 | Gruppe 5 | 22.00 | [14-6] |
 | 1905.9021 | Gruppe 11 | 47.00 | [14-6] |
 | 2102.1091 | Gruppe 8 | 49.00 | [14-6] |
-| 2102.2011 | 49.00 | 49.00 | [14-1.8] [14-6] |
+| **2102.2011** | **49.00** | **49.00** | **[14-1.8] [14-6]** |
 | 2102.2021 | Gruppe 8 | 52.00 | [14-6] |
 | 2103.3011 | Gruppe 4 | 28.00 | [14-6] |
 | 2301.1011 | Gruppe 9 | 61.00 | [14-6] |
@@ -2047,12 +2047,12 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 2302.4030 | Gruppe 11 | 35.00 | [14-6] |
 | 2302.4091 | Gruppe 11 | 35.00 | [14-6] |
 | 2302.5010 | Gruppe 11 | 30.00 | [14-6] |
-| 2303.1011 | 59.00 | 59.00 | [14-1.9] [14-6] |
+| **2303.1011** | **59.00** | **59.00** | **[14-1.9] [14-6]** |
 | 2303.1012 | Gruppe 9 | 28.00 | [14-6] |
 | 2303.1018 | Gruppe 9 | 51.00 | [14-6] |
 | 2303.2010 | Gruppe 9 | 34.00 | [14-6] |
 | 2303.3010 | Gruppe 9 | 34.00 | [14-6] |
-| 2304.0010 | 45.00 | 45.00 | [14-1.10] [14-6] |
+| **2304.0010** | **45.00** | **45.00** | **[14-1.10]****[14-6]** |
 | 2305.0010 | Gruppe 10 | 47.00 | [14-6] |
 | 2306.1010 | Gruppe 10 | 34.00 | [14-6] |
 | 2306.2010 | Gruppe 10 | 31.00 | [14-6] |
@@ -2073,7 +2073,7 @@ Die Bandbreite beträgt für die in diesem Anhang aufgeführten Schwellenpreise 
 | 2309.9081 | [14-4] |  | [14-6] |
 | 2309.9082 | [14-4] |  | [14-6] |
 | 2309.9089 | [14-4] |  | [14-6] |
-| 3505.1010 | 41.00 | 41.00 | [14-1.11] [14-6] |
+| **3505.1010** | **41.00** | **41.00** | **[14-1.11] [14-6]** |
 | 3505.2010 | Gruppe 11 | 51.00 | [14-6] |
 | 3809.1010 | Gruppe 11 | 41.00 | [14-6] |
 | 3823.1110 | Gruppe 6 | 64.00 | [14-6] |
@@ -2175,63 +2175,63 @@ Spezifische Vorschriften: Die Verteilung der Zollkontingente ist in den Artikeln
 |---|---|---|---|---|---|
 | 1001.1921 | **1.00** |  | [15-2] | 26 |  |
 | 1001.1929 | **30.00** |  | keine GEB-Pflicht |  |  |
-| 1001.9921 | **1.60** |  | [15-2] | 27 | [15-1] |
+| 1001.9921 | **5.60** |  | [15-2] | 27 | [15-1] |
 | 1001.9929 | **40.00** |  | keine GEB-Pflicht |  |  |
-| 1002.9021 | **1.60** |  | [15-2] | 27 | [15-1] |
+| 1002.9021 | **5.60** |  | [15-2] | 27 | [15-1] |
 | 1002.9029 | **40.00** |  | keine GEB-Pflicht |  |  |
-| 1003.9041 | Anhang 2 |  | keine GEB-Pflicht | 28 | [15-1] |
+| 1003.9041 | *Anhang 2* |  | keine GEB-Pflicht | 28 | [15-1] |
 | 1003.9049 | **20.00** |  | keine GEB-Pflicht |  |  |
-| 1004.9021 | Anhang 2 |  | keine GEB-Pflicht | 28 | [15-1] |
+| 1004.9021 | *Anhang 2* |  | keine GEB-Pflicht | 28 | [15-1] |
 | 1004.9029 | **20.00** |  | keine GEB-Pflicht |  |  |
-| 1005.9021 | Anhang 2 |  | keine GEB-Pflicht | 28 | [15-1] |
+| 1005.9021 | *Anhang 2* |  | keine GEB-Pflicht | 28 | [15-1] |
 | 1005.9029 | **20.00** |  | keine GEB-Pflicht |  |  |
-| 1007.9021 | **1.60** |  | [15-2] | 27 | [15-1] |
-| 1008.1021 | **1.60** |  | [15-2] | 27 | [15-1] |
-| 1008.2921 | **1.60** |  | [15-2] | 27 | [15-1] |
-| 1008.4021 | **1.60** |  | [15-2] | 27 | [15-1] |
-| 1008.5021 | **1.60** |  | [15-2] | 27 | [15-1] |
-| 1008.6031 | **1.60** |  | [15-2] | 27 | [15-1] |
+| 1007.9021 | **5.60** |  | [15-2] | 27 | [15-1] |
+| 1008.1021 | **5.60** |  | [15-2] | 27 | [15-1] |
+| 1008.2921 | **5.60** |  | [15-2] | 27 | [15-1] |
+| 1008.4021 | **5.60** |  | [15-2] | 27 | [15-1] |
+| 1008.5021 | **5.60** |  | [15-2] | 27 | [15-1] |
+| 1008.6031 | **5.60** |  | [15-2] | 27 | [15-1] |
 | 1008.6039 | **40.00** |  | keine GEB-Pflicht |  |  |
-| 1008.9023 | **1.60** |  | [15-2] | 27 | [15-1] |
-| 1101.0043 | **30.70** |  | keine GEB-Pflicht |  | [15-1] |
-| 1101.0048 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1102.2010 | Anhang 2 |  | keine GEB-Pflicht |  | [15-1] |
-| 1102.9011 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1102.9044 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
+| 1008.9023 | **5.60** |  | [15-2] | 27 | [15-1] |
+| 1101.0043 | **38.30** |  | keine GEB-Pflicht |  | [15-1] |
+| 1101.0048 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1102.2010 | *Anhang 2* |  | keine GEB-Pflicht |  | [15-1] |
+| 1102.9011 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1102.9044 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
 | 1102.9051 | **25.60** |  | keine GEB-Pflicht |  | [15-1] |
-| 1102.9061 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
+| 1102.9061 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
 | 1103.1119 | **23.40** |  | keine GEB-Pflicht |  | [15-1] |
-| 1103.1199 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1103.1390 | Anhang 2 |  | keine GEB-Pflicht |  | [15-1] |
-| 1103.1919 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1103.1929 | Anhang 2 |  | keine GEB-Pflicht |  | [15-1] |
+| 1103.1199 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1103.1390 | *Anhang 2* |  | keine GEB-Pflicht |  | [15-1] |
+| 1103.1919 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1103.1929 | *Anhang 2* |  | keine GEB-Pflicht |  | [15-1] |
 | 1103.1939 | **26.10** |  | keine GEB-Pflicht |  | [15-1] |
-| 1103.1992 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1103.1999 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1103.2019 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1103.2029 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1103.2099 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.1290 | Anhang 2 |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.1919 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.1929 | Anhang 2 |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.1992 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.1999 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.2220 | Anhang 2 |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.2390 | Anhang 2 |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.2913 | **28.00** |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.2918 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.2922 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.2932 | Anhang 2 |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.2992 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.2999 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1104.3089 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1107.1012 | **27.50** |  | [15-2] |  | [15-1] |
-| 1107.1092 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1107.1093 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1107.2012 | **27.50** |  | [15-2] |  | [15-1] |
-| 1107.2092 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1107.2093 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
-| 1107.2099 | **27.50** |  | keine GEB-Pflicht |  | [15-1] |
+| 1103.1992 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1103.1999 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1103.2019 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1103.2029 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1103.2099 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.1290 | *Anhang 2* |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.1919 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.1929 | *Anhang 2* |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.1992 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.1999 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.2220 | *Anhang 2* |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.2390 | *Anhang 2* |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.2913 | **33.70** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.2918 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.2922 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.2932 | *Anhang 2* |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.2992 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.2999 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1104.3089 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1107.1012 | **32.80** |  | [15-2] |  | [15-1] |
+| 1107.1092 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1107.1093 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1107.2012 | **32.80** |  | [15-2] |  | [15-1] |
+| 1107.2092 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1107.2093 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
+| 1107.2099 | **32.80** |  | keine GEB-Pflicht |  | [15-1] |
 | 1201.9099 | **0.10** |  | keine GEB-Pflicht |  |  |
 | 1202.4199 | **0.10** |  | keine GEB-Pflicht |  |  |
 | 1202.4299 | **0.10** |  | keine GEB-Pflicht |  |  |
@@ -2725,6 +2725,7 @@ Anhang 3
 | 07.4 | Butter und andere Fettstoffe aus der Milch | 100 |
 | 07.4.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2022: ab 15. Februar bis 31. Dezember 2022 | <br>1000 |
 | 07.4.2 | Vorübergehende Erhöhung des Teilzollkontingents für 2022: ab 1. April bis 31. Dezember 2022 | <br>2000 |
+| 07.4.3 | Vorübergehende Erhöhung des Teilzollkontingents für 2022: ab 1. Juli bis 31. Dezember 2022 | **1000** |
 | 07.5 | «Fontalkontingent» | **2624** |
 |  |  | [4] |
 | 07.6 | Übrige Milchprodukte | **[5]** |
@@ -2758,18 +2759,18 @@ Anhang 3
 | Nummer des Zollkontingents | Erzeugnis | Umfang des Zollkontingents (Tonnen) |
 |---|---|---|
 | **[1]** | **[1]** | **[1]** |
-| 14 | Kartoffeln und Kartoffelprodukte, in Kartoffeläquivalenten, davon: | **23 750** |
-| 14.1 | Saatkartoffeln | **4000** |
-| 14.1.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. Januar bis 31. Dezember 2022 | 3000 |
-| 14.2 | Veredelungskartoffeln | **9250** |
-| 14.2.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. Januar bis 30. Juni 2022 | 25 000 |
-| 14.2.2 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. März bis 30. Juni 2022 | **20 000** |
-| 14.3 | Speisekartoffeln | **6500** |
-| 14.3.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. März bis 15. Juli 2022 | **20 000** |
-| 14.3.2 | Vorübergehende Erhöhung des Teilzollkontingents<br>für 2022: 15. Mai bis 31. Juli 2022 | **5000** |
-| 14.4 | Kartoffelprodukte, davon: | **4000** |
-| 14.4.1 | Warenkategorie Halbfabrikate | **1500** |
-| 14.4.2 | Warenkategorie Fertigprodukte | **2500** |
+| **14** | **Kartoffeln und Kartoffelprodukte, in Kartoffeläquivalenten, davon:** | **23 750** |
+| **14.1** | **Saatkartoffeln** | **4000** |
+| **14.1.1** | **Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. Januar bis 31. Dezember 2022** | **3000** |
+| **14.2** | **Veredelungskartoffeln** | **9250** |
+| **14.2.1** | **Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. Januar bis 30. Juni 2022** | **25 000** |
+| **14.2.2** | **Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. März bis 30. Juni 2022** | **20 000** |
+| **14.3** | **Speisekartoffeln** | **6500** |
+| **14.3.1** | **Vorübergehende Erhöhung des Teilzollkontingents <br>für 2022: 1. März bis 15. Juli 2022** | **20 000** |
+| **14.3.2** | **Vorübergehende Erhöhung des Teilzollkontingents<br>für 2022: 15. Mai bis 31. Juli 2022** | **5000** |
+| **14.4** | **Kartoffelprodukte, davon:** | **4000** |
+| **14.4.1** | **Warenkategorie Halbfabrikate** | **1500** |
+| **14.4.2** | **Warenkategorie Fertigprodukte** | **2500** |
 | **[1]****Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz (SR***0.631.256.934.953***) werden nicht an die zu verteilende Kontingentsmenge angerechnet.** |  |  |
 
 ## 8. Marktordnung Frisches Gemüse
@@ -2817,6 +2818,7 @@ Anhang 3
 | 27 | Brotgetreide | 70 000 |
 |  |  | **[2]** |
 | 27.1 | Vorübergehende Erhöhung des Zollkontingents für 2022 | 40 000 |
+| 27.2 | Vorübergehende Erhöhung des Zollkontingents für 2022 | 20 000 |
 | 28 | Grobgetreide zur menschlichen Ernährung | 70 000 |
 |  |  | **[2]** |
 | [tab]**[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen<br>nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz (SR***0.631.256.934.953***) werden nicht an die zu verteilende Kontingentsmenge angerechnet.**[tab]**[2] Die Überschreitung der Zollkontingentsmenge ist möglich** |  |  |
@@ -2844,6 +2846,8 @@ Anhang 4
 | 20 000 t brutto | 1. April – 31. Dezember |
 | 20 000 t brutto | 3. Mai – 31. Dezember |
 | 20 000 t brutto | 1. Juni – 31. Dezember |
+| 10 000 t brutto | 1. September – 31. Dezember |
+| 10 000 t brutto | 3. November – 31. Dezember |
 
 Anhang 5
 
