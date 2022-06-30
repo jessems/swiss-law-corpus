@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "951.1"
 title: "Kantonalbankgesetz"
 lang: "de"
-version: "2020-05-01"
-source: "https://zh.odat.ch/cc/951.1-108.html"
+version: "2022-07-01"
+source: "https://zh.odat.ch/cc/951.1-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22175"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -46,7 +46,7 @@ Das Grundkapital besteht aus dem Dotationskapital.
 
 Weitere eigene Mittel beschafft sich die Bank durch die Äufnung von Reserven sowie durch Aufnahme von nachrangigen Verbindlichkeiten.
 
-###### § 6[^3] Staatsgarantie
+###### § 6[^5] Staatsgarantie
 
 <sup>1</sup> Der Kanton[^3] haftet für alle Verbindlichkeiten der Bank, soweit ihre eigenen Mittel nicht ausreichen.
 
@@ -56,7 +56,9 @@ Weitere eigene Mittel beschafft sich die Bank durch die Äufnung von Reserven so
 
 <sup>4</sup> Der Bankrat erlässt ein Reglement über die Entschädigung, welches vom Kantonsrat zu genehmigen ist.
 
-<sup>5</sup> Die Entschädigung fliesst in den Fonds zur Absicherung der Staatsgarantie.
+<sup>5</sup> Die Entschädigung wird bei der Berechnung des mittelfristigen Ausgleichs der Rechnung des Kantons nicht berücksichtigt.
+
+<sup>6</sup> Der Regierungsrat weist die Summe aller von der Kantonalbank geleisteten Entschädigungen im Geschäftsbericht aus.
 
 # Dritter Abschnitt: Geschäftskreis
 
@@ -91,11 +93,11 @@ Weitere eigene Mittel beschafft sich die Bank durch die Äufnung von Reserven so
 
 ###### § 10[^3] Einzelheiten der Geschäftstätigkeit
 
-Der Bankrat regelt die Einzelheiten der Geschäftstätigkeit im Organisationsreglement[^5].
+Der Bankrat regelt die Einzelheiten der Geschäftstätigkeit im Organisationsreglement[^6].
 
 # Vierter Abschnitt: Oberaufsicht
 
-###### § 11[^6] Kantonsrat
+###### § 11[^7] Kantonsrat
 
 <sup>1</sup> Die Bank steht unter der Oberaufsicht des Kantonsrates.
 
@@ -127,13 +129,13 @@ Der Bankrat regelt die Einzelheiten der Geschäftstätigkeit im Organisationsreg
 - 6. die Überwachung der Erfüllung des Leistungsauftrags,
 - 7. die Überwachung der Einhaltung der Entschädigungsregelung für die Mitglieder des Bankrats.
 
-<sup>4</sup> Die Kommission verfügt über die Informationsrechte der Aufsichtskommissionen gemäss Kantonsratsgesetz[^7]. Die Bank erteilt der Kommission die Auskünfte und gibt ihr die Unterlagen heraus, die sie zur Erfüllung ihrer Aufgaben benötigt.[^8]
+<sup>4</sup> Die Kommission verfügt über die Informationsrechte der Aufsichtskommissionen gemäss Kantonsratsgesetz[^8]. Die Bank erteilt der Kommission die Auskünfte und gibt ihr die Unterlagen heraus, die sie zur Erfüllung ihrer Aufgaben benötigt.[^9]
 
-###### § 13[^9]
+###### § 13[^10]
 
 # Fünfter Abschnitt: Organisation
 
-###### § 14[^6] Bankorgane
+###### § 14[^7] Bankorgane
 
 <sup>1</sup> Die Organe der Bank sind:
 
@@ -144,9 +146,9 @@ Der Bankrat regelt die Einzelheiten der Geschäftstätigkeit im Organisationsreg
 
 <sup>2</sup> Der Kantonsrat erlässt ein Reglement über die Vorbereitung und Durchführung der Wahlen für die Mitglieder des Bankrates und des Bankpräsidiums.[^4]
 
-<sup>3</sup> Die Mitglieder des Kantonsrates, des Regierungsrates und der obersten kantonalen Gerichte sowie Mitglieder von Steuerbehörden, Steuerbeamte und für andere Banken tätige Personen dürfen dem Bankrat und dem Bankpräsidium nicht angehören. Vereinbar mit der Zugehörigkeit zu einem Bankorgan ist dagegen die Tätigkeit in Finanzinstituten, an denen die Bank beteiligt ist.[^10]
+<sup>3</sup> Die Mitglieder des Kantonsrates, des Regierungsrates und der obersten kantonalen Gerichte sowie Mitglieder von Steuerbehörden, Steuerbeamte und für andere Banken tätige Personen dürfen dem Bankrat und dem Bankpräsidium nicht angehören. Vereinbar mit der Zugehörigkeit zu einem Bankorgan ist dagegen die Tätigkeit in Finanzinstituten, an denen die Bank beteiligt ist.[^11]
 
-<sup>4</sup> Im Übrigen werden die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte[^11] sinngemäss angewendet.
+<sup>4</sup> Im Übrigen werden die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte[^12] sinngemäss angewendet.
 
 ###### § 15 Bankrat
 
@@ -165,15 +167,15 @@ Der Bankrat regelt die Einzelheiten der Geschäftstätigkeit im Organisationsreg
 - 7. der Erlass von Richtlinien, welche die Erfüllung des Leistungsauftrags im Einzelnen umschreiben, unter Vorbehalt der Genehmigung durch den Kantonsrat,
 - 8. der Erlass des Reglements über die Entschädigungen der Mitglieder des Bankrats, unter Vorbehalt der Genehmigung durch den Kantonsrat,
 - 9. [^3] der Erlass von Spezialreglementen,
-- 10. [^3] die Errichtung und Aufhebung von Zweigniederlassungen im Sinne von Art. 935 OR[^12] und von Zweigstellen, die Gründung, der Erwerb und die Veräusserung von Tochtergesellschaften und anderen wesentlichen Beteiligungen sowie die Errichtung von Stiftungen,
+- 10. [^3] die Errichtung und Aufhebung von Zweigniederlassungen im Sinne von Art. 935 OR[^13] und von Zweigstellen, die Gründung, der Erwerb und die Veräusserung von Tochtergesellschaften und anderen wesentlichen Beteiligungen sowie die Errichtung von Stiftungen,
 - 11. die Genehmigung des Budgets und der Jahresplanung,
 - 12. die Verabschiedung der Jahresrechnung und des Geschäftsberichts zuhanden des Kantonsrates sowie der weiteren Berichte des Bankrats zuhanden der kantonsrätlichen Kommission,
-- 13. der Entscheid über die dem Bankrat gemäss Organisationsreglement[^5] vorbehaltenen Gegenstände,
+- 13. der Entscheid über die dem Bankrat gemäss Organisationsreglement[^6] vorbehaltenen Gegenstände,
 - 14. der Entscheid über die dem Bankrat gemäss Bundesrecht vorbehaltenen Gegenstände.
 
-###### § 15a[^13] Ausschüsse
+###### § 15a[^14] Ausschüsse
 
-<sup>1</sup> Der Bankrat bildet Ausschüsse, welchen er Aufgaben im Bereich der Oberleitung und der Oberaufsicht überträgt. Die Aufgaben und Befugnisse werden im Organisationsreglement[^5] umschrieben.
+<sup>1</sup> Der Bankrat bildet Ausschüsse, welchen er Aufgaben im Bereich der Oberleitung und der Oberaufsicht überträgt. Die Aufgaben und Befugnisse werden im Organisationsreglement[^6] umschrieben.
 
 <sup>2</sup> Zu bilden sind insbesondere:
 
@@ -186,17 +188,17 @@ Der Bankrat regelt die Einzelheiten der Geschäftstätigkeit im Organisationsreg
 
 ###### § 16[^3] Bankpräsidium
 
-<sup>1</sup> Das Bankpräsidium besteht aus der Präsidentin oder dem Präsidenten und den beiden Vizepräsidentinnen oder Vizepräsidenten des Bankrates.[^6]
+<sup>1</sup> Das Bankpräsidium besteht aus der Präsidentin oder dem Präsidenten und den beiden Vizepräsidentinnen oder Vizepräsidenten des Bankrates.[^7]
 
-<sup>2</sup> Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich. Vollendet ein Mitglied des Bankpräsidiums während einer Amtsdauer das 65. Altersjahr, so endet seine Amtszeit mit Ablauf der Amtsdauer. Im Übrigen besteht für die Mitglieder des Bankpräsidiums keine Amtszeitbeschränkung.[^14]
+<sup>2</sup> Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich. Vollendet ein Mitglied des Bankpräsidiums während einer Amtsdauer das 65. Altersjahr, so endet seine Amtszeit mit Ablauf der Amtsdauer. Im Übrigen besteht für die Mitglieder des Bankpräsidiums keine Amtszeitbeschränkung.[^15]
 
 <sup>3</sup> Dem Bankpräsidium steht zu:
 
 - 1. die unmittelbare Aufsicht über die Geschäftsführung,
 - 2. die Überwachung des Vollzugs der Bankratsbeschlüsse,
-- 3. [^6] die Ernennung und Entlassung der nicht vom Bankrat gewählten Mitglieder des Direktionskaders,
+- 3. [^7] die Ernennung und Entlassung der nicht vom Bankrat gewählten Mitglieder des Direktionskaders,
 - 4. die Erledigung von unaufschiebbaren Geschäften, die in die Zuständigkeit des Bankrates fallen, wobei in solchen Fällen nachträglich die Genehmigung des Bankrates einzuholen ist,
-- 5. [^6] der Entscheid über die dem Bankpräsidium gemäss Organisationsreglement[^5] vorbehaltenen Gegenstände.
+- 5. [^7] der Entscheid über die dem Bankpräsidium gemäss Organisationsreglement[^6] vorbehaltenen Gegenstände.
 
 ###### § 17[^3] Generaldirektion
 
@@ -210,9 +212,9 @@ Der Bankrat regelt die Einzelheiten der Geschäftstätigkeit im Organisationsreg
 
 <sup>1</sup> Als Revisionsstelle amtet eine von der Eidgenössischen Finanzmarktaufsicht anerkannte Prüfgesellschaft, die gleichzeitig die Aufgaben einer Prüfgesellschaft nach den Finanzmarktgesetzen wahrnimmt. Die Amtsdauer der Revisionsstelle beträgt zwei Jahre und beginnt mit dem auf die Wahl folgenden Geschäftsjahr. Wiederwahl ist möglich.
 
-<sup>2</sup> Die Revisionsstelle prüft, ob die Buchführung, die Jahresrechnung und die Gewinnverteilung den gesetzlichen Vorschriften entsprechen. Sie berichtet zuhanden des Kantonsrates schriftlich über das Ergebnis ihrer Prüfung und empfiehlt Abnahme, mit oder ohne Einschränkung, oder Rückweisung der Jahresrechnung. Sie erstattet den Spezialbericht im Sinne von § 12 Abs. 3 Ziff. 5 zuhanden der kantonsrätlichen Kommission. Als Prüfgesellschaft im Sinne von Art. 24 Abs. 1 des Bundesgesetzes vom 22. Juni 2007 über die Eidgenössische Finanzmarktaufsicht (FINMAG)[^15] führt sie die gemäss den Finanzmarktgesetzen vorgeschriebenen Prüfungen durch.
+<sup>2</sup> Die Revisionsstelle prüft, ob die Buchführung, die Jahresrechnung und die Gewinnverteilung den gesetzlichen Vorschriften entsprechen. Sie berichtet zuhanden des Kantonsrates schriftlich über das Ergebnis ihrer Prüfung und empfiehlt Abnahme, mit oder ohne Einschränkung, oder Rückweisung der Jahresrechnung. Sie erstattet den Spezialbericht im Sinne von § 12 Abs. 3 Ziff. 5 zuhanden der kantonsrätlichen Kommission. Als Prüfgesellschaft im Sinne von Art. 24 Abs. 1 des Bundesgesetzes vom 22. Juni 2007 über die Eidgenössische Finanzmarktaufsicht (FINMAG)[^16] führt sie die gemäss den Finanzmarktgesetzen vorgeschriebenen Prüfungen durch.
 
-###### § 19[^6] Inspektorat
+###### § 19[^7] Inspektorat
 
 <sup>1</sup> Die interne Revision wird durch ein von der Generaldirektion unabhängiges, dem Bankrat direkt unterstelltes Inspektorat durchgeführt. Das Inspektorat berichtet dem Bankpräsidium und dem Prüfungsausschuss zuhanden des Bankrats.
 
@@ -222,27 +224,27 @@ Der Bankrat regelt die Einzelheiten der Geschäftstätigkeit im Organisationsreg
 
 Die Bank wird durch die Mitglieder des Bankpräsidiums und der Generaldirektion sowie die übrigen Zeichnungsberechtigten vertreten.
 
-###### § 21[^9]
+###### § 21[^10]
 
 ###### § 22 Eigengeschäfte des Personals
 
 Den Mitgliedern der Organe und den Angestellten der Bank sind Geschäfte untersagt, bei denen unverhältnismässige Risiken eingegangen werden.
 
-###### § 23[^6] Weitere Bestimmungen
+###### § 23[^7] Weitere Bestimmungen
 
-Weitere Bestimmungen über die Organisation enthält das Organisationsreglement[^5].
+Weitere Bestimmungen über die Organisation enthält das Organisationsreglement[^6].
 
 # Sechster Abschnitt: Zweigstellen
 
 ###### § 24[^3] Zweigniederlassungen und Zweigstellen
 
-Die Bank betreibt Zweigniederlassungen und Zweigstellen, deren Geschäftskreis und Organisation sich nach dem Organisationsreglement[^5] richten.
+Die Bank betreibt Zweigniederlassungen und Zweigstellen, deren Geschäftskreis und Organisation sich nach dem Organisationsreglement[^6] richten.
 
 # Siebter Abschnitt: Haftung
 
 ###### § 25[^3] Haftung
 
-Die Mitglieder der Organe der Bank haften der Bank und dem Kanton sowie den Gläubigerinnen und den Gläubigern nachrangiger Verbindlichkeiten nach den Bestimmungen des Aktienrechts (Art. 752–760 OR[^12]). Ansprüche aus dieser Haftung sind beim Verwaltungsgericht geltend zu machen. Kanton und Bank werden dabei vom Kantonsrat vertreten.
+Die Mitglieder der Organe der Bank haften der Bank und dem Kanton sowie den Gläubigerinnen und den Gläubigern nachrangiger Verbindlichkeiten nach den Bestimmungen des Aktienrechts (Art. 752–760 OR[^13]). Ansprüche aus dieser Haftung sind beim Verwaltungsgericht geltend zu machen. Kanton und Bank werden dabei vom Kantonsrat vertreten.
 
 # Achter Abschnitt: Gewinnverteilung
 
@@ -266,7 +268,7 @@ Der Kanton verwendet die Dividende zunächst zur Bestreitung der Kapitalkosten f
 
 ###### § 28
 
-<sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung. Es tritt nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung in Kraft[^16].
+<sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung. Es tritt nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung in Kraft[^17].
 
 <sup>2</sup> Auf den gleichen Zeitpunkt wird das Gesetz über die Zürcher Kantonalbank vom 28. Mai 1978 (teilrevidiert am 4. Juni 1989) aufgehoben.
 
@@ -274,16 +276,17 @@ Der Kanton verwendet die Dividende zunächst zur Bestreitung der Kapitalkosten f
 [^2]: OS 54, 353.
 [^3]: Fassung gemäss G vom 26. Mai 2014 (OS 69, 477; ABl 2013-02-08). In Kraft seit 1. Januar 2015.
 [^4]: Eingefügt durch G vom 26. Mai 2014 (OS 69, 477; ABl 2013-02-08). In Kraft seit 1. Januar 2015.
-[^5]: Nicht in LS.
-[^6]: Fassung gemäss G vom 30. Juni 2003 (OS 58, 244). In Kraft seit 1. Januar 2005 (OS 59, 141).
-[^7]: LS 171.1.
-[^8]: Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft seit 1. Mai 2020.
-[^9]: Aufgehoben durch G vom 26. Mai 2014 (OS 69, 477; ABl 2013-02-08). In Kraft seit 1. Januar 2015.
-[^10]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 588; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^11]: Fassung gemäss G über die politischen Rechte vom 1. September 2003 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^12]: SR 220.
-[^13]: Eingefügt durch G vom 30. Juni 2003 (OS 58, 244). In Kraft seit 1. Januar 2005 (OS 59, 141).
-[^14]: Eingefügt durch G vom 14. März 2005 (OS 60, 295). In Kraft seit 1. Oktober 2005.
-[^15]: SR 956.1.
-[^16]: In Kraft seit 1. Januar 1998 (OS 54, 416).
-[^17]: Fassung gemäss G vom 14. März 2005 (OS 60, 295). In Kraft seit 1. Oktober 2005.
+[^5]: Fassung gemäss G vom 15. November 2021 (OS 77, 249; ABl 2020-06-12). In Kraft seit 1. Juli 2022.
+[^6]: Nicht in LS.
+[^7]: Fassung gemäss G vom 30. Juni 2003 (OS 58, 244). In Kraft seit 1. Januar 2005 (OS 59, 141).
+[^8]: LS 171.1.
+[^9]: Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft seit 1. Mai 2020.
+[^10]: Aufgehoben durch G vom 26. Mai 2014 (OS 69, 477; ABl 2013-02-08). In Kraft seit 1. Januar 2015.
+[^11]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 588; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^12]: Fassung gemäss G über die politischen Rechte vom 1. September 2003 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
+[^13]: SR 220.
+[^14]: Eingefügt durch G vom 30. Juni 2003 (OS 58, 244). In Kraft seit 1. Januar 2005 (OS 59, 141).
+[^15]: Eingefügt durch G vom 14. März 2005 (OS 60, 295). In Kraft seit 1. Oktober 2005.
+[^16]: SR 956.1.
+[^17]: In Kraft seit 1. Januar 1998 (OS 54, 416).
+[^18]: Fassung gemäss G vom 14. März 2005 (OS 60, 295). In Kraft seit 1. Oktober 2005.
