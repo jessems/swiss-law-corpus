@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Verordnung vom 11. Dezember 1978 über die Bekanntgabe von Preisen (Preisbekanntgabeverordnung, PBV)"
 short: "PBV"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20210701/de/xml/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20210701-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20220701/de/xml/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20220701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Bekanntgabe von Preisen
 
 (Preisbekanntgabeverordnung, PBV)**<sup>[^1]</sup>**
 
-vom 11. Dezember 1978 (Stand am 1. Juli 2021)
+vom 11. Dezember 1978 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -49,17 +49,17 @@ Die Verordnung gilt für:
 
 ###### Art. 3 Bekanntgabepflicht
 
-<sup>1</sup> Für Waren, die der Konsumentin oder dem Konsumenten zum Kauf angeboten werden, ist der tatsächlich zu bezahlende Preis in Schweizerfranken (Detailpreis) bekanntzugeben.
+<sup>1</sup> Werden den Konsumentinnen und Konsumenten Waren zum Kauf angeboten, so muss mit dem Angebot stets der tatsächlich zu bezahlende Preis in Schweizerfranken (Detailpreis) bekanntgegeben werden.[^8]
 
 <sup>2</sup> Die Bekanntgabepflicht gilt auch für kaufähnliche Rechtsgeschäfte.
 
 <sup>3</sup> Sie gilt nicht für Waren, die an Versteigerungen, Auktionen und ähnlichen Veranstaltungen verkauft werden.
 
-###### Art. 4 Öffentliche Abgaben, Urheberrechtsvergütungen,<br>vorgezogene Entsorgungsbeiträge, Vergünstigungen[^8]
+###### Art. 4 Öffentliche Abgaben, Urheberrechtsvergütungen, <br>vorgezogene Entsorgungsbeiträge, Vergünstigungen[^9]
 
-<sup>1</sup> Überwälzte öffentliche Abgaben, Urheberrechtsvergütungen, vorgezogene Entsorgungsbeiträge sowie weitere nicht frei wählbare Zuschläge jeglicher Art müssen im Detailpreis inbegriffen sein.[^9]
+<sup>1</sup> Überwälzte öffentliche Abgaben, Urheberrechtsvergütungen, vorgezogene Entsorgungsbeiträge sowie weitere nicht frei wählbare Zuschläge jeglicher Art, namentlich für Reservation, Service oder Bearbeitung, müssen im Detailpreis inbegriffen sein. Versandkosten dürfen separat bekanntgegeben werden.[^10]
 
-<sup>1bis</sup> Bei Änderung des Mehrwertsteuersatzes muss innert drei Monaten nach deren Inkrafttreten die Preisanschrift angepasst werden. Die Konsumentinnen und Konsumenten sind während dieser Frist mit einem gut sichtbaren Hinweis darüber in Kenntnis zu setzen, dass in der Preisanschrift die Steuersatzänderung noch nicht berücksichtigt ist.[^10]
+<sup>1bis</sup> Bei Änderung des Mehrwertsteuersatzes muss innert drei Monaten nach deren Inkrafttreten die Preisanschrift angepasst werden. Die Konsumentinnen und Konsumenten sind während dieser Frist mit einem gut sichtbaren Hinweis darüber in Kenntnis zu setzen, dass in der Preisanschrift die Steuersatzänderung noch nicht berücksichtigt ist.[^11]
 
 <sup>2</sup> Vergünstigungen wie Rabatte, Rabattmarken oder Rückvergütungen, die erst nach dem Kauf realisiert werden können, sind gesondert bekanntzugeben und zu beziffern.
 
@@ -67,7 +67,7 @@ Die Verordnung gilt für:
 
 ###### Art. 5 Bekanntgabepflicht
 
-<sup>1</sup> Für messbare Waren, die der Konsumentin oder dem Konsumenten zum Kauf angeboten werden, ist der Grundpreis bekanntzugeben.
+<sup>1</sup> Werden den Konsumentinnen und Konsumenten messbare Waren zum Kauf angeboten, so muss mit dem Angebot stets der Grundpreis bekanntgegeben werden.[^12]
 
 <sup>2</sup> Für vorverpackte Ware sind Detail- und Grundpreis bekanntzugeben.
 
@@ -77,14 +77,14 @@ Der Grundpreis muss nicht angegeben werden bei:
 
 - a. Verkauf per Stück oder nach Stückzahl;
 - b. Verkauf von 1, 2 oder 5 Liter, Kilogramm, Meter, Quadratmeter oder Kubikmeter und ihrer dezimalen Vielfachen und Teile;
-- c.[^11] Spirituosen in Behältern mit einem Nenninhalt von 35 und 70 cl;
+- c.[^13] Spirituosen in Behältern mit einem Nenninhalt von 35 und 70 cl;
 - d. Fertigpackungen mit einem Nettogewicht oder einem Abtropfgewicht von 25, 125, 250 und 2500 g;
 - e. Kombinationspackungen, Mehrteilpackungen und Geschenkpackungen;
 - f. Lebensmittelkonserven, die aus einer Mischung von festen Produkten bestehen, sofern die Gewichte der Bestandteile angegeben werden;
-- g.[^12] Waren in Fertigpackungen, deren Detailpreis nicht mehr als 2 Franken beträgt;
+- g.[^14] Waren in Fertigpackungen, deren Detailpreis nicht mehr als 2 Franken beträgt;
 - h. Waren in Fertigpackungen, deren Grundpreis je Kilogramm oder Liter bei Lebensmitteln 150 Franken und bei den übrigen Waren 750 Franken übersteigt;
 - i. gastgewerblichen Betrieben;
-- j.[^13] Fertigpackungen von Arzneimitteln der Abgabekategorien A und B nach den Artikeln 41 und 42 der Arzneimittelverordnung vom 21. September 2018[^14] sowie der Abgabekategorie C nach Artikel 25 der Arzneimittelverordnung vom 17. Oktober 2001[^15].
+- j.[^15] Fertigpackungen von Arzneimitteln der Abgabekategorien A und B nach den Artikeln 41 und 42 der Arzneimittelverordnung vom 21. September 2018[^16] sowie der Abgabekategorie C nach Artikel 25 der Arzneimittelverordnung vom 17. Oktober 2001[^17].
 
 ###### Art. 6 Messbare Waren und Grundpreis
 
@@ -92,7 +92,7 @@ Der Grundpreis muss nicht angegeben werden bei:
 
 <sup>2</sup> Als Grundpreis gilt der dem Detailpreis zugrundeliegende Preis je Liter, Kilogramm, Meter, Quadratmeter, Kubikmeter oder eines dezimalen Vielfachen oder eines dezimalen Teiles davon.
 
-<sup>3</sup> Wird bei Lebensmittelkonserven in Anwendung von Artikel 16 der Mengenangabeverordnung vom 5. September 2012[^16] das Abtropfgewicht angegeben, so bezieht sich der Grundpreis auf das Abtropfgewicht.[^17]
+<sup>3</sup> Wird bei Lebensmittelkonserven in Anwendung von Artikel 16 der Mengenangabeverordnung vom 5. September 2012[^18] das Abtropfgewicht angegeben, so bezieht sich der Grundpreis auf das Abtropfgewicht.[^19]
 
 ## 3. Abschnitt: Art und Weise der Bekanntgabe
 
@@ -102,7 +102,7 @@ Der Grundpreis muss nicht angegeben werden bei:
 
 <sup>2</sup> Sie können in anderer leicht zugänglicher und gut lesbarer Form bekanntgegeben werden (Regalanschrift, Anschlag von Preislisten, Auflage von Katalogen usw.), wenn die Anschrift an der Ware selbst wegen der Vielzahl preisgleicher Waren oder aus technischen Gründen nicht zweckmässig ist.
 
-<sup>3</sup> Die Bekanntgabe nach Absatz 2 ist auch zulässig für Antiquitäten, Kunstgegenstände, Orientteppiche, Pelzwaren, Uhren, Schmuck und andere Gegenstände aus Edelmetallen, wenn der Preis 5000 Franken übersteigt.[^18]
+<sup>3</sup> Die Bekanntgabe nach Absatz 2 ist auch zulässig für Antiquitäten, Kunstgegenstände, Orientteppiche, Pelzwaren, Uhren, Schmuck und andere Gegenstände aus Edelmetallen, wenn der Preis 5000 Franken übersteigt.[^20]
 
 ###### Art. 8 Sichtbarkeit und Lesbarkeit
 
@@ -114,7 +114,7 @@ Der Grundpreis muss nicht angegeben werden bei:
 
 <sup>1</sup> Aus der Bekanntgabe muss hervorgehen, auf welches Produkt und welche Verkaufseinheit sich der Detailpreis bezieht.
 
-<sup>2</sup> Die Menge ist nach dem Messgesetz vom 17. Juni 2011[^19] anzugeben.[^20]
+<sup>2</sup> Die Menge ist nach dem Messgesetz vom 17. Juni 2011[^21] anzugeben.[^22]
 
 <sup>3</sup> Weitergehende Bestimmungen über die Spezifizierung in anderen Erlassen bleiben vorbehalten.
 
@@ -124,47 +124,47 @@ Der Grundpreis muss nicht angegeben werden bei:
 
 <sup>1</sup>
 
-Für Dienstleistungen in den folgenden Bereichen sind die tatsächlich zu bezahlenden Preise in Schweizerfranken bekannt zu geben:
+Werden den Konsumentinnen und Konsumenten in den folgenden Bereichen Dienstleistungen angeboten, so muss mit dem Angebot stets der tatsächlich zu bezahlende Preis in Schweizerfranken bekanntgegeben werden:[^23]
 
 - a. Coiffeurgewerbe;
 - b. Garagegewerbe für Serviceleistungen;
 - c. Gastgewerbe und Hotellerie;
-- d.[^21] Kosmetische Institute und Körperpflege;
-- e.[^22] Fitnessinstitute*,* Schwimmbäder, Eisbahnen und andere Sportanlagen;
+- d.[^24] Kosmetische Institute und Körperpflege;
+- e.[^25] Fitnessinstitute*,* Schwimmbäder, Eisbahnen und andere Sportanlagen;
 - f. Taxigewerbe;
 - g. Unterhaltungsgewerbe (Theater, Konzerte, Kinos, Dancings und dgl.), Museen, Ausstellungen, Messen sowie Sportveranstaltungen;
 - h. Vermietung von Fahrzeugen, Apparaten und Geräten;
-- i.[^23] Wäschereien und Textilreinigungen (Hauptverfahren und Standardartikel);
+- i.[^26] Wäschereien und Textilreinigungen (Hauptverfahren und Standardartikel);
 - k. Parkieren und Einstellen von Autos;
 - l. Fotobranche (standardisierte Leistungen in den Bereichen Entwickeln, Kopieren, Vergrössern);
-- m.[^24] Kurswesen;
-- n.[^25] Flug- und Pauschalreisen;
-- o.[^26] die mit der Buchung einer Reise zusammenhängenden und gesondert in Rechnung gestellten Leistungen (Buchung, Reservation, Vermittlung);
-- p.[^27] Fernmeldedienste nach dem Fernmeldegesetz vom 30. April 1997;
-- q.[^28] Dienstleistungen wie Informations-, Beratungs-, Vermarktungs- und Gebührenteilungsdienste, die über Fernmeldedienste erbracht oder angeboten werden, unabhängig davon, ob sie von einer Anbieterin von Fernmeldediensten verrechnet werden;
-- r.[^29] die Kontoeröffnung, -führung und -schliessung, den Zahlungsverkehr im Inland und grenzüberschreitend, Zahlungsmittel (Kreditkarten) sowie den Kauf und Verkauf ausländischer Währungen (Geldwechsel);
-- s.[^30] Teilzeitnutzungsrechte an Immobilien;
-- t.[^31] Dienstleistungen im Zusammenhang mit der Abgabe von Arzneimitteln und Medizinprodukten sowie Dienstleistungen von Tier- und Zahnärzten;
-- u.[^32] Bestattungsinstitute;
-- v.[^33] Notariatsdienstleistungen.
+- m.[^27] Kurswesen;
+- n.[^28] Flug- und Pauschalreisen;
+- o.[^29] die mit der Buchung einer Reise zusammenhängenden und gesondert in Rechnung gestellten Leistungen (Buchung, Reservation, Vermittlung);
+- p.[^30] Fernmeldedienste nach dem Fernmeldegesetz vom 30. April 1997;
+- q.[^31] Dienstleistungen wie Informations-, Beratungs-, Vermarktungs- und Gebührenteilungsdienste, die über Fernmeldedienste erbracht oder angeboten werden, unabhängig davon, ob sie von einer Anbieterin von Fernmeldediensten verrechnet werden;
+- r.[^32] die Kontoeröffnung, -führung und -schliessung, den Zahlungsverkehr im Inland und grenzüberschreitend, Zahlungsmittel (Kreditkarten) sowie den Kauf und Verkauf ausländischer Währungen (Geldwechsel);
+- s.[^33] Teilzeitnutzungsrechte an Immobilien;
+- t.[^34] Dienstleistungen im Zusammenhang mit der Abgabe von Arzneimitteln und Medizinprodukten sowie Dienstleistungen von Tier- und Zahnärzten;
+- u.[^35] Bestattungsinstitute;
+- v.[^36] Notariatsdienstleistungen.
 
-<sup>2</sup> Überwälzte öffentliche Abgaben, Urheberrechtsvergütungen sowie weitere nicht frei wählbare Zuschläge jeglicher Art müssen im Preis enthalten sein. Kurtaxen dürfen separat bekannt gegeben werden.[^34]
+<sup>2</sup> Überwälzte öffentliche Abgaben, Urheberrechtsvergütungen sowie weitere nicht frei wählbare Zuschläge jeglicher Art, namentlich für Reservation, Service oder Bearbeitung, müssen im Preis enthalten sein. Kurtaxen dürfen separat bekanntgegeben werden.[^37]
 
-<sup>3</sup> Bei Änderung des Mehrwertsteuersatzes muss innert drei Monaten nach deren Inkrafttreten die Preisanschrift angepasst werden. Die Konsumentinnen und Konsumenten sind während dieser Frist mit einem gut sichtbaren Hinweis darüber in Kenntnis zu setzen, dass die Steuersatzänderung in der Preisanschrift noch nicht berücksichtigt ist.[^35]
+<sup>3</sup> Bei Änderung des Mehrwertsteuersatzes muss innert drei Monaten nach deren Inkrafttreten die Preisanschrift angepasst werden. Die Konsumentinnen und Konsumenten sind während dieser Frist mit einem gut sichtbaren Hinweis darüber in Kenntnis zu setzen, dass die Steuersatzänderung in der Preisanschrift noch nicht berücksichtigt ist.[^38]
 
 ###### Art. 11 Art und Weise der Bekanntgabe
 
 <sup>1</sup> Preisanschläge, Preislisten, Kataloge usw. müssen leicht zugänglich und gut lesbar sein.
 
-<sup>1bis</sup> ...[^36]
+<sup>1bis</sup> …[^39]
 
 <sup>2</sup> Aus der Bekanntgabe muss hervorgehen, auf welche Art und Einheit der Dienstleistung oder auf welche Verrechnungssätze sich der Preis bezieht.
 
-<sup>3</sup> In gastgewerblichen Betrieben muss aus der Bekanntgabe des Preises für Getränke hervorgehen, auf welche Menge sich der Preis bezieht. Die Mengenangabe ist nicht erforderlich bei Heissgetränken, Cocktails und mit Wasser angesetzten oder mit Eis vermischten Getränken.[^37]
+<sup>3</sup> In gastgewerblichen Betrieben muss aus der Bekanntgabe des Preises für Getränke hervorgehen, auf welche Menge sich der Preis bezieht. Die Mengenangabe ist nicht erforderlich bei Heissgetränken, Cocktails und mit Wasser angesetzten oder mit Eis vermischten Getränken.[^40]
 
-<sup>4</sup> In Betrieben, die gewerbsmässig Personen beherbergen, ist der Preis für Übernachtung mit oder ohne Frühstück, für Halb- oder Vollpension dem Gast mündlich oder schriftlich bekanntzugeben.[^38]
+<sup>4</sup> In Betrieben, die gewerbsmässig Personen beherbergen, ist der Preis für Übernachtung mit oder ohne Frühstück, für Halb- oder Vollpension dem Gast mündlich oder schriftlich bekanntzugeben.[^41]
 
-###### Art. 11a[^39] Art und Weise der mündlichen Preisbekanntgabe<br>bei Mehrwertdiensten
+###### Art. 11a[^42] Art und Weise der mündlichen Preisbekanntgabe<br>bei Mehrwertdiensten
 
 <sup>1</sup> Beträgt bei Dienstleistungen nach Artikel 10 Absatz 1 Buchstabe q die Grundgebühr oder der Preis pro Minute mehr als zwei Franken, so sind die Konsumentinnen oder Konsumenten mündlich, vorgängig, klar und kostenlos über den Preis zu informieren. Die Information hat zumindest in der Sprache des Dienstangebots zu erfolgen.
 
@@ -178,9 +178,9 @@ Für Dienstleistungen in den folgenden Bereichen sind die tatsächlich zu bezahl
 
 <sup>6</sup> Übersteigen die fixen Gebühren zehn Franken oder der Preis pro Minute fünf Franken, so darf die Dienstleistung nur in Rechnung gestellt werden, wenn die Konsumentinnen und Konsumenten die Annahme des Angebots ausdrücklich bestätigt haben.
 
-<sup>7</sup> Nehmen die Konsumentinnen und Konsumenten einen Auskunftsdienst über die Verzeichnisse nach Artikel 31*a* der Verordnung vom 6. Oktober 1997[^40] über die Adressierungselemente im Fernmeldebereich in Anspruch, so müssen sie unmittelbar vor dem Bezug eines verbundenen Dienstes und unabhängig von der Höhe des Preises über diesen informiert werden.
+<sup>7</sup> Nehmen die Konsumentinnen und Konsumenten einen Auskunftsdienst über die Verzeichnisse nach Artikel 31*a* der Verordnung vom 6. Oktober 1997[^43] über die Adressierungselemente im Fernmeldebereich in Anspruch, so müssen sie unmittelbar vor dem Bezug eines verbundenen Dienstes und unabhängig von der Höhe des Preises über diesen informiert werden.
 
-###### Art. 11a<sup>bis</sup>[^41] Art und Weise der schriftlichen Preisbekanntgabe<br>bei Mehrwertdiensten
+###### Art. 11a<sup>bis</sup>[^44] Art und Weise der schriftlichen Preisbekanntgabe<br>bei Mehrwertdiensten
 
 <sup>1</sup> Die schriftliche Bekanntgabe der Preise für Dienstleistungen nach Artikel 10 Absatz 1 Buchstabe q richtet sich nach Artikel 13*a*.
 
@@ -193,22 +193,22 @@ Wird die Dienstleistung über eine Internet- oder Datenverbindung angeboten, so 
 
 <sup>3</sup> Wird die Dienstleistung über eine Internet- oder Datenverbindung angeboten und über die Rechnung einer Anbieterin von Fernmeldediensten oder über einen Anschluss mit Vorbezahlung abgerechnet, so darf den Konsumentinnen und Konsumenten die Leistung nur in Rechnung gestellt werden, wenn sie die Annahme des Angebots gegenüber ihrer Anbieterin von Fernmeldediensten ausdrücklich bestätigt haben.
 
-###### Art. 11b[^42] Art und Weise der Preisbekanntgabe bei Mehrwertdiensten, <br>die pro Einzelinformation abgerechnet werden
+###### Art. 11b[^45] Art und Weise der Preisbekanntgabe bei Mehrwertdiensten, <br>die pro Einzelinformation abgerechnet werden
 
 <sup>1</sup>
 
-Bei Dienstleistungen nach Artikel 10 Absatz 1 Buchstabe q, die auf einer Anmeldung der Konsumentin oder des Konsumenten beruhen und eine Mehrzahl von Einzelinformationen (wie Text- und Bildmitteilungen, Audio- und Videosequenzen) auslösen können (sog. Push-Dienste), müssen der Konsumentin oder dem Konsumenten vor der Aktivierung des Dienstes kostenlos und unmissverständlich sowohl am Ort der Bekanntgabe als auch auf dem mobilen Endgerät bekanntgegeben werden:[^43]
+Bei Dienstleistungen nach Artikel 10 Absatz 1 Buchstabe q, die auf einer Anmeldung der Konsumentin oder des Konsumenten beruhen und eine Mehrzahl von Einzelinformationen (wie Text- und Bildmitteilungen, Audio- und Videosequenzen) auslösen können (sog. Push-Dienste), müssen der Konsumentin oder dem Konsumenten vor der Aktivierung des Dienstes kostenlos und unmissverständlich sowohl am Ort der Bekanntgabe als auch auf dem mobilen Endgerät bekanntgegeben werden:[^46]
 
 - a. eine allfällige Grundgebühr;
 - b. der Preis pro Einzelinformation;
 - c. das Vorgehen zur Deaktivierung des Dienstes;
-- d.[^44] die maximale Anzahl der Einzelinformationen pro Minute.
+- d.[^47] die maximale Anzahl der Einzelinformationen pro Minute.
 
-<sup>2</sup> Gebühren dürfen erst erhoben werden, nachdem die Konsumentin oder der Konsument die Angaben nach Absatz 1 erhalten und die Annahme des Angebots ausdrücklich auf ihrem oder seinem mobilen Endgerät bestätigt hat.[^45]
+<sup>2</sup> Gebühren dürfen erst erhoben werden, nachdem die Konsumentin oder der Konsument die Angaben nach Absatz 1 erhalten und die Annahme des Angebots ausdrücklich auf ihrem oder seinem mobilen Endgerät bestätigt hat.[^48]
 
-<sup>3</sup> Nach Annahme des Angebots nach Absatz 2 muss der Konsumentin oder dem Konsumenten bei jeder Einzelinformation das Vorgehen zur Deaktivierung des Dienstes kostenlos bekanntgegeben werden. Der Konsumentin oder dem Konsumenten kann die Möglichkeit geboten werden, kostenlos auf diese Benachrichtigung zu verzichten.[^46]
+<sup>3</sup> Nach Annahme des Angebots nach Absatz 2 muss der Konsumentin oder dem Konsumenten bei jeder Einzelinformation das Vorgehen zur Deaktivierung des Dienstes kostenlos bekanntgegeben werden. Der Konsumentin oder dem Konsumenten kann die Möglichkeit geboten werden, kostenlos auf diese Benachrichtigung zu verzichten.[^49]
 
-###### Art. 11c[^47] Art und Weise der Preisbekanntgabe von Flugreisen
+###### Art. 11c[^50] Art und Weise der Preisbekanntgabe von Flugreisen
 
 <sup>1</sup> Wer den Konsumentinnen und Konsumenten in der Schweiz Flugpreise in irgendeiner Form – auch im Internet – für Flugdienste ab einem Flughafen in der Schweiz oder der Europäischen Union anbietet, hat die anwendbaren Tarifbedingungen zu nennen.
 
@@ -234,48 +234,48 @@ Neben dem tatsächlich zu bezahlenden Preis ist mindestens der eigentliche Flugp
 
 # 4. Kapitel: Werbung
 
-###### Art. 13 Preisbekanntgabe in der Werbung im Allgemeinen[^48]
+###### Art. 13 Preisbekanntgabe in der Werbung im Allgemeinen[^51]
 
 <sup>1</sup> Werden in der Werbung Preise aufgeführt oder bezifferte Hinweise auf Preisrahmen oder Preisgrenzen gemacht, so sind die tatsächlich zu bezahlenden Preise bekanntzugeben.
 
-<sup>1bis</sup> ...[^49]
+<sup>1bis</sup> …[^52]
 
-<sup>2</sup> Hersteller, Importeure und Grossisten können Richtpreise bekanntgeben.[^50]
+<sup>2</sup> Hersteller, Importeure und Grossisten können Richtpreise bekanntgeben.[^53]
 
-###### Art. 13a[^51] Preisbekanntgabe in der Werbung für Mehrwertdienste <br>im Fernmeldebereich
+###### Art. 13a[^54] Preisbekanntgabe in der Werbung für Mehrwertdienste <br>im Fernmeldebereich
 
 <sup>1</sup> Werden in der Werbung die Telefonnummer oder sonstige Zeichen- oder Buchstabenfolgen einer entgeltlichen Dienstleistung nach Artikel 10 Absatz 1 Buchstabe q publiziert, so sind der Konsumentin oder dem Konsumenten die Grundgebühr und der Preis pro Minute bekanntzugeben.
 
 <sup>2</sup> Kommt ein anderer Tarifablauf zur Anwendung, so muss die Taxierung unmissverständlich bekannt gegeben werden.
 
-<sup>3</sup> Die Preisinformationen müssen mindestens in der Schriftgrösse der beworbenen Nummer, gut sichtbar und deutlich lesbar in unmittelbarer Nähe der beworbenen Nummer angegeben werden.[^52]
+<sup>3</sup> Die Preisinformationen müssen mindestens in der Schriftgrösse der beworbenen Nummer, gut sichtbar und deutlich lesbar in unmittelbarer Nähe der beworbenen Nummer angegeben werden.[^55]
 
-<sup>4</sup> ...[^53]
+<sup>4</sup> …[^56]
 
 ###### Art. 14 Spezifizierung
 
 <sup>1</sup> Aus der Preisbekanntgabe muss deutlich hervorgehen, auf welche Ware und Verkaufseinheit oder auf welche Art, Einheit und Verrechnungssätze von Dienstleistungen sich der Preis bezieht.
 
-<sup>2</sup> Die Waren und Dienstleistungen sind nach wesentlichen Kriterien wie Marke, Typ, Sorte, Qualität und Eigenschaften gut lesbar oder gut hörbar zu umschreiben.[^54]
+<sup>2</sup> Die Waren und Dienstleistungen sind nach wesentlichen Kriterien wie Marke, Typ, Sorte, Qualität und Eigenschaften gut lesbar oder gut hörbar zu umschreiben.[^57]
 
 <sup>2bis</sup>
 
 Die wesentlichen Kriterien sind im Werbemittel bekanntzugeben. Sie können auch mittels Referenz auf eine digitale Quelle bekanntgegeben werden, wenn:
 
 - a. die Referenz im Werbemittel gut lesbar oder gut hörbar ist; und
-- b. die wesentlichen Kriterien in der digitalen Quelle unmittelbar zugänglich, leicht sichtbar und gut lesbar sind.[^55]
+- b. die wesentlichen Kriterien in der digitalen Quelle unmittelbar zugänglich, leicht sichtbar und gut lesbar sind.[^58]
 
 <sup>3</sup> Die Preisangabe muss sich auf die allenfalls abgebildete oder mit Worten bezeichnete Ware beziehen.
 
 <sup>4</sup> Weitergehende Bestimmungen über die Spezifizierung in anderen Erlassen bleiben vorbehalten.
 
-###### Art. 15[^56] Irreführende Preisbekanntgabe
+###### Art. 15[^59] Irreführende Preisbekanntgabe
 
 Die Bestimmungen über die irreführende Preisbekanntgabe (Art. 16–18) gelten auch für die Werbung.
 
 # 5. Kapitel: Irreführende Preisbekanntgabe
 
-###### Art. 16[^57] Bekanntgabe weiterer Preise
+###### Art. 16[^60] Bekanntgabe weiterer Preise
 
 <sup>1</sup>
 
@@ -285,7 +285,7 @@ Neben dem tatsächlich zu bezahlenden Preis darf der Anbieter einen Vergleichspr
 - b. er die Ware oder die Dienstleistung unmittelbar danach tatsächlich zu diesem Preis anbieten wird (Einführungspreis); oder
 - c. andere Anbieter im zu berücksichtigenden Marktgebiet die überwiegende Menge gleicher Waren oder Dienstleistungen tatsächlich zu diesem Preis anbieten (Konkurrenzvergleich).
 
-<sup>2</sup> Aus der Ankündigung muss beim Einführungspreis und Konkurrenzvergleich die Art des Preisvergleichs hervorgehen. Die Voraussetzungen für die Verwendung von Vergleichspreisen gemäss Absatz 1 sind vom Anbieter auf Verlangen glaubhaft zu machen.[^58]
+<sup>2</sup> Aus der Ankündigung muss beim Einführungspreis und Konkurrenzvergleich die Art des Preisvergleichs hervorgehen. Die Voraussetzungen für die Verwendung von Vergleichspreisen gemäss Absatz 1 sind vom Anbieter auf Verlangen glaubhaft zu machen.[^61]
 
 <sup>3</sup> Der Vergleichspreis nach Absatz 1 Buchstaben a und b darf während der Hälfte der Zeit bekanntgegeben werden, während der er gehandhabt wurde beziehungsweise gehandhabt werden wird, längstens jedoch während zwei Monaten.
 
@@ -295,19 +295,19 @@ Neben dem tatsächlich zu bezahlenden Preis darf der Anbieter einen Vergleichspr
 
 ###### Art. 17 Hinweise auf Preisreduktionen
 
-<sup>1</sup> Bezifferte Hinweise auf Preisreduktionen, Zugaben, Eintausch- und Rücknahmeangebote sowie auf Geschenke und dergleichen werden wie die Bekanntgabe weiterer Preise neben dem tatsächlich zu bezahlenden Preis beurteilt.[^59]
+<sup>1</sup> Bezifferte Hinweise auf Preisreduktionen, Zugaben, Eintausch- und Rücknahmeangebote sowie auf Geschenke und dergleichen werden wie die Bekanntgabe weiterer Preise neben dem tatsächlich zu bezahlenden Preis beurteilt.[^62]
 
-<sup>2</sup> Für solche Hinweise gilt die Pflicht zur Preisbekanntgabe sowie zur Spezifizierung im Sinne dieser Verordnung. Ausgenommen sind Hinweise auf mehrere Produkte, verschiedene Produkte, Produktegruppen oder Sortimente, soweit für sie der gleiche Reduktionssatz oder -betrag gilt.[^60]
+<sup>2</sup> Für solche Hinweise gilt die Pflicht zur Preisbekanntgabe sowie zur Spezifizierung im Sinne dieser Verordnung. Ausgenommen sind Hinweise auf mehrere Produkte, verschiedene Produkte, Produktegruppen oder Sortimente, soweit für sie der gleiche Reduktionssatz oder -betrag gilt.[^63]
 
-<sup>3</sup> Absatz 2 gilt für Dienstleistungen sinngemäss.[^61]
+<sup>3</sup> Absatz 2 gilt für Dienstleistungen sinngemäss.[^64]
 
-###### Art. 18[^62] Hersteller, Importeure und Grossisten
+###### Art. 18[^65] Hersteller, Importeure und Grossisten
 
 <sup>1</sup> Die Bestimmungen über die irreführende Preisbekanntgabe gelten auch für Hersteller, Importeure und Grossisten.
 
-<sup>2</sup> Hersteller, Importeure und Grossisten dürfen Konsumentinnen und Konsumenten Preise oder Richtpreise bekanntgeben oder für Konsumentinnen und Konsumenten bestimmte Preislisten, Preiskataloge und dergleichen zur Verfügung stellen. Sofern es sich um unverbindlich empfohlene Preise handelt, muss darauf deutlich hingewiesen werden. Vorbehalten bleibt die Gesetzgebung des Bundes über Kartelle und andere Wettbewerbsbeschränkungen.[^63]
+<sup>2</sup> Hersteller, Importeure und Grossisten dürfen Konsumentinnen und Konsumenten Preise oder Richtpreise bekanntgeben oder für Konsumentinnen und Konsumenten bestimmte Preislisten, Preiskataloge und dergleichen zur Verfügung stellen. Sofern es sich um unverbindlich empfohlene Preise handelt, muss darauf deutlich hingewiesen werden. Vorbehalten bleibt die Gesetzgebung des Bundes über Kartelle und andere Wettbewerbsbeschränkungen.[^66]
 
-###### Art. 19[^64]
+###### Art. 19[^67]
 
 # 6. Kapitel: Bekanntgabepflichtige
 
@@ -317,7 +317,7 @@ Die Pflicht zur vorschriftsgemässen Bekanntgabe von Preisen und zur vorschrifts
 
 # 7. Kapitel: Strafbestimmungen
 
-###### Art. 21[^65]
+###### Art. 21[^68]
 
 Widerhandlungen gegen diese Verordnung werden nach den Bestimmungen des Bundesgesetzes vom 19. Dezember 1986 gegen den unlauteren Wettbewerb bestraft.
 
@@ -329,9 +329,9 @@ Widerhandlungen gegen diese Verordnung werden nach den Bestimmungen des Bundesge
 
 <sup>2</sup> Das Verfahren richtet sich nach kantonalem Recht.
 
-###### Art. 23[^66] Oberaufsicht durch den Bund
+###### Art. 23[^69] Oberaufsicht durch den Bund
 
-<sup>1</sup> Der Bund führt die Oberaufsicht. Sie wird im Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^67] durch das Staatssekretariat für Wirtschaft (SECO) ausgeübt.
+<sup>1</sup> Der Bund führt die Oberaufsicht. Sie wird im Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^70] durch das Staatssekretariat für Wirtschaft (SECO) ausgeübt.
 
 <sup>2</sup> Das SECO kann Weisungen und Kreisschreiben gegenüber den Kantonen erlassen, von den Kantonen Informationen und Unterlagen einverlangen und Verstösse bei den zuständigen kantonalen Instanzen anzeigen.
 
@@ -339,13 +339,13 @@ Widerhandlungen gegen diese Verordnung werden nach den Bestimmungen des Bundesge
 
 ###### Art. 24 Änderung bisherigen Rechts
 
-...[^68]
+…[^71]
 
 ###### Art. 25 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1979 in Kraft.
 
-# Schlussbestimmung zur Änderung vom 21. Januar 2004[^69]
+# Schlussbestimmung zur Änderung vom 21. Januar 2004[^72]
 
 Bis zum Inkrafttreten von Artikel 4 Absatz 1 sind vorgezogene Entsorgungsbeiträge, die nicht im Detailpreis inbegriffen sind, im Laden, im Schaufenster und in der Werbung gesondert und gut lesbar bekannt zu geben.
 
@@ -356,65 +356,68 @@ Bis zum Inkrafttreten von Artikel 4 Absatz 1 sind vorgezogene Entsorgungsbeiträ
 [^5]: Fassung gemäss Anhang Ziff. 2 der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
 [^6]: Ausdruck gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959). Diese Änderung wurde im ganzen Erlass berücksichtigt.
 [^7]: Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
-[^8]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
-[^9]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).).
-[^10]: Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
-[^11]: Fassung gemäss Art. 39 Ziff. 2 der Mengenangabeverordnung vom 5. Sept. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5275).
-[^12]: Fassung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988 (AS 1988 241).
-[^13]: Eingefügt durch Art. 39 Ziff. 2 der Mengenangabeverordnung vom 5. Sept. 2012 (AS 2012 5275). Fassung gemäss Anhang 8 Ziff. II 6 der Arzneimittel-Bewilligungsverordnung vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5029).
-[^14]: SR 812.212.21
-[^15]: AS 2001 3420
-[^16]: SR 941.204
-[^17]: Fassung gemäss Art. 39 Ziff. 2 der Mengenangabeverordnung vom 5. Sept. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5275).
-[^18]: Eingefügt durch Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988 (AS 1988 241).
-[^19]: SR 941.20
-[^20]: Fassung gemäss Ziff. I 6 der V vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7065).
-[^21]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
-[^22]: Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
-[^23]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
-[^24]: Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
-[^25]: Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 1999 1637). Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
-[^26]: Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
-[^27]: Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 1999 1637). Fassung gemäss Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5821).
-[^28]: Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 1999 1637). Fassung gemäss Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5821).
+[^8]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 343, 388).
+[^9]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
+[^10]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 343).
+[^11]: Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
+[^12]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 343, 388).
+[^13]: Fassung gemäss Art. 39 Ziff. 2 der Mengenangabeverordnung vom 5. Sept. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5275).
+[^14]: Fassung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988 (AS 1988 241).
+[^15]: Eingefügt durch Art. 39 Ziff. 2 der Mengenangabeverordnung vom 5. Sept. 2012 (AS 2012 5275). Fassung gemäss Anhang 8 Ziff. II 6 der Arzneimittel-Bewilligungsverordnung vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5029).
+[^16]: SR 812.212.21
+[^17]: AS 2001 3420
+[^18]: SR 941.204
+[^19]: Fassung gemäss Art. 39 Ziff. 2 der Mengenangabeverordnung vom 5. Sept. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5275).
+[^20]: Eingefügt durch Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988 (AS 1988 241).
+[^21]: SR 941.20
+[^22]: Fassung gemäss Ziff. I 6 der V vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7065).
+[^23]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 343, 388).
+[^24]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
+[^25]: Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
+[^26]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
+[^27]: Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
+[^28]: Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 1999 1637). Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
 [^29]: Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
-[^30]: Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
-[^31]: Eingefügt durch Ziff. I der V vom 21. Jan. 2004 (AS 2004 827). Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
-[^32]: Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
-[^33]: Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
-[^34]: Fassung gemäss Ziff. II der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4161).
-[^35]: Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
-[^36]: Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 1999 1637). Aufgehoben durch Ziff. I der V vom 21. Jan. 2004, mit Wirkung seit 1. Juni 2004 (AS 2004 827).
-[^37]: Fassung gemäss Art. 39 Ziff. 2 der Mengenangabeverordnung vom 5. Sept. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5275).
-[^38]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
-[^39]: Eingefügt durch Ziff. I der V vom 21. Jan. 2004 (AS 2004 827). Fassung gemäss Ziff. II der V vom 5. Nov. 2014, in Kraft seit 1. Juli 2015 (AS 2014 4161).
-[^40]: SR 784.104
-[^41]: Eingefügt durch Ziff. II der V vom 5. Nov. 2014, in Kraft seit 1. Juli 2015 (AS 2014 4161).
-[^42]: Eingefügt durch Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Juni 2004 (AS 2004 827).
-[^43]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
-[^44]: Eingefügt durch Art. 107 der V vom 9. März 2007 über Fernmeldedienste, in Kraft seit 1. April 2007 (AS 2007 945).
-[^45]: Eingefügt durch Art. 107 der V vom 9. März 2007 über Fernmeldedienste, in Kraft seit 1. April 2007 (AS 2007 945). Fassung gemäss Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5821).
-[^46]: Eingefügt durch Ziff. II der V vom 4. Nov. 2009 (AS 2009 5821). Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
-[^47]: Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
-[^48]: Fassung gemäss Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010 (AS 2009 5821).
-[^49]: Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 1999 1637). Aufgehoben durch Ziff. II der V vom 4. Nov. 2009, mit Wirkung seit 1. Juli 2010 (AS 2009 5821).
-[^50]: Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
-[^51]: Eingefügt durch Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010 (AS 2009 5821).
-[^52]: Fassung gemäss Ziff. II der V vom 5. Nov. 2014, in Kraft seit 1. Juli 2015 (AS 2014 4161).
-[^53]: Aufgehoben durch Ziff. II der V vom 5. Nov. 2014, mit Wirkung seit 1. Juli 2015 (AS 2014 4161).
-[^54]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 340).
-[^55]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 340).
-[^56]: Fassung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988 (AS 1988 241).
-[^57]: Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
-[^58]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959). Die Berichtigung vom 27. April 2021 betrifft nur den italienischen Text (AS 2021 245).
+[^30]: Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 1999 1637). Fassung gemäss Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5821).
+[^31]: Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 1999 1637). Fassung gemäss Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5821).
+[^32]: Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
+[^33]: Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
+[^34]: Eingefügt durch Ziff. I der V vom 21. Jan. 2004 (AS 2004 827). Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
+[^35]: Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
+[^36]: Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
+[^37]: Fassung gemäss Ziff. I der V vom 25. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 343, 388).
+[^38]: Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
+[^39]: Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 1999 1637). Aufgehoben durch Ziff. I der V vom 21. Jan. 2004, mit Wirkung seit 1. Juni 2004 (AS 2004 827).
+[^40]: Fassung gemäss Art. 39 Ziff. 2 der Mengenangabeverordnung vom 5. Sept. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5275).
+[^41]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
+[^42]: Eingefügt durch Ziff. I der V vom 21. Jan. 2004 (AS 2004 827). Fassung gemäss Ziff. II der V vom 5. Nov. 2014, in Kraft seit 1. Juli 2015 (AS 2014 4161).
+[^43]: SR 784.104
+[^44]: Eingefügt durch Ziff. II der V vom 5. Nov. 2014, in Kraft seit 1. Juli 2015 (AS 2014 4161).
+[^45]: Eingefügt durch Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Juni 2004 (AS 2004 827).
+[^46]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
+[^47]: Eingefügt durch Art. 107 der V vom 9. März 2007 über Fernmeldedienste, in Kraft seit 1. April 2007 (AS 2007 945).
+[^48]: Eingefügt durch Art. 107 der V vom 9. März 2007 über Fernmeldedienste, in Kraft seit 1. April 2007 (AS 2007 945). Fassung gemäss Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5821).
+[^49]: Eingefügt durch Ziff. II der V vom 4. Nov. 2009 (AS 2009 5821). Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
+[^50]: Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
+[^51]: Fassung gemäss Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010 (AS 2009 5821).
+[^52]: Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 1999 1637). Aufgehoben durch Ziff. II der V vom 4. Nov. 2009, mit Wirkung seit 1. Juli 2010 (AS 2009 5821).
+[^53]: Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
+[^54]: Eingefügt durch Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010 (AS 2009 5821).
+[^55]: Fassung gemäss Ziff. II der V vom 5. Nov. 2014, in Kraft seit 1. Juli 2015 (AS 2014 4161).
+[^56]: Aufgehoben durch Ziff. II der V vom 5. Nov. 2014, mit Wirkung seit 1. Juli 2015 (AS 2014 4161).
+[^57]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 340).
+[^58]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 340).
 [^59]: Fassung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988 (AS 1988 241).
-[^60]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
-[^61]: Eingefügt durch Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988 (AS 1988 241).
-[^62]: Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
+[^60]: Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
+[^61]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959). Die Berichtigung vom 27. April 2021 betrifft nur den italienischen Text (AS 2021 245).
+[^62]: Fassung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988 (AS 1988 241).
 [^63]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
-[^64]: Aufgehoben durch Ziff. I der V vom 23. Aug. 1995, mit Wirkung seit 1. Nov. 1995 (AS 1995 4186).
-[^65]: Fassung gemäss Ziff. II der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4161).
+[^64]: Eingefügt durch Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988 (AS 1988 241).
+[^65]: Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
 [^66]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
-[^67]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[^68]: Die Änderungen können unter AS 1978 2081 konsultiert werden.
-[^69]: AS 2004 827
+[^67]: Aufgehoben durch Ziff. I der V vom 23. Aug. 1995, mit Wirkung seit 1. Nov. 1995 (AS 1995 4186).
+[^68]: Fassung gemäss Ziff. II der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4161).
+[^69]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
+[^70]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+[^71]: Die Änderungen können unter AS 1978 2081 konsultiert werden.
+[^72]: AS 2004 827
