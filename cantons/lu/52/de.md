@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213968/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219339/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. Januar 2022)
+vom 24. September 2002 (Stand 1. Juli 2022)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -848,7 +848,7 @@ während des Urlaubs ganz oder teilweise.
 
 Rechtsanspruch auf Urlaub
 Die Angestellten haben bei folgenden Ereignissen Anspruch auf einen besoldeten Urlaub:
-a. * eigene zivile und kirchliche Trauung oder Eintragung der Partnerschaft insgesamt
+a. * eigene zivile und kirchliche Trauung insgesamt
 3 Arbeitstage
 b.
 Todesfall im eigenen Haushalt und in der Familie
@@ -859,7 +859,7 @@ Wohnungswechsel
 2
 Im Weiteren besteht bei folgenden Ereignissen, wenn diese in die Arbeitszeit fallen,
 Anspruch auf einen besoldeten Urlaub:
-a. * Trauung oder Eintragung einer Partnerschaft in der Familie oder bei naher Verwandtschaft
+a. * Trauung in der Familie oder bei naher Verwandtschaft
 1 Arbeitstag
 b.
 Tod von nahen Verwandten
@@ -989,14 +989,30 @@ Im ersten Lebensjahr des Kindes hat der Angestellte Anspruch auf vier Wochen unb
 
 Der Zeitpunkt des Bezugs ist mit der zuständigen Behörde frühzeitig festzulegen.
 
+§ 45a *
+
+Urlaub der gleichgeschlechtlichen Partnerin und des gleichgeschlechtlichen
+Partners
+1
+Die oder der Angestellte hat Anspruch auf die Urlaube im Sinn von § 45, sofern sie
+oder er im Zeitpunkt der Geburt des Kindes mit der leiblichen Mutter beziehungsweise
+dem leiblichen Vater verheiratet ist oder in einer eheähnlichen Lebensgemeinschaft lebt.
+
 § 46
 
-Urlaub bei Begründung eines Pflegekind-Verhältnisses
-Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine spätere Adoption für ein nicht schulpflichtiges Kind kann die zuständige Behörde der oder dem
-Angestellten einen besoldeten Urlaub von maximal acht Wochen ab dem Zeitpunkt der
-Aufnahme des Kindes gewähren. Arbeiten beide Elternteile beim Kanton, kann ihnen
-für das gleiche Kind insgesamt nur ein Urlaub von maximal acht Wochen gewährt werden.
+Adoptionsurlaub *
+Die oder der Angestellte hat bei der Begründung eines Pflegekind-Verhältnisses im
+Hinblick auf eine spätere Adoption für ein weniger als vier Jahre altes Kind Anspruch
+auf einen besoldeten Adoptionsurlaub von zehn Arbeitstagen. *
 1
+
+2
+
+Sie oder er hat im ersten Jahr seit der Begründung eines Pflegekind-Verhältnisses Anspruch auf vier Wochen unbesoldeten Adoptionsurlaub. Der Bezug ist mit der zuständigen Behörde frühzeitig festzulegen. *
+3
+
+Die Ansprüche gemäss den Absätzen 1 und 2 stehen beiden Elternteilen unabhängig
+voneinander zu. Der Bezug eines Urlaubs gemäss § 45a schliesst den Bezug eines Adoptionsurlaubes aus. *
 
 § 46a *
 
@@ -1005,6 +1021,15 @@ schwer beeinträchtigten Kindes
 1
 Hat die oder der Angestellte Anspruch auf eine Betreuungsentschädigung nach den Artikeln 16n–16s des Erwerbsersatzgesetzes7, weil ihr oder sein Kind wegen Krankheit
 oder Unfall gesundheitlich schwer beeinträchtigt ist, besteht Anspruch auf einen besoldeten Betreuungsurlaub von höchstens 14 Wochen.
+
+7
+
+SR 834.1
+
+18
+
+Nr. 52
+
 2
 
 Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen.
@@ -1016,15 +1041,6 @@ Sind beide Elternteile Arbeitnehmende, hat jeder Elternteil Anspruch auf einen B
 
 Der Betreuungsurlaub kann tageweise oder am Stück bezogen werden. Der Bezug
 kürzt den Ferienanspruch nicht.
-
-7
-
-SR 834.1
-
-18
-
-Nr. 52
-
 5
 
 Die zuständige Behörde ist über den geplanten Bezug und die Modalitäten des Urlaubs
@@ -1034,7 +1050,7 @@ Kindes durch mindestens einen Elternteil bestätigt.
 
 § 46b * Anrechnung und Abtretung der Entschädigungen gemäss Erwerbsersatzgesetz
 Soweit nichts Abweichendes geregelt ist, gilt für die Anrechnung und Abtretung der
-Mutterschafts-, der Vaterschafts- und der Betreuungsentschädigung gemäss Erwerbsersatzgesetz8 § 33 dieser Verordnung.
+zugesprochenen Entschädigung gemäss Erwerbsersatzgesetz 8 § 33 dieser Verordnung. *
 1
 
 8 Nebenbeschäftigung
@@ -1057,6 +1073,14 @@ Die besonderen Bestimmungen für Richterinnen und Richter sowie Mitglieder von
 Schlichtungsbehörden bleiben vorbehalten. *
 1
 
+8
+
+SR 834.1
+
+Nr. 52
+
+19
+
 § 48
 
 Bewilligungspflichtige Nebenbeschäftigungen
@@ -1074,14 +1098,6 @@ Das Gesuch um Bewilligung der Nebenbeschäftigung ist schriftlich einzureichen.
 Die zuständige Behörde kann die Nebenbeschäftigung bewilligen, sofern der geordnete
 Dienstbetrieb gewährleistet bleibt und keine überwiegenden öffentlichen Interessen entgegenstehen. Gleichzeitig befreit sie die Angestellten im erforderlichen Ausmass von
 der Pflicht zur Arbeitsleistung und erteilt ihnen in der Regel einen unbesoldeten Urlaub.
-8
-
-SR 834.1
-
-Nr. 52
-
-19
-
 4
 
 Anstelle eines Urlaubs kann die zuständige Behörde den Angestellten gestatten, ihre
@@ -1117,6 +1133,10 @@ auf die entsprechende Amtsdauer zu befristen. Bei Umgestaltung eines Arbeitsverh
 zu beurteilen.
 1
 
+20
+
+Nr. 52
+
 9 Entbindung von der Geheimhaltungspflicht *
 § 50a *
 1
@@ -1126,14 +1146,6 @@ Zuständige Behörde für die Entbindung von der Geheimhaltungspflicht ist das V
 
 Sind in der gleichen Angelegenheit mehrere Angestellte verschiedener Organe von der
 Geheimhaltungspflicht zu entbinden, so ist das oberste betroffene oder bei Gleichrangigkeit das in der Hauptsache betroffene Aufsichtsorgan des Gemeinwesens für alle Entscheide zuständig. Ist die Zuständigkeit streitig, entscheidet die oberste Verwaltungsbehörde des Gemeinwesens.
-9
-
-SRL Nr. 30
-
-20
-
-Nr. 52
-
 3
 
 Die Entbindung von der Geheimhaltungspflicht darf nur verweigert werden, wenn
@@ -1160,6 +1172,16 @@ Angestellten vor sexueller Belästigung und für die Wahrung ihrer Rechte in Kon
 
 Die Dienststelle Personal und die Stellen gemäss § 61 beraten und unterstützen Angestellte, vorgesetzte Personen und andere Betroffene. Sie vermitteln Hilfeleistungen, welche die Betroffenen bei der Wahrnehmung ihrer Rechte unterstützen.
 
+9
+10
+
+SRL Nr. 30
+SR 822.11
+
+Nr. 52
+
+21
+
 11 Personalhilfsfonds
 § 53
 
@@ -1177,13 +1199,6 @@ Vertretung der zuständigen Behörde. Die Personalorganisationen haben für die 
 Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche
 um Leistungen bis 30 000 Franken entscheidet die Dienststelle Personal, bis 100 000
 Franken das Finanzdepartement und über höhere Leistungen der Regierungsrat. Die Entscheide werden von der Dienststelle Personal vollzogen.
-10
-
-SR 822.11
-
-Nr. 52
-
-21
 
 § 54
 
@@ -1216,7 +1231,14 @@ den Erlass von Wegleitungen zum Vollzug des Personalrechts, insbesondere von
 Mustern für die Anstellungen gemäss den §§ 4 und 5 ff.,
 c.
 die Unterstützung der mit der Personalführung betrauten Stellen durch Information und Beratung sowie durch Mithilfe beim Erlass und beim Vollzug der personalrechtlichen Entscheide,
+1
+
+22
+
+Nr. 52
+
 d.
+
 die Überwachung des rechtsgleichen und wirtschaftlichen Vollzugs des Personalrechts,
 e.
 die Beratung der Angestellten,
@@ -1240,11 +1262,6 @@ n.
 die Berechnung der jährlichen Soll-Arbeitszeit.
 2
 Weitere Aufgaben können sich aus dem vom Regierungsrat genehmigtem Leistungsauftrag der Dienststelle Personal ergeben.
-1
-
-22
-
-Nr. 52
 
 § 56
 
@@ -1276,6 +1293,10 @@ der Einstellung geeigneter Mitarbeiterinnen und Mitarbeiter.
 Sie führt die öffentlichen Ausschreibungen durch, begleitet in der Regel die Anstellungsgespräche und bereitet die Wahlurkunden und die öffentlich-rechtlichen Verträge
 vor.
 
+Nr. 52
+
+23
+
 § 59
 
 Stellungnahme der Dienststelle Personal vor personalrechtlichen
@@ -1301,10 +1322,6 @@ Departements oder der Staatskanzlei beziehungsweise des obersten Gerichtes abwei
 3
 
 Die zuständige Behörde holt vor der Begründung einer Anstellung durch öffentlichrechtlichen Vertrag die Stellungnahme der Dienststelle Personal ein.
-
-Nr. 52
-
-23
 
 § 60
 1
@@ -1342,6 +1359,14 @@ a.
 Inhalt der Dienstleistung,
 b.
 Wahrung des Amtsgeheimnisses sowie besonderer Geheimhaltungspflichten,
+11
+
+SRL Nr. 39
+
+24
+
+Nr. 52
+
 c.
 Verantwortlichkeiten,
 d.
@@ -1371,14 +1396,6 @@ Die Auslagerung bedarf der Genehmigung des Regierungsrates.
 
 Dem Auftragnehmer einschliesslich dessen Mitarbeitenden und Hilfspersonen sind die
 Amts-, Berufs- und besonderen Geheimhaltungspflichten sowie die Pflichten zum Datenschutz und zur Informatiksicherheit zu übertragen, an welche die Dienststelle Personal gebunden ist.
-11
-
-SRL Nr. 39
-
-24
-
-Nr. 52
-
 2
 
 Die Dienststelle Personal hat dafür zu sorgen, dass ihr und den von ihr beauftragten
@@ -1396,6 +1413,14 @@ vom 2. Juli 199012 gilt die Dienststelle Personal. *
 
 Die betroffene Person hat ihre Kontrollrechte gemäss den §§ 14 ff. des Kantonalen Datenschutzgesetzes bei der Dienststelle Personal geltend zu machen. Der Auftragnehmer
 ist nicht befugt, solche Begehren materiell zu bearbeiten. *
+
+12
+
+SRL Nr. 38
+
+Nr. 52
+
+25
 
 13 Beurteilungs- und Fördergespräch
 § 62
@@ -1430,14 +1455,6 @@ Entscheide über den Bestand und den Inhalt des Arbeitsverhältnisses, die Zuspr
 von Leistungszulagen sowie die Festlegung der individuellen Lohnanpassung sind unter
 Berücksichtigung der Beurteilungs- und Fördergespräche zu treffen. *
 
-12
-
-SRL Nr. 38
-
-Nr. 52
-
-25
-
 § 64
 
 Rechtsschutz gegen die Beurteilung
@@ -1462,6 +1479,11 @@ vorgesetzten Person helfen, ihre Führungsarbeit zu verbessern.
 
 Die Dienststelle Personal berät und unterstützt die Departemente, die Dienststellen und
 die Gerichte bei der Erarbeitung und Einführung von Instrumenten, die es den Angestellten erlauben, das Führungsverhalten der ihnen direkt vorgesetzten Personen periodisch zu beurteilen.
+
+26
+
+Nr. 52
+
 3
 
 Bei der Auswertung der Beurteilung sowie bei der Planung und Durchführung von
@@ -1487,14 +1509,7 @@ a. * die Vorsteherin oder der Vorsteher der zuständigen Dienststelle für die R
 der Maturitätsschule für Erwachsene und für die Schulleitungen der weiteren
 kantonalen Schulen,
 b. * die Rektorinnen und Rektoren der Kantonsschulen für die weiteren Schulleitungsmitglieder,
-
-26
-
-Nr. 52
-
-c. *
-
-die Schulleitungen für die Lehrpersonen und die Fachpersonen der schulischen
+c. * die Schulleitungen für die Lehrpersonen und die Fachpersonen der schulischen
 Dienste.
 3
 Die zuständige Behörde kann die Zeichnungsbefugnis für personalrechtliche Entscheide nach den Vorschriften der Organisationsverordnung vom 22. August 199513 intern regeln oder übertragen.
@@ -1509,6 +1524,17 @@ Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 14 sind auf den 
 2
 
 Personalrechtliche Entscheide sind nach § 110 des Gesetzes über die Verwaltungsrechtspflege auszufertigen. Entscheide über die Beendigung oder die Umgestaltung eines Arbeitsverhältnisses von Amtes wegen sind sachlich hinreichend zu begründen.
+
+13
+14
+
+SRL Nr. 36
+SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 52
+
+27
+
 3
 
 Die zuständige Behörde kann auf die schriftliche Ausfertigung des personalrechtlichen
@@ -1533,16 +1559,6 @@ Aufgaben
 Die Schlichtungsstelle berät die Angestellten wie auch die zuständige Behörde. Sie
 versucht eine Einigung herbeizuführen.
 1
-
-13
-14
-
-SRL Nr. 36
-SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 52
-
-27
 
 § 70
 
@@ -1572,6 +1588,10 @@ mit beratender Stimme an den Verhandlungen der Schlichtungsstelle teil.
 
 Einleitung des Verfahrens
 Das Schlichtungsverfahren ist freiwillig.
+
+28
+
+Nr. 52
 
 2
 
@@ -1612,10 +1632,6 @@ das Ergebnis der Schlichtungsverhandlung,
 f.
 die Unterschriften des Präsidenten oder der Präsidentin und der protokollführenden Person.
 
-28
-
-Nr. 52
-
 § 73
 
 Abschluss des Verfahrens
@@ -1635,6 +1651,10 @@ Bleiben die Vorgeladenen, welche die Schlichtungsstelle angerufen haben, der Sch
 Kosten
 Das Verfahren vor der Schlichtungsstelle ist kostenlos. Parteikosten werden nicht vergütet.
 1
+
+Nr. 52
+
+29
 
 16 Sonderbestimmungen
 16.1 Sonderbestimmungen für Lehrpersonen sowie für die
@@ -1663,12 +1683,6 @@ c.
 § 13 Allgemeine tägliche Arbeitszeit,
 d.
 § 14 Arbeitszeitsaldo,
-1
-
-Nr. 52
-
-29
-
 e.
 § 15 Ausgleich des Arbeitszeitsaldos,
 f.
@@ -1696,6 +1710,11 @@ e.
 §§ 62–65 Beurteilungs- und Fördergespräch (wobei die Beurteilung nicht lohnwirksam ist).
 4
 Für die kommunalen Volksschulen finden die §§ 2 und 68–74 keine Anwendung.
+1
+
+30
+
+Nr. 52
 
 § 76 *
 
@@ -1723,11 +1742,6 @@ frühzeitig bekannt. *
 
 Die Jahresarbeitszeit einer Lehrperson im Vollamt entspricht der von der Dienststelle
 Personal errechneten jährlichen Soll-Arbeitszeit.
-
-30
-
-Nr. 52
-
 4
 
 Im Anhang 1 zu dieser Verordnung wird der Rahmen der ordentlichen wöchentlichen
@@ -1754,6 +1768,11 @@ Mehrlektionen sind durch Minderlektionen auszugleichen. § 36 Absatz 3 findet si
 3
 
 Mehrlektionen, die aus betrieblichen Gründen nicht ausgeglichen werden können, werden vergütet. Vorbehalten bleibt Absatz 4. § 15 Absatz 5 gilt sinngemäss. *
+
+Nr. 52
+
+31
+
 4
 
 Den Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der
@@ -1776,15 +1795,6 @@ die Absätze 3 und 4. *
 3
 
 Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienststellenleiter vorstehen, haben keinen Anspruch auf Vergütung der Überstunden. *
-
-15
-
-SRL Nr. 74
-
-Nr. 52
-
-31
-
 4
 
 Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen
@@ -1795,9 +1805,10 @@ die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in
 § 80
 
 Entlastungen
-Lehrpersonen, die neben ihrer Unterrichtstätigkeit zusätzlich zum Berufsauftrag gemäss § 77 Absatz 1 Aufgaben im Dienst der Schule übernehmen, können durch Verfügung der zuständigen Behörde in ihrer wöchentlichen Unterrichtszeit entsprechend entlastet werden.
+
 1
 
+Lehrpersonen, die neben ihrer Unterrichtstätigkeit zusätzlich zum Berufsauftrag gemäss § 77 Absatz 1 Aufgaben im Dienst der Schule übernehmen, können durch Verfügung der zuständigen Behörde in ihrer wöchentlichen Unterrichtszeit entsprechend entlastet werden.
 2
 
 Die generellen Entlastungen werden im Anhang 2 zu dieser Verordnung geregelt.
@@ -1815,6 +1826,16 @@ zwei Wochen der jährlichen Soll-Arbeitszeit entspricht.
 
 Bei Stellvertretungsaufträgen, die bis zu vier Monate dauern, besteht kein Anspruch
 auf Altersentlastung.
+15
+16
+
+SRL Nr. 74
+SRL Nr. 74
+
+32
+
+Nr. 52
+
 3
 
 Über die Ausgestaltung und den Bezug der Altersentlastung entscheidet die zuständige
@@ -1838,16 +1859,8 @@ Die Ferien müssen nach Vorgabe der Schulleitung während der ordentlichen Schul
 § 83
 1
 
-16
-
 Berufliche Weiterbildung *
 Die berufliche Weiterbildung gehört zu den Rechten und Pflichten jeder Lehrperson. *
-
-SRL Nr. 74
-
-32
-
-Nr. 52
 
 2
 
@@ -1875,7 +1888,11 @@ Die Bestimmungen zum Beurteilungs- und Fördergespräch gemäss den §§ 62–65
 
 Schulleiterinnen und Schulleiter und die zuständige Behörde können einvernehmlich
 Vertrauensarbeitszeit vereinbaren. § 11d findet sinngemäss Anwendung.
+
+Nr. 52
 5
+
+33
 
 Für die kommunalen Volksschulen finden die §§ 2 und 68–74 keine Anwendung.
 
@@ -1893,13 +1910,6 @@ landwirtschaftlichen Betrieben und Haushalten
 Die Arbeitszeit der Angestellten in landwirtschaftlichen Betrieben oder Haushalten
 richtet sich nach dem kantonalen Normalarbeitsvertrag für das landwirtschaftliche
 Arbeitsverhältnis vom 5. Mai 200017.
-17
-
-SRL Nr. 854a
-
-Nr. 52
-
-33
 
 17 Schlussbestimmungen
 § 85
@@ -1919,6 +1929,25 @@ Verordnung über die Vereidigung von Behörden sowie Mitarbeitern und Mitarbeite
 Die Personal- und Besoldungsverordnung für die Lehrpersonen vom 27. April 199920
 wird gemäss Anhang21 geändert.
 1
+
+17
+18
+19
+20
+21
+
+SRL Nr. 854a
+K 1989 1378 und G 1990 77 (SRL Nr. 52)
+G 1995 344 (SRL Nr. 56)
+SRL Nr. 75
+Die Änderung der Personal- und Besoldungsverordnung für die Lehrpersonen, die der Regierungsrat
+am 24. September 2002 zusammen mit der Personalverordnung beschlossen hat, bildet gemäss §
+86 einen Bestandteil dieser Verordnung. Sie wurde in einem Anhang wiedergegeben, der am 2. November 2002 in der Gesetzessammlung veröffentlicht wurde (G 2002 375). Bei der vorliegenden
+Ausgabe wird auf die Wiedergabe dieses Anhangs verzichtet.
+
+34
+
+Nr. 52
 
 § 87
 
@@ -1941,22 +1970,9 @@ der höheren Fachschulen, der Fachhochschulen und der Universität Luzern am 1. 
 Dienste am 1. August 2003 in Kraft. Sie ist zu veröffentlichen.
 1
 
-18
-19
-20
-21
-
-K 1989 1378 und G 1990 77 (SRL Nr. 52)
-G 1995 344 (SRL Nr. 56)
-SRL Nr. 75
-Die Änderung der Personal- und Besoldungsverordnung für die Lehrpersonen, die der Regierungsrat
-am 24. September 2002 zusammen mit der Personalverordnung beschlossen hat, bildet gemäss §
-86 einen Bestandteil dieser Verordnung. Sie wurde in einem Anhang wiedergegeben, der am 2. November 2002 in der Gesetzessammlung veröffentlicht wurde (G 2002 375). Bei der vorliegenden
-Ausgabe wird auf die Wiedergabe dieses Anhangs verzichtet.
-
-34
-
 Nr. 52
+
+35
 
 Änderungstabelle - nach Paragraf
 Element
@@ -2269,9 +2285,11 @@ geändert
 G 2018-054
 G 2018-054
 
-Nr. 52
+36
 Element
 § 41 Abs. 1, a.
+§ 41 Abs. 1, a.
+§ 41 Abs. 2, a.
 § 41 Abs. 2, a.
 § 41 Abs. 2, e.
 § 42 Abs. 2
@@ -2287,8 +2305,14 @@ Element
 § 45
 § 45 Abs. 1
 § 45 Abs. 2
+§ 45a
+§ 46
+§ 46 Abs. 1
+§ 46 Abs. 2
+§ 46 Abs. 3
 § 46a
 § 46b
+§ 46b Abs. 1
 § 47 Abs. 2
 Titel 9
 § 50a
@@ -2328,19 +2352,13 @@ Titel 16.1
 § 78 Abs. 2
 § 78 Abs. 3
 § 78 Abs. 4
-§ 79 Abs. 2
-§ 79 Abs. 3
-§ 79 Abs. 4
-§ 79 Abs. 4
-§ 81
-§ 82 Abs. 1
-§ 83
-§ 83 Abs. 1
 
-35
+Nr. 52
 Beschlussdatum
 01.12.2006
+12.04.2022
 01.12.2006
+12.04.2022
 24.11.2020
 07.04.2020
 07.04.2020
@@ -2355,8 +2373,14 @@ Beschlussdatum
 15.05.2007
 24.11.2020
 24.11.2020
+12.04.2022
+12.04.2022
+12.04.2022
+12.04.2022
+12.04.2022
 08.06.2021
 08.06.2021
+12.04.2022
 14.12.2010
 04.05.2010
 04.05.2010
@@ -2396,18 +2420,12 @@ Beschlussdatum
 12.04.2016
 03.09.2019
 03.09.2019
-22.11.2005
-22.11.2005
-22.11.2005
-29.05.2007
-04.12.2012
-17.01.2017
-14.02.2017
-14.02.2017
 
 Inkrafttreten
 01.01.2007
+01.07.2022
 01.01.2007
+01.07.2022
 01.01.2021
 01.07.2020
 01.07.2020
@@ -2422,8 +2440,14 @@ Inkrafttreten
 01.07.2007
 01.01.2021
 01.01.2021
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 01.07.2021
 01.07.2021
+01.07.2022
 01.01.2011
 01.07.2010
 01.07.2010
@@ -2463,14 +2487,6 @@ Inkrafttreten
 01.08.2016
 01.01.2020
 01.01.2020
-01.01.2006
-01.01.2006
-01.01.2006
-01.08.2007
-01.08.2013
-01.08.2017
-01.08.2017
-01.08.2017
 
 Änderung
 geändert
@@ -2480,6 +2496,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -2490,58 +2508,58 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
 Titel geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 2006 377
+G 2022-024
 G 2006 377
+G 2022-024
 G 2020-093
 G 2020-031
 G 2020-031
@@ -2556,8 +2574,14 @@ G 2020-093
 G 2007 57
 G 2020-093
 G 2020-093
+G 2022-024
+G 2022-024
+G 2022-024
+G 2022-024
+G 2022-024
 G 2021-039
 G 2021-039
+G 2022-024
 G 2010 358
 G 2010 83
 G 2010 83
@@ -2597,20 +2621,20 @@ G 2008 225
 G 2016 89
 G 2019-039
 G 2019-039
-G 2005 412
-G 2005 412
-G 2005 412
-G 2007 173
-G 2012 377
-G 2017-010
-G 2017-037
-G 2017-037
-
-36
 
 Nr. 52
 
+37
+
 Element
+§ 79 Abs. 2
+§ 79 Abs. 3
+§ 79 Abs. 4
+§ 79 Abs. 4
+§ 81
+§ 82 Abs. 1
+§ 83
+§ 83 Abs. 1
 § 83 Abs. 2
 Titel 16.1a
 § 83a
@@ -2625,6 +2649,14 @@ Anhang 1
 Anhang 1
 
 Beschlussdatum
+22.11.2005
+22.11.2005
+22.11.2005
+29.05.2007
+04.12.2012
+17.01.2017
+14.02.2017
+14.02.2017
 14.02.2017
 15.01.2019
 15.01.2019
@@ -2639,6 +2671,14 @@ Beschlussdatum
 30.06.2020
 
 Inkrafttreten
+01.01.2006
+01.01.2006
+01.01.2006
+01.08.2007
+01.08.2013
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2017
 01.08.2019
 01.08.2019
@@ -2653,6 +2693,14 @@ Inkrafttreten
 01.08.2021
 
 Änderung
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -2703,6 +2751,14 @@ Name und Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
+G 2005 412
+G 2005 412
+G 2005 412
+G 2007 173
+G 2012 377
+G 2017-010
+G 2017-037
+G 2017-037
 G 2017-037
 G 2019-003
 G 2019-003
@@ -2724,9 +2780,9 @@ G 2020-011
 G 2020-017
 G 2020-077
 
-Nr. 52
+38
 
-37
+Nr. 52
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -3039,9 +3095,9 @@ G 2017-010
 G 2017-010
 G 2017-010
 
-38
-
 Nr. 52
+
+39
 
 Beschlussdatum
 17.01.2017
@@ -3378,9 +3434,9 @@ G 2020-011
 G 2020-011
 G 2020-011
 
-Nr. 52
+40
 
-39
+Nr. 52
 
 Beschlussdatum
 10.03.2020
@@ -3428,6 +3484,14 @@ Inhalt geändert
 23.08.2021
 23.08.2021
 23.08.2021
+12.04.2022
+12.04.2022
+12.04.2022
+12.04.2022
+12.04.2022
+12.04.2022
+12.04.2022
+12.04.2022
 
 01.01.2021
 01.01.2022
@@ -3443,6 +3507,14 @@ Inhalt geändert
 01.09.2021
 01.09.2021
 01.09.2021
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 
 § 83a Abs. 2
 Anhang 2
@@ -3458,6 +3530,14 @@ Anhang 2
 Ingress
 § 61c Abs. 1
 § 61c Abs. 2
+§ 41 Abs. 1, a.
+§ 41 Abs. 2, a.
+§ 45a
+§ 46
+§ 46 Abs. 1
+§ 46 Abs. 2
+§ 46 Abs. 3
+§ 46b Abs. 1
 
 geändert
 Inhalt geändert
@@ -3472,6 +3552,14 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
 geändert
 
 Fundstelle G
@@ -3495,6 +3583,14 @@ G 2021-039
 G 2021-055
 G 2021-055
 G 2021-055
+G 2022-024
+G 2022-024
+G 2022-024
+G 2022-024
+G 2022-024
+G 2022-024
+G 2022-024
+G 2022-024
 
 Nr. 52-A1
 
