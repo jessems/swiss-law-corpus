@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "464.16"
 title: "Verordnung über die Subventionierung von Schwimmbädern"
 lang: "de"
-version: "2015-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/464.16/versions/5230/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/464.16/versions/7516/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6578"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Subventionierung von Schwimmbädern
 
 (SSubV)
 
-vom 25.08.2015 (Fassung in Kraft getreten am 01.10.2015)
+vom 25.08.2015 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -121,7 +121,7 @@ beschliesst:
 
 ###### Art. 9 Prüfung des Dossiers
 
-<sup>1</sup> Die Direktion für Erziehung, Kultur und Sport ist für die Prüfung des Dossiers zuständig.
+<sup>1</sup> Die Sicherheits-, Justiz- und Sportdirektion ist für die Prüfung des Dossiers zuständig.
 
 ###### Art. 10 Auszahlung des Subventionsbeitrags
 
@@ -142,9 +142,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 25.08.2015 | Erlass | Grunderlass | 01.10.2015 | 2015_078 |
+| 04.07.2022 | Art. 9 Abs. 1 | geändert | 01.07.2022 | 2022_087 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 25.08.2015 | 01.10.2015 | 2015_078 |
+| Art. 9 Abs. 1 | geändert | 04.07.2022 | 01.07.2022 | 2022_087 |
