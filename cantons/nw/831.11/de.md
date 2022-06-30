@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "831.11"
 title: "Vollzugsverordnung zum kantonalen Waldgesetz"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/210965/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/229516/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32105"
 format: "pdf"
 ---
@@ -13,14 +13,13 @@ format: "pdf"
 Vollzugsverordnung
 zum kantonalen Waldgesetz *
 (Kantonale Waldverordnung, kWaV)
-vom 25. Mai 1999 (Stand 1. November 2020)
+vom 25. Mai 1999 (Stand 1. Juli 2022)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 17,
 22, 28, 47 und 54 des Einführungsgesetzes vom 11. März 1998 zum
 Bundesgesetz über den Wald (Kantonales Waldgesetz)1),
 beschliesst:
-
 1 Schutz des Waldes vor Eingriffen
 1.1 Waldfeststellung
 § 1
@@ -252,8 +251,7 @@ Fachkommission Naturgefahren
 1. Zusammensetzung
 
 Die Fachkommission Naturgefahren setzt sich zusammen aus je einer
-Vertretung des Amtes für Wald und Energie, des Amtes für Gefahrenmanagement, des Amtes für Raumentwicklung und der Nidwaldner
-Sachversicherung.
+Vertretung des Amtes für Wald und Energie, des Amtes für Naturgefahren, des Amtes für Raumentwicklung und der Nidwaldner Sachversicherung. *
 1
 
 Der Regierungsrat wählt die Mitglieder der kantonalen Ämter. Die Nidwaldner Sachversicherung bezeichnet ihre Vertretung.
@@ -510,7 +508,6 @@ Vom Bund genehmigt am 12. Juli 1999
 9
 
 831.11
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -642,10 +639,19 @@ geändert
 
 A 2020, 2031
 
+21.06.2022
+
+01.07.2022
+
+§ 10 Abs. 1
+
+geändert
+
+2022-023
+
 10
 
 831.11
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -726,6 +732,16 @@ A 2019, 2233
 totalrevidiert
 
 A 2020, 2031
+
+§ 10 Abs. 1
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+2022-023
 
 § 11 Abs. 2, 3.
 
