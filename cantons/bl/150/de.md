@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 lang: "de"
-version: "2022-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/150/versions/3297/show_as_json"
+version: "2022-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/150/versions/3353/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3061"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter de
 
 (Personalgesetz)
 
-Vom 25.09.1997 (Stand 01.04.2022)
+Vom 25.09.1997 (Stand 01.07.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -105,7 +105,11 @@ beschliesst:[^2]
 
 <sup>1</sup> Die Direktionen, die Gerichte und die Besonderen Behörden vollziehen die Personalpolitik.
 
+<sup>1<sup>bis</sup></sup> Die HR-Beratungen der Direktionen und der Besonderen Behörden sind dem Personalamt zugeordnet. Die HR-Beratung der Gerichte ist der Gerichtsverwaltung zugeordnet. \*
+
 <sup>2</sup> Das Personalamt erarbeitet die Grundlagen für die Personalpolitik und sorgt mit entsprechenden Weisungen für die einheitliche Anwendung der personalrechtlichen Bestimmungen.
+
+<sup>3</sup> Die fachliche und organisatorische Führung der Mitarbeitenden der HR-Beratungen der Direktionen und der Besonderen Behörden, des Dienstleistungszentrums Personal sowie des Kompetenzzentrums Personal liegt in der Verantwortung der Leitung des Personalamts. \*
 
 ###### § 9 \* Führung der Mitarbeitenden
 
@@ -726,7 +730,7 @@ GS 32.1008
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12366)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/13299)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -799,6 +803,9 @@ GS 32.1008
 | 09.02.2017 | 01.01.2018 | § 71 Abs. 1, Bst. a.<sup>bis</sup> | eingefügt | GS 2017.075 |
 | 09.02.2017 | 01.01.2018 | § 71 Abs. 1, Bst. b. | geändert | GS 2017.075 |
 | 09.02.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.075 |
+| 27.06.2019 | 01.07.2022 | § 8 Abs. 1<sup>bis</sup> | eingefügt | GS 2022.064 |
+| 27.06.2019 | 01.07.2022 | § 8 Abs. 3 | eingefügt | GS 2022.064 |
+| 27.06.2019 | 01.07.2022 | Anhang 1 | Inhalt geändert | GS 2022.064 |
 | 13.01.2022 | 01.04.2022 | § 38a Abs. 1 | geändert | GS 2022.043 |
 | 13.01.2022 | 01.04.2022 | § 38a Abs. 2 | geändert | GS 2022.043 |
 | 13.01.2022 | 01.04.2022 | § 71 Abs. 1, Bst. b. | geändert | GS 2022.043 |
@@ -814,6 +821,8 @@ GS 32.1008
 | § 6 | 16.05.2013 | 01.07.2013 | totalrevidiert | GS 38.223 |
 | § 7 | 16.05.2013 | 01.07.2013 | totalrevidiert | GS 38.223 |
 | § 8 | 16.05.2013 | 01.07.2013 | totalrevidiert | GS 38.223 |
+| § 8 Abs. 1<sup>bis</sup> | 27.06.2019 | 01.07.2022 | eingefügt | GS 2022.064 |
+| § 8 Abs. 3 | 27.06.2019 | 01.07.2022 | eingefügt | GS 2022.064 |
 | § 9 | 16.05.2013 | 01.07.2013 | totalrevidiert | GS 38.223 |
 | § 10a | 16.05.2013 | 01.07.2013 | eingefügt | GS 38.223 |
 | § 10b | 16.05.2013 | 01.07.2013 | eingefügt | GS 38.223 |
@@ -878,6 +887,7 @@ GS 32.1008
 | § 76a | 09.02.2012 | 01.07.2012 | aufgehoben | GS 37.887 |
 | Anhang 1 | 16.05.2013 | 01.01.2015 | Name und Inhalt geändert | GS 38.0273 |
 | Anhang 1 | 09.02.2017 | 01.01.2018 | Inhalt geändert | GS 2017.075 |
+| Anhang 1 | 27.06.2019 | 01.07.2022 | Inhalt geändert | GS 2022.064 |
 | Anhang 1 | 13.01.2022 | 01.04.2022 | Inhalt geändert | GS 2022.043 |
 
 [^1]: SGS 100
