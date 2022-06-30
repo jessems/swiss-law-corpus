@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/161"
 title: "Verordnung des EDI vom 16. Dezember 2016 über den Zusatz von Vitaminen, Mineralstoffen und sonstigen Stoffen in Lebensmitteln (VZVM)"
 short: "VZVM"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2017-161-20200701-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2017-161-20220701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über den Zusatz von Vitaminen, Mineralstoffen und sonstig
 
 (VZVM)
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2020)
+vom 16. Dezember 2016 (Stand am 1. Juli 2022)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -40,7 +40,7 @@ Diese Verordnung regelt den Zusatz und die Kennzeichnung von:
 Diese Verordnung gilt nicht für:
 
 - a. Nahrungsergänzungsmittel nach der Verordnung des EDI vom 16. Dezember 2016[^3] über Nahrungsergänzungsmittel;
-- b.[^4] Lebensmittel für Personen mit besonderem Ernährungsbedarf nach der Verordnung des EDI vom 16. Dezember 2016[^5] über Lebensmittel für Personen mit besonderem Ernährungsbedarf.
+- b.[^4] Lebensmittel für Personen mit besonderem Ernährungsbedarf nach der Verordnung des EDI vom 16. Dezember 2016[^5] über Lebensmittel für Personen mit besonderem Ernährungsbedarf (VLBE).
 
 <sup>4</sup> Vorbehalten bleiben die Bestimmungen zu den einzelnen Lebensmitteln.
 
@@ -79,19 +79,21 @@ Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) kann auf beg
 
 <sup>2</sup> Zulässig sind die Verbindungen nach Anhang 5. Für die in Anhang 5 aufgeführten Stoffe gelten die spezifischen Reinheitskriterien, die im Anhang der Verordnung (EU) Nr. 231/2012[^9] für Zusatzstoffe festgelegt sind. Für die in Anhang 5 aufgeführten Stoffe, für die keine Reinheitskriterien festgelegt wurden, gelten die allgemein anerkannten Reinheitskriterien, die von internationalen Gremien, wie FAO/WHO und Internationale Pharmakopöen empfohlen werden.
 
+<sup>2bis</sup> Abweichend von Absatz 2 sind die Verbindungen gemäss Anhang 1 VLBE[^10], die für die Lebensmittelkategorie «Tagesration für eine gewichtskontrollierende Ernährung» zugelassenen sind, bei Lebensmitteln erlaubt, die mit einer gesundheitsbezogenen Angabe für die Lebensmittelkategorie «Mahlzeitersatz für eine gewichtskontrollierende Ernährung» gemäss Anhang 14 der Verordnung des EDI vom 16. Dezember 2016[^11] betreffend die Information über Lebensmittel (LIV) versehen sind.[^12]
+
 <sup>3</sup> Bei der Verwendung von lebenden Bakterienkulturen gelten die Anforderungen nach Anhang 6.
 
-###### Art. 4[^10] Mindest- und Höchstmengen
+###### Art. 4[^13] Mindest- und Höchstmengen
 
-<sup>1</sup> Der Zusatz von Vitaminen, Mineralstoffen oder sonstigen Stoffen muss so bemessen sein, dass eine signifikante Menge dieser Stoffe enthalten ist. Die Menge gilt als signifikant, wenn sie den Anforderungen von Anhang 10 Teil A Ziffer 2 der Verordnung des EDI vom 16. Dezember 2016[^11] betreffend die Information über Lebensmittel (LIV) entspricht.
+<sup>1</sup> Der Zusatz von Vitaminen, Mineralstoffen oder sonstigen Stoffen muss so bemessen sein, dass eine signifikante Menge dieser Stoffe enthalten ist. Die Menge gilt als signifikant, wenn sie den Anforderungen von Anhang 10 Teil A Ziffer 2 LIV[^14] entspricht.[^15]
 
-<sup>2</sup> Für den Zusatz von Vitaminen und Mineralstoffen gelten pro Tagesration nach Anhang 7 die Höchstmengen nach Anhang 1.
+<sup>2</sup> Für den Zusatz von Vitaminen und Mineralstoffen gelten pro Tagesration nach Anhang 7 die Höchstmengen nach Anhang 1. Von den Höchstmengen nach Anhang 1 darf abgewichen werden, wenn die Mindestmenge verwendet und nicht überschritten wird gemäss den Verwendungsbedingungen von Anhang 14 LIV für die gesundheitsbezogene Angabe für die Lebensmittelkategorie «Mahlzeitersatz für eine gewichtskontrollierende Ernährung».[^16]
 
 <sup>3</sup> Für den Zusatz sonstiger Stoffe mit ernährungsbezogener oder physiologischer Wirkung gelten pro Tagesration nach Anhang 7 die Höchstmengen nach Anhang 2.
 
 <sup>4</sup> Damit Verluste an Vitaminen während der Lagerung ausgeglichen werden können, muss der Anfangsgehalt im Lebensmittel für jedes Vitamin so bemessen sein, dass zum Zeitpunkt der Abgabe an die Konsumentinnen und Konsumenten die deklarierte Menge an Vitaminen garantiert werden kann.
 
-<sup>5</sup> Beim Zusatz von lebenden Bakterienkulturen müssen mindestens 10<sup>8</sup> KBE[^12] in der Tagesration nach Anhang 7 enthalten sein.
+<sup>5</sup> Beim Zusatz von lebenden Bakterienkulturen müssen mindestens 10<sup>8</sup> KBE[^17] in der Tagesration nach Anhang 7 enthalten sein.
 
 ###### <sup>Art. 5</sup> <sup>Zusätze zu Speisesalz</sup>
 
@@ -107,10 +109,10 @@ Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) kann auf beg
 
 Werden einem Lebensmittel lebende Bakterienkulturen zugesetzt, so muss im Verzeichnis der Zutaten und in der Sachbezeichnung wie folgt darauf hingewiesen werden:
 
-- a. spezifische wissenschaftliche Nomenklatur nach den Vorgaben des International Committee on Systematics of Prokaryotes[^13]; oder
-- b. Angabe «mit Milchsäurebakterien».[^14]
+- a. spezifische wissenschaftliche Nomenklatur nach den Vorgaben des International Committee on Systematics of Prokaryotes[^18]; oder
+- b. Angabe «mit Milchsäurebakterien».[^19]
 
-<sup>2</sup> Wird Speisesalz, Kochsalz oder Salz, das als solches abgegeben wird, iodiert oder fluoridiert, kann auf die Nährwertdeklaration nach Artikel 22 LIV[^15] verzichtet werden.
+<sup>2</sup> Wird Speisesalz, Kochsalz oder Salz, das als solches abgegeben wird, iodiert oder fluoridiert, kann auf die Nährwertdeklaration nach Artikel 22 LIV[^20] verzichtet werden.
 
 <sup>3</sup> Iodiertes Speisesalz, Kochsalz oder Salz muss als «iodiertes Speisesalz», «iodiertes Kochsalz», «iodiertes Salz» oder als «Speisesalz iodiert», «Kochsalz iodiert», «Salz iodiert» bezeichnet werden.
 
@@ -125,15 +127,15 @@ Bei Speisesalz sind folgende Hinweise zulässig:
 
 ###### Art. 7 Nachführung der Anhänge
 
-<sup>1</sup> Das BLV passt die Anhänge dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz an. Es berücksichtigt dabei insbesondere die Beurteilungen der Europäischen Behörde für Lebensmittelsicherheit (EFSA[^16]).
+<sup>1</sup> Das BLV passt die Anhänge dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz an. Es berücksichtigt dabei insbesondere die Beurteilungen der Europäischen Behörde für Lebensmittelsicherheit (EFSA[^21]).
 
 <sup>2</sup> Es kann Übergangsbestimmungen festlegen.
 
 ###### Art. 8 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EDI vom 23. November 2005[^17] über den Zusatz essenzieller oder physiologisch nützlicher Stoffe zu Lebensmitteln wird aufgehoben.
+Die Verordnung des EDI vom 23. November 2005[^22] über den Zusatz essenzieller oder physiologisch nützlicher Stoffe zu Lebensmitteln wird aufgehoben.
 
-###### Art. 8a[^18] Übergangsbestimmung zur Änderung vom 27. Mai 2020
+###### Art. 8a[^23] Übergangsbestimmung zur Änderung vom 27. Mai 2020
 
 Lebensmittel, die der Änderung vom 27. Mai 2020 nicht entsprechen, dürfen noch bis zum 30. Juni 2022 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
@@ -149,8 +151,8 @@ Anhang 1
 
 | Stoff | Höchstmenge pro Tagesration | Verwendungsbedingungen |
 |---|---|---|
-| 1 Vitamine |  |  |
-| Vitamin A | 450 µg[^19] (entspricht 2.7 mg Beta-Carotin) | Nur als Beta-Carotin |
+| **1 Vitamine** |  |  |
+| Vitamin A | 450 µg[^24] (entspricht 2.7 mg Beta-Carotin) | Nur als Beta-Carotin |
 | Vitamin D | 23 µg |  |
 | Vitamin E | 68 mg |  |
 | Vitamin C | 250 mg |  |
@@ -163,7 +165,7 @@ Anhang 1
 | Vitamin B<sub>12</sub> | keine |  |
 | Biotin | keine |  |
 | Pantothensäure | keine |  |
-| 2 Mineralstoffe |  |  |
+| **2 Mineralstoffe** |  |  |
 | Calcium | 250 mg |  |
 |  | 700 mg | Nur Ersatzprodukte für Milch und Milchprodukte |
 | Phosphor | Nur als Begleition |  |
@@ -263,7 +265,7 @@ L-Ascorbyl-6-palmitat
 
 Phylloquinon oder Phytomenadion
 
-Menachinon[^20]
+Menachinon[^25]
 
 **1.6 Vitamin B****<sub>1</sub>**
 
@@ -343,7 +345,7 @@ Calciumsulfat
 
 Calcium-Phosphoryl-Oligosaccharide
 
-Calciumhaltige Rotalgen oder Maerl[^21]
+Calciumhaltige Rotalgen oder Maerl[^26]
 
 **2.2 Eisen**
 
@@ -433,7 +435,7 @@ Natriumiodat
 
 **2.6 Selen**
 
-Selen-angereicherte Hefe[^22]
+Selen-angereicherte Hefe[^27]
 
 Natriumselenat
 
@@ -525,7 +527,7 @@ Anhang 7
 
 # Tagesrationen
 
-| Lebensmittel | Tagesration in g<sup>[^23]</sup> |
+| Lebensmittel | Tagesration in g<sup>[^28]</sup> |
 |---|---|
 | Milch und Milchgetränke aller Fettgehaltsstufen | 500 |
 | Sauermilcharten | 250 |
@@ -557,23 +559,28 @@ Anhang 8
 [^1]: SR 817.02
 [^2]: SR 817.022.31
 [^3]: SR 817.022.14
-[^4]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2389).
+[^4]: Fassung gemäss Ziff. I der V des EDI vom 31. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 337).
 [^5]: SR 817.022.104
 [^6]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2389).
 [^7]: SR 817.022.2
 [^8]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2389).
 [^9]: Verordnung (EU) Nr. 231/2012 der Kommission vom 9. März 2012 mit Spezifikationen für die in den Anhängen II und III der Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des Rates aufgeführten Lebensmittelzusatzstoffe, ABl. L 83 vom 22.3.2012, S. 1; zuletzt geändert durch Verordnung (EU) 2015/1739, ABl. 253 vom 30.9.2015, S. 3.
-[^10]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2389).
+[^10]: SR 817.022.104
 [^11]: SR 817.022.16
-[^12]: KBE = koloniebildende Einheiten
-[^13]: ICSP; www.the-icsp.org
-[^14]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2389).
-[^15]: SR 817.022.16
-[^16]: EFSA = European Food Safety Authority
-[^17]: [AS 2005 6345, 2008 1049, 2009 2305, 2010 4659, 2013 5285]
-[^18]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2389).
-[^19]: Retinol-Äquivalente, Umrechnungsfaktor: Beta-Carotin = 6 × Retinol-Äquivalente
-[^20]: Menachinon kommt in erster Linie als Menachinon-7 und in geringerem Masse als Menachinon-6 vor.
-[^21]: Die verkalkten Algen der Gattungen Lithothamnium corallioides und Phymatolithon calcareum oder Mischungen davon.
-[^22]: Arten von Selenhefe, die in Gegenwart von Natriumselenit als Selenquelle in Kultur gewonnen werden und in handelsüblicher getrockneter Form nicht mehr als 2,5 mg Se/g enthalten. Die in der Hefe vorherrschende organische Selenart ist Selenmethionin (zwischen 60 und 85 % des im Produkt enthaltenen Selens). Der Gehalt an anderen organischen Selenverbindungen, einschliesslich Selencystein, darf 10 % des gesamten Selen-extraktes nicht überschreiten. Der Gehalt an anorganischem Selen darf üblicherweise 1 % des gesamten Selenextrakts nicht überschreiten.
-[^23]: Abweichungen sind möglich, wenn der Hersteller diese ernährungsphysiologisch begründen kann.
+[^12]: Eingefügt durch Ziff. I der V des EDI vom 31. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 337).
+[^13]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2389).
+[^14]: SR 817.022.16
+[^15]: Fassung gemäss Ziff. I der V des EDI vom 31. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 337).
+[^16]: Fassung gemäss Ziff. I der V des EDI vom 31. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 337).
+[^17]: KBE = koloniebildende Einheiten
+[^18]: ICSP; www.the-icsp.org
+[^19]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2389).
+[^20]: SR 817.022.16
+[^21]: EFSA = European Food Safety Authority
+[^22]: [AS 2005 6345, 2008 1049, 2009 2305, 2010 4659, 2013 5285]
+[^23]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2389).
+[^24]: Retinol-Äquivalente, Umrechnungsfaktor: Beta-Carotin = 6 × Retinol-Äquivalente
+[^25]: Menachinon kommt in erster Linie als Menachinon-7 und in geringerem Masse als Menachinon-6 vor.
+[^26]: Die verkalkten Algen der Gattungen Lithothamnium corallioides und Phymatolithon calcareum oder Mischungen davon.
+[^27]: Arten von Selenhefe, die in Gegenwart von Natriumselenit als Selenquelle in Kultur gewonnen werden und in handelsüblicher getrockneter Form nicht mehr als 2,5 mg Se/g enthalten. Die in der Hefe vorherrschende organische Selenart ist Selenmethionin (zwischen 60 und 85 % des im Produkt enthaltenen Selens). Der Gehalt an anderen organischen Selenverbindungen, einschliesslich Selencystein, darf 10 % des gesamten Selen-extraktes nicht überschreiten. Der Gehalt an anorganischem Selen darf üblicherweise 1 % des gesamten Selenextrakts nicht überschreiten.
+[^28]: Abweichungen sind möglich, wenn der Hersteller diese ernährungsphysiologisch begründen kann.

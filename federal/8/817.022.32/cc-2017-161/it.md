@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/161"
 title: "Ordinanza del DFI del 16 dicembre 2016 sull'aggiunta di vitamine, sali minerali e altre sostanze alle derrate alimentari (OAVM)"
 short: "OAVM"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2017-161-20200701-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/161/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2017-161-20220701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sull’aggiunta di vitamine, sali minerali e altre sostanze
 
 (OAVM)
 
-del 16 dicembre 2016 (Stato 1° luglio 2020) (Stato 1° luglio 2020)
+del 16 dicembre 2016 (Stato 1° luglio 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -40,7 +40,7 @@ La presente ordinanza disciplina la caratterizzazione e l’aggiunta alle derrat
 La presente ordinanza non si applica:
 
 - a. agli integratori alimentari secondo l’ordinanza del DFI del 16 dicembre 2016[^3] sugli integratori alimentari;
-- b.[^4] alle derrate alimentari per persone con particolari esigenze nutrizionali secondo l’ordinanza del DFI del 16 dicembre 2016[^5] sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali.
+- b.[^4] alle derrate alimentari per persone con particolari esigenze nutrizionali secondo l’ordinanza del DFI del 16 dicembre 2016[^5] sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali (ODPPE).
 
 <sup>4</sup> Sono fatte salve le disposizioni concernenti le singole derrate alimentari.
 
@@ -79,19 +79,21 @@ Su richiesta motivata, l’Ufficio federale della sicurezza alimentare e di vete
 
 <sup>2</sup> Sono ammessi i composti secondo l’allegato 5. Per le sostanze elencate all’allegato 5 valgono i requisiti specifici di purezza per gli additivi fissati nell’allegato del regolamento (UE) n. 231/2012[^9]. Per le sostanze elencate nell’allegato 5 per le quali non sono stati fissati dei requisiti di purezza valgono i requisiti di purezza riconosciuti generalmente e raccomandati dagli organismi internazionali come l’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura, l’Organizzazione mondiale della sanità e le farmacopee internazionali.
 
+<sup>2</sup> <sup>bis</sup> In deroga al capoverso 2, i composti di cui all’allegato 1 ODPPE[^10] autorizzati per la categoria alimentare «sostituto di un’intera razione alimentare giornaliera per il controllo del peso» sono ammessi nelle derrate alimentari dotate di un’indicazione sulla salute per la categoria alimentare «sostituto di un pasto per il controllo del peso» di cui all’allegato 14 dell’ordinanza del 16 dicembre 2016[^11] concernente le informazioni sulle derrate alimentari (OID).[^12]
+
 <sup>3</sup> Per l’impiego di colture batteriche vive si applicano le condizioni di cui all’allegato 6.
 
-###### Art. 4[^10] Quantità minime e massime
+###### Art. 4[^13] Quantità minime e massime
 
-<sup>1</sup> L’aggiunta di vitamine, sali minerali o altre sostanze deve essere dosata in modo che sia contenuta una quantità significativa di tali sostanze. La quantità è considerata significativa quando soddisfa i requisiti di cui all’allegato 10 parte A numero 2 dell’ordinanza del DFI del 16 dicembre 2016[^11] concernente le informazioni sulle derrate alimentari (OID).
+<sup>1</sup> L’aggiunta di vitamine, sali minerali o altre sostanze deve essere dosata in modo che sia contenuta una quantità significativa di tali sostanze. La quantità è considerata significativa quando soddisfa i requisiti di cui all’allegato 10 parte A numero 2 OID[^14].[^15]
 
-<sup>2</sup> Per l’aggiunta di vitamine e sali minerali valgono per ogni razione giornaliera di cui all’allegato 7 le quantità massime di cui all’allegato 1.
+<sup>2</sup> Per l’aggiunta di vitamine e sali minerali valgono per ogni razione giornaliera di cui all’allegato 7 le quantità massime di cui all’allegato 1. Si può derogare dalle quantità massime di cui all’allegato 1 se la quantità minima è utilizzata e non viene superata secondo le condizioni di utilizzo di cui all’allegato 14 OID per l’indicazione sulla salute per la categoria alimentare «sostituto di un pasto per il controllo del peso».[^16]
 
 3 Per l’aggiunta di altre sostanze che hanno effetti nutrizionali o fisiologici valgono per ogni razione giornaliera di cui all’allegato 7 le quantità massime di cui all’allegato 2.
 
 <sup>4</sup> Affinché sia possibile compensare le perdite di vitamine durante il deposito, il tenore iniziale di ogni vitamina nella derrata alimentare deve essere tale da poter garantire la quantità di vitamine dichiarata al momento della consegna ai consumatori.
 
-<sup>5</sup> Nell’aggiunta di colture batteriche vive devono essere contenute almeno 10<sup>8</sup> UFC[^12] nella razione giornaliera secondo l’allegato 7.
+<sup>5</sup> Nell’aggiunta di colture batteriche vive devono essere contenute almeno 10<sup>8</sup> UFC[^17] nella razione giornaliera secondo l’allegato 7.
 
 ###### <sup>Art. 5</sup> <sup>Aggiunte al sale commestibile</sup>
 
@@ -107,10 +109,10 @@ Su richiesta motivata, l’Ufficio federale della sicurezza alimentare e di vete
 
 Se a una derrata alimentare vengono aggiunte colture batteriche vive, ciò deve essere indicato nell’elenco degli ingredienti e nella denominazione specifica nel modo seguente:
 
-- a. nomenclatura scientifica specifica secondo le prescrizioni dell’International Committee on Systematics of Prokaryotes[^13]; oppure
-- b. indicazione «con batteri acidolattici».[^14]
+- a. nomenclatura scientifica specifica secondo le prescrizioni dell’International Committee on Systematics of Prokaryotes[^18]; oppure
+- b. indicazione «con batteri acidolattici».[^19]
 
-<sup>2</sup> Non deve essere apposta una dichiarazione del valore nutritivo conformemente all’articolo 22 OID[^15] per il sale commestibile, il sale da cucina o il sale che sono iodati o fluorati e sono consegnati come tali.
+<sup>2</sup> Non deve essere apposta una dichiarazione del valore nutritivo conformemente all’articolo 22 OID[^20] per il sale commestibile, il sale da cucina o il sale che sono iodati o fluorati e sono consegnati come tali.
 
 <sup>3</sup> Il sale commestibile, il sale da cucina o il sale iodati devono essere designati come «sale commestibile iodato», «sale da cucina iodato», «sale iodato».
 
@@ -125,15 +127,15 @@ Per quanto riguarda il sale commestibile sono ammesse le seguenti indicazioni:
 
 ###### Art. 7 Adeguamento degli allegati
 
-<sup>1</sup> L’USAV adegua gli allegati allo stato attuale della scienza e della tecnica nonché al diritto dei principali partner commerciali della Svizzera. A tal fine tiene conto in particolare delle valutazioni dell’Autorità europea per la sicurezza alimentare (EFSA[^16]).
+<sup>1</sup> L’USAV adegua gli allegati allo stato attuale della scienza e della tecnica nonché al diritto dei principali partner commerciali della Svizzera. A tal fine tiene conto in particolare delle valutazioni dell’Autorità europea per la sicurezza alimentare (EFSA[^21]).
 
 <sup>2</sup> Può stabilire disposizioni transitorie.
 
 ###### Art. 8 Abrogazione di un altro atto normativo
 
-È abrogata l’ordinanza del DFI del 23 novembre 2005[^17] sull’aggiunta di sostanze essenziali o fisiologicamente utili a derrate alimentari.
+È abrogata l’ordinanza del DFI del 23 novembre 2005[^22] sull’aggiunta di sostanze essenziali o fisiologicamente utili a derrate alimentari.
 
-###### Art. 8a[^18] Disposizioni transitorie della modifica del 27 maggio 2020
+###### Art. 8a[^23] Disposizioni transitorie della modifica del 27 maggio 2020
 
 Le derrate alimentari non conformi alla modifica del 27 maggio 2020 possono essere importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 30 giugno 2022 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
 
@@ -149,8 +151,8 @@ Allegato 1
 
 | Sostanza | Quantità massima per razione giornaliera | Condizioni d’impiego |
 |---|---|---|
-| 1 Vitamine |  |  |
-| Vitamina A | 450 µg<sup>[^19]</sup> (corrisponde a 2,7 mg di beta-carotene) | Solo come beta-carotene |
+| **1 Vitamine** |  |  |
+| Vitamina A | 450 µg<sup>[^24]</sup> (corrisponde a 2,7 mg di beta-carotene) | Solo come beta-carotene |
 | Vitamina D | 23 µg |  |
 | Vitamina E | 68 mg |  |
 | Vitamina C | 250 mg |  |
@@ -163,7 +165,7 @@ Allegato 1
 | Vitamina B<sub>12</sub> | nessuna |  |
 | Biotina | nessuna |  |
 | Acido pantotenico | nessuna |  |
-| 2 Sali minerali |  |  |
+| **2 Sali minerali** |  |  |
 | Calcio | 250 mg |  |
 |  | 700 mg | Solo succedanei di latte e latticini |
 | Fosforo | Solo come ione di accompagnamento |  |
@@ -263,7 +265,7 @@ L-ascorbato di potassio
 
 Fillochinone o fitomenadione
 
-Menachinone[^20]
+Menachinone[^25]
 
 **1.6 Vitamina B****<sub>1</sub>**
 
@@ -343,7 +345,7 @@ Solfato di calcio
 
 Oligosaccaridi di fosforil e calcio
 
-Alghe rosse calcaree o maerl[^21]
+Alghe rosse calcaree o maerl[^26]
 
 **2.2 Ferro**
 
@@ -435,7 +437,7 @@ Iodato di sodio
 
 **2.6 Selenio**
 
-Lievito arricchito di selenio[^22]
+Lievito arricchito di selenio[^27]
 
 Selenato di sodio
 
@@ -527,7 +529,7 @@ Allegato 7
 
 # Razioni giornaliere
 
-| Derrate alimentari | Razione giornaliera in g[^23] |
+| Derrate alimentari | Razione giornaliera in g[^28] |
 |---|---|
 | Latte e bevande a base di latte di tutte le categorie di tenori di grasso | 500 |
 | Latti aciduli | 250 |
@@ -559,23 +561,28 @@ Allegato 8
 [^1]: RS 817.02
 [^2]: RS 817.022.31
 [^3]: RS 817.022.14
-[^4]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2389).
+[^4]: Nuovo testo giusta il n. I dell’O del DFI del 31 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 337).
 [^5]: RS 817.022.104
 [^6]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2389).
 [^7]: RS 817.022.2
 [^8]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2389).
 [^9]: Regolamento (UE) n. 231/2012 della Commissione, del 9 marzo 2012, che stabilisce le specifiche degli additivi alimentari elencati negli allegati II e III del regolamento (CE) n. 1333/2008 del Parlamento europeo e del Consiglio, GU L 83 del 22.3.2012, pag. 1; modificato da ultimo dal regolamento (UE) 2015/1739, GU L 253 del 30.09.2015, pag. 3.
-[^10]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2389).
+[^10]: RS 817.022.104
 [^11]: RS 817.022.16
-[^12]: UFC = unità formanti colonia
-[^13]: ICSP; www.the-icsp.org
-[^14]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2389).
-[^15]: RS 817.022.16
-[^16]: EFSA = European Food Safety Authority
-[^17]: [RU 2005 6345, 2008 1049, 2009 2305, 2010 4659, 2013 5285]
-[^18]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2389).
-[^19]: Retinolo equivalente, fattore di conversione: beta-carotene = 6 × retinolo equivalente
-[^20]: Il menachinone si presenta principalmente sotto forma di menachinone-7 e, in minor misura, di menachinone-6.
-[^21]: Alghe calcificate delle specie Lithothamnium corallioides e Phymatolithon calcareum oppure loro miscele.
-[^22]: Lieviti arricchiti di selenio prodotti in coltura in presenza di selenito di sodio quale fonte di selenio e contenenti, nella forma in polvere commercializzata, non più di 2,5 mg di selenio/g. La specie prevalente di selenio organico presente nel lievito è la selenometionina (tra il 60 % e l’85 % del tenore complessivo di selenio estratto del prodotto). Il tenore di altri composti organici del selenio, compresa la selenocisteina, non può superare il 10 % del tenore complessivo di selenio estratto. I livelli di selenio inorganico non possono superare normalmente l’1 % del tenore complessivo di selenio estratto.
-[^23]: Sono possibili divergenze, se il fabbricante può motivarle sul piano nutritivo-fisiologico.
+[^12]: Introdotto dal n. I dell’O del DFI del 31 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 337).
+[^13]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2389).
+[^14]: RS 817.022.16
+[^15]: Nuovo testo giusta il n. I dell’O del DFI del 31 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 337).
+[^16]: Nuovo testo giusta il n. I dell’O del DFI del 31 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 337).
+[^17]: UFC = unità formanti colonia
+[^18]: ICSP; www.the-icsp.org
+[^19]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2389).
+[^20]: RS 817.022.16
+[^21]: EFSA = European Food Safety Authority
+[^22]: [RU 2005 6345, 2008 1049, 2009 2305, 2010 4659, 2013 5285]
+[^23]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2389).
+[^24]: Retinolo equivalente, fattore di conversione: beta-carotene = 6 × retinolo equivalente
+[^25]: Il menachinone si presenta principalmente sotto forma di menachinone-7 e, in minor misura, di menachinone-6.
+[^26]: Alghe calcificate delle specie Lithothamnium corallioides e Phymatolithon calcareum oppure loro miscele.
+[^27]: Lieviti arricchiti di selenio prodotti in coltura in presenza di selenito di sodio quale fonte di selenio e contenenti, nella forma in polvere commercializzata, non più di 2,5 mg di selenio/g. La specie prevalente di selenio organico presente nel lievito è la selenometionina (tra il 60 % e l’85 % del tenore complessivo di selenio estratto del prodotto). Il tenore di altri composti organici del selenio, compresa la selenocisteina, non può superare il 10 % del tenore complessivo di selenio estratto. I livelli di selenio inorganico non possono superare normalmente l’1 % del tenore complessivo di selenio estratto.
+[^28]: Sono possibili divergenze, se il fabbricante può motivarle sul piano nutritivo-fisiologico.
