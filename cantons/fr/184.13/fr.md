@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.13"
 title: "Verordnung über den E-Government-Schalter des Staates"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213787/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/220564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33325"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 184.13
 Ordonnance sur le guichet de cyberadministration de l'Etat
 (OGCyb)
-du 15.05.2017 (version entrée en vigueur le 01.01.2022)
+du 15.05.2017 (version entrée en vigueur le 01.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 2 novembre 2016 sur le guichet de cyberadministration de l'Etat
@@ -25,7 +25,7 @@ Arrête:
 Art. 1
 Organe de gestion (art. 14 et 15 al. 1 LCyb)
 1
-L'organe chargé de la gestion du guichet est la Chancellerie d'Etat. Il bénéficie de l'appui technique du Service de l'informatique et des télécommunications.
+L'organe chargé de la gestion du guichet est la Chancellerie d'Etat. Il bénéficie de l'appui technique du Service de l'informatique et des télécommunications (ci-après: SITel).
 Art. 2
 Moyens d'identification et de signature (art. 14 LCyb)
 1
@@ -83,20 +83,26 @@ En cas de nécessité, notamment s'il y a lieu de craindre des abus, l'organe de
 gestion du guichet prend des mesures provisionnelles, par exemple en faisant
 bloquer temporairement l'autorisation d'accès.
 4
-Un compte électronique inactif depuis plus de trente-six mois est supprimé
-après un avertissement.
-Art. 6
-Avantages (art. 6 al. 5 LCyb)
-1
-La législation spéciale règle les cas où un avantage est accordé aux personnes physiques ou morales qui procèdent à certaines transactions par le
-biais du guichet, à condition que l'Etat retire un avantage substantiel de l'utilisation de la voie électronique.
-
+Un compte électronique peut être supprimé après un préavis de deux mois
+si:
+a) le compte est inactif depuis plus de trente-six mois;
+b) le compte ne répond plus aux exigences techniques requises.
+5
+L'usager ou l'usagère qui annonce la clôture de son compte ou qui reçoit un
+préavis de clôture de son compte est informé-e que ses données seront définitivement supprimées au terme du délai imparti. Il lui appartient de prendre les
+mesures utiles pour conserver les données qui lui sont nécessaires et/ou pour
+poursuivre les procédures qui sont encore en cours.
 2
 
 184.13
 
 Guichet de cyberadministration de l'Etat – O
 
+Art. 6
+Avantages (art. 6 al. 5 LCyb)
+1
+La législation spéciale règle les cas où un avantage est accordé aux personnes physiques ou morales qui procèdent à certaines transactions par le
+biais du guichet, à condition que l'Etat retire un avantage substantiel de l'utilisation de la voie électronique.
 Art. 7
 Annuaire des usagers et usagères (art. 14ss LCyb)
 1
@@ -127,9 +133,6 @@ c) pendant vingt-quatre mois au maximum: les données de contrôle du
 fonctionnement du guichet, y compris le traçage des unités administratives qui ont accédé aux données du compte;
 d) jusqu'à leur prise en charge par l'application métier (soit, sauf incident,
 durant la durée de la transaction): les données personnelles sensibles recueillies pour traiter la demande d'une prestation spécifique.
-3
-Au terme de la durée de conservation susmentionnée, les données sont effacées du guichet. Des données techniques anonymisées peuvent toutefois être
-conservées à des fins statistiques.
 
 3
 
@@ -137,6 +140,9 @@ conservées à des fins statistiques.
 
 Guichet de cyberadministration de l'Etat – O
 
+Au terme de la durée de conservation susmentionnée, les données sont effacées du guichet. Des données techniques anonymisées peuvent toutefois être
+conservées à des fins statistiques.
+4
 L'identificateur cantonal et les données nécessaires à l'individualisation de
 la personne qui y correspond sont conservées dans le Référentiel cantonal
 jusqu'au décès de la personne physique ou jusqu'à la dissolution de la personne morale concernée ainsi que pour la durée des procédures consécutives
@@ -144,7 +150,7 @@ jusqu'au décès de la personne physique ou jusqu'à la dissolution de la person
 5
 La conservation des autres données du Référentiel cantonal ainsi que celle
 des données traitées par les unités administratives, dans le système d'information qui leur est dévolu, sont régies par la législation applicable à la procédure concernée et par celle sur l'archivage.
-4
+3
 
 Art. 9
 Identification des personnes physiques (art. 14 et 19 LCyb)
@@ -163,7 +169,7 @@ Droit d'accès particulier (art. 14 et 18 LCyb)
 1
 Si le droit d'accès à certaines prestations est soumis à des exigences particulières, sa gestion incombe à l'unité administrative concernée.
 2
-La mention du numéro AVS ne peut être exigée que si une base légale fédérale ou cantonale autorise ou prescrit son usage. La communication volontaire de cette information par l'usager ou l'usagère demeure réservée.
+…
 Art. 11
 Représentation des personnes physiques (art. 15 LCyb)
 1
@@ -175,7 +181,6 @@ au moyen d'un formulaire établi par la Chancellerie d'Etat.
 La procuration peut être générale ou limitée à certaines procédures. Dans
 tous les cas, elle définit clairement l'étendue des pouvoirs de représentation,
 et en particulier les prestations concernées.
-
 4
 
 184.13
@@ -223,6 +228,24 @@ Les usagers et usagères bénéficient d'une aide en ligne et d'une assistance
 par voie de télécommunication dans les deux langues officielles. L'assistance
 par voie de télécommunication peut être limitée aux horaires de travail de
 l'administration cantonale.
+
+5
+
+184.13
+
+Guichet de cyberadministration de l'Etat – O
+
+Art. 13a Moyen d'identification électronique (art. 34 LCyb)
+1
+Le ou les moyens d'identification électroniques reconnus pour se connecter
+au guichet virtuel sont déterminés par le Conseil d'Etat sur la proposition
+commune de la Chancellerie d'Etat et du SITel. En fonction des besoins et
+des solutions disponibles, ils peuvent reposer soit sur une solution développée par les pouvoirs publics, soit sur une solution proposée par un prestataire
+privé.
+2
+En cas de changement de moyen d'identification électronique, la Chancellerie d'Etat est compétente pour organiser la migration vers le ou les nouveaux
+moyens retenus. Elle peut impartir un délai aux personnes concernées pour
+procéder à la migration. L'article 5 al. 4 let. b est applicable.
 Art. 14
 Attributions de la Chancellerie d'Etat
 1
@@ -230,12 +253,6 @@ L'ordonnance du 12 mars 2002 fixant les attributions des Directions du
 Conseil d'Etat et de la Chancellerie d'Etat (RSF 122.0.12) est modifiée
 comme il suit:
 ...
-5
-
-184.13
-
-Guichet de cyberadministration de l'Etat – O
-
 Art. 15
 Emoluments (art. 6 al. 2 et 3 LCyb)
 1
@@ -274,6 +291,13 @@ Elément touché
 09.02.2021
 09.02.2021
 31.01.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
 
 Acte
 Préambule
@@ -292,6 +316,13 @@ Art. 11
 Art. 12
 Art. 15
 Art. 3 al. 1
+Art. 1 al. 1
+Art. 5 al. 4
+Art. 5 al. 4, a)
+Art. 5 al. 4, b)
+Art. 5 al. 5
+Art. 10 al. 2
+Art. 13a
 
 Type de
 modification
@@ -312,6 +343,13 @@ titre modifié
 titre modifié
 titre modifié
 modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+abrogé
+introduit
 
 Entrée en
 vigueur
@@ -332,6 +370,13 @@ vigueur
 01.03.2021
 01.03.2021
 01.01.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 
 Source (ROF depuis 2002)
 
@@ -340,16 +385,16 @@ vigueur
 01.06.2017
 01.03.2021
 01.03.2021
+01.07.2022
 01.03.2021
 01.03.2021
 01.01.2022
 01.03.2021
 01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 01.03.2021
 01.03.2021
 01.03.2021
@@ -374,42 +419,49 @@ Source (ROF depuis 2002)
 2021_017
 2021_017
 2022_010
+2022_081
+2022_081
+2022_081
+2022_081
+2022_081
+2022_081
+2022_081
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Préambule
 Art. 1
+Art. 1 al. 1
 Art. 2
 Art. 3
 Art. 3 al. 1
 Art. 4
 Art. 5
+Art. 5 al. 4
+Art. 5 al. 4, a)
+Art. 5 al. 4, b)
+Art. 5 al. 5
 Art. 6
 Art. 7
 Art. 8
 Art. 9
-Art. 9 al. 1
-Art. 10
-Art. 11
-Art. 12
-Art. 15
 
 Type de
 modification
 acte de base
 modifié
 titre modifié
+modifié
 titre modifié
 titre modifié
 modifié
 titre modifié
 titre modifié
-titre modifié
-titre modifié
-titre modifié
-titre modifié
 modifié
+introduit
+introduit
+introduit
 titre modifié
 titre modifié
 titre modifié
@@ -419,16 +471,16 @@ Adoption
 15.05.2017
 09.02.2021
 09.02.2021
+28.06.2022
 09.02.2021
 09.02.2021
 31.01.2022
 09.02.2021
 09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
 09.02.2021
 09.02.2021
 09.02.2021
@@ -439,17 +491,69 @@ Adoption
 2017_041
 2021_017
 2021_017
+2022_081
 2021_017
 2021_017
 2022_010
 2021_017
 2021_017
+2022_081
+2022_081
+2022_081
+2022_081
 2021_017
 2021_017
 2021_017
 2021_017
+
+184.13
+
+Guichet de cyberadministration de l'Etat – O
+Elément touché
+Art. 9 al. 1
+Art. 10
+Art. 10 al. 2
+Art. 11
+Art. 12
+Art. 13a
+Art. 15
+
+Type de
+modification
+modifié
+titre modifié
+abrogé
+titre modifié
+titre modifié
+introduit
+titre modifié
+
+Adoption
+09.02.2021
+09.02.2021
+28.06.2022
+09.02.2021
+09.02.2021
+28.06.2022
+09.02.2021
+
+8
+
+Entrée en
+vigueur
+01.03.2021
+01.03.2021
+01.07.2022
+01.03.2021
+01.03.2021
+01.07.2022
+01.03.2021
+
+Source (ROF depuis 2002)
 2021_017
 2021_017
+2022_081
 2021_017
 2021_017
+2022_081
 2021_017

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.13"
 title: "Verordnung über den E-Government-Schalter des Staates"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213787/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/220564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33325"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 184.13
 Verordnung über den E-Government-Schalter des Staates
 (E-GovSchV)
-vom 15.05.2017 (Fassung in Kraft getreten am 01.01.2022)
+vom 15.05.2017 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. November 2016 über den E-GovernmentSchalter des Staates (E-GovSchG), umgewandelt in das E-GovernmentGesetz vom 18. Dezember 2020 (E-GovG);
@@ -25,7 +25,7 @@ Art. 1
 Verwaltungsorgan (Art. 14 und 15 Abs. 1 E-GovG)
 1
 Die Staatskanzlei ist das Organ, das mit der Verwaltung des virtuellen
-Schalters beauftragt ist. Sie erhält technische Unterstützung vom Amt für Informatik und Telekommunikation.
+Schalters beauftragt ist. Sie erhält technische Unterstützung vom Amt für Informatik und Telekommunikation (ITA).
 Art. 2
 Mittel zur Identifikation und zur Unterschrift (Art. 14 E-GovG)
 1
@@ -81,19 +81,27 @@ Wenn nötig, namentlich wenn Missbräuche zu befürchten sind, ergreift das
 Verwaltungsorgan des virtuellen Schalters vorsorgliche Massnahmen, indem
 es zum Beispiel den Zugang vorübergehend sperren lässt.
 4
-Ein elektronisches Konto, das seit über 36 Monaten inaktiv ist, wird nach
-einer Verwarnung aufgehoben.
-Art. 6
-Vorteile (Art. 6 Abs. 5 E-GovG)
-1
-In der Spezialgesetzgebung werden die Fälle, in denen natürlichen und juristischen Personen ein Vorteil gewährt wird, weil sie gewisse Transaktionen
-über den virtuellen Schalter erledigen, geregelt, falls dem Staat ein wesentlicher Vorteil aus der Nutzung des elektronischen Wegs entsteht.
+Ein elektronisches Konto kann nach einer Kündigungsfrist von zwei Monaten gelöscht werden, wenn:
+a) das Konto seit mehr als 36 Monaten inaktiv ist;
+b) das Konto die technischen Anforderungen nicht mehr erfüllt.
+
 2
 
 184.13
 
 E-Government-Schalter des Staates – V
 
+Benützerinnen und Benützer, welche die Schliessung ihres Kontos ankündigen oder eine Benachrichtigung über die Schliessung ihres Kontos erhalten,
+werden darüber informiert, dass ihre Daten nach Ablauf der festgelegten Frist
+endgültig gelöscht werden. Es obliegt ihnen, geeignete Massnahmen zu ergreifen, um die Daten, die sie benötigen, aufzubewahren und/oder um noch
+laufende Verfahren fortzusetzen.
+5
+
+Art. 6
+Vorteile (Art. 6 Abs. 5 E-GovG)
+1
+In der Spezialgesetzgebung werden die Fälle, in denen natürlichen und juristischen Personen ein Vorteil gewährt wird, weil sie gewisse Transaktionen
+über den virtuellen Schalter erledigen, geregelt, falls dem Staat ein wesentlicher Vorteil aus der Nutzung des elektronischen Wegs entsteht.
 Art. 7
 Verzeichnis der Userinnen und User (Art. 14 ff. E-GovG)
 1
@@ -122,7 +130,15 @@ Nachträge sowie für die Zustimmung zu den allgemeinen Bedingungen
 und deren Änderungen;
 b) während 24 Monaten: die nötigen Daten, um die Übersicht über den
 Verlauf herzustellen;
-c) während höchstens 24 Monaten: die Daten zur Kontrolle des Betriebs
+3
+
+184.13
+
+E-Government-Schalter des Staates – V
+
+c)
+
+während höchstens 24 Monaten: die Daten zur Kontrolle des Betriebs
 des virtuellen Schalters, einschliesslich der Erfassung der Verwaltungseinheiten, die auf die Kontodaten zugegriffen haben;
 d) bis zur Übernahme durch die fachliche Anwendung (d. h. ohne Unvorhergesehenes während der Dauer der Transaktion): die heiklen Personendaten, die für das Gesuch um eine besondere Leistung gesammelt
 werden.
@@ -130,20 +146,12 @@ werden.
 Nach der oben erwähnten Aufbewahrungsdauer werden die Daten aus dem
 virtuellen Schalter gelöscht. Anonymisierte technische Daten können aber zu
 Statistikzwecken aufbewahrt werden.
-
-3
-
-184.13
-
-E-Government-Schalter des Staates – V
-
+4
 Die kantonale persönliche User-ID und die Daten, die es für die Individualisierung der entsprechenden Person braucht, werden bis zum Tod der natürlichen Person und bis zur Auflösung der betreffenden juristischen Person sowie für die Dauer der Verfahren nach deren Verschwinden im kantonalen Bezugssystem aufbewahrt.
 5
 Die Aufbewahrung der übrigen Daten des kantonalen Bezugssystems und
 der Daten, die von den Verwaltungseinheiten im ihnen zukommenden Informationssystem behandelt werden, wird in der Gesetzgebung, die für das
 betreffende Verfahren gilt, und derjenigen über die Archivierung geregelt.
-4
-
 Art. 9
 Identifikation der natürlichen Personen (Art. 14 und 19 E-GovG)
 1
@@ -166,21 +174,19 @@ Wenn die Zugangsberechtigung zu gewissen Leistungen von besonderen
 Anforderungen abhängt, muss sie von der betreffenden Verwaltungseinheit
 verwaltet werden.
 2
-Der Vermerk der AHV-Nummer darf nur verlangt werden, wenn eine eidgenössische oder kantonale gesetzliche Grundlage deren Verwendung erlaubt
-oder vorschreibt. Die freiwillige Bekanntgabe dieser Information durch die
-Userin oder den User bleibt vorbehalten.
-Art. 11
-Identifikation der natürlichen Personen (Art. 15 E-GovG)
-1
-Eine Person, die über ein elektronisches Konto verfügt und die einer anderen Person die Vollmacht, sie zu vertreten und in ihrem Namen und auf eigene Rechnung Transaktionen auszuführen, erteilen will, unterzeichnet eine
-Vollmacht auf einem Formular, das von der Staatskanzlei erstellt wird.
-
+…
 4
 
 184.13
 
 E-Government-Schalter des Staates – V
 
+Art. 11
+Identifikation der natürlichen Personen (Art. 15 E-GovG)
+1
+Eine Person, die über ein elektronisches Konto verfügt und die einer anderen Person die Vollmacht, sie zu vertreten und in ihrem Namen und auf eigene Rechnung Transaktionen auszuführen, erteilen will, unterzeichnet eine
+Vollmacht auf einem Formular, das von der Staatskanzlei erstellt wird.
+2
 Die Vollmacht kann allgemein oder nur für gewisse Verfahren gelten. In allen Fällen werden das Ausmass der Vertretungsvollmacht und insbesondere
 die betroffenen Leistungen klar festgehalten.
 3
@@ -199,8 +205,6 @@ vorbehalten.
 6
 Die Vorschriften über die Vertretung gelten sinngemäss für die Verleihung
 von Leserechten auf dem elektronischen Konto.
-2
-
 Art. 12
 
 Nutzungsvertrag der juristischen Personen und weiterer Firmen
@@ -217,11 +221,6 @@ handeln. Gegebenenfalls wird darin die Person, welche diese Bewilligungen
 Die Absätze 1 und 2 gelten sinngemäss für Firmen ohne Rechtspersönlichkeit.
 4
 Ausserdem gelten die Vorschriften für die natürlichen Personen sinngemäss.
-Art. 13
-Unterstützung
-1
-Den Userinnen und Usern stehen eine Online-Hilfe und eine Unterstützung
-über Telekommunikation in beiden Amtssprachen zur Verfügung. Die Unterstützung über Telekommunikation kann auf die Arbeitszeit der Kantonsverwaltung beschränkt werden.
 
 5
 
@@ -229,6 +228,20 @@ Den Userinnen und Usern stehen eine Online-Hilfe und eine Unterstützung
 
 E-Government-Schalter des Staates – V
 
+Art. 13
+Unterstützung
+1
+Den Userinnen und Usern stehen eine Online-Hilfe und eine Unterstützung
+über Telekommunikation in beiden Amtssprachen zur Verfügung. Die Unterstützung über Telekommunikation kann auf die Arbeitszeit der Kantonsverwaltung beschränkt werden.
+Art. 13a Elektronisches Identifikationsmittel (Art. 34 E-GovG)
+1
+Der Staatsrat legt auf gemeinsamen Vorschlag der Staatskanzlei und des
+ITA das oder die elektronischen Identifikationsmittel, die für die Verbindung
+mit dem virtuellen Schalter anerkannt werden, fest. Je nach Bedarf und verfügbaren Lösungen können sie entweder auf einer von der öffentlichen Hand
+entwickelten Lösung oder auf einer von einem privaten Anbieter angebotenen Lösung beruhen.
+2
+Bei einem Wechsel des elektronischen Identifikationsmittels ist die Staatskanzlei dafür zuständig, die Migration zu den neu gewählten Identifikationsmitteln zu organisieren. Sie kann den betroffenen Personen eine Frist setzen,
+um die Migration durchzuführen. Es gilt Artikel 5 Abs. 4 Bst. b.
 Art. 14
 Befugnisse der Staatskanzlei
 1
@@ -271,6 +284,13 @@ Beschluss
 09.02.2021
 09.02.2021
 31.01.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
 
 Berührtes Element
 Erlass
@@ -290,6 +310,13 @@ Art. 11
 Art. 12
 Art. 15
 Art. 3 Abs. 1
+Art. 1 Abs. 1
+Art. 5 Abs. 4
+Art. 5 Abs. 4, a)
+Art. 5 Abs. 4, b)
+Art. 5 Abs. 5
+Art. 10 Abs. 2
+Art. 13a
 
 Änderungstyp
 Grunderlass
@@ -309,6 +336,13 @@ Titel geändert
 Titel geändert
 Titel geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
 
 Inkrafttreten
 01.06.2017
@@ -328,6 +362,13 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.01.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 
 Quelle (ASF seit 2002)
 2017_041
@@ -347,19 +388,28 @@ Quelle (ASF seit 2002)
 2021_017
 2021_017
 2022_010
+2022_081
+2022_081
+2022_081
+2022_081
+2022_081
+2022_081
+2022_081
 
 Inkrafttreten
 01.06.2017
 01.03.2021
 01.03.2021
+01.07.2022
 01.03.2021
 01.03.2021
 01.01.2022
 01.03.2021
 01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 01.03.2021
 01.03.2021
 01.03.2021
@@ -371,14 +421,16 @@ Quelle (ASF seit 2002)
 2017_041
 2021_017
 2021_017
+2022_081
 2021_017
 2021_017
 2022_010
 2021_017
 2021_017
-2021_017
-2021_017
-2021_017
+2022_081
+2022_081
+2022_081
+2022_081
 2021_017
 2021_017
 2021_017
@@ -391,52 +443,58 @@ Berührtes Element
 Erlass
 Ingress
 Art. 1
+Art. 1 Abs. 1
 Art. 2
 Art. 3
 Art. 3 Abs. 1
 Art. 4
 Art. 5
+Art. 5 Abs. 4
+Art. 5 Abs. 4, a)
+Art. 5 Abs. 4, b)
+Art. 5 Abs. 5
 Art. 6
 Art. 7
 Art. 8
 Art. 9
 Art. 9 Abs. 1
 Art. 10
-Art. 11
-Art. 12
-Art. 15
 
 Änderungstyp
 Grunderlass
 geändert
 Titel geändert
+geändert
 Titel geändert
 Titel geändert
 geändert
 Titel geändert
 Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 Titel geändert
 Titel geändert
 Titel geändert
 Titel geändert
 geändert
-Titel geändert
-Titel geändert
-Titel geändert
 Titel geändert
 
 Beschluss
 15.05.2017
 09.02.2021
 09.02.2021
+28.06.2022
 09.02.2021
 09.02.2021
 31.01.2022
 09.02.2021
 09.02.2021
-09.02.2021
-09.02.2021
-09.02.2021
+28.06.2022
+28.06.2022
+28.06.2022
+28.06.2022
 09.02.2021
 09.02.2021
 09.02.2021
@@ -445,3 +503,43 @@ Beschluss
 09.02.2021
 
 7
+
+184.13
+
+E-Government-Schalter des Staates – V
+Berührtes Element
+Art. 10 Abs. 2
+Art. 11
+Art. 12
+Art. 13a
+Art. 15
+
+Änderungstyp
+aufgehoben
+Titel geändert
+Titel geändert
+eingefügt
+Titel geändert
+
+Beschluss
+28.06.2022
+09.02.2021
+09.02.2021
+28.06.2022
+09.02.2021
+
+8
+
+Inkrafttreten
+01.07.2022
+01.03.2021
+01.03.2021
+01.07.2022
+01.03.2021
+
+Quelle (ASF seit 2002)
+2022_081
+2021_017
+2021_017
+2022_081
+2021_017
