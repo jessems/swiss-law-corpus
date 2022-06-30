@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordonnance du 29 avril 2015 sur la lutte contre les maladies transmissibles de l'homme (Ordonnance sur les épidémies, OEp)"
 short: "OEp"
 lang: "fr"
-version: "2022-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220611/fr/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220611-fr-xml-3.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la lutte contre les maladies transmissibles de l’homme
 
 (Ordonnance sur les épidémies, OEp)
 
-du 29 avril 2015 (Etat le 11 juin 2022)
+du 29 avril 2015 (Etat le 1<sup>er</sup> juillet 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1337,7 +1337,7 @@ Annexe
 [^30]: RS 0.818.61
 [^31]: RS 811.11
 [^32]: RS 510.911
-[^33]: Introduite par le ch. III de l’O du 18 nov. 2020 (RO 2020 4733). Abrogée par l’art. 6 de l’O du 30 mars 2022 sur l’arrêt du système de traçage de proximité pour le coronavirus SARS-CoV-2 et du système visant à informer d’une infection possible au coronavirus SARS-CoV-2 lors de manifestations, avec effet au 1er avr. 2022 (RO 2022 207).
+[^33]: Introduite par le ch. III de l’O du 18 nov. 2020, en vigueur jusqu’au 30 juin 2022 (RO 2020 4733). Abrogée par l’art. 6 de l’O du 30 mars 2022 sur l’arrêt du système de traçage de proximité pour le coronavirus SARS-CoV-2 et du système visant à informer d’une infection possible au coronavirus SARS-CoV-2 lors de manifestations, avec effet au 1er avr. 2022 (RO 2022 207).
 [^34]: RS 235.11
 [^35]: RS 0.818.103
 [^36]: [RO 2002 3902]
