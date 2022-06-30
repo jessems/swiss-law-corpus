@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.011"
 title: "Règlement concernant le traitement des demandes en remise des impôts directs cantonal et communal"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213427/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219720/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11414"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le traitement des demandes
 en remise des impôts directs cantonal et communal
 
 Etat au
-1er janvier 2022
+1er juillet 2022
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -47,7 +47,7 @@ d'appréciation
 Art. 2 Le contribuable n'a pas un droit à la remise, laquelle relève de la liberté
 d'appréciation de l'autorité.
 
-Fondement de la Art. 3
+Fondement de la Art. 32)
 décision de remise
 
 1
@@ -55,14 +55,14 @@ décision de remise
 L'autorité de remise fonde sa décision sur l'examen de la situation
 économique du contribuable, considérée dans son ensemble. Est déterminante
 à cet égard la situation du contribuable au moment où la décision est prise.
-2
-
-L'autorité examine en outre si des restrictions du train de vie du contribuable
+L’autorité examine en outre si des restrictions du train de vie du contribuable
 sont indiquées et si elles peuvent ou auraient pu être exigées. De telles
 restrictions sont en principe considérées comme raisonnables si les dépenses
-en question dépassent les frais d'entretien déterminés selon les normes pour le
-calcul de l'aide matérielle au sens de la législation cantonale en matière d'action
-sociale.
+en question dépassent le minimum vital au sens de la législation sur la poursuite
+pour dettes et la faillite (art. 93 de la loi fédérale sur la poursuite pour dettes et
+la faillite (LP), du 11 avril 18893)).
+2
+
 3
 
 Si le contribuable était en mesure, au moment de l'échéance, de s'acquitter de
@@ -70,21 +70,20 @@ la somme due dans un délai convenable, l'autorité de remise en tient compte.
 Département
 compétent
 
-Art. 42) 1Le Département des finances et de la santé (ci-après: le département)
+FO 2000 No 85
+1) RSN 631.0
+2) Teneur selon A du 4 juillet 2022 (FO 2022 N° 27), avec effet au 1er juillet 2022
+3) RS 281.1
+
+1
+
+631.011
+Art. 44) 1Le Département des finances et de la santé (ci-après: le département)
 est compétent pour statuer sur les demandes en remise.
 2
 
 Sa décision porte sur les remises d'impôts, cantonal et communal.
 
-FO 2000 No 85
-1) RSN 631.0
-2) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
-
-1
-
-631.011
 3
 
 Il consulte, au préalable, la commune, l'office de perception de l'Etat, cas
@@ -116,7 +115,7 @@ Lieu du dépôt et
 forme de la
 demande
 
-Art. 73) 1La demande en remise, motivée par écrit et accompagnée des
+Art. 75) 1La demande en remise, motivée par écrit et accompagnée des
 moyens de preuves nécessaires, doit être adressée au département.
 2
 
@@ -128,7 +127,7 @@ CHAPITRE 3
 Motif de la remise
 Dénuement
 
-Art. 8
+Art. 86)
 
 1
 
@@ -143,7 +142,8 @@ capacité financière.
 
 Il y a disproportion lorsque la dette fiscale ne peut pas être payée dans un
 avenir plus ou moins rapproché, bien que le train de vie du contribuable ait été
-ramené aux normes de l'aide matérielle.
+ramené au minimum vital au sens de la législation sur la poursuite pour dettes
+et la faillite (art. 93 LP).
 Simples
 fluctuations du
 revenu, cession
@@ -159,6 +159,22 @@ prises en compte lors de la taxation et ne constituent pas un motif de remise.
 Lorsque le contribuable a volontairement cédé des sources de son revenu ou
 des éléments de sa fortune, la diminution du revenu ou de la fortune ne sera pas
 prise en considération lors de l'examen de la demande en remise.
+4)
+
+5)
+
+6)
+
+2
+
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2013 N°
+22) avec effet immédiat
+Teneur selon A du 4 juillet 2022 (FO 2022 N° 27), avec effet au 1er juillet 2022
+
+631.011
 
 CHAPITRE 4
 Remise dans les procédures de liquidation et d'exécution forcée
@@ -168,14 +184,6 @@ de la poursuite
 Art. 10 L'autorité de remise n'entre pas en matière sur une demande en remise
 déposée après l'envoi de la réquisition de poursuite.
 
-3)
-
-2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2013 N°
-22) avec effet immédiat
-
-631.011
 Faillite, concordat,
 liquidation
 
@@ -207,7 +215,7 @@ Art. 14 L'autorité de remise n'entre pas en matière sur une demande en remise
 déposée après le prononcé d'une taxation d'office.
 
 Remise sur
-Art. 154)
+Art. 157)
 demande du fonds
 de
 désendettement
@@ -242,6 +250,14 @@ remise
 Art. 18 L'autorité de remise dispose de tous les moyens d'enquête prévus par
 la loi.
 
+7)
+
+Abrogé par A du 1er décembre 2021 (RSN 831.30; FO 2021 N° 48) avec effet au 1er janvier
+2022
+
+3
+
+631.011
 CHAPITRE 8
 Décision
 Décision
@@ -252,14 +268,6 @@ partiellement ou la rejette, ou la déclare irrecevable.
 
 Si, en procédure de remise, il est possible de tenir compte de la situation du
 requérant par le biais de facilités de paiements (art. 240 LCdir) plutôt que par
-4)
-
-Abrogé par A du 1er décembre 2021 (RSN 831.30; FO 2021 N° 48) avec effet au 1er janvier
-2022
-
-3
-
-631.011
 une remise, l'autorité de remise rejettera, totalement ou partiellement, la
 demande et recommandera à l'autorité de perception compétente d'accorder
 des facilités de paiements.
@@ -287,7 +295,7 @@ Dispositions finales
 Entrée en vigueur
 et exécution
 
-Art. 225)
+Art. 228)
 
 1
 
@@ -299,7 +307,7 @@ Le département est chargé de veiller à l'exécution du présent règlement qu
 sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
+8)
 
 4
 
