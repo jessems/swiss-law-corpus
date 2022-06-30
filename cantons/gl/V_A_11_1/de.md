@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V A/11/1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/1/versions/2534/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/1/versions/2535/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7223"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Polizeigesetz \*
 
 (PolG)
 
-Vom 06.05.2007 (Stand 01.01.2022)
+Vom 06.05.2007 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -174,6 +174,8 @@ Vom 06.05.2007 (Stand 01.01.2022)
 <sup>2</sup> Das Zwangsmassnahmengericht erlässt unter Hinweis auf die Straffolgen nach Artikel 292 StGB einen schriftlich begründeten Entscheid und informiert die weggewiesene Person über geeignete Beratungs- und Therapieangebote. Erscheint diese nicht zur Einvernahme, ist aufgrund der Aktenlage zu entscheiden. Fallen Kindes- oder Erwachsenenschutzmassnahmen in Betracht, bringt das Zwangsmassnahmengericht die Wegweisung der zuständigen KESB unverzüglich zur Kenntnis. \*
 
 <sup>3</sup> Das Zwangsmassnahmengericht informiert die gefährdete Person und die Kantonspolizei umgehend über den Inhalt und die Dauer der Wegweisungsverfügung, über die Folgen von deren Missachtung durch die weggewiesene Person, über geeignete Beratungsstellen und über die rechtlichen Möglichkeiten, insbesondere über die Möglichkeit der Anrufung des Zivilrichters.
+
+<sup>3a</sup> Das Verfahren und der Entscheid sind nicht öffentlich. \*
 
 <sup>4</sup> Einer allfälligen Beschwerde gegen die Entscheidung des Zwangsmassnahmengerichts betreffend die Wegweisungsmassnahmen kommt keine aufschiebende Wirkung zu.
 
@@ -645,6 +647,7 @@ SBE X/5 279
 | 01.05.2016 | 01.01.2017 | Art. 34a | eingefügt | SBE 2016 14 |
 | 05.09.2021 | 01.01.2022 | Art. 32c | eingefügt | SBE 2021 31 |
 | 05.09.2021 | 01.01.2022 | Art. 33 Abs. 1 | geändert | SBE 2021 31 |
+| 05.09.2021 | 01.07.2022 | Art. 16a Abs. 3a | eingefügt | SBE 2022 10 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -660,6 +663,7 @@ SBE X/5 279
 | Art. 16 Abs. 4 | 02.05.2010 | 01.01.2011 | aufgehoben | SBE XI/6 404 |
 | Art. 16a | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 404 |
 | Art. 16a Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
+| Art. 16a Abs. 3a | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 10 |
 | Art. 16b | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 404 |
 | Art. 16c | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 404 |
 | Art. 17 Abs. 2a | 01.05.2016 | 01.01.2017 | eingefügt | SBE 2016 14 |
