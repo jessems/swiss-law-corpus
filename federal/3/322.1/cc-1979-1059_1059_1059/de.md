@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059"
 title: "Militärstrafprozess vom 23. März 1979 (MStP)"
 short: "MStP"
 lang: "de"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20200201/de/xml/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20200201-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20220701/de/xml/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20220701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Militärstrafprozess
 
 (MStP)
 
-vom 23. März 1979 (Stand am 1. Februar 2020)
+vom 23. März 1979 (Stand am 1. Juli 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -2235,7 +2235,7 @@ Die Revision eines rechtskräftigen Strafmandats oder Urteils kann verlangt werd
 - c. seit Erlass des früheren Urteils ein neues Strafurteil ausgesprochen wurde, das mit dem früheren unvereinbar ist;
 - d. der Freigesprochene nach Erlass des Urteils ein glaubwürdiges Geständnis abgelegt hat;
 - e. eine Verletzung der Ausstandsvorschriften vorliegt, die früher nicht geltend gemacht werden konnte;
-- f.[^230] der Europäische Gerichtshof für Menschenrechte oder das Ministerkomitee des Europarates eine Individualbeschwerde wegen Verletzung der Konvention vom 4. November 1950[^231] zum Schutze der Menschenrechte und Grundfreiheiten und deren Protokolle gutheisst und eine Wiedergutmachung nur durch eine Revision möglich ist; in diesem Fall muss das Revisionsgesuch, nach Zustellung des Entscheides der europäischen Behörden durch das Bundesamt für Justiz, innert 90 Tagen eingereicht werden.
+- f.[^230] der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil festgestellt hat, dass die Konvention vom 4. November 1950[^231] zum Schutze der Menschenrechte und Grundfreiheiten (EMRK) oder die Protokolle dazu verletzt worden sind, oder den Fall durch eine gütliche Einigung (Art. 39 EMRK) abgeschlossen hat, sofern eine Entschädigung nicht geeignet ist, die Folgen der Verletzung auszugleichen, und die Revision notwendig ist, um die Verletzung zu beseitigen; in diesem Fall muss das Revisionsgesuch innert 90 Tagen eingereicht werden, nachdem das Urteil oder die Entscheidung des Gerichtshofs endgültig geworden ist.
 
 <sup>2</sup> Nach Ablauf der Verjährungsfrist ist die Revision zuungunsten des Beurteilten ausgeschlossen.
 
@@ -2611,7 +2611,7 @@ Datum des Inkrafttretens: 1. Januar 1980[^247]
 [^227]: Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701; BBl 2007 8353).
 [^228]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016, in Kraft seit 1. Jan. 2019 (AS 2018 3911; BBl 2015 6059 7711).
 [^229]: Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit 1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
-[^230]: Eingefügt durch Anhang Ziff. 16 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992 (AS 1992 288 337 Art. 2 Abs. 1 Bst. i; BBl 1991 II 465).
+[^230]: Eingefügt durch Anhang Ziff. 16 des BG vom 4. Okt. 1991 (AS 1992 288, 337 Art. 2 Abs. 1 Bst. i; BBl 1991 II 465). Fassung gemäss Anhang Ziff. 4 des BG vom 1. Okt. 2021, in Kraft seit 1. Juli 2022 (AS 2022 289; BBl 2021 300, 889).
 [^231]: SR 0.101
 [^232]: Fassung gemäss Anhang Ziff. 23 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^233]: Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit 1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
@@ -2626,6 +2626,6 @@ Datum des Inkrafttretens: 1. Januar 1980[^247]
 [^242]: SR 311.0
 [^243]: Fassung gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701; BBl 2007 8353).
 [^244]: SR 0.518.12, 0.518.221, 0.518.23, 0.518.42, 0.518.51
-[^245]: (BS 3 456. AS 1951 437 Ziff. II, 1968 212 Ziff. III]
+[^245]: (BS 3 456. AS 1951 437 Ziff. II; 1968 212 Ziff. III]
 [^246]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016, in Kraft seit 1. Jan. 2019 (AS 2018 3911; BBl 2015 6059 7711).
 [^247]: BRB vom 11. Juli 1979

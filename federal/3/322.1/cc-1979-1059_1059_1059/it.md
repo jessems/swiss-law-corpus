@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059"
 title: "Procedura penale militare del 23 marzo 1979 (PPM)"
 short: "PPM"
 lang: "it"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20200201/it/xml/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20200201-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20220701/it/xml/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20220701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Procedura penale militare
 
 (PPM)
 
-del 23 marzo 1979 (Stato 1° febbraio 2020)
+del 23 marzo 1979 (Stato 1° luglio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -2248,7 +2248,7 @@ La revisione di un decreto d’accusa o di una sentenza esecutori può essere ch
 - c. dopo l’emanazione della sentenza è stata pronunciata una nuova sentenza penale inconciliabile con essa;
 - d. dopo l’emanazione della sentenza, l’accusato assolto ha fatto una confessione fededegna;
 - e. sono state violate le norme in materia di astensione o ricusazione e questa violazione non ha potuto essere invocata precedentemente;
-- f.[^223] La Corte europea dei diritti dell’uomo o il Comitato dei Ministri del Consiglio d’Europa ha accolto un ricorso individuale per violazione della Convenzione del 4 novembre 1950[^224] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali o dei suoi protocolli e la riparazione è possibile soltanto mediante una revisione; in tal caso, la domanda di revisione deve essere presentata entro 90 giorni dalla notificazione della decisione delle autorità europee da parte dell’Ufficio federale di giustizia.
+- f.[^223] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva che la Convenzione del 4 novembre 1950[^224] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU), per quanto un indennizzo non sia atto a compensare le conseguenze della violazione e la revisione sia necessaria per ovviarvi; in tal caso, la domanda di revisione deve essere presentata entro 90 giorni da quello in cui la sentenza o la decisione della Corte europea dei diritti dell’uomo è divenuta definitiva.
 
 <sup>2</sup> Scaduto il termine di prescrizione, la revisione a pregiudizio dell’accusato assolto o del condannato è esclusa.
 
@@ -2617,7 +2617,7 @@ Data dell’entrata in vigore: 1° gennaio 1980[^240]
 [^220]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
 [^221]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
 [^222]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-[^223]: Introdotta dall’all. n. 16 della LF del 4 ott. 1991, in vigore dal 15 feb. 1992 (RU 1992 288 337 art. 2 cpv. 1 lett. i; FF 1991 II 413).
+[^223]: Introdotta dall’all. n. 16 della LF del 4 ott. 1991 (RU 1992 288 337 art. 2 cpv. 1 lett. i; FF 1991 II 413). Nuovo testo giusta l’all. n. 4 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
 [^224]: RS 0.101
 [^225]: Nuovo testo giusta l’all. n. 23 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 [^226]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
