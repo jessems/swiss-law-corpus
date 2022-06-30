@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/702"
 title: "Verordnung vom 31. Oktober 2018 über das Informationssystem Antibiotika in der Veterinärmedizin (ISABV-V)"
 short: "ISABV-V"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2018-702-20220601-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2018-702-20220701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über das Informationssystem Antibiotika <br>in der Veterinärmed
 
 (ISABV-V)
 
-vom 31. Oktober 2018 (Stand am 1. Juni 2022)
+vom 31. Oktober 2018 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 64*f* des Heilmittelgesetzes vom 15. Dezember 2000[^1] (HMG), <br>auf Artikel 62 Absatz 6 des Lebensmittelgesetzes vom 20. Juni 2014[^2], <br>auf Artikel 165*g* des Landwirtschaftsgesetzes vom 29. April 1998[^3] <br>sowie auf Artikel 54*a* Absatz 7 des Tierseuchengesetzes vom 1. Juli 1966[^4],
+gestützt auf Artikel 64*f* des Heilmittelgesetzes vom 15. Dezember 2000[^1] (HMG), <br>auf Artikel 62 Absatz 6 des Lebensmittelgesetzes vom 20. Juni 2014[^2], <br>auf Artikel 165*g* des Landwirtschaftsgesetzes vom 29. April 1998[^3] <br>sowie auf die Artikel 45*c* Absatz 1 und 53 Absatz 1 des Tierseuchengesetzes vom 1. Juli 1966[^4],[^5]
 
 verordnet:
 
@@ -44,7 +44,7 @@ Das IS ABV enthält folgende Daten:
 
 - a.
   Vertriebsdaten zu Arzneimitteln mit antimikrobiellen Wirkstoffen (Antibiotika):
-  - 1. Daten über die Inhaberin einer Zulassung für Antibiotika (Zulassungsinhaberin),
+  - 1.[^6] Daten über die Betriebe mit einer Herstellungs- oder einer Grosshandelsbewilligung nach dem 2. Kapitel der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^7] (Betriebe mit Herstellungs- oder Grosshandelsbewilligung),
   - 2. Daten über die Tierarztpraxis oder -klinik, über die Futtermühle oder über den Detailhandelsbetrieb, an die oder den die Antibiotika vertrieben werden,
   - 3. Daten über die vertriebenen Antibiotika;
 - b.
@@ -83,17 +83,17 @@ Im Rahmen ihrer gesetzlichen Aufgaben können folgende Stellen und Personen Date
 - a. das Bundesamt für Landwirtschaft (BLW): Vertriebs- und Verbrauchsdaten;
 - b. die kantonalen Vollzugsbehörden und die von ihnen beauftragten Dritten: Vertriebs- und Verbrauchsdaten in ihrem jeweiligen Zuständigkeitsbereich;
 - c. die Tierärztinnen und Tierärzte: Verbrauchsdaten, die ihre Tierarztpraxis oder -klinik betreffen;
-- d. die Zulassungsinhaberinnen: Vertriebsdaten, die sie selbst betreffen.
+- d.[^8] die Betriebe mit Herstellungs- oder Grosshandelsbewilligung: Vertriebsdaten, die sie selbst betreffen.
 
-<sup>3</sup> Die Nutztierhalterinnen und Nutztierhalter können die Verbrauchsdaten nach Artikel 2 Absatz 1 Buchstabe b Ziffer 1, die sie selbst betreffen, online über die Tierverkehrsdatenbank (TVD) nach der der Verordnung vom 3. November 2021[^5] über die Identitas AG und die Tierverkehrsdatenbank abrufen. Nutztierhalterinnen und Nutztierhalter ohne Zugang zur TVD können die Daten vom BLV beziehen.[^6]
+<sup>3</sup> Die Nutztierhalterinnen und Nutztierhalter können die Verbrauchsdaten nach Artikel 2 Absatz 1 Buchstabe b Ziffer 1, die sie selbst betreffen, online über die Tierverkehrsdatenbank (TVD) nach der der Verordnung vom 3. November 2021[^9] über die Identitas AG und die Tierverkehrsdatenbank abrufen. Nutztierhalterinnen und Nutztierhalter ohne Zugang zur TVD können die Daten vom BLV beziehen.[^10]
 
 ###### Art. 4 Meldepflichten
 
-<sup>1</sup> Die Zulassungsinhaberinnen müssen dem BLV periodisch, aber mindestens einmal jährlich jeweils auf den 30. Januar, die Vertriebsdaten nach Ziffer 1 des Anhangs melden.
+<sup>1</sup> Die Betriebe mit Herstellungs- oder Grosshandelsbewilligung müssen dem BLV periodisch, aber mindestens einmal jährlich jeweils auf den 30. Januar, die Vertriebsdaten nach dem Anhang Ziffer 1 melden.[^11]
 
 <sup>2</sup>
 
-Die Tierärztinnen und Tierärzte müssen dem BLV periodisch, aber mindestens jeweils auf den 20. des Folgemonats, die Verbrauchsdaten nach dem Anhang Ziffern 2.1.1–2.1.6 sowie 2.2 melden. Zu melden sind die Daten zu nicht topischen Antibiotika, die verbraucht werden:
+Die Tierärztinnen und Tierärzte müssen dem BLV periodisch, aber mindestens jeweils auf den 20. des Folgemonats, die Verbrauchsdaten nach dem Anhang Ziffern 2.1.1–2.1.6 sowie 2.2 melden. Die Anzahl Konsultationen nach dem Anhang Ziffer 2.2.1.5 muss jeweils bis am 20. Februar des Folgejahres gemeldet werden. Zu melden sind die Daten zu nicht topischen Antibiotika, die verbraucht werden:[^12]
 
 - a.
   für Nutztiere ohne Equiden im Rahmen:
@@ -105,7 +105,7 @@ Die Tierärztinnen und Tierärzte müssen dem BLV periodisch, aber mindestens je
 
 <sup>3</sup> Die Meldungen nach den Absätzen 1 und 2 sind elektronisch mit der vom BLV zur Verfügung gestellten Formularvorlage zu übermitteln. Die Tierärztinnen und Tierärzte können die Verbrauchsdaten nach Absatz 2 Buchstabe a Ziffern 3 und 4 sowie Buchstabe b aus ihrer Praxissoftware an das BLV übermitteln, wenn die Meldung in Bezug auf Struktur und Form mit dem IS ABV kompatibel und die Übermittlung sicher ist.
 
-<sup>4</sup> Die Zulassungsinhaberinnen und die Tierärztinnen und Tierärzte müssen dem BLV die Daten nach den Absätzen 1 und 2 auf Verlangen jederzeit zur Verfügung stellen.
+<sup>4</sup> Die Betriebe mit Herstellungs- oder Grosshandelsbewilligung und die Tierärztinnen und Tierärzte müssen dem BLV die Daten nach den Absätzen 1 und 2 auf Verlangen jederzeit zur Verfügung stellen.[^13]
 
 <sup>5</sup>
 
@@ -116,13 +116,15 @@ Das Schweizerische Heilmittelinstitut übermittelt dem BLV:
 
 ###### Art. 5 Daten aus anderen Informationssystemen
 
-<sup>1</sup> Die Daten über die Zulassungsinhaberinnen und über die Tierarztpraxen und ‑kliniken können aus dem UID-Register nach der Verordnung vom 26. Januar 2011[^7] über die Unternehmens-Identifikationsnummer bezogen werden.
+<sup>1</sup> Die Daten über die Betriebe mit Herstellungs- oder Grosshandelsbewilligung können aus dem UID-Register nach der Verordnung vom 26. Januar 2011[^14] über die Unternehmens-Identifikationsnummer, die Daten über die Tierarztpraxen und -kliniken aus dem UID-Register und aus dem Betriebs- und Unternehmensregister (BUR) nach der Verordnung vom 30. Juni 1993[^15] über das Betriebs- und Unternehmensregister bezogen werden.[^16]
 
-<sup>2</sup> Die Daten über die Nutztierhaltungen, denen Antibiotika abgegeben werden, und über die Tiere, denen Antibiotika verabreicht werden, können aus der TVD bezogen werden. Sind diese Daten in der TVD nicht enthalten, so können sie aus dem Informationssystem für Betriebs-, Struktur- und Beitragsdaten nach der Verordnung vom 23. Oktober 2013[^8] über Informationssysteme im Bereich der Landwirtschaft bezogen werden.
+<sup>2</sup> Die Daten über die Nutztierhaltungen, denen Antibiotika abgegeben werden, und über die Tiere, denen Antibiotika verabreicht werden, können aus der TVD bezogen werden. Sind diese Daten in der TVD nicht enthalten, so können sie aus dem Informationssystem für Betriebs-, Struktur- und Beitragsdaten nach der Verordnung vom 23. Oktober 2013[^17] über Informationssysteme im Bereich der Landwirtschaft bezogen werden.
 
 <sup>3</sup> Die Daten zu den zugelassenen Antibiotika können aus dem elektronischen Verzeichnis nach Artikel 67 Absatz 3 HMG bezogen werden.
 
-<sup>4</sup> Zudem kann das IS ABV Daten beziehen aus dem Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN), dem Informationssystem für Resultate von Kontrollen und Untersuchungen (ARES) und dem Informationssystem für die Ergebnisse der Schlachttier- und Fleischuntersuchungen (Fleko) nach der Verordnung vom 27. April 2022[^9] über Informationssysteme des BLV für die Lebensmittelkette.[^10]
+<sup>4</sup> Zudem kann das IS ABV Daten beziehen aus dem Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN), dem Informationssystem für Resultate von Kontrollen und Untersuchungen (ARES) und dem Informationssystem für die Ergebnisse der Schlachttier- und Fleischuntersuchungen (Fleko) nach der Verordnung vom 27. April 2022[^18] über Informationssysteme des BLV für die Lebensmittelkette.[^19]
+
+<sup>5</sup> Das IS ABV kann zum elektronischen Abgleich von Daten mit dem Medizinalberuferegister nach der Registerverordnung MedBG vom 5. April 2017[^20] verbunden werden. Beim Datenabgleich wird geprüft, ob die für die Verschreibung, Abgabe oder Anwendung von Antibiotika erforderlichen Bewilligungen und gegebenenfalls das Fertigkeitszeugnis «fachtechnisch verantwortliche Tierärztin» oder «fachtechnisch verantwortlicher Tierarzt» (FTVT) vorliegen.[^21]
 
 ###### Art. 6 Antibiotikavertriebs- und Verbrauchsstatistik
 
@@ -164,7 +166,7 @@ Für den koordinierten Vollzug in den Bereichen Tiergesundheit, Tierschutz, Heil
 
 <sup>2</sup> Auf Gesuch hin kann es die Daten aus dem IS ABV in anonymisierter Form für Forschungszwecke zur Verfügung stellen.
 
-<sup>3</sup> Es berücksichtigt dabei die Anforderungen des Bundesstatistikgesetzes vom 9. Oktober 1992[^11].
+<sup>3</sup> Es berücksichtigt dabei die Anforderungen des Bundesstatistikgesetzes vom 9. Oktober 1992[^22].
 
 ###### Art. 11 Bekanntgabe von Daten an weitere Personen und Organisationen
 
@@ -176,13 +178,13 @@ Das BLV sorgt dafür, dass die Bestimmungen zum Datenschutz eingehalten werden. 
 
 ###### Art. 13 Rechte der betroffenen Personen
 
-<sup>1</sup> Die Rechte der Personen, über die im IS ABV Daten bearbeitet werden, insbesondere das Auskunfts- und das Vernichtungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^12] über den Datenschutz.
+<sup>1</sup> Die Rechte der Personen, über die im IS ABV Daten bearbeitet werden, insbesondere das Auskunfts- und das Vernichtungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^23] über den Datenschutz.
 
 <sup>2</sup> Will eine Person Rechte geltend machen, so muss sie sich über ihre Identität ausweisen und ein schriftliches Gesuch beim BLV einreichen.
 
 ###### Art. 14 Berichtigung von Daten
 
-<sup>1</sup> Die Zulassungsinhaberinnen und die Tierärztinnen und Tierärzte sind für die Berichtigung von falschen Meldungen verantwortlich.
+<sup>1</sup> Die Betriebe mit Herstellungs- oder Grosshandelsbewilligung und die Tierärztinnen und Tierärzte sind für die Berichtigung von falschen Meldungen verantwortlich.[^24]
 
 <sup>2</sup> Stellen sie fest, dass sie unrichtige Daten gemeldet haben, so übermitteln sie eine Korrekturmeldung an das BLV.
 
@@ -190,11 +192,11 @@ Das BLV sorgt dafür, dass die Bestimmungen zum Datenschutz eingehalten werden. 
 
 ###### Art. 15 Informatiksicherheit
 
-Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach den vom Bundesrat gestützt auf Artikel 14 Buchstabe e der Bundesinformatikverordnung vom 9. Dezember 2011[^13] erlassenen Weisungen.
+Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach den vom Bundesrat gestützt auf Artikel 14 Buchstabe e der Bundesinformatikverordnung vom 9. Dezember 2011[^25] erlassenen Weisungen.
 
 ###### Art. 16 Archivierung und Vernichtung der Daten
 
-<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^14].
+<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^26].
 
 <sup>2</sup> Die Vernichtung der Daten erfolgt nach spätestens 30 Jahren.
 
@@ -213,9 +215,11 @@ Das BLV erlässt technische Weisungen namentlich betreffend:
 
 <sup>2</sup> Es stellt für die Meldungen nach Artikel 4 Absätze 1 und 2 elektronische Formularvorlagen zur Verfügung.
 
-###### Art. 18[^15] Bezug von Daten aus dem IS ABV
+###### Art. 18[^27] Bezug von Daten aus dem IS ABV
 
-Die Informationssysteme ASAN, ARES und Fleko können Daten aus dem IS ABV beziehen.
+<sup>1</sup> Die Informationssysteme ASAN, ARES und Fleko können Daten aus dem IS ABV beziehen.
+
+<sup>2</sup> Die Daten zu Tierarztpraxen und -kliniken aus dem IS ABV können für den elektronischen Abgleich mit den nach den Artikeln 7‒7*b* der Tierarzneimittelverordnung vom 18. August 2004<sup>[^28]</sup> im Rahmen einer Meldung beziehungsweise eines Bewilligungsgesuchs gemeldeten Daten verwendet werden.[^29]
 
 ###### Art. 19 Änderung des Anhangs
 
@@ -223,7 +227,7 @@ Das Eidgenössische Departement des Innern kann nach Anhörung der interessierte
 
 ###### Art. 20 Änderung anderer Erlasse
 
-…[^16]
+…[^30]
 
 ###### Art. 21 Inkrafttreten
 
@@ -239,25 +243,26 @@ Anhang
 
 ## 1 Vertriebsdaten
 
-### 1.1 Zulassungsinhaberin
+### 1.1 Betriebe mit Herstellungs- oder Grosshandelsbewilligung
 
-- – Name des Unternehmens
-- – Adresse
+- 1. Name des Unternehmens
+- 2. Adresse
 
 ### 1.2 Tierarztpraxis oder -klinik, Futtermühle oder Detailhandelsbetrieb, an die oder den das Antibiotikum vertrieben wird
 
-- – Name
-- – Global Location Number (GLN) oder, wenn keine GLN vorhanden ist, Kundennummer
+- 1. Name
+- 2. Global Location Number (GLN) oder, wenn keine GLN vorhanden ist, Kundennummer
+- 3. BUR-Nummer
 
-### 1.3 Präparat
+### 1.3 Arzneimittel (Präparat)
 
-- – Handelsname
-- – Zulassungsnummer
-- – Packungsgrösse
+- 1. Bezeichnung des Präparats
+- 2. Zulassungsnummer
+- 3. Packungsgrösse
 
 ### 1.4 Verkaufte Menge
 
-- – Anzahl Packungen pro Präparat und Packungsgrösse pro Tierarztpraxis oder -klinik, Futtermühle oder Detailhandelsbetrieb
+- 1. Anzahl Packungen pro Präparat und Packungsgrösse pro Tierarztpraxis oder -klinik, Futtermühle oder Detailhandelsbetrieb
 
 ## 2 Verbrauchsdaten zu nicht topischen Antibiotika
 
@@ -265,91 +270,94 @@ Anhang
 
 #### 2.1.1 Tierarztpraxis oder -klinik, die das Antibiotikum verschreibt, abgibt oder anwendet
 
-- – Name und Adresse der Tierarztpraxis oder -klinik
-- – Unternehmens-Identifikationsnummer (UID) der Tierarztpraxis oder ‑klinik
+- 1. Name und Adresse
+- 2. Unternehmens-Identifikationsnummer (UID)
+- 3. BUR-Nummer sowie allenfalls Bezeichnung der Abteilung der Tierklinik
+- 4. Berufsausübungsbewilligung, kantonale Bewilligung zur Abgabe von Arzneimitteln, Fertigkeitszeugnis FTVT: ja oder nein
+- 5. Optional: Name der Person, die das Antibiotikum verschreibt, abgibt oder anwendet
 
 #### 2.1.2 Nutztierhaltung, der das Antibiotikum abgegeben oder deren Tieren das Antibiotikum verabreicht wird
 
-- – Name und Adresse der Nutztierhaltung
-- – TVD-Nummer der Nutztierhaltung oder, bei Tierhaltungen ohne TVD-Nummer, IS-ABV-Nummer
+- 1. Name und Adresse
+- 2. TVD-Nummer oder, bei Tierhaltungen ohne TVD-Nummer, IS-ABV-Nummer
 
 #### 2.1.3 Orale Gruppentherapie
 
 ##### 2.1.3.1 Tiere, denen das Antibiotikum verabreicht wird
 
-- – Nutzungskategorie
-- – Identifikation der Gruppe
+- 1. Nutzungskategorie
+- 2. Identifikation der Gruppe
 
 ##### 2.1.3.2 Daten zur Verschreibung, Abgabe und Anwendung des Antibiotikums
 
-- – eindeutige Rezeptnummer
-- – Konsultationsdatum
-- – Anzahl zu therapierende Tiere pro Verschreibung
-- – Gewicht pro Tier
-- – Masttageszuwachs
-- – Indikation
-- – Name des Präparats
-- – Fütterungsart
-- – Anzahl Behandlungstage
-- – Dosierung pro Tier und Tag
-- – Verabreichungsmodus
-- – Futter pro Tier und Tag respektive pro Herde und Tag
-- – Bei Fütterungsarzneimitteln: Futtertyp, Herstellerbetrieb und Futtermittel sowie bestellte Menge
-- – Bei Arzneimittelvormischungen: abgegebene Menge
-- – Anweisungen und Bemerkungen an die Tierhalterin oder den Tierhalter
+- 1. Eindeutige Rezeptnummer
+- 2. Konsultationsdatum
+- 3. Anzahl zu therapierende Tiere pro Verschreibung
+- 4. Durchschnittliches Gewicht pro Tier
+- 5. Masttageszuwachs
+- 6. Indikation
+- 7. Bezeichnung des Präparats
+- 8. Fütterungsart
+- 9. Anzahl Behandlungstage
+- 10. Dosierung pro Tier und Tag
+- 11. Verabreichungsmodus
+- 12. Futter pro Tier und Tag respektive pro Herde und Tag
+- 13. Bei Fütterungsarzneimitteln: Futtertyp, Herstellerbetrieb und Futtermittel sowie bestellte Menge
+- 14. Bei Arzneimittelvormischungen: abgegebene Menge
+- 15. Anweisungen und Bemerkungen an die Tierhalterin oder den Tierhalter
 
 #### 2.1.4 Nicht orale Gruppentherapie
 
 ##### 2.1.4.1 Tiere, denen das Antibiotikum verabreicht wird
 
-- – Nutzungskategorie
+- 1. Nutzungskategorie
 
 ##### 2.1.4.2 Daten zur Verschreibung, Abgabe und Anwendung des Antibiotikums
 
-- – eindeutige Verschreibungsnummer
-- – Konsultationsdatum
-- – Abgabedatum
-- – Anzahl zu therapierende Tiere pro Verschreibung
-- – Gewicht pro Tier
-- – Indikation
-- – Name des Präparats
-- – Anzahl Behandlungstage
-- – Applikationsmenge pro Tier pro Verabreichung
-- – Verabreichungsmodus
-- – Abgegebene Menge
+- 1. Eindeutige Verschreibungsnummer
+- 2. Konsultationsdatum
+- 3. Abgabedatum
+- 4. Anzahl zu therapierende Tiere pro Verschreibung
+- 5. Durchschnittliches Gewicht pro Tier
+- 6. Indikation
+- 7. Bezeichnung des Präparats
+- 8. Anzahl Behandlungstage
+- 9. Applikationsmenge pro Tier pro Verabreichung
+- 10. Verabreichungsmodus
+- 11. Abgegebene Menge
 
 #### 2.1.5 Einzeltiertherapie
 
 ##### 2.1.5.1 Tier, dem das Antibiotikum verabreicht wird
 
-- – Nutztier
-- – Tierart und Nutzungskategorie
+- 1. Nutztier
+- 2. Tierart und Nutzungskategorie
 
 ##### 2.1.5.2 Daten zur Verschreibung, Abgabe und Anwendung des Antibiotikums
 
-- – eindeutige Verschreibungsnummer
-- – Konsultationsdatum
-- – Abgabedatum
-- – Indikation
-- – Name des Präparats
-- – Anzahl Behandlungstage
-- – Applikationsmenge pro Verabreichung
-- – Verabreichungsmodus
-- – Benötigte Gesamtmenge des Präparats
-- – Abgegebene Menge
+- 1. Eindeutige Verschreibungsnummer
+- 2. Konsultationsdatum
+- 3. Abgabedatum
+- 4. Indikation
+- 5. Bezeichnung des Präparats
+- 6. Anzahl Behandlungstage
+- 7. Applikationsmenge pro Verabreichung
+- 8. Verabreichungsmodus
+- 9. Benötigte Gesamtmenge des Präparats
+- 10. Abgegebene Menge
 
 #### 2.1.6 Abgabe auf Vorrat
 
 ##### 2.1.6.1 Tier, dem das Antibiotikum verabreicht werden soll
 
-- – Tierart
+- 1. Tierart
 
 ##### 2.1.6.2 Daten zur Verschreibung, Abgabe und Anwendung des Antibiotikums
 
-- – eindeutige Verschreibungsnummer
-- – Abgabedatum
-- – Name des Präparats
-- – Abgegebene Menge
+- 1. Eindeutige Verschreibungsnummer
+- 2. Abgabedatum
+- 3. Bezeichnung des Präparats
+- 4. Abgegebene Menge
 
 #### 2.1.7 Vergleichsdaten
 
@@ -360,66 +368,83 @@ Anhang
 
 #### 2.2.1 Tierarztpraxis oder -klinik, die das Antibiotikum verschreibt, abgibt oder anwendet
 
-- – Name und Adresse der Tierarztpraxis oder -klinik
-- – UID der Tierarztpraxis oder -klinik
-- – Anzahl Konsultationen pro Tierart pro Jahr
+- 1. Name und Adresse
+- 2. UID
+- 3. BUR-Nummer sowie allenfalls Bezeichnung der Abteilung der Tierklinik
+- 4. Berufsausübungsbewilligung, kantonale Bewilligung zur Abgabe von Arzneimitteln, Fertigkeitszeugnis FTVT: ja oder nein
+- 5. Anzahl Konsultationen pro Tierart pro Jahr
+- 6. Optional: Name der Person, die das Antibiotikum verschreibt, abgibt oder anwendet
 
 #### 2.2.2 Tier, dem das Antibiotikum verabreicht wird
 
-- – Heimtier oder Nutzequide
-- – Tierart
+- 1. Heimtier oder Nutzequide
+- 2. Tierart
 
 #### 2.2.3 Daten zur Verschreibung, Abgabe und Anwendung des Antibiotikums
 
-- – eindeutige Verschreibungsnummer
-- – Konsultationsdatum
-- – Abgabedatum
-- – Gewicht des Tiers
-- – Indikation
-- – Name des Präparats
-- – Anzahl Behandlungstage
-- – Applikationsmenge pro Verabreichung
-- – Verabreichungsmodus
-- – Benötigte Gesamtmenge des Präparats
-- – Abgegebene Menge
+- 1. Eindeutige Verschreibungsnummer
+- 2. Konsultationsdatum
+- 3. Abgabedatum
+- 4. Gewicht des Tiers
+- 5. Indikation
+- 6. Bezeichnung des Präparats
+- 7. Anzahl Behandlungstage
+- 8. Applikationsmenge pro Verabreichung
+- 9. Verabreichungsmodus
+- 10. Benötigte Gesamtmenge des Präparats
+- 11. Abgegebene Menge
 
 ## 3 Zulassungsdaten zu den Antibiotika
 
-- – Zulassungsinhaberin
-- – Handelsname des Präparats
-- – Zulassungsnummer
-- – ATCvet-Code[^17]
-- – Zieltierart
-- – Galenische Form
-- – Wirkstoffmenge pro Einheit
-- – Packungsgrössen
-- – Dosierungsempfehlung
-- – Absetzfrist
+- 1. Zulassungsinhaberin
+- 2. Bezeichnung des Präparats
+- 3. Zulassungsnummer
+- 4. ATCvet-Code[^31]
+- 5. Zieltierart
+- 6. Galenische Form
+- 7. Wirkstoffmenge pro Einheit
+- 8. Packungsgrössen
+- 9. Dosierungsempfehlung
+- 10. Absetzfrist
 
 ## 4 Systemdaten
 
-- – Angaben zum Meldeeingang bei elektronischer Übermittlung
-- – Logdateien des Systems
+- 1. Angaben zum Meldeeingang bei elektronischer Übermittlung
+- 2. Logdateien des Systems
 
 ## 5 Anwenderdaten
 
-- – Identifikation der Anwenderin oder des Anwenders
-- – Rolle der Anwenderin oder des Anwenders
+- 1. Identifikation der Anwenderin oder des Anwenders
+- 2. Rolle der Anwenderin oder des Anwenders
 
 [^1]: SR 812.21
 [^2]: SR 817.0
 [^3]: SR 910.1
 [^4]: SR 916.40
-[^5]: SR 916.404.1
-[^6]: Fassung gemäss Anhang 3 Ziff. II 4 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
-[^7]: SR 431.031
-[^8]: SR 919.117.71
-[^9]: SR 916.408
-[^10]: Eingefügt durch Anhang 4 Ziff. II 3 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
-[^11]: SR 431.01
-[^12]: SR 235.1
-[^13]: [AS 2011 6093; 2015 4873 Ziff. III 2; 2016 1783, 3445; 2018 1093 Anhang 3 Ziff. II 1; 2020 2107 Anhang Ziff. 1]. Siehe heute: die V vom 25. Nov. 2020 über die Koordination der digitalen Transformation und die IKT-Lenkung in der Bundesverwaltung (SR 172.010.58).
-[^14]: SR 152.1
-[^15]: Fassung gemäss Anhang 4 Ziff. II 3 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
-[^16]: Die Änderungen können unter AS 2018 4353 konsultiert werden.
-[^17]: Der ATCvet-Code (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no/ATCvet > ATCvet Index.
+[^5]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 350).
+[^6]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 350).
+[^7]: SR 812.212.1
+[^8]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 350).
+[^9]: SR 916.404.1
+[^10]: Fassung gemäss Anhang 3 Ziff. II 4 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^11]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 350).
+[^12]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 350).
+[^13]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 350).
+[^14]: SR 431.031
+[^15]: SR 431.903
+[^16]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 350).
+[^17]: SR 919.117.71
+[^18]: SR 916.408
+[^19]: Eingefügt durch Anhang 4 Ziff. II 3 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^20]: SR 811.117.3
+[^21]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 350).
+[^22]: SR 431.01
+[^23]: SR 235.1
+[^24]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 350).
+[^25]: [AS 2011 6093; 2015 4873 Ziff. III 2; 2016 1783, 3445; 2018 1093 Anhang 3 Ziff. II 1; 2020 2107 Anhang Ziff. 1]. Siehe heute: die V vom 25. Nov. 2020 über die Koordination der digitalen Transformation und die IKT-Lenkung in der Bundesverwaltung (SR 172.010.58).
+[^26]: SR 152.1
+[^27]: Fassung gemäss Anhang 4 Ziff. II 3 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^28]: SR 812.212.27
+[^29]: Eingefügt durch Ziff. III 3 der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 349).
+[^30]: Die Änderungen können unter AS 2018 4353 konsultiert werden.
+[^31]: Der ATCvet-Code (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) kann auf Englisch (offizielle Fassung) auf der Webseite des WHO Collaborating Centre for Drug Statistics Methodology unter folgender Adresse abgerufen werden: www.whocc.no/ATCvet > ATCvet Index.
