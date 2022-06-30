@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.11"
 title: "Ausführungsbeschluss zum Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.11/versions/7363/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.11/versions/7490/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5603"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté d'exécution de la loi d'application de la législation fédérale sur la circulation routière
 
-du 06.07.1999 (version entrée en vigueur le 01.02.2022)
+du 06.07.1999 (version entrée en vigueur le 01.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -66,12 +66,7 @@ Arrête:
 
 ###### Art. 5 Commission des mesures administratives
 
-<sup>1</sup> En plus des attributions prévues par l'article 8 LALCR, la Commission des mesures administratives est compétente pour prononcer les mesures suivantes:
-
-- a) les avertissements;
-- b) l'obligation de suivre des cours d'éducation routière;
-- c) l'interdiction de circuler avec des cyclomoteurs ou des véhicules pour lesquels un permis de conduire n'est pas nécessaire;
-- d) toutes les autres mesures administratives prévues par le droit fédéral.
+<sup>1</sup> …
 
 ###### Art. 6 Abrogations
 
@@ -103,6 +98,7 @@ BL/AGS 1999 f 241 / d 244
 | 18.03.2022 | Art. 3 | titre modifié | 01.02.2022 | 2022_032 |
 | 18.03.2022 | Art. 3 al. 1 | modifié | 01.02.2022 | 2022_032 |
 | 18.03.2022 | Art. 4 al. 1, b) | modifié | 01.02.2022 | 2022_032 |
+| 03.05.2022 | Art. 5 al. 1 | abrogé | 01.07.2022 | 2022_049 |
 
 # Tableau des modifications – Par article
 
@@ -119,3 +115,4 @@ BL/AGS 1999 f 241 / d 244
 | Art. 3 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 al. 1, b) | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 5 al. 1 | abrogé | 03.05.2022 | 01.07.2022 | 2022_049 |

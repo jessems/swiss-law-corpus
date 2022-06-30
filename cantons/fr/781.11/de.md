@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.11"
 title: "Ausführungsbeschluss zum Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.11/versions/7363/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.11/versions/7490/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5603"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbeschluss zum Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr
 
-vom 06.07.1999 (Fassung in Kraft getreten am 01.02.2022)
+vom 06.07.1999 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -66,12 +66,7 @@ beschliesst:
 
 ###### Art. 5 Kommission für administrative Massnahmen
 
-<sup>1</sup> Zusätzlich zu den Befugnissen nach Artikel 8 AGSVG ist die Kommission für administrative Massnahmen zuständig für folgende Massnahmen:
-
-- a) die Verwarnungen;
-- b) die Verpflichtung zum Besuch der Verkehrserziehungs-Kurse;
-- c) das Verbot des Führens von Motorfahrrädern oder Fahrzeugen, für die kein Führerausweis erforderlich ist;
-- d) alle weiteren im Bundesrecht vorgesehenen administrativen Massnahmen.
+<sup>1</sup> …
 
 ###### Art. 6 Aufhebung bisherigen Rechts
 
@@ -103,6 +98,7 @@ BL/AGS 1999 f 241 / d 244
 | 18.03.2022 | Art. 3 | Titel geändert | 01.02.2022 | 2022_032 |
 | 18.03.2022 | Art. 3 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
 | 18.03.2022 | Art. 4 Abs. 1, b) | geändert | 01.02.2022 | 2022_032 |
+| 03.05.2022 | Art. 5 Abs. 1 | aufgehoben | 01.07.2022 | 2022_049 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -119,3 +115,4 @@ BL/AGS 1999 f 241 / d 244
 | Art. 3 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 Abs. 1, b) | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 5 Abs. 1 | aufgehoben | 03.05.2022 | 01.07.2022 | 2022_049 |
