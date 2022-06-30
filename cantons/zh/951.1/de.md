@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "951.1"
 title: "Kantonalbankgesetz"
 lang: "de"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/187964/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219382/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22175"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ festgesetzten Rahmen ganz oder in Teilbeträgen abrufen.
 § 5. Weitere eigene Mittel beschafft sich die Bank durch die Äuf- Weitere
 nung von Reserven sowie durch Aufnahme von nachrangigen Verbind- eigene Mittel
 lichkeiten.
-§ 6.15 1 Der Kanton15 haftet für alle Verbindlichkeiten der Bank, Staatsgarantie
+§ 6.18 1 Der Kanton15 haftet für alle Verbindlichkeiten der Bank, Staatsgarantie
 soweit ihre eigenen Mittel nicht ausreichen.
 2 Die Haftung erfasst nachrangige Verbindlichkeiten nicht.
 3 Die Bank entschädigt den Kanton jährlich für die Staatsgarantie.
@@ -54,7 +54,7 @@ Die Entschädigung wird als Aufwand verbucht.
 4 Der Bankrat erlässt ein Reglement über die Entschädigung, welches
 vom Kantonsrat zu genehmigen ist.
 
-1. 4. 20 - 108
+1. 7. 22 - 117
 
 1
 
@@ -62,8 +62,10 @@ vom Kantonsrat zu genehmigen ist.
 
 Kantonalbankgesetz
 
-5 Die Entschädigung fliesst in den Fonds zur Absicherung der
-Staatsgarantie.
+5 Die Entschädigung wird bei der Berechnung des mittelfristigen
+Ausgleichs der Rechnung des Kantons nicht berücksichtigt.
+6 Der Regierungsrat weist die Summe aller von der Kantonalbank
+geleisteten Entschädigungen im Geschäftsbericht aus.
 
 Dritter Abschnitt: Geschäftskreis
 Geschäfte
@@ -152,7 +154,7 @@ Staatsgarantie,
 die Mitglieder des Bankrats.
 4 Die Kommission verfügt über die Informationsrechte der Aufsichtskommissionen gemäss Kantonsratsgesetz2. Die Bank erteilt der Kommission die Auskünfte und gibt ihr die Unterlagen heraus, die sie zur
 Erfüllung ihrer Aufgaben benötigt.17
-1. 4. 20 - 108
+1. 7. 22 - 117
 
 3
 
@@ -192,6 +194,7 @@ Amtsdauer erfolgt eine Ersatzwahl.
 1. die Oberleitung der Bank, insbesondere die Festlegung von Grundsätzen für die Unternehmenspolitik, des Leitbilds, der Geschäftsstrategie und der Organisation der Bank,
 2. die Oberaufsicht über die mit der Geschäftsführung betrauten Personen, namentlich im Hinblick auf die Befolgung der Gesetze und
 Reglemente,
+3. die Wahl der Präsidentin oder des Präsidenten und der Stellvertreterin oder des Stellvertreters, der Sekretärin oder des Sekretärs des Bankrates sowie von zwei Ersatzleuten des Bankpräsidiums,
 
 4
 
@@ -199,10 +202,9 @@ Kantonalbankgesetz
 
 951.1
 
-3.
+4.
 
-die Wahl der Präsidentin oder des Präsidenten und der Stellvertreterin oder des Stellvertreters, der Sekretärin oder des Sekretärs des Bankrates sowie von zwei Ersatzleuten des Bankpräsidiums,
-4. die Ernennung und Abberufung der Mitglieder der Generaldirektion und deren Stellvertreterinnen und Stellvertreter, der Leiterinnen und Leiter der Geschäftsstellen im Direktionsrang sowie
+die Ernennung und Abberufung der Mitglieder der Generaldirektion und deren Stellvertreterinnen und Stellvertreter, der Leiterinnen und Leiter der Geschäftsstellen im Direktionsrang sowie
 der Chefinspektorin oder des Chefinspektors und der Stellvertreterin oder des Stellvertreters der Chefinspektorin oder des Chefinspektors,
 5. das Antragsrecht für die Wahl der Revisionsstelle,
 6. der Erlass des Organisationsreglements,
@@ -225,16 +227,15 @@ Bereich der Oberleitung und der Oberaufsicht überträgt. Die Aufgaben und Befug
 2. ein Entschädigungsausschuss,
 3. ein Risiko-Management-Ausschuss,
 4.14 ein IT-Ausschuss.
+3 Die Mitglieder des Bankpräsidiums dürfen dem Prüfungsausschuss nicht angehören.
 
-1. 4. 20 - 108
+1. 7. 22 - 117
 
 5
 
 951.1
 
 Kantonalbankgesetz
-
-3 Die Mitglieder des Bankpräsidiums dürfen dem Prüfungsausschuss nicht angehören.
 
 Bankpräsidium
 
@@ -273,13 +274,14 @@ Sie berichtet zuhanden des Kantonsrates schriftlich über das Ergebnis
 ihrer Prüfung und empfiehlt Abnahme, mit oder ohne Einschränkung,
 oder Rückweisung der Jahresrechnung. Sie erstattet den Spezialbericht
 im Sinne von § 12 Abs. 3 Ziff. 5 zuhanden der kantonsrätlichen Kommission. Als Prüfgesellschaft im Sinne von Art. 24 Abs. 1 des Bundesgesetzes vom 22. Juni 2007 über die Eidgenössische Finanzmarktaufsicht
+(FINMAG)5 führt sie die gemäss den Finanzmarktgesetzen vorgeschriebenen Prüfungen durch.
+
 6
 
 Kantonalbankgesetz
 
 951.1
 
-(FINMAG)5 führt sie die gemäss den Finanzmarktgesetzen vorgeschriebenen Prüfungen durch.
 § 19.8 1 Die interne Revision wird durch ein von der General- Inspektorat
 direktion unabhängiges, dem Bankrat direkt unterstelltes Inspektorat
 durchgeführt. Das Inspektorat berichtet dem Bankpräsidium und dem
@@ -308,23 +310,20 @@ dem Kanton sowie den Gläubigerinnen und den Gläubigern nachrangiger Verbindlic
 (Art. 752–760 OR4). Ansprüche aus dieser Haftung sind beim Verwaltungsgericht geltend zu machen. Kanton und Bank werden dabei vom
 Kantonsrat vertreten.
 
-1. 4. 20 - 108
+Achter Abschnitt: Gewinnverteilung
+§ 26.15 Aus dem Bilanzgewinn oder dafür gebildeten Reserven Bilanzgewinn
+kann dem Kanton für die Bereitstellung des Dotationskapitals eine
+Dividende ausgerichtet werden.
+
+1. 7. 22 - 117
 
 7
 
 951.1
-
-Kantonalbankgesetz
-
-Achter Abschnitt: Gewinnverteilung
-Bilanzgewinn
-
-§ 26.15 Aus dem Bilanzgewinn oder dafür gebildeten Reserven
-kann dem Kanton für die Bereitstellung des Dotationskapitals eine
-Dividende ausgerichtet werden.
-
 Verwendung
 der Dividende
+
+Kantonalbankgesetz
 
 § 26 a.14 Der Kanton verwendet die Dividende zunächst zur Bestreitung der Kapitalkosten für die Refinanzierung des Dotationskapitals. Vom verbleibenden Betrag steht ein Drittel den politischen Gemeinden im Verhältnis zur Einwohnerzahl zu.
 
@@ -384,6 +383,8 @@ seit 1. Januar 2015.
 seit 1. Januar 2015.
 17 Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft
 seit 1. Mai 2020.
-1. 4. 20 - 108
+18 Fassung gemäss G vom 15. November 2021 (OS 77, 249; ABl 2020-06-12). In
+Kraft seit 1. Juli 2022.
+1. 7. 22 - 117
 
 9
