@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Bundesgesetz vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz, BGG)"
 short: "BGG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2006-218-20220101-de-xml-3.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2006-218-20220701-de-xml-15.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über das Bundesgericht
 
 (Bundesgerichtsgesetz, BGG)
 
-vom 17. Juni 2005 (Stand am 1. Januar 2022)
+vom 17. Juni 2005 (Stand am 1. Juli 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1266,7 +1266,7 @@ Die Revision eines Entscheids des Bundesgerichts kann verlangt werden, wenn:
 
 Die Revision wegen Verletzung der Konvention zum Schutz der Menschenrechte und Grundfreiheiten vom 4. November 1950[^102] (EMRK) kann verlangt werden, wenn:
 
-- a. der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind;
+- a.[^103] der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil (Art. 44 EMRK) festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind, oder den Fall durch eine gütliche Einigung (Art. 39 EMRK) abgeschlossen hat;
 - b. eine Entschädigung nicht geeignet ist, die Folgen der Verletzung auszugleichen; und
 - c. die Revision notwendig ist, um die Verletzung zu beseitigen.
 
@@ -1279,8 +1279,8 @@ Die Revision wegen Verletzung der Konvention zum Schutz der Menschenrechte und G
 Die Revision kann zudem verlangt werden:
 
 - a. in Zivilsachen und öffentlich-rechtlichen Angelegenheiten, wenn die ersuchende Partei nachträglich erhebliche Tatsachen erfährt oder entscheidende Beweismittel auffindet, die sie im früheren Verfahren nicht beibringen konnte, unter Ausschluss der Tatsachen und Beweismittel, die erst nach dem Entscheid entstanden sind;
-- b.[^103] in Strafsachen, wenn die Voraussetzungen von Artikel 410 Absätze 1 Buchstaben a und b sowie 2 StPO[^104] erfüllt sind;
-- c.[^105] in Sachen, die Ansprüche auf Ersatz von nuklearem Schaden betreffen, aus den in Artikel 5 Absatz 5 Kernenergiehaftpflichtgesetz vom 13. Juni 2008[^106] genannten Gründen.
+- b.[^104] in Strafsachen, wenn die Voraussetzungen von Artikel 410 Absätze 1 Buchstaben a und b sowie 2 StPO[^105] erfüllt sind;
+- c.[^106] in Sachen, die Ansprüche auf Ersatz von nuklearem Schaden betreffen, aus den in Artikel 5 Absatz 5 Kernenergiehaftpflichtgesetz vom 13. Juni 2008[^107] genannten Gründen.
 
 ###### Art. 124 Frist
 
@@ -1290,7 +1290,7 @@ Das Revisionsgesuch ist beim Bundesgericht einzureichen:
 
 - a. wegen Verletzung der Ausstandsvorschriften: innert 30 Tagen nach der Entdeckung des Ausstandsgrundes;
 - b. wegen Verletzung anderer Verfahrensvorschriften: innert 30 Tagen nach der Eröffnung der vollständigen Ausfertigung des Entscheids;
-- c. wegen Verletzung der EMRK[^107]: innert 90 Tagen, nachdem das Urteil des Europäischen Gerichtshofs für Menschenrechte nach Artikel 44 EMRK endgültig geworden ist;
+- c. wegen Verletzung der EMRK[^108]: innert 90 Tagen, nachdem das Urteil des Europäischen Gerichtshofs für Menschenrechte nach Artikel 44 EMRK endgültig geworden ist;
 - d. aus anderen Gründen: innert 90 Tagen nach deren Entdeckung, frühestens jedoch nach der Eröffnung der vollständigen Ausfertigung des Entscheids oder nach dem Abschluss des Strafverfahrens.
 
 <sup>2</sup>
@@ -1300,7 +1300,7 @@ Nach Ablauf von zehn Jahren nach der Ausfällung des Entscheids kann die Revisio
 - a. in Strafsachen aus den Gründen nach Artikel 123 Absatz 1 und 2 Buchstabe b;
 - b. in den übrigen Fällen aus dem Grund nach Artikel 123 Absatz 1.
 
-<sup>3</sup> Die besonderen Fristen nach Artikel 5 Absatz 5 Kernenergiehaftpflichtgesetz vom 13. Juni 2008[^108] bleiben vorbehalten.[^109]
+<sup>3</sup> Die besonderen Fristen nach Artikel 5 Absatz 5 Kernenergiehaftpflichtgesetz vom 13. Juni 2008[^109] bleiben vorbehalten.[^110]
 
 ###### Art. 125 Verwirkung
 
@@ -1320,7 +1320,7 @@ Soweit das Bundesgericht das Revisionsgesuch nicht als unzulässig oder unbegrü
 
 <sup>2</sup> Wenn das Gericht einen Rückweisungsentscheid aufhebt, bestimmt es gleichzeitig die Wirkung dieser Aufhebung auf einen neuen Entscheid der Vorinstanz, falls in der Zwischenzeit ein solcher ergangen ist.
 
-<sup>3</sup> Entscheidet das Bundesgericht in einer Strafsache neu, so ist Artikel 415 StPO[^110] sinngemäss anwendbar.[^111]
+<sup>3</sup> Entscheidet das Bundesgericht in einer Strafsache neu, so ist Artikel 415 StPO[^111] sinngemäss anwendbar.[^112]
 
 ## 2. Abschnitt: Erläuterung und Berichtigung
 
@@ -1334,7 +1334,7 @@ Soweit das Bundesgericht das Revisionsgesuch nicht als unzulässig oder unbegrü
 
 # 8. Kapitel: Schlussbestimmungen
 
-###### Art. 130[^112] Kantonale Ausführungsbestimmungen
+###### Art. 130[^113] Kantonale Ausführungsbestimmungen
 
 <sup>1</sup> Die Kantone erlassen auf den Zeitpunkt des Inkrafttretens einer schweizerischen Strafprozessordnung Ausführungsbestimmungen über die Zuständigkeit, die Organisation und das Verfahren der Vorinstanzen in Strafsachen im Sinne der Artikel 80 Absatz 2 und 111 Absatz 3, einschliesslich der Bestimmungen, die zur Gewährleistung der Rechtsweggarantie nach Artikel 29*a* der Bundesverfassung erforderlich sind. Ist sechs Jahre nach Inkrafttreten dieses Gesetzes noch keine schweizerische Strafprozessordnung in Kraft, so legt der Bundesrat die Frist zum Erlass der Ausführungsbestimmungen nach Anhörung der Kantone fest.
 
@@ -1346,7 +1346,7 @@ Soweit das Bundesgericht das Revisionsgesuch nicht als unzulässig oder unbegrü
 
 ###### Art. 131 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Das Bundesgesetz vom 16. Dezember 1943[^113] über die Organisation der Bundesrechtspflege wird aufgehoben.
+<sup>1</sup> Das Bundesgesetz vom 16. Dezember 1943[^114] über die Organisation der Bundesrechtspflege wird aufgehoben.
 
 <sup>2</sup> Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
@@ -1356,13 +1356,13 @@ Soweit das Bundesgericht das Revisionsgesuch nicht als unzulässig oder unbegrü
 
 <sup>1</sup> Dieses Gesetz ist auf die nach seinem Inkrafttreten eingeleiteten Verfahren des Bundesgerichts anwendbar, auf ein Beschwerdeverfahren jedoch nur dann, wenn auch der angefochtene Entscheid nach dem Inkrafttreten dieses Gesetzes ergangen ist.
 
-<sup>2</sup> …[^114]
+<sup>2</sup> …[^115]
 
-<sup>3</sup> Die Amtsdauer der ordentlichen und nebenamtlichen Bundesrichter und Bundesrichterinnen, die gestützt auf das Bundesrechtspflegegesetz vom 16. Dezember 1943[^115] oder den Bundesbeschluss vom 23. März 1984[^116] über die Erhöhung der Zahl der nebenamtlichen Richter des Bundesgerichts gewählt worden sind oder die in den Jahren 2007 und 2008 gewählt werden, endet am 31. Dezember 2008.[^117]
+<sup>3</sup> Die Amtsdauer der ordentlichen und nebenamtlichen Bundesrichter und Bundesrichterinnen, die gestützt auf das Bundesrechtspflegegesetz vom 16. Dezember 1943[^116] oder den Bundesbeschluss vom 23. März 1984[^117] über die Erhöhung der Zahl der nebenamtlichen Richter des Bundesgerichts gewählt worden sind oder die in den Jahren 2007 und 2008 gewählt werden, endet am 31. Dezember 2008.[^118]
 
-<sup>4</sup> Die zahlenmässige Begrenzung der nebenamtlichen Bundesrichter und Bundesrichterinnen gemäss Artikel 1 Absatz 4 gilt erst ab 2009.[^118]
+<sup>4</sup> Die zahlenmässige Begrenzung der nebenamtlichen Bundesrichter und Bundesrichterinnen gemäss Artikel 1 Absatz 4 gilt erst ab 2009.[^119]
 
-###### Art. 132a[^119] Übergangsbestimmung zur Änderung vom 20. Juni 2014
+###### Art. 132a[^120] Übergangsbestimmung zur Änderung vom 20. Juni 2014
 
 Das Beschwerdeverfahren gegen Entscheide, die vor dem Inkrafttreten der Änderung vom 20. Juni 2014 dieses Gesetzes ergangen sind, richtet sich nach dem bisherigen Recht.
 
@@ -1372,7 +1372,7 @@ Das Beschwerdeverfahren gegen Entscheide, die vor dem Inkrafttreten der Änderun
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2007[^120]
+Datum des Inkrafttretens: 1. Januar 2007[^121]
 
 Anhang
 
@@ -1382,7 +1382,7 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^121]
+…[^122]
 
 [^1]: SR 101
 [^2]: BBl 2001 4202
@@ -1486,22 +1486,23 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^100]: SR 170.32
 [^101]: SR 273
 [^102]: SR 0.101
-[^103]: Fassung gemäss Anhang 1 Ziff. II 3 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^104]: SR 312.0
-[^105]: Eingefügt durch Anhang Ziff. II 1 des Kernenergiehaftpflichtgesetzes vom 13. Juni 2008, in Kraft seit 1. Jan. 2022, veröffentlicht am 27. Jan. 2022 (AS 2022 43; BBl 2007 5397).
-[^106]: SR 732.44
-[^107]: SR 0.101
-[^108]: SR 732.44
-[^109]: Eingefügt durch Anhang Ziff. II 1 des Kernenergiehaftpflichtgesetzes vom 13. Juni 2008, in Kraft seit 1. Jan. 2022, veröffentlicht am 27. Jan. 2022 (AS 2022 43; BBl 2007 5397).
-[^110]: SR 312.0
-[^111]: Fassung gemäss Anhang 1 Ziff. II 3 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^112]: Fassung gemäss Ziff. I 1 des BG vom 23. Juni 2006 über die Bereinigung und Aktualisierung der Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4213; BBl 2006 3067).
-[^113]: [BS 3 531; AS 1948 485 Art. 86; 1955 871 Art. 118; 1959 902; 1969 737 Art. 80 Bst. b, 767; 1977 237 Ziff. II 3, 862 Art. 52 Ziff. 2, 1323 Ziff. III; 1978 688 Art. 88 Ziff. 3, 1450; 1979 42; 1980 31 Ziff. IV, 1718 Art. 52 Ziff. 2, 1819 Art. 12 Abs. 1; 1982 1676 Anhang Ziff. 13; 1983 1886 Art. 36 Ziff. 1; 1986 926 Art. 59 Ziff. 1; 1987 226 Ziff. II 1, 1665 Ziff. II; 1988 1776 Anhang Ziff. II 1; 1989 504 Art. 33 Bst. a; 1990 938 Ziff. III Abs. 5; 1992 288;1993 274 Art. 75 Ziff. 1, 1945 Anhang Ziff. 1; 1995 1227 Anhang Ziff. 3, 4093 Anhang Ziff. 4; 1996 508 Art. 36, 750 Art. 17, 1445 Anhang Ziff. 2, 1498 Anhang Ziff. 2; 1997 1155 Anhang Ziff. 6, 2465 Anhang Ziff. 5; 1998 2847 Anhang Ziff. 3, 3033 Anhang Ziff. 2; 1999 1118 Anhang Ziff. 1, 3071 Ziff. I 2; 2000 273 Anhang Ziff. 6, 416 Ziff. I 2, 505 Ziff. I 1, 2355 Anhang Ziff. 1, 2719; 2001 114 Ziff. I 4, 894 Art. 40 Ziff. 3, 1029 Art. 11 Abs. 2; 2002 863 Art. 35, 1904 Art. 36 Ziff. 1, 2767 Ziff. II, 3988 Anhang Ziff. 1; 2003 2133 Anhang Ziff. 7, 3543 Anhang Ziff. II 4 Bst. a, 4557 Anhang Ziff. II 1; 2004 1985 Anhang Ziff. II 1, 4719 Anhang Ziff. II 1; 2005 5685 Anhang Ziff. 7]
-[^114]: Aufgehoben durch Anhang Ziff. 1 des BG vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
-[^115]: [BS 3 531]
-[^116]: [AS 1984 748, 1992 339, 1993 879 Anhang 3 Ziff. 3]
-[^117]: Eingefügt durch Ziff. I 1 des BG vom 23. Juni 2006 über die Bereinigung und Aktualisierung der Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4213; BBl 2006 3067).
+[^103]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Juli 2022 (AS 2022 289; BBl 2021 300, 889).
+[^104]: Fassung gemäss Anhang 1 Ziff. II 3 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^105]: SR 312.0
+[^106]: Eingefügt durch Anhang Ziff. II 1 des Kernenergiehaftpflichtgesetzes vom 13. Juni 2008, in Kraft seit 1. Jan. 2022, veröffentlicht am 27. Jan. 2022 (AS 2022 43; BBl 2007 5397).
+[^107]: SR 732.44
+[^108]: SR 0.101
+[^109]: SR 732.44
+[^110]: Eingefügt durch Anhang Ziff. II 1 des Kernenergiehaftpflichtgesetzes vom 13. Juni 2008, in Kraft seit 1. Jan. 2022, veröffentlicht am 27. Jan. 2022 (AS 2022 43; BBl 2007 5397).
+[^111]: SR 312.0
+[^112]: Fassung gemäss Anhang 1 Ziff. II 3 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^113]: Fassung gemäss Ziff. I 1 des BG vom 23. Juni 2006 über die Bereinigung und Aktualisierung der Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4213; BBl 2006 3067).
+[^114]: [BS 3 531; AS 1948 485 Art. 86; 1955 871 Art. 118; 1959 902; 1969 737 Art. 80 Bst. b, 767; 1977 237 Ziff. II 3, 862 Art. 52 Ziff. 2, 1323 Ziff. III; 1978 688 Art. 88 Ziff. 3, 1450; 1979 42; 1980 31 Ziff. IV, 1718 Art. 52 Ziff. 2, 1819 Art. 12 Abs. 1; 1982 1676 Anhang Ziff. 13; 1983 1886 Art. 36 Ziff. 1; 1986 926 Art. 59 Ziff. 1; 1987 226 Ziff. II 1, 1665 Ziff. II; 1988 1776 Anhang Ziff. II 1; 1989 504 Art. 33 Bst. a; 1990 938 Ziff. III Abs. 5; 1992 288;1993 274 Art. 75 Ziff. 1, 1945 Anhang Ziff. 1; 1995 1227 Anhang Ziff. 3, 4093 Anhang Ziff. 4; 1996 508 Art. 36, 750 Art. 17, 1445 Anhang Ziff. 2, 1498 Anhang Ziff. 2; 1997 1155 Anhang Ziff. 6, 2465 Anhang Ziff. 5; 1998 2847 Anhang Ziff. 3, 3033 Anhang Ziff. 2; 1999 1118 Anhang Ziff. 1, 3071 Ziff. I 2; 2000 273 Anhang Ziff. 6, 416 Ziff. I 2, 505 Ziff. I 1, 2355 Anhang Ziff. 1, 2719; 2001 114 Ziff. I 4, 894 Art. 40 Ziff. 3, 1029 Art. 11 Abs. 2; 2002 863 Art. 35, 1904 Art. 36 Ziff. 1, 2767 Ziff. II, 3988 Anhang Ziff. 1; 2003 2133 Anhang Ziff. 7, 3543 Anhang Ziff. II 4 Bst. a, 4557 Anhang Ziff. II 1; 2004 1985 Anhang Ziff. II 1, 4719 Anhang Ziff. II 1; 2005 5685 Anhang Ziff. 7]
+[^115]: Aufgehoben durch Anhang Ziff. 1 des BG vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+[^116]: [BS 3 531]
+[^117]: [AS 1984 748, 1992 339, 1993 879 Anhang 3 Ziff. 3]
 [^118]: Eingefügt durch Ziff. I 1 des BG vom 23. Juni 2006 über die Bereinigung und Aktualisierung der Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4213; BBl 2006 3067).
-[^119]: Eingefügt durch Ziff. I 1 des BG vom 20. Juni 2014, in Kraft seit 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
-[^120]: Art. 1 Bst. a der V vom 1. März 2006 (AS 2006 1069)
-[^121]: Die Änderungen können unter AS 2006 1205 konsultiert werden.
+[^119]: Eingefügt durch Ziff. I 1 des BG vom 23. Juni 2006 über die Bereinigung und Aktualisierung der Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4213; BBl 2006 3067).
+[^120]: Eingefügt durch Ziff. I 1 des BG vom 20. Juni 2014, in Kraft seit 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
+[^121]: Art. 1 Bst. a der V vom 1. März 2006 (AS 2006 1069)
+[^122]: Die Änderungen können unter AS 2006 1205 konsultiert werden.
