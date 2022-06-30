@@ -3,267 +3,184 @@ jurisdiction: "LU"
 number: "202a"
 title: "Ausführungsbestimmungen der ZBSA betreffend die Aufsicht über die Stiftungen"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/56116/de"
+version: "2022-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/202a/versions/4013/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10567"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 202a
-Ausführungsbestimmungen
-der ZBSA betreffend die Aufsicht über die Stiftungen
-vom 16. September 2005* (Stand 1. September 2019)
+202a
+
+Ausführungsbestimmungen<br>der ZBSA betreffend die Aufsicht über die Stiftungen
+
+vom 16.09.2005 (Stand 01.07.2022)
 
 Der Konkordatsrat der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA),
-gestützt auf Art. 84 ZGB 1 und Art. 52 des Schlusstitels ZGB sowie Art. 6 Unterabs. l
-des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht vom 19. April
-2004 2,
+
+gestützt auf Art. 84 ZGB[^1] und Art. 52 des Schlusstitels ZGB sowie Art. 6 Unterabs. l des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht vom 19. April 2004[^2],
+
 beschliesst:
 
-I. Geltungsbereich, Zuständigkeit
-§1
+# 1 Geltungsbereich, Zuständigkeit
 
-Geltungsbereich
+###### § 1 Geltungsbereich
 
-1 Diese Ausführungsbestimmungen regeln die gesetzliche Aufsicht über die privaten
+<sup>1</sup> Diese Ausführungsbestimmungen regeln die gesetzliche Aufsicht über die privaten Stiftungen im Sinne von Art. 80 ff. ZGB (sog. klassische Stiftungen), die nach ihrer Bestimmung den Kantonen Luzern, Schwyz, Obwalden, Nidwalden oder Zug angehören. \*
 
-Stiftungen im Sinne von Art. 80 ff. ZGB (sog. klassische Stiftungen), die nach ihrer Bestimmung den Kantonen Luzern, Schwyz, Nidwalden oder Zug angehören.
-2 Sie sind nicht anwendbar auf Familienstiftungen und kirchliche Stiftungen (Art. 87
-ZGB) sowie auf Stiftungen, die der Aufsicht des Bundes unterstehen. Für Personalvorsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge
-tätig sind, und für Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, gelten die Ausführungsbestimmungen der ZBSA über die berufliche Vorsorge vom
-16. September 2005 3. 4
+<sup>2</sup> Sie sind nicht anwendbar auf Familienstiftungen und kirchliche Stiftungen (Art. 87 ZGB) sowie auf Stiftungen, die der Aufsicht des Bundes unterstehen. Für Personalvorsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind, und für Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, gelten die Ausführungsbestimmungen der ZBSA über die berufliche Vorsorge vom 16. September 2005[^3]. \*
 
-* G 2005 392
-1
-SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-2
-SRL Nr. 200a. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-3
-SRL Nr. 875
-4
-Fassung gemäss Änderung vom 3. Juni 2019, in Kraft seit dem 1. September 2019 (G 2019-034).
+###### § 2 Aufsichtsbehörde
 
-2
+<sup>1</sup> Die Aufsicht über die Stiftungen im Sinne von Art. 84 Abs. 1 ZGB wird von der Geschäftsstelle des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA; nachfolgend als Aufsichtsbehörde bezeichnet) ausgeübt.
 
-Nr. 202a
+###### § 3 Aufsichtsübernahme
 
-§2
+<sup>1</sup> Bei der Eintragung einer Stiftung sorgt das jeweilige kantonale Handelsregisteramt dafür, dass jede Stiftung – mit Ausnahme der Familienstiftungen und der kirchlichen Stiftungen – der Aufsicht desjenigen Gemeinwesens unterstellt wird, dem sie nach ihrer Bestimmung angehört.
 
-Aufsichtsbehörde
-Die Aufsicht über die Stiftungen im Sinne von Art. 84 Abs. 1 ZGB wird von der Geschäftsstelle des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht
-(ZBSA; nachfolgend als Aufsichtsbehörde bezeichnet) ausgeübt.
+<sup>2</sup> Das Handelsregisteramt macht der von ihm als zuständig erachteten Aufsichtsbehörde von der Errichtung der Stiftung unter Zustellung eines Handelsregisterauszuges sowie eines Doppels oder einer beglaubigten Abschrift der Stiftungsurkunde und allfälliger Reglemente Mitteilung. Nach Vorliegen der Verfügung der Aufsichtsbehörde betreffend die Übernahme der Stiftungsaufsicht wird die Aufsichtsbehörde im Handelsregister eingetragen.
 
-§3
+<sup>3</sup> Erachtet sich die ZBSA für unzuständig, überweist sie die Unterlagen an die ihrer Ansicht nach zuständige Aufsichtsbehörde. \*
 
-Aufsichtsübernahme
+# 2 Aufgaben der Aufsichtsbehörde
 
-1 Bei der Eintragung einer Stiftung sorgt das jeweilige kantonale Handelsregisteramt da-
+###### § 4 Aufgaben im Allgemeinen
 
-für, dass jede Stiftung – mit Ausnahme der Familienstiftungen und der kirchlichen Stiftungen – der Aufsicht desjenigen Gemeinwesens unterstellt wird, dem sie nach ihrer Bestimmung angehört.
+<sup>1</sup> Der Aufsichtsbehörde obliegen alle Aufgaben, die ihr durch Bundesrecht und die einschlägigen Bestimmungen der Konkordatskantone zugewiesen werden, soweit diese der ZBSA die Stiftungsaufsicht übertragen haben. Beim Vollzug der Gesetzgebung ist sie für alle Massnahmen und Entscheide zuständig, die nicht ausdrücklich einer anderen Instanz vorbehalten werden.
 
-2 Das Handelsregisteramt macht der von ihm als zuständig erachteten Aufsichtsbehörde
-von der Errichtung der Stiftung unter Zustellung eines Handelsregisterauszuges sowie
-eines Doppels oder einer beglaubigten Abschrift der Stiftungsurkunde und allfälliger
-Reglemente Mitteilung. Nach Vorliegen der Verfügung der Aufsichtsbehörde betreffend
-die Übernahme der Stiftungsaufsicht wird die Aufsichtsbehörde im Handelsregister eingetragen.
-3 Erachtet sich die ZBSA für unzuständig, überweist sie die Unterlagen an die ihrer An-
+<sup>2</sup> Gemäss Art. 2 Abs. 3 des Konkordats nimmt die ZBSA für die Konkordatskantone, die ihr die Aufsicht über die Stiftungen übertragen haben, bezüglich der kantonalen und kommunalen Stiftungen auch die Aufgaben der Änderungsbehörde im Sinne der Art. 85, 86 und 86a ZGB wahr. \*
 
-sicht nach zuständige Aufsichtsbehörde. 5
+<sup>3</sup> Bei der Ausübung der Aufsicht respektiert die Aufsichtsbehörde die Selbständigkeit der Stiftungen und die Eigenverantwortung deren Organe. Sie trifft die erforderlichen Anordnungen, wenn die Organe nicht im Rahmen pflichtgemässen Ermessens handeln.
 
-II. Aufgaben der Aufsichtsbehörde
-§4
+<sup>4</sup> Die Aufsichtsbehörde kann die zur Erfüllung ihrer Aufgaben erforderlichen Weisungen und Richtlinien erlassen.
 
-Aufgaben im Allgemeinen
+###### § 5 Aufgaben im Besonderen
 
-1 Der Aufsichtsbehörde obliegen alle Aufgaben, die ihr durch Bundesrecht und die ein-
+<sup>1</sup> Die Aufsichtsbehörde prüft
 
-schlägigen Bestimmungen der Konkordatskantone zugewiesen werden, soweit diese der
-ZBSA die Stiftungsaufsicht übertragen haben. Beim Vollzug der Gesetzgebung ist sie
-für alle Massnahmen und Entscheide zuständig, die nicht ausdrücklich einer anderen Instanz vorbehalten werden.
-2 Gemäss Art. 2 Abs. 3 des Konkordats nimmt die ZBSA für die Konkordatskantone, die
+- a. die Organisation der Stiftungen (Art. 83 ZGB),
+- b. die Verwendung des Stiftungsvermögens (Art. 84 Abs. 2 und 84a ZGB),
+- c. die Anlage des Stiftungsvermögens nach den Grundsätzen einer soliden Kapitalanlage, insbesondere der Sicherheit, der angemessenen Rendite, des Risikoausgleichs und der Liquidität,
+- d. die Übereinstimmung der vom Stiftungsrat erlassenen Reglemente mit der Stiftungsurkunde,
+- e. \* die Gesuche von Stiftungen um Befreiung von der Pflicht, eine Revisionsstelle zu bezeichnen (Art. 83b Abs. 2 ZGB).
 
-ihr die Aufsicht über die Stiftungen übertragen haben, bezüglich der kantonalen und
-kommunalen Stiftungen auch die Aufgaben der Änderungsbehörde im Sinne der Art. 85,
-86 und 86a ZGB wahr. 6
-3 Bei der Ausübung der Aufsicht respektiert die Aufsichtsbehörde die Selbständigkeit
+###### § 6 Aufsichtsmittel
 
-der Stiftungen und die Eigenverantwortung deren Organe. Sie trifft die erforderlichen
-Anordnungen, wenn die Organe nicht im Rahmen pflichtgemässen Ermessens handeln.
+<sup>1</sup> Stellt die Aufsichtsbehörde Mängel fest, trifft sie die zur Behebung erforderlichen Massnahmen. Zu diesem Zweck stehen ihr insbesondere folgende Aufsichtsmittel zur Verfügung:
 
-5
-6
+- a. die Erteilung von verbindlichen Weisungen an die Stiftungsorgane,
+- b. die Ermahnung, die Verwarnung und die Abberufung von Organen,
+- c. \* die Einsetzung eines Sachwalters oder einer Sachwalterin,
+- d. die Einsetzung einer ausserordentlichen Revisionsstelle,
+- e. die Aufhebung und Änderung von Entscheiden der Organe,
+- f. die Anordnung von Expertisen,
+- g. die Ersatzvornahme,
+- h. die Strafandrohung wegen Ungehorsams gemäss Artikel 292 StGB[^4],
+- i. die Prüfung der Geschäftsführung und des Rechnungswesens am Sitz der Stiftung,
+- k. \* die Ernennung des fehlenden Organs.
 
-Fassung gemäss Änderung vom 3. Juni 2019, in Kraft seit dem 1. September 2019 (G 2019-034).
-Fassung gemäss Änderung vom 3. Juni 2019, in Kraft seit dem 1. September 2019 (G 2019-034).
+<sup>2</sup> Die Aufsichtsbehörde kann von sich aus oder auf Anzeige Dritter jederzeit vom Stiftungsrat Auskunft und die Herausgabe sachdienlicher Unterlagen verlangen.
 
-Nr. 202a
+# 3 Aufgaben der Stiftung
 
-3
+###### § 7 Berichterstattung und Rechnungsablage
 
-4 Die Aufsichtsbehörde kann die zur Erfüllung ihrer Aufgaben erforderlichen Weisungen
-und Richtlinien erlassen.
+<sup>1</sup> Jede Stiftung hat der Aufsichtsbehörde unaufgefordert alljährlich spätestens sechs Monate nach Abschluss des Rechnungsjahres folgende rechtskonform und original unterzeichnete Dokumente zur Prüfung und Kenntnisnahme einzureichen:
 
-§5
-Aufgaben im Besonderen
-Die Aufsichtsbehörde prüft
-a. die Organisation der Stiftungen (Art. 83 ZGB),
-b. die Verwendung des Stiftungsvermögens (Art. 84 Abs. 2 und 84a ZGB),
-c. die Anlage des Stiftungsvermögens nach den Grundsätzen einer soliden Kapitalanlage, insbesondere der Sicherheit, der angemessenen Rendite, des Risikoausgleichs
-und der Liquidität,
-d. die Übereinstimmung der vom Stiftungsrat erlassenen Reglemente mit der Stiftungsurkunde,
-e. die Gesuche von Stiftungen um Befreiung von der Pflicht, eine Revisionsstelle zu
-bezeichnen (Art. 83b Abs. 2 ZGB) 7.
-§6
+- a. \* die Jahresrechnung (Bilanz, Erfolgsrechnung und Anhang),
+- b. den Bericht der Revisionsstelle,
+- c. den Bericht über die Tätigkeit der Stiftung,
+- d. das Genehmigungsprotokoll des Stiftungsrates.
 
-Aufsichtsmittel
+<sup>2</sup> Die Aufsichtsbehörde kann bei Bedarf weitere Unterlagen und Auskünfte verlangen, insbesondere in alle Dokumente, wie Bücher, Belege, Protokolle und Korrespondenzen, Einsicht nehmen.
 
-1 Stellt die Aufsichtsbehörde Mängel fest, trifft sie die zur Behebung erforderlichen
+###### § 8 Mitteilungspflicht
 
-Massnahmen. Zu diesem Zweck stehen ihr insbesondere folgende Aufsichtsmittel zur
-Verfügung:
-a. die Erteilung von verbindlichen Weisungen an die Stiftungsorgane,
-b. die Ermahnung, die Verwarnung und die Abberufung von Organen,
-c. die Einsetzung eines Sachwalters oder einer Sachwalterin, 8
-d. die Einsetzung einer ausserordentlichen Revisionsstelle,
-e. die Aufhebung und Änderung von Entscheiden der Organe,
-f. die Anordnung von Expertisen,
-g. die Ersatzvornahme,
-h. die Strafandrohung wegen Ungehorsams gemäss Artikel 292 StGB 9,
-i. die Prüfung der Geschäftsführung und des Rechnungswesens am Sitz der Stiftung,
-k. die Ernennung des fehlenden Organs 10.
-2 Die Aufsichtsbehörde kann von sich aus oder auf Anzeige Dritter jederzeit vom Stiftungsrat Auskunft und die Herausgabe sachdienlicher Unterlagen verlangen.
+<sup>1</sup> Über neu erlassene oder geänderte Statuten und Reglemente sowie die Wahl von Mitgliedern der Organe ist die Aufsichtsbehörde sofort zu informieren.
 
-Fassung gemäss Änderung vom 3. Juni 2019, in Kraft seit dem 1. September 2019 (G 2019-034).
-Fassung gemäss Änderung vom 3. Juni 2019, in Kraft seit dem 1. September 2019 (G 2019-034).
-SR 311.0
-10
-Eingefügt durch Änderung vom 3. Juni 2019, in Kraft seit dem 1. September 2019 (G 2019-034).
-7
-8
-9
+# 4 Änderung, Umwandlung und Aufhebung der Stiftung \*
 
-4
+###### § 9 Zuständige Behörde
 
-Nr. 202a
+<sup>1</sup> Gestützt auf Art. 2 Abs. 3 des Konkordats ist die ZBSA für diejenigen Konkordatskantone, die ihr die Aufsicht über die klassischen Stiftungen übertragen haben, zuständig für die Änderung der Organisation oder des Zwecks einer Stiftung (Art. 85 ff. ZGB) sowie für die Feststellung der Unerreichbarkeit des Zwecks beziehungsweise für die Aufhebung der Stiftung (Art. 88 Abs. 1 ZGB).
 
-III. Aufgaben der Stiftung
-§7
+<sup>2</sup> Die ZBSA nimmt für diejenigen Konkordatskantone, die ihr die Aufsicht über die Stiftungen übertragen haben, auch für die unter kommunaler Aufsicht stehenden Stiftungen die Aufgaben der Änderungs- und Umwandlungsbehörde im Sinne von Art. 85ff. und 88 Abs. 1 ZGB wahr. Über alle anderen Änderungen verfügen die kommunalen Aufsichtsbehörden.
 
-Berichterstattung und Rechnungsablage
+###### § 10 Entscheide
 
-1 Jede Stiftung hat der Aufsichtsbehörde unaufgefordert alljährlich spätestens sechs Mo-
+<sup>1</sup> Gesuche betreffend die Änderung, die Umwandlung oder die Aufhebung einer Stiftung sind der ZBSA zum Entscheid zu unterbreiten. Ihre Verfügung hat konstitutive Wirkung. \*
 
-nate nach Abschluss des Rechnungsjahres folgende rechtskonform und original unterzeichnete Dokumente zur Prüfung und Kenntnisnahme einzureichen:
-a. die Jahresrechnung (Bilanz, Erfolgsrechnung und Anhang), 11
-b. den Bericht der Revisionsstelle,
-c. den Bericht über die Tätigkeit der Stiftung,
-d. das Genehmigungsprotokoll des Stiftungsrates.
-2 Die Aufsichtsbehörde kann bei Bedarf weitere Unterlagen und Auskünfte verlangen,
+<sup>2</sup> Handelt es sich um eine Stiftung unter kommunaler Aufsicht mit Sitz in einem Konkordatskanton, welcher der ZBSA die Aufsicht über die kantonalen Stiftungen übertragen hat, nimmt die zuständige kommunale Behörde als Aufsichtsbehörde das Gesuch der Stiftung entgegen und unterbreitet es mit einem entsprechenden Antrag der ZBSA zum Entscheid.
 
-insbesondere in alle Dokumente, wie Bücher, Belege, Protokolle und Korrespondenzen,
-Einsicht nehmen.
+# 5 Rechtspflege
 
-§8
+###### § 11 \* Entscheide der Aufsichtsbehörde
 
-Mitteilungspflicht
-Über neu erlassene oder geänderte Statuten und Reglemente sowie die Wahl von Mitgliedern der Organe ist die Aufsichtsbehörde sofort zu informieren.
+<sup>1</sup> Das Verfahren für den Erlass, die Abänderung oder die Aufhebung von Verfügungen und Entscheiden der ZBSA sowie das Rechtsmittelverfahren richten sich nach den Vorschriften des Standortkantons Luzern.
 
-IV. Änderung, Umwandlung und Aufhebung
-der Stiftung 12
-§9
+<sup>2</sup> Rechtsmittelinstanz ist das Kantonsgericht des Kantons Luzern.
 
-Zuständige Behörde
+# 6 Gebühren
 
-1 Gestützt auf Art. 2 Abs. 3 des Konkordats ist die ZBSA für diejenigen Konkordatskan-
-
-tone, die ihr die Aufsicht über die klassischen Stiftungen übertragen haben, zuständig
-für die Änderung der Organisation oder des Zwecks einer Stiftung (Art. 85 ff. ZGB) sowie für die Feststellung der Unerreichbarkeit des Zwecks beziehungsweise für die Aufhebung der Stiftung (Art. 88 Abs. 1 ZGB).
-
-2 Die ZBSA nimmt für diejenigen Konkordatskantone, die ihr die Aufsicht über die Stif-
-
-tungen übertragen haben, auch für die unter kommunaler Aufsicht stehenden Stiftungen
-die Aufgaben der Änderungs- und Umwandlungsbehörde im Sinne von Art. 85ff. und 88
-Abs. 1 ZGB wahr. Über alle anderen Änderungen verfügen die kommunalen Aufsichtsbehörden.
-
-11
-12
-
-Fassung gemäss Änderung vom 3. Juni 2019, in Kraft seit dem 1. September 2019 (G 2019-034).
-Fassung gemäss Änderung vom 3. Juni 2019, in Kraft seit dem 1. September 2019 (G 2019-034).
-
-Nr. 202a
-
-§ 10
-
-5
-Entscheide
-
-1 Gesuche betreffend die Änderung, die Umwandlung oder die Aufhebung einer Stiftung
-
-sind der ZBSA zum Entscheid zu unterbreiten. Ihre Verfügung hat konstitutive Wirkung. 13
-
-2 Handelt es sich um eine Stiftung unter kommunaler Aufsicht mit Sitz in einem Kon-
-
-kordatskanton, welcher der ZBSA die Aufsicht über die kantonalen Stiftungen übertragen hat, nimmt die zuständige kommunale Behörde als Aufsichtsbehörde das Gesuch
-der Stiftung entgegen und unterbreitet es mit einem entsprechenden Antrag der ZBSA
-zum Entscheid.
-
-V. Rechtspflege
-§ 11 14
-
-Entscheide der Aufsichtsbehörde
-
-1 Das Verfahren für den Erlass, die Abänderung oder die Aufhebung von Verfügungen
-
-und Entscheiden der ZBSA sowie das Rechtsmittelverfahren richten sich nach den Vorschriften des Standortkantons Luzern.
-2 Rechtsmittelinstanz ist das Kantonsgericht des Kantons Luzern.
-
-VI. Gebühren
-§ 12
-
-Grundsatz
-
-1 Die Aufsichtsbehörde erhebt für ihre Tätigkeit Gebühren.
-2 Die Gebühren decken die Kosten und bestehen aus
-a. einer jährlichen Aufsichtsgebühr,
-b. Gebühren für Verfügungen und Dienstleistungen.
-3 Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens der Stiftung und die
-
-Gebühren für Verfügungen und Dienstleistungen werden nach effektivem Aufwand bemessen und den Stiftungen oder den Gesuchstellerinnen und Gesuchstellern in Rechnung gestellt. 15
-
-Fassung gemäss Änderung vom 3. Juni 2019, in Kraft seit dem 1. September 2019 (G 2019-034).
-Fassung gemäss Änderung vom 3. Juni 2019, in Kraft seit dem 1. September 2019 (G 2019-034).
-15
-Fassung gemäss Änderung vom 3. Juni 2019, in Kraft seit dem 1. September 2019 (G 2019-034).
-13
-14
-
-6
-
-§ 13
-
-Nr. 202a
-Jährliche Aufsichtsgebühr
-
-1 Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr von
-
-300 Franken zuzüglich 0,1 Promille des Bruttovermögens, abgerundet auf den nächsten
-vollen Franken, höchstens aber von 3300 Franken erhoben.
-2 Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf die Gebühr auf
-
-maximal den doppelten Betrag erhöht werden.
-
-3 In begründeten Fällen kann von der Erhebung der Gebühr abgesehen werden.
-
-VII. Schlussbestimmungen
-§ 14
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen über die Stiftungsaufsicht treten am 1. Januar 2006 in
-Kraft. Sie sind in den Publikationsorganen der Konkordatskantone zu veröffentlichen.
-
-Luzern, 16. September 2005
-Für den Konkordatsrat
-Der Präsident: Paul Niederberger
-Die Vizepräsidentin: Yvonne Schärli
+###### § 12 Grundsatz
+
+<sup>1</sup> Die Aufsichtsbehörde erhebt für ihre Tätigkeit Gebühren.
+
+<sup>2</sup> Die Gebühren decken die Kosten und bestehen aus
+
+- a. einer jährlichen Aufsichtsgebühr,
+- b. Gebühren für Verfügungen und Dienstleistungen.
+
+<sup>3</sup> Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens der Stiftung und die Gebühren für Verfügungen und Dienstleistungen werden nach effektivem Aufwand bemessen und den Stiftungen oder den Gesuchstellerinnen und Gesuchstellern in Rechnung gestellt. \*
+
+###### § 13 Jährliche Aufsichtsgebühr
+
+<sup>1</sup> Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr von 300 Franken zuzüglich 0,1 Promille des Bruttovermögens, abgerundet auf den nächsten vollen Franken, höchstens aber von 3800 Franken erhoben. \*
+
+<sup>2</sup> Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf die Gebühr auf maximal den doppelten Betrag erhöht werden.
+
+<sup>3</sup> In begründeten Fällen kann von der Erhebung der Gebühr abgesehen werden.
+
+G 2005 392
+
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 16.09.2005 | 01.01.2006 | Erstfassung | G 2005 392 |
+| § 1 Abs. 1 | 23.05.2022 | 01.07.2022 | geändert | G 2022-029 |
+| § 1 Abs. 2 | 03.06.2019 | 01.09.2019 | geändert | G 2019-034 |
+| § 3 Abs. 3 | 03.06.2019 | 01.09.2019 | geändert | G 2019-034 |
+| § 4 Abs. 2 | 03.06.2019 | 01.09.2019 | geändert | G 2019-034 |
+| § 5 Abs. 1, e. | 03.06.2019 | 01.09.2019 | geändert | G 2019-034 |
+| § 6 Abs. 1, c. | 03.06.2019 | 01.09.2019 | geändert | G 2019-034 |
+| § 6 Abs. 1, k. | 03.06.2019 | 01.09.2019 | eingefügt | G 2019-034 |
+| § 7 Abs. 1, a. | 03.06.2019 | 01.09.2019 | geändert | G 2019-034 |
+| Titel 4 | 03.06.2019 | 01.09.2019 | geändert | G 2019-034 |
+| § 10 Abs. 1 | 03.06.2019 | 01.09.2019 | geändert | G 2019-034 |
+| § 11 | 03.06.2019 | 01.09.2019 | geändert | G 2019-034 |
+| § 12 Abs. 3 | 03.06.2019 | 01.09.2019 | geändert | G 2019-034 |
+| § 13 Abs. 1 | 23.05.2022 | 01.07.2022 | geändert | G 2022-029 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 16.09.2005 | 01.01.2006 | Erlass | Erstfassung | G 2005 392 |
+| 03.06.2019 | 01.09.2019 | § 1 Abs. 2 | geändert | G 2019-034 |
+| 03.06.2019 | 01.09.2019 | § 3 Abs. 3 | geändert | G 2019-034 |
+| 03.06.2019 | 01.09.2019 | § 4 Abs. 2 | geändert | G 2019-034 |
+| 03.06.2019 | 01.09.2019 | § 5 Abs. 1, e. | geändert | G 2019-034 |
+| 03.06.2019 | 01.09.2019 | § 6 Abs. 1, c. | geändert | G 2019-034 |
+| 03.06.2019 | 01.09.2019 | § 6 Abs. 1, k. | eingefügt | G 2019-034 |
+| 03.06.2019 | 01.09.2019 | § 7 Abs. 1, a. | geändert | G 2019-034 |
+| 03.06.2019 | 01.09.2019 | Titel 4 | geändert | G 2019-034 |
+| 03.06.2019 | 01.09.2019 | § 10 Abs. 1 | geändert | G 2019-034 |
+| 03.06.2019 | 01.09.2019 | § 11 | geändert | G 2019-034 |
+| 03.06.2019 | 01.09.2019 | § 12 Abs. 3 | geändert | G 2019-034 |
+| 23.05.2022 | 01.07.2022 | § 1 Abs. 1 | geändert | G 2022-029 |
+| 23.05.2022 | 01.07.2022 | § 13 Abs. 1 | geändert | G 2022-029 |
+
+[^1]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^2]: SRL Nr. 200a. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^3]: SRL Nr. 875
+[^4]: SR 311.0
