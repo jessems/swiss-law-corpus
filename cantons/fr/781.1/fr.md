@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.1/versions/7207/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.1/versions/7493/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi d'application de la législation fédérale sur la circulation routière
 
 (LALCR)
 
-du 12.11.1981 (version entrée en vigueur le 01.01.2022)
+du 12.11.1981 (version entrée en vigueur le 01.07.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -44,7 +44,7 @@ Décrète:
 <sup>1</sup> Le Conseil d'Etat a les attributions suivantes:
 
 - a) il donne le préavis ou l'accord du canton ou fait des propositions au nom de celui-ci dans les cas prévus par la législation fédérale; il consulte s'il y a lieu les communes intéressées;
-- b) il nomme les membres des commissions prévues aux articles 8 et 10 de la présente loi;
+- b) il nomme les membres de la commission prévue à l'article 10 de la présente loi;
 - c) il arrête le tarif des émoluments dus en matière de circulation routière et celui des taxes à percevoir pour l'utilisation accrue des routes par des transports spéciaux;
 - d) il peut édicter des prescriptions complémentaires de la législation fédérale, notamment au sens de l'article 106 al. 3 LCR;
 - e) il prend les dispositions pour interdire, restreindre ou régler la circulation des véhicules automobiles ou d'autres catégories de véhicules ou d'usagers en dehors des routes, lorsque ces mesures relèvent du droit cantonal;
@@ -62,7 +62,7 @@ Décrète:
 
 ###### Art. 4 Office de la circulation et de la navigation
 
-<sup>1</sup> L'Office de la circulation et de la navigation est l'autorité d'admission des personnes et des véhicules à la circulation routière.
+<sup>1</sup> L'Office de la circulation et de la navigation (ci-après: l'Office) est l'autorité d'admission des personnes et des véhicules à la circulation routière.
 
 <sup>2</sup> A ce titre, il procède notamment:
 
@@ -70,6 +70,16 @@ Décrète:
 - b) à la délivrance et au retrait des permis de circulation et des plaques de contrôle;
 - c) à la délivrance et au retrait des permis de moniteurs de conduite;
 - d) à l'expertise et aux contrôles subséquents des véhicules.
+
+<sup>2a</sup> Il est également compétent pour prononcer les mesures suivantes:
+
+- a) les avertissements en matière de circulation routière;
+- b) l'obligation de suivre un cours d'éducation routière;
+- c) le refus ou le retrait du permis de conduire ou d'élève conducteur;
+- d) l'interdiction de conduire un cycle ou un véhicule à traction animale;
+- e) l'interdiction de faire usage d'un permis de conduire étranger ou international;
+- f) l'interdiction de circuler avec des cyclomoteurs, engins assimilés à un véhicule ou encore des véhicules pour lesquels un permis de conduire n'est pas nécessaire;
+- g) toutes les autres mesures administratives découlant de la législation fédérale ou cantonale sur la circulation routière.
 
 <sup>3</sup> Il exerce en outre toutes les tâches et compétences qui lui sont attribuées par les dispositions d'exécution de la présente loi.
 
@@ -87,7 +97,7 @@ Décrète:
 
 <sup>1</sup> Les préfets exercent les compétences qui leur sont attribuées par la présente loi et ses dispositions d'exécution.
 
-<sup>2</sup> Ils sont compétents pour accorder l'autorisation d'utiliser des haut-parleurs montés sur des véhicules automobiles. L'Office de la circulation et de la navigation est toutefois compétent lorsque la publicité se fait en une même tournée dans plusieurs districts.
+<sup>2</sup> Ils sont compétents pour accorder l'autorisation d'utiliser des haut-parleurs montés sur des véhicules automobiles. L'Office est toutefois compétent lorsque la publicité se fait en une même tournée dans plusieurs districts.
 
 ###### Art. 7 Gendarmerie
 
@@ -97,19 +107,7 @@ Décrète:
 
 <sup>3</sup> Elle exerce en outre les tâches et les compétences qui lui sont attribuées par le droit fédéral et par les dispositions d'exécution de la présente loi.
 
-###### Art. 8 Commission des mesures administratives
-
-<sup>1</sup> La commission des mesures administratives est compétente pour prononcer:
-
-- a) le refus ou le retrait du permis de conduire ou d'élève conducteur;
-- b) l'interdiction de conduire un cycle ou un véhicule à traction animale;
-- c) l'interdiction de faire usage d'un permis de conduire étranger ou international.
-
-<sup>2</sup> La Commission est composée d'un président, d'un président suppléant et de huit membres. Elle siège à trois membres.
-
-<sup>3</sup> La Commission est présidée par le directeur de l'Office de la circulation et de la navigation ou le chef de son service juridique. Son secrétariat est assumé par cet Office.
-
-<sup>4</sup> Le Conseil d'Etat fixe les règles d'organisation et de fonctionnement de la Commission.
+###### Art. 8 …
 
 ###### Art. 9 …
 
@@ -137,7 +135,11 @@ Décrète:
 
 <sup>1</sup> Les décisions prises en application de la présente loi sont sujettes à recours conformément au code de procédure et de juridiction administrative.
 
-<sup>2</sup> En particulier, les décisions de la Commission des mesures administratives peuvent faire l'objet d'un recours au Tribunal cantonal.
+<sup>2</sup> …
+
+<sup>3</sup> Toutefois, l'Office peut rendre directement une décision avec voie de réclamation dans les cas d'avertissements ou de retraits ou interdictions dont la durée correspond aux seuils minimaux légaux prévus par la LCR.
+
+<sup>4</sup> Quiconque est atteint par une décision au sens de l'alinéa 3 a le droit de déposer une réclamation écrite et motivée auprès de l'Office dans un délai de 30 jours dès réception de la décision querellée.
 
 ###### Art. 13 …
 
@@ -270,6 +272,14 @@ BL/AGS 1981 f 279 / d 279
 | 06.10.2021 | Art. 24 | abrogé | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 25 | abrogé | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 26 | abrogé | 01.01.2022 | 2021_120 |
+| 24.03.2022 | Art. 2 al. 1, b) | modifié | 01.07.2022 | 2022_037 |
+| 24.03.2022 | Art. 4 al. 1 | modifié | 01.07.2022 | 2022_037 |
+| 24.03.2022 | Art. 4 al. 2a | introduit | 01.07.2022 | 2022_037 |
+| 24.03.2022 | Art. 6 al. 2 | modifié | 01.07.2022 | 2022_037 |
+| 24.03.2022 | Art. 8 | abrogé | 01.07.2022 | 2022_037 |
+| 24.03.2022 | Art. 12 al. 2 | abrogé | 01.07.2022 | 2022_037 |
+| 24.03.2022 | Art. 12 al. 3 | introduit | 01.07.2022 | 2022_037 |
+| 24.03.2022 | Art. 12 al. 4 | introduit | 01.07.2022 | 2022_037 |
 
 # Tableau des modifications – Par article
 
@@ -284,21 +294,26 @@ BL/AGS 1981 f 279 / d 279
 | Art. 2 | modifié | 06.11.1986 | 01.04.1987 | BL/AGS 1986 f 325 / d 334 |
 | Art. 2 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 2 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
+| Art. 2 al. 1, b) | modifié | 24.03.2022 | 01.07.2022 | 2022_037 |
 | Art. 3 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | modifié | 07.05.1996 | 01.01.1997 | BL/AGS 1996 f 219 / d 222 |
 | Art. 4 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
+| Art. 4 al. 1 | modifié | 24.03.2022 | 01.07.2022 | 2022_037 |
+| Art. 4 al. 2a | introduit | 24.03.2022 | 01.07.2022 | 2022_037 |
 | Art. 5 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 5 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | modifié | 06.11.1986 | 01.04.1987 | BL/AGS 1986 f 325 / d 334 |
 | Art. 6 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 6 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 6 al. 2 | modifié | 24.03.2022 | 01.07.2022 | 2022_037 |
 | Art. 7 | modifié | 15.11.1990 | 01.01.1992 | BL/AGS 1990 f 477 / d 485 |
 | Art. 7 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 8 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 8 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 8 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 8 | abrogé | 24.03.2022 | 01.07.2022 | 2022_037 |
 | Art. 9 | abrogé | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 10 | modifié | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 10 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -307,6 +322,9 @@ BL/AGS 1981 f 279 / d 279
 | Section 4 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 12 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 12 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 12 al. 2 | abrogé | 24.03.2022 | 01.07.2022 | 2022_037 |
+| Art. 12 al. 3 | introduit | 24.03.2022 | 01.07.2022 | 2022_037 |
+| Art. 12 al. 4 | introduit | 24.03.2022 | 01.07.2022 | 2022_037 |
 | Art. 13 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 13 | abrogé | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 14 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
