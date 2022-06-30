@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I A/1/1"
 title: "Verfassung des Kantons Glarus"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20A/1/1/versions/2102/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20A/1/1/versions/2323/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7326"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ I A/1/1
 
 Verfassung des Kantons Glarus
 
-Vom 01.05.1988 (Stand 01.01.2020)
+Vom 01.05.1988 (Stand 01.07.2022)
 
 Das Volk des Landes Glarus, eingedenk seiner Verantwortung vor Gott, den Menschen und der Schweizerischen Eidgenossenschaft, gibt sich folgende
 
@@ -157,7 +157,7 @@ Verfassung:
 
 # 2. Öffentliche Aufgaben und Finanzordnung
 
-## 2.1. Umweltschutz und Raumordnung
+## 2.1. Umweltschutz, Klimaschutz und Raumordnung \*
 
 ###### Art. 22 Schutz der Umwelt
 
@@ -166,6 +166,14 @@ Verfassung:
 <sup>2</sup> Der Kanton und die Gemeinden erlassen im Rahmen des Bundesrechts Vorschriften und treffen Massnahmen zum Schutz des Menschen und seiner Umwelt.
 
 <sup>3</sup> Sie bewahren die Schönheit und Eigenart der Landschaft und der Ortsbilder sowie der Natur- und Kulturdenkmäler.
+
+###### Art. 22a \* Klimaschutz
+
+<sup>1</sup> Kanton und Gemeinden setzen sich für die Begrenzung der Klimaveränderung und deren nachteiligen Auswirkungen ein. Sie leisten den erforderlichen Beitrag zur Erreichung der Klimaziele des Kantons, des Bundes und der für die Schweiz verbindlichen internationalen Abkommen.
+
+<sup>2</sup> Sie sorgen dafür, dass dazu geeignete Massnahmen umgesetzt werden. Die Massnahmen zum Klimaschutz sind umwelt-, sozial- und wirtschaftsverträglich auszugestalten.
+
+<sup>3</sup> Sie setzen finanzielle Anreize zur Erreichung der Klimaziele.
 
 ###### Art. 23 Raumplanung
 
@@ -476,7 +484,7 @@ Verfassung:
 
 <sup>2</sup> Die vom Landrat unerheblich erklärten Memorialsanträge werden ohne Stellungnahme gesondert aufgeführt.
 
-<sup>3</sup> Mit dem Memorial werden der Landsgemeinde die Jahresrechnung, der Finanzbericht sowie das Budget zur Kenntnis gebracht. \*
+<sup>3</sup> … \*
 
 <sup>4</sup> Das Landsgemeindememorial wird in einer ausreichenden Anzahl spätestens vier Wochen vor der Landsgemeinde an die Stimmberechtigten verteilt. \*
 
@@ -533,7 +541,7 @@ Verfassung:
 <sup>1</sup> Die Landsgemeinde ist zuständig für:
 
 - a. die Wahl des Landammanns und des Landesstatthalters;
-- b. \* die Wahl der Gerichtspräsidenten und der weiteren Richter.
+- b. \* die Wahl der Gerichtspräsidien, der teilamtlichen Vizepräsidien und der weiteren Richterinnen und Richter.
 
 ###### Art. 69 \* Gesetzgebung und Sachbefugnisse
 
@@ -574,6 +582,8 @@ Verfassung:
 ###### Art. 74 \* Wählbarkeit
 
 <sup>1</sup> Alle Stimmberechtigten ab zurückgelegtem 18. Altersjahr sind wählbar als Landrat, Regierungsrat oder Richter, als Ständerat oder als Mitglied der weiteren Behörden des Kantons und der Gemeinden. \*
+
+<sup>1a</sup> Für die Gerichtspräsidien und die teilamtlichen Vizepräsidien ist zudem ein an einer Schweizer Hochschule mit einem Lizentiat oder Master abgeschlossenes Studium der Rechtswissenschaften Wählbarkeitsvoraussetzung. \*
 
 <sup>2</sup> Das Gesetz kann für bestimmte Behörden zusätzliche Wählbarkeitsvoraussetzungen vorsehen.
 
@@ -704,7 +714,7 @@ Verfassung:
 
 <sup>1</sup> Dem Landrat stehen zu:
 
-- a. \* die Festsetzung des Budgets, die Prüfung und Abnahme der Jahresrechnung und die Genehmigung des Finanzplans;
+- a. \* die Festsetzung des Budgets, die Prüfung und Abnahme der Jahresrechnung und die Kenntnisnahme des Integrierten Aufgaben- und Finanzplans;
 - b. \* Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 1 Million Franken, und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 200 000 Franken im Jahr nicht übersteigen;
 - c. der freie Erwerb von Grundstücken als Anlage oder zur Vorsorge im Betrag von mehr als 600 000 Franken bis zu 5 Millionen Franken;
 - d. Beschlüsse über die Aufnahme und Erneuerung langfristiger Anleihen.
@@ -840,27 +850,25 @@ Verfassung:
 
 ## 5.3 Rechtspflege \*
 
-###### Art. 106 Richterliche Unabhängigkeit
-
-<sup>1</sup> Die Gerichte sind unabhängig und nur an Recht und Gesetz gebunden.
-
-<sup>2</sup> Sie dürfen Erlasse nicht anwenden, die Bundesrecht oder kantonalem Verfassungs- und Gesetzesrecht widersprechen.
-
-###### Art. 107 \* …
+###### Art. 106–107 \* …
 
 ### 5.3.1. Gerichte \*
 
+###### Art. 107a \* Richterliche Unabhängigkeit
+
+<sup>1</sup> Die Gerichte sind unabhängig und nur an Recht und Gesetz gebunden.
+
+<sup>2</sup> Sie verwalten sich selbst. Das Gesetz sieht hierzu ein gemeinsames Organ vor.
+
+<sup>3</sup> Die Gerichte dürfen Erlasse nicht anwenden, die Bundesrecht oder kantonalem Verfassungs- und Gesetzesrecht widersprechen.
+
 ###### Art. 108 Kantonsgericht
 
-<sup>1</sup> Das Kantonsgericht urteilt in Zivil-, Straf- und Jugendstrafsachen als erste Instanz durch: \*
+<sup>1</sup> Das Kantonsgericht urteilt in Zivil-, Straf- und Jugendstrafsachen als erste kantonale Instanz. \*
 
-- a. zwei Zivilkammern, bestehend aus je einem Präsidenten und vier Mitgliedern;
-- b. die Strafkammer, bestehend aus dem Präsidenten und vier Mitgliedern;
-- c. die Strafgerichtskommission, bestehend aus dem Präsidenten sowie zwei Mitgliedern der Strafkammer.
+<sup>2</sup> Es besteht aus zwei Präsidien und einer durch Gesetz bestimmten Anzahl von Mitgliedern. \*
 
-<sup>2</sup> Das Kantonsgericht hat zwei vollamtliche Präsidenten, die als Vorsitzende der Kammern und der Strafgerichtskommission sowie als Einzelrichter amten.
-
-<sup>3</sup> Die Präsidenten und die Mitglieder des Kantonsgerichts amten in den vom Gesetz vorgesehenen Fällen als Einzelrichter. \*
+<sup>3</sup> … \*
 
 ###### Art. 109 \* …
 
@@ -868,37 +876,39 @@ Verfassung:
 
 <sup>1</sup> Das Obergericht urteilt in Zivil-, Straf- und Jugendstrafsachen als letzte oder einzige kantonale Instanz.
 
-<sup>2</sup> Das Obergericht besteht aus dem Präsidenten und sieben Mitgliedern; das Gesetz regelt die Zusammensetzung der Spruchkörper.
+<sup>2</sup> Es besteht aus dem Präsidium und einer durch Gesetz bestimmten Anzahl von Mitgliedern. \*
 
-<sup>3</sup> Der Obergerichtspräsident entscheidet in den vom Gesetz vorgesehenen Fällen als Einzelrichter.
+<sup>3</sup> … \*
+
+<sup>3a</sup> Das Obergericht übt die Aufsicht über die Geschäftsführung des Kantonsgerichts aus. \*
 
 ###### Art. 111 \* Verwaltungsgericht
 
-<sup>1</sup> Das Verwaltungsgericht beurteilt verwaltungs- und andere öffentlich-rechtliche Streitigkeiten als erste oder als Beschwerdeinstanz. Es besteht aus dem Präsidenten sowie acht Richtern und bildet aus diesen zwei Kammern.
+<sup>1</sup> Das Verwaltungsgericht urteilt in verwaltungs- und anderen öffentlich-rechtlichen Streitigkeiten als erste oder als Beschwerdeinstanz. \*
 
-<sup>2</sup> Für besondere Verwaltungsstreitigkeiten können durch Gesetz verwaltungsunabhängige Rekurskommissionen eingesetzt werden.
+<sup>1a</sup> Es besteht aus dem Präsidium und einer durch Gesetz bestimmten Anzahl von Mitgliedern. \*
 
-###### Art. 112 \* Organisation und Verwaltung
+<sup>2</sup> … \*
+
+<sup>2a</sup> Das Verwaltungsgericht übt die Aufsicht über die Geschäftsführung der verwaltungsunabhängigen Kommissionen aus. \*
+
+###### Art. 112 \* Organisation \*
 
 <sup>1</sup> Das Gesetz regelt die Organisation und die Zuständigkeiten der Gerichte sowie das Verfahren vor Gericht.
 
-<sup>2</sup> Es ordnet die Geschäftsverteilung, die Stellvertretung der Präsidenten und die Gerichtsergänzung in Ausstands- und Verhinderungsfällen.
+<sup>2–4</sup> … \*
 
-<sup>3</sup> Das Obergericht hat die Aufsicht über die Geschäftsführung des Kantonsgerichtes, das Verwaltungsgericht über die der Rekurskommissionen.
+### 5.3.2. Strafverfolgungsbehörden \*
 
-<sup>4</sup> Die Verwaltungskommission der Gerichte besteht aus den Präsidenten des Ober-, des Verwaltungs- und des Kantonsgerichtes. Sie wählt und beaufsichtigt nach Gesetz die Angestellten der Gerichte.
+###### Art. 113 \* …
 
-### 5.3.2. Strafverfolgung \*
+###### Art. 114 \* Organisation \*
 
-###### Art. 113 \* Staats- und Jugendanwaltschaft
+<sup>1</sup> Das Gesetz regelt die Organisation und die Zuständigkeiten der Strafverfolgungsbehörden sowie die Aufsicht über diese. \*
 
-<sup>1</sup> Der Staats- und Jugendanwaltschaft obliegt die Strafverfolgung gegen Erwachsene sowie Jugendliche.
+<sup>2</sup> … \*
 
-###### Art. 114 \* Organisation und Aufsicht
-
-<sup>1</sup> Das Gesetz regelt die Organisation und die Zuständigkeiten der Staats- und Jugendanwaltschaft sowie die Befugnis von Verwaltungsstellen und Gemeindebehörden, Bussen auszusprechen.
-
-<sup>2</sup> Der Regierungsrat hat die Aufsicht über die Strafverfolgung, wobei konkrete Weisungen zu einzelnen Verfahren ausgeschlossen sind.
+<sup>2a</sup> Die Strafverfolgungsbehörden sind in der Rechtsanwendung unabhängig und alleine dem Recht verpflichtet. \*
 
 # 6. Gemeinden, Zweckverbände und Korporationen
 
@@ -1405,6 +1415,37 @@ SBE III/5 372
 | 07.05.2017 | 01.01.2018 | Art. 76 Abs. 2 | geändert | SBE 2017 25 |
 | 07.05.2017 | 01.01.2018 | Art. 92 Abs. 1, c. | aufgehoben | SBE 2017 25 |
 | 05.05.2019 | 01.01.2020 | Art. 52 Abs. 1 | geändert | SBE 2019 19 |
+| 05.09.2021 | 01.07.2022 | Art. 68 Abs. 1, b. | geändert | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 74 Abs. 1a | eingefügt | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 106 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 107a | eingefügt | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 108 Abs. 1 | geändert | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 108 Abs. 1, a. | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 108 Abs. 1, b. | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 108 Abs. 1, c. | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 108 Abs. 2 | geändert | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 108 Abs. 3 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 110 Abs. 2 | geändert | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 110 Abs. 3 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 110 Abs. 3a | eingefügt | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 111 Abs. 1 | geändert | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 111 Abs. 1a | eingefügt | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 111 Abs. 2 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 111 Abs. 2a | eingefügt | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 112 | Sachüberschrift geänd. | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 112 Abs. 2 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 112 Abs. 3 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 112 Abs. 4 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Titel 5.3.2. | geändert | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 113 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 114 | Sachüberschrift geänd. | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 114 Abs. 1 | geändert | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 114 Abs. 2 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 114 Abs. 2a | eingefügt | SBE 2022 09 |
+| 01.05.2022 | 01.07.2022 | Art. 62 Abs. 3 | aufgehoben | SBE 2022 29 |
+| 01.05.2022 | 01.07.2022 | Art. 90 Abs. 1, a. | geändert | SBE 2022 29 |
+| 01.05.2022 | 01.07.2022 | Titel 2.1. | geändert | SBE 2022 31 |
+| 01.05.2022 | 01.07.2022 | Art. 22a | eingefügt | SBE 2022 31 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1420,6 +1461,8 @@ SBE III/5 372
 | Art. 20 Abs. 2 | 07.05.2006 | 01.01.2011 | geändert | SBE X/2 111 |
 | Art. 20 Abs. 3 | 07.05.2006 | 01.01.2011 | aufgehoben | SBE X/2 111 |
 | Art. 20 Abs. 4 | 07.05.2006 | 01.01.2011 | geändert | SBE X/2 111 |
+| Titel 2.1. | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 31 |
+| Art. 22a | 01.05.2022 | 01.07.2022 | eingefügt | SBE 2022 31 |
 | Art. 26 Abs. 2 | 07.05.1995 | 01.01.1996 | geändert | SBE VI/1 58 |
 | Art. 29 | 07.05.1995 | 01.01.1996 | totalrevidiert | SBE VI/1 58 |
 | Art. 29 | 06.05.2012 | 01.01.2013 | Sachüberschrift geänd. | SBE XII/4 282 |
@@ -1458,14 +1501,17 @@ SBE III/5 372
 | Art. 59 Abs. 2 | 04.05.2008 | 01.01.2009 | geändert | SBE X/7 511 |
 | Art. 59 Abs. 2 | 07.05.2017 | 01.01.2018 | geändert | SBE 2017 25 |
 | Art. 62 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 37 |
+| Art. 62 Abs. 3 | 01.05.2022 | 01.07.2022 | aufgehoben | SBE 2022 29 |
 | Art. 62 Abs. 4 | 07.05.2017 | 01.01.2018 | geändert | SBE 2017 25 |
 | Art. 62 Abs. 5 | 07.05.2017 | 01.01.2018 | aufgehoben | SBE 2017 25 |
 | Art. 63 Abs. 4 | 07.05.2017 | 01.01.2018 | aufgehoben | SBE 2017 25 |
 | Art. 68 | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/6 385 |
 | Art. 68 Abs. 1, b. | 02.05.2004 | 05.10.2005 | geändert | SBE IX/2 109 |
+| Art. 68 Abs. 1, b. | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 09 |
 | Art. 69 | 05.05.2002 | 01.07.2002 | totalrevidiert | SBE VIII/4 201 |
 | Art. 74 | 02.05.2004 | 05.10.2005 | totalrevidiert | SBE IX/2 109 |
 | Art. 74 Abs. 1 | 06.05.2007 | 06.05.2007 | geändert | SBE X/4 236 |
+| Art. 74 Abs. 1a | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 09 |
 | Art. 75 Abs. 1 | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 235 |
 | Art. 75 Abs. 2 | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 235 |
 | Art. 75 Abs. 2 | 02.05.2004 | 05.10.2005 | geändert | SBE IX/2 109 |
@@ -1496,6 +1542,7 @@ SBE III/5 372
 | Art. 88 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 385 |
 | Art. 89 | 05.05.2002 | 01.07.2002 | totalrevidiert | SBE VIII/4 201 |
 | Art. 90 Abs. 1, a. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 37 |
+| Art. 90 Abs. 1, a. | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 29 |
 | Art. 90 Abs. 1, b. | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 201 |
 | Art. 91 Abs. 1, f. | 05.05.2002 | 01.07.2002 | geändert | SBE VIII/4 235 |
 | Art. 91 Abs. 1, k. | 03.05.2009 | 01.01.2010 | geändert | SBE XI/3 201 |
@@ -1514,23 +1561,48 @@ SBE III/5 372
 | Art. 104 | 02.05.2004 | 05.10.2005 | totalrevidiert | SBE IX/2 109 |
 | Art. 105 | 05.05.2002 | 01.07.2002 | totalrevidiert | SBE VIII/4 235 |
 | Titel 5.3 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 385 |
+| Art. 106 | 05.09.2021 | 01.07.2022 | aufgehoben | SBE 2022 09 |
 | Art. 107 | 02.05.2010 | 01.01.2011 | aufgehoben | SBE XI/6 408 |
 | Titel 5.3.1. | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 385 |
+| Art. 107a | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 09 |
 | Art. 108 Abs. 1 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 385 |
 | Art. 108 Abs. 1 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 408 |
+| Art. 108 Abs. 1 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 09 |
+| Art. 108 Abs. 1, a. | 05.09.2021 | 01.07.2022 | aufgehoben | SBE 2022 09 |
+| Art. 108 Abs. 1, b. | 05.09.2021 | 01.07.2022 | aufgehoben | SBE 2022 09 |
+| Art. 108 Abs. 1, c. | 05.09.2021 | 01.07.2022 | aufgehoben | SBE 2022 09 |
+| Art. 108 Abs. 2 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 09 |
 | Art. 108 Abs. 3 | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 385 |
+| Art. 108 Abs. 3 | 05.09.2021 | 01.07.2022 | aufgehoben | SBE 2022 09 |
 | Art. 109 | 02.05.2010 | 01.01.2011 | aufgehoben | SBE XI/6 408 |
 | Art. 110 | 04.05.2003 | 04.05.2003 | totalrevidiert | SBE VIII/8 415 |
 | Art. 110 | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/6 385 |
+| Art. 110 Abs. 2 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 09 |
+| Art. 110 Abs. 3 | 05.09.2021 | 01.07.2022 | aufgehoben | SBE 2022 09 |
+| Art. 110 Abs. 3a | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 09 |
 | Art. 111 | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/6 385 |
+| Art. 111 Abs. 1 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 09 |
+| Art. 111 Abs. 1a | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 09 |
+| Art. 111 Abs. 2 | 05.09.2021 | 01.07.2022 | aufgehoben | SBE 2022 09 |
+| Art. 111 Abs. 2a | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 09 |
 | Art. 112 | 04.05.2003 | 04.05.2003 | totalrevidiert | SBE VIII/8 415 |
 | Art. 112 | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/6 385 |
 | Art. 112 | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/6 408 |
+| Art. 112 | 05.09.2021 | 01.07.2022 | Sachüberschrift geänd. | SBE 2022 09 |
+| Art. 112 Abs. 2 | 05.09.2021 | 01.07.2022 | aufgehoben | SBE 2022 09 |
+| Art. 112 Abs. 3 | 05.09.2021 | 01.07.2022 | aufgehoben | SBE 2022 09 |
+| Art. 112 Abs. 4 | 05.09.2021 | 01.07.2022 | aufgehoben | SBE 2022 09 |
 | Titel 5.3.2. | 02.05.2010 | 01.01.2011 | eingefügt | SBE XI/6 385 |
+| Titel 5.3.2. | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 09 |
 | Art. 113 | 04.05.2008 | 01.01.2009 | totalrevidiert | SBE X/7 511 |
 | Art. 113 | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/6 385 |
+| Art. 113 | 05.09.2021 | 01.07.2022 | aufgehoben | SBE 2022 09 |
 | Art. 114 | 05.05.2002 | 01.07.2002 | totalrevidiert | SBE VIII/4 235 |
 | Art. 114 | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/6 385 |
+| Art. 114 | 05.09.2021 | 01.07.2022 | Sachüberschrift geänd. | SBE 2022 09 |
+| Art. 114 Abs. 1 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 09 |
+| Art. 114 Abs. 2 | 05.09.2021 | 01.07.2022 | aufgehoben | SBE 2022 09 |
+| Art. 114 Abs. 2a | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 09 |
 | Art. 116 Abs. 2 | 02.05.2010 | 02.05.2010 | geändert | SBE XI/5 323 |
 | Art. 117 Abs. 3 | 07.05.2006 | 01.01.2011 | aufgehoben | SBE X/2 111 |
 | Art. 117 Abs. 3 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 293 |
