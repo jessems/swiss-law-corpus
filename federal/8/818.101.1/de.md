@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Verordnung vom 29. April 2015 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV)"
 short: "EpV"
 lang: "de"
-version: "2022-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220611/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220611-de-xml-3.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20220701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Bekämpfung übertragbarer Krankheiten<br>des Menschen
 
 (Epidemienverordnung, EpV)
 
-vom 29. April 2015 (Stand am 11. Juni 2022)
+vom 29. April 2015 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -1332,7 +1332,7 @@ Anhang
 [^30]: SR 0.818.61
 [^31]: SR 811.11
 [^32]: SR 510.911
-[^33]: Eingefügt durch Ziff. III der V vom 18. Nov. 2020 (AS 2020 4733). Aufgehoben durch Art. 6 der V vom 30. März 2022 über die Einstellung des Proximity-Tracing-Systems für das Coronavirus Sars-CoV-2 und des Systems zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen, mit Wirkung seit 1. April 2022 (AS 2022 207).
+[^33]: Eingefügt durch Ziff. III der V vom 18. Nov. 2020, in Kraft bis zum 30. Juni 2022 (AS 2020 4733). Aufgehoben durch Art. 6 der V vom 30. März 2022 über die Einstellung des Proximity-Tracing-Systems für das Coronavirus Sars-CoV-2 und des Systems zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen, mit Wirkung seit 1. April 2022 (AS 2022 207).
 [^34]: SR 235.11
 [^35]: SR 0.818.103
 [^36]: [AS 2002 3902]
