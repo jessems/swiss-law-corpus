@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/554"
 title: "Bundesgesetz vom 18. Dezember 1998 über die medizinisch unterstützte Fortpflanzung (Fortpflanzungsmedizingesetz, FMedG)"
 short: "FMedG"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20170901/de/xml/fedlex-data-admin-ch-eli-cc-2000-554-20170901-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2000-554-20220701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die medizinisch unterstützte Fortpflanzung
 
 (Fortpflanzungsmedizingesetz, FMedG)
 
-vom 18. Dezember 1998 (Stand am 1. September 2017)
+vom 18. Dezember 1998 (Stand am 1. Juli 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -283,19 +283,19 @@ Imprägnierte Eizellen und Embryonen *in vitro* dürfen nur konserviert werden, 
 
 <sup>2</sup> Die Konservierungsdauer ist auf fünf Jahre begrenzt. Sie wird auf Antrag des betroffenen Paares um maximal fünf Jahre verlängert.[^35]
 
-<sup>3</sup> Jeder der beiden Partner kann die Einwilligung jederzeit schriftlich widerrufen.
+<sup>3</sup> Jeder Teil des betroffenen Paares kann die Einwilligung jederzeit schriftlich widerrufen.[^36]
 
-<sup>4</sup> Bei Widerruf der Einwilligung und bei Ablauf der Konservierungsfrist sind die imprägnierten Eizellen und die Embryonen *in vitro* sofort zu vernichten. Vorbehalten bleiben die Bestimmungen des Stammzellenforschungsgesetzes vom 19. Dezember 2003[^36].[^37]
+<sup>4</sup> Bei Widerruf der Einwilligung und bei Ablauf der Konservierungsfrist sind die imprägnierten Eizellen und die Embryonen *in vitro* sofort zu vernichten. Vorbehalten bleiben die Bestimmungen des Stammzellenforschungsgesetzes vom 19. Dezember 2003[^37].[^38]
 
-<sup>5</sup> …[^38]
+<sup>5</sup> …[^39]
 
 ###### Art. 17 Entwicklung von Embryonen
 
-<sup>1</sup> Ausserhalb des Körpers der Frau dürfen innerhalb eines Behandlungszyklus höchstens so viele menschliche Eizellen zu Embryonen entwickelt werden, als für die medizinisch unterstützte Fortpflanzung oder für die Untersuchung des Erbgutes der Embryonen notwendig sind; es dürfen jedoch höchstens zwölf sein.[^39]
+<sup>1</sup> Ausserhalb des Körpers der Frau dürfen innerhalb eines Behandlungszyklus höchstens so viele menschliche Eizellen zu Embryonen entwickelt werden, als für die medizinisch unterstützte Fortpflanzung oder für die Untersuchung des Erbgutes der Embryonen notwendig sind; es dürfen jedoch höchstens zwölf sein.[^40]
 
 <sup>2</sup> Der Embryo darf ausserhalb des Körpers der Frau nur so weit entwickelt werden, als für die Einnistung in der Gebärmutter unerlässlich ist.
 
-<sup>3</sup> …[^40]
+<sup>3</sup> …[^41]
 
 ## 4. Abschnitt: Samenspende
 
@@ -327,13 +327,13 @@ Die Samenspende als solche ist unentgeltlich.
 
 <sup>2</sup> Die Samenzellen eines Spenders dürfen für die Erzeugung von höchstens acht Kindern verwendet werden.
 
-<sup>3</sup> Bei der Anwendung eines Fortpflanzungsverfahrens darf zwischen den Personen, von denen die Keimzellen stammen, kein Ehehindernis nach Artikel 95 ZGB[^41] bestehen.
+<sup>3</sup> Bei der Anwendung eines Fortpflanzungsverfahrens darf zwischen den Personen, von denen die Keimzellen stammen, kein Ehehindernis nach Artikel 95 ZGB[^42] bestehen.
 
 <sup>4</sup> Bei der Auswahl gespendeter Samenzellen dürfen nur die Blutgruppe und die Ähnlichkeit der äusseren Erscheinung des Spenders mit dem Mann, zu dem ein Kindesverhältnis begründet werden soll, berücksichtigt werden.
 
 ###### Art. 23 Kindesverhältnis
 
-<sup>1</sup> Das Kind, das nach den Bestimmungen dieses Gesetzes durch eine Samenspende gezeugt worden ist, kann das Kindesverhältnis zum Ehemann der Mutter nicht anfechten. Für die Anfechtungsklage des Ehemannes ist das ZGB[^42] anwendbar.
+<sup>1</sup> Ist das Kind nach den Bestimmungen dieses Gesetzes durch eine Samenspende gezeugt worden, so kann weder das Kind, noch die Ehefrau oder der Ehemann der Mutter das Kindesverhältnis zur Ehefrau oder zum Ehemann der Mutter anfechten.[^43]
 
 <sup>2</sup> Ist ein Kind durch eine Samenspende gezeugt worden, so ist die Vaterschaftsklage gegen den Samenspender (Art. 261 ff. ZGB) ausgeschlossen; die Klage ist jedoch zulässig, wenn die Samenspende wissentlich bei einer Person erfolgt, die keine Bewilligung für die Fortpflanzungsverfahren oder für die Konservierung und Vermittlung gespendeter Samenzellen hat.
 
@@ -352,7 +352,7 @@ Die Samenspende als solche ist unentgeltlich.
 
 <sup>3</sup>
 
-Über die Frau, für welche die gespendeten Samenzellen verwendet werden, und ihren Ehemann sind folgende Daten festzuhalten:
+Über die Frau, für welche die gespendeten Samenzellen verwendet werden, und ihren Ehemann oder ihre Ehefrau sind folgende Daten festzuhalten:[^44]
 
 - a. Name und Vorname, Geburtstag und Geburtsort, Wohnort, Heimatort oder Nationalität;
 - b. Datum der Verwendung der Samenzellen.
@@ -379,7 +379,7 @@ Das Amt bewahrt die Daten während 80 Jahren auf.
 
 <sup>4</sup> Der Bundesrat kann die Behandlung von Auskunftsgesuchen einer eidgenössischen Fachkommission übertragen.
 
-<sup>5</sup> …[^43]
+<sup>5</sup> …[^45]
 
 # 3. Kapitel: Nationale Ethikkommission
 
@@ -402,7 +402,7 @@ Sie hat insbesondere die Aufgabe:
 
 # 4. Kapitel: Strafbestimmungen
 
-###### Art. 29[^44] Missbräuchliche Gewinnung von Embryonen
+###### Art. 29[^46] Missbräuchliche Gewinnung von Embryonen
 
 <sup>1</sup> Wer durch Imprägnation einen Embryo in der Absicht erzeugt, diesen zu einem anderen Zweck als der Herbeiführung einer Schwangerschaft zu verwenden oder verwenden zu lassen, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -410,17 +410,17 @@ Sie hat insbesondere die Aufgabe:
 
 ###### Art. 30 Entwicklung von Embryonen ausserhalb des Körpers der Frau
 
-<sup>1</sup> Wer einen Embryo ausserhalb des Körpers der Frau über den Zeitpunkt hinaus sich entwickeln lässt, in dem die Einnistung in die Gebärmutter noch möglich ist, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^45]
+<sup>1</sup> Wer einen Embryo ausserhalb des Körpers der Frau über den Zeitpunkt hinaus sich entwickeln lässt, in dem die Einnistung in die Gebärmutter noch möglich ist, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^47]
 
 <sup>2</sup> Ebenso wird bestraft, wer einen menschlichen Embryo auf ein Tier überträgt.
 
 ###### Art. 31 Leihmutterschaft
 
-<sup>1</sup> Wer bei einer Leihmutter ein Fortpflanzungsverfahren anwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^46]
+<sup>1</sup> Wer bei einer Leihmutter ein Fortpflanzungsverfahren anwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^48]
 
 <sup>2</sup> Ebenso wird bestraft, wer Leihmutterschaften vermittelt.
 
-###### Art. 32[^47] Missbrauch von Keimgut
+###### Art. 32[^49] Missbrauch von Keimgut
 
 <sup>1</sup> Wer eine Imprägnation oder eine Weiterentwicklung zum Embryo mit Keimgut bewirkt, das einem Embryo oder einem Fötus entnommen wurde, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -428,11 +428,11 @@ Sie hat insbesondere die Aufgabe:
 
 <sup>3</sup> Handelt die Täterin oder der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu drei Jahre oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.
 
-###### Art. 33[^48] Untersuchung des Erbguts und Auswahl von Keimzellen und Embryonen in vitro
+###### Art. 33[^50] Untersuchung des Erbguts und Auswahl von Keimzellen und Embryonen in vitro
 
 Wer bei Fortpflanzungsverfahren das Erbgut von Keimzellen oder Embryonen *in vitro* untersucht und sie nach ihrem Geschlecht oder nach anderen Eigenschaften auswählt, ohne dass damit die Unfruchtbarkeit überwunden oder die Übertragung der Veranlagung für eine schwere Krankheit auf die Nachkommen verhindert werden soll, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-###### Art. 34[^49] Handeln ohne Einwilligung oder Bewilligung
+###### Art. 34[^51] Handeln ohne Einwilligung oder Bewilligung
 
 <sup>1</sup> Wer ein Fortpflanzungsverfahren ohne Einwilligung der Person, von der die Keimzellen stammen, oder des betroffenen Paares anwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -440,7 +440,7 @@ Wer bei Fortpflanzungsverfahren das Erbgut von Keimzellen oder Embryonen *in vit
 
 ###### Art. 35 Eingriffe in die Keimbahn
 
-<sup>1</sup> Wer in das Erbgut einer Keimbahnzelle oder einer embryonalen Zelle verändernd eingreift, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^50]
+<sup>1</sup> Wer in das Erbgut einer Keimbahnzelle oder einer embryonalen Zelle verändernd eingreift, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^52]
 
 <sup>2</sup> Ebenso wird bestraft, wer eine in ihrem Erbgut künstlich veränderte Keimzelle zur Imprägnation oder eine in gleicher Weise veränderte imprägnierte Eizelle zur Weiterentwicklung zum Embryo verwendet.
 
@@ -448,20 +448,20 @@ Wer bei Fortpflanzungsverfahren das Erbgut von Keimzellen oder Embryonen *in vit
 
 ###### Art. 36 Klonen, Chimären- und Hybridbildung
 
-<sup>1</sup> Wer einen Klon, eine Chimäre oder eine Hybride bildet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^51]
+<sup>1</sup> Wer einen Klon, eine Chimäre oder eine Hybride bildet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^53]
 
 <sup>2</sup> Ebenso wird bestraft, wer eine Chimäre oder eine Hybride auf eine Frau oder auf ein Tier überträgt.
 
 ###### Art. 37 Übertretungen
 
-Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:[^52]
+Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:[^54]
 
 - a. entgegen Artikel 3 Absätze 2 Buchstabe a und 3 bei einer Frau ein Fortpflanzungsverfahren anwendet;
-- b.[^53] Keimzellen verwendet, die von einer verstorbenen Person stammen, ausser es handelt sich dabei um Samenzellen eines verstorbenen Samenspenders;
-- b<sup>bis</sup>.[^54] imprägnierte Eizellen oder Embryonen *in vitro* verwendet, die von einem Paar stammen, von dem ein Teil verstorben ist;
+- b.[^55] Keimzellen verwendet, die von einer verstorbenen Person stammen, ausser es handelt sich dabei um Samenzellen eines verstorbenen Samenspenders;
+- b<sup>bis</sup>.[^56] imprägnierte Eizellen oder Embryonen *in vitro* verwendet, die von einem Paar stammen, von dem ein Teil verstorben ist;
 - c. gespendete Eizellen verwendet, mit gespendeten Eizellen und gespendeten Samenzellen einen Embryo entwickelt oder einen gespendeten Embryo auf eine Frau überträgt;
 - d. Fortpflanzungsverfahren ohne erlaubte Indikation anwendet;
-- e.[^55] …
+- e.[^57] …
 - f. entgegen den Artikeln 15, 16 und 42 Keimgut konserviert;
 - g. entgegen Artikel 17 Absatz 1 Embryonen entwickelt;
 - h. als Spender Samenzellen mehreren Inhaberinnen oder Inhabern einer Bewilligung nach Artikel 8 Absatz 1 zur Verfügung stellt;
@@ -478,7 +478,7 @@ Die Verfolgung und die Beurteilung der Straftaten nach diesem Gesetz obliegen de
 
 ###### Art. 39
 
-…[^56]
+…[^58]
 
 ## 2. Abschnitt: Übergangsbestimmungen
 
@@ -498,13 +498,13 @@ Die Verfolgung und die Beurteilung der Straftaten nach diesem Gesetz obliegen de
 
 <sup>1</sup> Wer beim Inkrafttreten dieses Gesetzes Embryonen aufbewahrt, muss dies innerhalb von drei Monaten der Bewilligungsbehörde melden. Artikel 11 ist anwendbar.
 
-<sup>2</sup> …[^57]
+<sup>2</sup> …[^59]
 
 ###### Art. 43 Kindesverhältnis
 
 Artikel 23 gilt auch für Kinder, die vor dem Inkrafttreten dieses Gesetzes im Rahmen eines Fortpflanzungsverfahrens durch eine Samenspende gezeugt worden sind.
 
-###### Art. 43a[^58] Übergangsbestimmung zur Änderung vom 12. Dezember 2014
+###### Art. 43a[^60] Übergangsbestimmung zur Änderung vom 12. Dezember 2014
 
 Die Berichterstattung und die Unterbreitung von Vorschlägen nach Artikel 14*a* Absatz 4 erfolgt erstmals spätestens fünf Jahre nach Inkrafttreten der Änderung vom 12. Dezember 2014.
 
@@ -516,7 +516,7 @@ Die Berichterstattung und die Unterbreitung von Vorschlägen nach Artikel 14*a* 
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2001[^59]
+Datum des Inkrafttretens: 1. Januar 2001[^61]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
@@ -553,16 +553,16 @@ Datum des Inkrafttretens: 1. Januar 2001[^59]
 [^33]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^34]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^35]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^36]: SR 810.31
-[^37]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^38]: Aufgehoben durch Ziff. I des BG vom 12. Dez. 2014, mit Wirkung seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^39]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^40]: Aufgehoben durch Ziff. I des BG vom 12. Dez. 2014, mit Wirkung seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^41]: SR 210
+[^36]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^37]: SR 810.31
+[^38]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^39]: Aufgehoben durch Ziff. I des BG vom 12. Dez. 2014, mit Wirkung seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^40]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^41]: Aufgehoben durch Ziff. I des BG vom 12. Dez. 2014, mit Wirkung seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^42]: SR 210
-[^43]: Aufgehoben durch Anhang Ziff. 87 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^44]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^45]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^43]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^44]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^45]: Aufgehoben durch Anhang Ziff. 87 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^46]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^47]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^48]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
@@ -571,9 +571,11 @@ Datum des Inkrafttretens: 1. Januar 2001[^59]
 [^51]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^52]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^53]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^54]: Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^55]: Aufgehoben durch Ziff. I des BG vom 12. Dez. 2014, mit Wirkung seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^56]: Die Änderung kann unter AS 2000 3055 konsultiert werden.
-[^57]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft bis zum 31. Dez. 2008 (AS 2003 3681; BBl 2003 1163).
-[^58]: Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^59]: BRB vom 4. Dez. 2000
+[^54]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^55]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^56]: Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^57]: Aufgehoben durch Ziff. I des BG vom 12. Dez. 2014, mit Wirkung seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^58]: Die Änderung kann unter AS 2000 3055 konsultiert werden.
+[^59]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft bis zum 31. Dez. 2008 (AS 2003 3681; BBl 2003 1163).
+[^60]: Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^61]: BRB vom 4. Dez. 2000
