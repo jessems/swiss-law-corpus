@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "464.16"
 title: "Verordnung über die Subventionierung von Schwimmbädern"
 lang: "fr"
-version: "2015-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/464.16/versions/5230/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/464.16/versions/7516/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6578"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur le subventionnement de piscines
 
 (OPiscines)
 
-du 25.08.2015 (version entrée en vigueur le 01.10.2015)
+du 25.08.2015 (version entrée en vigueur le 01.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -121,7 +121,7 @@ Arrête:
 
 ###### Art. 9 Analyse du dossier
 
-<sup>1</sup> La Direction de l'instruction publique, de la culture et du sport est compétente pour l'analyse du dossier.
+<sup>1</sup> La Direction de la sécurité, de la justice et du sport est compétente pour l'analyse du dossier.
 
 ###### Art. 10 Versement de la subvention
 
@@ -142,9 +142,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 25.08.2015 | Acte | acte de base | 01.10.2015 | 2015_078 |
+| 04.07.2022 | Art. 9 al. 1 | modifié | 01.07.2022 | 2022_087 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 25.08.2015 | 01.10.2015 | 2015_078 |
+| Art. 9 al. 1 | modifié | 04.07.2022 | 01.07.2022 | 2022_087 |
