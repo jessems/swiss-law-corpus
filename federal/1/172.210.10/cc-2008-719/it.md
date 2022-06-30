@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Ordinanza del 29 ottobre 2008 sull'organizzazione della Cancelleria federale (OrgCaF)"
 short: "OrgCaF"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2008-719-20210101-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2008-719-20220701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’organizzazione della Cancelleria federale
 
 (OrgCaF)
 
-del 29 ottobre 2008 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 29 ottobre 2008 (Stato 1° luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -64,7 +64,9 @@ Oltre ai principi generali dell’attività amministrativa e della direzione del
 
 <sup>1</sup> La Cancelleria federale si impegna a favore del plurilinguismo nell’Amministrazione federale e si adopera per la parità delle lingue ufficiali.
 
-<sup>2</sup> Nelle lingue ufficiali, la Cancelleria federale assicura la qualità dei testi destinati alla pubblicazione e di altri testi importanti.
+<sup>2</sup> La Cancelleria federale assicura la qualità dei testi di cui all’articolo 10 capoverso 3 dell’ordinanza del 14 novembre 2012<sup>[^7]</sup> sui servizi linguistici.[^8]
+
+<sup>3</sup> La Cancelleria federale mette a disposizione gli strumenti necessari per garantire la qualità redazionale e formale dei testi della Confederazione (art. 2 cpv. 2 dell’ordinanza del 4 giugno 2010<sup>[^9]</sup> sulle lingue).[^10]
 
 ###### Art. 4 Supporto legislativo e settori giuridici
 
@@ -86,9 +88,9 @@ La Cancelleria federale prepara ed esegue le leggi e le ordinanze nei seguenti s
 
 <sup>3</sup> All’interno dell’Amministrazione federale, la Cancelleria federale è competente per le questioni relative al diritto parlamentare. In questo ambito prepara in particolare i pareri del Consiglio federale.
 
-###### Art. 4a[^7] Trasformazione digitale e governance delle tecnologie dell’informazione e della comunicazione
+###### Art. 4a[^11] Trasformazione digitale e governance delle tecnologie dell’informazione e della comunicazione
 
-La Cancelleria federale svolge i compiti che le sono assegnati dall’ordinanza del 25 novembre 2020[^8] sulla trasformazione digitale e l’informatica.
+La Cancelleria federale svolge i compiti che le sono assegnati dall’ordinanza del 25 novembre 2020[^12] sulla trasformazione digitale e l’informatica.
 
 ###### Art. 5 Pubblicazione di elenchi e dati personali
 
@@ -105,13 +107,13 @@ La Cancelleria federale pubblica l’Annuario federale. Questo contiene:
 
 <sup>3</sup> La Cancelleria federale può pubblicare organigrammi e altri elenchi o delegarne la pubblicazione ad altre unità amministrative.
 
-<sup>4</sup> ...[^9]
+<sup>4</sup> ...[^13]
 
 <sup>5</sup> La Cancelleria federale permette a persone esterne all’Amministrazione l’accesso in linea ai dati personali degli impiegati dell’Amministrazione federale che fungono da interlocutori per i terzi, nella misura in cui la loro funzione lo esiga.
 
 <sup>6</sup> Su proposta dell’interessato, la Cancelleria federale può rendere accessibili in linea altri dati personali legati direttamente alla funzione. L’interessato deve essere reso attento ai rischi della procedura in linea. L’interessato può revocare in ogni momento il proprio consenso alla pubblicazione estesa dei propri dati.
 
-###### Art. 5a[^10] Banca dati EXE-BRC
+###### Art. 5a[^14] Banca dati EXE-BRC
 
 <sup>1</sup> A fini di gestione, controllo e coordinamento degli affari del Consiglio federale, la Cancelleria federale gestisce la banca dati EXE-BRC.
 
@@ -129,19 +131,19 @@ Su proposta della Cancelleria federale, la Conferenza dei segretari generali sta
 - a. in ciascun dipartimento e nella Cancelleria federale;
 - b. nella Delegazione delle finanze e nella Delegazione delle Commissioni della gestione delle Camere federali;
 - c. presso l’Incaricato federale della protezione dei dati e della trasparenza;
-- d. nel Controllo federale delle finanze.[^11]
+- d. nel Controllo federale delle finanze.[^15]
 
-<sup>4</sup> La Cancelleria federale accorda i diritti d’accesso alle persone che ne necessitano per svolgere i loro compiti e secondo l’estensione necessaria.[^12]
+<sup>4</sup> La Cancelleria federale accorda i diritti d’accesso alle persone che ne necessitano per svolgere i loro compiti e secondo l’estensione necessaria.[^16]
 
-###### Art. 6[^13] Pubblicazione di studi, valutazioni e rapporti esterni
+###### Art. 6[^17] Pubblicazione di studi, valutazioni e rapporti esterni
 
-<sup>1</sup> La Cancelleria federale offre in Internet una piattaforma sulla quale è possibile pubblicare studi, valutazioni e rapporti realizzati al di fuori dell’Amministrazione[^14].
+<sup>1</sup> La Cancelleria federale offre in Internet una piattaforma sulla quale è possibile pubblicare studi, valutazioni e rapporti realizzati al di fuori dell’Amministrazione[^18].
 
 <sup>2</sup> Con la pubblicazione sono fornite indicazioni relative in particolare al servizio mandante, al mandatario, alle spese e al bilancio gravato.
 
 <sup>3</sup> La pubblicazione avviene in modo decentralizzato per il tramite dei dipartimenti e degli uffici federali.
 
-###### Art. 6a[^15] Portale elettronico delle autorità
+###### Art. 6a[^19] Portale elettronico delle autorità
 
 La Cancelleria federale può rendere accessibile al pubblico per via elettronica l’offerta di informazioni e le prestazioni delle autorità della Confederazione, dei Cantoni e dei Comuni, nonché di altre organizzazioni che adempiono compiti statali. La collaborazione tra Confederazione e Cantoni e la partecipazione finanziaria dei Cantoni sono disciplinate da convenzioni di diritto pubblico.
 
@@ -153,7 +155,7 @@ La Cancelleria federale può rendere accessibile al pubblico per via elettronica
 
 <sup>3</sup> Essa gestisce il Centro media di Palazzo federale.
 
-<sup>4</sup> ...[^16]
+<sup>4</sup> ...[^20]
 
 <sup>5</sup> La Cancelleria federale rappresenta gli interessi dei dipartimenti in seno alla Biblioteca del Parlamento.
 
@@ -162,13 +164,13 @@ La Cancelleria federale può rendere accessibile al pubblico per via elettronica
 Nell’ambito delle legalizzazioni la Cancelleria federale è competente per le operazioni seguenti:
 
 - a. autenticazione della firma apposta in calce a un documento da unità amministrative dell’Amministrazione federale, comprese le ambasciate e i consolati svizzeri, dalle missioni diplomatiche e dai consolati esteri in Svizzera, dalle cancellerie di Stato cantonali e da organizzazioni che adempiono compiti di diritto pubblico nell’interesse dell’intero Paese;
-- b. apposizione della postilla conformemente all’articolo 2 della Convenzione internazionale dell’Aia del 5 ottobre 1961[^17] che sopprime la legalizzazione degli atti pubblici esteri e al decreto federale del 27 aprile 1972[^18] che approva detta Convenzione.
+- b. apposizione della postilla conformemente all’articolo 2 della Convenzione internazionale dell’Aia del 5 ottobre 1961[^21] che sopprime la legalizzazione degli atti pubblici esteri e al decreto federale del 27 aprile 1972[^22] che approva detta Convenzione.
 
 ###### Art. 9 Situazioni particolari o straordinarie
 
 <sup>1</sup> La Cancelleria federale assicura la formazione dell’Amministrazione federale in materia di gestione delle crisi.
 
-<sup>1bis</sup> In situazioni particolari o straordinarie che concernono più di un dipartimento la Cancelleria federale consiglia e assiste i dipartimenti sotto il profilo logistico e metodologico.[^19]
+<sup>1bis</sup> In situazioni particolari o straordinarie che concernono più di un dipartimento la Cancelleria federale consiglia e assiste i dipartimenti sotto il profilo logistico e metodologico.[^23]
 
 <sup>2</sup> Alla Cancelleria federale compete l’organizzazione dell’allarme dei membri del Consiglio federale e del cancelliere della Confederazione in caso di evento grave.
 
@@ -186,7 +188,7 @@ Nell’ambito delle legalizzazioni la Cancelleria federale è competente per le 
 
 ###### Art. 11 Diritto previgente: abrogazione
 
-L’ordinanza del 5 maggio 1999[^20] sull’organizzazione della Cancelleria federale è abrogata.
+L’ordinanza del 5 maggio 1999[^24] sull’organizzazione della Cancelleria federale è abrogata.
 
 ###### Art. 12 Modifica del diritto vigente
 
@@ -202,7 +204,7 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^21]
+...[^25]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
@@ -210,18 +212,22 @@ Allegato
 [^4]: RS 101
 [^5]: Nuovo testo giusta l’art.17 dell’O del 14 nov. 2012 sui servizi linguistici, in vigore dal 1° gen. 2013 (RU 2012 6457).
 [^6]: RS 172.081
-[^7]: Introdotto dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
-[^8]: RS 172.010.58
-[^9]: Abrogato dall’art.13 dell’O del 6 dic. 2013 sui servizi di elenchi della Confederazione gestiti dall’UFIT, con effetto dal 1° gen. 2014 (RU 2013 4553).
-[^10]: Introdotto dal n. I dell’O del 17 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2311).
-[^11]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5765).
-[^12]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5765).
-[^13]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5765).
-[^14]: Consultabile all’indirizzo: www.admin.ch > Documentazione > Studi, rapporti e valutazioni dell’Amministrazione federale.
-[^15]: Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6177).
-[^16]: Abrogato dal n. I dell’O dell’11 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 5765).
-[^17]: RS 0.172.030.4
-[^18]: RU 1973 348
-[^19]: Introdotto dall’all. n. 2 dell’O del 29 nov. 2013 sull’organizzazione del Consiglio federale, in vigore dal 1° gen. 2014 (RU 2013 4561).
-[^20]: [RU 1999 1757, 2002 2827 n. III, 2004 4521, 2007 349 4477]
-[^21]: Le mod. possono essere consultate alla RU 2008 5153.
+[^7]: RS 172.081
+[^8]: Nuovo testo giusta l’all. n. 2 dell’O del 10 nov. 2021, in vigore dal 1° lug. 2022 (RU 2021 692).
+[^9]: RS 441.11
+[^10]: Introdotto dall’all. n. 2 dell’O del 10 nov. 2021, in vigore dal 1° lug. 2022 (RU 2021 692).
+[^11]: Introdotto dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
+[^12]: RS 172.010.58
+[^13]: Abrogato dall’art.13 dell’O del 6 dic. 2013 sui servizi di elenchi della Confederazione gestiti dall’UFIT, con effetto dal 1° gen. 2014 (RU 2013 4553).
+[^14]: Introdotto dal n. I dell’O del 17 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2311).
+[^15]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5765).
+[^16]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5765).
+[^17]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5765).
+[^18]: Consultabile all’indirizzo: www.admin.ch > Documentazione > Studi, rapporti e valutazioni dell’Amministrazione federale.
+[^19]: Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6177).
+[^20]: Abrogato dal n. I dell’O dell’11 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 5765).
+[^21]: RS 0.172.030.4
+[^22]: RU 1973 348
+[^23]: Introdotto dall’all. n. 2 dell’O del 29 nov. 2013 sull’organizzazione del Consiglio federale, in vigore dal 1° gen. 2014 (RU 2013 4561).
+[^24]: [RU 1999 1757; 2002 2827 n. III; 2004 4521; 2007 349, 4477]
+[^25]: Le mod. possono essere consultate alla RU 2008 5153.
