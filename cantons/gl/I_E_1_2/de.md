@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I E/1/2"
 title: "Verordnung zum kantonalen Gleichstellungsgesetz"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20E/1/2/versions/1667/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20E/1/2/versions/2336/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6945"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ I E/1/2
 
 Verordnung zum kantonalen Gleichstellungsgesetz
 
-Vom 26.06.1996 (Stand 01.09.2014)
+Vom 26.06.1996 (Stand 01.07.2022)
 
 Der Landrat,
 
@@ -59,7 +59,7 @@ verordnet:
 
 ###### Art. 5 Vorläufige Befristung der Tätigkeit
 
-<sup>1</sup> Die Tätigkeit der Gleichstellungskommission wird bis auf das Ende der Amtsdauer 2018–2022 befristet. \*
+<sup>1</sup> Die Tätigkeit der Gleichstellungskommission wird bis auf das Ende des Amtsjahres 2023/2024 befristet. \*
 
 <sup>2</sup> Als Grundlage für den Entscheid über den Fortbestand der Gleichstellungskommission erstattet diese einen Bericht über ihre Tätigkeiten und Erfahrungen sowie über die Entwicklung der tatsächlichen Gleichstellung von Frau und Mann. Sie unterbreitet gegebenenfalls Vorschläge zur Änderung der sie betreffenden Vorschriften.
 
@@ -95,6 +95,7 @@ SBE VI/3 290
 | 25.06.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 47 |
 | 25.06.2014 | 01.09.2014 | Art. 4 Abs. 2 | aufgehoben | SBE 2014 47 |
 | 25.06.2014 | 01.09.2014 | Art. 7 Abs. 1 | geändert | SBE 2014 47 |
+| 31.08.2022 | 01.07.2022 | Art. 5 Abs. 1 | geändert | SBE 2022 40 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -107,6 +108,7 @@ SBE VI/3 290
 | Art. 4 Abs. 2 | 25.06.2014 | 01.09.2014 | aufgehoben | SBE 2014 47 |
 | Art. 5 Abs. 1 | 28.09.2005 | 28.09.2005 | geändert | SBE IX/5 257 |
 | Art. 5 Abs. 1 | 25.06.2014 | 25.06.2014 | geändert | SBE 2014 46 |
+| Art. 5 Abs. 1 | 31.08.2022 | 01.07.2022 | geändert | SBE 2022 40 |
 | Art. 7 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | SBE 2014 47 |
 
 [^1]: GS I E/1/1
