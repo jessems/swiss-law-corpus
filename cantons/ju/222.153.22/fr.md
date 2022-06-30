@@ -1,467 +1,314 @@
 ---
 jurisdiction: "JU"
 number: "222.153.22"
-title: "Contrat-type de travail pour travailleurs de l'économie domestique"
+title: "Contrat-type de travail pour le personnel de l’économie domestique"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/47009/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219694/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8835"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-222.153.22
+Contrat-type de travail pour le personnel de l’économie domestique
 
-Contrat-type de travail
-pour travailleurs de l'économie domestique1)
-du 6 décembre 1978
+du 7 juin 2022
 
-L'Assemblée constituante de la République et Canton du Jura,
-vu l'article 359 du Code des obligations (CO)2),
-vu l'article 3 des dispositions finales et transitoires de la Constitution
-cantonale,
-vu l'article 12 de la loi du 9 novembre 1978 3) sur l'introduction du Code civil
-suisse,
+Le Gouvernement de la République et Canton du Jura,
+
+vu l’article 359 du Code des obligations (CO)[^1],
+
+vu l’article 12 de la loi d’introduction du Code civil suisse du 9 novembre 1978[^2],
+
 arrête :
 
-SECTION 1 : Champ d'application
-Champ
-d'application
-
-Article premier 1 Les dispositions du présent contrat-type de travail sont
-applicables à tous les rapports de travail existant dans le canton entre les
-travailleurs des deux sexes (appelés ci-après "travailleurs"), qui
-accomplissent exclusivement ou principalement des travaux ménagers
-dans un ménage privé ou dans un ménage collectif (par exemple : foyer,
-pension, établissement, hôpital), et leurs employeurs. Les volontariats sont
-en principe compris.
-2 Le contrat-type de travail n'est pas applicable :
-
-a) aux rapports de travail dans l'agriculture, qui sont régis par un contrattype de travail spécial ;
-b) aux apprentissages ménagers officiellement reconnus;
-c) aux travailleurs de l'économie domestique assujettis au droit public de
-la Confédération ou des cantons, ou à un contrat-type de travail
-spécial.
-3 Les rapports de travail entre les travailleurs de l'économie domestique à
-
-temps partiel et leurs employeurs sont régis par les dispositions de la
-section 3.
-
-1
-
-222.153.22
-
-SECTION 2 : Pour travailleurs de l'économie domestique à plein
-emploi
-Effet
-
-Art. 2 1 Sauf accord contraire pris entre les parties dans le cadre de la loi,
-les dispositions du présent contrat-type de travail s'appliquent directement
-aux rapports de travail qu'il régit (art. 360, al. 1, CO).
-2 Dans les cas suivants, les dérogations au détriment du travailleur – en
-
-tant que la loi les admet – doivent avoir été convenues par écrit pour être
-valables (art. 360, al. 2, CO) :
- art. 4 : Durée du travail et du repos;
- art. 5, al. 1 : Jour de repos hebdomadaire et demi-jour de congé;
- art. 8, al. 4 : Participation de l'employeur à l'assurance-maladie.
-Obligations
-générales
-réciproques
-
-Art. 3 1 L'employeur doit respecter la personnalité du travailleur et
-manifester les égards voulus pour sa santé. Il veille particulièrement au
-bien-être des jeunes travailleurs. Il est tenu de prendre les mesures
-voulues de protection contre les accidents (art. 328 CO).
-2 Le
-
-travailleur accomplit son travail avec soin. Il est tenu de respecter
-l'ordre intérieur et de garder loyalement le secret (art. 321a CO).
-3 Responsabilité du travailleur (art. 321e CO).
-
-Le travailleur répond du dommage qu'il cause à l'employeur
-intentionnellement ou par négligence. Il ne répond de dommages
-insignifiants qu'en cas de récidive. La mesure de diligence incombant au
-travailleur se détermine aussi par le contrat, compte tenu du risque
-professionnel, de l'introduction ou des connaissances techniques
-nécessaires pour accomplir le travail promis, ainsi que des aptitudes et
-qualités du travailleur que l'employeur connaissait ou aurait dû connaître.
-Durée du travail
-et des pauses
-
-Art. 4 1 La durée quotidienne du travail, y compris celle des repas, est de
-dix heures au plus. En règle générale, le travail doit prendre fin à 19 h 30.
-La durée hebdomadaire du travail ne doit normalement pas excéder 54
-heures.
-2 Les heures supplémentaires doivent être compensées avec l'assentiment
-
-du travailleur par un congé d'au moins la même durée ou être rémunérées
-par un supplément de 25 % du salaire en espèces, le mois étant compté à
-quatre semaines.
-
-2
-
-222.153.22
-
-Congés
-
-Art. 5 1 Un jour de congé doit être accordé au travailleur chaque semaine,
-en règle générale le dimanche, et, en plus, une demi-jour ouvrable, en
-règle générale un après-midi non suivi de travail le soir.
-2 Si les circonstances ne permettent pas d'accorder régulièrement congé
-
-au travailleur pendant tout le dimanche, il lui est accordé un jour ouvrable
-comme jour de congé hebdomadaire.
-3 Un demi-jour de congé supplémentaire doit être accordé au travailleur qui
-
-a dû être astreint au travail un jour férié légal ne tombant pas un dimanche.
-4
-
-Avec l'assentiment du travailleur et exceptionnellement, plusieurs
-journées de congé peuvent être groupées ou un jour de congé partagé en
-demi-jours.
-5 Compte tenu des intérêts de l'employeur, le temps libre usuel doit être
-
-accordé au travailleur pour l'accomplissement de ses devoirs religieux,
-pour la liquidation de ses affaires familiales et de ses affaires personnelles
-urgentes, telle que la recherche d'une nouvelle place.
-6
-
-L'employeur soutient le travailleur dans ses efforts en vue de la
-participation à des cours et autres mesures d'instruction.
-7
-
-Pour les jours et demi-jours de congé, le travailleur a droit à une
-indemnité de nourriture calculée au taux de l'AVS pour les repas qu'il n'a
-pas pris chez l'employeur.
-Vacances
-
-Art. 6 1 L'employeur accorde au travailleur pour chaque année de service
-trois semaines de vacances et quatre semaines au jeune travailleur jusqu'à
-l'âge de 19 ans révolus si les rapports de travail ont duré plus de trois
-mois. Quatre semaines de vacances sont accordées au travailleur âgé de
-50 ans révolus ou après dix ans de service chez le même employeur.
-2
-
-Le travailleur a droit à tout le salaire afférent aux vacances et à une
-indemnité équitable en compensation du salaire en nature.
-3
-
-L'employeur et le travailleur s'entendent suffisamment d'avance sur la
-date des vacances. Les vacances, dont deux semaines au moins doivent
-être prises ensemble, sont accordées entièrement ou en deux parties
-pendant l'année de service correspondante ou, au plus tard, l'année de
-service suivante.
-
-3
-
-222.153.22
-
-4
-
-Le temps pendant lequel le travailleur se trouve en voyage ou en
-vacances avec l'employeur ne compte pas comme vacances, sauf
-convention spéciale.
-5 Pour d'autres détails, les parties s'en référeront à la loi (art. 329a ss. CO).
-
-Salaire
-
-Art. 7 1 Est réputé salaire le montant convenu avant l'entrée en service
-ou, à défaut, le taux usuel sur la place et dans la profession. Il est payable
-à la fin du mois.
-2 L'entretien dans la maison, consistant en nourriture, logement et entretien
-
-du linge, est réputé rémunération supplémentaire (salaire en nature).
-3 En règle générale, le salaire du travailleur est composé du salaire en
-
-espèces et du salaire en nature. Si, contrairement à ce qui a été convenu,
-le salaire en nature n'est pas accordé entièrement, il est remplacé par une
-indemnité en espèces correspondante.
-4 La nourriture doit être saine et suffisante.
-5 Le travailleur a droit à une chambre particulière pouvant être fermée à
-
-clé, répondant aux exigences de l'hygiène, confortable, bien éclairée et
-bien chauffée. L'employeur est tenu de mettre à disposition du travailleur
-des installations de toilette et de bain convenables.
-Maladie, salaire,
-assurancemaladie
-
-Art. 8 1 Soins et traitement médical (art. 328a CO).
-Avec l'assentiment du travailleur empêché de travailler pour cause de
-maladie, d'accident, de grossesse et d'accouchement, l'employeur a
-recours au médecin et subvient aux soins et au traitement médical pendant
-trois semaines au cours de la première année de service et, ensuite,
-pendant une période plus longue, fixée équitablement compte tenu de la
-durée des rapports de travail et des circonstances particulières.
-2 En cas de traitement hospitalier et d'opération, l'employeur contribue aux
-
-frais, compte tenu de l'urgence et des circonstances particulières du cas.
-
-4
-
-222.153.22
-
-3 Salaire (art. 324a CO).
-
-Trois mois après l'entrée en service ou dans les cas où les rapports de
-travail ont été contractés d'emblée pour plus de trois mois, le travailleur
-reçoit en plus le salaire en espèces: la première année de service pour
-quatre semaines, et, si les rapports de service ont duré plus longtemps,
-pour une période plus longue fixée équitablement.
-4 Assurance-maladie, dégrèvement de l'employeur.
-
-L'employeur veille de concert avec le travailleur à ce que celui-ci soit
-suffisamment assuré contre la maladie (soins médicaux et indemnité
-journalière). Il participe à l'assurance en prenant à sa charge au moins la
-moitié des primes. Dans ce cas, il a le droit de compenser les prestations
-de l'assurance-maladie avec ses obligations selon les alinéas 1 à 3.
-Présentation,
-temps d'essai,
-résiliation du
-contrat, départ
-
-1 Si l'employeur demande au travailleur de se présenter
-Art. 9
-personnellement avant la conclusion du contrat, le travailleur a droit au
-remboursement des frais de transport, à moins de convention contraire
-passée par écrit.
-2 Les deux premières semaines après l'entrée en service sont réputées
-
-temps d'essai, pendant lequel chaque partie peut résilier le contrat
-moyennant un avertissement préalable de trois jours.
-3
-
-Après le temps d'essai et pendant la première année de service, le
-contrat peut être résilié par écrit ou oralement jusqu'au 15 pour le dernier
-jour du mois ou jusqu'au dernier jour pour le 15 du mois suivant. Lorsque
-les rapports de travail ont duré plus d'une année, ils peuvent être
-dénoncés pour la fin du mois civil suivant.
-4 Le travailleur quitte sa place le dernier jour du délai de résiliation; si celui-
-
-ci tombe un dimanche ou un jour férié, le départ doit être avancé au jour
-ouvrable précédent.
-5 La résiliation immédiate des rapports de travail selon les articles 337 et
-
-337a du Code des obligations est réservée. Le licenciement immédiat d'un
-travailleur mineur ou protégé par une curatelle de portée générale ou une
-autre mesure de protection entraînant une limitation de l'exercice des
-droits civils, doit être annoncé d'avance au représentant légal.5)
-
-5
-
-222.153.22
-
-Interdictions
-légales de la
-résiliation
-(art. 336e CO)
-
-Art. 10
-contrat :
-
-1
-
-Après le temps d'essai, l'employeur ne peut pas résilier le
-
-a) pendant que le travailleur accomplit un service militaire et un service de
-protection civile obligatoire à teneur de la législation fédérale, ni, pour
-autant que ce service ait duré plus de douze jours, durant les quatre
-semaines qui précèdent et qui suivent;
-b) au cours des quatre premières semaines d'une incapacité de travail
-résultant d'une maladie ou d'un accident dont le travailleur est victime
-sans sa faute; cette période est portée à huit semaines dès la
-deuxième année de service;
-c) au cours des huit semaines qui précèdent ou suivent l'accouchement
-de la travailleuse;
-d) au cours des quatre premières semaines pendant lesquelles le
-travailleur accomplit, dans le cadre de l'aide à l'étranger, un service
-ordonné par l'autorité fédérale.
-2
-
-Les autres dispositions légales, articles 336f et 336g du Code des
-obligations, doivent également être observées.
-Résiliation
-injustifiée
-(art. 337c CO)
-
-Art. 11 1 Lorsque l'employeur résilie le contrat sans justes motifs et au
-mépris du délai de résiliation ou s'il refuse de laisser le travailleur entrer en
-service, celui-ci a droit au salaire en espèces et à une indemnité en
-compensation du salaire en nature dont il aurait bénéficié jusqu'à
-l'expiration du délai de résiliation; il a en outre droit à la réparation du
-dommage supplémentaire.
-2
-
-Le travailleur impute sur son salaire ce qu'il a épargné du fait de
-l'empêchement de travailler ou ce qu'il a gagné en exécutant un autre
-travail ou le gain auquel il aurait intentionnellement renoncé.
-Abandon
-injustifié de
-l'emploi, nonentrée en service
-(art. 337d CO)
-
-Art. 12 1 Lorsque le travailleur abandonne son emploi sans justes motifs
-et au mépris du délai de congé, ou s'il n'entre pas en service sans justes
-motifs, l'employeur a droit à une indemnité égale au quart du salaire
-mensuel. S'il n'y a pas eu dommage ou si celui-ci est insignifiant, le juge
-peut réduire l'indemnité selon son appréciation; il peut éventuellement
-accorder la réparation du dommage supplémentaire.
-2 Si le droit à l'indemnité ne s'éteint pas par compensation, il doit, sous
-
-peine de péremption, être exercé par voie d'action en justice ou de
-poursuites dans les trente jours dès la non-entrée en service ou l'abandon
-de l'emploi.
-
-6
-
-222.153.22
-
-Certificat
-(art. 330a CO)
-
-Art. 13 A la demande du travailleur, l'employeur doit lui délivrer en tout
-temps un certificat portant sur la nature et la durée des rapports de travail
-et, si cela est désiré, aussi sur le travail et la conduite.
-
-Indemnité à
-raison de longs
-rapports de
-travail
-
-Art. 14 1 Si les rapports de travail d'un travailleur âgé d'au moins 50 ans
-prennent fin après vingt ans ou plus, le travailleur a droit à une indemnité
-égale au salaire en espèces pour six mois au moins.
-2 La loi est applicable pour le reste (art. 339b et 339c CO).
-
-Prévoyance pour
-le personnel
-
-Art. 15 S'il y a une institution de prévoyance pour le personnel,
-l'employeur est tenu d'en informer le travailleur et, à la demande de celuici, de le renseigner sur la situation de son compte et sur ce qui lu est dû.
-SECTION 3 : Pour travailleurs de l'économie domestique à temps
-partiel
-
-Travailleurs
-auxiliaires de
-l'économie
-domestique
-(art. 339, al. 2,
-CO)
-
-Art. 16 1 Les travailleurs auxiliaires au sens du présent contrat-type de
-travail sont tous les travailleurs employés régulièrement, mais pas à plein
-emploi, tels que les employées de maison à la demi-journée ou à l'heure,
-les repasseuses , les raccommodeuses et les couseuses travaillant au
-domicile du client. Ces appellations sont applicables par analogie aux
-travailleurs auxiliaires masculins.
-2 Les dispositions du présent contrat-type de travail, notamment celles qui
-
-sont énumérées ci-après, sont applicables par analogie aux travailleurs
-auxiliaires de l'économie domestique :
-
-
-
-
-
-
-
-
-
-
-
-
-art. 2, al. 1 : Effet;
-art. 3 : Obligations générales réciproques;
-art. 6 : Vacances;
-art. 8, al. 3 : Maladie, salaire;
-art. 9 : Présentation, temps d'essai, résiliation du contrat, départ;
-art. 10 : Interdictions légales de la résiliation;
-art. 11 : Résiliation injustifiée;
-art. 12 : Abandon injustifié de l'emploi, non-entrée en service;
-art. 13 : Certificat;
-art. 14 : Indemnité à raison de longs rapports de travail;
-art. 15 : Prévoyance pour le personnel.
-
-3 Les articles 17 et 18 sont réservés.
-
-7
-
-222.153.22
-
-Durée du travail,
-salaire
-
-Art. 17 1 La durée du travail est fixée par convention.
-2
-
-Les heures supplémentaires ne donnent pas lieu au paiement du
-supplément spécial du salaire.
-3
-
-Est réputé salaire en espèces le salaire horaire, hebdomadaire ou
-mensuel convenu avant l'entrée en service ou, à défaut, le taux usuel sur
-la place. Les prestations en nature sont fixées par convention. Celle-ci doit
-déterminer si les repas principaux et, le cas échéant, lesquels, sont à la
-charge de l'employeur. A défaut du paiement du salaire en nature ou en
-cas de demeure, l'indemnité doit être calculée aux taux usuels sur la place,
-éventuellement selon les directives des associations cantonales pour la
-formation en économie familiale ou aux taux de l'AVS.
-Résiliation
-(art. 336b CO)
-
-Art. 18 1 Si les rapports de travail ont été convenus pour un temps
-déterminé, ils prennent fin à la date convenue.
-2 Si les rapports de travail ont été convenus pour une durée indéterminée,
-
-ils peuvent être résiliés d'une semaine à l'autre; s'ils ont duré plus d'une
-année, la résiliation peut avoir lieu en tout temps moyennant un
-avertissement préalable d'un mois.
-SECTION 4 : Dispositions finales
-Remise d'un
-exemplaire
-
-Art. 19 L'employeur remet un exemplaire du présent contrat-type de
-travail au travailleur.
-
-Réserve légale
-(art. 358, 359
-CO)
-
-Art. 20 Les prescriptions impératives et complémentaires du Code des
-obligations et les prescriptions de droit public sont réservées.
-
-Entrée en
-vigueur
-
-Art. 21 Le Gouvernement fixe la date de l'entrée en vigueur4) du présent
-contrat-type de travail.
-Delémont, le 6 décembre 1978
-
-AU NOM DE L'ASSEMBLEE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le secrétaire général : Joseph Boinay
-8
-
-222.153.22
-
-1)
-
-2)
-3)
-4)
-5)
-
-Contrat-type de travail (CTT) du 27 décembre 1972 pour travailleurs de l'économie
-domestique (RSB 222.153.22)
-RS 220
-RSJU 211.1
-1er janvier 1979
-Nouvelle teneur selon l'article 27 de l'ordonnance du 11 décembre 2012 concernant la
-protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU
-213.11)
-
-9
-
-222.153.22
-
-10
+# SECTION 1 : Dispositions générales
+
+###### Article premier Champ d’application
+
+<sup>1</sup> Le présent contrat-type de travail s’applique sur tout le territoire de la République et Canton du Jura.
+
+<sup>2</sup> Il régit tous les rapports de travail entre les travailleurs, qui effectuent des activités domestiques dans un ménage privé ou dans un ménage collectif (par exemple : foyer, pension, établissement, hôpital), et leurs employeurs. Sont considérés comme activités domestiques les travaux d’entretien général du ménage, en particulier des activités de prise en charge, d’économie familiale, de cuisine et de nettoyage.
+
+<sup>3</sup> Le présent contrat-type de travail ne s’applique pas aux rapports de travail entre les personnes qui ont la relation suivante :
+
+- a) époux;
+- b) partenaires enregistrés;
+- c) ascendants et descendants en ligne directe, leurs conjoints et partenaires enregistrés;
+- d) concubins.
+
+<sup>4</sup> Il ne s’applique pas non plus aux rapports de travail des personnes suivantes :
+
+- a) travailleurs qui ne sont occupés qu’occasionnellement et exclusivement pour surveiller des enfants;
+- b) apprentis liés par un contrat conforme à la législation sur la formation professionnelle;
+- c) travailleurs au pair;
+- d) travailleurs occupés dans une exploitation agricole et soumis à un contrat-type de travail spécial;
+- e) travailleurs soumis à une convention collective de travail de force obligatoire, pour les points réglementés par celle-ci;
+- f) personnes dont les rapports de travail sont soumis au droit public cantonal ou communal;
+- g) personnes employées par une organisation de droit public ou par une organisation d’utilité publique ayant un mandat public.
+
+<sup>5</sup> Les rapports de travail entre les travailleurs de l'économie domestique occupés à la prise en charge 24 heures sur 24 et leurs employeurs sont régis par les dispositions spéciales de la section 2.
+
+###### Art. 2 Terminologie
+
+Les termes qui désignent des personnes s'appliquent indifféremment aux femmes et aux hommes.
+
+###### Art. 3 Effet
+
+<sup>1</sup> Le présent contrat-type de travail s’applique directement aux rapports de travail qu’il régit, sauf convention écrite contraire conclue entre les parties.
+
+<sup>2</sup> Il ne peut être dérogé au présent contrat-type de travail que dans les limites des prescriptions impératives du Code des obligations[^1] et du droit public.
+
+###### Art. 4 Devoir de diligence
+
+Le travailleur accomplit son travail avec soin. Il est tenu de respecter l’ordre intérieur et de garder loyalement le secret (art. 321a CO[^1]).
+
+###### Art. 5 Responsabilité du travailleur
+
+<sup>1</sup> Le travailleur répond envers l’employeur de tout dommage causé intentionnellement ou par négligence. Il ne répond de dommages insignifiants qu’en cas de récidive.
+
+<sup>2</sup> Il est tenu de signaler immédiatement à l’employeur les dommages qu’il constate.
+
+###### Art. 6 Protection de la personnalité du travailleur
+
+<sup>1</sup> L'employeur doit respecter la personnalité du travailleur et manifester les égards voulus pour sa santé. Il veille particulièrement au bien-être des jeunes travailleurs.
+
+<sup>2</sup> L’employeur doit exiger la même attitude de ses proches.
+
+###### Art. 7 Résiliation pendant le temps d’essai
+
+<sup>1</sup> Pendant le temps d’essai, chacune des parties peut résilier le contrat de travail à tout moment, moyennant un délai de congé de sept jours. Est considéré comme temps d’essai le premier mois de travail.
+
+<sup>2</sup> Lorsque, pendant le temps d’essai, le travail est interrompu par suite de maladie, d’accident ou d’accomplissement d’une obligation légale incombant au travailleur sans qu’il ait demandé de l’assumer, le temps d’essai est prolongé d’autant.
+
+###### Art. 8 Résiliation après le temps d’essai
+
+<sup>1</sup> Après le temps d’essai, le contrat peut être résilié pour la fin d'un mois moyennant un délai de congé d'un mois pendant la première année de service, de deux mois de la deuxième à la cinquième année de service et de trois mois ultérieurement.
+
+<sup>2</sup> Les articles 336c et 336d du Code des obligations[^1] concernant la résiliation du contrat de travail en temps inopportun (grossesse, maladie, accident, service militaire, etc.) sont réservés.
+
+###### Art. 9 Motivation du congé et résiliation abusive
+
+<sup>1</sup> La partie qui reçoit le congé peut demander à l'autre partie qu'elle motive sa décision par écrit.
+
+<sup>2</sup> En cas de résiliation abusive au sens de l'article 336 du Code des obligations[^1], la partie qui reçoit le congé et entend demander une indemnité doit faire opposition au congé par écrit auprès de l'autre partie, au plus tard jusqu'à la fin du délai de congé.
+
+###### Art. 10 Résiliation immédiate
+
+<sup>1</sup> L’employeur et le travailleur peuvent résilier immédiatement le contrat en tout temps pour de justes motifs; la partie qui résilie immédiatement le contrat doit motiver sa décision par écrit si l’autre partie le demande.
+
+<sup>2</sup> Les articles 337 à 337d du Code des obligations[^1] s’appliquent.
+
+###### Art. 11 Indemnité à raison de longs rapports de travail
+
+Si les rapports de travail d'un travailleur âgé d'au moins 50 ans prennent fin après vingt ans ou plus, le travailleur a droit à une indemnité égale au salaire en espèces pour six mois au moins, conformément aux articles 339b à 339d du Code des obligations[^1].
+
+###### Art. 12 Durée du travail
+
+<sup>1</sup> La durée de travail est de neuf heures au plus par jour et la journée de travail prend en règle générale fin à 20 heures.
+
+<sup>2</sup> Le temps de travail hebdomadaire ne doit normalement pas excéder 46 heures pour un poste à temps complet.
+
+<sup>3</sup> En fixant l’horaire de travail, l’employeur doit tenir compte des intérêts du travailleur dans une mesure compatible avec les siens.
+
+<sup>4</sup> L’employeur tient un registre écrit des heures de travail effectuées (y compris les heures supplémentaires et le service de piquet) et le fait signer chaque mois par le travailleur. A défaut, la tenue des heures établies par le travailleur sert de moyen de preuves en cas de litige.
+
+###### Art. 13 Repos quotidien et pauses
+
+<sup>1</sup> Le repos quotidien doit durer consécutivement au moins douze heures pour les travailleurs n’ayant pas 20 ans révolus et onze heures pour les autres travailleurs.
+
+<sup>2</sup> Le travailleur a droit à une pause non payée d’au moins une heure et d’au plus trois heures pour un repas principal, en général à midi. Il a également droit à une pause d’un quart d’heure par demi-journée, comptant dans la durée de travail.
+
+###### Art. 14 Heures supplémentaires
+
+<sup>1</sup> Le travailleur doit effectuer les heures supplémentaires de travail ordonnées par l’employeur, dans la mesure où l’urgence le requiert et où les règles de la bonne foi permettent de le lui demander.
+
+<sup>2</sup> L'employeur peut, avec l'accord du travailleur, compenser les heures supplémentaires par un congé d'une durée au moins égale. La compensation doit être accordée dans les trois mois.
+
+<sup>3</sup> L'employeur est tenu de rétribuer les heures supplémentaires qui ne sont pas compensées par un congé et les heures de travail actif de nuit en versant le salaire normal majoré d'un quart au moins.
+
+###### Art. 15 Congés ordinaires et jours fériés
+
+<sup>1</sup> Le travailleur a droit à un jour et demi de congé par semaine.
+
+<sup>2</sup> En règle générale, deux jours au moins de congé par mois doivent coïncider avec un dimanche ou un jour férié.
+
+<sup>3</sup> L'employeur peut exceptionnellement grouper les jours de congé auxquels le travailleur peut prétendre ou accorder deux demi-jours au lieu d'un jour complet, si des conditions particulières le justifient et si le travailleur y consent.
+
+<sup>4</sup> Les parties tiennent équitablement compte de leurs intérêts réciproques pour fixer les heures et jours de congé.
+
+<sup>5</sup> Si la nourriture fait partie du salaire en nature, le travailleur est autorisé à prendre ses repas chez l'employeur aussi pendant ses jours de congé.
+
+<sup>6</sup> Les congés qui ne sont pas pris sont compensés dans les trois mois. Avec l'accord du travailleur, ils peuvent être payés selon les règles applicables aux heures supplémentaires.
+
+###### Art. 16 Congés payés
+
+<sup>1</sup> En plus des congés ordinaires, le travailleur a droit aux jours de congé suivants, sans qu'il y ait réduction du salaire en espèces :
+
+- a) trois jours pour son mariage ou l’enregistrement de son partenariat, ainsi qu’en cas de décès ou de maladie grave de son conjoint, de son partenaire enregistré, d’un enfant, de son père ou de sa mère, d’un frère ou d’une sœur;
+- b) deux jours en cas d'accouchement de l’épouse du travailleur, d’accouchement de la partenaire enregistrée, ou de changement de domicile;
+- c) un jour lors du mariage d'un de ses propres enfants ou de l’enfant de son conjoint ou de son partenaire enregistré, ou en cas de décès d'un beau-parent, d'un beau-frère ou d'une belle-sœur.
+
+<sup>2</sup> Lorsque le contrat est résilié, l'employeur doit laisser au travailleur le temps libre nécessaire, mais au maximum deux fois deux heures par semaine, pour chercher un nouvel emploi.
+
+###### Art. 17 Vacances
+
+<sup>1</sup> L’employeur accorde au travailleur, chaque année de service, quatre semaines de vacances au moins et cinq semaines au moins aux travailleurs jusqu’à l’âge de 20 ans révolus.
+
+<sup>2</sup> Cinq semaines de vacances sont accordées au travailleur âgé de 50 ans révolus ou après dix ans de service chez le même employeur.
+
+<sup>3</sup> L’employeur et le travailleur s’entendent suffisamment à l’avance sur la date des vacances. Les vacances, dont deux semaines consécutives au moins, sont accordées entièrement ou en deux parties pendant l’année de service correspondante ou, au plus tard, l’année de service suivante.
+
+<sup>4</sup> Le temps pendant lequel le travailleur se trouve en voyage ou en vacances avec l’employeur ne compte pas comme vacances, sauf convention spéciale.
+
+###### Art. 18 Salaire afférent aux vacances
+
+<sup>1</sup> L'employeur verse au travailleur le salaire total afférent aux vacances et une indemnité équitable en compensation du salaire en nature.
+
+<sup>2</sup> Le salaire afférent aux vacances est calculé sur la base de 8,33 % du salaire de base en cas de droit à quatre semaines de vacances et de 10,6 % en cas de droit à cinq semaines de vacances. Il englobe la rémunération pour la durée de travail et le temps de présence, y compris les suppléments pour le travail de nuit et pour les heures supplémentaires.
+
+###### Art. 19 Salaire
+
+<sup>1</sup> Le travailleur a droit à un salaire en espèces et, dans la mesure où le contrat le prévoit, à des prestations en nature (logement, nourriture et blanchissage).
+
+<sup>2</sup> Le salaire en espèces est convenu par les parties d’après le travail confié, avant l’entrée en service. Il est payable à la fin de chaque mois.
+
+<sup>3</sup> Si des prestations en nature sont fournies par l’employeur, celui-ci peut déduire du salaire net, c’est-à-dire après déduction des cotisations au taux applicable, au maximum le montant prévu par les normes de l’assurance-vieillesse et survivants concernant les prestations en nature.
+
+###### Art. 20 Salaires minimaux
+
+<sup>1</sup> Le salaire minimum horaire brut, sans les suppléments pour vacances et jours fériés payés, est fixé à l’article 5 de l’ordonnance fédérale sur le contrat-type de travail pour les travailleurs de l’économie domestique[^3].
+
+<sup>2</sup> Dans l’hypothèse d’une non-prolongation de l’ordonnance fédérale sur le contrat-type de travail pour les travailleurs de l’économie domestique[^3], le salaire minimum horaire brut est de :
+
+- a) 20,60 francs par heure pour les personnes non qualifiées;
+- b) 21,10 francs par heure pour les personnes non qualifiées ayant au moins quatre années d’expérience professionnelle dans l’économie domestique;
+- c) 23,20 francs par heure pour les personnes qualifiées titulaires d’un certificat fédéral de capacité;
+- d) 21,10 francs par heure pour les personnes qualifiées titulaires d’une attestation fédérale de formation professionnelle.
+
+###### Art. 21 Conditions de travail
+
+<sup>1</sup> La nourriture doit être saine et suffisante. Le travailleur peut demander de préparer ses propres repas. Il a alors le droit d’utiliser la cuisine et les ustensiles de cuisine.
+
+<sup>2</sup> En cas de communauté domestique, l’employeur doit fournir au travailleur une chambre individuelle qu’il peut fermer à clé. Celle-ci doit correspondre aux exigences d’hygiène, être bien éclairée par la lumière du jour et la lumière artificielle, être bien chauffée et ventilée, être suffisamment meublée (entre autres, avec un lit, une table, une chaise et une armoire ou une commode) et être suffisamment spacieuse pour pouvoir aussi y passer le temps de présence convenu et le temps libre.
+
+<sup>3</sup> L’employeur doit également assurer une utilisation commune illimitée des installations sanitaires (wc, salle de bain avec douche ou baignoire) et une utilisation commune de la buanderie.
+
+<sup>4</sup> Le travailleur a droit à un accès illimité et gratuit à Internet dans des conditions qui permettent de respecter sa sphère privée.
+
+###### Art. 22 Assurance-maladie
+
+<sup>1</sup> L’employeur rend le travailleur attentif à son obligation de s’assurer contre la maladie (assurance de base), conformément à la loi fédérale sur l’assurance-maladie (LAMal)[^4] et à ses dispositions d’exécution.
+
+<sup>2</sup> L'employeur affilie le travailleur engagé pour une durée contractuelle d’au moins trois mois à une assurance d’indemnité journalière ou veille à ce que cette assurance soit ajoutée à l’assurance-maladie. L’indemnité journalière est au moins égale à 80 % du salaire, durant au moins 720 jours dans une période de 900 jours consécutifs, avec un délai d’attente de 30 jours. L’assurance doit garantir le droit de passer dans l’assurance individuelle.
+
+<sup>3</sup> L’employeur et le travailleur paient chacun la moitié des primes de l’assurance prévue à l’alinéa 2.
+
+###### Art. 23 Certificat médical
+
+<sup>1</sup> Le travailleur doit apporter la preuve de son incapacité de travail en produisant un certificat médical dès le quatrième jour de maladie.
+
+<sup>2</sup> Il peut devoir l’apporter dès le premier jour en cas d’incapacités de travail répétées.
+
+###### Art. 24 Assurance-accidents
+
+<sup>1</sup> L’employeur est tenu d’assurer le travailleur contre les accidents et maladies professionnels et contre les accidents non professionnels conformément à la loi fédérale sur l’assurance-accidents (LAA)[^5] et à ses dispositions d’exécution.
+
+<sup>2</sup> Les primes d’assurance contre les accidents et maladies professionnels sont à la charge de l’employeur, celles de l’assurance contre les accidents non professionnels à la charge du travailleur.
+
+###### Art. 25 Prévoyance professionnelle
+
+<sup>1</sup> L’employeur est tenu de contracter une assurance professionnelle vieillesse, survivants et invalidité en faveur du travailleur.
+
+<sup>2</sup> L’employeur paie la moitié des primes au moins.
+
+<sup>3</sup> Les dispositions de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^6] et des textes d’exécution s’y rapportant sont réservées.
+
+###### Art. 26 Certificat
+
+<sup>1</sup> Le travailleur peut demander en tout temps à l'employeur un certificat portant sur la nature et la durée des rapports de travail, ainsi que sur la qualité de son travail et sa conduite.
+
+<sup>2</sup> A la demande expresse du travailleur, le certificat ne porte que sur la nature et la durée des rapports de travail.
+
+# SECTION 2 : Dispositions spéciales applicables aux travailleurs occupés à la prise en charge 24 heures sur 24
+
+###### Art. 27 Travailleurs occupés à la prise en charge 24 heures sur 24
+
+<sup>1</sup> Les travailleurs occupés dans la prise en charge 24 heures sur 24 au sens du présent contrat-type de travail sont les travailleurs qui assurent des prestations ménagères, sous la forme d’aide et d’assistance ménagère, pour des personnes fragiles telles que les personnes âgées, les malades et les personnes en situation de handicap, et qui les accompagnent, les soutiennent et leur tiennent compagnie et qui, pour cette raison, vivent dans le foyer de la personne assistée. Ces prestations ménagères n’incluent aucun soin médical et infirmier au sens de l’ordonnance fédérale sur les prestations de l’assurance des soins[^7].
+
+<sup>2</sup> Il n’est pas possible d’engager des travailleurs âgés de moins de 18 ans pour ce type d’emploi.
+
+<sup>3</sup> Les dispositions générales et finales du présent contrat-type de travail sont applicables par analogie aux travailleurs occupés à la prise en charge 24 heures sur 24, en tant qu’il n’y est pas dérogé dans la présente section.
+
+###### Art. 28 Durée du travail
+
+<sup>1</sup> La durée contractuelle de travail hebdomadaire est de 44 heures pour une assistance 24 heures sur 24. Le calcul de la durée de travail hebdomadaire ne prend en compte que la durée de travail actif sans les temps de présence ni les pauses.
+
+<sup>2</sup> En cas de durées d’assistance plus courtes, un minimum de 7 heures de travail actif par jour travaillé ou la moitié du temps de travail convenu est imputé.
+
+###### Art. 29 Temps de présence
+
+Le temps passé par le travailleur dans le foyer ou dans les pièces occupées par la personne assistée sans accomplir un travail actif, mais en se tenant à la disposition de la personne assistée, est considéré comme temps de présence. Il en est de même pour le temps passé à l’extérieur de la maison pendant lequel le travailleur doit être joignable à tout moment par téléphone en cas de besoin.
+
+###### Art. 30 Salaire pour le temps de présence
+
+<sup>1</sup> En cas de prise en charge 24 heures sur 24, le temps de présence de jour et de nuit doit être rémunéré comme suit :
+
+- a) à 10 % du salaire horaire chez les personnes assistées pour lesquelles le travailleur n’intervient pas ou qu’exceptionnellement (jusqu’à trois fois par semaine la nuit en moyenne mensuelle ou par période salariale);
+- b) à 15 % du salaire horaire en cas d’intervention régulière la nuit (une fois par nuit en moyenne mensuelle ou par période salariale);
+- c) à 20 % du salaire horaire en cas d’interventions fréquentes (deux à trois fois par nuit en moyenne mensuelle ou par période salariale).
+
+<sup>2</sup> Pour le choix du tarif applicable, le nombre d’interventions nocturnes effectivement réalisées est déterminant.
+
+<sup>3</sup> Si une intervention durant le temps de présence nécessite un travail actif, la durée correspondante est considérée comme travail actif rémunéré à taux plein avec les suppléments correspondants.
+
+###### Art. 31 Repos nocturne et pauses
+
+<sup>1</sup> Pendant l’intervalle de nuit entre 23 heures et 6 heures, il y a repos nocturne et aucun travail actif n’est planifié.
+
+<sup>2</sup> Le temps durant lequel le travailleur peut quitter la maison et ne se tient pas à disposition de la personne assistée et n’assure pas de permanence téléphonique est considéré comme une pause.
+
+<sup>3</sup> Le travailleur a droit à une pause d’au moins deux heures par jour. Si plusieurs interventions ont dû être effectuées pendant la nuit précédente, la pause est d’au moins quatre heures.
+
+<sup>4</sup> Le repas pris en commun ainsi que les activités régulières convenues dans le contrat de travail passées avec la personne assistée sont considérés comme temps de travail actif.
+
+###### Art. 32 Absence du travailleur
+
+Le travailleur occupé dans la prise en charge 24 heures sur 24 peut quitter la maison durant le congé ordinaire et n’est pas à la disposition de la personne assistée.
+
+# SECTION 3 : Dispositions finales
+
+###### Art. 33 Remise d’un exemplaire
+
+L’employeur remet un exemplaire du présent contrat-type de travail au travailleur.
+
+###### Art. 34 Réserves légales
+
+Les prescriptions impératives et complémentaires du Code des obligations[^1] et les prescriptions de droit public sont réservées.
+
+###### Art. 35 Dispositions transitoires
+
+Le présent contrat-type de travail s’applique aux contrats en cours dès son entrée en vigueur.
+
+###### Art. 36 Litiges
+
+Les litiges relevant du contrat de travail sont tranchés par le Conseil de prud’hommes.
+
+###### Art. 37 Abrogation
+
+Le contrat-type de travail pour travailleurs de l’économie domestique du 6 décembre 1978 est abrogé.
+
+###### Art. 38 Entrée en vigueur
+
+Le présent contrat-type de travail entre en vigueur le 1er juillet 2022.
+
+Delémont, le 7 juin 2022
+
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : David Eray Le chancelier : Jean-Baptiste Maître
+
+[^1]: RS 220
+[^2]: RSJU 211.1
+[^3]: RS 221.215.329.4
+[^4]: RS 832.10 5 RS 832.20
+[^5]:
+[^6]: RS 831.40
+[^7]: RS 832.112.31
