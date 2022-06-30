@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.11"
 title: "Kantonsratsreglement"
 lang: "de"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/187958/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219389/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22463"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ h. Wahl der weiteren Mitglieder der Geschäftsleitung gemäss § 20
 Abs. 2 KRG,
 i. Wahl der Stimmenzählerinnen und Stimmenzähler,
 j. Feststellung der Konstituierung des Kantonsrates.
-1. 4. 20 - 108
+1. 7. 22 - 117
 
 1
 
@@ -85,8 +85,9 @@ ist öffentlich.
 Information der
 Öffentlichkeit
 
-§ 6. 1 Der Kantonsrat und seine Organe informieren die Öffentlichkeit mittels Medienkonferenzen und Mitteilungen auf der digitalen
-Plattform des Kantonsrates.
+§ 6. 1 Der Kantonsrat und seine Organe informieren die Öffentlichkeit mittels Medienkonferenzen sowie Mitteilungen und übertragen
+die Kantonsratsdebatten in Bild und Ton. Sie nutzen dafür die digitalen
+Plattformen des Kantonsrates.9
 2 Die Einladungen zu den Kantonsratssitzungen werden zusätzlich
 im Amtsblatt des Kantons Zürich veröffentlicht.
 
@@ -95,13 +96,14 @@ Protokoll
 § 7. 1 Das Protokoll enthält die Anträge, die Voten, die disziplinarischen Massnahmen, die Art der Erledigung und die Ergebnisse der
 Wahlen und Abstimmungen sowie die Namenslisten bei Abstimmungen
 mit Namensaufruf.
-2 Es nennt die Titel der eingereichten Vorstösse und parlamentarischen Initiativen sowie die Namen der erstunterzeichnenden Kantonsratsmitglieder.
+
 2
 
 Kantonsratsreglement (KRR)
 
 171.11
 
+2 Es nennt die Titel der eingereichten Vorstösse und parlamentarischen Initiativen sowie die Namen der erstunterzeichnenden Kantonsratsmitglieder.
 3 Es wird durch eine Subkommission der Geschäftsleitung genehmigt. Über die Einwendungen zur Genehmigung entscheidet die Geschäftsleitung abschliessend.
 4 Es wird auf der digitalen Plattform des Kantonsrates veröffentlicht.
 
@@ -132,10 +134,7 @@ a. plant die Beratungen in Abstimmung mit dem Regierungsrat und
 sorgt für die beförderliche Behandlung von Vorstössen und parlamentarischen Initiativen,
 b. beschliesst über die Beratungsart auf Antrag der vorberatenden
 Kommission,
-c. entscheidet über die Sistierungsgesuche der Kommissionen zu den
-ihnen zugeteilten Geschäften,
-
-1. 4. 20 - 108
+1. 7. 22 - 117
 
 3
 
@@ -143,6 +142,8 @@ ihnen zugeteilten Geschäften,
 
 Kantonsratsreglement (KRR)
 
+c. entscheidet über die Sistierungsgesuche der Kommissionen zu den
+ihnen zugeteilten Geschäften,
 d. legt verfahrens- und organisationsrelevante Fragen aus,
 e. entscheidet über Zuständigkeitskonflikte zwischen den Organen des
 Kantonsrates,
@@ -232,7 +233,7 @@ koordinieren die Tätigkeiten der parlamentarischen Kontrolle. Sie führen dazu 
 Ergebnisse ihrer Beratungen, über die wesentlichen Beschlüsse mit dem Öffentlichkeit
 Stimmenverhältnis und über die in den Beratungen vorgebrachten wesentlichen Argumente.
 
-1. 4. 20 - 108
+1. 7. 22 - 117
 
 5
 
@@ -323,7 +324,7 @@ Kommission das Controlling des Regierungsrates bzw. der zuständigen
 Direktion sowie die Einhaltung der rechtlichen Bestimmungen bei der
 Leistungserfüllung.
 
-1. 4. 20 - 108
+1. 7. 22 - 117
 
 7
 
@@ -378,9 +379,10 @@ Kantonsratsreglement (KRR)
 
 171.11
 
-3 Stimmen die Anträge der Sachkommissionen und der Justizkommission nicht mit denjenigen der Finanzkommission überein, lädt die
-Finanzkommission eine Delegation der Sachkommission oder der Justizkommission und das zuständige Mitglied des Regierungsrates oder des
-obersten Gerichts zur mündlichen Stellungnahme und Differenzbereinigung ein.
+3 Stimmen die Anträge der Sachkommissionen oder der Justizkommission nicht mit denjenigen der Finanzkommission überein, lädt die
+Finanzkommission das zuständige Mitglied des Regierungsrates oder
+des obersten Gerichts zur mündlichen Stellungnahme ein. Sie kann dazu
+eine Delegation der Sachkommission oder der Justizkommission anhören.7
 4 Folgt die Finanzkommission dem Antrag der zuständigen Sachkommission oder der Justizkommission nicht, ergänzt sie ihren Antrag
 mit dem Antrag der Sachkommission oder der Justizkommission.
 
@@ -406,7 +408,7 @@ b. die kantonalen Strafverfolgungsbehörden, die der Direktion der
 Justiz und des Innern unterstehen oder ihr administrativ angegliedert
 sind.
 
-1. 4. 20 - 108
+1. 7. 22 - 117
 
 9
 
@@ -491,7 +493,7 @@ Ratssaal.
 3 Sie oder er kann bei störender Unruhe die Sitzung für bestimmte
 Zeit unterbrechen oder schliessen.
 
-1. 4. 20 - 108
+1. 7. 22 - 117
 
 11
 
@@ -571,12 +573,12 @@ Regel sofort behandelt.
 2 Die Kantonsratspräsidentin oder der Kantonsratspräsident kann
 das Rederecht auf das antragstellende Kantonsratsmitglied und je ein
 Mitglied jeder Fraktion beschränken.
+3 Der Kantonsrat kann bis zum Ende der Behandlung eines Beratungsgegenstandes auf seine Beschlüsse zurückkommen, wenn mindestens 20 Kantonsratsmitglieder den Antrag unterstützen.8
 
 4. Abschnitt: Redeordnung
 § 55. 1 Das Rederecht steht jedem Mitglied des Kantonsrates und Rederecht
 des Regierungsrates sowie den Vertreterinnen und Vertretern der antragsberechtigten Organe zu.
-
-1. 4. 20 - 108
+1. 7. 22 - 117
 
 13
 
@@ -660,7 +662,7 @@ zu berücksichtigen.
 von Vorstössen werden als Kurzdebatten geführt, sofern kein anderer
 Antrag vorliegt.
 
-1. 4. 20 - 108
+1. 7. 22 - 117
 
 15
 
@@ -756,7 +758,7 @@ werden im Ratssaal auf Bildschirmen angezeigt.
 2 Die Kantonsratspräsidentin oder der Kantonsratspräsident gibt das
 Abstimmungsresultat bekannt.
 3 Das Abstimmungsverhalten und das Abstimmungsergebnis werden namentlich gespeichert und veröffentlicht.
-1. 4. 20 - 108
+1. 7. 22 - 117
 
 17
 
@@ -850,7 +852,7 @@ Rückweisung ist nicht zulässig.
 2 Hat der Kantonsrat die Wahl mehrerer Mitglieder einer Behörde
 gleichzeitig zu genehmigen, fasst er einen einzigen Beschluss.
 
-1. 4. 20 - 108
+1. 7. 22 - 117
 
 19
 
@@ -877,6 +879,12 @@ Inkrafttreten: 1. Mai 2020.
 4 LS 171.1.
 5 LS 177.10.
 6 LS 611.
+7 Fassung gemäss KRB vom 14. März 2022 (OS 77, 255; ABl 2021-06-11). In Kraft
+seit 1. Juli 2022.
+8 Eingefügt durch KRB vom 14. März 2022 (OS 77, 257; ABl 2021-07-09). In Kraft
+seit 1. Juli 2022.
+9 Fassung gemäss KRB vom 14. März 2022 (OS 77, 257; ABl 2021-07-09). In Kraft
+seit 1. Juli 2022.
 2
 
 20
