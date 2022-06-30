@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.12"
 title: "Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.12/versions/5042/show_as_json"
+version: "2022-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.12/versions/5224/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16290"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern[^1]
 
-Vom 28.01.1986 (Stand 01.01.2021)
+Vom 28.01.1986 (Stand 01.07.2022)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -425,6 +425,14 @@ beschliesst:[^3]
 
 <sup>2</sup> Als Vertreter eines Steuerpflichtigen mit Wohnsitz oder Sitz im Ausland kann eine natürliche oder juristische Person mit Wohnsitz oder Sitz in der Schweiz bezeichnet werden, die zum Empfang aller Mitteilungen, Verfügungen und Entscheide in Steuersachen ermächtigt ist. Wird auf Aufforderung hin kein solcher Zustellungsbevollmächtigter bezeichnet, so können Mitteilungen, Verfügungen und Entscheide durch Publikation im Amtsblatt rechtswirksam eröffnet werden.
 
+###### § 50<sup>bis</sup>\* Eröffnung § 136 Abs. 1<sup>bis</sup>
+
+<sup>1</sup> Die Zustellung von Verfügungen und Entscheiden, für welche ein Zustellnachweis erbracht werden soll, kann mit A-Post Plus erfolgen, wenn dem Empfangenden keine Frist angesetzt wird oder diese mindestens 30 Tage lang ist.
+
+<sup>2</sup> Bei der Verwendung der Zustellform A-Post Plus für Verfügungen und Entscheide ist die Rechtsmittelbelehrung mit dem Hinweis zu ergänzen, dass die Ablage im Briefkasten oder Postfach als Zustellung gilt. Ist dies nicht oder nur mit unverhältnismässigem Aufwand möglich, ist der Hinweis in einer Beilage anzubringen.
+
+<sup>3</sup> Bei der Verwendung der Zustellform A-Post Plus für Mahnungen und andere amtliche Schreiben, die mit der Androhung von Rechtsnachteilen verbunden sind, ist der Hinweis im Schreiben selbst oder in einer Beilage anzubringen.
+
 ###### § 51 Steuererklärung § 140 Abs. 1
 
 <sup>1</sup> Die Steuerpflichtigen erhalten alljährlich entweder ein Formular zur Steuererklärung oder einen Brief mit dem Zugangscode für die elektronische Steuererklärung. Formulare und Wegleitung können in elektronischer Form zur Verfügung gestellt werden.\*
@@ -811,6 +819,7 @@ GS 90, 355
 | 27.10.2020 | 01.01.2021 | § 40<sup>bis</sup> Abs. 1 | geändert | GS 2020, 64 |
 | 27.10.2020 | 01.01.2021 | § 40<sup>bis</sup> Abs. 2 | aufgehoben | GS 2020, 64 |
 | 27.10.2020 | 01.01.2021 | § 40<sup>ter</sup> | eingefügt | GS 2020, 64 |
+| 21.12.2021 | 01.07.2022 | § 50<sup>bis</sup> | eingefügt | GS 2021, 59 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -942,6 +951,7 @@ GS 90, 355
 | § 46 Abs. 2 | 23.09.2003 | 01.01.2004 | aufgehoben | - |
 | § 47 | 10.01.1995 | 01.01.1995 | aufgehoben | - |
 | § 50 Abs. 1 | 22.08.2000 | 01.01.2001 | geändert | - |
+| § 50<sup>bis</sup> | 21.12.2021 | 01.07.2022 | eingefügt | GS 2021, 59 |
 | § 51 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | - |
 | § 51 Abs. 1 | 19.05.2020 | 01.01.2020 | geändert | GS 2020, 26 |
 | § 51 Abs. 3 | 11.01.2005 | 01.01.2006 | geändert | - |
