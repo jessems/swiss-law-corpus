@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2001-443-20220401-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2001-443-20220701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>des Schweizerischen Heilmittelinstituts <br>über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern**<sup>[^1]</sup>**
 
-vom 9. November 2001 (Stand am 1. April 2022) (Stand am 1. April 2022)
+vom 9. November 2001 (Stand am 1. Juli 2022) (Stand am 1. Juli 2022)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 
@@ -25,7 +25,7 @@ verordnet:
 
 Als Pharmakopöe gelten:
 
-- a. *Pharmacopoea Europaea*, 10. Ausgabe[^7] (Ph. Eur. 10), vom November 2018, Nachtrag 10.1 zur *Pharmacopoea Europaea* vom März 2019, Nachtrag 10.2 zur *Pharmacopoea Europaea* vom Juni 2019, Nachtrag 10.3 zur *Pharma**copoea**Europaea* vom November 2019, Nachtrag 10.4 zur *Pharmacopoea**Europaea* vom März 2020, Nachtrag 10.5 zur *Pharmacopoea Europaea* vom Juni 2020, Nachtrag 10.6 zur *Pharmacopoea Europaea* vom November 2020 und Nachtrag 10.7 zur *Pharmacopoea Europaea* vom März 2021;
+- a. *Pharmacopoea Europaea*, 10. Ausgabe[^7] (Ph. Eur. 10), vom November 2018, Nachtrag 10.1 zur *Pharmacopoea Europaea* vom März 2019, Nachtrag 10.2 zur *Pharmacopoea Europaea* vom Juni 2019, Nachtrag 10.3 zur *Pharmacopoea Europaea* vom November 2019, Nachtrag 10.4 zur *Pharmacopoea**Europaea* vom März 2020, Nachtrag 10.5 zur *Pharmacopoea Europaea* vom <br> Juni 2020, Nachtrag 10.6 zur *Pharmacopoea Europaea* vom November 2020, Nachtrag 10.7 zur *Pharmacopoea Europaea* vom März 2021 und Nachtrag 10.8 zur *Pharmacopoea Europaea* vom Juni 2021;
 - b. *Pharmacopoea Helvetica*, 11. Ausgabe[^8] (Ph. Helv. 11), vom März 2012, Supplement 11.1 vom Juni 2013 zur *Pharmacopoea Helvetica,* Supplement 11.2 vom Mai 2015 zur *Pharmacopoea Helvetica* und Supplement 11.3 vom Mai 2019 zur *Pharmacopoea Helvetica*.
 
 ###### Art. 1a[^9] Anerkannte Arzneibücher
@@ -53,8 +53,8 @@ Als Arzneibücher oder speziell gekennzeichnete Teile davon sind anerkannt:
 [^3]: [AS 2001 3399, 2004 4037 Ziff. I 2, 2006 2945, 2007 1469 Anhang 4 Ziff. 40 1847 Anhang 3 Ziff. 2 1961 Anhang 7 Ziff. 1 5651 Ziff. II 2, 2010 4031, 2011 2561 Art. 87 Ziff. 1, 2015 1497 Art. 27 Ziff. 2 1901 Ziff. II, 2016 1171 Ziff. I 3, 2017 2785 5935 Anhang Ziff. 2, 2018 3577 Anhang 6 Ziff. II 3. AS 2018 5029 Anhang 8 Ziff. I]. Siehe heute: die V vom 14. Nov. 2018 (SR 812.212.1).
 [^4]: [AS 2001 3025. AS 2018 3577 Anhang 6 Ziff. I 3]
 [^5]: Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
-[^6]: Fassung gemäss Ziff. I der V des Institutsrats vom 26. Nov. 2021, in Kraft seit 1. April 2022 (AS 2021 836).
-[^7]: Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben. Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch, zu den in der Gebührenverordnung Publikationen vom 19. Nov. 2014 (GebV-Publ; SR 172.041.11) vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts (Swissmedic) bezogen werden.
+[^6]: Fassung gemäss Ziff. I der V des Institutsrats vom 22. April 2022, in Kraft seit 1. Juli 2022 (AS 2022 267).
+[^7]: Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben. Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch, zu den in der Gebührenverordnung Publikationen vom 19. November 2014 (GebV-Publ; SR 172.041.11) vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts (Swissmedic) bezogen werden.
 [^8]: Die Pharmacopoea Helvetica wird von der Swissmedic herausgegeben und kann unter www.phhelv.ch abgerufen oder beim BBL, Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch, zu den in der GebV-Publ vorgesehenen Bedingungen bezogen werden.
 [^9]: Eingefügt durch Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 [^10]: Dieses Arzneibuch kann beim Deutschen Apotheker Verlag Stuttgart unter der Internetadresse www.dav-buchhandlung.de oder beim Govi-Verlag - Pharmazeutischer Verlag GmbH Eschborn unter der Internetadresse www.govi.de bezogen werden.
