@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/1"
 title: "Gesetz über das Personalwesen"
 lang: "de"
-version: "2018-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/1/versions/2225/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/1/versions/2310/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7320"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Personalwesen \*
 
 (Personalgesetz, PG)
 
-Vom 05.05.2002 (Stand 01.07.2018)
+Vom 05.05.2002 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -127,7 +127,7 @@ Vom 05.05.2002 (Stand 01.07.2018)
 
 <sup>1</sup> Die Anstellung erfolgt unter dem Vorbehalt einer abweichenden Regelung unbefristet.
 
-<sup>2</sup> Die Staatsanwälte oder Staatsanwältinnen, die Jugendanwälte oder Jugendanwältinnen, die Gerichtsschreiber oder Gerichtsschreiberinnen sowie der Leiter oder die Leiterin der Finanzkontrolle werden auf die Amtsdauer angestellt. \*
+<sup>2</sup> Die Staatsanwälte oder Staatsanwältinnen, die Jugendanwälte oder Jugendanwältinnen sowie der Leiter oder die Leiterin der Finanzkontrolle werden auf die Amtsdauer angestellt. \*
 
 # 3. Rechte des Personals
 
@@ -166,15 +166,29 @@ Vom 05.05.2002 (Stand 01.07.2018)
 
 <sup>1</sup> Bei Mutterschaft hat die Angestellte Anspruch auf 16 Wochen bezahlten Urlaub. \*
 
-<sup>2</sup> Der Lohnfortzahlungsanspruch richtet sich nach dem Beschäftigungsumfang bei Antritt des Mutterschaftsurlaubs. \*
+<sup>2</sup> Die Lohnfortzahlung richtet sich nach dem Erwerbseinkommen bei Beginn des Anspruchs. \*
 
 <sup>3</sup> Die Mutterschaftsentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz[^2] geht an den Kanton, soweit er die volle Gehaltszahlung erbringt. \*
 
-###### Art. 19a \* Vaterschaftsurlaub
+###### Art. 19a \* Lohnfortzahlung bei Vaterschaft \*
 
-<sup>1</sup> Bei Geburt eigener Kinder hat der Angestellte Anspruch auf fünf Tage bezahlten Urlaub.
+<sup>1</sup> Bei Geburt eigener Kinder hat der Angestellte Anspruch auf zwei Wochen bezahlten Urlaub. \*
 
-<sup>2</sup> Der Regierungsrat regelt dessen Bezug. Er kann weitere Formen des Vaterschaftsurlaubs vorsehen wie insbesondere einen Anspruch auf Bezug eines unbezahlten Urlaubs oder den Bezug des 13. Monatslohns in Form von bezahltem Urlaub.
+<sup>2</sup> … \*
+
+<sup>3</sup> Die Lohnfortzahlung richtet sich nach dem Erwerbseinkommen bei Beginn des Anspruchs. \*
+
+<sup>4</sup> Die Erwerbsausfallentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz geht an den Kanton, soweit er die volle Gehaltszahlung erbringt. \*
+
+###### Art. 19b \* Lohnfortzahlung bei Betreuung kranker und verunfallter Kinder
+
+<sup>1</sup> Für die Betreuung eines minderjährigen Kindes, das gemäss dem eidgenössischen Erwerbsersatzgesetz wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, hat die angestellte Person einen Anspruch auf höchstens 14 Wochen Betreuungsurlaub.
+
+<sup>2</sup> Sind beide Eltern erwerbstätig, so hat die angestellte Person Anspruch auf einen Betreuungsurlaub von höchstens sieben Wochen. Sie kann eine abweichende Aufteilung des Urlaubs beantragen.
+
+<sup>3</sup> Die Lohnfortzahlung richtet sich nach dem Erwerbseinkommen bei Beginn des Anspruchs.
+
+<sup>4</sup> Die Erwerbsausfallentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz geht an den Kanton, soweit er die volle Gehaltszahlung erbringt.
 
 ###### Art. 20 Lohnfortzahlung bei Militär-, Zivilschutz- und zivilem Ersatzdienst \*
 
@@ -242,7 +256,7 @@ Vom 05.05.2002 (Stand 01.07.2018)
 - g. \* die ordentlichen Staats- und Jugendanwältinnen und -anwälte;
 - h. \* die ordentlichen Gerichtsschreiberinnen und -schreiber;
 - i. \* die ständigen Mitglieder der Kindes- und Erwachsenenschutzbehörde;
-- j. \* der Präsident bzw. die Präsidentin sowie der Vizepräsident bzw. die Vizepräsidentin der Kantonalen Schlichtungsbehörde.
+- j. \* der Präsident bzw. die Präsidentin sowie der Vizepräsident bzw. die Vizepräsidentin der Schlichtungsbehörde.
 
 ###### Art. 29 Arbeitszeit
 
@@ -486,6 +500,14 @@ Vom 05.05.2002 (Stand 01.07.2018)
 
 <sup>2</sup> Im Übrigen gelten die Änderungen für alle bestehenden Anstellungsverhältnisse ab Inkrafttreten.
 
+###### Art. 58b \* Übergangsbestimmung zu den Änderungen vom 1. Mai 2022
+
+<sup>1</sup> Angestellten, die seit dem 1. Januar 2021 einen Vaterschaftsurlaub von zwei Wochen bezogen haben, wird die volle Lohnfortzahlung gemäss Artikel 19a ausgerichtet.
+
+<sup>2</sup> Angestellten, die seit dem 1. Juli 2021 einen Betreuungsurlaub bezogen haben, wird die volle Lohnfortzahlung gemäss Artikel 19b ausgerichtet.
+
+<sup>3</sup> Die volle Lohnfortzahlung setzt voraus, dass sich die angestellte Person im Zeitpunkt des Inkrafttretens der Änderungen vom 1. Mai 2022 in einem ungekündigten Arbeitsverhältnis zum Kanton befindet.
+
 ###### Art. 59 Vollzug
 
 <sup>1</sup> Der Regierungsrat bzw. die Verwaltungskommission der Gerichte ist mit dem Vollzug beauftragt.
@@ -625,6 +647,16 @@ SBE VIII/4 238
 | 01.05.2016 | 01.08.2017 | Art. 57 | aufgehoben | SBE 2017 11 |
 | 01.05.2016 | 01.08.2017 | Art. 58a | eingefügt | SBE 2017 11 |
 | 07.05.2017 | 01.07.2018 | Art. 28 Abs. 1, j. | eingefügt | SBE 2017 16 |
+| 05.09.2021 | 01.07.2022 | Art. 14 Abs. 2 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 28 Abs. 1, j. | geändert | SBE 2022 10 |
+| 01.05.2022 | 01.07.2022 | Art. 19 Abs. 2 | geändert | SBE 2022 27 |
+| 01.05.2022 | 01.07.2022 | Art. 19a | Sachüberschrift geänd. | SBE 2022 27 |
+| 01.05.2022 | 01.07.2022 | Art. 19a Abs. 1 | geändert | SBE 2022 27 |
+| 01.05.2022 | 01.07.2022 | Art. 19a Abs. 2 | aufgehoben | SBE 2022 27 |
+| 01.05.2022 | 01.07.2022 | Art. 19a Abs. 3 | eingefügt | SBE 2022 27 |
+| 01.05.2022 | 01.07.2022 | Art. 19a Abs. 4 | eingefügt | SBE 2022 27 |
+| 01.05.2022 | 01.07.2022 | Art. 19b | eingefügt | SBE 2022 27 |
+| 01.05.2022 | 01.07.2022 | Art. 58b | eingefügt | SBE 2022 27 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -654,6 +686,7 @@ SBE VIII/4 238
 | Art. 11\* Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 399 |
 | Art. 12 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 399 |
 | Art. 14 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 399 |
+| Art. 14 Abs. 2 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
 | Art. 18 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
 | Art. 18 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
 | Art. 18 Abs. 2 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
@@ -663,8 +696,15 @@ SBE VIII/4 238
 | Art. 19 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
 | Art. 19 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
 | Art. 19 Abs. 2 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 19 Abs. 2 | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 27 |
 | Art. 19 Abs. 3 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
 | Art. 19a | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 19a | 01.05.2022 | 01.07.2022 | Sachüberschrift geänd. | SBE 2022 27 |
+| Art. 19a Abs. 1 | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 27 |
+| Art. 19a Abs. 2 | 01.05.2022 | 01.07.2022 | aufgehoben | SBE 2022 27 |
+| Art. 19a Abs. 3 | 01.05.2022 | 01.07.2022 | eingefügt | SBE 2022 27 |
+| Art. 19a Abs. 4 | 01.05.2022 | 01.07.2022 | eingefügt | SBE 2022 27 |
+| Art. 19b | 01.05.2022 | 01.07.2022 | eingefügt | SBE 2022 27 |
 | Art. 20 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
 | Art. 20 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
 | Art. 20 Abs. 2 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
@@ -695,6 +735,7 @@ SBE VIII/4 238
 | Art. 28 Abs. 1, h. | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
 | Art. 28 Abs. 1, i. | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
 | Art. 28 Abs. 1, j. | 07.05.2017 | 01.07.2018 | eingefügt | SBE 2017 16 |
+| Art. 28 Abs. 1, j. | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
 | Art. 33 | 02.05.2004 | 07.05.2006 | totalrevidiert | SBE IX/2 122 |
 | Art. 36 | 01.05.2016 | 01.08.2017 | aufgehoben | SBE 2017 11 |
 | Art. 37 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
@@ -747,6 +788,7 @@ SBE VIII/4 238
 | Art. 56 Abs. 1 | 02.05.2004 | 07.05.2006 | geändert | SBE IX/2 122 |
 | Art. 57 | 01.05.2016 | 01.08.2017 | aufgehoben | SBE 2017 11 |
 | Art. 58a | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 58b | 01.05.2022 | 01.07.2022 | eingefügt | SBE 2022 27 |
 
 [^1]: GS III A/2
 [^2]: SR 834.1
