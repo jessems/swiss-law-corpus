@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20220101-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20220701/it/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20220701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza dell’UFCOM<br>sui servizi di telecomunicazione e gli elementi d’indirizzo**[^1]**
 
-del 9 dicembre 1997 (Stato 1° gennaio 2022)
+del 9 dicembre 1997 (Stato 1° luglio 2022)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -41,7 +41,7 @@ Allegato 1
 
 - 1. Prescrizioni tecniche e amministrative relative alla gestione e alla messa a disposizione dei dati elenco dei fornitori del servizio telefonico pubblico (7<sup>a</sup> edizione)
 - 2. Prescrizioni tecniche e amministrative relative alla qualità del servizio universale (9<sup>a</sup> edizione)
-- 3. Prescrizioni tecniche e amministrative relative all’istradamento e alla localizzazione delle chiamate d’emergenza (15<sup>a</sup> edizione)
+- 3. Prescrizioni tecniche e amministrative relative all’istradamento e alla localizzazione delle chiamate d’emergenza (16<sup>a</sup> edizione)
 - 4. Prescrizioni tecniche e amministrative relative alle interfacce per l’accesso alle reti e ai servizi di telecomunicazione (7<sup>a</sup> edizione)
 - 5. ...
 - 6. Prescrizioni tecniche e amministrative relative alle proprietà delle interfacce del servizio universale (7<sup>a</sup> edizione)
