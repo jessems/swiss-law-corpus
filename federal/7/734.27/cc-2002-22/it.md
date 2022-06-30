@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Ordinanza del 7 novembre 2001 concernente gli impianti elettrici a bassa tensione (Ordinanza sugli impianti a bassa tensione, OIBT)"
 short: "OIBT"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-22-20220101-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2002-22-20220701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente gli impianti elettrici a bassa tensione
 
 (Ordinanza sugli impianti a bassa tensione, OIBT)
 
-del 7 novembre 2001 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 7 novembre 2001 (Stato 1° luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -724,7 +724,7 @@ Allegato
 - 2.3.8 gli impianti elettrici negli edifici e locali destinati ad accogliere molte persone, quali grandi magazzini e negozi per il fai da te con una superficie di vendita superiore a 1200 m<sup>2</sup>, teatri, cinema, padiglioni espositivi, sale da ballo, alberghi e ostelli, pensioni, case vacanza, case per anziani e case di cura, istituti per bambini, ospedali, caserme, scuole, università e simili;
 - 2.3.9 gli impianti elettrici in piccoli esercizi di ristorazione come osterie, bar, take-away e simili con una superficie di vendita inferiore a 1200 m<sup>2</sup> per al massimo 300 persone;
 - 2.3.10 gli impianti elettrici nelle aree di campeggio e nelle zone di attracco per imbarcazioni;
-- 2.3.11 gli impianti elettrici o loro parti con messa al neutro secondo lo schema III, nella misura in cui non siano stati adeguati allo stato attuale della tecnica.
+- 2.3.11 gli impianti elettrici che contengono parti con messa al neutro secondo lo schema III, nella misura in cui non sia applicabile nessun periodo di controllo più breve secondo il presente allegato.
 - 2.4 Sottostanno al controllo ogni dieci anni:
 - 2.4.1 gli impianti elettrici nei locali umidi adibiti ad attività artigianali;
 - 2.4.2 gli impianti elettrici nei locali con pericolo d’incendio, adibiti ad attività artigianali;
