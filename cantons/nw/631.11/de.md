@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "631.11"
 title: "Vollzugsverordnung zum Gewässergesetz"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/210860/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/229649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12584"
 format: "pdf"
 ---
@@ -13,13 +13,12 @@ format: "pdf"
 Vollzugsverordnung
 zum Gewässergesetz
 (Gewässerverordnung, GewV)
-vom 13. Oktober 2020 (Stand 1. November 2020)
+vom 13. Oktober 2020 (Stand 1. Juli 2022)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung des Gesetzes vom 12. Februar 2020 über die Gewässer (Gewässergesetz,
 GewG)1),
 beschliesst:
-
 1 Allgemeine Bestimmungen
 § 1
 
@@ -68,7 +67,7 @@ SR 814.20
 1
 
 631.11
-Das Amt für Gefahrenmanagement ist für die Erstellung und Nachführung zuständig.
+Das Amt für Naturgefahren ist für die Erstellung und Nachführung zuständig. *
 3
 
 Werden Gewässerräume, Abflusswege, Abflusskorridore oder Hochwasserentlastungsgebiete im Rahmen eines Wasserbauprojektes festgelegt, haben die Gesuchstellerinnen oder Gesuchsteller die digitalen
@@ -119,12 +118,13 @@ Das Amt für Umwelt ist für die Erstellung und Nachführung zuständig.
 2 Wasserbau
 2.1 Allgemeine Bestimmungen
 § 4
-1
 
 Zuständigkeit
-1. Baudirektion
+1. Landwirtschafts- und Umweltdirektion *
 
-Die Baudirektion ist die für den Wasserbau zuständige Direktion.
+Die Landwirtschafts- und Umweltdirektion ist die für den Wasserbau
+zuständige Direktion. *
+1
 
 Sie kann Richtlinien erlassen, insbesondere zu:
 1.
@@ -147,10 +147,10 @@ den Mindestanforderungen des Kantons für Beiträge an Wasserbauprojekte.
 3.
 § 5
 
-2. Amt für Gefahrenmanagement
+2. Amt für Naturgefahren *
 
-Das Amt für Gefahrenmanagement ist für alle kantonalen Aufgaben im
-Wasserbau zuständig, sofern diese nicht einer anderen Instanz übertragen sind.
+Das Amt für Naturgefahren ist für alle kantonalen Aufgaben im
+Wasserbau zuständig, sofern diese nicht einer anderen Instanz übertragen sind. *
 1
 
 Es erteilt die Zustimmung zu Ersatzmassnahmen und Abgeltungen gemäss Art. 16 GewG4).
@@ -167,11 +167,11 @@ Die Fachkommission für Naturgefahren hat im Bereich des Wasserbaus die gleichen
 
 Zusammenarbeit
 
-Das Amt für Umwelt berät bei wichtigen Anliegen zu Oberflächengewässern das Amt für Gefahrenmanagement.
+Das Amt für Umwelt berät bei wichtigen Anliegen zu Oberflächengewässern das Amt für Naturgefahren. *
 1
 
-Das Amt für Gefahrenmanagement holt bei Wasserbauprojekten eine
-Stellungnahme des Amtes für Umwelt ein; das Amt für Umwelt kann Anträge stellen.
+Das Amt für Naturgefahren holt bei Wasserbauprojekten eine Stellungnahme des Amtes für Umwelt ein; das Amt für Umwelt kann Anträge
+stellen. *
 2
 
 § 8
@@ -400,19 +400,19 @@ SR 814.201
 6
 
 631.11
-§ 18
+5. *
 
-3. Baudirektion
+6. *
 
-Die Baudirektion ist zuständig für:
-1.
 die Erteilung von Ausnahmebewilligungen für die Verbauung und
 Korrektion von Fliessgewässern im überbauten Gebiet (Art. 37
-Abs. 3 GSchG12)) sowie die Überdeckung oder Eindolung von
+Abs. 3 GSchG) sowie die Überdeckung oder Eindolung von
 Fliessgewässern (Art. 38 Abs. 2 GSchG);
-2.
 die Bewilligung von Schüttungen in Seen (Art. 39 Abs. 2 GSchG).
-1
+
+§ 18 *
+
+…
 
 § 19
 
@@ -431,7 +431,7 @@ zufallenden Aufgaben, soweit sie nicht einer anderen Instanz übertragen sind.
 5. Amt für Landwirtschaft
 
 Das Amt für Landwirtschaft ist die Gewässerschutzfachstelle für
-Betriebe mit Nutztierhaltung (Art. 14 GSchG13)), die Düngerberatungsstelle (Art. 51 GSchG) und die Ansprechstelle des Bundes für Anliegen
+Betriebe mit Nutztierhaltung (Art. 14 GSchG12)), die Düngerberatungsstelle (Art. 51 GSchG) und die Ansprechstelle des Bundes für Anliegen
 des Gewässerschutzes in der Landwirtschaft.
 1
 
@@ -441,19 +441,18 @@ die Beratung und fachtechnische Unterstützung der mit dem
 Vollzug der Gewässerschutzgesetzgebung beauftragten Behörden und Privaten in der Landwirtschaft;
 2.
 die gewässerschutzrechtliche Bewilligung für die Erstellung und
-Änderung von landwirtschaftlichen Bauten und Anlagen ausserhalb der Bauzone einschliesslich ober- und unterirdischer Versickerungsanlagen (Art. 71 Abs. 2 Ziff. 1 und 3 GewG14) sowie
+Änderung von landwirtschaftlichen Bauten und Anlagen ausserhalb der Bauzone einschliesslich ober- und unterirdischer Versickerungsanlagen (Art. 71 Abs. 2 Ziff. 1 und 3 GewG13) sowie
 Art. 19 Abs. 2 GSchG);
 3.
 die Sicherstellung der periodischen Kontrolle von Lagereinrichtungen und technischen Aufbereitungsanlagen für Hofdünger sowie
 von Raufuttersilos (Art. 15 Abs. 2 GSchG).
 2
 
-SR 814.20
-SR 814.20
-14)
-NG 631.1
 12)
 13)
+
+SR 814.20
+NG 631.1
 
 7
 
@@ -465,7 +464,7 @@ Reglement über die Siedlungsentwässerung
 Die Gemeinden regeln im Siedlungsentwässerungsreglement insbesondere:
 1.
 die Festlegung der Zuleitungen zur öffentlichen Kanalisation innerhalb des Bereichs öffentlicher Kanalisationen gemäss Art. 86
-Abs. 2 Ziff. 1 GewG15);
+Abs. 2 Ziff. 1 GewG14);
 2.
 das Verfahren betreffend Anschlusspflicht;
 3.
@@ -521,7 +520,7 @@ die Entnahme von Material aus Gewässern;
 das Einbringen von Material in Gewässer;
 1
 
-15)
+14)
 
 8
 
@@ -581,11 +580,11 @@ alle unbekannten Nutzungsarten.
 
 2. Ausschreibung
 
-Unterliegt die Übertragung des Gewässernutzungsrechts der Ausschreibungspflicht gemäss der Binnenmarktgesetzgebung 16), hat die
+Unterliegt die Übertragung des Gewässernutzungsrechts der Ausschreibungspflicht gemäss der Binnenmarktgesetzgebung 15), hat die
 entsprechende Veröffentlichung vor Erteilung der Projektierungsbewilligung zu erfolgen.
 1
 
-16)
+15)
 
 SR 943.02
 
@@ -651,10 +650,10 @@ die Konzessionsgebühren und amtlichen Kosten.
 b) längere Konzessionsdauer
 
 Der Regierungsrat kann Konzessionen gemäss § 25 im Sinne von
-Art. 118 Abs. 2 GewG17) auf höchstens 40 Jahren befristen.
+Art. 118 Abs. 2 GewG16) auf höchstens 40 Jahren befristen.
 1
 
-17)
+16)
 
 NG 631.1
 
@@ -665,7 +664,7 @@ NG 631.1
 
 Ausnahmen von der Konzessionspflicht
 
-Als Ausnahmen im Sinne von Art. 100 Abs. 1 GewG18) bedürfen folgende Nutzungen öffentlicher Gewässer keiner Konzession:
+Als Ausnahmen im Sinne von Art. 100 Abs. 1 GewG17) bedürfen folgende Nutzungen öffentlicher Gewässer keiner Konzession:
 1.
 Materialentnahmen aus Gewässern im Rahmen von nicht
 gewerblichen, wasserbaulichen Unterhaltsmassnahmen;
@@ -681,7 +680,7 @@ Bauten und Anlagen wie Stege, Pfähle, Uferschutzmauern, Stützmauern und dergle
 Nutzung von Seegebiet über öffentlichem Grund
 
 Im Seegebiet über öffentlichem Grund dürfen als Ausnahmen im Sinne
-von Art. 101 Abs. 1 GewG19) folgende Nutzungen ohne öffentliches Interesse zugelassen werden:
+von Art. 101 Abs. 1 GewG18) folgende Nutzungen ohne öffentliches Interesse zugelassen werden:
 1.
 Hinterfüllung von Spundwänden, sofern diese für die Befestigung
 bestehender Ufermauern beziehungsweise zur Sicherung der
@@ -705,17 +704,17 @@ ausnahmsweise grössere Steganlagen erstellt werden, sofern keine öffentlichen 
 Schiffsstandplätze ausserhalb von Hafenanlagen
 
 Neue Schiffsstandplätze dürfen als Ausnahmen im Sinne von Art. 102
-Abs. 1 GewG20) ausserhalb von Hafenanlagen erstellt werden:
+Abs. 1 GewG19) ausserhalb von Hafenanlagen erstellt werden:
 1.
 innerhalb von Bauzonen mindestens ein Standplatz je Grundstück mit Seeanstoss, jedoch je Grundstück höchstens ein Standplatz je 18 m Seeanstoss;
 1
 
 NG 631.1
 NG 631.1
-20)
-NG 631.1
-18)
 19)
+NG 631.1
+17)
+18)
 
 11
 
@@ -744,7 +743,7 @@ die für die Belange der Wasserversorgung zuständige Direktion.
 
 2. Justiz- und Sicherheitsdirektion
 
-Die Justiz- und Sicherheitsdirektion ist die für den Vollzug der eidgenössischen Verordnung über die Sicherstellung der Trinkwasserversorgung in schweren Mangellagen (VTM) 21) zuständige Direktion; ausgenommen sind die Aufgaben gemäss Art. 4 Abs. 1 und 4 sowie Art. 9
+Die Justiz- und Sicherheitsdirektion ist die für den Vollzug der eidgenössischen Verordnung über die Sicherstellung der Trinkwasserversorgung in schweren Mangellagen (VTM) 20) zuständige Direktion; ausgenommen sind die Aufgaben gemäss Art. 4 Abs. 1 und 4 sowie Art. 9
 Abs. 2 VTM.
 1
 
@@ -777,7 +776,7 @@ die Finanzierung;
 die Trinkwasserversorgung in Notlagen.
 1
 
-21)
+20)
 
 SR 531.32
 
@@ -791,7 +790,7 @@ SR 531.32
 1. Kantonale Ordnungsbussenverordnung
 
 Die Vollzugsverordnung über die kantonalrechtlichen Ordnungsbussen
-(Kantonale Ordnungsbussenverordnung, kOBV) 22) wird wie folgt geändert: …
+(Kantonale Ordnungsbussenverordnung, kOBV) 21) wird wie folgt geändert: …
 1
 
 § 40
@@ -800,7 +799,7 @@ Die Vollzugsverordnung über die kantonalrechtlichen Ordnungsbussen
 
 Der Anhang Gebührentarif zur Vollzugsverordnung vom 4. Dezember
 2001 zum Gesetz über die amtlichen Kosten (Gebührenverordnung,
-GebV)23) wird wie folgt geändert:
+GebV)22) wird wie folgt geändert:
 1
 
 § 41
@@ -808,7 +807,7 @@ GebV)23) wird wie folgt geändert:
 3. Planungs- und Bauverordnung
 
 Die Vollzugsverordnung vom 25. November 2014 zum Planungs- und
-Baugesetz (Planungs- und Bauverordnung, PBV) 24) wird wie folgt geändert: …
+Baugesetz (Planungs- und Bauverordnung, PBV) 23) wird wie folgt geändert: …
 1
 
 § 42
@@ -816,14 +815,14 @@ Baugesetz (Planungs- und Bauverordnung, PBV) 24) wird wie folgt geändert: …
 4. Kantonale Waldverordnung
 
 Die Vollzugsverordnung vom 25. Mai 1999 über den Wald (Kantonale
-Waldverordnung, kWaV)25) wird wie folgt geändert: …
+Waldverordnung, kWaV)24) wird wie folgt geändert: …
 1
 
 § 43
 
 5. Kantonale Umweltschutzverordnung
 
-Der Anhang der Vollzugsverordnung vom 12. Juli 2005 zum kantonalen Umweltschutzgesetz (Kantonale Umweltschutzverordnung, kUSV) 26)
+Der Anhang der Vollzugsverordnung vom 12. Juli 2005 zum kantonalen Umweltschutzgesetz (Kantonale Umweltschutzverordnung, kUSV) 25)
 wird wie folgt geändert: …
 1
 
@@ -831,22 +830,22 @@ wird wie folgt geändert: …
 
 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung vom 16. Juni 2009 zum kantonalen Gewässerschutzgesetz (Kantonale Gewässerschutzverordnung, kGSchV) 27)
+Die Vollzugsverordnung vom 16. Juni 2009 zum kantonalen Gewässerschutzgesetz (Kantonale Gewässerschutzverordnung, kGSchV) 26)
 wird aufgehoben.
 1
 
 NG 261.11
 NG 265.11
-24)
-NG 611.11
-25)
-NG 831.11
-26)
-NG 721.11
-27)
-A 2009, 1109
-22)
 23)
+NG 611.11
+24)
+NG 831.11
+25)
+NG 721.11
+26)
+A 2009, 1109
+21)
+22)
 
 13
 
@@ -861,7 +860,6 @@ Diese Vollzugsverordnung tritt am 1. November 2020 in Kraft.
 14
 
 631.11
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -883,10 +881,109 @@ Erstfassung
 
 A 2020, 2031
 
+21.06.2022
+
+01.07.2022
+
+§ 2 Abs. 3
+
+geändert
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§4
+
+Titel geändert
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ 4 Abs. 1
+
+geändert
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§5
+
+Titel geändert
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ 5 Abs. 1
+
+geändert
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ 7 Abs. 1
+
+geändert
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ 7 Abs. 2
+
+geändert
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ 17 Abs. 2, 5.
+
+eingefügt
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ 17 Abs. 2, 6.
+
+eingefügt
+
+2022-023
+
+21.06.2022
+
+01.07.2022
+
+§ 18
+
+aufgehoben
+
+2022-023
+
 15
 
 631.11
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -908,4 +1005,124 @@ Erstfassung
 
 A 2020, 2031
 
+§ 2 Abs. 3
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+2022-023
+
+§4
+
+21.06.2022
+
+01.07.2022
+
+Titel geändert
+
+2022-023
+
+§ 4 Abs. 1
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+2022-023
+
+§5
+
+21.06.2022
+
+01.07.2022
+
+Titel geändert
+
+2022-023
+
+§ 5 Abs. 1
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+2022-023
+
+§ 7 Abs. 1
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+2022-023
+
+§ 7 Abs. 2
+
+21.06.2022
+
+01.07.2022
+
+geändert
+
+2022-023
+
+§ 17 Abs. 2, 5.
+
+21.06.2022
+
+01.07.2022
+
+eingefügt
+
+2022-023
+
+§ 17 Abs. 2, 6.
+
+21.06.2022
+
+01.07.2022
+
+eingefügt
+
+2022-023
+
+§ 18
+
+21.06.2022
+
+01.07.2022
+
+aufgehoben
+
+2022-023
+
 16
+
+Anhang
+Verbindliche Normen zum Gewässerschutz
+Folgende Normen sind gemäss Art. 73 Abs. 1 GewG1 verbindlich:
+1. Schweizer Norm SN 592000:2012 „Anlagen für die Liegenschaftsentwässerung – Planung und Ausführung“ des Verbandes Schweizer Abwasser und Gewässerschutzfachleute (VSA) und des
+Schweizerisch-Lichtensteinischen Gebäudetechnikverbandes
+(suissetec), Ausgabe 2012;
+2. Schweizer Norm SN EN 752:2008 „Entwässerungssysteme ausserhalb von Gebäuden“ des
+Schweizerischen Ingenieur- und
+Architektenvereins Zürich (SIA), Ausgabe 2008;
+3. Schweizer Norm SN 533190 „Kanalisationen“ (SIA 190) des Schweizerischen Ingenieur- und Architektenvereins Zürich (SIA), Ausgabe
+2000;
+4. Schweizer Norm SN 640340a "Strassenentwässerung" des
+Schweizerischen Verbandes der Strassen- und Verkehrsfachleute
+(VSS), Ausgabe 2003.
+
+___________________
+1
+
+NG 631.1
