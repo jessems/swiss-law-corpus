@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/211/1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/211/1/versions/2183/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/211/1/versions/2624/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7494"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel \*
 
 (Kantonales Jagdgesetz)
 
-Vom 06.05.1979 (Stand 01.01.2016)
+Vom 06.05.1979 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 6. Mai 1979)[^1]
 
@@ -33,7 +33,7 @@ Vom 06.05.1979 (Stand 01.01.2016)
 
 <sup>1</sup> Dem Kanton obliegen insbesondere folgende Aufgaben:
 
-- a. Regelung und Planung der Jagd gemäss Artikel 3 Absatz 1 des Bundesgesetzes sowie Überwachung des Jagdwesens;
+- a. Regelung und Planung der Jagd gemäss Artikel 3 Absatz 1 des Bundesgesetzes[^2] sowie Überwachung des Jagdwesens;
 - b. die Jagdverwaltung, die Jagdpolizei und die Organisation der Wildhut;
 - c. die Erhaltung eines gesunden Wildbestandes;
 - d. die Erhaltung geschützter Wild- und Vogelarten;
@@ -41,11 +41,11 @@ Vom 06.05.1979 (Stand 01.01.2016)
 
 ###### Art. 4 \* Verhütung von Wildschäden
 
-<sup>1</sup> Der Kanton sorgt dafür, dass der Wildbestand auf einem für die Land- und Forstwirtschaft erträglichen Mass gehalten wird. Der am Wald verursachte Wildschaden darf die Verjüngung mit standortsgemässen Baumarten nicht gefährden. Der Regierungsrat trifft Massnahmen zur Verhütung von Wildschäden. Er kann jederzeit Massnahmen gegen einzelne geschützte oder jagdbare Tiere, welche erhebliche Schäden anrichten, anordnen oder bewilligen. Ausgenommen sind geschützte Tiere, die der Bundesrat nach Artikel 13 Absatz 4 des Bundesgesetzes bestimmt. Die einschlägigen Bestimmungen des Kantonalen Waldgesetzes[^2] bleiben vorbehalten.
+<sup>1</sup> Der Kanton sorgt dafür, dass der Wildbestand auf einem für die Land- und Forstwirtschaft erträglichen Mass gehalten wird. Der am Wald verursachte Wildschaden darf die Verjüngung mit standortsgemässen Baumarten nicht gefährden. Der Regierungsrat trifft Massnahmen zur Verhütung von Wildschäden. Er kann jederzeit Massnahmen gegen einzelne geschützte oder jagdbare Tiere, welche erhebliche Schäden anrichten, anordnen oder bewilligen. Ausgenommen sind geschützte Tiere, die der Bundesrat nach Artikel 13 Absatz 4 des Bundesgesetzes bestimmt. Die einschlägigen Bestimmungen des Kantonalen Waldgesetzes[^3] bleiben vorbehalten.
 
 ###### Art. 4a \* Vergütung von Wildschäden
 
-<sup>1</sup> Der Kanton entschädigt angemessen die durch jagdbares Wild verursachten Schäden an Wald, landwirtschaftlichen Kulturen und Nutztieren. Ausgenommen sind Schäden durch Tiere, gegen welche nach Artikel 12 Absatz 3 des Bundesgesetzes sowie Artikel 9 Absatz 1 der Jagdverordnung[^3] Selbsthilfemassnahmen ergriffen werden dürfen. Eine Entschädigung wird abgelehnt, wenn der Geschädigte die ihm zumutbaren Abwehrmassnahmen nicht getroffen hat. Bund und Kanton entschädigen den durch bestimmte geschützte Wildarten verursachten Schaden im Rahmen der Bundesgesetzgebung (Art. 13 Abs. 4 Bundesgesetz).
+<sup>1</sup> Der Kanton entschädigt angemessen die durch jagdbares Wild verursachten Schäden an Wald, landwirtschaftlichen Kulturen und Nutztieren. Ausgenommen sind Schäden durch Tiere, gegen welche nach Artikel 12 Absatz 3 des Bundesgesetzes sowie Artikel 9 Absatz 1 der Jagdverordnung[^4] Selbsthilfemassnahmen ergriffen werden dürfen. Eine Entschädigung wird abgelehnt, wenn der Geschädigte die ihm zumutbaren Abwehrmassnahmen nicht getroffen hat. Bund und Kanton entschädigen den durch bestimmte geschützte Wildarten verursachten Schaden im Rahmen der Bundesgesetzgebung (Art. 13 Abs. 4 Bundesgesetz).
 
 ###### Art. 4b \* Finanzierung der Entschädigungen für Wildschadenverhütung und -vergütung
 
@@ -54,7 +54,7 @@ Vom 06.05.1979 (Stand 01.01.2016)
 - a. durch einen jährlichen Zuschlag von maximal 10 Prozent zur Patenttaxe;
 - b. durch einen jährlichen Beitrag von 10 Prozent aus den Einnahmen, die der Kanton aus dem Wildabschuss erzielt.
 
-<sup>2</sup> Über die Verhütung und Vergütung von Wildschäden erlässt der Landrat eine Verordnung[^4].
+<sup>2</sup> Über die Verhütung und Vergütung von Wildschäden erlässt der Landrat eine Verordnung[^5].
 
 ###### Art. 5 Zuständigkeit des Landrates
 
@@ -92,7 +92,7 @@ Vom 06.05.1979 (Stand 01.01.2016)
 
 <sup>3</sup> Dem Regierungsrat steht das Recht zu, im Interesse der Jagd, des Naturschutzes, der Land- und Forstwirtschaft und der Gesundheit von Mensch und Tier einschränkende Verfügungen zu erlassen.
 
-<sup>4</sup> Zum Schutze bestimmter Wildarten oder zur allgemeinen Wildhege kann der Regierungsrat, nach Anhören der betroffenen Gemeinden, Schongebiete, Schutzzonen und Vogelschutzgebiete schaffen. \*
+<sup>4</sup> Zum Schutze bestimmter Wildarten oder zur allgemeinen Wildhege kann der Regierungsrat, nach Anhören der betroffenen Gemeinden, der Bevölkerung und der Interessenverbände, Schongebiete, Schutzzonen, Vogelschutzgebiete und Wildruhezonen schaffen. Die Gesamtfläche der Wildruhezonen orientiert sich an vergleichbaren Kantonen und Regionen. \*
 
 ###### Art. 8 Jagdkommission
 
@@ -124,7 +124,7 @@ Vom 06.05.1979 (Stand 01.01.2016)
 
 ###### Art. 10a \* Rechtsschutz
 
-<sup>1</sup> Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungserlasse richtet sich unter Vorbehalt der nachfolgenden Abweichung nach dem Verwaltungsrechtspflegegesetz[^5].
+<sup>1</sup> Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungserlasse richtet sich unter Vorbehalt der nachfolgenden Abweichung nach dem Verwaltungsrechtspflegegesetz[^6].
 
 <sup>2</sup> Die Frist zur Erhebung von Beschwerden beim zuständigen Departement gegen Schätzungsentscheide betreffend die Vergütung von Wildschäden beträgt zehn Tage.
 
@@ -136,7 +136,7 @@ Vom 06.05.1979 (Stand 01.01.2016)
 
 <sup>1</sup> Dieses Gesetz tritt am 1. Juli 1980 in Kraft.
 
-<sup>2</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Bestimmungen, insbesondere das Vollziehungsgesetz vom 5. Mai 1963[^6] zum Bundesgesetz über Jagd und Vogelschutz sowie der Beschluss der Landsgemeinde vom 3. Mai 1959[^7] betreffend Bannung des Gebietes Bergli-Bitziberg in der Gemeinde Glarus gegen jegliche Jagd, aufgehoben.
+<sup>2</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Bestimmungen, insbesondere das Vollziehungsgesetz vom 5. Mai 1963[^7] zum Bundesgesetz über Jagd und Vogelschutz sowie der Beschluss der Landsgemeinde vom 3. Mai 1959[^8] betreffend Bannung des Gebietes Bergli-Bitziberg in der Gemeinde Glarus gegen jegliche Jagd, aufgehoben.
 
 SBE I/8 258
 
@@ -168,6 +168,7 @@ SBE I/8 258
 | 07.05.2006 | 07.05.2006 | Art. 10a | totalrevidiert | SBE X/1 50 |
 | 04.05.2008 | 01.01.2009 | Art. 10a | totalrevidiert | SBE X/7 518 |
 | 03.05.2015 | 01.01.2016 | Art. 9a | eingefügt | SBE 2015 34 |
+| 05.09.2021 | 01.07.2022 | Art. 7 Abs. 4 | geändert | SBE 2022 24 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -189,6 +190,7 @@ SBE I/8 258
 | Art. 5 Abs. 2, g. | 07.05.1989 | 01.07.1989 | eingefügt | SBE IV/1 58 |
 | Art. 6 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 50 |
 | Art. 7 Abs. 4 | 07.05.1989 | 01.07.1989 | geändert | SBE IV/1 58 |
+| Art. 7 Abs. 4 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 24 |
 | Art. 8 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 50 |
 | Art. 9 | 07.05.1989 | 01.07.1989 | totalrevidiert | SBE IV/1 58 |
 | Art. 9 | 05.05.2002 | 01.07.2002 | totalrevidiert | SBE VIII/4 257 |
@@ -199,9 +201,10 @@ SBE I/8 258
 | Art. 10a | 04.05.2008 | 01.01.2009 | totalrevidiert | SBE X/7 518 |
 
 [^1]: Genehmigt vom Bundesrat am 10. August 1979
-[^2]: GS IX E/1/1
-[^3]: GS VI E/211/2
-[^4]: GS VI E/211/3
-[^5]: GS III G/1
-[^6]: N 27 1709
-[^7]: N 23 1359
+[^2]: SR 922.0
+[^3]: GS IX E/1/1
+[^4]: GS VI E/211/2
+[^5]: GS VI E/211/3
+[^6]: GS III G/1
+[^7]: N 27 1709
+[^8]: N 23 1359
