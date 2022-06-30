@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2021-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fdd47127-67d5-453f-a483-d0004e58579a/html"
+version: "2022-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8d0c116f-ab8f-4e8f-a3a3-bc68b56a9db7/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "portal-html"
 ---
@@ -181,13 +181,13 @@ arrête
   - 1. Suspension ou révocation d'un arrêté d'expulsion : Fr. 35.- à Fr. 190.-
   - 2. Sauf-conduit délivré à une personne expulsée : Fr. 20.- à Fr. 150.-
   - 3. Démarches en vue de libération des liens d'allégeance à l'égard d'un pays étranger : Fr. 40.- à Fr. 230.-
-  - 4. Attestation de nationalité : Fr. 20.- à Fr. 50.-
-  - 5. Prononcé d'adoption : Fr. 75.- à Fr. 750.-
-  - 6. Autorisation de changer de nom : Fr. 150.- à Fr. 3000.-
-  - 7. Autorisation de changer de prénom : Fr. 75.- à Fr. 1500.-
-  - 8. Rectification d'actes de l'état civil lorsque l'erreur n'est pas imputable à l'officier de l'état civil : Fr. 40.- à Fr. 950.-
-  - 9. Décision en matière d'état civil, en cas de procédure ou sur recours (art. 19 et 20 Ord. féd. du 1er juin 1953) : Fr. 65.- à Fr. 450.-
-  - 10. Photocopie d'acte d'état civil : Fr. 10.- à Fr. 35.-
+  - 4. ...
+  - 5. ...
+  - 6. ...
+  - 7. ...
+  - 8. ...
+  - 9. ...
+  - 10. ...
   - 11. Règlement de succession ou d'affaires particulières à l'étranger : Fr. 35.- à Fr. 150.- plus 0,5 % du capital perçu par l'intermédiaire du département
   - 12. Autorisation d'acquérir des immeubles ou des droits réels immobiliers accordés à certaines personnes morales (art. 31, al. 1, LVCC) : Fr. 65.- à Fr. 1500.-
   - 13. Recherches de personnes disparues (en sus des déboursés) : Fr. 15.- à Fr. 65.-
@@ -382,6 +382,10 @@ arrête
 - d. autorisation pour un professionnel de la santé de se faire remplacer Fr. 100.-
 - e. autorisation de pratiquer la procréation médicalement assistée de Fr. 700.- à Fr. 900.-
 - f. prolongation ou renouvellement de l'autorisation de pratiquer pour des professionnels de la santé désireux de poursuivre leur activité professionnelle au-delà de 70 ans Fr. 200.-
+- g. décision d'admission à pratiquer à charge de l'assurance obligatoire de soins pour les médecins Fr. 450.-
+  - 1. ...
+  - 2. ...
+- h. décision d'admission à pratiquer à charge de l'assurance obligatoire de soins pour les autres professionnels de la santé Fr. 450.-
 
 ###### Art.4f Registre des autorisations[^22]
 
@@ -389,7 +393,7 @@ arrête
 
 - a. Mise à jour du registre des intérêts de Fr. 150.- à Fr. 300.-
 
-###### Art.4g Autorisation pour les hôpitaux et cliniques de soins aigus (somatiques et psychiatriques), les centres de traitement et de réadaptation, les établissements médicaux de soins ambulatoires, les centres de procréation médicalement assistée, les maisons de naissance, les établissements médicaux-sociaux et les établissements apparentés, notamment les instituts de radiologie, les laboratoires d'analyses médicales et autres institutions où sont dispensées des prestations médicales sans effet thérapeutique direct) ainsi que les établissements psycho-sociaux médicalisés[^23]
+###### Art.4g Autorisation pour les hôpitaux et cliniques de soins aigus (somatiques et psychiatriques), les centres de traitement et de réadaptation, les établissements médicaux de soins ambulatoires, les centres de procréation médicalement assistée, les maisons de naissance, les établissements médicaux-sociaux et les établissements apparentés, notamment les instituts de radiologie, les laboratoires d'analyses médicales et autres institutions où sont dispensées des prestations médicales sans effet thérapeutique direct), les organisations de soins ainsi que les établissements psychosociaux médicalisés[^23]
 
 <sup>1</sup> Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
 
@@ -401,9 +405,9 @@ arrête
 - d. renouvellement de l'autorisation d'exploiter avec visite de contrôle Fr. 1'500.-
 - e. supplément de visite de contrôle Fr. 250.-/h
 - f. autorisation de diriger pour le responsable de l'exploitation Fr. 600.-
-- g. autorisation de facturer à charge de l'assurance obligatoire de soins
-  - 1. 1<sup>er</sup> examen Fr. 300.-
-  - 2. lors de l'octroi définitif Fr. 450.-
+- g. décision d'admission à pratiquer à charge de l'assurance obligatoire de soins Fr. 450.-
+  - 1. ...
+  - 2. ...
 
 ###### Art.4h Autorisation pour les pharmacies, les drogueries, les commerces d'optique, les organisations de soins à domicile, les organisations d'ergothérapie, de physiothérapie et de diététique, les homes non médicalisés, les services d'ambulances ou d'hélicoptères assurant la prise en charge des urgences préhospitalières et le transport de patients, les entreprises de pompes funèbres[^24]
 
@@ -418,7 +422,7 @@ arrête
   - 1. autorisation de diriger pour le responsable de l'établissement Fr. 600.-
 - g. autorisations spécifiques pour les entreprises de pompes funèbres
   - 1. autorisation d'exhumer Fr. 500.-
-  - 2. déplacement de personnel en relation avec 7.1. Fr. 250.-/h
+  - 2. déplacement de personnel en relation avec la lettre g chiffre 1 Fr. 250.-/h
 
 ###### Art.4i Autorisations liées aux produits thérapeutiques[^25]
 
@@ -697,8 +701,8 @@ arrête
 [^20]: Historique: Modif. 40 du 01.07.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art.4e; entrée en vigueur au 01.01.2021) / Modif. 43 du 06.07.2022 (Introduction Al. 1, g-h; entrée en vigueur au 01.05.2022) / Modif. 44 du 21.09.2022 (Modification Al. 1, g; entrée en vigueur au 02.05.2022; Abrogation Al. 1, g, 1-2; entrée en vigueur au 02.05.2022) / Modif. 46 du 02.07.2025 (Modification Al. 1, g; entrée en vigueur au 02.07.2025)
 [^21]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 [^22]: Historique: Modif. 40 du 01.07.2020 (Introduction Art.4f; entrée en vigueur au 01.01.2021)
-[^23]: Historique: Modif. 40 du 01.07.2020 (Introduction Art.4g; entrée en vigueur au 01.01.2021) / Modif. 43 du 06.07.2022 (Introduction Art.4e, Al. 1, g-h; entrée en vigueur au 01.05.2022; Modification tArt; entrée en vigueur au 01.05.2022; Modification Al. 1, g; entrée en vigueur au 01.05.2022; Abrogation Al. 1, g, 1-2; entrée en vigueur au 01.05.2022)
-[^24]: Historique: Modif. 40 du 01.07.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art.4h; entrée en vigueur au 01.01.2021) / Modif. 43 du 06.07.2022 (Introduction Art.4e, Al. 1, g-h; entrée en vigueur au 01.05.2022; Modification Al. 1, g, 2; entrée en vigueur au 01.05.2022)
+[^23]: Historique: Modif. 40 du 01.07.2020 (Introduction Art.4g; entrée en vigueur au 01.01.2021) / Modif. 43 du 06.07.2022 (Modification tArt; entrée en vigueur au 01.05.2022; Modification Al. 1, g; entrée en vigueur au 01.05.2022; Abrogation Al. 1, g, 1-2; entrée en vigueur au 01.05.2022)
+[^24]: Historique: Modif. 40 du 01.07.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art.4h; entrée en vigueur au 01.01.2021) / Modif. 43 du 06.07.2022 (Modification Al. 1, g, 2; entrée en vigueur au 01.05.2022)
 [^25]: Historique: Modif. 40 du 01.07.2020 (Introduction Art.4i; entrée en vigueur au 01.01.2021)
 [^26]: Historique: Modif. 40 du 01.07.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art.4j; entrée en vigueur au 01.01.2021)
 [^27]: Historique: Modif. 40 du 01.07.2020 (Introduction Art.4k; entrée en vigueur au 01.01.2021)
