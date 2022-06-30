@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111.2"
 title: "Geschäftsordnung des Rats für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne"
 lang: "de"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/134460/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/253785/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24096"
 format: "pdf"
 ---
@@ -15,11 +15,10 @@ format: "pdf"
 
 Geschäftsordnung des Rats für französischsprachige Angelegenheiten
 des Verwaltungskreises Biel/Bienne * (GO RFB)
-vom 31.08.2006 (Stand 01.06.2018)
+vom 31.08.2006 (Stand 01.07.2022)
 
-Der Rat für französischsprachige Angelegenheiten des Verwaltungskreises
-Biel/Bienne,
-gestützt auf Artikel 40 und Artikel 41 Absatz 4 des Gesetzes vom 13. September 2004 über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG)1), *
+Der Rat für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne,
+gestützt auf Artikel 40 und Artikel 41 Absatz 4 des Gesetzes vom 13. September 2004 über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des Verwaltungskreises Biel/Bienne (Sonderstatutsgesetz, SStG)1), *
 beschliesst:
 
 1 Organisation des Rats für französischsprachige Angelegenheiten
@@ -31,8 +30,7 @@ Der Rat für französischsprachige Angelegenheiten des Verwaltungskreises
 Biel/Bienne (RFB) hat seinen Sitz in Biel (Art. 41 Abs. 1 SStG). *
 
 1.2 Büro des RFB *
-Art. 2
-Zusammensetzung und Wahl des Büros
+Art. 2 Zusammensetzung und Wahl des Büros
 1
 Der RFB wählt alle zwei Jahre aus seiner Mitte eine Präsidentin oder einen
 Präsidenten, eine Vizepräsidentin oder einen Vizepräsidenten sowie drei oder
@@ -58,8 +56,7 @@ BSG 102.1
 
 2
 
-Art. 3
-Vorbereitung und Durchführung der Wahl
+Art. 3 Vorbereitung und Durchführung der Wahl
 1
 Die scheidende Präsidentin bzw. der scheidende Präsident ist mit Unterstützung des Generalsekretariats für die Vorbereitung und Durchführung der Wahl
 verantwortlich. Sie oder er legt das Datum und den Ort der Wahl fest und stellt
@@ -74,8 +71,7 @@ dem ältesten Mitglied zu. *
 
 Die Mitglieder des RFB können Kandidatinnen und Kandidaten für die Wahl
 vorschlagen. *
-Art. 4
-Wahlverfahren
+Art. 4 Wahlverfahren
 1
 Die scheidende Präsidentin oder der scheidende Präsident bzw. das älteste
 Mitglied hat den Vorsitz solange inne, bis alle Mitglieder des Büros gewählt
@@ -104,15 +100,11 @@ Für eine Wahl mit offenem Handmehr bedarf es der absoluten Mehrheit der
 Mitglieder des RFB. *
 
 1.3 Befugnisse der Präsidentin oder des Präsidenten und des Büros
-Art. 5
-Präsidentin/Präsident
+Art. 5 Präsidentin/Präsident
 1
 Die Präsidentin oder der Präsident
-a*
-b*
-
-beruft die Mitglieder des RFB zu den Plenarsitzungen ein;
-leitet die Plenarsitzungen;
+a * beruft die Mitglieder des RFB zu den Plenarsitzungen ein;
+b * leitet die Plenarsitzungen;
 
 3
 
@@ -129,13 +121,10 @@ f * informiert die Öffentlichkeit über die Tätigkeiten des RFB, sofern diese
 Aufgabe nicht einem anderen Organ des RFB übertragen ist.
 2
 Die Vizepräsidentin oder der Vizepräsident nimmt die Stellvertretung der Präsidentin oder des Präsidenten wahr, das älteste Mitglied des RFB jene der Vizepräsidentin oder des Vizepräsidenten.
-Art. 6
-Büro
+Art. 6 Büro
 1
 Das Büro
-a*
-
-bereitet alle Geschäfte vor, die dem RFB vorgelegt werden, und kann Anträge stellen;
+a * bereitet alle Geschäfte vor, die dem RFB vorgelegt werden, und kann Anträge stellen;
 b * stellt die Traktandenliste auf und beschliesst das Datum der Plenarsitzungen;
 c * beantragt dem RFB die Zusammensetzung der Kulturkommission, der
 Kommission Bildung, Gesundheit und Soziales und der Ad-hoc-Kommissionen;
@@ -148,42 +137,45 @@ a
 wenn Dringlichkeit herrscht und es unmöglich oder unverhältnismässig
 scheint, eine ausserordentliche Plenarsitzung einzuberufen;
 b * wenn es darauf verzichtet, zu einem Geschäft Stellung zu beziehen, weil
-dieses die französischsprachige Bevölkerung des Verwaltungskreises
-Biel/Bienne nicht besonders betrifft;
-c * wenn ihm das Plenum oder eine Kommission die Antrags- oder Entscheidungsbefugnis abtritt.
+dieses die französischsprachige Bevölkerung des Verwaltungskreises Biel/Bienne nicht besonders betrifft;
+c * wenn ihm das Plenum oder eine Kommission die Antrags- oder Entscheidungsbefugnis abtritt;
+d * wenn es sich um Geschäfte im Zusammenhang mit der Anwendung des
+Bundesgesetzes vom 5. Oktober 2007 über die Landessprachen und die
+Verständigung zwischen den Sprachgemeinschaften (Sprachengesetz,
+SpG)2) handelt.
 3
 Die Beschlüsse des Büros im Sinne von Absatz 2 werden dem RFB zur
 Kenntnis gebracht. *
-4
+2)
 
-Die Mitglieder des Büros, die weder das Präsidium noch das Vizepräsidium
-innehaben, stellen in ihrer Eigenschaft als Stimmenzählerinnen und Stimmenzähler die Abstimmungsresultate fest. *
+SR 441.1
 
 102.111.2
 
 4
 
+4
+
+Die Mitglieder des Büros, die weder das Präsidium noch das Vizepräsidium
+innehaben, stellen in ihrer Eigenschaft als Stimmenzählerinnen und Stimmenzähler die Abstimmungsresultate fest. *
+
 1.4 Rechte und Pflichten der Mitglieder des RFB *
 Art. 7
 1
 Jedes Mitglied des RFB hat das Recht, *
-a*
-b*
+a * Anträge zu Geschäften zu stellen, die vom RFB behandelt werden;
+b * dem RFB die Behandlung eines Geschäfts seiner Wahl zu beantragen;
 c
-
-Anträge zu Geschäften zu stellen, die vom RFB behandelt werden;
-dem RFB die Behandlung eines Geschäfts seiner Wahl zu beantragen;
 an den Abstimmungen und Wahlen teilzunehmen, Änderungsanträge zu
 stellen und Kandidatinnen und Kandidaten vorzuschlagen;
 d
 zu verlangen, dass über kontroverse Fragen abgestimmt wird.
 2
 Die Mitglieder des RFB unterstehen dem Amtsgeheimnis. Artikel 58 Absatz 1
-des Personalgesetzes (PG) vom 16. September 2004 1) und Artikel 43 des Gesetzes vom 4. Juni 2013 über den Grossen Rat (Grossratsgesetz, GRG) 2) gelten sinngemäss. *
+des Personalgesetzes (PG) vom 16. September 20043) und Artikel 43 des Gesetzes vom 4. Juni 2013 über den Grossen Rat (Grossratsgesetz, GRG) 4) gelten sinngemäss. *
 
 1.5 Plenarsitzungen des RFB *
-Art. 8
-Einberufung
+Art. 8 Einberufung
 1
 Der RFB kommt mindestens einmal pro Quartal auf Einladung der Präsidentin
 oder des Präsidenten zu einer Plenarsitzung zusammen. *
@@ -191,9 +183,7 @@ oder des Präsidenten zu einer Plenarsitzung zusammen. *
 
 Eine Einberufung ist ausserdem möglich
 
-a*
-
-auf Verlangen einer kantonalen Direktion, der Staatskanzlei oder einer
+a * auf Verlangen einer kantonalen Direktion, der Staatskanzlei oder einer
 Gemeinde des Verwaltungskreises Biel/Bienne,
 b
 auf Verlangen von mindestens zwei Mitgliedern.
@@ -206,14 +196,9 @@ Die Frist zur Einberufung einer Plenarsitzung kann in dringlichen Fällen, namen
 
 Jedes Mitglied ist zur Teilnahme an den Sitzungen des RFB verpflichtet. Im
 Verhinderungsfall ist die Präsidentin bzw. der Präsident oder das Generalsekretariat zu informieren. *
-Art. 9
-Traktanden
-1
-Der RFB kann nur über traktandierte Gegenstände oder über solche, die aus
-terminlichen Gründen zu Beginn der Sitzung auf die Traktandenliste gesetzt
-werden, gültig befinden. *
-1)
-2)
+
+3)
+4)
 
 BSG 153.01
 BSG 151.21
@@ -222,12 +207,15 @@ BSG 151.21
 
 102.111.2
 
+Art. 9 Traktanden
+1
+Der RFB kann nur über traktandierte Gegenstände oder über solche, die aus
+terminlichen Gründen zu Beginn der Sitzung auf die Traktandenliste gesetzt
+werden, gültig befinden. *
 2
 
 Er kann beschliessen, dass ein bestimmtes Geschäft für eine nächste Plenarsitzung traktandiert werden muss.
-Art. 10
-
-Nichtöffentlichkeit der Plenarsitzungen und Information der Öffentlichkeit
+Art. 10 Nichtöffentlichkeit der Plenarsitzungen und Information der Öffentlichkeit
 1
 Die Plenarsitzungen des RFB sind nicht öffentlich. *
 2
@@ -246,8 +234,7 @@ Absatz 1 bis 3 gelten sinngemäss für die Sitzungen des Büros.
 
 …*
 
-Art. 11
-Vertretungen der Verwaltung, Gäste
+Art. 11 Vertretungen der Verwaltung, Gäste
 1
 Der RFB und das Büro können Vertreterinnen und Vertreter der Kantonsverwaltung oder der Gemeindeverwaltungen an ihre Sitzungen einladen, namentlich, wenn Geschäfte behandelt werden, welche die Schulkoordination mit der
 Westschweiz und dem Kanton Jura betreffen. *
@@ -257,8 +244,7 @@ Sie können auch andere Personen einladen, deren Fachmeinung zur Behandlung eine
 3
 
 Die Personen, die gemäss Absatz 1 und 2 an die Sitzungen eingeladen werden, haben beratende Stimme.
-Art. 12
-Beschlussfähigkeit, Abstimmungen
+Art. 12 Beschlussfähigkeit, Abstimmungen
 1
 Damit das RFB-Plenum beschlussfähig ist, ist die Anwesenheit der Mehrheit
 sämtlicher Ratsmitglieder erforderlich. *
@@ -270,18 +256,18 @@ Einzelfall eine geheime Abstimmung beschliesst. *
 
 Die Beschlüsse werden mit der Mehrheit der abgegebenen Stimmen gefasst
 (Art. 7 Abs. 1 SStG).
-4
-
-Die Präsidentin oder der Präsident nimmt an den Abstimmungen teil und fällt
-bei Stimmengleichheit den Stichentscheid (Art. 38 Abs. 2 SStG).
 
 102.111.2
 
 6
 
+4
+
+Die Präsidentin oder der Präsident nimmt an den Abstimmungen teil und fällt
+bei Stimmengleichheit den Stichentscheid (Art. 38 Abs. 2 SStG).
+
 1.6 Kommissionen des RFB *
-Art. 13
-Kulturkommission *
+Art. 13 Kulturkommission *
 1
 Der RFB bildet aus seiner Mitte die Kulturkommission, die sich aus drei bis
 fünf Mitgliedern zusammensetzt. *
@@ -298,13 +284,13 @@ besetzt. *
 Die Aufgaben und Befugnisse der Kulturkommission werden in einem separaten Reglement festgelegt, das durch den RFB erlassen wird. *
 5
 
-Der RFB stützt seine kulturellen Tätigkeiten auf das von der Kulturkommission
-erarbeitete Kulturleitbild. *
+Der RFB stützt seine kulturellen Tätigkeiten auf das von der Kulturkommission erarbeitete Kulturleitbild. *
 6
 
 Die Kulturkommission kann die Präsidentin oder den Präsidenten oder andere
 Mitglieder des RFB einladen, mit beratender Stimme an ihren Sitzungen teilzunehmen. *
-Art. 13a * Kommission Institutionen und kommunale Zweisprachigkeit
+Art. 13a *
+Kommission Institutionen und kommunale Zweisprachigkeit
 1
 Der RFB setzt in Absprache mit den Gemeinden Biel und Leubringen eine
 ständige Kommission ein, die das Handeln des RFB mit den regionalen Institutionen und mit den zweisprachigen Gemeinden koordiniert.
@@ -312,8 +298,7 @@ ständige Kommission ein, die das Handeln des RFB mit den regionalen Institution
 
 Diese Kommission, die ein gemischtes Organ zwischen dem RFB und diesen
 beiden Einwohnergemeinden ist, wählt ihren Namen und ihre Aufgaben und organisiert sich selbst.
-Art. 14
-Ad-hoc-Kommissionen *
+Art. 14 Ad-hoc-Kommissionen *
 1
 Der RFB kann zur Prüfung oder Vorbereitung bestimmter Geschäfte aus seiner Mitte Ad-hoc-Kommissionen bilden. *
 2
@@ -328,15 +313,14 @@ erfüllt haben oder spätestens am Ende einer Legislaturperiode, als aufgelöst.
 
 102.111.2
 
-Art. 15
-Kommission Bildung, Gesundheit und Soziales *
+Art. 15 Kommission Bildung, Gesundheit und Soziales *
 1
 Der RFB bildet aus seiner Mitte die Kommission Bildung, Gesundheit und
 Soziales, die ihn bei seinen interkantonalen Beziehungen vertritt und Geschäfte im Zusammenhang mit den Bereichen Bildung, Gesundheit und Soziales behandelt. *
 2
 
 Die Kommission Bildung, Gesundheit und Soziales setzt sich aus drei bis fünf
-Mitgliedern zusammen und vertritt den RFB in den interkantonalen Beziehungen gemäss Artikel 45 SStG und Artikel 16 bis 18 der Verordnung vom 2. No vember 2005 über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsverordnung, SStV)1). *
+Mitgliedern zusammen und vertritt den RFB in den interkantonalen Beziehungen gemäss Artikel 45 SStG und Artikel 16 bis 18 der Verordnung vom 2. November 2005 über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des Verwaltungskreises Biel/Bienne (Sonderstatutsverordnung, SStV)5). *
 3
 
 Die Kommission Bildung, Gesundheit und Soziales kann ihre Präsidentin oder
@@ -351,18 +335,15 @@ Kommission. *
 Die Kommission Bildung, Gesundheit und Soziales kann die Präsidentin oder
 den Präsidenten sowie weitere Mitglieder des RFB einladen, mit beratender
 Stimme an ihren Sitzungen teilzunehmen. *
-Art. 16
-Vertretung der politischen Kräfte
+Art. 16 Vertretung der politischen Kräfte
 1
 Der RFB sorgt dafür, dass die politischen Kräfte im Büro, in der Kulturkommission, in der Kommission Bildung, Gesundheit und Soziales sowie in den Adhoc-Kommissionen angemessen vertreten sind. *
-Art. 17
-Nichtöffentlichkeit der Sitzungen und Information der Öffentlichkeit
+Art. 17 Nichtöffentlichkeit der Sitzungen und Information der Öffentlichkeit
 1
-Die Bestimmungen von Artikel 10 über die Nichtöffentlichkeit der Plenarsitzungen und die Information der Öffentlichkeit gelten sinngemäss für die Sitzungen
-der Kulturkommission, der Kommission Bildung, Gesundheit und Soziales,
+Die Bestimmungen von Artikel 10 über die Nichtöffentlichkeit der Plenarsitzungen und die Information der Öffentlichkeit gelten sinngemäss für die Sitzungen der Kulturkommission, der Kommission Bildung, Gesundheit und Soziales,
 der Kommission Institutionen und kommunale Zweisprachigkeit sowie der Adhoc-Kommissionen. *
 
-1)
+5)
 
 BSG 102.111
 
@@ -370,15 +351,13 @@ BSG 102.111
 
 8
 
-Art. 18
-Vertretungen der Verwaltung, Gäste
+Art. 18 Vertretungen der Verwaltung, Gäste
 1
 Die Bestimmungen von Artikel 11 über die Einladung von Vertreterinnen und
 Vertretern der Kantonsverwaltung oder der Gemeindeverwaltungen oder von
 weiteren Personen an die Plenarsitzungen gelten sinngemäss für die Sitzungen der Kulturkommission, der Kommission Bildung, Gesundheit und Soziales,
 der Kommission Institutionen und kommunale Zweisprachigkeit sowie der Adhoc-Kommissionen. *
-Art. 19
-Abstimmungen *
+Art. 19 Abstimmungen *
 1
 Die Bestimmungen von Artikel 12 Absatz 2 bis 4 gelten sinngemäss für die
 Sitzungen der Kulturkommission, der Kommission Bildung, Gesundheit und
@@ -396,8 +375,7 @@ Die Teilnahme von Sachverständigen und Fachleuten an den Sitzungen der
 auftraggebenden Organe richtet sich nach Artikel 11.
 
 2 Entschädigung der Mitglieder des RFB *
-Art. 21
-Sitzungsgelder
+Art. 21 Sitzungsgelder
 1
 Die Mitglieder des RFB erhalten eine Sitzungsgeld in der Höhe von *
 a * 200 Franken für eine halbtägige Sitzung,
@@ -420,11 +398,10 @@ Soziales und der Ad-hoc-Kommissionen erhalten ein doppeltes Sitzungsgeld.
 Dies gilt auch für die Vizepräsidentinnen oder Vizepräsidenten, die eine Sitzung tatsächlich leiten. *
 3a
 
-Die Präsidentin oder der Präsident der Kommission Institutionen und kommunale Zweisprachigkeit erhält ein doppeltes Sitzungsgeld, sofern sie oder er
-als Vertreterin oder Vertreter des RFB in der Kommission Einsitz hat. Dies gilt
+Die Präsidentin oder der Präsident der Kommission Institutionen und kommunale Zweisprachigkeit erhält ein doppeltes Sitzungsgeld, sofern sie oder er als
+Vertreterin oder Vertreter des RFB in der Kommission Einsitz hat. Dies gilt
 auch für die Vizepräsidentin oder den Vizepräsidenten, die oder der eine Sitzung tatsächlich leitet. *
-Art. 22
-Reiseentschädigung
+Art. 22 Reiseentschädigung
 1
 Die Mitglieder des RFB erhalten die gleichen Reiseentschädigungen wie die
 Mitglieder des Grossen Rates. *
@@ -434,33 +411,26 @@ Art. 23
 1
 Der RFB kann zu Geschäften, die für die Zweisprachigkeit und vor allem für
 die französischsprachige Bevölkerung der Stadt Biel von besonderer Bedeutung sind und die ihm vom Gemeinderat oder vom Stadtrat unterbreitet werden,
-Stellungnahmen abgeben (politische Mitwirkung). 1) *
+Stellungnahmen abgeben (politische Mitwirkung).6) *
 Art. 23a *
 1
-Gemäss Artikel 8 der Versuchsverordnung vom 21. Juni 2017 über die Erweiterung des Wirkungskreises des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel auf den Verwaltungskreis Biel/Bienne
-(RFB VV)2) können die Gemeinden des Verwaltungskreises Biel/Bienne dem
-RFB gegen Bezahlung weitere Aufgaben zuweisen.
+Gemäss Artikel 5 SStV können die Gemeinden des Verwaltungskreises Biel/
+Bienne dem RFB gegen Bezahlung weitere Aufgaben zuweisen. *
 
-1)
-
-2)
+4 Generalsekretariat
+Art. 24 Aufgaben
+1
+Die Generalsekretärin oder der Generalsekretär hat folgende Aufgaben:
+a * Unterstützen und Beraten des RFB, der Präsidentin oder des Präsidenten, des Büros, der Kulturkommission, der Kommission Bildung, Gesundheit und Soziales, der Kommission Institutionen und kommunale Zweisprachigkeit sowie der Ad-hoc-Kommissionen bei der Behandlung ihrer
+Geschäfte;
+6)
 
 Artikel 5 des Reglements des Stadtrats von Biel vom 14. Dezember 2005 über den Rat für französischsprachige Angelegenheiten (SGR 102.1).
-BSG 102.111.20
 
 102.111.2
 
 10
 
-4 Generalsekretariat
-Art. 24
-Aufgaben
-1
-Die Generalsekretärin oder der Generalsekretär hat folgende Aufgaben:
-a*
-
-Unterstützen und Beraten des RFB, der Präsidentin oder des Präsidenten, des Büros, der Kulturkommission, der Kommission Bildung, Gesundheit und Soziales, der Kommission Institutionen und kommunale Zweisprachigkeit sowie der Ad-hoc-Kommissionen bei der Behandlung ihrer
-Geschäfte;
 b * Sitzungsorganisation und Protokollführung für das Plenum, das Büro, die
 Kulturkommission, die Kommission Bildung, Gesundheit und Soziales, die
 Kommission Institutionen und kommunale Zweisprachigkeit sowie die Adhoc-Kommissionen;
@@ -487,36 +457,24 @@ l * Ausführen weiterer Aufgaben, die ihr oder ihm von der Präsidentin, vom
 Präsidenten, vom Büro oder vom Plenum zugewiesen werden;
 m * dem RFB jährlich eine Liste mit politischen Zielen vorlegen sowie deren
 Begleitung und soweit möglich deren Realisierung sicherstellen;
+n * Koordinieren einer ständigen Arbeitsgruppe zur partnerschaftlich vernetzten Unterstützung der zwei- und französischsprachigen Berufsbildung in
+Biel;
+o * Sicherstellen regelmässiger Kontakte mit den Grossrätinnen und Grossräten aus dem Wahlkreis Biel/Bienne (wenn möglich und wenn nötig vor jeder Grossratssession);
 
 11
 
 102.111.2
 
-n*
-
-Koordinieren einer ständigen Arbeitsgruppe zur partnerschaftlich vernetzten Unterstützung der zwei- und französischsprachigen Berufsbildung in
-Biel;
-Sicherstellen regelmässiger Kontakte mit den Grossrätinnen und Grossräten aus dem Wahlkreis Biel/Bienne (wenn möglich und wenn nötig vor jeder Grossratssession);
-soweit möglich Unterstützung, Beratung und Stärkung der soziokulturellen
+p * soweit möglich Unterstützung, Beratung und Stärkung der soziokulturellen
 Institutionen und Organisationen des Verwaltungskreises Biel/Bienne im
 Zusammenhang mit der Zweisprachigkeit und den französischsprachigen
 Angelegenheiten;
-Sicherstellen der Organisation der RFB-Wahlen bei jedem Legislaturwechsel sowie der Ergänzungswahlen;
-Einreichen und Vertreten der Beitragsgesuche im Rahmen des eidgenössischen Sprachengesetzes (Hilfen an mehrsprachige Kantone);
-Verwaltung und Verantwortung des RFB-Fonds gemäss GO und unter der
+q * Sicherstellen der Organisation der RFB-Wahlen bei jedem Legislaturwechsel sowie der Ergänzungswahlen;
+r * Einreichen und Vertreten der Beitragsgesuche im Rahmen des eidgenössischen Sprachengesetzes (Hilfen an mehrsprachige Kantone);
+s * Verwaltung und Verantwortung des RFB-Fonds gemäss GO und unter der
 Supervision des RFB;
-Vertreten des RFB in Arbeitsgruppen, bei Veranstaltungen und in Projektorganisationen.
-
-o*
-p*
-
-q*
-r*
-s*
-t*
-
-Art. 25
-Stellung
+t * Vertreten des RFB in Arbeitsgruppen, bei Veranstaltungen und in Projektorganisationen.
+Art. 25 Stellung
 1
 Die Generalsekretärin oder der Generalsekretär ist administrativ dem Amt für
 Zweisprachigkeit, Gesetzgebung und Ressourcen (AZGR) der Staatskanzlei
@@ -524,24 +482,22 @@ des Kantons Bern angegliedert. Sie oder er ist bei der Ausübung ihrer oder sein
 2
 
 Das periodische Mitarbeitergespräch findet unter der Leitung der Vorsteherin
-oder des Vorstehers des Amt für Zweisprachigkeit, Gesetzgebung und Ressourcen (AZGR) der Staatskanzlei statt. *
+oder des Vorstehers des Amts für Zweisprachigkeit, Gesetzgebung und Ressourcen (AZGR) der Staatskanzlei statt. *
 
 5 Zusammenarbeit mit dem Bernjurassischen Rat *
 Art. 26
 1
 Die Beziehungen zwischen dem RFB und dem BJR sowie ihre Zusammenarbeit sind in einem von den beiden Räten gemeinsam verabschiedeten Reglement festgelegt. *
 
-102.111.2
-
-12
-
 6 Schlussbestimmung
 Art. 27
 1
 Diese Geschäftsordnung tritt am 1. September 2006 in Kraft.
 
+102.111.2
 Biel/Bienne, 31. August 2006
 
+12
 Im Namen des Rats für französischsprachige Angelegenheiten des zweisprachigen
 Amtsbezirks Biel
 Die Präsidentin: Sermet-Nicolet
@@ -1218,6 +1174,12 @@ Beschluss
 26.03.2018
 26.03.2018
 26.03.2018
+04.04.2022
+04.04.2022
+04.04.2022
+04.04.2022
+04.04.2022
+04.04.2022
 
 16
 Inkrafttreten
@@ -1228,6 +1190,12 @@ Inkrafttreten
 01.06.2018
 01.06.2018
 01.06.2018
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 
 Element
 Art. 24 Abs. 1, r
@@ -1237,12 +1205,24 @@ Art. 25 Abs. 1
 Art. 25 Abs. 2
 Titel 5
 Art. 26 Abs. 1
+Ingress
+Art. 6 Abs. 2, c
+Art. 6 Abs. 2, d
+Art. 15 Abs. 2
+Art. 23a Abs. 1
+Art. 25 Abs. 2
 
 Änderung
 eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1255,6 +1235,12 @@ BAG-Fundstelle
 18-034
 18-034
 18-034
+22-044
+22-044
+22-044
+22-044
+22-044
+22-044
 
 17
 
@@ -1264,6 +1250,7 @@ BAG-Fundstelle
 Element
 Erlass
 Erlasstitel
+Ingress
 Ingress
 Titel 1
 Art. 1 Abs. 1
@@ -1299,16 +1286,16 @@ Art. 6 Abs. 2, b
 Art. 6 Abs. 2, c
 Art. 6 Abs. 2, c
 Art. 6 Abs. 2, c
+Art. 6 Abs. 2, c
+Art. 6 Abs. 2, d
 Art. 6 Abs. 3
 Art. 6 Abs. 3
-Art. 6 Abs. 4
-Titel 1.4
-Art. 7 Abs. 1
 
 Beschluss
 31.08.2006
 26.03.2018
 26.03.2018
+04.04.2022
 26.03.2018
 26.03.2018
 26.03.2018
@@ -1343,16 +1330,16 @@ Beschluss
 31.03.2010
 05.09.2012
 26.03.2018
+04.04.2022
+04.04.2022
 07.02.2007
-26.03.2018
-26.03.2018
-26.03.2018
 26.03.2018
 
 Inkrafttreten
 01.09.2006
 01.06.2018
 01.06.2018
+01.07.2022
 01.06.2018
 01.06.2018
 01.06.2018
@@ -1387,14 +1374,14 @@ Inkrafttreten
 31.03.2010
 05.09.2012
 01.06.2018
+01.07.2022
+01.07.2022
 07.02.2007
-01.06.2018
-01.06.2018
-01.06.2018
 01.06.2018
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -1432,8 +1419,7 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-geändert
+eingefügt
 geändert
 geändert
 
@@ -1441,6 +1427,7 @@ BAG-Fundstelle
 16-022
 18-034
 18-034
+22-044
 18-034
 18-034
 18-034
@@ -1466,13 +1453,15 @@ BAG-Fundstelle
 18-034
 18-034
 18-034
-18-034
-18-034
-18-034
+22-044
+22-044
 18-034
 
 102.111.2
 Element
+Art. 6 Abs. 4
+Titel 1.4
+Art. 7 Abs. 1
 Art. 7 Abs. 1, a
 Art. 7 Abs. 1, b
 Art. 7 Abs. 2
@@ -1514,10 +1503,7 @@ Art. 15 Abs. 1
 Art. 15 Abs. 2
 Art. 15 Abs. 2
 Art. 15 Abs. 2
-Art. 15 Abs. 3
-Art. 15 Abs. 3
-Art. 15 Abs. 4
-Art. 15 Abs. 4
+Art. 15 Abs. 2
 
 18
 Beschluss
@@ -1528,6 +1514,9 @@ Beschluss
 26.03.2018
 26.03.2018
 26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
 31.03.2010
 26.03.2018
 26.03.2018
@@ -1562,10 +1551,7 @@ Beschluss
 27.05.2013
 10.09.2014
 26.03.2018
-10.09.2014
-26.03.2018
-10.09.2014
-26.03.2018
+04.04.2022
 
 Inkrafttreten
 01.06.2018
@@ -1575,6 +1561,9 @@ Inkrafttreten
 01.06.2018
 01.06.2018
 01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
 31.03.2010
 01.06.2018
 01.06.2018
@@ -1609,12 +1598,12 @@ Inkrafttreten
 27.05.2013
 01.10.2014
 01.06.2018
-01.10.2014
-01.06.2018
-01.10.2014
-01.06.2018
+01.07.2022
 
 Änderung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1657,9 +1646,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
 18-034
@@ -1695,9 +1681,15 @@ BAG-Fundstelle
 18-034
 18-034
 18-034
+18-034
+22-044
 
 19
 Element
+Art. 15 Abs. 3
+Art. 15 Abs. 3
+Art. 15 Abs. 4
+Art. 15 Abs. 4
 Art. 15 Abs. 5
 Art. 15 Abs. 5
 Art. 15 Abs. 5
@@ -1727,6 +1719,7 @@ Art. 22 Abs. 1
 Art. 22 Abs. 1
 Art. 23 Abs. 1
 Art. 23a
+Art. 23a Abs. 1
 Art. 24 Abs. 1, a
 Art. 24 Abs. 1, a
 Art. 24 Abs. 1, b
@@ -1738,14 +1731,13 @@ Art. 24 Abs. 1, g
 Art. 24 Abs. 1, i
 Art. 24 Abs. 1, k
 Art. 24 Abs. 1, l
-Art. 24 Abs. 1, m
-Art. 24 Abs. 1, n
-Art. 24 Abs. 1, o
-Art. 24 Abs. 1, p
-Art. 24 Abs. 1, q
 
 102.111.2
 Beschluss
+10.09.2014
+26.03.2018
+10.09.2014
+26.03.2018
 05.09.2012
 10.09.2014
 26.03.2018
@@ -1775,14 +1767,10 @@ Beschluss
 26.03.2018
 26.03.2018
 26.03.2018
+04.04.2022
 10.09.2014
 26.03.2018
 10.09.2014
-26.03.2018
-26.03.2018
-26.03.2018
-26.03.2018
-26.03.2018
 26.03.2018
 26.03.2018
 26.03.2018
@@ -1793,6 +1781,10 @@ Beschluss
 26.03.2018
 
 Inkrafttreten
+01.10.2014
+01.06.2018
+01.10.2014
+01.06.2018
 05.09.2012
 01.10.2014
 01.06.2018
@@ -1822,14 +1814,10 @@ Inkrafttreten
 01.06.2018
 01.06.2018
 01.06.2018
+01.07.2022
 01.10.2014
 01.06.2018
 01.10.2014
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
 01.06.2018
 01.06.2018
 01.06.2018
@@ -1840,6 +1828,10 @@ Inkrafttreten
 01.06.2018
 
 Änderung
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1880,11 +1872,7 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
 
 BAG-Fundstelle
 18-034
@@ -1905,9 +1893,7 @@ BAG-Fundstelle
 18-034
 18-034
 18-034
-18-034
-18-034
-18-034
+22-044
 18-034
 18-034
 18-034
@@ -1920,10 +1906,16 @@ BAG-Fundstelle
 
 102.111.2
 Element
+Art. 24 Abs. 1, m
+Art. 24 Abs. 1, n
+Art. 24 Abs. 1, o
+Art. 24 Abs. 1, p
+Art. 24 Abs. 1, q
 Art. 24 Abs. 1, r
 Art. 24 Abs. 1, s
 Art. 24 Abs. 1, t
 Art. 25 Abs. 1
+Art. 25 Abs. 2
 Art. 25 Abs. 2
 Titel 5
 Art. 26 Abs. 1
@@ -1937,6 +1929,12 @@ Beschluss
 26.03.2018
 26.03.2018
 26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+04.04.2022
+26.03.2018
+26.03.2018
 
 Inkrafttreten
 01.06.2018
@@ -1946,11 +1944,23 @@ Inkrafttreten
 01.06.2018
 01.06.2018
 01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.07.2022
+01.06.2018
+01.06.2018
 
 Änderung
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1962,5 +1972,11 @@ BAG-Fundstelle
 18-034
 18-034
 18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+22-044
 18-034
 18-034
