@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220601-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation de produits agricoles
 
 (Ordonnance sur les importations agricoles, OIAgr)
 
-du 26 octobre 2011 (Etat le 1<sup>er</sup> juin 2022)
+du 26 octobre 2011 (Etat le 1<sup>er</sup> juillet 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1626,7 +1626,7 @@ Les prix-seuils et les valeurs indicatives d’importation fixés dans la prése
 | 0708.9010 | Groupe 1 | 408.00 | [14-6] |
 | 0709.9991 | Groupe 3 | 37.00 | [14-6] |
 | 0712.9070 | Groupe 3 | 37.00 | [14-6] |
-| 0713.1011 | 39.00 | 39.00 | [14-1.1] [14-6] |
+| **0713.1011** | **39.00** | **39.00** | **[14-1.1] [14-6]** |
 | 0713.1012 | Groupe 1 |  | non soumis au régime du PGI |
 | 0713.1091 | Groupe 1 | 39.00 | [14-6] |
 | 0713.2011 | Groupe 1 | 39.00 | [14-6] |
@@ -1695,11 +1695,11 @@ Les prix-seuils et les valeurs indicatives d’importation fixés dans la prése
 | 1002.9031 | Groupe 3 |  | [14-5] [14-6] |
 | 1002.9039 | Groupe 3 | 37.00 | [14-6] |
 | 1002.9040 | Groupe 3 |  | non soumis au régime du PGI |
-| 1003.1000 | 78.00 | 78.00 | [14 1.2] pour le semis, non soumis au régime du PGI |
+| **1003.1000** | **78.00** | **78.00** | **[14 1.2] pour le semis, non soumis au régime du PGI** |
 | 1003.9020 | Groupe 3 |  | [14-6] |
 | 1003.9030 | Groupe 3 |  | non soumis au régime du PGI |
 | 1003.9051 | Groupe 3 |  | [14-5] [14-6] |
-| 1003.9059 | 36.00 | 36.00 | [14-1.3] [14-6] |
+| **1003.9059** | **36.00** | **36.00** | **[14-1.3] [14-6]** |
 | 1003.9060 | Groupe 3 |  | non soumis au régime du PGI |
 | 1004.1000 | Groupe 2 | 86.00 | pour le semis, non soumis au régime du PGI |
 | 1004.9031 | Groupe 3 |  | [14-5] [14-6] |
@@ -1789,7 +1789,7 @@ Les prix-seuils et les valeurs indicatives d’importation fixés dans la prése
 | 1108.1912 | Groupe 11 | 41.00 | [14-6] |
 | 1108.1992 | Groupe 11 | 41.00 | [14-6] |
 | 1108.2020 | Groupe 11 | 36.00 | [14-6] |
-| 1201.9010 | 50.00 | 50.00 | [14-1.4] [14-6] |
+| **1201.9010** | **50.00** | **50.00** | **[14-1.4]****[14-6]** |
 | 1201.9021 | Groupe 4 |  | [14-6] |
 | 1201.9023 | Groupe 4 |  | [14-6] |
 | 1201.9024 | Groupe 4 |  | [14-6] |
@@ -1932,11 +1932,11 @@ Les prix-seuils et les valeurs indicatives d’importation fixés dans la prése
 | 1212.9920 | Groupe 5 | 40.00 | [14-6] |
 | 1213.0091 | Groupe 5 | 10.00 | non soumis au régime du PGI |
 | 1213.0099 | Groupe 5 | 14.00 | [14-6] |
-| 1214.1010 | 32.00 | 32.00 | [14-1.5] [14-6] |
+| **1214.1010** | **32.00** | **32.00** | **[14-1.5]****[14-6]** |
 | 1214.9011 | Groupe 5 | 25.00 | non soumis au régime du PGI |
 | 1214.9019 | Groupe 5 | 33.00 | [14-6] |
 | 1404.9010 | Groupe 5 | 35.00 | [14-6] |
-| 1501.1011 | 60.00 | 60.00 | [14-1.6] [14-6] |
+| **1501.1011** | **60.00** | **60.00** | **[14-1.6]****[14-6]** |
 | 1501.1019 | Groupe 6 | 60.00 | [14-6] |
 | 1501.2011 | Groupe 6 | 60.00 | [14-6] |
 | 1501.2019 | Groupe 6 | 60.00 | [14-6] |
@@ -2006,7 +2006,7 @@ Les prix-seuils et les valeurs indicatives d’importation fixés dans la prése
 | 1518.0011 | Groupe 6 | 62.00 | [14-6] |
 | 1518.0081 | Groupe 6 | 56.00 | [14-6] |
 | 1518.0093 | Groupe 6 | 61.00 | [14-6] |
-| 1702.3021 | 40.00 | 40.00 | [14-1.7] [14-6] |
+| **1702.3021** | **40.00** | **40.00** | **[14-1.7] [14-6]** |
 | 1702.3033 | Groupe 7 | 40.00 | [14-6] |
 | 1702.4011 | Groupe 7 | 40.00 | [14-6] |
 | 1702.6022 | Groupe 7 | 34.00 | [14-6] |
@@ -2015,7 +2015,7 @@ Les prix-seuils et les valeurs indicatives d’importation fixés dans la prése
 | 1802.0010 | Groupe 5 | 22.00 | [14-6] |
 | 1905.9021 | Groupe 11 | 47.00 | [14-6] |
 | 2102.1091 | Groupe 8 | 49.00 | [14-6] |
-| 2102.2011 | 49.00 | 49.00 | [14-1.8] [14-6] |
+| **2102.2011** | **49.00** | **49.00** | **[14-1.8] [14-6]** |
 | 2102.2021 | Groupe 8 | 52.00 | [14-6] |
 | 2103.3011 | Groupe 4 | 28.00 | [14-6] |
 | 2301.1011 | Groupe 9 | 61.00 | [14-6] |
@@ -2026,12 +2026,12 @@ Les prix-seuils et les valeurs indicatives d’importation fixés dans la prése
 | 2302.4030 | Groupe 11 | 35.00 | [14-6] |
 | 2302.4091 | Groupe 11 | 35.00 | [14-6] |
 | 2302.5010 | Groupe 11 | 30.00 | [14-6] |
-| 2303.1011 | 59.00 | 59.00 | [14-1.9] [14-6] |
+| **2303.1011** | **59.00** | **59.00** | **[14-1.9] [14-6]** |
 | 2303.1012 | Groupe 9 | 28.00 | [14-6] |
 | 2303.1018 | Groupe 9 | 51.00 | [14-6] |
 | 2303.2010 | Groupe 9 | 34.00 | [14-6] |
 | 2303.3010 | Groupe 9 | 34.00 | [14-6] |
-| 2304.0010 | 45.00 | 45.00 | [14-1.10] [14-6] |
+| **2304.0010** | **45.00** | **45.00** | **[14-1.10]****[14-6]** |
 | 2305.0010 | Groupe 10 | 47.00 | [14-6] |
 | 2306.1010 | Groupe 10 | 34.00 | [14-6] |
 | 2306.2010 | Groupe 10 | 31.00 | [14-6] |
@@ -2052,7 +2052,7 @@ Les prix-seuils et les valeurs indicatives d’importation fixés dans la prése
 | 2309.9081 | [14-4] |  | [14-6] |
 | 2309.9082 | [14-4] |  | [14-6] |
 | 2309.9089 | [14-4] |  | [14-6] |
-| 3505.1010 | 41.00 | 41.00 | [14-1.11] [14-6] |
+| **3505.1010** | **41.00** | **41.00** | **[14-1.11] [14-6]** |
 | 3505.2010 | Groupe 11 | 51.00 | [14-6] |
 | 3809.1010 | Groupe 11 | 41.00 | [14-6] |
 | 3823.1110 | Groupe 6 | 64.00 | [14-6] |
@@ -2154,63 +2154,63 @@ Dispositions spécifiques: la répartition des contingents tarifaires est régl�
 |---|---|---|---|---|---|
 | 1001.1921 | **1.00** |  | [15-2] | 26 |  |
 | 1001.1929 | **30.00** |  | non soumis au régime du PGI |  |  |
-| 1001.9921 | **1.60** |  | [15-2] | 27 | [15-1] |
+| 1001.9921 | **5.60** |  | [15-2] | 27 | [15-1] |
 | 1001.9929 | **40.00** |  | non soumis au régime du PGI |  |  |
-| 1002.9021 | **1.60** |  | [15-2] | 27 | [15-1] |
+| 1002.9021 | **5.60** |  | [15-2] | 27 | [15-1] |
 | 1002.9029 | **40.00** |  | non soumis au régime du PGI |  |  |
-| 1003.9041 | Annexe 2 |  | non soumis au régime du PGI | 28 | [15-1] |
+| 1003.9041 | *Annexe 2* |  | non soumis au régime du PGI | 28 | [15-1] |
 | 1003.9049 | **20.00** |  | non soumis au régime du PGI |  |  |
-| 1004.9021 | Annexe 2 |  | non soumis au régime du PGI | 28 | [15-1] |
+| 1004.9021 | *Annexe 2* |  | non soumis au régime du PGI | 28 | [15-1] |
 | 1004.9029 | **20.00** |  | non soumis au régime du PGI |  |  |
-| 1005.9021 | Annexe 2 |  | non soumis au régime du PGI | 28 | [15-1] |
+| 1005.9021 | *Annexe 2* |  | non soumis au régime du PGI | 28 | [15-1] |
 | 1005.9029 | **20.00** |  | non soumis au régime du PGI |  |  |
-| 1007.9021 | **1.60** |  | [15-2] | 27 | [15-1] |
-| 1008.1021 | **1.60** |  | [15-2] | 27 | [15-1] |
-| 1008.2921 | **1.60** |  | [15-2] | 27 | [15-1] |
-| 1008.4021 | **1.60** |  | [15-2] | 27 | [15-1] |
-| 1008.5021 | **1.60** |  | [15-2] | 27 | [15-1] |
-| 1008.6031 | **1.60** |  | [15-2] | 27 | [15-1] |
+| 1007.9021 | **5.60** |  | [15-2] | 27 | [15-1] |
+| 1008.1021 | **5.60** |  | [15-2] | 27 | [15-1] |
+| 1008.2921 | **5.60** |  | [15-2] | 27 | [15-1] |
+| 1008.4021 | **5.60** |  | [15-2] | 27 | [15-1] |
+| 1008.5021 | **5.60** |  | [15-2] | 27 | [15-1] |
+| 1008.6031 | **5.60** |  | [15-2] | 27 | [15-1] |
 | 1008.6039 | **40.00** |  | non soumis au régime du PGI |  |  |
-| 1008.9023 | **1.60** |  | [15-2] | 27 | [15-1] |
-| 1101.0043 | **30.70** |  | non soumis au régime du PGI |  | [15-1] |
-| 1101.0048 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1102.2010 | Annexe 2 |  | non soumis au régime du PGI |  | [tab][15-1] |
-| 1102.9011 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1102.9044 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
+| 1008.9023 | **5.60** |  | [15-2] | 27 | [15-1] |
+| 1101.0043 | **38.30** |  | non soumis au régime du PGI |  | [15-1] |
+| 1101.0048 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1102.2010 | *Annexe 2* |  | non soumis au régime du PGI |  | [tab][15-1] |
+| 1102.9011 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1102.9044 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
 | 1102.9051 | **25.60** |  | non soumis au régime du PGI |  | [15-1] |
-| 1102.9061 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
+| 1102.9061 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
 | 1103.1119 | **23.40** |  | non soumis au régime du PGI |  | [15-1] |
-| 1103.1199 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1103.1390 | Annexe 2 |  | non soumis au régime du PGI |  | [tab][15-1] |
-| 1103.1919 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1103.1929 | Annexe 2 |  | non soumis au régime du PGI |  | [tab][15-1] |
+| 1103.1199 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1103.1390 | *Annexe 2* |  | non soumis au régime du PGI |  | [tab][15-1] |
+| 1103.1919 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1103.1929 | *Annexe 2* |  | non soumis au régime du PGI |  | [tab][15-1] |
 | 1103.1939 | **26.10** |  | non soumis au régime du PGI |  | [15-1] |
-| 1103.1992 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1103.1999 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1103.2019 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1103.2029 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1103.2099 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1104.1290 | Annexe 2 |  | non soumis au régime du PGI |  | [tab][15-1] |
-| 1104.1919 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1104.1929 | Annexe 2 |  | non soumis au régime du PGI |  | [tab][15-1] |
-| 1104.1992 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1104.1999 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1104.2220 | Annexe 2 |  | non soumis au régime du PGI |  | [tab][15-1] |
-| 1104.2390 | Annexe 2 |  | non soumis au régime du PGI |  | [tab][15-1] |
-| 1104.2913 | **28.00** |  | non soumis au régime du PGI |  | [15-1] |
-| 1104.2918 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1104.2922 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1104.2932 | Annexe 2 |  | non soumis au régime du PGI |  | [tab][15-1] |
-| 1104.2992 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1104.2999 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1104.3089 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1107.1012 | **27.50** |  | [15-2] |  | [15-1] |
-| 1107.1092 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1107.1093 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1107.2012 | **27.50** |  | [15-2] |  | [15-1] |
-| 1107.2092 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1107.2093 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
-| 1107.2099 | **27.50** |  | non soumis au régime du PGI |  | [15-1] |
+| 1103.1992 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1103.1999 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1103.2019 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1103.2029 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1103.2099 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1104.1290 | *Annexe 2* |  | non soumis au régime du PGI |  | [tab][15-1] |
+| 1104.1919 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1104.1929 | *Annexe 2* |  | non soumis au régime du PGI |  | [tab][15-1] |
+| 1104.1992 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1104.1999 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1104.2220 | *Annexe 2* |  | non soumis au régime du PGI |  | [tab][15-1] |
+| 1104.2390 | *Annexe 2* |  | non soumis au régime du PGI |  | [tab][15-1] |
+| 1104.2913 | **33.70** |  | non soumis au régime du PGI |  | [15-1] |
+| 1104.2918 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1104.2922 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1104.2932 | *Annexe 2* |  | non soumis au régime du PGI |  | [tab][15-1] |
+| 1104.2992 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1104.2999 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1104.3089 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1107.1012 | **32.80** |  | [15-2] |  | [15-1] |
+| 1107.1092 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1107.1093 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1107.2012 | **32.80** |  | [15-2] |  | [15-1] |
+| 1107.2092 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1107.2093 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
+| 1107.2099 | **32.80** |  | non soumis au régime du PGI |  | [15-1] |
 | 1201.9099 | **0.10** |  | non soumis au régime du PGI |  |  |
 | 1202.4199 | **0.10** |  | non soumis au régime du PGI |  |  |
 | 1202.4299 | **0.10** |  | non soumis au régime du PGI |  |  |
@@ -2696,6 +2696,7 @@ Annexe 3
 | 07.4 | Beurre et autres matières grasses du lait | 100 |
 | 07.4.1 | Augmentation temporaire du contingent tarifaire partiel pour 2022: à partir du 15 février et jusqu’au 31 décembre | <br>1000 |
 | 07.4.2 | Augmentation temporaire du contingent tarifaire partiel pour 2022: à partir du 1<sup>er</sup> avril et jusqu’au 31 décembre | <br>2000 |
+| 07.4.3 | Augmentation temporaire du contingent tarifaire partiel pour 2022: à partir du 1<sup>er</sup> juillet et jusqu’au 31 décembre | **<br>1000** |
 | 07.5 | «Contingent de fontal» | **2624<br>**[4] |
 | 07.6 | Autres produits laitiers | **[5]** |
 | 08 | Caséine | 697<br>**[5]** |
@@ -2730,18 +2731,18 @@ Annexe 3
 | Numéro du <br>contingent tarifaire | Désignation de la marchandise | Contingent tarifaire (en tonnes) |
 |---|---|---|
 | **[1]** | **[1]** | **[1]** |
-| 14 | Pommes de terre et produits à base de pommes de terre, en équivalents de pommes de terre, dont: | **<br>23 750** |
-| 14.1 | Pommes de terre de semence | **4000** |
-| 14.1.1 | Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1<sup>er</sup> janvier au 31 décembre 2022 | 3000 |
-| 14.2 | Pommes de terre destinées à la transformation | **9250** |
-| 14.2.1 | Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1<sup>er</sup> janvier au 30 juin 2022 | 25 000 |
-| 14.2.2 | Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1<sup>er</sup> mars au 30 juin 2022 | **20 000** |
-| 14.3 | Pommes de terre de table | **6500** |
-| 14.3.1 | Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1<sup>er</sup> mars au 15 juillet 2022 | **20 000** |
-| 14.3.2 | Augmentation temporaire du contingent tarifaire partiel pour 2022: du 15 mai au 31 juillet 2022 | **5000** |
-| 14.4 | Produits de pommes de terre, dont | **4000** |
-| 14.4.1 | Catégorie de marchandises produits semi-finis | **1500** |
-| 14.4.2 | Catégorie de marchandises produits finis | **2500** |
+| **14** | **Pommes de terre et produits à base de pommes de terre, en équivalents de pommes de terre, dont:** | **<br>23 750** |
+| **14.1** | **Pommes de terre de semence** | **4000** |
+| **14.1.1** | **Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1****<sup>er</sup>****janvier au 31 décembre 2022** | **3000** |
+| **14.2** | **Pommes de terre destinées à la transformation** | **9250** |
+| **14.2.1** | **Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1****<sup>er</sup>****janvier au 30 juin 2022** | **25 000** |
+| **14.2.2** | **Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1****<sup>er</sup>****mars au 30 juin 2022** | **20 000** |
+| **14.3** | **Pommes de terre de table** | **6500** |
+| **14.3.1** | **Augmentation temporaire du contingent tarifaire<br>partiel pour 2022: du 1****<sup>er</sup>****mars au 15 juillet 2022** | **20 000** |
+| **14.3.2** | **Augmentation temporaire du contingent tarifaire partiel pour 2022: du 15 mai au 31 juillet 2022** | **5000** |
+| **14.4** | **Produits de pommes de terre, dont** | **4000** |
+| **14.4.1** | **C****atégorie de marchandises produits semi-finis** | **1500** |
+| **14.4.2** | **C****atégorie de marchandises produits finis** | **2500** |
 | **[1]**Les indications qui dérogent au tarif général sont imprimées en caractères gras. <br>**L’importation à partir de zones franches conformément au règlement****22 décembre****1933 concernant les importations en Suisse des produits des zones franches (RS***0.631.256.934.953***) n’est pas imputée au contingent tarifaire à attribuer.** |  |  |
 
 ## 8. Marché des légumes frais
@@ -2783,6 +2784,7 @@ Annexe 3
 | 26 | Froment (blé) dur, pour l’alimentation humaine | 110 000<br>**[2]** |
 | 27 | Céréales panifiables | 70 000<br>**[2]** |
 | 27.1 | Augmentation temporaire du contingent tarifaire pour 2022 | **40 000** |
+| 27.2 | Augmentation temporaire du contingent tarifaire pour 2022 | 20 000 |
 | 28 | Céréales secondaire destinées à l’alimentation humaine | 70 000<br>**[2]** |
 | **[1]****Les indications qui dérogent au tarif général sont imprimées en caractères gras. L’importation à partir de zones franches conformément au règlement du 22 décembre 1933 concernant les importations en Suisse des produits des zones franches (RS***0.631.256.934.953***) n’est pas imputée au contingent tarifaire à attribuer.** |  |  |
 | **[2]****Le contingent tarifaire peut être dépassé.** |  |  |
@@ -2809,6 +2811,8 @@ Annexe 4
 | 20 000 t brut | 1<sup>er</sup> avril – 31 décembre |
 | 20 000 t brut | 3 mai – 31 décembre |
 | 20 000 t brut | 1<sup>er</sup> juin – 31 décembre |
+| 10 000 t brut | 1<sup>er</sup> septembre – 31 décembre |
+| 10 000 t brut | 3 novembre – 31 décembre |
 
 Annexe 5
 
