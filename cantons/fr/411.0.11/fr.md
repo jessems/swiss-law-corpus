@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "411.0.11"
 title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/19864/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219644/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "pdf"
 ---
 
 411.0.11
 Règlement de la loi sur la scolarité obligatoire (RLS)
-du 19.04.2016 (version entrée en vigueur le 01.01.2020)
+du 19.04.2016 (version entrée en vigueur le 01.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'Accord intercantonal du 14 juin 2007 sur l'harmonisation de la scolarité
@@ -69,8 +69,7 @@ Lorsque des parents souhaitent scolariser leur enfant dans une école privée
 ou lui dispenser un enseignement à domicile, ou lorsque des parents renoncent à un enseignement privé, ils en informent sans délai la commune de
 domicile ou de résidence habituelle de l'enfant. Ils présentent chaque année à
 la commune une attestation de l'école privée ou l'autorisation de la Direction
-de l'instruction publique, de la culture et du sport (ci-après: la Direction) en
-cas d'enseignement à domicile.
+de la formation et des affaires culturelles (ci-après: la Direction) en cas d'enseignement à domicile.
 3
 Les communes informent les établissements concernés de l'arrivée ou du départ d'élèves.
 4
@@ -1895,7 +1894,8 @@ Art. 93
 Elèves admis au programme «sports-arts-formation» – Aménagement et allégement de l'horaire
 1
 L'élève admis-e au programme «sports-arts-formation» selon la législation
-sur le sport peut être mis-e au bénéfice d'un aménagement et/ou d'un allégement de son horaire hebdomadaire.
+sur le sport et les affaires culturelles est mis-e au bénéfice d'un aménagement
+et/ou d'un allégement de son horaire hebdomadaire. La direction d'établissement en informe le Service du sport.
 2
 Dans les limites fixées par le programme «sports-arts-formation», l'élève
 peut être mis-e au bénéfice d'une dispense, totale ou partielle, de cours particuliers pour une période donnée ou pour l'année scolaire. L'élève peut également être mis-e au bénéfice de congés pour la préparation et la participation à
@@ -1911,7 +1911,7 @@ provoquer des difficultés particulières.
 En cas de résultats scolaires insuffisants ou de comportement insatisfaisant,
 la direction d'établissement en informe les parents. Si cette mise en garde ne
 porte aucun effet, la direction d'établissement peut supprimer, temporairement ou définitivement, les mesures après avoir entendu les personnes
-concernées.
+concernées. Elle en informe le Service du sport.
 6
 Les élèves participent, dans la mesure du possible, aux activités scolaires
 mentionnées à l'article 33.
@@ -1923,14 +1923,16 @@ langue visant à l'acquisition la plus rapide possible des bases linguistiques e
 culturelles indispensables à son intégration scolaire et sociale.
 2
 Les cours de langue, en principe limités à deux années scolaires, sont dispensés individuellement ou à un petit groupe d'élèves.
-3
-Le coût et l'organisation d'un transport scolaire occasionné par un regroupement d'élèves sont à la charge des communes du cercle scolaire de domicile
-ou de résidence habituelle des élèves.
+
 35
 
 411.0.11
 
 Scolarité obligatoire – R
+
+Le coût et l'organisation d'un transport scolaire occasionné par un regroupement d'élèves sont à la charge des communes du cercle scolaire de domicile
+ou de résidence habituelle des élèves.
+3
 
 Art. 95
 
@@ -1970,10 +1972,6 @@ du recours aux ressources à la disposition de l'établissement, compromet de
 manière importante l'enseignement et le climat de la classe ou de l'établissement ou qui présente un danger pour lui-même ou elle-même ou pour les
 autres peut être scolarisé-e en classe relais. La scolarisation, partielle ou totale, est décidée par l'inspecteur ou l'inspectrice scolaire, sur la proposition de
 la direction d'établissement.
-2
-La classe relais est une structure journalière qui a pour objectif spécifique
-d'amener l'élève à acquérir une plus grande maîtrise de ses attitudes et comportements dans le but de réintégrer une classe ordinaire ou, s'il ou si elle accomplit sa dernière année de scolarité obligatoire, d'envisager une formation
-professionnelle. La scolarisation en classe relais est limitée à quatre mois, renouvelable une fois dans l'année scolaire.
 
 36
 
@@ -1981,6 +1979,10 @@ professionnelle. La scolarisation en classe relais est limitée à quatre mois, 
 
 Scolarité obligatoire – R
 
+La classe relais est une structure journalière qui a pour objectif spécifique
+d'amener l'élève à acquérir une plus grande maîtrise de ses attitudes et comportements dans le but de réintégrer une classe ordinaire ou, s'il ou si elle accomplit sa dernière année de scolarité obligatoire, d'envisager une formation
+professionnelle. La scolarisation en classe relais est limitée à quatre mois, renouvelable une fois dans l'année scolaire.
+3
 Le projet pédagogique individualisé est fondé sur une approche pédagogique et éducative permettant à l'élève de poursuivre les apprentissages scolaires fondamentaux fixés dans les plans d'études tout en l'amenant à conduire
 un travail de réflexion sur lui-même ou elle-même. Des offres de pratiques
 préprofessionnelles, adaptées à l'âge de l'élève, complètent l'activité de la
@@ -1994,7 +1996,7 @@ Les frais de repas sont à la charge des parents.
 6
 Les classes relais sont composées de professionnel-le-s de l'éducation engagés par la Direction et soumis à la législation sur le personnel de l'Etat. Les
 classes relais font partie intégrante de l'école obligatoire. Elles sont subordonnées aux Services de l'enseignement obligatoire qui définissent leur organisation et leurs attributions.
-3
+2
 
 Art. 98
 
@@ -2013,6 +2015,13 @@ Avec l'accord de l'inspecteur ou de l'inspectrice scolaire, les directions d'ét
 4
 Le coût et l'organisation d'un transport scolaire occasionné par un regroupement d'élèves sont à la charge des communes du cercle scolaire de domicile
 ou de résidence habituelle des élèves. Les transports nécessaires à l'accomplissement de visites en entreprise sont à la charge des parents.
+
+37
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Art. 99
 
 Elèves en rupture scolaire et sans projet professionnel – Stages
@@ -2021,12 +2030,7 @@ en entreprise
 L'élève âgé-e de 15 ans révolus, en rupture scolaire et sans projet professionnel, peut être autorisé-e à réaliser des stages en entreprise sur le temps
 scolaire durant sa dernière année de scolarité obligatoire. L'inspecteur ou
 l'inspectrice scolaire en est informé-e.
-37
-
-411.0.11
-
-Scolarité obligatoire – R
-
+2
 En principe, la durée de ces stages ne dépasse pas douze semaines par année
 scolaire.
 3
@@ -2034,8 +2038,6 @@ L'établissement et les parents s'assurent du suivi de l'élève.
 4
 Le coût et l'organisation des transports vers les lieux de stage sont à la
 charge des parents.
-2
-
 Art. 100 Elèves hospitalisés ou en convalescence
 1
 L'élève hospitalisé-e ou en convalescence pour une longue période reçoit un
@@ -2054,6 +2056,13 @@ En application de la législation sur la protection de l'enfant, le corps enseig
 lorsque des indices concrets existent que l'intégrité physique, psychique ou
 sexuelle de l'élève est menacée. La direction d'établissement avise l'autorité
 de protection de l'enfant et en informe l'inspecteur ou l'inspectrice scolaire.
+
+38
+
+411.0.11
+
+Scolarité obligatoire – R
+
 4.4 Traitement des données personnelles des élèves (art. 43 LS)
 Art. 103 Contenus des banques de données ou fichiers d'élèves
 1
@@ -2065,16 +2074,8 @@ b) le domicile et, le cas échéant, le lieu de résidence habituelle de l'élè
 de ses parents;
 c) les moyens de contacter les parents de l'élève;
 d) la fratrie de l'élève;
-38
-
-411.0.11
-
-Scolarité obligatoire – R
-
-e)
+e) la langue maternelle de l'élève et de ses parents;
 f)
-
-la langue maternelle de l'élève et de ses parents;
 le cursus scolaire de l'élève, y compris les notes du bulletin et les certi ficats obtenus;
 g) l'évaluation du travail de l'élève;
 h) la confession de l'élève et le suivi de l'enseignement religieux;
@@ -2101,21 +2102,21 @@ Le catalogue des données est soumis pour ratification à la Commission cantonal
 Art. 104 Responsables du traitement des données
 1
 Les directions d'établissement sont responsables du traitement des données.
-2
-Le corps enseignant, le personnel administratif des directions d'établissement ainsi que celui des autorités cantonales peuvent traiter les données servant à l'accomplissement de leurs tâches respectives.
-Art. 105 Droits d'accès
-1
-L'accès aux banques de données est strictement restreint au personnel enseignant et administratif au sens de l'article 104 al. 2, dans les limites de leurs
-attributions et compétences légales.
-2
-La Direction fixe les droits et les modalités d'accès.
-
 39
 
 411.0.11
 
 Scolarité obligatoire – R
 
+Le corps enseignant, le personnel administratif des directions d'établissement ainsi que celui des autorités cantonales peuvent traiter les données servant à l'accomplissement de leurs tâches respectives.
+2
+
+Art. 105 Droits d'accès
+1
+L'accès aux banques de données est strictement restreint au personnel enseignant et administratif au sens de l'article 104 al. 2, dans les limites de leurs
+attributions et compétences légales.
+2
+La Direction fixe les droits et les modalités d'accès.
 Art. 106 Communications systématiques
 1
 En vue de garantir la qualité des décisions de préorientation (art. 80), les
@@ -2144,7 +2145,13 @@ Art. 108 Conservation, archivage et destruction des données
 A l'exception des données relatives à l'identité et au cursus de l'élève
 (art. 103 al. 1 let. a et f), qui sont conservées durant cinquante ans, toutes les
 informations personnelles, qu'elles soient contenues dans les banques de données et fichiers d'élèves ou dans des dossiers séparés, sont détruites par la direction d'établissement lorsque l'élève quitte l'école publique.
-2
+
+40
+
+411.0.11
+
+Scolarité obligatoire – R
+
 A l'échéance du délai précité, les données conservées sont proposées aux
 Archives de l'Etat aux fins d'archivage conformément aux règles ordinaires.
 3
@@ -2152,18 +2159,15 @@ Les données sans intérêt archivistique sont détruites de façon à écarter 
 possibilité de reconstitution.
 4
 Au besoin, la Direction peut émettre des directives sur l'archivage.
+2
+
 Art. 109 Site Internet des établissements
 1
 Les établissements disposant d'un site Internet doivent l'annoncer au centre
 responsable des technologies de l'information et de la communication dans le
 domaine pédagogique qui peut émettre des directives, en particulier sur les
 contenus obligatoires et sur la publication de données personnelles.
-40
-
-411.0.11
-
-Scolarité obligatoire – R
-
+2
 Un site publié sur Internet engage la responsabilité de l'établissement. La direction d'établissement doit veiller au respect de la législation sur la protection des données. En particulier, il est interdit de publier des contenus visuels
 sans le consentement des personnes concernées ou de publier des informations permettant l'identification d'une personne dans un contenu visuel.
 3
@@ -2175,8 +2179,6 @@ d'Internet et aux dangers qui y sont liés, les établissements peuvent leur fai
 signer une charte d'utilisation.
 5
 En cas de non-respect, la direction d'établissement peut interdire provisoirement ou définitivement à l'élève l'accès au réseau informatique de l'école, notamment en fermant la session de l'élève. Celui-ci ou celle-ci s'expose également à des sanctions disciplinaires et/ou pénales.
-2
-
 5
 5.1
 
@@ -2186,23 +2188,13 @@ Directions d'établissement (art. 50, 51, 54 et 55 LS)
 Art. 110
 
 Responsables d'établissement primaire et directeurs ou directrices – Statut
-
+1
 Le ou la responsable d'établissement primaire et le directeur ou la directrice
 sont engagés par la Direction, sur le préavis de l'inspecteur ou de l'inspectrice
 scolaire et du Service.
-2
 Avant de procéder à l'engagement, la Direction informe les communes
 concernées de son choix.
-3
-Le ou la responsable d'établissement primaire et le directeur ou la directrice
-sont subordonnés à l'inspecteur ou à l'inspectrice scolaire.
-1
-
-Art. 111
-
-Responsables d'établissement primaire et directeurs ou directrices – Taux d'activité
-1
-La Direction fixe le taux d'activité des responsables d'établissement primaire et des directeurs et directrices en fonction de la grandeur de l'établissement.
+2
 
 41
 
@@ -2210,6 +2202,15 @@ La Direction fixe le taux d'activité des responsables d'établissement primaire
 
 Scolarité obligatoire – R
 
+Le ou la responsable d'établissement primaire et le directeur ou la directrice
+sont subordonnés à l'inspecteur ou à l'inspectrice scolaire.
+3
+
+Art. 111
+
+Responsables d'établissement primaire et directeurs ou directrices – Taux d'activité
+1
+La Direction fixe le taux d'activité des responsables d'établissement primaire et des directeurs et directrices en fonction de la grandeur de l'établissement.
 Art. 112
 
 Responsables d'établissement primaire et directeurs ou directrices – Charge publique
@@ -2241,19 +2242,20 @@ de prescriptions particulières ou complémentaires.
 Ils sont engagés par la Direction, sur le préavis de la direction d'établissement et du Service.
 3
 Ils sont subordonnés à la direction d'établissement.
-4
-Ils doivent être titulaires d'un diplôme d'enseignement reconnu par la Conférence suisse des directeurs et directrices cantonaux de l'instruction publique
-(ci-après: la CDIP), être au bénéfice de plusieurs années d'expérience de l'enseignement et d'une formation complémentaire adéquate.
-Art. 116 Adjoints et adjointes de direction – Taux d'activité
-1
-La Direction fixe le taux d'activité des adjoints et adjointes en fonction de la
-grandeur de l'établissement.
 42
 
 411.0.11
 
 Scolarité obligatoire – R
 
+Ils doivent être titulaires d'un diplôme d'enseignement reconnu par la Conférence suisse des directeurs et directrices cantonaux de l'instruction publique
+(ci-après: la CDIP), être au bénéfice de plusieurs années d'expérience de l'enseignement et d'une formation complémentaire adéquate.
+4
+
+Art. 116 Adjoints et adjointes de direction – Taux d'activité
+1
+La Direction fixe le taux d'activité des adjoints et adjointes en fonction de la
+grandeur de l'établissement.
 Art. 117 Adjoints et adjointes de direction – Charge publique
 1
 Les adjoints et adjointes de direction ne peuvent assumer la fonction de
@@ -2281,6 +2283,13 @@ Les conférences se réunissent régulièrement et en particulier chaque fois
 que la présidence l'estime nécessaire. Les membres peuvent également demander une séance.
 3
 Des représentants et représentantes de la Direction et des Services de l'enseignement obligatoire peuvent participer aux séances.
+
+43
+
+411.0.11
+
+Scolarité obligatoire – R
+
 6
 
 Attributions des communes et organisation des cercles scolaires
@@ -2292,13 +2301,6 @@ let. b LS)
 1
 Dans la mesure du possible, les communes regroupent les locaux et installations scolaires de manière à éviter aux élèves des déplacements durant le
 temps consacré à l'enseignement.
-
-43
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Art. 122 Périmètre de l'établissement
 1
 Les communes définissent, en collaboration avec la direction d'établissement, le périmètre de chaque établissement dans le règlement scolaire communal. Ce périmètre délimite l'aire dans laquelle les élèves sont placés sous
@@ -2322,6 +2324,13 @@ Les locaux et installations scolaires sont destinés en priorité à l'enseignem
 2
 L'utilisation des locaux et installations scolaires en dehors du temps scolaire
 est de la compétence des communes.
+
+44
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Art. 126 Mesures de sécurité
 1
 En prévision d'un sinistre, les élèves et le personnel de l'établissement
@@ -2335,12 +2344,6 @@ des modalités d'accompagnement des devoirs.
 Cette prestation peut faire l'objet d'une participation financière des parents.
 Les communes indiquent, le cas échéant, dans leur règlement scolaire le
 montant maximal pouvant être facturé aux parents.
-44
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Art. 128 Personnel administratif et technique (art. 57 al. 2 let. c LS)
 1
 Le personnel administratif et technique est engagé par les communes. Ces
@@ -2364,6 +2367,13 @@ répartition rationnelle des services de logopédie, psychologie et psychomotric
 4
 La reconnaissance est retirée si les conditions de son octroi ne sont plus
 remplies.
+
+45
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Art. 130 Surveillance et coordination
 1
 La Direction a les attributions suivantes:
@@ -2374,12 +2384,6 @@ logopédie, de la psychologie, de la psychomotricité et sur le recours, le
 cas échéant, à un ou une médecin;
 d) elle établit des statistiques dans les domaines de la logopédie, de la psychologie et de la psychomotricité;
 e) elle favorise la collaboration entre les services de logopédie, psychologie et psychomotricité des communes et les services de logopédie, psychologie et psychomotricité des écoles spécialisées.
-45
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Art. 131 Recours aux services (art. 64 LS)
 1
 Pour avoir recours aux services de logopédie, psychologie et psychomotricité, les parents, si possible en collaboration avec l'enseignant ou l'enseignante,
@@ -2409,7 +2413,13 @@ Frais des moyens d'enseignement et des fournitures scolaires (art.
 1
 La Direction établit annuellement et par degré d'enseignement la liste des
 moyens d'enseignement reconnus et des fournitures scolaires.
-2
+
+46
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Les établissements passent les commandes auprès de l'Office cantonal du
 matériel scolaire et contrôlent les livraisons. S'agissant des fournitures spécifiques destinées à une activité créatrice particulière et à l'économie familiale,
 les établissements peuvent s'approvisionner auprès des commerces de proximité si les fournitures ne sont pas disponibles à l'Office cantonal du matériel
@@ -2424,11 +2434,7 @@ les moyens d'enseignement non reconnus.
 5
 Les moyens d'enseignement et les fournitures scolaires peuvent être facturés
 aux parents dans la mesure où leur enfant les perd ou n'en prend pas normalement soin.
-46
-
-411.0.11
-
-Scolarité obligatoire – R
+2
 
 Art. 134
 
@@ -2450,6 +2456,13 @@ b) les indemnités journalières de l'assurance-accidents;
 c) les parts de tiers aux traitements;
 d) les allocations pour perte de gain en cas de maternité;
 e) la part au produit de la taxe CO2.
+
+47
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Art. 135
 
 Charges relatives aux frais de traitement (art. 67 al. 1 let. a, b et c
@@ -2471,21 +2484,12 @@ f)
 la part de l'Etat aux cotisations d'assurance-chômage;
 g) les contributions de l'Etat au fonds pré-AVS;
 h) la contribution de l'Etat aux structures d'accueil extrafamilial;
-
-47
-
-411.0.11
-
-Scolarité obligatoire – R
-
 i)
-j)
-
 les frais administratifs relatifs à l'assurance-vieillesse et survivants, à
 l'assurance-invalidité et aux allocations pour perte de gain;
+j)
 les frais administratifs relatifs au paiement et à la récupération des frais
 de traitement.
-
 Art. 136 Indemnités de déplacement (art. 67 al. 1 let. d LS)
 1
 Le corps enseignant ou le personnel socio-éducatif itinérants est le personnel dont la fonction est instituée par la Direction comme fonction unique,
@@ -2503,6 +2507,12 @@ A l'école primaire, le décompte des frais incombant à chaque commune est
 établi sur la base du chiffre de la population dite légale publié l'année précé dant l'année de décompte.
 2
 Les communes paient les factures dans les trente jours.
+48
+
+411.0.11
+
+Scolarité obligatoire – R
+
 9 Enseignement privé
 9.1 Ecoles privées (art. 76 à 80 LS)
 Art. 139 Autorisation (art. 76 LS)
@@ -2513,24 +2523,12 @@ a) la liste des membres de la direction et du corps enseignant avec un curriculu
 d'eux;
 b) la forme juridique et l'appellation de l'école;
 c) les années d'enseignement concernées;
-d)
-e)
-
-la description des locaux et installations scolaires;
-les conditions d'admission et la formule d'inscription des élèves;
-48
-
-411.0.11
-
-Scolarité obligatoire – R
-
+d) la description des locaux et installations scolaires;
+e) les conditions d'admission et la formule d'inscription des élèves;
 f)
-g)
-
 le programme d'enseignement, la répartition hebdomadaire des unités
 d'enseignement et la langue d'enseignement;
-un exemplaire du bulletin scolaire ou du document consignant les résultats scolaires ainsi qu'un exemplaire du certificat, du diplôme ou de l'attestation que l'école délivre.
-
+g) un exemplaire du bulletin scolaire ou du document consignant les résultats scolaires ainsi qu'un exemplaire du certificat, du diplôme ou de l'attestation que l'école délivre.
 Art. 140 Portée de l'autorisation
 1
 L'école privée est responsable de l'enseignement dispensé. L'autorisation délivrée ne constitue pas une reconnaissance de la Direction quant à la qualité
@@ -2548,12 +2546,20 @@ Art. 142 Atteinte des objectifs d'apprentissage (art. 76 al. 2 let. c LS)
 La Direction vérifie au moins une fois par année si la formation dispensée
 permet l'atteinte des objectifs fixés par les plans d'études en vigueur à l'école
 publique.
-2
+
+49
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Lorsque la formation semble insuffisante, la Direction peut soumettre les
 élèves à des évaluations.
 3
 En cas d'insuffisance avérée, la Direction met en demeure la direction de
 l'école privée d'y remédier dans un délai déterminé. Si les insuffisances persistent, elle peut ordonner la scolarisation des élèves à l'école publique.
+2
+
 Art. 143 Mesures de sécurité
 1
 Les écoles privées sont soumises à l'article 126 sur les mesures de sécurité.
@@ -2564,15 +2570,7 @@ Art. 144 Autorisation (art. 81 LS)
 1
 La demande d'autorisation d'enseignement à domicile doit notamment comprendre les éléments suivants:
 a) le nom et la date de naissance de l'enfant ou des enfants concernés;
-49
-
-411.0.11
-
-Scolarité obligatoire – R
-
-b)
-
-le nom de la personne ou des personnes chargées de l'enseignement,
+b) le nom de la personne ou des personnes chargées de l'enseignement,
 avec un curriculum vitæ, accompagné des titres acquis, pour chacune
 d'elles;
 c) le programme d'enseignement, la répartition hebdomadaire des unités
@@ -2595,13 +2593,29 @@ Art. 146 Décisions sans possibilité de réclamation ou de recours
 1
 Les décisions suivantes, notamment, n'affectent pas le statut de l'élève et
 sont dès lors sans possibilité de réclamation ou de recours:
-a) le refus d'avancer l'âge d'entrée à l'école (art. 2);
-b) le refus d'un congé (art. 37);
-c) les mesures éducatives (art. 67);
-d) le résultat d'une évaluation, y compris l'attribution de la note la plus
+a)
+
+le refus d'avancer l'âge d'entrée à l'école (art. 2);
+
+50
+
+411.0.11
+
+Scolarité obligatoire – R
+
+b)
+c)
+d)
+
+e)
+
+le refus d'un congé (art. 37);
+les mesures éducatives (art. 67);
+le résultat d'une évaluation, y compris l'attribution de la note la plus
 basse, à moins qu'il ne constitue le fondement direct d'une promotion ou
 d'une orientation scolaire (art. 70 et 75);
-e) l'attribution ou le changement de classe à l'intérieur d'un établissement.
+l'attribution ou le changement de classe à l'intérieur d'un établissement.
+
 Art. 147 Procédure de réclamation (art. 86 LS)
 1
 La réclamation contient un bref exposé des faits et des motifs ainsi que
@@ -2615,12 +2629,6 @@ faits sans être limitée par le contenu de la réclamation; elle peut entendre 
 parents et, lorsque les circonstances le justifient, l'élève concerné-e.
 4
 La décision sur réclamation est rendue par écrit; elle est brièvement motivée.
-50
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Art. 148 Décisions prises sur délégation (art. 87 LS)
 1
 Les décisions des adjoints et adjointes de direction qui affectent ou peuvent
@@ -2639,6 +2647,13 @@ d'un inspecteur ou d'une inspectrice scolaire.
 2
 La Direction est l'autorité de recours contre la décision de l'autorité scolaire
 qui déclare la plainte irrecevable ou mal fondée ou qui met des frais de procédure à la charge du plaignant ou de la plaignante.
+
+51
+
+411.0.11
+
+Scolarité obligatoire – R
+
 Art. 150 Plainte des parents (art. 88 LS) – Procédure
 1
 La plainte est déposée par écrit, datée et signée, auprès de l'autorité compétente. Elle contient un bref exposé des faits et des motifs.
@@ -2660,15 +2675,8 @@ exposé des faits, des motifs et moyens de preuve ainsi que l'énoncé des
 conclusions.
 2
 La Direction mène la procédure avec célérité et établit les faits sans être limitée par le contenu de la réclamation.
-51
-
-411.0.11
-
-Scolarité obligatoire – R
-
-La décision sur réclamation est rendue par écrit; elle est brièvement motivée.
 3
-
+La décision sur réclamation est rendue par écrit; elle est brièvement motivée.
 Art. 153
 
 Décisions concernant l'organisation et le fonctionnement des
@@ -2688,6 +2696,12 @@ l'autorisation de conclure une entente intercommunale pour la création
 et la gestion d'une école du cycle d'orientation et l'approbation de la
 convention y relative (art. 61 al. 2 LS);
 g) la reconnaissance des services de logopédie, psychologie et psychomotricité (art. 129).
+52
+
+411.0.11
+
+Scolarité obligatoire – R
+
 11
 
 Autorités cantonales
@@ -2708,20 +2722,10 @@ Art. 155 Règlement d'établissement (art. 27)
 1
 Les établissements ont jusqu'au 1er août 2018 pour adopter un règlement
 d'établissement.
-Art. 156
-
-Temps hebdomadaire d'enseignement (art. 30 et 35)
-
+Art. 156 Temps hebdomadaire d'enseignement (art. 30 et 35)
+1
 Les cercles scolaires ont jusqu'au 1er août 2018 pour modifier les unités
 d'enseignement des 3H et 4H.
-1
-
-52
-
-411.0.11
-
-Scolarité obligatoire – R
-
 Art. 157 Enseignement par demi-classe (art. 51)
 1
 Les directions d'établissement ont jusqu'au 1er août 2019 pour organiser l'enseignement des activités créatrices et de l'économie familiale tel que le prescrit l'article 51 al. 1.
@@ -2739,15 +2743,27 @@ cycle d'orientation de langue française (RSF 411.31.52);
 e) l'ordonnance du 20 décembre 2005 fixant le montant des indemnités des
 responsables des écoles enfantines et primaires (RSF 415.4.21);
 f)
+
 l'ordonnance du 27 juin 2006 fixant le montant des indemnités des adjoints et adjointes de direction dans les cycles d'orientation (RSF
 415.4.22);
-g) l'arrêté du 30 septembre 1974 concernant le mode de paiement des traitements du personnel enseignant des classes spéciales AI (RSF
-415.4.62);
-h) l'arrêté du 7 juin 1982 instituant un bureau de coordination des
-échanges scolaires (RSF 417.12);
+53
+
+411.0.11
+
+Scolarité obligatoire – R
+
+g)
+
+h)
 i)
+
+l'arrêté du 30 septembre 1974 concernant le mode de paiement des traitements du personnel enseignant des classes spéciales AI (RSF
+415.4.62);
+l'arrêté du 7 juin 1982 instituant un bureau de coordination des
+échanges scolaires (RSF 417.12);
 le règlement du 7 janvier 1986 du Fonds des échanges scolaires (RSF
 417.16).
+
 Art. 159 Modification
 1
 Le règlement du 22 août 2000 sur les subventions (RSF 616.11) est modifié
@@ -2758,7 +2774,8 @@ Art. 160 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er août 2016, à l'exception des dispositions relatives à la reconnaissance d'un transport scolaire et aux modalités
 de sa gratuité (art. 10 à 16) qui restent soumises au droit antérieur encore
 deux ans suivant l'entrée en vigueur du présent règlement.
-53
+
+54
 
 411.0.11
 
@@ -2894,7 +2911,7 @@ Art. 48 al. 2, Tableau, introduit
 Art. 48 al. 2, Tableau, introduit
 "de 28 à 54 élèves"
 
-54
+55
 
 Entrée en
 vigueur
@@ -3040,6 +3057,10 @@ Adoption
 24.09.2019
 24.09.2019
 24.09.2019
+04.07.2022
+04.07.2022
+04.07.2022
+04.07.2022
 
 Elément touché
 
@@ -3117,8 +3138,16 @@ Art. 139 al. 1
 modifié
 Art. 139 al. 1, a)
 modifié
+Art. 3 al. 2
+modifié
+Art. 93
+titre modifié
+Art. 93 al. 1
+modifié
+Art. 93 al. 5
+modifié
 
-55
+56
 
 Entrée en
 vigueur
@@ -3187,6 +3216,10 @@ Source (ROF depuis 2002)
 01.01.2020
 01.08.2019
 01.08.2019
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 
 2019_075
 2019_075
@@ -3213,6 +3246,10 @@ Source (ROF depuis 2002)
 2019_075
 2019_075
 2019_075
+2022_087
+2022_087
+2022_087
+2022_087
 
 2019_075
 
@@ -3226,6 +3263,8 @@ Type de
 modification
 Acte
 acte de base
+Art. 3 al. 2
+modifié
 Art. 5 al. 2
 modifié
 Art. 6
@@ -3310,6 +3349,7 @@ Adoption
 Source (ROF depuis 2002)
 
 19.04.2016
+04.07.2022
 24.09.2019
 24.09.2019
 24.09.2019
@@ -3343,6 +3383,7 @@ Source (ROF depuis 2002)
 Entrée en
 vigueur
 01.08.2016
+01.07.2022
 01.08.2019
 01.08.2019
 01.08.2019
@@ -3427,9 +3468,10 @@ vigueur
 
 2019_075
 
-56
+57
 
 2016_061
+2022_087
 2019_075
 2019_075
 2019_075
@@ -3504,6 +3546,12 @@ titre modifié
 Art. 90 al. 1
 modifié
 Art. 90 al. 2
+modifié
+Art. 93
+titre modifié
+Art. 93 al. 1
+modifié
+Art. 93 al. 5
 modifié
 Art. 97 al. 3
 modifié
@@ -3614,6 +3662,9 @@ vigueur
 24.09.2019
 24.09.2019
 24.09.2019
+04.07.2022
+04.07.2022
+04.07.2022
 24.09.2019
 24.09.2019
 24.09.2019
@@ -3641,6 +3692,9 @@ vigueur
 01.08.2019
 01.08.2019
 01.08.2019
+01.07.2022
+01.07.2022
+01.07.2022
 01.08.2019
 01.08.2019
 01.08.2019
@@ -3668,6 +3722,9 @@ vigueur
 2019_075
 2019_075
 2019_075
+2022_087
+2022_087
+2022_087
 2019_075
 2019_075
 2019_075
@@ -3687,6 +3744,6 @@ vigueur
 2019_075
 2018_127
 
-57
+58
 
 2019_075
