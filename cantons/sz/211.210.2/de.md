@@ -3,25 +3,21 @@ jurisdiction: "SZ"
 number: "211.210.2"
 title: "Ausführungsbestimmungen über die berufliche Vorsorge"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/188173/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/230378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16838"
 format: "pdf"
 ---
 
 211.210.2
 Ausführungsbestimmungen über die berufliche Vorsorge 1
-
 (Vom 16. September 2005)
-
 Der Konkordatsrat der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA),
 gestützt auf Art. 61 Abs. 1 in Verbindung mit Art. 97 Abs. 2 des Bundesgesetzes
 vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge2 (BVG) sowie Art. 6 Bst. k des Konkordats über die Zentralschweizer BVGund Stiftungsaufsicht vom 19. April 2004,3
 beschliesst:
-I.
 
-Geltungsbereich, Aufsichtsbehörde
-
+I. Geltungsbereich, Aufsichtsbehörde
 §14
 
 Geltungsbereich
@@ -47,10 +43,8 @@ Aufsichtsbehörde
 Aufsichtsbehörde über die Vorsorgeeinrichtungen und die Einrichtungen, die nach
 ihrem Zweck der beruflichen Vorsorge dienen, ist im Sinn von Art. 61 Abs. 1 BVG
 die Geschäftsstelle des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA; nachfolgend als Aufsichtsbehörde bezeichnet).
-II.
 
-Aufgaben der Aufsichtsbehörde
-
+II. Aufgaben der Aufsichtsbehörde
 §36
 
 Aufgaben im Allgemeinen
@@ -58,7 +52,7 @@ Aufgaben im Allgemeinen
 1 Der Aufsichtsbehörde obliegen die ihr durch Bundesrecht übertragenen Aufga-
 
 ben. Sie führt für die Konkordatskantone die kantonalen Register für die berufliche Vorsorge.
-SRSZ 1.2.2020
+SRSZ 1.2.2023
 
 1
 
@@ -86,7 +80,7 @@ Stellt die Aufsichtsbehörde Mängel fest, trifft sie die zur Behebung erforderl
 Massnahmen. Zu diesem Zweck stehen ihr insbesondere folgende Aufsichtsmittel
 zur Verfügung:
 a) die Erteilung von verbindlichen Weisungen an die Organe der Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge
-dienen, sowie an die Revisionsstellen und die Experten für berufliche Vorsorge,10
+dienen, sowie an die Revisionsstellen und die Experten für berufliche Vorsorge,
 b) die Ermahnung, die Verwarnung und die Abberufung von Organen,
 c) die Einsetzung einer amtlichen Verwaltung,
 d) die Einsetzung einer ausserordentlichen Revisionsstelle,
@@ -94,8 +88,8 @@ e) die Aufhebung und Änderung von Entscheiden der Organe,
 f) die Anordnung von Expertisen,
 g) die Ersatzvornahme,
 h) die Verhängung von Ordnungsbussen bis zu 4000 Franken,
-i) die Prüfung der Geschäftsführung und des Rechnungswesens am Sitz der
-Vorsorgeeinrichtung oder der Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge dient.
+i) die Prüfung der Geschäftsführung und des Rechnungswesens am Sitz der Vorsorgeeinrichtung oder der Einrichtung, die nach ihrem Zweck der beruflichen
+Vorsorge dient.
 §69
 
 Änderung der Stiftungsurkunde
@@ -159,7 +153,7 @@ zu streichenden Vorsorgeeinrichtungen,
 e) die Änderung von Stiftungsurkunden,
 f) den Zusammenschluss und die Aufhebung mit und ohne Liquidation von Vorsorgeeinrichtungen und Einrichtungen, die nach ihrem Zweck der beruflichen
 Vorsorge dienen,
-SRSZ 1.2.2020
+SRSZ 1.2.2023
 
 3
 
@@ -173,8 +167,8 @@ a) Anfechtungen der Rechtmässigkeit von reglementarischen Bestimmungen
 b) Streitigkeiten betreffend das Recht der versicherten Person auf Informationen;
 c) die Voraussetzungen, das Verfahren und den Verteilungsplan bei Teil- und
 Gesamtliquidationen.
-III.14	Aufgaben der Vorsorgeeinrichtungen und der Einrichtungen, die nach
-ihrem Zweck der beruflichen Vorsorge dienen
+III. 14 Aufgaben der Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem
+Zweck der beruflichen Vorsorge dienen
 § 11 15
 
 Grundsatz
@@ -197,16 +191,13 @@ Bestimmungen und deren Änderungen unmittelbar nach dem Erlass durch das
 Organ unaufgefordert und in doppelter Ausfertigung inklusive Beschlussprotokoll
 zur Prüfung und Kenntnisnahme ein.
 2 Bei der Aufhebung von Reglementen oder einzelnen Bestimmungen ist der Aufsichtsbehörde das entsprechende Beschlussprotokoll des Organs zuzustellen.
-IV.
-
-Rechtspflege
-
+IV. Rechtspflege
 § 14 18
 
 Entscheide der Aufsichtsbehörde
 
-Gegen Entscheide der Aufsichtsbehörde können die Betroffenen beim Bundesverwaltungsgericht Beschwerde führen (Art. 74 Abs. 1 BVG und Art. 89a Abs. 6
-Ziff. 19 und Abs. 7 Ziff. 8 ZGB).
+Gegen Entscheide der Aufsichtsbehörde können die Betroffenen beim Bundesverwaltungsgericht Beschwerde führen (Art. 74 Abs. 1 BVG und Art. 89a Abs. 6 Ziff.
+19 und Abs. 7 Ziff. 8 ZGB).
 4
 
 211.210.2
@@ -216,10 +207,7 @@ Streitigkeiten und Verantwortlichkeitsansprüche
 
 Die Erledigung von Streitigkeiten und Verantwortlichkeitsansprüchen richtet sich
 nach Art. 73 BVG.
-V.
-
-Gebühren
-
+V. Gebühren
 § 16 19
 
 Grundsatz
@@ -232,45 +220,41 @@ b) Gebühren für Verfügungen und Dienstleistungen.
 3 Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens und die Gebühren für Verfügungen und Dienstleistungen werden nach effektivem Aufwand
 bemessen und den Vorsorgeeinrichtungen und den Einrichtungen, die nach ihrem
 Zweck der beruflichen Vorsorge dienen, oder den Gesuchstellern in Rechnung gestellt.
-§ 17
+§ 17 20
 
 Jährliche Aufsichtsgebühr
 
 1 Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr
 
 von 300 Franken zuzüglich 0,2 Promille des Bruttovermögens, abgerundet auf
-den nächsten vollen Franken, höchstens aber von 6 300 Franken erhoben.
+den nächsten vollen Franken, höchstens aber von 7300 Franken erhoben.
 2 Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf die Gebühr
 auf maximal den doppelten Betrag erhöht werden.
-§ 17a 20
+§ 17a 21
 
 Weiterbelastung der von der Oberaufsicht erhobenen Aufsichtsabgabe
 
 Die Aufsichtsbehörde überwälzt die nach Art. 64c Abs. 2 lit. a BVG der Oberaufsicht geschuldete Abgabe auf die von ihr beaufsichtigten Vorsorgeeinrichtungen.
-VI.
-
-Schlussbestimmungen
-
+VI. Schlussbestimmungen
 § 18
 
 Inkrafttreten
 
 Diese Ausführungsbestimmungen über die berufliche Vorsorge treten am 1. Januar 2006 in Kraft. Sie sind in den Publikationsorganen der Konkordatskantone
-zu veröffentlichen.21
+zu veröffentlichen. 22
 
-1 GS 21-35 mit Änderungen vom 28. November 2011 (GS 23-101), vom 17. Mai 2013 (GS 23-
-
-102) und vom 3. Juni 2019 (GS 25-57).
+1 GS 21-35 mit Änderungen vom 28. November 2011 (GS 23-101), vom 17. Mai 2013 (GS 23102), vom 3. Juni 2019 (GS 25-57) und vom 23. Mai 2022 (GS 26-82).
 2 SR 831.40.
 3 SRSZ 211.210.1.
-4 Abs. 1 Bst. b in der Fassung vom 3. Juni 2019; Abs. 1 Bst. a, c, d und Abs. 2 in der Fassung
 
-vom 17. Mai 2013.
-SRSZ 1.2.2020
+SRSZ 1.2.2023
 
 5
 
 211.210.2
+4 Abs. 1 Bst. b in der Fassung vom 3. Juni 2019; Abs. 1 Bst. a, c, d und Abs. 2 in der Fassung vom
+
+17. Mai 2013.
 5 Fassung vom 17. Mai 2013.
 6 Abs. 1 in der Fassung vom 3. Juni 2019.
 7 Fassung vom 17. Mai 2013.
@@ -287,9 +271,10 @@ Bst. a, d bis i und Abs. 2 Bst. a, b in der Fassung vom 17. Mai 2013.
 17 Abs. 1 in der Fassung vom 17. Mai 2013.
 18 Fassung vom 3. Juni 2019.
 19 Abs. 3 in der Fassung vom 3. Juni 2019.
-20 Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 3. Juni 2019.
-21 Abl 2005 1684; Änderungen vom 28. November 2011 am 1. Januar 2012 (Abl 2014 2696),
-vom 17. Mai 2013 am 1. Juli 2013 (Abl 2014 2699) und vom 3. Juni 2019 am 1. September 2019
-(Abl 2019 1923) in Kraft getreten.
+20 Abs. 1 in der Fassung vom 23. Mai 2022.
+21 Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 3. Juni 2019.
+22 Abl 2005 1684; Änderungen vom 28. November 2011 am 1. Januar 2012 (Abl 2014 2696),
+vom 17. Mai 2013 am 1. Juli 2013 (Abl 2014 2699), vom 3. Juni 2019 am 1. September 2019
+(Abl 2019 1923) und vom 23. Mai 2022 am 1. Juli 2022 (Abl 2022 1507) in Kraft getreten.
 
 6
