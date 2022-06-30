@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "140.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/140.1/versions/2830/show_as_json"
+version: "2022-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/140.1/versions/3368/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15305"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Staatsverwaltungsgesetz
 
 (StVG)
 
-vom 16.06.1994 (Stand 01.01.2020)
+vom 16.06.1994 (Stand 01.07.2022)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -68,9 +68,11 @@ als Gesetz:[^4]
 
 ###### Art. 5\* Regierung a) Vorlagen
 
-<sup>1</sup> Die Regierung unterbreitet dem Kantonsrat von sich aus oder in dessen Auftrag Berichte, Anträge und Entwürfe. Aus der Begründung von Gesetzes- und Beschlussesentwürfen sind die wesentlichen Folgen sowie die beabsichtigten Wirkungen ersichtlich.\*
+<sup>1</sup> Die Regierung unterbreitet dem Kantonsrat von sich aus oder in dessen Auftrag Berichte, Anträge und Entwürfe. Aus der Botschaft zu Gesetzes- und Beschlussesentwürfen sind die wesentlichen Folgen sowie die beabsichtigten Wirkungen ersichtlich.\*
 
-<sup>2</sup> Die Regierung berichtet dem Kantonsrat jährlich über den Stand:
+<sup>1<sup>bis</sup></sup> Sie unterbreitet dem Kantonsrat bei Entwürfen mit Gesetzesrang im Rahmen der Botschaft auch die Grundzüge des angedachten zugehörigen Verordnungsrechts, wenn die Verordnung von erheblicher Bedeutung ist.\*
+
+<sup>2</sup> Sie berichtet dem Kantonsrat jährlich über den Stand:\*
 
 - a) der Bearbeitung von gutgeheissenen parlamentarischen Vorstössen;
 - b) der Erfüllung von Aufträgen des Kantonsrates aus Vorlagen und Berichten.
@@ -183,6 +185,10 @@ als Gesetz:[^4]
 <sup>1</sup> Der Regierung gehören die Regierungsräte und mit beratender Stimme der Staatssekretär an.
 
 <sup>2</sup> Regierungsräte und Staatssekretär leisten Eid oder Gelübde vor dem Kantonsrat zu Beginn jeder Amtsdauer gemeinsam.
+
+###### Art. 13a\* Mitgliedschaft in der Bundesversammlung
+
+<sup>1</sup> Mitglieder der Regierung gehören in der Regel nicht der Bundesversammlung an. Die gleichzeitige Mitgliedschaft in Regierung und Bundesversammlung ist während höchstens 12 Monaten bis zum Ende der jeweiligen kantonalen Amtsdauer zulässig.
 
 ###### Art. 14\* Regierungspräsident
 
@@ -970,6 +976,9 @@ nGS 29–68
 | Art. 4 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 5 | geändert | 46–1 | 16.11.2010 | *keine Angabe* |
 | Art. 5, Abs. 1 | geändert | 2018-059 | 14.08.2018 | 01.01.2019 |
+| Art. 5, Abs. 1 | geändert | 2022-030 | 12.04.2022 | 01.07.2022 |
+| Art. 5, Abs. 1<sup>bis</sup> | eingefügt | 2022-030 | 12.04.2022 | 01.07.2022 |
+| Art. 5, Abs. 2 | geändert | 2022-030 | 12.04.2022 | 01.07.2022 |
 | Art. 5a | geändert | 47–79 | 26.06.2012 | *keine Angabe* |
 | Art. 5b | eingefügt | 2018-058 | 14.08.2018 | 01.01.2019 |
 | Art. 6 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
@@ -995,6 +1004,7 @@ nGS 29–68
 | Art. 10 | aufgehoben | 44–37 | 20.01.2009 | *keine Angabe* |
 | Art. 11 | aufgehoben | 44–37 | 20.01.2009 | *keine Angabe* |
 | Art. 13 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
+| Art. 13a | eingefügt | 2022-031 | 12.04.2022 | 01.07.2022 |
 | Art. 14 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 16 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 16, Abs. 1, g) | geändert | 2019-068 | 17.11.2019 | 01.01.2020 |
@@ -1346,6 +1356,10 @@ nGS 29–68
 | 14.08.2018 | 01.01.2019 | Art. 40, Abs. 2, d), 3. | eingefügt | 2018-058 |
 | 17.11.2019 | 01.01.2020 | Art. 16, Abs. 1, g) | geändert | 2019-068 |
 | 17.11.2019 | 01.01.2020 | Art. 94l | eingefügt | 2019-068 |
+| 12.04.2022 | 01.07.2022 | Art. 5, Abs. 1 | geändert | 2022-030 |
+| 12.04.2022 | 01.07.2022 | Art. 5, Abs. 1<sup>bis</sup> | eingefügt | 2022-030 |
+| 12.04.2022 | 01.07.2022 | Art. 5, Abs. 2 | geändert | 2022-030 |
+| 12.04.2022 | 01.07.2022 | Art. 13a | eingefügt | 2022-031 |
 
 [^1]: ABl 1993, 758.
 [^2]: Aufgehoben; nGS 25–61 (sGS 111.1).
