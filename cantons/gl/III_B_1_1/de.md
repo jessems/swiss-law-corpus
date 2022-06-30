@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/1/1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213543/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219403/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6952"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ III B/1/1
 Gesetz über die Einführung des Schweizerischen
 Zivilgesetzbuches im Kanton Glarus
 (Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)
-Vom 7. Mai 1911 (Stand 1. Januar 2022)
+Vom 7. Mai 1911 (Stand 1. Juli 2022)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1911)
 
@@ -385,9 +385,9 @@ Beschlüsse einer Korporation, welche über den Bereich ihres Zweckes hinausgehe
 Rechte einzelner Mitglieder eingreifen, können von der Minderheit bestritten
 werden.
 2
-Eine derartige Bestreitung ist innerhalb Monatsfrist bei der Kantonalen
-Schlichtungsbehörde oder, falls dafür in den Statuten ein Schiedsgericht
-vorgesehen ist, durch Einreichung des Rechtsbegehrens beim Schiedsgericht beziehungsweise durch Zustellung des Rechtsbegehrens an die Gegenpartei mit der Aufforderung zum Abschluss des Schiedsvertrages, gemäss den Bestimmungen der Zivilprozessordnung, anhängig zu machen. 1) *
+Eine derartige Bestreitung ist innerhalb Monatsfrist bei der Schlichtungsbehörde oder, falls dafür in den Statuten ein Schiedsgericht vorgesehen ist,
+durch Einreichung des Rechtsbegehrens beim Schiedsgericht beziehungsweise durch Zustellung des Rechtsbegehrens an die Gegenpartei mit der
+Aufforderung zum Abschluss des Schiedsvertrages, gemäss den Bestimmungen der Zivilprozessordnung, anhängig zu machen. *
 1
 
 Art. 39
@@ -412,11 +412,7 @@ Kanton anheim, so soll es denjenigen Gütern einverleibt werden, deren Bestimmun
 ist.
 1
 
-1)
-
 8
-
-Bereinigt durch LBK
 
 III B/1/1
 2.3. Familienrecht
@@ -950,18 +946,17 @@ des Auftrages die im Gesetz vorgesehenen Verrichtungen und Befugnisse zu
 
 2.4.5. Ausschlagung der Erbschaft (Vgl. Art. 566 ff. ZGB) *
 Art. 111 *
-Die Ausschlagung einer Erbschaft ist beim Kantonsgerichtspräsidenten zu
-erklären.
-2
-Der Kantonsgerichtspräsident führt das in Artikel 570 ZGB vorgeschriebene Protokoll.
+Die Ausschlagung einer Erbschaft ist beim Kantonsgericht zu erklären. *
+Das Kantonsgericht führt das in Artikel 570 ZGB vorgeschriebene Protokoll. *
 1
+2
 
 19
 
 III B/1/1
 Art. 112
-Jede Person, welche eine Erbschaft auszuschlagen beabsichtigt, hat dem
-Kantonsgerichtspräsidenten den Nachweis darüber zu leisten, dass sie erbberechtigt ist. *
+Jede Person, welche eine Erbschaft auszuschlagen beabsichtigt, hat
+dem Kantonsgericht den Nachweis darüber zu leisten, dass sie erbberechtigt ist. *
 2
 Für die gesetzlichen Erben erfolgt dieser Nachweis durch zivilstandsamtliche Akten, für die eingesetzten Erben durch Vorlage der Verfügungen des
 Erblassers.1)
@@ -971,8 +966,8 @@ Erblassers.1)
 
 2.4.6. Öffentliches Inventar (Art. 580 ff. ZGB) *
 Art. 113 *
-Das Begehren um ein öffentliches Inventar (Art. 580 ZGB) ist beim
-Kantonsgerichtspräsidenten einzureichen, welcher der Kindes- und Erwachsenenschutzbehörde hievon Anzeige macht. *
+Das Begehren um ein öffentliches Inventar (Art. 580 ZGB) ist
+beim Kantonsgericht einzureichen, welches der Kindes- und Erwachsenenschutzbehörde hiervon Anzeige macht. *
 1
 
 Art. 114 *
@@ -995,8 +990,7 @@ Innert Monatsfrist kann die inventarisierte Forderung eingesehen und nötigenfal
 1
 
 Art. 116
-Über Fristverlängerungsgesuche im Sinne von Artikel 587 ZGB entscheidet
-der Kantonsgerichtspräsident. *
+Über Fristverlängerungsgesuche im Sinne von Artikel 587 ZGB entscheidet das Kantonsgericht. *
 2
 Die Fristverlängerung kommt den säumigen Gläubigern nicht zustatten.
 1
@@ -1335,8 +1329,9 @@ Wald- und Weidegebiete, auch solche, die nicht im Eigentum einer
 Gemeinde oder Korporation stehen, dürfen zur Ausübung des Skisportes
 betreten und befahren werden. *
 3
-Wer zum Schutze der Kulturen ein Verbot erlassen will, hat sich an den
-Kantonsgerichtspräsidenten zu wenden, welcher das Verbot mit Bussenbestimmung feststellt und die Auskündung im Amtsblatt anordnet. 1) *
+Wer zum Schutze der Kulturen ein Verbot erlassen will, hat sich an das
+Kantonsgericht zu wenden, welches das Verbot mit Bussenbestimmung
+feststellt und die Auskündung im Amtsblatt anordnet. *
 1
 2
 
@@ -1347,7 +1342,7 @@ des Grundeigentümers geschehen kann. Für entstandenen Schaden ist
 Ersatz zu leisten.
 1
 
-2.5.4. Enteignung2)
+2.5.4. Enteignung1)
 Art. 148
 Jeder Grundeigentümer ist pflichtig, dem Kanton und den Gemeinden für
 nachfolgende Zwecke das erforderliche Eigentum (Boden, Gebäude und
@@ -1365,12 +1360,9 @@ Staats- oder öffentlichen Zwecken dienender Gemeindegebäude;
 1
 
 1)
-2)
 
 28
 
-Bisheriger Art. 146 Abs. 3 weggelassen durch LBK, da nach Art. 5 StPO (GS III F/1)
-heute der Einzelrichter in Strafsachen zuständig ist.
 Die Verweisung auf Art. 702 ZGB, die in Klammern unter dem Titel «D. Enteignung»
 stand, wurde als unzutreffend von der LBK weggelassen.
 
@@ -2118,9 +2110,10 @@ von beiden gemeinsam gemacht werden.
 III B/1/1
 Wenn bei gelinder Witterung der Boden weder gefroren noch mit Schnee
 bedeckt ist und die Eigentümer der belasteten Güter durch Wagenfuhren
-beträchtlich geschädigt würden, ist der Kantonsgerichtspräsident befugt,
-während dieser gelinden Witterung die Winterwege schliessen zu lassen; jedoch soll auch in diesem Falle jeder Gutbewerber mit Heu, Stroh, Dünger
-und Holz für seinen Gebrauch ab der Landstrasse auf sein Gut fahren können. *
+beträchtlich geschädigt würden, ist das Kantonsgericht befugt, während
+dieser gelinden Witterung die Winterwege schliessen zu lassen; jedoch soll
+auch in diesem Falle jeder Gutbewerber mit Heu, Stroh, Dünger und Holz für
+seinen Gebrauch ab der Landstrasse auf sein Gut fahren können. *
 3
 
 Art. 219
@@ -10548,6 +10541,99 @@ geändert
 
 SBE 2019 20
 
+05.09.2021
+
+01.07.2022
+
+Art. 38 Abs. 2
+
+geändert
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 111 Abs. 1
+
+geändert
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 111 Abs. 2
+
+geändert
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 112 Abs. 1
+
+geändert
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 113 Abs. 1
+
+geändert
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 116 Abs. 1
+
+geändert
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 146 Abs. 3
+
+geändert
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 218 Abs. 3
+
+geändert
+
+SBE 2022 10
+
+75
+
+III B/1/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
 26.01.2022
 
 01.01.2022
@@ -10558,7 +10644,7 @@ eingefügt
 
 SBE 2022 03
 
-75
+76
 
 III B/1/1
 
@@ -10943,7 +11029,7 @@ geändert
 
 N 35 2578
 
-76
+77
 
 III B/1/1
 Element
@@ -11366,7 +11452,7 @@ totalrevidiert
 
 SBE XII/4 268
 
-77
+78
 
 III B/1/1
 Element
@@ -11789,7 +11875,7 @@ totalrevidiert
 
 SBE III/3 196
 
-78
+79
 
 III B/1/1
 Element
@@ -12212,7 +12298,7 @@ geändert
 
 N 15 854
 
-79
+80
 
 III B/1/1
 Element
@@ -12635,7 +12721,7 @@ totalrevidiert
 
 SBE VII/5 156
 
-80
+81
 
 III B/1/1
 Element
@@ -12697,6 +12783,16 @@ Art. 38 Abs. 2
 geändert
 
 SBE 2017 16
+
+Art. 38 Abs. 2
+
+05.09.2021
+
+01.07.2022
+
+geändert
+
+SBE 2022 10
 
 Art. 42
 
@@ -13048,17 +13144,7 @@ geändert
 
 SBE XII/4 268
 
-Art. 49 Abs. 2
-
-21.05.1978
-
-01.01.1979
-
-geändert
-
-SBE I/5 122
-
-81
+82
 
 III B/1/1
 Element
@@ -13070,6 +13156,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 49 Abs. 2
+
+21.05.1978
+
+01.01.1979
+
+geändert
+
+SBE I/5 122
 
 Art. 49 Abs. 2
 
@@ -13471,17 +13567,7 @@ aufgehoben
 
 SBE III/3 241
 
-Art. 57
-
-05.05.1968
-
-01.07.1971
-
-totalrevidiert
-
-N 35 2578
-
-82
+83
 
 III B/1/1
 Element
@@ -13493,6 +13579,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 57
+
+05.05.1968
+
+01.07.1971
+
+totalrevidiert
+
+N 35 2578
 
 Art. 57
 
@@ -13894,17 +13990,7 @@ geändert
 
 SBE 2019 16
 
-Art. 63e
-
-06.05.2007
-
-01.01.2008
-
-eingefügt
-
-SBE X/5 300
-
-83
+84
 
 III B/1/1
 Element
@@ -13916,6 +14002,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 63e
+
+06.05.2007
+
+01.01.2008
+
+eingefügt
+
+SBE X/5 300
 
 Art. 63e
 
@@ -14317,17 +14413,7 @@ eingefügt
 
 SBE 2019 16
 
-Art. 65 Abs. 5, 18.
-
-05.05.2019
-
-01.07.2019
-
-aufgehoben
-
-SBE 2019 16
-
-84
+85
 
 III B/1/1
 Element
@@ -14339,6 +14425,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 65 Abs. 5, 18.
+
+05.05.2019
+
+01.07.2019
+
+aufgehoben
+
+SBE 2019 16
 
 Art. 65 Abs. 5, 18a.
 
@@ -14740,17 +14836,7 @@ totalrevidiert
 
 SBE X/1 24
 
-Art. 67
-
-06.05.2007
-
-01.01.2008
-
-totalrevidiert
-
-SBE X/5 300
-
-85
+86
 
 III B/1/1
 Element
@@ -14762,6 +14848,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 67
+
+06.05.2007
+
+01.01.2008
+
+totalrevidiert
+
+SBE X/5 300
 
 Art. 67
 
@@ -15163,17 +15259,7 @@ geändert
 
 SBE 2019 16
 
-Art. 76 Abs. 3
-
-05.05.2019
-
-01.07.2019
-
-geändert
-
-SBE 2019 16
-
-86
+87
 
 III B/1/1
 Element
@@ -15185,6 +15271,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 76 Abs. 3
+
+05.05.2019
+
+01.07.2019
+
+geändert
+
+SBE 2019 16
 
 Titel 2.3.4.3.
 
@@ -15586,17 +15682,7 @@ geändert
 
 SBE V/5 269
 
-Art. 91 Abs. 3
-
-05.05.2019
-
-01.07.2019
-
-geändert
-
-SBE 2019 16
-
-87
+88
 
 III B/1/1
 Element
@@ -15608,6 +15694,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 91 Abs. 3
+
+05.05.2019
+
+01.07.2019
+
+geändert
+
+SBE 2019 16
 
 Art. 92
 
@@ -16009,17 +16105,7 @@ totalrevidiert
 
 SBE XII/4 268
 
-Art. 104a Abs. 4
-
-05.05.2019
-
-01.07.2019
-
-aufgehoben
-
-SBE 2019 16
-
-88
+89
 
 III B/1/1
 Element
@@ -16031,6 +16117,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 104a Abs. 4
+
+05.05.2019
+
+01.07.2019
+
+aufgehoben
+
+SBE 2019 16
 
 Titel 2.4.4.
 
@@ -16162,6 +16258,26 @@ totalrevidiert
 
 SBE X/1 24
 
+Art. 111 Abs. 1
+
+05.09.2021
+
+01.07.2022
+
+geändert
+
+SBE 2022 10
+
+Art. 111 Abs. 2
+
+05.09.2021
+
+01.07.2022
+
+geändert
+
+SBE 2022 10
+
 Art. 112 Abs. 1
 
 07.05.2006
@@ -16181,6 +16297,16 @@ Art. 112 Abs. 1
 geändert
 
 SBE 2019 16
+
+Art. 112 Abs. 1
+
+05.09.2021
+
+01.07.2022
+
+geändert
+
+SBE 2022 10
 
 Art. 112 Abs. 3
 
@@ -16252,6 +16378,16 @@ geändert
 
 SBE XII/4 268
 
+Art. 113 Abs. 1
+
+05.09.2021
+
+01.07.2022
+
+geändert
+
+SBE 2022 10
+
 Art. 114
 
 06.05.2012
@@ -16301,6 +16437,16 @@ Art. 116 Abs. 1
 geändert
 
 SBE X/1 24
+
+Art. 116 Abs. 1
+
+05.09.2021
+
+01.07.2022
+
+geändert
+
+SBE 2022 10
 
 Art. 117
 
@@ -16382,6 +16528,19 @@ totalrevidiert
 
 SBE X/5 300
 
+90
+
+III B/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 119
 
 06.05.2012
@@ -16441,19 +16600,6 @@ Titel 2.4.9.
 eingefügt
 
 SBE X/5 300
-
-89
-
-III B/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Titel 2.4.9.
 
@@ -16805,6 +16951,29 @@ geändert
 
 SBE X/1 24
 
+91
+
+III B/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 146 Abs. 3
+
+05.09.2021
+
+01.07.2022
+
+geändert
+
+SBE 2022 10
+
 Art. 147
 
 01.05.1977
@@ -16864,19 +17033,6 @@ Art. 148 Abs. 1, k.
 eingefügt
 
 N 35 2588
-
-90
-
-III B/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 149 Abs. 1
 
@@ -17218,6 +17374,19 @@ totalrevidiert
 
 N 15 854
 
+92
+
+III B/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 176a
 
 05.05.1957
@@ -17287,19 +17456,6 @@ Art. 182 Abs. 1
 geändert
 
 SBE III/3 196
-
-91
-
-III B/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 188
 
@@ -17641,6 +17797,19 @@ aufgehoben
 
 SBE X/1 24
 
+93
+
+III B/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 212 Abs. 4
 
 03.05.1987
@@ -17691,6 +17860,16 @@ geändert
 
 SBE X/1 24
 
+Art. 218 Abs. 3
+
+05.09.2021
+
+01.07.2022
+
+geändert
+
+SBE 2022 10
+
 Art. 219 Abs. 2
 
 03.05.1987
@@ -17710,19 +17889,6 @@ Art. 226 Abs. 2
 geändert
 
 SBE III/3 196
-
-92
-
-III B/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 227
 
@@ -18054,6 +18220,19 @@ eingefügt
 
 SBE VIII/1 1
 
+94
+
+III B/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 239b
 
 06.05.2012
@@ -18133,19 +18312,6 @@ Titel 3.5.
 geändert
 
 SBE VII/1 27
-
-93
-
-III B/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 249
 
@@ -18477,6 +18643,19 @@ eingefügt
 
 SBE X/5 300
 
+95
+
+III B/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 261
 
 06.05.2012
@@ -18487,4 +18666,4 @@ aufgehoben
 
 SBE XII/4 268
 
-94
+96
