@@ -4,8 +4,8 @@ sr: "173.320.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/323"
 title: "Règlement du 21 février 2008 du Tribunal administratif fédéral relatif à l'information"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/323/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-323-20220101-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/323/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2008-323-20220701-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Règlement<br>du Tribunal administratif fédéral relatif à l’information
 
-du 21 février 2008 (Etat le 1<sup>er</sup> janvier 2022)
+du 21 février 2008 (État le 1<sup>er</sup> juillet 2022)
 
 Le Tribunal administratif fédéral,
 
@@ -67,11 +67,18 @@ Le tribunal dispose d’un service de presse rattaché au Secrétariat général
 
 <sup>1</sup>
 
-Sont publiés dans le recueil officiel des arrêts du tribunal les arrêts entrés en force qui ont une portée significative, notamment pour le développement du droit. Les principes suivants s’appliquent:
+Sont publiés dans le recueil officiel des arrêts du tribunal les arrêts entrés en force:
 
-- a. la décision est précédée d’un sommaire (régeste) dans les trois langues officielles; s’agissant d’arrêts rendus en romanche, le sommaire doit également être rédigé dans cette langue;
+- a. qui portent sur une question juridique tranchée conformément à l’art. 25 LTAF, ou
+- b. qui ont une portée significative, notamment pour le développement du droit.[^7]
+
+<sup>1bis</sup>
+
+Les principes suivants s’appliquent:
+
+- a. la décision est précédée d’un sommaire (regeste) dans les trois langues officielles; s’agissant des arrêts rendus en romanche, le sommaire doit également être publié dans cette langue;
 - b. les éléments de l’état de fait nécessaires à la compréhension des considérants en droit sont résumés à l’essentiel;
-- c. les considérants en droit sont abrégés si nécessaire ou ne sont que partiellement publiés.
+- c. les considérants en droit sont abrégés si nécessaire ou ne sont que partiellement publiés.[^8]
 
 <sup>2</sup> L’accès au recueil officiel des arrêts du tribunal sur papier est payant. L’accès au recueil officiel des arrêts du tribunal sous forme électronique peut être payant.
 
@@ -87,11 +94,19 @@ Sont publiés dans le recueil officiel des arrêts du tribunal les arrêts entr�
 
 <sup>1</sup> La Conférence des présidents nomme une Commission de rédaction, chargée de veiller à l’uniformité du recueil officiel des arrêts du tribunal. La commission est constituée d’un représentant de chaque cour. Ses membres sont proposés par la cour à laquelle ils appartiennent et nommés par la Conférence des présidents pour une période de deux ans. La représentation linguistique doit être équilibrée. La commission s’organise elle-même.
 
-<sup>2</sup> Les arrêts portant sur les questions juridiques tranchées conformément à l’art. 25 LTAF sont transmis à la commission, en vue de leur publication. Dans tous les autres cas, la Commission de rédaction décide, sur proposition de la cour compétente, de la publication d’un arrêt dans le recueil officiel des arrêts du tribunal. Elle peut proposer la publication d’un arrêt déterminé.
+<sup>2</sup> ...[^9]
 
-<sup>3</sup> La Commission de rédaction veille à ce que les arrêts proposés par les cours soient publiés de manière coordonnée et uniforme. Elle édicte des directives à cet effet, après avoir consulté la Conférence des présidents.
+<sup>3</sup> La Commission de rédaction veille à ce que les arrêts soient publiés de manière coordonnée et uniforme. Elle édicte à cet effet des directives qu’elle soumet pour approbation à la Conférence des présidents.[^10]
 
 <sup>4</sup> Les membres de la Commission de rédaction sont déchargés de leurs tâches judiciaires, dans la mesure où l’accomplissement de leur activité l’exige.
+
+###### Art. 9a[^11] Compétences et procédure relatives à la publication dans le recueil officiel des arrêts du tribunal
+
+<sup>1</sup> Les arrêts portant sur les questions juridiques tranchées conformément à l’art. 25 LTAF sont transmis à la Commission de rédaction, en vue de leur publication. Dans tous les autres cas, il revient aux cours de décider des arrêts qu’elles proposent à la Commission de rédaction de publier. La Commission de rédaction peut elle-même proposer la publication d’un arrêt déterminé.
+
+<sup>2</sup> La Commission de rédaction vérifie les arrêts sur le plan formel. Si elle constate des contradictions par rapport à un arrêt précédent ou la nécessité d’une coordination au sens de l’art. 25 LTAF, elle invite la cour compétente à se prononcer. La Commission de rédaction peut également proposer à la cour compétente des modifications, notamment la modification d’un regeste ou la suppression d’un considérant.
+
+<sup>3</sup> Si des divergences subsistent relativement à la publication d’un arrêt entre la Commission de rédaction et la cour compétente, la Commission de rédaction s’efforce d’y remédier de manière consensuelle. Si une solution amiable ne peut être trouvée, la Commission de rédaction tranche. Si la cour compétente est en désaccord avec la décision prise, elle peut la soumettre à la Conférence des présidents pour réexamen. La Conférence des présidents statue définitivement.
 
 # Section 3 Information sur demande
 
@@ -101,15 +116,15 @@ Quiconque souhaite un renseignement doit en faire la demande au service de press
 
 ###### Art. 11 Accès aux documents officiels
 
-<sup>1</sup> L’organe responsable d’un document officiel peut en autoriser l’accès conformément à la loi du 17 décembre 2004 sur la transparence[^7]. En règle générale, il est répondu par oral aux demandes orales et par écrit aux demandes écrites.
+<sup>1</sup> L’organe responsable d’un document officiel peut en autoriser l’accès conformément à la loi du 17 décembre 2004 sur la transparence[^12]. En règle générale, il est répondu par oral aux demandes orales et par écrit aux demandes écrites.
 
 <sup>2</sup> Si l’accès doit être limité, différé ou refusé, la demande est transmise à la Commission administrative. La procédure de médiation est exclue.
 
-<sup>3</sup> La Commission administrative se prononce sur les demandes écrites en rendant une décision au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^8].
+<sup>3</sup> La Commission administrative se prononce sur les demandes écrites en rendant une décision au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^13].
 
-<sup>4</sup> Le préposé à la protection des données du tribunal exerce la fonction de conseiller à la transparence au sens de l’art. 20 de l’ordonnance du 24 mai 2006 sur la transparence[^9]. Il lui incombe également de faire rapport au sens de l’art. 19 de la loi du 17 décembre 2004 sur la transparence.
+<sup>4</sup> Le préposé à la protection des données du tribunal exerce la fonction de conseiller à la transparence au sens de l’art. 20 de l’ordonnance du 24 mai 2006 sur la transparence[^14]. Il lui incombe également de faire rapport au sens de l’art. 19 de la loi du 17 décembre 2004 sur la transparence.
 
-<sup>5</sup> La perception d’émoluments est régie par le règlement du 21 février 2008 sur les émoluments administratifs du Tribunal administratif fédéral[^10]. Si le règlement ne prévoit aucune disposition applicable en la matière, le tarif des émoluments annexé à l’ordonnance du 24 mai 2006 sur la transparence s’applique.
+<sup>5</sup> La perception d’émoluments est régie par le règlement du 21 février 2008 sur les émoluments administratifs du Tribunal administratif fédéral[^15]. Si le règlement ne prévoit aucune disposition applicable en la matière, le tarif des émoluments annexé à l’ordonnance du 24 mai 2006 sur la transparence s’applique.
 
 <sup>6</sup> Pour le reste, l’ordonnance du 24 mai 2006 sur la transparence s’applique par analogie.
 
@@ -181,7 +196,7 @@ Le tribunal fournit les prestations de services suivantes aux journalistes accr�
 
 ###### Art. 19 Abrogation du droit en vigueur
 
-Le règlement du 11 décembre 2006 du Tribunal administratif fédéral relatif à l’information[^11] est abrogé.
+Le règlement du 11 décembre 2006 du Tribunal administratif fédéral relatif à l’information[^16] est abrogé.
 
 ###### Art. 20 Entrée en vigueur
 
@@ -193,8 +208,13 @@ Le présent règlement entre en vigueur le 1<sup>er</sup> juin 2008.
 [^4]: Nouvelle teneur selon le ch. I du R du TAF du 21 mars 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3809).
 [^5]: RS 830.1
 [^6]: Nouvelle teneur selon le ch. I du R du TAF du 2 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 677).
-[^7]: RS 152.3
-[^8]: RS 172.021
-[^9]: RS 152.31
-[^10]: RS 173.320.3
-[^11]: [RO 2006 5315]
+[^7]: Nouvelle teneur selon le ch. I du R du TAF du 22 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 360).
+[^8]: Introduit par le ch. I du R du TAF du 22 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 360).
+[^9]: Abrogé par le ch. I du R du TAF du 22 mars 2022, avec effet au 1er juil. 2022 (RO 2022 360).
+[^10]: Nouvelle teneur selon le ch. I du R du TAF du 22 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 360).
+[^11]: Introduit par le ch. I du R du TAF du 22 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 360).
+[^12]: RS 152.3
+[^13]: RS 172.021
+[^14]: RS 152.31
+[^15]: RS 173.320.3
+[^16]: [RO 2006 5315]
