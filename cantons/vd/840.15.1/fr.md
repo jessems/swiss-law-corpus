@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "840.15.1"
 title: "RÈGLEMENT d'application de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif"
 lang: "fr"
-version: "2020-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0554779d-630d-4057-afa7-854327e51670/html"
+version: "2022-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/687984b3-a4c8-4053-bc86-43043a72fa7c/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20109"
 format: "portal-html"
 ---
@@ -128,7 +128,7 @@ arrête
 
 <sup>1</sup> Un logement ou une partie de logement fait l'objet d'un changement d'affectation lorsqu'il est soustrait du marché de la location d'habitation ordinaire.
 
-<sup>2</sup> Constitue notamment un tel changement d'affectation la soustraction totale ou partielle de logements du parc standard de la location par leur mise à disposition sous forme de location meublée avec services ou sur des plateformes d'économie collaborative. Une offre occasionnelle ou de brève durée est tolérée.
+<sup>2</sup> Constitue notamment un tel changement d'affectation la soustraction totale ou partielle de logements du parc standard de la location par leur mise à disposition sous forme de location meublée avec services ou sur des plateformes d'économie collaborative lorsqu'elle excède 90 jours par année civile.
 
 ###### Art. 16 Affectation temporaire en logement – rôle des communes
 
