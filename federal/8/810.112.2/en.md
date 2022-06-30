@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Reproductive Medicine Ordinance of 4 December 2000 (RMO)"
 short: "RMO"
 lang: "en"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20190101/en/xml/fedlex-data-admin-ch-eli-cc-2000-555-20190101-en-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20220701/en/xml/fedlex-data-admin-ch-eli-cc-2000-555-20220701-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Reproductive Medicine Ordinance
 
 (RMO)
 
-of 4 December 2000 (Status as of 1 January 2019)
+of 4 December 2000 (Status as of 1 July 2022)
 
 The Swiss Federal Council,
 
@@ -121,7 +121,7 @@ Any person wishing to supply donated sperm cells must indicate:
 
 <sup>2</sup> The licence may be granted for a limited term and subject to conditions.
 
-<sup>3</sup> …[^9]
+<sup>3</sup> ...[^9]
 
 ###### Art. 10[^10] Supervision
 
@@ -206,13 +206,13 @@ The registration form for sperm donor data contains the following data:
   - 3. results of the medical examinations,
   - 4. description of the physical appearance: stature, size, hair colour, eye colour, skin colour, special features;
 - b.
-  relating to the recipient of the sperm donation and her husband:
+  relating to the recipient of the sperm donation and her husband or her wife:[^19]
   - 1. name and first name, date of birth and place of birth, place of residence, place of origin or nationality,
   - 2. date of the insemination or the embryo transfer;
 - c. relating to the child, if known by the attending doctor: name and first name, date of birth and place of birth, sex, place of residence; if details of the birth are not known: the probable date of birth;
 - d. relating to the doctor who stored or arranged the sperm donation, where this doctor is not the attending doctor: name and address.
 
-###### Art. 16a[^19] Transmission in paper form
+###### Art. 16a[^20] Transmission in paper form
 
 <sup>1</sup> If the form is completed by hand, it must be completed legibly in block capitals and signed.
 
@@ -220,13 +220,13 @@ The registration form for sperm donor data contains the following data:
 
 <sup>3</sup> Data may be transmitted in accordance with Article 24 of the Act and Article 17 of this Ordinance by registered post or by private courier.
 
-###### Art. 16b[^20] Transmission in electronic form
+###### Art. 16b[^21] Transmission in electronic form
 
-<sup>1</sup> The Federal Office may request doctors who wish to transmit the data electronically that they register with a recognised platform for the secure service in accordance with Article 2 the Ordinance of 18 June 2010[^21] on Electronic Service in Civil and Criminal Proceedings and Debt Enforcement and Bankruptcy Procedures.
+<sup>1</sup> The Federal Office may request doctors who wish to transmit the data electronically that they register with a recognised platform for the secure service in accordance with Article 2 the Ordinance of 18 June 2010[^22] on Electronic Service in Civil and Criminal Proceedings and Debt Enforcement and Bankruptcy Procedures.
 
 <sup>2</sup> The doctors shall use the electronic form provided by the Federal Office on its website, on the secure service platform or by post.
 
-<sup>3</sup> The form must bear a qualified electronic signature in accordance with Article 2 of the Federal Act of 18 March 2016[^22] on Electronic Signatures.[^23]
+<sup>3</sup> The form must bear a qualified electronic signature in accordance with Article 2 of the Federal Act of 18 March 2016[^23] on Electronic Signatures.[^24]
 
 <sup>4</sup> A certified electronic signature is not required if identification of the sender and the integrity of the transmission is guaranteed in some other suitable way.
 
@@ -244,25 +244,25 @@ The registration form for sperm donor data contains the following data:
 
 At the request of the sperm donor, additional donor data, in particular photographs of the donor, shall be stored as well as the data specified in Article 24 of the Act.
 
-###### Art. 18[^24] Updating of stored data
+###### Art. 18[^25] Updating of stored data
 
 At the request of the treated couple, the data held in the donor data register shall be updated. The couple shall provide the information required for this purpose.
 
-###### Art. 19[^25] Security of stored data
+###### Art. 19[^26] Security of stored data
 
 <sup>1</sup> The Federal Office shall ensure that the data in the donor data register and the data in accordance with Article 15*b* paragraph 2 are securely stored in accordance with the principles of data protection legislation.
 
 <sup>2</sup> In particular, it shall ensure protection against fire, water, theft and unauthorised processing of the data.
 
-###### Art. 19a[^26] Electronic data carriers
+###### Art. 19a[^27] Electronic data carriers
 
 <sup>1</sup> The files transmitted in paper form shall be digitalised and stored in electronic form. Following digitalisation, the paper copies shall be destroyed.
 
-<sup>2</sup> The Federal Office may delegate these duties to an external agency, which undertakes in terms of a written agreement to record all the data electronically, treat it as confidential and guarantee its security. Article 10*a* of the Federal Act of 19 June 1992[^27] on Data Protection applies mutatis mutandis.
+<sup>2</sup> The Federal Office may delegate these duties to an external agency, which undertakes in terms of a written agreement to record all the data electronically, treat it as confidential and guarantee its security. Article 10*a* of the Federal Act of 19 June 1992[^28] on Data Protection applies mutatis mutandis.
 
 <sup>3</sup> The Federal Office shall confirm on request that the digitalised documents correspond to their originals in paper form
 
-###### Art. 20[^28] Archiving and destruction of the data
+###### Art. 20[^29] Archiving and destruction of the data
 
 <sup>1</sup> On expiry of the retention period of 80 years (Art. 26 of the Act), the data in the donor data register and the data under Article 15*b* paragraph 2 shall be offered to the Federal Archives for archiving.
 
@@ -274,9 +274,9 @@ At the request of the treated couple, the data held in the donor data register s
 
 <sup>1</sup> The child must submit to the Federal Office a written request for information in accordance with Article 27 paragraph 1 or 2, specifying the mother’s personal data.
 
-<sup>2</sup> The child must provide evidence of his or her identity in the form of a copy of a passport, identity card or an equivalent identity document and demonstrate that the requirements specified in Article 27 paragraph 1 or 2 of the Act are met.[^29]
+<sup>2</sup> The child must provide evidence of his or her identity in the form of a copy of a passport, identity card or an equivalent identity document and demonstrate that the requirements specified in Article 27 paragraph 1 or 2 of the Act are met.[^30]
 
-<sup>3</sup> If the child is evidently incapable of acting on his or her own behalf, the Federal Office may request him or her to enlist a representative.[^30]
+<sup>3</sup> If the child is evidently incapable of acting on his or her own behalf, the Federal Office may request him or her to enlist a representative.[^31]
 
 ###### Art. 22 Notification of the sperm donor
 
@@ -286,7 +286,7 @@ At the request of the treated couple, the data held in the donor data register s
 
 <sup>3</sup> The Federal Office shall inform the sperm donor of the fact that his personal data are to be disclosed to the child. It shall grant him an appropriate period to express his wishes concerning personal contact with the child.
 
-###### Art. 23[^31] Provision of information to the child
+###### Art. 23[^32] Provision of information to the child
 
 <sup>1</sup>
 
@@ -305,7 +305,7 @@ If the requirements of Article 27 paragraph 1 or 2 of the Act are met, the child
 
 <sup>6</sup> It shall advise the child with regard to the counselling options available.
 
-###### Art. 24[^32]
+###### Art. 24[^33]
 
 ###### Art. 25 Data protection
 
@@ -315,15 +315,15 @@ If the requirements of Article 27 paragraph 1 or 2 of the Act are met, the child
 
 ###### Art. 26 Charges
 
-The charges and expenses in the disclosure procedure shall be based on the Ordinance of 27 October 1999[^33] on Civil Status Fees.
+The charges and expenses in the disclosure procedure shall be based on the Ordinance of 27 October 1999[^34] on Civil Status Fees.
 
 # Chapter 3 Final provisions
 
 ###### Art. 27 Amendment of existing legislation
 
-…[^34]
+...[^35]
 
-###### Art. 28[^35] Transitional provisions to the Amendment of 21 June 2017
+###### Art. 28[^36] Transitional provisions to the Amendment of 21 June 2017
 
 <sup>1</sup> Licence holders under Article 8 paragraph 1 letter a of the Act who are already using reproductive techniques when the Amendment of 21 June 2017 comes into force and who wish to continue with such activities must submit an application to the supervisory authority within three years containing proof that they meet the requirements under Article 4 paragraph 1 hereof. They may continue their activities until the decision of the supervisory authority takes full effect.
 
@@ -341,7 +341,7 @@ Annex 2
 
 # Quality management system
 
-European Standard ISO/IEC 17025:2005 (General Requirements for the Competence of Testing and Calibration Laboratories) or ISO 15189:2012 (Medical Laboratories – Requirements for Quality and Competence)[^36].
+European Standard ISO/IEC 17025:2005 (General Requirements for the Competence of Testing and Calibration Laboratories) or ISO 15189:2012 (Medical Laboratories – Requirements for Quality and Competence)[^37].
 
 [^1]: SR 810.11
 [^2]: Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017 (AS 2017 3651).
@@ -361,21 +361,22 @@ European Standard ISO/IEC 17025:2005 (General Requirements for the Competence of
 [^16]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
 [^17]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
 [^18]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2012 (AS 2012 6097).
-[^19]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2012 (AS 2012 6097).
-[^20]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
-[^21]: SR 272.1
-[^22]: SR 943.03
-[^23]: Amended by Annex No II 8 of the O of 23 Nov. 2016 on Electronic Signatures, in force since 1 Jan. 2017 (AS 2016 4667).
-[^24]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
+[^19]: Amended by No II of the O of 30 March 2022, in force since 1 July 2022 (AS 2022 243).
+[^20]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2012 (AS 2012 6097).
+[^21]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
+[^22]: SR 272.1
+[^23]: SR 943.03
+[^24]: Amended by Annex No II 8 of the O of 23 Nov. 2016 on Electronic Signatures, in force since 1 Jan. 2017 (AS 2016 4667).
 [^25]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
-[^26]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
-[^27]: SR 235.1
-[^28]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2012 (AS 2012 6097).
-[^29]: Amended by No I of the O of 14 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 4681).
+[^26]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
+[^27]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
+[^28]: SR 235.1
+[^29]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2012 (AS 2012 6097).
 [^30]: Amended by No I of the O of 14 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 4681).
 [^31]: Amended by No I of the O of 14 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 4681).
-[^32]: Repealed by No I of the O of 14 Nov. 2018, with effect from 1 Jan. 2019 (AS 2018 4681).
-[^33]: SR 172.042.110
-[^34]: The amendments may be consulted under AS 2000 3068.
-[^35]: Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017 (AS 2017 3651).
-[^36]: The standards may be inspected at the Federal Office of Public Health, Schwarzenburgstrasse 157, 3003 Bern, or obtained from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^32]: Amended by No I of the O of 14 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 4681).
+[^33]: Repealed by No I of the O of 14 Nov. 2018, with effect from 1 Jan. 2019 (AS 2018 4681).
+[^34]: SR 172.042.110
+[^35]: The amendments may be consulted under AS 2000 3068.
+[^36]: Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017 (AS 2017 3651).
+[^37]: The standards may be inspected at the Federal Office of Public Health, Schwarzenburgstrasse 157, 3003 Bern, or obtained from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
