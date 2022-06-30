@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.1/versions/7207/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.1/versions/7493/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr
 
 (AGSVG)
 
-vom 12.11.1981 (Fassung in Kraft getreten am 01.01.2022)
+vom 12.11.1981 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -44,7 +44,7 @@ beschliesst:
 <sup>1</sup> Der Staatsrat hat folgende Befugnisse:
 
 - a) er gibt die Stellungnahme oder das Einverständnis des Kantons oder macht in dessen Namen Vorschläge in den Fällen nach Bundesgesetzgebung; wenn nötig befragt er die betroffenen Gemeinden;
-- b) er ernennt die Mitglieder der in den Artikeln 8 und 10 dieses Gesetzes vorgesehenen Kommissionen;
+- b) er ernennt die Mitglieder der in Artikel 10 dieses Gesetzes vorgesehenen Kommission;
 - c) er beschliesst den Tarif der Gebühren im Strassenverkehr und jenen der Abgaben für den erhöhten Gemeingebrauch der Strassen durch Ausnahmetransporte;
 - d) er kann zusätzliche Vorschriften zur Bundesgesetzgebung erlassen, insbesondere im Sinne des Artikels 106 Abs. 3 SVG;
 - e) er erlässt Bestimmungen über Verbot, Einschränkung oder Regelung des Verkehrs der Motorfahrzeuge oder anderer Kategorien von Fahrzeugen, oder Benützern ausserhalb der Strassen, wenn diese Massnahmen vom kantonalen Recht abhängen;
@@ -62,7 +62,7 @@ beschliesst:
 
 ###### Art. 4 Amt für Strassenverkehr und Schifffahrt
 
-<sup>1</sup> Das Amt für Strassenverkehr und Schifffahrt ist die zuständige Behörde für die Zulassung von Personen und Fahrzeugen zum Strassenverkehr.
+<sup>1</sup> Das Amt für Strassenverkehr und Schifffahrt (das Amt) ist die zuständige Behörde für die Zulassung von Personen und Fahrzeugen zum Strassenverkehr.
 
 <sup>2</sup> Diesbezüglich umfasst sein Aufgabenbereich:
 
@@ -70,6 +70,16 @@ beschliesst:
 - b) die Aushändigung und den Entzug der Fahrzeugausweise und der Kontrollschilder;
 - c) die Erteilung und den Entzug der Fahrlehrerausweise;
 - d) die Neuprüfung und die Nachprüfungen der Fahrzeuge.
+
+<sup>2a</sup> Es ist ausserdem zuständig für folgende Massnahmen:
+
+- a) Verwarnungen im Strassenverkehr;
+- b) die Verpflichtung zum Besuch der Verkehrserziehungskurse;
+- c) die Verweigerung oder den Entzug des Führerausweises oder Lernfahrausweises;
+- d) das Verbot, ein Fahrrad oder ein Fuhrwerk zu benützen;
+- e) das Verbot, einen ausländischen oder internationalen Führerausweis zu benützen;
+- f) das Verbot, Motorfahrräder, fahrzeugähnliche Geräte oder Fahrzeuge, für die kein Führerausweis erforderlich ist, zu benützen;
+- g) alle übrigen administrativen Massnahmen nach der eidgenössischen oder kantonalen Strassenverkehrsgesetzgebung.
 
 <sup>3</sup> Es übt zudem alle Aufgaben und Zuständigkeiten aus, die ihm durch die Ausführungsbestimmungen zu diesem Gesetz übertragen werden.
 
@@ -87,7 +97,7 @@ beschliesst:
 
 <sup>1</sup> Die Oberamtmänner üben die Kompetenzen aus, die ihnen durch dieses Gesetz und seine Ausführungsbestimmungen zukommen.
 
-<sup>2</sup> Sie sind zuständig, die Verwendung von Lautsprechern auf Fahrzeugen zu bewilligen. Bei Lautsprecherwerbung auf einer Fahrt durch mehrere Bezirke ist jedoch das Amt für Strassenverkehr und Schifffahrt zuständig.
+<sup>2</sup> Sie sind zuständig, die Verwendung von Lautsprechern auf Fahrzeugen zu bewilligen. Bei Lautsprecherwerbung auf einer Fahrt durch mehrere Bezirke ist jedoch das Amt zuständig.
 
 ###### Art. 7 Gendarmerie
 
@@ -97,19 +107,7 @@ beschliesst:
 
 <sup>3</sup> Sie übt zudem die Aufgaben und Zuständigkeiten aus, die ihr durch das Bundesrecht und die Ausführungsbestimmungen zu diesem Gesetz übertragen werden.
 
-###### Art. 8 Kommission für administrative Massnahmen
-
-<sup>1</sup> Die Kommission für administrative Massnahmen ist zuständig für die Entscheide über:
-
-- a) die Verweigerung oder den Entzug des Führer- oder Lernfahrausweises;
-- b) das Verbot, ein Fahrrad oder ein Fuhrwerk zu benützen;
-- c) das Verbot, einen ausländischen oder internationalen Führerausweis zu benützen.
-
-<sup>2</sup> Die Kommission setzt sich aus einem Präsidenten, einem stellvertretenden Präsidenten und acht Mitgliedern zusammen. Sie tagt mit drei Mitgliedern.
-
-<sup>3</sup> Die Kommission wird vom Direktor des Amtes für Strassenverkehr und Schifffahrt oder vom Vorsteher des Rechtsdiensts dieses Amtes präsidiert. Das Sekretariat wird von diesem Amt geführt.
-
-<sup>4</sup> Der Staatsrat regelt die Organisation und die Arbeitsweise der Kommission.
+###### Art. 8 …
 
 ###### Art. 9 …
 
@@ -137,7 +135,11 @@ beschliesst:
 
 <sup>1</sup> Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege anfechtbar.
 
-<sup>2</sup> Insbesondere kann gegen Entscheide der Kommission für administrative Massnahmen beim Kantonsgericht Beschwerde erhoben werden.
+<sup>2</sup> …
+
+<sup>3</sup> Bei Verwarnungen, Entzügen und Verboten, deren Dauer den gesetzlichen Untergrenzen gemäss SVG entspricht, kann das Amt jedoch direkt einen mit Einsprache anfechtbaren Entscheid erlassen.
+
+<sup>4</sup> Wer von einem Entscheid im Sinne von Absatz 3 betroffen ist, hat das Recht, beim Amt innert 30 Tagen ab Erhalt des Entscheids eine schriftliche und begründete Einsprache einzureichen.
 
 ###### Art. 13 …
 
@@ -270,6 +272,14 @@ BL/AGS 1981 f 279 / d 279
 | 06.10.2021 | Art. 24 | aufgehoben | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 25 | aufgehoben | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 26 | aufgehoben | 01.01.2022 | 2021_120 |
+| 24.03.2022 | Art. 2 Abs. 1, b) | geändert | 01.07.2022 | 2022_037 |
+| 24.03.2022 | Art. 4 Abs. 1 | geändert | 01.07.2022 | 2022_037 |
+| 24.03.2022 | Art. 4 Abs. 2a | eingefügt | 01.07.2022 | 2022_037 |
+| 24.03.2022 | Art. 6 Abs. 2 | geändert | 01.07.2022 | 2022_037 |
+| 24.03.2022 | Art. 8 | aufgehoben | 01.07.2022 | 2022_037 |
+| 24.03.2022 | Art. 12 Abs. 2 | aufgehoben | 01.07.2022 | 2022_037 |
+| 24.03.2022 | Art. 12 Abs. 3 | eingefügt | 01.07.2022 | 2022_037 |
+| 24.03.2022 | Art. 12 Abs. 4 | eingefügt | 01.07.2022 | 2022_037 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -284,21 +294,26 @@ BL/AGS 1981 f 279 / d 279
 | Art. 2 | geändert | 06.11.1986 | 01.04.1987 | BL/AGS 1986 f 325 / d 334 |
 | Art. 2 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 2 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
+| Art. 2 Abs. 1, b) | geändert | 24.03.2022 | 01.07.2022 | 2022_037 |
 | Art. 3 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | geändert | 07.05.1996 | 01.01.1997 | BL/AGS 1996 f 219 / d 222 |
 | Art. 4 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
+| Art. 4 Abs. 1 | geändert | 24.03.2022 | 01.07.2022 | 2022_037 |
+| Art. 4 Abs. 2a | eingefügt | 24.03.2022 | 01.07.2022 | 2022_037 |
 | Art. 5 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 5 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | geändert | 06.11.1986 | 01.04.1987 | BL/AGS 1986 f 325 / d 334 |
 | Art. 6 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 6 Abs. 2 | geändert | 24.03.2022 | 01.07.2022 | 2022_037 |
 | Art. 7 | geändert | 15.11.1990 | 01.01.1992 | BL/AGS 1990 f 477 / d 485 |
 | Art. 7 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 8 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 8 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 8 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 8 | aufgehoben | 24.03.2022 | 01.07.2022 | 2022_037 |
 | Art. 9 | aufgehoben | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 10 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 10 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -307,6 +322,9 @@ BL/AGS 1981 f 279 / d 279
 | Abschnitt 4 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 12 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 12 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 12 Abs. 2 | aufgehoben | 24.03.2022 | 01.07.2022 | 2022_037 |
+| Art. 12 Abs. 3 | eingefügt | 24.03.2022 | 01.07.2022 | 2022_037 |
+| Art. 12 Abs. 4 | eingefügt | 24.03.2022 | 01.07.2022 | 2022_037 |
 | Art. 13 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 13 | aufgehoben | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 14 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
