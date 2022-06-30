@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "840.15.1"
 title: "RÈGLEMENT d'application de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/219214/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219538/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20109"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2020 jusqu'au 30.06.2022 (Actuelle)
-Document généré le : 17.06.2022
+Entrée en vigueur dès le 01.07.2022 (Actuelle)
+Document généré le : 01.07.2022
 
 RÈGLEMENT
 840.15.1
@@ -278,18 +278,23 @@ compris les parties communes, caves ou galetas.
 
 Art. 15
 
-Changement d'affectation
+Changement d'affectation 1
 
 1 Un logement ou une partie de logement fait l'objet d'un changement d'affectation lorsqu'il est
 
 soustrait du marché de la location d'habitation ordinaire.
 
+1
+
+Modifié par le règlement du 28.08.2019 entré en vigueur le 01.07.2022
+
+4
+
 2 Constitue notamment un tel changement d'affectation la soustraction totale ou partielle de
 
 logements du parc standard de la location par leur mise à disposition sous forme de location meublée
-avec services ou sur des plateformes d'économie collaborative. Une offre occasionnelle ou de brève
-durée est tolérée.
-4
+avec services ou sur des plateformes d'économie collaborative lorsqu'elle excède 90 jours par année
+civile.
 
 Art. 16
 
@@ -348,7 +353,6 @@ l'immeuble (sans les frais accessoires de chauffage et d'eau chaude, ni les taxe
 d'évacuation des déchets). Ce sera le cas, notamment, lorsqu'un immeuble aura été acquis à un prix
 manifestement surfait ou que les loyers avant travaux sont excessifs en regard de la valeur objective
 de l'immeuble.
-
 5
 
 Art. 19
