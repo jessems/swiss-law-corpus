@@ -3,327 +3,164 @@ jurisdiction: "FR"
 number: "122.73.61"
 title: "Reglement über den Sozialfonds"
 lang: "de"
-version: "2014-08-19"
-source: "https://www.lexfind.ch/tolv/20726/de"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.73.61/versions/8398/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4746"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.73.61
+
 Reglement über den Sozialfonds
-vom 13.12.1988 (Fassung in Kraft getreten am 19.08.2014)
+
+vom 13.12.1988 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf den Artikel 115 des Gesetzes vom 17. Oktober 2001 über das
-Staatspersonal (StPG);
-gestützt auf das Dekret vom 21. November 1946 betreffend die Schaffung
-eines Sozialfonds zugunsten des Staatspersonals;
+
+gestützt auf den Artikel 115 des Gesetzes vom 17. Oktober 2001 über das Staatspersonal (StPG);
+
+gestützt auf das Dekret vom 21. November 1946 betreffend die Schaffung eines Sozialfonds zugunsten des Staatspersonals;
+
 auf Antrag der Finanzdirektion,
 
 beschliesst:
-Art. 1
-Stiftung des Sozialfonds
-1
-Der Sozialfonds ist eine öffentlich-rechtliche Stiftung, für die der Vorbehalt von Artikel 59 des Schweizerischen Zivilgesetzbuches zur Anwendung
-gelangt.
-Art. 2
-Öffnung und Äufnung des Stiftungsfonds
-1
-Der Stiftungsfonds wird mit dem im Zeitpunkt des Inkrafttretens dieses
-Reglementes vorhandenen Guthaben des Sozialfonds eröffnet.
-2
-Er wird vom Staat entsprechend dem Bedarf und den Möglichkeiten des
-Budgets geäufnet.
-3
-Die Guthaben des Stiftungsfonds sind bei der Finanzverwaltung hinterlegt.
-Art. 3
-Zweck
-1
-Die Stiftung bezweckt, einem Mitarbeiter, der sich vorübergehend in finanziellen Schwierigkeiten befindet, materielle Hilfe zu gewähren, die es
-ihm ermöglicht, für seinen notwendigen Unterhalt und den Unterhalt seiner
-Familie aufzukommen.
-2
-Eingetragene Partner sind Ehegatten gleichgestellt.
-Art. 4
-Vorstand – Zusammensetzung
-1
-Einziges Verwaltungsorgan ist der Vorstand.
 
-1
+###### Art. 1 Stiftung des Sozialfonds
 
-122.73.61
+<sup>1</sup> Der Sozialfonds ist eine öffentlich-rechtliche Stiftung, für die der Vorbehalt von Artikel 59 des Schweizerischen Zivilgesetzbuches[^1] zur Anwendung gelangt.
 
-Sozialfonds – R
-2
+###### Art. 2 Öffnung und Äufnung des Stiftungsfonds
 
-Der Vorstand besteht aus drei Mitgliedern, das heisst dem Finanzdirektor
-als Präsident, dem Chef des Amtes für Personal und Organisation und einem
-Vertreter des Personals.
-3
-Die Mitglieder des Vorstandes werden vom Staatsrat für jeweils eine Ver waltungsperiode ernannt. Sie können wiedergewählt werden. Der Vertreter
-des Personals wird auf Vorschlag der Vereinigung der Personalverbände des
-Staates ernannt.
-Art. 5
-Vorstand – Aufgaben
-1
-Der Vorstand wird mit der Führung des Sozialfonds beauftragt.
-2
-Er überwacht die allgemeine Anwendung dieses Reglementes.
-3
-Wenn nötig schlägt er dem Staatsrat Änderungen der in diesem Reglement
-erwähnten Beträge vor.
-4
-Der Vorstand tritt mindestens einmal im Jahr zusammen.
-Art. 6
-Art der Hilfe – Darlehen
-1
-Die Stiftung erteilt ihre Hilfe in Form von Darlehen.
-2
-In der Regel können die Darlehen 10'000 Franken nicht übersteigen. Sie
-müssen nicht verzinst werden.
-3
-Die Stiftung kann unter Berücksichtigung der materiellen Lage des Mitar beiters Darlehen bis zu 25'000 Franken gewähren. In diesem Fall muss der
-Betrag, der 10'000 Franken übersteigt, mit einem Zins zurückgezahlt werden, den der Vorstand jährlich festsetzt.
-4
-Wenn die Umstände es rechtfertigen, kann der Vorstand vom Darlehens nehmer die üblichen Sicherheitsgarantien verlangen (Bürgschaft, Versicherungspolice usw.).
-5
-Ausnahmsweise können auch Darlehen von über 25'000 Franken gewährt
-werden, um den Betroffenen zu helfen, ihre finanzielle Lage wieder ins Lot
-zu bringen, sofern die Rückzahlungsfähigkeit garantiert ist. In diesem Fall
-müssen zusätzlich zu den Voraussetzungen nach Absatz 3 eine positive Stellungnahme der Anstellungsbehörde des Mitarbeiters sowie die üblichen Garantien (Kaution, Versicherungspolice usw.) vorgelegt werden.
-Art. 7
-Art der Hilfe – Rückzahlung
-1
-Die Rückzahlung erfolgt in der Regel durch monatliche Rückbehalte auf
-dem Gehalt des Mitarbeiters.
-2
-Die Rückzahlungsfrist wird bei der Gewährung des Darlehens festgesetzt.
-Sie beträgt in der Regel höchstens vier Jahre.
+<sup>1</sup> Der Stiftungsfonds wird mit dem im Zeitpunkt des Inkrafttretens dieses Reglementes vorhandenen Guthaben des Sozialfonds eröffnet.
 
-2
+<sup>2</sup> Er wird vom Staat entsprechend dem Bedarf und den Möglichkeiten des Budgets geäufnet.
 
-122.73.61
+<sup>3</sup> Die Guthaben des Stiftungsfonds sind bei der Finanzverwaltung hinterlegt.
 
-Sozialfonds – R
+###### Art. 3 Zweck
 
-Art. 8
-Art der Hilfe – Schenkung
-1
-Befindet sich der Mitarbeiter ohne eigenes Verschulden in einer besonders
-schwierigen finanziellen Lage, so kann ausnahmsweise auf die Rückerstattung des Schuldensaldos verzichtet werden, sofern das Darlehen bereits zu
-mindestens 50 % zurückbezahlt wurde.
-Art. 9
-Berechtigte Personen
-1
-Die Mitarbeiter, die dem Gesetz über das Dienstverhältnis des Staatspersonals unterstehen, können Anspruch auf Leistungen des Sozialfonds haben.
-2
-…
-3
-Die Stiftung kann ihre Hilfe ausnahmsweise pensionierten ehemaligen
-Mitarbeitern erteilen. In diesem Fall erfolgt die Rückzahlung, im Einver ständnis mit dem Pensionsberechtigten und der Pensionskasse des Staatspersonals, durch monatlichen Rückbehalt auf der Rente.
-Art. 10
-Unterstützungsgesuche – Inhalt
-1
-Der Mitarbeiter richtet sein schriftliches Gesuch an den Chef des Amtes
-für Personal und Organisation.
-2
-Das Gesuch muss begründet sein und alle für die Beschlussfassung notwendigen Belege enthalten: die zu deckende Ausgabe, den Betrag des
-gewünschten Darlehens, allfällige Sicherheiten.
-Art. 11
-Unterstützungsgesuche – Prüfung und Stellungnahme
-1
-Für die Prüfung der Anträge kann der Vorstand eine spezialisierte Schul denberatungsstelle beiziehen. Die Kosten für die von dieser Stelle durchgeführten Analysen werden dem Fonds in Rechnung gestellt.
-2
-Der Vorsteher des Amtes für Personal und Organisation gibt dem Vorstand
-seine Stellungnahme zu den Unterstützungsgesuchen und allfälligen Schuldenerlassen sowie über die Darlehen ab, die nicht durch monatliche Rückbehalte auf dem Gehalt oder auf der Rente zurückbezahlt werden können.
-Er stützt sich dabei gegebenenfalls auf die von der Schuldenberatungsstelle
-durchgeführte Analyse.
-3
-Der Entscheid wird dem Gesuchsteller spätestens innerhalb von dreissig
-Tagen nach Erhalt des hinlänglich begründeten Gesuchs mitgeteilt.
-Art. 12
-Unterstützungsgesuche – Beschlussform
-1
-Der Entscheid wird dem Gesuchsteller schriftlich mitgeteilt.
-2
-Wird das Gesuch abgelehnt, so ist der Entscheid kurz zu begründen.
-3
-…
-3
+<sup>1</sup> Die Stiftung bezweckt, einem Mitarbeiter, der sich vorübergehend in finanziellen Schwierigkeiten befindet, materielle Hilfe zu gewähren, die es ihm ermöglicht, für seinen notwendigen Unterhalt und den Unterhalt seiner Familie aufzukommen.
 
-122.73.61
+<sup>2</sup> Eingetragene Partner sind Ehegatten gleichgestellt.
 
-Sozialfonds – R
+###### Art. 4 Vorstand – Zusammensetzung
 
-Art. 13
-Aufhebung
-1
-Das Ausführungsreglement vom 13. Juni 1947 betreffend den Hilfsfonds
-zugunsten des Staatspersonals wird aufgehoben.
-Art. 14
-Inkrafttreten und Veröffentlichung
-1
-Dieses Reglement tritt am 1. Januar 1989 in Kraft.
-2
-Es ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung
-aufzunehmen und im Sonderdruck herauszugeben.
+<sup>1</sup> Einziges Verwaltungsorgan ist der Vorstand.
 
-4
+<sup>2</sup> Der Vorstand besteht aus drei Mitgliedern, das heisst dem Finanzdirektor als Präsident, dem Chef des Amtes für Personal und Organisation und einem Vertreter des Personals.
 
-122.73.61
+<sup>3</sup> Die Mitglieder des Vorstandes werden vom Staatsrat für jeweils eine Amtsperiode ernannt. Sie sind wiederwählbar. Die Person, die das Personal vertritt, wird im Einvernehmen zwischen den anerkannten Sozialpartnern ausgewählt. Kommt keine Einigung zustande, so entscheidet der Staatsrat auf Empfehlung seiner Delegation für das Personalwesen.
 
-Sozialfonds – R
+###### Art. 5 Vorstand – Aufgaben
 
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-13.12.1988
-09.12.1998
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-28.01.2003
-24.01.2006
-24.01.2006
-24.01.2006
-07.11.2006
-10.03.2009
-19.08.2014
+<sup>1</sup> Der Vorstand wird mit der Führung des Sozialfonds beauftragt.
 
-Berührtes Element
-Erlass
-Art. 12
-Art. 2
-Art. 4
-Art. 10
-Art. 11
-Ingress
-Art. 6
-Art. 9
-Art. 11
-Art. 3
-Art. 6
-Art. 6
+<sup>2</sup> Er überwacht die allgemeine Anwendung dieses Reglementes.
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+<sup>3</sup> Wenn nötig schlägt er dem Staatsrat Änderungen der in diesem Reglement erwähnten Beträge vor.
 
-Inkrafttreten
-01.01.1989
-01.01.1999
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.03.2006
-01.03.2006
-01.03.2006
-01.01.2007
-01.04.2009
-19.08.2014
+<sup>4</sup> Der Vorstand tritt mindestens einmal im Jahr zusammen.
 
-Quelle (ASF seit 2002)
+###### Art. 6 Art der Hilfe – Darlehen
+
+<sup>1</sup> Die Stiftung erteilt ihre Hilfe in Form von Darlehen.
+
+<sup>2</sup> In der Regel können die Darlehen 10'000 Franken nicht übersteigen. Sie müssen nicht verzinst werden.
+
+<sup>3</sup> Die Stiftung kann unter Berücksichtigung der materiellen Lage des Mitarbeiters Darlehen bis zu 25'000 Franken gewähren. In diesem Fall muss der Betrag, der 10'000 Franken übersteigt, mit einem Zins zurückgezahlt werden, den der Vorstand jährlich festsetzt.
+
+<sup>4</sup> Wenn die Umstände es rechtfertigen, kann der Vorstand vom Darlehensnehmer die üblichen Sicherheitsgarantien verlangen (Bürgschaft, Versicherungspolice usw.).
+
+<sup>5</sup> Ausnahmsweise können auch Darlehen von über 25'000 Franken gewährt werden, um den Betroffenen zu helfen, ihre finanzielle Lage wieder ins Lot zu bringen, sofern die Rückzahlungsfähigkeit garantiert ist. In diesem Fall müssen zusätzlich zu den Voraussetzungen nach Absatz 3 eine positive Stellungnahme der Anstellungsbehörde des Mitarbeiters sowie die üblichen Garantien (Kaution, Versicherungspolice usw.) vorgelegt werden.
+
+###### Art. 7 Art der Hilfe – Rückzahlung
+
+<sup>1</sup> Die Rückzahlung erfolgt in der Regel durch monatliche Rückbehalte auf dem Gehalt des Mitarbeiters.
+
+<sup>2</sup> Die Rückzahlungsfrist wird bei der Gewährung des Darlehens festgesetzt. Sie beträgt in der Regel höchstens vier Jahre.
+
+###### Art. 8 Art der Hilfe – Schenkung
+
+<sup>1</sup> Befindet sich der Mitarbeiter ohne eigenes Verschulden in einer besonders schwierigen finanziellen Lage, so kann ausnahmsweise auf die Rückerstattung des Schuldensaldos verzichtet werden, sofern das Darlehen bereits zu mindestens 50 % zurückbezahlt wurde.
+
+###### Art. 9 Berechtigte Personen
+
+<sup>1</sup> Die Mitarbeiter, die dem Gesetz über das Dienstverhältnis des Staatspersonals unterstehen, können Anspruch auf Leistungen des Sozialfonds haben.
+
+<sup>2</sup> …
+
+<sup>3</sup> Die Stiftung kann ihre Hilfe ausnahmsweise pensionierten ehemaligen Mitarbeitern erteilen. In diesem Fall erfolgt die Rückzahlung, im Einverständnis mit dem Pensionsberechtigten und der Pensionskasse des Staatspersonals, durch monatlichen Rückbehalt auf der Rente.
+
+###### Art. 10 Unterstützungsgesuche – Inhalt
+
+<sup>1</sup> Der Mitarbeiter richtet sein schriftliches Gesuch an den Chef des Amtes für Personal und Organisation.
+
+<sup>2</sup> Das Gesuch muss begründet sein und alle für die Beschlussfassung notwendigen Belege enthalten: die zu deckende Ausgabe, den Betrag des gewünschten Darlehens, allfällige Sicherheiten.
+
+###### Art. 11 Unterstützungsgesuche – Prüfung und Stellungnahme
+
+<sup>1</sup> Für die Prüfung der Anträge kann der Vorstand eine spezialisierte Schuldenberatungsstelle beiziehen. Die Kosten für die von dieser Stelle durchgeführten Analysen werden dem Fonds in Rechnung gestellt.
+
+<sup>2</sup> Der Vorsteher des Amtes für Personal und Organisation gibt dem Vorstand seine Stellungnahme zu den Unterstützungsgesuchen und allfälligen Schuldenerlassen sowie über die Darlehen ab, die nicht durch monatliche Rückbehalte auf dem Gehalt oder auf der Rente zurückbezahlt werden können. Er stützt sich dabei gegebenenfalls auf die von der Schuldenberatungsstelle durchgeführte Analyse.
+
+<sup>3</sup> Der Entscheid wird dem Gesuchsteller spätestens innerhalb von dreissig Tagen nach Erhalt des hinlänglich begründeten Gesuchs mitgeteilt.
+
+###### Art. 12 Unterstützungsgesuche – Beschlussform
+
+<sup>1</sup> Der Entscheid wird dem Gesuchsteller schriftlich mitgeteilt.
+
+<sup>2</sup> Wird das Gesuch abgelehnt, so ist der Entscheid kurz zu begründen.
+
+<sup>3</sup> …
+
+###### Art. 13 Aufhebung
+
+<sup>1</sup> Das Ausführungsreglement vom 13. Juni 1947 betreffend den Hilfsfonds zugunsten des Staatspersonals wird aufgehoben.
+
+###### Art. 14 Inkrafttreten und Veröffentlichung
+
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 1989 in Kraft.
+
+<sup>2</sup> Es ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+
 BL/AGS 1988 f 397 / d 403
-BL/AGS 1998 f 623 / d 632
-2002_120
-2002_120
-2002_120
-2002_120
-2003_027
-2006_007
-2006_007
-2006_007
-2006_140
-2009_026
-2014_066
 
-Inkrafttreten
-01.01.1989
-01.01.2003
-01.01.2003
-01.01.2007
-01.01.2003
-01.03.2006
-01.04.2009
-19.08.2014
-01.03.2006
-01.01.2003
-01.01.2003
-01.03.2006
-01.01.1999
+# Änderungstabelle – Nach Beschlussdatum
 
-Quelle (ASF seit 2002)
-BL/AGS 1988 f 397 / d 403
-2003_027
-2002_120
-2006_140
-2002_120
-2006_007
-2009_026
-2014_066
-2006_007
-2002_120
-2002_120
-2006_007
-BL/AGS 1998 f 623 / d 632
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 13.12.1988 | Erlass | Grunderlass | 01.01.1989 | BL/AGS 1988 f 397 / d 403 |
+| 09.12.1998 | Art. 12 | geändert | 01.01.1999 | BL/AGS 1998 f 623 / d 632 |
+| 14.11.2002 | Art. 2 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 4 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 10 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 11 | geändert | 01.01.2003 | 2002_120 |
+| 28.01.2003 | Ingress | geändert | 01.01.2003 | 2003_027 |
+| 24.01.2006 | Art. 6 | geändert | 01.03.2006 | 2006_007 |
+| 24.01.2006 | Art. 9 | geändert | 01.03.2006 | 2006_007 |
+| 24.01.2006 | Art. 11 | geändert | 01.03.2006 | 2006_007 |
+| 07.11.2006 | Art. 3 | geändert | 01.01.2007 | 2006_140 |
+| 10.03.2009 | Art. 6 | geändert | 01.04.2009 | 2009_026 |
+| 19.08.2014 | Art. 6 | geändert | 19.08.2014 | 2014_066 |
+| 24.05.2022 | Art. 4 Abs. 3 | geändert | 01.07.2022 | 2022_063 |
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Ingress
-Art. 2
-Art. 3
-Art. 4
-Art. 6
-Art. 6
-Art. 6
-Art. 9
-Art. 10
-Art. 11
-Art. 11
-Art. 12
+# Änderungstabelle – Nach Artikel
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 13.12.1988 | 01.01.1989 | BL/AGS 1988 f 397 / d 403 |
+| Ingress | geändert | 28.01.2003 | 01.01.2003 | 2003_027 |
+| Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 | geändert | 07.11.2006 | 01.01.2007 | 2006_140 |
+| Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4 Abs. 3 | geändert | 24.05.2022 | 01.07.2022 | 2022_063 |
+| Art. 6 | geändert | 24.01.2006 | 01.03.2006 | 2006_007 |
+| Art. 6 | geändert | 10.03.2009 | 01.04.2009 | 2009_026 |
+| Art. 6 | geändert | 19.08.2014 | 19.08.2014 | 2014_066 |
+| Art. 9 | geändert | 24.01.2006 | 01.03.2006 | 2006_007 |
+| Art. 10 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 11 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 11 | geändert | 24.01.2006 | 01.03.2006 | 2006_007 |
+| Art. 12 | geändert | 09.12.1998 | 01.01.1999 | BL/AGS 1998 f 623 / d 632 |
 
-Beschluss
-13.12.1988
-28.01.2003
-14.11.2002
-07.11.2006
-14.11.2002
-24.01.2006
-10.03.2009
-19.08.2014
-24.01.2006
-14.11.2002
-14.11.2002
-24.01.2006
-09.12.1998
-
-5
+[^1]: SR 210
