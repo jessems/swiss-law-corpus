@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "510.62.1"
 title: "RÈGLEMENT d'application de la loi du 8 mai 2012 sur la géoinformation"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/209353/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/226553/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24297"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2021 (Actuelle)
-Document généré le : 05.10.2021
+Entrée en vigueur dès le 01.07.2022 jusqu'au 28.02.2023 (Passée)
+Document généré le : 07.03.2023
 
 RÈGLEMENT
 510.62.1
@@ -1231,31 +1231,31 @@ Exécution
 
 entre en vigueur le 1er janvier 2013.
 
-Annexes 1, 3, 4, 5
-1. Annexe 1 - RLgéo-VD
-2. Annexe 2 - RLgéo-VD
+Annexes 1, 3, 4, 5, 6
+1. Annexe 1
+2. Annexe 2
 
 1
 3
 4
 5
+6
 
 Modifié par le règlement du 25.03.2015 entré en vigueur le 01.03.2015
 Modifié par le règlement du 28.03.2018 entré en vigueur le 01.03.2018
 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
 Modifié par le règlement du 07.07.2021 entré en vigueur le 01.01.2021
+Modifié par le règlement du 22.06.2022 entré en vigueur le 01.07.2022
 
 16
 
-Annexe 1 - RLgéo-VD
+Annexe 1
 
 Registre foncier: désignation de l'immeuble,
 descriptif de l'immeuble, propriétaire, forme de
 propriété, date d'acquisition
 Registre foncier: autres données selon
 eGRISDM
-
-DGF
 
 RS 210 art. 949a al. 3, art. 970
 RS 211.432.1 art. 26 al. 1 lit. b, c, art.
@@ -1281,7 +1281,7 @@ DGIP
 
 Autres biotopes d'importance régionale
 
-BLV 450.11 art. 4a al. 1, 2
+BLV 450.11 art. 4a al. 1
 
 [OFEV]
 
@@ -1291,91 +1291,93 @@ Autres biotopes d'importance locale
 
 RS 451 art. 18b
 
-BLV 450.11 art. 4a al. 1, 3
+BLV 450.11 art. 4a al. 1
 
 [OFEV]
 
 Communes [DGE]
 
 BLV 450.11 art. 4a, 12, 19
+BLV 450.11.1 art. 27
+BLV 450.11 art. 4a, 12, 19
+BLV 450.11.1 art. 27
+
+[OFEV]
+
+DGE
 
 [OFEV]
 
 DGE
 
 BLV 450.11 art. 4a, 12, 19
-
-[OFEV]
-
-DGE
-
-Etat au : 1er janvier 2021
-
+BLV 450.11.1 art. 27
 BLV 450.11 art. 4a, 12, 19
+BLV 450.11.1 art. 27
 
 [OFEV]
 
 DGE
 
-BLV 450.11 art. 4a, 12, 19
-
 [OFEV]
 
 DGE
 
-BLV 510.62 (Lgéo-VD) art. 18
+BLV 510.62 art. 18
 
 [D+M]
 
 DGTL
 
-BLV 510.62 (Lgéo-VD) art. 18
+BLV 510.62 art. 18
 
 [D+M]
 
 DGTL
 
-BLV 510.62 (Lgéo-VD) art. 18
+BLV 510.62 art. 18
 
 [D+M]
 
 DGTL
 
-BLV 510.62 (Lgéo-VD) art. 18
+BLV 510.62 art. 18
 
 [D+M]
 
 DGTL
 
-BLV 510.62 (Lgéo-VD) art. 18
+BLV 510.62 art. 18
 
 [D+M]
 
 DGTL
 
-BLV 510.62 (Lgéo-VD) art. 18
+BLV 510.62 art. 18
 
 [D+M]
 
 DGTL
 
-BLV 510.62 (Lgéo-VD) art. 18
+BLV 510.62 art. 18
 
 [D+M]
 
 DGTL
 
-BLV 510.62 (Lgéo-VD) art. 18
+BLV 510.62 art. 18
 
 [D+M]
 
 DGTL
 
-BLV 510.62 (Lgéo-VD) art. 18
+BLV 510.62 art. 18
 
 [D+M]
 
 DGTL
+
+Etat au : 1er janvier 2022
 
 Page 1
 
@@ -1403,12 +1405,13 @@ RS 451 art. 18a, 18b
 marais de transition d'importance nationale et
 RS 451.31 art. 3
 régionale et locale
-Inventaire cantonal des bas-marais d'importance RS 451 art. 18a, 18b
-nationale et régionale et locale
+Inventaire cantonal des bas-marais
+RS 451 art. 18a, 18b
+d'importance nationale et régionale et locale
 RS 451.31 art. 3
 Inventaire cantonal des sites de reproduction de RS 451 art. 18a, 18b
-batraciens d'importance nationale et régionale et RS 451.34 art. 5
-locale
+batraciens d'importance nationale et régionale RS 451.34 art. 5
+et locale
 Plan du registre foncier (mensuration officielle) RS 510.62 art. 29 ss
 RS 211.432.2 art. 5
 Plan de base-MO-CH (mensuration officielle)
@@ -1438,12 +1441,16 @@ RS 211.432.2 art. 6
 
 Identificateur
 
+DGF
+
+Service de
+téléchargement
+
 [OFJ]
 
 Canton
 
-Service de
-téléchargement
+Niveau d'accès
 
 RS 210 art. 949a al. 3, art. 970 al. 2
 BLV 211.61 art. 18
@@ -1451,26 +1458,22 @@ RS 211.432.1 art. 26 al. 1 lit. a, art. 27
 
 Confédération
 
-Niveau d'accès
+Géodonnée de
+référence
 
 Service compétent
 [Service spécialisé
 du Canton]
 (art. 7, al. 1-2, Lgéo-VD)
 
-Géodonnée de
-référence
+Extension cantonale
 
 Service spécialisé
 de la Confédération
 (art. 8, al. 1, LGéo)
 
-Designation
-
-Extension
-cantonale
-
 Base légale
+Designation
 
 Cadastre RDPPF
 
@@ -1570,7 +1573,7 @@ A
 
 23B
 
-Version 1.4
+Version 1.5
 
 26
 
@@ -1586,62 +1589,64 @@ Version 1.4
 Territoires en mouvement permanent
 (mensuration officielle)
 Limites territoriales (mensuration officielle)
-
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 6
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 6
-Divisions administratives (mensuration officielle) RS 510.62 art. 29 ss
-RS 211.432.2 art. 6
+Divisions administratives (mensuration
+officielle)
 Conduites (mensuration officielle)
-RS 510.62 art. 29 ss
-RS 211.432.2 art. 6
-RS 746.1 art. 1
+
 Inventaire de l'approvisionnement en eau
-RS 531.32 art. 8
 potable en temps de crise
-RS 814.20 art.58
 Réseau de voies cyclables (cantonal)
-RS 700 art. 3 al. 3 lit. c, art. 6 al. 3
-RS 172.217.1 art. 10 al. 3 lit. a
 Réseaux de voies cyclables (communaux)
-RS 700 art. 3 al. 3 lit. c, art. 6 al. 3
-RS 172.217.1 art. 10 al. 3 lit. a
 Surfaces d'assolement
-RS 700 art. 6 al. 2 lit. a
-RS 700.1 art. 26 ss
-RS 700.1 art. 28 al. 2
+
 Plans directeurs des cantons
-RS 700 art. 6 ss
-RS 700.1 art. 4 ss
-
-[D+M]
-
-DGTL [DGE]
-
-BLV 510.62 (Lgéo-VD) art. 18
-BLV 175.11 art. 104 ss
-BLV 510.62 (Lgéo-VD) art. 18
-
-[D+M]
-
-DGTL
-
-[D+M]
-
-DGTL
-
-BLV 510.62 (Lgéo-VD) art. 18
-
-[D+M]
-
-DGTL
 
 Plans d'affectation (cantonaux)
 
 Plans d'affectation (communaux)
 
 Etat de l'équipement
+
+RS 510.62 art. 29 ss
+RS 211.432.2 art. 6
+RS 510.62 art. 29 ss
+RS 211.432.2 art. 6
+RS 510.62 art. 29 ss
+RS 211.432.2 art. 6
+RS 510.62 art. 29 ss
+RS 211.432.2 art. 6
+RS 746.1 art. 1
+RS 531.32 art. 8
+RS 814.20 art.58
+RS 700 art. 3 al. 3 lit. c, art. 6 al. 3
+RS 172.217.1 art. 10 al. 3 lit. a
+RS 700 art. 3 al. 3 lit. c, art. 6 al. 3
+RS 172.217.1 art. 10 al. 3 lit. a
+RS 700 art. 6 al. 2 lit. a
+RS 700.1 art. 26 ss
+RS 700.1 art. 28 al. 2
+RS 700 art. 6 ss
+RS 700.1 art. 4 ss
+
+DGTL [DGE]
+
+BLV 510.62 art. 18
+
+[D+M]
+
+DGTL
+
+BLV 510.62 art. 18
+
+[D+M]
+
+DGTL
+
+BLV 510.62 art. 18
+
+[D+M]
+
+DGTL
 
 RS 700 art. 14, 26
 
@@ -1662,7 +1667,7 @@ Chemins pour piétons et de randonnée pédestre RS 704 art. 4, 16
 Chemins pour piétons et de randonnée pédestre RS 704 art. 4, 16
 (communaux)
 
-Etat au : 1er janvier 2021
+Etat au : 1er janvier 2022
 
 BLV 721.31 art. 1, 3, 17a
 BLV 721.31.1 art. 11-17
@@ -1704,25 +1709,64 @@ BLV 700.11.1 art. 18
 BLV 700.11 art. 46
 BLV 700.11.1 art. 18
 BLV 725.01 art. 5
+
+[ARE]
+
 BLV 725.01 art. 6
 
 Page 2
 
-[ARE]
-
 •
 •
 •
 
 •
 •
-•
-
-•
-
 •
 
 A
+
+•
+
+•
+
+Identificateur
+
+[D+M]
+
+Niveau d'accès
+
+BLV 510.62 art. 17-20 et 29-33
+
+Canton
+
+Cadastre RDPPF
+
+Confédération
+
+Géodonnée de
+référence
+
+Service compétent
+[Service spécialisé
+du Canton]
+(art. 7, al. 1-2, Lgéo-VD)
+
+Extension cantonale
+
+Service spécialisé
+de la Confédération
+(art. 8, al. 1, LGéo)
+
+Base légale
+Designation
+
+Service de
+téléchargement
+
+Annexe 1 - RLgéo-VD
+
+Etat de Vaud - Catalogue des géodonnées de base relevant du droit fédéral
 
 61
 
@@ -1739,44 +1783,6 @@ A
 64
 
 A
-
-Identificateur
-
-BLV 510.62 (Lgéo-VD) art. 18
-
-Canton
-
-Service de
-téléchargement
-
-Confédération
-
-Niveau d'accès
-
-Service compétent
-[Service spécialisé
-du Canton]
-(art. 7, al. 1-2, Lgéo-VD)
-
-Géodonnée de
-référence
-
-Service spécialisé
-de la Confédération
-(art. 8, al. 1, LGéo)
-
-Designation
-
-Extension
-cantonale
-
-Base légale
-
-Cadastre RDPPF
-
-Annexe 1 - RLgéo-VD
-
-Etat de Vaud - Catalogue des géodonnées de base relevant du droit fédéral
 
 62
 63
@@ -1878,7 +1884,7 @@ A
 79A
 79B
 
-Version 1.4
+Version 1.5
 
 Protection contre les catastrophes naturelles
 (autres relevés)
@@ -1932,7 +1938,7 @@ BLV 814.01.1 art. 8 al. 1
 
 DGE
 
-BLV 814.11 art. 4 al. 3
+BLV 814.11 art. 4
 
 [OFEV]
 
@@ -1944,7 +1950,7 @@ BLV 814.68 art. 3
 
 DGE
 
-BLV 814.01.1 art. 9, 10
+BLV 814.01.1 art. 16 (al. 1, let. c)
 
 [OFEV]
 
@@ -1956,13 +1962,13 @@ BLV 814.01.1 art. 20
 
 DGE
 
-BLV 814.31 art. 21, 22a
+BLV 814.31 art. 22a
 
 [OFEV]
 
 DGE
 
-BLV 814.31 art. 21, 24, 25, 30, 31
+BLV 814.31 art. 21, 23ss, 29ss
 BLV 814.31.1 art. 18 ss
 BLV 814.31 art. 62
 
@@ -2094,13 +2100,15 @@ Identificateur
 Service de
 téléchargement
 
+Niveau d'accès
+
 A
 
 DGE
 
 Inventaire des prélèvements d'eau existants
 
-Etat au : 1er janvier 2021
+Etat au : 1er janvier 2022
 
 DGE
 
@@ -2124,12 +2132,12 @@ RS 814.01 art. 44
 Canton
 
 RS 721.100 art. 14
-BLV 721.01 art. 2a, 2g
+BLV 721.01 art. 2a et 2h
 RS 721.100.1 art. 24, 27, al. 1, let. a, d
 et f
 RS 921.0 art. 36
-RS 921.01 art. 15, al. 1, let. a, et 16, al.
-1
+RS 921.01 art. 15, al. 1, let. a, et 16,
+al. 1
 RS 747.201 art. 3
 
 Cadastre des risques (relevés des cantons)
@@ -2139,7 +2147,8 @@ Service compétent
 du Canton]
 (art. 7, al. 1-2, Lgéo-VD)
 
-Niveau d'accès
+Géodonnée de
+référence
 
 Confédération
 
@@ -2147,15 +2156,10 @@ Service spécialisé
 de la Confédération
 (art. 8, al. 1, LGéo)
 
-Géodonnée de
-référence
-
-Designation
-
-Extension
-cantonale
+Extension cantonale
 
 Base légale
+Designation
 
 Cadastre RDPPF
 
@@ -2174,7 +2178,7 @@ A
 141
 144
 
-Version 1.4
+Version 1.5
 
 Surfaces agricoles cultivées
 
@@ -2204,58 +2208,44 @@ RS 910.13 art. 38, 45, 55, 56, 58 à 60,
 RS 910.91 art. 6, 9, 13, 14, 16, 24
 RS 916.20 art. 18
 BLV 916.131.1
-RS 921.0 art. 10, al. 2 et 13
-RS 921.01, art. 12a
-RS 921.0 art. 17
+
+DGAV
+
+[OFAG]
+
+DGAV
+
+[OFAG, OFEV]
+
+DGAV
+
+[OFEV]
+
+Communes [DGTL]
+
+[OFEV]
+
+Communes [DGTL]
+
+BLV 921.01 art. 23 et 24
+BLV 921.01.1 art. 8
+BLV 921.01 art. 27
+
 RS 921.0 art. 20 al. 4
 RS 921.01 art. 41
 RS 921.0 art. 20
 RS 921.01 art. 18 al. 2
-RS 921.0 art. 36
-RS 721.100 art. 6
-RS 921.01 art. 15, al. 1, let. c
-RS 721.100.1 art. 21 et 27, al.1, let. c
-RS 921.0 art. 36
-RS 721.100 art. 6
-RS 921.01 art. 15, al. 1, let. b
-RS 721.100.1 art. 21 et 27, al.1, let. b
 
-[OFAG]
-
-DGAV
-
-[OFAG]
-
-DGAV
-
-DGAV
-
-BLV 921.01 art. 23 et 24
-
+BLV 921.01 art. 52, 68, 92
 [OFEV]
-
-Communes [DGTL]
-
-BLV 921.01 art. 27
-
-[OFEV]
-
-Communes [DGTL]
-
-BLV 921.01 art. 24-26
-
-[OFEV]
-
-DGE
-
-BLV 921.01 art. 22 al. 1 lit. a, art.
-23
-BLV 921.01.1 art. 27-29
+BLV 921.01.1 art. 44-45
+BLV 921.01 art. 1, 18 al. 1 let. c, 22 [OFEV]
+al. 1 let. a, art. 23, 43ss, 68
+BLV 921.01.1 art. 42ss
 BLV 721.01 art. 2h
+[OFEV]
 BLV 921.01 art. 37-41
 BLV 921.01.1 art. 36-41
-
-[OFEV]
 
 DGE
 
@@ -2264,6 +2254,12 @@ BLV 921.01 art. 37-41
 BLV 921.01.1 art. 36-41
 
 [OFEV]
+
+Communes [DGE]
+
+BLV 922.03 art. 41
+BLV 922.03.3 art. 3
+BLV 922.03.3 art. 3 al. 2
 
 [OFEV]
 
@@ -2285,74 +2281,79 @@ IRA
 
 DGE
 
-[OFROU]
-
-DGMR
-
-[OFEV]
-
-DGE
-
+RS 921.0 art. 36
+RS 721.100 art. 6
+RS 921.01 art. 15, al. 1, let. c
+RS 721.100.1 art. 21 et 27, al.1, let. c
+RS 921.0 art. 36
+RS 721.100 art. 6
+RS 921.01 art. 15, al. 1, let. b
+RS 721.100.1 art. 21 et 27, al.1, let. b
 RS 922.0 art. 3, 11
 
 Réserves d'oiseaux cantonales
 
 RS 922.0 art. 11 al. 4
 
-BLV 922.03 art. 41
-BLV 922.03.3 art. 3
-BLV 922.03.3 art. 3 al. 2
-
 Zones de protection pour la pêche
 
 RS 923.0 art. 4 al. 3
-
-BLV 923.01 art. 29
 
 Banque de données du radon
 
 RS 814.501 art. 118a
 
 Sécurité de l'approvisionnement en électricité:
-RS 734.7 art. 5 al. 1
 Zones de desserte
-Itinéraires cantonaux pour convois exceptionnels RS 741.11 art. 78 ss
 
-BLV 730.11 art. 6 ss
+RS 734.7 art. 5 al. 1
 
+Itinéraires cantonaux pour convois
+RS 741.11 art. 78 ss
+exceptionnels
 Défrichement et compensation du défrichement RS 921.0 art. 5, 7
 RS 921.01 art. 7, 8
 
+BLV 923.01 art. 29
+BLV 923.01.1 art. 2, 3
+
+BLV 730.01 art. 20
+BLV 730.11 art. 6ss
+BLV 730.11.1 art. 1ss
+
 BLV 921.01 art. 17-22
-BLV 921.01.1 art. 23-26
+BLV 921.01.1 art. 20-23
 
 Page 4
 
-[OFEV]
-
-•
+DGE
 
 A
 
-•
+Identificateur
+
+[OFAG]
+
 •
 
-Identificateur
+Service de
+téléchargement
 
 Communes [DGTL]
 
-[OFAG, OFEV]
+RS 921.0 art. 10, al. 2 et 13
+RS 921.01, art. 12a
+RS 921.0 art. 17
 
 Districts francs cantonaux
 
-Etat au : 1er janvier 2021
+Etat au : 1er janvier 2022
 
 [OFEV]
 
 Canton
 
-Service de
-téléchargement
+Niveau d'accès
 
 Degré de sensibilité au bruit (dans les zones
 d'affectation)
@@ -2363,7 +2364,8 @@ Service compétent
 du Canton]
 (art. 7, al. 1-2, Lgéo-VD)
 
-Niveau d'accès
+Géodonnée de
+référence
 
 Confédération
 
@@ -2371,15 +2373,10 @@ Service spécialisé
 de la Confédération
 (art. 8, al. 1, LGéo)
 
-Géodonnée de
-référence
-
-Designation
-
-Extension
-cantonale
+Extension cantonale
 
 Base légale
+Designation
 
 Cadastre RDPPF
 
@@ -2390,6 +2387,9 @@ Etat de Vaud - Catalogue des géodonnées de base relevant du droit fédéral
 145
 
 A
+
+•
+•
 
 A
 
@@ -2427,6 +2427,8 @@ A
 167
 
 •
+
+•
 •
 •
 
@@ -2441,7 +2443,13 @@ A
 
 Communes [DGE]
 
-Communes [DGE]
+[OFROU]
+
+DGMR
+
+[OFEV]
+
+DGE
 
 A
 A
@@ -2455,41 +2463,35 @@ B
 
 •
 
-A
-A
-A
-
 168
 172
 174
 182
 
-•
+A
+
 •
 
 183
+
+A
+
+•
+
 184
+
+A
+
 185
 
-Version 1.4
-
-Parcs d'importance nationale
-
-RS 451 art. 23e-23h
-
-BLV 451.15 art. 3, 11
-
-[OFEV]
-
-DGE
+Version 1.5
 
 Inventaire cantonal des biens culturels
+RS 520.31 art. 2
 d'importance régionale et locale
 Inventaire cantonal des prairies et pâturages
-secs d'importance nationale, régionale et locale
-Espace réservé aux eaux
-
-RS 520.31 art. 2
+RS 451 art. 18a, 18b
+secs d'importance nationale, régionale et locale RS 451.37 art. 4
 
 BLV 524.11 art. 6
 
@@ -2497,22 +2499,14 @@ BLV 524.11 art. 6
 
 DGIP
 
-RS 451 art. 18a, 18b
-RS 451.37 art. 4
-RS 814.20 art. 36a
-RS 814.201 art. 41a, 41b
-RS 814.20 art. 38a
-RS 814.201 art. 41d
-RS 814.20 art. 83b
-RS 814.201 art. 41f, 42b
-RS 923.01 art. 9b
-RS 721.101 art. 2, 23, 24
-
 BLV 450.11 art. 4a, 12, 19
+BLV 450.11.1 art. 27
 
 [OFEV]
 
 DGE
+
+Espace réservé aux eaux
 
 BLV 721.01 art. 2a, 2b, 3
 
@@ -2534,22 +2528,32 @@ Planification de la revitalisation des eaux
 Planification et rapport de l'assainissement des
 centrales hydroélectriques
 Barrages sous surveillance des cantons
-
-ter
-
 Zones de tranquillité pour la faune sauvage (y
-RS 922.01 art. 4
 compris réseau d'itinéraires)
 Restrictions d'utilisation pour lutter contre les
-RS 814.01 art. 34, al. 2
 atteintes aux sols
-RS 814.12 art. 9, al. 2, et 10, al. 1
-Situation et domaines attenants conformément à RS 814.01 art. 10
-l'ordonnance sur la protection contre les
-RS 814.012 art. 13
+Situation et domaines attenants conformément
+à l'ordonnance sur la protection contre les
 accidents majeurs (relevés des cantons)
 
-Etat au : 1er janvier 2021
+Etat au : 1er janvier 2022
+
+RS 814.20 art. 36a
+RS 814.201 art. 41a, 41b
+RS 814.20 art. 38a
+RS 814.201 art. 41d
+RS 814.20 art. 83b
+RS 814.201 art. 41f, 42b
+RS 923.01 art. 9b
+RS 721.101 art. 2, 23, 24
+ter
+
+RS 922.01 art. 4
+
+RS 814.01 art. 34, al. 2
+RS 814.12 art. 9, al. 2, et 10, al. 1
+RS 814.01 art. 10
+RS 814.012 art. 13
 
 A
 
@@ -2576,12 +2580,12 @@ A
 DGE
 
 BLV 922.03 art. 7
+BLV 922.03.1 art. 2ss
+BLV 814.01.1 art. 21
 
 [OFEV]
 
 DGE
-
-BLV 814.01.1 art. 21
 
 [OFEV]
 
@@ -2602,33 +2606,41 @@ Page 5
 
 Identificateur
 
-Canton
+DGE
+
+RS 451 art. 23e-23h
 
 Service de
 téléchargement
+
+[OFEV]
+
+Parcs d'importance nationale
+
+Canton
+
+Niveau d'accès
+
+BLV 451.15 art. 1ss, 11
+
+Confédération
+
+Géodonnée de
+référence
 
 Service compétent
 [Service spécialisé
 du Canton]
 (art. 7, al. 1-2, Lgéo-VD)
 
-Niveau d'accès
-
-Confédération
+Extension cantonale
 
 Service spécialisé
 de la Confédération
 (art. 8, al. 1, LGéo)
 
-Géodonnée de
-référence
-
-Designation
-
-Extension
-cantonale
-
 Base légale
+Designation
 
 Cadastre RDPPF
 
@@ -2650,31 +2662,34 @@ Etat de Vaud - Catalogue des géodonnées de base relevant du droit fédéral
 199
 210
 
-Version 1.4
+Version 1.5
 
-Annexe 2 - RLgéo-VD
+Annexe 2
 
-Annexe 2 - RLgéo-VD
+Registre cantonal des bâtiments - données publiques et adresses des bâtiments
 
-Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
+BLV 510.62 art. 5
+DGTL
 
-Registre cantonal des bâtiments
+Registre cantonal des bâtiments - autres données
 
 BLV 510.62 art. 5
 DGTL
 
 Cadastre géologique
 
-BLV 211.65
+BLV 211.65 art. 1ss
 DGE
 
 Inventaire des monuments naturels et des sites (IMNS)
 Plan de classement (Protection de la nature et des sites)
 
-BLV 450.11 art. 4a, 12 ss
+BLV 450.11 art. 12ss
 BLV 450.11.1 art. 27
-BLV 450.11 art. 20-22
+BLV 450.11 art. 20ss
 
+DGE
+Objets classés monuments historiques (MH) et objets inscrits à l'inventaire (INV)
 Plans de classement associés aux objets classés monuments historiques
 
 BLV 450.11 art. 49 ss
@@ -2718,51 +2733,44 @@ BLV 701.43 art. 2, 14, annexe
 
 SERAC
 
-BLV 721.01 art. 2
-
 Entretien des cours d'eau corrigés
-Concessions d'eau (eaux souterraines) cantonales
+Concessions d'eau (eaux souterraines) du domaine public
 
-BLV 721.01 art. 2g
-BLV 721.92 art. 1, 7 ss
+BLV 721.01 art. 1 al. 3 et 2
+BLV 721.01.1 art. 3 al. 2
+BLV 721.01 art. 2a al. 2 et 3, 2g
+BLV 721.92 art. 1ss
 BLV 721.03 art. 2
-
-Autorisations de pompage pour l'arrosage
-
-BLV 721.05.1 art. 1 ss
 
 DGE
 
 •
 
+BLV 721.05.1 art. 1 ss
 DGE
 
+Réseau des routes cantonales
 Réseaux des routes communales
-Plan sectoriel des routes cantonales
 
-Etat au : 1er janvier 2021
+Etat au : 1er janvier 2022
 
 BLV 725.01 art. 5
 BLV 725.01.2
 BLV 725.01 art. 6
 BLV 725.01.1 art. 2
-BLV 725.01 art. 8
-
 Page 1
 
 DGMR
 Communes [DGMR]
-DGMR
 
 •
 •
 
 Identificateur
 
-Service de
-téléchargement
+5B-VD
 
-Niveau d'accès
+A
 
 6-VD
 
@@ -2816,16 +2824,16 @@ A
 DGE
 DGE
 
-Réseau des routes cantonales
+Autorisations de pompage pour l'arrosage
 
-A
+B
 
 A
 
 DGTL
 Lacs et cours d'eau
 
-5-VD
+5A-VD
 
 A
 
@@ -2834,28 +2842,34 @@ DGIP
 SSCM
 Cadastre de protection civile (données de base cantonales)
 
-B
+A
 
 A
 
 DGE
-DGE
 
-Objets classés monuments historiques (MH) et objets inscrits à l'inventaire (INV)
-
-Cadastre RDPPF
+Service de
+téléchargement
 
 Service compétent
 [Service spécialisé
 du Canton]
 (art. 7, al. 1-2, Lgéo-VD)
 
-Designation
+Cadastre RDPPF
+
+Base légale
 
 Géodonnée de
 référence
 
-Base légale
+Designation
+
+Niveau d'accès
+
+Annexe 2 - RLgéo-VD
+
+Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
 
 •
 •
@@ -2875,21 +2889,18 @@ A
 
 A
 A
-A
 
-•
 •
 •
 
 37-VD
 38-VD
-39-VD
 
-Version 1.4
+Version 1.5
 
-Annexe 2 - RLgéo-VD
+Plan sectoriel des routes cantonales
 
-Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
+BLV 725.01 art. 8
 
 Zones réservées des routes cantonales
 
@@ -2905,14 +2916,15 @@ Réseau des transports publics
 
 BLV 725.01 art. 9, 36
 BLV 725.01.1 art. 6
-BLV 730.01 art. 11 et 21
-BLV 730.40.5
+BLV 730.01 art. 21-22
+BLV 730.40.5 art. 1ss
+BLV 730.01 art. 28 al. 2 let. i
 BLV 730.01.1 art. 17
-BLV 730.05.1
-BLV 731.01 art. 1-4, 5 ss
-BLV 731.01.1 art. 13 ss
-BLV 731.01 art. 1-4, 24 ss
-BLV 731.01.1 art. 79 ss
+BLV 730.05.1 art. 1ss
+BLV 731.01 art. 1ss
+BLV 731.01.1 art. 13-78
+BLV 731.01 art. 1-4, 24-27a
+BLV 731.01.1 art. 79-85
 BLV 740.21 art. 4
 
 Installations de transport par câbles et skilifts sans concession fédérale
@@ -2925,15 +2937,13 @@ BLV 814.05.1 art. 1 ss
 
 Zones approvisionnées en gaz
 Pompes à chaleur (autorisations)
-Concessions d'eau (eaux superficielles) cantonales : force motrice
-Concessions d'eau (eaux superficielles) cantonales : usages divers
+
+Concessions d'eau (eaux superficielles) du domaine public : force motrice
+Concessions d'eau (eaux superficielles) du domaine public : usages divers
 
 DGMR
 Communes [DGMR]
 DGMR
-DGE
-DGE
-DGE
 DGE
 
 Améliorations foncières : Remaniement parcellaire agricole
@@ -2943,8 +2953,8 @@ Améliorations foncières : Remaniement en corrélation avec de grands travaux
 Améliorations foncières : Remaniement parcellaire soumis à péréquation réelle
 Régions desservies par les préposés et les commissaires régionaux (agriculture)
 
-BLV 814.11 art. 4 al. 3
-BLV 814.11.1 art. 8, 10, 11
+BLV 814.11 art. 4 al. 3, 12 al. 2 et 16
+BLV 814.11.1 art. 8 à 11
 BLV 913.11 art. 1, 27 al. 1, art. 53, 55-73
 BLV 913.11.1 art. 14-20
 BLV 913.11 art. 1, 27 al. 1, art. 53, 74-76
@@ -2957,46 +2967,28 @@ BLV 913.11 art. 1, 27 al. 1, art. 53, 98b-98d
 BLV 913.11.1 art. 14-20
 BLV 910.03.1 art. 34
 
+DGE
+DGE
+
 Registre cantonal des vignes
 
 BLV 916.125 art. 28
 BLV 916.125.2 art. 1-12
 BLV 916.125.1 art. 1-3
-BLV 922.03 art. 26
 
-Concessions et exercice de la pêche
+Etat au : 1er janvier 2022
 
-BLV 923.01 art. 12, 13, 29 al. b
-
+BLV 922.03 art. 26, 41 al. 1 let. b
+BLV 922.03.1 art. 11ss et 54ss
 Page 2
 
 A
-
-DGE
-DGAV
-DGAV
-DGAV
-DGAV
-DGTL
-
-DGAV
-
-DGE
-
-•
-•
-•
-•
+A
+A
 
 Identificateur
 
-Service de
-téléchargement
-
-Niveau d'accès
-
-A
-
+39-VD
 40-VD
 41-VD
 42-VD
@@ -3016,20 +3008,25 @@ B
 
 A
 
-DGE
-
-Etat au : 1er janvier 2021
+DGMR
 
 A
 
-DGMR
+DGE
+DGAV
+DGAV
+DGAV
+DGAV
+DGTL
 
 DGAV
+DGAV
+
 Réserves de chasse et de protection de la faune
 
 A
 
-A
+DGMR
 
 DGAV
 Régions viticoles (Divisions et subdivisions du vignoble)
@@ -3038,30 +3035,50 @@ Régions viticoles (Divisions et subdivisions du vignoble)
 •
 •
 
-DGMR
+•
+•
+•
+•
+•
+
+DGE
 
 DGE
 Plan de gestion des déchets
 
-Cadastre RDPPF
+A
+
+DGMR
+
+Service de
+téléchargement
 
 Service compétent
 [Service spécialisé
 du Canton]
 (art. 7, al. 1-2, Lgéo-VD)
 
-Designation
+Cadastre RDPPF
+
+Base légale
 
 Géodonnée de
 référence
 
-Base légale
+Designation
+
+Niveau d'accès
+
+Annexe 2 - RLgéo-VD
+
+Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
+
+DGE
 
 •
 •
 
 B
-A
 A
 A
 A
@@ -3087,7 +3104,6 @@ A
 •
 •
 •
-•
 
 55-VD
 57-VD
@@ -3099,17 +3115,15 @@ A
 63-VD
 64-VD
 65-VD
-66-VD
 
-Version 1.4
+Version 1.5
 
-Annexe 2 - RLgéo-VD
-
-Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
+BLV 923.01 art. 12, 13, 29 al. b
+DGE
 
 Mines (inventaires)
 
-BLV 730.02 art. 7
+BLV 730.02 art. 2, 7
 DGE
 
 Mines (recherches, découvertes, concessions)
@@ -3143,7 +3157,7 @@ Inventaire des géotopes et des blocs erratiques
 
 BLV 450.11 art. 12 al. 1bis
 
-Réseau Écologique Cantonal (REC)
+Infrastructure écologique
 
 BLV 450.11 art. 12 al. 1bis
 
@@ -3160,65 +3174,63 @@ Terrains de camping et de caravaning
 Services de défense contre l'incendie et de secours (SDIS) : postes et rayons
 
 Cadastre de géothermie basse température
-Cadastre des zones favorables au développement des réseaux thermiques
+
+DGE
+
+A
+
+DGE
+
+A
+
+DGE
 
 BLV 730.01 art. 20
-
-Cadastre des ressources hydroélectriques
-
 BLV 730.01 art. 20
-
-Cadastre des sites adaptés à l'énergie éolienne
-
 BLV 730.01 art. 20
-
-Bathymétrie
-
 RS 814.20 art. 58
+
+Page 3
+
+A
+
+A
+
+DGTL [DGE]
+
+Etat au : 1er janvier 2022
 
 •
 
-A
-
 DGE
 
-A
-
 DGE
+Bathymétrie
 
-A
-
-DGE
+68-VD
 
 A
 
 DGE
+Cadastre des sites adaptés à l'énergie éolienne
 
-A
+B
 
 DGE
 
 DGE
-DGE
-DGE
-DGTL [DGE]
+Cadastre des ressources hydroélectriques
 
-Page 3
+67-VD
 
 B
 
 Communes [ECA]
 
 DGE
+Cadastre des zones favorables au développement des réseaux thermiques
 
-Etat au : 1er janvier 2021
-
-Identificateur
-
-Service de
-téléchargement
-
-68-VD
+A
 
 A
 
@@ -3229,7 +3241,7 @@ BLV 730.01 art. 20
 BLV 730.02 art. 7 et 11
 BLV 730.01 art. 20
 
-B
+66-VD
 
 A
 
@@ -3238,7 +3250,7 @@ DGMR
 DGE
 Cadastre de géothermie profonde
 
-67-VD
+•
 
 •
 
@@ -3257,7 +3269,7 @@ DGE
 
 Communes [DGMR]
 
-Niveau d'accès
+Identificateur
 
 Cadastre RDPPF
 
@@ -3266,12 +3278,23 @@ Service compétent
 du Canton]
 (art. 7, al. 1-2, Lgéo-VD)
 
-Designation
+Service de
+téléchargement
+
+Concessions et exercice de la pêche
+
+Base légale
 
 Géodonnée de
 référence
 
-Base légale
+Designation
+
+Niveau d'accès
+
+Annexe 2 - RLgéo-VD
+
+Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
 
 A
 A
@@ -3319,17 +3342,17 @@ A
 92-VD
 93-VD
 
-Version 1.4
+Version 1.5
 
-Annexe 2 - RLgéo-VD
-
-Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
+Recensement architectural (Objets, Sites, Jardins historiques)
 
 Demandes de permis de construire
 
-Etat au : 1er janvier 2021
+Etat au : 1er janvier 2022
 
 Page 4
+
+Cadastre RDPPF
 
 A
 
@@ -3364,11 +3387,6 @@ BLV 700.11.1 art. 69 al. 1
 
 Identificateur
 
-Recensement architectural (Objets, Sites, Jardins historiques)
-
-Service de
-téléchargement
-
 Zones d'interdiction de survol par des aéronefs sans occupants de poids inférieur à
 30kg (communes)
 
@@ -3383,24 +3401,29 @@ BLV 740.24
 BLV 450.11.1 art. 30
 BLV 450.11 art. 4 et 12
 
-Niveau d'accès
-
-Zones d'interdiction de survol par des aéronefs sans occupants de poids inférieur à
-30kg (canton)
-
-Cadastre RDPPF
-
 Service compétent
 [Service spécialisé
 du Canton]
 (art. 7, al. 1-2, Lgéo-VD)
 
-Designation
+Service de
+téléchargement
+
+Zones d'interdiction de survol par des aéronefs sans occupants de poids inférieur à
+30kg (canton)
+
+Base légale
 
 Géodonnée de
 référence
 
-Base légale
+Designation
+
+Niveau d'accès
+
+Annexe 2 - RLgéo-VD
+
+Etat de Vaud - Catalogue des géodonnées de base relevant du droit cantonal
 
 DGIP
 Communes [DGTL]
@@ -3411,4 +3434,4 @@ A
 97-VD
 98-VD
 
-Version 1.4
+Version 1.5
