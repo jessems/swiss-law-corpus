@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente i requisiti per l'omologazione di medicamenti (Ordinanza per l'omologazione di medicamenti, OOMed)"
 short: "OOMed"
 lang: "it"
-version: "2022-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20220128/it/xml/fedlex-data-admin-ch-eli-cc-2001-517-20220128-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2001-517-20220701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>dell’Istituto svizzero per gli agenti terapeutici<br>concernente 
 
 (Ordinanza per l’omologazione di medicamenti, OOMed)
 
-del 9 novembre 2001 (Stato 28 gennaio 2022)
+del 9 novembre 2001 (Stato 1° luglio 2022)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 
@@ -1020,5 +1020,5 @@ Allegati 8 e 9
 [^44]: RS 812.212.23
 [^45]: RS 812.212.24
 [^46]: RS 812.212.23
-[^47]: Il testo del presente all. non è pubblicato nella RU (art. 5 LPubb; RS 170.512). È disponibile online all’indirizzo: www.swissmedic.ch.
+[^47]: Il testo del presente all. non è pubblicato nella RU (art. 5 LPubb; RS 170.512). È disponibile online all’indirizzo: www.swissmedic.ch
 [^48]: Il testo del presente allegato non è pubblicato nella RU e nella RS (art. 5 LPubb, RS 170.512). È consultabile online all’indirizzo: www.swissmedic.ch.
