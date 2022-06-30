@@ -1,19 +1,19 @@
 ---
 jurisdiction: "TG"
 number: "640.11"
-title: "Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern"
+title: "Verordnung zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/214168/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219568/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17607"
 format: "pdf"
 ---
 
 640.11
 
-Verordnung des Regierungsrates zum Gesetz über die
-Staats- und Gemeindesteuern (StV)
-vom 10. November 1992 (Stand 1. Januar 2021)
+Verordnung zum Gesetz über die Staats- und
+Gemeindesteuern * (StV)
+vom 10. November 1992 (Stand 1. Juli 2022)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -31,9 +31,9 @@ Kontrollrechnung
 1 Bei der Steuerberechnung gemäss § 17a Abs. 6 des Gesetzes können abgezogen
 werden: *
 1.
-die Kosten für den Unterhalt von Liegenschaften;
+die Kosten für den Unterhalt von Liegenschaften
 2.
-die Kosten für die gewöhnliche Verwaltung von beweglichem Vermögen, soweit die daraus fliessenden Einkünfte besteuert werden.
+die Kosten für die gewöhnliche Verwaltung von beweglichem Vermögen, soweit die daraus fliessenden Einkünfte besteuert werden
 2 Andere Abzüge, insbesondere solche für Schuldzinsen, Renten und dauernde Lasten sind nicht zulässig.
 § 1c *
 Ausschluss der Sozialabzüge
@@ -106,9 +106,9 @@ Feuerwehrsold
 Vereinfachtes Abrechnungsverfahren
 1 Das vereinfachte Verfahren nach § 38a des Gesetzes ist nicht anwendbar für:
 1.
-Kapitalgesellschaften und Genossenschaften;
+Kapitalgesellschaften und Genossenschaften
 2.
-die Mitarbeit des Ehegatten sowie der Kinder im eigenen Betrieb.
+die Mitarbeit des Ehegatten sowie der Kinder im eigenen Betrieb
 § 5*
 Liquidationsgewinne
 1 Bei der Festsetzung der Liquidationsgewinne nach § 38b Abs. 1 des Gesetzes ist
@@ -117,7 +117,7 @@ definitiver Aufgabe der selbständigen Erwerbstätigkeit (LGBV) 1) sinngemäss a
 2 Die Abzugsfähigkeit von tatsächlich geleisteten Einkaufsbeiträgen in die berufliche
 Vorsorge nach § 38b Abs. 1 des Gesetzes steht unter dem Vorbehalt von
 Art. 79b Abs. 3 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und
-Invalidenvorsorge2).
+Invalidenvorsorge (BVG)2).
 1)
 2)
 
@@ -144,17 +144,17 @@ Unterhaltskosten von Liegenschaften
 1 Nicht als Kosten für den Unterhalt von Liegenschaften gelten insbesondere:
 1.
 wertvermehrende Aufwendungen für Neueinrichtungen und die Verbesserung
-von Liegenschaften;
+von Liegenschaften
 2.
-Grundeigentümerbeiträge an Strassen, Trottoirs, Werkleitungen, Abwasserreinigungsanlagen, Kanalisationen und dergleichen;
+Grundeigentümerbeiträge an Strassen, Trottoirs, Werkleitungen, Abwasserreinigungsanlagen, Kanalisationen und dergleichen
 3.
-Quartierplan-, Gestaltungsplan-, Arealüberbauungsplan-, Vermessungs-, Güterzusammenlegungs- und Meliorationskosten;
+Quartierplan-, Gestaltungsplan-, Arealüberbauungsplan-, Vermessungs-, Güterzusammenlegungs- und Meliorationskosten
 4.
 die mit dem Erwerb und der Veräusserung von Liegenschaften verbundenen
-Kosten wie Handänderungssteuern, Grundbuchgebühren, Vermittlerprovisionen und Grundstückgewinnsteuern;
+Kosten wie Handänderungssteuern, Grundbuchgebühren, Vermittlerprovisionen und Grundstückgewinnsteuern
 5.
 private Aufwendungen wie Heizungskosten, Energieverbrauch, Wasserzins,
-Kehrichtabfuhr- oder Abwasserbeseitigungsgebühren.
+Kehrichtabfuhr- oder Abwasserbeseitigungsgebühren
 § 7a *
 Rückbaukosten im Hinblick auf den Ersatzneubau
 1 Als abziehbare Rückbaukosten im Hinblick auf den Ersatzneubau gelten die
@@ -200,10 +200,11 @@ zukommt.
 Pauschalierung der Unterhaltskosten von Liegenschaften
 1 Der Steuerpflichtige kann in jeder Steuerperiode und für jede Liegenschaft zwischen dem Abzug der tatsächlichen Aufwendungen und dem Pauschalabzug wählen.
 2 Die Pauschale beträgt:
-1. * für Gebäude, die am Ende der Steuerperiode bis zu zehn Jahre alt sind, 10
-Prozent des Bruttomietertrages beziehungsweise des Mietwertes oder Eigenmietwertes;
+1. * für Gebäude, die am Ende der Steuerperiode bis zu zehn Jahre alt sind,
+10 Prozent des Bruttomietertrages beziehungsweise des Mietwertes oder
+Eigenmietwertes
 2.
-für mehr als zehn Jahre alte Gebäude 20 Prozent des Bruttomietertrages beziehungsweise des Mietwertes oder Eigenmietwertes.
+für mehr als zehn Jahre alte Gebäude 20 Prozent des Bruttomietertrages beziehungsweise des Mietwertes oder Eigenmietwertes
 3 Im Pauschalabzug sind die Kosten für den Unterhalt, die Instandstellung von neu
 erworbenen Liegenschaften, die Verwaltung durch Dritte, die Investitionen, die dem
 Energiesparen und dem Umweltschutz dienen, die Rückbaukosten im Hinblick auf
@@ -220,11 +221,10 @@ Ausschluss der Pauschalierung
 
 Nur die tatsächlichen Unterhaltskosten können abgezogen werden:
 1.
-bei Liegenschaften des Geschäftsvermögens;
+bei Liegenschaften des Geschäftsvermögens
 2.
-bei Liegenschaften, die von Dritten vorwiegend geschäftlich genutzt werden;
-3.
-bei Liegenschaften, deren Bruttomietertrag Fr. 50'000 im Jahr übersteigt.
+bei Liegenschaften, die von Dritten vorwiegend geschäftlich genutzt werden
+3. * …
 1
 
 § 10a * Vermögensverwaltungskosten
@@ -279,10 +279,10 @@ jenem Elternteil zu, der die grösseren finanziellen Beiträge leistet. Leisten 
 gemeinsamem Haushalt wird der Kinderabzug nach § 36 Abs. 2 Ziff. 1 des Gesetzes
 wie folgt zugeteilt:
 1. * Befindet sich das Kind in alternierender Obhut beider Elternteile und fliessen
-keine Unterhaltsbeiträge nach § 34 Abs. 1 Ziff. 5 des Gesetzes, wird der Kinderabzug hälftig aufgeteilt;
+keine Unterhaltsbeiträge nach § 34 Abs. 1 Ziff. 5 des Gesetzes, wird der Kinderabzug hälftig aufgeteilt
 2.
 Befindet sich das Kind nicht in alternierender Obhut, dann steht der Abzug
-dem mit dem Kind im gleichen Haushalt lebenden Elternteil zu.
+dem mit dem Kind im gleichen Haushalt lebenden Elternteil zu
 3 Der Vermögensfreibetrag gemäss § 53 Abs. 1 Ziff. 3 des Gesetzes steht jenem Elternteil zu, der den Kinderabzug nach § 36 Abs. 2 Ziff. 1 des Gesetzes beanspruchen
 kann. Bei hälftiger Teilung des Kinderabzuges wird auch der Vermögensfreibetrag
 entsprechend aufgeteilt. *
@@ -380,11 +380,11 @@ Steuerabzug und Neuberechnung *
 1 Der Steuerabzug umfasst die direkte Bundessteuer, die Staats- und Gemeindesteuern sowie die Feuerwehrersatzabgabe. *
 2 Jede quellensteuerpflichtige Person – unabhängig von ihrer Ansässigkeit – kann bis
 zum 31. März des auf die Fälligkeit der steuerbaren Leistung folgenden Kalenderjahres eine Neuberechnung der Quellensteuer beantragen, und zwar in den nachfolgend abschliessend angeführten Fällen: *
-1. * Falsche Ermittlung des der Quellensteuer unterliegenden Bruttolohns;
-2. * falsche Ermittlung des satzbestimmenden Einkommens;
+1. * Falsche Ermittlung des der Quellensteuer unterliegenden Bruttolohns
+2. * falsche Ermittlung des satzbestimmenden Einkommens
 3. * falsche Tarifanwendung sowie
 4. * Nichtgewährung von Steuergutschriften im Sinn von § 188a Abs. 2 und
-Abs. 3 des Gesetzes.
+Abs. 3 des Gesetzes
 3 Die Bestimmungen der Verordnung des Eidgenössischen Finanzdepartements über
 die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung, QStV) 1)
 gelten sinngemäss auch für die Belange der Staats- und Gemeindesteuern. *
@@ -465,14 +465,14 @@ Wirtschaftliche Handänderung
 1 Als Rechtsgeschäfte, die hinsichtlich der Verfügungsgewalt über Grundstücke
 wirtschaftlich wie Veräusserungen wirken, sind insbesondere anzusehen:
 1.
-Veräusserung einer beherrschenden Beteiligung an einer Immobiliengesellschaft oder -genossenschaft;
+Veräusserung einer beherrschenden Beteiligung an einer Immobiliengesellschaft oder -genossenschaft
 2.
-Abschluss eines Kaufvertrages mit Substitutionsklausel;
+Abschluss eines Kaufvertrages mit Substitutionsklausel
 3.
 entgeltliche Übertragung eines Kaufrechtes oder Rückkaufrechtes an einem
-Grundstück;
+Grundstück
 4.
-Verzicht auf ein Kauf- oder Rückkaufrecht gegen Entgelt.
+Verzicht auf ein Kauf- oder Rückkaufrecht gegen Entgelt
 § 28
 Kosten des Erwerbs und der Veräusserung
 1 Zu den mit dem Erwerb und der Veräusserung unmittelbar zusammenhängenden
@@ -649,9 +649,9 @@ seit Beginn der Steuerperiode fällig.
 4 In jedem Falle wird die Steuer im Umfang der bis zu den folgenden Zeitpunkten
 entstandenen Verpflichtung fällig: *
 1.
-bei der Konkurseröffnung über den Steuerpflichtigen;
+bei der Konkurseröffnung über den Steuerpflichtigen
 2.
-beim Tod des Steuerpflichtigen.
+beim Tod des Steuerpflichtigen
 5 ... *
 3
 
@@ -664,13 +664,13 @@ Periodische Steuern, Verfalltag für natürliche Personen
 1 Als Verfalltag im Sinne von § 189 Ziff. 2 des Gesetzes gilt für die Einkommensund Vermögenssteuern:
 1.
 bei ganzjähriger Steuerpflicht oder bei Beginn der Steuerpflicht vor dem
-1. Juni, der 31. August der Steuerperiode;
+1. Juni, der 31. August der Steuerperiode
 2.
 bei Beginn der Steuerpflicht nach dem 31. Mai, der 90. Tag nach Beginn der
-Steuerpflicht, spätestens der 31. Dezember der Steuerperiode;
+Steuerpflicht, spätestens der 31. Dezember der Steuerperiode
 3.
 bei Ende der Steuerpflicht vor dem 1. Juni, der 90 Tag nach Beendigung der
-Steuerpflicht.
+Steuerpflicht
 2 Zieht der Steuerpflichtige aus einem anderen Postnumerandokanton zu, gilt der ordentliche Verfalltermin.
 3 Bei Tod eines Ehegatten wird der Verfalltag so bestimmt, wie wenn die Steuerpflicht beider Ehegatten am Todestag enden und der überlebende Ehegatte am folgenden Tag neu in die Steuerpflicht eintreten würde.
 § 41a * Periodische Steuern, Verfalltag für juristische Personen
@@ -678,9 +678,9 @@ Steuerpflicht.
 2 Ist der ordentliche Verfalltag nach Abs. 1 noch nicht eingetreten, bestimmt sich in
 folgenden Fällen der Verfalltag durch Zustellung der Schlussrechnung:
 1.
-bei Ende der Steuerpflicht in der Schweiz;
+bei Ende der Steuerpflicht in der Schweiz
 2.
-bei Konkurseröffnung über die steuerpflichtige juristische Person;
+bei Konkurseröffnung über die steuerpflichtige juristische Person
 
 17
 
@@ -689,7 +689,7 @@ bei Konkurseröffnung über die steuerpflichtige juristische Person;
 
 StV
 
-bei erfolgter Anmeldung zur Löschung der juristischen Person im Handelsregister.
+bei erfolgter Anmeldung zur Löschung der juristischen Person im Handelsregister
 
 § 41b * Verfalltag für Liquidationsgewinne
 1 Für Liquidationsgewinne nach § 38b des Gesetzes gilt der ordentliche Verfalltermin nach § 41 Abs. 1 und Abs. 3.
@@ -812,6 +812,7 @@ Lebenshaltungskosten übersteigen.
 4 … *
 5 Ein Erlass kann an Auflagen und Bedingungen geknüpft werden. Werden diese
 nicht erfüllt, geht die Erlassforderung nicht unter. *
+6 Die Gebühren im Zusammenhang mit Bussen und Steuern können im selben Erlassverfahren erlassen werden. *
 1
 
 § 50b * Erlassvoraussetzungen
@@ -843,13 +844,13 @@ Mitwirkungsentschädigung
 Personen beträgt pro Steuerperiode: *
 1.
 für die ersten 10 Prozent der Steuerpflichtigen
-Fr. 8 je Fall;
+Fr. 8 je Fall
 2.
 für die nächsten 10 Prozent der Steuerpflichtigen
-Fr. 13 je Fall;
+Fr. 13 je Fall
 3.
 für Anteile über 20 Prozent der Steuerpflichtigen
-Fr. 17 je Fall.
+Fr. 17 je Fall
 2 Das zuständige Departement kann mit einzelnen Gemeinden Leistungsvereinbarungen betreffend eine über den Umfang von Abs. 1 hinausgehende Veranlagungstätigkeit vorsehen. Es bewilligt Inhalt und Umfang der Leistungsvereinbarung. *
 3 Zusammen mit der allgemeinen Mitwirkungsentschädigung nach § 201 Abs. 1 des
 Gesetzes sind damit sämtliche Leistungen der Gemeinde im Zusammenhang mit der
@@ -952,6 +953,7 @@ StV
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 Titel 2.1.
 § 1a
 § 1a
@@ -991,13 +993,13 @@ Titel 2.2.
 §8
 § 9 Abs. 2, 1.
 § 9 Abs. 3
+§ 10 Abs. 1, 3.
 § 10a
 § 10a Abs. 1
-§ 10a Abs. 1
-§ 11a
 
 Beschluss
 10.11.1992
+28.06.2022
 18.08.1998
 18.08.1998
 29.11.2011
@@ -1037,13 +1039,13 @@ Beschluss
 07.12.2004
 28.11.2000
 19.11.2019
+28.06.2022
 02.12.2008
 02.12.2014
-28.11.2017
-18.08.1998
 
 Inkrafttreten
 01.01.1993
+01.07.2022
 01.01.1999
 01.01.1999
 01.01.2012
@@ -1083,28 +1085,28 @@ Inkrafttreten
 01.01.2005
 01.01.2001
 01.01.2020
+01.07.2022
 01.01.2009
 01.01.2015
-01.01.2018
-01.01.1999
 
 Änderung
 Erstfassung
-eingefügt
-eingefügt
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
 geändert
 eingefügt
 eingefügt
 aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
 eingefügt
 geändert
 eingefügt
@@ -1129,13 +1131,13 @@ eingefügt
 geändert
 geändert
 geändert
+aufgehoben
 eingefügt
 geändert
-geändert
-eingefügt
 
 Amtsblatt
 ABl. 51/1992
+ABl. 26/2022
 ABl. 33/1998
 ABl. 33/1998
 ABl. 48/2011
@@ -1175,15 +1177,16 @@ ABl. 47/2019
 ABl. 49/2004
 ABl. 48/2000
 ABl. 47/2019
+ABl. 26/2022
 ABl. 49/2008
 ABl. 49/2014
-ABl. 48/2017
-ABl. 33/1998
 
 25
 
 640.11
 Element
+§ 10a Abs. 1
+§ 11a
 § 11a
 § 11b
 § 11b
@@ -1228,14 +1231,14 @@ Titel 4.1.
 § 22
 § 22
 § 22 Abs. 1
-§ 22 Abs. 2
-§ 22 Abs. 2, 1.
 
 26
 
 StV
 
 Beschluss
+28.11.2017
+18.08.1998
 07.12.2004
 23.10.2001
 07.12.2004
@@ -1280,10 +1283,10 @@ Beschluss
 18.10.1994
 01.09.2020
 01.09.2020
-01.09.2020
-01.09.2020
 
 Inkrafttreten
+01.01.2018
+01.01.1999
 01.01.2005
 01.01.2002
 01.01.2005
@@ -1328,10 +1331,10 @@ Inkrafttreten
 01.01.1995
 01.01.2021
 01.01.2021
-01.01.2021
-01.01.2021
 
 Änderung
+geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -1376,10 +1379,10 @@ eingefügt
 geändert
 Titel geändert
 geändert
-geändert
-eingefügt
 
 Amtsblatt
+ABl. 48/2017
+ABl. 33/1998
 ABl. 49/2004
 ABl. 44/2001
 ABl. 49/2004
@@ -1424,14 +1427,14 @@ ABl. 42/1994
 ABl. 42/1994
 ABl. 36/2020
 ABl. 36/2020
-ABl. 36/2020
-ABl. 36/2020
 
 640.11
 
 StV
 
 Element
+§ 22 Abs. 2
+§ 22 Abs. 2, 1.
 § 22 Abs. 2, 2.
 § 22 Abs. 2, 3.
 § 22 Abs. 2, 4.
@@ -1476,10 +1479,10 @@ Titel 4.2.
 § 24b
 § 25
 § 25
-§ 25a
-§ 25a
 
 Beschluss
+01.09.2020
+01.09.2020
 01.09.2020
 01.09.2020
 01.09.2020
@@ -1500,6 +1503,8 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2021
+01.01.2021
 01.01.1995
 01.01.2021
 01.01.2014
@@ -1512,6 +1517,8 @@ Inkrafttreten
 01.01.2014
 
 Änderung
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1528,6 +1535,8 @@ geändert
 eingefügt
 
 Amtsblatt
+ABl. 36/2020
+ABl. 36/2020
 ABl. 36/2020
 ABl. 36/2020
 ABl. 36/2020
@@ -1578,8 +1587,6 @@ ABl. 48/2013
 01.09.2020
 18.10.1994
 01.09.2020
-18.10.1994
-01.09.2020
 
 01.01.2014
 01.01.2014
@@ -1608,8 +1615,6 @@ ABl. 48/2013
 01.01.2021
 01.01.1995
 01.01.2021
-01.01.1995
-01.01.2021
 
 eingefügt
 eingefügt
@@ -1637,8 +1642,6 @@ eingefügt
 aufgehoben
 eingefügt
 geändert
-aufgehoben
-eingefügt
 aufgehoben
 
 ABl. 48/2013
@@ -1668,13 +1671,13 @@ ABl. 36/2020
 ABl. 36/2020
 ABl. 42/1994
 ABl. 36/2020
-ABl. 42/1994
-ABl. 36/2020
 
 27
 
 640.11
 Element
+§ 25a
+§ 25a
 § 25b
 § 25b
 Titel 4.3.
@@ -1719,14 +1722,14 @@ Titel 4.3.
 § 39a
 § 39a
 § 39b
-§ 39b Abs. 4
-§ 39b Abs. 5
 
 28
 
 StV
 
 Beschluss
+18.10.1994
+01.09.2020
 18.10.1994
 01.09.2020
 18.10.1994
@@ -1771,10 +1774,10 @@ Beschluss
 11.11.2003
 08.12.2020
 27.11.2012
-26.11.2013
-19.11.2019
 
 Inkrafttreten
+01.01.1995
+01.01.2021
 01.01.1995
 01.01.2021
 01.01.1995
@@ -1819,13 +1822,13 @@ Inkrafttreten
 01.01.2004
 01.01.2021
 01.01.2013
-01.01.2014
-01.01.2020
 
 Änderung
 eingefügt
 aufgehoben
 eingefügt
+aufgehoben
+eingefügt
 geändert
 geändert
 geändert
@@ -1867,10 +1870,10 @@ eingefügt
 Titel geändert
 aufgehoben
 eingefügt
-geändert
-geändert
 
 Amtsblatt
+ABl. 42/1994
+ABl. 36/2020
 ABl. 42/1994
 ABl. 36/2020
 ABl. 42/1994
@@ -1915,14 +1918,14 @@ ABl. 48/2011
 ABl. 45/2003
 ABl. 50/2020
 ABl. 48/2012
-ABl. 48/2013
-ABl. 47/2019
 
 640.11
 
 StV
 
 Element
+§ 39b Abs. 4
+§ 39b Abs. 5
 § 39c
 § 39d
 § 40
@@ -1956,6 +1959,7 @@ Element
 § 50a
 § 50a Abs. 4
 § 50a Abs. 5
+§ 50a Abs. 6
 § 50b
 § 51 Abs. 1
 § 52 Abs. 1
@@ -1966,11 +1970,10 @@ Element
 § 52 Abs. 2
 § 52 Abs. 2
 § 52 Abs. 4
-§ 52 Abs. 5
-§ 54a
-§ 54b
 
 Beschluss
+26.11.2013
+19.11.2019
 27.11.2012
 26.11.2013
 18.08.1998
@@ -2004,6 +2007,7 @@ Beschluss
 23.10.2001
 11.11.2003
 24.11.2015
+28.06.2022
 27.11.2012
 19.11.2019
 23.10.2001
@@ -2014,11 +2018,10 @@ Beschluss
 13.05.2008
 30.11.2010
 30.11.2010
-06.12.2016
-28.11.2000
-28.11.2000
 
 Inkrafttreten
+01.01.2014
+01.01.2020
 01.01.2013
 01.01.2014
 01.01.1999
@@ -2052,6 +2055,7 @@ Inkrafttreten
 01.01.2002
 01.01.2004
 01.01.2016
+01.07.2022
 01.01.2013
 01.01.2020
 01.01.2002
@@ -2062,11 +2066,10 @@ Inkrafttreten
 01.01.2008
 01.01.2011
 01.01.2011
-01.01.2017
-01.01.2001
-01.01.2001
 
 Änderung
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -2101,6 +2104,7 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -2108,13 +2112,12 @@ geändert
 geändert
 geändert
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 
 Amtsblatt
+ABl. 48/2013
+ABl. 47/2019
 ABl. 48/2012
 ABl. 48/2013
 ABl. 33/1998
@@ -2148,6 +2151,7 @@ ABl. 45/2003
 ABl. 44/2001
 ABl. 45/2003
 ABl. 48/2015
+ABl. 26/2022
 ABl. 48/2012
 ABl. 47/2019
 ABl. 44/2001
@@ -2158,14 +2162,14 @@ ABl. 49/2006
 ABl. 49/2008
 ABl. 48/2010
 ABl. 48/2010
-ABl. 49/2016
-ABl. 48/2000
-ABl. 48/2000
 
 29
 
 640.11
 Element
+§ 52 Abs. 5
+§ 54a
+§ 54b
 § 55
 § 58
 § 58 Abs. 1
@@ -2207,6 +2211,9 @@ Titel 11.
 StV
 
 Beschluss
+06.12.2016
+28.11.2000
+28.11.2000
 18.08.1998
 11.11.2003
 26.11.2013
@@ -2244,6 +2251,9 @@ Beschluss
 01.09.2020
 
 Inkrafttreten
+01.01.2017
+01.01.2001
+01.01.2001
 01.01.1999
 01.01.2004
 01.01.2014
@@ -2281,6 +2291,9 @@ Inkrafttreten
 01.01.2021
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -2318,6 +2331,9 @@ aufgehoben
 aufgehoben
 
 Amtsblatt
+ABl. 49/2016
+ABl. 48/2000
+ABl. 48/2000
 ABl. 33/1998
 ABl. 45/2003
 ABl. 48/2013
