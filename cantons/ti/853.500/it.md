@@ -1,18 +1,17 @@
 ---
 jurisdiction: "TI"
 number: "853.500"
-title: "Decreto legislativo concernente l’elenco degli istituti autorizzati ad esercitare a carico dell’assicurazione obbligatoria contro le malattie"
+title: "Decreto legislativo concernente l’elenco degli istituti autorizzati a esercitare a carico dell’assicurazione obbligatoria contro le malattie"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192960/it"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219652/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19738"
 format: "pdf"
 ---
 
 853.500
-
 Decreto legislativo
-concernente l’elenco degli istituti autorizzati ad esercitare a carico
+concernente l’elenco degli istituti autorizzati a esercitare a carico
 dell’assicurazione obbligatoria contro le malattie
 (del 15 dicembre 2015)
 IL GRAN CONSIGLIO
@@ -27,15 +26,19 @@ visto il rapporto 30 novembre 2015 n. 6945 R1 - 6945A R1 della maggioranza della
 speciale pianificazione ospedaliera,
 decreta:
 Art. 11
-È adottato il seguente elenco di istituti comprensivo dei mandati ai sensi dell’art. 39
-cpv. 1 LAMal e degli art. 63 e segg. LCAMal:
-
+È adottato il seguente elenco di istituti comprensivo dei mandati ai sensi dell’art. 39 cpv.
+1 LAMal e degli art. 63 e segg. LCAMal.
+Art. 1bis2 1L’attribuzione dei mandati è basata sul modello sviluppato dal Cantone di Zurigo in
+merito ai gruppi di prestazione della pianificazione ospedaliera, corredato dei rispettivi requisiti.
+2Il Consiglio di Stato può aggiornare mandati e requisiti, adattandoli alla realtà cantonale,
+ogniqualvolta il Cantone di Zurigo attualizza il modello, nella misura in cui si tratta di adeguamenti
+formali e di lieve entità ai sensi dell’art. 66 cpv. 3 LCAMal.
+3Gli aggiornamenti sono notificati agli interessati mediante pubblicazione nel Foglio ufficiale.
 Pubblicato nel BU 2016, 135.
 
-Art. modificato dal DE 16.12.2020; in vigore dal 1.1.2021 - BU 2020, 392; precedenti modifiche: BU
-2016, 173; BU 2016, 230.
-
-1
+1 Art. modificato dal DE 16.12.2020; in vigore dal 1.1.2021 - BU 2020, 392; precedenti modifiche: BU 2016,
+173 e 230.
+2 Art. introdotto dalla L 31.5.2021; in vigore dal 1.7.2022 - BU 2022, 193.
 
 1
 
@@ -115,16 +118,16 @@ Art. 6
 Il Consiglio di Stato può aggiornare il presente decreto legislativo nei limiti dell’art. 66
 cpv. 3 LCAMal.
 Art. 7
-Conformemente agli art. 32 e 58 LAMal, 77 OAMal, 80, 81 e 82 (LSan), gli istituti
-figuranti sull’elenco dovranno effettuare controlli di qualità secondo le indicazioni del Dipartimento
-della sanità e della socialità.
+Conformemente agli art. 32 e 58 LAMal, 77 OAMal, 80, 81 e 82 (LSan), gli istituti figuranti
+sull’elenco dovranno effettuare controlli di qualità secondo le indicazioni del Dipartimento della
+sanità e della socialità.
 Art. 8
 Il Dipartimento della sanità e della socialità, tramite i propri servizi competenti, è
 incaricato di assicurare la consulenza necessaria e di verificare il rispetto delle condizioni stabilite
 con il presente decreto legislativo.
 Art. 8bis
-Il Consiglio di Stato presenta la lista dell’attribuzione dei mandati al Gran Consiglio
-dopo due anni dalla sua entrata in vigore per un suo aggiornamento specificando i criteri che ne
+Il Consiglio di Stato presenta la lista dell’attribuzione dei mandati al Gran Consiglio dopo
+due anni dalla sua entrata in vigore per un suo aggiornamento specificando i criteri che ne
 determinano l’attribuzione ai diversi istituti in particolare:
 –
 determinando sulla base del numero complessivo dei casi, il numero di centri necessari in
@@ -142,10 +145,10 @@ Foglio ufficiale (art. 36 lett. c) (PA). Contro lo stesso è dato ricorso al Tri
 federale entro 30 giorni dalla sua pubblicazione (art. 53 LAMal).
 Art. 11
 Non appena cresciuto in giudicato, anche solo parzialmente, il presente decreto
-legislativo è pubblicato nel bollettino ufficiale delle leggi e degli atti esecutivi. Il Consiglio di Stato
-ne determina l’entrata in vigore;2 esso può fissare un’entrata in vigore differenziata.
+legislativo è pubblicato nel bollettino ufficiale delle leggi e degli atti esecutivi. Il Consiglio di Stato ne
+determina l’entrata in vigore;3 esso può fissare un’entrata in vigore differenziata.
 
-2
+3
 
 Entrata in vigore: 15 marzo 2016 - BU 2016, 135.
 13
