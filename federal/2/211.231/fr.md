@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/782"
 title: "Loi fédérale du 18 juin 2004 sur le partenariat enregistré entre personnes du même sexe (Loi sur le partenariat, LPart)"
 short: "LPart"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-782-20180101-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2005-782-20220701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur le partenariat enregistré entre personnes du même sexe
 
 (Loi sur le partenariat, LPart)
 
-du 18 juin 2004 (Etat le 1<sup>er</sup> janvier 2018)
+du 18 juin 2004 (Etat le 1<sup>er</sup> juillet 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -24,67 +24,25 @@ vu les art. 38, al. 2, 112, al. 1, 113, al. 1, 119, al. 2, 121, al. 1, 122, al. 
 
 arrête:
 
-# Chapitre 1 Dispositions générales
+# Chapitre 1[^3] Objet
 
-###### Art. 1 Objet
+###### Art. 1
 
-La présente loi règle la conclusion, les effets et la dissolution du partenariat enregistré entre personnes du même sexe.
+La présente loi règle les effets, la dissolution et la conversion en mariage du partenariat enregistré entre deux personnes du même sexe conclu avant la dernière mise en vigueur partielle de la modification du 18 décembre 2020[^4] du code civil.
 
-###### Art. 2 Principe
+###### Art. 2
 
-<sup>1</sup> Deux personnes du même sexe peuvent faire enregistrer officiellement leur partenariat.
-
-<sup>2</sup> Elles s’engagent à mener une vie de couple et à assumer l’une envers l’autre les droits et les devoirs découlant du partenariat enregistré.
-
-<sup>3</sup> Leur état civil est: «lié par un partenariat enregistré».
+Abrogé
 
 # Chapitre 2 Enregistrement du partenariat
 
-## Section 1 Conditions et empêchements
+## Section 1 …
 
-###### Art. 3 Conditions
+###### Art. 3 et 4[^5]
 
-<sup>1</sup> Les deux partenaires doivent être âgés de 18 ans et capables de discernement.
+## Section 2 …
 
-<sup>2</sup> …[^3]
-
-###### Art. 4 Empêchements
-
-<sup>1</sup> Le partenariat enregistré est prohibé entre deux parents en ligne directe ainsi qu’entre frères et sœurs germains, consanguins ou utérins.
-
-<sup>2</sup> Chacun des partenaires doit établir qu’il n’est pas déjà lié par un partenariat enregistré ni marié.
-
-## Section 2 Procédure
-
-###### Art. 5 Demande
-
-<sup>1</sup> La demande d’enregistrement est présentée auprès de l’office de l’état civil du domicile de l’un des partenaires.
-
-<sup>2</sup> Les partenaires comparaissent personnellement. S’ils démontrent que cela ne peut manifestement pas être exigé d’eux, l’exécution de la procédure préliminaire est admise en la forme écrite.
-
-<sup>3</sup> Les partenaires produisent les documents nécessaires. Ils déclarent personnellement auprès de l’office de l’état civil qu’ils remplissent les conditions de l’enregistrement du partenariat.
-
-<sup>4</sup> Les partenaires qui ne sont pas citoyens suisses doivent établir la légalité de leur séjour en Suisse au cours de la procédure préliminaire.[^4]
-
-###### Art. 6 Examen
-
-<sup>1</sup> L’office de l’état civil compétent vérifie que les conditions auxquelles est subordonné l’enregistrement sont remplies et qu’il n’existe pas de motif d’empêchement ni aucun élément permettant de conclure que la demande d’enregistrement n’est manifestement pas l’expression de la libre volonté des partenaires.[^5]
-
-<sup>2</sup> L’officier de l’état civil refuse son concours lorsque l’un des partenaires ne veut manifestement pas mener une vie commune, mais éluder les dispositions sur l’admission et le séjour des étrangers.[^6]
-
-<sup>3</sup> Dans les cas visés à l’al. 2, il entend les partenaires et peut demander des renseignements auprès d’autres autorités ou de tiers.[^7]
-
-<sup>4</sup> L’office de l’état civil communique à l’autorité compétente l’identité des partenaires qui n’ont pas établi la légalité de leur séjour en Suisse.[^8]
-
-###### Art. 7 Forme de l’enregistrement
-
-<sup>1</sup> L’officier de l’état civil enregistre la déclaration de volonté des deux partenaires et leur fait signer l’acte de partenariat.
-
-<sup>2</sup> L’enregistrement du partenariat est public.
-
-###### Art. 8 Dispositions d’exécution
-
-Le Conseil fédéral édicte les dispositions d’exécution.
+###### Art. 5 à 8[^6]
 
 ## Section 3 Annulation
 
@@ -95,7 +53,8 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 En tout temps, toute personne intéressée peut demander au juge l’annulation du partenariat enregistré si:
 
 - a. l’un des partenaires était incapable de discernement au moment de l’enregistrement du partenariat et qu’il n’a pas recouvré la capacité de discernement depuis lors;
-- b. le partenariat a été enregistré en violation de l’art. 4;
+- b.[^7] les partenaires sont parents en ligne directe ou s’ils sont frères ou sœurs germains, consanguins ou utérins;
+- b<sup>bis</sup>.[^8] au moment de l’enregistrement, l’un des partenaires était déjà lié par un partenariat enregistré ou marié et que le précédent partenariat enregistré ou mariage n’a pas été dissous;
 - c.[^9] l’un des partenaires ne veut pas mener une vie commune, mais éluder les dispositions sur l’admission et le séjour des étrangers;
 - d.[^10] le partenariat a été enregistré en violation de la libre volonté d’un des partenaires;
 - e.[^11] l’un des partenaires est mineur, à moins que l’intérêt supérieur de ce dernier ne commande de maintenir le partenariat enregistré.
@@ -152,7 +111,7 @@ Les partenaires se doivent l’un à l’autre assistance et respect.
 
 Au-delà des besoins courants, un partenaire ne représente la communauté que:
 
-- a. lorsqu’il y a été autorisé par son partenaire ou par le juge; ou
+- a. lorsqu’il y a été autorisé par son partenaire ou par le juge, ou
 - b. lorsque l’affaire ne souffre aucun retard et que son partenaire est empêché de donner son consentement par la maladie, l’absence ou d’autres causes analogues.
 
 <sup>3</sup> Chaque partenaire s’oblige personnellement par ses actes et il oblige solidairement son partenaire en tant qu’il n’excède pas ses pouvoirs d’une manière reconnaissable pour les tiers.
@@ -173,7 +132,7 @@ Au-delà des besoins courants, un partenaire ne représente la communauté que:
 
 <sup>2</sup>
 
-A la requête d’un des partenaires, le juge:
+À la requête d’un des partenaires, le juge:
 
 - a. fixe la contribution pécuniaire à verser par l’un des partenaires à l’autre;
 - b. règle l’utilisation du logement et du mobilier de ménage.
@@ -196,7 +155,7 @@ A la requête d’un des partenaires, le juge:
 
 <sup>1</sup> Quiconque allègue qu’un bien appartient à l’un ou à l’autre des partenaires est tenu d’en établir la preuve.
 
-<sup>2</sup> A défaut de preuve, le bien est présumé appartenir en copropriété aux deux partenaires.
+<sup>2</sup> À défaut de preuve, le bien est présumé appartenir en copropriété aux deux partenaires.
 
 ###### Art. 20 Inventaire
 
@@ -236,21 +195,19 @@ Lorsqu’un bien est en copropriété, un partenaire peut, à la dissolution du 
 
 ## Section 3 Effets particuliers
 
-###### Art. 26 Mariage
-
-Une personne liée par un partenariat enregistré ne peut se marier.
+###### Art. 26[^20]
 
 ###### Art. 27 Enfants du partenaire
 
 <sup>1</sup> Lorsque l’un des partenaires a des enfants, l’autre est tenu de l’assister de façon appropriée dans l’accomplissement de son obligation d’entretien et dans l’exercice de l’autorité parentale et de le représenter lorsque les circonstances l’exigent. Les droits des parents sont garantis dans tous les cas.
 
-<sup>2</sup> En cas de suspension de la vie commune ou en cas de dissolution du partenariat enregistré, un partenaire peut se voir accorder par l’autorité tutélaire le droit d’entretenir des relations personnelles avec l’enfant de l’autre partenaire en vertu de l’art. 274*a* CC[^20].
+<sup>2</sup> En cas de suspension de la vie commune ou en cas de dissolution du partenariat enregistré, un partenaire peut se voir accorder par l’autorité tutélaire le droit d’entretenir des relations personnelles avec l’enfant de l’autre partenaire en vertu de l’art. 274*a* CC[^21].
 
-###### Art. 27a[^21] Adoption par un partenaire de l’enfant de l’autre
+###### Art. 27a[^22] Adoption par un partenaire de l’enfant de l’autre
 
-Lorsque l’un des deux partenaires a adopté l’enfant mineur de l’autre, les art. 270 à 327*c* CC[^22] sont applicables par analogie.
+Lorsque l’un des deux partenaires a adopté l’enfant mineur de l’autre, les art. 270 à 327*c* CC[^23] sont applicables par analogie.
 
-###### Art. 28[^23] Adoption et procréation médicalement assistée
+###### Art. 28[^24] Adoption et procréation médicalement assistée
 
 Les personnes liées par un partenariat enregistré ne sont pas autorisées à adopter un enfant conjointement ni à recourir à la procréation médicalement assistée.
 
@@ -272,7 +229,7 @@ Un partenaire peut demander la dissolution du partenariat enregistré si, au mom
 
 ## Section 2 Effets
 
-###### Art. 30a[^24] Nom
+###### Art. 30a[^25] Nom
 
 Le partenaire qui a changé de nom lors de l’enregistrement du partenariat conserve ce nom après la dissolution; il peut toutefois déclarer en tout temps à l’officier de l’état civil vouloir reprendre son nom de célibataire.
 
@@ -302,9 +259,29 @@ Les prestations de sortie de la prévoyance professionnelle acquises pendant la 
 
 <sup>3</sup> En outre, un partenaire peut demander une contribution d’entretien équitable lorsqu’il tombe dans le dénuement en raison de la dissolution du partenariat enregistré et que le versement de la contribution peut être raisonnablement imposé à son ex‑partenaire, compte tenu des circonstances.
 
-<sup>4</sup> Au surplus, les art. 125, al. 2 et 3, et 126 à 134 CC[^25] sont applicables par analogie.[^26]
+<sup>4</sup> Au surplus, les art. 125, al. 2 et 3, et 126 à 134 CC[^26] sont applicables par analogie.[^27]
 
-###### Art. 35[^27]
+# Chapitre 4a Conversion du partenariat enregistré en mariage[^28]
+
+###### Art. 35[^29] Déclaration de conversion
+
+<sup>1</sup> Les partenaires peuvent en tout temps déclarer ensemble à tout officier de l’état civil vouloir convertir leur partenariat enregistré en mariage.
+
+<sup>2</sup> Ils doivent comparaître personnellement devant l’officier de l’état civil, établir leur identité et l’existence du partenariat enregistré au moyen de documents et signer la déclaration de conversion.
+
+<sup>3</sup> Sur demande, la déclaration de conversion est reçue dans la salle des mariages, en présence de deux témoins majeurs et capables de discernement.
+
+<sup>4</sup> Le Conseil fédéral édicte les dispositions d’exécution.
+
+###### Art. 35a[^30] Effets de la déclaration de conversion
+
+<sup>1</sup> Dès que la déclaration de conversion est effectuée, les partenaires sont considérés comme mariés.
+
+<sup>2</sup> Lorsqu’une disposition légale fait dépendre des effets juridiques de la durée du mariage, il est tenu compte de la durée du partenariat enregistré qui l’a précédé.
+
+<sup>3</sup> Le régime ordinaire de la participation aux acquêts est appliqué dès le moment de la conversion, à moins qu’une convention sur les biens ou un contrat de mariage n’en dispose autrement.
+
+<sup>4</sup> Une convention sur les biens ou un contrat de mariage reste valable même après la conversion.
 
 # Chapitre 5 Dispositions finales
 
@@ -314,9 +291,9 @@ La modification du droit en vigueur est réglée en annexe.
 
 ###### Art. 37 Coordination avec la modification d’autres actes législatifs
 
-…[^28]
+…[^31]
 
-###### Art. 37a[^29] Disposition transitoire relative à la modification du 30 septembre 2011
+###### Art. 37a[^32] Disposition transitoire relative à la modification du 30 septembre 2011
 
 Lorsque le partenariat a été enregistré avant l’entrée en vigueur de la modification du 30 septembre 2011 du code civil, les partenaires peuvent, dans le délai d’un an à compter de l’entrée en vigueur de la modification, déclarer à l’officier de l’état civil vouloir porter un nom commun; ils peuvent choisir entre le nom de célibataire de l’un ou de l’autre.
 
@@ -326,7 +303,7 @@ Lorsque le partenariat a été enregistré avant l’entrée en vigueur de la mo
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^30]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2007[^33]
 
 Annexe
 
@@ -334,16 +311,16 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^31]
+…[^34]
 
 [^1]: RS 101
 [^2]: FF 2003 1192
-[^3]: Abrogé par le ch. 8 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), avec effet au 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^4]: Introduit par le ch. II 2 de la LF du 12 juin 2009 (Empêcher les mariages en cas de séjour irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247 2261).
-[^5]: Nouvelle teneur selon le ch. I 4 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
-[^6]: Introduit par le ch. II 5 de l’annexe à la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
-[^7]: Introduit par le ch. II 5 de l’annexe à la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
-[^8]: Introduit par le ch. II 2 de la LF du 12 juin 2009 (Empêcher les mariages en cas de séjour irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247 2261).
+[^3]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
+[^4]: RO 2021 747
+[^5]: Abrogés par l’annexe ch. 1 de la LF du 18 déc. 2020 (Mariage pour tous), avec effet au 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
+[^6]: Abrogés par l’annexe ch. 1 de la LF du 18 déc. 2020 (Mariage pour tous), avec effet au 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
+[^7]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
+[^8]: Introduite par l’annexe ch. 1 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
 [^9]: Introduite par le ch. II 5 de l’annexe à la LF du 16 déc. 2005 sur les étrangers, en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
 [^10]: Introduite par le ch. I 4 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
 [^11]: Introduite par le ch. I 4 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
@@ -353,17 +330,20 @@ Annexe
 [^15]: Phrase introduite par le ch. 1 de l’annexe à la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
 [^16]: RS 210
 [^17]: Introduit par le ch. 1 de l’annexe à la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
-[^18]: RS210
+[^18]: RS 210
 [^19]: Nouvelle teneur de la phrase selon le ch. 1 de l’annexe à la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
-[^20]: RS 210
-[^21]: Introduit par par le ch. 1 de l’annexe à la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
-[^22]: RS 210
-[^23]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
-[^24]: Introduit par le ch. II 2 de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
-[^25]: RS 210
-[^26]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
-[^27]: Abrogé par le ch. II 4 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^28]: Les disp. de coordination peuvent être consultées au RO 2005 5685.
-[^29]: Introduit par le ch. II 2 de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
-[^30]: ACF du 9 déc. 2005
-[^31]: Les mod. peuvent être consultées au RO 2005 5685.
+[^20]: Abrogé par l’annexe ch. 1 de la LF du 18 déc. 2020 (Mariage pour tous), avec effet au 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
+[^21]: RS 210
+[^22]: Introduit par par le ch. 1 de l’annexe à la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^23]: RS 210
+[^24]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^25]: Introduit par le ch. II 2 de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+[^26]: RS 210
+[^27]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 17 juin 2016 (Droit de l’adoption), en vigueur depuis le 1er janv. 2018 (RO 2017 3699; FF 2015 835).
+[^28]: Introduit par l’annexe ch. 1 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
+[^29]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
+[^30]: Introduit par l’annexe ch. 1 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1er juil. 2022 (RO 2021 747; FF 2019 8127; 2020 1223).
+[^31]: Les disp. de coordination peuvent être consultées au RO 2005 5685.
+[^32]: Introduit par le ch. II 2 de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+[^33]: ACF du 9 déc. 2005
+[^34]: Les mod. peuvent être consultées au RO 2005 5685.
