@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.42"
 title: "Pensionskassenreglement"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214254/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18123"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 177.42
 
 Pensionskassenreglement (R PKTG)
-vom 12. Juni 2019 (Stand 1. Januar 2022)
+vom 12. Juni 2019 (Stand 1. Juli 2022)
 
 Erlassen von der Pensionskassenkommission der Pensionskasse Thurgau.
 
@@ -53,18 +53,18 @@ Versicherte Personen
 1 In der PKTG sind unter Vorbehalt von Abs. 2 nachfolgende Personen versichert,
 sofern sie unter das Versicherungsobligatorium des BVG fallen:
 1.
-die vom Kanton besoldeten Personen;
+die vom Kanton besoldeten Personen
 2.
-die Lehrpersonen an den thurgauischen Volksschulen;
+die Lehrpersonen an den thurgauischen Volksschulen
 3.
-Arbeitnehmerinnen und Arbeitnehmer von weiteren angeschlossenen Arbeitgebern (§ 1 Abs. 5).
+Arbeitnehmerinnen und Arbeitnehmer von weiteren angeschlossenen Arbeitgebern (§ 1 Abs. 5)
 2 Nicht in den Versichertenkreis aufgenommen werden Personen, die von der obligatorischen Versicherung gemäss Art. 1j der Verordnung über die berufliche Altersund Hinterlassenen- und Invalidenvorsorge (BVV 2) 1) ausgenommen sind und Personen, die das ordentliche Pensionierungsalter gemäss § 11 Abs. 1 überschritten haben.
 3 Freiwillig können sich in der PKTG versichern lassen:
 1.
 Personen mit einem Jahreslohn bei einem angeschlossenen Arbeitgeber ab der
-Höhe der minimalen AHV-Altersrente;
+Höhe der minimalen AHV-Altersrente
 2.
-Personen mit einem Gesamtlohn bei weiteren Arbeitgebern, der den Mindestlohn gemäss BVG übersteigt.
+Personen mit einem Gesamtlohn bei weiteren Arbeitgebern, der den Mindestlohn gemäss BVG übersteigt
 
 2.2. Versicherungsdauer
 § 3
@@ -224,13 +224,13 @@ kann die Altersvorsorge bis zum 70. Altersjahr weitergeführt werden.
 Beiträge
 1 Die PKTG kann folgende Beiträge erheben:
 1.
-Sparbeitrag;
+Sparbeitrag
 2.
-Risikobeitrag;
+Risikobeitrag
 3.
-Verwaltungskostenbeitrag;
+Verwaltungskostenbeitrag
 4.
-Sanierungsbeitrag.
+Sanierungsbeitrag
 2 Der Sanierungsbeitrag wird ausschliesslich zur Beseitigung einer Unterdeckung gemäss § 64 erhoben.
 
 6
@@ -247,14 +247,14 @@ Die Beitragspflicht für den Arbeitgeber und die versicherte Person beginnt mit 
 Eintritt in die PKTG.
 2 Die Beitragspflicht endet mit:
 1.
-dem Austritt aus der PKTG;
+dem Austritt aus der PKTG
 2.
-dem Beginn des Rentenaufschubes;
+dem Beginn des Rentenaufschubes
 3.
-dem Tod der versicherten Person;
+dem Tod der versicherten Person
 4.
 dem Ende des Monats, in dem die versicherte Person das 70. Altersjahr
-vollendet hat.
+vollendet hat
 3 Ab dem ordentlichen Pensionierungsalter kann die versicherte Person auf die
 Beitragspflicht verzichten. Der Verzicht ist endgültig.
 4 Die Beiträge der versicherten Person werden durch den Arbeitgeber vom Lohn
@@ -276,21 +276,21 @@ Spargutschriften und Sparguthaben
 Sparguthaben ersichtlich ist.
 2 Das Sparguthaben berechnet sich aus:
 1.
-den Spargutschriften;
+den Spargutschriften
 2.
-den eingebrachten Freizügigkeitsleistungen;
+den eingebrachten Freizügigkeitsleistungen
 3.
-Einkäufen der versicherten Person;
+Einkäufen der versicherten Person
 4.
-Einlagen des Arbeitgebers oder der PKTG;
+Einlagen des Arbeitgebers oder der PKTG
 5.
-den Bezügen oder Rückzahlungen von Vorbezügen im Rahmen der Wohneigentumsförderung;
+den Bezügen oder Rückzahlungen von Vorbezügen im Rahmen der Wohneigentumsförderung
 6.
-den zu leistenden oder erhaltenen Ausgleichszahlungen infolge Ehescheidung;
+den zu leistenden oder erhaltenen Ausgleichszahlungen infolge Ehescheidung
 7.
-der Reduktion infolge Teilpensionierung, Überbrückungsrente oder Kapitalabfindung;
+der Reduktion infolge Teilpensionierung, Überbrückungsrente oder Kapitalabfindung
 8.
-den Zinsen.
+den Zinsen
 
 7
 
@@ -320,13 +320,13 @@ Freizügigkeitskonten und/oder -policen) in die PKTG einbringen.
 vorhandenen und dem maximal möglichen Sparguthaben, berechnet auf der Basis
 des aktuell versicherten Jahreslohns für die Altersvorsorge. *
 4 Die maximale Einkaufssumme wird durch folgende Bezüge der versicherten Person reduziert:
-1. * das Sparguthaben, das ihr infolge Pensionierung oder Teilpensionierung verrentet oder ausbezahlt wurde;
+1. * das Sparguthaben, das ihr infolge Pensionierung oder Teilpensionierung verrentet oder ausbezahlt wurde
 2. * ein allfälliges Guthaben der Säule 3a, soweit es die Grenze von Art. 60a
-Abs. 2 der Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) übersteigt;
-3. * allfällige noch nicht eingebrachte Austrittsleistungen aus früheren Vorsorgeverhältnissen.
+Abs. 2 der Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) übersteigt
+3. * allfällige noch nicht eingebrachte Austrittsleistungen aus früheren Vorsorgeverhältnissen
 5 Nicht als Einkauf gemäss Abs. 2 gelten:
 1.
-Rückzahlungen allfälliger Vorbezüge für die Wohneigentumsförderung;
+Rückzahlungen allfälliger Vorbezüge für die Wohneigentumsförderung
 1)
 
 8
@@ -339,9 +339,9 @@ R PKTG
 
 2.
 
-Rückzahlungen allfällig übertragener Austrittsleistungen infolge einer Scheidung;
+Rückzahlungen allfällig übertragener Austrittsleistungen infolge einer Scheidung
 3.
-eingebrachte Guthaben infolge einer Scheidung.
+eingebrachte Guthaben infolge einer Scheidung
 6 Ein Einkauf ist nur möglich, sofern allfällige Vorbezüge für die Wohneigentumsförderung bereits zurückbezahlt sind. *
 7 … *
 8 Mit einem Einkauf finanzierte Leistungen dürfen während drei Jahren nach dem
@@ -472,12 +472,13 @@ erfolgen. Die ersten beiden Pensionierungsschritte setzen eine Reduktion von je
 mindestens 20 % des Sparguthabens beim Beginn des Rentenaufschubes voraus.
 § 23
 Kapitalauszahlung
-1 Die versicherte Person kann bei der Pensionierung an Stelle der Altersrente maximal die Hälfte des Sparguthabens in Kapitalform beziehen. Die Beschränkungen von
-§ 16 Abs. 8 und § 26 Abs. 2 gelten dabei sinngemäss.
-2 Eine entsprechende schriftliche Erklärung muss mindestens sechs Monate vor der
+1 Die versicherte Person kann bei der Pensionierung an Stelle der Altersrente das
+Sparguthaben in Kapitalform beziehen. Die Beschränkungen von § 16 Abs. 8 und
+§ 26 Abs. 2 gelten dabei sinngemäss. *
+2 Eine entsprechende schriftliche Erklärung muss mindestens drei Monate vor der
 Pensionierung oder einem Rentenaufschub abgegeben werden und ist ab diesem
 Zeitpunkt unwiderruflich. Wenn die Kapitalauszahlung das Doppelte der maximalen
-AHV-Rente nicht überschreitet, muss die Erklärung spätestens vor Rentenbeginn abgegeben werden.
+AHV-Rente nicht überschreitet, muss die Erklärung spätestens vor Rentenbeginn abgegeben werden. *
 3 Erfolgt die vorzeitige Pensionierung aufgrund einer Kündigung durch den Arbeitgeber und ist keine schriftliche Erklärung vorhanden, so wird die Kapitalabfindung
 trotzdem gewährt, wenn innerhalb der Kündigungsfrist eine solche Erklärung abgegeben wird.
 4 Bei verheirateten, in eingetragener Partnerschaft oder bei der PKTG angemeldeter
@@ -519,9 +520,7 @@ AHV-Altersrente nicht übersteigen.
 Finanzierung der Überbrückungsrente
 1 Wird eine Überbrückungsrente bezogen, so reduziert sich das bei der vorzeitigen
 Pensionierung vorhandene Sparguthaben um den Kapitalwert der Überbrückungsrente.
-2 Die Kürzung des Sparguthabens darf maximal dazu führen, dass die Altersrente
-nach einer allfälligen Kapitalauszahlung gemäss § 23 halbiert wird. Übersteigt die
-Kürzung diesen Wert, reduziert sich die zulässige Höhe der Überbrückungsrente entsprechend.
+2 … *
 
 12
 
@@ -553,8 +552,8 @@ Anspruch auf Zusatzrente
 1 Versicherte, die am 31. Dezember 2019 Mitglied der PKTG sind, haben Anspruch
 auf die Zusatzrente.
 2 Eine Zusatzrente wird ab dem Monatsersten nach Vollendung des 63. Altersjahres
-ausgerichtet, wenn die versicherte Person eine Altersrente bezieht, die entsprechenden Voraussetzungen erfüllt und Antrag auf Bezug einer Zusatzrente gestellt hat.
-Die Zusatzrente wird bis zum Erreichen des ordentlichen AHV-Rentenalters ausbezahlt, sofern keine Renten der IV ausgerichtet werden.
+ausgerichtet, die entsprechenden Voraussetzungen erfüllt sind und Antrag auf Bezug
+einer Zusatzrente gestellt wurde. Die Zusatzrente wird bis zum Erreichen des ordentlichen AHV-Rentenalters ausbezahlt, sofern keine Renten der IV ausgerichtet werden. *
 § 30
 Höhe der Zusatzrente
 1 Die Höhe der ungekürzten Zusatzrente richtet sich nach den entsprechenden Berechnungstabellen.
@@ -572,7 +571,7 @@ die Berechnung aufgrund der drei Jahre nach dem Eintritt.
 3 Hat das Versicherungsverhältnis weniger als zehn Jahre gedauert, wird die Zusatzrente für jeden vollen fehlenden Monat um 1/120 gekürzt.
 4 Bei Teilpensionierten entspricht die Zusatzrente anteilsmässig der Reduktion des
 Jahreslohnes.
-5 Die Zusatzrente wird gekürzt, soweit die Altersleistungen zusammen mit dem weiterhin erzielten Jahreslohn und dem Renteneinkommen grösser ist als 90 % des Ver gleichslohns. Der Vergleichslohn entspricht dem letzten Jahreslohn bei einem Vollpensum.
+5 Die Zusatzrente wird gekürzt, soweit die Altersleistungen zusammen mit dem weiterhin erzielten Jahreslohn und dem Renteneinkommen grösser ist als 90 % des Vergleichslohns. Der Vergleichslohn entspricht dem letzten Jahreslohn bei einem Vollpensum.
 2
 
 5.5. Invalidenrente
@@ -623,7 +622,7 @@ Höhe der Invaliden-Kinderrente
 § 35
 Anspruch auf Ehegattenrente
 1 Stirbt eine versicherte Person oder eine Person mit einer Alters- oder Invalidenrente, so hat ihr überlebender Ehegatte Anspruch auf eine Ehegattenrente, sofern er im
-Zeitpunkt des Todes:
+Zeitpunkt des Todes
 1.
 für den Unterhalt mindestens eines Kindes aufkommen muss oder
 2.
@@ -663,13 +662,11 @@ beträgt die Höhe der Ehegattenrente 70 % der laufenden Altersrente.
 Anspruch auf Lebenspartnerrente
 1 Der Lebenspartner ist dem Ehegatten gleichgestellt, wenn die folgenden Voraussetzungen kumulativ erfüllt sind:
 1.
-Beide Lebenspartner sind unverheiratet;
+Beide Lebenspartner sind unverheiratet
 2.
 die beiden Lebenspartner sind nicht im Sinne von Art. 95 ZGB1) miteinander
-verwandt;
-3.
-die versicherte Person hat vor dem letzten Pensionierungsschritt einen von
-beiden Partnern unterzeichneten Antrag eingereicht, der von der Pensionskassenverwaltung schriftlich bestätigt worden ist.
+verwandt
+
 1)
 
 16
@@ -680,13 +677,19 @@ R PKTG
 
 177.42
 
-Stirbt eine unverheiratete versicherte Person oder eine Person mit Alters- oder Invalidenrente, so hat der überlebende Lebenspartner oder die überlebende Lebenspartnerin Anspruch auf eine Lebenspartnerrente, sofern im Zeitpunkt des Todes, zusätzlich zu den unter Abs. 1 genannten Voraussetzungen, mindestens eine der folgenden Bedingungen erfüllt ist:
+3. *
+
+die Anmeldung hat zu Lebzeiten der beiden Lebenspartner und vor dem letzten Pensionierungsschritt zu erfolgen. Die Lebenspartnerschaft kann auch
+rückwirkend von verheirateten Personen angemeldet werden, damit die Jahre
+in Lebenspartnerschaft angerechnet werden. Es kann nur ein Lebenspartner
+angemeldet werden. Die Anmeldung hat mit dem von beiden Lebenspartnern
+unterschriebenen Formular der Pensionskasse zu erfolgen. Die Pensionskassenverwaltung bestätigt den Eingang der Unterlagen. Sie überprüft im Leistungfall, ob die Anspruchsvoraussetzungen gemäss den eingereichten Unterlagen gegeben sind. Der Versicherte, Alters- oder Invalidenrentner hat eine allfällige Auflösung der Lebenspartnerschaft der Pensionskassenverwaltung umgehend schriftlich zu melden.
+2 Stirbt eine unverheiratete versicherte Person oder eine Person mit Alters- oder Invalidenrente, so hat der überlebende Lebenspartner oder die überlebende Lebenspartnerin Anspruch auf eine Lebenspartnerrente, sofern im Zeitpunkt des Todes, zusätzlich zu den unter Abs. 1 genannten Voraussetzungen, mindestens eine der folgenden Bedingungen erfüllt ist:
 1.
 Der Lebenspartner oder die Lebenspartnerin muss älter als 45 Jahre sein und
-im Zeitpunkt des Todes seit mindestens 5 Jahren denselben amtlichen Wohnsitz wie die verstorbene Person haben;
+im Zeitpunkt des Todes seit mindestens 5 Jahren denselben amtlichen Wohnsitz wie die verstorbene Person haben
 2.
 der Lebenspartner oder die Lebenspartnerin kommt für den Unterhalt mindestens eines gemeinsamen Kindes auf.
-2
 
 5.9. Rente für geschiedene Ehegatten / aufgelöste eingetragene
 Partnerschaft
@@ -699,9 +702,6 @@ oder Art. 126 Abs. 1 ZGB beziehungsweise Art. 34 Abs. 2 und Abs. 3 des Bundesges
 den sie zusammen mit den Hinterlassenenleistungen der AHV den Anspruch aus
 dem Scheidungsurteil übersteigt. Hinterlassenenrenten der AHV werden dabei nur
 so weit angerechnet, als sie höher sind als ein eigener Anspruch auf eine Invaliden rente der IV oder eine Altersrente der AHV.
-3 Die Rente für den geschiedenen Ehegatten erlischt, wenn er eine neue Ehe eingeht
-oder stirbt. Der Anspruch besteht längstens, solange die im Scheidungsurteil zugesprochene Rente geschuldet gewesen wäre.
-
 1)
 
 SR 211.231
@@ -711,6 +711,10 @@ SR 211.231
 177.42
 
 R PKTG
+
+Die Rente für den geschiedenen Ehegatten erlischt, wenn er eine neue Ehe eingeht
+oder stirbt. Der Anspruch besteht längstens, solange die im Scheidungsurteil zugesprochene Rente geschuldet gewesen wäre.
+3
 
 5.10. Waisenrente
 § 39
@@ -736,33 +740,32 @@ wird den Anspruchsberechtigten ein Todesfallkapital ausbezahlt. Anspruch auf ein
 Todesfallkapital haben die Hinterlassenen unabhängig vom Erbrecht nach folgender,
 nicht veränderbaren, Rangordnung:
 1.
-der überlebende Ehegatte;
+der überlebende Ehegatte
 2.
-die Person, die gemäss § 37 als Lebenspartnerin oder Lebenspartner angemeldet wurde und mit der verstorbenen Person vor seinem Tod seit mindestens 5
-Jahren denselben amtlichen Wohnsitz hatte;
+die Person, die gemäss § 37 als Lebenspartnerin oder Lebenspartner angemeldet wurde und mit der verstorbenen Person vor seinem Tod seit mindestens
+5 Jahren denselben amtlichen Wohnsitz hatte
 3.
 die natürlichen Personen, die von der verstorbenen Person in erheblichem
-Masse unterstützt wurden;
+Masse unterstützt wurden
 4.
-die Kinder der verstorbenen Person, die die Voraussetzungen für eine Waisenrente nicht erfüllen;
+die Kinder der verstorbenen Person, die die Voraussetzungen für eine Waisenrente nicht erfüllen
 5.
-die Eltern der verstorbenen Person;
-6.
-die Geschwister der verstorbenen Person.
+die Eltern der verstorbenen Person
 
 18
 
-177.42
-
 R PKTG
 
+6.
+
+177.42
+
+die Geschwister der verstorbenen Person
+
 § 42
-
 Höhe des Todesfallkapitals
-
-Das Todesfallkapital entspricht 100 % des im Zeitpunkt des Todes vorhandenen
+1 Das Todesfallkapital entspricht 100 % des im Zeitpunkt des Todes vorhandenen
 Sparguthabens, vermindert um den Barwert allfälliger ungekürzter Hinterlassenenleistungen.
-1
 
 5.12. Leistungen aus dem Hilfsfonds
 § 43
@@ -785,26 +788,27 @@ aktiven Teil ihrer Austrittsleistung. Wird sie wieder erwerbsfähig, ohne dass s
 ein Arbeitsverhältnis mit einem angeschlossenen Arbeitgeber tritt, so hat sie auch
 für den nach der Auflösung ihres Arbeitsverhältnisses weitergeführten Teil ihres
 Vorsorgeschutzes einen Anspruch auf Austrittsleistung.
-§ 46
-Höhe der Austrittsleistung
-1 Die Austrittsleistung wird gemäss Art. 15 FZG berechnet. Sie entspricht dem am
-Austrittstag vorhandenen Sparguthaben. Nach dem Austritt bis zur Überweisung der
-Austrittsleistung wird diese mit dem Mindestzins gemäss BVG verzinst. Hat die
-PKTG die notwendigen Angaben für die Überweisung der Austrittsleistung, schuldet sie ab dem 30. Tag nach Erhalt der notwendigen Angaben Verzugszins (Art. 2
-Abs. 4 FZG).
 
 19
 
 177.42
+§ 46
 
 R PKTG
 
-Für die Zeit während der Weiterversicherung gemäss § 6a entsteht kein Anspruch
+Höhe der Austrittsleistung
+
+Die Austrittsleistung wird gemäss Art. 15 FZG berechnet. Sie entspricht dem am
+Austrittstag vorhandenen Sparguthaben. Nach dem Austritt bis zur Überweisung der
+Austrittsleistung wird diese mit dem Mindestzins gemäss BVG verzinst. Hat die
+PKTG die notwendigen Angaben für die Überweisung der Austrittsleistung, schuldet sie ab dem 30. Tag nach Erhalt der notwendigen Angaben Verzugszins (Art. 2
+Abs. 4 FZG).
+1bis Für die Zeit während der Weiterversicherung gemäss § 6a entsteht kein Anspruch
 auf einen Zuschlag gemäss Art. 17 Abs. 1 FZG. *
 2 Muss die PKTG Hinterlassenen- oder Invalidenleistungen erbringen, nachdem sie
 die Austrittsleistung überwiesen hat, so ist ihr die Austrittsleistung zurückzuerstatten. Unterbleibt die Rückerstattung, so kürzt die PKTG ihre Leistungen nach ihren
 versicherungstechnischen Grundlagen.
-1bis
+1
 
 § 47
 Verwendung der Austrittsleistung
@@ -814,13 +818,13 @@ versicherte Person nicht in eine neue Vorsorgeeinrichtung in der Schweiz oder
 Liechtenstein ein, ist die Austrittsleistung auf ein Freizügigkeitskonto zu überweisen
 oder zur Bestellung einer Freizügigkeitspolice bei einer Freizügigkeitseinrichtung in
 der Schweiz zu verwenden.
-2 Auf schriftliches Verlangen der austretenden versicherten Person wird die Austrittsleistung bar ausbezahlt, wenn:
+2 Auf schriftliches Verlangen der austretenden versicherten Person wird die Austrittsleistung bar ausbezahlt, wenn
 1.
 sie die Schweiz endgültig verlässt und dabei nicht in Liechtenstein Wohnsitz
-nimmt;
+nimmt,
 2.
 sie eine selbstständige Erwerbstätigkeit aufnimmt und der obligatorischen
-beruflichen Vorsorge nicht mehr unterstellt ist;
+beruflichen Vorsorge nicht mehr unterstellt ist oder
 3.
 die Austrittsleistung weniger als dem Sparbeitrag pro Jahr der versicherten
 Person entspricht.
@@ -832,18 +836,20 @@ wird nach Abs. 1 an eine Freizügigkeitseinrichtung nach Wahl der versicherten P
 4 Die versicherte Person hat die Unterlagen beizubringen, welche den von ihr geltend
 gemachten Barauszahlungsgrund belegen. Die Pensionskassenverwaltung prüft die
 Anspruchsberechtigung und kann von der versicherten Person gegebenenfalls weitere Beweise verlangen.
-5 Bei einer verheirateten Person, in eingetragener Partnerschaft oder bei der PKTG
-angemeldeter Lebensgemeinschaft lebende versicherte Person ist die Barauszahlung
-nur zulässig, wenn der Ehegatte oder die Ehegattin beziehungsweise der Partner
-oder die Partnerin schriftlich ihre Zustimmung zur Barauszahlung gegeben hat. Die
-Unterschrift ist auf Kosten der versicherten Person amtlich beglaubigen zu lassen.
-6 Die unverheiratet versicherte Person hat den Zivilstand auf ihre Kosten amtlich beglaubigen zu lassen.
 
 20
 
 R PKTG
 
 177.42
+
+Bei einer verheirateten Person, in eingetragener Partnerschaft oder bei der PKTG
+angemeldeter Lebensgemeinschaft lebende versicherte Person ist die Barauszahlung
+nur zulässig, wenn der Ehegatte oder die Ehegattin beziehungsweise der Partner
+oder die Partnerin schriftlich ihre Zustimmung zur Barauszahlung gegeben hat. Die
+Unterschrift ist auf Kosten der versicherten Person amtlich beglaubigen zu lassen.
+6 Die unverheiratet versicherte Person hat den Zivilstand auf ihre Kosten amtlich beglaubigen zu lassen.
+5
 
 7. Ehescheidung und Finanzierung von Wohneigentum
 § 48
@@ -862,11 +868,6 @@ werden kann, so wird der Rentenanteil, der dem berechtigten Ehegatten zugesproch
 § 49
 Scheidungsrente
 1 Die Rente aus Vorsorgeausgleich wird nach Massgabe des Scheidungsurteils berechnet.
-2 Der berechtigte Ehegatte kann anstelle der Rentenübertragung eine Überweisung in
-eine Vorsorge oder Freizügigkeitseinrichtung in Kapitalform beantragen. Der Antrag
-ist der Pensionskassenverwaltung spätestens 20 Tage nach Rechtskraft des Scheidungsurteils schriftlich anzumelden. Für die Umrechnung sind die gültigen versicherungstechnischen Grundlagen der PKTG massgebend. Mit der Überweisung
-des Kapitals sind sämtliche Ansprüche des berechtigten Ehegatten gegenüber der
-PKTG abgegolten.
 
 1)
 
@@ -875,13 +876,19 @@ SR 831.425
 21
 
 177.42
-§ 50
 
 R PKTG
 
-Vorbezug oder Verpfändung zur Finanzierung von Wohneigentum
+Der berechtigte Ehegatte kann anstelle der Rentenübertragung eine Überweisung in
+eine Vorsorge oder Freizügigkeitseinrichtung in Kapitalform beantragen. Der Antrag
+ist der Pensionskassenverwaltung spätestens 20 Tage nach Rechtskraft des Scheidungsurteils schriftlich anzumelden. Für die Umrechnung sind die gültigen versicherungstechnischen Grundlagen der PKTG massgebend. Mit der Überweisung
+des Kapitals sind sämtliche Ansprüche des berechtigten Ehegatten gegenüber der
+PKTG abgegolten.
+2
 
-Eine versicherte Person kann bis zum 62. Altersjahr alle fünf Jahre einen Betrag
+§ 50
+Vorbezug oder Verpfändung zur Finanzierung von Wohneigentum
+1 Eine versicherte Person kann bis zum 62. Altersjahr alle fünf Jahre einen Betrag
 zur Finanzierung für Wohneigentum zum eigenen Bedarf (Erwerb und Erstellung
 von Wohneigentum, Beteiligungen an Wohneigentum oder Rückzahlung von Hypothekardarlehen) zur Auszahlung geltend machen oder verpfänden.
 2 Im Einzelnen richten sich der Vorbezug und die Verpfändung nach den Bestimmungen von Art. 30a ff. BVG und von Art. 1 ff. der Verordnung über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge (WEFV)1).
@@ -892,7 +899,6 @@ gleichen Verhältnis wie bei der Belastung dem Altersguthaben gemäss BVG zugeor
 3bis Die Rückzahlung eines Vorbezugs für Wohneigentumsförderung ist bis zum Eintritt eines Vorsorgefalles, längstens jedoch bis zum Erreichen des ordentlichen Pensionierungsalters zulässig. *
 4 Alle Gebühren und Spesen gehen zu Lasten des Vorbezügers. Insbesondere ist mit
 der Gesuchstellung eine Bearbeitungspauschale in der von der Pensionskassenkommission festgelegten Höhe zu entrichten.
-1
 
 8. Gemeinsame Bestimmungen
 8.1. Koordination der Leistungen, Vorleistungen
@@ -902,17 +908,6 @@ Koordination der Leistungen
 anderen anrechenbaren Einkünften gemäss Abs. 2 90 % des letzten der Versicherung
 zugrunde liegenden Jahreslohns zuzüglich zwischenzeitlicher Rentenanpassung
 übersteigen.
-2 Als anrechenbare Einkünfte im Sinne von Abs. 1 gelten:
-1.
-Renten der AHV/IV (und/oder in- und ausländischer Sozialversicherungen),
-mit Ausnahme von Hilflosenentschädigungen, Abfindungen und ähnlichen
-Leistungen;
-2.
-Renten der obligatorischen Unfallversicherung;
-3.
-Renten der Militärversicherung;
-4.
-Leistungen einer Versicherung, an welche der Arbeitgeber oder an seiner Stelle die PKTG mindestens 50 % der Prämien bezahlt hat;
 1)
 
 22
@@ -923,20 +918,32 @@ R PKTG
 
 177.42
 
+Als anrechenbare Einkünfte im Sinne von Abs. 1 gelten:
+1.
+Renten der AHV/IV (und/oder in- und ausländischer Sozialversicherungen),
+mit Ausnahme von Hilflosenentschädigungen, Abfindungen und ähnlichen
+Leistungen
+2.
+Renten der obligatorischen Unfallversicherung
+3.
+Renten der Militärversicherung
+4.
+Leistungen einer Versicherung, an welche der Arbeitgeber oder an seiner Stelle die PKTG mindestens 50 % der Prämien bezahlt hat
 5.
+Leistungen anderer Vorsorgeeinrichtungen und Freizügigkeitseinrichtungen
 6.
+Leistungen eines haftpflichtigen Dritten
 7.
+allfällig tatsächlich erzieltes oder erzielbares Bruttoerwerbseinkommen
 8.
-
-Leistungen anderer Vorsorgeeinrichtungen und Freizügigkeitseinrichtungen;
-Leistungen eines haftpflichtigen Dritten;
-allfällig tatsächlich erzieltes oder erzielbares Bruttoerwerbseinkommen;
 allfällige Leistungen der Arbeitslosenversicherung einer Invalidenrentnerin
-oder eines Invalidenrentners.
+oder eines Invalidenrentners
 3 Beträgt der IV-Grad der Eidgenössischen Invalidenversicherung zwischen 70 %
 und 100 % und besteht eine Überversicherung aufgrund des rechnerisch erzielbaren
 Bruttoerwerbseinkommens, kann die Pensionskassenverwaltung eine vertrauensärztliche Untersuchung zur Festlegung der Resterwerbsfähigkeit veranlassen, sofern die
 IV kein Valideneinkommen definiert hat. Aufgrund dieses Berichtes legt sie das zumutbare Bruttoerwerbseinkommen für die Rentenberechnung fest.
+2
+
 § 52
 Rentenkürzungen
 1 Leistet die Unfall- oder Militärversicherung eine lebenslängliche Invalidenrente, so
@@ -954,23 +961,22 @@ IV widersetzt oder ihre Mitwirkungspflichten sonst wie nicht nachkommt. Die gese
 wenn die AHV/IV eine Leistung kürzt, entzieht oder verweigert.
 7 Leistungskürzungen der Unfall- oder Militärversicherung gleicht die PKTG nicht
 aus.
-8 Die PKTG kann Rechtsmittel gegen Verfügungen der IV und anderer Sozialversicherungsträger, die ihre Leistungspflicht berühren, erheben.
 
 23
 
 177.42
-§ 53
 
 R PKTG
 
-Subrogation
+Die PKTG kann Rechtsmittel gegen Verfügungen der IV und anderer Sozialversicherungsträger, die ihre Leistungspflicht berühren, erheben.
+8
 
-Gegenüber einem Dritten, der für den Vorsorgefall haftet, tritt die PKTG im Zeitpunkt des Ereignisses bis auf die Höhe der gesetzlichen Leistungen in die Ansprüche
+§ 53
+Subrogation
+1 Gegenüber einem Dritten, der für den Vorsorgefall haftet, tritt die PKTG im Zeitpunkt des Ereignisses bis auf die Höhe der gesetzlichen Leistungen in die Ansprüche
 der versicherten Person beziehungsweise des Anspruchsberechtigten ein. Die PKTG
 kann von der versicherten Person beziehungsweise den Anspruchsberechtigten verlangen, dass sie ihre Forderungen gegen haftpflichtige Dritte bis zur Höhe ihrer
 Leistungspflicht abtreten. Erfolgt die verlangte Abtretung nicht, ist die PKTG berechtigt, ihre Leistungen aufzuschieben oder zu kürzen.
-1
-
 § 54
 Sicherung der Leistungen, Vorleistung
 1 Der Leistungsanspruch kann vor Fälligkeit weder verpfändet noch abgetreten werden. Vorbehalten bleiben § 48 und § 49.
@@ -990,8 +996,6 @@ Auszahlungsbestimmungen
 Person bezeichnetes Bank- oder Postkonto in der Schweiz oder im Ausland (EUund EFTA-Staaten) überwiesen. Die Überweisung erfolgt in Schweizer Franken.
 2 Der Rentenbetrag des Monats, in dem die Rentenberechtigung erlischt, wird voll
 ausbezahlt.
-3 Die PKTG kann bei Geringfügigkeit anstelle einer Rente eine Kapitalabfindung gemäss Art. 37 Abs. 3 BVG ausrichten. Damit sind alle reglementarischen Ansprüche
-abgegolten.
 
 24
 
@@ -999,11 +1003,13 @@ R PKTG
 
 177.42
 
-Kapitalauszahlungen werden am Ende des Folgemonats nach ihrer Fälligkeit ausbezahlt. Kapitalleistungen im Todesfall werden frühestens dann bezahlt, wenn die
+Die PKTG kann bei Geringfügigkeit anstelle einer Rente eine Kapitalabfindung gemäss Art. 37 Abs. 3 BVG ausrichten. Damit sind alle reglementarischen Ansprüche
+abgegolten.
+4 Kapitalauszahlungen werden am Ende des Folgemonats nach ihrer Fälligkeit ausbezahlt. Kapitalleistungen im Todesfall werden frühestens dann bezahlt, wenn die
 Anspruchsberechtigten überprüft und genannt werden können.
 5 Schuldet die PKTG einen Verzugszins, entspricht dieser dem Mindestzins gemäss
 BVG.
-4
+3
 
 8.3. Anpassung der laufenden Renten
 § 56
@@ -1027,22 +1033,23 @@ berufliche Vorsorge, unter Berücksichtigung der spezifischen Struktur der Pensi
 Sicherheit der Pensionskasse, um die übernommenen Verpflichtungen gegenüber
 den Versicherten und den Rentenbezügern erfüllen zu können. Die Rückstellungspolitik wird in einem separaten Reglement festgelegt.
 2 Die PKTG strebt eine angemessene Wertschwankungsreserve an.
-§ 59
-Arbeitgeberbeitragsreserven
-1 Der Arbeitgeber kann Einlagen in ein gesondertes Konto «Arbeitgeberbeitragsreserve ohne Verwendungsverzicht» vornehmen. Die Einlagen werden nicht verzinst.
 
 25
 
 177.42
+§ 59
 
 R PKTG
 
-Der Arbeitgeber kann im Fall einer Unterdeckung Einlagen in ein gesondertes
+Arbeitgeberbeitragsreserven
+
+Der Arbeitgeber kann Einlagen in ein gesondertes Konto «Arbeitgeberbeitragsreserve ohne Verwendungsverzicht» vornehmen. Die Einlagen werden nicht verzinst.
+2 Der Arbeitgeber kann im Fall einer Unterdeckung Einlagen in ein gesondertes
 Konto «Arbeitgeberbeitragsreserve mit Verwendungsverzicht» vornehmen und auch
 Mittel der ordentlichen Arbeitgeberbeitragsreserve auf dieses Konto übertragen. Der
 Arbeitgeber und die PKTG treffen eine entsprechende schriftliche Vereinbarung.
 Die Einlagen werden nicht verzinst. Die Arbeitgeberbeitragsreserve mit Verwendungsverzicht bleibt mindestens solange bestehen, wie die Unterdeckung vorliegt.
-2
+1
 
 10. Teilliquidation
 § 60
@@ -1068,37 +1075,34 @@ Grundsätze
 dem Grad der Unterdeckung angemessen sein.
 2 Die Sanierungslast wird zu 56 % von den Arbeitgebern getragen. Als Sanierungslast gelten:
 1.
-die Sanierungsbeiträge der Arbeitgeber;
-2.
-die Sanierungsbeiträge und die Minderverzinsung der Sparguthaben unter dem
-realen Zinsziel von 2 % der versicherten Personen.
-3 Für weiterversicherte Personen nach § 6a hat der Arbeitgeber keine Sanierungsbeiträge zu entrichten. *
+die Sanierungsbeiträge der Arbeitgeber
 
 26
 
-177.42
-
 R PKTG
 
+177.42
+
+2.
+
+die Sanierungsbeiträge und die Minderverzinsung der Sparguthaben unter dem
+realen Zinsziel von 2 % der versicherten Personen
+3 Für weiterversicherte Personen nach § 6a hat der Arbeitgeber keine Sanierungsbeiträge zu entrichten. *
 § 64
-
 Massnahmen
-
-Führen Massnahmen zur Behebung der Unterdeckung nicht zum Ziel, kann die
+1 Führen Massnahmen zur Behebung der Unterdeckung nicht zum Ziel, kann die
 Pensionskassenkommission folgende weitere Massnahmen beschliessen:
 1.
-Minder- oder Nullverzinsung gegenüber dem realen Zinsziel von 2 % im Anrechnungsprinzip;
+Minder- oder Nullverzinsung gegenüber dem realen Zinsziel von 2 % im Anrechnungsprinzip
 2.
-Sanierungsbeiträge;
+Sanierungsbeiträge
 3.
-Einmaleinlagen der Arbeitgeber;
+Einmaleinlagen der Arbeitgeber
 4.
-Aufhebung freiwilliger Rentenerhöhungen;
+Aufhebung freiwilliger Rentenerhöhungen
 5.
-Einschränkungen von Vorbezügen für Wohneigentum zur Amortisation bestehender Hypotheken.
+Einschränkungen von Vorbezügen für Wohneigentum zur Amortisation bestehender Hypotheken
 2 Die Arbeitgeber können auf Arbeitgeberbeitragsreserven einen Verwendungsverzicht erklären.
-1
-
 § 65
 Sanierungs- und Beteiligungsmechanismus
 1 Die Pensionskassenkommission entscheidet über die Höhe der Verzinsung der
@@ -1112,15 +1116,21 @@ Gruppen gebildet, die bei einer Beteiligung unterschiedlich berücksichtigt werd
 können.
 2 Kriterien für eine unterschiedliche Berücksichtigung sind:
 1.
-der Beginn des Rentenbezugs:
+der Beginn des Rentenbezugs
 2.
-die Verzinsung der Sparguthaben;
+die Verzinsung der Sparguthaben
 3.
-der Umwandlungssatz;
+der Umwandlungssatz
 4.
-erhaltene Leistungen aus Übergangsbestimmungen;
+erhaltene Leistungen aus Übergangsbestimmungen
 5.
-allfällige Arbeitnehmer-Sanierungsbeiträge.
+allfällige Arbeitnehmer-Sanierungsbeiträge
+
+27
+
+177.42
+
+R PKTG
 
 12. Organisation und Verwaltung
 § 67
@@ -1130,40 +1140,32 @@ Delegiertenversammlung
 1.
 13 durch personalthurgau aus den Arbeitnehmerinnen und Arbeitnehmern des
 Kantons oder der angeschlossenen Arbeitgeber (§ 2 Abs. 1 Ziff. 1 und Ziff. 3),
-wobei die einzelnen Gruppierungen angemessen zu berücksichtigen sind;
-
-27
-
-177.42
-
-R PKTG
-
+wobei die einzelnen Gruppierungen angemessen zu berücksichtigen sind
 2.
+1 durch personalthurgau aus den Personen mit Alters- oder Invalidenrente
 3.
-
-1 durch personalthurgau aus den Personen mit Alters- oder Invalidenrente;
 1 durch den Verband der Kantonspolizei Thurgau aus den Mitarbeitenden der
-Kantonspolizei;
+Kantonspolizei
 4.
 9 durch die Berufsorganisation Bildung Thurgau aus den Lehrpersonen an den
-thurgauischen Volksschulen (§ 2 Abs. 1 Ziff. 3), wobei die Stufen und Fachschaften angemessen zu berücksichtigen sind;
+thurgauischen Volksschulen (§ 2 Abs. 1 Ziff. 3), wobei die Stufen und Fachschaften angemessen zu berücksichtigen sind
 5.
-1 durch die Berufsorganisation Bildung Thurgau aus den Personen mit Altersoder Invalidenrente.
+1 durch die Berufsorganisation Bildung Thurgau aus den Personen mit Altersoder Invalidenrente
 3 Bestimmung der Arbeitgebervertreter:
 1.
-9 durch den Regierungsrat;
+9 durch den Regierungsrat
 2.
-5 durch die Spital Thurgau AG;
+5 durch die Spital Thurgau AG
 3.
-1 durch die Stiftung Mansio oder die PHTG;
+1 durch die Stiftung Mansio oder die PHTG
 4.
-10 durch den Verband Thurgauer Schulgemeinden (VTGS).
+10 durch den Verband Thurgauer Schulgemeinden (VTGS)
 4 Die Amtsdauer beträgt vier Jahre.
 5 Aufgaben der Delegierten:
 1.
-Stellungnahme zu strategischen Vorhaben der Pensionskasse;
+Stellungnahme zu strategischen Vorhaben der Pensionskasse
 2.
-Kenntnisnahme des Geschäftsberichts, des Berichts des versicherungstechnischen Experten und des Berichts der Kontrollstelle.
+Kenntnisnahme des Geschäftsberichts, des Berichts des versicherungstechnischen Experten und des Berichts der Kontrollstelle
 6 Die Delegiertenversammlung wird von der Präsidentin oder dem Präsidenten der
 Pensionskassenkommission jeweils im zweiten Quartal durch schriftliche Einladung
 einberufen. Die Delegiertenversammlung wird mindestens 45 Tage im Voraus angekündigt. Jedem Delegierten steht das Recht zu, Anliegen einzubringen. Diese sind
@@ -1174,11 +1176,6 @@ der Versammlung versandt werden. Die Präsidentin oder der Präsident der Pensio
 Pensionskassenkommission
 1 Die Pensionskassenkommission ist das oberste Organ der PKTG. Sie nimmt insbesondere die unübertragbaren und unentziehbaren Aufgaben gemäss Art. 51a Abs. 2
 BVG wahr. Sie ist befugt, in wichtigen Kassenangelegenheiten Experten und Expertinnen zur Beratung beizuziehen.
-2 Die Pensionskassenkommission setzt sich aus zwölf Mitgliedern zusammen.
-Arbeitnehmer und Arbeitgeber sind zu gleichen Teilen vertreten. Die Gruppierungen
-gemäss § 2 sind, soweit möglich, zu berücksichtigen. Die Zugehörigkeit zum Kreis
-der Versicherten gemäss § 2 ist nicht erforderlich.
-3 Die Arbeitgebervertreter werden durch die Arbeitgeber bestimmt.
 
 28
 
@@ -1186,18 +1183,23 @@ R PKTG
 
 177.42
 
-Die Nomination und Wahl der Arbeitnehmervertreter der Pensionskassenkommission erfolgt wie folgt:
+Die Pensionskassenkommission setzt sich aus zwölf Mitgliedern zusammen.
+Arbeitnehmer und Arbeitgeber sind zu gleichen Teilen vertreten. Die Gruppierungen
+gemäss § 2 sind, soweit möglich, zu berücksichtigen. Die Zugehörigkeit zum Kreis
+der Versicherten gemäss § 2 ist nicht erforderlich.
+3 Die Arbeitgebervertreter werden durch die Arbeitgeber bestimmt.
+4 Die Nomination und Wahl der Arbeitnehmervertreter der Pensionskassenkommission erfolgt wie folgt:
 1.
 Die Nomination erfolgt durch die Verbände personalthurgau und Bildung
-Thurgau;
+Thurgau
 2.
-Die Wahl bedarf einer Mehrheit der an der Delegiertenversammlung anwesenden Arbeitnehmer-Delegierten.
+Die Wahl bedarf einer Mehrheit der an der Delegiertenversammlung anwesenden Arbeitnehmer-Delegierten
 5 Die Amtsdauer beträgt vier Jahre, maximal bis zum ordentlichen Pensionierungsalter gemäss § 11. Die Wiederwahl ist möglich.
 6 Die Pensionskassenkommission konstituiert sich selbst. Sie bestimmt jeweils für
 zwei Jahre eine Präsidentin oder einen Präsidenten, eine Vizepräsidentin oder einen
 Vizepräsidenten und weitere zeichnungsberechtigte Mitglieder. Die Wiederwahl ist
 möglich.
-4
+2
 
 § 69
 Beschlussfassung und Delegation
@@ -1215,27 +1217,25 @@ Pensionskassenverwaltung delegieren.
 Pensionskassenverwaltung
 1 Die Leitung der Pensionskassenverwaltung obliegt dem Direktor oder der Direktorin. Der Direktor oder die Direktorin:
 1.
-führt die Verwaltung der PKTG gemäss den Weisungen der Pensionskassenkommission;
+führt die Verwaltung der PKTG gemäss den Weisungen der Pensionskassenkommission
 2.
-nimmt mit beratender Stimme an den Sitzungen teil;
-3.
-ist im Zusammenhang mit der Pensionskassenkommission für die Aus- und
-Weiterbildung der Mitglieder der Organe der PKTG sowie der Mitarbeiterinnen und Mitarbeiter der Pensionskassenverwaltung besorgt.
+nimmt mit beratender Stimme an den Sitzungen teil
 
 29
 
 177.42
-§ 71
+3.
 
 R PKTG
 
-Unterschriftenregelung
+ist im Zusammenhang mit der Pensionskassenkommission für die Aus- und
+Weiterbildung der Mitglieder der Organe der PKTG sowie der Mitarbeiterinnen und Mitarbeiter der Pensionskassenverwaltung besorgt
 
-Kollektivunterschrift zu zweien unter sich oder mit dem Direktor oder der Direktorin haben die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident und die zeichnungsberechtigten Mitglieder der Pensionskassenkommission.
+§ 71
+Unterschriftenregelung
+1 Kollektivunterschrift zu zweien unter sich oder mit dem Direktor oder der Direktorin haben die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident und die zeichnungsberechtigten Mitglieder der Pensionskassenkommission.
 2 Die Pensionskassenkommission regelt die Zeichnungsberechtigung der einzelnen
 Personen der Pensionskassenverwaltung.
-1
-
 § 72
 Revisionsstelle und Experte
 1 Die Pensionskassenkommission bestimmt jährlich die Revisionsstelle (Art. 52a
@@ -1255,9 +1255,6 @@ Auskunfts- und Meldepflicht
 auf Rechnung der versicherten Person einfordern.
 2 Versicherte, Rentenbezügerinnen und Rentenbezüger oder ihre Hinterlassenen sowie die Arbeitgeber sind verpflichtet, der PKTG über alle für die Beurteilung des
 Vorsorgeverhältnisses wesentlichen Tatsachen vollständig und wahrheitsgetreu Auskunft zu geben (Mitwirkungspflicht). Änderungen dieser Tatsachen sowie der Leistungen anderer Versicherungsträger sind spätestens innerhalb vier Wochen der Pensionskassenverwaltung schriftlich und unaufgefordert mitzuteilen.
-3 Die PKTG lehnt jede Haftung für allfällige nachteilige Folgen ab, die sich aus einer
-Verletzung der Auskunfts- und Meldepflichten ergeben. Erwächst der PKTG aus einer solchen Pflichtverletzung ein Schaden, macht die Pensionskassenkommission
-die fehlbare Person hierfür haftbar. Es obliegt dem Ermessen der Pensionskassenkommission darauf zu verzichten.
 
 30
 
@@ -1265,11 +1262,14 @@ R PKTG
 
 177.42
 
-Nach dem 18. Geburtstag haben Bezügerinnen und Bezüger von PensioniertenKinderrenten jährlich zur Bestätigung ihres Anspruchs auf die Rente unaufgefordert
+Die PKTG lehnt jede Haftung für allfällige nachteilige Folgen ab, die sich aus einer
+Verletzung der Auskunfts- und Meldepflichten ergeben. Erwächst der PKTG aus einer solchen Pflichtverletzung ein Schaden, macht die Pensionskassenkommission
+die fehlbare Person hierfür haftbar. Es obliegt dem Ermessen der Pensionskassenkommission darauf zu verzichten.
+4 Nach dem 18. Geburtstag haben Bezügerinnen und Bezüger von PensioniertenKinderrenten jährlich zur Bestätigung ihres Anspruchs auf die Rente unaufgefordert
 eine Bestätigung der AHV über die Ausrichtung einer AHV-Kinderrente einzureichen.
 5 Die PKTG fordert zu hohe oder zu Unrecht bezogene Leistungen zurück, insbesondere bei Verletzung der Auskunfts- und Meldepflicht. Sie kann ihre Forderungen
 auch mit ihren Leistungen verrechnen.
-4
+3
 
 14. Rechtsmittel
 § 75
@@ -1291,6 +1291,13 @@ Aufwertungseinlage 2020 bis 2024
 vor dem 1. Januar 1970 geboren wurden, erhalten ab 1. Januar 2020 eine Aufwertungseinlage auf die reglementarische Freizügigkeitsleistung per 31. Dezember
 2019. Die ab 1. Januar 2017 eingebrachten freiwilligen Einlagen werden nicht berücksichtigt.
 2 Die Aufwertungseinlage wird in fünf jährlichen Einlagen wie folgt dem Sparguthaben gutgeschrieben:
+
+31
+
+177.42
+
+R PKTG
+
 Jahrgang Aufwer- am
 am
 am
@@ -1319,20 +1326,6 @@ lage
 0.52%
 0.52%
 0.52%
-
-31
-
-177.42
-
-R PKTG
-
-Jahrgang Aufwer- am
-am
-am
-am
-am
-tungsein- 1.1.2020 1.1.2021 1.1.2022 1.1.2023 1.1.2024
-lage
 1966
 3.50%
 0.70%
@@ -1438,7 +1431,7 @@ lage
 2.27%
 2.27%
 2.27%
-3 Bei einer vollständigen Pensionierung vor dem 1. Januar 2024 werden die restli chen Aufwertungseinlagen zusätzlich gutgeschrieben. Erfolgt ein Kapitalbezug, so
+3 Bei einer vollständigen Pensionierung vor dem 1. Januar 2024 werden die restlichen Aufwertungseinlagen zusätzlich gutgeschrieben. Erfolgt ein Kapitalbezug, so
 werden auf dem Kapitalbezug die restlichen Aufwertungseinlagen nicht gewährt.
 § 78
 Besitzstand der Renten
@@ -1451,13 +1444,23 @@ Arbeitgeberrente für Angehörige des Polizeikorps
 Höhe von Fr. 2'370 pro Monat. Die Zusatzrente gemäss § 29 wird angerechnet. Die
 Summe der Arbeitgeberrenten kann den maximalen Betrag von Fr. 85'320 nicht
 übersteigen.
-§ 80 *
-Invalidenrenten mit Leistungsbeginn vor dem 1. Januar 2022
-1 Für Bezüger von Invalidenleistungen, deren Anspruch auf Invalidenleistungen vor
-dem 1. Januar 2022 entstanden ist, gelten in Bezug auf die Invalidenrente gemäss
-§ 31, § 32 und gemäss § 15 Abs. 5 die Übergangsbestimmungen im BVG zur Änderung vom 19. Juni 2020 (Weiterentwicklung der IV).
 
 32
+
+177.42
+
+R PKTG
+
+§ 80 *
+
+Invalidenrenten mit Leistungsbeginn vor dem 1. Januar 2022
+
+Für Bezüger von Invalidenleistungen, deren Anspruch auf Invalidenleistungen vor
+dem 1. Januar 2022 entstanden ist, gelten in Bezug auf die Invalidenrente gemäss
+§ 31, § 32 und gemäss § 15 Abs. 5 die Übergangsbestimmungen im BVG zur Änderung vom 19. Juni 2020 (Weiterentwicklung der IV).
+1
+
+33
 
 177.42
 
@@ -1479,8 +1482,13 @@ Erlass
 § 16 Abs. 6
 § 16 Abs. 7
 § 21 Abs. 1
+§ 23 Abs. 1
+§ 23 Abs. 2
+§ 26 Abs. 2
+§ 29 Abs. 2
 § 31 Abs. 3
 § 32 Abs. 1
+§ 37 Abs. 1, 3.
 § 44 Abs. 1
 § 46 Abs. 1bis
 § 50 Abs. 3
@@ -1499,6 +1507,8 @@ Anhang 7
 Anhang 8
 Anhang 9
 
+34
+
 Beschluss
 12.06.2019
 09.12.2020
@@ -1514,8 +1524,13 @@ Beschluss
 09.12.2020
 09.12.2020
 09.06.2021
+08.06.2022
+08.06.2022
+08.06.2022
+08.06.2022
 09.06.2021
 09.06.2021
+08.06.2022
 09.12.2020
 09.12.2020
 09.12.2020
@@ -1549,8 +1564,13 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 01.01.2022
 01.01.2022
+01.07.2022
 01.01.2021
 01.01.2021
 01.01.2021
@@ -1586,6 +1606,11 @@ aufgehoben
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -1595,8 +1620,8 @@ eingefügt
 eingefügt
 eingefügt
 Inhalt geändert
-Inhalt geändert
 eingefügt
+Inhalt geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1619,8 +1644,13 @@ Amtsblatt
 53/2020
 53/2020
 50/2021
+25/2022
+25/2022
+25/2022
+25/2022
 50/2021
 50/2021
+25/2022
 53/2020
 53/2020
 53/2020
@@ -1630,16 +1660,14 @@ Amtsblatt
 41/2019
 41/2019
 53/2020
+41/2019
 51/2019
 41/2019
 41/2019
 41/2019
 41/2019
 41/2019
-41/2019
 50/2021
-
-33
 
 177.42
 
@@ -1649,7 +1677,6 @@ Anhang 1: Verwendete Begriffe
 AHV
 AHVG
 AHV-Rentenalter
-
 ATSG
 BVG
 BVV2
