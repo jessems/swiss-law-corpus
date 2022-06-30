@@ -3,19 +3,25 @@ jurisdiction: "GL"
 number: "VI A/1/2"
 title: "Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/1/2/versions/2103/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/1/2/versions/2313/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7242"
 format: "lexwork"
 ---
 
 VI A/1/2
 
-Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden
+Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden \*
 
-Vom 03.05.2009 (Stand 01.01.2020)
+(Finanzhaushaltgesetz, FHG)
 
-(Erlassen von der Landsgemeinde am 3. Mai 2009)
+Vom 03.05.2009 (Stand 01.07.2022)
+
+Die Landsgemeinde,
+
+gestützt auf Artikel 52 und 53 der Kantonsverfassung[^1], \*
+
+erlässt:
 
 # 1. Allgemeine Bestimmungen
 
@@ -36,9 +42,9 @@ Vom 03.05.2009 (Stand 01.01.2020)
 
 <sup>1</sup> Dieses Gesetz gilt für den Kanton, die Gemeinden und die Zweckverbände.
 
-<sup>2</sup> Die Haushaltführung der Kirchgemeinden muss den Grundsätzen der Kantonsverfassung (Art. 52-54)[^1] und dieses Gesetzes (Art. 8) entsprechen; soweit die Landeskirchen keine abweichenden Vorschriften über die Haushaltführung erlassen, gilt dieses Gesetz.
+<sup>2</sup> Die Haushaltführung der Kirchgemeinden muss den Grundsätzen der Kantonsverfassung (Art. 52-54)[^2] und dieses Gesetzes (Art. 8) entsprechen; soweit die Landeskirchen keine abweichenden Vorschriften über die Haushaltführung erlassen, gilt dieses Gesetz.
 
-<sup>3</sup> Des Weiteren gilt das Gesetz unter Vorbehalt abweichender gesetzlicher Bestimmungen für juristische Personen des öffentlichen Rechts. Vorbehalten bleiben namentlich das Gesetz über die Glarner Kantonalbank[^2], das Sachversicherungsgesetz[^3] und die Bestimmungen über die Stiftung Pensionskasse des Kantons Glarus[^4].
+<sup>3</sup> Des Weiteren gilt das Gesetz unter Vorbehalt abweichender gesetzlicher Bestimmungen für juristische Personen des öffentlichen Rechts. Vorbehalten bleiben namentlich das Gesetz über die Glarner Kantonalbank[^3], das Sachversicherungsgesetz[^4] und die Bestimmungen über die Stiftung Pensionskasse des Kantons Glarus[^5].
 
 <sup>4</sup> Die Elektrizitäts-, Gas- und Wasserwerke und dergleichen sowie Alters- und Pflegeheime sind nicht verpflichtet, ihre Rechnungen nach dem Harmonisierten Rechnungsmodell 2 zu führen. Für Zweckverbände kann der Regierungsrat fallweise Ausnahmen gewähren, sofern
 
@@ -148,7 +154,7 @@ Vom 03.05.2009 (Stand 01.01.2020)
 - g. Vorteilsabgeltung: für besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Anordnungen sind angemessene, dem Nutzen aus dem Vorteil entsprechende und zumutbare Beträge einzufordern, deren Höhe die Kosten nicht übersteigen darf;
 - h. Wirkungsorientierung: die finanziellen Entscheidungen sind auf ihre Wirkung hin auszurichten; die Wirkung einer Ausgabe kann anhand von Indikatoren bezogen auf die Zielerreichung und das Kosten-Leistungs-Verhältnis gemessen werden;
 - i. Zielorientierung: die Finanzmittel sind auf der Basis der Legislaturziele und den darauf abgestimmten Leitbildern für eine nachhaltige Entwicklung von Kanton und Gemeinden einzusetzen;
-- k. \* Verbot der Zweckbindung von Hauptsteuern unter Vorbehalt der Bausteuer: im Grundsatz dürfen zur Deckung einzelner Ausgaben mittels Spezialfinanzierungen oder zur unmittelbaren Abschreibung bestimmter Ausgaben keine festen Anteile der Hauptsteuern verwendet werden; vorbehalten bleibt die Erhebung der Bausteuer gemäss den betreffenden Bestimmungen im Steuergesetz[^5].
+- k. \* Verbot der Zweckbindung von Hauptsteuern unter Vorbehalt der Bausteuer: im Grundsatz dürfen zur Deckung einzelner Ausgaben mittels Spezialfinanzierungen oder zur unmittelbaren Abschreibung bestimmter Ausgaben keine festen Anteile der Hauptsteuern verwendet werden; vorbehalten bleibt die Erhebung der Bausteuer gemäss den betreffenden Bestimmungen im Steuergesetz[^6].
 
 ###### Art. 9 Zahlungsvollzug
 
@@ -164,13 +170,13 @@ Vom 03.05.2009 (Stand 01.01.2020)
 
 <sup>3</sup> Vorbehalten bleiben abweichende Gesetzesvorschriften.
 
-## 2.2. Finanz- und Aufgabenplan
+## 2.2. Integrierter Aufgaben- und Finanzplan \*
 
 ###### Art. 11 Zuständigkeiten und Verfahren
 
-<sup>1</sup> Der Finanz- und Aufgabenplan ist vom Regierungsrat bzw. vom Gemeinderat jährlich für die auf das Budget folgenden vier Jahre zu erstellen.
+<sup>1</sup> Der Integrierte Aufgaben- und Finanzplan ist vom Regierungsrat bzw. vom Gemeinderat jährlich für die auf das Budget folgenden drei Jahre zu erstellen. \*
 
-<sup>2</sup> Er ist im Kanton dem Landrat jeweils mit dem Budget zur Genehmigung zu unterbreiten. In den Gemeinden bestimmt die Gemeindeordnung das Verfahren. \*
+<sup>2</sup> Er ist im Kanton dem Landrat jeweils mit dem Budget zur Kenntnisnahme zu unterbreiten. In den Gemeinden bestimmt die Gemeindeordnung das Verfahren. \*
 
 ###### Art. 12 Zweck
 
@@ -178,32 +184,29 @@ Vom 03.05.2009 (Stand 01.01.2020)
 
 ###### Art. 13 Gliederung
 
-<sup>1</sup> Im Finanz- und Aufgabenplan wird die öffentliche Staatstätigkeit in Hauptaufgaben eingeteilt, die ihrerseits in Aufgabengebiete unterteilt sind. Massgebend ist die funktionale Gliederung.
+<sup>1</sup> Der Integrierte Aufgaben- und Finanzplan kann sowohl nach der institutionellen als auch nach der funktionalen Gliederung eingeteilt werden. \*
 
-<sup>2</sup> Der Kanton erstellt den Finanz- und Aufgabenplan zusätzlich nach der institutionellen Gliederung.
+<sup>2</sup> … \*
 
 ###### Art. 14 Inhalt
 
-<sup>1</sup> Der Finanz- und Aufgabenplan enthält:
+<sup>1</sup> Der Integrierte Aufgaben- und Finanzplan enthält: \*
 
 - a. die finanz- und wirtschaftspolitisch relevanten Eckdaten;
 - b. die Hauptaufgaben des Kantons bzw. der Gemeinden, die einzelnen Aufgabengebiete einschliesslich strategischer Ziele, namentlich Legislaturziele, sowie den Überblick über die voraussichtliche Entwicklung der Leistungen;
 - c. den Planaufwand und -ertrag für die Bereiche gemäss Buchstabe b;
-- d. die Planinvestitionsausgaben und -einnahmen für die Bereiche gemäss Buchstabe b;
-- e. den Plangeldfluss;
-- f. die Schätzung des Finanzierungsbedarfs;
-- g. die Finanzierungsmöglichkeiten und
-- h. die Entwicklung der Finanzkennzahlen.
+- d. \* die Planinvestitionsausgaben und -einnahmen für die Bereiche gemäss Buchstabe b.
+- e.–h. \* …
 
 ## 2.3. Budget
 
 ###### Art. 15 Zuständigkeiten und Verfahren
 
-<sup>1</sup> Der Regierungsrat bzw. der Gemeinderat erstellt jährlich den Budgetentwurf und legt ihn dem Landrat bzw. dem in der Gemeinde für die Beschlussfassung über das Budget zuständigen Organ (Budgetbehörde) zur Genehmigung vor.
+<sup>1</sup> Der Regierungsrat bzw. der Gemeinderat erstellt jährlich den Budgetentwurf und legt ihn der Budgetbehörde zur Genehmigung vor. \*
 
 <sup>2</sup> Das Budget des Kantons wird jeweils bis zum 31. Dezember des dem Rechnungsjahr vorausgehenden Jahres festgelegt, das Budget der Gemeinde bis zu den in der Gemeindegesetzgebung vorgesehenen Daten. Liegt am 1. Januar noch kein rechtskräftiges Budget vor, ist der Regierungsrat bzw. der Gemeinderat ermächtigt, die für die ordentliche Staatstätigkeit notwendigen Ausgaben zu tätigen.
 
-<sup>3</sup> Das Budget des Kantons ist der Landsgemeinde im Memorial zur Kenntnis zu bringen.
+<sup>3</sup> … \*
 
 ###### Art. 16 Zweck
 
@@ -211,9 +214,9 @@ Vom 03.05.2009 (Stand 01.01.2020)
 
 ###### Art. 17 Gliederung
 
-<sup>1</sup> Das Budget des Kantons ist sowohl nach der institutionellen wie auch nach der funktionalen Gliederung einzuteilen. Der Kontenrahmen (Artengliederung) richtet sich nach dem Kontenrahmen des Harmonisierten Rechnungsmodells 2.
+<sup>1</sup> Das Budget ist sowohl nach der institutionellen als auch nach der funktionalen Gliederung einzuteilen. \*
 
-<sup>2</sup> Das Budget der Gemeinden wird nach der funktionalen Gliederung eingeteilt.
+<sup>2</sup> … \*
 
 ###### Art. 18 Grundsätze
 
@@ -223,7 +226,7 @@ Vom 03.05.2009 (Stand 01.01.2020)
 - b. Spezifikation: Aufwand und Ertrag sowie Ausgaben und Einnahmen sind nach Verwaltungseinheiten, nach der Artengliederung des Kontenrahmens und, soweit sinnvoll, nach Massnahmen und Verwendungszweck zu unterteilen; für das Budget von Verwaltungseinheiten mit Leistungsauftrag und Globalbudget kann vom Grundsatz der Spezifikation abgewichen werden;
 - c. Vollständigkeit: im Budget sind der zu erwartende Aufwand und Ertrag sowie alle Ausgaben und Einnahmen aufzuführen; von einer direkten Abrechnung über Rückstellungen, Spezialfinanzierungen oder Ähnliches ist abzusehen;
 - d. Vergleichbarkeit: die Budgets des Gesamtkantons sowie der Gemeinden und der Verwaltungseinheiten sollen sowohl untereinander als auch über die Zeit hinweg vergleichbar sein;
-- e. Bruttodarstellung: Aufwand und Ertrag sowie Investitionsausgaben und Investitionseinnahmen sind getrennt voneinander, ohne gegenseitige Verrechnung, in voller Höhe auszuweisen.
+- e. \* Bruttodarstellung: Aufwand und Ertrag sowie Ausgaben und Einnahmen sind getrennt voneinander, ohne gegenseitige Verrechnung, in voller Höhe auszuweisen.
 
 ###### Art. 19 Inhalt
 
@@ -232,9 +235,9 @@ Vom 03.05.2009 (Stand 01.01.2020)
 - a. zu bewilligender Aufwand und geschätzter Ertrag in der Erfolgsrechnung und
 - b. zu bewilligende Ausgaben und geschätzte Einnahmen in der Investitionsrechnung.
 
-<sup>2</sup> Mit dem Budget sind der Budgetbehörde Informationen zur Finanzierung sowie über die Verwendung der noch laufenden Verpflichtungskredite zuzuleiten.
+<sup>2</sup> … \*
 
-<sup>3</sup> Der Regierungsrat bzw. der Gemeinderat hat die einzelnen Budgetpositionen, insbesondere jene mit Veränderungen gegenüber dem Vorjahr, in einem begleitenden Bericht zu begründen.
+<sup>3</sup> Der Regierungsrat bzw. der Gemeinderat hat die einzelnen Budgetpositionen, insbesondere jene mit wesentlichen Veränderungen gegenüber dem Vorjahr, in einem begleitenden Bericht zu begründen. \*
 
 ###### Art. 20 Budgetierung bei Verwaltungseinheiten mit Leistungsauftrag und Globalbudget
 
@@ -943,7 +946,7 @@ Vom 03.05.2009 (Stand 01.01.2020)
 
 ###### Art. 100 \* Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz vom 6. Mai 1990 über die Gerichtsorganisation des Kantons Glarus wird wie folgt geändert:[^6]
+<sup>1</sup> Das Gesetz vom 6. Mai 1990 über die Gerichtsorganisation des Kantons Glarus wird wie folgt geändert:[^7]
 
 ###### Art. 101 \* Inkrafttreten
 
@@ -1014,17 +1017,57 @@ SBE XI/3 211
 | 04.05.2014 | 01.09.2014 | Art. 57 Abs. 1 | geändert | SBE 2014 37 |
 | 04.05.2014 | 01.09.2014 | Art. 61 Abs. 2 | geändert | SBE 2014 37 |
 | 05.05.2019 | 01.01.2020 | Art. 8 Abs. 1, k. | geändert | SBE 2019 20 |
+| 01.05.2022 | 01.07.2022 | Erlasstitel | geändert | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Ingress | geändert | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Titel 2.2. | geändert | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Art. 11 Abs. 1 | geändert | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Art. 11 Abs. 2 | geändert | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Art. 13 Abs. 1 | geändert | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Art. 13 Abs. 2 | aufgehoben | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Art. 14 Abs. 1 | geändert | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Art. 14 Abs. 1, d. | geändert | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Art. 14 Abs. 1, e. | aufgehoben | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Art. 14 Abs. 1, f. | aufgehoben | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Art. 14 Abs. 1, g. | aufgehoben | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Art. 14 Abs. 1, h. | aufgehoben | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Art. 15 Abs. 1 | geändert | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Art. 15 Abs. 3 | aufgehoben | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Art. 17 Abs. 1 | geändert | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Art. 17 Abs. 2 | aufgehoben | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Art. 18 Abs. 1, e. | geändert | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Art. 19 Abs. 2 | aufgehoben | SBE 2022 30 |
+| 01.05.2022 | 01.07.2022 | Art. 19 Abs. 3 | geändert | SBE 2022 30 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.05.2009 | 01.01.2011 | Erstfassung | SBE XI/3 211 |
+| Erlasstitel | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 30 |
+| Ingress | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 30 |
 | Art. 1 Abs. 3 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 37 |
 | Art. 6 Abs. 2, s. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 37 |
 | Art. 6 Abs. 2, t. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 37 |
 | Art. 8 Abs. 1, k. | 05.05.2019 | 01.01.2020 | geändert | SBE 2019 20 |
+| Titel 2.2. | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 30 |
+| Art. 11 Abs. 1 | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 30 |
 | Art. 11 Abs. 2 | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 83 |
+| Art. 11 Abs. 2 | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 30 |
+| Art. 13 Abs. 1 | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 30 |
+| Art. 13 Abs. 2 | 01.05.2022 | 01.07.2022 | aufgehoben | SBE 2022 30 |
+| Art. 14 Abs. 1 | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 30 |
+| Art. 14 Abs. 1, d. | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 30 |
+| Art. 14 Abs. 1, e. | 01.05.2022 | 01.07.2022 | aufgehoben | SBE 2022 30 |
+| Art. 14 Abs. 1, f. | 01.05.2022 | 01.07.2022 | aufgehoben | SBE 2022 30 |
+| Art. 14 Abs. 1, g. | 01.05.2022 | 01.07.2022 | aufgehoben | SBE 2022 30 |
+| Art. 14 Abs. 1, h. | 01.05.2022 | 01.07.2022 | aufgehoben | SBE 2022 30 |
+| Art. 15 Abs. 1 | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 30 |
+| Art. 15 Abs. 3 | 01.05.2022 | 01.07.2022 | aufgehoben | SBE 2022 30 |
+| Art. 17 Abs. 1 | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 30 |
+| Art. 17 Abs. 2 | 01.05.2022 | 01.07.2022 | aufgehoben | SBE 2022 30 |
+| Art. 18 Abs. 1, e. | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 30 |
+| Art. 19 Abs. 2 | 01.05.2022 | 01.07.2022 | aufgehoben | SBE 2022 30 |
+| Art. 19 Abs. 3 | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 30 |
 | Art. 36 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 37 |
 | Art. 36 Abs. 2, a. | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 37 |
 | Art. 36 Abs. 2, b. | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 37 |
@@ -1072,8 +1115,9 @@ SBE XI/3 211
 | Art. 102 | 01.05.2011 | 01.01.2012 | eingefügt | SBE XII/2 83 |
 
 [^1]: GS I A/1/1
-[^2]: GS IX B/31/1
-[^3]: GS V D/1/1
-[^4]: GS II D/2
-[^5]: GS VI C/1/1
-[^6]: Die Änderungen wurden im betroffenen Erlass eingefügt.
+[^2]: GS I A/1/1
+[^3]: GS IX B/31/1
+[^4]: GS V D/1/1
+[^5]: GS II D/2
+[^6]: GS VI C/1/1
+[^7]: Die Änderungen wurden im betroffenen Erlass eingefügt.
