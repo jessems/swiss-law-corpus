@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "910.110"
 title: "Regolamento sull’agricoltura"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211311/it"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219367/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21157"
 format: "pdf"
 ---
 
 910.110
-
 Regolamento
 sull’agricoltura
 (RAgr)1
@@ -57,6 +56,7 @@ Art. 6a9 1Il piano finanziario comprova prima della decisione di concessione del
 copertura dei costi per i provvedimenti per cui è richiesto il contributo.
 2Per le corporazioni di diritto pubblico la copertura di cui al cpv. 1 è garantita prima del versamento
 del contributo.
+
 Titolo modificato dal R 10.11.2021; in vigore dal 12.11.2021 - BU 2021, 324.
 Ingresso modificato dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 177.
 3 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
@@ -73,7 +73,6 @@ Ingresso modificato dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 177.
 1
 
 910.110
-
 Elenco delle opere
 Art. 710
 Sono considerati miglioramenti strutturali gli interventi atti a realizzare nel Cantone i
@@ -132,6 +131,7 @@ h) la costruzione, la trasformazione e il risanamento di strutture per lo stocca
 la vendita della produzione agricola, incluse l’impiantistica e le installazioni fisse;
 i)
 l’approvvigionamento idrico limitatamente all’interessenza agricola:
+– acquedotti e abbeveratoi su alpi e maggenghi
 Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedente modifica: BU 2015,
 528.
 11 Lett. modificata dal R 10.11.2021; in vigore dal 12.11.2021 - BU 2021, 323.
@@ -141,7 +141,6 @@ Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precede
 2
 
 910.110
-– acquedotti e abbeveratoi su alpi e maggenghi
 – allacciamenti alla rete dell’acqua potabile delle aziende gestite tutto l’anno (escluse le
 abitazioni), delle aziende d’estivazione e quelle site sui maggenghi;
 j)
@@ -205,6 +204,7 @@ Contributo fr./UBG
 9’000.–
 7’000.–
 Per singoli elementi
+stalle
 Lett. introdotta dal R 10.11.2021; in vigore dal 12.11.2021 - BU 2021, 323.
 Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedente modifica: BU 2015,
 528.
@@ -215,7 +215,6 @@ Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precede
 3
 
 910.110
-stalle
 Contributo di base fr.
 Contributo fr./UBG
 
@@ -299,6 +298,7 @@ lett. k), l), p)
 lett. h), n) e s)
 40% con un massimo di fr. 200’000.–
 per le cantine viticole aziendali
+
 4
 
 910.110
@@ -758,6 +758,7 @@ c) copia della licenza edilizia;
 d) attestazione del municipio sull’idoneità dei locali comprensiva del numero dei posti disponibili;
 e) dichiarazione dell’Ufficio di esecuzione e fallimenti comprovante l’inesistenza di attestati di
 carenza beni o procedure fallimentari a carico del gestore;
+f) prova di assicurazione RC per i danni causati nell’esercizio dell’attività;
 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 59 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
@@ -774,11 +775,9 @@ Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 11
 
 910.110
-f)
 g)
 h)
 
-prova di assicurazione RC per i danni causati nell’esercizio dell’attività;
 estratto del casellario giudiziale;
 indicazione del genere d’offerta agrituristica e del numero complessivo dei giorni di apertura
 all’anno.
@@ -1243,7 +1242,6 @@ Cpv. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 18
 
 910.110
-
 Contributo cantonale
 Art. 100106 1Per il calcolo del contributo annuo alle Casse fanno stato i contributi annui versati alla
 singola Cassa dai loro detentori di bestiame nell’anno precedente.
@@ -1296,7 +1294,9 @@ Art. 105109 1La Sezione può impiegare questionari propri o altri mezzi per l’
 rilevazioni. In particolare può rendere obbligatorio l’interscambio dei dati tramite sistemi elettronici.
 2I dati rilevati dalla Sezione possono essere utilizzati per l’applicazione di disposizioni federali e
 cantonali nell’ambito agricolo, veterinario, fitosanitario e statistico.
-
+3La Sezione trasmette ai servizi dell’amministrazione cantonale i dati indispensabili all’adempimento
+dei loro compiti legali, conformemente alle disposizioni della legge sulla protezione dei dati personali
+del 9 marzo 1987 (LPDP).
 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedente modifica: BU 2015,
 528.
@@ -1308,9 +1308,6 @@ Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precede
 19
 
 910.110
-3La Sezione trasmette ai servizi dell’amministrazione cantonale i dati indispensabili all’adempimento
-dei loro compiti legali, conformemente alle disposizioni della legge sulla protezione dei dati personali
-del 9 marzo 1987 (LPDP).
 
 TITOLO XVII
 Protezione giuridica, misure amministrative e disposizioni penali
@@ -1358,7 +1355,9 @@ Art. 112
 TITOLO XVIII
 Disposizioni finali
 Capitolo primo
+Esecuzione
 
+Collaborazione
 110 Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedenti modifiche: BU
 2014, 119; BU 2015, 528.
 111 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
@@ -1372,8 +1371,6 @@ Capitolo primo
 20
 
 910.110
-Esecuzione
-Collaborazione
 Art. 113 1I Municipi, le Cancellerie comunali, le Amministrazioni patriziali, gli enti, le associazioni di
 categoria e gli Uffici dell’Amministrazione cantonale sono tenuti a collaborare con la Sezione.
 2La Sezione può delegare le rilevazioni dei dati delle aziende agricole giusta il Titolo XVI ai Comuni o
@@ -1423,6 +1420,8 @@ inattività e responsabilità dell’interessato sono soggetti alle seguenti tas
 –
 e in seguito tutte le spese per l’acquisizione dei dati non forniti, ritenuta una tariffa di fr. 40.–
 all’ora.
+3Per il rilascio di certificati fitosanitari per l’esportazione la Sezione riscuote, a copertura dei costi,
+una tassa in conformità dell’OSalV.124
 Cpv. modificato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421.
 Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 120 Cpv. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
@@ -1430,18 +1429,17 @@ Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 122 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 123 Art. modificato dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedenti modifiche: BU
 2015, 421; BU 2015, 528.
+124 Cpv. modificato dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 177.
 118
 119
 
 21
 
 910.110
-3Per il rilascio di certificati fitosanitari per l’esportazione la Sezione riscuote, a copertura dei costi,
-una tassa in conformità dell’OSalV.124
 4Per il rilascio delle autorizzazioni o delle revoche per l’esercizio dell’agriturismo fr. 50.–.
 5Per ogni controllo e nel caso di irregolarità riscontrate nell’ambito dell’agriturismo è prelevata una
-tassa da fr. 50.– a fr. 500.–.
 
+tassa da fr. 50.– a fr. 500.–.
 Prestazioni di controllo del Servizio cantonale d’ispezione e controllo
 Art. 121125 1Le prestazioni di controllo del Servizio cantonale d’ispezione e controllo sono retribuite
 come segue:
@@ -1509,7 +1507,9 @@ Art. 125
 
 …130
 
-Cpv. modificato dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 177.
+Condotte veterinarie
+Art. 126 Gli Statuti delle Condotte sono da adeguare alle normative del presente regolamento entro
+1 anno dall’entrata in vigore dello stesso.
 Art. reintrodotto dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; precedenti modifiche: BU
 2010, 169; BU 2015, 421.
 126 Cpv. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 454.
@@ -1519,15 +1519,12 @@ Art. reintrodotto dal R 18.5.2016; in vigore dal 20.5.2016 - BU 2016, 234; prece
 129 Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 130 Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedente modifica: BU 2004,
 409.
-124
 125
 
 22
 
 910.110
-Condotte veterinarie
-Art. 126 Gli Statuti delle Condotte sono da adeguare alle normative del presente regolamento entro
-1 anno dall’entrata in vigore dello stesso.
+
 Capitolo quarto
 Abrogazione
 Abrogazione
@@ -1578,9 +1575,13 @@ a) fr. 10.–/q per tutte le uve, fatta eccezione per le uve citate alle lett. b
 b) fr. 5.–/q per le uve di varietà non definite, destinate alla produzione di vini a indicazione geografica
 tipica o di vini da tavola ai sensi degli art. 22, 23 e 24 dell’ordinanza sulla viticoltura e
 l’importazione di vino del 14 novembre 2007 (ordinanza sul vino);
+c) fr. 5.–/q per le uve dei vitigni che figurano nell’elenco dei vitigni non ammessi per il taglio dei vini
+DOC;
+d) fr. 5.–/q per le uve destinate alla produzione di vini da tavola ai sensi dell’art. 24 cpv. 1
+dell’ordinanza sul vino.
 Entrata in vigore: 2 gennaio 2004 - BU 2004, 3.
-Allegato modificato dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 177; precedenti modifiche: BU
-2014, 391; BU 2015, 528; BU 2018, 298.
+Allegato modificato dal R 4.5.2022; in vigore dal 1.7.2022 - BU 2022, 121; precedenti modifiche: BU
+2014, 391; BU 2015, 528; BU 2018, 298; BU 2021, 177.
 
 131
 132
@@ -1588,12 +1589,6 @@ Allegato modificato dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 177; pre
 23
 
 910.110
-c)
-
-fr. 5.–/q per le uve dei vitigni che figurano nell’elenco dei vitigni non ammessi per il taglio dei vini
-DOC;
-d) fr. 5.–/q per le uve destinate alla produzione di vini da tavola ai sensi dell’art. 24 cpv. 1
-dell’ordinanza sul vino.
 1.2 L’uso proprio annunciato nell’ambito della dichiarazione della vendemmia, inteso come consumo
 in famiglia, è esentato da queste tasse fino al quantitativo massimo previsto dall’art. 39 cpv. 1 bis
 dell’ordinanza sul vino del 14 novembre 2007.
@@ -1612,8 +1607,9 @@ annuale in base ai quantitativi ufficialmente controllati.
 4.2 Le tasse sono dovute dai vinificatori; essi sono responsabili del versamento dell’intera tassa
 dovuta all’Interprofessione.
 5. Validità
-5.1 La misura è applicabile a decorrere dalla vendemmia 2013 e fino al 30 giugno 2022 e sostituisce
-le risoluzioni del Consiglio di Stato n. 4009 del 7 settembre 2004 e n. 5565 del 5 novembre 2008.
+5.1 La misura è applicabile a decorrere dalla vendemmia 2013 e fino al 31 dicembre 2026 e
+sostituisce le risoluzioni del Consiglio di Stato n. 4009 del 7 settembre 2004 e n. 5565 del 5
+novembre 2008.
 6. Ricorsi
 6.1. Contro le singole decisioni di imposizione della tassa è dato ricorso al Dipartimento delle finanze
 e dell’economia secondo le norme della legge sulla procedura amministrativa del 24 settembre
@@ -1666,6 +1662,11 @@ Senecio inaequidens (senecione sudafricano)
 Sicyos angulatus (zucca spinosa)
 –
 Solidago canadensis, S. gigantea (verghe d’oro nordamericane)
+c) Funghi:
+–
+Complesso del mal dell’esca
+–
+Armillaria
 133
 
 24
@@ -1673,17 +1674,11 @@ Solidago canadensis, S. gigantea (verghe d’oro nordamericane)
 Allegato introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 
 910.110
-c)
-–
-–
 –
 d)
 –
 –
 
-Funghi:
-Complesso del mal dell’esca
-Armillaria
 Phytophtora spp. (fitoftora)
 Fitoplasmi:
 Legno nero
