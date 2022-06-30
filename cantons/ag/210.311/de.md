@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.311"
 title: "Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.311/versions/3044/show_as_json"
+version: "2022-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.311/versions/3209/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1813"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
 (V EG ZGB)
 
-Vom 27.09.2017 (Stand 01.01.2022)
+Vom 27.09.2017 (Stand 01.07.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -47,17 +47,17 @@ beschliesst:
 
 ###### § 3 b) Amtsräume
 
-<sup>1</sup> Der Gemeinderat am Sitz des Zivilstandsamts bezeichnet mindestens einen Amtsraum, der für die Durchführung von Trauungen und die Begründung eingetragener Partnerschaften kostenfrei zur Verfügung steht.
+<sup>1</sup> Der Gemeinderat am Sitz des Zivilstandsamts bezeichnet mindestens einen Amtsraum, der für die Durchführung von Trauungen und zeremoniellen Umwandlungen der eingetragenen Partnerschaft in eine Ehe unentgeltlich zur Verfügung steht. \*
 
-<sup>2</sup> Im Rahmen des Gemeindevertrags gemäss § 8 Abs. 2 EG ZGB kann geregelt werden, dass die Vertragsgemeinden andere Lokale für die Durchführung von Trauungen und die Begründung eingetragener Partnerschaften bezeichnen dürfen.
+<sup>2</sup> Im Rahmen des Gemeindevertrags gemäss § 8 Abs. 2 EG ZGB kann geregelt werden, dass die Vertragsgemeinden andere Lokale für die Durchführung von Trauungen und zeremoniellen Umwandlungen der eingetragenen Partnerschaft in eine Ehe bezeichnen dürfen. \*
 
 <sup>3</sup> Zur Benutzung dieser anderen Lokale sind Vereinbarungen abzuschliessen und dem DVI zur Genehmigung zu unterbreiten.
 
-<sup>4</sup> Ohne anders lautende Regelung im Gemeindevertrag ist der Gemeinderat für die Bezeichnung der anderen Lokale in seiner Gemeinde für die Durchführung von Trauungen und die Begründung eingetragener Partnerschaften und für den Abschluss der Vereinbarungen zu deren Benutzung zuständig.
+<sup>4</sup> Ohne anders lautende Regelung im Gemeindevertrag ist der Gemeinderat für die Bezeichnung der anderen Lokale in seiner Gemeinde für die Durchführung von Trauungen und zeremoniellen Umwandlungen der eingetragenen Partnerschaft in eine Ehe sowie für den Abschluss der Vereinbarungen zu deren Benutzung zuständig. \*
 
-###### § 4 c) Zeiten für die Durchführung von Trauungen und für die Begründung eingetragener Partnerschaften
+###### § 4 c) Zeiten für die Durchführung von Trauungen und zeremoniellen Umwandlungen der eingetragenen Partnerschaft in eine Ehe \*
 
-<sup>1</sup> Der Gemeinderat am Sitz des Zivilstandsamts legt in Ermangelung einer Regelung im Gemeindevertrag für alle Amtsräume und anderen Lokale die Zeiten für die Durchführung von Trauungen und die Begründung eingetragener Partnerschaften fest.
+<sup>1</sup> Der Gemeinderat am Sitz des Zivilstandsamts legt in Ermangelung einer Regelung im Gemeindevertrag für alle Amtsräume und anderen Lokale die Zeiten für die Durchführung von Trauungen und zeremoniellen Umwandlungen der eingetragenen Partnerschaft in eine Ehe fest. \*
 
 ###### § 5 d) Personal
 
@@ -101,7 +101,7 @@ beschliesst:
 
 ###### § 13 l) Veröffentlichung von Zivilstandsfällen
 
-<sup>1</sup> Die Gemeinden können mit schriftlicher Zustimmung der Betroffenen beziehungsweise der Hinterbliebenen Geburten, Todesfälle, Trauungen und Eintragungen von Partnerschaften ihrer Einwohnerinnen und Einwohner veröffentlichen.
+<sup>1</sup> Die Gemeinden können mit schriftlicher Zustimmung der Betroffenen beziehungsweise der Hinterbliebenen Geburten, Todesfälle, Trauungen, Umwandlungen der eingetragenen Partnerschaft in eine Ehe und Eintragungen von Partnerschaften ihrer Einwohnerinnen und Einwohner veröffentlichen. \*
 
 # 2. Familienrecht
 
@@ -285,6 +285,12 @@ Trivigno
 | 27.09.2017 | 01.01.2018 | Erlass | Erstfassung | 2017/9-15 |
 | 16.12.2020 | 01.01.2022 | § 1<sup>bis</sup> | eingefügt | 2021/12-08 |
 | 16.12.2020 | 01.01.2022 | § 36 | aufgehoben | 2021/12-08 |
+| 27.04.2022 | 01.07.2022 | § 3 Abs. 1 | geändert | 2022/12-04 |
+| 27.04.2022 | 01.07.2022 | § 3 Abs. 2 | geändert | 2022/12-04 |
+| 27.04.2022 | 01.07.2022 | § 3 Abs. 4 | geändert | 2022/12-04 |
+| 27.04.2022 | 01.07.2022 | § 4 | Titel geändert | 2022/12-04 |
+| 27.04.2022 | 01.07.2022 | § 4 Abs. 1 | geändert | 2022/12-04 |
+| 27.04.2022 | 01.07.2022 | § 13 Abs. 1 | geändert | 2022/12-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -292,6 +298,12 @@ Trivigno
 |---|---|---|---|---|
 | Erlass | 27.09.2017 | 01.01.2018 | Erstfassung | 2017/9-15 |
 | § 1<sup>bis</sup> | 16.12.2020 | 01.01.2022 | eingefügt | 2021/12-08 |
+| § 3 Abs. 1 | 27.04.2022 | 01.07.2022 | geändert | 2022/12-04 |
+| § 3 Abs. 2 | 27.04.2022 | 01.07.2022 | geändert | 2022/12-04 |
+| § 3 Abs. 4 | 27.04.2022 | 01.07.2022 | geändert | 2022/12-04 |
+| § 4 | 27.04.2022 | 01.07.2022 | Titel geändert | 2022/12-04 |
+| § 4 Abs. 1 | 27.04.2022 | 01.07.2022 | geändert | 2022/12-04 |
+| § 13 Abs. 1 | 27.04.2022 | 01.07.2022 | geändert | 2022/12-04 |
 | § 36 | 16.12.2020 | 01.01.2022 | aufgehoben | 2021/12-08 |
 
 [^1]: SR 210
