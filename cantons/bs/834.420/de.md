@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.420"
 title: "Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den Kanton Basel-Stadt"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211535/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219316/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2837"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Pflegeheimliste: RRB
 
 Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den
 Kanton Basel-Stadt
-Vom 12. Dezember 1995 (Stand 1. Januar 2022)
+Vom 12. Dezember 1995 (Stand 1. Juli 2022)
 Der Regierungsrat des Kantons Basel-Stadt erlässt,
 1. gestützt auf Art. 35 Abs. 2 lit. k und Art. 39 Abs. 3 des Bundesgesetzes über die Krankenversi cherung (KVG) vom 18. März 1994 1) sowie § 6 der Verordnung über die Krankenversicherung im
 Kanton Basel-Stadt (KVO) vom 7. November 1995 2), die Liste der Pflegeheime für den Kanton BaselStadt gemäss Anhang.
@@ -100,7 +100,7 @@ Suchtplätze
 Schützengasse 60
 4125 Riehen
 
-Psychiatrie
+Psychiatrieplätze
 
 Adullam Pflegezentrum Riehen
 
@@ -113,28 +113,27 @@ Plätze in Demenzabteilungen
 Plätze in psychogeriatrischen
 Pflegewohngruppen
 
-allgemeine Pflegeheimplätze
-
 150
 
 psychogeriatrische Plätze
 
-Plätze Total
+allgemeine Pflegeheimplätze
 
 Mittlere Strasse 15
 4056 Basel
 
 Adresse
 
-Adullam Pflegezentrum Basel 2)
+Adullam Pflegezentrum Basel 1)
 
 Pflegeheim
-1)
+
+Plätze Total
 
 Plätze in Pflegewohngruppen
 
-Anhang 1)
-Liste der Pflegeheime für den Kanton Basel-Stadt 2022
+Anhang
+Liste der Pflegeheime für den Kanton Basel-Stadt 2022 (Stand 1. Juli 2022)
 
 15
 
@@ -144,9 +143,7 @@ Liste der Pflegeheime für den Kanton Basel-Stadt 2022
 
 2
 
-Fassung vom 14. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 18.12.2021)
-
-2) Zusätzliche 30 Pflegeplätze sind auf der Pflegeheimliste Basel-Landschaft aufgeführt.
+1) Zusätzliche 30 Pflegeplätze sind auf der Pflegeheimliste Basel-Landschaft aufgeführt.
 
 1
 
@@ -210,7 +207,7 @@ Nichttarifplätze
 
 Suchtplätze
 
-Psychiatrie
+Psychiatrieplätze
 
 Plätze in Demenzabteilungen
 
@@ -257,6 +254,22 @@ Pflegeheimliste: RRB
 
 2
 
+Plätze in Demenzabteilungen
+
+Plätze in psychogeriatrischen
+Pflegewohngruppen
+
+Stadionstrasse 17
+4052 Basel
+
+63
+
+59
+
+4
+
+Casavita Vincentianum
+
 Nonnenweg 3
 4055 Basel
 
@@ -264,12 +277,14 @@ Nonnenweg 3
 
 42
 
+3
+
 Dandelion
 
 Sperrstrasse 100
 4057 Basel
 
-62
+65
 
 Kommunität Diakonissenhaus
 Riehen
@@ -290,32 +305,23 @@ Albert Oeri-Strasse 7
 
 58
 
-Nichttarifplätze
+62
 
-Casavita Vincentianum
+Entlastungsplätze
+
+Casavita Lehenmatt
 
 Suchtplätze
 
-59
+6
 
-Psychiatrie
+Psychiatrieplätze
 
-63
-
-Plätze in Demenzabteilungen
-
-Stadionstrasse 17
-4052 Basel
-
-Plätze in psychogeriatrischen
-Pflegewohngruppen
-
-Casavita Lehenmatt
+66
 
 psychogeriatrische Plätze
 
 allgemeine Pflegeheimplätze
-66
 
 Plätze in Pflegewohngruppen
 
@@ -329,22 +335,15 @@ Burgfelderstrasse 188
 Pflegeheim
 Casavita Kannenfeld
 
-Entlastungsplätze
+Nichttarifplätze
 
 Anhang 834.420
 
 Pflegeheimliste: RRB
 
-6
-
-4
-
-3
-60
-
 1
 
-2
+3
 
 4
 
@@ -372,13 +371,13 @@ Alterspflegeheim Humanitas
 Rauracherstrasse 111
 4125 Riehen
 
-115
-
 111
+
+107
 
 4
 
-irides AG Pflegezentrum3
+irides AG Pflegezentrum 2)
 
 Hohe Strasse 30
 4126 Bettingen
@@ -387,7 +386,7 @@ Hohe Strasse 30
 
 64
 
-3
+2)
 
 Nichttarifplätze
 
@@ -402,7 +401,7 @@ Suchtplätze
 
 Gustav Benz-Haus
 
-Psychiatrie
+Psychiatrieplätze
 
 12
 
@@ -490,7 +489,7 @@ Suchtplätze
 psychogeriatrische Plätze
 14
 
-Psychiatrie
+Psychiatrieplätze
 
 Plätze in Pflegewohngruppen
 7
@@ -542,6 +541,25 @@ Pflegeheimliste: RRB
 
 5
 
+Anhang 834.420
+
+Plätze in Demenzabteilungen
+
+Plätze in psychogeriatrischen
+Pflegewohngruppen
+
+Chrischonarain 131
+4126 Bettingen
+
+36
+
+34
+
+2
+
+Pflegewohnheim
+St. Christophorus
+
 Dorfstrasse 38
 4057 Basel
 
@@ -577,57 +595,42 @@ Sternengasse 27
 
 58
 
+10
+
 Nichttarifplätze
 
-Pflegewohnheim
-St. Christophorus
+Pflegeheim St. Chrischona
+
+Entlastungsplätze
+
+3
 
 Suchtplätze
 
-34
+94
 
-Psychiatrie
+Psychiatrieplätze
 
-36
-
-Plätze in Demenzabteilungen
-
-Chrischonarain 131
-4126 Bettingen
-
-Plätze in psychogeriatrischen
-Pflegewohngruppen
-
-Pflegeheim St. Chrischona
+97
 
 psychogeriatrische Plätze
 
 allgemeine Pflegeheimplätze
-94
 
-Plätze in Pflegewohngruppen
-
-Plätze Total
-97
-
-Adresse
 St. Jakobs-Strasse 201
 4052 Basel
 
-Pflegeheim
+Adresse
+
 Senevita Gellertblick
 
-Entlastungsplätze
+Pflegeheim
 
-Anhang 834.420
+Plätze Total
+
+Plätze in Pflegewohngruppen
 
 Pflegeheimliste: RRB
-
-3
-
-2
-
-10
 
 1
 
@@ -641,7 +644,7 @@ Nichttarifplätze
 
 Suchtplätze
 
-Psychiatrie
+Psychiatrieplätze
 
 Plätze in Demenzabteilungen
 
@@ -736,8 +739,8 @@ Plätze in Pflegewohngruppen
 Alterszentrum Wiesendamm
 Wiesendamm 20 / 22
 4057 Basel
-67
-58
+57
+48
 9
 
 Alterszentrum Zum Wasserturm
@@ -747,14 +750,14 @@ Giornicostrasse 144
 40
 
 Total
-3025
-2228
+3014
+2214
 
 Plätze in psychogeriatrischen
 Pflegewohngruppen
 Plätze in Demenzabteilungen
 
-Psychiatrie
+Psychiatrieplätze
 Suchtplätze
 Entlastungsplätze
 Nichttarifplätze
@@ -772,10 +775,10 @@ Anhang 834.420
 
 189
 27
-167
+169
 23
 24
-21
-179
+36
+165
 
 8
