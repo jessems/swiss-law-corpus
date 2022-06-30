@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.113"
 title: "Verordnung über die Arbeitszeit des Staatspersonals"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/74731/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219561/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14814"
 format: "pdf"
 ---
@@ -27,36 +27,35 @@ verordnet:
 Gegenstand
 die Mitarbeiterinnen und Mitarbeiter aller Stufen der Verwaltung und Geltungsbereich
 und Gerichte.
-2
-Sie gilt sinngemäss auch für die selbständigen öffentlichrechtlichen Anstalten, soweit für diese keine besonderen Regelungen
+2 Sie gilt sinngemäss auch für die selbständigen öffentlichrechtlichen Anstalten, soweit für diese keine besonderen Regelungen
 oder Vereinbarungen gelten.
 3 Vorbehalten bleiben besondere Regelungen.
 
 §2
-1 Die Arbeit wird je nach den betrieblichen Erfordernissen mit fester
-Grundsätze
+Die Arbeit wird je nach den betrieblichen Erfordernissen mit fester Grundsätze
 oder mit flexibler Arbeitszeit erbracht. Die Arbeitszeitmodelle stehen für Vollzeit- und Teilzeitbeschäftigte offen.
 2 Bei der Umsetzung hat die Sicherstellung des Betriebes und der
 öffentlichen Dienste Vorrang. Individuelle Bedürfnisse sollen wenn
 immer möglich bei der Gestaltung der Arbeitszeit berücksichtigt
 werden.
+1
 
 Amtsblatt 2010, S. 1759
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2023
 
 1
 
 180.113
 
 Arbeitszeitverordnung
-
 3 Die Dienststellen legen unter Einbezug der Mitarbeiterinnen und
 Mitarbeiter und mit Genehmigung des zuständigen Departementes
 bzw. des Obergerichtes oder der Staatskanzlei die Arbeitszeitmodelle fest, die für sie Geltung haben. Der Regierungsrat bzw. das
 Obergericht sowie die Departemente bzw. die Staatskanzlei können die Anwendung bestimmter Arbeitszeitmodelle anordnen.
-4 Der zuständige Personaldienst ist über die angewendeten Arbeitszeitmodelle zu informieren.
+4
+Der zuständige Personaldienst ist über die angewendeten Arbeitszeitmodelle zu informieren.
 5 Vorgesetzte Stelle im Sinne dieser Verordnung ist die Dienststellenleitung, für diese das zuständige Departement bzw. das Obergericht oder die Staatskanzlei, sofern nichts anderes geregelt ist. Sie
 kann einzelne Vollzugsaufgaben an direkte Vorgesetzte delegieren,
 insbesondere die Absprache von An- und Abwesenheiten oder die
@@ -81,12 +80,12 @@ Verordnung flexibel gestaltet werden.
 2 Die Arbeit ist grundsätzlich von Montag bis Freitag zwischen 6.00
 Uhr und 20.00 Uhr zu leisten. Im Einvernehmen mit der vorgesetzten Stelle kann auch am Samstag oder an Sonn- und Feiertagen,
 ausserhalb dieser Zeiten oder ausnahmsweise mehr als 12 Stunden täglich gearbeitet werden.
-3 Soweit es der Dienstbetrieb zulässt, kann täglich eine bezahlte
+3
+Soweit es der Dienstbetrieb zulässt, kann täglich eine bezahlte
 Pause von maximal 15 Minuten im Arbeitsumfeld erfolgen. Dauert
-die tägliche Arbeitszeit mehr als sechs Stunden, muss eine Mittagspause oder eine vergleichbare Arbeitsunterbrechung von mindestens 45 Minuten bezogen werden. Sie wird nicht als Arbeitszeit
-angerechnet. Weitere unbezahlte Pausen können bezogen werden,
-soweit es die dienstlichen Verhältnisse zulassen. Vorbehalten bleiben Arbeitszeiten, die an eine Schicht oder an einen Spezialeinsatz
-gebunden sind. Rauchpausen gelten nicht als Arbeitszeit.
+die tägliche Arbeitszeit mehr als sechs Stunden, muss ei-ne Mittagspause oder eine vergleichbare Arbeitsunterbrechung von mindestens 30 Minuten bezogen werden. 3) Sie wird nicht als Arbeitszeit angerechnet. Weitere unbezahlte Pausen können bezogen
+werden, soweit es die dienstlichen Verhältnisse zulassen. Vorbehalten bleiben Arbeitszeiten, die an eine Schicht oder an einen
+Spezialeinsatz gebunden sind. Rauchpausen gelten nicht als Arbeitszeit.
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -116,8 +115,7 @@ und Mitarbeitern flexible Arbeitszeiten angeboten.
 2
 Auf der Basis einer 42-Stunden-Woche beträgt die tägliche Sollarbeitszeit für Vollzeitbeschäftigte 8 Stunden 24 Minuten sowie eine allfällige vom Regierungsrat beschlossene Vorholzeit. Diese
 kann bei der flexiblen Arbeitszeit im Durchschnitt der Abrechnungsperiode erbracht werden. Bei einem Teilzeitpensum reduzieren sich die Sollarbeitszeiten entsprechend dem Beschäftigungsgrad.
-3
-Ein positiver oder negativer Zeitsaldo errechnet sich aus der Differenz zwischen der tatsächlich geleisteten Arbeitszeit und der
+3 Ein positiver oder negativer Zeitsaldo errechnet sich aus der Differenz zwischen der tatsächlich geleisteten Arbeitszeit und der
 durchschnittlichen täglichen Sollarbeitszeit.
 4 Die flexible Arbeitszeit setzt die Erfassung der Arbeitszeit voraus.
 1
@@ -138,11 +136,12 @@ Schaffhauser Rechtsbuch 1997
 180.113
 
 Arbeitszeitverordnung
-
 jahr dürfen insgesamt höchstens 25 Arbeitstage kompensiert werden.
-3 Ein negativer Zeitsaldo kann mit Ferientagen, Überstunden oder
+3
+Ein negativer Zeitsaldo kann mit Ferientagen, Überstunden oder
 durch Leistung zusätzlicher Arbeitsstunden ausgeglichen werden.
 §7
+
 Zeitsaldo
 
 Zeitguthaben, welche am Ende der Abrechnungsperiode die Maximalzahl an Plusstunden überschreiten, verfallen. Die vorgesetzte
@@ -161,9 +160,11 @@ Ein positiver Saldo wird ohne Zuschlag finanziell abgegolten,
 wenn ein Abbau der Plusstunden aus dienstlichen Gründen, wegen
 Krankheit oder Unfall bis zum Austritt nicht möglich war. Mitarbeiterinnen und Mitarbeitern ab Lohnband 12 oder mit einem Jahresgrundlohn über Fr. 130'000.-- wird in der Regel keine Mehrzeit
 ausbezahlt. Über Ausnahmen entscheidet der Regierungsrat.
-5 Besteht beim Austritt ein negativer Saldo, wird der letzte Lohn gekürzt bzw. der zu viel ausgerichtete Lohn zurückgefordert, sofern
+5
+Besteht beim Austritt ein negativer Saldo, wird der letzte Lohn gekürzt bzw. der zu viel ausgerichtete Lohn zurückgefordert, sofern
 keine Verrechnung mit Überstunden oder Ferienguthaben erfolgt.
-6 Die Eckwerte des Zeitsaldos gelten unabhängig vom Beschäftigungsgrad auch für Teilzeitbeschäftigte.
+6
+Die Eckwerte des Zeitsaldos gelten unabhängig vom Beschäftigungsgrad auch für Teilzeitbeschäftigte.
 1
 
 II. Gleitende Arbeitszeit
@@ -173,10 +174,10 @@ Arbeitszeit
 
 4
 
-1
-Die gleitende Arbeitszeit kann von Mitarbeiterinnen und Mitarbeitern genutzt werden, die nicht nach festen Einsatzplänen arbeiten
+1 Die gleitende Arbeitszeit kann von Mitarbeiterinnen und Mitarbeitern genutzt werden, die nicht nach festen Einsatzplänen arbeiten
 und keine Jahresarbeitszeit nutzen.
-2 Abrechnungsperiode ist der Kalendermonat.
+2
+Abrechnungsperiode ist der Kalendermonat.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -186,7 +187,8 @@ Arbeitszeitverordnung
 
 3 Der positive oder negative Gleitzeitsaldo darf am Monatsende
 nicht mehr als 30 Stunden betragen.
-4 Überschreitet der negative Gleitzeitsaldo am Monatsende 30
+4
+Überschreitet der negative Gleitzeitsaldo am Monatsende 30
 Stunden, ist die darüber hinausgehende Zeit im Folgemonat durch
 entsprechende Arbeitszeit auszugleichen. Am Ende des zweiten
 Monats sowie am Jahresende erfolgt eine Verrechnung mit dem
@@ -194,8 +196,8 @@ Lohn, mit Überstunden oder Ferienguthaben.
 
 III. Jahresarbeitszeit
 §9
-1 Mit der Jahresarbeitszeit soll eine möglichst hohe Flexibilität bei
-Grundsätze der
+1
+Mit der Jahresarbeitszeit soll eine möglichst hohe Flexibilität bei Grundsätze der
 der Gestaltung der Arbeitszeit erreicht werden. Diese soll an allfäl- Jahresarbeitslige Schwankungen der Arbeitsbelastung während des Jahres so- zeit
 wie an die unterschiedlichen Bedürfnisse der Mitarbeiterinnen und
 Mitarbeiter angepasst werden.
@@ -211,13 +213,13 @@ Der positive oder negative Zeitsaldo darf am Ende der Abrechnungsperiode nicht m
 nichts anderes geregelt oder vereinbart ist.
 
 § 10
-1 Die jährliche Sollarbeitszeit für Vollzeitbeschäftigte ergibt sich
-Jährliche Solldurch Multiplikation der Arbeitstage mit der täglichen Sollarbeits- arbeitszeit
+Die jährliche Sollarbeitszeit für Vollzeitbeschäftigte ergibt sich Jährliche Solldurch Multiplikation der Arbeitstage mit der täglichen Sollarbeits- arbeitszeit
 zeit, unter Berücksichtigung der arbeitsfreien Tage gemäss § 33
 der Personalverordnung sowie einer allfälligen Vorholzeit. Die jährliche Sollarbeitszeit für Teilzeitbeschäftigte wird umgerechnet auf
 den Beschäftigungsgrad.
 2 Das Personalamt gibt jährlich die zu leistende Sollarbeitszeit für
 Vollzeitbeschäftigte bekannt.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -233,8 +235,7 @@ Jahresplanung
 und Ampelsteuerung
 
 Die Vorgesetzten erarbeiten mit ihren Mitarbeiterinnen und Mitarbeitern auf Jahresanfang für diejenigen Bereiche eine Jahresplanung, in denen gewisse Schwankungen vorhersehbar sind.
-2
-Die Bewirtschaftung der Arbeitszeit während des Jahres erfolgt
+2 Die Bewirtschaftung der Arbeitszeit während des Jahres erfolgt
 mit der so genannten Ampelsteuerung.
 3 Es werden Warngrenzen festgelegt, bei deren Überschreitung die
 vorgesetzte Stelle und Mitarbeiterinnen und Mitarbeiter gemeinsam
@@ -273,7 +274,8 @@ Massnahmen zum Abbau
 der Minusstunden in Absprache mit der vorgesetzten
 Stelle erforderlich
 
-5 Während des Jahres sind auch Schwankungen über die roten
+5
+Während des Jahres sind auch Schwankungen über die roten
 Grenzen hinaus grundsätzlich möglich, verlangen jedoch zwingend
 ein Gespräch zwischen der vorgesetzten Stelle und Mitarbeiterinnen und Mitarbeitern betreffend Abbau der Plus- oder Minusstunden.
 
@@ -283,12 +285,12 @@ Abwesenheiten
 
 6
 
-1
 Persönliche Verrichtungen gelten grundsätzlich nicht als Arbeitszeit.
-2 Arzt- und Zahnarztbesuche sowie Therapien gelten nicht als Arbeitszeit. Für Arztbesuche und Therapien als Folge von Berufsunfällen wird die benötigte Zeit als Arbeitszeit angerechnet; sie sind
+2
+Arzt- und Zahnarztbesuche sowie Therapien gelten nicht als Arbeitszeit. Für Arztbesuche und Therapien als Folge von Berufsunfällen wird die benötigte Zeit als Arbeitszeit angerechnet; sie sind
 nach Möglichkeit auf Randzeiten zu legen. 2)
 3 Folgende Abwesenheiten gelten als Arbeitszeit: Ferien, bezahlter
-Urlaub, Kurzurlaub gemäss § 40 der Personalverordnung, Krank-
+Urlaub, Kurzurlaub gemäss § 40 der Personalverordnung, Krank1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -297,21 +299,22 @@ Arbeitszeitverordnung
 180.113
 
 heit, Unfall, Militärdienst, Zivildienst und andere bezahlte Dienstpflichten gemäss § 45 der Personalverordnung.
-4 Für diese Abwesenheiten ist die Arbeitszeit jeweils auf Grund der
+4
+Für diese Abwesenheiten ist die Arbeitszeit jeweils auf Grund der
 täglichen Sollarbeitszeit zu erfassen. Bei Krankheit wird die geplante Arbeitszeit erfasst. Wenn durch ärztliches Zeugnis der Beschäftigungsgrad reduziert wird, darf die Summe der für Abwesenheiten
 gutgeschriebenen sowie der geleisteten Arbeitszeit pro Woche die
 wöchentliche Sollarbeitszeit nicht übersteigen.
 5 Abwesenheiten infolge Aus- und Weiterbildung sowie Tagungen
 einschliesslich Reisezeit sind mit der effektiven Zeit, jedoch im Maximum mit der Sollarbeitszeit zu erfassen.
-6 Der zuständige Personaldienst kann Richtlinien zur Zeiterfassung
+6
+Der zuständige Personaldienst kann Richtlinien zur Zeiterfassung
 erlassen.
 § 13
-1 Die Erfassung der Arbeitszeit erfolgt in der Regel mit technischen
-Zeiterfassung
+1
+Die Erfassung der Arbeitszeit erfolgt in der Regel mit technischen Zeiterfassung
 Mitteln. Wo dies aus organisatorischen oder wirtschaftlichen Grün- und individuelden nicht möglich oder sinnvoll ist, ist eine manuelle Zeiterfassung les Arbeitszeitkonto
 zulässig.
-2
-Zu erfassen sind jeder Arbeitsbeginn und jedes Arbeitsende sowie Arbeitsunterbrüche mit Ausnahme bezahlter Pausen. Dienstliche und andere bezahlte Abwesenheiten, an Samstagen, Sonnund Feiertagen sowie ausserhalb des Tagesrahmens oder des Arbeitsplatzes geleistete Arbeitszeit kann mit Zustimmung der vorgesetzten Stelle auf den Arbeitszeitsaldo angerechnet werden.
+2 Zu erfassen sind jeder Arbeitsbeginn und jedes Arbeitsende sowie Arbeitsunterbrüche mit Ausnahme bezahlter Pausen. Dienstliche und andere bezahlte Abwesenheiten, an Samstagen, Sonnund Feiertagen sowie ausserhalb des Tagesrahmens oder des Arbeitsplatzes geleistete Arbeitszeit kann mit Zustimmung der vorgesetzten Stelle auf den Arbeitszeitsaldo angerechnet werden.
 3 Für alle Mitarbeiterinnen und Mitarbeiter wird ein individuelles Arbeitszeitkonto geführt. Die Information der Mitarbeiterinnen und
 Mitarbeiter über den Stand des Arbeitszeitkontos ist sicherzustellen.
 4
@@ -319,12 +322,14 @@ Korrekturen in der Zeiterfassung müssen von der vorgesetzten
 Stelle genehmigt werden.
 5 Missbräuche bei der Zeiterfassung werden geahndet. Angeordnet
 werden können insbesondere Einschränkungen bei der Arbeitszeitgestaltung und Massnahmen nach Art. 41 des Personalgesetzes.
-6 Der zuständige Personaldienst kann Einblick nehmen in das Arbeitszeitkonto.
+6
+Der zuständige Personaldienst kann Einblick nehmen in das Arbeitszeitkonto.
 
 § 14
-1 Geeignete Dienststellen können mit Zustimmung des zuständigen
-LeistungsDepartementes oder des Obergerichtes eine Zeit- und Leistungser- erfassung
+Geeignete Dienststellen können mit Zustimmung des zuständigen LeistungsDepartementes oder des Obergerichtes eine Zeit- und Leistungser- erfassung
 fassung führen.
+
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -335,7 +340,6 @@ Schaffhauser Rechtsbuch 1997
 180.113
 
 Arbeitszeitverordnung
-
 2
 
 Das Finanzdepartement kann dazu Richtlinien erlassen.
@@ -345,12 +349,14 @@ Das Finanzdepartement kann dazu Richtlinien erlassen.
 Definition der
 Überstundenarbeit
 
-1 Überstundenarbeit ist bei Mitarbeiterinnen und Mitarbeitern mit
+1
+Überstundenarbeit ist bei Mitarbeiterinnen und Mitarbeitern mit
 flexibler Arbeitszeit die
 a) über den nicht übertragbaren Zeitsaldo hinaus angeordnete Arbeitszeit;
 b) an Samstagen, Sonntagen, Feiertagen gemäss § 33 der Personalverordnung und vom Regierungsrat beschlossenen Vorholtagen und an den übrigen Tagen zwischen 20.00 Uhr und
 06.00 Uhr angeordnete Arbeitszeit.
-2 Nicht als Überstundenarbeit im Sinne von Abs. 1 gelten insbesondere
+2
+Nicht als Überstundenarbeit im Sinne von Abs. 1 gelten insbesondere
 a) Mehrzeitleistungen im Rahmen der flexiblen Arbeitszeitvarianten;
 b) die im Einvernehmen mit der vorgesetzten Stelle freiwillig an
 den betreffenden Tagen oder Zeiten geleistete Arbeit.
@@ -392,23 +398,29 @@ das Gleitzeitreglement vom 10. Januar 1989.
 stimmung
 die Arbeitszeit gelten weiter, soweit sie § 31 der Personalverordnung und dieser Verordnung nicht widersprechen und nicht durch
 eine neue Regelung abgelöst werden.
-3 Für Mitarbeiterinnen und Mitarbeiter, welche bereits die gleitende
+3
+Für Mitarbeiterinnen und Mitarbeiter, welche bereits die gleitende
 Arbeitszeit nutzen, gelten die entsprechenden Bestimmungen dieser Verordnung. Der bestehende Gleitzeitsaldo wird übertragen.
-4 Der Entscheid über die Einführung der Jahresarbeitszeit richtet
+4
+Der Entscheid über die Einführung der Jahresarbeitszeit richtet
 sich nach § 2 Abs. 3.
 
 § 19
-1 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 Inkrafttreten
-2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+1
+2
 
 Fussnoten:
 1) Amtsblatt 2010, S. 1759.
 2) Fassung gemäss RRB vom 14. August 2018, in Kraft getreten am
 1. Januar 2019 (Amtsblatt 2018, S. 2027).
+3) Fassung gemäss RRB vom 28. Juni 2022, in Kraft getreten am
+1. Juli 2022 (Amtsblatt 2022, S. 1227).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2019
+1/2023
 
 9
