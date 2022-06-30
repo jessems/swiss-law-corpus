@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/2"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/2/versions/1723/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/2/versions/2312/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6744"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsgesetz; RVOG)
 
-Vom 02.05.2004 (Stand 01.09.2014)
+Vom 02.05.2004 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2004)
 
@@ -37,7 +37,7 @@ Vom 02.05.2004 (Stand 01.09.2014)
 
 <sup>1</sup> Der Regierungsrat, die Departemente und die Staatskanzlei führen aufeinander abgestimmte Planungen ihrer Tätigkeiten. Diese dienen der Festlegung der strategischen und der operativen Vorgaben sowie der Steuerung und Kontrolle bei der Umsetzung.
 
-<sup>2</sup> Die Planungen nennen die Ziele und deren Prioritäten. Der Regierungsrat sorgt für die Abstimmung mit der Finanzplanung gemäss dem Finanzhaushaltgesetz.[^1]
+<sup>2</sup> Die Planungen nennen die Ziele und deren Prioritäten. Der Regierungsrat sorgt für die Abstimmung mit der Integrierten Aufgaben- und Finanzplanung gemäss dem Finanzhaushaltgesetz[^1]. \*
 
 <sup>3</sup> Der Regierungsrat legt dem Landrat spätestens bis zur ordentlichen Beratung des Budgets sein Legislaturprogramm, welches auf den Planungen gemäss dieser Bestimmung beruht, zur Genehmigung vor; er erstattet zugleich Bericht über die Verwirklichung des für die vorangehende Legislatur erstellten Programmes. \*
 
@@ -288,12 +288,14 @@ SBE IX/2 113
 | 04.05.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 36 |
 | 04.05.2014 | 01.09.2014 | Art. 27 Abs. 2 | geändert | SBE 2014 36 |
 | 04.05.2014 | 01.09.2014 | Art. 29 Abs. 2 | geändert | SBE 2014 36 |
+| 01.05.2022 | 01.07.2022 | Art. 3 Abs. 2 | geändert | SBE 2022 30 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.2004 | 07.05.2006 | Erstfassung | SBE IX/2 113 |
+| Art. 3 Abs. 2 | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 30 |
 | Art. 3 Abs. 3 | 01.05.2011 | 01.01.2012 | geändert | SBE XII/2 88 |
 | Art. 3 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 36 |
 | Art. 4 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 36 |
