@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/408"
 title: "Ordinanza del 18 giugno 2010 sulla comunicazione per via elettronica nell'ambito di procedimenti amministrativi (OCE-PA)"
 short: "OCE-PA"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2010-408-20170101-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2010-408-20220701-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>sulla comunicazione per via elettronica<br>nell’ambito di procedimenti amministrativi
 
-(OCE-PA)**[^1]**
+(OCE-PA)[^1]
 
-del 18 giugno 2010 (Stato 1° gennaio 2017)
+del 18 giugno 2010 (Stato 1° luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -47,7 +47,7 @@ Sono riconosciute le piattaforme di trasmissione riconosciute conformemente all�
 
 <sup>1</sup> Gli atti scritti possono essere comunicati per via elettronica a qualsiasi autorità.
 
-<sup>2</sup> e <sup>3</sup> … [^5]
+<sup>2</sup> e <sup>3</sup> ... [^5]
 
 ###### Art. 4 Lista
 
@@ -64,7 +64,7 @@ Per ogni autorità la lista indica:
 - e. singoli tipi di atti da trasmettere, oltre che per via elettronica, anche su carta;
 - f.[^6] l’indirizzo al quale figurano i certificati muniti di chiavi crittografiche pubbliche che devono essere utilizzati per la cifratura di atti scritti trasmessi all’autorità e per la verifica della firma elettronica dell’autorità.
 
-<sup>3</sup> …[^7]
+<sup>3</sup> ...[^7]
 
 <sup>4</sup> La Cancelleria federale può disciplinare la registrazione e l’aggiornamento delle iscrizioni.
 
@@ -134,15 +134,9 @@ In deroga al capoverso 2 lettera b, non è necessario che il momento della notif
 
 <sup>3</sup> Le decisioni sono trasmesse in formato PDF/A, gli allegati in formato PDF. Le fatture elettroniche aventi carattere di decisione sono trasmesse in formato PDF e come dati strutturati.[^15]
 
-<sup>4</sup> Le decisioni sono provviste di una firma elettronica qualificata (art. 2 lett. e FiEle[^16]).[^17]
+<sup>4</sup> Le decisioni sono provviste di un sigillo elettronico regolamentato o una firma elettronica qualificata (art. 2 lett. d ed e FiEle[^16]).[^17]
 
-<sup>5</sup>
-
-Possono essere provviste di un sigillo elettronico regolamentato (art. 2 lett. d FiEle):
-
-- a. le copie elettroniche delle decisioni;
-- b. le decisioni emanate tramite una procedura automatizzata e che in ragione del loro elevato numero non possono essere firmate singolarmente da un rappresentante dell’autorità (notificazione collettiva di decisioni);
-- c. le fatture elettroniche aventi carattere di decisione; su tali fatture il sigillo elettronico regolamentato può essere apposto, su mandato dell’autorità competente, dagli abituali fornitori di servizi per lo scambio elettronico di fatture.[^18]
+<sup>5</sup> ...[^18]
 
 <sup>6</sup> ...[^19]
 
@@ -205,26 +199,26 @@ Per le decisioni notificate collettivamente e le fatture elettroniche aventi car
 
 [^1]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° dic. 2012 (RU 2012 6069).
 [^2]: RS 172.021
-[^3]: Nuovo testo giusta il n. II 2 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^3]: Nuovo testo giusta l’all. n. II 2 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
 [^4]: RS 272.1
 [^5]: Vedi art. 15 cpv. 2.
-[^6]: Nuovo testo giusta il n. II 2 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^6]: Nuovo testo giusta l’all. n. II 2 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
 [^7]: Vedi art. 15 cpv. 2.
-[^8]: Introdotto dal n. II 2 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^9]: Nuovo testo giusta il n. II 2 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^10]: Nuovo testo giusta il n. II 2 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^8]: Introdotto dall’all. n. II 2 all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^9]: Nuovo testo giusta l’all. n. II 2 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^10]: Nuovo testo giusta l’all. n. II 2 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
 [^11]: RS 943.03
 [^12]: Introdotto dal n. I dell’O del 21 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4243).
 [^13]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° dic. 2012 (RU 2012 6069).
 [^14]: Introdotto dal n. I dell’O del 21 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4243).
 [^15]: Nuovo testo giusta il n. I dell’O del 21 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4243).
 [^16]: RS 943.03
-[^17]: Nuovo testo giusta il n. II 2 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^18]: Nuovo testo giusta il n. II 2 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^17]: Nuovo testo giusta il n. I dell’O del 18 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 314).
+[^18]: Abrogato dal n. I dell’O del 18 mag. 2022, con effetto dal 1° lug. 2022 (RU 2022 314).
 [^19]: Introdotto dal n. I dell’O del 31 ott. 2012 (RU 2012 6069). Abrogato dal n. I dell’O del 21 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4243).
 [^20]: Introdotto dal n. I dell’O del 31 ott. 2012 (RU 2012 6069). Nuovo testo giusta il n. I dell’O del 21 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4243).
 [^21]: Introdotto dal n. I dell’O del 21 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4243).
 [^22]: [RU 2007 5093]
 [^23]: La mod. può essere consultata alla RU 2010 3031.
-[^24]: Introdotto dal n. II 2 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^24]: Introdotto dall’all. n. II 2 all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
 [^25]: RS 943.03
