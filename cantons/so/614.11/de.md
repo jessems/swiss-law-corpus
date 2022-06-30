@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.11"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2022-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/5228/show_as_json"
+version: "2022-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/5229/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14917"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Staats- und Gemeindesteuern
 
 (Steuergesetz)
 
-Vom 01.12.1985 (Stand 01.01.2022)
+Vom 01.12.1985 (Stand 01.07.2022)
 
 Der Kantonsrat von Solothurn
 
@@ -1740,6 +1740,8 @@ Für Vermögen ab 3'000'000 Franken beträgt die Steuer 1,3 Promille.
 ###### § 136 3. Eröffnung
 
 <sup>1</sup> Verfügungen und Entscheide werden dem Steuerpflichtigen schriftlich eröffnet und müssen eine Rechtsmittelbelehrung enthalten.
+
+<sup>1<sup>bis</sup></sup> Die Zustellung von Verfügungen und Entscheiden, für welche ein Zustellnachweis erbracht werden soll, erfolgt grundsätzlich durch eingeschriebene Postsendung oder auf andere Weise gegen Empfangsbestätigung. Der Regierungsrat kann durch Verordnung Ausnahmen vorsehen und die Einzelheiten, namentlich unter welchen Voraussetzungen eine Form der Zustellung zulässig ist, regeln.\*
 
 <sup>2</sup> Ist der Aufenthalt eines Steuerpflichtigen unbekannt oder befindet er sich im Ausland, ohne in der Schweiz einen Vertreter zu haben, so kann ihm eine Verfügung oder ein Entscheid rechtswirksam durch Publikation im Amtsblatt eröffnet werden.
 
@@ -3909,6 +3911,7 @@ GS 90, 185
 | 02.09.2020 | 01.01.2021 | § 159 Abs. 1 | geändert | GS 2020, 46 |
 | 02.09.2020 | 01.01.2021 | § 159 Abs. 2 | geändert | GS 2020, 46 |
 | 02.09.2020 | 01.01.2021 | § 159 Abs. 3 | aufgehoben | GS 2020, 46 |
+| 06.07.2021 | 01.07.2022 | § 136 Abs. 1<sup>bis</sup> | eingefügt | GS 2021, 27 |
 | 26.01.2022 | 01.01.2022 | § 32 Abs. 1, q) | eingefügt | GS 2022, 2 |
 | 26.01.2022 | 01.01.2022 | § 34 Abs. 1, f) | eingefügt | GS 2022, 2 |
 | 26.01.2022 | 01.01.2022 | § 34 Abs. 2 | geändert | GS 2022, 2 |
@@ -4434,6 +4437,7 @@ GS 90, 185
 | § 133 Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 133 Abs. 1 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
 | § 133 Abs. 3 | 12.06.1994 | 01.01.1995 | geändert | - |
+| § 136 Abs. 1<sup>bis</sup> | 06.07.2021 | 01.07.2022 | eingefügt | GS 2021, 27 |
 | § 138 Abs. 1 | 04.05.2005 | 01.01.2006 | geändert | - |
 | § 138 Abs. 2 | 22.05.2002 | 01.01.2004 | geändert | - |
 | § 138 Abs. 3 | 22.05.2002 | 01.01.2004 | geändert | - |
