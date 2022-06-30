@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/741"
 title: "Ordonnance du 23 novembre 2016 relative à la loi sur l'encouragement et la coordination des hautes écoles (O-LEHE)"
 short: "O-LEHE"
 lang: "fr"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20200401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-741-20200401-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2016-741-20220701-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à la loi sur l’encouragement <br>et la coordination de
 
 (O-LEHE)
 
-du 23 novembre 2016 (Etat le 1<sup>er</sup> avril 2020)
+du 23 novembre 2016 (Etat le 1<sup>er</sup> juillet 2022)
 
 Le Conseil fédéral suisse,
 
@@ -213,7 +213,7 @@ Elles sont versées en trois tranches:
 - b. 40 % du montant annuel calculé sur la base de la contribution de base de l’année précédente est versé en milieu d’année;
 - c. le reste est versé après entrée en force de la décision relative à la répartition des contributions de base, calculée sur la base des contributions de base de l’année en cours.
 
-<sup>3</sup> En cas de cessation de l’allocation de contributions de base, le canton qui aura été privé d’une contribution annuelle au sens de l’art. 14 de la loi du 8 octobre 1999 sur l’aide aux universités[^5] et des dispositions d’exécution y relatives se verra verser une dernière contribution selon lesdites dispositions, indexée sur le renchérissement.
+<sup>3</sup> …[^5]
 
 ## Section 4[^6] Adaptation des contributions de base en cas d’écart par rapport aux prévisions de renchérissement
 
@@ -775,7 +775,7 @@ Dans l’enveloppe disponible pour les contributions de base, les fonds de cohé
 [^2]: Nouvelle expression selon l’annexe ch. 3 de l’O du 15 nov. 2017 sur l’encouragement de la recherche et de l’innovation, en vigueur depuis le 1er janv. 2018 (RO 2017 6607). Il a été tenu compte de cette mod. dans tout le texte.
 [^3]: Nouvelle expression selon l’annexe ch. 3 de l’O du 15 nov. 2017 sur l’encouragement de la recherche et de l’innovation, en vigueur depuis le 1er janv. 2018 (RO 2017 6607). Il a été tenu compte de cette mod. dans tout le texte.
 [^4]: RS 414.205.5
-[^5]: RO 2000 948
+[^5]: Abrogé par le ch. I de l’O du 3 juin 2022, avec effet au 1er juil. 2022 (RO 2022 340).
 [^6]: Introduite par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2020 (RO 2018 4913).
 [^7]: L’indice actuel des prix de la construction, TVA comprise, est publié sur le site de l’Office fédéral de la statistique: www.bfs.admin.ch > Trouver des statistiques > 05 Prix > Prix de la construction > L’indice des prix de la construction.
 [^8]: Le taux d’intérêt de référence est publié sur le site de l’Office fédéral du logement: www.bwo.admin.ch > Droit du bail > Taux de référence.

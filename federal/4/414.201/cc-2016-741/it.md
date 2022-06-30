@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/741"
 title: "Ordinanza del 23 novembre 2016 concernente la legge sulla promozione e sul coordinamento del settore universitario svizzero (O-LPSU)"
 short: "O-LPSU"
 lang: "it"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20200401/it/xml/fedlex-data-admin-ch-eli-cc-2016-741-20200401-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2016-741-20220701-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la legge sulla promozione e sul coordinamento <br>del s
 
 (O-LPSU)
 
-del 23 novembre 2016 (Stato 1° aprile 2020)
+del 23 novembre 2016 (Stato 1° luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -213,7 +213,7 @@ Sono versati in tre rate:
 - b. il 40 per cento a metà dell’anno, calcolato secondo i sussidi di base dell’anno precedente;
 - c. l’importo residuo, calcolato secondo i sussidi di base dell’anno in corso, dopo il passaggio in giudicato della decisione sulla ripartizione dei sussidi di base.
 
-<sup>3</sup> Se non sono più concessi sussidi e a un Cantone non è stato versato un sussidio ai sensi dell’articolo 14 della legge dell’8 ottobre 1999[^5] sull’aiuto alle università e delle relative disposizioni esecutive, tale Cantone riceverà un ultimo sussidio al netto del rincaro secondo le prescrizioni menzionate.
+<sup>3</sup> ...[^5]
 
 ## Sezione 4:[^6] Adeguamento dei sussidi di base in caso di scostamento dalle previsioni sul rincaro
 
@@ -775,7 +775,7 @@ I sussidi di coesione corrispondono alle seguenti percentuali dei fondi disponib
 [^2]: Nuova espr. giusta l’all. n. 3 dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
 [^3]: Nuova espr. giusta l’all. n. 3 dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607). Di detta mod. é tenuto conto in tutto il presente testo.
 [^4]: RS 414.205.5
-[^5]: RU 2000 948
+[^5]: Abrogato dal n. I dell’O del 3 giu. 2022, con effetto dal 1° lug. 2022 (RU 2022 340).
 [^6]: Introdotta dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2020 (RU 2018 4913).
 [^7]: Per conoscere l’indice attuale dei prezzi (IVA inclusa) delle costruzioni consultare il sito dell’Ufficio federale di statistica www.bfs.admin.ch > Temi > Prezzi > Prezzi delle costruzioni > Indicatori.
 [^8]: Per conoscere il tasso di riferimento attuale consultare il sito www.bwo.admin.ch > Temi > Diritto di locazione > Tasso di riferimento.
