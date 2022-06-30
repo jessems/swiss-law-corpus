@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111.2"
 title: "Geschäftsordnung des Rats für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne"
 lang: "fr"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/134460/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/253785/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24096"
 format: "pdf"
 ---
@@ -16,12 +16,12 @@ format: "pdf"
 Règlement
 du Conseil des affaires francophones de l'arrondissement de
 Biel/Bienne * (RCAF)
-du 31.08.2006 (état au 01.06.2018)
+du 31.08.2006 (état au 01.07.2022)
 
 Le Conseil des affaires francophones de l'arrondissement de Biel/Bienne,
 vu les articles 40 et 41, alinéa 4 de la loi du 13 septembre 2004 sur le statut
-particulier du Jura bernois et sur la minorité francophone du district bilingue de
-Bienne (loi sur le statut particulier, LStP)1), *
+particulier du Jura bernois et sur la minorité francophone l’arrondissement de
+Biel/Bienne (loi sur le statut particulier, LStP)1), *
 arrête:
 
 1 Organisation du Conseil des affaires francophones de
@@ -33,8 +33,7 @@ Le Conseil des affaires francophones de l'arrondissement de Biel/Bienne
 (CAF) a son siège à Bienne (art. 41, al. 1 LStP). *
 
 1.2 Bureau du CAF *
-Art. 2
-Composition et élection du Bureau
+Art. 2 Composition et élection du Bureau
 1
 Le CAF élit tous les deux ans parmi ses membres son président ou sa présidente, son vice-président ou sa vice-présidente, ainsi que trois ou quatre
 autres membres qui composent ensemble le Bureau. *
@@ -61,8 +60,7 @@ RSB 102.1
 
 2
 
-Art. 3
-Préparation et organisation de l'élection
+Art. 3 Préparation et organisation de l'élection
 1
 Le président sortant ou la présidente sortante prépare et organise l'élection
 avec le soutien du secrétariat général. Il ou elle en fixe la date et le lieu et en voie la convocation aux membres du CAF au moins dix jours à l'avance. *
@@ -75,8 +73,7 @@ membre du CAF. *
 
 Les membres du CAF peuvent présenter des candidats et des candidates
 pour l'élection. *
-Art. 4
-Déroulement de l'élection
+Art. 4 Déroulement de l'élection
 1
 Le président sortant ou la présidente sortante ou, le cas échéant, le doyen ou
 la doyenne d'âge assume la présidence de la séance jusqu'à la fin de l'élection
@@ -105,23 +102,16 @@ La décision d’une élection à main levée est prise à la majorité absolue 
 membres du CAF. *
 
 1.3 Compétences de la présidence et du Bureau
-Art. 5
-Présidence
+Art. 5 Présidence
 1
 Le président ou la présidente
-a*
-b*
-c*
-d*
-e*
-
-convoque les membres du CAF aux séances;
-dirige les séances du CAF;
-représente le CAF à l'extérieur pour autant que cette tâche n'incombe pas
+a * convoque les membres du CAF aux séances;
+b * dirige les séances du CAF;
+c * représente le CAF à l'extérieur pour autant que cette tâche n'incombe pas
 à la Commission formation, santé-social;
-signe conjointement avec le secrétaire général ou la secrétaire générale
+d * signe conjointement avec le secrétaire général ou la secrétaire générale
 au nom du CAF;
-dirige le secrétariat général du CAF;
+e * dirige le secrétariat général du CAF;
 
 3
 
@@ -135,13 +125,10 @@ soit pas déléguée à un autre organe du CAF.
 Le vice-président ou la vice-présidente assume la suppléance du président ou
 de la présidente, le doyen ou la doyenne d'âge celle du vice-président ou de la
 vice-présidente.
-Art. 6
-Bureau
+Art. 6 Bureau
 1
 Le Bureau
-a*
-
-prépare toutes les affaires qui sont soumises au CAF et peut émettre des
+a * prépare toutes les affaires qui sont soumises au CAF et peut émettre des
 propositions;
 b * établit l'ordre du jour et arrête la date des séances du CAF;
 c * propose au CAF la composition de la Commission culture, de la Commission formation, santé-social et des commissions ad hoc;
@@ -155,7 +142,8 @@ lorsqu'il y a urgence et qu'il est impossible ou qu'il apparaît disproportionn�
 b * lorsqu'il renonce à prendre position sur une affaire parce qu'elle ne
 concerne pas spécifiquement la population francophone de l'arrondissement administratif de Biel/Bienne;
 c * lorsque le Plénum ou une commission lui cède sa compétence de préavis
-ou de décision.
+ou de décision;
+d * lorsqu'il s'agit d'affaires relatives à l'application de la loi fédérale du 5 octobre 2007 sur les langues nationales et la compréhension entre les communautés linguistiques (loi sur les langues, LLC)2).
 3
 Les décisions du Bureau au sens de l'alinéa 2 sont portées à la connaissance
 du CAF. *
@@ -163,42 +151,38 @@ du CAF. *
 
 Les membres du Bureau qui n'assument ni la présidence, ni la vice-présidence déterminent le résultat des votes en qualité de scrutateurs ou scrutatrices. *
 
-1.4 Droits et devoirs des membres du CAF *
-Art. 7
-1
-Chaque membre du CAF dispose du droit *
-a*
-b*
-c
-d
+2)
 
-de présenter des propositions sur les affaires traitées par le CAF;
-de proposer au CAF de traiter une affaire de son choix;
-de participer aux votes et aux élections, y compris de déposer des amendements et de proposer des candidats ou des candidates;
-de demander qu'une question controversée soit tranchée par un vote.
+RS 441.1
 
 102.111.2
 
 4
 
+1.4 Droits et devoirs des membres du CAF *
+Art. 7
+1
+Chaque membre du CAF dispose du droit *
+a * de présenter des propositions sur les affaires traitées par le CAF;
+b * de proposer au CAF de traiter une affaire de son choix;
+c
+de participer aux votes et aux élections, y compris de déposer des amendements et de proposer des candidats ou des candidates;
+d
+de demander qu'une question controversée soit tranchée par un vote.
 2
-
 Les membres du CAF sont soumis au secret de fonction. L'article 58, alinéa 1
-de la loi du 16 septembre 2004 sur le personnel (LPers)1) et l'article 43 de la loi
-du 4 juin 2013 sur le Grand Conseil (LGC)2) sont applicables par analogie. *
+de la loi du 16 septembre 2004 sur le personnel (LPers)3) et l'article 43 de la loi
+du 4 juin 2013 sur le Grand Conseil (LGC)4) sont applicables par analogie. *
 
 1.5 Séances du CAF *
-Art. 8
-Convocation
+Art. 8 Convocation
 1
 Le CAF se réunit au moins une fois par trimestre, sur convocation du président ou de la présidente. *
 2
 
 La convocation peut intervenir de plus
 
-a*
-
-à la demande d'une Direction cantonale, de la Chancellerie d'Etat ou
+a * à la demande d'une Direction cantonale, de la Chancellerie d'Etat ou
 d'une commune de l'arrondissement administratif de Biel/Bienne,
 b
 à la demande de deux membres au moins.
@@ -214,8 +198,7 @@ séance extraordinaire.
 Chaque membre a l’obligation d’assister aux séances du CAF. Celui qui en
 est empêché doit en faire part au président ou à la présidente ou au secrétariat
 général. *
-Art. 9
-Ordre du jour
+Art. 9 Ordre du jour
 1
 Le CAF ne peut décider valablement que sur des objets figurant à l'ordre du
 jour ou ajoutés à l’ordre du jour en début de séance, si les délais l’exigent. *
@@ -223,8 +206,17 @@ jour ou ajoutés à l’ordre du jour en début de séance, si les délais l’e
 
 Il peut décider qu'une affaire déterminée doit être inscrite à l'ordre du jour
 d'une prochaine séance.
-Art. 10
-Huis clos et information du public
+3)
+4)
+
+RSB 153.01
+RSB 151.21
+
+5
+
+102.111.2
+
+Art. 10 Huis clos et information du public
 1
 Les séances du CAF se déroulent à huis clos. *
 2
@@ -235,16 +227,6 @@ voix consultative.
 
 Le président ou la présidente, ou sur décision du CAF, le Bureau ou un
 membre du CAF informe le public en temps voulu des résultats des délibérations du conseil quand ils présentent un intérêt général. *
-1)
-2)
-
-RSB 153.01
-RSB 151.21
-
-5
-
-102.111.2
-
 4
 
 Les alinéas 1 à 3 s'appliquent par analogie aux séances du Bureau.
@@ -253,10 +235,7 @@ Les alinéas 1 à 3 s'appliquent par analogie aux séances du Bureau.
 
 …*
 
-Art. 11
-
-Représentants ou représentantes de l'administration, personnes
-invitées
+Art. 11 Représentants ou représentantes de l'administration, personnes invitées
 1
 Le CAF et le Bureau peuvent inviter des représentants ou des représentantes
 de l'administration cantonale ou des administrations communales à leurs
@@ -270,8 +249,7 @@ pour le traitement d'une affaire.
 
 Les personnes invitées au sens des alinéas 1 et 2 ont voix consultative.
 
-Art. 12
-Quorum, votes
+Art. 12 Quorum, votes
 1
 La validité des délibérations et des décisions du CAF en séance plénière requiert la présence de la majorité des membres du conseil. *
 2
@@ -287,11 +265,15 @@ Le président ou la présidente participe au vote et départage en cas d'égalit
 des voix (art. 38, al. 2 LStP).
 
 1.6 Commissions du CAF *
-Art. 13
-Commission culture *
+Art. 13 Commission culture *
 1
 Le CAF constitue en son sein la Commission culture qui compte de trois à
 cinq membres. *
+
+102.111.2
+
+6
+
 2
 
 Les membres et le président ou la présidente de la Commission culture sont
@@ -304,11 +286,6 @@ celle-ci. *
 4
 
 Les attributions de la Commission culture sont fixées dans un règlement séparé, édicté par le CAF. *
-
-102.111.2
-
-6
-
 5
 
 Le CAF base son action en matière culturelle sur des Lignes directrices élaborées par la Commission culture. *
@@ -316,7 +293,8 @@ Le CAF base son action en matière culturelle sur des Lignes directrices élabor
 
 La Commission culture peut inviter le président ou la présidente du CAF ou
 d’autres membres du CAF à assister à ses séances, avec voix consultative. *
-Art. 13a * Commission institutions et bilinguisme communal
+Art. 13a *
+Commission institutions et bilinguisme communal
 1
 En accord avec les communes municipales de Bienne et d'Evilard, le CAF
 met en place une commission permanente chargée de coordonner l’action du
@@ -324,8 +302,7 @@ CAF avec les institutions régionales et avec les communes bilingues.
 2
 
 Organe mixte entre le CAF et ces deux communes municipales, cette commission choisit son nom et ses attributions et s’organise elle-même.
-Art. 14
-Commissions ad hoc *
+Art. 14 Commissions ad hoc *
 1
 Pour l'examen ou la préparation d'affaires déterminées, le CAF peut constituer en son sein des commissions ad hoc. *
 2
@@ -336,18 +313,21 @@ désignés par le CAF. *
 
 Les commissions ad hoc sont considérées comme dissoutes dès qu'elles ont
 achevé la mission qui leur était attribuée et en tout cas à la fin de la législature. *
-Art. 15
-Commission formation, santé-social *
+Art. 15 Commission formation, santé-social *
 1
 Le CAF constitue en son sein la Commission formation, santé-social pour le
 représenter dans ses relations intercantonales et traiter des affaires en lien
 avec l'instruction publique et le domaine santé-social. *
+
+7
+
+102.111.2
+
 2
 
 La Commission formation, santé-social, composée de trois à cinq membres
 représente le CAF dans les relations intercantonales définies à l'article 45 LStP
-et aux articles 16 à 18 de l'ordonnance du 2 novembre 2005 sur le statut particulier du Jura bernois et sur la minorité francophone du district bilingue de
-Bienne (ordonnance sur le statut particulier, OStP)1). *
+et aux articles 16 à 18 de l'ordonnance du 2 novembre 2005 sur le statut particulier du Jura bernois et sur la minorité francophone l'arrondissement administratif de Biel/Bienne (ordonnance sur le statut particulier, OStP)5). *
 3
 
 De cas en cas, la Commission formation, santé-social peut habiliter son président ou sa présidente à représenter le CAF dans ses relations intercantonales. *
@@ -355,41 +335,34 @@ De cas en cas, la Commission formation, santé-social peut habiliter son présid
 
 Les dispositions de l'article 13, alinéas 2 à 4 s'appliquent par analogie à la
 Commission formation, santé-social. *
-1)
-
-RSB 102.111
-
-7
-
-102.111.2
-
 5
 
 La Commission formation, santé-social peut inviter le président ou la présidente du CAF ou d’autres membres du CAF à assister à ses séances, avec
 voix consultative. *
-Art. 16
-Représentation des forces politiques
+Art. 16 Représentation des forces politiques
 1
 Le CAF veille à ce que les forces politiques soient équitablement représentées au sein du Bureau, de la Commission culture, de la Commission formation, santé-social et des commissions ad hoc. *
-Art. 17
-Huis clos et information du public
+Art. 17 Huis clos et information du public
 1
 Les dispositions de l'article 10 concernant le huis clos des séances du CAF et
 l'information du public s'appliquent par analogie aux séances de la Commission
 culture, de la Commission formation, santé-social, de la Commission institutions et bilinguisme communal et des commissions ad hoc. *
-Art. 18
-
-Représentants ou représentantes de l'administration, personnes
-invitées
+Art. 18 Représentants ou représentantes de l'administration, personnes invitées
 1
 Les dispositions de l'article 11 concernant l'invitation de représentants ou de
 représentantes de l'administration cantonale ou des administrations communales ou d'autres personnes aux séances du CAF s'appliquent par analogie à
 la Commission culture, à la Commission formation, santé-social, à la Commission institutions et bilinguisme communal et aux commissions ad hoc. *
-Art. 19
-Votes *
+Art. 19 Votes *
 1
 Les dispositions de l'article 12, alinéas 2 à 4 s'appliquent par analogie à la
 Commission culture, à la Commission formation, santé-social et aux commissions ad hoc. *
+5)
+
+RSB 102.111
+
+102.111.2
+
+8
 
 1.7 Recours à des experts, des expertes ou des spécialistes
 Art. 20
@@ -401,20 +374,15 @@ particulières. *
 La participation des experts, des expertes ou des spécialistes aux séances
 des organes qui les ont mandatés est régie par l'article 11.
 
-102.111.2
-
-8
-
 2 Rétribution des membres du CAF *
-Art. 21
-Jetons de présence
+Art. 21 Jetons de présence
 1
 Les membres du CAF touchent un jeton de présence s'élevant *
 a * à 200 francs pour une séance d'une demi-journée et
 b * à 300 francs pour une séance d'une journée.
 2
-Les jetons de présence sont versés pour la participation aux séances du CAF,
-du Bureau, de la Commission culture, de la Commission formation, santé-social et des commissions ad hoc. *
+Les jetons de présence sont versés pour la participation aux séances du
+CAF, du Bureau, de la Commission culture, de la Commission formation, santé-social et des commissions ad hoc. *
 2a
 
 Les jetons de présence pour la participation aux séances de la Commission
@@ -431,83 +399,64 @@ communal touche le double du jeton de présence pour autant qu'il ou elle siège
 dans cette commission en qualité de représentant ou représentante du CAF.
 Cette règle s'applique également au vice-président ou à la vice-présidente qui
 dirige effectivement une séance. *
-Art. 22
-Indemnités de déplacement
+Art. 22 Indemnités de déplacement
 1
 Les membres du CAF touchent une indemnité de déplacement identique à
 celles que reçoivent les membres du Grand Conseil. *
+
+9
+
+102.111.2
 
 3 Accomplissement de tâches communales
 Art. 23
 1
 Le CAF peut prendre position sur les affaires particulièrement importantes
 pour le bilinguisme, et principalement pour la population biennoise francophone, qui lui sont soumises par le Conseil municipal ou le Conseil de ville de
-Bienne (participation politique)1). *
-
-1)
-
-Article 5 du règlement du Conseil de ville de Bienne du 14 décembre 2005 sur le Conseil des affaires francophones (RDCo 102.1)
-
-9
-
-102.111.2
-
+Bienne (participation politique)6). *
 Art. 23a *
 1
 Les communes de l'arrondissement administratif de Biel/Bienne peuvent soumettre au CAF d'autres tâches communales et moyennant rémunération selon
-l'article 8 de l'ordonnance exploratoire du 21 juin 2017 sur l’extension du périmètre d'action du Conseil des affaires francophones du district bilingue de
-Bienne à l’arrondissement administratif de Biel/Bienne (OECAF)2).
+l'article 5 OStP. *
 
 4 Secrétariat général
-Art. 24
-Tâches
+Art. 24 Tâches
 1
 Les tâches du secrétaire général ou de la secrétaire générale sont les suivantes:
-a*
-
-b*
-
-c*
-d
-e*
-
-f*
-
-g*
-h
-
-2)
-
-assister et conseiller le CAF, sa présidence, son Bureau, sa Commission
+a * assister et conseiller le CAF, sa présidence, son Bureau, sa Commission
 culture, sa Commission formation, santé-social, sa Commission institutions et bilinguisme communal et ses commissions ad hoc dans le traitement de leurs affaires;
-organiser les séances et prendre les procès-verbaux du CAF, du Bureau,
+b * organiser les séances et prendre les procès-verbaux du CAF, du Bureau,
 de la Commission culture, de la Commission formation, santé-social, de la
 Commission institutions et bilinguisme communal et des commissions ad
 hoc;
-examiner toutes les affaires soumises au CAF, effectuer les travaux de recherche requis et préparer les décisions, d'entente avec le Bureau et le
+c * examiner toutes les affaires soumises au CAF, effectuer les travaux de recherche requis et préparer les décisions, d'entente avec le Bureau et le
 plénum;
+d
 rédiger les projets de prises de position dans le cadre de la participation
 politique;
-examiner, conjointement avec le secrétariat général du Conseil du Jura
+e * examiner, conjointement avec le secrétariat général du Conseil du Jura
 bernois (CJB), les affaires relevant de la coordination scolaire romande et
 interjurassienne, en collaboration avec la Conférence de coordination
 francophone de la Direction de l'instruction publique (COFRA);
-entretenir les relations et assurer la collaboration du CAF avec le CJB,
-l'administration cantonale, les administrations communales de Bienne et
-d'Evilard, le Forum du bilinguisme et d'autres organisations et associations publiques ou privées;
-rédiger annuellement le projet de rapport sur les activités du CAF;
-organiser les contacts avec les médias, assurer leur information selon les
-instructions de l'organe compétent et rédiger les communiqués de presse;
 
-RSB 102.111.20
+6)
+
+Article 5 du règlement du Conseil de ville de Bienne du 14 décembre 2005 sur le Conseil des affaires francophones (RDCo 102.1)
 
 102.111.2
 
 10
 
-i*
+f*
 
-gérer le budget de fonctionnement et tenir les comptes du CAF et soumettre chaque année un projet de budget au CAF à l'intention de la Chancellerie d'Etat;
+entretenir les relations et assurer la collaboration du CAF avec le CJB,
+l'administration cantonale, les administrations communales de Bienne et
+d'Evilard, le Forum du bilinguisme et d'autres organisations et associations publiques ou privées;
+g * rédiger annuellement le projet de rapport sur les activités du CAF;
+h
+organiser les contacts avec les médias, assurer leur information selon les
+instructions de l'organe compétent et rédiger les communiqués de presse;
+i * gérer le budget de fonctionnement et tenir les comptes du CAF et soumettre chaque année un projet de budget au CAF à l'intention de la Chancellerie d'Etat;
 k * assurer l'intendance et tenir les archives du CAF;
 l * exécuter les autres tâches que lui attribuent le président ou la présidente,
 le Bureau ou le CAF;
@@ -525,20 +474,20 @@ fédérale sur les langues (aide aux cantons plurilingues);
 s * gestion et responsabilité du Fonds du CAF, selon le règlement et sous la
 supervision du CAF;
 t * représenter le CAF dans des groupes de travail, manifestations et organisations de projet.
-Art. 25
-Statut
+Art. 25 Statut
 1
 Le secrétaire général ou la secrétaire générale est administrativement rattachée à l'Office du bilinguisme, de la législation et des ressources (OBLR) de la
 Chancellerie d'Etat. Dans l'exercice de ses fonctions, il ou elle en est indépendante et ne rend de comptes qu'au CAF et à son président ou à sa présidente
 et travaille selon leurs instructions. *
-2
-
-Il ou elle mène son entretien d'évaluation périodique avec le chef ou la cheffe
-de l'Office du bilinguisme, de la législation et des ressources (OBLR). *
 
 11
 
 102.111.2
+
+2
+
+Il ou elle mène son entretien d'évaluation périodique avec le chef ou la cheffe
+de l'Office du bilinguisme, de la législation et des ressources (OBLR). *
 
 5 Collaboration avec le Conseil du Jura bernois (CJB) *
 Art. 26
@@ -1225,6 +1174,12 @@ Décision
 26.03.2018
 26.03.2018
 26.03.2018
+04.04.2022
+04.04.2022
+04.04.2022
+04.04.2022
+04.04.2022
+04.04.2022
 
 102.111.2
 Entrée en vigueur
@@ -1239,6 +1194,12 @@ Entrée en vigueur
 01.06.2018
 01.06.2018
 01.06.2018
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 
 Elément
 
@@ -1257,6 +1218,12 @@ Art. 25 al. 1
 Art. 25 al. 2
 Titre 5
 Art. 26 al. 1
+Préambule
+Art. 6 al. 2, c
+Art. 6 al. 2, d
+Art. 15 al. 2
+Art. 23a al. 1
+Art. 25 al. 2
 
 introduit
 introduit
@@ -1269,6 +1236,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
 
 18-034
 18-034
@@ -1281,6 +1254,12 @@ modifié
 18-034
 18-034
 18-034
+22-044
+22-044
+22-044
+22-044
+22-044
+22-044
 
 102.111.2
 
@@ -1304,6 +1283,7 @@ Entrée en vigueur
 
 Texte législatif
 Titre de l'acte législatif
+Préambule
 Préambule
 Titre 1
 Art. 1 al. 1
@@ -1339,9 +1319,8 @@ Art. 6 al. 2, b
 Art. 6 al. 2, c
 Art. 6 al. 2, c
 Art. 6 al. 2, c
-Art. 6 al. 3
-Art. 6 al. 3
-Art. 6 al. 4
+Art. 6 al. 2, c
+Art. 6 al. 2, d
 
 première version
 modifié
@@ -1350,6 +1329,7 @@ modifié
 18-034
 
 26.03.2018
+04.04.2022
 26.03.2018
 26.03.2018
 26.03.2018
@@ -1384,11 +1364,11 @@ modifié
 31.03.2010
 05.09.2012
 26.03.2018
-07.02.2007
-26.03.2018
-26.03.2018
+04.04.2022
+04.04.2022
 
 01.06.2018
+01.07.2022
 01.06.2018
 01.06.2018
 01.06.2018
@@ -1423,10 +1403,10 @@ modifié
 31.03.2010
 05.09.2012
 01.06.2018
-07.02.2007
-01.06.2018
-01.06.2018
+01.07.2022
+01.07.2022
 
+modifié
 modifié
 modifié
 modifié
@@ -1463,10 +1443,10 @@ introduit
 modifié
 modifié
 modifié
-modifié
-modifié
+introduit
 
 18-034
+22-044
 18-034
 18-034
 18-034
@@ -1492,8 +1472,8 @@ modifié
 18-034
 18-034
 18-034
-18-034
-18-034
+22-044
+22-044
 
 17
 
@@ -1503,6 +1483,9 @@ Elément
 
 Décision
 
+Art. 6 al. 3
+Art. 6 al. 3
+Art. 6 al. 4
 Titre 1.4
 Art. 7 al. 1
 Art. 7 al. 1, a
@@ -1544,10 +1527,10 @@ Art. 15
 Art. 15 al. 1
 Art. 15 al. 1
 Art. 15 al. 2
-Art. 15 al. 2
-Art. 15 al. 2
-Art. 15 al. 3
 
+07.02.2007
+26.03.2018
+26.03.2018
 26.03.2018
 26.03.2018
 26.03.2018
@@ -1589,11 +1572,11 @@ Art. 15 al. 3
 10.09.2014
 26.03.2018
 27.05.2013
-10.09.2014
-26.03.2018
-10.09.2014
 
 Entrée en vigueur
+07.02.2007
+01.06.2018
+01.06.2018
 01.06.2018
 01.06.2018
 01.06.2018
@@ -1635,14 +1618,14 @@ Entrée en vigueur
 01.10.2014
 01.06.2018
 27.05.2013
-01.10.2014
-01.06.2018
-01.10.2014
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1684,10 +1667,8 @@ titre modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
 
+18-034
 18-034
 18-034
 18-034
@@ -1731,6 +1712,10 @@ Elément
 
 Décision
 
+Art. 15 al. 2
+Art. 15 al. 2
+Art. 15 al. 2
+Art. 15 al. 3
 Art. 15 al. 3
 Art. 15 al. 4
 Art. 15 al. 4
@@ -1763,6 +1748,7 @@ Art. 22 al. 1
 Art. 22 al. 1
 Art. 23 al. 1
 Art. 23a
+Art. 23a al. 1
 Art. 24 al. 1, a
 Art. 24 al. 1, a
 Art. 24 al. 1, b
@@ -1770,12 +1756,11 @@ Art. 24 al. 1, b
 Art. 24 al. 1, c
 Art. 24 al. 1, e
 Art. 24 al. 1, f
-Art. 24 al. 1, g
-Art. 24 al. 1, i
-Art. 24 al. 1, k
-Art. 24 al. 1, l
-Art. 24 al. 1, m
 
+10.09.2014
+26.03.2018
+04.04.2022
+10.09.2014
 26.03.2018
 10.09.2014
 26.03.2018
@@ -1808,20 +1793,20 @@ Art. 24 al. 1, m
 26.03.2018
 26.03.2018
 26.03.2018
+04.04.2022
 10.09.2014
 26.03.2018
 10.09.2014
-26.03.2018
-26.03.2018
-26.03.2018
-26.03.2018
-26.03.2018
 26.03.2018
 26.03.2018
 26.03.2018
 26.03.2018
 
 Entrée en vigueur
+01.10.2014
+01.06.2018
+01.07.2022
+01.10.2014
 01.06.2018
 01.10.2014
 01.06.2018
@@ -1854,14 +1839,10 @@ Entrée en vigueur
 01.06.2018
 01.06.2018
 01.06.2018
+01.07.2022
 01.10.2014
 01.06.2018
 01.10.2014
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
 01.06.2018
 01.06.2018
 01.06.2018
@@ -1871,6 +1852,10 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1911,12 +1896,9 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-introduit
 
 18-034
+22-044
 18-034
 18-034
 18-034
@@ -1935,10 +1917,7 @@ introduit
 18-034
 18-034
 18-034
-18-034
-18-034
-18-034
-18-034
+22-044
 18-034
 18-034
 18-034
@@ -1953,6 +1932,11 @@ Elément
 
 Décision
 
+Art. 24 al. 1, g
+Art. 24 al. 1, i
+Art. 24 al. 1, k
+Art. 24 al. 1, l
+Art. 24 al. 1, m
 Art. 24 al. 1, n
 Art. 24 al. 1, o
 Art. 24 al. 1, p
@@ -1961,6 +1945,7 @@ Art. 24 al. 1, r
 Art. 24 al. 1, s
 Art. 24 al. 1, t
 Art. 25 al. 1
+Art. 25 al. 2
 Art. 25 al. 2
 Titre 5
 Art. 26 al. 1
@@ -1976,6 +1961,12 @@ Art. 26 al. 1
 26.03.2018
 26.03.2018
 26.03.2018
+26.03.2018
+26.03.2018
+26.03.2018
+04.04.2022
+26.03.2018
+26.03.2018
 
 Entrée en vigueur
 01.06.2018
@@ -1989,11 +1980,21 @@ Entrée en vigueur
 01.06.2018
 01.06.2018
 01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.07.2022
+01.06.2018
+01.06.2018
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -2001,6 +2002,8 @@ introduit
 introduit
 introduit
 introduit
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -2015,5 +2018,11 @@ modifié
 18-034
 18-034
 18-034
+18-034
+18-034
+18-034
+18-034
+18-034
+22-044
 18-034
 18-034
