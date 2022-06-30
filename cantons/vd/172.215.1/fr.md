@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.215.1"
 title: "RÈGLEMENT sur les départements de l'administration"
 lang: "fr"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215496/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/252116/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20068"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.05.2022 (Actuelle)
-Document généré le : 01.05.2022
+Entrée en vigueur dès le 01.07.2022 jusqu'au 31.05.2025 (Actuelle)
+Document généré le : 13.05.2025
 
 RÈGLEMENT
 sur les départements de l'administration
@@ -18,7 +18,7 @@ sur les départements de l'administration
 
 172.215.1
 
-du 5 juillet 2017
+du 6 juillet 2022
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu l'article 61, alinéas 1 et 2 de la loi du 11 février 1970 sur l'organisation du Conseil d'Etat [A]
 vu le préavis de la Chancellerie d'Etat
@@ -26,22 +26,19 @@ arrête
 [A] Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
 
 Art. 1
-
-2
-
 1 Les départements portent les noms suivants :
 
 -
 
-Département des institutions et du territoire.
+Département des institutions, du territoire et du sport
 
 -
 
-Département de la formation, de la jeunesse et de la culture
+Département de l'enseignement et de la formation professionnelle
 
 -
 
-Département de l'environnement et de la sécurité.
+Département de la jeunesse, de l'environnement et de la sécurité
 
 -
 
@@ -49,15 +46,15 @@ Département de la santé et de l'action sociale
 
 -
 
-Département de l'économie, de l'innovation et du sport
+Département de l'économie, de l'innovation, de l'emploi et du patrimoine
 
 -
 
-Département des infrastructures et des ressources humaines
+Département de la culture, des infrastructures et des ressources humaines
 
 -
 
-Département des finances et des relations extérieures.
+Département des finances et de l'agriculture.
 
 Art. 2
 1 Les départements se subdivisent principalement en services ; les secrétariats généraux assument les
@@ -68,24 +65,38 @@ fonctions d'état-major départemental et le cas échéant de service d'affaires
 
 direction ou une direction générale.
 
-2
-
-Modifié par le règlement du 25.03.2020 entré en vigueur le 18.03.2020
-
-1
-
 Art. 3
 1 Sous réserve des prérogatives exercées directement par le Conseil d'Etat, sa présidente ou son
 
 président ou ses délégations, la coordination des activités touchant plus d'un département est assurée
 en particulier par :
- la Chancellerie d'Etat
- le Collège des secrétaires généraux
- les services à caractère général ou en charge de missions transversales
- les services désignés et les organes institués par le Conseil d'Etat pour des objets, affaires,
+1
+
+-
+
+la Chancellerie d'Etat
+
+-
+
+le Collège des secrétaires généraux
+
+-
+
+les services à caractère général ou en charge de missions transversales
+
+-
+
+les services désignés et les organes institués par le Conseil d'Etat pour des objets, affaires,
 démarches et projets spécifiques
- les services désignés et les organes institués par deux ou plusieurs départements dans le cadre
-d'un domaine de collaboration commun.
+
+-
+
+les services désignés et les organes institués par deux ou plusieurs
+
+-
+
+départements dans le cadre d'un domaine de collaboration commun.
+
 2 Lorsqu'il entreprend une démarche ou un projet de portée interdépartementale en y attachant une
 
 structure propre, le Conseil d'Etat veille à la cohérence entre l'action de cette dernière et le
@@ -99,333 +110,259 @@ départements et entre les services concernés.
 2 Au besoin, il en fixe les modalités par voie d'arrêté.
 
 Art. 5
+1 Les attributions et les domaines relevant de la compétence du Département des institutions, du
 
-2
+territoire et du sport sont notamment les suivants :
+a.
 
-1 Les attributions et les domaines relevant de la compétence du Département des institutions et du
+Développement et aménagement du territoire, améliorations foncières (en zones à bâtir)
 
-territoire sont notamment les suivants :
+b.
 
-2
+Durabilité, Agenda 2030
 
--
+c.
 
-Développement et aménagement du territoire, améliorations foncières
+Plan climat
 
--
+d.
 
-Circulation et navigation
+Cadastre et information sur le territoire
 
--
-
-...
-
--
-
-...
-
--
-
-...
-
--
-
-...
-
--
-
-Développement durable, Agendas 21 et 2030
-
--
-
-...
-
--
-
-Cadastre et information sur le territoire.
-
-Modifié par le règlement du 25.03.2020 entré en vigueur le 18.03.2020
-
-2
-
--
+e.
 
 Affaires intérieures et régime juridique des institutions (organisation politique, affaires communales
-et préfectorales).
+et préfectorales)
 
--
+f.
 
-Logement.
+Affaires extérieures
 
--
+g.
 
-Affaires tutélaires.
+Logement
 
--
+h.
 
-Affaires juridiques, justice et législation.
+Affaires juridiques, justice et législation
 
--
+i.
 
-Affaires ecclésiastiques et religieuses.
+Affaires ecclésiastiques et religieuses
 
--
+j.
 
-Droits politiques.
+Droits politiques
 
-2 Le Ministère public est rattaché administrativement à ce département.
+k.
+
+Sport.
+
+2 La Chancellerie d'Etat est rattachée administrativement à ce département. Elle comprend le Bureau
+
+d'information et de communication ainsi que les Archives cantonales.
+
+2
+
+3 Le Ministère public est rattaché administrativement à ce département.
 
 Art. 6
-1 Les attributions et les domaines relevant de la compétence du Département de la formation, de la
+1 Les attributions et les domaines relevant de la compétence du Département de l'enseignement et de
 
-jeunesse et de la culture sont notamment les suivants :
--
+la formation professionnelle sont notamment les suivants :
+a.
 
 Enseignement obligatoire
 
--
+b.
 
 Enseignement secondaire supérieur, transition, insertion
 
--
+c.
 
 Formation professionnelle, Hautes écoles spécialisées santé - social
 
--
+d.
 
 Affaires universitaires, Haute école pédagogique
 
--
-
-Culture
-
--
-
-Protection de la jeunesse
-
--
+e.
 
 Appui à la formation, orientation scolaire et professionnelle, écoles en santé, psychologie scolaire
 
--
+f.
 
-Enseignement spécialisé.
+Enseignement spécialisé
+
+g.
+
+Affaires transfrontalières.
 
 Art. 7
+1 Les attributions et les domaines relevant de la compétence du Département de la jeunesse, de
 
-2, 3
+l'environnement et de la sécurité sont notamment les suivants :
+a.
 
-1 Les attributions et les domaines relevant de la compétence du Département de l'environnement et de
+Protection de la jeunesse, promotion et soutien aux activités de jeunesse et prévention en matière
+socio-éducative
 
-la sécurité sont notamment les suivants :
+b.
 
-2
-3
+Affaires tutélaires
 
--
-
-...
-
--
-
-...
-
--
-
-...
-
--
-
-...
-
--
-
-Sécurité publique
-
--
-
-Affaires pénitentiaires
-
-Modifié par le règlement du 25.03.2020 entré en vigueur le 18.03.2020
-Modifié par le règlement du 30.03.2022 entré en vigueur le 01.05.2022
-
-3
-
--
-
-Sécurité civile et militaire
-
--
-
-...
-
--
-
-...
-
--
+c.
 
 Eaux, protection de l'environnement, énergie
 
--
+d.
 
 Forêts, faune et nature
 
--
+e.
 
 Défense contre l'incendie et les éléments naturels
 
--
+f.
 
 Lutte contre les nuisances
 
--
+g.
 
-Plan Climat
+Sécurité publique
 
-2 ...
+h.
+
+Affaires pénitentiaires
+
+i.
+
+Sécurité civile et militaire.
 
 Art. 8
 1 Les attributions et les domaines relevant de la compétence du Département de la santé et de l'action
 
 sociale sont notamment les suivants :
--
+a.
 
 Assurances sociales et hébergement
 
--
+b.
 
 Prévoyance et aide sociales, bourses
 
--
+c.
 
 Santé publique
 
--
+3
+
+d.
 
 Hospices cantonaux.
 
 Art. 9
-
-1
-
 1 Les attributions et les domaines relevant de la compétence du Département de l'économie, de
 
-l'innovation et du sport sont notamment les suivants :
+l'innovation, de l'emploi et du patrimoine sont notamment les suivants :
+a.
 
-1
+Promotion économique, innovation, relations avec l'économie, tourisme
 
--
+b.
 
-Emploi et inspection du travail
+Police du commerce
 
--
+c.
 
-Agriculture, viticulture et améliorations foncières.
+Emploi et marché du travail
 
--
+d.
 
 Consommation, laboratoire cantonal, poids et mesures
 
--
-
-Affaires vétérinaires
-
--
-
-Sport
-
--
+e.
 
 Population et migration, intégration des étrangers
 
--
+f.
 
 Accueil et hébergement des requérants d'asile
 
--
+g.
 
-Promotion économique, relations avec l'économie, tourisme
+Bâtiments, gérances, monuments et sites, archéologie, logistique et opérations foncières
 
--
-
-Police du commerce.
-
-Modifié par le règlement du 19.12.2018 entré en vigueur le 01.01.2019
-
-4
-
-Art. 10
-
-2
-
-1 Les attributions et les domaines relevant de la compétence du Département des infrastructures et des
-
-ressources humaines sont notamment les suivants :
--
-
-Marchés publics, procédés de réclame
-
--
-
-Conseil et appui en organisation
-
--
-
-...
-
--
-
-Mobilité, transports, routes et autoroutes
-
--
-
-Direction, stratégie et planification informatiques - exploitation et sécurité informatiques des
-systèmes d'information et de télécommunication
-
--
-
-Personnel et ressources humaines
-
--
-
-Accueil de jour des enfants.
-
--
+h.
 
 Egalité entre femmes et hommes.
 
-2 La Chancellerie d'Etat (y compris la lutte contre le harcèlement) est rattachée administrativement à ce
+Art. 10
+1 Les attributions et les domaines relevant de la compétence du Département de la culture, des
 
-département. Elle comprend les Archives cantonales.
+infrastructures et des ressources humaines sont notamment les suivants :
+a.
+
+Culture
+
+b.
+
+Marchés publics, procédés de réclame
+
+c.
+
+Conseil et appui en organisation
+
+d.
+
+Mobilité, transports, routes et autoroutes
+
+e.
+
+Circulation et navigation
+
+f.
+
+Numérique, stratégie et planification informatiques - exploitation et sécurité informatiques des
+systèmes d'information et de télécommunication
+
+g.
+
+Personnel et ressources humaines
+
+h.
+
+Accueil de jour des enfants.
 
 Art. 11
-1 Les attributions et les domaines relevant de la compétence du Département des finances et des
+1 Les attributions et les domaines relevant de la compétence du Département des finances et de
 
-relations extérieures sont notamment les suivants :
--
+l'agriculture sont notamment les suivants :
+a.
 
-Affaires extérieures
+Finances, analyse et gestion financière
 
--
-
-Registre foncier
-
--
+b.
 
 Impôts et régale du sel
 
--
+c.
 
-Finances
+Registre foncier
 
--
+4
 
-Bâtiments, gérances, monuments et sites, archéologie et logistique, opérations foncières
+d.
 
--
+Statistiques et prospective
 
-Statistiques.
+e.
+
+Agriculture, viticulture et améliorations foncières (hors zones à bâtir)
+
+f.
+
+Affaires vétérinaires.
 
 Art. 12
 1 La Chancellerie d'Etat est chargée, sous l'autorité de la présidente ou du président du Conseil d'Etat,
@@ -439,12 +376,6 @@ départements, services ou entités chargés de les exécuter et veille à en in
 généraux. Pour les décisions dont l'enjeu ou tout motif particulier justifie que l'on s'assure de leur
 exécution dans un délai déterminé, elle assure directement le contrôle nécessaire.
 
-2
-
-Modifié par le règlement du 25.03.2020 entré en vigueur le 18.03.2020
-
-5
-
 Art. 13
 1 Le département en charge de la présidence assure la liaison administrative avec le Contrôle cantonal
 
@@ -456,11 +387,11 @@ Art. 14
 départements ainsi que des institutions et établissements qui en dépendent.
 
 Art. 15
-1 Le règlement du 2 juillet 2012 sur les départements de l'administration est abrogé.
+1 Le règlement du 5 juillet 2017 sur les départements de l'administration est abrogé.
 
 Art. 16
 1 La Chancellerie d'Etat est chargée de l'exécution du présent règlement qui entre en vigueur le 1er
 
-juillet 2017.
+juillet 2022.
 
-6
+5
