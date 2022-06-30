@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Federal Act of 28 September 2012 on Controlling Communicable Human Diseases (Epidemics Act, EpidA)"
 short: "EpidA"
 lang: "en"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20211218/en/xml/fedlex-data-admin-ch-eli-cc-2015-297-20211218-en-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20220701/en/xml/fedlex-data-admin-ch-eli-cc-2015-297-20220701-en-xml-5.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Controlling Communicable Human Diseases
 
 (Epidemics Act, EpidA)
 
-of 28 September 2012 (Status as of 18 December 2021)
+of 28 September 2012 (Status as of 1 July 2022)
 
 *The Federal Assembly of the Swiss Confederation,*
 
@@ -956,16 +956,16 @@ Commencement date: 1 January 2016[^24]
 [^6]: SR 0.818.103
 [^7]: SR 531
 [^8]: SR 235.1
-[^9]: Inserted by No I of the FA of 19 June 2020, in force from 25 June 2020 to 31 Dec. 2022 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515).
-[^10]: Inserted by No I of the FA of 19 June 2020, in force from 25 June 2020 to 31 Dec. 2022 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515).
+[^9]: Inserted by No I of the FA of 19 June 2020, in force from 25 June 2020 to 30 June 2022, extended to 31 Dec. 2022 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515).
+[^10]: Inserted by No I of the FA of 19 June 2020, in force from 25 June 2020 to 30 June 2022, extended to 31 Dec. 2022 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515).
 [^11]: SR 220
 [^12]: SR 832.10
 [^13]: SR 832.20
 [^14]: SR 833.1
-[^15]: Inserted by No I of the FA of 19 June 2020, in force from 25 June 2020 to 31 Dec. 2022 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515).
+[^15]: Inserted by No I of the FA of 19 June 2020, in force from 25 June 2020 to 30 June 2022, extended to 31 Dec. 2022 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515).
 [^16]: SR 0.818.103
 [^17]: SR 311.0
-[^18]: Inserted by No I of the FA of 19 June 2020, in force from 25 June 2020 to 31 Dec. 2022 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515).
+[^18]: Inserted by No I of the FA of 19 June 2020, in force from 25 June 2020 to 30 June 2022, extended to 31 Dec. 2022 (AS 2020 2191, 2727; 2021 878 No III 3; BBl 2020 4461; 2021 2515).
 [^19]: SR 313.0
 [^20]: [AS 1974 1071; 1985 1992 No I 2; 1991 362 No II 405; 1997 1155 Annex No 5; 2000 1891 No III 2; 2001 2790 Annex No 6; 2003 4803 Annex No 7; 2004 4763 Annex No II 3; 2005 2293; 2006 2197 Annex No 95 4137; 2008 3437 No II 34; 2012 7281]
 [^21]: [BS 4 363; AS 1964 965 No IV let a; 1974 1071 Art. 37; 1985 1992 No I 3; 1991 362 No II 406; 2006 2197 Annex No 96]

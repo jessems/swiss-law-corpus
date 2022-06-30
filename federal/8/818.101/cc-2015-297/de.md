@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Bundesgesetz vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG)"
 short: "EpG"
 lang: "de"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20211218/de/xml/fedlex-data-admin-ch-eli-cc-2015-297-20211218-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2015-297-20220701-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Bekämpfung übertragbarer Krankheiten <br>des Mensche
 
 (Epidemiengesetz, EpG)
 
-vom 28. September 2012 (Stand am 18. Dezember 2021)
+vom 28. September 2012 (Stand am 1. Juli 2022)
 
 *Die Bundesversammlung der Schweizerischen Eidgenossenschaft,*
 
@@ -929,7 +929,7 @@ Folgende Bundesgesetze werden aufgehoben:
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^22]
+...[^22]
 
 ###### Art. 87 Übergangsbestimmungen
 
@@ -955,19 +955,19 @@ Inkrafttreten: 1. Januar 2016[^24]
 [^6]: SR 0.818.103
 [^7]: SR 531
 [^8]: SR 235.1
-[^9]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft vom 25. Juni 2020 bis zum 31. Dez. 2022 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515).
-[^10]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft vom 25. Juni 2020 bis zum 31. Dez. 2022 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515).
+[^9]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft vom 25. Juni 2020 bis zum 30. Juni 2022, verlängert bis zum 31. Dez. 2022 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515).
+[^10]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft vom 25. Juni 2020 bis zum 30. Juni 2022, verlängert bis zum 31. Dez. 2022 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515).
 [^11]: SR 220
 [^12]: SR 832.10
 [^13]: SR 832.20
 [^14]: SR 833.1
-[^15]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft vom 25. Juni 2020 bis zum 31. Dez. 2022 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515).
+[^15]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft vom 25. Juni 2020 bis zum 30. Juni 2022, verlängert bis zum 31. Dez. 2022 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515).
 [^16]: SR 0.818.103
 [^17]: SR 311.0
-[^18]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft vom 25. Juni 2020 bis zum 31. Dez. 2022 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515).
+[^18]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft vom 25. Juni 2020 bis zum 30. Juni 2022, verlängert bis zum 31. Dez. 2022 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515).
 [^19]: SR 313.0
-[^20]: [AS 1974 1071; 1985 1992 Ziff. I 2; 1991 362 Ziff. II, 405; 1997 1155 Anhang Ziff. 5; 2000 1891 Ziff. III 2; 2001 2790 Anhang Ziff. 6; 2003 4803 Anhang Ziff. 7; 2004 4763 Anhang Ziff. II 3; 2005 2293; 2006 2197 Anhang Ziff. 95, 4137; 2008 3437 Ziff. II 34; 2012 7281]
-[^21]: [BS 4 363; AS 1964 965 Ziff. IV Bst. a; 1974 1071 Art. 37; 1985 1992 Ziff. I 3; 1991 362 Ziff. II, 406; 2006 2197 Anhang Ziff. 96]
+[^20]: [AS 1974 1071; 1985 1992 Ziff. I 2; 1991 362 Ziff. II 405; 1997 1155 Anhang Ziff. 5; 2000 1891 Ziff. III 2; 2001 2790 Anhang Ziff. 6; 2003 4803 Anhang Ziff. 7; 2004 4763 Anhang Ziff. II 3; 2005 2293; 2006 2197 Anhang Ziff. 95 4137; 2008 3437 Ziff. II 34; 2012 7281]
+[^21]: [BS 4 363; AS 1964 965 Ziff. IV Bst. a; 1974 1071 Art. 37; 1985 1992 Ziff. I 3; 1991 362 Ziff. II 406; 2006 2197 Anhang Ziff. 96]
 [^22]: Die Änderungen können unter AS 2015 1435 konsultiert werden.
 [^23]: AS 1997 1155; 2001 2790
 [^24]: BRB vom 29. April 2015

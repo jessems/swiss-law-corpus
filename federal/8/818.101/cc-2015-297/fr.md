@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l'homme (Loi sur les épidémies, LEp)"
 short: "LEp"
 lang: "fr"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20211218/fr/xml/fedlex-data-admin-ch-eli-cc-2015-297-20211218-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2015-297-20220701-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la lutte contre les maladies transmissibles<br>de l’homm
 
 (Loi sur les épidémies, LEp)
 
-du 28 septembre 2012 (Etat le 18 décembre 2021)
+du 28 septembre 2012 (Etat le 1<sup>er</sup> juillet 2022)
 
 *L’Assemblée fédérale de la Confédération suisse,*
 
@@ -946,23 +946,23 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^24]
 [^2]: FF 2011 291
 [^3]: RS 832.10
 [^4]: RS 0.818.103
-[^5]: Nouvelle teneur selon l’annexe ch. 34 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^5]: Nouvelle teneur selon le ch. 34 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
 [^6]: RS 0.818.103
 [^7]: RS 531
 [^8]: RS 235.1
-[^9]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur du 25 juin 2020 au 31 déc. 2022 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515).
-[^10]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur du 25 juin 2020 au 31 déc. 2022 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515).
+[^9]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur du 25 juin 2020 au 30 juin 2022, prolongé jusqu’au 31 déc. 2022 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515).
+[^10]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur du 25 juin 2020 au 30 juin 2022, prolongé jusqu’au 31 déc. 2022 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515).
 [^11]: RS 220
 [^12]: RS 832.10
 [^13]: RS 832.20
 [^14]: RS 833.1
-[^15]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur du 25 juin 2020 au 31 déc. 2022 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515).
+[^15]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur du 25 juin 2020 au 30 juin 2022, prolongée jusqu’au 31 déc. 2022 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515).
 [^16]: RS 0.818.103
 [^17]: RS 311.0
-[^18]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur du 25 juin 2020 au 31 déc. 2022 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515).
+[^18]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur du 25 juin 2020 au 30 juin 2022, prolongée jusqu’au 31 déc. 2022 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515).
 [^19]: RS 313.0
-[^20]: [RO 1974 1071, 1985 1992 ch. I 2, 1991 362 ch. II 405, 1997 1155 annexe ch. 5, 2000 1891 ch. III 2, 2001 2790 annexe ch. 6, 2003 4803 annexe ch. 7, 2004 4763 annexe ch. II 3, 2005 2293, 2006 2197 annexe ch. 95 4137, 2008 3437 ch. II 34, 2012 7281].
-[^21]: [RS 4 377; RO 1964 961 ch. IV let. a, 1974 1071 art. 37, 1985 1992 ch. I 3, 1991 362 ch. II 406, 2006 2197 annexe ch. 96.]
+[^20]: [RO 1974 1071; 1985 1992 ch. I 2; 1991 362 ch. II 405; 1997 1155 annexe ch. 5; 2000 1891 ch. III 2; 2001 2790 annexe ch. 6; 2003 4803 annexe ch. 7; 2004 4763 annexe ch. II 3; 2005 2293; 2006 2197 annexe ch. 95, 4137; 2008 3437 ch. II 34; 2012 7281].
+[^21]: [RS 4 377; RO 1964 961 ch. IV let. a; 1974 1071 art. 37; 1985 1992 ch. I 3; 1991 362 ch. II 406; 2006 2197 annexe ch. 96.]
 [^22]: Les mod. peuvent être consultées au RO 2015 1435.
-[^23]: RO 1997 1155, 2001 2790
+[^23]: RO 1997 1155; 2001 2790
 [^24]: ACF du 29 avr. 2015
