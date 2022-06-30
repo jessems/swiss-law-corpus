@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "835.1"
 title: "Gesetz über die familienergänzenden Tagesbetreuungseinrichtungen"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/835.1/versions/6109/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/835.1/versions/7494/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5655"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die familienergänzenden Tagesbetreuungseinrichtungen
 
 (FBG)
 
-vom 09.06.2011 (Fassung in Kraft getreten am 01.01.2020)
+vom 09.06.2011 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -154,6 +154,12 @@ beschliesst:
 
 <sup>3</sup> Die Voraussetzungen für den Beitrag und die Berechnungsweise werden im Ausführungsreglement festgelegt.
 
+###### Art. 13a Assistenzpersonen
+
+<sup>1</sup> Kinder, die aufgrund von Artikel 32 des Gesetzes vom 11. Oktober 2017 über die Sonderpädagogik (SPG) verstärkte sonderpädagogische Massnahmen (VM) durch eine Assistenzperson erhalten, können diese auch im Rahmen der ausserschulischen Betreuung erhalten.
+
+<sup>2</sup> Die Kosten für die ausserschulische Betreuung durch eine Assistenzperson werden gemäss Verteilschlüssel im Gesetz über die Sonderpädagogik zwischen dem Kanton und den Gemeinden aufgeteilt.
+
 ###### Art. 14 Grundausbildung des pädagogischen Fachpersonals
 
 <sup>1</sup> Der Staat kann sich an den Kosten für die Ausbildung des pädagogischen Fachpersonals der Betreuungseinrichtungen beteiligen, wenn:
@@ -168,6 +174,12 @@ beschliesst:
 <sup>1</sup> Der Staat kann sich an den Kosten für die Weiterbildung, die das pädagogische Fachpersonal der Betreuungseinrichtungen zur Erfüllung seiner Aufgaben braucht, beteiligen. Grundsätzlich gibt er kollektiven Weiterbildungsangeboten den Vorzug.
 
 <sup>2</sup> Die Direktion legt die Einzelheiten der Weiterbildung fest.
+
+###### Art. 15a Gebühren
+
+<sup>1</sup> Die Direktion und die weiteren Organe, die mit dem Vollzug dieses Gesetzes beauftragt sind, können für Bewilligungen, Kontrollen und administrative oder Untersuchungsschritte, für ergriffene Massnahmen und alle anderen Entscheide oder Dienstleistungen Gebühren erheben.
+
+<sup>2</sup> Der Staatsrat setzt den Tarif der Gebühren fest.
 
 ###### Art. 16 Rechtsmittel
 
@@ -234,6 +246,8 @@ beschliesst:
 | 17.11.2017 | Art. 7a | eingefügt | 01.07.2018 | 2017_102 |
 | 13.12.2018 | Art. 10 Abs. 5 | eingefügt | 01.01.2020 | 2018_124 |
 | 13.12.2018 | Art. 10a | eingefügt | 01.01.2020 | 2018_124 |
+| 22.03.2022 | Art. 13a | eingefügt | 01.07.2022 | 2022_034 |
+| 22.03.2022 | Art. 15a | eingefügt | 01.07.2022 | 2022_034 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -249,6 +263,8 @@ beschliesst:
 | Art. 11 | geändert | 12.06.2012 | 01.01.2013 | 2012_050 |
 | Art. 12 | eingefügt | 09.06.2011 | 01.01.2012 | 2011_054 |
 | Art. 12 | geändert | 12.06.2012 | 01.01.2013 | 2012_050 |
+| Art. 13a | eingefügt | 22.03.2022 | 01.07.2022 | 2022_034 |
+| Art. 15a | eingefügt | 22.03.2022 | 01.07.2022 | 2022_034 |
 | Art. 17 | eingefügt | 09.06.2011 | 01.01.2012 | 2011_054 |
 
 [^1]: Heute: Direktion für Gesundheit und Soziales.
