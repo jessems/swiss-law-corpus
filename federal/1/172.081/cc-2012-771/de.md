@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/771"
 title: "Verordnung vom 14. November 2012 über die Sprachdienste der Bundesverwaltung (Sprachdiensteverordnung, SpDV)"
 short: "SpDV"
 lang: "de"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/771/20141001/de/xml/fedlex-data-admin-ch-eli-cc-2012-771-20141001-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/771/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2012-771-20220701-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Sprachdienste der Bundesverwaltung
 
 (Sprachdiensteverordnung, SpDV)
 
-vom 14. November 2012 (Stand am 1. Oktober 2014)
+vom 14. November 2012 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -40,7 +40,7 @@ Diese Verordnung regelt:
 
 Damit regelt sie, wie die Sprachdienste beitragen:
 
-- a. zur Gewährleistung einer hohen formalen und inhaltlichen Qualität der amtlichen Veröffentlichungen im Sinne der Publikationsgesetzgebung und weiterer Texte des Bundes;
+- a.[^3] zur Gewährleistung einer hohen formalen und inhaltlichen Qualität der zu veröffentlichenden Texte des Bundes;
 - b. zur Informations- und Kommunikationstätigkeit des Bundes in mehreren Sprachen;
 - c. zur Förderung der Mehrsprachigkeit und zum mehrsprachigen internen Funktionieren der Bundesverwaltung.
 
@@ -92,7 +92,7 @@ Die Sprachdienstleistungen umfassen insbesondere:
 
 <sup>1</sup> Die Sprachdienstleistungen erfüllen Qualitätsstandards, die insbesondere dazu beitragen, dass die Texte genau, kohärent, einfach, verständlich und geschlechtergerecht sind.
 
-<sup>2</sup> Die Qualitätsstandards sind in den Weisungen nach Artikel 2 Absatz 2 der Sprachenverordnung vom 4. Juni 2010[^3] festgelegt.[^4]
+<sup>2</sup> Die Qualitätsstandards sind in den Weisungen nach Artikel 2 Absatz 2 der Sprachenverordnung vom 4. Juni 2010[^4] festgelegt.[^5]
 
 ###### Art. 8 Sprachen
 
@@ -102,9 +102,12 @@ Die Sprachdienstleistungen umfassen insbesondere:
 
 <sup>3</sup> Die Bundeskanzlei bestimmt die Einzelheiten in Weisungen.
 
-###### Art. 9 Gemeinsame Planung
+###### Art. 9[^6] Gemeinsame Planung
 
-Die Sprachdienste der Bundesverwaltung und ihre Auftraggeber bestimmen in der Planung gemeinsam die für die einzelnen Sprachdienstleistungen nötige Zeit; sie bestimmen die Fristen gemeinsam so, dass die Qualitätssicherung durchgeführt und, wenn es sich um amtliche Veröffentlichungen handelt, diese gleichzeitig in allen Amtssprachen veröffentlicht werden können.
+Die Sprachdienste der Bundesverwaltung und ihre Auftraggeber bestimmen in der Planung gemeinsam die für die einzelnen Sprachdienstleistungen nötige Zeit. Sie bestimmen die Fristen gemeinsam so, dass:
+
+- a. die Qualitätssicherung durchgeführt werden kann; und
+- b. wenn es sich um Texte handelt, die in mehr als einer Sprache veröffentlicht werden, diese gleichzeitig in den erforderlichen Sprachen veröffentlicht werden können.
 
 ###### Art. 10 Erbringung der Sprachdienstleistungen
 
@@ -118,7 +121,7 @@ Die Einheiten, die in der Bundeskanzlei Sprachdienstleistungen erbringen, sind i
 
 - a. die Übersetzung und die Revision der Texte der Bundeskanzlei;
 - b. die Übersetzung und die Revision der Texte, die mit der Funktion der Bundespräsidentin oder des Bundespräsidenten zusammenhängen;
-- c. die abschliessende sprachliche Prüfung der Texte, die gestützt auf die Publikationsgesetzgebung veröffentlicht werden.
+- c.[^7] die abschliessende sprachliche Prüfung der Texte, die gestützt auf die Publikationsgesetzgebung veröffentlicht werden, mit Ausnahme insbesondere der durch Verweis zu veröffentlichenden Texte und der Erläuterungen zu Verordnungen.
 
 ###### Art. 11 Aufträge an Externe
 
@@ -144,7 +147,7 @@ Die Einheiten, die in der Bundeskanzlei Sprachdienstleistungen erbringen, sind i
 
 <sup>1</sup> Die Einheit für Rätoromanisch in der Bundeskanzlei koordiniert die Übersetzungen ins Rätoromanische.
 
-<sup>2</sup> Die Veröffentlichung rätoromanischer Texte richtet sich nach Artikel 3 der Sprachenverordnung vom 4. Juni 2010[^5].
+<sup>2</sup> Die Veröffentlichung rätoromanischer Texte richtet sich nach Artikel 3 der Sprachenverordnung vom 4. Juni 2010[^8].
 
 ###### Art. 14 Englisch
 
@@ -164,11 +167,11 @@ Die Einheiten, die in der Bundeskanzlei Sprachdienstleistungen erbringen, sind i
 
 ###### Art. 16 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. Juni 1995[^6] über das Übersetzungswesen in der allgemeinen Bundesverwaltung wird aufgehoben.
+Die Verordnung vom 19. Juni 1995[^9] über das Übersetzungswesen in der allgemeinen Bundesverwaltung wird aufgehoben.
 
 ###### Art. 17 Änderung bisherigen Rechts
 
-…[^7]
+…[^10]
 
 ###### Art. 18 Inkrafttreten
 
@@ -176,8 +179,11 @@ Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
 [^1]: SR 172.010
 [^2]: SR 441.1
-[^3]: SR 441.11
-[^4]: Fassung gemäss Ziff. II 1 der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
-[^5]: SR 441.11
-[^6]: [AS 1995 3632, 2008 5153 Anhang Ziff. 3, 2010 2653 Anhang Ziff. II 2]
-[^7]: Die Änderung kann unter AS 2012 6457 konsultiert werden.
+[^3]: Fassung gemäss Anhang Ziff. 1 der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^4]: SR 441.11
+[^5]: Fassung gemäss Ziff. II 1 der V vom 27. Aug. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2987).
+[^6]: Fassung gemäss Anhang Ziff. 1 der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^7]: Fassung gemäss Anhang Ziff. 1 der V vom 10. Nov. 2021, in Kraft seit 1. Juli 2022 (AS 2021 692).
+[^8]: SR 441.11
+[^9]: [AS 1995 3632; 2008 5153 Anhang Ziff. 3; 2010 2653 Anhang Ziff. II 2]
+[^10]: Die Änderung kann unter AS 2012 6457 konsultiert werden.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/771"
 title: "Ordonnance du 14 novembre 2012 sur les services linguistiques de l'administration fédérale (Ordonnance sur les services linguistiques, OSLing)"
 short: "OSLing"
 lang: "fr"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/771/20141001/fr/xml/fedlex-data-admin-ch-eli-cc-2012-771-20141001-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/771/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2012-771-20220701-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur les services linguistiques de l’administration fédérale
 
 (Ordonnance sur les services linguistiques, OSLing)
 
-du 14 novembre 2012 (Etat le 1<sup>er</sup> octobre 2014)
+du 14 novembre 2012 (État le 1<sup>er</sup> juillet 2022)
 
 Le Conseil fédéral suisse,
 
-vu les art. 43, al. 2, et 47, al. 2, de la loi du 21 mars 1993 sur l’organisation <br>de l’administration[^1],<br>vu la loi du 5 octobre 2007 sur les langues[^2],
+vu les art. 43, al. 2, et 47, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^1], <br>vu la loi du 5 octobre 2007 sur les langues[^2],
 
 arrête:
 
@@ -40,7 +40,7 @@ La présente ordonnance a pour objet:
 
 Elle régit la contribution des services linguistiques de l’administration fédérale:
 
-- a. à la qualité formelle et matérielle des publications officielles au sens de la législation sur les publications officielles et d’autres textes de la Confédération;
+- a.[^3] à la qualité formelle et matérielle des textes publiés par la Confédération;
 - b. aux activités de la Confédération dans le domaine de l’information et de la communication plurilingues;
 - c. à la promotion du plurilinguisme et au fonctionnement interne plurilingue de l’administration fédérale.
 
@@ -92,7 +92,7 @@ Les prestations linguistiques comprennent notamment:
 
 <sup>1</sup> Les prestations linguistiques satisfont à des critères de qualité qui contribuent en particulier à l’exactitude, à la cohérence, à la simplicité, à la compréhensibilité et à la formulation non sexiste des textes.
 
-<sup>2</sup> Les critères de qualité sont définis dans les instructions visées à l’art. 2, al. 2, de l’ordonnance du 4 juin 2010 sur les langues[^3].[^4]
+<sup>2</sup> Les critères de qualité sont définis dans les instructions visées à l’art. 2, al. 2, de l’ordonnance du 4 juin 2010 sur les langues[^4].[^5]
 
 ###### Art. 8 Langues des prestations
 
@@ -102,9 +102,12 @@ Les prestations linguistiques comprennent notamment:
 
 <sup>3</sup> La Chancellerie fédérale règle les modalités dans des instructions.
 
-###### Art. 9 Planification commune
+###### Art. 9[^6] Planification commune
 
-Les services linguistiques de l’administration fédérale et leurs mandants conviennent du temps nécessaire à la fourniture des prestations linguistiques et des délais de manière à garantir le contrôle de qualité et, s’agissant des publications officielles, la publication simultanée des textes dans les langues officielles.
+Les services linguistiques de l’administration fédérale et leurs mandants conviennent du temps nécessaire à la fourniture des prestations linguistiques. Ils conviennent des délais de manière:
+
+- a. que le contrôle de la qualité puisse être garanti, et
+- b. que les textes à publier dans plusieurs langues officielles le soient simultanément.
 
 ###### Art. 10 Fourniture des prestations
 
@@ -114,11 +117,11 @@ Les services linguistiques de l’administration fédérale et leurs mandants co
 
 <sup>3</sup>
 
-Les unités de la Chancellerie fédérale qui fournissent des prestations linguistiques assurent en principe :
+Les unités de la Chancellerie fédérale qui fournissent des prestations linguistiques assurent en principe:
 
 - a. la traduction et la révision des textes provenant de la Chancellerie fédérale;
 - b. la traduction et la révision des textes qui relèvent de la fonction de président de la Confédération;
-- c. le contrôle linguistique final des textes publiés en vertu de la législation sur les publications officielles.
+- c.[^7] le contrôle linguistique final des textes publiés en vertu de la législation sur les publications officielles, à l’exception en particulier des textes publiés par renvoi et des rapports explicatifs d’ordonnances.
 
 ###### Art. 11 Mandats confiés à l’extérieur
 
@@ -144,7 +147,7 @@ Les unités de la Chancellerie fédérale qui fournissent des prestations lingui
 
 <sup>1</sup> L’unité de la Chancellerie fédérale qui fournit les prestations linguistiques en romanche coordonne la traduction des textes en romanche.
 
-<sup>2</sup> La publication des textes en romanche est régie par l’art. 3 de l’ordonnance du 4 juin 2010 sur les langues[^5].
+<sup>2</sup> La publication des textes en romanche est régie par l’art. 3 de l’ordonnance du 4 juin 2010 sur les langues[^8].
 
 ###### Art. 14 Anglais
 
@@ -164,11 +167,11 @@ Les unités de la Chancellerie fédérale qui fournissent des prestations lingui
 
 ###### Art. 16 Abrogation du droit en vigueur
 
-L’ordonnance du 19 juin 1995 sur la traduction au sein de l’administration générale de la Confédération[^6] est abrogée.
+L’ordonnance du 19 juin 1995 sur la traduction au sein de l’administration générale de la Confédération[^9] est abrogée.
 
 ###### Art. 17 Modification du droit en vigueur
 
-…[^7]
+…[^10]
 
 ###### Art. 18 Entrée en vigueur
 
@@ -176,8 +179,11 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2013.
 
 [^1]: RS 172.010
 [^2]: RS 441.1
-[^3]: RS 441.11
-[^4]: Nouvelle teneur selon le ch. II 1 de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
-[^5]: RS 441.11
-[^6]: [RO 1995 3632, 2008 5153 annexe ch. 3, 2010 2653 annexe ch. II 2]
-[^7]: La mod. peut être consultée au RO 2012 6457.
+[^3]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 10 nov. 2021, en vigueur depuis le 1er juil. 2022 (RO 2021 692).
+[^4]: RS 441.11
+[^5]: Nouvelle teneur selon le ch. II 1 de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
+[^6]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 10 nov. 2021, en vigueur depuis le 1er juil. 2022 (RO 2021 692).
+[^7]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 10 nov. 2021, en vigueur depuis le 1er juil. 2022 (RO 2021 692).
+[^8]: RS 441.11
+[^9]: [RO 1995 3632; 2008 5153 annexe ch. 3; 2010 2653 annexe ch. II 2]
+[^10]: La mod. peut être consultée au RO 2012 6457.
