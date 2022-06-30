@@ -1,229 +1,209 @@
 ---
 jurisdiction: "NE"
 number: "152.513.42"
-title: "Arrêté concernant les assistants techniques des écoles professionnelles"
+title: "Arrêté concernant les assistantes ou assistants techniques et les responsables de domaine du Centre de formation professionnelle neuchâtelois"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/215584/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219709/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11571"
 format: "pdf"
 ---
 
 152.513.42
-28
-janvier
-1998
+22
+juin
+2022
 
 Arrêté
-concernant les assistants techniques des écoles
-professionnelles
+concernant les assistantes ou assistants techniques et les
+responsables de domaine du Centre de formation
+professionnelle neuchâtelois
 
-Etat au
-25 mai 2021
+État au
+1er juillet 2022
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la formation professionnelle, du 23 juin 19811);
-vu la loi sur le statut de la fonction publique, du 28 juin 19952);
-vu le règlement général d'application de la loi sur le statut de la fonction publique,
-du 15 janvier 19963);
-vu le règlement concernant les traitements de la fonction publique, du
-18 décembre 19964);
-vu le préavis de la conférence des directeurs des écoles professionnelles, du 4
-décembre 1997;
-sur la proposition du conseiller d'Etat, chef du Département de l'instruction
-publique et des affaires culturelles,
-arrête:
+Le Conseil d’État de la République et Canton de Neuchâtel,
+vu la loi sur la formation professionnelle (LFP), du 22 février 20051) ;
+vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19952) ;
+vu le règlement général d'application de la loi sur le statut de la fonction publique
+dans l’enseignement (RSten), du 21 décembre 20053) ;
+vu le règlement concernant les traitements de la fonction publique (RTFP), du 9
+mars 20054) ;
+sur la proposition de la conseillère d’État, cheffe du Département de la formation,
+de la digitalisation et des sports,
+arrête :
 
+Section 1 : dispositions générales
 Création de poste
 
-Article premier5) Il est créé au sein des centres professionnels des postes
-d'assistants techniques rattachés aux directions des établissements scolaires.
+Article premier Il est créé au sein du Centre de formation professionnelle
+neuchâtelois (ci-après : CPNE) des postes d’assistantes ou assistants
+techniques et de responsables de domaine.
 
-Statut
+Assistantes ou
+assistants
+techniques
 
-Art. 1a6) 1Les assistants techniques sont titulaires d'un certificat fédéral de
-capacité, d'un diplôme de technicienne ou de technicien ES ou d'un diplôme
-d'ingénieure ou d'ingénieur HES ou d'un titre jugé équivalent.
+Art. 2 1Les assistantes ou assistants techniques sont titulaires d'un certificat
+fédéral de capacité (CFC), d'un diplôme de technicienne ou de technicien ES,
+d'un diplôme d'ingénieure ou d'ingénieur HES ou d'un titre jugé équivalent.
+Les personnes mentionnées à l’alinéa 1 peuvent être engagées selon trois
+statuts :
 2
 
-Ils peuvent être engagés selon trois statuts:
+a) assistante ou assistant technique junior pour les titulaires d'un CFC ;
+b) assistante ou assistant technique ES/HES pour les titulaires d'un diplôme ES
+ou HES ;
+c) assistante ou assistant technique senior pour les titulaires d'un diplôme ES
+ou HES et ayant des compétences essentielles à la bonne marche du service
+informatique du secondaire 2 (SiS2).
+Responsables de
+domaine
 
-a) assistante technique junior et assistant technique junior pour les titulaires
-d'un CFC;
-b) assistante technique ES/HES et assistant technique ES/HES pour les
-titulaires d'un diplôme ES ou HES;
-c) assistante technique senior et assistant technique senior: personne titulaire
-d'un diplôme ES ou HES et ayant des compétences essentielles à la bonne
-marche du service informatique du secondaire 2 (SiS2).
-Fonction
+Art. 3 1Les responsables de domaine supervisent les assistantes ou assistants
+techniques.
+2
 
-Art. 2 Les assistants techniques sont détachés auprès des ateliers et
-laboratoires par les directions d'écoles et ont les obligations suivantes:
+Les responsables de domaine dépendent de la direction du SiS2.
 
-FO 1998 No 9
-1) RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
+FO 2022 No 25
+1) RSN 414.10
 2) RSN 152.510
-3) FO 1996 N° 5; actuellement R du 9 mars 2005 (RSN 152.511)
-4) FO 1996 N° 97; actuellement R du 9 mars 2005 (RSN 152.511.10)
-5) Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
-6) Introduit par A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et
-modifié par A du 3 février 2016 (FO 2016 N° 5) avec effet au début de l’année scolaire 20162017
+3) RSN 152.513
+4) RSN 152.511.10
 
 1
 
 152.513.42
-a) exécuter des travaux de nature technique ou administrative;
-b) participer à des travaux de développement;
-c) exercer le contrôle des installations et des équipements qui leur sont confiés.
+Tâches
+
+Art. 4 Les assistantes ou assistants techniques et les responsables de
+domaine assurent les tâches suivantes :
+a) exécution des travaux de nature technique ou administrative ;
+b) participation à des travaux de développement ;
+c) contrôle des installations et des équipements qui leur sont confiés.
+
 Activités
 particulières
 
-Art. 37) Dans le cadre de leur fonction, les assistants techniques ES/HES et les
-assistants techniques senior peuvent également être chargés des activités
-suivantes:
-a) donner au maximum l'équivalent de 240 périodes annuelles d'enseignement
-dans la mesure où ils disposent de la formation pédagogique exigée;
-b) participer à des activités parascolaires.
+Art. 5 1Les assistantes ou assistants techniques ES ou HES, seniors et les
+responsables de domaine peuvent être amenés à participer à des activités
+parascolaires.
+Les personnes mentionnées à l’alinéa 1 qui sont au bénéfice de la formation
+pédagogique exigée peuvent dispenser un maximum annuel de 240 périodes
+d’enseignement.
+2
 
-Nature du contrat
+Section 2 : conditions d’engagement
+Assistant-e
+technique junior et
+ES/HES :
+1. contrat de droit
+privé
 
-Art. 48) 1Les assistants techniques junior et les assistants techniques ES/HES
-sont engagés sur la base d'un contrat de droit privé de durée déterminée.
+Art. 6 1Les assistantes ou assistants techniques junior et ES/HES sont
+engagés sur la base d'un contrat de droit privé de durée maximale.
+
+2. durée
+
+Art. 7 1Les assistantes ou assistants techniques junior ou ES/HES sont
+engagés pour une année, renouvelable une fois.
+
 2
 
 Sauf dispositions particulières, le contrat est régi par le code des obligations.
 
-Durée de la
-fonction des
-assistants
-techniques junior
-
-Art. 59) 1Les assistants techniques junior sont engagés pour une année
-scolaire.
 2
 
-L'engagement peut être reconduit jusqu'à concurrence d'une durée de deux
-ans.
+Exceptionnellement, le département peut autoriser une année supplémentaire.
+
+3. formation
+
 3
 
-Exceptionnellement, il peut être admis, avec l'accord du département, une
-année supplémentaire de fonction.
-4
+Assistant-e
+technique senior
 
-Avec l'accord de leur direction, les assistants techniques junior débutant une
-formation supérieure en emploi en lien avec leur activité, peuvent être engagés
-par contrat de durée déterminée jusqu'à la fin prévue de leur formation.
-Durée de fonction
-des assistants
-techniques
-ES/HES
+Art. 8 1Après deux ans, les assistantes ou assistants techniques ES/HES
+peuvent être nommés assistantes ou assistants techniques senior
+conformément aux dispositions de la loi sur le statut de la fonction publique.
 
-Art. 5a10)
-scolaire.
+Responsables de
+domaine
 
-1
+Art. 9 Les responsables de domaine sont engagés conformément aux
+dispositions de la loi sur le statut de la fonction publique.
 
-Les assistants techniques ES/HES sont engagés pour une année
+Traitement
 
+Art. 10 1Les assistantes ou assistants techniques et les responsables de
+domaine sont mis au bénéfice des classes de traitements de l’échelle du
+personnel enseignant suivantes :
+
+Les assistantes ou assistants techniques junior débutant une formation
+supérieure en emploi en lien avec leur activité, peuvent être engagés par contrat
+de durée maximale jusqu'à la fin prévue de leur formation avec l’accord de la
+direction.
+
+a) junior: classe A
+b) ES/HES : classe A, échelon 5 au minimum
+c) senior : classe C
+d) responsable de domaine : classe J
+Vacances
+
+Art. 11 1Hors droit aux vacances, les dispositions du chapitre 4 du règlement
+des fonctionnaires (RDF) s’appliquent aux assistantes ou assistants techniques
+et les responsables de domaine.
+Les personnes mentionnées à l’alinéa 1 ont droit à six semaines de vacances
+par année civile.
 2
-
-L'engagement peut être reconduit jusqu'à concurrence d'une durée de deux
-ans.
-3
-
-Exceptionnellement, il peut être admis, avec l'accord du département, une
-année supplémentaire de fonction.
-4
-
-Abrogé.
-
-Durée de la
-fonction des
-assistants
-techniques senior
-
-Art. 5b11) 1A l'échéance du délai de deux ans fixé ci-dessus, les assistants
-techniques ES/HES peuvent être promus assistants techniques senior et être
-engagés pour une durée indéterminée.
-
-7)
-
-Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et A
-du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 2016-2017
-8) Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et A
-du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 2016-2017
-9) Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et A
-du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 2016-2017
-10) Introduit par A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et
-modifié par A du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 20162017
-11) Introduit par A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et
-modifié par A du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 20162017
 
 2
 
 152.513.42
+Gestion des temps Art. 12 1Chaque assistante ou assistant technique et responsable de domaine
+et contrôle
+utilise les moyens de contrôle des temps mis à sa disposition.
+
+L’horaire de travail de référence usuel correspond à une durée hebdomadaire
+de 40 heures.
 2
 
-Ils sont alors nommés conformément aux dispositions de la loi sur le statut de
-la fonction publique.
-Nature de la
-fonction
+Section 3 : dispositions finales
+Modification du
+droit en vigueur
 
-Art. 6 1Les assistants techniques au bénéfice d'un poste complet doivent tout
-leur temps à leur fonction (50 périodes par semaine).
+Art. 13 La dernière ligne « Assistant-e technique » du tableau 7 « Formation
+professionnelle » de l’annexe du règlement concernant les traitements de la
+fonction publique (RTFP), du 9 mars 2005, est supprimée.
+
+Abrogation
+
+Art. 14 L’arrêté concernant les assistants
+professionnelles, du 28 janvier 19985), est abrogé.
+
+Entrée en vigueur
+et publication
+
+Art. 15
+
+techniques
+
+des
+
+écoles
+
+1
+
+Le présent arrêté entre en vigueur le 1er juillet 2022.
+
 2
 
-Leur activité est définie par une spécification de fonction.
+Il sera publié dans le Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
-3
+5)
 
-Ils ne peuvent avoir, en dehors de l'école, des activités lucratives sans être au
-bénéfice d'une autorisation du département.
-Traitement
-
-Art. 712) Les assistants techniques sont mis au bénéficie des classes de
-traitements de l’échelle du personnel enseignant suivantes:
-a) assistants techniques junior: classe A;
-b) assistants techniques ES/HES: classe B;
-c) assistants techniques senior: classe C.
-
-Vacances
-
-Art. 8 Les assistants techniques ont droit à six semaines de vacances par
-année, à prendre en accord avec la direction de l'école.
-
-Sécurité sociale
-
-Art. 913) 1Les assistants techniques sont affiliés à la Caisse de pensions de
-l'Etat, dans les limites fixées par la loi cantonale.
-2
-
-Abrogé.
-
-3
-
-Ils sont assurés contre les accidents professionnels et non-professionnels
-conformément aux dispositions légales en vigueur.
-Art. 1014)
-Publication
-
-Art. 1115) Le Département de la formation, de la digitalisation et des sports est
-chargé de l'application du présent règlement, qui sera publié dans la Feuille
-officielle et inséré au Recueil de la législation neuchâteloise.
-
-12)
-
-Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009, A
-du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 2016-2017 et A du 5
-décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
-13) Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et A
-du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 2016-2017 et A du 26
-juin 2017 (FO 2017 N° 26) avec effet au 1er août 2017
-14) Abrogé par A du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 20162017
-15) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+FO 1998 N° 9
 
 3
