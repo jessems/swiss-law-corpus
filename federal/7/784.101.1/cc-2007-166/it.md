@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordinanza del 9 marzo 2007 sui servizi di telecomunicazione (OST)"
 short: "OST"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-166-20220101-it-xml-4.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2007-166-20220701-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui servizi di telecomunicazione
 
 (OST)
 
-del 9 marzo 2007 (Stato 1° gennaio 2022)
+del 9 marzo 2007 (Stato 1° luglio 2022) (Stato 1° luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -493,7 +493,11 @@ I fornitori del servizio telefonico pubblico devono garantire l’istradamento d
 
 <sup>3</sup> Su richiesta, l’UFCOM può designare altri numeri destinati esclusivamente a servizi di chiamata d’emergenza della polizia, dei pompieri, dei servizi medici e dei servizi di salvataggio, per i quali va garantita la localizzazione della chiamata. Pubblica una lista di questi numeri.
 
-###### Art. 29a[^54]
+###### Art. 29a[^54] Localizzazione delle chiamate d’emergenza: obblighi per i concessionari di telecomunicazione mobile
+
+<sup>1</sup> Per le chiamate d’emergenza verso il numero d’emergenza europeo provenienti da veicoli specificamente equipaggiati (eCall112), i concessionari di telecomunicazione mobile devono estrarre dal canale vocale la serie minima di dati (*Minimum Set of Data*, MSD) e metterla a disposizione del servizio di localizzazione delle chiamate.
+
+<sup>2</sup> In caso di chiamate d’emergenza in cui vengono utilizzate le funzioni di localizzazione del dispositivo o del sistema operativo nonché la trasmissione indipendente dal canale vocale delle informazioni relative all’ubicazione (*Advanced Mobile Location*, AML), devono trasmettere queste informazioni al servizio di localizzazione.
 
 ###### Art. 29b[^55] Localizzazione delle chiamate d’emergenza: <br>esercizio di un servizio di localizzazione
 
@@ -1598,7 +1602,7 @@ I fornitori di servizi a valore aggiunto che, all’entrata in vigore della pres
 [^148]: RS 431.011
 [^149]: RS 0.784.02
 [^150]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^151]: [RU 2001 2759 3170, 2002 158 271, 2003 544 4767, 2005 669 3555, 2006 3939]
+[^151]: [RU 2001 2759, 3170; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
 [^152]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 13).
 [^153]: [RU 1998 483, 2006 4393, 2009 477, 2013 4077]
 [^154]: Le mod. possono essere consultate alla RU 2007 945.
