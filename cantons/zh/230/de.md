@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211925/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22160"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ die Zivilstandskreise fest.
 2 Umfasst ein Kreis das Gebiet mehrerer Gemeinden, so regeln die
 Gemeinden in einem Vertrag, wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der Gemeinde oder einem Gemeindeorgan
 zukommen. Die Verordnung regelt das Nähere.
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 1
 
@@ -75,24 +75,26 @@ die Entgegennahme von Fundanzeigen und Genehmigung der Versteigerung gefundener 
 Der Gemeindevorstand78 ist die zuständige Behörde:
 
 1.
-2.69 für die Aufsicht über Stiftungen, die nach ihrer Bestimmung der
-Gemeinde angehören (Art. 84 ZGB21); §§ 13 und 14 des Gesetzes
-über die BVG- und Stiftungsaufsicht (BVSG) vom 11. Juli 201115
-gelten sinngemäss,
-3.53
-4.53
+2.83 für die Aufsicht über Stiftungen, die nach ihrer Bestimmung der
+Gemeinde angehören (Art. 84 ZGB21), wenn der Gemeindevorstand gemäss § 2 a des Gesetzes über die BVG- und Stiftungsaufsicht
+vom 11. Juli 2011 (BVSG15) beschliesst, die Aufsicht selber wahrzunehmen, und ist in diesem Fall Kantonsbehörde gemäss Art. 88
+ZGB; §§ 13 und 14 BVSG gelten in diesem Fall sinngemäss.
+
 2
 
 EG ZGB
 
 230
 
+3.53
+4.53
 5. für die Anfechtung des Kindesverhältnisses (Art. 259 Abs. 2 Ziff. 3,
 Art. 260 a Abs. 1 und Art. 269 a Abs. 1 ZGB21),
 6. für Begehren von Amtes wegen um Verschollenerklärung (Art. 550
 ZGB21),
 7. für das Begehren um Vollziehung einer vom Schenkgeber im Interesse der Gemeinde gemachten Auflage (Art. 246 Abs. 2 OR24).
-8.74
+74
+8.
 2 Der Gemeindevorstand78 ist die zuständige Behörde, gegen welche sich im Falle von Art. 261 Abs. 2 a. E. ZGB21 die Vaterschaftsklage
 zu richten hat.
 § 35.52 Im Fall von § 34 Ziff. 5 ist sowohl der Gemeindevorstand78
@@ -100,9 +102,10 @@ des Wohnsitzes als auch der Gemeindevorstand78 des Heimatortes zuständig.
 § 36.53
 
 III. Bezirksrat
-§ 37.52 1 Stiftungen, die nach ihrer Bestimmung dem Bezirk oder
+§ 37. 1 Stiftungen, die nach ihrer Bestimmung dem Bezirk oder
 mehreren Gemeinden desselben angehören, stehen unter Aufsicht des
-Bezirksrates (Art. 84 ZGB21).
+Bezirksrates (Art. 84 ZGB). Dieser ist Kantonsbehörde gemäss Art. 88
+ZGB.83
 2 §§ 13 und 14 des Gesetzes über die BVG- und Stiftungsaufsicht
 (BVSG) vom 11. Juli 201115 gelten sinngemäss.68
 § 38. Der Bezirksrat ist zuständig für das Begehren um Vollziehung einer vom Schenkgeber im Interesse des Bezirkes oder mehrerer
@@ -111,13 +114,7 @@ Gemeinden desselben gemachten Auflage (Art. 246 Abs. 2 OR24).
 § 40 b.53
 § 41.74
 
-IV. Handelsregisteramt
-§ 42.39 1 Das Handelsregisteramt führt das Handelsregister und
-das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen
-(Art. 9 e und 10 b Schlusstitel ZGB21).
-2 Es verwahrt das geschlossene Güterrechtsregister.
-
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 3
 
@@ -125,6 +122,11 @@ das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen
 
 EG ZGB
 
+IV. Handelsregisteramt
+§ 42.39 1 Das Handelsregisteramt führt das Handelsregister und
+das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen
+(Art. 9 e und 10 b Schlusstitel ZGB21).
+2 Es verwahrt das geschlossene Güterrechtsregister.
 3 Aufsichtsbehörde ist die zuständige Direktion des Regierungsrates28.
 
 V. Polizei61
@@ -153,16 +155,6 @@ Art. 885 ZGB21 (Viehverpfändung),
 5. für die Bewilligung zum Betrieb des Pfandleihgewerbes (Art. 907
 ZGB21),
 6.
-7. für das Begehren um Vollziehung einer vom Schenkgeber im
-Interesse des Kantons oder mehrerer Bezirke gemachten Auflage
-(Art. 246 Abs. 2 OR24),
-8.
-2
-
-Die vom Regierungsrat bezeichnete Direktion ist zuständig:
-9. für die Aufsicht über die Kindes- und Erwachsenenschutzbehörde
-(KESB) gemäss Art. 441 ZGB21,
-73
 
 4
 
@@ -170,12 +162,21 @@ EG ZGB
 
 230
 
-10.53
+7. für das Begehren um Vollziehung einer vom Schenkgeber im
+Interesse des Kantons oder mehrerer Bezirke gemachten Auflage
+(Art. 246 Abs. 2 OR24),
+8.
+2 Die vom Regierungsrat bezeichnete Direktion ist zuständig:
+9.73 für die Aufsicht über die Kindes- und Erwachsenenschutzbehörde
+(KESB) gemäss Art. 441 ZGB21,
+53
+10.
 11.38
 12.–14.70
 15.39 für zivilstandsrechtliche Angelegenheiten, einschliesslich Namensänderungen und durch das Zivilrecht bedingte Bürgerrechtssachen, soweit nichts anderes bestimmt ist,
 16. für die Überwachung der Auslosung und Tilgung von Anleihenstiteln (Art. 882 ZGB21),
 17. für die Bewilligung zur Ausgabe von Warenpapieren durch Lagerhalter (Art. 482 und 1153–1155 OR24).
+
 § 45.79 Entscheide der zuständigen Direktion betreffend Namensänderung (§ 44 Ziff. 15) können beim Obergericht angefochten werden (§§ 50 und 176 GOG2).
 §§ 45 a und 46.53
 
@@ -188,14 +189,7 @@ Blättern zu veröffentlichen sei.
 sowie die vom Zivilgesetzbuch vorgeschriebenen Veröffentlichungen
 im Schweizerischen Handelsamtsblatt.
 
-Zweiter Titel: Kantonales Zivilrecht
-Erster Abschnitt: Personenrecht
-A. Elektronische Überwachung zum Schutz gewaltbetroffener
-Personen82
-§ 48.82 1 Die für den Justizvollzug zuständige Direktion vollzieht
-die gerichtlich angeordnete elektronische Überwachung zum Schutz gewaltbetroffener Personen (Art. 28 c Abs. 1 ZGB21 und Art. 343 Abs. 1bis
-Schweizerische Zivilprozessordnung vom 19. Dezember 200826).
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 5
 
@@ -203,6 +197,13 @@ Schweizerische Zivilprozessordnung vom 19. Dezember 200826).
 
 EG ZGB
 
+Zweiter Titel: Kantonales Zivilrecht
+Erster Abschnitt: Personenrecht
+A. Elektronische Überwachung zum Schutz gewaltbetroffener
+Personen82
+§ 48.82 1 Die für den Justizvollzug zuständige Direktion vollzieht
+die gerichtlich angeordnete elektronische Überwachung zum Schutz gewaltbetroffener Personen (Art. 28 c Abs. 1 ZGB21 und Art. 343 Abs. 1bis
+Schweizerische Zivilprozessordnung vom 19. Dezember 200826).
 2 Das Gericht, das die elektronische Überwachung anordnet, auferlegt die Kosten des Vollzugs der gefährdenden Person unter Berücksichtigung ihrer finanziellen Verhältnisse.
 3 Zuständiges Gericht für die Verlängerung der elektronischen Überwachung ist das Einzelgericht gemäss § 24 lit. e GOG2.
 4 Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
@@ -222,25 +223,21 @@ Versammlung vertretenen Teilrechte.
 muss handlungsfähig sein. Nicht erforderlich ist, dass er Mitglied der
 Korporation sei.
 § 52. Jedem vollen Teilrecht steht eine ganze Stimme zu. Bruchteile eines Teilrechtes haben ein ihrem Bruchteil entsprechendes Stimmrecht.
-§ 53. Niemand darf bei einer Abstimmung in der Versammlung
-der Mitglieder mehr als einen Drittel sämtlicher Teilrechte vertreten.
-§ 54. 1 Mitgliedschaften mit Teilrechten sind vererblich und veräusserlich.
-2 Die Teilrechte der Korporationsmitglieder sind in ein besonderes,
-beim Grundbuchamt des Sitzes der Korporation zu führendes Verzeichnis aufzunehmen. Sie sind in allen Beziehungen wie Grundstücke
-zu behandeln; die Übertragung und Verpfändung der Teilrechte erfolgt durch Eintragung in das genannte Verzeichnis.
 6
 
 EG ZGB
 
 230
 
-3
-
-Die näheren Vorschriften7 erlässt das Obergericht.
-Die Gebühren für den Verkehr mit Teilrechten richten sich nach
+§ 53. Niemand darf bei einer Abstimmung in der Versammlung
+der Mitglieder mehr als einen Drittel sämtlicher Teilrechte vertreten.
+§ 54. 1 Mitgliedschaften mit Teilrechten sind vererblich und veräusserlich.
+2 Die Teilrechte der Korporationsmitglieder sind in ein besonderes,
+beim Grundbuchamt des Sitzes der Korporation zu führendes Verzeichnis aufzunehmen. Sie sind in allen Beziehungen wie Grundstücke
+zu behandeln; die Übertragung und Verpfändung der Teilrechte erfolgt durch Eintragung in das genannte Verzeichnis.
+3 Die näheren Vorschriften7 erlässt das Obergericht.
+4 Die Gebühren für den Verkehr mit Teilrechten richten sich nach
 dem Notariatsgesetz4.40
-4
-
 § 55. Sofern nichts anderes bestimmt ist, richtet sich die Beitragspflicht nach Zahl und Grösse der Teilrechte, welche dem einzelnen
 Mitglied zustehen.
 § 56. Bei der Auflösung wird das Vermögen der Korporation an
@@ -258,6 +255,14 @@ Anerkennung abgegebene Erklärung über die gemeinsame elterliche Meldepflichten
 Sorge unentgeltlich der Gemeinde, in der diese Personen als niedergelassen gemeldet sind. Die Meldung umfasst Namen und Adressen
 der sorgeberechtigten Personen.
 
+1. 7. 22 - 117
+
+7
+
+230
+
+EG ZGB
+
 Abis. Eherecht51
 § 57. 1 Die für die Wohnsitzgemeinde der unterhaltsberechtigten
 Person zuständige Jugendhilfestelle ist zuständig für die Inkassohilfe
@@ -266,18 +271,8 @@ an.72
 2 Die Inkassohilfe wird auch gewährleistet für Unterhaltsansprüche
 aus vorsorglichen Massnahmen, die im Rahmen von Scheidungs- oder
 Trennungsverfahren angeordnet wurden, sowie aus Eheschutzmassnahmen (Art. 173 und 176 ZGB21).
-
-1. 1. 22 - 115
-
-7
-
-230
-
-EG ZGB
-
 3 Abs. 1 und 2 gelten sinngemäss für die Inkassohilfe im Zusammenhang mit der eingetragenen Partnerschaft (Art. 13 und 34 Abs. 4
 PartG23).59
-
 §§ 58–63.74
 § 64.
 § 65.74
@@ -295,21 +290,19 @@ PartG23).59
 §§ 92–101.74
 §§ 102–107.74
 §§ 108–116.74
-§ 117.74
-§§ 117 a–117 m.74
-
-C. Findelkinder
-§ 118. 1 Findelkinder erhalten das Gemeindebürgerrecht derjenigen Gemeinde, in welcher sie gefunden worden sind.
-
 8
 
 EG ZGB
 
 230
 
+§ 117.74
+§§ 117 a–117 m.74
+
+C. Findelkinder
+§ 118. 1 Findelkinder erhalten das Gemeindebürgerrecht derjenigen Gemeinde, in welcher sie gefunden worden sind.
 2 Vorbehalten bleibt die nachherige Ausmittlung des dem Kinde
 angeborenen Gemeindebürgerrechts.
-
 § 119. Der Staat bezahlt der Gemeinde, welche vier Jahre lang ein
 Findelkind versorgt hat, ohne dass dessen Herkunft entdeckt wurde,
 einen einmaligen Betrag von Fr. 800.
@@ -333,16 +326,16 @@ Betreibungsbeamte der zuständigen KESB Anzeige.
 3 Die KESB trifft die erforderlichen Massnahmen (Art. 318 Abs. 3,
 324, 325 und 423 ZGB21).
 
-E. Konkubinat
-§ 123.
-
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 9
 
 230
 
 EG ZGB
+
+E. Konkubinat
+§ 123.
 
 Dritter Abschnitt: Erbrecht
 A. Erbrecht des Gemeinwesens
@@ -370,7 +363,6 @@ KESR3.
 § 127.73 Die KESB oder der Beistand der betroffenen Person
 beantragt dem Einzelgericht andere zur Sicherung des Erbganges
 nötige Massnahmen gemäss Art. 551 ZGB21.
-
 10
 
 EG ZGB
@@ -404,7 +396,7 @@ D. Teilung der Erbschaft30
 ist bei der Teilung einem der Miterben gegen Entschädigung an die
 übrigen zuzuteilen.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 11
 
@@ -474,7 +466,7 @@ nach den Umständen zu bemessenden, zeitlich und örtlich bestimmten
 Ausdehnung, wobei auf Ermöglichung einer rationellen Ausbeutung
 Rücksicht zu nehmen und das Heimfallsrecht zu regeln ist.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 13
 
@@ -547,7 +539,7 @@ ihrem Bestand geschützt; wenn sie aber abgehen, so tritt für die Neupflanzung 
 dürfen abgehende Bäume und Sträucher auch bei geringerem Abstand
 durch neue ersetzt werden.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 15
 
@@ -617,7 +609,7 @@ die Verhältnisse des Betroffenen Rücksicht zu nehmen. Wo Gründe
 der Billigkeit es rechtfertigen, ist die Rückerstattung bis spätestens auf
 den Zeitpunkt der Realisierung des erwirkten Vorteils durch Veräusserung oder Überbauung zu verschieben.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 17
 
@@ -686,7 +678,7 @@ a.
 § 194. Von Gesetzes wegen bestehen folgende Pfandrechte:
 zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung17),
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 19
 
@@ -765,7 +757,7 @@ Personen erteilt werden.
 2 Der Regierungsrat ist ermächtigt, solche Bewilligungen inskünftig nur noch an öffentliche Anstalten des Kantons oder der Gemeinden sowie an gemeinnützige Unternehmungen zu erteilen (Art. 907
 ZGB21).
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 21
 
@@ -837,7 +829,7 @@ G. Grundbuchwesen56
 § 217. Die Anlage des Grundbuches erfolgt nach politischen
 Gemeinden. Das Obergericht kann für einzelne Gemeinden andere
 Vorschriften aufstellen.
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 23
 
@@ -895,7 +887,7 @@ Aufsicht aus (Art. 406 c Abs. 1 OR24).
 D. Vorlegung von beweglichen Sachen oder Urkunden67
 § 230. Wer ein rechtliches Interesse an der Vorzeigung einer beweglichen Sache hat und das Vorhandensein dieses Interesses bescheinigt, darf vom Inhaber fordern, dass er sie zur Einsichtnahme vorlege.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 25
 
@@ -963,7 +955,7 @@ sie von diesen unter seiner Aufsicht durchlesen. Die Parteien haben
 ausdrücklich zu erklären, dass die Urkunde ihrem Willen entspreche,
 und diese zu unterzeichnen.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 27
 
@@ -1035,7 +1027,7 @@ sei.
 durch eine vom Beamten auf die Urkunde zu setzende Bescheinigung,
 wann und durch wen die Urkunde vorgelegt wurde.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 29
 
@@ -1101,7 +1093,7 @@ VI. Einführung des Grundbuches
 § 266. 1 Das Grundbuch wird aufgrund einer amtlichen Vermessung eingeführt. Ausnahmsweise kann das Obergericht da, wo ein Vermessungswerk noch nicht besteht, die Anlegung des Grundbuches gestützt auf Liegenschaftsverzeichnisse bewilligen (Art. 40 Schlusstitel
 ZGB21).
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 31
 
@@ -1177,7 +1169,7 @@ c. das Gesetz betreffend die Gewerbe der Pfandleiher, Feilträger und
 Gelddarleiher vom 21. Mai 1882,
 d. § 5 des Gesetzes betreffend die Streitigkeiten im Verwaltungsfach
 vom 23. Juni 1831,
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 33
 
@@ -1270,7 +1262,7 @@ Kraft seit 1. Januar 1993 (OS 52, 255).
 (OS 53, 170).
 15
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 35
 
@@ -1363,7 +1355,9 @@ seit 1. April 2016.
 ABl 2018-02-16). In Kraft seit 1. Januar 2021.
 82 Eingefügt durch G vom 4. Oktober 2021 (OS 76, 663; ABl 2021-01-29). In Kraft
 seit 1. Januar 2022.
+83 Fassung gemäss G vom 7. Februar 2022 (OS 77, 311; ABl 2020-09-04). In Kraft
+seit 1. Juli 2022.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 37
