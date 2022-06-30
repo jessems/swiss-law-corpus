@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/512"
 title: "Ordonnance de l'Assemblée fédérale du 3 octobre 2003 portant application de la loi sur le Parlement et relative à l'administration du Parlement (Ordonnance sur l'administration du Parlement, OLPA)"
 short: "OLPA"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-512-20220101-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2003-512-20220701-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’Assemblée fédérale <br>portant application de la loi sur le
 
 (Ordonnance sur l’administration du Parlement, OLPA)
 
-du 3 octobre 2003 (Etat le 1<sup>er</sup> janvier 2022)
+du 3 octobre 2003 (État le 1<sup>er</sup> juillet 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -250,15 +250,15 @@ Toute personne désireuse d’enregistrer elle-même les débats des conseils es
 
 <sup>1</sup>
 
-Les Services du Parlement publient un recueil des notices biographiques des membres de l’Assemblée et du Conseil fédéral. Chaque notice comporte en particulier les données suivantes:
+Les Services du Parlement publient un recueil des notices biographiques des membres de l’Assemblée fédérale et du Conseil fédéral. Chaque notice comporte en particulier les données suivantes:[^39]
 
 - a. le nom et le prénom;
 - b. la date et le lieu de naissance;
-- c. le lieu d’origine et le lieu de résidence;
+- c.[^40] le lieu d’origine et le lieu de résidence, de même que les autres nationalités;
 - d. la formation, les titres et l’activité professionnelle;
 - e. les mandats exercés, notamment politiques;
 - f. les sièges occupés au sein des commissions;
-- g. une adresse postale;
+- g.[^41] une adresse postale ou électronique;
 - h. le grade militaire;
 - i. une photographie.
 
@@ -267,13 +267,13 @@ Les Services du Parlement publient un recueil des notices biographiques des memb
 Les données suivantes ne peuvent être publiées qu’avec l’accord écrit de la personne concernée:
 
 - a. son adresse privée et sa case postale;
-- b. son adresse électronique;
+- b.[^42] ...
 - c. son état civil;
 - d. le nombre d’enfants.
 
 <sup>3</sup> Les publications des Services du Parlement, notamment les notices biographiques, peuvent également être publiées sur Internet.
 
-## Section 7[^39] Droit de disposer des locaux
+## Section 7[^43] Droit de disposer des locaux
 
 ###### Art. 16a Cartes d’accès
 
@@ -325,11 +325,11 @@ Le service chargé de la sécurité conserve les données visées aux al. 1 et 3
 
 <sup>7</sup> Pour ce qui est du personnel des Services du Parlement, le secrétaire général de l’Assemblée fédérale peut étendre l’usage de la carte d’accès de longue durée à d’autres fins, notamment l’enregistrement des heures de présence.
 
-## Section 8[^40] Traitement des données personnelles liées à l’utilisation de l’infrastructure électronique
+## Section 8[^44] Traitement des données personnelles liées à l’utilisation de l’infrastructure électronique
 
 ###### Art. 16c Bases légales et compétences
 
-<sup>1</sup> L’ordonnance du 22 février 2012 sur le traitement des données personnelles liées à l’utilisation de l’infrastructure électronique de la Confédération[^41] s’applique par analogie aux membres de l’Assemblée fédérale et aux collaborateurs des secrétariats des groupes parlementaires, sauf disposition contraire de la présente ordonnance.
+<sup>1</sup> L’ordonnance du 22 février 2012 sur le traitement des données personnelles liées à l’utilisation de l’infrastructure électronique de la Confédération[^45] s’applique par analogie aux membres de l’Assemblée fédérale et aux collaborateurs des secrétariats des groupes parlementaires, sauf disposition contraire de la présente ordonnance.
 
 <sup>2</sup> Pour l’Assemblée fédérale et les secrétariats des groupes parlementaires, le service désigné par le schéma directeur de l’organe fédéral concernant la protection des données et déclaré compétent par l’ordonnance sur le traitement des données personnelles liées à l’utilisation de l’infrastructure électronique de la Confédération est le délégué à la sécurité de l’Assemblée fédérale.
 
@@ -355,7 +355,7 @@ Si la personne concernée ne donne pas son approbation, l’autorisation doit ê
 
 <sup>5</sup> Les Services du Parlement transmettent le résultat de l’analyse au délégué à la sécurité de l’Assemblée fédérale. Ce dernier en informe la personne concernée et soit la Délégation administrative soit le président du groupe concerné.
 
-## Section 9[^42] Systèmes d’information et analyses
+## Section 9[^46] Systèmes d’information et analyses
 
 ###### Art. 16e Systèmes d’information
 
@@ -370,7 +370,7 @@ Les données suivantes issues d’autres sources d’information peuvent être m
 - a. données de l’administration fédérale, pour autant que les dispositions en ma-tière de protection des données et des informations qui sont applicables à ces données dans l’administration fédérale le permettent et que l’unité administrative compétente accorde l’accès à ces données;
 - b. données tirées d’informations publiques issues d’organisations étatiques et privées.
 
-<sup>4</sup> Lorsque des informations classifiées telles que les procès-verbaux et autres documents des commissions sont traitées, les droits d’accès à ces informations sont restreints conformément aux art. 6*a* à 6*c*.[^43]
+<sup>4</sup> Lorsque des informations classifiées telles que les procès-verbaux et autres documents des commissions sont traitées, les droits d’accès à ces informations sont restreints conformément aux art. 6*a* à 6*c*.[^47]
 
 ###### Art. 16f Analyses, communication des données et accès de l’administration
 
@@ -444,11 +444,11 @@ Le délégué:
 
 <sup>1</sup> Le secrétaire du Conseil des États dirige le secrétariat du Conseil des États. Il est également le secrétaire adjoint de l’Assemblée fédérale.
 
-<sup>2</sup> Il assure la suppléance du secrétaire général pour ce qui est de l’Assemblée fédérale (Chambres réunies) et de la direction des Services du Parlement au sens de l’art. 22, al. 1.[^44]
+<sup>2</sup> Il assure la suppléance du secrétaire général pour ce qui est de l’Assemblée fédérale (Chambres réunies) et de la direction des Services du Parlement au sens de l’art. 22, al. 1.[^48]
 
 ###### Art. 24 Direction
 
-<sup>1</sup> La composition de la direction est définie dans le règlement des Services du Parlement.[^45]
+<sup>1</sup> La composition de la direction est définie dans le règlement des Services du Parlement.[^49]
 
 <sup>2</sup>
 
@@ -465,7 +465,7 @@ La direction assiste le secrétaire général de l’Assemblée fédérale dans 
 
 ###### Art. 25 Principe
 
-Le personnel des Services du Parlement est soumis à la loi du 24 mars 2000 sur le personnel de la Confédération[^46]. Les dispositions d’exécution de cette loi s’appliquent également au personnel des Services du Parlement, sauf disposition contraire de la présente ordonnance.
+Le personnel des Services du Parlement est soumis à la loi du 24 mars 2000 sur le personnel de la Confédération[^50]. Les dispositions d’exécution de cette loi s’appliquent également au personnel des Services du Parlement, sauf disposition contraire de la présente ordonnance.
 
 ###### Art. 26 Nomination du secrétaire général de l’Assemblée fédérale
 
@@ -481,13 +481,13 @@ Le personnel des Services du Parlement est soumis à la loi du 24 mars 2000 sur 
 
 La Délégation administrative est compétente pour la conclusion, la modification et la résiliation des rapports de travail:
 
-- a. [^47] …
+- a. [^51] …
 - b. du secrétaire du Conseil des États; le bureau du Conseil des États est entendu au préalable;
-- b<sup>bis</sup>.[^48] des chefs de secteur;
+- b<sup>bis</sup>.[^52] des chefs de secteur;
 - c. du secrétaire des Commissions de gestion et de la Délégation de gestion;
-- d.[^49] du secrétaire des Commissions des finances et de la Délégation des finances.
+- d.[^53] du secrétaire des Commissions des finances et de la Délégation des finances.
 
-<sup>1bis</sup> La Délégation administrative nomme le délégué à la sécurité de l’Assemblée fédérale. Celui-ci est responsable, dans tous les domaines de la sécurité, de la planification et de l’organisation de mesures de protection à l’intention des députés et des collaborateurs des Services du Parlement.[^50]
+<sup>1bis</sup> La Délégation administrative nomme le délégué à la sécurité de l’Assemblée fédérale. Celui-ci est responsable, dans tous les domaines de la sécurité, de la planification et de l’organisation de mesures de protection à l’intention des députés et des collaborateurs des Services du Parlement.[^54]
 
 <sup>2</sup> Le secrétaire général est compétent pour la conclusion, la modification et la résiliation des rapports de travail du personnel autre que les personnes visées à l’al. 1.
 
@@ -505,7 +505,7 @@ Sont compétents pour prendre les décisions en matière de personnel, sous rés
   - 2. le personnel dont l’engagement est du ressort de la Délégation administrative;
 - b. le secrétaire général de l’Assemblée fédérale, pour tous les autres cas.
 
-<sup>2</sup> Si l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^51] prévoit l’accord ou l’information du Département fédéral des finances, le secrétaire général demande l’accord de la Délégation administrative ou l’informe de sa décision.
+<sup>2</sup> Si l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^55] prévoit l’accord ou l’information du Département fédéral des finances, le secrétaire général demande l’accord de la Délégation administrative ou l’informe de sa décision.
 
 ###### Art. 29 Commission du personnel
 
@@ -526,7 +526,7 @@ Sont compétents pour prendre les décisions en matière de personnel, sous rés
 L’accès aux fonctions suivantes est réservé aux citoyens suisses:
 
 - a. secrétaire général de l’Assemblée fédérale;
-- b. [^52] …
+- b. [^56] …
 - c. secrétaire du Conseil des États;
 - d. secrétaire des Commissions de gestion et de la Délégation de gestion;
 - e. secrétaire des Commissions des finances et de la Délégation des finances.
@@ -537,7 +537,7 @@ L’accès aux fonctions suivantes est réservé aux citoyens suisses:
 
 <sup>2</sup> Le service compétent en matière de personnel pour les Services du Parlement établit des recommandations.
 
-<sup>3</sup> Les critères d’évaluation prévus dans l’OPers[^53] et les directives du Département fédéral des finances sont applicables par analogie. Les organes chargés de l’évaluation des fonctions pour l’administration fédérale au sens de l’art. 53, let. a et b, OPers peuvent être consultés.
+<sup>3</sup> Les critères d’évaluation prévus dans l’OPers[^57] et les directives du Département fédéral des finances sont applicables par analogie. Les organes chargés de l’évaluation des fonctions pour l’administration fédérale au sens de l’art. 53, let. a et b, OPers peuvent être consultés.
 
 <sup>4</sup> La Délégation administrative consulte la Délégation des finances avant d’affecter une fonction à une classe de salaire comprise entre 32 et 38.
 
@@ -551,7 +551,7 @@ Le secrétaire général de l’Assemblée fédérale peut modifier et compléte
 
 ###### Art. 35 Limitation du droit de grève
 
-<sup>1</sup> L’exercice du droit de grève est interdit aux collaborateurs des Services du Parlement dans la mesure où ils remplissent des tâches visées à l’art. 96 OPers[^54] et jugées essentielles au travail des commissions et à l’activité de l’Assemblée fédérale pendant les sessions.
+<sup>1</sup> L’exercice du droit de grève est interdit aux collaborateurs des Services du Parlement dans la mesure où ils remplissent des tâches visées à l’art. 96 OPers[^58] et jugées essentielles au travail des commissions et à l’activité de l’Assemblée fédérale pendant les sessions.
 
 <sup>2</sup> Le délégué de la Délégation administrative désigne le cas échéant les personnes auxquelles l’exercice du droit de grève est interdit.
 
@@ -563,13 +563,13 @@ Les ordonnances administratives applicables à l’administration fédérale s�
 
 ###### Art. 37 Abrogation du droit en vigueur
 
-L’ordonnance de l’Assemblée fédérale du 7 octobre 1988 sur les Services du Parlement[^55] est abrogée.
+L’ordonnance de l’Assemblée fédérale du 7 octobre 1988 sur les Services du Parlement[^59] est abrogée.
 
 ###### Art. 38 Entrée en vigueur
 
 La présente ordonnance entre en vigueur en même temps que la loi sur le Parlement, à l’exception de l’art. 23, al. 2. La conférence de coordination fixe la date de l’entrée en vigueur de l’art. 23, al. 2.
 
-# Disposition transitoire de la modification du 22 juin 2007[^56]
+# Disposition transitoire de la modification du 22 juin 2007[^60]
 
 Les secrétaires généraux adjoints en fonction conservent ce titre jusqu’à la cessation de leurs rapports de travail.
 
@@ -611,21 +611,25 @@ Les secrétaires généraux adjoints en fonction conservent ce titre jusqu’à 
 [^36]: [RO 1991 210. RO 2007 7011 art. 16].
 [^37]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 26 nov. 2018 (RO 2018 3467; FF 2017 6425 6493).
 [^38]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 26 nov. 2018 (RO 2018 3467; FF 2017 6425 6493).
-[^39]: Introduite par le ch. I de l’O de l’Ass. féd. du 18 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 2993; FF 2004 1497 1503).
-[^40]: Introduite par le ch. I de l’O de l’Ass. féd. du 19 juin 2015, en vigueur depuis le 7 sept. 2015 (RO 2015 2889; FF 2015 951 961).
-[^41]: RS 172.010.442
-[^42]: Introduite par le ch. I de l’O de l’Ass. féd. du 16 mars 2018, en vigueur depuis le 26 nov. 2018 (RO 2018 3549; FF 2017 6503 6515).
-[^43]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467, FF 2017 6425 6493).
-[^44]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), en vigueur depuis le 1er août 2007 (RO 2007 3475; FF 2007 4063).
-[^45]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), en vigueur depuis le 1er août 2007 (RO 2007 3475; FF 2007 4063).
-[^46]: RS 172.220.1
-[^47]: Abrogée par le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), avec effet au 1er août 2007 (RO 2007 3475; FF 2007 4063).
-[^48]: Introduite par le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), en vigueur depuis le 1er août 2007 (RO 2007 3475; FF 2007 4063).
-[^49]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 26 nov. 2018 (RO 2018 3467; FF 2017 6425 6493).
-[^50]: Introduit par le ch. I de l’O de l’Ass. féd. du 19 juin 2015, en vigueur depuis le 7 sept. 2015 (RO 2015 2889; FF 2015 951 961).
-[^51]: RS 172.220.111.3
-[^52]: Abrogée par le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), avec effet au 1er août 2007 (RO 2007 3475; FF 2007 4063).
-[^53]: RS 172.220.111.3
-[^54]: RS 172.220.111.3
-[^55]: [RO 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
-[^56]: RO 2007 3475; FF 2007 4063
+[^39]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 17 déc. 2021 (Nationalités des membres de l’Assemblée fédérale et du Conseil fédéral), en vigueur depuis le 1er juil. 2022 (RO 2022 140; FF 2020 9105).
+[^40]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 17 déc. 2021 (Nationalités des membres de l’Assemblée fédérale et du Conseil fédéral), en vigueur depuis le 1er juil. 2022 (RO 2022 140; FF 2020 9105).
+[^41]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 17 déc. 2021 (Nationalités des membres de l’Assemblée fédérale et du Conseil fédéral), en vigueur depuis le 1er juil. 2022 (RO 2022 140; FF 2020 9105).
+[^42]: Abrogée par le ch. I de l’O de l’Ass. féd. du 17 déc. 2021 (Nationalités des membres de l’Assemblée fédérale et du Conseil fédéral), avec effet au 1er juil. 2022 (RO 2022 140; FF 2020 9105).
+[^43]: Introduite par le ch. I de l’O de l’Ass. féd. du 18 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 2993; FF 2004 1497 1503).
+[^44]: Introduite par le ch. I de l’O de l’Ass. féd. du 19 juin 2015, en vigueur depuis le 7 sept. 2015 (RO 2015 2889; FF 2015 951 961).
+[^45]: RS 172.010.442
+[^46]: Introduite par le ch. I de l’O de l’Ass. féd. du 16 mars 2018, en vigueur depuis le 26 nov. 2018 (RO 2018 3549; FF 2017 6503 6515).
+[^47]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467, FF 2017 6425 6493).
+[^48]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), en vigueur depuis le 1er août 2007 (RO 2007 3475; FF 2007 4063).
+[^49]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), en vigueur depuis le 1er août 2007 (RO 2007 3475; FF 2007 4063).
+[^50]: RS 172.220.1
+[^51]: Abrogée par le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), avec effet au 1er août 2007 (RO 2007 3475; FF 2007 4063).
+[^52]: Introduite par le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), en vigueur depuis le 1er août 2007 (RO 2007 3475; FF 2007 4063).
+[^53]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 26 nov. 2018 (RO 2018 3467; FF 2017 6425 6493).
+[^54]: Introduit par le ch. I de l’O de l’Ass. féd. du 19 juin 2015, en vigueur depuis le 7 sept. 2015 (RO 2015 2889; FF 2015 951 961).
+[^55]: RS 172.220.111.3
+[^56]: Abrogée par le ch. I de l’O de l’Ass. féd. du 22 juin 2007 (Modification des structures de direction), avec effet au 1er août 2007 (RO 2007 3475; FF 2007 4063).
+[^57]: RS 172.220.111.3
+[^58]: RS 172.220.111.3
+[^59]: [RO 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
+[^60]: RO 2007 3475; FF 2007 4063
