@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/1"
 title: "Gesetz über das Personalwesen"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/199371/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219404/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7320"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 II A/6/1
 Gesetz über das Personalwesen *
 (Personalgesetz, PG)
-Vom 5. Mai 2002 (Stand 1. Juli 2018)
+Vom 5. Mai 2002 (Stand 1. Juli 2022)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -33,7 +33,8 @@ Personalpolitik
 
 Die Personalpolitik orientiert sich an den Grundsätzen der Gesetzmässigkeit, der Zweckmässigkeit, der Verhältnismässigkeit und der Wirtschaftlichkeit. Sie nimmt Rücksicht auf die Aufgabenerfüllung und Bedürfnisse des
 Personals, sorgt für Chancengleichheit von Frau und Mann und richtet sich
-ebenso nach dem Ziel der Bürgernähe wie nach den Möglichkeiten des Finanzhaushaltes.
+ebenso nach dem Ziel der Bürgernähe wie nach den Möglichkeiten des
+Finanzhaushaltes.
 1
 
 Art. 3
@@ -146,7 +147,9 @@ Art. 9 *
 
 Anstellungsinstanzen
 
-Der Landrat wählt die Staatsanwälte oder Staatsanwältinnen und die Jugendanwälte oder Jugendanwältinnen sowie den Leiter oder die Leiterin Finanzkontrolle. Er bezeichnet den Ersten Staatsanwalt oder die Erste Staatsanwältin.
+Der Landrat wählt die Staatsanwälte oder Staatsanwältinnen und die Jugendanwälte oder Jugendanwältinnen sowie den Leiter oder die Leiterin
+Finanzkontrolle. Er bezeichnet den Ersten Staatsanwalt oder die Erste
+Staatsanwältin.
 2
 Die Verwaltungskommission der Gerichte wählt nach Massgabe des Gerichtsorganisationsgesetzes die Angestellten der Gerichtsverwaltung.
 3
@@ -219,20 +222,18 @@ Dauer der Arbeitsverhältnisse
 Die Anstellung erfolgt unter dem Vorbehalt einer abweichenden Regelung
 unbefristet.
 2
-Die Staatsanwälte oder Staatsanwältinnen, die Jugendanwälte oder Jugendanwältinnen, die Gerichtsschreiber oder Gerichtsschreiberinnen sowie
-der Leiter oder die Leiterin der Finanzkontrolle werden auf die Amtsdauer
-angestellt. *
+Die Staatsanwälte oder Staatsanwältinnen, die Jugendanwälte oder Jugendanwältinnen sowie der Leiter oder die Leiterin der Finanzkontrolle werden auf die Amtsdauer angestellt. *
 1
 
 3. Rechte des Personals
 Art. 15
+1
+2
 
 Arbeitsbedingungen
 
 Der Kanton sorgt als Arbeitgeber für zeitgemässe Arbeitsbedingungen.
-2
 Er fördert die berufliche Weiterbildung.
-1
 
 Art. 16
 
@@ -246,9 +247,6 @@ Er schützt die Angestellten gegenüber ungerechtfertigten Angriffen und
 Ansprüchen.
 1
 
-4
-
-II A/6/1
 Art. 17
 1
 
@@ -256,6 +254,9 @@ Besoldungen
 
 Der Landrat regelt die Besoldungen der Angestellten.
 
+4
+
+II A/6/1
 Art. 18
 
 Lohnfortzahlung bei Arbeitsunfähigkeit infolge Krankheit oder
@@ -288,16 +289,23 @@ Lohnfortzahlung bei Mutterschaft *
 Bei Mutterschaft hat die Angestellte Anspruch auf 16 Wochen bezahlten
 Urlaub. *
 2
-Der Lohnfortzahlungsanspruch richtet sich nach dem Beschäftigungsumfang bei Antritt des Mutterschaftsurlaubs. *
+Die Lohnfortzahlung richtet sich nach dem Erwerbseinkommen bei Beginn
+des Anspruchs. *
 3
 Die Mutterschaftsentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz1) geht an den Kanton, soweit er die volle Gehaltszahlung erbringt. *
 1
 
-Art. 19a * Vaterschaftsurlaub
-Bei Geburt eigener Kinder hat der Angestellte Anspruch auf fünf Tage bezahlten Urlaub.
+Art. 19a * Lohnfortzahlung bei Vaterschaft *
+Bei Geburt eigener Kinder hat der Angestellte Anspruch auf zwei Wochen
+bezahlten Urlaub. *
 2
-Der Regierungsrat regelt dessen Bezug. Er kann weitere Formen des Vaterschaftsurlaubs vorsehen wie insbesondere einen Anspruch auf Bezug eines
-unbezahlten Urlaubs oder den Bezug des 13. Monatslohns in Form von bezahltem Urlaub.
+…… *
+3
+Die Lohnfortzahlung richtet sich nach dem Erwerbseinkommen bei Beginn
+des Anspruchs. *
+4
+Die Erwerbsausfallentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz geht an den Kanton, soweit er die volle Gehaltszahlung
+erbringt. *
 1
 
 1)
@@ -307,6 +315,20 @@ SR 834.1
 5
 
 II A/6/1
+Art. 19b * Lohnfortzahlung bei Betreuung kranker und verunfallter Kinder
+Für die Betreuung eines minderjährigen Kindes, das gemäss dem eidgenössischen Erwerbsersatzgesetz wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, hat die angestellte Person einen Anspruch auf
+höchstens 14 Wochen Betreuungsurlaub.
+2
+Sind beide Eltern erwerbstätig, so hat die angestellte Person Anspruch auf
+einen Betreuungsurlaub von höchstens sieben Wochen. Sie kann eine abweichende Aufteilung des Urlaubs beantragen.
+3
+Die Lohnfortzahlung richtet sich nach dem Erwerbseinkommen bei Beginn
+des Anspruchs.
+4
+Die Erwerbsausfallentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz geht an den Kanton, soweit er die volle Gehaltszahlung
+erbringt.
+1
+
 Art. 20
 
 Lohnfortzahlung bei Militär-, Zivilschutz- und zivilem Ersatzdienst *
@@ -339,7 +361,7 @@ Berufliche Vorsorge
 
 Der Landrat bestimmt Rechtsform, Aufgabe und Organisation der Einrichtung zur Gewährleistung der beruflichen Vorsorge für die Angestellten.
 2
-Die Angestellten sind nach Massgabe der Bestimmungen der Vorsorgeeinrichtung2) zur Entrichtung der Arbeitnehmerbeiträge verpflichtet und zum Bezug der Vorsorgeleistungen berechtigt.
+Die Angestellten sind nach Massgabe der Bestimmungen der Vorsorgeeinrichtung1) zur Entrichtung der Arbeitnehmerbeiträge verpflichtet und zum Bezug der Vorsorgeleistungen berechtigt.
 1
 
 Art. 24
@@ -350,6 +372,13 @@ Der Regierungsrat regelt die Ferien und die Urlaube sowie den Ausgleich
 für angeordnete Mehrarbeit von erheblichem Umfang.
 1
 
+1)
+
+6
+
+GS II D/2/1
+
+II A/6/1
 4. Pflichten des Personals
 Art. 25
 
@@ -367,16 +396,8 @@ Art. 26 *
 
 Geheimhaltungspflicht *
 
-Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind. *
-1
-
-2)
-
-6
-
-GS II D/2/1
-
-II A/6/1
+Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift ge heim zu halten sind. *
+2
 Die Geheimhaltungspflicht gilt auch nach Beendigung des Arbeitsverhältnisses. *
 3
 Der Regierungsrat regelt die Entbindung von der Geheimhaltungspflicht im
@@ -384,7 +405,7 @@ Rahmen der Mitwirkung von Angestellten in zivil-, straf- und verwaltungsrechtlic
 4
 Von der Geheimhaltungspflicht ausgenommen sind Meldungen an die Anlauf- und Meldestelle nach Artikel 5a sowie spezialgesetzliche Anzeige- und
 Meldepflichten. *
-2
+1
 
 Art. 27
 
@@ -415,31 +436,31 @@ die Ratsschreiberin oder der Ratsschreiber, die sie oder ihn stellvertretende Pe
 oder den Landrat massgeblich beeinflussen können;
 b. *
 der Leiter oder die Leiterin der Finanzkontrolle;
-c. *
-Angestellte, die direkt einer Departementsvorsteherin oder einem
-Departementsvorsteher unterstellt sind;
-d. *
-Angestellte, die direkt einer Person gemäss Buchstabe c unterstellt sind und eine Verwaltungseinheit leiten;
-e. *
-die Mitglieder der Leitungen von ausgegliederten Verwaltungseinheiten und von selbstständigen Aufgabenträgern des kantonalen
-öffentlichen Rechts;
-f. *
-die Mitglieder der Schulleitungen kantonaler Schulen;
-g. *
-die ordentlichen Staats- und Jugendanwältinnen und -anwälte;
-h. *
-die ordentlichen Gerichtsschreiberinnen und -schreiber;
-i. *
-die ständigen Mitglieder der Kindes- und Erwachsenenschutzbehörde;
 1
 
 7
 
 II A/6/1
+c. *
+d. *
+e. *
+f. *
+g. *
+h. *
+i. *
 j. *
 
+Angestellte, die direkt einer Departementsvorsteherin oder einem
+Departementsvorsteher unterstellt sind;
+Angestellte, die direkt einer Person gemäss Buchstabe c unterstellt sind und eine Verwaltungseinheit leiten;
+die Mitglieder der Leitungen von ausgegliederten Verwaltungseinheiten und von selbstständigen Aufgabenträgern des kantonalen
+öffentlichen Rechts;
+die Mitglieder der Schulleitungen kantonaler Schulen;
+die ordentlichen Staats- und Jugendanwältinnen und -anwälte;
+die ordentlichen Gerichtsschreiberinnen und -schreiber;
+die ständigen Mitglieder der Kindes- und Erwachsenenschutzbehörde;
 der Präsident bzw. die Präsidentin sowie der Vizepräsident bzw.
-die Vizepräsidentin der Kantonalen Schlichtungsbehörde.
+die Vizepräsidentin der Schlichtungsbehörde.
 
 Art. 29
 
@@ -480,6 +501,15 @@ Zuwendungen und andere Vorteile
 Bezüglich des Verbotes der Annahme von Zuwendungen und anderer Vorteile gilt für das Verwaltungs- und das Gerichtspersonal Artikel 28 des Regierungs- und Verwaltungsorganisationsgesetzes sinngemäss.
 1
 
+1)
+2)
+
+8
+
+GS II F/2
+GS I A/1/1
+
+II A/6/1
 Art. 34
 
 Wohnsitz
@@ -501,17 +531,9 @@ Bestehen Anhaltspunkte, dass Pflichten verletzt worden sind, kann die zuständig
 1
 
 Art. 36 *
-1)
-2)
-
-8
-
-GS II F/2
-GS I A/1/1
 
 ……
 
-II A/6/1
 5. Beendigung der Arbeitsverhältnisse
 Art. 37
 
@@ -556,13 +578,17 @@ Art. 39
 Ordentliche Kündigung
 
 Die Arbeitsverhältnisse können beidseitig unter Einhaltung der gesetzlichen oder vereinbarten Fristen und Termine aufgelöst werden.
-2
+1
+
+9
+
+II A/6/1
 Die Kündigung durch den Kanton setzt einen sachlich hinreichenden Grund
 voraus. *
 3
 Die Bestimmungen des Schweizerischen Obligationenrechts über den
 Schutz bei Kündigung zur Unzeit gelten sinngemäss.
-1
+2
 
 Art. 40
 
@@ -583,13 +609,9 @@ b.
 drei Monate beim überjährigen Arbeitsverhältnis.
 3
 Die Kündigungsfrist kann vertraglich auf längstens sechs Monate verlängert werden.
-1
-
-9
-
-II A/6/1
-Die zuständige Behörde kann im Kündigungsfall dem Gesuch auf Abkürzung der Frist entsprechen.
 4
+Die zuständige Behörde kann im Kündigungsfall dem Gesuch auf Abkürzung der Frist entsprechen.
+1
 
 Art. 41
 
@@ -625,10 +647,14 @@ welchem die angestellte Person das 65. Altersjahr vollendet. *
 Nach Erreichen der Altersgrenze ist eine zu befristende Weiterbeschäftigung möglich, sofern eine solche im Interesse des Kantons liegt, höchstens
 jedoch bis zum Ende des Monats, in welchem die angestellte Person das
 70. Altersjahr vollendet. *
-3
+1
+
+10
+
+II A/6/1
 Der Regierungsrat kann für besondere Arbeitsverhältnisse abweichende
 Termine festlegen. *
-1
+3
 
 Art. 45a * Vorzeitige Alterspensionierung
 Angestellte können sich, unter Einhaltung einer sechsmonatigen Kündigungsfrist, ab dem vollendeten 60. Altersjahr vorzeitig pensionieren lassen.
@@ -641,16 +667,13 @@ Regierungsrat legt die entsprechenden Leistungen fest.
 1
 
 Art. 45b * Pensionierung aus gesundheitlichen Gründen
-Das Arbeitsverhältnis endet ohne Kündigung im Umfang des Invaliditäts grads.
+Das Arbeitsverhältnis endet ohne Kündigung im Umfang des Invaliditätsgrads.
 1
 
 Art. 46 *
 
-10
-
 ……
 
-II A/6/1
 Art. 46a * Besondere Beendigungsfolgen
 Wird ein Arbeitsverhältnis aufgrund einer Aufhebung oder Anpassung der
 Stelle an geänderte organisatorische, betriebliche oder wirtschaftliche Gegebenheiten aufgelöst, ohne dass der angestellten Person eine andere zumutbare Stelle angeboten werden kann, wird eine Abfindung von höchstens
@@ -673,6 +696,9 @@ Amtsdauer
 
 Die Amtsdauer richtet sich nach Artikel 78 der Kantonsverfassung.
 
+11
+
+II A/6/1
 Art. 48
 
 Auflösung des Arbeitsverhältnisses durch die Angestellten
@@ -696,13 +722,6 @@ Bei Beschwerden betreffend das Wiederwahlverfahren vor dem Landrat gilt
 Artikel 55 Absatz 3 sinngemäss.
 1
 
-1)
-
-GS II A/2/3
-
-11
-
-II A/6/1
 Art. 50
 
 Massnahmen bei Verletzung der Pflichten
@@ -725,6 +744,13 @@ Art. 51
 Im Übrigen gelten für das auf die Amtsdauer gewählte Personal die Bestimmungen gemäss diesem Gesetz und den zugehörigen Ausführungsbestimmungen.
 1
 
+1)
+
+12
+
+GS II A/2/3
+
+II A/6/1
 7. Bearbeitung von Personendaten *
 Art. 52
 
@@ -751,9 +777,6 @@ Als Betreiber der Personalinformationssysteme ist der zentrale Personaldienst ve
 Der Regierungsrat regelt die Zugriffs- und Bearbeitungsrechte. *
 1
 
-12
-
-II A/6/1
 Art. 54
 
 Bekanntgabe von Personendaten *
@@ -773,6 +796,9 @@ Der zentrale Personaldienst kann vorgesetzten Personen Personendaten
 von Angestellten, die sie zur Durchführung des Arbeitsverhältnisses benötigen, im Rahmen eines Abrufverfahrens zugänglich machen. *
 1
 
+13
+
+II A/6/1
 8. Rechtsschutz- und Ausführungsbestimmungen
 Art. 54a * Vorsorgliche Massnahmen
 Angestellte können versetzt oder unter Einstellung der Lohnzahlungen im
@@ -807,13 +833,6 @@ Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen und Entscheide gest
 nach dem Verwaltungsrechtspflegegesetz. 1)
 1
 
-1)
-
-GS III G/1
-
-13
-
-II A/6/1
 Art. 55a * Beschwerdeentscheid bei Kündigungen
 Heisst die Beschwerdeinstanz die Beschwerde gegen eine durch den
 Kanton ausgesprochene Kündigung gut, so kann sie:
@@ -826,7 +845,15 @@ die Fortzahlung des Lohnes bis zum Ablauf der ordentlichen Kündigungsfrist oder
 wichtige Gründe fehlen;
 c.
 das Arbeitsverhältnis bis zum Ablauf der ordentlichen Kündigungsfrist erstrecken, wenn Vorschriften über den zeitlichen Kündigungsschutz verletzt worden sind.
-2
+1
+
+1)
+
+14
+
+GS III G/1
+
+II A/6/1
 Die Entschädigung nach Absatz 1 Buchstabe a beträgt höchstens zwölf
 Monatslöhne. Die Beschwerdeinstanz setzt sie unter Berücksichtigung
 sämtlicher Umstände fest.
@@ -836,7 +863,7 @@ der angestellten Person die bisherige oder eine andere zumutbare Stelle anbieten
 4
 An die Lohnzahlungen nach Absatz 1 Buchstabe b hat sich die angestellte
 Person anrechnen zu lassen, was sie infolge Beendigung des Arbeitsverhältnisses erspart und durch anderweitige Arbeit verdient oder zu verdienen absichtlich unterlassen hat.
-1
+2
 
 Art. 56
 
@@ -857,11 +884,8 @@ selbstständigen Erlass von Regelungen für ihr Personal ermächtigen.
 9. Schluss- und Übergangsbestimmungen
 Art. 57 *
 
-14
-
 ……
 
-II A/6/1
 Art. 58
 
 Übergangsbestimmungen
@@ -874,9 +898,13 @@ etwas anderes vereinbart wird.
 Sollen Personen, die neu nicht mehr auf die Amtsdauer gewählt werden,
 nicht gemäss den Regelbestimmungen dieses Gesetzes in ein unbefristetes
 Arbeitsverhältnis übernommen werden, so ist dies wie eine ordentliche Kündigung zu eröffnen und zu begründen.
-4
-Für Arbeitsverhältnisse, die beim Inkrafttreten des Personalgesetzes bereits gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges Recht.
 1
+
+15
+
+II A/6/1
+Für Arbeitsverhältnisse, die beim Inkrafttreten des Personalgesetzes bereits gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges Recht.
+4
 
 Art. 58a * Übergangsbestimmung zu den Änderungen vom 1. Mai 2016
 Für streitige personalrechtliche Verfahren, welche bei Inkrafttreten dieser
@@ -884,6 +912,17 @@ Für streitige personalrechtliche Verfahren, welche bei Inkrafttreten dieser
 rechtskräftigen Abschluss des Verfahrens Anwendung.
 2
 Im Übrigen gelten die Änderungen für alle bestehenden Anstellungsverhältnisse ab Inkrafttreten.
+1
+
+Art. 58b * Übergangsbestimmung zu den Änderungen vom 1. Mai 2022
+Angestellten, die seit dem 1. Januar 2021 einen Vaterschaftsurlaub von
+zwei Wochen bezogen haben, wird die volle Lohnfortzahlung gemäss Artikel 19a ausgerichtet.
+2
+Angestellten, die seit dem 1. Juli 2021 einen Betreuungsurlaub bezogen
+haben, wird die volle Lohnfortzahlung gemäss Artikel 19b ausgerichtet.
+3
+Die volle Lohnfortzahlung setzt voraus, dass sich die angestellte Person im
+Zeitpunkt des Inkrafttretens der Änderungen vom 1. Mai 2022 in einem ungekündigten Arbeitsverhältnis zum Kanton befindet.
 1
 
 Art. 59
@@ -912,15 +951,15 @@ Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze geändert:1)
 Art. 62
 1
 
-1)
-
 Inkrafttreten
 
 Dieses Gesetz tritt auf den 1. Juli 2002 in Kraft.
 
-Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+1)
 
-15
+16
+
+Die Änderungen wurden in den betroffenen Erlassen eingefügt.
 
 II A/6/1
 
@@ -1305,7 +1344,7 @@ geändert
 
 SBE 2017 11
 
-16
+17
 
 II A/6/1
 Beschluss
@@ -1728,7 +1767,7 @@ geändert
 
 SBE 2017 11
 
-17
+18
 
 II A/6/1
 Beschluss
@@ -2121,7 +2160,120 @@ eingefügt
 
 SBE 2017 16
 
-18
+05.09.2021
+
+01.07.2022
+
+Art. 14 Abs. 2
+
+geändert
+
+SBE 2022 10
+
+05.09.2021
+
+01.07.2022
+
+Art. 28 Abs. 1, j.
+
+geändert
+
+SBE 2022 10
+
+01.05.2022
+
+01.07.2022
+
+Art. 19 Abs. 2
+
+geändert
+
+SBE 2022 27
+
+19
+
+II A/6/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+01.05.2022
+
+01.07.2022
+
+Art. 19a
+
+Sachüberschrift geänd.
+
+SBE 2022 27
+
+01.05.2022
+
+01.07.2022
+
+Art. 19a Abs. 1
+
+geändert
+
+SBE 2022 27
+
+01.05.2022
+
+01.07.2022
+
+Art. 19a Abs. 2
+
+aufgehoben
+
+SBE 2022 27
+
+01.05.2022
+
+01.07.2022
+
+Art. 19a Abs. 3
+
+eingefügt
+
+SBE 2022 27
+
+01.05.2022
+
+01.07.2022
+
+Art. 19a Abs. 4
+
+eingefügt
+
+SBE 2022 27
+
+01.05.2022
+
+01.07.2022
+
+Art. 19b
+
+eingefügt
+
+SBE 2022 27
+
+01.05.2022
+
+01.07.2022
+
+Art. 58b
+
+eingefügt
+
+SBE 2022 27
+
+20
 
 II A/6/1
 
@@ -2366,6 +2518,16 @@ geändert
 
 SBE XI/6 399
 
+Art. 14 Abs. 2
+
+05.09.2021
+
+01.07.2022
+
+geändert
+
+SBE 2022 10
+
 Art. 18
 
 01.05.2016
@@ -2456,6 +2618,16 @@ eingefügt
 
 SBE 2017 11
 
+Art. 19 Abs. 2
+
+01.05.2022
+
+01.07.2022
+
+geändert
+
+SBE 2022 27
+
 Art. 19 Abs. 3
 
 01.05.2016
@@ -2475,6 +2647,79 @@ Art. 19a
 eingefügt
 
 SBE 2017 11
+
+Art. 19a
+
+01.05.2022
+
+01.07.2022
+
+Sachüberschrift geänd.
+
+SBE 2022 27
+
+21
+
+II A/6/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 19a Abs. 1
+
+01.05.2022
+
+01.07.2022
+
+geändert
+
+SBE 2022 27
+
+Art. 19a Abs. 2
+
+01.05.2022
+
+01.07.2022
+
+aufgehoben
+
+SBE 2022 27
+
+Art. 19a Abs. 3
+
+01.05.2022
+
+01.07.2022
+
+eingefügt
+
+SBE 2022 27
+
+Art. 19a Abs. 4
+
+01.05.2022
+
+01.07.2022
+
+eingefügt
+
+SBE 2022 27
+
+Art. 19b
+
+01.05.2022
+
+01.07.2022
+
+eingefügt
+
+SBE 2022 27
 
 Art. 20
 
@@ -2505,19 +2750,6 @@ Art. 20 Abs. 2
 eingefügt
 
 SBE 2017 11
-
-19
-
-II A/6/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 20 Abs. 3
 
@@ -2789,6 +3021,16 @@ eingefügt
 
 SBE 2017 16
 
+Art. 28 Abs. 1, j.
+
+05.09.2021
+
+01.07.2022
+
+geändert
+
+SBE 2022 10
+
 Art. 33
 
 02.05.2004
@@ -2838,6 +3080,19 @@ Art. 37 Abs. 1, h.
 geändert
 
 SBE 2017 11
+
+22
+
+II A/6/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 37 Abs. 1, i.
 
@@ -2928,19 +3183,6 @@ Art. 43 Abs. 2
 aufgehoben
 
 SBE 2015 34
-
-20
-
-II A/6/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 43 Abs. 3
 
@@ -3262,6 +3504,19 @@ eingefügt
 
 SBE 2017 11
 
+23
+
+II A/6/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 54a
 
 01.05.2016
@@ -3322,4 +3577,14 @@ eingefügt
 
 SBE 2017 11
 
-21
+Art. 58b
+
+01.05.2022
+
+01.07.2022
+
+eingefügt
+
+SBE 2022 27
+
+24
