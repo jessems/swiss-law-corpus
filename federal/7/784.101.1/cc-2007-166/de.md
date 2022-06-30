@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV)"
 short: "FDV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-166-20220101-de-xml-4.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2007-166-20220701-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Fernmeldedienste
 
 (FDV)
 
-vom 9. März 2007 (Stand am 1. Januar 2022)
+vom 9. März 2007 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -32,7 +32,7 @@ In dieser Verordnung bedeuten:
 
 - a. *Benutzerin/Benutzer:* Person, die Dienste einer Anbieterin von Fernmeldediensten in Anspruch nimmt;
 - b. *Kundin/Kunde:* Person, die mit einer Anbieterin von Fernmeldediensten einen Vertrag über die Inanspruchnahme von deren Diensten geschlossen hat;
-- c.[^3] ...
+- c.[^3] …
 - d.[^4] *Zugangspreis:* Preis für den Zugang zu Diensten und Einrichtungen marktbeherrschender Anbieterinnen nach Artikel 11 Absatz 1 FMG.
 
 # 2. Kapitel: Gemeinsame Bestimmungen über Fernmeldedienste
@@ -188,7 +188,7 @@ Die Anbieterinnen von Fernmeldediensten müssen:
 Sie müssen für jeden der angebotenen Dienste mindestens:
 
 - a.[^24] die tatsächlich erreichte Datenübertragungsrate, die Verzögerung und bei Mobilfunkverbindungen die Signalstärke messen und veröffentlichen;
-- b.[^25] ...
+- b.[^25] …
 
 <sup>3</sup> Die Informationen über die Qualität müssen Vergleiche zwischen den Angeboten der verschiedenen Anbieterinnen erlauben. Sie müssen auch in Form von geografischen Karten veröffentlicht werden.
 
@@ -477,7 +477,11 @@ Die Anbieterinnen des öffentlichen Telefondienstes müssen die Leitweglenkung d
 
 <sup>3</sup> Auf Gesuch hin kann das BAKOM weitere ausschliesslich für Notrufdienste der Polizei, der Feuerwehr sowie der Sanitäts- und Rettungsdienste bestimmte Nummern bezeichnen, bei denen die Standortidentifikation zu garantieren ist. Es publiziert die Liste dieser Nummern.
 
-###### Art. 29a[^54]
+###### Art. 29a[^54] Standortidentifikation bei Notrufen: <br>Pflichten der Mobilfunkkonzessionärinnen
+
+<sup>1</sup> Die Mobilfunkkonzessionärinnen müssen bei Notrufen auf die Europäische Notrufnummer, die von entsprechend ausgerüsteten Fahrzeugen ausgehen (eCall112), den minimalen Datensatz (*Minimum Set of Data,*MSD) aus dem Sprachkanal herauslesen und für den Standortidentifikationsdienst bereitstellen.
+
+<sup>2</sup> Sie müssen bei Notrufen¸ bei denen die geräte- und betriebssystemeigene Ortungsfunktion sowie die sprachkanalunabhängige Übertragung der Standortinformation genutzt werden (*Advanced Mobile Location,*AML), die Standortinformation für den Standortidentifikationsdienst bereitstellen.
 
 ###### Art. 29b[^55] Standortidentifikation bei Notrufen: <br>Betrieb eines Standortidentifikationsdienstes
 
@@ -595,7 +599,7 @@ Die Anbieterinnen von Fernmeldediensten, die verpflichtet sind, die Nummernporta
 
 <sup>3</sup> Für die Bereitstellung von Mehrwertdiensten mittels SMS oder MMS dürfen nur Kurznummern nach den Artikeln 15*a*–15*f* AEFV verwendet werden.
 
-<sup>3bis</sup> Inhaberinnen und Inhaber von Nummern nach den Absätzen 2 und 3 gelten auch dann als Anbieterinnen von Mehrwertdiensten, wenn sie diese nicht selbst anbieten.[^72]
+<sup>3</sup> <sup>bis</sup> Inhaberinnen und Inhaber von Nummern nach den Absätzen 2 und 3 gelten auch dann als Anbieterinnen von Mehrwertdiensten, wenn sie diese nicht selbst anbieten.[^72]
 
 <sup>4</sup> Mehrwertdienste, die weder über Adressierungselemente des Nummerierungsplans E.164 noch mittels SMS oder MMS bereitgestellt werden, müssen eindeutig und ausdrücklich als Mehrwertdienste gekennzeichnet werden.
 
@@ -1047,9 +1051,9 @@ Das Gesuch um Erlass einer Zugangsverfügung umfasst:
 - a. die Anträge;
 - b. die wesentlichen Tatsachen;
 - c.[^112] das vom BAKOM bereitgestellte Formular, wenn das Gesuch durch die marktbeherrschende Stellung der Gesuchsgegnerin begründet ist und diese die marktbeherrschende Stellung bestreitet;
-- d.[^113] ...
+- d.[^113] …
 
-<sup>2</sup> ...[^114]
+<sup>2</sup> …[^114]
 
 <sup>3</sup> Das BAKOM führt die Instruktion durch. Beurteilt es das Gesuch als unvollständig oder unklar, so räumt es der Gesuchstellerin eine kurze Nachfrist zur Verbesserung ein. Es weist sie darauf hin, dass es der ComCom beantragen wird, nicht auf das Gesuch einzutreten, falls die Mängel nicht innert dieser Frist behoben werden.
 
@@ -1228,7 +1232,7 @@ Wenn es mit vertretbarem Aufwand technisch möglich ist, müssen die Anbieterinn
 
 <sup>1</sup> Die in einem Verzeichnis aufgeführten Kundinnen und Kunden sind berechtigt, eindeutig vermerken zu lassen, dass sie keine Werbemitteilungen von Personen erhalten möchten, mit denen sie in keiner Geschäftsbeziehung stehen, und dass ihre Daten zu Zwecken der Direktwerbung nicht weitergegeben werden dürfen.[^131]
 
-<sup>2</sup> und<sup>3</sup> ...[^132]
+<sup>2</sup> und<sup>3</sup> …[^132]
 
 <sup>4</sup> Die Anbieterin eines Online-Verzeichnisses muss die geeigneten technischen und organisatorischen Massnahmen treffen, um zu verhindern, dass der Inhalt einer Eintragung oder eines Teils des Verzeichnisses durch Unbefugte geändert oder gelöscht wird.
 
@@ -1408,7 +1412,7 @@ Die Verordnung des UVEK vom 15. Dezember 1997[^151] über Fernmeldeanschlüsse a
 
 ###### Art. 107 Änderung bisherigen Rechts
 
-...[^152]
+…[^152]
 
 ## 3. Abschnitt: Übergangsbestimmungen
 
@@ -1580,9 +1584,9 @@ Die Anbieterinnen von Mehrwertdiensten, die im Zeitpunkt des Inkrafttretens dies
 [^146]: SR 431.011
 [^147]: SR 0.784.02
 [^148]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^149]: [AS 2001 2759, 2002 158 271, 2003 544 4767, 2005 669 3555, 2006 3939]
+[^149]: [AS 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
 [^150]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 13).
-[^151]: [AS 1998 483, 2006 4393, 2009 477, 2013 4077]
+[^151]: [AS 1998 483; 2006 4393; 2009 477; 2013 4077]
 [^152]: Die Änderungen können unter AS 2007 945 konsultiert werden.
 [^153]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
 [^154]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 13).

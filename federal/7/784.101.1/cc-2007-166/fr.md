@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordonnance du 9 mars 2007 sur les services de télécommunication (OST)"
 short: "OST"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-166-20220101-fr-xml-4.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2007-166-20220701-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les services de télécommunication
 
 (OST)
 
-du 9 mars 2007 (Etat le 1<sup>er</sup> janvier 2022)
+du 9 mars 2007 (Etat le 1<sup>er</sup> juillet 2022)
 
 Le Conseil fédéral suisse,
 
@@ -477,7 +477,11 @@ Les fournisseurs du service téléphonique public doivent garantir l’acheminem
 
 <sup>3</sup> Sur demande, l’OFCOM peut désigner d’autres numéros destinés exclusivement aux services d’appel d’urgence de la police, des pompiers et des services sanitaires et de sauvetage, pour lesquels la localisation des appels doit être garantie. Il publie la liste de ces numéros.
 
-###### Art. 29a[^53]
+###### Art. 29a[^53] Localisation des appels d’urgence: obligations à la charge <br>des concessionnaires de radiocommunication mobile
+
+<sup>1</sup> En cas d’appels d’urgence au numéro d’urgence européen provenant de véhicules spécifiquement équipés (eCall112), les concessionnaires de radiocommunication mobile doivent extraire l’ensemble minimum de données (*Minimum Set of Data*, MSD) du canal vocal et le transmettre au service de localisation.
+
+<sup>2</sup> En cas d’appels d’urgence au cours desquels la fonctionnalité de localisation de l’appareil et du système d’exploitation ainsi que la transmission indépendante du canal vocal des informations de localisation sont utilisées (*Advanced Mobile Location*, AML), ils doivent transmettre ces informations au service de localisation.
 
 ###### Art. 29b[^54] Localisation des appels d’urgence: exploitation d’un service de localisation
 
@@ -1584,9 +1588,9 @@ Les fournisseurs de services à valeur ajoutée qui n’ont ni leur siège ni un
 [^144]: RS 431.011
 [^145]: RS 0.784.02
 [^146]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^147]: [RO 2001 2759, 2002 158 271, 2003 544 4767, 2005 669 3555, 2006 3939]
+[^147]: [RO 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
 [^148]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 13).
-[^149]: [RO 1998 483, 2006 4393, 2009 477, 2013 4077]
+[^149]: [RO 1998 483; 2006 4393; 2009 477; 2013 4077]
 [^150]: La mod. peut être consultée au RO 2007 945.
 [^151]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
 [^152]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 13).
