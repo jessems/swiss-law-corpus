@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/737_757_755"
 title: "Loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)"
 short: "PA"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20210101-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20220701-fr-xml-15.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Loi fédérale<br>sur la procédure administrative
 
-(PA)**[^1]**
+(PA)[^1]
 
-du 20 décembre 1968 (Etat le 1<sup>er</sup> janvier 2021)
+du 20 décembre 1968 (État le 1<sup>er</sup> juillet 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -877,7 +877,7 @@ Elle procède en outre, à la demande d’une partie, à la révision de sa déc
 - a. si la partie allègue des faits nouveaux importants ou produit de nouveaux moyens de preuve;
 - b. si la partie prouve que l’autorité de recours n’a pas tenu compte de faits importants établis par pièces ou n’a pas statué sur certaines conclusions;
 - c. si la partie prouve que l’autorité de recours a violé les art. 10, 59 ou 76 sur la récusation, les art. 26 à 28 sur le droit de consulter les pièces ou les art. 29 à 33 sur le droit d’être entendu, ou
-- d. si la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif, une violation de la Convention de sauvegarde des droits de l’homme et des libertés fondamentales du 4 novembre 1950[^118] ou de ses protocoles[^119], pour autant qu’une indemnité ne soit pas de nature à remédier aux effets de la violation et que la révision soit nécessaire pour y remédier.
+- d.[^118] si la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif, une violation de la Convention du 4 novembre 1950 de sauvegarde des droits de l’homme et des libertés fondamentales (CEDH)[^119] ou de ses protocoles, ou a conclu le cas par un règlement amiable (art. 39 CEDH), pour autant qu’une indemnité ne soit pas de nature à remédier aux effets de la violation et que la révision soit nécessaire pour y remédier.
 
 <sup>3</sup> Les motifs mentionnés à l’al. 2, let. a à c, n’ouvrent pas la révision s’ils pouvaient être invoqués dans la procédure précédant la décision sur recours ou par la voie du recours contre cette décision.
 
@@ -1130,7 +1130,7 @@ Durant les dix ans qui suivent l’entrée en vigueur de la présente modificati
 [^86]: RS 173.32
 [^87]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^88]: Introduite par l’annexe ch. 10 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^89]: Nouvelle teneur selon l’art. 67 de la LF du 19 sept. 1978 sur l’organisation de l’administration, en vigueur depuis le 1er juin 1979 (RO 1979 114; FF 1975 I 1465).
+[^89]: Nouvelle teneur selon l’art. 67 de la LF du 19 sept. 1978 sur l’organisation de l’administration, en vigueur depuis le 1er juin 1979 (RO 1979 114 679; FF 1975 I 1465).
 [^90]: Abrogé par l’annexe ch. 10 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^91]: Introduit par l’annexe ch. 1 de la LF du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (RO 1997 2022; FF 1996 V 1). Abrogé par l’annexe ch. 10 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^92]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
@@ -1159,8 +1159,8 @@ Durant les dix ans qui suivent l’entrée en vigueur de la présente modificati
 [^115]: RS 173.71
 [^116]: Nouvelle teneur de la phrase selon l’annexe ch. II 3 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
 [^117]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^118]: RS 0.101
-[^119]: RS 0.101.06, 0.101.07, 0.101.09, 0.101.093, 0.101.094
+[^118]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 1er oct. 2021, en vigueur depuis le 1er juil. 2022 (RO 2022 289; FF 2021 300, 889).
+[^119]: RS 0.101
 [^120]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^121]: RS 0.101
 [^122]: Introduit par l’annexe ch. 10 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
