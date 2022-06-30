@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.11"
 title: "Verordnung zum Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2019-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/115.11/versions/4760/show_as_json"
+version: "2022-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/115.11/versions/5226/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14983"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über die wirkungsorientierte Verwaltungsführung
 
 (WoV-VO)
 
-Vom 06.07.2004 (Stand 01.01.2019)
+Vom 06.07.2004 (Stand 01.07.2022)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -291,6 +291,8 @@ beschliesst:
 - a) zweckgebundene Globalbudgetreserven nach § 37 Absatz 1 vollumfänglich und
 - b) nicht zweckgebundene Globalbudgetreserven nach § 37 Absatz 4 in der Regel zur Hälfte auf die neue Globalbudgetperiode.
 
+<sup>2</sup> Nicht zweckgebundene Globalbudgetreserven sind aufzulösen und können nicht in die neue Globalbudgetperiode übertragen werden, wenn der bewilligte Verpflichtungskredit nicht ausreicht und ein Zusatzkredit eingeholt werden muss.\*
+
 ###### § 39 Verpflichtungskreditkontrolle (§ 56 WoVG)
 
 <sup>1</sup> Wer über einen Verpflichtungskredit nach § 56 Abs.1 lit. a) WoVG verfügt, führt eine Verpflichtungskreditkontrolle.
@@ -406,6 +408,7 @@ GS 99, 210
 | 18.09.2018 | 01.01.2019 | § 39 Abs. 2<sup>bis</sup> | eingefügt | GS 2018, 21 |
 | 18.09.2018 | 01.01.2019 | Titel 5.5<sup>bis</sup>. | eingefügt | GS 2018, 21 |
 | 18.09.2018 | 01.01.2019 | § 46<sup>bis</sup> | eingefügt | GS 2018, 21 |
+| 15.03.2022 | 01.07.2022 | § 38 Abs. 2 | eingefügt | GS 2022, 9 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -433,6 +436,7 @@ GS 99, 210
 | § 33 Abs. 1 | 31.10.2011 | 01.01.2012 | aufgehoben | GS 2011, 55 |
 | § 33 Abs. 5 | 31.10.2011 | 01.01.2012 | aufgehoben | GS 2011, 55 |
 | § 35 Abs. 1 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 55 |
+| § 38 Abs. 2 | 15.03.2022 | 01.07.2022 | eingefügt | GS 2022, 9 |
 | § 39 Abs. 2 | 18.09.2018 | 01.01.2019 | geändert | GS 2018, 21 |
 | § 39 Abs. 2<sup>bis</sup> | 18.09.2018 | 01.01.2019 | eingefügt | GS 2018, 21 |
 | § 40 | 02.03.2009 | 01.05.2009 | totalrevidiert | - |
