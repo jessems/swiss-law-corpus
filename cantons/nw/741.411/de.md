@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "741.411"
 title: "Ausführungsbestimmungen über die berufliche Vorsorge"
 lang: "de"
-version: "2019-09-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/741.411/versions/732/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/741.411/versions/1029/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12300"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen über die berufliche Vorsorge
 
-vom 16.09.2005 (Stand 01.09.2019)
+vom 16.09.2005 (Stand 01.07.2022)
 
 Der Konkordatsrat der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA),
 
@@ -151,7 +151,7 @@ beschliesst:
 
 ###### § 17 Jährliche Aufsichtsgebühr
 
-<sup>1</sup> Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr von 300 Franken zuzüglich 0.2 Promille des Bruttovermögens, abgerundet auf den nächsten vollen Franken, höchstens aber von 6'300 Franken erhoben.
+<sup>1</sup> Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr von 300 Franken zuzüglich 0.2 Promille des Bruttovermögens, abgerundet auf den nächsten vollen Franken, höchstens aber von 7'300 Franken erhoben. \*
 
 <sup>2</sup> Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf die Gebühr auf maximal den doppelten Betrag erhöht werden.
 
@@ -201,6 +201,7 @@ A 2005, 1971
 | 03.06.2019 | 01.09.2019 | § 14 | totalrevidiert | A 2019, 1352 |
 | 03.06.2019 | 01.09.2019 | § 16 Abs. 3 | geändert | A 2019, 1352 |
 | 03.06.2019 | 01.09.2019 | § 17a | totalrevidiert | A 2019, 1352 |
+| 23.05.2022 | 01.07.2022 | § 17 Abs. 1 | geändert | CNG 2022-020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -234,6 +235,7 @@ A 2005, 1971
 | § 13 Abs. 1 | 17.05.2013 | 01.07.2013 | geändert | A 2013, 1865 |
 | § 14 | 03.06.2019 | 01.09.2019 | totalrevidiert | A 2019, 1352 |
 | § 16 Abs. 3 | 03.06.2019 | 01.09.2019 | geändert | A 2019, 1352 |
+| § 17 Abs. 1 | 23.05.2022 | 01.07.2022 | geändert | CNG 2022-020 |
 | § 17a | 28.11.2011 | 01.01.2012 | eingefügt | A 2011, 1819 |
 | § 17a | 03.06.2019 | 01.09.2019 | totalrevidiert | A 2019, 1352 |
 
