@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.12"
 title: "Verordnung über die Generalsekretären-Konferenz"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.12/versions/2086/show_as_json"
+version: "2022-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.12/versions/3354/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3195"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Generalsekretären-Konferenz
 
-Vom 30.10.2001 (Stand 01.01.2018)
+Vom 30.10.2001 (Stand 01.07.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -35,7 +35,7 @@ beschliesst:
 - b. Sie wirkt auf die einheitliche Durchführung dieser Massnahmen hin, soweit diese Aufgabe nicht einer anderen Stelle obliegt.
 - c. Sie tauscht Informationen über direktionsübergreifende Geschäfte aus.
 - d. Sie leitet Anregungen und Empfehlungen, die ihr zugetragen werden, an die zuständige Direktion weiter.
-- e. Sie kann ihren Arbeitsgruppen sowie den direktionsübergreifenden Fachgremien, so insbesondere der Fachgruppe «Informatik», der Konferenz der Controller, der Gruppe der dezentralen Personalverantwortlichen, der Gruppe der Informationsbeauftragten, der Kommission «Raum» und der Arbeitsgruppe «Lehrlingswesen», Aufgaben zuteilen.
+- e. \* Sie kann ihren Arbeitsgruppen sowie den direktionsübergreifenden Fachgremien, so insbesondere der Fachgruppe «Informatik», der Konferenz der Controller, der Geschäftsleitung der Personalorganisation, der Gruppe der Informationsbeauftragten, der Kommission «Raum» und der Arbeitsgruppe «Lehrlingswesen», Aufgaben zuteilen.
 
 ###### § 3 Mitglieder
 
@@ -95,6 +95,7 @@ GS 34.0313
 |---|---|---|---|---|
 | 30.10.2001 | 01.01.2002 | Erlass | Erstfassung | GS 34.0313 |
 | 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
+| 21.06.2022 | 01.07.2022 | § 2 Abs. 1, Bst. e. | geändert | GS 2022.065 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -102,6 +103,7 @@ GS 34.0313
 |---|---|---|---|---|
 | Erlass | 30.10.2001 | 01.01.2002 | Erstfassung | GS 34.0313 |
 | Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
+| § 2 Abs. 1, Bst. e. | 21.06.2022 | 01.07.2022 | geändert | GS 2022.065 |
 
 [^1]: GS 2017.083, SGS 140
 [^2]: GS 34.315
