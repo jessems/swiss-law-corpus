@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/737_757_755"
 title: "Legge federale del 20 dicembre 1968 sulla procedura amministrativa (PA)"
 short: "PA"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20210101-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20220701/it/xml/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20220701-it-xml-15.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Legge federale<br>sulla procedura amministrativa
 
-(PA)**[^1]**
+(PA)[^1]
 
-del 20 dicembre 1968 (Stato 1° gennaio 2021)
+del 20 dicembre 1968 (Stato 1° luglio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -877,7 +877,7 @@ Essa procede, inoltre, alla revisione della sua decisione, a domanda di una part
 - a. la parte allega fatti o produce mezzi di prova nuovi e rilevanti;
 - b. la parte prova che l’autorità di ricorso non ha tenuto conto di fatti rilevanti che risultano dagli atti o di determinate conclusioni;
 - c. la parte prova che l’autorità di ricorso ha violato gli articoli 10, 59 o 76 sulla ricusazione o l’astensione, gli articoli 26–28 sull’esame degli atti o gli articoli 29–33 sul diritto di essere sentiti; oppure
-- d. la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva che la Convenzione del 4 novembre 1950[^117] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) o i suoi protocolli[^118] sono stati violati, per quanto un indennizzo non sia atto a compensare le conseguenze della violazione e la revisione sia necessaria per ovviarvi.
+- d.[^117] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva che la Convenzione del 4 novembre 1950[^118] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU), per quanto un indennizzo non sia atto a compensare le conseguenze della violazione e la revisione sia necessaria per ovviarvi.
 
 <sup>3</sup> I motivi indicati nel capoverso 2 lettere a–c non danno adito a revisione se la parte poteva invocarli nella procedura precedente la decisione del ricorso o mediante un ricorso contro quest’ultima.
 
@@ -1129,7 +1129,7 @@ Nei dieci anni successivi all’entrata in vigore della modifica del 17 giugno 2
 [^85]: RS 173.32
 [^86]: Nuovo testo giusta l’all. n. 10 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^87]: Introdotta dall’all. n. 10 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^88]: Nuovo testo giusta l’art. 67 della L del 19 set. 1978 sull’organizzazione dell’amministrazione, in vigore dal 1° giu. 1979 (RU 1979 114; FF 1975 I 1441).
+[^88]: Nuovo testo giusta l’art. 67 della L del 19 set. 1978 sull’organizzazione dell’amministrazione, in vigore dal 1° giu. 1979 (RU 1979 114 679; FF 1975 I 1441).
 [^89]: Abrogato dall’all. n. 10 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^90]: Introdotto dall’all. n. 1 della LF del 21 mar. 1997 sull’organizzazione del Governo e dell’Amministrazione (RU 1997 2022; FF 1996 V 1). Abrogato dall’all. n. 10 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 [^91]: Nuovo testo giusta l’all. n. 10 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
@@ -1158,8 +1158,8 @@ Nei dieci anni successivi all’entrata in vigore della modifica del 17 giugno 2
 [^114]: RS 173.71
 [^115]: Nuovo testo del per. giusta l’all. n. II 3 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
 [^116]: Nuovo testo giusta l’all. n. 10 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^117]: RS 0.101
-[^118]: RS 0.101.06, 0.101.07, 0.101.09, 0.101.093, 0.101.094
+[^117]: Nuovo testo giusta l’all. n. 1 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
+[^118]: RS 0.101
 [^119]: Nuovo testo giusta l’all. n. 10 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^120]: RS 0.101
 [^121]: Introdotto dall’all. n. 10 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).

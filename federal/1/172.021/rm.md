@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/737_757_755"
 title: "Lescha federala dals 20 da december 1968 davart la procedura administrativa (PA)"
 short: "PA"
 lang: "rm"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20210101/rm/xml/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20210101-rm-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20220701/rm/xml/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20220701-rm-xml-14.xml"
 format: "akn"
 ---
 
@@ -16,13 +16,13 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 Lescha federala<br>davart la procedura administrativa
 
-(LFPA)**<sup>[^1]</sup>**
+(LFPA)<sup>[^1]</sup>
 
-dals 20 da december 1968 (versiun dal 1. da schaner 2021)
+dals 20 da december 1968 (versiun dal 1. da fanadur 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
-sa basond sin l’artitgel 103 da la Constituziun federala[^2],[^3]<br>suenter avair gì invista da la missiva dal Cussegl federal dals 24 da settember 1965[^4],
+sa basond sin l’artitgel 103 da la Constituziun federala[^2],[^3] <br>suenter avair gì invista da la missiva dal Cussegl federal dals 24 da settember 1965[^4],
 
 concluda:
 
@@ -879,7 +879,7 @@ Ultra da quai proceda ella a la revisiun sin dumonda d’ina partida, sche:
 - a. la partida preschenta novs fatgs relevants u meds da cumprova;
 - b. la partida cumprova che l’instanza da recurs ha survesì fatgs relevants u tschertas pretensiuns che las actas cuntegnan;
 - c. la partida cumprova che l’instanza da recurs ha violà las disposiziuns dals artitgels 10, 59 u 76 davart la recusaziun, dals artitgels 26–28 davart l’invista da las actas u dals artitgels 29–33 davart l’attenziun giuridica; u
-- d. il Tribunal europeic dals dretgs umans ha constatà en ina sentenzia definitiva che la Convenziun per la protecziun dals dretgs umans e da las libertads fundamentalas dals 4 da november 1950[^119] u ses protocols[^120] sajan vegnids violads, uschenavant ch’ina indemnisaziun n’è betg adattada per gulivar las consequenzas da la violaziun e la revisiun è necessaria per eliminar la violaziun.
+- d.[^119] il Tribunal europeic dals dretgs umans ha constatà en ina sentenzia definitiva che la Convenziun dals 4 da november 1950[^120] per la protecziun dals dretgs umans e da las libertads fundamentalas (CEDU) u ses protocols sajan vegnids violads, u ha terminà il cas tras ina cunvegna amicabla (art. 39 CEDU), uschenavant ch’ina indemnisaziun n’è betg adattada per gulivar las consequenzas da la violaziun e la revisiun è necessaria per eliminar la violaziun.
 
 <sup>3</sup> Ils motivs en il senn da l’alinea 2 literas a–c na valan betg sco motivs da revisiun, sche la partida als ha pudì far valair en il rom da la procedura, che ha precedì la decisiun da recurs, u sin la via d’in recurs, il qual ella ha pudì far cun dretg cunter questa decisiun da recurs.
 
@@ -1133,7 +1133,7 @@ Durant 10 onns suenter l’entrada en vigur da la midada dals 17 da zercladur 20
 [^87]: SR 173.32
 [^88]: Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^89]: Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^90]: Versiun tenor l’art. 67 da la LF dals 19 da sett. 1978 davart l’organisaziun da l’administraziun, en vigur dapi il 1. da zer. 1979 (AS 1979 114; BBl 1975 I 1453).
+[^90]: Versiun tenor l’art. 67 da la LF dals 19 da sett. 1978 davart l’organisaziun da l’administraziun, en vigur dapi il 1. da zer. 1979 (AS 1979 114 679; BBl 1975 I 1453).
 [^91]: Abolì tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^92]: Integrà tras la cifra 1 da l’agiunta da la LF dals 21 da mars 1997 davart l’organisaziun da la regenza e da l’administraziun (AS 1997 2022; BBl 1996 V 1). Abolì tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^93]: Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
@@ -1162,8 +1162,8 @@ Durant 10 onns suenter l’entrada en vigur da la midada dals 17 da zercladur 20
 [^116]: SR 173.71
 [^117]: Versiun da la frasa tenor la cifra II 3 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^118]: Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^119]: SR 0.101
-[^120]: SR 0.101.06, 0.101.07, 0.101.09, 0.101.093, 0.101.094
+[^119]: Versiun tenor la cifra 1 da l’agiunta da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da fan. 2022 (AS 2022 289; BBl 2021 300, 889).
+[^120]: SR 0.101
 [^121]: Versiun tenor la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^122]: SR 0.101
 [^123]: Integrà tras la cifra 10 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
@@ -1182,7 +1182,7 @@ Durant 10 onns suenter l’entrada en vigur da la midada dals 17 da zercladur 20
 [^136]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da schan. 1994 (AS 1992 288, 1993 877 art. 2 al. 1; BBl 1991 II 465).
 [^137]: Versiun tenor la cifra I 1 da la LF dals 8 d’oct. 1999 davart las adattaziuns processualas a la nova Constituziun federala, en vigur dapi il 1. da mars 2000 (AS 2000 416; BBl 1999 7922).
 [^138]: [BS 1 261. AS 1979 114 art. 72 lit. a]
-[^139]: [BS 3 531; AS 1948 485 art. 86, 1955 871 art. 118, 1959 902, 1969 767, 1977 237 cifra II 3 862 art. 52 cifra 2 1323 cifra III, 1978 688 art. 88 cifra 3 1450, 1979 42, 1980 31 cifra IV 1718 art. 52 cifra 2 1819 art. 12 al. 1, 1982 1676 agiunta cifra 13, 1983 1886 art. 36 cifra 1, 1986 926 art. 59 cifra 1, 1987 226 cifra II 1 1665 cifra II, 1988 1776 agiunta cifra II 1, 1989 504 art. 33 lit. a, 1990 938 cifra III al. 5, 1992 288, 1993 274 art. 75 cifra 1 1945 agiunta cifra 1, 1995 1227 agiunta cifra 3 4093 agiunta cifra 4, 1996 508 art. 36 750 art. 17 1445 agiunta cifra 2 1498 agiunta cifra 2, 1997 1155 agiunta cifra 6 2465 agiunta cifra 5, 1998 2847 agiunta cifra 3 3033 agiunta cifra 2, 1999 1118 agiunta cifra 1 3071 cifra I 2, 2000 273 agiunta cifra 6 416 cifra I 2 505 cifra I 1 2355 agiunta cifra 1 2719, 2001 114 cifra I 4 894 art. 40 cifra 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 cifra 1 2767 cifra II 3988 agiunta cifra 1, 2003 2133 agiunta cifra 7 3543 agiunta cifra II 4 lit. a 4557 agiunta cifra II 1, 2004 1985 agiunta cifra II 1 4719 agiunta cifra II 1, 2005 5685 agiunta cifra 7. AS 2006 1205 art. 131 al. 1]
+[^139]: [BS 3 531; AS 1948 485 art. 86; 1955 871 art. 118; 1959 902; 1969 767; 1977 237 cifra II 3, 862 art. 52 cifra 2, 1323 cifra III; 1978 688 art. 88 cifra 3, 1450; 1979 42; 1980 31 cifra IV, 1718 art. 52 cifra 2, 1819 art. 12 al. 1; 1982 1676 agiunta cifra 13; 1983 1886 art. 36 cifra 1; 1986 926 art. 59 cifra 1; 1987 226 cifra II 1, 1665 cifra II; 1988 1776 agiunta cifra II 1; 1989 504 art. 33 lit. a; 1990 938 cifra III al. 5; 1992 288; 1993 274 art. 75 cifra 1, 1945 agiunta cifra 1; 1995 1227 agiunta cifra 3, 4093 agiunta cifra 4; 1996 508 art. 36, 750 art. 17, 1445 agiunta cifra 2, 1498 agiunta cifra 2; 1997 1155 agiunta cifra 6, 2465 agiunta cifra 5; 1998 2847 agiunta cifra 3, 3033 agiunta cifra 2; 1999 1118 agiunta cifra 1, 3071 cifra I 2; 2000 273 agiunta cifra 6, 416 cifra I 2, 505 cifra I 1, 2355 agiunta cifra 1, 2719; 2001 114 cifra I 4, 894 art. 40 cifra 3, 1029 art. 11 al. 2; 2002 863 art. 35, 1904 art. 36 cifra 1, 2767 cifra II, 3988 agiunta cifra 1; 2003 2133 agiunta cifra 7, 3543 agiunta cifra II 4 lit. a, 4557 agiunta cifra II 1; 2004 1985 agiunta cifra II 1, 4719 agiunta cifra II 1; 2005 5685 agiunta cifra 7. AS 2006 1205 art. 131 al. 1]
 [^140]: COCF dals 10 da sett. 1969.
 [^141]: AS 1994 1634 cifra I 8.2; BBl 1993 IV 293
 [^142]: AS 2006 2197 agiunta cifra 10; BBl 2001 4202
