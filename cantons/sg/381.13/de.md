@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.13"
 title: "Verordnung über Unterstützungsbeiträge für Bedürftige sowie Sozialberatung in Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-07-14"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.13/versions/3195/show_as_json"
+version: "2022-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.13/versions/3363/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33439"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über Unterstützungsbeiträge für Bedürftige sowie Sozialberatung in Zusammenhang mit der Covid-19-Epidemie
 
-vom 30.03.2021 (Stand 14.07.2021)
+vom 30.03.2021 (Stand 01.07.2022)
 
 Die Regierung des Kantons St.Gallen
 
@@ -21,143 +21,47 @@ erlässt
 
 als Verordnung:[^1]
 
-###### Art. 1 Gegenstand und Zweck
+###### Art. 1\* …
 
-<sup>1</sup> Dieser Erlass regelt:
+###### Art. 2\* …
 
-- a) das Angebot von Sozialberatung im Zusammenhang mit der Covid-19-Epidemie;
-- b) die Ausrichtung von Unterstützungsbeiträgen an Bedürftige im Zusammenhang mit der Covid-19-Epidemie.
+###### Art. 3\* …
 
-<sup>2</sup> Er dient der Abmilderung der sozialen Folgen der Covid-19-Epidemie für Personen mit Wohnsitz im Kanton St.Gallen, die aufgrund von Massnahmen im Zusammenhang mit der Covid-19-Epidemie erhebliche Einkommenseinbussen hinnehmen mussten und dadurch ihren täglichen Lebensbedarf nicht mehr bestreiten können.
+###### Art. 4\* …
 
-###### Art. 2 Sozialberatung
+###### Art. 5\* …
 
-<sup>1</sup> Die politischen Gemeinden stellen im Rahmen des Grundangebots Sozialberatung nach Art. 3a des Sozialhilfegesetzes vom 27. September 1998[^2] eine bedarfsgerechte Sozialberatung bei finanziellen Schwierigkeiten im Zusammenhang mit der Covid-19-Epidemie zur Verfügung.
+###### Art. 6\* …
 
-<sup>2</sup> Die politischen Gemeinden können die Beratung nach Abs. 1 selber oder im Verbund zur Verfügung stellen oder einer geeigneten Fachstelle übertragen.
+###### Art. 7\* …
 
-<sup>3</sup> Die politischen Gemeinden melden dem Amt für Soziales die für die Beratung zuständige Stelle. Das Amt für Soziales veröffentlicht eine Übersicht der zuständigen Stellen im Internet.
+###### Art. 8\* …
 
-###### Art. 3 Umfang der zur Verfügung stehenden Mittel
+###### Art. 8a\* …
 
-<sup>1</sup> Für die Ausrichtung von Unterstützungsbeiträgen nach diesem Erlass stehen 5 Mio. Franken zur Verfügung.
+###### Art. 9\* …
 
-###### Art. 4 Vollzug
+###### Art. 10\* …
 
-<sup>1</sup> Die politische Gemeinde am Wohnsitz der gesuchstellenden Person ist für den Vollzug der Ausrichtung von Unterstützungsbeiträgen zuständig.
+###### Art. 11\* …
 
-<sup>2</sup> Zum Vollzug gehören insbesondere:
+###### Art. 12\* …
 
-- a) Entgegennahme und Prüfung der Gesuche;
-- b) Entscheid über die Gesuche im Einzelfall;
-- c) Auszahlung.
+###### Art. 13\* …
 
-###### Art. 5 Unterstützung beim Vollzug
+###### Art. 14\* …
 
-<sup>1</sup> Das Amt für Soziales berät und unterstützt die politischen Gemeinden beim Vollzug.
+###### Art. 15\* …
 
-<sup>2</sup> Es stellt insbesondere ein einheitliches Gesuchformular, eine Wegleitung sowie ein Formular für die Berichterstattung nach Art. 13 dieses Erlasses zur Verfügung.
+###### Art. 16\* …
 
-###### Art. 6 Anspruchsvoraussetzungen
+###### Art. 17\* …
 
-<sup>1</sup> Unterstützungsbeiträge erhalten Personen mit Wohnsitz im Kanton St.Gallen, deren anerkannte Ausgaben die anrechenbaren Einnahmen in den letzten zwölf Monaten vor Gesuchstellung überschreiten. Die Einbusse muss in direktem Zusammenhang mit der Ausbreitung des Coronavirus stehen.
+###### Art. 18\* …
 
-<sup>2</sup> Der Anspruch auf Unterstützungsbeiträge ist an die Bedingung geknüpft, dass die zur Verfügung stehenden Mittel nach Art. 3 dieses Erlasses noch nicht ausgeschöpft sind.
+###### Art. 19\* Übergangsbestimmung des II. Nachtrags vom 7. Juni 2022
 
-###### Art. 7 Anerkannte Ausgaben
-
-<sup>1</sup> Als anerkannte Ausgaben gelten jährlich:
-
-- a) für den allgemeinen Lebensbedarf Fr. 19'610.– für eine alleinlebende Person, zuzüglich je Fr. 10'260.– für die zweite, dritte und vierte im gleichen Haushalt lebende Person, zuzüglich je Fr. 6'840.– für die fünfte und sechste im gleichen Haushalt lebende Person und zuzüglich je Fr. 3'420.– für jede weitere im gleichen Haushalt lebende Person;
-- b) der Mietzins einer Wohnung einschliesslich Nebenkosten. Als Höchstbetrag gelten Fr. 15'900.– für eine alleinlebende Person, zuzüglich Fr. 3'000.– für die zweite im Haushalt lebende Person, zuzüglich je Fr. 1'800.– für die dritte und vierte im Haushalt lebende Person;
-- c) anstelle des Mietzinses der Hypothekarzins, eine Nebenkostenpauschale von Fr. 2'520.– und eine Unterhaltspauschale in der Höhe von 20 Prozent des Eigenmietwerts der Liegenschaft bei Personen, die eine Liegenschaft bewohnen, an der sie oder eine andere Person, die in die Berechnung der Unterstützungsleistungen eingeschlossen ist, das Eigentum, die Nutzniessung oder ein Wohnrecht haben;
-- d) als Berufskosten die tatsächlichen Fahrkosten, zuzüglich die tatsächlichen Kosten für die auswärtige Verpflegung bis zu einem Höchstbetrag von Fr. 3'200.–;
-- e) die geschuldeten Prämien für die obligatorische Krankenpflegeversicherung;
-- f) die tatsächlichen Ausgaben für die familienergänzende Kinderbetreuung;
-- g) geschuldete Unterhaltsbeiträge.
-
-###### Art. 8 Anrechenbare Einnahmen
-
-<sup>1</sup> Als anrechenbare Einnahmen gelten jährlich:
-
-- a) das Nettoerwerbseinkommen aller im Haushalt wohnhaften Personen;
-- b) Kinder- und Ausbildungszulagen;
-- c) erhaltene Unterhaltsbeiträge;
-- d) Leistungen der individuellen Prämienverbilligung;
-- e) allfällige zusätzliche Sozialversicherungsleistungen;
-- f) staatliche Covid-19-Beiträge;
-- g) Covid-19-Beiträge von Hilfswerken.
-
-###### Art. 8a\* Berechnung bei mehreren im gleichen Haushalt lebenden Personen
-
-<sup>1</sup> Bei mehreren im gleichen Haushalt lebenden Personen werden die anerkannten Ausgaben sowie die anrechenbaren Einnahmen zusammengerechnet:
-
-- a) von Ehegatten sowie Kindern, die unter deren elterlicher Sorge oder Obhut stehen;
-- b) der gesuchstellenden Person sowie Kindern, die unter deren elterlicher Sorge oder Obhut stehen.
-
-<sup>2</sup> Bei mehreren im gleichen Haushalt lebenden Personen, die nach Abs. 1 dieser Bestimmung nicht in die Berechnung der Unterstützungsleistungen eingeschlossen sind, gilt als anerkannte Ausgabe nach Art. 7 Bst. b dieses Erlasses der tatsächliche Mietzins geteilt durch die Anzahl aller im Haushalt lebenden Personen.
-
-###### Art. 9 Ausschluss
-
-<sup>1</sup> Keinen Anspruch auf Unterstützungsbeiträge haben Personen:
-
-- a) die Sozialhilfe beziehen oder einen Anspruch auf Sozialhilfe haben;
-- b) die eine Rente nach der Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung[^3] beziehen;
-- c)\* deren Reinvermögen zum Zeitpunkt der Gesuchstellung Fr. 4'000.– für eine Einzelperson oder Fr. 8'000.– für ein Ehepaar übersteigt. Diese Werte erhöhen sich je Kind um Fr. 2'000.–, sie betragen jedoch höchstens Fr. 10'000.–.
-
-###### Art. 10 Höhe der Unterstützungsbeiträge
-
-<sup>1</sup> Der Unterstützungsbeitrag wird unter Berücksichtigung von Art. 3 in Verbindung mit Art. 6 dieses Erlasses ausgerichtet und entspricht höchstens dem Betrag, um den die anerkannten Ausgaben die anrechenbaren Einnahmen in den zwölf Monaten vor Gesuchstellung übersteigen, sowie höchstens Fr. 10'000.– bei alleinlebenden Personen oder im Fall einer Zusammenrechnung nach Art. 8a dieses Erlasses.\*
-
-###### Art. 11 Entscheid
-
-<sup>1</sup> Die zuständige politische Gemeinde entscheidet über die Gewährung von Unterstützungsbeiträgen und teilt diesen Entscheid der Gesuchstellerin oder dem Gesuchsteller mit.
-
-<sup>2</sup> Die Mitteilung erfolgt:
-
-- a) mit einfachem Brief;
-- b) die Gesuchstellerin oder der Gesuchsteller kann innert 14 Tagen nach Erhalt des Briefes eine begründete Verfügung verlangen.
-
-###### Art. 12 Auszahlung
-
-<sup>1</sup> Die politische Gemeinde zahlt der gesuchstellenden Person den Unterstützungsbeitrag unmittelbar nach der Mitteilung des Entscheids nach Art. 11 Abs. 2 Bst. a dieses Erlasses aus.
-
-###### Art. 13 Berichterstattung
-
-<sup>1</sup> Die politische Gemeinde informiert das Amt für Soziales innert fünf Tagen nach der Mitteilung nach Art. 11 Abs. 2 Bst. a dieses Erlasses über die Höhe des Unterstützungsbeitrags.
-
-<sup>2</sup> Die politische Gemeinde informiert das Amt für Soziales jeweils per Ende Monat über:
-
-- a) die Anzahl Sozialberatungen im Zusammenhang mit dem vorliegenden Erlass mit Angabe des Grunds;
-- b) die Anzahl abgelehnter Gesuche;
-- c) ihre Einschätzung bezüglich Wirksamkeit der Unterstützungsbeiträge und mögliche Anpassungen am geltenden System.
-
-###### Art. 14 Refinanzierung der Unterstützungsbeiträge
-
-<sup>1</sup> Der Kanton vergütet den Gemeinden die im Vormonat geleisteten Unterstützungsbeiträge monatlich jeweils bis zum 15. des Folgemonats.
-
-###### Art. 15 Rückerstattung bei unrechtmässigem Bezug
-
-<sup>1</sup> Wer unrechtmässig Unterstützungsbeiträge nach diesem Erlass bezogen hat, erstattet diese samt Zins nach den Bestimmungen des Obligationenrechts[^4] zurück.
-
-<sup>2</sup> Die zuständige politische Gemeinde:
-
-- a) verfügt die Rückerstattung;
-- b) leitet dem Kanton zurückerhaltene Unterstützungsbeiträge weiter.
-
-###### Art. 16 Wirkungsüberprüfung
-
-<sup>1</sup> Spätestens zum Zeitpunkt einer Ausschöpfung von 2 Mio. Franken der nach Art. 3 dieses Erlasses zur Verfügung stehenden Mittel oder per Ende Juni 2021 überprüft der Kanton die Wirkung der Unterstützungsbeiträge und passt den vorliegenden Erlass wenn nötig an.
-
-###### Art. 17 Finanzierung
-
-<sup>1</sup> Die Finanzierung der Unterstützungsbeiträge erfolgt aus dem besonderen Eigenkapital.
-
-###### Art. 18\* Übergangsbestimmung des Nachtrags vom 29. Juni 2021
-
-<sup>1</sup> Auf Gesuche für Unterstützungsbeiträge, die bei Vollzugsbeginn dieses Nachtrags hängig sind, werden die Bestimmungen dieses Erlasses in der Fassung gemäss Nachtrag angewendet.
-
-<sup>2</sup> Vorbehalten bleibt die Anwendung bisherigen Rechts, soweit die Anwendung des neuen Rechts für die Gesuchstellerin oder den Gesuchsteller mit wesentlichen Nachteilen verbunden ist.
+<sup>1</sup> Für Gesuche um Unterstützungsbeiträge, die bei Vollzugsbeginn dieses Nachtrags hängig sind, werden die Bestimmungen dieses Erlasses in der Fassung vor Vollzugsbeginn dieses Nachtrags angewendet.
 
 nGS 2021-031
 
@@ -166,10 +70,30 @@ nGS 2021-031
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2021-031 | 30.03.2021 | 15.04.2021 |
+| Art. 1 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
+| Art. 2 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
+| Art. 3 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
+| Art. 4 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
+| Art. 5 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
+| Art. 6 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
+| Art. 7 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
+| Art. 8 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
 | Art. 8a | eingefügt | 2021-063 | 29.06.2021 | 14.07.2021 |
+| Art. 8a | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
+| Art. 9 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
 | Art. 9, Abs. 1, c) | geändert | 2021-063 | 29.06.2021 | 14.07.2021 |
+| Art. 10 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
 | Art. 10, Abs. 1 | geändert | 2021-063 | 29.06.2021 | 14.07.2021 |
+| Art. 11 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
+| Art. 12 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
+| Art. 13 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
+| Art. 14 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
+| Art. 15 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
+| Art. 16 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
+| Art. 17 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
 | Art. 18 | eingefügt | 2021-063 | 29.06.2021 | 14.07.2021 |
+| Art. 18 | aufgehoben | 2022-035 | 07.06.2022 | 01.07.2022 |
+| Art. 19 | eingefügt | 2022-035 | 07.06.2022 | 01.07.2022 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -180,8 +104,25 @@ nGS 2021-031
 | 29.06.2021 | 14.07.2021 | Art. 9, Abs. 1, c) | geändert | 2021-063 |
 | 29.06.2021 | 14.07.2021 | Art. 10, Abs. 1 | geändert | 2021-063 |
 | 29.06.2021 | 14.07.2021 | Art. 18 | eingefügt | 2021-063 |
+| 07.06.2022 | 01.07.2022 | Art. 1 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 2 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 3 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 4 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 5 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 6 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 7 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 8 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 8a | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 9 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 10 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 11 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 12 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 13 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 14 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 15 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 16 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 17 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 18 | aufgehoben | 2022-035 |
+| 07.06.2022 | 01.07.2022 | Art. 19 | eingefügt | 2022-035 |
 
 [^1]: In Vollzug ab 15. April 2021.
-[^2]: sGS 381.1.
-[^3]: SR 831.
-[^4]: SR 220.
