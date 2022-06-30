@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "121.213"
 title: "Verordnung über das Kantons- und das Gemeindebürgerrecht"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188831/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1726"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über das Kantons- und das Gemeindebürgerrecht (KBüV)
-Vom 16. Dezember 2015 (Stand 1. Juli 2020)
+Vom 16. Dezember 2015 (Stand 1. Juli 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 17 Abs. 3 und 5, 18 Abs. 7, 22 Abs. 5 und 29 Abs. 2 und 4 des
@@ -25,12 +25,14 @@ beschliesst:
 1.1. Zuständigkeiten
 § 1
 Zuständiges Departement
-1 Das Departement Volkswirtschaft und Inneres (DVI) ist das zuständige Departement gemäss KBüG.
+1
+Das Departement Volkswirtschaft und Inneres (DVI) ist das zuständige Departement gemäss KBüG.
 
 1.2. Voraussetzungen
 § 2
 Grundsatz
-1 Die Gemeinden tragen den Fähigkeiten von gesuchstellenden Personen mit körperlichen, geistigen, psychischen oder anderen Beeinträchtigungen insbesondere Rechnung durch:
+1
+Die Gemeinden tragen den Fähigkeiten von gesuchstellenden Personen mit körperlichen, geistigen, psychischen oder anderen Beeinträchtigungen insbesondere Rechnung durch:
 a) * Hilfestellungen beim Staatsbürgerlichen Test,
 b) * Dispensationen vom Staatsbürgerlichen Test,
 c)
@@ -41,33 +43,41 @@ Hilfestellungen beim Einbürgerungsgespräch.
 SAR 121.200
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2016/1-9
+2016/1-09
 
 1
 
 121.213
 § 3
 Staatsbürgerliche Kenntnisse *
-1 Zur Prüfung der staatsbürgerlichen Kenntnisse verwenden die Gemeinden ausschliesslich den Test des DVI. *
-1bis Der Test der staatsbürgerlichen Kenntnisse umfasst 45 Fragen. *
-1ter Der Test der staatsbürgerlichen Kenntnisse kann im Falle des Nichtbestehens
-frühestens zwei Monate nach der letzten Teilnahme wiederholt werden. *
-2 Dieser Test ist bei gesuchstellenden Personen ab vollendetem 16. Lebensjahr
+1
+Zur Prüfung der staatsbürgerlichen Kenntnisse verwenden die Gemeinden ausschliesslich den Test des DVI. *
+1bis
+Der Test der staatsbürgerlichen Kenntnisse umfasst 45 Fragen. *
+1ter
+Der Test der staatsbürgerlichen Kenntnisse kann im Falle des Nichtbestehens frühestens zwei Monate nach der letzten Teilnahme wiederholt werden. *
+2
+Dieser Test ist bei gesuchstellenden Personen ab vollendetem 16. Lebensjahr
 durchzuführen. Massgebend ist der Zeitpunkt der Gesuchseinreichung. *
-3…*
+3
+…*
 § 4
 Achtung der Werte der Verfassung
-1 Die Achtung der Werte der Bundes- und der Kantonsverfassung ist von den gesuchstellenden Personen durch Unterzeichnung der in einem kantonalen Formular
+1
+Die Achtung der Werte der Bundes- und der Kantonsverfassung ist von den ge suchstellenden Personen durch Unterzeichnung der in einem kantonalen Formular
 enthaltenen Erklärung zu bestätigen.
-2 Die Erklärung ist durch die gesuchstellenden Personen ab vollendetem 16. Lebensjahr zu unterzeichnen. Massgebend ist der Zeitpunkt der Gesuchseinreichung.
-3 Sie ist den gesuchstellenden Personen mit den Gesuchsunterlagen abzugeben und
+2
+Die Erklärung ist durch die gesuchstellenden Personen ab vollendetem 16. Lebensjahr zu unterzeichnen. Massgebend ist der Zeitpunkt der Gesuchseinreichung.
+3
+Sie ist den gesuchstellenden Personen mit den Gesuchsunterlagen abzugeben und
 spätestens beim Einbürgerungsgespräch mündlich durch eine dafür geeignete Person
 zu erläutern.
 
 1.3. Verfahren
 § 5
 Bekanntgabe von Personendaten
-1 Auf der Webseite einer Gemeinde veröffentlichte Personendaten der gesuchstellenden Person sind wie folgt zu entfernen:
+1
+Auf der Webseite einer Gemeinde veröffentlichte Personendaten der gesuchstellenden Person sind wie folgt zu entfernen:
 a)
 Auf Traktandenlisten enthaltene Personendaten spätestens 90 Tage nach der
 Sitzung,
@@ -75,10 +85,12 @@ b)
 anlässlich des Publikationsverfahrens veröffentlichte Personendaten spätestens 90 Tage nach Ablauf der Eingabefrist,
 c)
 anlässlich der Zusicherung des Gemeindebürgerrechts sowie der Einbürgerung veröffentlichte Personendaten spätestens 90 Tage nach der Veröffentlichung.
-2 Die Jugendanwaltschaft gibt den Gemeinden und dem Kanton auf Anfrage die zur
+2
+Die Jugendanwaltschaft gibt den Gemeinden und dem Kanton auf Anfrage die zur
 Beurteilung der Einbürgerungsgesuche erforderlichen Personendaten gemäss § 8
 KBüG bekannt.
-3 Soweit sich die Bekanntgabe auf Übertretungen bezieht, erfolgt sie für die Periode
+3
+Soweit sich die Bekanntgabe auf Übertretungen bezieht, erfolgt sie für die Periode
 der letzten drei Jahre bis zum Zeitpunkt der Anfrage.
 
 2
@@ -86,17 +98,22 @@ der letzten drei Jahre bis zum Zeitpunkt der Anfrage.
 121.213
 § 6
 Gesuchseinreichung
-1 Gesuche um Einbürgerung und um Bürgerrechtsentlassung sind mittels kantonalen
+1
+Gesuche um Einbürgerung und um Bürgerrechtsentlassung sind mittels kantonalen
 Formulars einzureichen.
-2 Das DVI stellt dieses den Gemeinden zur Abgabe an die gesuchstellenden Personen zur Verfügung.
+2
+Das DVI stellt dieses den Gemeinden zur Abgabe an die gesuchstellenden Personen zur Verfügung.
 § 7
 Gesuchsbeilagen im Allgemeinen
-1 Die Gesuchsbeilagen gemäss den §§ 8, 9 und 10 dürfen bei Gesuchseinreichung
-auf Gemeindeebene nicht älter als drei Monate sein.
-2 Sie müssen für alle in das Gesuch einbezogenen Personen und, wenn nichts anderes festgelegt ist, im Original eingereicht werden.
+1
+…*
+2
+Gesuchsbeilagen müssen für alle in das Gesuch einbezogenen Personen und, wenn
+nichts anderes festgelegt ist, im Original eingereicht werden. *
 § 8
 Gesuchsbeilagen für alle Einbürgerungsgesuche
-1 Einbürgerungsgesuchen sind beizulegen:
+1
+Einbürgerungsgesuchen sind beizulegen:
 a)
 Wohnsitz- oder Aufenthaltsbescheinigungen für den hinsichtlich der Einbürgerung relevanten Zeitraum,
 b)
@@ -108,77 +125,94 @@ Betreibungsregisterauszug für die letzten fünf Jahre (ab Volljährigkeit),
 e)
 Bescheinigung der Finanzverwaltung der Wohngemeinde über die Bezahlung
 aller fälligen Steuern (ab Steuerpflicht).
+2
+Bei Gesuchseinreichung dürfen die Beilagen gemäss Absatz 1 lit. a und c–e nicht
+älter als drei Monate, jene gemäss Absatz 1 lit. b nicht älter als sechs Monate sein. *
 § 9
 Zusätzliche Gesuchsbeilagen von Ausländerinnen und Ausländern
-1 Einbürgerungsgesuchen von Ausländerinnen und Ausländern sind zusätzlich beizulegen:
-a)
-Kopie des Ausländerausweises,
-b)
-Passkopie,
+1
+Einbürgerungsgesuchen von Ausländerinnen und Ausländern sind zusätzlich beizulegen:
+a) * Kopie des gültigen Ausländerausweises,
+b) * Kopie des gültigen Passes,
 c)
-Aufstellung aller bisherigen Wohnorte, Schulorte und Arbeitsstellen auf kantonalem Formular,
+Aufstellung aller bisherigen Wohnorte, Schulorte und Arbeitsstellen auf
+kantonalem Formular,
 d)
 bei Arbeitnehmenden: Bestätigung der aktuellen Arbeitgeberin beziehungsweise des aktuellen Arbeitgebers,
-e)
-bei Lernenden: Bestätigung des Lehrbetriebs,
-f)
-bei Studierenden: Immatrikulationsbestätigung,
+e) * bei Lernenden: Bestätigung des aktuellen Lehrbetriebs,
+f) * bei Studierenden: Immatrikulationsbestätigung der aktuellen Studieneinrichtung,
 g) * bei Schülerinnen und Schülern: Bestätigung der aktuellen Schule,
 h) * Kopie des Sprachdiploms oder Nachweis eines mindestens 5 Jahre dauernden
 Besuchs der obligatorischen Schule in Deutsch oder einer Ausbildung auf Sekundarstufe II oder Tertiärstufe in Deutsch, sofern die Muttersprache nicht
 Deutsch ist,
 i) * Bestätigung des bestandenen Tests der staatsbürgerlichen Kenntnisse,
-j) * Bestätigung betreffend Bezug von Sozialhilfe.
 
 3
 
 121.213
-2 Bei Bedarf können die für die Erhebungen zuständigen kommunalen und kantona-
+j) *
 
-len Stellen bei der gesuchstellenden Person oder bei Drittpersonen weitere relevante
+Bestätigungen betreffend Bezug von Sozialhilfe für die letzten 10 Jahre vor
+Gesuchseinreichung.
+1bis
+Bei Gesuchseinreichung dürfen die Beilagen gemäss Absatz 1 lit. d–g und j nicht
+älter als drei Monate, jene gemäss Absatz 1 lit. i nicht älter als sechs Monate sein. *
+2
+Bei Bedarf können die für die Erhebungen zuständigen kommunalen und kantonalen Stellen bei der gesuchstellenden Person oder bei Drittpersonen weitere relevante
 Unterlagen verlangen.
 § 10
 Gesuchsbeilagen für die Bürgerrechtsentlassung
-1 Gesuchen um Bürgerrechtsentlassung sind beizulegen:
-a)
-Aktuelle Wohnsitzbestätigung,
-b)
-Zivilstandsdokumente aus dem schweizerischen Personenstandsregister.
+1
+Gesuchen um Bürgerrechtsentlassung sind beizulegen:
+a) * …
+b) * Zivilstandsdokumente aus dem schweizerischen Personenstandsregister, die
+bei Gesuchseinreichung nicht älter als sechs Monate sind.
 § 11
 Einbürgerungsgespräch
-1 Das Einbürgerungsgespräch ist zu protokollieren oder mittels Tonaufnahmen zu
+1
+Das Einbürgerungsgespräch ist zu protokollieren oder mittels Tonaufnahmen zu
 dokumentieren.
-2 Das Einbürgerungsgespräch muss auf Wunsch der gesuchstellenden Person auf
+2
+Das Einbürgerungsgespräch muss auf Wunsch der gesuchstellenden Person auf
 Hochdeutsch durchgeführt werden.
 § 12
 Aktenübermittlung an das DVI
-1 Für die Zusicherung des Gemeindebürgerrechts sowie für ihren Bericht zuhanden
+1
+Für die Zusicherung des Gemeindebürgerrechts sowie für ihren Bericht zuhanden
 des Kantons verwenden die Gemeinden die kantonalen Formulare.
-2 Die Gemeinden reichen diese dem DVI mit den erforderlichen Gesuchsbeilagen
+2
+Die Gemeinden reichen diese dem DVI mit den erforderlichen Gesuchsbeilagen
 sowie den zusätzlichen für die Einbürgerung relevanten eigenen Erhebungsunterlagen ein. *
-3 Die Aktenübermittlung an das DVI erfolgt umgehend nach Rechtskraft der Zusicherung des Gemeindebürgerrechts, sobald die von der Gemeinde erhobene Gebühr
+3
+Die Aktenübermittlung an das DVI erfolgt umgehend nach Rechtskraft der Zusicherung des Gemeindebürgerrechts, sobald die von der Gemeinde erhobene Gebühr
 bezahlt ist.
 § 13
 Erhebungen des DVI
-1 Die gesuchstellenden Personen müssen dem DVI nach der Aktenübermittlung
+1
+Die gesuchstellenden Personen müssen dem DVI nach der Aktenübermittlung
 einen aktuellen Betreibungsregisterauszug einreichen.
 
 1.4. Gebühren
 § 14
 Gebühren
-1 Wer ein Gesuch einreicht, wird gebührenpflichtig. Für minderjährige Personen
-haften die Personen, die sie gesetzlich vertreten, solidarisch mit.
-2 Die Gebühr kann um höchstens 100 Prozent erhöht werden, wenn die Behandlung
-des Gesuchs einen ausserordentlichen Arbeitsaufwand erfordert. Gebührenzuschläge
-sind zu begründen und separat auszuweisen.
-3 Die Gebühr kann ermässigt oder erlassen werden, wenn das Gesuch gegenstandslos oder auf das Gesuch nicht eingetreten wird.
+1
+Wer ein Gesuch einreicht, wird gebührenpflichtig. Für minderjährige Personen haften die Personen, die sie gesetzlich vertreten, solidarisch mit.
 
 4
 
 121.213
+2
+
+Die Gebühr kann um höchstens 100 Prozent erhöht werden, wenn die Behandlung
+des Gesuchs einen ausserordentlichen Arbeitsaufwand erfordert. Gebührenzuschläge
+sind zu begründen und separat auszuweisen.
+3
+Die Gebühr kann ermässigt oder erlassen werden, wenn das Gesuch gegenstandslos
+oder auf das Gesuch nicht eingetreten wird.
 § 15
 Gebührenbemessung
-1 Pro Person werden folgende Gebühren erhoben:
+1
+Pro Person werden folgende Gebühren erhoben:
 a)
 Zusicherung des Gemeindebürgerrechts
 Fr. 1'500.–
@@ -200,27 +234,33 @@ Fr. 300.–
 g) * Nichtigerklärung von ordentlichen Einbürgerungen von
 Ausländerinnen und Ausländern
 Fr. 300.–
-2 Für minderjährige Kinder, die in das Gesuch der Eltern einbezogen sind, werden
+2
+Für minderjährige Kinder, die in das Gesuch der Eltern einbezogen sind, werden
 bis zum vollendeten 10. Lebensjahr keine Gebühren erhoben. Danach beträgt die
 Gebühr die Hälfte der Tarife gemäss Absatz 1. Massgebend ist der Zeitpunkt der
 Gesuchseinreichung. *
-3 Die Gemeinden können auf die Erhebung einer Gebühr gemäss Absatz 1 lit. b ganz
+3
+Die Gemeinden können auf die Erhebung einer Gebühr gemäss Absatz 1 lit. b ganz
 oder teilweise verzichten.
 § 16
 Auslagen
-1 Auslagen werden separat nach effektivem Aufwand berechnet und grundsätzlich
+1
+Auslagen werden separat nach effektivem Aufwand berechnet und grundsätzlich
 zusammen mit der Gebühr erhoben.
-2 Auslagen umfassen die im Verfahren entstandenen ausserordentlichen Kosten,
-insbesondere für die Arbeitsleistungen anderer Behörden oder Dritter, beispielsweise
+2
+Auslagen umfassen die im Verfahren entstandenen ausserordentlichen Kosten, insbesondere für die Arbeitsleistungen anderer Behörden oder Dritter, beispielsweise
 für Übersetzungen.
-3 Auslagen sind auch dann in vollem Umfang zu vergüten, wenn die Gebühren ermässigt oder erlassen werden.
+3
+Auslagen sind auch dann in vollem Umfang zu vergüten, wenn die Gebühren ermässigt oder erlassen werden.
 § 17
 Vergütungen
-1 Bei Gesuchen um erleichterte Einbürgerung und Wiedereinbürgerung entrichtet der
+1
+Bei Gesuchen um erleichterte Einbürgerung und Wiedereinbürgerung entrichtet der
 Kanton der aktuellen Wohnsitzgemeinde, die den Erhebungsbericht erstellt hat, drei
 Viertel der durch den Bund zugunsten des Kantons erhobenen Gebühren.
 § 17a * Gebühr für den Test der staatsbürgerlichen Kenntnisse
-1 Die Gebühr für die Teilnahme am Test der staatsbürgerlichen Kenntnisse beträgt
+1
+Die Gebühr für die Teilnahme am Test der staatsbürgerlichen Kenntnisse beträgt
 Fr. 50.–.
 
 5
@@ -231,25 +271,31 @@ Informationssystem
 2.1. Datenbearbeitung
 § 18
 Betrieb
-1 Das DVI betreibt ein elektronisches Dokumentenmanagement- und Informationssystem (Informationssystem EEP) zur Abwicklung der Verfahren betreffend ordentliche Einbürgerung.
+1
+Das DVI betreibt ein elektronisches Dokumentenmanagement- und Informationssystem (Informationssystem EEP) zur Abwicklung der Verfahren betreffend ordentliche Einbürgerung.
 § 19
 Grundsätze der Datenbearbeitung
-1 Die Gesuche betreffend ordentliche Einbürgerung werden mittels des Informationssystems EEP bearbeitet.
-2 Es wird im Informationssystem EEP für jedes Einbürgerungsgesuch ein elektronisches Dossier mit einer Dossiernummer geführt.
-3 Zugriffsberechtigt sind der Kanton und die Gemeinden.
-4 Die Auskunfts-, Einsichts-, Berichtigungs-, Unterlassungs-, Feststellungs- und
-Löschungsrechte der betroffenen Personen richten sich nach dem Gesetz über die
-Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom
+1
+Die Gesuche betreffend ordentliche Einbürgerung werden mittels des Informationssystems EEP bearbeitet.
+2
+Es wird im Informationssystem EEP für jedes Einbürgerungsgesuch ein elektronisches Dossier mit einer Dossiernummer geführt.
+3
+Zugriffsberechtigt sind der Kanton und die Gemeinden.
+4
+Die Auskunfts-, Einsichts-, Berichtigungs-, Unterlassungs-, Feststellungs- und Löschungsrechte der betroffenen Personen richten sich nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom
 24. Oktober 2006 1) und der Verordnung zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (VIDAG) vom 26. September
 2007 2).
 § 20
 Zugriffsberechtigung auf Kantonsebene
-1 Der Kanton ist zugriffsberechtigt bei Gesuchen um ordentliche Einbürgerung, die
+1
+Der Kanton ist zugriffsberechtigt bei Gesuchen um ordentliche Einbürgerung, die
 an das DVI weitergeleitet wurden.
-2 Vor der Weiterleitung eines Gesuchs um ordentliche Einbürgerung an das DVI
-besteht für den Kanton das Recht zur Einsicht in den Verfahrensstand bei der Gemeinde.
-3 Zugriffsberechtigt auf Kantonsebene sind die mit der Bearbeitung von Einbürgerungsgesuchen befassten Personen der zuständigen Stellen.
-4 Soweit dies für ihre Aufgabenerfüllung erforderlich ist, besteht für folgende Stellen
+2
+Vor der Weiterleitung eines Gesuchs um ordentliche Einbürgerung an das DVI be steht für den Kanton das Recht zur Einsicht in den Verfahrensstand bei der Gemein de.
+3
+Zugriffsberechtigt auf Kantonsebene sind die mit der Bearbeitung von Einbürgerungsgesuchen befassten Personen der zuständigen Stellen.
+4
+Soweit dies für ihre Aufgabenerfüllung erforderlich ist, besteht für folgende Stellen
 eine beschränkte Zugriffsberechtigung:
 a)
 Mitarbeitende der Jugendanwaltschaft,
@@ -269,125 +315,142 @@ SAR 150.711
 121.213
 § 21
 Zugriffsberechtigung auf Gemeindeebene
-1 Die Gemeinden sind zugriffsberechtigt bei Gesuchen um ordentliche Einbürgerung, die bei ihnen eingereicht, aber noch nicht an das DVI weitergeleitet worden
+1
+Die Gemeinden sind zugriffsberechtigt bei Gesuchen um ordentliche Einbürgerung, die bei ihnen eingereicht, aber noch nicht an das DVI weitergeleitet worden
 sind.
-2 Nach der Weiterleitung an das DVI besteht für die Gemeinden das Recht zur Einsicht in
+2
+Nach der Weiterleitung an das DVI besteht für die Gemeinden das Recht zur Einsicht in
 a)
 die durch sie bearbeiteten Personendaten,
 b)
 die durch sie hochgeladenen Dokumente,
 c)
 den Verfahrensstand beim Kanton.
-3 Zugriffsberechtigt auf Gemeindeebene sind die mit der Bearbeitung von Einbürgerungsgesuchen befassten Personen der zuständigen Stellen.
+3
+Zugriffsberechtigt auf Gemeindeebene sind die mit der Bearbeitung von Einbürgerungsgesuchen befassten Personen der zuständigen Stellen.
 4
 Die Gemeinden können für die Mitglieder des Gemeinderats und für die Mitglieder
 einer Einbürgerungskommission Leseberechtigungen vergeben.
 § 22
 Erteilung der Zugriffsberechtigungen
-1 Die Zugriffsberechtigungen auf Kantonsebene werden durch das DVI vergeben.
-2 Das DVI vergibt zur Verwaltung der Zugriffsberechtigungen auf Gemeindeebene
+1
+Die Zugriffsberechtigungen auf Kantonsebene werden durch das DVI vergeben.
+2
+Das DVI vergibt zur Verwaltung der Zugriffsberechtigungen auf Gemeindeebene
 maximal zwei Administratorenberechtigungen an die einzelnen Gemeinden.
-3 Die Vergabe der Administratorenberechtigungen an die einzelnen Gemeinden erfolgt aufgrund eines Beschlusses des Gemeinderats und eines Antrags der Gemeinde
+3
+Die Vergabe der Administratorenberechtigungen an die einzelnen Gemeinden erfolgt aufgrund eines Beschlusses des Gemeinderats und eines Antrags der Gemeinde
 beim DVI.
 § 23
 Zuständigkeit zur Datenerfassung
-1 Die Datenerfassung in Verfahren betreffend ordentliche Einbürgerung erfolgt
+1
+Die Datenerfassung in Verfahren betreffend ordentliche Einbürgerung erfolgt
 a)
 bis zur Weiterleitung an das DVI durch die Gemeinden,
 b)
 nach der Weiterleitung an das DVI durch den Kanton.
 § 24
 Erfasste Personendaten
-1 Folgende Personendaten aller vom Gesuch um ordentliche Einbürgerung betroffenen Personen können erfasst werden:
+1
+Folgende Personendaten aller vom Gesuch um ordentliche Einbürgerung betroffenen Personen können erfasst werden:
 a)
 Angaben zur Person: Anrede, Familienname, Vorname, Geburtsdatum, Geburtsort, Geburtsland, Familienname und Vorname des Vaters, Familienname
 und Vorname der Mutter, Staatsangehörigkeiten, Art des Reisedokuments,
 Ausbildung, Beruf, Zivilstand und gesetzliche Vertretung,
 b)
-Angaben zum Aufenthalt: Art der Aufenthaltsbewilligung, Gesamtaufenthaltsdauer in der Schweiz, Gesamtaufenthaltsdauer in der Gemeinde sowie
-Angabe der Wohnorte des für die Erfüllung der Wohnsitzvoraussetzungen relevanten Zeitraums,
+Angaben zum Aufenthalt: Art der Aufenthaltsbewilligung, Gesamtaufenthaltsdauer in der Schweiz, Gesamtaufenthaltsdauer in der Gemeinde sowie Angabe
+der Wohnorte des für die Erfüllung der Wohnsitzvoraussetzungen relevanten
+Zeitraums,
+c)
+Wohn- und Korrespondenzadresse,
+d)
+Angaben einer allfälligen Vertretung,
 
 7
 
 121.213
-c)
-d)
 e)
 
-Wohn- und Korrespondenzadresse,
-Angaben einer allfälligen Vertretung,
 private Telefonnummer, Geschäftstelefonnummer, Nummer des mobilen Telefons, E-Mail-Adresse.
-2 Weitere Personendaten gemäss § 17 KBüG können im Informationssystem EEP
-erfasst werden, wenn sie für die Erfüllung der gesetzlichen Aufgaben in Bürgerrechtssachen erforderlich sind.
+2
+Weitere Personendaten gemäss § 17 KBüG können im Informationssystem EEP erfasst werden, wenn sie für die Erfüllung der gesetzlichen Aufgaben in Bürgerrechtssachen erforderlich sind.
 § 25
 Schnittstellen
-1 Soweit die Personendaten gemäss § 24 im kantonalen Einwohnerregister enthalten
+1
+Soweit die Personendaten gemäss § 24 im kantonalen Einwohnerregister enthalten
 sind, können sie vom DVI und den Gemeinden mittels einer Schnittstelle aus dem
 kantonalen Einwohnerregister in das Informationssystem EEP übernommen werden.
-2 Bei Änderungen der Adresse oder des Zivilstands sowie bei Tod oder Geburt kann
+2
+Bei Änderungen der Adresse oder des Zivilstands sowie bei Tod oder Geburt kann
 eine Meldung des kantonalen Einwohnerregisters an das Informationssystem EEP
 erfolgen.
-3 Zwischen dem kantonalen Rechnungssystem und dem Informationssystem EEP
+3
+Zwischen dem kantonalen Rechnungssystem und dem Informationssystem EEP
 können Meldungen zur Rechnungsabwicklung erfolgen.
 
 2.2. Datensicherheit und Datenlöschung
 § 26
 Datensicherheit
-1 Das DVI ist verantwortlich für die Einhaltung der Datenschutzbestimmungen beim
+1
+Das DVI ist verantwortlich für die Einhaltung der Datenschutzbestimmungen beim
 Betrieb des Informationssystems EEP.
-2 Die jeweils zugriffsberechtigte Stelle ist verantwortlich für die Datenverwaltung.
-3 Das DVI und die Gemeinden treffen zum Schutz der Personendaten vor Einsichtund Kenntnisnahme je für ihren Bereich die geeigneten technischen und organisatorischen Massnahmen gemäss § 4 VIDAG.
+2
+Die jeweils zugriffsberechtigte Stelle ist verantwortlich für die Datenverwaltung.
+3
+Das DVI und die Gemeinden treffen zum Schutz der Personendaten vor Einsichtund Kenntnisnahme je für ihren Bereich die geeigneten technischen und organisatorischen Massnahmen gemäss § 4 VIDAG.
 § 27
 Datenlöschung
-1 Die im Informationssystem EEP erfassten Personendaten sind zu löschen, wenn sie
+1
+Die im Informationssystem EEP erfassten Personendaten sind zu löschen, wenn sie
 für die Aufgabenerfüllung der zuständigen Stellen nicht mehr benötigt werden.
-2 Die Löschung erfolgt ausschliesslich durch das DVI, frühestens 10 Jahre nach der
+2
+Die Löschung erfolgt ausschliesslich durch das DVI, frühestens 10 Jahre nach der
 rechtskräftigen Beendigung des Verfahrens und spätestens nach der Übergabe der
 Originalakten an das Staatsarchiv.
 
 2.3. Statistik und Archivierung
 § 28
 Statistik
-1 Das DVI und die Gemeinden können die im Informationssystem EEP erfassten
+1
+Das DVI und die Gemeinden können die im Informationssystem EEP erfassten
 Personendaten in anonymisierter Form zu statistischen Zwecken verwenden.
+
 8
 
 121.213
-2 Nicht anonymisierte Personendaten dürfen nur für interne Geschäftskontrollen und
+2
 
+Nicht anonymisierte Personendaten dürfen nur für interne Geschäftskontrollen und
 für die interne Geschäftsplanung verwendet werden.
 § 29
 Archivierung
-1 Rechtskräftig erledigte Gesuche werden im Informationssystem EEP archiviert.
-2 Das DVI und die Gemeinden archivieren relevante Unterlagen mit Originalunterschriften in geeigneter Weise ausserhalb des Informationssystems EEP.
-3 Im Übrigen gelten die Bestimmungen über das Archivwesen 1) 2).
+1
+Rechtskräftig erledigte Gesuche werden im Informationssystem EEP archiviert.
+2
+Das DVI und die Gemeinden archivieren relevante Unterlagen mit Originalunterschriften in geeigneter Weise ausserhalb des Informationssystems EEP.
+3
+Im Übrigen gelten die Bestimmungen über das Archivwesen 1) 2).
 
 3. Übergangs- und Schlussbestimmungen
 § 30
 Übergangsrecht
-1 Nach dem 1. Januar 2014 eingereichte Gesuche um ordentliche Einbürgerung sind
+1
+Nach dem 1. Januar 2014 eingereichte Gesuche um ordentliche Einbürgerung sind
 elektronisch, vor diesem Zeitpunkt eingereichte entsprechende Gesuche in Papierform an das DVI weiterzuleiten.
-2…*
-3…*
+2
+…*
+3
+…*
 § 30a * Übergangsrecht zur Änderung vom 27. September 2017
-1 Bei vor Inkrafttreten dieser Änderung eingereichten Gesuchen sind die Sprachkenntnisse ausschliesslich anlässlich des Einbürgerungsgesprächs zu beurteilen,
-sofern der kantonale Test der sprachlichen Kenntnisse gemäss bisherigem Recht bis
+1
+Bei vor Inkrafttreten dieser Änderung eingereichten Gesuchen sind die Sprachkenntnisse ausschliesslich anlässlich des Einbürgerungsgesprächs zu beurteilen, sofern der kantonale Test der sprachlichen Kenntnisse gemäss bisherigem Recht bis
 zum 30. Juni 2018 noch nicht absolviert worden ist.
-2 Für den kantonalen Test der sprachlichen Kenntnisse kommen während der Übergangsfrist die bisherigen Bestimmungen zur Anwendung.
-
-1)
-2)
-
-SAR 150.700
-SAR 150.711
-
-9
-
-121.213
-
+2
+Für den kantonalen Test der sprachlichen Kenntnisse kommen während der Übergangsfrist die bisherigen Bestimmungen zur Anwendung.
 § 31
 Inkrafttreten
-1 Diese Verordnung tritt am 1. April 2016 in Kraft.
+1
+Diese Verordnung tritt am 1. April 2016 in Kraft.
 
 Aarau, 16. Dezember 2015
 
@@ -397,7 +460,13 @@ HOFMANN
 Staatsschreiber
 GRÜNENFELDER
 
-10
+1)
+2)
+
+SAR 150.700
+SAR 150.711
+
+9
 
 121.213
 
@@ -423,6 +492,19 @@ Beschluss
 26.02.2020
 26.02.2020
 26.02.2020
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+
+10
 
 Inkrafttreten
 01.01.2018
@@ -445,6 +527,17 @@ Inkrafttreten
 01.07.2020
 01.07.2020
 01.07.2020
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 
 Element
 § 2 Abs. 1, lit. a)
@@ -467,6 +560,17 @@ Element
 § 9 Abs. 1, lit. i)
 § 9 Abs. 1, lit. j)
 § 17a
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 8 Abs. 2
+§ 9 Abs. 1, lit. a)
+§ 9 Abs. 1, lit. b)
+§ 9 Abs. 1, lit. e)
+§ 9 Abs. 1, lit. f)
+§ 9 Abs. 1, lit. j)
+§ 9 Abs. 1bis
+§ 10 Abs. 1, lit. a)
+§ 10 Abs. 1, lit. b)
 
 Änderung
 geändert
@@ -489,30 +593,50 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
 
 AGS Fundstelle
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2020/5-07
-AGS 2020/5-07
-AGS 2020/5-07
-AGS 2020/5-07
-AGS 2020/5-07
-AGS 2020/5-07
-
-11
+2017/9-14
+2017/9-14
+2017/9-14
+2017/9-14
+2017/9-14
+2017/9-14
+2017/9-14
+2017/9-14
+2017/9-14
+2017/9-14
+2017/9-14
+2017/9-14
+2017/9-14
+2017/9-14
+2020/5-07
+2020/5-07
+2020/5-07
+2020/5-07
+2020/5-07
+2020/5-07
+2022/12-02
+2022/12-02
+2022/12-02
+2022/12-02
+2022/12-02
+2022/12-02
+2022/12-02
+2022/12-02
+2022/12-02
+2022/12-02
+2022/12-02
 
 121.213
 
@@ -526,11 +650,22 @@ Element
 § 3 Abs. 1ter
 § 3 Abs. 2
 § 3 Abs. 3
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 8 Abs. 2
+§ 9 Abs. 1, lit. a)
+§ 9 Abs. 1, lit. b)
+§ 9 Abs. 1, lit. e)
+§ 9 Abs. 1, lit. f)
 § 9 Abs. 1, lit. g)
 § 9 Abs. 1, lit. h)
 § 9 Abs. 1, lit. h)
 § 9 Abs. 1, lit. i)
 § 9 Abs. 1, lit. j)
+§ 9 Abs. 1, lit. j)
+§ 9 Abs. 1bis
+§ 10 Abs. 1, lit. a)
+§ 10 Abs. 1, lit. b)
 § 12 Abs. 2
 § 15 Abs. 1, lit. g)
 § 15 Abs. 2
@@ -538,8 +673,6 @@ Element
 § 30 Abs. 2
 § 30 Abs. 3
 § 30a
-
-12
 
 Beschluss
 27.09.2017
@@ -550,11 +683,22 @@ Beschluss
 26.02.2020
 27.09.2017
 27.09.2017
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
 27.09.2017
 27.09.2017
 26.02.2020
 26.02.2020
 26.02.2020
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
 27.09.2017
 27.09.2017
 27.09.2017
@@ -572,11 +716,22 @@ Inkrafttreten
 01.07.2020
 01.01.2018
 01.01.2018
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 01.01.2018
 01.01.2018
 01.07.2020
 01.07.2020
 01.07.2020
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 01.01.2018
 01.01.2018
 01.01.2018
@@ -594,11 +749,22 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
 geändert
 eingefügt
 geändert
@@ -608,23 +774,36 @@ aufgehoben
 eingefügt
 
 AGS Fundstelle
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2020/5-07
-AGS 2020/5-07
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2020/5-07
-AGS 2020/5-07
-AGS 2020/5-07
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2020/5-07
-AGS 2017/9-14
-AGS 2017/9-14
-AGS 2017/9-14
+2017/9-14
+2017/9-14
+2017/9-14
+2017/9-14
+2020/5-07
+2020/5-07
+2017/9-14
+2017/9-14
+2022/12-02
+2022/12-02
+2022/12-02
+2022/12-02
+2022/12-02
+2022/12-02
+2022/12-02
+2017/9-14
+2017/9-14
+2020/5-07
+2020/5-07
+2020/5-07
+2022/12-02
+2022/12-02
+2022/12-02
+2022/12-02
+2017/9-14
+2017/9-14
+2017/9-14
+2020/5-07
+2017/9-14
+2017/9-14
+2017/9-14
+
+11
