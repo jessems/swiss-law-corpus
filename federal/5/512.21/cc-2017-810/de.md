@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/810"
 title: "Verordnung vom 22. November 2017 über die Militärdienstpflicht (VMDP)"
 short: "VMDP"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-810-20220101-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2017-810-20220701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Militärdienstpflicht
 
 (VMDP)
 
-vom 22. November 2017 (Stand am 1. Januar 2022)
+vom 22. November 2017 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -680,6 +680,11 @@ Stabsadjutanten, Hauptadjutanten, Chefadjutanten, Hauptleute und Stabsoffiziere,
 
 - a. Es ist keine Weiterausbildung zu einem höheren Grad vorgesehen: ab ihrer letzten Beförderung höchstens 240 Tage; nach 120 Tagen Ausbildungsdienst kann von einem Aufgebot abgesehen werden.
 - b. Es ist eine Weiterausbildung für die Übernahme einer neuen Funktion in demselben Grad vorgesehen: ab Übernahme der neuen Funktion höchstens 240 Tage; nach 120 Tagen Ausbildungsdienst kann von einem Aufgebot abgesehen werden.
+- c.[^44]
+  Militärpiloten und Militärpilotinnen, Bordoperateure und Bordoperateurinnen sowie Drohnenoperateure und Drohnenoperateurinnen:
+  - 1. im Grad eines Hauptmanns: 1311 Tage;
+  - 2. im Grad eines Majors: 1368 Tage;
+  - 3. im Grad eines Oberstleutnants: 1380 Tage.
 
 <sup>4</sup> Fachoffiziere und Fachoffizierinnen leisten, ungeachtet der bisher geleisteten Dienstage, ab Ernennung höchstens 240 Tage Ausbildungsdienst.
 
@@ -722,7 +727,7 @@ Beim persönlichen Urlaub werden nur der Abreise- und der Rückreisetag angerech
 
 <sup>1</sup>
 
-Berufsmilitärs, deren Arbeitsverhältnis vor Erreichen der Altersgrenzen für die Militärdienstpflicht endet, wird pro Kalenderjahr, in dem sie keinen Ausbildungsdienst der Formation geleistet haben, durch das Kdo Ausb folgende Anzahl Diensttage an die Ausbildungsdienstpflicht angerechnet:[^44]
+Berufsmilitärs, deren Arbeitsverhältnis vor Erreichen der Altersgrenzen für die Militärdienstpflicht endet, wird pro Kalenderjahr, in dem sie keinen Ausbildungsdienst der Formation geleistet haben, durch das Kdo Ausb folgende Anzahl Diensttage an die Ausbildungsdienstpflicht angerechnet:[^45]
 
 - a. Angehörigen der Mannschaft und Unteroffizieren: ein Wiederholungskurs von 19 Tagen;
 - b. höheren Unteroffizieren und Offizieren: ein Kadervorkurs und ein Wiederholungskurs von zusammen 26 Tagen.
@@ -770,9 +775,9 @@ Berufsmilitärs, deren Arbeitsverhältnis vor Erreichen der Altersgrenzen für d
 
 <sup>1</sup>
 
-Auf Gesuch von Angehörigen der Armee an das Kdo Ausb können diese zur Leistung von freiwilligen Kaderausbildungsdiensten zum Erreichen eines Unteroffiziersgrades, höheren Unteroffiziersgrades, Subalternoffiziersgrades oder Hauptmanngrades aufgeboten werden, wenn:[^45]
+Auf Gesuch von Angehörigen der Armee an das Kdo Ausb können diese zur Leistung von freiwilligen Kaderausbildungsdiensten zum Erreichen eines Unteroffiziersgrades, höheren Unteroffiziersgrades, Subalternoffiziersgrades oder Hauptmanngrades aufgeboten werden, wenn:[^46]
 
-- a. und b.[^46] …
+- a. und b.[^47] …
 - c. sie aufgrund der bereits geleisteten Tage Ausbildungsdienst in der neu zu erwerbenden Funktion keine vier Wiederholungskurse mehr leisten könnten; und
 - d. ihr Arbeitgeber oder das zuständige Regionale Arbeitsvermittlungszentrum schriftlich dazu eingewilligt hat.
 
@@ -789,7 +794,7 @@ Auf Gesuch von Angehörigen der Armee an das Kdo Ausb können diese zur Leistung
 Ein Bedürfnis der Armee zur freiwilligen Leistung von Kursen besteht insbesondere:
 
 - a. wenn eine ordentliche Durchführung des Wiederholungskurses wegen Bestandeslücken wesentlich erschwert würde und die Lücken nicht mit ordentlichen Massnahmen gefüllt werden könnten;
-- b. für die Teilnahme an Wettkämpfen und Kursen nach der Verordnung vom 29. Oktober 2003[^47] über den Militärsport;
+- b. für die Teilnahme an Wettkämpfen und Kursen nach der Verordnung vom 29. Oktober 2003[^48] über den Militärsport;
 - c. für die Teilnahme an Kursen des Kompetenzzentrums für Militär- und Katastrophenmedizin.
 
 <sup>3</sup>
@@ -803,7 +808,7 @@ Das Gesuch wird bewilligt, wenn:
 
 ## 4. Abschnitt: Grundausbildung
 
-###### Art. 56[^48] Zeitpunkt und Dauer der Rekrutenschule (Art. 41 Abs. 3, 49 MG)
+###### Art. 56[^49] Zeitpunkt und Dauer der Rekrutenschule (Art. 41 Abs. 3, 49 MG)
 
 <sup>1</sup> Die Rekrutenschule ist frühestens drei Monate und spätestens zwölf Monate nach der Rekrutierung anzutreten. Das Kdo Ausb kann diese Frist bei einem Bedarf der Armee ausnahmsweise verlängern.
 
@@ -840,9 +845,9 @@ Bei Vorliegen besonderer Ausbildungsbedürfnisse bestehen folgende Möglichkeite
 
 - a. Der Wiederholungskurs kann in mehrere Teile aufgeteilt werden.
 - b. Angehörige der Armee können tageweise zum Wiederholungskurs aufgeboten werden.
-- c.[^49] Angehörige der Armee können die Wiederholungskurse unter militärischem Kommando ganz oder teilweise in zivilen Einrichtungen absolvieren;
+- c.[^50] Angehörige der Armee können die Wiederholungskurse unter militärischem Kommando ganz oder teilweise in zivilen Einrichtungen absolvieren;
 
-<sup>3</sup> Angehörige der Armee, die in einem Kalenderjahr eine Ausbildung zu einem höheren Grad oder eine Weiterausbildung für die Übernahme einer neuen Funktion in demselben Grad von insgesamt mindestens 4 Wochen absolvieren, dürfen im gleichen Jahr nur mit ihrem Einverständnis zu Kadervorkursen und Wiederholungskursen aufgeboten werden.[^50]
+<sup>3</sup> Angehörige der Armee, die in einem Kalenderjahr eine Ausbildung zu einem höheren Grad oder eine Weiterausbildung für die Übernahme einer neuen Funktion in demselben Grad von insgesamt mindestens 4 Wochen absolvieren, dürfen im gleichen Jahr nur mit ihrem Einverständnis zu Kadervorkursen und Wiederholungskursen aufgeboten werden.[^51]
 
 ###### Art. 59 Vorbereitungs- und Entlassungsarbeiten (Art. 53 Abs. 2 MG)
 
@@ -867,15 +872,15 @@ Unteroffiziere, höhere Unteroffiziere und Offiziere können pro Jahr für höch
 
 Angehörige der Armee können im nachstehenden Umfang ausserhalb der Formationen für die folgenden Dienste aufgeboten werden:
 
-- a.[^51] Vorauswahlkurs für das Armeeaufklärungsdetachement: 6 Tage;
-- a<sup>bis</sup>.[^52] Auswahlkurs für das Armeeaufklärungsdetachement: 19 Tage;
+- a.[^52] Vorauswahlkurs für das Armeeaufklärungsdetachement: 6 Tage;
+- a<sup>bis</sup>.[^53] Auswahlkurs für das Armeeaufklärungsdetachement: 19 Tage;
 - b. persönliche Befragung bei Personensicherheitsprüfungen: 1 Tag;
 - c. praktischer Teil des Drohnenumschulungskurses: 26 Tage;
 - d. Eignungsabklärung zum Einsatz im Friedensförderungsdienst: 2 Tage;
 - e. Einführungs-, Fachdienst- und Grundkurs: höchstens 19 Tage;
 - f. einsatzbezogene Ausbildung für den Friedensförderungsdienst: nach Bedarf;
 - g. medizinische Untersuchung zur Neubeurteilung der Tauglichkeit: 1 Tag;
-- h. Untersuchung nach Artikel 7 Absatz 2 der Militärflugdienstverordnung vom 19. November 2003[^53] zur Beurteilung der körperlichen Tauglichkeit durch das Fliegerärztliche Institut: 1 Tag.
+- h. Untersuchung nach Artikel 7 Absatz 2 der Militärflugdienstverordnung vom 19. November 2003[^54] zur Beurteilung der körperlichen Tauglichkeit durch das Fliegerärztliche Institut: 1 Tag.
 
 ###### Art. 61 Besondere Ausbildungsdienste für Kader (Art. 55 Abs. 3 Bst. b MG)
 
@@ -895,7 +900,7 @@ Unteroffiziere, höhere Unteroffiziere und Offiziere können wie folgt zu besond
   - 2. Grundkurse des Kompetenzzentrums für Militär- und Katastrophen-medizin von höchstens 20 Tagen;
 - c. einmalig für den theoretischen Teil des Drohnenumschulungskurses von höchstens 14 Tagen.
 
-<sup>2</sup> Neu ernannte Fachoffiziere und Fachoffizierinnen können in einem Einführungskurs oder einem praktischen Dienst von höchstens 19 Tagen Ausbildungsdienst in die Funktion eingeführt werden.[^54]
+<sup>2</sup> Neu ernannte Fachoffiziere und Fachoffizierinnen können in einem Einführungskurs oder einem praktischen Dienst von höchstens 19 Tagen Ausbildungsdienst in die Funktion eingeführt werden.[^55]
 
 <sup>3</sup> Angehende Berufsunteroffiziere und -unteroffizierinnen sowie Berufsoffiziere und -offizierinnen können zu Selektionen von zusammen höchstens 4 Tagen Ausbildungsdienst aufgeboten werden.
 
@@ -908,7 +913,7 @@ Innerhalb von zwei aufeinanderfolgenden Jahren leisten die folgenden Angehörige
 - a. Angehörige der Mannschaft: 63 Tage;
 - b. Unteroffiziere, höhere Unteroffiziere und Subalternoffiziere: 69 Tage;
 - c. höhere Unteroffiziere und Subalternoffiziere der Stäbe, Hauptleute und Stabsoffiziere: 75 Tage;
-- d. militärisches Personal ab Überschreitung der Altersgrenzen nach Artikel 13 MG für den jeweiligen Grad in der Miliz: 75 Tage.[^55]
+- d. militärisches Personal ab Überschreitung der Altersgrenzen nach Artikel 13 MG für den jeweiligen Grad in der Miliz: 75 Tage.[^56]
 
 <sup>2</sup> Freiwillige Ausbildungsdienste sowie die einsatzbezogene Ausbildung für den Friedensförderungsdienst werden bei den innerhalb von zwei Jahren höchstens zu leistenden Tagen Ausbildungsdienst nicht mitgerechnet.
 
@@ -925,7 +930,7 @@ Innerhalb von zwei aufeinanderfolgenden Jahren leisten die folgenden Angehörige
 Durchdienende werden nicht mehr zu Ausbildungsdiensten aufgeboten und ihre Ausbildungsdienstpflicht gilt im Sinne von Artikel 54*a* MG als erfüllt, wenn sie von den insgesamt zu leistenden anrechenbaren Tagen Ausbildungsdienst nach Artikel 47 Absatz 1 höchstens noch folgenden Anteil leisten müssten:
 
 - a. Angehörige der Mannschaft: höchstens noch 5 Prozent;
-- b. Kader: höchstens noch 10 Prozent.[^56]
+- b. Kader: höchstens noch 10 Prozent.[^57]
 
 <sup>3</sup>
 
@@ -942,7 +947,7 @@ Durchdienende, die für eine Weiterausbildung vorgeschlagen werden, leisten die 
 
 <sup>2</sup> Die Kaderausbildungsdienste sind grundsätzlich in der vollen Dauer gemäss dem öffentlichen militärischen Aufgebot zu leisten. Sie können auf Gesuch der Angehörigen der Armee ausnahmsweise in Teilen geleistet werden, wenn das private Interesse oder das Interesse des Arbeitgebers an der Teilung des Ausbildungsdienstes das öffentliche Interesse an der Leistung des Ausbildungsdienstes ohne Teilung überwiegt. Das Kdo Ausb entscheidet über die Gesuche.
 
-<sup>3</sup> Für Angehörige der Armee, die bei der Entlassung aus dem Kaderausbildungsdienst mindestens 75 Prozent der vollen Dauer geleistet haben und in der genehmigten Qualifikation mindestens als genügend qualifiziert werden, gilt der Kaderausbildungsdienst als bestanden.[^57]
+<sup>3</sup> Für Angehörige der Armee, die bei der Entlassung aus dem Kaderausbildungsdienst mindestens 75 Prozent der vollen Dauer geleistet haben und in der genehmigten Qualifikation mindestens als genügend qualifiziert werden, gilt der Kaderausbildungsdienst als bestanden.[^58]
 
 <sup>4</sup> Angehörige der Armee, die einen Kaderausbildungsdienst nicht bestanden haben, werden auf den nächstmöglichen Zeitpunkt für den Rest der Dauer nach Absatz 2 aufgeboten.
 
@@ -950,12 +955,12 @@ Durchdienende, die für eine Weiterausbildung vorgeschlagen werden, leisten die 
 
 <sup>1</sup>
 
-Anwärter und Anwärterinnen auf eine Unteroffiziers-, höhere Unteroffiziers- oder Offiziersfunktion müssen die nach Anhang 2 zu leistenden Kaderausbildungsdienste nicht bestehen, wenn sie:[^58]
+Anwärter und Anwärterinnen auf eine Unteroffiziers-, höhere Unteroffiziers- oder Offiziersfunktion müssen die nach Anhang 2 zu leistenden Kaderausbildungsdienste nicht bestehen, wenn sie:[^59]
 
 - a. Ausbildungsblöcke in Grund- oder Kaderausbildungsdiensten unterrichtet oder diese während ihrer beruflichen Tätigkeit absolviert haben;
 - b. einen anderen Ausbildungsdienst oder eine andere Ausbildung mit gleichen oder vergleichbaren Ausbildungsinhalten bestanden haben.
 
-<sup>2</sup> Sie haben die nach Anhang 2 zu leistenden Kaderausbildungsdienste für den höheren Grad oder für die neue Funktion innert fünf Jahren seit der Genehmigung des Vorschlages zu bestehen. Militärärzte, Militärärztinnen, Apotheker, Apothekerinnen, Zahnärzte, Zahnärztinnen, Veterinärärzte und Veterinärärztinnen müssen diese Kaderausbildungsdienste bis spätestens drei Jahre nach Erreichen des eidgenössischen Berufsdiploms bestanden haben.[^59]
+<sup>2</sup> Sie haben die nach Anhang 2 zu leistenden Kaderausbildungsdienste für den höheren Grad oder für die neue Funktion innert fünf Jahren seit der Genehmigung des Vorschlages zu bestehen. Militärärzte, Militärärztinnen, Apotheker, Apothekerinnen, Zahnärzte, Zahnärztinnen, Veterinärärzte und Veterinärärztinnen müssen diese Kaderausbildungsdienste bis spätestens drei Jahre nach Erreichen des eidgenössischen Berufsdiploms bestanden haben.[^60]
 
 <sup>3</sup> Sofern nicht ein neuer Vorschlag für die Weiterausbildung erteilt wird, leisten sie die ihrem Grad entsprechenden Ausbildungsdienste.
 
@@ -1025,22 +1030,22 @@ Für die Aufgabe nach Artikel 61 Absatz 3 MG dürfen zur Verfügung gestellt wer
 - a. Durchdienende im Ausbildungsdienst der Formationen;
 - b. militärisches Personal.
 
-## 10. Abschnitt: Vorzeitige Entlassung aus der Rekrutierung <br>oder den Ausbildungsdiensten[^60]
+## 10. Abschnitt: Vorzeitige Entlassung aus der Rekrutierung <br>oder den Ausbildungsdiensten[^61]
 
 ###### Art. 70
 
 <sup>1</sup>
 
-Die kommandierende Person entlässt Angehörige der Armee vorzeitig aus den Ausbildungsdiensten, wenn die Entlassung aus zwingenden persönlichen oder dienstlichen Gründen geboten erscheint, insbesondere wenn:[^61]
+Die kommandierende Person entlässt Angehörige der Armee vorzeitig aus den Ausbildungsdiensten, wenn die Entlassung aus zwingenden persönlichen oder dienstlichen Gründen geboten erscheint, insbesondere wenn:[^62]
 
 - a. die betreffenden Angehörigen der Armee aufgrund eines dringenden Tatverdachts einer strafbaren Handlung, die der militärischen oder der zivilen Gerichtsbarkeit untersteht, für den Ausbildungsdienst nicht mehr tragbar sind;
-- b.[^62] ein Verfahren auf Ausschluss aus der Armee, Degradation oder Funktionsänderung eingeleitet wird;
+- b.[^63] ein Verfahren auf Ausschluss aus der Armee, Degradation oder Funktionsänderung eingeleitet wird;
 - c. ein Aufgebotsstopp verhängt wird;
 - d. nach Artikel 39 eine Funktionsänderung vorgenommen werden muss;
 - e. ein gutheissender Zulassungsentscheid zum Zivildienst vorliegt;
 - f. sich herausstellt, dass die an der Kaderausbildung teilnehmende Person für den höheren Grad oder die neue Funktion ungeeignet ist und der entsprechende Vorschlag gestrichen wird.
 
-<sup>2</sup> Die Kommandanten und die Kommandantinnen der Rekrutierungszentren entlassen Stellungspflichtige vorzeitig aus der Rekrutierung, wenn ein Verfahren auf Nichtrekrutierung eröffnet wird.[^63]
+<sup>2</sup> Die Kommandanten und die Kommandantinnen der Rekrutierungszentren entlassen Stellungspflichtige vorzeitig aus der Rekrutierung, wenn ein Verfahren auf Nichtrekrutierung eröffnet wird.[^64]
 
 # 4. Kapitel: Grad und Funktion
 
@@ -1075,7 +1080,7 @@ Für eine Einteilung in eine bestimmte Funktion oder eine Beförderung in einen 
   Die betreffenden Angehörigen der Armee erfüllen die folgenden Voraussetzungen:
   - 1. Sie haben die für den höheren Grad erforderlichen Ausbildungsdienste nach Anhang 2 oder 4 oder die Ausbildungsdienste zur Übernahme einer neuen Funktion in demselben Grad bestanden.
   - 2. Sie verfügen über die zur Ausübung der neuen Funktion erforderlichen mündlichen und schriftlichen Kenntnisse einer zweiten Amtssprache oder können sich als Vorgesetzter oder Vorgesetzte in den Amtssprachen der Unterstellten verständigen.
-- c. Es liegt eine nach der PSPV[^64] notwendige rechtskräftige Verfügung vor und die Zustimmung der entscheidenden Instanz ist erteilt.
+- c. Es liegt eine nach der PSPV[^65] notwendige rechtskräftige Verfügung vor und die Zustimmung der entscheidenden Instanz ist erteilt.
 
 <sup>3</sup> Bei der Einteilung in eine bestimmte Funktion oder der Beförderung in einen höheren Grad sind die im Zivilleben und in der Armee erworbenen Kenntnisse der Angehörigen der Armee soweit als möglich zu berücksichtigen.
 
@@ -1135,7 +1140,7 @@ Die Gruppe Verteidigung verleiht für die Dauer des Einsatzes den zwingend erfor
 
 <sup>3</sup> Aufgrund der Stellvertretung besteht kein Anspruch auf endgültige Übertragung der Funktion oder auf einen Vorschlag zur Weiterausbildung oder zur Beförderung zu einer solchen Funktion.
 
-###### Art. 78[^65] Übertragung einer Kaderfunktion ad interim (Art. 103 Abs. 1 MG)
+###### Art. 78[^66] Übertragung einer Kaderfunktion ad interim (Art. 103 Abs. 1 MG)
 
 <sup>1</sup> Erfüllt ein Angehöriger oder eine Angehörige der Armee nicht alle Bedingungen für die Übernahme einer Kaderfunktion, so kann das Kdo Ausb nach Rücksprache mit der für die Beförderung zuständigen Stelle nach Anhang 3 die Kaderfunktion *ad interim* übertragen.
 
@@ -1166,7 +1171,7 @@ Zum Fachoffizier oder zur Fachoffizierin ernannt werden können Soldaten, Gefrei
 
 - a. sie aufgrund ihrer beruflichen Tätigkeit oder ihrer Praxiserfahrung, ihrer zivil abgeschlossenen Ausbildung oder ihrer zivilen Qualifikation über das nötige Spezialwissen und die erforderlichen Fachkenntnisse für die Ausübung der vorgesehenen Offiziersfunktion verfügen;
 - b. sie für die vorgesehene Funktion medizinisch tauglich sind;
-- c. eine nach der PSPV[^66] notwendige Verfügung rechtskräftig vorliegt und die Zustimmung der entscheidenden Instanz erteilt ist; und
+- c. eine nach der PSPV[^67] notwendige Verfügung rechtskräftig vorliegt und die Zustimmung der entscheidenden Instanz erteilt ist; und
 - d. sie sich bereit erklären, die damit verbundenen Dienste zu leisten.
 
 <sup>3</sup> Angehende Fachoffiziere oder Fachoffizierinnen der Armeeseelsorge, des Psychologisch-Pädagogischen Dienstes der Armee und des Sozialdienstes der Armee haben vor der Ernennung einen Technischen Lehrgang von 19 Tagen Ausbildungsdienst zu bestehen.
@@ -1217,7 +1222,7 @@ Die Angehörigen der Armee werden zu Ausbildungsdiensten aufgeboten:
 
 ###### Art. 84 Öffentliches militärisches Aufgebot (Art. 132 Bst. e, 144 Abs. 1 MG)
 
-<sup>1</sup> Die Gruppe Verteidigung erlässt das öffentliche militärische Aufgebot bis spätestens Ende September jeden Jahres durch Publikation im Internet[^67]. Es muss zudem in allen politischen Gemeinden angeschlagen werden.
+<sup>1</sup> Die Gruppe Verteidigung erlässt das öffentliche militärische Aufgebot bis spätestens Ende September jeden Jahres durch Publikation im Internet[^68]. Es muss zudem in allen politischen Gemeinden angeschlagen werden.
 
 <sup>2</sup> Das öffentliche militärische Aufgebot enthält die Ausbildungsdienste des Folgejahres. Ausgenommen sind Ausbildungsdienste, die aus Gründen der Geheimhaltung nicht publiziert werden dürfen.
 
@@ -1231,7 +1236,7 @@ Angehörigen der Armee, deren Ausbildungsdienst nicht im öffentlichen militäri
 
 ###### Art. 86 Dienstanzeige (Art. 144 Abs. 1 MG)
 
-<sup>1</sup> Allen Angehörigen der Armee wird spätestens 21 Wochen vor einem mehr als zwei Tage dauernden Ausbildungsdienst eine Dienstanzeige postalisch oder elektronisch zugestellt.[^68]
+<sup>1</sup> Allen Angehörigen der Armee wird spätestens 21 Wochen vor einem mehr als zwei Tage dauernden Ausbildungsdienst eine Dienstanzeige postalisch oder elektronisch zugestellt.[^69]
 
 <sup>2</sup> Erfolgt nach der Zustellung der Dienstanzeige eine Anpassung des öffentlichen oder des persönlichen Aufgebots, so gilt die Information über die Anpassung als Dienstanzeige.
 
@@ -1336,8 +1341,8 @@ Für Angehörige der Armee, deren Militärdienstpflicht verlängert wurde, gelte
 
 Davon ausgenommen sind:
 
-- a. Angehörige der Armee, die gestützt auf das MG oder das Militärstrafgesetz vom 13. Juni 1927[^69] von der Militärdienstleistung oder der Armee ausgeschlossen wurden;
-- b. Berufsmilitärs, deren Arbeitsverhältnis beim VBS gestützt auf Artikel 10 Absatz 3 oder 4 des Bundespersonalgesetzes vom 24. März 2000[^70] aus eigenem Verschulden beendigt wurde.
+- a. Angehörige der Armee, die gestützt auf das MG oder das Militärstrafgesetz vom 13. Juni 1927[^70] von der Militärdienstleistung oder der Armee ausgeschlossen wurden;
+- b. Berufsmilitärs, deren Arbeitsverhältnis beim VBS gestützt auf Artikel 10 Absatz 3 oder 4 des Bundespersonalgesetzes vom 24. März 2000[^71] aus eigenem Verschulden beendigt wurde.
 
 # 7. Kapitel: Zuständigkeiten von Bund und Kantonen
 
@@ -1440,7 +1445,7 @@ Die Kreiskommandanten und Kreiskommandantinnen sind zuständig für:
   - 5. Muttersprache,
   - 6. Beruf,
   - 7. Wohnadresse,
-  - 8. AHV-Nummer[^71];
+  - 8. AHV-Nummer[^72];
 - b. die Führung der Kontrolldaten nach Buchstabe a der stellungspflichtigen Personen;
 - c. die Führung der Kontrolldaten nach Buchstabe a der militärdienstpflichtigen Personen, soweit nach Bundesrecht keine andere Stelle dafür zuständig ist;
 - d. die Ausstellung und die Abgabe des Dienstbüchleins an die militärdienstpflichtigen Personen vor der Rekrutierung;
@@ -1524,24 +1529,27 @@ Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 7 geregelt.
 
 <sup>2</sup> Nach dem 1. Januar 2018 können auf Gesuch des oder der Angehörigen der Armee und des zuständigen Kommandos Subalternoffiziere und Hauptleute sowie Fachoffiziere und Fachoffizierinnen, die in eine für Subalternoffiziere oder Hauptleute vorgesehene Offiziersfunktion eingeteilt sind, bis längstens am 31. Dezember 2022 zur Verlängerung der Militärdienstpflicht zugelassen werden, wenn die Voraussetzungen für die Verlängerung der Militärdienstpflicht nach Artikel 21 Absatz 1 vorliegen.
 
-###### Art. 109 Ausbildungsdienstpflicht bei Beförderung oder Funktionsübernahme vor dem 1. Januar 2018 (Art. 42 MG)[^72]
+###### Art. 109 Ausbildungsdienstpflicht bei Beförderung oder Funktionsübernahme vor dem 1. Januar 2018 (Art. 42 MG)[^73]
 
 <sup>1</sup>
 
-Die Zahl der insgesamt zu leistenden anrechenbaren Tage Ausbildungsdienst für die folgenden Angehörigen der Armee, die vor dem 1. Januar 2018 zu ihrem aktuellen Grad befördert wurden, beträgt für:[^73]
+Die Zahl der insgesamt zu leistenden anrechenbaren Tage Ausbildungsdienst für die folgenden Angehörigen der Armee, die vor dem 1. Januar 2018 zu ihrem aktuellen Grad befördert wurden, beträgt für:[^74]
 
 - a. Obergefreite: 245 Tage;
-- a<sup>bis</sup>.[^74] Obergefreite als Grenadier, Grenadierin: 280 Tage;
+- a<sup>bis</sup>.[^75] Obergefreite als Grenadier, Grenadierin: 280 Tage;
 - b. Korporale: 260 Tage;
 - c. Wachtmeister: 400 Tage;
-- d.[^75] Wachtmeister als Grenadier, Grenadierin oder Fallschirmaufklärer, Fallschirmaufklärerin: 425 Tage;
+- d.[^76] Wachtmeister als Grenadier oder Grenadierin: 425 Tage;
+- d<sup>bis</sup>.[^77] Wachtmeister als Fallschirmaufklärer oder Fallschirmaufklärerin: 865 Tage;
 - e. Oberwachtmeister: 430 Tage;
+- e<sup>bis</sup>.[^78] Oberwachtmeister als Fallschirmaufklärer oder Fallschirmaufklärerin: 865 Tage;
 - f. Feldweibel: 450 Tage;
 - g. Hauptfeldweibel oder Fouriere: 500 Tage;
 - h. Adjutantunteroffiziere: 620 Tage;
 - i. Stabsadjutanten: 630 Tage;
 - j. Haupt- oder Chefadjutanten: 730 Tage;
-- k. Subalternoffiziere: 600 Tage.
+- k. Subalternoffiziere: 600 Tage;
+- k<sup>bis</sup>.[^79] Subalternoffizier als Fallschirmaufklärer oder Fallschirmaufklärerin: 1105 Tage.
 
 <sup>2</sup>
 
@@ -1549,11 +1557,19 @@ Die Zahl der insgesamt zu leistenden anrechenbaren Tage Ausbildungsdienst für d
 
 - a. Militärärzte, Militärärztinnen und Apotheker, Apothekerinnen: 456 Tage;
 - b. Zahnärzte und Zahnärztinnen: 538 Tage;
-- c. Veterinärärzte und Veterinärärztinnen: 536 Tage.[^76]
+- c. Veterinärärzte und Veterinärärztinnen: 536 Tage.[^80]
 
-<sup>3</sup> Hauptleute und Stabsoffiziere, die vor dem 1. Januar 2018 zu ihrem aktuellen Grad befördert oder in ihre aktuelle Funktion eingeteilt wurden und für die keine Weiterausbildung vorgesehen ist, leisten Ausbildungsdienste während vier bis acht Jahren.[^77]
+<sup>2bis</sup>
 
-###### Art. 109a[^78] Ausbildungsdienstpflicht für aus Bestandesgründen nicht in die aktive Armee eingeteilte Angehörige der Armee (Art. 60 MG)
+Die Zahl der insgesamt zu leistenden anrechenbaren Tage Ausbildungsdienst für die folgenden Angehörigen des militärischen Flugdienstes, die vor dem 1. Januar 2018 zu ihrem aktuellen Grad befördert wurden, beträgt für:
+
+- a. Hauptleute als Militärpilot, Militärpilotin, Bordoperateur, Bordoperateurin, Drohnenoperateur oder Drohnenoperateurin: 1311 Tage;
+- b. Major als Militärpilot, Militärpilotin, Bordoperateur, Bordoperateurin, Drohnenoperateur oder Drohnenoperateurin: 1368 Tage;
+- c. Oberstleutnant als Militärpilot, Militärpilotin, Bordoperateur, Bordoperateurin, Drohnenoperateur oder Drohnenoperateurin: 1380 Tage.[^81]
+
+<sup>3</sup> Hauptleute und Stabsoffiziere, die vor dem 1. Januar 2018 zu ihrem aktuellen Grad befördert oder in ihre aktuelle Funktion eingeteilt wurden und für die keine Weiterausbildung vorgesehen ist, leisten Ausbildungsdienste während vier bis acht Jahren.[^82]
+
+###### Art. 109a[^83] Ausbildungsdienstpflicht für aus Bestandesgründen nicht in die aktive Armee eingeteilte Angehörige der Armee (Art. 60 MG)
 
 Angehörigen der Armee, die vor dem 31. Dezember 2017 ihre Ausbildungsdienstpflicht noch nicht erfüllt hatten und aus Bestandesgründen nicht in der aktiven Armee eingeteilt waren, werden pro Kalenderjahr dieser Nichteinteilung 19 Tage an die Ausbildungsdienstpflicht angerechnet, abzüglich im entsprechenden Jahr effektiv geleisteter oder aus persönlichen Gründen verschobener Tage Ausbildungsdienst.
 
@@ -1577,7 +1593,7 @@ Für durchdienende Unteroffiziere, höhere Unteroffiziere und Subalternoffiziere
 - b. für Feldweibel, Hauptfeldweibel und Fourier: 500 Tage;
 - c. für Subalternoffiziere: 600 Tage.
 
-<sup>3</sup> Durchdienende nach den Absätzen 1 und 2 werden nicht mehr zu Ausbildungsdiensten aufgeboten und ihre Ausbildungsdienstpflicht gilt im Sinne von Artikel 54*a* MG als erfüllt, wenn sie von den insgesamt zu leistenden anrechenbaren Tagen Ausbildungsdienst höchstens noch den Anteil nach Artikel 63 Absatz 2<sup>bis</sup> leisten müssten.[^79]
+<sup>3</sup> Durchdienende nach den Absätzen 1 und 2 werden nicht mehr zu Ausbildungsdiensten aufgeboten und ihre Ausbildungsdienstpflicht gilt im Sinne von Artikel 54*a* MG als erfüllt, wenn sie von den insgesamt zu leistenden anrechenbaren Tagen Ausbildungsdienst höchstens noch den Anteil nach Artikel 63 Absatz 2<sup>bis</sup> leisten müssten.[^84]
 
 ###### Art. 112 Unteroffiziersschule in der ersten Januarwoche 2018
 
@@ -1969,18 +1985,18 @@ I
 
 Die nachstehenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 10. April 2002[^80] über die Rekrutierung;
-- 2. Verordnung des VBS vom 16. April 2002[^81] über die Rekrutierung;
-- 3. Verordnung vom 24. September 2004[^82] über die Militärdienstpflicht der Auslandschweizer und Auslandschweizerinnen sowie der Doppelbürger und Doppelbürgerinnen;
-- 4. Verordnung vom 10. Dezember 2004[^83] über das militärische Kontrollwesen;
-- 5. Verordnung vom 19. November 2003[^84] über die Militärdienstpflicht;
-- 6. Verordnung des VBS vom 5. September 2013[^85] über die freiwilligen Dienstleistungen.
+- 1. Verordnung vom 10. April 2002[^85] über die Rekrutierung;
+- 2. Verordnung des VBS vom 16. April 2002[^86] über die Rekrutierung;
+- 3. Verordnung vom 24. September 2004[^87] über die Militärdienstpflicht der Auslandschweizer und Auslandschweizerinnen sowie der Doppelbürger und Doppelbürgerinnen;
+- 4. Verordnung vom 10. Dezember 2004[^88] über das militärische Kontrollwesen;
+- 5. Verordnung vom 19. November 2003[^89] über die Militärdienstpflicht;
+- 6. Verordnung des VBS vom 5. September 2013[^90] über die freiwilligen Dienstleistungen.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^86]
+…[^91]
 
 [^1]: SR 510.10
 [^2]: [AS 2003 4187, 4327; 2005 2881 Ziff. II Abs. 1 Bst. c; 2006 2197 Anhang Ziff. 47; 2009 6617 Anhang Ziff. 3; 2010 6015 Anhang Ziff. 4; 2011 5891; 2014 3545 Art. 23; 2015 187; 2016 4277 Anhang Ziff. 7; 2018 5343 Anhang Ziff. 7. AS 2020 4995 Anhang Ziff. I]. Siehe heute: das BG vom 20. Dez. 2019 (SR 520.1).
@@ -2013,7 +2029,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^29]: SR 742.101
 [^30]: SR 748.132.1
 [^31]: SR 510.107.0
-[^32]: [AS 2003 5137, 2005 1413, 2006 4791, 2009 6503, 2010 5971 Ziff. I 12, 2014 4493, 2017 7405 Anhang 7 Ziff. II 5. AS 2018 4639]. Siehe heute: die V vom 21. Nov. 2018 (SR 514.10).
+[^32]: [AS 2003 5137; 2005 1413; 2006 4791; 2009 6503; 2010 5971 Ziff. I 12; 2014 4493; 2017 7405 Anhang 7 Ziff. II 5. AS 2018 4639]. Siehe heute: die V vom 21. Nov. 2018 (SR 514.10).
 [^33]: SR 220
 [^34]: SR 321.0
 [^35]: SR 512.31
@@ -2025,46 +2041,51 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^41]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
 [^42]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
 [^43]: Aufgehoben durch Ziff. I der V vom 16. Okt. 2019, mit Wirkung seit 1. Dez. 2019 (AS 2019 3233).
-[^44]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^44]: Eingefügt durch Anhang 2 Ziff. 2 der Militärflugdienstverordnung vom 18. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 213).
 [^45]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^46]: Aufgehoben durch Ziff. I der V vom 16. Okt. 2019, mit Wirkung seit 1. Dez. 2019 (AS 2019 3233).
-[^47]: SR 512.38
-[^48]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4925).
-[^49]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^46]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^47]: Aufgehoben durch Ziff. I der V vom 16. Okt. 2019, mit Wirkung seit 1. Dez. 2019 (AS 2019 3233).
+[^48]: SR 512.38
+[^49]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4925).
 [^50]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^51]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^52]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^53]: SR 512.271
-[^54]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^51]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^52]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^53]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^54]: SR 512.271
 [^55]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^56]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^57]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^56]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^57]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
 [^58]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
 [^59]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
 [^60]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
 [^61]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
 [^62]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^63]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^64]: SR 120.4
-[^65]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^66]: SR 120.4
-[^67]: www.vtg.admin.ch > Mein Militärdienst > Aufgebotsdaten
-[^68]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^69]: SR 321.0
-[^70]: SR 172.220.1
-[^71]: Ausdruck gemäss Anhang Ziff. II 19 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
-[^72]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^63]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^64]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^65]: SR 120.4
+[^66]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^67]: SR 120.4
+[^68]: www.vtg.admin.ch > Mein Militärdienst > Aufgebotsdaten
+[^69]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^70]: SR 321.0
+[^71]: SR 172.220.1
+[^72]: Ausdruck gemäss Anhang Ziff. II 19 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
 [^73]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^74]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^75]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^76]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^77]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^78]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^79]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
-[^80]: [AS 2002 723, 2003 4599 Art. 9 Ziff. 1 5179 Art. 24, 2004 4357 Art. 7 4955 Anhang 3 5299 Art. 44, 2005 5099 Ziff. III 2, 2006 4705 Ziff. II 35, 2007 389 Ziff. II, 2009 6667 Anhang 36 Ziff. 3, 2010 5971 Ziff. I 6, 2011 5227 Ziff. I 4.5, 2017 487 Ziff. I 2]
-[^81]: [AS 2002 892, 2010 6099 Ziff. I 2]
-[^82]: [AS 2004 4357,2009 4291 Beilage Ziff. 3, 2010 5971 Ziff. I 8]
-[^83]: [AS 2004 5299, 2007 6751 Beilage 2 Ziff. 2, 2008 4943 Ziff. I 15, 2009 4291 Beilage Ziff. 4 6667 Anhang 36 Ziff. 5, 2010 5971 Ziff. I 9]
-[^84]: [AS 2003 4609, 2004 5319, 2005 5099, 2007 6751 , 2008 5747 Anhang Ziff. 9, 2009 5887, 2010 5971 Ziff. I 10, 2011 6183, 2012 3415 6493 Anhang 2 Ziff. 2, 2013 2735 2761 Ziff. II 3037, 2014 2849, 2017 487 Ziff. I 3]
-[^85]: [AS 2013 3023]
-[^86]: Die Änderungen können unter AS 2017 7405 konsultiert werden.
+[^74]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^75]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^76]: Fassung gemäss Anhang 2 Ziff. 2 der Militärflugdienstverordnung vom 18. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 213).
+[^77]: Eingefügt durch Anhang 2 Ziff. 2 der Militärflugdienstverordnung vom 18. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 213).
+[^78]: Eingefügt durch Anhang 2 Ziff. 2 der Militärflugdienstverordnung vom 18. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 213).
+[^79]: Eingefügt durch Anhang 2 Ziff. 2 der Militärflugdienstverordnung vom 18. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 213).
+[^80]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^81]: Eingefügt durch Anhang 2 Ziff. 2 der Militärflugdienstverordnung vom 18. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 213).
+[^82]: Fassung gemäss Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^83]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^84]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3233).
+[^85]: [AS 2002 723; 2003 4599 Art. 9 Ziff. 1, 5179 Art. 24; 2004 4357 Art. 7, 4955 Anhang 3, 5299 Art. 44; 2005 5099 Ziff. III 2; 2006 4705 Ziff. II 35; 2007 389 Ziff. II; 2009 6667 Anhang 36 Ziff. 3; 2010 5971 Ziff. I 6; 2011 5227 Ziff. I 4.5; 2017 487 Ziff. I 2]
+[^86]: [AS 2002 892; 2010 6099 Ziff. I 2]
+[^87]: [AS 2004 4357;2009 4291 Beilage Ziff. 3; 2010 5971 Ziff. I 8]
+[^88]: [AS 2004 5299; 2007 6751 Beilage 2 Ziff. 2; 2008 4943 Ziff. I 15; 2009 4291 Beilage Ziff. 4, 6667 Anhang 36 Ziff. 5; 2010 5971 Ziff. I 9]
+[^89]: [AS 2003 4609; 2004 5319; 2005 5099; 2007 6751; 2008 5747 Anhang Ziff. 9; 2009 5887; 2010 5971 Ziff. I 10; 2011 6183; 2012 3415, 6493 Anhang 2 Ziff. 2; 2013 2735, 2761 Ziff. II, 3037; 2014 2849; 2017 487 Ziff. I 3]
+[^90]: [AS 2013 3023]
+[^91]: Die Änderungen können unter AS 2017 7405 konsultiert werden.

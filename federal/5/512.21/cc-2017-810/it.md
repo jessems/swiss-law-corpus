@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/810"
 title: "Ordinanza del 22 novembre 2017 concernente l'obbligo di prestare servizio militare (OOPSM)"
 short: "OOPSM"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-810-20220101-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2017-810-20220701-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’obbligo di prestare servizio militare
 
 (OOPSM)
 
-del 22 novembre 2017 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 22 novembre 2017 (Stato 1° luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -678,7 +678,12 @@ Il numero complessivo di giorni di servizio d’istruzione computabili da presta
 Gli aiutanti di stato maggiore, gli aiutanti maggiori, gli aiutanti capi, i capitani e gli ufficiali superiori per i quali vale quanto segue, prestano servizio d’istruzione come indicato qui appresso:
 
 - a. non è previsto alcun avanzamento a un grado superiore: a partire dalla loro ultima promozione prestano 240 giorni al massimo; dopo 120 giorni di servizio d’istruzione è possibile prescindere da una chiamata in servizio;
-- b. è previsto un perfezionamento per l’assunzione di una nuova funzione con lo stesso grado: dall’assunzione della nuova funzione prestano 240 giorni al massimo; dopo 120 giorni di servizio d’istruzione è possibile prescindere da una chiamata in servizio.
+- b. è previsto un perfezionamento per l’assunzione di una nuova funzione con lo stesso grado: dall’assunzione della nuova funzione prestano 240 giorni al massimo; dopo 120 giorni di servizio d’istruzione è possibile prescindere da una chiamata in servizio;
+- c.[^44]
+  i piloti militari, gli operatori di bordo e gli operatori di ricognitori telecomandati:
+  - 1. nel grado di capitano: 1311 giorni,
+  - 2. nel grado di maggiore: 1368 giorni,
+  - 3. nel grado di tenente colonnello: 1380 giorni.
 
 <sup>4</sup> Gli ufficiali specialisti, a prescindere dai giorni di servizio prestati in precedenza, dalla nomina prestano 240 giorni di servizio d’istruzione al massimo.
 
@@ -721,7 +726,7 @@ In caso di congedo personale sono computati soltanto il giorno della partenza e 
 
 <sup>1</sup>
 
-Ai militari di professione il cui rapporto di lavoro termina prima del raggiungimento del limite d’età dell’obbligo di prestare servizio militare, per ogni anno civile in cui non hanno prestato alcun servizio d’istruzione della formazione è computato sul totale obbligatorio di giorni di servizio d’istruzione, dal Cdo Istr, il numero di giorni di servizio seguenti:[^44]
+Ai militari di professione il cui rapporto di lavoro termina prima del raggiungimento del limite d’età dell’obbligo di prestare servizio militare, per ogni anno civile in cui non hanno prestato alcun servizio d’istruzione della formazione è computato sul totale obbligatorio di giorni di servizio d’istruzione, dal Cdo Istr, il numero di giorni di servizio seguenti:[^45]
 
 - a. ai militari di truppa e ai sottufficiali: un corso di ripetizione di 19 giorni;
 - b. ai sottufficiali superiori e agli ufficiali: un corso preparatorio dei quadri e un corso di ripetizione di complessivi 26 giorni.
@@ -769,9 +774,9 @@ Ai militari di professione il cui rapporto di lavoro termina prima del raggiungi
 
 <sup>1</sup>
 
-Presentando domanda al Cdo Istr, i militari possono essere chiamati a prestare servizi d’istruzione volontari dei quadri per conseguire un grado di sottufficiale, di sottufficiale superiore, di ufficiale subalterno o il grado di capitano se:[^45]
+Presentando domanda al Cdo Istr, i militari possono essere chiamati a prestare servizi d’istruzione volontari dei quadri per conseguire un grado di sottufficiale, di sottufficiale superiore, di ufficiale subalterno o il grado di capitano se:[^46]
 
-- [tab] a. e b.[^46] ...
+- [tab] a. e b.[^47] ...
 - c. in base ai giorni di servizio d’istruzione già prestati non potrebbero più prestare quattro corsi di ripetizione nella nuova funzione da esercitare; e
 - d. il loro datore di lavoro o l’ufficio regionale di collocamento competente ha dato il suo consenso scritto.
 
@@ -788,7 +793,7 @@ Presentando domanda al Cdo Istr, i militari possono essere chiamati a prestare s
 Una necessità per l’esercito affinché siano prestati corsi a titolo volontario è data in particolare:
 
 - a. se uno svolgimento ordinato del corso di ripetizione sarebbe considerevolmente più difficoltoso a causa di carenze d’effettivo e le carenze non potrebbero essere compensate con misure ordinarie;
-- b. per la partecipazione a gare e corsi secondo l’ordinanza del 29 ottobre 2003[^47] sullo sport militare;
+- b. per la partecipazione a gare e corsi secondo l’ordinanza del 29 ottobre 2003[^48] sullo sport militare;
 - c. per la partecipazione a corsi del Centro di competenza per la medicina militare e la medicina in caso di catastrofe.
 
 <sup>3</sup>
@@ -802,7 +807,7 @@ La domanda è autorizzata se:
 
 ## Sezione 4: Istruzione di base
 
-###### Art. 56[^48] Momento e durata della scuola reclute (art. 41 cpv. 3 e 49 LM)
+###### Art. 56[^49] Momento e durata della scuola reclute (art. 41 cpv. 3 e 49 LM)
 
 <sup>1</sup> L’entrata alla scuola reclute avviene al più presto tre mesi prima e al più tardi 12 mesi dopo il reclutamento. Il Cdo Istr può, in via eccezionale, prolungare questo termine se sussiste una necessità da parte dell’esercito.
 
@@ -839,9 +844,9 @@ In caso di particolari esigenze concernenti l’istruzione vi sono le possibilit
 
 - a. il corso di ripetizione può essere frazionato in più parti;
 - b. i militari possono essere chiamati in servizio per il corso di ripetizione per singole giornate;
-- c.[^49] i militari possono assolvere completamente o parzialmente i corsi di ripetizione in installazioni civili subordinati a un comando militare.
+- c.[^50] i militari possono assolvere completamente o parzialmente i corsi di ripetizione in installazioni civili subordinati a un comando militare.
 
-<sup>3</sup> I militari che in un anno civile assolvono complessivamente per almeno 4 settimane un’istruzione a un grado superiore o un perfezionamento per l’assunzione di una nuova funzione con lo stesso grado possono essere chiamati a prestare nel medesimo anno corsi preparatori dei quadri e corsi di ripetizione unicamente con il loro consenso.[^50]
+<sup>3</sup> I militari che in un anno civile assolvono complessivamente per almeno 4 settimane un’istruzione a un grado superiore o un perfezionamento per l’assunzione di una nuova funzione con lo stesso grado possono essere chiamati a prestare nel medesimo anno corsi preparatori dei quadri e corsi di ripetizione unicamente con il loro consenso.[^51]
 
 ###### Art. 59 Lavori di preparazione e di licenziamento (art. 53 cpv. 2 LM)
 
@@ -866,15 +871,15 @@ I sottufficiali, i sottufficiali superiori e gli ufficiali possono essere chiama
 
 I militari possono essere chiamati a prestare i seguenti servizi al di fuori delle formazioni della durata indicata qui appresso:
 
-- a.[^51] corso di preselezione per il distaccamento d’esplorazione dell’esercito: 6 giorni;
-- a<sup>bis</sup>.[^52] corso di selezione per il distaccamento d’esplorazione dell’esercito: 19 giorni;
+- a.[^52] corso di preselezione per il distaccamento d’esplorazione dell’esercito: 6 giorni;
+- a<sup>bis</sup>.[^53] corso di selezione per il distaccamento d’esplorazione dell’esercito: 19 giorni;
 - b. audizione personale nell’ambito dei controlli di sicurezza relativi alle persone: un giorno;
 - c. parte pratica del corso di riconversione per droni: 26 giorni;
 - d. esame d’idoneità all’impiego nel servizio di promovimento della pace: due giorni;
 - e. corso d’introduzione, corso per specialisti e corso di base: 19 giorni al massimo;
 - f. istruzione specifica all’impiego per il servizio di promovimento della pace: secondo le necessità;
 - g. esame medico per un nuovo apprezzamento dell’idoneità al servizio: un giorno;
-- h. esame secondo l’articolo 7 capoverso 2 dell’ordinanza del 19 novembre 2003[^53] sul servizio di volo militare per la valutazione dell’idoneità fisica da parte dell’Istituto di medicina aeronautica: un giorno.
+- h. esame secondo l’articolo 7 capoverso 2 dell’ordinanza del 19 novembre 2003[^54] sul servizio di volo militare per la valutazione dell’idoneità fisica da parte dell’Istituto di medicina aeronautica: un giorno.
 
 ###### Art. 61 Servizi d’istruzione speciali dei quadri (art. 55 cpv. 3 lett. b LM)
 
@@ -894,7 +899,7 @@ I sottufficiali, i sottufficiali superiori e gli ufficiali possono essere chiama
   - 2. corsi di base del Centro di competenza per la medicina militare e la medicina in caso di catastrofe di 20 giorni al massimo;
 - c. una sola volta per la parte teorica del corso di riconversione per droni di 14 giorni al massimo.
 
-<sup>2</sup> Gli ufficiali specialisti di nuova nomina possono essere introdotti alla funzione in un corso d’introduzione o in un servizio pratico di 19 giorni di servizio d’istruzione al massimo.[^54]
+<sup>2</sup> Gli ufficiali specialisti di nuova nomina possono essere introdotti alla funzione in un corso d’introduzione o in un servizio pratico di 19 giorni di servizio d’istruzione al massimo.[^55]
 
 <sup>3</sup> I futuri sottufficiali e ufficiali di professione possono essere chiamati in servizio per selezioni per complessivi quattro giorni di servizio d’istruzione al massimo.
 
@@ -907,7 +912,7 @@ In un periodo di due anni consecutivi i militari seguenti prestano complessivame
 - a. militari di truppa: 63 giorni;
 - b. sottufficiali, sottufficiali superiori e ufficiali subalterni: 69 giorni;
 - c. sottufficiali superiori e ufficiali subalterni degli stati maggiori, capitani e ufficiali superiori: 75 giorni;
-- d. personale militare a partire dal superamento dei limiti d’età secondo l’articolo 13 LM per il rispettivo grado di milizia: 75 giorni.[^55]
+- d. personale militare a partire dal superamento dei limiti d’età secondo l’articolo 13 LM per il rispettivo grado di milizia: 75 giorni.[^56]
 
 <sup>2</sup> I servizi d’istruzione volontari e l’istruzione specifica all’impiego per il servizio di promovimento della pace non sono computati nei giorni di servizio d’istruzione da prestare entro due anni al massimo.
 
@@ -924,7 +929,7 @@ In un periodo di due anni consecutivi i militari seguenti prestano complessivame
 I militari in ferma continuata non sono più chiamati a prestare servizi d’istruzione e il loro totale obbligatorio di giorni di servizio d’istruzione è considerato adempiuto ai sensi dell’articolo 54*a* LM se devono prestare ancora al massimo la percentuale indicata qui appresso del numero complessivo di giorni di servizio d’istruzione da prestare computabili secondo l’articolo 47 capoverso 1:
 
 - a. militari di truppa: 5 per cento;
-- b. quadri: 10 per cento.[^56]
+- b. quadri: 10 per cento.[^57]
 
 <sup>3</sup>
 
@@ -941,7 +946,7 @@ I militari in ferma continuata proposti per un avanzamento prestano i corrispond
 
 <sup>2</sup> I servizi d’istruzione dei +quadri sono di principio da prestare per l’intera durata conformemente all’affisso pubblico di chiamata in servizio militare. Su domanda dei militari possono eccezionalmente essere prestati in parti, se gli interessi privati o gli interessi del datore di lavoro al frazionamento del servizio d’istruzione prevalgono sull’interesse pubblico a prestare il servizio d’istruzione senza frazionamento. Il Cdo Istr decide in merito alle domande.
 
-<sup>3</sup> Nel caso dei militari che al momento del licenziamento dal servizio d’istruzione dei quadri hanno prestato almeno il 75 per cento dell’intera durata e che nella qualificazione approvata sono qualificati almeno come sufficienti, il servizio d’istruzione dei quadri è considerato assolto.[^57]
+<sup>3</sup> Nel caso dei militari che al momento del licenziamento dal servizio d’istruzione dei quadri hanno prestato almeno il 75 per cento dell’intera durata e che nella qualificazione approvata sono qualificati almeno come sufficienti, il servizio d’istruzione dei quadri è considerato assolto.[^58]
 
 <sup>4</sup> I militari che non hanno assolto un servizio d’istruzione dei quadri, sono chiamati in servizio alla prossima scadenza possibile per il resto della durata secondo il capoverso 2.
 
@@ -949,12 +954,12 @@ I militari in ferma continuata proposti per un avanzamento prestano i corrispond
 
 <sup>1</sup>
 
-Gli aspiranti a una funzione di sottufficiale, di sottufficiale superiore e di ufficiale non sono tenuti a compiere i servizi d’istruzione dei quadri da prestare secondo l’allegato 2 se:[^58]
+Gli aspiranti a una funzione di sottufficiale, di sottufficiale superiore e di ufficiale non sono tenuti a compiere i servizi d’istruzione dei quadri da prestare secondo l’allegato 2 se:[^59]
 
 - a. hanno insegnato singoli blocchi didattici in servizi d’istruzione di base o servizi d’istruzione dei quadri o hanno assolto singoli blocchi didattici durante la loro attività professionale;
 - b. hanno compiuto un altro servizio d’istruzione o un’altra istruzione aventi contenuti didattici identici o comparabili.
 
-<sup>2</sup> Sono tenuti a compiere i servizi d’istruzione dei quadri da prestare secondo l’allegato 2 per il grado superiore o la nuova funzione entro cinque anni dalla data dell’approvazione della proposta d’avanzamento. I medici militari, i farmacisti, i dentisti e i veterinari devono compiere detti servizi d’istruzione dei quadri al più tardi entro tre anni dall’ottenimento del diploma professionale federale.[^59]
+<sup>2</sup> Sono tenuti a compiere i servizi d’istruzione dei quadri da prestare secondo l’allegato 2 per il grado superiore o la nuova funzione entro cinque anni dalla data dell’approvazione della proposta d’avanzamento. I medici militari, i farmacisti, i dentisti e i veterinari devono compiere detti servizi d’istruzione dei quadri al più tardi entro tre anni dall’ottenimento del diploma professionale federale.[^60]
 
 <sup>3</sup> Se non viene assegnata una nuova proposta d’avanzamento, prestano i servizi d’istruzione corrispondenti al loro grado.
 
@@ -1024,7 +1029,7 @@ Per il compito di cui all’articolo 61 capoverso 3 LM possono essere messi a di
 - a. militari in ferma continuata in servizio d’istruzione delle formazioni;
 - b. personale militare.
 
-## Sezione 10: Licenziamento anticipato dal reclutamento e da servizi militari[^60]
+## Sezione 10: Licenziamento anticipato dal reclutamento e da servizi militari[^61]
 
 ###### Art. 70
 
@@ -1033,13 +1038,13 @@ Per il compito di cui all’articolo 61 capoverso 3 LM possono essere messi a di
 Il comandante licenzia anticipatamente i militari dai servizi d’istruzione, quando il licenziamento appare necessario per impellenti motivi personali o di servizio, in particolare se:
 
 - a. i militari interessati, a causa di un grave indizio di reato sottoposto alla giurisdizione militare o civile, non sono più tollerabili per il servizio d’istruzione;
-- b.[^61] è stata avviata una procedura di esclusione dall’esercito, degradazione o cambiamento di funzione;
+- b.[^62] è stata avviata una procedura di esclusione dall’esercito, degradazione o cambiamento di funzione;
 - c. è stata decisa una sospensione delle chiamate;
 - d. secondo l’articolo 39 deve essere eseguito un cambiamento di funzione;
 - e. sussiste una pertinente decisione di ammissione al servizio civile;
 - f. emerge che la persona partecipante all’istruzione dei quadri non è idonea a ricoprire il grado superiore o a esercitare la nuova funzione e la relativa proposta è cancellata.
 
-<sup>2</sup> I comandanti dei centri di reclutamento licenziano anticipatamente dal reclutamento le persone soggette all’obbligo di leva se è stata avviata una procedura di non reclutamento.[^62]
+<sup>2</sup> I comandanti dei centri di reclutamento licenziano anticipatamente dal reclutamento le persone soggette all’obbligo di leva se è stata avviata una procedura di non reclutamento.[^63]
 
 # Capitolo 4: Grado e funzione
 
@@ -1074,7 +1079,7 @@ Per l’incorporazione in una determinata funzione o la promozione a un grado su
   i militari interessati soddisfano le condizioni seguenti:
   - 1. hanno compiuto i servizi d’istruzione necessari per il grado superiore di cui all’allegato 2 o 4 oppure i servizi d’istruzione per l’assunzione di una nuova funzione con lo stesso grado,
   - 2. dispongono delle necessarie conoscenze orali e scritte di una seconda lingua ufficiale per l’esercizio della nuova funzione o, in qualità di superiore, sono in grado di comunicare nelle lingue ufficiali dei subordinati;
-- c. vi è una decisione necessaria secondo l’OCSP[^63] passata in giudicato e l’autorità decisionale ha dato il suo consenso.
+- c. vi è una decisione necessaria secondo l’OCSP[^64] passata in giudicato e l’autorità decisionale ha dato il suo consenso.
 
 <sup>3</sup> Per l’incorporazione in una determinata funzione o la promozione a un grado superiore occorre tenere conto, per quanto possibile, delle conoscenze acquisite dai militari nella vita civile e nell’esercito.
 
@@ -1134,7 +1139,7 @@ L’Aggruppamento Difesa conferisce per la durata dell’impiego il grado milita
 
 <sup>3</sup> In virtù della sostituzione non sorge alcun diritto al conferimento definitivo della funzione o a una proposta per l’avanzamento o per la promozione a una simile funzione.
 
-###### Art. 78[^64] Conferimento di una funzione di quadro ad interim (art. 103 cpv. 1 LM)
+###### Art. 78[^65] Conferimento di una funzione di quadro ad interim (art. 103 cpv. 1 LM)
 
 <sup>1</sup> Se un militare non adempie tutte le condizioni per l’assunzione di una funzione di quadro, il Cdo Istr può decidere, previa consultazione dell’organo competente per la promozione secondo l’allegato 3, di conferirgli *ad interim* la funzione di quadro.
 
@@ -1165,7 +1170,7 @@ Soldati, appuntati, sottufficiali e sottufficiali superiori possono essere nomin
 
 - a. sulla base della loro attività professionale o della loro esperienza pratica, della loro formazione civile conclusa o della loro qualificazione civile dispongono delle conoscenze specialistiche necessarie per l’esercizio della funzione di ufficiale prevista;
 - b. sono idonei dal punto di vista medico per l’esercizio della funzione prevista;
-- c. vi è una decisione necessaria secondo l’OCSP[^65] passata in giudicato e il consenso dell’autorità decisionale; e
+- c. vi è una decisione necessaria secondo l’OCSP[^66] passata in giudicato e il consenso dell’autorità decisionale; e
 - d. si dichiarano disposti a prestare i relativi servizi.
 
 <sup>3</sup> Prima della nomina i futuri ufficiali specialisti dell’assistenza spirituale dell’esercito, del Servizio psicopedagogico dell’esercito e del Servizio sociale dell’esercito devono compiere un corso di formazione tecnica di 19 giorni nel quadro del servizio d’istruzione.
@@ -1216,7 +1221,7 @@ I militari sono chiamati ai servizi d’istruzione:
 
 ###### Art. 84 Affisso pubblico di chiamata in servizio militare (art. 132 lett. e, 144 cpv. 1 LM)
 
-<sup>1</sup> L’Aggruppamento Difesa emana la chiamata pubblica in servizio militare entro la fine di settembre di ogni anno mediante pubblicazione in Internet[^66]. Il corrispondente affisso deve inoltre essere esposto in tutti i Comuni politici.
+<sup>1</sup> L’Aggruppamento Difesa emana la chiamata pubblica in servizio militare entro la fine di settembre di ogni anno mediante pubblicazione in Internet[^67]. Il corrispondente affisso deve inoltre essere esposto in tutti i Comuni politici.
 
 <sup>2</sup> Nella chiamata pubblica in servizio militare figurano i servizi d’istruzione dell’anno seguente. Sono esclusi i servizi d’istruzione che per motivi di tutela del segreto non possono essere pubblicati.
 
@@ -1230,7 +1235,7 @@ I militari il cui servizio d’istruzione non figura nella chiamata pubblica in 
 
 ###### Art. 86 Avviso di servizio (art. 144 cpv. 1 LM)
 
-<sup>1</sup> Tutti i militari ricevono per posta o per via elettronica un avviso di servizio al più tardi 21 settimane prima di ogni servizio d’istruzione di durata superiore a due giorni.[^67]
+<sup>1</sup> Tutti i militari ricevono per posta o per via elettronica un avviso di servizio al più tardi 21 settimane prima di ogni servizio d’istruzione di durata superiore a due giorni.[^68]
 
 <sup>2</sup> Se dopo il recapito dell’avviso di servizio vi è una modifica della chiamata pubblica o personale in servizio militare, l’informazione sulla modifica ha valore di avviso di servizio.
 
@@ -1335,8 +1340,8 @@ Per i militari il cui obbligo di prestare servizio militare è stato prorogato v
 
 Sono eccettuati:
 
-- a. i militari esclusi dal servizio militare o dall’esercito in virtù della LM o del Codice penale militare del 13 giugno 1927[^68];
-- b. i militari di professione il cui rapporto di lavoro presso il DDPS è stato disdetto per propria colpa in virtù dell’articolo 10 capoverso 3 o 4 della legge del 24 marzo 2000[^69] sul personale federale.
+- a. i militari esclusi dal servizio militare o dall’esercito in virtù della LM o del Codice penale militare del 13 giugno 1927[^69];
+- b. i militari di professione il cui rapporto di lavoro presso il DDPS è stato disdetto per propria colpa in virtù dell’articolo 10 capoverso 3 o 4 della legge del 24 marzo 2000[^70] sul personale federale.
 
 # Capitolo 7: Competenze della Confederazione e dei Cantoni
 
@@ -1439,7 +1444,7 @@ I comandanti di circondario sono competenti per:
   - 5. lingua materna,
   - 6. professione,
   - 7. indirizzo di domicilio,
-  - 8. numero AVS[^70];
+  - 8. numero AVS[^71];
 - b. la tenuta dei dati di controllo secondo la lettera a delle persone soggette all’obbligo di leva;
 - c. la tenuta dei dati di controllo secondo la lettera a relativi alle persone soggette all’obbligo di prestare servizio militare, sempre che secondo il diritto federale non sia competente al riguardo un altro organo;
 - d. il rilascio e la consegna prima del reclutamento del libretto di servizio alle persone soggette all’obbligo di prestare servizio militare;
@@ -1523,24 +1528,27 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Dopo il 1° gennaio 2018, su domanda del militare e del comando competente, gli ufficiali subalterni e i capitani, nonché gli ufficiali specialisti incorporati in una funzione d’ufficiale prevista per ufficiali subalterni o capitani, possono essere autorizzati a prorogare l’obbligo di prestare servizio militare sino al 31 dicembre 2022 al più tardi, se sono adempiute le condizioni per la proroga di tale obbligo secondo l’articolo 21 capoverso 1.
 
-###### Art. 109 Totale obbligatorio di giorni di servizio d’istruzione in caso di promozione o assunzione della funzione prima del 1° gennaio 2018 (art. 42 LM)[^71]
+###### Art. 109 Totale obbligatorio di giorni di servizio d’istruzione in caso di promozione o assunzione della funzione prima del 1° gennaio 2018 (art. 42 LM)[^72]
 
 <sup>1</sup>
 
-I seguenti militari promossi al loro grado attuale prima del 1° gennaio 2018 devono prestare il seguente numero complessivo di giorni computabili di servizio d’istruzione:[^72]
+I seguenti militari promossi al loro grado attuale prima del 1° gennaio 2018 devono prestare il seguente numero complessivo di giorni computabili di servizio d’istruzione:[^73]
 
 - a. gli appuntati capi: 245 giorni;
-- a<sup>bis</sup>.[^73] gli appuntati capi granatieri: 280 giorni;
+- a<sup>bis</sup>.[^74] gli appuntati capi granatieri: 280 giorni;
 - b. i caporali: 260 giorni;
 - c. i sergenti: 400 giorni;
-- d.[^74] i sergenti granatieri e gli esploratori paracadutisti: 425 giorni;
+- d.[^75] i sergenti granatieri: 425 giorni;
+- d<sup>bis</sup>.[^76] i sergenti esploratori paracadutisti: 865 giorni;
 - e. i sergenti capi: 430 giorni;
+- e<sup>bis</sup>.[^77] i sergenti capi esploratori paracadutisti: 865 giorni;
 - f. i sergenti maggiori: 450 giorni;
 - g. i sergenti maggiori capi e i furieri: 500 giorni;
 - h. gli aiutanti sottufficiali: 620 giorni;
 - i. gli aiutanti di stato maggiore: 630 giorni;
 - j. gli aiutanti maggiori e gli aiutanti capi: 730 giorni;
-- k. gli ufficiali subalterni: 600 giorni.
+- k. gli ufficiali subalterni: 600 giorni;
+- k<sup>bis</sup>.[^78] gli ufficiali subalterni esploratori paracadutisti: 1105 giorni;
 
 <sup>2</sup>
 
@@ -1548,11 +1556,19 @@ I seguenti militari che hanno assolto la scuola ufficiali prima del 31 dicembre 
 
 - a. medici militari e farmacisti: 456 giorni;
 - b. dentisti: 538 giorni;
-- c. veterinari: 536 giorni.[^75]
+- c. veterinari: 536 giorni.[^79]
 
-<sup>3</sup> I capitani e gli ufficiali superiori promossi al loro grado attuale o attribuiti alla loro funzione attuale prima del 1° gennaio 2018 e per i quali non è previsto alcun avanzamento, prestano servizi d’istruzione durante un periodo da quattro a otto anni.[^76]
+<sup>2bis</sup>
 
-###### Art. 109a[^77] Totale obbligatorio di giorni di servizio d’istruzione per i militari non incorporati nell’esercito attivo per motivi d’effettivo (art. 60 LM)
+I seguenti membri del servizio di volo militare promossi al loro grado attuale prima del 1° gennaio 2018 devono prestare il seguente numero complessivo di giorni computabili di servizio d’istruzione:
+
+- a. capitani piloti militari, operatori di bordo o operatori di ricognitori telecomandati: 1311 giorni;
+- b. maggiori piloti militari, operatori di bordo o operatori di ricognitori telecomandati: 1368 giorni;
+- c. tenenti colonnelli piloti militari, operatori di bordo o operatori di ricognitori telecomandati: 1380 giorni.[^80]
+
+<sup>3</sup> I capitani e gli ufficiali superiori promossi al loro grado attuale o attribuiti alla loro funzione attuale prima del 1° gennaio 2018 e per i quali non è previsto alcun avanzamento, prestano servizi d’istruzione durante un periodo da quattro a otto anni.[^81]
+
+###### Art. 109a[^82] Totale obbligatorio di giorni di servizio d’istruzione per i militari non incorporati nell’esercito attivo per motivi d’effettivo (art. 60 LM)
 
 Ai militari che prima del 31 dicembre 2017 non avevano ancora adempiuto il totale obbligatorio di giorni di servizio d’istruzione e che per motivi d’effettivo non erano incorporati nell’esercito attivo sono computati per ogni anno civile della mancata incorporazione 19 giorni sul totale obbligatorio di giorni di servizio d’istruzione, dedotti i giorni di servizio d’istruzione effettivamente prestati o differiti per motivi personali nel corrispondente anno.
 
@@ -1576,7 +1592,7 @@ Per i sottufficiali, i sottufficiali superiori e gli ufficiali subalterni in fer
 - b. per sergenti maggiori, sergenti maggiori capi e furieri: 500 giorni;
 - c. per ufficiali subalterni: 600 giorni.
 
-<sup>3</sup> I militari in ferma continuata di cui ai capoversi 1 e 2 non sono più chiamati a prestare servizi d’istruzione e il loro totale obbligatorio di giorni di servizio d’istruzione è considerato adempiuto ai sensi dell’articolo 54*a* LM se devono prestare ancora al massimo la percentuale indicata all’articolo 63 capoverso 2<sup>bis</sup> del numero complessivo di giorni di servizio d’istruzione da prestare computabili.[^78]
+<sup>3</sup> I militari in ferma continuata di cui ai capoversi 1 e 2 non sono più chiamati a prestare servizi d’istruzione e il loro totale obbligatorio di giorni di servizio d’istruzione è considerato adempiuto ai sensi dell’articolo 54*a* LM se devono prestare ancora al massimo la percentuale indicata all’articolo 63 capoverso 2<sup>bis</sup> del numero complessivo di giorni di servizio d’istruzione da prestare computabili.[^83]
 
 ###### Art. 112 Scuola sottufficiali nella prima settimana di gennaio 2018
 
@@ -1968,21 +1984,21 @@ I
 
 I seguenti atti normativi sono abrogati:
 
-- 1. ordinanza del 10 aprile 2002[^79] sul reclutamento;
-- 2. ordinanza del DDPS del 16 aprile 2002[^80] sul reclutamento;
-- 3. ordinanza del 24 settembre 2004[^81] sull’obbligo di prestare servizio militare degli Svizzeri all’estero e delle persone con doppia cittadinanza;
-- 4. ordinanza del 10 dicembre 2004[^82] sui controlli militari;
-- 5. ordinanza del 19 novembre 2003[^83] concernente l’obbligo di prestare servizio militare;
-- 6. ordinanza del DDPS del 5 settembre 2013[^84] sui servizi volontari.
+- 1. ordinanza del 10 aprile 2002[^84] sul reclutamento;
+- 2. ordinanza del DDPS del 16 aprile 2002[^85] sul reclutamento;
+- 3. ordinanza del 24 settembre 2004[^86] sull’obbligo di prestare servizio militare degli Svizzeri all’estero e delle persone con doppia cittadinanza;
+- 4. ordinanza del 10 dicembre 2004[^87] sui controlli militari;
+- 5. ordinanza del 19 novembre 2003[^88] concernente l’obbligo di prestare servizio militare;
+- 6. ordinanza del DDPS del 5 settembre 2013[^89] sui servizi volontari.
 
 II
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^85]
+...[^90]
 
 [^1]: RS 510.10
-[^2]: [RU 2003 4187 4327,2005 2881, 2006 2197 all. n. 47, 2009 6617 all. n. 3, 2010 6015 all. n. 4, 2011 5891, 2014 3545 art. 23, 2015 187, 2016 4277 all. n. 7, 2018 5343 all. n. 7. RU 2020 4995 all. n. I]. Vedi ora la LF del 20 dic. 2019 sulla protezione della popolazione e sulla protezione civile (RS 520.1).
+[^2]: [RU 2003 4187, 4327;2005 2881; 2006 2197 all. n. 47; 2009 6617 all. n. 3; 2010 6015 all. n. 4; 2011 5891; 2014 3545 art. 23; 2015 187; 2016 4277 all. n. 7; 2018 5343 all. n. 7. RU 2020 4995 all. n. I]. Vedi ora la LF del 20 dic. 2019 sulla protezione della popolazione e sulla protezione civile (RS 520.1).
 [^3]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
 [^4]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
 [^5]: RS 811.11
@@ -2024,45 +2040,50 @@ I seguenti atti normativi sono modificati come segue:
 [^41]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
 [^42]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
 [^43]: Abrogato dal n. I dell’O del 16 ott. 2019, con effetto dal 1° dic. 2019 (RU 2019 3233).
-[^44]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^44]: Introdotta dall’all. 2 n. 2 dell’O del 18 mar. 2022 sul servizio di volo militare, in vigore dal 1° lug. 2022 (RU 2022 213).
 [^45]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^46]: Abrogate dal n. I dell’O del 16 ott. 2019, con effetto dal 1° dic. 2019 (RU 2019 3233).
-[^47]: RS 512.38
-[^48]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4925).
-[^49]: Introdotta dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^50]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^51]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^52]: Introdotta dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^53]: RS 512.271
-[^54]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^46]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^47]: Abrogate dal n. I dell’O del 16 ott. 2019, con effetto dal 1° dic. 2019 (RU 2019 3233).
+[^48]: RS 512.38
+[^49]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4925).
+[^50]: Introdotta dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^51]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^52]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^53]: Introdotta dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^54]: RS 512.271
 [^55]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^56]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^57]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^56]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^57]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
 [^58]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
 [^59]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
 [^60]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
 [^61]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^62]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^63]: RS 120.4
-[^64]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^65]: RS 120.4
-[^66]: www.vtg.admin.ch > Il mio servizio militare > Date di chiamata in servizio
-[^67]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^68]: RS 321.0
-[^69]: RS 172.220.1
-[^70]: Nuova espr. giusta l’all. n. II 19 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^71]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^62]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^63]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^64]: RS 120.4
+[^65]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^66]: RS 120.4
+[^67]: www.vtg.admin.ch > Il mio servizio militare > Date di chiamata in servizio
+[^68]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^69]: RS 321.0
+[^70]: RS 172.220.1
+[^71]: Nuova espr. giusta l’all. n. II 19 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
 [^72]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^73]: Introdotta dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^74]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^75]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^76]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^77]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^78]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^79]: [RU 2002 723, 2003 4599 art. 9 n. 1 5179 art. 24, 2004 4357 art. 7 4955 all. 3 5299 art. 44, 2005 5099 n. III 2, 2006 4705 n. II 35, 2007 389 II, 2009 6667 all. 36 n. 3, 2010 5971 n. I 6, 2011 5227 n. I 4.5, 2017 487 n. I 2]
-[^80]: [RU 2002 892, 2010 6099 n. I 2]
-[^81]: [RU 2004 4357,2009 4291 appendice n. 3, 2010 5971 n. I 8]
-[^82]: [RU 2004 5299, 2007 6751 appendice 2 n. 2, 2008 4943 n. I 15, 2009 4291 appendice n. 4 6667 all. 36 n. 5, 2010 5971 n. I 9]
-[^83]: [RU 2003 4609, 2004 5319, 2005 5099, 2007 6751, 2008 5747 all. n. 9, 2009 5887, 2010 5971 n. I 10, 2011 6183, 2012 3415 6493 all. 2 n. 2, 2013 2735 2761 n. II 3037, 2014 2849, 2017 487 n. I 3]
-[^84]: [RU 2013 3023]
-[^85]: Le mod. possono essere consultate alla RU 2017 7405.
+[^73]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^74]: Introdotta dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^75]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 18 mar. 2022 sul servizio di volo militare, in vigore dal 1° lug. 2022 (RU 2022 213).
+[^76]: Introdotta dall’all. 2 n. 2 dell’O del 18 mar. 2022 sul servizio di volo militare, in vigore dal 1° lug. 2022 (RU 2022 213).
+[^77]: Introdotta dall’all. 2 n. 2 dell’O del 18 mar. 2022 sul servizio di volo militare, in vigore dal 1° lug. 2022 (RU 2022 213).
+[^78]: Introdotta dall’all. 2 n. 2 dell’O del 18 mar. 2022 sul servizio di volo militare, in vigore dal 1° lug. 2022 (RU 2022 213).
+[^79]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^80]: Introdotto dall’all. 2 n. 2 dell’O del 18 mar. 2022 sul servizio di volo militare, in vigore dal 1° lug. 2022 (RU 2022 213).
+[^81]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^82]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^83]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^84]: [RU 2002 723, 2003 4599 art. 9 n. 1 5179 art. 24, 2004 4357 art. 7 4955 all. 3 5299 art. 44, 2005 5099 n. III 2, 2006 4705 n. II 35, 2007 389 II, 2009 6667 all. 36 n. 3, 2010 5971 n. I 6, 2011 5227 n. I 4.5, 2017 487 n. I 2]
+[^85]: [RU 2002 892, 2010 6099 n. I 2]
+[^86]: [RU 2004 4357,2009 4291 appendice n. 3, 2010 5971 n. I 8]
+[^87]: [RU 2004 5299; 2007 6751 appendice 2 n. 2; 2008 4943 n. I 15; 2009 4291 appendice n. 4, 6667 all. 36 n. 5; 2010 5971 n. I 9]
+[^88]: [RU 2003 4609; 2004 5319; 2005 5099; 2007 6751; 2008 5747 all. n. 9; 2009 5887; 2010 5971 n. I 10; 2011 6183; 2012 3415, 6493 all. 2 n. 2; 2013 2735, 2761 n. II, 3037; 2014 2849; 2017 487 n. I 3]
+[^89]: [RU 2013 3023]
+[^90]: Le mod. possono essere consultate alla RU 2017 7405.
