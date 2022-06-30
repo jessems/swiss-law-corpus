@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "212.313"
 title: "Ausführungsbestimmungen der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) betreffend die Aufsicht über die Stiftungen"
 lang: "de"
-version: "2019-09-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/212.313/versions/2006/show_as_json"
+version: "2022-07-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/212.313/versions/2346/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19925"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) betreffend die Aufsicht über die Stiftungen
 
-Vom 16. September 2005 (Stand 1. September 2019)
+Vom 16. September 2005 (Stand 1. Juli 2022)
 
 Der Konkordatsrat der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA),
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Ausführungsbestimmungen regeln die gesetzliche Aufsicht über die privaten Stiftungen im Sinne von Art. 80 ff. ZGB (sog. klassische Stiftungen), die nach ihrer Bestimmung den Kantonen Luzern, Schwyz, Nidwalden oder Zug angehören.
+<sup>1</sup> Diese Ausführungsbestimmungen regeln die gesetzliche Aufsicht über die privaten Stiftungen im Sinne von Art. 80 ff. ZGB (sog. klassische Stiftungen), die nach ihrer Bestimmung den Kantonen Luzern, Schwyz, Obwalden, Nidwalden oder Zug angehören. \*
 
 <sup>2</sup> Sie sind nicht anwendbar auf Familienstiftungen und kirchliche Stiftungen (Art. 87 ZGB) sowie auf Stiftungen, die der Aufsicht des Bundes unterstehen. Für Personalvorsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind, und für Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, gelten die Ausführungsbestimmungen der ZBSA über die berufliche Vorsorge vom 16. September 2005[^3]. \*
 
@@ -134,7 +134,7 @@ beschliesst:
 
 ###### § 13 Jährliche Aufsichtsgebühr
 
-<sup>1</sup> Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr von 300 Franken zuzüglich 0,1 Promille des Bruttovermögens, abgerundet auf den nächsten vollen Franken, höchstens aber von 3300 Franken erhoben.
+<sup>1</sup> Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr von 300 Franken zuzüglich 0,1 Promille des Bruttovermögens, abgerundet auf den nächsten vollen Franken, höchstens aber von 3800 Franken erhoben. \*
 
 <sup>2</sup> Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf die Gebühr auf maximal den doppelten Betrag erhöht werden.
 
@@ -166,12 +166,15 @@ GS 28, 505
 | 03.06.2019 | 01.09.2019 | § 11 Abs. 1 | geändert | GS 2019/049 |
 | 03.06.2019 | 01.09.2019 | § 11 Abs. 2 | geändert | GS 2019/049 |
 | 03.06.2019 | 01.09.2019 | § 12 Abs. 3 | geändert | GS 2019/049 |
+| 23.05.2022 | 01.07.2022 | § 1 Abs. 1 | geändert | GS 2022/034 |
+| 23.05.2022 | 01.07.2022 | § 13 Abs. 1 | geändert | GS 2022/034 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.09.2005 | 01.01.2006 | Erstfassung | GS 28, 505 |
+| § 1 Abs. 1 | 23.05.2022 | 01.07.2022 | geändert | GS 2022/034 |
 | § 1 Abs. 2 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
 | § 3 Abs. 3 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
 | § 4 Abs. 2 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
@@ -185,6 +188,7 @@ GS 28, 505
 | § 11 Abs. 1 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
 | § 11 Abs. 2 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
 | § 12 Abs. 3 | 03.06.2019 | 01.09.2019 | geändert | GS 2019/049 |
+| § 13 Abs. 1 | 23.05.2022 | 01.07.2022 | geändert | GS 2022/034 |
 
 [^1]: SR 210
 [^2]: BGS 212.31
