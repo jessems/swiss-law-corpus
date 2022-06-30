@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13.03"
 title: "Règlement sur l’état civil"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218418/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219521/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31161"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 1 13.03: Règlement sur l’état civil (REC)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 1er juillet 2022
 
 Règlement sur l’état civil
 (REC)
@@ -50,12 +50,13 @@ Le service état civil et légalisations(12) est placé sous la surveillance dir
 population et de la santé(16) (ci-après : département).
 Art. 5
 Office cantonal de l'état civil spécialisé
-L’office cantonal de l’état civil spécialisé est rattaché administrativement au service état civil et légalisations(12).
+L’office cantonal de l’état civil spécialisé est rattaché administrativement au service état civil et légalisations (12).
 Art. 6
 Attributions du service état civil et légalisations(12)
-Ce service(10) a, notamment les attributions suivantes :
+(10)
+Ce service a, notamment les attributions suivantes :
 a) surveiller que les arrondissements disposent d'un local convenable pour la célébration des mariages et
-l'enregistrement des partenariats, et des locaux appropriés pour les autres activités;(3)
+l'enregistrement des partenariats, et des locaux appropriés pour les autres activités; (3)
 b) surveiller que les pièces justificatives qui ont servi à l’enregistrement de données de l’état civil ou ont été
 produites en vue du mariage ou du partenariat enregistré soient conservées à l’abri du feu, de l’eau et de
 l’effraction; il en est de même pour les anciens registres (art. 31, OEC);(2)
@@ -86,7 +87,7 @@ généalogique (art. 60, OEC);
 p) intervenir d’office dans les cas de gestion irrégulière dans les services qui lui sont subordonnés (art. 86,
 OEC);
 q) veiller au respect de la protection et la sécurité des données (art. 83, al. 1, OEC);
-r) collaborer étroitement avec l’office cantonal de la population et des migrations(10) pour les cas étrangers.
+r) collaborer étroitement avec l’office cantonal de la population et des migrations (10) pour les cas étrangers.
 Art. 7
 Attributions de l'office cantonal de l'état civil spécialisé
 Cet office a, notamment, les attributions suivantes :
@@ -121,8 +122,9 @@ concerne les tâches relatives à l'état civil (art. 1, al. 1, OEC). (3)
 3 S'il y a plusieurs officiers de l'état civil dans un arrondissement, l'un d'eux est désigné comme chef de
 l'arrondissement.(3)
 4 Un officier de l’état civil peut être désigné officier de l’état civil d’un arrondissement voisin.
-5 Les magistrats des communes peuvent être désignés comme officiers de l’état civil extraordinaires,
-exclusivement pour la célébration du mariage et l'enregistrement des partenariats (art. 96, OEC).(14)
+5 Les magistrats des communes peuvent être désignés comme officiers de l'état civil extraordinaires,
+exclusivement pour la célébration du mariage et la réception des déclarations de conversion de partenariats
+enregistrés en mariage sous forme de cérémonie (art. 96, OEC).(17)
 6 Les conditions de nomination sont soumises aux dispositions de l’article 4, OEC. L’article 4, alinéa 3, lettre c,
 OEC ne s’applique pas aux magistrats désignés comme officiers de l’état civil extraordinaires.
 Art. 9(6)
@@ -130,7 +132,6 @@ Officiers de l'état civil nommés pour l'ensemble des arrondissements
 Si, à titre exceptionnel, les officiers de l'état civil d'un arrondissement sont tous empêchés, le directeur ou la
 directrice du service état civil et légalisations(12) et, avec son autorisation, les officiers d'un autre arrondissement
 sont habilités à fonctionner en qualité d'officiers d'état civil remplaçants.
-
 Source SILGENEVE PUBLIC, 2
 
 rsGE E 1 13.03: Règlement sur l’état civil (REC)
@@ -140,7 +141,7 @@ Limite d'âge
 2 Cette limite ne concerne pas les magistrats désignés officiers de l’état civil extraordinaires.
 Art. 11
 Organisation des arrondissements
-1 Les locaux des arrondissements doivent être installés dans un bâtiment officiel.(3)
+1 Les locaux des arrondissements doivent être installés dans un bâtiment officiel. (3)
 2 Ils doivent être accessibles aux heures officielles fixées.
 Art. 12(2) Heures de service, célébration des mariages et enregistrement des partenariats
 1 Sous réserve de l'approbation du service état civil et légalisations (12), le chef de l'arrondissement arrête les
@@ -175,7 +176,7 @@ e)
 f) d’avoir un sceau spécial portant les armoiries genevoises avec la légende « Canton de Genève –
 Arrondissement de l’état civil de …. ». Ce sceau doit être apposé sur toutes les pièces ayant un caractère
 officiel et ne peut être utilisé pour les pièces étrangères à l’état civil;
-g) d'utiliser un sceau sec pour l'établissement de documents élaborés au moyen d'un support électronique; (3)
+g) d'utiliser un sceau sec pour l'établissement de documents élaborés au moyen d'un support électronique;(3)
 h) de conserver les pièces justificatives pendant 50 ans; si ces pièces sont microfilmées ou enregistrées sur
 un support électronique, elles peuvent être supprimées au bout de 10 ans avec l’autorisation du service
 état civil et légalisations(12) (art. 32, OEC);
@@ -213,7 +214,7 @@ b) de ressortissants genevois décédés hors du canton;
 c) de personnes résidant dans le canton.
 2 Il est interdit aux officiers de l’état civil de fournir à quiconque une liste des naissances, reconnaissances,
 mariages, et partenariats enregistrés.
-3 Le service état civil et légalisations(12) tient à jour un répertoire des personnes qu’il a autorisées à recevoir des
+3 Le service état civil et légalisations (12) tient à jour un répertoire des personnes qu’il a autorisées à recevoir des
 données personnelles à des fins de recherche en application de l’article 60 de l’ordonnance fédérale sur l’état
 civil, du 28 avril 2004, et de l’article 6, lettre o, du présent règlement. Ce répertoire est communiqué au préposé
 cantonal à la protection des données et à la transparence.
@@ -264,7 +265,6 @@ vigueur
 29.11.2004
 
 07.12.2004
-
 Source SILGENEVE PUBLIC, 4
 
 rsGE E 1 13.03: Règlement sur l’état civil (REC)
@@ -300,6 +300,7 @@ légalisations » : 1, 2/1, 2/2, 4, 5, 6, 7/a,
 14. n.t. : 8/5; a. : 6/h
 15. n.t. : rectification selon 7C/1, B 2 05 (4)
 16. n.t. : rectification selon 7C/1, B 2 05 (4)
+17. n.t. : 8/5
 
 28.02.2006
 
@@ -341,10 +342,12 @@ légalisations » : 1, 2/1, 2/2, 4, 5, 6, 7/a,
 20.03.2019
 14.05.2019
 31.08.2021
+22.06.2022
 
 04.09.2018
 27.03.2019
 14.05.2019
 31.08.2021
+01.07.2022
 
 Source SILGENEVE PUBLIC, 5
