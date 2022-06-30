@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.10"
 title: "Règlement concernant les traitements de la fonction publique"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208634/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219714/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10761"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 concernant les traitements de la fonction publique (RTFP)
 
 Etat au
-25 mai 2021
+1er juillet 2022
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -202,7 +202,7 @@ Art. 85) L'échelle des traitements des membres de la direction des
 2
 
 Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 Modifié par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 er janvier 2013
 
 152.511.10
@@ -345,7 +345,7 @@ CHF
 93'304.90
 
 Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 er janvier 2013
-Abrogé par A du 25 avril 2017 (FO 2017 N° 17) avec effet au 1 er septembre 2018
+Abrogé par A du 25 avril 2017 (FO 2017 N° 17) avec effet au 1er septembre 2018
 Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 
 3
@@ -558,7 +558,7 @@ l’exercice d’une charge publique dans les limites fixées à l’article 31 
 
 11)
 
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017 et A du
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017 et A du
 17 août 2018 (FO 2018 N° 34) avec effet au 20 août 2018
 12) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017 et A du
 17 août 2018 (FO 2018 N° 34) avec effet au 20 août 2018
@@ -634,8 +634,8 @@ neuchâtelois.
 
 6
 
-Abrogés par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1er janvier 2013. Dans tout
+Abrogés par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 er janvier 2013. Dans tout
 le texte, la désignation du département a été adaptée en application de l'article 12 de l'A fixant
 les attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
@@ -670,11 +670,11 @@ direction de la
 2
 La différence entre le minimum et le maximum d’une classe s’acquiert en dix
 scolarité
-échelons
-de valeur égale à partir du 1er janvier de l’année qui suit l’expiration
+de
+valeur égale à partir du 1er janvier de l’année qui suit l’expiration d’un délai
 postobligatoire
 
-d’un délai d’attente d’une année complète de service.
+d’attente d’une année complète de service.
 
 Lorsque l’absence d’un membre de direction n’excède pas une année,
 l’augmentation ordinaire de l’échelon intervient.
@@ -726,10 +726,10 @@ ou plus au moment de leur entrée en fonction, le barème est le suivant:
 - 8 échelons à 40 ans révolus au 1er janvier;
 17)
 
-Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1er janvier 2013
+Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 er janvier 2013
 Introduit par A du 8 février 2017 (FO 2017 N° 6) avec effet rétroactif au 1 er janvier 2017
-19) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-20) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+19) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+20) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 18)
 
 7
@@ -892,9 +892,9 @@ nouvelle fonction d’enseignement: elle conserve le nombre d’échelon-s qui
 
 Introduit par A du 27 août 2008 (FO 2008 N° 41) et modifié par A du 5 décembre 2016 (FO
 2016 N° 50) avec effet au 1er janvier 2017
-24) Abrogés par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+24) Abrogés par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 25) Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er juin 2019
-26) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+26) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
 
 9
 
@@ -1195,13 +1195,13 @@ a) directrice ou directeur de centre;
 31)
 
 Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-Introduit par A du 28 juin 2010 (FO 2010 N° 27) avec effet rétroactif au 1 er janvier 2010
+Introduit par A du 28 juin 2010 (FO 2010 N° 27) avec effet rétroactif au 1er janvier 2010
 33) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et modifié
 par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-34) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et modifié
+34) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1er janvier 2013 et modifié
 par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 35) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et modifié
-par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
 32)
 
 13
@@ -1274,10 +1274,10 @@ classes de traitement et les nouvelles.
 
 Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et modifié
 par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-37) Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+37) Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
 38) Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er juin 2019
 39) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-40) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+40) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
 
 14
 
@@ -1446,7 +1446,7 @@ et sportive (EPS) en possession d’un titre universitaire ou HES, du 23 juin
 42)
 
 Introduit par A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
-Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
 44) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 45) RLN VIII 373
 46) FO 2004 N° 49
@@ -2402,32 +2402,27 @@ Classe D
 Classe H
 (28)
 
-* en lien avec la/les branche/s enseignée/s / ** L’indice 23 s’applique aux enseignants-e-s nouvellement engagé-e-s dont la rémunération est fixée à l’échelon 00 et 01 en 2017 et 2018, à l’échelon 02 ou inférieur en
-2019, à l’échelon 03 ou inférieur en 2020, et ainsi de suite. ***Sous réserve des titulaires d’un Master universitaire en éducation physique et sportive ou d’un titre jugé équivalent qui sont classifié-e-s en classe M, indice
+* en lien avec la/les branche/s enseignée/s / ** L’indice 23 s’applique aux enseignants-e-s nouvellement engagé-e-s dont la rémunération est fixée à l’échelon 00 et 01 en 2017 et 2018, à l’échelon 02 ou inférieur en 2019, à l’échelon 03 ou inférieur
+en 2020, et ainsi de suite. ***Sous réserve des titulaires d’un Master universitaire en éducation physique et sportive ou d’un titre jugé équivalent qui sont classifié-e-s en classe M, indice 30, selon les modalités définies à l’article 41b.
 
 48)
 
 Teneur selon A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
 
 152.511.10
-30, selon les modalités définies à l’article 41b.
 
-23
-
-152.511.10
-
-Formation professionnelle
+Formation professionnelle49)
 Cant. : cantonal / Constr : construction / Dipl. : diplôme / ECTS : European Credit Transfer and accumulation System / EFSM : Ecole Fédérale de Sport de Macolin / ens. : enseignement / équi. : équivalent / ES : Ecole Supérieure / ESCEA :
 Ecole Supérieure de Cadres pour l'Economie et l'Administration / ESES : Educateur-trice Social-e ES / ET : Ecole Technique / ETS : Ecole Technique Supérieure / HEP : Haute Ecole Pédagogique / HES : Haute Ecole Spécialisée / IFFP :
 Institut Fédéral de Formation Professionnelle / ing. : ingénieur-e / insti. : instituteur/-trice / péd. : pédagogique / prof. : professionnelle / sec. : secondaire / techn. : technicien-ne / uni. : universitaire
-
-7
 
 Master*
 ou licence*
 univ. ou HES
 + titre péd.
 reconnu
+
+7
 
 Bachelor*
 uni. ou HES
@@ -2518,9 +2513,6 @@ en arts-visuels
 
 de pratique d'une
 école prof.***
-
-Assistant-e
-technique
 
 Classe K
 (35)
@@ -2682,13 +2674,6 @@ C: Classe M
 
 Classe F
 (35)
-Junior:
-Classe A
-Standard:
-Classe B
-Senior:
-Classe C
-(50)
 
 Classe
 G
@@ -2698,30 +2683,14 @@ Classe
 D
 (35)
 
+Classe H
+(35)
+
 Classe J
 (35)
 
 Classe H
 (35)
-
-Classe H
-(35)
-
-Junior:
-Classe A
-Standard:
-Classe B
-Senior:
-Classe C
-(50)
-
-Junior:
-Classe A
-Standard:
-Classe B
-Senior:
-Classe C
-(50)
 
 Classe F
 (35)
@@ -2735,6 +2704,12 @@ Classe H
 * en lien avec la/les branche/s enseignée/s / ** les anciens diplômes ET sont maintenant devenus des diplômes ES / *** attention: la pratique telle que définie ici ne correspond pas aux branches de pratique de l'enseignement obligatoire et des lycées/
 **** L’indice 23 s’applique aux enseignant-e-s nouvellement engagé-e-s dont la rémunération est fixée à l’échelon 00 et 01 en 2017 et 2018, à l’échelon 02 ou inférieur en 2019, à l’échelon 03 ou inférieur en 2020, et ainsi de suite.
 
+49)
+
+Teneur selon A du 22 juin 2022 (RSN 152.513.42; FO 2022 N° 25) avec effet au 1 er juillet 2022
+
+23
+
 152.511.10
 
 Préprofessionnel
@@ -2743,7 +2718,7 @@ Non professionnel
 
 Enseignement
 
-Conservatoire de musique neuchâtelois49)
+Conservatoire de musique neuchâtelois50)
 
 8
 
@@ -2759,7 +2734,7 @@ Chargé-e de cours enseignant-e
 
 Stagiaire
 
-49)
+50)
 
 Master en pédagogie
 instrumentale
@@ -2770,6 +2745,6 @@ Minimum de la classe E
 (30)
 - 10% de réduction
 
-Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
+Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er juin 2019
 
-25
+24
