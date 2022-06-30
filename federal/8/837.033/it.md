@@ -4,8 +4,8 @@ sr: "837.033"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/169"
 title: "Ordinanza del 20 marzo 2020 sulle misure nel settore dell'assicurazione contro la disoccupazione riguardo al coronavirus (COVID-19) (Ordinanza COVID-19 assicurazione contro la disoccupazione)"
 lang: "it"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2020-169-20220401-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2020-169-20220701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulle misure nel settore dell’assicurazione contro la disoccupazi
 
 (Ordinanza COVID-19 assicurazione contro la disoccupazione)
 
-del 20 marzo 2020 (Stato 1° aprile 2022)
+del 20 marzo 2020 (Stato 1° luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -70,8 +70,6 @@ ordina:
 <sup>4</sup> Se chiede l’indennità per lavoro ridotto per il tempo di lavoro che non è dedicato alle persone in formazione, l’azienda deve comprovare una perdita di lavoro computabile.
 
 ###### Art. 8k[^21]
-
-La durata massima dell’indennità per lavoro ridotto è prolungata di dodici periodi di conteggio.
 
 ###### Art. 9[^22]
 
@@ -131,7 +129,7 @@ La durata massima dell’indennità per lavoro ridotto è prolungata di dodici p
 [^18]: Introdotto dal n. I 1 dell’O dell’8 apr. 2020 sui provvedimenti complementari nel settore dell’assicurazione contro la disoccupazione in relazione al coronavirus (RU 2020 1201). Abrogato dal n. I dell’O del 12 ago. 2020, con effetto dal 1° set. 2020 (RU 2020 3569).
 [^19]: Introdotto dal n. I 1 dell’O dell’8 apr. 2020 sui provvedimenti complementari nel settore dell’assicurazione contro la disoccupazione in relazione al coronavirus (RU 2020 1201). In vigore fino al 31 mar. 2022 (art. 9 cpv. 10).
 [^20]: Introdotto dal n. I dell’O del 12 ago. 2020, in vigore dal 1° set. 2020 (RU 2020 3569).
-[^21]: Introdotto dal n. I dell’O del 23 giu. 2021 (Aumento della durata massima di riscossione dell’indennità per lavoro ridotto e proroga della durata di validità di altre misure), in vigore dal 1° lug. 2021 (RU 2021 382).
+[^21]: Introdotto dal n. I dell’O del 23 giu. 2021 (Aumento della durata massima di riscossione dell’indennità per lavoro ridotto e proroga della durata di validità di altre misure) (RU 2021 382). In vigore fino al 30 giu. 2022 (art. 9 cpv. 8 e 9).
 [^22]: Nuovo testo giusta dal n. I 1 dell’O dell’8 apr. 2020 sui provvedimenti complementari nel settore dell’assicurazione contro la disoccupazione in relazione al coronavirus, in vigore dal 9 apr. 2020 (RU 2020 1201).
 [^23]: RU 2020 877 1075 1201
 [^24]: Introdotto dal n. I dell’O del 12 ago. 2020, in vigore dal 1° set. 2020 (RU 2020 3569).
