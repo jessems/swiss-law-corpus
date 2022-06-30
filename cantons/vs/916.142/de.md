@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.142"
 title: "Verordnung über den Rebbau und den Wein"
 lang: "de"
-version: "2021-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/916.142/versions/2939/show_as_json"
+version: "2022-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/916.142/versions/3051/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19214"
 format: "lexwork"
 ---
@@ -15,25 +15,25 @@ Verordnung<br>über den Rebbau und den Wein
 
 (VRW)
 
-vom 17.03.2004 (Stand 01.09.2021)
+vom 17.03.2004 (Stand 01.07.2022)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen das Bundesgesetz über die Landwirtschaft vom 29. April 1998 (Landwirtschaftsgesetz, LwG);
+eingesehen das Bundesgesetz über die Landwirtschaft vom 29. April 1998 (LwG);
 
-eingesehen die Bundesverordnung über den Rebbau und die Einfuhr von Wein vom 7. Dezember 1998 (Weinverordnung);
+eingesehen das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände vom 20. Juni 2014 (LMG);
 
-eingesehen das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992 (Lebensmittelgesetz, LMG) und die Lebensmittelverordnung vom 1. März 1995;
+eingesehen die Bundesverordnung über den Rebbau und die Einfuhr von Wein vom 14. November 2007 (Weinverordnung, VRW);
 
-eingesehen die Verordnung des Bundesrats über die Kontrolle des Handels mit Wein vom 28. Mai 1997;
+eingesehen die Verordnung des EDI über Getränke vom 16. Dezember 2016 (VG);
 
-eingesehen das kantonale Gesetz über die Landwirtschaft vom 28. September 1993 (kLwG);
+eingesehen die Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016 (LGV);
 
-eingesehen das kantonale Gesetz über den Schutz von Personendaten von 28. Juni 1984;
+eingesehen das kantonale Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes vom 8. Februar 2007 (kLwG);
 
-auf Antrag des Departements der Finanzen, Landwirtschaft und Äusseren Angelegenheiten,
+auf Antrag des für die Volkswirtschaft zuständigen Departements, \*
 
-beschliesst:
+verordnet:
 
 ###### Art. 1 Zweck
 
@@ -68,10 +68,11 @@ beschliesst:
 - f) die Sicherstellung der Beratung und der Kontrolle der umweltverträglichen Bewirtschaftungsmethoden;
 - g) die Erstellung und die Verteilung der Produktionsrechte (Bescheinungen);
 - h) die Koordination der Aktualisierung der Rebbausektoren durch die Gemeinden und ihre Unterstützung in dieser Aufgabe;
-- i) \* die Anerkennung der traditionellen, spezifischen und ursprünglichen Bezeichnungen;
+- i) \* die Definition der Weine mit spezifischen und traditionellen Bezeichnungen;
+- i<sup>bis</sup> \* die Festlegung der Anforderungen an die kontrollierten Ursprungsbezeichnungen;
 - j) \* die Führung, die Organisation und die Überwachung der Kontrolle der Weinernte;
-- k) \* die Ernennung der offiziellen Kontrolleure für jede Weinregion durch den Staatsrat;
-- l) \* das Ergreifen von allen notwendigen Massnahmen bei Unregelmässigkeiten und der definitive Entscheid über alle Streitigkeiten bezüglich der Kontrolle der Weinernte;
+- k) \* …
+- l) \* das Ergreifen von allen notwendigen Massnahmen bei Unregelmässigkeiten, unter Vorbehalt der an andere Stellen übertragenen Zuständigkeiten, und der definitive Entscheid über alle Streitigkeiten bezüglich der Kontrolle der Weinernte;
 - m) \* die Führung von weinwirtschaftlichen Statistiken.
 
 <sup>2</sup> Sie ist mit allen Aufgaben betraut, welche nicht ausdrücklich einer anderen Behörde zugewiesen sind.
@@ -99,8 +100,8 @@ beschliesst:
 - a) die Ertragsgrenze im Sinne von Artikel 44 jährlich auf Ende Juni nach Angebot und Nachfrage des Marktes festzulegen;
 - b) die Richtpreise der Trauben vor der Ernte festzulegen;
 - c) die Kontrollen und die verschiedenen Aufgaben, die ihr durch das Kapitel 10 dieser Verordnung anvertraut sind, vorzunehmen;
-- d) die Qualitätskontrollen durch Degustation zu organisieren;
-- e) die festgestellten Unregelmässigkeiten anlässlich der Degustationskontrollen dem Kantonschemiker zu melden;
+- d) \* die Qualitätskontrollen durch Degustation zu organisieren und bei Unregelmässigkeiten die Deklassierung auszusprechen;
+- e) \* die anlässlich der Degustationskontrollen festgestellten Unregelmässigkeiten der Schweizer Weinhandelskontrolle (SWK), dem Kantonschemiker und der Dienststelle zu melden;
 - f) die Zahlen des Walliser Weinmarktes zusammenzuführen;
 - g) \* die Strategie im Bereich der Absatzförderung sowie der Weinbranche im Allgemeinen zu definieren;
 - h) \* die gesetzlichen Änderungen in allen Bereichen, welche die Weinbranche betreffen, vorzuschlagen.
@@ -113,7 +114,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinde bestimmt einen Rebbergregisterhalter und kann eine kommunale Rebbaukommission ernennen.
 
-<sup>2</sup> Sie meldet der Dienststelle die Eigentumsänderungen betreffend der Rebflächen.
+<sup>2</sup> Sie meldet der Dienststelle die Eigentumsänderungen betreffend der Rebflächen. \*
 
 <sup>3</sup> Sie passt die Rebbausektoren ihres Rebberges den qualitativen Anforderungen der AOC Weine an. \*
 
@@ -121,7 +122,7 @@ beschliesst:
 
 <sup>5</sup> Sie ist zuständig für die Aufteilung der Produktionsrechte.
 
-<sup>6</sup> Für die Anwendung der Bezeichnung Grand Cru gemäss Kapitel 11 dieser Verordnung kann sie allein oder mit Nachbargemeinden ein Reglement erstellen.
+<sup>6</sup> Für die Anwendung der Kennzeichnung Grand Cru gemäss Kapitel 11 dieser Verordnung kann sie allein oder mit Nachbargemeinden ein Reglement erstellen. \*
 
 <sup>7</sup> Auf der Grundlage einer Gemeindeklausel kann sie den Rebberg unter Bann stellen.
 
@@ -166,6 +167,8 @@ beschliesst:
 
 <sup>2</sup> Es entspricht der Fläche, die vernünftigerweise zum Wenden nötig ist.
 
+<sup>2<sup>bis</sup></sup> Wird nachgewiesen, dass ausgewogene spezifische Massnahmen zugunsten der Biodiversität getroffen wurden, gilt die diesbezügliche Fläche als Rebfläche. \*
+
 <sup>3</sup> Die Bestimmungen des Bundesrechts bleiben vorbehalten.
 
 ###### Art. 11 Erlaubte Rebsorten
@@ -194,7 +197,7 @@ beschliesst:
 
 <sup>4</sup> Eine Kontrolle an Ort wird durch die Dienststelle durchgeführt, welche die Vormeinung der Dienststelle für Wald und Landschaft einfordert und namentlich in Anwendung der Kriterien des Bundesrechts beschliesst.
 
-<sup>5</sup> Befindet sich die Parzelle am Ufer eines Wasserlaufs, wird das Gesuch der kantonalen Dienststelle für Strassen Verkehr und Flussbau sowie der kantonalen Dienststelle für Umweltschutz zur Vormeinung unterbreitet. \*
+<sup>5</sup> Befindet sich die Parzelle am Ufer eines Fliessgewässers, wird das Gesuch den zuständigen kantonalen Dienststellen für Flussbau, für Raumentwicklung, sowie für Umwelt zur Vormeinung unterbreitet. \*
 
 ###### Art. 14 Rebbausektoren
 
@@ -253,7 +256,7 @@ beschliesst:
 - f) das Jahr des Wiederaufbaus oder der Neuanpflanzung;
 - g) die Fläche pro Rebsorte, die Rebsorte und das Unterlagenholz;
 - h) der Rebbausektor;
-- i) \* die Hangneigung (50%, Terrasse);
+- i) \* die Hangneigung (nach den von den Direktzahlungen verwendeten Daten);
 - j) \* die Zugehörigkeit zum Weingebiet oder ausserhalb des Weingebiets in der Landwirtschaftszone oder Bauzone.
 
 ###### Art. 16 Zusammenlegen der Parzellen
@@ -298,7 +301,7 @@ beschliesst:
 
 <sup>2</sup> Jeder Weinbauer und jeder Rebschulist muss in der Lage sein, über das angepflanzte oder gelagerte Pflanzengut seines Rebberges Auskunft zu erteilen. Ebenso hat er alle notwendigen Dokumente, welche die Echtheit der Rebsorte und der Unterlage der betroffenen Mengen bescheinigt, sowie der Name des Lieferanten, respektiv des Käufers vorzuweisen.
 
-<sup>3</sup> Auf Anfrage der Dienststelle ist der Weinbauer gehalten, für alles eingeführte Pflanzengut die vom Bund geforderten Begleitdokumente bei der Einfuhr vorzuweisen. Jede Anpflanzung mit importiertem Pflanzengut muss der Dienststelle bis spätestens am 30. Juni nach der Pflanzung gemeldet werden. \*
+<sup>3</sup> Auf Anfrage der Dienststelle ist der Weinbauer gehalten, für alles eingeführte Pflanzengut die vom Bund geforderten Begleitdokumente bei der Einfuhr vorzuweisen. \*
 
 # 4 Produktionsrechte (Bescheinigungen)
 
@@ -306,16 +309,16 @@ beschliesst:
 
 <sup>1</sup> Die Bescheinigung ist ein Amtsdokument, erstellt durch die Dienststelle gemäss den Daten des kantonalen Rebbergregisters, welche die maximalen Produktionsrechte pro Rebfläche festlegt.
 
-<sup>2</sup> Die Bescheinigung ist auf den Eigentümer ausgestellt und wird nach Gemeinden gestützt auf die Gesamtheit seiner Parzellen, nach Massgabe der Rebsorte, der Kategorie und der Ursprungsbezeichnung zugestellt. \*
+<sup>2</sup> Die Bescheinigung ist auf den Eigentümer ausgestellt und wird nach Gemeinden, gestützt auf die Gesamtheit seiner Parzellen, nach Massgabe der Rebsorte, der Weinklasse und der Ursprungsbezeichnung zugestellt. \*
 
 <sup>2<sup>bis</sup></sup> Sie ist mit einem spezifischen Rückverfolgbarkeitscode versehen. \*
 
-<sup>3</sup> Die Produktion von Tafeltrauben ist nicht in der Bescheinigung enthalten.
+<sup>3</sup> … \*
 
 <sup>4</sup> Geben kein Anrecht auf eine Bescheinigung: \*
 
 - a) \* die den gesetzlichen Anforderungen nicht entsprechenden Rebflächen;
-- b) \* die brachliegenden oder vernachlässigten Parzellen;
+- b) \* die vernachlässigten oder derelinquierten Parzellen;
 - c) \* Rebberge, deren Anpflanzung gemäss Artikel 9 Absatz 4 bewilligt wurde.
 
 <sup>5</sup> In speziellen Fällen kann die Dienststelle für ein begründetes Gesuch ein Doppel der Bescheinigung ausstellen. \*
@@ -328,14 +331,25 @@ beschliesst:
 
 <sup>3</sup> Die Aufteilung der Bescheinigungen liegt im Zuständigkeitsbereich derjenigen Gemeinde, in der sich die betroffenen Parzellen befinden.
 
+###### Art. 24a \* Zusammenlegung von Bescheinigungen
+
+<sup>1</sup> Bescheinigungen, die kumulativ dieselbe Gemeinde, dieselbe Rebsorte, dieselbe Weinklasse und dieselbe Ursprungsbezeichnung betreffen, können zusammengelegt werden.
+
+<sup>2</sup> Die Zusammenlegung von Bescheinigungen unter den in Absatz 1 genannten Bedingungen kann insbesondere in Betracht gezogen werden, wenn ein einziger Bewirtschafter die Parzellen mehrerer Eigentümer erntet und anschliessend die entsprechende Ernte demselben Einkellerer abliefert.
+
+<sup>3</sup> Die Bescheinigungen werden im vom Kanton zur Verfügung gestellten Informatiksystem zusammengelegt. Daraus ergibt sich eine einzige zusammengelegte Bescheinigung, deren Gesamtfläche jener der ursprünglichen Bescheinigungen entspricht.
+
+<sup>4</sup> Die Zusammenlegung der Bescheinigungen liegt im Zuständigkeitsbereich des Bewirtschafters.
+
 ###### Art. 25 Arten
 
-<sup>1</sup> Die Bescheinigungen sind getrennt nach Rebsorten, Kategorien und Ursprungs-bezeichnungen ausgestellt. \*
+<sup>1</sup> Die Bescheinigungen sind getrennt nach Rebsorten, Weinklassen und Ursprungsbezeichnungen ausgestellt. \*
 
-<sup>2</sup> Zwei Bescheinigungsarten sind zugelassen:
+<sup>2</sup> Drei Bescheinigungsarten sind zugelassen: \*
 
-- a) Ursprungsbescheinigung pro Rebsorte, Kategorie und Ursprungsbezeichnung;
-- b) \* Teilbescheinigung, welche sich aus der Aufgliederung einer Ursprungsbescheinigung ergibt.
+- a) \* Ursprungsbescheinigung pro Rebsorte, Weinklasse und Ursprungsbezeichnung;
+- b) \* Teilbescheinigung, die sich aus der Aufgliederung einer Ursprungs- oder Teilbescheinigung ergibt;
+- c) \* zusammengelegte Bescheinigung, die sich aus der Zusammenlegung mehrerer Ursprungs- und/oder Teilbescheinigungen ergibt.
 
 ###### Art. 26 Inhalt
 
@@ -345,9 +359,9 @@ beschliesst:
 - b) die Name, Vorname(n) und die Adresse des Eigentümers;
 - c) das Jahr;
 - d) die Gemeinde, in der sich die Parzellen befinden;
-- e) \* die Rebsorte, die Kategorie und die Ursprungsbezeichnung;
+- e) \* die Rebsorte, die Weinklasse und die Ursprungsbezeichnung;
 - f) die Rebfläche in Quadratmeter;
-- g) \* das Produktionsrecht, ausgedrückt in Kilogramm, unter Angabe der quantitativen Ertragsgrenze für jede der drei Kategorien für die betroffenen Flächen.
+- g) \* das Produktionsrecht, ausgedrückt in Kilogramm, unter Angabe der quantitativen Ertragsgrenze für jede der drei Weinklassen für die betroffenen Flächen.
 
 <sup>2</sup> Die Teilbescheinigungen enthalten namentlich folgende Angaben:
 
@@ -355,15 +369,17 @@ beschliesst:
 - b) die Teilungsnummer;
 - c) der Stempel und die Unterschrift des kommunalen Rebbergregisterhalters.
 
+<sup>3</sup> Die zusammengelegten Bescheinigungen enthalten namentlich die kumulativen Elemente der Ursprungs- und/oder Teilbescheinigungen. \*
+
 ###### Art. 27 Zustellung
 
 <sup>1</sup> Jährlich übermittelt die Dienststelle jedem Eigentümer, aufgeteilt nach der Gemeinde, in der sich die Parzellen befinden, folgende Angaben:
 
 - a) \* eine Kopie seines Rebbergregisters;
-- b) \* eine Bescheinigung pro Fläche für jede Rebsorte, Kategorie und Ursprungsbezeichnung;
+- b) \* eine Bescheinigung pro Fläche für jede Rebsorte, Weinklasse und Ursprungsbezeichnung.
 - c) \* …
 
-<sup>2</sup> Bei der Ausgabe der Bescheinigungen übermittelt die Dienststelle dem Rebbergregisterhalter der Gemeinde eine Kopie des Rebbergregisters jedes Eigentümers.
+<sup>2</sup> … \*
 
 ###### Art. 28 \* Kompensation Pinot noir - Gamay
 
@@ -377,7 +393,7 @@ beschliesst:
 
 <sup>2</sup> Die Bescheinigungen müssen dem Einkellerer spätestens bei der ersten Einlieferung der Weinernte ausgehändigt werden.
 
-<sup>3</sup> Auf jeder hinterlegten Bescheinigung müssen die vollständige Adresse des Lieferanten (Name, Vorname(n), Vatername und Wohnort) sowie die Kategorie angegeben sein, welcher dieser die Weinernte der auf der Bescheinigung aufgeführten Fläche zuweisen will. \*
+<sup>3</sup> Auf jeder hinterlegten Bescheinigung müssen die vollständige Adresse des Lieferanten (Name, Vorname(n), Vatername und Wohnort), seine Businesspartner-Nummer sowie die einzige Weinklasse angegeben sein, welcher dieser die Weinernte der auf der Bescheinigung aufgeführten Fläche zuweisen will. \*
 
 <sup>4</sup> Sie müssen sofort durch den Einkellerer datiert und unterzeichnet werden.
 
@@ -387,9 +403,13 @@ beschliesst:
 
 <sup>2</sup> Die Bescheinigung von jedem Lieferant (Eigentümer, Selbstbewirtschafter, Einkellerer) muss Gegenstand einer Kontrolle und einer individuellen Deklassierung sein.
 
-<sup>3</sup> Die Einkellerer deklassieren die eingebrachten Mengen in die entsprechende Kategorie, wenn der festgestellte natürliche Mindestzuckergehalt für Weine dieser Kategorie nicht erreicht wird. Die Deklassierung erfolgt für den Posten, welcher die Deklassierung verursacht hat. \*
+<sup>3</sup> Die Einkellerer deklassieren die eingebrachten Mengen in die nächstniedrigere Weinklasse, wenn der festgestellte natürliche Mindestzuckergehalt für Weine dieser Weinklasse nicht erreicht wird. Die Deklassierung erfolgt für die Traubenlieferung, welche die Deklassierung verursacht hat. \*
 
 <sup>4</sup> … \*
+
+<sup>5</sup> Die Einkellerer deklassieren die entgegengenommenen Traubenlieferungen, welche die quantitative Ertragsgrenze (QEG) für die gemeldete Klasse überschreiten, in die nächstniedrigere Klasse. Die Deklassierung erfolgt für den gesamten betroffenen Traubenposten. \*
+
+<sup>6</sup> Wenn eine Traubenlieferung nicht den natürlichen Mindestzuckergehalt für die Tafelweine aufweist, kann sie nicht zu Wein weiterverarbeitet werden. \*
 
 # 5 Rebsorten und Unterlagen
 
@@ -408,12 +428,12 @@ beschliesst:
 
 <sup>1</sup> Als einheimische Rebsorten werden folgende Rebsorten betrachtet:
 
-- a) \* Weisse Rebsorten: Amigne (2 bis 3), Arvine (3), Humagne blanc (2), Resi (2);
+- a) \* Weisse Rebsorten: Amigne (2 bis 3), Arvine (Petite Arvine) (3), Humagne blanc (Humagne blanche) (2), Resi (2);
 - b) Rote Rebsorten: Cornalin du Valais (3) (Landroter).
 
 <sup>2</sup> Als traditionelle Rebsorten werden folgende Rebsorten betrachtet:
 
-- a) Weisse Rebsorten: Chardonnay (1), Chasselas (1), Gwäss (Gouais) (2 bis 3), Himbertscha (1 bis 2), Lafnetscha (1), Marsanne blanche (3) (Ermitage), Muscat (1 bis 2), Pinot blanc (1), Pinot gris (Malvoisie) (1), Riesling (Petit Rhin) (2), Müller-Thurgau oder Riesling-Sylvaner (Riesling x Chasselas de Courtiller) (F), Roussanne (2 bis 3), Savagnin blanc (Heida oder Païen) (1 bis 2), Sylvaner (Gros Rhin) (1 bis 2);
+- a) \* Weisse Rebsorten: Chardonnay (1), Chasselas (1), Gwäss (Gouais) (2 bis 3), Himbertscha (1 bis 2), Lafnetscha (1), Marsanne blanche (Marsanne, Ermitage) (3), Muscat (1 bis 2), Pinot blanc (1), Pinot gris (Malvoisie) (1), Riesling (Petit Rhin) (2), Müller-Thurgau oder Riesling-Sylvaner (Riesling x Chasselas de Courtiller) (F), Roussanne (2 bis 3), Savagnin blanc (Heida oder Païen) (1 bis 2), Sylvaner (Gros Rhin) (1 bis 2);
 - b) Rote Rebsorten: Durize (Rouge de Fully) (3), Eyholzer Roter (2), Gamay (1), Humagne rouge (3), Pinot noir (1), Syrah (2 bis 3).
 
 ###### Art. 33 \* Andere Rebsorten
@@ -432,15 +452,15 @@ beschliesst:
 
 ###### Art. 34 AOC Wallis nicht berechtigte Rebsorten \*
 
-<sup>1</sup> Für Versuche mit AOC Wallis nicht berechtigten Rebsorten muss vorgängig eine Bewilligung bei der Dienststelle eingeholt werden. \*
+<sup>1</sup> … \*
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Weine, welche von AOC Wallis nicht berechtigten Rebsorten abstammen, haben kein Recht auf die Bezeichnung AOC oder auf irgendeine traditionelle Walliser Bezeichnung. \*
+<sup>3</sup> Weine, welche von AOC Wallis nicht berechtigten Rebsorten abstammen, haben kein Recht auf die Ursprungsbezeichnung AOC oder auf irgendeine traditionelle Walliser Bezeichnung. \*
 
 <sup>4</sup> Sie können nicht mit anderen AOC-Weinen zusammengemischt werden.
 
-<sup>5</sup> Die Hauptetiquette muss die Bezeichnung "Landwein" aufweisen.
+<sup>5</sup> Die Hauptetiquette muss die Weinklasse “Landwein“ aufweisen. \*
 
 ###### Art. 34a \* Mischanbau
 
@@ -468,11 +488,11 @@ beschliesst:
 
 <sup>2</sup> Sie wird für alle Rebsorten bei denen die Anpflanzung in den Artikeln 32 und 33 erlaubt ist, erteilt.
 
-<sup>3</sup> Schaumweine mit der kontrollierten Ursprungsbezeichnung AOC Wallis sind das Erzeugnis aus Stillweinen, die alle Bestimmungen der Walliser AOC erfüllen. \*
+<sup>3</sup> Schaum- und Perlweine mit der kontrollierten Ursprungsbezeichnung AOC Wallis sind das Erzeugnis aus Stillweinen, die alle Bestimmungen der Walliser AOC erfüllen. \*
 
 ###### Art. 38 \* Landweine
 
-<sup>1</sup> Die Bezeichnung Landweine (LW) wird Weinen zugeteilt, die aus Walliser LW-Weinernten stammen und für diese mit traditioneller Bezeichnung den Anforderungen, die in den Artikeln 41 und 43 vorgesehen sind, entsprechen. \*
+<sup>1</sup> Die Weinklasse "Landweine" (LW) wird Weinen zugeteilt, die aus Walliser LW-Weinernten stammen und die in den Artikeln 41 und 43 vorgesehenen Anforderungen für diese traditionellen Bezeichnungen erfüllen. \*
 
 ###### Art. 39 \* Tafelweine
 
@@ -497,17 +517,13 @@ beschliesst:
 | Rote Rebsorten: |  |  |  |  |
 | Alle roten Rebsorten \* | 83.0 | 20.0 | 70.6 | 17.2 |
 
-<sup>2</sup> Für die Rebberge unterhalb von Evionnaz wird der Mindestgehalt an natürlichem Zucker der weissen beziehungsweise roten Rebsorten, welche Anrecht auf AOC-Weine haben, um 1.0 Prozent Brix beziehungsweise 1.4 Prozent Brix herabgesetzt. Diese Weine müssen obligatorisch die Herkunftsbezeichnung der betreffenden Gemeinde benutzen (z.B. Fendant von Vouvry, Pinot noir von Monthey usw.). \*
+<sup>2</sup> … \*
 
 <sup>3</sup> In Jahren mit aussergewöhnlich ungünstigen klimatischen Bedingungen kann der Vorsteher des mit der Landwirtschaft beauftragten Departements, nach Anhörung der Branchenorganisation, bei der Ernteeröffnung eine Herabsetzung dieser natürlichen Mindestzuckergehalte beschliessen.
 
-<sup>4</sup> Für das Traubengut, das zur Herstellung von Walliser AOC-Schaumweinen bestimmt ist, beträgt der natürliche Mindestzuckergehalt 17.2 Prozent Brix (70,6 °Oe). \*
+<sup>4</sup> Für das Traubengut, das zur Herstellung von Walliser AOC-Schaum- und Perlweinen bestimmt ist, beträgt der natürliche Mindestzuckergehalt 17.2 Prozent Brix (70,6 °Oe). \*
 
-###### Art. 42 Klassierung
-
-<sup>1</sup> Wenn eine Traubenlieferung nicht den natürlichen Mindestzuckergehalt für AOC-Weine beziehungsweise LW aufweist, wird sie direkt in der niedrigeren Kategorie klassiert. \*
-
-<sup>2</sup> Wenn eine Traubenlieferung nicht den natürlichen Mindestzuckergehalt für TW aufweist, kann sie nicht zu Wein weiterverarbeitet werden. \*
+###### Art. 42 \* …
 
 ###### Art. 43 Quantitative Ertragsgrenzen (QEG)
 
@@ -522,7 +538,7 @@ beschliesst:
 
 <sup>2</sup> Die quantitativen Ertragsgrenzen der AOC-Weine, beziehungsweise der LW und TW können in keinem Fall kumuliert werden. \*
 
-<sup>3</sup> Für die Rebberge unterhalb von Evionnaz werden die quantitativen Ertragsgrenzen, welche Anrecht auf AOC-Weine haben, um 1.250kg/m² für den Chasselas und um 0.100kg/m² für die roten Rebsorten herabgesetzt. \*
+<sup>3</sup> … \*
 
 ###### Art. 44 \* Zuständigkeit der Branchenorganisation in Bezug auf den Ertrag
 
@@ -530,7 +546,7 @@ beschliesst:
 
 <sup>2</sup> Bei der Kategorie Landweine mit traditioneller Bezeichnung kann sie maximal um 0.3kg/m² Trauben herabsetzen. \*
 
-<sup>3</sup> Wenn sie die quantitative Ertragsgrenze der AOC-Weine herabsetzt, entscheiden die Einkellerer, in welcher anderen Kategorie als AOC die Mengen zwischen der herabgesetzten und der maximalen Ertragsgrenze klassiert werden.
+<sup>3</sup> Wenn sie die quantitative Ertragsgrenze der AOC-Weine herabsetzt, entscheidet die Branchenorganisation, in welcher anderen Weinklasse als AOC die Mengen zwischen der herabgesetzten und der gesetzlich festgelegten maximalen Ertragsgrenze klassiert werden. \*
 
 <sup>4</sup> Sie veröffentlicht ihren Entscheid vor Ende Juni im Amtsblatt.
 
@@ -538,11 +554,11 @@ beschliesst:
 
 ###### Art. 45 Einkellerung und Vinifizierung
 
-<sup>1</sup> Um in den Genuss einer speziellen Ursprungsbezeichnung zu gelangen, müssen die Trauben und Moste der verschiedenen Kategorien und geographischen Bezeichnungen gesondert geerntet, eingekellert und vinifiziert werden.
+<sup>1</sup> Um Anspruch auf eine spezifische Bezeichnung oder Kennzeichnung zu haben, müssen die Trauben und Moste der verschiedenen Weinklassen und geographischen Bezeichnungen gesondert geerntet, eingekellert und vinifiziert werden. \*
 
 <sup>2</sup> Die Weinbehälter, die zur Vinifizierung und Lagerung gebraucht werden, müssen mit ihrem Inhalt beschriftet und mit einer Messvorrichtung eingerichtet sein, damit sie leicht kontrolliert werden können.
 
-<sup>3</sup> Die Verfahren zur Vinifizierung sind durch die Bundesverordnung über Lebensmittel und Gebrauchsgegenstände vom 23. November 2005 (LGV), die Bundesverordnung des EDI über alkoholische Getränke vom 29. November 2013, namentlich ihren Anhang 2, sowie die Empfehlungen der Forschungsanstalt Agroscope und der önologischen Beratungsstellen geregelt. \*
+<sup>3</sup> Die önologischen Verfahren und Behandlungen sind durch die Bundesverordnung über Lebensmittel und Gebrauchsgegenstände, die Verordnung des EDI über Getränke, die Bundesverordnung über den Rebbau und die Einfuhr von Wein, sowie durch die vorliegende Verordnung geregelt. \*
 
 ###### Art. 46 Verschnitt
 
@@ -552,7 +568,7 @@ beschliesst:
 
 <sup>3</sup> Der Verschnitt von AOC-Walliser Wein mit Nicht-Walliser-Wein ist verboten. \*
 
-<sup>4</sup> Darüber hinaus wird auf die Vorgaben nach Artikel 8 der Bundesverordnung über alkoholische Getränke verwiesen. \*
+<sup>4</sup> Darüber hinaus wird auf die Vorgaben der Verordnung des EDI über Getränke verwiesen. \*
 
 ###### Art. 47 Zugabe
 
@@ -585,7 +601,7 @@ beschliesst:
 
 <sup>3</sup> Der Wein muss nach eventuellen, oben aufgeführten Anreicherungsprozessen ein Volumenprozent von mindestens 8.5 Prozent Vol. aufweisen.
 
-<sup>4</sup> Darüber hinaus wird auf die Vorgaben nach Artikel 4 Absatz 5 der Bundesverordnung über alkoholische Getränke sowie nach Appendix 14 ihres Anhangs 2 verwiesen.
+<sup>4</sup> Darüber hinaus wird auf die Vorgaben der Verordnung des EDI über Getränke verwiesen. \*
 
 ###### Art. 48d \* Schwefeldioxidgehalt
 
@@ -598,7 +614,7 @@ beschliesst:
 
 <sup>3</sup> Den obgenannten Süssweinen und Weinen aus Spätlese sowie den Trauben, aus welchen sie stammen, dürfen weder Alkohol, Zucker noch Traubensaftkonzentrat zugesetzt werden.
 
-<sup>4</sup> Darüber hinaus wird auf die Vorgaben nach Anlage 9 des Anhangs 2 der Bundesverordnung über alkoholische Getränke verwiesen.
+<sup>4</sup> Darüber hinaus wird auf die Vorgaben der Verordnung des EDI über Getränke verwiesen. \*
 
 ###### Art. 48e \* Gehalt an flüchtiger Säure
 
@@ -609,9 +625,9 @@ beschliesst:
 
 <sup>2</sup> Als besondere Verfahren gelten die Produktionsarten der Weine, die in Artikel 48d Absatz 2 und 3 beschrieben sind.
 
-<sup>3</sup> Darüber hinaus wird auf die Vorgaben nach Anlage 10 des Anhangs 2 der Bundesverordnung über alkoholische Getränke verwiesen. \*
+<sup>3</sup> Darüber hinaus wird auf die Vorgaben der Verordnung des EDI über Getränke verwiesen. \*
 
-# 8 Traditionelle Bezeichnungen der AOC-Weine
+# 8 Kennzeichnungen der AOC-Weine und weinspezifische Begriffe \*
 
 ## 8.1 AOC-Weissweine
 
@@ -647,7 +663,7 @@ beschliesst:
 
 ###### Art. 54a \* Petite Arvine
 
-<sup>1</sup> "Petite Arvine" ist die traditionelle Bezeichnung des Walliser AOC-Weines, der aus der Rebsorte Arvine stammt.
+<sup>1</sup> “Petite Arvine“ ist ein Walliser AOC-Wein, der aus der Rebsorte Arvine stammt. \*
 
 ###### Art. 54b \* Gletscherwein
 
@@ -659,7 +675,7 @@ beschliesst:
 
 ###### Art. 55 Dôle
 
-<sup>1</sup> Der Dôle ist ein Walliser AOC-Wein, der aus reinem Pinot noir oder einer Mischung von roten Rebsorten stammt. Diese Mischung muss mindestens 51 Prozent Pinot noir und Gamay enthalten. In diesen 51 Prozent muss der Pinot noir überwiegen. \*
+<sup>1</sup> Der Dôle ist ein Walliser AOC-Wein, der aus reinem Pinot noir oder einer Mischung von roten Rebsorten stammt. Diese Mischung muss mindestens 51 Prozent Pinot noir und Gamay enthalten. In diesem Pinot-Gamay-Anteil muss der Pinot noir überwiegen. \*
 
 <sup>2</sup> Jegliche Zugabe ist verboten. \*
 
@@ -675,7 +691,7 @@ beschliesst:
 
 ###### Art. 57a \* Weisser Dôle
 
-<sup>1</sup> Der weisse Dôle ist ein Walliser AOC-Roséwein, der aus reinem Pinot noir oder einer Mischung von roten Rebsorten stammt. Diese Mischung muss mindestens 51 Prozent Pinot noir und Gamay enthalten. In diesen 51 Prozent muss der Pinot noir überwiegen. \*
+<sup>1</sup> Der weisse Dôle ist ein Walliser AOC-Roséwein, der aus reinem Pinot noir oder einer Mischung von roten Rebsorten stammt. Diese Mischung muss mindestens 51 Prozent Pinot noir und Gamay enthalten. In diesem Pinot-Gamay-Anteil muss der Pinot noir überwiegen. \*
 
 <sup>2</sup> Er muss der Definition der Roséweine gemäss Artikel 27a Absatz 2 der Bundesweinverordnung entsprechen. \*
 
@@ -689,29 +705,79 @@ beschliesst:
 
 <sup>2</sup> Der Walliser Rosé kann bis zu 10 Prozent mit Walliser AOC-Weissweinen verschnitten werden. \*
 
+## 8.3 Weinspezifische Begriffe \*
+
+###### Art. 58a \* Auslese
+
+<sup>1</sup> Als “Auslese“ kann ein Walliser AOC-Wein bezeichnet werden, den der Produzent hervorheben will.
+
+###### Art. 58b \* Beerenauslese
+
+<sup>1</sup> Als “Beerenauslese“ kann ein Walliser AOC-Wein bezeichnet werden, der aus Trauben mit Edelfäulebefall erzeugt worden ist.
+
+<sup>2</sup> Der natürliche Mindestzuckergehalt ist auf 30 Prozent Brix (129,1 °Oe) festgelegt.
+
+<sup>3</sup> Jede Anreicherung oder Konzentration ist verboten.
+
+###### Art. 58c \* Walliser Auslese
+
+<sup>1</sup> Als “Walliser Auslese“ kann ein Walliser AOC-Wein bezeichnet werden, wenn er die Anforderungen der entsprechenden kantonalen Verordnung erfüllt.
+
+###### Art. 58d \* Reserve
+
+<sup>1</sup> Die Bezeichnung “Reserve“ kann für einen Walliser AOC-Wein, der nach einem Reifungsprozess von mindestens 18 Monaten ab dem 1. Oktober des Erntejahres für Rotweine beziehungsweise von 12 Monaten ab dem 1. Oktober des Erntejahres für Weissweine auf den Markt gelangt, verwendet werden.
+
+###### Art. 58e \* Beerli oder Beerliwein
+
+<sup>1</sup> Als “Beerli“ oder “Beerliwein“ kann ein Walliser AOC-Rotwein bezeichnet werden, der ohne Kämme verarbeitet wurde.
+
+###### Art. 58f \* Eiswein
+
+<sup>1</sup> Als “Eiswein“ kann ein Walliser AOC-Wein aus zum Erntezeitpunkt am Stock gefrorenen Trauben, die vor dem Auftauen gekeltert werden, bezeichnet werden.
+
+<sup>2</sup> Die Lese muss bei einer Temperatur von minus 7 Grad Celsius oder tiefer erfolgen. Der Wein muss einen potentiellen Alkoholgehalt von mindestens 15 Volumenprozent, bzw. mindestens 25.3 Prozent Brix aufweisen.
+
+<sup>3</sup> Jede Anreicherung oder Konzentration ist verboten.
+
+###### Art. 58g \* Flétri oder Flétri sur souche
+
+<sup>1</sup> Als “Flétri“ oder “Flétri sur souche“ kann ein Walliser AOC-Süsswein aus am Stock getrockneten Trauben bezeichnet werden.
+
+<sup>2</sup> Der Wein muss einen potentiellen Alkoholgehalt von mindestens 13 Volumenprozent aufweisen, ihm dürfen weder Alkohol, noch Zucker oder Traubensaftkonzentrat zugesetzt worden sein und er muss nach der normalen Gärung noch Restzucker enthalten.
+
+<sup>3</sup> Jede Anreicherung oder Konzentration ist verboten.
+
+<sup>4</sup> Bezeichnungen wie mi-flétri, semi-flétri usw. sind nicht gestattet.
+
+###### Art. 58h \* Strohwein
+
+<sup>1</sup> Als “Strohwein“ kann ein Walliser AOC-Wein, hergestellt aus weissen oder roten, auf Stroh, Horden, Lattenkisten oder nach einer anderen geeigneten Methode getrockneten Trauben bezeichnet werden.
+
+<sup>2</sup> Jede Anreicherung oder Konzentration ist verboten.
+
 # 9 Bezeichnungen und Ettiketierung
 
 ## 9.1 Spezifische Bezeichnungen
 
 ###### Art. 59 Spezifische Bezeichnungen
 
-<sup>1</sup> Die spezifischen Bezeichnungen sind unter Vorbehalt dieser Verordnung in der Gesetzgebung über Lebensmittel geregelt. \*
+<sup>1</sup> Die spezifischen Bezeichnungen sind unter Vorbehalt der vorliegenden Verordnung in der Bundesverordnung über den Rebbau und die Einfuhr von Wein geregelt. \*
 
 ###### Art. 60 Kontrollierte Ursprungsbezeichnung \*
 
-<sup>1</sup> Weine aus Walliser AOC-Traubenernten müssen die geografische Ursprungsbezeichnung des Wallis führen (AOC-Wallis). \*
+<sup>1</sup> Weine aus Walliser AOC-Traubenernten dürfen die geografische Ursprungsbezeichnung des Wallis führen (AOC-Wallis). \*
 
 <sup>2</sup> Sie werden unter der Bezeichnung der Rebsorte oder ihrer traditionellen Bezeichnung in den Handel gebracht.
 
-<sup>3</sup> Diese Weinmischungen müssen unter einem Phantasienamen mit geographischer Bezeichnung im Zusammenhang mit der AOC-Angabe kommerzialisiert werden.
+<sup>3</sup> Weinmischungen müssen unter einem Phantaisienamen mit geographischer Bezeichnung kommerzialisiert werden. \*
 
 ###### Art. 61 \* Landwein
 
-<sup>1</sup> Landweine müssen die Bezeichnung "LW" tragen.
+<sup>1</sup> Landweine müssen die Klassenbezeichnung "Landwein" tragen. \*
 
 <sup>2</sup> Unter der traditionellen Bezeichnung "Goron", beziehungsweise "Rosé de Goron" können nur Weine aus Walliser LW-Traubenernten in den Handel gebracht werden. Diese Bezeichnung darf nicht mit einer geographischen Referenz begleitet sein. \*
 
-<sup>3</sup> Stammt ein Wein nur aus der Rebsorte Chasselas, Pinot noir oder Gamay, so kann er ebenfalls als Rebsortenbezeichnung verbunden mit einer geographischen Herkunftsbezeichnung (z.B. Chasselas romand, Schweizer Pinot noir, Schweizer Rosé de Gamay usw.) und dem Vermerk "Landwein" in den Handel gebracht werden. \*
+<sup>3</sup> Stammt ein Wein nur aus der Rebsorte Chasselas, Pinot noir oder Gamay, so kann er ebenfalls als Rebsortenskennzeichnung, verbunden mit einer geographischen Herkunftsbezeichnung (z.B. Chasselas romand, Schweizer Pinot noir, Schweizer Rosé de Gamay usw.) und dem Vermerk der Weinklasse “Landwein“ in den Handel gebracht werden. \*
 
 ## 9.2 Ursprungsbezeichnungen
 
@@ -731,6 +797,8 @@ beschliesst:
 
 <sup>3</sup> Der Ursprungsbezeichnung der Gemeinde kann der Hinweis "Stadt ..." oder "Dorf ..." vorangesetzt werden. Sie deckt das ganze Gebiet der betreffenden Gemeinde ab.
 
+<sup>4</sup> Gemäss Artikel 46 der vorliegenden Verordnung kann zusätzlich ein Ursprungsverschnitt vorgenommen werden. \*
+
 ###### Art. 64 Bezeichnungen der Region
 
 <sup>1</sup> Nachbargemeinden, die einen homogenen natürlichen Lebensraum bilden, können auf Genehmigung der Dienststelle zwischen einer kommunalen und einer regionalen Bezeichnung auswählen. \*
@@ -744,7 +812,7 @@ beschliesst:
 - a) entweder als solche im Kataster eingetragen sind. In begründeten Fällen kann die Bezeichnung auf eine oder mehrere zusammenhängende Parzellen der Rebberge ausgedehnt werden, sofern diese die gleiche Bodenbeschaffenheit und die gleiche Ausrichtung aufweisen;
 - b) oder durch einen Zaun, eine Mauer, einen lebenden Hag, einen Felsabhang oder andere Geländeunterbrüche von den Nachbarparzellen abgetrennt sind.
 
-<sup>2</sup> Die Bezeichnung wird aus dem Katasternamen in Verbindung mit dem Wort "Weingut" gebildet.
+<sup>2</sup> Die Bezeichnung wird aus dem Katasternamen in Verbindung mit dem Wort "Weingut" gebildet. \*
 
 ###### Art. 66 Schloss
 
@@ -760,7 +828,7 @@ beschliesst:
 
 <sup>1</sup> Die Bezeichnung "Domäne ..." wird für die Ernte aus einer oder mehreren Nachbarparzellen verwendet, die von gleicher Beschaffenheit sind, sich grundsätzlich im gleichen Weingebiet befinden und eine homogene Betriebseinheit im Sinne von Artikel 6 Absatz 2 der Bundesverordnung über landwirtschaftliche Begriffe bilden. \*
 
-<sup>2</sup> Die Bezeichnung wird aus dem Ausdruck "Domäne" gebildet, verbunden mit dem Namen des Betriebsgebäudes, dem Lokalnamen des Gebietes in dem sich die Rebberge befinden, oder mit dem Katasternamen der Parzelle oder den Parzellen, die den Grundbesitz bilden.
+<sup>2</sup> Die Bezeichnung wird aus dem Ausdruck "Domäne" gebildet, verbunden mit dem Namen des Betriebsgebäudes, dem Lokalnamen des Gebietes in dem sich die Rebberge befinden, oder mit dem Katasternamen der Parzelle oder den Parzellen, die die Betriebseinheit bilden. \*
 
 <sup>3</sup> Nur die Bezeichnung der Domäne, welche die obgenannten Bedingungen erfüllt, darf mit dem Namen des Eigentümers verbunden werden.
 
@@ -768,35 +836,27 @@ beschliesst:
 
 ###### Art. 68 \* Lokalname
 
-<sup>1</sup> Die Bezeichnung eines Lokalnamens (Ortsnamen oder Katasterbezeichnung) wird für Ernten aus einer oder mehreren Parzellen verwendet, die unter diesem Namen im Kataster eingetragen sind.
+<sup>1</sup> Die Bezeichnung eines Lokalnamens (geografischer Name der amtlichen Vermessung oder Katasterbezeichnung) wird für Ernten aus einer oder mehreren Parzellen verwendet, die unter diesem Namen im Kataster eingetragen sind. \*
 
-<sup>2</sup> Die Bezeichnung wird aus dem Lokalnamen gebildet.
+<sup>1<sup>bis</sup></sup> Die Bezeichnung eines Lokalnamens kann auf eine oder mehrere angrenzende Parzellen der Rebberge ausgedehnt werden, sofern diese die gleiche Bodenbeschaffenheit und die gleiche Exposition aufweisen. Die Gesamtfläche der angrenzenden Parzellen muss verhältnismässig zur Gesamtfläche der Parzellen sein, die unter dem verwendeten Lokalnamen im Kataster eingetragen sind. \*
 
-###### Art. 69 \* Auslese
+<sup>2</sup> Die Bezeichnung wird aus dem Lokalnamen gebildet. Wenn die Gemeinden einen offiziellen Entscheid erlassen, welcher eine Übersetzung des Lokalnamens in die andere Amtssprache des Kantons festlegt, kann die Bezeichnung aus der Übersetzung des Lokalnamens gebildet werden. \*
 
-<sup>1</sup> Als "Auslese" kann ein Walliser AOC-Wein bezeichnet werden, den der Produzent hervorheben will.
+###### Art. 69 \* …
 
-###### Art. 69a \* Beerenauslese
+###### Art. 69a \* …
 
-<sup>1</sup> Als "Beerenauslese" kann ein Walliser AOC-Wein bezeichnet werden, der aus Trauben mit Edelfäulebefall erzeugt worden ist.
+###### Art. 69b \* …
 
-<sup>2</sup> Der natürliche Mindestzuckergehalt ist auf 30 Prozent Brix (129,1 °Oe) festgelegt.
-
-<sup>3</sup> Jede Anreicherung oder Konzentration ist verboten.
-
-###### Art. 69b \* Walliser Auslese
-
-<sup>1</sup> Als "Walliser Auslese" kann ein Walliser AOC-Wein bezeichnet werden, wenn er die Anforderungen der entsprechenden kantonalen Verordnung erfüllt.
-
-###### Art. 69c \* Reserve
-
-<sup>1</sup> Die Bezeichnung "Reserve" kann für einen Walliser AOC-Wein, der nach einem Reifungsprozess von mindestens 18 Monaten ab dem 1. Oktober des Erntejahres für Rotweine beziehungsweise von 12 Monaten ab dem 1. Oktober des Erntejahres für Weissweine auf den Markt gelangt, verwendet werden.
+###### Art. 69c \* …
 
 ## 9.3 Etiquettierung
 
 ###### Art. 70 Etikettierung
 
-<sup>1</sup> Die Personen, welche als Einkellerer bei der DVSV eingetragen sind und die Weinernte durch eine Drittperson vinifizieren lassen, dürfen nur dann auf der Etikette eine Bezeichnung wie "Selbsteinkellerer", "Weinbauer-Einkellerer", "Einkellerer" usw. angeben, wenn ihre Weinernte separat vinifiziert wurde. \*
+<sup>1</sup> Die Personen, welche als Einkellerer beim Kanton eingetragen sind und die Weinernte durch eine Drittperson vinifizieren lassen, dürfen nur dann auf der Etikette einen Vermerk wie “Selbsteinkellerer“, “Weinbauer-Einkellerer“, “Einkellerer“ usw. angeben, wenn ihre Weinernte separat vinifiziert wurde. \*
+
+<sup>1<sup>bis</sup></sup> Ein “Selbsteinkellerer“ oder “Weinbauer-Einkellerer“ ist ein Produzent, der seine eigenen Trauben verarbeitet und verkauft und jährlich nicht mehr als 2’000 Liter aus demselben Produktionsgebiet zukauft. \*
 
 <sup>2</sup> Die Angabe "kontrollierte Ursprungsbezeichnung" oder "AOC Wallis" ist obligatorisch und muss in ausgeschriebener Form auf der Hauptetikette stehen. Sie kann im Zusammenhang mit der Bezeichnung einer Gemeinde, einer Region, eines Weingutes, eines Schlosses, einer Domäne, eines Lokalnamens oder mit der traditionellen Bezeichnung des Weines stehen. \*
 
@@ -808,7 +868,7 @@ beschliesst:
 
 <sup>6</sup> Die Bezeichnung "Mise d'origine" oder "Originalabfüllung" darf nur bei Weinen, welche im Wallis abgefüllt worden sind, verwendet werden.
 
-<sup>7</sup> Im Übrigen wird auf die Vorgaben nach Artikel 10 und 11 der Bundesverordnung über alkoholische Getränke verwiesen. \*
+<sup>7</sup> Im Übrigen wird auf die Vorgaben der Verordnung des EDI über Getränke verwiesen. \*
 
 # 10 Kontrolle
 
@@ -829,7 +889,7 @@ beschliesst:
 
 ###### Art. 72 Kompetenzen der Branchenorganisation
 
-<sup>1</sup> Die Kontrolle im Rebberg, die Degustation sowie die Vermarktungskontrolle werden der Branchenorganisation übertragen. \*
+<sup>1</sup> Die Kontrolle im Rebberg und die Degustationskontrolle werden der Branchenorganisation übertragen. \*
 
 <sup>2</sup> Die Modalität bezüglich der Kontrollen sind in einem Leistungsvertrag zwischen dem Staat und der Branchenorganisation geregelt.
 
@@ -841,9 +901,11 @@ beschliesst:
 
 <sup>1</sup> Die Einkellerer nehmen während des Sommers mit ihren Traubenlieferanten die Kontrolle der Produktionsvoraussetzungen der Ernte vor. Diese Kontrolle wird gemäss einer zu treffenden vertraglichen Vereinbarung unter den betroffenen Parteien vorgenommen.
 
-<sup>2</sup> Die Branchenorganisation führt eine Kontrolle in den Rebbergen durch, welche sich namentlich auf die Traubenlast und die Bewirtschaftung bezieht.
+<sup>2</sup> Die Branchenorganisation führt eine Kontrolle in den Rebbergen durch, welche sich namentlich auf die Traubenlast und die Bewirtschaftung bezieht und entscheidet bei Unregelmässigkeiten über die Deklassierung. \*
 
-<sup>3</sup> Die Dienststelle überwacht die Anwendung der Kontrollanforderungen.
+<sup>3</sup> Sie erstellt zu diesem Zweck ein vom Staatsrat zu genehmigendes Anwendungsreglement, in dem namentlich das Verfahren und die Rechtsmittel beschrieben werden. \*
+
+<sup>4</sup> Die zuständigen staatlichen Stellen setzen die Entscheide der Branchenorganisation um. \*
 
 ###### Art. 74 Ernteschätzung und Kontrolle der Entwicklung bei der Traubenreife
 
@@ -865,7 +927,7 @@ beschliesst:
 
 <sup>3</sup> Jede Zuführung von Produkten bei den Trauben oder die Vermischung von Rebsorten vor der Kontrolle sind verboten.
 
-<sup>4</sup> Die offiziellen Kontrolleure, die durch die Dienststelle ausgebildet und durch den Staatsrat ernannt worden sind, überwachen die Selbstkontrolle gemäss der Weinverordnung des Bundes und geben den Einkellerern und den Eigentümern der Weinernte alle notwendigen Weisungen. \*
+<sup>4</sup> Die durch die Dienststelle ernannten und ausgebildeten Weinlesekontrolleure überwachen die Selbstkontrolle gemäss der Weinverordnung des Bundes und geben den Einkellerern und den Eigentümern der Weinernte alle notwendigen Weisungen. \*
 
 ###### Art. 77 Quantitative Festlegung der Produktion
 
@@ -873,11 +935,11 @@ beschliesst:
 
 <sup>2</sup> Bei jeder Lieferung muss gemäss Artikel 23 Absatz 2<sup>bis</sup> ein spezifischer Rückverfolgbarkeitscode eingegeben werden. \*
 
-<sup>2<sup>bis</sup></sup> Die Quantität jeder Lieferung wird in Kilogramm festgehalten und mithilfe eines vom Kanton zur Verfügung gestellten Informatikwerkzeugs erfasst. Die manuelle Erfassung durch den Kanton ist gebührenpflichtig. Die Daten müssen bis spätestens am 15. November des Jahresgangs übermittelt werden. Für Weine aus Spätlese wird die Frist auf den 28. Februar verlegt. \*
+<sup>2<sup>bis</sup></sup> Die Quantität jeder Lieferung wird in Kilogramm festgehalten und mit dem vom Kanton zur Verfügung gestellten Informatiksystem erfasst. Die manuelle Erfassung durch den Kanton ist gebührenpflichtig. Die Erntedaten müssen bis spätestens am 15. November des Erntejahres übermittelt werden. Für Weine aus Spätlese wird die Frist auf den 28. Februar verlegt. \*
 
 <sup>3</sup> Die Traubenlieferanten sind selber für die Einhaltung der Produktionsrechte gemäss ihren Bescheinigungen und für eine eventuelle Deklassierung verantwortlich.
 
-<sup>4</sup> Für die quantitative Festlegung der Produktion, in Liter geschätzt, sieht die Bundesgesetzgebung einen Maximalertrag von 80 Liter Most für 100kg Trauben vor. \*
+<sup>4</sup> Für die quantitative Festlegung der Produktion, in Liter geschätzt, wird ein Maximalertrag von 80 Liter geklärter Wein für 100 Kilo Trauben zugelassen. \*
 
 ###### Art. 78 Qualitative Festlegung
 
@@ -885,7 +947,7 @@ beschliesst:
 
 <sup>2</sup> Die Bestimmung des natürlichen Zuckergehaltes (% Brix) hat auf Grund einer repräsentativen Auswahl von der Gesamteinlieferung zu erfolgen.
 
-<sup>2<sup>bis</sup></sup> Der natürliche Zuckergehalt von jeder Traubenlieferung wird mithilfe eines vom Kanton zur Verfügung gestellten Informatikwerkzeugs erfasst. Die manuelle Erfassung durch den Kanton ist gebührenpflichtig. Die Daten müssen bis spätestens am 15. November des Jahresgangs übertragen werden. Für Weine aus Spätlese wird die Frist auf den 28. Februar verlegt. \*
+<sup>2<sup>bis</sup></sup> Der natürliche Zuckergehalt von jeder Traubenlieferung wird mit dem vom Kanton zur Verfügung gestellten Informatiksystem erfasst. Die manuelle Erfassung durch den Kanton ist gebührenpflichtig. Die Erntedaten müssen bis spätestens am 15. November des Erntejahres übermittelt werden. Für Weine aus Spätlese wird die Frist auf den 28. Februar verlegt. \*
 
 <sup>3</sup> Die Einkellerer sind verantwortlich für das gute Funktionieren der verwendeten Refraktometer.
 
@@ -905,15 +967,15 @@ beschliesst:
 
 <sup>4</sup> Die Dienststelle erstellt anhand der Ernteeinlieferungen einen jährlichen Erntebericht. \*
 
-## 10.4 Kellerkontrolle
+## 10.4 … \*
 
-###### Art. 80 Einkellerungsdeklaration
+###### Art. 80 Kellerblatt \*
 
-<sup>1</sup> Anhand der Erfassung der Ernteeinlieferungen kann der Einkellerer mit dem vom Kanton zur Verfügung gestellten Informatiksystem seine Einkellerungsdeklaration generieren. \*
+<sup>1</sup> Anhand der Erfassung der Ernteeinlieferungen kann der Einkellerer mit dem vom Kanton zur Verfügung gestellten Informatiksystem sein Kellerblatt generieren. \*
 
-<sup>2</sup> Es obliegt dem Einkellerer die Einkellerungsdeklaration auszudrucken, sie zu datieren und zu unterzeichnen. \*
+<sup>2</sup> Es obliegt dem Einkellerer, das Kellerblatt auszudrucken, zu datieren und zu unterzeichnen. \*
 
-<sup>3</sup> Er hält sie für die offiziellen Kontrollorgane des Bundes und des Kantons bereit.
+<sup>3</sup> Er hält das Kellerblatt für die offiziellen Kontrollorgane des Bundes und des Kantons bereit. \*
 
 ###### Art. 81 Weiterleitung
 
@@ -925,23 +987,19 @@ beschliesst:
 
 <sup>4</sup> Die Dienststelle übergibt der Branchenorganisation die Liste der Unternehmen, welche eingekellert haben, sowie die gesamten Einkellerungsmengen pro Unternehmen. \*
 
-###### Art. 82 Kellerkontrolle
-
-<sup>1</sup> Die Einkellerer müssen den Kontrolleuren die Bescheinigungen, die Einkellerungsdeklaration, die Bestätigungen der Ernteeinlieferungen, den Stand der Bestände, die Aufzeichnung der Aus- und Eingänge sowie die Buchhaltungsbelege zur Verfügung halten.
-
-<sup>2</sup> Diese Dokumente müssen während zehn Jahren aufbewahrt werden.
+###### Art. 82 \* …
 
 ## 10.5 Degustation
 
 ###### Art. 83 \* Degustation
 
-<sup>1</sup> Die Branchenorganisation ist verantwortlich für die organoleptische Kontrolle der AOC Weine.
+<sup>1</sup> Die Branchenorganisation ist verantwortlich für die organoleptische Kontrolle der AOC Weine, entscheidet bei Unregelmässigkeiten über die Deklassierung und übermittelt ihre Entscheide an die zuständigen staatlichen Stellen zur Umsetzung. \*
 
-<sup>2</sup> Sie ernennt zu diesem Zweck eine Degustationskommission und erstellt ein Anwendungsreglement und unterbreitet dies dem Staatsrat zur Genehmigung.
+<sup>2</sup> Sie ernennt zu diesem Zweck eine Ad-hoc-Kommission mit dem Titel “Degustationskommission“ und erstellt ein Anwendungsreglement, das vom Staatsrat genehmigt werden muss. \*
 
-<sup>3</sup> Dieses Reglement enthält unter anderem die Zusammensetzung der Kommission, die Degustationsprinzipien sowie die Rekursmöglichkeiten.
+<sup>3</sup> Dieses Reglement enthält unter anderem die Zusammensetzung und Organisation der Kommission, das Verfahren und die Kriterien für die Degustation sowie die Rechtsmittel. \*
 
-<sup>4</sup> Die Einkellerer sind gehalten, die für die Degustation bestimmten Proben kostenlos zur Verfügung zu stellen.
+<sup>4</sup> … \*
 
 ## 10.6 … \*
 
@@ -953,9 +1011,9 @@ beschliesst:
 
 <sup>1</sup> Unter "Grand Cru" (GC) versteht man einen Wein von höherer Qualität, der die Typizität des Terroirs und die Eigenart der einheimischen und traditionellen Walliser Rebsorten hervorhebt.
 
-<sup>2</sup> Die Bezeichnung ist anwendbar für AOC Weine, die den minimalen Anforderungen dieses Kapitels entsprechen und die:
+<sup>2</sup> Die Kennzeichnung Grand Cru ist anwendbar für AOC Weine, die den minimalen Anforderungen dieses Kapitels entsprechen und die: \*
 
-- a) aus Traubenernten eines limitierten Rebgebietes einer Gemeinde stammt, die beschlossen hat die Bezeichnung Grand Cru anzuwenden;
+- a) \* aus Traubenernten eines limitierten Rebgebietes einer Gemeinde stammt, die beschlossen hat die Kennzeichnung Grand Cru anzuwenden;
 - b) \* den zusätzlichen erweiterten Anforderungen entsprechen, die zumindest in folgenden Gebieten definiert werden:
   -  Rebsorte(n) nach dem spezifischen Gebiet,
   -  Abgegrenzte Produktionsgebiete,
@@ -981,7 +1039,7 @@ beschliesst:
 
 ###### Art. 88 Rebsorten
 
-<sup>1</sup> Die Bezeichnung Grand Cru ist nachfolgenden Rebsorten vorbehalten:
+<sup>1</sup> Die Kennzeichnung Grand Cru ist nachfolgenden Rebsorten vorbehalten: \*
 
 - a) \* Weisse Rebsorten: Chasselas (Fendant), Sylvaner (Rhin oder Gros Rhin), Amigne, Arvine (Petite Arvine), Marsanne blanche (Ermitage), Roussanne, Savagnin blanc (Païen oder Heida), Humagne blanc, Pinot gris (Malvoisie), Resi;
 - b) \* Rote Rebsorten: Pinot noir, Gamay, Cornalin du Valais, Humagne rouge, Syrah.
@@ -1031,7 +1089,7 @@ beschliesst:
 
 ###### Art. 92 Anbaumethoden
 
-<sup>1</sup> Die Anbauanforderungen für die Bezeichnung Grand Cru sind folgende:
+<sup>1</sup> Die Anbauanforderungen für die Kennzeichnung Grand Cru sind folgende: \*
 
 - a) die ökologisch geforderten Leistungen der Dienststelle müssen respektiert werden;
 - b) das Alter der Rebstöcke muss mindestens acht Jahre sein, Anpflanzungsjahr inbegriffen;
@@ -1044,13 +1102,13 @@ beschliesst:
 
 <sup>1</sup> Die Grand Cru Weine müssen obligatorisch im Kanton Wallis vinifiziert und abgefüllt werden.
 
-<sup>2</sup> Für Weine mit der Bezeichnung Grand Cru ist jede Mischung unter Vorbehalt nachfolgender Absätze 3 und 4 verboten.
+<sup>2</sup> Für Grand Cru Weine ist jede Mischung unter Vorbehalt nachfolgender Absätze 3 und 4 verboten. \*
 
-<sup>3</sup> Weine aus Spätlese können vermischt werden, wenn die vermischten Rebsorten in der Rebsortenliste des Grand Cru enthalten sind.
+<sup>3</sup> Weine aus Spätlese können vermischt werden, wenn die vermischten Rebsorten in der Rebsortenliste der Kennzeichnung Grand Cru enthalten sind. \*
 
 <sup>4</sup> Alle Rebsorten die für die Zusammensetzung des Dôle Grand Cru in Frage kommen, müssen den Anforderungen der Rotweine der Kategorie des Grand Cru entsprechen.
 
-<sup>5</sup> Der Dôle blanche, der OEil de Perdrix und der Walliser Rosé haben kein Anrecht auf die Bezeichnung Grand Cru.
+<sup>5</sup> Der Dôle blanche, der Œil de Perdrix und der Walliser Rosé haben kein Anrecht auf die Kennzeichnung Grand Cru. \*
 
 <sup>6</sup> Alle Jahrgangsmischungen sind verboten.
 
@@ -1060,11 +1118,11 @@ beschliesst:
 
 ###### Art. 94 Bezeichnung und Etikettierung
 
-<sup>1</sup> Die Bezeichnung Grand Cru darf nur im Zusammenhang mit dem Namen der Gemeinde oder der Region aus der die Ernte stammt verwendet werden.
+<sup>1</sup> Die Kennzeichnung Grand Cru darf nur im Zusammenhang mit dem Namen der Gemeinde oder der Region aus der die Ernte stammt verwendet werden. \*
 
-<sup>2</sup> Die Bezeichnung "Grand Cru Wallis" ist verboten. \*
+<sup>2</sup> Die Kennzeichnung “Grand Cru Wallis“ ist verboten. \*
 
-<sup>3</sup> Ausserhalb der angewanden Regeln der AOC Weinen, muss die Bezeichnung "Grand Cru", die Ursprungsgemeinde sowie auch der Jahrgang auf der Etikette aufgeführt sein.
+<sup>3</sup> Ausserhalb der angewanden Regeln der AOC Weinen, muss die Kennzeichnung "Grand Cru", die Ursprungsgemeinde sowie auch der Jahrgang auf der Etikette aufgeführt sein. \*
 
 <sup>4</sup> Die Verwendung von Ausdrücken wie "Premier cru", "Cru classé", "Grand cru classe", "Grand cru valaisan", "Grand Cru du Valais" usw. sind verboten.
 
@@ -1076,13 +1134,13 @@ beschliesst:
 
 ###### Art. 96 Kontrollen
 
-<sup>1</sup> Die Branchenorganisation ist mit der Harmonisierung der Kontrollen und der spezifischen Anforderungen der Bezeichnung Grand Cru beauftragt.
+<sup>1</sup> Die Branchenorganisation ist mit der Harmonisierung der Kontrollen und der spezifischen Anforderungen der Kennzeichnung Grand Cru beauftragt. \*
 
-<sup>2</sup> Auf den zur Grand Cru Produktion bestimmten Parzellen führt die Branchenorganisation eine systematische Kontrolle der Reben ein.
+<sup>2</sup> Auf den zur Produktion mit Kennzeichnung Grand Cru bestimmten Parzellen führt die Branchenorganisation eine systematische Kontrolle der Reben ein. \*
 
 <sup>3</sup> Grand Cru Weine unterliegen systematisch der Degustation vor der Abfüllung. Kontrollen durch Musterentnahmen werden ebenfalls nach der Abfüllung vorgenommen.
 
-<sup>4</sup> Falls ein Wein nicht die verlangte Qualität erreicht, erhält er keinen Anspruch auf die Bezeichnung "Grand Cru".
+<sup>4</sup> Falls ein Wein nicht die verlangte Qualität erreicht, erhält er keinen Anspruch auf die Kennzeichnung “Grand Cru“. \*
 
 <sup>5</sup> Die Branchenorganisation ist mit der Rückverfolgbarkeit der Lose und der Identifikation des Endproduktes durch ein einheitliches, deutlich erkennbares Kommerzialisierungszeichen, beauftragt.
 
@@ -1095,7 +1153,7 @@ beschliesst:
 <sup>2</sup> Dieses Reglement enthält namentlich folgende Elemente:
 
 - a) die Bestimmungen bezüglich der fortlaufenden Arbeiten und der Kontrollen der Grand Cru Parzellen;
-- b) die Zusammensetzung der Degustationskommission und der Rekursmöglichkeiten;
+- b) \* die Zusammensetzung der Degustationskommission Grand Cru und der Rekursmöglichkeiten;
 - c) die Degustationsgrundsätze;
 - d) die besonderen Etikettierungsregeln;
 - e) die Bestimmungen betreffend der Kontrolle der Vermarktung;
@@ -1109,13 +1167,13 @@ beschliesst:
 
 <sup>2</sup> Jedermann, welcher Weinhandel betreiben will, muss sich 30 Tage vor Tätigkeitsbeginn ins Handelsregister eintragen und dies der eidgenössischen Kontrollstelle melden. \*
 
-###### Art. 99 Kantonale Kontrolle
+###### Art. 99 \* …
 
-<sup>1</sup> Jede Person, welche Wein aus ihrer eigenen Ernte kommerzialisieren will, muss sich bei der DVSV eintragen. \*
+###### Art. 99a \* Dokumente
 
-<sup>2</sup> Produzenten, die nur ihre eigenen Produkte verarbeiten und verkaufen und jährlich höchstens 2'000 Liter dem gleichen Produktionsgebiet zukaufen, sind nur der kantonalen Kontrolle unterstellt.
+<sup>1</sup> Die Einkellerer müssen den Kontrolleuren die Bescheinigungen, das Kellerblatt, die Bestätigungen der Traubenlieferungen, den Stand der Bestände, die Aufzeichnung der Aus- und Eingänge sowie die Buchhaltungsbelege zur Verfügung halten.
 
-<sup>3</sup> Das mit der Lebensmittelkontrolle beauftragte Departement fixiert die Regeln dieser Kontrolle und wendet die Erkenntnisse der gleichnamigen Bundesbehörde an.
+<sup>2</sup> Diese Dokumente müssen während 10 Jahren aufbewahrt werden.
 
 # 13 Weinstatistik
 
@@ -1123,15 +1181,17 @@ beschliesst:
 
 ###### Art. 101 \* …
 
-###### Art. 102 Verkaufverfügbarkeiten
+###### Art. 102 Verfügbarkeiten \*
 
-<sup>1</sup> Jeder Einkellerer hat seine vorhandene Weinlagermenge am 31. Dezember festzuhalten, diese auf dem Erhebungspapier einzutragen und dieses bis zum folgenden 31. Januar der Kontrollstelle zuzustellen. \*
+<sup>1</sup> Jeder Einkellerer hat seine vorhandene Weinlagermenge am 31. Dezember festzuhalten und sie der Dienststelle mit dem vom Kanton zur Verfügung gestellten Informatiksystem bis zum folgenden 31. Januar zuzustellen. Die Dienststelle hält diese Daten für das Kontrollorgan zur Verfügung. \*
 
 <sup>2</sup> … \*
 
 <sup>3</sup> … \*
 
 <sup>4</sup> … \*
+
+<sup>5</sup> Bis zum folgenden 31. März veröffentlicht die Dienststelle auf ihrer Webseite die konsolidierten Daten über die Bestände auf kantonaler Ebene, die nach den wichtigsten Weinklassen, Rebsorten und Jahrgängen aufgeschlüsselt sind. Diese Daten werden auf der Webseite der Dienststelle veröffentlicht. \*
 
 ###### Art. 103 \* …
 
@@ -1175,9 +1235,9 @@ beschliesst:
 
 <sup>1</sup> Soweit die Kosten die durch die Delegierung von Aufgaben an die Branchenorganisation der vorliegenden Verordnung verursacht wird, weder vom Bund noch vom Kanton übernommen wird, hat die Branchenorganisation das Recht eine jährliche Gebühr zu verlangen.
 
-<sup>2</sup> Das mit der Lebensmittekontrolle beauftragte Departement bestimmt die Höhe der Gebühren wobei ausschliesslich der eingekellerten Menge AOC-Weine Rechnung getragen wird.
+<sup>2</sup> Die für die Landwirtschaft zuständige Departement genehmigt die Höhe der Gebühr im Leistungsauftrag. \*
 
-<sup>3</sup> Die Gebühren werden durch die Branchenorganisation direkt bei den Einkellerern und Selbsteinkellerern erhoben.
+<sup>3</sup> Die Gebühren werden durch die Branchenorganisation direkt bei den Einkellerern, Weinbauern-Einkellerern und Selbsteinkellerern erhoben. \*
 
 ###### Art. 113a \* Kantonale Gebühren
 
@@ -1490,18 +1550,143 @@ CSW BO/Abl. 15/2004
 | 18.08.2021 | 01.09.2021 | Art. 55 Abs. 1 | geändert | RO/AGS 2021-108 |
 | 18.08.2021 | 01.09.2021 | Art. 57a Abs. 1 | geändert | RO/AGS 2021-108 |
 | 18.08.2021 | 01.09.2021 | Art. 57a Abs. 2 | geändert | RO/AGS 2021-108 |
+| 13.07.2022 | 01.07.2022 | Ingress | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 3 Abs. 1, i) | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 3 Abs. 1, i<sup>bis</sup> | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 3 Abs. 1, k) | aufgehoben | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 3 Abs. 1, l) | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 5 Abs. 2, d) | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 5 Abs. 2, e) | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 7 Abs. 2 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 7 Abs. 6 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 10a Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 13 Abs. 5 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 15 Abs. 2, i) | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 22 Abs. 3 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 23 Abs. 2 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 23 Abs. 3 | aufgehoben | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 23 Abs. 4, b) | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 24a | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 25 Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 25 Abs. 2 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 25 Abs. 2, a) | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 25 Abs. 2, b) | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 25 Abs. 2, c) | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 26 Abs. 1, e) | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 26 Abs. 1, g) | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 26 Abs. 3 | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 27 Abs. 1, b) | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 27 Abs. 2 | aufgehoben | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 29 Abs. 3 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 30 Abs. 3 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 30 Abs. 5 | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 30 Abs. 6 | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 32 Abs. 1, a) | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 32 Abs. 2, a) | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 34 Abs. 1 | aufgehoben | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 34 Abs. 3 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 34 Abs. 5 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 37 Abs. 3 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 38 Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 41 Abs. 2 | aufgehoben | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 41 Abs. 4 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 42 | aufgehoben | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 43 Abs. 3 | aufgehoben | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 44 Abs. 3 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 45 Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 45 Abs. 3 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 46 Abs. 4 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 48c Abs. 4 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 48d Abs. 4 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 48e Abs. 3 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Titel 8 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 54a Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 55 Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 57a Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 57a Abs. 2 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Titel 8.3 | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 58a | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 58b | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 58c | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 58d | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 58e | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 58f | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 58g | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 58h | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 59 Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 60 Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 60 Abs. 3 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 61 Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 61 Abs. 3 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 63 Abs. 4 | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 65 Abs. 2 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 67 Abs. 2 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 68 Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 68 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 68 Abs. 2 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 69 | aufgehoben | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 69a | aufgehoben | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 69b | aufgehoben | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 69c | aufgehoben | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 70 Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 70 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 70 Abs. 7 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 72 Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 73 Abs. 2 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 73 Abs. 3 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 73 Abs. 4 | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 76 Abs. 4 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 77 Abs. 2<sup>bis</sup> | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 77 Abs. 4 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 78 Abs. 2<sup>bis</sup> | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Titel 10.4 | aufgehoben | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 80 | Titel geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 80 Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 80 Abs. 2 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 80 Abs. 3 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 82 | aufgehoben | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 83 Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 83 Abs. 2 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 83 Abs. 3 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 83 Abs. 4 | aufgehoben | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 85 Abs. 2 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 85 Abs. 2, a) | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 88 Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 92 Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 93 Abs. 2 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 93 Abs. 3 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 93 Abs. 5 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 94 Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 94 Abs. 2 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 94 Abs. 3 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 96 Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 96 Abs. 2 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 96 Abs. 4 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 97 Abs. 2, b) | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 99 | aufgehoben | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 99a | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 102 | Titel geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 102 Abs. 1 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 102 Abs. 5 | eingefügt | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 113 Abs. 2 | geändert | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 113 Abs. 3 | geändert | RO/AGS 2022-061 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 17.03.2004 | 01.05.2004 | Erstfassung | BO/Abl. 15/2004 |
+| Ingress | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 1 Abs. 1, f) | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
 | Art. 3 | 18.06.2014 | 01.07.2014 | Titel geändert | BO/Abl. 26/2014 |
 | Art. 3 Abs. 1, i) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 3 Abs. 1, i) | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 3 Abs. 1, i<sup>bis</sup> | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
 | Art. 3 Abs. 1, j) | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
 | Art. 3 Abs. 1, k) | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
+| Art. 3 Abs. 1, k) | 13.07.2022 | 01.07.2022 | aufgehoben | RO/AGS 2022-061 |
 | Art. 3 Abs. 1, l) | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
+| Art. 3 Abs. 1, l) | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 3 Abs. 1, m) | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
 | Art. 4 | 18.06.2014 | 01.07.2014 | Titel geändert | BO/Abl. 26/2014 |
 | Art. 4 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
@@ -1513,11 +1698,15 @@ CSW BO/Abl. 15/2004
 | Art. 4 Abs. 5 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 4 Abs. 5 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 4 Abs. 6 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 5 Abs. 2, d) | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 5 Abs. 2, e) | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 5 Abs. 2, g) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 5 Abs. 2, h) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 6 | 20.06.2007 | 01.07.2007 | aufgehoben | BO/Abl. 26/2007 |
+| Art. 7 Abs. 2 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 7 Abs. 3 | 20.06.2007 | 01.07.2007 | geändert | BO/Abl. 26/2007 |
 | Art. 7 Abs. 3 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Art. 7 Abs. 6 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 8 | 18.06.2014 | 01.07.2014 | totalrevidiert | BO/Abl. 26/2014 |
 | Art. 9 Abs. 2 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 9 Abs. 2<sup>bis</sup> | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
@@ -1525,11 +1714,13 @@ CSW BO/Abl. 15/2004
 | Art. 10 Abs. 2 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 10 Abs. 3 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 10a | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
+| Art. 10a Abs. 2<sup>bis</sup> | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
 | Art. 11 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 11 Abs. 3 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 12 Abs. 1 | 20.06.2007 | 01.07.2007 | geändert | BO/Abl. 26/2007 |
 | Art. 12 Abs. 2 | 20.06.2007 | 01.07.2007 | geändert | BO/Abl. 26/2007 |
 | Art. 13 Abs. 5 | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
+| Art. 13 Abs. 5 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 14 Abs. 1 | 20.06.2007 | 01.07.2007 | geändert | BO/Abl. 26/2007 |
 | Art. 14 Abs. 2 | 20.06.2007 | 01.07.2007 | geändert | BO/Abl. 26/2007 |
 | Art. 14 Abs. 3 | 20.06.2007 | 01.07.2007 | geändert | BO/Abl. 26/2007 |
@@ -1539,6 +1730,7 @@ CSW BO/Abl. 15/2004
 | Art. 14c | 20.06.2007 | 01.07.2007 | eingefügt | BO/Abl. 26/2007 |
 | Art. 15 Abs. 2, d) | 20.06.2007 | 01.07.2007 | aufgehoben | BO/Abl. 26/2007 |
 | Art. 15 Abs. 2, i) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 15 Abs. 2, i) | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 15 Abs. 2, j) | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 16 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 17 Abs. 1 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
@@ -1549,25 +1741,44 @@ CSW BO/Abl. 15/2004
 | Art. 20 | 27.04.2016 | 01.01.2017 | totalrevidiert | BO/Abl. 19/2016 |
 | Art. 21 | 27.04.2016 | 01.01.2017 | totalrevidiert | BO/Abl. 19/2016 |
 | Art. 22 Abs. 3 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Art. 22 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 23 Abs. 2 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 23 Abs. 2 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 23 Abs. 2<sup>bis</sup> | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
+| Art. 23 Abs. 3 | 13.07.2022 | 01.07.2022 | aufgehoben | RO/AGS 2022-061 |
 | Art. 23 Abs. 4 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 23 Abs. 4, a) | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 23 Abs. 4, b) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 23 Abs. 4, b) | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 23 Abs. 4, c) | 18.06.2014 | 01.07.2014 | eingefügt | BO/Abl. 26/2014 |
 | Art. 23 Abs. 5 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 24a | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
 | Art. 25 Abs. 1 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 25 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 25 Abs. 2 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 25 Abs. 2, a) | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 25 Abs. 2, b) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 25 Abs. 2, b) | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 25 Abs. 2, c) | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
 | Art. 26 Abs. 1, a) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 26 Abs. 1, e) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 26 Abs. 1, e) | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 26 Abs. 1, g) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 26 Abs. 1, g) | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 26 Abs. 3 | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
 | Art. 27 Abs. 1, a) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 27 Abs. 1, b) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 27 Abs. 1, b) | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 27 Abs. 1, c) | 27.04.2016 | 01.01.2017 | aufgehoben | BO/Abl. 19/2016 |
+| Art. 27 Abs. 2 | 13.07.2022 | 01.07.2022 | aufgehoben | RO/AGS 2022-061 |
 | Art. 28 | 27.04.2016 | 01.01.2017 | totalrevidiert | BO/Abl. 19/2016 |
 | Art. 29 Abs. 3 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 29 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 30 Abs. 3 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 30 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 30 Abs. 4 | 27.04.2016 | 01.01.2017 | aufgehoben | BO/Abl. 19/2016 |
+| Art. 30 Abs. 5 | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
+| Art. 30 Abs. 6 | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
 | Art. 31 Abs. 1, a) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 31 Abs. 1, b) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 31 Abs. 1, c) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
@@ -1575,19 +1786,26 @@ CSW BO/Abl. 15/2004
 | Art. 31 Abs. 1, e) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 31 Abs. 1, f) | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
 | Art. 32 Abs. 1, a) | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Art. 32 Abs. 1, a) | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 32 Abs. 2, a) | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 33 | 27.04.2016 | 01.01.2017 | totalrevidiert | BO/Abl. 19/2016 |
 | Art. 34 | 27.04.2016 | 01.01.2017 | Titel geändert | BO/Abl. 19/2016 |
 | Art. 34 Abs. 1 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 34 Abs. 1 | 13.07.2022 | 01.07.2022 | aufgehoben | RO/AGS 2022-061 |
 | Art. 34 Abs. 2 | 27.04.2016 | 01.01.2017 | aufgehoben | BO/Abl. 19/2016 |
 | Art. 34 Abs. 3 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 34 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 34 Abs. 5 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 34a | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
 | Art. 36 Abs. 1, a) | 23.09.2009 | 01.09.2009 | geändert | BO/Abl. 40/2009 |
 | Art. 36 Abs. 1, b) | 23.09.2009 | 01.09.2009 | geändert | BO/Abl. 40/2009 |
 | Art. 36 Abs. 1, c) | 23.09.2009 | 01.09.2009 | geändert | BO/Abl. 40/2009 |
 | Art. 37 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 37 Abs. 3 | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
+| Art. 37 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 38 | 23.09.2009 | 01.09.2009 | totalrevidiert | BO/Abl. 40/2009 |
 | Art. 38 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Art. 38 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 39 | 23.09.2009 | 01.09.2009 | totalrevidiert | BO/Abl. 40/2009 |
 | Art. 39 Abs. 1 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 40 Abs. 1 | 23.09.2009 | 01.09.2009 | geändert | BO/Abl. 40/2009 |
@@ -1598,7 +1816,10 @@ CSW BO/Abl. 15/2004
 | Art. 41 Abs. 1, Tabelle, "Amigne, Arvine, Completer, Marsanne blanche, Roussanne, Savagnin blanc, Pinot gris, Sylvaner" | 27.04.2016 | 01.01.2017 | umbenannt | BO/Abl. 19/2016 |
 | Art. 41 Abs. 1, Tabelle, "Alle roten Rebsorten" | 18.06.2014 | 01.07.2014 | umbenannt | BO/Abl. 26/2014 |
 | Art. 41 Abs. 2 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Art. 41 Abs. 2 | 13.07.2022 | 01.07.2022 | aufgehoben | RO/AGS 2022-061 |
 | Art. 41 Abs. 4 | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
+| Art. 41 Abs. 4 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 42 | 13.07.2022 | 01.07.2022 | aufgehoben | RO/AGS 2022-061 |
 | Art. 42 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 42 Abs. 2 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 43 Abs. 1 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
@@ -1607,25 +1828,34 @@ CSW BO/Abl. 15/2004
 | Art. 43 Abs. 2 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 43 Abs. 3 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 43 Abs. 3 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 43 Abs. 3 | 13.07.2022 | 01.07.2022 | aufgehoben | RO/AGS 2022-061 |
 | Art. 44 | 27.04.2016 | 01.01.2017 | totalrevidiert | BO/Abl. 19/2016 |
 | Art. 44 Abs. 1 | 20.06.2007 | 01.07.2007 | geändert | BO/Abl. 26/2007 |
 | Art. 44 Abs. 2 | 23.09.2009 | 01.09.2009 | geändert | BO/Abl. 40/2009 |
 | Art. 44 Abs. 2 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Art. 44 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 45 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 45 Abs. 3 | 23.09.2009 | 01.09.2009 | geändert | BO/Abl. 40/2009 |
 | Art. 45 Abs. 3 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Art. 45 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 46 Abs. 1 | 23.09.2009 | 01.09.2009 | geändert | BO/Abl. 40/2009 |
 | Art. 46 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 46 Abs. 2 | 23.09.2009 | 01.09.2009 | geändert | BO/Abl. 40/2009 |
 | Art. 46 Abs. 3 | 23.09.2009 | 01.09.2009 | geändert | BO/Abl. 40/2009 |
 | Art. 46 Abs. 4 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Art. 46 Abs. 4 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 47 Abs. 2 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 47 Abs. 2 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 48a | 20.06.2007 | 01.07.2007 | eingefügt | BO/Abl. 26/2007 |
 | Art. 48b | 18.06.2014 | 01.07.2014 | eingefügt | BO/Abl. 26/2014 |
 | Art. 48c | 18.06.2014 | 01.07.2014 | eingefügt | BO/Abl. 26/2014 |
+| Art. 48c Abs. 4 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 48d | 18.06.2014 | 01.07.2014 | eingefügt | BO/Abl. 26/2014 |
+| Art. 48d Abs. 4 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 48e | 18.06.2014 | 01.07.2014 | eingefügt | BO/Abl. 26/2014 |
 | Art. 48e Abs. 3 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 48e Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Titel 8 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 49 Abs. 1 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 49 Abs. 2 | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
 | Art. 50 Abs. 1 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
@@ -1636,52 +1866,91 @@ CSW BO/Abl. 15/2004
 | Art. 53 Abs. 1 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 53 Abs. 2 | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
 | Art. 54a | 20.06.2007 | 01.07.2007 | eingefügt | BO/Abl. 26/2007 |
+| Art. 54a Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 54b | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
 | Art. 55 Abs. 1 | 18.08.2021 | 01.09.2021 | geändert | RO/AGS 2021-108 |
+| Art. 55 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 55 Abs. 2 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 56 | 18.06.2014 | 01.07.2014 | totalrevidiert | BO/Abl. 26/2014 |
 | Art. 57 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 57 Abs. 2 | 18.06.2014 | 01.07.2014 | eingefügt | BO/Abl. 26/2014 |
 | Art. 57a | 18.06.2014 | 01.07.2014 | eingefügt | BO/Abl. 26/2014 |
 | Art. 57a Abs. 1 | 18.08.2021 | 01.09.2021 | geändert | RO/AGS 2021-108 |
+| Art. 57a Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 57a Abs. 2 | 18.08.2021 | 01.09.2021 | geändert | RO/AGS 2021-108 |
+| Art. 57a Abs. 2 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 57a Abs. 4 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 58 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 58 Abs. 2 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Titel 8.3 | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
+| Art. 58a | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
+| Art. 58b | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
+| Art. 58c | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
+| Art. 58d | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
+| Art. 58e | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
+| Art. 58f | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
+| Art. 58g | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
+| Art. 58h | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
 | Art. 59 Abs. 1 | 23.09.2009 | 01.09.2009 | geändert | BO/Abl. 40/2009 |
 | Art. 59 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 59 Abs. 1 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 59 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 60 | 18.06.2014 | 01.07.2014 | Titel geändert | BO/Abl. 26/2014 |
 | Art. 60 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 60 Abs. 1 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 60 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 60 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 61 | 23.09.2009 | 01.09.2009 | totalrevidiert | BO/Abl. 40/2009 |
+| Art. 61 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 61 Abs. 2 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 61 Abs. 3 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Art. 61 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 62 | 23.09.2009 | 01.09.2009 | totalrevidiert | BO/Abl. 40/2009 |
 | Art. 62 Abs. 1, b) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 63 Abs. 4 | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
 | Art. 64 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 64 Abs. 1 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 65 Abs. 2 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 67 Abs. 1 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 67 Abs. 2 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 68 | 27.04.2016 | 01.01.2017 | totalrevidiert | BO/Abl. 19/2016 |
+| Art. 68 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 68 Abs. 1<sup>bis</sup> | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
+| Art. 68 Abs. 2 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 69 | 27.04.2016 | 01.01.2017 | totalrevidiert | BO/Abl. 19/2016 |
+| Art. 69 | 13.07.2022 | 01.07.2022 | aufgehoben | RO/AGS 2022-061 |
 | Art. 69a | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
+| Art. 69a | 13.07.2022 | 01.07.2022 | aufgehoben | RO/AGS 2022-061 |
 | Art. 69b | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
+| Art. 69b | 13.07.2022 | 01.07.2022 | aufgehoben | RO/AGS 2022-061 |
 | Art. 69c | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
+| Art. 69c | 13.07.2022 | 01.07.2022 | aufgehoben | RO/AGS 2022-061 |
 | Art. 70 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Art. 70 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 70 Abs. 1<sup>bis</sup> | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
 | Art. 70 Abs. 2 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 70 Abs. 4 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 70 Abs. 7 | 18.06.2014 | 01.07.2014 | eingefügt | BO/Abl. 26/2014 |
+| Art. 70 Abs. 7 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 71 Abs. 1, h) | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
 | Art. 72 Abs. 1 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 72 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 73 Abs. 2 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 73 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 73 Abs. 4 | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
 | Art. 76 Abs. 4 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 76 Abs. 4 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 76 Abs. 4 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 77 Abs. 2 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 77 Abs. 2 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 77 Abs. 2<sup>bis</sup> | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
+| Art. 77 Abs. 2<sup>bis</sup> | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 77 Abs. 4 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 77 Abs. 4 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 78 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 78 Abs. 1 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 78 Abs. 2<sup>bis</sup> | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
+| Art. 78 Abs. 2<sup>bis</sup> | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 79 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 79 Abs. 1, b) | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 79 Abs. 1, b) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
@@ -1690,8 +1959,13 @@ CSW BO/Abl. 15/2004
 | Art. 79 Abs. 3 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 79 Abs. 3 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 79 Abs. 4 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Titel 10.4 | 13.07.2022 | 01.07.2022 | aufgehoben | RO/AGS 2022-061 |
+| Art. 80 | 13.07.2022 | 01.07.2022 | Titel geändert | RO/AGS 2022-061 |
 | Art. 80 Abs. 1 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 80 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 80 Abs. 2 | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
+| Art. 80 Abs. 2 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 80 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 81 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 81 Abs. 1 | 27.04.2016 | 01.01.2017 | aufgehoben | BO/Abl. 19/2016 |
 | Art. 81 Abs. 2 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
@@ -1699,11 +1973,19 @@ CSW BO/Abl. 15/2004
 | Art. 81 Abs. 3 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 81 Abs. 4 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 81 Abs. 4 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 82 | 13.07.2022 | 01.07.2022 | aufgehoben | RO/AGS 2022-061 |
 | Art. 83 | 18.06.2014 | 01.07.2014 | totalrevidiert | BO/Abl. 26/2014 |
+| Art. 83 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 83 Abs. 2 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 83 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 83 Abs. 4 | 13.07.2022 | 01.07.2022 | aufgehoben | RO/AGS 2022-061 |
 | Titel 10.6 | 27.04.2016 | 01.01.2017 | aufgehoben | BO/Abl. 19/2016 |
 | Art. 84 | 27.04.2016 | 01.01.2017 | aufgehoben | BO/Abl. 19/2016 |
+| Art. 85 Abs. 2 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 85 Abs. 2, a) | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 85 Abs. 2, b) | 20.06.2007 | 01.07.2007 | geändert | BO/Abl. 26/2007 |
 | Art. 87 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Art. 88 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 88 Abs. 1, a) | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 88 Abs. 1, a) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 88 Abs. 1, b) | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
@@ -1719,25 +2001,41 @@ CSW BO/Abl. 15/2004
 | Art. 91 Abs. 1, c) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 91 Abs. 2 | 27.04.2016 | 01.01.2017 | aufgehoben | BO/Abl. 19/2016 |
 | Art. 91 Abs. 3 | 27.04.2016 | 01.01.2017 | aufgehoben | BO/Abl. 19/2016 |
+| Art. 92 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 92 Abs. 1, d) | 27.04.2016 | 01.01.2017 | aufgehoben | BO/Abl. 19/2016 |
+| Art. 93 Abs. 2 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 93 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 93 Abs. 5 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 93 Abs. 7 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Art. 94 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 94 Abs. 2 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Art. 94 Abs. 2 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 94 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 94 Abs. 5 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 95 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Art. 96 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 96 Abs. 2 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 96 Abs. 4 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 96 Abs. 6 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 97 Abs. 2, b) | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 98 Abs. 2 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 99 | 13.07.2022 | 01.07.2022 | aufgehoben | RO/AGS 2022-061 |
 | Art. 99 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Art. 99a | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
 | Art. 100 | 27.04.2016 | 01.01.2017 | aufgehoben | BO/Abl. 19/2016 |
 | Art. 100 Abs. 2 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 101 | 18.06.2014 | 01.07.2014 | totalrevidiert | BO/Abl. 26/2014 |
 | Art. 101 | 27.04.2016 | 01.01.2017 | aufgehoben | BO/Abl. 19/2016 |
+| Art. 102 | 13.07.2022 | 01.07.2022 | Titel geändert | RO/AGS 2022-061 |
 | Art. 102 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 102 Abs. 1 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 102 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 102 Abs. 2 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 102 Abs. 2 | 27.04.2016 | 01.01.2017 | aufgehoben | BO/Abl. 19/2016 |
 | Art. 102 Abs. 3 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 102 Abs. 3 | 27.04.2016 | 01.01.2017 | aufgehoben | BO/Abl. 19/2016 |
 | Art. 102 Abs. 4 | 27.04.2016 | 01.01.2017 | aufgehoben | BO/Abl. 19/2016 |
+| Art. 102 Abs. 5 | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
 | Art. 103 | 27.04.2016 | 01.01.2017 | aufgehoben | BO/Abl. 19/2016 |
 | Art. 103 Abs. 2 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 103 Abs. 4 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
@@ -1752,6 +2050,8 @@ CSW BO/Abl. 15/2004
 | Art. 110 | 27.04.2016 | 01.01.2017 | totalrevidiert | BO/Abl. 19/2016 |
 | Art. 111 | 20.06.2007 | 01.07.2007 | aufgehoben | BO/Abl. 26/2007 |
 | Art. 112 | 20.06.2007 | 01.07.2007 | aufgehoben | BO/Abl. 26/2007 |
+| Art. 113 Abs. 2 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 113 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 113a | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
 | Art. 113b | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
 | Art. 114 Abs. 3 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |

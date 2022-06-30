@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.142"
 title: "Verordnung über den Rebbau und den Wein"
 lang: "fr"
-version: "2021-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/916.142/versions/2939/show_as_json"
+version: "2022-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/916.142/versions/3051/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19214"
 format: "lexwork"
 ---
@@ -15,25 +15,25 @@ Ordonnance<br>sur la vigne et le vin
 
 (OVV)
 
-du 17.03.2004 (état 01.09.2021)
+du 17.03.2004 (état 01.07.2022)
 
 Le Conseil d'Etat du canton du Valais
 
-vu la loi fédérale sur l'agriculture du 29 avril 1998 (Loi sur l'agriculture, LAgr);
+vu la loi fédérale sur l'agriculture du 29 avril 1998 (LAgr);
 
-vu l'ordonnance fédérale sur la viticulture et l'importation de vin du 7 décembre 1998 (Ordonnance sur le vin);
+vu la loi fédérale sur les denrées alimentaires et les objets usuels du 20 juin 2014 (LDAl);
 
-vu la loi fédérale sur les denrées alimentaires et les objets usuels du 9 octobre 1992 (Loi sur les denrées alimentaires, LDAl) et l'ordonnance fédérale du 1<sup>er</sup> mars 1995 sur les denrées alimentaires;
+vu l'ordonnance fédérale sur la viticulture et l'importation de vin du 14 novembre 2007 (ordonnance sur le vin, OVin);
 
-vu l'ordonnance du Conseil fédéral sur le contrôle du commerce des vins du 28 mai 1997;
+vu l'ordonnance du DFI sur les boissons du 16 décembre 2016 (OB);
 
-vu la loi cantonale sur l'agriculture du 28 septembre 1993 (LcAgr);
+vu l'ordonnance fédérale sur les denrées alimentaires et les objets usuels du 16 décembre 2016 (ODAIOUs);
 
-vu la loi cantonale concernant la protection des données à caractère personnel du 28 juin 1984 (LIPDA);
+vu la loi cantonale sur l'agriculture et le développement rural du 8 février 2007 (LcAgr);
 
-sur proposition du Département des finances, de l'agriculture et des affaires extérieures,
+sur la proposition du département en charge de l'économie, \*
 
-arrête:
+ordonne:
 
 ###### Art. 1 Buts
 
@@ -68,10 +68,11 @@ arrête:
 - f) assurer la vulgarisation et le contrôle des méthodes de culture respectueuses de l'environnement;
 - g) établir et distribuer les droits de production (acquits);
 - h) coordonner la mise à jour des secteurs d'encépagement par les communes et les soutenir dans cette tâche;
-- i) \* reconnaître les dénominations traditionnelles, spécifiques et d'origine;
+- i) \* définir les vins avec les termes vinicoles spécifiques et les dénominations traditionnelles;
+- i<sup>bis</sup> \* fixer les exigences applicables aux appellations d'origine contrôlée;
 - j) \* diriger, organiser et surveiller le contrôle de la vendange;
-- k) \* faire nommer par le Conseil d'Etat des contrôleurs officiels pour chacune des régions viticoles;
-- l) \* prendre toute mesure appropriée en cas d'irrégularités et trancher définitivement toute contestation relative au contrôle de la vendange;
+- k) \* …
+- l) \* prendre toute mesure appropriée en cas d'irrégularités, sous réserve des attributions confiées à d'autres entités, et trancher définitivement toute contestation relative au contrôle de la vendange;
 - m) \* tenir des statistiques vitivinicoles.
 
 <sup>2</sup> Il est chargé de toutes les tâches qui ne sont pas expressément attribuées à une autre autorité.
@@ -99,8 +100,8 @@ arrête:
 - a) de fixer les limites de rendement au sens de l'article 44, annuellement pour la fin juin, de manière à adapter l'offre aux besoins du marché;
 - b) de fixer les prix indicatifs du raisin avant vendange;
 - c) d'effectuer les contrôles et les différentes tâches qui lui sont confiées par le chapitre 10 de la présente ordonnance;
-- d) d'organiser les contrôles de qualité par dégustation;
-- e) d'annoncer au chimiste cantonal les irrégularités constatées lors des contrôles par dégustation;
+- d) \* d'organiser les contrôles de qualité par dégustation et de prononcer le déclassement en cas d'irrégularités;
+- e) \* d'annoncer au Contrôle suisse du commerce des vins (CSCV), au chimiste cantonal et au service les irrégularités constatées lors des contrôles par dégustation;
 - f) de réunir les données relatives à la connaissance du marché des vins valaisans;
 - g) \* de définir la stratégie en matière de promotion et en général de la branche vitivinicole;
 - h) \* de proposer les modifications législatives dans tous les domaines qui touchent à la branche.
@@ -113,7 +114,7 @@ arrête:
 
 <sup>1</sup> La commune désigne un préposé au registre des vignes et peut nommer une Commission viticole communale.
 
-<sup>2</sup> Elle annonce au Service les mutations foncières relatives aux surfaces viticoles.
+<sup>2</sup> Elle annonce au service les mutations foncières relatives aux surfaces viticoles. \*
 
 <sup>3</sup> Elle adapte les secteurs d’encépagement de son vignoble aux exigences qualitatives des vins AOC. \*
 
@@ -121,7 +122,7 @@ arrête:
 
 <sup>5</sup> Elle est compétente en matière de division des droits de production.
 
-<sup>6</sup> Elle peut établir un règlement pour les vins d'appellation Grand Cru, seule ou avec des communes voisines, conformément au chapitre 11 de la présente ordonnance.
+<sup>6</sup> Elle peut établir un règlement pour les vins de désignation Grand Cru, seule ou avec des communes voisines, conformément au chapitre 11 de la présente ordonnance. \*
 
 <sup>7</sup> Elle peut prononcer la mise à ban du vignoble sur la base d'une clause réglementaire communale.
 
@@ -166,6 +167,8 @@ arrête:
 
 <sup>2</sup> Elles correspondent à ce qui est raisonnablement nécessaire pour manoeuvrer.
 
+<sup>2<sup>bis</sup></sup> S'il est démontré que des mesures spécifiques pour la biodiversité ont été réalisées de manière pondérée, la superficie aménagée y relative est considérée comme de la surface viticole. \*
+
 <sup>3</sup> Les dispositions du droit fédéral demeurent réservées.
 
 ###### Art. 11 Cépages autorisés
@@ -194,7 +197,7 @@ arrête:
 
 <sup>4</sup> Une inspection des lieux est effectuée par le service qui prend sa décision sur la base notamment des critères du droit fédéral et après consultation du Service cantonal des forêts et du paysage.
 
-<sup>5</sup> Si la parcelle est située en bordure de cours d'eau, la demande est soumise pour préavis au Service cantonal des routes, transports et cours d'eau, ainsi qu'au Service cantonal de la protection de l'environnement. \*
+<sup>5</sup> Si la parcelle est située en bordure de cours d'eau, la demande est soumise pour préavis aux services en charge des cours d'eau, du développement territorial et de l'environnement. \*
 
 ###### Art. 14 Secteurs d'encépagement
 
@@ -253,7 +256,7 @@ arrête:
 - f) l'année de reconstitution ou de création;
 - g) la surface par cépage, le cépage et le porte-greffe;
 - h) le secteur d'encépagement;
-- i) \* la déclivité (<30%, 30-50%, >50%, terrasse);
+- i) \* la déclivité (selon les données utilisées par les paiements directs);
 - j) \* l'affectation dans l'aire ou hors de l'aire vinicole, en zone agricole ou en zone à bâtir.
 
 ###### Art. 16 Regroupement de parcelles
@@ -298,7 +301,7 @@ arrête:
 
 <sup>2</sup> Tout viticulteur et tout pépiniériste doivent être en mesure de démontrer l'origine du matériel végétal planté ou entreposé sur leur domaine et de fournir tout document attestant de l'authenticité du cépage et du porte-greffe, du nom du fournisseur, respectivement de l'acheteur, et des quantités concernées.
 
-<sup>3</sup> Pour toute marchandise importée de l’étranger, le viticulteur est tenu de présenter, sur demande du service, les pièces d’accompagnement exigées par la Confédération lors de l’entrée en Suisse. Toute plantation avec du matériel végétal importé doit être annoncée au service au plus tard le 30 juin qui suit la plantation. \*
+<sup>3</sup> Pour toute marchandise importée de l’étranger, le viticulteur est tenu de présenter, sur demande du service, les pièces d’accompagnement exigées par la Confédération lors de l’entrée en Suisse. \*
 
 # 4 Droits de production (acquits)
 
@@ -306,16 +309,16 @@ arrête:
 
 <sup>1</sup> L'acquit est un document officiel, établi par le service sur la base des données du registre cantonal des vignes, fixant les droits de production maximale par surface.
 
-<sup>2</sup> Il est attribué au propriétaire, par commune de situation des parcelles, sur la base de l'ensemble de ses parcelles, par cépage, par catégorie et par dénomination d'origine. \*
+<sup>2</sup> Il est attribué au propriétaire, par commune de situation des parcelles, sur la base de l'ensemble de ses parcelles, par cépage, par classe de vin et par dénomination d'origine. \*
 
 <sup>2<sup>bis</sup></sup> Il est muni d'un code spécifique de traçabilité. \*
 
-<sup>3</sup> La production de raisins de table n'est pas prise en compte dans les acquits.
+<sup>3</sup> … \*
 
 <sup>4</sup> Ne donnent pas droit à un acquit: \*
 
 - a) \* les surfaces non conformes aux exigences légales;
-- b) \* les parcelles en friche ou mal entretenues;
+- b) \* les parcelles mal entretenues ou laissées à l'abandon;
 - c) \* les vignes dont la plantation a été autorisée en vertu de l'article 9 alinéa 4.
 
 <sup>5</sup> Dans les cas de rigueur, le service peut, sur requête dûment justifiée, délivrer un duplicata d'acquit. \*
@@ -328,14 +331,25 @@ arrête:
 
 <sup>3</sup> La division des acquits est de la compétence des communes de situation des parcelles.
 
+###### Art. 24a \* Fusion d'acquits
+
+<sup>1</sup> Les acquits qui sont cumulativement d'une même commune, d'un même cépage, d'une même classe et d'une même dénomination d'origine peuvent être fusionnés.
+
+<sup>2</sup> La fusion d'acquits, dans les conditions de l'alinéa 1, peut être envisagée notamment lorsqu'un même exploitant vendange les parcelles de plusieurs propriétaires, puis livre la récolte complète y relative au même encaveur.
+
+<sup>3</sup> Les acquits sont fusionnés au moyen de l'outil informatique mis à disposition par le canton. Il en résulte un seul acquit fusionné dont la surface totale équivaut à celle des acquits initiaux.
+
+<sup>4</sup> La fusion d'acquits est de la compétence de l'exploitant.
+
 ###### Art. 25 Types
 
-<sup>1</sup> Les acquits sont établis séparément, selon les cépages, catégories et dénominations d'origine. \*
+<sup>1</sup> Les acquits sont établis séparément, selon les cépages, classes de vin et dénominations d'origine. \*
 
-<sup>2</sup> Deux types d'acquits sont attribués:
+<sup>2</sup> Trois types d'acquits sont attribués: \*
 
-- a) acquits initiaux par cépage, catégorie et dénomination d'origine;
-- b) \* acquits partiels résultant de la division d'un acquit initial.
+- a) \* acquits initiaux par cépage, classe de vin et dénomination d'origine;
+- b) \* acquits partiels résultant de la division d'un acquit initial ou partiel;
+- c) \* acquits fusionnés résultant de la fusion de plusieurs acquits initiaux et/ou d'acquits partiels.
 
 ###### Art. 26 Contenu
 
@@ -345,9 +359,9 @@ arrête:
 - b) les nom, prénom(s) et adresse du propriétaire;
 - c) l'année;
 - d) la commune de situation des parcelles;
-- e) \* le cépage, la catégorie et la dénomination d'origine;
+- e) \* le cépage, la classe de vin et la dénomination d'origine;
 - f) la surface de vigne en mètre carré;
-- g) \* le droit de production, exprimé en kilogrammes, indiquant pour les surfaces concernées la limite quantitative de production pour chacune des trois catégories.
+- g) \* le droit de production, exprimé en kilogrammes, indiquant pour les surfaces concernées la limite quantitative de production pour chacune des trois classes de vin.
 
 <sup>2</sup> Les acquits partiels contiennent notamment les indications suivantes:
 
@@ -355,15 +369,17 @@ arrête:
 - b) le numéro de division;
 - c) le sceau et la signature du préposé communal au registre des vignes.
 
+<sup>3</sup> Les acquits fusionnés contiennent notamment les éléments cumulés des acquits initiaux et/ou d'acquits partiels. \*
+
 ###### Art. 27 Transmission
 
 <sup>1</sup> Chaque année, le service transmet à tout propriétaire, par commune de situation des parcelles, les documents suivants:
 
 - a) \* une copie de son registre des vignes;
-- b) \* un acquit par surface pour chaque cépage, catégorie et dénomination d'origine.
+- b) \* un acquit par surface pour chaque cépage, classe de vin et dénomination d'origine.
 - c) \* …
 
-<sup>2</sup> Le service transmet au préposé communal au registre des vignes, au moment de l'édition des acquits, une copie du registre des vignes de chaque propriétaire.
+<sup>2</sup> … \*
 
 ###### Art. 28 \* Compensation Pinot noir - Gamay
 
@@ -377,7 +393,7 @@ arrête:
 
 <sup>2</sup> Les acquits doivent être transmis à l'encaveur au plus tard lors du premier apport de vendange.
 
-<sup>3</sup> Sur chaque acquit déposé doivent être indiquées l'adresse complète du fournisseur (nom, prénom(s), filiation et domicile), ainsi que la catégorie unique à laquelle il souhaite affecter la vendange de la surface figurant sur l'acquit concerné. \*
+<sup>3</sup> Sur chaque acquit déposé doivent être indiqués l'adresse complète du fournisseur (nom, prénom(s), filiation et domicile), son numéro de business partner, ainsi que la classe de vin unique à laquelle il souhaite affecter la vendange de la surface figurant sur l'acquit concerné. \*
 
 <sup>4</sup> Ils doivent être immédiatement datés et signés par l'encaveur.
 
@@ -387,9 +403,13 @@ arrête:
 
 <sup>2</sup> Les acquits de chaque fournisseur (propriétaire, exploitant, encaveur) doivent faire l'objet d'un contrôle et d'un déclassement individuels.
 
-<sup>3</sup> Les encaveurs déclassent dans la catégorie adéquate les quantités réceptionnées qui n'atteignent pas les teneurs naturelles minimales en sucre pour une catégorie donnée. Le déclassement est opéré par lot ayant occasionné le déclassement. \*
+<sup>3</sup> Les encaveurs déclassent dans la classe de vin inférieure les quantités réceptionnées qui n'atteignent pas les teneurs naturelles minimales en sucre pour une classe de vin donnée. Le déclassement est opéré par apport ayant occasionné le déclassement. \*
 
 <sup>4</sup> … \*
+
+<sup>5</sup> Les encaveurs déclassent dans la classe de vin inférieure la vendange réceptionnée qui dépasse la limite quantitative de production (LQP) pour la classe annoncée. Le déclassement est opéré pour l'intégralité du raisin concerné par l'acquit. \*
+
+<sup>6</sup> Lorsqu'un apport de vendange n'atteint pas la teneur naturelle minimale en sucre requise pour les vins VDT, il ne peut pas être transformé en vin. \*
 
 # 5 Cépages et porte-greffes
 
@@ -408,12 +428,12 @@ arrête:
 
 <sup>1</sup> Sont considérés comme autochtones les cépages suivants:
 
-- a) \* cépages blancs: Amigne (2 à 3), Arvine (3), Humagne blanc (2), Rèze (2);
+- a) \* cépages blancs: Amigne (2 à 3), Arvine (Petite Arvine) (3), Humagne blanc (Humagne blanche) (2), Rèze (2);
 - b) cépage rouge: Cornalin du Valais (3) (Rouge du Pays).
 
 <sup>2</sup> Sont considérés comme cépages traditionnels les cépages suivants:
 
-- a) cépages blancs: Chardonnay (1), Chasselas (1), Gouais (Gwäss) (2 à 3), Himbertscha (1 à 2), Lafnetscha (1), Marsanne blanche (3) (Ermitage), Muscat (1 à 2), Pinot blanc (1), Pinot gris (Malvoisie) (1), Riesling (Petit Rhin) (2), Müller-Thurgau ou Riesling-Sylvaner (Riesling x Chasselas de Courtiller) (P), Roussanne (2 à 3), Savagnin blanc (Païen ou Heida) (1 à 2), Sylvaner (Gros Rhin) (1 à 2);
+- a) \* cépages blancs: Chardonnay (1), Chasselas (1), Gouais (Gwäss) (2 à 3), Himbertscha (1 à 2), Lafnetscha (1), Marsanne blanche (Marsanne, Ermitage) (3), Muscat (1 à 2), Pinot blanc (1), Pinot gris (Malvoisie) (1), Riesling (Petit Rhin) (2), Müller-Thurgau ou Riesling-Sylvaner (Riesling x Chasselas de Courtiller) (P), Roussanne (2 à 3), Savagnin blanc (Païen ou Heida) (1 à 2), Sylvaner (Gros Rhin) (1 à 2);
 - b) cépages rouges: Durize (Rouge de Fully) (3), Eyholzer Roter (Rouge de Viège) (2), Gamay (1), Humagne rouge (3), Pinot noir (1), Syrah (2 à 3).
 
 ###### Art. 33 \* Autres cépages
@@ -432,15 +452,15 @@ arrête:
 
 ###### Art. 34 Cépages non autorisés en AOC Valais \*
 
-<sup>1</sup> Pour l'expérimentation de cépages non autorisés en AOC Valais, une autorisation doit être requise au préalable auprès du service. \*
+<sup>1</sup> … \*
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Les vins issus de cépages non autorisés en AOC Valais n'ont pas droit à la désignation AOC ou à une quelconque désignation traditionnelle valaisanne. \*
+<sup>3</sup> Les vins issus de cépages non autorisés en AOC Valais n'ont pas droit à l'appellation AOC ou à une quelconque dénomination traditionnelle valaisanne. \*
 
 <sup>4</sup> Ils ne peuvent pas entrer dans la composition d'un vin AOC.
 
-<sup>5</sup> L'étiquette principale doit porter la désignation "Vin de pays".
+<sup>5</sup> L'étiquette principale doit mentionner la classe de vin "Vin de pays". \*
 
 ###### Art. 34a \* Co-plantation
 
@@ -468,11 +488,11 @@ arrête:
 
 <sup>2</sup> Elle est attribuée à tous les cépages dont la plantation est autorisée en Valais selon les articles 32 et 33.
 
-<sup>3</sup> Les vins mousseux portant l'appellation AOC Valais sont élaborés à partir de vins tranquilles respectant tous les critères de l'AOC Valais. \*
+<sup>3</sup> Les vins mousseux, pétillants ou perlés, portant l'appellation AOC Valais sont élaborés à partir de vins tranquilles respectant tous les critères de l'AOC Valais. \*
 
 ###### Art. 38 \* Vins de pays
 
-<sup>1</sup> L’appellation vins de pays (VDP) est attribuée aux vins issus de vendanges valaisannes VDP répondant, pour les dénominations traditionnelles, aux exigences des articles 41 et 43. \*
+<sup>1</sup> La classe de vin "vins de pays" (VDP) est attribuée aux vins issus de vendanges valaisannes VDP répondant, pour les dénominations traditionnelles, aux exigences des articles 41 et 43. \*
 
 ###### Art. 39 \* Vins de table
 
@@ -497,17 +517,13 @@ arrête:
 | Cépages rouges: |  |  |  |  |
 | Ensemble des cépages rouges \* | 83.0 | 20.0 | 70.6 | 17.2 |
 
-<sup>2</sup> Pour les vignobles en aval d’Evionnaz, les degrés minima des cépages blancs, respectivement rouges donnant droit aux vins AOC, sont réduits de 1.0 pour cent Brix, respectivement 1.4 pour cent Brix. Ces vins doivent porter obligatoirement la dénomination d’origine de la commune concernée (p.ex.: Fendant de Vouvry, Pinot noir de Monthey, etc.). \*
+<sup>2</sup> … \*
 
 <sup>3</sup> Si les conditions climatiques de l'année sont particulières, le chef du département en charge de l'agriculture peut, l'Interprofession entendue, arrêter à l'ouverture des vendanges une réduction de ces teneurs naturelles minimales en sucre.
 
-<sup>4</sup> Pour les vendanges destinées à l'élaboration des vins mousseux donnant droit à l'appellation AOC Valais, le degré minimal est fixé à 17.2 pour cent Brix (70,6 °Oe). \*
+<sup>4</sup> Pour les vendanges destinées à l'élaboration des vins mousseux, pétillants ou perlés donnant droit à l'appellation AOC Valais, le degré minimal est fixé à 17.2 pour cent Brix (70,6 °Oe). \*
 
-###### Art. 42 Classement
-
-<sup>1</sup> Lorsqu’un lot de vendange n’atteint pas la teneur naturelle minimale en sucre requise pour les vins AOC, respectivement VDP, il est classé dans la catégorie directement inférieure. \*
-
-<sup>2</sup> Lorsqu’un lot de vendange n’atteint pas la teneur naturelle minimale en sucre requise pour les vins VDT, il ne peut être transformé en vin. \*
+###### Art. 42 \* …
 
 ###### Art. 43 Limites quantitatives de production (LQP)
 
@@ -522,7 +538,7 @@ arrête:
 
 <sup>2</sup> Les limites quantitatives de production des vins AOC, respectivement VDP et VDT, ne peuvent en aucun cas être cumulées. \*
 
-<sup>3</sup> Pour les vignobles en aval d'Evionnaz, les limites quantitatives de production des raisins donnant droit aux vins AOC sont fixées à 1.250kg/m² pour le Chasselas et réduites de 0.100kg/m² pour les cépages rouges. \*
+<sup>3</sup> … \*
 
 ###### Art. 44 \* Compétence de l'Interprofession en matière de rendement
 
@@ -530,7 +546,7 @@ arrête:
 
 <sup>2</sup> Pour les VDP avec dénomination traditionnelle, elle peut réduire les limites quantitatives de production au maximum de 0.3kg/m² de raisins. \*
 
-<sup>3</sup> Lorsqu'elle réduit les limites quantitatives de production des vins AOC, les encaveurs décident de la catégorie autre que l'AOC dans laquelle seront classées les quantités comprises entre la limite abaissée et la limite maximale.
+<sup>3</sup> Lorsqu'elle réduit les limites quantitatives de production des vins AOC, l'Interprofession décide de la classe de vin autre que l'AOC dans laquelle seront inscrites les quantités comprises entre la limite abaissée et la limite maximale fixée par la législation. \*
 
 <sup>4</sup> L'Interprofession publie immédiatement sa décision au Bulletin officiel.
 
@@ -538,11 +554,11 @@ arrête:
 
 ###### Art. 45 Encavage et vinification
 
-<sup>1</sup> Pour bénéficier d'une appellation spécifique, les raisins et les moûts des différentes catégories et appellations géographiques doivent être récoltés, encavés et vinifiés séparément.
+<sup>1</sup> Pour bénéficier d'une dénomination ou désignation spécifique, les raisins et les moûts des différentes classes de vin et dénominations géographiques doivent être récoltés, encavés et vinifiés séparément. \*
 
 <sup>2</sup> Les récipients vinaires utilisés pour la vinification et le stockage doivent porter l'indication de leur contenu et être munis de jauges ou de tout autre instrument permettant un contrôle aisé.
 
-<sup>3</sup> Les procédés de vinification sont réglés par l’ordonnance fédérale sur les denrées alimentaires et les objets usuels du 23 novembre 2005 (ODAIOUs), l’ordonnance du Département fédéral de l'intérieur sur les boissons alcooliques du 29 novembre 2013, notamment son annexe 2, ainsi que par les recommandations de la Station de recherche Agroscope et celles des organes chargés du conseil en œnologie. \*
+<sup>3</sup> Les pratiques et traitements oenologiques sont réglés par l’ordonnance fédérale sur les denrées alimentaires et les objets usuels, l’ordonnance fédérale sur les boissons, l'ordonnance fédérale sur la viticulture et l'importation de vin, ainsi que par la présente ordonnance. \*
 
 ###### Art. 46 Coupage
 
@@ -552,7 +568,7 @@ arrête:
 
 <sup>3</sup> Pour les AOC Valais, tout coupage avec du vin non valaisan est prohibé. \*
 
-<sup>4</sup> Il est en outre renvoyé aux prescriptions de l’article 8 de l’ordonnance fédérale sur les boissons alcooliques. \*
+<sup>4</sup> Il est en outre renvoyé aux prescriptions de l’ordonnance du DFI sur les boissons. \*
 
 ###### Art. 47 Adjonction
 
@@ -585,7 +601,7 @@ arrête:
 
 <sup>3</sup> Le vin doit présenter, après les éventuelles opérations d’enrichissement précitées, un titre alcoométrique volumique acquis non inférieur à 8.5 pour cent vol.
 
-<sup>4</sup> Il est en outre renvoyé aux prescriptions de l’article 4 alinéa 5 de l’ordonnance fédérale sur les boissons alcooliques, ainsi que de l’appendice 14 de son annexe 2.
+<sup>4</sup> Il est en outre renvoyé aux prescriptions de l’ordonnance du DFI sur les boissons. \*
 
 ###### Art. 48d \* Teneur en anhydride sulfureux
 
@@ -598,7 +614,7 @@ arrête:
 
 <sup>3</sup> Les vins doux ou vins issus de vendanges tardives précités doivent, eux et les raisins dont ils proviennent, n’avoir subi aucune addition d’alcool, de sucre ou de jus de raisin concentré.
 
-<sup>4</sup> Il est en outre renvoyé aux prescriptions de l’appendice 9 de l’annexe 2 de l’ordonnance fédérale sur les boissons alcooliques.
+<sup>4</sup> Il est en outre renvoyé aux prescriptions de l’ordonnance du DFI sur les boissons. \*
 
 ###### Art. 48e \* Teneur en acidité volatile
 
@@ -609,9 +625,9 @@ arrête:
 
 <sup>2</sup> On entend par méthodes particulières les productions de vins définis par l’article 48d alinéa 2 et 3.
 
-<sup>3</sup> Il est en outre renvoyé aux prescriptions de l'appendice 10 de l'annexe 2 de l'ordonnance fédérale sur les boissons alcooliques. \*
+<sup>3</sup> Il est en outre renvoyé aux prescriptions de l'ordonnance du DFI sur les boissons. \*
 
-# 8 Dénominations traditionnelles des vins AOC
+# 8 Désignations des vins AOC et termes vinicoles spécifiques \*
 
 ## 8.1 Vins blancs AOC
 
@@ -647,7 +663,7 @@ arrête:
 
 ###### Art. 54a \* Petite Arvine
 
-<sup>1</sup> "Petite Arvine" est la dénomination traditionnelle du vin d'appellation d'origine contrôlée Valais issu du cépage Arvine.
+<sup>1</sup> "Petite Arvine" est un vin d'appellation d'origine contrôlée Valais issu du cépage Arvine. \*
 
 ###### Art. 54b \* Vin des Glaciers
 
@@ -677,7 +693,7 @@ arrête:
 
 <sup>1</sup> La Dôle blanche est un vin rosé AOC du Valais issu de Pinot noir pur ou d’un assemblage de cépages rouges comprenant au moins 51 pour cent de Pinot noir et de Gamay, part dans laquelle le Pinot noir domine. \*
 
-<sup>2</sup> Elle doit répondre à la définition des vins rosés selon l’article 27a alinéa 2 de l'ordonnance fédérale sur le vin. \*
+<sup>2</sup> Elle doit répondre à la définition des vins rosés selon l'article 27a alinéa 2 de l’ordonnance fédérale sur le vin. \*
 
 <sup>3</sup> La Dôle blanche peut être coupée avec des vins blancs AOC du Valais à concurrence de 10 pour cent.
 
@@ -689,29 +705,79 @@ arrête:
 
 <sup>2</sup> Le Rosé du Valais peut être coupé avec des vins blancs AOC du Valais à concurrence de 10 pour cent. \*
 
+## 8.3 Termes vinicoles spécifiques \*
+
+###### Art. 58a \* Sélection
+
+<sup>1</sup> La désignation "sélection" peut être attribuée à un vin d'appellation d'origine contrôlée Valais que le producteur souhaite singulariser.
+
+###### Art. 58b \* Sélection de grains nobles
+
+<sup>1</sup> La désignation "sélection de grains nobles" peut être attribuée à un vin d'appellation d'origine contrôlée Valais élaboré avec des raisins atteints par la pourriture noble.
+
+<sup>2</sup> La teneur naturelle minimale en sucre est fixée à 30 pour cent Brix (129,1°Oe).
+
+<sup>3</sup> Tout enrichissement ou concentration est interdit.
+
+###### Art. 58c \* Sélection Valais
+
+<sup>1</sup> La désignation "sélection Valais" peut être attribuée à un vin d'appellation d'origine contrôlée Valais en conformité avec l'ordonnance cantonale y relative.
+
+###### Art. 58d \* Réserve
+
+<sup>1</sup> La désignation "réserve" peut être attribuée à un vin d'appellation d'origine contrôlée Valais mis dans le commerce après une période de vieillissement d'au moins 18 mois pour les vins rouges et 12 mois pour les vins blancs à partir du 1<sup>er</sup> octobre de l'année de récolte.
+
+###### Art. 58e \* Beerli ou Beerliwein
+
+<sup>1</sup> La désignation "Beerli" ou "Beerliwein" peut être attribuée à un vin rouge d'appellation d'origine contrôlée Valais vinifié sans les rafles.
+
+###### Art. 58f \* Vin de glace
+
+<sup>1</sup> La désignation "vin de glace" peut être attribuée à un vin d'appellation d'origine contrôlée Valais issu de raisins gelés sur souche au moment de la récolte et pressés avant leur dégel.
+
+<sup>2</sup> La récolte doit avoir lieu à une température inférieure ou égale à moins 7 degrés Celsius. Le vin doit avoir au minimum 15 pour cent de volume d'alcool en puissance, soit au minimum 25.3 pour cent Brix.
+
+<sup>3</sup> Tout enrichissement ou concentration est interdit.
+
+###### Art. 58g \* Flétri ou Flétri sur souche
+
+<sup>1</sup> La désignation "Flétri" ou "Flétri sur souche" peut être attribuée à un vin doux d'appellation d'origine contrôlée Valais issu de raisins flétris sur souche.
+
+<sup>2</sup> Le vin doit avoir au minimum 13 pour cent de volume d'alcool en puissance, n'avoir subi aucune addition d'alcool, de sucre ou de jus de raisin concentré et contenir encore du sucre résiduel après fermentation normale.
+
+<sup>3</sup> Tout enrichissement ou concentration est interdit.
+
+<sup>4</sup> Les dénominations mi-flétri, semi-flétri ou autres similaires sont interdites.
+
+###### Art. 58h \* Passerillé
+
+<sup>1</sup> La désignation "Passerillé" est attribuée à un vin d'appellation d'origine contrôlée Valais élaboré à partir de raisins blancs ou rouges séchés sur de la paille, des claies, des cagettes ou par une autre méthode appropriée.
+
+<sup>2</sup> Tout enrichissement ou concentration est interdit.
+
 # 9 Dénominations et étiquetage
 
 ## 9.1 Dénominations spécifiques
 
 ###### Art. 59 Dénominations spécifiques
 
-<sup>1</sup> Les dénominations spécifiques sont réglées par la législation sur les denrées alimentaires, sous réserve de la présente ordonnance. \*
+<sup>1</sup> Les dénominations spécifiques sont réglées par l'ordonnance fédérale sur la viticulture et l'importation de vin, sous réserve de la présente ordonnance. \*
 
 ###### Art. 60 Appellation d'origine contrôlée \*
 
-<sup>1</sup> Les vins issus de vendanges valaisannes AOC doivent porter la dénomination d'origine géographique valaisanne (AOC Valais). \*
+<sup>1</sup> Les vins issus de vendanges valaisannes AOC sont autorisés à porter la dénomination d'origine géographique valaisanne (AOC Valais). \*
 
 <sup>2</sup> Ils sont commercialisés sous la désignation du cépage ou de la dénomination traditionnelle.
 
-<sup>3</sup> Les vins d'assemblage doivent être commercialisés sous une appellation de fantaisie avec la dénomination géographique.
+<sup>3</sup> Les vins d'assemblage doivent être commercialisés sous une mention de fantaisie avec la dénomination géographique. \*
 
 ###### Art. 61 \* Vins de pays
 
-<sup>1</sup> Les vins de pays doivent porter la désignation "VDP".
+<sup>1</sup> Les vins de pays doivent porter le nom de la classe "vin de pays". \*
 
 <sup>2</sup> Les vins rouges et rosés issus de vendanges VDP peuvent être commercialisés sous la dénomination traditionnelle "Goron", respectivement "Rosé de Goron" réservée aux vins provenant exclusivement du vignoble valaisan. Cette désignation ne peut être accompagnée d’aucune référence géographique. \*
 
-<sup>3</sup> Un vin issu uniquement de Chasselas, de Pinot noir ou de Gamay peut également être commercialisé sous la désignation du cépage, liée à une indication de provenance géographique (p.ex.: Chasselas romand, Pinot noir suisse, Rosé de Gamay suisse) et à la mention "Vin de pays". \*
+<sup>3</sup> Un vin issu uniquement de Chasselas, de Pinot noir ou de Gamay peut également être commercialisé sous la désignation du cépage, liée à une indication de provenance géographique (p.ex.: Chasselas romand, Pinot noir suisse, Rosé de Gamay suisse) et à la classe "Vin de pays". \*
 
 ## 9.2 Dénominations d'origine
 
@@ -731,6 +797,8 @@ arrête:
 
 <sup>3</sup> La dénomination d'origine de la commune peut être précédée de l'indication "Ville de ..." ou "Village de ...". Elle couvre la totalité du territoire de la commune concernée.
 
+<sup>4</sup> Il peut être effectué un coupage d'origine, en sus, selon l'article 46 de la présente ordonnance. \*
+
 ###### Art. 64 Dénomination de la région
 
 <sup>1</sup> Des communes voisines qui présentent une homogénéité du milieu naturel peuvent, sur autorisation du service, opter pour une dénomination communale unique ou une dénomination régionale. \*
@@ -744,7 +812,7 @@ arrête:
 - a) soit sont cadastrées comme telles; dans les cas justifiés, la dénomination peut être étendue à une ou plusieurs parcelles contiguës aux vignes considérées, pour autant qu'elles bénéficient des mêmes conditions de sol et d'exposition;
 - b) soit sont séparées des vignes voisines par une clôture, un mur, une haie vive, une falaise ou autre accident du terrain.
 
-<sup>2</sup> L'appellation est alors formée du nom cadastral associé au mot "Clos".
+<sup>2</sup> La dénomination est alors formée du nom cadastral associé au mot "Clos". \*
 
 ###### Art. 66 Château
 
@@ -760,7 +828,7 @@ arrête:
 
 <sup>1</sup> La dénomination "Domaine..." s'applique à la récolte d'une ou plusieurs parcelles voisines de même nature, situées en principe dans le même secteur d'encépagement, et formant une unité d'exploitation homogène au sens de l'article 6 alinéa 2 de l'ordonnance fédérale sur la terminologie agricole. \*
 
-<sup>2</sup> La dénomination est formée du terme "Domaine" associé au nom du bâtiment d'exploitation, au nom du lieu-dit sur lequel se trouvent les vignes ou au nom cadastral de la ou des parcelles constituant la propriété.
+<sup>2</sup> La dénomination est formée du terme "Domaine" associé au nom du bâtiment d'exploitation, au nom du lieu-dit sur lequel se trouvent les vignes ou au nom cadastral de la ou des parcelles constituant l'entité d'exploitation. \*
 
 <sup>3</sup> Seule la dénomination d'un domaine répondant aux conditions précitées peut être liée au nom du propriétaire.
 
@@ -768,35 +836,27 @@ arrête:
 
 ###### Art. 68 \* Nom local
 
-<sup>1</sup> La dénomination d'un nom local (lieu-dit ou donnée cadastrale) s'applique à la récolte d'une ou plusieurs parcelles cadastrées sous ce nom.
+<sup>1</sup> La dénomination d'un nom local (nom géographique de la mensuration officielle ou donnée cadastrale) s'applique à la récolte d'une ou plusieurs parcelles cadastrées sous ce nom. \*
 
-<sup>2</sup> La dénomination est formée du nom local.
+<sup>1<sup>bis</sup></sup> La dénomination d'un nom local peut être étendue à une ou plusieurs parcelles contiguës aux parcelles considérées pour autant qu'elles bénéficient des mêmes conditions de sol et d'exposition. La surface totale des parcelles contiguës doit être pondérée par rapport à la surface totale des parcelles cadastrées sous le nom local utilisé. \*
 
-###### Art. 69 \* Sélection
+<sup>2</sup> La dénomination est formée du nom local. Si les communes rendent une décision officielle qui définit une traduction du nom local dans l'autre langue officielle du canton, la dénomination peut être formée de la traduction du nom local. \*
 
-<sup>1</sup> La dénomination "sélection" peut être attribuée à un vin AOC Valais que le producteur souhaite singulariser.
+###### Art. 69 \* …
 
-###### Art. 69a \* Sélection de grains nobles
+###### Art. 69a \* …
 
-<sup>1</sup> La dénomination "sélection de grains nobles" peut être attribuée à un vin AOC Valais élaboré avec des raisins atteints par la pourriture noble.
+###### Art. 69b \* …
 
-<sup>2</sup> La teneur naturelle minimale en sucre est fixée à 30 pour cent Brix (129,1 °Oe).
-
-<sup>3</sup> Tout enrichissement ou concentration est interdit.
-
-###### Art. 69b \* Sélection Valais
-
-<sup>1</sup> La dénomination "Sélection Valais" peut être attribuée à un vin AOC Valais en conformité à l'ordonnance cantonale y relative.
-
-###### Art. 69c \* Réserve
-
-<sup>1</sup> La dénomination "réserve" peut être attribuée à un vin AOC Valais mis dans le commerce après une période de vieillissement d'au moins 18 mois pour les vins rouges et 12 mois pour les vins blancs à partir du 1<sup>er</sup> octobre de l'année de récolte.
+###### Art. 69c \* …
 
 ## 9.3 Etiquetage
 
 ###### Art. 70 Etiquetage
 
-<sup>1</sup> Les personnes inscrites comme encaveur auprès du SCAV et faisant vinifier leur vendange par un tiers ne peuvent indiquer sur l’étiquette une dénomination telle que "propriétaire encaveur", "vigneron encaveur", "encaveur", etc., que si leur vendange a été vinifiée séparément. \*
+<sup>1</sup> Les personnes inscrites comme encaveur auprès du canton et faisant vinifier leur vendange par un tiers ne peuvent indiquer sur l’étiquette une mention telle que "propriétaire encaveur", "vigneron encaveur", "encaveur", etc., que si leur vendange a été vinifiée séparément. \*
+
+<sup>1<sup>bis</sup></sup> Un "propriétaire encaveur" ou "vigneron encaveur" est un producteur qui transforme et vend ses propres produits et qui n'achète pas plus de 2'000 litres par an en provenance de la même région de production. \*
 
 <sup>2</sup> La mention "appellation d'origine contrôlée Valais" ou "AOC Valais" est obligatoire et doit figurer en toutes lettres sur l'étiquette principale. Elle peut être mise en relation avec la dénomination d'une commune, d'une région, d'un clos, d'un château, d'un domaine, d'un nom local ou avec la dénomination traditionnelle du vin. \*
 
@@ -808,7 +868,7 @@ arrête:
 
 <sup>6</sup> La mention "mise d'origine" ne peut être utilisée que pour les vins dont l'embouteillage a été effectué en Valais.
 
-<sup>7</sup> Pour le surplus, il est renvoyé aux prescriptions des articles 10 et 11 de l’ordonnance fédérale sur les boissons alcooliques. \*
+<sup>7</sup> Pour le surplus, il est renvoyé aux prescriptions de l'ordonnance du DFI sur les boissons. \*
 
 # 10 Contrôle
 
@@ -829,7 +889,7 @@ arrête:
 
 ###### Art. 72 Compétences de l'Interprofession
 
-<sup>1</sup> Le contrôle de la vigne, la dégustation ainsi que le contrôle de la commercialisation sont confiés à l'Interprofession. \*
+<sup>1</sup> Le contrôle de la vigne et la dégustation sont confiés à l'Interprofession. \*
 
 <sup>2</sup> Les modalités relatives à ces contrôles sont réglées dans un contrat de prestations conclu entre l'Etat et l'Interprofession.
 
@@ -841,9 +901,11 @@ arrête:
 
 <sup>1</sup> Les encaveurs effectuent durant l'été, avec leurs fournisseurs, le contrôle des conditions de production de la vendange. Ce contrôle se fait selon une convention à conclure entre les partenaires concernés.
 
-<sup>2</sup> L'Interprofession met en place un contrôle sur la vigne portant notamment sur la charge et la conduite de la vigne.
+<sup>2</sup> L'Interprofession met en place un contrôle sur la vigne, portant notamment sur la charge et la conduite de la vigne, et décide du déclassement en cas d'irrégularités. \*
 
-<sup>3</sup> Le service veille à l'application des exigences de contrôle.
+<sup>3</sup> Elle adopte à cet effet un règlement de fonctionnement qui décrit notamment la procédure et les voies de droit et qui devra être homologué par le Conseil d'Etat. \*
+
+<sup>4</sup> Les organes étatiques compétents mettent en oeuvre les décisions prises par l'Interprofession. \*
 
 ###### Art. 74 Estimation de la récolte et contrôle de l'évolution de la maturation du raisin
 
@@ -865,7 +927,7 @@ arrête:
 
 <sup>3</sup> Tout ajout de produits aux raisins ou mélange de cépages avant le contrôle sont interdits.
 
-<sup>4</sup> Les contrôleurs officiels formés par le service, nommés par le Conseil d'Etat, surveillent l'autocontrôle selon l'ordonnance fédérale sur le vin et donnent aux encaveurs et propriétaires de vendanges toutes directives nécessaires. \*
+<sup>4</sup> Les contrôleurs nommés et formés par le service surveillent l'autocontrôle selon l'ordonnance fédérale sur le vin et donnent aux encaveurs et propriétaires de vendanges toutes directives nécessaires. \*
 
 ###### Art. 77 Détermination quantitative de la production
 
@@ -873,11 +935,11 @@ arrête:
 
 <sup>2</sup> Chaque saisie d'apport doit être accompagnée du code spécifique de traçabilité selon l'article 23 alinéa 2<sup>bis</sup>. \*
 
-<sup>2<sup>bis</sup></sup> La quantité de chaque apport est exprimée en kilogrammes et saisie au moyen de l'outil informatique mis à disposition par le canton. La saisie manuelle par le canton est soumise à émolument. La transmission au canton doit être effectuée au plus tard au 15 novembre de l'année du millésime, sauf pour les vendanges tardives où le délai est reporté au 28 février. \*
+<sup>2<sup>bis</sup></sup> La quantité de chaque apport est exprimée en kilogrammes et saisie au moyen de l'outil informatique mis à disposition par le canton. La saisie manuelle par le canton est soumise à émolument. La transmission au canton des données de la vendange doit être effectuée au plus tard au 15 novembre de l'année du millésime, sauf pour les vendanges tardives où le délai est reporté au 28 février. \*
 
 <sup>3</sup> Les fournisseurs sont seuls responsables du respect des droits de production indiqués sur leurs acquits et répondent d'éventuels déclassements.
 
-<sup>4</sup> Pour la détermination des limites quantitatives de production estimées en litres, la législation fédérale admet un rendement maximum de 80 litres de moût pour 100 kilos de raisin. \*
+<sup>4</sup> Pour la détermination des limites quantitatives de production estimées en litres, il est admis un rendement maximal de vinification de 80 litres de vin clair pour 100 kilos de raisin. \*
 
 ###### Art. 78 Détermination qualitative
 
@@ -885,7 +947,7 @@ arrête:
 
 <sup>2</sup> La détermination de la teneur naturelle en sucre (% Brix) doit se faire sur la base d'un échantillon représentatif de l'apport.
 
-<sup>2<sup>bis</sup></sup> La teneur naturelle en sucre de chaque apport est saisie au moyen de l'outil informatique mis à disposition par le canton. La saisie manuelle par le canton est soumise à émolument. La transmission au canton doit être effectuée au plus tard au 15 novembre de l'année du millésime, sauf pour les vendanges tardives où le délai est reporté au 28 février. \*
+<sup>2<sup>bis</sup></sup> La teneur naturelle en sucre de chaque apport est saisie au moyen de l'outil informatique mis à disposition par le canton. La saisie manuelle par le canton est soumise à émolument. La transmission au canton des données de la vendange doit être effectuée au plus tard au 15 novembre de l'année du millésime, sauf pour les vendanges tardives où le délai est reporté au 28 février. \*
 
 <sup>3</sup> Les encaveurs sont responsables du bon fonctionnement des réfractomètres utilisés.
 
@@ -905,15 +967,15 @@ arrête:
 
 <sup>4</sup> Le service établit le rapport annuel de vendange sur la base des apports de vendange. \*
 
-## 10.4 Contrôle de la cave
+## 10.4 … \*
 
-###### Art. 80 Déclaration d'encavage
+###### Art. 80 Fiche de cave \*
 
-<sup>1</sup> Sur la base des saisies des apports de vendange, le système informatique mis à disposition par le canton permet à l'encaveur de générer sa déclaration d'encavage. \*
+<sup>1</sup> Sur la base des saisies des apports de vendange, le système informatique mis à disposition par le canton permet à l'encaveur de générer sa fiche de cave. \*
 
-<sup>2</sup> Il appartient à l'encaveur d'imprimer la déclaration d'encavage, puis de dater et signer ce document. \*
+<sup>2</sup> Il appartient à l'encaveur d'imprimer la fiche de cave, puis de dater et signer ce document. \*
 
-<sup>3</sup> Il le tient à disposition des organes officiels de contrôle fédéraux et cantonaux.
+<sup>3</sup> Il tient la fiche de cave à disposition des organes officiels de contrôle fédéraux et cantonaux. \*
 
 ###### Art. 81 Acheminement
 
@@ -925,23 +987,19 @@ arrête:
 
 <sup>4</sup> Le service remet à l'Interprofession la liste des entreprises ayant encavé, ainsi que les quantités totales encavées par entreprise. \*
 
-###### Art. 82 Contrôle de la cave
-
-<sup>1</sup> Les encaveurs doivent mettre à disposition des contrôleurs les acquits, la déclaration d'encavage, les attestations d'apport de vendange, l'état des stocks, le récapitulatif des entrées et des sorties et les pièces comptables.
-
-<sup>2</sup> Ces documents doivent être conservés pendant dix ans.
+###### Art. 82 \* …
 
 ## 10.5 Dégustation
 
 ###### Art. 83 \*
 
-<sup>1</sup> L’Interprofession est responsable du contrôle organoleptique des vins AOC.
+<sup>1</sup> L’Interprofession est responsable du contrôle organoleptique des vins AOC, décide du déclassement en cas d'irrégularités et transmet aux organes étatiques compétents pour exécution. \*
 
-<sup>2</sup> Elle nomme à cet effet une Commission de dégustation et adopte un règlement de fonctionnement, lequel devra être approuvé et homologué par le Conseil d'Etat.
+<sup>2</sup> Elle nomme à cet effet une commission ad hoc intitulée "Commission de dégustation" et adopte un règlement de fonctionnement, lequel devra être homologué par le Conseil d'Etat. \*
 
-<sup>3</sup> Ce règlement contient notamment les règles de composition de la commission, les principes de dégustation ainsi que les possibilités de recours.
+<sup>3</sup> Ce règlement contient notamment les règles de composition et d'organisation de la commission, la procédure et les critères de dégustation, ainsi que les voies de droit. \*
 
-<sup>4</sup> Les encaveurs sont tenus de fournir gratuitement les échantillons destinés à la dégustation.
+<sup>4</sup> … \*
 
 ## 10.6 … \*
 
@@ -953,9 +1011,9 @@ arrête:
 
 <sup>1</sup> On entend par "Grand Cru" (GC) un vin de qualité supérieure qui met en évidence la typicité des terroirs et la spécificité des cépages autochtones et traditionnels du Valais.
 
-<sup>2</sup> L'appellation Grand Cru désigne des vins AOC qui remplissent les conditions minimales prévues par le présent chapitre et qui:
+<sup>2</sup> La désignation Grand Cru désigne des vins AOC qui remplissent les conditions minimales prévues par le présent chapitre et qui: \*
 
-- a) sont issus de vendanges provenant d'une aire limitée à une commune ayant décidé d'adopter l'appellation Grand Cru;
+- a) \* sont issus de vendanges provenant d'une aire limitée à une commune ayant décidé d'adopter la désignation Grand Cru;
 - b) \* satisfont en outre à des exigences supplémentaires définies au moins dans les domaines suivants:
   -  cépage(s) selon le terroir spécifique,
   -  délimitation des périmètres de production,
@@ -981,7 +1039,7 @@ arrête:
 
 ###### Art. 88 Cépages
 
-<sup>1</sup> L’appellation Grand Cru est réservée aux cépages suivants :
+<sup>1</sup> La désignation Grand Cru est réservée aux cépages suivants: \*
 
 - a) \* cépages blancs: Chasselas (Fendant), Sylvaner (Rhin ou gros Rhin), Amigne, Arvine (Petite Arvine), Marsanne blanche (Ermitage), Roussanne, Savagnin blanc (Païen ou Heida), Humagne blanc, Pinot gris (Malvoisie), Rèze;
 - b) \* cépages rouges: Pinot noir, Gamay, Cornalin du Valais, Humagne rouge, Syrah.
@@ -1031,7 +1089,7 @@ arrête:
 
 ###### Art. 92 Méthodes de culture
 
-<sup>1</sup> Les exigences culturales relatives à l'appellation Grand Cru sont les suivantes:
+<sup>1</sup> Les exigences culturales relatives à la désignation Grand Cru sont les suivantes: \*
 
 - a) les prestations écologiques requises par le service doivent être respectées;
 - b) la vigne doit être âgée d'au moins huit ans, année de plantation incluse;
@@ -1044,13 +1102,13 @@ arrête:
 
 <sup>1</sup> Les vins Grand Cru doivent obligatoirement être vinifiés et mis en bouteille sur le territoire du canton du Valais.
 
-<sup>2</sup> Pour les vins Grand Cru tout assemblage est exclu, sous réserve des alinéas 3 et 4.
+<sup>2</sup> Pour les vins Grand Cru tout assemblage est exclu, sous réserve des alinéas 3 et 4. \*
 
-<sup>3</sup> Les vins surmaturés peuvent être assemblés à condition que chaque cépage les composant soient inclus dans la liste de l'appellation Grand Cru.
+<sup>3</sup> Les vins surmaturés peuvent être assemblés à condition que chaque cépage les composant soit inclus dans la liste de la désignation Grand Cru. \*
 
 <sup>4</sup> Tous les cépages entrant dans la composition de la Dôle Grand Cru doivent respecter les exigences relatives aux vins rouges de la catégorie Grand Cru.
 
-<sup>5</sup> La Dôle blanche, l'OEil de Perdrix et le Rosé du Valais ne peuvent bénéficier de l'appellation Grand Cru.
+<sup>5</sup> La Dôle blanche, l'OEil de Perdrix et le Rosé du Valais ne peuvent bénéficier de la désignation Grand Cru. \*
 
 <sup>6</sup> Tout assemblage de millésimes est interdit.
 
@@ -1060,11 +1118,11 @@ arrête:
 
 ###### Art. 94 Dénomination et étiquetage
 
-<sup>1</sup> L'appellation Grand Cru ne peut être utilisée qu'en rapport avec le nom de la commune ou de la région d'où provient la vendange.
+<sup>1</sup> La désignation Grand Cru ne peut être utilisée qu'en rapport avec le nom de la commune ou de la région d'où provient la vendange. \*
 
-<sup>2</sup> L’appellation "Grand Cru Valais" est interdite. \*
+<sup>2</sup> La désignation "Grand Cru Valais" est interdite. \*
 
-<sup>3</sup> Outre les règles applicables à tous les vins AOC, les mentions "Grand Cru", la commune ou région de provenance ainsi que le millésime doivent figurer sur l'étiquette.
+<sup>3</sup> Outre les règles applicables à tous les vins AOC, la désignation "Grand Cru", la commune ou région de provenance ainsi que le millésime doivent figurer sur l'étiquette. \*
 
 <sup>4</sup> L'emploi d'expressions telles que "premier cru", "cru classé", "grand cru classé", "grand cru valaisan", "grand cru du Valais", etc. est prohibé.
 
@@ -1076,13 +1134,13 @@ arrête:
 
 ###### Art. 96 Contrôles
 
-<sup>1</sup> L'Interprofession est chargée de l'harmonisation du contrôle et des exigences spécifiques relatives à l'appellation Grand Cru.
+<sup>1</sup> L'Interprofession est chargée de l'harmonisation du contrôle et des exigences spécifiques relatives à la désignation Grand Cru. \*
 
-<sup>2</sup> Pour les parcelles destinées à produire un vin d'appellation Grand Cru, l'Interprofession instaure un contrôle systématique de la vigne.
+<sup>2</sup> Pour les parcelles destinées à produire un vin de désignation Grand Cru, l'Interprofession instaure un contrôle systématique de la vigne. \*
 
 <sup>3</sup> Les vins Grand Cru doivent faire l'objet d'une dégustation systématique avant mise en bouteille. Des contrôles par échantillonnage seront également effectués après mise en bouteille.
 
-<sup>4</sup> Lorsqu'un vin n'atteint pas la qualité exigée, il ne reçoit pas le droit à l'appellation "Grand Cru".
+<sup>4</sup> Lorsqu'un vin n'atteint pas la qualité exigée, il ne reçoit pas le droit à la désignation "Grand Cru". \*
 
 <sup>5</sup> L'Interprofession est chargée du contrôle relatif à la traçabilité des lots et à l'identification du produit fini par un signe distinctif et uniforme à la commercialisation.
 
@@ -1095,7 +1153,7 @@ arrête:
 <sup>2</sup> Ce règlement comprend notamment les éléments suivants:
 
 - a) les dispositions relatives au suivi et au contrôle des parcelles Grand Cru;
-- b) la composition de la Commission de dégustation et les possibilités de recours;
+- b) \* la composition de la Commission de dégustation Grand Cru et les possibilités de recours;
 - c) les principes de dégustation;
 - d) les règles particulières concernant l'étiquetage;
 - e) les dispositions relatives au contrôle de la commercialisation;
@@ -1109,13 +1167,13 @@ arrête:
 
 <sup>2</sup> Quiconque entend exercer le commerce des vins doit être inscrit au registre du commerce et le déclarer à l'organe fédéral de contrôle 30 jours avant le début de son activité. \*
 
-###### Art. 99 Contrôle cantonal
+###### Art. 99 \* …
 
-<sup>1</sup> Toute personne qui désire commercialiser du vin de sa récolte doit être inscrite auprès du SCAV. \*
+###### Art. 99a \* Documents
 
-<sup>2</sup> Les producteurs qui transforment et vendent leurs propres produits, qui n'achètent pas plus de 2'000 litres par an en provenance de la même région de production, sont soumis uniquement à un contrôle cantonal.
+<sup>1</sup> Les encaveurs doivent mettre à disposition des contrôleurs les acquits, la fiche de cave, les attestations d'apport de vendange, l'état des stocks, le récapitulatif des entrées et des sorties et les pièces comptables.
 
-<sup>3</sup> Le département chargé du contrôle des denrées alimentaires fixe les règles de ce contrôle et requiert la reconnaissance de son équivalence à l'autorité fédérale.
+<sup>2</sup> Ces documents doivent être conservés pendant dix ans.
 
 # 13 Statistiques des vins
 
@@ -1123,15 +1181,17 @@ arrête:
 
 ###### Art. 101 \* …
 
-###### Art. 102 Disponibilités et ventes
+###### Art. 102 Disponibilités \*
 
-<sup>1</sup> Chaque encaveur doit déterminer ses disponibilités de vin au 31 décembre, les mentionner sur le document d'enquête et les communiquer à l'organe de contrôle pour le 31 janvier suivant. \*
+<sup>1</sup> Chaque encaveur doit déterminer ses disponibilités de vin au 31 décembre et les communiquer au service au moyen de l'outil informatique mis à disposition par le canton pour le 31 janvier suivant. Le service tient ces données à disposition de l'organe de contrôle. \*
 
 <sup>2</sup> … \*
 
 <sup>3</sup> … \*
 
 <sup>4</sup> … \*
+
+<sup>5</sup> Le service publie sur son site internet, au plus tard au 31 mars de l'année suivante, les données consolidées des stocks au niveau cantonal, détaillées selon les principales classes de vins, cépages et millésimes. \*
 
 ###### Art. 103 \* …
 
@@ -1175,9 +1235,9 @@ arrête:
 
 <sup>1</sup> Dans la mesure où les dépenses occasionnées par les tâches déléguées à l'Interprofession par la présente ordonnance ne sont pas entièrement prises en charge par le canton ou la Confédération, l'Interprofession a le droit de percevoir un émolument annuel.
 
-<sup>2</sup> Le département chargé du contrôle des denrées alimentaires fixe ces émoluments en tenant compte uniquement du volume d'encavage des vins AOC.
+<sup>2</sup> Le département en charge de l'agriculture approuve le montant de l'émolument dans le mandat de prestations. \*
 
-<sup>3</sup> L'Interprofession perçoit ces émoluments directement auprès des encaveurs et des vignerons encaveurs.
+<sup>3</sup> L'Interprofession perçoit ces émoluments directement auprès des encaveurs, des propriétaires encaveurs et des vignerons encaveurs. \*
 
 ###### Art. 113a \* Emoluments cantonaux
 
@@ -1490,18 +1550,143 @@ RCV BO/Abl. 15/2004
 | 18.08.2021 | 01.09.2021 | Art. 55 al. 1 | modifié | RO/AGS 2021-108 |
 | 18.08.2021 | 01.09.2021 | Art. 57a al. 1 | modifié | RO/AGS 2021-108 |
 | 18.08.2021 | 01.09.2021 | Art. 57a al. 2 | modifié | RO/AGS 2021-108 |
+| 13.07.2022 | 01.07.2022 | Préambule | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 3 al. 1, i) | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 3 al. 1, i<sup>bis</sup> | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 3 al. 1, k) | abrogé | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 3 al. 1, l) | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 5 al. 2, d) | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 5 al. 2, e) | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 7 al. 2 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 7 al. 6 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 10a al. 2<sup>bis</sup> | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 13 al. 5 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 15 al. 2, i) | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 22 al. 3 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 23 al. 2 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 23 al. 3 | abrogé | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 23 al. 4, b) | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 24a | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 25 al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 25 al. 2 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 25 al. 2, a) | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 25 al. 2, b) | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 25 al. 2, c) | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 26 al. 1, e) | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 26 al. 1, g) | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 26 al. 3 | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 27 al. 1, b) | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 27 al. 2 | abrogé | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 29 al. 3 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 30 al. 3 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 30 al. 5 | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 30 al. 6 | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 32 al. 1, a) | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 32 al. 2, a) | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 34 al. 1 | abrogé | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 34 al. 3 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 34 al. 5 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 37 al. 3 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 38 al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 41 al. 2 | abrogé | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 41 al. 4 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 42 | abrogé | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 43 al. 3 | abrogé | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 44 al. 3 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 45 al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 45 al. 3 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 46 al. 4 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 48c al. 4 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 48d al. 4 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 48e al. 3 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Titre 8 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 54a al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 55 al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 57a al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 57a al. 2 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Titre 8.3 | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 58a | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 58b | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 58c | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 58d | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 58e | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 58f | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 58g | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 58h | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 59 al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 60 al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 60 al. 3 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 61 al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 61 al. 3 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 63 al. 4 | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 65 al. 2 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 67 al. 2 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 68 al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 68 al. 1<sup>bis</sup> | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 68 al. 2 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 69 | abrogé | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 69a | abrogé | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 69b | abrogé | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 69c | abrogé | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 70 al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 70 al. 1<sup>bis</sup> | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 70 al. 7 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 72 al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 73 al. 2 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 73 al. 3 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 73 al. 4 | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 76 al. 4 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 77 al. 2<sup>bis</sup> | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 77 al. 4 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 78 al. 2<sup>bis</sup> | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Titre 10.4 | abrogé | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 80 | titre modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 80 al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 80 al. 2 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 80 al. 3 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 82 | abrogé | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 83 al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 83 al. 2 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 83 al. 3 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 83 al. 4 | abrogé | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 85 al. 2 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 85 al. 2, a) | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 88 al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 92 al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 93 al. 2 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 93 al. 3 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 93 al. 5 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 94 al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 94 al. 2 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 94 al. 3 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 96 al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 96 al. 2 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 96 al. 4 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 97 al. 2, b) | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 99 | abrogé | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 99a | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 102 | titre modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 102 al. 1 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 102 al. 5 | introduit | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 113 al. 2 | modifié | RO/AGS 2022-061 |
+| 13.07.2022 | 01.07.2022 | Art. 113 al. 3 | modifié | RO/AGS 2022-061 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 17.03.2004 | 01.05.2004 | première version | BO/Abl. 15/2004 |
+| Préambule | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 1 al. 1, f) | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
 | Art. 3 | 18.06.2014 | 01.07.2014 | titre modifié | BO/Abl. 26/2014 |
 | Art. 3 al. 1, i) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 3 al. 1, i) | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 3 al. 1, i<sup>bis</sup> | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
 | Art. 3 al. 1, j) | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
 | Art. 3 al. 1, k) | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
+| Art. 3 al. 1, k) | 13.07.2022 | 01.07.2022 | abrogé | RO/AGS 2022-061 |
 | Art. 3 al. 1, l) | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
+| Art. 3 al. 1, l) | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 3 al. 1, m) | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
 | Art. 4 | 18.06.2014 | 01.07.2014 | titre modifié | BO/Abl. 26/2014 |
 | Art. 4 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
@@ -1513,11 +1698,15 @@ RCV BO/Abl. 15/2004
 | Art. 4 al. 5 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 4 al. 5 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 4 al. 6 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 5 al. 2, d) | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 5 al. 2, e) | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 5 al. 2, g) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 5 al. 2, h) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 6 | 20.06.2007 | 01.07.2007 | abrogé | BO/Abl. 26/2007 |
+| Art. 7 al. 2 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 7 al. 3 | 20.06.2007 | 01.07.2007 | modifié | BO/Abl. 26/2007 |
 | Art. 7 al. 3 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Art. 7 al. 6 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 8 | 18.06.2014 | 01.07.2014 | révisé totalement | BO/Abl. 26/2014 |
 | Art. 9 al. 2 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 9 al. 2<sup>bis</sup> | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
@@ -1525,11 +1714,13 @@ RCV BO/Abl. 15/2004
 | Art. 10 al. 2 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 10 al. 3 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 10a | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
+| Art. 10a al. 2<sup>bis</sup> | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
 | Art. 11 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 11 al. 3 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 12 al. 1 | 20.06.2007 | 01.07.2007 | modifié | BO/Abl. 26/2007 |
 | Art. 12 al. 2 | 20.06.2007 | 01.07.2007 | modifié | BO/Abl. 26/2007 |
 | Art. 13 al. 5 | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
+| Art. 13 al. 5 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 14 al. 1 | 20.06.2007 | 01.07.2007 | modifié | BO/Abl. 26/2007 |
 | Art. 14 al. 2 | 20.06.2007 | 01.07.2007 | modifié | BO/Abl. 26/2007 |
 | Art. 14 al. 3 | 20.06.2007 | 01.07.2007 | modifié | BO/Abl. 26/2007 |
@@ -1539,6 +1730,7 @@ RCV BO/Abl. 15/2004
 | Art. 14c | 20.06.2007 | 01.07.2007 | introduit | BO/Abl. 26/2007 |
 | Art. 15 al. 2, d) | 20.06.2007 | 01.07.2007 | abrogé | BO/Abl. 26/2007 |
 | Art. 15 al. 2, i) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 15 al. 2, i) | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 15 al. 2, j) | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 16 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 17 al. 1 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
@@ -1549,25 +1741,44 @@ RCV BO/Abl. 15/2004
 | Art. 20 | 27.04.2016 | 01.01.2017 | révisé totalement | BO/Abl. 19/2016 |
 | Art. 21 | 27.04.2016 | 01.01.2017 | révisé totalement | BO/Abl. 19/2016 |
 | Art. 22 al. 3 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Art. 22 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 23 al. 2 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 23 al. 2 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 23 al. 2<sup>bis</sup> | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
+| Art. 23 al. 3 | 13.07.2022 | 01.07.2022 | abrogé | RO/AGS 2022-061 |
 | Art. 23 al. 4 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 23 al. 4, a) | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 23 al. 4, b) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 23 al. 4, b) | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 23 al. 4, c) | 18.06.2014 | 01.07.2014 | introduit | BO/Abl. 26/2014 |
 | Art. 23 al. 5 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 24a | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
 | Art. 25 al. 1 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 25 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 25 al. 2 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 25 al. 2, a) | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 25 al. 2, b) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 25 al. 2, b) | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 25 al. 2, c) | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
 | Art. 26 al. 1, a) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 26 al. 1, e) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 26 al. 1, e) | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 26 al. 1, g) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 26 al. 1, g) | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 26 al. 3 | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
 | Art. 27 al. 1, a) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 27 al. 1, b) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 27 al. 1, b) | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 27 al. 1, c) | 27.04.2016 | 01.01.2017 | abrogé | BO/Abl. 19/2016 |
+| Art. 27 al. 2 | 13.07.2022 | 01.07.2022 | abrogé | RO/AGS 2022-061 |
 | Art. 28 | 27.04.2016 | 01.01.2017 | révisé totalement | BO/Abl. 19/2016 |
 | Art. 29 al. 3 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 29 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 30 al. 3 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 30 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 30 al. 4 | 27.04.2016 | 01.01.2017 | abrogé | BO/Abl. 19/2016 |
+| Art. 30 al. 5 | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
+| Art. 30 al. 6 | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
 | Art. 31 al. 1, a) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 31 al. 1, b) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 31 al. 1, c) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
@@ -1575,19 +1786,26 @@ RCV BO/Abl. 15/2004
 | Art. 31 al. 1, e) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 31 al. 1, f) | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
 | Art. 32 al. 1, a) | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Art. 32 al. 1, a) | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 32 al. 2, a) | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 33 | 27.04.2016 | 01.01.2017 | révisé totalement | BO/Abl. 19/2016 |
 | Art. 34 | 27.04.2016 | 01.01.2017 | titre modifié | BO/Abl. 19/2016 |
 | Art. 34 al. 1 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 34 al. 1 | 13.07.2022 | 01.07.2022 | abrogé | RO/AGS 2022-061 |
 | Art. 34 al. 2 | 27.04.2016 | 01.01.2017 | abrogé | BO/Abl. 19/2016 |
 | Art. 34 al. 3 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 34 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 34 al. 5 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 34a | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
 | Art. 36 al. 1, a) | 23.09.2009 | 01.09.2009 | modifié | BO/Abl. 40/2009 |
 | Art. 36 al. 1, b) | 23.09.2009 | 01.09.2009 | modifié | BO/Abl. 40/2009 |
 | Art. 36 al. 1, c) | 23.09.2009 | 01.09.2009 | modifié | BO/Abl. 40/2009 |
 | Art. 37 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 37 al. 3 | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
+| Art. 37 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 38 | 23.09.2009 | 01.09.2009 | révisé totalement | BO/Abl. 40/2009 |
 | Art. 38 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Art. 38 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 39 | 23.09.2009 | 01.09.2009 | révisé totalement | BO/Abl. 40/2009 |
 | Art. 39 al. 1 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 40 al. 1 | 23.09.2009 | 01.09.2009 | modifié | BO/Abl. 40/2009 |
@@ -1598,7 +1816,10 @@ RCV BO/Abl. 15/2004
 | Art. 41 al. 1, Tableau, "Amigne, Arvine, Completer, Marsanne blanche, Roussanne, Savagnin blanc, Pinot gris, Sylvaner" | 27.04.2016 | 01.01.2017 | renommé | BO/Abl. 19/2016 |
 | Art. 41 al. 1, Tableau, "Ensemble des cépages rouges" | 18.06.2014 | 01.07.2014 | renommé | BO/Abl. 26/2014 |
 | Art. 41 al. 2 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Art. 41 al. 2 | 13.07.2022 | 01.07.2022 | abrogé | RO/AGS 2022-061 |
 | Art. 41 al. 4 | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
+| Art. 41 al. 4 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 42 | 13.07.2022 | 01.07.2022 | abrogé | RO/AGS 2022-061 |
 | Art. 42 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 42 al. 2 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 43 al. 1 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
@@ -1607,25 +1828,34 @@ RCV BO/Abl. 15/2004
 | Art. 43 al. 2 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 43 al. 3 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 43 al. 3 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 43 al. 3 | 13.07.2022 | 01.07.2022 | abrogé | RO/AGS 2022-061 |
 | Art. 44 | 27.04.2016 | 01.01.2017 | révisé totalement | BO/Abl. 19/2016 |
 | Art. 44 al. 1 | 20.06.2007 | 01.07.2007 | modifié | BO/Abl. 26/2007 |
 | Art. 44 al. 2 | 23.09.2009 | 01.09.2009 | modifié | BO/Abl. 40/2009 |
 | Art. 44 al. 2 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Art. 44 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 45 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 45 al. 3 | 23.09.2009 | 01.09.2009 | modifié | BO/Abl. 40/2009 |
 | Art. 45 al. 3 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Art. 45 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 46 al. 1 | 23.09.2009 | 01.09.2009 | modifié | BO/Abl. 40/2009 |
 | Art. 46 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 46 al. 2 | 23.09.2009 | 01.09.2009 | modifié | BO/Abl. 40/2009 |
 | Art. 46 al. 3 | 23.09.2009 | 01.09.2009 | modifié | BO/Abl. 40/2009 |
 | Art. 46 al. 4 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Art. 46 al. 4 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 47 al. 2 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 47 al. 2 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 48a | 20.06.2007 | 01.07.2007 | introduit | BO/Abl. 26/2007 |
 | Art. 48b | 18.06.2014 | 01.07.2014 | introduit | BO/Abl. 26/2014 |
 | Art. 48c | 18.06.2014 | 01.07.2014 | introduit | BO/Abl. 26/2014 |
+| Art. 48c al. 4 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 48d | 18.06.2014 | 01.07.2014 | introduit | BO/Abl. 26/2014 |
+| Art. 48d al. 4 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 48e | 18.06.2014 | 01.07.2014 | introduit | BO/Abl. 26/2014 |
 | Art. 48e al. 3 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 48e al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Titre 8 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 49 al. 1 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 49 al. 2 | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
 | Art. 50 al. 1 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
@@ -1636,52 +1866,91 @@ RCV BO/Abl. 15/2004
 | Art. 53 al. 1 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 53 al. 2 | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
 | Art. 54a | 20.06.2007 | 01.07.2007 | introduit | BO/Abl. 26/2007 |
+| Art. 54a al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 54b | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
 | Art. 55 al. 1 | 18.08.2021 | 01.09.2021 | modifié | RO/AGS 2021-108 |
+| Art. 55 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 55 al. 2 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 56 | 18.06.2014 | 01.07.2014 | révisé totalement | BO/Abl. 26/2014 |
 | Art. 57 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 57 al. 2 | 18.06.2014 | 01.07.2014 | introduit | BO/Abl. 26/2014 |
 | Art. 57a | 18.06.2014 | 01.07.2014 | introduit | BO/Abl. 26/2014 |
 | Art. 57a al. 1 | 18.08.2021 | 01.09.2021 | modifié | RO/AGS 2021-108 |
+| Art. 57a al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 57a al. 2 | 18.08.2021 | 01.09.2021 | modifié | RO/AGS 2021-108 |
+| Art. 57a al. 2 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 57a al. 4 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 58 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 58 al. 2 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Titre 8.3 | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
+| Art. 58a | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
+| Art. 58b | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
+| Art. 58c | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
+| Art. 58d | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
+| Art. 58e | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
+| Art. 58f | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
+| Art. 58g | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
+| Art. 58h | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
 | Art. 59 al. 1 | 23.09.2009 | 01.09.2009 | modifié | BO/Abl. 40/2009 |
 | Art. 59 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 59 al. 1 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 59 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 60 | 18.06.2014 | 01.07.2014 | titre modifié | BO/Abl. 26/2014 |
 | Art. 60 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 60 al. 1 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 60 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 60 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 61 | 23.09.2009 | 01.09.2009 | révisé totalement | BO/Abl. 40/2009 |
+| Art. 61 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 61 al. 2 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 61 al. 3 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Art. 61 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 62 | 23.09.2009 | 01.09.2009 | révisé totalement | BO/Abl. 40/2009 |
 | Art. 62 al. 1, b) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 63 al. 4 | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
 | Art. 64 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 64 al. 1 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 65 al. 2 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 67 al. 1 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 67 al. 2 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 68 | 27.04.2016 | 01.01.2017 | révisé totalement | BO/Abl. 19/2016 |
+| Art. 68 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 68 al. 1<sup>bis</sup> | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
+| Art. 68 al. 2 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 69 | 27.04.2016 | 01.01.2017 | révisé totalement | BO/Abl. 19/2016 |
+| Art. 69 | 13.07.2022 | 01.07.2022 | abrogé | RO/AGS 2022-061 |
 | Art. 69a | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
+| Art. 69a | 13.07.2022 | 01.07.2022 | abrogé | RO/AGS 2022-061 |
 | Art. 69b | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
+| Art. 69b | 13.07.2022 | 01.07.2022 | abrogé | RO/AGS 2022-061 |
 | Art. 69c | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
+| Art. 69c | 13.07.2022 | 01.07.2022 | abrogé | RO/AGS 2022-061 |
 | Art. 70 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Art. 70 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 70 al. 1<sup>bis</sup> | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
 | Art. 70 al. 2 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 70 al. 4 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 70 al. 7 | 18.06.2014 | 01.07.2014 | introduit | BO/Abl. 26/2014 |
+| Art. 70 al. 7 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 71 al. 1, h) | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
 | Art. 72 al. 1 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 72 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 73 al. 2 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 73 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 73 al. 4 | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
 | Art. 76 al. 4 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 76 al. 4 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 76 al. 4 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 77 al. 2 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 77 al. 2 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 77 al. 2<sup>bis</sup> | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
+| Art. 77 al. 2<sup>bis</sup> | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 77 al. 4 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 77 al. 4 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 78 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 78 al. 1 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 78 al. 2<sup>bis</sup> | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
+| Art. 78 al. 2<sup>bis</sup> | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 79 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 79 al. 1, b) | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 79 al. 1, b) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
@@ -1690,8 +1959,13 @@ RCV BO/Abl. 15/2004
 | Art. 79 al. 3 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 79 al. 3 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 79 al. 4 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Titre 10.4 | 13.07.2022 | 01.07.2022 | abrogé | RO/AGS 2022-061 |
+| Art. 80 | 13.07.2022 | 01.07.2022 | titre modifié | RO/AGS 2022-061 |
 | Art. 80 al. 1 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 80 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 80 al. 2 | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
+| Art. 80 al. 2 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 80 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 81 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 81 al. 1 | 27.04.2016 | 01.01.2017 | abrogé | BO/Abl. 19/2016 |
 | Art. 81 al. 2 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
@@ -1699,11 +1973,19 @@ RCV BO/Abl. 15/2004
 | Art. 81 al. 3 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 81 al. 4 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 81 al. 4 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 82 | 13.07.2022 | 01.07.2022 | abrogé | RO/AGS 2022-061 |
 | Art. 83 | 18.06.2014 | 01.07.2014 | révisé totalement | BO/Abl. 26/2014 |
+| Art. 83 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 83 al. 2 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 83 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 83 al. 4 | 13.07.2022 | 01.07.2022 | abrogé | RO/AGS 2022-061 |
 | Titre 10.6 | 27.04.2016 | 01.01.2017 | abrogé | BO/Abl. 19/2016 |
 | Art. 84 | 27.04.2016 | 01.01.2017 | abrogé | BO/Abl. 19/2016 |
+| Art. 85 al. 2 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 85 al. 2, a) | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 85 al. 2, b) | 20.06.2007 | 01.07.2007 | modifié | BO/Abl. 26/2007 |
 | Art. 87 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Art. 88 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 88 al. 1, a) | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 88 al. 1, a) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 88 al. 1, b) | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
@@ -1719,25 +2001,41 @@ RCV BO/Abl. 15/2004
 | Art. 91 al. 1, c) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 91 al. 2 | 27.04.2016 | 01.01.2017 | abrogé | BO/Abl. 19/2016 |
 | Art. 91 al. 3 | 27.04.2016 | 01.01.2017 | abrogé | BO/Abl. 19/2016 |
+| Art. 92 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 92 al. 1, d) | 27.04.2016 | 01.01.2017 | abrogé | BO/Abl. 19/2016 |
+| Art. 93 al. 2 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 93 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 93 al. 5 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 93 al. 7 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Art. 94 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 94 al. 2 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Art. 94 al. 2 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 94 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 94 al. 5 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 95 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Art. 96 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 96 al. 2 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 96 al. 4 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 96 al. 6 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 97 al. 2, b) | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 98 al. 2 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 99 | 13.07.2022 | 01.07.2022 | abrogé | RO/AGS 2022-061 |
 | Art. 99 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Art. 99a | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
 | Art. 100 | 27.04.2016 | 01.01.2017 | abrogé | BO/Abl. 19/2016 |
 | Art. 100 al. 2 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 101 | 18.06.2014 | 01.07.2014 | révisé totalement | BO/Abl. 26/2014 |
 | Art. 101 | 27.04.2016 | 01.01.2017 | abrogé | BO/Abl. 19/2016 |
+| Art. 102 | 13.07.2022 | 01.07.2022 | titre modifié | RO/AGS 2022-061 |
 | Art. 102 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 102 al. 1 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 102 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 102 al. 2 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 102 al. 2 | 27.04.2016 | 01.01.2017 | abrogé | BO/Abl. 19/2016 |
 | Art. 102 al. 3 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 102 al. 3 | 27.04.2016 | 01.01.2017 | abrogé | BO/Abl. 19/2016 |
 | Art. 102 al. 4 | 27.04.2016 | 01.01.2017 | abrogé | BO/Abl. 19/2016 |
+| Art. 102 al. 5 | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
 | Art. 103 | 27.04.2016 | 01.01.2017 | abrogé | BO/Abl. 19/2016 |
 | Art. 103 al. 2 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 103 al. 4 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
@@ -1752,6 +2050,8 @@ RCV BO/Abl. 15/2004
 | Art. 110 | 27.04.2016 | 01.01.2017 | révisé totalement | BO/Abl. 19/2016 |
 | Art. 111 | 20.06.2007 | 01.07.2007 | abrogé | BO/Abl. 26/2007 |
 | Art. 112 | 20.06.2007 | 01.07.2007 | abrogé | BO/Abl. 26/2007 |
+| Art. 113 al. 2 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 113 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 113a | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
 | Art. 113b | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
 | Art. 114 al. 3 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
