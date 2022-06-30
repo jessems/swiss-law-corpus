@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "770.11"
 title: "Energiereglement"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/28702/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/220496/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6079"
 format: "pdf"
 ---
 
 770.11
 Règlement sur l'énergie (REn)
-du 05.11.2019 (version entrée en vigueur le 01.01.2020)
+du 05.11.2019 (version entrée en vigueur le 01.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 30 septembre 2016 sur l'énergie (LEne);
@@ -43,7 +43,6 @@ aux communes;
 f)
 aux installations du bâtiment et mesures appliquées pouvant bénéficier
 d'une subvention dans le cadre de la promotion de l'utilisation des énergies renouvelables et de l'utilisation rationnelle de l'énergie;
-
 1
 
 770.11
@@ -96,7 +95,6 @@ simple toilettage ou des réparations mineures.
 Energie – R
 
 f)
-
 g)
 
 Modification: une installation du bâtiment est dite «touchée par la modification» si sont entrepris des travaux ou des réglages allant au-delà
@@ -1303,6 +1301,70 @@ L'aide financière est fixée selon les principes suivants:
 a) nouvelle construction/extension du réseau de chauffage: 40 francs par
 MWh/an;
 b) nouvelle construction/extension de l'installation de production de chaleur: 130 francs par MWh/an.
+Art. 54a Borne de recharge pour véhicules électriques
+1
+Pour que la mesure soit subventionnable, les conditions suivantes doivent
+être respectées:
+a) la borne de recharge doit équiper de manière permanente une place de
+parc privée pour un bâtiment d'habitation individuel ou collectif, propriété par étages inclue;
+b) la puissance installée par borne doit être au moins de 11 kW;
+c) le raccordement technique de l'installation doit être validée par le gestionnaire du réseau électrique;
+d) la borne de recharge est alimentée uniquement par de l'électricité provenant d'une source renouvelable, produite sur site ou acquise auprès du
+distributeur d'électricité;
+
+26
+
+770.11
+
+Energie – R
+
+e)
+
+l'installation doit être vérifiée et approuvée par un rapport de sécurité au
+sens de l'ordonnance fédérale du 7 novembre 2001 sur les installations
+électriques à basse tension (ordonnance sur les installations à basse tension, OIBT);
+f)
+une seule borne de recharge par unité de logement peut bénéficier de la
+subvention.
+2
+L'aide financière est fixée selon les principes suivants:
+a) 500 francs pour une borne de recharge destinée à une nouvelle place de
+parc;
+b) 1000 francs pour une borne de recharge destinée à une place de parc
+existante.
+3
+La mesure est applicable au plus tard jusqu'au 31 décembre 2023, ou à épuisement des disponibilités financières qui lui sont dédiées.
+Art. 54b
+
+Certificat énergétique cantonal des bâtiments Plus (CECB®
+Plus)
+1
+Pour que la mesure soit subventionnable, les conditions suivantes doivent
+être respectées:
+a) le bâtiment doit avoir été au bénéfice d'une autorisation de construire
+avant l'année 2000;
+b) l'auteur du CECB® Plus doit faire partie de la liste des experts certifiés
+par l'organisme CECB®;
+c) le CECB® Plus doit être réalisé dans les règles de l'art, signé par l'expert certifié et publié sur la base CECB®;
+d) le rapport doit comprendre, en plus de l'état initial, au minimum deux
+variantes dont l'une présente une rénovation complète du bâtiment;
+e) l'offre de l'expert certifié doit comprendre au minimum une heure de
+conseils à la restitution du rapport au propriétaire;
+f)
+dans le cas de numéros d'identification du bâtiment multiples (identificateur fédéral de bâtiment EGID) ou dans le cas de bâtiments identiques, la subvention peut être limitée à une seule demande.
+2
+L'aide financière est fixée selon les principes suivants:
+a) 1000 francs pour un habitat individuel;
+b) 1500 francs pour toute autre catégorie.
+3
+La mesure est applicable au plus tard jusqu'au 31 décembre 2024, ou à épuisement des disponibilités financières qui lui sont dédiées.
+
+27
+
+770.11
+
+Energie – R
+
 Art. 55
 Projets particuliers
 1
@@ -1319,13 +1381,7 @@ adressées en deux exemplaires pour toute requête.
 3
 La promesse de l'octroi d'une aide financière fait l'objet d'une décision du
 Service tenant compte des disponibilités budgétaires de l'Etat.
-
-26
-
-770.11
-
-Energie – R
-
+4
 La promesse a une validité de deux ans à compter de la date de la décision;
 passé ce délai, sans nouvelle de la part de la personne bénéficiaire et en l'absence de preuve que les travaux sont au moins en passe d'être achevés, la dé cision devient caduque.
 5
@@ -1338,14 +1394,19 @@ dans les limites des disponibilités budgétaires de l'Etat.
 A la demande du Service, et pendant les cinq années qui suivent la date de
 mise en service, les bénéficiaires d'une aide financière peuvent être tenus de
 présenter les bilans d'exploitation des installations.
-4
-
 Art. 57
 Analyse de l'efficacité des mesures d'encouragement
 1
 Le Service transmet tous les deux ans un rapport au Conseil d'Etat sur l'efficacité des mesures d'encouragement en cours.
 2
 Sur la base du rapport établi par le Service, le Conseil d'Etat évalue la nécessité d'adapter les mesures d'encouragement en tenant compte des disponibilités financières et des objectifs de politique énergétique à atteindre.
+
+28
+
+770.11
+
+Energie – R
+
 13
 
 Dispositions d'application
@@ -1364,13 +1425,6 @@ le montant est compris entre 80 et 500 francs.
 2
 Le Service fixe l'émolument en fonction de l'importance et des difficultés du
 dossier ainsi que du temps nécessaire à son examen.
-
-27
-
-770.11
-
-Energie – R
-
 A1
 
 ANNEXE 1 – Formule de calcul des besoins d'énergie annuels
@@ -1407,6 +1461,16 @@ I
 Habitat collectif
 
 35 kWh/m²
+29
+
+770.11
+
+Energie – R
+Catégorie
+
+Nature de l'ouvrage
+
+Valeur limite EHWLK
 
 II
 
@@ -1476,12 +1540,6 @@ Pas d'exigence
 
 * Les valeurs limites ne prennent pas en compte les besoins pour l'eau
 chaude sanitaire.
-28
-
-770.11
-
-Energie – R
-
 ** L'utilisation des rejets de chaleur de l'air rejeté, de l'eau des bains et des
 douches doit être optimisée.
 A3
@@ -1496,6 +1554,8 @@ Pour les catégories d'ouvrages I (habitat collectif) et II (habitat individuel)
 l'exigence requise à l'article 12 (bâtiments à construire) est considérée comme
 respectée si le projet répond à l'une des combinaisons de solutions standard
 mentionnées ci-après:
+1.
+
 Enveloppe du bâtiment – Exigences
 
 A
@@ -1505,8 +1565,6 @@ B
 C
 
 D
-
-1.
 
 Valeur U des éléments de construction
 opaques contre l'extérieur: 0,17 W/
@@ -1521,6 +1579,23 @@ flux)
 ⊠
 
 ⊠
+
+30
+
+E
+
+F
+
+G
+
+770.11
+
+Energie – R
+Enveloppe du bâtiment – Exigences
+
+A
+
+B
 
 2.
 
@@ -1563,39 +1638,7 @@ la SRE
 
 (⊠) (⊠) (⊠) (⊠) (⊠) ⊠
 
-29
-
-⊠
-
-E
-
-F
-
-⊠
-
-G
-
-770.11
-
-Energie – R
-
 6.
-
-Enveloppe du bâtiment – Exigences
-
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-G
 
 Valeur U des éléments de construction
 opaques contre l'extérieur: 0,15 W/
@@ -1607,6 +1650,18 @@ la SRE
 
 (⊠) (⊠) (⊠) (⊠) (⊠) (⊠) ⊠
 
+⊠
+
+C
+
+D
+
+E
+
+G
+
+⊠
+
 Solutions standard:
 A = Pompe à chaleur électrique, sonde géothermique ou eau
 B = Chauffage au bois automatique
@@ -1616,6 +1671,14 @@ E = Chaudière à bûches
 F = Pompe à chaleur à gaz
 G = Producteur de chaleur à combustibles fossiles
 —
+31
+
+F
+
+770.11
+
+Energie – R
+
 ⊠ Une combinaison de solutions standard est possible (ex: «1A»)
 (⊠) Une combinaison de solutions standard est possible mais est déjà couverte par d'autres (ex: «2A»).
 Art. A3-2
@@ -1627,13 +1690,6 @@ doit être d'au moins 80 %.
 c) Chaleur à distance: raccordement à un réseau de chaleur provenant
 d'une UIOM, d'une STEP ou d'énergies renouvelables, à condition que
 la part d'énergie fossile soit inférieure ou égale à 30 %.
-
-30
-
-770.11
-
-Energie – R
-
 A4
 
 ANNEXE 4 – Solutions standard lors du renouvellement
@@ -1654,6 +1710,13 @@ surface de référence énergétique;
 e) mise en place d'une ventilation d'air contrôlée avec récupérateur de chaleur ayant un rendement minimal de 70 %;
 f)
 mise en place d'un chauffe-eau pompe à chaleur.
+
+32
+
+770.11
+
+Energie – R
+
 Art. A4-2
 1
 Une des solutions standard suivantes est réalisée lors du renouvellement du
@@ -1670,20 +1733,11 @@ avec des énergies renouvelables (pellets, plaquettes de bois, chaleur du
 sol, de l'air ou de l'eau) produit au moins 50 % des besoins de chaleur;
 e) mise en place d'une pompe à chaleur pour le chauffage et l'eau chaude
 sanitaire;
-31
-
-770.11
-
-Energie – R
-
 f)
-g)
-
 mise en place d'un chauffage automatique au bois pour le chauffage et
 l'eau chaude sanitaire;
-recours à des combustibles renouvelables, sous forme de gaz ou de liquides, par le biais de certificats; cette solution de remplacement est autorisée, dans la mesure où les conditions précisées à l'article A4-3 sont
+g) recours à des combustibles renouvelables, sous forme de gaz ou de liquides, par le biais de certificats; cette solution de remplacement est autorisée, dans la mesure où les conditions précisées à l'article A4-3 sont
 remplies.
-
 Art. A4-3
 1
 Si le recours à des combustibles renouvelables sous forme de gaz ou de liquides est souhaité, les conditions suivantes doivent être remplies:
@@ -1694,7 +1748,16 @@ b) les combustibles ne sont pas issus de cultures alimentaires ou énergétiques
 c) les certificats sont réalisés par des organismes reconnus;
 d) le bilan est établi par un organisme central reconnu nationalement, dont
 les données peuvent être consultées publiquement;
-e) les certificats, correspondant à une durée de vie de vingt ans de la chaudière, sont remis en une seule fois dans le cadre de la demande de permis de construire liée au renouvellement du producteur de chaleur;
+
+33
+
+770.11
+
+Energie – R
+
+e)
+
+les certificats, correspondant à une durée de vie de vingt ans de la chaudière, sont remis en une seule fois dans le cadre de la demande de permis de construire liée au renouvellement du producteur de chaleur;
 f)
 le calcul des certificats à obtenir en kWh correspond à la surface de référence énergétique (m²) × 100 kWh (par m² et par an) × 20 ans × 0,4*.
 * Les 100 kWh correspondent au besoin d'énergie annuel estimé pour le
@@ -1710,12 +1773,6 @@ Art. A5-1
 L'isolation thermique des chauffe-eau ainsi que celle des accumulateurs
 d'eau chaude sanitaire et de chaleur pour lesquelles aucune exigence légale
 n'est fixée par le droit fédéral doivent respecter les épaisseurs indiquées ciaprès:
-
-32
-
-770.11
-
-Energie – R
 Capacité en litres
 
 Epaisseur de l'isolation thermique
@@ -1754,6 +1811,12 @@ Les installations de distribution de chaleur à construire et celles qui sont
 remplacées à l'occasion de transformations, y compris la robinetterie et les
 pompes, doivent être entièrement isolées contre les pertes thermiques,
 conformément aux exigences fixées ci-après:
+
+34
+
+770.11
+
+Energie – R
 Diamètre
 de conduite
 
@@ -1855,19 +1918,6 @@ Conduites souples et tubes jumelés
 
 0,18 W/(m·K)
 
-33
-
-770.11
-
-Energie – R
-DN
-
-Pouces
-
-Conduites rigides
-
-Conduites souples et tubes jumelés
-
 32
 
 1¼''
@@ -1948,7 +1998,7 @@ Conduites souples et tubes jumelés
 
 0,40 W/(m·K)
 
-34
+35
 
 770.11
 
@@ -1959,38 +2009,58 @@ Adoption
 Elément touché
 
 05.11.2019
+14.06.2022
+14.06.2022
 
 Acte
+Art. 54a
+Art. 54b
 
 Type de
 modification
 acte de base
+introduit
+introduit
 
 Entrée en
 vigueur
 01.01.2020
+01.07.2022
+01.07.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2020
+01.07.2022
+01.07.2022
 
 Source (ROF depuis 2002)
 
 2019_095
+2022_071
+2022_071
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 54a
+Art. 54b
 
 Type de
 modification
 acte de base
+introduit
+introduit
 
 Adoption
 05.11.2019
+14.06.2022
+14.06.2022
 
-35
+36
 
 2019_095
+2022_071
+2022_071
