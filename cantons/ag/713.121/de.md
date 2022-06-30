@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.121"
 title: "Bauverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/215513/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219299/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1539"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 713.121
 
 Bauverordnung (BauV)
-Vom 25. Mai 2011 (Stand 1. Januar 2022)
+Vom 25. Mai 2011 (Stand 1. Juli 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 15 des Bundesgesetzes über Zweitwohnungen (Zweitwohnungsgesetz, ZWG) vom 20. März 2015 1), § 91 Abs. 2bis der Kantonsverfassung, die §§ 17
@@ -33,8 +33,6 @@ b)
 Massnahmen der Siedlungsentwicklung,
 c)
 Massnahmen zur Gestaltung des Verkehrsablaufs (Parkleitsystem) und der Parkierung (Bereitstellung, Begrenzung und Bewirtschaftung von Parkfeldern),
-d)
-Massnahmen zur Aufwertung von Strassenräumen,
 
 1)
 2)
@@ -52,8 +50,10 @@ SAR 271.200
 1
 
 713.121
+d)
 e)
 
+Massnahmen zur Aufwertung von Strassenräumen,
 Massnahmen der Landschaftsentwicklung (Naherholung, Agglomerationspärke, Umsetzung der Landschaftsentwicklungsprogramme),
 f)
 Energieplanung und Massnahmen zur Nutzung leitungsgebundener Energien,
@@ -539,7 +539,7 @@ Nutzungsziffer zulassen, wird kein zusätzlicher Nutzungsbonus gewährt.
 
 1)
 
-Die Reglemente sind veröffentlicht unter: www.minergie.ch > Zertifizieren > MINERGIE®
+Die Reglemente sind veröffentlicht unter: www.minergie.ch > Zertifizieren > MINERGIE ®
 bzw. MINERGIE-P® > Arbeitsdokumente: Grundlagen. Sie sind einsehbar beim Departement Bau, Verkehr und Umwelt.
 
 13
@@ -966,6 +966,8 @@ c) * für Einrichtungen der Langzeitpflege, die gemäss Pflegegesetz (PflG) vom
 26. Juni 2007 bewilligungspflichtig sind, ein Nachweis vom Departement Gesundheit und Soziales über die Einhaltung der §§ 8 Abs. 7 beziehungsweise 24
 Abs. 2 lit. d der Pflegeverordnung (PflV) vom 21. November 2012 1), falls eine
 entsprechende Vorprüfung des Projekts durchgeführt wurde.
+1bis Die Baugesuchspläne sind vermasst mit Angabe des Massstabs und vorzugsweise
+mit Darstellung des Massstabsbalkens einzureichen. *
 2 Die Gemeinden bieten entsprechende Formulare an. Die Abteilung für Baubewilligungen des Departements Bau, Verkehr und Umwelt gibt den Gemeinden Formulare
 für die kantonalen und eidgenössischen Bewilligungen und Zustimmungen ab.
 3 Wo es die Beurteilung eines Gesuchs erfordert, können der Gemeinderat und die
@@ -985,8 +987,6 @@ Vorhaben eine vereinfachte Eingabe gestatten.
 Projektänderungen (§§ 60, 61 BauG)
 1 Geringfügige Abweichungen von den bewilligten Plänen können vom Gemeinderat,
 gegebenenfalls mit Zustimmung der Abteilung für Baubewilligungen, formlos bewilligt werden. Die Abweichungen sind in den Plänen zu vermerken.
-2 Für grössere Änderungen gilt das vereinfachte oder das ordentliche Verfahren.
-
 1)
 
 SAR 301.215
@@ -994,6 +994,8 @@ SAR 301.215
 23
 
 713.121
+2 Für grössere Änderungen gilt das vereinfachte oder das ordentliche Verfahren.
+
 § 53
 Bauprofile (§ 60 BauG)
 1 Die Bauprofile publikationspflichtiger Bauvorhaben müssen Höhen, Umrisse, Dachneigung, Erdgeschosskote und Terrainveränderungen erkennen lassen. In ausserordentlichen Fällen kann der Gemeinderat für die Profilierung abweichende Anordnungen erlassen oder Erleichterungen gestatten.
@@ -1024,8 +1026,7 @@ innert welcher Frist diese erhoben werden können.
 4 Der Gemeinderat kann Bauvorhaben, die von vornherein nicht bewilligt werden
 können, ohne vorgängige Profilierung und Publikation abweisen. Verlangt die Bauherrschaft innert 30 Tagen seit Zustellung des Entscheids das ordentliche Verfahren,
 lässt der Gemeinderat das Gesuch nachträglich profilieren sowie publizieren und entscheidet neu.
-5
-Ist für das Baugesuch eine kantonale Zustimmung nötig, stellt es die Gemeinde zusammen mit einer vorläufigen Stellungnahme über die Einhaltung der Bauvorschriften dem Kanton zu.
+5 Ist für das Baugesuch eine kantonale Zustimmung nötig, stellt es die Gemeinde zusammen mit einer vorläufigen Stellungnahme über die Einhaltung der Bauvorschriften dem Kanton zu.
 
 24
 
@@ -1052,10 +1053,6 @@ Rechtskraft das definitive Baugesuch eingereicht wird.
 Rechtskraft mit den Bauarbeiten begonnen wird.
 3 Der Bau beginnt mit den Aushubarbeiten. Ist kein Aushub notwendig, stellt jede für
 sich allein baubewilligungspflichtige Massnahme den Baubeginn dar.
-
-25
-
-713.121
 § 58
 Baukontrolle (§§ 64, 159 BauG)
 1 Dem Gemeinderat ist rechtzeitig Mitteilung zu machen über
@@ -1065,6 +1062,10 @@ Erdgeschosskote markiert sein muss,
 b)
 das bevorstehende Eindecken von Leitungsgräben (Wasser- und Energieversorgung, Kanalisation), das bevorstehende Versetzen von Tanks und bei Zivilschutzräumen das Verlegen der Armierung vor dem Zuschalen der Wände und
 vor dem Einbringen des Betons für die Decke,
+
+25
+
+713.121
 c)
 die Fertigstellung der Feuerungsanlagen und die Beendigung des Rohbaus,
 d) * die Beendigung der Bauten und Anlagen vor ihrer Benutzung. Die Bauherrschaft und die für das Projekt verantwortliche Person bestätigen schriftlich, dass
@@ -1088,15 +1089,13 @@ Einwendungsverfahren (§ 4 BauG)
 § 61
 Rechtsmittel
 1 Gegen Entscheide des Gemeinderats in Anwendung der Baugesetzgebung kann innert 30 Tagen seit Zustellung beim Departement Bau, Verkehr und Umwelt Beschwerde geführt werden, soweit keine andere Behörde als zuständig erklärt wird.
+2 Beruht der Entscheid des Gemeinderats auf einem Teilentscheid eines Departements
+und richtet sich ein Beschwerdeantrag gegen diesen Teilentscheid, ist der Regierungsrat zuständig.
+3 Der Beschwerdeentscheid ist beim Verwaltungsgericht anfechtbar. Wer sich am Beschwerdeverfahren nicht mit eigenen Anträgen beteiligt hat, kann den Beschwerdeentscheid nicht anfechten.
 
 26
 
 713.121
-2 Beruht der Entscheid des Gemeinderats auf einem Teilentscheid eines Departements
-
-und richtet sich ein Beschwerdeantrag gegen diesen Teilentscheid, ist der Regierungsrat zuständig.
-3 Der Beschwerdeentscheid ist beim Verwaltungsgericht anfechtbar. Wer sich am Beschwerdeverfahren nicht mit eigenen Anträgen beteiligt hat, kann den Beschwerdeentscheid nicht anfechten.
-
 13. Schluss- und Übergangsbestimmungen
 § 62
 Inkrafttreten
@@ -1116,7 +1115,8 @@ Baubegriffe der IVHB übernommen hat. Bis dies erfolgt ist, gilt § 16 Abs. 1 AB
 gemäss Anhang 3. *
 § 64
 Altrechtliche Nutzungspläne
-1 Die Gemeinden passen ihre allgemeinen Nutzungspläne bis spätestens zehn Jahre
+1
+Die Gemeinden passen ihre allgemeinen Nutzungspläne bis spätestens zehn Jahre
 nach Inkraftsetzung dieser Verordnung an die neuen Baubegriffe und Messweisen der
 IVHB an. Solange eine Anpassung nicht erfolgt ist, gelten anstelle der Bestimmungen
 im Titel 3 (Baubegriffe und Messweisen) die Bestimmungen der Allgemeinen Verordnung zum Baugesetz (ABauV) vom 23. Februar 1994, wie sie im Anhang 3 aufgeführt sind.
@@ -1518,6 +1518,7 @@ Beschluss
 25.08.2021
 25.08.2021
 10.11.2021
+18.05.2022
 
 30
 
@@ -1558,6 +1559,7 @@ Inkrafttreten
 01.11.2021
 01.11.2021
 01.01.2022
+01.07.2022
 
 Element
 § 36a
@@ -1596,6 +1598,7 @@ Element
 § 63 Abs. 1, lit. a)
 § 64 Abs. 1bis
 § 48
+§ 51 Abs. 1bis
 
 Änderung
 eingefügt
@@ -1634,6 +1637,7 @@ eingefügt
 geändert
 eingefügt
 aufgehoben
+eingefügt
 
 AGS Fundstelle
 2021/12-25
@@ -1672,6 +1676,7 @@ AGS Fundstelle
 2021/12-25
 2021/12-25
 2021/18-21
+2022/12-08
 
 713.121
 Änderungstabelle - Nach Paragraph
@@ -2039,6 +2044,7 @@ Element
 § 51 Abs. 1, lit. a)
 § 51 Abs. 1, lit. c)
 § 51 Abs. 1, lit. c)
+§ 51 Abs. 1bis
 § 58 Abs. 1, lit. d)
 § 59a
 § 63 Abs. 1, lit. a)
@@ -2079,6 +2085,7 @@ Beschluss
 25.08.2021
 21.11.2012
 08.11.2017
+18.05.2022
 25.08.2021
 25.08.2021
 25.08.2021
@@ -2117,6 +2124,7 @@ Inkrafttreten
 01.11.2021
 01.01.2013
 01.01.2018
+01.07.2022
 01.11.2021
 01.11.2021
 01.11.2021
@@ -2155,6 +2163,7 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -2193,6 +2202,7 @@ AGS Fundstelle
 2021/12-25
 2012/7-36
 2017/9-24
+2022/12-08
 2021/12-25
 2021/12-25
 2021/12-25
