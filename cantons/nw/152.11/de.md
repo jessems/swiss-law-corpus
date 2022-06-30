@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/152.11/versions/1376/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/152.11/versions/1377/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32138"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Gesetz über die Organisation des Regierungsrates und 
 
 (Regierungsratsverordnung, RRV)
 
-vom 07.07.1998 (Stand 01.01.2022)
+vom 07.07.1998 (Stand 01.07.2022)
 
 Der Regierungsrat von Nidwalden,
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### § 3 \* 2. Baudirektion
 
-<sup>1</sup> Die Baudirektion erfüllt die Aufgaben auf dem Gebiet der Mobilität, des Gefahrenmanagements, des Hochbaus und der Liegenschaftsverwaltung, der Raumplanung einschliesslich Natur- und Landschaftsschutz sowie der amtlichen Vermessung.
+<sup>1</sup> Die Baudirektion erfüllt die Aufgaben auf dem Gebiet der Mobilität, des Hochbaus und der Liegenschaftsverwaltung, der Raumplanung einschliesslich Natur- und Landschaftsschutz sowie der amtlichen Vermessung. \*
 
 ###### § 4 3. Justiz- und Sicherheitsdirektion
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### § 6 5. Landwirtschafts- und Umweltdirektion
 
-<sup>1</sup> Die Landwirtschafts- und Umweltdirektion erfüllt die Aufgaben auf dem Gebiete der Landwirtschaft, des Umweltschutzes, der Energie und der Wassernutzung sowie der allgemeinen Waldwirtschaft und der forstlichen Infrastrukturbauten.
+<sup>1</sup> Die Landwirtschafts- und Umweltdirektion erfüllt die Aufgaben auf dem Gebiete der Landwirtschaft, des Umweltschutzes, der Energie und der Wassernutzung, der Naturgefahren sowie der allgemeinen Waldwirtschaft und der forstlichen Infrastrukturbauten. \*
 
 ###### § 7 6. Gesundheits- und Sozialdirektion
 
@@ -518,13 +518,7 @@ beschliesst:
   -  Sicherheitsbeauftragter Verkehr
   -  Luftfahrt
   -  Nationalstrassen
-- c. Amt für Gefahrenmanagement
-  -  Wasserbau Engelberger-Aa
-  -  Gewässerunterhalt der Engelberger-Aa und des Vierwaldstättersees
-  -  Aufsicht über den Wasserbau und Gewässerunterhalt der Gemeinden und Privater
-  -  Regulierung Vierwaldstättersee
-  -  Naturgefahren (Wasser, Erdbeben)
-  -  Überwachung von Stauanlagen
+- c. \* [^6]
 - d. Hochbauamt
   -  Hochbauten des Kantons
   -  Raumbewirtschaftung
@@ -595,7 +589,7 @@ beschliesst:
   -  Sprengstoffe
   -  Waffen
   -  Strafregister
-- f. Amt für Militär und Bevölkerungsschutz
+- f. \* Amt für Militär und Zivilschutz
   -  Militärverwaltung
   -  Wehr- und Dienstpflicht (Kreiskommando, Wehrpflichtersatz)
   -  Militärbetriebe (Waffenplatz, Zeughaus)
@@ -705,11 +699,18 @@ beschliesst:
   -  Umweltgefährdende Stoffe
   -  Nichtionisierende Strahlung (NIS) einschliesslich Lichtimmissionen
   -  Trinkwasserversorgung in Notlagen
-  -  Gewässernutzung (ohne Wasserbau, Gewässerunterhalt, Sicherheit von Stauanlagen sowie Wasserkraft)
+  -  Gewässernutzung (ohne Wasserkraft)
   -  Bergregal, Nutzung des Untergrundes
   -  Kantonsgeologie
   -  Klima
   -  Störfallvorsorge
+- e. \* Amt für Naturgefahren
+  -  Wasserbau Engelberger-Aa
+  -  Gewässerunterhalt der Engelberger-Aa und des Vierwaldstättersees
+  -  Aufsicht über den Wasserbau und den Gewässerunterhalt der Gemeinden und Privater
+  -  Regulierung Vierwaldstättersee
+  -  Naturgefahren (Wasser, Erdbeben)
+  -  Überwachung von Stauanlagen
 
 <sup>2</sup> Der Landwirtschafts- und Umweltdirektion sind zugewiesen:
 
@@ -848,6 +849,18 @@ A 1998, 1335, 1371
 | 25.08.2020 | 01.01.2021 | § A1-2 Abs. 1, a., 1a. | geändert | A 2020, 1808 |
 | 08.09.2020 | 01.01.2021 | § A1-5 Abs. 1, d., 5. | geändert | A 2020, 1837 |
 | 14.12.2021 | 01.01.2022 | § A1-4 Abs. 1, c., 16 | eingefügt | A 2021, 2297 |
+| 21.06.2022 | 01.07.2022 | § 3 Abs. 1 | geändert | 2022-023 |
+| 21.06.2022 | 01.07.2022 | § 6 Abs. 1 | geändert | 2022-023 |
+| 21.06.2022 | 01.07.2022 | § A1-3 Abs. 1, c. | geändert | 2022-023 |
+| 21.06.2022 | 01.07.2022 | § A1-3 Abs. 1, c., 1. | aufgehoben | 2022-023 |
+| 21.06.2022 | 01.07.2022 | § A1-3 Abs. 1, c., 2. | aufgehoben | 2022-023 |
+| 21.06.2022 | 01.07.2022 | § A1-3 Abs. 1, c., 3. | aufgehoben | 2022-023 |
+| 21.06.2022 | 01.07.2022 | § A1-3 Abs. 1, c., 4. | aufgehoben | 2022-023 |
+| 21.06.2022 | 01.07.2022 | § A1-3 Abs. 1, c., 5. | aufgehoben | 2022-023 |
+| 21.06.2022 | 01.07.2022 | § A1-3 Abs. 1, c., 6. | aufgehoben | 2022-023 |
+| 21.06.2022 | 01.07.2022 | § A1-4 Abs. 1, f. | geändert | 2022-023 |
+| 21.06.2022 | 01.07.2022 | § A1-6 Abs. 1, d., 13. | geändert | 2022-023 |
+| 21.06.2022 | 01.07.2022 | § A1-6 Abs. 1, e. | eingefügt | 2022-023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -856,6 +869,8 @@ A 1998, 1335, 1371
 | Erlass | 07.07.1998 | 01.07.1998 | Erstfassung | A 1998, 1335, 1371 |
 | Erlasstitel | 30.08.2016 | 01.10.2016 | geändert | A 2016, 1473 |
 | § 3 | 15.12.2015 | 01.04.2016 | totalrevidiert | A 2016, 7 |
+| § 3 Abs. 1 | 21.06.2022 | 01.07.2022 | geändert | 2022-023 |
+| § 6 Abs. 1 | 21.06.2022 | 01.07.2022 | geändert | 2022-023 |
 | § 8 | 01.07.2014 | 01.07.2014 | totalrevidiert | A 2014, 1283 |
 | § 13 | 02.06.2020 | 01.07.2020 | totalrevidiert | A 2020, 1279 |
 | § 26 Abs. 2 | 10.12.2019 | 01.01.2020 | geändert | A 2019, 2233 |
@@ -872,11 +887,21 @@ A 1998, 1335, 1371
 | § A1-2 | 02.06.2020 | 01.07.2020 | totalrevidiert | A 2020, 1279 |
 | § A1-2 Abs. 1, a., 1a. | 25.08.2020 | 01.01.2021 | geändert | A 2020, 1808 |
 | § A1-3 | 02.06.2020 | 01.07.2020 | totalrevidiert | A 2020, 1279 |
+| § A1-3 Abs. 1, c. | 21.06.2022 | 01.07.2022 | geändert | 2022-023 |
+| § A1-3 Abs. 1, c., 1. | 21.06.2022 | 01.07.2022 | aufgehoben | 2022-023 |
+| § A1-3 Abs. 1, c., 2. | 21.06.2022 | 01.07.2022 | aufgehoben | 2022-023 |
+| § A1-3 Abs. 1, c., 3. | 21.06.2022 | 01.07.2022 | aufgehoben | 2022-023 |
+| § A1-3 Abs. 1, c., 4. | 21.06.2022 | 01.07.2022 | aufgehoben | 2022-023 |
+| § A1-3 Abs. 1, c., 5. | 21.06.2022 | 01.07.2022 | aufgehoben | 2022-023 |
+| § A1-3 Abs. 1, c., 6. | 21.06.2022 | 01.07.2022 | aufgehoben | 2022-023 |
 | § A1-4 | 02.06.2020 | 01.07.2020 | totalrevidiert | A 2020, 1279 |
 | § A1-4 Abs. 1, c., 16 | 14.12.2021 | 01.01.2022 | eingefügt | A 2021, 2297 |
+| § A1-4 Abs. 1, f. | 21.06.2022 | 01.07.2022 | geändert | 2022-023 |
 | § A1-5 | 02.06.2020 | 01.07.2020 | totalrevidiert | A 2020, 1279 |
 | § A1-5 Abs. 1, d., 5. | 08.09.2020 | 01.01.2021 | geändert | A 2020, 1837 |
 | § A1-6 | 02.06.2020 | 01.07.2020 | totalrevidiert | A 2020, 1279 |
+| § A1-6 Abs. 1, d., 13. | 21.06.2022 | 01.07.2022 | geändert | 2022-023 |
+| § A1-6 Abs. 1, e. | 21.06.2022 | 01.07.2022 | eingefügt | 2022-023 |
 | § A1-7 | 02.06.2020 | 01.07.2020 | totalrevidiert | A 2020, 1279 |
 | § A1-8 | 02.06.2020 | 01.07.2020 | totalrevidiert | A 2020, 1279 |
 
@@ -885,3 +910,4 @@ A 1998, 1335, 1371
 [^3]: NG 265.1
 [^4]: NG 151.11
 [^5]: NG 323.1
+[^6]: Berichtigung vom 22.09.2022 gemäss § 13 Publikationsverordnung
