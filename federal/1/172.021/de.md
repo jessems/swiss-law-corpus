@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/737_757_755"
 title: "Bundesgesetz vom 20. Dezember 1968 über das Verwaltungsverfahren (Verwaltungsverfahrensgesetz, VwVG)"
 short: "VwVG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20210101-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20220701/de/xml/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20220701-de-xml-15.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Bundesgesetz<br>über das Verwaltungsverfahren
 
-(Verwaltungsverfahrensgesetz, VwVG)**<sup>[^1]</sup>**
+(Verwaltungsverfahrensgesetz, VwVG)<sup>[^1]</sup>
 
-vom 20. Dezember 1968 (Stand am 1. Januar 2021)
+vom 20. Dezember 1968 (Stand am 1. Juli 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -70,10 +70,10 @@ Dieses Gesetz findet keine Anwendung auf:
 - a. das Verfahren von Behörden im Sinne von Artikel 1 Absatz 2 Buchstabe *e*, soweit gegen ihre Verfügungen die Beschwerde unmittelbar an eine Bundesbehörde unzulässig ist;
 - b. das erstinstanzliche Verfahren der erstmaligen Begründung des Dienstverhältnisses von Bundespersonal, der Beförderung von Bundespersonal, der dienstlichen Anordnungen an das Bundespersonal[^16] und das Verfahren der Ermächtigung zur Strafverfolgung gegen Bundespersonal;
 - c. das erstinstanzliche Verwaltungsstrafverfahren und das gerichtspolizeiliche Ermittlungsverfahren;
-- d.[^17] das Verfahren der Militärstrafrechtspflege einschliesslich der Militärdisziplinarrechtspflege, das Verfahren in militärischen Kommandosachen nach Artikel 37 sowie Verfahren nach den Artikeln 38 und 39 des Militärgesetzes vom 3. Februar 1995[^18],[^19] ...[^20];
+- d.[^17] das Verfahren der Militärstrafrechtspflege einschliesslich der Militärdisziplinarrechtspflege, das Verfahren in militärischen Kommandosachen nach Artikel 37 sowie Verfahren nach den Artikeln 38 und 39 des Militärgesetzes vom 3. Februar 1995[^18],[^19] …[^20];
 - d<sup>bis</sup>.[^21] das Verfahren in Sozialversicherungssachen, soweit das Bundesgesetz vom 6. Oktober 2000[^22] über den Allgemeinen Teil des Sozialversicherungsrechts anwendbar ist;
 - e.[^23] das Verfahren der Zollveranlagung;
-- e<sup>bis</sup>.[^24] ...
+- e<sup>bis</sup>.[^24] …
 - f. das erstinstanzliche Verfahren in anderen Verwaltungssachen, wenn deren Natur die Erledigung auf der Stelle durch sofort vollstreckbare Verfügung erfordert.
 
 ### III. Ergänzende Bestimmungen
@@ -251,7 +251,7 @@ Jedermann ist zur Ablegung des Zeugnisses verpflichtet.
 
 <sup>2</sup> Der Träger eines Berufs- oder Geschäftsgeheimnisses im Sinne von Artikel 42 Absatz 2 BZP kann das Zeugnis verweigern, soweit ihn nicht ein anderes Bundesgesetz zum Zeugnis verpflichtet.
 
-<sup>3</sup> ...[^47]
+<sup>3</sup> …[^47]
 
 #### 4. Andere <br>Verpflichtungen von Zeugen
 
@@ -348,7 +348,7 @@ Absatz 1 gilt nicht in Verfahren betreffend:
 - a. die aufschiebende Wirkung und andere vorsorgliche Massnahmen;
 - b. die öffentlichen Beschaffungen.[^62]
 
-### IV. Säumnis-<br>folgen
+### IV. Säumnisfolgen
 
 ###### Art. 23
 
@@ -554,7 +554,7 @@ Die Behörde kann ihre Verfügungen durch Veröffentlichung in einem amtlichen B
 - c.[^76] in einer Sache mit zahlreichen Parteien;
 - d.[^77] in einer Sache, in der sich die Parteien ohne unverhältnismässigen Aufwand nicht vollzählig bestimmen lassen.
 
-### III. ...
+### III. …
 
 ###### Art. 37[^78]
 
@@ -665,7 +665,7 @@ Beschwerdeinstanzen sind:
 
 <sup>2</sup> Hat eine nicht endgültig entscheidende Beschwerdeinstanz im Einzelfalle eine Weisung erteilt, dass oder wie eine Vorinstanz verfügen soll, so ist die Verfügung unmittelbar an die nächsthöhere Beschwerdeinstanz weiterzuziehen; in der Rechtsmittelbelehrung ist darauf aufmerksam zu machen.[^90]
 
-<sup>3</sup> ...[^91]
+<sup>3</sup> …[^91]
 
 <sup>4</sup> Weisungen, die eine Beschwerdeinstanz erteilt, wenn sie in der Sache entscheidet und diese an die Vorinstanz zurückweist, gelten nicht als Weisungen im Sinne von Absatz 2.
 
@@ -705,7 +705,7 @@ Der Beschwerdeführer kann mit der Beschwerde rügen:
 
 ## G. Beschwerdeschrift
 
-### I. ...
+### I. …
 
 ###### Art. 51[^95]
 
@@ -877,7 +877,7 @@ Ausserdem zieht sie ihn auf Begehren einer Partei in Revision, wenn:
 - a. die Partei neue erhebliche Tatsachen oder Beweismittel vorbringt;
 - b. die Partei nachweist, dass die Beschwerdeinstanz aktenkundige erhebliche Tatsachen oder bestimmte Begehren übersehen hat;
 - c. die Partei nachweist, dass die Beschwerdeinstanz die Bestimmungen der Artikel 10, 59 oder 76 über den Ausstand, der Artikel 26–28 über die Akteneinsicht oder der Artikel 29–33 über das rechtliche Gehör verletzt hat; oder
-- d. der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil festgestellt hat, dass die Europäische Menschenrechtskonvention vom 4. November 1950[^119] oder die Protokolle dazu[^120] verletzt worden sind, sofern eine Entschädigung nicht geeignet ist, die Folgen der Verletzung auszugleichen, und die Revision notwendig ist, um die Verletzung zu beseitigen.
+- d.[^119] der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil festgestellt hat, dass die Konvention vom 4. November 1950[^120] zum Schutze der Menschenrechte und Grundfreiheiten (EMRK) oder die Protokolle dazu verletzt worden sind, oder den Fall durch eine gütliche Einigung (Art. 39 EMRK) abgeschlossen hat, sofern eine Entschädigung nicht geeignet ist, die Folgen der Verletzung auszugleichen, und die Revision notwendig ist, um die Verletzung zu beseitigen.
 
 <sup>3</sup> Gründe im Sinne von Absatz 2 Buchstaben a–c gelten nicht als Revisionsgründe, wenn die Partei sie im Rahmen des Verfahrens, das dem Beschwerdeentscheid voranging, oder auf dem Wege einer Beschwerde, die ihr gegen den Beschwerdeentscheid zustand, geltend machen konnte.
 
@@ -913,7 +913,7 @@ Ausserdem zieht sie ihn auf Begehren einer Partei in Revision, wenn:
 
 ## M. Besondere Beschwerdearten
 
-### I. ...
+### I. …
 
 ###### Art. 70[^124]
 
@@ -1131,7 +1131,7 @@ Der Bundesrat kann während zehn Jahren nach dem Inkrafttreten der Änderung vom
 [^87]: SR 173.32
 [^88]: Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^89]: Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^90]: Fassung gemäss Art. 67 des Verwaltungsorganisationsgesetzes vom 19. Sept. 1978, in Kraft seit 1. Juni 1979 (AS 1979 114; BBl 1975 I 1453).
+[^90]: Fassung gemäss Art. 67 des Verwaltungsorganisationsgesetzes vom 19. Sept. 1978, in Kraft seit 1. Juni 1979 (AS 1979 114 679; BBl 1975 I 1453).
 [^91]: Aufgehoben durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^92]: Eingefügt durch Anhang Ziff. 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997 (AS 1997 2022; BBl 1996 V 1). Aufgehoben durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^93]: Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
@@ -1160,8 +1160,8 @@ Der Bundesrat kann während zehn Jahren nach dem Inkrafttreten der Änderung vom
 [^116]: SR 173.71
 [^117]: Fassung des Satzes gemäss Anhang Ziff. II 3 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^118]: Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^119]: SR 0.101
-[^120]: SR 0.101.06, 0.101.07, 0.101.09, 0.101.093, 0.101.094
+[^119]: Fassung gemäss Anhang Ziff. 1 des BG vom 1. Okt. 2021, in Kraft seit 1. Juli 2022 (AS 2022 289; BBl 2021 300, 889).
+[^120]: SR 0.101
 [^121]: Fassung gemäss Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^122]: SR 0.101
 [^123]: Eingefügt durch Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
@@ -1180,7 +1180,7 @@ Der Bundesrat kann während zehn Jahren nach dem Inkrafttreten der Änderung vom
 [^136]: Fassung gemäss Anhang Ziff. 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 (AS 1992 288, 1993 877 Art. 2 Abs. 1; BBl 1991 II 465).
 [^137]: Fassung gemäss Ziff. I 1 des BG vom 8. Okt. 1999 über prozessuale Anpassungen an die neue BV, in Kraft seit 1. März 2000 (AS 2000 416; BBl 1999 7922).
 [^138]: [BS 1 261. AS 1979 114 Art. 72 Bst. a]
-[^139]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
+[^139]: [BS 3 531; AS 1948 485 Art. 86; 1955 871 Art. 118; 1959 902; 1969 767; 1977 237 Ziff. II 3, 862 Art. 52 Ziff. 2, 1323 Ziff. III; 1978 688 Art. 88 Ziff. 3, 1450; 1979 42; 1980 31 Ziff. IV, 1718 Art. 52 Ziff. 2, 1819 Art. 12 Abs. 1; 1982 1676 Anhang Ziff. 13; 1983 1886 Art. 36 Ziff. 1; 1986 926 Art. 59 Ziff. 1; 1987 226 Ziff. II 1, 1665 Ziff. II; 1988 1776 Anhang Ziff. II 1; 1989 504 Art. 33 Bst. a; 1990 938 Ziff. III Abs. 5; 1992 288; 1993 274 Art. 75 Ziff. 1, 1945 Anhang Ziff. 1; 1995 1227 Anhang Ziff. 3, 4093 Anhang Ziff. 4; 1996 508 Art. 36, 750 Art. 17, 1445 Anhang Ziff. 2, 1498 Anhang Ziff. 2; 1997 1155 Anhang Ziff. 6, 2465 Anhang Ziff. 5; 1998 2847 Anhang Ziff. 3, 3033 Anhang Ziff. 2; 1999 1118 Anhang Ziff. 1, 3071 Ziff. I 2; 2000 273 Anhang Ziff. 6, 416 Ziff. I 2, 505 Ziff. I 1, 2355 Anhang Ziff. 1, 2719; 2001 114 Ziff. I 4, 894 Art. 40 Ziff. 3, 1029 Art. 11 Abs. 2; 2002 863 Art. 35, 1904 Art. 36 Ziff. 1, 2767 Ziff. II, 3988 Anhang Ziff. 1; 2003 2133 Anhang Ziff. 7, 3543 Anhang Ziff. II 4 Bst. a, 4557 Anhang Ziff. II 1; 2004 1985 Anhang Ziff. II 1, 4719 Anhang Ziff. II 1; 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
 [^140]: BRB vom 10. Sept. 1969
 [^141]: AS 1994 1634 Ziff. I 8.2; BBl 1993 IV 293
 [^142]: AS 2006 2197 Anhang Ziff. 10; BBl 2001 4202

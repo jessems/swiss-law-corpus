@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/737_757_755"
 title: "Federal Act of 20 December 1968 on Administrative Procedure (Administrative Procedure Act, APA)"
 short: "APA"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20210101/en/xml/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20210101-en-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20220701/en/xml/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20220701-en-xml-15.xml"
 format: "akn"
 ---
 
@@ -16,13 +16,13 @@ English is not an official language of the Swiss Confederation. This translation
 
 Federal Act <br>on Administrative Procedure
 
-(Administrative Procedure Act, APA)**<sup>[^1]</sup>**
+(Administrative Procedure Act, APA)<sup>[^1]</sup>
 
-of 20 December 1968 (Status as of 1 January 2021)
+of 20 December 1968 (Status as of 1 July 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
-on the basis of Article 103 of the Federal Constitution[^2],[^3]<br>and having considered the Dispatch of the Federal Council dated <br>24 September 1965[^4],
+on the basis of Article 103 of the Federal Constitution[^2],[^3] <br>and having considered the Dispatch of the Federal Council dated <br>24 September 1965[^4],
 
 decrees:
 
@@ -95,7 +95,7 @@ Provisions of federal law that regulate a procedure in more detail apply provide
 Rulings are decisions of the authorities in individual cases that are based on the public law of the Confederation and have as their subject matter the following:
 
 - a. the establishment, amendment or withdrawal of rights or obligations;
-- a. a finding of the existence, non-existence or extent of rights or obligations;
+- a finding of the existence, non-existence or extent of rights or obligations;
 - c. the rejection of applications for the establishment, amendment, withdrawal or finding of rights or obligations, or the dismissal of such applications without entering into the substance of the case.
 
 <sup>2</sup> Rulings are also enforcement measures (Art. 41 para. 1 let. *a* and *b*), interim orders (Art. 45), decisions on objections (Art. 30 para. 2 let. *b,* 46 let. *b,* and 74 let. *b*), appeal decisions (Art. 61 and 70), decisions in a review (Art. 68) and on explanatory statements (Art. 69).[^25]
@@ -879,7 +879,7 @@ It shall also review its decision on the application of a party if:
 - a. the party introduces relevant new facts or evidence;
 - b. the party demonstrates that the appellate authority overlooked relevant facts that were on record or specific applications;
 - c. the party demonstrates that the appellate authority violated the provisions of Articles 10, 59 or 76 on recusal, Articles 26–28 on the inspection of files or the Articles 29–33 on the right to be heard; or
-- d. the European Court of Human Rights has held in a final judgment that there has been a violation of the European Convention on Human Rights of 4 November 1950[^119] or of the Protocols[^120] thereto, provided an award of damages is not sufficient to remedy the consequences of the violation and the review is necessary in ruling to redress the violation.
+- d.[^119] the European Court of Human Rights has held in a final judgment that there has been a violation of the Convention of 4 November 1950[^120] for the Protection of Human Rights and Fundamental Freedoms (ECHR) or of the protocols thereto, or if the case has been concluded by means of a friendly settlement (Art. 39 ECHR), provided an award of damages is not sufficient to remedy the consequences of the violation and the review is necessary in ruling to redress the violation.
 
 <sup>3</sup> The grounds referred to in paragraph 2 letters a–c are not regarded as grounds for a review if the party had the opportunity to invoke them in the course of proceedings prior to the appeal decision, or by means of an appeal that he was entitled to bring against the appeal decision.
 
@@ -1050,7 +1050,7 @@ The Federal Council may for ten years following the commencement of the Amendmen
 [^4]: BBl 1965 II 1348
 [^5]: Amended by No II of the FA of 28 June 1972 on the Amendment of the Federal Constitution relating to the Terms of Employment of Federal Personnel, in force since 1 Jan. 1973 (AS 1972 2435; BBl 1971 II 1914).
 [^6]: Amended by Annex No 4 of the FA of 8 Oct. 1999, in force since 1 Jan. 2000 (AS 2000 273; BBl 1999 4809 5979).
-[^7]: [BS 1 489; AS 1958 1413 Art. 27 let. c, 1997 2465 Annex No 4, 2000 411 No II 1853, 2001 894 Art. 39 para. 1 2197 Art. 2 3292 Art. 2. AS 2008 3437 No I 1]. See now the Federal Personnel Act of 24 March 2000 (SR 172.220.1).
+[^7]: [BS 1 489; AS 1958 1413 Art. 27 let. c; 1997 2465 Annex No 4; 2000 411 No II, 1853; 2001 894 Art. 39 para. 1, 2197 Art. 2, 3292 Art. 2. AS 2008 3437 No I 1]. See now the Federal Personnel Act of 24 March 2000 (SR 172.220.1).
 [^8]: Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^9]: SR 831.10
 [^10]: Wording of sentence according to Annex No 2 of the FA of 6 Oct. 2000 on the General Provisions of Social Insurance Law, in force since 1 Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
@@ -1133,7 +1133,7 @@ The Federal Council may for ten years following the commencement of the Amendmen
 [^87]: SR 173.32
 [^88]: Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^89]: Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^90]: Amended by Art. 67 of the Administration Organisation Act of 19 Sept. 1978, in force since 1 June 1979 (AS 1979 114; BBl 1975 I 1453).
+[^90]: Amended by Art. 67 of the Administration Organisation Act of 19 Sept. 1978, in force since 1 June 1979 (AS 1979 114 679; BBl 1975 I 1453).
 [^91]: Repealed by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^92]: Inserted by Annex No 1 of the Government and Administration Organisation Act of 21 March 1997 (AS 1997 2022; BBl 1996 V 1). Repealed by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^93]: Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
@@ -1162,8 +1162,8 @@ The Federal Council may for ten years following the commencement of the Amendmen
 [^116]: SR 173.71
 [^117]: Second sentence amended by Annex No II 3 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^118]: Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^119]: SR 0.101
-[^120]: SR 0.101.06, 0.101.07, 0.101.09,0.101.93, 0.101.094
+[^119]: Amended by Annex No 1 of the FA of 1 Oct. 2021, in force since 1 July 2022 (AS 2022 289; BBl 2021 300, 889).
+[^120]: SR 0.101
 [^121]: Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^122]: SR 0.101
 [^123]: Inserted by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
@@ -1176,13 +1176,13 @@ The Federal Council may for ten years following the commencement of the Amendmen
 [^130]: Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^131]: Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^132]: Amended by Annex No 3 of the FA of 4 Oct. 1991, in force since 15 Feb. 1992 (AS 1992 288 337 Art. 2 para. 1 let. b; BBl 1991 II 465).
-[^133]: [AS 1979 114, 1983 170 931 Art. 59 No 2, 1985 699, 1987 226 No II 2 808, 1989 2116, 1990 3 Art. 1 1530 No II 1 1587 Art. 1, 1991 362 No I, 1992 2 Art. 1 288 Annex No 2 510 581 Annex No 2, 1993 1770, 1995 978 4093 Annex No 2 4362 Art. 15050 Annex No 1, 1996 546 Annex No 1 1486 1498 Annex No 1. AS 1997 2022 Art. 63]. See now the Government and Administration Organisation Act of 21 March 1997 (SR 172.010).
+[^133]: [AS 1979 114; 1983 170, 931 Art. 59 No 2; 1985 699; 1987 226 No II 2, 808; 1989 2116; 1990 3 Art. 1, 1530 No II 1, 1587 Art. 1; 1991 362 No I; 1992 2 Art. 1 288 Annex No 2, 510, 581 Annex No 2; 1993 1770; 1995 978, 4093 Annex No 2, 4362 Art. 1,5050 Annex No 1; 1996 546 Annex No 1, 1486, 1498 Annex No 1. AS 1997 2022 Art. 63]. See now the Government and Administration Organisation Act of 21 March 1997 (SR 172.010).
 [^134]: Amended by Annex No 10 of the Federal Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^135]: Amended by Annex No 3 of the FA of 4 Oct. 1991, in force since 1 Jan. 1994 (AS 1992 288, 1993 877 Art. 2 para. 1; BBl 1991 II 465).
 [^136]: Amended by Annex No 3 of the FA of 4 Oct. 1991, in force since 1 Jan. 1994 (AS 1992 288, 1993 877 Art. 2 para. 1; BBl 1991 II 465).
 [^137]: Amended by No I 1 of the FA of 8. Oct. 1999 on Procedural Amendments to the new Federal Constitution, in force since 1. March 2000 (AS 2000 416; BBl 1999 7922).
 [^138]: [BS 1 261. AS 1979 114 Art. 72 let. a]
-[^139]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 767, 1977 237 No II 3 862 Art. 52 No 2 1323 No III, 1978 688 Art. 88 No 3 1450, 1979 42, 1980 31 No IV 1718 Art. 52 No 2 1819 Art. 12 para. 1, 1982 1676 Annex No 13, 1983 1886 Art. 36 No 1, 1986 926 Art. 59 No 1, 1987 226 No II 1 1665 No II, 1988 1776 Annex No II 1, 1989 504 Art. 33 let. a, 1990 938 No III para. 5, 1992 288, 1993 274 Art. 75 No 1 1945 Annex No 1, 1995 1227 Annex No 3 4093 Annex No 4, 1996 508 Art. 36 750 Art. 17 1445 Annex No 2 1498 Annex No 2, 1997 1155 Annex No 6 2465 Annex No 5, 1998 2847 Annex No 3 3033 Annex No 2, 1999 1118 Annex No 1 3071 No I 2, 2000 273 Annex No 6 416 No I 2 505 No I 1 2355 Annex No 1 2719, 2001 114 No I 4 894 Art. 40 No 3 1029 Art. 11 para. 2, 2002 863 Art. 35 1904 Art. 36 No 1 2767 No II 3988 Annex No 1, 2003 2133 Annex No 7 3543 Annex No II 4 let. a 4557 Annex No II 1, 2004 1985 Annex No II 1 4719 Annex No II 1, 2005 5685 Annex No 7. AS 2006 1205 Art. 131 para. 1]
+[^139]: [BS 3 531; AS 1948 485 Art. 86; 1955 871 Art. 118; 1959 902; 1969 767; 1977 237 No II 3 862 Art. 52 No 2, 1323 No III; 1978 688 Art. 88 No 3, 1450; 1979 42; 1980 31 No IV 1718 Art. 52 No 2, 1819 Art. 12 para. 1; 1982 1676 Annex No 13; 1983 1886 Art. 36 No 1; 1986 926 Art. 59 No 1; 1987 226 No II 1, 1665 No II; 1988 1776 Annex No II 1; 1989 504 Art. 33 let. a; 1990 938 No III para. 5; 1992 288; 1993 274 Art. 75 No 1, 1945 Annex No 1; 1995 1227 Annex No 3, 4093 Annex No 4; 1996 508 Art. 36, 750 Art. 17, 1445 Annex No 2, 1498 Annex No 2; 1997 1155 Annex No 6, 2465 Annex No 5; 1998 2847 Annex No 3, 3033 Annex No 2; 1999 1118 Annex No 1, 3071 No I 2, 2000 273 Annex No 6, 416 No I 2, 505 No I 1, 2355 Annex No 1, 2719; 2001 114 No I 4, 894 Art. 40 No 3, 1029 Art. 11 para. 2; 2002 863 Art. 35, 1904 Art. 36 No 1, 2767 No II, 3988 Annex No 1; 2003 2133 Annex No 7, 3543 Annex No II 4 let. a, 4557 Annex No II 1; 2004 1985 Annex No II 1, 4719 Annex No II 1; 2005 5685 Annex No 7. AS 2006 1205 Art. 131 para. 1]
 [^140]: FCD of 10 Sept. 1969.
 [^141]: AS 1994 1634 No I 8.2; BBl 1993 IV 293
 [^142]: AS 2006 2197 Annex No 10; BBl 2001 4202.
