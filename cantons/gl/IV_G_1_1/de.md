@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV G/1/1"
 title: "Gesetz über den Natur- und Heimatschutz"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/1/1/versions/1714/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/1/1/versions/2324/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7476"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ IV G/1/1
 
 Gesetz über den Natur- und Heimatschutz
 
-Vom 02.05.1971 (Stand 01.09.2014)
+Vom 02.05.1971 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 2. Mai 1971)
 
 # 1. Allgemeines
 
-###### Art. 1 Grundsatz
+###### Art. 1 Zweck \*
 
-<sup>1</sup> Im Sinne des Umweltschutzes sind die Landschaft des Kantons Glarus, die Ortsbilder, geschichtlichen Stätten, Natur- und Kulturdenkmäler und Erholungsgebiete sowie die freilebenden Tiere und wildwachsenden Pflanzen zu schützen. Zur Erhaltung des ökologischen Gleichgewichtes ist dem gemeinsamen Lebensraum von Mensch, Tier und Pflanze Sorge zu tragen.
+<sup>1</sup> Dieses Gesetz hat zum Zweck, die Landschaft des Kantons Glarus, die Ortsbilder, geschichtlichen Stätten, Natur- und Kulturdenkmäler und Erholungsgebiete sowie die einheimischen Lebewesen und ihre Lebensräume zu schützen. Die Biodiversität ist zu schützen, zu erhalten und zu fördern. Zur Erhaltung des ökologischen Gleichgewichtes ist dem gemeinsamen Lebensraum von Mensch, Tier und Pflanze Sorge zu tragen. \*
 
 ###### Art. 2 \* …
 
@@ -60,6 +60,10 @@ Vom 02.05.1971 (Stand 01.09.2014)
 <sup>2</sup> Eingriffe gemäss Artikel 18 des Bundesgesetzes über den Natur- und Heimatschutz sowie die Verlegung und das Zudecken von Gewässern bedürfen einer Bewilligung der zuständigen kantonalen Verwaltungsbehörde. Die Bewilligung wird erteilt, wenn überwiegende, standortgebundene Interessen dies erfordern und angemessener Ersatz geleistet wird. \*
 
 <sup>3</sup> Der Landrat erlässt die erforderlichen Bestimmungen.[^2] Er kann diese Kompetenz ganz oder teilweise an den Regierungsrat delegieren.
+
+###### Art. 8a \* Biodiversitätsstrategie
+
+<sup>1</sup> Der Regierungsrat beschliesst nach Anhörung der Gemeinden und der Interessenverbände eine Strategie zum Schutz, zur Erhaltung und zur Förderung der Biodiversität mit den notwendigen Massnahmen.
 
 ###### Art. 9 Inventare und Verzeichnisse
 
@@ -233,15 +237,21 @@ N 35 2504
 | 04.05.2014 | 01.09.2014 | Art. 25a | aufgehoben | SBE 2014 38 |
 | 04.05.2014 | 01.09.2014 | Art. 2 | aufgehoben | SBE 2014 39 |
 | 04.05.2014 | 01.09.2014 | Art. 16 Abs. 1, a. | geändert | SBE 2014 39 |
+| 01.05.2022 | 01.07.2022 | Art. 1 | Sachüberschrift geänd. | SBE 2022 32 |
+| 01.05.2022 | 01.07.2022 | Art. 1 Abs. 1 | geändert | SBE 2022 32 |
+| 01.05.2022 | 01.07.2022 | Art. 8a | eingefügt | SBE 2022 32 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.1971 | 01.01.1972 | Erstfassung | N 35 2504 |
+| Art. 1 | 01.05.2022 | 01.07.2022 | Sachüberschrift geänd. | SBE 2022 32 |
+| Art. 1 Abs. 1 | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 32 |
 | Art. 2 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 39 |
 | Art. 3 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 42 |
 | Art. 8 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 42 |
+| Art. 8a | 01.05.2022 | 01.07.2022 | eingefügt | SBE 2022 32 |
 | Art. 9 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 42 |
 | Art. 13 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 323 |
 | Art. 13 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/5 340 |
