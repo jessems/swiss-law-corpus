@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Legge federale del 18 giugno 2004 sulle raccolte del diritto federale e sul Foglio federale (Legge sulle pubblicazioni ufficiali, LPubb)"
 short: "LPubb"
 lang: "it"
-version: "2018-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20181126/it/xml/fedlex-data-admin-ch-eli-cc-2004-745-20181126-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2004-745-20220701-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle raccolte del diritto federale e sul Foglio federale
 
 (Legge sulle pubblicazioni ufficiali, LPubb)**[^1]**
 
-del 18 giugno 2004 (Stato 26 novembre 2018)
+del 18 giugno 2004 (Stato 1° luglio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -38,7 +38,7 @@ La presente legge disciplina la pubblicazione da parte della Cancelleria federal
 
 <sup>1</sup> La pubblicazione secondo la presente legge avviene in modo centralizzato per il tramite di una piattaforma in linea pubblicamente accessibile (piattaforma di pubblicazione).
 
-<sup>2</sup> …[^9]
+<sup>2</sup> In linea di massima la pubblicazione avviene anche in una forma leggibile elettronicamente e che consente inoltre di richiamare tutte le versioni precedenti. Il Consiglio federale determina le eccezioni.
 
 # Sezione 2: Raccolta ufficiale delle leggi federali
 
@@ -62,25 +62,25 @@ Nella RU sono pubblicati:
 Nella misura in cui siano vincolanti per la Svizzera, nella RU sono pubblicati:
 
 - a. i trattati e le risoluzioni internazionali che sottostanno a referendum obbligatorio secondo l’articolo 140 capoverso 1 lettera b Cost. o a referendum facoltativo secondo l’articolo 141 capoverso 1 lettera d Cost.;
-- b. gli altri trattati e risoluzioni internazionali che contengono norme di diritto o che autorizzano ad emanarne.[^10]
+- b. gli altri trattati e risoluzioni internazionali che contengono norme di diritto o che autorizzano ad emanarne.[^9]
 
 <sup>2</sup> Il Consiglio federale può decidere di pubblicare nella RU anche trattati e risoluzioni che non contengono norme di diritto.
 
-<sup>3</sup> Il Consiglio federale stabilisce le condizioni secondo cui i trattati e le risoluzioni con durata di validità non superiore ai sei mesi nonché quelli di portata limitata non sono pubblicati nella RU.[^11]
+<sup>3</sup> Il Consiglio federale stabilisce le condizioni secondo cui i trattati e le risoluzioni con durata di validità non superiore ai sei mesi nonché quelli di portata limitata non sono pubblicati nella RU.[^10]
 
-###### Art. 4 Trattati tra Confederazione e Cantoni nonché trattati intercantonali[^12]
+###### Art. 4 Trattati tra Confederazione e Cantoni nonché trattati intercantonali[^11]
 
 Nella RU sono pubblicati:
 
 - a. i trattati tra Confederazione e Cantoni che contengono norme di diritto o autorizzano ad emanarne;
 - b. altri trattati tra Confederazione e Cantoni, se lo decide il Consiglio federale;
-- c.[^13] i trattati intercantonali che la Confederazione ha dichiarato di obbligatorietà generale (art. 48*a* Cost.).
+- c.[^12] i trattati intercantonali che la Confederazione ha dichiarato di obbligatorietà generale (art. 48*a* Cost.).
 
-###### Art. 5[^14] Pubblicazione mediante rimando
+###### Art. 5[^13] Pubblicazione mediante rimando
 
 <sup>1</sup>
 
-I testi di cui agli articoli 2–4 che, per il loro carattere speciale, non si prestino alla pubblicazione nella RU vi sono menzionati soltanto con il titolo e un rimando o l’indicazione dell’ente presso cui possono essere ottenuti, segnatamente se:
+I testi di cui agli articoli 2–4 che per il loro carattere speciale non si prestano alla pubblicazione nella RU, vi sono menzionati soltanto con il titolo e con un rimando alla piattaforma di pubblicazione, segnatamente se:
 
 - a. concernono solo una cerchia ristretta di persone;
 - b sono di natura tecnica e si rivolgono solo a specialisti;
@@ -91,13 +91,13 @@ I testi di cui agli articoli 2–4 che, per il loro carattere speciale, non si p
 
 <sup>3</sup> Sono applicabili gli articoli 6–10 e 14.
 
-###### Art. 6[^15] Eccezioni all’obbligo di pubblicazione
+###### Art. 6[^14] Eccezioni all’obbligo di pubblicazione
 
 <sup>1</sup> Non sono pubblicati nella RU gli atti normativi della Confederazione nonché i trattati e le risoluzioni internazionali che devono essere tenuti segreti per salvaguardare la sicurezza interna o esterna della Svizzera oppure in virtù di obblighi internazionali.
 
 <sup>2</sup> Se i testi di cui al capoverso 1 prevedono obblighi individuali, sono vincolate soltanto le persone alle quali sono rese note le disposizioni corrispondenti.
 
-###### Art. 7[^16] Pubblicazione ordinaria, urgente e straordinaria
+###### Art. 7[^15] Pubblicazione ordinaria, urgente e straordinaria
 
 <sup>1</sup> I testi di cui agli articoli 2–4 sono pubblicati nella RU almeno cinque giorni prima della loro entrata in vigore.
 
@@ -115,7 +115,7 @@ I testi di cui agli articoli 2–4 che, per il loro carattere speciale, non si p
 
 <sup>3</sup> Se un atto normativo è pubblicato in via straordinaria, la persona interessata può addurre la prova che non ne ha avuto conoscenza né poteva averne anche usando tutta la diligenza richiesta dalle circostanze.
 
-###### Art. 9[^17]
+###### Art. 9[^16]
 
 ###### Art. 10 Rettifiche formali
 
@@ -124,15 +124,15 @@ I testi di cui agli articoli 2–4 che, per il loro carattere speciale, non si p
 La Cancelleria federale rettifica nella RU gli errori che modificano il senso e le formulazioni che non corrispondono alla decisione dell’autorità competente:
 
 - a. in atti normativi della Confederazione, fatti salvi quelli dell’Assemblea federale: sotto la propria responsabilità;
-- b. in trattati e risoluzioni internazionali: d’intesa con le parti contraenti.[^18]
+- b. in trattati e risoluzioni internazionali: d’intesa con le parti contraenti.[^17]
 
-<sup>2</sup> Le rettifiche degli atti normativi dell’Assemblea federale sono rette dagli articoli 57 capoverso 1<sup>bis</sup> e 58 della legge del 13 dicembre 2002[^19] sul Parlamento.[^20]
+<sup>2</sup> Le rettifiche degli atti normativi dell’Assemblea federale sono rette dagli articoli 57 capoverso 1<sup>bis</sup> e 58 della legge del 13 dicembre 2002[^18] sul Parlamento.[^19]
 
-<sup>3</sup> D’intesa con la Commissione di redazione dell’Assemblea federale, la Cancelleria federale rettifica nella RU gli errori sorti in atti normativi dell’Assemblea federale al momento della pubblicazione.[^21]
+<sup>3</sup> D’intesa con la Commissione di redazione dell’Assemblea federale, la Cancelleria federale rettifica nella RU gli errori sorti in atti normativi dell’Assemblea federale al momento della pubblicazione.[^20]
 
 # Sezione 3: Raccolta sistematica del diritto federale
 
-###### Art. 11[^22] Contenuto
+###### Art. 11[^21] Contenuto
 
 La RS è un repertorio consolidato, ordinato per materie e costantemente aggiornato:
 
@@ -145,7 +145,7 @@ La RS è un repertorio consolidato, ordinato per materie e costantemente aggiorn
 
 <sup>2</sup> La Cancelleria federale adegua in modo informale nella RS le inesattezze concernenti indicazioni quali le designazioni di unità amministrative, i rimandi o le abbreviazioni.
 
-<sup>3</sup> Le rettifiche degli atti normativi dell’Assemblea federale sono rette dall’articolo 58 della legge del 13 dicembre 2002[^23] sul Parlamento.
+<sup>3</sup> Le rettifiche degli atti normativi dell’Assemblea federale sono rette dall’articolo 58 della legge del 13 dicembre 2002[^22] sul Parlamento.
 
 # Sezione 4: Foglio federale
 
@@ -156,12 +156,12 @@ La RS è un repertorio consolidato, ordinato per materie e costantemente aggiorn
 Nel Foglio federale sono pubblicati:
 
 - a. i messaggi e i disegni del Consiglio federale per atti normativi dell’Assemblea federale;
-- b.[^24] i rapporti e i progetti delle commissioni dell’Assemblea federale per atti normativi dell’Assemblea federale e i relativi pareri del Consiglio federale;
-- c.[^25] *…*
+- b.[^23] i rapporti e i progetti delle commissioni dell’Assemblea federale per atti normativi dell’Assemblea federale e i relativi pareri del Consiglio federale;
+- c.[^24] *…*
 - d. i decreti federali concernenti modifiche costituzionali e quelli che approvano i trattati internazionali secondo l’articolo 140 capoverso 1 lettera b Cost.;
 - e. le leggi federali e i decreti federali che sottostanno a referendum facoltativo;
 - f. i decreti federali semplici che non sono pubblicati nella RU in virtù dell’articolo 2 lettera h;
-- f<sup>bis</sup>.[^26] le istruzioni del Consiglio federale;
+- f<sup>bis</sup>.[^25] le istruzioni del Consiglio federale;
 - g. altri testi che vi devono essere inseriti secondo la legislazione federale.
 
 <sup>2</sup>
@@ -170,13 +170,13 @@ Nel Foglio federale possono inoltre essere pubblicati:
 
 - a. rapporti, pareri oppure convenzioni del Consiglio federale, delle commissioni dell’Assemblea federale o dei Tribunali della Confederazione la cui pubblicazione non sia prescritta dal capoverso 1;
 - b. decisioni e comunicazioni del Consiglio federale;
-- c. decisioni, istruzioni e comunicazioni dell’Amministrazione federale e di organizzazioni o persone di diritto pubblico o privato cui sono affidati compiti amministrativi, ma che non fanno parte dell’Amministrazione federale.[^27]
+- c. decisioni, istruzioni e comunicazioni dell’Amministrazione federale e di organizzazioni o persone di diritto pubblico o privato cui sono affidati compiti amministrativi, ma che non fanno parte dell’Amministrazione federale.[^26]
 
 <sup>3</sup> Ove sembri opportuno, la pubblicazione può limitarsi al titolo, corredato di un rimando o dell’indicazione dell’ente presso cui il testo può essere ottenuto (art. 5).
 
 <sup>4</sup> Alla rettifica dei testi si applica per analogia l’articolo 10.
 
-# Sezione 4a:[^28] Ulteriori testi pubblicati sulla piattaforma di pubblicazione
+# Sezione 4a:[^27] Ulteriori testi pubblicati sulla piattaforma di pubblicazione
 
 ###### Art. 13a
 
@@ -184,8 +184,8 @@ Nel Foglio federale possono inoltre essere pubblicati:
 
 Sulla piattaforma di pubblicazione sono inoltre pubblicati:
 
-- a.[^29] …
-- b.[^30] i documenti relativi alle procedure di consultazione ai sensi della legge del 18 marzo 2005[^31] sulla consultazione;
+- a. i testi integrali pubblicati mediante rimando di cui agli articoli 5 capoverso 1 e 13 capoverso 3;
+- b.[^28] i documenti relativi alle procedure di consultazione ai sensi della legge del 18 marzo 2005[^29] sulla consultazione;
 - c. le versioni previgenti dei testi del diritto federale;
 - d. le traduzioni di pubblicazioni ufficiali, in particolare in romancio e in inglese.
 
@@ -193,32 +193,32 @@ Sulla piattaforma di pubblicazione sono inoltre pubblicati:
 
 # Sezione 5: Disposizioni comuni
 
-###### Art. 14 Lingue dei testi pubblicati[^32]
+###### Art. 14 Lingue dei testi pubblicati[^30]
 
 <sup>1</sup> La pubblicazione è fatta contemporaneamente nelle lingue ufficiali tedesco, francese e italiano. Per gli atti normativi, ciascuna delle tre versioni è vincolante.
 
 <sup>2</sup>
 
-Il Consiglio federale può decidere di non far pubblicare in ognuna delle tre lingue ufficiali o di non far tradurre nelle lingue ufficiali i testi pubblicati solo con il titolo corredato di un rimando o dell’indicazione dell’ente presso cui possono essere ottenuti, sempre che:
+Il Consiglio federale può decidere che i testi pubblicati mediante rimando di cui all’articolo 13*a* capoverso 1 lettera a e altri testi di cui all’articolo 13*a* capoverso 2 non siano pubblicati in ognuna delle tre lingue ufficiali o non siano pubblicati in nessuna di esse, sempre che:[^31]
 
 - a. le disposizioni contenute in tali testi non vincolino direttamente gli interessati; oppure
 - b. gli interessati usino tali testi esclusivamente nella lingua originale.
 
 <sup>3</sup> La Cancelleria federale può stabilire di pubblicare solo nella lingua ufficiale della regione linguistica interessata le decisioni e le comunicazioni dell’Amministrazione federale e di organizzazioni o persone di diritto pubblico o privato secondo l’articolo 13 capoverso 2, per quanto tali decisioni e comunicazioni siano rilevanti esclusivamente sotto il profilo locale.
 
-<sup>4</sup> La traduzione dei documenti relativi alle procedure di consultazione è retta dalla legislazione in materia di procedura di consultazione[^33].[^34]
+<sup>4</sup> La traduzione dei documenti relativi alle procedure di consultazione è retta dalla legislazione in materia di procedura di consultazione[^32].[^33]
 
-<sup>5</sup> La pubblicazione di testi in romancio è retta dall’articolo 11 della legge del 5 ottobre 2007[^35] sulle lingue.[^36]
+<sup>5</sup> La pubblicazione di testi in romancio è retta dall’articolo 11 della legge del 5 ottobre 2007[^34] sulle lingue.[^35]
 
-<sup>6</sup> I testi pubblicati sulla piattaforma di pubblicazione di particolare importanza o di interesse internazionale possono essere pubblicati in altre lingue, in particolare in inglese.[^37]
+<sup>6</sup> I testi pubblicati sulla piattaforma di pubblicazione di particolare importanza o di interesse internazionale possono essere pubblicati in altre lingue, in particolare in inglese.[^36]
 
-###### Art. 14a[^38] Atti normativi dell’Assemblea federale
+###### Art. 14a[^37] Atti normativi dell’Assemblea federale
 
 <sup>1</sup> La Cancelleria federale pubblica, nel FF e nella RU, gli atti normativi dell’Assemblea federale nelle tre lingue ufficiali, nella versione definitiva adottata dai due Consigli.
 
 <sup>2</sup> È abilitata unicamente ad aggiungervi le informazioni relative al termine di referendum, alla scadenza del termine di referendum e all’entrata in vigore, a completare i rinvii alla RU, al FF e alla RS, nonché ad adeguare la presentazione.
 
-###### Art. 15[^39] Versione determinante
+###### Art. 15[^38] Versione determinante
 
 <sup>1</sup> Per gli atti normativi della Confederazione, per i trattati tra la Confederazione e i Cantoni nonché per i trattati intercantonali (art. 2 e 4) è determinante la versione pubblicata nella RU. Se un testo viene pubblicato mediante rimando, è determinante la versione a cui si rimanda.
 
@@ -226,7 +226,7 @@ Il Consiglio federale può decidere di non far pubblicare in ognuna delle tre li
 
 <sup>3</sup> La versione determinante dei trattati e delle risoluzioni internazionali è stabilita dalle rispettive disposizioni.
 
-###### Art. 16[^40] Versione stampata
+###### Art. 16[^39] Versione stampata
 
 <sup>1</sup> I testi pubblicati sulla piattaforma di pubblicazione possono essere ottenuti in forma stampata.
 
@@ -234,40 +234,40 @@ Il Consiglio federale può decidere di non far pubblicare in ognuna delle tre li
 
 <sup>3</sup> Definisce la quantità minima di esemplari da produrre in forma stampata dei testi pubblicati nella RU e nel FF, nonché le sedi del loro deposito.
 
-###### Art. 16a[^41] Sicurezza dei dati
+###### Art. 16a[^40] Sicurezza dei dati
 
 Il Consiglio federale stabilisce le misure necessarie volte a garantire l’autenticità, l’integrità e la conservazione dei testi pubblicati sulla piattaforma di pubblicazione nonché il perfetto funzionamento della stessa; a tal fine tiene conto dello stato della tecnica.
 
-###### Art. 16b[^42] Protezione dei dati
+###### Art. 16b[^41] Protezione dei dati
 
-<sup>1</sup> Le pubblicazioni secondo la presente legge possono contenere dati personali; possono in particolare contenere anche dati personali degni di particolare protezione secondo l’articolo 3 lettera c della legge federale del 19 giugno 1992[^43] sulla protezione dei dati, sempre che questo sia necessario per una pubblicazione prevista in una legge federale.
+<sup>1</sup> Le pubblicazioni secondo la presente legge possono contenere dati personali; possono in particolare contenere anche dati personali degni di particolare protezione secondo l’articolo 3 lettera c della legge federale del 19 giugno 1992[^42] sulla protezione dei dati, sempre che questo sia necessario per una pubblicazione prevista in una legge federale.
 
 <sup>2</sup> I testi contenenti dati personali degni di particolare protezione non devono rimanere pubblicamente accessibili in linea o contenere più informazioni di quanto sia giustificato dal loro scopo.
 
 <sup>3</sup> Il Consiglio federale stabilisce le altre misure necessarie per assicurare la protezione dei dati personali degni di particolare protezione nell’ambito della pubblicazione in linea; a tal fine tiene conto dello stato della tecnica.
 
-###### Art. 17[^44]
+###### Art. 17[^43]
 
-###### Art. 18[^45] Consultazione
+###### Art. 18[^44] Consultazione
 
 Presso la Cancelleria federale e le sedi designate dai Cantoni si possono consultare:
 
 - a. i contenuti della piattaforma di pubblicazione; e
 - b. gli atti normativi pubblicati in via straordinaria che non sono ancora stati inseriti nella RU (art. 7 cpv. 4).
 
-###### Art. 19[^46] Emolumenti
+###### Art. 19[^45] Emolumenti
 
 <sup>1</sup> La consultazione della piattaforma di pubblicazione e la consultazione secondo l’articolo 18 sono gratuite.
 
 <sup>2</sup> Il Consiglio federale determina gli emolumenti per la fornitura dei testi stampati e dei dati elettronici secondo la presente legge.
 
-###### Art. 19a[^47] Terzi offerenti
+###### Art. 19a[^46] Terzi offerenti
 
 Il Consiglio federale può prevedere condizioni particolari per terzi offerenti, in particolare oneri per lo sfruttamento di dati.
 
 # Sezione 6: Disposizioni finali
 
-###### Art. 19b[^48] Esecuzione
+###### Art. 19b[^47] Esecuzione
 
 <sup>1</sup> La Cancelleria federale gestisce la piattaforma di pubblicazione.
 
@@ -275,13 +275,13 @@ Il Consiglio federale può prevedere condizioni particolari per terzi offerenti,
 
 ###### Art. 20 Diritto previgente: abrogazione
 
-La legge del 21 marzo 1986[^49] sulle pubblicazioni ufficiali è abrogata.
+La legge del 21 marzo 1986[^48] sulle pubblicazioni ufficiali è abrogata.
 
 ###### Art. 21 Modifica del diritto vigente
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^50]
+…[^49]
 
 ###### Art. 22 Referendum ed entrata in vigore
 
@@ -289,7 +289,7 @@ Le leggi federali qui appresso sono modificate come segue:
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2005[^51]
+Data dell’entrata in vigore: 1° gennaio 2005[^50]
 
 [^1]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^2]: RS 101
@@ -298,47 +298,46 @@ Data dell’entrata in vigore: 1° gennaio 2005[^51]
 [^5]: Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^6]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^7]: Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^8]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^9]: Entra in vigore ulteriormente.
+[^8]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016, cpv. 2 in vigore dal 1° lug. 2022 (RU 2015 3977; 2021 693; FF 2013 6069).
+[^9]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^10]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^11]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^12]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^13]: Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^14]: Nuovo testo, ad eccezione del cpv. 1 della frase introduttiva, giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^12]: Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^13]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016, cpv. 1 della frase introduttiva in vigore dal 1° lug. 2022 (RU 2015 3977; 2021 693; FF 2013 6069).
+[^14]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^15]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^16]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^17]: Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^18]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^19]: RS 171.10
-[^20]: Nuovo testo giusta il n. II 1 della LF del 15 giu. 2018 (Diverse modifiche del diritto parlamentare), in vigore dal 26 nov. 2018 (RU 2018 3461; FF 2017 5807 5873).
-[^21]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^22]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^23]: RS 171.10
-[^24]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^25]: Abrogata dal n. I della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^26]: Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^27]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^28]: Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^29]: Entra in vigore ulteriormente.
-[^30]: Nuovo testo giusta il n. III della LF del 26 set. 2014, in vigore dal 1° apr. 2016 (RU 2015 3977, 2016 925; FF 2013 6069 7619).
-[^31]: RS 172.061
-[^32]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^33]: RS 172.061 e 172.061.1
-[^34]: Introdotto dal n. III della LF del 26 set. 2014, in vigore dal 1° apr. 2016 (RU 2015 3977, 2016 925; FF 2013 6069 7619).
-[^35]: RS 441.1
+[^16]: Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^17]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^18]: RS 171.10
+[^19]: Nuovo testo giusta il n. II 1 della LF del 15 giu. 2018 (Diverse modifiche del diritto parlamentare), in vigore dal 26 nov. 2018 (RU 2018 3461; FF 2017 5807 5873).
+[^20]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^21]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^22]: RS 171.10
+[^23]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^24]: Abrogata dal n. I della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^25]: Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^26]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^27]: Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016, art. 13 cpv. 1 lett. a in vigore dal 1° lug. 2022 (RU 2015 3977; 2021 693; FF 2013 6069).
+[^28]: Nuovo testo giusta il n. III della LF del 26 set. 2014, in vigore dal 1° apr. 2016 (RU 2015 3977, 2016 925; FF 2013 6069 7619).
+[^29]: RS 172.061
+[^30]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^31]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2022 (RU 2015 3977; 2021 693; FF 2013 6069).
+[^32]: RS 172.061 e 172.061.1
+[^33]: Introdotto dal n. III della LF del 26 set. 2014, in vigore dal 1° apr. 2016 (RU 20153977, 2016 925; FF 2013 6069 7619).
+[^34]: RS 441.1
+[^35]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^36]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^37]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^38]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^39]: Abrogato dal n. II 1 dell’all. alla L del 5 ott. 2007 sulle lingue (RU 2009 6605). Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^40]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^38]: Abrogato dall’all. n. II 1 della L del 5 ott. 2007 sulle lingue (RU 2009 6605). Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^39]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^40]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^41]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^42]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^43]: RS 235.1
-[^44]: Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^42]: RS 235.1
+[^43]: Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^44]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^45]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^46]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^46]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^47]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^48]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^49]: [RU 1987 600]
-[^50]: Le mod. possono essere consultate alla RU 2004 4929.
-[^51]: DCF del 18 giu. 2004.
+[^48]: [RU 1987 600]
+[^49]: Le mod. possono essere consultate alla RU 2004 4929.
+[^50]: DCF del 18 giu. 2004.
