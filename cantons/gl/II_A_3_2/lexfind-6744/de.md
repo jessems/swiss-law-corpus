@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/2"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/193991/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219395/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6744"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/2
 Gesetz über die Organisation des Regierungsrates und
 der Verwaltung
 (Regierungs- und Verwaltungsorganisationsgesetz; RVOG)
-Vom 2. Mai 2004 (Stand 1. September 2014)
+Vom 2. Mai 2004 (Stand 1. Juli 2022)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2004)
 
@@ -47,7 +47,8 @@ Der Regierungsrat, die Departemente und die Staatskanzlei führen aufeinander ab
 und Kontrolle bei der Umsetzung.
 2
 Die Planungen nennen die Ziele und deren Prioritäten. Der Regierungsrat
-sorgt für die Abstimmung mit der Finanzplanung gemäss dem Finanzhaushaltgesetz.1)
+sorgt für die Abstimmung mit der Integrierten Aufgaben- und Finanzplanung
+gemäss dem Finanzhaushaltgesetz 1). *
 3
 Der Regierungsrat legt dem Landrat spätestens bis zur ordentlichen Beratung des Budgets sein Legislaturprogramm, welches auf den Planungen gemäss dieser Bestimmung beruht, zur Genehmigung vor; er erstattet zugleich
 Bericht über die Verwirklichung des für die vorangehende Legislatur erstellten Programmes. *
@@ -600,6 +601,16 @@ geändert
 
 SBE 2014 36
 
+01.05.2022
+
+01.07.2022
+
+Art. 3 Abs. 2
+
+geändert
+
+SBE 2022 30
+
 11
 
 II A/3/2
@@ -614,6 +625,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 3 Abs. 2
+
+01.05.2022
+
+01.07.2022
+
+geändert
+
+SBE 2022 30
 
 Art. 3 Abs. 3
 
