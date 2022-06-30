@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "835.1"
 title: "Gesetz über die familienergänzenden Tagesbetreuungseinrichtungen"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/835.1/versions/6109/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/835.1/versions/7494/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5655"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les structures d'accueil extrafamilial de jour
 
 (LStE)
 
-du 09.06.2011 (version entrée en vigueur le 01.01.2020)
+du 09.06.2011 (version entrée en vigueur le 01.07.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -154,6 +154,12 @@ Décrète:
 
 <sup>3</sup> Le règlement d'exécution fixe les conditions et le mode de calcul du subventionnement.
 
+###### Art. 13a Auxiliaires de vie
+
+<sup>1</sup> Les enfants qui bénéficient, en vertu de l'article 32 de la loi du 11 octobre 2017 sur la pédagogie spécialisée d'une mesure d'aide renforcée (MAR) sous forme d'octroi d'un ou d'une auxiliaire de vie, peuvent également obtenir cette mesure pour l'accueil extrascolaire.
+
+<sup>2</sup> Le coût de l'aide fournie par les auxiliaires de vie en accueil extrascolaire est réparti entre le canton et les communes conformément à la clef de répartition des coûts prévue par la loi sur la pédagogie spécialisée.
+
 ###### Art. 14 Formation de base du personnel éducatif
 
 <sup>1</sup> L'Etat peut participer aux frais d'écolage du personnel éducatif des structures d'accueil aux conditions suivantes:
@@ -168,6 +174,12 @@ Décrète:
 <sup>1</sup> L'Etat peut participer au financement des frais de perfectionnement nécessaire à l'exercice des tâches du personnel éducatif des structures d'accueil. En principe, il favorise les offres de formation collective.
 
 <sup>2</sup> La Direction fixe les modalités du perfectionnement.
+
+###### Art. 15a Emoluments
+
+<sup>1</sup> La Direction ainsi que les autres organes chargés de l'application de la présente loi peuvent percevoir des émoluments pour les autorisations délivrées, les contrôles ou les démarches administratives ou d'instruction effectués, les mesures prises ou toute autre décision rendue ou tout autre service fourni.
+
+<sup>2</sup> Le tarif des émoluments est fixé par le Conseil d'Etat.
 
 ###### Art. 16 Voies de droit
 
@@ -234,6 +246,8 @@ Décrète:
 | 17.11.2017 | Art. 7a | introduit | 01.07.2018 | 2017_102 |
 | 13.12.2018 | Art. 10 al. 5 | introduit | 01.01.2020 | 2018_124 |
 | 13.12.2018 | Art. 10a | introduit | 01.01.2020 | 2018_124 |
+| 22.03.2022 | Art. 13a | introduit | 01.07.2022 | 2022_034 |
+| 22.03.2022 | Art. 15a | introduit | 01.07.2022 | 2022_034 |
 
 # Tableau des modifications – Par article
 
@@ -249,6 +263,8 @@ Décrète:
 | Art. 11 | modifié | 12.06.2012 | 01.01.2013 | 2012_050 |
 | Art. 12 | introduit | 09.06.2011 | 01.01.2012 | 2011_054 |
 | Art. 12 | modifié | 12.06.2012 | 01.01.2013 | 2012_050 |
+| Art. 13a | introduit | 22.03.2022 | 01.07.2022 | 2022_034 |
+| Art. 15a | introduit | 22.03.2022 | 01.07.2022 | 2022_034 |
 | Art. 17 | introduit | 09.06.2011 | 01.01.2012 | 2011_054 |
 
 [^1]: Actuellement: Direction de la santé et des affaires sociales.
