@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.19"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.19/versions/2859/show_as_json"
+version: "2022-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.19/versions/3347/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3422"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Kantonale Asylverordnung
 
 (kAV)
 
-Vom 16.10.2007 (Stand 01.01.2021)
+Vom 16.10.2007 (Stand 01.07.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] sowie auf die §§ 6 Abs. 3 und 32 Abs. 3 des Gesetzes vom 21. Juni 2001[^2] über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz),
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] sowie auf die §§ 6 Abs. 3 und 32 Abs. 3 des Gesetzes über die Sozial- und die Jugendhilfe (Sozialhilfegesetz, SHG) vom 21. Juni 2001[^2], \*
 
 beschliesst:
 
@@ -47,11 +47,19 @@ beschliesst:
 
 ###### § 3 Betreuung, Unterkunft und Unterstützung
 
-<sup>1</sup> Die Gemeinden betreuen die Personen gemäss § 1 und weisen ihnen eine Individual- oder eine Kollektivunterkunft zu.
+<sup>1</sup> Die Gemeinden betreuen die Personen gemäss § 1 und weisen ihnen eine Individual-, eine Kollektiv- oder eine Privatunterkunft zu. \*
 
 <sup>2</sup> Sie unterstützen bedürftige Personen gemäss § 1 nach Massgabe dieser Verordnung.
 
 <sup>3</sup> Sie melden dem Kanton innert 2 Wochen jede Gewährung, Änderung oder Beendigung einer Unterstützung von Personen gemäss § 1, von Personen mit einer vorläufigen Aufnahme als Flüchtling sowie von Personen mit einem positiven Asylentscheid. \*
+
+###### § 3a \* Unterkünfte
+
+<sup>1</sup> Eine Kollektivunterkunft ist eine von der Gemeinde oder im Auftrag von einer Gemeinde betriebene Unterkunft, wo mehrere Personen gemeinschaftlich haushalten.
+
+<sup>2</sup> Eine Individualunterkunft ist ein eigenständig geführter Haushalt.
+
+<sup>3</sup> Bei einer Privatunterkunft handelt es sich um eine Unterkunft bei Privatpersonen in deren Haushalt.
 
 ###### § 4 \* Eingliederung
 
@@ -117,6 +125,10 @@ beschliesst:
 
 <sup>2</sup> Sie deckt pauschal alle Aufwendungen ab, so insbesondere für Nahrung, Kleidung, persönliche Auslagen, Post, Telefon und Transportkosten.
 
+###### § 9a \* Mass des Grundbedarfs in einer Privatunterkunft
+
+<sup>1</sup> Unterstützten Personen, die in einer Privatunterkunft wohnen und nicht mit den Privatunterbringenden verwandt oder verschwägert sind, wird die Unterstützung für den Grundbedarf entsprechend der Unterstützungseinheit gemäss § 8 Abs. 1 um 10 % reduziert.
+
 ###### § 10 Mass des Grundbedarfs für Personen gemäss § 1 Bst. d und e \*
 
 <sup>1</sup> Die Unterstützung an bedürftige Personen gemäss § 1 Bst. d und e beträgt pro Person und Tag CHF 8.–.
@@ -132,6 +144,10 @@ beschliesst:
 <sup>2</sup> Das Mass der Unterstützung beträgt monatlich höchstens CHF 200.– für Personen gemäss § 1 Bst. a, b und c und monatlich höchstens CHF 80.– für Personen gemäss § 1 Bst. d und e.
 
 <sup>3</sup> Das Mass der Unterstützung deckt pauschal alle Aufwendungen ab, so insbesondere für Kleidung, persönliche Auslagen, Post, Telefon und Transportkosten.
+
+###### § 10b \* Wohnungskosten in einer Privatunterkunft
+
+<sup>1</sup> Unterstützten Personen, die in einer Privatunterkunft wohnen, werden keine Wohnungskosten ausgerichtet.
 
 ###### § 11 \* Kranken- und Unfallversicherung
 
@@ -219,11 +235,32 @@ beschliesst:
 - d. für Personen gemäss § 1 Bst. c längstens bis zur Erteilung einer kantonalen Aufenthaltsbewilligung und danach die Hälfte längstens bis zur Erteilung einer Niederlassungsbewilligung,
 - e. für Personen gemäss § 1 Bst. d und e für die Dauer der erfolgten Unterstützung.
 
+###### § 19<sup>bis</sup> \* Entschädigung für Privatunterbringung
+
+<sup>1</sup> Die Gemeinden entrichten den Privatunterbringenden eine pauschale Entschädigung für die Aufnahme von unterstützten Personen in ihren Haushalt, sofern:
+
+- a. eine angemessene Unterbringung vorliegt;
+- b. kein Verwandtschaftsverhältnis und keine Schwägerschaft besteht;
+- c. ein entsprechender Antrag bei der zuständigen Gemeinde gestellt wird und
+- d. die Aufnahme länger als 30 Tage dauerte und im Zeitpunkt des Antrags noch andauert.
+
+<sup>2</sup> Die pauschale Entschädigung gemäss Abs. 1 wird abgestuft nach Anzahl aufgenommener Personen und beträgt pro Monat:
+
+- a. für 1 Person:
+- b. für jede weitere Person:
+- c. ab 4 Personen:
+
+In der pauschalen Entschädigung sind anfallende Wohnnebenkosten von unterstützten Personen enthalten.
+
 # 4 Übergangs- und Schlussbestimmungen \*
 
 ###### § 19a \* Übergangsbestimmung der Änderung vom 11. Dezember 2018
 
 <sup>1</sup> Die Gemeinden können dem Kanton noch nicht eingereichte Abrechnungen für die Perioden vor Inkraftsetzung der Verordnungsänderung vom 11. Dezember 2018 gestützt auf § 18 bis zum 30. Juni 2019 einreichen, widrigenfalls verwirkt der Anspruch.
+
+###### § 19b \* Übergangsbestimmung zur Teilrevision vom 14. Juni 2022
+
+<sup>1</sup> Für den Zeitraum zwischen dem 1. März 2022 und dem 30. Juni 2022 richtet die Gemeinde den Privatunterbringenden eine pauschale Entschädigung von CHF 100.– pro aufgenommene Person und Monat bis max. CHF 400.– pro Monat aus.
 
 ###### § 20 Änderung der Sozialhilfeverordnung
 
@@ -280,17 +317,27 @@ GS 36.0303
 | 11.12.2018 | 01.01.2019 | Titel 4 | geändert | GS 2018.080 |
 | 11.12.2018 | 01.01.2019 | § 19a | eingefügt | GS 2018.080 |
 | 17.11.2020 | 01.01.2021 | § 18 Abs. 4 | geändert | GS 2020.090 |
+| 14.06.2022 | 01.07.2022 | Ingress | geändert | GS 2022.060 |
+| 14.06.2022 | 01.07.2022 | § 3 Abs. 1 | geändert | GS 2022.060 |
+| 14.06.2022 | 01.07.2022 | § 3a | eingefügt | GS 2022.060 |
+| 14.06.2022 | 01.07.2022 | § 9a | eingefügt | GS 2022.060 |
+| 14.06.2022 | 01.07.2022 | § 10b | eingefügt | GS 2022.060 |
+| 14.06.2022 | 01.07.2022 | § 19<sup>bis</sup> | eingefügt | GS 2022.060 |
+| 14.06.2022 | 01.07.2022 | § 19b | eingefügt | GS 2022.060 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 16.10.2007 | 01.01.2008 | Erstfassung | GS 36.0303 |
+| Ingress | 14.06.2022 | 01.07.2022 | geändert | GS 2022.060 |
 | § 1a | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
 | § 2 Abs. 1 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
 | § 2 Abs. 2 | 29.10.2013 | 01.01.2014 | geändert | GS 38.290 |
 | § 2 Abs. 2 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
+| § 3 Abs. 1 | 14.06.2022 | 01.07.2022 | geändert | GS 2022.060 |
 | § 3 Abs. 3 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
+| § 3a | 14.06.2022 | 01.07.2022 | eingefügt | GS 2022.060 |
 | § 4 | 29.10.2013 | 01.01.2014 | totalrevidiert | GS 38.290 |
 | § 4a | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
 | § 7 Abs. 3 | 29.10.2013 | 01.01.2014 | eingefügt | GS 38.290 |
@@ -298,8 +345,10 @@ GS 36.0303
 | § 8 Abs. 1 | 05.07.2011 | 01.01.2012 | geändert | GS 37.605 |
 | § 9 | 11.12.2018 | 01.01.2019 | Titel geändert | GS 2018.080 |
 | § 9 Abs. 1 | 05.07.2011 | 01.01.2012 | geändert | GS 37.605 |
+| § 9a | 14.06.2022 | 01.07.2022 | eingefügt | GS 2022.060 |
 | § 10 | 11.12.2018 | 01.01.2019 | Titel geändert | GS 2018.080 |
 | § 10a | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 10b | 14.06.2022 | 01.07.2022 | eingefügt | GS 2022.060 |
 | § 11 | 27.09.2011 | 01.11.2011 | totalrevidiert | GS 37.645 |
 | § 11 Abs. 1 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
 | § 13 | 11.12.2018 | 01.01.2019 | Titel geändert | GS 2018.080 |
@@ -320,8 +369,10 @@ GS 36.0303
 | § 18 Abs. 4 | 17.11.2020 | 01.01.2021 | geändert | GS 2020.090 |
 | § 18 Abs. 5 | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
 | § 19 Abs. 1, Bst. b. | 27.09.2011 | 01.01.2012 | geändert | GS 37.645 |
+| § 19<sup>bis</sup> | 14.06.2022 | 01.07.2022 | eingefügt | GS 2022.060 |
 | Titel 4 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
 | § 19a | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 19b | 14.06.2022 | 01.07.2022 | eingefügt | GS 2022.060 |
 
 [^1]: SGS 100
 [^2]: SGS 850
