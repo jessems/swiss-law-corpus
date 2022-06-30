@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/782"
 title: "Federal Act of 18 June 2004 on the Registered Partnership between Same-Sex Couples (Same-Sex Partnership Act, SSPA)"
 short: "SSPA"
 lang: "en"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20180101/en/xml/fedlex-data-admin-ch-eli-cc-2005-782-20180101-en-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20220701/en/xml/fedlex-data-admin-ch-eli-cc-2005-782-20220701-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Registered Partnership <br>between Same-Sex Couples
 
 (Same-Sex Partnership Act, SSPA)
 
-of 18 June 2004 (Status as of 1 January 2018)
+of 18 June 2004 (Status as of 1 July 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -26,67 +26,25 @@ based on Articles 38 paragraph 2, 112 paragraph 1, 113 paragraph 1, 119 paragrap
 
 decrees:
 
-# Chapter 1 General Provisions
+# Chapter 1[^3] Subject Matter
 
 ###### Art. 1 Object
 
-This Act regulates the establishment, effects and dissolution of registered partnerships between same-sex couples.
+This Act regulates the effects, dissolution and conversion into marriage of registered partnerships between same-sex couples established before the Amendment of 18 December 2020[^4] to the Civil Code comes fully into force.
 
-###### Art. 2 Principle
+###### Art. 2
 
-<sup>1</sup> Two persons of the same sex may register their partnership.
-
-<sup>2</sup> They unite in a partnership with reciprocal rights and obligations.
-
-<sup>3</sup> Their civil status is: «in a registered partnership».
+*Repealed*
 
 # Chapter 2 Registration of the Partnership
 
-## Section 1 Requirements and Grounds for Refusing Registration
+## Section 1 ...
 
-###### Art. 3 Requirements
+###### Art. 3 and 4[^5]
 
-<sup>1</sup> Both partners must have reached the age of 18 and be capable of judgement.
+## Section 2 …
 
-<sup>2</sup> ...[^3]
-
-###### Art. 4 Grounds for refusing registration
-
-<sup>1</sup> Direct relatives, siblings and half-siblings may not enter into a registered partnership.
-
-<sup>2</sup> Both partners must prove that they are not already in a registered partnership or married.
-
-## Section 2 Procedure
-
-###### Art. 5 Application
-
-<sup>1</sup> The application for a registered partnership must be submitted to the civil register office at the domicile of one of the two partners.
-
-<sup>2</sup> The two partners must appear in person. If this is clearly unreasonable for them, the preliminary procedure may be conducted in writing.
-
-<sup>3</sup> The two partners shall submit the necessary documents. They must explain in person to the civil register office that they meet all the conditions for registering a partnership.
-
-<sup>4</sup> Partners who are not Swiss citizens must provide evidence during the preliminary procedure that their residence in Switzerland is lawful.[^4]
-
-###### Art. 6 Examination
-
-<sup>1</sup> The competent civil register office shall check whether the conditions for registration have been fulfilled and whether there are any grounds for refusal or circumstances which indicate that the application for registration is clearly not in accordance with the free will of the partners.[^5]
-
-<sup>2</sup> The civil registrar shall reject the application if either or both partners clearly do not wish to establish a domestic partnership, but wish to circumvent the regulations on the admission and residence of foreign nationals.[^6]
-
-<sup>3</sup> In the cases referred to in paragraph 2, the civil registrar shall hear the partners and may obtain information from other authorities or third parties.[^7]
-
-<sup>4</sup> The civil registrar shall notify the competent authority of the identity of partners who have not provided evidence of their lawful residence in Switzerland.[^8]
-
-###### Art. 7 Form
-
-<sup>1</sup> The civil registrar shall notarise the declaration of intent of both partners and have both sign the document.
-
-<sup>2</sup> The notarisation of a registered partnership is public.
-
-###### Art. 8 Implementing provisions
-
-The Federal Council issues the implementing provisions.
+###### Art. 5–8[^6]
 
 ## Section 3 Nullity
 
@@ -97,8 +55,9 @@ The Federal Council issues the implementing provisions.
 Any person who has an interest may at any time bring an action before the court to have the registered partnership declared null and void if:
 
 - a. either of the partners was not capable of judgement at the time the partnership was registered and has not become capable of judgement since then;
-- b. the registration infringed Article 4;
-- c.[^9] either of the partners does not wish to establish a domestic partnership, but wishes to circumvent the regulations on the admission and residence of foreign nationals;
+- b.[^7] the partners are related in direct line, or are siblings or half-siblings;
+- b<sup>bis</sup>.[^8] at the time of registration, either of the partners was already living in a registered partnership or married, and the earlier registered partnership or marriage has not been dissolved;
+- c.[^9] either of the prospective spouses clearly has no intention of living with the other but wishes to circumvent the provisions on the admission and residence of foreign nationals;
 - d.[^10] either of the partners did not give their free consent to the registration of the partnership;
 - e.[^11] either of the partners is a minor, unless the purpose of the registration meets the overriding interests of this partner.
 
@@ -238,21 +197,19 @@ Where one partner proves an overriding interest in an asset in co-ownership, not
 
 ## Section 3 Specific effects
 
-###### Art. 26 Marriage
-
-A person living in a registered same-sex partnership may not enter into a marriage.
+###### Art. 26[^20]
 
 ###### Art. 27 Children of the partner
 
 <sup>1</sup> If a person has children, his or her partner shall provide him or her with reasonable assistance in the fulfilment of the duty of maintenance and in the exercise of parental authority and shall represent him or her if the circumstances so require. Parental rights, however, shall be respected in all cases.
 
-<sup>2</sup> The guardianship authority may, subject to the requirements of Article 274*a* CC[^20] grant rights of contact with the child in the event that the partners no longer cohabit and the registered partnership is dissolved.
+<sup>2</sup> The guardianship authority may, subject to the requirements of Article 274*a* CC[^21] grant rights of contact with the child in the event that the partners no longer cohabit and the registered partnership is dissolved.
 
-###### Art. 27a[^21] Adoption of step-children
+###### Art. 27a[^22] Adoption of step-children
 
-Where a person has adopted the minor child of his or her partner, Articles 270–327*c* CC[^22] apply by analogy.
+Where a person has adopted the minor child of his or her partner, Articles 270–327*c* CC[^23] apply by analogy.
 
-###### Art. 28[^23] Adoption and reproductive medicine
+###### Art. 28[^24] Adoption and reproductive medicine
 
 Persons who live in a registered partnership are not permitted to adopt together or to undergo medically assisted reproductive procedures.
 
@@ -274,7 +231,7 @@ Either partner may demand the dissolution of the registered partnership if the p
 
 ## Section 2 Consequences
 
-###### Art. 30a[^24] Surname
+###### Art. 30a[^25] Surname
 
 The person who has changed their surname on the registration of the partnership retains that surname following dissolution; he or she may at any time declare before the civil registrar the wish to revert to the name by which he or she was known prior to the registration of the partnership.
 
@@ -304,9 +261,29 @@ The withdrawal benefits acquired under the occupational pension scheme throughou
 
 <sup>3</sup> Furthermore, a person may demand appropriate maintenance payments if they become indigent due to the dissolution of the registered partnership and the partner can be expected to pay the maintenance payments in the overall circumstances.
 
-<sup>4</sup> Article 125 paragraphs 2 and 3 as well as 126–134 CC[^25] is otherwise applicable *mutatis mutandis*.[^26]
+<sup>4</sup> Article 125 paragraphs 2 and 3 as well as 126–134 CC[^26] is otherwise applicable *mutatis mutandis*.[^27]
 
-###### Art. 35[^27]
+# Chapter 4a Conversion of a Registered Partnership into a Marriage[^28]
+
+###### Art. 35[^29] Declaration of conversion
+
+<sup>1</sup> Registered partners may at any time jointly declare before any civil registrar that they wish to convert their registered partnership into a marriage.
+
+<sup>2</sup> They must appear in person before the civil registrar, provide documents to prove their personal details and their registered partnership, and sign the declaration of conversion.
+
+<sup>3</sup> On request, the declaration of conversion shall be made in a wedding venue in the presence of two adult witnesses with capacity of judgement.
+
+<sup>4</sup> The Federal Council shall issue the implementing provisions.
+
+###### Art. 35a[^30] Effects of the declaration of conversion
+
+<sup>1</sup> As soon as the declaration of conversion is concluded, the registered partners are deemed to be married.
+
+<sup>2</sup> Where a legal provision makes legal effects dependent on the duration of a marriage, the duration of a preceding registered partnership shall be taken into account.
+
+<sup>3</sup> The statutory marital property regime of participation in acquired property applies from the time of conversion, unless the couple agrees otherwise by marital agreement or property agreement.
+
+<sup>4</sup> Any existing property or marital agreement remains valid following the conversion.
 
 # Chapter 5 Final Provisions
 
@@ -316,9 +293,9 @@ The amendment of current legislation is regulated in the Annex.
 
 ###### Art. 37 Coordination with amendments to other legislation
 
-### ...[^28]
+### ...[^31]
 
-###### Art. 37a[^29] Transitional provision to the Amendment of 30 September 2011
+###### Art. 37a[^32] Transitional provision to the Amendment of 30 September 2011
 
 If the partnership was registered before the Amendment of 30 September 2016 of the Swiss Civil Code comes into force, the partners may, within one year of this amendment coming into force declare to the civil registrar that they wish bear the surname of one of the partners as the family surname.
 
@@ -328,7 +305,7 @@ If the partnership was registered before the Amendment of 30 September 2016 of t
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2007[^30]
+Commencement date: 1 January 2007[^33]
 
 Annex
 
@@ -338,16 +315,16 @@ Annex
 
 The federal acts listed below are amended as follows:
 
-...[^31]
+...[^34]
 
 [^1]: SR 101
 [^2]: BBl 2003 1288
-[^3]: Repealed by Annex No 8 of the FA of 19 Dec. 2008 (Adult Protection, Law of Persons, Law of Children), with effect from 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^4]: Inserted by No II 2 of the FA of 12 June 2009 (Prohibition of Marriage in cases of Unlawful Residence), in force since 1 Jan. 2011 (AS 2010 3057; BBl 2008 2467 2481).
-[^5]: Amended by No I 4 of the FA of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
-[^6]: Inserted by Annex No II 5 of the FA of 16 Dec. 2005 on Foreign Nationals, in force since 1 Jan. 2008 (AS 2007 5437; BBl 2002 3709).
-[^7]: Inserted by Annex No II 5 of the FA of 16 Dec. 2005 on Foreign Nationals, in force since 1 Jan. 2008 (AS 2007 5437; BBl 2002 3709).
-[^8]: Inserted by No II 2 of the FA of 12 June 2009 (Prohibition of Marriage in cases of Unlawful Residence), in force since 1 Jan. 2011 (AS 2010 3057; BBl 2008 2467 2481).
+[^3]: Amended by Annex No 1 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^4]: AS 2021 747
+[^5]: Repealed by Annex No 1 of the FA of 18 Dec. 2020 (Marriage for All), with effect from 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^6]: Repealed by Annex No 1 of the FA of 18 Dec. 2020 (Marriage for All), with effect from 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^7]: Amended by Annex No 1 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^8]: Inserted by Annex No 1 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
 [^9]: Inserted by Annex No II 5 of the FA of 16 Dec. 2005 on Foreign Nationals, in force since 1 Jan. 2008 (AS 2007 5437; BBl 2002 3709).
 [^10]: Inserted by No I 4 of the FA of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
 [^11]: Inserted by No I 4 of the FA of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
@@ -359,15 +336,18 @@ The federal acts listed below are amended as follows:
 [^17]: Inserted by Annex No 1 of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
 [^18]: SR 210
 [^19]: Second sentence amended by Annex No 1 of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^20]: SR 210
-[^21]: Inserted by Annex No 1 of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^22]: SR 210
-[^23]: Amended by Annex No 1 of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^24]: Inserted by No II 2 of the FA of 30 Sept. 2011 (Names and Citizenship), in force since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^25]: SR 210
-[^26]: Amended by Annex No 1 of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^27]: Repealed by Annex 1 No II 4 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^28]: The coordination provisions may be consulted under AS 2005 5685.
-[^29]: Inserted by No II 2 of the FA of 30 Sept. 2011 (Names and Citizenship), in force since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^30]: FCD of 9 Dec. 2005.
-[^31]: The amendments may be consulted under AS 2005 5685.
+[^20]: Repealed by Annex No 1 of the FA of 18 Dec. 2020 (Marriage for All), with effect from 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^21]: SR 210
+[^22]: Inserted by Annex No 1 of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^23]: SR 210
+[^24]: Amended by Annex No 1 of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^25]: Inserted by No II 2 of the FA of 30 Sept. 2011 (Names and Citizenship), in force since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^26]: SR 210
+[^27]: Amended by Annex No 1 of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^28]: Inserted by Annex No 1 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^29]: Amended by Annex No 1 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^30]: Inserted by Annex No 1 of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^31]: The coordination provisions may be consulted under AS 2005 5685.
+[^32]: Inserted by No II 2 of the FA of 30 Sept. 2011 (Names and Citizenship), in force since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^33]: FCD of 9 Dec. 2005.
+[^34]: The amendments may be consulted under AS 2005 5685.

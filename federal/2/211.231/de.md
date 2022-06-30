@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/782"
 title: "Bundesgesetz vom 18. Juni 2004 über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG)"
 short: "PartG"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2005-782-20180101-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2005-782-20220701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die eingetragene Partnerschaft <br>gleichgeschlechtlicher 
 
 (Partnerschaftsgesetz, PartG)
 
-vom 18. Juni 2004 (Stand am 1. Januar 2018)
+vom 18. Juni 2004 (Stand am 1. Juli 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -24,67 +24,25 @@ gestützt auf die Artikel 38 Absatz 2, 112 Absatz 1, 113 Absatz 1, 119 Absatz 2,
 
 beschliesst:
 
-# 1. Kapitel: Allgemeine Bestimmungen
+# 1. Kapitel:[^3] Gegenstand
 
-###### Art. 1 Gegenstand
+###### Art. 1
 
-Dieses Gesetz regelt die Begründung, die Wirkungen und die Auflösung der eingetragenen Partnerschaft gleichgeschlechtlicher Paare.
+Dieses Gesetz regelt die Wirkungen, die Auflösung und die Umwandlung in eine Ehe der vor der abschliessenden Inkraftsetzung der Änderung vom 18. Dezember 2020[^4] des Zivilgesetzbuches begründeten eingetragenen Partnerschaft gleichgeschlechtlicher Paare.
 
-###### Art. 2 Grundsatz
+###### Art. 2
 
-<sup>1</sup> Zwei Personen gleichen Geschlechts können ihre Partnerschaft eintragen lassen.
-
-<sup>2</sup> Sie verbinden sich damit zu einer Lebensgemeinschaft mit gegenseitigen Rechten und Pflichten.
-
-<sup>3</sup> Der Personenstand lautet: «in eingetragener Partnerschaft».
+Aufgehoben
 
 # 2. Kapitel: Die Eintragung der Partnerschaft
 
-## 1. Abschnitt: Voraussetzungen und Eintragungshindernisse
+## 1. Abschnitt: …
 
-###### Art. 3 Voraussetzungen
+###### Art. 3 und 4[^5]
 
-<sup>1</sup> Beide Partnerinnen oder Partner müssen das 18. Altersjahr zurückgelegt haben und urteilsfähig sein.
+## 2. Abschnitt: …
 
-<sup>2</sup> ...[^3]
-
-###### Art. 4 Eintragungshindernisse
-
-<sup>1</sup> Verwandte in gerader Linie, Geschwister sowie Halbgeschwister können keine eingetragene Partnerschaft eingehen.
-
-<sup>2</sup> Beide Partnerinnen oder Partner müssen nachweisen, dass sie nicht bereits in eingetragener Partnerschaft leben oder verheiratet sind.
-
-## 2. Abschnitt: Verfahren
-
-###### Art. 5 Gesuch
-
-<sup>1</sup> Das Gesuch um Eintragung ist beim Zivilstandsamt am Wohnsitz einer der beiden Partnerinnen oder eines der beiden Partner einzureichen.
-
-<sup>2</sup> Die beiden Partnerinnen oder Partner müssen persönlich erscheinen. Falls sie nachweisen, dass dies für sie offensichtlich unzumutbar ist, wird die schriftliche Durchführung des Vorverfahrens bewilligt.
-
-<sup>3</sup> Die beiden Partnerinnen oder Partner legen die erforderlichen Dokumente vor. Sie haben beim Zivilstandsamt persönlich zu erklären, dass sie die Voraussetzungen zur Eintragung einer Partnerschaft erfüllen.
-
-<sup>4</sup> Partnerinnen oder Partner, die nicht Schweizerbürgerinnen oder Schweizerbürger sind, müssen während des Vorverfahrens ihren rechtmässigen Aufenthalt in der Schweiz nachweisen.[^4]
-
-###### Art. 6 Prüfung
-
-<sup>1</sup> Das zuständige Zivilstandsamt prüft, ob die Voraussetzungen für die Eintragung erfüllt sind und keine Eintragungshindernisse sowie keine Umstände vorliegen, die erkennen lassen, dass das Gesuch um Eintragung offensichtlich nicht dem freien Willen der Partnerinnen oder Partner entspricht.[^5]
-
-<sup>2</sup> Die Zivilstandsbeamtin oder der Zivilstandsbeamte tritt auf das Gesuch nicht ein, wenn eine der Partnerinnen oder einer der Partner offensichtlich keine Lebensgemeinschaft begründen, sondern die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern umgehen will.[^6]
-
-<sup>3</sup> In den Fällen nach Absatz 2 hört die Zivilstandsbeamtin oder der Zivilstandsbeamte die Partnerinnen oder Partner an und kann bei anderen Behörden oder bei Drittpersonen Auskünfte einholen.[^7]
-
-<sup>4</sup> Das Zivilstandsamt teilt der zuständigen Behörde die Identität von Partnerinnen oder Partnern mit, die ihren rechtmässigen Aufenthalt in der Schweiz nicht nachgewiesen haben.[^8]
-
-###### Art. 7 Form
-
-<sup>1</sup> Die Zivilstandsbeamtin oder der Zivilstandsbeamte beurkundet die Willenserklärung der beiden Partnerinnen oder Partner und lässt die Urkunde von beiden unterschreiben.
-
-<sup>2</sup> Die Beurkundung der eingetragenen Partnerschaft ist öffentlich.
-
-###### Art. 8 Ausführungsbestimmungen
-
-Der Bundesrat erlässt die Ausführungsbestimmungen.
+###### Art. 5–8[^6]
 
 ## 3. Abschnitt: Ungültigkeit
 
@@ -95,7 +53,8 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 Jede Person, die ein Interesse hat, kann jederzeit beim Gericht auf Ungültigkeit der eingetragenen Partnerschaft klagen, wenn:
 
 - a. zur Zeit der Eintragung der Partnerschaft eine der Partnerinnen oder einer der Partner nicht urteilsfähig war und seither nicht wieder urteilsfähig geworden ist;
-- b. bei der Eintragung Artikel 4 verletzt wurde;
+- b.[^7] die Partnerinnen oder Partner Verwandte in gerader Linie, Geschwister oder Halbgeschwister sind;
+- b<sup>bis</sup>.[^8] zur Zeit der Eintragung eine der Partnerinnen oder einer der Partner bereits in eingetragener Partnerschaft lebte oder verheiratet war und die frühere eingetragene Partnerschaft oder Ehe nicht aufgelöst worden ist;
 - c.[^9] eine der Partnerinnen oder einer der Partner nicht eine Lebensgemeinschaft begründen, sondern die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern umgehen will;
 - d.[^10] eine der Partnerinnen oder einer der Partner der Eintragung der Partnerschaft nicht aus freiem Willen zugestimmt hat;
 - e.[^11] eine der Partnerinnen oder einer der Partner minderjährig ist, es sei denn, die Aufrechterhaltung der Eintragung entspricht den überwiegenden Interessen dieser Partnerin oder dieses Partners.
@@ -236,21 +195,19 @@ Steht ein Vermögenswert im Miteigentum der beiden Partnerinnen oder Partner und
 
 ## 3. Abschnitt: Besondere Wirkungen
 
-###### Art. 26 Eheschliessung
-
-Eine Person, die in eingetragener Partnerschaft lebt, kann keine Ehe eingehen.
+###### Art. 26[^20]
 
 ###### Art. 27 Kinder der Partnerin oder des Partners
 
 <sup>1</sup> Hat eine Person Kinder, so steht ihre Partnerin oder ihr Partner ihr in der Erfüllung der Unterhaltspflicht und in der Ausübung der elterlichen Sorge in angemessener Weise bei und vertritt sie, wenn die Umstände es erfordern. Elternrechte bleiben jedoch in allen Fällen gewahrt.
 
-<sup>2</sup> Die Vormundschaftsbehörde kann unter den Voraussetzungen von Artikel 274*a* ZGB[^20] bei Aufhebung des Zusammenlebens und bei Auflösung der eingetragenen Partnerschaft einen Anspruch auf persönlichen Verkehr einräumen.
+<sup>2</sup> Die Vormundschaftsbehörde kann unter den Voraussetzungen von Artikel 274*a* ZGB[^21] bei Aufhebung des Zusammenlebens und bei Auflösung der eingetragenen Partnerschaft einen Anspruch auf persönlichen Verkehr einräumen.
 
-###### Art. 27a[^21] Stiefkindadoption
+###### Art. 27a[^22] Stiefkindadoption
 
-Hat eine Person das minderjährige Kind ihrer Partnerin oder ihres Partners adoptiert, so sind die Artikel 270–327*c* ZGB[^22] sinngemäss anwendbar.
+Hat eine Person das minderjährige Kind ihrer Partnerin oder ihres Partners adoptiert, so sind die Artikel 270–327*c* ZGB[^23] sinngemäss anwendbar.
 
-###### Art. 28[^23] Adoption und Fortpflanzungsmedizin
+###### Art. 28[^24] Adoption und Fortpflanzungsmedizin
 
 Personen, die in eingetragener Partnerschaft leben, sind weder zur gemeinschaftlichen Adoption noch zu fortpflanzungsmedizinischen Verfahren zugelassen.
 
@@ -272,7 +229,7 @@ Jede Partnerin oder jeder Partner kann die Auflösung der eingetragenen Partners
 
 ## 2. Abschnitt: Folgen
 
-###### Art. 30a[^24] Name
+###### Art. 30a[^25] Name
 
 Die Person, die ihren Namen bei der Eintragung der Partnerschaft geändert hat, behält diesen Namen nach der Auflösung; sie kann aber jederzeit gegenüber der Zivil- standsbeamtin oder dem Zivilstandsbeamten erklären, dass sie wieder ihren Ledignamen tragen will.
 
@@ -302,9 +259,29 @@ Die während der Dauer der eingetragenen Partnerschaft erworbenen Austrittsleist
 
 <sup>3</sup> Ferner kann eine Person angemessene Unterhaltsbeiträge verlangen, wenn sie durch die Auflösung der eingetragenen Partnerschaft in Bedürftigkeit gerät und der Partnerin oder dem Partner die Bezahlung von Unterhaltsbeiträgen nach den gesamten Umständen zugemutet werden kann.
 
-<sup>4</sup> Im Übrigen sind die Artikel 125 Absätze 2 und 3 sowie 126–134 ZGB[^25] sinngemäss anwendbar.[^26]
+<sup>4</sup> Im Übrigen sind die Artikel 125 Absätze 2 und 3 sowie 126–134 ZGB[^26] sinngemäss anwendbar.[^27]
 
-###### Art. 35[^27]
+# 4a. Kapitel: Umwandlung der eingetragenen Partnerschaft in eine Ehe[^28]
+
+###### Art. 35[^29] Umwandlungserklärung
+
+<sup>1</sup> Eingetragene Partnerinnen oder Partner können jederzeit gemeinsam vor jeder Zivilstandsbeamtin oder jedem Zivilstandsbeamten erklären, dass sie ihre eingetragene Partnerschaft in eine Ehe umwandeln wollen.
+
+<sup>2</sup> Sie müssen vor der Zivilstandsbeamtin oder dem Zivilstandsbeamten persönlich erscheinen, ihre Personalien und ihre eingetragene Partnerschaft mittels Dokumenten belegen und die Umwandlungserklärung unterzeichnen.
+
+<sup>3</sup> Auf Antrag wird die Umwandlungserklärung in Anwesenheit von zwei volljährigen und urteilsfähigen Zeuginnen oder Zeugen im Trauungslokal entgegengenommen.
+
+<sup>4</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
+
+###### Art. 35a[^30] Wirkungen der Umwandlungserklärung
+
+<sup>1</sup> Sobald die Umwandlungserklärung vorliegt, gelten die bisherigen eingetragenen Partnerinnen oder Partner als verheiratet.
+
+<sup>2</sup> Knüpft eine gesetzliche Bestimmung für Rechtswirkungen an die Dauer der Ehe an, so ist die Dauer der vorangegangenen eingetragenen Partnerschaft anzurechnen.
+
+<sup>3</sup> Der ordentliche Güterstand der Errungenschaftsbeteiligung gilt ab dem Zeitpunkt der Umwandlung, sofern nicht durch Vermögens- oder Ehevertrag etwas anderes vereinbart wurde.
+
+<sup>4</sup> Ein bestehender Vermögens- oder Ehevertrag bleibt nach der Umwandlung weiterhin gültig.
 
 # 5. Kapitel: Schlussbestimmungen
 
@@ -314,9 +291,9 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 ###### Art. 37 Koordination mit Änderungen anderer Erlasse
 
-### ...[^28]
+### …[^31]
 
-###### Art. 37a[^29] Übergangsbestimmung zur Änderung vom 30. September 2011
+###### Art. 37a[^32] Übergangsbestimmung zur Änderung vom 30. September 2011
 
 Wurde die Partnerschaft vor dem Inkrafttreten der Änderung vom 30. September 2011 des Zivilgesetzbuches eingetragen, so können die Partnerinnen oder Partner binnen Jahresfrist seit dem Inkrafttreten dieser Änderung gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten erklären, dass sie den Ledignamen der einen Partnerin oder des einen Partners als gemeinsamen Namen tragen wollen.
 
@@ -326,7 +303,7 @@ Wurde die Partnerschaft vor dem Inkrafttreten der Änderung vom 30. September 20
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2007[^30]
+Datum des Inkrafttretens: 1. Januar 2007[^33]
 
 Anhang
 
@@ -336,16 +313,16 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-...[^31]
+…[^34]
 
 [^1]: SR 101
 [^2]: BBl 2003 1288
-[^3]: Aufgehoben durch Anhang Ziff. 8 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), mit Wirkung seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^4]: Eingefügt durch Ziff. II 2 des BG vom 12. Juni 2009 (Unterbindung von Ehen bei rechtswidrigem Aufenthalt), in Kraft seit 1. Jan. 2011 (AS 2010 3057; BBl 2008 2467 2481).
-[^5]: Fassung gemäss Ziff. I 4 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs- heiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
-[^6]: Eingefügt durch Anhang Ziff. II 5 des BG vom 16. Dez. 2005 über Ausländerinnen und Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437; BBl 2002 3709).
-[^7]: Eingefügt durch Anhang Ziff. II 5 des BG vom 16. Dez. 2005 über Ausländerinnen und Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437; BBl 2002 3709).
-[^8]: Eingefügt durch Ziff. II 2 des BG vom 12. Juni 2009 (Unterbindung von Ehen bei rechtswidrigem Aufenthalt), in Kraft seit 1. Jan. 2011 (AS 2010 3057; BBl 2008 2467 2481).
+[^3]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^4]: AS 2021 747
+[^5]: Aufgehoben durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), mit Wirkung seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^6]: Aufgehoben durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), mit Wirkung seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^7]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^8]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
 [^9]: Eingefügt durch Anhang Ziff. II 5 des BG vom 16. Dez. 2005 über Ausländerinnen und Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437; BBl 2002 3709).
 [^10]: Eingefügt durch Ziff. I 4 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs- heiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
 [^11]: Eingefügt durch Ziff. I 4 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs- heiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
@@ -357,15 +334,18 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^17]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 [^18]: SR 210
 [^19]: Fassung des zweiten Satzes gemäss Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^20]: SR 210
-[^21]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^22]: SR 210
-[^23]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^24]: Eingefügt durch Ziff. II 2 des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^25]: SR 210
-[^26]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^27]: Aufgehoben durch Anhang 1 Ziff. II 4 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^28]: Die Koordinationsbestimmungen können unter AS 2005 5685 konsultiert werden.
-[^29]: Eingefügt durch Ziff. II 2 des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^30]: BRB vom 9. Dez. 2005
-[^31]: Die Änderungen können unter AS 2005 5685 konsultiert werden.
+[^20]: Aufgehoben durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), mit Wirkung seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^21]: SR 210
+[^22]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^23]: SR 210
+[^24]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^25]: Eingefügt durch Ziff. II 2 des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^26]: SR 210
+[^27]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^28]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^29]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^30]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^31]: Die Koordinationsbestimmungen können unter AS 2005 5685 konsultiert werden.
+[^32]: Eingefügt durch Ziff. II 2 des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^33]: BRB vom 9. Dez. 2005
+[^34]: Die Änderungen können unter AS 2005 5685 konsultiert werden.
