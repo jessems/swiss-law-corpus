@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "731.11"
-title: "Verordnung zum Gesetz über den Bevölkerungsschutz und den Zivilschutz im Kanton Basel-Landschaft"
+title: "Verordnung zum Bevölkerungsschutzgesetz im Kanton Basel-Landschaft"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/212896/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/221919/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3610"
 format: "pdf"
 ---
@@ -14,693 +14,534 @@ format: "pdf"
 1
 
 Verordnung
-zum Gesetz über den Bevölkerungsschutz und den
-Zivilschutz im Kanton Basel-Landschaft
-Vom 24. August 2004 (Stand 1. Februar 2018)
-
+zum Bevölkerungsschutzgesetz im Kanton BaselLandschaft (Vo BSG BL)
+Vom 31. Mai 2022 (Stand 1. Juli 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841),
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und das Gesetz über den Bevölkerungsschutz im Kanton BaselLandschaft vom 20. Mai 20212),
 beschliesst:
-
-1 Allgemeine Bestimmungen
+1 Allgemeine Bestimmung
 § 1
 Zuständiges Amt
 1
-Das Amt für Militär und Bevölkerungsschutz (AMB) ist für alle Aufgaben
-betreffend den Bevölkerungsschutz zuständig, soweit Gesetz und Verordnung
+Das Amt für Militär und Bevölkerungsschutz (AMB) ist für alle Aufgaben, die
+den Bevölkerungsschutz betreffen, zuständig, soweit Gesetz und Verordnung
 nichts anderes vorsehen.
-2
-Es arbeitet nach Möglichkeit mit den zuständigen Stellen der angrenzenden
-Kantone und Länder zusammen.
+
+2 Verpflichtung von Dritten
 § 2
-Koordinationskommission
+Für die Verpflichtung von Dritten zuständige Behörden
 1
-Der Regierungsrat setzt eine Koordinationskommission Bevölkerungsschutz
-ein.
+Ist die Einwohnergemeinde für die Bewältigung eines Ereignisses zuständig,
+liegt die Anordnungskompetenz für die Verpflichtung von Dritten bei folgenden
+Behörden:
+a.
+im Einsatz beim Gemeinderat sowie in dringenden Fällen beim kommunalen Führungsstab;
+b.
+für die Vorsorge, die Ausbildung und die Übungen beim Gemeinderat.
 2
-Die Koordinationskommission Bevölkerungsschutz setzt sich zusammen aus:
+Ist der Kanton für die Bewältigung eines Ereignisses zuständig, liegt die An ordnungskompetenz für die Verpflichtung von Dritten bei den folgenden Behörden:
 a.
-dem Leiter oder der Leiterin des AMB sowie der Abteilung Bevölkerungs schutz;
-b.
-Fachpersonen des Bevölkerungsschutzes aus den Direktionen, Gemeinden, Partnerorganisationen und Institutionen.
-3
-Die Koordinationskommission hat insbesondere folgende Aufgaben:
-a.
-Erarbeitung gemeinsamer Grundlagen, Planungs- und Ausführungsbestimmungen in Bezug auf Einsatz, Material und Ausbildung;
-b.
-Prüfung angehender Schadenplatzkommandanten und Schadenplatzkommandantinnen;
-c.
-Erfüllung weiterer vom Regierungsrat zugewiesener Aufgaben.
-1) GS 29.276, SGS 100
+im Einsatz beim Regierungsrat sowie in dringenden Fällen beim Kantonalen Führungsstab;
+1) SGS 100
+2) SGS 731
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 35.0217
+GS 2022.057
 
 731.11
 
 2
-4
+b.
 
-Die Kommission kann sich in Untergruppen gliedern.
+für die Vorsorge, die Ausbildung und die Übungen beim Regierungsrat.
 
-2 Bevölkerungsschutz
-2.1 Kantonale Führung
+3 Führungsstäbe
 § 3
-Stab Regierungsrat
+Gemeindeführungsstäbe sowie Regionale Führungsstäbe
 1
-Der Stab Regierungsrat setzt sich zusammen aus:
+Die Grundstruktur der Gemeindeführungsstäbe sowie der Regionalen Führungsstäbe gliedert sich wie folgt:
 a.
-dem Landschreiber oder der Landschreiberin;
+Stabsleitung;
 b.
-den Generalsekretären und Generalsekretärinnen;
+Führungsunterstützung;
 c.
-dem Leiter oder der Leiterin des Rechtsdienstes des Regierungsrates.
+Fachdienste.
 2
-Der Landschreiber oder die Landschreiberin leitet den Stab Regierungsrat.
-3
-Der Landschreiber oder die Landschreiberin untersteht dem Regierungspräsidenten oder der Regierungspräsidentin.
+Die strategische Führung der Einwohnergemeinde legt die Organisation ihres
+Gemeindeführungsstabs oder ihres Regionalen Führungsstabs im Einzelnen
+fest und wählt die Mitglieder.
 § 4
-Kantonaler Krisenstab
+Kantonaler Führungsstab (KFS)
 1
-Der Kantonale Krisenstab setzt sich zusammen aus:
-a.
-der Stabsleitung,
-b.
-der Führungsunterstützung,
-c.
-den Diensten,
-d.
-den Schadenplatzkommandanten und Schadenplatzkommandantinnen.
+Der KFS gliedert sich in 1 Element «Front Führung» und in 1 Element «Führung ab Hauptquartier».
 2
-Das Organigramm gemäss Anhang ist Bestandteil dieser Verordnung.
+Die Grundstruktur des Elements Front Führung gliedert sich wie folgt:
+a.
+Schadenplatzkommandantin oder Schadenplatzkommandant sowie deren
+oder dessen Stellvertretung;
+b.
+Führungsunterstützung;
+c.
+Fachdienste.
 3
-Der Leiter oder die Leiterin des Kantonalen Krisenstabes ist in der Regel mit
-dem Leiter oder der Leiterin des AMB identisch.
+Die Führung ab Hauptquartier gliedert sich wie folgt:
+a.
+Stabsleitung;
+b.
+Führungsunterstützung;
+c.
+Fachdienste.
 4
-Der Kantonale Krisenstab untersteht dem Vorsteher oder der Vorsteherin der
-Sicherheitsdirektion. *
-5
-Der Regierungsrat wählt die Mitglieder der Stabsleitung, die Dienstchefs und
-Dienstchefinnen sowie die Schadenplatzkommandanten und Schadenplatzkommandantinnen.
-6
-Die Dienstchefs und die Dienstchefinnen können im Einverständnis mit dem
-Leiter oder der Leiterin des Kantonalen Krisenstabs weitere Personen zur Mitarbeit in ihren Diensten beiziehen.
-7
-Das AMB ist zuständig für die Einsatzbereitschaft des Kantonalen Krisenstabs.
+Im Ereignisfall werden aus dem KFS Teilstäbe gebildet.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0217
-
-3
-
-731.11
-
-2.2 Kommunale Führung
+4 Kantonale Mittel / Einsatzverband Bevölkerungsschutz (EVB)
 § 5
-Gemeinde- und regionale Führungsstäbe
+Kantonale Mittel / EVB für die Ereignisbewältigung
 1
-Die Führungsstäbe der Gemeinden und der regionalen Verbünde gliedern
-sich mindestens in:
+Der Kanton verfügt insbesondere über die folgenden Mittel zur Bewältigung
+von Ereignissen:
 a.
-die Stabsleitung,
+«Kantonales Care-Team»;
 b.
-die Führungsunterstützung,
+«Kantonale Notfall-Hotline»;
 c.
-die Dienste,
+«Kantonales Personenmanagement-Team»;
 d.
-die Leitung Wirtschaftliche Landesversorgung.
-2
-Die Gemeinderäte oder die zuständigen Organe der regionalen Verbünde legen die Organisation ihres Führungsstabs fest und wählen die Mitglieder.
-2.3 Schadenplatzorganisation
-§ 6
-Schadenplatzkommando
-1
-Im Einsatzfall wird ein Schadenplatzkommando gebildet.
-2
-Das Schadenplatzkommando besteht in der Regel aus:
-a.
-dem Schadenplatzkommandanten oder der Schadenplatzkommandantin,
-b.
-der Führungsunterstützung,
-c.
-einem Chef oder einer Chefin Feuerwehr,
-d.
-einem Chef oder einer Chefin Polizei,
-e.
-einem Chef oder einer Chefin Sanität,
-f.
-einem Chef oder einer Chefin Zivilschutz und
-g.
-Spezialisten und Spezialistinnen.
+«Kantonale ABC-Wehr»;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.057
+
 3
-Der Schadenplatzkommandant oder die Schadenplatzkommandantin kann
-von der zuständigen Einsatzleitung oder dem zuständigen Führungsstab aufgeboten werden. Er oder sie bildet und führt das Schadenplatzkommando.
+
+731.11
+
+e.
+«Kantonale Öl-Wehr»;
+f.
+«Kantonale Rheinrettung»;
+g.
+«Kantonale Zivilschutzkompanie»;
+h.
+«Kantonales Ingenieur-Team»;
+i.
+«Kantonaler Helisupport Bevölkerungsschutz».
+2
+Er kann bei Bedarf weitere Mittel zur Bewältigung von Ereignissen schaffen.
+3
+Das AMB ist für die Einsatzbereitschaft der kantonalen Mittel nach Abs. 1 und
+2 zuständig.
 4
-Ist der zuständige Führungsstab im Einsatz, ist ihm der Schadenplatzkommandant oder die Schadenplatzkommandantin zur Zusammenarbeit zugewiesen.
-§ 7
-Schadenplatzkommandant / Schadenplatzkommandantin
+Es legt die Organisation der kantonalen Mittel nach Abs. 1 Bst. a–c sowie g–i
+und Abs. 2 fest.
+§ 6
+
+Einsatz der kantonalen Mittel bei Ereignisarten im Sinne des
+Bevölkerungsschutzgesetzes BL
 1
-Der Schadenplatzkommandant oder die Schadenplatzkommandantin:
-a.
-führt als Leiter oder Leiterin des Schadenplatzkommandos den Einsatz
-auf dem Schadenplatz,
-b.
-koordiniert die Mittel,
-c.
-legt den Einsatzschwerpunkt fest,
-d.
-stellt das Aufgebot weiterer Mittel sicher und
+Die kantonalen Mittel nach § 5 Abs. 1 und 2 werden zur Bewältigung von Er eignisarten im Sinne des Bevölkerungsschutzgesetzes BL eingesetzt.
+2
+Das Aufgebot erfolgt durch den KFS.
+§ 7
+Einsatz der kantonalen Mittel bei anderen Ereignissen
+1
+Die kantonalen Mittel nach § 5 Abs. 1 Bst. a–c sowie h und i und Abs. 2 können zur Bewältigung von Ereignisarten ausserhalb des Bevölkerungsschutzgesetzes BL eingesetzt werden.
+2
+Die Partnerorganisationen und die Führungsstäbe können beim AMB den
+Einsatz der kantonalen Mittel nach § 5 Abs. 1 Bst. a–c sowie h und i und
+Abs. 2 beantragen.
+3
+Das AMB entscheidet über den Einsatz der Mittel nach Abs. 2.
+4
+Die kantonalen Mittel sind der jeweiligen Einsatzleitung zugewiesen und werden durch die Einsatzoffizierin oder den Einsatzoffizier des EVB koordiniert.
+§ 8
+Kostentragung
+1
+Für den Einsatz des Kantonalen Care-Teams werden bei Ereignisarten im
+Sinne des Bevölkerungsschutzgesetzes BL keine Kosten erhoben.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 35.0217
+GS 2022.057
 
 4
 
 731.11
 
-e.
+5 Übergeordnete Führung
+§ 9
 
-stellt Unterstützungs- und Hilfsbegehren an die zuständigen Führungsstäbe.
+Festlegung einer übergeordneten Führung im Fall eines
+Grossereignisses
+1
+Zeichnet sich bei einem Ereignis ab, dass es sich zu einem Grossereignis
+nach § 3 des Bevölkerungsschutzgesetzes BL entwickeln kann oder ist bereits
+ein Grossereignis nach § 3 des Bevölkerungsschutzgesetzes BL eingetreten,
+sprechen sich die an der Ereignisbewältigung beteiligten Partnerorganisationen
+sowie die Stabsleitung des KFS hinsichtlich der Einsetzung einer übergeordneten Führung (KFS) für die Ereignisbewältigung ab.
 2
-Die Partnerorganisationen sind verpflichtet, dem AMB Kandidaten oder Kandidatinnen, die dem Anforderungsprofil entsprechen, für die Ausbildung als
-Schadenplatzkommandant oder Schadenplatzkommandantin vorzuschlagen.
+Die Absprache beinhaltet insbesondere eine gemeinsame Lagebeurteilung.
 3
-Der Regierungsrat ernennt auf Vorschlag der Koordinationskommission die
-Schadenplatzkommandanten und Schadenplatzkommandantinnen.
-2.4 Ausbildung
-§ 8
+Die Absprache schliesst mit dem Entscheid, ob eine übergeordnete Führung
+für die Ereignisbewältigung eingesetzt wird oder nicht.
+4
+Der Entscheid nach Abs. 3 soll nach Möglichkeit einvernehmlich getroffen
+werden.
+5
+Kommt kein einvernehmlicher Entscheid zustande, entscheidet die Stabsleitung des KFS.
+6
+Jede Vertreterin resp. jeder Vertreter der Polizei Basel-Landschaft, der Feuerwehr und der Sanität, die resp. der vor Ort für die Führung des Einsatzes seiner Organisation verantwortlich ist, sowie die Stabsleitung des KFS können
+eine Absprache einberufen.
+7
+An der Absprache nimmt jeweils 1 Vertreterin oder 1 Vertreter einer der in
+Abs. 6 erwähnten Organisationen sowie der Stabsleitung des KFS teil.
+
+6 Schadenplatzkommando und Schadenplatzkommandantinnen und
+Schadenplatzkommandanten
+§ 10
+
+Schadenplatzkommando und Schadenplatzkommandantinnen
+und Schadenplatzkommandanten
+1
+Das Schadenplatzkommando ist das Element Front Führung des KFS für die
+Bewältigung eines Ereignisses vor Ort.
+2
+Der Kanton stellt sicher, dass in der Regel 14 Schadenplatzkommandantinnen und Schadenplatzkommandanten einsatzbereit sind.
+3
+Die Partnerorganisationen stellen Angehörige ihrer Organisationen als Schadenplatzkommandantinnen und Schadenplatzkommandanten zur Verfügung.
+4
+Die Partnerorganisationen stellen die Nachfolge der aus ihrer Organisation
+stammenden Schadenplatzkommandantinnen und Schadenplatzkommandanten sicher.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.057
+
+5
+
+731.11
+
+§ 11
+
+Voraussetzungen für die Ernennung zur Schadenplatzkommandantin oder zum Schadenplatzkommandanten
+1
+Die Schadenplatzkommandantinnen und Schadenplatzkommandanten werden von ihrer Organisation nominiert.
+2
+Sie gehören der Führungsstufe 2 innerhalb ihrer Organisation an.
+3
+Sie absolvieren die bikantonale Ausbildung zur Schadenplatzkommandantin
+oder zum Schadenplatzkommandanten sowie den Lehrgang «Führung
+Grossereignis» der Feuerwehr Koordination Schweiz.
+§ 12
+
+Aufgaben und Kompetenzen einer Schadenplatzkommandantin
+oder eines Schadenplatzkommandaten
+1
+Die Schadenplatzkommandantin oder der Schadenplatzkommandant führt
+das Schadenplatzkommando.
+2
+Die Organisation des Schadenplatzkommandos sowie die Aufgaben und
+Kompetenzen einer Schadenplatzkommandantin oder eines Schadenplatzkommandanten werden geregelt:
+a.
+im Behelf Schadenplatzkommando der Kantone Basel-Stadt und BaselLandschaft; und
+b.
+in der Leistungsvereinbarung des Kantons mit den Schadenplatzkommandantinnen und den Schadenplatzkommandanten.
+
+7 Ausbildung, Grade und Beförderungen
+§ 13
 
 Ausbildung der Führungsstäbe und des Schadenplatzkommandos
 1
 Das AMB ist zuständig für:
 a.
-die Grundausbildung und die Weiterbildung der Führungsstäbe und der
-Schadenplatzkommandi;
+die Grundausbildung der Führungsstäbe sowie der Schadenplatzkommandi;
 b.
-die Fortbildung des Kantonalen Krisenstabs und der Schadenplatzkommandi.
-2.5 Versicherung
-§ 9
-Haftpflichtversicherung
-1
-Die Finanz- und Kirchendirektion sorgt für eine Haftpflichtversicherung, welche die Mitglieder der kantonalen Führung und alle Schutzdienstpflichtigen
-während Übungen, Kursen, Rapporten und Einsätzen ausreichend deckt.
-
-3 Alarmierung und Information
-§ 10
-
-Alarmierung der Stäbe, Einsatzdienste und Spezialisten/Spezialistinnen
-1
-Der Kanton stellt die Auslösung der Alarmierung der Leitungen der Stäbe und
-der Zivilschutzkompanien sowie die Alarmierung der Einsatzdienste, der Partnerorganisationen und der Spezialisten und Spezialistinnen sicher.
+die Fortbildung des KFS und der Schadenplatzkommandi.
 2
-Die Gemeinden sorgen für kompatible Alarmierungsmittel und betreiben für
-die nicht vom Kanton alarmierten Personen und Formationen eine Alarmierungsstelle.
-§ 11
-Warnung und Alarmierung der Gemeindebehörden
-1
-Die Gemeinden stellen die Warnung und Alarmierung ihrer Behörden nach
-den Vorgaben des Kantons sicher.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0217
-
-5
-
-731.11
-
-2
-
-Die Gemeinden werden durch die Alarmzentrale der Polizei Basel-Landschaft
-gewarnt und alarmiert.
-§ 12
-Alarmierung der Bevölkerung
-1
-Das AMB sorgt für ein Sirenennetz nach den Vorgaben des Bundes. Die
-Gemeinden sorgen für die ständige Betriebsbereitschaft und den Unterhalt der
-Alarmierungsmittel.
-2
-Die Sirenen sind kantonal, regional und einzeln auslösbar.
+Das AMB kann:
+a.
+Grundausbildungen für betriebliche Führungsstäbe anbieten;
+b.
+Fortbildungskurse für Gemeindeführungsstäbe sowie für betriebliche Führungsstäbe anbieten;
+c.
+Instruktionskurse, Stabs- und Einsatzübungen mit den Organisationen
+der Einwohnergemeinden und des Kantons durchführen.
 3
-Das AMB ist für die jährlich durchzuführenden Sirenenprobealarme gemäss
-den Weisungen des Bundes verantwortlich.
-4
-Die Alarmzentrale der Polizei Basel-Landschaft löst die Sirenenalarme auf
-Anweisung des Bundes, der zuständigen Einsatzleitung, des Schadenplatzkommandos oder des Führungsstabs aus.
-§ 13
-Information der Bevölkerung
-1
-Die Alarmzentrale beauftragt die Medien, unmittelbar nach Auslösung des Sirenenalarms die abgegebenen Verhaltensanweisungen und die Informationen
-über die Entwicklung von Schadenlagen zu verbreiten.
-2
-Die im Kanton tätigen Medien veröffentlichen behördliche Meldungen unverzüglich und unverändert.
-3
-Liegt die Verantwortung für die Bewältigung von Schadenlagen bei einer einzelnen Gemeinde oder einem Unternehmen, ist diese respektive dieses für die
-Information verantwortlich. In allen anderen Fällen und bei Auswirkungen von
-regionalem Interesse ist der Kanton für die Informationsführung zuständig.
-§ 14
-Einheitliche Telematik für die Führung
-1
-Sämtliche Führungsstäbe und Partnerorganisationen sowie weitere Stellen,
-deren Beizug für die Bewältigung von Katastrophen und Notlagen notwendig
-ist, müssen an das einheitliche Telematiksystem angeschlossen werden.
-
-4 Zivilschutz
-4.1 Organisation und Material der Zivilschutzkompanien
-§ 15
-Zivilschutzkompanien
-1
-Das AMB legt die Grundorganisation der Zivilschutzkompanien der Gemeinden und der regionalen Verbünde fest.
+Die Ausbildungen für betriebliche Führungsstäbe nach Abs. 2 sind kostenpflichtig.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 35.0217
+GS 2022.057
 
 6
 
 731.11
 
-§ 16
-Notwendiges Material
+§ 14
+Grade und Beförderungen
 1
-Das AMB erlässt technische Richtlinien für das notwendige Material der Zivilschutzkompanien.
-§ 17
-Material des Bundes
-1
-Das AMB erlässt Weisungen über Verteilung, Lagerung, Instandhaltung und
-Kontrolle des vom Bund finanzierten und ausgelieferten Materials.
-4.2 Ausbildung und Beförderungen
-§ 18
-Kantonale Kurse
-1
-Die Grundausbildung besteht aus einer 1-wöchigen allgemeinen und einer 2wöchigen funktionsbezogenen Ausbildung.
+Den Angehörigen des EVB wird entsprechend ihrer Ausbildung und ihrer
+Funktion im Bevölkerungsschutz ein Grad gemäss Anhang 1 zugewiesen.
 2
-Die Zusatzkurse für Spezialausbildungen dauern bis 5 Tage.
+Das AMB ist für die Zuweisung des Grades und für die Beförderungen zuständig.
 3
-Die Kaderausbildung pro Funktion dauert 10 Tage.
+Beförderungen dürfen nur vorgenommen werden, wenn die notwendigen
+Kurse erfolgreich absolviert wurden und eine entsprechende Bestätigung vorliegt.
 4
-Die Kader, Spezialisten und Spezialistinnen des Zivilschutzes haben jährlich
-mindestens 1 Weiterbildungstag zu absolvieren.
-5
-Das AMB kann nach Ausbildungskursen den Zivilschutzkommandanten und
-Zivilschutzkommandantinnen die Erfolgskontrolle der Angehörigen ihrer Kompanie zur Verfügung stellen.
-§ 19
-Kommunale Kurse
-1
-Die jährlichen Wiederholungskurse dauern für alle Funktionen 5 Tage.
-2
-Der Kadervorkurs dauert 2 bis 5 Tage.
-§ 20
-Ausbildungssteuerung
-1
-Das AMB überprüft jährlich das Erreichen der vereinbarten Leistungsziele.
-2
-Das AMB kontrolliert periodisch die Einsatzbereitschaft und die Planungsvorbereitungen der Zivilschutzkompanien der Gemeinden und der regionalen Verbünde.
-3
-Das AMB kann mit einem kurzfristigen Aufgebot die Alarmierung überprüfen.
-4
-Das AMB stellt den Gemeinderäten die Resultate der Überprüfungen zu.
-§ 21
-Beförderungen
-1
-Das AMB legt Funktionen und Grade in Absprache mit den Partnerorganisationen fest.
-2
-Beförderungen von Schutzdienstpflichtigen sind erst nach erfolgreicher Absolvierung der funktionsbezogenen Ausbildung möglich.
+Die Gradabzeichen sind an diejenigen der Schweizer Armee angelehnt. Es
+dürfen ohne Bewilligung des AMB keine weiteren oder andere Grade verliehen
+werden.
 
+8 Warnung, Alarmierung und Information
+§ 15
+
+Alarmierung der Stäbe, Einsatzdienste und Spezialistinnen und
+Spezialisten
+1
+Der Kanton stellt die Alarmierung der Leitung der Führungsstäbe und der Zivilschutzkompanien sowie der Einsatzdienste, der Partnerorganisationen und
+der Spezialistinnen und Spezialisten sicher.
+2
+Die Einwohnergemeinden sorgen für kompatible Alarmierungsmittel und betreiben für die nicht vom Kanton alarmierten Personen und Formationen eine
+Alarmierungsstelle.
+§ 16
+Warnung und Alarmierung der Einwohnergemeindebehörden
+1
+Die Einwohnergemeinden stellen die Warnung und Alarmierung ihrer Behörden nach den Vorgaben des Kantons sicher.
+2
+Die Einwohnergemeinden werden durch die Einsatzleitzentrale der Polizei
+Basel-Landschaft gewarnt und alarmiert.
+§ 17
+Alarmierung der Bevölkerung
+1
+Die Einsatzleitzentrale der Polizei Basel-Landschaft löst die Alarmierung im
+Auftrag der Führungsstäbe oder zuständigen Einsatzleitung für die Bevölkerung aus.
+2
+Die Alarmierung ist über die offiziellen Alarmierungssysteme zu verbreiten.
+§ 18
+
+Verhaltensanweisungen und Verhaltensempfehlungen an die
+Bevölkerung
+1
+Nach der Alarmierung der Bevölkerung sind Verhaltensanweisungen oder
+Verhaltensempfehlungen an die Bevölkerung zu verbreiten.
 * Änderungstabellen am Schluss des Erlasses
 
-GS 35.0217
+GS 2022.057
 
 7
 
 731.11
 
+Verhaltensanweisungen oder Verhaltensempfehlungen können auch ohne
+vorhergehende Alarmierung der Bevölkerung verbreitet werden.
 3
-
-Das AMB kann ausnahmsweise die Übernahme bestimmter Funktionen durch
-Schutzdienstpflichtige bewilligen, welche die entsprechende Ausbildung noch
-nicht absolviert haben.
+Die Einsatzleitzentrale der Polizei Basel-Landschaft verbreitet die Verhaltensanweisungen oder die Verhaltensempfehlungen an die Bevölkerung gemäss
+den Vorgaben der alarmierenden Stellen (§ 19 Abs. 1).
 4
-Die Gemeinden oder Gemeindeverbünde regeln das Verfahren der Auswahl
-und der Vorschlagserteilung zur funktionsbezogenen Ausbildung von Schutzdienstpflichtigen.
-4.3 Aufgebot und Kontrollführung
+Verhaltensanweisungen oder Verhaltensempfehlungen können bei Bedarf
+über weitere Kanäle verbreitet werden.
+5
+Die Medienschaffenden werden durch den KFS bedient.
+2
+
+§ 19
+
+Information der Bevölkerung sowie der Behörden der Nachbarländer bei Sirenentests
+1
+Die Sicherheitsdirektion gewährleistet bei Sirenentests die Information der
+Bevölkerung.
+2
+Sie stellt bei Sirenentests die Information der Behörden in den betroffenen
+Nachbarländern sicher.
+§ 20
+Zuständigkeit für Systemtests
+1
+Das AMB ist zuständig für die Durchführung der Systemtests.
+2
+Je nach Art der Systemtests wird das AMB durch die Gemeindeführungsstäbe oder Regionalen Führungsstäbe, die Zivilschutzorganisationen, die Feuerwehr und die Einsatzleitzentrale der Polizei Basel-Landschaft unterstützt.
+§ 21
+
+Alternative Alarmierungsdispositive bei Mängeln an Systemen
+zur Alarmierung der Bevölkerung im Ereignisfall
+1
+Im Falle von Mängeln an Systemen zur Alarmierung der Bevölkerung stellt
+das AMB mit Hilfe alternativer Alarmierungsdispositive die Alarmierung sicher,
+bis die Mängel behoben sind.
+
+9 Kulturgüterschutz
 § 22
-Vororientierung über Dienstleistungen
+Aufgaben der Einwohnergemeinden
 1
-Die aufbietende Stelle orientiert die Dienstleistenden im Vorjahr über die bevorstehenden Zivilschutzkurse. Diese Orientierung hat aber mindestens 3 Monate vor der Dienstleistung zu erfolgen.
-§ 23
-Einsätze zugunsten der Gemeinschaft
-1
-Die Gemeinden haben Gesuche für Einsätze zugunsten der Gemeinschaft
-dem AMB spätestens 1 Monat vor Aufgebot der Schutzdienstpflichtigen einzureichen.
+Die Einwohnergemeinden melden das von ihnen beschlossene Inventar zu
+den Kulturgütern von lokaler Bedeutung dem AMB.
 2
-Das AMB erlässt Weisungen über Einsätze zugunsten der Gemeinschaft.
-§ 24
-Kontrollführung
-1
-Das AMB ist zuständig für die Kontrollführung und erlässt hierfür Weisungen.
-2
-Die Einwohnerkontrollen der Gemeinden stellen die für den Zivilschutzschutz
-relevanten Daten den kantonalen Kontrollführungsorganen und den betroffenen Schutzdienstpflichtigen unentgeltlich zur Verfügung.
+Sie melden dem AMB jährlich allfällige Änderungen zum Kulturgüterschutzinventar.
 3
-Die Schutzdienstpflichtigen geben die für die Alarmierung notwendigen Daten
-ihrem Zivilschutzkommandanten oder ihrer Zivilschutzkommandantin und den
-Kontrollführungsorganen bekannt.
-§ 25
-Vorzeitige Entlassung
-1
-Das AMB ist zuständig für die Beurteilung von Gesuchen um vorzeitige Entlassung aus der Schutzdienstpflicht.
-2
-Es holt dazu die Stellungnahme des zuständigen Zivilschutzkommandanten
-oder der zuständigen Zivilschutzkommandantin ein.
-§ 26
-Ärztliche Beurteilung
-1
-Die aufbietenden Stellen haben einen Kursarzt oder eine Kursärztin zu bezeichnen, der die Dienstfähigkeit der Schutzdienstleistenden vor und während
-den Dienstleistungen zu beurteilen hat.
-2
-Das AMB erlässt hierfür Weisungen.
+Sie erstellen eine Gefahrenanalyse und eine Risikobeurteilung der Kulturgüter von lokaler Bedeutung.
+
 * Änderungstabellen am Schluss des Erlasses
 
-GS 35.0217
+GS 2022.057
+
+8
 
 731.11
 
-8
-4.4 Schutzbauten
-
-§ 27
-Projektgenehmigung und Kontrolle der Schutzbauten
+§ 23
+Aufgaben des Kantons
 1
-Die Bau- und Umweltschutzdirektion ist für die Projektgenehmigung und die
-Bauabnahme der neuen Schutzräume zuständig.
+Das AMB ist die zuständige Stelle für die Sicherung der Kulturgüter.
 2
-Die Gemeinden reichen die Projekte für Neuerrichtungen, Erneuerungen, wesentliche Änderungen und Umnutzungen von Schutzanlagen und Kulturgüterschutzräumen dem AMB zuhanden der zuständigen Stelle des Bundes zur Genehmigung ein.
-§ 27a * Schutzraumkataster
-1
-Der Kanton führt einen Schutzraumkataster.
-2
-Der Schutzraumkataster zeigt Lage, Eigentümer und Kontaktdaten der einzelnen Schutzräume, Anzahl Schutzplätze, Datum der letzten Kontrolle und Zustand auf.
+Es übernimmt in Zusammenarbeit mit weiteren Stellen die Umsetzung der
+Massnahmen im Bereich Kulturgüterschutz.
 3
-Der Schutzraumkataster wird über das kantonale Geoportal dem Amt für Militär und Bevölkerungsschutz, dem Bauinspektorat, den Zivilschutzorganisationen und Zivilschutzorganen zur Erfüllung ihrer gesetzlichen Aufgaben zugänglich gemacht.
-§ 28
-Periodische Schutzbautenkontrolle
-1
-Die Gemeinden kontrollieren die Schutzräume und die Kulturgüterschutzräume mindestens alle 5 Jahre.
-2
-Der Kanton kontrolliert die Schutzanlagen alle 7 Jahre.
-§ 29
-Steuerung und Ersatzbeiträge
-1
-Das AMB legt im Einverständnis mit den Gemeinden die Grenzen der Beurteilungsgebiete fest.
-2
-Sind in einem Beurteilungsgebiet (Gemeinde, Teil einer Gemeinde) für mindestens 100% der ständigen Wohnbevölkerung Schutzplätze vorhanden, die
-den vom Bundesrat festgelegten Mindestanforderungen entsprechen und abgenommen sind, können Ersatzbeiträge geleistet werden.
-3
-Das AMB überprüft den Deckungsgrad der Schutzplätze alle 5 Jahre.
+Es hat insbesondere folgende Aufgaben:
+a.
+Vollzug der kantonalen Belange des Kulturgüterschutzes;
+b.
+Sicherstellung der Zusammenarbeit mit der kantonalen Denkmalpflege,
+dem Amt für Kultur, den zuständigen Stellen des Bundes sowie weiteren
+Organisationen;
+c.
+Beaufsichtigung und Koordination des kommunalen Vollzugs der Massnahmen, insbesondere der Inventarisierung zum Schutz der Kulturgüter;
+d.
+Leitung und Koordination der Massnahmen für die Sicherstellungsdokumentationen, die Sicherheitskopien sowie die Bereitstellung von Kulturgüterschutzräumen;
+e.
+Aus- und Weiterbildung der Kulturgüterschutzspezialistinnen und Kulturgüterschutzspezialisten des Zivilschutzes.
 4
-Für die Aufhebung von Schutzräumen ist dem AMB ein Gesuch einzureichen.
-Für die Aufhebung von Schutzanlagen ist dem AMB ein Gesuch zuhanden des
-Bundes einzureichen.
-5
-Ausnahmen von der Pflicht zum Erstellen von Schutzplätzen kann das AMB
-nach den Vorgaben des Bundes bewilligen.
-§ 30 *
-
-…
+Die kantonale Denkmalpflege und das Amt für Kultur arbeiten für die Aufgabenerfüllung im Zusammenhang mit dem Kulturgüterschutz mit dem AMB zusammen.
+§ 24
+Informatikplattform
+1
+Der Kanton betreibt eine Informatikplattform für die Kulturgüter, die sich auf
+dem Kantonsgebiet befinden.
+2
+Die Informatikplattform enthält folgende Daten:
+a.
+Angaben zum Kulturgut;
+b.
+Angaben zum Standort des Kulturguts;
+c.
+Eigentümerin oder Eigentümer des Kulturguts;
+d.
+Kontaktdaten der verantwortlichen Person;
+e.
+Art der Gefährdung und Kurzdokumentation;
+f.
+zuständige Zivilschutzorganisation.
+3
+Die Zivilschutzorganisationen sowie das AMB erhalten Zugriff auf die Informatikplattform, soweit sie diesen zur Erfüllung ihrer Aufgaben benötigen.
+4
+Das AMB übernimmt die Verantwortung für die Informatikplattform des Kulturgüterschutzes.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 35.0217
+GS 2022.057
 
 9
 
 731.11
 
-§ 31
-Zuweisung der Bevölkerung
+10 Wirtschaftliche Landesversorgung
+§ 25
+
+Die oder der Delegierte für wirtschaftliche Landesversorgung /
+Bewältigung einer schweren Mangellage
 1
-In Gebieten mit besonderer Gefährdung haben die Gemeinden die Planung
-der Zuweisung der Einwohnerinnen und Einwohner zu den Schutzplätzen nach
-Vorgaben des AMB zu erstellen.
-§ 32
-Geschützte Patientenplätze
-1
-Das AMB legt in Absprache mit dem Kantonsarzt oder der Kantonsärztin und
-mit den Gemeinden fest, welche Spitäler und welche Gemeinden geschützte
-Patientenplätze und Behandlungsmöglichkeiten bereitzustellen haben.
-4.5 Ersatzbeiträge *
-§ 32a * Beitragshöhe, Ausrichtung
-1
-Die Höhe der Ersatzbeiträge beträgt:
-a.
-in Schutzräumen mit 1 bis 24 Schutzplätzen
-CHF 800 pro Schutzplatz;
-b.
-in Schutzräumen mit 25 bis 50 Schutzplätzen CHF 500 pro Schutzplatz;
-c.
-in Schutzräumen mit 51 oder mehr Schutzplätzen CHF 400 pro Schutzplatz.
+Die Leiterin oder der Leiter des KFS übernimmt die Funktion der oder des Delegierten für wirtschaftliche Landesversorgung.
 2
-Die Ersatzbeiträge sind dem Kanton zu entrichten.
-3
-Für Bauten, deren Baugesuch bis am 31. Dezember 2011 eingereicht worden
-ist, sind die Ersatzbeiträge der Standortgemeinde nach dem damals geltenden
-Tarif zu entrichten.
-§ 32b * Kantonaler Fonds Schutzraumbauten
-1
-Es besteht ein kantonaler Fonds betreffend nicht erstellte Schutzplätze und
-Erneuerung privater Schutzräume (kurz: Schutzplatzfonds).
-2
-Das AMB entrichtet Gemeinden sowie privaten Grundeigentümerinnen und
-Grundeigentümern auf deren Gesuch hin Beiträge aus dem Schutzplatzfonds,
-sofern keine Gelder im gemeindeeigenen Schutzplatzfonds mehr vorhanden
-sind, für:
+Sie oder er:
 a.
-Erstellung, Ausrüstung, Betrieb, Unterhalt und Erneuerung von öffentlichen Schutzräumen;
+stellt die Verbindung zur Delegierten oder zum Delegierten des Bundes
+für wirtschaftliche Landesversorgung und zu den zuständigen Stellen für
+die wirtschaftliche Landesversorgung auf Gemeindeebene sicher;
 b.
-Erneuerung von Belüftungsanlagen in privaten Schutzräumen.
-3
-Es besteht kein Rechtsanspruch auf Beiträge.
-§ 32c * Kommunale Fonds Schutzraumbauten
+sorgt im Falle einer schweren Mangellage auf kantonaler Ebene für den
+Vollzug der vom Bund übertragenen Aufgaben.
+§ 26
+Aufgaben der Einwohnergemeinden
 1
-Entnahmen der Gemeinden aus ihrem Fonds für Ersatzbeiträge für Schutzraumbauten bedürfen der Bewilligung des AMB.
+Die Einwohnergemeinden vollziehen die Massnahmen, die ihnen bei der Bewältigung einer schweren Mangellage im Rahmen der wirtschaftlichen Landesversorgung übertragen werden.
+2
+Sie erstellen eine Organisation, die den Vollzug der ihnen übertragenen
+Massnahmen ermöglicht.
+3
+Sie tragen die Kosten des Vollzugs.
+
+11 Versicherungsschutz
+§ 27
+Haftpflichtversicherung
+1
+Die Finanz- und Kirchendirektion sorgt für eine Haftpflichtversicherung, welche die Mitglieder des KFS während Übungen, Ausbildungen, Rapporten und
+Einsätzen ausreichend deckt.
+§ 28
+
+Versicherungsschutz für Personen, die Hilfeleistungen erbringen
+1
+Die Finanz- und Kirchendirektion sorgt für einen ausreichenden Versicherungsschutz für Personen, die aufgrund eines Aufgebots des Kantons Hilfeleistungen erbringen.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 35.0217
+GS 2022.057
 
 10
 
 731.11
 
-2
-
-Entnahmen sind zulässig für:
-a.
-Erstellung, Ausrüstung, Betrieb, Unterhalt und Erneuerung von öffentlichen Schutzräumen;
-b.
-Erneuerung von Belüftungsanlagen in privaten Schutzräumen;
-c.
-Deckung der Betriebs- und Unterhaltskosten von Schutzanlagen, soweit
-jene den jährlichen Pauschalbeitrag des Bundes übersteigen.
-3
-Sofern sich die öffentlichen Schutzräume und die Schutzanlagen in betriebsbereitem Zustand befinden, sind Entnahmen zulässig für:
-a.
-periodische Schutzraumkontrolle und periodische Anlagekontrolle;
-b.
-Alarmierungs- und Telematikeinrichtungen;
-c.
-Zivilschutzmaterial und Fahrzeuge.
-
-5 Kulturgüterschutz
-§ 33
-Kantonale Fachstelle für Kulturgüterschutz
-1
-Das AMB nimmt die Aufgaben einer kantonalen Fachstelle für Kulturgüterschutz wahr.
-2
-Die kantonale Fachstelle hat folgende Aufgaben:
-a.
-Sie vollzieht die kantonalen Belange des Kulturgüterschutzes;
-b.
-sie stellt die Zusammenarbeit mit der kantonalen Denkmalpflege, dem
-Amt für Kultur, der zuständigen Stelle des Bundes und den zielverwandten Organisationen sicher;
-c.
-sie beaufsichtigt und koordiniert den kommunalen Vollzug der Massnahmen, insbesondere der Inventarisierung, zum Schutz der Kulturgüter;
-d.
-sie genehmigt das Gesamtverzeichnis der Kulturgüter der Gemeinden;
-e.
-sie leitet und koordiniert die Massnahmen für die Sicherstellungsdokumentationen, die Sicherheitskopien sowie die Bereitstellung von Kulturgüterschutzräumen.
-§ 34
-Planungsunterlagen
-1
-Der Zivilschutz stellt den Partnerorganisationen die Planungsunterlagen
-betreffend den Schutz und die Evakuation der Kulturgüter zur Verfügung.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0217
-
-11
-
-731.11
-
-6 Wirtschaftliche Landesversorgung
-§ 35
-Wirtschaftliche Landesversorgung
-1
-Die kantonale Zentralstelle für wirtschaftliche Landesversorgung befindet sich
-beim AMB.
-2
-Die Gemeinden vollziehen die Massnahmen, die ihnen im Bereich der
-wirtschaftlichen Landesversorgung übertragen werden.
-3
-Die Gemeinden tragen die Kosten des Vollzugs.
-
-7 Schlussbestimmungen
-§ 36
+12 Haftung und Strafwesen
+§ 29
 Haftung
 1
 Für Schäden im Sinne der Bundesgesetzgebung über den Bevölkerungsschutz und den Zivilschutz, die nicht vom Bund oder von der kantonalen Haftpflichtversicherung übernommen werden, haftet die aufbietende Stelle.
-§ 37
+§ 30
 Zuständigkeiten im Strafwesen
 1
-Für Verwarnungen und Verzeigungen gegenüber Schutzdienstleistenden ist
-die aufbietende Stelle zuständig.
-2
 Für Verwarnungen und Verzeigungen gegenüber Dritten sind die zuständigen
 Ereignisdienste und Führungsstäbe verantwortlich.
-§ 38
-Aufhebung bisherigen Rechts
-1
-Es werden aufgehoben:
-a.
-die Verordnung vom 2. Dezember 19971) zum Gesetz über den zivilen
-Schutz der Bevölkerung und der Kulturgüter;
-b.
-das Reglement vom 18. Februar 1986 2) über die ärztliche Beurteilung der
-Schutzdienstpflichtigen.
-§ 39
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. September 2004 in Kraft.
-
-1) GS 32.981, SGS 731.11
-2) GS 29.218, SGS 731.111
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 35.0217
+GS 2022.057
+
+731.11
+
+11
+
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+31.05.2022
+
+01.07.2022
+
+Erlass
+
+Erstfassung
+
+GS 2022.057
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.057
 
 731.11
 
 12
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-24.08.2004
-
-01.09.2004
-
-Erlass
-
-Erstfassung
-
-GS 35.0217
-
-25.09.2012
-
-01.01.2012
-
-§ 30
-
-aufgehoben
-
-GS 37.1045
-
-25.09.2012
-
-01.01.2012
-
-Titel 4.5
-
-eingefügt
-
-GS 37.1045
-
-25.09.2012
-
-01.01.2012
-
-§ 32a
-
-eingefügt
-
-GS 37.1045
-
-25.09.2012
-
-01.01.2012
-
-§ 32b
-
-eingefügt
-
-GS 37.1045
-
-25.09.2012
-
-01.01.2012
-
-§ 32c
-
-eingefügt
-
-GS 37.1045
-
-15.01.2013
-
-01.03.2013
-
-§ 4 Abs. 4
-
-geändert
-
-wg. GS 38.12
-
-30.01.2018
-
-01.02.2018
-
-§ 27a
-
-eingefügt
-
-GS 2018.007
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0217
-
-731.11
-
-13
-
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -710,84 +551,118 @@ Publiziert mit
 
 Erlass
 
-24.08.2004
+31.05.2022
 
-01.09.2004
+01.07.2022
 
 Erstfassung
 
-GS 35.0217
-
-§ 4 Abs. 4
-
-15.01.2013
-
-01.03.2013
-
-geändert
-
-wg. GS 38.12
-
-§ 27a
-
-30.01.2018
-
-01.02.2018
-
-eingefügt
-
-GS 2018.007
-
-§ 30
-
-25.09.2012
-
-01.01.2012
-
-aufgehoben
-
-GS 37.1045
-
-Titel 4.5
-
-25.09.2012
-
-01.01.2012
-
-eingefügt
-
-GS 37.1045
-
-§ 32a
-
-25.09.2012
-
-01.01.2012
-
-eingefügt
-
-GS 37.1045
-
-§ 32b
-
-25.09.2012
-
-01.01.2012
-
-eingefügt
-
-GS 37.1045
-
-§ 32c
-
-25.09.2012
-
-01.01.2012
-
-eingefügt
-
-GS 37.1045
+GS 2022.057
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 35.0217
+GS 2022.057
+
+SGS 731.11 – Anhang 1
+Anhang 1 zur Verordnung zum Bevölkerungsschutzgesetz BL
+Bevölkerungsschutz Gradabzeichen
+Offiziere
+Stabsoffiziere
+
+Oberstleutnant
+Chef Operationen Einsatzverband
+Bevölkerungsschutz (EVB)
+
+Ausbildungschef Bevölkerungsschutz
+
+Major
+Einsatzoffizier Bevölkerungsschutz
+
+Stv Ausbildungschef Bevölkerungsschutz
+
+Ausbildungslehrgang
+Schpl Kdt
+Ausbildungslehrgang
+Führen von
+Grossereignissen FKS
+Instruktor
+Bevölkerungsschutz
+mehrjährige Erfahrung
+als Instr BevS
+
+Führungsstufe 2 einer
+Partnerorganisation
+Ausbildungslehrgang
+Schpl Kdt
+Instruktor BevS (mit
+Abschluss BABS),
+mehrjährige Erfahrung
+als Instr BevS oder
+Armee
+
+Subalternoffiziere
+Hauptmann
+Instruktor Bevölkerungsschutz
+(mit Abschluss BABS)
+
+Abschluss
+Ausbildungslehrgang
+für Instruktoren BABS
+
+1/3
+
+SGS 731.11 – Anhang 1
+Oberleutnant
+Instruktor Bevölkerungsschutz in
+Ausbildung
+
+Leiter Personenmanagement
+
+Leiter Einsatzlogistik
+
+Leutnant
+Instruktor Bevölkerungsschutz im
+Probedienst
+
+Offiziere Personenmanagement
+
+In Ausbildung zum
+Instruktor BevS (1
+abgeschlossene
+Fachrichtung)
+Ausbildungslehrgang
+Führen von
+Grossereignissen BL
+Abteilungsleiter
+Ausbildungs- und
+Einsatzlogistik AMB
+
+In Ausbildung zum
+Instruktor BevS (noch
+ohne abgeschlossene
+Fachrichtung)
+Ausbildung zum
+Systemführer IES
+
+Unteroffiziere
+Feldweibel
+
+Leiter Einsatzlogistik AMB
+
+Materialwart Einsatzlogistik
+
+Oder vergleichbare Funktion
+Zivilschutz
+
+2/3
+
+SGS 731.11 – Anhang 1
+Korporal
+Stv. Materialwart Einsatzlogistik
+
+Stv. Leiter Einsatzlogistik
+AMB
+Oder Vergleichbare
+Funktion Zivilschutz
+
+3/3
