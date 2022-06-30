@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "770.11"
 title: "Energiereglement"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/28702/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/220496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6079"
 format: "pdf"
 ---
 
 770.11
 Energiereglement (EnR)
-vom 05.11.2019 (Fassung in Kraft getreten am 01.01.2020)
+vom 05.11.2019 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Energiegesetz des Bundes vom 30. September 2016 (EnG);
@@ -90,7 +90,6 @@ werden, die über den Unterhalt und die Wartung oder kleinere Reparaturarbeiten 
 g) Umnutzung: Ein Bauteil gilt als «von der Umnutzung betroffen», wenn
 daran durch die Umnutzung die Temperaturdifferenz aufgrund der
 Standardnutzung verändert wird.
-
 2
 
 770.11
@@ -1193,6 +1192,66 @@ Die Finanzhilfe wird nach folgenden Grundsätzen festgelegt:
 a) Neubau/Erweiterung Wärmenetz: 40 Franken pro MWh/Jahr;
 b) Neubau/Erweiterung Wärmeerzeugungszentrale: 130 Franken pro
 MWh/Jahr.
+Art. 54a Ladestation für Elektrofahrzeuge
+1
+Förderbeiträge können gewährt werden, wenn die folgenden Bedingungen
+erfüllt sind:
+a) Die Ladestation muss fest installiert sein und einen privaten Parkplatz
+eines Ein- oder Mehrfamilienhauses, einschliesslich Stockwerkeigentum, ausrüsten.
+b) Die Nennleistung pro Ladestation muss mindestens 11 kW betragen.
+c) Der technische Anschluss der Anlage muss vom Verteilnetzbetreiber
+genehmigt werden.
+24
+
+770.11
+
+Energie – R
+
+d)
+
+Die Ladestation wird allein mit Strom aus erneuerbaren Energiequellen
+betrieben. Der Strom wird vor Ort erzeugt oder beim Elektrizitätsversorgungsunternehmen erworben.
+e) Die Anlage muss kontrolliert und mit einem Sicherheitsnachweis im
+Sinne der Verordnung des Bundesrats vom 7. November 2001 über
+elektrische Niederspannungsinstallationen (NIV) zum Betrieb freigegeben werden.
+f)
+Pro Wohneinheit kann nur eine Ladestation gefördert werden.
+2
+Die Finanzhilfe wird nach den folgenden Grundsätzen festgelegt:
+a) 500 Franken für eine Ladestation an einem neuen Parkplatz;
+b) 1000 Franken für eine Ladestation an einem bestehenden Parkplatz.
+3
+Die Massnahme gilt bis spätestens am 31. Dezember 2023 oder bis die dafür
+bereitgestellten Mittel aufgebraucht sind.
+Art. 54b Gebäudeenergieausweis der Kantone Plus (GEAK® Plus)
+1
+Förderbeiträge können gewährt werden, wenn die folgenden Bedingungen
+erfüllt sind:
+a) Die Baubewilligung für das Gebäude wurde vor dem Jahr 2000 ausgestellt.
+b) Der GEAK® Plus wird von einer Person ausgestellt, die sich auf der
+Liste der Expertinnen und Experten befindet, die von der GEAK®-Organisation zertifiziert sind.
+c) Der GEAK® Plus wird fachgerecht erstellt, von der zertifizierten Expertin oder vom zertifizierten Experten unterschrieben und in der
+GEAK®-Datenbank veröffentlicht.
+d) Der Bericht enthält neben dem Ausgangszustand mindestens zwei Varianten, wobei eine davon eine Gesamtsanierung abbildet.
+e) Die Offerte der zertifizierten Expertin oder des zertifizierten Experten
+muss mindestens eine einstündige Beratung bei der Übergabe des Berichts an die Eigentümerin oder den Eigentümer beinhalten.
+f)
+Bei mehreren Gebäude-Identifikationsnummern (eidgenössischer Gebäudeidentifikator, EGID) oder bei identischen Gebäuden kann der Förderbeitrag auf ein einziges Gesuch beschränkt werden.
+2
+Die Finanzhilfe wird nach den folgenden Grundsätzen festgelegt:
+a) 1000 Franken für ein Einfamilienhaus;
+b) 1500 Franken für alle anderen Gebäudekategorien.
+
+25
+
+770.11
+
+Energie – R
+
+Die Massnahme gilt bis spätestens am 31. Dezember 2024 oder bis die dafür
+bereitgestellten Mittel aufgebraucht sind.
+3
+
 Art. 55
 Besondere Vorhaben
 1
@@ -1204,12 +1263,7 @@ Entscheidungsverfahren
 1
 Nur für Massnahmen, die nicht von diesem Reglement und insbesondere
 von den Bestimmungen des Abschnitts 3 vorgeschrieben werden, können Finanzhilfen des Kantons gewährt werden.
-24
-
-770.11
-
-Energie – R
-
+2
 Für alle Anträge müssen die vom Amt herausgegebenen offiziellen kantonalen Formulare in zwei Exemplaren beim Amt eingereicht werden.
 3
 Über die Zusicherung von Finanzhilfen entscheidet das Amt unter Berücksichtigung der im Staatshaushalt zur Verfügung stehenden Mittel.
@@ -1224,8 +1278,6 @@ im Rahmen der im Staatshaushalt zur Verfügung stehenden Mittel ausgeführt.
 6
 Die Beitragsempfänger sind während fünf Jahren nach Inbetriebnahme der
 Anlagen verpflichtet, auf Verlangen des Amts Betriebsbilanzen für diese Anlagen vorzulegen.
-2
-
 Art. 57
 Analyse der Effizienz der Fördermassnahmen
 1
@@ -1234,6 +1286,13 @@ der laufenden Fördermassnahmen vor.
 2
 Gestützt auf den vom Amt erstellten Bericht beurteilt der Staatsrat, ob unter
 Berücksichtigung der verfügbaren finanziellen Mittel und der zu erreichenden energiepolitischen Ziele eine Anpassung der Fördermassnahmen erforderlich ist.
+
+26
+
+770.11
+
+Energie – R
+
 13
 
 Vollzugsbestimmungen
@@ -1249,13 +1308,6 @@ Im Rahmen der Vollzugskontrolle dieses Reglements erhebt das Amt bei
 Vorliegen von Mängeln eine Gebühr zwischen 80 und 500 Franken.
 2
 Das Amt legt die Gebühren aufgrund des Umfangs und des Schwierigkeitsgrads der Dossiers sowie der zur Prüfung der Dossiers benötigten Zeit fest.
-
-25
-
-770.11
-
-Energie – R
-
 A1
 
 ANHANG 1 – Berechnung des gewichteten jährlichen
@@ -1303,6 +1355,17 @@ III
 Verwaltung
 
 40 kWh/m²
+
+27
+
+770.11
+
+Energie – R
+Gebäudekategorie
+
+Bezeichnung
+
+Grenzwert EHWLK
 
 IV
 
@@ -1361,12 +1424,6 @@ keine Anforderung
 * Die Grenzwerte berücksichtigen nicht den Warmwasserbedarf.
 ** Die Nutzung der Abwärme aus Fortluft sowie aus Bade- und Duschwasser
 muss optimiert werden.
-26
-
-770.11
-
-Energie – R
-
 A3
 
 ANHANG 3 – Standardlösungskombinationen aus Gebäudehülle
@@ -1391,9 +1448,10 @@ D
 1.
 
 U-Wert opake Bauteile gegen aussen:
+0,17 W/(m²·K); U-Wert Fenster: 1,00
+W/(m²·K); kontrollierte Lüftung (Aussen- und Fortluft)
+
 ⊠
-0,17 W/(m²·K); U-Wert Fenster: 1,00 W/
-(m²·K); kontrollierte Lüftung (Aussenund Fortluft)
 
 ⊠
 
@@ -1404,64 +1462,77 @@ U-Wert opake Bauteile gegen aussen:
 2.
 
 U-Wert opake Bauteile gegen aussen:
-(⊠) (⊠) (⊠) (⊠) ⊠
-0,17 W/(m²·K); U-Wert Fenster: 1,00 W/
-(m²·K); thermische Solaranlage für
+0,17 W/(m²·K); U-Wert Fenster: 1,00
+W/(m²·K); thermische Solaranlage für
 Wassererwärmung, Kollektorfläche
 mind. 2 % der EBF
+
+(⊠) (⊠) (⊠) (⊠) ⊠
 
 3.
 
 U-Wert opake Bauteile gegen aussen:
-⊠
-0,15 W/(m²·K); U-Wert Fenster: 1,00 W/
-(m²·K);
-
-4.
-
-U-Wert opake Bauteile gegen aussen:
-(⊠) (⊠) (⊠) ⊠
-0,15 W/(m²·K); U-Wert Fenster: 0,80 W/
-(m²·K);
-
-5.
-
-U-Wert opake Bauteile gegen aussen:
-(⊠) (⊠) (⊠) (⊠) (⊠) ⊠
-0,15 W/(m²·K); U-Wert Fenster: 1,00 W/
-(m²·K); kontrollierte Lüftung (Aussenund Fortluft); thermische Solaranlage für
-Wassererwärmung, Kollektorfläche
-mind. 2 % der EBF
-
-6.
-
-U-Wert opake Bauteile gegen aussen:
-(⊠) (⊠) (⊠) (⊠) (⊠) (⊠) ⊠
-0,15 W/(m²·K); U-Wert Fenster: 0,80 W/
-(m²·K); kontrollierte Lüftung (Aussenund Fortluft); thermische Solaranlage für
-Wassererwärmung, Kollektorfläche
-mind. 7 % der EBF
+0,15 W/(m²·K); U-Wert Fenster: 1,00
+W/(m²·K);
 
 ⊠
+
+28
+
+⊠
+
+⊠
+
+E
 
 F
 
 G
 
-⊠
+770.11
+
+Energie – R
+Gebäudehülle – Anforderungen
+
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+G
+
+4.
+
+U-Wert opake Bauteile gegen aussen:
+0,15 W/(m²·K); U-Wert Fenster: 0,80
+W/(m²·K);
+
+(⊠) (⊠) (⊠) ⊠
+
+5.
+
+U-Wert opake Bauteile gegen aussen:
+(⊠) (⊠) (⊠) (⊠) (⊠) ⊠
+0,15 W/(m²·K); U-Wert Fenster: 1,00
+W/(m²·K); kontrollierte Lüftung (Aussen- und Fortluft); thermische Solaranlage für Wassererwärmung, Kollektorfläche mind. 2 % der EBF
+
+6.
+
+U-Wert opake Bauteile gegen aussen:
+(⊠) (⊠) (⊠) (⊠) (⊠) (⊠) ⊠
+0,15 W/(m²·K); U-Wert Fenster: 0,80
+W/(m²·K); kontrollierte Lüftung (Aussen- und Fortluft); thermische Solaranlage für Wassererwärmung, Kollektorfläche mind. 7 % der EBF
 
 Standardlösungskombinationen:
 A = elektrische Wärmepumpe – Erdsonde oder Wasser
 B = Automatische Holzfeuerung
-
-27
-
-E
-
-770.11
-
-Energie – R
-
 C = Fernwärme aus KVA, ARA oder erneuerbaren Energien
 D = elektrische Wärmepumpe – Aussenluft
 E = Stückholzfeuerung
@@ -1476,10 +1547,19 @@ Zusätzliche Bedingungen:
 a) Die Jahresarbeitszahl für gasbetriebene Wärmepumpen muss mindestens 1,4 betragen.
 b) Der Wirkungsgrad der Wärmerückgewinnung bei einer kontrollierten
 Wohnungslüftung muss mindestens 80 % betragen.
-c) Fernwärme: Anschluss an ein Netz mit Wärme aus KVA, ARA, oder
-erneuerbaren Energien, sofern der fossile Anteil höchstens 30 % beträgt.
+
+29
+
+770.11
+
+Energie – R
+
+c)
+
 A4
 
+Fernwärme: Anschluss an ein Netz mit Wärme aus KVA, ARA, oder
+erneuerbaren Energien, sofern der fossile Anteil höchstens 30 % beträgt.
 ANHANG 4 – Standardlösungen für den Wärmeerzeugerersatz
 in Wohnbauten (Art. 15 Abs. 2 Bst. a)
 
@@ -1492,19 +1572,9 @@ a) kompletter Fensterersatz entlang der thermischen Gebäudehülle – Bedingung
 b) Dämmung der Fassade – Bedingung: U ≤ 0,20 W/(m²·K);
 c) Dämmung des Dachs – Bedingung: U ≤ 0,20 W/(m²·K);
 d) Einbau einer thermischen Solaranlage für die Wassererwärmung – Bedingung: Kollektorfläche ≥ 2 % der Energiebezugsfläche;
-e)
-
-Einbau einer kontrollierten Wohnungslüftungsanlage mit Wärmerückgewinnung. Der Wirkungsgrad der Wärmerückgewinnung muss mindestens 70 % betragen;
-28
-
-770.11
-
-Energie – R
-
+e) Einbau einer kontrollierten Wohnungslüftungsanlage mit Wärmerückgewinnung. Der Wirkungsgrad der Wärmerückgewinnung muss mindestens 70 % betragen;
 f)
-
 Einbau eines Wärmepumpenboilers.
-
 Art. A4-2
 1
 Eine der folgenden Standardlösungen wird für den Ersatz des Wärmeerzeugers gewählt:
@@ -1515,10 +1585,21 @@ Photovoltaikanlage. Bedingung: Leistung der Photovoltaikanlage ≥ 5
 Wp/m² Energiebezugsfläche;
 d) Mit erneuerbaren Energien automatisch betriebener Grundlast-Wärmeerzeuger mit bivalent betriebenem fossilem Spitzenlastkessel – Bedingung: Der Grundlast-Wärmeerzeuger wird mit erneuerbaren Energien
 betrieben (Holzschnitzel, Pellets, Erdwärme, Grundwasser oder Aussenluft) und deckt mindestens 50 % des Wärmebedarfs;
-e) Einbau einer Wärmepumpe für Heizung und Wassererwärmung;
+
+30
+
+770.11
+
+Energie – R
+
+e)
 f)
+g)
+
+Einbau einer Wärmepumpe für Heizung und Wassererwärmung;
 Einbau einer automatischen Holzfeuerung für Heizung und Wassererwärmung;
-g) Bezug von erneuerbaren gasförmigen oder flüssigen Brennstoffen mithilfe von Zertifikaten. Diese Ersatzlösung ist nur zulässig, wenn die Bedingungen nach Artikel A4-3 erfüllt sind.
+Bezug von erneuerbaren gasförmigen oder flüssigen Brennstoffen mithilfe von Zertifikaten. Diese Ersatzlösung ist nur zulässig, wenn die Bedingungen nach Artikel A4-3 erfüllt sind.
+
 Art. A4-3
 1
 Für den Bezug von erneuerbaren gasförmigen oder flüssigen Brennstoffen
@@ -1528,16 +1609,7 @@ Treibhausgasinventar der Schweiz im laufenden oder in einem der beiden Vorjahre 
 b) Die Brennstoffe stammen nicht aus dem Lebensmittel- oder Energiepflanzenanbau.
 c) Die Zertifikate werden von anerkannten Stellen ausgestellt.
 d) Die Bilanzierung wird von einer anerkannten, zentralen Stelle vorgenommen, deren Daten öffentlich einsehbar sind.
-
-29
-
-770.11
-
-Energie – R
-
-e)
-
-Die Zertifikate für die gesamte Lebensdauer des Heizkessels von zwanzig Jahren werden einmalig im Rahmen des Baubewilligungsverfahrens
+e) Die Zertifikate für die gesamte Lebensdauer des Heizkessels von zwanzig Jahren werden einmalig im Rahmen des Baubewilligungsverfahrens
 für den Wärmeerzeugerersatz vorgelegt.
 f)
 Die zu erwerbenden Zertifikate in kWh werden wie folgt berechnet:
@@ -1553,6 +1625,12 @@ und Warmwasser- und Wärmespeichern (Art. 17 Abs. 1)
 Art. A5-1
 1
 Wassererwärmer und Warmwasser- und Wärmespeicher, für die nach Bundesrecht keine energetischen Anforderungen bestehen, müssen bezüglich allseitiger Wärmedämmung die folgenden Dämmstärken einhalten:
+
+31
+
+770.11
+
+Energie – R
 Speicherinhalt in Litern Dämmstärke
 
 Dämmstärke
@@ -1627,14 +1705,6 @@ bei λ ≤ 0,03 W/
 60 mm
 
 50 mm
-30
-
-770.11
-
-Energie – R
-Rohrnennweite Rohrnennweite Dämmstärke
-
-Dämmstärke
 
 65 – 80
 
@@ -1716,6 +1786,18 @@ Flexible Rohre sowie Doppelrohre
 0,22 W/(m·K)
 
 0,27 W/(m·K)
+32
+
+770.11
+
+Energie – R
+DN
+
+Zoll
+
+Starre Rohre
+
+Flexible Rohre sowie Doppelrohre
 
 65
 
@@ -1773,7 +1855,7 @@ Flexible Rohre sowie Doppelrohre
 
 0,40 W/(m·K)
 
-31
+33
 
 770.11
 
@@ -1781,29 +1863,53 @@ Energie – R
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 05.11.2019
+14.06.2022
+14.06.2022
 
 Berührtes Element
 Erlass
+Art. 54a
+Art. 54b
 
 Änderungstyp
 Grunderlass
+eingefügt
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2020
+01.07.2022
+01.07.2022
+
+Quelle (ASF seit 2002)
 2019_095
+2022_071
+2022_071
+
+Inkrafttreten
+01.01.2020
+01.07.2022
+01.07.2022
+
+Quelle (ASF seit 2002)
+2019_095
+2022_071
+2022_071
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 54a
+Art. 54b
 
 Änderungstyp
 Grunderlass
+eingefügt
+eingefügt
 
 Beschluss
 05.11.2019
+14.06.2022
+14.06.2022
 
-32
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2020
-2019_095
+34

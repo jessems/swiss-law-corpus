@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.11"
 title: "Energiereglement"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.11/versions/6413/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.11/versions/7506/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6079"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'énergie
 
 (REn)
 
-du 05.11.2019 (version entrée en vigueur le 01.01.2020)
+du 05.11.2019 (version entrée en vigueur le 01.07.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -655,6 +655,42 @@ Arrête:
 - a) nouvelle construction/extension du réseau de chauffage: 40 francs par MWh/an;
 - b) nouvelle construction/extension de l'installation de production de chaleur: 130 francs par MWh/an.
 
+###### Art. 54a Borne de recharge pour véhicules électriques
+
+<sup>1</sup> Pour que la mesure soit subventionnable, les conditions suivantes doivent être respectées:
+
+- a) la borne de recharge doit équiper de manière permanente une place de parc privée pour un bâtiment d'habitation individuel ou collectif, propriété par étages inclue;
+- b) la puissance installée par borne doit être au moins de 11 kW;
+- c) le raccordement technique de l'installation doit être validée par le gestionnaire du réseau électrique;
+- d) la borne de recharge est alimentée uniquement par de l'électricité provenant d'une source renouvelable, produite sur site ou acquise auprès du distributeur d'électricité;
+- e) l'installation doit être vérifiée et approuvée par un rapport de sécurité au sens de l'ordonnance fédérale du 7 novembre 2001 sur les installations électriques à basse tension (ordonnance sur les installations à basse tension, OIBT);
+- f) une seule borne de recharge par unité de logement peut bénéficier de la subvention.
+
+<sup>2</sup> L'aide financière est fixée selon les principes suivants:
+
+- a) 500 francs pour une borne de recharge destinée à une nouvelle place de parc;
+- b) 1000 francs pour une borne de recharge destinée à une place de parc existante.
+
+<sup>3</sup> La mesure est applicable au plus tard jusqu'au 31 décembre 2023, ou à épuisement des disponibilités financières qui lui sont dédiées.
+
+###### Art. 54b Certificat énergétique cantonal des bâtiments Plus (CECB® Plus)
+
+<sup>1</sup> Pour que la mesure soit subventionnable, les conditions suivantes doivent être respectées:
+
+- a) le bâtiment doit avoir été au bénéfice d'une autorisation de construire avant l'année 2000;
+- b) l'auteur du CECB® Plus doit faire partie de la liste des experts certifiés par l'organisme CECB®;
+- c) le CECB® Plus doit être réalisé dans les règles de l'art, signé par l'expert certifié et publié sur la base CECB®;
+- d) le rapport doit comprendre, en plus de l'état initial, au minimum deux variantes dont l'une présente une rénovation complète du bâtiment;
+- e) l'offre de l'expert certifié doit comprendre au minimum une heure de conseils à la restitution du rapport au propriétaire;
+- f) dans le cas de numéros d'identification du bâtiment multiples (identificateur fédéral de bâtiment EGID) ou dans le cas de bâtiments identiques, la subvention peut être limitée à une seule demande.
+
+<sup>2</sup> L'aide financière est fixée selon les principes suivants:
+
+- a) 1000 francs pour un habitat individuel;
+- b) 1500 francs pour toute autre catégorie.
+
+<sup>3</sup> La mesure est applicable au plus tard jusqu'au 31 décembre 2024, ou à épuisement des disponibilités financières qui lui sont dédiées.
+
 ###### Art. 55 Projets particuliers
 
 <sup>1</sup> Sur la base d'une analyse et d'un rapport délivrés par le Service, le Conseil d'Etat est compétent pour décider de l'octroi d'aides financières pour des projets particuliers présentant un intérêt en vue de la réalisation des objectifs de la politique énergétique du canton.
@@ -866,12 +902,16 @@ G = Producteur de chaleur à combustibles fossiles
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 05.11.2019 | Acte | acte de base | 01.01.2020 | 2019_095 |
+| 14.06.2022 | Art. 54a | introduit | 01.07.2022 | 2022_071 |
+| 14.06.2022 | Art. 54b | introduit | 01.07.2022 | 2022_071 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 05.11.2019 | 01.01.2020 | 2019_095 |
+| Art. 54a | introduit | 14.06.2022 | 01.07.2022 | 2022_071 |
+| Art. 54b | introduit | 14.06.2022 | 01.07.2022 | 2022_071 |
 
 [^1]: Note d'auteur: Modèle d'encouragement harmonisé des cantons, approuvé le 21 août 2015 par la Conférence des directeurs cantonaux de l'énergie.
 [^2]: Note d'auteur: SRE = surface de référence énergétique.
