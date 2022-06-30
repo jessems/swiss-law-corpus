@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III E/1"
 title: "Gesetz über die Einführung des Schweizerischen Strafgesetzbuches im Kanton Glarus"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20E/1/versions/1661/show_as_json"
+version: "2022-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20E/1/versions/2284/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6962"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Einführung des Schweizerischen Strafgesetzbuches im Kanton Gla
 
 (Einführungsgesetz zum Schweizerischen Strafgesetzbuch; EG StGB)
 
-Vom 02.05.1965 (Stand 01.09.2014)
+Vom 02.05.1965 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 2. Mai 1965)
 
@@ -27,9 +27,7 @@ Vom 02.05.1965 (Stand 01.09.2014)
 
 <sup>1</sup> Auf die noch dem kantonalen Strafrecht verbleibenden Übertretungstatbestände finden die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches und des Bundesgesetzes über das Jugendstrafrecht Anwendung, wobei die besonderen Strafbestimmungen des kantonalen Rechts vorbehalten bleiben. \*
 
-###### Art. 2 \* Busse statt Haft
-
-<sup>1</sup> Die Haft wird in den Strafbestimmungen sämtlicher kantonaler Erlasse aufgehoben und, wo neben dieser nicht bereits eine Busse angedroht wird, durch Busse ersetzt.
+###### Art. 2 \* …
 
 ###### Art. 3 Fahrlässigkeit
 
@@ -39,13 +37,13 @@ Vom 02.05.1965 (Stand 01.09.2014)
 
 <sup>1</sup> Landsgemeinde, Landrat und Regierungsrat sind befugt, in den Gesetzen, Beschlüssen, Verordnungen und Reglementen Strafbestimmungen über die Widerhandlungen gegen die Bestimmungen dieser Erlasse aufzunehmen, ebenso die Gemeinden in bezug auf die Gemeindeerlasse.
 
-<sup>2</sup> Diese Strafbestimmungen lauten auf Haft oder Busse.
+<sup>2</sup> Diese Strafbestimmungen lauten auf Busse. \*
 
 ## 1.2. Einzelne Übertretungen
 
 ###### Art. 5 \* Nichtbefolgen von Anordnungen, Verfahrensdisziplin
 
-<sup>1</sup> Wer den Anordnungen, die Behörden oder Angestellte des Kantons sowie der Gemeinden erlassen, nicht nachkommt, diesen gegenüber den Geschäftsgang stört oder den Anstand verletzt, wird mit Busse bestraft.
+<sup>1</sup> Wer mündlichen Anordnungen, die Behörden oder Angestellte des Kantons sowie der Gemeinden erlassen, nicht nachkommt, diesen gegenüber den Geschäftsgang stört oder den Anstand verletzt, wird mit Busse bestraft. \*
 
 ###### Art. 6 \* Nichtangabe des Namens
 
@@ -140,9 +138,13 @@ Vom 02.05.1965 (Stand 01.09.2014)
 
 # 4. Straf- und Massnahmenvollzug \*
 
-###### Art. 26 \* Meldepflicht und Vollzugsbeginn
+###### Art. 26 \* Urteilszustellung und Vollzugsbeginn \*
 
-<sup>1</sup> Sind Vollzugsvorkehren zu treffen, gehen die für den Vollzug massgeblichen Strafakten samt den rechtskräftigen Urteilen, Verfügungen und Beschlüssen an die für den Vollzug zuständige Verwaltungsbehörde. \*
+<sup>1</sup> Die Gerichte stellen der für den Vollzug zuständigen Verwaltungsbehörde das rechtskräftige Urteil zu. Sie melden ihr den Rechtsspruch umgehend, wenn der verurteilten Person die Freiheit bereits entzogen ist oder vorsorgliche Massnahmen zu prüfen sind. \*
+
+<sup>1a</sup> Die Staats- und Jugendanwaltschaft stellt der für den Vollzug zuständigen Verwaltungsbehörde den rechtskräftigen Strafbefehl zu, wenn eine unbedingte Freiheitsstrafe, Bewährungshilfe oder eine Weisung angeordnet wurde. \*
+
+<sup>1b</sup> Die Gerichte sowie die Staats- und Jugendanwaltschaft legen ihren Strafentscheiden allfällige Gutachten und Berichte sowie weitere Unterlagen bei, soweit diese für den Vollzug geeignet und notwendig sind. \*
 
 <sup>2</sup> Der Vollzug von freiheitsbeschränkenden Strafen und Mass nahmen in einer geeigneten Anstalt ist nach Eintritt der Rechtskraft so rasch als möglich einzuleiten.
 
@@ -150,9 +152,17 @@ Vom 02.05.1965 (Stand 01.09.2014)
 
 ###### Art. 26a \* Vorzeitiger Straf- und Massnahmenvollzug
 
-<sup>1</sup> Die Strafbehörde kann der beschuldigten Person bewilligen, Freiheitsstrafen und freiheitsentziehende Massnahmen vorzeitig anzutreten (Art. 58 und 75 StGB), sofern der Stand des Verfahrens es erlaubt. \*
+<sup>1</sup> … \*
+
+<sup>1a</sup> Die Bewilligung des vorzeitigen stationären Massnahmenvollzugs durch die Verfahrensleitung bedarf der Zustimmung der für den Vollzug zuständigen Verwaltungsbehörde. \*
 
 <sup>2</sup> Die Strafbehörde erteilt der zuständigen Vollzugsbehörde die nötigen Anweisungen für den vorzeitigen Vollzug. \*
+
+###### Art. 26b \* Haft- und Straferstehungsfähigkeit
+
+<sup>1</sup> Die einweisende Behörde entscheidet im Zweifelsfall oder bei entsprechender Indikation über die Haft- oder Straferstehungsfähigkeit einer betroffenen Person.
+
+<sup>2</sup> Sie stützt sich dabei auf den Befund und die allfällige Empfehlung einer medizinischen Fachperson.
 
 ###### Art. 27 \* Aufschub
 
@@ -235,7 +245,9 @@ Vom 02.05.1965 (Stand 01.09.2014)
 
 <sup>2</sup> Die Verfügung erfolgt aufgrund einer umfassenden Würdigung, insbesondere der objektiven Schwere der disziplinarischen Verfehlung, des bisherigen Verhaltens im Vollzug und der Beweggründe. Die Massnahme soll geeignet sein künftige Verstösse gegen die Anstaltsdisziplin zu verhindern. Das Verhängen von kollektiven Disziplinarmassnahmen ist unzulässig.
 
-<sup>3</sup> Die von einer Disziplinarmassnahme betroffene Person kann gegen Disziplinarverfügungen innert 48 Stunden seit der Eröffnung entsprechend den Bestimmungen des Verwaltungsrechtspflegegesetzes[^2] Beschwerde erheben.
+<sup>3</sup> Die von einer Disziplinarmassnahme betroffene Person kann gegen Disziplinarverfügungen innert zwei Tagen seit der Eröffnung Beschwerde erheben. \*
+
+<sup>4</sup> Dieser kommt keine aufschiebende Wirkung zu, es sei denn, diese werde von der Beschwerdeinstanz angeordnet. Im Übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz[^2]. \*
 
 ###### Art. 29f \*
 
@@ -279,7 +291,19 @@ Vom 02.05.1965 (Stand 01.09.2014)
 
 <sup>3</sup> Beschwerden haben keine aufschiebende Wirkung, es sei denn, diese werden von der Beschwerdeinstanz angeordnet.
 
+<sup>3a</sup> Erachtet die zuständige Vollzugsbehörde die Aufhebung einer therapeutischen Massnahme nach Artikel 56 ff. StGB und gleichzeitig die nachträgliche Anordnung einer anderen strafrechtlichen Sanktion als angezeigt, beantragt sie dies beim Kantonsgericht. Dieses entscheidet auch über die Aufhebung der therapeutischen Massnahme. Die Staats- und Jugendanwaltschaft hat die Rechte einer Partei. Die zuständige Vollzugsbehörde nimmt die rechtserheblichen Abklärungen vor, die für den Entscheid von Bedeutung sein können. \*
+
+<sup>3b</sup> Erstinstanzliche Entscheide des zuständigen Departements unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht; es kann auch die Angemessenheit eines Entscheides überprüfen. \*
+
 <sup>4</sup> Verfügungen, denen von Gesetzes wegen, auf Antrag der Vollzugsbehörden oder der verurteilten Person ein Entscheid einer richterlichen Behörde folgt, sind nicht auf dem Weg der Verwaltungsrechtspflege anfechtbar.
+
+###### Art. 32a \* Videokonferenzen
+
+<sup>1</sup> Die Strafvollzugsbehörden sind berechtigt, Verfahrenshandlungen und Vollzugsüberprüfungen, insbesondere im Zusammenhang mit Anhörungen vor dem Erlass von Verfügungen über Vollzugsöffnungsschritte, mit der verurteilten Person oder anderen Behörden mit Videokonferenz durchzuführen.
+
+<sup>2</sup> Die verurteilte Person hat ihr Einverständnis zur Videokonferenz zu erklären, wenn es um die Gewährung des rechtlichen Gehörs bei einer bedingten Entlassung geht.
+
+<sup>3</sup> Das Gespräch ist in Ton und Bild aufzuzeichnen oder, bei Verzicht auf eine Aufzeichnung, zu protokollieren.
 
 ###### Art. 33 Aufhebung bisheriger Rechte
 
@@ -370,6 +394,21 @@ N 29 2001
 | 04.05.2014 | 01.09.2014 | Art. 29f | eingefügt | SBE 2014 41 |
 | 04.05.2014 | 01.09.2014 | Art. 30d | eingefügt | SBE 2014 41 |
 | 04.05.2014 | 01.09.2014 | Art. 32 Abs. 2 | geändert | SBE 2014 41 |
+| 05.09.2021 | 01.07.2022 | Art. 2 | aufgehoben | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 4 Abs. 2 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 5 Abs. 1 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 26 | Sachüberschrift geänd. | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 26 Abs. 1 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 26 Abs. 1a | eingefügt | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 26 Abs. 1b | eingefügt | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 26a Abs. 1 | aufgehoben | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 26a Abs. 1a | eingefügt | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 26b | eingefügt | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 29e Abs. 3 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 29e Abs. 4 | eingefügt | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 32 Abs. 3a | eingefügt | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 32 Abs. 3b | eingefügt | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 32a | eingefügt | SBE 2022 10 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -378,8 +417,11 @@ N 29 2001
 | Erlass | 02.05.1965 | 01.01.1966 | Erstfassung | N 29 2001 |
 | Art. 1 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 2 | 06.05.2007 | 06.05.2007 | totalrevidiert | SBE X/4 253 |
+| Art. 2 | 05.09.2021 | 01.07.2022 | aufgehoben | SBE 2022 10 |
+| Art. 4 Abs. 2 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
 | Art. 5 | 05.05.2002 | 01.07.2002 | totalrevidiert | SBE VIII/4 255 |
 | Art. 5 | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/6 400 |
+| Art. 5 Abs. 1 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
 | Art. 6 | 05.05.2002 | 01.07.2002 | totalrevidiert | SBE VIII/4 255 |
 | Art. 6 | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/6 400 |
 | Art. 7 | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/6 400 |
@@ -422,10 +464,17 @@ N 29 2001
 | Titel 4. | 06.05.2007 | 06.05.2007 | geändert | SBE X/4 253 |
 | Art. 26 | 02.05.1976 | 01.07.1976 | aufgehoben | N 40 3018 |
 | Art. 26 | 06.05.2007 | 06.05.2007 | eingefügt | SBE X/4 253 |
+| Art. 26 | 05.09.2021 | 01.07.2022 | Sachüberschrift geänd. | SBE 2022 10 |
 | Art. 26 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 26 Abs. 1 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
+| Art. 26 Abs. 1a | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 10 |
+| Art. 26 Abs. 1b | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 10 |
 | Art. 26a | 06.05.2007 | 06.05.2007 | eingefügt | SBE X/4 253 |
 | Art. 26a Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 26a Abs. 1 | 05.09.2021 | 01.07.2022 | aufgehoben | SBE 2022 10 |
+| Art. 26a Abs. 1a | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 10 |
 | Art. 26a Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 26b | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 10 |
 | Art. 27 | 06.05.2007 | 06.05.2007 | totalrevidiert | SBE X/4 253 |
 | Art. 28 | 06.05.2007 | 06.05.2007 | totalrevidiert | SBE X/4 253 |
 | Art. 28 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
@@ -439,6 +488,8 @@ N 29 2001
 | Art. 29c Abs. 1, 7. | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 29d | 06.05.2007 | 06.05.2007 | eingefügt | SBE X/4 253 |
 | Art. 29e | 06.05.2007 | 06.05.2007 | eingefügt | SBE X/4 253 |
+| Art. 29e Abs. 3 | 05.09.2021 | 01.07.2022 | geändert | SBE 2022 10 |
+| Art. 29e Abs. 4 | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 10 |
 | Art. 29f | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
 | Art. 30 | 06.05.2007 | 06.05.2007 | totalrevidiert | SBE X/4 253 |
 | Art. 30a | 06.05.2007 | 06.05.2007 | eingefügt | SBE X/4 253 |
@@ -450,6 +501,9 @@ N 29 2001
 | Art. 32 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 36 |
 | Art. 32 | 06.05.2007 | 06.05.2007 | totalrevidiert | SBE X/4 253 |
 | Art. 32 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
+| Art. 32 Abs. 3a | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 10 |
+| Art. 32 Abs. 3b | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 10 |
+| Art. 32a | 05.09.2021 | 01.07.2022 | eingefügt | SBE 2022 10 |
 
 [^1]: GS III F/4/1
 [^2]: GS III G/1
