@@ -3,74 +3,79 @@ jurisdiction: "TI"
 number: "212.150"
 title: "Regolamento sullo stato civile"
 lang: "it"
-version: "2011-05-17"
-source: "https://www.lexfind.ch/tolv/104622/it"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219531/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20057"
 format: "pdf"
 ---
 
 212.150
-
 Regolamento
 sullo stato civile
 (del 29 marzo 2011)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamati:
-–
-la Legge di applicazione e complemento del Codice civile svizzero del 18 aprile 1911 in
-particolare gli art. 31 e seguenti;
-–
-l’art. 4 della Legge concernente le competenze organizzative del Consiglio di Stato e dei suoi
+vista la legge di applicazione e complemento del Codice civile svizzero del 18 aprile 1911 in
+particolare gli art. 31 e seguenti;1
+visto l’art. 4 della legge concernente le competenze organizzative del Consiglio di Stato e dei suoi
 Dipartimenti del 25 giugno 1928,
 decreta:
 Capitolo primo
 Organizzazione
-Delimitazione territoriale dei circondari
-e del Servizio centrale dello stato civile
+Delimitazione territoriale dei circondari e del Servizio centrale dello stato civile
 1Il territorio distrettuale forma, per principio, un circondario dello stato civile.
 Art. 1
 2È possibile derogare a questo principio per motivi particolari e giustificati.
 3Le sedi sono poste presso il capoluogo distrettuale; per il distretto di Riviera è situata a Biasca.
-4La sede dell’Ufficio dello stato civile speciale ai sensi dell’art. 2 cpv. 2 dell’Ordinanza sullo stato
-civile del 28 aprile 2004 (in seguito: OSC) è presso il Servizio centrale dello stato civile (in seguito:
-Servizio centrale).
+4La sede dell’Ufficio dello stato civile speciale ai sensi dell’art. 2 cpv. 2 dell’ordinanza sullo stato
+civile del 28 aprile 2004 (OSC) è presso il Servizio centrale dello stato civile (di seguito Servizio
+centrale).2
 5La competenza del Servizio centrale è estesa a tutto il territorio cantonale.
 Oneri del circondario sede
-Art. 2
+Art. 23
 Ogni sede di circondario mette a disposizione gratuitamente uno o più locali idonei alla
-celebrazione dei matrimoni ed alla costituzione delle unioni domestiche registrate, nonché
-l’infrastruttura necessaria alla conduzione delle operazioni di stato civile, all’archiviazione dei
-registri, dei documenti e dei supporti di dati dello stato civile, in particolare con un’adeguata
+celebrazione dei matrimoni e alla conversione cerimoniale delle unioni domestiche registrate,
+nonché l’infrastruttura necessaria alla conduzione delle operazioni di stato civile, all’archiviazione
+dei registri, dei documenti e dei supporti di dati dello stato civile, in particolare con un’adeguata
 protezione dal furto, dal fuoco e dall’acqua.
-Celebrazioni dei matrimoni e
-registrazione delle unioni domestiche
-presso i comuni
+Celebrazioni dei matrimoni e conversione cerimoniale delle unioni domestiche registrate presso i
+comuni4
 1L’Ufficio dello stato civile, preso atto del preavviso espresso dal Servizio circondariale
 Art. 3
-dello stato civile (in seguito: Servizio circondariale) interessato, può permettere la celebrazione dei
-matrimoni e la costituzione delle unioni domestiche registrate presso i comuni del circondario che
-mettono a disposizione locali idonei gratuiti.
-2I comuni che intendono mettere a disposizione locali idonei per la celebrazione dei matrimoni e per la
-costituzione delle unioni domestiche registrate sul proprio territorio notificano tramite il Servizio
-circondariale interessato, il numero, le particolarità e la documentazione delle sale disponibili
-gratuitamente. In aggiunta a sale gratuite possono essere proposti locali particolari, soggetti al
-pagamento delle spese cagionate dal loro utilizzo.
-3Le spese per la locazione di locali particolari per la celebrazione dei matrimoni e per la
-costituzione delle unioni domestiche registrate, nonché quelle per i relativi disborsi, sono poste a
-carico dei fidanzati o dei partner direttamente dai comuni interessati, se del caso unitamente alle
-tasse della celebrazione del matrimonio effettuata dal Sindaco o dal Vicesindaco.
+dello stato civile (di seguito Servizio circondariale) interessato, può permettere la celebrazione dei
+matrimoni e la conversione cerimoniale delle unioni domestiche registrate presso i comuni del
+circondario che mettono a disposizione locali idonei gratuiti.5
+2I comuni che intendono mettere a disposizione locali idonei per la celebrazione dei matrimoni e la
+conversione cerimoniale delle unioni domestiche registrate sul proprio territorio notificano tramite il
+Servizio circondariale interessato, il numero, le particolarità e la documentazione delle sale
+disponibili gratuitamente. In aggiunta a sale gratuite possono essere proposti locali particolari,
+soggetti al pagamento delle spese cagionate dal loro utilizzo.6
+3Le spese per la locazione di locali particolari per la celebrazione dei matrimoni e per la conversione
+cerimoniale, nonché quelle per i relativi disborsi, sono poste a carico dei fidanzati o dei partner
+direttamente dai comuni interessati, se del caso unitamente alle tasse della celebrazione del
+matrimonio effettuata dal Sindaco o dal Vicesindaco.7
 4I fidanzati e i partner devono essere informati al momento della riservazione del locale particolare
 delle spese che saranno poste a loro carico.
 5Il Servizio circondariale regola i dettagli. In caso di contestazioni decide in via definitiva l’Ufficio
 dello stato civile.
+
+Ingresso modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+3 Art. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+4 Nota marginale modificata dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+5 Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+6 Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+7 Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+1
+2
+
+1
+
+212.150
 Autorità di vigilanza
 Art. 4
 La vigilanza in materia di stato civile è esercitata dall’Ufficio dello stato civile.
 Capitolo secondo
-1
-
-212.150
 Competenze delle autorità di stato civile
 Ufficio dello stato civile
 Art. 5
@@ -81,8 +86,8 @@ a) esamina e decide sulla trascrizione degli atti e delle decisioni amministrati
 emesse da autorità estere, che necessitano di una trascrizione o di un riconoscimento nei
 registri dello stato civile gestiti dalle autorità di stato civile ticinesi;
 b) autorizza la celebrazione di matrimoni di stranieri non domiciliati o che non ottemperano i
-presupposti materiali stabiliti dal diritto svizzero (art. 43 cpv. 2 e 44 cpv. 2 della Legge
-federale sul diritto internazionale privato del 18 dicembre 1987 - LDIP; art. 73 e 74 OSC);
+presupposti materiali stabiliti dal diritto svizzero (art. 43 cpv. 2 e 44 cpv. 2 della legge federale
+sul diritto internazionale privato del 18 dicembre 1987 - LDIP; art. 73 e 74 OSC);
 c) esamina e ordina le rettifiche, i complementi e le cancellazioni di competenza amministrativa
 nei registri particolari, nei registri delle famiglie e nel registro dello stato civile;
 d) esercita le funzioni di primo livello di supporto nell’ambito delle funzionalità del registro
@@ -90,53 +95,68 @@ informatizzato dello stato civile;
 e) esamina, con la collaborazione del Servizio centrale, la documentazione straniera presentata
 per il rilevamento di una persona nel registro dello stato civile nell’ambito delle procedure di
 naturalizzazione, per la trascrizione di eventi e decisioni giudiziarie e amministrative estere, in
-vista di procedure preparatorie al matrimonio, preliminari dell’unione domestica registrata o
-per la registrazione di eventi naturali, dichiarazioni del nome, rispettivamente in occasione di
-riconoscimenti con componenti straniere o allorquando il diritto estero è o potrebbe essere
-applicato al nome (art. 37 LDIP). L’Ufficio emana le specifiche direttive riguardo ai singoli casi;
-f) organizza le ispezioni periodiche e straordinarie dei servizi dello stato civile subordinati e
-vigila affinché i registri, i documenti giustificativi ed i supporti elettronici di dati siano
-conservati in luogo sicuro;
+vista di procedure preparatorie al matrimonio o per la registrazione di eventi naturali,
+dichiarazioni del nome, rispettivamente in occasione di riconoscimenti con componenti
+straniere o allorquando il diritto estero è o potrebbe essere applicato al nome (art. 37 LDIP).
+L’Ufficio emana le specifiche direttive riguardo ai singoli casi;8
+f) organizza le ispezioni periodiche e straordinarie dei servizi dello stato civile subordinati e vigila
+affinché i registri, i documenti giustificativi ed i supporti elettronici di dati siano conservati in
+luogo sicuro;
 g) si occupa della formazione delle persone operanti nell’ambito dello stato civile e fissa i termini
 entro cui dev’essere conseguito l’attestato professionale federale di capacità professionale.
 Servizio centrale dello stato civile
 1Il Servizio centrale svolge i compiti stabiliti all’art. 2 cpv. 2 OSC.
 Art. 6
 2Esso inoltre:
-a) si occupa della ripresa sistematica dei dati dai registri delle famiglie al registro dello stato
-civile e collabora alla ripresa dati di competenza dei servizi circondariali in caso di necessità;
-b) si occupa della conservazione e dell’aggiornamento dei duplicati dei registri delle famiglie e
-dei registri particolari;
+a) si occupa della ripresa sistematica dei dati dai registri delle famiglie al registro dello stato civile
+e collabora alla ripresa dati di competenza dei servizi circondariali in caso di necessità;
+b) si occupa della conservazione e dell’aggiornamento dei duplicati dei registri delle famiglie e dei
+registri particolari;
 c) provvede se necessario alla riproduzione su microfilm o su supporto elettronico dei dati delle
 trascrizioni nei registri dello stato civile e alla loro conservazione.
 Servizi circondariali dello stato civile
 Art. 7
-I Servizi circondariali svolgono i compiti stabiliti dalle disposizioni federali e che non
-sono attribuiti al Servizio centrale o assunti dall’autorità di vigilanza.
+I Servizi circondariali svolgono i compiti stabiliti dalle disposizioni federali e che non sono
+attribuiti al Servizio centrale o assunti dall’autorità di vigilanza.
 Ufficiali straordinari
-Art. 8
-I Sindaci e i Vicesindaci (ufficiali straordinari) sono abilitati alla sola celebrazione delle
-nozze nel rispettivo comune di nomina (art. 31d LAC); è riservata la loro designazione quali
-ufficiali straordinari in altri comuni in caso di supplenze. Essi non sono vincolati all’ottenimento
-dell’attestato professionale federale di ufficiale dello stato civile, ma sono comunque tenuti a
-seguire i corsi di formazione e aggiornamento proposti dall’autorità di vigilanza (art. 96 OSC).
+1I Sindaci e i Vicesindaci (ufficiali straordinari) sono abilitati alla sola celebrazione delle
+Art. 89
+nozze nel rispettivo comune di nomina (art. 31d LAC); è riservata la loro designazione quali ufficiali
+straordinari in altri comuni in caso di supplenze. Essi non sono vincolati all’ottenimento dell’attestato
+professionale federale di ufficiale dello stato civile, ma sono comunque tenuti a seguire i corsi di
+formazione e aggiornamento proposti dall’autorità di vigilanza (art. 96 OSC).
+2La celebrazione delle nozze include sia la celebrazione del matrimonio, sia la conversione
+cerimoniale delle unioni domestiche registrate (art. 75o OSC).
+3L’esecuzione della procedura preparatoria e il ricevimento della dichiarazione di conversione in
+matrimonio dell’unione domestica registrata compete ai soli ufficiali dello stato civile (art. 62 e 75n
+OSC).
+8
+9
+
+2
+
+Lett. modificata dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+Art. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+
+212.150
+4È riservata la designazione dei Sindaci e Vicesindaci quali ufficiali straordinari, anche in altri comuni
+di nomina in caso di supplenze, previa autorizzazione dell’Autorità di vigilanza.
+5Gli ufficiali straordinari non sono vincolati all’ottenimento dell’attestato professionale di ufficiale
+dello stato civile, ma sono comunque tenuti a seguire i corsi di formazione e aggiornamento proposti
+dall’Autorità di vigilanza (art. 96 OSC).
+
 Capitolo terzo
 Cambiamento di nome e adozione
 Cambiamento del nome
 1Le decisioni in materia di cambiamento di nome sono di competenza dell’Ufficio dello
 Art. 9
 stato civile.
-2La domanda, con firma autenticata, dev’essere presentata dall’interessato, dal suo
-rappresentante legale o da un suo procuratore.
+2La domanda, con firma autenticata, dev’essere presentata dall’interessato, dal suo rappresentante
+legale o da un suo procuratore.
 3Essa dev’essere corredata dai seguenti documenti:
 a) giustificativi a sostegno della motivazione su cui si fonda l’istanza;
 b) libretto di famiglia o cartellina contenente gli atti dello stato civile se in possesso dell’istante;
-2
-
-212.150
-c)
-
-consenso dei genitori o del rappresentante legale per i minorenni o gli interdetti incapaci di
+c) consenso dei genitori o del rappresentante legale per i minorenni o gli interdetti incapaci di
 discernimento;
 d) certificato di domicilio dell’istante in originale e rilasciato da meno di sei mesi;
 e) copia di un documento di identità valevole.
@@ -146,8 +166,8 @@ direttamente rilevabili mediante procedura d’accesso al registro dello stato c
 Adozione
 1Le decisioni in materia di adozione competono all’Ufficio dello stato civile.
 Art. 10
-2La domanda, con firma autenticata, dev’essere presentata dall’interessato, dal suo
-rappresentante legale o da un suo procuratore.
+2La domanda, con firma autenticata, dev’essere presentata dall’interessato, dal suo rappresentante
+legale o da un suo procuratore.
 3Essa dev’essere corredata dai seguenti documenti:
 a) certificato relativo allo stato di famiglia registrato dei genitori adottivi iscritti nel registro dello
 stato civile, atto di famiglia o atti sostitutivi dei genitori non iscritti nel registro dello stato civile,
@@ -156,9 +176,9 @@ dalla competente autorità di stato civile;
 b) certificato di domicilio dei genitori adottivi e dell’adottando; atto di nascita dell’adottando
 straniero non ancora iscritto nel registro dello stato civile;
 c) certificato relativo allo stato di famiglia registrato dell’adottando iscritto nel registro dello stato
-civile, atto di famiglia o documenti sostitutivi, a dipendenza del caso, se non iscritto nel
-registro dello stato civile. I documenti devono essere rilasciati da meno di sei mesi dalla
-competente autorità di stato civile;
+civile, atto di famiglia o documenti sostitutivi, a dipendenza del caso, se non iscritto nel registro
+dello stato civile. I documenti devono essere rilasciati da meno di sei mesi dalla competente
+autorità di stato civile;
 d) estratto del casellario giudiziale dei genitori adottivi;
 e) consenso del padre e della madre dell’adottando (estratto del verbale della Delegazione
 tutoria).
@@ -170,8 +190,8 @@ Art. 11
 La lingua ufficiale degli uffici dello stato civile è l’italiano.
 Spese
 Art. 12
-Le spese per l’esercizio dello stato civile nei servizi circondariali e centrale sono a
-carico del Cantone.
+Le spese per l’esercizio dello stato civile nei servizi circondariali e centrale sono a carico
+del Cantone.
 Tenuta dei registri
 1Il registro delle famiglie, i registri particolari delle nascite, delle morti e dei matrimoni in
 Art. 13
@@ -179,26 +199,27 @@ forma cartacea sono tenuti, sino alla gestione dei dati mediante il registro del
 esemplari.
 2L’originale è tenuto e conservato dal Servizio circondariale; il duplicato è depositato e conservato
 dal Servizio centrale.
+3
+
+212.150
 3Il registro dei riconoscimenti e quello delle legittimazioni sono tenuti e conservati in un solo
+
 esemplare presso il Servizio circondariale.
 Documenti giustificativi dei registri
-1I documenti giustificativi del registro delle famiglie e dei registri particolari tenuti in
+1I documenti giustificativi del registro delle famiglie e dei registri particolari tenuti in forma
 Art. 14
-forma cartacea sono conservati presso il circondario interessato.
+cartacea sono conservati presso il circondario interessato.
 2I documenti giustificativi inerenti il rilevamento delle persone nel registro dello stato civile sono
 conservati presso il circondario dello stato civile del luogo di attinenza della persona interessata o
 dello straniero connesso con un cittadino svizzero e classificati secondo il comune di attinenza,
 rispettivamente in forma crescente secondo il numero star.
 3I Servizi circondariali e il Servizio centrale tengono, oltre ad un archivio destinato ad accogliere i
-documenti giustificativi delle persone inserite nel registro dello stato civile secondo l’indicazione
-del capoverso precedente, una ulteriore suddivisione d’archivio per gli stranieri inseriti quali
-persone, non collegati a cittadini attinenti. All’interno di tale archiviazione è pure mantenuta la
-suddivisione crescente secondo i numeri star.
+documenti giustificativi delle persone inserite nel registro dello stato civile secondo l’indicazione del
+capoverso precedente, una ulteriore suddivisione d’archivio per gli stranieri inseriti quali persone,
+non collegati a cittadini attinenti. All’interno di tale archiviazione è pure mantenuta la suddivisione
+crescente secondo i numeri star.
 4I documenti giustificativi inerenti le transazioni elaborate sono conservati presso il Servizio che si
 è occupato delle stesse, separatamente dai giustificativi inerenti l’inserimento delle persone ed
-3
-
-212.150
 archiviati secondo l’anno di trattazione della transazione, successivamente per tipo di transazione
 e quindi secondo il numero crescente delle medesime.
 5I documenti giustificativi sono conservati a tempo indeterminato; è riservata la conservazione
@@ -207,10 +228,10 @@ Estratti
 1Gli estratti dal registro dello stato civile sono rilasciati dal Servizio dello stato civile
 Art. 15
 circondariale o centrale, secondo le competenze stabilite dalle disposizioni federali.
-2Gli estratti dai registri cartacei sono rilasciati dall’ufficiale dello stato civile del Servizio
-circondariale presso cui sono depositati i registri originali o, eccezionalmente, dal Servizio centrale
-presso cui sono depositati i duplicati dei registri se è garantita la corrispondenza degli stessi con i
-registri originali.
+2Gli estratti dai registri cartacei sono rilasciati dall’ufficiale dello stato civile del Servizio circondariale
+presso cui sono depositati i registri originali o, eccezionalmente, dal Servizio centrale presso cui
+sono depositati i duplicati dei registri se è garantita la corrispondenza degli stessi con i registri
+originali.
 Nascite
 1Le autorità, gli enti e le persone tenute alla notifica delle nascite secondo l’OSC
 Art. 16
@@ -231,17 +252,20 @@ Art. 18
 La notifica di ogni bambino nato morto dev’essere accompagnata dal certificato medico
 attestante che il bambino all’atto della nascita era morto.
 Morti
-1Le autorità, gli enti e le persone tenute alla notifica delle morti secondo l’OSC
+1Le autorità, gli enti e le persone tenute alla notifica delle morti secondo l’OSC effettuano
 Art. 19
-effettuano l’annuncio allegando l’attestato medico di morte originale al Servizio dello stato civile
-del circondario in cui è avvenuta la morte o è stato ritrovato il cadavere. Copia dell’attestato di
-morte e della notifica sono inoltre consegnati o trasmessi alla Cancelleria comunale del Comune di
-morte.
+l’annuncio allegando l’attestato medico di morte originale al Servizio dello stato civile del circondario
+in cui è avvenuta la morte o è stato ritrovato il cadavere. Copia dell’attestato di morte e della notifica
+sono inoltre consegnati o trasmessi alla Cancelleria comunale del Comune di morte.
 2Il Municipio del Comune di morte è competente ad autorizzare la sepoltura, la cremazione e il
 rilascio della carta di passo per il cadavere secondo l’art. 36 OSC; l’autorizzazione per l’emissione
 di tali attestati può essere delegata dal Municipio ad un servizio dell’Amministrazione comunale.
 
 Persona nota o ignota
+
+4
+
+212.150
 Art. 20
 La Polizia cantonale notifica la morte o il ritrovamento di un cadavere di una persona
 nota o ignota all’ufficiale dello stato civile del circondario della morte o del ritrovamento e all’Ufficio
@@ -262,17 +286,14 @@ Art. 23
 Gli spazi rimasti in bianco al termine dell’iscrizione negli estratti di tutti i registri cartacei
 sono completati con il segno -/-.
 Comunicazioni in generale
-4
-
-212.150
 Art. 24
-Le comunicazioni delle autorità giudiziarie, amministrative e dei pubblici ufficiali giusta
-gli art. 40 e seguenti dell’OSC sono effettuate al Servizio centrale, che poi le notifica agli uffici
+Le comunicazioni delle autorità giudiziarie, amministrative e dei pubblici ufficiali giusta gli
+art. 40 e seguenti dell’OSC sono effettuate al Servizio centrale, che poi le notifica agli uffici
 interessati.
 Comunicazioni speciali
 Art. 25
-Le comunicazioni vincolanti previste dall’OSC e quelle che comportano la decorrenza
-di un termine per il destinatario sono notificate per lettera raccomandata.
+Le comunicazioni vincolanti previste dall’OSC e quelle che comportano la decorrenza di
+un termine per il destinatario sono notificate per lettera raccomandata.
 Comunicazioni di diritto cantonale
 1Le decisioni di cambiamento del nome emanate nel Canton Ticino sono notificate
 Art. 26
@@ -286,17 +307,17 @@ migrazione.
 notificate nei casi previsti dall’art. 2 cpv. 2 dell’OSC.
 4Le comunicazioni sono effettuate mediante una copia completa o un estratto della decisione, a
 seconda delle necessità.
-Luoghi e orari per la celebrazione di matrimoni
-e la costituzione delle unioni domestiche registrate
-1La celebrazione dei matrimoni e la costituzione delle unioni domestiche registrate
+Luoghi e orari per la celebrazione dei matrimoni e per la conversione cerimoniale delle unioni
+domestiche registrate10
+1La celebrazione dei matrimoni e la conversione cerimoniale delle unioni domestiche
 Art. 27
-avviene nei locali appositamente designati conformemente agli art. 2 e 3 del presente
-regolamento; le cerimonie all’aperto, in veicoli fermi o in movimento non sono consentite.
-2La celebrazione dei matrimoni e la costituzione delle unioni domestiche deve avvenire durante gli
-orari di apertura del Servizio circondariale o del Comune, non oltre le ore 19.00; esse non possono
-aver luogo le domeniche e i giorni festivi cantonali riconosciuti.
-3È riservata la procedura d’urgenza di cui agli art. 100 cpv. 2 del Codice civile svizzero, 68 cpv. 2
-e 75a cpv. 3 OSC.
+registrate avviene nei locali appositamente designati conformemente agli art. 2 e 3; le cerimonie
+all’aperto, in veicoli fermi o in movimento non sono consentite.11
+2La celebrazione dei matrimoni e la conversione cerimoniale delle unioni domestiche registrate
+devono avvenire durante gli orari di apertura del Servizio circondariale o del Comune, non oltre le
+ore 19.00; esse non possono aver luogo le domeniche e i giorni festivi cantonali riconosciuti.12
+3È riservata la procedura d’urgenza di cui agli art. 100 cpv. 2 del Codice civile svizzero, 68 cpv. 2 e
+75a cpv. 3 OSC.
 Capitolo quinto
 Norme applicabili all’atto d’origine
 Diritto applicabile
@@ -304,21 +325,31 @@ Art. 28
 Per quanto non sia disciplinato dalle disposizioni federali sono applicabili le norme del
 presente capitolo.
 Rilascio
+Nota marginale modificata dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+12 Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+10
+11
+
+5
+
+212.150
 1Il Servizio circondariale rilascia l’atto d’origine sulla base del registro dello stato civile.
 Art. 29
 2L’atto d’origine è trasmesso al titolare del documento, al suo rappresentante legale o, su sua
 indicazione, accordo o informazione, all’autorità o alla persona dallo stesso designata; per i
 minorenni occorre il consenso del rappresentante legale.
-3Il controllo degli atti d’origine rilasciati è effettuato sulla base del registro dello stato civile o, per
-gli atti rilasciati in base ai registri delle famiglie e per quanto possibile, sulla base dei repertori degli
-atti d’origine precedentemente tenuti dagli uffici dello stato civile comunali.
+3Il controllo degli atti d’origine rilasciati è effettuato sulla base del registro dello stato civile o, per gli
+atti rilasciati in base ai registri delle famiglie e per quanto possibile, sulla base dei repertori degli atti
+d’origine precedentemente tenuti dagli uffici dello stato civile comunali.
+
 Deposito
 1L’atto d’origine è depositato presso il Comune di domicilio svizzero; esso può anche
 Art. 30
 essere consegnato all’interessato in vista della sua immatricolazione presso la Rappresentanza
 svizzera all’estero.
-2Nel caso di cambiamento di domicilio in Svizzera, l’atto d’origine è trasmesso al Comune del
-nuovo domicilio oppure consegnato all’interessato per le formalità di trasferimento del domicilio.
+2Nel caso di cambiamento di domicilio in Svizzera, l’atto d’origine è trasmesso al Comune del nuovo
+domicilio oppure consegnato all’interessato per le formalità di trasferimento del domicilio.
 3Non è ammessa la trasmissione postale dell’atto d’origine all’estero.
 Aggiornamento e perdita
 1In caso di modifica dello stato civile, del nome o dell’attinenza, occorre sostituire l’atto
@@ -326,22 +357,18 @@ Art. 31
 d’origine.
 2L’atto d’origine che ha perso validità a seguito della modifica dello stato civile, del nome o
 dell’attinenza del titolare è distrutto da parte dell’autorità di deposito.
-5
-
-212.150
 3Chi ha perso il proprio atto d’origine deve notificare la perdita all’ufficiale dello stato civile che l’ha
-
 emesso.
 4Se l’ufficiale dello stato civile constata che è già stato emesso un atto d’origine con l’attuale stato
-personale del richiedente, prima del rilascio di un nuovo documento occorre pretendere che il
-titolare dichiari, richiamando l’obbligo di dire la verità, che né lui stesso, né altre persone o autorità
-sono in possesso del documento precedente.
+personale del richiedente, prima del rilascio di un nuovo documento occorre pretendere che il titolare
+dichiari, richiamando l’obbligo di dire la verità, che né lui stesso, né altre persone o autorità sono in
+possesso del documento precedente.
 5Ricevuta la relativa attestazione, l’autorità competente rilascia un nuovo atto d’origine.
 Tassa
 1Il titolare dell’atto d’origine che sollecita il rilascio, la sostituzione o l’aggiornamento
 Art. 32
-dell’atto d’origine è tenuto al pagamento della tassa stabilita dall’Ordinanza sugli emolumenti in
-materia di stato civile (in seguito: OESC).
+dell’atto d’origine è tenuto al pagamento della tassa stabilita dall’ordinanza sugli emolumenti in
+materia di stato civile del 27 ottobre 1999 (OESC).13
 2Allorquando l’atto d’origine è richiesto dal controllo abitanti, l’incasso della tassa di rilascio, che è
 a carico del titolare del documento, avviene presso il servizio richiedente.
 Validità
@@ -351,23 +378,31 @@ dello statuto personale dell’interessato. In caso di sostituzione vale quanto 
 capitolo.
 Capitolo sesto
 Tasse
-Ufficio dello stato civile
-Comuni di celebrazione
-1L’Ufficio dello stato civile, i Servizi circondariali, il Servizio centrale e le Autorità
+Ufficio dello stato civile Comuni di celebrazione
+1L’Ufficio dello stato civile, i Servizi circondariali, il Servizio centrale e le Autorità comunali
 Art. 34
-comunali di celebrazione riscuotono le tasse previste dall’OESC.
+di celebrazione riscuotono le tasse previste dall’OESC.
 2Per quanto di competenza cantonale, sono stabilite le seguenti tasse:
 –
--cartellina degli atti di stato civile: da fr. 10.– a fr. 20.–.
+cartellina degli atti di stato civile: da fr. 10.– a fr. 20.–.
 3Le spese per la traduzione, l’autenticazione e la verifica di documenti, l’assunzione di atti e
 certificazioni ed attestazioni mancanti richiesti dall’Ufficio dello stato civile, dal Servizio centrale o
 dai Servizi circondariali sono a carico delle persone interessate all’iscrizione o alla procedura,
 unitamente ai relativi disborsi. E’ riservata l’applicazione dell’art. 13 cpv. 3 OESC.
-4Le competenze cantonali relative alla rinuncia completa o parziale, rispettivamente
-all’applicazione dei supplementi degli emolumenti per la celebrazione dei matrimoni e la
-costituzione delle unioni domestiche registrate di cui agli art. 3 cpv. 2 e 6 cpv. 2 OESC sono
-delegate ai Municipi nei casi di cui all’art. 3 cpv. 3 del presente regolamento.
+4Le competenze cantonali relative alla rinuncia completa o parziale, rispettivamente all’applicazione
+dei supplementi degli emolumenti per la celebrazione dei matrimoni e la conversione cerimoniale
+dell’unione domestica registrata di cui agli art. 3 cpv. 2 e 6 cpv. 2 OESC, sono delegate ai Municipi
+nei casi di cui all’art. 3 cpv. 3.14
 Ufficio dello stato civile
+13
+14
+
+6
+
+Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+Cpv. modificato dal R 1.6.2022; in vigore dal 1.7.2022 - BU 2022, 176.
+
+212.150
 Art. 35
 L’Ufficio dello stato civile applica le seguenti tasse:
 a) autorizzazione al cambiamento del nome (art. 30 CCS) fino a un massimo di fr. 700.–;
@@ -381,8 +416,7 @@ Le sanzioni giusta l’art. 91 dell’OSC sono pronunciate dall’Ufficio dello 
 Capitolo ottavo
 Norme finali
 
-Norma transitoria – condizioni di nomina
-dei funzionari di stato civile già in carica
+Norma transitoria – condizioni di nomina dei funzionari di stato civile già in carica
 Art. 37
 L’Ufficio dello stato civile determina l’obbligatorietà al conseguimento dell’attestato
 professionale federale di ufficiale dello stato civile delle persone attive nel settore dello stato civile
@@ -390,17 +424,14 @@ al 1° giugno 2004, sulla base degli anni di servizio e del grado di occupazione
 precedente autorità di stato civile comunale o presso l’autorità di vigilanza.
 Norma abrogativa
 Art. 38
-È abrogato il Regolamento sullo stato civile del 21 febbraio 2006.
-6
-
-212.150
+È abrogato il regolamento sullo stato civile del 21 febbraio 2006.
 Entrata in vigore
 Art. 39
-Il presente regolamento, ottenuta l’approvazione del Consiglio federale, è pubblicato
-nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.1
+Il presente regolamento, ottenuta l’approvazione del Consiglio federale, è pubblicato nel
+Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.15
 Pubblicato nel BU 2011, 293.
 
-1
+15
 
 Entrata in vigore: 17 maggio 2011 - BU 2011, 293.
 7
