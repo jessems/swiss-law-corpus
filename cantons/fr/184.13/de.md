@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.13"
 title: "Verordnung über den E-Government-Schalter des Staates"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.13/versions/7110/show_as_json"
+version: "2022-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.13/versions/7513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33325"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den E-Government-Schalter des Staates
 
 (E-GovSchV)
 
-vom 15.05.2017 (Fassung in Kraft getreten am 01.01.2022)
+vom 15.05.2017 (Fassung in Kraft getreten am 01.07.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### Art. 1 Verwaltungsorgan (Art. 14 und 15 Abs. 1 E-GovG)
 
-<sup>1</sup> Die Staatskanzlei ist das Organ, das mit der Verwaltung des virtuellen Schalters beauftragt ist. Sie erhält technische Unterstützung vom Amt für Informatik und Telekommunikation.
+<sup>1</sup> Die Staatskanzlei ist das Organ, das mit der Verwaltung des virtuellen Schalters beauftragt ist. Sie erhält technische Unterstützung vom Amt für Informatik und Telekommunikation (ITA).
 
 ###### Art. 2 Mittel zur Identifikation und zur Unterschrift (Art. 14 E-GovG)
 
@@ -62,7 +62,12 @@ beschliesst:
 
 <sup>3</sup> Wenn nötig, namentlich wenn Missbräuche zu befürchten sind, ergreift das Verwaltungsorgan des virtuellen Schalters vorsorgliche Massnahmen, indem es zum Beispiel den Zugang vorübergehend sperren lässt.
 
-<sup>4</sup> Ein elektronisches Konto, das seit über 36 Monaten inaktiv ist, wird nach einer Verwarnung aufgehoben.
+<sup>4</sup> Ein elektronisches Konto kann nach einer Kündigungsfrist von zwei Monaten gelöscht werden, wenn:
+
+- a) das Konto seit mehr als 36 Monaten inaktiv ist;
+- b) das Konto die technischen Anforderungen nicht mehr erfüllt.
+
+<sup>5</sup> Benützerinnen und Benützer, welche die Schliessung ihres Kontos ankündigen oder eine Benachrichtigung über die Schliessung ihres Kontos erhalten, werden darüber informiert, dass ihre Daten nach Ablauf der festgelegten Frist endgültig gelöscht werden. Es obliegt ihnen, geeignete Massnahmen zu ergreifen, um die Daten, die sie benötigen, aufzubewahren und/oder um noch laufende Verfahren fortzusetzen.
 
 ###### Art. 6 Vorteile (Art. 6 Abs. 5 E-GovG)
 
@@ -105,7 +110,7 @@ beschliesst:
 
 <sup>1</sup> Wenn die Zugangsberechtigung zu gewissen Leistungen von besonderen Anforderungen abhängt, muss sie von der betreffenden Verwaltungseinheit verwaltet werden.
 
-<sup>2</sup> Der Vermerk der AHV-Nummer darf nur verlangt werden, wenn eine eidgenössische oder kantonale gesetzliche Grundlage deren Verwendung erlaubt oder vorschreibt. Die freiwillige Bekanntgabe dieser Information durch die Userin oder den User bleibt vorbehalten.
+<sup>2</sup> …
 
 ###### Art. 11 Identifikation der natürlichen Personen (Art. 15 E-GovG)
 
@@ -134,6 +139,12 @@ beschliesst:
 ###### Art. 13 Unterstützung
 
 <sup>1</sup> Den Userinnen und Usern stehen eine Online-Hilfe und eine Unterstützung über Telekommunikation in beiden Amtssprachen zur Verfügung. Die Unterstützung über Telekommunikation kann auf die Arbeitszeit der Kantonsverwaltung beschränkt werden.
+
+###### Art. 13a Elektronisches Identifikationsmittel (Art. 34 E-GovG)
+
+<sup>1</sup> Der Staatsrat legt auf gemeinsamen Vorschlag der Staatskanzlei und des ITA das oder die elektronischen Identifikationsmittel, die für die Verbindung mit dem virtuellen Schalter anerkannt werden, fest. Je nach Bedarf und verfügbaren Lösungen können sie entweder auf einer von der öffentlichen Hand entwickelten Lösung oder auf einer von einem privaten Anbieter angebotenen Lösung beruhen.
+
+<sup>2</sup> Bei einem Wechsel des elektronischen Identifikationsmittels ist die Staatskanzlei dafür zuständig, die Migration zu den neu gewählten Identifikationsmitteln zu organisieren. Sie kann den betroffenen Personen eine Frist setzen, um die Migration durchzuführen. Es gilt Artikel 5 Abs. 4 Bst. b.
 
 ###### Art. 14 Befugnisse der Staatskanzlei
 
@@ -174,6 +185,13 @@ beschliesst:
 | 09.02.2021 | Art. 12 | Titel geändert | 01.03.2021 | 2021_017 |
 | 09.02.2021 | Art. 15 | Titel geändert | 01.03.2021 | 2021_017 |
 | 31.01.2022 | Art. 3 Abs. 1 | geändert | 01.01.2022 | 2022_010 |
+| 28.06.2022 | Art. 1 Abs. 1 | geändert | 01.07.2022 | 2022_081 |
+| 28.06.2022 | Art. 5 Abs. 4 | geändert | 01.07.2022 | 2022_081 |
+| 28.06.2022 | Art. 5 Abs. 4, a) | eingefügt | 01.07.2022 | 2022_081 |
+| 28.06.2022 | Art. 5 Abs. 4, b) | eingefügt | 01.07.2022 | 2022_081 |
+| 28.06.2022 | Art. 5 Abs. 5 | eingefügt | 01.07.2022 | 2022_081 |
+| 28.06.2022 | Art. 10 Abs. 2 | aufgehoben | 01.07.2022 | 2022_081 |
+| 28.06.2022 | Art. 13a | eingefügt | 01.07.2022 | 2022_081 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -182,17 +200,24 @@ beschliesst:
 | Erlass | Grunderlass | 15.05.2017 | 01.06.2017 | 2017_041 |
 | Ingress | geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 1 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
+| Art. 1 Abs. 1 | geändert | 28.06.2022 | 01.07.2022 | 2022_081 |
 | Art. 2 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 3 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 3 Abs. 1 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 4 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 5 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
+| Art. 5 Abs. 4 | geändert | 28.06.2022 | 01.07.2022 | 2022_081 |
+| Art. 5 Abs. 4, a) | eingefügt | 28.06.2022 | 01.07.2022 | 2022_081 |
+| Art. 5 Abs. 4, b) | eingefügt | 28.06.2022 | 01.07.2022 | 2022_081 |
+| Art. 5 Abs. 5 | eingefügt | 28.06.2022 | 01.07.2022 | 2022_081 |
 | Art. 6 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 7 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 8 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 9 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 9 Abs. 1 | geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 10 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
+| Art. 10 Abs. 2 | aufgehoben | 28.06.2022 | 01.07.2022 | 2022_081 |
 | Art. 11 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
 | Art. 12 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
+| Art. 13a | eingefügt | 28.06.2022 | 01.07.2022 | 2022_081 |
 | Art. 15 | Titel geändert | 09.02.2021 | 01.03.2021 | 2021_017 |
