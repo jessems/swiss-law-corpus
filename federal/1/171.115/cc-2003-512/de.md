@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/512"
 title: "Verordnung der Bundesversammlung vom 3. Oktober 2003 zum Parlamentsgesetz und über die Parlamentsverwaltung (Parlamentsverwaltungsverordnung, ParlVV)"
 short: "ParlVV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2003-512-20220101-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2003-512-20220701-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung der Bundesversammlung <br>zum Parlamentsgesetz und <br>über die Parl
 
 (Parlamentsverwaltungsverordnung, ParlVV)
 
-vom 3. Oktober 2003 (Stand am 1. Januar 2022)
+vom 3. Oktober 2003 (Stand am 1. Juli 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -254,11 +254,11 @@ Die Parlamentsdienste erstellen Kurzbiografien der Mitglieder der Bundesversamml
 
 - a. Namen und Vornamen;
 - b. Geburtsdatum und Geburtsort;
-- c. Bürgerort und Wohnort;
+- c.[^35] Bürgerort und Wohnort sowie weitere Staatsangehörigkeiten;
 - d. Ausbildung, Titel und gegenwärtige Tätigkeit;
 - e. Politische Ämter und andere Mandate;
 - f. Kommissionstätigkeiten;
-- g. dienstliche Postadresse;
+- g.[^36] dienstliche Postadresse oder E-Mail-Adresse;
 - h. militärischer Grad;
 - i. Fotografie.
 
@@ -267,13 +267,13 @@ Die Parlamentsdienste erstellen Kurzbiografien der Mitglieder der Bundesversamml
 Folgende Daten dürfen nur mit schriftlicher Zustimmung der betroffenen Person veröffentlicht werden:
 
 - a. private Wohn- und Postadresse;
-- b. E-Mail-Adresse;
+- b.[^37] …
 - c. Zivilstand;
 - d. Anzahl Kinder.
 
 <sup>3</sup> Die Kurzbiografien werden in einem Handbuch veröffentlicht; sie können namentlich auch im Internet veröffentlicht werden.
 
-## 7. Abschnitt:[^35] Hausrecht
+## 7. Abschnitt:[^38] Hausrecht
 
 ###### Art. 16a Zutrittsausweise
 
@@ -325,11 +325,11 @@ Die Daten nach den Absätzen 1 und 3 werden vom für die Sicherheit zuständigen
 
 <sup>7</sup> Die Generalsekretärin oder der Generalsekretär der Bundesversammlung kann für das Personal der Parlamentsdienste eine anderweitige Nutzung des Dauerausweises gestatten, insbesondere für die Erfassung der Arbeitszeit.
 
-## 8. Abschnitt:[^36] Bearbeitung von Personendaten, die bei der Nutzung <br>der elektronischen Infrastruktur anfallen
+## 8. Abschnitt:[^39] Bearbeitung von Personendaten, die bei der Nutzung <br>der elektronischen Infrastruktur anfallen
 
 ###### Art. 16c Rechtsgrundlagen und Zuständigkeiten
 
-<sup>1</sup> Die Verordnung vom 22. Februar 2012[^37] über die Bearbeitung von Personendaten, die bei der Nutzung der elektronischen Infrastruktur des Bundes anfallen, gilt sinngemäss auch für die Mitglieder der Bundesversammlung und die Mitarbeiterinnen und Mitarbeiter der Fraktionssekretariate, soweit die vorliegende Verordnung nichts anderes bestimmt.
+<sup>1</sup> Die Verordnung vom 22. Februar 2012[^40] über die Bearbeitung von Personendaten, die bei der Nutzung der elektronischen Infrastruktur des Bundes anfallen, gilt sinngemäss auch für die Mitglieder der Bundesversammlung und die Mitarbeiterinnen und Mitarbeiter der Fraktionssekretariate, soweit die vorliegende Verordnung nichts anderes bestimmt.
 
 <sup>2</sup> Erklärt die Verordnung über die Bearbeitung von Personendaten, die bei der Nutzung der elektronischen Infrastruktur des Bundes anfallen, die nach dem Datenschutzkonzept eines Bundesorgans vorgesehene Stelle als zuständig, so ist dies für die Bundesversammlung und die Fraktionssekretariate die oder der Sicherheitsbeauftragte der Bundesversammlung.
 
@@ -355,7 +355,7 @@ Stimmt die betroffene Person nicht zu, so muss die Auswertung bewilligen:
 
 <sup>5</sup> Die Parlamentsdienste übergeben das Ergebnis der Auswertung der oder dem Sicherheitsbeauftragten der Bundesversammlung. Diese oder dieser informiert die betroffene Person und entweder die Verwaltungsdelegation oder die Fraktionspräsidentin oder den Fraktionspräsidenten.
 
-## 9. Abschnitt:[^38] Informationssysteme und Auswertungen
+## 9. Abschnitt:[^41] Informationssysteme und Auswertungen
 
 ###### Art. 16e Informationssysteme
 
@@ -370,7 +370,7 @@ In den Informationssystemen nach Absatz 1 können folgende Daten aus weiteren In
 - a. Daten der Bundesverwaltung, sofern dies nach den für diese Daten in der Bundesverwaltung geltenden Datenschutz- und Informationsschutzbestimmungen zulässig ist und die zuständige Verwaltungseinheit den Zugriff auf diese Daten gewährt;
 - b. Daten aus öffentlichen Informationen staatlicher und privater Organisationen.
 
-<sup>4</sup> Werden klassifizierte Informationen wie Protokolle und weitere Unterlagen der Kommissionen bearbeitet, so sind die Zugriffsrechte auf diese Informationen nach den Artikeln 6*a–*6c beschränkt.[^39]
+<sup>4</sup> Werden klassifizierte Informationen wie Protokolle und weitere Unterlagen der Kommissionen bearbeitet, so sind die Zugriffsrechte auf diese Informationen nach den Artikeln 6*a–*6c beschränkt.[^42]
 
 ###### Art. 16f Auswertungen und Datenbekanntgabe sowie Zugang der Bundesverwaltung
 
@@ -444,11 +444,11 @@ Die oder der Delegierte:
 
 <sup>1</sup> Die Sekretärin oder der Sekretär des Ständerates leitet das Sekretariat des Ständerates. Sie oder er ist zugleich stellvertretende Generalsekretärin oder stellvertretender Generalsekretär der Bundesversammlung.
 
-<sup>2</sup> Sie oder er nimmt die Stellvertretung der Generalsekretärin oder des Generalsekretärs in der Vereinigten Bundesversammlung und bei der Führung der Parlamentsdienste gemäss Artikel 22 Absatz 1 wahr.[^40]
+<sup>2</sup> Sie oder er nimmt die Stellvertretung der Generalsekretärin oder des Generalsekretärs in der Vereinigten Bundesversammlung und bei der Führung der Parlamentsdienste gemäss Artikel 22 Absatz 1 wahr.[^43]
 
 ###### Art. 24 Geschäftsleitung
 
-<sup>1</sup> Die Zusammensetzung der Geschäftsleitung wird in der Geschäftsordnung der Parlamentsdienste festgelegt.[^41]
+<sup>1</sup> Die Zusammensetzung der Geschäftsleitung wird in der Geschäftsordnung der Parlamentsdienste festgelegt.[^44]
 
 <sup>2</sup>
 
@@ -465,7 +465,7 @@ Die Geschäftsleitung unterstützt die Generalsekretärin oder den Generalsekret
 
 ###### Art. 25 Grundsatz
 
-Das Personal der Parlamentsdienste untersteht dem Bundespersonalgesetz vom 24. März 2000[^42]. Die Ausführungsbestimmungen zum Bundespersonalgesetz werden angewendet, sofern diese Verordnung nichts anderes bestimmt.
+Das Personal der Parlamentsdienste untersteht dem Bundespersonalgesetz vom 24. März 2000[^45]. Die Ausführungsbestimmungen zum Bundespersonalgesetz werden angewendet, sofern diese Verordnung nichts anderes bestimmt.
 
 ###### Art. 26 Wahl der Generalsekretärin oder des Generalsekretärs <br>der Bundesversammlung
 
@@ -481,13 +481,13 @@ Das Personal der Parlamentsdienste untersteht dem Bundespersonalgesetz vom 24. M
 
 Die Verwaltungsdelegation ist zuständig für die Begründung, Änderung und Beendigung der Arbeitsverhältnisse:
 
-- a.[^43] …
+- a.[^46] …
 - b. der Sekretärin oder des Sekretärs des Ständerates; das Büro des Ständerates ist vorher anzuhören;
-- b<sup>bis</sup>.[^44] der Bereichsleiterinnen und der Bereichsleiter;
+- b<sup>bis</sup>.[^47] der Bereichsleiterinnen und der Bereichsleiter;
 - c. der Sekretärin oder des Sekretärs der Geschäftsprüfungskommissionen und der Geschäftsprüfungsdelegation;
-- d.[^45] der Sekretärin oder des Sekretärs der Finanzkommissionen und der Finanzdelegation.
+- d.[^48] der Sekretärin oder des Sekretärs der Finanzkommissionen und der Finanzdelegation.
 
-<sup>1bis</sup> Sie ernennt eine Sicherheitsbeauftragte oder einen Sicherheitsbeauftragten der Bundesversammlung. Diese oder dieser ist in allen Bereichen der Sicherheit zuständig für die Planung und die Organisation von Schutzmassnahmen für Ratsmitglieder und Mitarbeitende der Parlamentsdienste.[^46]
+<sup>1bis</sup> Sie ernennt eine Sicherheitsbeauftragte oder einen Sicherheitsbeauftragten der Bundesversammlung. Diese oder dieser ist in allen Bereichen der Sicherheit zuständig für die Planung und die Organisation von Schutzmassnahmen für Ratsmitglieder und Mitarbeitende der Parlamentsdienste.[^49]
 
 <sup>2</sup> Die Generalsekretärin oder der Generalsekretär ist zuständig für die Begründung, Änderung und Beendigung der Arbeitsverhältnisse des übrigen Personals.
 
@@ -505,7 +505,7 @@ Für Personalentscheide, die nicht unter die Artikel 26 und 27 fallen, sind zust
   - 2. das Personal, für dessen Anstellung die Verwaltungsdelegation zuständig ist;
 - b. die Generalsekretärin oder der Generalsekretär der Bundesversammlung in allen übrigen Fällen.
 
-<sup>2</sup> Schreibt die Bundespersonalverordnung vom 3. Juli 2001[^47] (BPV) für einen Personalentscheid das Einvernehmen mit dem Eidgenössischen Finanzdepartement oder die Orientierung desselben vor, so holt die Generalsekretärin oder der Generalsekretär der Bundesversammlung die Zustimmung der Verwaltungsdelegation ein oder informiert diese.
+<sup>2</sup> Schreibt die Bundespersonalverordnung vom 3. Juli 2001[^50] (BPV) für einen Personalentscheid das Einvernehmen mit dem Eidgenössischen Finanzdepartement oder die Orientierung desselben vor, so holt die Generalsekretärin oder der Generalsekretär der Bundesversammlung die Zustimmung der Verwaltungsdelegation ein oder informiert diese.
 
 ###### Art. 29 Personalkommission
 
@@ -526,7 +526,7 @@ Für Personalentscheide, die nicht unter die Artikel 26 und 27 fallen, sind zust
 Folgende Ämter sind Personen mit Schweizer Staatsangehörigkeit vorbehalten:
 
 - a. Generalsekretärin oder Generalsekretär der Bundesversammlung;
-- b.[^48] …
+- b.[^51] …
 - c. Sekretärin oder Sekretär des Ständerates;
 - d. Sekretärin oder Sekretär der Geschäftsprüfungskommissionen und der Geschäftsprüfungsdelegation;
 - e. Sekretärin oder Sekretär der Finanzkommissionen und der Finanzdelegation.
@@ -537,7 +537,7 @@ Folgende Ämter sind Personen mit Schweizer Staatsangehörigkeit vorbehalten:
 
 <sup>2</sup> Die für das Personalwesen zuständige Fachstelle arbeitet eine Empfehlung aus.
 
-<sup>3</sup> Die Bewertungskriterien gemäss BPV[^49] und die Richtlinien des Eidgenössischen Finanzdepartements sind sinngemäss anwendbar. Die Bewertungsstellen nach Artikel 53 Buchstaben a und b BPV können konsultiert werden.
+<sup>3</sup> Die Bewertungskriterien gemäss BPV[^52] und die Richtlinien des Eidgenössischen Finanzdepartements sind sinngemäss anwendbar. Die Bewertungsstellen nach Artikel 53 Buchstaben a und b BPV können konsultiert werden.
 
 <sup>4</sup> Weist die Verwaltungsdelegation eine Funktion den Lohnklassen 32–38 zu, so konsultiert sie die Finanzdelegation.
 
@@ -551,7 +551,7 @@ Die Ausführungsbestimmungen des Eidgenössischen Finanzdepartements über die w
 
 ###### Art. 35 Einschränkung des Streikrechts
 
-<sup>1</sup> Die Mitarbeitenden der Parlamentsdienste dürfen nicht streiken, soweit sie im Rahmen von Artikel 96 BPV[^50] wesentliche Aufgaben für die Sicherstellung der Funktionsfähigkeit des Kommissions- und Sessionsbetriebs der Bundesversammlung wahrnehmen.
+<sup>1</sup> Die Mitarbeitenden der Parlamentsdienste dürfen nicht streiken, soweit sie im Rahmen von Artikel 96 BPV[^53] wesentliche Aufgaben für die Sicherstellung der Funktionsfähigkeit des Kommissions- und Sessionsbetriebs der Bundesversammlung wahrnehmen.
 
 <sup>2</sup> Die oder der Delegierte der Verwaltungsdelegation bezeichnet im konkreten Fall die Personen, denen die Ausübung des Streikrechts untersagt ist.
 
@@ -563,13 +563,13 @@ Verwaltungsverordnungen, die für die Bundesverwaltung gelten, werden für die P
 
 ###### Art. 37 Aufhebung bisherigen Rechts
 
-Die Verordnung der Bundesversammlung vom 7. Oktober 1988[^51] über die Parlamentsdienste wird aufgehoben.
+Die Verordnung der Bundesversammlung vom 7. Oktober 1988[^54] über die Parlamentsdienste wird aufgehoben.
 
 ###### Art. 38 Inkrafttreten
 
 Diese Verordnung der Bundesversammlung tritt mit Ausnahme von Artikel 23 Absatz 2 am 1. Dezember 2003 in Kraft. Die Koordinationskonferenz bestimmt das Inkrafttreten von Artikel 23 Absatz 2.
 
-# Übergangsbestimmung zur Änderung vom 22. Juni 2007[^52]
+# Übergangsbestimmung zur Änderung vom 22. Juni 2007[^55]
 
 Die bisherigen stellvertretenden Generalsekretärinnen oder Generalsekretäre behalten diesen Titel bis zur Beendigung ihres Arbeitsverhältnisses.
 
@@ -607,21 +607,24 @@ Die bisherigen stellvertretenden Generalsekretärinnen oder Generalsekretäre be
 [^32]: [AS 1991 210. AS 2007 7011 Art. 16].
 [^33]: Fassung gemäss Ziff. I der V der BVers vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3467; BBl 2017 6797 6865).
 [^34]: Fassung gemäss Ziff. I der V der BVers vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3467; BBl 2017 6797 6865).
-[^35]: Eingefügt durch Ziff. I der V der BVers vom 18. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 2993; BBl 2004 1633 1639).
-[^36]: Eingefügt durch Ziff. I der V der BVers vom 19. Juni 2015, in Kraft seit 7. Sept. 2015 (AS 2015 2889; BBl 2015 1003 1013).
-[^37]: SR 172.010.442
-[^38]: Eingefügt durch Ziff. I der V der BVers vom 16. März 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3549; BBl 2017 6877 6889).
-[^39]: Fassung gemäss Ziff. I der V der BVers vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3467; BBl 2017 6797 6865).
-[^40]: Fassung gemäss Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der Führungsstrukturen), in Kraft seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
-[^41]: Fassung gemäss Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der Führungsstrukturen), in Kraft seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
-[^42]: SR 172.220.1
-[^43]: Aufgehoben durch Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der Führungsstrukturen), mit Wirkung seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
-[^44]: Eingefügt durch Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der Führungsstrukturen), in Kraft seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
-[^45]: Fassung gemäss Ziff. I der V der BVers vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3467; BBl 2017 6797 6865).
-[^46]: Eingefügt durch Ziff. I der V der BVers vom 19. Juni 2015, in Kraft seit 7. Sept. 2015 (AS 2015 2889; BBl 2015 1003 1013).
-[^47]: SR 172.220.111.3
-[^48]: Aufgehoben durch Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der Führungsstrukturen), mit Wirkung seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
-[^49]: SR 172.220.111.3
+[^35]: Fassung gemäss Ziff. I der V der BVers vom 17. Dez. 2021 (Staatsangehörigkeiten von Mitgliedern der Bundesversammlung und des Bundesrates), in Kraft seit 1. Juli 2022 (AS 2022 140; BBl 2020 9419).
+[^36]: Fassung gemäss Ziff. I der V der BVers vom 17. Dez. 2021 (Staatsangehörigkeiten von Mitgliedern der Bundesversammlung und des Bundesrates), in Kraft seit 1. Juli 2022 (AS 2022 140; BBl 2020 9419).
+[^37]: Aufgehoben durch Ziff. I der V der BVers vom 17. Dez. 2021 (Staatsangehörigkeiten von Mitgliedern der Bundesversammlung und des Bundesrates), mit Wirkung seit 1. Juli 2022 (AS 2022 140; BBl 2020 9419).
+[^38]: Eingefügt durch Ziff. I der V der BVers vom 18. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 2993; BBl 2004 1633 1639).
+[^39]: Eingefügt durch Ziff. I der V der BVers vom 19. Juni 2015, in Kraft seit 7. Sept. 2015 (AS 2015 2889; BBl 2015 1003 1013).
+[^40]: SR 172.010.442
+[^41]: Eingefügt durch Ziff. I der V der BVers vom 16. März 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3549; BBl 2017 6877 6889).
+[^42]: Fassung gemäss Ziff. I der V der BVers vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3467; BBl 2017 6797 6865).
+[^43]: Fassung gemäss Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der Führungsstrukturen), in Kraft seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
+[^44]: Fassung gemäss Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der Führungsstrukturen), in Kraft seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
+[^45]: SR 172.220.1
+[^46]: Aufgehoben durch Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der Führungsstrukturen), mit Wirkung seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
+[^47]: Eingefügt durch Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der Führungsstrukturen), in Kraft seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
+[^48]: Fassung gemäss Ziff. I der V der BVers vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3467; BBl 2017 6797 6865).
+[^49]: Eingefügt durch Ziff. I der V der BVers vom 19. Juni 2015, in Kraft seit 7. Sept. 2015 (AS 2015 2889; BBl 2015 1003 1013).
 [^50]: SR 172.220.111.3
-[^51]: [AS 1989 334; 1991 482; 1993 3; 1995 4880; 2000 284; 2001 3590]
-[^52]: AS 2007 3475; BBl 2007 4273
+[^51]: Aufgehoben durch Ziff. I der V der BVers vom 22. Juni 2007 (Änderung der Führungsstrukturen), mit Wirkung seit 1. Aug. 2007 (AS 2007 3475; BBl 2007 4273).
+[^52]: SR 172.220.111.3
+[^53]: SR 172.220.111.3
+[^54]: [AS 1989 334; 1991 482; 1993 3; 1995 4880; 2000 284; 2001 3590]
+[^55]: AS 2007 3475; BBl 2007 4273
