@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211943/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 1
 
@@ -134,7 +134,7 @@ Beilagen als Teil des Geschäftsberichtes.
 Erreichen seiner Legislaturziele sowie zur Einhaltung des Budgets des
 laufenden Jahres erforderlichen Korrekturmassnahmen.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 3
 
@@ -227,7 +227,7 @@ in ihrem Zuständigkeitsbereich, koordinieren die diesbezüglichen staatlichen T
 und arbeiten mit den weiteren zuständigen Stellen zusammen. Sie
 betreiben die erforderlichen Informationssysteme.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 5
 
@@ -313,7 +313,7 @@ Kantonsrungen abgibt, erfordern einen vorgängigen Beschluss des Regierungs- der
 regierungen
 rates.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 7
 
@@ -401,7 +401,7 @@ eine andere Geschäftsart fallen.
 2 Der Regierungsrat beschliesst über sie ohne Einzelberatung
 gesamthaft durch Aufruf der entsprechenden Traktandenliste.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 9
 
@@ -486,7 +486,7 @@ nen und die Staatskanzlei beachten diese bei der Antragstellung.
 2 Bei Geschäften von erheblicher politischer oder finanzieller Tragweite äussert sich der Antrag begründet zur Übereinstimmung mit den
 Richtlinien der Regierungspolitik. Vorbehalten bleiben zusätzliche Abklärungen der Finanzdirektion gemäss Finanzcontrollingverordnung.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 11
 
@@ -580,7 +580,7 @@ Beschlussfassung zu stellen und nachfolgend sobald als möglich zu
 begründen.
 2 Der Minderheitsantrag wird unter der nächstfolgenden Beschlussnummer in das Protokoll aufgenommen. Er wird nicht veröffentlicht.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 13
 
@@ -659,7 +659,7 @@ weitere Aufgaben gemäss dieser Verordnung.
 § 54. Ist die Staatsschreiberin oder der Staatsschreiber und die AusserStellvertreterin oder der Stellvertreter an der Amtsausübung verhin- ordentliche
 dert, bezeichnet die Regierungspräsidentin oder der Regierungspräsi- Stellvertretung
 dent eine ausserordentliche Stellvertretung.
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 15
 
@@ -756,7 +756,7 @@ der Direktion und ist insoweit gegenüber den Amtsleitungen weisungsbefugt.
 3 Die Direktionsvorsteherin oder der Direktionsvorsteher kann die
 Generalsekretärin oder den Generalsekretär im Einzelfall mit weiteren Stellvertretungsaufgaben nach aussen beauftragen.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 17
 
@@ -849,7 +849,7 @@ Massnahmen.
 2 Die GSK tauscht Informationen über Geschäfte von wesentlicher
 politischer oder finanzieller Bedeutung sowie mit direktionsübergreifendem Charakter aus, koordiniert soweit erforderlich die Geschäftsund Terminplanung und berät Anliegen und Geschäfte, die ihre Mitglieder einbringen.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 19
 
@@ -937,7 +937,7 @@ b. den Leiterinnen und Leitern Human Resources (HR) der Direktionen und der Staa
 Personen zu den Sitzungen beigezogen werden.
 3 Die HRK kann zur Vorbereitung ihrer Geschäfte Ausschüsse bilden.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 21
 
@@ -1026,7 +1026,7 @@ Kraft seit 1. November 2012.
 seit 1. Januar 2013.
 2
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 23
 
@@ -1125,8 +1125,10 @@ Kraft seit 1. Januar 2022.
 In Kraft seit 1. Januar 2022.
 62 Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 594; ABl 2021-10-29). In
 Kraft seit 1. Januar 2022.
+63 Fassung gemäss RRB vom 27. April 2022 (OS 77, 259; ABl 2022-05-06). In Kraft
+seit 1. Juli 2022.
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 25
 
@@ -1206,7 +1208,7 @@ Finanzpolitik einschliesslich Finanz- und Lastenausgleich mit Bund und Kantonen
 12. Zentrale Beschaffung von Drucksachen und Material
 13. Querschnittdienstleistungen in den Bereichen Personalwesen und Personalentwicklung, Rechnungswesen, Informatik
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 27
 
@@ -1286,7 +1288,7 @@ Bildungsplanung, -monitoring und -statistik
 Unterrichts- und Beitragswesen in den Bereichen Volksschule, Mittelschulen
 und Berufs- und Weiterbildung
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 29
 
@@ -1349,7 +1351,7 @@ VOG RR
 28.31 Bergregal
 29.31 Aufsicht über das Zweitwohnungswesen
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 31
 
@@ -1359,20 +1361,18 @@ VOG RR
 
 Anhang 2: Gliederung der Direktionen
 (§ 59)
-1. Justiz und Inneres
+1. Direktion der Justiz und des Innern63
 1.1 Verwaltungseinheiten mit Amtsstruktur
 a.54 Justizvollzug und Wiedereingliederung
-b.11 Oberstaatsanwaltschaft und Staatsanwaltschaften (Strafverfolgung
-Erwachsene)
+b.63 Oberstaatsanwaltschaft und Staatsanwaltschaften (Staatsanwaltschaft)
 c.14 Oberjugendanwaltschaft und Jugendanwaltschaften (Jugendstrafrechtspflege)
 d. Gemeindeamt
 e. Handelsregisteramt
-f. Amt für berufliche Vorsorge und Stiftungen
-g. Statistisches Amt
-h. Staatsarchiv
+f. Statistisches Amt
+g. Staatsarchiv
 1.2 Weitere Verwaltungseinheiten
-a.11 Fachstelle für Gleichstellung von Frau und Mann
-b. Fachstelle für Integrationsfragen
+a.63 Fachstelle Gleichstellung
+b.63 Fachstelle Integration
 c. Fachstelle Kultur
 d. Kantonale Opferhilfestelle
 1.3 Administrativ angegliederte Einheiten14
@@ -1414,7 +1414,7 @@ b.56 Amt für Mobilität
 4.2 Administrativ angegliederte Einheiten
 a. Zürcher Verkehrsverbund ZVV
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 33
 
@@ -1502,7 +1502,7 @@ und Zivilschutz, Sozialamt, Sportamt
 2.238 Passbüro, Gewerbebewilligungen,
 Eichämter
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 Gesamter Aufgabenbereich, unter Vorbehalt
 abweichender Regelungen in anderen
@@ -1606,7 +1606,7 @@ Adoptionswesens.
 7.231 Amt für Abfall, Wasser, Energie
 und Luft
 
-1. 1. 22 - 115
+1. 7. 22 - 117
 
 a. Anordnungen im Bereich Bodenschutz,
 b. . . .51
