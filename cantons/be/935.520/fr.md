@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.520"
 title: "Kantonale Geldspielverordnung"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192560/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219301/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19471"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur les jeux d'argent (OCJAr)
-du 02.12.2020 (état au 01.01.2021)
+du 02.12.2020 (état au 01.07.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 11, alinéa 1, 17, alinéa 4, 18, alinéa 2, 20, alinéa 1, 21, alinéa 1,
@@ -128,8 +128,8 @@ Art. 8
 Demande
 1
 La demande visant l'émission d'une petite loterie doit être déposée auprès du
-Secrétariat général de la Direction de la sécurité au plus tard le 30 septembre
-de l'année précédant le début prévu de la mise en vente des billets.
+Secrétariat général de la Direction de la sécurité au plus tard trois mois avant
+le début prévu de la mise en vente des billets. *
 Art. 9
 Valeur d'émission
 1
@@ -697,8 +697,15 @@ de biens du patrimoine immobilier,
 de biens du patrimoine mobilier technique.
 2
 Seules des personnes morales d'utilité publique peuvent bénéficier de subventions pour des biens du patrimoine mobilier technique.
-3
+2a
 
+Il est possible de renoncer à l'exigence définie à l'alinéa 2 si les biens du patrimoine mobilier technique *
+a
+b
+
+appartiennent à une entreprise de transport concessionnaire et
+sont utilisés pour le transport régulier de voyageurs selon un horaire.
+3
 Lorsque des biens du patrimoine mobilier technique sont utilisés exclusivement à des fins muséales, ils doivent en outre appartenir à une collection d'importance nationale.
 Art. 50
 Procédure
@@ -744,7 +751,9 @@ Le Secrétariat général de la Direction de la sécurité et l'Office de la cul
 dressent un bilan intermédiaire au plus tard à la moitié de la période quadriennale et prennent les mesures qui s'imposent.
 3
 
-Les subventions destinées aux sites archéologiques, aux lieux de découvertes et aux ruines ne sont pas soumises au plafond prévu à l'alinéa 1.
+Les subventions destinées aux sites archéologiques, aux lieux de découvertes et aux ruines *
+a * ne sont pas soumises au plafond prévu à l'alinéa 1,
+b * peuvent s'élever à 70 pour cent au plus des frais déterminants.
 
 4.2.4 Nature et protection de l'environnement
 Art. 54
@@ -1034,22 +1043,23 @@ des projets d'utilité publique servant à la pratique du sport le plus directem
 Ils sont réservés au sport défini comme une activité physique et motrice directe qui caractérise la discipline.
 3
 
+Sont exclus du subventionnement en particulier
+
 a
 b
-c
+c*
 d
-e
+e*
 f
 g
 h
 i
 
-Sont exclus du subventionnement en particulier
 les manifestations à caractère commercial,
 le sport professionnel,
-les sports motorisés,
+les sports motorisés, à l'exception du vol à voile,
 les sports extrêmes et à risque,
-les sports de réflexion,
+les sports de réflexion, à l'exception des échecs,
 l'e-sport,
 les sports centrés sur des animaux,
 les publications scientifiques, les congrès et les travaux et activités comparables en lien avec le sport,
@@ -1222,8 +1232,11 @@ Relève dans le sport de compétition
 1
 Des subventions visant la promotion de la relève dans le sport de compétition
 peuvent être octroyées pour la relève des cadres et les jeunes talents âgés de
-5 à 20 ans et domiciliés dans le canton, jusqu'à concurrence de trois millions
-de francs par année civile.
+5 à 20 ans et domiciliés dans le canton, jusqu'à concurrence de quatre millions
+de francs par année civile. *
+1a
+
+Elles peuvent s'élever à 75 pour cent au plus des dépenses totales engagées par la requérante ou le requérant pour la promotion de la relève. *
 
 23
 2
@@ -1274,8 +1287,7 @@ Des subventions peuvent être octroyées
 a
 
 aux fédérations cantonales, en guise de soutien pour les prestations fournies aux associations sportives bernoises et à leurs membres,
-b
-aux fédérations intercantonales, de façon proportionnelle, pour autant que
+b * aux fédérations intercantonales, de façon proportionnelle, pour autant que
 25 pour cent au moins des associations membres aient leur siège dans le
 canton.
 2
@@ -1604,6 +1616,14 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2021.
 
+T1 Dispositions transitoires de la modification du 25.05.2022 *
+Art. T1-1 *
+1
+Les demandes pendantes en première instance au moment de l'entrée en vigueur de la présente modification sont régies par le nouveau droit.
+2
+
+Les promesses de subvention accordées selon l'ancien droit restent valables.
+
 Berne, le 2 décembre 2020
 
 1)
@@ -1625,9 +1645,37 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 02.12.2020
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
 
 Entrée en vigueur
 01.01.2021
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 
 Elément
 
@@ -1636,10 +1684,52 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 8 al. 1
+Art. 49 al. 2a
+Art. 53 al. 3
+Art. 53 al. 3, a
+Art. 53 al. 3, b
+Art. 69 al. 3, c
+Art. 69 al. 3, e
+Art. 80 al. 1
+Art. 80 al. 1a
+Art. 82 al. 1, b
+Titre T1
+Art. T1-1
+Annexe A1
+Annexe A3
 
 première version
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+Contenu modifié
+Contenu modifié
 
 20-133
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
 
 31
 
@@ -1651,41 +1741,113 @@ Elément
 Décision
 
 Texte législatif
+Art. 8 al. 1
+Art. 49 al. 2a
+Art. 53 al. 3
+Art. 53 al. 3, a
+Art. 53 al. 3, b
+Art. 69 al. 3, c
+Art. 69 al. 3, e
+Art. 80 al. 1
+Art. 80 al. 1a
+Art. 82 al. 1, b
+Titre T1
+Art. T1-1
+Annexe A1
+Annexe A3
 
 02.12.2020
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
+25.05.2022
 
 Entrée en vigueur
 01.01.2021
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+Contenu modifié
+Contenu modifié
 
 20-133
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
+22-045
 
 1
 
 935.520-A1
 
 Annexe 1 à l'article 35, alinéa 2
-(état au 01.01.2021)
+(état au 01.07.2022)
 
 Art. A1-1 Formule de calcul des subventions pour les projets de
 construction dans le domaine du Fonds de loterie
-1 Le taux de subventionnement est calculé sur la base des frais imputables au
+1 Sous réserve de l'alinéa 1a, le taux de subventionnement est calculé sur la
 
-sens de l'article 35, alinéa 1 selon la formule suivante:
+base des frais imputables au sens de l'article 35, alinéa 1 selon la formule
+suivante:
 y = f (x ) = Ymax –
 
 K
-xz +
-
-2 L'asymptote Y
-
-K
+xz + K
 Ymax
+
+1a Il est fixé de manière forfaitaire à 30 pour cent des frais imputables lorsque
+
+ces derniers sont inférieurs à 500'000 francs.
+2 L'asymptote Y
 
 max est limitée à dix millions de francs.
 
@@ -1701,45 +1863,48 @@ Subvention en francs
 
 6000
 
-1020
+1800
 
-17 %
+30 %
 
 10’000
 
-1830
+3000
 
-18 %
+30 %
 
 25’000
 
-5190
+7500
 
-21 %
+30 %
 
 50’000
 
-11’400
+15’000
 
-23 %
+30 %
 
 100’000
 
-25’100
+30’000
 
-25 %
+30 %
 
 125’000
 
-32’400
+37’500
 
-26 %
+30 %
 
+2
+
+935.520-A1
 250’000
 
-71’200
+75’000
 
-28 %
+30 %
 
 500’000
 
@@ -1753,9 +1918,6 @@ Subvention en francs
 
 34 %
 
-2
-
-935.520-A1
 5’000’000
 
 1’789’800
@@ -1875,7 +2037,7 @@ imputables
 935.520-A3
 
 Annexe 3 à l'article 40, alinéa 1
-(état au 01.01.2021)
+(état au 01.07.2022)
 
 Art. A3-1 Délais et échéances
 1 Les demandes de subvention à charge du Fonds de loterie doivent être
@@ -1887,10 +2049,11 @@ a
 b
 
 c
-
 d
 
 e
+
+f
 
 domaine de la culture, catégorie de
 la culture populaire, subventions
@@ -1903,11 +2066,7 @@ pour l'acquisition d'uniformes, de
 costumes folkloriques et
 d'instruments conformément à
 l'article 48, alinéa 1,
-domaine de la culture, catégorie de
-la culture populaire, subventions
-pour des manifestations
-conformément à l'article 48,
-alinéa 2,
+…
 domaine de la coopération au
 développement et du secours en
 cas de catastrophe, catégorie de la
@@ -1920,6 +2079,10 @@ développement et du secours en
 cas de catastrophe, catégorie du
 secours en cas de catastrophe
 conformément à l'article 61,
+domaine de la société, catégorie
+des organisations de jeunesse,
+subventions par membre
+conformément à l'article 63,
 
 le 30 avril de l'année civile en
 cours,
@@ -1928,36 +2091,29 @@ le 31 décembre de l'année suivant
 l'acquisition du matériel (la date de
 la facture faisant foi),
 
-le 31 octobre, pour l'année
-suivante,
-
+…
 fin février,
 
 sans tarder après un événement,
 sur demande,
 
+le 30 juin de l'année civile en
+cours,
+
 2
 
 935.520-A3
-f
-
 g
 
-domaine de la société, catégorie
-des organisations de jeunesse,
-subventions par membre
-conformément à l'article 63,
 domaine des subventions
 périodiques pour la conservation et
 l'entretien de monuments
 historiques d'importance nationale
 conformément aux articles 66 à 68,
 
-le 30 juin de l'année civile en
-cours,
-
-au moins deux ans avant le début
-d'une nouvelle période de
+pour la première demande
+déposée, au moins deux ans avant
+le début d'une nouvelle période de
 prestations.
 
 2 Les demandes de subvention à charge du Fonds du sport doivent être
@@ -1973,6 +2129,8 @@ c
 d
 
 e
+
+f
 
 domaine de la construction et de la
 remise en état d'infrastructures
@@ -1998,6 +2156,9 @@ domaine de la promotion des
 associations et des fédérations,
 catégorie des cours conformément
 à l'article 81,
+domaine du soutien général aux
+fédérations, catégorie du soutien
+général aux fédérations,
 
 60 jours après l'acquisition de
 l'engin d'entretien,
@@ -2014,10 +2175,12 @@ impaires,
 trois mois après la clôture de
 l'exercice de la fédération,
 
+le 30 juin des années civiles
+paires,
+
 3
 
 935.520-A3
-f
 
 g
 
@@ -2025,9 +2188,6 @@ h
 
 i
 
-domaine du soutien général aux
-fédérations, catégorie du soutien
-général aux fédérations,
 subventions aux fédérations
 conformément à l'article 82,
 domaine du soutien général aux
@@ -2044,9 +2204,6 @@ promotion du sport, catégorie des
 grandes manifestations de sport
 populaire conformément à
 l'article 88,
-
-le 30 juin des années civiles
-paires,
 
 90 jours après la fin de la
 compétition,
