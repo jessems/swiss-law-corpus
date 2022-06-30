@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.211"
 title: "Sozialhilfe- und Präventionsverordnung"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215413/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219295/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/49"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 851.211
 
 Sozialhilfe- und Präventionsverordnung (SPV)
-Vom 28. August 2002 (Stand 1. Mai 2022)
+Vom 28. August 2002 (Stand 1. Juli 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 10, 11 Abs. 2, 17 Abs. 2, 18 Abs. 1 bis und 4, 19 Abs. 1 und 5, 19b
@@ -66,7 +66,8 @@ Existenzsicherung und soziales Existenzminimum (§ 4 SPG)
 2 Das soziale Existenzminimum gewährleistet zudem die Teilhabe am Sozial- und Arbeitsleben nach den individuellen Verhältnissen.
 § 4
 Anspruch und Subsidiarität (§ 5 SPG)
-1 Anspruch auf Sozialhilfe haben Einzelpersonen oder Personengemeinschaften, die
+1
+Anspruch auf Sozialhilfe haben Einzelpersonen oder Personengemeinschaften, die
 eine Unterstützungseinheit gemäss § 32 Abs. 3 bilden. Vorbehalten bleiben die Bestimmungen über den Unterstützungswohnsitz. *
 2 Als andere Hilfeleistungen im Sinne von § 5 Abs. 1 SPG gelten Ansprüche aus familienrechtlicher Unterhalts- und Verwandtenunterstützungspflicht, Ansprüche aus
 Sozial- und anderen Versicherungen, Stipendien sowie Zuwendungen Dritter.
@@ -126,7 +127,8 @@ zu stellen. Absatz 3 bleibt vorbehalten.
 3 Bei ambulanter ärztlicher Behandlung oder bei Einweisung in ein Spital ist das Gesuch um Kostengutsprache, sofern eine vorgängige Gesuchstellung nicht möglich ist,
 spätestens innert 60 Tagen seit Behandlungsbeginn oder Eintritt einzureichen. § 14
 Abs. 2 SPG bleibt vorbehalten.
-4 Ohne Kostengutsprache oder bei verspäteter Gesuchstellung besteht keine Pflicht
+4
+Ohne Kostengutsprache oder bei verspäteter Gesuchstellung besteht keine Pflicht
 zur Kostenübernahme bereits erbrachter Leistungen.
 5 Mit der Erteilung der Kostengutsprache kann die Sozialbehörde den Vorbehalt anbringen, dass Kosten nur in dem Umfang übernommen werden, als nicht die gesuchstellende Person oder Dritte dafür aufkommen. § 7 SPG bleibt vorbehalten. Zur Geltendmachung der Kostenübernahme hat die gesuchstellende Person oder ihre bevollmächtigte Vertretung in diesem Fall der Sozialbehörde den Nachweis zu erbringen,
 dass ihre eigenen Mittel beziehungsweise die Leistungen Dritter nicht ausreichen.
@@ -168,8 +170,9 @@ Renten, Unterhaltsbeiträge, Verwandtenunterstützungsbeiträge und ähnliches.
 andere Leistungen mit wirtschaftlichem Wert, die ansonsten über den Grundbedarf zu
 decken sind.
 3 Als Vermögen gelten insbesondere alle Geldmittel, Guthaben, Forderungen, Wertpapiere, Wertgegenstände, Grundeigentum, Liegenschaften und allgemein andere
-Vermögenswerte beziehungsweise Güter, auf die ein Eigentumsanspruch besteht, sowie realisierbare Versicherungs- und Vorsorgeansprüche. Leistungen aus Genugtuung und Integritätsentschädigung gelten nur soweit als Vermögen, als sie die in Art.
-11 Abs. 1 lit. c des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006 1) enthaltenen Vermögensfreigrenzen überschreiten. *
+Vermögenswerte beziehungsweise Güter, auf die ein Eigentumsanspruch besteht, sowie realisierbare Versicherungs- und Vorsorgeansprüche. Leistungen aus Genugtuung und Integritätsentschädigung gelten nur soweit als Vermögen, als sie die in
+Art. 11 Abs. 1 lit. c des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006 1) enthaltenen
+Vermögensfreigrenzen überschreiten. *
 4 Der Vermögensfreibetrag pro Person beträgt Fr. 1'500.–, maximal aber Fr. 4'500.–
 pro Unterstützungseinheit gemäss § 32 Abs. 3. *
 § 12
@@ -199,7 +202,8 @@ Entschädigung für die Haushaltsführung *
 Lage, den Haushalt für eine oder mehrere Personen, die nicht unterstützt werden, zu
 führen, wird ihr ein Betrag als Haushaltsentschädigung – ungeachtet einer effektiven
 Auszahlung – als eigene Mittel angerechnet. *
-2 Die Berechnung des Betrags für die Entschädigung für die Haushaltsführung richtet
+2
+Die Berechnung des Betrags für die Entschädigung für die Haushaltsführung richtet
 sich nach den SKOS-Richtlinien. Bei der Bemessung der Entschädigung ist die finanzielle Leistungsfähigkeit der nicht unterstützten Person und die erwartete Arbeitsleistung zu berücksichtigen. *
 3 Übernimmt die unterstützte Person zusätzlich die Betreuung von einem oder mehreren Kindern der nicht unterstützten Person, ist der Betrag an die unterstützte Person
 im Rahmen der finanziellen Leistungsfähigkeit mindestens zu verdoppeln. *
@@ -471,7 +475,8 @@ Unterhaltsverpflichtungen und Darlehenstilgung. *
 Einkommensfreibetrag gewährt.
 2 Der Einkommensfreibetrag wird nach Massgabe des Arbeitspensums gewährt. Bei
 einer Vollzeitbeschäftigung beträgt er Fr. 400.– pro Monat.
-3 Auszubildende haben Anspruch auf die Hälfte des Einkommensfreibetrags.
+3
+Auszubildende haben Anspruch auf die Hälfte des Einkommensfreibetrags.
 § 20b * Integrationszulage
 1 Unterstützte Personen, die sich besonders um ihre soziale und/oder berufliche Integration bemühen, haben Anspruch auf eine Integrationszulage.
 
@@ -550,7 +555,7 @@ b)
 die Einkünfte um 20 %.
 2 Die Gebühr beträgt Fr. 800.– für das ganze Jahr. Ist der Aufwand im Einzelfall nur
 geringfügig, kann die Gebühr angemessen reduziert werden. *
-3 Die Kosten des betreibungsrechtlichen Verfahrens sind von der unterhaltsbeitragsberechtigten Person zu tragen.
+3…*
 
 15
 
@@ -609,8 +614,7 @@ unterhaltsbeitragspflichtigen Elternteiles leben, finden Absatz 1 lit. a, b oder
 Höhe der Bevorschussung (§ 35 SPG)
 1 Übersteigen die Jahreseinkünfte zuzüglich die aus einem Rechtstitel zu bevorschussenden Unterhaltsbeiträge den gemäss § 27 Abs. 1 dieser Verordnung massgebenden Grenzbetrag, so entspricht die Bevorschussung der Differenz zwischen dem
 Grenzbetrag und den Jahreseinkünften.
-2
-Im Übrigen gelten für die Teilbevorschussung die §§ 32–38 SPG sinngemäss.
+2 Im Übrigen gelten für die Teilbevorschussung die §§ 32–38 SPG sinngemäss.
 § 29
 Verfahren (§ 36 SPG)
 1 Das Gesuch um Bevorschussung erfolgt schriftlich und muss sämtliche zur Bemessung der Leistungen erforderlichen Angaben über die persönlichen und wirtschaftlichen Verhältnisse samt den dazu gehörigen Unterlagen enthalten. Der Kantonale Sozialdienst stellt den Gemeinden hierzu ein entsprechendes Formular zur Verfügung.
@@ -713,7 +717,8 @@ Kostentragung durch den Kanton; Verfahren
 (§ 51 SPG)
 1 Für Flüchtlinge gilt § 47 Abs. 2 SPG sinngemäss, solange der Bund dem Kanton
 Abgeltungen leistet. *
-2 Für die vom Kanton gemäss § 51 Abs. 1 lit. b, c und d SPG voll zu vergütenden
+2
+Für die vom Kanton gemäss § 51 Abs. 1 lit. b, c und d SPG voll zu vergütenden
 Sozialhilfekosten stellen die Gemeinden dem Kantonalen Sozialdienst vierteljährlich
 innert 60 Tagen nach Quartalsende Rechnung. *
 3 Die Gemeinde ist verpflichtet, jene Fälle, in denen der Kanton die Kosten trägt, dem
@@ -722,39 +727,9 @@ Unterstützungen an:
 a)
 Personen ohne Unterstützungswohnsitz;
 b) * Personen, die in den Anwendungsbereich internationaler Abkommen fallen.
-§ 35
+§ 35 *
 
-Kantonsbeteiligung an Institutionen der Tagesbetreuung von Kindern
-(§ 51 SPG) *
-1 Die Kostenbeteiligung des Kantons gemäss § 51 Abs. 2 SPG setzt voraus, dass die
-Leistungsvereinbarung sich an schweizerischen oder kantonalen Qualitätsstandards
-ausrichtet.
-2 Die angemessene Beteiligung der Gemeinde an den Betriebskosten von Einrichtungen beinhaltet einen mindestens dem Kantonsbeitrag entsprechenden Geldbetrag. Naturalleistungen sind in Geldwerte umzurechnen. Bei der Beteiligung mehrerer Gemeinden gilt die Beitragshöhe gesamthaft.
-3 Die anrechenbaren Betriebskosten ergeben sich aus der Differenz aus den anrechenbaren Einnahmen gemäss Absatz 4 und den anrechenbaren Ausgaben gemäss Absatz
-5 nachstehend.
-4 Als anrechenbare Einnahmen gelten:
-a)
-die Kostgelder und Elternbeiträge;
-b)
-Vermögenserträgnisse;
-c) * Betriebsbeiträge öffentlicher und privater Körperschaften, mit Ausnahme der
-Betriebsbeiträge der Gemeinden;
-d)
-übrige Betriebseinnahmen und nicht zweckgebundene Spenden.
-5 Als anrechenbare Ausgaben gelten alle nach Betriebskonzept nötigen Ausgaben mit
-Ausnahme von Amortisationen der Bauschuld, Abschreibungen auf Mobilien, Rückstellungen und wertvermehrenden Anlagen.
-
-20
-
-851.211
-5bis Die Ausrichtung des Kantonsbeitrages erfolgt aufgrund der definitiven Jahresrech-
-
-nung. An den voraussichtlichen Kantonsbeitrag des laufenden Jahres wird aufgrund
-des Voranschlages Mitte des Rechnungsjahres eine Akontozahlung geleistet. *
-6 Im Fall einer Überdeckung wird der Kantonsbeitrag entsprechend reduziert.
-7 Gesuche sind dem Kantonalen Sozialdienst einzureichen. Dieser entscheidet nach
-Vorliegen der definitiven Jahresrechnung über den effektiven Kantonsbeitrag. Zuviel
-geleistete Beiträge sind zurückzuzahlen. *
+…*
 
 7. Weitere Bestimmungen
 § 36
@@ -779,6 +754,9 @@ die Finanzierung unter Einbezug von Ansprüchen gegenüber Dritten anderweitig n
 
 …
 
+20
+
+851.211
 8. Rechtsschutz
 § 39
 Zuständigkeiten
@@ -790,10 +768,6 @@ b)
 Rückerstattungen gemäss § 21 Abs. 4 SPG;
 c) * Streitigkeiten zwischen Gemeinden beziehungsweise einer Gemeinde und dem
 Kantonalen Sozialdienst im Bereich der kostenintensiven Sozialhilfefälle gemäss § 47 Abs. 3 SPG;
-
-21
-
-851.211
 d) * Streitigkeiten zwischen Gemeinden im Bereich des Kostenersatzes gemäss § 53
 SPG;
 e)
@@ -816,20 +790,23 @@ Entscheide, die gestützt auf die Bestimmungen des SPG und der SPV ergehen. *
 9. Übergangs- und Schlussbestimmungen
 § 41
 Übergangsrecht (§ 60 SPG)
-1 Die Geltendmachung von Ansprüchen auf Rückerstattung, Unterhalt und Verwandtenunterstützung im Sinne von § 60 Absatz 4 SPG richtet sich materiell nach den
-§§ 7 beziehungsweise 20 ff. SPG. Die Zuständigkeit liegt beim Kantonalen Sozialdienst. Die Gemeinde, welche Zahlungen erhält, auf die der Kanton Anspruch hat,
-meldet diese dem Kanton.
+1 Die Geltendmachung von Ansprüchen auf Rückerstattung, Unterhalt und Verwandtenunterstützung im Sinne von § 60 Absatz 4 SPG richtet sich materiell nach den §§ 7
+beziehungsweise 20 ff. SPG. Die Zuständigkeit liegt beim Kantonalen Sozialdienst.
+Die Gemeinde, welche Zahlungen erhält, auf die der Kanton Anspruch hat, meldet
+diese dem Kanton.
+
+21
+
+851.211
 2 Nach Ablauf der Übergangsfrist von 5 Jahren übergibt der Kantonale Sozialdienst
+
 die Akten der jeweils zuständigen Gemeinde. Verfahren, in denen der Kantonale Sozialdienst im Zeitpunkt des Übergangs bereits verfügt hat beziehungsweise die prozessual rechtshängig, aber noch nicht rechtskräftig sind, werden vom Kantonalen Sozialdienst zu Ende betreut.
 § 41a * Übergangsrecht der Änderung vom 4. August 2004
 1 Die §§ 19a–19e gelten auch für die Nothilfe an Personen, auf deren Asylgesuch vor
 dem Inkrafttreten dieser Bestimmungen nicht eingetreten wurde.
-
-22
-
-851.211
 § 41b * Übergangsrecht der Änderung vom 4. November 2015
-1 Die im Zeitpunkt des Inkrafttretens der Änderung vom 4. November 2015 in einer
+1
+Die im Zeitpunkt des Inkrafttretens der Änderung vom 4. November 2015 in einer
 Gemeinde untergebrachten Personen bleiben weiterhin in deren Zuständigkeit, auch
 wenn die Gemeinde damit mehr Personen unterbringt, als sie gemäss Aufnahmequote
 verpflichtet ist. In diesem Fall werden keine neuen Zuweisungen vorgenommen.
@@ -848,6 +825,21 @@ und die gesundheitliche Vorsorge für vorschulpflichtige Kinder (Säuglingsfürs
 Änderung bisherigen Rechts (§ 61 SPG)
 1 Die Verordnung über die Gebühren auf dem Gebiete des Gesundheits- und Zivilschutzwesens vom 10. Juni 1991 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
+
+1)
+
+2)
+3)
+
+22
+
+AGS Bd. 11 S. 29; Bd. 12 S. 16, 157; Bd. 13 S. 426; Bd. 14 S. 91, 219, 539, 662; 1996 S. 51,
+73; 1998 S. 367; 2000 S. 30, 314, 2002 S. 7 (SAR 851.111)
+AGS Bd. 3 S. 536, Bd. 5 S. 332; Bd. 6 S. 315. 697; Bd. 7 S. 401
+AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381, 2002
+S. 70 (SAR 301.151)
+
+851.211
 § 44
 Publikation und Inkrafttreten
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar
@@ -860,17 +852,6 @@ Landammann
 HASLER
 Staatsschreiber
 PFIRTER
-
-1)
-
-2)
-3)
-
-AGS Bd. 11 S. 29; Bd. 12 S. 16, 157; Bd. 13 S. 426; Bd. 14 S. 91, 219, 539, 662; 1996 S. 51,
-73; 1998 S. 367; 2000 S. 30, 314, 2002 S. 7 (SAR 851.111)
-AGS Bd. 3 S. 536, Bd. 5 S. 332; Bd. 6 S. 315. 697; Bd. 7 S. 401
-AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381, 2002
-S. 70 (SAR 301.151)
 
 23
 
@@ -1603,6 +1584,8 @@ Beschluss
 12.05.2021
 16.02.2022
 16.02.2022
+18.05.2022
+18.05.2022
 
 26
 
@@ -1654,6 +1637,8 @@ Inkrafttreten
 01.07.2021
 01.05.2022
 01.05.2022
+01.07.2022
+01.07.2022
 
 Element
 § 32 Abs. 3
@@ -1703,6 +1688,8 @@ Element
 § 20c Abs. 1
 § 17e Abs. 1, lit. b)
 § 17e Abs. 1, lit. c)
+§ 26 Abs. 3
+§ 35
 
 Änderung
 eingefügt
@@ -1751,6 +1738,8 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
 aufgehoben
 
 AGS Fundstelle
@@ -1801,6 +1790,8 @@ AGS Fundstelle
 2021/07-09
 2022/10-07
 2022/10-07
+2022/12-10
+2022/12-10
 
 851.211
 Änderungstabelle - Nach Paragraph
@@ -2188,6 +2179,7 @@ Element
 § 22 Abs. 2
 § 26 Abs. 1
 § 26 Abs. 2
+§ 26 Abs. 3
 § 27
 § 27 Abs. 1
 § 27 Abs. 1, lit. a), 1.
@@ -2204,7 +2196,6 @@ Element
 § 27 Abs. 3
 § 27 Abs. 3
 § 27 Abs. 4
-§ 27 Abs. 6
 
 28
 
@@ -2259,6 +2250,7 @@ Beschluss
 26.11.2008
 22.11.2006
 26.11.2008
+18.05.2022
 22.11.2006
 26.11.2008
 02.12.2015
@@ -2275,7 +2267,6 @@ Beschluss
 26.11.2008
 02.12.2015
 25.05.2011
-30.05.2012
 
 Inkrafttreten
 01.01.2022
@@ -2328,6 +2319,7 @@ Inkrafttreten
 01.01.2009
 01.01.2007
 01.01.2009
+01.07.2022
 01.01.2007
 01.01.2009
 01.01.2016
@@ -2344,7 +2336,6 @@ Inkrafttreten
 01.01.2009
 01.01.2016
 01.07.2011
-01.01.2013
 
 Änderung
 geändert
@@ -2397,6 +2388,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 Titel geändert
 geändert
 geändert
@@ -2410,7 +2402,6 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -2466,6 +2457,7 @@ AGS Fundstelle
 2008 S. 572
 2006 S. 306
 2008 S. 572
+2022/12-10
 2006 S. 306
 2008 S. 572
 2015/6-31
@@ -2482,10 +2474,10 @@ AGS Fundstelle
 2008 S. 572
 2015/6-31
 2011/3-36
-2012/6-07
 
 851.211
 Element
+§ 27 Abs. 6
 § 29 Abs. 2
 § 29 Abs. 4
 § 30a
@@ -2508,6 +2500,7 @@ Element
 § 34 Abs. 1
 § 34 Abs. 2
 § 34 Abs. 3, lit. b)
+§ 35
 § 35
 § 35 Abs. 4, lit. c)
 § 35 Abs. 5bis
@@ -2536,6 +2529,7 @@ Anhang 1
 Beschluss
 30.05.2012
 30.05.2012
+30.05.2012
 25.05.2011
 18.10.2017
 18.10.2017
@@ -2557,6 +2551,7 @@ Beschluss
 21.06.2017
 18.10.2017
 24.11.2004
+18.05.2022
 24.11.2004
 24.11.2004
 24.11.2004
@@ -2584,6 +2579,7 @@ Beschluss
 Inkrafttreten
 01.01.2013
 01.01.2013
+01.01.2013
 01.07.2011
 01.01.2018
 01.01.2018
@@ -2605,6 +2601,7 @@ Inkrafttreten
 31.12.2017
 08.04.2018
 01.01.2005
+01.07.2022
 01.01.2005
 01.01.2005
 01.01.2005
@@ -2632,6 +2629,7 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -2653,6 +2651,7 @@ geändert
 geändert
 geändert
 Titel geändert
+aufgehoben
 geändert
 eingefügt
 geändert
@@ -2680,6 +2679,7 @@ Name und Inhalt geändert
 AGS Fundstelle
 2012/6-07
 2012/6-07
+2012/6-07
 2011/3-36
 2017/9-19
 2017/9-19
@@ -2701,6 +2701,7 @@ AGS Fundstelle
 2017/9-08
 2017/9-19
 2004 S. 340
+2022/12-10
 2004 S. 340
 2004 S. 340
 2004 S. 340
