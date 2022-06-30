@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.111"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/142.111/versions/3371/show_as_json"
+version: "2022-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/142.111/versions/3372/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4184"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Finanz- und Kirchendirektion
 
-Vom 01.02.2018 (Stand 01.01.2019)
+Vom 01.02.2018 (Stand 01.07.2022)
 
 Der Vorsteher der Finanz- und Kirchendirektion des Kantons Basel-Landschaft,
 
@@ -43,7 +43,8 @@ beschliesst:
 - b. Ausgaben für die Übernahme der Verlustscheine für die obligatorische Krankenpflegeversicherung;
 - c. Ausgaben für den eidgenössischen Finanzausgleich;
 - d. Ausgaben für den Steueranteil der Landeskirchen;
-- e. Ausgaben aufgrund von gesetzlichen und vertraglichen Versicherungsverhältnissen.
+- e. \* Ausgaben aufgrund von gesetzlichen und vertraglichen Versicherungsverhältnissen;
+- f. \* Ausgaben an die Gemeinden für die Vergütung der Kosten in den Bereichen der Unterstützung bedürftiger Personen, der Unterstützung Asylsuchender sowie der Eingliederung bedürftiger Personen entsprechend den §§ 31, 32 sowie 34 des Sozialhilfegesetzes (SHG)[^3].
 
 ###### § 3 Zuständigkeit innerhalb der Steuerverwaltung
 
@@ -81,6 +82,8 @@ GS 2018.014
 | 21.12.2018 | 01.01.2019 | § 4 | aufgehoben | GS 2019.010 |
 | 21.12.2018 | 01.01.2019 | § 5 | aufgehoben | GS 2019.010 |
 | 21.12.2018 | 01.01.2019 | § 6 Abs. 1 | geändert | GS 2019.010 |
+| 01.07.2022 | 01.07.2022 | § 2 Abs. 2, Bst. e. | geändert | GS 2022.071 |
+| 01.07.2022 | 01.07.2022 | § 2 Abs. 2, Bst. f. | eingefügt | GS 2022.071 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -88,6 +91,8 @@ GS 2018.014
 |---|---|---|---|---|
 | Erlass | 01.02.2018 | 01.01.2018 | Erstfassung | GS 2018.014 |
 | § 1 Abs. 2 | 06.09.2018 | 01.10.2018 | geändert | GS 2018.071 |
+| § 2 Abs. 2, Bst. e. | 01.07.2022 | 01.07.2022 | geändert | GS 2022.071 |
+| § 2 Abs. 2, Bst. f. | 01.07.2022 | 01.07.2022 | eingefügt | GS 2022.071 |
 | § 4 | 21.12.2018 | 01.01.2019 | aufgehoben | GS 2019.010 |
 | § 5 | 21.12.2018 | 01.01.2019 | aufgehoben | GS 2019.010 |
 | § 6 Abs. 1 | 21.12.2018 | 01.01.2019 | geändert | GS 2019.010 |
@@ -95,3 +100,4 @@ GS 2018.014
 
 [^1]: SGS 310.11
 [^2]: SGS 191
+[^3]: SGS 850
