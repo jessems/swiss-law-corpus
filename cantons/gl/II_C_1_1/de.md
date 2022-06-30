@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II C/1/1"
 title: "Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/194000/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7350"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über die Entlöhnung der
 Behördenmitglieder sowie des Staats- und
 Lehrpersonals
 (Lohnverordnung, LohnV)
-Vom 28. Juni 2017 (Stand 1. Juli 2018)
+Vom 28. Juni 2017 (Stand 1. Juli 2022)
 
 Der Landrat,
 gestützt auf Artikel 91 Absatz 1 Buchstabe f der Kantonsverfassung 1), Artikel 17 des Personalgesetzes2) und Artikel 74 des Bildungsgesetzes3),
@@ -139,7 +139,8 @@ und maximal 153 000 Franken.
 
 II C/1/1
 Der Landrat passt das betragsmässige Minimum und Maximum jedes
-Lohnbands mindestens alle vier Jahre und unter Mitberücksichtigung der Finanzlage des Kantons an die Arbeitsmarktentwicklung der Löhne an.
+Lohnbands mindestens alle vier Jahre und unter Mitberücksichtigung der
+Finanzlage des Kantons an die Arbeitsmarktentwicklung der Löhne an.
 5
 
 Art. 6
@@ -219,8 +220,8 @@ kann der Lohn unterhalb des massgebenden Lohnbands liegen.
 Die Anstellungsinstanz legt den Anfangslohn im Einvernehmen mit dem
 Personaldienst fest. Sie trägt dabei den beruflich wie ausserberuflich erworbenen, relevanten Erfahrungen und Kenntnissen angemessen Rechnung.
 4
-Die zuständigen Instanzen legen den Lohn ihrer Angestellten nach den finanziellen Vorgaben und unter Berücksichtigung der Kriterien und Vorgaben
-des Regierungsrates jährlich neu fest.
+Die zuständigen Instanzen legen den Lohn ihrer Angestellten nach den
+finanziellen Vorgaben und unter Berücksichtigung der Kriterien und Vorgaben des Regierungsrates jährlich neu fest.
 1
 
 2.2. Einreihung der Stellen und Lohnfestsetzung der Lehrpersonen
@@ -416,30 +417,43 @@ Allfällige Leistungen der Sozialversicherungen werden an den Lohnnachgenuss nac
 3.2. Gerichte
 Art. 22
 
-Gerichtspräsidium
+Präsidium *
 
-Der Jahreslohn für ein vollamtliches Gerichtspräsidium beträgt
-206 000 Franken.
+Der Jahreslohn für die vollamtlichen Präsidien beträgt 206 000 Franken. *
+Das Pensum des Obergerichtspräsidiums umfasst mindestens 50 Prozent. *
+1
 2
-Das Pensum des Obergerichtspräsidiums ist auf 50 Prozent beschränkt.
+
+Art. 22a * Teilamtliches Vizepräsidium
+Der Jahreslohn für die teilamtlichen Vizepräsidien beträgt im Rahmen ihres
+Pensums 90 Prozent desjenigen der vollamtlichen Präsidien.
+2
+Das Pensum des teilamtlichen Obergerichtsvizepräsidiums umfasst mindestens 50 Prozent.
+3
+Das Pensum des teilamtlichen Kantonsgerichtsvizepräsidiums umfasst
+mindestens 80 Prozent.
 1
 
 Art. 23
 
 Richterinnen und Richter
 
-Richterinnen und Richter haben Anspruch auf ein Sitzungsgeld von
-200 Franken, die nicht vollamtlichen Präsidien auf ein solches von 250 Franken.
+Nebenamtliche Richterinnen und Richter haben Anspruch auf ein Sitzungsgeld von 200 Franken, präsidierende nebenamtliche Richterinnen und Richter auf ein solches von 250 Franken. *
 2
-Für das Studium umfangreicher Akten oder Rechtsschriften kann ein zusätzliches Sitzungsgeld und in besonders aufwändigen Streitsachen ein
-doppeltes Sitzungsgeld ausgerichtet werden.
+In besonders aufwändigen Streitsachen können zusätzliche Sitzungsgelder
+ausgerichtet werden. *
 3
 Werden Richterinnen oder Richter durch eine Aufgabe ungewöhnlich stark
 beansprucht, kann die Verwaltungskommission der Gerichte ihnen eine ausserordentliche Vergütung ausrichten.
 4
-Die Ansätze für Auslagenersatz richten sich nach den personalrechtlichen
-Vorgaben.
+…… *
 1
+
+Art. 23a * Auslagenersatz
+Die Reiseentschädigung richtet sich nach Artikel 28.
+Der Ersatz weiterer Auslagen und deren Ansätze richten sich nach den personalrechtlichen Vorgaben.
+1
+2
 
 Art. 24
 1
@@ -448,12 +462,16 @@ Leistungen bei Nichtwiederwahl oder Tod
 
 Die Leistungen bei Nichtwiederwahl oder Tod richten sich nach Artikel 21.
 
+7
+
+II C/1/1
 3.3. Landrat
 Art. 25
 
 Sitzungsgeld
 
 Die Ratsmitglieder haben Anspruch auf ein Sitzungsgeld von 150 Franken.
+2
 Das Sitzungsgeld wird ausgerichtet für:
 a.
 Landratssitzungen;
@@ -465,11 +483,7 @@ Sitzungen der Kommissionen.
 Das Landratspräsidium und die Kommissionspräsidien haben für die von
 ihnen geleiteten Sitzungen Anspruch auf das doppelte Sitzungsgeld.
 1
-2
 
-7
-
-II C/1/1
 Art. 26
 
 Präsidien
@@ -519,6 +533,9 @@ der Sitzungsgelder und der Reiseentschädigung verantwortlich.
 Die Auszahlung erfolgt zweimal jährlich im Januar und im Juni.
 1
 
+8
+
+II C/1/1
 3.4. Weitere Behörden und Kommissionen
 Art. 30
 
@@ -537,14 +554,10 @@ Vergütung ausrichten.
 4
 Das dem Personalgesetz unterstellte Präsidium und Vizepräsidium haben
 keinen Anspruch auf ein Sitzungsgeld.
-1
-
-8
-
-II C/1/1
+5
 Die Ansätze für Auslagenersatz richten sich nach den personalrechtlichen
 Vorgaben.
-5
+1
 
 Art. 31
 
@@ -574,6 +587,9 @@ A1. Anhang 1: Lohnbänder
 Art. A1-1
 1
 
+9
+
+II C/1/1
 Lohnband
 Lohnband 1
 Lohnband 2
@@ -589,6 +605,8 @@ Lohnband 11
 Lohnband 12
 Lohnband 13
 Lohnband 14
+Lohnband 15
+Lohnband 16
 
 LB Minimum
 49 028
@@ -605,6 +623,8 @@ LB Minimum
 106 921
 113 950
 121 440
+129 423
+137 931
 
 LB Maximum
 71 091
@@ -621,19 +641,6 @@ LB Maximum
 155 036
 165 227
 176 089
-
-9
-
-II C/1/1
-Lohnband
-Lohnband 15
-Lohnband 16
-
-LB Minimum
-129 423
-137 931
-
-LB Maximum
 187 664
 200 000
 
@@ -671,6 +678,9 @@ Fachstellenleiterin, Fachstellenleiter 2; Gruppenleiterin, Gruppenleiter
 Fachstellenleiterin, Fachstellenleiter 1; Gruppenleiterin, Gruppenleiter
 1
 
+10
+
+II C/1/1
 Art. A2-2 Verwaltung
 1
 
@@ -690,11 +700,6 @@ Fachspezialist 3
 8
 Kaufm. Fachspezialistin, Fachspezialist 2; Techn. Fachspezialistin,
 Fachspezialist 2
-
-10
-
-II C/1/1
-Lohnband Funktion
 7
 Kaufm. Fachspezialistin, Fachspezialist 1; Techn. Fachspezialistin,
 Fachspezialist 1
@@ -732,3 +737,193 @@ Sachbearbeiterin, Sachbearbeiter 2 Polizei
 Sachbearbeiterin, Sachbearbeiter 1 Polizei
 
 11
+
+II C/1/1
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+29.06.2022
+
+01.07.2022
+
+Art. 22
+
+Sachüberschrift geänd.
+
+SBE 2022 34
+
+29.06.2022
+
+01.07.2022
+
+Art. 22 Abs. 1
+
+geändert
+
+SBE 2022 34
+
+29.06.2022
+
+01.07.2022
+
+Art. 22 Abs. 2
+
+geändert
+
+SBE 2022 34
+
+29.06.2022
+
+01.07.2022
+
+Art. 22a
+
+eingefügt
+
+SBE 2022 34
+
+29.06.2022
+
+01.07.2022
+
+Art. 23 Abs. 1
+
+geändert
+
+SBE 2022 34
+
+29.06.2022
+
+01.07.2022
+
+Art. 23 Abs. 2
+
+geändert
+
+SBE 2022 34
+
+29.06.2022
+
+01.07.2022
+
+Art. 23 Abs. 4
+
+aufgehoben
+
+SBE 2022 34
+
+29.06.2022
+
+01.07.2022
+
+Art. 23a
+
+eingefügt
+
+SBE 2022 34
+
+12
+
+II C/1/1
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 22
+
+29.06.2022
+
+01.07.2022
+
+Sachüberschrift geänd.
+
+SBE 2022 34
+
+Art. 22 Abs. 1
+
+29.06.2022
+
+01.07.2022
+
+geändert
+
+SBE 2022 34
+
+Art. 22 Abs. 2
+
+29.06.2022
+
+01.07.2022
+
+geändert
+
+SBE 2022 34
+
+Art. 22a
+
+29.06.2022
+
+01.07.2022
+
+eingefügt
+
+SBE 2022 34
+
+Art. 23 Abs. 1
+
+29.06.2022
+
+01.07.2022
+
+geändert
+
+SBE 2022 34
+
+Art. 23 Abs. 2
+
+29.06.2022
+
+01.07.2022
+
+geändert
+
+SBE 2022 34
+
+Art. 23 Abs. 4
+
+29.06.2022
+
+01.07.2022
+
+aufgehoben
+
+SBE 2022 34
+
+Art. 23a
+
+29.06.2022
+
+01.07.2022
+
+eingefügt
+
+SBE 2022 34
+
+13
