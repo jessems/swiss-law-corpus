@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.415"
 title: "Studienordnung für den Masterstudiengang Angewandte Linguistik an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-01-01"
-source: "https://zh.odat.ch/cc/414.253.415-103.html"
+version: "2022-07-01"
+source: "https://zh.odat.ch/cc/414.253.415-117.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23684"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -75,13 +75,17 @@ Der Masterstudiengang kann in den folgenden Vertiefungen durchgeführt werden:
 
 <sup>3</sup> ...[^4]
 
+###### § 7a[^5] Endgültige Abweisung an einer anderen Hochschule
+
+Bewerberinnen und Bewerber, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium in der entsprechenden Vertiefung verweigert. Die Entscheidung liegt bei der Studiengangleitung.
+
 ###### § 8 Wechsel der Vertiefung
 
 <sup>1</sup> Ein Wechsel der Vertiefung muss schriftlich bei der Studiengangleitung beantragt werden.
 
 <sup>2</sup> Die Studiengangleitung entscheidet über den Antrag.
 
-<sup>3</sup> Sie kann die Bewilligung des Wechsels vom Bestehen der Aufnahmeprüfung fachliche Eignung für die neu gewählte Vertiefung abhängig machen.[^5]
+<sup>3</sup> Sie kann die Bewilligung des Wechsels vom Bestehen der Aufnahmeprüfung fachliche Eignung für die neu gewählte Vertiefung abhängig machen.[^6]
 
 # C. Prüfungen und andere Leistungsnachweise
 
@@ -89,7 +93,7 @@ Der Masterstudiengang kann in den folgenden Vertiefungen durchgeführt werden:
 
 Mit der Masterarbeit kann begonnen werden, wenn die Voraussetzungen gemäss Anhang erfüllt sind.
 
-###### § 10[^5] b. Expertinnen und Experten
+###### § 10[^6] b. Expertinnen und Experten
 
 <sup>1</sup> Der schriftliche Teil der Masterarbeiten wird von einer oder einem Dozierenden abgenommen und bewertet.
 
@@ -101,7 +105,7 @@ Wer ein Modul nicht besteht, muss alle nicht bestandenen Leistungsnachweise des 
 
 # D. Studienabschluss und Masterdiplom
 
-###### § 12[^5] Abschluss
+###### § 12[^6] Abschluss
 
 Das Masterstudium ist bestanden, wenn
 
@@ -124,7 +128,7 @@ Der Masterstudiengang wird mit dem Titel «Master of Arts ZFH in Angewandter Lin
 
 Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. August 2009 in Kraft.
 
-# Anhang[^6] zur Studienordnung für den Masterstudiengang Angewandte Linguistik an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhang[^7] zur Studienordnung für den Masterstudiengang Angewandte Linguistik an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für den Masterstudiengang Angewandte Linguistik an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
@@ -144,6 +148,7 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^2]: LS 414.252.3.
 [^3]: Fassung gemäss B vom 2. Juli 2013 (OS 69, 5; ABl 2013-11-15). In Kraft seit 1. Februar 2014.
 [^4]: Aufgehoben durch B vom 14. Juni 2018 (OS 73, 372; ABl 2018-07-27). In Kraft seit 1. Januar 2019.
-[^5]: Fassung gemäss B vom 14. Juni 2018 (OS 73, 372; ABl 2018-07-27). In Kraft seit 1. Januar 2019.
-[^6]: Eingefügt durch B vom 2. Juli 2013 (OS 69, 5; ABl 2013-11-15). In Kraft seit 1. Februar 2014.
-[^7]: Fassung gemäss B vom 23. August 2012 (OS 67, 581; ABl 2012-10-12). In Kraft seit 1. Februar 2013.
+[^5]: Eingefügt durch B vom 21. Januar 2022 (OS 77, 286; ABl 2022-03-25). In Kraft seit 1. Juli 2022.
+[^6]: Fassung gemäss B vom 14. Juni 2018 (OS 73, 372; ABl 2018-07-27). In Kraft seit 1. Januar 2019.
+[^7]: Eingefügt durch B vom 2. Juli 2013 (OS 69, 5; ABl 2013-11-15). In Kraft seit 1. Februar 2014.
+[^8]: Obsolet.
