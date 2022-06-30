@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/408"
 title: "Ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures administratives (OCEl-PA)"
 short: "OCEl-PA"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-408-20170101-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-408-20220701-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance<br>sur la communication électronique dans le cadre de procédures administratives
 
-(OCEl-PA)**[^1]**
+(OCEl-PA)[^1]
 
-du 18 juin 2010 (Etat le 1<sup>er</sup> janvier 2017)
+du 18 juin 2010 (État le 1<sup>er</sup> juillet 2022)
 
 Le Conseil fédéral suisse,
 
@@ -47,7 +47,7 @@ Par plateformes reconnues de messagerie sécurisée (plateformes) on entend cell
 
 <sup>1</sup> Les écrits peuvent être communiqués par voie électronique à toute autorité.
 
-<sup>2</sup> und <sup>3</sup> …[^5]
+<sup>2</sup> et <sup>3</sup> …[^5]
 
 ###### Art. 4 Répertoire
 
@@ -134,15 +134,9 @@ Contrairement à ce que prévoit l’al. 2, let. b, le moment de la notification
 
 <sup>3</sup> Les décisions sont transmises en format PDF/A, les pièces annexées en format PDF. Les factures électroniques à caractère de décision sont transmises en format PDF ainsi que sous forme de données structurées.[^15]
 
-<sup>4</sup> Les décisions sont munies d’une signature électronique qualifiée (art. 2, let. e, SCSE[^16]).[^17]
+<sup>4</sup> Les décisions sont munies d’un cachet électronique réglementé ou d’une signature électronique qualifiée (art. 2, let. d et e, SCSE[^16]).[^17]
 
-<sup>5</sup>
-
-Peuvent être munies d’un cachet électronique réglementé (art. 2, let. d, SCSE):
-
-- a. les copies électroniques de décisions;
-- b. les décisions notifiées selon une procédure automatisée, qui, en raison de leur grand nombre, ne peuvent pas être signées individuellement par un représentant de l’autorité (décisions notifiées en masse);
-- c. les factures électroniques à caractère de décision; le cachet peut être apposé par les prestataires habituels pour l’échange électronique de factures, sur mandat de l’autorité compétente.[^18]
+<sup>5</sup> …[^18]
 
 <sup>6</sup> …[^19]
 
@@ -205,26 +199,26 @@ Pour les décisions notifiées en masse et les factures électroniques à caract
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012 (RO 2012 6069).
 [^2]: RS 172.021
-[^3]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^3]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
 [^4]: RS 272.1
 [^5]: Voir art. 15 al. 2.
-[^6]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^6]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
 [^7]: Voir art. 15 al. 2.
-[^8]: Introduit par le ch. II 2 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
-[^9]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
-[^10]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^8]: Introduit par l’annexe ch. II 2 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^9]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^10]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
 [^11]: RS 943.03
 [^12]: Introduit par le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4243).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012 (RO 2012 6069).
 [^14]: Introduit par le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4243).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4243).
 [^16]: RS 943.03
-[^17]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
-[^18]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 314).
+[^18]: Abrogé par le ch. I de l’O du 18 mai 2022, avec effet au 1er juil. 2022 (RO 2022 314).
 [^19]: Introduit par le ch. I de l’O du 31 oct. 2012 (RO 2012 6069). Abrogé par le ch. I de l’O du 21 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4243).
 [^20]: Introduit par le ch. I de l’O du 31 oct. 2012 (RO 2012 6069). Nouvelle teneur selon le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4243).
 [^21]: Introduit par le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4243).
 [^22]: [RO 2007 5093]
 [^23]: La mod. peut être consultée au RO 2010 3031.
-[^24]: Introduit par le ch. II 2 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 (4667).
+[^24]: Introduit par l’annexe ch. II 2 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 (4667).
 [^25]: RS 943.03

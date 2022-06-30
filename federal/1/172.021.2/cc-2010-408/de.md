@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/408"
 title: "Verordnung vom 18. Juni 2010 über die elektronische Übermittlung im Rahmen eines Verwaltungsverfahrens (VeÜ-VwV)"
 short: "VeÜ-VwV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2010-408-20170101-de-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2010-408-20220701-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Verordnung<br>über die elektronische Übermittlung im Rahmen <br>eines Verwaltungsverfahrens
 
-(VeÜ-VwV)**<sup>[^1]</sup>**
+(VeÜ-VwV)<sup>[^1]</sup>
 
-vom 18. Juni 2010 (Stand am 1. Januar 2017)
+vom 18. Juni 2010 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -134,15 +134,9 @@ Der Zeitpunkt der Zustellung von E-Rechnungen mit Verfügungscharakter muss abwe
 
 <sup>3</sup> Die Verfügungen werden im Format PDF/A, die Beilagen im Format PDF übermittelt. Die E-Rechnungen mit Verfügungscharakter werden im Format PDF und zusätzlich als strukturierte Daten übermittelt.[^15]
 
-<sup>4</sup> Die Verfügungen werden mit einer qualifizierten elektronischen Signatur versehen (Art. 2 Bst. e ZertES[^16]).[^17]
+<sup>4</sup> Die Verfügungen werden mit einem geregelten elektronischen Siegel oder einer qualifizierten elektronischen Signatur versehen (Art. 2 Bst. d und e ZertES[^16]).[^17]
 
-<sup>5</sup>
-
-Mit einem geregelten elektronischen Siegel (Art. 2 Bst. d ZertES) dürfen versehen werden:
-
-- a. elektronische Kopien von Verfügungen;
-- b. Verfügungen, die in einem automatisierten Verfahren erlassen werden und aufgrund ihrer grossen Anzahl nicht einzeln von einer Vertretung der Behörde unterzeichnet werden (Massenverfügungen);
-- c. E-Rechnungen mit Verfügungscharakter; auf diesen Rechnungen kann das geregelte elektronische Siegel im Auftrag der zuständigen Behörde von den für den elektronischen Rechnungsaustausch üblichen Dienstleistern angebracht werden.[^18]
+<sup>5</sup> …[^18]
 
 <sup>6</sup> …[^19]
 
@@ -219,8 +213,8 @@ Für Massenverfügungen und E-Rechnungen mit Verfügungscharakter (Art. 9 Abs. 5
 [^14]: Eingefügt durch Ziff. I der V vom 21. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4243).
 [^15]: Fassung gemäss Ziff. I der V vom 21. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4243).
 [^16]: SR 943.03
-[^17]: Fassung gemäss Anhang Ziff. II 2 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
-[^18]: Fassung gemäss Anhang Ziff. II 2 der V vom 23. Nov. 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4667).
+[^17]: Fassung gemäss Ziff. I der V vom 18. Mai 2022, in Kraft seit 1. Juli 2022 (AS 2022 314).
+[^18]: Aufgehoben durch Ziff. I der V vom 18. Mai 2022, mit Wirkung seit 1. Juli 2022 (AS 2022 314).
 [^19]: Eingefügt durch Ziff. I der V vom 31. Okt. 2012 (AS 2012 6069). Aufgehoben durch Ziff. I der V vom 21. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4243).
 [^20]: Eingefügt durch Ziff. I der V vom 31. Okt. 2012 (AS 2012 6069). Fassung gemäss Ziff. I der V vom 21. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4243).
 [^21]: Eingefügt durch Ziff. I der V vom 21. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4243).
