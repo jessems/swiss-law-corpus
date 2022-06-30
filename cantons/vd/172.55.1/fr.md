@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/219237/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219636/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2021 jusqu'au 30.06.2022 (Actuelle)
-Document généré le : 21.06.2022
+Entrée en vigueur dès le 01.07.2022 jusqu'au 31.07.2022 (Actuelle)
+Document généré le : 12.07.2022
 
 RÈGLEMENT
 fixant les émoluments en matière administrative
@@ -604,7 +604,7 @@ Art. 3
 
 Département des institutions et de la sécurité 32
 
-1, 2, 10, 20, 26, 32, 37, 38, 39
+1, 2, 10, 20, 26, 32, 37, 38, 39, 42
 
 1 Le Département des institutions et de la sécurité perçoit les émoluments suivants :
 
@@ -641,33 +641,31 @@ Fr. 230.-
 
 4.
 
-Attestation de nationalité : Fr. 20.- à Fr. 50.-
+...
 
 5.
 
-Prononcé d'adoption : Fr. 75.- à Fr. 750.-
+...
 
 6.
 
-Autorisation de changer de nom : Fr. 150.- à Fr. 3000.-
+...
 
 7.
 
-Autorisation de changer de prénom : Fr. 75.- à Fr. 1500.-
+...
 
 8.
 
-Rectification d'actes de l'état civil lorsque l'erreur n'est pas imputable à l'officier de l'état civil :
-Fr. 40.- à Fr. 950.-
+...
 
 9.
 
-Décision en matière d'état civil, en cas de procédure ou sur recours (art. 19 et 20 Ord. féd. du
-1er juin 1953) : Fr. 65.- à Fr. 450.-
+...
 
 10.
 
-Photocopie d'acte d'état civil : Fr. 10.- à Fr. 35.-
+...
 
 11.
 
@@ -705,6 +703,7 @@ Modifié par le règlement du 16.12.2002 entré en vigueur le 01.01.2003
 37 Modifié par le règlement du 21.03.2018 entré en vigueur le 01.01.2018
 38 Modifié par le règlement du 03.10.2018 entré en vigueur le 01.11.2018
 39 Modifié par le règlement du 13.03.2019 entré en vigueur le 01.04.2019
+42 Modifié par le règlement du 15.06.2022 entré en vigueur le 01.07.2022
 1
 2
 
@@ -1368,7 +1367,7 @@ thérapeute de la psychomotricité Fr. 500.-
 
 Art.4e
 
-Autres autorisations 40
+Autres autorisations 40, 43
 
 1 Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
 
@@ -1397,19 +1396,39 @@ autorisation de pratiquer la procréation médicalement assistée de Fr. 700.- �
 f.
 
 prolongation ou renouvellement de l'autorisation de pratiquer pour des professionnels de la santé
-désireux de poursuivre leur activité professionnelle au-delà de 70 ans Fr. 200.[J] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+désireux de poursuivre leur activité professionnelle au-delà de 70 ans Fr. 200.-
+
+g.
+
+décision d'admission à pratiquer à charge de l'assurance obligatoire de soins pour les médecins
+soumis à la clause du besoin:
+
+40
+43
+
+1.
+
+1er examen: Fr. 300.-
+
+2.
+
+lors de l'octroi définitif: Fr 450.-
+
+Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
+Modifié par le règlement du 06.07.2022 entré en vigueur le 01.05.2022
+
+15
+
+h.
+
+décision d'admission à pratiquer à charge de l'assurance obligatoire de soins pour les autres
+professionnels de la santé Fr. 450.[J] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
 Art.4f
 
 Registre des autorisations 40
 
 1 Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
-
-40
-
-Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
-
-15
 
 a.
 
@@ -1423,7 +1442,8 @@ médicaux de soins ambulatoires, les centres de procréation médicalement
 assistée, les maisons de naissance, les établissements médicaux-sociaux et les
 établissements apparentés, notamment les instituts de radiologie, les laboratoires
 d'analyses médicales et autres institutions où sont dispensées des prestations
-médicales sans effet thérapeutique direct) ainsi que les établissements psychosociaux médicalisés 40
+médicales sans effet thérapeutique direct), les organisations de soins ainsi que
+les établissements psychosociaux médicalisés 40, 43
 
 1 Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
 
@@ -1460,23 +1480,32 @@ autorisation de diriger pour le responsable de l'exploitation Fr. 600.-
 
 g.
 
-autorisation de facturer à charge de l'assurance obligatoire de soins
+décision d'admission à pratiquer à charge de l'assurance obligatoire de soins Fr. 450.-
 
-Art.4h
+40
+43
 
 1.
 
-1er examen Fr. 300.-
+...
 
 2.
 
-lors de l'octroi définitif Fr. 450.-
+...
+
+Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
+Modifié par le règlement du 06.07.2022 entré en vigueur le 01.05.2022
+
+16
+
+Art.4h
 
 Autorisation pour les pharmacies, les drogueries, les commerces d'optique, les
 organisations de soins à domicile, les organisations d'ergothérapie, de
 physiothérapie et de diététique, les homes non médicalisés, les services
 d'ambulances ou d'hélicoptères assurant la prise en charge des urgences
-préhospitalières et le transport de patients, les entreprises de pompes funèbres 40
+préhospitalières et le transport de patients, les entreprises de pompes funèbres
+40, 43
 
 1 Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
 
@@ -1495,12 +1524,6 @@ renouvellement de l'autorisation d'exploiter sans visite de contrôle Fr. 500.-
 d.
 
 renouvellement de l'autorisation d'exploiter avec visite de contrôle Fr. 750.-
-
-40
-
-Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
-
-16
 
 e.
 
@@ -1523,7 +1546,7 @@ autorisation d'exhumer Fr. 500.-
 
 2.
 
-déplacement de personnel en relation avec 7.1. Fr. 250.-/h
+déplacement de personnel en relation avec la lettre g chiffre 1 Fr. 250.-/h
 
 Art.4i
 
@@ -1536,10 +1559,6 @@ a.
 b.
 
 c.
-
-d.
-
-e.
 
 acquisition, stockage et utilisation de stupéfiants et/ou de précurseur (pour 5 ans) Fr. 500.1.
 
@@ -1560,9 +1579,20 @@ modification Fr. 100.-
 autorisation de mise sur le marché d'un médication de spécialités de comptoir (pour 5 ans) de Fr.
 100.- à Fr. 250.1.
 
+40
+43
+
 renouvellement de Fr. 50.- à Fr. 100.-
 
+Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
+Modifié par le règlement du 06.07.2022 entré en vigueur le 01.05.2022
+
+17
+
 2.
+d.
+
+e.
 
 modification Fr. 100.-
 
@@ -1590,12 +1620,6 @@ inspection de tout lieu de pratique Fr. 250.-/h
 g.
 
 autorisation pour un médecin de dispenser des médicaments Fr. 500.-
-
-40
-
-Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
-
-17
 
 Art.4j
 
@@ -1645,6 +1669,9 @@ frais d'investigation Fr. 250.-
 g.
 
 dépôt de dossiers de patients auprès du médecin cantonal
+
+40
+
 1.
 
 dossiers en ordre Fr. 1500.-
@@ -1656,6 +1683,10 @@ dossiers en désordre ou en vrac Fr. 5'000.-
 3.
 
 envoi des dossiers en courrier recommandé selon tarif postal
+
+Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
+
+18
 
 h.
 
@@ -1680,12 +1711,6 @@ exhumation Fr. 200.-
 m.
 
 laisser-passer mortuaire Fr. 40.-
-
-40
-
-Modifié par le règlement du 01.07.2020 entré en vigueur le 01.01.2021
-
-18
 
 Chapitre V
 Art. 5
@@ -1751,6 +1776,15 @@ tenue du livret de travail des chauffeurs (par chauffeur) : Fr. 40.-
 
 Pour toute autre décision ou autorisation d'exception (loi sur le travail) : Fr. 20.- à Fr. 200.-
 
+Modifié par le règlement du 29.10.2014 entré en vigueur le 01.11.2014
+Modifié par le règlement du 10.09.2003 entré en vigueur le 01.11.2003
+14 Modifié par le règlement du 28.09.2005 entré en vigueur le 01.11.2005
+21 Modifié par le règlement du 05.07.2006 entré en vigueur le 01.07.2006
+33
+4
+
+19
+
 11.
 
 Première autorisation annuelle de main-d'œuvre étrangère : Fr. 400.-
@@ -1779,15 +1813,6 @@ Renouvellement d'autorisations frontalières ou changement d'employeur : Fr. 100
 17.
 
 Artistes (musicien, artiste de variété, etc...) : Fr. 120.-
-
-Modifié par le règlement du 29.10.2014 entré en vigueur le 01.11.2014
-Modifié par le règlement du 10.09.2003 entré en vigueur le 01.11.2003
-14 Modifié par le règlement du 28.09.2005 entré en vigueur le 01.11.2005
-21 Modifié par le règlement du 05.07.2006 entré en vigueur le 01.07.2006
-33
-4
-
-19
 
 18.
 
@@ -1857,6 +1882,8 @@ animaux ou de contrôles vétérinaires officiels : Fr. 50.- à Fr. 150.-
 
 Autorisation pour mise de bétail : Fr. 50.-
 
+20
+
 32.
 
 Autorisation de commerce et de détention professionnelle d'animaux exotiques ou sauvages : Fr.
@@ -1883,8 +1910,6 @@ Autorisation pour manifestation avec des animaux (concours cynologiques, etc.) :
 36.
 
 Contrôle d'importation d'animaux vivants : Fr. 60.- à Fr. 200.-
-
-20
 
 37.
 
@@ -1945,6 +1970,8 @@ ci-dessus peut être prélevé lorsque le service compétent se heurte à des di
 
 d'insolvabilité (RS 837.0)
 
+21
+
 Chapitre VI
 Art. 6
 
@@ -1964,16 +1991,6 @@ a.
 b.
 
 Usage du domaine public, finance annuelle : Fr. 60.- à Fr. 30'000.-
-
-Modifié par le règlement du 10.08.2005 entré en vigueur le 01.09.2005
-Modifié par le règlement du 30.11.2005 entré en vigueur le 01.01.2006
-20 Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
-28 Modifié par le règlement du 16.06.2010 entré en vigueur le 25.06.2010
-30 Modifié par le règlement du 16.03.2011 entré en vigueur le 01.04.2011
-12
-17
-
-21
 
 2.
 
@@ -2038,6 +2055,16 @@ b.
 
 du bord de chaussée à 1,50 m par m² et par semaine : Fr. 6.-
 
+Modifié par le règlement du 10.08.2005 entré en vigueur le 01.09.2005
+Modifié par le règlement du 30.11.2005 entré en vigueur le 01.01.2006
+20 Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
+28 Modifié par le règlement du 16.06.2010 entré en vigueur le 25.06.2010
+30 Modifié par le règlement du 16.03.2011 entré en vigueur le 01.04.2011
+12
+17
+
+22
+
 c.
 
 dès 1,50 m du bord de la chaussée par m² et par semaine : Fr. 2.-
@@ -2068,9 +2095,6 @@ b.
 luges à moteurs (motoneiges) : Fr. 150.-
 
 Autorisation pour l'utilisation d'un procédé de réclame
-
-22
-
 a.
 
 Procédés de réclame permanents : Fr. 50.- par m² de surface (minimum Fr. 100.- maximum Fr.
@@ -2123,6 +2147,18 @@ Département des finances et des relations extérieures 35
 
 1 Le Département des finances perçoit les émoluments suivants :
 
+Modifié par le règlement du 18.05.2016 entré en vigueur le 01.01.2017
+Modifié par le règlement du 05.02.2003 entré en vigueur le 01.03.2003
+7
+Modifié par le règlement du 23.06.2004 entré en vigueur le 01.07.2004
+11 Modifié par le règlement du 22.06.2005 entré en vigueur le 01.07.2005
+25 Modifié par le règlement du 20.12.2006 entré en vigueur le 01.03.2007
+26 Modifié par le règlement du 05.11.2008 entré en vigueur le 01.01.2009
+35
+3
+
+23
+
 1.
 
 Recours en matière d'estimation fiscale des immeubles : Fr. 75.- à Fr. 1500.-
@@ -2151,18 +2187,6 @@ Autres études faites pour les contribuables ou les mandataires et conseils : Fr
 7.
 
 Décision sur recours en matière de Registre foncier : Fr. 90.- à Fr. 900.-
-
-Modifié par le règlement du 18.05.2016 entré en vigueur le 01.01.2017
-Modifié par le règlement du 05.02.2003 entré en vigueur le 01.03.2003
-7
-Modifié par le règlement du 23.06.2004 entré en vigueur le 01.07.2004
-11 Modifié par le règlement du 22.06.2005 entré en vigueur le 01.07.2005
-25 Modifié par le règlement du 20.12.2006 entré en vigueur le 01.03.2007
-26 Modifié par le règlement du 05.11.2008 entré en vigueur le 01.01.2009
-35
-3
-
-23
 
 8.
 
@@ -2200,6 +2224,13 @@ démolition, la reconstruction, l'agrandissement, la transformation ou le change
 bâtiment, d'un terrain, d'une installation ou d'un équipement : Fr. 120.- à Fr.10'000.- (selon le temps
 consacré et la complexité du dossier).
 2 ...
+
+15
+
+Modifié par le règlement du 09.11.2005 entré en vigueur le 01.12.2005
+
+24
+
 3 ...
 4 Frais de gestion du dossier et de publication par la Centrale des autorisations en matière
 
@@ -2214,12 +2245,6 @@ Art. 11
 prévue dans le présent règlement, un émolument de Fr. 20.- à Fr. 1860.-.
 
 2 Sont en outre réservés les différents émoluments prévus dans les lois et arrêtés spéciaux.
-
-15
-
-Modifié par le règlement du 09.11.2005 entré en vigueur le 01.12.2005
-
-24
 
 Art. 11a
 
@@ -2257,6 +2282,12 @@ Art. 14
 
 émoluments, frais spéciaux et débours, qui peuvent être perçus en application du présent règlement.
 
+20
+
+Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
+
+25
+
 Art. 15
 
 35
@@ -2276,14 +2307,6 @@ Art. 16
 
 règlement peut être accordée dans les cas d'indigence dûment constatés.
 
-20
-35
-
-Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
-Modifié par le règlement du 18.05.2016 entré en vigueur le 01.01.2017
-
-25
-
 Art. 17
 1 Le règlement du 22 novembre 1991 fixant les émoluments en matière administrative est abrogé.
 
@@ -2291,5 +2314,9 @@ Art. 18
 1 Les départements sont chargés de l'exécution du présent règlement qui entre en vigueur le 1er janvier
 
 2001.
+
+35
+
+Modifié par le règlement du 18.05.2016 entré en vigueur le 01.01.2017
 
 26
