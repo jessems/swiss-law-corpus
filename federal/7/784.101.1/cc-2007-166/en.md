@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordinance of 9 March 2007 on Telecommunications Services (OTS)"
 short: "OTS"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2007-166-20220101-en-xml-4.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20220701/en/xml/fedlex-data-admin-ch-eli-cc-2007-166-20220701-en-xml-5.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Telecommunications Services
 
 (OTS)
 
-of 9 March 2007 (Status as of 1 January 2022)
+of 9 March 2007 (Status as of 1 July 2022)
 
 The Swiss Federal Council,
 
@@ -481,7 +481,11 @@ Providers of the public telephony service must assure the routing of emergency c
 
 <sup>3</sup> On request, OFCOM may designate other numbers exclusively for emergency services of the police, fire brigade, ambulance and rescue services for which caller location must be possible. OFCOM shall publish a list of these numbers.
 
-###### Art. 29a[^54]
+###### Art. 29a[^54] Location of emergency calls: <br>Obligations of mobile telephony licensees
+
+<sup>1</sup> In the case of emergency calls to the European emergency number from suitably equipped vehicles (eCall112), mobile telephony licensees must extract the minimum set of data (MSD) from the voice channel and make it available for the location service.
+
+<sup>2</sup> In the case of emergency calls using the device and operating system-specific location function and voice channel-independent transmission of location information (Advanced Mobile Location, AML), they must make the location information available for the location service.
 
 ###### Art. 29b[^55] Location of emergency calls: <br>Operating a caller location service
 
@@ -1491,7 +1495,7 @@ Providers of value-added services that do not have a registered office or a perm
 [^51]: SR 784.104
 [^52]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
 [^53]: SR 784.104
-[^54]: Inserted by No I of the O of 18 Nov. 2020, in force from 1 July 2022 (AS 2020 6183; 2021 724).
+[^54]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 July 2022 (AS 2020 6183; 2021 724).
 [^55]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021, with the exception of para. 4, in force since 1 Jan. 2022 (AS 2020 6183; 2021 724).
 [^56]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
 [^57]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
