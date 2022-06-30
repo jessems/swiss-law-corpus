@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Ordinanza del 4 dicembre 2000 sulla medicina della procreazione (OMP)"
 short: "OMP"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2000-555-20190101-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2000-555-20220701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla medicina della procreazione
 
 (OMP)
 
-del 4 dicembre 2000 (Stato 1° gennaio 2019) (Stato 1° gennaio 2019)
+del 4 dicembre 2000 (Stato 1° luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -203,13 +203,13 @@ Il modulo per l’iscrizione contiene i dati seguenti:
   - 3. risultati degli esami medici,
   - 4. informazioni relative all’aspetto fisico: corporatura, altezza, colore dei capelli, colore degli occhi, colore della pelle, segni particolari;
 - b.
-  in merito alla donna che riceve gli spermatozoi donati e al marito:
+  in merito alla donna che riceve gli spermatozoi donati e al marito o alla moglie:[^18]
   - 1. cognome e nome, data e luogo di nascita, domicilio, luogo d’origine o nazionalità,
   - 2. data dell’inseminazione o del trasferimento embrionale;
 - c. in merito al figlio, se il medico curante è informato della nascita: cognome e nome, data e luogo di nascita, sesso, domicilio; se non è informato della nascita: la data presunta;
 - d. in merito al medico che ha conservato o ha procurato lo sperma, se non si tratta del medico curante: nome e indirizzo.
 
-###### Art. 16a[^18] Trasmissione per via cartacea
+###### Art. 16a[^19] Trasmissione per via cartacea
 
 <sup>1</sup> Se compilato a mano, il modulo cartaceo deve essere redatto in modo leggibile, in stampatello e firmato.
 
@@ -217,13 +217,13 @@ Il modulo per l’iscrizione contiene i dati seguenti:
 
 <sup>3</sup> I dati di cui all’articolo 24 della legge e all’articolo 17 della presente ordinanza vanno trasmessi all’Ufficio mediante lettera raccomandata o per il tramite di un corriere privato.
 
-###### Art. 16b[^19] Trasmissione per via elettronica
+###### Art. 16b[^20] Trasmissione per via elettronica
 
-<sup>1</sup> L’Ufficio può chiedere ai medici che intendono trasmettere i dati per via elettronica di registrarsi su una piattaforma riconosciuta per la trasmissione sicura ai sensi dell’articolo 2 dell’ordinanza del 18 giugno 2010[^20] sulla comunicazione per via elettronica nell’ambito di procedimenti civili e penali nonché di procedure d’esecuzione e fallimento.
+<sup>1</sup> L’Ufficio può chiedere ai medici che intendono trasmettere i dati per via elettronica di registrarsi su una piattaforma riconosciuta per la trasmissione sicura ai sensi dell’articolo 2 dell’ordinanza del 18 giugno 2010[^21] sulla comunicazione per via elettronica nell’ambito di procedimenti civili e penali nonché di procedure d’esecuzione e fallimento.
 
 <sup>2</sup> I medici utilizzano il modulo messo a disposizione dall’Ufficio sul suo sito Internet, sulla piattaforma per la trasmissione sicura oppure per invio postale.
 
-<sup>3</sup> Il modulo deve essere munito di una firma elettronica qualificata ai sensi dell’articolo 2 lettera e della legge del 18 marzo 2016[^21] sulla firma elettronica.[^22]
+<sup>3</sup> Il modulo deve essere munito di una firma elettronica qualificata ai sensi dell’articolo 2 lettera e della legge del 18 marzo 2016[^22] sulla firma elettronica.[^23]
 
 <sup>4</sup> La firma elettronica qualificata non è richiesta se l’identificazione del mittente e l’integrità della trasmissione sono adeguatamente garantite per altri mezzi.
 
@@ -245,21 +245,21 @@ Oltre ai dati di cui all’articolo 24 della legge, su richiesta del donatore si
 
 Su richiesta della coppia interessata, si aggiornano i dati figuranti nel registro dei donatori di sperma. La coppia fornisce le indicazioni relative.
 
-###### Art. 19[^23] Sicurezza nella conservazione dei dati
+###### Art. 19[^24] Sicurezza nella conservazione dei dati
 
 <sup>1</sup> L’Ufficio provvede affinché le iscrizioni nel registro dei donatori di sperma e i dati di cui all’articolo 15*b* capoverso 2 siano conservati in modo sicuro secondo i principi del diritto sulla protezione dei dati.
 
 <sup>2</sup> Provvede in particolare a proteggere i dati dal fuoco, dall’acqua, dal furto e dal trattamento abusivo.
 
-###### Art. 19a[^24] Supporti elettronici
+###### Art. 19a[^25] Supporti elettronici
 
 <sup>1</sup> I dossier cartacei trasmessi sono digitalizzati e conservati sotto forma elettronica. Dopo la digitalizzazione, il supporto cartaceo è distrutto.
 
-<sup>2</sup> L’Ufficio può affidare questo compito a un’impresa esterna che, nel quadro di un accordo scritto, s’impegna a digitalizzare tutti i dati e a garantirne la confidenzialità e la sicurezza. Si applica per analogia l’articolo 10*a* della legge federale del 19 giugno 1992[^25] sulla protezione dei dati.
+<sup>2</sup> L’Ufficio può affidare questo compito a un’impresa esterna che, nel quadro di un accordo scritto, s’impegna a digitalizzare tutti i dati e a garantirne la confidenzialità e la sicurezza. Si applica per analogia l’articolo 10*a* della legge federale del 19 giugno 1992[^26] sulla protezione dei dati.
 
 <sup>3</sup> Su richiesta, l’Ufficio conferma che i documenti digitalizzati corrispondono agli originali cartacei.
 
-###### Art. 20[^26] Archiviazione e distruzione dei dati
+###### Art. 20[^27] Archiviazione e distruzione dei dati
 
 <sup>1</sup> Scaduto il termine di conservazione di 80 anni (art. 26 della legge), i dati del registro dei donatori di sperma e i dati di cui all’articolo 15*b* capoverso 2 sono offerti all’Archivio federale per l’archiviazione.
 
@@ -271,9 +271,9 @@ Su richiesta della coppia interessata, si aggiornano i dati figuranti nel regist
 
 <sup>1</sup> Il figlio che vuole ottenere informazioni in merito al donatore di sperma deve inoltrare per scritto all’Ufficio la domanda d’informazioni di cui all’articolo 27 capoverso 1 o 2 della legge, dietro indicazione delle generalità della madre.
 
-<sup>2</sup> Deve provare la sua identità, mediante una copia del passaporto, della carta d’identità o di un documento d’identità equivalente, e l’adempimento delle condizioni di cui all’articolo 27 capoverso 1 o 2 della legge.[^27]
+<sup>2</sup> Deve provare la sua identità, mediante una copia del passaporto, della carta d’identità o di un documento d’identità equivalente, e l’adempimento delle condizioni di cui all’articolo 27 capoverso 1 o 2 della legge.[^28]
 
-<sup>3</sup> Se il figlio non è manifestamente in grado di condurre da sé la sua causa, l’Ufficio può chiedergli di designare un rappresentante.[^28]
+<sup>3</sup> Se il figlio non è manifestamente in grado di condurre da sé la sua causa, l’Ufficio può chiedergli di designare un rappresentante.[^29]
 
 ###### Art. 22 Informazione del donatore di sperma
 
@@ -283,7 +283,7 @@ Su richiesta della coppia interessata, si aggiornano i dati figuranti nel regist
 
 <sup>3</sup> L’Ufficio informa il donatore di sperma in merito al fatto che le sue generalità sono comunicate al figlio. Esso gli impartisce un termine adeguato per dichiarare se è disposto a incontrare il figlio.
 
-###### Art. 23[^29] Informazione del figlio
+###### Art. 23[^30] Informazione del figlio
 
 <sup>1</sup>
 
@@ -302,7 +302,7 @@ Se sono adempiute le condizioni di cui all’articolo 27 capoverso 1 o 2 della l
 
 <sup>6</sup> L’Ufficio informa il figlio in merito a offerte di consulenza.
 
-###### Art. 24[^30]
+###### Art. 24[^31]
 
 ###### Art. 25 Protezione dei dati
 
@@ -312,15 +312,15 @@ Se sono adempiute le condizioni di cui all’articolo 27 capoverso 1 o 2 della l
 
 ###### Art. 26 Emolumenti
 
-Gli emolumenti e i disborsi della procedura di rilascio delle informazioni sono retti dall’ordinanza del 27 ottobre 1999[^31] sugli emolumenti in materia di stato civile.
+Gli emolumenti e i disborsi della procedura di rilascio delle informazioni sono retti dall’ordinanza del 27 ottobre 1999[^32] sugli emolumenti in materia di stato civile.
 
 # Capitolo 3: Disposizioni finali
 
 ###### Art. 27 Modifica del diritto vigente
 
-…[^32]
+…[^33]
 
-###### Art. 28[^33] Disposizioni transitorie della modifica del 21 giugno 2017
+###### Art. 28[^34] Disposizioni transitorie della modifica del 21 giugno 2017
 
 <sup>1</sup> I titolari di un’autorizzazione di cui all’articolo 8 capoverso 1 lettera a della legge, i quali al momento dell’entrata in vigore della modifica del 21 giugno 2017 applicavano già metodi di procreazione e intendono continuare a esercitare tale attività, devono presentare all’autorità di vigilanza, entro tre anni, una richiesta in tal senso in cui dimostrano che i requisiti di cui all’articolo 4 capoverso 1 sono soddisfatti. Possono continuare a esercitare la loro attività fino a quando la decisione dell’autorità competente non sarà cresciuta in giudicato.
 
@@ -338,7 +338,7 @@ Allegato 2
 
 # Sistema di gestione della qualità
 
-Norma europea ISO/IEC 17025:2005 (Requisiti generali per la competenza dei laboratori di prova e di taratura) o ISO 15189:2012 (Laboratori medici – Requisiti riguardanti la qualità e la competenza)[^34]
+Norma europea ISO/IEC 17025:2005 (Requisiti generali per la competenza dei laboratori di prova e di taratura) o ISO 15189:2012 (Laboratori medici – Requisiti riguardanti la qualità e la competenza)[^35]
 
 [^1]: RS 810.11
 [^2]: Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
@@ -357,20 +357,21 @@ Norma europea ISO/IEC 17025:2005 (Requisiti generali per la competenza dei labor
 [^15]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
 [^16]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
 [^17]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-[^18]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+[^18]: Nuovo testo giusta il n. II dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
 [^19]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-[^20]: RS 272.1
-[^21]: RS 943.03
-[^22]: Nuovo testo giusta il n. II 8 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^23]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-[^24]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-[^25]: RS 235.1
-[^26]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
-[^27]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4681).
+[^20]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+[^21]: RS 272.1
+[^22]: RS 943.03
+[^23]: Nuovo testo giusta il n. II 8 dell’all. all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^24]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+[^25]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
+[^26]: RS 235.1
+[^27]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6097).
 [^28]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4681).
 [^29]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4681).
-[^30]: Abrogato dal n. I dell’O del 14 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4681).
-[^31]: RS 172.042.110
-[^32]: Le mod. possono essere consultate alla RU 2000 3068.
-[^33]: Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
-[^34]: Le norme ISO sono consultabili gratuitamente presso l’Ufficio federale della sanità pubblica, Schwarzenburgstrasse 157, 3003 Berna, o possono essere ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^30]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4681).
+[^31]: Abrogato dal n. I dell’O del 14 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4681).
+[^32]: RS 172.042.110
+[^33]: Le mod. possono essere consultate alla RU 2000 3068.
+[^34]: Nuovo testo giusta il n. I dell’O del 21 giu. 2017, in vigore dal 1° set. 2017 (RU 2017 3651).
+[^35]: Le norme ISO sono consultabili gratuitamente presso l’Ufficio federale della sanità pubblica, Schwarzenburgstrasse 157, 3003 Berna, o possono essere ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.

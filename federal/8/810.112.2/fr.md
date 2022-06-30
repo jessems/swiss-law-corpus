@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Ordonnance du 4 décembre 2000 sur la procréation médicalement assistée (OPMA)"
 short: "OPMA"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-555-20190101-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2000-555-20220701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la procréation médicalement assistée
 
 (OPMA)
 
-du 4 décembre 2000 (Etat le 1<sup>er</sup> janvier 2019)
+du 4 décembre 2000 (Etat le 1<sup>er</sup> juillet 2022)
 
 Le Conseil fédéral suisse,
 
@@ -180,7 +180,7 @@ Le système électronique utilisé pour la tenue du registre et la conservation 
 
 <sup>2</sup>
 
-A chaque dossier de don de sperme sont rattachées les informations suivantes:
+À chaque dossier de don de sperme sont rattachées les informations suivantes:
 
 - a. les données transmises par le médecin traitant au moyen du formulaire de consignation (art. 16, al. 1);
 - b. les résultats des examens médicaux (art. 16, al. 1);
@@ -203,13 +203,13 @@ Le formulaire de consignation contient les données suivantes:
   - 3. résultats des examens médicaux,
   - 4. renseignements sur l’aspect physique: corpulence, taille, couleur des cheveux, couleur des yeux, couleur de la peau, signes particuliers;
 - b.
-  concernant la femme bénéficiaire du don de sperme et son mari:
+  concernant la femme bénéficiaire du don de sperme et son époux ou son épouse:[^18]
   - 1. nom et prénom, date et lieu de naissance, domicile, lieu d’origine ou nationalité,
   - 2. date de l’insémination ou du transfert de l’embryon;
 - c. concernant l’enfant, si le médecin en a connaissance: nom et prénom, date et lieu de naissance, sexe, domicile; s’il n’a pas connaissance de la naissance: la date présumée de celle-ci;
 - d. le cas échéant concernant le médecin qui a conservé ou qui a cédé le sperme, s’il ne s’agit pas du médecin traitant: nom et adresse.
 
-###### Art. 16a[^18] Transmission sur papier
+###### Art. 16a[^19] Transmission sur papier
 
 <sup>1</sup> S’il est rempli à la main, le formulaire doit être rédigé de manière lisible, en caractères d’imprimerie, et signé.
 
@@ -217,13 +217,13 @@ Le formulaire de consignation contient les données suivantes:
 
 <sup>3</sup> La transmission à l’office des données visées à l’art. 24 de la loi et à l’art. 17 de la présente ordonnance doit être faite par lettre recommandée ou par un service de courrier privé.
 
-###### Art. 16b[^19] Transmission sous forme électronique
+###### Art. 16b[^20] Transmission sous forme électronique
 
-<sup>1</sup> L’office peut exiger des médecins qui désirent transmettre leurs données par voie électronique qu’ils s’enregistrent sur une plateforme de messagerie sécurisée reconnue au sens de l’art. 2 de l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière de poursuite pour dettes et de faillite[^20].
+<sup>1</sup> L’office peut exiger des médecins qui désirent transmettre leurs données par voie électronique qu’ils s’enregistrent sur une plateforme de messagerie sécurisée reconnue au sens de l’art. 2 de l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière de poursuite pour dettes et de faillite[^21].
 
 <sup>2</sup> Les médecins utilisent le formulaire électronique mis à leur disposition par l’office sur son site internet, sur la plateforme de messagerie sécurisée ou par envoi postal.
 
-<sup>3</sup> Le formulaire doit être muni d’une signature électronique qualifiée au sens de l’art. 2, let. e, de la loi du 18 mars 2016 sur la signature électronique[^21].[^22]
+<sup>3</sup> Le formulaire doit être muni d’une signature électronique qualifiée au sens de l’art. 2, let. e, de la loi du 18 mars 2016 sur la signature électronique[^22].[^23]
 
 <sup>4</sup> Une signature électronique qualifiée n’est pas requise lorsque l’identification de l’expéditeur et l’intégrité de la communication sont assurées de manière adéquate par d’autres moyens.
 
@@ -245,23 +245,23 @@ Sur demande du donneur de sperme, l’office peut consigner d’autres données 
 
 Le couple concerné peut demander une mise à jour des données consignées dans le registre des donneurs de sperme. Il transmet les indications nécessaires.
 
-###### Art. 19[^23] Sécurité des données
+###### Art. 19[^24] Sécurité des données
 
 <sup>1</sup> L’office prend les mesures propres à garantir une conservation sûre des données consignées dans le registre des donneurs de sperme et des données visées à l’art. 15*b*, al. 2, conformément aux principes fixés par le droit sur la protection des données.
 
 <sup>2</sup> Il protège les données en particulier contre les risques d’incendie, d’inondation, de vol et de traitement non autorisé.
 
-###### Art. 19a[^24] Supports électroniques
+###### Art. 19a[^25] Supports électroniques
 
 <sup>1</sup> Les dossiers sur papier sont numérisés et conservés sous forme électronique. Après les opérations de numérisation, le support papier est détruit.
 
-<sup>2</sup> L’office peut confier ces opérations à une entreprise externe, qui s’engage à numériser l’intégralité des données et à garantir leur confidentialité et leur sécurité dans le cadre d’une convention écrite. L’art. 10*a* de la loi fédérale du 19 juin 1992 sur la protection des données[^25] est applicable par analogie.
+<sup>2</sup> L’office peut confier ces opérations à une entreprise externe, qui s’engage à numériser l’intégralité des données et à garantir leur confidentialité et leur sécurité dans le cadre d’une convention écrite. L’art. 10*a* de la loi fédérale du 19 juin 1992 sur la protection des données[^26] est applicable par analogie.
 
 <sup>3</sup> L’office certifie sur demande que les documents numérisés sont conformes aux originaux figurant sur un support papier.
 
-###### Art. 20[^26] Archivage et destruction des données
+###### Art. 20[^27] Archivage et destruction des données
 
-<sup>1</sup> A l’expiration du délai de conservation de 80 ans (art. 26 de la loi), les données du registre des donneurs de sperme et les données visées à l’art. 15*b*, al. 2, sont proposées aux Archives fédérales.
+<sup>1</sup> À l’expiration du délai de conservation de 80 ans (art. 26 de la loi), les données du registre des donneurs de sperme et les données visées à l’art. 15*b*, al. 2, sont proposées aux Archives fédérales.
 
 <sup>2</sup> Les données que les Archives fédérales jugent sans valeur archivistique sont détruites.
 
@@ -271,9 +271,9 @@ Le couple concerné peut demander une mise à jour des données consignées dans
 
 <sup>1</sup> L’enfant qui veut obtenir des informations sur le donneur de sperme doit faire sa demande par écrit à l’office en vertu de l’art. 27, al. 1 ou al. 2, de la loi, en mentionnant l’identité de sa mère.
 
-<sup>2</sup> Il doit attester de son identité, par l’envoi d’une copie de son passeport, de sa carte d’identité ou d’un document d’identité équivalent, et prouver que les conditions fixées par l’art. 27, al. 1 ou 2, de la loi sont remplies.[^27]
+<sup>2</sup> Il doit attester de son identité, par l’envoi d’une copie de son passeport, de sa carte d’identité ou d’un document d’identité équivalent, et prouver que les conditions fixées par l’art. 27, al. 1 ou 2, de la loi sont remplies.[^28]
 
-<sup>3</sup> Si l’enfant n’est manifestement pas en mesure d’agir lui-même, l’office peut lui demander de faire appel à un représentant.[^28]
+<sup>3</sup> Si l’enfant n’est manifestement pas en mesure d’agir lui-même, l’office peut lui demander de faire appel à un représentant.[^29]
 
 ###### Art. 22 Information du donneur
 
@@ -283,7 +283,7 @@ Le couple concerné peut demander une mise à jour des données consignées dans
 
 <sup>3</sup> L’office informe le donneur que son identité va être communiquée à l’enfant. Il lui impartit un délai raisonnable pour dire s’il accepte d’avoir des contacts avec ce dernier.
 
-###### Art. 23[^29] Information de l’enfant
+###### Art. 23[^30] Information de l’enfant
 
 <sup>1</sup>
 
@@ -302,7 +302,7 @@ Si les conditions fixées à l’art. 27, al. 1 ou 2, de la loi sont remplies, l
 
 <sup>6</sup> L’office informe l’enfant des offres en matière de conseil.
 
-###### Art. 24[^30]
+###### Art. 24[^31]
 
 ###### Art. 25 Protection des données
 
@@ -310,17 +310,17 @@ Si les conditions fixées à l’art. 27, al. 1 ou 2, de la loi sont remplies, l
 
 <sup>2</sup> Ils doivent s’assurer à chaque fois de l’identité du donneur de sperme.
 
-###### Art. 26 Emoluments
+###### Art. 26 Émoluments
 
-Les émoluments et les débours perçus pour la communication des informations sont réglés par l’ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil[^31].
+Les émoluments et les débours perçus pour la communication des informations sont réglés par l’ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil[^32].
 
 # Chapitre 3 Dispositions finales
 
 ###### Art. 27 Modification du droit en vigueur
 
-…[^32]
+…[^33]
 
-###### Art. 28[^33] Dispositions transitoires concernant la modification du 21 juin 2017
+###### Art. 28[^34] Dispositions transitoires concernant la modification du 21 juin 2017
 
 <sup>1</sup> Les titulaires de l’autorisation visée à l’art. 8, al. 1, let. a, de la loi qui pratiquent déjà la procréation médicalement assistée au moment de l’entrée en vigueur de la modification du 21 juin 2017 et qui entendent continuer à le faire doivent, dans un délai de trois ans, soumettre une demande à l’autorité de surveillance et prouver que les conditions prévues à l’art. 4, al. 1, sont remplies. Ils peuvent poursuivre leur activité jusqu’à ce que l’autorité de surveillance rende la décision ayant force de loi.
 
@@ -338,7 +338,7 @@ Annexe 2
 
 # Système de gestion de la qualité
 
-Norme européenne ISO/IEC 17025:2005 (Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais) ou ISO 15189:2012 (Laboratoires de biologie médicale – Exigences concernant la qualité et la compétence)[^34].
+Norme européenne ISO/IEC 17025:2005 (Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais) ou ISO 15189:2012 (Laboratoires de biologie médicale – Exigences concernant la qualité et la compétence)[^35].
 
 [^1]: RS 810.11
 [^2]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
@@ -357,20 +357,21 @@ Norme européenne ISO/IEC 17025:2005 (Exigences générales concernant la compé
 [^15]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
 [^16]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
-[^18]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
+[^18]: Nouvelle teneur selon le ch. II de l’O du 30 mars 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 243).
 [^19]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
-[^20]: RS 272.1
-[^21]: RS 943.03
-[^22]: Nouvelle teneur selon le ch. II 8 de l’annexe à l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
-[^24]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
-[^25]: RS 235.1
-[^26]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4681).
+[^20]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
+[^21]: RS 272.1
+[^22]: RS 943.03
+[^23]: Nouvelle teneur selon l’annexe ch. II 8 de l’O du 23 nov. 2016 sur la signature électronique, en vigueur depuis le 1er janv. 2017 (RO 2016 4667).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
+[^25]: Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
+[^26]: RS 235.1
+[^27]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6097).
 [^28]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4681).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4681).
-[^30]: Abrogé par le ch. I de l’O du 14 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4681).
-[^31]: RS 172.042.110
-[^32]: Les mod. peuvent être consultées au RO 2000 3068.
-[^33]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
-[^34]: Ces normes peuvent être consultées auprès de l’Office fédéral de la santé publique, Schwarzenburgstrasse 157, 3003 Berne ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^30]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4681).
+[^31]: Abrogé par le ch. I de l’O du 14 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4681).
+[^32]: RS 172.042.110
+[^33]: Les mod. peuvent être consultées au RO 2000 3068.
+[^34]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3651).
+[^35]: Ces normes peuvent être consultées auprès de l’Office fédéral de la santé publique, Schwarzenburgstrasse 157, 3003 Berne ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
