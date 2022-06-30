@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "856.211"
 title: "Ausführungsbestimmungen der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) über die berufliche Vorsorge"
 lang: "de"
-version: "2019-09-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/856.211/versions/1370/show_as_json"
+version: "2022-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/856.211/versions/1585/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12554"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) über die berufliche Vorsorge
 
-vom 16.09.2005 (Stand 01.09.2019)
+vom 16.09.2005 (Stand 01.07.2022)
 
 Der Konkordatsrat der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA),
 
@@ -151,7 +151,7 @@ beschliesst:
 
 ###### § 17 Jährliche Aufsichtsgebühr
 
-<sup>1</sup> Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr von 300 Franken zuzüglich 0,2 Promille des Bruttovermögens, abgerundet auf den nächsten vollen Franken, höchstens aber von 6 300 Franken erhoben.
+<sup>1</sup> Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr von 300 Franken zuzüglich 0,2 Promille des Bruttovermögens, abgerundet auf den nächsten vollen Franken, höchstens aber von 7 300 Franken erhoben. \*
 
 <sup>2</sup> Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf die Gebühr auf maximal den doppelten Betrag erhöht werden.
 
@@ -177,7 +177,8 @@ geändert durch:
 
 - Nachtrag vom 28. November 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 77),
 - Nachtrag vom 17. Mai 2013, in Kraft rückwirkend seit 1. Juli 2013 (OGS 2013, 47)
-- Nachtrag vom 19. Juni 2019, in Kraft seit 1. September 2019 (OGS 2019, 38)
+- Nachtrag vom 19. Juni 2019, in Kraft seit 1. September 2019 (OGS 2019, 38),
+- Nachtrag vom 23. Mai 2022, in Kraft seit 1. Juli 2022 (OGS 2022, 15)
 
 OGS 2005, 73
 
@@ -227,6 +228,7 @@ OGS 2005, 73
 | 03.06.2019 | 01.09.2019 | § 16 Abs. 3 | geändert | OGS 2019, 38 |
 | 03.06.2019 | 01.09.2019 | § 17a Abs. 1 | geändert | OGS 2019, 38 |
 | 03.06.2019 | 01.09.2019 | § 17a Abs. 2 | aufgehoben | OGS 2019, 38 |
+| 23.05.2022 | 01.07.2022 | § 17 Abs. 1 | geändert | OGS 2022, 15 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -271,6 +273,7 @@ OGS 2005, 73
 | § 14 Abs. 1 | 03.06.2019 | 01.09.2019 | geändert | OGS 2019, 38 |
 | § 16 Abs. 3 | 17.05.2013 | 01.07.2013 | geändert | OGS 2013, 47 |
 | § 16 Abs. 3 | 03.06.2019 | 01.09.2019 | geändert | OGS 2019, 38 |
+| § 17 Abs. 1 | 23.05.2022 | 01.07.2022 | geändert | OGS 2022, 15 |
 | § 17a | 28.11.2011 | 01.01.2012 | eingefügt | OGS 2011, 77 |
 | § 17a Abs. 1 | 03.06.2019 | 01.09.2019 | geändert | OGS 2019, 38 |
 | § 17a Abs. 2 | 03.06.2019 | 01.09.2019 | aufgehoben | OGS 2019, 38 |
