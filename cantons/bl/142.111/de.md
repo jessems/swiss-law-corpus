@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.111"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/17947/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/222365/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4184"
 format: "pdf"
 ---
@@ -16,10 +16,9 @@ format: "pdf"
 Reglement über die Zuständigkeiten für
 Ausgabenbewilligungen in der Finanz- und
 Kirchendirektion
-Vom 1. Februar 2018 (Stand 1. Januar 2019)
-
+Vom 1. Februar 2018 (Stand 1. Juli 2022)
 Der Vorsteher der Finanz- und Kirchendirektion des Kantons Basel-Landschaft,
-gestützt auf § 48 Absatz 1 der Finanzhaushaltsverordnung vom 14. November
+gestützt auf § 48 Abs. 1 der Finanzhaushaltsverordnung vom 14. November
 20171) (Vo FHG),
 beschliesst:
 § 1
@@ -27,17 +26,18 @@ Allgemeine Zuständigkeiten (§ 38 Abs. 1 Vo FHG)
 1
 Der Vorsteher oder die Vorsteherin der Finanz- und Kirchendirektion ist zuständig für die Bewilligung:
 a.
-von einmaligen Ausgaben von mehr als CHF 100‘000 bis CHF 300‘000,
+von einmaligen Ausgaben von mehr als CHF 100‘000.– bis
+CHF 300‘000.–;
 b.
-von wiederkehrenden Ausgaben von mehr als CHF 50‘000 bis CHF
-100‘000 pro Jahr.
+von wiederkehrenden Ausgaben von mehr als CHF 50‘000.– bis
+CHF 100‘000.– pro Jahr.
 2
 Der Generalsekretär oder die Generalsekretärin, die Dienststellenleitenden
 sowie die Leitung der Fachstelle für Gleichstellung von Frau und Mann sind zuständig für die Bewilligung: *
 a.
-von einmaligen Ausgaben bis CHF 100'000,
+von einmaligen Ausgaben bis CHF 100'000.–;
 b.
-von wiederkehrenden Ausgaben bis CHF 50'000 pro Jahr.
+von wiederkehrenden Ausgaben bis CHF 50'000.– pro Jahr.
 § 2
 
 Besondere Zuständigkeiten (§§ 39 Abs. 1 und 41 Abs. 1 Bst. a
@@ -54,30 +54,32 @@ Ausgaben an die Sozialversicherungsanstalt für den Vollzug von Sozialversicheru
 b.
 Ausgaben für die Übernahme der Verlustscheine für die obligatorische
 Krankenpflegeversicherung;
-c.
-Ausgaben für den eidgenössischen Finanzausgleich;
-1) GS 2017.064, SGS 310.11
-2) GS 20.131, SGS 191
+1) SGS 310.11
+2) SGS 191
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.014
 
-2
-
 142.111
 
+2
+c.
 d.
-e.
+e. *
+f. *
 
+Ausgaben für den eidgenössischen Finanzausgleich;
 Ausgaben für den Steueranteil der Landeskirchen;
-Ausgaben aufgrund von gesetzlichen und vertraglichen Versicherungsverhältnissen.
+Ausgaben aufgrund von gesetzlichen und vertraglichen Versicherungsverhältnissen;
+Ausgaben an die Gemeinden für die Vergütung der Kosten in den Bereichen der Unterstützung bedürftiger Personen, der Unterstützung Asylsuchender sowie der Eingliederung bedürftiger Personen entsprechend den
+§§ 31, 32 sowie 34 des Sozialhilfegesetzes (SHG) 3).
 
 § 3
 Zuständigkeit innerhalb der Steuerverwaltung
 1
-Der Leiter oder die Leiterin des Bereichs Logistik und Projekte der Steuerverwaltung ist zuständig für die Bewilligung von einmaligen Ausgaben bis
-CHF 50‘000 für die Beschaffung von Steuerformularen und der damit zusammenhängenden graphischen Dienstleistungen.
+Der Leiter oder die Leiterin des Bereichs Logistik und Projekte der Steuerverwaltung ist zuständig für die Bewilligung von einmaligen Ausgaben bis CHF
+50‘000.– für die Beschaffung von Steuerformularen und der damit zusammenhängenden graphischen Dienstleistungen.
 § 4*
 
 …
@@ -89,7 +91,7 @@ CHF 50‘000 für die Beschaffung von Steuerformularen und der damit zusammenhä
 § 6
 Unzulässige Weiterdelegation
 1
-Die Weiterdelegation der Zuständigkeiten gemäss den §§ 1-3 ist unzulässig. *
+Die Weiterdelegation der Zuständigkeiten gemäss den §§ 1–3 ist unzulässig. *
 § 7
 Aufbewahrung und Nachweisbarkeit
 1
@@ -103,6 +105,8 @@ Publikation (§ 48 Abs. 3 Vo FHG)
 1
 Dieses Reglement sowie dessen Änderungen sind in den Gesetzessammlungen zu publizieren.
 
+3) SGS 850
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.014
@@ -111,8 +115,8 @@ GS 2018.014
 
 3
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -182,6 +186,26 @@ geändert
 
 GS 2019.010
 
+01.07.2022
+
+01.07.2022
+
+§ 2 Abs. 2, lit. e.
+
+geändert
+
+GS 2022.071
+
+01.07.2022
+
+01.07.2022
+
+§ 2 Abs. 2, lit. f.
+
+eingefügt
+
+GS 2022.071
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.014
@@ -193,7 +217,7 @@ GS 2018.014
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -220,6 +244,26 @@ GS 2018.014
 geändert
 
 GS 2018.071
+
+§ 2 Abs. 2, lit. e.
+
+01.07.2022
+
+01.07.2022
+
+geändert
+
+GS 2022.071
+
+§ 2 Abs. 2, lit. f.
+
+01.07.2022
+
+01.07.2022
+
+eingefügt
+
+GS 2022.071
 
 §4
 
