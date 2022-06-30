@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20220101-de-xml-3.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20220701/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20220701-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regierungs- und<br>Verwaltungsorganisationsverordnung
 
 (RVOV)
 
-vom 25. November 1998 (Stand am 1. Januar 2022)
+vom 25. November 1998 (Stand am 1. Juli 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -561,11 +561,11 @@ Die Planungen des Bundesrates bestehen aus:
 
 <sup>3</sup> Die Sach- und die Finanzplanungen werden zeitlich und inhaltlich so weit als möglich aufeinander abgestimmt. Die einzelnen Aufgabengebiete werden in Politikbereiche zusammengefasst.
 
-<sup>4</sup> Die Bundeskanzlei bereitet die Sachpläne nach Absatz 2 Buchstabe a vor. Die Eidgenössische Finanzverwaltung bereitet Budget und Finanzplan vor. Sie arbeiten dabei mit den Departementen zusammen.
+<sup>4</sup> Die Bundeskanzlei bereitet die Sachpläne nach Absatz 2 Buchstabe a vor. Die Eidgenössische Finanzverwaltung (EFV)[^71] bereitet Budget und Finanzplan vor. Sie arbeiten dabei mit den Departementen zusammen.
 
 <sup>5</sup> Für die untergeordneten Verwaltungseinheiten sind die Pläne des Bundesrates und der Departemente verbindlich.
 
-###### Art. 18 Richtlinien der Regierungspolitik (Art. 45<sup>bis</sup> GVG<sup>[^71]</sup>)
+###### Art. 18 Richtlinien der Regierungspolitik (Art. 45<sup>bis</sup> GVG<sup>[^72]</sup>)
 
 <sup>1</sup> Die Richtlinien der Regierungspolitik geben einen umfassenden politischen Orientierungsrahmen für die Regierungstätigkeit in einer Legislaturperiode.
 
@@ -577,13 +577,13 @@ Die Planungen des Bundesrates bestehen aus:
 
 <sup>1</sup> Die Jahresziele des Bundesrates umschreiben die Grundzüge der Regierungstätigkeit für das nächste Jahr, bestimmen Ziele und Massnahmen und bezeichnen die zuhanden der eidgenössischen Räte zu verabschiedenden Geschäfte.
 
-<sup>2</sup> Die Jahresziele bilden eine Grundlage für die Geschäftsplanung des Bundesrates nach Artikel 2, für das Controlling nach Artikel 21, für die Aufsicht nach Abschnitt 5 sowie für die jährliche Geschäftsberichterstattung nach Artikel 45 des Geschäftsverkehrsgesetzes vom 23. März 1962[^72]<sup></sup>(GVG).
+<sup>2</sup> Die Jahresziele bilden eine Grundlage für die Geschäftsplanung des Bundesrates nach Artikel 2, für das Controlling nach Artikel 21, für die Aufsicht nach Abschnitt 5 sowie für die jährliche Geschäftsberichterstattung nach Artikel 45 des Geschäftsverkehrsgesetzes vom 23. März 1962[^73]<sup></sup>(GVG).
 
 ###### Art. 20 Jahresziele der Departemente und der Bundeskanzlei (Art. 51 RVOG)
 
 <sup>1</sup> Die Departemente und die Bundeskanzlei stimmen ihre Jahresziele auf die Planungen des Bundesrates ab und unterbreiten sie dem Bundesrat zur Kenntnisnahme.
 
-<sup>2</sup> Sie erstatten im Rahmen der jährlichen Geschäftsberichterstattung des Bundesrates nach Artikel 45 GVG[^73]<sup></sup>Bericht über ihre Tätigkeit.
+<sup>2</sup> Sie erstatten im Rahmen der jährlichen Geschäftsberichterstattung des Bundesrates nach Artikel 45 GVG[^74]<sup></sup>Bericht über ihre Tätigkeit.
 
 ###### Art. 21 Controlling
 
@@ -593,13 +593,13 @@ Die Planungen des Bundesrates bestehen aus:
 
 <sup>3</sup> Die Departemente sind für das Controlling in ihrem Bereich zuständig. Sie stimmen ihr Controlling auf das Controlling des Bundesrates ab.
 
-###### Art. 22[^74] Nachweis der Verwaltungstätigkeit
+###### Art. 22[^75] Nachweis der Verwaltungstätigkeit
 
 <sup>1</sup> Die Verwaltungseinheiten führen den Nachweis über die eigene Geschäftstätigkeit aufgrund einer systematischen Geschäftsverwaltung.
 
-<sup>2</sup> Sie setzen zu diesem Zweck elektronische Geschäftsverwaltungssysteme nach der GEVER-Verordnung vom 3. April 2019[^75] ein, soweit die Gesetzgebung nicht eine andere Art der Geschäftsverwaltung vorsieht.
+<sup>2</sup> Sie setzen zu diesem Zweck elektronische Geschäftsverwaltungssysteme nach der GEVER-Verordnung vom 3. April 2019[^76] ein, soweit die Gesetzgebung nicht eine andere Art der Geschäftsverwaltung vorsieht.
 
-## 3a. Abschnitt:[^76] Leistungsvereinbarungen
+## 3a. Abschnitt:[^77] Leistungsvereinbarungen
 
 ###### Art. 22a Führen mit Leistungsvereinbarungen (Art. 38a RVOG)
 
@@ -623,7 +623,7 @@ Keine Leistungsvereinbarung muss abgeschlossen werden mit:
 - f. der Wettbewerbskommission;
 - g. der Schweizerischen Sicherheitsuntersuchungsstelle;
 - h. der Eidgenössischen Postkommission;
-- i.[^77] der Kommission für den Eisenbahnverkehr;
+- i.[^78] der Kommission für den Eisenbahnverkehr;
 - j. der Eidgenössischen Elektrizitätskommission;
 - k. der Eidgenössischen Kommunikationskommission;
 - l. der Unabhängigen Beschwerdeinstanz für Radio und Fernsehen.
@@ -632,9 +632,9 @@ Keine Leistungsvereinbarung muss abgeschlossen werden mit:
 
 <sup>1</sup> Die Departemente oder die von ihnen bezeichneten Stellen legen fest, wann und in welcher Form die Verwaltungseinheiten über die Zielerreichung und gegebenenfalls über Korrekturmassnahmen berichten.
 
-<sup>2</sup> Die Eidgenössische Finanzverwaltung erlässt Weisungen zur Überprüfung der Struktur und der Ziele der Leistungsgruppen nach Artikel 38*a* Absatz 5 RVOG.
+<sup>2</sup> Die EFV erlässt Weisungen zur Überprüfung der Struktur und der Ziele der Leistungsgruppen nach Artikel 38*a* Absatz 5 RVOG.
 
-## 3b. Abschnitt:[^78] Ausnahmen vom Erfordernis der Doppelunterschrift (Art. 49 Abs. 5 RVOG)
+## 3b. Abschnitt:[^79] Ausnahmen vom Erfordernis der Doppelunterschrift (Art. 49 Abs. 5 RVOG)
 
 ###### Art. 22c
 
@@ -644,12 +644,12 @@ Vom Erfordernis der Doppelunterschrift ausgenommen sind:
 - b. völkerrechtliche Verträge;
 - c.
   Verträge, Verfügungen und andere formelle Verpflichtungen der Eidgenössischen Steuerverwaltung, die:
-  - 1. sich auf das Mehrwertsteuergesetz vom 12. Juni 2009[^79], das Verrechnungssteuergesetz vom 13. Oktober 1965[^80] oder das Bundesgesetz vom 27. Juni 1973 über die Stempelabgabe[^81] stützen, und
+  - 1. sich auf das Mehrwertsteuergesetz vom 12. Juni 2009[^80], das Verrechnungssteuergesetz vom 13. Oktober 1965[^81] oder das Bundesgesetz vom 27. Juni 1973 über die Stempelabgabe[^82] stützen, und
   - 2. aufgrund ihrer grossen Anzahl nicht einzeln von einer Vertretung der Behörde unterzeichnet werden (Massenverfahren).
 
 ## 4. Abschnitt: Information und Kommunikation
 
-(Art. 10, 10*a*, 11, 34, 40 und 54 RVOG)<sup>[^82]</sup>
+(Art. 10, 10*a*, 11, 34, 40 und 54 RVOG)<sup>[^83]</sup>
 
 ###### Art. 23
 
@@ -671,6 +671,18 @@ Vom Erfordernis der Doppelunterschrift ausgenommen sind:
 
 <sup>3</sup> Die Aufsicht über die dezentrale Bundesverwaltung sowie über die Organisationen und Personen gemäss Artikel 2 Absatz 4 RVOG wird in Gegenstand, Umfang und Grundsätzen durch die Spezialgesetzgebung geregelt und richtet sich nach dem jeweiligen Grad der Autonomie.
 
+###### Art. 24a[^84] Verselbstständigte Einheiten: Aufsicht und Steuerung (Art. 8 Abs. 4 und 5 RVOG)
+
+<sup>1</sup> Der Bundesrat nimmt die Rolle des Eigners und die damit verbundene Aufsicht und Steuerung gegenüber den verselbstständigten Einheiten nach Artikel 8 Absatz 5 RVOG gesamtheitlich wahr.
+
+<sup>2</sup> Das Departement mit dem engsten Sachbezug nimmt im Auftrag des Bundesrates die Aufsicht wahr, übt die Eignerrechte aus und dient als Ansprechpartner für die Leitungsorgane der verselbstständigten Einheiten. Bei verselbstständigten Einheiten mit grosser Bedeutung für den Bundeshaushalt übt es die Eignerrechte gemeinsam mit der EFV aus. Die Zuordnung der verselbstständigten Einheiten zu den Departementen und die gemeinsame Ausübung der Eignerrechte mit der EFV sind in Anhang 3 aufgelistet.
+
+<sup>3</sup> Haben weitere Departemente und Verwaltungseinheiten einen Sachbezug zu verselbstständigten Einheiten, so sind sie bei der Erfüllung der Aufgaben nach Absatz 2 beizuziehen.
+
+<sup>4</sup> Für die Erfüllung der Aufgaben nach Absatz 2 ist das Generalsekretariat des Departements zuständig. Das Departement kann die Zuständigkeit schriftlich an ein Staatssekretariat oder ein Bundesamt delegieren, wenn keine Interessenskonflikte bestehen, insbesondere bei der Regulierung, Fachaufsicht, Bestellung und Subventionierung.
+
+<sup>5</sup> Die EFV erarbeitet die Grundlagen der Aufsicht und Steuerung der verselbstständigten Einheiten des Bundes (Public Corporate Governance) und sorgt für die Koordination der Berichterstattung. Sie arbeitet dabei mit den betroffenen Departementen und Verwaltungseinheiten zusammen.
+
 ###### Art. 25 Kontrolle (Art. 8 Abs. 3 und 4 RVOG)
 
 <sup>1</sup>
@@ -682,25 +694,25 @@ Die Kontrolle, als Instrument der Aufsicht, dient:
 
 <sup>2</sup> Mit Kontrollen sind in der Regel besondere Stellen befasst, die von der kontrollierten Verwaltungseinheit unabhängig sind.
 
-###### Art. 26[^83] Kontrolle durch den Bundesrat (Art. 8 Abs. 3 und 4, 25 Abs. 2 Bst. c und d, 32 Bst. e RVOG)
+###### Art. 26[^85] Kontrolle durch den Bundesrat (Art. 8 Abs. 3 und 4, 25 Abs. 2 Bst. c und d, 32 Bst. e RVOG)
 
 Der Bundesrat und die Bundespräsidentin oder der Bundespräsident werden bei der Ausübung der gesetzlichen Kontrollaufgaben von der Bundeskanzlei unterstützt. Für weitergehende departementsübergreifende Abklärungen können Projektorganisationen nach Artikel 56 RVOG oder eine externe Beratung nach Artikel 57 RVOG eingesetzt werden.
 
-###### Art. 27[^84] Überprüfung von Bundesaufgaben (Art. 5 RVOG)
+###### Art. 27[^86] Überprüfung von Bundesaufgaben (Art. 5 RVOG)
 
 <sup>1</sup> Die Verwaltungseinheiten überprüfen ihre Aufgaben, Leistungen, Prozesse und Organisation periodisch und systematisch auf ihre Notwendigkeit und auf Übereinstimmung mit den Grundsätzen von Artikel 11 und 12; sie veranlassen die entsprechenden Anpassungs- und Verzichtsmassnahmen.
 
 <sup>2</sup> Die Generalsekretärenkonferenz wirkt koordinierend mit.
 
-<sup>3</sup> Die Eidgenössische Finanzverwaltung koordiniert unter Einbezug der Generalsekretärenkonferenz die Überprüfung nach Absatz 1 mit der Überprüfung nach Artikel 5 des Subventionsgesetzes vom 5. Oktober 1990[^85].[^86]
+<sup>3</sup> Die EFV koordiniert unter Einbezug der Generalsekretärenkonferenz die Überprüfung nach Absatz 1 mit der Überprüfung nach Artikel 5 des Subventionsgesetzes vom 5. Oktober 1990[^87].[^88]
 
-## 6. Abschnitt:[^87] Administrativuntersuchung
+## 6. Abschnitt:[^89] Administrativuntersuchung
 
 ###### Art. 27a Zweck
 
 <sup>1</sup> Die Administrativuntersuchung ist ein spezielles Verfahren der Kontrolle nach den Artikeln 25 und 26, mit dem abgeklärt wird, ob ein Sachverhalt vorliegt, der im öffentlichen Interesse ein Einschreiten von Amtes wegen erfordert.
 
-<sup>2</sup> Die Administrativuntersuchung richtet sich nicht gegen bestimmte Personen. Die Disziplinaruntersuchung nach Artikel 98 der Bundespersonalverordnung vom 3. Juli 2001[^88] sowie strafrechtliche Verfahren bleiben vorbehalten.
+<sup>2</sup> Die Administrativuntersuchung richtet sich nicht gegen bestimmte Personen. Die Disziplinaruntersuchung nach Artikel 98 der Bundespersonalverordnung vom 3. Juli 2001[^90] sowie strafrechtliche Verfahren bleiben vorbehalten.
 
 ###### Art. 27b Parallel laufende Verfahren
 
@@ -728,7 +740,7 @@ Mit der Administrativuntersuchung sind Personen zu betrauen, die:
 
 <sup>3</sup> Die Untersuchungsorgane können im Rahmen ihres Auftrages Weisungen, aber keine Verfügungen erlassen.
 
-<sup>4</sup> Die Bestimmungen über den Ausstand nach Artikel 10 des Bundesgesetzes vom 20. Dezember 1968[^89] über das Verwaltungsverfahren (VwVG) gelten sinngemäss.
+<sup>4</sup> Die Bestimmungen über den Ausstand nach Artikel 10 des Bundesgesetzes vom 20. Dezember 1968[^91] über das Verwaltungsverfahren (VwVG) gelten sinngemäss.
 
 ###### Art. 27e Untersuchungsauftrag
 
@@ -756,7 +768,7 @@ Die anordnende Stelle erteilt einen schriftlichen Untersuchungsauftrag. Darin wi
 
 ###### Art. 27g Durchführung
 
-<sup>1</sup> Zur Feststellung des Sachverhaltes bedient sich das Untersuchungsorgan der Beweismittel nach Artikel 12 VwVG[^90]. In der Administrativuntersuchung findet jedoch keine Zeugeneinvernahme statt.
+<sup>1</sup> Zur Feststellung des Sachverhaltes bedient sich das Untersuchungsorgan der Beweismittel nach Artikel 12 VwVG[^92]. In der Administrativuntersuchung findet jedoch keine Zeugeneinvernahme statt.
 
 <sup>2</sup> Die in die Administrativuntersuchung einbezogenen Behörden und Angestellten des Bundes sind verpflichtet, an der Feststellung des Sachverhaltes mitzuwirken.
 
@@ -776,7 +788,7 @@ Die anordnende Stelle erteilt einen schriftlichen Untersuchungsauftrag. Darin wi
 
 ###### Art. 27i Schutz von Personendaten
 
-Jede Dienststelle, die vom Untersuchungsorgan zur Bekanntgabe von Personendaten aufgefordert wird, hat in eigener Kompetenz sicherzustellen, dass dabei die Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^91] über den Datenschutz eingehalten werden.
+Jede Dienststelle, die vom Untersuchungsorgan zur Bekanntgabe von Personendaten aufgefordert wird, hat in eigener Kompetenz sicherzustellen, dass dabei die Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^93] über den Datenschutz eingehalten werden.
 
 ###### Art. 27j Ergebnisse
 
@@ -790,7 +802,7 @@ Jede Dienststelle, die vom Untersuchungsorgan zur Bekanntgabe von Personendaten 
 
 <sup>5</sup> Die Ergebnisse einer Administrativuntersuchung können zum Anlass für die Einleitung anderer, insbesondere personalrechtlicher Verfahren genommen werden.
 
-# 3a. Kapitel:[^92] Genehmigung kantonaler Erlasse
+# 3a. Kapitel:[^94] Genehmigung kantonaler Erlasse
 
 ###### Art. 27k Einreichung (Art. 61b Abs. 1 RVOG)
 
@@ -818,7 +830,7 @@ In nichtstreitigen Fällen erteilt das Departement die Genehmigung innert zwei M
 
 <sup>3</sup> Andernfalls unterbreitet das Departement dem Bundesrat das Geschäft innert zwei Monaten mit einem Antrag auf Erteilung der Genehmigung mit Vorbehalt oder auf Verweigerung der Genehmigung.
 
-# 3b. Kapitel:[^93] Verträge der Kantone unter sich oder mit dem Ausland
+# 3b. Kapitel:[^95] Verträge der Kantone unter sich oder mit dem Ausland
 
 ###### Art. 27o Information des Bundes (Art. 61c Abs. 1 RVOG)
 
@@ -873,7 +885,7 @@ Der Bundesrat erlässt für jedes Departement und für die Bundeskanzlei je eine
 
 - a. die Ziele, Grundsätze und Zuständigkeiten der Departemente bzw. der Bundeskanzlei;
 - b. die Ziele, Aufgaben und Zuständigkeiten der Gruppen und Ämter;
-- c.[^94] die departementsinterne Zuordnung der dezentralen Verwaltungseinheiten und, sofern nicht anderweitig geregelt, deren Ziele, Aufgaben und Zuständigkeiten.
+- c.[^96] die departementsinterne Zuordnung der dezentralen Verwaltungseinheiten und, sofern nicht anderweitig geregelt, deren Ziele, Aufgaben und Zuständigkeiten.
 
 ###### Art. 29 Geschäftsordnungen der Departemente und der Bundeskanzlei (Art. 37 und 43 Abs. 4 RVOG)
 
@@ -884,7 +896,7 @@ Die Departemente und die Bundeskanzlei erlassen für sich Geschäftsordnungen. D
 - a. die Grundzüge der Führungsprozesse im Departement bzw. in der Bundeskanzlei;
 - b. die organisatorischen Grundzüge des Departementes bzw. der Bundeskanzlei, sofern sie nicht durch andere Vorschriften geregelt sind;
 - c. die Delegation von Unterschriften;
-- d.[^95] der Beizug von externen Beraterinnen und Beratern durch Gruppen und Ämter.
+- d.[^97] der Beizug von externen Beraterinnen und Beratern durch Gruppen und Ämter.
 
 <sup>2</sup> Für departementsübergreifende Aufgaben können die zuständigen Departemente bzw. die Bundeskanzlei eine gemeinsame Geschäftsordnung erlassen.
 
@@ -899,11 +911,11 @@ Die Departemente und die Bundeskanzlei erlassen für sich Geschäftsordnungen. D
 Die Weisungen und Arbeitshilfen regeln insbesondere:
 
 - a. die Vorbereitung von Bundesratsgeschäften;
-- b.[^96] …
+- b.[^98] …
 - c. die Gestaltung von Botschaften und Berichten des Bundesrates an die eidgenössischen Räte;
 - d. die Ausarbeitung und Gestaltung von Erlassen des Bundes;
 - e. die Grundsätze für eine stufengerechte Zuordnung von Zuständigkeiten;
-- f. das Vorverfahren der Gesetzgebung, soweit es nicht in der Verordnung vom 17. Juni 1991[^97] über das Vernehmlassungsverfahren geregelt ist;
+- f. das Vorverfahren der Gesetzgebung, soweit es nicht in der Verordnung vom 17. Juni 1991[^99] über das Vernehmlassungsverfahren geregelt ist;
 - g. den Ressourceneinsatz insbesondere in den Bereichen Personal, Finanzen, Informatik und Logistik;
 - h. die Zusammensetzung und Wahl, die Aufträge, das Verfahren und den Geschäftsverkehr von Stabs‑, Planungs- und Koordinationsorganen;
 - i. die Pflege der internationalen Beziehungen der Bundesverwaltung;
@@ -912,31 +924,31 @@ Die Weisungen und Arbeitshilfen regeln insbesondere:
 - l. Ermächtigungen der Bundespräsidentin oder des Bundespräsidenten in Anwendung von Artikel 26 Absatz 4 RVOG;
 - m. die Koordination der Information und Kommunikation.
 
-## 2. Abschnitt: Bewilligungen zur Vornahme von Handlungen für einen fremden Staat und für internationale Gerichte[^98]
+## 2. Abschnitt: Bewilligungen zur Vornahme von Handlungen für einen fremden Staat und für internationale Gerichte[^100]
 
 ###### Art. 31
 
-<sup>1</sup> Die Departemente und die Bundeskanzlei entscheiden in ihrem Bereich über Bewilligungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches[^99] zur Vornahme von Handlungen für einen fremden Staat.
+<sup>1</sup> Die Departemente und die Bundeskanzlei entscheiden in ihrem Bereich über Bewilligungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches[^101] zur Vornahme von Handlungen für einen fremden Staat.
 
-<sup>1bis</sup> Ermächtigungen nach Artikel 22 des Bundesbeschlusses vom 21. Dezember 1995[^100] über die Zusammenarbeit mit den internationalen Gerichten zur Verfolgung von schwer wiegenden Verletzungen des humanitären Völkerrechts erteilt das Bundesamt für Justiz.[^101]
+<sup>1bis</sup> Ermächtigungen nach Artikel 22 des Bundesbeschlusses vom 21. Dezember 1995[^102] über die Zusammenarbeit mit den internationalen Gerichten zur Verfolgung von schwer wiegenden Verletzungen des humanitären Völkerrechts erteilt das Bundesamt für Justiz.[^103]
 
 <sup>2</sup> Fälle von politischer oder anderer grundsätzlicher Bedeutung sind dem Bundesrat zu unterbreiten.
 
-<sup>3</sup> Die Entscheide sind der Bundesanwaltschaft und den mitinteressierten Departementen zuzustellen.[^102]
+<sup>3</sup> Die Entscheide sind der Bundesanwaltschaft und den mitinteressierten Departementen zuzustellen.[^104]
 
 ## 3. Abschnitt: …
 
-###### Art. 32[^103]
+###### Art. 32[^105]
 
 ## 4. Abschnitt: …
 
-###### Art. 33[^104]
+###### Art. 33[^106]
 
 ## 5. Abschnitt: Aufhebung bisherigen Rechts
 
 ###### Art. 34
 
-Der Bundesratsbeschluss vom 7. Juli 1971[^105] über die Ermächtigung der Departemente und der Bundeskanzlei zum selbstständigen Entscheid über die Bewilligungen nach Artikel 271 Ziffer 1 des Schweizerischen Strafgesetzbuches wird aufgehoben.
+Der Bundesratsbeschluss vom 7. Juli 1971[^107] über die Ermächtigung der Departemente und der Bundeskanzlei zum selbstständigen Entscheid über die Bewilligungen nach Artikel 271 Ziffer 1 des Schweizerischen Strafgesetzbuches wird aufgehoben.
 
 ## 6. Abschnitt: Inkrafttreten
 
@@ -944,19 +956,19 @@ Der Bundesratsbeschluss vom 7. Juli 1971[^105] über die Ermächtigung der Depar
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 1999 in Kraft.
 
-<sup>2</sup> Die Artikel 26 und 27 treten gleichzeitig mit der Organisationsverordnung für die Bundeskanzlei vom 5. Mai 1999[^106] in Kraft.
+<sup>2</sup> Die Artikel 26 und 27 treten gleichzeitig mit der Organisationsverordnung für die Bundeskanzlei vom 5. Mai 1999[^108] in Kraft.
 
-# Übergangsbestimmung zur Änderung vom 26. November 2008[^107]
+# Übergangsbestimmung zur Änderung vom 26. November 2008[^109]
 
 <sup>1</sup> Ersatzwahlen in ausserparlamentarische Kommissionen, die von den Departementen vor dem 1. Januar 2009 eingesetzt wurden, werden bis zu den Gesamterneuerungswahlen 2011 weiterhin von den Departementen vorgenommen.
 
 <sup>2</sup> Artikel 8*f*über die Offenlegung der Interessenbindungen findet bis zu den Gesamterneuerungswahlen 2011 nur auf Mitglieder neu eingesetzter ausserparlamentarischer Kommissionen Anwendung.
 
-# Übergangsbestimmung zur Änderung vom 27. November 2009[^108]
+# Übergangsbestimmung zur Änderung vom 27. November 2009[^110]
 
 Die Entschädigungen der Mitglieder ausserparlamentarischer Kommissionen werden auf den nächstmöglichen Zeitpunkt, spätestens jedoch auf den Beginn der nächsten Wahlperiode den Bestimmungen der Änderung vom 27. November 2009 dieser Verordnung angepasst.
 
-# Übergangsbestimmungen zur Änderung vom 30. Juni 2010[^109]
+# Übergangsbestimmungen zur Änderung vom 30. Juni 2010[^111]
 
 Wirkt sich die Zuordnung einer Verwaltungseinheit nach Anhang 1 zur dezentralen Bundesverwaltung auf das Pensionskassenstatut der Verwaltungseinheit aus, so entfaltet sich diese Wirkung erst mit der Änderung der massgebenden Organisationsbestimmungen im Spezialgesetz.
 
@@ -979,7 +991,7 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwa****l****tung:** |  |  |
 |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit:** |  |
 |  |  |  | 2.1.1 | Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter (EDÖB) Préposé fédéral à la protection des données et à la transparence (PFPDT) Incaricato federale della protezione dei dati e della trasparenza (IFPDT) Incumbensà federal per la protecziun da datas e per la transparenza (IFPDT) |
-|  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und <br>Sti****f****tungen:** |  |
+|  |  | **2.2** | **Re****chtlich verselbstständigte Körperschaften, Anstalten und <br>Sti****f****tungen:** |  |
 |  |  |  | Keine |  |
 |  |  | **2.3** | **Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes:** |  |
 |  |  |  | Keine |  |
@@ -989,7 +1001,7 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 
 |  | I. | Eidgenössisches Departement für auswärtige Angelegenheiten (EDA) <br>Département fédéral des affaires étrangères (DFAE) <br>Dipartimento federale degli affari esteri (DFAE) <br>Departament federal d’affars exteriurs (DFAE) |  |  |
 |---|---|---|---|---|
-|  |  | **1.** | **Verwaltungseinheiten der**zentralen**Bunde****sverwa****l****tung:** |  |
+|  |  | **1.** | **Verwaltungseinheiten der**zentralen**Bundesverwa****l****tung:** |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-EDA) Secrétariat général (SG-DFAE) Segreteria generale (SG-DFAE) Secretariat general (SG-DFAE) |
 |  |  |  | 1.2 | Staatssekretariat EDA Secrétariat d’Etat du DFAE Segreteria di Stato del DFAE Secretariat da stadi dal DFAE |
 |  |  |  | 1.3 | *Aufgehoben* |
@@ -1014,29 +1026,29 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  | 1.8 | Bundesamt für Sozialversicherungen (BSV) Office fédéral des assurances sociales (OFAS) Ufficio federale delle assicurazioni sociali (UFAS) Uffizi federal d’assicuranzas socialas (UFAS) |  |
 |  |  |  | 1.9 | Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) Office fédéral de la sécurité alimentaire et des affaires <br>vétérinaires (OSAV) Ufficio federale della sicurezza alimentare e di veterinaria (USAV) Uffizi federal da segirezza alimentara e fatgs veterinars (USAV) |  |
 |  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwa****l****tung:** |  |  |
-|  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspers****önlichkeit:** |  |
+|  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit:** |  |
 |  |  |  |  |  | Keine |
-|  |  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Sti****f****tungen:** |  |
+|  |  |  | **2.****2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Sti****f****tungen:** |  |
 |  |  |  |  | 2.2.1 | Schweizerisches Nationalmuseum (SNM) Musée national suisse (MNS) Museo nazionale svizzero (MNS) Museum naziunal svizzer (MNS) |
 |  |  |  |  | 2.2.2 | Pro Helvetia Pro Helvetia Pro Helvetia Pro Helvetia |
 |  |  |  |  | 2.2.3 | Schweizerisches Heilmittelinstitut (Swissmedic) Institut suisse des produits thérapeutiques (Swissmedic) Istituto svizzero per gli agenti terapeutici (Swissmedic) Institut svizzer per products terapeutics (Swissmedic) |
 |  |  |  |  | 2.2.4 | Compenswiss (Ausgleichsfonds AHV/IV/EO) compenswiss (Fonds de compensation AVS/AI/APG) compenswiss (Fondi die compensazione AVS/AI/IPG) Compenswiss (Fonds da cumpensaziun AVS/AI/UCG) |
-|  |  |  | **2.3** | **Aktiengesellschaften mit Mehrheits****beteiligung des Bu****n****des:** |  |
+|  |  |  | **2.3** | **Aktiengesellschaften mit Mehrheitsbeteiligung des Bu****n****des:** |  |
 |  |  |  |  |  | Keine |
 
 |  | III. | Eidgenössisches Justiz- und Polizeidepartement (EJPD) <br>Département fédéral de justice et police (DFJP) <br>Dipartimento federale di giustizia e polizia (DFGP) <br>Departament federal da giustia e polizia (DFGP) |  |  |  |
 |---|---|---|---|---|---|
-|  |  | **1.** | **V****erwaltungseinheiten der**zentralen**Bundesverwaltung:** |  |  |
+|  |  | **1.** | **Verwaltungseinheiten der**zentralen**Bundesverwaltung:** |  |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-EJPD) Secrétariat général (SG-DFJP) Segreteria generale (SG-DFGP) Secretariat general (SG-DFGP) |  |
 |  |  |  | 1.2 | Bundesamt für Justiz (BJ) Office fédéral de la justice (OFJ) Ufficio federale di giustizia (UFG) Uffizi federal da giustia (UFG) |  |
 |  |  |  | 1.3 | Bundesamt für Polizei (fedpol) Office fédéral de la police (fedpol) Ufficio federale di polizia (fedpol) Uffizi federal da polizia (fedpol) |  |
 |  |  |  | 1.4 | Staatssekretariat für Migration (SEM) Secrétariat d’Etat aux migrations (SEM) Segreteria di Stato della migrazione (SEM) Secretariat da stadi per migraziun (SEM) |  |
 |  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwa****l****tung:** |  |  |
-|  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rech****tspersö****n****lichkeit:** |  |
-|  |  |  |  | 2.1.1 | *Aufgehoben* |
+|  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersö****n****lichkeit:** |  |
+|  |  |  |  | 2.1.1 | *A**ufgehoben* |
 |  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) Service Surveillance de la correspondance par poste et télécommunication (SCPT) Servizio Sorveglianza della corrispondenza postale e <br>del traffico delle telecomunicazioni (SCPT) Servetsch da surveglianza dal traffic da posta e da telecommunicaziun (STPT) |
 |  |  |  |  | 2.1.3 | Kommission zur Verhütung von Folter Commission de prévention de la torture Commissione per la prevenzione della tortura Cumissiun per la prevenziun cunter la tortura |
-|  |  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Sti****f****tungen:** |  |
+|  |  |  | **2.****2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Sti****f****tungen:** |  |
 |  |  |  |  | 2.2.1 | Schweizerisches Institut für Rechtsvergleichung (SIR) Institut suisse de droit comparé (ISDC) Istituto svizzero di diritto comparato (ISDC) Institut svizzer da dretg cumparativ (ISDC) |
 |  |  |  |  | 2.2.2 | Eidgenössisches Institut für Geistiges Eigentum (IGE) Institut Fédéral de la Propriété Intellectuelle (IPI) Istituto Federale della Proprietà Intellettuale (IPI) Institut Federal da Proprietad Intellectuala (IPI) |
 |  |  |  |  | 2.2.3 | Eidgenössische Revisionsaufsichtsbehörde (RAB) Autorité fédérale de surveillance en matière de révision (ASR) Autorità federale di sorveglianza dei revisori (ASR) Autoritad federala da surveglianza en chaussas da revisiun (ASR) |
@@ -1088,7 +1100,7 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 
 |  | VI. | Eidgenössisches Departement für Wirtschaft, <br>Bildung und Forschung (WBF) <br>Département fédéral de l’économie, de la formation et <br>de la recherche (DEFR) <br>Dipartimento federale dell’economia, della formazione e <br>della ricerca (DEFR) <br>Departament federal d’economia, furmaziun e retschertga (DEFR) |  |  |  |
 |---|---|---|---|---|---|
-|  |  | **1.** | **Verwaltungseinheiten der**zentralen**Bundes****verwaltung:** |  |  |
+|  |  | **1.** | **Verwaltungseinheiten der**zentralen**Bundesverwaltung:** |  |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-WBF) Secrétariat général (SG-DEFR) Segreteria generale (SG-DEFR) Secretariat general (SG-DEFR) |  |
 |  |  |  | 1.2 | Preisüberwachung (PUE) Surveillance des prix (SPR) Sorveglianza dei prezzi (SPR) Surveglianza dals pretschs (SPR) |  |
 |  |  |  | 1.3 | Staatssekretariat für Wirtschaft (SECO) Secrétariat d’Etat à l’économie (SECO) Segreteria di Stato dell’economia (SECO) Secretariat da stadi per l’economia (SECO) |  |
@@ -1099,13 +1111,13 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  | 1.8 | Bundesamt für Wohnungswesen (BWO) Office fédéral du logement (OFL) Ufficio federale delle abitazioni (UFAB) Uffizi federal d’abitaziuns (UFAB) |  |
 |  |  |  | 1.9 | Bundesamt für Zivildienst (ZIVI) Office fédéral du service civil (CIVI) Ufficio federale del servizio civile (CIVI) Uffizi federal dal servetsch civil (CIVI) |  |
 |  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwa****l****tung:** |  |  |
-|  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit:** |  |
+|  |  |  | **2.1** | **Organisatorisch versel****bstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit:** |  |
 |  |  |  |  | 2.1.1 | Bereich der Eidgenössischen Technischen Hochschulen <br>(ETH-Bereich) Domaine des écoles polytechniques fédérales <br>(domaine des EPF) Settore dei politecnici federali (settore dei PF) Sectur da las scolas politecnicas federalas <br>(sectur da las PF) |
 |  |  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Sti****f****tungen:** |  |
 |  |  |  |  | 2.2.1 | Schweiz Tourismus (ST) Suisse Tourisme (ST) Svizzera Turismo (ST) Svizra Turissem (ST) |
 |  |  |  |  | 2.2.2 | Schweizerische Gesellschaft für Hotelkredit (SGH) Société suisse de crédit hôtelier (SCH) Società svizzera di credito alberghiero (SCA) Societad svizra da credit d’hotel (SCH) |
 |  |  |  |  | 2.2.3 | Schweizerische Exportrisikoversicherung (SERV) Assurance suisse contre les risques à l’exportation (ASRE) Assicurazione svizzera contro i rischi delle esportazioni (ASRE) Assicuranza svizra cunter las ristgas da l’export (ASRE) |
-|  |  |  |  | 2.2.4<br>[^110] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
+|  |  |  |  | 2.2.4<br>[^112] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
 |  |  |  |  | 2.2.5 | Eidgenössische Technische Hochschule Zürich (ETHZ) Ecole polytechnique fédérale de Zürich (EPFZ) Politecnico federale di Zurigo (PFZ) Scola politecnica federala Turitg (SPFT) |
 |  |  |  |  | 2.2.6 | Eidgenössische Technische Hochschule Lausanne (ETHL) Ecole polytechnique fédérale de Lausanne (EPFL) Politecnico federale di Losanna (PFL) Scola politecnica federala Losanna (SPFL) |
 |  |  |  |  | 2.2.7 | Paul-Scherrer-Institut (PSI) Institut Paul Scherrer (PSI) Istituto Paul Scherrer (PSI) Institut Paul Scherrer (PSI) |
@@ -1118,7 +1130,7 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 
 |  | VII. | Eidgenössisches Departement für Umwelt, Verkehr, Energie <br>und Kommunikation (UVEK) <br>Département fédéral de l’environnement, des transports, de l’énergie <br>et de la communication (DETEC) <br>Dipartimento federale dell’ambiente, dei trasporti, dell’energia <br>e delle comunicazioni (DATEC) <br>Departament federal per ambient, traffic, energia e communicaziun (DATEC) |  |  |  |
 |---|---|---|---|---|---|
-|  |  | **1.** | **Ve****rwaltungseinheiten der**zentralen**Bundesverwaltung:** |  |  |
+|  |  | **1.** | **Verwaltungseinheiten der**zentralen**Bundesverwaltung:** |  |  |
 |  |  |  | 1.1 | Generalsekretariat (GS-UVEK) Secrétariat général (SG-DETEC) Segreteria generale (SG-DATEC) Secretariat general (SG-DATEC) |  |
 |  |  |  | 1.2 | Bundesamt für Verkehr (BAV) Office fédéral des transports (OFT) Ufficio federale dei trasporti (UFT) Uffizi federal da traffic (UFT) |  |
 |  |  |  | 1.3 | Bundesamt für Zivilluftfahrt (BAZL) Office fédéral de l’aviation civile (OFAC) Ufficio federale dell’aviazione civile (UFAC) Uffizi federal d’aviatica civila (UFAC) |  |
@@ -1127,7 +1139,7 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  |  | 1.6 | Bundesamt für Kommunikation (BAKOM) Office fédéral de la communication (OFCOM) Ufficio federale delle comunicazioni (UFCOM) Uffizi federal da communicaziun (UFCOM) |  |
 |  |  |  | 1.7 | Bundesamt für Umwelt (BAFU) Office fédéral de l’environnement (OFEV) Ufficio federale dell’ambiente (UFAM) Uffizi federal d’ambient (UFAM) |  |
 |  |  |  | 1.8 | Bundesamt für Raumentwicklung (ARE) Office fédéral du développement territorial (ARE) Ufficio federale dello sviluppo territoriale (ARE) Uffizi federal da svilup dal territori (ARE) |  |
-|  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwa****l****tung:** |  |  |
+|  |  | **2.** | **Verwaltungseinheiten****der**dezentralen**Bundesverwa****l****tung:** |  |  |
 |  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit:** |  |
 |  |  |  |  | Keine |  |
 |  |  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Sti****f****tungen:** |  |
@@ -1172,7 +1184,7 @@ Anhang 2
 | EDA | Beratende Kommission für internationale Zusammenarbeit Schweizerische UNESCO-Kommission |
 | EDI | Aufsichtskommission für die Sammlung Oskar Reinhart Am <br>Römerholz in Winterthur Eidgenössische Arzneimittelkommission Eidgenössische Designkommission Eidgenössische Ernährungskommission Eidgenössische Filmkommission Eidgenössische Kommission der Gottfried-Keller-Stiftung Eidgenössische Kommission für allgemeine Leistungen und <br>Grundsatzfragen Eidgenössische Kommission für Analysen, Mittel und Gegenstände Eidgenössische Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung Eidgenössische Kommission für die berufliche Vorsorge Eidgenössische Kommission für Familienfragen Eidgenössische Kommission für Fragen zu sexuell übertragbaren Infektionen Eidgenössische Kommission für Fragen zu Sucht und Prävention nichtübertragbarer Krankheiten Eidgenössische Kommission für Frauenfragen Eidgenössische Kommission für Impffragen Eidgenössische Kommission für Kinder- und Jugendfragen Eidgenössische Kommission für Pandemievorbereitung und <br>‑bewältigung Eidgenössische Kommission gegen Rassismus Eidgenössische Kunstkommission Fachkommission Filmförderung Fachkommission für den Tabakpräventionsfonds Kommission der Schweizerischen Nationalbibliothek Kommission für die Bundesstatistik Kommission für die Vermittlung schweizerischer Bildung im Ausland Eidgenössische Kommission für die Belange des Artenschutzübereinkommens Kommission für Stalleinrichtungen |
 | EFD | Kommission für die Harmonisierung der direkten Steuern des <br>Bundes, der Kantone und der Gemeinden Schlichtungskommission nach Gleichstellungsgesetz Mehrwertsteuer-Konsultativgremium |
-| EJPD | Eidgenössische Fachkommission für das Handelsregister Eidgenössische Migrationskommission[^111] Fachausschuss für die Begutachtung von Gesuchen für Beiträge an Modellversuche Eidgenössische Kommission für Schuldbetreibung und Konkurs Beratende Kommission für die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 |
+| EJPD | Eidgenössische Fachkommission für das Handelsregister Eidgenössische Migrationskommission[^113] Fachausschuss für die Begutachtung von Gesuchen für Beiträge an Modellversuche Eidgenössische Kommission für Schuldbetreibung und Konkurs Beratende Kommission für die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 |
 | WBF | Beratende Kommission für Landwirtschaft Tripartite eidgenössische Kommission für Angelegenheiten der IAO Eidgenössische Arbeitskommission Eidgenössische Berufsbildungskommission Eidgenössische Kommission für Konsumentenfragen Eidgenössische Kommission für Weltraumfragen Eidgenössische Kommission für Wohnungswesen Eidgenössische Akkreditierungskommission Eidgenössische Berufsmaturitätskommission Eidgenössische Einigungsstelle zur Beilegung von kollektiven Arbeitsstreitigkeiten Eidgenössische Stipendienkommission für ausländische Studierende Fachkommission für Zolltariffragen KMU-Forum Kommission für Wirtschaftspolitik Kommission für das Beschaffungswesen Bund-Kantone Landwirtschaftlicher Forschungsrat Schweizerisches nationales FAO-Komitee Tripartite Kommission des Bundes im Rahmen der flankierenden Massnahmen zum freien Personenverkehr Eidgenössische Kommission zur Beratung des Nationalen Kontaktpunktes für die OECD-Leitsätze für multinationale Unternehmen |
 | UVEK | Eidgenössische Arbeitszeitgesetzkommission Fachkommission für die VOC-Lenkungsabgabe Kommission für Forschung im Strassenwesen |
 | VBS | Eidgenössische Kommission für Jugend- und Rekrutenbefragungen Eidgenössische Kommission für Telematik im Bereich Rettung und Sicherheit Rüstungskommission |
@@ -1193,6 +1205,36 @@ Anhang 2
 | UVEK | Unabhängige Beschwerdeinstanz für Radio und Fernsehen | M1 | 200 000 | 140 000 | 120 000 |
 
 Anhang 3
+
+(Art. 24*a*Abs. 2 und 3)
+
+# Zuordnung der verselbstständigten Einheiten <br>zum Departement mit dem engsten Sachbezug und <br>gemeinsame Ausübung der Eignerrechte mit der EFV
+
+| Verselbstständigte Einheit | Departement mit engstem <br>Sachbezug und zuständige Verwaltungseinheit | Gemeinsame Ausübung <br>der Eignerrechte |
+|---|---|---|
+| SNM | EDI (GS) |  |
+| Pro Helvetia | EDI (GS) |  |
+| Swissmedic | EDI (GS) |  |
+| METAS | EJPD (GS) |  |
+| IGE | EJPD (GS) |  |
+| RAB | EJPD (GS) |  |
+| SIR | EJPD (GS) |  |
+| FINMA | EFD (GS / SIF) |  |
+| ETH-Bereich | WBF (GS) | EFD (EFV) |
+| EHB | WBF (GS) |  |
+| SERV | WBF (SECO) | EFD (EFV) |
+| SIFEM AG | WBF (SECO) |  |
+| Identitas AG | EDI (BLV) / WBF (GS) |  |
+| Innosuisse | WBF (GS) |  |
+| BGRB Holding AG | VBS (GS) | EFD (EFV) |
+| RUAG MRO Holding AG | VBS (GS) | EFD (EFV) |
+| RUAG International Holding AG | EFD (EFV) | VBS (GS) |
+| Swisscom AG | UVEK (GS) | EFD (EFV) |
+| Schweizerische Post AG | UVEK (GS) | EFD (EFV) |
+| SBB AG | UVEK (GS) | EFD (EFV) |
+| Skyguide | UVEK (GS) / VBS (GS) | EFD (EFV) |
+| ENSI | UVEK (GS) |  |
+| Trassenvergabestelle | UVEK (GS) |  |
 
 [^1]: SR 172.010
 [^2]: SR 172.220.1
@@ -1262,46 +1304,48 @@ Anhang 3
 [^66]: Eingefügt durch Art. 53 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3989).
 [^67]: Fassung gemäss Ziff. II der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
 [^68]: Eingefügt durch Anhang Ziff. 5 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^69]: [AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471,2003 535, 3543 Anhang Ziff. II 7 4265 5191, 2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3. AS 2006 1275 Art. 64]. Siehe heute das Finanzhaushaltgesetz vom 7. Okt. 2005 (SR 611.0).
-[^70]: [AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043, 1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537, 2004 4471 Art. 15. AS 2006 1295 Art. 76]. Siehe heute die Finanzhaushaltverordnung vom 5. April 2006 (SR 611.01).
-[^71]: [AS 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 Ziff. II 1, 1978 688 Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600 Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. 1, 1992 641 2344, 1994 360 2147, 1995 4840, 1996 1725 Anhang Ziff. I 2868, 1997 753 Ziff. II 760 Art. 1 2022 Anhang Ziff. 4, 1998 646 1418 2847 Anhang Ziff. 8, 1999 468, 2000 273 2093, 2001 114 Ziff. I 1, 2002 3371 Anhang Ziff. 1, 2003 2119. AS 2003 3543 Anhang Ziff. I 3]. Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
-[^72]: Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
+[^69]: [AS 1990 985; 1995 836 Ziff. II; 1996 3042; 1997 2022 Anhang Ziff. 2, 2465 Anhang Ziff. 11; 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5; 1999 3131; 2000 273 Anhang Ziff. 7; 2001 707 Art. 31 Ziff. 2; 2002 2471;2003 535, 3543 Anhang Ziff. II 7, 4265, 5191; 2004 1633 Ziff. I 6, 1985 Anhang Ziff. II 3. AS 2006 1275 Art. 64]. Siehe heute das Finanzhaushaltgesetz vom 7. Okt. 2005 (SR 611.0).
+[^70]: [AS 1990 996; 1993 820 Anhang Ziff. 4; 1995 3204; 1996 2243 Ziff. I 42, 3043; 1999 1167 Anhang Ziff. 5; 2000 198 Art. 32 Ziff. 1; 2001 267 Art. 33 Ziff. 2; 2003 537; 2004 4471 Art. 15. AS 2006 1295 Art. 76]. Siehe heute die Finanzhaushaltverordnung vom 5. April 2006 (SR 611.01).
+[^71]: Ausdruck gemäss Ziff. I der V vom 11. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 179). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^72]: [AS 1962 811; 1966 1375; 1970 1249; 1972 245, 1514; 1974 1051 Ziff. II 1; 1978 688 Art. 88 Ziff. 2; 1979 114 Art. 66, 679, 1318; 1984 768; 1985 452; 1986 1712; 1987 600 Art. 16 Ziff. 3; 1989 257, 260; 1990 1530, 1642; 1991 857 Anhang Ziff. 1; 1992 641, 2344; 1994 360, 2147; 1995 4840; 1996 1725 Anhang Ziff. I, 2868; 1997 753 Ziff. II, 760 Art. 1, 2022 Anhang Ziff. 4; 1998 646, 1418, 2847 Anhang Ziff. 8; 1999 468; 2000 273, 2093; 2001 114 Ziff. I 1; 2002 3371 Anhang Ziff. 1; 2003 2119. AS 2003 3543 Anhang Ziff. I 3]. Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
 [^73]: Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
-[^74]: Fassung gemäss Art. 20 Ziff. 3 der GEVER-Verordnung vom 3. April 2019, in Kraft seit 1. April 2020 (AS 2019 1311).
-[^75]: SR 172.010.441
-[^76]: Eingefügt durch Anhang Ziff. 1 der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
-[^77]: Fassung gemäss Ziff. I 1 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
-[^78]: Eingefügt durch Ziff. III der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6747).
-[^79]: SR 641.20
-[^80]: SR 642.21
-[^81]: SR 641.10
-[^82]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002 (AS 2002 2827).
+[^74]: Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
+[^75]: Fassung gemäss Art. 20 Ziff. 3 der GEVER-Verordnung vom 3. April 2019, in Kraft seit 1. April 2020 (AS 2019 1311).
+[^76]: SR 172.010.441
+[^77]: Eingefügt durch Anhang Ziff. 1 der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
+[^78]: Fassung gemäss Ziff. I 1 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
+[^79]: Eingefügt durch Ziff. III der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6747).
+[^80]: SR 641.20
+[^81]: SR 642.21
+[^82]: SR 641.10
 [^83]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002 (AS 2002 2827).
-[^84]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002 (AS 2002 2827).
-[^85]: SR 616.1
-[^86]: Eingefügt durch Anhang Ziff. 1 der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
-[^87]: Eingefügt durch Ziff. I der V vom 10. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5251).
-[^88]: SR 172.220.111.3
-[^89]: SR 172.021
-[^90]: SR 172.021
-[^91]: SR 235.1
-[^92]: Eingefügt durch Ziff. I der V vom 5. April 2006, in Kraft seit 1. Juni 2006 (AS 2006 1269).
-[^93]: Eingefügt durch Ziff. I der V vom 5. April 2006, in Kraft seit 1. Juni 2006 (AS 2006 1269).
-[^94]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^95]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002 (AS 2002 2827).
-[^96]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2002, mit Wirkung seit 1. Okt. 2002 (AS 2002 2827).
-[^97]: [AS 1991 1632, 1996 1651 Art. 22. AS 2005 4103 Art. 22]. Siehe heute die Vernehmlassungsverordnung vom 17. Aug. 2005 (SR 172.061.1).
-[^98]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004 (AS 2004 433).
-[^99]: SR 311.0
-[^100]: SR 351.20. Heute: BG.
-[^101]: Eingefügt durch Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004 (AS 2004 433).
-[^102]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004 (AS 2004 433).
-[^103]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2002, mit Wirkung seit 1. Okt. 2002 (AS 2002 2827).
-[^104]: Aufgehoben durch Ziff. I der V vom 16. Jan. 2008, mit Wirkung seit 1. Febr. 2008 (AS 2008 191).
-[^105]: [AS 1971 1053]
-[^106]: [AS 1999 1757, 2002 2827 Ziff. III, 2004 4521, 2007 349 4477 Ziff. IV 7. AS 2008 5153 Art. 11]. Diese V trat am 1. Juni 1999 in Kraft.
-[^107]: AS 2008 5949
-[^108]: AS 2009 6137
-[^109]: AS 2010 3175
-[^110]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. August 2021 angepasst.
-[^111]: Die Bezeichnung der Kommission wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2016 angepasst.
+[^84]: Eingefügt durch Ziff. I der V vom 11. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 179).
+[^85]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002 (AS 2002 2827).
+[^86]: Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002 (AS 2002 2827).
+[^87]: SR 616.1
+[^88]: Eingefügt durch Anhang Ziff. 1 der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung), in Kraft seit 1. Jan. 2016 (AS 2015 4019).
+[^89]: Eingefügt durch Ziff. I der V vom 10. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5251).
+[^90]: SR 172.220.111.3
+[^91]: SR 172.021
+[^92]: SR 172.021
+[^93]: SR 235.1
+[^94]: Eingefügt durch Ziff. I der V vom 5. April 2006, in Kraft seit 1. Juni 2006 (AS 2006 1269).
+[^95]: Eingefügt durch Ziff. I der V vom 5. April 2006, in Kraft seit 1. Juni 2006 (AS 2006 1269).
+[^96]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^97]: Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002 (AS 2002 2827).
+[^98]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2002, mit Wirkung seit 1. Okt. 2002 (AS 2002 2827).
+[^99]: [AS 1991 1632, 1996 1651 Art. 22. AS 2005 4103 Art. 22]. Siehe heute die Vernehmlassungsverordnung vom 17. Aug. 2005 (SR 172.061.1).
+[^100]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004 (AS 2004 433).
+[^101]: SR 311.0
+[^102]: SR 351.20. Heute: BG.
+[^103]: Eingefügt durch Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004 (AS 2004 433).
+[^104]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004 (AS 2004 433).
+[^105]: Aufgehoben durch Ziff. I der V vom 21. Aug. 2002, mit Wirkung seit 1. Okt. 2002 (AS 2002 2827).
+[^106]: Aufgehoben durch Ziff. I der V vom 16. Jan. 2008, mit Wirkung seit 1. Febr. 2008 (AS 2008 191).
+[^107]: [AS 1971 1053]
+[^108]: [AS 1999 1757, 2002 2827 Ziff. III, 2004 4521, 2007 349 4477 Ziff. IV 7. AS 2008 5153 Art. 11]. Diese V trat am 1. Juni 1999 in Kraft.
+[^109]: AS 2008 5949
+[^110]: AS 2009 6137
+[^111]: AS 2010 3175
+[^112]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. August 2021 angepasst.
+[^113]: Die Bezeichnung der Kommission wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2016 angepasst.

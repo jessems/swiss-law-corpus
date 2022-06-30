@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20220101-it-xml-3.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20220701/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20220701-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Governo e dell’Amministrazione
 
 (OLOGA)
 
-del 25 novembre 1998 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 25 novembre 1998 (Stato 1° luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -561,11 +561,11 @@ Le pianificazioni del Consiglio federale constano di:
 
 <sup>3</sup> Le pianificazioni materiali e le pianificazioni finanziarie vengono armonizzate nella misura del possibile dal punto di vista temporale e materiale. Le singole sfere di competenza sono raggruppate in ambiti politici.
 
-<sup>4</sup> La Cancelleria federale prepara i piani materiali secondo il capoverso 2 lettera a. L’Amministrazione federale delle finanze prepara il preventivo e il piano finanziario. A tal fine, collaborano con i dipartimenti.
+<sup>4</sup> La Cancelleria federale prepara i piani materiali secondo il capoverso 2 lettera a. L’Amministrazione federale delle finanze (AFF)[^69] prepara il preventivo e il piano finanziario. A tal fine, collaborano con i dipartimenti.
 
 <sup>5</sup> Per le unità amministrative subordinate sono vincolanti le pianificazioni del Consiglio federale, rispettivamente dei Dipartimenti.
 
-###### Art. 18 Linee direttive della politica di Governo (art. 45<sup>bis</sup> LRC<sup>[^69]</sup>)
+###### Art. 18 Linee direttive della politica di Governo (art. 45<sup>bis</sup> LRC<sup>[^70]</sup>)
 
 <sup>1</sup> Le linee direttive della politica di Governo danno un orientamento politico globale per l’attività governativa nella legislatura.
 
@@ -577,13 +577,13 @@ Le pianificazioni del Consiglio federale constano di:
 
 <sup>1</sup> Gli obiettivi annui del Consiglio federale definiscono le linee fondamentali dell’attività governativa per l’anno successivo, determinano gli obiettivi e i provvedimenti e designano gli affari da licenziare a destinazione delle Camere federali.
 
-<sup>2</sup> Gli obiettivi annui costituiscono la base per la pianificazione degli affari del Consiglio federale secondo l’articolo 2, per la supervisione secondo l’articolo 21, per la vigilanza secondo la sezione 5, nonché per la presentazione del rapporto annuo di gestione secondo l’articolo 45 della legge del 23 marzo 1962[^70] sui rapporti fra i Consigli (LRC).
+<sup>2</sup> Gli obiettivi annui costituiscono la base per la pianificazione degli affari del Consiglio federale secondo l’articolo 2, per la supervisione secondo l’articolo 21, per la vigilanza secondo la sezione 5, nonché per la presentazione del rapporto annuo di gestione secondo l’articolo 45 della legge del 23 marzo 1962[^71] sui rapporti fra i Consigli (LRC).
 
 ###### Art. 20 Obiettivi annui dei dipartimenti e della Cancelleria federale (art. 51 LOGA)
 
 <sup>1</sup> I dipartimenti e la Cancelleria federale armonizzano i loro obiettivi annui con le pianificazioni del Consiglio federale e glieli sottopongono per conoscenza.
 
-<sup>2</sup> Riferiscono sulla loro attività nel quadro della presentazione del rapporto annuo di gestione del Consiglio federale in virtù dell’articolo 45 LRC[^71].
+<sup>2</sup> Riferiscono sulla loro attività nel quadro della presentazione del rapporto annuo di gestione del Consiglio federale in virtù dell’articolo 45 LRC[^72].
 
 ###### Art. 21 Supervisione
 
@@ -593,13 +593,13 @@ Le pianificazioni del Consiglio federale constano di:
 
 <sup>3</sup> I dipartimenti sono competenti per la supervisione nel loro ambito. Armonizzano il loro operato con quello del Consiglio federale.
 
-###### Art. 22[^72] Documentazione dell’attività amministrativa
+###### Art. 22[^73] Documentazione dell’attività amministrativa
 
 <sup>1</sup> Le unità amministrative documentano le loro attività con una gestione degli affari sistematica.
 
-<sup>2</sup> A tale scopo esse impiegano sistemi di gestione elettronica degli affari secondo l’ordinanza GEVER del 3 aprile 2019[^73], sempre che la legislazione non preveda un altro modo di gestire gli affari.
+<sup>2</sup> A tale scopo esse impiegano sistemi di gestione elettronica degli affari secondo l’ordinanza GEVER del 3 aprile 2019[^74], sempre che la legislazione non preveda un altro modo di gestire gli affari.
 
-## Sezione 3a:[^74] Convenzioni sulle prestazioni
+## Sezione 3a:[^75] Convenzioni sulle prestazioni
 
 ###### Art. 22a Gestione mediante convenzioni sulle prestazioni (art. 38a LOGA)
 
@@ -619,7 +619,7 @@ I dipartimenti o i servizi da essi designati concludono con le loro unità ammin
 - f. la Commissione della concorrenza;
 - g. il Servizio d’inchiesta svizzero sugli infortuni;
 - h. la Commissione federale delle poste;
-- i.[^75] la Commissione del trasporto ferroviario;
+- i.[^76] la Commissione del trasporto ferroviario;
 - j. la Commissione federale dell’energia elettrica;
 - k. la Commissione federale delle comunicazioni;
 - l. l’Autorità indipendente di ricorso in materia radiotelevisiva.
@@ -628,9 +628,9 @@ I dipartimenti o i servizi da essi designati concludono con le loro unità ammin
 
 <sup>1</sup> I dipartimenti o i servizi da essi designati stabiliscono quando e in quale forma le unità amministrative presentano un rapporto sul conseguimento degli obiettivi e su eventuali misure correttive.
 
-<sup>2</sup> L’Amministrazione federale delle finanze emana istruzioni sulla verifica della struttura e degli obiettivi dei gruppi di prestazioni di cui all’articolo 38*a* capoverso 5 LOGA.
+<sup>2</sup> L’AFF emana istruzioni sulla verifica della struttura e degli obiettivi dei gruppi di prestazioni di cui all’articolo 38*a* capoverso 5 LOGA.
 
-## Sezione 3b:[^76] Deroghe all’obbligo della doppia firma (art. 49 cpv. 5 LOGA)
+## Sezione 3b:[^77] Deroghe all’obbligo della doppia firma (art. 49 cpv. 5 LOGA)
 
 ###### Art. 22c
 
@@ -640,10 +640,10 @@ Derogano dall’obbligo della doppia firma:
 - b. i trattati internazionali;
 - c.
   i contratti, le decisioni e altri impegni formali dell’Amministrazione federale delle contribuzioni che:
-  - 1. si fondano sulla legge del 12 giugno 2009[^77] sull’IVA, sulla legge federale del 13 ottobre 1965[^78] sull’imposta preventiva o sulla legge federale del 27 giugno 1973[^79] sulle tasse di bollo, e
+  - 1. si fondano sulla legge del 12 giugno 2009[^78] sull’IVA, sulla legge federale del 13 ottobre 1965[^79] sull’imposta preventiva o sulla legge federale del 27 giugno 1973[^80] sulle tasse di bollo, e
   - 2. in ragione del loro elevato numero non sono firmati singolarmente da un rappresentante dell’autorità (procedura collettiva).
 
-## Sezione 4: Informazione e comunicazione (art. 10, 10a, 11, 34, 40 e 54 LOGA)<sup>[^80]</sup>
+## Sezione 4: Informazione e comunicazione (art. 10, 10a, 11, 34, 40 e 54 LOGA)<sup>[^81]</sup>
 
 ###### Art. 23
 
@@ -665,6 +665,18 @@ Derogano dall’obbligo della doppia firma:
 
 <sup>3</sup> La vigilanza sull’Amministrazione federale decentralizzata, nonché sull’organizzazione e sulle persone conformemente all’articolo 2 capoverso 4 LOGA è disciplinata, quanto all’oggetto, all’estensione e ai principi, dalla legislazione speciale e rispetta il corrispondente grado di autonomia.
 
+###### Art. 24a[^82] Unità rese autonome: vigilanza e orientamento strategico (art. 8 cpv. 4 e 5 LOGA)
+
+<sup>1</sup> Il Consiglio federale assume in maniera globale il ruolo di proprietario ed espleta la vigilanza e l’orientamento strategico correlati nei confronti delle unità rese autonome secondo l’articolo 8 capoverso 5 LOGA.
+
+<sup>2</sup> Su mandato del Consiglio federale, il dipartimento con il più stretto legame con l’unità resa autonoma espleta la vigilanza, esercita i diritti del proprietario e funge da interlocutore nei confronti degli organi di direzione della stessa. Nel caso in cui un’unità resa autonoma rivesta grande importanza per le finanze federali, il dipartimento esercita i diritti del proprietario congiuntamente all’AFF. L’attribuzione delle unità rese autonome ai dipartimenti e l’esercizio congiunto con l’AFF dei diritti del proprietario sono elencati nell’allegato 3.
+
+<sup>3</sup> Se altri dipartimenti e altre unità amministrative hanno un legame con le unità rese autonome, questi devono essere coinvolti nell’adempimento dei compiti secondo il capoverso 2.
+
+<sup>4</sup> L’adempimento dei compiti secondo il capoverso 2 compete alla segreteria generale del dipartimento. Il dipartimento può delegare per scritto questa competenza a una segreteria di Stato o a un ufficio federale se non vi sono conflitti d’interesse, in particolare in materia di regolamentazione, vigilanza specialistica, ordinazione di prestazioni e concessione di sussidi.
+
+<sup>5</sup> L’AFF elabora le basi per la vigilanza e l’orientamento strategico delle unità rese autonome della Confederazione («Public Corporate Governance») e coordina la redazione dei rapporti. A tal fine collabora con i dipartimenti e le unità amministrative interessati.
+
 ###### Art. 25 Controllo (art. 8 cpv. 3 e 4 LOGA)
 
 <sup>1</sup>
@@ -676,25 +688,25 @@ Il controllo, come strumento della vigilanza, serve:
 
 <sup>2</sup> I controlli sono affidati di massima a speciali servizi indipendenti dalle unità amministrative controllate.
 
-###### Art. 26[^81] Controllo da parte del Consiglio federale (art. 8 cpv. 3 e 4, 25 cpv. 2 lett. c e d, 32 lett. e LOGA)
+###### Art. 26[^83] Controllo da parte del Consiglio federale (art. 8 cpv. 3 e 4, 25 cpv. 2 lett. c e d, 32 lett. e LOGA)
 
 Nell’esercizio dei compiti legali di controllo, il Consiglio federale e il presidente della Confederazione sono assistiti dalla Cancelleria federale. Per chiarire questioni interdipartimentali è possibile ricorrere a gruppi di lavoro giusta l’articolo 56 LOGA o a una consulenza esterna ai sensi dell’articolo 57 LOGA.
 
-###### Art. 27[^82] Controllo dei compiti della Confederazione (art. 5 LOGA)
+###### Art. 27[^84] Controllo dei compiti della Confederazione (art. 5 LOGA)
 
 <sup>1</sup> Le unità amministrative controllano periodicamente e sistematicamente i loro compiti, le loro prestazioni, le loro procedure e la loro organizzazione in funzione delle necessità e della conformità ai principi degli articoli 11 e 12; provvedono affinché vengano prese le corrispondenti misure di adeguamento e di rinuncia.
 
 <sup>2</sup> La Conferenza dei Segretari generali assume un ruolo di coordinamento.
 
-<sup>3</sup> L’Amministrazione federale delle finanze coordina, in collaborazione con la Conferenza dei segretari generali, il controllo di cui al capoverso 1 con il riesame di cui all’articolo 5 della legge del 5 ottobre 1990[^83] sui sussidi.[^84]
+<sup>3</sup> L’AFF coordina, in collaborazione con la Conferenza dei segretari generali, il controllo di cui al capoverso 1 con il riesame di cui all’articolo 5 della legge del 5 ottobre 1990[^85] sui sussidi.[^86]
 
-## Sezione 6:[^85] Inchiesta amministrativa
+## Sezione 6:[^87] Inchiesta amministrativa
 
 ###### Art. 27a Scopo
 
 <sup>1</sup> L’inchiesta amministrativa è una procedura speciale del controllo ai sensi degli articoli 25 e 26 volta ad accertare se sussiste un fatto che esige un intervento d’ufficio per salvaguardare l’interesse pubblico.
 
-<sup>2</sup> L’inchiesta amministrativa non è diretta contro una persona determinata. Sono fatti salvi l’inchiesta disciplinare ai sensi dell’articolo 98 dell’ordinanza del 3 luglio 2001[^86] sul personale federale nonché i procedimenti penali.
+<sup>2</sup> L’inchiesta amministrativa non è diretta contro una persona determinata. Sono fatti salvi l’inchiesta disciplinare ai sensi dell’articolo 98 dell’ordinanza del 3 luglio 2001[^88] sul personale federale nonché i procedimenti penali.
 
 ###### Art. 27b Procedimenti parallelamente in corso
 
@@ -722,7 +734,7 @@ L’inchiesta amministrativa è affidata a persone:
 
 <sup>3</sup> L’organo d’inchiesta può, nei limiti del suo mandato, emanare le necessarie istruzioni ma non decisioni formali.
 
-<sup>4</sup> Le disposizioni concernenti la ricusazione di cui all’articolo 10 della legge federale del 20 dicembre 1968[^87] sulla procedura amministrativa (PA) sono applicabili per analogia.
+<sup>4</sup> Le disposizioni concernenti la ricusazione di cui all’articolo 10 della legge federale del 20 dicembre 1968[^89] sulla procedura amministrativa (PA) sono applicabili per analogia.
 
 ###### Art. 27e Mandato d’inchiesta
 
@@ -750,7 +762,7 @@ L’autorità che ordina l’inchiesta rilascia un mandato d’inchiesta scritto
 
 ###### Art. 27g Esecuzione
 
-<sup>1</sup> Per accertare i fatti, l’organo d’inchiesta si attiene ai mezzi di prova di cui all’articolo 12 PA[^88]. Nell’ambito dell’inchiesta amministrativa non si procede però all’audizione di testimoni.
+<sup>1</sup> Per accertare i fatti, l’organo d’inchiesta si attiene ai mezzi di prova di cui all’articolo 12 PA[^90]. Nell’ambito dell’inchiesta amministrativa non si procede però all’audizione di testimoni.
 
 <sup>2</sup> Le autorità e gli impiegati della Confederazione coinvolti nell’inchiesta amministrativa sono tenuti a collaborare all’accertamento dei fatti.
 
@@ -770,7 +782,7 @@ L’autorità che ordina l’inchiesta rilascia un mandato d’inchiesta scritto
 
 ###### Art. 27i Protezione dei dati personali
 
-Ogni servizio amministrativo invitato dall’organo d’inchiesta a rendere noti dati personali è tenuto, nella propria sfera di competenza, a garantire l’osservanza delle disposizioni della legge federale del 19 giugno 1992[^89] sulla protezione dei dati.
+Ogni servizio amministrativo invitato dall’organo d’inchiesta a rendere noti dati personali è tenuto, nella propria sfera di competenza, a garantire l’osservanza delle disposizioni della legge federale del 19 giugno 1992[^91] sulla protezione dei dati.
 
 ###### Art. 27j Risultati
 
@@ -784,7 +796,7 @@ Ogni servizio amministrativo invitato dall’organo d’inchiesta a rendere noti
 
 <sup>5</sup> I risultati di un’inchiesta amministrativa possono essere motivo per l’apertura di altri procedimenti, segnatamente di diritto del personale.
 
-# Capitolo 3a:[^90] Approvazione di atti legislativi dei Cantoni
+# Capitolo 3a:[^92] Approvazione di atti legislativi dei Cantoni
 
 ###### Art. 27k Presentazione (art. 61b cpv. 1 LOGA)
 
@@ -812,7 +824,7 @@ Se il caso non è controverso, il dipartimento dà la sua approvazione entro due
 
 <sup>3</sup> In caso contrario il dipartimento sottopone l’oggetto al Consiglio federale entro due mesi, proponendogli di approvare l’atto con riserva o di rifiutare l’approvazione.
 
-# Capitolo 3b:[^91] Trattati intercantonali o dei Cantoni con l’estero
+# Capitolo 3b:[^93] Trattati intercantonali o dei Cantoni con l’estero
 
 ###### Art. 27o Informazione nei confronti della Confederazione (art. 61c cpv. 1 LOGA)
 
@@ -867,7 +879,7 @@ Il Consiglio federale emana un’ordinanza sull’organizzazione di ogni diparti
 
 - a. gli obiettivi, i principi e le competenze dei dipartimenti, rispettivamente della Cancelleria federale;
 - b. gli obiettivi, i compiti e le competenze dei gruppi e degli uffici;
-- c.[^92] l’attribuzione interna ai dipartimenti delle unità amministrative decentralizzate, nonché, nella misura in cui non siano disciplinati in altro modo, i loro obiettivi, compiti e competenze.
+- c.[^94] l’attribuzione interna ai dipartimenti delle unità amministrative decentralizzate, nonché, nella misura in cui non siano disciplinati in altro modo, i loro obiettivi, compiti e competenze.
 
 ###### Art. 29 Regolamenti interni dei dipartimenti e della Cancelleria federale (art. 37 e 43 cpv. 4 LOGA)
 
@@ -878,7 +890,7 @@ I dipartimenti e la Cancelleria federale emanano propri regolamenti interni. Vi 
 - a. i principi di direzione del dipartimento, rispettivamente della Cancelleria federale;
 - b. i principi d’organizzazione del dipartimento, rispettivamente della Cancelleria federale, nella misura in cui non siano disciplinati da altre prescrizioni;
 - c. la procura a firmare;
-- d.[^93] il ricorso a consulenti esterni da parte di gruppi e uffici.
+- d.[^95] il ricorso a consulenti esterni da parte di gruppi e uffici.
 
 <sup>2</sup> Per i compiti interdipartimentali, i dipartimenti competenti, rispettivamente la Cancelleria federale possono emanare un regolamento interno comune.
 
@@ -893,11 +905,11 @@ I dipartimenti e la Cancelleria federale emanano propri regolamenti interni. Vi 
 Le istruzioni e i documenti ausiliari disciplinano segnatamente:
 
 - a. la preparazione degli affari del Consiglio federale;
-- b.[^94] ...
+- b.[^96] ...
 - c. la struttura di messaggi e rapporti del Consiglio federale alle Camere federali;
 - d. l’elaborazione e l’impostazione di atti legislativi della Confederazione;
 - e. i principi dell’attribuzione delle competenze al livello adeguato;
-- f. la procedura legislativa preliminare, nella misura in cui non sia disciplinata nell’ordinanza del 17 giugno 1991[^95] sulla procedura di consultazione;
+- f. la procedura legislativa preliminare, nella misura in cui non sia disciplinata nell’ordinanza del 17 giugno 1991[^97] sulla procedura di consultazione;
 - g. l’impiego delle risorse, segnatamente nei settori del personale, delle finanze, dell’informatica e della logistica;
 - h. la composizione e la nomina, i mandati, la procedura degli organi di stato maggiore, di pianificazione e di coordinamento, nonché i loro rapporti con il resto dell’Amministrazione;
 - i. la cura dei rapporti internazionali dell’Amministrazione federale;
@@ -906,31 +918,31 @@ Le istruzioni e i documenti ausiliari disciplinano segnatamente:
 - l. le abilitazioni del presidente della Confederazione in applicazione dell’articolo 26 capoverso 4 LOGA;
 - m. il coordinamento dell’informazione e della comunicazione.
 
-## Sezione 2: Autorizzazione a compiere atti per conto di uno Stato estero e di tribunali internazionali[^96]
+## Sezione 2: Autorizzazione a compiere atti per conto di uno Stato estero e di tribunali internazionali[^98]
 
 ###### Art. 31
 
-<sup>1</sup> Nel loro ambito, i dipartimenti e la Cancelleria federale decidono in merito alle autorizzazioni secondo l’articolo 271 numero 1 del Codice penale[^97] a compiere atti per conto di uno Stato estero.
+<sup>1</sup> Nel loro ambito, i dipartimenti e la Cancelleria federale decidono in merito alle autorizzazioni secondo l’articolo 271 numero 1 del Codice penale[^99] a compiere atti per conto di uno Stato estero.
 
-<sup>1bis</sup> L’Ufficio federale di giustizia è competente per accordare le autorizzazioni ai sensi dell’articolo 22 del Decreto federale del 21 dicembre 1995[^98] concernente la cooperazione con i tribunali internazionali incaricati del perseguimento penale delle violazioni gravi del diritto internazionale umanitario.[^99]
+<sup>1bis</sup> L’Ufficio federale di giustizia è competente per accordare le autorizzazioni ai sensi dell’articolo 22 del Decreto federale del 21 dicembre 1995[^100] concernente la cooperazione con i tribunali internazionali incaricati del perseguimento penale delle violazioni gravi del diritto internazionale umanitario.[^101]
 
 <sup>2</sup> Casi di importanza fondamentale, politica o di altro genere vanno sottoposti al Consiglio federale.
 
-<sup>3</sup> Le decisioni sono comunicate al Ministero pubblico della Confederazione e ai dipartimenti cointeressati.[^100]
+<sup>3</sup> Le decisioni sono comunicate al Ministero pubblico della Confederazione e ai dipartimenti cointeressati.[^102]
 
 ## Sezione 3: ...
 
-###### Art. 32[^101]
+###### Art. 32[^103]
 
 ## Sezione 4: ...
 
-###### Art. 33[^102]
+###### Art. 33[^104]
 
 ## Sezione 5: Diritto previgente: abrogazione
 
 ###### Art. 34
 
-Il decreto del Consiglio federale del 7 luglio 1971[^103] che dà facoltà ai Dipartimenti e alla Cancelleria federale di accordare l’autorizzazione prevista dall’articolo 271 numero 1 del Codice penale svizzero è abrogato.
+Il decreto del Consiglio federale del 7 luglio 1971[^105] che dà facoltà ai Dipartimenti e alla Cancelleria federale di accordare l’autorizzazione prevista dall’articolo 271 numero 1 del Codice penale svizzero è abrogato.
 
 ## Sezione 6: Entrata in vigore
 
@@ -938,19 +950,19 @@ Il decreto del Consiglio federale del 7 luglio 1971[^103] che dà facoltà ai Di
 
 <sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 1999.
 
-<sup>2</sup> Gli articoli 26 e 27 entrano in vigore simultaneamente all’ordinanza del 5 maggio 1999[^104] sull’organizzazione della Cancelleria federale.
+<sup>2</sup> Gli articoli 26 e 27 entrano in vigore simultaneamente all’ordinanza del 5 maggio 1999[^106] sull’organizzazione della Cancelleria federale.
 
-# Disposizione transitoria relativa alla modifica del 26 novembre 2008[^105]
+# Disposizione transitoria relativa alla modifica del 26 novembre 2008[^107]
 
 <sup>1</sup> Fino al rinnovo integrale nel 2011, i dipartimenti continuano a provvedere alle nomine sostitutive dei membri delle commissioni extraparlamentari che hanno istituito prima del 1° gennaio 2009.
 
 <sup>2</sup> Fino al rinnovo integrale nel 2011, l’articolo 8*f*sull’indicazione delle relazioni d’interesse si applica solo ai membri delle commissioni extraparlamentari neocostituite.
 
-# Disposizione transitoria della modifica del 27 novembre 2009[^106]
+# Disposizione transitoria della modifica del 27 novembre 2009[^108]
 
 Le indennità dei membri delle commissioni extraparlamentari sono adeguate quanto prima alle disposizioni della modifica del 27 novembre 2009 della presente ordinanza, ma al più tardi per l’inizio del prossimo mandato.
 
-# Disposizioni transitorie della modifica del 30 giugno 2010[^107]
+# Disposizioni transitorie della modifica del 30 giugno 2010[^109]
 
 Se l’attribuzione di un’unità amministrativa all’Amministrazione federale decentralizzata conformemente all’allegato 1 ha ripercussioni sullo statuto della cassa pensioni di tale unità, queste hanno effetto soltanto con la modifica delle pertinenti disposizioni organizzative nella legge speciale.
 
@@ -1091,7 +1103,7 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  |  |  | 2.2.1 | Schweiz Tourismus (ST) Suisse Tourisme (ST) Svizzera Turismo (ST) Svizra Turissem (ST) |
 |  |  |  |  | 2.2.2 | Schweizerische Gesellschaft für Hotelkredit (SGH) Société suisse de crédit hôtelier (SCH) Società svizzera di credito alberghiero (SCA) Societad svizra da credit d’hotel (SCH) |
 |  |  |  |  | 2.2.3 | Schweizerische Exportrisikoversicherung (SERV) Assurance suisse contre les risques à l’exportation (ASRE) Assicurazione svizzera contro i rischi delle esportazioni (ASRE) Assicuranza svizra cunter las ristgas da l’export (ASRE) |
-|  |  |  |  | 2.2.4<br>[^108] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
+|  |  |  |  | 2.2.4<br>[^110] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
 |  |  |  |  | 2.2.5 | Eidgenössische Technische Hochschule Zürich (ETHZ) Ecole polytechnique fédérale de Zürich (EPFZ) Politecnico federale di Zurigo (PFZ) Scola politecnica federala Turitg (SPFT) |
 |  |  |  |  | 2.2.6 | Eidgenössische Technische Hochschule Lausanne (ETHL) Ecole polytechnique fédérale de Lausanne (EPFL) Politecnico federale di Losanna (PFL) Scola politecnica federala Losanna (SPFL) |
 |  |  |  |  | 2.2.7 | Paul-Scherrer-Institut (PSI) Institut Paul Scherrer (PSI) Istituto Paul Scherrer (PSI) Institut Paul Scherrer (PSI) |
@@ -1183,6 +1195,36 @@ Allegato 2
 
 Allegato 3
 
+(art. 24*a*cpv. 2 e 3)
+
+# Attribuzione delle unità rese autonome al dipartimento con il più stretto legame ed esercizio congiunto con l’AFF dei diritti del proprietario
+
+| Unità resa autonoma | Dipartimento con il più stretto legame con l’unità resa autonoma e unità amministrativa competente | Esercizio congiunto dei diritti del proprietario |
+|---|---|---|
+| MNS | DFI (SG) |  |
+| Pro Helvetia | DFI (SG) |  |
+| Swissmedic | DFI (SG) |  |
+| METAS | DFGP (SG) |  |
+| IPI | DFGP (SG) |  |
+| ASR | DFGP (SG) |  |
+| ISDC | DFGP (SG) |  |
+| FINMA | DFF (SG / SFI) |  |
+| Settore dei PF | DEFR (SG) | DFF (AFF) |
+| SUFFP | DEFR (SG) |  |
+| ASRE | DEFR (SECO) | DFF (AFF) |
+| SIFEM SA | DEFR (SECO) |  |
+| Identitas SA | DFI (USAV) / DEFR (SG) |  |
+| Innosuisse | DEFR (SG) |  |
+| BGRB Holding SA | DDPS (SG) | DFF (AFF) |
+| RUAG MRO Holding SA | DDPS (SG) | DFF (AFF) |
+| RUAG International Holding SA | DFF (AFF) | DDPS (SG) |
+| Swisscom SA | DATEC (SG) | DFF (AFF) |
+| La Posta Svizzera SA | DATEC (SG) | DFF (AFF) |
+| FFS SA | DATEC (SG) | DFF (AFF) |
+| Skyguide | DATEC (SG) / DDPS (SG) | DFF (AFF) |
+| IFSN | DATEC (SG) |  |
+| Servizio di assegnazione delle tracce | DATEC (SG) |  |
+
 [^1]: RS 172.010
 [^2]: RS 172.220.1
 [^3]: Nuovo testo giusta il n. I 1 dell’O del 25 nov. 2015 sul periodo di attesa, in vigore dal 1° gen. 2016 (RU 2015 5019).
@@ -1249,45 +1291,47 @@ Allegato 3
 [^64]: Introdotto dall’art. 53 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali, in vigore dal 1° gen. 2016 (RU 2015 3989).
 [^65]: Introdotto dal n. II dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 929).
 [^66]: Introdotto dall’all. n. 5 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871)
-[^67]: [RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471, 2003 4265 5191 535, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64]. Vedi ora la LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
-[^68]: [RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5, 2000 198 art. 32 n. 1, 2001 267 art. 33 n. 2, 2003 537, 2004 4471 art. 15. RU 2006 1295 art. 76]. Vedi ora l’O del 5 apr. 2006 sulle finanze della Confederazione (RS 611.01).
-[^69]: [RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1, 1978 570 688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600 art. 16 n. 3, 1989 257, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344, 1994 360 2147, 1995 4840, 1996 1725 all. n. 1 2868, 1997 753 760 art. 1 2022 all. n. 4, 1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1,2002 3371 all. n. 1, 2003 2119. RU 2003 3543 all. n. I 3]. Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
-[^70]: Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
+[^67]: [RU 1990 985; 1995 836 n. II; 1996 3042; 1997 2022 all. n. 2, 2465 all. n. 11; 1998 1202 art. 7 n. 3, 2847 all. n. 5; 1999 3131; 2000 273 all. n. 7; 2001 707 art. 31 n. 2; 2002 2471; 2003 4265 5191, 535; 2004 1633 n. I 6, 1985 all. n. II 3, 2143. RU 2006 1275 art. 64]. Vedi ora la LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
+[^68]: [RU 1990 996; 1993 820 all. n. 4; 1995 3204; 1996 2243 I 42, 3043; 1999 1167 all. n. 5; 2000 198 art. 32 n. 1; 2001 267 art. 33 n. 2; 2003 537; 2004 4471 art. 15. RU 2006 1295 art. 76]. Vedi ora l’O del 5 apr. 2006 sulle finanze della Confederazione (RS 611.01).
+[^69]: Nuova espr. giusta il n. I dell’O dell’11 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 179). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^70]: [RU 1962 831; 1966 1363, 1753; 1970 1249; 1972 245, 1686; 1974 1051 II n. 1; 1978 570, 688 art. 88 n. 2; 1979 114 art. 66, 679, 1318; 1984 768; 1985 452; 1986 1712; 1987 600 art. 16 n. 3; 1989 257; 1990 1530, 1642; 1991 857 all. n. 1; 1992 641, 2344; 1994 360, 2147; 1995 4840; 1996 1725 all. n. 1, 2868; 1997 753, 760 art. 1 2022 all. n. 4; 1998 646, 1418, 2847 all. n. 8; 1999 468; 2000 273, 2093; 2001 114 n. I 1;2002 3371 all. n. 1; 2003 2119. RU 2003 3543 all. n. I 3]. Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
 [^71]: Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
-[^72]: Nuovo testo giusta l’art. 20 n. 3 dell’O GEVER del 3 apr. 2019, in vigore dal 1° gen. 2020 (RU 2019 1311).
-[^73]: RS 170.010.441
-[^74]: Introdotta dall’all. n. 1 dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^75]: Nuovo testo giusta il n. I 1 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
-[^76]: Introdotta dal n. III dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
-[^77]: RS 641.20
-[^78]: RS 642.21
-[^79]: RS 641.10
-[^80]: Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 2827).
+[^72]: Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
+[^73]: Nuovo testo giusta l’art. 20 n. 3 dell’O GEVER del 3 apr. 2019, in vigore dal 1° gen. 2020 (RU 2019 1311).
+[^74]: RS 170.010.441
+[^75]: Introdotta dall’all. n. 1 dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^76]: Nuovo testo giusta il n. I 1 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+[^77]: Introdotta dal n. III dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
+[^78]: RS 641.20
+[^79]: RS 642.21
+[^80]: RS 641.10
 [^81]: Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 2827).
-[^82]: Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 2827).
-[^83]: RS 616.1
-[^84]: Introdotto dall’all. n. 1 dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^85]: Introdotta dal n. I dell’O del 10 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5251).
-[^86]: RS 172.220.111.3
-[^87]: RS 172.021
-[^88]: RS 172.021
-[^89]: RS 235.1
-[^90]: Introdotto dal n. I dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
-[^91]: Introdotto dal n. I dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
-[^92]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^93]: Introdotta dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 2827).
-[^94]: Abrogata dal n. I dell’O del 21 ago. 2002, con effetto dal 1° ott. 2002 (RU 2002 2827).
-[^95]: [RU 1991 1632, 1996 1651 art. 22. RU 2005 4103 art. 22]. Vedi ora l’O del 17 ago. 2005 sulla consultazione (RS 172.061.1).
-[^96]: Nuovo testo giusta l’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
-[^97]: RS 311.0
-[^98]: RS 351.20. Ora: LF.
-[^99]: Introdotto dall’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
-[^100]: Nuovo testo giusta l’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
-[^101]: Abrogato dal n. I dell’O del 21 ago. 2002, con effetto dal 1° ott. 2002 (RU 2002 2827).
-[^102]: Abrogato dal n. I dell’O del 16 gen. 2008, con effetto dal 1° feb. 2008 (RU 2008 191).
-[^103]: [RU 1971 1053]
-[^104]: [RU 1999 1757, 2002 2827 n. III, 2004 4521, 2007 349 4477 n. IV 7. RU 2008 5153 art. 11]. In vigore dal 1° giu. 1999.
-[^105]: RU 2008 5949
-[^106]: RU 2009 6137
-[^107]: RU 2010 3175
-[^108]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° ago. 2021.
+[^82]: Introdotto dal n. I dell’O dell’11 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 179).
+[^83]: Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 2827).
+[^84]: Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 2827).
+[^85]: RS 616.1
+[^86]: Introdotto dall’all. n. 1 dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^87]: Introdotta dal n. I dell’O del 10 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5251).
+[^88]: RS 172.220.111.3
+[^89]: RS 172.021
+[^90]: RS 172.021
+[^91]: RS 235.1
+[^92]: Introdotto dal n. I dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
+[^93]: Introdotto dal n. I dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
+[^94]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^95]: Introdotta dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 2827).
+[^96]: Abrogata dal n. I dell’O del 21 ago. 2002, con effetto dal 1° ott. 2002 (RU 2002 2827).
+[^97]: [RU 1991 1632, 1996 1651 art. 22. RU 2005 4103 art. 22]. Vedi ora l’O del 17 ago. 2005 sulla consultazione (RS 172.061.1).
+[^98]: Nuovo testo giusta l’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
+[^99]: RS 311.0
+[^100]: RS 351.20. Ora: LF.
+[^101]: Introdotto dall’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
+[^102]: Nuovo testo giusta l’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
+[^103]: Abrogato dal n. I dell’O del 21 ago. 2002, con effetto dal 1° ott. 2002 (RU 2002 2827).
+[^104]: Abrogato dal n. I dell’O del 16 gen. 2008, con effetto dal 1° feb. 2008 (RU 2008 191).
+[^105]: [RU 1971 1053]
+[^106]: [RU 1999 1757; 2002 2827 n. III; 2004 4521; 2007 349, 4477 n. IV 7. RU 2008 5153 art. 11]. In vigore dal 1° giu. 1999.
+[^107]: RU 2008 5949
+[^108]: RU 2009 6137
+[^109]: RU 2010 3175
+[^110]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° ago. 2021.
