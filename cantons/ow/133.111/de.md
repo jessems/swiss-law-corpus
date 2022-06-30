@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2021-10-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1529/show_as_json"
+version: "2022-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1593/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Aufgaben und Gliederung der Departemente
 
-vom 04.06.2002 (Stand 01.10.2021)
+vom 04.06.2002 (Stand 01.07.2022)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -25,11 +25,11 @@ beschliesst:
 
 ###### Art. 1 Staatskanzlei
 
-<sup>1</sup> Der Staatskanzlei sind folgende Aufgabenbereiche zugeteilt:
+<sup>1</sup> Der Staatskanzlei (STK) sind folgende Aufgabenbereiche zugeteilt: \*
 
 - a. Kanzlei:
   -  Sekretariat von Regierungsrat und Kantonsrat,
-  -  Information der Öffentlichkeit, Internet,
+  -  Information und Kommunikation,
   -  Protokoll und offizielle Anlässe,
   -  Amtsblatt,
   -  Ausweisschriften und Beglaubigungen,
@@ -45,20 +45,21 @@ beschliesst:
   -  Sammeln von Quellen zur Kantonsgeschichte und von Amtsdruckschriften,
   -  Beratung von Gemeinden und Korporationen in der Schriftgutverwaltung und Übernahme von Deposita von öffentlich-rechtlichen Körperschaften und Privaten,
   -  Führung des Wappenregisters;
-- d. Finanzkontrolle:
+- d.–e. \* …
+
+<sup>2</sup> Der Staatskanzlei ist zugewiesen: \*
+
+- a. \* Ratssekretariat des Kantonsrats:
+  -  Planung und Organisation der Sitzungen des Kantonsrats, der Ratsleitung sowie in Verbindung mit der Staatskanzlei und den Departementen Koordination der Kommissionssitzungen,
+  -  Protokollführung und Sekretariat für Kantonsrat und Ratsleitung,
+  -  Beratung in Rechts- und Verfahrensfragen sowie Vermittlung von Dokumentationen und Auskünften aus der Staatsverwaltung für Ratspräsidium, Kommissionen und Ratsmitglieder,
+  -  Sekretariat der Rechtspflegekommission (RPK), der Kommission für strategische Planung und Aussenbeziehungen (KSPA) sowie der Redaktionskommission;
+- b. \* Finanzkontrolle:
   -  Organ der allgemeinen Finanzaufsicht von Kantonsrat, Regierungsrat und Gerichte,
   -  Buchprüfung und Revisionen,
   -  Mitwirkung bei der Aufsicht und beim Controlling über die Geschäftsführung von Regierungsrat und kantonaler Verwaltung,
   -  Sekretariat der Geschäfts- und Rechnungsprüfungskommission (GRPK);
-- e. \* Ratssekretariat des Kantonsrats:
-  -  Planung und Organisation der Sitzungen des Kantonsrats, der Ratsleitung sowie in Verbindung mit der Staatskanzlei und den Departementen Koordination der Kommissionssitzungen,
-  -  Protokollführung und Sekretariat für Kantonsrat und Ratsleitung,
-  -  Beratung in Rechts- und Verfahrensfragen sowie Vermittlung von Dokumentationen und Auskünften aus der Staatsverwaltung für Ratspräsidium, Kommissionen und Ratsmitglieder,
-  -  Sekretariat der Rechtspflegekommission (RPK) sowie der Kommission für strategische Planung und Aussenbeziehungen (KSPA).
-
-<sup>2</sup> Der Staatskanzlei ist zugewiesen: \*
-
-- a. der oder die Beauftragte für Datenschutz.
+- c. \* der oder die Beauftragte für Datenschutz.
 
 ###### Art. 2 Finanzdepartement
 
@@ -77,44 +78,30 @@ beschliesst:
   -  Finanzausgleich,
   -  Staatshaftung, Verantwortlichkeit, Sach- und Haftpflichtversicherungen,
   -  …
-  -  Beschaffung von Büromaterial und -maschinen,
-  -  Verwaltung des Lotterie-Fonds,
+  -  Beschaffung von Büromaterial,
+  -  Verwaltung des Swisslos-Fonds,
   -  allgemeine Verwaltungsgebühren, Salzregal,
-  -  Steuerbezug mit: Inkasso in Strafsachen, Inkasso in Opferhilfesachen,
+  -  Steuerbezug sowie Inkasso in Strafsachen und Opferhilfesachen,
   -  Postdienstleistungen,
   -  Banken, Bankdienstleistungen;
 - d. \* Steuerverwaltung:
   -  Steuern,
   -  nichtlandwirtschaftliche Grundstückschätzung,
   -  …
-- e. \* Gesundheitsamt:
-  -  Gesundheitsvorsorge (eingeschlossen Krankheitsbekämpfung, Schulgesundheitsdienst),
-  -  koordinierter Sanitätsdienst,
-  -  Heilmittel, Betäubungsmittel (eingeschlossen Tierheilmittel),
-  -  Giftinspektorat,
-  -  Spitalversorgung,
-  -  Pflege- und Betagtenheime,
-  -  Schwangerschaftsberatung und Prävention/Sexualpädagogik,
-  -  Kranken- und Unfallversicherung,
-  -  Bewilligungen für Berufe der Gesundheitspflege,
-  -  Bestattungen,
-  -  Tierschutz,
-  -  Kontrolle Lebensmittel und Gebrauchsgegenstände (eingeschlossen Tierhaltung und Schlachtung, Laboratorium),
-  -  Tierseuchenbekämpfung (eingeschlossen Viehhandel, Hundehaltung), Fleischhygiene,
-  -  Prämienverbilligung in der Krankenversicherung.
+- e. \* …
 
 <sup>2</sup> Dem Finanzdepartement sind zugewiesen: \*
 
-- a. Informatikleistungszentrum Obwalden/Nidwalden (ILZ):
+- a. \* Informatikleistungszentrum Obwalden - Nidwalden (ILZ):
   -  Informatikdienstleistungen,
   -  Telekommunikationsdienstleistungen;
 - b. Laboratorium der Urkantone;
-- c. Kantonsspital:
-  -  Spitalmässige Grundversorgung.
+- c. \* Kantonsspital;
+- d. \* Obwaldner Kantonalbank.
 
-###### Art. 3 Sicherheits- und Justizdepartement \*
+###### Art. 3 Sicherheits- und Sozialdepartement \*
 
-<sup>1</sup> Dem Sicherheits- und Justizdepartement (SJD) sind folgende Aufgabenbereiche zugeteilt: \*
+<sup>1</sup> Dem Sicherheits- und Sozialdepartement (SSD) sind folgende Aufgabenbereiche zugeteilt: \*
 
 - a. Departementssekretariat:
 - b. \* Amt für Justiz:
@@ -132,31 +119,45 @@ beschliesst:
   -  Einwohnerkontrolle,
   -  Schuldbetreibung und Konkurs (unter Vorbehalt der Aufsicht durch das Obergericht),
   -  öffentliche Versteigerung,
-  -  Sekretariat Steuerrekurskommission,
+  -  Sekretariat Steuerrekurskommission (unter Vorbehalt der Aufsicht durch das Obergericht),
   -  Opferhilfe (Entschädigung und Genugtuung);
 - c. \* Kantonspolizei:
-  -  Kantonspolizei mit: Kriminal- sowie Verkehrs- und Sicherheitspolizei, Handel mit Waffen, Munition und Sprengstoffen,
-  -  Militär und Bevölkerungsschutz mit: Koordination der Partnerorganisationen im Bevölkerungsschutz, Militärverwaltung (mit Kreiskommando, Wehrpflichtersatz, Zeughausverwaltung), Zivilschutz; Feuerwehr, Feuerpolizei (Massnahmen bei erhöhter Brandgefahr), Feuerwehrkasse;
-  -  Straf- und Massnahmenvollzug, Bewährungshilfe, Gefängnisverwaltung,
+  -  Kantonspolizei mit: Kriminal- sowie Verkehrs- und Sicherheitspolizei, Handel, Erwerb, Besitz und Umgang mit bzw. von Waffen, Munition, Pyrotechnik und Sprengstoffen,
+  -  Militär und Bevölkerungsschutz mit: Koordination der Partnerorganisationen im Bevölkerungsschutz, Militärverwaltung (mit Kreiskommando und Wehrpflichtersatz), Zivilschutz, Feuerwehr, Feuerpolizei (Massnahmen bei erhöhter Brandgefahr), Feuerwehrkasse,
+  -  Straf- und Massnahmenvollzug, Bewährungshilfe, Gefängnisverwaltung;
 - d.–e. \* …
+- e1. \* Gesundheitsamt:
+  -  Organisation des öffentlichen Gesundheitswesens,
+  -  Gesundheitsförderung und Prävention,
+  -  Krankheitsbekämpfung,
+  -  Gewährleistung der ambulanten und stationären Versorgung einschliesslich ambulanter Notfalldienst (Koordination und Aufsicht),
+  -  Aufsicht über Pflege- und Betagtenheime, Organisationen der Krankenpflege und Hilfe zu Hause,
+  -  koordinierter Sanitätsdienst,
+  -  Berufe und Einrichtungen des Gesundheitswesens,
+  -  Patientenrechte und -pflichten,
+  -  Heilmittel, Betäubungsmittel (eingeschlossen Tierheilmittel),
+  -  Kranken- und Unfallversicherung (ohne Prämienverbilligung in der Krankenversicherung),
+  -  Schwangerschaftsberatung,
+  -  Lebensmittel und Gebrauchsgegenstände, soweit diese Aufgaben nicht dem Laboratorium der Urkantone übertragen sind,
+  -  Tierschutz, Tierseuchenbekämpfung, Tierarzneimittel, Schlachtung, Fleischhygiene, Hundehaltung und Berufe der Tierheilkunde, soweit diese Aufgaben nicht dem Laboratorium der Urkantone übertragen sind;
 - f. Sozialamt:
   -  Sozialhilfe mit: Koordination privater und öffentlicher sozialer Tätigkeiten, Aufsicht über die öffentliche Sozialhilfe, Beiträge aus dem Alkoholzehntel,
-  -  Beratungen mit: Opferhilfe (Anlaufstelle), Beratung Betagter, Behinderter und psychisch Kranker,
+  -  Beratung Betagter, Behinderter und psychisch Kranker,
   -  Kinder- und Jugendheime (Heimvereinbarung), Behinderteneinrichtungen, Pflegekinderaufsicht,
   -  Adoption,
   -  Kindes- und Erwachsenenschutz mit: fürsorgerischer Unterbringung, internationaler Kindesentführung,
   -  Betreuung für Asylsuchende und Flüchtlinge,
-  -  Fachstelle Gesellschaftsfragen mit: Familienförderung, Kinder- und Jugendförderung, Gesundheitsförderung, Integration, Fahrende, Beratungen mit Suchtberatung sowie Jugend- und Familienberatung, Ehe- und Lebensberatung;
+  -  Fachstelle für Gesellschaftsfragen mit: Familienförderung, Kinder- und Jugendförderung, Gesundheitsförderung, Integration, Suchtberatung, Jugend- und Familienberatung, Ehe- und Lebensberatung, Opferhilfe (Beratungsstelle),
   -  …
 - g. \* Staatsanwaltschaft (unter Vorbehalt der Aufsicht durch das Obergericht):
   -  Strafverfolgung,
-  -  häusliche Gewalt;
+  -  häusliche Gewalt.
 
-<sup>2</sup> Dem Sicherheits- und Justizdepartement sind zugewiesen: \*
+<sup>2</sup> Dem Sicherheits- und Sozialdepartement sind zugewiesen: \*
 
 - a. \* …
 - b. \* kantonaler Führungsstab;
-- c. \* Verkehrssicherheitszentrum Obwalden/Nidwalden:
+- c. \* Verkehrssicherheitszentrum Obwalden/Nidwalden (VSZ):
   -  Zulassung von Personen und Fahrzeugen zum Strassenverkehr und zur Schifffahrt,
   -  Erhebung der Fahrzeug- und der Schiffssteuer,
   -  Administrativmassnahmen im Strassenverkehr.
@@ -166,26 +167,32 @@ beschliesst:
 <sup>1</sup> Dem Volkswirtschaftsdepartement (VD) sind folgende Aufgabenbereiche zugeteilt:
 
 - a. Departementssekretariat:
-  -  Aussenbeziehungen: Konferenz der Kantonsregierungen (KdK), Zentralschweizer Regierungskonferenz (ZRK), Regierungskonferenz der Gebirgskantone (RKGK), Europa,
-  -  Wirtschaftsförderung,
-  -  wirtschaftliche Landesversorgung,
+  -  Aussenbeziehungen: Konferenz der Kantonsregierungen (KdK), Zentralschweizer Regierungskonferenz (ZRK), Europa,
+  -  Koordinationsstelle für Wirtschaftsfragen,
   -  …
+  -  Sozialversicherungen der Ausgleichskasse (AHV, IV, EO, eingeschlossen Ergänzungsleistungen und Familienausgleichskasse sowie ÜLG),
+  -  Prämienverbilligung in der Krankenversicherung;
 - b. Volkswirtschaftsamt:
-  -  Regionalpolitik, Investitionshilfe für das Berggebiet,
-  -  Binnenmarkt (mit GATT/WTO [Welthandelsabkommen]), Submissionsvorschriften,
+  -  Wirtschaftsförderung: Neue Regionalpolitik und Bürgschaftsgenossenschaft für KMU,
+  -  Binnenmarkt und WTO (Welthandelsabkommen GATT/GATS/TRIPS), Submissionsvorschriften,
   -  Tourismus,
   -  Wohnbau- und Eigentumsförderung,
   -  …
   -  Statistik,
-  -  Handelsregister, Stiftungsaufsicht, Amtsnotariat,
+  -  Handelsregister,
+  -  Stiftungsaufsicht,
   -  Grundstückerwerb durch Personen im Ausland,
-  -  Grundbuch und Vermessung,
-  -  GIS-Koordination, Landinformationssystem,
-  -  Öffentlicher Verkehr mit: Planung und Umsetzung der Leistungen des öffentlichen Verkehrs (Infrastruktur, Rollmaterial und Angebot), Vollzug der kantonalen Aufgaben gemäss Eisenbahngesetz, Konzessionen und kantonale Bewilligungen, Angebotsbestellungen und -vereinbarungen, Fahrplanwesen, Tarifverbund;
+  -  Grundbuch,
+  -  Grundbuchbereinigung,
+  -  Amtliche Vermessung,
+  -  Geoinformation einschliesslich GIS-Koordination und Führung des ÖREB-Katasters,
+  -  …
+  -  Wirtschaftliche Landesversorgung,
+  -  Registerharmonisierung (ohne Aufsicht über die Einwohnerkontrollen);
 - c. Amt für Arbeit:
   -  Arbeitsrecht, Arbeitsmarkt,
   -  Arbeitsvermittlung, Arbeitslosenversicherung, Zivildiensteinsätze,
-  -  Aufenthalt und Niederlassung von ausländischen Personen mit Zwangsmassnahmen im Ausländerrecht,
+  -  Aufenthalt und Niederlassung von ausländischen Personen (eingeschlossen Ausweisschriften und Zwangsmassnahmen im Ausländerrecht),
   -  Transnationale Ehe- und Partnerschaftsvermittlung,
   -  Markt- und Reisendengewerbe,
   -  Gastgewerbe, Handel mit alkoholischen Getränken, Campingplätze, Bergführerwesen und Anbieten weiterer Risikoaktivitäten,
@@ -195,24 +202,26 @@ beschliesst:
   -  Eich- und Messwesen,
   -  Preiskontrolle,
   -  Konsumkredit,
-  -  Geldspiele,
-  -  allgemeine Kantonsbeiträge und Vergabungen (eingeschlossen Entwicklungshilfe und humanitäre Hilfe);
+  -  Geldspiel- und Lotteriewesen,
+  -  Vergabungen aus dem Swisslos-Fonds (Entwicklungshilfe und humanitäre Hilfe im Ausland);
 - d. Amt für Landwirtschaft und Umwelt:
-  -  Agrarpolitik,
-  -  Beratung mit: Betriebswirtschaft/Marketing, Tierhaltung, Milchwirtschaft, Alpwirtschaft, Pflanzenbau, Weinbau, Ökologie, Tier- und Gewässerschutz in der Landwirtschaft, Bodenschutz in der Landwirtschaft, Hauswirtschaft (Beratung im ländlichen Raum),
-  -  Strukturverbesserungen und Fördermassnahmen mit: Finanzhilfen (Beiträge, Investitionskredite, Betriebshilfedarlehen, Umschulungsbeiträge, Wohnungsbau im ländlichen Raum, landwirtschaftliche Betriebsleiterwohnungen im Berggebiet), Absatzförderung, Innovationsbeiträge, Förderung der Tierzucht,
+  -  Agrarrecht,
+  -  Beratung Landwirtschaft,
+  -  Strukturverbesserungen,
   -  …
+  -  Schlachtvieh-Absatzförderung und Förderung der Tierzucht,
   -  Bodenrecht und Pachtrecht,
-  -  Allgemeine und ökologische Direktzahlungen mit: Agrardatenerhebung,
-  -  Umweltschutz mit: Luftreinhaltung, Lärmschutz, Störfallvorsorge, nichtionisierende Strahlen, Abfallbewirtschaftung, Sonderabfälle, wassergefährdende Flüssigkeiten, qualitativer und quantitativer Gewässerschutz, Bodenschutz, umweltgefährdende Stoffe, Organismen,
+  -  Direktzahlungen,
+  -  Umweltschutz mit: Luftreinhaltung, Lärmschutz, Störfallvorsorge, nichtionisierende Strahlen, Koordination ABC-Schutz, Abfallbewirtschaftung, Sonderabfälle, belastete Standorte, Bodenschutz, wassergefährdende Flüssigkeiten, Bodenschutz, umweltgefährdende Stoffe, Organismen,
+  -  Gewässerschutz,
+  -  Wärmenutzung aus Wasser und Boden,
   -  Fischerei,
-  -  Gewässernutzung, Wärmenutzung aus Wasser und Boden;
+  -  …
   -  landwirtschaftliche Grundstückschätzung.
 
 <sup>2</sup> Dem Volkswirtschaftsdepartement ist zugewiesen:
 
-- a. Ausgleichskasse:
-  -  Sozialversicherung (AHV, IV, EO, eingeschlossen Ergänzungsleistungen und Familienausgleichskasse);
+- a. \* Ausgleichskasse;
 - b. \* …
 
 ###### Art. 5 Bildungs- und Kulturdepartement
@@ -220,29 +229,34 @@ beschliesst:
 <sup>1</sup> Dem Bildungs- und Kulturdepartement (BKD) sind folgende Aufgabenbereiche zugeteilt:
 
 - a. Departementssekretariat:
-  -  höhere Fachschulen, Fachhochschulen, Hochschulen, Lehrerinnen- und Lehrerbildung,
+  -  höhere Fachschulen, Hochschulen,
   -  Ausbildungsbeiträge (Stipendien und Darlehen),
   -  kirchliche Angelegenheiten;
 - b. \* Amt für Volks- und Mittelschulen:
-  -  Kindergarten, Volksschule, Sonderschulen,
-  -  Schulaufsicht,
+  -  Schulen der Einwohnergemeinden, Sonderschulen,
+  -  Schulaufsicht, Qualitätsmanagement,
   -  Lehrmittel, Lehrerinnen- und Lehrerweiterbildung,
   -  Privatschulen und Privatunterricht (Aufsicht),
-  -  Schulpsychologischer Dienst, Psychomotoriktherapie,
-  -  Logopädischer Dienst,
+  -  Schulpsychologischer Dienst, psychomotorische Therapiestelle, Logopädischer Dienst, heilpädagogische Früherziehung,
+  -  Sonderpädagogische Massnahmen,
   -  Lehrerinnen- und Lehrerberatung,
-  -  Kantonsschule, Mittelschulen;
+  -  Kantonsschule, Mittelschulen,
+  -  Schulgesundheitsdienst;
 - c. \* Amt für Berufsbildung:
   -  Lehraufsicht,
-  -  berufliche Grundausbildung, Berufsmaturität,
+  -  Brückenangebote,
+  -  berufliche Grundbildung, Berufsmaturität,
+  -  höhere Berufsbildung (Aufsicht),
   -  berufsorientierte und allgemeine Weiterbildung,
+  -  Qualifikationsverfahren,
+  -  Bildung von Bildungsverantwortlichen,
   -  Berufs- und Weiterbildungsberatung;
 - d. \* Amt für Kultur und Sport:
   -  Kulturförderung, Kulturpflege, Denkmalpflege, Archäologie, Kulturgüterschutz,
   -  Kantonsbibliothek,
-  -  Medienfragen,
+  -  …
   -  Jugend und Sport, Schulsport, Vereinssport,
-  -  Sport-Toto-Beiträge.
+  -  …
 - e. \* …
 
 ###### Art. 6 \* Bau- und Raumentwicklungsdepartement
@@ -250,35 +264,37 @@ beschliesst:
 <sup>1</sup> Dem Bau- und Raumentwicklungsdepartement (BRD) sind folgende Aufgabenbereiche zugeteilt:
 
 - a. \* Departementssekretariat:
-- b. Hoch und Tiefbauamt:
-  -  Liegenschaftsverwaltung mit: Miete, Pacht, Erwerb und Verkauf von Liegenschaften, Rechtsgeschäfte mit dinglichem Charakter, Inanspruchnahme öffentlicher Plätze,
-  -  Hochbau mit: Planung und Bau, Gebäudebewirtschaftung (baulicher Unterhalt, Mobiliar und Ausstattung), Hauswart- und Reinigungsdienst,
-  -  Energie,
+- b. \* Hoch- und Tiefbauamt:
+  -  Immobilien- und Raumbewirtschaftung,
+  -  Hochbauprojekte,
+  -  Energie und Klima,
+  -  Nutzung der Gewässer,
   -  Bergregal,
-  -  Kantons- und Nationalstrassen (inklusiv Radwege von kantonaler Bedeutung) mit: Projektierung, Bau, Betrieb und Unterhalt, Landerwerb,
-  -  Strassenbeiträge (aus Treibstoffzollanteilen und Verkehrsabgaben);
+  -  Kantonsstrassen und kantonale Velowege,
+  -  Nationalstrassen,
+  -  Strassenbeiträge (aus Mineralöl- und Verkehrssteuern),
   -  …
 - c. \* Amt für Wald und Landschaft:
-  -  Waldentwicklung,
-  -  Waldnutzung und Waldpflege,
-  -  Strukturverbesserungen,
-  -  Aus- und Weiterbildung des Forstpersonals, Beratung der Waldeigentümer,
-  -  Förderungsmassnahmen (forstliche Beiträge und Investitionskredite),
-  -  Forstschutz, Vollzug Stoffverordnung, Bodenschutz im Wald,
-  -  Natur- und Landschaftsschutz (eingeschlossen Pilzschutz),
-  -  Wildtiere (Artenschutz und Jagd),
-  -  Schutz vor Naturgefahren (Gefahrenkartierung und -beurteilung, forstlicher Bach- und Hangverbau, Steinschlagverbau, Lawinenverbau),
-  -  Wasserbau (mit Wuhrgenossenschaften) und Gewässeraufsicht (eingeschlossen Aufsicht über Stauanlagen, Gewässerraum und Gewässerrevitalisierung);
-  -  Forstpolizei, Walderhaltung.
+  -  Wald,
+  -  …
+  -  Natur- und Landschaftsschutz,
+  -  Wildtiere und Jagd,
+  -  Naturgefahren,
+  -  Wasserbau,
   -  …
 - d. \* Amt für Raumentwicklung und Verkehr:
   -  Bau- und Planungsrecht (eingeschlossen Genehmigung von Bau- und Erschliessungsreglementen),
   -  Richtplanung, Nutzungs-, Quartier- und Spezialplanungen,
-  -  Gesamtverkehrsplanung im Bereich: der kantonalen Richtplanung, der Beteiligung an der Sachplanung Verkehr des Bundes,
-  -  Verkehrsplanung im Bereich: der Rad-, Fuss- und Wanderwege von kantonaler Bedeutung, der Strassen von kantonaler Bedeutung,
-  -  Transportanlagen (Seilbahnen und Skilifte), Leitungen, Luftfahrt (Flugeinrichtungen und -hindernisse, Aussenlandungen im Gebirge),
+  -  Gesamtverkehrsplanung,
+  -  Verkehrsplanung im Bereich der Fuss- und Wanderwege sowie der kantonalen Velowege,
+  -  Öffentlicher Verkehr,
+  -  Transportanlagen (Seilbahnen und Skilifte), Leitungen, Luftfahrt,
   -  Telekommunikationsanlagen,
   -  Baukoordination.
+
+<sup>2</sup> Dem Bau- und Raumentwicklungsdepartement ist zugewiesen: \*
+
+- a. Elektrizitätswerk Obwalden.
 
 # 2. Gliederung
 
@@ -326,7 +342,8 @@ geändert durch:
 - Nachtrag vom 10. April 2018, in Kraft seit 1. Mai 2018 (OGS 2018, 7),
 - Ausführungsbestimmungen zur eidgenössischen Wappenschutzgesetzgebung vom 28. Januar 2020, in Kraft seit 1. März 2020 (OGS 2020, 2),
 - AB zum Einführungsgesetz zum Geldspielgesetz vom 22. Dezember 2020, in Kraft seit 1.1.2021 (OGS 2021, 2),
-- AB über das Interne Kontrollsystem IKS vom 21. September 2021, in Kraft seit 1. Oktober 2021 (OGS 2021, 31)
+- AB über das Interne Kontrollsystem IKS vom 21. September 2021, in Kraft seit 1. Oktober 2021 (OGS 2021, 31),
+- Nachtrag vom 21. Juni 2022, in Kraft seit 1. Juli 2022 (OGS 2022, 20)
 
 OGS 2002, 33
 
@@ -453,40 +470,160 @@ OGS 2002, 33
 | 22.12.2020 | 01.01.2021 | Art. 4 Abs. 1, c., 5. | geändert | OGS 2021, 2 |
 | 22.12.2020 | 01.01.2021 | Art. 4 Abs. 1, c., 13. | geändert | OGS 2021, 2 |
 | 21.09.2021 | 01.10.2021 | Art. 2 Abs. 1, c., 1a. | eingefügt | OGS 2021, 31 |
+| 21.06.2022 | 01.07.2022 | Art. 1 Abs. 1 | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 1 Abs. 1, a., 2. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 1 Abs. 1, d. | aufgehoben | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 1 Abs. 1, e. | aufgehoben | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 1 Abs. 2, a. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 1 Abs. 2, a., 1. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 1 Abs. 2, a., 2. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 1 Abs. 2, a., 3. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 1 Abs. 2, a., 4. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 1 Abs. 2, b. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 1 Abs. 2, c. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 2 Abs. 1, c., 6. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 2 Abs. 1, c., 7. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 2 Abs. 1, c., 9. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 2 Abs. 1, e. | aufgehoben | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 2 Abs. 2, a. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 2 Abs. 2, c. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 2 Abs. 2, c., 1. | aufgehoben | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 2 Abs. 2, d. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 3 | Titel geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 3 Abs. 1 | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 3 Abs. 1, b., 15. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 3 Abs. 1, c., 1. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 3 Abs. 1, c., 2. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 3 Abs. 1, c., 3. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 3 Abs. 1, e1. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 3 Abs. 1, f., 2. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 3 Abs. 1, f., 8. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 3 Abs. 1, g., 2. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 3 Abs. 2 | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 3 Abs. 2, c. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, a., 1. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, a., 2. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, a., 3. | aufgehoben | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, a., 5. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, a., 6. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, b., 1. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, b., 2. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, b., 7. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, b., 7a. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, b., 9. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, b., 9a. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, b., 9b. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, b., 10. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, b., 11. | aufgehoben | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, b., 12. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, b., 13. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, c., 3. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, c., 13. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, c., 14. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, d., 1. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, d., 2. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, d., 3. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, d., 4a. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, d., 6. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, d., 7. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, d., 7a. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, d., 7b. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 1, d., 9. | aufgehoben | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 2, a. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 4 Abs. 2, a., 1. | aufgehoben | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 5 Abs. 1, a., 1. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 5 Abs. 1, b., 1. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 5 Abs. 1, b., 2. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 5 Abs. 1, b., 5. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 5 Abs. 1, b., 6. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 5 Abs. 1, b., 8. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 5 Abs. 1, b., 9. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 5 Abs. 1, c., 1a. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 5 Abs. 1, c., 2. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 5 Abs. 1, c., 2a. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 5 Abs. 1, c., 3a. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 5 Abs. 1, c., 3b. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 5 Abs. 1, d., 3. | aufgehoben | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 5 Abs. 1, d., 5. | aufgehoben | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, b. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, b., 1. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, b., 2. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, b., 3. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, b., 3a. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, b., 5. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, b., 5a. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, b., 6. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, c., 1. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, c., 2. | aufgehoben | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, c., 3. | aufgehoben | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, c., 4. | aufgehoben | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, c., 5. | aufgehoben | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, c., 6. | aufgehoben | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, c., 7. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, c., 8. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, c., 9. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, c., 10. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, c., 11. | aufgehoben | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, d., 3. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, d., 4. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, d., 4a. | eingefügt | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 1, d., 5. | geändert | OGS 2022, 20 |
+| 21.06.2022 | 01.07.2022 | Art. 6 Abs. 2 | eingefügt | OGS 2022, 20 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.06.2002 | 01.07.2002 | Erstfassung | OGS 2002, 33 |
+| Art. 1 Abs. 1 | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 1 Abs. 1, a., 2. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
+| Art. 1 Abs. 1, a., 2. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 1 Abs. 1, a., 5. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
 | Art. 1 Abs. 1, a., 6. | 01.03.2020 | 01.03.2020 | geändert | OGS 2020, 2 |
 | Art. 1 Abs. 1, a., 7. | 01.03.2020 | 01.03.2020 | eingefügt | OGS 2020, 2 |
 | Art. 1 Abs. 1, c., 3. | 01.03.2020 | 01.03.2020 | geändert | OGS 2020, 2 |
 | Art. 1 Abs. 1, c., 4. | 01.03.2020 | 01.03.2020 | eingefügt | OGS 2020, 2 |
+| Art. 1 Abs. 1, d. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
 | Art. 1 Abs. 1, d., 4. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
 | Art. 1 Abs. 1, e. | 11.08.2009 | 01.07.2009 | eingefügt | OGS 2009, 41 |
+| Art. 1 Abs. 1, e. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
 | Art. 1 Abs. 2 | 12.08.2008 | 01.11.2008 | eingefügt | OGS 2008, 74 |
+| Art. 1 Abs. 2, a. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 1 Abs. 2, a., 1. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 1 Abs. 2, a., 2. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 1 Abs. 2, a., 3. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 1 Abs. 2, a., 4. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 1 Abs. 2, b. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 1 Abs. 2, c. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
 | Art. 2 Abs. 1, a. | 21.09.2004 | 01.07.2004 | geändert | OGS 2004, 57 |
 | Art. 2 Abs. 1, a., 1. | 14.12.2010 | 01.01.2011 | aufgehoben | OGS 2010, 96 |
 | Art. 2 Abs. 1, a., 2. | 10.06.2008 | 01.07.2008 | eingefügt | OGS 2008, 49 |
 | Art. 2 Abs. 1, b., 1. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
 | Art. 2 Abs. 1, c., 1a. | 21.09.2021 | 01.10.2021 | eingefügt | OGS 2021, 31 |
 | Art. 2 Abs. 1, c., 5. | 14.12.2010 | 01.01.2011 | aufgehoben | OGS 2010, 96 |
+| Art. 2 Abs. 1, c., 6. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 2 Abs. 1, c., 7. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 2 Abs. 1, c., 9. | 31.01.2012 | 01.04.2012 | geändert | OGS 2012, 8 |
+| Art. 2 Abs. 1, c., 9. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 2 Abs. 1, d. | 21.09.2004 | 01.01.2005 | geändert | OGS 2004, 57 |
 | Art. 2 Abs. 1, d., 2. | 10.04.2018 | 01.05.2018 | geändert | OGS 2018, 7 |
 | Art. 2 Abs. 1, d., 3. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
 | Art. 2 Abs. 1, d., 3. | 13.03.2012 | 01.07.2012 | aufgehoben | OGS 2012, 24 |
 | Art. 2 Abs. 1, e. | 10.06.2008 | 01.07.2008 | eingefügt | OGS 2008, 49 |
+| Art. 2 Abs. 1, e. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
 | Art. 2 Abs. 1, e., 1. | 14.12.2010 | 01.01.2011 | geändert | OGS 2010, 96 |
 | Art. 2 Abs. 1, e., 13. | 13.03.2012 | 01.07.2012 | geändert | OGS 2012, 24 |
 | Art. 2 Abs. 1, e., 14. | 13.03.2012 | 01.07.2012 | eingefügt | OGS 2012, 24 |
 | Art. 2 Abs. 2 | 18.10.2005 | 01.01.2006 | geändert | OGS 2005, 70 |
 | Art. 2 Abs. 2 | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
+| Art. 2 Abs. 2, a. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 2 Abs. 2, c. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 2 Abs. 2, c., 1. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
+| Art. 2 Abs. 2, d. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
 | Art. 3 | 10.06.2008 | 01.07.2008 | Titel geändert | OGS 2008, 49 |
+| Art. 3 | 21.06.2022 | 01.07.2022 | Titel geändert | OGS 2022, 20 |
 | Art. 3 Abs. 1 | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
+| Art. 3 Abs. 1 | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 3 Abs. 1, a., 1. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
 | Art. 3 Abs. 1, a., 1. | 11.08.2009 | 01.07.2009 | aufgehoben | OGS 2009, 41 |
 | Art. 3 Abs. 1, b. | 14.12.2010 | 01.01.2011 | geändert | OGS 2010, 96 |
@@ -501,42 +638,69 @@ OGS 2002, 33
 | Art. 3 Abs. 1, b., 10. | 21.09.2004 | 01.01.2005 | geändert | OGS 2004, 57 |
 | Art. 3 Abs. 1, b., 11. | 06.12.2010 | 01.01.2011 | geändert | OGS 2010, 86 |
 | Art. 3 Abs. 1, b., 13. | 06.12.2010 | 01.01.2011 | geändert | OGS 2010, 86 |
+| Art. 3 Abs. 1, b., 15. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 3 Abs. 1, b., 16. | 06.12.2010 | 01.01.2011 | eingefügt | OGS 2010, 86 |
 | Art. 3 Abs. 1, c. | 16.06.2003 | 01.06.2003 | geändert | OGS 2003, 23 |
+| Art. 3 Abs. 1, c., 1. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 3 Abs. 1, c., 2. | 21.09.2004 | 01.01.2005 | geändert | OGS 2004, 57 |
 | Art. 3 Abs. 1, c., 2. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
 | Art. 3 Abs. 1, c., 2. | 02.12.2008 | 01.01.2009 | geändert | OGS 2008, 103 |
+| Art. 3 Abs. 1, c., 2. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 3 Abs. 1, c., 3. | 25.10.2016 | 01.11.2016 | eingefügt | OGS 2016, 56 |
+| Art. 3 Abs. 1, c., 3. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 3 Abs. 1, d. | 16.06.2003 | 01.06.2003 | aufgehoben | OGS 2003, 23 |
 | Art. 3 Abs. 1, e. | 21.09.2004 | 01.01.2005 | geändert | OGs 2004, 57 |
 | Art. 3 Abs. 1, e. | 10.06.2008 | 01.07.2008 | aufgehoben | OGS 2008, 49 |
+| Art. 3 Abs. 1, e1. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
 | Art. 3 Abs. 1, f., 1. | 26.06.2012 | 01.01.2013 | geändert | OGS 2012, 48 |
 | Art. 3 Abs. 1, f., 2. | 21.09.2004 | 01.01.2005 | geändert | OGS 2004, 57 |
 | Art. 3 Abs. 1, f., 2. | 14.12.2010 | 01.01.2011 | geändert | OGS 2010, 96 |
+| Art. 3 Abs. 1, f., 2. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 3 Abs. 1, f., 4. | 14.12.2010 | 01.01.2011 | geändert | OGS 2010, 96 |
 | Art. 3 Abs. 1, f., 5. | 26.06.2012 | 01.01.2013 | geändert | OGS 2012, 48 |
 | Art. 3 Abs. 1, f., 8. | 14.12.2010 | 01.01.2011 | eingefügt | OGS 2010, 96 |
 | Art. 3 Abs. 1, f., 8. | 06.12.2012 | 01.02.2013 | geändert | OGS 2012, 69 |
 | Art. 3 Abs. 1, f., 8. | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
+| Art. 3 Abs. 1, f., 8. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 3 Abs. 1, f., 7. | 26.06.2012 | 01.01.2013 | aufgehoben | OGS 2012, 48 |
 | Art. 3 Abs. 1, g. | 06.12.2010 | 01.01.2011 | eingefügt | OGS 2010, 86 |
+| Art. 3 Abs. 1, g., 2. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 3 Abs. 2 | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
+| Art. 3 Abs. 2 | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 3 Abs. 2, a. | 06.12.2010 | 01.01.2011 | aufgehoben | OGS 2010, 86 |
 | Art. 3 Abs. 2, b. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
 | Art. 3 Abs. 2, c. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
+| Art. 3 Abs. 2, c. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 3 Abs. 2, c., 3. | 06.12.2010 | 01.01.2011 | eingefügt | OGS 2010, 86 |
 | Art. 4 | 21.09.2004 | 01.01.2005 | totalrevidiert | OGS 2004, 57 |
+| Art. 4 Abs. 1, a., 1. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 4 Abs. 1, a., 2. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 4 Abs. 1, a., 3. | 18.10.2005 | 01.01.2006 | eingefügt | OGS 2005, 70 |
+| Art. 4 Abs. 1, a., 3. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
 | Art. 4 Abs. 1, a., 4. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
 | Art. 4 Abs. 1, a., 4. | 11.08.2009 | 01.07.2009 | aufgehoben | OGS 2009, 41 |
+| Art. 4 Abs. 1, a., 5. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 4 Abs. 1, a., 6. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 4 Abs. 1, b., 1. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 4 Abs. 1, b., 2. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 4 Abs. 1, b., 5. | 10.06.2008 | 01.07.2008 | aufgehoben | OGS 2008, 49 |
 | Art. 4 Abs. 1, b., 7. | 18.10.2005 | 01.01.2006 | geändert | OGS 2005, 70 |
 | Art. 4 Abs. 1, b., 7. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
+| Art. 4 Abs. 1, b., 7. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 4 Abs. 1, b., 7a. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
 | Art. 4 Abs. 1, b., 8. | 18.10.2005 | 01.01.2006 | geändert | OGS 2005, 70 |
 | Art. 4 Abs. 1, b., 9. | 18.10.2005 | 01.01.2006 | eingefügt | OGS 2005, 70 |
+| Art. 4 Abs. 1, b., 9. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 4 Abs. 1, b., 9a. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 4 Abs. 1, b., 9b. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
 | Art. 4 Abs. 1, b., 10. | 18.10.2005 | 01.01.2006 | eingefügt | OGS 2005, 70 |
+| Art. 4 Abs. 1, b., 10. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 4 Abs. 1, b., 11. | 14.12.2010 | 01.01.2011 | eingefügt | OGS 2010, 96 |
+| Art. 4 Abs. 1, b., 11. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
+| Art. 4 Abs. 1, b., 12. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 4 Abs. 1, b., 13. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
 | Art. 4 Abs. 1, c., 3. | 14.12.2010 | 01.01.2011 | geändert | OGS 2010, 96 |
+| Art. 4 Abs. 1, c., 3. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 4 Abs. 1, c., 5. | 22.12.2020 | 01.01.2021 | geändert | OGS 2021, 2 |
 | Art. 4 Abs. 1, c., 6. | 21.05.2013 | 01.01.2014 | geändert | OGS 2013, 28 |
 | Art. 4 Abs. 1, c., 7. | 09.02.2010 | 01.05.2010 | geändert | OGS 2010, 6 |
@@ -544,27 +708,73 @@ OGS 2002, 33
 | Art. 4 Abs. 1, c., 12. | 16.12.2003 | 01.01.2004 | geändert | OGS 2003, 65 |
 | Art. 4 Abs. 1, c., 13. | 14.12.2010 | 01.01.2011 | eingefügt | OGS 2010, 96 |
 | Art. 4 Abs. 1, c., 13. | 22.12.2020 | 01.01.2021 | geändert | OGS 2021, 2 |
+| Art. 4 Abs. 1, c., 13. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 4 Abs. 1, c., 14. | 14.12.2010 | 01.01.2011 | eingefügt | OGS 2010, 96 |
+| Art. 4 Abs. 1, c., 14. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 4 Abs. 1, d., 1. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 4 Abs. 1, d., 2. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
+| Art. 4 Abs. 1, d., 2. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 4 Abs. 1, d., 3. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
+| Art. 4 Abs. 1, d., 3. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 4 Abs. 1, d., 4. | 10.06.2008 | 01.07.2008 | aufgehoben | OGS 2008, 49 |
+| Art. 4 Abs. 1, d., 4a. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 4 Abs. 1, d., 6. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 4 Abs. 1, d., 7. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 4 Abs. 1, d., 7a. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 4 Abs. 1, d., 7b. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
 | Art. 4 Abs. 1, d., 9. | 10.04.2018 | 01.05.2018 | geändert | OGS 2018, 7 |
+| Art. 4 Abs. 1, d., 9. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
 | Art. 4 Abs. 1, d., 10. | 10.04.2018 | 01.05.2018 | eingefügt | OGS 2018, 7 |
+| Art. 4 Abs. 2, a. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 4 Abs. 2, a., 1. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
 | Art. 4 Abs. 2, b. | 18.10.2005 | 01.01.2006 | geändert | OGs 2005, 70 |
 | Art. 4 Abs. 2, b. | 10.06.2008 | 01.07.2008 | aufgehoben | OGS 2008, 49 |
+| Art. 5 Abs. 1, a., 1. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 5 Abs. 1, b. | 09.02.2010 | 01.07.2010 | geändert | OGS 2010, 5 |
 | Art. 5 Abs. 1, b., 1. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
+| Art. 5 Abs. 1, b., 1. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 5 Abs. 1, b., 2. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 5 Abs. 1, b., 5. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 5 Abs. 1, b., 6. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 5 Abs. 1, b., 8. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 5 Abs. 1, b., 9. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
 | Art. 5 Abs. 1, c. | 09.02.2010 | 01.07.2010 | geändert | OGS 2010, 5 |
+| Art. 5 Abs. 1, c., 1a. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 5 Abs. 1, c., 2. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 5 Abs. 1, c., 2a. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 5 Abs. 1, c., 3a. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 5 Abs. 1, c., 3b. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
 | Art. 5 Abs. 1, d. | 09.02.2010 | 01.07.2010 | geändert | OGS 2010, 5 |
+| Art. 5 Abs. 1, d., 3. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
+| Art. 5 Abs. 1, d., 5. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
 | Art. 5 Abs. 1, e. | 09.02.2010 | 01.07.2010 | aufgehoben | OGS 2010, 5 |
 | Art. 6 | 21.09.2004 | 01.01.2005 | totalrevidiert | OGS 2004, 57 |
 | Art. 6 Abs. 1, a. | 18.10.2005 | 01.01.2006 | geändert | OGS 2005, 70 |
 | Art. 6 Abs. 1, a. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
 | Art. 6 Abs. 1, a., 1. | 14.12.2010 | 01.01.2011 | aufgehoben | OGS 2010, 96 |
 | Art. 6 Abs. 1, a., 2. | 20.10.2009 | 01.12.2009 | aufgehoben | OGS 2009, 48 |
+| Art. 6 Abs. 1, b. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 6 Abs. 1, b., 1. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 6 Abs. 1, b., 2. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 6 Abs. 1, b., 3. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 6 Abs. 1, b., 3a. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
 | Art. 6 Abs. 1, b., 5. | 14.12.2010 | 01.01.2011 | geändert | OGS 2010, 96 |
+| Art. 6 Abs. 1, b., 5. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 6 Abs. 1, b., 5a. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 6 Abs. 1, b., 6. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 6 Abs. 1, b., 7. | 14.12.2010 | 01.01.2011 | aufgehoben | OGS 2010, 96 |
 | Art. 6 Abs. 1, c. | 20.10.2009 | 01.12.2009 | geändert | OGS 2009, 48 |
+| Art. 6 Abs. 1, c., 1. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 6 Abs. 1, c., 2. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
+| Art. 6 Abs. 1, c., 3. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
+| Art. 6 Abs. 1, c., 4. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
+| Art. 6 Abs. 1, c., 5. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
+| Art. 6 Abs. 1, c., 6. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
+| Art. 6 Abs. 1, c., 7. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 6 Abs. 1, c., 8. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 6 Abs. 1, c., 9. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 6 Abs. 1, c., 10. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 6 Abs. 1, c., 11. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
 | Art. 6 Abs. 1, c., 12. | 20.10.2009 | 01.12.2009 | aufgehoben | OGS 2009, 48 |
 | Art. 6 Abs. 1, c., 13. | 20.10.2009 | 01.12.2009 | aufgehoben | OGS 2009, 48 |
 | Art. 6 Abs. 1, c., 14. | 10.06.2008 | 01.07.2008 | aufgehoben | OGS 2008, 49 |
@@ -573,10 +783,15 @@ OGS 2002, 33
 | Art. 6 Abs. 1, c., 17. | 20.10.2009 | 01.12.2009 | aufgehoben | OGS 2009, 48 |
 | Art. 6 Abs. 1, d. | 20.10.2009 | 01.12.2009 | eingefügt | OGS 2009, 48 |
 | Art. 6 Abs. 1, d., 3. | 14.12.2010 | 01.01.2011 | geändert | OGS 2010, 96 |
+| Art. 6 Abs. 1, d., 3. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 6 Abs. 1, d., 4. | 14.12.2010 | 01.01.2011 | eingefügt | OGS 2010, 96 |
+| Art. 6 Abs. 1, d., 4. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 6 Abs. 1, d., 4a. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
 | Art. 6 Abs. 1, d., 5. | 14.12.2010 | 01.01.2011 | geändert | OGS 2010, 96 |
+| Art. 6 Abs. 1, d., 5. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 6 Abs. 1, d., 6. | 14.12.2010 | 01.01.2011 | geändert | OGS 2010, 96 |
 | Art. 6 Abs. 1, d., 7. | 14.12.2010 | 01.01.2011 | geändert | OGS 2010, 96 |
+| Art. 6 Abs. 2 | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
 
 [^1]: GDB 133.11
 [^2]: OGS 1999, 39
