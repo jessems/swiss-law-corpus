@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/154"
 title: "Ordonnance du 20 février 2013 sur la retraite des membres des catégories particulières de personnel (ORCPP)"
 short: "ORCPP"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/154/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-154-20200101-fr-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/154/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2013-154-20220701-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la retraite des membres des catégories particulières de pers
 
 (ORCPP)
 
-du 20 février 2013 (Etat le 1<sup>er</sup> janvier 2020)
+du 20 février 2013 (État le 1<sup>er</sup> juillet 2022)
 
 Le Conseil fédéral suisse,
 
@@ -39,8 +39,8 @@ La présente ordonnance s’applique:
 - a.
   aux militaires de carrière suivants:
   - 1. officiers de carrière et sous-officiers de carrière visés à l’art. 2, al. 1, let. b, c et d, et 2, de l’ordonnance du DDPS du 9 décembre 2003 sur le personnel militaire (O pers mil)[^4],
-  - 2. membres du service de vol militaire visés à l’art. 2, al. 2, let. a, ch. 1, b, ch. 1, c et d, de l’ordonnance du 19 novembre 2003 sur le service de vol militaire (OSV)[^5],
-  - 3. membres du service de vol militaire visés à l’art. 2, al. 3, let. a, ch. 1, OSV,
+  - 2.[^5] membres du service de vol militaire visés à l’art. 2, al. 2, let. a, ch. 1, et c, ch. 1, 3 et 4, de l’ordonnance du 18 mars 2022 sur le service de vol militaire (OSV)[^6],
+  - 3.[^7] membres du service de vol militaire visés à l’art. 2, al. 4, let. a, ch. 1, OSV,
   - 4. officiers généraux à titre principal, à l’exception de l’auditeur en chef de l’armée;
 - b.
   aux membres suivants du Corps des gardes-frontière:
@@ -48,14 +48,14 @@ La présente ordonnance s’applique:
   - 2. gardes-frontière qui, ayant achevé leur formation de base de gardes-frontière, effectuent des engagements de cinq ans au maximum au sein d’un commandement de région ou du commandement du Corps des gardes-frontière,
   - 3. gardes-frontière qui, ayant achevé leur formation de base de gardes-frontière, effectuent un engagement de durée indéterminée au sein d’un commandement de région ou du commandement du Corps des gardes-frontière et gardes-frontière visés au ch. 2 qui, après leur engagement au sein d’un commandement de région ou du commandement du Corps des gardes-frontière, ne réintègrent pas leur fonction au niveau des postes de gardes-frontière,
   - 4. employés n’ayant pas de formation de garde-frontière et effectuant un service d’officier d’engagement au sein d’un commandement de région;
-- c. aux employés du DFAE soumis à la discipline des transferts visés à l’art. 3, let. a, de l’ordonnance du DFAE du 20 septembre 2002 concernant l’ordonnance sur le personnel de la Confédération[^6], affectés dans des lieux où les conditions de vie sont très difficiles;
+- c. aux employés du DFAE soumis à la discipline des transferts visés à l’art. 3, let. a, de l’ordonnance du DFAE du 20 septembre 2002 concernant l’ordonnance sur le personnel de la Confédération[^8], affectés dans des lieux où les conditions de vie sont très difficiles;
 - d. aux pilotes d’essai d’armasuisse dont les engagements dans le service de vol représentent une part essentielle des tâches.
 
-# Section 2 Financement de la retraite[^7]
+# Section 2 Financement de la retraite[^9]
 
 ###### Art. 3 Cotisations supplémentaires de l’employeur (art. 32g, al. 4, LPers)
 
-<sup>1</sup> L’employeur verse, en sus de ses cotisations d’épargne réglementaires, des cotisations supplémentaires en faveur de la prévoyance professionnelle des membres des catégories particulières de personnel visées à l’art. 2, let. a, ch. 1 à 3, b, ch. 1, 2 et 4, etc.[^8]
+<sup>1</sup> L’employeur verse, en sus de ses cotisations d’épargne réglementaires, des cotisations supplémentaires en faveur de la prévoyance professionnelle des membres des catégories particulières de personnel visées à l’art. 2, let. a, ch. 1 à 3, b, ch. 1, 2 et 4, etc.[^10]
 
 <sup>2</sup>
 
@@ -71,18 +71,18 @@ Les cotisations supplémentaires de l’employeur sont calculées en pour-cent d
     plan pour cadres, pour les personnes employées à partir de la classe de salaire 24:
     - – de 22 à 44 ans: 2 %
     - – de 45 à 65 ans: 6 %;
-- b. employés du DFAE soumis à la discipline des transferts: 10 %.[^9]
+- b. employés du DFAE soumis à la discipline des transferts: 10 %.[^11]
 
 <sup>3</sup>
 
-Les cotisations supplémentaires de l’employeur sont versées sur le gain assuré au sens de l’art. 20 du règlement de prévoyance du 15 juin 2007 pour les personnes employées et les bénéficiaires de rentes de la Caisse de prévoyance de la Confédération[^10]. Le gain assuré est calculé sur la base:
+Les cotisations supplémentaires de l’employeur sont versées sur le gain assuré au sens de l’art. 20 du règlement de prévoyance du 15 juin 2007 pour les personnes employées et les bénéficiaires de rentes de la Caisse de prévoyance de la Confédération[^12]. Le gain assuré est calculé sur la base:
 
-- a. du salaire fixé selon les art. 36, 39 et 40 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^11];
+- a. du salaire fixé selon les art. 36, 39 et 40 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^13];
 - b. de l’indemnité de résidence selon les art. 43 ou 114, al. 2, let. d, OPers;
 - c. de la compensation du renchérissement selon les art. 44, al. 2, let. a, b, e et f, ou 114, al. 2, let. e, OPers;
 - d. des primes de fonction selon les art. 46 ou 114, al. 2, let. f, OPers;
 - e. des allocations spéciales selon les art. 48 ou 115, let. e, OPers;
-- f. de l’allocation liée au marché de l’emploi selon l’art 50.[^12]
+- f. de l’allocation liée au marché de l’emploi selon l’art 50.[^14]
 
 ###### Art. 4 Suppression des cotisations supplémentaires de l’employeur
 
@@ -91,18 +91,18 @@ Les cotisations supplémentaires de l’employeur sont versées sur le gain assu
 L’employeur ne verse plus de cotisations supplémentaires:
 
 - a.
-  aux militaires de carrière visés à l’art. 2, let. a, ch. 1 à 3, dès:[^13]
+  aux militaires de carrière visés à l’art. 2, let. a, ch. 1 à 3, dès:[^15]
   - 1. qu’ils quittent leur fonction,
   - 2. qu’ils sont rangés dans la classe de salaire 30 ou dans une classe de salaire plus élevée, ou
-  - 3.[^14] qu’ils sont transférés à un poste non militaire (art. 17, al. 3, O pers mil[^15]),
-  - 4.[^16] …
+  - 3.[^16] qu’ils sont transférés à un poste non militaire (art. 17, al. 3, O pers mil[^17]),
+  - 4.[^18] …
 - b.
   aux membres du Corps des gardes-frontière visés à l’art. 2, let. b, ch. 1, 2 et 4, dès:
   - 1. qu’ils quittent leur fonction,
   - 2. que la durée de leur engagement auprès d’un Commandement régional ou du Commandement du Corps des gardes-frontière dépasse cinq ans, ou
   - 3. qu’ils sont rangés dans la classe de salaire 30 ou dans une classe de salaire plus élevée;
 - c.
-  aux employés du DFAE soumis à la discipline des transferts visés à l’art. 2, let. c, dès:[^17]
+  aux employés du DFAE soumis à la discipline des transferts visés à l’art. 2, let. c, dès:[^19]
   - 1. qu’ils quittent leur fonction,
   - 2. qu’ils quittent durablement le lieu d’affectation où les conditions de vie sont très difficiles,
   - 3. que la durée de leur affectation dans des lieux où les conditions de vie sont très difficiles dépasse quinze ans au total, ou
@@ -110,15 +110,15 @@ L’employeur ne verse plus de cotisations supplémentaires:
 
 <sup>2</sup> Les cotisations supplémentaires de l’employeur sont versées jusqu’à la fin du mois au cours duquel les conditions au sens de l’al. 1 sont remplies.
 
-###### Art. 5[^18]
+###### Art. 5[^20]
 
-###### Art. 6[^19] Financement de la rente transitoire
+###### Art. 6[^21] Financement de la rente transitoire
 
-<sup>1</sup> L’employeur finance la rente transitoire conformément à l’art. 88*f* OPers[^20] pour les membres des catégories particulières de personnel visées à l’art. 2, let. a, b et d.
+<sup>1</sup> L’employeur finance la rente transitoire conformément à l’art. 88*f* OPers[^22] pour les membres des catégories particulières de personnel visées à l’art. 2, let. a, b et d.
 
 <sup>2</sup> Il finance la rente transitoire conformément à l’art. 88*f* OPers pour les employés du DFAE soumis à la discipline des transferts, à condition que la personne concernée ait été affectée pendant au moins cinq ans au total dans des lieux où les conditions de vie sont difficiles.
 
-###### Art. 6a[^21] Jours compensatoires
+###### Art. 6a[^23] Jours compensatoires
 
 <sup>1</sup>
 
@@ -137,17 +137,17 @@ Les militaires de carrière suivants bénéficient de 7 jours compensatoires par
 
 ###### Art. 7 Modification du droit en vigueur
 
-…[^22]
+…[^24]
 
 ###### Art. 8 Dispositions transitoires relatives à l’application du droit en vigueur
 
 <sup>1</sup>
 
-Les art. 33 à 34*a,* 88*g* à 88*j* et 116*c* OPers[^23] continuent de s’appliquer:
+Les art. 33 à 34*a,* 88*g* à 88*j* et 116*c* OPers[^25] continuent de s’appliquer:
 
 - a.
   aux militaires de carrière suivants:
-  - 1. officiers de carrière et sous-officiers de carrière visés à l’art. 33, al. 1, let. a, OPers et membres du service de vol militaire visés à l’art. 2, al. 2, let. a, ch. 1, let. b, ch. 1, c et d, de l’ordonnance du 19 novembre 2003 sur le service de vol militaire[^24], ayant 53 ans révolus au moment de l’entrée en vigueur de la présente ordonnance,
+  - 1. officiers de carrière et sous-officiers de carrière visés à l’art. 33, al. 1, let. a, OPers et membres du service de vol militaire visés à l’art. 2, al. 2, let. a, ch. 1, let. b, ch. 1, c et d, de l’ordonnance du 19 novembre 2003 sur le service de vol militaire[^26], ayant 53 ans révolus au moment de l’entrée en vigueur de la présente ordonnance,
   - 2. pilotes d’essai d’armasuisse visés à l’art. 33, al. 2, let. b, OPers, ayant 57 ans révolus au moment de l’entrée en vigueur de la présente ordonnance;
 - b. aux membres du Corps des gardes-frontière visés à l’art. 33, al. 1, let. b, OPers, ayant 53 ans révolus au moment de l’entrée en vigueur de la présente ordonnance.
 
@@ -155,38 +155,38 @@ Les art. 33 à 34*a,* 88*g* à 88*j* et 116*c* OPers[^23] continuent de s’appl
 
 <sup>3</sup> Les employés visés aux al. 1 et 2 qui prennent leur retraite selon l’ancien droit en ne bénéficient pas des cotisations supplémentaires de l’employeur.
 
-###### Art. 8a[^25] Disposition transitoire relative au remboursement de cotisations AVS versées
+###### Art. 8a[^27] Disposition transitoire relative au remboursement de cotisations AVS versées
 
-<sup>1</sup> L’employeur rembourse aux militaires de carrière et aux membres du Corps des gardes-frontière visés à l’art. 8, al. 1, let. a, ch. 1, et let. b, ainsi qu’aux officiers généraux à titre principal ayant le rang de brigadier visés à l’art. 8, al. 2, les cotisations que ceux-ci ont versées depuis le 1<sup>er</sup> janvier 2009 durant leur congé de préretraite (art. 34 OPers[^26]) en tant que personnes n’exerçant aucune activité lucrative selon les art. 28 à 30 du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^27].
+<sup>1</sup> L’employeur rembourse aux militaires de carrière et aux membres du Corps des gardes-frontière visés à l’art. 8, al. 1, let. a, ch. 1, et let. b, ainsi qu’aux officiers généraux à titre principal ayant le rang de brigadier visés à l’art. 8, al. 2, les cotisations que ceux-ci ont versées depuis le 1<sup>er</sup> janvier 2009 durant leur congé de préretraite (art. 34 OPers[^28]) en tant que personnes n’exerçant aucune activité lucrative selon les art. 28 à 30 du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^29].
 
 <sup>2</sup> Les montants des remboursements correspondent à ceux que la Caisse fédérale de compensation a fixés par décision exécutoire et facturés. Les cotisations sont remboursées sans intérêts.
 
 <sup>3</sup> Les remboursements sont effectués par le département compétent; leurs montants sont imputés au crédit de personnel de ce département.
 
-###### Art. 9 Dispositions transitoires relatives au transfert dans les plans de prévoyance particuliers[^28]
+###### Art. 9 Dispositions transitoires relatives au transfert dans les plans de prévoyance particuliers[^30]
 
 <sup>1</sup> Une bonification unique financée par l’employeur est versée sur l’avoir de vieillesse des membres des catégories particulières de personnel visés à l’art. 2, let. a, ch. 1 et 2, b et c, qui n’ont pas atteint l’âge requis selon l’art. 8, al. 1, ou n’ont pas fait la demande prévue à l’art. 8, al. 2.
 
 <sup>2</sup>
 
-Le montant de la bonification correspond au produit de la multiplication du gain assuré moyen durant les années de service accomplies jusqu’à l’entrée en vigueur de la présente ordonnance par le pourcentage fixé à l’art. 3, al. 2, et par:[^29]
+Le montant de la bonification correspond au produit de la multiplication du gain assuré moyen durant les années de service accomplies jusqu’à l’entrée en vigueur de la présente ordonnance par le pourcentage fixé à l’art. 3, al. 2, et par:[^31]
 
-- a.[^30] le nombre d’années de service, après la fin d’une formation de base, dans une fonction de militaire de carrière selon l’art. 2, let. a, ch. 1 et 2, ou de membre du Corps des gardes-frontière selon l’art. 2, let. b, ch. 1, 2 et 4, ou
-- b. le nombre d’années de séjour pondérées selon l’annexe 1, ch. 3, de l’ordonnance du DFAE du 20 septembre 2002 concernant l’ordonnance sur le personnel de la Confédération[^31], qui correspond à la moitié de 396 points d’indice au plus, obtenus par les employés du DFAE soumis à la discipline des transferts et par le personnel de rotation de la DDC.
+- a.[^32] le nombre d’années de service, après la fin d’une formation de base, dans une fonction de militaire de carrière selon l’art. 2, let. a, ch. 1 et 2, ou de membre du Corps des gardes-frontière selon l’art. 2, let. b, ch. 1, 2 et 4, ou
+- b. le nombre d’années de séjour pondérées selon l’annexe 1, ch. 3, de l’ordonnance du DFAE du 20 septembre 2002 concernant l’ordonnance sur le personnel de la Confédération[^33], qui correspond à la moitié de 396 points d’indice au plus, obtenus par les employés du DFAE soumis à la discipline des transferts et par le personnel de rotation de la DDC.
 
 <sup>3</sup> Le nombre d’années de service calculé conformément à l’al. 2, let. a, est arrondi à l’année entière supérieure et le nombre des années de séjour pondérées visées à l’al. 2, let. b, est arrondi au mois entier supérieur et pris en compte dans la durée d’engagement visée à l’art. 4, al. 1, let. c, ch. 3.
 
-<sup>4</sup> Les membres des catégories particulières de personnel qui, en raison de leur classement ou de leur fonction, n’ont pas droit aux cotisations supplémentaires de l’employeur bénéficient de la bonification visée aux al. 2 et 3. Le calcul du gain assuré moyen se fonde sur la classe de salaire, mais au maximum sur la classe de salaire 29, et sur l’indemnité de résidence ayant précédé la promotion ou le changement de fonction au sens de l’art. 4, al. 1, let a. Le montant maximal de la classe de salaire 29 et de l’indemnité de résidence au 30 juin 2013 est déterminant pour le calcul.[^32]
+<sup>4</sup> Les membres des catégories particulières de personnel qui, en raison de leur classement ou de leur fonction, n’ont pas droit aux cotisations supplémentaires de l’employeur bénéficient de la bonification visée aux al. 2 et 3. Le calcul du gain assuré moyen se fonde sur la classe de salaire, mais au maximum sur la classe de salaire 29, et sur l’indemnité de résidence ayant précédé la promotion ou le changement de fonction au sens de l’art. 4, al. 1, let a. Le montant maximal de la classe de salaire 29 et de l’indemnité de résidence au 30 juin 2013 est déterminant pour le calcul.[^34]
 
-<sup>5</sup> Dans le calcul de la bonification destinée aux officiers généraux, sont considérées comme des années de service que l’intéressé a accomplies après avoir achevé une formation de base les années de service qu’il a passées en tant qu’officier de carrière ou que pilote militaire de carrière avec un salaire rangé au maximum dans la classe de salaire 29.[^33]
+<sup>5</sup> Dans le calcul de la bonification destinée aux officiers généraux, sont considérées comme des années de service que l’intéressé a accomplies après avoir achevé une formation de base les années de service qu’il a passées en tant qu’officier de carrière ou que pilote militaire de carrière avec un salaire rangé au maximum dans la classe de salaire 29.[^35]
 
-###### Art. 9a[^34] Dispositions transitoires relatives à la modification du 10 avril 2019
+###### Art. 9a[^36] Dispositions transitoires relatives à la modification du 10 avril 2019
 
 <sup>1</sup> Les membres des catégories particulières de personnel visées à l’art. 2 qui ont atteint l’âge de 50 ans ou achevé leur 23<sup>e</sup> année de service avant le 1<sup>er</sup> janvier 2020 restent assujettis à l’ancien droit.
 
 <sup>2</sup> Les personnes qui entrent dans les catégories particulières de personnel visées à l’art. 2 au plus tard le 30 avril 2019 et qui n’ont pas atteint l’âge de 50 ans ni achevé leur 23<sup>e</sup> année de service avant le 1<sup>er</sup> janvier 2020 restent assujetties à l’ancien droit jusqu’au 31 décembre 2019.
 
-<sup>3</sup> Les membres des catégories particulières de personnel visées à l’art. 2, let. a et d, qui ont atteint l’âge de 50 ans ou achevé leur 23<sup>e</sup> année de service avant le 1<sup>er</sup> janvier 2020 peuvent demander, par écrit, jusqu’au 30 novembre 2019, au service compétent mentionné à l’art. 2 OPers[^35], d’être assujettis au nouveau droit à partir du 1<sup>er</sup> janvier 2020.
+<sup>3</sup> Les membres des catégories particulières de personnel visées à l’art. 2, let. a et d, qui ont atteint l’âge de 50 ans ou achevé leur 23<sup>e</sup> année de service avant le 1<sup>er</sup> janvier 2020 peuvent demander, par écrit, jusqu’au 30 novembre 2019, au service compétent mentionné à l’art. 2 OPers[^37], d’être assujettis au nouveau droit à partir du 1<sup>er</sup> janvier 2020.
 
 <sup>4</sup> Les membres des catégories particulières de personnel visées à l’art. 2, let. a, b et d, qui n’ont pas atteint l’âge de 50 ans ni achevé leur 23<sup>e</sup> année de service avant le 1<sup>er</sup> janvier 2020 bénéficient d’une bonification de vieillesse unique financée par l’employeur proportionnellement au nombre d’années de service, conformément à l’annexe.
 
@@ -196,7 +196,7 @@ Le montant de la bonification correspond au produit de la multiplication du gain
 
 ###### Art. 10 Dispositions transitoires relatives au personnel du service de vol civil
 
-<sup>1</sup> Les pilotes de transport civils du Service de transport aérien de la Confédération visés à l’art. 33, al. 2, let. b, OPers[^36] et les membres du personnel du service de vol civil de l’Office fédéral de l’aviation civile visés à l’art. 33, al. 2, let. c, OPers ayant atteint 50 ans révolus, mais pas encore 55 ans révolus, au moment de l’entrée en vigueur de la présente ordonnance perçoivent un trente-troisième de leur dernier salaire annuel pour chaque année de service accomplie dans le service de vol civil. Les années de service partielles accomplies dans le service de vol civil sont arrondies à l’année entière.
+<sup>1</sup> Les pilotes de transport civils du Service de transport aérien de la Confédération visés à l’art. 33, al. 2, let. b, OPers[^38] et les membres du personnel du service de vol civil de l’Office fédéral de l’aviation civile visés à l’art. 33, al. 2, let. c, OPers ayant atteint 50 ans révolus, mais pas encore 55 ans révolus, au moment de l’entrée en vigueur de la présente ordonnance perçoivent un trente-troisième de leur dernier salaire annuel pour chaque année de service accomplie dans le service de vol civil. Les années de service partielles accomplies dans le service de vol civil sont arrondies à l’année entière.
 
 <sup>2</sup> Les employés visés à l’al. 1 ayant atteint 55 ans révolus au moment de l’entrée en vigueur de la présente ordonnance perçoivent l’indemnité visée à l’art. 88*h* OPers qu’ils auraient obtenue en prenant leur retraite à l’âge de 62 ans révolus. Ils perçoivent en sus la part des coûts de financement de la rente transitoire visée à l’art. 88*f* OPers que l’employeur aurait assumée au moment où aurait débuté le versement de la rente de vieillesse.
 
@@ -251,35 +251,37 @@ Annexe
 [^2]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1235).
 [^3]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019, sous réserve de la let. a ch. 3, en vigueur depuis le 1er janv. 2020 (RO 2019 1235).
 [^4]: RS 172.220.111.310.2
-[^5]: RS 512.271
-[^6]: RS 172.220.111.343.3
-[^7]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1235).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 1235).
+[^5]: Nouvelle teneur selon l’app. 2 ch. 1 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
+[^6]: RS 512.271
+[^7]: Nouvelle teneur selon l’app. 2 ch. 1 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
+[^8]: RS 172.220.111.343.3
 [^9]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1235).
-[^10]: RS 172.220.141.1
-[^11]: RS 172.220.111.3
-[^12]: Introduit par l’annexe 2 ch. 2 de l’O du 20 juin 2014, en vigueur depuis le 1er juil. 2013 (RO 2014 2171).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 1235).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1613).
-[^15]: RS 172.220.111.310.2
-[^16]: Introduit par le ch. I de l’O du 7 juin 2013 (RO 2013 1613). Abrogé par l’annexe 2 ch. 2 de l’O du 20 juin 2014, avec effet au 1er juil. 2013 (RO 2014 2171).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1235).
-[^18]: Abrogé par le ch. I de l’O du 10 avr. 2019, avec effet au 1er mai 2019 (RO 2019 1235).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 1235).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1235).
+[^12]: RS 172.220.141.1
+[^13]: RS 172.220.111.3
+[^14]: Introduit par l’annexe 2 ch. 2 de l’O du 20 juin 2014, en vigueur depuis le 1er juil. 2013 (RO 2014 2171).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 1235).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1613).
+[^17]: RS 172.220.111.310.2
+[^18]: Introduit par le ch. I de l’O du 7 juin 2013 (RO 2013 1613). Abrogé par l’annexe 2 ch. 2 de l’O du 20 juin 2014, avec effet au 1er juil. 2013 (RO 2014 2171).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1235).
-[^20]: RS 172.220.111.3
-[^21]: Introduit par le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019, sous réserve de l’al. 1 let. b, en vigueur depuis le 1er janv. 2020 (RO 2019 1235).
-[^22]: Les mod. peuvent être consultées au RO 2013 771.
-[^23]: RO 2007 2871, 2008 2181, 2009 6417, 2010 2649 5793
-[^24]: RS 512.271
-[^25]: Introduit par le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4519).
-[^26]: RO 2009 6417, 2013 771
-[^27]: RS 831.101
-[^28]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1613).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1613).
-[^30]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 20 juin 2014, en vigueur depuis le 1er juil. 2013 (RO 2014 2171).
-[^31]: RS 172.220.111.343.3
-[^32]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1613).
-[^33]: Introduit par le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1613).
-[^34]: Introduit par le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1235).
-[^35]: RS 172.220.111.3
-[^36]: RO 2007 2871
+[^20]: Abrogé par le ch. I de l’O du 10 avr. 2019, avec effet au 1er mai 2019 (RO 2019 1235).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1235).
+[^22]: RS 172.220.111.3
+[^23]: Introduit par le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019, sous réserve de l’al. 1 let. b, en vigueur depuis le 1er janv. 2020 (RO 2019 1235).
+[^24]: Les mod. peuvent être consultées au RO 2013 771.
+[^25]: RO 2007 2871, 2008 2181, 2009 6417, 2010 2649 5793
+[^26]: RS 512.271
+[^27]: Introduit par le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4519).
+[^28]: RO 2009 6417, 2013 771
+[^29]: RS 831.101
+[^30]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1613).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1613).
+[^32]: Nouvelle teneur selon l’annexe 2 ch. 2 de l’O du 20 juin 2014, en vigueur depuis le 1er juil. 2013 (RO 2014 2171).
+[^33]: RS 172.220.111.343.3
+[^34]: Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1613).
+[^35]: Introduit par le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1613).
+[^36]: Introduit par le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1235).
+[^37]: RS 172.220.111.3
+[^38]: RO 2007 2871

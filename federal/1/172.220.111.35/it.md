@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/154"
 title: "Ordinanza del 20 febbraio 2013 concernente il pensionamento in particolari categorie di personale (OPPCPers)"
 short: "OPPCPers"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/154/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2013-154-20200101-it-xml-1.xml"
+version: "2022-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/154/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2013-154-20220701-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente il pensionamento in particolari categorie <br>di person
 
 (OPPCPers)
 
-del 20 febbraio 2013 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 20 febbraio 2013 (Stato 1° luglio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -39,8 +39,8 @@ La presente ordinanza si applica:
 - a.
   ai seguenti militari di professione:
   - 1. gli ufficiali di professione e i sottufficiali di professione ai sensi dell’articolo 2 capoverso 1 lettere b, c e d e capoverso 2 dell’ordinanza del DDPS del 9 dicembre 2003[^4] concernente il personale militare (OPers mil),
-  - 2. i membri del servizio di volo militare ai sensi dell’articolo 2 capoverso 2 lettera a numero 1, lettera b numero 1 nonché lettere c e d dell’ordinanza del 19 novembre 2003[^5] sul servizio di volo militare,
-  - 3. i membri del servizio di volo militare ai sensi dell’articolo 2 capoverso 3 lettera a numero 1 OSVM,
+  - 2.[^5] i membri del servizio di volo militare ai sensi dell’articolo 2 capoverso 2 lettera a numero 1 e lettera c numeri 1, 3 e 4 dell’ordinanza del 18 marzo 2022[^6] sul servizio di volo militare (OSVM),
+  - 3.[^7] i membri del servizio di volo militare secondo l’articolo 2 capoverso 4 lettera a numero 1 OSVM,
   - 4. gli alti ufficiali superiori esercitanti la loro funzione a titolo principale, con l’eccezione dell’uditore in capo dell’esercito;
 - b.
   ai seguenti membri del Corpo delle guardie di confine:
@@ -48,14 +48,14 @@ La presente ordinanza si applica:
   - 2. le guardie di confine che hanno assolto la formazione di base di guardia di confine e prestano servizio presso un comando regionale o presso il comando delle guardie di confine per periodi limitati che non superano la durata di cinque anni ciascuno,
   - 3. le guardie di confine che hanno assolto la formazione di base di guardia di confine e prestano servizio presso un comando regionale o presso il comando delle guardie di confine per un periodo di tempo illimitato nonché le guardie di confine ai sensi del numero 2 che dopo un servizio presso un comando regionale o presso il comando delle guardie di confine non ritornano più al posto guardie di confine,
   - 4. gli impiegati che non dispongono di una formazione di guardia di confine e prestano servizio come ufficiale d’impiego presso i comandi regionali;
-- c. agli impiegati del DFAE soggetti all’obbligo del trasferimento ai sensi dell’articolo 3 lettera a dell’ordinanza del DFAE del 20 settembre 2002[^6] concernente l’ordinanza sul personale federale in servizio in luoghi d’impiego con condizioni di vita molto difficili;
+- c. agli impiegati del DFAE soggetti all’obbligo del trasferimento ai sensi dell’articolo 3 lettera a dell’ordinanza del DFAE del 20 settembre 2002[^8] concernente l’ordinanza sul personale federale in servizio in luoghi d’impiego con condizioni di vita molto difficili;
 - d. ai piloti collaudatori di armasuisse, le cui missioni nel servizio di volo costituiscono una parte essenziale dei compiti.
 
-# Sezione 2: Finanziamento del pensionamento[^7]
+# Sezione 2: Finanziamento del pensionamento[^9]
 
 ###### Art. 3 Contributi supplementari del datore di lavoro (art. 32g cpv. 4 LPers)
 
-<sup>1</sup> Il datore di lavoro versa per le persone appartenenti a particolari categorie di personale ai sensi dell’articolo 2 lettera a numeri 1–3, lettera b numeri 1, 2 e 4, nonché lettera c, contributi supplementari a favore della loro previdenza professionale, in aggiunta ai suoi contributi regolamentari di risparmio.[^8]
+<sup>1</sup> Il datore di lavoro versa per le persone appartenenti a particolari categorie di personale ai sensi dell’articolo 2 lettera a numeri 1–3, lettera b numeri 1, 2 e 4, nonché lettera c, contributi supplementari a favore della loro previdenza professionale, in aggiunta ai suoi contributi regolamentari di risparmio.[^10]
 
 <sup>2</sup>
 
@@ -71,18 +71,18 @@ I contributi supplementari sono calcolati in percento del guadagno assicurato. E
     nel piano per i quadri, per gli impiegati a partire dalla classe di stipendio 24:
     - – dal 22° al 44° anno di età, al 2 per cento,
     - – dal 45° al 65° anno di età, al 6 per cento;
-- b. gli impiegati del DFAE soggetti all’obbligo del trasferimento, al 10 per cento.[^9]
+- b. gli impiegati del DFAE soggetti all’obbligo del trasferimento, al 10 per cento.[^11]
 
 <sup>3</sup>
 
-I contributi supplementari sono versati in funzione del guadagno assicurato secondo l’articolo 20 del regolamento di previdenza del 15 giugno 2007[^10] per gli impiegati e i beneficiari di rendite della Cassa di previdenza della Confederazione. Il guadagno assicurato è calcolato in base a:
+I contributi supplementari sono versati in funzione del guadagno assicurato secondo l’articolo 20 del regolamento di previdenza del 15 giugno 2007[^12] per gli impiegati e i beneficiari di rendite della Cassa di previdenza della Confederazione. Il guadagno assicurato è calcolato in base a:
 
-- a. lo stipendio stabilito secondo gli articoli 36, 39 e 40 dell’ordinanza del 3 luglio 2001[^11] sul personale federale (OPers);
+- a. lo stipendio stabilito secondo gli articoli 36, 39 e 40 dell’ordinanza del 3 luglio 2001[^13] sul personale federale (OPers);
 - b. l’indennità di residenza secondo l’articolo 43 o 114 capoverso 2 lettera d OPers;
 - c. la compensazione del rincaro secondo l’articolo 44 capoverso 2 lettere a, b, e, f o 114 capoverso 2 lettera e OPers;
 - d. le indennità di funzione secondo l’articolo 46 o 114 capoverso 2 lettera f OPers;
 - e. le indennità speciali secondo l’articolo 48 o 115 lettera e OPers;
-- f. l’indennità in funzione del mercato del lavoro secondo l’articolo 50 OPers.[^12]
+- f. l’indennità in funzione del mercato del lavoro secondo l’articolo 50 OPers.[^14]
 
 ###### Art. 4 Soppressione dei contributi supplementari del datore di lavoro
 
@@ -91,18 +91,18 @@ I contributi supplementari sono versati in funzione del guadagno assicurato seco
 I contributi supplementari del datore di lavoro sono soppressi:
 
 - a.
-  per i militari di professione ai sensi dell’articolo 2 lettera a numeri 1–3 non appena: [^13]
+  per i militari di professione ai sensi dell’articolo 2 lettera a numeri 1–3 non appena: [^15]
   - 1. si dimettono dalla loro funzione,
   - 2. sono assegnati alla classe di stipendio 30 o superiore,
-  - 3.[^14] sono trasferiti a un posto non militare (art. 17 cpv. 3 OPers mil[^15]),
-  - 4.[^16] ...
+  - 3.[^16] sono trasferiti a un posto non militare (art. 17 cpv. 3 OPers mil[^17]),
+  - 4.[^18] ...
 - b.
   per i membri del Corpo delle guardie di confine ai sensi dell’articolo 2 lettera b numeri 1, 2 e 4 non appena:
   - 1. si dimettono dalla loro funzione,
   - 2. il loro servizio presso un comando regionale o presso il comando delle guardie di confine supera la durata di cinque anni,
   - 3. sono assegnati alla classe di stipendio 30 o superiore;
 - c.
-  per gli impiegati del DFAE soggetti all’obbligo del trasferimento ai sensi dell’articolo 2 lettera c non appena:[^17]
+  per gli impiegati del DFAE soggetti all’obbligo del trasferimento ai sensi dell’articolo 2 lettera c non appena:[^19]
   - 1. si dimettono dalla loro funzione,
   - 2. lasciano durevolmente il luogo d’impiego con condizioni di vita molto difficili,
   - 3. la loro durata di servizio in luoghi d’impiego con condizioni di vita molto difficili supera complessivamente 15 anni,
@@ -110,15 +110,15 @@ I contributi supplementari del datore di lavoro sono soppressi:
 
 <sup>2</sup> Se le condizioni di cui al capoverso 1 sono adempite, i contributi supplementari del datore di lavoro vengono ancora versati sino alla fine del mese.
 
-###### Art. 5[^18]
+###### Art. 5[^20]
 
-###### Art. 6[^19] Finanziamento della rendita transitoria
+###### Art. 6[^21] Finanziamento della rendita transitoria
 
-<sup>1</sup> Il datore di lavoro finanzia la rendita transitoria ai sensi dell’articolo 88*f* OPers[^20] delle persone appartenenti a particolari categorie di personale ai sensi dell’articolo 2 lettere a, b e d.
+<sup>1</sup> Il datore di lavoro finanzia la rendita transitoria ai sensi dell’articolo 88*f* OPers[^22] delle persone appartenenti a particolari categorie di personale ai sensi dell’articolo 2 lettere a, b e d.
 
 <sup>2</sup> Il datore di lavoro finanzia la rendita transitoria ai sensi dell’articolo 88*f* OPers degli impiegati del DFAE soggetti all’obbligo del trasferimento, sempre che essi siano stati complessivamente almeno cinque anni in servizio in luoghi d’impiego con condizioni di vita difficili.
 
-###### Art. 6a[^21] Giorni di compensazione
+###### Art. 6a[^23] Giorni di compensazione
 
 <sup>1</sup>
 
@@ -137,17 +137,17 @@ I seguenti militari di professione hanno diritto a 7 giorni di compensazione all
 
 ###### Art. 7 Modifica del diritto vigente
 
-... [^22]
+... [^24]
 
 ###### Art. 8 Disposizioni transitorie per l’applicazione del diritto vigente
 
 <sup>1</sup>
 
-Gli articoli 33–34*a*, 88*g*–88*j* e 116*c* OPers[^23] si applicano ulteriormente:
+Gli articoli 33–34*a*, 88*g*–88*j* e 116*c* OPers[^25] si applicano ulteriormente:
 
 - a.
   ai seguenti membri del personale militare:
-  - 1. ufficiali di professione e sottufficiali di professione ai sensi dell’articolo 33 capoverso 1 lettera a OPers e membri del servizio di volo militare ai sensi dell’articolo 2 capoverso 2 lettera a numero 1, lettera b numero 1 nonché lettere c e d dell’ordinanza del 19 novembre 2003[^24] sul servizio di volo militare che hanno compiuto il 53° anno di età all’entrata in vigore della presente ordinanza,
+  - 1. ufficiali di professione e sottufficiali di professione ai sensi dell’articolo 33 capoverso 1 lettera a OPers e membri del servizio di volo militare ai sensi dell’articolo 2 capoverso 2 lettera a numero 1, lettera b numero 1 nonché lettere c e d dell’ordinanza del 19 novembre 2003[^26] sul servizio di volo militare che hanno compiuto il 53° anno di età all’entrata in vigore della presente ordinanza,
   - 2. piloti collaudatori di armasuisse ai sensi dell’articolo 33 capoverso 2 lettera b OPers che hanno compiuto il 57° anno di età all’entrata in vigore della presente ordinanza;
 - b. ai membri del Corpo delle guardie di confine ai sensi dell’articolo 33 capoverso 1 lettera b OPers che hanno compiuto il 53° anno di età all’entrata in vigore della presente ordinanza.
 
@@ -155,38 +155,38 @@ Gli articoli 33–34*a*, 88*g*–88*j* e 116*c* OPers[^23] si applicano ulterior
 
 <sup>3</sup> Gli impiegati ai sensi dei capoversi 1 e 2 che sono pensionati secondo il diritto anteriore non ricevono alcun contributo supplementare del datore di lavoro.
 
-###### Art. 8a[^25] Disposizione transitoria per la restituzione di contributi AVS pagati
+###### Art. 8a[^27] Disposizione transitoria per la restituzione di contributi AVS pagati
 
-<sup>1</sup> Il datore di lavoro restituisce ai membri del personale militare e del Corpo delle guardie di confine secondo l’articolo 8 capoverso 1 lettera a numero 1 e lettera b nonché agli alti ufficiali superiori con il grado di brigadiere ed esercitanti la loro funzione a titolo principale secondo l’articolo 8 capoverso 2 i contributi pagati dal 1° gennaio 2009 durante il congedo di prepensionamento (art. 34 OPers[^26]) in quanto persone senza attività lucrativa ai sensi degli articoli 28–30 dell’ordinanza del 31 ottobre 1947[^27] sull’assicurazione per la vecchiaia e per i superstiti.
+<sup>1</sup> Il datore di lavoro restituisce ai membri del personale militare e del Corpo delle guardie di confine secondo l’articolo 8 capoverso 1 lettera a numero 1 e lettera b nonché agli alti ufficiali superiori con il grado di brigadiere ed esercitanti la loro funzione a titolo principale secondo l’articolo 8 capoverso 2 i contributi pagati dal 1° gennaio 2009 durante il congedo di prepensionamento (art. 34 OPers[^28]) in quanto persone senza attività lucrativa ai sensi degli articoli 28–30 dell’ordinanza del 31 ottobre 1947[^29] sull’assicurazione per la vecchiaia e per i superstiti.
 
 <sup>2</sup> L’importo della restituzione corrisponde ai contributi disposti dalla Cassa federale di compensazione mediante decisione passata in giudicato e fatturati. L’importo è restituito senza applicazione di interessi.
 
 <sup>3</sup> Le restituzioni sono effettuate dal dipartimento competente; gli importi sono a carico del credito di personale del relativo dipartimento.
 
-###### Art. 9 Disposizioni transitorie per il passaggio nei piani di previdenza particolari[^28]
+###### Art. 9 Disposizioni transitorie per il passaggio nei piani di previdenza particolari[^30]
 
 <sup>1</sup> Gli assicurati di particolari categorie di personale ai sensi dell’articolo 2 lettera a numeri 1 e 2 nonché lettere b e c che non hanno ancora compiuto l’età necessaria di cui all’articolo 8 capoverso 1 o che non hanno presentato la richiesta di cui all’articolo 8 capoverso 2 ricevono sul loro avere di vecchiaia un accredito unico finanziato dal datore di lavoro.
 
 <sup>2</sup>
 
-L’accredito è calcolato come prodotto del guadagno medio assicurato durante gli anni di servizio computabili fino all’entrata in vigore della presente ordinanza, del contributo supplementare del datore di lavoro ai sensi dell’articolo 3 capoverso 2 e:[^29]
+L’accredito è calcolato come prodotto del guadagno medio assicurato durante gli anni di servizio computabili fino all’entrata in vigore della presente ordinanza, del contributo supplementare del datore di lavoro ai sensi dell’articolo 3 capoverso 2 e:[^31]
 
-- a.[^30] del numero di anni di servizio, dopo la conclusione della formazione di base, in una funzione di militare di professione ai sensi dell’articolo 2 lettera a numeri 1 e 2 o di membro del Corpo delle guardie di confine ai sensi dell’articolo 2 lettera b numeri 1, 2 e 4; oppure
-- b. di ogni anno ponderato di soggiorno ai sensi dell’allegato 1 numero 3 dell’ordinanza del DFAE del 20 settembre 2002[^31] concernente l’ordinanza sul personale federale che risulta dalla metà di un massimo di 396 punti di indice acquisiti complessivamente dagli impiegati del DFAE soggetti all’obbligo del trasferimento e dal personale della DSC soggetto a rotazione.
+- a.[^32] del numero di anni di servizio, dopo la conclusione della formazione di base, in una funzione di militare di professione ai sensi dell’articolo 2 lettera a numeri 1 e 2 o di membro del Corpo delle guardie di confine ai sensi dell’articolo 2 lettera b numeri 1, 2 e 4; oppure
+- b. di ogni anno ponderato di soggiorno ai sensi dell’allegato 1 numero 3 dell’ordinanza del DFAE del 20 settembre 2002[^33] concernente l’ordinanza sul personale federale che risulta dalla metà di un massimo di 396 punti di indice acquisiti complessivamente dagli impiegati del DFAE soggetti all’obbligo del trasferimento e dal personale della DSC soggetto a rotazione.
 
 <sup>3</sup> Gli anni di servizio calcolati in base al capoverso 2 lettera a e arrotondati al prossimo anno intero e gli anni di soggiorno ponderati ai sensi del capoverso 2 lettera b e arrotondati al prossimo mese intero sono computati nella durata d’impiego secondo l’articolo 4 capoverso 1 lettera c numero 3.
 
-<sup>4</sup> Gli assicurati di particolari categorie di personale che non possono ottenere alcun contributo supplementare del datore di lavoro a causa della loro classificazione o funzione ricevono l’accredito secondo i capoversi 2 e 3. Il calcolo del guadagno medio assicurato avviene in base alla classe di stipendio, ma al massimo alla classe di stipendio 29, e all’indennità di residenza prima della promozione o del cambiamento di funzione ai sensi dell’articolo 4 capoverso 1 lettera a. Per il calcolo è determinante al massimo l’importo più elevato della classe di stipendio 29 e la rispettiva indennità di residenza al 30 giugno 2013.[^32]
+<sup>4</sup> Gli assicurati di particolari categorie di personale che non possono ottenere alcun contributo supplementare del datore di lavoro a causa della loro classificazione o funzione ricevono l’accredito secondo i capoversi 2 e 3. Il calcolo del guadagno medio assicurato avviene in base alla classe di stipendio, ma al massimo alla classe di stipendio 29, e all’indennità di residenza prima della promozione o del cambiamento di funzione ai sensi dell’articolo 4 capoverso 1 lettera a. Per il calcolo è determinante al massimo l’importo più elevato della classe di stipendio 29 e la rispettiva indennità di residenza al 30 giugno 2013.[^34]
 
-<sup>5</sup> Per il calcolo dell’accredito destinato agli alti ufficiali superiori sono considerati anni di servizio successivi alla conclusione della formazione di base gli anni di servizio prestati in qualità di ufficiali di professione o di piloti militari di professione, durante i quali erano assegnati al massimo alla classe di stipendio 29.[^33]
+<sup>5</sup> Per il calcolo dell’accredito destinato agli alti ufficiali superiori sono considerati anni di servizio successivi alla conclusione della formazione di base gli anni di servizio prestati in qualità di ufficiali di professione o di piloti militari di professione, durante i quali erano assegnati al massimo alla classe di stipendio 29.[^35]
 
-###### Art. 9a[^34] Disposizioni transitorie della modifica del 10 aprile 2019
+###### Art. 9a[^36] Disposizioni transitorie della modifica del 10 aprile 2019
 
 <sup>1</sup> Alle persone appartenenti a particolari categorie di personale ai sensi dell’articolo 2 che hanno compiuto il 50° anno di età o prestato 23 anni di servizio prima del 1° gennaio 2020 rimane applicabile il diritto anteriore.
 
 <sup>2</sup> Alle persone appartenenti al più tardi dal 30 aprile 2019 a particolari categorie di personale ai sensi dell’articolo 2 e che non hanno né compiuto il 50° anno di età né prestato 23 anni di servizio prima del 1° gennaio 2020, il diritto anteriore rimane applicabile fino al 31 dicembre 2019.
 
-<sup>3</sup> Le persone appartenenti a particolari categorie di personale ai sensi dell’articolo 2 lettere a e d che hanno compiuto il 50° anno di età o prestato 23 anni di servizio prima del 1° gennaio 2020 possono chiedere per scritto all’autorità competente ai sensi dell’articolo 2 OPers[^35], entro il 30 novembre 2019, l’assoggettamento al nuovo diritto a partire dal 1° gennaio 2020.
+<sup>3</sup> Le persone appartenenti a particolari categorie di personale ai sensi dell’articolo 2 lettere a e d che hanno compiuto il 50° anno di età o prestato 23 anni di servizio prima del 1° gennaio 2020 possono chiedere per scritto all’autorità competente ai sensi dell’articolo 2 OPers[^37], entro il 30 novembre 2019, l’assoggettamento al nuovo diritto a partire dal 1° gennaio 2020.
 
 <sup>4</sup> Le persone appartenenti a particolari categorie di personale ai sensi dell’articolo 2 lettere a, b e d che non hanno né compiuto il 50° anno di età né prestato 23 anni di servizio prima del 1° gennaio 2020, ricevono sul loro avere di vecchiaia un accredito unico finanziato dal datore di lavoro in funzione degli anni di servizio prestati, come da allegato.
 
@@ -196,7 +196,7 @@ L’accredito è calcolato come prodotto del guadagno medio assicurato durante g
 
 ###### Art. 10 Disposizione transitoria concernente il personale addetto al servizio di volo civile
 
-<sup>1</sup> I piloti civili di trasporto del Servizio di trasporto aereo della Confederazione ai sensi dell’articolo 33 capoverso 2 lettera b OPers[^36] e i membri del personale addetto al servizio di volo civile dell’Ufficio federale dell’aviazione civile ai sensi dell’articolo 33 capoverso 2 lettera c OPers che all’entrata in vigore della presente ordinanza hanno compiuto il 50° ma non ancora il 55° anno di età ricevono per ogni anno di servizio presso il servizio di volo civile un trentesimo dell’ultimo stipendio annuo. Gli anni di servizio di volo civile iniziati sono arrotondati all’anno intero.
+<sup>1</sup> I piloti civili di trasporto del Servizio di trasporto aereo della Confederazione ai sensi dell’articolo 33 capoverso 2 lettera b OPers[^38] e i membri del personale addetto al servizio di volo civile dell’Ufficio federale dell’aviazione civile ai sensi dell’articolo 33 capoverso 2 lettera c OPers che all’entrata in vigore della presente ordinanza hanno compiuto il 50° ma non ancora il 55° anno di età ricevono per ogni anno di servizio presso il servizio di volo civile un trentesimo dell’ultimo stipendio annuo. Gli anni di servizio di volo civile iniziati sono arrotondati all’anno intero.
 
 <sup>2</sup> Gli impiegati ai sensi del capoverso 1 che al momento dell’entrata in vigore della presente ordinanza hanno compiuto il 55° anno di età ricevono l’indennità ai sensi dell’articolo 88*h* OPers che avrebbero ricevuto in caso di pensionamento al compimento del 62° anno di età. Essi ricevono inoltre la quota del datore di lavoro alla rendita transitoria ai sensi dell’articolo 88*f* OPers che il datore di lavoro avrebbe assunto all’inizio della rendita di vecchiaia.
 
@@ -251,35 +251,37 @@ Allegato
 [^2]: Nuovo testo giusta il n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1235).
 [^3]: Nuovo testo giusta il n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019, lett. a n. 3 in vigore dal 1° gen. 2020 (RU 2019 1235).
 [^4]: RS 172.220.111.310.2
-[^5]: RS 512.271
-[^6]: RS 172.220.111.343.3
-[^7]: Nuovo testo giusta il n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1235).
-[^8]: Nuovo testo giusta il n. I dell’O del 10 apr. 2019, in vigore dal 1° gen. 2020 (RU 2019 1235).
+[^5]: Nuovo testo giusta l’all. 2 n. 1 dell’O del 18 mar. 2022 sul servizio di volo militare, in vigore dal 1° lug. 2022 (RU 2022 213).
+[^6]: RS 512.271
+[^7]: Nuovo testo giusta l’all. 2 n. 1 dell’O del 18 mar. 2022 sul servizio di volo militare, in vigore dal 1° lug. 2022 (RU 2022 213).
+[^8]: RS 172.220.111.343.3
 [^9]: Nuovo testo giusta il n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1235).
-[^10]: RS 172.220.141.1
-[^11]: RS 172.220.111.3
-[^12]: Introdotto dall’all. 2 n. 2 dell’O del 20 giu. 2014, in vigore dal 1° lug. 2013 (RU 2014 2171).
-[^13]: Nuovo testo giusta il n. I dell’O del 10 apr. 2019, in vigore dal 1° gen. 2020 (RU 2019 1235).
-[^14]: Nuovo testo giusta il n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1613).
-[^15]: RS 172.220.111.310.2
-[^16]: Introdotto dal n. I dell’O del 7 giu. 2013 (RU 2013 1613). Abrogato dall’all. 2 n. 2 dell’O del 20 giu. 2014, con effetto dal 1° lug. 2013 (RU 2014 2171).
-[^17]: Nuovo testo giusta il n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1235).
-[^18]: Abrogato dal n. I dell’O del 10 apr. 2019, con effetto dal 1° mag. 2019 (RU 2019 1235).
+[^10]: Nuovo testo giusta il n. I dell’O del 10 apr. 2019, in vigore dal 1° gen. 2020 (RU 2019 1235).
+[^11]: Nuovo testo giusta il n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1235).
+[^12]: RS 172.220.141.1
+[^13]: RS 172.220.111.3
+[^14]: Introdotto dall’all. 2 n. 2 dell’O del 20 giu. 2014, in vigore dal 1° lug. 2013 (RU 2014 2171).
+[^15]: Nuovo testo giusta il n. I dell’O del 10 apr. 2019, in vigore dal 1° gen. 2020 (RU 2019 1235).
+[^16]: Nuovo testo giusta il n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1613).
+[^17]: RS 172.220.111.310.2
+[^18]: Introdotto dal n. I dell’O del 7 giu. 2013 (RU 2013 1613). Abrogato dall’all. 2 n. 2 dell’O del 20 giu. 2014, con effetto dal 1° lug. 2013 (RU 2014 2171).
 [^19]: Nuovo testo giusta il n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1235).
-[^20]: RS 172.220.111.3
-[^21]: Introdotto dal n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019, cpv. 1 lett. b in vigore dal 1° gen. 2020 (RU 2019 1235).
-[^22]: Le mod. possono essere consultate alla RU 2013 771.
-[^23]: RU 2007 2871, 2008 2181, 2009 6417, 2010 2649 5793
-[^24]: RS 512.271
-[^25]: Introdotto dal n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4519).
-[^26]: RU 2009 6417, 2013 771
-[^27]: RS 831.101
-[^28]: Nuovo testo giusta il n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1613).
-[^29]: Nuovo testo giusta il n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1613).
-[^30]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 20 giu. 2014, in vigore dal 1° lug. 2013 (RU 2014 2171).
-[^31]: RS 172.220.111.343.3
-[^32]: Nuovo testo giusta il n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1613).
-[^33]: Introdotto dal n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1613).
-[^34]: Introdotto dal n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1235).
-[^35]: RS 172.220.111.3
-[^36]: RU 2007 2871
+[^20]: Abrogato dal n. I dell’O del 10 apr. 2019, con effetto dal 1° mag. 2019 (RU 2019 1235).
+[^21]: Nuovo testo giusta il n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1235).
+[^22]: RS 172.220.111.3
+[^23]: Introdotto dal n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019, cpv. 1 lett. b in vigore dal 1° gen. 2020 (RU 2019 1235).
+[^24]: Le mod. possono essere consultate alla RU 2013 771.
+[^25]: RU 2007 2871, 2008 2181, 2009 6417, 2010 2649 5793
+[^26]: RS 512.271
+[^27]: Introdotto dal n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4519).
+[^28]: RU 2009 6417, 2013 771
+[^29]: RS 831.101
+[^30]: Nuovo testo giusta il n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1613).
+[^31]: Nuovo testo giusta il n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1613).
+[^32]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 20 giu. 2014, in vigore dal 1° lug. 2013 (RU 2014 2171).
+[^33]: RS 172.220.111.343.3
+[^34]: Nuovo testo giusta il n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1613).
+[^35]: Introdotto dal n. I dell’O del 7 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1613).
+[^36]: Introdotto dal n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1235).
+[^37]: RS 172.220.111.3
+[^38]: RU 2007 2871
