@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "832.115"
 title: "Ordonnance concernant la réduction des primes dans l'assurance-maladie"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/48447/fr"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/219523/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9130"
 format: "pdf"
 ---
@@ -91,6 +91,11 @@ Principes
 Art. 7 1 Le Gouvernement arrête chaque année, par voie d’arrêté, les
 critères qui déterminent le cercle des bénéficiaires et les montants des
 réductions.
+1bis
+
+A cet effet, il tient compte de l'évolution moyenne des primes, du
+subside fédéral et des disponibilités budgétaires cantonales. Dans la
+mesure du possible, il ne diminue pas le cercle des bénéficiaires. 15)
 2
 
 Sous réserve de l'article 10, il définit la réduction maximale qui
@@ -100,17 +105,17 @@ l'ensemble du territoire cantonal, la prime la plus avantageuse.
 
 pour les adultes, les adultes de moins de 25 ans révolus et les enfants de
 moins de 18 ans révolus.
+
+2
+
+832.115
+
 4 La prime est réduite, pour les enfants de moins de 18 ans révolus et les
 
 adultes en formation de moins de 25 ans révolus qui sont à la charge de
 leurs parents, d'au moins la moitié de la prime la plus avantageuse en
 modèle d'assurance du médecin de famille offerte par un assureur sur
 l'ensemble du territoire cantonal.14)
-
-2
-
-832.115
-
 Revenu
 déterminant
 
@@ -136,7 +141,8 @@ d) la déduction par contribuable avec enfant à charge est majorée d'un
 montant fixé chaque année;
 e) la déduction par enfant à charge est majorée d'un montant fixé
 chaque année;
-f)12) un pourcentage allant jusqu'à 5 % de la fortune imposable
+12)
+f) un pourcentage allant jusqu'à 5 % de la fortune imposable
 déterminante pour le taux (fortune mondiale) taxée définitivement est
 ajouté; il est arrêté chaque année.
 3 Pour les
@@ -153,6 +159,10 @@ sont considérés comme célibataires.
 4 Le revenu ainsi corrigé est le revenu déterminant en vue du calcul des
 
 réductions.
+
+3
+
+832.115
 5 Le revenu déterminant pour les parents est également valable pour les
 
 enfants dont ils assument la charge.
@@ -162,9 +172,6 @@ a) En général
 
 Art. 9 1 Le montant total des subsides fédéraux et cantonaux est réparti
 sur le cercle des bénéficiaires défini par le Gouvernement.
-3
-
-832.115
 2
 
 A cet effet, les assurés sont regroupés en fonction de leur revenu
@@ -219,13 +226,12 @@ annuel des montants pris en charge au Service de l’action sociale.
 3 Les frais de poursuite sont imputés à l’Office cantonal des assurances
 
 sociales.
-L’organe de contrôle au sens de l’article 64a, alinéa 3, LAMal1) est
-l’organe de révision selon l’article 86 OAMal3).
-4
-
 4
 
 832.115
+L’organe de contrôle au sens de l’article 64a, alinéa 3, LAMal1) est
+l’organe de révision selon l’article 86 OAMal3).
+4
 
 SECTION 4 : Procédure
 Cercle des
@@ -242,7 +248,7 @@ Exceptions
 Art. 13 Ne bénéficient pas des réductions de primes :
 a) les personnes qui se sont assurées à titre facultatif;
 b) les personnes qui ont été taxées d'office par le Service des
-contributions selon l'article 140 de la loi d'impôt 6) faute d'avoir rempli
+contributions selon l'article 140 de la loi d'impôt6) faute d'avoir rempli
 une déclaration d'impôt.
 
 Demande
@@ -280,7 +286,6 @@ les personnes assujetties à l'impôt à titre partiel et domiciliées dans le
 Canton;
  les personnes arrivées dans le Canton durant l'année qui précède
 l'année d'assurance.
-
 5
 
 832.115
@@ -497,12 +502,17 @@ depuis le 1er janvier 2016
 12) Nouvelle teneur selon le ch. I de l'ordonnance du 24 octobre 2017, en vigueur depuis
 le 1er janvier 2018
 13) Nouvelle teneur selon le ch. I de l'ordonnance du 12 décembre 2017
-14) Nouvelle teneur selon le ch. I de l'ordonnance du 26 novembre 2019, en vigueur
-depuis le 1er janvier 2020
 2)
 
 9
 
 832.115
+
+14) Nouvelle
+
+teneur selon le ch. I de l'ordonnance du 26 novembre 2019, en vigueur
+depuis le 1er janvier 2020
+15) Introduit par le ch. I de l'ordonnance du 12 avril 2022, en vigueur depuis le 1 er juillet
+2022
 
 10
