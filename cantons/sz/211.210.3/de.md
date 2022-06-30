@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "211.210.3"
 title: "Ausführungsbestimmungen betreffend die Aufsicht über die Stiftungen"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/188174/de"
+version: "2022-07-01"
+source: "https://www.lexfind.ch/tolv/230379/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17245"
 format: "pdf-layout"
 ---
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1[^4] Geltungsbereich
 
-<sup>1</sup> Diese Ausführungsbestimmungen regeln die gesetzliche Aufsicht über die privaten Stiftungen im Sinne von Art. 80 ff. ZGB (sog. klassische Stiftungen), die nach ihrer Bestimmung den Kantonen Luzern, Schwyz, Nidwalden oder Zug angehören.
+<sup>1</sup> Diese Ausführungsbestimmungen regeln die gesetzliche Aufsicht über die privaten Stiftungen im Sinne von Art. 80 ff. ZGB (sog. klassische Stiftungen), die nach ihrer Bestimmung den Kantonen Luzern, Schwyz, Obwalden, Nidwalden oder Zug angehören.
 
 <sup>2</sup> Sie sind nicht anwendbar auf Familienstiftungen und kirchliche Stiftungen (Art. 87 ZGB) sowie auf Stiftungen, die der Aufsicht des Bundes unterstehen. Für Personalvorsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind, und für Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, gelten die Ausführungsbestimmungen der ZBSA über die berufliche Vorsorge vom 16. September 2005[^5].
 
@@ -130,9 +130,9 @@ Die Aufsichtsbehörde prüft
 
 <sup>3</sup> Die jährliche Aufsichtsgebühr wird aufgrund des Bruttovermögens der Stiftung und die Gebühren für Verfügungen und Dienstleistungen werden nach effektivem Aufwand bemessen und den Stiftungen oder den Gesuchstellern in Rechnung gestellt.
 
-###### § 13 Jährliche Aufsichtsgebühr
+###### § 13[^15] Jährliche Aufsichtsgebühr
 
-<sup>1</sup> Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr von 300 Franken zuzüglich 0,1 Promille des Bruttovermögens, abgerundet auf den nächsten vollen Franken, höchstens aber von 3 300 Franken erhoben.
+<sup>1</sup> Für die jährliche Prüfung der Berichte und Rechnungen wird eine Grundgebühr von 300 Franken zuzüglich 0,1 Promille des Bruttovermögens, abgerundet auf den nächsten vollen Franken, höchstens aber von 3800 Franken erhoben.
 
 <sup>2</sup> Sind Abklärungen notwendig, die das übliche Mass übersteigen, darf die Gebühr auf maximal den doppelten Betrag erhöht werden.
 
@@ -142,12 +142,12 @@ Die Aufsichtsbehörde prüft
 
 ###### § 14 Inkrafttreten
 
-Diese Ausführungsbestimmungen über die Stiftungsaufsicht treten am 1. Januar 2006 in Kraft.[^15] Sie sind in den Publikationsorganen der Konkordatskantone zu veröffentlichen.
+Diese Ausführungsbestimmungen über die Stiftungsaufsicht treten am 1. Januar 2006 in Kraft.[^16] Sie sind in den Publikationsorganen der Konkordatskantone zu veröffentlichen.
 
-[^1]: GS 21-36 mit Änderungen vom 3. Juni 2019 (GS 25-58).
+[^1]: GS 21-36 mit Änderungen vom 3. Juni 2019 (GS 25-58) und vom 23. Mai 2022 (GS 26-83).
 [^2]: SR 210.
 [^3]: SRSZ 211.210.1.
-[^4]: Abs. 2 in der Fassung vom 3. Juni 2019.
+[^4]: Abs. 2 in der Fassung vom 3. Juni 2019; Abs. 1 in der Fassung vom 23. Mai 2022.
 [^5]: SRSZ 211.210.2.
 [^6]: Abs. 3 in der Fassung vom 3. Juni 2019.
 [^7]: Abs. 2 in der Fassung vom 3. Juni 2019.
@@ -158,4 +158,5 @@ Diese Ausführungsbestimmungen über die Stiftungsaufsicht treten am 1. Januar 2
 [^12]: Abs. 1 in der Fassung vom 3. Juni 2019.
 [^13]: Fassung vom 3. Juni 2019.
 [^14]: Abs. 3 in der Fassung vom 3. Juni 2019.
-[^15]: Abl 2005 1679; Änderungen vom 3. Juni 2019 am 1. September 2019 (Abl 2019 1925) in Kraft getreten.
+[^15]: Abs. 1 in der Fassung vom 23. Mai 2022.
+[^16]: Abl 2005 1679; Änderungen vom 3. Juni 2019 am 1. September 2019 (Abl 2019 1925) und vom 23. Mai 2022 am 1. Juli 2022 (Abl 2022 1506) in Kraft getreten.
